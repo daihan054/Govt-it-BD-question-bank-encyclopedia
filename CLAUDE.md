@@ -2,6 +2,10 @@
 
 Guidance for Claude Code when working in this repository.
 
+## Language rule
+
+Always respond to the user in বাংলা (Bangla) in the chat thread. Keep code, file names, commands and quoted question text in their original language.
+
 ## What this repo is
 
 A question bank for Bangladeshi government / bank IT job exams, built from the last 16 years of papers.
