@@ -15,8 +15,10 @@ python serve.py          # opens http://localhost:8000
 Python 3 only, nothing to install. Press Ctrl+C to stop.
 
 - **Dashboard** (`index.html`): exam list, score trend, topic-wise accuracy, most-missed questions, all attempts (with Review).
-- **Exam** (`exam.html`): timer, question palette, mark for review, auto-submit at time-up, resume after refresh,
-  result with section/topic breakdown and wrong-answer review with explanations.
+- **Exam** (`exam.html`): every question on one scrolling page (two columns on a wide screen), a fixed bottom bar with
+  the timer / Submit / answered count, auto-submit at time-up, resume after refresh, and a result page with
+  section + topic breakdown and answer review with explanations.
+- Tap the option you already picked to clear it again (a blank carries no penalty).
 - If the server is not running, the result page offers **Download result** — put that file in `tracker/results/`.
 
 ## Folders
@@ -26,6 +28,8 @@ Python 3 only, nothing to install. Press Ctrl+C to stop.
 | `tracker/results/*.json` | one file per attempt |
 | `configs/*.json` | recipe used to build an exam (topic quotas, seed, reviewed/excluded question ids) |
 | `scripts/build_exam.py` | builds `exams/<id>.json` from `all-previous-year-answer/mcq-answers/` |
+| `ui.css` | the shared stylesheet (design tokens + components) |
+| `common.js` | shared JS helpers used by both pages |
 
 ## New exam
 1. Copy `configs/exam-1.json` to `configs/<new-id>.json`, change `id`, `title`, `seed`, quotas
