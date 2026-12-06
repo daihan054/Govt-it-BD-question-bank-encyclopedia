@@ -1,32 +1,32 @@
 <!-- TOC START -->
-**Table of Contents** — 15 subtopics · 230 questions
+**Table of Contents** — 15 subtopics · 307 questions
 
-- [SQL Commands & Queries (54)](#sql-commands--queries-54)
-  - [SQL Commands & Query Writing (37)](#sql-commands--query-writing-37)
+- [SQL Commands & Queries (58)](#sql-commands--queries-58)
+  - [SQL Commands & Query Writing (41)](#sql-commands--query-writing-41)
   - [SQL Query Output Analysis & Tracing (9)](#sql-query-output-analysis--tracing-9)
   - [Off-topic / Misplaced (DBMS & Relational Concepts) (8)](#off-topic--misplaced-dbms--relational-concepts-8)
-- [Model Test: BB AD (ICT) Exam Two — Database Management (40)](#model-test-bb-ad-ict-exam-two--database-management-40)
-- [DBMS Concepts & Architecture (36)](#dbms-concepts--architecture-36)
-  - [DBMS Concepts, Architecture & Administration (27)](#dbms-concepts-architecture--administration-27)
+- [DBMS Concepts & Architecture (52)](#dbms-concepts--architecture-52)
+  - [DBMS Concepts, Architecture & Administration (43)](#dbms-concepts-architecture--administration-43)
   - [File Processing & Data Organization (6)](#file-processing--data-organization-6)
   - [Off-topic / Misplaced (3)](#off-topic--misplaced-3)
-- [Normalization (17)](#normalization-17)
+- [Model Test: BB AD (ICT) Exam Two — Database Management (40)](#model-test-bb-ad-ict-exam-two--database-management-40)
+- [Normalization (34)](#normalization-34)
+- [Keys in DBMS (27)](#keys-in-dbms-27)
+  - [Keys, Constraints & Uniqueness (25)](#keys-constraints--uniqueness-25)
+  - [Off-topic / Misplaced (2)](#off-topic--misplaced-2)
+- [ER Diagram & Data Modeling (25)](#er-diagram--data-modeling-25)
+- [Relational Model & Terminology (15)](#relational-model--terminology-15)
+  - [Relational Model Fundamentals (14)](#relational-model-fundamentals-14)
+  - [Off-topic / Misplaced (Networking/Hardware) (1)](#off-topic--misplaced-networkinghardware-1)
 - [Transaction Management & ACID (14)](#transaction-management--acid-14)
   - [ACID Properties & Transaction Control (13)](#acid-properties--transaction-control-13)
   - [Off-topic / Misplaced (SQL Clause) (1)](#off-topic--misplaced-sql-clause-1)
-- [Keys in DBMS (11)](#keys-in-dbms-11)
-  - [Keys, Constraints & Uniqueness (9)](#keys-constraints--uniqueness-9)
-  - [Off-topic / Misplaced (2)](#off-topic--misplaced-2)
 - [Data Warehousing & Data Mining (9)](#data-warehousing--data-mining-9)
-- [ER Diagram & Data Modeling (9)](#er-diagram--data-modeling-9)
-- [Relational Model & Terminology (8)](#relational-model--terminology-8)
-  - [Relational Model Fundamentals (7)](#relational-model-fundamentals-7)
-  - [Off-topic / Misplaced (Networking/Hardware) (1)](#off-topic--misplaced-networkinghardware-1)
 - [PL/SQL & Triggers (7)](#plsql--triggers-7)
 - [Database Fundamentals & SQL (7)](#database-fundamentals--sql-7)
   - [SQL Query Writing Tasks (5)](#sql-query-writing-tasks-5)
   - [Off-topic / Misplaced (Keys & Normalization Concepts) (2)](#off-topic--misplaced-keys--normalization-concepts-2)
-- [Indexing & Query Optimization (6)](#indexing--query-optimization-6)
+- [Indexing & Query Optimization (7)](#indexing--query-optimization-7)
 - [Database Connectivity (JDBC/ODBC) (5)](#database-connectivity-jdbcodbc-5)
 - [Concurrency Control & Locking (5)](#concurrency-control--locking-5)
 - [SQL Joins (2)](#sql-joins-2)
@@ -35,9 +35,9 @@
 
 ---
 
-## SQL Commands & Queries (54)
+## SQL Commands & Queries (58)
 
-### SQL Commands & Query Writing (37)
+### SQL Commands & Query Writing (41)
 
 1. **Which clause is executed first in an SQL query?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xix (ET: DU)]*  
    (a) WHERE  
@@ -45,13 +45,13 @@
    (c) FROM  
    (d) ORDER BY
 
-2. **Which of the following is a DML (Data Manipulation Language) command?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xix (ET: DU)]*  
+2. **Which of the following is a DML (Data Manipulation Language) command?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xix (ET: DU)], [BB AD(ICT)-25 nipu bhai mcq 345]*  
    (a) CREATE  
    (b) DELETE  
    (c) DROP  
    (d) ALTER
 
-3. **Which of the following is a command of Data Definition Language (DDL)?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)]*  
+3. **Which of the following is a command of Data Definition Language (DDL)?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)], [BB AD(ICT)-25 nipu bhai mcq 345]*  
    (a) SELECT  
    (b) INSERT  
    (c) UPDATE  
@@ -274,6 +274,30 @@
    (c) IN  
    (d) COMPARE
 
+38. **Create table employee (name varchar, id integer). What type of statement is this?** *[Combined (AP)-2018 nipu bhai mcq 345], [Com(AP)-18 nipu bhai mcq 345]*  
+   (a) DML  
+   (b) DDL  
+   (c) View  
+   (d) Integrity constraint
+
+39. **The SQL statement that queries or reads data from a table is --** *[ICB(AP)-2017 nipu bhai mcq 345]*  
+   (a) SELECT  
+   (b) READ  
+   (c) QUERY  
+   (d) None of the above
+
+40. **CREATE TABLE employee (name VARCHAR, id INTEGER) –What type of statement is this?** *[NPCBL-2023 nipu bhai mcq 345]*  
+   (a) DML  
+   (b) DDL  
+   (c) View  
+   (d) Integrity Constraint
+
+41. **Which one is design language?** *[BREB-2019 nipu bhai mcq 345]*  
+   (a) DDL  
+   (b) DML  
+   (c) Both a & b  
+   (d) None
+
 ### SQL Query Output Analysis & Tracing (9)
 
 1. **Table employee has 10 records. It has a non-NULL SALARY column which is also UNIQUE. The SQL statement:** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 27 (ET: BIBM)]*
@@ -421,6 +445,323 @@
    b. OODBMS  
    c. ORDBMS  
    d. All of these
+
+## DBMS Concepts & Architecture (52)
+
+### DBMS Concepts, Architecture & Administration (43)
+
+1. **Data about data is called-** *[Combined Bank Officer (IT) 04.10.2024 compact it 16 (ET: BIBM)]*  
+   (a) Data dictionary  
+   (b) Data bank  
+   (c) Meta Data  
+   (d) Warehouse
+
+2. **Which level of abstraction specifies the data and relationships between data?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
+   **Ans:** Conceptual Level (Logical Level)
+
+3. **Which of the following is not a function of a database administrator?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 131 (ET: N/A)]*  
+   a) Database the design  
+   b) Backing up the database  
+   c) Query processing  
+   d) User coordination
+
+4. **Assume that you want to improve database performance and willing to see the amount of swap space. Which command you can use in LINUX OS environment?** *[Sonali and Janata Bank Assistant Database Administrator 25.09.2021 compact it 111 (ET: N/A)]*  
+   a) Lsps -a  
+   b) Swapinfo -m  
+   c) Swapon -s  
+   d) Swap -l and Swap -s
+
+5. **In oracle to change the DB_Block_size parameter, you need to-** *[Sonali and Janata Bank Assistant Database Administrator 25.09.2021 compact it 111 (ET: N/A)]*  
+   a) Re-create the database  
+   b) Alter the database  
+   c) Move database to temporary  
+   d) Update the table types of the database
+
+6. **Which of the following controls the execution of application program and UI in two tier client/server architecture?** *[Sonali and Janata Bank Assistant Database Administrator 25.09.2021 compact it 111 (ET: N/A)]*  
+   a) Modulation side  
+   b) Server side  
+   c) Host side  
+   d) None of the above
+
+7. **LGWR process writes information into-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 112 (ET: N/A)]*  
+   a) Database files  
+   b) Control Files  
+   c) Redo log Files  
+   d) All of the above
+
+8. **Data integrity problems in a DBMS is caused due to-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 114 (ET: N/A)]*  
+   a) Missing Data  
+   b) Data inconsistency  
+   c) Data Redundancy  
+   d) Security constraints
+
+9. **A collection of conceptual tools for describing data, data relationships, data semantics, and consistency constraints, is known as-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 114 (ET: N/A)]*  
+   a) Data organization  
+   b) Data Binding  
+   c) Data schemas  
+   d) Data models
+
+10. **Which is the oracle component that contains the memory structures and background process?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 117 (ET: N/A)]*  
+   a) Instance  
+   b) Server  
+   c) SGA  
+   d) Database files
+
+11. **The three different application logic components are which of the following?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 117 (ET: N/A)]*  
+   a) Presentation, Client, and Storage  
+   b) Presentation, Client, and Processing  
+   c) Presentation, Processing, and Storage  
+   d) Presentation, Processing, and Network
+
+12. **Of the functions provided by a DBMS. Which of the following is a means for achieving protection for data confidentiality?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 117 (ET: N/A)]*  
+   a) Checking referential constraints when the data is updated  
+   b) Managing a transaction that combines a series of processes as a logical Unit.  
+   c) Managing the data access rights of users.  
+   d) Placing an exclusive lock on the data before it is updated
+
+13. **Oracle materialized views or SNAPSHOTS is used-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 118 (ET: N/A)]*  
+   a) Hiding data from users  
+   b) Dynamic data replication  
+   c) Table Space Reduction  
+   d) Data Abstraction
+
+14. **A distributed database has which of the following advantages over a centralized database?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 118 (ET: N/A)]*  
+   a) Software cost  
+   b) Software complexity  
+   c) Slow Response  
+   d) Modular growth
+
+15. **In Oracle DBMS, LGWR process is a-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 100 (ET: N/A)]*  
+   (a) Foreground Process  
+   (b) Background Process  
+   (c) High Priority Process  
+   (d) Batch Process
+
+16. **Which one of the following is a No-SQL Database?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 103 (ET: N/A)]*  
+   (a) MongoDB  
+   (b) CasperDB  
+   (c) ZBase  
+   (d) All of the above
+
+17. **Which one of the following statements is true with respect to a Database Management System?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 104 (ET: N/A)]*  
+   (a) Super key and candidate keys are similar  
+   (b) Candidate keys and Unique Keys are similar  
+   (c) Unique Keys and Primary Keys are similar  
+   (d) Candidate keys and Primary keys are similar
+
+18. **The collection of information stored in the database at a particular moment is called-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 165 (ET: N/A)]*  
+   a) Schema  
+   b) Instance  
+   c) Relation  
+   d) Record
+
+19. **Running the given task in less time by increasing the degree of parallelism in DBMS is called ________.** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 174 (ET: N/A)]*  
+   a) scale up  
+   b) roll up  
+   c) speedup  
+   d) Data Warehouse
+
+20. **Which of the following term refers to the degree to which data in a database system are accurate and correct?** *[Probashi Kallyan Bank Assistant Programmer: 2019 compact it 217 (ET: AUST)]*  
+   A) Data integrity  
+   B) Data security  
+   C) Data Validity  
+   D) None of these
+
+21. **Which one is an example of DBMS?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
+   A. MS word  
+   B. MS Excel  
+   C. C++  
+   D. MS Access
+
+22. **In the hypermedia database, information bits are stored in the form of:** *[BPSC Assistant Maintenance Engineer 2019 compact it 193 (ET: N/A)]*  
+   (a) Cubes  
+   (b) Nodes  
+   (c) Signals  
+   (d) Symbols
+
+23. **Data directory contains detail of-** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 250 (ET: N/A)]*  
+   A) Data structure  
+   B) Data flows  
+   C) Data store  
+   D) None
+
+24. **Which of the following terms refers to the degree to which data in a database system are accurate and correct?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 250 (ET: N/A)]*  
+   A) Data integrity  
+   B) Data security  
+   C) Data validity  
+   D) None of the above
+
+25. **The following are functions of a DBMS except ________** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 251 (ET: N/A)]*  
+   A) creating and processing forms  
+   B) creating databases  
+   C) processing data  
+   D) administrating databases
+
+26. **Whis is a relational databased management system (RDBMS)?** *[BPSC AP/AME 29-10-2026]*  
+   ক) MySQL  
+   খ) Python  
+   গ) Java  
+   ঘ) Linux
+
+27. **Which technique distributes database data across multiple nodes?** *[Assistant Maintenance Engineer 28-11-2026]*  
+   A) Normalization  
+   B) Caching  
+   C) Sharding  
+   D) Indexing
+
+28. **RDBMS stands for------** *[SBI-2008 nipu bhai mcq 324]*  
+   (a) Relational Database Management System  
+   (b) Rational Development of Bank Management Software  
+   (c) Regulation of Database & Management Structure  
+   (d) None of this
+
+29. **What is the primary difference between a file system and a DBMS in terms of data organization?** *[nipu bhai mcq 324]*  
+   (a) File systems primarily manage data in a hierarchical structure of files and directories, while DBMSs manage structured data with defined relationships.  
+   (b) File systems offer advanced querying capabilities, while DBMSs are limited to simple file retrieval.  
+   (c) DBMSs focus solely on storing images and multimedia, while file systems handle text files.  
+   (d) File systems provide robust data security features, which are absent in DBMSs.
+
+30. **Redundancy is dangerous as it is a potential threat to data** *[nipu bhai mcq 324]*  
+   (a) Integrity  
+   (b) Consistency  
+   (c) Sufficiency  
+   (d) Both (a) and (b) above
+
+31. **Controlling redundancy in a database management system helps to** *[nipu bhai mcq 325]*  
+   (a) Avoid duplication of effort.  
+   (b) Avoid unnecessary wastage of storage space  
+   (c) Avoid inconsistence among data.  
+   (d) All of the above
+
+32. **Which of the following is not usually part of the responsibilities of a database administrator?** *[nipu bhai mcq 325]*  
+   (a) Approving structural changes to the database.  
+   (b) Designing data entry screens.  
+   (c) Ensuring that an adequate back-up regime is in place.  
+   (d) Issuing accounts to users and monitoring the performance of the system.
+
+33. **A specific example where physical data independence would not hold is** *[nipu bhai mcq 325]*  
+   (a) When data file is changed from an unordered file to a sorted file.  
+   (b) When an additional access structure, (example, an index) is created for a relation.  
+   (c) When DBA decides to store the data in a B tree.  
+   (d) When the user writes an application program to join tables.
+
+34. **Data Independency in DBMS is known as** *[nipu bhai mcq 325]*  
+   (a) Data modeling  
+   (b) Data hiding  
+   (c) Data capturing  
+   (d) Data consistency
+
+35. **The database environment has all of the following components except** *[nipu bhai mcq 325]*  
+   (a) Users  
+   (b) Separate files  
+   (c) Database  
+   (d) Database administration
+
+36. **The way a particular application views the data from the database that the application uses is a** *[nipu bhai mcq 325]*  
+   (a) Module  
+   (b) Relational  
+   (c) Schema  
+   (d) Subschema
+
+37. **A data dictionary doesn't provide information about** *[nipu bhai mcq 325]*  
+   (a) Where data is located  
+   (b) The size of the disk storage disk  
+   (c) Who owns or is responsible for the data.  
+   (d) How the data is used.
+
+38. **The database administrator is, in effect, the coordinator between the — and the —** *[nipu bhai mcq 325]*  
+   (a) DBMS; database  
+   (b) Application program; database  
+   (c) Database; users  
+   (d) Application programs; users
+
+39. **Which of the following is not an advantage of the database approach?** *[nipu bhai mcq 326]*  
+   (a) Elimination of the data redundancy  
+   (b) Ability to associate related data  
+   (c) Increased security  
+   (d) All of the above are advantages
+
+40. **What does the data dictionary identify?** *[nipu bhai mcq 326]*  
+   (a) Field names  
+   (b) Field types  
+   (c) Field formates  
+   (d) All of the above
+
+41. **Which is one function of a database management system (DBMS)?** *[nipu bhai mcq 326]*  
+   (a) Ensuring usability  
+   (b) Identifying what a user needs  
+   (c) Deciding what to do with legacy systems  
+   (d) Preventing errors arising, while enabling multiple, simultaneous users
+
+42. **Which of the following best describes the internal level of the ANSI/SPARC three level architecture?** *[nipu bhai mcq 326]*  
+   (a) The internal level is concerned with the layout of records and their locations within disk blocks.  
+   (b) The internal level is concerned with the data as seen by individuals internal to the enterprise.  
+   (c) The internal level is concerned with the users view of the data.  
+   (d) The internal level provides a conceptual view of the data structure.
+
+43. **Manager's salary details are hidden from the employee. This is** *[nipu bhai mcq 330]*  
+   (a) Conceptual level data hiding  
+   (b) Physical level data hiding  
+   (c) External level data hiding  
+   (d) None of the above
+
+### File Processing & Data Organization (6)
+
+1. **In user facilities, copying of all records onto a main store from permanent store is considered as-** *[Probashi Kallyan Bank Programmer: 2019 compact it 209 (ET: AUST)]*  
+   A) delete file  
+   B) rename file  
+   C) save file  
+   D) load file
+
+2. **If master and transaction file have keys in same order, then it takes____** *[Probashi Kallyan Bank Programmer: 2019 compact it 209 (ET: AUST)]*  
+   A) less time  
+   B) more time  
+   C) many hours  
+   D) many days
+
+3. **File used to update information in computer's master file is classified as** *[Probashi Kallyan Bank Programmer: 2019 compact it 210 (ET: AUST)]*  
+   A) transaction file  
+   B) direct file  
+   C) order file  
+   D) sequence file
+
+4. **Interleaving of records to form one file containing all records is classified as ____.** *[Probashi Kallyan Bank Programmer: 2019 compact it 212 (ET: AUST)]*  
+   A) merging  
+   B) finding  
+   C) file learning  
+   D) searching
+
+5. **Set of numbers used to check all groups record within limits of data is classified as-** *[Probashi Kallyan Bank Programmer: 2019 compact it 213 (ET: AUST)]*  
+   A) variable check  
+   B) decimal check  
+   C) type check  
+   D) range check
+
+6. **Process of converting data or information in the form of which is readily available for processing is called-** *[Probashi Kallyan Bank Programmer: 2019 compact it 214 (ET: AUST)]*  
+   A) encoding  
+   B) decoding  
+   C) translating  
+   D) data organization
+
+### Off-topic / Misplaced (3)
+
+1. **The ________ format is usually used to store data.** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 260 (ET: N/A)]*  
+   A) BCD  
+   B) Decimal  
+   C) Hexadecimal  
+   D) Octal
+
+2. **From where the data is captured in the SQL Server Database?** *[Pubali Bank Limited Officer (IT) 2012 compact it 268 (ET: N/A)]*  
+   a. Automatic call decider  
+   b. Automation call distributor  
+   c. Automatic call distributor  
+   d. Automatic historical data
+
+3. **What is the purpose of data logger?** *[Pubali Bank Limited Officer (IT) 2012 compact it 268 (ET: N/A)]*  
+   a. keeps historical data  
+   b. keeps all the data for delivery purpose  
+   c. keeps the code for the tracking  
+   d. keeps automatic call distribution
 
 ## Model Test: BB AD (ICT) Exam Two — Database Management (40)
 
@@ -664,228 +1005,7 @@
    (c) NUMERIC  
    (d) VARCHAR
 
-## DBMS Concepts & Architecture (36)
-
-### DBMS Concepts, Architecture & Administration (27)
-
-1. **Data about data is called-** *[Combined Bank Officer (IT) 04.10.2024 compact it 16 (ET: BIBM)]*  
-   (a) Data dictionary  
-   (b) Data bank  
-   (c) Meta Data  
-   (d) Warehouse
-
-2. **Which level of abstraction specifies the data and relationships between data?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
-   **Ans:** Conceptual Level (Logical Level)
-
-3. **Which of the following is not a function of a database administrator?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 131 (ET: N/A)]*  
-   a) Database the design  
-   b) Backing up the database  
-   c) Query processing  
-   d) User coordination
-
-4. **Assume that you want to improve database performance and willing to see the amount of swap space. Which command you can use in LINUX OS environment?** *[Sonali and Janata Bank Assistant Database Administrator 25.09.2021 compact it 111 (ET: N/A)]*  
-   a) Lsps -a  
-   b) Swapinfo -m  
-   c) Swapon -s  
-   d) Swap -l and Swap -s
-
-5. **In oracle to change the DB_Block_size parameter, you need to-** *[Sonali and Janata Bank Assistant Database Administrator 25.09.2021 compact it 111 (ET: N/A)]*  
-   a) Re-create the database  
-   b) Alter the database  
-   c) Move database to temporary  
-   d) Update the table types of the database
-
-6. **Which of the following controls the execution of application program and UI in two tier client/server architecture?** *[Sonali and Janata Bank Assistant Database Administrator 25.09.2021 compact it 111 (ET: N/A)]*  
-   a) Modulation side  
-   b) Server side  
-   c) Host side  
-   d) None of the above
-
-7. **LGWR process writes information into-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 112 (ET: N/A)]*  
-   a) Database files  
-   b) Control Files  
-   c) Redo log Files  
-   d) All of the above
-
-8. **Data integrity problems in a DBMS is caused due to-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 114 (ET: N/A)]*  
-   a) Missing Data  
-   b) Data inconsistency  
-   c) Data Redundancy  
-   d) Security constraints
-
-9. **A collection of conceptual tools for describing data, data relationships, data semantics, and consistency constraints, is known as-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 114 (ET: N/A)]*  
-   a) Data organization  
-   b) Data Binding  
-   c) Data schemas  
-   d) Data models
-
-10. **Which is the oracle component that contains the memory structures and background process?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 117 (ET: N/A)]*  
-   a) Instance  
-   b) Server  
-   c) SGA  
-   d) Database files
-
-11. **The three different application logic components are which of the following?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 117 (ET: N/A)]*  
-   a) Presentation, Client, and Storage  
-   b) Presentation, Client, and Processing  
-   c) Presentation, Processing, and Storage  
-   d) Presentation, Processing, and Network
-
-12. **Of the functions provided by a DBMS. Which of the following is a means for achieving protection for data confidentiality?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 117 (ET: N/A)]*  
-   a) Checking referential constraints when the data is updated  
-   b) Managing a transaction that combines a series of processes as a logical Unit.  
-   c) Managing the data access rights of users.  
-   d) Placing an exclusive lock on the data before it is updated
-
-13. **Oracle materialized views or SNAPSHOTS is used-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 118 (ET: N/A)]*  
-   a) Hiding data from users  
-   b) Dynamic data replication  
-   c) Table Space Reduction  
-   d) Data Abstraction
-
-14. **A distributed database has which of the following advantages over a centralized database?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 118 (ET: N/A)]*  
-   a) Software cost  
-   b) Software complexity  
-   c) Slow Response  
-   d) Modular growth
-
-15. **In Oracle DBMS, LGWR process is a-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 100 (ET: N/A)]*  
-   (a) Foreground Process  
-   (b) Background Process  
-   (c) High Priority Process  
-   (d) Batch Process
-
-16. **Which one of the following is a No-SQL Database?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 103 (ET: N/A)]*  
-   (a) MongoDB  
-   (b) CasperDB  
-   (c) ZBase  
-   (d) All of the above
-
-17. **Which one of the following statements is true with respect to a Database Management System?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 104 (ET: N/A)]*  
-   (a) Super key and candidate keys are similar  
-   (b) Candidate keys and Unique Keys are similar  
-   (c) Unique Keys and Primary Keys are similar  
-   (d) Candidate keys and Primary keys are similar
-
-18. **The collection of information stored in the database at a particular moment is called-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 165 (ET: N/A)]*  
-   a) Schema  
-   b) Instance  
-   c) Relation  
-   d) Record
-
-19. **Running the given task in less time by increasing the degree of parallelism in DBMS is called ________.** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 174 (ET: N/A)]*  
-   a) scale up  
-   b) roll up  
-   c) speedup  
-   d) Data Warehouse
-
-20. **Which of the following term refers to the degree to which data in a database system are accurate and correct?** *[Probashi Kallyan Bank Assistant Programmer: 2019 compact it 217 (ET: AUST)]*  
-   A) Data integrity  
-   B) Data security  
-   C) Data Validity  
-   D) None of these
-
-21. **Which one is an example of DBMS?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
-   A. MS word  
-   B. MS Excel  
-   C. C++  
-   D. MS Access
-
-22. **In the hypermedia database, information bits are stored in the form of:** *[BPSC Assistant Maintenance Engineer 2019 compact it 193 (ET: N/A)]*  
-   (a) Cubes  
-   (b) Nodes  
-   (c) Signals  
-   (d) Symbols
-
-23. **Data directory contains detail of-** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 250 (ET: N/A)]*  
-   A) Data structure  
-   B) Data flows  
-   C) Data store  
-   D) None
-
-24. **Which of the following terms refers to the degree to which data in a database system are accurate and correct?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 250 (ET: N/A)]*  
-   A) Data integrity  
-   B) Data security  
-   C) Data validity  
-   D) None of the above
-
-25. **The following are functions of a DBMS except ________** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 251 (ET: N/A)]*  
-   A) creating and processing forms  
-   B) creating databases  
-   C) processing data  
-   D) administrating databases
-
-26. **Whis is a relational databased management system (RDBMS)?** *[BPSC AP/AME 29-10-2026]*  
-   ক) MySQL  
-   খ) Python  
-   গ) Java  
-   ঘ) Linux
-
-27. **Which technique distributes database data across multiple nodes?** *[Assistant Maintenance Engineer 28-11-2026]*  
-   A) Normalization  
-   B) Caching  
-   C) Sharding  
-   D) Indexing
-
-### File Processing & Data Organization (6)
-
-1. **In user facilities, copying of all records onto a main store from permanent store is considered as-** *[Probashi Kallyan Bank Programmer: 2019 compact it 209 (ET: AUST)]*  
-   A) delete file  
-   B) rename file  
-   C) save file  
-   D) load file
-
-2. **If master and transaction file have keys in same order, then it takes____** *[Probashi Kallyan Bank Programmer: 2019 compact it 209 (ET: AUST)]*  
-   A) less time  
-   B) more time  
-   C) many hours  
-   D) many days
-
-3. **File used to update information in computer's master file is classified as** *[Probashi Kallyan Bank Programmer: 2019 compact it 210 (ET: AUST)]*  
-   A) transaction file  
-   B) direct file  
-   C) order file  
-   D) sequence file
-
-4. **Interleaving of records to form one file containing all records is classified as ____.** *[Probashi Kallyan Bank Programmer: 2019 compact it 212 (ET: AUST)]*  
-   A) merging  
-   B) finding  
-   C) file learning  
-   D) searching
-
-5. **Set of numbers used to check all groups record within limits of data is classified as-** *[Probashi Kallyan Bank Programmer: 2019 compact it 213 (ET: AUST)]*  
-   A) variable check  
-   B) decimal check  
-   C) type check  
-   D) range check
-
-6. **Process of converting data or information in the form of which is readily available for processing is called-** *[Probashi Kallyan Bank Programmer: 2019 compact it 214 (ET: AUST)]*  
-   A) encoding  
-   B) decoding  
-   C) translating  
-   D) data organization
-
-### Off-topic / Misplaced (3)
-
-1. **The ________ format is usually used to store data.** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 260 (ET: N/A)]*  
-   A) BCD  
-   B) Decimal  
-   C) Hexadecimal  
-   D) Octal
-
-2. **From where the data is captured in the SQL Server Database?** *[Pubali Bank Limited Officer (IT) 2012 compact it 268 (ET: N/A)]*  
-   a. Automatic call decider  
-   b. Automation call distributor  
-   c. Automatic call distributor  
-   d. Automatic historical data
-
-3. **What is the purpose of data logger?** *[Pubali Bank Limited Officer (IT) 2012 compact it 268 (ET: N/A)]*  
-   a. keeps historical data  
-   b. keeps all the data for delivery purpose  
-   c. keeps the code for the tracking  
-   d. keeps automatic call distribution
-
-## Normalization (17)
+## Normalization (34)
 
 1. **Which normal form is considered adequate for normal relational database design?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
    a) 2NF  
@@ -986,6 +1106,552 @@
    গ) Indexing mechanism  
    ঘ) Hashing
 
+18. **Which normal form is used to remove partial dependency?** *[SO-IT-2026 nipu bhai mcq 340]*  
+   (a) First Normal Form (1NF)  
+   (b) Second Normal Form (2NF)  
+   (c) Third Normal Form (3NF)  
+   (d) Boyce-Codd Normal Form (BCNF)
+
+19. **Which normal form is considered adequate for relational database design?** *[nipu bhai mcq 340]*  
+   (a) 2 NF  
+   (b) 3 NF  
+   (c) 4NF  
+   (d) BCNF
+
+20. **By normalizing relations or sets of relations, one minimizes ____.** *[nipu bhai mcq 340]*  
+   (a) Data  
+   (b) Fields  
+   (c) Redundancy  
+   (d) Database
+
+21. **When a relation is in 2NF and there is ____, it is in 3NF.** *[nipu bhai mcq 340]*  
+   (a) Transitive Dependency  
+   (b) No Transition Dependency  
+   (c) Relational Dependency  
+   (d) No Relational Dependency
+
+22. **What is TRUE about the First Normal Form (1NF)?** *[nipu bhai mcq 340]*  
+   (a) If a relation contains an atomic value, it will be 1NF.  
+   (b) A table attribute cannot contain more than one value, according to this rule.  
+   (c) A single-valued attribute can only be stored in it.  
+   (d) All of the above
+
+23. **What is TRUE about the Second Normal Form (2NF)?** *[nipu bhai mcq 340]*  
+   (a) Relational must belong to 1NF in the 2NF.  
+   (b) All attributes other than the primary key are fully functional in the second normal form  
+   (c) Both A and B  
+   (d) None of the above
+
+24. **What is TRUE about the Third Normal Form (3NF)?** *[nipu bhai mcq 340]*  
+   (a) When a relation is in 2NF and does not contain transitive partial dependencies, it will be in 3NF.  
+   (b) Data duplication is reduced by using 3NF.  
+   (c) It helps maintain the integrity of the data.  
+   (d) All of the above
+
+25. **If every non key attribute is functionally dependent on the primary key, then the relation will be in** *[nipu bhai mcq 341]*  
+   (a) First normal form  
+   (b) Second normal form.  
+   (c) Third normal form  
+   (d) Fourth normal form
+
+26. **Given the functional dependencies: X → W, X → Y, Y → Z and Z → PQ. Which of the following does not hold good?** *[nipu bhai mcq 341]*  
+   (a) X→ Z  
+   (b) W → Z  
+   (c) X → WY  
+   (d) None of these
+
+27. **For a database relation A(a, b, c, d) where the domains of a, b, c and d include only atomic values, only the following functional dependencies and those that can be inferred from them hold. a → c, b → d. The relation is in** *[nipu bhai mcq 341]*  
+   (a) First normal form but not in second normal form  
+   (b) Second normal form but not in third normal form  
+   (c) Third normal form.  
+   (d) None of the above
+
+28. **Third normal form is inadequate in situations where the relation** *[nipu bhai mcq 341]*  
+   (a) Has multiple candidate keys  
+   (b) Has candidate keys that are composite  
+   (c) Has overlapped candidate keys  
+   (d) All of the above
+
+29. **If a relation scheme is in BCNF, then it is also in** *[nipu bhai mcq 342]*  
+   (a) First normal form  
+   (b) Second normal form  
+   (c) Third normal form  
+   (d) All of the above
+
+30. **For relation R(A, B, C, D, E, F) the set of FD's are [A → BC, B → CD, C → DE, D → EF, E → FA] What is the candidate key for R?** *[nipu bhai mcq 342]*  
+   (a) A  
+   (b) C  
+   (c) D  
+   (d) F
+
+31. **A set of FDs is given for a relation R(A, B, C, D, E, F, G): (A → B, BC → DE, AEF → G). What is the closure of {A, C}+ under this set?** *[nipu bhai mcq 342]*  
+   (a) A, B, C  
+   (b) A, B, C, D  
+   (c) A, B, C, D, E, F  
+   (d) A, B, C, D, E
+
+32. **Relation R has attributes A, B, C, D, E, F, G, H, I, J and satisfies FD's: ABD → E, C → J, AB → G, CI → I, B → F, G → HI. Find candidate key** *[nipu bhai mcq 343]*  
+   (a) A, B, C. I  
+   (b) A, B, C, D, G  
+   (c) A, B, C, D, E  
+   (d) A, B, C, D
+
+33. **Consider the relation R with four attributes A, B, C and D the functional dependencies {(A, B) → (C, D) and C → D}. Which of the following statements is/are correct?** *[nipu bhai mcq 343]*  
+   (a) C is key for relation R  
+   (b) R is in 3 NF  
+   (c) Functional dependency C → D violates 3 NF  
+   (d) R is in BCNF
+
+34. **Consider a relation schema R= (A, B, C, D, E, F, G, H, I) on which the following functional dependency hold (ABD → E, AB → G, B → F, C → J, CJ → I. G → H) then what are the candidate keys of R?** *[nipu bhai mcq 343]*  
+   (a) A, B, C, D  
+   (b) A, B, G, F  
+   (c) A, B, C, I  
+   (d) A, B, C
+
+## Keys in DBMS (27)
+
+### Keys, Constraints & Uniqueness (25)
+
+1. **The key selected from the sets of candidate keys by database design is called ______ key:** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
+   (ক) Candidate  
+   (খ) Primary  
+   (গ) Super  
+   (ঘ) Foreign
+
+2. **Which of the following types of table constraints prevents the entry of duplicate rows?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 58 (ET: N/A)]*  
+   (ক) Foreign keys  
+   (খ) Primary keys  
+   (গ) Unique keys  
+   (ঘ) Candidate keys
+
+3. **Referential integrity in a DBMS is a form of-** *[Sonali and Janata Bank Assistant Database Administrator 25.09.2021 compact it 111 (ET: N/A)]*  
+   a) Foreign key  
+   b) Primary key  
+   c) Assertion  
+   d) Referential constraint
+
+4. **Needing to assess the validity of assumed referential integrity constraints on foreign keys is a(n) _________ of normalization.** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 113 (ET: N/A)]*  
+   a) advantage  
+   b) disadvantage  
+   c) either an advantage or disadvantage  
+   d) neither an advantage nor disadvantage
+
+5. **The maximum number of super keys for the relation schema R (E, F, G, H) with E as the key is-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 118 (ET: N/A)]*  
+   a) 5  
+   b) 6  
+   c) 7  
+   d) 8
+
+6. **Which of the following is a group of one or more attributes that uniquely identifies a row?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 234 (ET: N/A)]*  
+   A) Key  
+   B) Determinant  
+   C) Tuple  
+   D) Relation
+
+7. **For every relationship, how many possible sets of minimum cardinalities are there?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 235 (ET: N/A)]*  
+   A) Two  
+   B) Three  
+   C) Four  
+   D) Six
+
+8. **A primary key must also be-** *[Combined Bank Senior Officer (IT) 2018 compact it 223 (ET: DU)]*  
+   A) Foreign key  
+   B) Unique  
+   C) Identical  
+   D) Case sensitive
+
+9. **The subset of super key is a candidate key under what condition?** *[Combined 3 Bank Assistant Programmer 2018 compact it 231 (ET: N/A)]*  
+   A) No proper subset is a super key  
+   B) All subsets are super keys  
+   C) Subset is a super key  
+   D) Each subset is a super key
+
+10. **In airline reservation system, the entities are date, flight number, place of departure, destination, type of plane and seats available. The primary key is** *[nipu bhai mcq 330]*  
+   (a) Flight number  
+   (b) Flight number + place of departure  
+   (c) Flight number + date  
+   (d) Flight number + destination
+
+11. **What is TRUE about Keys?** *[nipu bhai mcq 330]*  
+   (a) Relational databases rely heavily on keys  
+   (b) Any row or record in the table can be uniquely identified with this field  
+   (c) Relationships between tables can also be established using it  
+   (d) All of the above
+
+12. **Which one is used to uniquely identify a record in a database table?** *[SO-IT-2026 nipu bhai mcq 332]*  
+   (a) Foreign Key  
+   (b) Primary Key  
+   (c) Candidate Key  
+   (d) Composite Key
+
+13. **What is TRUE about the Candidate key?** *[nipu bhai mcq 332]*  
+   (a) Candidate keys are considered for all attributes except the primary key  
+   (b) Both the candidate keys and the primary key are equally strong  
+   (c) Both A and B  
+   (d) None of the above
+
+14. **কোনটি দিয়ে Database Table এ uniqueness নিশ্চিত করা হয়?** *[BPSC-ANE-2019, BPSC-AP-2020 nipu bhai mcq 332]*  
+   (a) Primary Key  
+   (b) Foreign Key  
+   (c) Entity  
+   (d) Relation
+
+15. **Choose the correct statements:** *[nipu bhai mcq 332]*  
+   (a) An alternate key is a candidate key that is not a primary key.  
+   (b) An alternate key is a primary key that is not a candidate key.  
+   (c) An alternate key is a candidate key that is also a primary key.  
+   (d) None of the above
+
+16. **An attribute of the table matching the primary key of another table, is called as** *[nipu bhai mcq 333]*  
+   (a) Foreign key  
+   (b) Secondary key  
+   (c) Candidate key  
+   (d) Composite key
+
+17. **The employee salary should not be greater than 2000. This is** *[nipu bhai mcq 333]*  
+   (a) Integrity constraint  
+   (b) Referential constraint  
+   (c) Over-defined constraint  
+   (d) Feasible constraint
+
+18. **A super key is defined as a set of attributes that** *[nipu bhai mcq 333]*  
+   (a) uniquely identifies a tuple and has no redundant attribute  
+   (b) uniquely identifies a tuple but may contain extra attributes  
+   (c) is chosen by the DBA only  
+   (d) is always minimal
+
+19. **Which of the following is a minimal super key?** *[nipu bhai mcq 333]*  
+   (a) Super key  
+   (b) Foreign key  
+   (c) Candidate key  
+   (d) Composite key
+
+20. **If a relation has more than one candidate key, then** *[nipu bhai mcq 333]*  
+   (a) all are primary keys  
+   (b) one is chosen as primary key and others are alternate keys  
+   (c) none can be primary key  
+   (d) all are foreign keys
+
+21. **Select the correct statement from the following on referential integrity.** *[nipu bhai mcq 337]*  
+   (a) Referential integrity constraints check whether the primary key values are unique.  
+   (b) Referential integrity constraints are specified between two relations in a schema.  
+   (c) Referential integrity constraints check whether an attribute value lies in the given range.  
+   (d) Referential integrity constraints are specified between entities having recursive relationships
+
+22. **Consider the following statements 1. An entity integrity constraint states that no primary key value can be null 2. A referential integrity constraint is specified between two relations 3. A foreign key cannot be used to refer to its own relation. Identify which of the above statements is/are correct?** *[nipu bhai mcq 338]*  
+   (a) Only 1  
+   (b) Only 2  
+   (c) Only 2 and 3  
+   (d) Only 1 and 2
+
+23. **Which of the following statements concerning relational database is true?** *[nipu bhai mcq 338]*  
+   (a) A foreign key field may be null.  
+   (b) A primary key field may be null.  
+   (c) All relations must be in at least third normal form  
+   (d) The primary key fields of a relation must be adjacent
+
+24. **Consider the entity relationship which consists of two entity sets, customer and loan, related through a binary relationship set borrower. A directed line(->) from the relationship set borrower to the entity set loan specified that borrower is either a______ or ______ relationship.** *[nipu bhai mcq 338]*  
+   (a) One to one, many to one  
+   (b) many to many, one to many  
+   (c) Many to many, one to one  
+   (d) One to One, Many to Many
+
+25. **If a system can enforce referential integrity, then this ensures that** *[nipu bhai mcq 338]*  
+   (a) A record can never contain a null value for a foreign key attribute.  
+   (b) A non-null foreign key attribute always refers to another record.  
+   (c) A foreign key attributes in a record always refers to another record which contains nulls.  
+   (d) A foreign key attribute in a record always refers to another record which does not contain nulls.
+
+### Off-topic / Misplaced (2)
+
+1. **What represents a row in a relational database?** *[Combined Bank Senior Officer (IT) 2018 compact it 224 (ET: DU)]*  
+   A) variable  
+   B) tuple  
+   C) entity  
+   D) field
+
+2. **With SQL how can you insert "Olsen" as the "LastName" in the "Persons" table?** *[Bangladesh Bank Assistant Programmer 2011 compact it 273 (ET: N/A)]*  
+   a. INSERT INTO Persons(LastName) VALUES('Olsen')  
+   b. INSERT INTO Persons (Olsen) VALUES('LastName')  
+   c. INSERT INTO Person ('Olsen') INTO LastName  
+   d. INSERT INTO Persons (LastName= 'Olsen')
+
+## ER Diagram & Data Modeling (25)
+
+1. **Let E1 and E2 be two entities in an E/R diagram with simple single-valued attributes. R1 and R2 are two relationships between E1 and E2, where R1 is one-to-many and R2 is many-to-many. R1 and R2 do not have any attributes of their own. What is the minimum number of tables required to represent this situation in the relational model?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 112 (ET: N/A)]*  
+   a) 2  
+   b) 3  
+   c) 4  
+   d) 5
+
+2. **Which of the following is an appropriate description of the mapping between the relational model and relational database as its implementations?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 114 (ET: N/A)]*  
+   a) A domain is mapped to a character type or a character string type.  
+   b) A relation is mapped to a table  
+   c) Attributes and columns are ordered from left to right  
+   d) Neither tuples nor rows have duplicates
+
+3. **What is the min and max number of tables required to convert an ER diagram with 2 entities and 1 relationship between them with partial participation constraints of both entities?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 105 (ET: N/A)]*  
+   (a) Min 1 and max 2  
+   (b) Min 1 and max 3  
+   (c) Min 2 and max 3  
+   (d) Min 2 and max 2
+
+4. **Consider an Entity-relationship from entity set E1 to entity set E2. If E1 and E2 participate totally in R and cardinality of E1 is greater that the cardinality of E2. Which of the following is true about R?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 90 (ET: N/A)]*  
+   a. Every entity in E1 is associated with exactly one entity in E2  
+   b. Some entity in E1 is associated with more than one entity in E2  
+   c. Every entity in E2 is associated with exactly one entity in E1  
+   d. Every entity in E2 is associated with at most one entity in E1
+
+5. **A relationship is given below in an ER diagram How many tables can be created (preferred) from below diagram?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 165 (ET: N/A)]*
+   ```
+   +------------+               +-----------+
+   | instructor |               |  student  |
+   +------------+               +-----------+
+   | ID         |  /---------\  | ID        |
+   | name       |--< advisor >--| name      |
+   | salary     |  \---------/  | tot_cred  |
+   +------------+               +-----------+
+   ```
+   a) No definite numbers  
+   b) Two  
+   c) Three  
+   d) Two or Three
+
+6. **A relationship is given below in an ER diagram. How many tables can be created (preferred) from below diagram?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 184 (ET: N/A)]*
+   ```
+   +------------+               +------------+
+   | instructor |               |   student  |
+   +------------+   +---------+ +------------+
+   | ID         |<--| advisor | | ID         |
+   | name       |   +---------+ | name       |
+   | salary     |               | tot_cred   |
+   +------------+               +------------+
+   ```
+   a) One  
+   b) Two  
+   c) Three  
+   d) No definite numbers
+
+7. **Consider an Entity-relationship (ER) model where R is defined as a many-to-one relationship from entity set E1 to entity set E2. If E1 and E2 participate totally in R and cardinality of E1 is greater than the cardinality of E2, which of the following is true about R?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 184 (ET: N/A)]*  
+   a) Every entity in E1 is associated with exactly one entity in E2  
+   b) Some entity in E1 is associated with more than one entity in E2  
+   c) Every entity in E2 is associated with exactly one entity in E1  
+   d) Every entity in E2 is associated with at most one entity on E1
+
+8. **A relationship is given below in an ER diagram. How many tables can be created (preferred) from below diagram?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 149 (ET: DU)]*  
+   a) Two  
+   b) Three  
+   c) Two or Three  
+   d) No definite numbers
+
+9. **In an Entity-Relationship diagram many-to-many relationship corresponds to a -- in actual database.** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 258 (ET: N/A)]*  
+   A) Table  
+   B) field  
+   C) row  
+   D) primary key
+
+10. **A data model is a collection of conceptual tools for describing** *[nipu bhai mcq 329]*  
+   (a) Data and data relationships.  
+   (b) Data semantics and consistency constraints.  
+   (c) Data, data relationship, data semantics and consistency constraints.  
+   (d) None of the above
+
+11. **Choose the incorrect statements: 1. In network model, data is represented by a collection of records, and relationship among data are represented by links. 2. In hierarchical model, data and relationships among data are represented by records and links respectively. 3. In hierarchical model, the records are organized as a collection of arbitrary graphs. 4. In network model, the records are organized as a collection of trees.** *[nipu bhai mcq 329]*  
+   (a) 1 and 3 only  
+   (b) 2 and 3 only  
+   (c) 3 and 4 only  
+   (d) All are correct
+
+12. **Choose the correct statement:** *[nipu bhai mcq 329]*  
+   (a) Network models are complicated by physical keys, but the relational model is faster because it uses logical keys.  
+   (b) Network models are complicated by logical keys, but the relational model is faster because it uses physical keys.  
+   (c) Network model are complicated by logical keys, but the relational model is slower because it uses physical keys.  
+   (d) Network model are complicated by physical keys, but the relational model is slower because it uses logical keys.
+
+13. **In an ER diagram, a rectangle represents:** *[Com. Ofc-IT-2026 nipu bhai mcq 335]*  
+   (a) Relationship  
+   (b) Attribute  
+   (c) Entity  
+   (d) Primary Key
+
+14. **The data in the database at particular moment of time is called** *[nipu bhai mcq 335]*  
+   (a) Specialization  
+   (b) snapshot  
+   (c) intension  
+   (d) extension
+
+15. **E-R modeling technique is a** *[nipu bhai mcq 335]*  
+   (a) Top-down approach  
+   (b) Bottom-up approach  
+   (c) Left-right approach  
+   (d) Both top-down and bottom-up
+
+16. **In an E-R diagram ellipses represent** *[nipu bhai mcq 335]*  
+   (a) Entity sets  
+   (b) Relationship among entity sets  
+   (c) Attributes  
+   (d) Link between attributes and entity sets
+
+17. **Generally speaking, for a weak entity set to be meaningful it must be part of a** *[nipu bhai mcq 335]*  
+   (a) One-to-one relationship  
+   (b) One-to-many relationship  
+   (c) Many-to-many relationship  
+   (d) None of the above
+
+18. **Consider an entity set employee that records information about all the employees of a bank. We may have a relationship set works-for, that is modeled by ordered pair of employee entities. The employee set is then a ——.** *[nipu bhai mcq 336]*  
+   (a) Normal entity set  
+   (b) Recursive entity set  
+   (c) Multivalued entity set  
+   (d) None of the above
+
+19. **Which of the following statements is FALSE about weak entity set?** *[nipu bhai mcq 336]*  
+   (a) Weak entities can be deleted automatically when their strong entity is deleted.  
+   (b) Weak entity set avoids the data duplication and consequent possible inconsistencies caused by duplicating the key of the strong entity.  
+   (c) A weak entity set has no primary keys unless attributes of the strong entity set on which it depends are included  
+   (d) Tuples in a weak entity set are not partitioned according to their relationship with tuples in a strong entity set.
+
+20. **Consider the following Entity Relationship Diagram (ERD):** *[nipu bhai mcq 336]*  
+   Figure (ERD):
+   PERSON (attributes: Name, NID) --M-- QUALIFICATION (diamond; attribute: QualifiedDate) --N-- EXAM (attributes: ExamID, ExamName)
+   Which of the following possible relations will not hold if the above ERD is mapped into a relation model?
+
+   (a) Person (NID, Name)  
+   (b) Qualification (NID. ExamID. QualifiedDate)  
+   (c) Exam (ExamID. NID. ExamName)  
+   (d) Exam (ExamID, ExamName)
+
+21. **The following diagram represents the dependent entity from an Entity Relationship diagram:** *[nipu bhai mcq 337]*  
+   Figure (ERD):
+   DEPENDENT (double rectangle = weak entity) with attributes: Name (underlined), Gender, Birth Date, Address, Relationship, Age (dashed ellipse)
+   Select the characteristics which are represented by the above diagram.
+
+   (a) BirthDate is a derived attribute  
+   (b) Gender is an atomic attribute  
+   (c) Address is a multivalued attribute  
+   (d) Name is a key attribute
+
+22. **The attribute AGE is calculated from DATE_OF_BIRTH. The attribute AGE is** *[nipu bhai mcq 337]*  
+   (a) Single valued  
+   (b) Multi valued  
+   (c) Composite  
+   (d) Derived
+
+23. **Consider the entities 'hotel room', and 'person' with a many to many relationship 'loading' as shown below:** *[nipu bhai mcq 337]*  
+   Figure (ERD):
+   Hotel Room (rectangle) -- Lodging (diamond) -- Person (rectangle)
+   If we wish to store information about the rent payment to be made by person(s) occupying different hotel rooms, then this information should appear as an attribute of
+
+   (a) Person  
+   (b) Hotel Room  
+   (c) Lodging  
+   (d) None of the above
+
+24. **Entity set TRANSACTION has the attributes transaction number, date, amount. Entity set ACCOUNT has the attributes account number, customer name, balance. Which is the discriminator of the weak entity?** *[nipu bhai mcq 342]*  
+   (a) Account number  
+   (b) Transaction number  
+   (c) (Account number, date)  
+   (d) Date
+
+25. **Which is the primary key of the weak entity?** *[nipu bhai mcq 342]*  
+   (a) Account number  
+   (b) (Account number, transaction number)  
+   (c) (Account number, date)  
+   (d) (Transaction number, date)
+
+## Relational Model & Terminology (15)
+
+### Relational Model Fundamentals (14)
+
+1. **What is the degree of relation?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
+   **Ans:** a degree of relationship represents the number of entity types that are associated with a relationship.
+
+2. **Which one of the following is true for a tuple in a database?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 116 (ET: N/A)]*  
+   a) A tuple in a database represents a column  
+   b) A tuple in a database represents database schema.  
+   c) A tuple in a database represents a Record  
+   d) A tuple in a database represents a Database topology
+
+3. **In a table an attribute named interest is defined as follows,** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 165 (ET: N/A)]*  
+   When which one is the correct format for the interest columns?  
+   a) 65.2  
+   b) 7.2  
+   c) 19.02  
+   d) 1.03
+
+4. **Which one is not unary operator in relational algebra?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 157 (ET: N/A)]*  
+   A) Select  
+   B) Project  
+   C) Union  
+   D) Renames
+
+5. **Which one is an entity?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 157 (ET: N/A)]*  
+   A) Roll No.  
+   B) Student  
+   C) Passport No.  
+   D) Department ID
+
+6. **Flat file database is most useful for ________.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 163 (ET: N/A)]*  
+   A) Large scale users  
+   B) Banking  
+   C) Small-group situation.  
+   D) Chain stores
+
+7. **In database, a field is ________** *[BREB Assistant General Manager (IT) 2016 compact it 256 (ET: N/A)]*  
+   A) Label  
+   B) Category of Information  
+   C) Group of related records  
+   D) Table of information
+
+8. **The set of permitted values for each attribute is called its** *[nipu bhai mcq 329]*  
+   (a) Attribute set  
+   (b) Attribute range  
+   (c) Domain  
+   (d) Group
+
+9. **A______ in a table represents a relationship among a set of values.** *[nipu bhai mcq 330]*  
+   (a) Column  
+   (b) Key  
+   (c) Row  
+   (d) Entry
+
+10. **The term ______ is used to refer to a row.** *[nipu bhai mcq 330]*  
+   (a) Attribute  
+   (b) Tuple  
+   (c) Field  
+   (d) Instance
+
+11. **Database Management system (DBMS) comprise data in tabular form with rows and column. The rows are called -------- and columns are called--------** *[SBI-2008 nipu bhai mcq 330]*  
+   (a) Fields/Records  
+   (b) Records/Fields  
+   (c) Fields/Ranges  
+   (d) Records/Ranges
+
+12. **What represents a row in a relational database?** *[Combined SO(IT/ICT)-2018 nipu bhai mcq 330]*  
+   (a) Variable  
+   (b) tuple  
+   (c) entity  
+   (d) field
+
+13. **The column of a table is referred to as the** *[nipu bhai mcq 332]*  
+   (a) Tuple  
+   (b) Attribute  
+   (c) Entity  
+   (d) Degree
+
+14. **Relation C is the join of relation A and relation B on condition p. Which of the following statements must be true in all cases?** *[nipu bhai mcq 338]*  
+   (a) The cardinality of C is greater than the cardinality of A.  
+   (b) The arity of C is greater than the arity of A.  
+   (c) The cardinality of C is less than the cardinality of A.  
+   (d) None of the above
+
+### Off-topic / Misplaced (Networking/Hardware) (1)
+
+1. **Which one is TRUE for FIRD?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 158 (ET: N/A)]*  
+   A) Uses electromagnetic signal  
+   B) Uses laser beam  
+   C) Uses optical signal  
+   D) Uses infrared
+
 ## Transaction Management & ACID (14)
 
 ### ACID Properties & Transaction Control (13)
@@ -1073,78 +1739,6 @@
    c. ORDER BY  
    d. SORT BY
 
-## Keys in DBMS (11)
-
-### Keys, Constraints & Uniqueness (9)
-
-1. **The key selected from the sets of candidate keys by database design is called ______ key:** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
-   (ক) Candidate  
-   (খ) Primary  
-   (গ) Super  
-   (ঘ) Foreign
-
-2. **Which of the following types of table constraints prevents the entry of duplicate rows?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 58 (ET: N/A)]*  
-   (ক) Foreign keys  
-   (খ) Primary keys  
-   (গ) Unique keys  
-   (ঘ) Candidate keys
-
-3. **Referential integrity in a DBMS is a form of-** *[Sonali and Janata Bank Assistant Database Administrator 25.09.2021 compact it 111 (ET: N/A)]*  
-   a) Foreign key  
-   b) Primary key  
-   c) Assertion  
-   d) Referential constraint
-
-4. **Needing to assess the validity of assumed referential integrity constraints on foreign keys is a(n) _________ of normalization.** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 113 (ET: N/A)]*  
-   a) advantage  
-   b) disadvantage  
-   c) either an advantage or disadvantage  
-   d) neither an advantage nor disadvantage
-
-5. **The maximum number of super keys for the relation schema R (E, F, G, H) with E as the key is-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 118 (ET: N/A)]*  
-   a) 5  
-   b) 6  
-   c) 7  
-   d) 8
-
-6. **Which of the following is a group of one or more attributes that uniquely identifies a row?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 234 (ET: N/A)]*  
-   A) Key  
-   B) Determinant  
-   C) Tuple  
-   D) Relation
-
-7. **For every relationship, how many possible sets of minimum cardinalities are there?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 235 (ET: N/A)]*  
-   A) Two  
-   B) Three  
-   C) Four  
-   D) Six
-
-8. **A primary key must also be-** *[Combined Bank Senior Officer (IT) 2018 compact it 223 (ET: DU)]*  
-   A) Foreign key  
-   B) Unique  
-   C) Identical  
-   D) Case sensitive
-
-9. **The subset of super key is a candidate key under what condition?** *[Combined 3 Bank Assistant Programmer 2018 compact it 231 (ET: N/A)]*  
-   A) No proper subset is a super key  
-   B) All subsets are super keys  
-   C) Subset is a super key  
-   D) Each subset is a super key
-
-### Off-topic / Misplaced (2)
-
-1. **What represents a row in a relational database?** *[Combined Bank Senior Officer (IT) 2018 compact it 224 (ET: DU)]*  
-   A) variable  
-   B) tuple  
-   C) entity  
-   D) field
-
-2. **With SQL how can you insert "Olsen" as the "LastName" in the "Persons" table?** *[Bangladesh Bank Assistant Programmer 2011 compact it 273 (ET: N/A)]*  
-   a. INSERT INTO Persons(LastName) VALUES('Olsen')  
-   b. INSERT INTO Persons (Olsen) VALUES('LastName')  
-   c. INSERT INTO Person ('Olsen') INTO LastName  
-   d. INSERT INTO Persons (LastName= 'Olsen')
-
 ## Data Warehousing & Data Mining (9)
 
 1. **Where is data warehousing used?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 22 (ET: BIBM)]*  
@@ -1200,132 +1794,6 @@
    B) Harmful data  
    C) Highlighted data  
    D) Important data
-
-## ER Diagram & Data Modeling (9)
-
-1. **Let E1 and E2 be two entities in an E/R diagram with simple single-valued attributes. R1 and R2 are two relationships between E1 and E2, where R1 is one-to-many and R2 is many-to-many. R1 and R2 do not have any attributes of their own. What is the minimum number of tables required to represent this situation in the relational model?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 112 (ET: N/A)]*  
-   a) 2  
-   b) 3  
-   c) 4  
-   d) 5
-
-2. **Which of the following is an appropriate description of the mapping between the relational model and relational database as its implementations?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 114 (ET: N/A)]*  
-   a) A domain is mapped to a character type or a character string type.  
-   b) A relation is mapped to a table  
-   c) Attributes and columns are ordered from left to right  
-   d) Neither tuples nor rows have duplicates
-
-3. **What is the min and max number of tables required to convert an ER diagram with 2 entities and 1 relationship between them with partial participation constraints of both entities?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 105 (ET: N/A)]*  
-   (a) Min 1 and max 2  
-   (b) Min 1 and max 3  
-   (c) Min 2 and max 3  
-   (d) Min 2 and max 2
-
-4. **Consider an Entity-relationship from entity set E1 to entity set E2. If E1 and E2 participate totally in R and cardinality of E1 is greater that the cardinality of E2. Which of the following is true about R?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 90 (ET: N/A)]*  
-   a. Every entity in E1 is associated with exactly one entity in E2  
-   b. Some entity in E1 is associated with more than one entity in E2  
-   c. Every entity in E2 is associated with exactly one entity in E1  
-   d. Every entity in E2 is associated with at most one entity in E1
-
-5. **A relationship is given below in an ER diagram How many tables can be created (preferred) from below diagram?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 165 (ET: N/A)]*
-   ```
-   +------------+               +-----------+
-   | instructor |               |  student  |
-   +------------+               +-----------+
-   | ID         |  /---------\  | ID        |
-   | name       |--< advisor >--| name      |
-   | salary     |  \---------/  | tot_cred  |
-   +------------+               +-----------+
-   ```
-   a) No definite numbers  
-   b) Two  
-   c) Three  
-   d) Two or Three
-
-6. **A relationship is given below in an ER diagram. How many tables can be created (preferred) from below diagram?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 184 (ET: N/A)]*
-   ```
-   +------------+               +------------+
-   | instructor |               |   student  |
-   +------------+   +---------+ +------------+
-   | ID         |<--| advisor | | ID         |
-   | name       |   +---------+ | name       |
-   | salary     |               | tot_cred   |
-   +------------+               +------------+
-   ```
-   a) One  
-   b) Two  
-   c) Three  
-   d) No definite numbers
-
-7. **Consider an Entity-relationship (ER) model where R is defined as a many-to-one relationship from entity set E1 to entity set E2. If E1 and E2 participate totally in R and cardinality of E1 is greater than the cardinality of E2, which of the following is true about R?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 184 (ET: N/A)]*  
-   a) Every entity in E1 is associated with exactly one entity in E2  
-   b) Some entity in E1 is associated with more than one entity in E2  
-   c) Every entity in E2 is associated with exactly one entity in E1  
-   d) Every entity in E2 is associated with at most one entity on E1
-
-8. **A relationship is given below in an ER diagram. How many tables can be created (preferred) from below diagram?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 149 (ET: DU)]*  
-   a) Two  
-   b) Three  
-   c) Two or Three  
-   d) No definite numbers
-
-9. **In an Entity-Relationship diagram many-to-many relationship corresponds to a -- in actual database.** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 258 (ET: N/A)]*  
-   A) Table  
-   B) field  
-   C) row  
-   D) primary key
-
-## Relational Model & Terminology (8)
-
-### Relational Model Fundamentals (7)
-
-1. **What is the degree of relation?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
-   **Ans:** a degree of relationship represents the number of entity types that are associated with a relationship.
-
-2. **Which one of the following is true for a tuple in a database?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 116 (ET: N/A)]*  
-   a) A tuple in a database represents a column  
-   b) A tuple in a database represents database schema.  
-   c) A tuple in a database represents a Record  
-   d) A tuple in a database represents a Database topology
-
-3. **In a table an attribute named interest is defined as follows,** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 165 (ET: N/A)]*  
-   When which one is the correct format for the interest columns?  
-   a) 65.2  
-   b) 7.2  
-   c) 19.02  
-   d) 1.03
-
-4. **Which one is not unary operator in relational algebra?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 157 (ET: N/A)]*  
-   A) Select  
-   B) Project  
-   C) Union  
-   D) Renames
-
-5. **Which one is an entity?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 157 (ET: N/A)]*  
-   A) Roll No.  
-   B) Student  
-   C) Passport No.  
-   D) Department ID
-
-6. **Flat file database is most useful for ________.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 163 (ET: N/A)]*  
-   A) Large scale users  
-   B) Banking  
-   C) Small-group situation.  
-   D) Chain stores
-
-7. **In database, a field is ________** *[BREB Assistant General Manager (IT) 2016 compact it 256 (ET: N/A)]*  
-   A) Label  
-   B) Category of Information  
-   C) Group of related records  
-   D) Table of information
-
-### Off-topic / Misplaced (Networking/Hardware) (1)
-
-1. **Which one is TRUE for FIRD?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 158 (ET: N/A)]*  
-   A) Uses electromagnetic signal  
-   B) Uses laser beam  
-   C) Uses optical signal  
-   D) Uses infrared
 
 ## PL/SQL & Triggers (7)
 
@@ -1405,7 +1873,7 @@
    (c) Normalization eliminates duplicates  
    (d) Normalization increases duplicates
 
-## Indexing & Query Optimization (6)
+## Indexing & Query Optimization (7)
 
 1. **Which one make data access from a database faster?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xx (ET: DU)]*  
    (a) Indexing  
@@ -1455,6 +1923,12 @@
    b) Sequential file organization  
    c) Hashing file organization  
    d) Clustering file organization
+
+7. **Which one make data access from a database faster?** *[BB AD(ICT)-25 nipu bhai mcq 340]*  
+   (a) Indexing  
+   (b) Normalization  
+   (c) Denormalization  
+   (d) All of the above
 
 ## Database Connectivity (JDBC/ODBC) (5)
 

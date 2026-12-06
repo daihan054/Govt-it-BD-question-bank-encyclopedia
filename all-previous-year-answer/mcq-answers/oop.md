@@ -1,15 +1,15 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 222 questions
+**Table of Contents** — 7 subtopics · 236 questions
 
 | # | Subtopic | Questions |
 |---|---|---|
 | 1 | [Java Programming](#java-programming-75) | 75 |
-| 2 | [OOP Concepts & Principles](#oop-concepts--principles-39) | 39 |
-| 3 | [Polymorphism & Overloading](#polymorphism--overloading-34) | 34 |
-| 4 | [Inheritance](#inheritance-23) | 23 |
-| 5 | [Constructors & Destructors](#constructors--destructors-21) | 21 |
-| 6 | [Exception Handling](#exception-handling-15) | 15 |
-| 7 | [Encapsulation & Access Modifiers](#encapsulation--access-modifiers-15) | 15 |
+| 2 | [OOP Concepts & Principles](#oop-concepts--principles-45) | 45 |
+| 3 | [Polymorphism & Overloading](#polymorphism--overloading-35) | 35 |
+| 4 | [Inheritance](#inheritance-26) | 26 |
+| 5 | [Constructors & Destructors](#constructors--destructors-24) | 24 |
+| 6 | [Encapsulation & Access Modifiers](#encapsulation--access-modifiers-16) | 16 |
+| 7 | [Exception Handling](#exception-handling-15) | 15 |
 
 <!-- TOC END -->
 
@@ -718,7 +718,7 @@
 
    answer: b — equals()
 
-## OOP Concepts & Principles (39)
+## OOP Concepts & Principles (45)
 
 1. **Which of the following is not property of the Object Oriented Programming Concept?** *[NPCBL Executive Trainee (Software) 2023 compact it 38 (ET: N/A)]*  
    a) Encapsulation  
@@ -819,7 +819,7 @@
    answer: B — Only from its own class  
    explanation: Properties are normally declared private, so only the class's own methods can reach them directly; getters and setters expose them safely. 
 
-12. **When is the memory allocated for an object gets free?** *[nipu bhai mcq 76]*  
+12. **When is the memory allocated for an object gets free?** *[nipu bhai mcq 76], [nipu bhai mcq 320]*  
    (a) At termination of program  
    (b) When object goes out of scope  
    (c) When main function ends  
@@ -1038,7 +1038,61 @@
 
    answer: b — It becomes abstract
 
-## Polymorphism & Overloading (34)
+40. **What is the additional feature in classes that was not in structures?** *[nipu bhai mcq 319]*  
+   (a) Data members  
+   (b) Member functions  
+   (c) Static data allowed  
+   (d) Public access specifier
+
+   answer: b — Member functions  
+   explanation: Member functions are allowed inside a class but were not present in structure concept. Data members, static data and public access specifiers were present in structures too.
+
+41. **Which header file is required in C++ to use OOP?** *[nipu bhai mcq 319]*  
+   (a) iostream.h  
+   (b) stdio.h  
+   (c) stdlib.h  
+   (d) OOP can be used without using any header file
+
+   answer: d — OOP can be used without using any header file  
+   explanation: We need not include any specific header file to use OOP concept in C++, only specific functions used in code need their respective header files to be included or classes should be defined if needed.
+
+42. **What is the scope of a class nested inside another class?** *[nipu bhai mcq 319]*  
+   (a) Protected scope  
+   (b) Private scope  
+   (c) Global scope  
+   (d) Depends on access specifier and inheritance used
+
+   answer: d — Depends on access specifier and inheritance used  
+   explanation: It depends on the access specifier and the type of inheritance used with the class, because if the class is inherited then the nested class can be used by subclass too, provided it's not of private type.
+
+43. **Instance of which type of class can't be created?** *[nipu bhai mcq 319]*  
+   (a) Anonymous class  
+   (b) Nested class  
+   (c) Parent class  
+   (d) Abstract class
+
+   answer: d — Abstract class  
+   explanation: Instance of abstract class can't be created as it will not have any constructor of its own, hence while creating an instance of class, it can't initialize the object members. Actually the class inheriting the abstract class can have its instance because it will have implementation of all members.
+
+44. **On which specifier's data, does the size of a class's object depend?** *[nipu bhai mcq 320]*  
+   (a) All the data members are added  
+   (b) Only private members are added  
+   (c) Only public members are added  
+   (d) Only default data members are added
+
+   answer: a — All the data members are added  
+   explanation: All the data members are counted to calculate the size of an object of a class. The data member access specifier doesn't play any role here. Hence all the data size will be added.
+
+45. **Which among the following is not allowed for data member declaration?** *[nipu bhai mcq 320]*  
+   (a) int a;  
+   (b) static int a;  
+   (c) abstract a;  
+   (d) Boolean a;
+
+   answer: c — abstract a;  
+   explanation: The abstract keyword in the declaration of data members is not allowed. This is because the abstract keyword features can't be used with the data members of the class. We can have all other syntax given, but not abstract.
+
+## Polymorphism & Overloading (35)
 
 1. **Which of the following operators should be preferred to overload as a global function rather than a member method?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxii (ET: DU)]*  
    (a) Postfix ++  
@@ -1338,7 +1392,16 @@
 
    answer: b — Method overloading
 
-## Inheritance (23)
+35. **Which problem may arise if we use abstract class functions for polymorphism?** *[nipu bhai mcq 319]*  
+   (a) All classes are converted as abstract class  
+   (b) Derived class must be of abstract type  
+   (c) All the derived classes must implement the undefined functions  
+   (d) Derived classes can't redefine the function
+
+   answer: c — All the derived classes must implement the undefined functions  
+   explanation: The undefined functions must be defined is a problem, because one may need to implement few undefined functions from abstract class, but he will have to define each of the functions declared in abstract class. Being useless task, it is a problem sometimes.
+
+## Inheritance (26)
 
 1. **When a class serves as base class for many derived classes, the situation is called-** *[NPCBL Executive Trainee (Software) 2023 compact it 39 (ET: N/A)]*  
    a) Polymorphism  
@@ -1524,7 +1587,34 @@
 
    answer: c — implements
 
-## Constructors & Destructors (21)
+24. **Which Feature of OOP illustrated the code reusability?** *[nipu bhai mcq 319]*  
+   (a) Polymorphism  
+   (b) Abstraction  
+   (c) Encapsulation  
+   (d) Inheritance
+
+   answer: d — Inheritance  
+   explanation: Using inheritance we can reuse the code already written and also can avoid creation of many new functions or variables, as that can be done one time and be reused, using classes.
+
+25. **Which is the correct syntax of inheritance?** *[nipu bhai mcq 320]*  
+   (a) class derived_classname : base_classname{ /\*define class body\*/ };  
+   (b) class base_classname : derived_classname{ /\*define class body\*/ };  
+   (c) class derived_classname : access base_classname{ /\*define class body\*/ };  
+   (d) class base_classname :access derived_classname{ /\*define class body\*/ };
+
+   answer: c — class derived_classname : access base_classname{ /\*define class body\*/ };  
+   explanation: Firstly, keyword class should come, followed by the derived class name. Colon is must followed by access in which base class has to be derived, followed by the base class name. And finally the body of class. Semicolon after the body is also must.
+
+26. **Which access type data gets derived as private member in derived class?** *[nipu bhai mcq 320]*  
+   (a) Private  
+   (b) Public  
+   (c) Protected  
+   (d) Protected and Private
+
+   answer: a — Private  
+   explanation: It is a rule, that when a derived class inherits the base class in private access mode, all the members of base class gets derived as private members of the derived class.
+
+## Constructors & Destructors (24)
 
 1. **Which of the following is true regarding a constructor in Object Oriented Programming?** *[NPCBL Executive Trainee (Software) 2023 compact it 40 (ET: N/A)], [NPCBL-Software-23 nipu bhai mcq 297]*  
    a) May consist of a return type  
@@ -1586,7 +1676,7 @@
    (c) \~A() then \~B() then \~C()  
    (d) \~C() then \~A() then \~B()
 
-8. **Which among the following function can be used to call default constructor implicitly in java?** *[nipu bhai mcq 84]*  
+8. **Which among the following function can be used to call default constructor implicitly in java?** *[nipu bhai mcq 84], [nipu bhai mcq 319]*  
    (a) this()  
    (b) that()  
    (c) super()  
@@ -1626,7 +1716,7 @@
    (c) With the end of program  
    (d) Anytime when object is not needed
 
-12. **If a class has all the private members, which specifier will be used for its implicit constructor?** *[nipu bhai mcq 85]*  
+12. **If a class has all the private members, which specifier will be used for its implicit constructor?** *[nipu bhai mcq 85], [nipu bhai mcq 320]*  
    (a) Private  
    (b) Public  
    (c) Protected  
@@ -1707,121 +1797,43 @@
 
    answer: b — Yes
 
-## Exception Handling (15)
+22. **Which among the following is not true for copy constructor?** *[nipu bhai mcq 319]*  
+   (a) The argument object is passed by reference  
+   (b) It can be defined with zero arguments  
+   (c) Used when an object is passed by value to a function  
+   (d) Used when a function returns an object
 
-1. **The statements that allows you to define a block of code to be tested for exceptions while it is being executed.** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
-   **Ans:** Try-catch
+   answer: b — It can be defined with zero arguments  
+   explanation: It can't be defined with zero number of arguments. This is because to copy one object to another, the object must be mentioned so that compiler can take values from that object.
 
-   answer: try-catch  
-   explanation: The try block holds the code being watched and the catch block receives any exception it throws.
+23. **Which class destructor will be called first, when following code go out of scope?** *[nipu bhai mcq 319]*  
+   ```cpp
+   class A{ };
+   class B{ };
+   class C: public B{ };
+   A a;
+   B b;
+   C c;
+   ```
 
-2. **The ________ block used to execute a given set of the statement whether the exception is thrown or not.** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 171 (ET: N/A)]*  
-   a) try  
-   b) tryif  
-   c) finally  
-   d) thrown
+   (a) \~A()  
+   (b) \~B()  
+   (c) \~C()  
+   (d) \~B() and \~C()
 
-   answer: c — finally  
-   explanation: The finally block always runs, whether or not an exception occurred, so it is used for cleanup such as closing files.
+   answer: c — \~C()  
+   explanation: The constructor that would have created at last, its destructor will be called first when the code goes out of scope. This will help the program to manage the resources more efficiently.
 
-3. **Java uses a keyword ________ to preface a block of code that is likely to cause an error condition and ‘throw’ an exception.** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 171 (ET: N/A)]*  
-   a) throw  
-   b) catch  
-   c) finally  
-   d) try
+24. **If a derived class object is created, which constructor is called first?** *[nipu bhai mcq 320]*  
+   (a) Base class constructor  
+   (b) Derived class constructor  
+   (c) Depends on how we call the object  
+   (d) Not possible
 
-   answer: d — try  
-   explanation: Code that might fail is wrapped in try, and the matching catch handles the exception thrown from it.
+   answer: a — Base class constructor  
+   explanation: First the base class constructor is invoked. When we create a derived class object, the system tries to invoke its constructor but the class is derived so first the base class must be initialized, hence in turn the base class constructor is invoked before the derived class constructor.
 
-4. **Which of the following method(s) not included in InputStream class?** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 171 (ET: N/A)]*  
-   a) available()  
-   b) reset()  
-   c) flush()  
-   d) close()
-
-   answer: c — flush()  
-   explanation: flush() belongs to OutputStream since it pushes buffered data out; available(), reset() and close() are InputStream methods.
-
-5. **Which alternative can replace the throw statement in C++?** *[Combined Bank Senior Officer (IT) 2018 compact it 220 (ET: DU)]*  
-   A) for  
-   B) break  
-   C) return  
-   D) exit
-
-   answer: C — return  
-   explanation: Instead of throwing, a function can return an error status to the caller and let it decide what to do.
-
-6. **Why do you need to handle exceptions?** *[Combined Bank Senior Officer (IT) 2018 compact it 221 (ET: DU)]*  
-   A) To prevent abnormal termination of program  
-   B) To encourage exception prone program  
-   C) To avoid syntax errors  
-   D) To save memory
-
-   answer: A — To prevent abnormal termination of program  
-   explanation: Catching an exception lets the program recover or fail gracefully rather than crashing.
-
-7. **The catching of base class exception _______ in java.** *[nipu bhai mcq 84]*  
-   (a) After derived class is not allowed by compiler  
-   (b) Before derived class is not allowed by compiler  
-   (c) Before derived class is allowed  
-   (d) After derived class can't be done
-
-8. **To catch more than one exception in one catch block, how are the exceptions separated in the syntax?** *[nipu bhai mcq 84]*  
-   (a) Vertical bar  
-   (b) Hyphen  
-   (c) Plus  
-   (d) Modulus
-
-9. **Which among the following handles the undefined class in program?** *[nipu bhai mcq 84]*  
-   (a) ClassNotFound  
-   (b) NoClassException  
-   (c) ClassFoundException  
-   (d) ClassNotFoundException
-
-10. **What is an exception?** *[nipu bhai mcq 84]*  
-   (a) Problem arising during compile time  
-   (b) Problem arising during runtime  
-   (c) Problem in syntax  
-   (d) Problem in IDE
-
-11. **What are two exception classes in hierarchy of java exceptions class?** *[nipu bhai mcq 84]*  
-   (a) Runtime exceptions only  
-   (b) Compile time exceptions only  
-   (c) Runtime exceptions and other exceptions  
-   (d) Other exceptions
-
-12. **Which are the two blocks that are used to check error and handle the error?** *[nipu bhai mcq 84]*  
-   (a) Try and catch  
-   (b) Trying and catching  
-   (c) Do and while  
-   (d) TryDo and Check
-
-13. **Which of these keywords is not a part of exception handling?** *[nipu bhai mcq 306]*  
-   (a) try  
-   (b) finally  
-   (c) thrown  
-   (d) catch
-
-   answer: c — thrown  
-   explanation: Exceptional handling is managed via 5 keywords – try, catch, throws, throw and finally.
-
-14. **Which alternative can replace the throw statement in c++?** *[Combined(SO-IT/ICT) 2018 nipu bhai mcq 314]*  
-   (a) for  
-   (b) break  
-   (c) return  
-   (d) exit
-
-   answer: c — return
-
-15. **Why do we need to handle exceptions?** *[Combined(SO-IT/ICT)-2018 nipu bhai mcq 315]*  
-   (a) To prevent abnormal termination of program  
-   (b) To encourage exception prone program  
-   (c) To avoid syntax errors  
-   (d) To save memory
-
-   answer: a — To prevent abnormal termination of program
-
-## Encapsulation & Access Modifiers (15)
+## Encapsulation & Access Modifiers (16)
 
 1. **Which of the following does NOT achieve encapsulation?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xix (ET: DU)]*  
    (a) Using private access specifier  
@@ -1938,3 +1950,126 @@
    (d) Encapsulation
 
    answer: d — Encapsulation
+
+16. **Using encapsulation data security is ______** *[nipu bhai mcq 319]*  
+   (a) Not ensured  
+   (b) Ensured to some extent  
+   (c) Purely ensured  
+   (d) Very low
+
+   answer: b — Ensured to some extent  
+   explanation: The encapsulation can only ensure data security to some extent. If pointer and addresses are misused, it may violate encapsulation. Use of global variables also makes the program vulnerable, hence we can't say that encapsulation gives pure security.
+
+## Exception Handling (15)
+
+1. **The statements that allows you to define a block of code to be tested for exceptions while it is being executed.** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
+   **Ans:** Try-catch
+
+   answer: try-catch  
+   explanation: The try block holds the code being watched and the catch block receives any exception it throws.
+
+2. **The ________ block used to execute a given set of the statement whether the exception is thrown or not.** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 171 (ET: N/A)]*  
+   a) try  
+   b) tryif  
+   c) finally  
+   d) thrown
+
+   answer: c — finally  
+   explanation: The finally block always runs, whether or not an exception occurred, so it is used for cleanup such as closing files.
+
+3. **Java uses a keyword ________ to preface a block of code that is likely to cause an error condition and ‘throw’ an exception.** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 171 (ET: N/A)]*  
+   a) throw  
+   b) catch  
+   c) finally  
+   d) try
+
+   answer: d — try  
+   explanation: Code that might fail is wrapped in try, and the matching catch handles the exception thrown from it.
+
+4. **Which of the following method(s) not included in InputStream class?** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 171 (ET: N/A)]*  
+   a) available()  
+   b) reset()  
+   c) flush()  
+   d) close()
+
+   answer: c — flush()  
+   explanation: flush() belongs to OutputStream since it pushes buffered data out; available(), reset() and close() are InputStream methods.
+
+5. **Which alternative can replace the throw statement in C++?** *[Combined Bank Senior Officer (IT) 2018 compact it 220 (ET: DU)]*  
+   A) for  
+   B) break  
+   C) return  
+   D) exit
+
+   answer: C — return  
+   explanation: Instead of throwing, a function can return an error status to the caller and let it decide what to do.
+
+6. **Why do you need to handle exceptions?** *[Combined Bank Senior Officer (IT) 2018 compact it 221 (ET: DU)]*  
+   A) To prevent abnormal termination of program  
+   B) To encourage exception prone program  
+   C) To avoid syntax errors  
+   D) To save memory
+
+   answer: A — To prevent abnormal termination of program  
+   explanation: Catching an exception lets the program recover or fail gracefully rather than crashing.
+
+7. **The catching of base class exception _______ in java.** *[nipu bhai mcq 84]*  
+   (a) After derived class is not allowed by compiler  
+   (b) Before derived class is not allowed by compiler  
+   (c) Before derived class is allowed  
+   (d) After derived class can't be done
+
+8. **To catch more than one exception in one catch block, how are the exceptions separated in the syntax?** *[nipu bhai mcq 84]*  
+   (a) Vertical bar  
+   (b) Hyphen  
+   (c) Plus  
+   (d) Modulus
+
+9. **Which among the following handles the undefined class in program?** *[nipu bhai mcq 84]*  
+   (a) ClassNotFound  
+   (b) NoClassException  
+   (c) ClassFoundException  
+   (d) ClassNotFoundException
+
+10. **What is an exception?** *[nipu bhai mcq 84]*  
+   (a) Problem arising during compile time  
+   (b) Problem arising during runtime  
+   (c) Problem in syntax  
+   (d) Problem in IDE
+
+11. **What are two exception classes in hierarchy of java exceptions class?** *[nipu bhai mcq 84]*  
+   (a) Runtime exceptions only  
+   (b) Compile time exceptions only  
+   (c) Runtime exceptions and other exceptions  
+   (d) Other exceptions
+
+12. **Which are the two blocks that are used to check error and handle the error?** *[nipu bhai mcq 84]*  
+   (a) Try and catch  
+   (b) Trying and catching  
+   (c) Do and while  
+   (d) TryDo and Check
+
+13. **Which of these keywords is not a part of exception handling?** *[nipu bhai mcq 306]*  
+   (a) try  
+   (b) finally  
+   (c) thrown  
+   (d) catch
+
+   answer: c — thrown  
+   explanation: Exceptional handling is managed via 5 keywords – try, catch, throws, throw and finally.
+
+14. **Which alternative can replace the throw statement in c++?** *[Combined(SO-IT/ICT) 2018 nipu bhai mcq 314]*  
+   (a) for  
+   (b) break  
+   (c) return  
+   (d) exit
+
+   answer: c — return
+
+15. **Why do we need to handle exceptions?** *[Combined(SO-IT/ICT)-2018 nipu bhai mcq 315]*  
+   (a) To prevent abnormal termination of program  
+   (b) To encourage exception prone program  
+   (c) To avoid syntax errors  
+   (d) To save memory
+
+   answer: a — To prevent abnormal termination of program

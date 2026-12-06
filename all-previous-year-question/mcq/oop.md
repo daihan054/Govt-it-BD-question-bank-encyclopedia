@@ -1,16 +1,16 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 222 questions
+**Table of Contents** — 7 subtopics · 236 questions
 
 - [Java Programming (75)](#java-programming-75)
-- [OOP Concepts & Principles (39)](#oop-concepts--principles-39)
-- [Polymorphism & Overloading (34)](#polymorphism--overloading-34)
+- [OOP Concepts & Principles (45)](#oop-concepts--principles-45)
+- [Polymorphism & Overloading (35)](#polymorphism--overloading-35)
   - [Polymorphism & Overloading (13)](#polymorphism--overloading-13)
   - [Destructors (2)](#destructors-2)
   - [Abstract Classes (1)](#abstract-classes-1)
-- [Inheritance (23)](#inheritance-23)
-- [Constructors & Destructors (21)](#constructors--destructors-21)
+- [Inheritance (26)](#inheritance-26)
+- [Constructors & Destructors (24)](#constructors--destructors-24)
+- [Encapsulation & Access Modifiers (16)](#encapsulation--access-modifiers-16)
 - [Exception Handling (15)](#exception-handling-15)
-- [Encapsulation & Access Modifiers (15)](#encapsulation--access-modifiers-15)
 
 <!-- TOC END -->
 
@@ -524,7 +524,7 @@
    (c) hashCode()  
    (d) toString()
 
-## OOP Concepts & Principles (39)
+## OOP Concepts & Principles (45)
 
 1. **Which of the following is not property of the Object Oriented Programming Concept?** *[NPCBL Executive Trainee (Software) 2023 compact it 38 (ET: N/A)]*  
    a) Encapsulation  
@@ -592,7 +592,7 @@
    C) Parent class  
    D) Child class
 
-12. **When is the memory allocated for an object gets free?** *[nipu bhai mcq 76]*  
+12. **When is the memory allocated for an object gets free?** *[nipu bhai mcq 76], [nipu bhai mcq 320]*  
    (a) At termination of program  
    (b) When object goes out of scope  
    (c) When main function ends  
@@ -775,7 +775,43 @@
    (c) Runtime error occurs  
    (d) JVM ignores missing methods
 
-## Polymorphism & Overloading (34)
+40. **What is the additional feature in classes that was not in structures?** *[nipu bhai mcq 319]*  
+   (a) Data members  
+   (b) Member functions  
+   (c) Static data allowed  
+   (d) Public access specifier
+
+41. **Which header file is required in C++ to use OOP?** *[nipu bhai mcq 319]*  
+   (a) iostream.h  
+   (b) stdio.h  
+   (c) stdlib.h  
+   (d) OOP can be used without using any header file
+
+42. **What is the scope of a class nested inside another class?** *[nipu bhai mcq 319]*  
+   (a) Protected scope  
+   (b) Private scope  
+   (c) Global scope  
+   (d) Depends on access specifier and inheritance used
+
+43. **Instance of which type of class can't be created?** *[nipu bhai mcq 319]*  
+   (a) Anonymous class  
+   (b) Nested class  
+   (c) Parent class  
+   (d) Abstract class
+
+44. **On which specifier's data, does the size of a class's object depend?** *[nipu bhai mcq 320]*  
+   (a) All the data members are added  
+   (b) Only private members are added  
+   (c) Only public members are added  
+   (d) Only default data members are added
+
+45. **Which among the following is not allowed for data member declaration?** *[nipu bhai mcq 320]*  
+   (a) int a;  
+   (b) static int a;  
+   (c) abstract a;  
+   (d) Boolean a;
+
+## Polymorphism & Overloading (35)
 
 1. **Use of pointers or reference to an abstract class gives rise to which among the following feature?** *[nipu bhai mcq 76]*  
    (a) Static Polymorphism  
@@ -900,6 +936,12 @@
    (c) Interface  
    (d) Abstract class
 
+19. **Which problem may arise if we use abstract class functions for polymorphism?** *[nipu bhai mcq 319]*  
+   (a) All classes are converted as abstract class  
+   (b) Derived class must be of abstract type  
+   (c) All the derived classes must implement the undefined functions  
+   (d) Derived classes can't redefine the function
+
 ### Polymorphism & Overloading (13)
 
 1. **Which of the following operators should be preferred to overload as a global function rather than a member method?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxii (ET: DU)]*  
@@ -999,7 +1041,7 @@
    C) 2  
    D) 13
 
-## Inheritance (23)
+## Inheritance (26)
 
 1. **When a class serves as base class for many derived classes, the situation is called-** *[NPCBL Executive Trainee (Software) 2023 compact it 39 (ET: N/A)]*  
    a) Polymorphism  
@@ -1136,7 +1178,25 @@
    (c) implements  
    (d) interface
 
-## Constructors & Destructors (21)
+24. **Which Feature of OOP illustrated the code reusability?** *[nipu bhai mcq 319]*  
+   (a) Polymorphism  
+   (b) Abstraction  
+   (c) Encapsulation  
+   (d) Inheritance
+
+25. **Which is the correct syntax of inheritance?** *[nipu bhai mcq 320]*  
+   (a) class derived_classname : base_classname{ /\*define class body\*/ };  
+   (b) class base_classname : derived_classname{ /\*define class body\*/ };  
+   (c) class derived_classname : access base_classname{ /\*define class body\*/ };  
+   (d) class base_classname :access derived_classname{ /\*define class body\*/ };
+
+26. **Which access type data gets derived as private member in derived class?** *[nipu bhai mcq 320]*  
+   (a) Private  
+   (b) Public  
+   (c) Protected  
+   (d) Protected and Private
+
+## Constructors & Destructors (24)
 
 1. **Which of the following is true regarding a constructor in Object Oriented Programming?** *[NPCBL Executive Trainee (Software) 2023 compact it 40 (ET: N/A)], [NPCBL-Software-23 nipu bhai mcq 297]*  
    a) May consist of a return type  
@@ -1180,7 +1240,7 @@
    (c) \~A() then \~B() then \~C()  
    (d) \~C() then \~A() then \~B()
 
-8. **Which among the following function can be used to call default constructor implicitly in java?** *[nipu bhai mcq 84]*  
+8. **Which among the following function can be used to call default constructor implicitly in java?** *[nipu bhai mcq 84], [nipu bhai mcq 319]*  
    (a) this()  
    (b) that()  
    (c) super()  
@@ -1220,7 +1280,7 @@
    (c) With the end of program  
    (d) Anytime when object is not needed
 
-12. **If a class has all the private members, which specifier will be used for its implicit constructor?** *[nipu bhai mcq 85]*  
+12. **If a class has all the private members, which specifier will be used for its implicit constructor?** *[nipu bhai mcq 85], [nipu bhai mcq 320]*  
    (a) Private  
    (b) Public  
    (c) Protected  
@@ -1279,6 +1339,124 @@
    (b) Yes  
    (c) Only static  
    (d) Only private
+
+22. **Which among the following is not true for copy constructor?** *[nipu bhai mcq 319]*  
+   (a) The argument object is passed by reference  
+   (b) It can be defined with zero arguments  
+   (c) Used when an object is passed by value to a function  
+   (d) Used when a function returns an object
+
+23. **Which class destructor will be called first, when following code go out of scope?** *[nipu bhai mcq 319]*  
+   ```cpp
+   class A{ };
+   class B{ };
+   class C: public B{ };
+   A a;
+   B b;
+   C c;
+   ```
+
+   (a) \~A()  
+   (b) \~B()  
+   (c) \~C()  
+   (d) \~B() and \~C()
+
+24. **If a derived class object is created, which constructor is called first?** *[nipu bhai mcq 320]*  
+   (a) Base class constructor  
+   (b) Derived class constructor  
+   (c) Depends on how we call the object  
+   (d) Not possible
+
+## Encapsulation & Access Modifiers (16)
+
+1. **Which of the following does NOT achieve encapsulation?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xix (ET: DU)]*  
+   (a) Using private access specifier  
+   (b) Using classes in object-oriented programming  
+   (c) Using getter and setter methods  
+   (d) Using global variables
+
+2. **Which variable violates the principle of ecvapsulation?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
+   **Ans:** Gobal variable
+
+3. **Which of the following is a technique for hiding the internal implementation details of an object?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 115 (ET: N/A)]*  
+   a) Encapsulation  
+   b) Polymorphism  
+   c) Inheritance  
+   d) All of the above
+
+4. **What is the characteristic of OOP programming that allows binding data and methods to work as a unit?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 81 (ET: N/A)]*  
+   a. Inheritance  
+   b. Encapsulation  
+   c. Polymorphism  
+   d. Projection
+
+5. **Encapsulation এর মাধ্যমে object oriented programming এর কোন বৈশিষ্ট্যটি নিশ্চিত হয়?** *[Bangladesh Bank Data Entry Operator (IT) 2020 compact it 189 (ET: N/A)]*
+
+6. **In C++, the idea to hiding the details of how something is implemented is known as** *[Probashi Kallyan Bank Assistant Programmer: 2019 compact it 215 (ET: AUST)], [PKB(AP)-2019 nipu bhai mcq 311], [PKB(AP)-2019 nipu bhai mcq 314]*  
+   A) inheritance  
+   B) encapsulation  
+   C) recursion  
+   D) polymorphism
+
+7. **In C++, the idea to hiding the details of how something is implemented is known as-** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 251 (ET: N/A)]*  
+   A) inheritance  
+   B) polymorphism  
+   C) recursion  
+   D) encapsulation
+
+8. **Encapsulation object oriented programming এর বৈশিষ্ট্য রক্ষা করে?** *[BPSC-AP-2020 nipu bhai mcq 123], [BPSC-AP-2019 nipu bhai mcq 295]*  
+   (a) Inheritance  
+   (b) Abstraction  
+   (c) Polymorphism  
+   (d) Overloading
+
+9. **Data hiding in OOP is achieved using:** *[nipu bhai mcq 83]*  
+   (a) Inheritance  
+   (b) Encapsulation  
+   (c) Polymorphism  
+   (d) Abstraction
+
+10. **How many private member functions are allowed in a class?** *[nipu bhai mcq 86]*  
+   (a) Only 1  
+   (b) Only 7  
+   (c) Only 255  
+   (d) As many as required
+
+11. **In OOP, -------is used to restrict access to certain details of an object** *[49th Special BCS nipu bhai mcq 306]*  
+   (a) inheritance  
+   (b) Polymorphism  
+   (c) abstraction  
+   (d) Encapsulation
+
+12. **Which access modifier allows access only within the same class?** *[nipu bhai mcq 317]*  
+   (a) public  
+   (b) protected  
+   (c) default  
+   (d) private
+
+13. **What is Encapsulation?** *[nipu bhai mcq 317]*  
+   (a) Wrapping data and code into a single unit  
+   (b) Creating multiple forms of method  
+   (c) Hiding implementation details  
+   (d) Inheriting properties from parent
+
+14. **Which access modifier makes members visible to subclasses only?** *[nipu bhai mcq 318]*  
+   (a) public  
+   (b) private  
+   (c) protected  
+   (d) default
+
+15. **Which OOP concept improves security by hiding data?** *[nipu bhai mcq 318]*  
+   (a) Inheritance  
+   (b) Polymorphism  
+   (c) Abstraction  
+   (d) Encapsulation
+
+16. **Using encapsulation data security is ______** *[nipu bhai mcq 319]*  
+   (a) Not ensured  
+   (b) Ensured to some extent  
+   (c) Purely ensured  
+   (d) Very low
 
 ## Exception Handling (15)
 
@@ -1368,88 +1546,3 @@
    (b) To encourage exception prone program  
    (c) To avoid syntax errors  
    (d) To save memory
-
-## Encapsulation & Access Modifiers (15)
-
-1. **Which of the following does NOT achieve encapsulation?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xix (ET: DU)]*  
-   (a) Using private access specifier  
-   (b) Using classes in object-oriented programming  
-   (c) Using getter and setter methods  
-   (d) Using global variables
-
-2. **Which variable violates the principle of ecvapsulation?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
-   **Ans:** Gobal variable
-
-3. **Which of the following is a technique for hiding the internal implementation details of an object?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 115 (ET: N/A)]*  
-   a) Encapsulation  
-   b) Polymorphism  
-   c) Inheritance  
-   d) All of the above
-
-4. **What is the characteristic of OOP programming that allows binding data and methods to work as a unit?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 81 (ET: N/A)]*  
-   a. Inheritance  
-   b. Encapsulation  
-   c. Polymorphism  
-   d. Projection
-
-5. **Encapsulation এর মাধ্যমে object oriented programming এর কোন বৈশিষ্ট্যটি নিশ্চিত হয়?** *[Bangladesh Bank Data Entry Operator (IT) 2020 compact it 189 (ET: N/A)]*
-
-6. **In C++, the idea to hiding the details of how something is implemented is known as** *[Probashi Kallyan Bank Assistant Programmer: 2019 compact it 215 (ET: AUST)], [PKB(AP)-2019 nipu bhai mcq 311], [PKB(AP)-2019 nipu bhai mcq 314]*  
-   A) inheritance  
-   B) encapsulation  
-   C) recursion  
-   D) polymorphism
-
-7. **In C++, the idea to hiding the details of how something is implemented is known as-** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 251 (ET: N/A)]*  
-   A) inheritance  
-   B) polymorphism  
-   C) recursion  
-   D) encapsulation
-
-8. **Encapsulation object oriented programming এর বৈশিষ্ট্য রক্ষা করে?** *[BPSC-AP-2020 nipu bhai mcq 123], [BPSC-AP-2019 nipu bhai mcq 295]*  
-   (a) Inheritance  
-   (b) Abstraction  
-   (c) Polymorphism  
-   (d) Overloading
-
-9. **Data hiding in OOP is achieved using:** *[nipu bhai mcq 83]*  
-   (a) Inheritance  
-   (b) Encapsulation  
-   (c) Polymorphism  
-   (d) Abstraction
-
-10. **How many private member functions are allowed in a class?** *[nipu bhai mcq 86]*  
-   (a) Only 1  
-   (b) Only 7  
-   (c) Only 255  
-   (d) As many as required
-
-11. **In OOP, -------is used to restrict access to certain details of an object** *[49th Special BCS nipu bhai mcq 306]*  
-   (a) inheritance  
-   (b) Polymorphism  
-   (c) abstraction  
-   (d) Encapsulation
-
-12. **Which access modifier allows access only within the same class?** *[nipu bhai mcq 317]*  
-   (a) public  
-   (b) protected  
-   (c) default  
-   (d) private
-
-13. **What is Encapsulation?** *[nipu bhai mcq 317]*  
-   (a) Wrapping data and code into a single unit  
-   (b) Creating multiple forms of method  
-   (c) Hiding implementation details  
-   (d) Inheriting properties from parent
-
-14. **Which access modifier makes members visible to subclasses only?** *[nipu bhai mcq 318]*  
-   (a) public  
-   (b) private  
-   (c) protected  
-   (d) default
-
-15. **Which OOP concept improves security by hiding data?** *[nipu bhai mcq 318]*  
-   (a) Inheritance  
-   (b) Polymorphism  
-   (c) Abstraction  
-   (d) Encapsulation

@@ -1,27 +1,27 @@
 <!-- TOC START -->
-**Table of Contents** — 15 subtopics · 231 questions
+**Table of Contents** — 15 subtopics · 307 questions
 
-- [SQL Commands & Queries (55)](#sql-commands--queries-55)
-  - [SQL Commands & Query Writing (38)](#sql-commands--query-writing-38)
+- [SQL Commands & Queries (59)](#sql-commands--queries-59)
+  - [SQL Commands & Query Writing (42)](#sql-commands--query-writing-42)
   - [SQL Query Output Analysis & Tracing (9)](#sql-query-output-analysis--tracing-9)
   - [Off-topic / Misplaced (DBMS & Relational Concepts) (8)](#off-topic--misplaced-dbms--relational-concepts-8)
-- [Model Test: BB AD (ICT) Exam Two — Database Management (40)](#model-test-bb-ad-ict-exam-two--database-management-40)
-- [DBMS Concepts & Architecture (36)](#dbms-concepts--architecture-36)
-  - [DBMS Concepts, Architecture & Administration (27)](#dbms-concepts-architecture--administration-27)
+- [DBMS Concepts & Architecture (52)](#dbms-concepts--architecture-52)
+  - [DBMS Concepts, Architecture & Administration (43)](#dbms-concepts-architecture--administration-43)
   - [File Processing & Data Organization (6)](#file-processing--data-organization-6)
   - [Off-topic / Misplaced (3)](#off-topic--misplaced-3)
-- [Normalization (17)](#normalization-17)
+- [Model Test: BB AD (ICT) Exam Two — Database Management (40)](#model-test-bb-ad-ict-exam-two--database-management-40)
+- [Normalization (34)](#normalization-34)
+- [Keys in DBMS (27)](#keys-in-dbms-27)
+  - [Keys, Constraints & Uniqueness (25)](#keys-constraints--uniqueness-25)
+  - [Off-topic / Misplaced (2)](#off-topic--misplaced-2)
+- [ER Diagram & Data Modeling (25)](#er-diagram--data-modeling-25)
+- [Relational Model & Terminology (15)](#relational-model--terminology-15)
+  - [Relational Model Fundamentals (14)](#relational-model-fundamentals-14)
+  - [Off-topic / Misplaced (Networking/Hardware) (1)](#off-topic--misplaced-networkinghardware-1)
 - [Transaction Management & ACID (14)](#transaction-management--acid-14)
   - [ACID Properties & Transaction Control (13)](#acid-properties--transaction-control-13)
   - [Off-topic / Misplaced (SQL Clause) (1)](#off-topic--misplaced-sql-clause-1)
-- [Keys in DBMS (11)](#keys-in-dbms-11)
-  - [Keys, Constraints & Uniqueness (9)](#keys-constraints--uniqueness-9)
-  - [Off-topic / Misplaced (2)](#off-topic--misplaced-2)
 - [Data Warehousing & Data Mining (9)](#data-warehousing--data-mining-9)
-- [ER Diagram & Data Modeling (9)](#er-diagram--data-modeling-9)
-- [Relational Model & Terminology (8)](#relational-model--terminology-8)
-  - [Relational Model Fundamentals (7)](#relational-model-fundamentals-7)
-  - [Off-topic / Misplaced (Networking/Hardware) (1)](#off-topic--misplaced-networkinghardware-1)
 - [PL/SQL & Triggers (7)](#plsql--triggers-7)
 - [Database Fundamentals & SQL (7)](#database-fundamentals--sql-7)
   - [SQL Query Writing Tasks (5)](#sql-query-writing-tasks-5)
@@ -35,9 +35,9 @@
 
 ---
 
-## SQL Commands & Queries (55)
+## SQL Commands & Queries (59)
 
-### SQL Commands & Query Writing (38)
+### SQL Commands & Query Writing (42)
 
 1. **Which clause is executed first in an SQL query?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xix (ET: DU)]*  
    (a) WHERE  
@@ -48,7 +48,7 @@
    answer: c — FROM  
    explanation: Logical processing starts with FROM to build the source rows, then WHERE, GROUP BY, HAVING, SELECT and finally ORDER BY.
 
-2. **Which of the following is a DML (Data Manipulation Language) command?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xix (ET: DU)]*  
+2. **Which of the following is a DML (Data Manipulation Language) command?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xix (ET: DU)], [BB AD(ICT)-25 nipu bhai mcq 345]*  
    (a) CREATE  
    (b) DELETE  
    (c) DROP  
@@ -57,7 +57,7 @@
    answer: b — DELETE  
    explanation: DELETE changes the rows inside a table, so it is DML; CREATE, DROP and ALTER change the structure and are DDL.
 
-3. **Which of the following is a command of Data Definition Language (DDL)?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)]*  
+3. **Which of the following is a command of Data Definition Language (DDL)?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)], [BB AD(ICT)-25 nipu bhai mcq 345]*  
    (a) SELECT  
    (b) INSERT  
    (c) UPDATE  
@@ -385,6 +385,39 @@
 
    answer: a, c — BETWEEN; IN
 
+39. **Create table employee (name varchar, id integer). What type of statement is this?** *[Combined (AP)-2018 nipu bhai mcq 345], [Com(AP)-18 nipu bhai mcq 345]*  
+   (a) DML  
+   (b) DDL  
+   (c) View  
+   (d) Integrity constraint
+
+   answer: b — DDL
+
+40. **The SQL statement that queries or reads data from a table is --** *[ICB(AP)-2017 nipu bhai mcq 345]*  
+   (a) SELECT  
+   (b) READ  
+   (c) QUERY  
+   (d) None of the above
+
+   answer: a — SELECT
+
+41. **CREATE TABLE employee (name VARCHAR, id INTEGER) –What type of statement is this?** *[NPCBL-2023 nipu bhai mcq 345]*  
+   (a) DML  
+   (b) DDL  
+   (c) View  
+   (d) Integrity Constraint
+
+   answer: b — DDL
+
+42. **Which one is design language?** *[BREB-2019 nipu bhai mcq 345]*  
+   (a) DDL  
+   (b) DML  
+   (c) Both a & b  
+   (d) None
+
+   answer: a — DDL  
+   explanation: DDL: Data Definition Language All DDL commands are auto-committed. That means it saves all the changes permanently in the database.
+
 ### SQL Query Output Analysis & Tracing (9)
 
 1. **Table employee has 10 records. It has a non-NULL SALARY column which is also UNIQUE. The SQL statement:** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 27 (ET: BIBM)]*
@@ -583,6 +616,471 @@
 
    answer: a — RDBMS  
    explanation: Microsoft Access stores data in related tables with keys, which makes it a relational database management system.
+
+## DBMS Concepts & Architecture (52)
+
+### DBMS Concepts, Architecture & Administration (43)
+
+1. **Data about data is called-** *[Combined Bank Officer (IT) 04.10.2024 compact it 16 (ET: BIBM)]*  
+   (a) Data dictionary  
+   (b) Data bank  
+   (c) Meta Data  
+   (d) Warehouse
+
+   answer: c — Meta Data  
+   explanation: Metadata describes other data — column names, types, sizes and constraints — rather than the values themselves.
+
+2. **Which level of abstraction specifies the data and relationships between data?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
+   **Ans:** Conceptual Level (Logical Level)
+
+   answer: Conceptual Level (Logical Level)  
+   explanation: The conceptual level describes what data is stored and how the items relate, hiding the physical storage details from the user.
+
+3. **Which of the following is not a function of a database administrator?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 131 (ET: N/A)]*  
+   a) Database the design  
+   b) Backing up the database  
+   c) Query processing  
+   d) User coordination
+
+   answer: c — Query processing  
+   explanation: Query processing is done automatically by the DBMS engine; the DBA designs the schema, takes backups and manages users.
+
+4. **Assume that you want to improve database performance and willing to see the amount of swap space. Which command you can use in LINUX OS environment?** *[Sonali and Janata Bank Assistant Database Administrator 25.09.2021 compact it 111 (ET: N/A)]*  
+   a) Lsps -a  
+   b) Swapinfo -m  
+   c) Swapon -s  
+   d) Swap -l and Swap -s
+
+   answer: c — Swapon -s  
+   explanation: swapon -s lists each swap area with its size and usage on Linux.
+
+5. **In oracle to change the DB_Block_size parameter, you need to-** *[Sonali and Janata Bank Assistant Database Administrator 25.09.2021 compact it 111 (ET: N/A)]*  
+   a) Re-create the database  
+   b) Alter the database  
+   c) Move database to temporary  
+   d) Update the table types of the database
+
+   answer: a — Re-create the database  
+   explanation: DB_BLOCK_SIZE is fixed when the database is created and cannot be altered afterwards, so the database must be rebuilt.
+
+6. **Which of the following controls the execution of application program and UI in two tier client/server architecture?** *[Sonali and Janata Bank Assistant Database Administrator 25.09.2021 compact it 111 (ET: N/A)]*  
+   a) Modulation side  
+   b) Server side  
+   c) Host side  
+   d) None of the above
+
+   answer: c — Host side  
+   explanation: In a two-tier design the client host runs the user interface and application logic while the server only manages the data. 
+
+7. **LGWR process writes information into-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 112 (ET: N/A)]*  
+   a) Database files  
+   b) Control Files  
+   c) Redo log Files  
+   d) All of the above
+
+   answer: c — Redo log Files  
+   explanation: The Log Writer flushes the redo log buffer to the online redo log files so committed changes can be recovered.
+
+8. **Data integrity problems in a DBMS is caused due to-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 114 (ET: N/A)]*  
+   a) Missing Data  
+   b) Data inconsistency  
+   c) Data Redundancy  
+   d) Security constraints
+
+   answer: c — Data Redundancy  
+   explanation: When the same fact is stored in several places, updating one copy and not the others leaves the database inconsistent.
+
+9. **A collection of conceptual tools for describing data, data relationships, data semantics, and consistency constraints, is known as-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 114 (ET: N/A)]*  
+   a) Data organization  
+   b) Data Binding  
+   c) Data schemas  
+   d) Data models
+
+   answer: d — Data models  
+   explanation: A data model is the set of concepts used to describe data, relationships, semantics and constraints.
+
+10. **Which is the oracle component that contains the memory structures and background process?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 117 (ET: N/A)]*  
+   a) Instance  
+   b) Server  
+   c) SGA  
+   d) Database files
+
+   answer: a — Instance  
+   explanation: An Oracle instance is the SGA memory structures plus the background processes; the database is the files on disk.
+
+11. **The three different application logic components are which of the following?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 117 (ET: N/A)]*  
+   a) Presentation, Client, and Storage  
+   b) Presentation, Client, and Processing  
+   c) Presentation, Processing, and Storage  
+   d) Presentation, Processing, and Network
+
+   answer: c — Presentation, Processing, and Storage  
+   explanation: Application logic splits into the presentation layer, the processing (business logic) layer and the data storage layer.
+
+12. **Of the functions provided by a DBMS. Which of the following is a means for achieving protection for data confidentiality?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 117 (ET: N/A)]*  
+   a) Checking referential constraints when the data is updated  
+   b) Managing a transaction that combines a series of processes as a logical Unit.  
+   c) Managing the data access rights of users.  
+   d) Placing an exclusive lock on the data before it is updated
+
+   answer: c — Managing the data access rights of users  
+   explanation: Confidentiality is protected by granting each user only the privileges they need; the other options address integrity or concurrency.
+
+13. **Oracle materialized views or SNAPSHOTS is used-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 118 (ET: N/A)]*  
+   a) Hiding data from users  
+   b) Dynamic data replication  
+   c) Table Space Reduction  
+   d) Data Abstraction
+
+   answer: b — Dynamic data replication  
+   explanation: A materialized view stores a physical copy of a query result and refreshes it, which is how snapshots replicate data between sites.
+
+14. **A distributed database has which of the following advantages over a centralized database?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 118 (ET: N/A)]*  
+   a) Software cost  
+   b) Software complexity  
+   c) Slow Response  
+   d) Modular growth
+
+   answer: d — Modular growth  
+   explanation: A distributed database lets new sites and servers be added incrementally without redesigning the whole system.
+
+15. **In Oracle DBMS, LGWR process is a-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 100 (ET: N/A)]*  
+   (a) Foreground Process  
+   (b) Background Process  
+   (c) High Priority Process  
+   (d) Batch Process
+
+   answer: b — Background Process  
+   explanation: LGWR is one of Oracle's mandatory background processes, started with the instance.
+
+16. **Which one of the following is a No-SQL Database?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 103 (ET: N/A)]*  
+   (a) MongoDB  
+   (b) CasperDB  
+   (c) ZBase  
+   (d) All of the above
+
+   answer: a — MongoDB  
+   explanation: MongoDB is a document-oriented NoSQL database; CasperDB and ZBase are not standard products.
+
+17. **Which one of the following statements is true with respect to a Database Management System?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 104 (ET: N/A)]*  
+   (a) Super key and candidate keys are similar  
+   (b) Candidate keys and Unique Keys are similar  
+   (c) Unique Keys and Primary Keys are similar  
+   (d) Candidate keys and Primary keys are similar
+
+   answer: b — Candidate keys and Unique Keys are similar  
+   explanation: Every candidate key uniquely identifies a row and is enforced by a UNIQUE constraint; a super key need not be minimal and a primary key is just the one candidate key chosen. 
+
+18. **The collection of information stored in the database at a particular moment is called-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 165 (ET: N/A)]*  
+   a) Schema  
+   b) Instance  
+   c) Relation  
+   d) Record
+
+   answer: b — Instance  
+   explanation: A schema is the design, while the instance is the actual data held at a given moment.
+
+19. **Running the given task in less time by increasing the degree of parallelism in DBMS is called ________.** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 174 (ET: N/A)]*  
+   a) scale up  
+   b) roll up  
+   c) speedup  
+   d) Data Warehouse
+
+   answer: c — speedup  
+   explanation: Speedup means finishing the same task faster by adding parallel resources; scale-up means handling a larger task in the same time.
+
+20. **Which of the following term refers to the degree to which data in a database system are accurate and correct?** *[Probashi Kallyan Bank Assistant Programmer: 2019 compact it 217 (ET: AUST)]*  
+   A) Data integrity  
+   B) Data security  
+   C) Data Validity  
+   D) None of these
+
+   answer: A — Data integrity  
+   explanation: Data integrity means the stored data is accurate, consistent and valid throughout its life.
+
+21. **Which one is an example of DBMS?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
+   A. MS word  
+   B. MS Excel  
+   C. C++  
+   D. MS Access
+
+   answer: D — MS Access  
+   explanation: MS Access is a relational database management system; Word and Excel are office applications and C++ is a language.
+
+22. **In the hypermedia database, information bits are stored in the form of:** *[BPSC Assistant Maintenance Engineer 2019 compact it 193 (ET: N/A)]*  
+   (a) Cubes  
+   (b) Nodes  
+   (c) Signals  
+   (d) Symbols
+
+   answer: b — Nodes  
+   explanation: Hypermedia stores information in nodes that are joined by links the user can follow.
+
+23. **Data directory contains detail of-** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 250 (ET: N/A)]*  
+   A) Data structure  
+   B) Data flows  
+   C) Data store  
+   D) None
+
+   answer: A — Data structure  
+   explanation: The data dictionary or directory records the definitions of the data — names, types, lengths and structure.
+
+24. **Which of the following terms refers to the degree to which data in a database system are accurate and correct?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 250 (ET: N/A)]*  
+   A) Data integrity  
+   B) Data security  
+   C) Data validity  
+   D) None of the above
+
+   answer: A — Data integrity  
+   explanation: Integrity is the measure of how accurate and correct the data in the database is.
+
+25. **The following are functions of a DBMS except ________** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 251 (ET: N/A)]*  
+   A) creating and processing forms  
+   B) creating databases  
+   C) processing data  
+   D) administrating databases
+
+   answer: A — creating and processing forms  
+   explanation: Forms belong to the application front end; the DBMS creates databases, processes data and supports administration.
+
+26. **Whis is a relational databased management system (RDBMS)?** *[BPSC AP/AME 29-10-2026]*  
+    ক) MySQL  
+    খ) Python  
+    গ) Java  
+    ঘ) Linux
+
+    answer: ক — MySQL  
+    explanation: `MySQL` হলো একটি জনপ্রিয় Relational Database Management System (RDBMS)। Python ও Java হলো প্রোগ্রামিং ভাষা এবং Linux হলো অপারেটিং সিস্টেম।
+
+27. **Which technique distributes database data across multiple nodes?** *[Assistant Maintenance Engineer 28-11-2026]*  
+   A) Normalization  
+   B) Caching  
+   C) Sharding  
+   D) Indexing
+
+   answer: C — Sharding  
+   explanation: Sharding horizontally splits a dataset into smaller parts and distributes them across database servers.
+
+28. **RDBMS stands for------** *[SBI-2008 nipu bhai mcq 324]*  
+   (a) Relational Database Management System  
+   (b) Rational Development of Bank Management Software  
+   (c) Regulation of Database & Management Structure  
+   (d) None of this
+
+   answer: a — Relational Database Management System
+
+29. **What is the primary difference between a file system and a DBMS in terms of data organization?** *[nipu bhai mcq 324]*  
+   (a) File systems primarily manage data in a hierarchical structure of files and directories, while DBMSs manage structured data with defined relationships.  
+   (b) File systems offer advanced querying capabilities, while DBMSs are limited to simple file retrieval.  
+   (c) DBMSs focus solely on storing images and multimedia, while file systems handle text files.  
+   (d) File systems provide robust data security features, which are absent in DBMSs.
+
+   answer: a — File systems primarily manage data in a hierarchical structure of files and directories, while DBMSs manage structured data with defined relationships.
+
+30. **Redundancy is dangerous as it is a potential threat to data** *[nipu bhai mcq 324]*  
+   (a) Integrity  
+   (b) Consistency  
+   (c) Sufficiency  
+   (d) Both (a) and (b) above
+
+   answer: d — Both (a) and (b) above  
+   explanation: Redundancy is dangerous as it is a potential threat to data integrity as well as data consistency.
+
+31. **Controlling redundancy in a database management system helps to** *[nipu bhai mcq 325]*  
+   (a) Avoid duplication of effort.  
+   (b) Avoid unnecessary wastage of storage space  
+   (c) Avoid inconsistence among data.  
+   (d) All of the above
+
+   answer: d — All of the above
+
+32. **Which of the following is not usually part of the responsibilities of a database administrator?** *[nipu bhai mcq 325]*  
+   (a) Approving structural changes to the database.  
+   (b) Designing data entry screens.  
+   (c) Ensuring that an adequate back-up regime is in place.  
+   (d) Issuing accounts to users and monitoring the performance of the system.
+
+   answer: b — Designing data entry screens.  
+   explanation: DBA manages structure, backup, security.
+
+33. **A specific example where physical data independence would not hold is** *[nipu bhai mcq 325]*  
+   (a) When data file is changed from an unordered file to a sorted file.  
+   (b) When an additional access structure, (example, an index) is created for a relation.  
+   (c) When DBA decides to store the data in a B tree.  
+   (d) When the user writes an application program to join tables.
+
+   answer: d — When the user writes an application program to join tables.  
+   explanation: physical data independence means storage changes should not affect program.
+
+34. **Data Independency in DBMS is known as** *[nipu bhai mcq 325]*  
+   (a) Data modeling  
+   (b) Data hiding  
+   (c) Data capturing  
+   (d) Data consistency
+
+   answer: a — Data modeling  
+   explanation: Data Independency in DBMS is known as Data Modelling.
+
+35. **The database environment has all of the following components except** *[nipu bhai mcq 325]*  
+   (a) Users  
+   (b) Separate files  
+   (c) Database  
+   (d) Database administration
+
+   answer: b — Separate files
+
+36. **The way a particular application views the data from the database that the application uses is a** *[nipu bhai mcq 325]*  
+   (a) Module  
+   (b) Relational  
+   (c) Schema  
+   (d) Subschema
+
+   answer: d — Subschema  
+   explanation: A subschema define a subset of schema, used by application to access only needed data.
+
+37. **A data dictionary doesn't provide information about** *[nipu bhai mcq 325]*  
+   (a) Where data is located  
+   (b) The size of the disk storage disk  
+   (c) Who owns or is responsible for the data.  
+   (d) How the data is used.
+
+   answer: b — The size of the disk storage disk  
+   explanation: Data dictionary provide information about: Where data is located. How data is used. Who is responsible for data.
+
+38. **The database administrator is, in effect, the coordinator between the — and the —** *[nipu bhai mcq 325]*  
+   (a) DBMS; database  
+   (b) Application program; database  
+   (c) Database; users  
+   (d) Application programs; users
+
+   answer: c — Database; users
+
+39. **Which of the following is not an advantage of the database approach?** *[nipu bhai mcq 326]*  
+   (a) Elimination of the data redundancy  
+   (b) Ability to associate related data  
+   (c) Increased security  
+   (d) All of the above are advantages
+
+   answer: d — All of the above are advantages
+
+40. **What does the data dictionary identify?** *[nipu bhai mcq 326]*  
+   (a) Field names  
+   (b) Field types  
+   (c) Field formates  
+   (d) All of the above
+
+   answer: d — All of the above  
+   explanation: Data dictionary identify field names, types and formats.
+
+41. **Which is one function of a database management system (DBMS)?** *[nipu bhai mcq 326]*  
+   (a) Ensuring usability  
+   (b) Identifying what a user needs  
+   (c) Deciding what to do with legacy systems  
+   (d) Preventing errors arising, while enabling multiple, simultaneous users
+
+   answer: d — Preventing errors arising, while enabling multiple, simultaneous users
+
+42. **Which of the following best describes the internal level of the ANSI/SPARC three level architecture?** *[nipu bhai mcq 326]*  
+   (a) The internal level is concerned with the layout of records and their locations within disk blocks.  
+   (b) The internal level is concerned with the data as seen by individuals internal to the enterprise.  
+   (c) The internal level is concerned with the users view of the data.  
+   (d) The internal level provides a conceptual view of the data structure.
+
+   answer: a — The internal level is concerned with the layout of records and their locations within disk blocks.
+
+43. **Manager's salary details are hidden from the employee. This is** *[nipu bhai mcq 330]*  
+   (a) Conceptual level data hiding  
+   (b) Physical level data hiding  
+   (c) External level data hiding  
+   (d) None of the above
+
+   answer: c — External level data hiding  
+   explanation: External level: It is the user's view of the database. Conceptual level: It is the logical structure of the entire database as seen by DBA. Physical level: Physical schema describes details of how data is stored: files, indices etc. on the random access disk system.
+
+### File Processing & Data Organization (6)
+
+1. **In user facilities, copying of all records onto a main store from permanent store is considered as-** *[Probashi Kallyan Bank Programmer: 2019 compact it 209 (ET: AUST)]*  
+   A) delete file  
+   B) rename file  
+   C) save file  
+   D) load file
+
+   answer: D — load file  
+   explanation: Loading copies the records from permanent storage into main memory ready for processing.
+
+2. **If master and transaction file have keys in same order, then it takes____** *[Probashi Kallyan Bank Programmer: 2019 compact it 209 (ET: AUST)]*  
+   A) less time  
+   B) more time  
+   C) many hours  
+   D) many days
+
+   answer: A — less time  
+   explanation: When both files are sorted on the same key they can be merged in a single pass, with no searching or re-sorting.
+
+3. **File used to update information in computer's master file is classified as** *[Probashi Kallyan Bank Programmer: 2019 compact it 210 (ET: AUST)]*  
+   A) transaction file  
+   B) direct file  
+   C) order file  
+   D) sequence file
+
+   answer: A — transaction file  
+   explanation: A transaction file holds the day's changes that are applied to the master file during the update run.
+
+4. **Interleaving of records to form one file containing all records is classified as ____.** *[Probashi Kallyan Bank Programmer: 2019 compact it 212 (ET: AUST)]*  
+   A) merging  
+   B) finding  
+   C) file learning  
+   D) searching
+
+   answer: A — merging  
+   explanation: Merging interleaves records from two or more sorted files into one file that keeps the ordering.
+
+5. **Set of numbers used to check all groups record within limits of data is classified as-** *[Probashi Kallyan Bank Programmer: 2019 compact it 213 (ET: AUST)]*  
+   A) variable check  
+   B) decimal check  
+   C) type check  
+   D) range check
+
+   answer: D — range check  
+   explanation: A range check verifies that each value falls between a defined lower and upper limit.
+
+6. **Process of converting data or information in the form of which is readily available for processing is called-** *[Probashi Kallyan Bank Programmer: 2019 compact it 214 (ET: AUST)]*  
+   A) encoding  
+   B) decoding  
+   C) translating  
+   D) data organization
+
+   answer: A — encoding  
+   explanation: Encoding converts data into the form the system can process.
+
+### Off-topic / Misplaced (3)
+
+1. **The ________ format is usually used to store data.** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 260 (ET: N/A)]*  
+   A) BCD  
+   B) Decimal  
+   C) Hexadecimal  
+   D) Octal
+
+   answer: A — BCD  
+   explanation: Binary Coded Decimal stores each decimal digit in its own four-bit group, which suits business and financial data.
+
+2. **From where the data is captured in the SQL Server Database?** *[Pubali Bank Limited Officer (IT) 2012 compact it 268 (ET: N/A)]*  
+   a. Automatic call decider  
+   b. Automation call distributor  
+   c. Automatic call distributor  
+   d. Automatic historical data
+
+   answer: c — Automatic call distributor  
+   explanation: The ACD records each call's routing and handling events, and those records are captured into the SQL Server database.
+
+3. **What is the purpose of data logger?** *[Pubali Bank Limited Officer (IT) 2012 compact it 268 (ET: N/A)]*  
+   a. keeps historical data  
+   b. keeps all the data for delivery purpose  
+   c. keeps the code for the tracking  
+   d. keeps automatic call distribution
+
+   answer: a — keeps historical data  
+   explanation: The Logger writes call and configuration records to the database so historical reports can be produced.
 
 ## Model Test: BB AD (ICT) Exam Two — Database Management (40)
 
@@ -946,336 +1444,7 @@
    answer: a — RAW  
    explanation: RAW data type can store unstructured data.
 
-## DBMS Concepts & Architecture (36)
-
-### DBMS Concepts, Architecture & Administration (27)
-
-1. **Data about data is called-** *[Combined Bank Officer (IT) 04.10.2024 compact it 16 (ET: BIBM)]*  
-   (a) Data dictionary  
-   (b) Data bank  
-   (c) Meta Data  
-   (d) Warehouse
-
-   answer: c — Meta Data  
-   explanation: Metadata describes other data — column names, types, sizes and constraints — rather than the values themselves.
-
-2. **Which level of abstraction specifies the data and relationships between data?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
-   **Ans:** Conceptual Level (Logical Level)
-
-   answer: Conceptual Level (Logical Level)  
-   explanation: The conceptual level describes what data is stored and how the items relate, hiding the physical storage details from the user.
-
-3. **Which of the following is not a function of a database administrator?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 131 (ET: N/A)]*  
-   a) Database the design  
-   b) Backing up the database  
-   c) Query processing  
-   d) User coordination
-
-   answer: c — Query processing  
-   explanation: Query processing is done automatically by the DBMS engine; the DBA designs the schema, takes backups and manages users.
-
-4. **Assume that you want to improve database performance and willing to see the amount of swap space. Which command you can use in LINUX OS environment?** *[Sonali and Janata Bank Assistant Database Administrator 25.09.2021 compact it 111 (ET: N/A)]*  
-   a) Lsps -a  
-   b) Swapinfo -m  
-   c) Swapon -s  
-   d) Swap -l and Swap -s
-
-   answer: c — Swapon -s  
-   explanation: swapon -s lists each swap area with its size and usage on Linux.
-
-5. **In oracle to change the DB_Block_size parameter, you need to-** *[Sonali and Janata Bank Assistant Database Administrator 25.09.2021 compact it 111 (ET: N/A)]*  
-   a) Re-create the database  
-   b) Alter the database  
-   c) Move database to temporary  
-   d) Update the table types of the database
-
-   answer: a — Re-create the database  
-   explanation: DB_BLOCK_SIZE is fixed when the database is created and cannot be altered afterwards, so the database must be rebuilt.
-
-6. **Which of the following controls the execution of application program and UI in two tier client/server architecture?** *[Sonali and Janata Bank Assistant Database Administrator 25.09.2021 compact it 111 (ET: N/A)]*  
-   a) Modulation side  
-   b) Server side  
-   c) Host side  
-   d) None of the above
-
-   answer: c — Host side  
-   explanation: In a two-tier design the client host runs the user interface and application logic while the server only manages the data. 
-
-7. **LGWR process writes information into-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 112 (ET: N/A)]*  
-   a) Database files  
-   b) Control Files  
-   c) Redo log Files  
-   d) All of the above
-
-   answer: c — Redo log Files  
-   explanation: The Log Writer flushes the redo log buffer to the online redo log files so committed changes can be recovered.
-
-8. **Data integrity problems in a DBMS is caused due to-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 114 (ET: N/A)]*  
-   a) Missing Data  
-   b) Data inconsistency  
-   c) Data Redundancy  
-   d) Security constraints
-
-   answer: c — Data Redundancy  
-   explanation: When the same fact is stored in several places, updating one copy and not the others leaves the database inconsistent.
-
-9. **A collection of conceptual tools for describing data, data relationships, data semantics, and consistency constraints, is known as-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 114 (ET: N/A)]*  
-   a) Data organization  
-   b) Data Binding  
-   c) Data schemas  
-   d) Data models
-
-   answer: d — Data models  
-   explanation: A data model is the set of concepts used to describe data, relationships, semantics and constraints.
-
-10. **Which is the oracle component that contains the memory structures and background process?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 117 (ET: N/A)]*  
-   a) Instance  
-   b) Server  
-   c) SGA  
-   d) Database files
-
-   answer: a — Instance  
-   explanation: An Oracle instance is the SGA memory structures plus the background processes; the database is the files on disk.
-
-11. **The three different application logic components are which of the following?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 117 (ET: N/A)]*  
-   a) Presentation, Client, and Storage  
-   b) Presentation, Client, and Processing  
-   c) Presentation, Processing, and Storage  
-   d) Presentation, Processing, and Network
-
-   answer: c — Presentation, Processing, and Storage  
-   explanation: Application logic splits into the presentation layer, the processing (business logic) layer and the data storage layer.
-
-12. **Of the functions provided by a DBMS. Which of the following is a means for achieving protection for data confidentiality?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 117 (ET: N/A)]*  
-   a) Checking referential constraints when the data is updated  
-   b) Managing a transaction that combines a series of processes as a logical Unit.  
-   c) Managing the data access rights of users.  
-   d) Placing an exclusive lock on the data before it is updated
-
-   answer: c — Managing the data access rights of users  
-   explanation: Confidentiality is protected by granting each user only the privileges they need; the other options address integrity or concurrency.
-
-13. **Oracle materialized views or SNAPSHOTS is used-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 118 (ET: N/A)]*  
-   a) Hiding data from users  
-   b) Dynamic data replication  
-   c) Table Space Reduction  
-   d) Data Abstraction
-
-   answer: b — Dynamic data replication  
-   explanation: A materialized view stores a physical copy of a query result and refreshes it, which is how snapshots replicate data between sites.
-
-14. **A distributed database has which of the following advantages over a centralized database?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 118 (ET: N/A)]*  
-   a) Software cost  
-   b) Software complexity  
-   c) Slow Response  
-   d) Modular growth
-
-   answer: d — Modular growth  
-   explanation: A distributed database lets new sites and servers be added incrementally without redesigning the whole system.
-
-15. **In Oracle DBMS, LGWR process is a-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 100 (ET: N/A)]*  
-   (a) Foreground Process  
-   (b) Background Process  
-   (c) High Priority Process  
-   (d) Batch Process
-
-   answer: b — Background Process  
-   explanation: LGWR is one of Oracle's mandatory background processes, started with the instance.
-
-16. **Which one of the following is a No-SQL Database?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 103 (ET: N/A)]*  
-   (a) MongoDB  
-   (b) CasperDB  
-   (c) ZBase  
-   (d) All of the above
-
-   answer: a — MongoDB  
-   explanation: MongoDB is a document-oriented NoSQL database; CasperDB and ZBase are not standard products.
-
-17. **Which one of the following statements is true with respect to a Database Management System?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 104 (ET: N/A)]*  
-   (a) Super key and candidate keys are similar  
-   (b) Candidate keys and Unique Keys are similar  
-   (c) Unique Keys and Primary Keys are similar  
-   (d) Candidate keys and Primary keys are similar
-
-   answer: b — Candidate keys and Unique Keys are similar  
-   explanation: Every candidate key uniquely identifies a row and is enforced by a UNIQUE constraint; a super key need not be minimal and a primary key is just the one candidate key chosen. 
-
-18. **The collection of information stored in the database at a particular moment is called-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 165 (ET: N/A)]*  
-   a) Schema  
-   b) Instance  
-   c) Relation  
-   d) Record
-
-   answer: b — Instance  
-   explanation: A schema is the design, while the instance is the actual data held at a given moment.
-
-19. **Running the given task in less time by increasing the degree of parallelism in DBMS is called ________.** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 174 (ET: N/A)]*  
-   a) scale up  
-   b) roll up  
-   c) speedup  
-   d) Data Warehouse
-
-   answer: c — speedup  
-   explanation: Speedup means finishing the same task faster by adding parallel resources; scale-up means handling a larger task in the same time.
-
-20. **Which of the following term refers to the degree to which data in a database system are accurate and correct?** *[Probashi Kallyan Bank Assistant Programmer: 2019 compact it 217 (ET: AUST)]*  
-   A) Data integrity  
-   B) Data security  
-   C) Data Validity  
-   D) None of these
-
-   answer: A — Data integrity  
-   explanation: Data integrity means the stored data is accurate, consistent and valid throughout its life.
-
-21. **Which one is an example of DBMS?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
-   A. MS word  
-   B. MS Excel  
-   C. C++  
-   D. MS Access
-
-   answer: D — MS Access  
-   explanation: MS Access is a relational database management system; Word and Excel are office applications and C++ is a language.
-
-22. **In the hypermedia database, information bits are stored in the form of:** *[BPSC Assistant Maintenance Engineer 2019 compact it 193 (ET: N/A)]*  
-   (a) Cubes  
-   (b) Nodes  
-   (c) Signals  
-   (d) Symbols
-
-   answer: b — Nodes  
-   explanation: Hypermedia stores information in nodes that are joined by links the user can follow.
-
-23. **Data directory contains detail of-** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 250 (ET: N/A)]*  
-   A) Data structure  
-   B) Data flows  
-   C) Data store  
-   D) None
-
-   answer: A — Data structure  
-   explanation: The data dictionary or directory records the definitions of the data — names, types, lengths and structure.
-
-24. **Which of the following terms refers to the degree to which data in a database system are accurate and correct?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 250 (ET: N/A)]*  
-   A) Data integrity  
-   B) Data security  
-   C) Data validity  
-   D) None of the above
-
-   answer: A — Data integrity  
-   explanation: Integrity is the measure of how accurate and correct the data in the database is.
-
-25. **The following are functions of a DBMS except ________** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 251 (ET: N/A)]*  
-   A) creating and processing forms  
-   B) creating databases  
-   C) processing data  
-   D) administrating databases
-
-   answer: A — creating and processing forms  
-   explanation: Forms belong to the application front end; the DBMS creates databases, processes data and supports administration.
-
-26. **Whis is a relational databased management system (RDBMS)?** *[BPSC AP/AME 29-10-2026]*  
-    ক) MySQL  
-    খ) Python  
-    গ) Java  
-    ঘ) Linux
-
-    answer: ক — MySQL  
-    explanation: `MySQL` হলো একটি জনপ্রিয় Relational Database Management System (RDBMS)। Python ও Java হলো প্রোগ্রামিং ভাষা এবং Linux হলো অপারেটিং সিস্টেম।
-
-27. **Which technique distributes database data across multiple nodes?** *[Assistant Maintenance Engineer 28-11-2026]*  
-   A) Normalization  
-   B) Caching  
-   C) Sharding  
-   D) Indexing
-
-   answer: C — Sharding  
-   explanation: Sharding horizontally splits a dataset into smaller parts and distributes them across database servers.
-
-### File Processing & Data Organization (6)
-
-1. **In user facilities, copying of all records onto a main store from permanent store is considered as-** *[Probashi Kallyan Bank Programmer: 2019 compact it 209 (ET: AUST)]*  
-   A) delete file  
-   B) rename file  
-   C) save file  
-   D) load file
-
-   answer: D — load file  
-   explanation: Loading copies the records from permanent storage into main memory ready for processing.
-
-2. **If master and transaction file have keys in same order, then it takes____** *[Probashi Kallyan Bank Programmer: 2019 compact it 209 (ET: AUST)]*  
-   A) less time  
-   B) more time  
-   C) many hours  
-   D) many days
-
-   answer: A — less time  
-   explanation: When both files are sorted on the same key they can be merged in a single pass, with no searching or re-sorting.
-
-3. **File used to update information in computer's master file is classified as** *[Probashi Kallyan Bank Programmer: 2019 compact it 210 (ET: AUST)]*  
-   A) transaction file  
-   B) direct file  
-   C) order file  
-   D) sequence file
-
-   answer: A — transaction file  
-   explanation: A transaction file holds the day's changes that are applied to the master file during the update run.
-
-4. **Interleaving of records to form one file containing all records is classified as ____.** *[Probashi Kallyan Bank Programmer: 2019 compact it 212 (ET: AUST)]*  
-   A) merging  
-   B) finding  
-   C) file learning  
-   D) searching
-
-   answer: A — merging  
-   explanation: Merging interleaves records from two or more sorted files into one file that keeps the ordering.
-
-5. **Set of numbers used to check all groups record within limits of data is classified as-** *[Probashi Kallyan Bank Programmer: 2019 compact it 213 (ET: AUST)]*  
-   A) variable check  
-   B) decimal check  
-   C) type check  
-   D) range check
-
-   answer: D — range check  
-   explanation: A range check verifies that each value falls between a defined lower and upper limit.
-
-6. **Process of converting data or information in the form of which is readily available for processing is called-** *[Probashi Kallyan Bank Programmer: 2019 compact it 214 (ET: AUST)]*  
-   A) encoding  
-   B) decoding  
-   C) translating  
-   D) data organization
-
-   answer: A — encoding  
-   explanation: Encoding converts data into the form the system can process.
-
-### Off-topic / Misplaced (3)
-
-1. **The ________ format is usually used to store data.** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 260 (ET: N/A)]*  
-   A) BCD  
-   B) Decimal  
-   C) Hexadecimal  
-   D) Octal
-
-   answer: A — BCD  
-   explanation: Binary Coded Decimal stores each decimal digit in its own four-bit group, which suits business and financial data.
-
-2. **From where the data is captured in the SQL Server Database?** *[Pubali Bank Limited Officer (IT) 2012 compact it 268 (ET: N/A)]*  
-   a. Automatic call decider  
-   b. Automation call distributor  
-   c. Automatic call distributor  
-   d. Automatic historical data
-
-   answer: c — Automatic call distributor  
-   explanation: The ACD records each call's routing and handling events, and those records are captured into the SQL Server database.
-
-3. **What is the purpose of data logger?** *[Pubali Bank Limited Officer (IT) 2012 compact it 268 (ET: N/A)]*  
-   a. keeps historical data  
-   b. keeps all the data for delivery purpose  
-   c. keeps the code for the tracking  
-   d. keeps automatic call distribution
-
-   answer: a — keeps historical data  
-   explanation: The Logger writes call and configuration records to the database so historical reports can be produced.
-
-## Normalization (17)
+## Normalization (34)
 
 1. **Which normal form is considered adequate for normal relational database design?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
    a) 2NF  
@@ -1427,6 +1596,791 @@
     answer: ক — Database normalization  
     explanation: `BCNF` (Boyce-Codd Normal Form) হলো Database Normalization-এর একটি উচ্চতর স্তর যা 3NF-এর চেয়েও কঠোর এবং ডেটা রিডানড্যান্সি ও অ্যানোমালি দূর করতে ব্যবহৃত হয়।
 
+18. **Which normal form is used to remove partial dependency?** *[SO-IT-2026 nipu bhai mcq 340]*  
+   (a) First Normal Form (1NF)  
+   (b) Second Normal Form (2NF)  
+   (c) Third Normal Form (3NF)  
+   (d) Boyce-Codd Normal Form (BCNF)
+
+   answer: b — Second Normal Form (2NF)
+
+19. **Which normal form is considered adequate for relational database design?** *[nipu bhai mcq 340]*  
+   (a) 2 NF  
+   (b) 3 NF  
+   (c) 4NF  
+   (d) BCNF
+
+   answer: b — 3 NF  
+   explanation: 3NF is considered to be most adequate to relational database design. It always preserves dependency as compare to BCNF which is more restrictive form of 3NF. Although it does not eliminate redundancy due to MVD's but it does satisfies two essential properties. 1. If eliminates redundancy due to FD's. 2. It preserves FD's. 4NF is not considered to be adequate because does not preserve FD's always.
+
+20. **By normalizing relations or sets of relations, one minimizes ____.** *[nipu bhai mcq 340]*  
+   (a) Data  
+   (b) Fields  
+   (c) Redundancy  
+   (d) Database
+
+   answer: c — Redundancy  
+   explanation: By normalizing relations or sets of relations, one minimizes redundancy.
+
+21. **When a relation is in 2NF and there is ____, it is in 3NF.** *[nipu bhai mcq 340]*  
+   (a) Transitive Dependency  
+   (b) No Transition Dependency  
+   (c) Relational Dependency  
+   (d) No Relational Dependency
+
+   answer: b — No Transition Dependency  
+   explanation: When a relation is in 2NF and there is no transition dependency, it is in 3NF.
+
+22. **What is TRUE about the First Normal Form (1NF)?** *[nipu bhai mcq 340]*  
+   (a) If a relation contains an atomic value, it will be 1NF.  
+   (b) A table attribute cannot contain more than one value, according to this rule.  
+   (c) A single-valued attribute can only be stored in it.  
+   (d) All of the above
+
+   answer: d — All of the above  
+   explanation: In case of First Normal Form (1NF)- If a relation contains an atomic value, it will be 1NF. A table attribute cannot contain more than one value, according to this rule. A single-valued attribute can only be stored in it.
+
+23. **What is TRUE about the Second Normal Form (2NF)?** *[nipu bhai mcq 340]*  
+   (a) Relational must belong to 1NF in the 2NF.  
+   (b) All attributes other than the primary key are fully functional in the second normal form  
+   (c) Both A and B  
+   (d) None of the above
+
+   answer: c — Both A and B  
+   explanation: In case of Second Normal Form (2NF) - Relational must belong to 1NF in the 2NF. All attributes other than the primary key are fully functional in the second normal form
+
+24. **What is TRUE about the Third Normal Form (3NF)?** *[nipu bhai mcq 340]*  
+   (a) When a relation is in 2NF and does not contain transitive partial dependencies, it will be in 3NF.  
+   (b) Data duplication is reduced by using 3NF.  
+   (c) It helps maintain the integrity of the data.  
+   (d) All of the above
+
+   answer: d — All of the above  
+   explanation: In case of Third Normal Form (3NF) - When a relation is in 2NF and does not contain transitive partial dependencies, it will be in 3NF. Data duplication is reduced by using 3NF. It helps maintain the integrity of the data.
+
+25. **If every non key attribute is functionally dependent on the primary key, then the relation will be in** *[nipu bhai mcq 341]*  
+   (a) First normal form  
+   (b) Second normal form.  
+   (c) Third normal form  
+   (d) Fourth normal form
+
+   answer: c — Third normal form  
+   explanation: Consider, X → A Since, X is a non key attribute and A is the prime attribute which in turn is consisting of prime attributes the given relation is free from transitive dependency and hence the given relation will be in 3NF
+
+26. **Given the functional dependencies: X → W, X → Y, Y → Z and Z → PQ. Which of the following does not hold good?** *[nipu bhai mcq 341]*  
+   (a) X→ Z  
+   (b) W → Z  
+   (c) X → WY  
+   (d) None of these
+
+   answer: c — X → WY  
+   explanation: Here, X → W, X → Y, Y → Z, Z → PQ. Since, X → Y, Y → Z ⇒ X → Z; X → Y, X → W ⇒ X → YW. Since there is no FD's for which W functionally depends on other attributes.
+
+27. **For a database relation A(a, b, c, d) where the domains of a, b, c and d include only atomic values, only the following functional dependencies and those that can be inferred from them hold. a → c, b → d. The relation is in** *[nipu bhai mcq 341]*  
+   (a) First normal form but not in second normal form  
+   (b) Second normal form but not in third normal form  
+   (c) Third normal form.  
+   (d) None of the above
+
+   answer: a — First normal form but not in second normal form  
+   explanation: Since for Database relation R(a, b, c, d) all values are atomic and a → c, b → d. Here neither a, b, c, d are primary key. The primary key is 'ab' prime attributes – (a, b) here part of key (a in a → c and b in b → d) is dependent on non key hence there is a partial dependency and the relation is not in 2NF
+
+28. **Third normal form is inadequate in situations where the relation** *[nipu bhai mcq 341]*  
+   (a) Has multiple candidate keys  
+   (b) Has candidate keys that are composite  
+   (c) Has overlapped candidate keys  
+   (d) All of the above
+
+   answer: d — All of the above  
+   explanation: Third normal form is considered adequate for relational database design. It is inadequate in all situations with the relation having multiple, composite or overlapping candidate keys.
+
+29. **If a relation scheme is in BCNF, then it is also in** *[nipu bhai mcq 342]*  
+   (a) First normal form  
+   (b) Second normal form  
+   (c) Third normal form  
+   (d) All of the above
+
+   answer: d — All of the above  
+   explanation: BCNF is the more restrictive compared to 3NF. 3NF is more restrictive as compared to 2NF and so on.
+
+30. **For relation R(A, B, C, D, E, F) the set of FD's are [A → BC, B → CD, C → DE, D → EF, E → FA] What is the candidate key for R?** *[nipu bhai mcq 342]*  
+   (a) A  
+   (b) C  
+   (c) D  
+   (d) F
+
+   answer: d — F  
+   explanation: According to the given set of functional dependencies A+ = ACE (hence not a key) C+ = CEA (hence not a key) D+ = DEAC (hence not a key) F+ = ABDEFC (key)
+
+31. **A set of FDs is given for a relation R(A, B, C, D, E, F, G): (A → B, BC → DE, AEF → G). What is the closure of {A, C}+ under this set?** *[nipu bhai mcq 342]*  
+   (a) A, B, C  
+   (b) A, B, C, D  
+   (c) A, B, C, D, E, F  
+   (d) A, B, C, D, E
+
+   answer: d — A, B, C, D, E  
+   explanation: R(A, B, C, D, E, F, G) As A → B, BC → DE ∴ (AC)+ = {A, B, C, D, E} Hence (d) is the correct option.
+
+32. **Relation R has attributes A, B, C, D, E, F, G, H, I, J and satisfies FD's: ABD → E, C → J, AB → G, CI → I, B → F, G → HI. Find candidate key** *[nipu bhai mcq 343]*  
+   (a) A, B, C. I  
+   (b) A, B, C, D, G  
+   (c) A, B, C, D, E  
+   (d) A, B, C, D
+
+   answer: d — A, B, C, D  
+   explanation: R(A, B, C, D, E, F, G, H, I, J) A+ = {A}; (ABCD)+ = {A, B, C, D, G, E, F, H, I}; B+ = {B, F}; C+ = {C, J}; Hence (ABCD) is the candidate key; D+ = {D}; E+ = {E}; F+ = {F}; G+ = {G, H, I}
+
+33. **Consider the relation R with four attributes A, B, C and D the functional dependencies {(A, B) → (C, D) and C → D}. Which of the following statements is/are correct?** *[nipu bhai mcq 343]*  
+   (a) C is key for relation R  
+   (b) R is in 3 NF  
+   (c) Functional dependency C → D violates 3 NF  
+   (d) R is in BCNF
+
+   answer: c — Functional dependency C → D violates 3 NF  
+   explanation: {(A, B) → (C, D) and C → D} for (A, B) → (C, D) The candidate key is A B also if C → D i.e. non key going for non-key hence C is neither a key and D is not a prime attribute hence C → D violating 3NF condition.
+
+34. **Consider a relation schema R= (A, B, C, D, E, F, G, H, I) on which the following functional dependency hold (ABD → E, AB → G, B → F, C → J, CJ → I. G → H) then what are the candidate keys of R?** *[nipu bhai mcq 343]*  
+   (a) A, B, C, D  
+   (b) A, B, G, F  
+   (c) A, B, C, I  
+   (d) A, B, C
+
+   answer: a — A, B, C, D  
+   explanation: R = {A, B, C, D, E, F, G, I} FD = {ABD → E, AB → G, B → F, C → J. CJ → I, G → H} Since J does not belong to the R hence the Functional Dependency C → J and CJ → I is not valid but C → I is valid. Hence the remaining FD's are {ABD → E, AB → G, B → F, C → I, G → H} ∴ The candidate key is {A, B, C, D}
+
+## Keys in DBMS (27)
+
+### Keys, Constraints & Uniqueness (25)
+
+1. **The key selected from the sets of candidate keys by database design is called ______ key:** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
+   (ক) Candidate  
+   (খ) Primary  
+   (গ) Super  
+   (ঘ) Foreign
+
+   answer: খ — Primary  
+   explanation: The designer picks one candidate key to identify rows, and that chosen key becomes the primary key.
+
+2. **Which of the following types of table constraints prevents the entry of duplicate rows?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 58 (ET: N/A)]*  
+   (ক) Foreign keys  
+   (খ) Primary keys  
+   (গ) Unique keys  
+   (ঘ) Candidate keys
+
+   answer: গ — Unique keys  
+   explanation: A UNIQUE constraint rejects any row whose value repeats one already stored, which is what stops duplicates.
+
+3. **Referential integrity in a DBMS is a form of-** *[Sonali and Janata Bank Assistant Database Administrator 25.09.2021 compact it 111 (ET: N/A)]*  
+   a) Foreign key  
+   b) Primary key  
+   c) Assertion  
+   d) Referential constraint
+
+   answer: d — Referential constraint  
+   explanation: Referential integrity is the constraint that a foreign key value must match an existing primary key value or be null, and it is enforced through foreign keys. 
+
+4. **Needing to assess the validity of assumed referential integrity constraints on foreign keys is a(n) _________ of normalization.** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 113 (ET: N/A)]*  
+   a) advantage  
+   b) disadvantage  
+   c) either an advantage or disadvantage  
+   d) neither an advantage nor disadvantage
+
+   answer: b — disadvantage  
+   explanation: Splitting tables creates more foreign keys, and every one of them has to be checked on each insert, update and delete, which costs work.
+
+5. **The maximum number of super keys for the relation schema R (E, F, G, H) with E as the key is-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 118 (ET: N/A)]*  
+   a) 5  
+   b) 6  
+   c) 7  
+   d) 8
+
+   answer: d — 8  
+   explanation: Any attribute set containing E is a super key, and the other three attributes give 2³ = 8 possible combinations.
+
+6. **Which of the following is a group of one or more attributes that uniquely identifies a row?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 234 (ET: N/A)]*  
+   A) Key  
+   B) Determinant  
+   C) Tuple  
+   D) Relation
+
+   answer: A — Key  
+   explanation: A key is one or more attributes whose values uniquely identify a row.
+
+7. **For every relationship, how many possible sets of minimum cardinalities are there?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 235 (ET: N/A)]*  
+   A) Two  
+   B) Three  
+   C) Four  
+   D) Six
+
+   answer: C — Four  
+   explanation: Each side's minimum cardinality is either 0 or 1, so the two sides give 2 × 2 = 4 combinations.
+
+8. **A primary key must also be-** *[Combined Bank Senior Officer (IT) 2018 compact it 223 (ET: DU)]*  
+   A) Foreign key  
+   B) Unique  
+   C) Identical  
+   D) Case sensitive
+
+   answer: B — Unique  
+   explanation: A primary key must uniquely identify each row and cannot be null.
+
+9. **The subset of super key is a candidate key under what condition?** *[Combined 3 Bank Assistant Programmer 2018 compact it 231 (ET: N/A)]*  
+   A) No proper subset is a super key  
+   B) All subsets are super keys  
+   C) Subset is a super key  
+   D) Each subset is a super key
+
+   answer: A — No proper subset is a super key  
+   explanation: A candidate key is a minimal super key — remove any attribute and it stops identifying rows uniquely.
+
+10. **In airline reservation system, the entities are date, flight number, place of departure, destination, type of plane and seats available. The primary key is** *[nipu bhai mcq 330]*  
+   (a) Flight number  
+   (b) Flight number + place of departure  
+   (c) Flight number + date  
+   (d) Flight number + destination
+
+   answer: c — Flight number + date  
+   explanation: The primary key is used to identify uniquely each and every entity. In which no attribute is redundant. By using the flight number and date we can identify the information regarding any plane.
+
+11. **What is TRUE about Keys?** *[nipu bhai mcq 330]*  
+   (a) Relational databases rely heavily on keys  
+   (b) Any row or record in the table can be uniquely identified with this field  
+   (c) Relationships between tables can also be established using it  
+   (d) All of the above
+
+   answer: d — All of the above  
+   explanation: In case of Keys - i. Relational databases rely heavily on keys ii. Any row or record in the table can be uniquely identified with this field iii. Relationships between tables can also be established using it
+
+12. **Which one is used to uniquely identify a record in a database table?** *[SO-IT-2026 nipu bhai mcq 332]*  
+   (a) Foreign Key  
+   (b) Primary Key  
+   (c) Candidate Key  
+   (d) Composite Key
+
+   answer: b — Primary Key
+
+13. **What is TRUE about the Candidate key?** *[nipu bhai mcq 332]*  
+   (a) Candidate keys are considered for all attributes except the primary key  
+   (b) Both the candidate keys and the primary key are equally strong  
+   (c) Both A and B  
+   (d) None of the above
+
+   answer: c — Both A and B  
+   explanation: In case of Candidate Key - Candidate keys are considered for all attributes except the primary key Both the candidate keys and the primary key are equally strong
+
+14. **কোনটি দিয়ে Database Table এ uniqueness নিশ্চিত করা হয়?** *[BPSC-ANE-2019, BPSC-AP-2020 nipu bhai mcq 332]*  
+   (a) Primary Key  
+   (b) Foreign Key  
+   (c) Entity  
+   (d) Relation
+
+   answer: a — Primary Key
+
+15. **Choose the correct statements:** *[nipu bhai mcq 332]*  
+   (a) An alternate key is a candidate key that is not a primary key.  
+   (b) An alternate key is a primary key that is not a candidate key.  
+   (c) An alternate key is a candidate key that is also a primary key.  
+   (d) None of the above
+
+   answer: a — An alternate key is a candidate key that is not a primary key.  
+   explanation: An alternate key is a key associated with one or more columns whose values uniquely identify every row in the table, but where is not the primary key. So, it can be said that an alternate key is a candidate key which is not a primary key.
+
+16. **An attribute of the table matching the primary key of another table, is called as** *[nipu bhai mcq 333]*  
+   (a) Foreign key  
+   (b) Secondary key  
+   (c) Candidate key  
+   (d) Composite key
+
+   answer: a — Foreign key  
+   explanation: A foreign key is an attribute (or a collection of attributes) in one relation that uniquely identities a raw of another relation or the same relation.
+
+17. **The employee salary should not be greater than 2000. This is** *[nipu bhai mcq 333]*  
+   (a) Integrity constraint  
+   (b) Referential constraint  
+   (c) Over-defined constraint  
+   (d) Feasible constraint
+
+   answer: a — Integrity constraint  
+   explanation: One type of Integrity constraint is domain. Constraints which says that the value of attribute must be within the domain. Here domain is that the employee salary should not be greater than 2000.
+
+18. **A super key is defined as a set of attributes that** *[nipu bhai mcq 333]*  
+   (a) uniquely identifies a tuple and has no redundant attribute  
+   (b) uniquely identifies a tuple but may contain extra attributes  
+   (c) is chosen by the DBA only  
+   (d) is always minimal
+
+   answer: b — uniquely identifies a tuple but may contain extra attributes  
+   explanation: A super key uniquely identifies a tuple, but it may include unnecessary (extra) attributes.
+
+19. **Which of the following is a minimal super key?** *[nipu bhai mcq 333]*  
+   (a) Super key  
+   (b) Foreign key  
+   (c) Candidate key  
+   (d) Composite key
+
+   answer: c — Candidate key  
+   explanation: A candidate key is a super key with no redundant attributes (minimal).
+
+20. **If a relation has more than one candidate key, then** *[nipu bhai mcq 333]*  
+   (a) all are primary keys  
+   (b) one is chosen as primary key and others are alternate keys  
+   (c) none can be primary key  
+   (d) all are foreign keys
+
+   answer: b — one is chosen as primary key and others are alternate keys  
+   explanation: Only one candidate key is selected as the primary key; the rest become alternate keys.
+
+21. **Select the correct statement from the following on referential integrity.** *[nipu bhai mcq 337]*  
+   (a) Referential integrity constraints check whether the primary key values are unique.  
+   (b) Referential integrity constraints are specified between two relations in a schema.  
+   (c) Referential integrity constraints check whether an attribute value lies in the given range.  
+   (d) Referential integrity constraints are specified between entities having recursive relationships
+
+   answer: b — Referential integrity constraints are specified between two relations in a schema.  
+   explanation: Referential integrity constraint is a constraint of data which, when satisfied requires that: "Every value of one attribute of a relation to exist as a value of another attribute in a different relation
+
+22. **Consider the following statements 1. An entity integrity constraint states that no primary key value can be null 2. A referential integrity constraint is specified between two relations 3. A foreign key cannot be used to refer to its own relation. Identify which of the above statements is/are correct?** *[nipu bhai mcq 338]*  
+   (a) Only 1  
+   (b) Only 2  
+   (c) Only 2 and 3  
+   (d) Only 1 and 2
+
+   answer: d — Only 1 and 2
+
+23. **Which of the following statements concerning relational database is true?** *[nipu bhai mcq 338]*  
+   (a) A foreign key field may be null.  
+   (b) A primary key field may be null.  
+   (c) All relations must be in at least third normal form  
+   (d) The primary key fields of a relation must be adjacent
+
+   answer: a — A foreign key field may be null.  
+   explanation: A foreign key field may be null since there may be no entries in the referenced relations for the foreign key attribute.
+
+24. **Consider the entity relationship which consists of two entity sets, customer and loan, related through a binary relationship set borrower. A directed line(->) from the relationship set borrower to the entity set loan specified that borrower is either a______ or ______ relationship.** *[nipu bhai mcq 338]*  
+   (a) One to one, many to one  
+   (b) many to many, one to many  
+   (c) Many to many, one to one  
+   (d) One to One, Many to Many
+
+   answer: a — One to one, many to one
+
+25. **If a system can enforce referential integrity, then this ensures that** *[nipu bhai mcq 338]*  
+   (a) A record can never contain a null value for a foreign key attribute.  
+   (b) A non-null foreign key attribute always refers to another record.  
+   (c) A foreign key attributes in a record always refers to another record which contains nulls.  
+   (d) A foreign key attribute in a record always refers to another record which does not contain nulls.
+
+   answer: b — A non-null foreign key attribute always refers to another record.
+
+### Off-topic / Misplaced (2)
+
+1. **What represents a row in a relational database?** *[Combined Bank Senior Officer (IT) 2018 compact it 224 (ET: DU)]*  
+   A) variable  
+   B) tuple  
+   C) entity  
+   D) field
+
+   answer: B — tuple  
+   explanation: In relational terminology a row is a tuple and a column is an attribute.
+
+2. **With SQL how can you insert "Olsen" as the "LastName" in the "Persons" table?** *[Bangladesh Bank Assistant Programmer 2011 compact it 273 (ET: N/A)]*  
+   a. INSERT INTO Persons(LastName) VALUES('Olsen')  
+   b. INSERT INTO Persons (Olsen) VALUES('LastName')  
+   c. INSERT INTO Person ('Olsen') INTO LastName  
+   d. INSERT INTO Persons (LastName= 'Olsen')
+
+   answer: a — INSERT INTO Persons(LastName) VALUES('Olsen')  
+   explanation: INSERT names the columns in parentheses and supplies the matching values after VALUES.
+
+## ER Diagram & Data Modeling (25)
+
+1. **Let E1 and E2 be two entities in an E/R diagram with simple single-valued attributes. R1 and R2 are two relationships between E1 and E2, where R1 is one-to-many and R2 is many-to-many. R1 and R2 do not have any attributes of their own. What is the minimum number of tables required to represent this situation in the relational model?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 112 (ET: N/A)]*  
+   a) 2  
+   b) 3  
+   c) 4  
+   d) 5
+
+   answer: b — 3  
+   explanation: E1 and E2 each need a table, the one-to-many R1 folds into the "many" side as a foreign key, but the many-to-many R2 needs its own table.
+
+2. **Which of the following is an appropriate description of the mapping between the relational model and relational database as its implementations?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 114 (ET: N/A)]*  
+   a) A domain is mapped to a character type or a character string type.  
+   b) A relation is mapped to a table  
+   c) Attributes and columns are ordered from left to right  
+   d) Neither tuples nor rows have duplicates
+
+   answer: b — A relation is mapped to a table  
+   explanation: In the relational model a relation becomes a table, a tuple becomes a row and an attribute becomes a column.
+
+3. **What is the min and max number of tables required to convert an ER diagram with 2 entities and 1 relationship between them with partial participation constraints of both entities?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 105 (ET: N/A)]*  
+   (a) Min 1 and max 2  
+   (b) Min 1 and max 3  
+   (c) Min 2 and max 3  
+   (d) Min 2 and max 2
+
+   answer: c — Min 2 and max 3  
+   explanation: The two entities always need their own tables, and with partial participation on both sides the relationship needs a third table, though it can sometimes be merged.
+
+4. **Consider an Entity-relationship from entity set E1 to entity set E2. If E1 and E2 participate totally in R and cardinality of E1 is greater that the cardinality of E2. Which of the following is true about R?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 90 (ET: N/A)]*  
+   a. Every entity in E1 is associated with exactly one entity in E2  
+   b. Some entity in E1 is associated with more than one entity in E2  
+   c. Every entity in E2 is associated with exactly one entity in E1  
+   d. Every entity in E2 is associated with at most one entity in E1
+
+   answer: a — Every entity in E1 is associated with exactly one entity in E2  
+   explanation: R is many-to-one from E1 to E2 and E1 participates totally, so each E1 entity maps to exactly one E2 entity.
+
+5. **A relationship is given below in an ER diagram How many tables can be created (preferred) from below diagram?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 165 (ET: N/A)]*
+   ```
+   +------------+               +-----------+
+   | instructor |               |  student  |
+   +------------+               +-----------+
+   | ID         |  /---------\  | ID        |
+   | name       |--< advisor >--| name      |
+   | salary     |  \---------/  | tot_cred  |
+   +------------+               +-----------+
+   ```
+   a) No definite numbers  
+   b) Two  
+   c) Three  
+   d) Two or Three
+
+   answer: b — Two  
+   explanation: For a many-to-one advisor relationship the link folds into the student table as a foreign key, so only instructor and student tables are needed.
+
+6. **A relationship is given below in an ER diagram. How many tables can be created (preferred) from below diagram?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 184 (ET: N/A)]*
+   ```
+   +------------+               +------------+
+   | instructor |               |   student  |
+   +------------+   +---------+ +------------+
+   | ID         |<--| advisor | | ID         |
+   | name       |   +---------+ | name       |
+   | salary     |               | tot_cred   |
+   +------------+               +------------+
+   ```
+   a) One  
+   b) Two  
+   c) Three  
+   d) No definite numbers
+
+   answer: b — Two  
+   explanation: The arrow marks a many-to-one relationship, which is stored as a foreign key in the student table rather than a separate table.
+
+7. **Consider an Entity-relationship (ER) model where R is defined as a many-to-one relationship from entity set E1 to entity set E2. If E1 and E2 participate totally in R and cardinality of E1 is greater than the cardinality of E2, which of the following is true about R?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 184 (ET: N/A)]*  
+   a) Every entity in E1 is associated with exactly one entity in E2  
+   b) Some entity in E1 is associated with more than one entity in E2  
+   c) Every entity in E2 is associated with exactly one entity in E1  
+   d) Every entity in E2 is associated with at most one entity on E1
+
+   answer: a — Every entity in E1 is associated with exactly one entity in E2  
+   explanation: Many-to-one from E1 to E2 with total participation means every E1 entity maps to exactly one E2 entity.
+
+8. **A relationship is given below in an ER diagram. How many tables can be created (preferred) from below diagram?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 149 (ET: DU)]*  
+   a) Two  
+   b) Three  
+   c) Two or Three  
+   d) No definite numbers
+
+   answer: a — Two  
+   explanation: A many-to-one relationship is represented by adding a foreign key to the "many" side, so two tables suffice.
+
+9. **In an Entity-Relationship diagram many-to-many relationship corresponds to a -- in actual database.** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 258 (ET: N/A)]*  
+   A) Table  
+   B) field  
+   C) row  
+   D) primary key
+
+   answer: A — Table  
+   explanation: A many-to-many relationship cannot be held by a foreign key, so it becomes its own junction table holding both keys.
+
+10. **A data model is a collection of conceptual tools for describing** *[nipu bhai mcq 329]*  
+   (a) Data and data relationships.  
+   (b) Data semantics and consistency constraints.  
+   (c) Data, data relationship, data semantics and consistency constraints.  
+   (d) None of the above
+
+   answer: c — Data, data relationship, data semantics and consistency constraints.  
+   explanation: Data models are the basic entities through which abstraction in a DBMS in introduced. It actually defines how data is connected to each other and how they are processed and stored inside the system.
+
+11. **Choose the incorrect statements: 1. In network model, data is represented by a collection of records, and relationship among data are represented by links. 2. In hierarchical model, data and relationships among data are represented by records and links respectively. 3. In hierarchical model, the records are organized as a collection of arbitrary graphs. 4. In network model, the records are organized as a collection of trees.** *[nipu bhai mcq 329]*  
+   (a) 1 and 3 only  
+   (b) 2 and 3 only  
+   (c) 3 and 4 only  
+   (d) All are correct
+
+   answer: c — 3 and 4 only
+
+12. **Choose the correct statement:** *[nipu bhai mcq 329]*  
+   (a) Network models are complicated by physical keys, but the relational model is faster because it uses logical keys.  
+   (b) Network models are complicated by logical keys, but the relational model is faster because it uses physical keys.  
+   (c) Network model are complicated by logical keys, but the relational model is slower because it uses physical keys.  
+   (d) Network model are complicated by physical keys, but the relational model is slower because it uses logical keys.
+
+   answer: b — Network models are complicated by logical keys, but the relational model is faster because it uses physical keys.
+
+13. **In an ER diagram, a rectangle represents:** *[Com. Ofc-IT-2026 nipu bhai mcq 335]*  
+   (a) Relationship  
+   (b) Attribute  
+   (c) Entity  
+   (d) Primary Key
+
+   answer: c — Entity
+
+14. **The data in the database at particular moment of time is called** *[nipu bhai mcq 335]*  
+   (a) Specialization  
+   (b) snapshot  
+   (c) intension  
+   (d) extension
+
+   answer: d — extension  
+   explanation: In database terminology, extension refers to the actual data stored in the database at a specific moment in time. Since database contents change frequently, the extension also changes over time. Intension → Database schema (structure), which is relatively stable. Extension → Current data (state of the database)
+
+15. **E-R modeling technique is a** *[nipu bhai mcq 335]*  
+   (a) Top-down approach  
+   (b) Bottom-up approach  
+   (c) Left-right approach  
+   (d) Both top-down and bottom-up
+
+   answer: d — Both top-down and bottom-up
+
+16. **In an E-R diagram ellipses represent** *[nipu bhai mcq 335]*  
+   (a) Entity sets  
+   (b) Relationship among entity sets  
+   (c) Attributes  
+   (d) Link between attributes and entity sets
+
+   answer: c — Attributes  
+   explanation: In a E-R diagram, a rectangle represents entity set, relationship among entity set are represented by diamond box. Attributes are represented by ellipse and the link between attributes and entity set are represented by straight lines.
+
+17. **Generally speaking, for a weak entity set to be meaningful it must be part of a** *[nipu bhai mcq 335]*  
+   (a) One-to-one relationship  
+   (b) One-to-many relationship  
+   (c) Many-to-many relationship  
+   (d) None of the above
+
+   answer: b — One-to-many relationship  
+   explanation: One strong entity may have many dependent weak entities but the weak entity must have exactly one strong entity.
+
+18. **Consider an entity set employee that records information about all the employees of a bank. We may have a relationship set works-for, that is modeled by ordered pair of employee entities. The employee set is then a ——.** *[nipu bhai mcq 336]*  
+   (a) Normal entity set  
+   (b) Recursive entity set  
+   (c) Multivalued entity set  
+   (d) None of the above
+
+   answer: b — Recursive entity set  
+   explanation: Employee set is recursive entity set because employee has to work for some person which is also the employee of the bank. Each employee is recursively linked with the employee set itself.
+
+19. **Which of the following statements is FALSE about weak entity set?** *[nipu bhai mcq 336]*  
+   (a) Weak entities can be deleted automatically when their strong entity is deleted.  
+   (b) Weak entity set avoids the data duplication and consequent possible inconsistencies caused by duplicating the key of the strong entity.  
+   (c) A weak entity set has no primary keys unless attributes of the strong entity set on which it depends are included  
+   (d) Tuples in a weak entity set are not partitioned according to their relationship with tuples in a strong entity set.
+
+   answer: d — Tuples in a weak entity set are not partitioned according to their relationship with tuples in a strong entity set.  
+   explanation: A weak entity set has no primary keys unless attributes of the strong entity set on which it depends are included are correct but Tuples in a weak entity set are not partitioned according to their relationship with tuples in a strong entity set. This is Incorrect, because tuples in a weak entity set are partitioned according to their relationship with tuples in a strong entity set.
+
+20. **Consider the following Entity Relationship Diagram (ERD):** *[nipu bhai mcq 336]*  
+   Figure (ERD):
+   PERSON (attributes: Name, NID) --M-- QUALIFICATION (diamond; attribute: QualifiedDate) --N-- EXAM (attributes: ExamID, ExamName)
+   Which of the following possible relations will not hold if the above ERD is mapped into a relation model?
+
+   (a) Person (NID, Name)  
+   (b) Qualification (NID. ExamID. QualifiedDate)  
+   (c) Exam (ExamID. NID. ExamName)  
+   (d) Exam (ExamID, ExamName)
+
+   answer: c — Exam (ExamID. NID. ExamName)  
+   explanation: For the given E-R diagram, there will be follow in 3 relations: I. Person (NID Name) II. Exam (Exam ID. ExamName) III. Qualification (NID, ExamID, Qualified date) Nature of the relationship: one person can qualify many exams; one exam can be qualified by many persons. This is a Many-to-Many (M:N) relationship. Relational databases cannot directly store M:N relationships, so we must break it using a junction (associative) table here, Qualification.
+
+21. **The following diagram represents the dependent entity from an Entity Relationship diagram:** *[nipu bhai mcq 337]*  
+   Figure (ERD):
+   DEPENDENT (double rectangle = weak entity) with attributes: Name (underlined), Gender, Birth Date, Address, Relationship, Age (dashed ellipse)
+   Select the characteristics which are represented by the above diagram.
+
+   (a) BirthDate is a derived attribute  
+   (b) Gender is an atomic attribute  
+   (c) Address is a multivalued attribute  
+   (d) Name is a key attribute
+
+   answer: d — Name is a key attribute  
+   explanation: Birthdate is not a derived attribute rather Age is a derived attributed which is represented by a dashed ellipse. There is no specific representation for atomic attribute. As per the given ERD, address is not multivalued attribute. Since the ellipse is underlined, hence name represents the key attribute.
+
+22. **The attribute AGE is calculated from DATE_OF_BIRTH. The attribute AGE is** *[nipu bhai mcq 337]*  
+   (a) Single valued  
+   (b) Multi valued  
+   (c) Composite  
+   (d) Derived
+
+   answer: d — Derived  
+   explanation: The value for this type of attribute can be derived from the values of other related attributes or entities.
+
+23. **Consider the entities 'hotel room', and 'person' with a many to many relationship 'loading' as shown below:** *[nipu bhai mcq 337]*  
+   Figure (ERD):
+   Hotel Room (rectangle) -- Lodging (diamond) -- Person (rectangle)
+   If we wish to store information about the rent payment to be made by person(s) occupying different hotel rooms, then this information should appear as an attribute of
+
+   (a) Person  
+   (b) Hotel Room  
+   (c) Lodging  
+   (d) None of the above
+
+   answer: c — Lodging  
+   explanation: Since it's a many to many relationships. Hence hotel room can be occupied by multiple person and a person can lodge multiple rooms. Hence the rate payment should appear as an attribute of lodging.
+
+24. **Entity set TRANSACTION has the attributes transaction number, date, amount. Entity set ACCOUNT has the attributes account number, customer name, balance. Which is the discriminator of the weak entity?** *[nipu bhai mcq 342]*  
+   (a) Account number  
+   (b) Transaction number  
+   (c) (Account number, date)  
+   (d) Date
+
+   answer: b — Transaction number  
+   explanation: We can clearly see that transaction is the weak entity with the discriminator (key for weak entity) as transaction number. This discriminator is used to uniquely identify each transaction of a particular account.
+
+25. **Which is the primary key of the weak entity?** *[nipu bhai mcq 342]*  
+   (a) Account number  
+   (b) (Account number, transaction number)  
+   (c) (Account number, date)  
+   (d) (Transaction number, date)
+
+   answer: b — (Account number, transaction number)  
+   explanation: In order to identify each transaction of any account the key of strong entity with the addition of the discriminator of weak entity can be taken. Here [Account number, transaction number] act as the primary key of weak entity. This is because weak entity has no existence without strong entity.
+
+## Relational Model & Terminology (15)
+
+### Relational Model Fundamentals (14)
+
+1. **What is the degree of relation?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
+   **Ans:** a degree of relationship represents the number of entity types that are associated with a relationship.
+
+   answer: The degree of a relationship is the number of entity types taking part in it  
+   explanation: A unary relationship involves one entity type, binary two and ternary three; for a relation (table) the degree instead means its number of attributes.
+
+2. **Which one of the following is true for a tuple in a database?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 116 (ET: N/A)]*  
+   a) A tuple in a database represents a column  
+   b) A tuple in a database represents database schema.  
+   c) A tuple in a database represents a Record  
+   d) A tuple in a database represents a Database topology
+
+   answer: c — A tuple in a database represents a Record  
+   explanation: A tuple is one row of a table, which holds all the field values of a single record.
+
+3. **In a table an attribute named interest is defined as follows,** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 165 (ET: N/A)]*  
+   When which one is the correct format for the interest columns?  
+   a) 65.2  
+   b) 7.2  
+   c) 19.02  
+   d) 1.03
+
+   answer: [None/Missing]
+   explanation: অসম্পূর্ণ প্রশ্ন (প্রয়োজনীয় চিত্র, কোড বা ডেটা দেওয়া নেই), তাই সঠিক উত্তর দেওয়া সম্ভব নয়।
+
+4. **Which one is not unary operator in relational algebra?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 157 (ET: N/A)]*  
+   A) Select  
+   B) Project  
+   C) Union  
+   D) Renames
+
+   answer: C — Union  
+   explanation: Union combines two relations, so it is a binary operator; select, project and rename each work on a single relation.
+
+5. **Which one is an entity?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 157 (ET: N/A)]*  
+   A) Roll No.  
+   B) Student  
+   C) Passport No.  
+   D) Department ID
+
+   answer: B — Student  
+   explanation: Student is a real-world object with its own attributes, while roll no, passport no and department ID are attributes of an entity.
+
+6. **Flat file database is most useful for ________.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 163 (ET: N/A)]*  
+   A) Large scale users  
+   B) Banking  
+   C) Small-group situation.  
+   D) Chain stores
+
+   answer: C — Small-group situation  
+   explanation: A flat file stores everything in one table with no relationships, which suits a small, simple dataset but not large multi-user systems.
+
+7. **In database, a field is ________** *[BREB Assistant General Manager (IT) 2016 compact it 256 (ET: N/A)]*  
+   A) Label  
+   B) Category of Information  
+   C) Group of related records  
+   D) Table of information
+
+   answer: B — Category of Information  
+   explanation: A field is a single column holding one category of data, such as name or date of birth, for every record.
+
+8. **The set of permitted values for each attribute is called its** *[nipu bhai mcq 329]*  
+   (a) Attribute set  
+   (b) Attribute range  
+   (c) Domain  
+   (d) Group
+
+   answer: c — Domain  
+   explanation: Domain is defined as the set of permitted values for each attribute. The values of that attribute must lie within the defined domain.
+
+9. **A______ in a table represents a relationship among a set of values.** *[nipu bhai mcq 330]*  
+   (a) Column  
+   (b) Key  
+   (c) Row  
+   (d) Entry
+
+   answer: c — Row  
+   explanation: Column has only one set of values. Keys are constraints and row is one whole set of attributes. Entry is just a piece of data.
+
+10. **The term ______ is used to refer to a row.** *[nipu bhai mcq 330]*  
+   (a) Attribute  
+   (b) Tuple  
+   (c) Field  
+   (d) Instance
+
+   answer: b — Tuple  
+   explanation: Tuple is one entry of the relation with several attributes which are fields.
+
+11. **Database Management system (DBMS) comprise data in tabular form with rows and column. The rows are called -------- and columns are called--------** *[SBI-2008 nipu bhai mcq 330]*  
+   (a) Fields/Records  
+   (b) Records/Fields  
+   (c) Fields/Ranges  
+   (d) Records/Ranges
+
+   answer: b — Records/Fields
+
+12. **What represents a row in a relational database?** *[Combined SO(IT/ICT)-2018 nipu bhai mcq 330]*  
+   (a) Variable  
+   (b) tuple  
+   (c) entity  
+   (d) field
+
+   answer: b — tuple
+
+13. **The column of a table is referred to as the** *[nipu bhai mcq 332]*  
+   (a) Tuple  
+   (b) Attribute  
+   (c) Entity  
+   (d) Degree
+
+   answer: b — Attribute  
+   explanation: Every column of the table is referred to as attribute. Row of the table are called as tupples. Number of columns in the table defines the degree of the table.
+
+14. **Relation C is the join of relation A and relation B on condition p. Which of the following statements must be true in all cases?** *[nipu bhai mcq 338]*  
+   (a) The cardinality of C is greater than the cardinality of A.  
+   (b) The arity of C is greater than the arity of A.  
+   (c) The cardinality of C is less than the cardinality of A.  
+   (d) None of the above
+
+   answer: b — The arity of C is greater than the arity of A.
+
+### Off-topic / Misplaced (Networking/Hardware) (1)
+
+1. **Which one is TRUE for RFID?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 158 (ET: N/A)]*  
+   A) Uses electromagnetic signal  
+   B) Uses laser beam  
+   C) Uses optical signal  
+   D) Uses infrared
+
+   answer: A — Uses electromagnetic signal  
+   explanation: RFID tags and readers communicate over radio frequency electromagnetic waves, not light.
+
 ## Transaction Management & ACID (14)
 
 ### ACID Properties & Transaction Control (13)
@@ -1556,111 +2510,6 @@
    answer: c — ORDER BY  
    explanation: ORDER BY sorts the rows of the result set, ascending by default.
 
-## Keys in DBMS (11)
-
-### Keys, Constraints & Uniqueness (9)
-
-1. **The key selected from the sets of candidate keys by database design is called ______ key:** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
-   (ক) Candidate  
-   (খ) Primary  
-   (গ) Super  
-   (ঘ) Foreign
-
-   answer: খ — Primary  
-   explanation: The designer picks one candidate key to identify rows, and that chosen key becomes the primary key.
-
-2. **Which of the following types of table constraints prevents the entry of duplicate rows?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 58 (ET: N/A)]*  
-   (ক) Foreign keys  
-   (খ) Primary keys  
-   (গ) Unique keys  
-   (ঘ) Candidate keys
-
-   answer: গ — Unique keys  
-   explanation: A UNIQUE constraint rejects any row whose value repeats one already stored, which is what stops duplicates.
-
-3. **Referential integrity in a DBMS is a form of-** *[Sonali and Janata Bank Assistant Database Administrator 25.09.2021 compact it 111 (ET: N/A)]*  
-   a) Foreign key  
-   b) Primary key  
-   c) Assertion  
-   d) Referential constraint
-
-   answer: d — Referential constraint  
-   explanation: Referential integrity is the constraint that a foreign key value must match an existing primary key value or be null, and it is enforced through foreign keys. 
-
-4. **Needing to assess the validity of assumed referential integrity constraints on foreign keys is a(n) _________ of normalization.** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 113 (ET: N/A)]*  
-   a) advantage  
-   b) disadvantage  
-   c) either an advantage or disadvantage  
-   d) neither an advantage nor disadvantage
-
-   answer: b — disadvantage  
-   explanation: Splitting tables creates more foreign keys, and every one of them has to be checked on each insert, update and delete, which costs work.
-
-5. **The maximum number of super keys for the relation schema R (E, F, G, H) with E as the key is-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 118 (ET: N/A)]*  
-   a) 5  
-   b) 6  
-   c) 7  
-   d) 8
-
-   answer: d — 8  
-   explanation: Any attribute set containing E is a super key, and the other three attributes give 2³ = 8 possible combinations.
-
-6. **Which of the following is a group of one or more attributes that uniquely identifies a row?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 234 (ET: N/A)]*  
-   A) Key  
-   B) Determinant  
-   C) Tuple  
-   D) Relation
-
-   answer: A — Key  
-   explanation: A key is one or more attributes whose values uniquely identify a row.
-
-7. **For every relationship, how many possible sets of minimum cardinalities are there?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 235 (ET: N/A)]*  
-   A) Two  
-   B) Three  
-   C) Four  
-   D) Six
-
-   answer: C — Four  
-   explanation: Each side's minimum cardinality is either 0 or 1, so the two sides give 2 × 2 = 4 combinations.
-
-8. **A primary key must also be-** *[Combined Bank Senior Officer (IT) 2018 compact it 223 (ET: DU)]*  
-   A) Foreign key  
-   B) Unique  
-   C) Identical  
-   D) Case sensitive
-
-   answer: B — Unique  
-   explanation: A primary key must uniquely identify each row and cannot be null.
-
-9. **The subset of super key is a candidate key under what condition?** *[Combined 3 Bank Assistant Programmer 2018 compact it 231 (ET: N/A)]*  
-   A) No proper subset is a super key  
-   B) All subsets are super keys  
-   C) Subset is a super key  
-   D) Each subset is a super key
-
-   answer: A — No proper subset is a super key  
-   explanation: A candidate key is a minimal super key — remove any attribute and it stops identifying rows uniquely.
-
-### Off-topic / Misplaced (2)
-
-1. **What represents a row in a relational database?** *[Combined Bank Senior Officer (IT) 2018 compact it 224 (ET: DU)]*  
-   A) variable  
-   B) tuple  
-   C) entity  
-   D) field
-
-   answer: B — tuple  
-   explanation: In relational terminology a row is a tuple and a column is an attribute.
-
-2. **With SQL how can you insert "Olsen" as the "LastName" in the "Persons" table?** *[Bangladesh Bank Assistant Programmer 2011 compact it 273 (ET: N/A)]*  
-   a. INSERT INTO Persons(LastName) VALUES('Olsen')  
-   b. INSERT INTO Persons (Olsen) VALUES('LastName')  
-   c. INSERT INTO Person ('Olsen') INTO LastName  
-   d. INSERT INTO Persons (LastName= 'Olsen')
-
-   answer: a — INSERT INTO Persons(LastName) VALUES('Olsen')  
-   explanation: INSERT names the columns in parentheses and supplies the matching values after VALUES.
-
 ## Data Warehousing & Data Mining (9)
 
 1. **Where is data warehousing used?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 22 (ET: BIBM)]*  
@@ -1743,183 +2592,6 @@
 
    answer: A — Unused data  
    explanation: Dark data is information an organisation collects and stores but never analyses or uses.
-
-## ER Diagram & Data Modeling (9)
-
-1. **Let E1 and E2 be two entities in an E/R diagram with simple single-valued attributes. R1 and R2 are two relationships between E1 and E2, where R1 is one-to-many and R2 is many-to-many. R1 and R2 do not have any attributes of their own. What is the minimum number of tables required to represent this situation in the relational model?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 112 (ET: N/A)]*  
-   a) 2  
-   b) 3  
-   c) 4  
-   d) 5
-
-   answer: b — 3  
-   explanation: E1 and E2 each need a table, the one-to-many R1 folds into the "many" side as a foreign key, but the many-to-many R2 needs its own table.
-
-2. **Which of the following is an appropriate description of the mapping between the relational model and relational database as its implementations?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 114 (ET: N/A)]*  
-   a) A domain is mapped to a character type or a character string type.  
-   b) A relation is mapped to a table  
-   c) Attributes and columns are ordered from left to right  
-   d) Neither tuples nor rows have duplicates
-
-   answer: b — A relation is mapped to a table  
-   explanation: In the relational model a relation becomes a table, a tuple becomes a row and an attribute becomes a column.
-
-3. **What is the min and max number of tables required to convert an ER diagram with 2 entities and 1 relationship between them with partial participation constraints of both entities?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 105 (ET: N/A)]*  
-   (a) Min 1 and max 2  
-   (b) Min 1 and max 3  
-   (c) Min 2 and max 3  
-   (d) Min 2 and max 2
-
-   answer: c — Min 2 and max 3  
-   explanation: The two entities always need their own tables, and with partial participation on both sides the relationship needs a third table, though it can sometimes be merged.
-
-4. **Consider an Entity-relationship from entity set E1 to entity set E2. If E1 and E2 participate totally in R and cardinality of E1 is greater that the cardinality of E2. Which of the following is true about R?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 90 (ET: N/A)]*  
-   a. Every entity in E1 is associated with exactly one entity in E2  
-   b. Some entity in E1 is associated with more than one entity in E2  
-   c. Every entity in E2 is associated with exactly one entity in E1  
-   d. Every entity in E2 is associated with at most one entity in E1
-
-   answer: a — Every entity in E1 is associated with exactly one entity in E2  
-   explanation: R is many-to-one from E1 to E2 and E1 participates totally, so each E1 entity maps to exactly one E2 entity.
-
-5. **A relationship is given below in an ER diagram How many tables can be created (preferred) from below diagram?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 165 (ET: N/A)]*
-   ```
-   +------------+               +-----------+
-   | instructor |               |  student  |
-   +------------+               +-----------+
-   | ID         |  /---------\  | ID        |
-   | name       |--< advisor >--| name      |
-   | salary     |  \---------/  | tot_cred  |
-   +------------+               +-----------+
-   ```
-   a) No definite numbers  
-   b) Two  
-   c) Three  
-   d) Two or Three
-
-   answer: b — Two  
-   explanation: For a many-to-one advisor relationship the link folds into the student table as a foreign key, so only instructor and student tables are needed.
-
-6. **A relationship is given below in an ER diagram. How many tables can be created (preferred) from below diagram?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 184 (ET: N/A)]*
-   ```
-   +------------+               +------------+
-   | instructor |               |   student  |
-   +------------+   +---------+ +------------+
-   | ID         |<--| advisor | | ID         |
-   | name       |   +---------+ | name       |
-   | salary     |               | tot_cred   |
-   +------------+               +------------+
-   ```
-   a) One  
-   b) Two  
-   c) Three  
-   d) No definite numbers
-
-   answer: b — Two  
-   explanation: The arrow marks a many-to-one relationship, which is stored as a foreign key in the student table rather than a separate table.
-
-7. **Consider an Entity-relationship (ER) model where R is defined as a many-to-one relationship from entity set E1 to entity set E2. If E1 and E2 participate totally in R and cardinality of E1 is greater than the cardinality of E2, which of the following is true about R?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 184 (ET: N/A)]*  
-   a) Every entity in E1 is associated with exactly one entity in E2  
-   b) Some entity in E1 is associated with more than one entity in E2  
-   c) Every entity in E2 is associated with exactly one entity in E1  
-   d) Every entity in E2 is associated with at most one entity on E1
-
-   answer: a — Every entity in E1 is associated with exactly one entity in E2  
-   explanation: Many-to-one from E1 to E2 with total participation means every E1 entity maps to exactly one E2 entity.
-
-8. **A relationship is given below in an ER diagram. How many tables can be created (preferred) from below diagram?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 149 (ET: DU)]*  
-   a) Two  
-   b) Three  
-   c) Two or Three  
-   d) No definite numbers
-
-   answer: a — Two  
-   explanation: A many-to-one relationship is represented by adding a foreign key to the "many" side, so two tables suffice.
-
-9. **In an Entity-Relationship diagram many-to-many relationship corresponds to a -- in actual database.** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 258 (ET: N/A)]*  
-   A) Table  
-   B) field  
-   C) row  
-   D) primary key
-
-   answer: A — Table  
-   explanation: A many-to-many relationship cannot be held by a foreign key, so it becomes its own junction table holding both keys.
-
-## Relational Model & Terminology (8)
-
-### Relational Model Fundamentals (7)
-
-1. **What is the degree of relation?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
-   **Ans:** a degree of relationship represents the number of entity types that are associated with a relationship.
-
-   answer: The degree of a relationship is the number of entity types taking part in it  
-   explanation: A unary relationship involves one entity type, binary two and ternary three; for a relation (table) the degree instead means its number of attributes.
-
-2. **Which one of the following is true for a tuple in a database?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 116 (ET: N/A)]*  
-   a) A tuple in a database represents a column  
-   b) A tuple in a database represents database schema.  
-   c) A tuple in a database represents a Record  
-   d) A tuple in a database represents a Database topology
-
-   answer: c — A tuple in a database represents a Record  
-   explanation: A tuple is one row of a table, which holds all the field values of a single record.
-
-3. **In a table an attribute named interest is defined as follows,** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 165 (ET: N/A)]*  
-   When which one is the correct format for the interest columns?  
-   a) 65.2  
-   b) 7.2  
-   c) 19.02  
-   d) 1.03
-
-   answer: [None/Missing]
-   explanation: অসম্পূর্ণ প্রশ্ন (প্রয়োজনীয় চিত্র, কোড বা ডেটা দেওয়া নেই), তাই সঠিক উত্তর দেওয়া সম্ভব নয়।
-
-4. **Which one is not unary operator in relational algebra?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 157 (ET: N/A)]*  
-   A) Select  
-   B) Project  
-   C) Union  
-   D) Renames
-
-   answer: C — Union  
-   explanation: Union combines two relations, so it is a binary operator; select, project and rename each work on a single relation.
-
-5. **Which one is an entity?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 157 (ET: N/A)]*  
-   A) Roll No.  
-   B) Student  
-   C) Passport No.  
-   D) Department ID
-
-   answer: B — Student  
-   explanation: Student is a real-world object with its own attributes, while roll no, passport no and department ID are attributes of an entity.
-
-6. **Flat file database is most useful for ________.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 163 (ET: N/A)]*  
-   A) Large scale users  
-   B) Banking  
-   C) Small-group situation.  
-   D) Chain stores
-
-   answer: C — Small-group situation  
-   explanation: A flat file stores everything in one table with no relationships, which suits a small, simple dataset but not large multi-user systems.
-
-7. **In database, a field is ________** *[BREB Assistant General Manager (IT) 2016 compact it 256 (ET: N/A)]*  
-   A) Label  
-   B) Category of Information  
-   C) Group of related records  
-   D) Table of information
-
-   answer: B — Category of Information  
-   explanation: A field is a single column holding one category of data, such as name or date of birth, for every record.
-
-### Off-topic / Misplaced (Networking/Hardware) (1)
-
-1. **Which one is TRUE for RFID?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 158 (ET: N/A)]*  
-   A) Uses electromagnetic signal  
-   B) Uses laser beam  
-   C) Uses optical signal  
-   D) Uses infrared
-
-   answer: A — Uses electromagnetic signal  
-   explanation: RFID tags and readers communicate over radio frequency electromagnetic waves, not light.
 
 ## PL/SQL & Triggers (7)
 
@@ -2043,7 +2715,7 @@
 
 ## Indexing & Query Optimization (6)
 
-1. **Which one make data access from a database faster?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xx (ET: DU)]*  
+1. **Which one make data access from a database faster?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xx (ET: DU)], [BB AD(ICT)-25 nipu bhai mcq 340]*  
     (a) Indexing  
     (b) Normalization  
     (c) Denormalization  

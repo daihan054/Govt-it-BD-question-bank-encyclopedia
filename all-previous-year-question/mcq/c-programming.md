@@ -1,5 +1,5 @@
 <!-- TOC START -->
-**Table of Contents** — 10 subtopics · 321 questions
+**Table of Contents** — 10 subtopics · 324 questions
 
 - [Output Tracing (81)](#output-tracing-81)
 - [Arrays & Functions (46)](#arrays--functions-46)
@@ -12,7 +12,7 @@
 - [Control Statements & Loops (36)](#control-statements--loops-36)
 - [Operators & Expressions (31)](#operators--expressions-31)
 - [Pointers & Memory Allocation (29)](#pointers--memory-allocation-29)
-- [Storage Classes & Scope (9)](#storage-classes--scope-9)
+- [Storage Classes & Scope (12)](#storage-classes--scope-12)
 - [Recursion (7)](#recursion-7)
 - [Flowcharts & Algorithms (1)](#flowcharts--algorithms-1)
 
@@ -2771,7 +2771,7 @@
    (c) 255  
    (d) No limits
 
-## Storage Classes & Scope (9)
+## Storage Classes & Scope (12)
 
 1. **Which of the following is not a storage class specifier in C?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 21 (ET: BIBM)]*  
    (A) auto  
@@ -2827,6 +2827,24 @@
    (b) Preserve the exit value of variables  
    (c) Provide privacy to a set of functions  
    (d) All of the above
+
+10. **To use extern variable ______** *[nipu bhai mcq 320]*  
+   (a) The source file must not be included in the new file code  
+   (b) The source file itself must be used for a new program  
+   (c) The source file must be included in the new file  
+   (d) The source file doesn't matter for extern variables
+
+11. **What does a header file contain for an extern variable?** *[nipu bhai mcq 320]*  
+   (a) Only declaration of variables  
+   (b) Only definition of variables  
+   (c) Both declaration and definition of variables  
+   (d) Neither declaration nor definition
+
+12. **Which of the following results in the allocation of memory for the extern variables?** *[nipu bhai mcq 320]*  
+   (a) Declaration  
+   (b) Definition  
+   (c) Including file  
+   (d) Memory is not allocated for extern variables
 
 ## Recursion (7)
 

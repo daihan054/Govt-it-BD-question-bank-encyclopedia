@@ -1,11 +1,11 @@
 # MCQ Question Count (Last 16 Years)
 
 Category and subcategory wise question count from every mcq paper in the [`mcq/`](../) folder.
-Sorted by count, highest first. Total **4562** questions.
+Sorted by count, highest first. Total **4655** questions.
 
 ## IT questions
 
-Total: **3040** questions.
+Total: **3133** questions.
 
 | Category | Subcategory | Questions |
 |---|---|---|
@@ -34,7 +34,7 @@ Total: **3040** questions.
 | | IPv6 Addressing | 13 |
 | | Error Detection & Correction | 3 |
 | | Switching Techniques | 3 |
-| **C Programming** | **— all subcategories —** | **323** |
+| **C Programming** | **— all subcategories —** | **326** |
 | | Output Tracing | 81 |
 | | Arrays & Functions | 46 |
 | | Programming Concepts | 41 |
@@ -42,9 +42,25 @@ Total: **3040** questions.
 | | Control Statements & Loops | 38 |
 | | Operators & Expressions | 31 |
 | | Pointers & Memory Allocation | 29 |
-| | Storage Classes & Scope | 9 |
+| | Storage Classes & Scope | 12 |
 | | Recursion | 7 |
 | | Flowcharts & Algorithms | 1 |
+| **Database** | **— all subcategories —** | **307** |
+| | SQL Commands & Queries | 59 |
+| | DBMS Concepts & Architecture | 52 |
+| | Model Test: BB AD (ICT) Exam Two — Database Management | 40 |
+| | Normalization | 34 |
+| | Keys in DBMS | 27 |
+| | ER Diagram & Data Modeling | 25 |
+| | Relational Model & Terminology | 15 |
+| | Transaction Management & ACID | 14 |
+| | Data Warehousing & Data Mining | 9 |
+| | PL/SQL & Triggers | 7 |
+| | Database Fundamentals & SQL | 7 |
+| | Indexing & Query Optimization | 6 |
+| | Database Connectivity (JDBC/ODBC) | 5 |
+| | Concurrency Control & Locking | 5 |
+| | SQL Joins | 2 |
 | **Data Structure** | **— all subcategories —** | **300** |
 | | Tree & Binary Search Tree | 79 |
 | | Stack & Queue | 78 |
@@ -75,30 +91,14 @@ Total: **3040** questions.
 | | NP-Completeness & Computability | 4 |
 | | String Matching & Computational Geometry | 4 |
 | | Parallel Algorithms & Speedup | 3 |
-| **Database** | **— all subcategories —** | **231** |
-| | SQL Commands & Queries | 55 |
-| | Model Test: BB AD (ICT) Exam Two — Database Management | 40 |
-| | DBMS Concepts & Architecture | 36 |
-| | Normalization | 17 |
-| | Transaction Management & ACID | 14 |
-| | Keys in DBMS | 11 |
-| | Data Warehousing & Data Mining | 9 |
-| | ER Diagram & Data Modeling | 9 |
-| | Relational Model & Terminology | 8 |
-| | PL/SQL & Triggers | 7 |
-| | Database Fundamentals & SQL | 7 |
-| | Indexing & Query Optimization | 6 |
-| | Database Connectivity (JDBC/ODBC) | 5 |
-| | Concurrency Control & Locking | 5 |
-| | SQL Joins | 2 |
-| **Object-Oriented Programming (OOP)** | **— all subcategories —** | **222** |
+| **Object-Oriented Programming (OOP)** | **— all subcategories —** | **236** |
 | | Java Programming | 75 |
-| | OOP Concepts & Principles | 39 |
-| | Polymorphism & Overloading | 34 |
-| | Inheritance | 23 |
-| | Constructors & Destructors | 21 |
+| | OOP Concepts & Principles | 45 |
+| | Polymorphism & Overloading | 35 |
+| | Inheritance | 26 |
+| | Constructors & Destructors | 24 |
+| | Encapsulation & Access Modifiers | 16 |
 | | Exception Handling | 15 |
-| | Encapsulation & Access Modifiers | 15 |
 | **Computer Fundamentals** | **— all subcategories —** | **192** |
 | | Hardware Components & Peripherals | 83 |
 | | Software Types & Classification | 40 |
