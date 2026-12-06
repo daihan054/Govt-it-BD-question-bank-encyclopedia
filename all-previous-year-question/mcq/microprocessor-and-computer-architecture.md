@@ -1,31 +1,31 @@
 <!-- TOC START -->
-**Table of Contents** — 10 subtopics · 275 questions
+**Table of Contents** — 10 subtopics · 371 questions
 
-- [CPU & Registers (72)](#cpu--registers-72)
-  - [CPU Architecture, ALU & Registers (47)](#cpu-architecture-alu--registers-47)
-  - [Bus Architecture & Interfaces (15)](#bus-architecture--interfaces-15)
-  - [Processor Generations & RISC vs CISC (10)](#processor-generations--risc-vs-cisc-10)
-- [Memory Hierarchy (61)](#memory-hierarchy-61)
-  - [Memory Hierarchy (58)](#memory-hierarchy-58)
+- [CPU & Registers (111)](#cpu--registers-111)
+  - [CPU Architecture, ALU & Registers (63)](#cpu-architecture-alu--registers-63)
+  - [Processor Generations & RISC vs CISC (26)](#processor-generations--risc-vs-cisc-26)
+  - [Bus Architecture & Interfaces (22)](#bus-architecture--interfaces-22)
+- [Memory Hierarchy (89)](#memory-hierarchy-89)
+  - [Memory Hierarchy (86)](#memory-hierarchy-86)
   - [Off-topic / Misplaced Questions (3)](#off-topic--misplaced-questions-3)
 - [Intel 8085 & 8086 Microprocessors (34)](#intel-8085--8086-microprocessors-34)
-- [Addressing Modes & Instruction Formats (21)](#addressing-modes--instruction-formats-21)
-- [Assembly Language & Machine Code (18)](#assembly-language--machine-code-18)
-- [Secondary Storage (HDD & Disk Organization) (17)](#secondary-storage-hdd--disk-organization-17)
-  - [Secondary Storage (HDD & Disk Organization) (16)](#secondary-storage-hdd--disk-organization-16)
+- [Pipelining & Hazards (29)](#pipelining--hazards-29)
+- [Addressing Modes & Instruction Formats (25)](#addressing-modes--instruction-formats-25)
+- [Interrupts & I/O (20)](#interrupts--io-20)
+- [Assembly Language & Machine Code (19)](#assembly-language--machine-code-19)
+- [Secondary Storage (HDD & Disk Organization) (19)](#secondary-storage-hdd--disk-organization-19)
+  - [Secondary Storage (HDD & Disk Organization) (18)](#secondary-storage-hdd--disk-organization-18)
   - [Off-topic / Misplaced Questions (1)](#off-topic--misplaced-questions-1)
-- [Pipelining & Hazards (16)](#pipelining--hazards-16)
-- [Interrupts & I/O (16)](#interrupts--io-16)
-- [Control Unit & Microprogramming (13)](#control-unit--microprogramming-13)
+- [Control Unit & Microprogramming (18)](#control-unit--microprogramming-18)
 - [RAID & Storage Architecture (7)](#raid--storage-architecture-7)
 
 <!-- TOC END -->
 
 ---
 
-## CPU & Registers (72)
+## CPU & Registers (111)
 
-### CPU Architecture, ALU & Registers (47)
+### CPU Architecture, ALU & Registers (63)
 
 1. **Which of the following is temporary storage used to hold data that is used for arithmetic and logical operations and storing its results?** *[Pubali Bank Limited Hardware Engineer 18.03.2023 compact it 41 (ET: N/A)]*  
    (a) ALU  
@@ -313,7 +313,261 @@
    (c) advanced programmed interrupt controller  
    (d) all of the mentioned
 
-### Bus Architecture & Interfaces (15)
+48. **What is computer architecture?** *[nipu bhai mcq 267]*  
+   (a) set of categories and methods that specify the functioning, organisation, and implementation of computer systems  
+   (b) set of principles and methods that specify the functioning, organisation, and implementation of computer systems  
+   (c) set of functions and methods that specify the functioning, organisation, and implementation of computer systems  
+   (d) None of the mentioned
+
+49. **The basic functional units of a computer are:** *[nipu bhai mcq 267]*  
+   (a) Input, Output, CPU, Memory  
+   (b) ALU, CU, Registers only  
+   (c) Hardware and Software  
+   (d) None of these
+
+50. **The part of CPU which performs arithmetic and logical operations is:** *[nipu bhai mcq 267]*  
+   (a) Control Unit  
+   (b) ALU  
+   (c) Memory Unit  
+   (d) Register
+
+51. **Which register holds the address of the next instruction to be executed?** *[nipu bhai mcq 267]*  
+   (a) MAR  
+   (b) MDR  
+   (c) PC  
+   (d) IR
+
+52. **Which register holds the instruction currently being executed?** *[nipu bhai mcq 268]*  
+   (a) PC  
+   (b) IR  
+   (c) MAR  
+   (d) MDR
+
+53. **The primary function of MAR (Memory Address Register) is:** *[nipu bhai mcq 268]*  
+   (a) Store data temporarily  
+   (b) Store memory address  
+   (c) Store instructions  
+   (d) Store results
+
+54. **A register that stores the result of arithmetic and logic operations is:** *[nipu bhai mcq 268]*  
+   (a) Accumulator  
+   (b) PC  
+   (c) IR  
+   (d) MAR
+
+55. **An instruction cycle refers to** *[nipu bhai mcq 268]*  
+   (a) fetching an instruction.  
+   (b) executing an instruction.  
+   (c) fetching, decoding and executing an instruction.  
+   (d) reading and executing an instruction.
+
+56. **In computer organization, MIPS stands for:** *[nipu bhai mcq 269]*  
+   (a) Million Instructions Per Second  
+   (b) Memory Instructions Per Second  
+   (c) Micro Instructions Per Second  
+   (d) Machine Instructions Per Second
+
+57. **The CPU register which stores memory data being transferred is:** *[nipu bhai mcq 269]*  
+   (a) MAR  
+   (b) MDR  
+   (c) PC  
+   (d) IR
+
+58. **The stack in computer organization works on:** *[nipu bhai mcq 270]*  
+   (a) FIFO  
+   (b) LIFO  
+   (c) Random  
+   (d) Parallel access
+
+59. **Which memory is located inside the CPU?** *[nipu bhai mcq 270]*  
+   (a) RAM  
+   (b) Registers  
+   (c) ROM  
+   (d) Cache only
+
+60. **The instruction cycle consists of:** *[nipu bhai mcq 270]*  
+   (a) Fetch and Execute  
+   (b) Fetch, Decode, Execute  
+   (c) Fetch, Execute, Store  
+   (d) Decode and Execute
+
+61. **The average CPI (cycles per instruction) depends on:** *[nipu bhai mcq 270]*  
+   (a) Instruction mix  
+   (b) Number of cycles  
+   (c) Clock frequency  
+   (d) All of these
+
+62. **The instructions which can be run only supervisor mode are?** *[nipu bhai mcq 273]*  
+   (a) Non-privileged instructions  
+   (b) System instructions  
+   (c) Privileged instructions  
+   (d) Exception instructions
+
+63. **A privilege exception is raised ______** *[nipu bhai mcq 274]*  
+   (a) When a process tries to change the mode of the system  
+   (b) When a process tries to change the priority level of the other processes  
+   (c) When a process tries to access the memory allocated to other users  
+   (d) All of the mentioned
+
+### Processor Generations & RISC vs CISC (26)
+
+1. **Which one is the 7$^{th}$ Generation intel processor?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 158 (ET: N/A)]*  
+   A) Intel core i7-9850HL  
+   B) Intel core i5-7200U  
+   C) Intel core i5-9400H  
+   D) Intel core i9-10900K
+
+2. **Ice Lake CPU is intel’s code name for the processor of:** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 172 (ET: N/A)]*  
+   a) 11^{\text{th}} generation  
+   b) 8^{\text{th}} generation  
+   c) 9^{\text{th}} generation  
+   d) 10^{\text{th}} generation
+
+3. **In core i7-8650U processor, here U means:** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 173 (ET: N/A)]*  
+   a) Ultra low power  
+   b) Ultra high power  
+   c) Upgrade version  
+   d) Upgrade processor
+
+4. **Compared to CISC and RISC, processors (at the same clock) are -----** *[Combined Bank Maintenance Engineer 2018 compact it 227 (ET: N/A)], [Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 249 (ET: N/A)]*  
+   A) Faster  
+   B) slower  
+   C) similar  
+   D) undefined
+
+5. **At the same clock speed compared to CISC, RISC processor works ________.** *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 261 (ET: N/A)]*  
+   a. faster  
+   b. Slower  
+   c. at same speed  
+   d. none
+
+6. **Which of the following statements is false about CISC architectures?** *[nipu bhai mcq 261]*  
+   (a) CISC machine instructions may include complex addressing modes, which require many clock cycles to carry out.  
+   (b) CISC control units are typically micro- programmed, allowing the instruction set to be more flexible.  
+   (c) In the CISC instruction set, all arithmetic/logic instructions must be register based.  
+   (d) CISC architectures may perform better in network centric applications than RISC.
+
+7. **Which of the following is a computer architecture in which a processor executes the same instruction on multiple data?** *[SO-IT-25 (22 based) nipu bhai mcq 266]*  
+   (a) MIMD  
+   (b) MISD  
+   (c) SIMD  
+   (d) SISD
+
+8. **Which was the first commercial microprocessor?** *[nipu bhai mcq 274]*  
+   (a) Intel 8086  
+   (b) Intel 4004  
+   (c) Intel 8088  
+   (d) Motorola 68000
+
+9. **Which of the following microprocessors is a 32-bit processor?** *[nipu bhai mcq 278]*  
+   (a) 8085  
+   (b) 8086  
+   (c) 80286  
+   (d) 80386
+
+10. **Which of the following is a type of microprocessor?** *[nipu bhai mcq 279]*  
+   (a) CISC  
+   (b) RISC  
+   (c) EPIC  
+   (d) All of the mentioned
+
+11. **Which type of architecture is used in most modern computers?** *[nipu bhai mcq 268]*  
+   (a) Harvard  
+   (b) Von Neumann  
+   (c) RISC  
+   (d) CISC
+
+12. **Which of the following is the subcategories of computer architecture?** *[nipu bhai mcq 268]*  
+   (a) Microarchitecture  
+   (b) Instruction set architecture  
+   (c) Systems design  
+   (d) All of the mentioned
+
+13. **In CISC architecture most of the complex instructions are stored in ______** *[nipu bhai mcq 268]*  
+   (a) CMOS  
+   (b) Register  
+   (c) Transistors  
+   (d) Diodes
+
+14. **Flynn's classification with a single instruction and single data stream is:** *[nipu bhai mcq 269]*  
+   (a) SISD  
+   (b) SIMD  
+   (c) MISD  
+   (d) MIMD
+
+15. **Which of the following is an example of SIMD?** *[nipu bhai mcq 269]*  
+   (a) Multiprocessor  
+   (b) Vector processor  
+   (c) Multicore CPU  
+   (d) Distributed system
+
+16. **RISC architecture emphasizes:** *[nipu bhai mcq 269]*  
+   (a) Complex instructions  
+   (b) Simple instructions  
+   (c) Fewer registers  
+   (d) Low clock rate
+
+17. **CISC architecture emphasizes:** *[nipu bhai mcq 269]*  
+   (a) Simple instruction set  
+   (b) Complex instruction set  
+   (c) Reduced memory usage  
+   (d) Low-level hardware
+
+18. **Which technique allows multiple processors to execute tasks simultaneously?** *[nipu bhai mcq 269]*  
+   (a) Multiprocessing  
+   (b) Multithreading  
+   (c) Pipelining  
+   (d) Virtualization
+
+19. **Which architecture uses separate memory for instructions and data?** *[nipu bhai mcq 269]*  
+   (a) Von Neumann  
+   (b) Harvard  
+   (c) CISC  
+   (d) RISC
+
+20. **In Flynn's classification, MIMD stands for:** *[nipu bhai mcq 270]*  
+   (a) Multiple Instruction, Multiple Data  
+   (b) Many Instructions, Many Data  
+   (c) Micro Instruction, Micro Data  
+   (d) Multiple Integer, Multiple Decimal
+
+21. **Which of the following is a key difference between RISC and CISC architectures?** *[nipu bhai mcq 271]*  
+   (a) RISC instructions are simpler  
+   (b) RISC uses fewer instructions  
+   (c) CISC uses more instructions  
+   (d) All of the above
+
+22. **The set of loosely connected computers are called as ______** *[nipu bhai mcq 272]*  
+   (a) LAN  
+   (b) WAN  
+   (c) Workstation  
+   (d) Cluster
+
+23. **Each computer in a cluster is connected using ______** *[nipu bhai mcq 272]*  
+   (a) UTP  
+   (b) Rj-45  
+   (c) STP  
+   (d) Coaxial cable
+
+24. **In the client server model of the cluster ______ approach is used.** *[nipu bhai mcq 272]*  
+   (a) Load configuration  
+   (b) FIFO  
+   (c) Bankers algorithm  
+   (d) Round robin
+
+25. **Both the CISC and RISC architectures have been developed to reduce the ______** *[nipu bhai mcq 272]*  
+   (a) Cost  
+   (b) Time delay  
+   (c) Semantic gap  
+   (d) All of the mentioned
+
+26. **In CISC architecture most of the complex instructions are stored in ______** *[nipu bhai mcq 273]*  
+   (a) Register  
+   (b) Diodes  
+   (c) CMOS  
+   (d) Transistors
+
+### Bus Architecture & Interfaces (22)
 
 1. **The address bus flow in——** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 128 (ET: N/A)]*  
    a) Unidirectional  
@@ -405,71 +659,51 @@
    (c) Using direct connections  
    (d) Using DMA
 
-### Processor Generations & RISC vs CISC (10)
+16. **Which bus carries control signals between CPU and other units?** *[nipu bhai mcq 268]*  
+   (a) Data bus  
+   (b) Address bus  
+   (c) Control bus  
+   (d) System bus
 
-1. **Which one is the 7$^{th}$ Generation intel processor?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 158 (ET: N/A)]*  
-   A) Intel core i7-9850HL  
-   B) Intel core i5-7200U  
-   C) Intel core i5-9400H  
-   D) Intel core i9-10900K
+17. **The width of the data bus determines:** *[nipu bhai mcq 268]*  
+   (a) Size of memory  
+   (b) Speed of CPU  
+   (c) Number of bits transferred at a time  
+   (d) Instruction length
 
-2. **Ice Lake CPU is intel’s code name for the processor of:** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 172 (ET: N/A)]*  
-   a) 11^{\text{th}} generation  
-   b) 8^{\text{th}} generation  
-   c) 9^{\text{th}} generation  
-   d) 10^{\text{th}} generation
+18. **The bandwidth of a system depends on:** *[nipu bhai mcq 269]*  
+   (a) Clock speed  
+   (b) Bus width  
+   (c) Both a and b  
+   (d) None
 
-3. **In core i7-8650U processor, here U means:** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 173 (ET: N/A)]*  
-   a) Ultra low power  
-   b) Ultra high power  
-   c) Upgrade version  
-   d) Upgrade processor
+19. **Which bus is unidirectional?** *[nipu bhai mcq 270]*  
+   (a) Data bus  
+   (b) Address bus  
+   (c) Control bus  
+   (d) All of these
 
-4. **Compared to CISC and RISC, processors (at the same clock) are -----** *[Combined Bank Maintenance Engineer 2018 compact it 227 (ET: N/A)], [Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 249 (ET: N/A)]*  
-   A) Faster  
-   B) slower  
-   C) similar  
-   D) undefined
+20. **ISO stands for ______** *[nipu bhai mcq 273]*  
+   (a) International Standards Organisation  
+   (b) International Software Organisation  
+   (c) Industrial Standards Organisation  
+   (d) Industrial Software Organisation
 
-5. **At the same clock speed compared to CISC, RISC processor works ________.** *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 261 (ET: N/A)]*  
-   a. faster  
-   b. Slower  
-   c. at same speed  
-   d. none
+21. **In a data transfer operation involving SCSI BUS, the control is with ______** *[nipu bhai mcq 273]*  
+   (a) Initiator  
+   (b) Target  
+   (c) SCSI controller  
+   (d) Target Controller
 
-6. **Which of the following statements is false about CISC architectures?** *[nipu bhai mcq 261]*  
-   (a) CISC machine instructions may include complex addressing modes, which require many clock cycles to carry out.  
-   (b) CISC control units are typically micro- programmed, allowing the instruction set to be more flexible.  
-   (c) In the CISC instruction set, all arithmetic/logic instructions must be register based.  
-   (d) CISC architectures may perform better in network centric applications than RISC.
+22. **The SCSI BUS uses ______ arbitration.** *[nipu bhai mcq 273]*  
+   (a) Distributed  
+   (b) Centralized  
+   (c) Daisy chain  
+   (d) Hybrid
 
-7. **Which of the following is a computer architecture in which a processor executes the same instruction on multiple data?** *[SO-IT-25 (22 based) nipu bhai mcq 266]*  
-   (a) MIMD  
-   (b) MISD  
-   (c) SIMD  
-   (d) SISD
+## Memory Hierarchy (89)
 
-8. **Which was the first commercial microprocessor?** *[nipu bhai mcq 274]*  
-   (a) Intel 8086  
-   (b) Intel 4004  
-   (c) Intel 8088  
-   (d) Motorola 68000
-
-9. **Which of the following microprocessors is a 32-bit processor?** *[nipu bhai mcq 278]*  
-   (a) 8085  
-   (b) 8086  
-   (c) 80286  
-   (d) 80386
-
-10. **Which of the following is a type of microprocessor?** *[nipu bhai mcq 279]*  
-   (a) CISC  
-   (b) RISC  
-   (c) EPIC  
-   (d) All of the mentioned
-
-## Memory Hierarchy (61)
-
-### Memory Hierarchy (58)
+### Memory Hierarchy (86)
 
 1. **Considering computer memory speed, which one is correct order from highest to lowest?** *[Combined Bank Officer (IT) 04.10.2024 compact it 12 (ET: BIBM)]*  
    (a) RAM>Cache>Register SSD HDD  
@@ -819,6 +1053,174 @@
    (c) translation look aside buffer  
    (d) all of the mentioned
 
+59. **The small extremely fast, RAM's all called as ______** *[nipu bhai mcq 267]*  
+   (a) Heaps  
+   (b) Accumulators  
+   (c) Stacks  
+   (d) Cache
+
+60. **Which memory unit has lowest access time?** *[nipu bhai mcq 267]*  
+   (a) Cache  
+   (b) Registers  
+   (c) Optical disk  
+   (d) Main memory
+
+61. **The smallest unit of data in computer memory is:** *[nipu bhai mcq 267]*  
+   (a) Bit  
+   (b) Byte  
+   (c) Word  
+   (d) Nibble
+
+62. **The memory which is fastest to access is:** *[nipu bhai mcq 267]*  
+   (a) Cache  
+   (b) Main memory  
+   (c) Virtual memory  
+   (d) Secondary storage
+
+63. **More than one word are put in one cache block to** *[nipu bhai mcq 267]*  
+   (a) exploit the temporal locality of reference in a program.  
+   (b) exploit the spatial locality of reference in a program.  
+   (c) reduce the miss penalty.  
+   (d) none of the above.
+
+64. **Cache memory works on the principle of:** *[nipu bhai mcq 268]*  
+   (a) Locality of reference  
+   (b) Associativity  
+   (c) Parallelism  
+   (d) Virtualization
+
+65. **Virtual memory is implemented using:** *[nipu bhai mcq 268]*  
+   (a) Cache  
+   (b) RAM  
+   (c) Secondary storage  
+   (d) Registers
+
+66. **Which mapping technique is simplest in cache memory?** *[nipu bhai mcq 269]*  
+   (a) Direct mapping  
+   (b) Associative mapping  
+   (c) Set-associative mapping  
+   (d) Block mapping
+
+67. **The hit ratio in cache memory refers to:** *[nipu bhai mcq 269]*  
+   (a) Cache access failures  
+   (b) Cache access successes  
+   (c) Disk access  
+   (d) None of these
+
+68. **Which memory is used to improve average memory access time?** *[nipu bhai mcq 269]*  
+   (a) RAM  
+   (b) Cache  
+   (c) ROM  
+   (d) Hard disk
+
+69. **Which computer memory has the shortest access time?** *[nipu bhai mcq 270]*  
+   (a) Cache  
+   (b) RAM  
+   (c) Registers  
+   (d) Hard disk
+
+70. **Which logic circuit is used for memory address decoding?** *[nipu bhai mcq 270]*  
+   (a) Encoder  
+   (b) Decoder  
+   (c) Multiplexer  
+   (d) Demultiplexer
+
+71. **The main advantage of virtual memory is:** *[nipu bhai mcq 270]*  
+   (a) Faster execution  
+   (b) Larger address space  
+   (c) Reduced cache misses  
+   (d) Increased clock speed
+
+72. **Which of the following statements is false?** *[nipu bhai mcq 271]*  
+   (a) Virtual memory implements the translation of a program's address space into physical memory address space.  
+   (b) Virtual memory allows each program to exceed the size of the primary memory.  
+   (c) Virtual memory increases the degree of multiprogramming.  
+   (d) Virtual memory reduces the context-switching overhead.
+
+73. **The reason for the cells to lose their state over time is ________** *[nipu bhai mcq 271]*  
+   (a) Use of Shift registers  
+   (b) The lower voltage levels  
+   (c) Usage of capacitors to store the charge  
+   (d) None of the mentioned
+
+74. **In order to read multiple bytes of a row at the same time, we make use of ______** *[nipu bhai mcq 271]*  
+   (a) Memory extension  
+   (b) Cache  
+   (c) Shift register  
+   (d) Latch
+
+75. **The difference in the address and data connection between DRAM's and SDRAM's is ______** *[nipu bhai mcq 271]*  
+   (a) The requirement of more address lines in SDRAM's  
+   (b) The usage of a buffer in SDRAM's  
+   (c) The usage of more number of pins in SDRAM's  
+   (d) None of the mentioned
+
+76. **The chip can be disabled or cut off from an external connection using ______** *[nipu bhai mcq 272]*  
+   (a) ACPT  
+   (b) RESET  
+   (c) LOCK  
+   (d) Chip select
+
+77. **The controller multiplexes the addresses after getting the ______ signal.** *[nipu bhai mcq 272]*  
+   (a) INTR  
+   (b) ACK  
+   (c) RESET  
+   (d) Request
+
+78. **The data is transferred over the RAMBUS as ______** *[nipu bhai mcq 272]*  
+   (a) Blocks  
+   (b) Swing voltages  
+   (c) Bits  
+   (d) Packets
+
+79. **The memory devices which are similar to EEPROM but differ in the cost effectiveness is ______** *[nipu bhai mcq 272]*  
+   (a) CMOS  
+   (b) Memory sticks  
+   (c) Blue-ray devices  
+   (d) Flash memory
+
+80. **The flash memory modules designed to replace the functioning of a hard disk is ______** *[nipu bhai mcq 272]*  
+   (a) RIMM  
+   (b) FIMM  
+   (c) Flash drives  
+   (d) DIMM
+
+81. **The virtual memory basically stores the next segment of data to be executed on the ______** *[nipu bhai mcq 273]*  
+   (a) Secondary storage  
+   (b) Disks  
+   (c) RAM  
+   (d) ROM
+
+82. **The associatively mapped virtual memory makes use of ______** *[nipu bhai mcq 273]*  
+   (a) TLB  
+   (b) Page table  
+   (c) Frame table  
+   (d) None of the mentioned
+
+83. **The method of mapping the consecutive memory blocks to consecutive cache blocks is called ______** *[nipu bhai mcq 273]*  
+   (a) Set associative  
+   (b) Associative  
+   (c) Direct  
+   (d) Indirect
+
+84. **While using the direct mapping technique, in a 16 bit system the higher order 5 bits are used for ______** *[nipu bhai mcq 273]*  
+   (a) Tag  
+   (b) Block  
+   (c) Word  
+   (d) Id
+
+85. **In LRU, the referenced blocks counter is set to'0' and that of the previous blocks are incremented by one and others remain same, in the case of ______** *[nipu bhai mcq 273]*  
+   (a) Hit  
+   (b) Miss  
+   (c) Delay  
+   (d) None of the mentioned
+
+86. **The main memory is structured into modules each with its own address register called ______** *[nipu bhai mcq 273]*  
+   (a) ABR  
+   (b) TLB  
+   (c) PC  
+   (d) IR
+
 ### Off-topic / Misplaced Questions (3)
 
 1. **What is the typical speed of USB version 3.0?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 102 (ET: N/A)]*  
@@ -1045,7 +1447,183 @@
    (c) CX  
    (d) All of the above
 
-## Addressing Modes & Instruction Formats (21)
+## Pipelining & Hazards (29)
+
+1. **Pipelining improves CPU performance due to** *[nipu bhai mcq 260]*  
+   (a) Reduced memory access time  
+   (b) Increased clock speed  
+   (c) The introduction of parallelism  
+   (d) Additional functional units
+
+2. **Given a 5 stage pipeline with stages taking 1, 2, 3, 1, 1 units of time, the clock period of the pipeline is** *[nipu bhai mcq 261]*  
+   (a) 8  
+   (b) 1/8  
+   (c) 1/3  
+   (d) 3
+
+3. **Consider a case where 4-segment pipeline with a clock cycle time 20 ns in each sub operation to execute 100 tasks. Assume that a non pipeline. unit that can perform the same operation. Pipelined system will take how much time to complete the task?** *[nipu bhai mcq 261]*  
+   (a) 2060 ns  
+   (b) 2000 ns  
+   (c) 20 ns  
+   (d) 1901 ns
+
+4. **Find out the speed-up ratio between pipelined and non-pipelined system?** *[nipu bhai mcq 262]*  
+   (a) 3  
+   (b) 4  
+   (c) 3.88  
+   (d) 400
+
+5. **Assume that the time required for the eight functional units, which operate in each of the eight cycles, are as follows 5 ns, 8 ns, 6 ns, 10 ns, 15 ns, 12 ns, 6 ns.8t Assume that pipe lining adds 1 ns of overhead Find the speedup versus the single cycle data path.** *[nipu bhai mcq 262]*  
+   (a) 4.67  
+   (b) 4.375  
+   (c) 4.44  
+   (d) 4.285
+
+6. **How many minimum number of processor are required to get the parallelism?** *[nipu bhai mcq 262]*  
+   (a) 2  
+   (b) 1  
+   (c) >2  
+   (d) None of these
+
+7. **The main purpose of pipelining in a processor is to:** *[nipu bhai mcq 262]*  
+   (a) reduce instruction size  
+   (b) increase clock speed  
+   (c) increase instruction throughput  
+   (d) reduce memory access time
+
+8. **Which of the following is not a stage of the classic 5-stage pipeline?** *[nipu bhai mcq 263]*  
+   (a) instruction fetch (IF)  
+   (b) instruction decode (ID)  
+   (c) execute (EX)  
+   (d) interrupt handling (IH)
+
+9. **A hazard that occurs when an instruction depends on the result of a previous instruction is called:** *[nipu bhai mcq 263]*  
+   (a) structural hazard  
+   (b) control hazard  
+   (c) data hazard  
+   (d) resource hazard
+
+10. **Which hazard occurs when two instructions require the same hardware resource at the same time?** *[nipu bhai mcq 263]*  
+   (a) data hazard  
+   (b) structural hazard  
+   (c) control hazard  
+   (d) RAW hazard
+
+11. **RAW hazard stands for:** *[nipu bhai mcq 263]*  
+   (a) Read After Write  
+   (b) Read After Wait  
+   (c) Run After Write  
+   (d) Run After Wait
+
+12. **Which hazard is also known as true dependency?** *[nipu bhai mcq 263]*  
+   (a) WAR  
+   (b) WAW  
+   (c) RAW  
+   (d) structural hazard
+
+13. **WAR hazard can be effectively removed using:** *[nipu bhai mcq 263]*  
+   (a) stalling  
+   (b) forwarding  
+   (c) register renaming  
+   (d) branch prediction
+
+14. **Which of the following hazards mostly occurs in out-of-order execution?** *[nipu bhai mcq 263]*  
+   (a) RAW  
+   (b) WAR  
+   (c) instruction fetch hazard  
+   (d) cache hazard
+
+15. **Control hazards are mainly caused by:** *[nipu bhai mcq 263]*  
+   (a) data dependency  
+   (b) branch instructions  
+   (c) memory conflicts  
+   (d) register shortage
+
+16. **Which technique reduces the penalty of control hazards?** *[nipu bhai mcq 263]*  
+   (a) register renaming  
+   (b) stalling  
+   (c) branch prediction  
+   (d) data forwarding
+
+17. **A pipeline in computer architecture improves:** *[nipu bhai mcq 268]*  
+   (a) Instruction complexity  
+   (b) Instruction throughput  
+   (c) Memory usage  
+   (d) Power consumption
+
+18. **The hazard in pipelining due to dependency is called:** *[nipu bhai mcq 268]*  
+   (a) Structural hazard  
+   (b) Data hazard  
+   (c) Control hazard  
+   (d) Cache miss
+
+19. **Instruction pipelining reduces:** *[nipu bhai mcq 269]*  
+   (a) Instruction latency  
+   (b) Instruction throughput  
+   (c) Both latency and throughput  
+   (d) None
+
+20. **Control hazards in pipeline occur due to:** *[nipu bhai mcq 270]*  
+   (a) Branch instructions  
+   (b) Arithmetic instructions  
+   (c) Data dependency  
+   (d) Structural conflicts
+
+21. **Which scheduling algorithm is used in pipelining?** *[nipu bhai mcq 270]*  
+   (a) Round robin  
+   (b) First come first serve  
+   (c) Instruction scheduling  
+   (d) Priority scheduling
+
+22. **Superscalar processors improve performance by:** *[nipu bhai mcq 270]*  
+   (a) Executing multiple instructions per cycle  
+   (b) Reducing instruction size  
+   (c) Using larger memory  
+   (d) Increasing bus width
+
+23. **Which of the following are NOT true in a pipelined processor? I. Bypassing can handle all RAW hazards. II. Register renaming can eliminate all register carried WAR hazards. III. Control hazard penalties can be eliminated by dynamic branch prediction.** *[nipu bhai mcq 271]*  
+   (a) I and II only  
+   (b) I and III only  
+   (c) II and III only  
+   (d) I, II and III
+
+24. **______ have been developed specifically for pipelined systems.** *[nipu bhai mcq 272]*  
+   (a) Utility software  
+   (b) Speed up utilities  
+   (c) Optimizing compilers  
+   (d) None of the mentioned
+
+25. **The pipelining process is also called as ______** *[nipu bhai mcq 272]*  
+   (a) Superscalar operation  
+   (b) Assembly line operation  
+   (c) Von Neumann cycle  
+   (d) None of the mentioned
+
+26. **The fetch and execution cycles are interleaved with the help of ______** *[nipu bhai mcq 272]*  
+   (a) Modification in processor architecture  
+   (b) Clock  
+   (c) Special unit  
+   (d) Control unit
+
+27. **In super-scalar processors, ______ mode of execution is used.** *[nipu bhai mcq 272]*  
+   (a) In-order  
+   (b) Post order  
+   (c) Out of order  
+   (d) None of the mentioned
+
+28. **Since it uses the out of order mode of execution, the results are stored in ______** *[nipu bhai mcq 272]*  
+   (a) Buffers  
+   (b) Special memory locations  
+   (c) Temporary registers  
+   (d) TLB
+
+29. **Pipe-lining is a unique feature of ______** *[nipu bhai mcq 272]*  
+   (a) RISC  
+   (b) CISC  
+   (c) ISA  
+   (d) IANA
+
+## Addressing Modes & Instruction Formats (25)
 
 1. **Which of the following instructions required 1-address space?** *[nipu bhai mcq 251]*  
    (a) 2050  
@@ -1219,7 +1797,172 @@
    (c) register addressing mode  
    (d) register relative addressing mode
 
-## Assembly Language & Machine Code (18)
+22. **Which addressing mode uses actual data in the instruction?** *[nipu bhai mcq 268]*  
+   (a) Immediate  
+   (b) Direct  
+   (c) Indirect  
+   (d) Register
+
+23. **Which of the following addressing modes are suit able for program relocation at run time? (i) Absolute addressing (ii) Base addressing (iii) Relative addressing (iv) Indirect addressing** *[nipu bhai mcq 271]*  
+   (a) (i) and (iv)  
+   (b) (i) and (ii)  
+   (c) (ii) and (iii)  
+   (d) (i), (ii) and (iv)
+
+24. **The addressing mode which makes use of in-direction pointers is ______** *[nipu bhai mcq 273]*  
+   (a) Indirect addressing mode  
+   (b) Index addressing mode  
+   (c) Relative addressing mode  
+   (d) Offset addressing mode
+
+25. **______ addressing mode is most suitable to change the normal sequence of execution of instructions.** *[nipu bhai mcq 273]*  
+   (a) Relative  
+   (b) Indirect  
+   (c) Index with Offset  
+   (d) Immediate
+
+## Interrupts & I/O (20)
+
+1. **In case of vectored interrupt, interrupt vector means** *[nipu bhai mcq 252]*  
+   (a) The branch information from the source which interrupts the system  
+   (b) An address that points to a location in memory where the beginning address of the I/O service routine is stored  
+   (c) Both (a) and (b)  
+   (d) None of these
+
+2. **Consider the following I/O instruction format for IBM 370 I/O channel** *[nipu bhai mcq 252]*  
+   | Operation Code | Channel Address | Device Address |
+   |---|---|---|
+
+   Then operation code specifies
+
+   1. Test I/O
+   2. Test channel
+   3. Store channel identification
+   4. Halt device
+
+   (a) Only 1 and 4  
+   (b) Only 2 and 3  
+   (c) 1, 2, 3 and 4  
+   (d) Only 1, 3 and 4
+
+3. **Assume that the memory is byte addressable and the word size is 32 bits. If an interrupt occurs during the execution of the instruction "INC R3". What return address will be pushed on to the stack?** *[nipu bhai mcq 255]*  
+   | Location | Operation |
+   |---|---|
+   | 1000-1007 | R₁ ← M[3000] |
+   | 1008-1011 | |
+   | 1012-1015 | R₂ ← M[R2] |
+   | 1016-1019 | R₂ ← R₁ + R₂ |
+   | 1020-1023 | M[R₃] ← R₂ |
+   | 1024-1031 | R₃ ← R₃ + 1 |
+
+   (a) 1006  
+   (b) 1020  
+   (c) 1024  
+   (d) 1040
+
+4. **A device employing INTA line for device interrupt puts the CALL instruction on the data bus while** *[nipu bhai mcq 255]*  
+   (a) INTA is active  
+   (b) HOLD is active  
+   (c) READY is active  
+   (d) None of these
+
+5. **An interrupt that can be temporarily ignored by the counter is known as** *[nipu bhai mcq 255]*  
+   (a) Vectored interrupt  
+   (b) Non-maskable interrupt  
+   (c) Maskable interrupt  
+   (d) Low priority interrupt
+
+6. **A hardware interrupt is** *[nipu bhai mcq 256]*  
+   (a) Also called an internal interrupt  
+   (b) Also called an external interrupt  
+   (c) An I/O interrupt  
+   (d) A clock interrupt
+
+7. **Interrupt-driven I/O is preferred over polling because it:** *[49 Special BCS nipu bhai mcq 264]*  
+   (a) reduces CPU idle time  
+   (b) is slower  
+   (c) uses more memory  
+   (d) requires fewer devices
+
+8. **Which of the following is classified as an internal interrupt?** *[SO-IT-25 (22 based) nipu bhai mcq 265]*  
+   (a) Interrupt caused by abnormal power condition  
+   (b) Interrupt caused by performing a divide-by-zero operation  
+   (c) Interrupt caused by completion of IO  
+   (d) Interrupt caused by memory parity error
+
+9. **A printer prints 400 characters per second. The printer uses interrupt-driven I/O and each character printed requires an interrupt that takes 50 microseconds. What percentage of the printer's CPU is available to do other work during printing? (Other overheads may be ignored.)** *[SO-IT-25 (22 based) nipu bhai mcq 265]*  
+   (a) 98%  
+   (b) 96%  
+   (c) 4%  
+   (d) 2%
+
+10. **What is signified by the term Direct Memory Access (DMA) ?** *[nipu bhai mcq 245]*  
+   (a) A less efficient I/O mechanism than interrupts for single byte transfer operations.  
+   (b) A class of multiprocessor computers.  
+   (c) A mechanism used by the I/O system to bypass the memory management functions of an operating system.  
+   (d) A more efficient I/O mechanism than 'programmed I/O' for single byte transfer operations.
+
+11. **Which one is required while establishing the communication link between CPU and peripherals?** *[nipu bhai mcq 245]*  
+   (a) Synchronization mechanism  
+   (b) Conversion of signal values  
+   (c) Operating modes  
+   (d) All of these
+
+12. **Which one is not a type of I/O channel?** *[nipu bhai mcq 246]*  
+   (a) Multiplexer  
+   (b) Selector  
+   (c) Block-multiplexer  
+   (d) None of these
+
+13. **The interrupt request that is independent of IF flag is** *[nipu bhai mcq 274]*  
+   (a) NMI  
+   (b) TRAP  
+   (c) Divide by zero  
+   (d) All of the mentioned
+
+14. **Which type of interrupts are triggered by external devices?** *[nipu bhai mcq 277]*  
+   (a) Hardware interrupts  
+   (b) Software interrupts  
+   (c) Maskable interrupts  
+   (d) Non-maskable interrupts
+
+15. **Which of the following is a non-maskable interrupt in 8085?** *[nipu bhai mcq 277]*  
+   (a) RST 5.5  
+   (b) RST 7.5  
+   (c) RST 6.5  
+   (d) TRAP
+
+16. **Which interrupt type is used by the INT instruction in 8086?** *[nipu bhai mcq 277]*  
+   (a) Software interrupt  
+   (b) Hardware interrupt  
+   (c) Non-maskable interrupt  
+   (d) TRAP
+
+17. **During DMA transfer, the DMA controller takes over the buses to manage the transfer** *[nipu bhai mcq 267]*  
+   (a) Directly from CPU to memory  
+   (b) Directly from memory to CPU  
+   (c) Directly between the memory and registers  
+   (d) Directly between the I/O device and memory
+
+18. **Which of the following is an input-output technique?** *[nipu bhai mcq 270]*  
+   (a) Programmed I/O  
+   (b) Interrupt I/O  
+   (c) DMA  
+   (d) All of these
+
+19. **DMA stands for:** *[nipu bhai mcq 270]*  
+   (a) Direct Memory Allocation  
+   (b) Direct Memory Access  
+   (c) Data Memory Access  
+   (d) Dynamic Memory Allocation
+
+20. **Which of the following requires a device driver** *[nipu bhai mcq 271]*  
+   (a) Register  
+   (b) Cache  
+   (c) Main memory  
+   (d) Disk
+
+## Assembly Language & Machine Code (19)
 
 1. **In which addressing mode, the effective address of the operand is generated by adding a constant value to the contents of the register?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 131 (ET: N/A)]*  
    a) Absolute mode  
@@ -1354,9 +2097,15 @@
    (c) Restarting execution  
    (d) Returning to DOS
 
-## Secondary Storage (HDD & Disk Organization) (17)
+19. **The two facilities provided by the debugger is ______** *[nipu bhai mcq 274]*  
+   (a) Trace points  
+   (b) Break points  
+   (c) Compile  
+   (d) Both Trace and Break points
 
-### Secondary Storage (HDD & Disk Organization) (16)
+## Secondary Storage (HDD & Disk Organization) (19)
+
+### Secondary Storage (HDD & Disk Organization) (18)
 
 1. **A hard disk is divided into tracks which are further subdivided into ______** *[Pubali Bank Limited Hardware Engineer 18.03.2023 compact it 41 (ET: N/A)]*  
    (a) Vectors  
@@ -1454,6 +2203,18 @@
    (c) SATA  
    (d) VGA
 
+17. **For a magnetic disk with concentric circular tracks, the seek latency is not linearly proportional to the seek distance due to** *[nipu bhai mcq 271]*  
+   (a) non-uniform distribution of requests  
+   (b) arm starting and stopping inertia  
+   (c) higher capacity of tracks on the periphery of the platter  
+   (d) use of unfair arm scheduling policies
+
+18. **IDE stands for ______** *[nipu bhai mcq 273]*  
+   (a) Integrated Device Electronics  
+   (b) International Device Encoding  
+   (c) Industrial Decoder Electronics  
+   (d) International Decoder Encoder
+
 ### Off-topic / Misplaced Questions (1)
 
 1. **Which of the following is used for manufacturing chips?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 241 (ET: N/A)]*  
@@ -1462,222 +2223,7 @@
    C) Parity unit  
    D) Semiconductor
 
-## Pipelining & Hazards (16)
-
-1. **Pipelining improves CPU performance due to** *[nipu bhai mcq 260]*  
-   (a) Reduced memory access time  
-   (b) Increased clock speed  
-   (c) The introduction of parallelism  
-   (d) Additional functional units
-
-2. **Given a 5 stage pipeline with stages taking 1, 2, 3, 1, 1 units of time, the clock period of the pipeline is** *[nipu bhai mcq 261]*  
-   (a) 8  
-   (b) 1/8  
-   (c) 1/3  
-   (d) 3
-
-3. **Consider a case where 4-segment pipeline with a clock cycle time 20 ns in each sub operation to execute 100 tasks. Assume that a non pipeline. unit that can perform the same operation. Pipelined system will take how much time to complete the task?** *[nipu bhai mcq 261]*  
-   (a) 2060 ns  
-   (b) 2000 ns  
-   (c) 20 ns  
-   (d) 1901 ns
-
-4. **Find out the speed-up ratio between pipelined and non-pipelined system?** *[nipu bhai mcq 262]*  
-   (a) 3  
-   (b) 4  
-   (c) 3.88  
-   (d) 400
-
-5. **Assume that the time required for the eight functional units, which operate in each of the eight cycles, are as follows 5 ns, 8 ns, 6 ns, 10 ns, 15 ns, 12 ns, 6 ns.8t Assume that pipe lining adds 1 ns of overhead Find the speedup versus the single cycle data path.** *[nipu bhai mcq 262]*  
-   (a) 4.67  
-   (b) 4.375  
-   (c) 4.44  
-   (d) 4.285
-
-6. **How many minimum number of processor are required to get the parallelism?** *[nipu bhai mcq 262]*  
-   (a) 2  
-   (b) 1  
-   (c) >2  
-   (d) None of these
-
-7. **The main purpose of pipelining in a processor is to:** *[nipu bhai mcq 262]*  
-   (a) reduce instruction size  
-   (b) increase clock speed  
-   (c) increase instruction throughput  
-   (d) reduce memory access time
-
-8. **Which of the following is not a stage of the classic 5-stage pipeline?** *[nipu bhai mcq 263]*  
-   (a) instruction fetch (IF)  
-   (b) instruction decode (ID)  
-   (c) execute (EX)  
-   (d) interrupt handling (IH)
-
-9. **A hazard that occurs when an instruction depends on the result of a previous instruction is called:** *[nipu bhai mcq 263]*  
-   (a) structural hazard  
-   (b) control hazard  
-   (c) data hazard  
-   (d) resource hazard
-
-10. **Which hazard occurs when two instructions require the same hardware resource at the same time?** *[nipu bhai mcq 263]*  
-   (a) data hazard  
-   (b) structural hazard  
-   (c) control hazard  
-   (d) RAW hazard
-
-11. **RAW hazard stands for:** *[nipu bhai mcq 263]*  
-   (a) Read After Write  
-   (b) Read After Wait  
-   (c) Run After Write  
-   (d) Run After Wait
-
-12. **Which hazard is also known as true dependency?** *[nipu bhai mcq 263]*  
-   (a) WAR  
-   (b) WAW  
-   (c) RAW  
-   (d) structural hazard
-
-13. **WAR hazard can be effectively removed using:** *[nipu bhai mcq 263]*  
-   (a) stalling  
-   (b) forwarding  
-   (c) register renaming  
-   (d) branch prediction
-
-14. **Which of the following hazards mostly occurs in out-of-order execution?** *[nipu bhai mcq 263]*  
-   (a) RAW  
-   (b) WAR  
-   (c) instruction fetch hazard  
-   (d) cache hazard
-
-15. **Control hazards are mainly caused by:** *[nipu bhai mcq 263]*  
-   (a) data dependency  
-   (b) branch instructions  
-   (c) memory conflicts  
-   (d) register shortage
-
-16. **Which technique reduces the penalty of control hazards?** *[nipu bhai mcq 263]*  
-   (a) register renaming  
-   (b) stalling  
-   (c) branch prediction  
-   (d) data forwarding
-
-## Interrupts & I/O (16)
-
-1. **In case of vectored interrupt, interrupt vector means** *[nipu bhai mcq 252]*  
-   (a) The branch information from the source which interrupts the system  
-   (b) An address that points to a location in memory where the beginning address of the I/O service routine is stored  
-   (c) Both (a) and (b)  
-   (d) None of these
-
-2. **Consider the following I/O instruction format for IBM 370 I/O channel** *[nipu bhai mcq 252]*  
-   | Operation Code | Channel Address | Device Address |
-   |---|---|---|
-
-   Then operation code specifies
-
-   1. Test I/O
-   2. Test channel
-   3. Store channel identification
-   4. Halt device
-
-   (a) Only 1 and 4  
-   (b) Only 2 and 3  
-   (c) 1, 2, 3 and 4  
-   (d) Only 1, 3 and 4
-
-3. **Assume that the memory is byte addressable and the word size is 32 bits. If an interrupt occurs during the execution of the instruction "INC R3". What return address will be pushed on to the stack?** *[nipu bhai mcq 255]*  
-   | Location | Operation |
-   |---|---|
-   | 1000-1007 | R₁ ← M[3000] |
-   | 1008-1011 | |
-   | 1012-1015 | R₂ ← M[R2] |
-   | 1016-1019 | R₂ ← R₁ + R₂ |
-   | 1020-1023 | M[R₃] ← R₂ |
-   | 1024-1031 | R₃ ← R₃ + 1 |
-
-   (a) 1006  
-   (b) 1020  
-   (c) 1024  
-   (d) 1040
-
-4. **A device employing INTA line for device interrupt puts the CALL instruction on the data bus while** *[nipu bhai mcq 255]*  
-   (a) INTA is active  
-   (b) HOLD is active  
-   (c) READY is active  
-   (d) None of these
-
-5. **An interrupt that can be temporarily ignored by the counter is known as** *[nipu bhai mcq 255]*  
-   (a) Vectored interrupt  
-   (b) Non-maskable interrupt  
-   (c) Maskable interrupt  
-   (d) Low priority interrupt
-
-6. **A hardware interrupt is** *[nipu bhai mcq 256]*  
-   (a) Also called an internal interrupt  
-   (b) Also called an external interrupt  
-   (c) An I/O interrupt  
-   (d) A clock interrupt
-
-7. **Interrupt-driven I/O is preferred over polling because it:** *[49 Special BCS nipu bhai mcq 264]*  
-   (a) reduces CPU idle time  
-   (b) is slower  
-   (c) uses more memory  
-   (d) requires fewer devices
-
-8. **Which of the following is classified as an internal interrupt?** *[SO-IT-25 (22 based) nipu bhai mcq 265]*  
-   (a) Interrupt caused by abnormal power condition  
-   (b) Interrupt caused by performing a divide-by-zero operation  
-   (c) Interrupt caused by completion of IO  
-   (d) Interrupt caused by memory parity error
-
-9. **A printer prints 400 characters per second. The printer uses interrupt-driven I/O and each character printed requires an interrupt that takes 50 microseconds. What percentage of the printer's CPU is available to do other work during printing? (Other overheads may be ignored.)** *[SO-IT-25 (22 based) nipu bhai mcq 265]*  
-   (a) 98%  
-   (b) 96%  
-   (c) 4%  
-   (d) 2%
-
-10. **What is signified by the term Direct Memory Access (DMA) ?** *[nipu bhai mcq 245]*  
-   (a) A less efficient I/O mechanism than interrupts for single byte transfer operations.  
-   (b) A class of multiprocessor computers.  
-   (c) A mechanism used by the I/O system to bypass the memory management functions of an operating system.  
-   (d) A more efficient I/O mechanism than 'programmed I/O' for single byte transfer operations.
-
-11. **Which one is required while establishing the communication link between CPU and peripherals?** *[nipu bhai mcq 245]*  
-   (a) Synchronization mechanism  
-   (b) Conversion of signal values  
-   (c) Operating modes  
-   (d) All of these
-
-12. **Which one is not a type of I/O channel?** *[nipu bhai mcq 246]*  
-   (a) Multiplexer  
-   (b) Selector  
-   (c) Block-multiplexer  
-   (d) None of these
-
-13. **The interrupt request that is independent of IF flag is** *[nipu bhai mcq 274]*  
-   (a) NMI  
-   (b) TRAP  
-   (c) Divide by zero  
-   (d) All of the mentioned
-
-14. **Which type of interrupts are triggered by external devices?** *[nipu bhai mcq 277]*  
-   (a) Hardware interrupts  
-   (b) Software interrupts  
-   (c) Maskable interrupts  
-   (d) Non-maskable interrupts
-
-15. **Which of the following is a non-maskable interrupt in 8085?** *[nipu bhai mcq 277]*  
-   (a) RST 5.5  
-   (b) RST 7.5  
-   (c) RST 6.5  
-   (d) TRAP
-
-16. **Which interrupt type is used by the INT instruction in 8086?** *[nipu bhai mcq 277]*  
-   (a) Software interrupt  
-   (b) Hardware interrupt  
-   (c) Non-maskable interrupt  
-   (d) TRAP
-
-## Control Unit & Microprogramming (13)
+## Control Unit & Microprogramming (18)
 
 1. **Programming that actually controls the path of the data within the computer is called** *[nipu bhai mcq 256]*  
    (a) micro programming  
@@ -1767,6 +2313,36 @@
    (b) Asynchronously  
    (c) At random  
    (d) Progressively
+
+14. **The control unit is responsible for:** *[nipu bhai mcq 268]*  
+   (a) Performing arithmetic  
+   (b) Storing data  
+   (c) Directing data flow and execution  
+   (d) Holding instructions
+
+15. **Which organization of control unit uses hardwired control signals?** *[nipu bhai mcq 269]*  
+   (a) Hardwired control unit  
+   (b) Microprogrammed control unit  
+   (c) Both  
+   (d) None
+
+16. **Microprogramming is stored in:** *[nipu bhai mcq 269]*  
+   (a) RAM  
+   (b) ROM  
+   (c) Registers  
+   (d) Cache
+
+17. **Which is not a type of micro-operation?** *[nipu bhai mcq 270]*  
+   (a) Arithmetic  
+   (b) Control  
+   (c) Logical  
+   (d) Data transfer
+
+18. **What is the main function of the Control Unit in a computer?** *[nipu bhai mcq 271]*  
+   (a) To execute instructions  
+   (b) To transfer data between input and output devices  
+   (c) To perform arithmetic operations  
+   (d) To store data
 
 ## RAID & Storage Architecture (7)
 
