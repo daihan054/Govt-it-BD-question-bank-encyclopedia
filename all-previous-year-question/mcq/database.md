@@ -1511,8 +1511,8 @@
    (d) Tuples in a weak entity set are not partitioned according to their relationship with tuples in a strong entity set.
 
 20. **Consider the following Entity Relationship Diagram (ERD):** *[nipu bhai mcq 336]*  
-   Figure (ERD):
-   PERSON (attributes: Name, NID) --M-- QUALIFICATION (diamond; attribute: QualifiedDate) --N-- EXAM (attributes: ExamID, ExamName)
+   ![ERD with entities PERSON (Name, NID) and EXAM (ExamID, ExamName) joined by the relationship QUALIFICATION (QualifiedDate), M to N](images/database-p336-q44-erd-person-qualification-exam.jpg)
+
    Which of the following possible relations will not hold if the above ERD is mapped into a relation model?
 
    (a) Person (NID, Name)  
@@ -1521,8 +1521,8 @@
    (d) Exam (ExamID, ExamName)
 
 21. **The following diagram represents the dependent entity from an Entity Relationship diagram:** *[nipu bhai mcq 337]*  
-   Figure (ERD):
-   DEPENDENT (double rectangle = weak entity) with attributes: Name (underlined), Gender, Birth Date, Address, Relationship, Age (dashed ellipse)
+   ![ERD of the weak entity DEPENDENT with attributes Name, Gender, Birth Date, Address, Relationship and Age](images/database-p337-q45-erd-dependent-weak-entity.jpg)
+
    Select the characteristics which are represented by the above diagram.
 
    (a) BirthDate is a derived attribute  
@@ -1537,8 +1537,8 @@
    (d) Derived
 
 23. **Consider the entities 'hotel room', and 'person' with a many to many relationship 'loading' as shown below:** *[nipu bhai mcq 337]*  
-   Figure (ERD):
-   Hotel Room (rectangle) -- Lodging (diamond) -- Person (rectangle)
+   ![Hotel Room and Person connected through the Lodging relationship](images/database-p337-q47-erd-hotel-room-lodging-person.jpg)
+
    If we wish to store information about the rent payment to be made by person(s) occupying different hotel rooms, then this information should appear as an attribute of
 
    (a) Person  
