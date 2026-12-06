@@ -1,11 +1,11 @@
 # MCQ Question Count (Last 16 Years)
 
 Category and subcategory wise question count from every mcq paper in the [`mcq/`](../) folder.
-Sorted by count, highest first. Total **5011** questions.
+Sorted by count, highest first. Total **5109** questions.
 
 ## IT questions
 
-Total: **3489** questions.
+Total: **3587** questions.
 
 | Category | Subcategory | Questions |
 |---|---|---|
@@ -61,6 +61,15 @@ Total: **3489** questions.
 | | Storage Classes & Scope | 12 |
 | | Recursion | 7 |
 | | Flowcharts & Algorithms | 1 |
+| **Software Engineering** | **— all subcategories —** | **306** |
+| | SDLC Models | 77 |
+| | Software Engineering Fundamentals | 58 |
+| | Software Testing | 41 |
+| | Software Design & Metrics | 38 |
+| | Cost Estimation & COCOMO | 34 |
+| | Software Requirements Engineering | 32 |
+| | Software Quality & Reliability | 23 |
+| | Design Patterns | 3 |
 | **Data Structure** | **— all subcategories —** | **300** |
 | | Tree & Binary Search Tree | 79 |
 | | Stack & Queue | 78 |
@@ -99,15 +108,6 @@ Total: **3489** questions.
 | | Constructors & Destructors | 24 |
 | | Encapsulation & Access Modifiers | 16 |
 | | Exception Handling | 15 |
-| **Software Engineering** | **— all subcategories —** | **208** |
-| | SDLC Models | 42 |
-| | Software Testing | 32 |
-| | Software Design & Metrics | 32 |
-| | Software Engineering Fundamentals | 29 |
-| | Cost Estimation & COCOMO | 29 |
-| | Software Requirements Engineering | 27 |
-| | Software Quality & Reliability | 14 |
-| | Design Patterns | 3 |
 | **Computer Fundamentals** | **— all subcategories —** | **192** |
 | | Hardware Components & Peripherals | 83 |
 | | Software Types & Classification | 40 |

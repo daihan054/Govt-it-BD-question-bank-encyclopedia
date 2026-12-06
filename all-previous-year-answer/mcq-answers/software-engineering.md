@@ -1,22 +1,22 @@
 <!-- TOC START -->
-**Table of Contents** — 8 subtopics · 208 questions
+**Table of Contents** — 8 subtopics · 306 questions
 
 | # | Subtopic | Questions |
 |---|---|---|
-| 1 | [SDLC Models](#sdlc-models-42) | 42 |
-| 2 | [Software Testing](#software-testing-32) | 32 |
-| 3 | [Software Design & Metrics](#software-design--metrics-32) | 32 |
-| 4 | [Software Engineering Fundamentals](#software-engineering-fundamentals-29) | 29 |
-| 5 | [Cost Estimation & COCOMO](#cost-estimation--cocomo-29) | 29 |
-| 6 | [Software Requirements Engineering](#software-requirements-engineering-27) | 27 |
-| 7 | [Software Quality & Reliability](#software-quality--reliability-14) | 14 |
+| 1 | [SDLC Models](#sdlc-models-77) | 77 |
+| 2 | [Software Engineering Fundamentals](#software-engineering-fundamentals-58) | 58 |
+| 3 | [Software Testing](#software-testing-41) | 41 |
+| 4 | [Software Design & Metrics](#software-design--metrics-38) | 38 |
+| 5 | [Cost Estimation & COCOMO](#cost-estimation--cocomo-34) | 34 |
+| 6 | [Software Requirements Engineering](#software-requirements-engineering-32) | 32 |
+| 7 | [Software Quality & Reliability](#software-quality--reliability-23) | 23 |
 | 8 | [Design Patterns](#design-patterns-3) | 3 |
 
 <!-- TOC END -->
 
 ---
 
-## SDLC Models (42)
+## SDLC Models (77)
 
 1. **What is the major drawback of waterfall Model?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)]*  
    (a) It is difficult to manage  
@@ -81,7 +81,7 @@
    answer: a — Beta test data  
    explanation: Running the new system at a real branch under normal conditions for months is beta testing with live data.
 
-8. **Which of the following requires the most time in SDLC?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 206 (ET: AUST)], [Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 249 (ET: N/A)], [Combined(O-IT/ICT)-2019 nipu bhai mcq 395]*  
+8. **Which of the following requires the most time in SDLC?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 206 (ET: AUST)], [Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 249 (ET: N/A)], [Combined(O-IT/ICT)-2019 nipu bhai mcq 395], [Combined(O-IT/ICT)-2019 nipu bhai mcq 419]*  
    A) Requirement Analysis  
    B) Testing  
    C) Deployment  
@@ -108,7 +108,7 @@
    answer: B — modeling  
    explanation: The modeling phase produces the system design and architecture from the gathered requirements.
 
-11. **Which of the following is not a Software Development Life Cycle Phase?** *[Probashi Kallyan Bank Programmer: 2019 compact it 214 (ET: AUST)], [PKB(progr)-2019 nipu bhai mcq 395]*  
+11. **Which of the following is not a Software Development Life Cycle Phase?** *[Probashi Kallyan Bank Programmer: 2019 compact it 214 (ET: AUST)], [PKB(progr)-2019 nipu bhai mcq 395], [PKB(programmer)-2019 nipu bhai mcq 419]*  
    A) Test Closure  
    B) Coding  
    C) Testing  
@@ -407,7 +407,859 @@
    - Users can interact with the prototype, provide feedback, and suggest improvements.  
    - Reduces the risk of usability issues for non-technical users.
 
-## Software Testing (32)
+43. **Key disadvantage of the sequential waterfall model is:** *[49th special BCS nipu bhai mcq 419]*  
+   (a) Lack of documentation  
+   (b) Overlapping phases  
+   (c) Lack of client feedback  
+   (d) Too many prototypes
+
+   answer: c — Lack of client feedback
+
+44. **Waterfall model phase in which system design is prepared and this system design helps in specifying system requirements and define overall system architecture is** *[PKB(programmer)-2019 nipu bhai mcq 419]*  
+   (a) planning  
+   (b) modeling  
+   (c) construction  
+   (d) communication
+
+   answer: b — modeling
+
+45. **Define Agile scrum methodology.** *[nipu bhai mcq 420]*  
+   (a) project management that emphasizes incremental progress  
+   (b) project management that emphasizes decremental progress  
+   (c) project management that emphasizes neutral progress  
+   (d) project management that emphasizes no progress
+
+   answer: a — project management that emphasizes incremental progress  
+   explanation: Agile scrum methodology is a style of project management that emphasizes incremental progress. Each iteration is divided into two to four-week sprints, with the goal of completing the most important features first and delivering a possibly deliverable product at the end of each sprint.
+
+46. **What does SDLC stands for?** *[nipu bhai mcq 421]*  
+   (a) System Design Life Cycle  
+   (b) Software Design Life Cycle  
+   (c) Software Development Life Cycle  
+   (d) System Development Life cycle
+
+   answer: c — Software Development Life Cycle  
+   explanation: The Software Development Life Cycle (SDLC) is a method for designing, developing, and testing high-quality software. The software developed to meet or exceed customer expectations must have an SDLC designed to complete the software on time and on budget.
+
+47. **Who proposed the spiral model?** *[nipu bhai mcq 421]*  
+   (a) Barry Boehm  
+   (b) Pressman  
+   (c) Royce  
+   (d) IBM
+
+   answer: a — Barry Boehm  
+   explanation: The spiral model by Boehm, is a software process model that combines prototyping's iterative characteristic with the linear sequential model's regulated and systematic elements. It implements the capability of quick production of new software versions.
+
+48. **Which four framework activities are found in the Extreme Programming(XP) ?** *[nipu bhai mcq 421], [nipu bhai mcq 427]*  
+   (a) analysis, design, coding, testing  
+   (b) planning, analysis, design, coding  
+   (c) planning, design, coding, testing  
+   (d) planning, analysis, coding, testing
+
+   answer: c — planning, design, coding, testing  
+   explanation: XP involves the mentioned four activities, and in the same order.
+
+49. **________ suits the Manifesto for Agile Software Development.** *[nipu bhai mcq 421]*  
+   (a) Customer collaboration  
+   (b) Individuals and interactions  
+   (c) Working software  
+   (d) All of the mentioned
+
+   answer: d — All of the mentioned
+
+50. **What are agile manifesto principles?** *[nipu bhai mcq 422]*  
+   (a) Customer satisfaction  
+   (b) Face-to-face communication within a development team  
+   (c) Changes in requirements are welcome  
+   (d) All of the mentioned
+
+   answer: d — All of the mentioned  
+   explanation: Principles of the agile manifesto are:
+   i) Customer satisfaction is a priority.  
+   ii) Changes in requirements are welcome, if they occur late in the development process.  
+   iii) Deliver working software on a regular basis.  
+   iv) Business people and developers must connect on a daily basis through the project.  
+   v) Support people who are interested and passionate about developing.  
+   vi) Face-to-face communication within a development team.  
+   vii) Working software indicates progress.  
+   viii) Sustainable development is aided by agile processes.  
+   ix) A constant focus on technical excellence and smart design improve agility.  
+   x) Simplicity, or the art of minimizing the amount of effort that isn't done, is critical.  
+   xi) Self-organizing teams  
+   xii) The team reflects on how to become more effective at regular intervals, then selects its behavior accordingly.
+
+51. **________ is a software development life cycle model that is chosen if the development team has less experience on similar projects.** *[nipu bhai mcq 422]*  
+   (a) Iterative Enhancement Model  
+   (b) RAD  
+   (c) Spiral  
+   (d) Waterfall
+
+   answer: c — Spiral  
+   explanation: For many applications, relying on risk assessment/analysis gives more freedom than is necessary, overcoming the requirements of less experienced developers.
+
+52. **Agile Software Development is based on which of the following type?** *[nipu bhai mcq 422]*  
+   (a) Iterative Development  
+   (b) Incremental Development  
+   (c) Both Incremental and Iterative Development  
+   (d) Linear Development
+
+   answer: c — Both Incremental and Iterative Development  
+   explanation: The software is built in increments, with the client stating the criteria to be included in each increment, and the top goal is to please the customer by delivering valuable software early and frequently. They're iterative because they work on one iteration before moving on to the next.
+
+53. **4GT Model is a set of ________** *[nipu bhai mcq 422]*  
+   (a) Programs  
+   (b) CASE Tools  
+   (c) Software tools  
+   (d) None of the mentioned
+
+   answer: c — Software tools  
+   explanation: 4GT is a collection of software tools that allow a software developer to describe high-level features and have source code created automatically based on those requirements.
+
+54. **________ is not suitable for accommodating any change?** *[nipu bhai mcq 423]*  
+   (a) RAD Model  
+   (b) Waterfall Model  
+   (c) Build & Fix Model  
+   (d) Prototyping Model
+
+   answer: b — Waterfall Model  
+   explanation: Real-world projects seldom follow the Waterfall Model's proposed sequential sequence. A Sequential model is an example of a waterfall model. The software development activity is split into several phases in this paradigm, with each phase consisting of a sequence of activities and having different goals.
+
+55. **The model which has a major disadvantage in terms of the coding phase of a software life cycle model is ________** *[nipu bhai mcq 423]*  
+   (a) Rad Model  
+   (b) Spiral Model  
+   (c) 4GT Model  
+   (d) Waterfall Model
+
+   answer: c — 4GT Model  
+   explanation: Since the coding phase is eliminated in 4GT Model, more expertise is required for analysis, design and testing activities.
+
+56. **Adaptive Software Development(ASD) has which of the following three framework activities?** *[nipu bhai mcq 423]*  
+   (a) speculation, collaboration, learning  
+   (b) analysis, design, coding  
+   (c) requirements gathering, adaptive cycle planning, iterative development  
+   (d) all of the mentioned
+
+   answer: a — speculation, collaboration, learning
+
+57. **In which step of SDLC actual programming of software code is done?** *[nipu bhai mcq 424]*  
+   (a) Development and Documentation  
+   (b) Maintenance and Evaluation  
+   (c) Design  
+   (d) Analysis
+
+   answer: a — Development and Documentation  
+   explanation: The documentation explains the functions of the final product. The developer must discover adequate knowledge in the technical documentation to begin coding.
+
+58. **Build & Fix Model is suitable for programming exercises of ________ LOC (Line of Code).** *[nipu bhai mcq 424]*  
+   (a) 100-200  
+   (b) 200-400  
+   (c) 400-1000  
+   (d) above 1000
+
+   answer: a — 100-200  
+   explanation: Build & Fix Model is suitable for small projects & programming exercises of 100 or 200 lines.
+
+59. **Which one of the following models is not suitable for accommodating any change?** *[nipu bhai mcq 425]*  
+   (a) Build & Fix Model  
+   (b) Prototyping Model  
+   (c) RAD Model  
+   (d) Waterfall Model
+
+   answer: d — Waterfall Model  
+   explanation: Real projects rarely follow the sequential flow that the Waterfall Model proposes.
+
+60. **Which of the following statements regarding Build & Fix Model is wrong?** *[nipu bhai mcq 425]*  
+   (a) No room for structured design  
+   (b) Code soon becomes unfixable & unchangeable  
+   (c) Maintenance is practically not possible  
+   (d) It scales up well to large projects
+
+   answer: d — It scales up well to large projects  
+   explanation: Build & Fix Model is suitable for 100-200 LOC
+
+61. **What is the major drawback of using RAD Model?** *[nipu bhai mcq 425]*  
+   (a) Highly specialized & skilled developers/designers are required  
+   (b) Increases reusability of components  
+   (c) Encourages customer/client feedback  
+   (d) Increases reusability of components, Highly specialized & skilled developers/designers are required
+
+   answer: d — Increases reusability of components, Highly specialized & skilled developers/designers are required  
+   explanation: The client may create an unrealistic product vision leading a team to over or under-develop functionality. Also, the specialized & skilled developers are not easily available.
+
+62. **The Incremental Model is a result of combination of elements of which two models?** *[nipu bhai mcq 425]*  
+   (a) Build & FIX Model & Waterfall Model  
+   (b) Linear Model & RAD Model  
+   (c) Linear Model & Prototyping Model  
+   (d) Waterfall Model & RAD Model
+
+   answer: c — Linear Model & Prototyping Model  
+   explanation: Each linear sequence produces a deliverable "increment" of the software and particularly when we have to quickly deliver a limited functionality system.
+
+63. **What is the major advantage of using Incremental Model?** *[nipu bhai mcq 425]*  
+   (a) Customer can respond to each increment  
+   (b) Easier to test and debug  
+   (c) It is used when there is a need to get a product to the market early  
+   (d) Easier to test and debug & It is used when there is a need to get a product to the market early
+
+   answer: d — Easier to test and debug & It is used when there is a need to get a product to the market early  
+   explanation: Incremental Model is generally easier to test and debug than other methods of software development because relatively smaller changes are made during each iteration and is popular particularly when we have to quickly deliver a limited functionality system. However, option "a" can be seen in other models as well like RAD model, hence option "d" answers the question.
+
+64. **The spiral model has two dimensions namely ________ and ________** *[nipu bhai mcq 425]*  
+   (a) diagonal, angular  
+   (b) radial, perpendicular  
+   (c) radial, angular  
+   (d) diagonal, perpendicular
+
+   answer: c — radial, angular  
+   explanation: The radial dimension of the model represents the cumulative costs and the angular dimension represents the progress made in completing each cycle. Each loop of the spiral from X-axis clockwise through 360° represents one phase.
+
+65. **How is WINWIN Spiral Model different from Spiral Model?** *[nipu bhai mcq 425]*  
+   (a) It defines tasks required to define resources, timelines, and other project related information  
+   (b) It defines a set of negotiation activities at the beginning of each pass around the spiral  
+   (c) It defines tasks required to assess both technical and management risks  
+   (d) It defines tasks required to construct, test, install, and provide user support
+
+   answer: b — It defines a set of negotiation activities at the beginning of each pass around the spiral  
+   explanation: Except option "b" all other tasks/activities are present in Spiral Model as well.
+
+66. **Identify the disadvantage of Spiral Model.** *[nipu bhai mcq 425]*  
+   (a) Doesn't work well for smaller projects  
+   (b) High amount of risk analysis  
+   (c) Strong approval and documentation control  
+   (d) Additional Functionality can be added at a later date
+
+   answer: a — Doesn't work well for smaller projects  
+   explanation: All other options are the advantages of Spiral Model.
+
+67. **If you were to create client/server applications, which model would you go for?** *[nipu bhai mcq 425]*  
+   (a) WINWIN Spiral Model  
+   (b) Spiral Model  
+   (c) Concurrent Model  
+   (d) Incremental Model
+
+   answer: c — Concurrent Model  
+   explanation: When applied to client/server applications, the concurrent process model defines activities in two dimensions: a system dimension and a component dimension. Thus Concurrency is achieved by system and component activities occurring simultaneously and can be modeled using the state-oriented approach.
+
+68. **Selection of a model is based on** *[nipu bhai mcq 426]*  
+   (a) Requirements  
+   (b) Development team & Users  
+   (c) Project type and associated risk  
+   (d) All of the mentioned
+
+   answer: d — All of the mentioned  
+   explanation: Each model has to have some requirements, a team of developers, users and the risk involved in developing a project.
+
+69. **Which two models doesn't allow defining requirements early in the cycle?** *[nipu bhai mcq 426]*  
+   (a) Waterfall & RAD  
+   (b) Prototyping & Spiral  
+   (c) Prototyping & RAD  
+   (d) Waterfall & Spiral
+
+   answer: b — Prototyping & Spiral  
+   explanation: Prototyping Model starts with a requirements analysis phase including techniques like FAST, QFD, Brainstorming. In case of Spiral model the first phase involves activities related to customer communication like determining objectives.
+
+70. **Which of the following life cycle model can be chosen if the development team has less experience on similar projects?** *[nipu bhai mcq 426]*  
+   (a) Spiral  
+   (b) Waterfall  
+   (c) RAD  
+   (d) Iterative Enhancement Model
+
+   answer: d — Iterative Enhancement Model
+
+71. **If you were a lead developer of a software company and you are asked to submit a project/product within a stipulated time-frame with no cost barriers, which model would you select?** *[nipu bhai mcq 426]*  
+   (a) Waterfall  
+   (b) Spiral  
+   (c) RAD  
+   (d) Incremental
+
+   answer: c — RAD  
+   explanation: RAD model is inapplicable to develop cheaper products/software/projects as the cost of modeling, hiring highly skilled developers/designers and automated code generation is very high. But here the cost is not an issue, so one can select this model as it reduces development time.
+
+72. **Which two of the following models will not be able to give the desired outcome if user's participation is not involved?** *[nipu bhai mcq 426]*  
+   (a) Waterfall & Spiral  
+   (b) RAD & Spiral  
+   (c) RAD & Waterfall  
+   (d) RAD & Prototyping
+
+   answer: d — RAD & Prototyping  
+   explanation: Active Participation of user is involved in all the four phases of RAD model and in case of the Prototyping model we need user's presence/involvement every time a new prototype is build or designed.
+
+73. **Arrange the following activities for making a software product using 4GT.** *[nipu bhai mcq 426]*  
+   i. Design strategy
+   ii. Transformation into product
+   iii. Implementation
+   iv. Requirement gathering
+
+   (a) 1, 4, 3, 2  
+   (b) 4, 3, 1, 2  
+   (c) 4, 1, 3, 2  
+   (d) 1, 3, 4, 2
+
+   answer: c — 4, 1, 3, 2  
+   explanation: The sequence of activities mentioned in option c represents the Fourth Generation Techniques(4GT)Model.
+
+74. **The 4GT Model is a package of ________** *[nipu bhai mcq 426]*  
+   (a) CASE Tools  
+   (b) Software tools  
+   (c) Software Programs  
+   (d) None of the mentioned
+
+   answer: b — Software tools  
+   explanation: 4GT encompasses a broad array of software tools enabling the software engineer to specify the characteristics at a high level leading to an automatically generated source code based on these specifications.
+
+75. **Agile Software Development is based on** *[nipu bhai mcq 427]*  
+   (a) Incremental Development  
+   (b) Iterative Development  
+   (c) Linear Development  
+   (d) Both Incremental and Iterative Development
+
+   answer: d — Both Incremental and Iterative Development  
+   explanation: The software is developed in increments with the customer specifying the requirements to be included in each increment and the highest priority is to satisfy the customer through early and continuous delivery of valuable software. They are iterative because they work on one iteration followed by improvements in next iteration
+
+76. **How is plan driven development different from agile development ?** *[nipu bhai mcq 427]*  
+   (a) Outputs are decided through a process of negotiation during the software development process  
+   (b) Specification, design, implementation and testing are interleaved  
+   (c) Iteration occurs within activities  
+   (d) All of the mentioned
+
+   answer: c — Iteration occurs within activities  
+   explanation: A plan-driven approach to software engineering is based around separate development stages with the outputs to be produced at each of these stages planned in advance.
+
+77. **Which of the following does not apply to agility to a software process?** *[nipu bhai mcq 427]*  
+   (a) Uses incremental product delivery strategy  
+   (b) Only essential work products are produced  
+   (c) Eliminate the use of project planning and testing  
+   (d) All of the mentioned
+
+   answer: c — Eliminate the use of project planning and testing  
+   explanation: Testing is a major part of each software development process which can't be avoided.
+
+## Software Engineering Fundamentals (58)
+
+1. **Software is** *[nipu bhai mcq 395]*  
+   (a) Superset of programs  
+   (b) Subset of programs  
+   (c) Set of programs  
+   (d) None of the above
+
+   answer: a — Superset of programs  
+   explanation: A program is a set of instructions that a computer can execute. Software is a superset (a larger set that contains another set) of programs. It's not just the code; it's the complete package that makes the system work.
+
+2. **Which is NOT the part of operating procedure manuals?** *[nipu bhai mcq 395]*  
+   (a) User manuals  
+   (b) Operational manuals  
+   (c) Documentation manuals  
+   (d) Installation manuals
+
+   answer: c — Documentation manuals  
+   explanation: User Manuals: Guides for end-users to operate the software/system.
+   Operational Manuals: Contains procedures for day-to-day operations.  
+   Installation Manuals: Instructions on how to install the system.  
+   Documentation Manuals: It refers to the overall collection of documents about the system. Not specifically a standard category like user, operational, or installation manuals in operating procedures.
+
+3. **Which is NOT a software characteristic?** *[nipu bhai mcq 395]*  
+   (a) Software does not wear out  
+   (b) Software is flexible  
+   (c) Software is not manufactured  
+   (d) Software is always correct
+
+   answer: d — Software is always correct  
+   explanation: Software can have bugs, errors, or defects.
+
+4. **Product is** *[nipu bhai mcq 395]*  
+   (a) Deliverables  
+   (b) User expectations  
+   (c) Organization's effort in development  
+   (d) None of the above
+
+   answer: a — Deliverables  
+   explanation: A product is the tangible or intangible result of a process that is delivered to a customer or end-user. Deliverables are the specific goods or services that are produced as a result of a project or process. In a project management context, the final product is the ultimate deliverable.
+
+5. **To produce a good quality product, process should be** *[nipu bhai mcq 396]*  
+   (a) Complex  
+   (b) Efficient  
+   (c) Rigorous  
+   (d) None of the above
+
+   answer: b — Efficient
+
+6. **An independently deliverable piece of functionality providing access to its services through interface is called** *[nipu bhai mcq 396]*  
+   (a) Software measurement  
+   (b) Software composition  
+   (c) Software measure  
+   (d) Software component
+
+   answer: d — Software component  
+   explanation: A software component is defined as a modular, reusable, and independently deployable unit of software that provides a specific set of services or functionality.
+
+7. **Infrastructure software are covered under** *[nipu bhai mcq 396]*  
+   (a) Generic products  
+   (b) Customized products  
+   (c) Generic and Customized products  
+   (d) None of the above
+
+   answer: a — Generic products  
+   explanation: Generic products are software products developed for a broad market, not for a specific customer. Infrastructure software, like Windows, Linux, or Oracle Database, fits this description perfectly.
+   Infrastructure software includes tools and systems that support the operation and management of a computer system, such as OS, database management systems, web servers and compilers.
+
+8. **Management of software development is dependent on** *[nipu bhai mcq 396]*  
+   (a) People  
+   (b) Product  
+   (c) Process  
+   (d) All of the above
+
+   answer: d — All of the above
+
+9. **During software development, which factor is most crucial?** *[nipu bhai mcq 396]*  
+   (a) People  
+   (b) Product  
+   (c) Process  
+   (d) Project
+
+   answer: a — People
+
+10. **Program is** *[nipu bhai mcq 396]*  
+   (a) Subset of software  
+   (b) Super set of software  
+   (c) Software  
+   (d) None of the above
+
+   answer: a — Subset of software  
+   explanation: A program is the set of executable instructions written in a programming language. Software is a broader concept that includes the program itself, along with all the associated documentation, configuration files, and data needed for the program to function. Therefore, a program is a part of software, making it a subset. Software is a superset of programs.
+
+11. **Milestones are used to** *[nipu bhai mcq 397]*  
+   (a) Know the cost of the project  
+   (b) know the status of the project  
+   (c) Know user expectations  
+   (d) None of the above
+
+   answer: b — know the status of the project
+
+12. **Software consists of** *[nipu bhai mcq 397]*  
+   (a) Set of instructions + operating system  
+   (b) Programs + documentation + operating + procedures  
+   (c) Programs + hardware manuals  
+   (d) Set of programs
+
+   answer: b — Programs + documentation + operating + procedures
+
+13. **Software engineering approach is used to achieve:** *[nipu bhai mcq 397]*  
+   (a) Better performance of hardware  
+   (b) Error free software  
+   (c) Reusable software  
+   (d) Quality software product
+
+   answer: d — Quality software product
+
+14. **Concept of software engineering is applicable to** *[nipu bhai mcq 397]*  
+   (a) FORTRAN language only  
+   (b) Pascal language only  
+   (c) 'C' language only  
+   (d) All of the above
+
+   answer: d — All of the above
+
+15. **CASE Tool is** *[nipu bhai mcq 397]*  
+   (a) Computer Aided Software Engineering  
+   (b) Component Aided Software Engineering  
+   (c) Constructive Aided Software Engineering  
+   (d) Computer Analysis Software Engineering
+
+   answer: a — Computer Aided Software Engineering
+
+16. **Which of the following is a type of software?** *[nipu bhai mcq 398]*  
+   (a) System Software (b) Embedded Software (c) Application (d) All of the above
+
+   (a) System Software  
+   (b) Embedded Software  
+   (c) Application  
+   (d) All of the above
+
+   answer: d — All of the above  
+   explanation: System Software: This is software that manages and controls the computer hardware and provides a platform for application software to run. Example- Operating System.
+   Embedded Software: This is specialized software that is integrated into a larger piece of hardware to control its functions. It is typically found in devices like cars, smart TVs, microwaves, and industrial robots.  
+   Application Software: This is software designed to perform a specific task for the user. Example- Microsoft Word, MS Excel etc.
+
+17. **APIs stand for:** *[nipu bhai mcq 401]*  
+   (a) Application performance interfaces  
+   (b) Application programming interfaces  
+   (c) Application programming integration  
+   (d) Application performance integration
+
+   answer: b — Application programming interfaces
+
+18. **A system that does not interact with external environment is called** *[nipu bhai mcq 410]*  
+   (a) Closed system  
+   (b) Logical system  
+   (c) Open system  
+   (d) Hierarchal system
+
+   answer: a — Closed system
+
+19. **Data Mining can be used as ——— tool.** *[nipu bhai mcq 411]*  
+   (a) Software  
+   (b) Hardware  
+   (c) Research  
+   (d) Process
+
+   answer: c — Research
+
+20. **Software Risk estimation involves following two tasks:** *[nipu bhai mcq 412]*  
+   (a) Risk magnitude and risk impact  
+   (b) Risk probability and risk impact  
+   (c) Risk maintenance and risk impact  
+   (d) Risk development and risk impact
+
+   answer: b — Risk probability and risk impact
+
+21. **In clean room software engineering** *[nipu bhai mcq 414]*  
+   (a) Only eco-friendly hardware is used.  
+   (b) Only hired facilities are used for development.  
+   (c) Correctness of the code is verified before testing.  
+   (d) Implementation is done only after ensuring correctness.
+
+   answer: d — Implementation is done only after ensuring correctness.
+
+22. **In the light of software engineering software consists of:** *[nipu bhai mcq 414]*  
+   (a) Programs  
+   (b) Data  
+   (c) Documentation  
+   (d) All of these
+
+   answer: d — All of these
+
+23. **Reverse engineering is the process which deals with:** *[nipu bhai mcq 415]*  
+   (a) Size measurement  
+   (b) Cost measurement  
+   (c) Design recovery  
+   (d) All of the above
+
+   answer: c — Design recovery
+
+24. **Which one of these are not software maintenance activity?** *[nipu bhai mcq 415]*  
+   (a) Error correction  
+   (b) Adaptation  
+   (c) Implementation of Enhancement  
+   (d) Establishing scope
+
+   answer: d — Establishing scope  
+   explanation: Establishing Scope is usually part of the initial project planning and requirements gathering phase, rather than a maintenance activity.
+
+25. **Software engineering primarily aims on** *[nipu bhai mcq 415]*  
+   (a) Reliable software  
+   (b) Cost effective software  
+   (c) Reliable and cost effective software  
+   (d) None of the above
+
+   answer: c — Reliable and cost effective software
+
+26. **Applications-software** *[nipu bhai mcq 415]*  
+   (a) Is used to control the operating system.  
+   (b) Includes programs designed to help programmers.  
+   (c) Performs a specific task for computer users.  
+   (d) All of the above
+
+   answer: c — Performs a specific task for computer users.  
+   explanation: Application Software- This is software designed to perform a specific task for the user. Example- Microsoft Word, MS Excel etc.
+
+27. **The cost of the network is usually determined by** *[nipu bhai mcq 416]*  
+   (a) Time complexity  
+   (b) Switching complexity  
+   (c) Circuit complexity  
+   (d) None of these
+
+   answer: c — Circuit complexity
+
+28. **Emergency fixes known as patches are result of** *[nipu bhai mcq 416]*  
+   (a) Adaptive maintenance  
+   (b) Perfective maintenance  
+   (c) Corrective maintenance  
+   (d) None of the above
+
+   answer: c — Corrective maintenance  
+   explanation: Corrective maintenance is the process of fixing defects, faults, or errors that are discovered in a software system after it has been delivered. Emergency fixes, or patches, are a classic example of this.
+
+29. **Design recovery from source code is done during** *[nipu bhai mcq 416]*  
+   (a) Reverse engineering  
+   (b) Re-engineering  
+   (c) Reuse  
+   (d) All of the above
+
+   answer: a — Reverse engineering
+
+30. **Alpha-Beta pruning can: ?** *[49th special BCS nipu bhai mcq 419]*  
+   (a) change the final minimax result  
+   (b) Only reduces the number of nodes evaluated  
+   (c) increase the depth of the tree  
+   (d) Increase the branching factor
+
+   answer: b — Only reduces the number of nodes evaluated
+
+31. **Type of software which is designed for users to customize programs is** *[PKB(programmer)-2019 nipu bhai mcq 419]*  
+   (a) freeware  
+   (b) shareware  
+   (c) macros  
+   (d) none of these
+
+   answer: c — macros
+
+32. **Software is defined as ____** *[nipu bhai mcq 420]*  
+   (a) set of programs, documentation & configuration of data  
+   (b) set of programs  
+   (c) documentation and configuration of data  
+   (d) None of the mentioned
+
+   answer: a — set of programs, documentation & configuration of data  
+   explanation: Software is a collection of programmes; it also includes documentation and data setup to enable the programmes to function. Microsoft windows, excel, word, power point, etc. are a few examples of software.
+
+33. **What is Software Engineering?** *[nipu bhai mcq 420]*  
+   (a) Designing a software  
+   (b) Testing a software  
+   (c) Application of engineering principles to the design a software  
+   (d) None of the above
+
+   answer: c — Application of engineering principles to the design a software  
+   explanation: Software engineering is the application of engineering principles to the design, development, and support of software and it helps to solve the challenges of low-quality software projects.
+
+34. **Who is the father of Software Engineering?** *[nipu bhai mcq 420]*  
+   (a) Margaret Hamilton  
+   (b) Watts S. Humphrey  
+   (c) Alan Turing  
+   (d) Boris Beizer
+
+   answer: b — Watts S. Humphrey  
+   explanation: Watts S. Humphrey created the Software Process Program at Carnegie Mellon University's Institute (SEI) in the 1980s, and served as its director from 1986 through the early 1990s. This program was designed to help participants understand and manage the software development process.
+
+35. **________ is a software development activity that is not a part of software processes.** *[nipu bhai mcq 420]*  
+   (a) Validation  
+   (b) Specification  
+   (c) Development  
+   (d) Dependence
+
+   answer: d — Dependence  
+   explanation: A software dependency is an external independent library that can range in size from a single file to numerous files and directories arranged into packages to accomplish a specified purpose and is an attribute and not an engineering activity for process.
+
+36. **CASE stands for** *[nipu bhai mcq 420]*  
+   (a) Computer-Aided Software Engineering  
+   (b) Control Aided Science and Engineering  
+   (c) Cost Aided System Experiments  
+   (d) None of the mentioned
+
+   answer: a — Computer-Aided Software Engineering  
+   explanation: The CASE tool's purpose is to make the work of software development and maintenance easier and more reliable.
+
+37. **________ is defined as the process of generating analysis and designing documents?** *[nipu bhai mcq 420]*  
+   (a) Re-engineering  
+   (b) Reverse engineering  
+   (c) Software re-engineering  
+   (d) Science and engineering
+
+   answer: b — Reverse engineering  
+   explanation: The method of reverse engineering is used to uncover difficult, unknown, and hidden information about a software system.
+
+38. **Why do bugs and failures occur in software?** *[nipu bhai mcq 421]*  
+   (a) Because of Developers  
+   (b) Because of companies  
+   (c) Because of both companies and Developers  
+   (d) None of the mentioned
+
+   answer: c — Because of both companies and Developers  
+   explanation: Software businesses are in charge of establishing policies and creating a working environment for software development, therefore they are a component of the software development process. Bugs from developers are nothing new.
+
+39. **Software patch is defined as ________** *[nipu bhai mcq 421], [nipu bhai mcq 428]*  
+   (a) Daily or routine Fix  
+   (b) Required or Critical Fix  
+   (c) Emergency Fix  
+   (d) None of the mentioned
+
+   answer: c — Emergency Fix  
+   explanation: When a vulnerability is discovered, a software patch is applied to the outdated version as an emergency repair. To repair a vulnerability or flaw discovered after an application or software has been released is referred to as software patching.
+
+40. **________ software development team has no permanent leader.** *[nipu bhai mcq 421]*  
+   (a) Controlled Centralized (CC)  
+   (b) Controlled decentralized (CD)  
+   (c) Democratic decentralized (DD)  
+   (d) None of the mentioned
+
+   answer: c — Democratic decentralized (DD)  
+   explanation: Team members Communicate among themselves horizontally. There is no permanent leader in the team and a team of software engineers coordinates among themselves temporarily to perform the task.
+
+41. **Regardless of application area, project size, or complexity, software development work may be divided into three generic phases: the ________ phase, which focuses on what, the ________ phase, which focuses on how, and the ________ phase, which focuses on change.** *[nipu bhai mcq 422]*  
+   i. support
+   ii. development
+   iii. definition
+
+   (a) iii, ii, i  
+   (b) iii, i, ii  
+   (c) i, ii, iii  
+   (d) ii, i, iii
+
+   answer: a — iii, ii, i  
+   explanation: Irrespective of the application area, project size, or complexity, software development work may be divided into three generic phases: the definition phase, which focuses on what, the development phase, which focuses on how, and the support phase, which focuses on change.
+
+42. **________ is not a fundamental activity for software processes in software development.** *[nipu bhai mcq 422]*  
+   (a) Evolution  
+   (b) Design and implementation  
+   (c) Validation  
+   (d) Verification
+
+   answer: d — Verification  
+   explanation: Implementation and testing activities account for software verification. Software Verification is a process that ensures that the software developed is accurate and meets the user's expectations.
+
+43. **________ is a software developing team has a defined leader who coordinates specific tasks and secondary leaders that have responsibility for sub tasks.** *[nipu bhai mcq 422]*  
+   (a) Democratic decentralized (DD)  
+   (b) Controlled centralized (CC)  
+   (c) Controlled decentralized (CD)  
+   (d) None of the mentioned
+
+   answer: c — Controlled decentralized (CD)  
+   explanation: Problem-solving is still a group activity, but the team leader divides the execution of solutions into subgroups and it is known as a Controlled decentralized team. In Democratic decentralized, there is no permanent leader in the team and a team of software developers coordinates among themselves temporarily to perform the task.
+
+44. **Engineers developing software should not** *[nipu bhai mcq 422]*  
+   (a) be dependent on their colleagues  
+   (b) maintain integrity and independence in their professional judgment  
+   (c) not knowingly accept work that is outside your competence  
+   (d) not use your technical skills to misuse other people's computers
+
+   answer: a — be dependent on their colleagues
+
+45. **Which of the following is not a project factor that should be considered when planning the structure of software developing teams?** *[nipu bhai mcq 423]*  
+   (a) The rigidity of the delivery date  
+   (b) The degree of sociability required for the project  
+   (c) High frustration caused by personal, business, or technological factors that causes friction among team members  
+   (d) The difficulty of the problem to be solved
+
+   answer: b — The degree of sociability required for the project  
+   explanation: Development is irrelevant to the social quotient.
+
+46. **What is system software?** *[nipu bhai mcq 423]*  
+   (a) computer program  
+   (b) Testing  
+   (c) AI  
+   (d) IOT
+
+   answer: a — computer program  
+   explanation: System software is a sort of computer program that manages the hardware and applications on a computer. They are of three types: This is the operating system. This is a language processor. Software that is useful.
+
+47. **________ is the definition of objects in the database that leads directly to a standard approach for the creation of software documentation.** *[nipu bhai mcq 423]*  
+   (a) Data/data integration  
+   (b) Information sharing  
+   (c) Document standardization  
+   (d) Data integrity
+
+   answer: c — Document standardization  
+   explanation: In a software project, documentation standards are critical since papers are the only concrete means to describe the program and the development process. Standardized papers should be easy to read and comprehend since they have a uniform look, structure, and quality.
+
+48. **According to an IBM research, "31% of projects are abandoned before they are completed, 53% exceed their cost projections by an average of 189 percent, and 94 projects are restarted for every 100 projects." What is the significance of these figures?** *[nipu bhai mcq 424]*  
+   (a) Lack of software ethics and understanding  
+   (b) Management issues in the company  
+   (c) Lack of adequate training  
+   (d) All of the mentioned
+
+   answer: d — All of the mentioned  
+   explanation: Lack of software ethics and knowledge, as well as corporate management difficulties, are all aspects of Software Development, therefore this is a possibility. Both are due to a lack of sufficient training.
+
+49. **What does ACT stands for in In Boehm model for software maintenance?** *[nipu bhai mcq 424]*  
+   (a) Actual change track  
+   (b) Annual change track  
+   (c) Annual change traffic  
+   (d) Actual change traffic
+
+   answer: c — Annual change traffic
+
+50. **The incorrect activity among the following for the configuration management of a software system is ________** *[nipu bhai mcq 424]*  
+   (a) Version management  
+   (b) System management  
+   (c) Change management  
+   (d) Internship management
+
+   answer: d — Internship management  
+   explanation: The policies and methods for configuration management describe how to track and process proposed system changes, as well as how to select which system components to modify, how to manage various versions of the system and its components, and how to disseminate changes to customers.
+
+51. **________ & ________ are two kinds of software products.** *[nipu bhai mcq 426]*  
+   (a) CAD, CAM  
+   (b) Firmware, Embedded  
+   (c) Generic, Customised  
+   (d) None of the mentioned
+
+   answer: c — Generic, Customised  
+   explanation: rest all are sub categories/applications of option c.
+
+52. **The work associated with software engineering can be categorized into three generic phases, regardless of application area, project size, or complexity namely the ________ phase which focuses on what, the ________ phase which focuses on how and the ________ phase which focuses on change.** *[nipu bhai mcq 426]*  
+   i. support
+   ii. development
+   iii. definition
+
+   (a) 1, 2, 3  
+   (b) 2, 1, 3  
+   (c) 3, 2, 1  
+   (d) 3, 1, 2
+
+   answer: c — 3, 2, 1
+
+53. **Which one of the following is not a fundamental activity for software processes in software engineering ?** *[nipu bhai mcq 426]*  
+   (a) Software Verification  
+   (b) Software Validation  
+   (c) Software design and implementation  
+   (d) Software evolution
+
+   answer: a — Software Verification  
+   explanation: Software Verification is accounted for in implementation & testing activity.
+
+54. **________ is not among the eight principles followed by the Software Code of Ethics and Professional Practice.** *[nipu bhai mcq 428]*  
+   (a) PRODUCT  
+   (b) ENVIRONMENT  
+   (c) PUBLIC  
+   (d) PROFESSION
+
+   answer: b — ENVIRONMENT  
+   explanation: The rest are software ethical provisions; the environment does not focus on individual clauses or their importance in relation to the topic. The eight principles that should be followed by the Software code is:
+   1. PUBLIC  
+   2. CLIENT AND EMPLOYER  
+   3. PRODUCT  
+   4. JUDGMENT  
+   5. MANAGEMENT  
+   6. PROFESSION  
+   7. COLLEAGUES  
+   8. SELF
+
+55. **Which of the following are CASE tools?** *[nipu bhai mcq 428]*  
+   (a) Central Repository  
+   (b) Integrated Case Tools  
+   (c) Upper Case Tools  
+   (d) All of the mentioned
+
+   answer: d — All of the mentioned  
+   explanation: CASE tools can be divided into Central Repository, Integrated Case Tools, Upper Case Tools, and Lower Case Tools based on their use at a particular SDLC stage.
+
+56. **Which of the following is not a part of Software evolution?** *[nipu bhai mcq 428]*  
+   (a) Re-engineering activities  
+   (b) Maintenance activities  
+   (c) Development activities  
+   (d) Negotiating with client
+
+   answer: d — Negotiating with client  
+   explanation: The study and management of the process of making changes to software through time is referred to as software evolution. As a result, the remaining three alternatives are available.
+
+57. **Which of the following manuals is a user documentation?** *[nipu bhai mcq 428]*  
+   (a) SRS Software Requirement Specification  
+   (b) SDD Software Design Document  
+   (c) System Overview  
+   (d) None of the mentioned
+
+   answer: c — System Overview  
+   explanation: System overview provides general description of the system's functions.
+
+58. **Which tools are used to modify online database systems?** *[nipu bhai mcq 428]*  
+   (a) Reverse engineering specification tools  
+   (b) Code restructuring and analysis tools  
+   (c) Test management tools  
+   (d) online system re-engineering tools
+
+   answer: d — online system re-engineering tools  
+   explanation: For example these tools convert IDMS or DB2 files into entity-relationship format.
+
+## Software Testing (41)
 
 1. **Integration testing is the process of testing the _____ between two software units or modules.** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxii (ET: DU)]*  
    (a) Performance  
@@ -418,7 +1270,7 @@
    answer: c — Interface  
    explanation: Integration testing checks that modules exchange data correctly across their interfaces once combined.
 
-2. **Which of the following testing strategy is related to the boundary value analysis?** *[Combined Bank Officer (IT) 04.10.2024 compact it 14 (ET: BIBM)]*  
+2. **Which of the following testing strategy is related to the boundary value analysis?** *[Combined Bank Officer (IT) 04.10.2024 compact it 14 (ET: BIBM)], [Combined Ofc(IT)-2024 nipu bhai mcq 419]*  
    (a) White-box testing  
    (b) Black box testing  
    (c) White box and black box testing  
@@ -566,7 +1418,7 @@
    answer: D — Usability Testing  
    explanation: Usability testing evaluates how easy the interface is to learn and use.
 
-18. **The name of the testing which is done to make sure the existing features are not affected by new changes** *[Probashi Kallyan Bank Programmer: 2019 compact it 213 (ET: AUST)]*  
+18. **The name of the testing which is done to make sure the existing features are not affected by new changes** *[Probashi Kallyan Bank Programmer: 2019 compact it 213 (ET: AUST)], [PKB(programmer)-2019 nipu bhai mcq 419]*  
    A) Recursive testing  
    B) Regression testing  
    C) Whitebox testing  
@@ -713,7 +1565,99 @@
 
    answer: c — Selenium
 
-## Software Design & Metrics (32)
+33. **testing is performed without knowledge of the internal implementation?** *[49th special BCS nipu bhai mcq 419]*  
+   (a) White box  
+   (b) Black box  
+   (c) Unit  
+   (d) Integration
+
+   answer: b — Black box
+
+34. **Objective of integration testing is to find —** *[Combined Ofc(IT)-2024 nipu bhai mcq 419]*  
+   (a) design error  
+   (b) -functional error  
+   (c) interface error  
+   (d) coding error
+
+   answer: c — interface error
+
+35. **Cyclomatic complexity is a software metric used in —** *[Combined Ofc(IT)-2024 nipu bhai mcq 419]*  
+   (a) White box testing  
+   (b) Black box testing  
+   (c) Grey box testing  
+   (d) None of these
+
+   answer: a — White box testing
+
+36. **Testing of software with actual data and in actual environment is known as?** *[PKB(programmer)-2019 nipu bhai mcq 419]*  
+   (a) Regression testing  
+   (b) Beta testing  
+   (c) Alpha testing  
+   (d) None of these
+
+   answer: b — Beta testing
+
+37. **Which kind of software testing strategy starts with testing the fundamental components first?** *[PKB(AP)-2019 nipu bhai mcq 419]*  
+   (a) Top-down testing  
+   (b) Bottom-up testing  
+   (c) Stress testing  
+   (d) Back to back testing
+
+   answer: b — Bottom-up testing
+
+38. **Which of the following is not a part of bug report?** *[nipu bhai mcq 421]*  
+   (a) Test case  
+   (b) Output  
+   (c) Software Version  
+   (d) LOC
+
+   answer: d — LOC  
+   explanation: Line of code(LOC) is immaterial during testing, as it is an exhaustive process.
+
+39. **Software Debugging is known as ________________** *[nipu bhai mcq 424]*  
+   (a) identifying the task to be computerized  
+   (b) creating program code  
+   (c) creating the algorithm  
+   (d) finding and correcting errors in the program code
+
+   answer: d — finding and correcting errors in the program code  
+   explanation: Software Debugging is the systematic process of identifying and decreasing the number of bugs or faults in a computer program or a piece of electrical gear so that it behaves as intended.
+
+40. **What is the primary objective of software testing?** *[nipu bhai mcq 427]*  
+   (a) To fix bugs in the software  
+   (b) To develop new features for the software  
+   (c) To identify and ensure the software is free of defects and meets the specified requirements  
+   (d) To improve the speed of the software
+
+   answer: c — To identify and ensure the software is free of defects and meets the specified requirements  
+   explanation: The primary objective of software testing is to:
+   Detect defects or bugs in the software.  
+   Ensure that the software meets functional and non-functional requirements.  
+   Validate that the software works correctly under different conditions.  
+   Other options:  
+   (a) Fixing bugs → This is the role of developers, not testing itself.  
+   (b) Developing new features → Part of software development, not testing.  
+   (d) Improving speed → Could be a side effect, but not the main goal of testing.
+
+41. **Which of the following is a key consideration for Mobile Application Testing?** *[nipu bhai mcq 428]*  
+   (a) Screen size variations  
+   (b) Fast internet  
+   (c) High device storage  
+   (d) Desktop resolution
+
+   answer: a — Screen size variations  
+   explanation: Mobile Application Testing must account for different device types, screen sizes, and resolutions to ensure the app displays correctly on all devices.
+   Other considerations in mobile testing include:  
+   - Battery usage  
+   - Network conditions (2G, 3G, 4G, Wi-Fi)  
+   - Operating system versions  
+   - Touch gestures and sensors  
+   Other options are incorrect:  
+   - (b) Fast internet → Helpful but not a primary testing consideration.  
+   - (c) High device storage → Not critical for testing app functionality.  
+   - (d) Desktop resolution → Relevant for desktop apps, not mobile.
+
+## Software Design & Metrics (38)
 
 1. **In a class definition with 10 methods, to make the class maximally cohesive number ofconnections required among the methods are-** *[Combined Bank Officer (IT) 04.10.2024 compact it 14 (ET: BIBM)]*  
    (a) 90  
@@ -996,260 +1940,60 @@
    explanation: (I) and (IV) are true:
    F3 and F6 can be in the same module. It is incorrect to pass A1 as data and use it as a control variable.
 
-## Software Engineering Fundamentals (29)
+33. **Method used in writing and designed of a program is termed as** *[PKB(AP)-2019 nipu bhai mcq 419]*  
+   (a) bottom-up method  
+   (b) top-down method  
+   (c) split method  
+   (d) None of these
 
-1. **Software is** *[nipu bhai mcq 395]*  
-   (a) Superset of programs  
-   (b) Subset of programs  
-   (c) Set of programs  
-   (d) None of the above
+   answer: b — top-down method
 
-   answer: a — Superset of programs  
-   explanation: A program is a set of instructions that a computer can execute. Software is a superset (a larger set that contains another set) of programs. It's not just the code; it's the complete package that makes the system work.
-
-2. **Which is NOT the part of operating procedure manuals?** *[nipu bhai mcq 395]*  
-   (a) User manuals  
-   (b) Operational manuals  
-   (c) Documentation manuals  
-   (d) Installation manuals
-
-   answer: c — Documentation manuals  
-   explanation: User Manuals: Guides for end-users to operate the software/system.
-   Operational Manuals: Contains procedures for day-to-day operations.  
-   Installation Manuals: Instructions on how to install the system.  
-   Documentation Manuals: It refers to the overall collection of documents about the system. Not specifically a standard category like user, operational, or installation manuals in operating procedures.
-
-3. **Which is NOT a software characteristic?** *[nipu bhai mcq 395]*  
-   (a) Software does not wear out  
-   (b) Software is flexible  
-   (c) Software is not manufactured  
-   (d) Software is always correct
-
-   answer: d — Software is always correct  
-   explanation: Software can have bugs, errors, or defects.
-
-4. **Product is** *[nipu bhai mcq 395]*  
-   (a) Deliverables  
-   (b) User expectations  
-   (c) Organization's effort in development  
-   (d) None of the above
-
-   answer: a — Deliverables  
-   explanation: A product is the tangible or intangible result of a process that is delivered to a customer or end-user. Deliverables are the specific goods or services that are produced as a result of a project or process. In a project management context, the final product is the ultimate deliverable.
-
-5. **To produce a good quality product, process should be** *[nipu bhai mcq 396]*  
-   (a) Complex  
-   (b) Efficient  
-   (c) Rigorous  
-   (d) None of the above
-
-   answer: b — Efficient
-
-6. **An independently deliverable piece of functionality providing access to its services through interface is called** *[nipu bhai mcq 396]*  
-   (a) Software measurement  
-   (b) Software composition  
-   (c) Software measure  
-   (d) Software component
-
-   answer: d — Software component  
-   explanation: A software component is defined as a modular, reusable, and independently deployable unit of software that provides a specific set of services or functionality.
-
-7. **Infrastructure software are covered under** *[nipu bhai mcq 396]*  
-   (a) Generic products  
-   (b) Customized products  
-   (c) Generic and Customized products  
-   (d) None of the above
-
-   answer: a — Generic products  
-   explanation: Generic products are software products developed for a broad market, not for a specific customer. Infrastructure software, like Windows, Linux, or Oracle Database, fits this description perfectly.
-   Infrastructure software includes tools and systems that support the operation and management of a computer system, such as OS, database management systems, web servers and compilers.
-
-8. **Management of software development is dependent on** *[nipu bhai mcq 396]*  
-   (a) People  
-   (b) Product  
-   (c) Process  
-   (d) All of the above
-
-   answer: d — All of the above
-
-9. **During software development, which factor is most crucial?** *[nipu bhai mcq 396]*  
-   (a) People  
-   (b) Product  
-   (c) Process  
-   (d) Project
-
-   answer: a — People
-
-10. **Program is** *[nipu bhai mcq 396]*  
-   (a) Subset of software  
-   (b) Super set of software  
-   (c) Software  
-   (d) None of the above
-
-   answer: a — Subset of software  
-   explanation: A program is the set of executable instructions written in a programming language. Software is a broader concept that includes the program itself, along with all the associated documentation, configuration files, and data needed for the program to function. Therefore, a program is a part of software, making it a subset. Software is a superset of programs.
-
-11. **Milestones are used to** *[nipu bhai mcq 397]*  
-   (a) Know the cost of the project  
-   (b) know the status of the project  
-   (c) Know user expectations  
-   (d) None of the above
-
-   answer: b — know the status of the project
-
-12. **Software consists of** *[nipu bhai mcq 397]*  
-   (a) Set of instructions + operating system  
-   (b) Programs + documentation + operating + procedures  
-   (c) Programs + hardware manuals  
-   (d) Set of programs
-
-   answer: b — Programs + documentation + operating + procedures
-
-13. **Software engineering approach is used to achieve:** *[nipu bhai mcq 397]*  
-   (a) Better performance of hardware  
-   (b) Error free software  
-   (c) Reusable software  
-   (d) Quality software product
-
-   answer: d — Quality software product
-
-14. **Concept of software engineering is applicable to** *[nipu bhai mcq 397]*  
-   (a) FORTRAN language only  
-   (b) Pascal language only  
-   (c) 'C' language only  
-   (d) All of the above
-
-   answer: d — All of the above
-
-15. **CASE Tool is** *[nipu bhai mcq 397]*  
-   (a) Computer Aided Software Engineering  
-   (b) Component Aided Software Engineering  
-   (c) Constructive Aided Software Engineering  
-   (d) Computer Analysis Software Engineering
-
-   answer: a — Computer Aided Software Engineering
-
-16. **Which of the following is a type of software?** *[nipu bhai mcq 398]*  
-   (a) System Software (b) Embedded Software (c) Application (d) All of the above
-
-   (a) System Software  
-   (b) Embedded Software  
-   (c) Application  
+34. **What are the features of Software Code?** *[nipu bhai mcq 420]*  
+   (a) Simplicity  
+   (b) Accessibility  
+   (c) Modularity  
    (d) All of the above
 
    answer: d — All of the above  
-   explanation: System Software: This is software that manages and controls the computer hardware and provides a platform for application software to run. Example- Operating System.
-   Embedded Software: This is specialized software that is integrated into a larger piece of hardware to control its functions. It is typically found in devices like cars, smart TVs, microwaves, and industrial robots.  
-   Application Software: This is software designed to perform a specific task for the user. Example- Microsoft Word, MS Excel etc.
+   explanation: Software code should be written in a clear, succinct, and easy-to-understand way. Simplicity should be preserved in the program code's organization, implementation, and design. These codes should be constructed in such a way that software components (such as files and functions) are readily available. The software may be broken down into numerous parts to make it easier to comprehend and troubleshoot.
 
-17. **APIs stand for:** *[nipu bhai mcq 401]*  
-   (a) Application performance interfaces  
-   (b) Application programming interfaces  
-   (c) Application programming integration  
-   (d) Application performance integration
+35. **The word which describes the importance of software design is?** *[nipu bhai mcq 424]*  
+   (a) Complexity  
+   (b) Quality  
+   (c) Efficiency  
+   (d) Accuracy
 
-   answer: b — Application programming interfaces
+   answer: b — Quality  
+   explanation: The degree to which software complies with or adheres to a particular design based on functional requirements or specifications is referred to as functional quality.
 
-18. **A system that does not interact with external environment is called** *[nipu bhai mcq 410]*  
-   (a) Closed system  
-   (b) Logical system  
-   (c) Open system  
-   (d) Hierarchal system
+36. **The Unified Modeling Language (UML) has become an effective standard for software modelling. How many different notations does it have ?** *[nipu bhai mcq 427]*  
+   (a) Three  
+   (b) Four  
+   (c) Six  
+   (d) Nine
 
-   answer: a — Closed system
+   answer: d — Nine  
+   explanation: The different notations of UML includes the nine UML diagrams namely class, object, sequence, collaboration, activity, state-chart, component, deployment and use case diagrams.
 
-19. **Data Mining can be used as ——— tool.** *[nipu bhai mcq 411]*  
-   (a) Software  
-   (b) Hardware  
-   (c) Research  
-   (d) Process
+37. **Which model in system modelling depicts the dynamic behaviour of the system ?** *[nipu bhai mcq 427]*  
+   (a) Context Model  
+   (b) Behavioral Model  
+   (c) Data Model  
+   (d) Object Model
 
-   answer: c — Research
+   answer: b — Behavioral Model  
+   explanation: Behavioral models are used to describe the dynamic behavior of an executing system. This can be modeled from the perspective of the data processed by the system or by the events that stimulate responses from a system.
 
-20. **Software Risk estimation involves following two tasks:** *[nipu bhai mcq 412]*  
-   (a) Risk magnitude and risk impact  
-   (b) Risk probability and risk impact  
-   (c) Risk maintenance and risk impact  
-   (d) Risk development and risk impact
+38. **Which system model is being depicted by the ATM operations shown below:** *[nipu bhai mcq 427]*  
+   (a) Structural model  
+   (b) Context model  
+   (c) Behavioral model  
+   (d) Interaction model
 
-   answer: b — Risk probability and risk impact
+   answer: b — Context model  
+   explanation: Context models are used to illustrate the operational context of a system. They show what lies outside the system boundaries.
 
-21. **In clean room software engineering** *[nipu bhai mcq 414]*  
-   (a) Only eco-friendly hardware is used.  
-   (b) Only hired facilities are used for development.  
-   (c) Correctness of the code is verified before testing.  
-   (d) Implementation is done only after ensuring correctness.
-
-   answer: d — Implementation is done only after ensuring correctness.
-
-22. **In the light of software engineering software consists of:** *[nipu bhai mcq 414]*  
-   (a) Programs  
-   (b) Data  
-   (c) Documentation  
-   (d) All of these
-
-   answer: d — All of these
-
-23. **Reverse engineering is the process which deals with:** *[nipu bhai mcq 415]*  
-   (a) Size measurement  
-   (b) Cost measurement  
-   (c) Design recovery  
-   (d) All of the above
-
-   answer: c — Design recovery
-
-24. **Which one of these are not software maintenance activity?** *[nipu bhai mcq 415]*  
-   (a) Error correction  
-   (b) Adaptation  
-   (c) Implementation of Enhancement  
-   (d) Establishing scope
-
-   answer: d — Establishing scope  
-   explanation: Establishing Scope is usually part of the initial project planning and requirements gathering phase, rather than a maintenance activity.
-
-25. **Software engineering primarily aims on** *[nipu bhai mcq 415]*  
-   (a) Reliable software  
-   (b) Cost effective software  
-   (c) Reliable and cost effective software  
-   (d) None of the above
-
-   answer: c — Reliable and cost effective software
-
-26. **Applications-software** *[nipu bhai mcq 415]*  
-   (a) Is used to control the operating system.  
-   (b) Includes programs designed to help programmers.  
-   (c) Performs a specific task for computer users.  
-   (d) All of the above
-
-   answer: c — Performs a specific task for computer users.  
-   explanation: Application Software- This is software designed to perform a specific task for the user. Example- Microsoft Word, MS Excel etc.
-
-27. **The cost of the network is usually determined by** *[nipu bhai mcq 416]*  
-   (a) Time complexity  
-   (b) Switching complexity  
-   (c) Circuit complexity  
-   (d) None of these
-
-   answer: c — Circuit complexity
-
-28. **Emergency fixes known as patches are result of** *[nipu bhai mcq 416]*  
-   (a) Adaptive maintenance  
-   (b) Perfective maintenance  
-   (c) Corrective maintenance  
-   (d) None of the above
-
-   answer: c — Corrective maintenance  
-   explanation: Corrective maintenance is the process of fixing defects, faults, or errors that are discovered in a software system after it has been delivered. Emergency fixes, or patches, are a classic example of this.
-
-29. **Design recovery from source code is done during** *[nipu bhai mcq 416]*  
-   (a) Reverse engineering  
-   (b) Re-engineering  
-   (c) Reuse  
-   (d) All of the above
-
-   answer: a — Reverse engineering
-
-## Cost Estimation & COCOMO (29)
+## Cost Estimation & COCOMO (34)
 
 1. **Effort is measured in terms of:** *[nipu bhai mcq 396]*  
    (a) Person-months  
@@ -1524,7 +2268,52 @@
    answer: d — all of the above.  
    explanation: Software measurement is useful to indicate quality of the product, track progress, assess productivity and form a baseline for estimation and prediction.
 
-## Software Requirements Engineering (27)
+30. **The activity that distributes estimated effort across the planned project duration by allocating the effort to specific software developing tasks is ________.** *[nipu bhai mcq 420]*  
+   (a) Project scheduling  
+   (b) Detailed schedule  
+   (c) Macroscopic schedule  
+   (d) None of the mentioned
+
+   answer: a — Project scheduling  
+   explanation: Software project scheduling is the process of allocating anticipated effort to specific software developing activities and distributing it across the project's intended length. A macroscopic schedule is created in the early phases of project planning.
+
+31. **Who proposed Function Points?** *[nipu bhai mcq 422]*  
+   (a) Albrecht  
+   (b) Jacobson  
+   (c) Boehm  
+   (d) Booch
+
+   answer: a — Albrecht  
+   explanation: Since Albrecht presented functional points in 1979, hundreds of books and articles have been produced on the subject.
+
+32. **What is the full form of the "COCOMO" model?** *[nipu bhai mcq 423]*  
+   (a) Cost Constructive Estimation Model  
+   (b) Constructive Cost Estimation Model  
+   (c) Constructive Case Estimation Model  
+   (d) Constructive Cost Estimating Model
+
+   answer: b — Constructive Cost Estimation Model  
+   explanation: The Cocomo (Constructive Cost Model) regression model is based on the number of lines of code. It is a procedural cost estimate model that is frequently used as a method of accurately estimating size, effort, cost, duration, and quality for a project completion.
+
+33. **________ is an indirect measure of software development process.** *[nipu bhai mcq 424]*  
+   (a) Cost  
+   (b) Effort Applied  
+   (c) Efficiency  
+   (d) All of the mentioned
+
+   answer: c — Efficiency  
+   explanation: Efficiency is an indirect measure. Indirect measures also include products like maintainability, quality, functionality, complexity, reliability, and many more.
+
+34. **Which of the following is a systematic attempt to specify threats to the project plan?** *[nipu bhai mcq 428]*  
+   (a) Risk identification  
+   (b) Performance risk  
+   (c) Support risk  
+   (d) Risk projection
+
+   answer: d — Risk projection  
+   explanation: By identifying known and predictable risks, the project manager takes a first step toward avoiding them when possible and controlling them when necessary.
+
+## Software Requirements Engineering (32)
 
 1. **If every requirement can be checked by a cost-effective process, then software requirement specification (SRS) is called-** *[Combined Bank Officer (IT) 04.10.2024 compact it 14 (ET: BIBM)]*  
    (a) Complete  
@@ -1750,7 +2539,52 @@
    answer: d — All of the above  
    explanation: SRS stands for Software Requirements Specification. It is a comprehensive document that describes all the requirements of a software system to be developed.
 
-## Software Quality & Reliability (14)
+28. **What is a Functional Requirement?** *[nipu bhai mcq 421]*  
+   (a) specifies the tasks the program must complete  
+   (b) specifies the tasks the program should not complete  
+   (c) specifies the tasks the program must not work  
+   (d) All of the mentioned
+
+   answer: a — specifies the tasks the program must complete  
+   explanation: A functional requirement is a specification that describes a system or one of its components. It specifies the tasks the program must complete. A function is made up of three parts: inputs, behavior, and outputs.
+
+29. **Which of the following document contains the user system requirements?** *[nipu bhai mcq 424]*  
+   (a) SRD  
+   (b) DDD  
+   (c) SDD  
+   (d) SRS
+
+   answer: d — SRS  
+   explanation: A software requirements specification (SRS) is a detailed explanation of how a system should behave before it is built. It may also include a collection of use cases that explain how users will interact with the programme.
+
+30. **________ specification is also known as SRS document.** *[nipu bhai mcq 424]*  
+   (a) white-box  
+   (b) grey-box  
+   (c) black-box  
+   (d) none of the mentioned
+
+   answer: c — black-box  
+   explanation: The system is regarded as a black box, with no knowledge of its underlying workings, and just its observable exterior (input/output) behavior described.
+
+31. **Which is one of the most important stakeholder from the following ?** *[nipu bhai mcq 427]*  
+   (a) Entry level personnel  
+   (b) Middle level stakeholder  
+   (c) Managers  
+   (d) Users of the software
+
+   answer: d — Users of the software  
+   explanation: Users are always the most important stakeholders. After all, without users or customers, what's the point of being in business?
+
+32. **Which of the following term is best defined by the statement: "Derive traceability information to maximize information hiding in the design." ?** *[nipu bhai mcq 427]*  
+   (a) Underestimated development time  
+   (b) Organizational restructuring  
+   (c) Requirements changes  
+   (d) None of the mentioned
+
+   answer: c — Requirements changes  
+   explanation: Tracing the requirements can help us understand the risk.
+
+## Software Quality & Reliability (23)
 
 1. **Which one is a quality attribute?** *[nipu bhai mcq 401]*  
    (a) Reliability  
@@ -1890,6 +2724,86 @@
    (d) ISO 9000-3
 
    answer: d — ISO 9000-3
+
+15. **Attributes of good software is ________** *[nipu bhai mcq 421]*  
+   (a) Development  
+   (b) Maintainability & functionality  
+   (c) Functionality  
+   (d) Maintainability
+
+   answer: b — Maintainability & functionality  
+   explanation: Good software should provide the functionality and maintainability that are necessary. Software development is a must, not an option. Along with this software also additional attributes like usability, efficiency, reliability, accuracy, robustness, integrity, etc.
+
+16. **The Cleanroom philosophy was proposed by ________** *[nipu bhai mcq 421]*  
+   (a) Linger  
+   (b) Mills  
+   (c) Dyer  
+   (d) All of the Mentioned
+
+   answer: d — All of the Mentioned  
+   explanation: Mills, Dyer, and Linger initially suggested the Cleanroom concept in the 1980s. The main goal of the philosophy of cleanroom philosophy is to develop software with zero defects.
+
+17. **Which one of the following is not a software process quality?** *[nipu bhai mcq 423]*  
+   (a) Visibility  
+   (b) Timeliness  
+   (c) Productivity  
+   (d) Portability
+
+   answer: d — Portability  
+   explanation: Portability is a software product quality which means software can run on different hardware platforms or environments.
+
+18. **Cleanroom software development process complies with the operational analysis principles by using a method called known as** *[nipu bhai mcq 423]*  
+   (a) referential transparency  
+   (b) degenerative error correction  
+   (c) box structure specification  
+   (d) none of the mentioned
+
+   answer: c — box structure specification  
+   explanation: Box structures are descriptions of functions that exhibit properties essential for effective system specification and design.
+
+19. **Quality Management is known as ________** *[nipu bhai mcq 423]*  
+   (a) SQI  
+   (b) SQA  
+   (c) SQM  
+   (d) SQA and SQM
+
+   answer: b — SQA  
+   explanation: Software quality assurance (SQA) is another name for quality management, which is an umbrella activity that is used throughout the software development process.
+
+20. **Which of the following is not included in External failure costs?** *[nipu bhai mcq 424]*  
+   (a) testing  
+   (b) help line support  
+   (c) warranty work  
+   (d) complaint resolution
+
+   answer: a — testing  
+   explanation: External failure costs are associated with defects found after the product has been shipped to the customer.
+
+21. **________ is a Strategy to achieve Software diversity.** *[nipu bhai mcq 428]*  
+   (a) Explicit specification of different algorithms  
+   (b) Different programming languages  
+   (c) Different design methods and tools  
+   (d) All of the mentioned
+
+   answer: d — All of the mentioned  
+   explanation: Diversity refers to the ability to deliver the same functionality in a variety of ways so that essential components of a dependable system do not fail in the same way. Because we all have varied life experiences, backgrounds, and expertise, adding variety to the problem-solving process is essential because it allows us to come up with new ideas and methods.
+
+22. **What are the goals to gain Laboratory Accreditation?** *[nipu bhai mcq 428]*  
+   (a) Increase availability of testing services through third-party laboratories  
+   (b) Increase availability of testing market to encourage development of software testing industry  
+   (c) Reduce cost by increasing supply of testing services  
+   (d) All of the mentioned
+
+   answer: d — All of the mentioned  
+   explanation: The goal is to promote development of competitive market, hence option d.
+
+23. **According to ISO 9001, inspection and testing comes under which management responsibility?** *[nipu bhai mcq 428]*  
+   (a) Process control  
+   (b) Document control  
+   (c) Control of nonconforming products  
+   (d) Servicing
+
+   answer: a — Process control
 
 ## Design Patterns (3)
 
