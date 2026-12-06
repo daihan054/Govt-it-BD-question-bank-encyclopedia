@@ -64,8 +64,6 @@ Pulled from the public, unauthenticated API at `api.clouditbd.org/api/v1/quizzes
 
 > **Why:** Per the PDF key: Accuracy. Note: analog computers are normally faster, while digital computers are more accurate.
 
-`All`
-
 **2. Which of the followings is not the fundamental principles guiding the design?** **[Nipu bhai clouditorg exam]**
 
 - **A)** Classification
@@ -74,8 +72,6 @@ Pulled from the public, unauthenticated API at `api.clouditbd.org/api/v1/quizzes
 - **D)** Separation of concern **← answer**
 
 > **Why:** Per the PDF key: Separation of concern. Note: separation of concern is a recognised design principle, so this key looks doubtful.
-
-`All`
 
 **3. The word length of a computer is measured in** **[Nipu bhai clouditorg exam]**
 
@@ -86,8 +82,6 @@ Pulled from the public, unauthenticated API at `api.clouditbd.org/api/v1/quizzes
 
 > **Why:** Word length is the number of bits a CPU processes at once.
 
-`All`
-
 **4. Which technology is used in compact disks?** **[Nipu bhai clouditorg exam]**
 
 - **A)** Electrical
@@ -96,8 +90,6 @@ Pulled from the public, unauthenticated API at `api.clouditbd.org/api/v1/quizzes
 - **D)** Laser **← answer**
 
 > **Why:** CDs are read and written with a laser.
-
-`All`
 
 **5. Which one is the most correct statement?** **[Nipu bhai clouditorg exam]**
 
@@ -108,8 +100,6 @@ Pulled from the public, unauthenticated API at `api.clouditbd.org/api/v1/quizzes
 
 > **Why:** System constraints are normally fixed and non-negotiable.
 
-`All`
-
 **6. Which of the following memories needs refreshing?** **[Nipu bhai clouditorg exam]**
 
 - **A)** DRAM **← answer**
@@ -118,8 +108,6 @@ Pulled from the public, unauthenticated API at `api.clouditbd.org/api/v1/quizzes
 - **D)** All of them
 
 > **Why:** DRAM stores bits in capacitors that leak, so it must be refreshed.
-
-`All`
 
 **7. Which is the correct variable declaration in JavaScript?** **[Nipu bhai clouditorg exam]**
 
@@ -130,8 +118,6 @@ Pulled from the public, unauthenticated API at `api.clouditbd.org/api/v1/quizzes
 
 > **Why:** All three options are identical and invalid JavaScript (keyword is lowercase var, and an array needs [ ] brackets), so the answer is None.
 
-`All`
-
 **8. Server machine is connected to** **[Nipu bhai clouditorg exam]**
 
 - **A)** Network
@@ -140,8 +126,6 @@ Pulled from the public, unauthenticated API at `api.clouditbd.org/api/v1/quizzes
 - **D)** Host
 
 > **Why:** A server serves client machines.
-
-`All`
 
 **9. Repeated data exist at** **[Nipu bhai clouditorg exam]**
 
@@ -152,8 +136,6 @@ Pulled from the public, unauthenticated API at `api.clouditbd.org/api/v1/quizzes
 
 > **Why:** Redundant (repeated) data is a feature of unnormalized relations.
 
-`All`
-
 **10. How many Single Precision 32 bit Floating point registers are available in the MIPS32 ISA** **[Nipu bhai clouditorg exam]**
 
 - **A)** 32 **← answer**
@@ -162,8 +144,6 @@ Pulled from the public, unauthenticated API at `api.clouditbd.org/api/v1/quizzes
 - **D)** 8
 
 > **Why:** MIPS32 has 32 floating-point registers ($f0-$f31).
-
-`All`
 
 **11. The application is not available maximum 2 seconds per day. This statement fits well with which one of the following quality properties:** **[Nipu bhai clouditorg exam]**
 
@@ -174,8 +154,6 @@ Pulled from the public, unauthenticated API at `api.clouditbd.org/api/v1/quizzes
 
 > **Why:** A limit on downtime describes availability.
 
-`All`
-
 **12. Email is a protocol of the following layer?** **[Nipu bhai clouditorg exam]**
 
 - **A)** Data Link layer
@@ -184,8 +162,6 @@ Pulled from the public, unauthenticated API at `api.clouditbd.org/api/v1/quizzes
 - **D)** Application layer **← answer**
 
 > **Why:** Email protocols (SMTP, POP3, IMAP) run at the application layer.
-
-`All`
 
 **13. Which software is mostly used for virtualization?** **[Nipu bhai clouditorg exam]**
 
@@ -196,8 +172,6 @@ Pulled from the public, unauthenticated API at `api.clouditbd.org/api/v1/quizzes
 
 > **Why:** VMware is a widely used virtualization platform.
 
-`All`
-
 **14. Amazon website should allow to search for a product within 2 seconds for 95% of customers' requests. This statement fits well with which one of the following quality properties:** **[Nipu bhai clouditorg exam]**
 
 - **A)** Scalability
@@ -206,8 +180,6 @@ Pulled from the public, unauthenticated API at `api.clouditbd.org/api/v1/quizzes
 - **D)** Modifiability
 
 > **Why:** Response-time targets describe performance.
-
-`All`
 
 **15. The feature in object-oriented programming that allows the same operation to be carried out differently, depending on the object, is** **[Nipu bhai clouditorg exam]**
 
@@ -218,8 +190,6 @@ Pulled from the public, unauthenticated API at `api.clouditbd.org/api/v1/quizzes
 
 > **Why:** Polymorphism lets one operation behave differently for different objects.
 
-`All`
-
 **16. A Hard disk with 4 disc platters normally has 8 surfaces and ...... read/write heads** **[Nipu bhai clouditorg exam]**
 
 - **A)** 1
@@ -228,8 +198,6 @@ Pulled from the public, unauthenticated API at `api.clouditbd.org/api/v1/quizzes
 - **D)** 8 **← answer**
 
 > **Why:** One head per surface, so 8 heads.
-
-`All`
 
 **17. Which of the following services uses both TCP and UDP ports?** **[Nipu bhai clouditorg exam]**
 
@@ -240,8 +208,6 @@ Pulled from the public, unauthenticated API at `api.clouditbd.org/api/v1/quizzes
 
 > **Why:** DNS uses UDP port 53 for queries and TCP port 53 for zone transfers/large replies.
 
-`All`
-
 **18. Which one of the following is a No-SQL Database?** **[Nipu bhai clouditorg exam]**
 
 - **A)** MongoDB **← answer**
@@ -251,8 +217,6 @@ Pulled from the public, unauthenticated API at `api.clouditbd.org/api/v1/quizzes
 
 > **Why:** MongoDB is a document-oriented NoSQL database.
 
-`All`
-
 **19. The fastest read/write time and most efficient data storage of any disk array type is** **[Nipu bhai clouditorg exam]**
 
 - **A)** RAID-0 **← answer**
@@ -261,8 +225,6 @@ Pulled from the public, unauthenticated API at `api.clouditbd.org/api/v1/quizzes
 - **D)** RAID-3
 
 > **Why:** RAID-0 stripes data with no redundancy, giving the best speed and capacity.
-
-`All`
 
 **20. Which of the following symbol table implementation is best suited if access time is to be minimum?** **[Nipu bhai clouditorg exam]**
 
@@ -284,8 +246,6 @@ Pulled from the public, unauthenticated API at `api.clouditbd.org/api/v1/quizzes
 
 > **Why:** Per the PDF key: Expert system. Note: a neural network is the system that simulates the brain, so this key looks doubtful.
 
-`All`
-
 **22. A star schema has what type of relationship between a dimension and fact table?** **[Nipu bhai clouditorg exam]**
 
 - **A)** Many-to-Many
@@ -294,8 +254,6 @@ Pulled from the public, unauthenticated API at `api.clouditbd.org/api/v1/quizzes
 - **D)** All of the above
 
 > **Why:** One dimension row relates to many fact rows.
-
-`All`
 
 **23. Select the most correct statement?** **[Nipu bhai clouditorg exam]**
 
@@ -306,8 +264,6 @@ Pulled from the public, unauthenticated API at `api.clouditbd.org/api/v1/quizzes
 
 > **Why:** Per the PDF key: High portability usually results in high performance. Note: portability generally costs performance, so this key looks doubtful.
 
-`All`
-
 **24. Which one is an Entity?** **[Nipu bhai clouditorg exam]**
 
 - **A)** Roll No
@@ -316,8 +272,6 @@ Pulled from the public, unauthenticated API at `api.clouditbd.org/api/v1/quizzes
 - **D)** Student **← answer**
 
 > **Why:** Student is an object (entity); the others are attributes.
-
-`All`
 
 **25. Which one is the 14th Generation intel processor?** **[Nipu bhai clouditorg exam]**
 
@@ -328,8 +282,6 @@ Pulled from the public, unauthenticated API at `api.clouditbd.org/api/v1/quizzes
 
 > **Why:** Only the i9-14900K style number belongs to the 14th generation (9xxx parts are 9th gen).
 
-`All`
-
 **26. Which of the following would most likely be at the top of the memory storage hierarchy?** **[Nipu bhai clouditorg exam]**
 
 - **A)** Registers **← answer**
@@ -338,8 +290,6 @@ Pulled from the public, unauthenticated API at `api.clouditbd.org/api/v1/quizzes
 - **D)** Secondary storage
 
 > **Why:** Registers are the fastest, smallest memory at the top of the hierarchy.
-
-`All`
 
 **27. Which protocol is used to send a destination network unknown message back to the originating host?** **[Nipu bhai clouditorg exam]**
 
@@ -350,8 +300,6 @@ Pulled from the public, unauthenticated API at `api.clouditbd.org/api/v1/quizzes
 
 > **Why:** ICMP carries destination-unreachable messages.
 
-`All`
-
 **28. Which of the following devices takes data sent from one network device and forwards it to the destination node based on MAC address?** **[Nipu bhai clouditorg exam]**
 
 - **A)** Modem
@@ -360,8 +308,6 @@ Pulled from the public, unauthenticated API at `api.clouditbd.org/api/v1/quizzes
 - **D)** Gateway
 
 > **Why:** A switch forwards frames using MAC addresses.
-
-`All`
 
 **29. Which of the following uses the flip-flop circuit in a memory cell?** **[Nipu bhai clouditorg exam]**
 
@@ -372,8 +318,6 @@ Pulled from the public, unauthenticated API at `api.clouditbd.org/api/v1/quizzes
 
 > **Why:** SRAM cells are built from flip-flops.
 
-`All`
-
 **30. What is the characteristic of OOP programming that allows binding data and methods to work as a unit?** **[Nipu bhai clouditorg exam]**
 
 - **A)** Inheritance
@@ -382,8 +326,6 @@ Pulled from the public, unauthenticated API at `api.clouditbd.org/api/v1/quizzes
 - **D)** Projection
 
 > **Why:** Per the PDF key: Polymorphism. Note: binding data and methods together is encapsulation (option c), so this key looks wrong.
-
-`All`
 
 **31. An attacker sits between the sender and receiver and captures the information and retransmits it to the receiver after some time without altering the information. This attack is called as?** **[Nipu bhai clouditorg exam]**
 
@@ -394,8 +336,6 @@ Pulled from the public, unauthenticated API at `api.clouditbd.org/api/v1/quizzes
 
 > **Why:** Per the PDF key: Denial of service attack. Note: the description matches a replay attack, which is not listed, so this key looks doubtful.
 
-`All`
-
 **32. Which of the following is not a method of the Thread class?** **[Nipu bhai clouditorg exam]**
 
 - **A)** Sleep (long msec)
@@ -404,8 +344,6 @@ Pulled from the public, unauthenticated API at `api.clouditbd.org/api/v1/quizzes
 - **D)** yield()
 
 > **Why:** Thread has sleep(), stop() and yield(); it has no go() method.
-
-`All`
 
 **33. Which of the following is a static (as opposed to a dynamic) entity?** **[Nipu bhai clouditorg exam]**
 
@@ -416,8 +354,6 @@ Pulled from the public, unauthenticated API at `api.clouditbd.org/api/v1/quizzes
 
 > **Why:** A program is a static file; a process is its running instance.
 
-`All`
-
 **34. The two most fundamental concerns of AI researchers are:** **[Nipu bhai clouditorg exam]**
 
 - **A)** Knowledge Representation and Search
@@ -426,8 +362,6 @@ Pulled from the public, unauthenticated API at `api.clouditbd.org/api/v1/quizzes
 - **D)** Robotics and machine learning
 
 > **Why:** Per the PDF key: Search and Expert Systems. Note: the textbook answer is knowledge representation and search (option a), so this key looks doubtful.
-
-`All`
 
 **35. ...... is a process of achieving a specific goal based on the given knowledge.** **[Nipu bhai clouditorg exam]**
 
@@ -438,8 +372,6 @@ Pulled from the public, unauthenticated API at `api.clouditbd.org/api/v1/quizzes
 
 > **Why:** Per the PDF key: Search. Note: planning (option c) fits the description at least as well.
 
-`All`
-
 **36. If a time quantum used in round-robin preemptive CPU scheduling is allowed to grow too large, the algorithm degenerates to:** **[Nipu bhai clouditorg exam]**
 
 - **A)** Shortest-Job-First (SJF)
@@ -448,8 +380,6 @@ Pulled from the public, unauthenticated API at `api.clouditbd.org/api/v1/quizzes
 - **D)** First-Come-First-Served (FCFS) **← answer**
 
 > **Why:** With a very large quantum every process finishes in one turn, which is FCFS.
-
-`All`
 
 **37. Which of the following is a type of computer architecture?** **[Nipu bhai clouditorg exam]**
 
@@ -460,8 +390,6 @@ Pulled from the public, unauthenticated API at `api.clouditbd.org/api/v1/quizzes
 
 > **Why:** All three are architecture terms/types.
 
-`All`
-
 **38. ATM networks are?** **[Nipu bhai clouditorg exam]**
 
 - **A)** connectionless
@@ -470,8 +398,6 @@ Pulled from the public, unauthenticated API at `api.clouditbd.org/api/v1/quizzes
 - **D)** All of the mentioned
 
 > **Why:** ATM sets up virtual circuits before sending cells, so it is connection oriented.
-
-`All`
 
 **39. What is the internet?** **[Nipu bhai clouditorg exam]**
 
@@ -482,8 +408,6 @@ Pulled from the public, unauthenticated API at `api.clouditbd.org/api/v1/quizzes
 
 > **Why:** Per the PDF key: Interconnection of wide area networks. Note: option a (a network of interconnected networks) is the usual textbook answer.
 
-`All`
-
 **40. You have an IP address of 172.16.13.5 with a 255.255.255.128 subnet mask. What is your class of address, subnet address, and broadcast address?** **[Nipu bhai clouditorg exam]**
 
 - **A)** Class A, Subnet 172.16.13.0, Broadcast address 172.16.13.127
@@ -492,8 +416,6 @@ Pulled from the public, unauthenticated API at `api.clouditbd.org/api/v1/quizzes
 - **D)** Class B, Subnet 172.16.0.0, Broadcast address 172.16.255.255
 
 > **Why:** 172.x is Class B; /25 mask gives subnet 172.16.13.0 with broadcast 172.16.13.127.
-
-`All`
 
 **41. Default network mask for CLASS B is?** **[Nipu bhai clouditorg exam]**
 
@@ -504,8 +426,6 @@ Pulled from the public, unauthenticated API at `api.clouditbd.org/api/v1/quizzes
 
 > **Why:** Class B uses /16 = 255.255.0.0.
 
-`All`
-
 **42. What is the maximum number of IP addresses that can be assigned to hosts on a local subnet that uses the 255.255.255.224 subnet mask?** **[Nipu bhai clouditorg exam]**
 
 - **A)** 14
@@ -514,8 +434,6 @@ Pulled from the public, unauthenticated API at `api.clouditbd.org/api/v1/quizzes
 - **D)** 62
 
 > **Why:** /27 gives 32 addresses minus network and broadcast = 30 hosts.
-
-`All`
 
 **43. Which of the following services is not an operating system service?** **[Nipu bhai clouditorg exam]**
 
@@ -526,8 +444,6 @@ Pulled from the public, unauthenticated API at `api.clouditbd.org/api/v1/quizzes
 
 > **Why:** Per the PDF key: User interface. Note: system calls are the interface to OS services rather than a service, so this key looks doubtful.
 
-`All`
-
 **44. Which is not the commonly used programming language for AI?** **[Nipu bhai clouditorg exam]**
 
 - **A)** PROLOG
@@ -536,8 +452,6 @@ Pulled from the public, unauthenticated API at `api.clouditbd.org/api/v1/quizzes
 - **D)** Java script **← answer**
 
 > **Why:** PROLOG, LISP and Java are used for AI; JavaScript is not typical.
-
-`All`
 
 **45. The data structure required for Breadth First Traversal on a graph is?** **[Nipu bhai clouditorg exam]**
 
@@ -548,8 +462,6 @@ Pulled from the public, unauthenticated API at `api.clouditbd.org/api/v1/quizzes
 
 > **Why:** BFS visits nodes level by level using a queue.
 
-`All`
-
 **46. Which of the following is a type of wireless communication?** **[Nipu bhai clouditorg exam]**
 
 - **A)** LAN
@@ -558,8 +470,6 @@ Pulled from the public, unauthenticated API at `api.clouditbd.org/api/v1/quizzes
 - **D)** All of the mentioned **← answer**
 
 > **Why:** WLAN, WWAN and WPAN are all wireless network types.
-
-`All`
 
 **47. Which modulation scheme is used by Bluetooth?** **[Nipu bhai clouditorg exam]**
 
@@ -570,8 +480,6 @@ Pulled from the public, unauthenticated API at `api.clouditbd.org/api/v1/quizzes
 
 > **Why:** Basic-rate Bluetooth uses Gaussian frequency-shift keying (GFSK).
 
-`All`
-
 **48. Which gates in Digital Circuits are required to convert a NOR-based SR latch to an SR flipflop?** **[Nipu bhai clouditorg exam]**
 
 - **A)** Two 2 input AND gates **← answer**
@@ -580,8 +488,6 @@ Pulled from the public, unauthenticated API at `api.clouditbd.org/api/v1/quizzes
 - **D)** Two 3 input OR gates
 
 > **Why:** Two 2-input AND gates combine S and R with the clock.
-
-`All`
 
 **49. What must be used along with synchronous control inputs to trigger a change in the flip flop?** **[Nipu bhai clouditorg exam]**
 
@@ -592,8 +498,6 @@ Pulled from the public, unauthenticated API at `api.clouditbd.org/api/v1/quizzes
 
 > **Why:** Synchronous inputs only take effect on a clock pulse.
 
-`All`
-
 **50. What input should be given to 'S' when SR flip-flop is converted to JK flip-flop?** **[Nipu bhai clouditorg exam]**
 
 - **A)** K.Q
@@ -602,8 +506,6 @@ Pulled from the public, unauthenticated API at `api.clouditbd.org/api/v1/quizzes
 - **D)** J.Q' **← answer**
 
 > **Why:** For the conversion S = J·Q' and R = K·Q.
-
-`All`
 
 **Answer key — BB AD(ICT) EXAM 14**
 
@@ -4665,8 +4567,6 @@ printf("%d", i+++++i);** **[Nipu bhai clouditorg exam]**
 
 > **Why:** An OS manages hardware resources and provides the environment in which applications run, acting as the interface between user and hardware. Translating source code is the job of a compiler.
 
-`All`
-
 **2. When a computer is powered on, the bootstrap program that starts it is usually stored in:** **[Nipu bhai clouditorg exam]**
 
 - **A)** RAM
@@ -4675,8 +4575,6 @@ printf("%d", i+++++i);** **[Nipu bhai clouditorg exam]**
 - **D)** ROM or EEPROM (firmware) **← answer**
 
 > **Why:** The bootstrap program must survive power-off, so it is kept in non-volatile ROM or EEPROM, which is known as firmware.
-
-`All`
 
 **3. Which part of the operating system is loaded into memory first during booting and stays there for the whole session?** **[Nipu bhai clouditorg exam]**
 
@@ -4687,8 +4585,6 @@ printf("%d", i+++++i);** **[Nipu bhai clouditorg exam]**
 
 > **Why:** The kernel is the core of the OS. It loads first and remains in memory at all times, handling communication between software and hardware.
 
-`All`
-
 **4. A user program asks the operating system for a service, such as reading a file, through a:** **[Nipu bhai clouditorg exam]**
 
 - **A)** Bootstrap loader
@@ -4697,8 +4593,6 @@ printf("%d", i+++++i);** **[Nipu bhai clouditorg exam]**
 - **D)** Device controller
 
 > **Why:** System calls provide the interface between a running program and the services offered by the operating system.
-
-`All`
 
 **5. In which type of kernel are most operating system services run in a separate address space from the core kernel?** **[Nipu bhai clouditorg exam]**
 
@@ -4709,8 +4603,6 @@ printf("%d", i+++++i);** **[Nipu bhai clouditorg exam]**
 
 > **Why:** In a microkernel, services are implemented in different address spaces. A monolithic kernel is a single block of code running in one address space.
 
-`All`
-
 **6. The program that reads and interprets the commands typed by a user is called the:** **[Nipu bhai clouditorg exam]**
 
 - **A)** Shell **← answer**
@@ -4719,8 +4611,6 @@ printf("%d", i+++++i);** **[Nipu bhai clouditorg exam]**
 - **D)** Linker
 
 > **Why:** The shell is the command interpreter. It takes user commands and passes them to the kernel for execution.
-
-`All`
 
 **7. In a batch operating system:** **[Nipu bhai clouditorg exam]**
 
@@ -4731,8 +4621,6 @@ printf("%d", i+++++i);** **[Nipu bhai clouditorg exam]**
 
 > **Why:** In batch systems, jobs are prepared offline (for example on punch cards) and handed to an operator. The user never interacts with the computer directly.
 
-`All`
-
 **8. Which type of operating system suits military and space systems, where input must be processed within a very short, fixed time?** **[Nipu bhai clouditorg exam]**
 
 - **A)** Batch OS
@@ -4741,8 +4629,6 @@ printf("%d", i+++++i);** **[Nipu bhai clouditorg exam]**
 - **D)** Real-time OS **← answer**
 
 > **Why:** A real-time OS guarantees a very small time interval to process and respond to input, which is critical in military and space software.
-
-`All`
 
 **9. Which statement about a 64-bit operating system is correct?** **[Nipu bhai clouditorg exam]**
 
@@ -4753,8 +4639,6 @@ printf("%d", i+++++i);** **[Nipu bhai clouditorg exam]**
 
 > **Why:** A 32-bit system can use only about 4 GB of RAM (roughly 3.2 GB usable, per the notes), while a 64-bit system can theoretically address billions of GB.
 
-`All`
-
 **10. A process that has all the resources it needs and is waiting only to be assigned the CPU is in which state?** **[Nipu bhai clouditorg exam]**
 
 - **A)** New
@@ -4763,8 +4647,6 @@ printf("%d", i+++++i);** **[Nipu bhai clouditorg exam]**
 - **D)** Ready **← answer**
 
 > **Why:** In the Ready state, the process is waiting to be assigned to a processor. The Waiting state means it is waiting for an event such as I/O.
-
-`All`
 
 **11. A running process moves to the Waiting state when it:** **[Nipu bhai clouditorg exam]**
 
@@ -4775,8 +4657,6 @@ printf("%d", i+++++i);** **[Nipu bhai clouditorg exam]**
 
 > **Why:** Running to Waiting happens on an I/O or event wait. Being admitted leads to Ready, scheduler dispatch leads to Running, and exit leads to Terminated.
 
-`All`
-
 **12. Information such as process ID, process state, priority and program counter is stored in the:** **[Nipu bhai clouditorg exam]**
 
 - **A)** Page table
@@ -4785,8 +4665,6 @@ printf("%d", i+++++i);** **[Nipu bhai clouditorg exam]**
 - **D)** Frame table
 
 > **Why:** Each process is represented by a PCB (also called a Task Control Block), which holds all key information about that process.
-
-`All`
 
 **13. Which statement is TRUE when comparing threads with processes?** **[Nipu bhai clouditorg exam]**
 
@@ -4797,8 +4675,6 @@ printf("%d", i+++++i);** **[Nipu bhai clouditorg exam]**
 
 > **Why:** Threads are lightweight segments of a process that share its memory, code, data and files. That makes them faster to create, terminate and switch.
 
-`All`
-
 **14. The main advantage of multiprogramming is that it:** **[Nipu bhai clouditorg exam]**
 
 - **A)** Keeps the CPU busy by always having a job to run, increasing CPU utilization **← answer**
@@ -4807,8 +4683,6 @@ printf("%d", i+++++i);** **[Nipu bhai clouditorg exam]**
 - **D)** Requires at least two processors
 
 > **Why:** Multiprogramming keeps several programs in memory so the CPU always has something to execute, which increases CPU utilization.
-
-`All`
 
 **15. The ability of a computer system to use two or more CPUs at the same time is called:** **[Nipu bhai clouditorg exam]**
 
@@ -4819,8 +4693,6 @@ printf("%d", i+++++i);** **[Nipu bhai clouditorg exam]**
 
 > **Why:** Multiprocessing uses two or more processors, which improves performance and reliability. Multithreading runs several threads within a single process.
 
-`All`
-
 **16. In UNIX, a child process that has terminated but whose exit status has not yet been read by its parent is called a(n):** **[Nipu bhai clouditorg exam]**
 
 - **A)** Orphan process
@@ -4829,8 +4701,6 @@ printf("%d", i+++++i);** **[Nipu bhai clouditorg exam]**
 - **D)** Sleeping process
 
 > **Why:** A zombie has finished executing but still holds a process-table entry until the parent collects its status. An orphan is a process whose parent ended first.
-
-`All`
 
 **17. The address generated by the CPU, which is mapped to a physical address at run time, is also known as a:** **[Nipu bhai clouditorg exam]**
 
@@ -4841,8 +4711,6 @@ printf("%d", i+++++i);** **[Nipu bhai clouditorg exam]**
 
 > **Why:** The CPU generates logical addresses, which are also called virtual addresses. The loader and MMU map them to physical addresses.
 
-`All`
-
 **18. Which hardware unit translates virtual addresses into physical addresses while a program is running?** **[Nipu bhai clouditorg exam]**
 
 - **A)** Memory Management Unit (MMU) **← answer**
@@ -4851,8 +4719,6 @@ printf("%d", i+++++i);** **[Nipu bhai clouditorg exam]**
 - **D)** Program counter
 
 > **Why:** The MMU performs the run-time mapping from virtual (logical) addresses to physical addresses.
-
-`All`
 
 **19. In paging, physical memory is divided into fixed-size blocks called ______, and logical memory is divided into blocks of the same size called ______.** **[Nipu bhai clouditorg exam]**
 
@@ -4863,8 +4729,6 @@ printf("%d", i+++++i);** **[Nipu bhai clouditorg exam]**
 
 > **Why:** Physical memory is split into frames and logical memory into equal-sized pages. Pages are loaded into any available frames.
 
-`All`
-
 **20. <p>What causes a data hazard in pipelining?</p>** **[Nipu bhai clouditorg exam]**
 
 - **A)** <p>Simultaneous access to memory</p>
@@ -4873,8 +4737,6 @@ printf("%d", i+++++i);** **[Nipu bhai clouditorg exam]**
 - **D)** <p>Branch instructions</p>
 
 > **Why:** Best fit picks the smallest hole that is big enough. 100 KB and 200 KB are too small, so 300 KB is chosen. First fit and worst fit would both pick 500 KB.
-
-`All`
 
 **21. In demand paging, the lazy swapper brings a page into memory:** **[Nipu bhai clouditorg exam]**
 
@@ -4885,8 +4747,6 @@ printf("%d", i+++++i);** **[Nipu bhai clouditorg exam]**
 
 > **Why:** A lazy swapper never swaps a page into memory unless that page will be needed, instead of loading the whole process.
 
-`All`
-
 **22. Which page replacement algorithm replaces the page that has not been used for the longest period of time?** **[Nipu bhai clouditorg exam]**
 
 - **A)** FIFO
@@ -4895,8 +4755,6 @@ printf("%d", i+++++i);** **[Nipu bhai clouditorg exam]**
 - **D)** MFU
 
 > **Why:** Least Recently Used (LRU) evicts the page whose last use is furthest in the past. Optimal looks at future use, and FIFO evicts the oldest loaded page.
-
-`All`
 
 **23. Which CPU scheduling algorithm gives each process a fixed time quantum in turn?** **[Nipu bhai clouditorg exam]**
 
@@ -4907,8 +4765,6 @@ printf("%d", i+++++i);** **[Nipu bhai clouditorg exam]**
 
 > **Why:** Round Robin is defined by a time quantum. Each process runs for at most one quantum and then goes to the back of the ready queue.
 
-`All`
-
 **24. After the short-term scheduler selects a process, which module actually gives that process control of the CPU?** **[Nipu bhai clouditorg exam]**
 
 - **A)** Dispatcher **← answer**
@@ -4917,8 +4773,6 @@ printf("%d", i+++++i);** **[Nipu bhai clouditorg exam]**
 - **D)** Linker
 
 > **Why:** The dispatcher performs the context switch and hands CPU control to the process chosen by the short-term scheduler.
-
-`All`
 
 **25. Which scheduling criterion is defined as the number of processes completed per unit time?** **[Nipu bhai clouditorg exam]**
 
@@ -4929,8 +4783,6 @@ printf("%d", i+++++i);** **[Nipu bhai clouditorg exam]**
 
 > **Why:** Throughput measures how many processes finish per unit of time. Turnaround, response and waiting time are measured per process.
 
-`All`
-
 **26. <p>What is the primary advantage of instruction pipelining?</p>** **[Nipu bhai clouditorg exam]**
 
 - **A)** <p>Reduced memory usage</p>
@@ -4939,8 +4791,6 @@ printf("%d", i+++++i);** **[Nipu bhai clouditorg exam]**
 - **D)** <p>Reduced instruction count</p>
 
 > **Why:** File attributes are name, type, location, size, protection, and time and date. Clock speed is a property of a processor.
-
-`All`
 
 **27. The time taken by a disk's read/write head to move to the required track is called:** **[Nipu bhai clouditorg exam]**
 
@@ -4951,8 +4801,6 @@ printf("%d", i+++++i);** **[Nipu bhai clouditorg exam]**
 
 > **Why:** Seek time is the time to reach the specified track and is the major part of disk access time. Latency depends on the rotation rate.
 
-`All`
-
 **28. Which of the following is NOT one of the four necessary conditions for a deadlock?** **[Nipu bhai clouditorg exam]**
 
 - **A)** Mutual exclusion
@@ -4961,8 +4809,6 @@ printf("%d", i+++++i);** **[Nipu bhai clouditorg exam]**
 - **D)** Circular wait
 
 > **Why:** The four conditions are mutual exclusion, hold and wait, NO preemption and circular wait. Allowing preemption actually helps break a deadlock.
-
-`All`
 
 **29. Banker's algorithm is used for:** **[Nipu bhai clouditorg exam]**
 
@@ -4973,8 +4819,6 @@ printf("%d", i+++++i);** **[Nipu bhai clouditorg exam]**
 
 > **Why:** Banker's algorithm grants resources only if the system stays in a safe state, so it is a deadlock avoidance algorithm.
 
-`All`
-
 **30. Requiring every process to request resources in a fixed, increasing order of resource types prevents which deadlock condition?** **[Nipu bhai clouditorg exam]**
 
 - **A)** Mutual exclusion
@@ -4983,8 +4827,6 @@ printf("%d", i+++++i);** **[Nipu bhai clouditorg exam]**
 - **D)** Circular wait **← answer**
 
 > **Why:** A linear ordering of resource types makes a circular chain of waiting processes impossible, so circular wait is prevented.
-
-`All`
 
 **31. <p>What is the result of executing this MIPS instruction sequence?</p><p>lw $t0, 24($s4) , add $t1, $t0, $s1, sw $t1, 16($s4)</p>** **[Nipu bhai clouditorg exam]**
 
@@ -4995,8 +4837,6 @@ printf("%d", i+++++i);** **[Nipu bhai clouditorg exam]**
 
 > **Why:** RAID 1 is mirroring and duplexing. RAID 0 is striping without fault tolerance, and RAID 3 and RAID 5 use parity.
 
-`All`
-
 **32. Intel 4004, the first microprocessor (introduced in 1971), was a:** **[Nipu bhai clouditorg exam]**
 
 - **A)** 4-bit processor **← answer**
@@ -5005,8 +4845,6 @@ printf("%d", i+++++i);** **[Nipu bhai clouditorg exam]**
 - **D)** 32-bit processor
 
 > **Why:** The first-generation Intel 4004 was a 4-bit processor on a single chip that could do simple arithmetic and logic operations.
-
-`All`
 
 **33. <p>Given that the array A is stored at base address in $s4 and each element is 4 bytes, what is the byte offset for A[4]?<br></p>** **[Nipu bhai clouditorg exam]**
 
@@ -5017,8 +4855,6 @@ printf("%d", i+++++i);** **[Nipu bhai clouditorg exam]**
 
 > **Why:** The 8085 has six 8-bit general-purpose registers, B, C, D, E, H and L, arranged in the pairs BC, DE and HL.
 
-`All`
-
 **34. Which statement correctly compares the 8085 and 8086 microprocessors?** **[Nipu bhai clouditorg exam]**
 
 - **A)** 8085 is a 16-bit processor and 8086 is an 8-bit processor
@@ -5027,8 +4863,6 @@ printf("%d", i+++++i);** **[Nipu bhai clouditorg exam]**
 - **D)** 8086 can access 1 MB of memory while 8085 can access only 64 KB **← answer**
 
 > **Why:** The 8085 (8-bit) has a 16-bit address bus, so it reaches 64 KB. The 8086 (16-bit) has a 20-bit address bus, so it reaches 1 MB, and it supports pipelining.
-
-`All`
 
 **35. In the 8086, the fetch stage can prefetch up to how many instruction bytes into the instruction queue?** **[Nipu bhai clouditorg exam]**
 
@@ -5039,8 +4873,6 @@ printf("%d", i+++++i);** **[Nipu bhai clouditorg exam]**
 
 > **Why:** The 8086 has a 6-byte instruction queue. Fetch and execute run as two pipeline stages, which speeds up processing.
 
-`All`
-
 **36. Which register holds the memory address of the next instruction to be fetched and executed?** **[Nipu bhai clouditorg exam]**
 
 - **A)** Accumulator
@@ -5049,8 +4881,6 @@ printf("%d", i+++++i);** **[Nipu bhai clouditorg exam]**
 - **D)** Instruction register
 
 > **Why:** The program counter (PC) always points to the next instruction. The CPU fetches instructions from memory according to its value.
-
-`All`
 
 **37. Zero, Carry and Sign bits, which are set or reset after an ALU operation, are known as:** **[Nipu bhai clouditorg exam]**
 
@@ -5061,8 +4891,6 @@ printf("%d", i+++++i);** **[Nipu bhai clouditorg exam]**
 
 > **Why:** Flags (status bits) are single-bit indicators that show the result of arithmetic or logic operations.
 
-`All`
-
 **38. The 8085 instruction MVI B, 45H (load the value 45H into register B) uses which addressing mode?** **[Nipu bhai clouditorg exam]**
 
 - **A)** Direct
@@ -5071,8 +4899,6 @@ printf("%d", i+++++i);** **[Nipu bhai clouditorg exam]**
 - **D)** Immediate **← answer**
 
 > **Why:** The data (45H) is given inside the instruction itself, which is immediate addressing.
-
-`All`
 
 **39. The instruction LDA 3050H (load the accumulator with the content of memory location 3050H) uses:** **[Nipu bhai clouditorg exam]**
 
@@ -5083,8 +4909,6 @@ printf("%d", i+++++i);** **[Nipu bhai clouditorg exam]**
 
 > **Why:** The address of the operand (3050H) is written directly in the instruction, so this is direct (absolute) addressing.
 
-`All`
-
 **40. In the 8085 instruction MOV B, M, the memory address of the operand is taken from the HL register pair. This is:** **[Nipu bhai clouditorg exam]**
 
 - **A)** Direct addressing
@@ -5093,8 +4917,6 @@ printf("%d", i+++++i);** **[Nipu bhai clouditorg exam]**
 - **D)** Implicit addressing
 
 > **Why:** The operand is in memory, and its address is held in a register pair (HL), not in the instruction. That is register indirect addressing.
-
-`All`
 
 **41. Instructions such as RLC and RRC, which work only on the accumulator and need no operand address, use:** **[Nipu bhai clouditorg exam]**
 
@@ -5105,8 +4927,6 @@ printf("%d", i+++++i);** **[Nipu bhai clouditorg exam]**
 
 > **Why:** Instructions that operate on the accumulator by default, such as CMA, RAL, RAR, RLC and RRC, use implicit addressing.
 
-`All`
-
 **42. <p>What is the purpose of the following instruction</p><p>lw $t0, 24($s4)</p>** **[Nipu bhai clouditorg exam]**
 
 - **A)** <p>Load the base address of array A into $t0.</p>
@@ -5115,8 +4935,6 @@ printf("%d", i+++++i);** **[Nipu bhai clouditorg exam]**
 - **D)** <p>Add 24 to the value in $s4 and store in $t0.</p>
 
 > **Why:** RISC uses a simple instruction set, fixed-length instructions, simple addressing modes and many registers. The other options describe CISC.
-
-`All`
 
 **43. A processor with multiple pipelines that can execute more than one instruction per clock cycle is called a:** **[Nipu bhai clouditorg exam]**
 
@@ -5127,8 +4945,6 @@ printf("%d", i+++++i);** **[Nipu bhai clouditorg exam]**
 
 > **Why:** A superscalar processor (for example Pentium or Pentium Pro) has multiple pipelines and issues more than one instruction per clock cycle.
 
-`All`
-
 **44. Fourth-generation computers are mainly based on:** **[Nipu bhai clouditorg exam]**
 
 - **A)** Vacuum tubes
@@ -5137,8 +4953,6 @@ printf("%d", i+++++i);** **[Nipu bhai clouditorg exam]**
 - **D)** Artificial intelligence
 
 > **Why:** Generation 1 used vacuum tubes, 2 transistors, 3 integrated circuits, 4 VLSI, and generation 5 is based on artificial intelligence.
-
-`All`
 
 **45. Cache memory improves performance because programs tend to access the same and nearby memory locations repeatedly. This principle is called:** **[Nipu bhai clouditorg exam]**
 
@@ -5149,8 +4963,6 @@ printf("%d", i+++++i);** **[Nipu bhai clouditorg exam]**
 
 > **Why:** Cache works on the principle of locality of reference. Recently used or nearby data is likely to be needed again soon.
 
-`All`
-
 **46. The small, extremely fast memory placed between the CPU and main memory is called:** **[Nipu bhai clouditorg exam]**
 
 - **A)** Virtual memory
@@ -5159,8 +4971,6 @@ printf("%d", i+++++i);** **[Nipu bhai clouditorg exam]**
 - **D)** Cache memory **← answer**
 
 > **Why:** Cache is a small, very fast RAM that keeps the data the current process needs, which reduces the time the CPU spends waiting for main memory.
-
-`All`
 
 **47. A program written in a high-level language, before it is compiled, is called a(n):** **[Nipu bhai clouditorg exam]**
 
@@ -5171,8 +4981,6 @@ printf("%d", i+++++i);** **[Nipu bhai clouditorg exam]**
 
 > **Why:** The original human-written program is the source program. After compiling it becomes an object program or machine code.
 
-`All`
-
 **48. Which unit of the CPU tells the memory, ALU and I/O devices how to respond to a program's instructions?** **[Nipu bhai clouditorg exam]**
 
 - **A)** Arithmetic Logic Unit
@@ -5181,8 +4989,6 @@ printf("%d", i+++++i);** **[Nipu bhai clouditorg exam]**
 - **D)** Output unit
 
 > **Why:** The control unit coordinates the operation of the processor and directs memory, the ALU and I/O devices.
-
-`All`
 
 **49. Main memory (RAM) is generally made of:** **[Nipu bhai clouditorg exam]**
 
@@ -5193,8 +4999,6 @@ printf("%d", i+++++i);** **[Nipu bhai clouditorg exam]**
 
 > **Why:** Primary memory uses semiconductor storage cells, which let it work at electronic speed. Hard disks, CDs and tapes are secondary storage.
 
-`All`
-
 **50. Which of the following is NOT one of the main functional units of a computer?** **[Nipu bhai clouditorg exam]**
 
 - **A)** Input unit
@@ -5203,8 +5007,6 @@ printf("%d", i+++++i);** **[Nipu bhai clouditorg exam]**
 - **D)** Compiler **← answer**
 
 > **Why:** The functional units are input, memory, ALU, control and output. A compiler is software, not a hardware functional unit.
-
-`All`
 
 **Answer key — BB AD (ICT) EXAM FOUR**
 
