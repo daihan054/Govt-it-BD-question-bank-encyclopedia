@@ -488,7 +488,7 @@
    (c) not at all prone to deadlock  
    (d) always results in deadlocks
 
-70. **Which of the following is a valid declaration of class Box?** *[Combined(AP)-2018 nipu bhai mcq 315]*  
+70. **Which of the following is a valid declaration titan object of class Box?** *[Combined(AP)-2018 nipu bhai mcq 315]*  
    (a) Box obj = new Box();  
    (b) Box obj =new Box;  
    (c) obj = new Box();  
@@ -1226,7 +1226,7 @@
    (c) Protected  
    (d) Default
 
-13. **Does constructor overloading include different return types for constructors to be overloaded?** *[Combined(SO-IT/ICT-2019 nipu bhai mcq 295], [Combined(SO-IT/ICT)-2019 nipu bhai mcq 298], [Combined(SO-IT/ICT)-2018 nipu bhai mcq 315]*  
+13. **Does constructor overloading include different return types for constructors to be overloaded?** *[Combined(SO-IT/ICT)-2019 nipu bhai mcq 295], [Combined(SO-IT/ICT)-2019 nipu bhai mcq 298], [Combined(SO-IT/ICT)-2018 nipu bhai mcq 315]*  
    (a) Yes, if return types are different, signature becomes different  
    (b) Yes, because return types can differentiate two functions  
    (c) No, return type can't differentiate two functions  
