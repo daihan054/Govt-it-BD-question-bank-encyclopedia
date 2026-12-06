@@ -293,7 +293,7 @@
    C) Microservices architecture  
    D) Multi-tier architecture
 
-10. **Which UML diagram is primarily used to represent the interactions between users and a software system?** *[Com. Bank(Ofc. IT)-2026 nipu bhai mcq 313]*  
+10. **Which UML diagram is primarily used to represent the interactions between users and a software system?** *[Com. Bank(Ofc. IT)-2026 nipu bhai mcq 313], [Com. Ofc-IT-2026 nipu bhai mcq 364]*  
    (a) Class Diagram  
    (b) Sequence Diagram  
    (c) Use Case Diagram  

@@ -1,15 +1,31 @@
 # MCQ Question Count (Last 16 Years)
 
 Category and subcategory wise question count from every mcq paper in the [`mcq/`](../) folder.
-Sorted by count, highest first. Total **4653** questions.
+Sorted by count, highest first. Total **4758** questions.
 
 ## IT questions
 
-Total: **3131** questions.
+Total: **3236** questions.
 
 | Category | Subcategory | Questions |
 |---|---|---|
-| **Microprocessor & Computer Architecture** | **— all subcategories —** | **371** |
+| **Database** | **— all subcategories —** | **409** |
+| | SQL Commands & Queries | 112 |
+| | DBMS Concepts & Architecture | 59 |
+| | Model Test: BB AD (ICT) Exam Two — Database Management | 40 |
+| | Keys in DBMS | 35 |
+| | Normalization | 34 |
+| | ER Diagram & Data Modeling | 26 |
+| | Relational Model & Terminology | 24 |
+| | Transaction Management & ACID | 23 |
+| | Data Warehousing & Data Mining | 10 |
+| | SQL Joins | 10 |
+| | PL/SQL & Triggers | 8 |
+| | Indexing & Query Optimization | 8 |
+| | Concurrency Control & Locking | 8 |
+| | Database Fundamentals & SQL | 7 |
+| | Database Connectivity (JDBC/ODBC) | 5 |
+| **Microprocessor & Computer Architecture** | **— all subcategories —** | **374** |
 | | CPU & Registers | 111 |
 | | Memory Hierarchy | 89 |
 | | Intel 8085 & 8086 Microprocessors | 34 |
@@ -19,7 +35,7 @@ Total: **3131** questions.
 | | Assembly Language & Machine Code | 19 |
 | | Secondary Storage (HDD & Disk Organization) | 19 |
 | | Control Unit & Microprogramming | 18 |
-| | RAID & Storage Architecture | 7 |
+| | RAID & Storage Architecture | 10 |
 | **Computer Networks** | **— all subcategories —** | **342** |
 | | Networking Fundamentals & Terminology | 80 |
 | | Application Layer Protocols | 68 |
@@ -45,22 +61,6 @@ Total: **3131** questions.
 | | Storage Classes & Scope | 12 |
 | | Recursion | 7 |
 | | Flowcharts & Algorithms | 1 |
-| **Database** | **— all subcategories —** | **307** |
-| | SQL Commands & Queries | 58 |
-| | DBMS Concepts & Architecture | 52 |
-| | Model Test: BB AD (ICT) Exam Two — Database Management | 40 |
-| | Normalization | 34 |
-| | Keys in DBMS | 27 |
-| | ER Diagram & Data Modeling | 25 |
-| | Relational Model & Terminology | 15 |
-| | Transaction Management & ACID | 14 |
-| | Data Warehousing & Data Mining | 9 |
-| | PL/SQL & Triggers | 7 |
-| | Database Fundamentals & SQL | 7 |
-| | Indexing & Query Optimization | 7 |
-| | Database Connectivity (JDBC/ODBC) | 5 |
-| | Concurrency Control & Locking | 5 |
-| | SQL Joins | 2 |
 | **Data Structure** | **— all subcategories —** | **300** |
 | | Tree & Binary Search Tree | 79 |
 | | Stack & Queue | 78 |

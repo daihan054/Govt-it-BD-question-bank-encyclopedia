@@ -1,57 +1,57 @@
 <!-- TOC START -->
-**Table of Contents** — 15 subtopics · 307 questions
+**Table of Contents** — 15 subtopics · 409 questions
 
-- [SQL Commands & Queries (58)](#sql-commands--queries-58)
-  - [SQL Commands & Query Writing (41)](#sql-commands--query-writing-41)
+- [SQL Commands & Queries (112)](#sql-commands--queries-112)
+  - [SQL Commands & Query Writing (95)](#sql-commands--query-writing-95)
   - [SQL Query Output Analysis & Tracing (9)](#sql-query-output-analysis--tracing-9)
   - [Off-topic / Misplaced (DBMS & Relational Concepts) (8)](#off-topic--misplaced-dbms--relational-concepts-8)
-- [DBMS Concepts & Architecture (52)](#dbms-concepts--architecture-52)
-  - [DBMS Concepts, Architecture & Administration (43)](#dbms-concepts-architecture--administration-43)
-  - [File Processing & Data Organization (6)](#file-processing--data-organization-6)
+- [DBMS Concepts & Architecture (59)](#dbms-concepts--architecture-59)
+  - [DBMS Concepts, Architecture & Administration (46)](#dbms-concepts-architecture--administration-46)
+  - [File Processing & Data Organization (10)](#file-processing--data-organization-10)
   - [Off-topic / Misplaced (3)](#off-topic--misplaced-3)
 - [Model Test: BB AD (ICT) Exam Two — Database Management (40)](#model-test-bb-ad-ict-exam-two--database-management-40)
-- [Normalization (34)](#normalization-34)
-- [Keys in DBMS (27)](#keys-in-dbms-27)
-  - [Keys, Constraints & Uniqueness (25)](#keys-constraints--uniqueness-25)
+- [Keys in DBMS (35)](#keys-in-dbms-35)
+  - [Keys, Constraints & Uniqueness (33)](#keys-constraints--uniqueness-33)
   - [Off-topic / Misplaced (2)](#off-topic--misplaced-2)
-- [ER Diagram & Data Modeling (25)](#er-diagram--data-modeling-25)
-- [Relational Model & Terminology (15)](#relational-model--terminology-15)
-  - [Relational Model Fundamentals (14)](#relational-model-fundamentals-14)
+- [Normalization (34)](#normalization-34)
+- [ER Diagram & Data Modeling (26)](#er-diagram--data-modeling-26)
+- [Relational Model & Terminology (24)](#relational-model--terminology-24)
+  - [Relational Model Fundamentals (23)](#relational-model-fundamentals-23)
   - [Off-topic / Misplaced (Networking/Hardware) (1)](#off-topic--misplaced-networkinghardware-1)
-- [Transaction Management & ACID (14)](#transaction-management--acid-14)
-  - [ACID Properties & Transaction Control (13)](#acid-properties--transaction-control-13)
+- [Transaction Management & ACID (23)](#transaction-management--acid-23)
+  - [ACID Properties & Transaction Control (22)](#acid-properties--transaction-control-22)
   - [Off-topic / Misplaced (SQL Clause) (1)](#off-topic--misplaced-sql-clause-1)
-- [Data Warehousing & Data Mining (9)](#data-warehousing--data-mining-9)
-- [PL/SQL & Triggers (7)](#plsql--triggers-7)
+- [Data Warehousing & Data Mining (10)](#data-warehousing--data-mining-10)
+- [SQL Joins (10)](#sql-joins-10)
+- [PL/SQL & Triggers (8)](#plsql--triggers-8)
+- [Indexing & Query Optimization (8)](#indexing--query-optimization-8)
+- [Concurrency Control & Locking (8)](#concurrency-control--locking-8)
 - [Database Fundamentals & SQL (7)](#database-fundamentals--sql-7)
   - [SQL Query Writing Tasks (5)](#sql-query-writing-tasks-5)
   - [Off-topic / Misplaced (Keys & Normalization Concepts) (2)](#off-topic--misplaced-keys--normalization-concepts-2)
-- [Indexing & Query Optimization (7)](#indexing--query-optimization-7)
 - [Database Connectivity (JDBC/ODBC) (5)](#database-connectivity-jdbcodbc-5)
-- [Concurrency Control & Locking (5)](#concurrency-control--locking-5)
-- [SQL Joins (2)](#sql-joins-2)
 
 <!-- TOC END -->
 
 ---
 
-## SQL Commands & Queries (58)
+## SQL Commands & Queries (112)
 
-### SQL Commands & Query Writing (41)
+### SQL Commands & Query Writing (95)
 
-1. **Which clause is executed first in an SQL query?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xix (ET: DU)]*  
+1. **Which clause is executed first in an SQL query?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xix (ET: DU)], [BB AD(ICT)-25 nipu bhai mcq 347], [BB AD(ICT)-25 nipu bhai mcq 364]*  
    (a) WHERE  
    (b) SELECT  
    (c) FROM  
    (d) ORDER BY
 
-2. **Which of the following is a DML (Data Manipulation Language) command?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xix (ET: DU)], [BB AD(ICT)-25 nipu bhai mcq 345]*  
+2. **Which of the following is a DML (Data Manipulation Language) command?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xix (ET: DU)], [BB AD(ICT)-25 nipu bhai mcq 345], [BB AD(ICT)-25 nipu bhai mcq 364]*  
    (a) CREATE  
    (b) DELETE  
    (c) DROP  
    (d) ALTER
 
-3. **Which of the following is a command of Data Definition Language (DDL)?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)], [BB AD(ICT)-25 nipu bhai mcq 345]*  
+3. **Which of the following is a command of Data Definition Language (DDL)?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)], [BB AD(ICT)-25 nipu bhai mcq 345], [BB AD(ICT)-25 nipu bhai mcq 364]*  
    (a) SELECT  
    (b) INSERT  
    (c) UPDATE  
@@ -190,7 +190,7 @@
    c) Update with ‘case’ provides significant time improvement.  
    d) None of these above.
 
-24. **উল্লেখিত কোনটি Database aggregate এর function?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)], [BPSC Assistant Network Engineer 2019 compact it 197 (ET: N/A)]*  
+24. **উল্লেখিত কোনটি Database aggregate এর function?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)], [BPSC Assistant Network Engineer 2019 compact it 197 (ET: N/A)], [BPSC-AP-2020 nipu bhai mcq 349]*  
    A) where  
    B) sum  
    C) select  
@@ -297,6 +297,334 @@
    (b) DML  
    (c) Both a & b  
    (d) None
+
+42. **Which SQL command is used to give user permission to access a table?** *[SO-IT-2026 nipu bhai mcq 346], [SO-IT-2026 nipu bhai mcq 363]*  
+   (a) GRANT  
+   (b) REVOKE  
+   (c) COMMIT  
+   (d) CREATE
+
+43. **The database language that allows you to access or maintain data in a database** *[nipu bhai mcq 346]*  
+   (a) DCL  
+   (b) DML  
+   (c) DDL  
+   (d) All of the Mentioned
+
+44. **A database language concerned with the definition of the whole database structure and schema is** *[nipu bhai mcq 346]*  
+   (a) DCL  
+   (b) DML  
+   (c) DDL  
+   (d) All of the Mentioned
+
+45. **What is the full meaning of SQL?** *[BREB-2016 nipu bhai mcq 346]*  
+   (a) Search and Query Language  
+   (b) Simulation for Query Language  
+   (c) Standard Query Language  
+   (d) Structured Query Language
+
+46. **Which of the following is the original purpose of SQL?** *[nipu bhai mcq 346]*  
+   (a) To define the data structures  
+   (b) To specify the syntax and semantics of SQL data definition language  
+   (c) To specify the syntax and semantics of SQL manipulation language  
+   (d) All of the above.
+
+47. **SQL can be used to:** *[nipu bhai mcq 347]*  
+   (a) create database structures only.  
+   (b) query database data only.  
+   (c) modify database data only.  
+   (d) All of the above can be done by SQL.
+
+48. **The result of a SQL SELECT statement is a ________.** *[Com( AME) 2019 nipu bhai mcq 347]*  
+   (a) file  
+   (b) report  
+   (c) table  
+   (d) form
+
+49. **Which of the following do you need to consider when you make a table in SQL?** *[nipu bhai mcq 347]*  
+   (a) Data types  
+   (b) Primary keys  
+   (c) Default values  
+   (d) All of the above
+
+50. **All of the following logical connectives are included in SQL except—** *[Com bank SO(IT/ICT)-2019 nipu bhai mcq 347]*  
+   (a) AND  
+   (b) OR  
+   (c) NOR  
+   (d) NOT
+
+51. **Which one of the following sorts rows in SQL?** *[NPCBL-Software-23 nipu bhai mcq 347]*  
+   (a) SORT BY  
+   (b) ALIGN BY  
+   (c) ORDER BY  
+   (d) GROUP BY
+
+52. **A major challenge in mixing SQL with a general-purpose language is mismatching in the ----** *[PKB-(Programmer)-2019 nipu bhai mcq 348]*  
+   (a) Definition of data  
+   (b) Manipulation of data  
+   (c) Execution of data  
+   (d) Output of data
+
+53. **The SQL statement that queries or reads data from a table is –** *[ICB (AP)-2017, SO-IT-2026 nipu bhai mcq 348]*  
+   (a) SELECT  
+   (b) READ  
+   (c) QUERY  
+   (d) None of the above
+
+54. **Which SQL clause is used to filter rows (records) in a query?** *[SO-IT-2026 nipu bhai mcq 348], [SO-IT-2026 nipu bhai mcq 363]*  
+   (a) SELECT  
+   (b) WHERE  
+   (c) ORDER BY  
+   (d) GROUP BY
+
+55. **Which operator performs pattern matching?** *[nipu bhai mcq 348]*  
+   (a) BETWEEN operators  
+   (b) LIKE operator  
+   (c) EXISTS operator  
+   (d) None of these
+
+56. **Which symbol is used as a wildcard in SQL LIKE operator?** *[SO-IT-2026 nipu bhai mcq 348], [SO-IT-2026 nipu bhai mcq 363]*  
+   (a) #  
+   (b) %  
+   (c) &  
+   (d) @
+
+57. **Which SQL function is used to count the number of rows in a SQL query?** *[nipu bhai mcq 348]*  
+   (a) COUNT()  
+   (b) NUMBER()  
+   (c) SUM()  
+   (d) COUNT(\*)
+
+58. **Which of the following group functions ignore NULL values?** *[nipu bhai mcq 349]*  
+   (a) MAX  
+   (b) COUNT  
+   (c) SUM  
+   (d) All of the above
+
+59. **________ removes all rows from a table without logging the individual row deletions.** *[nipu bhai mcq 349]*  
+   (a) DELETE  
+   (b) REMOVE  
+   (c) DROP  
+   (d) TRUNCATE
+
+60. **What operator tests column for the absence of data?** *[nipu bhai mcq 349]*  
+   (a) EXISTS operator  
+   (b) NOT operator  
+   (c) IS NULL operator  
+   (d) None of these
+
+61. **NULL is** *[nipu bhai mcq 349]*  
+   (a) the same as 0 for integer  
+   (b) the same as blank for character  
+   (c) the same as 0 for integer and blank for character  
+   (d) not a value
+
+62. **In SQL, which command(s) is(are) used to change a table's storage characteristics?** *[nipu bhai mcq 349]*  
+   (a) ALTER TABLE  
+   (b) MODIFY TABLE  
+   (c) CHANGE TABLE  
+   (d) All of the above
+
+63. **In SQL, the-------command is used to recompile a view.** *[Com. Off(IT/ICT)-2019 nipu bhai mcq 349]*  
+   (a) COMPILE VIEW  
+   (b) DEFINE VIEW  
+   (c) ALTER VIEW  
+   (d) CREATE VIEW
+
+64. **Which of the SQL statements is correct?** *[nipu bhai mcq 350]*  
+   (a) SELECT Username AND Password FROM Users  
+   (b) SELECT Username, Password FROM Users  
+   (c) SELECT Username, Password WHERE Username = 'user1'  
+   (d) None of these
+
+65. **To remove the duplicate rows from the result of an SQL Select statement, the -- qualifier specified include.** *[Com. (AME) -2019 nipu bhai mcq 350]*  
+   (a) Only  
+   (b) distinct  
+   (c) Unique  
+   (d) Single
+
+66. **The SQL WHERE clause:** *[nipu bhai mcq 350]*  
+   (a) limits the row data are returned.  
+   (b) limits the column data that are returned.  
+   (c) Both A and B are correct.  
+   (d) Neither A nor B are correct.
+
+67. **The HAVING clause does which of the following?** *[nipu bhai mcq 350]*  
+   (a) Acts EXACTLY like a WHERE clause.  
+   (b) Acts like a WHERE clause but is used for columns rather than groups.  
+   (c) Acts like a WHERE clause but is used for groups rather than rows.  
+   (d) Acts like a WHERE clause but is used for rows rather than columns.
+
+68. **If you want to sort the results of a student list query based on their GPA from highest to lowest, which clause would you append?** *[Com. Ofc-IT-2026 nipu bhai mcq 352], [Com. Ofc-IT-2026 nipu bhai mcq 364]*  
+   (a) GROUP BY GPA ASC  
+   (b) ORDER BY GPA DESC  
+   (c) SORT BY GPA  
+   (d) HAVING GPA HIGHEST
+
+69. **What does the SQL function "LENGTH()" do?** *[nipu bhai mcq 352]*  
+   (a) Adds two numbers together  
+   (b) Concatenates two or more strings  
+   (c) Converts a string to lowercase  
+   (d) Returns the length of a string
+
+70. **In SQL, aggregate functions can be used in the select list or the -------clause of a select Statement or subquery. They cannot be used in a--------clause.** *[Com (AME) -2019 nipu bhai mcq 352]*  
+   (a) where, having  
+   (b) having, where  
+   (c) group by, having  
+   (d) group by, where
+
+71. **Which SQL keyword is used to retrieve only unique values?** *[nipu bhai mcq 353]*  
+   (a) DISTINCTIVE  
+   (b) UNIQUE  
+   (c) DISTINCT  
+   (d) DIFFERENT
+
+72. **A command that lets you change one or more fields in a record is** *[nipu bhai mcq 353]*  
+   (a) Insert  
+   (b) Modify  
+   (c) Look-up  
+   (d) All of the above
+
+73. **SELECT SUBSTR('123456789', INSTR('abcabcabc', 'b'), 4) FROM DUAL;** *[nipu bhai mcq 353]*  
+   (a) 6789  
+   (b) 2345  
+   (c) 1234  
+   (d) 456789
+
+74. **Which SQL keyword is used to sort the result-set?** *[nipu bhai mcq 353]*  
+   (a) SORT BY  
+   (b) ORDER  
+   (c) ORDER BY  
+   (d) SORT
+
+75. **Table Employee has 10 records. It has a non-NULL SALARY column which is also UNIQUE. The SQL statement SELECT COUNT(\*) FROM Employee WHERE SALARY > ANY (SELECT SALARY FROM EMPLOYEE); So result is..** *[nipu bhai mcq 353]*  
+   (a) 10  
+   (b) 9  
+   (c) 5  
+   (d) 0
+
+76. **Which of the following is TRUE about subqueries?** *[nipu bhai mcq 355]*  
+   (a) Subqueries cannot be nested  
+   (b) Subqueries must return single row only  
+   (c) Non-correlated Subqueries are executed before outer query  
+   (d) Subqueries cannot use aggregate functions
+
+77. **Which of the following is true about the result of a sub-query?** *[nipu bhai mcq 355]*  
+   (a) The result of a sub-query is generally ignored when executed.  
+   (b) The result of a sub-query doesn't give a result, it is just helpful in speeding up the main query execution  
+   (c) The result of a sub-query is used by the main query.  
+   (d) The result of a sub-query is always NULL
+
+78. **How would you use a subquery in a SELECT statement to return values based on a column in another table?** *[nipu bhai mcq 355]*  
+   (a) SELECT column1 FROM table1 WHERE column2 = (SELECT column2 FROM table2);  
+   (b) SELECT column1 FROM table1 JOIN (SELECT column2 FROM table2) ON column1 = column2;  
+   (c) SELECT column1 FROM table1 WHERE column2 IN (SELECT column2 FROM table2);  
+   (d) SELECT column1, column2 FROM table1 WHERE column1 = (SELECT column2 FROM table2);
+
+79. **Which type of subquery is used when the inner query depends on the outer query and uses values from the outer query?** *[nipu bhai mcq 355]*  
+   (a) Uncorrelated subquery  
+   (b) Nested subquery  
+   (c) Correlated subquery  
+   (d) Self-contained subquery
+
+80. **Which of the following is updatable?** *[nipu bhai mcq 358]*  
+   (a) View with a single defining table if view attributes contain the primary key or some other candidate key of the base relation.  
+   (b) View defined on multiple tables using joins.  
+   (c) View defined using grouping and aggregate functions.  
+   (d) All of the above
+
+81. **Which of the following is correct statement about SQL?** *[nipu bhai mcq 358]*  
+   (a) Data Control Language provides facilities to retrieve data.  
+   (b) Data Manipulation Language can delete all records and tables in a database.  
+   (c) Data Definition Language provides facilities to add more data into a database while providing integrity of data.  
+   (d) Data Definition Language provides facilities to modify structures of tables.
+
+82. **Which of the following is correct?** *[nipu bhai mcq 359]*  
+   (a) An SQL query automatically eliminates duplicates.  
+   (b) An SQL query will not work if there are no indexes on the relations.  
+   (c) SQL permits attribute names to be repeated in the same relation.  
+   (d) None of the above
+
+83. **In SQL, relations can contain null values, and comparisons with null values are treated as unknown. Which of the following pairs is not equivalent?** *[nipu bhai mcq 359]*  
+   (a) x = 5 not (not (x = 5))  
+   (b) x = 5; x > 4 and x < 6, where x is an integer  
+   (c) x ≠ 5 not (x=5)  
+   (d) None of the above
+
+84. **Which of the following is true of the data manipulation language (DML)?** *[nipu bhai mcq 359]*  
+   (a) It refers to data using physical addresses.  
+   (b) It cannot interface with high-level programming language.  
+   (c) It is used to define the physical characteristics of each record.  
+   (d) None of the above
+
+85. **Consider the following statements:** *[nipu bhai mcq 359]*  
+   S₁ : We can use IN in place of = ANY.
+   S₂ : We can use IN in place of = ALL.
+   Which one of the following is true?
+
+   (a) S₁ is true  
+   (b) S₂ is true  
+   (c) Both S₁ and S₂ are true  
+   (d) None of the above
+
+86. **Which SQL command is used to retrieve data from a database?** *[SO-IT-2026 nipu bhai mcq 363]*  
+   (a) INSERT  
+   (b) UPDATE  
+   (c) SELECT  
+   (d) DELETE
+
+87. **After groups have been established, SQL applies predicates in the HAVING Clause, allowing aggregate functions to be used.** *[Officer(IT)-2026 nipu bhai mcq 364]*  
+   (a) Having  
+   (b) Where  
+   (c) With  
+   (d) Select
+
+88. **Which language is used to manage databases?** *[Officer(IT)-2026 nipu bhai mcq 364]*  
+   (a) HTML  
+   (b) SQL  
+   (c) XML  
+   (d) JAVA
+
+89. **Which command is used to remove a table?** *[Officer(IT)-2026 nipu bhai mcq 364]*  
+   (a) DELETE  
+   (b) DROP  
+   (c) REMOVE  
+   (d) Truncate
+
+90. **Which will delete all records from a table while keeping the table structure?** *[49th special BCS nipu bhai mcq 365]*  
+   (a) ALTER  
+   (b) DELETE  
+   (c) DROP  
+   (d) TRUNCATE
+
+91. **What will be the output of the following SQL "Select ROUND (232.420, -2) AS Round Value?** *[SO(IT)- 2021 nipu bhai mcq 366]*  
+   (a) 240  
+   (b) 200  
+   (c) 233  
+   (d) Syntax error
+
+92. **Which one is the data control language (DCL) in SQL?** *[SBL-ADA-2020 nipu bhai mcq 366]*  
+   (a) insert  
+   (b) create  
+   (c) drop  
+   (d) grant
+
+93. **CREATE TABLE EMPLOYEE (NAME VARCHAR, ID INTEGER). What type of statement is this?** *[Combined(AP)-2018 nipu bhai mcq 366]*  
+   (a) DML  
+   (b) DDL  
+   (c) View  
+   (d) Integrity constraint
+
+94. **The SQL statement that queries or reads data from a table is —** *[ICB(AP)-2017 nipu bhai mcq 366]*  
+   (a) SELECT  
+   (b) READ  
+   (c) QUERY  
+   (d) None of the above
+
+95. **To remove the duplicate rows from the result of an SQL Select statement, the ------ qualifier specified include.** *[Combined(AME)-2018 nipu bhai mcq 366]*  
+   (a) Only  
+   (b) distinct  
+   (c) Unique  
+   (d) Single
 
 ### SQL Query Output Analysis & Tracing (9)
 
@@ -446,9 +774,9 @@
    c. ORDBMS  
    d. All of these
 
-## DBMS Concepts & Architecture (52)
+## DBMS Concepts & Architecture (59)
 
-### DBMS Concepts, Architecture & Administration (43)
+### DBMS Concepts, Architecture & Administration (46)
 
 1. **Data about data is called-** *[Combined Bank Officer (IT) 04.10.2024 compact it 16 (ET: BIBM)]*  
    (a) Data dictionary  
@@ -537,7 +865,7 @@
    (c) High Priority Process  
    (d) Batch Process
 
-16. **Which one of the following is a No-SQL Database?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 103 (ET: N/A)]*  
+16. **Which one of the following is a No-SQL Database?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 103 (ET: N/A)], [SO(IT)- 2021 nipu bhai mcq 366]*  
    (a) MongoDB  
    (b) CasperDB  
    (c) ZBase  
@@ -705,7 +1033,25 @@
    (c) External level data hiding  
    (d) None of the above
 
-### File Processing & Data Organization (6)
+44. **Which one below is an example of a NoSQL database?** *[49th special BCS nipu bhai mcq 365]*  
+   (a) MySQL  
+   (b) MongoDB  
+   (c) Oracle  
+   (d) PostgreSQL
+
+45. **In Oracle DBMS, the LGWR process is a** *[SO(IT)- 2021 nipu bhai mcq 366]*  
+   (a) Foreground Process  
+   (b) Background Process  
+   (c) High Priority Process  
+   (d) Batch Process
+
+46. **First file of database is most useful for_____.** *[SBL&JBL(O-IT)-2020 nipu bhai mcq 366]*  
+   (a) Large scale users  
+   (b) Banking  
+   (c) Small-group situation  
+   (d) Chain stores
+
+### File Processing & Data Organization (10)
 
 1. **In user facilities, copying of all records onto a main store from permanent store is considered as-** *[Probashi Kallyan Bank Programmer: 2019 compact it 209 (ET: AUST)]*  
    A) delete file  
@@ -742,6 +1088,30 @@
    B) decoding  
    C) translating  
    D) data organization
+
+7. **Which file organization requires overflow blocks?** *[nipu bhai mcq 363]*  
+   (a) Heap  
+   (b) Sequential  
+   (c) Hash  
+   (d) Indexed
+
+8. **Choose the correct statements:** *[nipu bhai mcq 363]*  
+   (a) For fixed length records unspanned organization is preferred.  
+   (b) For variable length records unspanned organization is preferred.  
+   (c) For fixed length records spanned organization is preferred.  
+   (d) None of the above
+
+9. **Which of the following is not a file operation?** *[nipu bhai mcq 363]*  
+   (a) Find Next  
+   (b) Find  
+   (c) Reset  
+   (d) None of these
+
+10. **Index sequential file is made of all of these except** *[nipu bhai mcq 363]*  
+   (a) Primary data storage area  
+   (b) Overflow area  
+   (c) Hierarchy of indices  
+   (d) Address of prime data track
 
 ### Off-topic / Misplaced (3)
 
@@ -939,7 +1309,7 @@
    (c) Intersection  
    (d) Product
 
-30. **Which of the following is a valid SQL type?** *[Coaching Exam: BB AD (ICT) EXAM TWO]*  
+30. **Which of the following is a valid SQL type?** *[Coaching Exam: BB AD (ICT) EXAM TWO], [nipu bhai mcq 349]*  
    (a) CHARACTER  
    (b) NUMERIC  
    (c) FLOAT  
@@ -1004,6 +1374,232 @@
    (b) CHAR  
    (c) NUMERIC  
    (d) VARCHAR
+
+## Keys in DBMS (35)
+
+### Keys, Constraints & Uniqueness (33)
+
+1. **The key selected from the sets of candidate keys by database design is called ______ key:** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
+   (ক) Candidate  
+   (খ) Primary  
+   (গ) Super  
+   (ঘ) Foreign
+
+2. **Which of the following types of table constraints prevents the entry of duplicate rows?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 58 (ET: N/A)]*  
+   (ক) Foreign keys  
+   (খ) Primary keys  
+   (গ) Unique keys  
+   (ঘ) Candidate keys
+
+3. **Referential integrity in a DBMS is a form of-** *[Sonali and Janata Bank Assistant Database Administrator 25.09.2021 compact it 111 (ET: N/A)]*  
+   a) Foreign key  
+   b) Primary key  
+   c) Assertion  
+   d) Referential constraint
+
+4. **Needing to assess the validity of assumed referential integrity constraints on foreign keys is a(n) _________ of normalization.** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 113 (ET: N/A)]*  
+   a) advantage  
+   b) disadvantage  
+   c) either an advantage or disadvantage  
+   d) neither an advantage nor disadvantage
+
+5. **The maximum number of super keys for the relation schema R (E, F, G, H) with E as the key is-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 118 (ET: N/A)]*  
+   a) 5  
+   b) 6  
+   c) 7  
+   d) 8
+
+6. **Which of the following is a group of one or more attributes that uniquely identifies a row?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 234 (ET: N/A)], [ICB(AP)-2017 nipu bhai mcq 366]*  
+   A) Key  
+   B) Determinant  
+   C) Tuple  
+   D) Relation
+
+7. **For every relationship, how many possible sets of minimum cardinalities are there?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 235 (ET: N/A)]*  
+   A) Two  
+   B) Three  
+   C) Four  
+   D) Six
+
+8. **A primary key must also be-** *[Combined Bank Senior Officer (IT) 2018 compact it 223 (ET: DU)]*  
+   A) Foreign key  
+   B) Unique  
+   C) Identical  
+   D) Case sensitive
+
+9. **The subset of super key is a candidate key under what condition?** *[Combined 3 Bank Assistant Programmer 2018 compact it 231 (ET: N/A)]*  
+   A) No proper subset is a super key  
+   B) All subsets are super keys  
+   C) Subset is a super key  
+   D) Each subset is a super key
+
+10. **In airline reservation system, the entities are date, flight number, place of departure, destination, type of plane and seats available. The primary key is** *[nipu bhai mcq 330]*  
+   (a) Flight number  
+   (b) Flight number + place of departure  
+   (c) Flight number + date  
+   (d) Flight number + destination
+
+11. **What is TRUE about Keys?** *[nipu bhai mcq 330]*  
+   (a) Relational databases rely heavily on keys  
+   (b) Any row or record in the table can be uniquely identified with this field  
+   (c) Relationships between tables can also be established using it  
+   (d) All of the above
+
+12. **Which one is used to uniquely identify a record in a database table?** *[SO-IT-2026 nipu bhai mcq 332], [SO-IT-2026 nipu bhai mcq 364]*  
+   (a) Foreign Key  
+   (b) Primary Key  
+   (c) Candidate Key  
+   (d) Composite Key
+
+13. **What is TRUE about the Candidate key?** *[nipu bhai mcq 332]*  
+   (a) Candidate keys are considered for all attributes except the primary key  
+   (b) Both the candidate keys and the primary key are equally strong  
+   (c) Both A and B  
+   (d) None of the above
+
+14. **কোনটি দিয়ে Database Table এ uniqueness নিশ্চিত করা হয়?** *[BPSC-ANE-2019, BPSC-AP-2020 nipu bhai mcq 332]*  
+   (a) Primary Key  
+   (b) Foreign Key  
+   (c) Entity  
+   (d) Relation
+
+15. **Choose the correct statements:** *[nipu bhai mcq 332]*  
+   (a) An alternate key is a candidate key that is not a primary key.  
+   (b) An alternate key is a primary key that is not a candidate key.  
+   (c) An alternate key is a candidate key that is also a primary key.  
+   (d) None of the above
+
+16. **An attribute of the table matching the primary key of another table, is called as** *[nipu bhai mcq 333]*  
+   (a) Foreign key  
+   (b) Secondary key  
+   (c) Candidate key  
+   (d) Composite key
+
+17. **The employee salary should not be greater than 2000. This is** *[nipu bhai mcq 333]*  
+   (a) Integrity constraint  
+   (b) Referential constraint  
+   (c) Over-defined constraint  
+   (d) Feasible constraint
+
+18. **A super key is defined as a set of attributes that** *[nipu bhai mcq 333]*  
+   (a) uniquely identifies a tuple and has no redundant attribute  
+   (b) uniquely identifies a tuple but may contain extra attributes  
+   (c) is chosen by the DBA only  
+   (d) is always minimal
+
+19. **Which of the following is a minimal super key?** *[nipu bhai mcq 333]*  
+   (a) Super key  
+   (b) Foreign key  
+   (c) Candidate key  
+   (d) Composite key
+
+20. **If a relation has more than one candidate key, then** *[nipu bhai mcq 333]*  
+   (a) all are primary keys  
+   (b) one is chosen as primary key and others are alternate keys  
+   (c) none can be primary key  
+   (d) all are foreign keys
+
+21. **Select the correct statement from the following on referential integrity.** *[nipu bhai mcq 337]*  
+   (a) Referential integrity constraints check whether the primary key values are unique.  
+   (b) Referential integrity constraints are specified between two relations in a schema.  
+   (c) Referential integrity constraints check whether an attribute value lies in the given range.  
+   (d) Referential integrity constraints are specified between entities having recursive relationships
+
+22. **Consider the following statements 1. An entity integrity constraint states that no primary key value can be null 2. A referential integrity constraint is specified between two relations 3. A foreign key cannot be used to refer to its own relation. Identify which of the above statements is/are correct?** *[nipu bhai mcq 338]*  
+   (a) Only 1  
+   (b) Only 2  
+   (c) Only 2 and 3  
+   (d) Only 1 and 2
+
+23. **Which of the following statements concerning relational database is true?** *[nipu bhai mcq 338]*  
+   (a) A foreign key field may be null.  
+   (b) A primary key field may be null.  
+   (c) All relations must be in at least third normal form  
+   (d) The primary key fields of a relation must be adjacent
+
+24. **Consider the entity relationship which consists of two entity sets, customer and loan, related through a binary relationship set borrower. A directed line(->) from the relationship set borrower to the entity set loan specified that borrower is either a______ or ______ relationship.** *[nipu bhai mcq 338]*  
+   (a) One to one, many to one  
+   (b) many to many, one to many  
+   (c) Many to many, one to one  
+   (d) One to One, Many to Many
+
+25. **If a system can enforce referential integrity, then this ensures that** *[nipu bhai mcq 338]*  
+   (a) A record can never contain a null value for a foreign key attribute.  
+   (b) A non-null foreign key attribute always refers to another record.  
+   (c) A foreign key attributes in a record always refers to another record which contains nulls.  
+   (d) A foreign key attribute in a record always refers to another record which does not contain nulls.
+
+26. **Which of the following statements is correct with respect to entity integrity?** *[nipu bhai mcq 354]*  
+   (a) Entity integrity constraints specify that primary key values can be composite.  
+   (b) Entity integrity constraints are specified on individual relations.  
+   (c) Entity integrity constraints are specified between weak entities.  
+   (d) When entity integrity rules are enforced, a tuple in one relation that refers to another relation must refer to an existing tuple.
+
+27. **Let R(a, b, c) and S(d, e, f) be two relations which d is the foreign key of S that refers to the primary key of R. Consider the following four operations R and S** *[nipu bhai mcq 357]*  
+   1. Insert into R
+   2. Insert into S
+   3. Delete from R
+   4. Delete from S
+   Which of the following is true about the referent integrity constraint above?
+
+   (a) None of 1, 2, 3 or 4 can cause its violation  
+   (b) All of 1, 2, 3 and 4 can cause its violation  
+   (c) Both 1 and 4 can cause its violation  
+   (d) Both 2 and 3 can cause its violation
+
+28. **The following table has two attributes A and C where A is the primary key and C is the foreign key referencing A with on-delete cascade.** *[nipu bhai mcq 359]*  
+   ![Table with first row A: 2 3 4 6 7 9 6 and second row B: 4 4 3 2 2 5 4](images/database-p359-q146-fk-table.jpg)
+
+   The set of all tuples that must be additionally deleted to preserve referential integrity when the tuple (2, 4) is deleted is
+
+   (a) (3, 4) and (6, 4)  
+   (b) (5, 2) and (7, 2)  
+   (c) (5, 2) (7,2) and (9,5)  
+   (d) (3, 4), (4, 3) and (6, 4)
+
+29. **Constraints are specified as a part of** *[nipu bhai mcq 360]*  
+   (a) Data definition  
+   (b) Data manipulation  
+   (c) Data control  
+   (d) None of these
+
+30. **In a relational, A database, which of the following represents a foreign key?** *[SO-IT-25 (22 based) nipu bhai mcq 365]*  
+   (a) A field that uniquely identifies a record within its own table.  
+   (b) A field that links one table to another by referencing the primary key of the other table.  
+   (c) A field that stores calculated results of expressions.  
+   (d) A field that stores non-key attributes.
+
+31. **Which of the following is a database key used to link one table to another?** *[SO-IT-25 (22 based) nipu bhai mcq 365]*  
+   (a) Primary key  
+   (b) Candidate key  
+   (c) Foreign key  
+   (d) Composite key
+
+32. **A primary key:** *[49th special BCS nipu bhai mcq 365]*  
+   (a) Can have NULL  
+   (b) Uniquely identifies each row  
+   (c) must be a foreign key  
+   (d) Can have duplicates
+
+33. **A primary key must also be——** *[Combined(IT/ICT)-2018 nipu bhai mcq 366]*  
+   (a) Foreign key  
+   (b) Unique  
+   (c) Identical  
+   (d) Case sensitive
+
+### Off-topic / Misplaced (2)
+
+1. **What represents a row in a relational database?** *[Combined Bank Senior Officer (IT) 2018 compact it 224 (ET: DU)]*  
+   A) variable  
+   B) tuple  
+   C) entity  
+   D) field
+
+2. **With SQL how can you insert "Olsen" as the "LastName" in the "Persons" table?** *[Bangladesh Bank Assistant Programmer 2011 compact it 273 (ET: N/A)]*  
+   a. INSERT INTO Persons(LastName) VALUES('Olsen')  
+   b. INSERT INTO Persons (Olsen) VALUES('LastName')  
+   c. INSERT INTO Person ('Olsen') INTO LastName  
+   d. INSERT INTO Persons (LastName= 'Olsen')
 
 ## Normalization (34)
 
@@ -1106,7 +1702,7 @@
    গ) Indexing mechanism  
    ঘ) Hashing
 
-18. **Which normal form is used to remove partial dependency?** *[SO-IT-2026 nipu bhai mcq 340]*  
+18. **Which normal form is used to remove partial dependency?** *[SO-IT-2026 nipu bhai mcq 340], [SO-IT-2026 nipu bhai mcq 363]*  
    (a) First Normal Form (1NF)  
    (b) Second Normal Form (2NF)  
    (c) Third Normal Form (3NF)  
@@ -1208,175 +1804,7 @@
    (c) A, B, C, I  
    (d) A, B, C
 
-## Keys in DBMS (27)
-
-### Keys, Constraints & Uniqueness (25)
-
-1. **The key selected from the sets of candidate keys by database design is called ______ key:** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
-   (ক) Candidate  
-   (খ) Primary  
-   (গ) Super  
-   (ঘ) Foreign
-
-2. **Which of the following types of table constraints prevents the entry of duplicate rows?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 58 (ET: N/A)]*  
-   (ক) Foreign keys  
-   (খ) Primary keys  
-   (গ) Unique keys  
-   (ঘ) Candidate keys
-
-3. **Referential integrity in a DBMS is a form of-** *[Sonali and Janata Bank Assistant Database Administrator 25.09.2021 compact it 111 (ET: N/A)]*  
-   a) Foreign key  
-   b) Primary key  
-   c) Assertion  
-   d) Referential constraint
-
-4. **Needing to assess the validity of assumed referential integrity constraints on foreign keys is a(n) _________ of normalization.** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 113 (ET: N/A)]*  
-   a) advantage  
-   b) disadvantage  
-   c) either an advantage or disadvantage  
-   d) neither an advantage nor disadvantage
-
-5. **The maximum number of super keys for the relation schema R (E, F, G, H) with E as the key is-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 118 (ET: N/A)]*  
-   a) 5  
-   b) 6  
-   c) 7  
-   d) 8
-
-6. **Which of the following is a group of one or more attributes that uniquely identifies a row?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 234 (ET: N/A)]*  
-   A) Key  
-   B) Determinant  
-   C) Tuple  
-   D) Relation
-
-7. **For every relationship, how many possible sets of minimum cardinalities are there?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 235 (ET: N/A)]*  
-   A) Two  
-   B) Three  
-   C) Four  
-   D) Six
-
-8. **A primary key must also be-** *[Combined Bank Senior Officer (IT) 2018 compact it 223 (ET: DU)]*  
-   A) Foreign key  
-   B) Unique  
-   C) Identical  
-   D) Case sensitive
-
-9. **The subset of super key is a candidate key under what condition?** *[Combined 3 Bank Assistant Programmer 2018 compact it 231 (ET: N/A)]*  
-   A) No proper subset is a super key  
-   B) All subsets are super keys  
-   C) Subset is a super key  
-   D) Each subset is a super key
-
-10. **In airline reservation system, the entities are date, flight number, place of departure, destination, type of plane and seats available. The primary key is** *[nipu bhai mcq 330]*  
-   (a) Flight number  
-   (b) Flight number + place of departure  
-   (c) Flight number + date  
-   (d) Flight number + destination
-
-11. **What is TRUE about Keys?** *[nipu bhai mcq 330]*  
-   (a) Relational databases rely heavily on keys  
-   (b) Any row or record in the table can be uniquely identified with this field  
-   (c) Relationships between tables can also be established using it  
-   (d) All of the above
-
-12. **Which one is used to uniquely identify a record in a database table?** *[SO-IT-2026 nipu bhai mcq 332]*  
-   (a) Foreign Key  
-   (b) Primary Key  
-   (c) Candidate Key  
-   (d) Composite Key
-
-13. **What is TRUE about the Candidate key?** *[nipu bhai mcq 332]*  
-   (a) Candidate keys are considered for all attributes except the primary key  
-   (b) Both the candidate keys and the primary key are equally strong  
-   (c) Both A and B  
-   (d) None of the above
-
-14. **কোনটি দিয়ে Database Table এ uniqueness নিশ্চিত করা হয়?** *[BPSC-ANE-2019, BPSC-AP-2020 nipu bhai mcq 332]*  
-   (a) Primary Key  
-   (b) Foreign Key  
-   (c) Entity  
-   (d) Relation
-
-15. **Choose the correct statements:** *[nipu bhai mcq 332]*  
-   (a) An alternate key is a candidate key that is not a primary key.  
-   (b) An alternate key is a primary key that is not a candidate key.  
-   (c) An alternate key is a candidate key that is also a primary key.  
-   (d) None of the above
-
-16. **An attribute of the table matching the primary key of another table, is called as** *[nipu bhai mcq 333]*  
-   (a) Foreign key  
-   (b) Secondary key  
-   (c) Candidate key  
-   (d) Composite key
-
-17. **The employee salary should not be greater than 2000. This is** *[nipu bhai mcq 333]*  
-   (a) Integrity constraint  
-   (b) Referential constraint  
-   (c) Over-defined constraint  
-   (d) Feasible constraint
-
-18. **A super key is defined as a set of attributes that** *[nipu bhai mcq 333]*  
-   (a) uniquely identifies a tuple and has no redundant attribute  
-   (b) uniquely identifies a tuple but may contain extra attributes  
-   (c) is chosen by the DBA only  
-   (d) is always minimal
-
-19. **Which of the following is a minimal super key?** *[nipu bhai mcq 333]*  
-   (a) Super key  
-   (b) Foreign key  
-   (c) Candidate key  
-   (d) Composite key
-
-20. **If a relation has more than one candidate key, then** *[nipu bhai mcq 333]*  
-   (a) all are primary keys  
-   (b) one is chosen as primary key and others are alternate keys  
-   (c) none can be primary key  
-   (d) all are foreign keys
-
-21. **Select the correct statement from the following on referential integrity.** *[nipu bhai mcq 337]*  
-   (a) Referential integrity constraints check whether the primary key values are unique.  
-   (b) Referential integrity constraints are specified between two relations in a schema.  
-   (c) Referential integrity constraints check whether an attribute value lies in the given range.  
-   (d) Referential integrity constraints are specified between entities having recursive relationships
-
-22. **Consider the following statements 1. An entity integrity constraint states that no primary key value can be null 2. A referential integrity constraint is specified between two relations 3. A foreign key cannot be used to refer to its own relation. Identify which of the above statements is/are correct?** *[nipu bhai mcq 338]*  
-   (a) Only 1  
-   (b) Only 2  
-   (c) Only 2 and 3  
-   (d) Only 1 and 2
-
-23. **Which of the following statements concerning relational database is true?** *[nipu bhai mcq 338]*  
-   (a) A foreign key field may be null.  
-   (b) A primary key field may be null.  
-   (c) All relations must be in at least third normal form  
-   (d) The primary key fields of a relation must be adjacent
-
-24. **Consider the entity relationship which consists of two entity sets, customer and loan, related through a binary relationship set borrower. A directed line(->) from the relationship set borrower to the entity set loan specified that borrower is either a______ or ______ relationship.** *[nipu bhai mcq 338]*  
-   (a) One to one, many to one  
-   (b) many to many, one to many  
-   (c) Many to many, one to one  
-   (d) One to One, Many to Many
-
-25. **If a system can enforce referential integrity, then this ensures that** *[nipu bhai mcq 338]*  
-   (a) A record can never contain a null value for a foreign key attribute.  
-   (b) A non-null foreign key attribute always refers to another record.  
-   (c) A foreign key attributes in a record always refers to another record which contains nulls.  
-   (d) A foreign key attribute in a record always refers to another record which does not contain nulls.
-
-### Off-topic / Misplaced (2)
-
-1. **What represents a row in a relational database?** *[Combined Bank Senior Officer (IT) 2018 compact it 224 (ET: DU)]*  
-   A) variable  
-   B) tuple  
-   C) entity  
-   D) field
-
-2. **With SQL how can you insert "Olsen" as the "LastName" in the "Persons" table?** *[Bangladesh Bank Assistant Programmer 2011 compact it 273 (ET: N/A)]*  
-   a. INSERT INTO Persons(LastName) VALUES('Olsen')  
-   b. INSERT INTO Persons (Olsen) VALUES('LastName')  
-   c. INSERT INTO Person ('Olsen') INTO LastName  
-   d. INSERT INTO Persons (LastName= 'Olsen')
-
-## ER Diagram & Data Modeling (25)
+## ER Diagram & Data Modeling (26)
 
 1. **Let E1 and E2 be two entities in an E/R diagram with simple single-valued attributes. R1 and R2 are two relationships between E1 and E2, where R1 is one-to-many and R2 is many-to-many. R1 and R2 do not have any attributes of their own. What is the minimum number of tables required to represent this situation in the relational model?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 112 (ET: N/A)]*  
    a) 2  
@@ -1468,7 +1896,7 @@
    (c) Network model are complicated by logical keys, but the relational model is slower because it uses physical keys.  
    (d) Network model are complicated by physical keys, but the relational model is slower because it uses logical keys.
 
-13. **In an ER diagram, a rectangle represents:** *[Com. Ofc-IT-2026 nipu bhai mcq 335]*  
+13. **In an ER diagram, a rectangle represents:** *[Com. Ofc-IT-2026 nipu bhai mcq 335], [Com. Ofc-IT-2026 nipu bhai mcq 364]*  
    (a) Relationship  
    (b) Attribute  
    (c) Entity  
@@ -1558,9 +1986,15 @@
    (c) (Account number, date)  
    (d) (Transaction number, date)
 
-## Relational Model & Terminology (15)
+26. **In an Entity-Relationship many-to-many relationship corresponds to a- ---in actual database.** *[JBL AEO(IT)-2015 nipu bhai mcq 366]*  
+   (a) Table  
+   (b) field  
+   (c) row  
+   (d) primary key
 
-### Relational Model Fundamentals (14)
+## Relational Model & Terminology (24)
+
+### Relational Model Fundamentals (23)
 
 1. **What is the degree of relation?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
    **Ans:** a degree of relationship represents the number of entity types that are associated with a relationship.
@@ -1644,6 +2078,64 @@
    (c) The cardinality of C is less than the cardinality of A.  
    (d) None of the above
 
+15. **A relation (from the relational database model) consists of a set of tuples, which implies that** *[nipu bhai mcq 353]*  
+   (a) Relational model supports multi-valued attributes whose values can be represented in sets.  
+   (b) For any two tuples, the values associated with all of their attributes may be the same.  
+   (c) For any two tuples, the value associated with one or more of their attributes must differ.  
+   (d) All tuples in a particular relation may have different attributes.
+
+16. **Which of the following operations is not pen the five basic set operations in relational** *[nipu bhai mcq 356]*  
+   (a) Union  
+   (b) Division  
+   (c) Cartesian Product  
+   (d) Set Difference
+
+17. **Which of the following relational algebraic operation is not a commutative operation?** *[nipu bhai mcq 356]*  
+   (a) Union  
+   (b) Intersection  
+   (c) Selection  
+   (d) Projection
+
+18. **Consider a banking database with the following relation with three attributes loans (br_name loan_no, amount). Find the appropriate query for the given statements below: "Find the loan number for each loan of an amount greater than 20000"** *[nipu bhai mcq 357]*  
+   (a) {t|t∈ loans ^ t [amount] > 20000) where 't' is a tuple  
+   (b) {t| ∃ s∈ loans (t[loan_no] = S[loan_no] ^ [amount] > 20000}  
+   (c) {t| ∀ s∈ loans (t[loan_no] = S[loan_no] ^ [amount] > 20000}  
+   (d) None of the above.
+
+19. **Let r and s be two relations over the relation schemas R and S respectively, and let A be an attribute in R. Then the relational algebra expression σA=a (r ⋈ s) is always equal to** *[nipu bhai mcq 357]*  
+   (a) σA=a (r)  
+   (b) r  
+   (c) σA=a (r) ⋈ s  
+   (d) None of these
+
+20. **Which of the following is wrong?** *[nipu bhai mcq 357]*  
+   (a) πl₁ l₂ (E₁ ⋈θ E₂) = (πl₁ (E₁)) ⋈θ (πl₁ (E₂))  
+   (b) σp(E₁ − E₂) = σp(E₁) − E₂  
+   (c) σθ1 ^ θ2(E) = σθ1 (σθ2 (E))  
+   (d) E₁ ⋈ E₂ = E₂ ⋈θ E₁
+
+21. **Join Selectivity of a relation R in a natural join with a relation S is the ------** *[nipu bhai mcq 358]*  
+   (a) Ratio of the distinct attribute values for attribute A participating in the join to the total number of distinct attributes for the same attribute in R  
+   (b) Ratio of the non-distinct attribute values for attribute A participating in the join to the total number of distinct values for the same. attribute in R  
+   (c) Ratio of the distinct attribute values for attribute A participating in the join to the total number of non-distinct values for the same attribute in R.  
+   (d) None of the above
+
+22. **Information about a collection of students is given by the relation studinfo (studId, name, sex). The relation enroll (studid, CourseId) gives which student has enrolled for (or taken) what course(s). Assume that every course is taken by at least one male and at least one female student. What does the following relational algebra expression represent?** *[nipu bhai mcq 358]*  
+   πcourseid ((πstudid(σsex="female" (studinfo)) × πcourseid (enroll))− enroll)
+
+   (a) Courses in which all the female students are enrolled  
+   (b) Courses in which a proper subset of female students are enrolled  
+   (c) Courses in which only male students are enrolled  
+   (d) None of the above
+
+23. **Select the relational expression which could possibly return the following result:** *[nipu bhai mcq 358]*  
+   ![Result table with attributes a and c: rows (1, 2) and (2, 3)](images/database-p358-q140-relational-result-table.jpg)
+
+   (a) Πa, c (σa=cR)  
+   (b) Πa\<c (Πa, cR)  
+   (c) Πa<2R  
+   (d) σa\<c (Πa, c R)
+
 ### Off-topic / Misplaced (Networking/Hardware) (1)
 
 1. **Which one is TRUE for FIRD?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 158 (ET: N/A)]*  
@@ -1652,9 +2144,9 @@
    C) Uses optical signal  
    D) Uses infrared
 
-## Transaction Management & ACID (14)
+## Transaction Management & ACID (23)
 
-### ACID Properties & Transaction Control (13)
+### ACID Properties & Transaction Control (22)
 
 1. **A to B transfer balance but not sent to B? Which property in ACID is responsible?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xviii (ET: DU)]*  
    (a) Atomicity  
@@ -1731,6 +2223,60 @@
    c) Isolation  
    d) Durability
 
+14. **TCL stands for:** *[nipu bhai mcq 346]*  
+   (a) Transaction control language  
+   (b) Transaction command languages  
+   (c) Transaction connect languages  
+   (d) None of the Mentioned
+
+15. **A transaction completes its execution is said to be** *[nipu bhai mcq 346]*  
+   (a) Committed  
+   (b) Aborted  
+   (c) Rolled back  
+   (d) Failed
+
+16. **Which one is NOT an ACID property?** *[49th special BCS nipu bhai mcq 361]*  
+   (a) Authenticity  
+   (b) Consistency  
+   (c) Isolation  
+   (d) Durability
+
+17. **A ______ consists of a sequence of query for insert and update statements.** *[nipu bhai mcq 361]*  
+   (a) Transaction  
+   (b) Commit  
+   (c) Rollback  
+   (d) Flashback
+
+18. **Which of the following makes the transaction permanent in the database?** *[nipu bhai mcq 361]*  
+   (a) View  
+   (b) Commit  
+   (c) Rollback  
+   (d) Flashback
+
+19. **The “all-or-none” property is commonly referred to as ________** *[nipu bhai mcq 361]*  
+   (a) Isolation  
+   (b) Durability  
+   (c) Atomicity  
+   (d) None of the mentioned
+
+20. **Which of the following schemes are used for ensuring atomicity?** *[nipu bhai mcq 362]*  
+   (a) Log with deferred modification  
+   (b) Log with immediate modification  
+   (c) Shadow paging  
+   (d) All of the above
+
+21. **Which of the following cannot be restarted?** *[nipu bhai mcq 362]*  
+   (a) Transaction aborted due to software error.  
+   (b) Transaction aborted due to hardware error  
+   (c) Transaction not aborted due to hardware or software error but aborted due to internal logic.  
+   (d) Observable external writes.
+
+22. **A transaction completes its execution is said to be** *[NPCBL-Software-23 nipu bhai mcq 366]*  
+   (a) Committed  
+   (b) Aborted  
+   (c) Rolled back  
+   (d) Successful
+
 ### Off-topic / Misplaced (SQL Clause) (1)
 
 1. **Which SQL keyword is used to short the result set?** *[Bangladesh Bank Assistant Programmer 2011 compact it 273 (ET: N/A)]*  
@@ -1739,7 +2285,7 @@
    c. ORDER BY  
    d. SORT BY
 
-## Data Warehousing & Data Mining (9)
+## Data Warehousing & Data Mining (10)
 
 1. **Where is data warehousing used?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 22 (ET: BIBM)]*  
    (a) Transaction System  
@@ -1795,7 +2341,75 @@
    C) Highlighted data  
    D) Important data
 
-## PL/SQL & Triggers (7)
+10. **Finding valuable patterns from the data in a database is known as** *[SO(IT)- 2021 nipu bhai mcq 366]*  
+   (a) Data Visualization  
+   (b) Data Mining  
+   (c) Data Analytics  
+   (d) All of the above
+
+## SQL Joins (10)
+
+1. **What type of join in needed when you wish to include rows that do not have matching values?** *[NPCBL Executive Trainee (Software) 2023 compact it 40 (ET: N/A)]*  
+   a) Equal join  
+   b) Natural join  
+   c) Outer join  
+   d) Inner join
+
+2. **Which type of JOIN operation in SQL command is used to returns that do not have matching values?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 126 (ET: N/A)]*  
+   a) Natural Join  
+   b) EQUI Join  
+   c) Outer Join  
+   d) All of the above
+
+3. **How many join types in join condition:** *[nipu bhai mcq 352]*  
+   (a) 2  
+   (b) 3  
+   (c) 4  
+   (d) 5
+
+4. **Which join refers to join records from the write table that have no matching key in the left table are include in the result set?** *[nipu bhai mcq 352]*  
+   (a) Left outer join  
+   (b) Right outer join  
+   (c) Full outer join  
+   (d) Half outer join
+
+5. **Which SQL JOIN type returns all rows from both tables, joining records where available?** *[nipu bhai mcq 352]*  
+   (a) INNER JOIN  
+   (b) LEFT JOIN  
+   (c) RIGHT JOIN  
+   (d) FULL JOIN
+
+6. **Which JOIN includes all records from both tables, filling NULLs where there are no matches?** *[nipu bhai mcq 352]*  
+   (a) INNER JOIN  
+   (b) CROSS JOIN  
+   (c) FULL OUTER JOIN  
+   (d) SELF JOIN
+
+7. **What does a CROSS JOIN do?** *[nipu bhai mcq 352]*  
+   (a) Matches only the common records  
+   (b) Returns Cartesian product of two tables  
+   (c) Returns only distinct records  
+   (d) Works only on primary keys
+
+8. **Natural join is based on** *[nipu bhai mcq 356]*  
+   (a) Primary key only  
+   (b) Foreign key only  
+   (c) All common attributes  
+   (d) No condition
+
+9. **Which of the following statements correctly explains the function of SQL's JOIN clause?** *[SO-IT-25 (22 based) nipu bhai mcq 365]*  
+   (a) It combines rows from two or more tables based on related columns  
+   (b) It groups records with identical values in specified columns  
+   (c) It retrieves only records that satisfy a given condition  
+   (d) It deletes redundant rows from a result set
+
+10. **What type of join is needed when you wish to include rows that do not have matching values?** *[NPCBL-Software-23 nipu bhai mcq 366]*  
+   (a) Equal join  
+   (b) Natural join  
+   (c) Outer join  
+   (d) Inner join
+
+## PL/SQL & Triggers (8)
 
 1. **What are the different events in Triggers?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 113 (ET: N/A)]*  
    a) Define, Create  
@@ -1839,41 +2453,13 @@
    C) Close the cursor  
    D) None of this
 
-## Database Fundamentals & SQL (7)
+8. **A trigger is** *[nipu bhai mcq 361]*  
+   (a) A statement that enables to start any DBMS  
+   (b) A statement that is executed by the user when debugging an application program.  
+   (c) A condition the system tests for the validity of the database user.  
+   (d) A statement that is executed automatically, by the system as a side effect of a modification to the database.
 
-### SQL Query Writing Tasks (5)
-
-1. **(b) Consider the following tables: Customer(customerID, name), Accounts(accountID, customerID), Orders (orderID, accountID, orderAmount). Write an SQL query to display customerID, name, and total order amount of all customers whose total order amount is greater than 5000.** *[Dhaka Power Distribution Company Limited Assistant Engineer (ICT) Exam Date: 17.10.2025 Time: 1 Hour, Total Marks: 100 (MCQ: 20, Written: 8×10 = 80) [bitbox it book 232]]*
-
-2. **See the following relation and answer the following question. Servers (ID, DaysRunning, OsName, RamCapacity);** *[Financial Reporting Council Bangladesh Assistant Programmer; Date: 10 May, 2024 Exam taker: FRCB; Marks: Non:60 Tech:40 [compact it 400-401]]*  
-   a) Create table name Servers with attributes ID, DaysRunning, OsName, RamCapacity.  
-   b) Write SQL query to update the server to Unix where the RamCapacity than 16GB.  
-   c) Write SQL query to select the OSName for which Servers are running more than 365 days.
-
-3. **Write the following queries** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 441]]*  
-   (a) Write an SQL query to show the top 10 highest marks from the Result table.  
-   (b) Write an SQL query to show the number of male and female students who passed, individually.  
-   (c) Write an SQL query to show the absent students in the Result table.
-
-4. **b) MySql এর সাথে Database Connection করার জন্য PHP তে কোড লিখুন।** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 450]]*
-
-5. **একটি ডাটাবেসে Employee টেবিল থেকে ঐ সমস্ত Employee খুঁজে বের করার SQL Command লিখুন যাদের নামের শুরুতে A এবং শেষে Y রয়েছে?** *[Petro bangla (Bangladesh Oil, Gas & Mineral Corporation) Post: Sub Assistant Enginner; Date: 07 June, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 476]]*
-
-### Off-topic / Misplaced (Keys & Normalization Concepts) (2)
-
-1. **Which of the following is a primary key property in DBMS? [ DBMS-এ প্রাইমারি কী (Primary Key)-এর বৈশিষ্ট্য কী? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 350]]*  
-   (a) Can have duplicate values  
-   (b) Can be NULL  
-   (c) Must be unique  
-   (d) Can store multiple values
-
-2. **Which one is in case of normalization—[ নরম্যালাইজেশন (Normalization)-এর ক্ষেত্রে কোনটি সঠিক— ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 508]]*  
-   (a) Normalization maximizes duplicates  
-   (b) Normalization reduces duplicates  
-   (c) Normalization eliminates duplicates  
-   (d) Normalization increases duplicates
-
-## Indexing & Query Optimization (7)
+## Indexing & Query Optimization (8)
 
 1. **Which one make data access from a database faster?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xx (ET: DU)]*  
    (a) Indexing  
@@ -1924,11 +2510,111 @@
    c) Hashing file organization  
    d) Clustering file organization
 
-7. **Which one make data access from a database faster?** *[BB AD(ICT)-25 nipu bhai mcq 340]*  
+7. **Which one make data access from a database faster?** *[BB AD(ICT)-25 nipu bhai mcq 340], [BB AD(ICT)-25 nipu bhai mcq 364]*  
    (a) Indexing  
    (b) Normalization  
    (c) Denormalization  
    (d) All of the above
+
+8. **What is the role of an index in a database?** *[49th special BCS nipu bhai mcq 365]*  
+   (a) To store large binary objects  
+   (b) To store data integrity constraints  
+   (c) To boost the speed of data retrieval operations  
+   (d) To group the related table together
+
+## Concurrency Control & Locking (8)
+
+1. **Which of the following is not a factor in determining the concurrency control behavior of SQL Server?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 117 (ET: N/A)]*  
+   a) Lock level  
+   b) Transaction isolation level  
+   c) Cursor concurrency setting  
+   d) Locking hints
+
+2. **In a DBMS, when multiple transaction programs update the same database simultaneously, which of the following is a technology that is used to prevent logical contradictions?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 117 (ET: N/A)]*  
+   a) Exclusive Control  
+   b) Integrity constraint  
+   c) Normalization  
+   d) Reorganization
+
+3. **Which of the below is responsible for controlling the interaction among simultaneous transaction?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 117 (ET: N/A)]*  
+   a) Serializable controller  
+   b) Concurrency Control Manager  
+   c) Transportation management system  
+   d) Multiple Access Protocol
+
+4. **In strict two phase locking protocol-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 118 (ET: N/A)]*  
+   a) All exclusive mode locks taken by transaction be held until transaction commit  
+   b) All exclusive mode locks taken by transaction can be released before transaction commits  
+   c) All locks can be released before transaction commits  
+   d) None of these
+
+5. **A shared lock allows which of the following type of transaction to occur?** *[Combined Bank Maintenance Engineer 2018 compact it 224 (ET: N/A)]*  
+   A) Delete  
+   B) Insert  
+   C) Read  
+   D) Update
+
+6. **The concept of locking can be used to solve the problem of** *[nipu bhai mcq 361]*  
+   1. Lost update
+   2. Uncommitted dependency
+   3. Inconsistent data
+   4. Deadlock
+
+   (a) 1 and 4  
+   (b) 2, 3 and 4  
+   (c) 1, 2 and 3  
+   (d) All 1, 2, 3 and 4 can be solved
+
+7. **What are the potential problems when a DBMS executes multiple transactions concurrently?** *[nipu bhai mcq 361]*  
+   1. The lost update problem
+   2. The dirty read problem
+   3. The unrepeatable read problem
+   4. The phantom problem
+
+   (a) 3 and 4 only  
+   (b) 1, 2 and 4 only  
+   (c) 2 and 3 only  
+   (d) All of 1, 2, 3 and 4
+
+8. **Assume transaction A holds a shared lock R transaction B also requests for a shared lock R, it will** *[nipu bhai mcq 362]*  
+   (a) Result in a deadlock situation  
+   (b) Immediately be granted  
+   (c) Immediately be rejected  
+   (d) Be granted as soon as it is released by A
+
+## Database Fundamentals & SQL (7)
+
+### SQL Query Writing Tasks (5)
+
+1. **(b) Consider the following tables: Customer(customerID, name), Accounts(accountID, customerID), Orders (orderID, accountID, orderAmount). Write an SQL query to display customerID, name, and total order amount of all customers whose total order amount is greater than 5000.** *[Dhaka Power Distribution Company Limited Assistant Engineer (ICT) Exam Date: 17.10.2025 Time: 1 Hour, Total Marks: 100 (MCQ: 20, Written: 8×10 = 80) [bitbox it book 232]]*
+
+2. **See the following relation and answer the following question. Servers (ID, DaysRunning, OsName, RamCapacity);** *[Financial Reporting Council Bangladesh Assistant Programmer; Date: 10 May, 2024 Exam taker: FRCB; Marks: Non:60 Tech:40 [compact it 400-401]]*  
+   a) Create table name Servers with attributes ID, DaysRunning, OsName, RamCapacity.  
+   b) Write SQL query to update the server to Unix where the RamCapacity than 16GB.  
+   c) Write SQL query to select the OSName for which Servers are running more than 365 days.
+
+3. **Write the following queries** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 441]]*  
+   (a) Write an SQL query to show the top 10 highest marks from the Result table.  
+   (b) Write an SQL query to show the number of male and female students who passed, individually.  
+   (c) Write an SQL query to show the absent students in the Result table.
+
+4. **b) MySql এর সাথে Database Connection করার জন্য PHP তে কোড লিখুন।** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 450]]*
+
+5. **একটি ডাটাবেসে Employee টেবিল থেকে ঐ সমস্ত Employee খুঁজে বের করার SQL Command লিখুন যাদের নামের শুরুতে A এবং শেষে Y রয়েছে?** *[Petro bangla (Bangladesh Oil, Gas & Mineral Corporation) Post: Sub Assistant Enginner; Date: 07 June, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 476]]*
+
+### Off-topic / Misplaced (Keys & Normalization Concepts) (2)
+
+1. **Which of the following is a primary key property in DBMS? [ DBMS-এ প্রাইমারি কী (Primary Key)-এর বৈশিষ্ট্য কী? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 350]]*  
+   (a) Can have duplicate values  
+   (b) Can be NULL  
+   (c) Must be unique  
+   (d) Can store multiple values
+
+2. **Which one is in case of normalization—[ নরম্যালাইজেশন (Normalization)-এর ক্ষেত্রে কোনটি সঠিক— ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 508]]*  
+   (a) Normalization maximizes duplicates  
+   (b) Normalization reduces duplicates  
+   (c) Normalization eliminates duplicates  
+   (d) Normalization increases duplicates
 
 ## Database Connectivity (JDBC/ODBC) (5)
 
@@ -1961,49 +2647,3 @@
    b. Class.forName("sun.jdbc.odbc.jdbcOdbcDriver")  
    c. Class.callFunc("JdbcOdbcDriver")  
    d. Class.Name.init("sun.jdbc.odbc.JdbcOdbcDriver")
-
-## Concurrency Control & Locking (5)
-
-1. **Which of the following is not a factor in determining the concurrency control behavior of SQL Server?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 117 (ET: N/A)]*  
-   a) Lock level  
-   b) Transaction isolation level  
-   c) Cursor concurrency setting  
-   d) Locking hints
-
-2. **In a DBMS, when multiple transaction programs update the same database simultaneously, which of the following is a technology that is used to prevent logical contradictions?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 117 (ET: N/A)]*  
-   a) Exclusive Control  
-   b) Integrity constraint  
-   c) Normalization  
-   d) Reorganization
-
-3. **Which of the below is responsible for controlling the interaction among simultaneous transaction?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 117 (ET: N/A)]*  
-   a) Serializable controller  
-   b) Concurrency Control Manager  
-   c) Transportation management system  
-   d) Multiple Access Protocol
-
-4. **In strict two phase locking protocol-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 118 (ET: N/A)]*  
-   a) All exclusive mode locks taken by transaction be held until transaction commit  
-   b) All exclusive mode locks taken by transaction can be released before transaction commits  
-   c) All locks can be released before transaction commits  
-   d) None of these
-
-5. **A shared lock allows which of the following type of transaction to occur?** *[Combined Bank Maintenance Engineer 2018 compact it 224 (ET: N/A)]*  
-   A) Delete  
-   B) Insert  
-   C) Read  
-   D) Update
-
-## SQL Joins (2)
-
-1. **What type of join in needed when you wish to include rows that do not have matching values?** *[NPCBL Executive Trainee (Software) 2023 compact it 40 (ET: N/A)]*  
-   a) Equal join  
-   b) Natural join  
-   c) Outer join  
-   d) Inner join
-
-2. **Which type of JOIN operation in SQL command is used to returns that do not have matching values?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 126 (ET: N/A)]*  
-   a) Natural Join  
-   b) EQUI Join  
-   c) Outer Join  
-   d) All of the above

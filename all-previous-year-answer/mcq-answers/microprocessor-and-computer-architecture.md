@@ -1,5 +1,5 @@
 <!-- TOC START -->
-**Table of Contents** — 10 subtopics · 371 questions
+**Table of Contents** — 10 subtopics · 374 questions
 
 - [CPU & Registers (111)](#cpu--registers-111)
   - [CPU Architecture, ALU & Registers (63)](#cpu-architecture-alu--registers-63)
@@ -17,7 +17,7 @@
   - [Secondary Storage (HDD & Disk Organization) (18)](#secondary-storage-hdd--disk-organization-18)
   - [Off-topic / Misplaced Questions (1)](#off-topic--misplaced-questions-1)
 - [Control Unit & Microprogramming (18)](#control-unit--microprogramming-18)
-- [RAID & Storage Architecture (7)](#raid--storage-architecture-7)
+- [RAID & Storage Architecture (10)](#raid--storage-architecture-10)
 
 <!-- TOC END -->
 
@@ -3333,7 +3333,7 @@
    answer: a — To execute instructions  
    explanation: The Control Unit directs the CPU's operation by fetching, decoding, and executing instructions. ✓ The Control Unit (CU) manages and coordinates the activities of the computer. ✓ Its main function is to fetch, decode, and direct the execution of instructions. ✓ It does not itself perform arithmetic or logic (that's the job of the ALU). ✓ It does not primarily store data (that's the role of Memory). ✓ It does not handle raw data transfer between I/O devices directly (I/O controllers handle that).
 
-## RAID & Storage Architecture (7)
+## RAID & Storage Architecture (10)
 
 1. **Which RAID level creates a mirror of all disks for storing data?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 126 (ET: N/A)]*  
    a) RAID Level 0  
@@ -3397,3 +3397,30 @@
 
    answer: B — 4 TB  
    explanation: RAID 10 mirrors data and stripes across mirrored pairs; with four equal disks, usable capacity is approximately half the raw capacity: 4 TB.
+
+8. **Which of the following in the RAID configuration for achieving the highest-speed disk access at the cost I reliability?** *[SO-IT-25 (22 based) nipu bhai mcq 364]*  
+   (a) RAID 0  
+   (b) RAID 1  
+   (c) RAID S  
+   (d) RAID 6
+
+   answer: a — RAID 0  
+   explanation: RAID 0 uses striping without parity or redundancy, providing maximum speed but no fault tolerance. If one disk fails, all data is lost.
+
+9. **Which of the following RAID levels allows data recovery if one disk fails?** *[SO-IT-25 (22 based) nipu bhai mcq 365]*  
+   (a) RAID 0  
+   (b) RAID 1  
+   (c) RAID 5  
+   (d) RAID 6
+
+   answer: b — RAID 1  
+   explanation: RAID 1 uses disk mirroring; so, if one disk fails, data can be recovered from the mirrored disk.
+
+10. **Which of the following correctly describes RAID 5?** *[SO-IT-25 (22 based) nipu bhai mcq 365]*  
+   (a) Bit-level striping with a dedicated parity disk  
+   (b) Block-level striping with a dedicated parity disk  
+   (c) Block-level striping with distributed parity disks  
+   (d) Byte-level striping with a dedicated parity disk
+
+   answer: c — Block-level striping with distributed parity disks  
+   explanation: RAID 5 uses block-level striping and distributes parity information across all disks, providing both fault tolerance and good performance.
