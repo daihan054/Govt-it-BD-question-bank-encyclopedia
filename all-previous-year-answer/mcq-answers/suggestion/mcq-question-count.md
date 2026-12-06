@@ -1,31 +1,31 @@
 # MCQ Question Count (Last 16 Years)
 
 Category and subcategory wise question count from every mcq paper in the [`mcq/`](../) folder.
-Sorted by count, highest first. Total **4760** questions.
+Sorted by count, highest first. Total **4856** questions.
 
 ## IT questions
 
-Total: **3238** questions.
+Total: **3334** questions.
 
 | Category | Subcategory | Questions |
 |---|---|---|
-| **Database** | **— all subcategories —** | **409** |
-| | SQL Commands & Queries | 113 |
-| | DBMS Concepts & Architecture | 59 |
+| **Database** | **— all subcategories —** | **504** |
+| | SQL Commands & Queries | 118 |
+| | DBMS Concepts & Architecture | 67 |
+| | Normalization | 54 |
+| | Keys in DBMS | 44 |
 | | Model Test: BB AD (ICT) Exam Two — Database Management | 40 |
-| | Keys in DBMS | 35 |
-| | Normalization | 34 |
-| | ER Diagram & Data Modeling | 26 |
-| | Relational Model & Terminology | 24 |
-| | Transaction Management & ACID | 23 |
-| | Data Warehousing & Data Mining | 10 |
-| | SQL Joins | 10 |
-| | PL/SQL & Triggers | 8 |
-| | Concurrency Control & Locking | 8 |
+| | Relational Model & Terminology | 33 |
+| | ER Diagram & Data Modeling | 32 |
+| | Concurrency Control & Locking | 30 |
+| | Transaction Management & ACID | 26 |
+| | PL/SQL & Triggers | 14 |
+| | Indexing & Query Optimization | 12 |
+| | Data Warehousing & Data Mining | 11 |
+| | SQL Joins | 11 |
 | | Database Fundamentals & SQL | 7 |
-| | Indexing & Query Optimization | 7 |
 | | Database Connectivity (JDBC/ODBC) | 5 |
-| **Microprocessor & Computer Architecture** | **— all subcategories —** | **374** |
+| **Microprocessor & Computer Architecture** | **— all subcategories —** | **375** |
 | | CPU & Registers | 111 |
 | | Memory Hierarchy | 89 |
 | | Intel 8085 & 8086 Microprocessors | 34 |
@@ -35,7 +35,7 @@ Total: **3238** questions.
 | | Assembly Language & Machine Code | 19 |
 | | Secondary Storage (HDD & Disk Organization) | 19 |
 | | Control Unit & Microprogramming | 18 |
-| | RAID & Storage Architecture | 10 |
+| | RAID & Storage Architecture | 11 |
 | **Computer Networks** | **— all subcategories —** | **342** |
 | | Networking Fundamentals & Terminology | 80 |
 | | Application Layer Protocols | 68 |

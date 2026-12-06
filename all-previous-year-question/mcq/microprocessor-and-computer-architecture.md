@@ -1,5 +1,5 @@
 <!-- TOC START -->
-**Table of Contents** — 10 subtopics · 374 questions
+**Table of Contents** — 10 subtopics · 375 questions
 
 - [CPU & Registers (111)](#cpu--registers-111)
   - [CPU Architecture, ALU & Registers (63)](#cpu-architecture-alu--registers-63)
@@ -17,7 +17,7 @@
   - [Secondary Storage (HDD & Disk Organization) (18)](#secondary-storage-hdd--disk-organization-18)
   - [Off-topic / Misplaced Questions (1)](#off-topic--misplaced-questions-1)
 - [Control Unit & Microprogramming (18)](#control-unit--microprogramming-18)
-- [RAID & Storage Architecture (10)](#raid--storage-architecture-10)
+- [RAID & Storage Architecture (11)](#raid--storage-architecture-11)
 
 <!-- TOC END -->
 
@@ -2344,7 +2344,7 @@
    (c) To perform arithmetic operations  
    (d) To store data
 
-## RAID & Storage Architecture (10)
+## RAID & Storage Architecture (11)
 
 1. **Which RAID level creates a mirror of all disks for storing data?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 126 (ET: N/A)]*  
    a) RAID Level 0  
@@ -2400,8 +2400,14 @@
    (c) RAID 5  
    (d) RAID 6
 
-10. **Which of the following correctly describes RAID 5?** *[SO-IT-25 (22 based) nipu bhai mcq 365]*  
+10. **Which of the following correctly describes RAID 5?** *[SO-IT-25 (22 based) nipu bhai mcq 365], [nipu bhai mcq 374]*  
    (a) Bit-level striping with a dedicated parity disk  
    (b) Block-level striping with a dedicated parity disk  
    (c) Block-level striping with distributed parity disks  
    (d) Byte-level striping with a dedicated parity disk
+
+11. **Which RAID level provides fault tolerance and striping without parity?** *[nipu bhai mcq 374]*  
+   (a) RAID 0  
+   (b) RAID 1  
+   (c) RAID 5  
+   (d) RAID 6
