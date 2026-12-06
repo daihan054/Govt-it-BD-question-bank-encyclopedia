@@ -1,19 +1,288 @@
 <!-- TOC START -->
-**Table of Contents** — 5 subtopics · 51 questions
+**Table of Contents** — 8 subtopics · 208 questions
 
 | # | Subtopic | Questions |
 |---|---|---|
-| 1 | [Software Testing](#software-testing-20) | 20 |
-| 2 | [SDLC Models](#sdlc-models-16) | 16 |
-| 3 | [Software Design & Metrics](#software-design--metrics-10) | 10 |
-| 4 | [Design Patterns](#design-patterns-3) | 3 |
-| 5 | [Software Requirements Engineering](#software-requirements-engineering-2) | 2 |
+| 1 | [SDLC Models](#sdlc-models-42) | 42 |
+| 2 | [Software Testing](#software-testing-32) | 32 |
+| 3 | [Software Design & Metrics](#software-design--metrics-32) | 32 |
+| 4 | [Software Engineering Fundamentals](#software-engineering-fundamentals-29) | 29 |
+| 5 | [Cost Estimation & COCOMO](#cost-estimation--cocomo-29) | 29 |
+| 6 | [Software Requirements Engineering](#software-requirements-engineering-27) | 27 |
+| 7 | [Software Quality & Reliability](#software-quality--reliability-14) | 14 |
+| 8 | [Design Patterns](#design-patterns-3) | 3 |
 
 <!-- TOC END -->
 
 ---
 
-## Software Testing (20)
+## SDLC Models (42)
+
+1. **What is the major drawback of waterfall Model?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)]*  
+   (a) It is difficult to manage  
+   (b) It requires too many resources  
+   (c) It is inflexible and not suitable for changing requirements  
+   (d) It lacks proper documentation
+
+2. **How many steps in waterfall model?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 22 (ET: BIBM)]*  
+   (a) 5  
+   (b) 6  
+   (c) 7  
+   (d) 8
+
+3. **Which of the following is an appropriate category of system maintenance performed for the purpose of modifying the system to cope with changes in the software environment?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 113 (ET: N/A)]*  
+   a) Preventive maintenance  
+   b) Corrective maintenance  
+   c) Adaptive maintenance  
+   d) Perfective maintenance
+
+4. **Programmers being roughly out the logic they will use in the ________ stage of software SDLC.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 161 (ET: N/A)]*  
+   A) Design  
+   B) Development  
+   C) Implementation  
+   D) Testing
+
+5. **The process of making object code form one system work on another type of system is called ________.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 162 (ET: N/A)]*  
+   A) Porting  
+   B) Designing  
+   C) Developing  
+   D) Coding
+
+6. **________ is natural language statements that look like programming code.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 163 (ET: N/A)]*  
+   A) Source code  
+   B) Object code  
+   C) Pseudo code  
+   D) IPO chart
+
+7. **A branch office, location or other data processing centers, where a newly developed system is used under normal operating conditions for several months, to test it, is called:** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 173 (ET: N/A)]*  
+   a) Beta test data  
+   b) String test data  
+   c) Alpha test data  
+   d) System test data
+
+8. **Which of the following requires the most time in SDLC?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 206 (ET: AUST)], [Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 249 (ET: N/A)], [Combined(O-IT/ICT)-2019 nipu bhai mcq 395]*  
+   A) Requirement Analysis  
+   B) Testing  
+   C) Deployment  
+   D) Design
+
+9. **Program background, program functions and computing requirements are part of-** *[Probashi Kallyan Bank Programmer: 2019 compact it 212 (ET: AUST)]*  
+   A) decision box  
+   B) statement box  
+   C) operations detail  
+   D) none of these
+
+10. **Waterfall model phase in which system design is prepared and this system design helps is specifying system requirements and define overall system architecture is-** *[Probashi Kallyan Bank Programmer: 2019 compact it 214 (ET: AUST)]*  
+   A) planning  
+   B) modeling  
+   C) construction  
+   D) communication
+
+11. **Which of the following is not a Software Development Life Cycle Phase?** *[Probashi Kallyan Bank Programmer: 2019 compact it 214 (ET: AUST)], [PKB(progr)-2019 nipu bhai mcq 395]*  
+   A) Test Closure  
+   B) Coding  
+   C) Testing  
+   D) None of these
+
+12. **Method used in writing and design of a program is termed as-** *[Probashi Kallyan Bank Assistant Programmer: 2019 compact it 215 (ET: AUST)]*  
+   A) Bottom-up method  
+   B) top-down method  
+   C) split method  
+   D) None of these
+
+13. **Which of the following is a project scheduling method that can be applied to software development?** *[Probashi Kallyan Bank Assistant Programmer: 2019 compact it 216 (ET: AUST)]*  
+   A) PERT  
+   B) CPM  
+   C) Both A & B  
+   D) CMM
+
+14. **In which model prototype can be developed?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 248 (ET: N/A)]*  
+   A) Unified Process  
+   B) Waterfall Model  
+   C) Evolutionary-model  
+   D) All of the above
+
+15. **Which document records IT incidents and their resolutions?** *[Assistant Maintenance Engineer 28-11-2026]*  
+   A) Purchase requisition  
+   B) User manual  
+   C) Incident register  
+   D) Attendance sheet
+
+16. **Which maintenance activity is appropriate when a bank must comply with a new regulatory requirement?** *[Assistant Maintenance Engineer 28-11-2026]*  
+   A) Corrective  
+   B) Adaptive  
+   C) Perfective  
+   D) Preventive
+
+17. **Spiral Model was developed by** *[nipu bhai mcq 397]*  
+   (a) Bev Little wood  
+   (b) Berry Boehm  
+   (c) Roger Pressman  
+   (d) Victor Basili
+
+18. **Which model is most popular for student's small projects?** *[nipu bhai mcq 397]*  
+   (a) Waterfall model  
+   (b) Spiral model  
+   (c) Quick and fix model  
+   (d) Prototyping model
+
+19. **Which is not a software life cycle model?** *[nipu bhai mcq 397]*  
+   (a) Waterfall model  
+   (b) Spiral model  
+   (c) Prototyping model  
+   (d) Capability maturity model
+
+20. **Project risk factor is considered in** *[nipu bhai mcq 397]*  
+   (a) Waterfall model  
+   (b) Prototyping model  
+   (c) Spiral model  
+   (d) Iterative enhancement model
+
+21. **SDLC stands for** *[nipu bhai mcq 398]*  
+   (a) Software design life cycle  
+   (b) Software development life cycle  
+   (c) System development life cycle  
+   (d) System design life cycle
+
+22. **Build and fix model has** *[nipu bhai mcq 398]*  
+   (a) 3 phases  
+   (b) 2 phases  
+   (c) 1 phase  
+   (d) 4 phases
+
+23. **Waterfall model is not suitable for** *[nipu bhai mcq 398]*  
+   (a) Small projects  
+   (b) Accommodating change  
+   (c) complex projects  
+   (d) None of the above
+
+24. **RAD stands for** *[nipu bhai mcq 398]*  
+   (a) Rapid application development  
+   (b) Relative application development  
+   (c) Ready application development  
+   (d) Repeated application development
+
+25. **RAD model was proposed by** *[nipu bhai mcq 398]*  
+   (a) Lucent technologies  
+   (b) Motorola  
+   (c) IBM  
+   (d) Microsoft
+
+26. **If requirements are easily understandable and defined, which model is best suited?** *[nipu bhai mcq 398]*  
+   (a) Waterfall model  
+   (b) Prototyping model  
+   (c) Spiral model  
+   (d) None of the above
+
+27. **If requirements are frequently changing, which model is to be selected?** *[nipu bhai mcq 398]*  
+   (a) Waterfall model  
+   (b) Prototyping model  
+   (c) RAD model  
+   (d) Iterative enhancement model
+
+28. **If user participation is available, which model is to be chosen?** *[nipu bhai mcq 398]*  
+   (a) Waterfall model  
+   (b) Iterative enhancement model  
+   (c) Spiral model  
+   (d) RAD model
+
+29. **If limited user participation is available, which model is to be selected?** *[nipu bhai mcq 398]*  
+   (a) Waterfall model  
+   (b) Spiral model  
+   (c) Iterative enhancement model  
+   (d) Any of the above
+
+30. **If project is the enhancement of existing system, which model is best suited?** *[nipu bhai mcq 398]*  
+   (a) Waterfall model  
+   (b) Prototyping model  
+   (c) Iterative enhancement model  
+   (d) Spiral model
+
+31. **Which one is the most important feature of spiral model?** *[nipu bhai mcq 399]*  
+   (a) Quality management  
+   (b) Risk management  
+   (c) Performance management  
+   (d) Efficiency management
+
+32. **Most suitable model for new technology that is not well understood is** *[nipu bhai mcq 399]*  
+   (a) Waterfall mode  
+   (b) RAD model  
+   (c) Iterative enhancement model  
+   (d) Evolutionary development model
+
+33. **Statistically, the maximum percentage of errors belong to the following phase of SDLC** *[nipu bhai mcq 399]*  
+   (a) Coding  
+   (b) Design  
+   (c) Specifications  
+   (d) Installation and maintenance
+
+34. **Which phase is not available in software life cycle?** *[nipu bhai mcq 399]*  
+   (a) Coding  
+   (b) Testing  
+   (c) Maintenance  
+   (d) Abstraction
+
+35. **The development is supposed to proceed linearly through the phase in** *[nipu bhai mcq 399]*  
+   (a) Spiral model  
+   (b) Waterfall model  
+   (c) Prototyping model  
+   (d) None of the above
+
+36. **The outcome of construction phased can be treated as:** *[nipu bhai mcq 399]*  
+   (a) Product release  
+   (b) Beta release  
+   (c) Alpha release  
+   (d) All of the above
+
+37. **Which one of the following is not a software process model?** *[nipu bhai mcq 411]*  
+   (a) Linear sequential model  
+   (b) Prototyping model  
+   (c) The spiral model  
+   (d) COCOMO model
+
+38. **System Development Life-cycle has following stages:** *[nipu bhai mcq 412]*  
+   I. Requirement analysis
+   II. Coding
+   III. Design
+   IV. Testing
+   Which option describes the correct sequence of stages?
+
+   (a) III, I, IV, II  
+   (b) II, III, I, IV  
+   (c) I, III, II, IV  
+   (d) None of these
+
+39. **Problems with waterfall model are:** *[nipu bhai mcq 413]*  
+   1. Real projects rarely follow this model proposes.
+   2. It is often difficult for the customer.
+   3. Working model is available only in the end.
+   4. Developers are delayed unnecessarily.
+   Which of the following is true?
+
+   (a) 1 and 4 only  
+   (b) 2 and 3 only  
+   (c) 1, 2 and 3 only  
+   (d) 1, 2, 3 and 4
+
+40. **Water fall model for software development is** *[nipu bhai mcq 413]*  
+   (a) A top down approach  
+   (b) A bottom up approach  
+   (c) A sequential approach  
+   (d) A consequential approach
+
+41. **Which model is simplest model in Software Development?** *[nipu bhai mcq 415]*  
+   (a) Waterfall model  
+   (b) Prototyping  
+   (c) Iterative  
+   (d) None of these
+
+42. **For a data entry project for office staff who have never used computers before (user interface and user friendliness are extremely important), one will use** *[nipu bhai mcq 416]*  
+   (a) Spiral model  
+   (b) Component based model  
+   (c) Prototyping  
+   (d) Waterfall model
+
+## Software Testing (32)
 
 1. **Integration testing is the process of testing the _____ between two software units or modules.** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxii (ET: DU)]*  
    (a) Performance  
@@ -139,105 +408,91 @@
    C) Test Engineer  
    D) Designer
 
-## SDLC Models (16)
+21. **Software testing is** *[nipu bhai mcq 404]*  
+   (a) The process of demonstrating that errors are not present  
+   (b) The process of establishing confidence that a program does what it is supposed to do.  
+   (c) The process of executing a program to show it is working as per specifications.  
+   (d) The process of executing a program with the intent of finding errors.
 
-1. **What is the major drawback of waterfall Model?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)]*  
-   (a) It is difficult to manage  
-   (b) It requires too many resources  
-   (c) It is inflexible and not suitable for changing requirements  
-   (d) It lacks proper documentation
+22. **Software mistakes during coding are known as:** *[nipu bhai mcq 409]*  
+   (a) Failures  
+   (b) Defects  
+   (c) Bugs  
+   (d) Errors
 
-2. **How many steps in waterfall model?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 22 (ET: BIBM)]*  
+23. **Functional testing is known as:** *[nipu bhai mcq 409]*  
+   (a) Structural testing  
+   (b) Behavior testing  
+   (c) Regression testing  
+   (d) None of the above
+
+24. **Regression testing is primarily related to:** *[nipu bhai mcq 409]*  
+   (a) Functional testing  
+   (b) Data flow testing  
+   (c) Development testing  
+   (d) Maintenance testing
+
+25. **Match the following:** *[nipu bhai mcq 413]*  
+
+   | List-I | List-II |
+   |---|---|
+   | A. Unit test | 1. Requirements |
+   | B. System test | 2. Design |
+   | C. Validation test | 3. Code |
+   | D. Integration test | 4. System Engineering |
+
+   Which of the following is true?
+
+   (a) A-2, B-3, C-4, D-1  
+   (b) A-1, B-2, C-4, D-3  
+   (c) A-3, B-4, C-1, D-2  
+   (d) None of the above
+
+26. **Black Box testing is done** *[nipu bhai mcq 414]*  
+   (a) To show that software is operational at its interfaces i.e. input and output  
+   (b) To examine internal details of code  
+   (c) At client side  
+   (d) None of above
+
+27. **Which of the following is used for test data generation?** *[nipu bhai mcq 415]*  
+   (a) White Box  
+   (b) Black Box  
+   (c) Boundary-value analysis.  
+   (d) All of the above
+
+28. **Following is used to demonstrate that the new release of software still performs the old one did by rerunning the old tests:** *[nipu bhai mcq 416]*  
+   (a) Functional testing  
+   (b) Path testing  
+   (c) Stress testing  
+   (d) Regression testing
+
+29. **To carry out white box testing of a program, its flow chart representation is obtained as shown in the figure below:** *[nipu bhai mcq 416]*  
+   For basis path based testing of this program, its cyclomatic complexity is
+
    (a) 5  
-   (b) 6  
-   (c) 7  
-   (d) 8
+   (b) 4  
+   (c) 3  
+   (d) 2
 
-3. **Which of the following is an appropriate category of system maintenance performed for the purpose of modifying the system to cope with changes in the software environment?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 113 (ET: N/A)]*  
-   a) Preventive maintenance  
-   b) Corrective maintenance  
-   c) Adaptive maintenance  
-   d) Perfective maintenance
+30. **What is Software Testing?** *[nipu bhai mcq 418]*  
+   (a) Analyzing documentation  
+   (b) Writing code  
+   (c) Executing a system to identify bugs and errors  
+   (d) Compiling source code
 
-4. **Programmers being roughly out the logic they will use in the ________ stage of software SDLC.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 161 (ET: N/A)]*  
-   A) Design  
-   B) Development  
-   C) Implementation  
-   D) Testing
+31. **What is User Acceptance Testing (UAT)?** *[nipu bhai mcq 418]*  
+   (a) Debugging system errors  
+   (b) Running automated test execution  
+   (c) Validating business requirements with end-users  
+   (d) Testing system architecture
 
-5. **The process of making object code form one system work on another type of system is called ________.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 162 (ET: N/A)]*  
-   A) Porting  
-   B) Designing  
-   C) Developing  
-   D) Coding
+32. **Which of the following tools is primarily used for automating web application testing?** *[nipu bhai mcq 418]*  
+   (a) JMeter  
+   (b) SonarQube  
+   (c) Selenium  
+   (d) Bugzilla
 
-6. **________ is natural language statements that look like programming code.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 163 (ET: N/A)]*  
-   A) Source code  
-   B) Object code  
-   C) Pseudo code  
-   D) IPO chart
-
-7. **A branch office, location or other data processing centers, where a newly developed system is used under normal operating conditions for several months, to test it, is called:** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 173 (ET: N/A)]*  
-   a) Beta test data  
-   b) String test data  
-   c) Alpha test data  
-   d) System test data
-
-8. **Which of the following requires the most time in SDLC?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 206 (ET: AUST)], [Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 249 (ET: N/A)]*  
-   A) Requirement Analysis  
-   B) Testing  
-   C) Deployment  
-   D) Design
-
-9. **Program background, program functions and computing requirements are part of-** *[Probashi Kallyan Bank Programmer: 2019 compact it 212 (ET: AUST)]*  
-   A) decision box  
-   B) statement box  
-   C) operations detail  
-   D) none of these
-
-10. **Waterfall model phase in which system design is prepared and this system design helps is specifying system requirements and define overall system architecture is-** *[Probashi Kallyan Bank Programmer: 2019 compact it 214 (ET: AUST)]*  
-   A) planning  
-   B) modeling  
-   C) construction  
-   D) communication
-
-11. **Which of the following is not a Software Development Life Cycle Phase?** *[Probashi Kallyan Bank Programmer: 2019 compact it 214 (ET: AUST)]*  
-   A) Test Closure  
-   B) Coding  
-   C) Testing  
-   D) None of these
-
-12. **Method used in writing and design of a program is termed as-** *[Probashi Kallyan Bank Assistant Programmer: 2019 compact it 215 (ET: AUST)]*  
-   A) Bottom-up method  
-   B) top-down method  
-   C) split method  
-   D) None of these
-
-13. **Which of the following is a project scheduling method that can be applied to software development?** *[Probashi Kallyan Bank Assistant Programmer: 2019 compact it 216 (ET: AUST)]*  
-   A) PERT  
-   B) CPM  
-   C) Both A & B  
-   D) CMM
-
-14. **In which model prototype can be developed?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 248 (ET: N/A)]*  
-   A) Unified Process  
-   B) Waterfall Model  
-   C) Evolutionary-model  
-   D) All of the above
-
-15. **Which document records IT incidents and their resolutions?** *[Assistant Maintenance Engineer 28-11-2026]*  
-   A) Purchase requisition  
-   B) User manual  
-   C) Incident register  
-   D) Attendance sheet
-
-16. **Which maintenance activity is appropriate when a bank must comply with a new regulatory requirement?** *[Assistant Maintenance Engineer 28-11-2026]*  
-   A) Corrective  
-   B) Adaptive  
-   C) Perfective  
-   D) Preventive
-
-## Software Design & Metrics (10)
+## Software Design & Metrics (32)
 
 1. **In a class definition with 10 methods, to make the class maximally cohesive number ofconnections required among the methods are-** *[Combined Bank Officer (IT) 04.10.2024 compact it 14 (ET: BIBM)]*  
    (a) 90  
@@ -299,6 +554,764 @@
    (c) Use Case Diagram  
    (d) Activity Diagram
 
+11. **Which is not a product metric?** *[nipu bhai mcq 396]*  
+   (a) Size  
+   (b) Reliability  
+   (c) Productivity  
+   (d) Functionality
+
+12. **Which is NOT a process metric?** *[nipu bhai mcq 396]*  
+   (a) Productivity  
+   (b) Functionality  
+   (c) Quality  
+   (d) Efficiency
+
+13. **UML stands for** *[nipu bhai mcq 396]*  
+   (a) Uniform modeling language  
+   (b) Unified modeling language  
+   (c) Unit modeling language  
+   (d) Universal modeling language
+
+14. **The term module used during design phase refers to** *[nipu bhai mcq 397]*  
+   (a) Function  
+   (b) Procedure  
+   (c) Sub program  
+   (d) All of the above
+
+15. **The most desirable form of coupling is** *[nipu bhai mcq 403]*  
+   (a) Control  
+   (b) Data  
+   (c) Common  
+   (d) Content
+
+16. **The worst type of coupling is** *[nipu bhai mcq 403]*  
+   (a) Content  
+   (b) Common  
+   (c) External  
+   (d) Data coupling
+
+17. **The most desirable form of cohesion is** *[nipu bhai mcq 403]*  
+   (a) Logical cohesion  
+   (b) Procedural cohesion  
+   (c) Functional cohesion  
+   (d) Temporal cohesion
+
+18. **The worst type of cohesion is** *[nipu bhai mcq 404]*  
+   (a) Temporal cohesion  
+   (b) Coincidental cohesion  
+   (c) Logical cohesion  
+   (d) Sequential cohesion
+
+19. **Which one is not a strategy for design?** *[nipu bhai mcq 404]*  
+   (a) Bottom up design  
+   (b) Top down design  
+   (c) Embedded design  
+   (d) Hybrid design
+
+20. **The relationship of data elements in a module is called** *[nipu bhai mcq 410]*  
+   (a) Coupling  
+   (b) Cohesion  
+   (c) Modularity  
+   (d) None of the above
+
+21. **The extent to which different modules are dependent upon each other is called** *[nipu bhai mcq 410]*  
+   (a) Coupling  
+   (b) Cohesion  
+   (c) Modularity  
+   (d) Stability
+
+22. **The main objective of designing various modules of a software system is:** *[nipu bhai mcq 410]*  
+   (a) To decrease the cohesion and to increase the coupling.  
+   (b) To increase the cohesion and to decrease the coupling.  
+   (c) To increase the coupling only.  
+   (d) To increase the cohesion only.
+
+23. **In transform analysis, input portion is called:** *[nipu bhai mcq 411]*  
+   (a) Afferent branch  
+   (b) Efferent branch.  
+   (c) Central Transform  
+   (d) None of the above
+
+24. **Which type of coupling is least preferred?** *[nipu bhai mcq 412]*  
+   (a) Content coupling  
+   (b) Data coupling  
+   (c) Control coupling  
+   (d) Common coupling
+
+25. **Which of the following combination is preferred with respect to cohesion and coupling:** *[nipu bhai mcq 412]*  
+   (a) Low and low  
+   (b) Low and high  
+   (c) High and low  
+   (d) High and high
+
+26. **Difference between flow-chart and data-flow diagram is:** *[nipu bhai mcq 412]*  
+   (a) There is no difference.  
+   (b) Usage in high level design and low level design.  
+   (c) Control flow and data flow.  
+   (d) Used in application programs and system programs.
+
+27. **While designing the user interface, one should** *[nipu bhai mcq 414]*  
+   (a) Use as many short cuts as possible.  
+   (b) Use as many defaults as possible.  
+   (c) Use as many visual layouts as possible.  
+   (d) Reduce the demand on short-term memory.
+
+28. **The Warnier diagram enables analyst** *[nipu bhai mcq 415]*  
+   (a) To represent information hierarchy in a compact manner.  
+   (b) To further identify requirement.  
+   (c) To estimate the total cost involved.  
+   (d) None of the above
+
+29. **Top down design does not require** *[nipu bhai mcq 415]*  
+   (a) Step-wise refinement  
+   (b) Loop invariants  
+   (c) Flow charting  
+   (d) Modularity
+
+30. **Design phase will usually be** *[nipu bhai mcq 415]*  
+   (a) Top-down  
+   (b) Bottom-up  
+   (c) Random  
+   (d) Centre fringing
+
+31. **In a data flow diagram, the segment shown below is identified as having transaction flow characteristics, with p2 identified as the transaction center a first level architectural design of this segment will result in a set of process modules with an associated invocation sequence. The most appropriate architecture is** *[nipu bhai mcq 417]*  
+   (a) p1 invokes p2, p2 invokes either p3, or p4, or p5  
+   (b) p2 invokes p1, and then invokes p3, or p4, or p5  
+   (c) A new module Tc is defined to control the transaction flow. This module Tc first invokes p1 and then invokes p2. p2 in turn invokes p3, or p4, or p5  
+   (d) A new module Tc is defined to control the transaction flow. This module Tc invokes p2. p2 invokes p1, and then invokes p3, or p4, or p5
+
+32. **Consider the following structure chart diagram. The boxes have function names embedded in them, while the variables are indicated along the arcs. Given below are a set of statements relevant to the above diagram.** *[nipu bhai mcq 417]*  
+   I. F3 and F6 can be in the same module.
+   II. F4 and F6 can be in the same module.
+   III. A4 is both an output and a control variable.
+   IV. It is incorrect to pass A1 as data and use it as a control variable.
+   Which combination of these statements is TRUE?
+
+   (a) III and IV  
+   (b) I and IV  
+   (c) II and IV  
+   (d) I, II and IV
+
+## Software Engineering Fundamentals (29)
+
+1. **Software is** *[nipu bhai mcq 395]*  
+   (a) Superset of programs  
+   (b) Subset of programs  
+   (c) Set of programs  
+   (d) None of the above
+
+2. **Which is NOT the part of operating procedure manuals?** *[nipu bhai mcq 395]*  
+   (a) User manuals  
+   (b) Operational manuals  
+   (c) Documentation manuals  
+   (d) Installation manuals
+
+3. **Which is NOT a software characteristic?** *[nipu bhai mcq 395]*  
+   (a) Software does not wear out  
+   (b) Software is flexible  
+   (c) Software is not manufactured  
+   (d) Software is always correct
+
+4. **Product is** *[nipu bhai mcq 395]*  
+   (a) Deliverables  
+   (b) User expectations  
+   (c) Organization's effort in development  
+   (d) None of the above
+
+5. **To produce a good quality product, process should be** *[nipu bhai mcq 396]*  
+   (a) Complex  
+   (b) Efficient  
+   (c) Rigorous  
+   (d) None of the above
+
+6. **An independently deliverable piece of functionality providing access to its services through interface is called** *[nipu bhai mcq 396]*  
+   (a) Software measurement  
+   (b) Software composition  
+   (c) Software measure  
+   (d) Software component
+
+7. **Infrastructure software are covered under** *[nipu bhai mcq 396]*  
+   (a) Generic products  
+   (b) Customized products  
+   (c) Generic and Customized products  
+   (d) None of the above
+
+8. **Management of software development is dependent on** *[nipu bhai mcq 396]*  
+   (a) People  
+   (b) Product  
+   (c) Process  
+   (d) All of the above
+
+9. **During software development, which factor is most crucial?** *[nipu bhai mcq 396]*  
+   (a) People  
+   (b) Product  
+   (c) Process  
+   (d) Project
+
+10. **Program is** *[nipu bhai mcq 396]*  
+   (a) Subset of software  
+   (b) Super set of software  
+   (c) Software  
+   (d) None of the above
+
+11. **Milestones are used to** *[nipu bhai mcq 397]*  
+   (a) Know the cost of the project  
+   (b) know the status of the project  
+   (c) Know user expectations  
+   (d) None of the above
+
+12. **Software consists of** *[nipu bhai mcq 397]*  
+   (a) Set of instructions + operating system  
+   (b) Programs + documentation + operating + procedures  
+   (c) Programs + hardware manuals  
+   (d) Set of programs
+
+13. **Software engineering approach is used to achieve:** *[nipu bhai mcq 397]*  
+   (a) Better performance of hardware  
+   (b) Error free software  
+   (c) Reusable software  
+   (d) Quality software product
+
+14. **Concept of software engineering is applicable to** *[nipu bhai mcq 397]*  
+   (a) FORTRAN language only  
+   (b) Pascal language only  
+   (c) 'C' language only  
+   (d) All of the above
+
+15. **CASE Tool is** *[nipu bhai mcq 397]*  
+   (a) Computer Aided Software Engineering  
+   (b) Component Aided Software Engineering  
+   (c) Constructive Aided Software Engineering  
+   (d) Computer Analysis Software Engineering
+
+16. **Which of the following is a type of software?** *[nipu bhai mcq 398]*  
+   (a) System Software (b) Embedded Software (c) Application (d) All of the above
+
+   (a) System Software  
+   (b) Embedded Software  
+   (c) Application  
+   (d) All of the above
+
+17. **APIs stand for:** *[nipu bhai mcq 401]*  
+   (a) Application performance interfaces  
+   (b) Application programming interfaces  
+   (c) Application programming integration  
+   (d) Application performance integration
+
+18. **A system that does not interact with external environment is called** *[nipu bhai mcq 410]*  
+   (a) Closed system  
+   (b) Logical system  
+   (c) Open system  
+   (d) Hierarchal system
+
+19. **Data Mining can be used as ——— tool.** *[nipu bhai mcq 411]*  
+   (a) Software  
+   (b) Hardware  
+   (c) Research  
+   (d) Process
+
+20. **Software Risk estimation involves following two tasks:** *[nipu bhai mcq 412]*  
+   (a) Risk magnitude and risk impact  
+   (b) Risk probability and risk impact  
+   (c) Risk maintenance and risk impact  
+   (d) Risk development and risk impact
+
+21. **In clean room software engineering** *[nipu bhai mcq 414]*  
+   (a) Only eco-friendly hardware is used.  
+   (b) Only hired facilities are used for development.  
+   (c) Correctness of the code is verified before testing.  
+   (d) Implementation is done only after ensuring correctness.
+
+22. **In the light of software engineering software consists of:** *[nipu bhai mcq 414]*  
+   (a) Programs  
+   (b) Data  
+   (c) Documentation  
+   (d) All of these
+
+23. **Reverse engineering is the process which deals with:** *[nipu bhai mcq 415]*  
+   (a) Size measurement  
+   (b) Cost measurement  
+   (c) Design recovery  
+   (d) All of the above
+
+24. **Which one of these are not software maintenance activity?** *[nipu bhai mcq 415]*  
+   (a) Error correction  
+   (b) Adaptation  
+   (c) Implementation of Enhancement  
+   (d) Establishing scope
+
+25. **Software engineering primarily aims on** *[nipu bhai mcq 415]*  
+   (a) Reliable software  
+   (b) Cost effective software  
+   (c) Reliable and cost effective software  
+   (d) None of the above
+
+26. **Applications-software** *[nipu bhai mcq 415]*  
+   (a) Is used to control the operating system.  
+   (b) Includes programs designed to help programmers.  
+   (c) Performs a specific task for computer users.  
+   (d) All of the above
+
+27. **The cost of the network is usually determined by** *[nipu bhai mcq 416]*  
+   (a) Time complexity  
+   (b) Switching complexity  
+   (c) Circuit complexity  
+   (d) None of these
+
+28. **Emergency fixes known as patches are result of** *[nipu bhai mcq 416]*  
+   (a) Adaptive maintenance  
+   (b) Perfective maintenance  
+   (c) Corrective maintenance  
+   (d) None of the above
+
+29. **Design recovery from source code is done during** *[nipu bhai mcq 416]*  
+   (a) Reverse engineering  
+   (b) Re-engineering  
+   (c) Reuse  
+   (d) All of the above
+
+## Cost Estimation & COCOMO (29)
+
+1. **Effort is measured in terms of:** *[nipu bhai mcq 396]*  
+   (a) Person-months  
+   (b) Rupees  
+   (c) Persons  
+   (d) Months
+
+2. **After the finalization of SRS, we may like to estimate** *[nipu bhai mcq 401]*  
+   (a) Size  
+   (b) Cost  
+   (c) Development time  
+   (d) All of the above
+
+3. **Which one is not a size measure for software?** *[nipu bhai mcq 401]*  
+   (a) LOC  
+   (b) Function Count  
+   (c) Cyclomatic Complexity  
+   (d) Halstead's program length
+
+4. **Function count method was developed by** *[nipu bhai mcq 402]*  
+   (a) B. Beizer  
+   (b) B. Boehm  
+   (c) M. Halstead  
+   (d) Alan Albrecht
+
+5. **Function point analysis (FPA) method decomposes the system into functional units. The total numbers of functional units are** *[nipu bhai mcq 402]*  
+   (a) 2  
+   (b) 5  
+   (c) 4  
+   (d) 1
+
+6. **COCOMO was developed initially by** *[nipu bhai mcq 402]*  
+   (a) B.W. Bohem  
+   (b) Gregg Rothermal  
+   (c) B.Beizer  
+   (d) Rajiv Gupta
+
+7. **A COCOMO model is** *[nipu bhai mcq 402]*  
+   (a) Common Cost estimation model  
+   (b) Constructive cost Estimation model  
+   (c) Complete cost estimation model  
+   (d) Comprehensive Cost estimation model
+
+8. **Estimation of software development effort for organic software is COCOMO is** *[nipu bhai mcq 402]*  
+   (a) E = 2.4(KLOC)^1.05 PM  
+   (b) E = 3.4(KLOC)^1.06 PM  
+   (c) E = 2.0(KLOC)^1.05 PM  
+   (d) E = 2.4(KLOC)^1.07 PM
+
+9. **Estimation of size for a project is dependent on** *[nipu bhai mcq 402]*  
+   (a) Cost  
+   (b) Schedule  
+   (c) Time  
+   (d) None of the above
+
+10. **In function point analysis, number of complexity adjustment factor is** *[nipu bhai mcq 402]*  
+   (a) 10  
+   (b) 14  
+   (c) 20  
+   (d) 12
+
+11. **COCOMO-II estimation model is based on** *[nipu bhai mcq 402]*  
+   (a) Complex approach  
+   (b) Algorithm approach  
+   (c) Bottom up approach  
+   (d) Top down approach
+
+12. **Cost estimation for a project may include** *[nipu bhai mcq 402]*  
+   (a) Software Cost  
+   (b) Hardware Cost  
+   (c) Personnel Costs  
+   (d) All of the above
+
+13. **In COCOMO model, if project size is typically 2-50 KLOC, then which mode is to be selected?** *[nipu bhai mcq 403]*  
+   (a) Organic  
+   (b) Semidetached  
+   (c) Embedded  
+   (d) None of the above
+
+14. **COCOMO-II was developed at** *[nipu bhai mcq 403]*  
+   (a) University of Maryland  
+   (b) University of Southern California  
+   (c) IBM  
+   (d) AT and T Bell labs
+
+15. **Which one is not a Category of COCOMO-II?** *[nipu bhai mcq 403]*  
+   (a) End User Programming  
+   (b) Infrastructure Sector  
+   (c) Requirement Sector  
+   (d) System Integration
+
+16. **Which one is not infrastructure software?** *[nipu bhai mcq 403]*  
+   (a) Operating system  
+   (b) Database management system  
+   (c) Compilers  
+   (d) Result management system
+
+17. **How many stages are in COCOMO-11?** *[nipu bhai mcq 403]*  
+   (a) 2  
+   (b) 3  
+   (c) 4  
+   (d) 5
+
+18. **Which one is not a stage of COCOMO-11?** *[nipu bhai mcq 403]*  
+   (a) Application Composition estimation model  
+   (b) Early design estimation model  
+   (c) Post architecture estimation model  
+   (d) Comprehensive cost estimation model
+
+19. **Three essential components of a software project plan are:** *[nipu bhai mcq 411]*  
+   (a) Team structure, Quality assurance plans, Cost estimation.  
+   (b) Cost estimation, Time estimation, Quality assurance plan.  
+   (c) Cost estimation, Time estimation, Personnel estimation.  
+   (d) Cost estimation, Personnel estimation, Team structure.
+
+20. **The Function Point (FP) metric is:** *[nipu bhai mcq 411]*  
+   (a) Calculated from user requirements  
+   (b) Calculated from lines of code  
+   (c) Calculated from software's complexity assessment  
+   (d) None of the above
+
+21. **Which one is measure of software complexity?** *[nipu bhai mcq 412]*  
+   (a) Number of lines of code (LOC)  
+   (b) Number of man years  
+   (c) Number of function points (FP)  
+   (d) All of the above
+
+22. **Function point metric of a software also depends on the:** *[nipu bhai mcq 412]*  
+   (a) Number of function needed.  
+   (b) Number of final users of the software.  
+   (c) Number of external inputs and outputs.  
+   (d) Time required for one set of output from a set of input data.
+
+23. **COCOMO model is used for:** *[nipu bhai mcq 413]*  
+   (a) Product quality estimation  
+   (b) Product complexity estimation  
+   (c) Product cost estimation  
+   (d) All of the above
+
+24. **In software development, value adjustment factors include the following among others** *[nipu bhai mcq 414]*  
+   (a) The criticality of the performance and reusability of the code.  
+   (b) Number of lines of code in the software.  
+   (c) Number of technical manpower and hardware costs.  
+   (d) Time period available and the level of user friendliness.
+
+25. **In software cost estimation, base estimation is related to:** *[nipu bhai mcq 414]*  
+   (a) Cost of similar projects already completed.  
+   (b) Cost of the base model of the present project.  
+   (c) Cost of the project with the base minimum profit.  
+   (d) Cost of the project under ideal situations.
+
+26. **Recorded software attributes can be used in the following endeavors:** *[nipu bhai mcq 414]*  
+   (i) Cost and schedule estimates.
+   (ii) Software product reliability predictions.
+   (iii) Managing the development process.
+   (iv) No where
+
+   (a) (i), (ii) and (iv)  
+   (b) (ii), (iii) and (iv)  
+   (c) (i), (ii) and (iii)  
+   (d) (i), (ii), (iii) and (iv)
+
+27. **The COCOMO model was introduced in the book title "Software Engineering Economics" authorised by** *[nipu bhai mcq 415]*  
+   (a) Abraham Silberschatz  
+   (b) Barry Boehm  
+   (c) C. J. Date  
+   (d) D.E. Knuth
+
+28. **McCabe's cyclomatic metric V(G) of a graph G with n vertices, e edges and p connected component is** *[nipu bhai mcq 416]*  
+   (a) e  
+   (b) n  
+   (c) e – n + p  
+   (d) e – n + 2p
+
+29. **Software measurement is useful to** *[nipu bhai mcq 418]*  
+   (a) indicate quality of the product  
+   (b) track progress  
+   (c) form a baseline for estimation and prediction  
+   (d) all of the above.
+
+## Software Requirements Engineering (27)
+
+1. **If every requirement can be checked by a cost-effective process, then software requirement specification (SRS) is called-** *[Combined Bank Officer (IT) 04.10.2024 compact it 14 (ET: BIBM)]*  
+   (a) Complete  
+   (b) Traceable  
+   (c) Verifiable  
+   (d) Modifiable
+
+2. **Which one is an example of non-functional properties of a software system?** *[BPSC AP/AME 29-10-2026]*  
+   ক) Coding  
+   খ) Debug  
+   গ) Security  
+   ঘ) Proto
+
+3. **Which one is not a step of requirement engineering?** *[nipu bhai mcq 399]*  
+   (a) Requirements elicitation  
+   (b) Requirements analysis  
+   (c) Requirements design  
+   (d) Requirements documentation
+
+4. **Requirements elicitation means-** *[nipu bhai mcq 400]*  
+   (a) Gathering of requirements.  
+   (b) Capturing of requirements  
+   (c) Understanding of requirements  
+   (d) All of the above
+
+5. **SRS stands for** *[nipu bhai mcq 400]*  
+   (a) Software requirements specification  
+   (b) System requirements specification  
+   (c) Systematic requirements specifications  
+   (d) None of the above
+
+6. **SRS document is for** *[nipu bhai mcq 400]*  
+   (a) "What" of a system?  
+   (b) How to design the system?  
+   (c) Costing and scheduling of a system  
+   (d) System's requirement
+
+7. **Requirements review process is carried out to** *[nipu bhai mcq 400]*  
+   (a) Spend time in requirements gathering  
+   (b) Improve the quality of SRS  
+   (c) Document the requirements  
+   (d) None of the above
+
+8. **Which one of the statements is not correct during requirements engineering?** *[nipu bhai mcq 400]*  
+   (a) Requirements are difficult to uncover  
+   (b) Requirements are subject to change  
+   (c) Requirements should be consistent  
+   (d) Requirements are always precisely known
+
+9. **Which one is not a type of requirements?** *[nipu bhai mcq 400]*  
+   (a) Known requirements  
+   (b) Unknown requirements  
+   (c) Undreamt requirements  
+   (d) Complex requirements
+
+10. **Which one is not a requirements elicitation technique?** *[nipu bhai mcq 400]*  
+   (a) Interviews  
+   (b) The use case approach  
+   (c) FAST  
+   (d) Data flow diagram
+
+11. **FAST stands for** *[nipu bhai mcq 400]*  
+   (a) Functional Application Specification Technique  
+   (b) Fast Application Specification Technique  
+   (c) Facilitated Application Specification Technique  
+   (d) None of the above
+
+12. **QFD in requirement engineering stands for** *[nipu bhai mcq 400]*  
+   (a) Quality function design  
+   (b) Quality factor design  
+   (c) Quality function development  
+   (d) Quality function deployment
+
+13. **Which is not a type of requirements under quality function deployment?** *[nipu bhai mcq 400]*  
+   (a) Normal requirements  
+   (b) Abnormal requirements  
+   (c) Expected requirements  
+   (d) Exciting requirements
+
+14. **Use case approach was developed by** *[nipu bhai mcq 400]*  
+   (a) I. Jacobson and others  
+   (b) J.D. Musa and others  
+   (c) B. Little wood  
+   (d) None of the above
+
+15. **Context diagram explains** *[nipu bhai mcq 401]*  
+   (a) The overview of the system  
+   (b) The internal view of the system  
+   (c) The entities of the system  
+   (d) None of the above
+
+16. **DFD stands for** *[nipu bhai mcq 401]*  
+   (a) Data Flow design  
+   (b) Descriptive functional design  
+   (c) Data flow diagram  
+   (d) None of the above
+
+17. **ERD stands for** *[nipu bhai mcq 401]*  
+   (a) Entity relationship diagram  
+   (b) Exit related diagram  
+   (c) Entity relationship design  
+   (d) Exit related design
+
+18. **Which is not a characteristic of a good SRS?** *[nipu bhai mcq 401]*  
+   (a) Correct  
+   (b) Complete  
+   (c) Consistent  
+   (d) Brief
+
+19. **Outcome of requirements specification phase is** *[nipu bhai mcq 401]*  
+   (a) Design Document  
+   (b) SRS Document  
+   (c) Test Document  
+   (d) None of the above
+
+20. **The basic concepts of ER model are:** *[nipu bhai mcq 401]*  
+   (a) Entity and relationship  
+   (b) Relationships and keys  
+   (c) Entity, effects and relationship.  
+   (d) Entity, relationship and attribute
+
+21. **The DFD depicts** *[nipu bhai mcq 401]*  
+   (a) Flow of data  
+   (b) Flow of control  
+   (c) Both (a) and (b)  
+   (d) None of the above
+
+22. **Product features are related to:** *[nipu bhai mcq 401]*  
+   (a) Functional requirements  
+   (b) Non-functional requirements  
+   (c) Interface requirement  
+   (d) None of the above
+
+23. **IEEE standard for SRS is:** *[nipu bhai mcq 401]*  
+   (a) IEEE Standard 837-1998  
+   (b) IEEE Standard 830-1998  
+   (c) IEEE Standard 832-1998  
+   (d) IEEE Standard 839-1998
+
+24. **Which one is not a functional requirement?** *[nipu bhai mcq 401]*  
+   (a) Efficiency  
+   (b) Reliability  
+   (c) Product features  
+   (d) Stability
+
+25. **Prototyping is used to** *[nipu bhai mcq 415]*  
+   (a) Test the software as an end product.  
+   (b) Expand design details  
+   (c) Refine and establish requirements gathering  
+   (d) None of the above
+
+26. **The system specification is the first deliverable in the computer system engineering process which does not include** *[nipu bhai mcq 415]*  
+   (a) Functional Description  
+   (b) Cost  
+   (c) Schedule  
+   (d) Technical Analysis
+
+27. **An SRS** *[nipu bhai mcq 416]*  
+   (a) Establishes the basis for agreement between client and the supplier.  
+   (b) Provides a reference for validation of the final product.  
+   (c) is a prerequisite to high quality software.  
+   (d) All of the above
+
+## Software Quality & Reliability (14)
+
+1. **Which one is a quality attribute?** *[nipu bhai mcq 401]*  
+   (a) Reliability  
+   (b) Availability  
+   (c) Security  
+   (d) All of the above
+
+2. **Which one is not a phase of "bath tub curve" of hardware reliability** *[nipu bhai mcq 410]*  
+   (a) Burn-in  
+   (b) Useful life  
+   (c) Wear-out  
+   (d) Test-out
+
+3. **Software reliability is** *[nipu bhai mcq 410]*  
+   (a) The probability of failure free operation of a program for a specified time in a specified environment.  
+   (b) The probability of failure of a program for a specified time in a specified environment  
+   (c) The probability of success of a program for a specified time in any environment  
+   (d) None of the above
+
+4. **Fault is** *[nipu bhai mcq 410]*  
+   (a) Defect in the program  
+   (b) Mistake in the program.  
+   (c) Error in the program  
+   (d) All of the above
+
+5. **One fault may lead to** *[nipu bhai mcq 410]*  
+   (a) One failure  
+   (b) Two failures  
+   (c) Many failures  
+   (d) All of the above
+
+6. **Which 'time' unit is not used in reliability studies?** *[nipu bhai mcq 410]*  
+   (a) Execution time  
+   (b) Machine time  
+   (c) Clock time  
+   (d) Calendar time
+
+7. **Failure occurrences can be represented as** *[nipu bhai mcq 410]*  
+   (a) Time to failure  
+   (b) Time interval between failures  
+   (c) Failures experienced in a time interval  
+   (d) All of the above
+
+8. **Reliability of software is dependent on:** *[nipu bhai mcq 411]*  
+   (a) Number of errors present in software  
+   (b) Documentation  
+   (c) Testing suites  
+   (d) Development Processes
+
+9. **The capability maturity model (CMM) defines 5 levels:** *[nipu bhai mcq 411]*  
+
+   | List-I | List-II |
+   |---|---|
+   | A. Level 1 | 1. Managed |
+   | B. Level 2 | 2. Defined |
+   | C. Level 3 | 3. Repeatable |
+   | D. Level 4 | 4. Initial |
+   | E. Level 5 | 5. Optimized |
+
+   Correct matching is:
+
+   (a) A-1, B-2, C-3, D-4, E-5  
+   (b) A-4, B-3, C-2, D-1, E-5  
+   (c) A-5, B-1, C-2, D-3, E-4  
+   (d) A-5, B-2, C-1, D-3, E-4
+
+10. **Reliability of software is directly dependent on:** *[nipu bhai mcq 412]*  
+   (a) Quality of the design  
+   (b) Number of errors present  
+   (c) Software engineer's experience  
+   (d) User requirement
+
+11. **Software Quality Assurance (SQA) encompasses:** *[nipu bhai mcq 413]*  
+   (a) Verification  
+   (b) Validation  
+   (c) Both verification and validation  
+   (d) None of the above
+
+12. **Which level is called as "Defined" in capability maturity model?** *[nipu bhai mcq 413]*  
+   (a) Level 0  
+   (b) Level 3  
+   (c) Level 4  
+   (d) Level 1
+
+13. **Capability Maturity Model is meant for:** *[nipu bhai mcq 414]*  
+   (a) Product  
+   (b) Process  
+   (c) Product and Process  
+   (d) None of the above
+
+14. **Which one of the following ISO standard is used for software process?** *[nipu bhai mcq 414]*  
+   (a) ISO 9000  
+   (b) ISO 9001  
+   (c) ISO 9003  
+   (d) ISO 9000-3
+
 ## Design Patterns (3)
 
 1. **Design pattern for hierarchical structure is ______** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 26 (ET: BIBM)]*  
@@ -318,17 +1331,3 @@
    B) Queue  
    C) Factory  
    D) All of above
-
-## Software Requirements Engineering (2)
-
-1. **If every requirement can be checked by a cost-effective process, then software requirement specification (SRS) is called-** *[Combined Bank Officer (IT) 04.10.2024 compact it 14 (ET: BIBM)]*  
-   (a) Complete  
-   (b) Traceable  
-   (c) Verifiable  
-   (d) Modifiable
-
-2. **Which one is an example of non-functional properties of a software system?** *[BPSC AP/AME 29-10-2026]*  
-   ক) Coding  
-   খ) Debug  
-   গ) Security  
-   ঘ) Proto

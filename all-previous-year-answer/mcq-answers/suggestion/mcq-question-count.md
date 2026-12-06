@@ -1,11 +1,11 @@
 # MCQ Question Count (Last 16 Years)
 
 Category and subcategory wise question count from every mcq paper in the [`mcq/`](../) folder.
-Sorted by count, highest first. Total **4856** questions.
+Sorted by count, highest first. Total **5013** questions.
 
 ## IT questions
 
-Total: **3334** questions.
+Total: **3491** questions.
 
 | Category | Subcategory | Questions |
 |---|---|---|
@@ -99,6 +99,15 @@ Total: **3334** questions.
 | | Constructors & Destructors | 24 |
 | | Encapsulation & Access Modifiers | 16 |
 | | Exception Handling | 15 |
+| **Software Engineering** | **— all subcategories —** | **208** |
+| | SDLC Models | 42 |
+| | Software Testing | 32 |
+| | Software Design & Metrics | 32 |
+| | Software Engineering Fundamentals | 29 |
+| | Cost Estimation & COCOMO | 29 |
+| | Software Requirements Engineering | 27 |
+| | Software Quality & Reliability | 14 |
+| | Design Patterns | 3 |
 | **Computer Fundamentals** | **— all subcategories —** | **192** |
 | | Hardware Components & Peripherals | 83 |
 | | Software Types & Classification | 40 |
@@ -136,12 +145,6 @@ Total: **3334** questions.
 | | Full Stack & Web Servers | 5 |
 | | HTTP & Status Codes | 5 |
 | | CSS & Styling | 1 |
-| **Software Engineering** | **— all subcategories —** | **51** |
-| | Software Testing | 20 |
-| | SDLC Models | 16 |
-| | Software Design & Metrics | 10 |
-| | Design Patterns | 3 |
-| | Software Requirements Engineering | 2 |
 | **Mechanical Engineering** | **— all subcategories —** | **38** |
 | | Engineering Mechanics & Strength of Materials | 10 |
 | | Thermodynamics & Heat Transfer | 10 |
