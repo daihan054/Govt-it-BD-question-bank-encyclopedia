@@ -1,21 +1,21 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 133 questions
+**Table of Contents** — 7 subtopics · 222 questions
 
 | # | Subtopic | Questions |
 |---|---|---|
-| 1 | [Java Programming](#java-programming-50) | 50 |
-| 2 | [OOP Concepts & Principles](#oop-concepts--principles-23) | 23 |
-| 3 | [Polymorphism & Overloading](#polymorphism--overloading-18) | 18 |
-| 4 | [Constructors & Destructors](#constructors--destructors-12) | 12 |
-| 5 | [Exception Handling](#exception-handling-12) | 12 |
-| 6 | [Encapsulation & Access Modifiers](#encapsulation--access-modifiers-10) | 10 |
-| 7 | [Inheritance](#inheritance-8) | 8 |
+| 1 | [Java Programming](#java-programming-75) | 75 |
+| 2 | [OOP Concepts & Principles](#oop-concepts--principles-39) | 39 |
+| 3 | [Polymorphism & Overloading](#polymorphism--overloading-34) | 34 |
+| 4 | [Inheritance](#inheritance-23) | 23 |
+| 5 | [Constructors & Destructors](#constructors--destructors-21) | 21 |
+| 6 | [Exception Handling](#exception-handling-15) | 15 |
+| 7 | [Encapsulation & Access Modifiers](#encapsulation--access-modifiers-15) | 15 |
 
 <!-- TOC END -->
 
 ---
 
-## Java Programming (50)
+## Java Programming (75)
 
 1. **Which of the following statements about abstract classes and interfaces in Java is correct?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 7 (ET: BIBM)]*  
    a) An abstract class can implement multiple interfaces.  
@@ -303,7 +303,7 @@
    answer: C — -8  
    explanation: Math.floor rounds down towards negative infinity, so -7.4 becomes -8.0.
 
-27. **Which of the following is not an operator in Java?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 208 (ET: AUST)]*  
+27. **Which of the following is not an operator in Java?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 208 (ET: AUST)], [Combined(O-IT/ICT)-2019 nipu bhai mcq 313]*  
    A) instanceof  
    B) sizeof  
    C) new  
@@ -375,7 +375,7 @@
    answer: B — str1.equalsIgnoreCase(str2)  
    explanation: Content must be compared with a method, not ==, which only tests whether both refer to the same object; equals() is the case-sensitive form.
 
-35. **Which of these data types is used by operating system to manage the Recursion in Java?** *[Combined Bank Senior Officer (IT) 2018 compact it 220 (ET: DU)]*  
+35. **Which of these data types is used by operating system to manage the Recursion in Java?** *[Combined Bank Senior Officer (IT) 2018 compact it 220 (ET: DU)], [Combined(SO-IT/ICT)-2018 nipu bhai mcq 314]*  
    A) Array  
    B) Stack  
    C) Queue  
@@ -393,7 +393,7 @@
    answer: C — A package can be renamed without renaming the directory, in which the classes are stored  
    explanation: Java maps package names onto directory names, so renaming the package means renaming the folder too.
 
-37. **Multiple inheritances in Java can be implemented using which of the following?** *[Combined Bank Senior Officer (IT) 2018 compact it 220 (ET: DU)]*  
+37. **Multiple inheritances in Java can be implemented using which of the following?** *[Combined Bank Senior Officer (IT) 2018 compact it 220 (ET: DU)], [Combined(SO-IT/ICT)-2018 nipu bhai mcq 314]*  
    A) Interfaces  
    B) Multithreading  
    C) Protected methods  
@@ -429,7 +429,7 @@
    answer: D — None  
    explanation: Objects are created with new, which is not among the options.
 
-41. **Which of the keywords can be used in a subclass to call the constructor of superclass?** *[Combined 3 Bank Assistant Programmer 2018 compact it 230 (ET: N/A)]*  
+41. **Which of the keywords can be used in a subclass to call the constructor of superclass?** *[Combined 3 Bank Assistant Programmer 2018 compact it 230 (ET: N/A)], [Combined(AP)-2018 nipu bhai mcq 315]*  
    A) Extent  
    B) Extends  
    C) Super  
@@ -513,7 +513,212 @@
    (c) allocate  
    (d) arr
 
-## OOP Concepts & Principles (23)
+51. **Which keyword is used to include classes from another package?** *[Com. Bank(Ofc. IT)-2026 nipu bhai mcq 295], [Com. Bank(Ofc. IT)-2026 nipu bhai mcq 313]*  
+   (a) include  
+   (b) import  
+   (c) using  
+   (d) package
+
+   answer: b — import
+
+52. **Which Java keyword is used to allocate memory and create a new object?** *[Com. Bank(Ofc. IT)-2026 nipu bhai mcq 295], [Com. Bank(Ofc. IT)-2026 nipu bhai mcq 313]*  
+   (a) class  
+   (b) new  
+   (c) delete  
+   (d) malloc
+
+   answer: b — new
+
+53. **In Java, which operator is used to create an object ---** *[ICB(AP)-2017 nipu bhai mcq 295], [ICB(AP)-2017 nipu bhai mcq 298]*  
+   (a) class  
+   (b) new  
+   (c) print  
+   (d) None of the above
+
+   answer: b — new  
+   explanation: java creating a object like: Class_Name object_Name = new Class_Name() — class: Fruit ⇒ object: apple, banana, orange. So, a class is a template for objects, and an object is an instance of a class. A class in Java can contain: Fields, Methods, Constructors, Blocks, Nested class and interface.
+
+54. **Which of the following is a valid declaration to create an object of class Box?** *[Com(AP)- 2019 nipu bhai mcq 295]*  
+   (a) Box obj = new Box();  
+   (b) Box obj =new Box;  
+   (c) obj = new Box();  
+   (d) new Box obi;
+
+   answer: a — Box obj = new Box();
+
+55. **The number of values a function can return at a time?** *[NPCBL-Software-23 nipu bhai mcq 297]*  
+   (a) 1  
+   (b) 2  
+   (c) 0  
+   (d) more than 2
+
+   answer: a — 1
+
+56. **Which of the following is an incorrect statement about packages?** *[Combined(SO-IT/ICT)-2019 nipu bhai mcq 297], [Combined(SO-IT/ICT)-2018 nipu bhai mcq 314]*  
+   (a) Package defines a namespace in which classes are stored  
+   (b) A package can contain other packages within  
+   (c) Java uses file system directories to store packages  
+   (d) A package can be renamed without renaming the directory, in which the classes are stored
+
+   answer: d — A package can be renamed without renaming the directory, in which the classes are stored
+
+57. **Which of the following format is a correct format for declaration of function?** *[Combined(AP)-2019 nipu bhai mcq 298], [Combined(AP)-2018 nipu bhai mcq 316]*  
+   (a) return-type function-name(argument type);  
+   (b) return-type function-name(argument type){}  
+   (c) return-type (argument type) function-name;  
+   (d) return-type {} function-name
+
+   answer: a — return-type function-name(argument type);
+
+58. **Which of the following is a feature of Java?** *[nipu bhai mcq 298]*  
+   (a) Platform dependent  
+   (b) Simple  
+   (c) Hardware dependent  
+   (d) Low security
+
+   answer: b — Simple
+
+59. **Java is called platform independent because of:** *[nipu bhai mcq 298]*  
+   (a) Compiler  
+   (b) Interpreter  
+   (c) JVM (Java Virtual Machine)  
+   (d) Operating System
+
+   answer: c — JVM (Java Virtual Machine)
+
+60. **Java source code is compiled into:** *[nipu bhai mcq 298]*  
+   (a) Machine code  
+   (b) Bytecode  
+   (c) Assembly code  
+   (d) Object code
+
+   answer: b — Bytecode
+
+61. **Which feature of Java allows multiple tasks to run simultaneously?** *[nipu bhai mcq 298]*  
+   (a) Secure  
+   (b) Robust  
+   (c) Multithreaded  
+   (d) Portable
+
+   answer: c — Multithreaded
+
+62. **Which Java feature allows programs to run on different machines without modification?** *[nipu bhai mcq 298]*  
+   (a) Simple  
+   (b) Dynamic  
+   (c) Platform Independent  
+   (d) Distributed
+
+   answer: c — Platform Independent
+
+63. **Which keyword is used to create an object in Java?** *[nipu bhai mcq 298]*  
+   (a) class  
+   (b) object  
+   (c) new  
+   (d) create
+
+   answer: c — new
+
+64. **In Java, which operator is used to create an object** *[PKB(AP)-2019 nipu bhai mcq 311], [PKB(AP)-2019 nipu bhai mcq 314]*  
+   (a) class  
+   (b) scanf  
+   (c) print  
+   (d) None of these
+
+   answer: d — None of these
+
+65. **Find the output of following Java code line:** *[Combined(O-IT/ICT)-2019 nipu bhai mcq 313]*  
+   ```java
+   System.out.println(math.floor(-7.4)
+   ```
+
+   (a) -7  
+   (b) -7.4  
+   (c) -8  
+   (d) -7.2
+
+   answer: c — -8
+
+66. **What type of reference should be used in vector arithmetic in C++?** *[Combined(SO-IT/ICT)-2018 nipu bhai mcq 314]*  
+   (a) Dynamic  
+   (b) const  
+   (c) a and b  
+   (d) none of the mentioned
+
+   answer: b — const
+
+67. **Which component is used to compile, Debug and execute java program?** *[Combined(SO-IT/ICT)-2018 nipu bhai mcq 315]*  
+   (a) JVM  
+   (b) JDK  
+   (c) JIT  
+   (d) JRE
+
+   answer: b — JDK
+
+68. **Source code is a(an) ----------------** *[Combined(SO-IT/ICT)-2018 nipu bhai mcq 315]*  
+   (a) Program  
+   (b) List of commands  
+   (c) Source of variables  
+   (d) Explanation of the algorithm
+
+   answer: a — Program
+
+69. **Multi Threaded programs are ----------------** *[Combined(AP)-2018 nipu bhai mcq 315]*  
+   (a) Lesser prone to deadlocks  
+   (b) more porn to deadlocks  
+   (c) not at all prone to deadlock  
+   (d) always results in deadlocks
+
+   answer: b — more porn to deadlocks
+
+70. **Which of the following is a valid declaration of class Box?** *[Combined(AP)-2018 nipu bhai mcq 315]*  
+   (a) Box obj = new Box();  
+   (b) Box obj =new Box;  
+   (c) obj = new Box();  
+   (d) new Box obi;
+
+   answer: a — Box obj = new Box();
+
+71. **The value 9.87 to 10 when use?** *[BB(AP)2016 nipu bhai mcq 316]*  
+   (a) floor ()  
+   (b) ceil()  
+   (c) both  
+   (d) None
+
+   answer: b — ceil()
+
+72. **Which keyword refers to the current object?** *[nipu bhai mcq 317]*  
+   (a) super  
+   (b) static  
+   (c) this  
+   (d) final
+
+   answer: c — this
+
+73. **Which keyword is used to create an object in Java?** *[nipu bhai mcq 317]*  
+   (a) class  
+   (b) new  
+   (c) object  
+   (d) create
+
+   answer: b — new
+
+74. **Which of the following cannot be declared static?** *[nipu bhai mcq 317]*  
+   (a) Method  
+   (b) Variable  
+   (c) Constructor  
+   (d) Block
+
+   answer: c — Constructor
+
+75. **Which method is used to compare two objects for equality?** *[nipu bhai mcq 318]*  
+   (a) compare()  
+   (b) equals()  
+   (c) hashCode()  
+   (d) toString()
+
+   answer: b — equals()
+
+## OOP Concepts & Principles (39)
 
 1. **Which of the following is not property of the Object Oriented Programming Concept?** *[NPCBL Executive Trainee (Software) 2023 compact it 38 (ET: N/A)]*  
    a) Encapsulation  
@@ -542,7 +747,7 @@
    answer: a — Multiple Inheritance  
    explanation: Java does not allow a class to extend more than one class; the same effect is obtained by implementing several interfaces.
 
-4. **Object Oriented programming এর বৈশিষ্ট্য কোনটি?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 186 (ET: N/A)], [BPSC Assistant Network Engineer 2019 compact it 198 (ET: N/A)]*  
+4. **Object Oriented programming এর বৈশিষ্ট্য কোনটি?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 186 (ET: N/A)], [BPSC Assistant Network Engineer 2019 compact it 198 (ET: N/A)], [BPSC-AP-2019 nipu bhai mcq 295]*  
    A) Polymorphism  
    B) Friend function  
    C) Structure  
@@ -560,7 +765,7 @@
    answer: B — Abstraction  
    explanation: Encapsulation hides the internal data behind methods, so the user sees only what the object does, not how — which is abstraction.
 
-6. **Which of the following provides a programmer with the facility of using object of a class inside other classes?** *[Probashi Kallyan Bank Programmer: 2019 compact it 209 (ET: AUST)]*  
+6. **Which of the following provides a programmer with the facility of using object of a class inside other classes?** *[Probashi Kallyan Bank Programmer: 2019 compact it 209 (ET: AUST)], [PKB(programmer)-2019 nipu bhai mcq 314]*  
    A) Inheritance  
    B) Abstraction  
    C) Encapsulation  
@@ -701,7 +906,139 @@
    (c) Base class  
    (d) Derived class
 
-## Polymorphism & Overloading (18)
+24. **Who invented OOP?** *[nipu bhai mcq 292]*  
+   (a) Andrea Ferro  
+   (b) Adele Goldberg  
+   (c) Alan Kay  
+   (d) Dennis Ritchie
+
+   answer: c — Alan Kay  
+   explanation: Alan Kay invented OOP, Andrea Ferro was a part of SmallTalk Development. Dennis invented C++ and Adele Goldberg was in team to develop SmallTalk but Alan actually had got rewarded for OOP.
+
+25. **Which is not a feature of OOP in general definitions?** *[nipu bhai mcq 292]*  
+   (a) Efficient Code  
+   (b) Code reusability  
+   (c) Modularity  
+   (d) Duplicate/Redundant data
+
+   answer: d — Duplicate/Redundant data  
+   explanation: Duplicate/Redundant data is dependent on programmer and hence can't be guaranteed by OOP. Code reusability is done using inheritance. Modularity is supported by using different code files and classes. Codes are more efficient because of features of OOP.
+
+26. **Which of the following is an appropriate definition of structured programming?** *[SO-IT- 2025 nipu bhai mcq 292]*  
+   (a) Breaking a program into modules that perform distinct functions.  
+   (b) Writing all code as a single sequence without procedures.  
+   (c) Implementing recursion exclusively instead of iteration.  
+   (d) Using dynamic binding between data and functions.
+
+   answer: a — Breaking a program into modules that perform distinct functions.
+
+27. **Object-Oriented Programming (OOP) is based on:** *[Com. Bank(Ofc. IT)-2026 nipu bhai mcq 295], [Com. Bank(Ofc. IT)-2026 nipu bhai mcq 313]*  
+   (a) Functions only  
+   (b) Objects and Classes  
+   (c) Variables only  
+   (d) Database Tables
+
+   answer: b — Objects and Classes
+
+28. **An object is an instance of a:** *[Com. Bank(Ofc. IT)-2026 nipu bhai mcq 295], [Com. Bank(Ofc. IT)-2026 nipu bhai mcq 313]*  
+   (a) Method  
+   (b) Variable  
+   (c) Class  
+   (d) Package
+
+   answer: c — Class
+
+29. **Which one is pure object oriented language?** *[BREB(AJE)-2019 nipu bhai mcq 295], [BREB(AJE)-2019 nipu bhai mcq 311], [BREB(AJE)-2019 nipu bhai mcq 314]*  
+   (a) C++  
+   (b) C+  
+   (c) JAVA  
+   (d) None
+
+   answer: d — None  
+   explanation: Smalltalk is pure object oriented language. SmallTalk was the first programming language developed which was purely object oriented. It was developed by Alan Kay. OOP concept came into picture in 1970's.
+
+30. **A class in Java is best described as:** *[nipu bhai mcq 298]*  
+   (a) A real-world object  
+   (b) An instance of object  
+   (c) A blueprint of an object  
+   (d) A variable
+
+   answer: c — A blueprint of an object
+
+31. **An object is:** *[nipu bhai mcq 298]*  
+   (a) A collection of methods only  
+   (b) A blueprint of class  
+   (c) An instance of a class  
+   (d) A logical entity
+
+   answer: c — An instance of a class
+
+32. **Which of the following consumes memory?** *[nipu bhai mcq 298]*  
+   (a) Class  
+   (b) Method  
+   (c) Object  
+   (d) Function
+
+   answer: c — Object
+
+33. **Which of the following is true?** *[nipu bhai mcq 299]*  
+   (a) A class is a physical entity  
+   (b) An object is a logical entity  
+   (c) A class is created using new keyword  
+   (d) Objects can be created multiple times
+
+   answer: d — Objects can be created multiple times
+
+34. **Which of the following statements is correct?** *[nipu bhai mcq 299]*  
+   (a) Class occupies memory  
+   (b) Object does not occupy memory  
+   (c) Class is created using class keyword  
+   (d) Object is a logical entity
+
+   answer: c — Class is created using class keyword
+
+35. **Instance of which type of class can't be created?** *[nipu bhai mcq 304]*  
+   (a) Parent class  
+   (b) Abstract class  
+   (c) Anonymous class  
+   (d) Nested class
+
+   answer: b — Abstract class  
+   explanation: Instance of abstract class can't be created as it will not have any constructor of its own, hence while creating an instance of class, it can't initialize the object members. Actually the class inheriting the abstract class can have its instance because it will have implementation of all members.
+
+36. **Which is the keywords of structured programming?** *[BB(AP)2016 nipu bhai mcq 316]*  
+   (a) Keywords  
+   (b) const  
+   (c) volatile  
+   (d) Above all
+
+   answer: a — Keywords
+
+37. **Which of the following is NOT a feature of OOP?** *[nipu bhai mcq 316]*  
+   (a) Encapsulation  
+   (b) Inheritance  
+   (c) Compilation  
+   (d) Polymorphism
+
+   answer: c — Compilation
+
+38. **What is Abstraction?** *[nipu bhai mcq 317]*  
+   (a) Hiding data  
+   (b) Showing essential features and hiding details  
+   (c) Overriding methods  
+   (d) Binding data
+
+   answer: b — Showing essential features and hiding details
+
+39. **What happens if a class does not implement all methods of an interface?** *[nipu bhai mcq 318]*  
+   (a) It compiles successfully  
+   (b) It becomes abstract  
+   (c) Runtime error occurs  
+   (d) JVM ignores missing methods
+
+   answer: b — It becomes abstract
+
+## Polymorphism & Overloading (34)
 
 1. **Which of the following operators should be preferred to overload as a global function rather than a member method?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxii (ET: DU)]*  
    (a) Postfix ++  
@@ -817,7 +1154,7 @@
    answer: A — 0  
    explanation: An abstract class has at least one method with no implementation, so it can never be instantiated directly.
 
-14. **If same message is passed to objects of several different classes and all of those can respond in a different way, what is this feature called?** *[Combined Bank Senior Officer (IT) 2018 compact it 221 (ET: DU)]*  
+14. **If same message is passed to objects of several different classes and all of those can respond in a different way, what is this feature called?** *[Combined Bank Senior Officer (IT) 2018 compact it 221 (ET: DU)], [Combined(SO-IT/ICT)-2018 nipu bhai mcq 315]*  
    A) Inheritance  
    B) Overloading  
    C) Polymorphism  
@@ -826,7 +1163,7 @@
    answer: C — Polymorphism  
    explanation: One message producing different behaviour in different classes is exactly polymorphism.
 
-15. **What is the process of defining two or more methods within the same class that have same name but different parameters declaration?** *[Combined 3 Bank Assistant Programmer 2018 compact it 232 (ET: N/A)]*  
+15. **What is the process of defining two or more methods within the same class that have same name but different parameters declaration?** *[Combined 3 Bank Assistant Programmer 2018 compact it 232 (ET: N/A)], [Combined(AP)-2018 nipu bhai mcq 306], [Combined(AP)-2019 nipu bhai mcq 309], [Combined(AP)-2018 nipu bhai mcq 316]*  
    A) Method overriding  
    B) Method overloading  
    C) Method hiding  
@@ -856,9 +1193,340 @@
    (c) Encapsulation  
    (d) Abstraction
 
-## Constructors & Destructors (12)
+19. **Defining multiple methods within the same class containing identical names but different parameter structures is a validation of:** *[Com. Bank(Ofc. IT)-2026 nipu bhai mcq 303], [Com. Bank(Ofc. IT)-2026 nipu bhai mcq 313]*  
+   (a) Method Overriding  
+   (b) Dynamic Binding / Polymorphism  
+   (c) Method Overloading  
+   (d) Encapsulation Hiding
 
-1. **Which of the following is true regarding a constructor in Object Oriented Programming?** *[NPCBL Executive Trainee (Software) 2023 compact it 40 (ET: N/A)]*  
+   answer: c — Method Overloading
+
+20. **What is the output of following code?** *[Desco(AE-CSE)-2019 nipu bhai mcq 304]*  
+   ```java
+   Public class Car{
+   Void run()
+   {
+   System.out.println(“car is running”);
+   }
+   }
+   Public class Audi extends Car{
+   Void run()
+   {
+   System.out.println(“Audi is running”);
+   }
+   Public static void main(String[] args)
+   {
+   Car b=new Audi();
+   b.run();
+   }
+   }
+   ```
+
+   answer: Audi is running
+
+21. **Which feature of OOP is exhibited by the function overriding?** *[nipu bhai mcq 306]*  
+   (a) Polymorphism  
+   (b) Encapsulation  
+   (c) Abstraction  
+   (d) Inheritance
+
+   answer: a — Polymorphism  
+   explanation: The polymorphism feature is exhibited by function overriding. Polymorphism is the feature which basically defines that same named functions can have more than one functionalities.
+
+22. **A function having more than one distinct meaning is called --------- function.** *[BPSC-AP-2022 nipu bhai mcq 309]*  
+   (a) Parameter  
+   (b) Prototype  
+   (c) Overloaded  
+   (d) Polymorphism
+
+   answer: c — Overloaded
+
+23. **Which of these keywords can be used to prevent Method overriding?** *[nipu bhai mcq 310]*  
+   (a) static  
+   (b) constant  
+   (c) protected  
+   (d) final
+
+   answer: d — final
+
+24. **Which one is a compile-time polymorphism?** *[49th Special BCS nipu bhai mcq 313]*  
+   (a) Virtual function  
+   (b) Operator overloading  
+   (c) Function overriding  
+   (d) Dynamic binding
+
+   answer: b — Operator overloading
+
+25. **The operator that cannot be overloaded is ---** *[Combined(O-IT/ICT)-2019 nipu bhai mcq 313]*  
+   (a) ++  
+   (b) ()  
+   (c) \~  
+   (d) ::
+
+   answer: d — ::
+
+26. **Which of the following operator functions cannot be global i.e must be a member function?** *[Combined(O-IT/ICT)-2019 nipu bhai mcq 313]*  
+   (a) Conversion operator  
+   (b) new  
+   (c) delete  
+   (d) all of these
+
+   answer: a — Conversion operator
+
+27. **Which functions overload the >> operator?** *[Combined(O-IT/ICT)-2019 nipu bhai mcq 314]*  
+   (a) gt()  
+   (b) more()  
+   (c) ge()  
+   (d) None of this
+
+   answer: d — None of this  
+   explanation: rshift() overloads the >> operator
+
+28. **Which concept of OOP allows using the same function name for different purposes?** *[nipu bhai mcq 316]*  
+   (a) Inheritance  
+   (b) Encapsulation  
+   (c) Polymorphism  
+   (d) Abstraction
+
+   answer: c — Polymorphism
+
+29. **What is method overloading?** *[nipu bhai mcq 316]*  
+   (a) Same method name with same parameters  
+   (b) Same method name with different parameters  
+   (c) Different method name with same parameters  
+   (d) Method inside another method
+
+   answer: b — Same method name with different parameters
+
+30. **Which of these is achieved using method overriding?** *[nipu bhai mcq 316]*  
+   (a) Compile-time polymorphism  
+   (b) Runtime polymorphism  
+   (c) Encapsulation  
+   (d) Data hiding
+
+   answer: b — Runtime polymorphism
+
+31. **Which of these is an example of runtime polymorphism?** *[nipu bhai mcq 317]*  
+   (a) Method overloading  
+   (b) Method overriding  
+   (c) Constructor overloading  
+   (d) Operator overloading
+
+   answer: b — Method overriding
+
+32. **Which binding is used in method overriding?** *[nipu bhai mcq 317]*  
+   (a) Static binding  
+   (b) Dynamic binding  
+   (c) Compile-time binding  
+   (d) Early binding
+
+   answer: b — Dynamic binding
+
+33. **Which concept allows object to take many forms?** *[nipu bhai mcq 318]*  
+   (a) Inheritance  
+   (b) Abstraction  
+   (c) Polymorphism  
+   (d) Encapsulation
+
+   answer: c — Polymorphism
+
+34. **Which of the following is an example of compile-time polymorphism?** *[nipu bhai mcq 318]*  
+   (a) Method overriding  
+   (b) Method overloading  
+   (c) Interface  
+   (d) Abstract class
+
+   answer: b — Method overloading
+
+## Inheritance (23)
+
+1. **When a class serves as base class for many derived classes, the situation is called-** *[NPCBL Executive Trainee (Software) 2023 compact it 39 (ET: N/A)]*  
+   a) Polymorphism  
+   b) hierarchical inheritance  
+   c) Hybrid inheritance  
+   d) Multipath inheritance
+
+   answer: b — hierarchical inheritance  
+   explanation: One base class with several classes derived from it is hierarchical inheritance.
+
+2. **Which language is not support OOP four Inheritance feature?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
+   (a) Smaltalk  
+   (b) Java  
+   (c) C  
+   (d) C++
+
+   answer: c — C  
+   explanation: C is procedural and has no classes, so it supports none of the OOP inheritance features; Smalltalk, Java and C++ all do.
+
+3. **Which type of members can't accessed in derived classes of a base class?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
+   **Ans:** Private members
+
+   answer: Private members  
+   explanation: Private members are visible only inside their own class; protected members are the ones a derived class can reach.
+
+4. **What is default level of inheritance has to be specified in C++?** *[BPSC Assistant Maintenance Engineer 2019 compact it 193 (ET: N/A)]*  
+   (a) Public  
+   (b) Private  
+   (c) Protected  
+   (d) Compile time error
+
+   answer: b — Private  
+   explanation: If no access specifier is given, C++ inherits privately from a class (structs default to public).
+
+5. **A derived class inherits attributes from a-** *[Combined Bank Senior Officer (IT) 2018 compact it 220 (ET: DU)]*  
+   A) Super Class  
+   B) Sub Class  
+   C) Inner Class  
+   D) Upper Class
+
+   answer: A — Super Class  
+   explanation: The derived (child) class inherits the members of its base or superclass.
+
+6. **How to access the overridden method of base class from the derived class?** *[Combined Bank Senior Officer (IT) 2018 compact it 222 (ET: DU)], [Combined(SO-IT/ICT)-2018 nipu bhai mcq 315]*  
+   A) Using arrow operator  
+   B) Using dot operator  
+   C) Using scope resolution operator  
+   D) Can't be accessed once overridden
+
+   answer: C — Using scope resolution operator  
+   explanation: Base::method() names the version in the base class explicitly, bypassing the override.
+
+7. **In OOP, the mechanism of deriving a new class from an existing one is called:** *[nipu bhai mcq 84]*  
+   (a) Polymorphism  
+   (b) Abstraction  
+   (c) Inheritance  
+   (d) Encapsulation
+
+8. **Which among the following can restrict class members to get inherited?** *[nipu bhai mcq 85]*  
+   (a) Private  
+   (b) Protected  
+   (c) Public  
+   (d) All three
+
+9. **When a class serves as base class for many derived classes, the situation is called:** *[NPCBL-Software-23 nipu bhai mcq 297]*  
+   (a) Polymorphism  
+   (b) hierarchical inheritance  
+   (c) hybrid inheritance  
+   (d) multipath inheritance
+
+   answer: b — hierarchical inheritance
+
+10. **Which of the following is correct?** *[Com 6 bank AP-2021 nipu bhai mcq 304]*  
+   (a) "X extends Y" is correct if and only if X is a class and Y is an interface.  
+   (b) "X extends Y" is correct if and only if X is an interface and Y is a class.  
+   (c) "X extends Y" is correct if X and Y are either both classes or both interface.  
+   (d) "X extends Y" is correct for all combinations of X and Y being classes and/or interfaces
+
+   answer: c — "X extends Y" is correct if X and Y are either both classes or both interface.
+
+11. **Which is not a feature of JAVA OOP?** *[SBL&JBL(AME)-2020 nipu bhai mcq 304]*  
+   (a) Multiple inheritance  
+   (b) Multi-Level inheritance  
+   (c) Compile time Polymorphism  
+   (d) Runtime Polymorphism
+
+   answer: a — Multiple inheritance
+
+12. **Which keyword must be used to inherit a class in Java?** *[ICB(AP)-2017 nipu bhai mcq 304]*  
+   (a) extends  
+   (b) super  
+   (c) This  
+   (d) extent
+
+   answer: a — extends
+
+13. **When a class serves as base class for many derived classes, the situation is called.** *[NPCBL-2023 nipu bhai mcq 304]*  
+   (a) Polymorphism  
+   (b) hierarchical inheritance  
+   (c) Hybrid inheritance  
+   (d) multipath inheritance
+
+   answer: b — hierarchical inheritance
+
+14. **A derived class inherits attributes from a __** *[Combined(SO-IT/ICT)-2018 nipu bhai mcq 314]*  
+   (a) Super Class  
+   (b) Sub Class  
+   (c) Inner Class  
+   (d) Upper Class
+
+   answer: a — Super Class
+
+15. **A class that is inherited in java is called a** *[SBL(AP)2016 nipu bhai mcq 316]*  
+   (a) Subclass  
+   (b) Superclass  
+   (c) Static class  
+   (d) Implement class
+
+   answer: b — Superclass
+
+16. **Which keyword is used to inherit a class in Java?** *[nipu bhai mcq 316]*  
+   (a) implement  
+   (b) inherits  
+   (c) extends  
+   (d) super
+
+   answer: c — extends  
+   explanation: There is no keyword named implement in Java The correct keyword is implements, and it is used for implementing an interface, not inheriting a class. Java does not have any keyword called inherits. So this option is invalid super is not used for inheritance. It is used to refer to the parent class object, method, or constructor.
+
+17. **Which keyword is used to prevent inheritance?** *[nipu bhai mcq 316]*  
+   (a) static  
+   (b) final  
+   (c) private  
+   (d) protected
+
+   answer: b — final
+
+18. **Which of the following supports multiple inheritance in Java?** *[nipu bhai mcq 317]*  
+   (a) Class  
+   (b) Abstract class  
+   (c) Interface  
+   (d) Object class
+
+   answer: c — Interface
+
+19. **Which class is the superclass of all classes in Java?** *[nipu bhai mcq 317]*  
+   (a) System  
+   (b) Object  
+   (c) Class  
+   (d) Runtime
+
+   answer: b — Object
+
+20. **Which keyword is used to call parent class constructor?** *[nipu bhai mcq 317]*  
+   (a) this  
+   (b) parent  
+   (c) super  
+   (d) extends
+
+   answer: c — super
+
+21. **Which feature of OOP indicates code reusability?** *[nipu bhai mcq 317]*  
+   (a) Abstraction  
+   (b) Polymorphism  
+   (c) Encapsulation  
+   (d) Inheritance
+
+   answer: d — Inheritance
+
+22. **What is the use of final keyword with a method?** *[nipu bhai mcq 318]*  
+   (a) Method can be overloaded  
+   (b) Method can be overridden  
+   (c) Method cannot be overridden  
+   (d) Method becomes abstract
+
+   answer: c — Method cannot be overridden
+
+23. **Which keyword is used to implement an interface?** *[nipu bhai mcq 318]*  
+   (a) extends  
+   (b) inherits  
+   (c) implements  
+   (d) interface
+
+   answer: c — implements
+
+## Constructors & Destructors (21)
+
+1. **Which of the following is true regarding a constructor in Object Oriented Programming?** *[NPCBL Executive Trainee (Software) 2023 compact it 40 (ET: N/A)], [NPCBL-Software-23 nipu bhai mcq 297]*  
    a) May consist of a return type  
    b) Does not consist of any return type  
    c) has some return type  
@@ -876,7 +1544,7 @@
    answer: c — Method  
    explanation: A constructor is a special method that shares the class name and runs automatically when an object is created.
 
-3. **Which part of a class is invoked when an object is initialized in java?** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 239 (ET: N/A)]*  
+3. **Which part of a class is invoked when an object is initialized in java?** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 239 (ET: N/A)], [SBL,JBL (SO-IT/ICT)-2018 nipu bhai mcq 316]*  
    A) constructor  
    B) fields  
    C) methods  
@@ -885,7 +1553,7 @@
    answer: A — constructor  
    explanation: new allocates the object and then calls the constructor to initialise its fields.
 
-4. **Which operator is used to declare the destructor in C++?** *[Combined Bank Senior Officer (IT) 2018 compact it 220 (ET: DU)]*  
+4. **Which operator is used to declare the destructor in C++?** *[Combined Bank Senior Officer (IT) 2018 compact it 220 (ET: DU)], [Combined(SO-IT/ICT)-2018 nipu bhai mcq 314]*  
    A) #  
    B) ~  
    C) @  
@@ -964,7 +1632,81 @@
    (c) Protected  
    (d) Default
 
-## Exception Handling (12)
+13. **Does constructor overloading include different return types for constructors to be overloaded?** *[Combined(SO-IT/ICT-2019 nipu bhai mcq 295], [Combined(SO-IT/ICT)-2019 nipu bhai mcq 298], [Combined(SO-IT/ICT)-2018 nipu bhai mcq 315]*  
+   (a) Yes, if return types are different, signature becomes different  
+   (b) Yes, because return types can differentiate two functions  
+   (c) No, return type can't differentiate two functions  
+   (d) No, constructors doesn't have any return type
+
+   answer: d — No, constructors doesn't have any return type
+
+14. **Public class Test{} what is the prototype of the default constructor?** *[BREB-2019 nipu bhai mcq 297]*  
+   (a) Test()  
+   (b) Test(Void)  
+   (c) public Test()  
+   (d) Public Test(Void)
+
+   answer: c — public Test()
+
+15. **Which of the following is the destructor of class Vehicle?** *[Combined(O-IT/ICT)-2019 nipu bhai mcq 297], [Combined(O-IT/ICT)-2019 nipu bhai mcq 313]*  
+   (a) \*Vehicle0  
+   (b) \~Vehicle()  
+   (c) \~Vehicle(int value)  
+   (d) \*Vehicle(int value)
+
+   answer: b — \~Vehicle()  
+   explanation: C++ destructor is a special member function that is executed automatically when an object is destroyed that has been created by the constructor. C++ destructors are used to de-allocate the memory that has been allocated for the object by the constructor. Can there be more than one destructor in a class? No, there can only one destructor in a class with classname preceded by ~, no parameters and no return type.
+
+16. **Object being passed to a copy constructor------** *[Combined(SO-IT/ICT)-2019 nipu bhai mcq 298], [Combined(SO-IT/ICT)-2018 nipu bhai mcq 315]*  
+   (a) Must be passed by reference  
+   (b) Must be passed by value  
+   (c) Must be passed with integer type  
+   (d) Must not be mentioned in parameter list
+
+   answer: a — Must be passed by reference
+
+17. **If in multiple inheritance, class C inherits class B, and Class B inherits class A. In which sequence are their destructors called if an object of class C was declared?** *[nipu bhai mcq 303]*  
+   (a) \~A() then \~B() then \~C()  
+   (b) \~C() then \~A() then \~B()  
+   (c) \~C() then \~B() then \~A()  
+   (d) \~B() then \~C() then \~A()
+
+   answer: c — \~C() then \~B() then \~A()  
+   explanation: The destructors are always called in the reverse order of how the constructors were called. Here class A constructor would have been created first if Class C object is declared. Hence class A destructor is called at last.
+
+18. **Which method is called automatically when an object is created?** *[nipu bhai mcq 317]*  
+   (a) finalize()  
+   (b) main()  
+   (c) constructor  
+   (d) static method
+
+   answer: c — constructor
+
+19. **Can a constructor be inherited?** *[nipu bhai mcq 317]*  
+   (a) Yes  
+   (b) No  
+   (c) Sometimes  
+   (d) Only private constructors
+
+   answer: b — No
+
+20. **Which of these is not a type of constructor?** *[nipu bhai mcq 318]*  
+   (a) Default  
+   (b) Parameterized  
+   (c) Copy  
+   (d) Static
+
+   answer: d — Static
+
+21. **Can an abstract class have a constructor?** *[nipu bhai mcq 318]*  
+   (a) No  
+   (b) Yes  
+   (c) Only static  
+   (d) Only private
+
+   answer: b — Yes
+
+## Exception Handling (15)
 
 1. **The statements that allows you to define a block of code to be tested for exceptions while it is being executed.** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
    **Ans:** Try-catch
@@ -1053,7 +1795,32 @@
    (c) Do and while  
    (d) TryDo and Check
 
-## Encapsulation & Access Modifiers (10)
+13. **Which of these keywords is not a part of exception handling?** *[nipu bhai mcq 306]*  
+   (a) try  
+   (b) finally  
+   (c) thrown  
+   (d) catch
+
+   answer: c — thrown  
+   explanation: Exceptional handling is managed via 5 keywords – try, catch, throws, throw and finally.
+
+14. **Which alternative can replace the throw statement in c++?** *[Combined(SO-IT/ICT) 2018 nipu bhai mcq 314]*  
+   (a) for  
+   (b) break  
+   (c) return  
+   (d) exit
+
+   answer: c — return
+
+15. **Why do we need to handle exceptions?** *[Combined(SO-IT/ICT)-2018 nipu bhai mcq 315]*  
+   (a) To prevent abnormal termination of program  
+   (b) To encourage exception prone program  
+   (c) To avoid syntax errors  
+   (d) To save memory
+
+   answer: a — To prevent abnormal termination of program
+
+## Encapsulation & Access Modifiers (15)
 
 1. **Which of the following does NOT achieve encapsulation?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xix (ET: DU)]*  
    (a) Using private access specifier  
@@ -1093,7 +1860,7 @@
    answer: Abstraction (data hiding)  
    explanation: By keeping fields private and exposing only methods, encapsulation lets the user work with what the object does without knowing how it does it.
 
-6. **In C++, the idea to hiding the details of how something is implemented is known as** *[Probashi Kallyan Bank Assistant Programmer: 2019 compact it 215 (ET: AUST)]*  
+6. **In C++, the idea to hiding the details of how something is implemented is known as** *[Probashi Kallyan Bank Assistant Programmer: 2019 compact it 215 (ET: AUST)], [PKB(AP)-2019 nipu bhai mcq 311], [PKB(AP)-2019 nipu bhai mcq 314]*  
    A) inheritance  
    B) encapsulation  
    C) recursion  
@@ -1111,7 +1878,7 @@
    answer: D — encapsulation  
    explanation: Wrapping data and its methods together and hiding the internals is encapsulation.
 
-8. **Encapsulation object oriented programming এর বৈশিষ্ট্য রক্ষা করে?** *[BPSC-AP-2020 nipu bhai mcq 123]*  
+8. **Encapsulation object oriented programming এর বৈশিষ্ট্য রক্ষা করে?** *[BPSC-AP-2020 nipu bhai mcq 123], [BPSC-AP-2019 nipu bhai mcq 295]*  
    (a) Inheritance  
    (b) Abstraction  
    (c) Polymorphism  
@@ -1131,67 +1898,42 @@
    (c) Only 255  
    (d) As many as required
 
-## Inheritance (8)
-
-1. **When a class serves as base class for many derived classes, the situation is called-** *[NPCBL Executive Trainee (Software) 2023 compact it 39 (ET: N/A)]*  
-   a) Polymorphism  
-   b) hierarchical inheritance  
-   c) Hybrid inheritance  
-   d) Multipath inheritance
-
-   answer: b — hierarchical inheritance  
-   explanation: One base class with several classes derived from it is hierarchical inheritance.
-
-2. **Which language is not support OOP four Inheritance feature?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
-   (a) Smaltalk  
-   (b) Java  
-   (c) C  
-   (d) C++
-
-   answer: c — C  
-   explanation: C is procedural and has no classes, so it supports none of the OOP inheritance features; Smalltalk, Java and C++ all do.
-
-3. **Which type of members can't accessed in derived classes of a base class?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
-   **Ans:** Private members
-
-   answer: Private members  
-   explanation: Private members are visible only inside their own class; protected members are the ones a derived class can reach.
-
-4. **What is default level of inheritance has to be specified in C++?** *[BPSC Assistant Maintenance Engineer 2019 compact it 193 (ET: N/A)]*  
-   (a) Public  
-   (b) Private  
-   (c) Protected  
-   (d) Compile time error
-
-   answer: b — Private  
-   explanation: If no access specifier is given, C++ inherits privately from a class (structs default to public).
-
-5. **A derived class inherits attributes from a-** *[Combined Bank Senior Officer (IT) 2018 compact it 220 (ET: DU)]*  
-   A) Super Class  
-   B) Sub Class  
-   C) Inner Class  
-   D) Upper Class
-
-   answer: A — Super Class  
-   explanation: The derived (child) class inherits the members of its base or superclass.
-
-6. **How to access the overridden method of base class from the derived class?** *[Combined Bank Senior Officer (IT) 2018 compact it 222 (ET: DU)]*  
-   A) Using arrow operator  
-   B) Using dot operator  
-   C) Using scope resolution operator  
-   D) Can't be accessed once overridden
-
-   answer: C — Using scope resolution operator  
-   explanation: Base::method() names the version in the base class explicitly, bypassing the override.
-
-7. **In OOP, the mechanism of deriving a new class from an existing one is called:** *[nipu bhai mcq 84]*  
-   (a) Polymorphism  
-   (b) Abstraction  
-   (c) Inheritance  
+11. **In OOP, -------is used to restrict access to certain details of an object** *[49th Special BCS nipu bhai mcq 306]*  
+   (a) inheritance  
+   (b) Polymorphism  
+   (c) abstraction  
    (d) Encapsulation
 
-8. **Which among the following can restrict class members to get inherited?** *[nipu bhai mcq 85]*  
-   (a) Private  
-   (b) Protected  
-   (c) Public  
-   (d) All three
+   answer: d — Encapsulation
+
+12. **Which access modifier allows access only within the same class?** *[nipu bhai mcq 317]*  
+   (a) public  
+   (b) protected  
+   (c) default  
+   (d) private
+
+   answer: d — private
+
+13. **What is Encapsulation?** *[nipu bhai mcq 317]*  
+   (a) Wrapping data and code into a single unit  
+   (b) Creating multiple forms of method  
+   (c) Hiding implementation details  
+   (d) Inheriting properties from parent
+
+   answer: a — Wrapping data and code into a single unit
+
+14. **Which access modifier makes members visible to subclasses only?** *[nipu bhai mcq 318]*  
+   (a) public  
+   (b) private  
+   (c) protected  
+   (d) default
+
+   answer: c — protected
+
+15. **Which OOP concept improves security by hiding data?** *[nipu bhai mcq 318]*  
+   (a) Inheritance  
+   (b) Polymorphism  
+   (c) Abstraction  
+   (d) Encapsulation
+
+   answer: d — Encapsulation

@@ -1,11 +1,11 @@
 <!-- TOC START -->
-**Table of Contents** — 5 subtopics · 50 questions
+**Table of Contents** — 5 subtopics · 51 questions
 
 | # | Subtopic | Questions |
 |---|---|---|
 | 1 | [Software Testing](#software-testing-20) | 20 |
 | 2 | [SDLC Models](#sdlc-models-16) | 16 |
-| 3 | [Software Design & Metrics](#software-design--metrics-9) | 9 |
+| 3 | [Software Design & Metrics](#software-design--metrics-10) | 10 |
 | 4 | [Design Patterns](#design-patterns-3) | 3 |
 | 5 | [Software Requirements Engineering](#software-requirements-engineering-2) | 2 |
 
@@ -237,7 +237,7 @@
    C) Perfective  
    D) Preventive
 
-## Software Design & Metrics (9)
+## Software Design & Metrics (10)
 
 1. **In a class definition with 10 methods, to make the class maximally cohesive number ofconnections required among the methods are-** *[Combined Bank Officer (IT) 04.10.2024 compact it 14 (ET: BIBM)]*  
    (a) 90  
@@ -292,6 +292,12 @@
    B) Two-tier architecture  
    C) Microservices architecture  
    D) Multi-tier architecture
+
+10. **Which UML diagram is primarily used to represent the interactions between users and a software system?** *[Com. Bank(Ofc. IT)-2026 nipu bhai mcq 313]*  
+   (a) Class Diagram  
+   (b) Sequence Diagram  
+   (c) Use Case Diagram  
+   (d) Activity Diagram
 
 ## Design Patterns (3)
 

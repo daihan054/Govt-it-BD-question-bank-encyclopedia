@@ -1,7 +1,7 @@
 <!-- TOC START -->
-**Table of Contents** — 10 subtopics · 316 questions
+**Table of Contents** — 10 subtopics · 321 questions
 
-- [Output Tracing (76)](#output-tracing-76)
+- [Output Tracing (81)](#output-tracing-81)
 - [Arrays & Functions (46)](#arrays--functions-46)
   - [Arrays & Functions (45)](#arrays--functions-45)
   - [Off-topic / Misplaced Questions (1)](#off-topic--misplaced-questions-1)
@@ -20,7 +20,7 @@
 
 ---
 
-## Output Tracing (76)
+## Output Tracing (81)
 
 1. **Find Output:** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xviii (ET: DU)]*
    ```cpp
@@ -1009,6 +1009,81 @@
    (b) 2, 1, 1  
    (c) 2, 1, 4  
    (d) 2, 2, 8
+
+77. **Find output:** *[BB-AP-2011 nipu bhai mcq 311]*  
+   ```c
+   void main()
+   {
+   const int i= 5;
+   i++;
+   printf ("%d", i);
+   return 0;
+   }
+   ```
+
+   (a) 5  
+   (b) 6  
+   (c) 0  
+   (d) Compile error
+
+78. **Find output:** *[BB-AP-2007 nipu bhai mcq 311]*  
+   ```c
+   int x = 0, y = 5;
+   x = y++;
+   printf ("%d %d", x, y);
+   ```
+
+   (a) 5, 6  
+   (b) 6, 6  
+   (c) 6, 15  
+   (d) 5, 5
+
+79. **What will be a value of x?** *[JU-CSE( Addmission-2016) nipu bhai mcq 311]*  
+   ```c
+   int number = 4;
+   printf ("x=%d", (number < 0) ? -1 : (number == 0) ? 0 : 1);
+   ```
+
+   (a) 1  
+   (b) -1  
+   (c) 0  
+   (d) None
+
+80. **Find output:** *[DPDC-JAM(ICT)-2020 nipu bhai mcq 311]*  
+   ```c
+   int main ()
+   {
+   int i = -3, j = 1, k = 0, m;
+   m = ++i || ++j && ++k;
+   printf ("%d %d %d %d", i, j, k, m);
+   return 0;
+   }
+   ```
+
+81. **Write down the output of the program:** *[NACTAR- AI(ICT)-2020 nipu bhai mcq 312]*  
+   ```c
+   int main ()
+   {
+   int i = 0;
+   for (i = 0; i < 20; i++)
+   {
+   switch (i)
+   {
+   case 0:
+   i += 5;
+   case 1:
+   i += 2;
+   case 5:
+   i += 5;
+   default:
+   i += 4;
+   break;
+   }
+   }
+   printf ("%d", i);
+   return 0;
+   }
+   ```
 
 ## Arrays & Functions (46)
 

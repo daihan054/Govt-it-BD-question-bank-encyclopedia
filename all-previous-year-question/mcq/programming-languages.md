@@ -64,7 +64,7 @@
    C) 4.5  
    D) Error
 
-9. **Which of these is not a core data type?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 208 (ET: AUST)]*  
+9. **Which of these is not a core data type?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 208 (ET: AUST)], [Combined(O-IT/ICT)-2019 nipu bhai mcq 314]*  
    A) Lists  
    B) Dictionary  
    C) Class  

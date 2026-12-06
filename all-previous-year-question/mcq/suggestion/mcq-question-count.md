@@ -1,11 +1,11 @@
 # MCQ Question Count (Last 16 Years)
 
 Category and subcategory wise question count from every mcq paper in the [`mcq/`](../) folder.
-Sorted by count, highest first. Total **4464** questions.
+Sorted by count, highest first. Total **4559** questions.
 
 ## IT questions
 
-Total: **2942** questions.
+Total: **3037** questions.
 
 | Category | Subcategory | Questions |
 |---|---|---|
@@ -34,8 +34,8 @@ Total: **2942** questions.
 | | IPv6 Addressing | 13 |
 | | Error Detection & Correction | 3 |
 | | Switching Techniques | 3 |
-| **C Programming** | **— all subcategories —** | **316** |
-| | Output Tracing | 76 |
+| **C Programming** | **— all subcategories —** | **321** |
+| | Output Tracing | 81 |
 | | Arrays & Functions | 46 |
 | | Programming Concepts | 41 |
 | | Data Types & Variables | 40 |
@@ -91,6 +91,14 @@ Total: **2942** questions.
 | | Database Connectivity (JDBC/ODBC) | 5 |
 | | Concurrency Control & Locking | 5 |
 | | SQL Joins | 2 |
+| **Object-Oriented Programming (OOP)** | **— all subcategories —** | **222** |
+| | Java Programming | 75 |
+| | OOP Concepts & Principles | 39 |
+| | Polymorphism & Overloading | 34 |
+| | Inheritance | 23 |
+| | Constructors & Destructors | 21 |
+| | Exception Handling | 15 |
+| | Encapsulation & Access Modifiers | 15 |
 | **Computer Fundamentals** | **— all subcategories —** | **192** |
 | | Hardware Components & Peripherals | 83 |
 | | Software Types & Classification | 40 |
@@ -98,14 +106,6 @@ Total: **2942** questions.
 | | ICT & Emerging Technology | 17 |
 | | Acronyms & Abbreviations | 14 |
 | | Keyboard Shortcuts | 5 |
-| **Object-Oriented Programming (OOP)** | **— all subcategories —** | **133** |
-| | Java Programming | 50 |
-| | OOP Concepts & Principles | 23 |
-| | Polymorphism & Overloading | 18 |
-| | Constructors & Destructors | 12 |
-| | Exception Handling | 12 |
-| | Encapsulation & Access Modifiers | 10 |
-| | Inheritance | 8 |
 | **Electrical & Electronics** | **— all subcategories —** | **123** |
 | | Circuits & Components | 89 |
 | | Power Systems & Generation | 18 |
@@ -136,10 +136,10 @@ Total: **2942** questions.
 | | Full Stack & Web Servers | 5 |
 | | HTTP & Status Codes | 5 |
 | | CSS & Styling | 1 |
-| **Software Engineering** | **— all subcategories —** | **50** |
+| **Software Engineering** | **— all subcategories —** | **51** |
 | | Software Testing | 20 |
 | | SDLC Models | 16 |
-| | Software Design & Metrics | 9 |
+| | Software Design & Metrics | 10 |
 | | Design Patterns | 3 |
 | | Software Requirements Engineering | 2 |
 | **Mechanical Engineering** | **— all subcategories —** | **38** |

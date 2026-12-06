@@ -88,7 +88,7 @@
    answer: A — 4  
    explanation: Floor division of two integers gives an integer, so 9//2 is 4.
 
-9. **Which of these is not a core data type?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 208 (ET: AUST)]*  
+9. **Which of these is not a core data type?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 208 (ET: AUST)], [Combined(O-IT/ICT)-2019 nipu bhai mcq 314]*  
    A) Lists  
    B) Dictionary  
    C) Class  
