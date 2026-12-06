@@ -1,11 +1,11 @@
 # MCQ Question Count (Last 16 Years)
 
 Category and subcategory wise question count from every mcq paper in the [`mcq/`](../) folder.
-Sorted by count, highest first. Total **4301** questions.
+Sorted by count, highest first. Total **4371** questions.
 
 ## IT questions
 
-Total: **2779** questions.
+Total: **2849** questions.
 
 | Category | Subcategory | Questions |
 |---|---|---|
@@ -54,6 +54,17 @@ Total: **2779** questions.
 | | Logic Families & Digital ICs | 12 |
 | | Combinational Circuits (MUX, Decoder) | 11 |
 | | Adders & Arithmetic Circuits | 9 |
+| **Microprocessor & Computer Architecture** | **— all subcategories —** | **275** |
+| | CPU & Registers | 72 |
+| | Memory Hierarchy | 61 |
+| | Intel 8085 & 8086 Microprocessors | 34 |
+| | Addressing Modes & Instruction Formats | 21 |
+| | Assembly Language & Machine Code | 18 |
+| | Secondary Storage (HDD & Disk Organization) | 17 |
+| | Pipelining & Hazards | 16 |
+| | Interrupts & I/O | 16 |
+| | Control Unit & Microprogramming | 13 |
+| | RAID & Storage Architecture | 7 |
 | **Algorithm** | **— all subcategories —** | **239** |
 | | Sorting Algorithms | 58 |
 | | Graph Algorithms | 50 |
@@ -80,16 +91,6 @@ Total: **2779** questions.
 | | Database Connectivity (JDBC/ODBC) | 5 |
 | | Concurrency Control & Locking | 5 |
 | | SQL Joins | 2 |
-| **Microprocessor & Computer Architecture** | **— all subcategories —** | **205** |
-| | CPU & Registers | 59 |
-| | Memory Hierarchy | 58 |
-| | Addressing Modes & Instruction Formats | 19 |
-| | Secondary Storage (HDD & Disk Organization) | 17 |
-| | Pipelining & Hazards | 16 |
-| | Control Unit & Microprogramming | 13 |
-| | Interrupts & I/O | 12 |
-| | RAID & Storage Architecture | 7 |
-| | Assembly Language & Machine Code | 4 |
 | **Computer Fundamentals** | **— all subcategories —** | **192** |
 | | Hardware Components & Peripherals | 83 |
 | | Software Types & Classification | 40 |

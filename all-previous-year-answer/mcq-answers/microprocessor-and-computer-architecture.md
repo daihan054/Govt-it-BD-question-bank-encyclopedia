@@ -1,30 +1,31 @@
 <!-- TOC START -->
-**Table of Contents** — 9 subtopics · 205 questions
+**Table of Contents** — 10 subtopics · 275 questions
 
-- [CPU & Registers (59)](#cpu--registers-59)
-  - [CPU Architecture, ALU & Registers (38)](#cpu-architecture-alu--registers-38)
-  - [Bus Architecture & Interfaces (14)](#bus-architecture--interfaces-14)
-  - [Processor Generations & RISC vs CISC (7)](#processor-generations--risc-vs-cisc-7)
-- [Memory Hierarchy (58)](#memory-hierarchy-58)
-  - [Memory Hierarchy (55)](#memory-hierarchy-55)
+- [CPU & Registers (72)](#cpu--registers-72)
+  - [CPU Architecture, ALU & Registers (47)](#cpu-architecture-alu--registers-47)
+  - [Bus Architecture & Interfaces (15)](#bus-architecture--interfaces-15)
+  - [Processor Generations & RISC vs CISC (10)](#processor-generations--risc-vs-cisc-10)
+- [Memory Hierarchy (61)](#memory-hierarchy-61)
+  - [Memory Hierarchy (58)](#memory-hierarchy-58)
   - [Off-topic / Misplaced Questions (3)](#off-topic--misplaced-questions-3)
-- [Addressing Modes & Instruction Formats (19)](#addressing-modes--instruction-formats-19)
+- [Intel 8085 & 8086 Microprocessors (34)](#intel-8085--8086-microprocessors-34)
+- [Addressing Modes & Instruction Formats (21)](#addressing-modes--instruction-formats-21)
+- [Assembly Language & Machine Code (18)](#assembly-language--machine-code-18)
 - [Secondary Storage (HDD & Disk Organization) (17)](#secondary-storage-hdd--disk-organization-17)
   - [Secondary Storage (HDD & Disk Organization) (16)](#secondary-storage-hdd--disk-organization-16)
   - [Off-topic / Misplaced Questions (1)](#off-topic--misplaced-questions-1)
 - [Pipelining & Hazards (16)](#pipelining--hazards-16)
+- [Interrupts & I/O (16)](#interrupts--io-16)
 - [Control Unit & Microprogramming (13)](#control-unit--microprogramming-13)
-- [Interrupts & I/O (12)](#interrupts--io-12)
 - [RAID & Storage Architecture (7)](#raid--storage-architecture-7)
-- [Assembly Language & Machine Code (4)](#assembly-language--machine-code-4)
 
 <!-- TOC END -->
 
 ---
 
-## CPU & Registers (59)
+## CPU & Registers (72)
 
-### CPU Architecture, ALU & Registers (38)
+### CPU Architecture, ALU & Registers (47)
 
 1. **Which of the following is temporary storage used to hold data that is used for arithmetic and logical operations and storing its results?** *[Pubali Bank Limited Hardware Engineer 18.03.2023 compact it 41 (ET: N/A)]*  
    (a) ALU  
@@ -368,7 +369,79 @@
 
    answer: b — Accumulator (AC)
 
-### Bus Architecture & Interfaces (14)
+39. **What is Microprocessor?** *[nipu bhai mcq 274]*  
+   (a) A multipurpose PLD that accepts binary data as input  
+   (b) A multipurpose PLD that accepts an integer as input  
+   (c) A multipurpose PLD that accepts whole numbers as input  
+   (d) A multipurpose PLD that accepts prime numbers as input
+
+   answer: a — A multipurpose PLD that accepts binary data as input
+
+40. **What is the role of a microprocessor in a computer system?** *[nipu bhai mcq 274]*  
+   (a) To manage input/output  
+   (b) To store data  
+   (c) To process instructions  
+   (d) To provide power to the system
+
+   answer: c — To process instructions
+
+41. **The instruction that is used when either of the logical processors is idle is** *[nipu bhai mcq 276]*  
+   (a) HOLD  
+   (b) HLDA  
+   (c) HALT  
+   (d) NONE
+
+   answer: c — HALT
+
+42. **The additional functionality that can be placed on the same chip of RISC is ___** *[nipu bhai mcq 276]*  
+   (a) Memory management units  
+   (b) Floating point units  
+   (c) Memory management and floating point arithmetic units  
+   (d) RAM, ROM
+
+   answer: c — Memory management and floating point arithmetic units
+
+43. **The instruction cycle of a microprocessor consists of:** *[nipu bhai mcq 277]*  
+   (a) Fetch and Decode  
+   (b) Fetch, Decode, Execute  
+   (c) Fetch, Decode, Execute, Store  
+   (d) Only Execute
+
+   answer: b — Fetch, Decode, Execute
+
+44. **In a tightly coupled system, when a processor is using the bus then the local bus of other processors is in ______** *[nipu bhai mcq 278]*  
+   (a) hold state  
+   (b) high impedance state  
+   (c) halt state  
+   (d) low impedance state
+
+   answer: b — high impedance state
+
+45. **Communication between processors using a common system bus and common memory takes place in ______** *[nipu bhai mcq 278]*  
+   (a) loosely coupled system  
+   (b) tightly coupled system  
+   (c) tightly and loosely coupled system  
+   (d) none of the mentioned
+
+   answer: b — tightly coupled system
+
+46. **If the segment descriptor bit, S=0, then the descriptor is** *[nipu bhai mcq 278]*  
+   (a) data segment descriptor  
+   (b) code segment descriptor  
+   (c) system descriptor  
+   (d) all of the mentioned
+
+   answer: c — system descriptor
+
+47. **Each logical processor maintains a set of architecture state which consists of ______** *[nipu bhai mcq 278]*  
+   (a) general purpose registers  
+   (b) machine state register  
+   (c) advanced programmed interrupt controller  
+   (d) all of the mentioned
+
+   answer: d — all of the mentioned
+
+### Bus Architecture & Interfaces (15)
 
 1. **The address bus flow in——** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 128 (ET: N/A)]*  
    a) Unidirectional  
@@ -495,7 +568,15 @@
 
    answer: b — Belongs to the control bus
 
-### Processor Generations & RISC vs CISC (7)
+15. **How does a microprocessor communicate with memory?** *[nipu bhai mcq 274]*  
+   (a) Using interrupts  
+   (b) Using buses  
+   (c) Using direct connections  
+   (d) Using DMA
+
+   answer: b — Using buses
+
+### Processor Generations & RISC vs CISC (10)
 
 1. **Which one is the 7$^{th}$ Generation intel processor?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 158 (ET: N/A)]*  
    A) Intel core i7-9850HL  
@@ -560,9 +641,33 @@
    answer: c — SIMD  
    explanation: SIMD applies a single instruction to multiple data items at the same time.
 
-## Memory Hierarchy (58)
+8. **Which was the first commercial microprocessor?** *[nipu bhai mcq 274]*  
+   (a) Intel 8086  
+   (b) Intel 4004  
+   (c) Intel 8088  
+   (d) Motorola 68000
 
-### Memory Hierarchy (55)
+   answer: b — Intel 4004
+
+9. **Which of the following microprocessors is a 32-bit processor?** *[nipu bhai mcq 278]*  
+   (a) 8085  
+   (b) 8086  
+   (c) 80286  
+   (d) 80386
+
+   answer: d — 80386
+
+10. **Which of the following is a type of microprocessor?** *[nipu bhai mcq 279]*  
+   (a) CISC  
+   (b) RISC  
+   (c) EPIC  
+   (d) All of the mentioned
+
+   answer: d — All of the mentioned
+
+## Memory Hierarchy (61)
+
+### Memory Hierarchy (58)
 
 1. **Considering computer memory speed, which one is correct order from highest to lowest?** *[Combined Bank Officer (IT) 04.10.2024 compact it 12 (ET: BIBM)]*  
    (a) RAM>Cache>Register SSD HDD  
@@ -1038,6 +1143,30 @@
 
    answer: b — Locality principle
 
+56. **The dirty bit(D) is set, before which operation is carried out** *[nipu bhai mcq 274]*  
+   (a) write  
+   (b) read  
+   (c) initialization  
+   (d) none of the mentioned
+
+   answer: a — write
+
+57. **Which of the following is the fastest memory in a microprocessor system?** *[nipu bhai mcq 278]*  
+   (a) Cache  
+   (b) RAM  
+   (c) ROM  
+   (d) Hard disk
+
+   answer: a — Cache
+
+58. **The page table cache is also known as ___** *[nipu bhai mcq 279]*  
+   (a) page table storage  
+   (b) storage buffer  
+   (c) translation look aside buffer  
+   (d) all of the mentioned
+
+   answer: c — translation look aside buffer
+
 ### Off-topic / Misplaced Questions (3)
 
 1. **What is the typical speed of USB version 3.0?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 102 (ET: N/A)]*  
@@ -1067,7 +1196,281 @@
    answer: b — Graphical User Interface  
    explanation: GUI stands for Graphical User Interface, which uses icons, menus, buttons and windows.
 
-## Addressing Modes & Instruction Formats (19)
+## Intel 8085 & 8086 Microprocessors (34)
+
+1. **Intel 8086 is a ___ bit processor.** *[nipu bhai mcq 274]*  
+   (a) 8  
+   (b) 16  
+   (c) 32  
+   (d) 64
+
+   answer: b — 16
+
+2. **Maximum memory addressable by Intel 8086 is:** *[nipu bhai mcq 275]*  
+   (a) 64 KB  
+   (b) 256 KB  
+   (c) 1 MB  
+   (d) 4 GB
+
+   answer: c — 1 MB
+
+3. **Number of general-purpose registers in 8086 is:** *[nipu bhai mcq 275]*  
+   (a) 4  
+   (b) 6  
+   (c) 8  
+   (d) 10
+
+   answer: c — 8
+
+4. **Segment registers in 8086 are:** *[nipu bhai mcq 275]*  
+   (a) 2  
+   (b) 3  
+   (c) 4  
+   (d) 5
+
+   answer: c — 4
+
+5. **Each segment in 8086 has a maximum size of:** *[nipu bhai mcq 275]*  
+   (a) 16 KB  
+   (b) 32 KB  
+   (c) 64 KB  
+   (d) 128 KB
+
+   answer: c — 64 KB
+
+6. **Physical address calculation in 8086 is:** *[nipu bhai mcq 275]*  
+   (a) Segment + Offset  
+   (b) Segment × 16 + Offset  
+   (c) Segment × 100h + Offset  
+   (d) Offset only
+
+   answer: b — Segment × 16 + Offset
+
+7. **Instruction queue size in 8086 is:** *[nipu bhai mcq 275]*  
+   (a) 3 bytes  
+   (b) 6 bytes  
+   (c) 8 bytes  
+   (d) 12 bytes
+
+   answer: b — 6 bytes
+
+8. **The two main units of 8086 are:** *[nipu bhai mcq 275]*  
+   (a) ALU & CU  
+   (b) EU & BIU  
+   (c) ALU & FPU  
+   (d) CU & MMU
+
+   answer: b — EU & BIU
+
+9. **The flag register in 8086 is of size:** *[nipu bhai mcq 275]*  
+   (a) 8 bits  
+   (b) 12 bits  
+   (c) 16 bits  
+   (d) 32 bits
+
+   answer: c — 16 bits
+
+10. **The Intel 8085 microprocessor is a ___ bit processor.** *[nipu bhai mcq 275]*  
+   (a) 4  
+   (b) 8  
+   (c) 16  
+   (d) 32
+
+   answer: b — 8
+
+11. **Clock frequency of Intel 8085 is typically:** *[nipu bhai mcq 275]*  
+   (a) 1 MHz  
+   (b) 3 MHz  
+   (c) 6 MHz  
+   (d) 12 MHz
+
+   answer: b — 3 MHz
+
+12. **The Intel 8085 uses how many address lines?** *[nipu bhai mcq 275]*  
+   (a) 8  
+   (b) 12  
+   (c) 16  
+   (d) 20
+
+   answer: c — 16
+
+13. **Intel 8086 belongs to which generation of microprocessors?** *[nipu bhai mcq 275]*  
+   (a) First  
+   (b) Second  
+   (c) Third  
+   (d) Fourth
+
+   answer: c — Third
+
+14. **The stack in 8086 grows in which direction?** *[nipu bhai mcq 275]*  
+   (a) Upward  
+   (b) Downward  
+   (c) Both  
+   (d) None
+
+   answer: b — Downward
+
+15. **Which register holds the address of the next instruction to be executed?** *[nipu bhai mcq 276]*  
+   (a) SP  
+   (b) BP  
+   (c) IP  
+   (d) AX
+
+   answer: c — IP
+
+16. **Intel 8086 supports how many addressing modes?** *[nipu bhai mcq 276]*  
+   (a) 4  
+   (b) 6  
+   (c) 8  
+   (d) 10
+
+   answer: c — 8
+
+17. **The 8086 divides memory into blocks called:** *[nipu bhai mcq 276]*  
+   (a) Words  
+   (b) Segments  
+   (c) Pages  
+   (d) Clusters
+
+   answer: b — Segments
+
+18. **The minimum and maximum mode in 8086 are decided by:** *[nipu bhai mcq 276]*  
+   (a) A15 pin  
+   (b) MN/MX pin  
+   (c) CLK pin  
+   (d) READY pin
+
+   answer: b — MN/MX pin
+
+19. **Which of the following is NOT a flag in 8086?** *[nipu bhai mcq 276]*  
+   (a) Carry Flag  
+   (b) Zero Flag  
+   (c) Overflow Flag  
+   (d) Program Counter Flag
+
+   answer: b — Zero Flag
+
+20. **The maximum clock frequency of Intel 8086 is:** *[nipu bhai mcq 276]*  
+   (a) 5 MHz  
+   (b) 8 MHz  
+   (c) 10 MHz  
+   (d) 12 MHz
+
+   answer: b — 8 MHz
+
+21. **In 8086, the BIU (Bus Interface Unit) is responsible for:** *[nipu bhai mcq 276]*  
+   (a) Execution of instructions  
+   (b) Fetching instructions and data  
+   (c) Arithmetic operations  
+   (d) Handling interrupts
+
+   answer: b — Fetching instructions and data
+
+22. **Which microprocessor introduced the concept of pipelining first?** *[nipu bhai mcq 276]*  
+   (a) Intel 8085  
+   (b) Intel 8086  
+   (c) Intel 80286  
+   (d) Intel 80386
+
+   answer: b — Intel 8086
+
+23. **The size of an instruction in 8086 can vary from:** *[nipu bhai mcq 276]*  
+   (a) 1 to 3 bytes  
+   (b) 1 to 4 bytes  
+   (c) 1 to 6 bytes  
+   (d) 1 to 7 bytes
+
+   answer: d — 1 to 7 bytes
+
+24. **In 8086, the default segment register for stack operations is:** *[nipu bhai mcq 277]*  
+   (a) DS  
+   (b) SS  
+   (c) CS  
+   (d) ES
+
+   answer: b — SS
+
+25. **Which register in 8086 holds the address of the next instruction within a code segment?** *[nipu bhai mcq 277]*  
+   (a) IP  
+   (b) BP  
+   (c) SP  
+   (d) AX
+
+   answer: a — IP
+
+26. **What is the size of the address bus in 8085?** *[nipu bhai mcq 277]*  
+   (a) 8 bits  
+   (b) 12 bits  
+   (c) 16 bits  
+   (d) 20 bits
+
+   answer: c — 16 bits
+
+27. **In 8086, which flag is set when the result of an operation is zero?** *[nipu bhai mcq 277]*  
+   (a) CF  
+   (b) ZF  
+   (c) SF  
+   (d) OF
+
+   answer: b — ZF
+
+28. **What is the size of the program counter in 8085?** *[nipu bhai mcq 277]*  
+   (a) 8 bits  
+   (b) 12 bits  
+   (c) 16 bits  
+   (d) 20 bits
+
+   answer: c — 16 bits
+
+29. **The 8086 microprocessor can access up to how much memory?** *[nipu bhai mcq 277]*  
+   (a) 64 KB  
+   (b) 256 KB  
+   (c) 1 MB  
+   (d) 4 GB
+
+   answer: c — 1 MB
+
+30. **In 8085, which register pair is used as a 16-bit register?** *[nipu bhai mcq 277]*  
+   (a) HL  
+   (b) BC  
+   (c) DE  
+   (d) All of these
+
+   answer: d — All of these
+
+31. **The 8086 microprocessor has how many pins?** *[nipu bhai mcq 277]*  
+   (a) 20  
+   (b) 32  
+   (c) 40  
+   (d) 64
+
+   answer: c — 40
+
+32. **Which flag indicates arithmetic overflow in 8086?** *[nipu bhai mcq 277]*  
+   (a) CF  
+   (b) ZF  
+   (c) OF  
+   (d) SF
+
+   answer: c — OF
+
+33. **The 8085 microprocessor has how many machine cycles?** *[nipu bhai mcq 278]*  
+   (a) 2  
+   (b) 3  
+   (c) 4  
+   (d) 5
+
+   answer: d — 5
+
+34. **Which of the following is a general-purpose register in Intel 80386/80486?** *[nipu bhai mcq 278]*  
+   (a) AX  
+   (b) BX  
+   (c) CX  
+   (d) All of the above
+
+   answer: d — All of the above
+
+## Addressing Modes & Instruction Formats (21)
 
 1. **Which of the following instructions required 1-address space?** *[nipu bhai mcq 251]*  
    (a) 2050  
@@ -1284,6 +1687,201 @@
    (d) 2$^{n+k}$, 2$^{n+1}$
 
    answer: c — 2$^k$.2$^n$
+
+20. **In assembly, what does the instruction ADD R1, R2, R3 do?** *[nipu bhai mcq 278]*  
+   (a) Adds R1 to R2 and stores in R3  
+   (b) Adds R2 and R3 and stores in R1  
+   (c) Adds R1 and R3 and stores in R2  
+   (d) Adds R2 to R3 and stores in R1
+
+   answer: b — Adds R2 and R3 and stores in R1
+
+21. **Which of the following addressing method does the instruction, MOV AX,[BX] represent?** *[nipu bhai mcq 279]*  
+   (a) register indirect addressing mode  
+   (b) direct addressing mode  
+   (c) register addressing mode  
+   (d) register relative addressing mode
+
+   answer: a — register indirect addressing mode
+
+## Assembly Language & Machine Code (18)
+
+1. **In which addressing mode, the effective address of the operand is generated by adding a constant value to the contents of the register?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 131 (ET: N/A)]*  
+   a) Absolute mode  
+   b) Indirect mode  
+   c) Immediate mode  
+   d) Index mode
+
+   answer: d — Index mode  
+   explanation: Index (displacement) addressing adds a constant offset to a register's contents to form the effective address.
+
+2. **Consider the following program fragment in assembly language:** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 107 (ET: N/A)]*
+   ```assembly
+   mov ax, 0h
+   mov cx, 0A h
+   doloop:
+   dac ax
+   loop doloop
+   ```
+   What is the value of ax and cx registers after the completion of the do loop?  
+   (a) ax=FFF5 h and cx=0h  
+   (b) ax=FFF6 h and cx=0h  
+   (c) ax=FFF7 h and cx=A h  
+   (d) ax=FFF5 h and cx=0A h
+
+   answer: b — ax=FFF6 h and cx=0h  
+   explanation: CX starts at 10, so the loop decrements AX ten times from 0 to -10, which is FFF6h in 16-bit two's complement, and LOOP leaves CX at 0.
+
+3. **Which is the immediate addressing mode in an 8086 microprocessor?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 164 (ET: N/A)]*  
+    a) MOV, AX, BX  
+    b) MOV, AX, [BX]  
+    c) MOV AX, 1000  
+    d) MOV Ax, [BX+1000]  
+
+    answer: c — MOV AX, 1000  
+    explanation: The operand 1000 is a constant supplied in the instruction itself, which is immediate addressing.
+
+3.1. **Consider the following relation-**
+    | employee |  
+    |---|  
+    | ID |  
+    | name |  
+    | \quad first_name |  
+    | \quad last_name |  
+    | address |  
+    | \quad city |  
+    | \quad zip |  
+    | birth_date |  
+    | age() |  
+    **Which is the composite attribute in the “employee” relation?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 164 (ET: N/A)]*  
+    a) age, ID  
+    b) birth_date  
+    c) name, address  
+    d) name, age
+
+    answer: c — name, address  
+    explanation: Both name and address are composite attributes made of sub-parts.
+
+4. **What is the difference between mnemonic codes & machine codes?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 270 (ET: N/A)]*  
+   a. Machine codes are in shorthand English & Mnemonic codes are high level language  
+   b. Machine codes are in Binary & Mnemonic codes are in shorthand English  
+   c. Mnemonic codes are in Binary & Machine codes are in shorthand English  
+   d. There is no difference
+
+   answer: b — Machine codes are in Binary & Mnemonic codes are in shorthand English  
+   explanation: The CPU executes binary machine code, and assembly mnemonics such as MOV and ADD are the readable shorthand an assembler translates into it.
+
+5. **Which assembly instruction loads data from memory into a register in a typical microprocessor?** *[nipu bhai mcq 274]*  
+   (a) MOV  
+   (b) STORE  
+   (c) ADD  
+   (d) JUMP
+
+   answer: a — MOV
+
+6. **Which instruction sets the carry flag?** *[nipu bhai mcq 274]*  
+   (a) CLC  
+   (b) STC  
+   (c) CLI  
+   (d) STI
+
+   answer: b — STC
+
+7. **Which instruction is used to restart execution from a specific memory location in 8085?** *[nipu bhai mcq 276]*  
+   (a) CALL  
+   (b) JMP  
+   (c) RST  
+   (d) RET
+
+   answer: c — RST
+
+8. **Which instruction in 8086 is used to halt the CPU?** *[nipu bhai mcq 276]*  
+   (a) JMP  
+   (b) CALL  
+   (c) HLT  
+   (d) INT
+
+   answer: c — HLT
+
+9. **In 8086, the MOV instruction is used for:** *[nipu bhai mcq 277]*  
+   (a) Data transfer  
+   (b) Arithmetic operation  
+   (c) Logical operation  
+   (d) Interrupt handling
+
+   answer: a — Data transfer
+
+10. **Which instruction is used to load the effective address into a register?** *[nipu bhai mcq 277]*  
+   (a) LEA  
+   (b) LDS  
+   (c) LES  
+   (d) LDA
+
+   answer: a — LEA
+
+11. **In 8086, which instruction is used to divide two numbers?** *[nipu bhai mcq 277]*  
+   (a) DIV  
+   (b) MUL  
+   (c) IDIV  
+   (d) IMUL
+
+   answer: a — DIV
+
+12. **Which instruction is used to multiply numbers in 8086?** *[nipu bhai mcq 277]*  
+   (a) ADD  
+   (b) MUL  
+   (c) IMUL  
+   (d) INC
+
+   answer: b — MUL
+
+13. **Which of the following is a conditional jump instruction in 8086?** *[nipu bhai mcq 278]*  
+   (a) JMP  
+   (b) CALL  
+   (c) JZ  
+   (d) INT
+
+   answer: c — JZ
+
+14. **The instruction RAL in 8085 performs:** *[nipu bhai mcq 278]*  
+   (a) Rotate left without carry  
+   (b) Rotate left through carry  
+   (c) Rotate right through carry  
+   (d) Rotate right without carry
+
+   answer: b — Rotate left through carry
+
+15. **Which instruction in assembly language can exchange the contents of two registers?** *[nipu bhai mcq 278]*  
+   (a) MOV  
+   (b) XCHG  
+   (c) CMP  
+   (d) ADD
+
+   answer: b — XCHG
+
+16. **Which instruction is used to increment the contents of a register in assembly language?** *[nipu bhai mcq 278]*  
+   (a) INC  
+   (b) ADD  
+   (c) MOV  
+   (d) SUB
+
+   answer: a — INC
+
+17. **The instruction CALL in 8086 is used for:** *[nipu bhai mcq 278]*  
+   (a) Looping  
+   (b) Subroutine call  
+   (c) Interrupt request  
+   (d) Stack pointer initialization
+
+   answer: b — Subroutine call
+
+18. **RET instruction in 8086 is used for:** *[nipu bhai mcq 279]*  
+   (a) Returning from an interrupt  
+   (b) Returning from a subroutine  
+   (c) Restarting execution  
+   (d) Returning to DOS
+
+   answer: b — Returning from a subroutine
 
 ## Secondary Storage (HDD & Disk Organization) (17)
 
@@ -1586,6 +2184,164 @@
    answer: c — branch prediction  
    explanation: Branch prediction guesses the correct path in advance and so reduces the stalls caused by control hazards.
 
+## Interrupts & I/O (16)
+
+1. **In case of vectored interrupt, interrupt vector means** *[nipu bhai mcq 252]*  
+   (a) The branch information from the source which interrupts the system  
+   (b) An address that points to a location in memory where the beginning address of the I/O service routine is stored  
+   (c) Both (a) and (b)  
+   (d) None of these
+
+   answer: c — Both (a) and (b)  
+   explanation: In vectored interrupt the interrupting source supplies the branch information, and in some computers this vector is an address pointing to where the I/O service routine begins in memory.
+
+2. **Consider the following I/O instruction format for IBM 370 I/O channel** *[nipu bhai mcq 252]*  
+   | Operation Code | Channel Address | Device Address |
+   |---|---|---|
+
+   Then operation code specifies
+
+   1. Test I/O
+   2. Test channel
+   3. Store channel identification
+   4. Halt device
+
+   (a) Only 1 and 4  
+   (b) Only 2 and 3  
+   (c) 1, 2, 3 and 4  
+   (d) Only 1, 3 and 4
+
+   answer: c — 1, 2, 3 and 4  
+   explanation: The operation code of the IBM 370 I/O format specifies all of test I/O, test channel, store channel identification and halt device.
+
+3. **Assume that the memory is byte addressable and the word size is 32 bits. If an interrupt occurs during the execution of the instruction "INC R3". What return address will be pushed on to the stack?** *[nipu bhai mcq 255]*  
+   | Location | Operation |
+   |---|---|
+   | 1000-1007 | R₁ ← M[3000] |
+   | 1008-1011 | |
+   | 1012-1015 | R₂ ← M[R2] |
+   | 1016-1019 | R₂ ← R₁ + R₂ |
+   | 1020-1023 | M[R₃] ← R₂ |
+   | 1024-1031 | R₃ ← R₃ + 1 |
+
+   (a) 1006  
+   (b) 1020  
+   (c) 1024  
+   (d) 1040
+
+   answer: c — 1024  
+   explanation: Instruction INC R3 occupies locations 1024-1031, so the return address 1024 is pushed onto the stack.
+
+4. **A device employing INTA line for device interrupt puts the CALL instruction on the data bus while** *[nipu bhai mcq 255]*  
+   (a) INTA is active  
+   (b) HOLD is active  
+   (c) READY is active  
+   (d) None of these
+
+   answer: b — HOLD is active  
+   explanation: The book gives option (b), HOLD is active, as the answer.
+
+5. **An interrupt that can be temporarily ignored by the counter is known as** *[nipu bhai mcq 255]*  
+   (a) Vectored interrupt  
+   (b) Non-maskable interrupt  
+   (c) Maskable interrupt  
+   (d) Low priority interrupt
+
+   answer: c — Maskable interrupt  
+   explanation: A maskable interrupt can be temporarily ignored by the processor, while a non-maskable one cannot.
+
+6. **A hardware interrupt is** *[nipu bhai mcq 256]*  
+   (a) Also called an internal interrupt  
+   (b) Also called an external interrupt  
+   (c) An I/O interrupt  
+   (d) A clock interrupt
+
+   answer: b — Also called an external interrupt  
+   explanation: A hardware interrupt is generated by hardware devices when something unusual happens, so it is also called an external interrupt.
+
+7. **Interrupt-driven I/O is preferred over polling because it:** *[49 Special BCS nipu bhai mcq 264]*  
+   (a) reduces CPU idle time  
+   (b) is slower  
+   (c) uses more memory  
+   (d) requires fewer devices
+
+   answer: a — reduces CPU idle time  
+   explanation: Interrupt-driven I/O lets the CPU do other work until the device signals, so it reduces CPU idle time compared with polling.
+
+8. **Which of the following is classified as an internal interrupt?** *[SO-IT-25 (22 based) nipu bhai mcq 265]*  
+   (a) Interrupt caused by abnormal power condition  
+   (b) Interrupt caused by performing a divide-by-zero operation  
+   (c) Interrupt caused by completion of IO  
+   (d) Interrupt caused by memory parity error
+
+   answer: b — Interrupt caused by performing a divide-by-zero operation  
+   explanation: A divide-by-zero error occurs inside the CPU during program execution, so it is an internal interrupt.
+
+9. **A printer prints 400 characters per second. The printer uses interrupt-driven I/O and each character printed requires an interrupt that takes 50 microseconds. What percentage of the printer's CPU is available to do other work during printing? (Other overheads may be ignored.)** *[SO-IT-25 (22 based) nipu bhai mcq 265]*  
+   (a) 98%  
+   (b) 96%  
+   (c) 4%  
+   (d) 2%
+
+   answer: a — 98%  
+   explanation: The interrupts take 400 x 50 microseconds = 20 ms per second, so the CPU is free 980 ms, or 98%, of the time.
+
+10. **What is signified by the term Direct Memory Access (DMA) ?** *[nipu bhai mcq 245]*  
+   (a) A less efficient I/O mechanism than interrupts for single byte transfer operations.  
+   (b) A class of multiprocessor computers.  
+   (c) A mechanism used by the I/O system to bypass the memory management functions of an operating system.  
+   (d) A more efficient I/O mechanism than 'programmed I/O' for single byte transfer operations.
+
+   answer: d — A more efficient I/O mechanism than 'programmed I/O' for single byte transfer operations.
+
+11. **Which one is required while establishing the communication link between CPU and peripherals?** *[nipu bhai mcq 245]*  
+   (a) Synchronization mechanism  
+   (b) Conversion of signal values  
+   (c) Operating modes  
+   (d) All of these
+
+   answer: d — All of these
+
+12. **Which one is not a type of I/O channel?** *[nipu bhai mcq 246]*  
+   (a) Multiplexer  
+   (b) Selector  
+   (c) Block-multiplexer  
+   (d) None of these
+
+   answer: d — None of these
+
+13. **The interrupt request that is independent of IF flag is** *[nipu bhai mcq 274]*  
+   (a) NMI  
+   (b) TRAP  
+   (c) Divide by zero  
+   (d) All of the mentioned
+
+   answer: d — All of the mentioned
+
+14. **Which type of interrupts are triggered by external devices?** *[nipu bhai mcq 277]*  
+   (a) Hardware interrupts  
+   (b) Software interrupts  
+   (c) Maskable interrupts  
+   (d) Non-maskable interrupts
+
+   answer: a — Hardware interrupts
+
+15. **Which of the following is a non-maskable interrupt in 8085?** *[nipu bhai mcq 277]*  
+   (a) RST 5.5  
+   (b) RST 7.5  
+   (c) RST 6.5  
+   (d) TRAP
+
+   answer: d — TRAP
+
+16. **Which interrupt type is used by the INT instruction in 8086?** *[nipu bhai mcq 277]*  
+   (a) Software interrupt  
+   (b) Hardware interrupt  
+   (c) Non-maskable interrupt  
+   (d) TRAP
+
+   answer: a — Software interrupt
+
 ## Control Unit & Microprogramming (13)
 
 1. **Programming that actually controls the path of the data within the computer is called** *[nipu bhai mcq 256]*  
@@ -1715,132 +2471,6 @@
 
    answer: a — Synchronously
 
-## Interrupts & I/O (12)
-
-1. **In case of vectored interrupt, interrupt vector means** *[nipu bhai mcq 252]*  
-   (a) The branch information from the source which interrupts the system  
-   (b) An address that points to a location in memory where the beginning address of the I/O service routine is stored  
-   (c) Both (a) and (b)  
-   (d) None of these
-
-   answer: c — Both (a) and (b)  
-   explanation: In vectored interrupt the interrupting source supplies the branch information, and in some computers this vector is an address pointing to where the I/O service routine begins in memory.
-
-2. **Consider the following I/O instruction format for IBM 370 I/O channel** *[nipu bhai mcq 252]*  
-   | Operation Code | Channel Address | Device Address |
-   |---|---|---|
-
-   Then operation code specifies
-
-   1. Test I/O
-   2. Test channel
-   3. Store channel identification
-   4. Halt device
-
-   (a) Only 1 and 4  
-   (b) Only 2 and 3  
-   (c) 1, 2, 3 and 4  
-   (d) Only 1, 3 and 4
-
-   answer: c — 1, 2, 3 and 4  
-   explanation: The operation code of the IBM 370 I/O format specifies all of test I/O, test channel, store channel identification and halt device.
-
-3. **Assume that the memory is byte addressable and the word size is 32 bits. If an interrupt occurs during the execution of the instruction "INC R3". What return address will be pushed on to the stack?** *[nipu bhai mcq 255]*  
-   | Location | Operation |
-   |---|---|
-   | 1000-1007 | R₁ ← M[3000] |
-   | 1008-1011 | |
-   | 1012-1015 | R₂ ← M[R2] |
-   | 1016-1019 | R₂ ← R₁ + R₂ |
-   | 1020-1023 | M[R₃] ← R₂ |
-   | 1024-1031 | R₃ ← R₃ + 1 |
-
-   (a) 1006  
-   (b) 1020  
-   (c) 1024  
-   (d) 1040
-
-   answer: c — 1024  
-   explanation: Instruction INC R3 occupies locations 1024-1031, so the return address 1024 is pushed onto the stack.
-
-4. **A device employing INTA line for device interrupt puts the CALL instruction on the data bus while** *[nipu bhai mcq 255]*  
-   (a) INTA is active  
-   (b) HOLD is active  
-   (c) READY is active  
-   (d) None of these
-
-   answer: b — HOLD is active  
-   explanation: The book gives option (b), HOLD is active, as the answer.
-
-5. **An interrupt that can be temporarily ignored by the counter is known as** *[nipu bhai mcq 255]*  
-   (a) Vectored interrupt  
-   (b) Non-maskable interrupt  
-   (c) Maskable interrupt  
-   (d) Low priority interrupt
-
-   answer: c — Maskable interrupt  
-   explanation: A maskable interrupt can be temporarily ignored by the processor, while a non-maskable one cannot.
-
-6. **A hardware interrupt is** *[nipu bhai mcq 256]*  
-   (a) Also called an internal interrupt  
-   (b) Also called an external interrupt  
-   (c) An I/O interrupt  
-   (d) A clock interrupt
-
-   answer: b — Also called an external interrupt  
-   explanation: A hardware interrupt is generated by hardware devices when something unusual happens, so it is also called an external interrupt.
-
-7. **Interrupt-driven I/O is preferred over polling because it:** *[49 Special BCS nipu bhai mcq 264]*  
-   (a) reduces CPU idle time  
-   (b) is slower  
-   (c) uses more memory  
-   (d) requires fewer devices
-
-   answer: a — reduces CPU idle time  
-   explanation: Interrupt-driven I/O lets the CPU do other work until the device signals, so it reduces CPU idle time compared with polling.
-
-8. **Which of the following is classified as an internal interrupt?** *[SO-IT-25 (22 based) nipu bhai mcq 265]*  
-   (a) Interrupt caused by abnormal power condition  
-   (b) Interrupt caused by performing a divide-by-zero operation  
-   (c) Interrupt caused by completion of IO  
-   (d) Interrupt caused by memory parity error
-
-   answer: b — Interrupt caused by performing a divide-by-zero operation  
-   explanation: A divide-by-zero error occurs inside the CPU during program execution, so it is an internal interrupt.
-
-9. **A printer prints 400 characters per second. The printer uses interrupt-driven I/O and each character printed requires an interrupt that takes 50 microseconds. What percentage of the printer's CPU is available to do other work during printing? (Other overheads may be ignored.)** *[SO-IT-25 (22 based) nipu bhai mcq 265]*  
-   (a) 98%  
-   (b) 96%  
-   (c) 4%  
-   (d) 2%
-
-   answer: a — 98%  
-   explanation: The interrupts take 400 x 50 microseconds = 20 ms per second, so the CPU is free 980 ms, or 98%, of the time.
-
-10. **What is signified by the term Direct Memory Access (DMA) ?** *[nipu bhai mcq 245]*  
-   (a) A less efficient I/O mechanism than interrupts for single byte transfer operations.  
-   (b) A class of multiprocessor computers.  
-   (c) A mechanism used by the I/O system to bypass the memory management functions of an operating system.  
-   (d) A more efficient I/O mechanism than 'programmed I/O' for single byte transfer operations.
-
-   answer: d — A more efficient I/O mechanism than 'programmed I/O' for single byte transfer operations.
-
-11. **Which one is required while establishing the communication link between CPU and peripherals?** *[nipu bhai mcq 245]*  
-   (a) Synchronization mechanism  
-   (b) Conversion of signal values  
-   (c) Operating modes  
-   (d) All of these
-
-   answer: d — All of these
-
-12. **Which one is not a type of I/O channel?** *[nipu bhai mcq 246]*  
-   (a) Multiplexer  
-   (b) Selector  
-   (c) Block-multiplexer  
-   (d) None of these
-
-   answer: d — None of these
-
 ## RAID & Storage Architecture (7)
 
 1. **Which RAID level creates a mirror of all disks for storing data?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 126 (ET: N/A)]*  
@@ -1905,70 +2535,3 @@
 
    answer: B — 4 TB  
    explanation: RAID 10 mirrors data and stripes across mirrored pairs; with four equal disks, usable capacity is approximately half the raw capacity: 4 TB.
-
-## Assembly Language & Machine Code (4)
-
-1. **In which addressing mode, the effective address of the operand is generated by adding a constant value to the contents of the register?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 131 (ET: N/A)]*  
-   a) Absolute mode  
-   b) Indirect mode  
-   c) Immediate mode  
-   d) Index mode
-
-   answer: d — Index mode  
-   explanation: Index (displacement) addressing adds a constant offset to a register's contents to form the effective address.
-
-2. **Consider the following program fragment in assembly language:** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 107 (ET: N/A)]*
-   ```assembly
-   mov ax, 0h
-   mov cx, 0A h
-   doloop:
-   dac ax
-   loop doloop
-   ```
-   What is the value of ax and cx registers after the completion of the do loop?  
-   (a) ax=FFF5 h and cx=0h  
-   (b) ax=FFF6 h and cx=0h  
-   (c) ax=FFF7 h and cx=A h  
-   (d) ax=FFF5 h and cx=0A h
-
-   answer: b — ax=FFF6 h and cx=0h  
-   explanation: CX starts at 10, so the loop decrements AX ten times from 0 to -10, which is FFF6h in 16-bit two's complement, and LOOP leaves CX at 0.
-
-3. **Which is the immediate addressing mode in an 8086 microprocessor?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 164 (ET: N/A)]*  
-    a) MOV, AX, BX  
-    b) MOV, AX, [BX]  
-    c) MOV AX, 1000  
-    d) MOV Ax, [BX+1000]  
-
-    answer: c — MOV AX, 1000  
-    explanation: The operand 1000 is a constant supplied in the instruction itself, which is immediate addressing.
-
-3.1. **Consider the following relation-**
-    | employee |  
-    |---|  
-    | ID |  
-    | name |  
-    | \quad first_name |  
-    | \quad last_name |  
-    | address |  
-    | \quad city |  
-    | \quad zip |  
-    | birth_date |  
-    | age() |  
-    **Which is the composite attribute in the “employee” relation?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 164 (ET: N/A)]*  
-    a) age, ID  
-    b) birth_date  
-    c) name, address  
-    d) name, age
-
-    answer: c — name, address  
-    explanation: Both name and address are composite attributes made of sub-parts.
-
-4. **What is the difference between mnemonic codes & machine codes?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 270 (ET: N/A)]*  
-   a. Machine codes are in shorthand English & Mnemonic codes are high level language  
-   b. Machine codes are in Binary & Mnemonic codes are in shorthand English  
-   c. Mnemonic codes are in Binary & Machine codes are in shorthand English  
-   d. There is no difference
-
-   answer: b — Machine codes are in Binary & Mnemonic codes are in shorthand English  
-   explanation: The CPU executes binary machine code, and assembly mnemonics such as MOV and ADD are the readable shorthand an assembler translates into it.
