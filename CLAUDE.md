@@ -234,6 +234,116 @@ for fn in sorted(os.listdir(sys.argv[1])):
 
 ---
 
+# RULE 1c — Question provenance: what counts as a previous-year question
+
+The MCQ bank holds two kinds of question, and **the tag is the only thing that tells them apart** — never the folder, never the file. Any frequency or "which exam asked what" analysis must classify every question with the rule below *before* counting anything.
+
+The tag sits on the question line as `*[source]*`. A merged duplicate carries both tags: `*[source A], [source B]*`. Split on `], [` and classify **each part**.
+
+| Class | How to recognise the part | Previous-year? |
+|---|---|---|
+| Real past paper, original bank | the part has no `nipu bhai mcq` in it | **yes** |
+| Real past paper, transcribed from the Nipu bhai book | the part has an exam name **before** `nipu bhai mcq` — e.g. `Combined Bank Senior Officer (IT) 2025 nipu bhai mcq 42` | **yes** |
+| Book practice question (never came in an exam) | the part **starts with** `nipu bhai mcq` — e.g. `nipu bhai mcq 164` | **no** |
+
+A question is previous-year if **any** of its parts is.
+
+So this is a **prefix test, not a substring test**. `"nipu bhai mcq" in part` is wrong — it also catches the 293 real past-paper questions the book supplied. Use `part.strip().startswith("nipu bhai mcq")` to exclude practice questions only.
+
+Current split in `all-previous-year-question/mcq/` (5,109 questions):
+
+| Class | Questions |
+|---|---|
+| previous-year, original bank | 3,313 |
+| previous-year, from the book | 293 |
+| book practice only | 1,491 |
+| no tag yet — tag it when you touch it | 12 |
+
+Two consequences that are easy to get wrong:
+
+- **`Suggestion/` statistics must exclude the practice questions.** They are ~29% of the MCQ bank and came from no exam, so counting them inflates topic frequency and makes a suggestion sheet lie.
+- **Both kinds stay in the same topic file.** They are separated by tag, not by folder. Keeping them together is what makes dedupe possible — 79 questions are already merged, and some of those merges proved that a book question and a bank past-paper question were the same question. Splitting them into separate folders would also strand the 293 real past-paper questions outside the previous-year set.
+
+Tags are spelled out in full, never as acronyms — see **RULE 1d**.
+
+---
+
+# RULE 1d — MASTER RULE: exam name tags are written in full, never as acronyms
+
+**Every source tag on every question, in `all-previous-year-question/` and `all-previous-year-answer/`, written and MCQ alike, spells the post name out in full. Never write the acronym.**
+
+Write `Assistant Maintenance Engineer`, never `AME`. This is not a style preference — an acronym splits one exam into two buckets, and then every "which exam asked what" count is wrong. The same exam was already written five different ways (`Ofc IT-2026`, `Officer(IT)-2026`, `SO IT-2026`, `SO-IT-2026`, `Com. Bank(Ofc. IT)-2026`) before this rule existed.
+
+## Tag shape
+
+```
+*[<Organisation> <Post> (<Discipline>) <Year or dd.mm.yyyy> <source reference>]*
+```
+
+- The year is **four digits** — `2025`, never `25`.
+- Capitalisation is Title Case: `49th Special BCS`, not `49th special BCS` / `49 Special BCS` / `49th BCS Special`.
+- `(IT)`, `(ICT)`, `(IT/ICT)`, `(CSE)`, `(Software)` stay as they are — they are disciplines, not posts.
+- An acronym **in parentheses straight after its own full form** is a gloss, not a violation: `BREB Assistant Programmer (AP) 21.02.2025` and `Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021` are both correct. Keep them.
+- `(ET: <taker>)` is the exam-taker marker, not a post — leave it alone. So is `Senior Officer (AHE)`, which is that exam's established name in this bank.
+- `<source reference>` is the provenance marker the bank already uses: `compact it <n> (ET: <taker>)` or `nipu bhai mcq <page>`. Do not drop it.
+
+## Post names — always expand
+
+| Never write | Always write |
+|---|---|
+| SO | Senior Officer |
+| O / Ofc / Ofc. / Off / OFF | Officer |
+| AP | Assistant Programmer |
+| AME | Assistant Maintenance Engineer |
+| ANE | Assistant Network Engineer |
+| AE | Assistant Engineer |
+| TW | Technical Writer |
+| SAE | Sub-Assistant Engineer |
+| AHE | Assistant Hardware Engineer |
+| AHME | Assistant Hardware Maintenance Engineer |
+| AD | Assistant Director |
+| SAD | Sub-Assistant Director |
+| ADA / ADBA | Assistant Database Administrator |
+| ASE | Assistant System Engineer |
+| ET | Executive Trainee |
+| AM | Assistant Manager |
+| JAM | Junior Assistant Manager |
+| AJE | Assistant Junior Engineer |
+| AGM | Assistant General Manager |
+| AEC | Assistant Enforcement Coordinator |
+| DEO | Data Entry Operator |
+
+## Organisation names — always expand
+
+| Never write | Always write |
+|---|---|
+| BB | Bangladesh Bank |
+| SBL | Sonali Bank Ltd. |
+| JBL | Janata Bank Ltd. |
+| SBL&JBL / SBL,JBL | Sonali & Janata Bank Ltd. |
+| PKB | Probashi Kallyan Bank |
+| Com. / Com / Combined | Combined Bank |
+| HBFC | House Building Finance Corporation |
+| KB | Karmasangsthan Bank |
+
+An organisation whose acronym **is** its own official name keeps the acronym, because spelling it out helps nobody and the bank's existing tags already use it: `BPSC`, `BREB`, `BTCL`, `BTRC`, `BCC`, `BCIC`, `BDCCL`, `NPCBL`, `PGCB`, `BPDB`, `DESCO`, `DPDC`, `EGCB`, `NESCO`, `RPGCL`, `BCPCL`, `NSI`, `ICB`, `BCS`, `RAKUB`, `NTRCA`, `CAAB`, `BSCCPL`, `APSCL`.
+
+## Before you write a new tag
+
+Check the tag against the names already in the bank and **reuse the existing spelling** rather than inventing a second one:
+
+```bash
+grep -rhoE '\*\[[^]]+\]\*' all-previous-year-question/mcq/*.md | sort -u | grep -i '<post or org>'
+```
+
+If the source printed a post you cannot identify with certainty, expand only as far as you are sure and tell the user in your reply — never guess a post name into a tag.
+
+## Still unconfirmed
+
+The book printed these with the post missing, garbled or ambiguous, so they were expanded only as far as was certain and need the user's confirmation: `Janata Bank Ltd. AEO (IT) 2015`, `SBI 2008`, `Bangladesh Bank (IT) 2016`, `Combined Bank (IT/ICT) 2018`, `NACTAR AI (ICT) 2020`, `NPCBL (Software) 2023`, `JU CSE Admission 2016`.
+
+---
+
 # RULE 2 — Commits
 
 - Commit body must say **`Committed by Daihan`**.
