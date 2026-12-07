@@ -2359,7 +2359,7 @@ Answer: The graph figure was not printed with the question, so this weighted gra
 
    *Sort every edge by weight, then add each in turn **unless it closes a cycle** — a disjoint-set structure answers that question almost instantly. Stop when V−1 edges have been taken. Cost **O(E log E)**, dominated by the sort. (Diagram: GeeksforGeeks, "Kruskal's Minimum Spanning Tree Algorithm".)*
 
-3. **Shortest path বের করা : Dijkstra's Algorithm** *[BTCL - JAM ( Technical) 05.04.2024 compact it 383 (ET: BUET)]*
+3. **Shortest path বের করা : Dijkstra's Algorithm** *[BTCL - Junior Assistant Manager ( Technical) 05.04.2024 compact it 383 (ET: BUET)]*
 
 Answer: Dijkstra's algorithm finds the shortest path from one source vertex to every other vertex in a graph with non-negative edge weights. It is a greedy algorithm.
 
@@ -3828,7 +3828,7 @@ Answer: (Answered in English, as required for IT topics.)
     - Use `low <= high`, not `low < high` — with `<` a one-element search space is skipped and a valid match is missed.
     - A recursive version is equally acceptable, but costs `O(log n)` stack space instead of `O(1)`.
 
-11. **যে কোন একটা array নাও, সেই array থেকে একটি সংখ্যার binary search করার step গুলো লিখ এবং এর time complexity কত হবে তা বের কর।** *[DPDC ( Technical part) JAM (ICT) 2020 compact it 973-974 (ET: BUET)]*
+11. **যে কোন একটা array নাও, সেই array থেকে একটি সংখ্যার binary search করার step গুলো লিখ এবং এর time complexity কত হবে তা বের কর।** *[DPDC ( Technical part) Junior Assistant Manager (ICT) 2020 compact it 973-974 (ET: BUET)]*
 
 Answer: Take the sorted array `A = 2, 5, 8, 12, 16, 23, 38, 56, 72, 91` (n = 10, indices 0 to 9) and search for `23`.
 

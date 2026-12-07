@@ -3785,7 +3785,7 @@ Ministry  of  Women  and  Children  Affairs
 
 - **মনে রাখার মতো বিষয়:** সংবাদ-অনুচ্ছেদের অনুবাদে **সংখ্যাগুলো হুবহু ঠিক রাখা** সবচেয়ে জরুরি — একটি শূন্য এদিক-ওদিক হলে পুরো অর্থ বদলে যায়। অনুবাদ শেষে সংখ্যাগুলো মিলিয়ে নিন।
 
-19. **Translate into English: "আমি কাজটি অবশ্যই করায় নিব।"** *[Bangladesh Computer Council (BCC) Post: AP/Technical Writer (TW), ANE Marks: 80; Date: 18 Oct 2025 [bitbox it book 238]]*
+19. **Translate into English: "আমি কাজটি অবশ্যই করায় নিব।"** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 238]]*
 
 
 Answer: **"I will definitely get the work done."** *(বিকল্প: "I will certainly have the work done." / "I must get the work done.")*

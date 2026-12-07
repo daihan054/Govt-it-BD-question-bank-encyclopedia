@@ -114,7 +114,7 @@
 
 7. **(i) ‘Knowledge’ কী? Human Knowledge কে Computer এ প্রকাশ করার একটি flow diagram দেখান।** *[BPSC Assistant Network Engineer 2020 compact it 952 (ET: N/A)]*
 
-8. **Who is Largely credited for breaking the German Enigma codes that provided a foundation for artificial intelligence?** *[Sadharan Bima Corporation Programmer/ AP/AME 2020 compact it 1002 (ET: DU)]*
+8. **Who is Largely credited for breaking the German Enigma codes that provided a foundation for artificial intelligence?** *[Sadharan Bima Corporation Programmer/ Assistant Programmer/Assistant Maintenance Engineer 2020 compact it 1002 (ET: DU)]*
 
 9. **What is Natural Language Processing (NLP)? Discuss its major techniques and applications.** *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
 

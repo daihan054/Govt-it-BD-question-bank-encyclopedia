@@ -250,7 +250,7 @@ ii. The data were collected and it were analyzed carefully.
 18. **Translate the following passage into English.** *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
 করোনার টিকা বাজারে এলে দেশের সবার জন্য তা সংগ্রহ করতে চায় সরকার। ধারণা করা হচ্ছে, সবার জন্য টিকা সংগ্রহে ১৭ হাজার কোটি টাকার প্রয়োজন হবে। এই অর্থ সংগ্রহে উন্নয়ন সহযোগীদের সহায়তা চাওয়ার সিদ্ধান্ত নিয়েছে সরকার। ধারণা করা হচ্ছে, জনপ্রতি দুই ডোজ টিকার প্রয়োজন হতে পারে। এর দাম পড়তে পারে ১০ থেকে ১২ ডলার বা কমবেশি এক হাজার টাকা। পরিসংখ্যান ব্যুরো (বিবিএস) তথ্য অনুযায়ী দেশের জনসংখ্যা এখন ১৬ কোটি ৫০ লাখ। সে হিসাবে মোট ১৭ হাজার ২০০ কোটি টাকার প্রয়োজন হবে। স্বাস্থ্য মন্ত্রণালয় থেকে প্রাথমিক এই হিসাব করা হয়েছে বলে ইতোমধ্যে সূত্র জানিয়েছে। এই অর্থের চাহিদা মাথায় রেখেই উন্নয়ন সহযোগীদের সহায়তা চাওয়া হচ্ছে।
 
-19. **Translate into English: "আমি কাজটি অবশ্যই করায় নিব।"** *[Bangladesh Computer Council (BCC) Post: AP/Technical Writer (TW), ANE Marks: 80; Date: 18 Oct 2025 [bitbox it book 238]]*
+19. **Translate into English: "আমি কাজটি অবশ্যই করায় নিব।"** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 238]]*
 
 20. **a. Translate the passage on 21st February from Bengali to English.** *[ICB Securities Trading Company Limited Assistant Programmer 27.06.2026 debug it (ET: N/A)]*
 

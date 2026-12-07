@@ -5746,7 +5746,7 @@ Answer: Difference between an HTTP session and HTTP cookies
    - Two security attributes the session cookie must carry: `HttpOnly`, so JavaScript cannot read it — this is what limits the damage of an XSS flaw — and `Secure`, so it is sent only over HTTPS. Adding `SameSite=Strict` is the main defence against `CSRF`.
    - The scalability problem worth naming: because the session lives on `one` server, a load balancer must send that user's requests back to the same machine (`sticky sessions`), or the sessions must be held in shared storage such as `Redis`. The alternative modern approach is a `JWT` — a signed token the client holds, which carries the identity itself, so the server keeps no session at all.
 
-10. **It is a small price of data stored on a user's computer by the web browser while browsing a website. What we are talking about?** *[Sadharan Bima Corporation Programmer/ AP/AME 2020 compact it 1002 (ET: DU)], [BSEC Assistant Director (MIS) 2021 compact it 938 (ET: IBA)]*
+10. **It is a small price of data stored on a user's computer by the web browser while browsing a website. What we are talking about?** *[Sadharan Bima Corporation Programmer/ Assistant Programmer/Assistant Maintenance Engineer 2020 compact it 1002 (ET: DU)], [BSEC Assistant Director (MIS) 2021 compact it 938 (ET: IBA)]*
 
 Answer: The answer is a `cookie` — more precisely an `HTTP cookie`, also called a web cookie or browser cookie.
     ```

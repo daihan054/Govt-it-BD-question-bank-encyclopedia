@@ -221,7 +221,7 @@
 
 25. **কোভিড-১৯ এর ক্ষতিকারক প্রভাব মোকাবেলায় তথ্য প্রযুক্তির প্রয়োগ ও ভূমিকার উপর একটি সংক্ষিপ্ত রচনা বাংলায় লিখুন।** *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
 
-26. **"৩৬ জুলাই" বিষয়ে একটি অনুচ্ছেদ লিখ। (৩ নম্বর)** *[Bangladesh Computer Council (BCC) Post: AP/Technical Writer (TW), ANE Marks: 80; Date: 18 Oct 2025 [bitbox it book 238]]*
+26. **"৩৬ জুলাই" বিষয়ে একটি অনুচ্ছেদ লিখ। (৩ নম্বর)** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 238]]*
 
 27. **রচনা লিখুনঃ “সমাজে নৈতিকতার ভূমিকা” (০৭)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 315]]*
 
@@ -260,7 +260,7 @@
 
 ### Translation (2)
 
-1. **Translate ৩টি বাক্য বাংলা থেকে ইংরেজিতে।** *[Bangladesh Computer Council (BCC) Post: AP/Technical Writer (TW), ANE Marks: 80; Date: 18 Oct 2025 [bitbox it book 238]]*
+1. **Translate ৩টি বাক্য বাংলা থেকে ইংরেজিতে।** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 238]]*
 
 2. **Translation [Bangla to English]** *[compact it 523]*
 মুক্তিযুদ্ধের ফল সরূপ নীতিগত ভিত্তিতে ব্যাংক খাতের প্রতিষ্ঠানসমূহ জাতীয়করণ করা হয় ১৯৭২ সালে। এ সময়ে ব্যাংক খাতের প্রতিষ্ঠান ও বেসরকারি শেয়ার কেটে নিয়ে সাঙ্গভাবে অর্থনীতির রপ্তানির প্রয়োজনে শিক্ষিতদের নিয়ে একটি প্রস্তাবনার উপর ভিত্তি করে বাংলাদেশ অর্থনৈতিক পুনর্গঠনের মধ্য দিয়ে মৌলিক চাহিদাগুলো মেটাতে একটি সরকার গঠন করে। বাস্তবতায়, জাতীয়করণ কার্যক্রমের আগে ও পরে ব্যাংক ও শিল্পখাতের মধ্যে যথার্থভাবে তত্ব না দেয়ার অবস্থান ছিল। এ অবস্থায় সময়ের বড় একটি ফ্যাক্টর সরকারপ্রধান অর্থে মুক্তিযুদ্ধ ছিল।

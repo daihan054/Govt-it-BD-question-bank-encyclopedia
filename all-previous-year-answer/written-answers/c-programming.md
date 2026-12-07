@@ -7742,7 +7742,7 @@ Answer:
    - The matching result for **odd** numbers up to n is **`k²`** where `k = (n+1)/2`.
    - Complexity: loop **O(n)**, formula **O(1)**. Giving both shows you understand the mathematics behind the loop.
 
-115. **Write a program/code to find the largest number in an array of 10 elements.** *[Bangladesh Computer Council (BCC) Post: AP/TW Mark: 4*10=40; Date: 18 Oct 2025 [bitbox it book 241]]*
+115. **Write a program/code to find the largest number in an array of 10 elements.** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer Mark: 4*10=40; Date: 18 Oct 2025 [bitbox it book 241]]*
 
    Answer:
 
@@ -10938,7 +10938,7 @@ int main(){
     - Two traps in one question — the embedded `\0` shortening `strlen`, and `*++s` skipping the first character.
     - The program also omits `<stdio.h>` while calling `printf`, which a strict compiler would flag.
 
-31. **After compilation and execution, what will be output in the following code:** *[DPDC ( Technical part) JAM (ICT) 2020 compact it 972 (ET: BUET)]*
+31. **After compilation and execution, what will be output in the following code:** *[DPDC ( Technical part) Junior Assistant Manager (ICT) 2020 compact it 972 (ET: BUET)]*
 
 Answer: The question is `incomplete` — the code is not present. Common classes of behaviour such questions test are set out below.
 
@@ -15813,7 +15813,7 @@ Answer:
    - For `N = 10` the output is `1 3 5 7 9`.
    - An alternative is `i = i + 1` with a check `if (i % 2 != 0)`, but stepping by 2 is half the work.
 
-3. **১ থেকে ১০০ পর্যন্ত নাম্বার প্রদর্শনের ফ্লোচার্ট আক।** *[BTCL - JAM ( Technical) 05.04.2024 compact it 381 (ET: BUET)]*
+3. **১ থেকে ১০০ পর্যন্ত নাম্বার প্রদর্শনের ফ্লোচার্ট আক।** *[BTCL - Junior Assistant Manager ( Technical) 05.04.2024 compact it 381 (ET: BUET)]*
 
 Answer:
 

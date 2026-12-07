@@ -3025,7 +3025,7 @@ Answer: (Answered in English, as required for IT topics.) The modern command is 
 
     - Short answer: `ip addr show` (or `ip a`). On older systems `ifconfig` does the same, and `hostname -I` is the quickest way to get just the address.
 
-41. **Write down Linux command: i. Display current directory folder and file. ii. Create a folder name “DPDC”. iii. Remove a file like as “DPDC2”. iv. A file name is “myFile”; Rename the file name to “DPDC2.txt”. v. Give permission to a file so that anyone can read, write and executive that file.** *[DPDC ( Technical part) JAM (ICT) 2020 compact it 975 (ET: BUET)]*
+41. **Write down Linux command: i. Display current directory folder and file. ii. Create a folder name “DPDC”. iii. Remove a file like as “DPDC2”. iv. A file name is “myFile”; Rename the file name to “DPDC2.txt”. v. Give permission to a file so that anyone can read, write and executive that file.** *[DPDC ( Technical part) Junior Assistant Manager (ICT) 2020 compact it 975 (ET: BUET)]*
 
 Answer: i. Display the files and folders in the current directory
     ```bash
@@ -7567,7 +7567,7 @@ Answer:
    - The practical fix for self-deadlock is a **reentrant (recursive) mutex**, which lets the same thread lock it more than once and keeps a count.
    - Deadlock always needs **at least two processes and at least two resources**. With one resource, a process either gets it or waits — no cycle can form.
 
-8. **Deadlock এর চারটি শর্ত লিখ।** *[BTCL - JAM ( Technical) 05.04.2024 compact it 381 (ET: BUET)]*
+8. **Deadlock এর চারটি শর্ত লিখ।** *[BTCL - Junior Assistant Manager ( Technical) 05.04.2024 compact it 381 (ET: BUET)]*
 
    Answer: Deadlock-এর চারটি শর্ত — এই চারটিই **একসাথে** সত্য হলে তবেই deadlock ঘটতে পারে।
 
@@ -8139,7 +8139,7 @@ Answer:
    - Every one of these examples is really the same bug: **two parties acquiring the same two resources in opposite order**. Spotting that pattern is enough to spot deadlock in real code.
    - Ordinary operating systems usually ignore deadlock and let the user reboot. **Databases cannot** — they detect it and roll back, because losing a transaction is far better than freezing the bank.
 
-19. **A, B two resources. Two processes (P1 and P2) share these resources. When a process request for a resources, if that resource is free then it will be allocated with that resources. If the resources are not free then the process will halt. Now the scenario is:** *[DPDC ( Technical part) JAM (ICT) 2020 compact it 973 (ET: BUET)]*
+19. **A, B two resources. Two processes (P1 and P2) share these resources. When a process request for a resources, if that resource is free then it will be allocated with that resources. If the resources are not free then the process will halt. Now the scenario is:** *[DPDC ( Technical part) Junior Assistant Manager (ICT) 2020 compact it 973 (ET: BUET)]*
 
    Answer: *(The exact request sequence was not printed with the question, so the standard two-process, two-resource scenario that this question describes is worked through below.)*
 
@@ -8724,7 +8724,7 @@ Answer: The blank is filled by the `medium-term scheduler` (also called the `swa
 
    - Note the wording used in different books: some call the medium-term scheduler simply the `swapper`, and in a demand-paged system the same job is done page by page by the `pager`, which brings in individual pages instead of whole processes.
 
-6. **Difference between Paging and Segmentation.** *[BTCL - JAM ( Technical) 05.04.2024 compact it 383 (ET: BUET)]*
+6. **Difference between Paging and Segmentation.** *[BTCL - Junior Assistant Manager ( Technical) 05.04.2024 compact it 383 (ET: BUET)]*
 
 Answer: Difference between paging and segmentation
 
@@ -9495,7 +9495,7 @@ Answer:
 
 ## Virtual Memory & Page Replacement (Thrashing) (16)
 
-1. **Consider the following page reference string: 7, 0, 1, 2, 0, 3, 0, 4, 2, 3, 0, 3, 2, 1, 2, 0, 1, 7, 0, 1. Assuming a system with 3 page frames initially empty, calculate the number of page faults using the following page replacement algorithms: (i) FIFO (First-In, First-Out), (ii) LRU (Least Recently Used), and (iii) Optimal Page Replacement.** *[BSCCPL AME 21-08-2026 (BUET)]*
+1. **Consider the following page reference string: 7, 0, 1, 2, 0, 3, 0, 4, 2, 3, 0, 3, 2, 1, 2, 0, 1, 7, 0, 1. Assuming a system with 3 page frames initially empty, calculate the number of page faults using the following page replacement algorithms: (i) FIFO (First-In, First-Out), (ii) LRU (Least Recently Used), and (iii) Optimal Page Replacement.** *[BSCCPL Assistant Maintenance Engineer 21-08-2026 (BUET)]*
 
    Answer:
 
@@ -12863,7 +12863,7 @@ Answer:
 
 ## Process Synchronization & Concurrency (4)
 
-1. **Two independent applications running concurrently attempt to update the same file located at the same file location. Both applications may read and modify the file at nearly the same time, creating a possibility of race conditions, lost updates, or inconsistent data. What type of consistency problem can occur in this situation, and which synchronization technique(s) should be used to ensure that only one application can safely update the file at a time? Explain the mechanism and justify the most appropriate solution.** *[BSCCPL AME 21-08-2026 (BUET)]*
+1. **Two independent applications running concurrently attempt to update the same file located at the same file location. Both applications may read and modify the file at nearly the same time, creating a possibility of race conditions, lost updates, or inconsistent data. What type of consistency problem can occur in this situation, and which synchronization technique(s) should be used to ensure that only one application can safely update the file at a time? Explain the mechanism and justify the most appropriate solution.** *[BSCCPL Assistant Maintenance Engineer 21-08-2026 (BUET)]*
 
    Answer: This is a classic race condition, specifically a lost-update problem, since two processes can read the same old value and each write back their own update, silently discarding one of them.
 

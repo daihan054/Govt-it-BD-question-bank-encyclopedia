@@ -2024,7 +2024,7 @@ Answer:
    - Convert everything to a **power of 2 first**. 2 KB is not "2000" — it is 2 × 1024 = 2¹¹. Forgetting this is the single most common mistake.
    - The logical address space may legitimately be **larger** than the physical one; that is what virtual memory is for.
 
-63. **Web 3.0 কোন প্রযুক্তির সঙ্গে সম্পর্কিত?** *[Bangladesh Computer Council (BCC) Post: AP/Technical Writer (TW), ANE Marks: 80; Date: 18 Oct 2025 [bitbox it book 239]]*
+63. **Web 3.0 কোন প্রযুক্তির সঙ্গে সম্পর্কিত?** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 239]]*
 
    Answer: Web 3.0 মূলত **ব্লকচেইন (Blockchain)** ও **বিকেন্দ্রীকরণ (Decentralization)** প্রযুক্তির সঙ্গে সম্পর্কিত — সেই সঙ্গে **কৃত্রিম বুদ্ধিমত্তা (AI)** ও **সিমান্টিক ওয়েব (Semantic Web)**।
 
@@ -2055,7 +2055,7 @@ Answer:
    - MCQ-তে শুধু একটি শব্দ চাইলে উত্তর **ব্লকচেইন**।
    - সহজে মনে রাখার সূত্র: **Web 1.0 = read, Web 2.0 = read + write, Web 3.0 = read + write + own.**
 
-64. **Draw a flowchart to print odd numbers from 1 to n.** *[Bangladesh Computer Council (BCC) Post: AP/Technical Writer (TW), ANE Marks: 80; Date: 18 Oct 2025 [bitbox it book 240]]*
+64. **Draw a flowchart to print odd numbers from 1 to n.** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 240]]*
 
    Answer:
 
@@ -2896,7 +2896,7 @@ Write a Python program to calculate the tax based on the given income slabs.
    - **"ভিজে বিড়াল"**-এর অর্থ সামান্য আলাদা — কপট বা ভালোমানুষ সাজা ব্যক্তি। এক নয়, তাই গুলিয়ে ফেলবেন না।
    - বাগধারার প্রশ্নে সব সময় **অর্থ + একটি বাক্য** — দুটোই লিখুন, তাহলে পূর্ণ নম্বর নিশ্চিত।
 
-3. **উপসর্গ কী? কত প্রকার ও কী কী?-** *[Bangladesh Computer Council (BCC) Post: AP/Technical Writer (TW), ANE Marks: 80; Date: 18 Oct 2025 [bitbox it book 237]]*
+3. **উপসর্গ কী? কত প্রকার ও কী কী?-** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 237]]*
 
    Answer: **উপসর্গ** হলো এমন কিছু অর্থহীন অব্যয়সূচক শব্দাংশ, যা মূল শব্দ বা ধাতুর **পূর্বে** বসে নতুন অর্থবোধক শব্দ তৈরি করে — অর্থের পরিবর্তন, পরিবর্ধন বা সংকোচন ঘটায়।
 
@@ -2938,7 +2938,7 @@ Write a Python program to calculate the tax based on the given income slabs.
    - কিছু উপসর্গ **দুই তালিকাতেই** আছে — অ, আ, নি, বি, সু। এগুলোকে বলে **উভয় শ্রেণির উপসর্গ**, এবং পরীক্ষায় এটি একটি প্রিয় প্রশ্ন।
    - **উপসর্গ বনাম প্রত্যয়**: উপসর্গ শব্দের আগে বসে, প্রত্যয় পরে বসে। "প্র + হার" উপসর্গ; "চল + অন্ত = চলন্ত" প্রত্যয়।
 
-4. **বাক্য শুদ্ধ করো (৫টি)** *[Bangladesh Computer Council (BCC) Post: AP/Technical Writer (TW), ANE Marks: 80; Date: 18 Oct 2025 [bitbox it book 237]]*
+4. **বাক্য শুদ্ধ করো (৫টি)** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 237]]*
 
    Answer:
 
@@ -3243,7 +3243,7 @@ Write a Python program to calculate the tax based on the given income slabs.
    - Always give **both** the meaning **and** a sentence. Most papers award half the marks for each, so a meaning alone gets only half.
    - Keep your example sentence short and simple. A long sentence only creates more chances to make a grammar mistake.
 
-4. **Correct the spelling: neumonia** *[Bangladesh Computer Council (BCC) Post: AP/Technical Writer (TW), ANE Marks: 80; Date: 18 Oct 2025 [bitbox it book 238]]*
+4. **Correct the spelling: neumonia** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 238]]*
 
    Answer:
    - Incorrect: `neumonia`
@@ -3283,7 +3283,7 @@ Write a Python program to calculate the tax based on the given income slabs.
    - Pneumonia is a **lung infection** in which the air sacs fill with fluid, causing cough, fever and breathing difficulty.
    - A useful rule for two of the commonest errors: **"receive"** follows *i before e except after c*, and **"separate"** contains the word **"a rat"** — sep-**a-ra**-te.
 
-5. **Make it passive: Do not close the door.** *[Bangladesh Computer Council (BCC) Post: AP/Technical Writer (TW), ANE Marks: 80; Date: 18 Oct 2025 [bitbox it book 238]]*
+5. **Make it passive: Do not close the door.** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 238]]*
 
    Answer:
    - Active: **Do not close the door.**
@@ -3324,7 +3324,7 @@ Write a Python program to calculate the tax based on the given income slabs.
    - The general passive rule is **object → subject, verb → be + past participle, subject → by + object**. Imperatives are the **exception**, and that exception is exactly why examiners choose them.
    - Do not write "The door is not closed by you." That is a statement, not a command — it changes the sentence type, so it is wrong.
 
-6. **Identify the sentence type: "Though he is poor, he is honest."** *[Bangladesh Computer Council (BCC) Post: AP/Technical Writer (TW), ANE Marks: 80; Date: 18 Oct 2025 [bitbox it book 238]]*
+6. **Identify the sentence type: "Though he is poor, he is honest."** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 238]]*
 
    Answer: **"Though he is poor, he is honest."** is a **complex sentence**.
 
@@ -3368,7 +3368,7 @@ Write a Python program to calculate the tax based on the given income slabs.
    - Do not confuse **structure** (simple / compound / complex) with **meaning** (assertive / interrogative / imperative / exclamatory / optative). An exam question asking "sentence type" may mean either — read whether it offers "complex" or "assertive" among the options.
    - `though` and `although` mean the same thing. `Though` can also come at the end informally; `although` cannot.
 
-7. **Make negative: "Everybody hates a liar."** *[Bangladesh Computer Council (BCC) Post: AP/Technical Writer (TW), ANE Marks: 80; Date: 18 Oct 2025 [bitbox it book 238]]*
+7. **Make negative: "Everybody hates a liar."** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 238]]*
 
    Answer:
    - Affirmative: **Everybody hates a liar.**
@@ -3420,7 +3420,7 @@ Write a Python program to calculate the tax based on the given income slabs.
    - The whole trick in these questions is the **double negative**: two negatives make a positive, which is how the original meaning survives.
    - Note the spelling and tense pattern of **"No sooner had … than"** — not *"then"*. That single letter is a very common lost mark.
 
-8. **Make negative without changing the meaning: "Man is mortal."** *[Bangladesh Computer Council (BCC) Post: AP/Technical Writer (TW), ANE Marks: 80; Date: 18 Oct 2025 [bitbox it book 238]]*
+8. **Make negative without changing the meaning: "Man is mortal."** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 238]]*
 
    Answer:
    - Affirmative: **Man is mortal.**
@@ -3574,7 +3574,7 @@ Write a Python program to calculate the tax based on the given income slabs.
 
 ### Mathematics & Aptitude (7)
 
-1. **পরীক্ষায় 120 টি MCQ প্রশ্নের প্রত্যেকটি সঠিক উত্তরের জন্য 1 নম্বর প্রদান করা হয় এবং প্রত্যেকটি ভুল উত্তরের জন্য 0.25 নম্বর কাটা হয়। একজন পরীক্ষার্থী সবকটি প্রশ্নের উত্তর দিয়ে 75 নম্বর পেল। সে কতটি প্রশ্নের সঠিক উত্তর দিয়েছে?** *[Bangladesh Computer Council (BCC) Post: AP/Technical Writer (TW), ANE Marks: 80; Date: 18 Oct 2025 [bitbox it book 239]]*
+1. **পরীক্ষায় 120 টি MCQ প্রশ্নের প্রত্যেকটি সঠিক উত্তরের জন্য 1 নম্বর প্রদান করা হয় এবং প্রত্যেকটি ভুল উত্তরের জন্য 0.25 নম্বর কাটা হয়। একজন পরীক্ষার্থী সবকটি প্রশ্নের উত্তর দিয়ে 75 নম্বর পেল। সে কতটি প্রশ্নের সঠিক উত্তর দিয়েছে?** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 239]]*
 
    Answer: **৮৪টি প্রশ্নের সঠিক উত্তর দিয়েছে।**
 
@@ -3625,7 +3625,7 @@ Write a Python program to calculate the tax based on the given income slabs.
    - **নেগেটিভ মার্কিং-এর সব অঙ্কেই দুটি সমীকরণ**: সংখ্যার যোগফল (সঠিক + ভুল = মোট) আর নম্বরের সমীকরণ।
    - প্রশ্নে যদি লেখা থাকে "কিছু প্রশ্নের উত্তর দেয়নি", তাহলে **তিনটি** রাশি হবে — সঠিক, ভুল ও অনুত্তরিত। এখানে "সবকটির উত্তর দিয়েছে" বলা আছে বলেই দুটি রাশিতেই কাজ হলো।
 
-2. **Algebra Question: If 2x + 3y = 12 and x - y = 2, find the values of x and y.** *[Bangladesh Computer Council (BCC) Post: AP/Technical Writer (TW), ANE Marks: 80; Date: 18 Oct 2025 [bitbox it book 239]]*
+2. **Algebra Question: If 2x + 3y = 12 and x - y = 2, find the values of x and y.** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 239]]*
 
    Answer: **x = 18/5 = 3.6 এবং y = 8/5 = 1.6**
 
@@ -4001,7 +4001,7 @@ Write a Python program to calculate the tax based on the given income slabs.
    - *(Figures are as reported up to the mid-2020s; the camp population and funding levels change year to year, so state your reference year in an exam answer.)*
    - Bangladesh is **not a signatory** to the 1951 Refugee Convention, so it officially calls them **"Forcibly Displaced Myanmar Nationals" (FDMN)** rather than refugees. That term is worth using in an exam answer.
 
-2. **BCC establishment year.** *[Bangladesh Computer Council (BCC) Post: AP/Technical Writer (TW), ANE Marks: 80; Date: 18 Oct 2025 [bitbox it book 238]]*
+2. **BCC establishment year.** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 238]]*
 
    Answer: **Bangladesh Computer Council (BCC)** প্রতিষ্ঠিত হয় **১৯৯০** সালে।
 
@@ -4034,7 +4034,7 @@ Write a Python program to calculate the tax based on the given income slabs.
    Points to note
    - সংশ্লিষ্ট কয়েকটি সাল একসাথে মনে রাখুন — **BCC: ১৯৯০**, **ICT Division: ২০১১**, **Digital Bangladesh ঘোষণা: ২০০৮–০৯**, **BTRC: ২০০২ (কার্যক্রম শুরু)**।
 
-3. **দীর্ঘতম নদী?** *[Bangladesh Computer Council (BCC) Post: AP/Technical Writer (TW), ANE Marks: 80; Date: 18 Oct 2025 [bitbox it book 238]]*
+3. **দীর্ঘতম নদী?** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 238]]*
 
    Answer: প্রশ্নে কোন নদীর কথা বলা হচ্ছে তার উপর উত্তর নির্ভর করে — তাই **দুটোই** লিখুন।
 
@@ -4063,7 +4063,7 @@ Write a Python program to calculate the tax based on the given income slabs.
    - প্রশ্নে "বিশ্বের" নাকি "বাংলাদেশের" তা স্পষ্ট না থাকলে **দুটোই এক লাইনে লিখে দিন** — তাহলে যেটিই চাওয়া হোক, নম্বর নিশ্চিত।
    - **দীর্ঘতম** (সবচেয়ে লম্বা) আর **বৃহত্তম/প্রশস্ততম** (সবচেয়ে চওড়া বা বেশি পানি) — এই দুটি আলাদা প্রশ্ন, গুলিয়ে ফেলবেন না।
 
-4. **ICT কার্যালয় কবে শুরু?** *[Bangladesh Computer Council (BCC) Post: AP/Technical Writer (TW), ANE Marks: 80; Date: 18 Oct 2025 [bitbox it book 238]]*
+4. **ICT কার্যালয় কবে শুরু?** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 238]]*
 
    Answer: **তথ্য ও যোগাযোগ প্রযুক্তি (ICT) বিভাগ** যাত্রা শুরু করে **২০১১** সালে।
 
@@ -4097,7 +4097,7 @@ Write a Python program to calculate the tax based on the given income slabs.
    - *(কিছু উৎসে ২০১১ সালের নির্দিষ্ট তারিখ হিসেবে ৪ ডিসেম্বর উল্লেখ করা হয়; তবে সাল হিসেবে **২০১১** সর্বত্র স্বীকৃত। নিশ্চিত না হলে শুধু সালটিই লিখুন।)*
    - **BCC (১৯৯০)** আর **ICT বিভাগ (২০১১)** — দুটি আলাদা প্রতিষ্ঠান। BCC পুরোনো, এবং ২০১১ সাল থেকে এটি ICT বিভাগের অধীনে কাজ করে।
 
-5. **কয়টি পঞ্চবার্ষিক পরিকল্পনা গ্রহণ করা হয়েছে?** *[Bangladesh Computer Council (BCC) Post: AP/Technical Writer (TW), ANE Marks: 80; Date: 18 Oct 2025 [bitbox it book 238]]*
+5. **কয়টি পঞ্চবার্ষিক পরিকল্পনা গ্রহণ করা হয়েছে?** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 238]]*
 
    Answer: বাংলাদেশে এ পর্যন্ত **৮টি পঞ্চবার্ষিক পরিকল্পনা** গ্রহণ করা হয়েছে, সেই সঙ্গে **১টি দ্বিবার্ষিক পরিকল্পনা**।
 
@@ -4126,7 +4126,7 @@ Write a Python program to calculate the tax based on the given income slabs.
    - *(নবম পঞ্চবার্ষিক পরিকল্পনা প্রণয়নের কাজ শুরু হয়েছিল; তবে পরবর্তীতে এর পরিবর্তে একটি পাঁচ বছর মেয়াদি কৌশলগত কাঠামো গ্রহণের কথাও এসেছে। অবস্থা পরিবর্তনশীল, তাই পরীক্ষায় **"এ পর্যন্ত ৮টি"** লেখাই নিরাপদ, এবং সর্বশেষটির সময়কাল উল্লেখ করুন।)*
    - প্রশ্নে "কয়টি" জানতে চাইলে **৮টি**; "পঞ্চবার্ষিকসহ মোট কয়টি পরিকল্পনা" জানতে চাইলে **৯টি** (৮টি পঞ্চবার্ষিক + ১টি দ্বিবার্ষিক)।
 
-6. **সার্ক দেশ কয়টি?** *[Bangladesh Computer Council (BCC) Post: AP/Technical Writer (TW), ANE Marks: 80; Date: 18 Oct 2025 [bitbox it book 238]]*
+6. **সার্ক দেশ কয়টি?** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 238]]*
 
    Answer: **সার্ক (SAARC)**-এর সদস্য দেশ **৮টি**।
 
@@ -5979,7 +5979,7 @@ Answer: Software is the set of programs, instructions and associated data that t
    - **লোগো সব সময় ভেক্টরে বানাতে হয়** — এটিই গ্রাফিক্স ডিজাইনের সবচেয়ে মৌলিক নিয়ম, এবং পরীক্ষায় সবচেয়ে বেশি জিজ্ঞাসিত।
    - প্রিন্টের জন্য **CMYK** রঙ ব্যবস্থা আর পর্দার জন্য **RGB** — এটিও মনে রাখার মতো।
 
-12. **Fill in the blank: (i) Run command to MS word open করবেন কিভাবে _____? (ii) MS Word, Excel, Spreadsheet Macro ব্যবহার করা হয় _____ সুবিধার জন্য। (iii) Spreadsheet এর একেকটা ঘরকে _____ বলে? (iv) Storage device এর মূল folder এর নাম _____? (v) Database এর data file গুলোর তালিকাকে _____ বলা হয়?** *[DPDC ( Technical part) JAM (ICT) 2020 compact it 975 (ET: BUET)]*
+12. **Fill in the blank: (i) Run command to MS word open করবেন কিভাবে _____? (ii) MS Word, Excel, Spreadsheet Macro ব্যবহার করা হয় _____ সুবিধার জন্য। (iii) Spreadsheet এর একেকটা ঘরকে _____ বলে? (iv) Storage device এর মূল folder এর নাম _____? (v) Database এর data file গুলোর তালিকাকে _____ বলা হয়?** *[DPDC ( Technical part) Junior Assistant Manager (ICT) 2020 compact it 975 (ET: BUET)]*
 
 Answer:
 

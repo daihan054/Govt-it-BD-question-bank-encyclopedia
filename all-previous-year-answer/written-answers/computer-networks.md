@@ -2991,7 +2991,7 @@ Answer: Given 172.16.20.0/25, to be shared by four departments — CSE, EEE, IPE
    - mask-এর যেকোনো octet কেবল **0, 128, 192, 224, 240, 248, 252, 254, 255** — এর বাইরের কোনো মান (যেমন 255.255.255.100) বৈধ mask নয়।
    - `/28` (১৪টি host) ছোট অফিস, DMZ বা সার্ভার VLAN-এর জন্য সবচেয়ে বেশি ব্যবহৃত mask।
 
-60. **A IP Address is: 172.16.128.120/25 now answers the following questions: (i) What is the network address of this IP? (ii) What is the subnet mask? (iii) What is the broadcast address? (iv) How many connection is possible in this network?** *[DPDC ( Technical part) JAM (ICT) 2020 compact it 975 (ET: BUET)]*
+60. **A IP Address is: 172.16.128.120/25 now answers the following questions: (i) What is the network address of this IP? (ii) What is the subnet mask? (iii) What is the broadcast address? (iv) How many connection is possible in this network?** *[DPDC ( Technical part) Junior Assistant Manager (ICT) 2020 compact it 975 (ET: BUET)]*
 
    Answer:
 
@@ -3935,7 +3935,7 @@ Answer:
    - The last usable address is the broadcast **minus one**, so it is 10.10.95.254 — not 10.10.95.255 and not 10.10.96.0.
    - Formula for subnet k: network = (k − 1) × block size, placed in the interesting octet.
 
-76. **Calculate the Network address, Broadcast address, Minimum host address, and Maximum host address of the following IP: 192.168.111.165/28** *[Bangladesh Computer Council (BCC) Post: AP/Technical Writer (TW), ANE Marks: 80; Date: 18 Oct 2025 [bitbox it book 239]]*
+76. **Calculate the Network address, Broadcast address, Minimum host address, and Maximum host address of the following IP: 192.168.111.165/28** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 239]]*
 
    Answer:
 
@@ -5387,7 +5387,7 @@ Answer: A subnet mask is used because an IP address alone does not say where the
 
    *Without the mask an address is just 32 bits — the mask is what turns it into "this network, that host". (Diagram: GeeksforGeeks, "Introduction of Classful IP Addressing".)*
 
-27. **Write down the Private IP address ranges of Class A, Class B, and Class C.** *[Bangladesh Computer Council (BCC) Post: AP/Technical Writer (TW), ANE Marks: 80; Date: 18 Oct 2025 [bitbox it book 240]]*
+27. **Write down the Private IP address ranges of Class A, Class B, and Class C.** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 240]]*
 
    Answer: Defined under **RFC 1918**, these ranges are reserved for internal networks and are **never routed on the public internet**.
 
@@ -5578,7 +5578,7 @@ Answer: Mapping an IP address to a MAC address is done by `ARP` (Address Resolut
    - The MAC address is also called the **physical address**, **hardware address** or **burned-in address (BIA)**.
    - It can be changed in software (**MAC spoofing**), which is why MAC-based access control is weak on its own.
 
-3. **Local loopback address কি? কোন কমান্ড ব্যবহার করে কানেক্টিভিটি টেস্ট করা হয়?** *[BTCL - JAM ( Technical) 05.04.2024 compact it 383 (ET: BUET)]*
+3. **Local loopback address কি? কোন কমান্ড ব্যবহার করে কানেক্টিভিটি টেস্ট করা হয়?** *[BTCL - Junior Assistant Manager ( Technical) 05.04.2024 compact it 383 (ET: BUET)]*
 
 Answer:
 
@@ -7285,7 +7285,7 @@ Layers of the TCP/IP protocol suite
    - Trust and compliance – browsers mark plain HTTP as "Not secure", and standards such as PCI-DSS require encryption for payment data.
    - SEO and modern features – search engines rank HTTPS sites higher, and features like HTTP/2 and service workers require it.
 
-10. **বর্তমানে Hybrid network model জনপ্রিয় একটি মডেল। এই মডেলের পাঁচটি Layer হচ্ছে, Application, Transport, Physical, Data link and Network Layer। এদের কাজ দেওয়া আছে বামপাশের কলামে, ডানপাশের কলামে কাজ অনুসারে Layer গুলোর নাম লিখুন।** *[DPDC ( Technical part) JAM (ICT) 2020 compact it 975-976 (ET: BUET)]*
+10. **বর্তমানে Hybrid network model জনপ্রিয় একটি মডেল। এই মডেলের পাঁচটি Layer হচ্ছে, Application, Transport, Physical, Data link and Network Layer। এদের কাজ দেওয়া আছে বামপাশের কলামে, ডানপাশের কলামে কাজ অনুসারে Layer গুলোর নাম লিখুন।** *[DPDC ( Technical part) Junior Assistant Manager (ICT) 2020 compact it 975-976 (ET: BUET)]*
 
 Answer: (Answered in English, as required for IT topics.) The five layers of the hybrid model, matched to the work described.
 
@@ -7771,7 +7771,7 @@ Answer: (This is a Java / OOP question that appears inside the networks paper.) 
    - There is a getter for the balance but no setter, so the balance can be read but never assigned from outside.
    - For real money, `BigDecimal` is used instead of `double`, because `double` cannot store decimal amounts exactly.
 
-3. **Add suitable prepositions (২টি বাক্য দেওয়া হয়).** *[Bangladesh Computer Council (BCC) Post: AP/Technical Writer (TW), ANE Marks: 80; Date: 18 Oct 2025 [bitbox it book 238]]*
+3. **Add suitable prepositions (২টি বাক্য দেওয়া হয়).** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 238]]*
 
 Answer: (This is an English grammar question that appears inside the networks paper.)
 
@@ -10993,7 +10993,7 @@ Protocols by layer
 
    - ARP sits between the Internet and Network Access layers, because it maps an IP address to a MAC address.
 
-19. **Write the difference between TCP and UDP.** *[Bangladesh Computer Council (BCC) Post: AP/Technical Writer (TW), ANE Marks: 80; Date: 18 Oct 2025 [bitbox it book 241]]*
+19. **Write the difference between TCP and UDP.** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 241]]*
 
 Answer:
 
@@ -13859,7 +13859,7 @@ Answer:
 
    - Note that 4 × 2000 = 8000 bps of payload plus 250 bps of framing overhead gives the 8250 bps link rate.
 
-18. **Figure shows synchronous TOM with a data stream for each input and one data stream for the output. The unit of data is 1bit. Find (a) the input bit duration (b) the output bit duration (c) the output bit rate and (d) the output frame rate.** *[Janata Bank Ltd SO ( Assistant Network Engineer) 2020 compact it 1009 (ET: N/A)]*
+18. **Figure shows synchronous TOM with a data stream for each input and one data stream for the output. The unit of data is 1bit. Find (a) the input bit duration (b) the output bit duration (c) the output bit rate and (d) the output frame rate.** *[Janata Bank Ltd Senior Officer ( Assistant Network Engineer) 2020 compact it 1009 (ET: N/A)]*
 
 **A file of 10 MB needs to be sent over a network link with a bandwidth of 5 Mbps. Calculate: How long will it take to transmit the file? And What is the transmission delay if the propagation delay is 20 ms?** *[BRiCM Assistant Maintenance Engineer; Date: 24 Feburary, 2025 Exam Taker: BRiCM; Exam Type: Written [bitbox it book 42]]*
 

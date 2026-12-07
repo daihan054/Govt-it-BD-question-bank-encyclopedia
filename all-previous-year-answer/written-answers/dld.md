@@ -2350,7 +2350,7 @@ Answer: (Answered in English, as required for IT topics.) **(61)₁₀ = (111101
    - For a **fractional** part the rule is the opposite: multiply repeatedly by 2 and read the **integer parts from top to bottom**.
    - Quick check: 61 is odd, so its last bit must be **1** — and it is.
 
-4. **$(\text{CDAB})_{16}$ কে অক্টাল এ রূপান্তর কর।** *[BTCL - JAM ( Technical) 05.04.2024 compact it 381 (ET: BUET)]*
+4. **$(\text{CDAB})_{16}$ কে অক্টাল এ রূপান্তর কর।** *[BTCL - Junior Assistant Manager ( Technical) 05.04.2024 compact it 381 (ET: BUET)]*
 
 Answer: (Answered in English, as required for IT topics.) Hexadecimal and octal both map directly onto binary, so the shortest route is `hex -> binary -> octal`.
 
@@ -2847,7 +2847,7 @@ Answer: (Answered in English, as required for IT topics.) The base (radix) of th
     - Binary is used in computers because a transistor has two clean natural states, off and on, which gives simple circuits and strong noise immunity.
     - Octal and hexadecimal are shorthand for binary, since 8 = 2^3 and 16 = 2^4 — one octal digit is exactly 3 bits and one hex digit exactly 4 bits.
 
-15. **(i) (1\text{AC})_{16} = (?)_{2}\text{ and }(?)_{10}** *[DPDC ( Technical part) JAM (ICT) 2020 compact it 974 (ET: BUET)]*
+15. **(i) (1\text{AC})_{16} = (?)_{2}\text{ and }(?)_{10}** *[DPDC ( Technical part) Junior Assistant Manager (ICT) 2020 compact it 974 (ET: BUET)]*
 
 Answer: Part 1 — (1AC)16 to binary
     - Each hexadecimal digit becomes exactly 4 bits.
@@ -2893,7 +2893,7 @@ Answer: Part 1 — (1AC)16 to binary
 
     - Points to note: hex to binary is a direct digit-by-digit substitution of 4 bits, which is why hexadecimal is used as a compact way of writing long binary strings — one hex digit replaces four bits with no arithmetic at all.
 
-16. **(ii) What is the Excess-3 code of 1010?** *[DPDC ( Technical part) JAM (ICT) 2020 compact it 974 (ET: BUET)]*
+16. **(ii) What is the Excess-3 code of 1010?** *[DPDC ( Technical part) Junior Assistant Manager (ICT) 2020 compact it 974 (ET: BUET)]*
 
 Answer: `Excess-3` code, also written XS-3, is a code in which the value `3` is added before the number is written in binary. It is a self-complementing code, which is why it was used in early decimal arithmetic circuits.
     ```
@@ -4531,7 +4531,7 @@ Answer: The question is `incomplete` — the two K-maps, which were printed as f
 
     - Note: the `wrap-around` grouping is what makes `B'D'` a four-cell block (the four corners of a 4-variable map are always mutually adjacent) rather than the longer `B'C'D' + B'CD'`.
 
-15. **F = \bar{A}\bar{B}\bar{C} + A\bar{B}\bar{C} + \bar{A}\bar{B}C + \bar{A}BC + ABC, Simplify using K-map with logic circuit.** *[Janata Bank Ltd SO ( Assistant Network Engineer) 2020 compact it 1010-1011 (ET: N/A)]*
+15. **F = \bar{A}\bar{B}\bar{C} + A\bar{B}\bar{C} + \bar{A}\bar{B}C + \bar{A}BC + ABC, Simplify using K-map with logic circuit.** *[Janata Bank Ltd Senior Officer ( Assistant Network Engineer) 2020 compact it 1010-1011 (ET: N/A)]*
 
 Answer: F = A'B'C' + AB'C' + A'B'C + A'BC + ABC
 
@@ -6089,7 +6089,7 @@ Answer: A `multiplexer (MUX)` selects one of many inputs and sends it to a singl
 
    - How to read any MUX-based circuit: the `select lines carry the higher-order variables`, and the data inputs are the residues of the function for each select combination — 0, 1, the remaining variable, or its complement. Writing the four residues down and expanding the standard MUX equation gives the function in one step. <!-- verify -->
 
-3. **একটি 2:4 ডিকোডার ও একটি OR গেট ব্যবহার করে একটি হাফ এডার ডিজাইন কর।** *[BTCL - JAM ( Technical) 05.04.2024 compact it 382 (ET: BUET)]*
+3. **একটি 2:4 ডিকোডার ও একটি OR গেট ব্যবহার করে একটি হাফ এডার ডিজাইন কর।** *[BTCL - Junior Assistant Manager ( Technical) 05.04.2024 compact it 382 (ET: BUET)]*
 
 Answer: (Answered in English, as required for IT topics.) A `half adder` adds two bits A and B, producing
    ```
@@ -7446,7 +7446,7 @@ Answer: The expression is
     - The identity **`(x + y)(x + z) = x + yz`** is worth memorising — it is the OR-form of the distributive law and has no equivalent in ordinary algebra, where `(x+y)(x+z) ≠ x + yz`.
     - Simplification matters practically: `x + yz` needs **one AND and one OR gate**, while the original expression needs five gates. Fewer gates means lower cost, less power and less propagation delay.
 
-12. **Simply the following function: ABCD + \bar{A}BD + AB\bar{C}D** *[DPDC ( Technical part) JAM (ICT) 2020 compact it 972 (ET: BUET)]*
+12. **Simply the following function: ABCD + \bar{A}BD + AB\bar{C}D** *[DPDC ( Technical part) Junior Assistant Manager (ICT) 2020 compact it 972 (ET: BUET)]*
 
 Answer: The expression is
     ```

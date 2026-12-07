@@ -2609,7 +2609,7 @@ Answer: (Answered in English, as required for IT topics.) The structure in which
 
     - The special case worth noting is the `deque` (double-ended queue), which allows insertion and deletion at both ends, so it can behave as either a stack or a queue.
 
-13. **Write a Program to check for balanced parenthesis in an expression.** *[Janata Bank Ltd SO ( Assistant Network Engineer) 2020 compact it 1011 (ET: N/A)]*
+13. **Write a Program to check for balanced parenthesis in an expression.** *[Janata Bank Ltd Senior Officer ( Assistant Network Engineer) 2020 compact it 1011 (ET: N/A)]*
 
 Answer:
 

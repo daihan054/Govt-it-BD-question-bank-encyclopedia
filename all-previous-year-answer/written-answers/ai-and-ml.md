@@ -1494,7 +1494,7 @@ Answer: `Knowledge` is processed information together with the rules and relatio
    - The `knowledge base` stores them permanently.
    - The `inference engine` applies the rules to a user query. It can work by `forward chaining` (start from known facts and move towards a conclusion — good when all the data is available at the start) or `backward chaining` (start from a hypothesis and look for facts that support it — often used in diagnosis).
 
-8. **Who is Largely credited for breaking the German Enigma codes that provided a foundation for artificial intelligence?** *[Sadharan Bima Corporation Programmer/ AP/AME 2020 compact it 1002 (ET: DU)]*
+8. **Who is Largely credited for breaking the German Enigma codes that provided a foundation for artificial intelligence?** *[Sadharan Bima Corporation Programmer/ Assistant Programmer/Assistant Maintenance Engineer 2020 compact it 1002 (ET: DU)]*
 
 Answer: **Alan Turing.**
 

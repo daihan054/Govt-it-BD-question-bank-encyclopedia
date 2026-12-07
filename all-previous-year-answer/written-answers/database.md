@@ -3874,7 +3874,7 @@ Answer: The employee and the manager are both rows of the same table, so a `self
     ```
     - A `recursive CTE` walks down the hierarchy level by level, so Sumi would also appear. This is the standard technique for organisation charts and bill-of-materials queries.
 
-52. **Given a database schema and worker table with fully code: Now writes SQL Query from the following questions.** *[DPDC ( Technical part) JAM (ICT) 2020 compact it 975 (ET: BUET)]*
+52. **Given a database schema and worker table with fully code: Now writes SQL Query from the following questions.** *[DPDC ( Technical part) Junior Assistant Manager (ICT) 2020 compact it 975 (ET: BUET)]*
 
 Answer: The specific schema was not printed, so a `Worker` table in the standard form used by this question is assumed, together with the queries usually set on it.
 
@@ -5961,7 +5961,7 @@ employee (employee_name, street, city) works (employee_name, company_name, salar
    Points to note
    - Put a condition in `WHERE` whenever it is about a **single row**, and in `HAVING` only when it is about an **aggregate of the group**. Filtering early in `WHERE` is faster, because fewer rows reach the grouping stage.
 
-79. **Write an SQL query to get duplicate names from the employee table.** *[Bangladesh Computer Council (BCC) Post: AP/TW Mark: 4*10=40; Date: 18 Oct 2025 [bitbox it book 242]]*
+79. **Write an SQL query to get duplicate names from the employee table.** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer Mark: 4*10=40; Date: 18 Oct 2025 [bitbox it book 242]]*
 
    Answer: Duplicates are found by **grouping** on the column that should be unique, then keeping only the groups that occur more than once.
 
@@ -10047,7 +10047,7 @@ Answer:
 
 ## ER Diagram & Database Design (26)
 
-1. **BSCPL regularly publishes multiple job vacancies, where each Job is identified by a unique Job ID and contains information such as Job Title, Starting Salary, Job Description, and other relevant attributes. An Applicant is identified by a unique Applicant ID and has attributes such as Name, Date of Birth, Starting/Joining Date, Contact Information, and other details. An applicant can apply for only one job, while a particular job can receive applications from many applicants. Design the ER diagram for this system, showing the entities, attributes, primary keys, relationship, cardinalities, and participation constraints.** *[BSCCPL AME 21-08-2026 (BUET)]*
+1. **BSCPL regularly publishes multiple job vacancies, where each Job is identified by a unique Job ID and contains information such as Job Title, Starting Salary, Job Description, and other relevant attributes. An Applicant is identified by a unique Applicant ID and has attributes such as Name, Date of Birth, Starting/Joining Date, Contact Information, and other details. An applicant can apply for only one job, while a particular job can receive applications from many applicants. Design the ER diagram for this system, showing the entities, attributes, primary keys, relationship, cardinalities, and participation constraints.** *[BSCCPL Assistant Maintenance Engineer 21-08-2026 (BUET)]*
 
    Answer: There are two entity sets — `JOB` and `APPLICANT` — joined by one relationship, *applies for*. The question says an applicant applies for **only one** job while a job receives applications from **many** applicants, so the cardinality is `1 : N` from JOB to APPLICANT.
 
@@ -16848,7 +16848,7 @@ Answer:
     - `Disaster recovery` is the technical restoration of systems; `business continuity` is the wider plan for keeping the organisation running meanwhile (alternate premises, manual procedures, customer communication). An exam often asks for this distinction.
     - **An untested DR plan is a document, not a plan.** The only proof is a completed restore drill.
 
-4. **একটি MySQL database এর ডাটা ব্যাক আপ ও ব্যাক আপ করা ডাটা রিস্টোর করার কমান্ড লিখ।** *[BTCL - JAM ( Technical) 05.04.2024 compact it 382 (ET: BUET)]*
+4. **একটি MySQL database এর ডাটা ব্যাক আপ ও ব্যাক আপ করা ডাটা রিস্টোর করার কমান্ড লিখ।** *[BTCL - Junior Assistant Manager ( Technical) 05.04.2024 compact it 382 (ET: BUET)]*
 
     Answer: MySQL-এ backup ও restore করা হয় `mysqldump` ও `mysql` কমান্ড দিয়ে। দুটিই terminal থেকে চালাতে হয়, MySQL prompt-এর ভেতরে নয়।
 

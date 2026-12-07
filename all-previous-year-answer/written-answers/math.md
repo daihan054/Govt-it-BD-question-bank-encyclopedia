@@ -290,7 +290,7 @@ Answer: সংখ্যা দুইটি **৮৪০** এবং **২৮০**
 - **‘কার $\frac{2}{3}$ অংশ’ সেটি খেয়াল করুন** — এখানে বড় সংখ্যার, ছোট সংখ্যার নয়, আর যোগফলেরও নয়। অংশটি ভুল সংখ্যার ওপর ধরলেই উত্তর বদলে যায়।
 - সমষ্টি ও অন্তর জানা থাকলে সরাসরি: বড় সংখ্যা $= \dfrac{\text{সমষ্টি} + \text{অন্তর}}{2} = \dfrac{1120+560}{2} = 840$, ছোট সংখ্যা $= \dfrac{1120-560}{2} = 280$।
 
-7. **একজন ৪% ও ৬% সুদে দুটি ঋণ নিয়েছে। মোট ঋণ এবং মোট সুদের মান দেওয়া আছে। ৪% ও ৬% হারে নেওয়া ঋণের পরিমাণ কত ছিল? [সম্পূর্ণ প্রশ্ন সংগ্রহ করা সম্ভব হয়নি]** *[Bangladesh Computer Council (BCC) Post: AP/Technical Writer (TW), ANE Marks: 80; Date: 18 Oct 2025 [bitbox it book 239]]*
+7. **একজন ৪% ও ৬% সুদে দুটি ঋণ নিয়েছে। মোট ঋণ এবং মোট সুদের মান দেওয়া আছে। ৪% ও ৬% হারে নেওয়া ঋণের পরিমাণ কত ছিল? [সম্পূর্ণ প্রশ্ন সংগ্রহ করা সম্ভব হয়নি]** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 239]]*
 
 Answer: *প্রশ্নটির সংখ্যাগুলো (মোট ঋণ ও মোট সুদ) মূল প্রশ্নপত্রে দেওয়া থাকলেও এখানে সংগ্রহ করা যায়নি। তাই নিচে এই ধরনের প্রশ্নের **সাধারণ সমাধান পদ্ধতি** এবং একটি **প্রতিনিধিত্বমূলক উদাহরণ** দেওয়া হলো — পরীক্ষার হলে যে সংখ্যাই আসুক, ধাপগুলো হুবহু একই থাকবে।*
 
@@ -907,7 +907,7 @@ Y - X = {1,2,5,6,9,10} minus {1,3,5,8} = {2,6,9,10}        matches
 - **Start with whichever set has both of its pieces handed to you** — here that is $Y$. Trying to start with $X$ means solving for a missing region first.
 - Elements are never repeated inside a set, and order does not matter: $\{1,3,5,8\}$ and $\{8,5,3,1\}$ are the same set.
 
-4. **১ থেকে ১০০ পর্যন্ত কয়টি সংখ্যা রয়েছে যা ৩ ও ৪ দ্বারা বিভাজ্য নয়?** *[BTCL - JAM ( Technical) 05.04.2024 compact it 382 (ET: BUET)]*
+4. **১ থেকে ১০০ পর্যন্ত কয়টি সংখ্যা রয়েছে যা ৩ ও ৪ দ্বারা বিভাজ্য নয়?** *[BTCL - Junior Assistant Manager ( Technical) 05.04.2024 compact it 382 (ET: BUET)]*
 
 
 Answer: **৫০টি** সংখ্যা ৩ বা ৪ কোনোটি দ্বারাই বিভাজ্য নয়।
