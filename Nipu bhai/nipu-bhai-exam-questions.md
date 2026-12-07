@@ -1,6 +1,6 @@
 # clouditbd public exams — questions, answers and explanations
 
-**25 exams · 860 questions**
+**26 exams · 910 questions**
 
 Pulled from the public, unauthenticated API at `api.clouditbd.org/api/v1/quizzes`. Every question keeps its four options, then an **Answer:** line and an **Explanation:** line, and ends with the source tag `[Nipu bhai clouditorg exam]`.
 
@@ -14,35 +14,561 @@ Pulled from the public, unauthenticated API at `api.clouditbd.org/api/v1/quizzes
 
 | # | Exam | Category | Questions | Time | Pass | Status |
 |---|---|---|---|---|---|---|
-| 1 | [BB AD(ICT) EXAM 14](#1-bb-adict-exam-14) | All | 50 | 30 min | 50% | RUNNING |
-| 2 | [BB AD(ICT) EXAM 13](#2-bb-adict-exam-13) | All | 50 | 30 min | 50% | EXPIRED |
-| 3 | [BB AD (ICT) EXAM 12](#3-bb-ad-ict-exam-12) | Data Communication & Networking | 40 | 30 min | 70% | EXPIRED |
-| 4 | [BB AD(ICT) EXAM 11](#4-bb-adict-exam-11) | — | 50 | 30 min | 50% | EXPIRED |
-| 5 | [BB AD(ICT) EXAM NINE](#5-bb-adict-exam-nine) | All | 60 | 40 min | 50% | EXPIRED |
-| 6 | [BB AD(ICT) EXAM EIGHT(8)](#6-bb-adict-exam-eight8) | — | 40 | 30 min | 50% | EXPIRED |
-| 7 | [BB AD (ICT) EXAM SIX](#7-bb-ad-ict-exam-six) | All | 50 | 30 min | 50% | PRACTICE |
-| 8 | [BB AD (ICT) EXAM FIVE](#8-bb-ad-ict-exam-five) | All | 60 | 30 min | 45% | EXPIRED |
-| 9 | [BB AD (ICT) EXAM FOUR](#9-bb-ad-ict-exam-four) | All | 50 | 30 min | 45% | EXPIRED |
-| 10 | [BB AD (ICT) EXAM TWO](#10-bb-ad-ict-exam-two) | Database Management | 40 | 30 min | 50% | EXPIRED |
-| 11 | [IT EXAM One](#11-it-exam-one) | All | 46 | 25 min | 70% | EXPIRED |
-| 12 | [IT Exam 1](#12-it-exam-1) | All | 26 | 25 min | 70% | PRACTICE |
-| 13 | [Bank Math](#13-bank-math) | Mathematics | 20 | 15 min | 70% | PRACTICE |
-| 14 | [General Knowledge](#14-general-knowledge) | General Knowledge | 20 | 15 min | 70% | PRACTICE |
-| 15 | [English](#15-english) | English | 20 | 15 min | 70% | PRACTICE |
-| 16 | [Bangla](#16-bangla) | Bangla | 20 | 15 min | 70% | PRACTICE |
-| 17 | [Data Structure & Algorithm](#17-data-structure-algorithm) | Data Structure and Algorithm | 40 | 30 min | 70% | PRACTICE |
-| 18 | [C Programming Basic](#18-c-programming-basic) | C Programming | 10 | 30 min | 70% | PRACTICE |
-| 19 | [Digital Logic Design](#19-digital-logic-design) | Digital Logic Design | 10 | 10 min | 70% | PRACTICE |
-| 20 | [Data Structure & Algorithm](#20-data-structure-algorithm) | Data Structure and Algorithm | 10 | 10 min | 70% | PRACTICE |
-| 21 | [Operating System](#21-operating-system) | Operating System | 13 | 30 min | 70% | PRACTICE |
-| 22 | [Database Management System](#22-database-management-system) | Database Management | 39 | 30 min | 70% | PRACTICE |
-| 23 | [C Programming Language](#23-c-programming-language) | C Programming | 15 | 30 min | 70% | PRACTICE |
-| 24 | [Networking](#24-networking) | Data Communication & Networking | 31 | 30 min | 50% | EXPIRED |
-| 25 | [IT full Exam](#25-it-full-exam) | Computer Science | 50 | 30 min | 70% | PRACTICE |
+| 1 | [BB AD(ICT) EXAM 15](#1-bb-adict-exam-15) | All | 50 | 30 min | 50% | RUNNING |
+| 2 | [BB AD(ICT) EXAM 14](#2-bb-adict-exam-14) | All | 50 | 30 min | 50% | RUNNING |
+| 3 | [BB AD(ICT) EXAM 13](#3-bb-adict-exam-13) | All | 50 | 30 min | 50% | EXPIRED |
+| 4 | [BB AD (ICT) EXAM 12](#4-bb-ad-ict-exam-12) | Data Communication & Networking | 40 | 30 min | 70% | EXPIRED |
+| 5 | [BB AD(ICT) EXAM 11](#5-bb-adict-exam-11) | — | 50 | 30 min | 50% | EXPIRED |
+| 6 | [BB AD(ICT) EXAM NINE](#6-bb-adict-exam-nine) | All | 60 | 40 min | 50% | EXPIRED |
+| 7 | [BB AD(ICT) EXAM EIGHT(8)](#7-bb-adict-exam-eight8) | — | 40 | 30 min | 50% | EXPIRED |
+| 8 | [BB AD (ICT) EXAM SIX](#8-bb-ad-ict-exam-six) | All | 50 | 30 min | 50% | PRACTICE |
+| 9 | [BB AD (ICT) EXAM FIVE](#9-bb-ad-ict-exam-five) | All | 60 | 30 min | 45% | EXPIRED |
+| 10 | [BB AD (ICT) EXAM FOUR](#10-bb-ad-ict-exam-four) | All | 50 | 30 min | 45% | EXPIRED |
+| 11 | [BB AD (ICT) EXAM TWO](#11-bb-ad-ict-exam-two) | Database Management | 40 | 30 min | 50% | EXPIRED |
+| 12 | [IT EXAM One](#12-it-exam-one) | All | 46 | 25 min | 70% | EXPIRED |
+| 13 | [IT Exam 1](#13-it-exam-1) | All | 26 | 25 min | 70% | PRACTICE |
+| 14 | [Bank Math](#14-bank-math) | Mathematics | 20 | 15 min | 70% | PRACTICE |
+| 15 | [General Knowledge](#15-general-knowledge) | General Knowledge | 20 | 15 min | 70% | PRACTICE |
+| 16 | [English](#16-english) | English | 20 | 15 min | 70% | PRACTICE |
+| 17 | [Bangla](#17-bangla) | Bangla | 20 | 15 min | 70% | PRACTICE |
+| 18 | [Data Structure & Algorithm](#18-data-structure-algorithm) | Data Structure and Algorithm | 40 | 30 min | 70% | PRACTICE |
+| 19 | [C Programming Basic](#19-c-programming-basic) | C Programming | 10 | 30 min | 70% | PRACTICE |
+| 20 | [Digital Logic Design](#20-digital-logic-design) | Digital Logic Design | 10 | 10 min | 70% | PRACTICE |
+| 21 | [Data Structure & Algorithm](#21-data-structure-algorithm) | Data Structure and Algorithm | 10 | 10 min | 70% | PRACTICE |
+| 22 | [Operating System](#22-operating-system) | Operating System | 13 | 30 min | 70% | PRACTICE |
+| 23 | [Database Management System](#23-database-management-system) | Database Management | 39 | 30 min | 70% | PRACTICE |
+| 24 | [C Programming Language](#24-c-programming-language) | C Programming | 15 | 30 min | 70% | PRACTICE |
+| 25 | [Networking](#25-networking) | Data Communication & Networking | 31 | 30 min | 50% | EXPIRED |
+| 26 | [IT full Exam](#26-it-full-exam) | Computer Science | 50 | 30 min | 70% | PRACTICE |
 
 ---
 
-## 1. BB AD(ICT) EXAM 14
+## 1. BB AD(ICT) EXAM 15
+
+| | |
+|---|---|
+| Category | All |
+| Questions | 50 |
+| Time limit | 30 min |
+| Passing score | 50% |
+| Max attempts | 3 |
+| Status | RUNNING |
+| Live window | 2026-12-07T14:31:00.000Z → 2026-12-08T17:59:00.000Z |
+| Source | https://clouditbd.org/free-exam/d17b9bac-d96c-4393-9435-d5064adce249 |
+
+**1. Every recursive function must have a** **[Nipu bhai clouditorg exam]**
+
+- **A)** global array
+- **B)** base case
+- **C)** pointer variable
+- **D)** loop only
+
+**Answer:** B) base case  
+**Explanation:** The base case stops the recursion.
+
+**2. If fact(n) = n x fact(n-1) and fact(0) = 1, then fact(5) is** **[Nipu bhai clouditorg exam]**
+
+- **A)** 120
+- **B)** 24
+- **C)** 60
+- **D)** 720
+
+**Answer:** A) 120  
+**Explanation:** 5 x 4 x 3 x 2 x 1 = 120.
+
+**3. A pointer variable stores** **[Nipu bhai clouditorg exam]**
+
+- **A)** a constant only
+- **B)** the size of memory
+- **C)** the file name
+- **D)** the address of another variable
+
+**Answer:** D) the address of another variable  
+**Explanation:** A pointer holds a memory address.
+
+**4. In C, the operator used to get the address of a variable is** **[Nipu bhai clouditorg exam]**
+
+- **A)** *
+- **B)** %
+- **C)** &
+- **D)** #
+
+**Answer:** C) &  
+**Explanation:** &x gives the address of x. *p gives the value at the address.
+
+**5. A tree with n nodes has how many edges?** **[Nipu bhai clouditorg exam]**
+
+- **A)** n
+- **B)** n - 1
+- **C)** n + 1
+- **D)** 2n
+
+**Answer:** B) n - 1  
+**Explanation:** Every node except the root has exactly one parent edge.
+
+**6. A node that has no child is called a** **[Nipu bhai clouditorg exam]**
+
+- **A)** leaf
+- **B)** root
+- **C)** parent
+- **D)** sibling
+
+**Answer:** A) leaf  
+**Explanation:** Leaf nodes are at the bottom.
+
+**7. Inorder traversal of a Binary Search Tree gives** **[Nipu bhai clouditorg exam]**
+
+- **A)** descending order
+- **B)** random order
+- **C)** level order
+- **D)** ascending sorted order
+
+**Answer:** D) ascending sorted order  
+**Explanation:** Left, Root, Right gives sorted output.
+
+**8. In a BST, the left subtree of a node contains** **[Nipu bhai clouditorg exam]**
+
+- **A)** values larger than the node
+- **B)** only equal values
+- **C)** values smaller than the node
+- **D)** random values
+
+**Answer:** C) values smaller than the node  
+**Explanation:** Left is smaller, right is larger.
+
+**9. Worst-case search time in a skewed BST is** **[Nipu bhai clouditorg exam]**
+
+- **A)** O(1)
+- **B)** O(n)
+- **C)** O(log n)
+- **D)** O(n log n)
+
+**Answer:** B) O(n)  
+**Explanation:** A skewed tree is like a linked list.
+
+**10. A stack follows which principle?** **[Nipu bhai clouditorg exam]**
+
+- **A)** LIFO
+- **B)** FIFO
+- **C)** Random access
+- **D)** Priority order
+
+**Answer:** A) LIFO  
+**Explanation:** Last In, First Out.
+
+**11. The value of the postfix expression 2 3 + 4 * is** **[Nipu bhai clouditorg exam]**
+
+- **A)** 14
+- **B)** 24
+- **C)** 9
+- **D)** 20
+
+**Answer:** D) 20  
+**Explanation:** (2 + 3) x 4 = 20. Stack is used to evaluate postfix.
+
+**12. Which algorithm uses divide and conquer?** **[Nipu bhai clouditorg exam]**
+
+- **A)** Bubble sort
+- **B)** Selection sort
+- **C)** Merge sort
+- **D)** Linear search
+
+**Answer:** C) Merge sort  
+**Explanation:** Merge sort splits the list, sorts the parts and merges.
+
+**13. Time complexity of binary search is** **[Nipu bhai clouditorg exam]**
+
+- **A)** O(n)
+- **B)** O(log n)
+- **C)** O(n log n)
+- **D)** O(1)
+
+**Answer:** B) O(log n)  
+**Explanation:** The search range is halved each step.
+
+**14. How many layers are there in the OSI model?** **[Nipu bhai clouditorg exam]**
+
+- **A)** 7
+- **B)** 4
+- **C)** 5
+- **D)** 6
+
+**Answer:** A) 7  
+**Explanation:** Physical, Data link, Network, Transport, Session, Presentation, Application.
+
+**15. IP addressing and routing work in the** **[Nipu bhai clouditorg exam]**
+
+- **A)** Data link layer
+- **B)** Transport layer
+- **C)** Session layer
+- **D)** Network layer
+
+**Answer:** D) Network layer  
+**Explanation:** Layer 3 handles logical addressing and routing.
+
+**16. Encryption, compression and data format translation are done in the** **[Nipu bhai clouditorg exam]**
+
+- **A)** Session layer
+- **B)** Transport layer
+- **C)** Presentation layer
+- **D)** Application layer
+
+**Answer:** C) Presentation layer  
+**Explanation:** Layer 6 = Presentation.
+
+**17. The data unit (PDU) of the Data Link layer is called a** **[Nipu bhai clouditorg exam]**
+
+- **A)** packet
+- **B)** frame
+- **C)** segment
+- **D)** bit
+
+**Answer:** B) frame  
+**Explanation:** Network = packet, Transport = segment, Data link = frame, Physical = bit.
+
+**18. The range of port numbers (16-bit) is** **[Nipu bhai clouditorg exam]**
+
+- **A)** 0 to 65535
+- **B)** 0 to 255
+- **C)** 0 to 1023 only
+- **D)** 1 to 32767
+
+**Answer:** A) 0 to 65535  
+**Explanation:** Well-known ports are 0 to 1023.
+
+**19. SSH uses port number** **[Nipu bhai clouditorg exam]**
+
+- **A)** 21
+- **B)** 23
+- **C)** 25
+- **D)** 22
+
+**Answer:** D) 22  
+**Explanation:** 21 = FTP, 23 = Telnet, 25 = SMTP.
+
+**20. The default subnet mask of a Class C network is** **[Nipu bhai clouditorg exam]**
+
+- **A)** 255.0.0.0
+- **B)** 255.255.0.0
+- **C)** 255.255.255.0
+- **D)** 255.255.255.128
+
+**Answer:** C) 255.255.255.0  
+**Explanation:** Class A = /8, B = /16, C = /24.
+
+**21. The subnet mask for /26 is** **[Nipu bhai clouditorg exam]**
+
+- **A)** 255.255.255.128
+- **B)** 255.255.255.192
+- **C)** 255.255.255.224
+- **D)** 255.255.255.240
+
+**Answer:** B) 255.255.255.192  
+**Explanation:** 26 bits = 24 + 2; the last octet = 11000000 = 192.
+
+**22. Usable host addresses in a /24 network are** **[Nipu bhai clouditorg exam]**
+
+- **A)** 254
+- **B)** 256
+- **C)** 255
+- **D)** 253
+
+**Answer:** A) 254  
+**Explanation:** 2^8 - 2 = 254 (network and broadcast removed).
+
+**23. Usable host addresses in a /27 network are** **[Nipu bhai clouditorg exam]**
+
+- **A)** 32
+- **B)** 62
+- **C)** 14
+- **D)** 30
+
+**Answer:** D) 30  
+**Explanation:** 2^5 - 2 = 30.
+
+**24. An attack that floods a server with traffic from many sources is** **[Nipu bhai clouditorg exam]**
+
+- **A)** phishing
+- **B)** SQL injection
+- **C)** DDoS
+- **D)** spoofing
+
+**Answer:** C) DDoS  
+**Explanation:** Distributed Denial of Service.
+
+**25. Inserting malicious SQL code through an input field is** **[Nipu bhai clouditorg exam]**
+
+- **A)** DDoS
+- **B)** SQL injection
+- **C)** man-in-the-middle
+- **D)** ransomware
+
+**Answer:** B) SQL injection  
+**Explanation:** It attacks the database through unsafe input.
+
+**26. Sending fake emails to trick users into giving passwords is** **[Nipu bhai clouditorg exam]**
+
+- **A)** phishing
+- **B)** sniffing
+- **C)** DDoS
+- **D)** brute force
+
+**Answer:** A) phishing  
+**Explanation:** Phishing uses social engineering.
+
+**27. The CIA triad stands for** **[Nipu bhai clouditorg exam]**
+
+- **A)** Control, Identity, Access
+- **B)** Cipher, Integrity, Authentication
+- **C)** Confidentiality, Identity, Authorization
+- **D)** Confidentiality, Integrity, Availability
+
+**Answer:** D) Confidentiality, Integrity, Availability  
+**Explanation:** The three basic goals of security.
+
+**28. A firewall** **[Nipu bhai clouditorg exam]**
+
+- **A)** stores user emails
+- **B)** converts names to IP
+- **C)** filters network traffic using security rules
+- **D)** gives IP addresses
+
+**Answer:** C) filters network traffic using security rules  
+**Explanation:** It allows or blocks traffic.
+
+**29. Testing done by real users in the real environment with actual data is** **[Nipu bhai clouditorg exam]**
+
+- **A)** alpha testing
+- **B)** beta testing
+- **C)** unit testing
+- **D)** smoke testing
+
+**Answer:** B) beta testing  
+**Explanation:** Alpha is done internally; beta by real users.
+
+**30. Which SDLC model is built around risk analysis in every cycle?** **[Nipu bhai clouditorg exam]**
+
+- **A)** Spiral model
+- **B)** Waterfall model
+- **C)** Big bang model
+- **D)** Code-and-fix model
+
+**Answer:** A) Spiral model  
+**Explanation:** Spiral repeats cycles with risk analysis.
+
+**31. Which one is a symmetric-key algorithm?** **[Nipu bhai clouditorg exam]**
+
+- **A)** RSA
+- **B)** ECC
+- **C)** DSA
+- **D)** AES
+
+**Answer:** D) AES  
+**Explanation:** Symmetric = same key to encrypt and decrypt.
+
+**32. Which one is an asymmetric (public-key) algorithm?** **[Nipu bhai clouditorg exam]**
+
+- **A)** AES
+- **B)** DES
+- **C)** RSA
+- **D)** RC4
+
+**Answer:** C) RSA  
+**Explanation:** RSA uses a public key and a private key.
+
+**33. Which one is a hashing algorithm?** **[Nipu bhai clouditorg exam]**
+
+- **A)** AES
+- **B)** SHA-256
+- **C)** RSA
+- **D)** DES
+
+**Answer:** B) SHA-256  
+**Explanation:** A hash is one-way; it is not for decryption.
+
+**34. A key that uniquely identifies each row and cannot be NULL is the** **[Nipu bhai clouditorg exam]**
+
+- **A)** primary key
+- **B)** foreign key
+- **C)** composite attribute
+- **D)** index only
+
+**Answer:** A) primary key  
+**Explanation:** A table has only one primary key.
+
+**35. A foreign key** **[Nipu bhai clouditorg exam]**
+
+- **A)** must be unique in its own table always
+- **B)** is the same as a candidate key
+- **C)** cannot be NULL ever
+- **D)** refers to the primary key of another table
+
+**Answer:** D) refers to the primary key of another table  
+**Explanation:** It creates a link between two tables.
+
+**36. A minimal set of attributes that can uniquely identify a row is a** **[Nipu bhai clouditorg exam]**
+
+- **A)** foreign key
+- **B)** non-key attribute
+- **C)** candidate key
+- **D)** composite attribute
+
+**Answer:** C) candidate key  
+**Explanation:** One candidate key is chosen as the primary key.
+
+**37. The main purpose of normalization is to** **[Nipu bhai clouditorg exam]**
+
+- **A)** increase redundancy
+- **B)** reduce data redundancy
+- **C)** encrypt data
+- **D)** speed up the network
+
+**Answer:** B) reduce data redundancy  
+**Explanation:** It also avoids update, insert and delete problems.
+
+**38. Second Normal Form (2NF) removes** **[Nipu bhai clouditorg exam]**
+
+- **A)** partial dependency
+- **B)** transitive dependency
+- **C)** all null values
+- **D)** primary keys
+
+**Answer:** A) partial dependency  
+**Explanation:** 3NF removes transitive dependency. 1NF needs atomic values.
+
+**39. In an ER diagram, an entity is shown by a** **[Nipu bhai clouditorg exam]**
+
+- **A)** diamond
+- **B)** ellipse
+- **C)** triangle
+- **D)** rectangle
+
+**Answer:** D) rectangle  
+**Explanation:** Diamond = relationship, ellipse = attribute.
+
+**40. In an ER diagram, a relationship is shown by a** **[Nipu bhai clouditorg exam]**
+
+- **A)** rectangle
+- **B)** ellipse
+- **C)** diamond
+- **D)** circle
+
+**Answer:** C) diamond  
+**Explanation:** It connects entities.
+
+**41. The device that connects different networks and forwards packets using IP addresses is a** **[Nipu bhai clouditorg exam]**
+
+- **A)** hub
+- **B)** router
+- **C)** repeater
+- **D)** switch
+
+**Answer:** B) router  
+**Explanation:** Router works at the Network layer.
+
+**42. A switch forwards frames using the** **[Nipu bhai clouditorg exam]**
+
+- **A)** MAC address table
+- **B)** IP routing table only
+- **C)** DNS cache
+- **D)** port number list
+
+**Answer:** A) MAC address table  
+**Explanation:** Switch works at the Data Link layer.
+
+**43. Which device sends incoming data to all of its ports?** **[Nipu bhai clouditorg exam]**
+
+- **A)** switch
+- **B)** router
+- **C)** firewall
+- **D)** hub
+
+**Answer:** D) hub  
+**Explanation:** A hub is a simple Layer 1 device.
+
+**44. DNS is used to** **[Nipu bhai clouditorg exam]**
+
+- **A)** give IP addresses automatically
+- **B)** encrypt traffic
+- **C)** convert a domain name to an IP address
+- **D)** filter packets
+
+**Answer:** C) convert a domain name to an IP address  
+**Explanation:** It is the phonebook of the Internet.
+
+**45. The DNS record that shows the mail server of a domain is** **[Nipu bhai clouditorg exam]**
+
+- **A)** A
+- **B)** MX
+- **C)** NS
+- **D)** PTR
+
+**Answer:** B) MX  
+**Explanation:** MX = Mail Exchanger.
+
+**46. The first message sent by a DHCP client is** **[Nipu bhai clouditorg exam]**
+
+- **A)** Discover
+- **B)** Offer
+- **C)** Request
+- **D)** Acknowledge
+
+**Answer:** A) Discover  
+**Explanation:** DORA = Discover, Offer, Request, Acknowledge.
+
+**47. The DHCP server listens on UDP port** **[Nipu bhai clouditorg exam]**
+
+- **A)** 53
+- **B)** 68
+- **C)** 25
+- **D)** 67
+
+**Answer:** D) 67  
+**Explanation:** The client uses 68.
+
+**48. The server that stores the Active Directory database and checks logins is the** **[Nipu bhai clouditorg exam]**
+
+- **A)** Print server
+- **B)** DHCP relay
+- **C)** Domain Controller
+- **D)** Web proxy
+
+**Answer:** C) Domain Controller  
+**Explanation:** It uses Kerberos and LDAP.
+
+**49. A VPN creates** **[Nipu bhai clouditorg exam]**
+
+- **A)** a faster fibre cable
+- **B)** a secure encrypted tunnel over a public network
+- **C)** a new IP class
+- **D)** a backup of the database
+
+**Answer:** B) a secure encrypted tunnel over a public network  
+**Explanation:** VPN = Virtual Private Network.
+
+**50. Which of these is commonly used for VPN?** **[Nipu bhai clouditorg exam]**
+
+- **A)** IPsec
+- **B)** SMTP
+- **C)** DHCP
+- **D)** FTP
+
+**Answer:** A) IPsec  
+**Explanation:** IPsec, OpenVPN and SSL/TLS are common VPN technologies.
+
+**Answer key — BB AD(ICT) EXAM 15**
+
+```
+1-B     2-A     3-D     4-C     5-B     6-A     7-D     8-C     9-B     10-A
+11-D    12-C    13-B    14-A    15-D    16-C    17-B    18-A    19-D    20-C
+21-B    22-A    23-D    24-C    25-B    26-A    27-D    28-C    29-B    30-A
+31-D    32-C    33-B    34-A    35-D    36-C    37-B    38-A    39-D    40-C
+41-B    42-A    43-D    44-C    45-B    46-A    47-D    48-C    49-B    50-A
+```
+
+---
+
+## 2. BB AD(ICT) EXAM 14
 
 | | |
 |---|---|
@@ -569,7 +1095,7 @@ Pulled from the public, unauthenticated API at `api.clouditbd.org/api/v1/quizzes
 
 ---
 
-## 2. BB AD(ICT) EXAM 13
+## 3. BB AD(ICT) EXAM 13
 
 | | |
 |---|---|
@@ -1194,7 +1720,7 @@ Pulled from the public, unauthenticated API at `api.clouditbd.org/api/v1/quizzes
 
 ---
 
-## 3. BB AD (ICT) EXAM 12
+## 4. BB AD (ICT) EXAM 12
 
 | | |
 |---|---|
@@ -1678,7 +2204,7 @@ Pulled from the public, unauthenticated API at `api.clouditbd.org/api/v1/quizzes
 
 ---
 
-## 4. BB AD(ICT) EXAM 11
+## 5. BB AD(ICT) EXAM 11
 
 | | |
 |---|---|
@@ -2310,7 +2836,7 @@ char *str = "Hello"; printf("%d",strlen(str));** **[Nipu bhai clouditorg exam]**
 
 ---
 
-## 5. BB AD(ICT) EXAM NINE
+## 6. BB AD(ICT) EXAM NINE
 
 | | |
 |---|---|
@@ -3056,7 +3582,7 @@ char *str = "Hello"; printf("%d",strlen(str));** **[Nipu bhai clouditorg exam]**
 
 ---
 
-## 6. BB AD(ICT) EXAM EIGHT(8)
+## 7. BB AD(ICT) EXAM EIGHT(8)
 
 | | |
 |---|---|
@@ -3569,7 +4095,7 @@ int arr[5] = {5, 10, 15, 20, 25}; int *p = (arr + 3); printf("%d", p[-1]);** **[
 
 ---
 
-## 7. BB AD (ICT) EXAM SIX
+## 8. BB AD (ICT) EXAM SIX
 
 | | |
 |---|---|
@@ -4094,7 +4620,7 @@ int i; if (printf("0")) i = 5; else i = 3; printf("%d", i);** **[Nipu bhai cloud
 
 ---
 
-## 8. BB AD (ICT) EXAM FIVE
+## 9. BB AD (ICT) EXAM FIVE
 
 | | |
 |---|---|
@@ -4945,7 +5471,7 @@ printf("%d", i+++++i);** **[Nipu bhai clouditorg exam]**
 
 ---
 
-## 9. BB AD (ICT) EXAM FOUR
+## 10. BB AD (ICT) EXAM FOUR
 
 | | |
 |---|---|
@@ -5470,7 +5996,7 @@ printf("%d", i+++++i);** **[Nipu bhai clouditorg exam]**
 
 ---
 
-## 10. BB AD (ICT) EXAM TWO
+## 11. BB AD (ICT) EXAM TWO
 
 | | |
 |---|---|
@@ -5974,7 +6500,7 @@ printf("%d", i+++++i);** **[Nipu bhai clouditorg exam]**
 
 ---
 
-## 11. IT EXAM One
+## 12. IT EXAM One
 
 | | |
 |---|---|
@@ -6499,7 +7025,7 @@ printf("%d", i+++++i);** **[Nipu bhai clouditorg exam]**
 
 ---
 
-## 12. IT Exam 1
+## 13. IT Exam 1
 
 | | |
 |---|---|
@@ -6781,7 +7307,7 @@ printf("%d", i+++++i);** **[Nipu bhai clouditorg exam]**
 
 ---
 
-## 13. Bank Math
+## 14. Bank Math
 
 | | |
 |---|---|
@@ -7042,7 +7568,7 @@ printf("%d", i+++++i);** **[Nipu bhai clouditorg exam]**
 
 ---
 
-## 14. General Knowledge
+## 15. General Knowledge
 
 | | |
 |---|---|
@@ -7303,7 +7829,7 @@ printf("%d", i+++++i);** **[Nipu bhai clouditorg exam]**
 
 ---
 
-## 15. English
+## 16. English
 
 | | |
 |---|---|
@@ -7564,7 +8090,7 @@ printf("%d", i+++++i);** **[Nipu bhai clouditorg exam]**
 
 ---
 
-## 16. Bangla
+## 17. Bangla
 
 | | |
 |---|---|
@@ -7825,7 +8351,7 @@ printf("%d", i+++++i);** **[Nipu bhai clouditorg exam]**
 
 ---
 
-## 17. Data Structure & Algorithm
+## 18. Data Structure & Algorithm
 
 | | |
 |---|---|
@@ -8288,7 +8814,7 @@ printf("%d", i+++++i);** **[Nipu bhai clouditorg exam]**
 
 ---
 
-## 18. C Programming Basic
+## 19. C Programming Basic
 
 | | |
 |---|---|
@@ -8428,7 +8954,7 @@ printf("%d", i+++++i);** **[Nipu bhai clouditorg exam]**
 
 ---
 
-## 19. Digital Logic Design
+## 20. Digital Logic Design
 
 | | |
 |---|---|
@@ -8568,7 +9094,7 @@ printf("%d", i+++++i);** **[Nipu bhai clouditorg exam]**
 
 ---
 
-## 20. Data Structure & Algorithm
+## 21. Data Structure & Algorithm
 
 | | |
 |---|---|
@@ -8708,7 +9234,7 @@ printf("%d", i+++++i);** **[Nipu bhai clouditorg exam]**
 
 ---
 
-## 21. Operating System
+## 22. Operating System
 
 | | |
 |---|---|
@@ -8885,7 +9411,7 @@ printf("%d", i+++++i);** **[Nipu bhai clouditorg exam]**
 
 ---
 
-## 22. Database Management System
+## 23. Database Management System
 
 | | |
 |---|---|
@@ -9376,7 +9902,7 @@ printf("%d", i+++++i);** **[Nipu bhai clouditorg exam]**
 
 ---
 
-## 23. C Programming Language
+## 24. C Programming Language
 
 | | |
 |---|---|
@@ -9577,7 +10103,7 @@ printf("%d", i+++++i);** **[Nipu bhai clouditorg exam]**
 
 ---
 
-## 24. Networking
+## 25. Networking
 
 | | |
 |---|---|
@@ -9973,7 +10499,7 @@ In two-port network, second port is used as
 
 ---
 
-## 25. IT full Exam
+## 26. IT full Exam
 
 | | |
 |---|---|
