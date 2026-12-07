@@ -3008,7 +3008,7 @@
    answer: c — BGP  
    explanation: BGP is a path-vector protocol that records the list of autonomous systems (the AS-path) a route has crossed and uses it to choose and to avoid loops.
 
-14. **কোন Routing Protocol টি Dijkstra Algorithm ব্যবহার করা হয়?** *[BPSC-AP-2020 nipu bhai mcq 123]*  
+14. **কোন Routing Protocol টি Dijkstra Algorithm ব্যবহার করা হয়?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 123]*  
    (a) ARP  
    (b) OSPF  
    (c) RIP  

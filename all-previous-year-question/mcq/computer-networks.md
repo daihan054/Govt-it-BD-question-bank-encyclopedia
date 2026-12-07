@@ -2036,7 +2036,7 @@
    c. BGP  
    d. EIGRP
 
-14. **কোন Routing Protocol টি Dijkstra Algorithm ব্যবহার করা হয়?** *[BPSC-AP-2020 nipu bhai mcq 123]*  
+14. **কোন Routing Protocol টি Dijkstra Algorithm ব্যবহার করা হয়?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 123]*  
    (a) ARP  
    (b) OSPF  
    (c) RIP  

@@ -484,7 +484,7 @@
    (c) Printing of starting address of the function main  
    (d) An infinite loop
 
-38. **What is the output for the following C code segment?** *[Com. Bank(SO IT)-2025 nipu bhai mcq 42], [Com. Bank(SO IT)-2025 nipu bhai mcq 73]*  
+38. **What is the output for the following C code segment?** *[Combined Bank Senior Officer (IT) 2025 nipu bhai mcq 42], [Combined Bank Senior Officer (IT) 2025 nipu bhai mcq 73]*  
    ```c
    int i;
    if ( printf ("0") ) i = 5;
@@ -549,7 +549,7 @@
    (c) Prints 1  
    (d) None of the above
 
-46. **What is the output of the following C code?** *[49th special BCS nipu bhai mcq 58]*  
+46. **What is the output of the following C code?** *[49th Special BCS nipu bhai mcq 58]*  
    ```c
    int main() {
        int arr[5] = {1, 2, 3, 4, 5};
@@ -655,7 +655,7 @@
    (c) 9  
    (d) Runtime error
 
-52. **What will be the output of the following C code?** *[officer IT-2024 nipu bhai mcq 71]*  
+52. **What will be the output of the following C code?** *[Officer (IT) 2024 nipu bhai mcq 71]*  
    ```c
    int main() {
        int x=20, y=10, z=5;
@@ -669,7 +669,7 @@
    (c) 0  
    (d) 1
 
-53. **What will be the output of the following C code?** *[officer IT-2024 nipu bhai mcq 71]*  
+53. **What will be the output of the following C code?** *[Officer (IT) 2024 nipu bhai mcq 71]*  
    ```c
    int main() {
        double k=0;
@@ -684,7 +684,7 @@
    (c) muli is printed twice  
    (d) muli is printed thrice
 
-54. **What will be the output of the following C code?** *[officer IT-2024 nipu bhai mcq 71]*  
+54. **What will be the output of the following C code?** *[Officer (IT) 2024 nipu bhai mcq 71]*  
    ```c
    int main() {
        int i,j, count;
@@ -1010,7 +1010,7 @@
    (c) 2, 1, 4  
    (d) 2, 2, 8
 
-77. **Find output:** *[BB-AP-2011 nipu bhai mcq 311]*  
+77. **Find output:** *[Bangladesh Bank Assistant Programmer 2011 nipu bhai mcq 311]*  
    ```c
    void main()
    {
@@ -1026,7 +1026,7 @@
    (c) 0  
    (d) Compile error
 
-78. **Find output:** *[BB-AP-2007 nipu bhai mcq 311]*  
+78. **Find output:** *[Bangladesh Bank Assistant Programmer 2007 nipu bhai mcq 311]*  
    ```c
    int x = 0, y = 5;
    x = y++;
@@ -1038,7 +1038,7 @@
    (c) 6, 15  
    (d) 5, 5
 
-79. **What will be a value of x?** *[JU-CSE( Addmission-2016) nipu bhai mcq 311]*  
+79. **What will be a value of x?** *[JU CSE Admission 2016 nipu bhai mcq 311]*  
    ```c
    int number = 4;
    printf ("x=%d", (number < 0) ? -1 : (number == 0) ? 0 : 1);
@@ -1049,7 +1049,7 @@
    (c) 0  
    (d) None
 
-80. **Find output:** *[DPDC-JAM(ICT)-2020 nipu bhai mcq 311]*  
+80. **Find output:** *[DPDC Junior Assistant Manager (ICT) 2020 nipu bhai mcq 311]*  
    ```c
    int main ()
    {
@@ -1060,7 +1060,7 @@
    }
    ```
 
-81. **Write down the output of the program:** *[NACTAR- AI(ICT)-2020 nipu bhai mcq 312]*  
+81. **Write down the output of the program:** *[NACTAR AI (ICT) 2020 nipu bhai mcq 312]*  
    ```c
    int main ()
    {
@@ -1089,7 +1089,7 @@
 
 ### Arrays & Functions (45)
 
-1. **The number of values a function can return at a time?** *[NPCBL Executive Trainee (Software) 2023 compact it 40 (ET: N/A)], [NPCBL-ET(Software)-2023 nipu bhai mcq 73]*  
+1. **The number of values a function can return at a time?** *[NPCBL Executive Trainee (Software) 2023 compact it 40 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 73]*  
    a) 1  
    b) 2  
    c) 0  
@@ -1131,7 +1131,7 @@
    c. Rational  
    d. Stochastic
 
-8. **An n*n array v is defined as follows: v[i, j]=i-j for all i, j; 1<=i<=n, 1<=j<=n, the sum of the element of array v is** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 207 (ET: AUST)], [Combined(O-IT/ICT)-2019 nipu bhai mcq 74]*  
+8. **An n*n array v is defined as follows: v[i, j]=i-j for all i, j; 1<=i<=n, 1<=j<=n, the sum of the element of array v is** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 207 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 74]*  
    A) 0  
    B) n-1  
    C) n^2-3n+2  
@@ -1143,7 +1143,7 @@
    (c) Address of the first element of the array  
    (d) Address of the last element of the array
 
-10. **int number [] = {10,20,30,40,50}; number[3] =?** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 240 (ET: N/A)], [SBL,JBL (SO-IT/ICT)-2018 nipu bhai mcq 74]*  
+10. **int number [] = {10,20,30,40,50}; number[3] =?** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 240 (ET: N/A)], [Sonali & Janata Bank Ltd. Senior Officer (IT/ICT) 2018 nipu bhai mcq 74]*  
    A) 10  
    B) 20  
    C) 30  
@@ -1179,7 +1179,7 @@
    (c) Array of structure is allowed  
    (d) Structure stores data of the same type
 
-16. **Which one is correct to declare and initialize an array in C?** *[49th special BCS nipu bhai mcq 52], [49th special BCS nipu bhai mcq 73]*  
+16. **Which one is correct to declare and initialize an array in C?** *[49th Special BCS nipu bhai mcq 52], [49th Special BCS nipu bhai mcq 73]*  
    (a) int arr(5) = {1,2,3,4,5};  
    (b) int arr[5] = {1,2,3,4,5};  
    (c) int arr() = 1,2,3,4,5;  
@@ -1378,13 +1378,13 @@
    (c) 5040  
    (d) 5050
 
-39. **An array contains the following letters, Color = {E, L,E,C,T,I,O,N} The value of the variable, E = 3. Color [E] points to which value?** *[Combined(SO-IT/ICT)-2018 nipu bhai mcq 74]*  
+39. **An array contains the following letters, Color = {E, L,E,C,T,I,O,N} The value of the variable, E = 3. Color [E] points to which value?** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 74]*  
    (a) E  
    (b) C  
    (c) T  
    (d) 1
 
-40. **What is the length of character pointer in below code?** *[ICB(AP)2017 nipu bhai mcq 75]*  
+40. **What is the length of character pointer in below code?** *[ICB Assistant Programmer 2017 nipu bhai mcq 75]*  
    ```c
    char *str = "Hello"; printf("%d",strlen(str));
    ```
@@ -1480,13 +1480,13 @@
    (c) Dennis Ritchie  
    (d) Ray Boyce
 
-6. **Which of the following languages does not need any translation?** *[Com (O-IT)-2020 nipu bhai mcq 24]*  
+6. **Which of the following languages does not need any translation?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 24]*  
    (a) Machine language  
    (b) 4GL  
    (c) 3GL  
    (d) Assembly language
 
-7. **C কি ধরনের programming language?** *[BPSC-AP-2019 nipu bhai mcq 32], [BPSC-AP-2019 nipu bhai mcq 73]*  
+7. **C কি ধরনের programming language?** *[BPSC Assistant Programmer 2019 nipu bhai mcq 32], [BPSC Assistant Programmer 2019 nipu bhai mcq 73]*  
    (a) Low level language  
    (b) Mid-level language  
    (c) High level  
@@ -1617,7 +1617,7 @@
    (c) Heap  
    (d) Activation tree
 
-25. **Who is known as the first computer programmer?** *[Com. (AP)-2020 nipu bhai mcq 74]*  
+25. **Who is known as the first computer programmer?** *[Combined Bank Assistant Programmer 2020 nipu bhai mcq 74]*  
    (a) Alan Turing  
    (b) Ada Lovelace  
    (c) Charles Baddage  
@@ -1754,7 +1754,7 @@
    c) 2^{32}-1  
    d) 2^{31}-1
 
-3. **C programming এ নিচের কোনটি Invalid variable name?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)], [BPSC Assistant Network Engineer 2019 compact it 197 (ET: N/A)], [BPSC-AP-2019 nipu bhai mcq 33]*  
+3. **C programming এ নিচের কোনটি Invalid variable name?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)], [BPSC Assistant Network Engineer 2019 compact it 197 (ET: N/A)], [BPSC Assistant Programmer 2019 nipu bhai mcq 33]*  
    A) Average  
    B) No#of-students  
    C) Xyz  
@@ -1766,7 +1766,7 @@
    C) High level language  
    D) None of these
 
-5. **নিচের কোনটি C ভাষার Keyword নয়?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)], [BPSC-AP-2019 nipu bhai mcq 33]*  
+5. **নিচের কোনটি C ভাষার Keyword নয়?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)], [BPSC Assistant Programmer 2019 nipu bhai mcq 33]*  
    A) struct  
    B) int  
    C) star  
@@ -1877,7 +1877,7 @@
    (c) 16  
    (d) 15
 
-19. **‘b’ এর ASCII value কত?** *[BPSC-AP-2019 nipu bhai mcq 33]*  
+19. **‘b’ এর ASCII value কত?** *[BPSC Assistant Programmer 2019 nipu bhai mcq 33]*  
    (a) 66  
    (b) 98  
    (c) 3000  
@@ -1937,31 +1937,31 @@
    (c) Is a member of a structure whose size is specified in terms of bits  
    (d) None of the above
 
-28. **A computer system needs to store 100 different symbols. In this case, how many bits of data is required for each symbol?** *[NPCBL-ET(Software)-2023 nipu bhai mcq 73]*  
+28. **A computer system needs to store 100 different symbols. In this case, how many bits of data is required for each symbol?** *[NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 73]*  
    (a) 4  
    (b) 5  
    (c) 6  
    (d) 7
 
-29. **What is the maximum value that can be stored in a 32-bit signed integer of C language?** *[Com. (AP)-2020 nipu bhai mcq 74]*  
+29. **What is the maximum value that can be stored in a 32-bit signed integer of C language?** *[Combined Bank Assistant Programmer 2020 nipu bhai mcq 74]*  
    (a) 10^32  
    (b) 2^32  
    (c) 2^32  
    (d) 2^31 - 1
 
-30. **Suppose a C program has floating constant 1.414, what's the best way to convert it as a float data type?** *[Combined (O-IT/ICT)-2019 nipu bhai mcq 74]*  
+30. **Suppose a C program has floating constant 1.414, what's the best way to convert it as a float data type?** *[Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 74]*  
    (a) (float)1.414  
    (b) float(1.414)  
    (c) 1.414f or 1.414F  
    (d) None of these
 
-31. **Which of the declaration is correct?** *[Combined(O-IT/ICT)-2019 nipu bhai mcq 74]*  
+31. **Which of the declaration is correct?** *[Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 74]*  
    (a) int length  
    (b) char int  
    (c) int long  
    (d) float double
 
-32. **Which of the following doesn't require an & for the input in scanf()?** *[Combined(AP)-2018 nipu bhai mcq 74]*  
+32. **Which of the following doesn't require an & for the input in scanf()?** *[Combined Bank Assistant Programmer 2018 nipu bhai mcq 74]*  
    (a) char name[10];  
    (b) int name[10];  
    (c) float name[10];  
@@ -2046,7 +2046,7 @@
    c) while ( ++i<0) { --i;}  
    d) do {++i; while(--i<=0);
 
-4. **Which keyword is used to skip the rest of a loop and carry on from the top of the loop again?** *[NPCBL Executive Trainee (Software) 2023 compact it 40 (ET: N/A)], [NPCBL-2023 nipu bhai mcq 42], [NPCBL-ET(Software)-2023 nipu bhai mcq 74]*  
+4. **Which keyword is used to skip the rest of a loop and carry on from the top of the loop again?** *[NPCBL Executive Trainee (Software) 2023 compact it 40 (ET: N/A)], [NPCBL 2023 nipu bhai mcq 42], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 74]*  
    a) Break  
    b) resume  
    c) continue  
@@ -2079,7 +2079,7 @@
    C) Float  
    D) None of above
 
-10. **Which control statement can be executed at least once?** *[Combined Bank Maintenance Engineer 2018 compact it 226 (ET: N/A)], [ICB(AP)2017 nipu bhai mcq 75]*  
+10. **Which control statement can be executed at least once?** *[Combined Bank Maintenance Engineer 2018 compact it 226 (ET: N/A)], [ICB Assistant Programmer 2017 nipu bhai mcq 75]*  
    A) While  
    B) for  
    C) do-while  
@@ -2108,7 +2108,7 @@
    C) 3  
    D) 4
 
-12. **What is an example of iteration in C?** *[Combined 3 Bank Assistant Programmer 2018 compact it 231 (ET: N/A)], [Combined(AP)-2018 nipu bhai mcq 74]*  
+12. **What is an example of iteration in C?** *[Combined 3 Bank Assistant Programmer 2018 compact it 231 (ET: N/A)], [Combined Bank Assistant Programmer 2018 nipu bhai mcq 74]*  
    A) for  
    B) while  
    C) do-while  
@@ -2150,13 +2150,13 @@
    (c) Increases memory requirement of programs  
    (d) Results in the compiler generating longer machine code
 
-19. **Which loop is guaranteed to execute at least once?** *[Com. Bank(Ofc. IT)-2026 nipu bhai mcq 42], [Com. Bank(Ofc. IT)-2026 nipu bhai mcq 73]*  
+19. **Which loop is guaranteed to execute at least once?** *[Combined Bank Officer (IT) 2026 nipu bhai mcq 42], [Combined Bank Officer (IT) 2026 nipu bhai mcq 73]*  
    (a) for  
    (b) while  
    (c) do...while  
    (d) None of the above
 
-20. **C programming language এ নিচের কোনটিকে “if” দিয়ে Replace করা যায়?** *[BPSC-AP-2019 nipu bhai mcq 42]*  
+20. **C programming language এ নিচের কোনটিকে “if” দিয়ে Replace করা যায়?** *[BPSC Assistant Programmer 2019 nipu bhai mcq 42]*  
    (a) switch  
    (b) structure  
    (c) return  
@@ -2168,13 +2168,13 @@
    (c) It increases the memory required for the programs  
    (d) It results in the compiler generating longer machine code
 
-22. **C programming Language এ কোনো loop থেকে তৎক্ষণাৎ বের করার জন্য উল্লিখিত কোনটি ব্যবহৃত হয়?** *[BPSC-ANE-2019 nipu bhai mcq 45], [BPSC-ANE-2019 nipu bhai mcq 73]*  
+22. **C programming Language এ কোনো loop থেকে তৎক্ষণাৎ বের করার জন্য উল্লিখিত কোনটি ব্যবহৃত হয়?** *[BPSC Assistant Network Engineer 2019 nipu bhai mcq 45], [BPSC Assistant Network Engineer 2019 nipu bhai mcq 73]*  
    (a) break  
    (b) switch  
    (c) continue  
    (d) if
 
-23. **What does the continue statement do inside a loop?** *[49th BCS Special nipu bhai mcq 45], [49th BCS Special nipu bhai mcq 73]*  
+23. **What does the continue statement do inside a loop?** *[49th Special BCS nipu bhai mcq 45], [49th Special BCS nipu bhai mcq 73]*  
    (a) Exits the loop entirely  
    (b) Terminates the program  
    (c) Re-execute the loop twice  
@@ -2234,7 +2234,7 @@
    (c) Default case, if used, can be placed anywhere.  
    (d) None of the above.
 
-30. **How many times will the loop iterate?** *[NPCBL-2023 nipu bhai mcq 47], [NPCBL-ET(Software)-2023 nipu bhai mcq 74]*  
+30. **How many times will the loop iterate?** *[NPCBL 2023 nipu bhai mcq 47], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 74]*  
    ```c
    for (i=0; i!= 11; i+=2)
    printf(" i= %d\n", i) ;
@@ -2245,19 +2245,19 @@
    (c) 8  
    (d) infinite
 
-31. **Which for loop has range of similar indexes of 'i' used in for (i = 0; i < n; i++)?** *[officer IT-2024 nipu bhai mcq 47]*  
+31. **Which for loop has range of similar indexes of 'i' used in for (i = 0; i < n; i++)?** *[Officer (IT) 2024 nipu bhai mcq 47]*  
    (a) for (i= n; i>0; i--)  
    (b) for (i= n; i >= 0; i --)  
    (c) for (i=n-1; i>0; i --)  
    (d) for (i=n-1; i>-1; i --)
 
-32. **Consider int i = 0; Then which of the following is not an infinite loop?** *[NPCBL-2023 nipu bhai mcq 47]*  
+32. **Consider int i = 0; Then which of the following is not an infinite loop?** *[NPCBL 2023 nipu bhai mcq 47]*  
    (a) for(;;) { }  
    (b) while() { }  
    (c) while( ++i<=0 ) { --i;}  
    (d) do{++i;} while( --i<= 0) ;
 
-33. **What will be the output of the following "C" code fragment?** *[NPCBL-2023 nipu bhai mcq 47], [NPCBL-ET(Software)-2023 nipu bhai mcq 74]*  
+33. **What will be the output of the following "C" code fragment?** *[NPCBL 2023 nipu bhai mcq 47], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 74]*  
    ```c
    x = 0;
    while (x <100)
@@ -2270,13 +2270,13 @@
    (c) 101  
    (d) 98
 
-34. **Consider int i = 0; Then which of the following is not an infinite loop?** *[NPCBL-ET(Software)-2023 nipu bhai mcq 73]*  
+34. **Consider int i = 0; Then which of the following is not an infinite loop?** *[NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 73]*  
    (a) for(;;) { }  
    (b) while() { }  
    (c) while( ++i<= 0 ) { --i;}  
    (d) do{ ++i; while( --i<= 0);
 
-35. **Which of the following cannot be checked in a switch-case statement?** *[ICB(AP)2017 nipu bhai mcq 75]*  
+35. **Which of the following cannot be checked in a switch-case statement?** *[ICB Assistant Programmer 2017 nipu bhai mcq 75]*  
    (a) Character  
    (b) Integer  
    (c) Float  
@@ -2425,13 +2425,13 @@
    (c) Is compiler-dependent  
    (d) None of the above
 
-20. **int C = 10; System.out.println(C--); gives a output of ----** *[Combined(SO-IT/ICT)-2018 nipu bhai mcq 74]*  
+20. **int C = 10; System.out.println(C--); gives a output of ----** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 74]*  
    (a) 10  
    (b) 11  
    (c) 9  
    (d) 8
 
-21. **What is the final values of a and c in the following C statement?** *[Combined(AP)2018 nipu bhai mcq 75]*  
+21. **What is the final values of a and c in the following C statement?** *[Combined Bank Assistant Programmer 2018 nipu bhai mcq 75]*  
    ```c
    (initialize value a = 2,c = 1) c = c? a = 0:2;
    ```
@@ -2538,7 +2538,7 @@
    C) Pointer  
    D) Float
 
-3. **C-programming এ address রাখার জন্য কোনটি সাধারণত ব্যবহৃত হয়?** *[BPSC Assistant Network Engineer 2019 compact it 196 (ET: N/A)], [BPSC-ANE-2019 nipu bhai mcq 58], [BPSC-ANE-2019 nipu bhai mcq 73]*  
+3. **C-programming এ address রাখার জন্য কোনটি সাধারণত ব্যবহৃত হয়?** *[BPSC Assistant Network Engineer 2019 compact it 196 (ET: N/A)], [BPSC Assistant Network Engineer 2019 nipu bhai mcq 58], [BPSC Assistant Network Engineer 2019 nipu bhai mcq 73]*  
    A) break  
    B) pointer  
    C) char  
@@ -2694,7 +2694,7 @@
    (c) That use dynamic scope rules  
    (d) None of the above
 
-22. **Address stored in the pointer variable is of type-----** *[NPCBL-ET(Software)-2023 nipu bhai mcq 73]*  
+22. **Address stored in the pointer variable is of type-----** *[NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 73]*  
    (a) Integer  
    (b) Float  
    (c) Character  

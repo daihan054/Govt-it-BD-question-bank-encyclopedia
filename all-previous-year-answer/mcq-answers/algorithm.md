@@ -23,7 +23,7 @@
 
 ### Sorting Algorithms (57)
 
-1. **Which of the following sorting algorithms can be used to sort a random linked list with minimum time complexity?** *[Combined Bank Officer (IT) 04.10.2024 compact it 15 (ET: BIBM)], [Combined Bank Assistant Programmer 09.02.2024 compact it 20 (ET: BIBM)], [Combined Ofc(IT) -2024 nipu bhai mcq 123]*  
+1. **Which of the following sorting algorithms can be used to sort a random linked list with minimum time complexity?** *[Combined Bank Officer (IT) 04.10.2024 compact it 15 (ET: BIBM)], [Combined Bank Assistant Programmer 09.02.2024 compact it 20 (ET: BIBM)], [Combined Bank Officer (IT) 2024 nipu bhai mcq 123]*  
    (a) Insertion sort  
    (b) Quick sort  
    (c) Heap sort  
@@ -113,7 +113,7 @@
     answer: a — Bubble sort  
     explanation: দেওয়া sequence {1, 2, 3, 8, 15, 10} প্রায় sorted — শুধু শেষের দিকে ছোট ব্যতিক্রম (15 এবং 10 জায়গামতো নেই)। এই almost-sorted ছোট ডেটার জন্য Bubble sort সবচেয়ে দ্রুত কারণ: (১) ডেটা ছোট তাই n² complexity কোনো সমস্যা নয়, (২) Bubble sort-এর optimized version একটি pass-এ কোনো swap না হলে বন্ধ হয়ে যায় — এখানে মাত্র ১-২ pass-এই সম্পন্ন হবে, (৩) Merge sort ও Quick sort-এ recursion overhead আছে। বড় এবং unsorted ডেটায় Merge sort/Quick sort দ্রুততর, কিন্তু ছোট ও প্রায়-সর্টিত ডেটায় Insertion sort বা Bubble sort বাস্তবে দ্রুততর।
 
-11. **কোন Algorithm টি দ্রুত sorting করে?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)], [BPSC-AP-2020 nipu bhai mcq 124], [BPSC-AP-2020 nipu bhai mcq 155]*  
+11. **কোন Algorithm টি দ্রুত sorting করে?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)], [BPSC Assistant Programmer 2020 nipu bhai mcq 124], [BPSC Assistant Programmer 2020 nipu bhai mcq 155]*  
     A) Bubble sort  
     B) Selection sort  
     C) Quick sort  
@@ -210,7 +210,7 @@
 
    answer: d — Both a and c
 
-22. **When sorting an array using randomized quicksort (pivot chosen randomly), what are its average-case and worst-case time complexities?** *[SO-IT-25 (22 based) nipu bhai mcq 154]*  
+22. **When sorting an array using randomized quicksort (pivot chosen randomly), what are its average-case and worst-case time complexities?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 154]*  
    (a) O(n log n), O(n)  
    (b) O(n log n), O(n²)  
    (c) O(n log n), O(n³)  
@@ -218,7 +218,7 @@
 
    answer: b — O(n log n), O(n²)
 
-23. **Which of the following correctly describes the Bubble Sort algorithm?** *[SO-IT-25 (22 based) nipu bhai mcq 154]*  
+23. **Which of the following correctly describes the Bubble Sort algorithm?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 154]*  
    (a) It repeatedly selects the smallest element and swaps it with the first unsorted element.  
    (b) It divides the list into halves recursively and merges sorted halves  
    (c) It repeatedly compares adjacent elements and swaps them if out of order.  
@@ -226,7 +226,7 @@
 
    answer: c — It repeatedly compares adjacent elements and swaps them if out of order.
 
-24. **How many swaps are required in bubble sort when N elements are sorted in reverse order?** *[SO-IT-25 (22 based) nipu bhai mcq 154]*  
+24. **How many swaps are required in bubble sort when N elements are sorted in reverse order?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 154]*  
    (a) N(N-1)/2  
    (b) N²/2  
    (c) N(N-1)  
@@ -782,7 +782,7 @@
 
    answer: a — 1-C, 2-A, 3-B, 4-D
 
-28. **To implement Dijkstra's shortest path algorithm on unweighted graph is so that it runs in linear time, the data structure to be used is-** *[Com 6 bank AP-2021 nipu bhai mcq 163]*  
+28. **To implement Dijkstra's shortest path algorithm on unweighted graph is so that it runs in linear time, the data structure to be used is-** *[Combined 6 Bank Assistant Programmer 2021 nipu bhai mcq 163]*  
    (a) Queue  
    (b) Stack  
    (c) Heap  
@@ -790,7 +790,7 @@
 
    answer: a — Queue
 
-29. **Suppose you have compiled undirected graph with 4 nodes. What is the maximum number of Minimum Spanning Tree (MST) you can form?** *[SBL&JBL(AME)-2020 nipu bhai mcq 163]*  
+29. **Suppose you have compiled undirected graph with 4 nodes. What is the maximum number of Minimum Spanning Tree (MST) you can form?** *[Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 163]*  
    (a) 4  
    (b) 8  
    (c) 16  
@@ -830,7 +830,7 @@
 
    answer: b — 7$^5$
 
-34. **In which of the following graphs can we apply topological sort?** *[BPSC-AME-2022 nipu bhai mcq 173]*  
+34. **In which of the following graphs can we apply topological sort?** *[BPSC Assistant Maintenance Engineer 2022 nipu bhai mcq 173]*  
    (a) Undirected Cyclic graph  
    (b) Directed Cyclic graph  
    (c) Undirected Acyclic graph  
@@ -1811,7 +1811,7 @@
 
    answer: d — When the list has only a few elements and when performing a single search in an unordered list
 
-22. **The order of the binary search algorithm is** *[BPSC-ANE-2019 nipu bhai mcq 151]*  
+22. **The order of the binary search algorithm is** *[BPSC Assistant Network Engineer 2019 nipu bhai mcq 151]*  
    (a) n  
    (b) n²  
    (c) nlog(n)  
@@ -1939,7 +1939,7 @@
 
    answer: c — Dynamic programming algorithms
 
-8. **Which of the following is an example of dynamic programming approach?** *[NPCBL-2023 nipu bhai mcq 143]*  
+8. **Which of the following is an example of dynamic programming approach?** *[NPCBL 2023 nipu bhai mcq 143]*  
    (a) Fibonacci series  
    (b) Tower of Hanoi  
    (c) Dijkstra sortest path  
@@ -2117,7 +2117,7 @@
 
    answer: c — If A NP-hard, then it is NP-complete
 
-4. **Travelling Salesperson Problem is an example of-** *[BPSC-AME-2022 nipu bhai mcq 173]*  
+4. **Travelling Salesperson Problem is an example of-** *[BPSC Assistant Maintenance Engineer 2022 nipu bhai mcq 173]*  
    (a) Polynomial-time  
    (b) NP-Complete  
    (c) NP  

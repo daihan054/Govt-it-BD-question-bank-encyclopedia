@@ -377,7 +377,7 @@
    C) Storage health indicators  
    D) RAM capacity
 
-61. **Which of the following devices is NOT a computer peripheral?** *[Ofc IT-2026 nipu bhai mcq 245]*  
+61. **Which of the following devices is NOT a computer peripheral?** *[Officer (IT) 2026 nipu bhai mcq 245]*  
    (a) Keyboard  
    (b) Mouse  
    (c) CPU  

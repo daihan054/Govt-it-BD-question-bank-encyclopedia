@@ -93,7 +93,7 @@
    C) Sequence Register  
    D) Controlling Register
 
-12. **Microprocessor এর কোন অংশে ALU থাকে?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)], [BPSC-AP-2020 nipu bhai mcq 123]*  
+12. **Microprocessor এর কোন অংশে ALU থাকে?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)], [BPSC Assistant Programmer 2020 nipu bhai mcq 123]*  
    A) Fetch unit  
    B) Control Unit  
    C) Processing Unit  
@@ -211,25 +211,25 @@
    (c) PC → Memory → IR  
    (d) PC → MAR → Memory → IR
 
-31. **Which of the following devices is NOT a computer peripheral?** *[Ofc IT-2026 nipu bhai mcq 264]*  
+31. **Which of the following devices is NOT a computer peripheral?** *[Officer (IT) 2026 nipu bhai mcq 264]*  
    (a) Keyboard  
    (b) Mouse  
    (c) CPU  
    (d) Printer
 
-32. **Which register in a CPU points to the next instruction to be executed?** *[49 Special BCS nipu bhai mcq 264]*  
+32. **Which register in a CPU points to the next instruction to be executed?** *[49th Special BCS nipu bhai mcq 264]*  
    (a) Accumulator  
    (b) Flags  
    (c) Stack Pointer (SP)  
    (d) Program Counter (PC)
 
-33. **Which component is often referred to as the "brain" of the computer?** *[Officer(IT)-2026 nipu bhai mcq 264]*  
+33. **Which component is often referred to as the "brain" of the computer?** *[Officer (IT) 2026 nipu bhai mcq 264]*  
    (a) Hard Drive  
    (b) Central Processing Unit (CPU)  
    (c) RAM  
    (d) Power Supply Unit
 
-34. **Context switching occurs in:** *[Officer(IT)-2026 nipu bhai mcq 265]*  
+34. **Context switching occurs in:** *[Officer (IT) 2026 nipu bhai mcq 265]*  
    (a) Compiler  
    (b) Memory  
    (c) CPU  
@@ -447,7 +447,7 @@
    (c) In the CISC instruction set, all arithmetic/logic instructions must be register based.  
    (d) CISC architectures may perform better in network centric applications than RISC.
 
-7. **Which of the following is a computer architecture in which a processor executes the same instruction on multiple data?** *[SO-IT-25 (22 based) nipu bhai mcq 266]*  
+7. **Which of the following is a computer architecture in which a processor executes the same instruction on multiple data?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 266]*  
    (a) MIMD  
    (b) MISD  
    (c) SIMD  
@@ -825,7 +825,7 @@
    c. DRAM  
    d. Cache
 
-21. **Which of the following terms is the most closely related to main memory?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 240 (ET: N/A)], [BB(IT)2016 nipu bhai mcq 237]*  
+21. **Which of the following terms is the most closely related to main memory?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 240 (ET: N/A)], [Bangladesh Bank (IT) 2016 nipu bhai mcq 237]*  
    A) Non-volatile  
    B) Permanent  
    C) Control unit  
@@ -867,43 +867,43 @@
    C) ECC RAM  
    D) VRAM
 
-28. **Which type of memory is commonly used to store firmware such as the BIOS?** *[Ofc IT-2026 nipu bhai mcq 264], [Ofc IT-26 nipu bhai mcq 243]*  
+28. **Which type of memory is commonly used to store firmware such as the BIOS?** *[Officer (IT) 2026 nipu bhai mcq 264], [Officer (IT) 2026 nipu bhai mcq 243]*  
    (a) RAM  
    (b) Cache  
    (c) ROM  
    (d) Register
 
-29. **Which storage has fastest access speed?** *[Officer(IT)-2026 nipu bhai mcq 264]*  
+29. **Which storage has fastest access speed?** *[Officer (IT) 2026 nipu bhai mcq 264]*  
    (a) HDD  
    (b) SSD  
    (c) Cache  
    (d) DVD
 
-30. **The memory that is allocated for any object is** *[Officer(IT)-2026 nipu bhai mcq 265]*  
+30. **The memory that is allocated for any object is** *[Officer (IT) 2026 nipu bhai mcq 265]*  
    (a) Cache  
    (b) HDD  
    (c) ROM  
    (d) RAM
 
-31. **Which of the following is a type of memory that retains its contents even when the power is turned off?** *[Officer(IT)-2026 nipu bhai mcq 265]*  
+31. **Which of the following is a type of memory that retains its contents even when the power is turned off?** *[Officer (IT) 2026 nipu bhai mcq 265]*  
    (a) RAM  
    (b) ROM  
    (c) Cache memory  
    (d) Register
 
-32. **Which of the following is an appropriate CPU operation associated with cache memory?** *[SO-IT-25 (22 based) nipu bhai mcq 265]*  
+32. **Which of the following is an appropriate CPU operation associated with cache memory?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 265]*  
    (a) When a cache hit occurs, the CPU fetches data from ROM.  
    (b) When a cache hit occurs, the CPU fetches data from main memory.  
    (c) When a cache miss occurs, the CPU fetches data from cache memory.  
    (d) When a cache miss occurs, the CPU fetches data from main memory.
 
-33. **Which of the following statements about SRAM and DRAM is correct?** *[SO-IT-25 (22 based) nipu bhai mcq 266]*  
+33. **Which of the following statements about SRAM and DRAM is correct?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 266]*  
    (a) SRAM consumes less power than DRAM while idle  
    (b) SRAM requires fewer transistors per bit than DRAM  
    (c) SRAM does not need refreshing while DRAM does  
    (d) SRAM stores data in capacitors while DRAM uses flip-flops
 
-34. **Which of the following statements about flash memory is correct?** *[SO-IT-25 (22 based) nipu bhai mcq 266]*  
+34. **Which of the following statements about flash memory is correct?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 266]*  
    (a) Its content can be erased electrically in blocks.  
    (b) It requires periodic rewriting of data.  
    (c) It can be rewritten at high speed and used as CPU cache.  
@@ -945,13 +945,13 @@
    (c) Somewhat larger than the magnetic core memory  
    (d) None of these
 
-41. **Which one can be used for read?** *[BREB(AJE)-2019 nipu bhai mcq 237]*  
+41. **Which one can be used for read?** *[BREB Assistant Junior Engineer 2019 nipu bhai mcq 237]*  
    (a) RAM  
    (b) ROM  
    (c) Both a & b  
    (d) none
 
-42. **Which storage device generally provides the fastest data access?** *[Ofc IT-2026 nipu bhai mcq 243]*  
+42. **Which storage device generally provides the fastest data access?** *[Officer (IT) 2026 nipu bhai mcq 243]*  
    (a) DVD  
    (b) HDD  
    (c) SSD  
@@ -1235,7 +1235,7 @@
    (c) 8/8  
    (d) 8/16
 
-3. **What does "GUI" stand for in computing?** *[Officer(IT)-2026 nipu bhai mcq 264]*  
+3. **What does "GUI" stand for in computing?** *[Officer (IT) 2026 nipu bhai mcq 264]*  
    (a) Global User Interface  
    (b) Graphical User Interface  
    (c) General Utility Interface  
@@ -1773,7 +1773,7 @@
    (c) 600  
    (d) 301
 
-18. **Which one is not an addressing mode?** *[49 Special BCS nipu bhai mcq 264]*  
+18. **Which one is not an addressing mode?** *[49th Special BCS nipu bhai mcq 264]*  
    (a) Immediate  
    (b) Direct  
    (c) Indirect  
@@ -1878,19 +1878,19 @@
    (c) An I/O interrupt  
    (d) A clock interrupt
 
-7. **Interrupt-driven I/O is preferred over polling because it:** *[49 Special BCS nipu bhai mcq 264]*  
+7. **Interrupt-driven I/O is preferred over polling because it:** *[49th Special BCS nipu bhai mcq 264]*  
    (a) reduces CPU idle time  
    (b) is slower  
    (c) uses more memory  
    (d) requires fewer devices
 
-8. **Which of the following is classified as an internal interrupt?** *[SO-IT-25 (22 based) nipu bhai mcq 265]*  
+8. **Which of the following is classified as an internal interrupt?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 265]*  
    (a) Interrupt caused by abnormal power condition  
    (b) Interrupt caused by performing a divide-by-zero operation  
    (c) Interrupt caused by completion of IO  
    (d) Interrupt caused by memory parity error
 
-9. **A printer prints 400 characters per second. The printer uses interrupt-driven I/O and each character printed requires an interrupt that takes 50 microseconds. What percentage of the printer's CPU is available to do other work during printing? (Other overheads may be ignored.)** *[SO-IT-25 (22 based) nipu bhai mcq 265]*  
+9. **A printer prints 400 characters per second. The printer uses interrupt-driven I/O and each character printed requires an interrupt that takes 50 microseconds. What percentage of the printer's CPU is available to do other work during printing? (Other overheads may be ignored.)** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 265]*  
    (a) 98%  
    (b) 96%  
    (c) 4%  
@@ -2191,13 +2191,13 @@
    (c) Flip-flop  
    (d) Tape
 
-15. **SSDs are more durable than HDDs in extreme and harsh environments because** *[SO(IT)- 21 nipu bhai mcq 243]*  
+15. **SSDs are more durable than HDDs in extreme and harsh environments because** *[Senior Officer (IT) 2021 nipu bhai mcq 243]*  
    (a) They don't have actuator arms  
    (b) They use fast Electronic Memory  
    (c) They do not use 0/1 as a data storage unit which is prone to crash  
    (d) All of the above statements are true
 
-16. **Which interface is primarily used to connect an internal HDD or SSD to the motherboard?** *[Ofc IT-2026 nipu bhai mcq 244]*  
+16. **Which interface is primarily used to connect an internal HDD or SSD to the motherboard?** *[Officer (IT) 2026 nipu bhai mcq 244]*  
    (a) USB  
    (b) HDMI  
    (c) SATA  
@@ -2388,19 +2388,19 @@
    C) 6 TB  
    D) 2 TB
 
-8. **Which of the following in the RAID configuration for achieving the highest-speed disk access at the cost I reliability?** *[SO-IT-25 (22 based) nipu bhai mcq 364]*  
+8. **Which of the following in the RAID configuration for achieving the highest-speed disk access at the cost I reliability?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 364]*  
    (a) RAID 0  
    (b) RAID 1  
    (c) RAID S  
    (d) RAID 6
 
-9. **Which of the following RAID levels allows data recovery if one disk fails?** *[SO-IT-25 (22 based) nipu bhai mcq 365]*  
+9. **Which of the following RAID levels allows data recovery if one disk fails?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 365]*  
    (a) RAID 0  
    (b) RAID 1  
    (c) RAID 5  
    (d) RAID 6
 
-10. **Which of the following correctly describes RAID 5?** *[SO-IT-25 (22 based) nipu bhai mcq 365], [nipu bhai mcq 374]*  
+10. **Which of the following correctly describes RAID 5?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 365], [nipu bhai mcq 374]*  
    (a) Bit-level striping with a dedicated parity disk  
    (b) Block-level striping with a dedicated parity disk  
    (c) Block-level striping with distributed parity disks  

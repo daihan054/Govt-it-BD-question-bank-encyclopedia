@@ -60,7 +60,7 @@
    c) Alpha test data  
    d) System test data
 
-8. **Which of the following requires the most time in SDLC?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 206 (ET: AUST)], [Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 249 (ET: N/A)], [Combined(O-IT/ICT)-2019 nipu bhai mcq 395], [Combined(O-IT/ICT)-2019 nipu bhai mcq 419]*  
+8. **Which of the following requires the most time in SDLC?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 206 (ET: AUST)], [Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 249 (ET: N/A)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 395], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 419]*  
    A) Requirement Analysis  
    B) Testing  
    C) Deployment  
@@ -78,7 +78,7 @@
    C) construction  
    D) communication
 
-11. **Which of the following is not a Software Development Life Cycle Phase?** *[Probashi Kallyan Bank Programmer: 2019 compact it 214 (ET: AUST)], [PKB(progr)-2019 nipu bhai mcq 395], [PKB(programmer)-2019 nipu bhai mcq 419]*  
+11. **Which of the following is not a Software Development Life Cycle Phase?** *[Probashi Kallyan Bank Programmer: 2019 compact it 214 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 395], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 419]*  
    A) Test Closure  
    B) Coding  
    C) Testing  
@@ -282,13 +282,13 @@
    (c) Prototyping  
    (d) Waterfall model
 
-43. **Key disadvantage of the sequential waterfall model is:** *[49th special BCS nipu bhai mcq 419]*  
+43. **Key disadvantage of the sequential waterfall model is:** *[49th Special BCS nipu bhai mcq 419]*  
    (a) Lack of documentation  
    (b) Overlapping phases  
    (c) Lack of client feedback  
    (d) Too many prototypes
 
-44. **Waterfall model phase in which system design is prepared and this system design helps in specifying system requirements and define overall system architecture is** *[PKB(programmer)-2019 nipu bhai mcq 419]*  
+44. **Waterfall model phase in which system design is prepared and this system design helps in specifying system requirements and define overall system architecture is** *[Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 419]*  
    (a) planning  
    (b) modeling  
    (c) construction  
@@ -675,13 +675,13 @@
    (c) Reuse  
    (d) All of the above
 
-30. **Alpha-Beta pruning can: ?** *[49th special BCS nipu bhai mcq 419]*  
+30. **Alpha-Beta pruning can: ?** *[49th Special BCS nipu bhai mcq 419]*  
    (a) change the final minimax result  
    (b) Only reduces the number of nodes evaluated  
    (c) increase the depth of the tree  
    (d) Increase the branching factor
 
-31. **Type of software which is designed for users to customize programs is** *[PKB(programmer)-2019 nipu bhai mcq 419]*  
+31. **Type of software which is designed for users to customize programs is** *[Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 419]*  
    (a) freeware  
    (b) shareware  
    (c) macros  
@@ -865,7 +865,7 @@
    (c) Interface  
    (d) Security
 
-2. **Which of the following testing strategy is related to the boundary value analysis?** *[Combined Bank Officer (IT) 04.10.2024 compact it 14 (ET: BIBM)], [Combined Ofc(IT)-2024 nipu bhai mcq 419]*  
+2. **Which of the following testing strategy is related to the boundary value analysis?** *[Combined Bank Officer (IT) 04.10.2024 compact it 14 (ET: BIBM)], [Combined Bank Officer (IT) 2024 nipu bhai mcq 419]*  
    (a) White-box testing  
    (b) Black box testing  
    (c) White box and black box testing  
@@ -965,7 +965,7 @@
    C) Block Box Testing  
    D) Usability Testing
 
-18. **The name of the testing which is done to make sure the existing features are not affected by new changes** *[Probashi Kallyan Bank Programmer: 2019 compact it 213 (ET: AUST)], [PKB(programmer)-2019 nipu bhai mcq 419]*  
+18. **The name of the testing which is done to make sure the existing features are not affected by new changes** *[Probashi Kallyan Bank Programmer: 2019 compact it 213 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 419]*  
    A) Recursive testing  
    B) Regression testing  
    C) Whitebox testing  
@@ -1067,31 +1067,31 @@
    (c) Selenium  
    (d) Bugzilla
 
-33. **testing is performed without knowledge of the internal implementation?** *[49th special BCS nipu bhai mcq 419]*  
+33. **testing is performed without knowledge of the internal implementation?** *[49th Special BCS nipu bhai mcq 419]*  
    (a) White box  
    (b) Black box  
    (c) Unit  
    (d) Integration
 
-34. **Objective of integration testing is to find —** *[Combined Ofc(IT)-2024 nipu bhai mcq 419]*  
+34. **Objective of integration testing is to find —** *[Combined Bank Officer (IT) 2024 nipu bhai mcq 419]*  
    (a) design error  
    (b) -functional error  
    (c) interface error  
    (d) coding error
 
-35. **Cyclomatic complexity is a software metric used in —** *[Combined Ofc(IT)-2024 nipu bhai mcq 419]*  
+35. **Cyclomatic complexity is a software metric used in —** *[Combined Bank Officer (IT) 2024 nipu bhai mcq 419]*  
    (a) White box testing  
    (b) Black box testing  
    (c) Grey box testing  
    (d) None of these
 
-36. **Testing of software with actual data and in actual environment is known as?** *[PKB(programmer)-2019 nipu bhai mcq 419]*  
+36. **Testing of software with actual data and in actual environment is known as?** *[Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 419]*  
    (a) Regression testing  
    (b) Beta testing  
    (c) Alpha testing  
    (d) None of these
 
-37. **Which kind of software testing strategy starts with testing the fundamental components first?** *[PKB(AP)-2019 nipu bhai mcq 419]*  
+37. **Which kind of software testing strategy starts with testing the fundamental components first?** *[Probashi Kallyan Bank Assistant Programmer 2019 nipu bhai mcq 419]*  
    (a) Top-down testing  
    (b) Bottom-up testing  
    (c) Stress testing  
@@ -1177,7 +1177,7 @@
    C) Microservices architecture  
    D) Multi-tier architecture
 
-10. **Which UML diagram is primarily used to represent the interactions between users and a software system?** *[Com. Bank(Ofc. IT)-2026 nipu bhai mcq 313], [Com. Ofc-IT-2026 nipu bhai mcq 364]*  
+10. **Which UML diagram is primarily used to represent the interactions between users and a software system?** *[Combined Bank Officer (IT) 2026 nipu bhai mcq 313], [Combined Bank Officer (IT) 2026 nipu bhai mcq 364]*  
    (a) Class Diagram  
    (b) Sequence Diagram  
    (c) Use Case Diagram  
@@ -1321,7 +1321,7 @@
    (c) II and IV  
    (d) I, II and IV
 
-33. **Method used in writing and designed of a program is termed as** *[PKB(AP)-2019 nipu bhai mcq 419]*  
+33. **Method used in writing and designed of a program is termed as** *[Probashi Kallyan Bank Assistant Programmer 2019 nipu bhai mcq 419]*  
    (a) bottom-up method  
    (b) top-down method  
    (c) split method  

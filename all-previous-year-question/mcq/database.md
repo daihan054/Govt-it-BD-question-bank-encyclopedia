@@ -39,19 +39,19 @@
 
 ### SQL Commands & Query Writing (100)
 
-1. **Which clause is executed first in an SQL query?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xix (ET: DU)], [BB AD(ICT)-25 nipu bhai mcq 347], [BB AD(ICT)-25 nipu bhai mcq 364]*  
+1. **Which clause is executed first in an SQL query?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xix (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 2025 nipu bhai mcq 347], [Bangladesh Bank Assistant Director (ICT) 2025 nipu bhai mcq 364]*  
    (a) WHERE  
    (b) SELECT  
    (c) FROM  
    (d) ORDER BY
 
-2. **Which of the following is a DML (Data Manipulation Language) command?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xix (ET: DU)], [BB AD(ICT)-25 nipu bhai mcq 345], [BB AD(ICT)-25 nipu bhai mcq 364]*  
+2. **Which of the following is a DML (Data Manipulation Language) command?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xix (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 2025 nipu bhai mcq 345], [Bangladesh Bank Assistant Director (ICT) 2025 nipu bhai mcq 364]*  
    (a) CREATE  
    (b) DELETE  
    (c) DROP  
    (d) ALTER
 
-3. **Which of the following is a command of Data Definition Language (DDL)?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)], [BB AD(ICT)-25 nipu bhai mcq 345], [BB AD(ICT)-25 nipu bhai mcq 364]*  
+3. **Which of the following is a command of Data Definition Language (DDL)?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 2025 nipu bhai mcq 345], [Bangladesh Bank Assistant Director (ICT) 2025 nipu bhai mcq 364]*  
    (a) SELECT  
    (b) INSERT  
    (c) UPDATE  
@@ -190,7 +190,7 @@
    c) Update with ‘case’ provides significant time improvement.  
    d) None of these above.
 
-24. **উল্লেখিত কোনটি Database aggregate এর function?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)], [BPSC Assistant Network Engineer 2019 compact it 197 (ET: N/A)], [BPSC-AP-2020 nipu bhai mcq 349]*  
+24. **উল্লেখিত কোনটি Database aggregate এর function?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)], [BPSC Assistant Network Engineer 2019 compact it 197 (ET: N/A)], [BPSC Assistant Programmer 2020 nipu bhai mcq 349]*  
    A) where  
    B) sum  
    C) select  
@@ -268,37 +268,37 @@
    C) DELETE  
    D) REMOVE
 
-37. **নিচের কোনটি Database তুলনা করার কাজে ব্যবহার হয়?** *[BPSC-AP-2020 nipu bhai mcq 124]*  
+37. **নিচের কোনটি Database তুলনা করার কাজে ব্যবহার হয়?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 124]*  
    (a) BETWEEN  
    (b) ANY  
    (c) IN  
    (d) COMPARE
 
-38. **Create table employee (name varchar, id integer). What type of statement is this?** *[Combined (AP)-2018 nipu bhai mcq 345], [Com(AP)-18 nipu bhai mcq 345]*  
+38. **Create table employee (name varchar, id integer). What type of statement is this?** *[Combined Bank Assistant Programmer 2018 nipu bhai mcq 345], [Combined Bank Assistant Programmer 2018 nipu bhai mcq 345]*  
    (a) DML  
    (b) DDL  
    (c) View  
    (d) Integrity constraint
 
-39. **The SQL statement that queries or reads data from a table is --** *[ICB(AP)-2017 nipu bhai mcq 345]*  
+39. **The SQL statement that queries or reads data from a table is --** *[ICB Assistant Programmer 2017 nipu bhai mcq 345]*  
    (a) SELECT  
    (b) READ  
    (c) QUERY  
    (d) None of the above
 
-40. **CREATE TABLE employee (name VARCHAR, id INTEGER) –What type of statement is this?** *[NPCBL-2023 nipu bhai mcq 345]*  
+40. **CREATE TABLE employee (name VARCHAR, id INTEGER) –What type of statement is this?** *[NPCBL 2023 nipu bhai mcq 345]*  
    (a) DML  
    (b) DDL  
    (c) View  
    (d) Integrity Constraint
 
-41. **Which one is design language?** *[BREB-2019 nipu bhai mcq 345]*  
+41. **Which one is design language?** *[BREB 2019 nipu bhai mcq 345]*  
    (a) DDL  
    (b) DML  
    (c) Both a & b  
    (d) None
 
-42. **Which SQL command is used to give user permission to access a table?** *[SO-IT-2026 nipu bhai mcq 346], [SO-IT-2026 nipu bhai mcq 363]*  
+42. **Which SQL command is used to give user permission to access a table?** *[Senior Officer (IT) 2026 nipu bhai mcq 346], [Senior Officer (IT) 2026 nipu bhai mcq 363]*  
    (a) GRANT  
    (b) REVOKE  
    (c) COMMIT  
@@ -316,7 +316,7 @@
    (c) DDL  
    (d) All of the Mentioned
 
-45. **What is the full meaning of SQL?** *[BREB-2016 nipu bhai mcq 346]*  
+45. **What is the full meaning of SQL?** *[BREB 2016 nipu bhai mcq 346]*  
    (a) Search and Query Language  
    (b) Simulation for Query Language  
    (c) Standard Query Language  
@@ -334,7 +334,7 @@
    (c) modify database data only.  
    (d) All of the above can be done by SQL.
 
-48. **The result of a SQL SELECT statement is a ________.** *[Com( AME) 2019 nipu bhai mcq 347]*  
+48. **The result of a SQL SELECT statement is a ________.** *[Combined Bank Assistant Maintenance Engineer 2019 nipu bhai mcq 347]*  
    (a) file  
    (b) report  
    (c) table  
@@ -346,31 +346,31 @@
    (c) Default values  
    (d) All of the above
 
-50. **All of the following logical connectives are included in SQL except—** *[Com bank SO(IT/ICT)-2019 nipu bhai mcq 347]*  
+50. **All of the following logical connectives are included in SQL except—** *[Combined Bank Senior Officer (IT/ICT) 2019 nipu bhai mcq 347]*  
    (a) AND  
    (b) OR  
    (c) NOR  
    (d) NOT
 
-51. **Which one of the following sorts rows in SQL?** *[NPCBL-Software-23 nipu bhai mcq 347]*  
+51. **Which one of the following sorts rows in SQL?** *[NPCBL (Software) 2023 nipu bhai mcq 347]*  
    (a) SORT BY  
    (b) ALIGN BY  
    (c) ORDER BY  
    (d) GROUP BY
 
-52. **A major challenge in mixing SQL with a general-purpose language is mismatching in the ----** *[PKB-(Programmer)-2019 nipu bhai mcq 348]*  
+52. **A major challenge in mixing SQL with a general-purpose language is mismatching in the ----** *[Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 348]*  
    (a) Definition of data  
    (b) Manipulation of data  
    (c) Execution of data  
    (d) Output of data
 
-53. **The SQL statement that queries or reads data from a table is –** *[ICB (AP)-2017, SO-IT-2026 nipu bhai mcq 348]*  
+53. **The SQL statement that queries or reads data from a table is –** *[ICB Assistant Programmer 2017, Senior Officer (IT) 2026 nipu bhai mcq 348]*  
    (a) SELECT  
    (b) READ  
    (c) QUERY  
    (d) None of the above
 
-54. **Which SQL clause is used to filter rows (records) in a query?** *[SO-IT-2026 nipu bhai mcq 348], [SO-IT-2026 nipu bhai mcq 363]*  
+54. **Which SQL clause is used to filter rows (records) in a query?** *[Senior Officer (IT) 2026 nipu bhai mcq 348], [Senior Officer (IT) 2026 nipu bhai mcq 363]*  
    (a) SELECT  
    (b) WHERE  
    (c) ORDER BY  
@@ -382,7 +382,7 @@
    (c) EXISTS operator  
    (d) None of these
 
-56. **Which symbol is used as a wildcard in SQL LIKE operator?** *[SO-IT-2026 nipu bhai mcq 348], [SO-IT-2026 nipu bhai mcq 363]*  
+56. **Which symbol is used as a wildcard in SQL LIKE operator?** *[Senior Officer (IT) 2026 nipu bhai mcq 348], [Senior Officer (IT) 2026 nipu bhai mcq 363]*  
    (a) #  
    (b) %  
    (c) &  
@@ -424,7 +424,7 @@
    (c) CHANGE TABLE  
    (d) All of the above
 
-63. **In SQL, the-------command is used to recompile a view.** *[Com. Off(IT/ICT)-2019 nipu bhai mcq 349]*  
+63. **In SQL, the-------command is used to recompile a view.** *[Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 349]*  
    (a) COMPILE VIEW  
    (b) DEFINE VIEW  
    (c) ALTER VIEW  
@@ -436,7 +436,7 @@
    (c) SELECT Username, Password WHERE Username = 'user1'  
    (d) None of these
 
-65. **To remove the duplicate rows from the result of an SQL Select statement, the -- qualifier specified include.** *[Com. (AME) -2019 nipu bhai mcq 350]*  
+65. **To remove the duplicate rows from the result of an SQL Select statement, the -- qualifier specified include.** *[Combined Bank Assistant Maintenance Engineer 2019 nipu bhai mcq 350]*  
    (a) Only  
    (b) distinct  
    (c) Unique  
@@ -454,7 +454,7 @@
    (c) Acts like a WHERE clause but is used for groups rather than rows.  
    (d) Acts like a WHERE clause but is used for rows rather than columns.
 
-68. **If you want to sort the results of a student list query based on their GPA from highest to lowest, which clause would you append?** *[Com. Ofc-IT-2026 nipu bhai mcq 352], [Com. Ofc-IT-2026 nipu bhai mcq 364]*  
+68. **If you want to sort the results of a student list query based on their GPA from highest to lowest, which clause would you append?** *[Combined Bank Officer (IT) 2026 nipu bhai mcq 352], [Combined Bank Officer (IT) 2026 nipu bhai mcq 364]*  
    (a) GROUP BY GPA ASC  
    (b) ORDER BY GPA DESC  
    (c) SORT BY GPA  
@@ -466,7 +466,7 @@
    (c) Converts a string to lowercase  
    (d) Returns the length of a string
 
-70. **In SQL, aggregate functions can be used in the select list or the -------clause of a select Statement or subquery. They cannot be used in a--------clause.** *[Com (AME) -2019 nipu bhai mcq 352]*  
+70. **In SQL, aggregate functions can be used in the select list or the -------clause of a select Statement or subquery. They cannot be used in a--------clause.** *[Combined Bank Assistant Maintenance Engineer 2019 nipu bhai mcq 352]*  
    (a) where, having  
    (b) having, where  
    (c) group by, having  
@@ -566,61 +566,61 @@
    (c) Both S₁ and S₂ are true  
    (d) None of the above
 
-86. **Which SQL command is used to retrieve data from a database?** *[SO-IT-2026 nipu bhai mcq 363]*  
+86. **Which SQL command is used to retrieve data from a database?** *[Senior Officer (IT) 2026 nipu bhai mcq 363]*  
    (a) INSERT  
    (b) UPDATE  
    (c) SELECT  
    (d) DELETE
 
-87. **After groups have been established, SQL applies predicates in the HAVING Clause, allowing aggregate functions to be used.** *[Officer(IT)-2026 nipu bhai mcq 364]*  
+87. **After groups have been established, SQL applies predicates in the HAVING Clause, allowing aggregate functions to be used.** *[Officer (IT) 2026 nipu bhai mcq 364]*  
    (a) Having  
    (b) Where  
    (c) With  
    (d) Select
 
-88. **Which language is used to manage databases?** *[Officer(IT)-2026 nipu bhai mcq 364]*  
+88. **Which language is used to manage databases?** *[Officer (IT) 2026 nipu bhai mcq 364]*  
    (a) HTML  
    (b) SQL  
    (c) XML  
    (d) JAVA
 
-89. **Which command is used to remove a table?** *[Officer(IT)-2026 nipu bhai mcq 364]*  
+89. **Which command is used to remove a table?** *[Officer (IT) 2026 nipu bhai mcq 364]*  
    (a) DELETE  
    (b) DROP  
    (c) REMOVE  
    (d) Truncate
 
-90. **Which will delete all records from a table while keeping the table structure?** *[49th special BCS nipu bhai mcq 365]*  
+90. **Which will delete all records from a table while keeping the table structure?** *[49th Special BCS nipu bhai mcq 365]*  
    (a) ALTER  
    (b) DELETE  
    (c) DROP  
    (d) TRUNCATE
 
-91. **What will be the output of the following SQL "Select ROUND (232.420, -2) AS Round Value?** *[SO(IT)- 2021 nipu bhai mcq 366]*  
+91. **What will be the output of the following SQL "Select ROUND (232.420, -2) AS Round Value?** *[Senior Officer (IT) 2021 nipu bhai mcq 366]*  
    (a) 240  
    (b) 200  
    (c) 233  
    (d) Syntax error
 
-92. **Which one is the data control language (DCL) in SQL?** *[SBL-ADA-2020 nipu bhai mcq 366]*  
+92. **Which one is the data control language (DCL) in SQL?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 366]*  
    (a) insert  
    (b) create  
    (c) drop  
    (d) grant
 
-93. **CREATE TABLE EMPLOYEE (NAME VARCHAR, ID INTEGER). What type of statement is this?** *[Combined(AP)-2018 nipu bhai mcq 366]*  
+93. **CREATE TABLE EMPLOYEE (NAME VARCHAR, ID INTEGER). What type of statement is this?** *[Combined Bank Assistant Programmer 2018 nipu bhai mcq 366]*  
    (a) DML  
    (b) DDL  
    (c) View  
    (d) Integrity constraint
 
-94. **The SQL statement that queries or reads data from a table is —** *[ICB(AP)-2017 nipu bhai mcq 366]*  
+94. **The SQL statement that queries or reads data from a table is —** *[ICB Assistant Programmer 2017 nipu bhai mcq 366]*  
    (a) SELECT  
    (b) READ  
    (c) QUERY  
    (d) None of the above
 
-95. **To remove the duplicate rows from the result of an SQL Select statement, the ------ qualifier specified include.** *[Combined(AME)-2018 nipu bhai mcq 366]*  
+95. **To remove the duplicate rows from the result of an SQL Select statement, the ------ qualifier specified include.** *[Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 366]*  
    (a) Only  
    (b) distinct  
    (c) Unique  
@@ -895,7 +895,7 @@
    (c) High Priority Process  
    (d) Batch Process
 
-16. **Which one of the following is a No-SQL Database?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 103 (ET: N/A)], [SO(IT)- 2021 nipu bhai mcq 366]*  
+16. **Which one of the following is a No-SQL Database?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 103 (ET: N/A)], [Senior Officer (IT) 2021 nipu bhai mcq 366]*  
    (a) MongoDB  
    (b) CasperDB  
    (c) ZBase  
@@ -967,7 +967,7 @@
    C) Sharding  
    D) Indexing
 
-28. **RDBMS stands for------** *[SBI-2008 nipu bhai mcq 324]*  
+28. **RDBMS stands for------** *[SBI 2008 nipu bhai mcq 324]*  
    (a) Relational Database Management System  
    (b) Rational Development of Bank Management Software  
    (c) Regulation of Database & Management Structure  
@@ -1063,19 +1063,19 @@
    (c) External level data hiding  
    (d) None of the above
 
-44. **Which one below is an example of a NoSQL database?** *[49th special BCS nipu bhai mcq 365]*  
+44. **Which one below is an example of a NoSQL database?** *[49th Special BCS nipu bhai mcq 365]*  
    (a) MySQL  
    (b) MongoDB  
    (c) Oracle  
    (d) PostgreSQL
 
-45. **In Oracle DBMS, the LGWR process is a** *[SO(IT)- 2021 nipu bhai mcq 366]*  
+45. **In Oracle DBMS, the LGWR process is a** *[Senior Officer (IT) 2021 nipu bhai mcq 366]*  
    (a) Foreground Process  
    (b) Background Process  
    (c) High Priority Process  
    (d) Batch Process
 
-46. **First file of database is most useful for_____.** *[SBL&JBL(O-IT)-2020 nipu bhai mcq 366]*  
+46. **First file of database is most useful for_____.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 366]*  
    (a) Large scale users  
    (b) Banking  
    (c) Small-group situation  
@@ -1282,7 +1282,7 @@
    c) 2NF  
    d) 1NF
 
-13. **Why do we need to normalize a database?** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 240 (ET: N/A)], [Combined(AP)-2018 nipu bhai mcq 367]*  
+13. **Why do we need to normalize a database?** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 240 (ET: N/A)], [Combined Bank Assistant Programmer 2018 nipu bhai mcq 367]*  
    A) To remove redundancy  
    B) To make data meaningful  
    C) To make database secure  
@@ -1300,7 +1300,7 @@
    C) 2NF  
    D) 3NF
 
-16. **What is normalization?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 258 (ET: N/A)], [JBL AEO(IT)-2015 nipu bhai mcq 367]*  
+16. **What is normalization?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 258 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 367]*  
    A) To Remove Redundancy  
    B) To make Database  
    C) To make data meaningful  
@@ -1312,7 +1312,7 @@
    গ) Indexing mechanism  
    ঘ) Hashing
 
-18. **Which normal form is used to remove partial dependency?** *[SO-IT-2026 nipu bhai mcq 340], [SO-IT-2026 nipu bhai mcq 363]*  
+18. **Which normal form is used to remove partial dependency?** *[Senior Officer (IT) 2026 nipu bhai mcq 340], [Senior Officer (IT) 2026 nipu bhai mcq 363]*  
    (a) First Normal Form (1NF)  
    (b) Second Normal Form (2NF)  
    (c) Third Normal Form (3NF)  
@@ -1414,19 +1414,19 @@
    (c) A, B, C, I  
    (d) A, B, C
 
-35. **If you are assigned to remove partial dependency from a database which technique you will use?** *[SBL&JBL(AME)-2020 nipu bhai mcq 367]*  
+35. **If you are assigned to remove partial dependency from a database which technique you will use?** *[Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 367]*  
    (a) 1NF  
    (b) 2NF  
    (c) 3NF  
    (d) 4NF
 
-36. **Repeated data exists in ——** *[BB(AP)-2016 nipu bhai mcq 367]*  
+36. **Repeated data exists in ——** *[Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 367]*  
    (a) unnormalized  
    (b) 1NF  
    (c) 2NF  
    (d) 3NF
 
-37. **In which normal form, a composite attribute is-------------converted to individual attributes.** *[Combined(AP)-2018 nipu bhai mcq 367]*  
+37. **In which normal form, a composite attribute is-------------converted to individual attributes.** *[Combined Bank Assistant Programmer 2018 nipu bhai mcq 367]*  
    (a) First  
    (b) Second  
    (c) Third  
@@ -1573,7 +1573,7 @@
    c) 7  
    d) 8
 
-6. **Which of the following is a group of one or more attributes that uniquely identifies a row?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 234 (ET: N/A)], [ICB(AP)-2017 nipu bhai mcq 366]*  
+6. **Which of the following is a group of one or more attributes that uniquely identifies a row?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 234 (ET: N/A)], [ICB Assistant Programmer 2017 nipu bhai mcq 366]*  
    A) Key  
    B) Determinant  
    C) Tuple  
@@ -1609,7 +1609,7 @@
    (c) Relationships between tables can also be established using it  
    (d) All of the above
 
-12. **Which one is used to uniquely identify a record in a database table?** *[SO-IT-2026 nipu bhai mcq 332], [SO-IT-2026 nipu bhai mcq 364]*  
+12. **Which one is used to uniquely identify a record in a database table?** *[Senior Officer (IT) 2026 nipu bhai mcq 332], [Senior Officer (IT) 2026 nipu bhai mcq 364]*  
    (a) Foreign Key  
    (b) Primary Key  
    (c) Candidate Key  
@@ -1621,7 +1621,7 @@
    (c) Both A and B  
    (d) None of the above
 
-14. **কোনটি দিয়ে Database Table এ uniqueness নিশ্চিত করা হয়?** *[BPSC-ANE-2019, BPSC-AP-2020 nipu bhai mcq 332]*  
+14. **কোনটি দিয়ে Database Table এ uniqueness নিশ্চিত করা হয়?** *[BPSC Assistant Network Engineer 2019, BPSC Assistant Programmer 2020 nipu bhai mcq 332]*  
    (a) Primary Key  
    (b) Foreign Key  
    (c) Entity  
@@ -1727,25 +1727,25 @@
    (c) Data control  
    (d) None of these
 
-30. **In a relational, A database, which of the following represents a foreign key?** *[SO-IT-25 (22 based) nipu bhai mcq 365]*  
+30. **In a relational, A database, which of the following represents a foreign key?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 365]*  
    (a) A field that uniquely identifies a record within its own table.  
    (b) A field that links one table to another by referencing the primary key of the other table.  
    (c) A field that stores calculated results of expressions.  
    (d) A field that stores non-key attributes.
 
-31. **Which of the following is a database key used to link one table to another?** *[SO-IT-25 (22 based) nipu bhai mcq 365]*  
+31. **Which of the following is a database key used to link one table to another?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 365]*  
    (a) Primary key  
    (b) Candidate key  
    (c) Foreign key  
    (d) Composite key
 
-32. **A primary key:** *[49th special BCS nipu bhai mcq 365]*  
+32. **A primary key:** *[49th Special BCS nipu bhai mcq 365]*  
    (a) Can have NULL  
    (b) Uniquely identifies each row  
    (c) must be a foreign key  
    (d) Can have duplicates
 
-33. **A primary key must also be——** *[Combined(IT/ICT)-2018 nipu bhai mcq 366]*  
+33. **A primary key must also be——** *[Combined Bank (IT/ICT) 2018 nipu bhai mcq 366]*  
    (a) Foreign key  
    (b) Unique  
    (c) Identical  
@@ -2127,13 +2127,13 @@
    (c) Field  
    (d) Instance
 
-11. **Database Management system (DBMS) comprise data in tabular form with rows and column. The rows are called -------- and columns are called--------** *[SBI-2008 nipu bhai mcq 330]*  
+11. **Database Management system (DBMS) comprise data in tabular form with rows and column. The rows are called -------- and columns are called--------** *[SBI 2008 nipu bhai mcq 330]*  
    (a) Fields/Records  
    (b) Records/Fields  
    (c) Fields/Ranges  
    (d) Records/Ranges
 
-12. **What represents a row in a relational database?** *[Combined SO(IT/ICT)-2018 nipu bhai mcq 330]*  
+12. **What represents a row in a relational database?** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 330]*  
    (a) Variable  
    (b) tuple  
    (c) entity  
@@ -2363,7 +2363,7 @@
    (c) Network model are complicated by logical keys, but the relational model is slower because it uses physical keys.  
    (d) Network model are complicated by physical keys, but the relational model is slower because it uses logical keys.
 
-13. **In an ER diagram, a rectangle represents:** *[Com. Ofc-IT-2026 nipu bhai mcq 335], [Com. Ofc-IT-2026 nipu bhai mcq 364]*  
+13. **In an ER diagram, a rectangle represents:** *[Combined Bank Officer (IT) 2026 nipu bhai mcq 335], [Combined Bank Officer (IT) 2026 nipu bhai mcq 364]*  
    (a) Relationship  
    (b) Attribute  
    (c) Entity  
@@ -2453,7 +2453,7 @@
    (c) (Account number, date)  
    (d) (Transaction number, date)
 
-26. **In an Entity-Relationship many-to-many relationship corresponds to a- ---in actual database.** *[JBL AEO(IT)-2015 nipu bhai mcq 366]*  
+26. **In an Entity-Relationship many-to-many relationship corresponds to a- ---in actual database.** *[Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 366]*  
    (a) Table  
    (b) field  
    (c) row  
@@ -2785,7 +2785,7 @@
    (c) Rolled back  
    (d) Failed
 
-16. **Which one is NOT an ACID property?** *[49th special BCS nipu bhai mcq 361]*  
+16. **Which one is NOT an ACID property?** *[49th Special BCS nipu bhai mcq 361]*  
    (a) Authenticity  
    (b) Consistency  
    (c) Isolation  
@@ -2821,7 +2821,7 @@
    (c) Transaction not aborted due to hardware or software error but aborted due to internal logic.  
    (d) Observable external writes.
 
-22. **A transaction completes its execution is said to be** *[NPCBL-Software-23 nipu bhai mcq 366]*  
+22. **A transaction completes its execution is said to be** *[NPCBL (Software) 2023 nipu bhai mcq 366]*  
    (a) Committed  
    (b) Aborted  
    (c) Rolled back  
@@ -2990,13 +2990,13 @@
    c) Hashing file organization  
    d) Clustering file organization
 
-7. **Which one make data access from a database faster?** *[BB AD(ICT)-25 nipu bhai mcq 340], [BB AD(ICT)-25 nipu bhai mcq 364]*  
+7. **Which one make data access from a database faster?** *[Bangladesh Bank Assistant Director (ICT) 2025 nipu bhai mcq 340], [Bangladesh Bank Assistant Director (ICT) 2025 nipu bhai mcq 364]*  
    (a) Indexing  
    (b) Normalization  
    (c) Denormalization  
    (d) All of the above
 
-8. **What is the role of an index in a database?** *[49th special BCS nipu bhai mcq 365]*  
+8. **What is the role of an index in a database?** *[49th Special BCS nipu bhai mcq 365]*  
    (a) To store large binary objects  
    (b) To store data integrity constraints  
    (c) To boost the speed of data retrieval operations  
@@ -3088,7 +3088,7 @@
    C) Highlighted data  
    D) Important data
 
-10. **Finding valuable patterns from the data in a database is known as** *[SO(IT)- 2021 nipu bhai mcq 366]*  
+10. **Finding valuable patterns from the data in a database is known as** *[Senior Officer (IT) 2021 nipu bhai mcq 366]*  
    (a) Data Visualization  
    (b) Data Mining  
    (c) Data Analytics  
@@ -3150,13 +3150,13 @@
    (c) All common attributes  
    (d) No condition
 
-9. **Which of the following statements correctly explains the function of SQL's JOIN clause?** *[SO-IT-25 (22 based) nipu bhai mcq 365]*  
+9. **Which of the following statements correctly explains the function of SQL's JOIN clause?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 365]*  
    (a) It combines rows from two or more tables based on related columns  
    (b) It groups records with identical values in specified columns  
    (c) It retrieves only records that satisfy a given condition  
    (d) It deletes redundant rows from a result set
 
-10. **What type of join is needed when you wish to include rows that do not have matching values?** *[NPCBL-Software-23 nipu bhai mcq 366]*  
+10. **What type of join is needed when you wish to include rows that do not have matching values?** *[NPCBL (Software) 2023 nipu bhai mcq 366]*  
    (a) Equal join  
    (b) Natural join  
    (c) Outer join  

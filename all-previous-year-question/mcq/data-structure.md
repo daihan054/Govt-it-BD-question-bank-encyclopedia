@@ -20,7 +20,7 @@
 
 ## Tree & Binary Search Tree (79)
 
-1. **Suppose the numbers 7, 5, 1, 8, 3, 6, 0, 9, 4, 2 are inserted in that order into an initially empty binary search tree. The binary search tree uses the usual ordering on natural numbers. What is the in-order traversal sequence of the resultant tree?** *[Combined Bank Officer (IT) 04.10.2024 compact it 15 (ET: BIBM)], [Combined Ofc(IT) - 2024 nipu bhai mcq 123]*  
+1. **Suppose the numbers 7, 5, 1, 8, 3, 6, 0, 9, 4, 2 are inserted in that order into an initially empty binary search tree. The binary search tree uses the usual ordering on natural numbers. What is the in-order traversal sequence of the resultant tree?** *[Combined Bank Officer (IT) 04.10.2024 compact it 15 (ET: BIBM)], [Combined Bank Officer (IT) 2024 nipu bhai mcq 123]*  
    (a) 9 8 6 4 2 3 0 1 5 7  
    (b) 0 2 4 3 1 6 5 9 8 7  
    (c) 7 5 1 0 3 2 4 6 8 9  
@@ -149,7 +149,7 @@
    (c) n  
    (d) 2ⁿ
 
-23. **Complete Binary tree height n তার মধ্যে node কতটি?** *[BPSC-AP-2020 nipu bhai mcq 114]*  
+23. **Complete Binary tree height n তার মধ্যে node কতটি?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 114]*  
    (a) n  
    (b) 2ⁿ  
    (c) 2ⁿ⁻¹  
@@ -251,37 +251,37 @@
    (c) 4  
    (d) 6
 
-39. **Which traversal of a Binary Search Tree (BST) visits the nodes in ascending order?** *[SO IT-2026 nipu bhai mcq 122]*  
+39. **Which traversal of a Binary Search Tree (BST) visits the nodes in ascending order?** *[Senior Officer (IT) 2026 nipu bhai mcq 122]*  
    (a) Preorder Traversal  
    (b) Preorder Inorder  
    (c) Level-order Traversal  
    (d) Inorder Traversal
 
-40. **Which traversal method is used to visit nodes in a tree?** *[SO IT-2026 nipu bhai mcq 122]*  
+40. **Which traversal method is used to visit nodes in a tree?** *[Senior Officer (IT) 2026 nipu bhai mcq 122]*  
    (a) Deque  
    (b) BFS  
    (c) Queue  
    (d) Stack
 
-41. **Given a binary tree with root 10, left subtree rooted at 5, and right subtree rooted at 15, which of the following is the post-order traversal?** *[SO-IT-25 (22 based) nipu bhai mcq 122]*  
+41. **Given a binary tree with root 10, left subtree rooted at 5, and right subtree rooted at 15, which of the following is the post-order traversal?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 122]*  
    (a) 10, 5, 15  
    (b) 5, 15, 10  
    (c) 15, 5, 10  
    (d) 5, 10, 15
 
-42. **Which of the following represents the post-order traversal of a binary tree?** *[SO-IT-25 (22 based) nipu bhai mcq 122]*  
+42. **Which of the following represents the post-order traversal of a binary tree?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 122]*  
    (a) 2, 3, 4, 7, 8, 10, 13, 15, 18  
    (b) 2, 4, 8, 7, 3, 15, 18, 13, 10  
    (c) 10,3, 2, 7, 4, 8, 13, 18, 15  
    (d) 10, 3, 13, 2, 7, 18, 4, 8, 15
 
-43. **A binary search tree is constructed by inserting the numbers, 60 25 72 15 30 68 13 18 in order. The number of nodes in the left sub tree is —** *[Combined Ofc(IT) -2024 nipu bhai mcq 123]*  
+43. **A binary search tree is constructed by inserting the numbers, 60 25 72 15 30 68 13 18 in order. The number of nodes in the left sub tree is —** *[Combined Bank Officer (IT) 2024 nipu bhai mcq 123]*  
    (a) 4  
    (b) 5  
    (c) 6  
    (d) 8
 
-44. **Suppose you are given a binary tree with 11 nodes, such that each node has exactly either zero or two children. The maximum height of the tree will be —** *[Combined Ofc(IT) - 2024 nipu bhai mcq 123]*  
+44. **Suppose you are given a binary tree with 11 nodes, such that each node has exactly either zero or two children. The maximum height of the tree will be —** *[Combined Bank Officer (IT) 2024 nipu bhai mcq 123]*  
    (a) 2  
    (b) 3  
    (c) 4  
@@ -652,7 +652,7 @@
    গ) Tree  
    ঘ) Graph
 
-26. **LIFO data structure কোনটি ?** *[BPSC-ANE-2019 nipu bhai mcq 106], [BPSC-ANE-2019 nipu bhai mcq 123], [BPSC-AP-2020 nipu bhai mcq 123]*  
+26. **LIFO data structure কোনটি ?** *[BPSC Assistant Network Engineer 2019 nipu bhai mcq 106], [BPSC Assistant Network Engineer 2019 nipu bhai mcq 123], [BPSC Assistant Programmer 2020 nipu bhai mcq 123]*  
    (a) Queue  
    (b) Stack  
    (c) File  
@@ -694,7 +694,7 @@
    (c) A \*B+ CD/F \*DE++  
    (d) A + BCD/F\* DE++
 
-33. **নিচের কোনটি valid postfix expression?** *[BPSC-AP-2020 nipu bhai mcq 107]*  
+33. **নিচের কোনটি valid postfix expression?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 107]*  
    (a) a\*b(c + d)  
    (b) abc\*+de-+  
    (c) +ab  
@@ -804,19 +804,19 @@
    (c) 2, 1, 2, 2, 1  
    (d) 2, 1, 2, 2, 2
 
-50. **The data structure required to check whether an expression contains a balanced parenthesis is?** *[Officer(IT)-2026 nipu bhai mcq 122]*  
+50. **The data structure required to check whether an expression contains a balanced parenthesis is?** *[Officer (IT) 2026 nipu bhai mcq 122]*  
    (a) Stack  
    (b) Queue  
    (c) Tree  
    (d) Array
 
-51. **Which data structure is generally used for implementing recursion?** *[Officer(IT)-2026 nipu bhai mcq 122]*  
+51. **Which data structure is generally used for implementing recursion?** *[Officer (IT) 2026 nipu bhai mcq 122]*  
    (a) Stack  
    (b) Queue  
    (c) List  
    (d) Array
 
-52. **The following postfix expression is evaluated where A-4, B-3, C-5, and D = 6. What is its result?** *[SO-IT-25 (22 based) nipu bhai mcq 122]*  
+52. **The following postfix expression is evaluated where A-4, B-3, C-5, and D = 6. What is its result?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 122]*  
    A B 2 −+ D B − C −
 
    (a) – 5  
@@ -824,55 +824,55 @@
    (c) 3  
    (d) 403
 
-53. **The minimum number of stacks needed to implement a queue is —** *[Combined Ofc(IT) -2024 nipu bhai mcq 123]*  
+53. **The minimum number of stacks needed to implement a queue is —** *[Combined Bank Officer (IT) 2024 nipu bhai mcq 123]*  
    (a) 1  
    (b) 2  
    (c) 3  
    (d) 4
 
-54. **নিচের কোনটি valid postfix expression?** *[BPSC-AP-2020 nipu bhai mcq 123]*  
+54. **নিচের কোনটি valid postfix expression?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 123]*  
    (a) a\*b(c+(d)  
    (b) abc\*+de-+  
    (c) +ab  
    (d) a+b-c
 
-55. **Which data structure allow deleting data elements front and inserting at rear from both end?** *[Assistant programmer (IC(b) - 2017 nipu bhai mcq 123]*  
+55. **Which data structure allow deleting data elements front and inserting at rear from both end?** *[ICB Assistant Programmer 2017 nipu bhai mcq 123]*  
    (a) Stack  
    (b) Queue  
    (c) Dequeue  
    (d) Binary search tree
 
-56. **Which of the following name does not related to stacks?** *[AP(IC(b) - 2017, AP(HBFC, K(b) -2018 nipu bhai mcq 124]*  
+56. **Which of the following name does not related to stacks?** *[ICB Assistant Programmer 2017, HBFC & KB Assistant Programmer 2018 nipu bhai mcq 124]*  
    (a) FIFO List  
    (b) LIFO List  
    (c) Piles  
    (d) Push Down List
 
-57. **The term push and pop related to** *[Combined (AME) -2018 nipu bhai mcq 124]*  
+57. **The term push and pop related to** *[Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 124]*  
    (a) Array  
    (b) list  
    (c) stack  
    (d) all of this
 
-58. **Which of these data types is used by operating system to manage the Recursion in Java?** *[Combined(IT/ICT-2018) nipu bhai mcq 124]*  
+58. **Which of these data types is used by operating system to manage the Recursion in Java?** *[Combined Bank (IT/ICT) 2018 nipu bhai mcq 124]*  
    (a) Array  
    (b) Stack  
    (c) Queue  
    (d) Tree
 
-59. **Pushing an element into stack already having five elements and stack size of 5. Result in** *[Combined (AP) -2018 nipu bhai mcq 124]*  
+59. **Pushing an element into stack already having five elements and stack size of 5. Result in** *[Combined Bank Assistant Programmer 2018 nipu bhai mcq 124]*  
    (a) Overflow  
    (b) Crash  
    (c) Underflow  
    (d) User flow
 
-60. **The data structure required to evaluate a postfix expression is?** *[AP (IC(b) - 2017 nipu bhai mcq 124]*  
+60. **The data structure required to evaluate a postfix expression is?** *[ICB Assistant Programmer 2017 nipu bhai mcq 124]*  
    (a) Stack  
    (b) Queue  
    (c) Array  
    (d) Tree
 
-61. **Find the correct arranged data after stack operation?** *[BB (AP) -2016 nipu bhai mcq 124]*  
+61. **Find the correct arranged data after stack operation?** *[Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 124]*  
    push(1) , push(2) , pop, push(1) , push(2) , pop, pop, pop, push(2)
 
    (a) 2 2 1 1  
@@ -880,7 +880,7 @@
    (c) 2 2 2 2 1  
    (d) 2 2 2 1 2
 
-62. **Stack operations are** *[AP( SBL) -2016 nipu bhai mcq 124]*  
+62. **Stack operations are** *[Sonali Bank Ltd. Assistant Programmer 2016 nipu bhai mcq 124]*  
    (a) delete, insertion  
    (b) insertion, delete  
    (c) push, pop  
@@ -1130,7 +1130,7 @@
    C) Tree  
    D) Graph
 
-25. **Array data structure এ কোন ধরনের data রাখা যায়?** *[BPSC-AP-2020 nipu bhai mcq 111]*  
+25. **Array data structure এ কোন ধরনের data রাখা যায়?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 111]*  
    (a) various type data  
    (b) Only pointer type data  
    (c) Same type many data  
@@ -1190,13 +1190,13 @@
    (c) A way to store and organize data  
    (d) A type of computer hardware
 
-35. **Which data Structure is suitable to represent hierarchical relationship between elements?** *[NPCBL-2023 nipu bhai mcq 98]*  
+35. **Which data Structure is suitable to represent hierarchical relationship between elements?** *[NPCBL 2023 nipu bhai mcq 98]*  
    (a) Stack  
    (b) Queue  
    (c) List  
    (d) Tree
 
-36. **Which is not linear?** *[BB(AP)-2016 nipu bhai mcq 98]*  
+36. **Which is not linear?** *[Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 98]*  
    (a) linked list  
    (b) array  
    (c) graph  
@@ -1399,13 +1399,13 @@
    (c) O(log²n)  
    (d) O(1)
 
-14. **What is the time complexity used for inserting a new node at the beginning of a singly linked list?** *[Ofc IT-2026 nipu bhai mcq 122]*  
+14. **What is the time complexity used for inserting a new node at the beginning of a singly linked list?** *[Officer (IT) 2026 nipu bhai mcq 122]*  
    (a) O(1)  
    (b) O(log n)  
    (c) O(n)  
    (d) O(n²)
 
-15. **In the worst case, the number of comparisons needed to search a singly linked list of length n for a given element is —** *[Combined Ofc(IT) -2024 nipu bhai mcq 122]*  
+15. **In the worst case, the number of comparisons needed to search a singly linked list of length n for a given element is —** *[Combined Bank Officer (IT) 2024 nipu bhai mcq 122]*  
    (a) log(2\*n)  
    (b) n/2  
    (c) n  
@@ -1517,13 +1517,13 @@
    (c) Circular doubly linked list  
    (d) Array implementation of list
 
-27. **Linked list এর ন্যূনতম দুইটি field থাকে একটি হচ্ছে data field,তবে অন্যটি কি?** *[BPSC-AP-2020 nipu bhai mcq 103]*  
+27. **Linked list এর ন্যূনতম দুইটি field থাকে একটি হচ্ছে data field,তবে অন্যটি কি?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 103]*  
    (a) Pointer to char  
    (b) Node  
    (c) Pointer  
    (d) node
 
-28. **What is the term commonly used for inserting a new node at the beginning of a singly linked list?** *[Ofc IT-2026 nipu bhai mcq 103]*  
+28. **What is the term commonly used for inserting a new node at the beginning of a singly linked list?** *[Officer (IT) 2026 nipu bhai mcq 103]*  
    (a) O(1)  
    (b) O(log n)  
    (c) O(n)  
@@ -1561,13 +1561,13 @@
    (c) 80  
    (d) 8000
 
-2. **Which of the following symbol table implementation is best suited if access time is to be minimum?** *[Combined Bank Officer (IT) 04.10.2024 compact it 15 (ET: BIBM)], [Combined Ofc(IT) -2024 nipu bhai mcq 123]*  
+2. **Which of the following symbol table implementation is best suited if access time is to be minimum?** *[Combined Bank Officer (IT) 04.10.2024 compact it 15 (ET: BIBM)], [Combined Bank Officer (IT) 2024 nipu bhai mcq 123]*  
    (a) Linear list  
    (b) Linked list  
    (c) Hash table  
    (d) Self-organizing list
 
-3. **What data structure is often results in a time-space tradeoff by using extra memory to speed up operations?** *[Officer(IT)-2026 nipu bhai mcq 122]*  
+3. **What data structure is often results in a time-space tradeoff by using extra memory to speed up operations?** *[Officer (IT) 2026 nipu bhai mcq 122]*  
    (a) Arrays  
    (b) Hash tables  
    (c) Stacks  
@@ -1919,7 +1919,7 @@
    (c) Graph  
    (d) None of these
 
-6. **Max-Heap data structure এর সবচেয়ে বড় নম্বরটি কোথায় থাকে?** *[BPSC-AP-2020 nipu bhai mcq 118]*  
+6. **Max-Heap data structure এর সবচেয়ে বড় নম্বরটি কোথায় থাকে?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 118]*  
    (a) Leaf  
    (b) Internal node  
    (c) Root  

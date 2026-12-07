@@ -476,7 +476,7 @@
 
    answer: c — 10
 
-50. **Convert: (1E.53)$_{16}$ = (?)$_8$** *[SO IT-2026 nipu bhai mcq 194]*  
+50. **Convert: (1E.53)$_{16}$ = (?)$_8$** *[Senior Officer (IT) 2026 nipu bhai mcq 194]*  
    (a) (35.246)$_8$  
    (b) (46.246)$_8$  
    (c) (26.246)$_8$  
@@ -604,7 +604,7 @@
 
    answer: c — 1010
 
-66. **Convert: 15$_{10}$ = (?)$_2$** *[SO IT-2026 nipu bhai mcq 198]*  
+66. **Convert: 15$_{10}$ = (?)$_2$** *[Senior Officer (IT) 2026 nipu bhai mcq 198]*  
    (a) 1010  
    (b) 1111  
    (c) 1101  
@@ -612,7 +612,7 @@
 
    answer: b — 1111
 
-67. **Calculate: 1010$_2$ - 10$_2$ = (?)$_2$** *[SO IT-2026 nipu bhai mcq 198]*  
+67. **Calculate: 1010$_2$ - 10$_2$ = (?)$_2$** *[Senior Officer (IT) 2026 nipu bhai mcq 198]*  
    (a) 1110$_2$  
    (b) 1000$_2$  
    (c) 0110$_2$  
@@ -668,7 +668,7 @@
 
    answer: c — 100
 
-74. **What is the correct binary representation of the IP address 192.168.1.1** *[Officer(IT)- 2026 nipu bhai mcq 226]*  
+74. **What is the correct binary representation of the IP address 192.168.1.1** *[Officer (IT) 2026 nipu bhai mcq 226]*  
    (a) 11000000.10101110.00000001.00000001  
    (b) 10100000.10101000.00000001.00000001  
    (c) 11000000.10001000.00000001.00000001  
@@ -676,7 +676,7 @@
 
    answer: d — 11000000.10101000.00000001.00000001
 
-75. **What is the decimal value of binary number 111?** *[Officer(IT)- 2026 nipu bhai mcq 226]*  
+75. **What is the decimal value of binary number 111?** *[Officer (IT) 2026 nipu bhai mcq 226]*  
    (a) 3  
    (b) 5  
    (c) 7  
@@ -684,7 +684,7 @@
 
    answer: c — 7
 
-76. **When the hexadecimal value ABCD in a 32-bit register is logically shifted right by two bits, which of the following is the resulting hexadecimal value?** *[SO(IT)- 2025 nipu bhai mcq 226]*  
+76. **When the hexadecimal value ABCD in a 32-bit register is logically shifted right by two bits, which of the following is the resulting hexadecimal value?** *[Senior Officer (IT) 2025 nipu bhai mcq 226]*  
    (a) 2AF3  
    (b) 6AF3  
    (c) AF34  
@@ -692,7 +692,7 @@
 
    answer: a — 2AF3
 
-77. **For two 8-bit signed integers A and B in 2's complement format, which of the following will cause an overflow when A and B are added?** *[SO(IT)- 2025 nipu bhai mcq 226]*  
+77. **For two 8-bit signed integers A and B in 2's complement format, which of the following will cause an overflow when A and B are added?** *[Senior Officer (IT) 2025 nipu bhai mcq 226]*  
    (a) 0111 1111 and 1111 1110  
    (b) 0111 1111 and 0111 1110  
    (c) 1000 0000 and 0111 0000  
@@ -700,7 +700,7 @@
 
    answer: b — 0111 1111 and 0111 1110
 
-78. **Which of the following is the octal equivalent of the hexadecimal number 7B5?** *[SO(IT)- 2025 nipu bhai mcq 227]*  
+78. **Which of the following is the octal equivalent of the hexadecimal number 7B5?** *[Senior Officer (IT) 2025 nipu bhai mcq 227]*  
    (a) 735  
    (b) 3665  
    (c) 7551  
@@ -708,7 +708,7 @@
 
    answer: b — 3665
 
-79. **For a non-negative integer x, which of the following operations gives the remainder after division of x by 8?** *[SO(IT)- 2025 nipu bhai mcq 227]*  
+79. **For a non-negative integer x, which of the following operations gives the remainder after division of x by 8?** *[Senior Officer (IT) 2025 nipu bhai mcq 227]*  
    (a) Bitwise AND with 7  
    (b) Bitwise AND with 248  
    (c) Bitwise OR with 8  
@@ -716,7 +716,7 @@
 
    answer: a — Bitwise AND with 7
 
-80. **For an 8-bit binary integer, which operation extracts the most significant 4 bits while making the others zero?** *[SO(IT)- 2025 nipu bhai mcq 228]*  
+80. **For an 8-bit binary integer, which operation extracts the most significant 4 bits while making the others zero?** *[Senior Officer (IT) 2025 nipu bhai mcq 228]*  
    (a) Bitwise AND with 1111 0000  
    (b) Bitwise NAND with 1111 0000  
    (c) Bitwise OR with 0000 1111  
@@ -732,7 +732,7 @@
 
    answer: b — 3DB
 
-82. **Binary Summation: 1 + 1 + 1 = ?** *[BDCCL-2022 nipu bhai mcq 228]*  
+82. **Binary Summation: 1 + 1 + 1 = ?** *[BDCCL 2022 nipu bhai mcq 228]*  
    (a) 10  
    (b) 11  
    (c) 101  
@@ -740,7 +740,7 @@
 
    answer: b — 11
 
-83. **(111111110)$_2$ = ?** *[SBL (SO-IT)-2013 nipu bhai mcq 228]*  
+83. **(111111110)$_2$ = ?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 228]*  
    (a) 256  
    (b) 511  
    (c) 510  
@@ -764,7 +764,7 @@
 
    answer: d — 1111
 
-86. **2019 in Binary is---------** *[Combined(SO-IT/ICT)-2018 nipu bhai mcq 229]*  
+86. **2019 in Binary is---------** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 229]*  
    (a) 0000011111100010  
    (b) 0000001111110011  
    (c) 0000001111110010  
@@ -772,7 +772,7 @@
 
    answer: d — 0000011111100011
 
-87. **11100010 has a decimal value of--------** *[Combined(SO-IT/ICT)-2018 nipu bhai mcq 229]*  
+87. **11100010 has a decimal value of--------** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 229]*  
    (a) 252  
    (b) 225  
    (c) 226  
@@ -780,7 +780,7 @@
 
    answer: c — 226
 
-88. **If a processor has 8-bit register, what is the value of (11111111)$_2$ represented in 2's complement form?** *[BPSC-AME-2022 nipu bhai mcq 229]*  
+88. **If a processor has 8-bit register, what is the value of (11111111)$_2$ represented in 2's complement form?** *[BPSC Assistant Maintenance Engineer 2022 nipu bhai mcq 229]*  
    (a) 255  
    (b) – 1  
    (c) 256  
@@ -834,7 +834,7 @@
    answer: C — AB  
    explanation: A + AB absorbs to A and B + AB absorbs to B, so the product is A·B.
 
-5. **According to Boolean algebra the value of (A + AB).(B + AB) is ---** *[Combined (AME)-2019 nipu bhai mcq 203]*  
+5. **According to Boolean algebra the value of (A + AB).(B + AB) is ---** *[Combined Bank Assistant Maintenance Engineer 2019 nipu bhai mcq 203]*  
    (a) A  
    (b) B  
    (c) AB  
@@ -850,7 +850,7 @@
 
    answer: b — (A + B) (A + C)
 
-7. **A+AB = A; What type of theorem is this?** *[SO IT-2026 nipu bhai mcq 203]*  
+7. **A+AB = A; What type of theorem is this?** *[Senior Officer (IT) 2026 nipu bhai mcq 203]*  
    (a) Associative Theorem  
    (b) Absorption Theorem  
    (c) Distributive Theorem  
@@ -954,7 +954,7 @@
 
    answer: a — 1 and 4
 
-17. **Which of the following logic expressions represents the logic diagram shown?** *[OFF-IT -2020 nipu bhai mcq 211]*  
+17. **Which of the following logic expressions represents the logic diagram shown?** *[Officer (IT) 2020 nipu bhai mcq 211]*  
    ![Logic diagram of two gate inputs A and B](images/dld-p211-q60-logic-diagram.jpg)
 
    (a) $X = A\overline{B} + \overline{A}B$  
@@ -1382,7 +1382,7 @@
 
    answer: b — Gives an output when all input signals are present simultaneously
 
-22. **Which of the following pairs of logic gates are widely classified as "Universal Gates" because they can replace any other logic gate?** *[Ofc IT-2026 nipu bhai mcq 211]*  
+22. **Which of the following pairs of logic gates are widely classified as "Universal Gates" because they can replace any other logic gate?** *[Officer (IT) 2026 nipu bhai mcq 211]*  
    (a) AND and OR  
    (b) NAND and NOR  
    (c) XOR and XNOR  
@@ -1446,7 +1446,7 @@
 
    answer: a — AND, OR
 
-30. **What is the result of the logic operation: (1 AND O) OR (1 AND 1)?** *[Officer(IT)- 2026 nipu bhai mcq 225]*  
+30. **What is the result of the logic operation: (1 AND O) OR (1 AND 1)?** *[Officer (IT) 2026 nipu bhai mcq 225]*  
    (a) 0  
    (b) 1  
    (c) Null  
@@ -1454,7 +1454,7 @@
 
    answer: b — 1
 
-31. **What is a "Logic Gate" that outputs 1 only if the inputs are diferent (e.g, 1 and 0)** *[Officer(IT)- 2026 nipu bhai mcq 226]*  
+31. **What is a "Logic Gate" that outputs 1 only if the inputs are diferent (e.g, 1 and 0)** *[Officer (IT) 2026 nipu bhai mcq 226]*  
    (a) AND  
    (b) OR  
    (c) XOR  
@@ -1470,7 +1470,7 @@
 
    answer: c — 3
 
-33. **Which one of the following is correct logic operation?** *[BDCCL-2022 nipu bhai mcq 229]*  
+33. **Which one of the following is correct logic operation?** *[BDCCL 2022 nipu bhai mcq 229]*  
    (a) A + A = 1  
    (b) AA = 0  
    (c) A + 1 = 1  
@@ -1617,7 +1617,7 @@
 
    answer: c — 1 1 2
 
-8. **Which sequential circuit stores one bit of information?** *[Ofc IT-2026 nipu bhai mcq 221]*  
+8. **Which sequential circuit stores one bit of information?** *[Officer (IT) 2026 nipu bhai mcq 221]*  
    (a) Encoder  
    (b) Multiplexer  
    (c) Flip-Flop  
@@ -2099,7 +2099,7 @@
 
    answer: b — Gray code
 
-12. **The number of bit in BCD Code?** *[BDCCL-2022 nipu bhai mcq 229]*  
+12. **The number of bit in BCD Code?** *[BDCCL 2022 nipu bhai mcq 229]*  
    (a) 2  
    (b) 7  
    (c) 8  
@@ -2341,7 +2341,7 @@
    answer: c — 16  
    explanation: A decoder activates one output for each input combination, so 4 inputs give 2⁴ = 16 outputs.
 
-3. **An Encoder converts:** *[Ofc IT-2026 nipu bhai mcq 215]*  
+3. **An Encoder converts:** *[Officer (IT) 2026 nipu bhai mcq 215]*  
    (a) Binary to Decimal  
    (b) Multiple input lines into a coded output  
    (c) Analog to Digital  
@@ -2415,7 +2415,7 @@
 
 ## Adders & Arithmetic Circuits (9)
 
-1. **A Full Adder has:** *[Ofc IT-2026 nipu bhai mcq 210]*  
+1. **A Full Adder has:** *[Officer (IT) 2026 nipu bhai mcq 210]*  
    (a) One input and one output  
    (b) Two inputs only  
    (c) Three inputs and two outputs  

@@ -39,7 +39,7 @@
 
 ### SQL Commands & Query Writing (101)
 
-1. **Which clause is executed first in an SQL query?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xix (ET: DU)], [BB AD(ICT)-25 nipu bhai mcq 347], [BB AD(ICT)-25 nipu bhai mcq 364]*  
+1. **Which clause is executed first in an SQL query?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xix (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 2025 nipu bhai mcq 347], [Bangladesh Bank Assistant Director (ICT) 2025 nipu bhai mcq 364]*  
    (a) WHERE  
    (b) SELECT  
    (c) FROM  
@@ -48,7 +48,7 @@
    answer: c — FROM  
    explanation: Logical processing starts with FROM to build the source rows, then WHERE, GROUP BY, HAVING, SELECT and finally ORDER BY.
 
-2. **Which of the following is a DML (Data Manipulation Language) command?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xix (ET: DU)], [BB AD(ICT)-25 nipu bhai mcq 345], [BB AD(ICT)-25 nipu bhai mcq 364]*  
+2. **Which of the following is a DML (Data Manipulation Language) command?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xix (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 2025 nipu bhai mcq 345], [Bangladesh Bank Assistant Director (ICT) 2025 nipu bhai mcq 364]*  
    (a) CREATE  
    (b) DELETE  
    (c) DROP  
@@ -57,7 +57,7 @@
    answer: b — DELETE  
    explanation: DELETE changes the rows inside a table, so it is DML; CREATE, DROP and ALTER change the structure and are DDL.
 
-3. **Which of the following is a command of Data Definition Language (DDL)?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)], [BB AD(ICT)-25 nipu bhai mcq 345], [BB AD(ICT)-25 nipu bhai mcq 364]*  
+3. **Which of the following is a command of Data Definition Language (DDL)?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 2025 nipu bhai mcq 345], [Bangladesh Bank Assistant Director (ICT) 2025 nipu bhai mcq 364]*  
    (a) SELECT  
    (b) INSERT  
    (c) UPDATE  
@@ -260,7 +260,7 @@
    answer: c — Update with 'case' provides significant time improvement  
    explanation: One UPDATE with a CASE expression replaces several separate UPDATE statements, so the table is scanned once instead of many times.
 
-25. **উল্লেখিত কোনটি Database aggregate এর function?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)], [BPSC Assistant Network Engineer 2019 compact it 197 (ET: N/A)], [BPSC-AP-2020 nipu bhai mcq 349]*  
+25. **উল্লেখিত কোনটি Database aggregate এর function?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)], [BPSC Assistant Network Engineer 2019 compact it 197 (ET: N/A)], [BPSC Assistant Programmer 2020 nipu bhai mcq 349]*  
    A) where  
    B) sum  
    C) select  
@@ -377,7 +377,7 @@
    answer: C — DELETE  
    explanation: DELETE removes selected rows; DROP removes a database object such as a table; ALTER changes its structure.
 
-38. **নিচের কোনটি Database তুলনা করার কাজে ব্যবহার হয়?** *[BPSC-AP-2020 nipu bhai mcq 124]*  
+38. **নিচের কোনটি Database তুলনা করার কাজে ব্যবহার হয়?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 124]*  
    (a) BETWEEN  
    (b) ANY  
    (c) IN  
@@ -385,7 +385,7 @@
 
    answer: a, c — BETWEEN; IN
 
-39. **Create table employee (name varchar, id integer). What type of statement is this?** *[Combined (AP)-2018 nipu bhai mcq 345], [Com(AP)-18 nipu bhai mcq 345]*  
+39. **Create table employee (name varchar, id integer). What type of statement is this?** *[Combined Bank Assistant Programmer 2018 nipu bhai mcq 345], [Combined Bank Assistant Programmer 2018 nipu bhai mcq 345]*  
    (a) DML  
    (b) DDL  
    (c) View  
@@ -393,7 +393,7 @@
 
    answer: b — DDL
 
-40. **The SQL statement that queries or reads data from a table is --** *[ICB(AP)-2017 nipu bhai mcq 345]*  
+40. **The SQL statement that queries or reads data from a table is --** *[ICB Assistant Programmer 2017 nipu bhai mcq 345]*  
    (a) SELECT  
    (b) READ  
    (c) QUERY  
@@ -401,7 +401,7 @@
 
    answer: a — SELECT
 
-41. **CREATE TABLE employee (name VARCHAR, id INTEGER) –What type of statement is this?** *[NPCBL-2023 nipu bhai mcq 345]*  
+41. **CREATE TABLE employee (name VARCHAR, id INTEGER) –What type of statement is this?** *[NPCBL 2023 nipu bhai mcq 345]*  
    (a) DML  
    (b) DDL  
    (c) View  
@@ -409,7 +409,7 @@
 
    answer: b — DDL
 
-42. **Which one is design language?** *[BREB-2019 nipu bhai mcq 345]*  
+42. **Which one is design language?** *[BREB 2019 nipu bhai mcq 345]*  
    (a) DDL  
    (b) DML  
    (c) Both a & b  
@@ -418,7 +418,7 @@
    answer: a — DDL  
    explanation: DDL: Data Definition Language All DDL commands are auto-committed. That means it saves all the changes permanently in the database.
 
-43. **Which SQL command is used to give user permission to access a table?** *[SO-IT-2026 nipu bhai mcq 346], [SO-IT-2026 nipu bhai mcq 363]*  
+43. **Which SQL command is used to give user permission to access a table?** *[Senior Officer (IT) 2026 nipu bhai mcq 346], [Senior Officer (IT) 2026 nipu bhai mcq 363]*  
    (a) GRANT  
    (b) REVOKE  
    (c) COMMIT  
@@ -444,7 +444,7 @@
    answer: c — DDL  
    explanation: Data Definition Language is used for the to define the data structure of the Table.
 
-46. **What is the full meaning of SQL?** *[BREB-2016 nipu bhai mcq 346]*  
+46. **What is the full meaning of SQL?** *[BREB 2016 nipu bhai mcq 346]*  
    (a) Search and Query Language  
    (b) Simulation for Query Language  
    (c) Standard Query Language  
@@ -468,7 +468,7 @@
 
    answer: d — All of the above can be done by SQL.
 
-49. **The result of a SQL SELECT statement is a ________.** *[Com( AME) 2019 nipu bhai mcq 347]*  
+49. **The result of a SQL SELECT statement is a ________.** *[Combined Bank Assistant Maintenance Engineer 2019 nipu bhai mcq 347]*  
    (a) file  
    (b) report  
    (c) table  
@@ -484,7 +484,7 @@
 
    answer: d — All of the above
 
-51. **All of the following logical connectives are included in SQL except—** *[Com bank SO(IT/ICT)-2019 nipu bhai mcq 347]*  
+51. **All of the following logical connectives are included in SQL except—** *[Combined Bank Senior Officer (IT/ICT) 2019 nipu bhai mcq 347]*  
    (a) AND  
    (b) OR  
    (c) NOR  
@@ -492,7 +492,7 @@
 
    answer: c — NOR
 
-52. **Which one of the following sorts rows in SQL?** *[NPCBL-Software-23 nipu bhai mcq 347]*  
+52. **Which one of the following sorts rows in SQL?** *[NPCBL (Software) 2023 nipu bhai mcq 347]*  
    (a) SORT BY  
    (b) ALIGN BY  
    (c) ORDER BY  
@@ -500,7 +500,7 @@
 
    answer: c — ORDER BY
 
-53. **A major challenge in mixing SQL with a general-purpose language is mismatching in the ----** *[PKB-(Programmer)-2019 nipu bhai mcq 348]*  
+53. **A major challenge in mixing SQL with a general-purpose language is mismatching in the ----** *[Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 348]*  
    (a) Definition of data  
    (b) Manipulation of data  
    (c) Execution of data  
@@ -508,7 +508,7 @@
 
    answer: d — Output of data
 
-54. **The SQL statement that queries or reads data from a table is –** *[ICB (AP)-2017, SO-IT-2026 nipu bhai mcq 348]*  
+54. **The SQL statement that queries or reads data from a table is –** *[ICB Assistant Programmer 2017, Senior Officer (IT) 2026 nipu bhai mcq 348]*  
    (a) SELECT  
    (b) READ  
    (c) QUERY  
@@ -516,7 +516,7 @@
 
    answer: a — SELECT
 
-55. **Which SQL clause is used to filter rows (records) in a query?** *[SO-IT-2026 nipu bhai mcq 348], [SO-IT-2026 nipu bhai mcq 363]*  
+55. **Which SQL clause is used to filter rows (records) in a query?** *[Senior Officer (IT) 2026 nipu bhai mcq 348], [Senior Officer (IT) 2026 nipu bhai mcq 363]*  
    (a) SELECT  
    (b) WHERE  
    (c) ORDER BY  
@@ -548,7 +548,7 @@
    | LIKE 'text%' | Finds value starting with substring | WHERE name LIKE 'Ram%' | Matches Ramesh, Ramen |
    | LIKE '%text' | Finds value ending with substring | WHERE name LIKE '%esh' | Matches priesh, Ganesh |
 
-57. **Which symbol is used as a wildcard in SQL LIKE operator?** *[SO-IT-2026 nipu bhai mcq 348], [SO-IT-2026 nipu bhai mcq 363]*  
+57. **Which symbol is used as a wildcard in SQL LIKE operator?** *[Senior Officer (IT) 2026 nipu bhai mcq 348], [Senior Officer (IT) 2026 nipu bhai mcq 363]*  
    (a) #  
    (b) %  
    (c) &  
@@ -621,7 +621,7 @@
    ALTER TABLE "table_name"  
    DROP COLUMN "column_name"
 
-64. **In SQL, the-------command is used to recompile a view.** *[Com. Off(IT/ICT)-2019 nipu bhai mcq 349]*  
+64. **In SQL, the-------command is used to recompile a view.** *[Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 349]*  
    (a) COMPILE VIEW  
    (b) DEFINE VIEW  
    (c) ALTER VIEW  
@@ -647,7 +647,7 @@
    - When used with the OR logical operator, any of the criteria must be met.  
    - The key word IN is used to select rows matching a list of values.
 
-66. **To remove the duplicate rows from the result of an SQL Select statement, the -- qualifier specified include.** *[Com. (AME) -2019 nipu bhai mcq 350]*  
+66. **To remove the duplicate rows from the result of an SQL Select statement, the -- qualifier specified include.** *[Combined Bank Assistant Maintenance Engineer 2019 nipu bhai mcq 350]*  
    (a) Only  
    (b) distinct  
    (c) Unique  
@@ -671,7 +671,7 @@
 
    answer: c — Acts like a WHERE clause but is used for groups rather than rows.
 
-69. **If you want to sort the results of a student list query based on their GPA from highest to lowest, which clause would you append?** *[Com. Ofc-IT-2026 nipu bhai mcq 352], [Com. Ofc-IT-2026 nipu bhai mcq 364]*  
+69. **If you want to sort the results of a student list query based on their GPA from highest to lowest, which clause would you append?** *[Combined Bank Officer (IT) 2026 nipu bhai mcq 352], [Combined Bank Officer (IT) 2026 nipu bhai mcq 364]*  
    (a) GROUP BY GPA ASC  
    (b) ORDER BY GPA DESC  
    (c) SORT BY GPA  
@@ -688,7 +688,7 @@
    answer: d — Returns the length of a string  
    explanation: The LENGTH() function returns the number of characters in a string in SQL.
 
-71. **In SQL, aggregate functions can be used in the select list or the -------clause of a select Statement or subquery. They cannot be used in a--------clause.** *[Com (AME) -2019 nipu bhai mcq 352]*  
+71. **In SQL, aggregate functions can be used in the select list or the -------clause of a select Statement or subquery. They cannot be used in a--------clause.** *[Combined Bank Assistant Maintenance Engineer 2019 nipu bhai mcq 352]*  
    (a) where, having  
    (b) having, where  
    (c) group by, having  
@@ -851,7 +851,7 @@
    answer: a — S₁ is true  
    explanation: 'IN' can be used in place of ANY but not in place of ALL. Because IN will return true if at least one of the values in the set return true.
 
-87. **Which SQL command is used to retrieve data from a database?** *[SO-IT-2026 nipu bhai mcq 363]*  
+87. **Which SQL command is used to retrieve data from a database?** *[Senior Officer (IT) 2026 nipu bhai mcq 363]*  
    (a) INSERT  
    (b) UPDATE  
    (c) SELECT  
@@ -859,7 +859,7 @@
 
    answer: c — SELECT
 
-88. **After groups have been established, SQL applies predicates in the HAVING Clause, allowing aggregate functions to be used.** *[Officer(IT)-2026 nipu bhai mcq 364]*  
+88. **After groups have been established, SQL applies predicates in the HAVING Clause, allowing aggregate functions to be used.** *[Officer (IT) 2026 nipu bhai mcq 364]*  
    (a) Having  
    (b) Where  
    (c) With  
@@ -868,7 +868,7 @@
    answer: a — Having  
    explanation: The HAVING clause is used to apply conditions after GROUP BY. It allows the use of aggregate functions such as SUM(), COUNT(), and AVG(), which cannot be used in the WHERE clause.
 
-89. **Which language is used to manage databases?** *[Officer(IT)-2026 nipu bhai mcq 364]*  
+89. **Which language is used to manage databases?** *[Officer (IT) 2026 nipu bhai mcq 364]*  
    (a) HTML  
    (b) SQL  
    (c) XML  
@@ -876,7 +876,7 @@
 
    answer: b — SQL
 
-90. **Which command is used to remove a table?** *[Officer(IT)-2026 nipu bhai mcq 364]*  
+90. **Which command is used to remove a table?** *[Officer (IT) 2026 nipu bhai mcq 364]*  
    (a) DELETE  
    (b) DROP  
    (c) REMOVE  
@@ -884,7 +884,7 @@
 
    answer: b — DROP
 
-91. **Which will delete all records from a table while keeping the table structure?** *[49th special BCS nipu bhai mcq 365]*  
+91. **Which will delete all records from a table while keeping the table structure?** *[49th Special BCS nipu bhai mcq 365]*  
    (a) ALTER  
    (b) DELETE  
    (c) DROP  
@@ -892,7 +892,7 @@
 
    answer: d — TRUNCATE
 
-92. **What will be the output of the following SQL "Select ROUND (232.420, -2) AS Round Value?** *[SO(IT)- 2021 nipu bhai mcq 366]*  
+92. **What will be the output of the following SQL "Select ROUND (232.420, -2) AS Round Value?** *[Senior Officer (IT) 2021 nipu bhai mcq 366]*  
    (a) 240  
    (b) 200  
    (c) 233  
@@ -900,7 +900,7 @@
 
    answer: b — 200
 
-93. **Which one is the data control language (DCL) in SQL?** *[SBL-ADA-2020 nipu bhai mcq 366]*  
+93. **Which one is the data control language (DCL) in SQL?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 366]*  
    (a) insert  
    (b) create  
    (c) drop  
@@ -908,7 +908,7 @@
 
    answer: d — grant
 
-94. **CREATE TABLE EMPLOYEE (NAME VARCHAR, ID INTEGER). What type of statement is this?** *[Combined(AP)-2018 nipu bhai mcq 366]*  
+94. **CREATE TABLE EMPLOYEE (NAME VARCHAR, ID INTEGER). What type of statement is this?** *[Combined Bank Assistant Programmer 2018 nipu bhai mcq 366]*  
    (a) DML  
    (b) DDL  
    (c) View  
@@ -916,7 +916,7 @@
 
    answer: b — DDL
 
-95. **The SQL statement that queries or reads data from a table is —** *[ICB(AP)-2017 nipu bhai mcq 366]*  
+95. **The SQL statement that queries or reads data from a table is —** *[ICB Assistant Programmer 2017 nipu bhai mcq 366]*  
    (a) SELECT  
    (b) READ  
    (c) QUERY  
@@ -924,7 +924,7 @@
 
    answer: a — SELECT
 
-96. **To remove the duplicate rows from the result of an SQL Select statement, the ------ qualifier specified include.** *[Combined(AME)-2018 nipu bhai mcq 366]*  
+96. **To remove the duplicate rows from the result of an SQL Select statement, the ------ qualifier specified include.** *[Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 366]*  
    (a) Only  
    (b) distinct  
    (c) Unique  
@@ -1317,7 +1317,7 @@
    answer: b — Background Process  
    explanation: LGWR is one of Oracle's mandatory background processes, started with the instance.
 
-16. **Which one of the following is a No-SQL Database?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 103 (ET: N/A)], [SO(IT)- 2021 nipu bhai mcq 366]*  
+16. **Which one of the following is a No-SQL Database?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 103 (ET: N/A)], [Senior Officer (IT) 2021 nipu bhai mcq 366]*  
    (a) MongoDB  
    (b) CasperDB  
    (c) ZBase  
@@ -1425,7 +1425,7 @@
    answer: C — Sharding  
    explanation: Sharding horizontally splits a dataset into smaller parts and distributes them across database servers.
 
-28. **RDBMS stands for------** *[SBI-2008 nipu bhai mcq 324]*  
+28. **RDBMS stands for------** *[SBI 2008 nipu bhai mcq 324]*  
    (a) Relational Database Management System  
    (b) Rational Development of Bank Management Software  
    (c) Regulation of Database & Management Structure  
@@ -1561,7 +1561,7 @@
    answer: c — External level data hiding  
    explanation: External level: It is the user's view of the database. Conceptual level: It is the logical structure of the entire database as seen by DBA. Physical level: Physical schema describes details of how data is stored: files, indices etc. on the random access disk system.
 
-44. **Which one below is an example of a NoSQL database?** *[49th special BCS nipu bhai mcq 365]*  
+44. **Which one below is an example of a NoSQL database?** *[49th Special BCS nipu bhai mcq 365]*  
    (a) MySQL  
    (b) MongoDB  
    (c) Oracle  
@@ -1569,7 +1569,7 @@
 
    answer: b — MongoDB
 
-45. **In Oracle DBMS, the LGWR process is a** *[SO(IT)- 2021 nipu bhai mcq 366]*  
+45. **In Oracle DBMS, the LGWR process is a** *[Senior Officer (IT) 2021 nipu bhai mcq 366]*  
    (a) Foreground Process  
    (b) Background Process  
    (c) High Priority Process  
@@ -1577,7 +1577,7 @@
 
    answer: b — Background Process
 
-46. **First file of database is most useful for_____.** *[SBL&JBL(O-IT)-2020 nipu bhai mcq 366]*  
+46. **First file of database is most useful for_____.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 366]*  
    (a) Large scale users  
    (b) Banking  
    (c) Small-group situation  
@@ -1894,7 +1894,7 @@
    answer: [None/Missing]
    explanation: অসম্পূর্ণ প্রশ্ন (প্রয়োজনীয় চিত্র, কোড বা ডেটা দেওয়া নেই), তাই সঠিক উত্তর দেওয়া সম্ভব নয়।
 
-13. **Why do we need to normalize a database?** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 240 (ET: N/A)], [Combined(AP)-2018 nipu bhai mcq 367]*  
+13. **Why do we need to normalize a database?** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 240 (ET: N/A)], [Combined Bank Assistant Programmer 2018 nipu bhai mcq 367]*  
    A) To remove redundancy  
    B) To make data meaningful  
    C) To make database secure  
@@ -1921,7 +1921,7 @@
    answer: A — unnormalized  
    explanation: An unnormalized relation still holds repeating groups and duplicated data; normalization progressively removes them.
 
-16. **What is normalization?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 258 (ET: N/A)], [JBL AEO(IT)-2015 nipu bhai mcq 367]*  
+16. **What is normalization?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 258 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 367]*  
    A) To Remove Redundancy  
    B) To make Database  
    C) To make data meaningful  
@@ -1939,7 +1939,7 @@
     answer: ক — Database normalization  
     explanation: `BCNF` (Boyce-Codd Normal Form) হলো Database Normalization-এর একটি উচ্চতর স্তর যা 3NF-এর চেয়েও কঠোর এবং ডেটা রিডানড্যান্সি ও অ্যানোমালি দূর করতে ব্যবহৃত হয়।
 
-18. **Which normal form is used to remove partial dependency?** *[SO-IT-2026 nipu bhai mcq 340], [SO-IT-2026 nipu bhai mcq 363]*  
+18. **Which normal form is used to remove partial dependency?** *[Senior Officer (IT) 2026 nipu bhai mcq 340], [Senior Officer (IT) 2026 nipu bhai mcq 363]*  
    (a) First Normal Form (1NF)  
    (b) Second Normal Form (2NF)  
    (c) Third Normal Form (3NF)  
@@ -2091,7 +2091,7 @@
    answer: a — A, B, C, D  
    explanation: R = {A, B, C, D, E, F, G, I} FD = {ABD → E, AB → G, B → F, C → J. CJ → I, G → H} Since J does not belong to the R hence the Functional Dependency C → J and CJ → I is not valid but C → I is valid. Hence the remaining FD's are {ABD → E, AB → G, B → F, C → I, G → H} ∴ The candidate key is {A, B, C, D}
 
-35. **If you are assigned to remove partial dependency from a database which technique you will use?** *[SBL&JBL(AME)-2020 nipu bhai mcq 367]*  
+35. **If you are assigned to remove partial dependency from a database which technique you will use?** *[Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 367]*  
    (a) 1NF  
    (b) 2NF  
    (c) 3NF  
@@ -2099,7 +2099,7 @@
 
    answer: b — 2NF
 
-36. **Repeated data exists in ——** *[BB(AP)-2016 nipu bhai mcq 367]*  
+36. **Repeated data exists in ——** *[Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 367]*  
    (a) unnormalized  
    (b) 1NF  
    (c) 2NF  
@@ -2107,7 +2107,7 @@
 
    answer: a — unnormalized
 
-37. **In which normal form, a composite attribute is-------------converted to individual attributes.** *[Combined(AP)-2018 nipu bhai mcq 367]*  
+37. **In which normal form, a composite attribute is-------------converted to individual attributes.** *[Combined Bank Assistant Programmer 2018 nipu bhai mcq 367]*  
    (a) First  
    (b) Second  
    (c) Third  
@@ -2361,7 +2361,7 @@
    answer: d — 8  
    explanation: Any attribute set containing E is a super key, and the other three attributes give 2³ = 8 possible combinations.
 
-6. **Which of the following is a group of one or more attributes that uniquely identifies a row?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 234 (ET: N/A)], [ICB(AP)-2017 nipu bhai mcq 366]*  
+6. **Which of the following is a group of one or more attributes that uniquely identifies a row?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 234 (ET: N/A)], [ICB Assistant Programmer 2017 nipu bhai mcq 366]*  
    A) Key  
    B) Determinant  
    C) Tuple  
@@ -2415,7 +2415,7 @@
    answer: d — All of the above  
    explanation: In case of Keys - i. Relational databases rely heavily on keys ii. Any row or record in the table can be uniquely identified with this field iii. Relationships between tables can also be established using it
 
-12. **Which one is used to uniquely identify a record in a database table?** *[SO-IT-2026 nipu bhai mcq 332], [SO-IT-2026 nipu bhai mcq 364]*  
+12. **Which one is used to uniquely identify a record in a database table?** *[Senior Officer (IT) 2026 nipu bhai mcq 332], [Senior Officer (IT) 2026 nipu bhai mcq 364]*  
    (a) Foreign Key  
    (b) Primary Key  
    (c) Candidate Key  
@@ -2432,7 +2432,7 @@
    answer: c — Both A and B  
    explanation: In case of Candidate Key - Candidate keys are considered for all attributes except the primary key Both the candidate keys and the primary key are equally strong
 
-14. **কোনটি দিয়ে Database Table এ uniqueness নিশ্চিত করা হয়?** *[BPSC-ANE-2019, BPSC-AP-2020 nipu bhai mcq 332]*  
+14. **কোনটি দিয়ে Database Table এ uniqueness নিশ্চিত করা হয়?** *[BPSC Assistant Network Engineer 2019, BPSC Assistant Programmer 2020 nipu bhai mcq 332]*  
    (a) Primary Key  
    (b) Foreign Key  
    (c) Entity  
@@ -2589,7 +2589,7 @@
 
    answer: a — Data definition
 
-30. **In a relational, A database, which of the following represents a foreign key?** *[SO-IT-25 (22 based) nipu bhai mcq 365]*  
+30. **In a relational, A database, which of the following represents a foreign key?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 365]*  
    (a) A field that uniquely identifies a record within its own table.  
    (b) A field that links one table to another by referencing the primary key of the other table.  
    (c) A field that stores calculated results of expressions.  
@@ -2598,7 +2598,7 @@
    answer: b — A field that links one table to another by referencing the primary key of the other table.  
    explanation: A foreign key references the primary key of another table and is used to establish relationships between tables.
 
-31. **Which of the following is a database key used to link one table to another?** *[SO-IT-25 (22 based) nipu bhai mcq 365]*  
+31. **Which of the following is a database key used to link one table to another?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 365]*  
    (a) Primary key  
    (b) Candidate key  
    (c) Foreign key  
@@ -2606,7 +2606,7 @@
 
    answer: c — Foreign key
 
-32. **A primary key:** *[49th special BCS nipu bhai mcq 365]*  
+32. **A primary key:** *[49th Special BCS nipu bhai mcq 365]*  
    (a) Can have NULL  
    (b) Uniquely identifies each row  
    (c) must be a foreign key  
@@ -2614,7 +2614,7 @@
 
    answer: b — Uniquely identifies each row
 
-33. **A primary key must also be——** *[Combined(IT/ICT)-2018 nipu bhai mcq 366]*  
+33. **A primary key must also be——** *[Combined Bank (IT/ICT) 2018 nipu bhai mcq 366]*  
    (a) Foreign key  
    (b) Unique  
    (c) Identical  
@@ -3194,7 +3194,7 @@
    answer: b — Tuple  
    explanation: Tuple is one entry of the relation with several attributes which are fields.
 
-11. **Database Management system (DBMS) comprise data in tabular form with rows and column. The rows are called -------- and columns are called--------** *[SBI-2008 nipu bhai mcq 330]*  
+11. **Database Management system (DBMS) comprise data in tabular form with rows and column. The rows are called -------- and columns are called--------** *[SBI 2008 nipu bhai mcq 330]*  
    (a) Fields/Records  
    (b) Records/Fields  
    (c) Fields/Ranges  
@@ -3202,7 +3202,7 @@
 
    answer: b — Records/Fields
 
-12. **What represents a row in a relational database?** *[Combined SO(IT/ICT)-2018 nipu bhai mcq 330]*  
+12. **What represents a row in a relational database?** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 330]*  
    (a) Variable  
    (b) tuple  
    (c) entity  
@@ -3532,7 +3532,7 @@
 
    answer: b — Network models are complicated by logical keys, but the relational model is faster because it uses physical keys.
 
-13. **In an ER diagram, a rectangle represents:** *[Com. Ofc-IT-2026 nipu bhai mcq 335], [Com. Ofc-IT-2026 nipu bhai mcq 364]*  
+13. **In an ER diagram, a rectangle represents:** *[Combined Bank Officer (IT) 2026 nipu bhai mcq 335], [Combined Bank Officer (IT) 2026 nipu bhai mcq 364]*  
    (a) Relationship  
    (b) Attribute  
    (c) Entity  
@@ -3659,7 +3659,7 @@
    answer: b — (Account number, transaction number)  
    explanation: In order to identify each transaction of any account the key of strong entity with the addition of the discriminator of weak entity can be taken. Here [Account number, transaction number] act as the primary key of weak entity. This is because weak entity has no existence without strong entity.
 
-26. **In an Entity-Relationship many-to-many relationship corresponds to a- ---in actual database.** *[JBL AEO(IT)-2015 nipu bhai mcq 366]*  
+26. **In an Entity-Relationship many-to-many relationship corresponds to a- ---in actual database.** *[Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 366]*  
    (a) Table  
    (b) field  
    (c) row  
@@ -4183,7 +4183,7 @@
    answer: a — Committed  
    explanation: A transaction the completer's its execution is said to be Committed.
 
-16. **Which one is NOT an ACID property?** *[49th special BCS nipu bhai mcq 361]*  
+16. **Which one is NOT an ACID property?** *[49th Special BCS nipu bhai mcq 361]*  
    (a) Authenticity  
    (b) Consistency  
    (c) Isolation  
@@ -4236,7 +4236,7 @@
 
    answer: d — Observable external writes.
 
-22. **A transaction completes its execution is said to be** *[NPCBL-Software-23 nipu bhai mcq 366]*  
+22. **A transaction completes its execution is said to be** *[NPCBL (Software) 2023 nipu bhai mcq 366]*  
    (a) Committed  
    (b) Aborted  
    (c) Rolled back  
@@ -4432,7 +4432,7 @@
 
 ## Indexing & Query Optimization (12)
 
-1. **Which one make data access from a database faster?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xx (ET: DU)], [BB AD(ICT)-25 nipu bhai mcq 340], [BB AD(ICT)-25 nipu bhai mcq 364]*  
+1. **Which one make data access from a database faster?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xx (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 2025 nipu bhai mcq 340], [Bangladesh Bank Assistant Director (ICT) 2025 nipu bhai mcq 364]*  
     (a) Indexing  
     (b) Normalization  
     (c) Denormalization  
@@ -4503,7 +4503,7 @@
    answer: d — Clustering file organization  
    explanation: Clustering places related records from different relations in the same block, cutting the disk reads a join needs.
 
-7. **What is the role of an index in a database?** *[49th special BCS nipu bhai mcq 365]*  
+7. **What is the role of an index in a database?** *[49th Special BCS nipu bhai mcq 365]*  
    (a) To store large binary objects  
    (b) To store data integrity constraints  
    (c) To boost the speed of data retrieval operations  
@@ -4660,7 +4660,7 @@
    answer: A — Unused data  
    explanation: Dark data is information an organisation collects and stores but never analyses or uses.
 
-10. **Finding valuable patterns from the data in a database is known as** *[SO(IT)- 2021 nipu bhai mcq 366]*  
+10. **Finding valuable patterns from the data in a database is known as** *[Senior Officer (IT) 2021 nipu bhai mcq 366]*  
    (a) Data Visualization  
    (b) Data Mining  
    (c) Data Analytics  
@@ -4750,7 +4750,7 @@
 
    answer: c — All common attributes
 
-9. **Which of the following statements correctly explains the function of SQL's JOIN clause?** *[SO-IT-25 (22 based) nipu bhai mcq 365]*  
+9. **Which of the following statements correctly explains the function of SQL's JOIN clause?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 365]*  
    (a) It combines rows from two or more tables based on related columns  
    (b) It groups records with identical values in specified columns  
    (c) It retrieves only records that satisfy a given condition  
@@ -4758,7 +4758,7 @@
 
    answer: a — It combines rows from two or more tables based on related columns
 
-10. **What type of join is needed when you wish to include rows that do not have matching values?** *[NPCBL-Software-23 nipu bhai mcq 366]*  
+10. **What type of join is needed when you wish to include rows that do not have matching values?** *[NPCBL (Software) 2023 nipu bhai mcq 366]*  
    (a) Equal join  
    (b) Natural join  
    (c) Outer join  
