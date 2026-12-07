@@ -66,7 +66,7 @@
    answer: d — None  
    explanation: Option (a) cannot produce 0100, (b) forces the string to end in 1 so it misses 10, and (c) includes 1* which allows an even number of 1s.
 
-7. **Which one is an example of non-turing machine type of language?** *[BPSC AP/AME 29-10-2026]*  
+7. **Which one is an example of non-turing machine type of language?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) Python  
     খ) Java  
     গ) SQL  

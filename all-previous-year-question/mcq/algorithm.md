@@ -53,13 +53,13 @@
    (গ) Bubble sort  
    (ঘ) Bogo sort
 
-6. **Which is correct characteristic of Selection Sort?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 129 (ET: N/A)]*  
+6. **Which is correct characteristic of Selection Sort?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 129 (ET: N/A)]*  
    a) Time complexity O(n)  
    b) Not Comparison-based sorting algorithm  
    c) Time complexity O(n²)  
    d) It is not in place sort
 
-7. **Which is correct for Merge sort–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 130 (ET: N/A)]*  
+7. **Which is correct for Merge sort–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 130 (ET: N/A)]*  
    a) Time complexity, O(n²)  
    b) Time complexity, O (n log n)  
    c) Time complexity, O (log n)  
@@ -399,7 +399,7 @@
    (গ) Undirected Acyclic graph  
    (ঘ) Directed Acyclic graph
 
-4. **Suppose you have a complete undirected graph with 4 nodes. What is the maximum number of Minimum Spanning Tree (MST) you can form?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 129 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 180 (ET: N/A)]*  
+4. **Suppose you have a complete undirected graph with 4 nodes. What is the maximum number of Minimum Spanning Tree (MST) you can form?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 129 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 180 (ET: N/A)]*  
    a) 4  
    b) 8  
    c) 16  
@@ -431,7 +431,7 @@
    c. Both P and Q  
    d. Neither P nor Q
 
-9. **Which of the following techniques/algorithms cannot be used to detect cycles in an undirected and unweighted graph?** *[Sonali, Janata and RAKUB AE (IT)/ AHME/ AME 2020 compact it 179 (ET: N/A)]*  
+9. **Which of the following techniques/algorithms cannot be used to detect cycles in an undirected and unweighted graph?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 179 (ET: N/A)]*  
    a) Disjoint Set Data Structure  
    b) Breadth First Search  
    c) Depth First Search  
@@ -982,7 +982,7 @@
    (c) O(n^2)  
    (d) O(n)
 
-2. **The \Theta notation in asymptotic evaluation represents—** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 129 (ET: N/A)]*  
+2. **The \Theta notation in asymptotic evaluation represents—** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 129 (ET: N/A)]*  
    a) Best case  
    b) Base case  
    c) Average case  
@@ -1000,7 +1000,7 @@
    C) Time and space  
    D) Data and space
 
-5. **What is the time complexity of binary search?** *[BPSC AP/AME 29-10-2026]*  
+5. **What is the time complexity of binary search?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) O(n)  
    খ) O(n^2)  
    গ) O(\log n)  
@@ -1259,13 +1259,13 @@
    (গ) Depth First Search  
    (ঘ) Linear Search
 
-6. **Which searching algorithm can take O (1) time to find a data from a list?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 127 (ET: N/A)]*  
+6. **Which searching algorithm can take O (1) time to find a data from a list?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 127 (ET: N/A)]*  
    a) Tree search  
    b) Linear Search  
    c) Binary Search  
    d) Hashing
 
-7. **In binary search, what is the average number of comparison required for search an element in a list is the element number is–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 127 (ET: N/A)]*  
+7. **In binary search, what is the average number of comparison required for search an element in a list is the element number is–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 127 (ET: N/A)]*  
    a) 2/n  
    b) n  
    c) log2n  
@@ -1337,13 +1337,13 @@
    c. Quick search  
    d. Selection search
 
-19. **Which searching algorithm requires sorted data?** *[BPSC AP/AME 29-10-2026]*  
+19. **Which searching algorithm requires sorted data?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) Linear  
    খ) Binary  
    গ) Sequential  
    ঘ) Hash
 
-20. **Which one is an example of a palindrome?** *[BPSC AP/AME 29-10-2026]*  
+20. **Which one is an example of a palindrome?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) Argentina  
    খ) Brazil  
    গ) 1234321  
@@ -1423,7 +1423,7 @@
    (c) Static Programming  
    (d) Xtreme Programming
 
-4. **Which of the following technique uses memorizations?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 127 (ET: N/A)]*  
+4. **Which of the following technique uses memorizations?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 127 (ET: N/A)]*  
    a) Greedy algorithms  
    b) Dynamic Programming  
    c) Divide and Conquer approach  

@@ -176,7 +176,7 @@
    answer: খ — বুনো  
    explanation: সাধু 'বন্য'-এর চলিত রূপ 'বুনো'।
 
-18. **নিচের কোনটি মৌলিক শব্দ নয়?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 132 (ET: N/A)]*  
+18. **নিচের কোনটি মৌলিক শব্দ নয়?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
    a) গোলাপ  
    b) গায়ক  
    c) হাত  
@@ -185,7 +185,7 @@
    answer: b — গায়ক  
    explanation: গায়ক = গৈ + অক — প্রত্যয়যোগে গঠিত সাধিত শব্দ; গোলাপ, হাত ও ফুল ভাঙা যায় না, তাই মৌলিক।
 
-19. **‘ঠিক’, তুমি সত্য বলেছ।’–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 132 (ET: N/A)]*  
+19. **‘ঠিক’, তুমি সত্য বলেছ।’–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
    a) সিদ্ধান্ত আবেগ  
    b) প্রশংসা আবেগ  
    c) অলংকার আবেগ  
@@ -534,7 +534,7 @@
    answer: ঘ — সবিতা  
    explanation: সবিতা অর্থ সূর্য; শশাঙ্ক, সুধাকর ও সুধাংশু — তিনটিই চাঁদ বোঝায়।
 
-18. **‘অর্ণব’ শব্দের অর্থ কী?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 132 (ET: N/A)]*  
+18. **‘অর্ণব’ শব্দের অর্থ কী?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
    a) সাগর  
    b) নদী  
    c) জলাশয়  
@@ -642,7 +642,7 @@
    answer: ঘ — খুব  
    explanation: এখানে 'ভারি' ওজন বোঝাচ্ছে না, বিশেষণের বিশেষণ হিসেবে 'খুব' অর্থে ব্যবহৃত হয়েছে।
 
-30. **‘মতি’ শব্দের সমার্থক শব্দ-** *[BPSC AP/AME 29-10-2026]*  
+30. **‘মতি’ শব্দের সমার্থক শব্দ-** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) মনন  
     খ) বুদ্ধি  
     গ) রুচি  
@@ -832,7 +832,7 @@
    answer: খ — ত-বর্গ  
    explanation: ণ-ত্ব বিধান অনুসারে ত-বর্গীয় বর্ণের (ত, থ, দ, ধ) সঙ্গে যুক্ত ব্যঞ্জনে কখনো মূর্ধন্য 'ণ' বসে না, সর্বদা দন্ত্য 'ন' হয় (যেমন: অন্ত, গ্রন্থ, বৃন্দ, পন্থ); বিপরীতে ট-বর্গীয় বর্ণের (ট, ঠ, ড, ঢ) পূর্বে সর্বদাই মূর্ধন্য 'ণ' যুক্ত হয় (যেমন: ঘণ্টা, কাণ্ড)।
 
-19. **‘দক্ষ’-এর সঠিক উচ্চারণ-** *[BPSC AP/AME 29-10-2026]*  
+19. **‘দক্ষ’-এর সঠিক উচ্চারণ-** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) দোকখো  
     খ) দোকখু  
     গ) দকখো  
@@ -841,7 +841,7 @@
     answer: ক — দোকখো  
     explanation: বাংলা প্রমিত উচ্চারণ অনুযায়ী ‘দক্ষ’ শব্দটির সঠিক উচ্চারণ হলো ‘দোক্‌খো’ (দোকখো)।
 
-20. **বাংলা ভাষায় মৌলিক স্বরধ্বনি কয়টি?** *[BPSC AP/AME 29-10-2026]*  
+20. **বাংলা ভাষায় মৌলিক স্বরধ্বনি কয়টি?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) ১১ টি  
     খ) ৭ টি  
     গ) ৮ টি  
@@ -850,7 +850,7 @@
     answer: খ — ৭ টি  
     explanation: বাংলা ভাষায় মৌলিক স্বরধ্বনি ৭টি (অ, আ, ই, উ, এ, ও, অ্যা)।
 
-21. **‘Phonology’ শব্দের অর্থ কী?** *[BPSC AP/AME 29-10-2026]*  
+21. **‘Phonology’ শব্দের অর্থ কী?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) ধ্বনিতত্ব  
     খ) রূপতত্ত্ব  
     গ) বাক্যতত্ত্ব  
@@ -1358,7 +1358,7 @@
    answer: গ — আষাঢ়  
    explanation: বাংলা মাসের শুদ্ধ বানান 'আষাঢ়' (বিকল্প ঘ-তেও একই বানান ছাপা হয়েছে)।
 
-17. **কোনটি শুদ্ধ?** *[BPSC AP/AME 29-10-2026]*  
+17. **কোনটি শুদ্ধ?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) উপরোক্ত  
     খ) দূরবস্থা  
     গ) দুরাবস্থা  
@@ -1496,7 +1496,7 @@
    answer: b — জোড়া  
    explanation: দ্বন্দ্ব শব্দের অর্থ জোড়া বা যুগল; এ সমাসে উভয় পদের অর্থই সমান প্রাধান্য পায়।
 
-16. **‘ভ্রমর কালো’ কোন সমাস?** *[BPSC AP/AME 29-10-2026]*  
+16. **‘ভ্রমর কালো’ কোন সমাস?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) উপমান কর্মধারয়  
     খ) সাধারণ কর্মধারয়  
     গ) উপমিত কর্মধারয়  
@@ -1581,7 +1581,7 @@
    answer: ঘ — পিতৃ + আলয়  
    explanation: পিতৃ + আলয় = পিতালয়; ঋ-কারের পরে স্বর এলে 'র' ফলা হয়ে সন্ধি হয়।
 
-9. **‘সন্ধি’ ব্যাকরণের কোন অংশে আলোচিত হয়?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 132 (ET: N/A)]*  
+9. **‘সন্ধি’ ব্যাকরণের কোন অংশে আলোচিত হয়?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
    a) ধ্বনিতত্ত্ব  
    b) অর্থতত্ত্ব  
    c) বাক্যতত্ত্ব  
@@ -1590,7 +1590,7 @@
    answer: a — ধ্বনিতত্ত্ব  
    explanation: সন্ধিতে দুই ধ্বনির মিলন ঘটে, তাই এটি ধ্বনিতত্ত্বের আলোচ্য বিষয়।
 
-10. **সঠিক সন্ধি বিচ্ছেদ কোনটি?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 132 (ET: N/A)]*  
+10. **সঠিক সন্ধি বিচ্ছেদ কোনটি?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
    a) বন + পতি = বনস্পতি  
    b) অহঃ + রহ = অহরহ  
    c) সং + সার = সংসার  
@@ -1698,7 +1698,7 @@
    answer: ঘ — সম্প্রদানে সপ্তমী  
    explanation: স্বাধীনতা দাসকে দান করা হচ্ছে, অর্থাৎ যাকে দেওয়া হয় সে সম্প্রদান কারক; 'এ' সপ্তমী বিভক্তি।
 
-8. **বিভক্তিহীন নাম শব্দকে কী বলে?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 132 (ET: N/A)]*  
+8. **বিভক্তিহীন নাম শব্দকে কী বলে?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
    a) প্রকৃতি  
    b) উপধা  
    c) ধাতু  
@@ -2318,7 +2318,7 @@
    answer: গ — বেদের মেয়ে  
    explanation: 'বেদের মেয়ে' জসীমউদ্‌দীনের নাটক; রাখালী ও মাটির কান্না তাঁর কাব্যগ্রন্থ এবং বোবা কাহিনী উপন্যাস।
 
-67. **‘রক্তাক্ত প্রান্তর’ নাটকের পটভূমি–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 132 (ET: N/A)]*  
+67. **‘রক্তাক্ত প্রান্তর’ নাটকের পটভূমি–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
    a) পলাশীর যুদ্ধ  
    b) ভাষা আন্দোলন  
    c) পানিপথের যুদ্ধ  
@@ -2327,7 +2327,7 @@
    answer: c — পানিপথের যুদ্ধ  
    explanation: 'রক্তাক্ত প্রান্তর' নাটকের পটভূমি ১৭৬১ সালের পানিপথের তৃতীয় যুদ্ধ।
 
-68. **বাংলাদেশের নাটকে ‘কথানাট্যের’ পথিকৃৎ–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 132 (ET: N/A)]*  
+68. **বাংলাদেশের নাটকে ‘কথানাট্যের’ পথিকৃৎ–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
    a) সেলিম আল দীন  
    b) সৈয়দ শামসুল হক  
    c) আব্দুল্লাহ আল মামুন  
@@ -2336,7 +2336,7 @@
    answer: a — সেলিম আল দীন  
    explanation: সেলিম আল দীন বাংলা নাটকে কথানাট্য ও দ্বৈতাদ্বৈতবাদী আঙ্গিকের প্রবর্তক।
 
-69. **‘তুমি আসবে বলে হে স্বাধীনতা’- কার রচনা?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 132 (ET: N/A)]*  
+69. **‘তুমি আসবে বলে হে স্বাধীনতা’- কার রচনা?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
    a) আবু জাফর ওবায়দুল্লাহ  
    b) আল মাহমুদ  
    c) শামসুর রাহমান  
@@ -2345,7 +2345,7 @@
    answer: c — শামসুর রাহমান  
    explanation: পঙ্‌ক্তিটি শামসুর রাহমানের 'তোমাকে পাওয়ার জন্যে, হে স্বাধীনতা' কবিতার।
 
-70. **চর্যাপদে কোন পদকর্তার রচনা সর্বাধিক?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 132 (ET: N/A)]*  
+70. **চর্যাপদে কোন পদকর্তার রচনা সর্বাধিক?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
    a) লুই পা  
    b) ভুসুক পা  
    c) কাহ্ন পা  
@@ -2759,7 +2759,7 @@
    answer: খ — ময়মনসিংহ  
    explanation: পালাগান বৃহত্তর ময়মনসিংহ অঞ্চলের লোকসংস্কৃতির এক সমৃদ্ধ ধারা; ড. দীনেশচন্দ্র সেন কর্তৃক সংগৃহীত ও কলকাতা বিশ্ববিদ্যালয় থেকে প্রকাশিত কালজয়ী 'মৈমনসিংহ গীতিকা'র মহুয়া, মলুয়া ও চন্দ্রাবতী পালা এর উজ্জ্বলতম নিদর্শন।
 
-116. **‘আম আঁটির ভেঁপু’ রচনাটি কোন উপন্যাসের সঙ্গে সম্পর্কিত?** *[BPSC AP/AME 29-10-2026]*  
+116. **‘আম আঁটির ভেঁপু’ রচনাটি কোন উপন্যাসের সঙ্গে সম্পর্কিত?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) কপালকুণ্ডলা  
     খ) পথের পাঁচালী  
     গ) পুতুলনাচের ইতিকথা  
@@ -2768,7 +2768,7 @@
     answer: খ — পথের পাঁচালী  
     explanation: ‘আম আঁটির ভেঁপু’ বিভূতিভূষণ বন্দ্যোপাধ্যায় রচিত বিখ্যাত উপন্যাস ‘পথের পাঁচালী’-র একটি অংশ/অধ্যায়, যা পরবর্তীতে কিশোর সংস্করণ হিসেবে প্রকাশিত হয়।
 
-117. **‘রবল’ কার ছদ্মনাম?** *[BPSC AP/AME 29-10-2026]*  
+117. **‘রবল’ কার ছদ্মনাম?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) বিহারীলাল চক্রবর্তী  
     খ) রবীন্দ্রনাথ ঠাকুর  
     গ) সৈয়দ মুজতবা আলী  
@@ -2777,7 +2777,7 @@
     answer: ঘ — প্রমথ চৌধুরী  
     explanation: ‘বীরবল’ হলো প্রমথ চৌধুরীর ছদ্মনাম (প্রশ্নে মুদ্রণজনিত ত্রুটিতে ‘রবল’ লেখা হয়েছে)।
 
-118. **‘বঙ্গবাণী’ কবিতার রচয়িতা--** *[BPSC AP/AME 29-10-2026]*  
+118. **‘বঙ্গবাণী’ কবিতার রচয়িতা--** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) আব্দুল হাকিম  
     খ) মাইকেল মধুসূদন দত্ত  
     গ) কাজী নজরুল ইসলাম  
@@ -2786,7 +2786,7 @@
     answer: ক — আব্দুল হাকিম  
     explanation: ‘বঙ্গবাণী’ কবিতার রচয়িতা মধ্যযুগের কবি `আব্দুল হাকিম` (তাঁর ‘নূরনামা’ কাব্যগ্রন্থের অন্তর্গত)।
 
-119. **মুক্তিযুদ্ধভিত্তিক উপন্যাস কোনটি?** *[BPSC AP/AME 29-10-2026]*  
+119. **মুক্তিযুদ্ধভিত্তিক উপন্যাস কোনটি?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) আরেক ফাগুন  
     খ) রাইফেল রোটি আওরাত  
     গ) শায়বনামা  
@@ -2795,7 +2795,7 @@
     answer: খ — রাইফেল রোটি আওরাত  
     explanation: ‘রাইফেল রোটি আওরাত’ হলো আনোয়ার পাশা রচিত বাংলা সাহিত্যের প্রথম মুক্তিযুদ্ধভিত্তিক উপন্যাস। ‘আরেক ফাগুন’ ভাষা আন্দোলনভিত্তিক এবং ‘ক্রীতদাসের হাসি’ একটি রূপক উপন্যাস।
 
-120. **‘বর্ণপরিচয়’-এর রচয়িতা কে?** *[BPSC AP/AME 29-10-2026]*  
+120. **‘বর্ণপরিচয়’-এর রচয়িতা কে?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) বঙ্কিমচন্দ্র চট্টোপাধ্যায়  
     খ) রামমোহন রায়  
     গ) ঈশ্বরচন্দ্র বিদ্যাসাগর  
@@ -2804,7 +2804,7 @@
     answer: গ — ঈশ্বরচন্দ্র বিদ্যাসাগর  
     explanation: ‘বর্ণপরিচয়’ গ্রন্থের রচয়িতা `ঈশ্বরচন্দ্র বিদ্যাসাগর` (১৮৫৫ সালে প্রকাশিত)।
 
-121. **‘শ্রীকৃষ্ণকীর্তন’ আবিষ্কৃত হয় কত সালে?** *[BPSC AP/AME 29-10-2026]*  
+121. **‘শ্রীকৃষ্ণকীর্তন’ আবিষ্কৃত হয় কত সালে?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) ১৯০৫ সালে  
     খ) ১৯০৭ সালে  
     গ) ১৯০৯ সালে  
@@ -2813,7 +2813,7 @@
     answer: গ — ১৯০৯ সালে  
     explanation: বড়ু চণ্ডীদাস রচিত ‘শ্রীকৃষ্ণকীর্তন’ কাব্যটি বসন্তরঞ্জন রায় বিদ্বদ্বল্লভ ১৯০৯ সালে (১৩১৬ বঙ্গাব্দে) বাঁকুড়া জেলার কাঁকিল্যা গ্রাম থেকে আবিষ্কার করেন।
 
-122. **বাংলা গদ্যের বিকাশে কোন প্রতিষ্ঠানটির ভূমিকা রয়েছে?** *[BPSC AP/AME 29-10-2026]*  
+122. **বাংলা গদ্যের বিকাশে কোন প্রতিষ্ঠানটির ভূমিকা রয়েছে?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) হিন্দু কলেজ  
     খ) সংস্কৃত কলেজ  
     গ) ফোর্ট উইলিয়াম কলেজ  
@@ -2822,7 +2822,7 @@
     answer: গ — ফোর্ট উইলিয়াম কলেজ  
     explanation: বাংলা গদ্যের বিকাশ ও আধুনিক বাংলা গদ্য সাহিত্যের সূচনায় `ফোর্ট উইলিয়াম কলেজ` (১৮০০ সালে প্রতিষ্ঠিত) অগ্রণী ভূমিকা পালন করে।
 
-123. **শরৎচন্দ্র চট্টোপাধ্যায়ের কোন উপন্যাসটি ব্রিটিশ সরকার কর্তৃক বাজেয়াপ্ত হয়েছিল?** *[BPSC AP/AME 29-10-2026]*  
+123. **শরৎচন্দ্র চট্টোপাধ্যায়ের কোন উপন্যাসটি ব্রিটিশ সরকার কর্তৃক বাজেয়াপ্ত হয়েছিল?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) দেবদাস  
     খ) পথের দাবী  
     গ) চরিত্রহীন  
@@ -2831,7 +2831,7 @@
     answer: খ — পথের দাবী  
     explanation: শরৎচন্দ্র চট্টোপাধ্যায়ের রাজনৈতিক উপন্যাস `পথের দাবী` (১৯২৬) ব্রিটিশ সরকার কর্তৃক নিষিদ্ধ/বাজেয়াপ্ত হয়েছিল।
 
-124. **কোনটি বেগম রোকেয়া সাখাওয়াত হোসেনের রচনা?** *[BPSC AP/AME 29-10-2026]*  
+124. **কোনটি বেগম রোকেয়া সাখাওয়াত হোসেনের রচনা?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) নারী  
     খ) অবরোধবাসিনী  
     গ) সংস্কৃতি-কথা  
@@ -2840,7 +2840,7 @@
     answer: খ — অবরোধবাসিনী  
     explanation: `অবরোধবাসিনী` (১৯৩১) বেগম রোকেয়া সাখাওয়াত হোসেন রচিত একটি বিখ্যাত গদ্যগ্রন্থ।
 
-125. **মধ্যযুগের শেষ কবির নাম কী?** *[BPSC AP/AME 29-10-2026]*  
+125. **মধ্যযুগের শেষ কবির নাম কী?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) ভারতচন্দ্র রায় গুণাকর  
     খ) শাহ মুহাম্মদ সগীর  
     গ) চণ্ডীদাস  
@@ -2849,7 +2849,7 @@
     answer: ক — ভারতচন্দ্র রায় গুণাকর  
     explanation: বাংলা সাহিত্যের মধ্যযুগের শেষ ও শ্রেষ্ঠ কবি বলা হয় `ভারতচন্দ্র রায় গুণাকর`-কে (১৭১২–১৭৬০)।
 
-126. **‘ডাকঘর’ কোন ধরনের রচনা?** *[BPSC AP/AME 29-10-2026]*  
+126. **‘ডাকঘর’ কোন ধরনের রচনা?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) গল্প  
     খ) উপন্যাস  
     গ) নাটক  
@@ -3035,7 +3035,7 @@
    answer: খ — সাধারণ ও সহজলভ্য বিষয়  
    explanation: বাংলা ভাষা ও প্রয়োগরীতিতে 'ডালভাত' কথাটি অতি সহজসাধ্য, সুলভ ও সাধারণ বিষয় অর্থে রূপকভাবে ব্যবহৃত হয় (যেমন: জটিল সমস্যার সমাধান কারো নিকট 'ডালভাত' মনে হওয়া)।
 
-16. **‘আমড়া কাঠের ঢেঁকি’ বাগধারাটির অর্থ কী?** *[BPSC AP/AME 29-10-2026]*  
+16. **‘আমড়া কাঠের ঢেঁকি’ বাগধারাটির অর্থ কী?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) ভদ্রুড  
     খ) অপদার্থ  
     গ) দুর্লভ বস্তু  
@@ -3044,7 +3044,7 @@
     answer: খ — অপদার্থ  
     explanation: ‘আমড়া কাঠের ঢেঁকি’ বাগধারাটির অর্থ হলো অপদার্থ বা অকেজো ব্যক্তি।
 
-17. **‘নদীর পাড়ের গাছ’ প্রবাদটির অর্থ কী?** *[BPSC AP/AME 29-10-2026]*  
+17. **‘নদীর পাড়ের গাছ’ প্রবাদটির অর্থ কী?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) বিপদজনক  
     খ) ক্ষুদ্র  
     গ) অনিশ্চিত অস্তিত্ব  
@@ -3115,7 +3115,7 @@
    answer: c — সমক্ষ  
    explanation: অক্ষির অভিমুখে অর্থাৎ চোখের সামনে হলে তাকে 'সমক্ষ' বলে।
 
-6. **‘যা নিবারণ করা যায় না’-এক কথায় কী বলে?** *[BPSC AP/AME 29-10-2026]*  
+6. **‘যা নিবারণ করা যায় না’-এক কথায় কী বলে?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) দুর্নিবার  
     খ) অনিবার্য  
     গ) দুর্লভ  

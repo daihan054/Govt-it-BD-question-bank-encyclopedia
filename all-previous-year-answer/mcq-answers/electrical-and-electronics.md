@@ -193,7 +193,7 @@
    answer: b — Decrease  
    explanation: Ns = 120f/P, so more poles at fixed frequency means lower synchronous speed.
 
-21. **Which device converts mechanical energy into electrical energy?** *[Sonali, Janata and RAKUB AE (IT)/ AHME/ AME 2020 compact it 175 (ET: N/A)]*  
+21. **Which device converts mechanical energy into electrical energy?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 175 (ET: N/A)]*  
    a) Solar cell  
    b) Motor  
    c) Generator  
@@ -220,7 +220,7 @@
    answer: d — Voltage and Current  
    explanation: A transformer steps voltage up or down and the current changes inversely, while the frequency stays the same.
 
-24. **In 3-phase system, phase difference between two consecutive phases is:** *[BPSC AP/AME 29-10-2026]*  
+24. **In 3-phase system, phase difference between two consecutive phases is:** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) 60^{\circ}  
     খ) 90^{\circ}  
     গ) 120^{\circ}  
@@ -345,7 +345,7 @@
    answer: a — Large input impedance  
    explanation: An ideal op-amp has infinite input impedance, zero output impedance and infinite open-loop gain.
 
-15. **With zero volts on both inputs, what is the ideal output of an Operational Amplifier?** *[Sonali, Janata and RAKUB AE (IT)/ AHME/ AME 2020 compact it 174 (ET: N/A)]*  
+15. **With zero volts on both inputs, what is the ideal output of an Operational Amplifier?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 174 (ET: N/A)]*  
    a) Equal to Zero  
    b) Same as positive input voltage  
    c) None of the above  
@@ -546,7 +546,7 @@
    answer: b — 4531 w  
    explanation: P = VI cos φ = 200 × 25 × cos25° = 5000 × 0.9063 ≈ 4531 W.
 
-18. **Power factor of a purely resistive circuit is:** *[BPSC AP/AME 29-10-2026]*  
+18. **Power factor of a purely resistive circuit is:** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) 0  
     খ) 0.5  
     গ) 1  
@@ -555,7 +555,7 @@
     answer: গ — 1  
     explanation: বিশুদ্ধ রেজিস্টিভ (purely resistive) সার্কিটে ভোল্টেজ ও কারেন্ট একই ফেজে থাকে ($\theta = 0^\circ$), তাই Power Factor $= \cos(0^\circ) = 1$।
 
-19. **An electrical circuit consists of a resistor R Ohm, inductor H Henry and capacitor C Farad which are connected in series. A voltage with frequency f is applied. Which relation is true during resonance?** *[BPSC AP/AME 29-10-2026]*  
+19. **An electrical circuit consists of a resistor R Ohm, inductor H Henry and capacitor C Farad which are connected in series. A voltage with frequency f is applied. Which relation is true during resonance?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) f^2 = \frac{1}{4\pi LC}  
     খ) f^2 = \frac{1}{2\pi LC}  
     গ) f = \frac{1}{\sqrt{LC}}  
@@ -564,7 +564,7 @@
     answer: ঘ — f = \frac{1}{2\pi\sqrt{LC}}  
     explanation: সিরিজ RLC সার্কিটে resonance-এর সময় inductive reactance এবং capacitive reactance সমান হয় ($2\pi f L = \frac{1}{2\pi f C}$), যেখান থেকে resonant frequency $f = \frac{1}{2\pi\sqrt{LC}}$ পাওয়া যায়।
 
-20. **If voltage across a 10\Omega resistor is 20V, its current and power are:** *[BPSC AP/AME 29-10-2026]*  
+20. **If voltage across a 10\Omega resistor is 20V, its current and power are:** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) 1A, 1W  
     খ) 2A, 40W  
     গ) 0.5A, 10W  
@@ -766,7 +766,7 @@
    answer: c — Diamagnetic  
    explanation: Diamagnetic materials weakly oppose an applied field, so their relative permeability is slightly below 1.
 
-11. **Which element stores electrical energy in an electric field?** *[BPSC AP/AME 29-10-2026]*  
+11. **Which element stores electrical energy in an electric field?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) inductor  
     খ) capacitor  
     গ) transformer  
@@ -775,7 +775,7 @@
     answer: খ — capacitor  
     explanation: Capacitor বৈদ্যুতিক ক্ষেত্রের (electric field) মাধ্যমে তড়িৎ শক্তি সঞ্চয় করে ($E = \frac{1}{2}CV^2$)। Inductor চৌম্বক ক্ষেত্রে (magnetic field) শক্তি সঞ্চয় করে।
 
-12. **Which one is a passive electronic component?** *[BPSC AP/AME 29-10-2026]*  
+12. **Which one is a passive electronic component?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) Transistor  
     খ) Operational Amplifier  
     গ) Resistor  
@@ -1122,7 +1122,7 @@
    answer: b — Rectifier  
    explanation: A rectifier converts AC into DC; a transformer only changes voltage level and an inverter does the opposite conversion.
 
-5. **The device used for AC to DC conversion is:** *[BPSC AP/AME 29-10-2026]*  
+5. **The device used for AC to DC conversion is:** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) Inverter  
     খ) Oscillator  
     গ) Rectifier  

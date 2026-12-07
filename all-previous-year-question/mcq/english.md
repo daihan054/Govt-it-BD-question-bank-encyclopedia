@@ -132,7 +132,7 @@
    (গ) by  
    (ঘ) into
 
-20. **I differ ____ you ____ this question.** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 133 (ET: N/A)]*  
+20. **I differ ____ you ____ this question.** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
    a) against, about  
    b) from, on  
    c) to, for  
@@ -204,25 +204,25 @@
    গ. contrary to  
    ঘ. independent of
 
-29. **Richard called ________ the bank to deposit a cheque.** *[BPSC AP/AME 29-10-2026]*  
+29. **Richard called ________ the bank to deposit a cheque.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) in  
    খ) on  
    গ) at  
    ঘ) up
 
-30. **He is good ________ chess.** *[BPSC AP/AME 29-10-2026]*  
+30. **He is good ________ chess.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) in  
    খ) at  
    গ) on  
    ঘ) with
 
-31. **My parents always stand ________ my decision.** *[BPSC AP/AME 29-10-2026]*  
+31. **My parents always stand ________ my decision.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) with  
    খ) at  
    গ) along  
    ঘ) by
 
-32. **Fatia dreams ________ running her own business.** *[BPSC AP/AME 29-10-2026]*  
+32. **Fatia dreams ________ running her own business.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) to  
    খ) of  
    গ) by  
@@ -290,13 +290,13 @@
    (গ) Alice is taller than most other girls  
    (ঘ) Alice is taller than rest of the girls
 
-9. **The complex form of 'A rolling stone gathers no moss' is** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 132 (ET: N/A)]*  
+9. **The complex form of 'A rolling stone gathers no moss' is** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
    a) Though a stone roll, it gathers no moss  
    b) A stone what rolls gathers no moss  
    c) Since a stone is rolling it gathers no moss  
    d) A stone that rolls gathers no moss
 
-10. **Which statement is correct?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 133 (ET: N/A)]*  
+10. **Which statement is correct?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
    a) Mumbai is the seaport near to Europe  
    b) Mumbai is the seaport next to Europe  
    c) Mumbai is the seaport nearest to Europe  
@@ -386,13 +386,13 @@
    (c) what, to  
    (d) for, which
 
-25. **The proposal was too good to ________.** *[BPSC AP/AME 29-10-2026]*  
+25. **The proposal was too good to ________.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) away  
    খ) down  
    গ) in  
    ঘ) off
 
-26. **Identify the correct sentence:** *[BPSC AP/AME 29-10-2026]*  
+26. **Identify the correct sentence:** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) She prefers dancing to singing.  
    খ) She prefers dancing than singing.  
    গ) She prefers dancing than singing.  
@@ -556,31 +556,31 @@
    গ. Noticing  
    ঘ. had noticed
 
-25. **It is high time he (change) his behaviour.** *[BPSC AP/AME 29-10-2026]*  
+25. **It is high time he (change) his behaviour.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) change  
    খ) has changed  
    গ) changed  
    ঘ) did change
 
-26. **No sooner had I run the program than the system ________.** *[BPSC AP/AME 29-10-2026]*  
+26. **No sooner had I run the program than the system ________.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) had failed  
    খ) fail  
    গ) would fail  
    ঘ) failed
 
-27. **Will you mind ________ the accounts one more time?** *[BPSC AP/AME 29-10-2026]*  
+27. **Will you mind ________ the accounts one more time?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) check  
    খ) checked  
    গ) to check  
    ঘ) checking
 
-28. **I look forward to ________ from you.** *[BPSC AP/AME 29-10-2026]*  
+28. **I look forward to ________ from you.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) hearing  
    খ) heard  
    গ) hear  
    ঘ) have heard
 
-29. **The boy was so dirty that he looked as if he ________ in the mud.** *[BPSC AP/AME 29-10-2026]*  
+29. **The boy was so dirty that he looked as if he ________ in the mud.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) rolled  
    খ) has rolled  
    গ) had rolled  
@@ -673,7 +673,7 @@
    (গ) Making  
    (ঘ) Doing
 
-16. **While living in poverty, the poet had to a great deal of suffering.** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 132 (ET: N/A)]*  
+16. **While living in poverty, the poet had to a great deal of suffering.** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
    a) see through  
    b) put up with  
    c) pass by  
@@ -832,13 +832,13 @@
    (c) whether  
    (d) who
 
-20. **Depression is often hereditary. Here, the underlined word is a/an ________.** *[BPSC AP/AME 29-10-2026]*  
+20. **Depression is often hereditary. Here, the underlined word is a/an ________.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) noun  
    খ) adverb  
    গ) adjective  
    ঘ) verb
 
-21. **Karim is a rather disagreeable man. Here, the underlined word is a/an ________.** *[BPSC AP/AME 29-10-2026]*  
+21. **Karim is a rather disagreeable man. Here, the underlined word is a/an ________.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) noun  
    খ) verb  
    গ) adjective  
@@ -1046,7 +1046,7 @@
    (গ) A great job has been done by him.  
    (ঘ) A great job has been doing by him.
 
-6. **It is time to shut up the shop. (Passive)** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 133 (ET: N/A)]*  
+6. **It is time to shut up the shop. (Passive)** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
    a) It is time to the shop the be shuted up  
    b) It is time for the shop to shut up  
    c) It is time for the shop to be shut up  
@@ -1184,7 +1184,7 @@
    c. acquire  
    d. aquifer
 
-6. **Which one is not an acceptable adjective form of the word “vary”?** *[BPSC AP/AME 29-10-2026]*  
+6. **Which one is not an acceptable adjective form of the word “vary”?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) various  
    খ) variful  
    গ) variable  
@@ -1412,25 +1412,25 @@
    (গ) bulk  
    (ঘ) ratio
 
-35. **Which one word is closest in meaning to 'Franchise'?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 132 (ET: N/A)]*  
+35. **Which one word is closest in meaning to 'Franchise'?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
    a) privilege  
    b) superficial  
    c) frankness  
    d) openness
 
-36. **The people who carry a coffin at a funeral are called ________** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 132 (ET: N/A)]*  
+36. **The people who carry a coffin at a funeral are called ________** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
    a) undertakers  
    b) supporters  
    c) pallbearers  
    d) mourners
 
-37. **Which phrase contains words opposed to each other in meaning?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 133 (ET: N/A)]*  
+37. **Which phrase contains words opposed to each other in meaning?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
    a) heat and dust  
    b) reproduction and death  
    c) hopes and aspirations  
    d) emerged and advanced
 
-38. **The ________ of the forest will result in the ________ of many animal species.** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 133 (ET: N/A)]*  
+38. **The ________ of the forest will result in the ________ of many animal species.** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
    a) destruction / disappear  
    b) destruction / disappearance  
    c) destructing / disappear  
@@ -1573,25 +1573,25 @@
    গ. Provoke  
    ঘ. Disregard
 
-61. **The people who carry a coffin at a funeral are called** *[BPSC AP/AME 29-10-2026]*  
+61. **The people who carry a coffin at a funeral are called** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) mourners  
    খ) pallbearers  
    গ) grave diggers  
    ঘ) processioners
 
-62. **Which one of the following is correctly spelt?** *[BPSC AP/AME 29-10-2026]*  
+62. **Which one of the following is correctly spelt?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) Dirohea  
    খ) Diarrhoea  
    গ) Dirrohea  
    ঘ) Dirrhoea
 
-63. **The synonym of “commemorate” is ________.** *[BPSC AP/AME 29-10-2026]*  
+63. **The synonym of “commemorate” is ________.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) observe  
    খ) memorise  
    গ) forget  
    ঘ) overlook
 
-64. **A person in charge of a museum is a/an ________.** *[BPSC AP/AME 29-10-2026]*  
+64. **A person in charge of a museum is a/an ________.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) Librarian  
    খ) architect  
    গ) curator  
@@ -1764,7 +1764,7 @@
    (c) Main facilities  
    (d) Primitive man
 
-27. **“Through thick and thin” means:** *[BPSC AP/AME 29-10-2026]*  
+27. **“Through thick and thin” means:** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) by chance  
    খ) very quickly  
    গ) in all circumstances  
@@ -1884,7 +1884,7 @@
    (c) Romeo and Juliet  
    (d) None
 
-18. **“To Autumn” is written by ________.** *[BPSC AP/AME 29-10-2026]*  
+18. **“To Autumn” is written by ________.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) William Shakespeare  
    খ) William Wordsworth  
    গ) John Keats  
@@ -1966,7 +1966,7 @@
    (গ) Enciclopadia Britannica  
    (ঘ) Enciclopedia Britannica
 
-10. **Which word is spelt correctly?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 132 (ET: N/A)]*  
+10. **Which word is spelt correctly?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
    a) concensus  
    b) hierarchy  
    c) madieval  

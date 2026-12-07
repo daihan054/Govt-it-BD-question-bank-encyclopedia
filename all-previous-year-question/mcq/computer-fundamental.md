@@ -49,25 +49,25 @@
    (গ) মনিটর  
    (ঘ) জয়স্টিক
 
-6. **How can you clear CMOS password?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 127 (ET: N/A)]*  
+6. **How can you clear CMOS password?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 127 (ET: N/A)]*  
    a) Changing motherboard's jumper setting  
    b) Formatting the system  
    c) Removing BIOS battery  
    d) None of the above
 
-7. **What is the best way to protect your hard drive data?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 127 (ET: N/A)]*  
+7. **What is the best way to protect your hard drive data?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 127 (ET: N/A)]*  
    a) Regular Backup  
    b) Run a regular diagnosis  
    c) Periodically defrag it  
    d) Run scandisk at least once a week
 
-8. **Which would you do first when troubleshooting a faulty monitor?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 129 (ET: N/A)]*  
+8. **Which would you do first when troubleshooting a faulty monitor?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 129 (ET: N/A)]*  
    a) Check its connections to the computer and power source  
    b) Use a meter to check the CRT and internal circuitry for continuity  
    c) Power down the monitor, then turn it on again to see if that corrects the problem  
    d) Power down the computer, then turn it on a pain to see if that corrects the problem
 
-9. **Most PCs give a single beep on boot up to indicate that the hardware is ok. If you do not get any beep, then what will be the first thing to check?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 131 (ET: N/A)]*  
+9. **Most PCs give a single beep on boot up to indicate that the hardware is ok. If you do not get any beep, then what will be the first thing to check?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 131 (ET: N/A)]*  
    a) System board  
    b) RAM  
    c) Power supply  
@@ -103,7 +103,7 @@
    (গ) VDU  
    (ঘ) CCTV
 
-15. **Which one is wrong statement for BIOS of a computer?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 181 (ET: N/A)], [Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 130 (ET: N/A)]*  
+15. **Which one is wrong statement for BIOS of a computer?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 181 (ET: N/A)], [Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 130 (ET: N/A)]*  
    a) Connect microprocessor and I/O  
    b) Manages data flow  
    c) Loads the operating system  
@@ -299,13 +299,13 @@
    (c) Instruction cache  
    (d) Instruction Register
 
-48. **Which one is an example of primary memory?** *[BPSC AP/AME 29-10-2026]*  
+48. **Which one is an example of primary memory?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) HDD  
    খ) SSD  
    গ) RAM  
    ঘ) DVD
 
-49. **What type of memory is RAM?** *[BPSC AP/AME 29-10-2026]*  
+49. **What type of memory is RAM?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) Permanent  
    খ) External  
    গ) Volatile  
@@ -562,7 +562,7 @@ int main ()\{
    c. Yahoo  
    d. Bing
 
-10. **Which one is the text based web browser?** *[Sonali, Janata and RAKUB AE (IT)/ AHME/ AME 2020 compact it 177 (ET: N/A)]*  
+10. **Which one is the text based web browser?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 177 (ET: N/A)]*  
    a) Chrome  
    b) Lynx  
    c) Safari  
@@ -1155,7 +1155,7 @@ int main ()\{
    c. Entire document  
    d. A word
 
-5. **Which shortcut key is used for creating a new folder in Windows OS?** *[BPSC AP/AME 29-10-2026]*  
+5. **Which shortcut key is used for creating a new folder in Windows OS?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) Ctrl+N  
    খ) Ctrl+Shift+N  
    গ) Alt+N  

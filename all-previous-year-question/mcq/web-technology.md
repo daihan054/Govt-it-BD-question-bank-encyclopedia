@@ -34,7 +34,7 @@
 3. **What is the popular way to linking many documents?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
    **Ans:** hyperlink
 
-4. **URL stands for–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 130 (ET: N/A)]*  
+4. **URL stands for–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 130 (ET: N/A)]*  
    a) Universal Resource Locator  
    b) Uniform Resource Locator  
    c) Unique Resource Locator  
@@ -111,7 +111,7 @@
    c. XML was designed for portable phone  
    d. XML is simpler to learn than html
 
-16. **Which one of the following is the full form of URL?** *[BPSC AP/AME 29-10-2026]*  
+16. **Which one of the following is the full form of URL?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) Uniform Resource Locator  
    খ) Uniform Resource Link  
    গ) Uniform Reference Link  

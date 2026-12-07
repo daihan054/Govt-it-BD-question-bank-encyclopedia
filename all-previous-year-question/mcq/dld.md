@@ -110,7 +110,7 @@
    (ঘ) \text{byte} > \text{TB} > \text{GB} > \text{KB}  
    **Ans: খ**
 
-15. **Suppose you have an 8-bit binary number N. Which of the following operations does not change its lower 4 bits?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 131 (ET: N/A)]*  
+15. **Suppose you have an 8-bit binary number N. Which of the following operations does not change its lower 4 bits?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 131 (ET: N/A)]*  
    a) An exclusive logical sum of N with 0Fh  
    b) A negative logical product of N with 0Fh  
    c) A logical product of N with 0Fh  
@@ -119,7 +119,7 @@
    *Order (OrderNumber, OrderDate, Promised Date)*  
    *Orderline (OrderNumber, ProductID, QuantityOrdered)*  
    *Product (Product ID Description, Price)*  
-   What types of relationship exists in the following Order line table? *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 132 (ET: N/A)]*  
+   What types of relationship exists in the following Order line table? *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
    a) One to One  
    b) One to Many  
    c) Many to Many  
@@ -305,7 +305,7 @@
    C) 0101  
    D) 1001
 
-46. **What is the binary equivalent for decimal 10?** *[BPSC AP/AME 29-10-2026]*  
+46. **What is the binary equivalent for decimal 10?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) 1000  
    খ) 1000  
    গ) 1010  
@@ -571,7 +571,7 @@
 
 ## Boolean Algebra & Simplification (43)
 
-1. **The simplified form of the Boolean expression (A+B+AB) (A+C) is–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 131 (ET: N/A)]*  
+1. **The simplified form of the Boolean expression (A+B+AB) (A+C) is–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 131 (ET: N/A)]*  
    a) A + B + C  
    b) AB + BC  
    c) A+BC  
@@ -913,13 +913,13 @@
    গ. OR  
    ঘ. NOR
 
-7. **A technician testing a logic circuit sees that the output of a particular INVERTER is stuck LOW while its input is pulsing. Which one of the following is the possible reason for this faulty operation?** *[Sonali, Janata and RAKUB AE (IT)/ AHME/ AME 2020 compact it 174 (ET: N/A)]*  
+7. **A technician testing a logic circuit sees that the output of a particular INVERTER is stuck LOW while its input is pulsing. Which one of the following is the possible reason for this faulty operation?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 174 (ET: N/A)]*  
    a) The output of the INVERTER is internally grounded  
    b) The output of the INERTER is externally grounded  
    c) The input being driven by output of the INVERTER is internally grounded  
    d) All of the above
 
-8. **\overline{A}\overline{B}\overline{C}(\overline{A} + \overline{B} + \overline{C}) Which is the simplified form of this?** *[Sonali, Janata and RAKUB AE (IT)/ AHME/ AME 2020 compact it 177 (ET: N/A)]*  
+8. **\overline{A}\overline{B}\overline{C}(\overline{A} + \overline{B} + \overline{C}) Which is the simplified form of this?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 177 (ET: N/A)]*  
    a) \bar{A} + \bar{B} + \bar{C}  
    b) \bar{A}\bar{B}\bar{C}  
    c) \overline{ABC}  
@@ -1126,7 +1126,7 @@
    (c) Multiplexer  
    (d) Encoder
 
-3. **How much data a flip flop can store?** *[Sonali, Janata and RAKUB AE (IT)/ AHME/ AME 2020 compact it 177 (ET: N/A)]*  
+3. **How much data a flip flop can store?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 177 (ET: N/A)]*  
    a) 4-bit data  
    b) 1-bit data  
    c) 3-bit data  

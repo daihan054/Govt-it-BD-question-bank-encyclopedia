@@ -68,7 +68,7 @@
    answer: খ — Heap sort  
    explanation: Heap sort হলো আদর্শ in-place sorting algorithm যা O(1) extra space-এ কাজ করে — এটি মূল array-র মধ্যেই Max-Heap বা Min-Heap তৈরি করে এবং একে একে বড় element সরিয়ে sort করে, কোনো বাড়তি array দরকার হয় না। একই সাথে এর Time Complexity সব ক্ষেত্রে O(n log n) যা বড় dataset-এর জন্য দক্ষ। Merge sort-এ O(n) extra space লাগে (আলাদা auxiliary array), Bubble sort O(n²) হওয়ায় large data-র জন্য অদক্ষ, আর Bogo sort random shuffle করে তাই এটি প্র্যাক্টিক্যাল নয়। তাই "কম memory + বড় data" = Heap sort।
 
-6. **Which is correct characteristic of Selection Sort?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 129 (ET: N/A)]*  
+6. **Which is correct characteristic of Selection Sort?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 129 (ET: N/A)]*  
    a) Time complexity O(n)  
    b) Not Comparison-based sorting algorithm  
    c) Time complexity O(n²)  
@@ -77,7 +77,7 @@
    answer: c — Time complexity O(n²)  
    explanation: Selection sort-এর Time Complexity হলো O(n²) সব ক্ষেত্রে (Best, Average ও Worst case), কারণ n টি element sort করতে এটি n-1 pass নেয় এবং প্রতিটি pass-এ unsorted অংশের সব elements স্ক্যান করে minimum খোঁজে। মোট comparison সংখ্যা = (n-1) + (n-2) + ... + 1 = n(n-1)/2 = O(n²)। এটি একটি comparison-based (দুটি element তুলনা করে কাজ করে), in-place (extra memory O(1)) এবং unstable (সমান element-এর relative order পরিবর্তন হতে পারে) sorting algorithm। Selection sort-এর বিশেষত্ব হলো swap সংখ্যা মাত্র O(n) — প্রতিটি pass-এ সর্বোচ্চ ১টি swap।
 
-7. **Which is correct for Merge sort–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 130 (ET: N/A)]*  
+7. **Which is correct for Merge sort–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 130 (ET: N/A)]*  
    a) Time complexity, O(n²)  
    b) Time complexity, O (n log n)  
    c) Time complexity, O (log n)  
@@ -544,7 +544,7 @@
    answer: ঘ — Directed Acyclic graph  
    explanation: Topological Sort হলো Directed Acyclic Graph (DAG)-এর vertices-এর একটি linear ordering যেখানে প্রতিটি directed edge (u, v)-এ u সবসময় v-এর আগে আসে। এটি শুধুমাত্র DAG-এ সম্ভব কারণ: (১) Directed থাকা দরকার — কোন দিকে যাবে তা নির্দিষ্ট থাকতে হবে, (২) Acyclic থাকা দরকার — cycle থাকলে কোনটিকে আগে রাখব তা নির্ধারণ করা অসম্ভব। Application: task scheduling, course prerequisite, build system, compilation order। DFS-এ back edge না পেলে graph DAG এবং topological sort সম্ভব। Kahn's algorithm বা DFS উভয়দিয়েই করা যায়।
 
-4. **Suppose you have a complete undirected graph with 4 nodes. What is the maximum number of Minimum Spanning Tree (MST) you can form?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 129 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 180 (ET: N/A)]*  
+4. **Suppose you have a complete undirected graph with 4 nodes. What is the maximum number of Minimum Spanning Tree (MST) you can form?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 129 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 180 (ET: N/A)]*  
    a) 4  
    b) 8  
    c) 16  
@@ -591,7 +591,7 @@
    answer: c — Both P and Q  
    explanation: এটি Graph Theory-র Handshaking Lemma: একটি undirected graph-এ প্রতিটি edge দুটি vertex-এর degree-এ অবদান রাখে, তাই সব vertices-এর degree-এর যোগফল = 2 × (edge সংখ্যা) — সবসময় even (P: Q সত্য)। যেহেতু sum even, তাই odd-degree vertices-এর সংখ্যাও অবশ্যই even হতে হবে (even সংখ্যক odd numbers যোগ করলেই even হয়) — তাই P সত্য। Application: কোনো graph-এ odd-degree vertex-এর সংখ্যা কখনও odd হবে না — এটি যেকোনো graph problem verify করতে ব্যবহৃত হয়।
 
-9. **Which of the following techniques/algorithms cannot be used to detect cycles in an undirected and unweighted graph?** *[Sonali, Janata and RAKUB AE (IT)/ AHME/ AME 2020 compact it 179 (ET: N/A)]*  
+9. **Which of the following techniques/algorithms cannot be used to detect cycles in an undirected and unweighted graph?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 179 (ET: N/A)]*  
    a) Disjoint Set Data Structure  
    b) Breadth First Search  
    c) Depth First Search  
@@ -1312,7 +1312,7 @@
    answer: c — O(n²)  
    explanation: এই প্রশ্নের wording non-standard — sorting আসলে P class-এর (polynomial time-এ solve হয়)। Exam key অনুযায়ী উত্তর O(n²)। Complexity class সম্পর্কে মূল ধারণা: P = polynomial time-এ solve করা যায় এমন problems (easy), NP = polynomial time-এ verify করা যায় কিন্তু solve করা সহজ নাও হতে পারে, NP-Complete = সব NP problems এতে reduce হয় (TSP, 3-SAT, Graph Coloring), NP-Hard = NP-Complete-এর মতো কঠিন বা বেশি। Sorting (Bubble, Merge, Quick) সব P class — সহজে polynomial time-এ solve হয়।
 
-2. **The Θ notation in asymptotic evaluation represents—** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 129 (ET: N/A)]*  
+2. **The Θ notation in asymptotic evaluation represents—** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 129 (ET: N/A)]*  
    a) Best case  
    b) Base case  
    c) Average case  
@@ -1339,7 +1339,7 @@
    answer: C — Time and space  
    explanation: Algorithm-এর efficiency দুটি মূল dimension দিয়ে পরিমাপ করা হয়: (১) Time Complexity — algorithm কতটুকু সময় নেয়, input size n-এর function হিসেবে express করা হয় Big-O notation-এ (যেমন O(n log n), O(n²)); (২) Space Complexity — algorithm কতটুকু memory ব্যবহার করে, auxiliary space সহ। এই দুটি প্রায়শই trade-off — বেশি memory ব্যবহার করলে সময় কমানো যায় (Dynamic Programming memoization) অথবা বেশি সময় নিয়ে memory বাঁচানো যায় (in-place algorithms)। "Processor" processing unit, "capacity" storage term — এরা algorithm efficiency measurement term নয়।
 
-5. **What is the time complexity of binary search?** *[BPSC AP/AME 29-10-2026]*  
+5. **What is the time complexity of binary search?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) O(n)  
     খ) O(n^2)  
     গ) O(\log n)  
@@ -1668,7 +1668,7 @@
    answer: গ — Depth First Search  
    explanation: DFS (Depth First Search) BFS-এর চেয়ে কম memory ব্যবহার করে কারণ DFS শুধু current path (root থেকে current node পর্যন্ত) stack-এ রাখে — এর Space Complexity O(d) যেখানে d হলো graph-এর depth বা height। BFS-এ পুরো current level-এর সব nodes queue-এ রাখতে হয় — wide graph-এ এটি exponentially বড় হয়ে O(w) space নেয় যেখানে w হলো সর্বোচ্চ width। উদাহরণ: binary tree-তে DFS স্ট্যাকে সর্বোচ্চ O(h) nodes থাকে কিন্তু BFS-এ leaf level-এ n/2 nodes queue-এ থাকতে পারে। তাই "less memory = DFS"।
 
-6. **Which searching algorithm can take O (1) time to find a data from a list?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 127 (ET: N/A)]*  
+6. **Which searching algorithm can take O (1) time to find a data from a list?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 127 (ET: N/A)]*  
    a) Tree search  
    b) Linear Search  
    c) Binary Search  
@@ -1677,7 +1677,7 @@
    answer: d — Hashing  
    explanation: Hashing একমাত্র searching technique যা Average case-এ O(1) সময়ে data খুঁজে পায়। Hash function ইনপুট key-কে directly একটি array index-এ map করে — কোনো comparison বা traversal ছাড়াই সরাসরি সেই slot-এ যাওয়া যায়। উদাহরণ: dictionary বা Python-এর dict, Hash table। Collision (দুটি key একই slot-এ) হলে worst case O(n) হতে পারে কিন্তু average case O(1)। Linear search O(n), Binary search O(log n), Tree search O(log n) — কেউই O(1) দিতে পারে না। মনে রাখুন: "O(1) search = Hashing"।
 
-7. **In binary search, what is the average number of comparison required for search an element in a list if the number of elements is n–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 127 (ET: N/A)]*  
+7. **In binary search, what is the average number of comparison required for search an element in a list if the number of elements is n–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 127 (ET: N/A)]*  
    a) 2/n  
    b) n  
    c) log2n  
@@ -1785,7 +1785,7 @@
     answer: b — Binary search  
     explanation: Sorted array-এ সবচেয়ে দ্রুত search algorithm হলো Binary search — O(log n) complexity। Sorted থাকলে Binary search তার sorted structure exploit করে প্রতিটি comparison-এ অর্ধেক data বাদ দিতে পারে, যা Linear search O(n)-এর চেয়ে অনেক দ্রুত। "Quick search" এবং "Selection search" সুনির্দিষ্ট standard searching algorithm নয়। Hashing O(1) দেয় কিন্তু সেটি এই অপশনে নেই। মনে রাখুন: "Sorted array + search = Binary search সবচেয়ে দ্রুত"।
 
-19. **Which searching algorithm requires sorted data?** *[BPSC AP/AME 29-10-2026]*  
+19. **Which searching algorithm requires sorted data?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) Linear  
     খ) Binary  
     গ) Sequential  
@@ -1794,7 +1794,7 @@
     answer: খ — Binary  
     explanation: `Binary Search` অ্যালগরিদম কাজ করার জন্য ডেটা অবশ্যই আগে থেকে sorted (সাজানো) থাকতে হয়। Linear বা Sequential search unsorted ডেটাতেও কাজ করে।
 
-20. **Which one is an example of a palindrome?** *[BPSC AP/AME 29-10-2026]*  
+20. **Which one is an example of a palindrome?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) Argentina  
     খ) Brazil  
     গ) 1234321  
@@ -1904,7 +1904,7 @@
    answer: a — Dynamic Programming  
    explanation: Memoization হলো Dynamic Programming-এর top-down approach — যখন কোনো subproblem প্রথমবার solve করা হয়, তার result একটি cache (সাধারণত hash map বা array) -এ সংরক্ষণ করা হয়; পরবর্তীবার একই subproblem আসলে cache থেকে সরাসরি result নেওয়া হয়, পুনরায় compute করতে হয় না। এতে exponential recursive complexity polynomial-এ নামিয়ে আনা যায়। উদাহরণ: Fibonacci-র naive recursion O(2^n), memoization দিয়ে O(n)। Backtracking ভুল পথে গেলে ফিরে আসে, DP overlapping subproblems store করে।
 
-4. **Which of the following technique uses memoization?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 127 (ET: N/A)]*  
+4. **Which of the following technique uses memoization?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 127 (ET: N/A)]*  
    a) Greedy algorithms  
    b) Dynamic Programming  
    c) Divide and Conquer approach  

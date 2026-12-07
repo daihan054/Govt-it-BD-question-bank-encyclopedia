@@ -113,43 +113,43 @@
    C) Gene  
    D) Individual
 
-19. **ChatGPT-এর তৈরീകারক প্রতিষ্ঠান কোনটি?** *[BPSC AP/AME 29-10-2026]*  
+19. **ChatGPT-এর তৈরീകারক প্রতিষ্ঠান কোনটি?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) Google  
    খ) Microsoft  
    গ) Open AI  
    ঘ) Meta
 
-20. **If a machine learning model shows 56% and 48% training and test accuracies respectively, it has:** *[BPSC AP/AME 29-10-2026]*  
+20. **If a machine learning model shows 56% and 48% training and test accuracies respectively, it has:** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) Low bias and low variance  
    খ) High bias and high variance  
    গ) Low bias and high variance  
    ঘ) High bias and low variance
 
-21. **Which one is an example of ensemble machine learning model?** *[BPSC AP/AME 29-10-2026]*  
+21. **Which one is an example of ensemble machine learning model?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) Ada Boost  
    খ) SVM  
    গ) Linear Regression  
    ঘ) Logistic Regression
 
-22. **Which one is an example of deep-learning model?** *[BPSC AP/AME 29-10-2026]*  
+22. **Which one is an example of deep-learning model?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) SVM  
    খ) Naive Bayes  
    গ) Linear Regression  
    ঘ) CNN
 
-23. **Which one is a hyperparameter of linear regression?** *[BPSC AP/AME 29-10-2026]*  
+23. **Which one is a hyperparameter of linear regression?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) Learning rate  
    খ) Alpha(\alpha)  
    গ) Number of neighbors  
    ঘ) L1/L2 regularization
 
-24. **Which one is an unsupervised learning model?** *[BPSC AP/AME 29-10-2026]*  
+24. **Which one is an unsupervised learning model?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) SVM  
    খ) KNN  
    গ) Linear Regression  
    ঘ) K-means clustering
 
-25. **Which one is a dummy classifier?** *[BPSC AP/AME 29-10-2026]*  
+25. **Which one is a dummy classifier?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) Linear Regression  
    খ) KNN  
    গ) SVM  

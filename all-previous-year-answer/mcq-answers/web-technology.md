@@ -41,7 +41,7 @@
    answer: Hyperlink  
    explanation: A hyperlink, written with the anchor tag <a href="...">, connects one document to another so users can jump between them.
 
-4. **URL stands for–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 130 (ET: N/A)]*  
+4. **URL stands for–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 130 (ET: N/A)]*  
    a) Universal Resource Locator  
    b) Uniform Resource Locator  
    c) Unique Resource Locator  
@@ -154,7 +154,7 @@
    answer: b — XML is suited to using webpage as frontend to database  
    explanation: XML separates data from presentation and carries self-describing structured content, which makes it good for exchanging database records.
 
-16. **Which one of the following is the full form of URL?** *[BPSC AP/AME 29-10-2026]*  
+16. **Which one of the following is the full form of URL?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) Uniform Resource Locator  
     খ) Uniform Resource Link  
     গ) Uniform Reference Link  

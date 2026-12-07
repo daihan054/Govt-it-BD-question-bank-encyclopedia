@@ -298,7 +298,7 @@
    answer: a — 12 4  
    explanation: sizeof is a compile-time operator and does not evaluate its operand, so i++ never runs; i stays 12 and j is 4.
 
-17. **Which is the correct output?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 129 (ET: N/A)]*
+17. **Which is the correct output?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 129 (ET: N/A)]*
    ```c
    int i = 4; printf("%d %d", +1,i++); printf("%d", i++);
    ```
@@ -310,7 +310,7 @@
    answer: d — 1 4 5  
    explanation: +1 is unary plus giving 1, and i++ yields 4 while making i 5; the second printf then yields 5.
 
-18. **Which is correct output?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 130 (ET: N/A)]*
+18. **Which is correct output?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 130 (ET: N/A)]*
    ```c
    int a = 100; int *p = &a +2; *p = 22; printf("%d", a);
    ```
@@ -322,7 +322,7 @@
    answer: a — 100  
    explanation: &a + 2 points past the variable, so writing 22 there does not touch a, which still prints 100 (this is undefined behaviour).
 
-19. **Find the correct output:** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 130 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 166 (ET: N/A)]*
+19. **Find the correct output:** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 130 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 166 (ET: N/A)]*
    ```c
    int a = 10,b = 20; a ^= b; b ^= a; a ^= b;
    printf("%d %d", a, b);
@@ -1695,7 +1695,7 @@
 
 ## Programming Concepts (41)
 
-1. **Which symbol is used to end a statement in C/C++?** *[BPSC AP/AME 29-10-2026]*  
+1. **Which symbol is used to end a statement in C/C++?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) :  
     খ) ;  
     গ) .  
@@ -2064,7 +2064,7 @@
 
 ## Data Types & Variables (40)
 
-1. **What is the minimum value that can be stored accurately in a 32-bit signed integer of C programming language?** *[Sonali, Janata and RAKUB AE (IT)/ AHME/ AME 2020 compact it 179 (ET: N/A)]*  
+1. **What is the minimum value that can be stored accurately in a 32-bit signed integer of C programming language?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 179 (ET: N/A)]*  
    a) 0  
    b) -2^{31}  
    c) -2^{31}-1  
@@ -2225,7 +2225,7 @@
    answer: c — Enumeration  
    explanation: Arrays, pointers and functions are derived types built from basic types, while enum is a user-defined type.
 
-15. **Which datatype stores whole numbers in C?** *[BPSC AP/AME 29-10-2026]*  
+15. **Which datatype stores whole numbers in C?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) float  
     খ) double  
     গ) char  
@@ -2234,7 +2234,7 @@
     answer: ঘ — int  
     explanation: C প্রোগ্রামিং ভাষায় পূর্ণসংখ্যা (whole numbers / integers) সংরক্ষণের জন্য `int` ডেটাটাইপ ব্যবহৃত হয়। `float` ও `double` ভগ্নাংশ সংখ্যার জন্য এবং `char` ক্যারেক্টারের জন্য ব্যবহৃত হয়।
 
-16. **Which one is a valid variable name in C?** *[BPSC AP/AME 29-10-2026]*  
+16. **Which one is a valid variable name in C?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) 2value  
     খ) int  
     গ) total-marks  
@@ -2598,7 +2598,7 @@
    answer: D — Above all  
    explanation: The exam key treats keywords, constants and storage qualifiers such as volatile as all belonging to structured C programming.
 
-17. **Which loop executes at least once?** *[BPSC AP/AME 29-10-2026]*  
+17. **Which loop executes at least once?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) for  
     খ) while  
     গ) do while  
@@ -2888,7 +2888,7 @@
    answer: a — &  
    explanation: & is bitwise AND, not a logical operator — the logical ones are && and ||. Note | is also bitwise, so the option set is loose.
 
-12. **Which operator is used for assignment in C/C++ programming language?** *[BPSC AP/AME 29-10-2026]*  
+12. **Which operator is used for assignment in C/C++ programming language?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) =  
     খ) ==  
     গ) !=  
@@ -2897,7 +2897,7 @@
     answer: ক — =  
     explanation: C/C++ প্রোগ্রামিং ভাষায় কোনো ভেরিয়েবলে মান নির্ধারণ (assignment) করতে `=` অপারেটর ব্যবহৃত হয়। `==` হলো equality comparison অপারেটর, `!=` হলো not-equal এবং `<=` হলো less-than-or-equal অপারেটর।
 
-13. **What is the value of 5%2 in C?** *[BPSC AP/AME 29-10-2026]*  
+13. **What is the value of 5%2 in C?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) 0  
     খ) 1  
     গ) 2  

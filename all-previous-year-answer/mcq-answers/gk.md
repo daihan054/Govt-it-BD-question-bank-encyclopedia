@@ -793,7 +793,7 @@
    answer: গ — বর্ষাকালে
    explanation: বাতাসে জলীয় বাষ্প বেশি থাকলে বায়ুর ঘনত্ব কমে যায় এবং শব্দের বেগ বৃদ্ধি পায়, যা বর্ষাকালে বেশি দেখা যায়।
 
-84. **কোন গ্রহকে লাল গ্রহ বলা হয়?** *[BPSC AP/AME 29-10-2026]*  
+84. **কোন গ্রহকে লাল গ্রহ বলা হয়?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) মঙ্গল  
     খ) বুধ  
     গ) বৃহস্পতি  
@@ -2895,7 +2895,7 @@ return 0;** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT);
    answer: গ — Karnophuli Paper Mills Ltd.  
    explanation: Karnaphuli Paper Mills has been BCIC's biggest loss-making unit for years because of ageing plant and raw-material shortage. 
 
-111. **When did Bangabandhu declared historic six point programme?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 134 (ET: N/A)]*  
+111. **When did Bangabandhu declared historic six point programme?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
    a) February 4, 1966  
    b) February 5, 1966  
    c) February 6, 1966  
@@ -2904,7 +2904,7 @@ return 0;** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT);
    answer: b — February 5, 1966  
    explanation: Bangabandhu placed the six-point demand before the opposition conference at Lahore on 5 February 1966.
 
-112. **The length of Dhaka Metro Rail will be–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 134 (ET: N/A)]*  
+112. **The length of Dhaka Metro Rail will be–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
    a) 19.10 km  
    b) 20.10 km  
    c) 21.10 km  
@@ -2913,7 +2913,7 @@ return 0;** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT);
    answer: b — 20.10 km  
    explanation: Dhaka Metro Rail Line-6, from Uttara to Motijheel, runs 20.10 km.
 
-113. **As per the latest changes in Bengali Calendar, leap year is calculated in which month?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 134 (ET: N/A)]*  
+113. **As per the latest changes in Bengali Calendar, leap year is calculated in which month?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
    a) Boishakh  
    b) Bhadro  
    c) Ashwin  
@@ -2922,7 +2922,7 @@ return 0;** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT);
    answer: d — Falgun  
    explanation: Under the revised Bangla calendar the leap day is added to Falgun, which then has 30 days instead of 29.
 
-114. **Who is the builder of the 'Sat Gumbad' (Seven-domed) mosque?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 134 (ET: N/A)]*  
+114. **Who is the builder of the 'Sat Gumbad' (Seven-domed) mosque?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
    a) Shaesta Khan  
    b) Khan Jahan Ali  
    c) Isha Khan  
@@ -2931,7 +2931,7 @@ return 0;** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT);
    answer: a — Shaesta Khan  
    explanation: The Sat Gumbad Mosque in Mohammadpur, Dhaka was built during Shaista Khan's governorship in the seventeenth century.
 
-115. **Free Market Economy started in Bangladesh in–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 134 (ET: N/A)]*  
+115. **Free Market Economy started in Bangladesh in–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
    a) 1989  
    b) 1990  
    c) 1991  
@@ -3423,7 +3423,7 @@ return 0;** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT);
    answer: ক — একটি বাদ্যযন্ত্র  
    explanation: বিকল্পগুলোর প্রেক্ষাপটে এটি ঐতিহ্যবাহী বাদ্যযন্ত্র নির্দেশ করে; তবে কৃষিবিজ্ঞানের দৃষ্টিতে বাংলাদেশ পরমাণু কৃষি গবেষণা ইনস্টিটিউট (বিনা) কর্তৃক তেজস্ক্রিয় মিউটেশন পদ্ধতিতে উদ্ভাবিত জনপ্রিয় উচ্চফলনশীল বোরো ধানের জাতকে 'ইরাটম-২৪' (বা ইরিটম) বলা হয়।
 
-171. **স্বাধীনতার পরে বাংলাদেশের প্রথম পার্লামেন্ট নির্বাচন কোন সালে অনুষ্ঠিত হয়?** *[BPSC AP/AME 29-10-2026]*  
+171. **স্বাধীনতার পরে বাংলাদেশের প্রথম পার্লামেন্ট নির্বাচন কোন সালে অনুষ্ঠিত হয়?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) ১৯৭১  
     খ) ১৯৭২  
     গ) ১৯৭৩  
@@ -3432,7 +3432,7 @@ return 0;** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT);
     answer: গ — ১৯৭৩  
     explanation: স্বাধীনতার পর বাংলাদেশের প্রথম জাতীয় সংসদ (পার্লামেন্ট) নির্বাচন অনুষ্ঠিত হয় ১৯৭৩ সালের ৭ মার্চ।
 
-172. **বাংলাদেশের দ্বিতীয় বৃহত্তম সমুদ্রবন্দর কোনটি?** *[BPSC AP/AME 29-10-2026]*  
+172. **বাংলাদেশের দ্বিতীয় বৃহত্তম সমুদ্রবন্দর কোনটি?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) পায়রা বন্দর  
     খ) মোংলা বন্দর  
     গ) চট্টগ্রাম বন্দর  
@@ -3441,7 +3441,7 @@ return 0;** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT);
     answer: খ — মোংলা বন্দর  
     explanation: বাংলাদেশের বৃহত্তম সমুদ্রবন্দর চট্টগ্রাম এবং দ্বিতীয় বৃহত্তম সমুদ্রবন্দর হলো মোংলা বন্দর (বাগেরহাট)।
 
-173. **বাংলাদেশে কোন নদীটি সবচেয়ে বেশি জেলা দিয়ে প্রবাহিত হয়েছে?** *[BPSC AP/AME 29-10-2026]*  
+173. **বাংলাদেশে কোন নদীটি সবচেয়ে বেশি জেলা দিয়ে প্রবাহিত হয়েছে?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) পদ্মা  
     খ) যমুনা  
     গ) মেঘনা  
@@ -4198,7 +4198,7 @@ return 0;** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT);
    answer: গ — UNHCR  
    explanation: জাতিসংঘ শরণার্থী বিষয়ক হাইকমিশনার (UNHCR) শরণার্থীদের সুরক্ষা ও সহায়তা দেয়।
 
-69. **Nassau is the capital city of–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 134 (ET: N/A)]*  
+69. **Nassau is the capital city of–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
    a) The Bahamas  
    b) The Nicobar Islands  
    c) Madagascar  
@@ -4207,7 +4207,7 @@ return 0;** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT);
    answer: a — The Bahamas  
    explanation: Nassau, on New Providence Island, is the capital of the Bahamas.
 
-70. **Which country gave the 'Statue of Liberty to the United States of America as a gift?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 134 (ET: N/A)]*  
+70. **Which country gave the 'Statue of Liberty to the United States of America as a gift?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
    a) France  
    b) Great Britain  
    c) Germany  
@@ -4216,7 +4216,7 @@ return 0;** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT);
    answer: a — France  
    explanation: France gave the Statue of Liberty to the United States in 1886 to mark a century of independence.
 
-71. **When is the ‘International Day of the Victims of Enforced Disappearances’ observed?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 134 (ET: N/A)]*  
+71. **When is the ‘International Day of the Victims of Enforced Disappearances’ observed?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
    a) August 15  
    b) August 30  
    c) September 15  
@@ -4225,7 +4225,7 @@ return 0;** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT);
    answer: b — August 30  
    explanation: The International Day of the Victims of Enforced Disappearances is observed on 30 August.
 
-72. **Which countries are jointly called the 'Golden Crescent'?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 134 (ET: N/A)]*  
+72. **Which countries are jointly called the 'Golden Crescent'?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
    a) Afghanistan, Iran and Pakistan  
    b) Afghanistan, India and Pakistan  
    c) Iraq, Lebanon and Syria  
@@ -4717,7 +4717,7 @@ return 0;** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT);
    answer: গ — Leonardo da Vinci  
    explanation: 'The Last Supper' (শেষ নৈশভোজ) পঞ্চদশ শতাব্দীর শেষভাগে (১৪৯৫-১৪৯৮) ইতালির মিলানের সান্তা মারিয়া দেল্লে গ্রাৎসি গির্জার দেওয়ালে অঙ্কিত বিশ্ববিখ্যাত ম্যুরাল চিত্রকর্ম, যার চিত্রশিল্পী ইতালীয় রেনেসাঁসের মহান পুরোধা লিওনার্দো দা ভিঞ্চি।
 
-115. **দ্বিতীয় বিশ্বযুদ্ধ কালকালীন যুক্তরাজ্যের প্রধানমন্ত্রী কে ছিলেন?** *[BPSC AP/AME 29-10-2026]*  
+115. **দ্বিতীয় বিশ্বযুদ্ধ কালকালীন যুক্তরাজ্যের প্রধানমন্ত্রী কে ছিলেন?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) উইনস্টন চার্চিল  
     খ) হ্যারল্ড ম্যাকমিলান  
     গ) অ্যান্ডি ইডেন  
@@ -4726,7 +4726,7 @@ return 0;** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT);
     answer: ক — উইনস্টন চার্চিল  
     explanation: দ্বিতীয় বিশ্বযুদ্ধকালীন (১৯৪০–১৯৪৫) যুক্তরাজ্যের প্রধানমন্ত্রী ছিলেন স্যার উইনস্টন চার্চিল।
 
-116. **BIMSTEC এর বর্তমান চেয়ারম্যান কোন দেশের?** *[BPSC AP/AME 29-10-2026]*  
+116. **BIMSTEC এর বর্তমান চেয়ারম্যান কোন দেশের?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) আইসল্যান্ড  
     খ) ভারত  
     গ) নেপাল  
@@ -4735,7 +4735,7 @@ return 0;** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT);
     answer: ঘ — বাংলাদেশ  
     explanation: ২০২৫ সালের এপ্রিলে থাইল্যান্ডে অনুষ্ঠিত ৬ষ্ঠ BIMSTEC শীর্ষ সম্মেলনের পর বাংলাদেশ ২০২৫–২০২৭ মেয়াদের জন্য BIMSTEC-এর চেয়ারম্যানের দায়িত্ব গ্রহণ করে।
 
-117. **CEDAW সনদ্দটিতে কাদের অধিকারের কথা বলা হয়েছে?** *[BPSC AP/AME 29-10-2026]*  
+117. **CEDAW সনদ্দটিতে কাদের অধিকারের কথা বলা হয়েছে?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) শিশু  
     খ) উপজাতি  
     গ) আদিবাসী  
@@ -4744,7 +4744,7 @@ return 0;** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT);
     answer: ঘ — নারী  
     explanation: CEDAW (Convention on the Elimination of All Forms of Discrimination Against Women) সনদটি নারীদের অধিকার ও নারীর প্রতি সকল প্রকার বৈষম্য বিলোপ সংক্রান্ত আন্তর্জাতিক সনদ।
 
-118. **আয়তনে কোনটি জাতিসংঘের ক্ষুদ্রতম সদস্য রাষ্ট্র?** *[BPSC AP/AME 29-10-2026]*  
+118. **আয়তনে কোনটি জাতিসংঘের ক্ষুদ্রতম সদস্য রাষ্ট্র?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) টুভালু  
     খ) হাইতি  
     গ) ভ্যাটিকান সিটি  
@@ -4753,7 +4753,7 @@ return 0;** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT);
     answer: ঘ — নাউরু  
     explanation: প্রদত্ত অপশনগুলোর মধ্যে আয়তনে জাতিসংঘের ক্ষুদ্রতম সদস্য রাষ্ট্র হলো `নাউরু` (আয়তন প্রায় ২১ বর্গকিলোমিটার)। উল্লেখ্য, ভ্যাটিকান সিটি জাতিসংঘের পূর্ণ সদস্য নয় (পর্যবেক্ষক রাষ্ট্র), এবং জাতিসংঘের ক্ষুদ্রতম সদস্য মোনাকো, তারপরে নাউরু।
 
-119. **Persona-non-grata-এর অর্থ কী?** *[BPSC AP/AME 29-10-2026]*  
+119. **Persona-non-grata-এর অর্থ কী?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) সম্মানিত ব্যক্তি  
     খ) রাষ্ট্রদূতের পদমর্যাদাহীন ব্যক্তি  
     গ) অগ্রহণযোগ্য ব্যক্তি  
@@ -4762,7 +4762,7 @@ return 0;** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT);
     answer: গ — অগ্রহণযোগ্য ব্যক্তি  
     explanation: লাতিন শব্দ `Persona non grata`-এর অর্থ হলো অগ্রহণযোগ্য বা অবাঞ্ছিত ব্যক্তি (সাধারণত কোনো কূটনীতিককে স্বাগতিক দেশ অবাঞ্ছিত ঘোষণা করলে এ পরিভাষা ব্যবহৃত হয়)।
 
-120. **Kyoto Protocol-এর বিষয়বস্তু কী?** *[BPSC AP/AME 29-10-2026]*  
+120. **Kyoto Protocol-এর বিষয়বস্তু কী?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) জলবায়ু পরিবর্তন  
     খ) পারমাণবিক অস্ত্র নিয়োগ  
     গ) মরুকরণ রোধ  
@@ -4771,7 +4771,7 @@ return 0;** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT);
     answer: ক — জলবায়ু পরিবর্তন  
     explanation: `Kyoto Protocol` (১৯৯৭) হলো গ্রিনহাউস গ্যাস নিঃসরণ হ্রাস ও `জলবায়ু পরিবর্তন` মোকাবেলা সংক্রান্ত একটি আন্তর্জাতিক চুক্তি।
 
-121. **চ্যান্সেলর (Chancellor) কোন দেশের সরকার প্রধানের পদ?** *[BPSC AP/AME 29-10-2026]*  
+121. **চ্যান্সেলর (Chancellor) কোন দেশের সরকার প্রধানের পদ?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) কানাডা  
     খ) ফ্রান্স  
     গ) পোল্যান্ড  
@@ -4780,7 +4780,7 @@ return 0;** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT);
     answer: ঘ — জার্মানি  
     explanation: `জার্মানি` (এবং অস্ট্রিয়া)-এর সরকার প্রধানের পদ হলো চ্যান্সেলর (Chancellor)।
 
-122. **COP-31 কোথায় অনুষ্ঠিত হবে?** *[BPSC AP/AME 29-10-2026]*  
+122. **COP-31 কোথায় অনুষ্ঠিত হবে?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) তুরস্ক  
     খ) মেক্সিকো  
     গ) সিউল  
@@ -4789,7 +4789,7 @@ return 0;** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT);
     answer: ক — তুরস্ক  
     explanation: জাতিসংঘের জলবায়ু পরিবর্তন সম্মেলন `COP-31` (নভেম্বর ২০২৬) `তুরস্ক`-এর আনতালিয়ায় অনুষ্ঠিত হয় (অস্ট্রেলিয়ার সাথে যৌথ প্রেসিডেন্সি চুক্তির মাধ্যমে)।
 
-123. **২০৩৪ সালে ফিফা (FIFA) ফুটবল বিশ্বকাপ-এর আয়োজক দেশ কোনটি?** *[BPSC AP/AME 29-10-2026]*  
+123. **২০৩৪ সালে ফিফা (FIFA) ফুটবল বিশ্বকাপ-এর আয়োজক দেশ কোনটি?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) রাশিয়া  
     খ) সৌদি আরব  
     গ) মরক্কো  
@@ -4798,7 +4798,7 @@ return 0;** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT);
     answer: খ — সৌদি আরব  
     explanation: ২০৩৪ সালের ফিফা (FIFA) পুরুষ ফুটবল বিশ্বকাপের একক আয়োজক দেশ হলো `সৌদি আরব`।
 
-124. **UNICEF-এর সদর দপ্তর কোথায় অবস্থিত?** *[BPSC AP/AME 29-10-2026]*  
+124. **UNICEF-এর সদর দপ্তর কোথায় অবস্থিত?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) নিউইয়র্ক  
     খ) লন্ডন  
     গ) জেনেভা  
@@ -4807,7 +4807,7 @@ return 0;** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT);
     answer: ক — নিউইয়র্ক  
     explanation: `UNICEF` (United Nations Children's Fund)-এর সদর দপ্তর যুক্তরাষ্ট্রের `নিউইয়র্ক` শহরে অবস্থিত।
 
-125. **জাতিসংঘ সংস্থা UNDP-এর সদরদপ্তর কোথায়?** *[BPSC AP/AME 29-10-2026]*  
+125. **জাতিসংঘ সংস্থা UNDP-এর সদরদপ্তর কোথায়?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) টরন্টো, কানাডা  
     খ) আমস্টারডাম, নেদারল্যান্ড  
     গ) লন্ডন, যুক্তরাজ্য  
@@ -4816,7 +4816,7 @@ return 0;** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT);
     answer: ঘ — নিউইয়র্ক, যুক্তরাষ্ট্র  
     explanation: `UNDP` (United Nations Development Programme)-এর সদর দপ্তর `নিউইয়র্ক, যুক্তরাষ্ট্র`-এ অবস্থিত।
 
-126. **জাতিসংঘ সনদ কোন তারিখ থেকে কার্যকর হয়?** *[BPSC AP/AME 29-10-2026]*  
+126. **জাতিসংঘ সনদ কোন তারিখ থেকে কার্যকর হয়?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) ২৬ জুন ১৯৪৫  
     খ) ২৪ অক্টোবর ১৯৪৫  
     গ) ১০ ডিসেম্বর ১৯৪৫  
@@ -5286,7 +5286,7 @@ return 0;** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT);
    answer: খ — Strait of Gibraltar  
    explanation: The Strait of Gibraltar (জিব্রাল্টার প্রণালী) connects the Atlantic Ocean to the Mediterranean Sea and separates the southern tip of Europe (Spain/Gibraltar) from northwestern Africa (Morocco), spanning roughly 14.3 km at its narrowest point.
 
-28. **নিচের কোনটিকে পৃথিবীর ফুসফুস বলা হয়?** *[BPSC AP/AME 29-10-2026]*  
+28. **নিচের কোনটিকে পৃথিবীর ফুসফুস বলা হয়?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) সুন্দরবন  
     খ) আমাজন রেইন ফরেস্ট  
     গ) বোরিয়াল বন  
@@ -5295,7 +5295,7 @@ return 0;** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT);
     answer: খ — আমাজন রেইন ফরেস্ট  
     explanation: দক্ষিণ আমেরিকার `আমাজন রেইন ফরেস্ট`-কে পৃথিবীর ফুসফুস (Lungs of the Earth) বলা হয়, কারণ এটি পৃথিবীর বিপুল পরিমাণ অক্সিজেন সরবরাহ করে ও কার্বন ডাই-অক্সাইড শোষণ করে।
 
-29. **আয়তনে দক্ষিণ আমেরিকার বৃহত্তম দেশ কোনটি?** *[BPSC AP/AME 29-10-2026]*  
+29. **আয়তনে দক্ষিণ আমেরিকার বৃহত্তম দেশ কোনটি?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) আর্জেন্টিনা  
     খ) ব্রাজিল  
     গ) পেরু  
@@ -5548,7 +5548,7 @@ return 0;** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT);
    answer: গ — বিইআরসি
    explanation: বাংলাদেশ এনার্জি রেগুলেটরি কমিশন (BERC) বিদ্যুতের ট্যারিফ নির্ধারণ করে।
 
-28. **মজুদ বিবেচনায় বাংলাদেশের সবচেয়ে বড় গ্যাসক্ষেত্র কোনটি?** *[BPSC AP/AME 29-10-2026]*  
+28. **মজুদ বিবেচনায় বাংলাদেশের সবচেয়ে বড় গ্যাসক্ষেত্র কোনটি?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) সাংগু  
     খ) কৈলাসটিলা  
     গ) মেঘনা  
@@ -5645,7 +5645,7 @@ return 0;** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT);
    answer: b — বক্সিং  
    explanation: মোহাম্মদ আলী তিনবারের বিশ্ব হেভিওয়েট বক্সিং চ্যাম্পিয়ন ছিলেন।
 
-12. **What are the small indentations on a golf ball called?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 134 (ET: N/A)]*  
+12. **What are the small indentations on a golf ball called?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
    a) Birdie  
    b) Albatross  
    c) Mulligan  

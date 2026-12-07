@@ -133,7 +133,7 @@
    c) Synchronous  
    d) None of these
 
-21. **Which device converts mechanical energy into electrical energy?** *[Sonali, Janata and RAKUB AE (IT)/ AHME/ AME 2020 compact it 175 (ET: N/A)]*  
+21. **Which device converts mechanical energy into electrical energy?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 175 (ET: N/A)]*  
    a) Solar cell  
    b) Motor  
    c) Generator  
@@ -151,7 +151,7 @@
    c. Current  
    d. Voltage and Current
 
-24. **In 3-phase system, phase difference between two consecutive phases is:** *[BPSC AP/AME 29-10-2026]*  
+24. **In 3-phase system, phase difference between two consecutive phases is:** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) 60^{\circ}  
    খ) 90^{\circ}  
    গ) 120^{\circ}  
@@ -231,7 +231,7 @@
    c) Small input impedance  
    d) All of these
 
-15. **With zero volts on both inputs, what is the ideal output of an Operational Amplifier?** *[Sonali, Janata and RAKUB AE (IT)/ AHME/ AME 2020 compact it 174 (ET: N/A)]*  
+15. **With zero volts on both inputs, what is the ideal output of an Operational Amplifier?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 174 (ET: N/A)]*  
    a) Equal to Zero  
    b) Same as positive input voltage  
    c) None of the above  
@@ -366,19 +366,19 @@
    c. 5517 w  
    d. 11831 w
 
-18. **Power factor of a purely resistive circuit is:** *[BPSC AP/AME 29-10-2026]*  
+18. **Power factor of a purely resistive circuit is:** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) 0  
    খ) 0.5  
    গ) 1  
    ঘ) -1
 
-19. **An electrical circuit consists of a resistor R Ohm, inductor H Henry and capacitor C Farad which are connected in series. A voltage with frequency f is applied. Which relation is true during resonance?** *[BPSC AP/AME 29-10-2026]*  
+19. **An electrical circuit consists of a resistor R Ohm, inductor H Henry and capacitor C Farad which are connected in series. A voltage with frequency f is applied. Which relation is true during resonance?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) f^2 = \frac{1}{4\pi LC}  
    খ) f^2 = \frac{1}{2\pi LC}  
    গ) f = \frac{1}{\sqrt{LC}}  
    ঘ) f = \frac{1}{2\pi\sqrt{LC}}
 
-20. **If voltage across a 10\Omega resistor is 20V, its current and power are:** *[BPSC AP/AME 29-10-2026]*  
+20. **If voltage across a 10\Omega resistor is 20V, its current and power are:** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) 1A, 1W  
    খ) 2A, 40W  
    গ) 0.5A, 10W  
@@ -514,13 +514,13 @@
    c) Diamagnetic  
    d) Bipolar
 
-11. **Which element stores electrical energy in an electric field?** *[BPSC AP/AME 29-10-2026]*  
+11. **Which element stores electrical energy in an electric field?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) inductor  
    খ) capacitor  
    গ) transformer  
    ঘ) resistor
 
-12. **Which one is a passive electronic component?** *[BPSC AP/AME 29-10-2026]*  
+12. **Which one is a passive electronic component?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) Transistor  
    খ) Operational Amplifier  
    গ) Resistor  
@@ -753,7 +753,7 @@
    (c) Inverter  
    (d) Amplifier
 
-5. **The device used for AC to DC conversion is:** *[BPSC AP/AME 29-10-2026]*  
+5. **The device used for AC to DC conversion is:** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) Inverter  
    খ) Oscillator  
    গ) Rectifier  

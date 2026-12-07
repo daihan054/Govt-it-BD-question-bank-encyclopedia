@@ -152,7 +152,7 @@
    answer: খ — byte, KB, GB, TB  
    explanation: In increasing size the order is byte, kilobyte, gigabyte, terabyte.
 
-15. **Suppose you have an 8-bit binary number N. Which of the following operations does not change its lower 4 bits?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 131 (ET: N/A)]*  
+15. **Suppose you have an 8-bit binary number N. Which of the following operations does not change its lower 4 bits?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 131 (ET: N/A)]*  
    a) An exclusive logical sum of N with 0Fh  
    b) A negative logical product of N with 0Fh  
    c) A logical product of N with 0Fh  
@@ -163,7 +163,7 @@
     *Order (OrderNumber, OrderDate, Promised Date)*  
     *Orderline (OrderNumber, ProductID, QuantityOrdered)*  
     *Product (Product ID Description, Price)*  
-    **What types of relationship exists in the following Order line table?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 132 (ET: N/A)]*  
+    **What types of relationship exists in the following Order line table?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
     a) One to One  
     b) One to Many  
     c) Many to Many  
@@ -442,7 +442,7 @@
    answer: D — 1001  
    explanation: 2 - 3 = -1, which in 4-bit sign-magnitude form is a sign bit of 1 followed by the magnitude 001.
 
-46. **What is the binary equivalent for decimal 10?** *[BPSC AP/AME 29-10-2026]*  
+46. **What is the binary equivalent for decimal 10?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) 1000  
     খ) 1000  
     গ) 1010  
@@ -798,7 +798,7 @@
 
 ## Boolean Algebra & Simplification (43)
 
-1. **The simplified form of the Boolean expression (A+B+AB) (A+C) is–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 131 (ET: N/A)]*  
+1. **The simplified form of the Boolean expression (A+B+AB) (A+C) is–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 131 (ET: N/A)]*  
    a) A + B + C  
    b) AB + BC  
    c) A+BC  
@@ -1248,7 +1248,7 @@
    answer: ঘ — NOR  
    explanation: NOR gives 1 only when every input is 0, and 0 for any other combination.
 
-7. **A technician testing a logic circuit sees that the output of a particular INVERTER is stuck LOW while its input is pulsing. Which one of the following is the possible reason for this faulty operation?** *[Sonali, Janata and RAKUB AE (IT)/ AHME/ AME 2020 compact it 174 (ET: N/A)]*  
+7. **A technician testing a logic circuit sees that the output of a particular INVERTER is stuck LOW while its input is pulsing. Which one of the following is the possible reason for this faulty operation?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 174 (ET: N/A)]*  
    a) The output of the INVERTER is internally grounded  
    b) The output of the INVERTER is externally grounded  
    c) The input being driven by output of the INVERTER is internally grounded  
@@ -1257,7 +1257,7 @@
    answer: d — All of the above  
    explanation: A short to ground anywhere on that node — inside the inverter, outside it, or in the load it drives — holds the output low regardless of the input.
 
-8. **\overline{A}\overline{B}\overline{C}(\overline{A} + \overline{B} + \overline{C}) Which is the simplified form of this?** *[Sonali, Janata and RAKUB AE (IT)/ AHME/ AME 2020 compact it 177 (ET: N/A)]*  
+8. **\overline{A}\overline{B}\overline{C}(\overline{A} + \overline{B} + \overline{C}) Which is the simplified form of this?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 177 (ET: N/A)]*  
    a) \bar{A} + \bar{B} + \bar{C}  
    b) \bar{A}\bar{B}\bar{C}  
    c) \overline{ABC}  
@@ -1541,7 +1541,7 @@
    answer: a — Flip-flop  
    explanation: A flip-flop is bistable and holds one bit, which makes it the basic storage element of registers and memory.
 
-3. **How much data a flip flop can store?** *[Sonali, Janata and RAKUB AE (IT)/ AHME/ AME 2020 compact it 177 (ET: N/A)]*  
+3. **How much data a flip flop can store?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 177 (ET: N/A)]*  
    a) 4-bit data  
    b) 1-bit data  
    c) 3-bit data  

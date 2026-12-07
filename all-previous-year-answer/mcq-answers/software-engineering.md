@@ -1333,7 +1333,7 @@
    answer: a — Beta testing  
    explanation: Beta testing is carried out by actual users in their own environment to decide whether the product is acceptable.
 
-9. **Which is the correct definition of BUG?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 127 (ET: N/A)]*  
+9. **Which is the correct definition of BUG?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 127 (ET: N/A)]*  
    a) A difficult syntax error in a program  
    b) A logical error in a program  
    c) Documenting programs  
@@ -1355,7 +1355,7 @@
    answer: d — {(False, False), (True, True)}  
    explanation: Branch coverage needs the condition to evaluate both ways: (F,F) makes A OR B false and (T,T) makes it true.
 
-11. **________ is the final stage of the testing process conducted before software release. This is referred as:** *[Sonali, Janata and RAKUB AE (IT)/ AHME/ AME 2020 compact it 180 (ET: N/A)]*  
+11. **________ is the final stage of the testing process conducted before software release. This is referred as:** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 180 (ET: N/A)]*  
    a) Alpha testing  
    b) Beta testing  
    c) Gamma testing  
@@ -2324,7 +2324,7 @@
    answer: c — Verifiable  
    explanation: An SRS is verifiable when every requirement can be checked by a finite, cost-effective process such as a test or an inspection.
 
-2. **Which one is an example of non-functional properties of a software system?** *[BPSC AP/AME 29-10-2026]*  
+2. **Which one is an example of non-functional properties of a software system?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) Coding  
     খ) Debug  
     গ) Security  

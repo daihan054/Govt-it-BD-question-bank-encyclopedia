@@ -250,7 +250,7 @@
    (c) Compiler Error  
    (d) 0 4
 
-17. **Which is the correct output?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 129 (ET: N/A)]*
+17. **Which is the correct output?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 129 (ET: N/A)]*
    ```c
    int i = 4; printf("%d %d", +1,i++); printf("%d", i++);
    ```
@@ -259,7 +259,7 @@
    c) 6 4 6  
    d) 1 4 5
 
-18. **Which is correct output?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 130 (ET: N/A)]*
+18. **Which is correct output?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 130 (ET: N/A)]*
    ```c
    int a = 100; int *p = &a +2; *p = 22; printf("%d", a);
    ```
@@ -268,7 +268,7 @@
    c) Error  
    d) Garbage value
 
-19. **Find the correct output:** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 130 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 166 (ET: N/A)]*
+19. **Find the correct output:** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 130 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 166 (ET: N/A)]*
    ```c
    int a = 10,b = 20; a ^= b; b ^= a; a ^= b;
    printf("%d %d", a, b);
@@ -1442,7 +1442,7 @@
 
 ## Programming Concepts (41)
 
-1. **Which symbol is used to end a statement in C/C++?** *[BPSC AP/AME 29-10-2026]*  
+1. **Which symbol is used to end a statement in C/C++?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) :  
    খ) ;  
    গ) .  
@@ -1742,7 +1742,7 @@
 
 ## Data Types & Variables (40)
 
-1. **What is the minimum value that can be stored accurately in a 32-bit signed integer of C programming language?** *[Sonali, Janata and RAKUB AE (IT)/ AHME/ AME 2020 compact it 179 (ET: N/A)]*  
+1. **What is the minimum value that can be stored accurately in a 32-bit signed integer of C programming language?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 179 (ET: N/A)]*  
    a) 0  
    b) -2^{31}  
    c) -2^{31}-1  
@@ -1853,13 +1853,13 @@
    c. Enumeration  
    d. Array
 
-15. **Which datatype stores whole numbers in C?** *[BPSC AP/AME 29-10-2026]*  
+15. **Which datatype stores whole numbers in C?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) float  
    খ) double  
    গ) char  
    ঘ) int
 
-16. **Which one is a valid variable name in C?** *[BPSC AP/AME 29-10-2026]*  
+16. **Which one is a valid variable name in C?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) 2value  
    খ) int  
    গ) total-marks  
@@ -2138,7 +2138,7 @@
    C) volatile  
    D) Above all
 
-17. **Which loop executes at least once?** *[BPSC AP/AME 29-10-2026]*  
+17. **Which loop executes at least once?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) for  
    খ) while  
    গ) do while  
@@ -2356,13 +2356,13 @@
    c. ||  
    d. |
 
-12. **Which operator is used for assignment in C/C++ programming language?** *[BPSC AP/AME 29-10-2026]*  
+12. **Which operator is used for assignment in C/C++ programming language?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) =  
    খ) ==  
    গ) !=  
    ঘ) <=
 
-13. **What is the value of 5%2 in C?** *[BPSC AP/AME 29-10-2026]*  
+13. **What is the value of 5%2 in C?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) 0  
    খ) 1  
    গ) 2  

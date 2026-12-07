@@ -28,7 +28,7 @@
    (c) 4  
    (d) Error
 
-3. **Which of the following languages causes ‘Indentation Errors’ for not using tabs properly?** *[Sonali, Janata and RAKUB AE (IT)/ AHME/ AME 2020 compact it 180 (ET: N/A)]*  
+3. **Which of the following languages causes ‘Indentation Errors’ for not using tabs properly?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 180 (ET: N/A)]*  
    a) JavaScript  
    b) Python  
    c) Java  
@@ -76,13 +76,13 @@
    C) 512, 512, 512  
    D) 512, 64, 512
 
-11. **Which keyword is used to define a function in Python programming language?** *[BPSC AP/AME 29-10-2026]*  
+11. **Which keyword is used to define a function in Python programming language?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) function  
    খ) define  
    গ) def  
    ঘ) func
 
-12. **Which function is used by the for loop in Python?** *[BPSC AP/AME 29-10-2026]*  
+12. **Which function is used by the for loop in Python?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) couple  
    খ) range  
    গ) excuse  

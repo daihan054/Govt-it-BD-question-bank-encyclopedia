@@ -34,7 +34,7 @@
    answer: c — 4  
    explanation: // is floor division, so 9//2 gives the integer 4 (the print without parentheses is Python 2 syntax).
 
-3. **Which of the following languages causes ‘Indentation Errors’ for not using tabs properly?** *[Sonali, Janata and RAKUB AE (IT)/ AHME/ AME 2020 compact it 180 (ET: N/A)]*  
+3. **Which of the following languages causes ‘Indentation Errors’ for not using tabs properly?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 180 (ET: N/A)]*  
    a) JavaScript  
    b) Python  
    c) Java  
@@ -106,7 +106,7 @@
    answer: D — 512, 64, 512  
    explanation: The `**` operator is right-associative, so `2**(3**2)` and `2**3**2` both give 2⁹ = 512, while `(2**3)**2` is 8² = 64.
 
-11. **Which keyword is used to define a function in Python programming language?** *[BPSC AP/AME 29-10-2026]*  
+11. **Which keyword is used to define a function in Python programming language?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) function  
     খ) define  
     গ) def  
@@ -115,7 +115,7 @@
     answer: গ — def  
     explanation: Python প্রোগ্রামিং ভাষায় ফাংশন ডিফাইন করতে `def` কীওয়ার্ড ব্যবহার করা হয় (যেমন: `def my_func():`)।
 
-12. **Which function is used by the for loop in Python?** *[BPSC AP/AME 29-10-2026]*  
+12. **Which function is used by the for loop in Python?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) couple  
     খ) range  
     গ) excuse  

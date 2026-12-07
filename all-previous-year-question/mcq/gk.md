@@ -607,7 +607,7 @@
    (c) Kidney  
    (d) Liver
 
-82. **কোন গ্রহকে লাল গ্রহ বলা হয়?** *[BPSC AP/AME 29-10-2026]*  
+82. **কোন গ্রহকে লাল গ্রহ বলা হয়?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) মঙ্গল  
    খ) বুধ  
    গ) বৃহস্পতি  
@@ -1994,31 +1994,31 @@ return 0;** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT);
    (গ) Karnophuli Paper Mills Ltd.  
    (ঘ) Chittagong Urea Fertilizer Project
 
-111. **When did Bangabandhu declared historic six point programme?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 134 (ET: N/A)]*  
+111. **When did Bangabandhu declared historic six point programme?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
    a) February 4, 1966  
    b) February 5, 1966  
    c) February 6, 1966  
    d) February 7, 1966
 
-112. **The length of Dhaka Metro Rail will be–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 134 (ET: N/A)]*  
+112. **The length of Dhaka Metro Rail will be–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
    a) 19.10 km  
    b) 20.10 km  
    c) 21.10 km  
    d) 20.50 km
 
-113. **As per the latest changes in Bengali Calendar, leap year is calculated in which month?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 134 (ET: N/A)]*  
+113. **As per the latest changes in Bengali Calendar, leap year is calculated in which month?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
    a) Boishakh  
    b) Bhadro  
    c) Ashwin  
    d) Falgun
 
-114. **Who is the builder of the 'Sat Gumbad' (Seven-domed) mosque?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 134 (ET: N/A)]*  
+114. **Who is the builder of the 'Sat Gumbad' (Seven-domed) mosque?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
    a) Shaesta Khan  
    b) Khan Jahan Ali  
    c) Isha Khan  
    d) Islam Khan
 
-115. **Free Market Economy started in Bangladesh in–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 134 (ET: N/A)]*  
+115. **Free Market Economy started in Bangladesh in–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
    a) 1989  
    b) 1990  
    c) 1991  
@@ -2341,19 +2341,19 @@ return 0;** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT);
    গ. একটি নৃত্যশৈলী  
    ঘ. একটি লোকজ উৎসব
 
-171. **স্বাধীনতার পরে বাংলাদেশের প্রথম পার্লামেন্ট নির্বাচন কোন সালে অনুষ্ঠিত হয়?** *[BPSC AP/AME 29-10-2026]*  
+171. **স্বাধীনতার পরে বাংলাদেশের প্রথম পার্লামেন্ট নির্বাচন কোন সালে অনুষ্ঠিত হয়?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) ১৯৭১  
    খ) ১৯৭২  
    গ) ১৯৭৩  
    ঘ) ১৯৭৪
 
-172. **বাংলাদেশের দ্বিতীয় বৃহত্তম সমুদ্রবন্দর কোনটি?** *[BPSC AP/AME 29-10-2026]*  
+172. **বাংলাদেশের দ্বিতীয় বৃহত্তম সমুদ্রবন্দর কোনটি?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) পায়রা বন্দর  
    খ) মোংলা বন্দর  
    গ) চট্টগ্রাম বন্দর  
    ঘ) মাতারবাড়ী বন্দর
 
-173. **বাংলাদেশে কোন নদীটি সবচেয়ে বেশি জেলা দিয়ে প্রবাহিত হয়েছে?** *[BPSC AP/AME 29-10-2026]*  
+173. **বাংলাদেশে কোন নদীটি সবচেয়ে বেশি জেলা দিয়ে প্রবাহিত হয়েছে?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) পদ্মা  
    খ) যমুনা  
    গ) মেঘনা  
@@ -2849,25 +2849,25 @@ return 0;** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT);
    (গ) UNHCR  
    (ঘ) UNFCC
 
-69. **Nassau is the capital city of–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 134 (ET: N/A)]*  
+69. **Nassau is the capital city of–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
    a) The Bahamas  
    b) The Nicobar Islands  
    c) Madagascar  
    d) The Cubies
 
-70. **Which country gave the 'Statue of Liberty to the United States of America as a gift?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 134 (ET: N/A)]*  
+70. **Which country gave the 'Statue of Liberty to the United States of America as a gift?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
    a) France  
    b) Great Britain  
    c) Germany  
    d) Russia
 
-71. **When is the ‘International Day of the Victims of Enforced Disappearances’ observed?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 134 (ET: N/A)]*  
+71. **When is the ‘International Day of the Victims of Enforced Disappearances’ observed?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
    a) August 15  
    b) August 30  
    c) September 15  
    d) September 30
 
-72. **Which countries are jointly called the 'Golden Crescent'?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 134 (ET: N/A)]*  
+72. **Which countries are jointly called the 'Golden Crescent'?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
    a) Afghanistan, Iran and Pakistan  
    b) Afghanistan, India and Pakistan  
    c) Iraq, Lebanon and Syria  
@@ -3194,73 +3194,73 @@ return 0;** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT);
    গ. Leonardo da Vinci  
    ঘ. Vincent van Gogh
 
-115. **দ্বিতীয় বিশ্বযুদ্ধ কালকালীন যুক্তরাজ্যের প্রধানমন্ত্রী কে ছিলেন?** *[BPSC AP/AME 29-10-2026]*  
+115. **দ্বিতীয় বিশ্বযুদ্ধ কালকালীন যুক্তরাজ্যের প্রধানমন্ত্রী কে ছিলেন?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) উইনস্টন চার্চিল  
    খ) হ্যারল্ড ম্যাকমিলান  
    গ) অ্যান্ডি ইডেন  
    ঘ) মার্গারেট থ্যাচার
 
-116. **BIMSTEC এর বর্তমান চেয়ারম্যান কোন দেশের?** *[BPSC AP/AME 29-10-2026]*  
+116. **BIMSTEC এর বর্তমান চেয়ারম্যান কোন দেশের?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) আইসল্যান্ড  
    খ) ভারত  
    গ) নেপাল  
    ঘ) বাংলাদেশ
 
-117. **CEDAW সনদ্দটিতে কাদের অধিকারের কথা বলা হয়েছে?** *[BPSC AP/AME 29-10-2026]*  
+117. **CEDAW সনদ্দটিতে কাদের অধিকারের কথা বলা হয়েছে?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) শিশু  
    খ) উপজাতি  
    গ) আদিবাসী  
    ঘ) নারী
 
-118. **আয়তনে কোনটি জাতিসংঘের ক্ষুদ্রতম সদস্য রাষ্ট্র?** *[BPSC AP/AME 29-10-2026]*  
+118. **আয়তনে কোনটি জাতিসংঘের ক্ষুদ্রতম সদস্য রাষ্ট্র?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) টুভালু  
    খ) হাইতি  
    গ) ভ্যাটিকান সিটি  
    ঘ) নাউরু
 
-119. **Persona-non-grata-এর অর্থ কী?** *[BPSC AP/AME 29-10-2026]*  
+119. **Persona-non-grata-এর অর্থ কী?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) সম্মানিত ব্যক্তি  
    খ) রাষ্ট্রদূতের পদমর্যাদাহীন ব্যক্তি  
    গ) অগ্রহণযোগ্য ব্যক্তি  
    ঘ) মন্ত্রী পর্যায়ের ব্যক্তি
 
-120. **Kyoto Protocol-এর বিষয়বস্তু কী?** *[BPSC AP/AME 29-10-2026]*  
+120. **Kyoto Protocol-এর বিষয়বস্তু কী?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) জলবায়ু পরিবর্তন  
    খ) পারমাণবিক অস্ত্র নিয়োগ  
    গ) মরুকরণ রোধ  
    ঘ) আন্তর্জাতিক নদীসমূহের পানির হিস্যা বণ্টন
 
-121. **চ্যান্সেলর (Chancellor) কোন দেশের সরকার প্রধানের পদ?** *[BPSC AP/AME 29-10-2026]*  
+121. **চ্যান্সেলর (Chancellor) কোন দেশের সরকার প্রধানের পদ?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) কানাডা  
    খ) ফ্রান্স  
    গ) পোল্যান্ড  
    ঘ) জার্মানি
 
-122. **COP-31 কোথায় অনুষ্ঠিত হবে?** *[BPSC AP/AME 29-10-2026]*  
+122. **COP-31 কোথায় অনুষ্ঠিত হবে?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) তুরস্ক  
    খ) মেক্সিকো  
    গ) সিউল  
    ঘ) বার্লিন
 
-123. **২০৩৪ সালে ফিফা (FIFA) ফুটবল বিশ্বকাপ-এর আয়োজক দেশ কোনটি?** *[BPSC AP/AME 29-10-2026]*  
+123. **২০৩৪ সালে ফিফা (FIFA) ফুটবল বিশ্বকাপ-এর আয়োজক দেশ কোনটি?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) রাশিয়া  
    খ) সৌদি আরব  
    গ) মরক্কো  
    ঘ) স্পেন
 
-124. **UNICEF-এর সদর দপ্তর কোথায় অবস্থিত?** *[BPSC AP/AME 29-10-2026]*  
+124. **UNICEF-এর সদর দপ্তর কোথায় অবস্থিত?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) নিউইয়র্ক  
    খ) লন্ডন  
    গ) জেনেভা  
    ঘ) প্যারিস
 
-125. **জাতিসংঘ সংস্থা UNDP-এর সদরদপ্তর কোথায়?** *[BPSC AP/AME 29-10-2026]*  
+125. **জাতিসংঘ সংস্থা UNDP-এর সদরদপ্তর কোথায়?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) টরন্টো, কানাডা  
    খ) আমস্টারডাম, নেদারল্যান্ড  
    গ) লন্ডন, যুক্তরাজ্য  
    ঘ) নিউইয়র্ক, যুক্তরাষ্ট্র
 
-126. **জাতিসংঘ সনদ কোন তারিখ থেকে কার্যকর হয়?** *[BPSC AP/AME 29-10-2026]*  
+126. **জাতিসংঘ সনদ কোন তারিখ থেকে কার্যকর হয়?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) ২৬ জুন ১৯৪৫  
    খ) ২৪ অক্টোবর ১৯৪৫  
    গ) ১০ ডিসেম্বর ১৯৪৫  
@@ -3589,13 +3589,13 @@ return 0;** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT);
    গ. Bering Strait  
    ঘ. Strait of Hormuz
 
-28. **নিচের কোনটিকে পৃথিবীর ফুসফুস বলা হয়?** *[BPSC AP/AME 29-10-2026]*  
+28. **নিচের কোনটিকে পৃথিবীর ফুসফুস বলা হয়?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) সুন্দরবন  
    খ) আমাজন রেইন ফরেস্ট  
    গ) বোরিয়াল বন  
    ঘ) কঙ্গো রেইন ফরেস্ট
 
-29. **আয়তনে দক্ষিণ আমেরিকার বৃহত্তম দেশ কোনটি?** *[BPSC AP/AME 29-10-2026]*  
+29. **আয়তনে দক্ষিণ আমেরিকার বৃহত্তম দেশ কোনটি?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) আর্জেন্টিনা  
    খ) ব্রাজিল  
    গ) পেরু  
@@ -3758,7 +3758,7 @@ return 0;** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT);
    গ. বিইআরসি
    ঘ. বিপিএমআই
 
-26. **মজুদ বিবেচনায় বাংলাদেশের সবচেয়ে বড় গ্যাসক্ষেত্র কোনটি?** *[BPSC AP/AME 29-10-2026]*  
+26. **মজুদ বিবেচনায় বাংলাদেশের সবচেয়ে বড় গ্যাসক্ষেত্র কোনটি?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) সাংগু  
    খ) কৈলাসটিলা  
    গ) মেঘনা  
@@ -3819,7 +3819,7 @@ return 0;** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT);
    c) মার্শাল আর্টস  
    d) সঙ্গীত
 
-12. **What are the small indentations on a golf ball called?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 134 (ET: N/A)]*  
+12. **What are the small indentations on a golf ball called?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
    a) Birdie  
    b) Albatross  
    c) Mulligan  

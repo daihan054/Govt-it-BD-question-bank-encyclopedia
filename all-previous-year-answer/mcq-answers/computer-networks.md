@@ -58,7 +58,7 @@
    answer: b — IP  
    explanation: A router forwards between networks using the destination IP address in the packet header. The stray item pasted here: a page fault occurs (b) when a requested page is not in memory.
 
-4. **Mapping of a known IP address to a MAC layer address is done by which of the following protocols?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 128 (ET: N/A)]*  
+4. **Mapping of a known IP address to a MAC layer address is done by which of the following protocols?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 128 (ET: N/A)]*  
    a) Dynamic Host Control Protocol (DHCP)  
    b) Open Shortest Path First (OSPF) Protocol  
    c) Address Resolution Protocol (ARP)  
@@ -67,7 +67,7 @@
    answer: c — Address Resolution Protocol (ARP)  
    explanation: ARP broadcasts "who has this IP?" on the LAN and the owner replies with its MAC address.
 
-5. **A workstation has just been installed on an Ethernet LAN, but cannot communicate with the network. What should you check first?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 129 (ET: N/A)]*  
+5. **A workstation has just been installed on an Ethernet LAN, but cannot communicate with the network. What should you check first?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 129 (ET: N/A)]*  
    a) Reinstall the network protocols  
    b) Reinstall the network interface card driver  
    c) Verify the IP configuration on the workstation  
@@ -112,7 +112,7 @@
     answer: a — 0  
     explanation: The sum of v[i,j] = i-j is 0, because every (i-j) cancels with (j-i).
 
-9. **Handshaking procedure takes place in ________.** *[Sonali, Janata and RAKUB AE (IT)/ AHME/ AME 2020 compact it 179 (ET: N/A)]*  
+9. **Handshaking procedure takes place in ________.** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 179 (ET: N/A)]*  
    a) TCP  
    b) UDP  
    c) ARP  
@@ -465,7 +465,7 @@
    answer: Twisted pair (UTP) cable — maximum 100 m per segment, up to 1 Gbps on Cat5e/Cat6  
    explanation: TCP/IP data units by layer: Application — message/data; Transport — segment (TCP) or datagram (UDP); Internet — packet/datagram; Network Access — frame, and bits on the wire.
 
-48. **Short Questions: 5\*2=10** *[Bangladesh Computer Council (BCC) Post: AP/Technical Writer (TW), ANE Marks: 80; Date: 18 Oct 2025 [bitbox it book 240]]*  
+48. **Short Questions: 5\*2=10** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 240]]*  
    a) Which are the transmission protocols?  
    b) What is SSL?  
    c) What is DHCP?  
@@ -872,7 +872,7 @@
    answer: ক — DHCP  
    explanation: DHCP leases an IP address, subnet mask, gateway and DNS server to a client automatically.
 
-12. **DHCP is–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 130 (ET: N/A)]*  
+12. **DHCP is–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 130 (ET: N/A)]*  
    a) Dynamic Host Control Protocol  
    b) Distributed Host Configuration Protocol  
    c) Dynamic Host Configuration Protocol  
@@ -962,7 +962,7 @@
    answer: c — Simple Mail Transfer Protocol  
    explanation: SMTP is the standard protocol for sending and relaying email between servers.
 
-22. **Which protocol dynamically assigns IP addresses in a TCP/IP network?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 88 (ET: N/A)], [Sonali, Janata and RAKUB AE (IT)/ AHME/ AME 2020 compact it 175 (ET: N/A)]*  
+22. **Which protocol dynamically assigns IP addresses in a TCP/IP network?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 88 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 175 (ET: N/A)]*  
    a. ARP  
    b. RIP  
    c. SMTP  
@@ -971,7 +971,7 @@
    answer: d — DHCP  
    explanation: DHCP dynamically leases IP addresses to hosts on a TCP/IP network.
 
-23. **Consider the activities A1, A2 and A3 related to email:** *[Sonali, Janata and RAKUB AE (IT)/ AHME/ AME 2020 compact it 174 (ET: N/A)]*  
+23. **Consider the activities A1, A2 and A3 related to email:** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 174 (ET: N/A)]*  
    A1: Send an email from a mail client to a mail server  
    A2: download an email from mailbox server to a mail client  
    A3: Checking email in a web browser  
@@ -984,7 +984,7 @@
    answer: c — A1: SMTP A2: POP A3: HTTP  
    explanation: The client pushes mail out with SMTP, pulls it down with POP3, and webmail is read in a browser over HTTP.
 
-24. **URL stands for-** *[Sonali, Janata and RAKUB AE (IT)/ AHME/ AME 2020 compact it 176 (ET: N/A)]*  
+24. **URL stands for-** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 176 (ET: N/A)]*  
    a) Universal Resource Locator  
    b) Uniform Resource Locator  
    c) Unique Resource Locator  
@@ -1299,7 +1299,7 @@
    answer: a — Voice Over Internet Protocol  
    explanation: VoIP carries voice calls as digital packets across an IP network instead of the traditional phone circuit.
 
-59. **Which server is used to map ip address dynamically while connecting to the internet?** *[BPSC AP/AME 29-10-2026]*  
+59. **Which server is used to map ip address dynamically while connecting to the internet?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) DNS  
     খ) Proxy  
     গ) DHCP  
@@ -1308,7 +1308,7 @@
     answer: গ — DHCP  
     explanation: `DHCP` (Dynamic Host Configuration Protocol) সার্ভার নেটওয়ার্কে যুক্ত ডিভাইসগুলোকে স্বয়ংক্রিয়ভাবে ও ডায়নামিকভাবে IP address বরাদ্দ (assign/map) করে।
 
-60. **Which protocol is primarily used to browse websites?** *[BPSC AP/AME 29-10-2026]*  
+60. **Which protocol is primarily used to browse websites?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) FTP  
     খ) HTTP  
     গ) SMTP  
@@ -1414,7 +1414,7 @@
    answer: Wi-Fi  
    explanation: Wi-Fi is a wireless networking technology or standard, not a physical network device like a router, switch or hub.
 
-4. **NIC Stands for–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 126 (ET: N/A)]*  
+4. **NIC Stands for–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 126 (ET: N/A)]*  
    a) Network Interface Card  
    b) Network Interface Circuit  
    c) Network Internal Card  
@@ -1423,7 +1423,7 @@
    answer: a — Network Interface Card  
    explanation: The NIC is the adapter that connects a computer to the network and holds its MAC address.
 
-5. **Which of the following is a device that is used to connect a number of LANs?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 127 (ET: N/A)]*  
+5. **Which of the following is a device that is used to connect a number of LANs?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 127 (ET: N/A)]*  
    a) Bridge  
    b) Switch  
    c) Router  
@@ -1432,7 +1432,7 @@
    answer: c — Router  
    explanation: A router joins separate networks and forwards packets between them using IP addresses.
 
-6. **A proxy server is used as the computer–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 128 (ET: N/A)]*  
+6. **A proxy server is used as the computer–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 128 (ET: N/A)]*  
    a) With external access  
    b) Acting as a backup  
    c) Performing file handling  
@@ -1486,7 +1486,7 @@
    answer: d — Hub and Repeater  
    explanation: Hubs and repeaters work at layer 1, regenerating the signal to extend the reach of one LAN segment.
 
-12. **Using Loopbacks (plug) which task can be done from the given list?** *[Sonali, Janata and RAKUB AE (IT)/ AHME/ AME 2020 compact it 176 (ET: N/A)]*  
+12. **Using Loopbacks (plug) which task can be done from the given list?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 176 (ET: N/A)]*  
    a) measuring voltage  
    b) Test serial and parallel port  
    c) Check series connectivity  
@@ -1495,7 +1495,7 @@
    answer: b — Test serial and parallel port  
    explanation: A loopback plug feeds a port's output back to its own input to check that the port sends and receives correctly.
 
-**Which one is the output of the above program?** *[Sonali, Janata and RAKUB AE (IT)/ AHME/ AME 2020 compact it 176 (ET: N/A)]*  
+**Which one is the output of the above program?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 176 (ET: N/A)]*  
    ```c
    #include<stdio.h>
    struct Testnode {
@@ -1516,7 +1516,7 @@
    answer: a — 0, f  
    explanation: The embedded C program prints the characters at offset 1 and 2 of the struct. The value 'c'+3 is 99+3 = 102, which is the ASCII code for 'f'.
 
-13. **The BNC connector is a miniature quick connect/disconnect connector that is used for ________ cable.** *[Sonali, Janata and RAKUB AE (IT)/ AHME/ AME 2020 compact it 178 (ET: N/A)]*  
+13. **The BNC connector is a miniature quick connect/disconnect connector that is used for ________ cable.** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 178 (ET: N/A)]*  
    a) Ribbon Electric  
    b) Shielded/Twisted Pair  
    c) Coaxial  
@@ -1854,7 +1854,7 @@
    answer: ঘ — 192.168.24.43  
    explanation: Only 192.168.x.x falls in a private range here — 172.15.x.x is outside the 172.16–172.31 private block.
 
-10. **What is the network address for the IP address 178.112.13.10/8?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 126 (ET: N/A)]*  
+10. **What is the network address for the IP address 178.112.13.10/8?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 126 (ET: N/A)]*  
    a) 178.0.0.0  
    b) 178.112.0.0  
    c) 255.0.0.0  
@@ -1863,7 +1863,7 @@
    answer: a — 178.0.0.0  
    explanation: /8 keeps only the first octet as network, so the rest is zeroed to give 178.0.0.0.
 
-11. **Which one is the loopback address?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 131 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 181 (ET: N/A)]*  
+11. **Which one is the loopback address?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 131 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 181 (ET: N/A)]*  
    a) 255.255.255.0  
    b) 127.0.0.1  
    c) 255.0.0.0  
@@ -2234,7 +2234,7 @@
    answer: c — Phase Modulation  
    explanation: Modems carry digital data mainly with phase shift keying and QAM; amplitude and frequency shift keying are also used, so the option set is loose. 
 
-16. **What is the current popular technology for Maintaining smooth Wi-Fi performance and throughput for gaming, video streaming, and smart home devices?** *[Sonali, Janata and RAKUB AE (IT)/ AHME/ AME 2020 compact it 178 (ET: N/A)]*  
+16. **What is the current popular technology for Maintaining smooth Wi-Fi performance and throughput for gaming, video streaming, and smart home devices?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 178 (ET: N/A)]*  
    a) Wi-Fi Star Network Systems  
    b) Wi-Fi Bus Network Systems  
    c) Wi-Fi Mesh Network Systems  
@@ -2499,7 +2499,7 @@
    answer: b — H.323  
    explanation: H.323 is the ITU standard that lets telephones on the PSTN carry voice calls with computers on an IP network.
 
-5. **A sine wave is offset \frac{1}{6} cycle with respect to time 0. What is its phase in degrees and radians?** *[Sonali, Janata and RAKUB AE (IT)/ AHME/ AME 2020 compact it 178 (ET: N/A)]*  
+5. **A sine wave is offset \frac{1}{6} cycle with respect to time 0. What is its phase in degrees and radians?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 178 (ET: N/A)]*  
    a) 60^{\circ} and 1.046\text{ rad}  
    b) 30^{\circ} and 0.5236\text{ rad}  
    c) 90^{\circ} and 2.046\text{ rad}  
@@ -2508,7 +2508,7 @@
    answer: a — 60° and 1.046 rad  
    explanation: One sixth of a full cycle is 360/6 = 60°, and 60 × π/180 ≈ 1.046 radians.
 
-6. **Which one is the bandwidth for a signal transmitting at 12 Mbps for QPSK (d=0)?** *[Sonali, Janata and RAKUB AE (IT)/ AHME/ AME 2020 compact it 178 (ET: N/A)]*  
+6. **Which one is the bandwidth for a signal transmitting at 12 Mbps for QPSK (d=0)?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 178 (ET: N/A)]*  
    a) 2MHz  
    b) 4MHz  
    c) 6 MHz  
@@ -2653,7 +2653,7 @@
    answer: ক — ২  
    explanation: At the time of the exam Bangladesh was connected by two submarine cables, SEA-ME-WE 4 and SEA-ME-WE 5.
 
-6. **Which is the disadvantage of Optical Fiber?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 130 (ET: N/A)], [Sonali, Janata and RAKUB AE (IT)/ AHME/ AME 2020 compact it 177 (ET: N/A)]*  
+6. **Which is the disadvantage of Optical Fiber?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 130 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 177 (ET: N/A)]*  
    a) Resistance to corrosive materials  
    b) Greater immunity to tapping  
    c) Unidirectional light propagation  
@@ -2662,7 +2662,7 @@
    answer: c — Unidirectional light propagation  
    explanation: Light travels one way in a fibre, so two-way communication needs two fibres or two wavelengths — that is a drawback, while corrosion resistance and tap immunity are advantages.
 
-7. **Which one of the following have higher bandwidth?** *[Sonali, Janata and RAKUB AE (IT)/ AHME/ AME 2020 compact it 177 (ET: N/A)]*  
+7. **Which one of the following have higher bandwidth?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 177 (ET: N/A)]*  
    a) Shielded Twisted Pair  
    b) Unshielded Twisted Pair  
    c) Coaxial Cables  
@@ -2763,7 +2763,7 @@
    answer: c — 32 Kbps  
    explanation: 4000 frames per second × 8 bits per slot = 32,000 bps = 32 Kbps.
 
-2. **Assume we need to download text documents at the rate of 100 pages per second. A page is an average of 24 lines with 80 characters in each line and one character requires 8 bits. What is the required bit rate of the channel?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 130 (ET: N/A)]*  
+2. **Assume we need to download text documents at the rate of 100 pages per second. A page is an average of 24 lines with 80 characters in each line and one character requires 8 bits. What is the required bit rate of the channel?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 130 (ET: N/A)]*  
    a) 25600 bps  
    b) 25800 bps  
    c) 4000 bps  
@@ -3069,7 +3069,7 @@
    answer: খ — 128 bits  
    explanation: IPv6 addresses are 128 bits.
 
-7. **How many bits in IPv6?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 131 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 181 (ET: N/A)]*  
+7. **How many bits in IPv6?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 131 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 181 (ET: N/A)]*  
    a) 32  
    b) 64  
    c)128  

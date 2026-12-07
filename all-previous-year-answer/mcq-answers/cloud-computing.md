@@ -49,7 +49,7 @@
    answer: ঘ — An web portal hosted for Public Service Commission  
    explanation: A dedicated portal on the organisation's own servers has no on-demand pooling or elasticity, so it is ordinary hosting rather than a cloud service.
 
-5. **Which one is not a layer of cloud computing?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 131 (ET: N/A)], [Sonali, Janata and RAKUB AE (IT)/ AHME/ AME 2020 compact it 177 (ET: N/A)]*  
+5. **Which one is not a layer of cloud computing?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 131 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 177 (ET: N/A)]*  
    a) Computing as a service (CaaS)  
    b) Infrastructure as a service (IaaS)  
    c) Platform as a service (PaaS)  
