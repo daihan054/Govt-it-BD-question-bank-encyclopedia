@@ -192,14 +192,47 @@ for fn in sorted(os.listdir(sys.argv[1])):
 
 ## Regenerating the count report
 
-`written/suggestion/written-question-count.md` and `mcq/suggestion/mcq-question-count.md` list every category and subcategory with its count, sorted descending, split into **IT questions** and **General Questions**. `gk.md`, `bangla.md`, `english.md` and `math.md` are the General files; everything else is IT. Keep the existing table format and update the three totals in the header.
+The count reports list every category and subcategory with its count, sorted descending, split into **IT questions** and **General Questions**. `gk.md`, `bangla.md`, `english.md` and `math.md` are the General files; everything else is IT. Keep the existing table format and update the three totals in the header.
+
+There are four, one per topic folder, each in that folder's `suggestion/`:
+
+| Report | Counts the questions in |
+|---|---|
+| `all-previous-year-question/mcq/suggestion/mcq-question-count.md` | `all-previous-year-question/mcq/` |
+| `all-previous-year-answer/mcq-answers/suggestion/mcq-question-count.md` | `all-previous-year-answer/mcq-answers/` |
+| `all-previous-year-question/written/suggestion/written-question-count.md` | `all-previous-year-question/written/` |
+| `all-previous-year-answer/written-answers/suggestion/written-question-count.md` | `all-previous-year-answer/written-answers/` |
+
+### These four reports count PREVIOUS-YEAR QUESTIONS ONLY
+
+**Every count in all four reports excludes practice questions.** They are the input to frequency analysis — "which topics really come up in this exam" — so a question that came from no real exam must not be in them. Counting practice questions inflates topic frequency and makes every suggestion sheet derived from the bank lie.
+
+This is the one place where the report's count deliberately **disagrees** with the `## Subtopic (N)` heading in the topic file. The heading counts every question in the section, practice included, because RULE 1's anchors depend on it. The report counts only the previous-year ones. Both are correct; they answer different questions. Never "fix" one to match the other.
+
+**Update all four reports whenever a previous-year question is added, removed or merged** — in the same commit, exactly as RULE 1 requires for the headings and the TOC. Adding a practice question changes the headings and the TOC but leaves the report's numbers alone.
+
+Classify with **RULE 1c**, which is a prefix test on each part of the `*[source]*` tag. Split the tag on `], [` and test each part; a part is **not** from a real exam when it starts with:
+
+| Prefix | What it is |
+|---|---|
+| `nipu bhai mcq` | a book practice question |
+| `Coaching Exam` | a coaching centre's model test, e.g. clouditbd's `Coaching Exam: BB AD (ICT) EXAM TWO` |
+
+A question counts as previous-year unless **every** part of its tag starts with one of those. So `*[Senior Officer (IT) 2025 nipu bhai mcq 154], [nipu bhai mcq 155]*` **is** previous-year — the book merely reprinted a real past paper — while `*[Coaching Exam: BB AD (ICT) EXAM TWO], [nipu bhai mcq clouditorg exam]*` is not.
+
+A question with **no tag at all** is counted as previous-year, because nothing marks it as practice. Report how many there are in the header so they get tagged. Keep that note accurate; if it reaches zero, drop it.
+
+Current split in `all-previous-year-question/mcq/` — 5,777 question lines: **3,613 previous-year**, 2,164 practice, 15 untagged.
+`all-previous-year-question/written/` — 3,540 question lines: **3,540 previous-year**, 0 practice, 101 untagged.
+
+When a new practice marker appears in the bank, add its prefix to the table above in the same commit that introduces it — otherwise it is silently counted as a real exam.
 
 ## Verify before committing
 
 - Every TOC anchor resolves to a real heading slug in the same file.
 - Heading counts, TOC counts and actual counted questions all agree.
 - Section order is descending and matches TOC order.
-- Folder total matches the total in the count report.
+- The count report's total equals the **previous-year** questions in the folder, not every question in it — so it is *expected* to be lower than the sum of the headings. Re-derive it with the RULE 1c prefix test; never copy the headings' total into the report.
 - No content was lost — compare the multiset of non-blank lines before and after any reordering.
 
 ---
@@ -242,27 +275,32 @@ The tag sits on the question line as `*[source]*`. A merged duplicate carries bo
 
 | Class | How to recognise the part | Previous-year? |
 |---|---|---|
-| Real past paper, original bank | the part has no `nipu bhai mcq` in it | **yes** |
+| Real past paper, original bank | the part starts with neither prefix below | **yes** |
 | Real past paper, transcribed from the Nipu bhai book | the part has an exam name **before** `nipu bhai mcq` — e.g. `Combined Bank Senior Officer (IT) 2025 nipu bhai mcq 42` | **yes** |
 | Book practice question (never came in an exam) | the part **starts with** `nipu bhai mcq` — e.g. `nipu bhai mcq 164` | **no** |
+| Coaching centre model test (never came in an exam) | the part **starts with** `Coaching Exam` — e.g. `Coaching Exam: BB AD (ICT) EXAM TWO` | **no** |
 
 A question is previous-year if **any** of its parts is.
 
-So this is a **prefix test, not a substring test**. `"nipu bhai mcq" in part` is wrong — it also catches the 293 real past-paper questions the book supplied. Use `part.strip().startswith("nipu bhai mcq")` to exclude practice questions only.
+So this is a **prefix test, not a substring test**. `"nipu bhai mcq" in part` is wrong — it also catches the 280 real past-paper questions the book supplied. Use `part.strip().lower().startswith(("nipu bhai mcq", "coaching exam"))` to exclude the non-exam questions only.
 
-Current split in `all-previous-year-question/mcq/` (5,109 questions):
+**Match the tag with a non-greedy regex**: `\*\[(.+?)\]\*`. `\*\[([^\]]+)\]\*` silently misses every merged tag, because in `*[A], [B]*` the first `]` is followed by `,` and not `*` — that one mistake misclassified 616 questions.
+
+Current split in `all-previous-year-question/mcq/` (5,777 question lines):
 
 | Class | Questions |
 |---|---|
-| previous-year, original bank | 3,313 |
-| previous-year, from the book | 293 |
-| book practice only | 1,491 |
-| no tag yet — tag it when you touch it | 12 |
+| previous-year, original bank | 3,318 |
+| previous-year, from the book | 280 |
+| book practice only | 2,124 |
+| coaching centre model test only | 40 |
+| no tag yet — tag it when you touch it, counted as previous-year | 15 |
+| **previous-year total** | **3,613** |
 
 Two consequences that are easy to get wrong:
 
-- **`Suggestion/` statistics must exclude the practice questions.** They are ~29% of the MCQ bank and came from no exam, so counting them inflates topic frequency and makes a suggestion sheet lie.
-- **Both kinds stay in the same topic file.** They are separated by tag, not by folder. Keeping them together is what makes dedupe possible — 79 questions are already merged, and some of those merges proved that a book question and a bank past-paper question were the same question. Splitting them into separate folders would also strand the 293 real past-paper questions outside the previous-year set.
+- **`Suggestion/` statistics and all four count reports must exclude the non-exam questions.** They are ~37% of the MCQ bank and came from no exam, so counting them inflates topic frequency and makes a suggestion sheet lie. See **Regenerating the count report** under RULE 1.
+- **Both kinds stay in the same topic file.** They are separated by tag, not by folder. Keeping them together is what makes dedupe possible — 79 questions are already merged, and some of those merges proved that a book question and a bank past-paper question were the same question. Splitting them into separate folders would also strand the 280 real past-paper questions outside the previous-year set.
 
 Tags are spelled out in full, never as acronyms — see **RULE 1d**.
 
