@@ -221,9 +221,9 @@ Classify with **RULE 1c**, which is a prefix test on each part of the `*[source]
 | Prefix | What it is |
 |---|---|
 | `nipu bhai mcq` | a book practice question |
-| `Coaching Exam` | a coaching centre's model test, e.g. clouditbd's `Coaching Exam: BB AD (ICT) EXAM TWO` |
+| `Coaching Exam` | a coaching centre's model test, e.g. clouditbd's `Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two` |
 
-A question counts as previous-year unless **every** part of its tag starts with one of those. So `*[Senior Officer (IT) 2025 nipu bhai mcq 154], [nipu bhai mcq 155]*` **is** previous-year — the book merely reprinted a real past paper — while `*[Coaching Exam: BB AD (ICT) EXAM TWO], [nipu bhai mcq clouditorg exam]*` is not.
+A question counts as previous-year unless **every** part of its tag starts with one of those. So `*[Senior Officer (IT) 2025 nipu bhai mcq 154], [nipu bhai mcq 155]*` **is** previous-year — the book merely reprinted a real past paper — while `*[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [nipu bhai mcq clouditorg exam]*` is not.
 
 A question with **no tag at all** is counted as previous-year, because nothing marks it as practice. Report how many there are in the header so they get tagged. Keep that note accurate; if it reaches zero, drop it.
 
@@ -292,7 +292,7 @@ The tag sits on the question line as `*[source]*`. A merged duplicate carries bo
 | Real past paper, original bank | the part starts with neither prefix below | **yes** |
 | Real past paper, transcribed from the Nipu bhai book | the part has an exam name **before** `nipu bhai mcq` — e.g. `Combined Bank Senior Officer (IT) 2025 nipu bhai mcq 42` | **yes** |
 | Book practice question (never came in an exam) | the part **starts with** `nipu bhai mcq` — e.g. `nipu bhai mcq 164` | **no** |
-| Coaching centre model test (never came in an exam) | the part **starts with** `Coaching Exam` — e.g. `Coaching Exam: BB AD (ICT) EXAM TWO` | **no** |
+| Coaching centre model test (never came in an exam) | the part **starts with** `Coaching Exam` — e.g. `Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two` | **no** |
 
 A question is previous-year if **any** of its parts is.
 
