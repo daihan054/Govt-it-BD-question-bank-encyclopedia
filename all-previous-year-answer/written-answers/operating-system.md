@@ -8246,7 +8246,54 @@ Answer: Turnaround time
    - Checking for deadlock is mechanical: write down who **holds** what and who **wants** what, draw the arrows, and look for a closed loop.
    - With single-instance resources like A and B here, **a cycle is proof of deadlock** — no further checking is needed.
 
-21. **(d) Define Deadlock. Write down the necessary conditions for deadlock.** *[BPSC Assistant Maintenance Engineer (ICT) 2020 compact it 1026 (ET: N/A)]*
+21. **What is Operating Systems Deadlock? কীভাবে Deadlock দূর করা যায়?** *[BPSC Assistant Maintenance Engineer (CSE) 2020 compact it 1019 (ET: N/A)]*
+
+   Answer:
+
+   **Deadlock কী**
+   - অপারেটিং সিস্টেমে `deadlock` হলো এমন অবস্থা, যেখানে একদল প্রসেসের প্রত্যেকে সেই দলেরই অন্য একটি প্রসেসের দখলে থাকা সম্পদের অপেক্ষায় আটকে আছে — কেউই আর কখনো এগোতে পারে না।
+   ```
+      P1 প্রিন্টার ধরে আছে, স্ক্যানার চায়
+      P2 স্ক্যানার ধরে আছে, প্রিন্টার চায়
+      -> দুজনেই চিরকাল অপেক্ষা করবে
+   ```
+   - এর জন্য চারটি শর্ত **একসাথে** থাকতে হয় — Mutual Exclusion, Hold and Wait, No Preemption, Circular Wait।
+
+   **কীভাবে Deadlock দূর করা যায়**
+
+   **১. Prevention — চারটি শর্তের একটি ভেঙে দেওয়া**
+
+   | শর্ত | ভাঙার উপায় |
+   |---|---|
+   | Mutual exclusion | সম্পদকে ভাগযোগ্য করা; প্রিন্টারের জন্য **spooling** — কেউ প্রিন্টার দখল করে না, সবাই কিউতে লেখে |
+   | Hold and wait | প্রসেস শুরুর আগেই **সব সম্পদ একসাথে** চাইতে বাধ্য করা, অথবা নতুন কিছু চাওয়ার আগে হাতে থাকা সব ছেড়ে দিতে বাধ্য করা |
+   | No preemption | কোনো প্রসেস আটকে গেলে তার হাতের সব সম্পদ **জোর করে নিয়ে নেওয়া**, পরে আবার চেষ্টা করতে দেওয়া |
+   | **Circular wait** | সম্পদগুলোকে **ক্রমিক নম্বর** দিয়ে কেবল **ক্রমবর্ধমান ক্রমে** চাইতে বাধ্য করা — বাস্তবে এটিই ব্যবহৃত হয় |
+
+   **২. Avoidance — Banker's Algorithm**
+   ```
+      প্রতিটি অনুরোধের আগে ভান করুন মঞ্জুর করেছেন, তারপর দেখুন
+      সব প্রসেস শেষ করার মতো কোনো নিরাপদ ক্রম (safe sequence)
+      এখনো আছে কিনা।
+
+         আছে   ->  SAFE   ->  মঞ্জুর করুন
+         নেই   ->  UNSAFE ->  অপেক্ষা করান
+   ```
+
+   **৩. Detection & Recovery**
+   - **সনাক্তকরণ** — Resource Allocation Graph-এ **চক্র (cycle)** খোঁজা; একাধিক ইনস্ট্যান্স থাকলে detection matrix চালানো।
+   - **উদ্ধার**:
+     - **Process termination** — সব deadlocked প্রসেস মেরে ফেলা, অথবা একটি একটি করে মারা যতক্ষণ না চক্র ভাঙে।
+     - **Resource preemption** — একটি প্রসেস থেকে সম্পদ কেড়ে নিয়ে অন্যকে দেওয়া, এবং ভুক্তভোগীকে নিরাপদ checkpoint-এ **rollback** করা।
+
+   **৪. Ignorance (Ostrich Algorithm)**
+   - ধরে নেওয়া হয় deadlock খুব বিরল, তাই কিছুই করা হয় না — হলে ব্যবহারকারী রিবুট করবেন। কোনো overhead নেই বলেই **Windows ও Linux বাস্তবে এটিই করে**।
+
+   Points to note
+   - সবচেয়ে ব্যবহারিক সমাধান **circular wait ভাঙা** — অর্থাৎ সব প্রোগ্রামকে একই নির্দিষ্ট ক্রমে lock নিতে বাধ্য করা। মাল্টিথ্রেডেড প্রোগ্রামিংয়ে এটিই সবচেয়ে কার্যকর পরামর্শ।
+   - **ডেটাবেস কখনো deadlock উপেক্ষা করে না** — তারা চক্র সনাক্ত করে একটি লেনদেন স্বয়ংক্রিয়ভাবে rollback করে দেয়, কারণ ব্যাংকের সিস্টেম জমে যাওয়ার চেয়ে একটি লেনদেন বাতিল করা অনেক ভালো।
+
+22. **(d) Define Deadlock. Write down the necessary conditions for deadlock.** *[BPSC Assistant Maintenance Engineer (ICT) 2020 compact it 1026 (ET: N/A)]*
 
    Answer:
 
@@ -8293,53 +8340,6 @@ Answer: Turnaround time
    ![Processes and resources with allocation and request edges, forming a circular wait](images/resource-allocation-graph.webp)
 
    *Define deadlock as a set of processes each **holding** a resource and **waiting** for one held by another, so none can ever proceed. (Diagram: GeeksforGeeks, "Deadlock Detection and Recovery".)*
-
-22. **What is Operating Systems Deadlock? কীভাবে Deadlock দূর করা যায়?** *[BPSC Assistant Maintenance Engineer (CSE) 2020 compact it 1019 (ET: N/A)]*
-
-   Answer:
-
-   **Deadlock কী**
-   - অপারেটিং সিস্টেমে `deadlock` হলো এমন অবস্থা, যেখানে একদল প্রসেসের প্রত্যেকে সেই দলেরই অন্য একটি প্রসেসের দখলে থাকা সম্পদের অপেক্ষায় আটকে আছে — কেউই আর কখনো এগোতে পারে না।
-   ```
-      P1 প্রিন্টার ধরে আছে, স্ক্যানার চায়
-      P2 স্ক্যানার ধরে আছে, প্রিন্টার চায়
-      -> দুজনেই চিরকাল অপেক্ষা করবে
-   ```
-   - এর জন্য চারটি শর্ত **একসাথে** থাকতে হয় — Mutual Exclusion, Hold and Wait, No Preemption, Circular Wait।
-
-   **কীভাবে Deadlock দূর করা যায়**
-
-   **১. Prevention — চারটি শর্তের একটি ভেঙে দেওয়া**
-
-   | শর্ত | ভাঙার উপায় |
-   |---|---|
-   | Mutual exclusion | সম্পদকে ভাগযোগ্য করা; প্রিন্টারের জন্য **spooling** — কেউ প্রিন্টার দখল করে না, সবাই কিউতে লেখে |
-   | Hold and wait | প্রসেস শুরুর আগেই **সব সম্পদ একসাথে** চাইতে বাধ্য করা, অথবা নতুন কিছু চাওয়ার আগে হাতে থাকা সব ছেড়ে দিতে বাধ্য করা |
-   | No preemption | কোনো প্রসেস আটকে গেলে তার হাতের সব সম্পদ **জোর করে নিয়ে নেওয়া**, পরে আবার চেষ্টা করতে দেওয়া |
-   | **Circular wait** | সম্পদগুলোকে **ক্রমিক নম্বর** দিয়ে কেবল **ক্রমবর্ধমান ক্রমে** চাইতে বাধ্য করা — বাস্তবে এটিই ব্যবহৃত হয় |
-
-   **২. Avoidance — Banker's Algorithm**
-   ```
-      প্রতিটি অনুরোধের আগে ভান করুন মঞ্জুর করেছেন, তারপর দেখুন
-      সব প্রসেস শেষ করার মতো কোনো নিরাপদ ক্রম (safe sequence)
-      এখনো আছে কিনা।
-
-         আছে   ->  SAFE   ->  মঞ্জুর করুন
-         নেই   ->  UNSAFE ->  অপেক্ষা করান
-   ```
-
-   **৩. Detection & Recovery**
-   - **সনাক্তকরণ** — Resource Allocation Graph-এ **চক্র (cycle)** খোঁজা; একাধিক ইনস্ট্যান্স থাকলে detection matrix চালানো।
-   - **উদ্ধার**:
-     - **Process termination** — সব deadlocked প্রসেস মেরে ফেলা, অথবা একটি একটি করে মারা যতক্ষণ না চক্র ভাঙে।
-     - **Resource preemption** — একটি প্রসেস থেকে সম্পদ কেড়ে নিয়ে অন্যকে দেওয়া, এবং ভুক্তভোগীকে নিরাপদ checkpoint-এ **rollback** করা।
-
-   **৪. Ignorance (Ostrich Algorithm)**
-   - ধরে নেওয়া হয় deadlock খুব বিরল, তাই কিছুই করা হয় না — হলে ব্যবহারকারী রিবুট করবেন। কোনো overhead নেই বলেই **Windows ও Linux বাস্তবে এটিই করে**।
-
-   Points to note
-   - সবচেয়ে ব্যবহারিক সমাধান **circular wait ভাঙা** — অর্থাৎ সব প্রোগ্রামকে একই নির্দিষ্ট ক্রমে lock নিতে বাধ্য করা। মাল্টিথ্রেডেড প্রোগ্রামিংয়ে এটিই সবচেয়ে কার্যকর পরামর্শ।
-   - **ডেটাবেস কখনো deadlock উপেক্ষা করে না** — তারা চক্র সনাক্ত করে একটি লেনদেন স্বয়ংক্রিয়ভাবে rollback করে দেয়, কারণ ব্যাংকের সিস্টেম জমে যাওয়ার চেয়ে একটি লেনদেন বাতিল করা অনেক ভালো।
 
 23. **Four condition of deadlock in Operating System. Suppose, n processes, P_1, P_2...P_n share m identical resource units which can be reserved and released one at a time. The maximum resources request of process P_i is S_i, where S_i>0. Which one is sufficient condition for ensuring that deadlock doesn't occur?** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 compact it 1036 (ET: BUET)]*
 

@@ -527,70 +527,7 @@ Answer: The question as printed is `incomplete and garbled`. Read as it stands, 
    Points to note
    - `ICMP` works at the **network layer** alongside IP, not at the application layer like the other three. It also has no port number, because it is not a transport-layer protocol.
 
-10. **A CPU has 512 pages of each size 2 KB, and total frames = 128. Determine the length of logical address and physical address.** *[Bangladesh Bridge Authority Post: Assistant Programmer; Date: 12 July, 2025 Exam Taker: IBA; Written: 80 Marks Tech: 3*10=30, Non-Tech: Bangla 10, Math 10, English 15, GK 15 [bitbox it book 92]]*
-
-   Answer: **Logical address = 20 bits, Physical address = 18 bits.**
-
-   The idea first
-   - In `paging`, the program's memory is cut into equal **pages**, and physical RAM is cut into **frames** of exactly the same size. Any page can go into any free frame.
-   - So every address has **two parts**:
-   ```
-      Logical address  =  [ page number  |  offset ]
-      Physical address =  [ frame number |  offset ]
-
-      The offset is the position inside the page/frame,
-      and because page size = frame size, the offset is
-      the SAME number of bits in both addresses.
-   ```
-
-   Given
-   ```
-      Number of pages  = 512   = 2^9
-      Page size        = 2 KB  = 2 x 1024 = 2048 bytes = 2^11
-      Number of frames = 128   = 2^7
-   ```
-
-   Step 1 — offset bits (same for both)
-   ```
-      offset bits = log2(page size) = log2(2^11) = 11 bits
-   ```
-
-   Step 2 — logical address
-   ```
-      page number bits = log2(512) = log2(2^9) = 9 bits
-
-      Logical address = page bits + offset bits
-                      = 9 + 11
-                      = 20 bits
-   ```
-
-   Step 3 — physical address
-   ```
-      frame number bits = log2(128) = log2(2^7) = 7 bits
-
-      Physical address = frame bits + offset bits
-                       = 7 + 11
-                       = 18 bits
-   ```
-
-   Summary
-
-   | Quantity | Working | Answer |
-   |---|---|---|
-   | Offset | log₂(2048) | **11 bits** |
-   | Page number | log₂(512) | 9 bits |
-   | **Logical address** | 9 + 11 | **20 bits** |
-   | Frame number | log₂(128) | 7 bits |
-   | **Physical address** | 7 + 11 | **18 bits** |
-   | Logical address space | 2²⁰ | 1 MB |
-   | Physical address space | 2¹⁸ | 256 KB |
-
-   Points to note
-   - Here the **logical space (1 MB) is bigger than the physical space (256 KB)**. That is perfectly normal — it is exactly what `virtual memory` allows. Pages not currently needed sit on the disk.
-   - The page table for this process has **512 entries**, one per page, and each entry stores a **7-bit frame number**.
-   - Shortcut to remember: **offset = log₂(page size); the other part = log₂(how many pages or frames); add them.**
-
-11. **(c) Compare TTL and CMOS logic family in terms of (i) Speed (ii) Noise and (iii) Power consumption.** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 69]]*
+10. **(c) Compare TTL and CMOS logic family in terms of (i) Speed (ii) Noise and (iii) Power consumption.** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 69]]*
 
    Answer: Both are families of digital logic gates, but they are built from different transistors, so their strengths are opposite.
 
@@ -626,7 +563,7 @@ Answer: The question as printed is `incomplete and garbled`. Read as it stands, 
    - The one-line summary for an exam: **TTL is faster per gate historically but power-hungry; CMOS uses far less power, has a much better noise margin, and packs far more densely — which is why all modern VLSI is CMOS.**
    - A third family, `ECL` (Emitter-Coupled Logic), is the fastest of all (≈ 1–2 ns) but burns the most power (≈ 50–100 mW/gate) and has the worst noise margin.
 
-12. **(b) What is register? What are the common register found in a basic computer?** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1356 (ET: N/A)]*
+11. **(b) What is register? What are the common register found in a basic computer?** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1356 (ET: N/A)]*
 
 Answer: A register is a very small, very fast storage location inside the CPU. It holds the data, instruction or address the processor is working on at that instant. Registers are the fastest memory in the hierarchy — faster than cache and RAM.
 
@@ -646,7 +583,7 @@ Answer: A register is a very small, very fast storage location inside the CPU. I
    - Registers are measured in words, not bytes — a 64-bit CPU has 64-bit registers.
    - They are few in number because they are built from expensive, fast flip-flops directly on the CPU die.
 
-13. **Write the full meaning: HTTP, DVD, and SMTP?** *[BREB Assistant Programmer (AP) 21.02.2025 compact it 1335 (ET: N/A)]*
+12. **Write the full meaning: HTTP, DVD, and SMTP?** *[BREB Assistant Programmer (AP) 21.02.2025 compact it 1335 (ET: N/A)]*
 
    Answer:
 
@@ -664,7 +601,7 @@ Answer: A register is a very small, very fast storage location inside the CPU. I
    Points to note
    - A very common exam trap: SMTP is for **sending**, POP3 and IMAP are for **receiving**. Many candidates write "SMTP receives email", which is wrong.
 
-14. **Differentiate among TDM, FDM, and WDM. How does synchronous TDM work?** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 514]]*
+13. **Differentiate among TDM, FDM, and WDM. How does synchronous TDM work?** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 514]]*
 
     Answer:
 
@@ -680,7 +617,7 @@ Answer: A register is a very small, very fast storage location inside the CPU. I
     - Each connected input line is pre-allocated a dedicated time slot in each output frame, regardless of whether that line has active data to transmit.
     - If a source has no data, its allocated time slot is transmitted empty, ensuring predictable low latency.
 
-15. **কম্পিউটার প্রজন্ম বলতে কী বোঝায়? কম্পিউটারের বিভিন্ন প্রজন্মের বৈশিষ্ট্য বর্ণনা করুন।** *[18th NTRCA Assistant Teacher (ICT) 12.07.2024 compact it 405 (ET: N/A)]*
+14. **কম্পিউটার প্রজন্ম বলতে কী বোঝায়? কম্পিউটারের বিভিন্ন প্রজন্মের বৈশিষ্ট্য বর্ণনা করুন।** *[18th NTRCA Assistant Teacher (ICT) 12.07.2024 compact it 405 (ET: N/A)]*
 
 Answer: A computer generation means a stage of development in computer technology, marked by a major change in the ELECTRONIC COMPONENT used to build the processor. Each generation is faster, smaller, cheaper and more reliable than the one before it.
 
@@ -699,7 +636,7 @@ Answer: A computer generation means a stage of development in computer technolog
     - Fourth — the whole CPU fitted on one microprocessor chip. Personal computers, GUI, mouse and networking became normal.
     - Fifth — focus shifted from raw speed to intelligence: AI, natural language, parallel processing and quantum research.
 
-16. **Question: Matching with Definition** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 437]]*
+15. **Question: Matching with Definition** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 437]]*
 
    Answer: *(The printed options could not be fully recovered; the four terms the question matches are answered below.)*
 
@@ -738,7 +675,7 @@ Answer: A computer generation means a stage of development in computer technolog
    - `SRAM` is fast but needs six transistors per bit, so it is expensive — which is why it is used only for cache. `DRAM` is cheap, needs one transistor and a capacitor, but must be **refreshed** thousands of times a second, which is where the "dynamic" in its name comes from.
    - "Random access" means **any location can be reached in the same time**, no matter where it is. It is the opposite of sequential access (a tape), not a statement about randomness.
 
-17. **Find roots of Quadratic equality equation ax^2+bx+c=0 in C or Any other language.** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 437]]*
+16. **Find roots of Quadratic equality equation ax^2+bx+c=0 in C or Any other language.** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 437]]*
 
    Answer:
 
@@ -819,7 +756,7 @@ Answer: A computer generation means a stage of development in computer technolog
    - Comparing a `double` with `== 0` is risky in general because of floating-point rounding. A more careful version writes `if (fabs(d) < 1e-9)` for the "equal roots" case.
    - Always **handle all three cases**. An answer that prints only the `D > 0` formula loses marks, because it would crash or print `nan` for a negative discriminant.
 
-18. **What are the data units of the Physical layer, Data Link layer, Network layer, and Transport layer?** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 438]]*
+17. **What are the data units of the Physical layer, Data Link layer, Network layer, and Transport layer?** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 438]]*
 
    Answer: The data unit of a layer is called its `PDU` (**Protocol Data Unit**) — the layer's own control information (its header) wrapped around the data handed down from the layer above.
 
@@ -864,7 +801,7 @@ Answer: A computer generation means a stage of development in computer technolog
    - Memory hook, from the bottom up: **Bits → Frames → Packets → Segments**. The top three layers all just call it **Data**.
    - Say "**segment** for TCP, **datagram** for UDP". Writing "packet" for the transport layer is the usual lost mark.
 
-19. **Draw diagrams of Bus, Star, and Mesh network topologies.** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 438]]*
+18. **Draw diagrams of Bus, Star, and Mesh network topologies.** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 438]]*
 
    Answer: A `topology` is the shape in which the computers of a network are wired together.
 
@@ -926,7 +863,7 @@ Answer: A computer generation means a stage of development in computer technolog
    - `N(N−1)/2` is the formula to memorise — it comes from each of N devices having N−1 links, then halving because each cable is counted from both ends.
    - A **partial mesh** connects only the important nodes to each other. It gets most of the reliability for far less cable, which is how the internet backbone is actually built.
 
-20. **Write the names of three linear and three non-linear data structures. Also, mention which type of data structure a Binary Search Tree (BST) is.** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 439]]*
+19. **Write the names of three linear and three non-linear data structures. Also, mention which type of data structure a Binary Search Tree (BST) is.** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 439]]*
 
    Answer:
 
@@ -972,7 +909,7 @@ Answer: A computer generation means a stage of development in computer technolog
    - A **linked list** is linear even though it uses pointers. What decides the category is the **logical arrangement**, not how it is stored in memory.
    - A `Heap` is a tree, so it is non-linear in logic — even though it is usually **stored inside an array**. Storage and logical shape are different things, and exams test exactly this distinction.
 
-21. **Write full form of NAT, DHCP, MAC and TCP-IP** *[NSDA Assistant Maintenance Engineer 11.05.2024 compact it 384 (ET: N/A)]*
+20. **Write full form of NAT, DHCP, MAC and TCP-IP** *[NSDA Assistant Maintenance Engineer 11.05.2024 compact it 384 (ET: N/A)]*
 
    Answer:
 
@@ -992,7 +929,7 @@ Answer: A computer generation means a stage of development in computer technolog
    Points to note
    - Do not confuse `MAC` (Media Access Control) with `MAC` in cryptography, which means **Message Authentication Code**. The context decides which one is meant.
 
-22. **What is the base of 5th generation Computer?** *[BARI Assistant Maintenance Engineer 10.05.2024 compact it 1461 (ET: N/A)]*
+21. **What is the base of 5th generation Computer?** *[BARI Assistant Maintenance Engineer 10.05.2024 compact it 1461 (ET: N/A)]*
 
    Answer: The fifth generation of computers is based on **Artificial Intelligence (AI)** — together with machine learning and quantum computing.
 
@@ -1022,7 +959,7 @@ Answer: A computer generation means a stage of development in computer technolog
    - Some textbooks describe the fifth generation's hardware as `ULSI` (Ultra Large Scale Integration) and its purpose as AI. Both answers are accepted — the safest written answer names **Artificial Intelligence** and mentions ULSI alongside it.
    - `VLSI` (Very Large Scale Integration) belongs to the **fourth** generation, not the fifth. That swap is a frequent exam trap.
 
-23. **Given a table for person income:** *[North-West Power Generation Company Limited Assistant Manager (ICT); Date: 24 Feburary, 2024 Exam taker: BUET; GK:60, Written:40 [bitbox it book 371]]*
+22. **Given a table for person income:** *[North-West Power Generation Company Limited Assistant Manager (ICT); Date: 24 Feburary, 2024 Exam taker: BUET; GK:60, Written:40 [bitbox it book 371]]*
 Write a Python program to calculate the tax based on the given income slabs.
 
    Answer:
@@ -1090,132 +1027,7 @@ Write a Python program to calculate the tax based on the given income slabs.
    - The classic mistake is `tax = income * rate_of_the_slab_it_falls_in`. That would charge 10,00,000 × 15% = 1,50,000 — more than double the correct amount. Always tax **band by band**.
    - The slab figures change almost every budget year, so a real program would read them from a configuration file or a database rather than hard-coding them.
 
-24. **168.0.1** *[North-West Power Generation Company Limited Assistant Manager (ICT); Date: 24 Feburary, 2024 Exam taker: BUET; GK:60, Written:40 [bitbox it book 372]]*
-
-   Answer: *(The question line appears to be incomplete in the paper — the first octet is missing. Reading it as the standard private address **192.168.0.1**, which is what this question almost certainly asked:)*
-
-   `192.168.0.1`
-
-   | Point | Value |
-   |---|---|
-   | Class | **Class B** (first octet 192 is in the range 128–191… see the note) |
-   | Actual class | **Class C** — 192 falls in 192–223 |
-   | Default subnet mask | `255.255.255.0` (`/24`) |
-   | Type | **Private** address (RFC 1918 block `192.168.0.0/16`) |
-   | Common use | The default gateway / router login address on home and office LANs |
-
-   The IPv4 address classes
-
-   | Class | First octet range | Default mask | Networks / hosts |
-   |---|---|---|---|
-   | **A** | 1 – 126 | `255.0.0.0` (/8) | few networks, 1.6 crore hosts each |
-   | **B** | 128 – 191 | `255.255.0.0` (/16) | 16,384 networks, 65,534 hosts each |
-   | **C** | 192 – 223 | `255.255.255.0` (/24) | many networks, 254 hosts each |
-   | D | 224 – 239 | — | Multicast |
-   | E | 240 – 255 | — | Reserved / experimental |
-
-   The private ranges (RFC 1918) — never routed on the public internet
-   ```
-      10.0.0.0    - 10.255.255.255     (10.0.0.0/8)      Class A
-      172.16.0.0  - 172.31.255.255     (172.16.0.0/12)   Class B
-      192.168.0.0 - 192.168.255.255    (192.168.0.0/16)  Class C
-   ```
-
-   Points to note
-   - **127.x.x.x is missing from the class table on purpose** — the whole block is reserved for `loopback`, so class A stops at 126.
-   - Reading just the first octet is enough to name the class. 192 → Class C, default mask `/24`.
-
-25. **0.0.5** *[North-West Power Generation Company Limited Assistant Manager (ICT); Date: 24 Feburary, 2024 Exam taker: BUET; GK:60, Written:40 [bitbox it book 372]]*
-
-   Answer: *(The question line appears to be incomplete in the paper — the first octet is missing. Reading it as the standard private address **10.0.0.5**, which is what this question almost certainly asked:)*
-
-   `10.0.0.5`
-
-   | Point | Value |
-   |---|---|
-   | Class | **Class A** (first octet 10 is in the range 1–126) |
-   | Default subnet mask | `255.0.0.0` (`/8`) |
-   | Type | **Private** address (RFC 1918 block `10.0.0.0/8`) |
-   | Network address | `10.0.0.0` |
-   | Broadcast address | `10.255.255.255` |
-   | Usable hosts in `10.0.0.0/8` | 2²⁴ − 2 = **1,67,77,214** |
-
-   Why the whole `10.x.x.x` block is popular
-   - It is the **largest** private block — over 1.6 crore addresses in one flat network. Large organisations use it because they can subnet it freely into departments without ever running out.
-   - Being private, it is never routed on the public internet. To reach the internet these hosts must pass through `NAT` (Network Address Translation), which swaps the private address for the organisation's public one.
-
-   Points to note
-   - If the address is instead read literally as `0.0.0.5`, it falls in the reserved `0.0.0.0/8` block, which RFC 1122 keeps for "this network" and which cannot be assigned to a host. `0.0.0.0` itself means "any address" — a server binds to it to listen on every interface.
-   - Both readings are worth one line in the exam; state which one you are answering.
-
-26. **0.0.1** *[North-West Power Generation Company Limited Assistant Manager (ICT); Date: 24 Feburary, 2024 Exam taker: BUET; GK:60, Written:40 [bitbox it book 372]]*
-
-   Answer: *(The question line appears to be incomplete in the paper — the first octet is missing. Reading it as **127.0.0.1**, which is what this question almost certainly asked:)*
-
-   `127.0.0.1` — the **loopback** address, also called `localhost`.
-
-   | Point | Value |
-   |---|---|
-   | Class | Technically Class A range, but **reserved** |
-   | Block | The whole `127.0.0.0/8` is reserved for loopback |
-   | Meaning | "This computer itself" |
-   | Default mask | `255.0.0.0` (`/8`) |
-   | Can it be assigned to a host? | **No** |
-
-   What loopback actually does
-   ```
-      A packet sent to 127.0.0.1 never reaches the network card.
-      The operating system turns it around inside the TCP/IP stack
-      and delivers it straight back to this same machine.
-
-         application  ->  TCP/IP stack  ->  back to application
-                          (never touches the cable or Wi-Fi)
-   ```
-
-   What it is used for
-   - **Testing the TCP/IP stack.** `ping 127.0.0.1` succeeding proves the networking software on the machine is working, even with the cable unplugged.
-   - **Local development.** A web server running on your own computer is reached at `http://127.0.0.1:8080` or `http://localhost:8080`.
-   - **Securing a service.** A database told to listen only on `127.0.0.1` cannot be reached from any other machine at all.
-
-   Points to note
-   - This is **why Class A stops at 126** instead of 127 — the entire 127 block was taken out for loopback.
-   - The IPv6 equivalent is `::1`.
-   - Read literally as `0.0.0.1`, the address belongs to the reserved `0.0.0.0/8` block and cannot be assigned to a host.
-
-27. **16.0.10** *[North-West Power Generation Company Limited Assistant Manager (ICT); Date: 24 Feburary, 2024 Exam taker: BUET; GK:60, Written:40 [bitbox it book 372]]*
-
-   Answer: *(The question line appears to be incomplete in the paper — the first octet is missing. Reading it as the standard private address **172.16.0.10**, which is what this question almost certainly asked:)*
-
-   `172.16.0.10`
-
-   | Point | Value |
-   |---|---|
-   | Class | **Class B** (first octet 172 is in the range 128–191) |
-   | Default subnet mask | `255.255.0.0` (`/16`) |
-   | Type | **Private** address (RFC 1918 block `172.16.0.0/12`) |
-   | Network address | `172.16.0.0` |
-   | Broadcast address | `172.16.255.255` |
-   | Usable hosts in `172.16.0.0/16` | 2¹⁶ − 2 = **65,534** |
-
-   Why "−2" in the host count
-   ```
-      Every network loses two addresses:
-
-         all host bits 0  ->  the NETWORK address   (172.16.0.0)
-         all host bits 1  ->  the BROADCAST address (172.16.255.255)
-
-      Neither can be given to a device, so usable = 2^n - 2
-   ```
-
-   The `172.16.0.0/12` block, carefully
-   - The private range here is **172.16.0.0 to 172.31.255.255** — that is 16 Class B networks, not the whole 172.x.x.x range.
-   - So `172.16.5.1` is private, but `172.40.5.1` is a **public** address belonging to somebody on the internet. This half-of-a-range detail is the exam's favourite trap in this block.
-
-   Points to note
-   - Read literally as `16.0.10` the address is not a valid IPv4 address at all, since IPv4 needs four octets. The intended address is `172.16.0.10`.
-   - Quick recall of the three private blocks: **10** (one Class A), **172.16–172.31** (sixteen Class B), **192.168** (256 Class C).
-
-28. **What are the various types of relationships in Database? Define them.** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 355]]*
+23. **What are the various types of relationships in Database? Define them.** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 355]]*
 
     Answer: In Relational Database Management Systems (RDBMS), table relationships define how data in one table is logically connected to data in another.
 
@@ -1230,7 +1042,7 @@ Write a Python program to calculate the tax based on the given income slabs.
       - Multiple records in Table A are linked to multiple records in Table B. Implemented via a junction/bridge table.
       - Example: `Student` and `Course` (A student can enroll in multiple courses, and a course can have many students).
 
-29. **(a) Write a short comparative note on “Static web page” and “Dynamic web page”. [4 marks]** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 332]]*
+24. **(a) Write a short comparative note on “Static web page” and “Dynamic web page”. [4 marks]** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 332]]*
 
    Answer: A **static** web page is stored ready-made on the server and sent to everyone exactly as it is. A **dynamic** web page is built fresh for each request, usually from a database, so different visitors can see different content.
 
@@ -1268,7 +1080,7 @@ Write a Python program to calculate the tax based on the given income slabs.
    - The output that reaches the browser is **HTML in both cases**. The difference is *when and how that HTML was made* — written by a person beforehand, or generated by the server at request time.
    - Modern sites mix both: product images and stylesheets are served statically from a `CDN` for speed, while prices and stock levels are generated dynamically.
 
-30. **(b) What is malware? State in short with some examples? [5 marks]** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 332]]*
+25. **(b) What is malware? State in short with some examples? [5 marks]** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 332]]*
 
    Answer: **Malware** (short for **mal**icious soft**ware**) is any program written deliberately to damage a computer, steal data from it, or get into it without the owner's permission.
 
@@ -1303,7 +1115,7 @@ Write a Python program to calculate the tax based on the given income slabs.
    Points to note
    - "Virus" is often used loosely to mean all malware. In an exam, be precise: **a virus is one type of malware**, defined by needing a host file.
 
-31. **(c) You have been given the responsibility of identifying software requirements from a customer. Which methods would you follow to gather those requirements? [5 marks]** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 333]]*
+26. **(c) You have been given the responsibility of identifying software requirements from a customer. Which methods would you follow to gather those requirements? [5 marks]** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 333]]*
 
    Answer: The activity is called **requirements elicitation** (or requirements gathering) — finding out from the customer, users and other stakeholders what the software must actually do.
 
@@ -1358,7 +1170,7 @@ Write a Python program to calculate the tax based on the given income slabs.
    - No single technique is enough — each one catches a different kind of requirement, so they are used together.
    - Finish by writing the agreed requirements into an **SRS** (Software Requirements Specification) and having the customer **sign it off**. A requirement that is not written down and agreed is the main cause of `scope creep` later.
 
-32. **Write short note : SMTP, RIP, RDBMS, ITSQN** *[Sheikh Kamal IT Training & Incubation Center Assistant Programmer/Instructor 04.08.2023 compact it 599 (ET: N/A)]*
+27. **Write short note : SMTP, RIP, RDBMS, ITSQN** *[Sheikh Kamal IT Training & Incubation Center Assistant Programmer/Instructor 04.08.2023 compact it 599 (ET: N/A)]*
 
 Answer:
     - SMTP (Simple Mail Transfer Protocol) — the push protocol used to SEND email from a client to a server and between mail servers. Uses port 25 (587 with authentication). It only sends; POP3 and IMAP are used to receive.
@@ -1366,7 +1178,7 @@ Answer:
     - RDBMS (Relational Database Management System) — software that stores data in related tables of rows and columns, enforces primary and foreign keys, and supports SQL and ACID transactions. Examples: Oracle, MySQL, PostgreSQL, SQL Server.
     - ITSQN — this acronym is not a standard IT term; it appears to be a transcription error in the question paper. The likely intended term is ISQL (Interactive SQL) or SQL itself.  <!-- verify -->
 
-33. **Write down the Meaning: MIME, PNG, JPGE, OSPF** *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 compact it 507 (ET: N/A)]*
+28. **Write down the Meaning: MIME, PNG, JPGE, OSPF** *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 compact it 507 (ET: N/A)]*
 
    Answer:
 
@@ -1395,7 +1207,7 @@ Answer:
    Points to note
    - The note that JPEG is named after a **committee** — the Joint Photographic Experts Group — is a favourite exam detail, because candidates assume it describes the format itself.
 
-34. **Here some idea in computer architecture. You fill the idea part of the table which describe the best? GUI, RAID, API, LRU** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 453 (ET: BUET)]*
+29. **Here some idea in computer architecture. You fill the idea part of the table which describe the best? GUI, RAID, API, LRU** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 453 (ET: BUET)]*
 | Term | Description |
 |---|---|
 | GUI |  |
@@ -1416,7 +1228,7 @@ Answer:
     - RAID levels: RAID 0 striping (speed, no redundancy), RAID 1 mirroring, RAID 5 striping with distributed parity, RAID 10 mirror plus stripe.
     - LRU is used in operating system page replacement and in CPU cache eviction; alternatives are FIFO and Optimal.
 
-35. **Full meaning of : HTTPs** *[EGCB Sub-Divisional Engineer (ICT) 28.01.2023 compact it 563 (ET: BUET)]*
+30. **Full meaning of : HTTPs** *[EGCB Sub-Divisional Engineer (ICT) 28.01.2023 compact it 563 (ET: BUET)]*
 
    Answer: `HTTPS` stands for **HyperText Transfer Protocol Secure**.
 
@@ -1448,7 +1260,7 @@ Answer:
    Points to note
    - A password typed on an `http://` page can be read by anyone on the same public Wi-Fi. This is why HTTPS is compulsory for any login or payment page, and why browsers now mark plain HTTP pages as "Not secure".
 
-36. **(ক) “Computer” এবং “Computer System' এই দুটি term এর মধ্যে পার্থক্য কি?** *[BPSC Sub-Assistant Maintenance Engineer 13.10.2022 compact it 703 (ET: N/A)]*
+31. **(ক) “Computer” এবং “Computer System' এই দুটি term এর মধ্যে পার্থক্য কি?** *[BPSC Sub-Assistant Maintenance Engineer 13.10.2022 compact it 703 (ET: N/A)]*
 
 Answer:
 
@@ -1469,7 +1281,7 @@ Answer:
 
     - In short: a computer is a component; a computer system is the whole working solution.
 
-37. **Write down the full meaning of SMTP?** *[BARC Data Entry Officer 10.09.2022 compact it 703 (ET: N/A)]*
+32. **Write down the full meaning of SMTP?** *[BARC Data Entry Officer 10.09.2022 compact it 703 (ET: N/A)]*
 
    Answer: `SMTP` stands for **Simple Mail Transfer Protocol**.
 
@@ -1504,7 +1316,7 @@ Answer:
    - The most common exam mistake is writing that SMTP receives email. It does **not** — SMTP is push (sending); POP3 and IMAP are pull (receiving).
    - SMTP by itself sends in plain text. `SMTPS`, or SMTP with `STARTTLS` on port 587, adds encryption.
 
-38. **What is first programming language?** *[BARC Data Entry Officer 10.09.2022 compact it 703 (ET: N/A)]*
+33. **What is first programming language?** *[BARC Data Entry Officer 10.09.2022 compact it 703 (ET: N/A)]*
 
    Answer: The answer depends on which "first" the question means, so it is worth knowing both.
 
@@ -1533,7 +1345,7 @@ Answer:
    Points to note
    - Before high-level languages, programs were written in `machine language` (binary) and then `assembly language`. Those are not usually counted as "programming languages" in this question, because they are machine-specific rather than high-level.
 
-39. **Image file এর extension নিচের কোনটি?** *[BTCL Junior Assistant Manager 2022 compact it 640 (ET: BUET)]*
+34. **Image file এর extension নিচের কোনটি?** *[BTCL Junior Assistant Manager 2022 compact it 640 (ET: BUET)]*
 
    Answer: সাধারণ image file extension গুলো হলো — `.jpg` / `.jpeg`, `.png`, `.gif`, `.bmp`, `.tiff`, `.svg`, `.webp`.
 
@@ -1561,7 +1373,7 @@ Answer:
    - `Lossy` মানে ফাইল ছোট করতে কিছু তথ্য ফেলে দেওয়া হয় (JPEG); `Lossless` মানে কিছুই হারায় না (PNG)। তাই লেখা বা ধারালো প্রান্তযুক্ত ছবি JPEG-এ সেভ করলে ঝাপসা হয়ে যায়।
    - `Raster` ছবি (JPEG, PNG) pixel দিয়ে তৈরি, বড় করলে ভেঙে যায়। `Vector` ছবি (SVG) গাণিতিক আকার দিয়ে তৈরি, যেকোনো আকারে নিখুঁত থাকে।
 
-40. **What is OCR? Write down the difference between OCR and OMR.** *[NPCBL Junior Assistant Manager (ICT) 2022 compact it 642 (ET: BUET)]*
+35. **What is OCR? Write down the difference between OCR and OMR.** *[NPCBL Junior Assistant Manager (ICT) 2022 compact it 642 (ET: BUET)]*
 
 Answer: OCR (Optical Character Recognition) is the technology that reads printed or handwritten TEXT from a scanned image and converts it into editable, machine-readable text.
 
@@ -1578,7 +1390,7 @@ Answer: OCR (Optical Character Recognition) is the technology that reads printed
 
     - A third related technology is MICR (Magnetic Ink Character Recognition), used on bank cheques, which reads characters printed in magnetic ink.
 
-41. **১৬. পূর্ণরূপ লিখুন: HTTP, POP, ATM, PROM** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 compact it 670 (ET: N/A)]*
+36. **১৬. পূর্ণরূপ লিখুন: HTTP, POP, ATM, PROM** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 compact it 670 (ET: N/A)]*
 
    Answer:
 
@@ -1598,7 +1410,7 @@ Answer: OCR (Optical Character Recognition) is the technology that reads printed
    Points to note
    - পরীক্ষায় সবচেয়ে বড় ফাঁদ: **SMTP পাঠায়, POP3/IMAP নামায়** — এই দুটি উল্টে ফেলা খুব সাধারণ ভুল।
 
-42. **Write short notes on: (i) RAM (ii) ROM (iii) Primary key (iv) Foreign key (v) Data** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 compact it 671 (ET: N/A)]*
+37. **Write short notes on: (i) RAM (ii) ROM (iii) Primary key (iv) Foreign key (v) Data** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 compact it 671 (ET: N/A)]*
 
 Answer:
 
@@ -1626,7 +1438,7 @@ Answer:
     - Raw, unprocessed facts and figures with no meaning on their own, such as `45`, `Rahim`, `2024`.
     - When data is processed and given context it becomes information — "Rahim scored 45 marks in 2024".
 
-43. **Write short answer on the following: (a) Plaintext (b) HTTP (c) Gateway used in \underline{\phantom{\text{Network}}} layer. (d) VIRUS full form (e) Who is the father of Computer? (f) What is Cyber security? (g) What is Malware? (h) Write the IEEE standards WiFi and WiMax. (i) Write two HTML empty tag.** *[CAAB Assistant Maintenance Engineer (AME) 2022 compact it 724 (ET: N/A)]*
+38. **Write short answer on the following: (a) Plaintext (b) HTTP (c) Gateway used in \underline{\phantom{\text{Network}}} layer. (d) VIRUS full form (e) Who is the father of Computer? (f) What is Cyber security? (g) What is Malware? (h) Write the IEEE standards WiFi and WiMax. (i) Write two HTML empty tag.** *[CAAB Assistant Maintenance Engineer (AME) 2022 compact it 724 (ET: N/A)]*
 
 Answer:
 
@@ -1640,7 +1452,7 @@ Answer:
     - (h) IEEE standards — Wi-Fi is IEEE 802.11 (802.11a/b/g/n/ac/ax); WiMAX is IEEE 802.16.
     - (i) Two HTML empty tags — `<br>` (line break) and `<img>` (image). Others: `<hr>`, `<input>`, `<meta>`, `<link>`. An empty tag has no closing tag and no content.
 
-44. **Write full form: DHCP, POP3, VSAT and LCD.** *[IDRA Assistant Network Administrator 2022 compact it 728 (ET: N/A)]*
+39. **Write full form: DHCP, POP3, VSAT and LCD.** *[IDRA Assistant Network Administrator 2022 compact it 728 (ET: N/A)]*
 
    Answer:
 
@@ -1660,7 +1472,7 @@ Answer:
    Points to note
    - A frequent follow-up asks the difference between `LCD` and `LED`: an LED monitor **is** an LCD panel — only the backlight technology differs. `OLED` is genuinely different, because each pixel emits its own light and needs no backlight at all.
 
-45. **বিশ্বের সবচেয়ে শক্তিশালী সুপার কম্পিউটারের নাম কী?** *[BWMRI Assistant Maintenance Engineer 2022 compact it 736 (ET: N/A)]*
+40. **বিশ্বের সবচেয়ে শক্তিশালী সুপার কম্পিউটারের নাম কী?** *[BWMRI Assistant Maintenance Engineer 2022 compact it 736 (ET: N/A)]*
 
 Answer: As of the TOP500 list of June 2026, the world's most powerful supercomputer is LineShine, installed at the National Supercomputing Centre in Shenzhen, China.
 
@@ -1679,7 +1491,7 @@ Answer: As of the TOP500 list of June 2026, the world's most powerful supercompu
 
     - Note: this ranking changes twice a year, at the ISC conference in June and SC in November, so the answer must be checked against the current TOP500 list.
 
-46. **“Copy and Paste” এর উদ্ভাবক কে?** *[BWMRI Assistant Maintenance Engineer 2022 compact it 736 (ET: N/A)]*
+41. **“Copy and Paste” এর উদ্ভাবক কে?** *[BWMRI Assistant Maintenance Engineer 2022 compact it 736 (ET: N/A)]*
 
    Answer: **Larry Tesler** — an American computer scientist who worked on human–computer interaction.
 
@@ -1703,7 +1515,7 @@ Answer: As of the TOP500 list of June 2026, the world's most powerful supercompu
    - The familiar shortcuts `Ctrl+X`, `Ctrl+C`, `Ctrl+V` were chosen because X, C and V sit next to each other at the bottom-left of the keyboard, so they can be pressed with one hand while the other holds the mouse.
    - Xerox PARC is also where the `graphical user interface`, the `mouse` as a mainstream device, `Ethernet` and the `laser printer` were developed — a remarkable amount of modern computing came from one laboratory.
 
-47. **Difference between Data and Information.** *[SPCB Sub-Assistant Programmer 2022 compact it 739 (ET: N/A)]*
+42. **Difference between Data and Information.** *[SPCB Sub-Assistant Programmer 2022 compact it 739 (ET: N/A)]*
 
    Answer: The difference is one of **processing**: `data` is raw material, `information` is the finished product.
 
@@ -1743,7 +1555,7 @@ Answer: As of the TOP500 list of June 2026, the world's most powerful supercompu
    - The key test to apply in an exam: **can a decision be made from it?** If yes, it is information; if it first needs processing, it is data.
    - One person's information can be another's data. A branch's monthly sales total is information to the branch manager, but data to the head office that will aggregate all branches.
 
-48. **Write down the full meaning: DHCP, ICMP, ACNS, GARP.** *[RAKUB Network System Engineer (PO) 10.10.2021 compact it 842 (ET: N/A)]*
+43. **Write down the full meaning: DHCP, ICMP, ACNS, GARP.** *[RAKUB Network System Engineer (PO) 10.10.2021 compact it 842 (ET: N/A)]*
 
    Answer:
 
@@ -1766,7 +1578,7 @@ Answer: As of the TOP500 list of June 2026, the world's most powerful supercompu
    Points to note
    - When an acronym has two valid expansions, write **both** with one line each and say which fits the context. That protects the mark either way, and is honest about the ambiguity.
 
-49. **How many bit is use of Unicode digit? (a) 8 (b) 16 (c) 20 (d) 24** *[BCC Assistant Programmer 12.02.2021 compact it 811 (ET: BUET)]*
+44. **How many bit is use of Unicode digit? (a) 8 (b) 16 (c) 20 (d) 24** *[BCC Assistant Programmer 12.02.2021 compact it 811 (ET: BUET)]*
 
    Answer: **(b) 16**
 
@@ -1797,7 +1609,7 @@ Answer: As of the TOP500 list of June 2026, the world's most powerful supercompu
    - Unicode-এর প্রথম ১২৮টি code point হুবহু ASCII-র মতোই, তাই পুরোনো ASCII ফাইল Unicode-এও ঠিকভাবে পড়া যায়।
    - `UTF-8`, `UTF-16` ও `UTF-32` হলো Unicode **লেখার পদ্ধতি** (encoding), Unicode নিজে নয়। UTF-8 আজ ওয়েবের মানদণ্ড, কারণ এটি ইংরেজি অক্ষরে মাত্র ১ বাইট খরচ করে।
 
-50. **Which year gmail is started? (a) 1998 (b) 1988 (c) 2004 (d) 2021** *[BCC Assistant Programmer 12.02.2021 compact it 812 (ET: BUET)]*
+45. **Which year gmail is started? (a) 1998 (b) 1988 (c) 2004 (d) 2021** *[BCC Assistant Programmer 12.02.2021 compact it 812 (ET: BUET)]*
 
    Answer: **(c) 2004**
 
@@ -1829,7 +1641,7 @@ Answer: As of the TOP500 list of June 2026, the world's most powerful supercompu
    Points to note
    - অপশন (a) ১৯৯৮ আসলে **Google সার্চ ইঞ্জিন** চালুর বছর — এখানেই পরীক্ষার্থীরা সবচেয়ে বেশি ভুল করেন। Gmail এসেছে তার ছয় বছর পরে।
 
-51. **Meaning of the GPS system? (a) Global Pointing System (b) Global Positioning System (c) Global Partion System (d) None** *[BCC Assistant Programmer 12.02.2021 compact it 812 (ET: BUET)]*
+46. **Meaning of the GPS system? (a) Global Pointing System (b) Global Positioning System (c) Global Partion System (d) None** *[BCC Assistant Programmer 12.02.2021 compact it 812 (ET: BUET)]*
 
    Answer: **(b) Global Positioning System**
 
@@ -1863,7 +1675,7 @@ Answer: As of the TOP500 list of June 2026, the world's most powerful supercompu
    - ভুল অপশনগুলো — "Global Pointing System" ও "Global Partion System" — আসল কোনো পরিভাষা নয়; শুধু বিভ্রান্ত করার জন্য দেওয়া।
    - GPS নিজে কোনো তথ্য **গ্রহণ** করে না, শুধু **সম্প্রচার** করে। আপনার ফোন স্যাটেলাইটের সংকেত শোনে মাত্র — তাই GPS ব্যবহার করলে স্যাটেলাইট আপনার অবস্থান জানতে পারে না।
 
-52. **পূর্ণরূপ লিখুন: BTRC, MICR, SMTP, Virus, Wimax.** *[BPSC Computer Operator 2021 compact it 780 (ET: N/A)]*
+47. **পূর্ণরূপ লিখুন: BTRC, MICR, SMTP, Virus, Wimax.** *[BPSC Computer Operator 2021 compact it 780 (ET: N/A)]*
 
    Answer:
 
@@ -1885,7 +1697,7 @@ Answer: As of the TOP500 list of June 2026, the world's most powerful supercompu
    Points to note
    - পরীক্ষায় সবচেয়ে সাধারণ ফাঁদ: **SMTP পাঠায়, POP3/IMAP নামায়** — এই দুটি গুলিয়ে ফেলা।
 
-53. **Internet চালু হয় কত সালে?** *[BPSC Computer Operator 2021 compact it 781 (ET: N/A)]*
+48. **Internet চালু হয় কত সালে?** *[BPSC Computer Operator 2021 compact it 781 (ET: N/A)]*
 
    Answer: ইন্টারনেটের সূচনা ধরা হয় **১৯৬৯ সাল** থেকে, যখন `ARPANET` চালু হয়।
 
@@ -1915,7 +1727,7 @@ Answer: As of the TOP500 list of June 2026, the world's most powerful supercompu
    - প্রশ্নে যদি "আধুনিক ইন্টারনেট" বা "TCP/IP চালুর বছর" বলা থাকে, উত্তর **১৯৮৩**। শুধু "ইন্টারনেট চালু" বললে **১৯৬৯**।
    - বাংলাদেশে ইন্টারনেট আসে **১৯৯৩** সালে (অফলাইন ইমেইল) এবং পূর্ণ `VSAT` সংযোগ **১৯৯৬** সালে।
 
-54. **আধুনিক Computer এর জনক কাকে বলা হয়?** *[BPSC Computer Operator 2021 compact it 781 (ET: N/A)]*
+49. **আধুনিক Computer এর জনক কাকে বলা হয়?** *[BPSC Computer Operator 2021 compact it 781 (ET: N/A)]*
 
    Answer: **চার্লস ব্যাবেজ (Charles Babbage)**-কে সাধারণত **কম্পিউটারের জনক** বলা হয়, এবং বাংলাদেশের পরীক্ষাগুলোতে "আধুনিক কম্পিউটারের জনক" প্রশ্নের প্রত্যাশিত উত্তরও তিনিই।
 
@@ -1944,7 +1756,7 @@ Answer: As of the TOP500 list of June 2026, the world's most powerful supercompu
    - সবচেয়ে নিরাপদ উত্তর: **Charles Babbage** লিখে এক লাইনে যোগ করুন যে Alan Turing-কে আধুনিক কম্পিউটার বিজ্ঞানের জনক এবং von Neumann-কে stored-program স্থাপত্যের জনক বলা হয়। এতে প্রশ্নের শব্দ যা-ই হোক, নম্বর নিরাপদ থাকে।
    - আরেকটি নাম মনে রাখুন: **Ada Lovelace**-কে বলা হয় **প্রথম প্রোগ্রামার**, যিনি Babbage-এর Analytical Engine-এর জন্য অ্যালগরিদম লিখেছিলেন।
 
-55. **Unicode এর মাধ্যমে সম্ভাব্য কতগুলো চিহ্নকে নির্দিষ্ট করা যায়?** *[BPSC Computer Operator 2021 compact it 781 (ET: N/A)]*
+50. **Unicode এর মাধ্যমে সম্ভাব্য কতগুলো চিহ্নকে নির্দিষ্ট করা যায়?** *[BPSC Computer Operator 2021 compact it 781 (ET: N/A)]*
 
    Answer: Unicode-এর ১৬-বিট পরিসরে **৬৫,৫৩৬টি (2¹⁶)** চিহ্ন নির্দিষ্ট করা যায়। তবে সম্পূর্ণ Unicode আজ এর চেয়ে অনেক বড় — মোট **১১,১৪,১১২টি** code point।
 
@@ -1975,7 +1787,7 @@ Answer: As of the TOP500 list of June 2026, the world's most powerful supercompu
    - প্রশ্নে "১৬ বিট দিয়ে" বা "Unicode-এর মাধ্যমে" বলা থাকলে প্রত্যাশিত উত্তর **৬৫,৫৩৬**। "মোট কতগুলো" জানতে চাইলে **১১,১৪,১১২**।
    - `UCS-2` encoding দুই বাইট ব্যবহার করে, তাই এটি কেবল প্রথম ৬৫,৫৩৬টি code point লিখতে পারে। `UTF-8` ও `UTF-16` পুরো পরিসরটাই সামলাতে পারে, আর UTF-8 আজ ওয়েবের মানদণ্ড।
 
-56. **Computer এর IQ কত?** *[BPSC Computer Operator 2021 compact it 781 (ET: N/A)]*
+51. **Computer এর IQ কত?** *[BPSC Computer Operator 2021 compact it 781 (ET: N/A)]*
 
    Answer: কম্পিউটারের IQ **শূন্য (০)**।
 
@@ -2000,7 +1812,7 @@ Answer: As of the TOP500 list of June 2026, the world's most powerful supercompu
    Points to note
    - আজকের `Artificial Intelligence` এই ছবিটা কিছুটা বদলেছে — AI সিস্টেম data থেকে শেখে ও সিদ্ধান্ত দেয়। তবু সেটিও **Narrow AI**: একটিমাত্র নির্দিষ্ট কাজে দক্ষ, মানুষের মতো সাধারণ বুদ্ধিমত্তা নয়। তাই প্রচলিত পরীক্ষার উত্তর এখনো **শূন্য**।
 
-57. **Bangla font এর উদ্ভাবক কে?** *[BPSC Computer Operator 2021 compact it 781 (ET: N/A)]*
+52. **Bangla font এর উদ্ভাবক কে?** *[BPSC Computer Operator 2021 compact it 781 (ET: N/A)]*
 
    Answer: বাংলা কম্পিউটার ফন্ট ও কীবোর্ডের ক্ষেত্রে সবচেয়ে বেশি উচ্চারিত নাম **মোস্তাফা জব্বার**, যিনি `বিজয়` (Bijoy) বাংলা কীবোর্ড ও সফটওয়্যারের উদ্ভাবক।
 
@@ -2024,7 +1836,7 @@ Answer: As of the TOP500 list of June 2026, the world's most powerful supercompu
    - প্রশ্নের শব্দ দেখে উত্তর বদলায়: **"বিজয় কীবোর্ডের উদ্ভাবক"** → মোস্তাফা জব্বার; **"প্রথম বাংলা সফটওয়্যার"** → শহীদলিপি (সাইফ উদ দোহা শহীদ); **"অভ্রর নির্মাতা"** → মেহদী হাসান খান।
    - "বাংলা ফন্টের উদ্ভাবক" প্রশ্নে সাধারণত **মোস্তাফা জব্বার**-ই প্রত্যাশিত উত্তর।
 
-58. **Write the correct Answer: (i) If x=2+3*7\%4/2-3 compile the result x is? (ii) Which of the following algorithms are based on the divide and conquar aproach? (iii) The Internetworking protocol is known as _____. (iv) Locking protocols are used in database management system for _____. (v) File permission is given rwxrw---x, if change the permission with chmod 701 then the permission is _____. (vi) Which is the true? a. adjacency matrix is better then dense graph b. adjacency matrix is better then sparse graph c. both a and b d. none (vii) If the resources are always preempted from the same process _____ can occur. (same type) (viii) What is invoked to create an object in Java? (ix) In the architecture of a database system the external level is the _____. (x) Check sum is used in communication for _____ error detection.** *[BPDB Assistant Engineer (CSE) 2021 compact it 815-816 (ET: BUET)]*
+53. **Write the correct Answer: (i) If x=2+3*7\%4/2-3 compile the result x is? (ii) Which of the following algorithms are based on the divide and conquar aproach? (iii) The Internetworking protocol is known as _____. (iv) Locking protocols are used in database management system for _____. (v) File permission is given rwxrw---x, if change the permission with chmod 701 then the permission is _____. (vi) Which is the true? a. adjacency matrix is better then dense graph b. adjacency matrix is better then sparse graph c. both a and b d. none (vii) If the resources are always preempted from the same process _____ can occur. (same type) (viii) What is invoked to create an object in Java? (ix) In the architecture of a database system the external level is the _____. (x) Check sum is used in communication for _____ error detection.** *[BPDB Assistant Engineer (CSE) 2021 compact it 815-816 (ET: BUET)]*
 
 Answer:
 
@@ -2063,7 +1875,7 @@ Answer:
     (x) Error detection — the checksum detects errors but cannot correct them.
     - The sender adds the data words and sends the complement of the sum. The receiver adds everything including the checksum; a result of all 1s means no error was detected.
 
-59. **Facebook এর জনক কে?** *[DMLC Assistant Teacher (ICT) 2021 compact it 826 (ET: N/A)]*
+54. **Facebook এর জনক কে?** *[DMLC Assistant Teacher (ICT) 2021 compact it 826 (ET: N/A)]*
 
    Answer: **মার্ক জাকারবার্গ (Mark Zuckerberg)**।
 
@@ -2096,7 +1908,7 @@ Answer:
    Points to note
    - Facebook ও Gmail — দুটিই **২০০৪** সালে চালু হয়। পরীক্ষায় সাল মেলানোর প্রশ্নে এটি কাজে লাগে।
 
-60. **Write the full form of: VIRUS, BIOS, DoS attack, OSPF, DVD, WiFi.** *[BCC CA Monitoring System Project 2021 compact it 830 (ET: N/A)]*
+55. **Write the full form of: VIRUS, BIOS, DoS attack, OSPF, DVD, WiFi.** *[BCC CA Monitoring System Project 2021 compact it 830 (ET: N/A)]*
 
    Answer:
 
@@ -2119,7 +1931,7 @@ Answer:
    - `VIRUS` and `WiFi` are both **backronyms** — expansions invented after the name. They are still the expected exam answers.
    - Do not confuse a `virus` (attaches to a file, needs the user to run it) with a `worm` (copies itself across a network with no user action at all).
 
-61. **Write the full form: TCP/IP, DHCP, XML, PoSQL, CSMA** *[BOF Assistant Engineer (EEE/ME/CSE) 2021 compact it 920 (ET: N/A)]*
+56. **Write the full form: TCP/IP, DHCP, XML, PoSQL, CSMA** *[BOF Assistant Engineer (EEE/ME/CSE) 2021 compact it 920 (ET: N/A)]*
 
    Answer:
 
@@ -2155,7 +1967,7 @@ Answer:
    Points to note
    - When a question paper contains an obviously misprinted acronym, do not invent an expansion. Give the closest real term, say why, and move on — that earns the mark honestly.
 
-62. **Which It company nickname is “The Big Blue”?** *[BSEC Assistant Director (MIS) 2021 compact it 938 (ET: IBA)]*
+57. **Which It company nickname is “The Big Blue”?** *[BSEC Assistant Director (MIS) 2021 compact it 938 (ET: IBA)]*
 
    Answer: **IBM** — International Business Machines Corporation.
 
@@ -2183,7 +1995,7 @@ Answer:
    Points to note
    - Do not confuse **Big Blue** (IBM, the company) with **Deep Blue** (the IBM chess computer). Exams set this trap often.
 
-63. **Whose codename was Longhorn?** *[BSEC Assistant Director (MIS) 2021 compact it 938 (ET: IBA)]*
+58. **Whose codename was Longhorn?** *[BSEC Assistant Director (MIS) 2021 compact it 938 (ET: IBA)]*
 
    Answer: **Windows Vista** — "Longhorn" was Microsoft's internal codename for it during development.
 
@@ -2210,7 +2022,7 @@ Answer:
    - A **codename** is an internal working name used while a product is being built, so that teams and partners can talk about it before marketing chooses the real name. Microsoft traditionally used North American ski resorts and towns — Whistler, Blackcomb, Longhorn (a bar between those two resorts).
    - Vista is remembered for being heavy on hardware and unpopular, and Windows 7 (2009) largely replaced it.
 
-64. **What does COBOL stand for?** *[BSEC Assistant Director (MIS) 2021 compact it 938 (ET: IBA)]*
+59. **What does COBOL stand for?** *[BSEC Assistant Director (MIS) 2021 compact it 938 (ET: IBA)]*
 
    Answer: `COBOL` stands for **COmmon Business-Oriented Language**.
 
@@ -2241,7 +2053,7 @@ Answer:
    - COBOL is old but far from dead. A very large share of the world's banking, insurance and government mainframe systems still runs on it, and COBOL programmers remain in demand for maintenance.
    - Compare with `FORTRAN` (**FORmula TRANslation**, 1957) — built for *scientific and mathematical* work, while COBOL was built for *business* work.
 
-65. **১৭. কোন প্রজন্মের কম্পিউটারে VLSI (Very Large Scale Integration) চিপ ব্যবহার শুরু হয়?** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 compact it 942 (ET: N/A)]*
+60. **১৭. কোন প্রজন্মের কম্পিউটারে VLSI (Very Large Scale Integration) চিপ ব্যবহার শুরু হয়?** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 compact it 942 (ET: N/A)]*
 
    Answer: **চতুর্থ প্রজন্মের (Fourth Generation)** কম্পিউটারে `VLSI` চিপ ব্যবহার শুরু হয়।
 
@@ -2273,7 +2085,7 @@ Answer:
    - সবচেয়ে সাধারণ ফাঁদ: **IC = তৃতীয় প্রজন্ম**, কিন্তু **VLSI = চতুর্থ প্রজন্ম**। দুটোই "চিপ", তাই গুলিয়ে যায়। মনে রাখার সহজ সূত্র — VLSI মানেই মাইক্রোপ্রসেসর, আর মাইক্রোপ্রসেসর মানেই চতুর্থ প্রজন্ম।
    - কিছু বইয়ে চতুর্থ প্রজন্মকে `LSI/VLSI` দুটোই বলা হয়, আর পঞ্চম প্রজন্মকে `ULSI`। পরীক্ষায় "VLSI" লেখা থাকলে উত্তর নিশ্চিতভাবেই **চতুর্থ প্রজন্ম**।
 
-66. **JPEG and RAID full form কি?** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 943-944 (ET: N/A)]*
+61. **JPEG and RAID full form কি?** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 943-944 (ET: N/A)]*
 
    Answer:
 
@@ -2304,7 +2116,7 @@ Answer:
    - `RAID`-এর "I" আগে **Inexpensive** ছিল, পরে **Independent** করা হয়েছে — দুটোই পরীক্ষায় গ্রহণযোগ্য।
    - **RAID কোনো ব্যাকআপ নয়।** ভুল করে ফাইল মুছে ফেললে RAID সেটি সব ডিস্কেই মুছে দেবে। RAID শুধু **হার্ডওয়্যার নষ্ট হওয়া** থেকে বাঁচায়।
 
-67. **VGA, EGA এর পূর্ণ নাম লিখ।** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 944 (ET: N/A)]*
+62. **VGA, EGA এর পূর্ণ নাম লিখ।** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 944 (ET: N/A)]*
 
    Answer:
 
@@ -2337,7 +2149,7 @@ Answer:
    - `VGA`-র "A" **Array**, "Adapter" নয় — কারণ এটি একটিমাত্র সমন্বিত চিপ হিসেবে তৈরি হয়েছিল। অনেক ওয়েবসাইটে ভুলভাবে "Video Graphics Adapter" লেখা থাকে। পরীক্ষায় **Array** লিখুন।
    - `VGA` এতটাই সর্বজনীন হয়ে যায় যে আজও মনিটরের নীল রঙের ১৫-পিন D-sub সংযোগকারীটিকে **VGA port** বলা হয়, যদিও সেই স্ট্যান্ডার্ড বহু আগেই পেরিয়ে এসেছি। আধুনিক বিকল্প — `HDMI` ও `DisplayPort`।
 
-68. **পূর্ণরূপ লিখ: (a) LTE (b) IOT (c) RDBMS (d) FORTRAN** *[PGCL Sub Assistant Engineer (CSE) 2021 compact it 947-948 (ET: BUET)]*
+63. **পূর্ণরূপ লিখ: (a) LTE (b) IOT (c) RDBMS (d) FORTRAN** *[PGCL Sub Assistant Engineer (CSE) 2021 compact it 947-948 (ET: BUET)]*
 
    Answer:
 
@@ -2376,7 +2188,7 @@ Answer:
    Points to note
    - `FORTRAN` (বিজ্ঞান, ১৯৫৭) আর `COBOL` (ব্যবসা, ১৯৫৯) — এই জোড়াটি একসাথে মনে রাখুন, পরীক্ষায় প্রায়ই পাশাপাশি আসে।
 
-69. **Write down the full meaning: (i) DNS (ii) TCP (iii) FTP (iv) ARP (v) UDP** *[PGCB Sub-Assistant Engineer (CSE) 2020 compact it 1045-1046 (ET: BUET)]*
+64. **Write down the full meaning: (i) DNS (ii) TCP (iii) FTP (iv) ARP (v) UDP** *[PGCB Sub-Assistant Engineer (CSE) 2020 compact it 1045-1046 (ET: BUET)]*
 
    Answer:
 
@@ -2429,7 +2241,7 @@ Answer:
    Points to note
    - `RARP` (Reverse ARP) does the opposite of ARP — it finds an IP address from a known MAC address. It is obsolete now, replaced by `DHCP`.
 
-70. **(ক) আকার আকৃতি ও ক্ষমতার ভিত্তিতে Digital Computer-এর প্রকারভেদ আলোচনা করুন।** *[16th NTRCA Lecturer (ICT) (CSE): 2019 compact it 1066-1067 (ET: N/A)]*
+65. **(ক) আকার আকৃতি ও ক্ষমতার ভিত্তিতে Digital Computer-এর প্রকারভেদ আলোচনা করুন।** *[16th NTRCA Lecturer (ICT) (CSE): 2019 compact it 1066-1067 (ET: N/A)]*
 
 Answer: By size, capacity and processing power, digital computers are divided into four types.
 
@@ -2460,7 +2272,7 @@ Answer: By size, capacity and processing power, digital computers are divided in
 
     - A workstation is a high-end microcomputer built for engineering, CAD and graphics work.
 
-71. **Answer the following question** *[NWPGCL Assistant Engineer (CSE) 2019 compact it 1154 (ET: RUET)]*
+66. **Answer the following question** *[NWPGCL Assistant Engineer (CSE) 2019 compact it 1154 (ET: RUET)]*
    a) Write the abbreviation of the following terms: HTTP, GUI and ALU.
    b) How many bits in IPv6 address?
    c) What is used as a barrier to protect network host/computer?
@@ -2482,7 +2294,7 @@ Answer: By size, capacity and processing power, digital computers are divided in
    - Types: packet-filtering, stateful inspection, proxy (application-level) and next-generation firewalls.
    - It may be hardware, software or both.
 
-72. **Short question:** *[BINA Assistant Programmer 2019 compact it 1154 (ET: IBA)]*
+67. **Short question:** *[BINA Assistant Programmer 2019 compact it 1154 (ET: IBA)]*
    a) What is full name of ASCII?
    b) The short cut key to replace a data with another in an Excel sheet is \_\_\_.
    c) What is full of USB?
@@ -2528,7 +2340,7 @@ Answer: By size, capacity and processing power, digital computers are divided in
    - (j) OSI layers from bottom: Physical, Data Link, Network, Transport, Session, Presentation, Application.
    - (l) 16 bits refers to the original Unicode / BMP; modern Unicode extends to 1,114,112 code points across 17 planes.
 
-73. **Write the full form of following topics:** *[Palli Sanchay Bank Assistant Programmer 2018 compact it 1168 (ET: N/A)]*
+68. **Write the full form of following topics:** *[Palli Sanchay Bank Assistant Programmer 2018 compact it 1168 (ET: N/A)]*
     - JPEG
     - LCD
     - NTFS
@@ -2563,7 +2375,7 @@ Answer: By size, capacity and processing power, digital computers are divided in
    Points to note
    - Remember it as one sentence: **SMTP pushes mail out; POP3 and IMAP pull mail in.**
 
-74. **Explain URL, FTP, ASCII and BIOS** *[Multiple Ministry Assistant Programmer 2017 compact it 1229-1230 (ET: N/A)]*
+69. **Explain URL, FTP, ASCII and BIOS** *[Multiple Ministry Assistant Programmer 2017 compact it 1229-1230 (ET: N/A)]*
 
 Answer:
 
@@ -2590,7 +2402,7 @@ Answer:
     - Settings are stored in CMOS memory, kept alive by a small battery.
     - Modern machines use UEFI instead, which supports disks larger than 2 TB, faster boot and Secure Boot.
 
-75. **Describe about Firewalls, Microcontroller, COCOMO, Query Optimization, Genetic algorithm and UML.** *[ICT Ministry Assistant Programmer 2017 compact it 1241 (ET: N/A)]*
+70. **Describe about Firewalls, Microcontroller, COCOMO, Query Optimization, Genetic algorithm and UML.** *[ICT Ministry Assistant Programmer 2017 compact it 1241 (ET: N/A)]*
 
 Answer:
 
@@ -2624,7 +2436,7 @@ Answer:
     - Behavioural diagrams: use case, sequence, activity, state, collaboration.
     - Class diagrams and use case diagrams are the two most used in practice.
 
-76. **You have created a file containing 1 million characters. Suppose you want to save the file in ASCII format. How much memory space in MB in needed to store the file?** *[Bangladesh Bank Assistant Maintenance Engineer 2016 compact it 1264 (ET: N/A)]*
+71. **You have created a file containing 1 million characters. Suppose you want to save the file in ASCII format. How much memory space in MB in needed to store the file?** *[Bangladesh Bank Assistant Maintenance Engineer 2016 compact it 1264 (ET: N/A)]*
 
    Answer: About **0.95 MB** — which for exam purposes is "roughly 1 MB".
 
@@ -2674,7 +2486,7 @@ Answer:
    - State **which standard you used**. Both 0.95 MB and 1 MB are correct; an answer that shows the conversion and names the standard gets full marks either way.
    - A common slip is writing 1,000,000 bits instead of bytes. The question says *characters*, and one ASCII character is one **byte**.
 
-77. **Explain URL, VOIP and Broadband.** *[Bangladesh Bank Assistant Maintenance Engineer 2016 compact it 1264 (ET: N/A)]*
+72. **Explain URL, VOIP and Broadband.** *[Bangladesh Bank Assistant Maintenance Engineer 2016 compact it 1264 (ET: N/A)]*
 
 Answer:
 
@@ -2695,7 +2507,70 @@ Answer:
     - Types: DSL/ADSL over telephone lines, cable over TV coaxial, fibre optic (FTTH), wireless broadband (Wi-Fi, WiMAX) and mobile broadband (4G LTE, 5G) and satellite.
     - Key advantage over dial-up: always connected, far higher speed, and the telephone line stays usable.
 
-78. **Solve a memory address calculation problem given the number of pages, frames, and page size. [সম্পূর্ণ প্রশ্ন সংগ্রহ করা সম্ভব হয়নি]** *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [bitbox it book 229]]*
+73. **A CPU has 512 pages of each size 2 KB, and total frames = 128. Determine the length of logical address and physical address.** *[Bangladesh Bridge Authority Post: Assistant Programmer; Date: 12 July, 2025 Exam Taker: IBA; Written: 80 Marks Tech: 3*10=30, Non-Tech: Bangla 10, Math 10, English 15, GK 15 [bitbox it book 92]]*
+
+   Answer: **Logical address = 20 bits, Physical address = 18 bits.**
+
+   The idea first
+   - In `paging`, the program's memory is cut into equal **pages**, and physical RAM is cut into **frames** of exactly the same size. Any page can go into any free frame.
+   - So every address has **two parts**:
+   ```
+      Logical address  =  [ page number  |  offset ]
+      Physical address =  [ frame number |  offset ]
+
+      The offset is the position inside the page/frame,
+      and because page size = frame size, the offset is
+      the SAME number of bits in both addresses.
+   ```
+
+   Given
+   ```
+      Number of pages  = 512   = 2^9
+      Page size        = 2 KB  = 2 x 1024 = 2048 bytes = 2^11
+      Number of frames = 128   = 2^7
+   ```
+
+   Step 1 — offset bits (same for both)
+   ```
+      offset bits = log2(page size) = log2(2^11) = 11 bits
+   ```
+
+   Step 2 — logical address
+   ```
+      page number bits = log2(512) = log2(2^9) = 9 bits
+
+      Logical address = page bits + offset bits
+                      = 9 + 11
+                      = 20 bits
+   ```
+
+   Step 3 — physical address
+   ```
+      frame number bits = log2(128) = log2(2^7) = 7 bits
+
+      Physical address = frame bits + offset bits
+                       = 7 + 11
+                       = 18 bits
+   ```
+
+   Summary
+
+   | Quantity | Working | Answer |
+   |---|---|---|
+   | Offset | log₂(2048) | **11 bits** |
+   | Page number | log₂(512) | 9 bits |
+   | **Logical address** | 9 + 11 | **20 bits** |
+   | Frame number | log₂(128) | 7 bits |
+   | **Physical address** | 7 + 11 | **18 bits** |
+   | Logical address space | 2²⁰ | 1 MB |
+   | Physical address space | 2¹⁸ | 256 KB |
+
+   Points to note
+   - Here the **logical space (1 MB) is bigger than the physical space (256 KB)**. That is perfectly normal — it is exactly what `virtual memory` allows. Pages not currently needed sit on the disk.
+   - The page table for this process has **512 entries**, one per page, and each entry stores a **7-bit frame number**.
+   - Shortcut to remember: **offset = log₂(page size); the other part = log₂(how many pages or frames); add them.**
+
+74. **Solve a memory address calculation problem given the number of pages, frames, and page size. [সম্পূর্ণ প্রশ্ন সংগ্রহ করা সম্ভব হয়নি]** *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [bitbox it book 229]]*
 
    Answer: *(The full question text could not be collected. The standard method for every version of this question is given below, with a worked example.)*
 
@@ -2741,7 +2616,7 @@ Answer:
    - Convert everything to a **power of 2 first**. 2 KB is not "2000" — it is 2 × 1024 = 2¹¹. Forgetting this is the single most common mistake.
    - The logical address space may legitimately be **larger** than the physical one; that is what virtual memory is for.
 
-79. **c) Enter annotation (any 5)** *[Ministry of Finance Programmer 2013 compact it 1273 (ET: N/A)]*
+75. **c) Enter annotation (any 5)** *[Ministry of Finance Programmer 2013 compact it 1273 (ET: N/A)]*
    i. Search Engine
    ii. Operating System
    iii. Website
@@ -2782,7 +2657,7 @@ Answer:
    - OCR (Optical Character Recognition) reads printed or handwritten TEXT from a scanned image and converts it into editable text. Used for scanning books, number plates and passports.
    - OMR (Optical Mark Recognition) detects filled MARKS at fixed positions on a pre-printed form. Used for MCQ answer sheets, ballots and surveys. It is faster and more accurate than OCR because it only checks whether a position is dark.
 
-80. **What are the characteristics and elements of a computer system?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 1277-1278 (ET: N/A)]*
+76. **What are the characteristics and elements of a computer system?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 1277-1278 (ET: N/A)]*
 
    Answer: A computer system is judged by its **characteristics** (what it is good at) and is built from **five elements** that must all be present for it to be useful.
 
@@ -2845,6 +2720,131 @@ Answer:
    Points to note
    - **CPU = ALU + Control Unit + Registers.** The memory unit is *not* part of the CPU in this classic block diagram, although modern processors do hold cache on the chip.
    - A frequent exam trap: the **control unit controls but does not calculate**; the **ALU calculates but does not control**.
+
+77. **168.0.1** *[North-West Power Generation Company Limited Assistant Manager (ICT); Date: 24 Feburary, 2024 Exam taker: BUET; GK:60, Written:40 [bitbox it book 372]]*
+
+   Answer: *(The question line appears to be incomplete in the paper — the first octet is missing. Reading it as the standard private address **192.168.0.1**, which is what this question almost certainly asked:)*
+
+   `192.168.0.1`
+
+   | Point | Value |
+   |---|---|
+   | Class | **Class B** (first octet 192 is in the range 128–191… see the note) |
+   | Actual class | **Class C** — 192 falls in 192–223 |
+   | Default subnet mask | `255.255.255.0` (`/24`) |
+   | Type | **Private** address (RFC 1918 block `192.168.0.0/16`) |
+   | Common use | The default gateway / router login address on home and office LANs |
+
+   The IPv4 address classes
+
+   | Class | First octet range | Default mask | Networks / hosts |
+   |---|---|---|---|
+   | **A** | 1 – 126 | `255.0.0.0` (/8) | few networks, 1.6 crore hosts each |
+   | **B** | 128 – 191 | `255.255.0.0` (/16) | 16,384 networks, 65,534 hosts each |
+   | **C** | 192 – 223 | `255.255.255.0` (/24) | many networks, 254 hosts each |
+   | D | 224 – 239 | — | Multicast |
+   | E | 240 – 255 | — | Reserved / experimental |
+
+   The private ranges (RFC 1918) — never routed on the public internet
+   ```
+      10.0.0.0    - 10.255.255.255     (10.0.0.0/8)      Class A
+      172.16.0.0  - 172.31.255.255     (172.16.0.0/12)   Class B
+      192.168.0.0 - 192.168.255.255    (192.168.0.0/16)  Class C
+   ```
+
+   Points to note
+   - **127.x.x.x is missing from the class table on purpose** — the whole block is reserved for `loopback`, so class A stops at 126.
+   - Reading just the first octet is enough to name the class. 192 → Class C, default mask `/24`.
+
+78. **0.0.5** *[North-West Power Generation Company Limited Assistant Manager (ICT); Date: 24 Feburary, 2024 Exam taker: BUET; GK:60, Written:40 [bitbox it book 372]]*
+
+   Answer: *(The question line appears to be incomplete in the paper — the first octet is missing. Reading it as the standard private address **10.0.0.5**, which is what this question almost certainly asked:)*
+
+   `10.0.0.5`
+
+   | Point | Value |
+   |---|---|
+   | Class | **Class A** (first octet 10 is in the range 1–126) |
+   | Default subnet mask | `255.0.0.0` (`/8`) |
+   | Type | **Private** address (RFC 1918 block `10.0.0.0/8`) |
+   | Network address | `10.0.0.0` |
+   | Broadcast address | `10.255.255.255` |
+   | Usable hosts in `10.0.0.0/8` | 2²⁴ − 2 = **1,67,77,214** |
+
+   Why the whole `10.x.x.x` block is popular
+   - It is the **largest** private block — over 1.6 crore addresses in one flat network. Large organisations use it because they can subnet it freely into departments without ever running out.
+   - Being private, it is never routed on the public internet. To reach the internet these hosts must pass through `NAT` (Network Address Translation), which swaps the private address for the organisation's public one.
+
+   Points to note
+   - If the address is instead read literally as `0.0.0.5`, it falls in the reserved `0.0.0.0/8` block, which RFC 1122 keeps for "this network" and which cannot be assigned to a host. `0.0.0.0` itself means "any address" — a server binds to it to listen on every interface.
+   - Both readings are worth one line in the exam; state which one you are answering.
+
+79. **0.0.1** *[North-West Power Generation Company Limited Assistant Manager (ICT); Date: 24 Feburary, 2024 Exam taker: BUET; GK:60, Written:40 [bitbox it book 372]]*
+
+   Answer: *(The question line appears to be incomplete in the paper — the first octet is missing. Reading it as **127.0.0.1**, which is what this question almost certainly asked:)*
+
+   `127.0.0.1` — the **loopback** address, also called `localhost`.
+
+   | Point | Value |
+   |---|---|
+   | Class | Technically Class A range, but **reserved** |
+   | Block | The whole `127.0.0.0/8` is reserved for loopback |
+   | Meaning | "This computer itself" |
+   | Default mask | `255.0.0.0` (`/8`) |
+   | Can it be assigned to a host? | **No** |
+
+   What loopback actually does
+   ```
+      A packet sent to 127.0.0.1 never reaches the network card.
+      The operating system turns it around inside the TCP/IP stack
+      and delivers it straight back to this same machine.
+
+         application  ->  TCP/IP stack  ->  back to application
+                          (never touches the cable or Wi-Fi)
+   ```
+
+   What it is used for
+   - **Testing the TCP/IP stack.** `ping 127.0.0.1` succeeding proves the networking software on the machine is working, even with the cable unplugged.
+   - **Local development.** A web server running on your own computer is reached at `http://127.0.0.1:8080` or `http://localhost:8080`.
+   - **Securing a service.** A database told to listen only on `127.0.0.1` cannot be reached from any other machine at all.
+
+   Points to note
+   - This is **why Class A stops at 126** instead of 127 — the entire 127 block was taken out for loopback.
+   - The IPv6 equivalent is `::1`.
+   - Read literally as `0.0.0.1`, the address belongs to the reserved `0.0.0.0/8` block and cannot be assigned to a host.
+
+80. **16.0.10** *[North-West Power Generation Company Limited Assistant Manager (ICT); Date: 24 Feburary, 2024 Exam taker: BUET; GK:60, Written:40 [bitbox it book 372]]*
+
+   Answer: *(The question line appears to be incomplete in the paper — the first octet is missing. Reading it as the standard private address **172.16.0.10**, which is what this question almost certainly asked:)*
+
+   `172.16.0.10`
+
+   | Point | Value |
+   |---|---|
+   | Class | **Class B** (first octet 172 is in the range 128–191) |
+   | Default subnet mask | `255.255.0.0` (`/16`) |
+   | Type | **Private** address (RFC 1918 block `172.16.0.0/12`) |
+   | Network address | `172.16.0.0` |
+   | Broadcast address | `172.16.255.255` |
+   | Usable hosts in `172.16.0.0/16` | 2¹⁶ − 2 = **65,534** |
+
+   Why "−2" in the host count
+   ```
+      Every network loses two addresses:
+
+         all host bits 0  ->  the NETWORK address   (172.16.0.0)
+         all host bits 1  ->  the BROADCAST address (172.16.255.255)
+
+      Neither can be given to a device, so usable = 2^n - 2
+   ```
+
+   The `172.16.0.0/12` block, carefully
+   - The private range here is **172.16.0.0 to 172.31.255.255** — that is 16 Class B networks, not the whole 172.x.x.x range.
+   - So `172.16.5.1` is private, but `172.40.5.1` is a **public** address belonging to somebody on the internet. This half-of-a-range detail is the exam's favourite trap in this block.
+
+   Points to note
+   - Read literally as `16.0.10` the address is not a valid IPv4 address at all, since IPv4 needs four octets. The intended address is `172.16.0.10`.
+   - Quick recall of the three private blocks: **10** (one Class A), **172.16–172.31** (sixteen Class B), **192.168** (256 Class C).
 
 ### English Language (Grammar & Usage) (11)
 
