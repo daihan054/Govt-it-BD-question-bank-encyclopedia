@@ -773,7 +773,7 @@
 
 ## Application Layer Protocols (68)
 
-1. **What is the default port number of HTTPS?** *[Assistant Maintenance Engineer 28-11-2026]*  
+1. **What is the default port number of HTTPS?** *[Assistant Maintenance Engineer 28-11-2026], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    A) 22  
    B) 80  
    C) 443  
@@ -1863,7 +1863,7 @@
    answer: খ — /24  
    explanation: Ten subnets need 4 borrowed bits (2⁴ = 16 ≥ 10), so /20 + 4 = /24.
 
-11. **Which of the following is a private IP address?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 45 (ET: N/A)]*  
+11. **Which of the following is a private IP address?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 45 (ET: N/A)], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (ক) 12.0.0.1  
    (খ) 168.172.19.39  
    (গ) 172.15.14.36  

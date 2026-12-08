@@ -1,15 +1,15 @@
 <!-- TOC START -->
-**Table of Contents** — 9 subtopics · 248 questions
+**Table of Contents** — 9 subtopics · 255 questions
 
 MCQ **practice questions** for **C Programming** — with answers and explanations. These came from no real exam, so they are kept out of `all-previous-year-question/mcq/` and are never counted in the previous-year count reports.
 
-- [Output Tracing (43)](#output-tracing-43)
+- [Output Tracing (45)](#output-tracing-45)
 - [Arrays & Functions (41)](#arrays--functions-41)
-- [Data Types & Variables (35)](#data-types--variables-35)
-- [Operators & Expressions (34)](#operators--expressions-34)
+- [Data Types & Variables (36)](#data-types--variables-36)
+- [Operators & Expressions (36)](#operators--expressions-36)
 - [Programming Concepts (31)](#programming-concepts-31)
 - [Pointers & Memory Allocation (29)](#pointers--memory-allocation-29)
-- [Control Statements & Loops (18)](#control-statements--loops-18)
+- [Control Statements & Loops (20)](#control-statements--loops-20)
 - [Storage Classes & Scope (12)](#storage-classes--scope-12)
 - [Recursion (5)](#recursion-5)
 
@@ -17,7 +17,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
 ---
 
-## Output Tracing (43)
+## Output Tracing (45)
 
 1. **The following program:** *[nipu bhai mcq 34]*  
    ```c
@@ -680,6 +680,27 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: b — 5
    explanation: Post-increment assigns old value first, so a becomes
 
+44. **What is the output of the following C code?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+   ```c
+   int i; if (printf("4")) i = 6; else i = 1; printf("%d", i);
+   ```
+   (a) 41  
+   (b) 1  
+   (c) 46  
+   (d) 6
+
+   answer: c — 46  
+   explanation: printf("4") prints 4 and returns 1 (true), so i = 6 and the output is 46.
+
+45. **What is the output of: char \*s = "Computer"; printf("%d", strlen(s));** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+   (a) 9  
+   (b) 7  
+   (c) Undefined  
+   (d) 8
+
+   answer: d — 8  
+   explanation: strlen counts the characters of "Computer" (8), without the null terminator.
+
 ## Arrays & Functions (41)
 
 1. **Choose the false statements** *[nipu bhai mcq 52]*  
@@ -1148,7 +1169,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: c — int
    explanation: main() typically returns int in standard C
 
-## Data Types & Variables (35)
+## Data Types & Variables (36)
 
 1. **Which of the following is true for variable names in C?** *[nipu bhai mcq 32]*  
    (a) They can contain alphanumeric characters as well as special characters  
@@ -1499,7 +1520,16 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: a — int variable_name;
    explanation: Valid C identifier cannot contain hyphen and cannot start with digit.
 
-## Operators & Expressions (34)
+36. **Suppose a C program has the floating constant 2.5. What is the best way to treat it as a float data type?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+   (a) 2.5d  
+   (b) float(2.5)  
+   (c) 2.5f  
+   (d) (double)2.5
+
+   answer: c — 2.5f  
+   explanation: The suffix f or F makes the constant a float literal.
+
+## Operators & Expressions (36)
 
 1. **a << 1 is equivalent to** *[nipu bhai mcq 34]*  
    (a) Multiplying a by 2  
@@ -1878,6 +1908,24 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    answer: b — Returns the size of a variable type in bytes
    explanation: sizeof returns memory size in bytes of the operand/type.
+
+35. **The statement printf("%d", 4 ? 0 ? 3 : 8 : 5); prints** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+   (a) 8  
+   (b) 3  
+   (c) 5  
+   (d) 0
+
+   answer: a — 8  
+   explanation: It is evaluated as 4 ? (0 ? 3 : 8) : 5. Since 4 is true we take (0 ? 3 : 8) which is 8.
+
+36. **#define SQ(x) x\*x What is printed by printf("%d", SQ(4+1));** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+   (a) 9  
+   (b) 16  
+   (c) 10  
+   (d) 25
+
+   answer: a — 9  
+   explanation: The macro expands to 4+1\*4+1 = 4+4+1 = 9.
 
 ## Programming Concepts (31)
 
@@ -2560,7 +2608,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: d — ->
    explanation: Arrow operator -> dereferences pointer and accesses member.
 
-## Control Statements & Loops (18)
+## Control Statements & Loops (20)
 
 1. **Unrestricted use of goto is harmful, because it** *[nipu bhai mcq 173]*  
    (a) Makes debugging difficult  
@@ -2780,6 +2828,27 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    answer: a — for
    explanation: for is a valid loop in C
+
+19. **How many times will the loop iterate?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+   ```c
+   for (i = 1; i != 9; i += 2) printf("%d", i);
+   ```
+   (a) Infinite  
+   (b) 9  
+   (c) 4  
+   (d) 5
+
+   answer: c — 4  
+   explanation: i takes the values 1, 3, 5, 7; when i becomes 9 the condition i != 9 is false, so the body runs 4 times.
+
+20. **Which statement terminates a loop immediately in C?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+   (a) continue  
+   (b) exit loop  
+   (c) return only  
+   (d) break
+
+   answer: d — break  
+   explanation: break leaves the loop at once; continue only skips to the next iteration.
 
 ## Storage Classes & Scope (12)
 

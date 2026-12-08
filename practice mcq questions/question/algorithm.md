@@ -1,13 +1,13 @@
 <!-- TOC START -->
-**Table of Contents** — 9 subtopics · 223 questions
+**Table of Contents** — 9 subtopics · 229 questions
 
 MCQ **practice questions** for **Algorithm** — questions and options only. These came from no real exam, so they are kept out of `all-previous-year-question/mcq/` and are never counted in the previous-year count reports.
 
-- [Sorting Algorithms (55)](#sorting-algorithms-55)
+- [Sorting Algorithms (58)](#sorting-algorithms-58)
 - [Graph Algorithms (43)](#graph-algorithms-43)
-- [Complexity & Analysis (37)](#complexity--analysis-37)
-- [Dynamic Programming & Greedy (35)](#dynamic-programming--greedy-35)
-- [Algorithm Design Paradigms (28)](#algorithm-design-paradigms-28)
+- [Complexity & Analysis (38)](#complexity--analysis-38)
+- [Dynamic Programming & Greedy (36)](#dynamic-programming--greedy-36)
+- [Algorithm Design Paradigms (29)](#algorithm-design-paradigms-29)
 - [Searching Algorithms (13)](#searching-algorithms-13)
 - [NP-Completeness & Computability (5)](#np-completeness--computability-5)
 - [String Matching & Computational Geometry (4)](#string-matching--computational-geometry-4)
@@ -17,7 +17,7 @@ MCQ **practice questions** for **Algorithm** — questions and options only. The
 
 ---
 
-## Sorting Algorithms (55)
+## Sorting Algorithms (58)
 
 1. **The binary tree sort implemented using a self–balancing binary search tree takes ____ time is worst case.** *[nipu bhai mcq 132]*  
    (a) O(nlogn)  
@@ -355,6 +355,24 @@ MCQ **practice questions** for **Algorithm** — questions and options only. The
    (c) Quick Sort  
    (d) Merge Sort
 
+56. **For randomized quicksort (random pivot), the average-case and worst-case time complexities are** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+   (a) O(n log n) and O(n²)  
+   (b) O(n log n) and O(n)  
+   (c) O(n²) and O(n³)  
+   (d) O(n) and O(n²)
+
+57. **How many swaps does bubble sort need to sort 3, 1, 2 in ascending order?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+   (a) 1  
+   (b) 6  
+   (c) 2  
+   (d) 3
+
+58. **Which sorting algorithm is the best choice for an almost sorted array?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+   (a) Merge sort  
+   (b) Selection sort  
+   (c) Heap sort  
+   (d) Insertion sort
+
 ## Graph Algorithms (43)
 
 1. **Which traversal method uses a queue?** *[nipu bhai mcq 122]*  
@@ -639,7 +657,7 @@ MCQ **practice questions** for **Algorithm** — questions and options only. The
    (c) Bellman-Ford  
    (d) Floyd-Warshall
 
-## Complexity & Analysis (37)
+## Complexity & Analysis (38)
 
 1. **The Complexity of an algorithm depends upon ________** *[nipu bhai mcq 143]*  
    (a) Time only  
@@ -932,7 +950,13 @@ MCQ **practice questions** for **Algorithm** — questions and options only. The
    (c) O(n²)  
    (d) O(log n)
 
-## Dynamic Programming & Greedy (35)
+38. **Solve T(n) = 2T(n/2) + n.** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+   (a) Θ(n log n)  
+   (b) Θ(n²)  
+   (c) Θ(log n)  
+   (d) Θ(n)
+
+## Dynamic Programming & Greedy (36)
 
 1. **An algorithm which uses the past results and uses them to find the new results is ____** *[nipu bhai mcq 143]*  
    (a) Brute Force  
@@ -1144,7 +1168,13 @@ MCQ **practice questions** for **Algorithm** — questions and options only. The
    (c) Solve overlapping subproblems and store results  
    (d) Use greedy choice at every step
 
-## Algorithm Design Paradigms (28)
+36. **Which of the following is a greedy algorithm?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+   (a) Floyd-Warshall algorithm  
+   (b) Merge sort  
+   (c) Bellman-Ford algorithm  
+   (d) Kruskal's algorithm
+
+## Algorithm Design Paradigms (29)
 
 1. **An algorithm in which we divide the problem into subproblems and then we combine the subsolutions to form a solution to is known as ____________** *[nipu bhai mcq 142]*  
    (a) Brute Force  
@@ -1361,6 +1391,12 @@ MCQ **practice questions** for **Algorithm** — questions and options only. The
    (b) Catalan numbers  
    (c) Factorial of a number  
    (d) Fibonacci series
+
+29. **Which of the following algorithms uses divide and conquer?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+   (a) Bubble sort  
+   (b) Selection sort  
+   (c) Merge sort  
+   (d) Linear search
 
 ## Searching Algorithms (13)
 

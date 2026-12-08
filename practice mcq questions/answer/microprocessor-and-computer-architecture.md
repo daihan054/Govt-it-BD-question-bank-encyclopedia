@@ -1,10 +1,10 @@
 <!-- TOC START -->
-**Table of Contents** — 10 subtopics · 292 questions
+**Table of Contents** — 10 subtopics · 294 questions
 
 MCQ **practice questions** for **Microprocessor & Computer Architecture** — with answers and explanations. These came from no real exam, so they are kept out of `all-previous-year-question/mcq/` and are never counted in the previous-year count reports.
 
 - [CPU & Registers (78)](#cpu--registers-78)
-- [Memory Hierarchy (56)](#memory-hierarchy-56)
+- [Memory Hierarchy (57)](#memory-hierarchy-57)
 - [Intel 8085 & 8086 Microprocessors (37)](#intel-8085--8086-microprocessors-37)
 - [Pipelining & Hazards (33)](#pipelining--hazards-33)
 - [Addressing Modes & Instruction Formats (29)](#addressing-modes--instruction-formats-29)
@@ -12,7 +12,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 - [Control Unit & Microprogramming (18)](#control-unit--microprogramming-18)
 - [Interrupts & I/O (17)](#interrupts--io-17)
 - [Secondary Storage (HDD & Disk Organization) (5)](#secondary-storage-hdd--disk-organization-5)
-- [RAID & Storage Architecture (1)](#raid--storage-architecture-1)
+- [RAID & Storage Architecture (2)](#raid--storage-architecture-2)
 
 <!-- TOC END -->
 
@@ -726,7 +726,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    answer: a — Distributed  
    explanation: The SCSI uses distributed arbitration to select the device to give the BUS control.
 
-## Memory Hierarchy (56)
+## Memory Hierarchy (57)
 
 1. **Non-volatility is an important advantage of** *[nipu bhai mcq 224]*  
    (a) CCD's  
@@ -1231,6 +1231,15 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    answer: a — Semiconductors
    explanation: Primary memory uses semiconductor storage cells, which let it work at electronic speed. Hard disks, CDs and tapes are secondary storage.
+
+57. **Which of the following is at the top (fastest) of the memory hierarchy?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+   (a) Secondary storage  
+   (b) Registers  
+   (c) Magnetic tape  
+   (d) Main memory
+
+   answer: b — Registers  
+   explanation: Registers are the fastest and smallest memory.
 
 ## Intel 8085 & 8086 Microprocessors (37)
 
@@ -2741,7 +2750,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    answer: d — 8
    explanation: One head per surface, so 8 heads.
 
-## RAID & Storage Architecture (1)
+## RAID & Storage Architecture (2)
 
 1. **Which RAID level provides fault tolerance and striping without parity?** *[nipu bhai mcq 374]*  
    (a) RAID 0  
@@ -2753,3 +2762,12 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    explanation: - RAID 0 → striping only (no fault tolerance)
    - RAID 1 → mirroring (fault tolerant)  
    - RAID 5/6 → parity-based
+
+2. **Which RAID level gives the highest speed at the cost of reliability?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+   (a) RAID 5  
+   (b) RAID 0  
+   (c) RAID 6  
+   (d) RAID 1
+
+   answer: b — RAID 0  
+   explanation: RAID 0 stripes data without redundancy.

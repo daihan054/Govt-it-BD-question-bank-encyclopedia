@@ -590,7 +590,7 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    answer: c — Eliminate the use of project planning and testing  
    explanation: Testing is a major part of each software development process which can't be avoided.
 
-60. **Which SDLC model is built around risk analysis in every cycle?** *[nipu bhai mcq clouditorg exam]*  
+60. **Which SDLC model is built around risk analysis in every cycle?** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) Spiral model  
    (b) Waterfall model  
    (c) Big bang model  
@@ -2472,7 +2472,7 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - (c) High device storage → Not critical for testing app functionality.  
    - (d) Desktop resolution → Relevant for desktop apps, not mobile.
 
-17. **Testing done by real users in the real environment with actual data is** *[nipu bhai mcq clouditorg exam]*  
+17. **Testing done by real users in the real environment with actual data is** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) alpha testing  
    (b) beta testing  
    (c) unit testing  

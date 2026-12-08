@@ -1,14 +1,14 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 105 questions
+**Table of Contents** — 7 subtopics · 107 questions
 
 MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with answers and explanations. These came from no real exam, so they are kept out of `all-previous-year-question/mcq/` and are never counted in the previous-year count reports.
 
 - [OOP Concepts & Principles (29)](#oop-concepts--principles-29)
 - [Java Programming (19)](#java-programming-19)
-- [Polymorphism & Overloading (15)](#polymorphism--overloading-15)
+- [Polymorphism & Overloading (16)](#polymorphism--overloading-16)
 - [Constructors & Destructors (14)](#constructors--destructors-14)
 - [Inheritance (13)](#inheritance-13)
-- [Encapsulation & Access Modifiers (8)](#encapsulation--access-modifiers-8)
+- [Encapsulation & Access Modifiers (9)](#encapsulation--access-modifiers-9)
 - [Exception Handling (7)](#exception-handling-7)
 
 <!-- TOC END -->
@@ -466,7 +466,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    answer: d — long
    explanation: long has the largest integer capacity among listed types.
 
-## Polymorphism & Overloading (15)
+## Polymorphism & Overloading (16)
 
 1. **Use of pointers or reference to an abstract class gives rise to which among the following feature?** *[nipu bhai mcq 76]*  
    (a) Static Polymorphism  
@@ -602,6 +602,15 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    answer: c — same name with different number/types of parameters
    explanation: Overloading is same method name with different parameter list.
+
+16. **Which OOP feature allows the same operation to behave differently depending on the object?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+   (a) Abstraction  
+   (b) Inheritance  
+   (c) Encapsulation  
+   (d) Polymorphism
+
+   answer: d — Polymorphism  
+   explanation: Polymorphism means many forms of one operation.
 
 ## Constructors & Destructors (14)
 
@@ -875,7 +884,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    answer: a — Private  
    explanation: It is a rule, that when a derived class inherits the base class in private access mode, all the members of base class gets derived as private members of the derived class.
 
-## Encapsulation & Access Modifiers (8)
+## Encapsulation & Access Modifiers (9)
 
 1. **Data hiding in OOP is achieved using:** *[nipu bhai mcq 83]*  
    (a) Inheritance  
@@ -948,6 +957,15 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    answer: b — Encapsulation
    explanation: Encapsulation wraps data and methods into a class and restricts direct access.
+
+9. **Which OOP characteristic binds data and methods together as one unit?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+   (a) Projection  
+   (b) Encapsulation  
+   (c) Polymorphism  
+   (d) Inheritance
+
+   answer: b — Encapsulation  
+   explanation: Encapsulation wraps data and the methods that work on it into a class.
 
 ## Exception Handling (7)
 

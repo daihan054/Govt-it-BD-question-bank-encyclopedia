@@ -1,13 +1,13 @@
 <!-- TOC START -->
-**Table of Contents** — 9 subtopics · 223 questions
+**Table of Contents** — 9 subtopics · 229 questions
 
 MCQ **practice questions** for **Algorithm** — with answers and explanations. These came from no real exam, so they are kept out of `all-previous-year-question/mcq/` and are never counted in the previous-year count reports.
 
-- [Sorting Algorithms (55)](#sorting-algorithms-55)
+- [Sorting Algorithms (58)](#sorting-algorithms-58)
 - [Graph Algorithms (43)](#graph-algorithms-43)
-- [Complexity & Analysis (37)](#complexity--analysis-37)
-- [Dynamic Programming & Greedy (35)](#dynamic-programming--greedy-35)
-- [Algorithm Design Paradigms (28)](#algorithm-design-paradigms-28)
+- [Complexity & Analysis (38)](#complexity--analysis-38)
+- [Dynamic Programming & Greedy (36)](#dynamic-programming--greedy-36)
+- [Algorithm Design Paradigms (29)](#algorithm-design-paradigms-29)
 - [Searching Algorithms (13)](#searching-algorithms-13)
 - [NP-Completeness & Computability (5)](#np-completeness--computability-5)
 - [String Matching & Computational Geometry (4)](#string-matching--computational-geometry-4)
@@ -17,7 +17,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
 
 ---
 
-## Sorting Algorithms (55)
+## Sorting Algorithms (58)
 
 1. **The binary tree sort implemented using a self–balancing binary search tree takes ____ time is worst case.** *[nipu bhai mcq 132]*  
    (a) O(nlogn)  
@@ -520,6 +520,33 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    answer: b — Bubble Sort
    explanation: Bubble Sort compares adjacent pairs and swaps if needed.
 
+56. **For randomized quicksort (random pivot), the average-case and worst-case time complexities are** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+   (a) O(n log n) and O(n²)  
+   (b) O(n log n) and O(n)  
+   (c) O(n²) and O(n³)  
+   (d) O(n) and O(n²)
+
+   answer: a — O(n log n) and O(n²)  
+   explanation: Random pivots make bad splits unlikely, but the worst case is still quadratic.
+
+57. **How many swaps does bubble sort need to sort 3, 1, 2 in ascending order?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+   (a) 1  
+   (b) 6  
+   (c) 2  
+   (d) 3
+
+   answer: c — 2  
+   explanation: Swaps equal the number of inversions: (3,1) and (3,2) = 2.
+
+58. **Which sorting algorithm is the best choice for an almost sorted array?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+   (a) Merge sort  
+   (b) Selection sort  
+   (c) Heap sort  
+   (d) Insertion sort
+
+   answer: d — Insertion sort  
+   explanation: Insertion sort runs in O(n + number of inversions), which is nearly linear for almost sorted data.
+
 ## Graph Algorithms (43)
 
 1. **Which traversal method uses a queue?** *[nipu bhai mcq 122]*  
@@ -933,7 +960,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    answer: a — Kruskal
    explanation: Kruskal is a classic MST algorithm.
 
-## Complexity & Analysis (37)
+## Complexity & Analysis (38)
 
 1. **The Complexity of an algorithm depends upon ________** *[nipu bhai mcq 143]*  
    (a) Time only  
@@ -1337,7 +1364,16 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    answer: c — O(n²)
    explanation: The two nested loops each run n times, so the time complexity is O(n²).
 
-## Dynamic Programming & Greedy (35)
+38. **Solve T(n) = 2T(n/2) + n.** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+   (a) Θ(n log n)  
+   (b) Θ(n²)  
+   (c) Θ(log n)  
+   (d) Θ(n)
+
+   answer: a — Θ(n log n)  
+   explanation: n^(log₂2) = n matches f(n) = n, so the Master theorem gives Θ(n log n).
+
+## Dynamic Programming & Greedy (36)
 
 1. **An algorithm which uses the past results and uses them to find the new results is ____** *[nipu bhai mcq 143]*  
    (a) Brute Force  
@@ -1654,7 +1690,16 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    answer: c — Solve overlapping subproblems and store results
    explanation: DP stores solved overlapping subproblems to avoid recomputation.
 
-## Algorithm Design Paradigms (28)
+36. **Which of the following is a greedy algorithm?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+   (a) Floyd-Warshall algorithm  
+   (b) Merge sort  
+   (c) Bellman-Ford algorithm  
+   (d) Kruskal's algorithm
+
+   answer: d — Kruskal's algorithm  
+   explanation: Kruskal's algorithm repeatedly picks the smallest-weight edge that does not form a cycle.
+
+## Algorithm Design Paradigms (29)
 
 1. **An algorithm in which we divide the problem into subproblems and then we combine the subsolutions to form a solution to is known as ____________** *[nipu bhai mcq 142]*  
    (a) Brute Force  
@@ -1955,6 +2000,15 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
 
    answer: a — Euler's totient function
    explanation: Euler's totient function φ(N) counts the integers from 1 to N that are coprime to N.
+
+29. **Which of the following algorithms uses divide and conquer?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+   (a) Bubble sort  
+   (b) Selection sort  
+   (c) Merge sort  
+   (d) Linear search
+
+   answer: c — Merge sort  
+   explanation: Merge sort splits the list, sorts the parts and merges them.
 
 ## Searching Algorithms (13)
 

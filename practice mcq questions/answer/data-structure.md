@@ -1,11 +1,11 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 267 questions
+**Table of Contents** — 7 subtopics · 274 questions
 
 MCQ **practice questions** for **Data Structure** — with answers and explanations. These came from no real exam, so they are kept out of `all-previous-year-question/mcq/` and are never counted in the previous-year count reports.
 
-- [Tree & Binary Search Tree (84)](#tree--binary-search-tree-84)
-- [Stack & Queue (60)](#stack--queue-60)
-- [Graphs & Graph Theory (30)](#graphs--graph-theory-30)
+- [Tree & Binary Search Tree (88)](#tree--binary-search-tree-88)
+- [Stack & Queue (61)](#stack--queue-61)
+- [Graphs & Graph Theory (32)](#graphs--graph-theory-32)
 - [Data Structure Basics (28)](#data-structure-basics-28)
 - [Hashing & Hash Tables (27)](#hashing--hash-tables-27)
 - [Linked List (22)](#linked-list-22)
@@ -15,7 +15,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
 ---
 
-## Tree & Binary Search Tree (84)
+## Tree & Binary Search Tree (88)
 
 1. **Which of the following is not an advantage of trees?** *[nipu bhai mcq 111]*  
    (a) Hierarchical structure  
@@ -779,7 +779,43 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    answer: b — No, a full binary tree is not necessarily complete
    explanation: A Full Binary Tree has nodes with either 0 or 2 children. A Complete Binary Tree requires all levels to be fully filled except possibly the last, which must be filled left to right. They are distinct structural concepts.
 
-## Stack & Queue (60)
+85. **Keys 8, 3, 10, 1, 6 are inserted into an empty BST. Its inorder traversal is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+   (a) 10, 8, 6, 3, 1  
+   (b) 8, 3, 1, 6, 10  
+   (c) 1, 3, 6, 8, 10  
+   (d) 1, 6, 3, 10, 8
+
+   answer: c — 1, 3, 6, 8, 10  
+   explanation: Inorder traversal of a BST gives the keys in ascending order.
+
+86. **Keys 12, 5, 18, 2, 9, 15, 20, 1 are inserted into an empty BST. How many nodes are in the left subtree of the root?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+   (a) 3  
+   (b) 7  
+   (c) 4  
+   (d) 5
+
+   answer: c — 4  
+   explanation: Keys smaller than 12 are 5, 2, 9 and 1, so the left subtree has 4 nodes.
+
+87. **A binary tree has root 20, left child 10 and right child 30. Its post-order traversal is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+   (a) 30, 10, 20  
+   (b) 10, 30, 20  
+   (c) 20, 10, 30  
+   (d) 10, 20, 30
+
+   answer: b — 10, 30, 20  
+   explanation: Post-order is left, right, root.
+
+88. **Keys 25, 10, 12, 15, 30, 28, 35 are inserted into an empty BST. What is its height (maximum distance of a leaf from the root)?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+   (a) 2  
+   (b) 6  
+   (c) 3  
+   (d) 4
+
+   answer: c — 3  
+   explanation: The longest path is 25 → 10 → 12 → 15, which has 3 edges.
+
+## Stack & Queue (61)
 
 1. **Consider the implementation of the stack using partially filled array. What goes wrong, if we try to store the top of the stack at location [0] and the bottom of the stack at the last position of the array:** *[nipu bhai mcq 106]*  
    (a) Both push and pop would require non-linear time  
@@ -1333,7 +1369,16 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    answer: a — O(1)
    explanation: If enqueue simply pushes the element onto Stack 1, the operation takes O(1) time. The expensive O(n) operation of moving elements between stacks only happens during a dequeue.
 
-## Graphs & Graph Theory (30)
+61. **The value of the postfix expression 4 5 + 3 \* is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+   (a) 19  
+   (b) 23  
+   (c) 27  
+   (d) 17
+
+   answer: c — 27  
+   explanation: (4 + 5) x 3 = 27.
+
+## Graphs & Graph Theory (32)
 
 1. **What is the maximum number of edges in a simple graph with 5 vertices?** *[nipu bhai mcq 121], [nipu bhai mcq clouditorg exam]*  
    (a) 5  
@@ -1606,6 +1651,24 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    answer: c — Both BFS and DFS
    explanation: Both BFS and DFS can detect cycles with parent tracking.
+
+31. **What is the maximum number of edges in a simple graph with 6 vertices?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+   (a) 15  
+   (b) 6  
+   (c) 12  
+   (d) 30
+
+   answer: a — 15  
+   explanation: n(n-1)/2 = 6 x 5 / 2 = 15.
+
+32. **Which data structure is used for Breadth First Traversal of a graph?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+   (a) Queue  
+   (b) Stack  
+   (c) Array  
+   (d) Tree
+
+   answer: a — Queue  
+   explanation: BFS visits vertices level by level using a queue.
 
 ## Data Structure Basics (28)
 

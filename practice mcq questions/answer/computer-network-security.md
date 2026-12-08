@@ -1,10 +1,10 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 64 questions
+**Table of Contents** — 7 subtopics · 66 questions
 
 MCQ **practice questions** for **Computer Network Security** — with answers and explanations. These came from no real exam, so they are kept out of `all-previous-year-question/mcq/` and are never counted in the previous-year count reports.
 
-- [Cyber Attacks & Threats (33)](#cyber-attacks--threats-33)
-- [Security Principles (CIA Triad) (10)](#security-principles-cia-triad-10)
+- [Cyber Attacks & Threats (34)](#cyber-attacks--threats-34)
+- [Security Principles (CIA Triad) (11)](#security-principles-cia-triad-11)
 - [Cryptography (9)](#cryptography-9)
 - [Malware & Security Threats (6)](#malware--security-threats-6)
 - [Security Protocols (4)](#security-protocols-4)
@@ -15,7 +15,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
 ---
 
-## Cyber Attacks & Threats (33)
+## Cyber Attacks & Threats (34)
 
 1. **An attack that floods a server with traffic from many sources is** *[nipu bhai mcq clouditorg exam]*  
    (a) phishing  
@@ -89,7 +89,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: b — Session hijacking
    explanation: Session hijacking steals the session ID or cookie; HTTPS, HttpOnly/Secure cookies, timeouts and a new session ID after login are the defences.
 
-9. **Which of the following is a passive attack?** *[nipu bhai mcq clouditorg exam]*  
+9. **Which of the following is a passive attack?** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) DoS  
    (b) IP spoofing  
    (c) Packet sniffing  
@@ -188,7 +188,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: c — filters network traffic using security rules
    explanation: It allows or blocks traffic.
 
-20. **What is Firewall?** *[nipu bhai mcq clouditorg exam]*  
+20. **What is Firewall?** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) A device used for printing documents  
    (b) A network security system that filters network traffic  
    (c) A software used for creating presentations  
@@ -314,9 +314,18 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: c — A WAF
    explanation: A packet filter checks only headers (IP/port); a WAF understands HTTP content and can detect injection.
 
-## Security Principles (CIA Triad) (10)
+34. **Which statement about IDS and IPS is correct?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+   (a) Both only block  
+   (b) IDS detects and alerts; IPS detects and blocks  
+   (c) Both only alert  
+   (d) IDS blocks, IPS only alerts
 
-1. **The CIA triad stands for** *[nipu bhai mcq clouditorg exam]*  
+   answer: b — IDS detects and alerts; IPS detects and blocks  
+   explanation: An IPS sits inline and can block attacks automatically.
+
+## Security Principles (CIA Triad) (11)
+
+1. **The CIA triad stands for** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) Control, Identity, Access  
    (b) Cipher, Integrity, Authentication  
    (c) Confidentiality, Identity, Authorization  
@@ -406,6 +415,15 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: d — Authentication, then authorization
    explanation: The system first checks who you are (authentication) and then decides what you may do (authorization).
 
+11. **A DoS attack mainly affects which goal of the CIA triad?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+   (a) Authentication  
+   (b) Integrity  
+   (c) Availability  
+   (d) Confidentiality
+
+   answer: c — Availability  
+   explanation: DoS makes the service unavailable to legitimate users.
+
 ## Cryptography (9)
 
 1. **Which one is a symmetric-key algorithm?** *[nipu bhai mcq clouditorg exam]*  
@@ -444,7 +462,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: c — Salted Hash
    explanation: Salted hashing stores passwords safely and defeats rainbow tables.
 
-5. **Which cryptographic algorithm is asymmetric?** *[nipu bhai mcq clouditorg exam]*  
+5. **Which cryptographic algorithm is asymmetric?** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) DES  
    (b) AES  
    (c) Triple DES  
@@ -453,7 +471,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: d — RSA
    explanation: RSA uses a public/private key pair; DES, AES and 3DES are symmetric.
 
-6. **Which of the following is mainly used to check the integrity of a file?** *[nipu bhai mcq clouditorg exam]*  
+6. **Which of the following is mainly used to check the integrity of a file?** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) A VPN  
    (b) A firewall  
    (c) A proxy server  
@@ -518,7 +536,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: d — Backdoor
    explanation: A backdoor lets an attacker get back into a compromised system remotely.
 
-4. **Which malware spreads by itself across a network without needing a host file or user action?** *[nipu bhai mcq clouditorg exam]*  
+4. **Which malware spreads by itself across a network without needing a host file or user action?** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) Virus  
    (b) Trojan  
    (c) Worm  

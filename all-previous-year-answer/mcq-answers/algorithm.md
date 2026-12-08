@@ -30,7 +30,7 @@
    answer: b — O(n log n), O(n²)
    explanation: Random pivots give O(n log n) on average, but the worst case is still O(n^2).
 
-2. **Which of the following correctly describes the Bubble Sort algorithm?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 154], [nipu bhai mcq clouditorg exam]*  
+2. **Which of the following correctly describes the Bubble Sort algorithm?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 154], [nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) It repeatedly selects the smallest element and swaps it with the first unsorted element.  
    (b) It divides the list into halves recursively and merges sorted halves  
    (c) It repeatedly compares adjacent elements and swaps them if out of order.  
@@ -47,7 +47,7 @@
 
    answer: a — N(N-1)/2
 
-4. **Which of the following sorting algorithms can be used to sort a random linked list with minimum time complexity?** *[Combined Bank Officer (IT) 04.10.2024 compact it 15 (ET: BIBM)], [Combined Bank Assistant Programmer 09.02.2024 compact it 20 (ET: BIBM)], [Combined Bank Officer (IT) 2024 nipu bhai mcq 123], [nipu bhai mcq clouditorg exam]*  
+4. **Which of the following sorting algorithms can be used to sort a random linked list with minimum time complexity?** *[Combined Bank Officer (IT) 04.10.2024 compact it 15 (ET: BIBM)], [Combined Bank Assistant Programmer 09.02.2024 compact it 20 (ET: BIBM)], [Combined Bank Officer (IT) 2024 nipu bhai mcq 123], [nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) Insertion sort  
    (b) Quick sort  
    (c) Heap sort  
@@ -735,7 +735,7 @@
 
 ## Complexity & Analysis (5)
 
-1. **What is the time complexity of binary search?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+1. **What is the time complexity of binary search?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
     ক) O(n)  
     খ) O(n^2)  
     গ) O(\log n)  

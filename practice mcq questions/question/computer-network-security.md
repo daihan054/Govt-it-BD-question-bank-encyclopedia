@@ -1,10 +1,10 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 64 questions
+**Table of Contents** — 7 subtopics · 66 questions
 
 MCQ **practice questions** for **Computer Network Security** — questions and options only. These came from no real exam, so they are kept out of `all-previous-year-question/mcq/` and are never counted in the previous-year count reports.
 
-- [Cyber Attacks & Threats (33)](#cyber-attacks--threats-33)
-- [Security Principles (CIA Triad) (10)](#security-principles-cia-triad-10)
+- [Cyber Attacks & Threats (34)](#cyber-attacks--threats-34)
+- [Security Principles (CIA Triad) (11)](#security-principles-cia-triad-11)
 - [Cryptography (9)](#cryptography-9)
 - [Malware & Security Threats (6)](#malware--security-threats-6)
 - [Security Protocols (4)](#security-protocols-4)
@@ -15,7 +15,7 @@ MCQ **practice questions** for **Computer Network Security** — questions and o
 
 ---
 
-## Cyber Attacks & Threats (33)
+## Cyber Attacks & Threats (34)
 
 1. **An attack that floods a server with traffic from many sources is** *[nipu bhai mcq clouditorg exam]*  
    (a) phishing  
@@ -65,7 +65,7 @@ MCQ **practice questions** for **Computer Network Security** — questions and o
    (c) Brute force attack  
    (d) Phishing
 
-9. **Which of the following is a passive attack?** *[nipu bhai mcq clouditorg exam]*  
+9. **Which of the following is a passive attack?** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) DoS  
    (b) IP spoofing  
    (c) Packet sniffing  
@@ -131,7 +131,7 @@ MCQ **practice questions** for **Computer Network Security** — questions and o
    (c) filters network traffic using security rules  
    (d) gives IP addresses
 
-20. **What is Firewall?** *[nipu bhai mcq clouditorg exam]*  
+20. **What is Firewall?** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) A device used for printing documents  
    (b) A network security system that filters network traffic  
    (c) A software used for creating presentations  
@@ -215,9 +215,15 @@ MCQ **practice questions** for **Computer Network Security** — questions and o
    (c) A WAF  
    (d) A hub
 
-## Security Principles (CIA Triad) (10)
+34. **Which statement about IDS and IPS is correct?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+   (a) Both only block  
+   (b) IDS detects and alerts; IPS detects and blocks  
+   (c) Both only alert  
+   (d) IDS blocks, IPS only alerts
 
-1. **The CIA triad stands for** *[nipu bhai mcq clouditorg exam]*  
+## Security Principles (CIA Triad) (11)
+
+1. **The CIA triad stands for** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) Control, Identity, Access  
    (b) Cipher, Integrity, Authentication  
    (c) Confidentiality, Identity, Authorization  
@@ -277,6 +283,12 @@ MCQ **practice questions** for **Computer Network Security** — questions and o
    (c) Neither is needed  
    (d) Authentication, then authorization
 
+11. **A DoS attack mainly affects which goal of the CIA triad?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+   (a) Authentication  
+   (b) Integrity  
+   (c) Availability  
+   (d) Confidentiality
+
 ## Cryptography (9)
 
 1. **Which one is a symmetric-key algorithm?** *[nipu bhai mcq clouditorg exam]*  
@@ -303,13 +315,13 @@ MCQ **practice questions** for **Computer Network Security** — questions and o
    (c) Salted Hash  
    (d) Plain text storage
 
-5. **Which cryptographic algorithm is asymmetric?** *[nipu bhai mcq clouditorg exam]*  
+5. **Which cryptographic algorithm is asymmetric?** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) DES  
    (b) AES  
    (c) Triple DES  
    (d) RSA
 
-6. **Which of the following is mainly used to check the integrity of a file?** *[nipu bhai mcq clouditorg exam]*  
+6. **Which of the following is mainly used to check the integrity of a file?** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) A VPN  
    (b) A firewall  
    (c) A proxy server  
@@ -353,7 +365,7 @@ MCQ **practice questions** for **Computer Network Security** — questions and o
    (c) Cross-site Scripting  
    (d) Backdoor
 
-4. **Which malware spreads by itself across a network without needing a host file or user action?** *[nipu bhai mcq clouditorg exam]*  
+4. **Which malware spreads by itself across a network without needing a host file or user action?** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) Virus  
    (b) Trojan  
    (c) Worm  

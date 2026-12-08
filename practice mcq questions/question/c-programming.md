@@ -1,15 +1,15 @@
 <!-- TOC START -->
-**Table of Contents** — 9 subtopics · 248 questions
+**Table of Contents** — 9 subtopics · 255 questions
 
 MCQ **practice questions** for **C Programming** — questions and options only. These came from no real exam, so they are kept out of `all-previous-year-question/mcq/` and are never counted in the previous-year count reports.
 
-- [Output Tracing (43)](#output-tracing-43)
+- [Output Tracing (45)](#output-tracing-45)
 - [Arrays & Functions (41)](#arrays--functions-41)
-- [Data Types & Variables (35)](#data-types--variables-35)
-- [Operators & Expressions (34)](#operators--expressions-34)
+- [Data Types & Variables (36)](#data-types--variables-36)
+- [Operators & Expressions (36)](#operators--expressions-36)
 - [Programming Concepts (31)](#programming-concepts-31)
 - [Pointers & Memory Allocation (29)](#pointers--memory-allocation-29)
-- [Control Statements & Loops (18)](#control-statements--loops-18)
+- [Control Statements & Loops (20)](#control-statements--loops-20)
 - [Storage Classes & Scope (12)](#storage-classes--scope-12)
 - [Recursion (5)](#recursion-5)
 
@@ -17,7 +17,7 @@ MCQ **practice questions** for **C Programming** — questions and options only.
 
 ---
 
-## Output Tracing (43)
+## Output Tracing (45)
 
 1. **The following program:** *[nipu bhai mcq 34]*  
    ```c
@@ -551,6 +551,21 @@ MCQ **practice questions** for **C Programming** — questions and options only.
    (c) 0  
    (d) error
 
+44. **What is the output of the following C code?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+   ```c
+   int i; if (printf("4")) i = 6; else i = 1; printf("%d", i);
+   ```
+   (a) 41  
+   (b) 1  
+   (c) 46  
+   (d) 6
+
+45. **What is the output of: char \*s = "Computer"; printf("%d", strlen(s));** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+   (a) 9  
+   (b) 7  
+   (c) Undefined  
+   (d) 8
+
 ## Arrays & Functions (41)
 
 1. **Choose the false statements** *[nipu bhai mcq 52]*  
@@ -895,7 +910,7 @@ MCQ **practice questions** for **C Programming** — questions and options only.
    (c) int  
    (d) char
 
-## Data Types & Variables (35)
+## Data Types & Variables (36)
 
 1. **Which of the following is true for variable names in C?** *[nipu bhai mcq 32]*  
    (a) They can contain alphanumeric characters as well as special characters  
@@ -1141,7 +1156,13 @@ MCQ **practice questions** for **C Programming** — questions and options only.
    (c) variable_name int;  
    (d) int 2variablename;
 
-## Operators & Expressions (34)
+36. **Suppose a C program has the floating constant 2.5. What is the best way to treat it as a float data type?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+   (a) 2.5d  
+   (b) float(2.5)  
+   (c) 2.5f  
+   (d) (double)2.5
+
+## Operators & Expressions (36)
 
 1. **a << 1 is equivalent to** *[nipu bhai mcq 34]*  
    (a) Multiplying a by 2  
@@ -1418,6 +1439,18 @@ MCQ **practice questions** for **C Programming** — questions and options only.
    (b) Returns the size of a variable type in bytes  
    (c) Returns the total size of all variables  
    (d) None of the above
+
+35. **The statement printf("%d", 4 ? 0 ? 3 : 8 : 5); prints** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+   (a) 8  
+   (b) 3  
+   (c) 5  
+   (d) 0
+
+36. **#define SQ(x) x\*x What is printed by printf("%d", SQ(4+1));** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+   (a) 9  
+   (b) 16  
+   (c) 10  
+   (d) 25
 
 ## Programming Concepts (31)
 
@@ -1920,7 +1953,7 @@ MCQ **practice questions** for **C Programming** — questions and options only.
    (c) \*  
    (d) ->
 
-## Control Statements & Loops (18)
+## Control Statements & Loops (20)
 
 1. **Unrestricted use of goto is harmful, because it** *[nipu bhai mcq 173]*  
    (a) Makes debugging difficult  
@@ -2086,6 +2119,21 @@ MCQ **practice questions** for **C Programming** — questions and options only.
    (b) repeat  
    (c) loop  
    (d) iterate
+
+19. **How many times will the loop iterate?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+   ```c
+   for (i = 1; i != 9; i += 2) printf("%d", i);
+   ```
+   (a) Infinite  
+   (b) 9  
+   (c) 4  
+   (d) 5
+
+20. **Which statement terminates a loop immediately in C?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+   (a) continue  
+   (b) exit loop  
+   (c) return only  
+   (d) break
 
 ## Storage Classes & Scope (12)
 

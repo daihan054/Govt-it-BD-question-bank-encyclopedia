@@ -47,7 +47,7 @@
    answer: C — DELETE  
    explanation: DELETE removes selected rows; DROP removes a database object such as a table; ALTER changes its structure.
 
-2. **Which SQL command is used to give user permission to access a table?** *[Senior Officer (IT) 2026 nipu bhai mcq 346], [Senior Officer (IT) 2026 nipu bhai mcq 363], [nipu bhai mcq clouditorg exam]*  
+2. **Which SQL command is used to give user permission to access a table?** *[Senior Officer (IT) 2026 nipu bhai mcq 346], [Senior Officer (IT) 2026 nipu bhai mcq 363], [nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) GRANT  
    (b) REVOKE  
    (c) COMMIT  
@@ -64,7 +64,7 @@
 
    answer: a — SELECT
 
-4. **Which SQL clause is used to filter rows (records) in a query?** *[Senior Officer (IT) 2026 nipu bhai mcq 348], [Senior Officer (IT) 2026 nipu bhai mcq 363], [nipu bhai mcq clouditorg exam]*  
+4. **Which SQL clause is used to filter rows (records) in a query?** *[Senior Officer (IT) 2026 nipu bhai mcq 348], [Senior Officer (IT) 2026 nipu bhai mcq 363], [nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) SELECT  
    (b) WHERE  
    (c) ORDER BY  
@@ -73,7 +73,7 @@
    answer: b — WHERE
    explanation: WHERE filters rows before grouping.
 
-5. **Which symbol is used as a wildcard in SQL LIKE operator?** *[Senior Officer (IT) 2026 nipu bhai mcq 348], [Senior Officer (IT) 2026 nipu bhai mcq 363], [nipu bhai mcq clouditorg exam]*  
+5. **Which symbol is used as a wildcard in SQL LIKE operator?** *[Senior Officer (IT) 2026 nipu bhai mcq 348], [Senior Officer (IT) 2026 nipu bhai mcq 363], [nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) #  
    (b) %  
    (c) &  
@@ -91,7 +91,7 @@
    answer: b — ORDER BY GPA DESC
    explanation: ORDER BY ... DESC sorts from highest to lowest.
 
-7. **Which SQL command is used to retrieve data from a database?** *[Senior Officer (IT) 2026 nipu bhai mcq 363], [nipu bhai mcq clouditorg exam]*  
+7. **Which SQL command is used to retrieve data from a database?** *[Senior Officer (IT) 2026 nipu bhai mcq 363], [nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) INSERT  
    (b) UPDATE  
    (c) SELECT  
@@ -1190,7 +1190,7 @@
     answer: ক — Database normalization  
     explanation: `BCNF` (Boyce-Codd Normal Form) হলো Database Normalization-এর একটি উচ্চতর স্তর যা 3NF-এর চেয়েও কঠোর এবং ডেটা রিডানড্যান্সি ও অ্যানোমালি দূর করতে ব্যবহৃত হয়।
 
-2. **Which normal form is used to remove partial dependency?** *[Senior Officer (IT) 2026 nipu bhai mcq 340], [Senior Officer (IT) 2026 nipu bhai mcq 363], [nipu bhai mcq clouditorg exam]*  
+2. **Which normal form is used to remove partial dependency?** *[Senior Officer (IT) 2026 nipu bhai mcq 340], [Senior Officer (IT) 2026 nipu bhai mcq 363], [nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) First Normal Form (1NF)  
    (b) Second Normal Form (2NF)  
    (c) Third Normal Form (3NF)  

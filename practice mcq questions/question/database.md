@@ -1,13 +1,13 @@
 <!-- TOC START -->
-**Table of Contents** — 13 subtopics · 310 questions
+**Table of Contents** — 13 subtopics · 312 questions
 
 MCQ **practice questions** for **Database** — questions and options only. These came from no real exam, so they are kept out of `all-previous-year-question/mcq/` and are never counted in the previous-year count reports.
 
-- [SQL Commands & Queries (47)](#sql-commands--queries-47)
+- [SQL Commands & Queries (48)](#sql-commands--queries-48)
 - [DBMS Concepts & Architecture (43)](#dbms-concepts--architecture-43)
 - [Model Test: BB AD (ICT) Exam Two — Database Management (40)](#model-test-bb-ad-ict-exam-two--database-management-40)
 - [Normalization (36)](#normalization-36)
-- [Keys in DBMS (30)](#keys-in-dbms-30)
+- [Keys in DBMS (31)](#keys-in-dbms-31)
 - [Relational Model & Terminology (29)](#relational-model--terminology-29)
 - [ER Diagram & Data Modeling (25)](#er-diagram--data-modeling-25)
 - [Concurrency Control & Locking (25)](#concurrency-control--locking-25)
@@ -21,7 +21,7 @@ MCQ **practice questions** for **Database** — questions and options only. Thes
 
 ---
 
-## SQL Commands & Queries (47)
+## SQL Commands & Queries (48)
 
 1. **The database language that allows you to access or maintain data in a database** *[nipu bhai mcq 346]*  
    (a) DCL  
@@ -308,6 +308,12 @@ MCQ **practice questions** for **Database** — questions and options only. Thes
    (b) Update  
    (c) Insert  
    (d) None of the above
+
+48. **Which SQL command removes all rows of a table but keeps the table structure?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+   (a) DELETE DATABASE  
+   (b) DROP  
+   (c) TRUNCATE  
+   (d) ALTER
 
 ## DBMS Concepts & Architecture (43)
 
@@ -1034,7 +1040,7 @@ MCQ **practice questions** for **Database** — questions and options only. Thes
    (c) Primary keys  
    (d) Multivalued attributes
 
-## Keys in DBMS (30)
+## Keys in DBMS (31)
 
 1. **In airline reservation system, the entities are date, flight number, place of departure, destination, type of plane and seats available. The primary key is** *[nipu bhai mcq 330]*  
    (a) Flight number  
@@ -1229,6 +1235,12 @@ MCQ **practice questions** for **Database** — questions and options only. Thes
    (b) non-key attribute  
    (c) candidate key  
    (d) composite attribute
+
+31. **Which key uniquely identifies each row of a table and cannot be NULL?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+   (a) Composite attribute  
+   (b) Index only  
+   (c) Primary key  
+   (d) Foreign key
 
 ## Relational Model & Terminology (29)
 
@@ -1556,7 +1568,7 @@ MCQ **practice questions** for **Database** — questions and options only. Thes
    (c) triangle  
    (d) rectangle
 
-23. **In an ER diagram, a relationship is shown by a** *[nipu bhai mcq clouditorg exam]*  
+23. **In an ER diagram, a relationship is shown by a** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) rectangle  
    (b) ellipse  
    (c) diamond  

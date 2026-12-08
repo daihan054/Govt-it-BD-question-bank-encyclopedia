@@ -1,14 +1,14 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 105 questions
+**Table of Contents** — 7 subtopics · 107 questions
 
 MCQ **practice questions** for **Object-Oriented Programming (OOP)** — questions and options only. These came from no real exam, so they are kept out of `all-previous-year-question/mcq/` and are never counted in the previous-year count reports.
 
 - [OOP Concepts & Principles (29)](#oop-concepts--principles-29)
 - [Java Programming (19)](#java-programming-19)
-- [Polymorphism & Overloading (15)](#polymorphism--overloading-15)
+- [Polymorphism & Overloading (16)](#polymorphism--overloading-16)
 - [Constructors & Destructors (14)](#constructors--destructors-14)
 - [Inheritance (13)](#inheritance-13)
-- [Encapsulation & Access Modifiers (8)](#encapsulation--access-modifiers-8)
+- [Encapsulation & Access Modifiers (9)](#encapsulation--access-modifiers-9)
 - [Exception Handling (7)](#exception-handling-7)
 
 <!-- TOC END -->
@@ -322,7 +322,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — questio
    (c) short  
    (d) long
 
-## Polymorphism & Overloading (15)
+## Polymorphism & Overloading (16)
 
 1. **Use of pointers or reference to an abstract class gives rise to which among the following feature?** *[nipu bhai mcq 76]*  
    (a) Static Polymorphism  
@@ -413,6 +413,12 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — questio
    (b) different name but same arguments  
    (c) same name with different number/types of parameters  
    (d) None of the above
+
+16. **Which OOP feature allows the same operation to behave differently depending on the object?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+   (a) Abstraction  
+   (b) Inheritance  
+   (c) Encapsulation  
+   (d) Polymorphism
 
 ## Constructors & Destructors (14)
 
@@ -605,7 +611,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — questio
    (c) Protected  
    (d) Protected and Private
 
-## Encapsulation & Access Modifiers (8)
+## Encapsulation & Access Modifiers (9)
 
 1. **Data hiding in OOP is achieved using:** *[nipu bhai mcq 83]*  
    (a) Inheritance  
@@ -651,6 +657,12 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — questio
 
 8. **Which OOP concept binds data and the methods that operate on it and hides internal details?** *[nipu bhai mcq clouditorg exam]*  
    (a) Compilation  
+   (b) Encapsulation  
+   (c) Polymorphism  
+   (d) Inheritance
+
+9. **Which OOP characteristic binds data and methods together as one unit?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+   (a) Projection  
    (b) Encapsulation  
    (c) Polymorphism  
    (d) Inheritance

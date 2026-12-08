@@ -1,11 +1,11 @@
 <!-- TOC START -->
-**Table of Contents** — 5 subtopics · 43 questions
+**Table of Contents** — 5 subtopics · 45 questions
 
 MCQ **practice questions** for **Operating System** — with answers and explanations. These came from no real exam, so they are kept out of `all-previous-year-question/mcq/` and are never counted in the previous-year count reports.
 
 - [OS Concepts & Multiprogramming (13)](#os-concepts--multiprogramming-13)
-- [Process Management & Scheduling (12)](#process-management--scheduling-12)
-- [Virtual Memory & Paging (9)](#virtual-memory--paging-9)
+- [Process Management & Scheduling (13)](#process-management--scheduling-13)
+- [Virtual Memory & Paging (10)](#virtual-memory--paging-10)
 - [File Systems & Disk Management (5)](#file-systems--disk-management-5)
 - [Deadlock (4)](#deadlock-4)
 
@@ -132,7 +132,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    answer: c — Bootstrap program
    explanation: Bootstrap loader starts the OS loading process.
 
-## Process Management & Scheduling (12)
+## Process Management & Scheduling (13)
 
 1. **Which of the following is a static (as opposed to a dynamic) entity?** *[nipu bhai mcq clouditorg exam]*  
    (a) Task  
@@ -242,9 +242,18 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    answer: d — Independent of n
    explanation: The number of processes in the Ready state is limited by memory and system resources, not the number of CPUs.
 
-## Virtual Memory & Paging (9)
+13. **If the time quantum of round-robin scheduling becomes very large, the algorithm degenerates into** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+   (a) First-Come-First-Served (FCFS)  
+   (b) Priority scheduling  
+   (c) Shortest Job First  
+   (d) Shortest Time Remaining
 
-1. **Thrashing in an operating system refers to:** *[nipu bhai mcq clouditorg exam]*  
+   answer: a — First-Come-First-Served (FCFS)  
+   explanation: With a huge quantum every process finishes in a single turn, in arrival order.
+
+## Virtual Memory & Paging (10)
+
+1. **Thrashing in an operating system refers to:** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) CPU overheating  
    (b) Excessive paging that degrades performance  
    (c) A deadlock between processes  
@@ -325,6 +334,15 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    answer: b — Suffers from Belady's Anomaly
    explanation: FIFO can show Belady's anomaly where more frames can increase faults.
 
+10. **Paging divides memory into** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+   (a) Variable-size blocks  
+   (b) Fixed-size blocks  
+   (c) Files  
+   (d) Only two parts
+
+   answer: b — Fixed-size blocks  
+   explanation: Logical memory is divided into pages and physical memory into frames of equal size.
+
 ## File Systems & Disk Management (5)
 
 1. **The time taken by a disk's read/write head to move to the required track is called:** *[nipu bhai mcq clouditorg exam]*  
@@ -374,7 +392,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
 ## Deadlock (4)
 
-1. **Which of the following is NOT a necessary condition for deadlock?** *[nipu bhai mcq clouditorg exam]*  
+1. **Which of the following is NOT a necessary condition for deadlock?** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) Hold and wait  
    (b) Mutual exclusion  
    (c) Circular wait  

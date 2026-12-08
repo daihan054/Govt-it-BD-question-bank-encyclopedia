@@ -388,7 +388,7 @@ MCQ **practice questions** for **Software Engineering** — questions and option
    (c) Eliminate the use of project planning and testing  
    (d) All of the mentioned
 
-60. **Which SDLC model is built around risk analysis in every cycle?** *[nipu bhai mcq clouditorg exam]*  
+60. **Which SDLC model is built around risk analysis in every cycle?** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) Spiral model  
    (b) Waterfall model  
    (c) Big bang model  
@@ -1608,7 +1608,7 @@ MCQ **practice questions** for **Software Engineering** — questions and option
    (c) High device storage  
    (d) Desktop resolution
 
-17. **Testing done by real users in the real environment with actual data is** *[nipu bhai mcq clouditorg exam]*  
+17. **Testing done by real users in the real environment with actual data is** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) alpha testing  
    (b) beta testing  
    (c) unit testing  

@@ -1,11 +1,11 @@
 <!-- TOC START -->
-**Table of Contents** — 12 subtopics · 76 questions
+**Table of Contents** — 12 subtopics · 78 questions
 
 MCQ **practice questions** for **Computer Networks** — questions and options only. These came from no real exam, so they are kept out of `all-previous-year-question/mcq/` and are never counted in the previous-year count reports.
 
 - [Application Layer Protocols (18)](#application-layer-protocols-18)
+- [Subnetting & IP Addressing (14)](#subnetting--ip-addressing-14)
 - [Network Devices & Configuration (13)](#network-devices--configuration-13)
-- [Subnetting & IP Addressing (12)](#subnetting--ip-addressing-12)
 - [OSI & TCP-IP Model (11)](#osi--tcp-ip-model-11)
 - [Physical Layer & Transmission Media (5)](#physical-layer--transmission-media-5)
 - [Switching Techniques (5)](#switching-techniques-5)
@@ -34,7 +34,7 @@ MCQ **practice questions** for **Computer Networks** — questions and options o
    (c) 25  
    (d) 22
 
-3. **DNS is used to** *[nipu bhai mcq clouditorg exam]*  
+3. **DNS is used to** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) give IP addresses automatically  
    (b) encrypt traffic  
    (c) convert a domain name to an IP address  
@@ -46,7 +46,7 @@ MCQ **practice questions** for **Computer Networks** — questions and options o
    (c) NS  
    (d) PTR
 
-5. **The first message sent by a DHCP client is** *[nipu bhai mcq clouditorg exam]*  
+5. **The first message sent by a DHCP client is** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) Discover  
    (b) Offer  
    (c) Request  
@@ -128,6 +128,92 @@ MCQ **practice questions** for **Computer Networks** — questions and options o
    (c) works on proxy model  
    (d) all of these
 
+## Subnetting & IP Addressing (14)
+
+1. **The default subnet mask of a Class C network is** *[nipu bhai mcq clouditorg exam]*  
+   (a) 255.0.0.0  
+   (b) 255.255.0.0  
+   (c) 255.255.255.0  
+   (d) 255.255.255.128
+
+2. **The subnet mask for /26 is** *[nipu bhai mcq clouditorg exam]*  
+   (a) 255.255.255.128  
+   (b) 255.255.255.192  
+   (c) 255.255.255.224  
+   (d) 255.255.255.240
+
+3. **Usable host addresses in a /24 network are** *[nipu bhai mcq clouditorg exam]*  
+   (a) 254  
+   (b) 256  
+   (c) 255  
+   (d) 253
+
+4. **Usable host addresses in a /27 network are** *[nipu bhai mcq clouditorg exam]*  
+   (a) 32  
+   (b) 62  
+   (c) 14  
+   (d) 30
+
+5. **You have an IP address of 172.16.13.5 with a 255.255.255.128 subnet mask. What is your class of address, subnet address, and broadcast address?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Class A, Subnet 172.16.13.0, Broadcast address 172.16.13.127  
+   (b) Class B, Subnet 172.16.13.0, Broadcast address 172.16.13.127  
+   (c) Class B, Subnet 172.16.13.0, Broadcast address 172.16.13.255  
+   (d) Class B, Subnet 172.16.0.0, Broadcast address 172.16.255.255
+
+6. **Default network mask for CLASS B is?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 255.0.0.0  
+   (b) 255.255.0.0  
+   (c) 255.255.255.0  
+   (d) 255.255.255.255
+
+7. **What is the primary function of Network Address Translation (NAT)?** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+   (a) Encrypt network traffic  
+   (b) Convert private IP addresses into public IP addresses  
+   (c) Assign MAC addresses  
+   (d) Block viruses
+
+8. **Which is a Class A IP Address?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 10.25.16.5  
+   (b) 172.16.10.1  
+   (c) 192.168.1.10  
+   (d) 224.0.0.5
+
+9. **Which is a Private IP Address?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 8.8.8.8  
+   (b) 172.16.5.10  
+   (c) 200.1.1.1  
+   (d) 150.10.10.5
+
+10. **What is the broadcast address of 192.168.10.1/26?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 192.168.10.0  
+   (b) 192.168.10.62  
+   (c) 192.168.10.63  
+   (d) 192.168.10.255
+
+11. **Address block 192.168.16.0/20 contains ______ IP addresses.** *[nipu bhai mcq clouditorg exam]*  
+   (a) 1024  
+   (b) 4096  
+   (c) 2048  
+   (d) 65536
+
+12. **The first octet of a Class A IP address ranges from:** *[nipu bhai mcq clouditorg exam]*  
+   (a) 192 to 223  
+   (b) 128 to 191  
+   (c) 1 to 126  
+   (d) 224 to 239
+
+13. **What is the broadcast address of 192.168.5.70/26?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+   (a) 192.168.5.126  
+   (b) 192.168.5.127  
+   (c) 192.168.5.63  
+   (d) 192.168.5.255
+
+14. **How many usable host addresses are there in a /28 network?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+   (a) 15  
+   (b) 30  
+   (c) 16  
+   (d) 14
+
 ## Network Devices & Configuration (13)
 
 1. **The device that connects different networks and forwards packets using IP addresses is a** *[nipu bhai mcq clouditorg exam]*  
@@ -136,7 +222,7 @@ MCQ **practice questions** for **Computer Networks** — questions and options o
    (c) repeater  
    (d) switch
 
-2. **A switch forwards frames using the** *[nipu bhai mcq clouditorg exam]*  
+2. **A switch forwards frames using the** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) MAC address table  
    (b) IP routing table only  
    (c) DNS cache  
@@ -208,83 +294,9 @@ MCQ **practice questions** for **Computer Networks** — questions and options o
    (c) Bridge  
    (d) None of these
 
-## Subnetting & IP Addressing (12)
-
-1. **The default subnet mask of a Class C network is** *[nipu bhai mcq clouditorg exam]*  
-   (a) 255.0.0.0  
-   (b) 255.255.0.0  
-   (c) 255.255.255.0  
-   (d) 255.255.255.128
-
-2. **The subnet mask for /26 is** *[nipu bhai mcq clouditorg exam]*  
-   (a) 255.255.255.128  
-   (b) 255.255.255.192  
-   (c) 255.255.255.224  
-   (d) 255.255.255.240
-
-3. **Usable host addresses in a /24 network are** *[nipu bhai mcq clouditorg exam]*  
-   (a) 254  
-   (b) 256  
-   (c) 255  
-   (d) 253
-
-4. **Usable host addresses in a /27 network are** *[nipu bhai mcq clouditorg exam]*  
-   (a) 32  
-   (b) 62  
-   (c) 14  
-   (d) 30
-
-5. **You have an IP address of 172.16.13.5 with a 255.255.255.128 subnet mask. What is your class of address, subnet address, and broadcast address?** *[nipu bhai mcq clouditorg exam]*  
-   (a) Class A, Subnet 172.16.13.0, Broadcast address 172.16.13.127  
-   (b) Class B, Subnet 172.16.13.0, Broadcast address 172.16.13.127  
-   (c) Class B, Subnet 172.16.13.0, Broadcast address 172.16.13.255  
-   (d) Class B, Subnet 172.16.0.0, Broadcast address 172.16.255.255
-
-6. **Default network mask for CLASS B is?** *[nipu bhai mcq clouditorg exam]*  
-   (a) 255.0.0.0  
-   (b) 255.255.0.0  
-   (c) 255.255.255.0  
-   (d) 255.255.255.255
-
-7. **What is the primary function of Network Address Translation (NAT)?** *[nipu bhai mcq clouditorg exam]*  
-   (a) Encrypt network traffic  
-   (b) Convert private IP addresses into public IP addresses  
-   (c) Assign MAC addresses  
-   (d) Block viruses
-
-8. **Which is a Class A IP Address?** *[nipu bhai mcq clouditorg exam]*  
-   (a) 10.25.16.5  
-   (b) 172.16.10.1  
-   (c) 192.168.1.10  
-   (d) 224.0.0.5
-
-9. **Which is a Private IP Address?** *[nipu bhai mcq clouditorg exam]*  
-   (a) 8.8.8.8  
-   (b) 172.16.5.10  
-   (c) 200.1.1.1  
-   (d) 150.10.10.5
-
-10. **What is the broadcast address of 192.168.10.1/26?** *[nipu bhai mcq clouditorg exam]*  
-   (a) 192.168.10.0  
-   (b) 192.168.10.62  
-   (c) 192.168.10.63  
-   (d) 192.168.10.255
-
-11. **Address block 192.168.16.0/20 contains ______ IP addresses.** *[nipu bhai mcq clouditorg exam]*  
-   (a) 1024  
-   (b) 4096  
-   (c) 2048  
-   (d) 65536
-
-12. **The first octet of a Class A IP address ranges from:** *[nipu bhai mcq clouditorg exam]*  
-   (a) 192 to 223  
-   (b) 128 to 191  
-   (c) 1 to 126  
-   (d) 224 to 239
-
 ## OSI & TCP-IP Model (11)
 
-1. **How many layers are there in the OSI model?** *[nipu bhai mcq clouditorg exam]*  
+1. **How many layers are there in the OSI model?** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) 7  
    (b) 4  
    (c) 5  
@@ -314,7 +326,7 @@ MCQ **practice questions** for **Computer Networks** — questions and options o
    (c) Internet Control Message Protocol (ICMP)  
    (d) Address Resolution Protocol (ARP)
 
-6. **Routing is performed at which layer of the OSI model?** *[nipu bhai mcq clouditorg exam]*  
+6. **Routing is performed at which layer of the OSI model?** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) Physical Layer  
    (b) Data Link Layer  
    (c) Network Layer  

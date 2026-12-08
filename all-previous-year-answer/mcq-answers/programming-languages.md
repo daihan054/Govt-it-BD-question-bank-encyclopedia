@@ -29,7 +29,7 @@
     answer: খ — range  
     explanation: Python-এ `for` লুপ নির্দিষ্ট সংখ্যক বার চালানোর জন্য সাধারণত `range()` ফাংশন ব্যবহৃত হয় (যেমন: `for i in range(5):`)।
 
-3. **Which keyword is used to define a function in Python?** *[Combined Bank Officer (IT) 2026 nipu bhai mcq 52], [Combined Bank Officer (IT) 2026 nipu bhai mcq 73], [nipu bhai mcq clouditorg exam]*  
+3. **Which keyword is used to define a function in Python?** *[Combined Bank Officer (IT) 2026 nipu bhai mcq 52], [Combined Bank Officer (IT) 2026 nipu bhai mcq 73], [nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) function  
    (b) define  
    (c) def  

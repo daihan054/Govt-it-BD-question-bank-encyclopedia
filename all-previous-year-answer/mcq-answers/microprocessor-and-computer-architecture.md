@@ -231,7 +231,7 @@
    answer: D — Accumulator  
    explanation: The ALU writes its result straight back into the accumulator register.
 
-24. **The word length of a computer is measured in-** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 241 (ET: N/A)], [nipu bhai mcq clouditorg exam]*  
+24. **The word length of a computer is measured in-** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 241 (ET: N/A)], [nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    A) Bytes  
    B) Millimeters  
    C) Metes  
@@ -714,7 +714,7 @@
    answer: C — RAM  
    explanation: RAM is internal (primary) memory on the motherboard; disks, pen drives and CDs are external secondary storage.
 
-35. **Which of the following memories needs refreshing?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 243 (ET: N/A)], [nipu bhai mcq clouditorg exam]*  
+35. **Which of the following memories needs refreshing?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 243 (ET: N/A)], [nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    A) SRAM  
    B) DRAM  
    C) ROM  

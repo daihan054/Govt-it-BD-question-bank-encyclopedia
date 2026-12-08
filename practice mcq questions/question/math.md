@@ -1,13 +1,13 @@
 <!-- TOC START -->
-**Table of Contents** — 9 subtopics · 25 questions
+**Table of Contents** — 9 subtopics · 27 questions
 
 MCQ **practice questions** for **Math** — questions and options only. These came from no real exam, so they are kept out of `all-previous-year-question/mcq/` and are never counted in the previous-year count reports.
 
 - [Basic Arithmetic (6)](#basic-arithmetic-6)
 - [Algebra (5)](#algebra-5)
 - [Geometry (4)](#geometry-4)
+- [Analytical Reasoning (4)](#analytical-reasoning-4)
 - [Percentage, Profit & Loss (3)](#percentage-profit--loss-3)
-- [Analytical Reasoning (2)](#analytical-reasoning-2)
 - [Ratio & Proportion (2)](#ratio--proportion-2)
 - [Time & Work (1)](#time--work-1)
 - [Average & Age Problems (1)](#average--age-problems-1)
@@ -113,6 +113,32 @@ MCQ **practice questions** for **Math** — questions and options only. These ca
    (c) 24 sq cm  
    (d) 20 sq cm
 
+## Analytical Reasoning (4)
+
+1. **Book : Cover :: Painting : ?** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+   (a) Example  
+   (b) Wall  
+   (c) Color  
+   (d) Frame
+
+2. **12 : 144 :: 15 : ?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 215  
+   (b) 250  
+   (c) 195  
+   (d) 225
+
+3. **13 : 169 :: 17 : ?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+   (a) 259  
+   (b) 279  
+   (c) 299  
+   (d) 289
+
+4. **What comes next in the series 2, 6, 12, 20, 30, ?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+   (a) 44  
+   (b) 36  
+   (c) 42  
+   (d) 40
+
 ## Percentage, Profit & Loss (3)
 
 1. **A person buys a product for 500 TK and sells it for 600 TK. What is the percentage of profit?** *[nipu bhai mcq clouditorg exam]*  
@@ -132,20 +158,6 @@ MCQ **practice questions** for **Math** — questions and options only. These ca
    (b) 40%  
    (c) 75%  
    (d) 80%
-
-## Analytical Reasoning (2)
-
-1. **Book : Cover :: Painting : ?** *[nipu bhai mcq clouditorg exam]*  
-   (a) Example  
-   (b) Wall  
-   (c) Color  
-   (d) Frame
-
-2. **12 : 144 :: 15 : ?** *[nipu bhai mcq clouditorg exam]*  
-   (a) 215  
-   (b) 250  
-   (c) 195  
-   (d) 225
 
 ## Ratio & Proportion (2)
 

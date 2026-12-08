@@ -1,15 +1,15 @@
 <!-- TOC START -->
-**Table of Contents** — 1 subtopics · 7 questions
+**Table of Contents** — 1 subtopics · 8 questions
 
 MCQ **practice questions** for **AI & Machine Learning** — questions and options only. These came from no real exam, so they are kept out of `all-previous-year-question/mcq/` and are never counted in the previous-year count reports.
 
-- [Machine Learning & AI Concepts (7)](#machine-learning--ai-concepts-7)
+- [Machine Learning & AI Concepts (8)](#machine-learning--ai-concepts-8)
 
 <!-- TOC END -->
 
 ---
 
-## Machine Learning & AI Concepts (7)
+## Machine Learning & AI Concepts (8)
 
 1. **...... is computer system that can act like or simulate the functioning of the human brain.** *[nipu bhai mcq clouditorg exam]*  
    (a) Neural network  
@@ -47,8 +47,14 @@ MCQ **practice questions** for **AI & Machine Learning** — questions and optio
    (c) The accuracy of a compiler  
    (d) A machine's ability to exhibit human-like intelligent behaviour
 
-7. **In the A\* search algorithm, the evaluation function is:** *[nipu bhai mcq clouditorg exam]*  
+7. **In the A\* search algorithm, the evaluation function is:** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) f(n) = g(n) + h(n)  
    (b) f(n) = g(n) x h(n)  
    (c) f(n) = g(n) - h(n)  
    (d) f(n) = h(n) only
+
+8. **Which programming languages are traditionally associated with Artificial Intelligence?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+   (a) HTML and CSS  
+   (b) SQL and XML  
+   (c) COBOL and FORTRAN  
+   (d) LISP and PROLOG

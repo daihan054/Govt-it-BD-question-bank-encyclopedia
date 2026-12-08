@@ -1,5 +1,5 @@
 <!-- TOC START -->
-**Table of Contents** — 10 subtopics · 177 questions
+**Table of Contents** — 10 subtopics · 178 questions
 
 MCQ **practice questions** for **Digital Logic Design (DLD)** — questions and options only. These came from no real exam, so they are kept out of `all-previous-year-question/mcq/` and are never counted in the previous-year count reports.
 
@@ -7,7 +7,7 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — questions and 
 - [Sequential Circuits (Flip-Flops) (30)](#sequential-circuits-flip-flops-30)
 - [Number Systems & Binary Arithmetic (27)](#number-systems--binary-arithmetic-27)
 - [Counters & Shift Registers (19)](#counters--shift-registers-19)
-- [Logic Gates & Universal Gates (18)](#logic-gates--universal-gates-18)
+- [Logic Gates & Universal Gates (19)](#logic-gates--universal-gates-19)
 - [Binary Codes (BCD, Gray, Excess-3) (12)](#binary-codes-bcd-gray-excess-3-12)
 - [Logic Families & Digital ICs (12)](#logic-families--digital-ics-12)
 - [Adders & Arithmetic Circuits (9)](#adders--arithmetic-circuits-9)
@@ -770,7 +770,7 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — questions and 
    (c) 16  
    (d) 4
 
-## Logic Gates & Universal Gates (18)
+## Logic Gates & Universal Gates (19)
 
 1. **Which of the following sets of components is/are sufficient to implement any arbitrary boolean function:** *[nipu bhai mcq 194]*  
    1. XOR gates, NOT gates
@@ -884,6 +884,12 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — questions and 
    (b) AND and OR  
    (c) XOR and XNOR  
    (d) NOT and OR
+
+19. **Which gate is called a universal gate?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+   (a) OR  
+   (b) NAND  
+   (c) XOR  
+   (d) AND
 
 ## Binary Codes (BCD, Gray, Excess-3) (12)
 
