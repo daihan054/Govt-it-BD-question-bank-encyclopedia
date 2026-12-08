@@ -10,11 +10,11 @@
     - [Previous Year Questions (26)](#previous-year-questions-26)
   - [বাক্য ও বাক্যতত্ত্ব (Sentence Structure & Syntax) (18)](#বাক্য-ও-বাক্যতত্ত্ব-sentence-structure--syntax-18)
     - [Previous Year Questions (18)](#previous-year-questions-18)
-  - [Off-topic / Misplaced (17)](#off-topic--misplaced-17)
-    - [Previous Year Questions (17)](#previous-year-questions-17)
   - [বানান ও শুদ্ধিকরণ (17)](#বানান-ও-শুদ্ধিকরণ-17)
-    - [Previous Year Questions (17)](#previous-year-questions-17-1)
+    - [Previous Year Questions (17)](#previous-year-questions-17)
   - [সমাস (17)](#সমাস-17)
+    - [Previous Year Questions (17)](#previous-year-questions-17-1)
+  - [Off-topic / Misplaced (17)](#off-topic--misplaced-17)
     - [Previous Year Questions (17)](#previous-year-questions-17-2)
   - [সন্ধি ও বিচ্ছেদ (14)](#সন্ধি-ও-বিচ্ছেদ-14)
     - [Previous Year Questions (14)](#previous-year-questions-14)
@@ -285,7 +285,16 @@
    answer: b — মা  
    explanation: 'মা' ভাঙা যায় না, তাই মৌলিক শব্দ; বাঁশি ও জলধি সাধিত এবং তেল রূঢ়ি শব্দ।
 
-28. **চৌ-হদ্দি শব্দটি কোন কোন ভাষার শব্দ মিলে হয়েছে?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
+28. **'সাহচর্য' শব্দের শুদ্ধ গঠন কোনটি?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
+   a) সম+চর+র্য  
+   b) সহচর+ৎ ফলা  
+   c) সহচর+য  
+   d) কোনটি নয়
+
+   answer: c — সহচর+য  
+   explanation: 'সাহচর্য' শব্দটি সংস্কৃত তদ্ধিত প্রত্যয় যোগে গঠিত। 'সহচর' শব্দের সাথে 'য' (ষ্ণ্য) প্রত্যয় যুক্ত হলে আদিস্বরের বৃদ্ধি ঘটে এবং শব্দটি 'সাহচর্য' হয়। প্রশ্নে টাইপিং ভুলের কারণে 'সহচর' লেখা ছিল।
+
+29. **চৌ-হদ্দি শব্দটি কোন কোন ভাষার শব্দ মিলে হয়েছে?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
    a) বাংলা + ফারসি  
    b) সংস্কৃত + ফারসি  
    c) ফারসি + আরবি  
@@ -294,7 +303,7 @@
    answer: c — ফারসি + আরবি  
    explanation: 'চৌ' ফারসি শব্দ এবং 'হদ্দি' আরবি (হদ্দ) থেকে আগত, তাই এটি ফারসি ও আরবি শব্দের মিশ্রণ।
 
-29. **উপসর্গ কোনটি?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
+30. **উপসর্গ কোনটি?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
    (a) অতি  
    (b) থেকে  
    (c) চেয়ে  
@@ -302,15 +311,6 @@
 
    answer: a — অতি  
    explanation: 'অতি' শব্দের আগে বসে নতুন অর্থ তৈরি করে, তাই এটি উপসর্গ; থেকে, চেয়ে, দ্বারা অনুসর্গ।
-
-30. **'সাহচর্য' শব্দের শুদ্ধ গঠন কোনটি?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
-   a) সম+চর+র্য  
-   b) সহচর+ৎ ফলা  
-   c) সহচর+য  
-   d) কোনটি নয়
-
-   answer: c — সহচর+য  
-   explanation: 'সাহচর্য' শব্দটি সংস্কৃত তদ্ধিত প্রত্যয় যোগে গঠিত। 'সহচর' শব্দের সাথে 'য' (ষ্ণ্য) প্রত্যয় যুক্ত হলে আদিস্বরের বৃদ্ধি ঘটে এবং শব্দটি 'সাহচর্য' হয়। প্রশ্নে টাইপিং ভুলের কারণে 'সহচর' লেখা ছিল।
 
 31. **Civil Society এর পারিভাষিক শব্দ কোনটি?** *[PGCB Sub-Assistant Engineer (Computer) 2021 compact it 138 (ET: BUET)]*  
    a) সভ্য সমাজ  
@@ -357,7 +357,16 @@
    answer: a — অব্যয়  
    explanation: 'না' নিষেধ বোঝাতে ক্রিয়ার সঙ্গে বসে, নিজে রূপ বদলায় না, তাই এটি অব্যয় পদ (বিকল্প d-তেও একই উত্তর)।
 
-36. **বাবা শব্দটি কোন ভাষা থেকে আগত?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
+36. **'সর্বাঙ্গীণ' এর প্রকৃতি-প্রত্যয়;** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
+   ক. সর্বাঙ্গ+ঈন  
+   খ. সর্ব+অঙ্গীন  
+   গ. সর্ব+ঙ্গীন  
+   ঘ. সর্বাঙ্গ+ীন
+
+   answer: ক — সর্বাঙ্গ+ঈন  
+   explanation: 'সর্বাঙ্গ' শব্দের সঙ্গে 'ঈন' (ষ্ণীন) প্রত্যয় যুক্ত হয়ে 'সর্বাঙ্গীণ' হয়েছে। প্রশ্নে টাইপিং ভুলের কারণে 'সর্বাঙ্গীন' ও 'ইন' লেখা থাকতে পারে।
+
+37. **বাবা শব্দটি কোন ভাষা থেকে আগত?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
    ক. সংস্কৃত  
    খ. হিন্দি  
    গ. আরবি  
@@ -366,7 +375,7 @@
    answer: ঘ — তুর্কি  
    explanation: 'বাবা' তুর্কি ভাষা থেকে বাংলায় এসেছে।
 
-37. **শব্দের মূলকে কি বলে?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
+38. **শব্দের মূলকে কি বলে?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
    ক. বিভক্তি  
    খ. প্রত্যয়  
    গ. অব্যয়  
@@ -374,15 +383,6 @@
 
    answer: ঘ — প্রকৃতি  
    explanation: শব্দ বা ধাতুর যে মূল অংশে প্রত্যয় ও বিভক্তি যুক্ত হয় তাকে প্রকৃতি বলে।
-
-38. **'সর্বাঙ্গীণ' এর প্রকৃতি-প্রত্যয়;** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
-   ক. সর্বাঙ্গ+ঈন  
-   খ. সর্ব+অঙ্গীন  
-   গ. সর্ব+ঙ্গীন  
-   ঘ. সর্বাঙ্গ+ীন
-
-   answer: ক — সর্বাঙ্গ+ঈন  
-   explanation: 'সর্বাঙ্গ' শব্দের সঙ্গে 'ঈন' (ষ্ণীন) প্রত্যয় যুক্ত হয়ে 'সর্বাঙ্গীণ' হয়েছে। প্রশ্নে টাইপিং ভুলের কারণে 'সর্বাঙ্গীন' ও 'ইন' লেখা থাকতে পারে।
 
 39. **অবাক হয়ে ওর দিকে তাকিয়ে থাকে ওরা। এখানে ‘দিকে ’ শব্দটি-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)]*  
    (a) অনুসর্গ  
@@ -1091,159 +1091,6 @@
    answer: c — যোগ্যতা  
    explanation: প্রচলিত বাগ্‌ধারাটি 'আদা-জল খেয়ে লাগা'; 'কাঁচকলা' বসায় বাক্যের অর্থসংগতি বা যোগ্যতা নষ্ট হয়েছে।
 
-### Off-topic / Misplaced (17)
-
-#### Previous Year Questions (17)
-
-1. **কোনটি ফারসি শব্দ?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 46]]*
-   ক. মুসাফির
-   খ. তকদির
-   গ. পেরেশান
-   ঘ. মজলুম
-
-   answer: গ — পেরেশান
-   explanation: 'পেরেশান' শব্দটি ফারসি। মুসাফির, তকদির ও মজলুম আরবি শব্দ।
-
-2. **নিচের কোন শব্দটি অন্যদের সঙ্গে সঙ্গতিপূর্ণ নয়?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 47]]*
-   ক. ত্রিভুজ
-   খ. বৃত্ত
-   গ. ডিম্বাকার
-   ঘ. গোলক
-
-   answer: ঘ — গোলক
-   explanation: ত্রিভুজ, বৃত্ত ও ডিম্বাকার হলো দ্বিমাত্রিক (2D) আকৃতি, কিন্তু গোলক ত্রিমাত্রিক (3D) বস্তু।
-
-3. **সঙ্গতিপূর্ণ শব্দ দিয়ে শূন্যস্থান পূরণ করুন- কাপ : ঠোঁট :: পাখি : ...?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 47]]*
-   ক. ঘাস
-   খ. বন
-   গ. ঠোঁট
-   ঘ. ঝোপঝাড়
-
-   answer: গ — ঠোঁট
-   explanation: মানুষ কাপ থেকে ঠোঁট দিয়ে পান করে, তেমনি পাখির ঠোঁট (beak) হলো তার গ্রহণ করার অঙ্গ।
-
-4. **সঙ্গতিপূর্ণ শব্দ দিয়ে শূন্যস্থান পূরণ কর- দ্বিপদ : চতুষ্পদ :: উটপাখি : ........?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 47]]*
-   ক. বিড়াল
-   খ. ক্যাঙ্গারু
-   গ. পেঙ্গুইন
-   ঘ. হাঁস
-
-   answer: ক — বিড়াল
-   explanation: উটপাখি হলো দ্বিপদ প্রাণীর উদাহরণ, তাই শূন্যস্থানে একটি চতুষ্পদ প্রাণীর উদাহরণ হিসেবে 'বিড়াল' বসবে।
-
-5. **নিচের বিকল্পগুলোর মধ্যে থেকে প্রদত্ত শব্দটির সমার্থক শব্দ বেছে নিন। 'Autopsy'** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 47]]*
-   ক. Diagnosis
-   খ. Rebuild
-   গ. Manufacture
-   ঘ. Postmortem
-
-   answer: ঘ — Postmortem
-   explanation: Autopsy মানে ময়নাতদন্ত, যা Postmortem-এর সমার্থক।
-
-6. **নিচে প্রদত্ত শব্দটির সম্পূর্ণ বিপরীত অর্থ প্রকাশ করে এমন শব্দটি নির্বাচন করুন। 'FRAUDULENT'** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 47]]*
-   ক. Candid
-   খ. Direct
-   গ. Forthright
-   ঘ. Genuine
-
-   answer: ঘ — Genuine
-   explanation: Fraudulent মানে প্রতারণাপূর্ণ বা জাল, এর বিপরীত হলো Genuine বা খাঁটি।
-
-7. **নিচের শব্দজোড়াগুলোর মধ্যে কোনটি ভিন্ন ধরনের সম্পর্কযুক্ত?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 47]]*
-   ক. Kind : Cruel
-   খ. Slow : Sluggish
-   গ. Stale : Fresh
-   ঘ. Truth : Lie
-
-   answer: খ — Slow : Sluggish
-   explanation: Kind:Cruel, Stale:Fresh, Truth:Lie বিপরীতার্থক জোড়া, কিন্তু Slow ও Sluggish সমার্থক।
-
-8. **Which of the following is the opposite of the word INGENIOUS? [ INGENIOUS শব্দটির বিপরীত অর্থ কোনটি? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 493]]*  
-   (a) Crafty  
-   (b) Inane  
-   (c) Incompetent  
-   (d) Skillful
-
-   answer: c — Incompetent  
-   explanation: Ingenious মানে উদ্ভাবনী ক্ষমতাসম্পন্ন ও দক্ষ, তাই তার বিপরীত অযোগ্য বা incompetent.
-
-9. **The synonym of ENIGMA is— [ ENIGMA শব্দটির সমার্থক শব্দ কোনটি? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 493]]*  
-   (a) Obstruction  
-   (b) Nonsense  
-   (c) Flaw  
-   (d) Puzzle
-
-   answer: d — Puzzle  
-   explanation: Enigma মানে দুর্বোধ্য রহস্য বা ধাঁধা, যা puzzle-এর সমার্থক।
-
-10. **Pick appropriate word and complete the sentence: [ উপযুক্ত শব্দ বেছে নিয়ে বাক্যটি সম্পূর্ণ করো— ] ‘We asked him why he telephoned earlier.’** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 494]]*  
-   (a) did not  
-   (b) has not  
-   (c) had not  
-   (d) would not
-
-   answer: c — had not  
-   explanation: মূল ক্রিয়া past tense-এ (asked) থাকায় তার আগের ঘটনা বোঝাতে past perfect 'had not telephoned' বসে।
-
-11. **Fill in the blank with right option: [ শূন্যস্থানে সঠিক শব্দ বসাও— ] ‘I am looking forward ___ you.’** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 494]]*  
-   (a) to seeing  
-   (b) seeing  
-   (c) to see  
-   (d) to have seen
-
-   answer: a — to seeing  
-   explanation: 'look forward to'-এর to এখানে preposition, তাই তার পরে ক্রিয়ার -ing রূপ বসে।
-
-12. **c) একটি Array তে সংখ্যক n পুর্নসংখ্যা রয়েছে, সেখান থেকে সর্বোচ্চবার রয়েছে এমন সংখ্যা বের করার জন্য পছন্দমত ভাষায় কোড লিখুন।** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 450-451]]*
-
-   answer: হ্যাশম্যাপে গণনা রেখে সর্বোচ্চ গণনার সংখ্যাটি বের করা  
-   explanation: unordered_map<int,int> cnt; for(int x : a) cnt[x]++; তারপর cnt-এর উপর লুপ চালিয়ে সবচেয়ে বড় value-র key নিলেই উত্তর — সময় জটিলতা O(n)।
-
-13. **'কাঁদতে আসিনি ফাঁসির দাবি নিয়ে এসেছি' এই কবিতাটির রচয়িতা কে?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 406]]*  
-   ক. জহির রায়হান  
-   খ. শামসুর রাহমান  
-   গ. মাহবুব-উল-আলম  
-   ঘ. সৈয়দ শামসুল হক
-
-   answer: গ — মাহবুব-উল-আলম  
-   explanation: ভাষা আন্দোলনের প্রথম কবিতা 'কাঁদতে আসিনি, ফাঁসির দাবি নিয়ে এসেছি' লিখেছেন মাহবুব উল আলম চৌধুরী।
-
-14. **ভাষাভাষী জনসংখ্যার দিক থেকে বাংলা পৃথিবীর কোন স্থানে অবস্থান করছে?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 406]]*  
-   ক. সপ্তম  
-   খ. ষষ্ঠ  
-   গ. চতুর্থ  
-   ঘ. পঞ্চম
-
-   answer: ঘ — পঞ্চম  
-   explanation: মাতৃভাষীর সংখ্যার বিচারে বাংলা পৃথিবীতে পঞ্চম; মোট ভাষাভাষী ধরলে সাম্প্রতিক তালিকায় অবস্থান সপ্তম। 
-
-15. **The poem 'Shadhinota Tumi' is written by— [ ‘স্বাধীনতা তুমি’ কবিতাটি কার লেখা? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 343]]*  
-   (a) Kazi Nazrul Islam  
-   (b) Ahmed Sofa  
-   (c) Shamsur Rahman  
-   (d) Rabindranath Tagore
-
-   answer: c — Shamsur Rahman  
-   explanation: 'স্বাধীনতা তুমি' কবিতাটি শামসুর রাহমানের লেখা, তাঁর 'বন্দী শিবির থেকে' কাব্যগ্রন্থে সংকলিত।
-
-16. **'RAPIS' শব্দটি সাজালে হয়;** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
-   ক. মহাসাগর  
-   খ. শহর  
-   গ. দেশ  
-   ঘ. কোনটি নয়
-
-   answer: খ — শহর  
-   explanation: RAPIS অক্ষরগুলো সাজালে হয় PARIS, যা ফ্রান্সের রাজধানী শহর।
-
-17. **নিচের কোনটি সাধু রীতির বৈশিষ্ট্য নয়?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 170 (ET: N/A)]*  
-   (a) তৎসম শব্দবহুল  
-   (b) তদ্ভব শব্দবহুল  
-   (c) সংলাপের অনুপযোগী  
-   (d) শব্দবিন্যাস সুনির্দিষ্ট
-
-   answer: b — তদ্ভব শব্দবহুল  
-   explanation: সাধু রীতি তৎসম শব্দবহুল ও গুরুগম্ভীর; তদ্ভব ও চলিত শব্দের প্রাধান্য চলিত রীতির বৈশিষ্ট্য।
-
 ### বানান ও শুদ্ধিকরণ (17)
 
 #### Previous Year Questions (17)
@@ -1324,16 +1171,7 @@
    answer: খ — চলাকালে  
    explanation: 'কালীন' ও 'সময়' একই অর্থ বহন করে, একসঙ্গে লিখলে বাহুল্য দোষ হয়।
 
-10. **কোনটি শুদ্ধ বানান?** *[BCIC Assistant Programmer 2022 compact it 61 (ET: BUET)]*  
-   (ক) উপরেউক্ত  
-   (খ) উপরোক্ত  
-   (গ) উপর্যুক্ত  
-   (ঘ) উপরক্ত
-
-   answer: গ — উপর্যুক্ত  
-   explanation: উপরি + উক্ত = উপর্যুক্ত; ই-কারের পরে ভিন্ন স্বর আসায় য-ফলা হয়েছে।
-
-11. **কোন বানানটি শুদ্ধ?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
+10. **কোন বানানটি শুদ্ধ?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
    (ক) দ্বন্দ  
    (খ) দন্দ  
    (গ) দ্বন্দ্ব  
@@ -1341,6 +1179,15 @@
 
    answer: গ — দ্বন্দ্ব  
    explanation: শুদ্ধ বানান 'দ্বন্দ্ব' — শেষে ব-এর নিচে ব-ফলাসহ যুক্তবর্ণ থাকে।
+
+11. **কোনটি শুদ্ধ বানান?** *[BCIC Assistant Programmer 2022 compact it 61 (ET: BUET)]*  
+   (ক) উপরেউক্ত  
+   (খ) উপরোক্ত  
+   (গ) উপর্যুক্ত  
+   (ঘ) উপরক্ত
+
+   answer: গ — উপর্যুক্ত  
+   explanation: উপরি + উক্ত = উপর্যুক্ত; ই-কারের পরে ভিন্ন স্বর আসায় য-ফলা হয়েছে।
 
 12. **কোন শব্দগুচ্ছের বানান শুদ্ধ?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 121 (ET: N/A)]*  
    a. রুগ্ন, শিহরণ, বাল্মীকি  
@@ -1545,6 +1392,159 @@
    answer: খ — গৃহান্তর  
    explanation: গৃহান্তর = অন্য গৃহ; ব্যাসবাক্যে সমস্যমান পদ ব্যবহার করা যায় না বলে এটি নিত্য সমাস।
 
+### Off-topic / Misplaced (17)
+
+#### Previous Year Questions (17)
+
+1. **কোনটি ফারসি শব্দ?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 46]]*
+   ক. মুসাফির
+   খ. তকদির
+   গ. পেরেশান
+   ঘ. মজলুম
+
+   answer: গ — পেরেশান
+   explanation: 'পেরেশান' শব্দটি ফারসি। মুসাফির, তকদির ও মজলুম আরবি শব্দ।
+
+2. **নিচের কোন শব্দটি অন্যদের সঙ্গে সঙ্গতিপূর্ণ নয়?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 47]]*
+   ক. ত্রিভুজ
+   খ. বৃত্ত
+   গ. ডিম্বাকার
+   ঘ. গোলক
+
+   answer: ঘ — গোলক
+   explanation: ত্রিভুজ, বৃত্ত ও ডিম্বাকার হলো দ্বিমাত্রিক (2D) আকৃতি, কিন্তু গোলক ত্রিমাত্রিক (3D) বস্তু।
+
+3. **সঙ্গতিপূর্ণ শব্দ দিয়ে শূন্যস্থান পূরণ করুন- কাপ : ঠোঁট :: পাখি : ...?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 47]]*
+   ক. ঘাস
+   খ. বন
+   গ. ঠোঁট
+   ঘ. ঝোপঝাড়
+
+   answer: গ — ঠোঁট
+   explanation: মানুষ কাপ থেকে ঠোঁট দিয়ে পান করে, তেমনি পাখির ঠোঁট (beak) হলো তার গ্রহণ করার অঙ্গ।
+
+4. **সঙ্গতিপূর্ণ শব্দ দিয়ে শূন্যস্থান পূরণ কর- দ্বিপদ : চতুষ্পদ :: উটপাখি : ........?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 47]]*
+   ক. বিড়াল
+   খ. ক্যাঙ্গারু
+   গ. পেঙ্গুইন
+   ঘ. হাঁস
+
+   answer: ক — বিড়াল
+   explanation: উটপাখি হলো দ্বিপদ প্রাণীর উদাহরণ, তাই শূন্যস্থানে একটি চতুষ্পদ প্রাণীর উদাহরণ হিসেবে 'বিড়াল' বসবে।
+
+5. **নিচের বিকল্পগুলোর মধ্যে থেকে প্রদত্ত শব্দটির সমার্থক শব্দ বেছে নিন। 'Autopsy'** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 47]]*
+   ক. Diagnosis
+   খ. Rebuild
+   গ. Manufacture
+   ঘ. Postmortem
+
+   answer: ঘ — Postmortem
+   explanation: Autopsy মানে ময়নাতদন্ত, যা Postmortem-এর সমার্থক।
+
+6. **নিচে প্রদত্ত শব্দটির সম্পূর্ণ বিপরীত অর্থ প্রকাশ করে এমন শব্দটি নির্বাচন করুন। 'FRAUDULENT'** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 47]]*
+   ক. Candid
+   খ. Direct
+   গ. Forthright
+   ঘ. Genuine
+
+   answer: ঘ — Genuine
+   explanation: Fraudulent মানে প্রতারণাপূর্ণ বা জাল, এর বিপরীত হলো Genuine বা খাঁটি।
+
+7. **নিচের শব্দজোড়াগুলোর মধ্যে কোনটি ভিন্ন ধরনের সম্পর্কযুক্ত?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 47]]*
+   ক. Kind : Cruel
+   খ. Slow : Sluggish
+   গ. Stale : Fresh
+   ঘ. Truth : Lie
+
+   answer: খ — Slow : Sluggish
+   explanation: Kind:Cruel, Stale:Fresh, Truth:Lie বিপরীতার্থক জোড়া, কিন্তু Slow ও Sluggish সমার্থক।
+
+8. **Which of the following is the opposite of the word INGENIOUS? [ INGENIOUS শব্দটির বিপরীত অর্থ কোনটি? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 493]]*  
+   (a) Crafty  
+   (b) Inane  
+   (c) Incompetent  
+   (d) Skillful
+
+   answer: c — Incompetent  
+   explanation: Ingenious মানে উদ্ভাবনী ক্ষমতাসম্পন্ন ও দক্ষ, তাই তার বিপরীত অযোগ্য বা incompetent.
+
+9. **The synonym of ENIGMA is— [ ENIGMA শব্দটির সমার্থক শব্দ কোনটি? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 493]]*  
+   (a) Obstruction  
+   (b) Nonsense  
+   (c) Flaw  
+   (d) Puzzle
+
+   answer: d — Puzzle  
+   explanation: Enigma মানে দুর্বোধ্য রহস্য বা ধাঁধা, যা puzzle-এর সমার্থক।
+
+10. **Pick appropriate word and complete the sentence: [ উপযুক্ত শব্দ বেছে নিয়ে বাক্যটি সম্পূর্ণ করো— ] ‘We asked him why he telephoned earlier.’** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 494]]*  
+   (a) did not  
+   (b) has not  
+   (c) had not  
+   (d) would not
+
+   answer: c — had not  
+   explanation: মূল ক্রিয়া past tense-এ (asked) থাকায় তার আগের ঘটনা বোঝাতে past perfect 'had not telephoned' বসে।
+
+11. **Fill in the blank with right option: [ শূন্যস্থানে সঠিক শব্দ বসাও— ] ‘I am looking forward ___ you.’** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 494]]*  
+   (a) to seeing  
+   (b) seeing  
+   (c) to see  
+   (d) to have seen
+
+   answer: a — to seeing  
+   explanation: 'look forward to'-এর to এখানে preposition, তাই তার পরে ক্রিয়ার -ing রূপ বসে।
+
+12. **c) একটি Array তে সংখ্যক n পুর্নসংখ্যা রয়েছে, সেখান থেকে সর্বোচ্চবার রয়েছে এমন সংখ্যা বের করার জন্য পছন্দমত ভাষায় কোড লিখুন।** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 450-451]]*
+
+   answer: হ্যাশম্যাপে গণনা রেখে সর্বোচ্চ গণনার সংখ্যাটি বের করা  
+   explanation: unordered_map<int,int> cnt; for(int x : a) cnt[x]++; তারপর cnt-এর উপর লুপ চালিয়ে সবচেয়ে বড় value-র key নিলেই উত্তর — সময় জটিলতা O(n)।
+
+13. **'কাঁদতে আসিনি ফাঁসির দাবি নিয়ে এসেছি' এই কবিতাটির রচয়িতা কে?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 406]]*  
+   ক. জহির রায়হান  
+   খ. শামসুর রাহমান  
+   গ. মাহবুব-উল-আলম  
+   ঘ. সৈয়দ শামসুল হক
+
+   answer: গ — মাহবুব-উল-আলম  
+   explanation: ভাষা আন্দোলনের প্রথম কবিতা 'কাঁদতে আসিনি, ফাঁসির দাবি নিয়ে এসেছি' লিখেছেন মাহবুব উল আলম চৌধুরী।
+
+14. **ভাষাভাষী জনসংখ্যার দিক থেকে বাংলা পৃথিবীর কোন স্থানে অবস্থান করছে?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 406]]*  
+   ক. সপ্তম  
+   খ. ষষ্ঠ  
+   গ. চতুর্থ  
+   ঘ. পঞ্চম
+
+   answer: ঘ — পঞ্চম  
+   explanation: মাতৃভাষীর সংখ্যার বিচারে বাংলা পৃথিবীতে পঞ্চম; মোট ভাষাভাষী ধরলে সাম্প্রতিক তালিকায় অবস্থান সপ্তম। 
+
+15. **The poem 'Shadhinota Tumi' is written by— [ ‘স্বাধীনতা তুমি’ কবিতাটি কার লেখা? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 343]]*  
+   (a) Kazi Nazrul Islam  
+   (b) Ahmed Sofa  
+   (c) Shamsur Rahman  
+   (d) Rabindranath Tagore
+
+   answer: c — Shamsur Rahman  
+   explanation: 'স্বাধীনতা তুমি' কবিতাটি শামসুর রাহমানের লেখা, তাঁর 'বন্দী শিবির থেকে' কাব্যগ্রন্থে সংকলিত।
+
+16. **'RAPIS' শব্দটি সাজালে হয়;** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
+   ক. মহাসাগর  
+   খ. শহর  
+   গ. দেশ  
+   ঘ. কোনটি নয়
+
+   answer: খ — শহর  
+   explanation: RAPIS অক্ষরগুলো সাজালে হয় PARIS, যা ফ্রান্সের রাজধানী শহর।
+
+17. **নিচের কোনটি সাধু রীতির বৈশিষ্ট্য নয়?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 170 (ET: N/A)]*  
+   (a) তৎসম শব্দবহুল  
+   (b) তদ্ভব শব্দবহুল  
+   (c) সংলাপের অনুপযোগী  
+   (d) শব্দবিন্যাস সুনির্দিষ্ট
+
+   answer: b — তদ্ভব শব্দবহুল  
+   explanation: সাধু রীতি তৎসম শব্দবহুল ও গুরুগম্ভীর; তদ্ভব ও চলিত শব্দের প্রাধান্য চলিত রীতির বৈশিষ্ট্য।
+
 ### সন্ধি ও বিচ্ছেদ (14)
 
 #### Previous Year Questions (14)
@@ -1641,16 +1641,7 @@
    answer: a — বন + পতি = বনস্পতি  
    explanation: বনস্পতি নিপাতনে সিদ্ধ সন্ধি; অহরহ-এর সঠিক বিচ্ছেদ অহঃ + অহ, সংসার-এর সম্ + সার, আর ছেলেমি সন্ধি নয়, প্রত্যয়সাধিত।
 
-12. **সঠিক সন্ধি বিচ্ছেদ কোনটি?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 121 (ET: N/A)]*  
-   a. মনঃ + কষ্ট = মনোকষ্ট  
-   b. চক্ষু + রো  
-   c. পরি + কার = পরিষ্কার  
-   d. ইতঃ + মধ্যে
-
-   answer: c — পরি + কার = পরিষ্কার  
-   explanation: পরি + কার = পরিষ্কার (ষ-ত্ব বিধানে স হয়ে ষ); মনঃকষ্ট, চক্ষুরোগ ও ইতোমধ্যে বিকল্পগুলো ভুলভাবে লেখা।
-
-13. **‘ক্ষুৎপিপাসা’ শব্দের সন্ধি বিচ্ছেদ কী?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 121 (ET: N/A)]*  
+12. **‘ক্ষুৎপিপাসা’ শব্দের সন্ধি বিচ্ছেদ কী?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 121 (ET: N/A)]*  
    a. ক্ষুদ + পিপাসা  
    b. ক্ষুধ + পিপাসা  
    c. ক্ষুত্ + পিপাসা  
@@ -1658,6 +1649,15 @@
 
    answer: c — ক্ষুত্ + পিপাসা  
    explanation: ক্ষুধ্ ধাতুর শেষ ধ্ ব্যঞ্জনসন্ধিতে ত্ হয়ে ক্ষুৎপিপাসা হয়েছে।
+
+13. **সঠিক সন্ধি বিচ্ছেদ কোনটি?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 121 (ET: N/A)]*  
+   a. মনঃ + কষ্ট = মনোকষ্ট  
+   b. চক্ষু + রো  
+   c. পরি + কার = পরিষ্কার  
+   d. ইতঃ + মধ্যে
+
+   answer: c — পরি + কার = পরিষ্কার  
+   explanation: পরি + কার = পরিষ্কার (ষ-ত্ব বিধানে স হয়ে ষ); মনঃকষ্ট, চক্ষুরোগ ও ইতোমধ্যে বিকল্পগুলো ভুলভাবে লেখা।
 
 14. **সন্ধি ব্যাকরণের কোন অংশে আলোচিত হয়?** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
    (ক) ধ্বনি তত্ত্ব  
@@ -1971,7 +1971,16 @@
    answer: b — 7 জুন 1838 - 8 এপ্রিল 1894  
    explanation: বঙ্কিমচন্দ্র চট্টোপাধ্যায় ১৮৩৮ সালের ২৬ জুন জন্মগ্রহণ করেন এবং ১৮৯৪ সালের ৮ এপ্রিল মারা যান (অপশনে ৭ জুন থাকলেও প্রকৃত তারিখ ২৬ জুন)।
 
-22. **মীর মোশাররফ হোসেন এর 'বিষাদ সিন্ধু' একটি?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 404]]*  
+22. **সকলে কবি নন, কেউ কেউ কবি- উক্তিটি কার?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 9 (ET: BIBM)]*  
+   a) বুদ্ধদেব বসু  
+   b) কাজী নজরুল ইসলাম  
+   c) অমিয় চক্রবর্তী  
+   d) জীবনানন্দ দাশ
+
+   answer: d — জীবনানন্দ দাশ  
+   explanation: 'সকলেই কবি নয়, কেউ কেউ কবি' উক্তিটি জীবনানন্দ দাশের।
+
+23. **মীর মোশাররফ হোসেন এর 'বিষাদ সিন্ধু' একটি?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 404]]*  
    ক. কাব্যগ্রন্থ  
    খ. ইতিহাসগ্রন্থ  
    গ. উপন্যাস  
@@ -1980,7 +1989,7 @@
    answer: গ — উপন্যাস  
    explanation: 'বিষাদ-সিন্ধু' কারবালার ঘটনা অবলম্বনে লেখা মীর মশাররফ হোসেনের উপন্যাস।
 
-23. **বাংলা সাহিত্যের প্রথম ইতিহাস গ্রন্থ কোনটি?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 404]]*  
+24. **বাংলা সাহিত্যের প্রথম ইতিহাস গ্রন্থ কোনটি?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 404]]*  
    ক. বাংলা সাহিত্যের ইতিহাস  
    খ. বঙ্গভাষা ও সাহিত্য  
    গ. বাংলা সাহিত্যের রূপরেখা  
@@ -1989,7 +1998,7 @@
    answer: খ — বঙ্গভাষা ও সাহিত্য  
    explanation: দীনেশচন্দ্র সেনের 'বঙ্গভাষা ও সাহিত্য' (১৮৯৬) বাংলা সাহিত্যের প্রথম ইতিহাসগ্রন্থ।
 
-24. **'ধনধান্য পুষ্প ভরা আমাদের এই বসুন্ধরা' চরনের রচয়িতা -** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 405]]*  
+25. **'ধনধান্য পুষ্প ভরা আমাদের এই বসুন্ধরা' চরনের রচয়িতা -** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 405]]*  
    ক. দ্বিজেন্দ্রলাল রায়  
    খ. কামিনী রায়  
    গ. শামসুর রহমান  
@@ -1998,7 +2007,7 @@
    answer: ক — দ্বিজেন্দ্রলাল রায়  
    explanation: বিখ্যাত দেশাত্মবোধক গানটি দ্বিজেন্দ্রলাল রায়ের রচনা।
 
-25. **অমিত্রাক্ষর ছন্দের প্রবর্তক -** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 405]]*  
+26. **অমিত্রাক্ষর ছন্দের প্রবর্তক -** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 405]]*  
    ক. মাইকেল মধুসূদন  
    খ. বঙ্কিমচন্দ্র  
    গ. রবীন্দ্রনাথ  
@@ -2007,7 +2016,7 @@
    answer: ক — মাইকেল মধুসূদন  
    explanation: মধুসূদন দত্ত অমিত্রাক্ষর ছন্দের প্রবর্তক; 'মেঘনাদবধ কাব্যে' এ ছন্দ পূর্ণতা পায়।
 
-26. **বাংলা সাহিত্যে 'ভোরের পাখি' বলা হয় কাকে?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 406]]*  
+27. **বাংলা সাহিত্যে 'ভোরের পাখি' বলা হয় কাকে?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 406]]*  
    ক. রবীন্দ্রনাথ ঠাকুর  
    খ. রাজশেখর বসু  
    গ. ঈশ্বরচন্দ্র বিদ্যাসাগর  
@@ -2015,15 +2024,6 @@
 
    answer: ঘ — বিহারীলাল চক্রবর্তী  
    explanation: রবীন্দ্রনাথ বাংলা গীতিকবিতার প্রথম সার্থক কবি বিহারীলাল চক্রবর্তীকে 'ভোরের পাখি' বলেছেন।
-
-27. **সকলে কবি নন, কেউ কেউ কবি- উক্তিটি কার?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 9 (ET: BIBM)]*  
-   a) বুদ্ধদেব বসু  
-   b) কাজী নজরুল ইসলাম  
-   c) অমিয় চক্রবর্তী  
-   d) জীবনানন্দ দাশ
-
-   answer: d — জীবনানন্দ দাশ  
-   explanation: 'সকলেই কবি নয়, কেউ কেউ কবি' উক্তিটি জীবনানন্দ দাশের।
 
 28. **মীর মশাররফ হোসেনের “বিষাদ সিন্ধু” একটি-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*  
    ক. কাব্যগ্রন্থ  
@@ -2133,19 +2133,7 @@
    answer: c — Shamsur Rahman  
    explanation: 'স্বাধীনতা তুমি' কবিতাটি শামসুর রাহমানের 'বন্দী শিবির থেকে' কাব্যগ্রন্থের।
 
-40. **মুখরা রমণী বশীকরণ মুনির চৌধুরীর কি ধরনের লেখা?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 31 (ET: BUET)]*  
-   **Ans:** অনুবাদ নাটক
-
-   answer: অনুবাদ নাটক  
-   explanation: মুনীর চৌধুরীর 'মুখরা রমণী বশীকরণ' শেক্‌সপিয়রের The Taming of the Shrew-এর অনুবাদ।
-
-41. **রক্তাক্ত প্রান্তর এর বিষয়বস্তু কি?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 31 (ET: BUET)]*  
-   **Ans:** পানিপথের তৃতীয় যুদ্ধ
-
-   answer: পানিপথের তৃতীয় যুদ্ধ  
-   explanation: মুনীর চৌধুরীর 'রক্তাক্ত প্রান্তর' নাটকের পটভূমি ১৭৬১ সালের পানিপথের তৃতীয় যুদ্ধ।
-
-42. **কোনদিন কর্মহীন পূর্ণ অবকাশে বসন্ত বাতাসে অতীতের তীর হতে যে রাত্রে বহিবে দীর্ঘশ্বাস, ঝরা বকুলের কান্না ব্যথিবে আকাশ। উপরিউক্ত চরণের রচয়িতা কে?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
+40. **কোনদিন কর্মহীন পূর্ণ অবকাশে বসন্ত বাতাসে অতীতের তীর হতে যে রাত্রে বহিবে দীর্ঘশ্বাস, ঝরা বকুলের কান্না ব্যথিবে আকাশ। উপরিউক্ত চরণের রচয়িতা কে?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
    (a) শামসুর রহমান  
    (b) রবীন্দ্রনাথ ঠাকুর  
    (c) কাজী নজরুল ইসলাম  
@@ -2154,35 +2142,47 @@
    answer: b — রবীন্দ্রনাথ ঠাকুর  
    explanation: উদ্ধৃত চরণগুলো রবীন্দ্রনাথ ঠাকুরের কবিতা থেকে নেওয়া। 
 
-43. **আত্মঘাতী বাঙালি কার রচিত গ্রন্থ?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
+41. **মুখরা রমণী বশীকরণ মুনির চৌধুরীর কি ধরনের লেখা?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 31 (ET: BUET)]*  
+   **Ans:** অনুবাদ নাটক
+
+   answer: অনুবাদ নাটক  
+   explanation: মুনীর চৌধুরীর 'মুখরা রমণী বশীকরণ' শেক্‌সপিয়রের The Taming of the Shrew-এর অনুবাদ।
+
+42. **রক্তাক্ত প্রান্তর এর বিষয়বস্তু কি?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 31 (ET: BUET)]*  
+   **Ans:** পানিপথের তৃতীয় যুদ্ধ
+
+   answer: পানিপথের তৃতীয় যুদ্ধ  
+   explanation: মুনীর চৌধুরীর 'রক্তাক্ত প্রান্তর' নাটকের পটভূমি ১৭৬১ সালের পানিপথের তৃতীয় যুদ্ধ।
+
+43. **ঠাকুরমার ঝুলি কোন ধরনের রচনা?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
+   **Ans:** রূপকথা
+
+   answer: রূপকথা  
+   explanation: 'ঠাকুরমার ঝুলি' দক্ষিণারঞ্জন মিত্র মজুমদারের সংকলিত রূপকথার বই, যার ভূমিকা লিখেছেন রবীন্দ্রনাথ ঠাকুর।
+
+44. **আত্মঘাতী বাঙালি কার রচিত গ্রন্থ?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
    **Ans:** নীরদ চন্দ্র চৌধুরী
 
    answer: নীরদচন্দ্র চৌধুরী  
    explanation: 'আত্মঘাতী বাঙালি' নীরদচন্দ্র চৌধুরীর প্রবন্ধগ্রন্থ।
 
-44. **কাজী নজরুল ইসলাম সম্পাদিত সাহিত্য পত্রিকা কোনটি?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
+45. **কাজী নজরুল ইসলাম সম্পাদিত সাহিত্য পত্রিকা কোনটি?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
    **Ans:** ধূমকেতু
 
    answer: ধূমকেতু  
    explanation: কাজী নজরুল ইসলাম ১৯২২ সালে অর্ধ-সাপ্তাহিক 'ধূমকেতু' সম্পাদনা করেন।
 
-45. **বাংলা সাহিত্যের প্রথম মুসলিম কবি কে?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
+46. **বাংলা সাহিত্যের প্রথম মুসলিম কবি কে?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
    **Ans:** শাহ মুহম্মদ সগীর
 
    answer: শাহ মুহম্মদ সগীর  
    explanation: চতুর্দশ শতকের কবি শাহ মুহম্মদ সগীর 'ইউসুফ-জোলেখা' রচনা করেন এবং তিনিই বাংলা সাহিত্যের প্রথম মুসলিম কবি।
 
-46. **চাচা কাহিনীর লেখক কে?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
+47. **চাচা কাহিনীর লেখক কে?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
    **Ans:** সৈয়দ মুজতবা আলী
 
    answer: সৈয়দ মুজতবা আলী  
    explanation: 'চাচা কাহিনী' সৈয়দ মুজতবা আলীর রম্যরচনা।
-
-47. **ঠাকুরমার ঝুলি কোন ধরনের রচনা?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
-   **Ans:** রূপকথা
-
-   answer: রূপকথা  
-   explanation: 'ঠাকুরমার ঝুলি' দক্ষিণারঞ্জন মিত্র মজুমদারের সংকলিত রূপকথার বই, যার ভূমিকা লিখেছেন রবীন্দ্রনাথ ঠাকুর।
 
 48. **বাংলা সাহিত্যের প্রথম মহিলা ঔপন্যাসিক কে?** *[Petrobangla; Assistant Engineer 16/12/2022 compact it 73 (ET: N/A)]*  
    ক) বেগম রোকেয়া  
@@ -2850,7 +2850,16 @@
    answer: ঘ — সেলিনা হোসেন  
    explanation: 'নীল ময়ূরের যৌবন' সেলিনা হোসেনের ঐতিহাসিক উপন্যাস।
 
-122. **ঢাকা বিশ্ববিদ্যালয়ে কোন তারিখে রবীন্দ্রনাথ ঠাকুর তাঁর প্রথম বক্তৃতা করেন-** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
+122. **“কাশবনের কন্যা”-উপন্যাসের রচয়িতার নাম কি?** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
+   (ক) সৈয়দ ওয়ালিউল্লাহ  
+   (খ) আবু জাফর শামসুদ্দিন  
+   (গ) শামসুদ্দিন আবুল কালাম  
+   (ঘ) জসীমউদ্দিন
+
+   answer: গ — শামসুদ্দিন আবুল কালাম  
+   explanation: 'কাশবনের কন্যা' শামসুদ্দীন আবুল কালামের উপন্যাস।
+
+123. **ঢাকা বিশ্ববিদ্যালয়ে কোন তারিখে রবীন্দ্রনাথ ঠাকুর তাঁর প্রথম বক্তৃতা করেন-** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
    (ক) ১৯২৬ সালের ১০ই ফেব্রুয়ারি  
    (খ) ১৯২৮ সালের ১০ই এপ্রিল  
    (গ) ১৯৩০ সালের ১০ই মে  
@@ -2859,7 +2868,7 @@
    answer: ক — ১৯২৬ সালের ১০ই ফেব্রুয়ারি  
    explanation: রবীন্দ্রনাথ ১৯২৬ সালের ১০ ফেব্রুয়ারি ঢাকা বিশ্ববিদ্যালয়ে 'The Meaning of Art' শীর্ষক বক্তৃতা দেন।
 
-123. **প্রমথ চৌধুরীর ছদ্মনাম কী?** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
+124. **প্রমথ চৌধুরীর ছদ্মনাম কী?** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
    (ক) হুতোমপেঁচা  
    (খ) অবধূত  
    (গ) বীরবল  
@@ -2868,7 +2877,7 @@
    answer: গ — বীরবল  
    explanation: প্রমথ চৌধুরী 'বীরবল' ছদ্মনামে লিখতেন; হুতোম পেঁচা কালীপ্রসন্ন সিংহ ও টেকচাঁদ ঠাকুর প্যারীচাঁদ মিত্রের ছদ্মনাম।
 
-124. **মুক্তিযুদ্ধের পটভূমিতে লেখা কাব্যগ্রন্থ কোনটি?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
+125. **মুক্তিযুদ্ধের পটভূমিতে লেখা কাব্যগ্রন্থ কোনটি?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
    (ক) নিষিদ্ধ লোবান  
    (খ) নেকড়ে অরণ্য  
    (গ) রাত্রিশেষ  
@@ -2877,7 +2886,7 @@
    answer: ঘ — বন্দী শিবির থেকে  
    explanation: শামসুর রাহমানের এই কাব্যগ্রন্থ মুক্তিযুদ্ধের পটভূমিতে লেখা; নিষিদ্ধ লোবান ও নেকড়ে অরণ্য উপন্যাস।
 
-125. **বাংলাদেশের রণসংগীতের রচয়িতা কে?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
+126. **বাংলাদেশের রণসংগীতের রচয়িতা কে?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
    (ক) ফররুখ আহমদ  
    (খ) মহাদেব সাহা  
    (গ) আল মাহমুদ  
@@ -2886,7 +2895,7 @@
    answer: ঘ — কাজী নজরুল ইসলাম  
    explanation: বাংলাদেশের রণসংগীত 'চল্‌ চল্‌ চল্‌' কাজী নজরুল ইসলামের রচনা।
 
-126. **বাংলা সাহিত্যে সার্থক মহাকাব্যের রচয়িতা-** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
+127. **বাংলা সাহিত্যে সার্থক মহাকাব্যের রচয়িতা-** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
    (ক) নবীন চন্দ্র  
    (খ) মাইকেল মধুসূদন দত্ত  
    (গ) মীর মশাররফ হোসেন  
@@ -2895,7 +2904,7 @@
    answer: খ — মাইকেল মধুসূদন দত্ত  
    explanation: মধুসূদনের 'মেঘনাদবধ কাব্য' বাংলা সাহিত্যের প্রথম সার্থক মহাকাব্য।
 
-127. **“রচনায় শিল্পগুণ” প্রবন্ধটি কার লেখা?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
+128. **“রচনায় শিল্পগুণ” প্রবন্ধটি কার লেখা?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
    (ক) ঈশ্বর চন্দ্র বিদ্যাসাগর  
    (খ) বঙ্কিম চন্দ্র চট্টোপাধ্যায়  
    (গ) প্যারীচাঁদ মিত্র  
@@ -2904,7 +2913,7 @@
    answer: খ — বঙ্কিম চন্দ্র চট্টোপাধ্যায়  
    explanation: প্রবন্ধটি বঙ্কিমচন্দ্রের রচনা বলে ধরা হয়। 
 
-128. **“দৈনিক আজাদ” পত্রিকার সম্পাদকের নাম কী?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
+129. **“দৈনিক আজাদ” পত্রিকার সম্পাদকের নাম কী?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
    (ক) মোহাম্মদ আকরাম খাঁ  
    (খ) আহমদ ছফা  
    (গ) সিকান্দার আবু জাফর  
@@ -2913,7 +2922,7 @@
    answer: ক — মোহাম্মদ আকরাম খাঁ  
    explanation: মোহাম্মদ আকরম খাঁ 'দৈনিক আজাদ' প্রতিষ্ঠা ও সম্পাদনা করেন।
 
-129. **“লালসালু” সৈয়দ ওয়ালিউল্লাহর কোনজাতীয় রচনা?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
+130. **“লালসালু” সৈয়দ ওয়ালিউল্লাহর কোনজাতীয় রচনা?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
    (ক) উপন্যাস  
    (খ) ছোটগল্প  
    (গ) নাটক  
@@ -2921,15 +2930,6 @@
 
    answer: ক — উপন্যাস  
    explanation: 'লালসালু' সৈয়দ ওয়ালীউল্লাহর প্রথম ও সবচেয়ে বিখ্যাত উপন্যাস।
-
-130. **“কাশবনের কন্যা”-উপন্যাসের রচয়িতার নাম কি?** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
-   (ক) সৈয়দ ওয়ালিউল্লাহ  
-   (খ) আবু জাফর শামসুদ্দিন  
-   (গ) শামসুদ্দিন আবুল কালাম  
-   (ঘ) জসীমউদ্দিন
-
-   answer: গ — শামসুদ্দিন আবুল কালাম  
-   explanation: 'কাশবনের কন্যা' শামসুদ্দীন আবুল কালামের উপন্যাস।
 
 131. **ভাষা আন্দোলনের পটভূমিতে কবর নাটকটি রচনা করেন-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 170 (ET: N/A)]*  
    (a) কবীর চৌধুরী  

@@ -1942,15 +1942,7 @@
    answer: a — Fibonacci Series  
    explanation: Dynamic Programming (DP) দুটি মূল property-র উপর নির্ভর করে: (১) Overlapping Subproblems — একই subproblem বারবার solve করতে হয়, (২) Optimal Substructure — সমস্যার optimal solution ছোট subproblem-গুলোর optimal solution থেকে তৈরি। Fibonacci Series-এ F(n) = F(n-1) + F(n-2) — F(3) calculate করতে F(2) লাগে, F(4) calculate করতেও F(2) লাগে — এটি overlapping subproblem। DP-তে এই পুনরাবৃত্তি এড়াতে memoization (top-down) বা tabulation (bottom-up) ব্যবহার হয়। Tower of Hanoi recursion, Dijkstra greedy — উভয়ই DP নয়।
 
-3. **Which of the following is an example of dynamic programming approach?** *[NPCBL 2023 nipu bhai mcq 143]*  
-   (a) Fibonacci series  
-   (b) Tower of Hanoi  
-   (c) Dijkstra sortest path  
-   (d) None of this
-
-   answer: a — Fibonacci series
-
-4. **Which algorithm used in memoization?** *[BREB Assistant Programmer 2023 compact it 31 (ET: N/A)]*  
+3. **Which algorithm used in memoization?** *[BREB Assistant Programmer 2023 compact it 31 (ET: N/A)]*  
    (a) Dynamic Programming  
    (b) Backtraking  
    (c) Static Programming  
@@ -1958,6 +1950,14 @@
 
    answer: a — Dynamic Programming  
    explanation: Memoization হলো Dynamic Programming-এর top-down approach — যখন কোনো subproblem প্রথমবার solve করা হয়, তার result একটি cache (সাধারণত hash map বা array) -এ সংরক্ষণ করা হয়; পরবর্তীবার একই subproblem আসলে cache থেকে সরাসরি result নেওয়া হয়, পুনরায় compute করতে হয় না। এতে exponential recursive complexity polynomial-এ নামিয়ে আনা যায়। উদাহরণ: Fibonacci-র naive recursion O(2^n), memoization দিয়ে O(n)। Backtracking ভুল পথে গেলে ফিরে আসে, DP overlapping subproblems store করে।
+
+4. **Which of the following is an example of dynamic programming approach?** *[NPCBL 2023 nipu bhai mcq 143]*  
+   (a) Fibonacci series  
+   (b) Tower of Hanoi  
+   (c) Dijkstra sortest path  
+   (d) None of this
+
+   answer: a — Fibonacci series
 
 5. **Which of the following technique uses memoization?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 127 (ET: N/A)]*  
    a) Greedy algorithms  

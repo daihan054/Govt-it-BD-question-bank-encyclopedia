@@ -1,5 +1,5 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 88 questions
+**Table of Contents** — 7 subtopics · 89 questions
 
 - [Process Management & Scheduling (25)](#process-management--scheduling-25)
   - [Process States & Scheduling (21)](#process-states--scheduling-21)
@@ -23,8 +23,8 @@
     - [Previous Year Questions (1)](#previous-year-questions-1-5)
 - [Virtual Memory & Paging (14)](#virtual-memory--paging-14)
   - [Previous Year Questions (14)](#previous-year-questions-14-1)
-- [Deadlock (7)](#deadlock-7)
-  - [Previous Year Questions (7)](#previous-year-questions-7)
+- [Deadlock (8)](#deadlock-8)
+  - [Previous Year Questions (8)](#previous-year-questions-8)
 - [File Systems & Disk Management (4)](#file-systems--disk-management-4)
   - [Previous Year Questions (4)](#previous-year-questions-4)
 - [Process Synchronization (2)](#process-synchronization-2)
@@ -556,9 +556,9 @@
    c. When the process inters into the blocked state  
    d. When the process is in the ready state
 
-## Deadlock (7)
+## Deadlock (8)
 
-### Previous Year Questions (7)
+### Previous Year Questions (8)
 
 1. **Which condition is necessary for deadlock?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Preemption  
@@ -605,7 +605,17 @@
    c) Attribute has multiple value  
    d) It has functional dependency
 
-7. **The request and release of resources are-** *[BPSC Assistant Maintenance Engineer 2019 compact it 194 (ET: N/A)]*  
+7. **Consider the following table named “Course”-**  
+    | Course Title | Content |  
+    |---|---|  
+    | Web Programming | Python, CSS, JS |  
+    **What is the main problem/anomalies in the Course table?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 164 (ET: N/A)]*  
+   a) Attribute name is not correct  
+   b) Table is larger  
+   c) Attribute has multiple value  
+   d) It has functional dependency
+
+8. **The request and release of resources are-** *[BPSC Assistant Maintenance Engineer 2019 compact it 194 (ET: N/A)]*  
    (a) Command line  
    (b) Interrupts statements  
    (c) System calls  

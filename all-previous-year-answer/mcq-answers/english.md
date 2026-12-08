@@ -2146,7 +2146,12 @@
    answer: Theft of ideas  
    explanation: Plagiarism is presenting someone else's work or ideas as one's own without acknowledgement.
 
-35. **Select the pair which has the same relationship. ORTHOPEDIC: BONE** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 58 (ET: BUET)]*  
+35. **Cloud: Rain :: Vapour : **Ans: Moisture**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
+
+   answer: Moisture  
+   explanation: A cloud brings rain just as vapour brings moisture.
+
+36. **Select the pair which has the same relationship. ORTHOPEDIC: BONE** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 58 (ET: BUET)]*  
    a) Psychiatry: Mind  
    b) Skin: Allergy  
    c) Antibiotics: Fever  
@@ -2155,7 +2160,7 @@
    answer: a — Psychiatry: Mind  
    explanation: An orthopaedic specialist treats bones as a psychiatrist treats the mind — speciality to its subject.
 
-36. **Choose the word which is most opposite in meaning to the word EMBRACE** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 58 (ET: BUET)]*  
+37. **Choose the word which is most opposite in meaning to the word EMBRACE** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 58 (ET: BUET)]*  
    a) Disobey  
    b) Contradict  
    c) Reject  
@@ -2164,7 +2169,7 @@
    answer: c — Reject  
    explanation: To embrace an idea is to accept it warmly, so its opposite is to reject.
 
-37. **The suitable synonym of the word honest is.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
+38. **The suitable synonym of the word honest is.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
    a) kind  
    b) ample  
    c) Magnificent  
@@ -2173,7 +2178,7 @@
    answer: d — candid  
    explanation: Candid means frank and truthful, which is closest to honest.
 
-38. **The suitable antonym of the word feasible is.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
+39. **The suitable antonym of the word feasible is.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
    a) weak  
    b) bad  
    c) Small  
@@ -2182,7 +2187,7 @@
    answer: d — unattainable  
    explanation: Feasible means possible to do, so unattainable is its opposite.
 
-39. **'Quarterly' শব্দের অর্থ কী?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
+40. **'Quarterly' শব্দের অর্থ কী?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
    (ক) সাপ্তাহিক  
    (খ) পাক্ষিক  
    (গ) মাসিক  
@@ -2191,7 +2196,7 @@
    answer: ঘ — ত্রৈমাসিক  
    explanation: Quarterly means occurring once every three months.
 
-40. **What is the correct antonym of 'Panic'?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
+41. **What is the correct antonym of 'Panic'?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
    (ক) laugh  
    (খ) relaxed  
    (গ) sit  
@@ -2200,7 +2205,7 @@
    answer: খ — relaxed  
    explanation: Panic is sudden uncontrollable fear, so being relaxed and calm is the opposite.
 
-41. **A song expressing grief is called ______** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
+42. **A song expressing grief is called ______** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
    (ক) Balled  
    (খ) Elegy  
    (গ) Hymn  
@@ -2209,7 +2214,7 @@
    answer: ঘ — Dirge  
    explanation: A dirge is a mournful song sung at a funeral; an elegy is the poem form of a lament.
 
-42. **The word ‘Imbibe’ means-** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
+43. **The word ‘Imbibe’ means-** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
    (a) to learn  
    (b) to cry  
    (c) to drink  
@@ -2219,7 +2224,7 @@
    answer: c — to drink  
    explanation: Imbibe means to drink, and figuratively to absorb ideas.
 
-43. **Synonym of "Reverently" is ______ ?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
+44. **Synonym of "Reverently" is ______ ?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
    (ক) Adversely  
    (খ) Negatively  
    (গ) Disapprovingly  
@@ -2228,7 +2233,7 @@
    answer: ঘ — Respectfully  
    explanation: Reverently means with deep respect.
 
-44. **"Proportion" means ______ ?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
+45. **"Proportion" means ______ ?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
    (ক) Aggregate  
    (খ) ensemble  
    (গ) bulk  
@@ -2236,11 +2241,6 @@
 
    answer: ঘ — ratio  
    explanation: Proportion is the comparative relation or ratio between parts.
-
-45. **Cloud: Rain :: Vapour : **Ans: Moisture**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
-
-   answer: Moisture  
-   explanation: A cloud brings rain just as vapour brings moisture.
 
 46. **Which one word is closest in meaning to 'Franchise'?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
    a) privilege  
@@ -2579,7 +2579,16 @@
    answer: Look after a child until it is an adult  
    explanation: The idiom is "bring up", meaning to raise and rear a child.
 
-16. **The phrase 'an apple of discord' means ______.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
+16. **'A cock and bull story' means —** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
+   (ক) An animal story  
+   (খ) A comedy  
+   (গ) A story about birds  
+   (ঘ) A false story
+
+   answer: ঘ — A false story  
+   explanation: A cock and bull story is an absurd, unbelievable tale.
+
+17. **The phrase 'an apple of discord' means ______.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
    (ক) a sour apple  
    (খ) and important matter  
    (গ) an unexpected gift  
@@ -2588,7 +2597,7 @@
    answer: ঘ — an object of quarrel  
    explanation: The phrase comes from the golden apple of Greek myth that set off a dispute among goddesses.
 
-17. **The visit his mother off and on. Here "off and on" means?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
+18. **The visit his mother off and on. Here "off and on" means?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
    (ক) Regularly  
    (খ) Hourly  
    (গ) Occasionally  
@@ -2597,7 +2606,7 @@
    answer: গ — Occasionally  
    explanation: "Off and on" means now and then, not regularly.
 
-18. **Leaders should not only make speeches they should also be prepared to bell the cat.** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
+19. **Leaders should not only make speeches they should also be prepared to bell the cat.** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
    (ক) To take lead in danger  
    (খ) To tie bell to a cat's neck  
    (গ) To be alert of the enemy  
@@ -2606,7 +2615,7 @@
    answer: ক — To take lead in danger  
    explanation: To bell the cat is to take the risky lead that others avoid.
 
-19. **Which Idiom means 'try every possible course of action in order to achieve something'?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
+20. **Which Idiom means 'try every possible course of action in order to achieve something'?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
    (ক) Leave no stone unturned  
    (খ) Take one to task  
    (গ) Ride the high horse  
@@ -2614,15 +2623,6 @@
 
    answer: ক — Leave no stone unturned  
    explanation: The idiom means to try every possible means to achieve something.
-
-20. **'A cock and bull story' means —** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
-   (ক) An animal story  
-   (খ) A comedy  
-   (গ) A story about birds  
-   (ঘ) A false story
-
-   answer: ঘ — A false story  
-   explanation: A cock and bull story is an absurd, unbelievable tale.
 
 21. **I am feeling under the water. What does the underlined phrase mean?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
    a. Felling very cold  

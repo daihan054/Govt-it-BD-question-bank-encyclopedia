@@ -101,7 +101,7 @@
 11. **What is the minimum node for binary tree?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
    **Ans:** For a binary tree, max node = [2^{\text{h}} + 1] and min node = [2\text{h} + 1].
 
-12. **In a completer k-array, every internal node has exactly k children. The number of leaves in such a tree with n internal nodes is-** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 26 (ET: BIBM)]*  
+12. **In a complete k-ary tree, every internal node has exactly k children. The number of leaves in such a tree with n internal nodes is-** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 26 (ET: BIBM)]*  
    (a) (n-1)k+1  
    (b) nk  
    (c) n(k-1)  
@@ -631,7 +631,7 @@
    c. Deque  
    d. Binary Search Tree
 
-20. **Suppose you are implementing a Queue of size N using a non-circular linked list having a front and a rare pointer as shown in the figure. The enqueue operation inserts a new node at the front and the dequeue operation deletes a node from the rare. Which one of the following is the time complexity of the most efficient implementation of the enqueue and dequeue operations, respectively on this data structure?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 175 (ET: N/A)]*
+20. **Suppose you are implementing a Queue of size N using a non-circular linked list having a front and a rear pointer as shown in the figure. The enqueue operation inserts a new node at the front and the dequeue operation deletes a node from the rear. Which one of the following is the time complexity of the most efficient implementation of the enqueue and dequeue operations, respectively on this data structure?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 175 (ET: N/A)]*
    ```
    +---+---+    +---+---+               +---+---+
    -->|   | --+--->|   | --+----.........->|   | / |
@@ -658,7 +658,7 @@
    c) 4, 5  
    d) 1, 4
 
-23. **Suppose you want to insert n elements into an empty linked list while maintaining the shorted order. What is the worst-case time complexity?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 184 (ET: N/A)]*  
+23. **Suppose you want to insert n elements into an empty linked list while maintaining the sorted order. What is the worst-case time complexity?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 184 (ET: N/A)]*  
    a) \theta(n)  
    b) \theta(n \log n)  
    c) \theta(1)  
@@ -1883,27 +1883,21 @@
    (c) 4  
    (d) 5
 
-5. **The following method, which is intended to find the maximum element of the integer array, is incorrect.[ অ্যারোর সর্বোচ্চ মান খুঁজে বের করার নিচের মেথডটি ভুল কেন? ] public int max(int[]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 511-512]]*  
-   a) \{
-
-    int max = 0;
-
-    for(int i = 0; i <
-   a. length; i++) \{
-
-        if(a[i] > max)
-
-            max = a[i];
-
-    \}
-
-    return max;
-
-\}
-   (a) It fails whenever the array contains a 0
-   (b) It fails whenever the array contains a negative number
-   (c) It fails whenever the array contains only negative numbers
-   (d) It fails whenever the first element of the array is the largest
+5. **The following method, which is intended to find the maximum element of the integer array, is incorrect.[ অ্যারের সর্বোচ্চ মান খুঁজে বের করার নিচের মেথডটি ভুল কেন? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 511-512]]*  
+    ```java
+    public int max(int[] a) {
+        int max = 0;
+        for(int i = 0; i < a.length; i++) {
+            if(a[i] > max)
+                max = a[i];
+        }
+        return max;
+    }
+    ```
+    (a) It fails whenever the array contains a 0
+    (b) It fails whenever the array contains a negative number
+    (c) It fails whenever the array contains only negative numbers
+    (d) It fails whenever the first element of the array is the largest
 
 6. **BIDS published many Monographs every year. Now write an algorithm to sort them.** *[Bangladesh Institute of Development Studies Programmer; Date: 06 July, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [bitbox it book 485]]*
 

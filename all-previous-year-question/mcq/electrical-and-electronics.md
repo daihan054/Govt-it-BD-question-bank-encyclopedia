@@ -1,13 +1,13 @@
 <!-- TOC START -->
-**Table of Contents** — 4 subtopics · 123 questions
+**Table of Contents** — 4 subtopics · 124 questions
 
-- [Circuits & Components (89)](#circuits--components-89)
+- [Circuits & Components (90)](#circuits--components-90)
   - [Power Systems, Transformers, Machines & Protection (24)](#power-systems-transformers-machines--protection-24)
     - [Previous Year Questions (24)](#previous-year-questions-24)
   - [Circuit Analysis & Network Theorems (20)](#circuit-analysis--network-theorems-20)
     - [Previous Year Questions (20)](#previous-year-questions-20)
-  - [Transistors, Op-Amps & Amplifier Circuits (18)](#transistors-op-amps--amplifier-circuits-18)
-    - [Previous Year Questions (18)](#previous-year-questions-18)
+  - [Transistors, Op-Amps & Amplifier Circuits (19)](#transistors-op-amps--amplifier-circuits-19)
+    - [Previous Year Questions (19)](#previous-year-questions-19)
   - [Passive Components & Materials (12)](#passive-components--materials-12)
     - [Previous Year Questions (12)](#previous-year-questions-12)
   - [Semiconductor Devices & Diodes (11)](#semiconductor-devices--diodes-11)
@@ -30,7 +30,7 @@
 
 ---
 
-## Circuits & Components (89)
+## Circuits & Components (90)
 
 ### Power Systems, Transformers, Machines & Protection (24)
 
@@ -295,101 +295,107 @@
    c. 5517 w  
    d. 11831 w
 
-### Transistors, Op-Amps & Amplifier Circuits (18)
+### Transistors, Op-Amps & Amplifier Circuits (19)
 
-#### Previous Year Questions (18)
+#### Previous Year Questions (19)
 
-1. **Which configuration of Bipolar Junction Transistor is known as voltage follower?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
+1. **আদর্শ ভোল্টেজ উৎসের অভ্যন্তরীণ রোধ কত?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 48]]*
+   ক. অসীম
+   খ. অতি ক্ষুদ্র
+   গ. শূন্য
+   ঘ. অনেক বড়
+
+2. **Which configuration of Bipolar Junction Transistor is known as voltage follower?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
    (ক) Common collector  
    (খ) Common base  
    (গ) Common emitter  
    (ঘ) None of them
 
-2. **When a step signal input is applying to an-amp integrator, the output will be-** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 47 (ET: N/A)]*  
+3. **When a step signal input is applying to an-amp integrator, the output will be-** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 47 (ET: N/A)]*  
    (ক) A ramp  
    (খ) A sinusoidal wave  
    (গ) A Rectangular Wave  
    (ঘ) A triangular wave with bc bias
 
-3. **Generally, the gain of a transistor amplifier falls at high frequency due to the** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 47 (ET: N/A)]*  
+4. **Generally, the gain of a transistor amplifier falls at high frequency due to the** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 47 (ET: N/A)]*  
    (ক) Internal capacitance of the device  
    (খ) coupling capacitor at the input  
    (গ) Skin effect  
    (ঘ) coupling capacitor at the output
 
-4. **Which of the following amplifier is used in a digital to analog coverter circuit?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
+5. **Which of the following amplifier is used in a digital to analog coverter circuit?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
    (ক) Non-inverting amplifier  
    (খ) Summer circuit  
    (গ) Voltage follower circuit  
    (ঘ) Difference amplifier circuit
 
-5. **নন-ইনভারটিং অপারেশনাল অ্যাম্প্লিফায়ারের ইনপুট রেজিস্টেন্স ১০ কিলো ওহম এবং ফিডব্যাক রেজিস্টেন্স ২০ কিলো ওহম হলে ক্লোজড-লুপ গেইন কত?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
+6. **নন-ইনভারটিং অপারেশনাল অ্যাম্প্লিফায়ারের ইনপুট রেজিস্টেন্স ১০ কিলো ওহম এবং ফিডব্যাক রেজিস্টেন্স ২০ কিলো ওহম হলে ক্লোজড-লুপ গেইন কত?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
    (ক) ১  
    (খ) ২  
    (গ) ৩  
    (ঘ) ৪  
    **Ans: গ**
 
-6. **জাংশন ফিল্ড ইফেক্ট ট্রানজিস্টর- কারেন্ট নিয়ন্ত্রিত** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*
+7. **জাংশন ফিল্ড ইফেক্ট ট্রানজিস্টর- কারেন্ট নিয়ন্ত্রিত** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*
 
-7. **বাইপোলার জংশন ট্রানজিস্টরের-** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
+8. **বাইপোলার জংশন ট্রানজিস্টরের-** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
    (ক) মাঝের লেয়ারটি সর্বদা N টাইপ  
    (খ) ইমিটার লেয়ার সবচেয়ে বেশি প্রশস্ত  
    (গ) বেস লেয়ারের ডোপিং ঘনত্ব সবচেয়ে বেশি  
    (ঘ) কালেক্টর লেয়ার সবচেয়ে বেশি প্রশস্ত
 
-8. **জংশন ফিল্ড ইফেক্ট ট্রানজিস্টর-** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
+9. **জংশন ফিল্ড ইফেক্ট ট্রানজিস্টর-** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
    **Ans:** কারেন্ট নিয়ন্ত্রিত
 
-9. **ইমিটার ফলোয়ার ব্যবহারের প্রধান উদ্দেশ্য কি?-** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)], [BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*  
+10. **ইমিটার ফলোয়ার ব্যবহারের প্রধান উদ্দেশ্য কি?-** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)], [BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*  
    **Ans:** কারেন্ট গেইন
 
-10. **ট্রানজিস্টরের সার্কিট সঠিকভাবে বায়াসিং করা না হলে-** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)], [BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*  
+11. **ট্রানজিস্টরের সার্কিট সঠিকভাবে বায়াসিং করা না হলে-** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)], [BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*  
    **Ans:** আউটপুট সিগন্যাল বিকৃত হতে পারে
 
-11. **n-p-n ট্রানজিস্টরে 'P' অংশটি কী?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
+12. **n-p-n ট্রানজিস্টরে 'P' অংশটি কী?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
    A. নিঃসরক  
    B. সংগ্রাহক  
    C. ভিত্তি  
    D. বিাবর্ধক
 
-12. **Active region এ BJT এর base-emitter and base collector কোন bias এ থাকে?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
+13. **Active region এ BJT এর base-emitter and base collector কোন bias এ থাকে?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
    a) Forward - Reverse  
    b) Reverse - Forward  
    c) Forward -Forward  
    d) Reverse -Reverse
 
-13. **For an n-channel enhancement type MOSFET, if the source is connected at a higher potential than that of the bulk (i.e. V_{SB} > 0), the threshold voltage V_T of the MOSFET will-** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
+14. **For an n-channel enhancement type MOSFET, if the source is connected at a higher potential than that of the bulk (i.e. V_{SB} > 0), the threshold voltage V_T of the MOSFET will-** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
    a) Remain unchanged  
    b) decrease  
    c) Change polarity  
    d) increase
 
-14. **Op-amp এর ক্ষেত্রে কোনটি সত্য?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
+15. **Op-amp এর ক্ষেত্রে কোনটি সত্য?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
    a) Large input impedance  
    b) Large output impedance  
    c) Small input impedance  
    d) All of these
 
-15. **With zero volts on both inputs, what is the ideal output of an Operational Amplifier?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 174 (ET: N/A)]*  
+16. **With zero volts on both inputs, what is the ideal output of an Operational Amplifier?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 174 (ET: N/A)]*  
    a) Equal to Zero  
    b) Same as positive input voltage  
    c) None of the above  
    d) Same as negative input voltage
 
-16. **In common base circuit of a transistor, current amplification factor is 0.95. Calculate the emitter current if base current is 0.2mA.** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 202 (ET: IBA)]*  
+17. **In common base circuit of a transistor, current amplification factor is 0.95. Calculate the emitter current if base current is 0.2mA.** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 202 (ET: IBA)]*  
    A. 2mA  
    B. 4mA  
    C. 6mA  
    D. 8mA
 
-17. **The common collector amplifier is also known as ________.** *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 262 (ET: N/A)]*  
+18. **The common collector amplifier is also known as ________.** *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 262 (ET: N/A)]*  
    a. Collector follower  
    b. Base follower  
    c. Emitter follower  
    d. Integrator
 
-18. **Negative feedback in an amplifier ________.** *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 262 (ET: N/A)]*  
+19. **Negative feedback in an amplifier ________.** *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 262 (ET: N/A)]*  
    a. Reduces the gain  
    b. Increases the gain  
    c. Is harmful  

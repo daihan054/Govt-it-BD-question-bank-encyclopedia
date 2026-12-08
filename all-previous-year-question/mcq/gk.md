@@ -1,19 +1,19 @@
 <!-- TOC START -->
-**Table of Contents** — 6 subtopics · 608 questions
+**Table of Contents** — 6 subtopics · 622 questions
 
-- [Everyday Science (195)](#everyday-science-195)
-  - [Everyday Science (Physics, Chemistry, Biology & Astronomy) (82)](#everyday-science-physics-chemistry-biology--astronomy-82)
-    - [Previous Year Questions (82)](#previous-year-questions-82)
-  - [Off-topic / Misplaced — Computer Science & IT Questions (71)](#off-topic--misplaced--computer-science--it-questions-71)
-    - [Previous Year Questions (71)](#previous-year-questions-71)
-  - [Off-topic / Misplaced — Bangla Language & Literature (13)](#off-topic--misplaced--bangla-language--literature-13)
-    - [Previous Year Questions (13)](#previous-year-questions-13)
+- [Everyday Science (207)](#everyday-science-207)
+  - [Everyday Science (Physics, Chemistry, Biology & Astronomy) (89)](#everyday-science-physics-chemistry-biology--astronomy-89)
+    - [Previous Year Questions (89)](#previous-year-questions-89)
+  - [Off-topic / Misplaced — Computer Science & IT Questions (72)](#off-topic--misplaced--computer-science--it-questions-72)
+    - [Previous Year Questions (72)](#previous-year-questions-72)
+  - [Off-topic / Misplaced — Bangla Language & Literature (14)](#off-topic--misplaced--bangla-language--literature-14)
+    - [Previous Year Questions (14)](#previous-year-questions-14)
   - [Off-topic / Misplaced — General Knowledge & Current Affairs (12)](#off-topic--misplaced--general-knowledge--current-affairs-12)
     - [Previous Year Questions (12)](#previous-year-questions-12)
   - [Off-topic / Misplaced — Mathematics & Aptitude (10)](#off-topic--misplaced--mathematics--aptitude-10)
     - [Previous Year Questions (10)](#previous-year-questions-10)
-  - [Off-topic / Misplaced — English Language & Grammar (7)](#off-topic--misplaced--english-language--grammar-7)
-    - [Previous Year Questions (7)](#previous-year-questions-7)
+  - [Off-topic / Misplaced — English Language & Grammar (10)](#off-topic--misplaced--english-language--grammar-10)
+    - [Previous Year Questions (10)](#previous-year-questions-10-1)
 - [Bangladesh Affairs (191)](#bangladesh-affairs-191)
   - [Bangladesh Affairs (189)](#bangladesh-affairs-189)
     - [Previous Year Questions (189)](#previous-year-questions-189)
@@ -23,11 +23,11 @@
   - [International Affairs (138)](#international-affairs-138)
     - [Previous Year Questions (138)](#previous-year-questions-138)
   - [Off-topic / Misplaced (7)](#off-topic--misplaced-7)
-    - [Previous Year Questions (7)](#previous-year-questions-7-1)
+    - [Previous Year Questions (7)](#previous-year-questions-7)
 - [Geography & Environment (31)](#geography--environment-31)
   - [Previous Year Questions (31)](#previous-year-questions-31)
-- [Power Sector & Energy (Bangladesh) (26)](#power-sector--energy-bangladesh-26)
-  - [Previous Year Questions (26)](#previous-year-questions-26)
+- [Power Sector & Energy (Bangladesh) (28)](#power-sector--energy-bangladesh-28)
+  - [Previous Year Questions (28)](#previous-year-questions-28)
 - [Sports (20)](#sports-20)
   - [Previous Year Questions (20)](#previous-year-questions-20)
 
@@ -35,11 +35,11 @@
 
 ---
 
-## Everyday Science (195)
+## Everyday Science (207)
 
-### Everyday Science (Physics, Chemistry, Biology & Astronomy) (82)
+### Everyday Science (Physics, Chemistry, Biology & Astronomy) (89)
 
-#### Previous Year Questions (82)
+#### Previous Year Questions (89)
 
 1. **কোন গ্রহকে লাল গ্রহ বলা হয়?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) মঙ্গল  
@@ -47,510 +47,552 @@
    গ) বৃহস্পতি  
    ঘ) শুক্র
 
-2. **'Thalassemia' is a hereditary disease affecting-** *[Combined Bank Officer (IT) 04.10.2024 compact it 12 (ET: BIBM)]*  
+2. **তরল পদার্থে তাপ স্থানান্তর প্রক্রিয়ার নাম কী?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 46]]*
+   ক. পরিচালন
+   খ. পরিবহন
+   গ. বিকিরণ
+   ঘ. উপরের সবগুলি
+
+3. **পরম শূন্য তাপমাত্রা কোনটি?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 48]]*
+   ক. ২৭৩± সেন্টিগ্রেড
+   খ. -২৭৩± ফারেনহাইট
+   গ. ০± সেন্টিগ্রেড
+   ঘ. ০± কেলভিন
+
+4. **বাতাসের আর্দ্রতা মাপার যন্ত্রের নাম কী?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 48]]*
+   ক. মাইক্রোমিটার
+   খ. জেনারেটর
+   গ. আর্দ্রতামিটার
+   ঘ. হাইগ্রোমিটার
+
+5. **আকাশে রংধনু সৃষ্টির কারণ-** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 48]]*
+   ক. ধূলিকণা
+   খ. বৃষ্টির কণা
+   গ. বায়োস্তর
+   ঘ. অতিবেগুনি রশ্মি
+
+6. **কোনটি মৌলিক পদার্থ?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 48]]*
+   ক. লোহা
+   খ. ব্রোঞ্জ
+   গ. পানি
+   ঘ. ইস্পাত
+
+7. **কোনটি চুম্বক পদার্থ?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 48]]*
+   ক. পারদ
+   খ. কোবাল্ট
+   গ. বিসমাথ
+   ঘ. অ্যান্টিমনি
+
+8. **কোন ঋতুতে শব্দ বায়ু মাধ্যমে দ্রুততম চলে?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 48]]*
+   ক. শীতকালে
+   খ. গ্রীষ্মকালে
+   গ. বর্ষাকালে
+   ঘ. বসন্তকালে
+
+9. **'Thalassemia' is a hereditary disease affecting-** *[Combined Bank Officer (IT) 04.10.2024 compact it 12 (ET: BIBM)]*  
    (a) Lungs  
    (b) Blood  
    (c) Heart  
    (d) Kidney
 
-3. **Thalassemia is a hereditary disease affecting— [ থ্যালাসেমিয়া কোন রোগকে প্রভাবিত করে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 498]]*  
+10. **Thalassemia is a hereditary disease affecting— [ থ্যালাসেমিয়া কোন রোগকে প্রভাবিত করে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 498]]*  
    (a) Blood  
    (b) Heart  
    (c) Kidney  
    (d) Liver
 
-4. **ওজোন স্তর বায়ুমণ্ডলের কোন স্তরে অবস্থিত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*, *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 404]]*  
+11. **ওজোন স্তর বায়ুমণ্ডলের কোন স্তরে অবস্থিত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*, *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 404]]*  
    ক. ট্রপোমণ্ডল  
    খ. স্ট্র্যাটোমণ্ডল  
    গ. মেসোমণ্ডল  
    ঘ. তাপমণ্ডল
 
-5. **কাঁদুনে গ্যাসের অপর নাম কী?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 404]]*  
+12. **কাঁদুনে গ্যাসের অপর নাম কী?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 404]]*  
    ক. মিথেন  
    খ. ইথেন  
    গ. নাইট্রোজেন  
    ঘ. ক্লোরোপিক্রিন
 
-6. **কোন যৌগটি ক্যালসিয়াম দাত গঠনে সাহায্য করে?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 404]]*  
+13. **কোন যৌগটি ক্যালসিয়াম দাত গঠনে সাহায্য করে?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 404]]*  
    ক. সোডিয়াম কার্বোনেট  
    খ. সোডিয়াম বাই কার্বোনেট  
    গ. ক্যালসিয়াম বাই কার্বোনেট  
    ঘ. ক্যালসিয়াম হাইড্রোক্সাইড
 
-7. **নিউক্লিয়াসে কি থাকে?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 404]]*  
+14. **নিউক্লিয়াসে কি থাকে?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 404]]*  
    ক. নিউট্রন  
    খ. ইলেকট্রন  
    গ. প্রোটন ও নিউট্রন  
    ঘ. ইলেকট্রন ও প্রোটন
 
-8. **রক্তের টিস্যুতে যাকে রক্তকণিকা বলে তা'র নাম?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 404]]*  
+15. **রক্তের টিস্যুতে যাকে রক্তকণিকা বলে তা'র নাম?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 404]]*  
    ক. লোহিত রক্তকণিকা  
    খ. শ্বেত রক্তকণিকা  
    গ. রক্তরস  
    ঘ. প্লাজমা
 
-9. **ফটোগ্রাফিক প্লেটে আবরণ থাকে-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
+16. **ফটোগ্রাফিক প্লেটে আবরণ থাকে-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
    ক. সিলভার ব্রোমাইড  
    খ. সিলভার ফ্লোরাইড  
    গ. সিলভার ক্লোরাইড  
    ঘ. অ্যামোনিয়াম ক্লোরাইড
 
-10. **কোন রঙের কাপে চা তাড়াতাড়ি ঠান্ডা হয়?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
+17. **কোন রঙের কাপে চা তাড়াতাড়ি ঠান্ডা হয়?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
    ক. সাদা  
    খ. কালো  
    গ. লাল  
    ঘ. বেগুনি
 
-11. **কাঁদানে গ্যাসের অপর নাম কী?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
+18. **কাঁদানে গ্যাসের অপর নাম কী?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
    ক. মিথেন  
    খ. ইথেন  
    গ. নাইট্রোজেন  
    ঘ. ক্লোরোপিকরিন
 
-12. **বিশ্বব্রহ্মাণ্ডে সবচেয়ে বেশি প্রাপ্ত গ্যাস কোনটি?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
+19. **বিশ্বব্রহ্মাণ্ডে সবচেয়ে বেশি প্রাপ্ত গ্যাস কোনটি?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
    ক. নাইট্রোজেন  
    খ. অক্সিজেন  
    গ. হাইড্রোজেন  
    ঘ. কার্বন ডাই-অক্সাইড
 
-13. **কোন যৌগটি কাপড়ের দাগ তুলতে সাহায্য করে?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*  
+20. **কোন যৌগটি কাপড়ের দাগ তুলতে সাহায্য করে?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*  
    ক. সোডিয়াম কার্বনেট  
    খ. সোডিয়াম বাই কার্বনেট  
    গ. ক্যালসিয়াম কার্বনেট  
    ঘ. ক্যালসিয়াম বাই কার্বনেট
 
-14. **রঙিন টেলিভিশন থেকে যে ক্ষতিকর রশি বের হয় তার নাম?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*  
+21. **রঙিন টেলিভিশন থেকে যে ক্ষতিকর রশি বের হয় তার নাম?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*  
    ক. গামা রশি  
    খ. রঞ্জন রশ্মি  
    গ. বিটা রশ্মি  
    ঘ. কসমিক রশ্মি
 
-15. **কোন বোমায় মানুষ মরে, কিন্তু কোনো স্থাপনার ক্ষতি হয় না?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*  
+22. **কোন বোমায় মানুষ মরে, কিন্তু কোনো স্থাপনার ক্ষতি হয় না?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*  
    ক. নাপাম  
    খ. নিউট্রন  
    গ. হাইড্রোজেন  
    ঘ. এটম
 
-16. **কোন রংগুলিকে মৌলিক রং বলা হয়?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
+23. **কোন রংগুলিকে মৌলিক রং বলা হয়?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
    **Ans:** লাল, নীল, হলুদ
 
-17. **যে সর্বোচ্চ শ্রুতি সীমার উপরে মানুষ বধির হতে পারে তা হচ্ছে-** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
+24. **যে সর্বোচ্চ শ্রুতি সীমার উপরে মানুষ বধির হতে পারে তা হচ্ছে-** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
    **Ans:** ১০৫ ডিবি
 
-18. **মহাবিশ্বে মৌলিক বল কয়টি?** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
+25. **মহাবিশ্বে মৌলিক বল কয়টি?** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
    (ক) ৩ টি  
    (খ) ৪ টি  
    (গ) ৫ টি  
    (ঘ) ৬ টি  
    **উত্তর: ক**
 
-19. **কোন রশ্মির ভেদন ক্ষমতা বেশি?** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
+26. **কোন রশ্মির ভেদন ক্ষমতা বেশি?** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
    (ক) আলফা  
    (খ) বিটা  
    (গ) গামা  
    (ঘ) সমগুলিরসমান  
    **উত্তর: গ**
 
-20. **পৃথিবীর কেন্দ্রে অভিকর্ষক ত্বরনের মান কত?** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
+27. **পৃথিবীর কেন্দ্রে অভিকর্ষক ত্বরনের মান কত?** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
    (ক) শূন্য  
    (খ) 9.8\text{ m/s}^2  
    (গ) 4.9\text{ m/s}^2  
    (ঘ) অসীম  
    **উত্তর: ক**
 
-21. **কোনটি গ্রীন হাউজ গ্যাস নয়?** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
+28. **কোনটি গ্রীন হাউজ গ্যাস নয়?** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
    (ক) \text{O}_2  
    (খ) \text{O}_3  
    (গ) \text{CO}_3  
    (ঘ) Water Vapor  
    **উত্তর: গ**
 
-22. **লেন্সের ক্ষমতার একক কী?** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
+29. **লেন্সের ক্ষমতার একক কী?** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
    (ক) ডায়াপটার  
    (খ) ডেসিবেল  
    (গ) ওয়াট  
    (ঘ) মিটার  
    **উত্তর: ক**
 
-23. **কোন বস্তুকে ভূ-পৃষ্ঠ হতে 19.6\text{m} উপর থেকে ছেড়ে পৌঁছাতে বস্তুটি কত সময় লাগবে?** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
+30. **কোন বস্তুকে ভূ-পৃষ্ঠ হতে 19.6\text{m} উপর থেকে ছেড়ে পৌঁছাতে বস্তুটি কত সময় লাগবে?** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
    (ক) 2\text{ sec}  
    (খ) 1\text{ sec}  
    (গ) \frac{1}{2}\text{ sec}  
    (ঘ) 9\text{ sec}  
    **উত্তর: ক**
 
-24. **কোনটি মুদ্রা ধাতু নয়?** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
+31. **কোনটি মুদ্রা ধাতু নয়?** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
    (ক) কপার  
    (খ) সিলভার  
    (গ) গোল্ড  
    (ঘ) রন্টজেনিয়াম  
    **উত্তর: ঘ**
 
-25. **CNG এর মূল উপাদান কী?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
+32. **CNG এর মূল উপাদান কী?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
    (ক) অক্সিজেন  
    (খ) মিথেন  
    (গ) ইথেন  
    (ঘ) অকটেন  
    **উত্তর: খ**
 
-26. **তাপমাত্রা বাড়লে পরিবাহীর রোধ ---** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
+33. **তাপমাত্রা বাড়লে পরিবাহীর রোধ ---** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
    (ক) বাড়ে  
    (খ) কমে  
    (গ) অপরিবর্তিত থাকে  
    (ঘ) শূন্যহয়  
    **উত্তর: খ**
 
-27. **কোন ধাতু কক্ষ তাপমাত্রার তরল থাকে?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
+34. **কোন ধাতু কক্ষ তাপমাত্রার তরল থাকে?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
    (ক) রেডিয়াম  
    (খ) জিং  
    (গ) প্রোটনিয়াম  
    (ঘ) মারকারী  
    **উত্তর: ঘ**
 
-28. **পাকস্থলীতে কোন এসিড উৎপন্ন হয়?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
+35. **পাকস্থলীতে কোন এসিড উৎপন্ন হয়?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
    (ক) \text{HClO}  
    (খ) \text{HClO}_4  
    (গ) \text{HCl}  
    (ঘ) \text{HNO}_3  
    **উত্তর: গ**
 
-29. **কোন পদার্থ আন্তকণা আকর্ষণ বেশি?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
+36. **কোন পদার্থ আন্তকণা আকর্ষণ বেশি?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
    (ক) চিনি  
    (খ) পানি  
    (গ) তেল  
    (ঘ) অক্সিজেন  
    **উত্তর: ক**
 
-30. **কোনটির তরঙ্গ দৈর্ঘ্য বেশি?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
+37. **কোনটির তরঙ্গ দৈর্ঘ্য বেশি?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
    (ক) লাল আলো  
    (খ) নীল আলো  
    (গ) মাইক্রোওয়েভ  
    (ঘ) রেডিও ওয়েভ  
    **উত্তর: ক**
 
-31. **শুষ্ক বাতাসের তুলনায় ঘনত্ব :** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
+38. **শুষ্ক বাতাসের তুলনায় আর্দ্র বাতাসের ঘনত্ব :** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
    (ক) বেশি  
    (খ) কম  
    (গ) সমান  
    (ঘ) কোন সম্পর্ক নেই  
-   **উত্তর: ক**
+   **উত্তর: খ**
 
-32. **স্থিতি শক্তি আছে কোন পদার্থের?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
+39. **স্থিতি শক্তি আছে কোন পদার্থের?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
    (ক) তরল  
    (খ) বায়বীয়  
    (গ) অষ্ট্রীয়  
    (ঘ) কঠিন  
    **উত্তর: ঘ**
 
-33. **নীচের কোনটি মৃদু তড়িৎ বিশ্লেষ্য?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
+40. **নীচের কোনটি মৃদু তড়িৎ বিশ্লেষ্য?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
    (ক) \text{NaCl}  
    (খ) \text{H}_2\text{O}  
    (গ) \text{CaSO}_4  
    (ঘ) \text{H}_2\text{SO}_4  
    **উত্তর: ক**
 
-34. **২২ ক্যারেট স্বর্ণে কতভাগ স্বর্ণ থাকে?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
+41. **২২ ক্যারেট স্বর্ণে কতভাগ স্বর্ণ থাকে?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
    (ক) 100%  
    (খ) 95.37%  
    (গ) 91.67%  
    (ঘ) 75%  
    **উত্তর: গ**
 
-35. **\text{H}_2\text{SO}_4-এ সালফারের জারণ সংখ্যা কত?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
+42. **\text{H}_2\text{SO}_4-এ সালফারের জারণ সংখ্যা কত?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
    (ক) +2  
    (খ) +4  
    (গ) +6  
    (ঘ) 0  
    **উত্তর: গ**
 
-36. **কোনটি শব্দের তীব্রতা লেভেল পরিমাপের একক?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
+43. **কোনটি শব্দের তীব্রতা লেভেল পরিমাপের একক?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
    (ক) হার্টজ  
    (খ) ডেসিবেল  
    (গ) প্যাসকেল  
    (ঘ) টেসলা  
    **উত্তর: খ**
 
-37. **ক্রোমোসমের গঠন কি?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
+44. **ক্রোমোসমের গঠন কি?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
    (ক) DNA  
    (খ) প্রোটিন  
    (গ) RAN  
    (ঘ) DNA এবং প্রোটিন  
    **উত্তর: ঘ**
 
-38. **Knot কিসের একক?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
+45. **Knot কিসের একক?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
    (ক) গতিবেগ  
    (খ) দূরত্ব  
    (গ) গভীর  
    (ঘ) ত্বরণ  
    **উত্তর: ক**
 
-39. **পরম শূন্য তাপমাত্রায় অর্ধপরিবাহী কিসের মত আচরণ করে?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
+46. **পরম শূন্য তাপমাত্রায় অর্ধপরিবাহী কিসের মত আচরণ করে?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
    (ক) পরিবাহী  
    (খ) অপরিবাহী  
    (গ) অর্ধপরিবাহী  
    (ঘ) কোনটিই নয়  
    **উত্তর: গ**
 
-40. **রক্ত কোষের ক্যান্সারকে কি বলে?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
+47. **রক্ত কোষের ক্যান্সারকে কি বলে?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
    (ক) লিওকেমিয়া  
    (খ) এনিমিয়া  
    (গ) Blood Clotting  
    (ঘ) অ্যানজিনা  
    **উত্তর: ক**
 
-41. **কোন কারণে শব্দের প্রতিধ্বনি সৃষ্টি হয়?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
+48. **কোন কারণে শব্দের প্রতিধ্বনি সৃষ্টি হয়?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
    (ক) প্রতিফলন  
    (খ) প্রতিসরণ  
    (গ) উপরিপাতন  
    (ঘ) সমপাতন  
    **উত্তর: ক**
 
-42. **সমতল দর্পণ ব্যবহৃত হয় কোন যন্ত্র তৈরিতে?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
+49. **সমতল দর্পণ ব্যবহৃত হয় কোন যন্ত্র তৈরিতে?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
    (ক) পেরিস্কোপ  
    (খ) টেলিস্কোপ  
    (গ) ক্যামেরা  
    (ঘ) মাইক্রোস্কোপ  
    **উত্তর: ক**
 
-43. **ব্রোঞ্জ কোন দুটি ধাতুর সংকর?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
+50. **ব্রোঞ্জ কোন দুটি ধাতুর সংকর?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
    (ক) অ্যালুমিনিয়াম ও টিন  
    (খ) কপার ও টিন  
    (গ) কপার ও গোল্ড  
    (ঘ) কপার ও সিলভার  
    **উত্তর: খ**
 
-44. **কোনটি পদার্থের জড়তা পরিমাপকের একক?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
+51. **কোনটি পদার্থের জড়তা পরিমাপকের একক?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
    (ক) ভর  
    (খ) গতিবেগ  
    (গ) তাপমাত্রা  
    (ঘ) কৌনিকবেগ  
    **উত্তর: ক**
 
-45. **১ লিটার বিশুদ্ধ পানিতে H এর পরিমাণ কত?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
+52. **১ লিটার বিশুদ্ধ পানিতে H এর পরিমাণ কত?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
    (ক) 10^{-7}\text{ মোল}  
    (খ) 10^7\text{ মোল}  
    (গ) 10^{-6}\text{ মোল}  
    (ঘ) 10^{-5}\text{ মোল}  
    **উত্তর: ক**
 
-46. **কোনটি ক্ষার?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
+53. **কোনটি ক্ষার?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
    (ক) \text{NH}_3  
    (খ) \text{NaSO}_4  
    (গ) \text{NaCl}  
    (ঘ) \text{HNO}_2  
    **উত্তর: ক**
 
-47. **কোন গ্যাসের ব্যাপন হার বেশি?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
+54. **কোন গ্যাসের ব্যাপন হার বেশি?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
    (ক) \text{N}_2  
    (খ) \text{O}_2  
    (গ) \text{CO}_2  
    (ঘ) \text{H}_2  
    **উত্তর: ঘ**
 
-48. **কোনটি ভেক্টর রাশি?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
+55. **কোনটি ভেক্টর রাশি?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
    (ক) চাপ  
    (খ) ভরবেগ  
    (গ) কাজ  
    (ঘ) বল  
    **উত্তর: খ**
 
-49. **কোন পদার্থের আপেক্ষিক তাপ সর্বাধিক?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
+56. **কোন পদার্থের আপেক্ষিক তাপ সর্বাধিক?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
    (ক) বায়ু  
    (খ) পানি  
    (গ) লোহা  
    (ঘ) তামা  
    **উত্তর: খ**
 
-50. **প্রকৃতিতে প্রাপ্ত হাইড্রোজেনের আইসোটোপ কয়টি?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
+57. **প্রকৃতিতে প্রাপ্ত হাইড্রোজেনের আইসোটোপ কয়টি?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
    (ক) ২টি  
    (খ) ৩টি  
    (গ) ৪টি  
    (ঘ) ৫টি  
    **উত্তর: খ**
 
-51. **কত তাপমাত্রায় পানির ঘনত্ব বেশি?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
+58. **কত তাপমাত্রায় পানির ঘনত্ব বেশি?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
    (ক) 10^\circ\text{C}  
    (খ) 4^\circ\text{C}  
    (গ) 85^\circ\text{C}  
    (ঘ) 100^\circ\text{C}  
    **উত্তর: খ**
 
-52. **ব্লিচিং পাউডারের সংকেত কোনটি?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
+59. **ব্লিচিং পাউডারের সংকেত কোনটি?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
    (ক) \text{Ca(OCI)Cl}  
    (খ) \text{C}_6\text{H}_6\text{O}  
    (গ) \text{CaCO}_3  
    (ঘ) \text{HCl}  
    **উত্তর: ক**
 
-53. **কোন আলোতে সালোক সংশ্লেষণ ভালো হয় না?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
+60. **কোন আলোতে সালোক সংশ্লেষণ ভালো হয় না?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
    (ক) লাল  
    (খ) নীল  
    (গ) কমলা  
    (ঘ) হলুদ  
    **উত্তর: ঘ**
 
-54. **সূর্যের আলো পৃথিবীতে আসতে সময় লাগে প্রায়—** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
+61. **সূর্যের আলো পৃথিবীতে আসতে সময় লাগে প্রায়—** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
    (ক) ১০ মিনিট  
    (খ) ৮ মিনিট  
    (গ) ১২ মিনিট  
    (ঘ) ১৪ মিনিট
 
-55. **প্রকৃতিতে সবচেয়ে শক্ত পদার্থ কোনটি?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*  
+62. **প্রকৃতিতে সবচেয়ে শক্ত পদার্থ কোনটি?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*  
    (ক) পিতল  
    (খ) ইস্পাত  
    (গ) গ্রানাইট  
    (ঘ) হীরা
 
-56. **সূর্য গ্রহণের সময় কোনটি হয়?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
+63. **সূর্য গ্রহণের সময় কোনটি হয়?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
    a) পৃথিবী সূর্য ও চাঁদের মাঝে থাকে  
    b) পূর্ণিমা তিথি  
    c) চাঁদ পৃথিবী ও সূর্যের মাঝে থাকে  
    d) চাঁদ পৃথিবী ও চাঁদের মাঝে ৯০° কোন তৈরি করে।
 
-57. **ইদানিং সুপার ফুড বলে পরিচিত খাদ্য কি বৈশিষ্ট্য বহন করে?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
+64. **ইদানিং সুপার ফুড বলে পরিচিত খাদ্য কি বৈশিষ্ট্য বহন করে?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
    a) অনিদ্রা দূর করে  
    b) মানসিক চাপ দূর করে  
    c) উচ্চ রক্তচাপ নিয়ন্ত্রণ করে  
    d) এটি একটি প্রাকৃতিক প্রতিবিধান
 
-58. **পৃথিবী পৃষ্ঠের গড় তাপমাত্রা কত ডিগ্রী সেলসিয়াস?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
+65. **পৃথিবী পৃষ্ঠের গড় তাপমাত্রা কত ডিগ্রী সেলসিয়াস?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
    a) ১৪  
    b) ২৪  
    c) ১৮  
    d) ১৫
 
-59. **গ্রিন হাউজ ইফেক্টের পরিপ্রেক্ষিতে বাংলাদেশের সবচেয়ে গুরুতর প্রত্যক্ষ ক্ষতি কী হবে?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
+66. **গ্রিন হাউজ ইফেক্টের পরিপ্রেক্ষিতে বাংলাদেশের সবচেয়ে গুরুতর প্রত্যক্ষ ক্ষতি কী হবে?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
    (ক) বৃষ্টিপাত কমে যাবে  
    (খ) সাইক্লোনের প্রবণতা বাড়বে  
    (গ) উত্তাপ অনেক বেড়ে যাবে  
    (ঘ) নিম্নভূমি নিমজ্জিত হবে
 
-60. **আল্ট্রাভায়োলেট রশ্মি নিম্নের কোন রোগ সৃষ্টি করে?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
+67. **আল্ট্রাভায়োলেট রশ্মি নিম্নের কোন রোগ সৃষ্টি করে?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
    (ক) এইডস  
    (খ) ব্রেন ক্যান্সার  
    (গ) ব্লাড ক্যান্সার  
    (ঘ) চর্ম ক্যান্সার
 
-61. **কোন পাখিকে 'অন্যপুষ্ট' বলা হয়?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
+68. **কোন পাখিকে 'অন্যপুষ্ট' বলা হয়?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
    (ক) কাক  
    (খ) কোকিল  
    (গ) কবুতর  
    (ঘ) কাকাতুয়া
 
-62. **কোলাজেন কী?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
+69. **কোলাজেন কী?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
    (ক) একটি কার্বোহাইড্রেট  
    (খ) একটি প্রোটিন  
    (গ) একটি লিপিড  
    (ঘ) একটি নিউক্লিক এসিড
 
-63. **তেজস্ক্রিয়তার একক কি?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*  
+70. **তেজস্ক্রিয়তার একক কি?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*  
    (ক) রন্টজেন  
    (খ) কুরি  
    (গ) হেনরি  
    (ঘ) রেডিয়াম  
    **Ans: খ**
 
-64. **নিউক্লিয়ার রিয়েক্টর ব্যবহৃত কন্ট্রোল রড কি দিয়ে তৈরি? ক্যাডমিয়াম** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*
+71. **নিউক্লিয়ার রিয়েক্টর ব্যবহৃত কন্ট্রোল রড কি দিয়ে তৈরি? ক্যাডমিয়াম** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*
 
-65. **পূর্ণ অভ্যন্তরীণ প্রতিফলন ঘটে যখন আলো-** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*
+72. **পূর্ণ অভ্যন্তরীণ প্রতিফলন ঘটে যখন আলো-** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*
 
-66. **তেজস্ক্রিয়তার একক কি?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
+73. **তেজস্ক্রিয়তার একক কি?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
    (ক) রনজেন  
    (খ) কুরি  
    (গ) হেনরি  
    (ঘ) রেডিয়াম
 
-67. **Oncology কিসের সাথে জড়িত?** *[BCIC Assistant Programmer 2022 compact it 61 (ET: BUET)]*  
+74. **Oncology কিসের সাথে জড়িত?** *[BCIC Assistant Programmer 2022 compact it 61 (ET: BUET)]*  
    (ক) চোখের গবেষণায়  
    (খ) ক্যান্সার গবেষণায়  
    (গ) হাড়ের সাথে জড়িত  
    (ঘ) হার্টের সাথে সম্পর্কিত
 
-68. **What is the noun of the extent Rover sent by NASA to the man?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
+75. **What is the noun of the extent Rover sent by NASA to the man?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
    a. Superior  
    b. Opporunity  
    c. Perseverance  
    d. Sprit
 
-69. **When a beam of light travels through media of two different densities, if the angle of incidence is greater than the critical angle, ____ occurs.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 103 (ET: N/A)]*  
+76. **When a beam of light travels through media of two different densities, if the angle of incidence is greater than the critical angle, ____ occurs.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 103 (ET: N/A)]*  
    (a) Refraction  
    (b) Reflection  
    (c) Incidence  
    (d) Criticism
 
-70. **বায়ুমণ্ডলের যে স্তরে বেতার তরঙ্গ প্রতিফলিত হয়-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
+77. **বায়ুমণ্ডলের যে স্তরে বেতার তরঙ্গ প্রতিফলিত হয়-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
    (a) স্ট্র্যাটোস্ফিয়ার  
    (b) ট্রপোস্ফিয়ার  
    (c) আয়নোস্ফিয়ার  
    (d) ওজোনস্তর
 
-71. **What is the brightest planet seen from Earth?** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 138 (ET: BUET)]*  
+78. **What is the brightest planet seen from Earth?** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 138 (ET: BUET)]*  
    a) Venus  
    b) Mars  
    c) Mercury  
    d) Jupiter
 
-72. **3\text{N} ও 4\text{N} মানের দুটি বল লম্বভাবে ক্রিয়া করলে লব্ধির মান কত?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
+79. **3\text{N} ও 4\text{N} মানের দুটি বল লম্বভাবে ক্রিয়া করলে লব্ধির মান কত?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
    A. 2\text{N}  
    B. 3\text{N}  
    C. 5\text{N}  
    D. 7\text{N}
 
-73. **একটি তেজস্ক্রিয় মৌলের অর্ধায়ু ২০০ বছর। মৌলটির ৭৫% ক্ষয় হতে কত বছর লাগবে?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
+80. **একটি তেজস্ক্রিয় মৌলের অর্ধায়ু ২০০ বছর। মৌলটির ৭৫% ক্ষয় হতে কত বছর লাগবে?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
    A. 150  
    B. 300  
    C. 400  
    D. 450
 
-74. **If an atom loses an e- it will be turned into?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
+81. **If an atom loses an e- it will be turned into?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
    a) Neutral  
    b) Anion  
    c) Proton  
    d) Cation
 
-75. **'Dry Ice' is produced from;** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
+82. **'Dry Ice' is produced from;** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
    ক. Oxygen  
    খ. Sulphur di oxide  
    গ. Nitrogen  
    ঘ. Carbon di oxide
 
-76. **DNA is found in;** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
+83. **DNA is found in;** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
    ক. Chromosome  
    খ. Lissomes  
    গ. Ribosome  
    ঘ. Galel Complex
 
-77. **কোনটি এন্টিবায়োটিক?** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
+84. **কোনটি এন্টিবায়োটিক?** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
    ক. ইনসুলিন  
    খ. পেপসিন  
    গ. ইথিলিন  
    ঘ. পেনিসিলিন
 
-78. **What is the power required by a pump to draw 10 liters of water to a height of 10 meters, every second?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
+85. **What is the power required by a pump to draw 10 liters of water to a height of 10 meters, every second?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
    A. 980J  
    B. 100 kw  
    C. 900 w  
    D. 960 kw
 
-79. **What kind of energy is stored in a stressed spring?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
+86. **What kind of energy is stored in a stressed spring?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
    A. Potential energy  
    B. Kinetic energy  
    C. Chemical Energy  
    D. thermal energy
 
-80. **Which time of the following properties of a body cannot be changed with an applied force?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 202 (ET: IBA)]*  
+87. **Which time of the following properties of a body cannot be changed with an applied force?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 202 (ET: IBA)]*  
    A. length  
    B. mass  
    C. shape  
    D. volume
 
-81. **How much force should be exerted on a steel wire of cross-sectional area 0.1\text{cm}^2 in order to double its length? (Y = 2 \times 10^{11}\text{ N/m}^2)** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 202 (ET: IBA)]*  
+88. **How much force should be exerted on a steel wire of cross-sectional area 0.1\text{cm}^2 in order to double its length? (Y = 2 \times 10^{11}\text{ N/m}^2)** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 202 (ET: IBA)]*  
    A. 2 \times 10^6\text{ N}  
    B. 2 \times 10^7\text{ N}  
    C. 2 \times 10^8\text{ N}  
    D. 2 \times 10^9\text{ N}
 
-82. **What is the angular momentum of the election in the lowest orbit of hydrogen atom?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 202 (ET: IBA)]*  
+89. **What is the angular momentum of the election in the lowest orbit of hydrogen atom?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 202 (ET: IBA)]*  
    A. h  
    B. h/2  
    C. \text{h}/2\pi  
@@ -628,9 +670,9 @@
    গ. বর্ষাকালে
    ঘ. বসন্তকালে
 
-### Off-topic / Misplaced — Computer Science & IT Questions (71)
+### Off-topic / Misplaced — Computer Science & IT Questions (72)
 
-#### Previous Year Questions (71)
+#### Previous Year Questions (72)
 
 1. **Which of the following is a variable-length, letter-and-number error-detection scheme, where on the sender side, the data is appended with the remainder obtained by dividing the data bits by a predetermined polynomial, and on the receiver side, error detection is performed by checking whether the received sequence is divisible by the same polynomial? [ নিচের কোনটি একটি variable-length, অক্ষর ও সংখ্যাভিত্তিক error-detection পদ্ধতি, যেখানে-প্রেরক (sender) পাশে ডাটা বিটকে একটি পূর্বনির্ধারিত polynomial দ্বারা ভাগ করে যে remainder পাওয়া যায় তা ডাটার সাথে যুক্ত করা হয়। গ্রাহক (receiver) পাশে প্রাপ্ত ডাটা একই polynomial দ্বারা ভাগ করে দেখা হয় ডাটা নিঃশেষে বিভাজ্য কি না]** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 212]]*  
    (a) CRC  
@@ -721,7 +763,13 @@
    (dB) .  
    b) If the bandwidth of the channel is B=3 MHz, calculate the channel capacity using Shannon's formula.
 
-19. **In which flip-flop will be the next output?[ কোন ফ্লিপ-ফ্লপে পরবর্তী আউটপুট (Next Output) নির্ধারিত হবে? ] __D-input__
+19. **Answer the following questions, Assume table name: Employee** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 25 April, 2025 Exam Taker: BPSC; Lab [bitbox it book 44]]*
+   a. Find the details of employees whose name starts with "A".
+   b. Find the details employes whose name ended with "y".
+   c. Find the name and phone of employees who lives in "Savar"?
+   d. Find the name, phone number and salary of employees whose salary is greater than 40000 tk and who live in "Dhaka"? e. Find all the details of employees, displaying the name as "My Name", who live in "Savar".
+
+20. **In which flip-flop will be the next output?[ কোন ফ্লিপ-ফ্লপে পরবর্তী আউটপুট (Next Output) নির্ধারিত হবে? ] __D-input__
 
 __Q = next output__
 
@@ -737,85 +785,85 @@ __Q = next output__
    (c) D
    (d) T
 
-20. **Complement of a regular set is—[ একটি Regular Set-এর Complement কী? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 500]]*  
+21. **Complement of a regular set is—[ একটি Regular Set-এর Complement কী? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 500]]*  
    (a) CFG  
    (b) Regular  
    (c) CSG  
    (d) None of these
 
-21. **A system has 6 identical resources and N processes competing for them. Each process can request at most 2 resources. Which one of the following values of N could lead to a deadlock?[ ৬টি একই ধরনের Resource এবং প্রতিটি Process সর্বোচ্চ ২টি Resource চাইতে পারে—কোন N-এ Deadlock হতে পারে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 500]]*  
+22. **A system has 6 identical resources and N processes competing for them. Each process can request at most 2 resources. Which one of the following values of N could lead to a deadlock?[ ৬টি একই ধরনের Resource এবং প্রতিটি Process সর্বোচ্চ ২টি Resource চাইতে পারে—কোন N-এ Deadlock হতে পারে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 500]]*  
    (a) 1  
    (b) 2  
    (c) 3  
    (d) 4
 
-22. **A critical section is a program segment—[ ক্রিটিক্যাল সেকশন (Critical section) হলো একটি প্রোগ্রাম সেগমেন্ট— ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 501]]*  
+23. **A critical section is a program segment—[ ক্রিটিক্যাল সেকশন (Critical section) হলো একটি প্রোগ্রাম সেগমেন্ট— ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 501]]*  
    (a) which should run in a certain specified amount of time  
    (b) which avoids deadlocks  
    (c) where shared resources are accessed  
    (d) where semaphore (wait and signal) operations occur
 
-23. **Which of the following describes investigating moral conduct concerning the digital space?[ ডিজিটাল জগতের নৈতিক আচরণ নিয়ে তদন্ত বা আলোচনা করাকে নিচের কোনটি বর্ণনা করে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 501]]*  
+24. **Which of the following describes investigating moral conduct concerning the digital space?[ ডিজিটাল জগতের নৈতিক আচরণ নিয়ে তদন্ত বা আলোচনা করাকে নিচের কোনটি বর্ণনা করে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 501]]*  
    (a) Cyber law  
    (b) Cyber safety  
    (c) Cyber ethics  
    (d) Cyber security
 
-24. **Which AI application involves teaching a computer to perform a task by example rather than through explicit programming?[ কোন AI অ্যাপ্লিকেশনটি প্রোগ্রামিংয়ের বদলে উদাহরণের মাধ্যমে কম্পিউটারকে কাজ শেখানোর সাথে জড়িত? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 502]]*  
+25. **Which AI application involves teaching a computer to perform a task by example rather than through explicit programming?[ কোন AI অ্যাপ্লিকেশনটি প্রোগ্রামিংয়ের বদলে উদাহরণের মাধ্যমে কম্পিউটারকে কাজ শেখানোর সাথে জড়িত? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 502]]*  
    (a) Supervised learning  
    (b) Reinforced learning  
    (c) Unsupervised learning  
    (d) Machine vision
 
-25. **Which of the following statements best describes how the principle would be broken if a computer was no longer accessible?[ যদি একটি কম্পিউটার আর অ্যাক্সেস করা না যায়, তবে কোন নীতিটি লঙ্ঘিত হবে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 502]]*  
+26. **Which of the following statements best describes how the principle would be broken if a computer was no longer accessible?[ যদি একটি কম্পিউটার আর অ্যাক্সেস করা না যায়, তবে কোন নীতিটি লঙ্ঘিত হবে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 502]]*  
    (a) Availability  
    (b) Access control  
    (c) Confidentiality  
    (d) All of the above
 
-26. **What is the process of reducing the dimensionality of data while maintaining its essential characteristics?[ ডেটার প্রয়োজনীয় বৈশিষ্ট্য বজায় রেখে এর ডাইমেনশন কমানোর প্রক্রিয়া কোনটি? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 503]]*  
+27. **What is the process of reducing the dimensionality of data while maintaining its essential characteristics?[ ডেটার প্রয়োজনীয় বৈশিষ্ট্য বজায় রেখে এর ডাইমেনশন কমানোর প্রক্রিয়া কোনটি? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 503]]*  
    (a) Gradient Boosting  
    (b) K-means clustering  
    (c) Principal Component Analysis  
    (d) Regression
 
-27. **If every requirement can be checked by a cost-effective process, then software requirement specification (SRS) is called—[ যদি প্রতিটি রিকয়ারমেন্ট একটি সাশ্রয়ী প্রক্রিয়ার মাধ্যমে পরীক্ষা করা যায়, তবে সেই সফটওয়্যার রিকয়ারমেন্ট স্পেসিফিকেশন (SRS)-কে বলা হয়— ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 503]]*  
+28. **If every requirement can be checked by a cost-effective process, then software requirement specification (SRS) is called—[ যদি প্রতিটি রিকয়ারমেন্ট একটি সাশ্রয়ী প্রক্রিয়ার মাধ্যমে পরীক্ষা করা যায়, তবে সেই সফটওয়্যার রিকয়ারমেন্ট স্পেসিফিকেশন (SRS)-কে বলা হয়— ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 503]]*  
    (a) Complete  
    (b) Traceable  
    (c) Verifiable  
    (d) Modifiable
 
-28. **Cyclomatic complexity is a software metric used in—[ সাইক্লোমেটিক কমপ্লেক্সিটি (Cyclomatic complexity) কোন ধরনের সফটওয়্যার মেট্রিক হিসেবে ব্যবহৃত হয়? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 505]]*  
+29. **Cyclomatic complexity is a software metric used in—[ সাইক্লোমেটিক কমপ্লেক্সিটি (Cyclomatic complexity) কোন ধরনের সফটওয়্যার মেট্রিক হিসেবে ব্যবহৃত হয়? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 505]]*  
    (a) White box testing  
    (b) Black box testing  
    (c) Grey box testing  
    (d) None of these
 
-29. **How many select line would be there if the inputs of a MUX are 8?[ একটি MUX (Multiplexer)-এর ইনপুট সংখ্যা ৮ হলে সিলেক্ট লাইন কয়টি হবে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 505]]*  
+30. **How many select line would be there if the inputs of a MUX are 8?[ একটি MUX (Multiplexer)-এর ইনপুট সংখ্যা ৮ হলে সিলেক্ট লাইন কয়টি হবে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 505]]*  
    (a) 2  
    (b) 3  
    (c) 4  
    (d) 5
 
-30. **A decoder has four input lines. How many output lines will be there?[ একটি ডিকোডারের চারটি ইনপুট লাইন আছে। এর আউটপুট লাইন কয়টি হবে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 505]]*  
+31. **A decoder has four input lines. How many output lines will be there?[ একটি ডিকোডারের চারটি ইনপুট লাইন আছে। এর আউটপুট লাইন কয়টি হবে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 505]]*  
    (a) 4  
    (b) 8  
    (c) 16  
    (d) 32
 
-31. **What is the lowest number of NAND gates required to make an inverter?[ একটি ইনভার্টার (NOT Gate) তৈরি করতে সর্বনিম্ন কয়টি NAND গেট প্রয়োজন? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 505]]*  
+32. **What is the lowest number of NAND gates required to make an inverter?[ একটি ইনভার্টার (NOT Gate) তৈরি করতে সর্বনিম্ন কয়টি NAND গেট প্রয়োজন? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 505]]*  
    (a) 1  
    (b) 2  
    (c) 3  
    (d) 4
 
-32. **In the worst case, the number of comparisons needed to search a singly linked list of length n for a given element is—[ 'n' দৈর্ঘ্যের একটি সিংগলি লিঙ্কড লিস্টে (Singly Linked List) কোনো নির্দিষ্ট উপাদান খোঁজার জন্য ওর্স্ট কেসে (Worst case) কতটি তুলনার প্রয়োজন? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 506]]*  
+33. **In the worst case, the number of comparisons needed to search a singly linked list of length n for a given element is—[ 'n' দৈর্ঘ্যের একটি সিংগলি লিঙ্কড লিস্টে (Singly Linked List) কোনো নির্দিষ্ট উপাদান খোঁজার জন্য ওর্স্ট কেসে (Worst case) কতটি তুলনার প্রয়োজন? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 506]]*  
    (a) \\log_2 n  
    (b) n/2  
    (c) n  
    (d) \\log(2^\{\*n\}) - 1
 
-33. **Given a hash table with 25 slots that stores 2000 elements, the load factor for the hash table is—[ একটি হ্যাশ টেবিলে ২৫টি স্লট আছে এবং এতে ২০০০টি এলিমেন্ট জমা রাখা হয়। ওই হ্যাশ টেবিলের লোড ফ্যাক্টর (Load factor) কত? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 506]]*  
+34. **Given a hash table with 25 slots that stores 2000 elements, the load factor for the hash table is—[ একটি হ্যাশ টেবিলে ২৫টি স্লট আছে এবং এতে ২০০০টি এলিমেন্ট জমা রাখা হয়। ওই হ্যাশ টেবিলের লোড ফ্যাক্টর (Load factor) কত? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 506]]*  
    (a)  
    0. 012506  
    (b)  
@@ -823,44 +871,44 @@ __Q = next output__
    (c) 80  
    (d) 8000
 
-34. **Which of the following symbol table implementation is best suited if access time is to be minimum?[ যদি অ্যাক্সেস টাইম সর্বনিম্ন করতে হয়, তবে সিম্বল টেবিল (Symbol table) ইমপ্লিমেন্টেশনের জন্য কোনটি সবচেয়ে উপযুক্ত? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 507]]*  
+35. **Which of the following symbol table implementation is best suited if access time is to be minimum?[ যদি অ্যাক্সেস টাইম সর্বনিম্ন করতে হয়, তবে সিম্বল টেবিল (Symbol table) ইমপ্লিমেন্টেশনের জন্য কোনটি সবচেয়ে উপযুক্ত? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 507]]*  
    (a) Linear list  
    (b) Linked list  
    (c) Hash table  
    (d) Self-organizing list
 
-35. **If attribute A determines both attributes B and C then, it is also true that—[ যদি অ্যাট্রিবিউট A, B এবং C উভয়কেই নির্ধারণ (Determine) করে, তবে নিচের কোনটি সত্য? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 508]]*  
+36. **If attribute A determines both attributes B and C then, it is also true that—[ যদি অ্যাট্রিবিউট A, B এবং C উভয়কেই নির্ধারণ (Determine) করে, তবে নিচের কোনটি সত্য? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 508]]*  
    (a) A \\to B  
    (b) B \\to A  
    (c) C \\to A  
    (d)  
    (BC) \\to A
 
-36. **If a table is normalized so that all its determinants are candidate keys then, the table is in—[ যদি একটি টেবিল এমনভাবে নরম্যালাইজ করা হয় যাতে তার সমস্ত ডিটারমিন্যান্ট (Determinant) ক্যান্ডিডেট কী (Candidate key) হয়, তবে টেবিলটি কোন ফর্মে আছে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 508]]*  
+37. **If a table is normalized so that all its determinants are candidate keys then, the table is in—[ যদি একটি টেবিল এমনভাবে নরম্যালাইজ করা হয় যাতে তার সমস্ত ডিটারমিন্যান্ট (Determinant) ক্যান্ডিডেট কী (Candidate key) হয়, তবে টেবিলটি কোন ফর্মে আছে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 508]]*  
    (a) 1NF  
    (b) 2NF  
    (c) 3NF  
    (d) BCNF
 
-37. **Which statements are used to create the database structure?[ ডাটাবেজের গঠন বা কাঠামো (Structure) তৈরি করতে কোন স্টেটমেন্টগুলো ব্যবহৃত হয়? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 508]]*  
+38. **Which statements are used to create the database structure?[ ডাটাবেজের গঠন বা কাঠামো (Structure) তৈরি করতে কোন স্টেটমেন্টগুলো ব্যবহৃত হয়? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 508]]*  
    (a) DML  
    (b) DDL  
    (c) BNF  
    (d) None of these
 
-38. **Which of the following is not a DDL statement?[ নিচের কোনটি একটি DDL স্টেটমেন্ট নয়? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 508]]*  
+39. **Which of the following is not a DDL statement?[ নিচের কোনটি একটি DDL স্টেটমেন্ট নয়? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 508]]*  
    (a) Create  
    (b) Alter  
    (c) Drop  
    (d) Select
 
-39. **Which one of these is not included in ACID property of database?[ নিচের কোনটি ডাটাবেজের ACID প্রোপার্টির অন্তর্ভুক্ত নয়? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 509]]*  
+40. **Which one of these is not included in ACID property of database?[ নিচের কোনটি ডাটাবেজের ACID প্রোপার্টির অন্তর্ভুক্ত নয়? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 509]]*  
    (a) Atomicity  
    (b) Consistency  
    (c) Display  
    (d) Durability
 
-40. **What will be the output of the following C code?[ নিচের C কোডটির আউটপুট কী হবে? ] int x = 20, y = 10, z = 5;
+41. **What will be the output of the following C code?[ নিচের C কোডটির আউটপুট কী হবে? ] int x = 20, y = 10, z = 5;
 
 printf("%d", x > y > z);
 
@@ -870,7 +918,7 @@ return 0;** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT);
    (c) 10
    (d) 20
 
-41. **What will be the output of the following C code?[ নিচের C কোডটির আউটপুট কী হবে? ] int main() \{
+42. **What will be the output of the following C code?[ নিচের C কোডটির আউটপুট কী হবে? ] int main() \{
 
     int k = 0;
 
@@ -888,7 +936,7 @@ return 0;** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT);
    (c) multi is printed twice
    (d) multi is printed thrice
 
-42. **What will be the output of the following C code?[ নিচের C কোডটির আউটপুট কী হবে? ] int i, j, count;
+43. **What will be the output of the following C code?[ নিচের C কোডটির আউটপুট কী হবে? ] int i, j, count;
 
 count = 0;
 
@@ -908,13 +956,13 @@ return 0;** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT);
    (c) 10
    (d) 25
 
-43. **Which of the operation is illegible in Push Down Automate?[ পুশ ডাউন অটোমেটা (Push Down Automata) এর ক্ষেত্রে কোন অপারেশনটি বৈধ (Legible)? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 510]]*  
+44. **Which of the operation is illegible in Push Down Automate?[ পুশ ডাউন অটোমেটা (Push Down Automata) এর ক্ষেত্রে কোন অপারেশনটি বৈধ (Legible)? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 510]]*  
    (a) Delete  
    (b) Push  
    (c) Insert  
    (d) None of these
 
-44. **What will be the output of the following C code?[ নিচের C কোডটির আউটপুট কী হবে? ] int main() \{
+45. **What will be the output of the following C code?[ নিচের C কোডটির আউটপুট কী হবে? ] int main() \{
 
     int x = 107;
 
@@ -930,7 +978,7 @@ return 0;** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT);
    (c) k, Q
    (d) Q, k
 
-45. **What will be the output of the following C code?[ নিচের ৩ডি অ্যারে কোডটির আউটপুট কী হবে? ] int data[2][3][2] = \{0,1,2,3,4,5,6,7,8,9,10,11\};
+46. **What will be the output of the following C code?[ নিচের ৩ডি অ্যারে কোডটির আউটপুট কী হবে? ] int data[2][3][2] = \{0,1,2,3,4,5,6,7,8,9,10,11\};
 
 int i=0, j=2, k=1;
 
@@ -942,7 +990,7 @@ return 0;** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT);
    (c) 6
    (d) 11
 
-46. **What will be the output of the following C code?[ নিচের C কোডটির আউটপুট কী হবে? ] int main() \{
+47. **What will be the output of the following C code?[ নিচের C কোডটির আউটপুট কী হবে? ] int main() \{
 
     int i = 11, j = 3;
 
@@ -956,49 +1004,49 @@ return 0;** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT);
    (c) 6
    (d) 11
 
-47. **An unsolicited e-mail message sent to many recipients at once is a—[ একসাথে অনেক প্রাপককে পাঠানো অনাকাঙ্ক্ষিত ইমেইল বার্তাকে কী বলা হয়? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 512]]*  
+48. **An unsolicited e-mail message sent to many recipients at once is a—[ একসাথে অনেক প্রাপককে পাঠানো অনাকাঙ্ক্ষিত ইমেইল বার্তাকে কী বলা হয়? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 512]]*  
    (a) worm  
    (b) virus  
    (c) spam  
    (d) dump
 
-48. **Read the following statement in a Java program that compiles and executes: submarine.dive(depth); What can you say for sure?[ জাভা প্রোগ্রামের submarine.dive(depth); স্টেটমেন্টটি থেকে আপনি নিশ্চিতভাবে কী বলতে পারেন? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 512]]*  
+49. **Read the following statement in a Java program that compiles and executes: submarine.dive(depth); What can you say for sure?[ জাভা প্রোগ্রামের submarine.dive(depth); স্টেটমেন্টটি থেকে আপনি নিশ্চিতভাবে কী বলতে পারেন? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 512]]*  
    (a) depth must be an int  
    (b) dive must be the name of an instance field  
    (c) dive must be a method  
    (d) submarine must be the name of a class
 
-49. **ধরুন একটি প্রজেক্ট ডেভেলপমেন্ট করবেন এতে আনুষাঙ্গিক অনেক কিছুই প্রয়োজন। একটি প্রজেক্ট ডেভেলপ করা পরিপূর্ণ ভাবে করা সম্ভব না সে ক্ষেত্রে এর কস্টিং বা বাজেট সাশ্রয়ী করা দরকার এর জন্যে agile বা waterfall প্রজেক্ট ডেভেলপ করার ক্ষেত্রে আপনি কোনটি নির্বাচন করবেন? কেন করবেন ব্যাখ্যা করুন।** *[Petro bangla (Bangladesh Oil, Gas & Mineral Corporation) Post: Sub Assistant Enginner; Date: 07 June, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 475]]*
+50. **ধরুন একটি প্রজেক্ট ডেভেলপমেন্ট করবেন এতে আনুষাঙ্গিক অনেক কিছুই প্রয়োজন। একটি প্রজেক্ট ডেভেলপ করা পরিপূর্ণ ভাবে করা সম্ভব না সে ক্ষেত্রে এর কস্টিং বা বাজেট সাশ্রয়ী করা দরকার এর জন্যে agile বা waterfall প্রজেক্ট ডেভেলপ করার ক্ষেত্রে আপনি কোনটি নির্বাচন করবেন? কেন করবেন ব্যাখ্যা করুন।** *[Petro bangla (Bangladesh Oil, Gas & Mineral Corporation) Post: Sub Assistant Enginner; Date: 07 June, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 475]]*
 
-50. **মেইল করার জন্যে কোন প্রটোকল ব্যবহার করা হয়?** *[Petro bangla (Bangladesh Oil, Gas & Mineral Corporation) Post: Sub Assistant Enginner; Date: 07 June, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 476]]*
+51. **মেইল করার জন্যে কোন প্রটোকল ব্যবহার করা হয়?** *[Petro bangla (Bangladesh Oil, Gas & Mineral Corporation) Post: Sub Assistant Enginner; Date: 07 June, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 476]]*
 
-51. **Cache মেমোরি কি? Cache মেমোরি কম্পিউটারের কোন অংশে আছে? Cache মেমোরি ছোটো হলে অসুবিধা কি?** *[Petro bangla (Bangladesh Oil, Gas & Mineral Corporation) Post: Sub Assistant Enginner; Date: 07 June, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 476]]*
+52. **Cache মেমোরি কি? Cache মেমোরি কম্পিউটারের কোন অংশে আছে? Cache মেমোরি ছোটো হলে অসুবিধা কি?** *[Petro bangla (Bangladesh Oil, Gas & Mineral Corporation) Post: Sub Assistant Enginner; Date: 07 June, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 476]]*
 
-52. **নিম্নে অঙ্কিত 4x1 Multiplexer এর আউটপুট লিখুন।** *[Petro bangla (Bangladesh Oil, Gas & Mineral Corporation) Post: Sub Assistant Enginner; Date: 07 June, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [bitbox it book 477]]*
+53. **নিম্নে অঙ্কিত 4x1 Multiplexer এর আউটপুট লিখুন।** *[Petro bangla (Bangladesh Oil, Gas & Mineral Corporation) Post: Sub Assistant Enginner; Date: 07 June, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [bitbox it book 477]]*
 
-53. **a) JS Query তে Ajax কেন ব্যবহার করা হয়?** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 449]]*
+54. **a) JS Query তে Ajax কেন ব্যবহার করা হয়?** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 449]]*
 
-54. **b) ১ গিগাবাইট .................... কিলোবাইট** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 450]]*
+55. **b) ১ গিগাবাইট .................... কিলোবাইট** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 450]]*
 
-55. **In a 3-input logic circuit (inputs A, B, and** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 436]]*  
+56. **In a 3-input logic circuit (inputs A, B, and** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 436]]*  
    C) , the output F is 1 if at least two or all three inputs are  
    1.  
    (a) Construct the truth table.  
    (b) Use the truth table to find the POS (Product of Sums) expression using K-map simplification.
 
-56. **৩ ইনপুট বিশিষ্ট NAND গেট এর একটি ইনপুট ০ হলে আউটপুট কত?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 404]]*  
+57. **৩ ইনপুট বিশিষ্ট NAND গেট এর একটি ইনপুট ০ হলে আউটপুট কত?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 404]]*  
    ক. ০  
    খ. ১  
    গ. ৩  
    ঘ. কোনটিই নয়
 
-57. **Find the shortest path.** *[Bangladesh Power Development Board Post: Assistant Engineer (ICT); Date: 10 May, 2024; Exam Taker: BUET MCQ:60, Dept:40 [bitbox it book 395-396]]*
+58. **Find the shortest path.** *[Bangladesh Power Development Board Post: Assistant Engineer (ICT); Date: 10 May, 2024; Exam Taker: BUET MCQ:60, Dept:40 [bitbox it book 395-396]]*
 
-58. **Query.** *[Bakhrabad Gas Distribution Company limited (BGDCL) Post: Assistant Engineer Date: 15 March, 2024 Exam Taker: BUET Marks: 20 MCQ; Written: 5\*8=40 [bitbox it book 381]]*
+59. **Query.** *[Bakhrabad Gas Distribution Company limited (BGDCL) Post: Assistant Engineer Date: 15 March, 2024 Exam Taker: BUET Marks: 20 MCQ; Written: 5\*8=40 [bitbox it book 381]]*
 
-59. **We have a library and library has number of books. Each book has a title, an ISBN number, and an author. You are asked to design a software system for managing a library. The system should be able to keep track of the total number of books in the library and the number of books that have been borrowed.** *[Bakhrabad Gas Distribution Company limited (BGDCL) Post: Assistant Engineer Date: 15 March, 2024 Exam Taker: BUET Marks: 20 MCQ; Written: 5\*8=40 [bitbox it book 383]]*
+60. **We have a library and library has number of books. Each book has a title, an ISBN number, and an author. You are asked to design a software system for managing a library. The system should be able to keep track of the total number of books in the library and the number of books that have been borrowed.** *[Bakhrabad Gas Distribution Company limited (BGDCL) Post: Assistant Engineer Date: 15 March, 2024 Exam Taker: BUET Marks: 20 MCQ; Written: 5\*8=40 [bitbox it book 383]]*
 
-60. **What will be the output of this C program? [ নিচের C প্রোগ্রামটির আউটপুট কী হবে? ] \#include <stdio.h>
+61. **What will be the output of this C program? [ নিচের C প্রোগ্রামটির আউটপুট কী হবে? ] \#include <stdio.h>
 
 int main() \{
 
@@ -1019,7 +1067,7 @@ int main() \{
    57. 000000
    (d) The program has errors and will not run.
 
-61. **What is the output of this Java program? [ নিচের Java প্রোগ্রামটির আউটপুট কী হবে? ] class Test \{
+62. **What is the output of this Java program? [ নিচের Java প্রোগ্রামটির আউটপুট কী হবে? ] class Test \{
 
     int i = 1;
 
@@ -1041,31 +1089,31 @@ public class main\{
    c) 0
    d) A garbage value
 
-62. **Which one is the first high level programming language? [ প্রথম উচ্চ-স্তরের (High level) প্রোগ্রামিং ভাষা কোনটি? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 347]]*  
+63. **Which one is the first high level programming language? [ প্রথম উচ্চ-স্তরের (High level) প্রোগ্রামিং ভাষা কোনটি? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 347]]*  
    (a) C  
    (b) COBOL  
    (c) FORTRAN  
    (d) C++
 
-63. **The time required to search an element in a linked list of length n is— [ n দৈর্ঘ্যের লিঙ্কড লিস্টে কোনো এলিমেন্ট সার্চ করার সময় কত? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 347]]*  
+64. **The time required to search an element in a linked list of length n is— [ n দৈর্ঘ্যের লিঙ্কড লিস্টে কোনো এলিমেন্ট সার্চ করার সময় কত? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 347]]*  
    (A) O(log n)  
    (B) O(n)  
    (C) O(1)  
    (D) O(n^2)
 
-64. **The minimum number of fields with each node of doubly linked list is [ ডাবলি লিঙ্কড লিস্টের প্রতিটি নোডে ন্যূনতম ফিল্ড সংখ্যা কত? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 348]]*  
+65. **The minimum number of fields with each node of doubly linked list is [ ডাবলি লিঙ্কড লিস্টের প্রতিটি নোডে ন্যূনতম ফিল্ড সংখ্যা কত? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 348]]*  
    (A) 1  
    (B) 2  
    (C) 3  
    (D) 4
 
-65. **IPv6 does not support which of the following addressing mode? [ IPv6 নিচের কোন অ্যাড্রেসিং মোড সমর্থন করে না? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 348]]*  
+66. **IPv6 does not support which of the following addressing mode? [ IPv6 নিচের কোন অ্যাড্রেসিং মোড সমর্থন করে না? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 348]]*  
    (A) unicast addressing  
    (B) multicast addressing  
    (C) broadcast addressing  
    (D) anycast addressing
 
-66. **What is the output of this program? [ নিচের প্রোগ্রামের আউটপুট কী হবে? ] \#include <stdio.h>
+67. **What is the output of this program? [ নিচের প্রোগ্রামের আউটপুট কী হবে? ] \#include <stdio.h>
 
 int main() \{
 
@@ -1084,7 +1132,7 @@ int main() \{
    (C) 4 4 4 4
    (D) 0 0 0 0
 
-67. **Output: [ আউটপুট কী হবে ] \#include <stdio.h>
+68. **Output: [ আউটপুট কী হবে ] \#include <stdio.h>
 
 int main() \{
 
@@ -1104,104 +1152,110 @@ int main() \{
    (C) A bog negative Number
    (D) Compiler Error
 
-68. **Below relations are given, Employee (employee_id, name, salary, department) Leave (employee_id, date, reason, no_leaves) Holiday (Date, description)** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 355]]*  
+69. **Below relations are given, Employee (employee_id, name, salary, department) Leave (employee_id, date, reason, no_leaves) Holiday (Date, description)** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 355]]*  
    i. Retrieve the names and salaries of all employees who work in the 'Sales' department.  
    ii. write query to show all employee's leave count.  
    iii. Write query to show employees who are in 'HR' department and have taken at least 5 leaves.
 
-69. **নিচের কোনটি সর্বোচ্চ?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
+70. **নিচের কোনটি সর্বোচ্চ?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
    (ক) ১ গিগাবাইট  
    (খ) ১০০ মেগাবাইট  
    (গ) ১০০০ মেগাবাইট  
    (ঘ) ১০০০০ মেগাবাইট
 
-70. **Explain the concepts of:** *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [bitbox it book 222-223]]*  
+71. **Explain the concepts of:** *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [bitbox it book 222-223]]*  
    a. Reinforcement Learning (RL)  
    b. Deep Learning (DL)  
    c. Federated Learning (FL) Differentiate them in terms of learning method, data usage, and provide one real-world example for each.
 
-71. **Explain the following addressing modes in the 8086 microprocessors:** *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [bitbox it book 225]]*  
+72. **Explain the following addressing modes in the 8086 microprocessors:** *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [bitbox it book 225]]*  
    a. Direct Addressing  
    b. Immediate Addressing  
    c. Register Addressing Differentiate among them with examples.
 
-### Off-topic / Misplaced — Bangla Language & Literature (13)
+### Off-topic / Misplaced — Bangla Language & Literature (14)
 
-#### Previous Year Questions (13)
+#### Previous Year Questions (14)
 
-1. **'কথাটা অপূর্ব ঠিক বিশ্বাস করিতে পারিল না'-এটি কোন বাচ্যের উদাহরণ?** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 492]]*  
+1. **'কপর্দকহীন' অর্থ-** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 46]]*
+   ক. বোকা
+   খ. নিঃস্ব
+   গ. অসহায়
+   ঘ. মলিন
+
+2. **'কথাটা অপূর্ব ঠিক বিশ্বাস করিতে পারিল না'-এটি কোন বাচ্যের উদাহরণ?** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 492]]*  
    (a) ভাববাচ্য  
    (b) কর্তৃবাচ্য  
    (c) কর্মবাচ্য  
    (d) কর্মকর্তৃবাচ্য
 
-2. **কোন কবিকে 'নির্জনতার কবি' বলা হয়?** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 492]]*  
+3. **কোন কবিকে 'নির্জনতার কবি' বলা হয়?** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 492]]*  
    (a) বুদ্ধদেব বসু  
    (b) বিভূতিভূষণ  
    (c) কর্মবাস  
    (d) জসিমউদ্দীন
 
-3. **নিচের কোনটি শুদ্ধ বাক্য?** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 493]]*  
+4. **নিচের কোনটি শুদ্ধ বাক্য?** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 493]]*  
    (a) ইহার আবশ্যকতা নাই  
    (b) ইহা প্রমাণ হইয়াছে  
    (c) আমি সন্তোষ হইলাম  
    (d) তুমি নির্দোষীন
 
-4. **‘কালের কলস’ কাব্যগ্রন্থটির রচয়িতা কে?** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 447]]*  
+5. **‘কালের কলস’ কাব্যগ্রন্থটির রচয়িতা কে?** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 447]]*  
    ক) আল মাহমুদ  
    খ) শামসুর রহমান  
    গ) শহীদ কাদরী  
    ঘ) রফিক আজাদ
 
-5. **বাংলা গদ্যে প্রথম যতিচিহ্ন ব্যবহার করেন কে?** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 447]]*  
+6. **বাংলা গদ্যে প্রথম যতিচিহ্ন ব্যবহার করেন কে?** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 447]]*  
    ক) প্রমথ চৌধুরী  
    খ) রামমোহন রায়  
    গ) ঈশ্বরচন্দ্র বিদ্যাসাগর  
    ঘ) রামায়ণ
 
-6. **"ইতর-বিশেষ" বলতে বুঝায়?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 405]]*  
+7. **"ইতর-বিশেষ" বলতে বুঝায়?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 405]]*  
    ক. দুর্বৃত্ত  
    খ. অপদার্থ  
    গ. চালাকি  
    ঘ. পার্থক্য
 
-7. **বড্ড থেকে বড্ড কোন ধরনের পরিবর্তন?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 405]]*  
+8. **বড় থেকে বড্ড কোন ধরনের পরিবর্তন?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 405]]*  
    ক. বিষমীভবন  
    খ. সমীভবন  
    গ. ব্যঞ্জন বিকৃতি  
    ঘ. ব্যঞ্জন দ্বিত্ব
 
-8. **যা সহজে উত্তীর্ণ হওয়া যায় না-** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 405]]*  
+9. **যা সহজে উত্তীর্ণ হওয়া যায় না-** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 405]]*  
    ক. দুর্জয়  
    খ. দুর্জন  
    গ. দুস্তর  
    ঘ. দুর্লভ
 
-9. **বাংলা একাডেমির 'আঞ্চলিক অভিধান' সম্পাদনা কে করেন?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 405]]*  
+10. **বাংলা একাডেমির 'আঞ্চলিক অভিধান' সম্পাদনা কে করেন?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 405]]*  
    ক. মুহম্মদ শহীদুল্লাহ  
    খ. মুহম্মদ এনামুল হক  
    গ. মুহম্মদ মনসুর উদ্দীন  
    ঘ. মুহম্মদ আবদুল হাই
 
-10. **'তামার বিষ' বাগধারাটির অর্থ কি?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 405]]*  
+11. **'তামার বিষ' বাগধারাটির অর্থ কি?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 405]]*  
    ক. গভীর আঘাত  
    খ. ধাতব পদার্থের আঘাত  
    গ. পুরানা ক্ষত  
    ঘ. অর্থের কুপ্রভাব
 
-11. **একাধিক স্বাধীন বাক্যকে একটি বাক্যে লিখলে সেগুলোর মাঝখানে কোন চিহ্ন বসে?** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 341]]*  
+12. **একাধিক স্বাধীন বাক্যকে একটি বাক্যে লিখলে সেগুলোর মাঝখানে কোন চিহ্ন বসে?** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 341]]*  
    (a) হাইফেন  
    (b) সেমিকোলন  
    (c) ড্যাশ  
    (d) কমা
 
-12. **কোনটি অস্তিবাচক বাক্য?** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 341]]*  
+13. **কোনটি অস্তিবাচক বাক্য?** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 341]]*  
    (a) সে কিছুতেই সন্তুষ্ট নয়  
    (b) দুবারের বেশী ফোন করিনি  
    (c) আমি অন্য কোথাও যাব না  
    (d) আপনি আমায় অবিশ্বাস করেছেন
 
-13. **সাদাটে হলুদ বর্ণকে কী বলা হয়?** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 341]]*  
+14. **সাদাটে হলুদ বর্ণকে কী বলা হয়?** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 341]]*  
    (a) হলদেটে  
    (b) ফিকে  
    (c) পাণ্ডুর  
@@ -1351,47 +1405,65 @@ int main() \{
    (c) 99  
    (d) 181
 
-### Off-topic / Misplaced — English Language & Grammar (7)
+### Off-topic / Misplaced — English Language & Grammar (10)
 
-#### Previous Year Questions (7)
+#### Previous Year Questions (10)
 
-1. **Which underlined part of the following sentence is incorrect? [ নিচের বাক্যটির কোন আন্ডারলাইন করা অংশটি ভুল? ] “I will always remember you standing by me and offering me encouragement.”** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 494]]*  
+1. **Please look ... the word in the dictionary.** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 46]]*
+   ক. Up
+   খ. into
+   গ. To
+   ঘ for
+
+2. **I took an aspirin to ... the pain in my knee.** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 46]]*
+   ক. accelerate
+   খ. deviate
+   গ. alleviate
+   ঘ. Accompany
+
+3. **Omar Khayyam is seldom born.** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 47]]*
+   ক. A
+   খ. The
+   গ. An
+   ঘ. Only
+
+4. **Which underlined part of the following sentence is incorrect? [ নিচের বাক্যটির কোন আন্ডারলাইন করা অংশটি ভুল? ] “I will always remember you standing by me and offering me encouragement.”** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 494]]*  
    (a) I will  
    (b) always  
    (c) remember  
    (d) standing
 
-2. **Please stop ------ so many mistake.** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 447]]*  
+5. **Please stop ------ so many mistake.** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 447]]*  
    a) to make  
    b) make  
    c) making  
    d) makes
 
-3. **The price of gold as well as silver ------ risen.** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 447]]*  
+6. **The price of gold as well as silver ------ risen.** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 447]]*  
    a) is  
    b) have  
    c) has  
    d) are
 
-4. **My doctor knew that I would eventually recover and do kind of work "I would be doing" before.** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 447]]*  
+7. **My doctor knew that I would eventually recover and do kind of work "I would be doing" before.** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 447]]*  
    a) would have been doing  
    b) would have done  
    c) had been done  
    d) had been doing
 
-5. **Sincere work are indispensable ---- our country.** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 447]]*  
+8. **Sincere work are indispensable ---- our country.** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 447]]*  
    a) for  
    b) in  
    c) to  
    d) of
 
-6. **He said, “Can you sing?” And I said, “No.”** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 344]]*  
+9. **He said, “Can you sing?” And I said, “No.”** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 344]]*  
    (a) He asked me that could I sing and I refused.  
    (b) He asked me if I could sing and I said that I couldn't.  
    (c) I denied, when he asked me if I could sing.  
    (d) He asked me if I could sing and I said no.
 
-7. **He said, “Will you listen to such a man?”** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 344]]*  
+10. **He said, “Will you listen to such a man?”** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 344]]*  
    (a) He asked them will you listen to such a man.  
    (b) He asked them are you listening to such a man.  
    (c) He asked them whether they would listen to such a man.  
@@ -3648,9 +3720,9 @@ int main() \{
    c) Athens  
    d) London
 
-## Power Sector & Energy (Bangladesh) (26)
+## Power Sector & Energy (Bangladesh) (28)
 
-### Previous Year Questions (26)
+### Previous Year Questions (28)
 
 1. **মজুদ বিবেচনায় বাংলাদেশের সবচেয়ে বড় গ্যাসক্ষেত্র কোনটি?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) সাংগু  
@@ -3658,132 +3730,144 @@ int main() \{
    গ) মেঘনা  
    ঘ) তিতাস
 
-2. **What will be the generation capacity target by 2041 in Bangladesh?** *[BCPCL Assistant Engineer 07/01/2022 compact it 74 (ET: N/A)], [BCPCL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
+2. **কোন জ্বালানিতে বিদ্যুৎ উৎপাদন খরচ সবচেয়ে বেশি?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 45]]*
+   ক. কয়লা
+   খ. তরল জ্বালানি
+   গ. গ্যাস
+   ঘ. জল বিদ্যুৎ
+
+3. **কোন সংস্থা কর্তৃক বিদ্যুতের ট্যারিফ নির্ধারিত হয়?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 45]]*
+   ক. বিপিডিবি
+   খ. পেট্রোবাংলা
+   গ. বিইআরসি
+   ঘ. বিপিএমআই
+
+4. **What will be the generation capacity target by 2041 in Bangladesh?** *[BCPCL Assistant Engineer 07/01/2022 compact it 74 (ET: N/A)], [BCPCL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
    (a) 40,000 MW  
    (b) 60,000 MW  
    (c) 20,000 MW  
    (d) 45,000 MW  
    **Ans: b**
 
-3. **ইজিসিবি'র মোট বিদ্যুৎ ক্ষমতা প্রায় কত মেগাওয়াট (প্রায়)?** *[EGCB Sub-Assistant Engineer (ICT) 2022 compact it 63 (ET: BUET)]*  
+5. **ইজিসিবি'র মোট বিদ্যুৎ ক্ষমতা প্রায় কত মেগাওয়াট (প্রায়)?** *[EGCB Sub-Assistant Engineer (ICT) 2022 compact it 63 (ET: BUET)]*  
    (ক) ৮৫০ মে: ও:  
    (খ) ৯০০ মে: ও:  
    (গ) ৯৫০ মে: ও:  
    (ঘ) ১০০০০ মে: ও:
 
-4. **সর্বশেষ কোন বিদ্যুৎ বিতরণ প্রতিষ্ঠানের আত্মপ্রকাশ ঘটে?** *[EGCB Sub-Assistant Engineer (ICT) 2022 compact it 64 (ET: BUET)]*  
+6. **সর্বশেষ কোন বিদ্যুৎ বিতরণ প্রতিষ্ঠানের আত্মপ্রকাশ ঘটে?** *[EGCB Sub-Assistant Engineer (ICT) 2022 compact it 64 (ET: BUET)]*  
    (ক) NESCO  
    (খ) WZPGCL  
    (গ) DESCO  
    (ঘ) BREB
 
-5. **দেশে সর্বশেষ বিদ্যুৎ বিপর্যয় ঘটে কোন অঞ্চলে?** *[EGCB Sub-Assistant Engineer (ICT) 2022 compact it 64 (ET: BUET)]*  
+7. **দেশে সর্বশেষ বিদ্যুৎ বিপর্যয় ঘটে কোন অঞ্চলে?** *[EGCB Sub-Assistant Engineer (ICT) 2022 compact it 64 (ET: BUET)]*  
    (ক) পূর্বাঞ্চল  
    (খ) উত্তরাঞ্চল  
    (গ) পশ্চিমাঞ্চল  
    (ঘ) পূর্বাঞ্চল
 
-6. **ইজিসিবি'র পাওয়ার প্লান্ট কোথায় আছে?** *[EGCB Sub-Assistant Engineer (ICT) 2022 compact it 64 (ET: BUET)]*  
+8. **ইজিসিবি'র পাওয়ার প্লান্ট কোথায় আছে?** *[EGCB Sub-Assistant Engineer (ICT) 2022 compact it 64 (ET: BUET)]*  
    (ক) হরিপুর  
    (খ) মাতারবাড়ি  
    (গ) মহেশখালি  
    (ঘ) পায়রা
 
-7. **ইজিসিবি'র কোন ধরণের কোম্পানী?** *[EGCB Sub-Assistant Engineer (ICT) 2022 compact it 64 (ET: BUET)]*  
+9. **ইজিসিবি'র কোন ধরণের কোম্পানী?** *[EGCB Sub-Assistant Engineer (ICT) 2022 compact it 64 (ET: BUET)]*  
    (ক) সরকারী  
    (খ) পাবলিক  
    (গ) স্বায়ত্তশাসিত  
    (ঘ) গ্রুপ
 
-8. **বাংলাদেশে সর্বোচ্চ বিদ্যুৎ পিক আওয়ার কোন সময়কে ধরা হয়?** *[EGCB Sub-Assistant Engineer (ICT) 2022 compact it 64 (ET: BUET)]*  
+10. **বাংলাদেশে সর্বোচ্চ বিদ্যুৎ পিক আওয়ার কোন সময়কে ধরা হয়?** *[EGCB Sub-Assistant Engineer (ICT) 2022 compact it 64 (ET: BUET)]*  
    (ক) সন্ধ্যা ৭ টায়  
    (খ) রাহ ৯ টায়  
    (গ) দুপুর ১২ টায়  
    (ঘ) বিকাল ৫ টায়
 
-9. **একটি পল্লি বিদ্যুৎ সমিতির অফিস প্রধানের পদবী কী?** *[EGCB Sub-Assistant Engineer (ICT) 2022 compact it 64 (ET: BUET)]*  
+11. **একটি পল্লি বিদ্যুৎ সমিতির অফিস প্রধানের পদবী কী?** *[EGCB Sub-Assistant Engineer (ICT) 2022 compact it 64 (ET: BUET)]*  
    (ক) জেনারেল ম্যানেজার  
    (খ) নির্বাহী প্রকৌশলী  
    (গ) সিস্টেম ইঞ্জিনিয়ার  
    (ঘ) চীপ ইঞ্জিনিয়ার
 
-10. **পিজিসিবি এর ক্ষমতা কত? **Ans: 950MW**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
+12. **পিজিসিবি এর ক্ষমতা কত? **Ans: 950MW**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
 
-11. **ইজিসিবি কোন ধরনের কোম্পানী? **Ans: পাবলিক**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
+13. **ইজিসিবি কোন ধরনের কোম্পানী? **Ans: পাবলিক**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
 
-12. **নিচের কোনটি সর্বশেষ প্রতিষ্ঠিত হয়েছে? **Ans: NESCO (2016)**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
+14. **নিচের কোনটি সর্বশেষ প্রতিষ্ঠিত হয়েছে? **Ans: NESCO (2016)**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
 
-13. **সর্বশেষ কোথায় গ্রীড বিপর্যয় হয়? **Ans: Eastern**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
+15. **সর্বশেষ কোথায় গ্রীড বিপর্যয় হয়? **Ans: Eastern**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
 
-14. **পিক আওয়ার কখন ঘটে? **Ans: 5pm**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
+16. **পিক আওয়ার কখন ঘটে? **Ans: 5pm**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
 
-15. **বাংলাদেশের কত শতাংশ এলাকা বিদ্যুতায়িত হয়েছে?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 134 (ET: N/A)]*  
+17. **বাংলাদেশের কত শতাংশ এলাকা বিদ্যুতায়িত হয়েছে?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 134 (ET: N/A)]*  
    a) ৯৯.৫  
    b) ৯৯  
    c) ৯৮  
    d) ১০০
 
-16. **পল্লীবিদ্যুৎ এর গ্রাহক সংখ্যা কত?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
+18. **পল্লীবিদ্যুৎ এর গ্রাহক সংখ্যা কত?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
    a) প্রায় ৩.১৩ কোটি  
    b) প্রায় ৩.০২ কোটি  
    c) প্রায় ৩.১০ কোটি  
    d) প্রায় ৩ কোটি
 
-17. **বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড কত পার্সেন্ট বিদ্যুৎ শেয়ার করে?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
+19. **বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড কত পার্সেন্ট বিদ্যুৎ শেয়ার করে?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
    a) 00%  
    b) 10%  
    c) 90%  
    d) 50%
 
-18. **How Many Number of 33/11KV Sub-station?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 137 (ET: N/A)]*  
+20. **How Many Number of 33/11KV Sub-station?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 137 (ET: N/A)]*  
    a. 1136 Nos  
    b. 1150 Nos  
    c. 1166 Nos  
    d. 1200 Nos
 
-19. **What is the peak demand of BREB?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 137 (ET: N/A)]*  
+21. **What is the peak demand of BREB?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 137 (ET: N/A)]*  
    a. 7000 MW  
    b. 7100 MW  
    c. 7500 MW  
    d. 8000 MW
 
-20. **Sources its produce electricity in Bangladesh;** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
+22. **Sources its produce electricity in Bangladesh;** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
    ক. Mineral oil  
    খ. Natural gas  
    গ. Hilly River  
    ঘ. All of them
 
-21. **SDG-30 এর কত নম্বর Goal এ বিদ্যুতের বর্ণনা রয়েছে?** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
+23. **SDG-30 এর কত নম্বর Goal এ বিদ্যুতের বর্ণনা রয়েছে?** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
    ক. ৭  
    খ. ৮  
    গ. ৫  
    ঘ. ৬
 
-22. **The urgency of rural electrification is described in which article of constitution?** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
+24. **The urgency of rural electrification is described in which article of constitution?** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
    ক. 8  
    খ. 10  
    গ. 15  
    ঘ. 16
 
-23. **What is the maximum operating transmission voltage (KV) in Bangladesh?** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
+25. **What is the maximum operating transmission voltage (KV) in Bangladesh?** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
    ক. 33  
    খ. 132  
    গ. 230  
    ঘ. 400
 
-24. **The nature of electricity being produced using sun rays is;** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
+26. **The nature of electricity being produced using sun rays is;** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
    ক. AC  
    খ. DC  
    গ. Both AC and DC  
    ঘ. None
 
-25. **Function of distribution sub-station is to;** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
+27. **Function of distribution sub-station is to;** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
    ক. step down voltage  
    খ. step up voltage  
    গ. increase power  
    ঘ. increase energy
 
-26. **BREB has about ________ consumers of the country in its load.** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
+28. **BREB has about ________ consumers of the country in its load.** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
    ক. 70%  
    খ. 80%  
    গ. 85%  

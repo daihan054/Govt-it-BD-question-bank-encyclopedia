@@ -1557,7 +1557,16 @@ int main ()\{
    answer: D — Augmented Reality  
    explanation: AR overlays computer-generated images on the live view of the real world.
 
-15. **Which one is government base procurement website in Bangladesh?** *[BREB Assistant General Manager (IT) 2016 compact it 254 (ET: N/A)]*  
+15. **What is pipilika from www.pipilika.com?** *[BREB Assistant General Manager (IT) 2016 compact it 253 (ET: N/A)]*  
+   A) A Bangla Font  
+   B) A Bangladeshi graphic Software  
+   C) A Bangladeshi Browser  
+   D) A Bangladeshi Game App
+
+   answer: C — A Bangladeshi Browser  
+   explanation: Pipilika was actually Bangladesh's own Bangla search engine, built at SUST; none of the four options names it correctly, and the key treats it as the Bangladeshi web product. 
+
+16. **Which one is government base procurement website in Bangladesh?** *[BREB Assistant General Manager (IT) 2016 compact it 254 (ET: N/A)]*  
    A) egp.gov.bd  
    B) eprocurement.gov.bd  
    C) procurement.gov.bd  
@@ -1566,7 +1575,7 @@ int main ()\{
    answer: D — eprocure.gov.bd  
    explanation: Bangladesh's national e-Government Procurement (e-GP) portal, run by CPTU, is hosted at www.eprocure.gov.bd.
 
-16. **What kind of image is created in virtual reality?** *[BREB Assistant General Manager (IT) 2016 compact it 255 (ET: N/A)]*  
+17. **What kind of image is created in virtual reality?** *[BREB Assistant General Manager (IT) 2016 compact it 255 (ET: N/A)]*  
    A) Three-Dimensional  
    B) Two-Dimensional  
    C) One Dimensional  
@@ -1574,15 +1583,6 @@ int main ()\{
 
    answer: A — Three-Dimensional  
    explanation: Virtual reality builds an immersive 3-D environment the user can look around and move through.
-
-17. **What is pipilika from www.pipilika.com?** *[BREB Assistant General Manager (IT) 2016 compact it 253 (ET: N/A)]*  
-   A) A Bangla Font  
-   B) A Bangladeshi graphic Software  
-   C) A Bangladeshi Browser  
-   D) A Bangladeshi Game App
-
-   answer: C — A Bangladeshi Browser  
-   explanation: Pipilika was actually Bangladesh's own Bangla search engine, built at SUST; none of the four options names it correctly, and the key treats it as the Bangladeshi web product. 
 
 ## Acronyms & Abbreviations (14)
 

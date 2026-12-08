@@ -106,7 +106,7 @@
    C) rental  
    D) expensive
 
-16. **The main thread of cloud-based provisioning is-?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 238 (ET: N/A)]*  
+16. **The main threat of cloud-based provisioning is-?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 238 (ET: N/A)]*  
    A) Cost  
    B) Security  
    C) Visualization  

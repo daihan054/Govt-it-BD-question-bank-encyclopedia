@@ -1,11 +1,11 @@
 # MCQ Question Count (Last 16 Years)
 
 Category and subcategory wise question count from every mcq paper in the [`mcq/`](../) folder.
-Sorted by count, highest first. Total **5112** questions.
+Sorted by count, highest first. Total **5144** questions.
 
 ## IT questions
 
-Total: **3590** questions.
+Total: **3592** questions.
 
 | Category | Subcategory | Questions |
 |---|---|---|
@@ -115,17 +115,17 @@ Total: **3590** questions.
 | | ICT & Emerging Technology | 17 |
 | | Acronyms & Abbreviations | 14 |
 | | Keyboard Shortcuts | 5 |
-| **Electrical & Electronics** | **— all subcategories —** | **123** |
-| | Circuits & Components | 89 |
+| **Electrical & Electronics** | **— all subcategories —** | **124** |
+| | Circuits & Components | 90 |
 | | Power Systems & Generation | 18 |
 | | Signals & Systems | 11 |
 | | Diodes & Rectifiers | 5 |
-| **Operating System** | **— all subcategories —** | **88** |
+| **Operating System** | **— all subcategories —** | **89** |
 | | Process Management & Scheduling | 25 |
 | | OS Concepts & Multiprogramming | 20 |
 | | Linux Commands & Administration | 16 |
 | | Virtual Memory & Paging | 14 |
-| | Deadlock | 7 |
+| | Deadlock | 8 |
 | | File Systems & Disk Management | 4 |
 | | Process Synchronization | 2 |
 | **Computer Network Security** | **— all subcategories —** | **78** |
@@ -175,20 +175,20 @@ Total: **3590** questions.
 
 ## General Questions
 
-Total: **1522** questions.
+Total: **1552** questions.
 
 | Category | Subcategory | Questions |
 |---|---|---|
-| **General Knowledge** | **— all subcategories —** | **608** |
-| | Everyday Science | 195 |
+| **General Knowledge** | **— all subcategories —** | **622** |
+| | Everyday Science | 207 |
 | | Bangladesh Affairs | 191 |
 | | International Affairs | 145 |
 | | Geography & Environment | 31 |
-| | Power Sector & Energy (Bangladesh) | 26 |
+| | Power Sector & Energy (Bangladesh) | 28 |
 | | Sports | 20 |
-| **Bangla** | **— all subcategories —** | **356** |
-| | বাংলা ব্যাকরণ | 187 |
-| | বাংলা সাহিত্য | 130 |
+| **Bangla** | **— all subcategories —** | **364** |
+| | বাংলা ব্যাকরণ | 194 |
+| | বাংলা সাহিত্য | 131 |
 | | বাগধারা ও প্রবাদ | 19 |
 | | এক কথায় প্রকাশ | 6 |
 | | কারক ও বিভক্তি | 4 |
@@ -196,14 +196,14 @@ Total: **1522** questions.
 | | বাংলা ভাষা বিষয়ক তথ্য | 3 |
 | | সমাস | 2 |
 | | বানান ও শুদ্ধিকরণ | 2 |
-| **English** | **— all subcategories —** | **330** |
-| | English Grammar | 194 |
-| | Vocabulary, Synonyms & Antonyms | 67 |
+| **English** | **— all subcategories —** | **334** |
+| | English Grammar | 197 |
+| | Vocabulary, Synonyms & Antonyms | 68 |
 | | Idioms & Phrases | 29 |
 | | English Literature | 21 |
 | | Spelling | 19 |
-| **Math** | **— all subcategories —** | **228** |
-| | Algebra | 58 |
+| **Math** | **— all subcategories —** | **232** |
+| | Algebra | 60 |
 | | Geometry | 32 |
 | | Percentage, Profit & Loss | 30 |
 | | Arithmetic & Number Series | 17 |
@@ -211,10 +211,10 @@ Total: **1522** questions.
 | | Time, Work & Distance | 11 |
 | | Time & Work | 11 |
 | | Set Theory | 10 |
+| | Basic Arithmetic | 9 |
 | | Ratio & Proportion | 8 |
 | | Average & Age Problems | 7 |
 | | Speed, Time & Distance | 7 |
-| | Basic Arithmetic | 7 |
 | | Permutation & Combination | 6 |
 | | Trigonometry | 6 |
 | | Probability & Statistics | 5 |

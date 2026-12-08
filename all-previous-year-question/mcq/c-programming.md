@@ -1,5 +1,5 @@
 <!-- TOC START -->
-**Table of Contents** — 10 subtopics · 324 questions
+**Table of Contents** — 10 subtopics · 326 questions
 
 - [Output Tracing (81)](#output-tracing-81)
   - [Previous Year Questions (47)](#previous-year-questions-47)
@@ -20,8 +20,8 @@
 - [Data Types & Variables (40)](#data-types--variables-40)
   - [Previous Year Questions (22)](#previous-year-questions-22)
   - [Practice Questions (18)](#practice-questions-18)
-- [Control Statements & Loops (36)](#control-statements--loops-36)
-  - [Previous Year Questions (27)](#previous-year-questions-27)
+- [Control Statements & Loops (38)](#control-statements--loops-38)
+  - [Previous Year Questions (29)](#previous-year-questions-29)
   - [Practice Questions (9)](#practice-questions-9)
 - [Operators & Expressions (31)](#operators--expressions-31)
   - [Previous Year Questions (16)](#previous-year-questions-16)
@@ -1844,44 +1844,35 @@
    (c) 2^32  
    (d) 2^31 - 1
 
-11. **Suppose a C program has floating constant 1.414, what's the best way to convert it as a float data type?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 203 (ET: AUST)]*  
-   A) (float)1.414  
-   B) float (1.414)  
-   C) 1.414f or 1.414F  
-   D) None of these  
-   3. Consider the following variable declarations and definitions in C:  
-   (i) int var_9=1  
-   (ii) int 9_var=2  
-   (iii) int _=3  
-   Choose the correct statement w.r.t above variables. *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 203 (ET: AUST)]*  
-   A) Both (i) and (ii) are valid  
-   B) Only (i) is valid  
-   C) Both (i) and (iii) are valid  
-   D) All of these
+11. **Suppose a C program has floating constant 1.414, what's the best way to convert it as a float data type?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 203 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 74]*  
+    A) (float)1.414  
+    B) float (1.414)  
+    C) 1.414f or 1.414F  
+    D) None of these  
 
-12. **Variable which use same name in whole program and in its all routines thus best classified as-** *[Probashi Kallyan Bank Programmer: 2019 compact it 213 (ET: AUST)]*  
+12. **Consider the following variable declarations and definitions in C: (i) int var_9=1 (ii) int 9_var=2 (iii) int _=3. Choose the correct statement w.r.t above variables.** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 203 (ET: AUST)]*  
+    A) Both (i) and (ii) are valid  
+    B) Only (i) is valid  
+    C) Both (i) and (iii) are valid  
+    D) All of these
+
+13. **Variable which use same name in whole program and in its all routines thus best classified as-** *[Probashi Kallyan Bank Programmer: 2019 compact it 213 (ET: AUST)]*  
    A) middle variable  
    B) default variable  
    C) local variable  
    D) global variable
 
-13. **Which format specifier is used for typing double data?** *[BREB Assistant Junior Engineer (IT) 2019 compact it 218 (ET: N/A)]*  
+14. **Which format specifier is used for typing double data?** *[BREB Assistant Junior Engineer (IT) 2019 compact it 218 (ET: N/A)]*  
    A) %f  
    B) %lf  
    C) %d  
    D) %s
 
-14. **‘b’ এর ASCII value কত?** *[BPSC Assistant Programmer 2019 nipu bhai mcq 33]*  
+15. **‘b’ এর ASCII value কত?** *[BPSC Assistant Programmer 2019 nipu bhai mcq 33]*  
    (a) 66  
    (b) 98  
    (c) 3000  
    (d) 1
-
-15. **Suppose a C program has floating constant 1.414, what's the best way to convert it as a float data type?** *[Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 74]*  
-   (a) (float)1.414  
-   (b) float(1.414)  
-   (c) 1.414f or 1.414F  
-   (d) None of these
 
 16. **Which of the declaration is correct?** *[Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 74]*  
    (a) int length  
@@ -2070,9 +2061,9 @@
    (c) Depends on the compiler  
    (d) None of the mentioned
 
-## Control Statements & Loops (36)
+## Control Statements & Loops (38)
 
-### Previous Year Questions (27)
+### Previous Year Questions (29)
 
 1. **Which loop executes at least once?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) for  
@@ -2244,19 +2235,38 @@
    C) float name[10];  
    D) double name [10];
 
-25. **Which of the following cannot be checked in a switch-case statement?** *[ICB Assistant Programmer 2017 nipu bhai mcq 75]*  
+25. **Consider the following code**
+    ```c
+    #include<stdio.h>
+    int main (int argc, char *argv[]){
+    return 0;}
+    ```
+    **What is the maximum length of character array argv in the above code?** *[Combined Bank Maintenance Engineer 2018 compact it 227 (ET: N/A)]*  
+    A) 0  
+    B) 1  
+    C) Undefined  
+    D) -1  
+
+26. **Which is the value of “d” after this line of code has been executed?**
+    `double d = Math.round(2.5+math.random());` *[Combined Bank Maintenance Engineer 2018 compact it 227 (ET: N/A)]*  
+    A) 2  
+    B) 2.5  
+    C) 3  
+    D) 4
+
+27. **Which of the following cannot be checked in a switch-case statement?** *[ICB Assistant Programmer 2017 nipu bhai mcq 75]*  
    (a) Character  
    (b) Integer  
    (c) Float  
    (d) None of the above
 
-26. **Which are the keywords of structured programming?** *[Bangladesh Bank Assistant Programmer 2016 compact it 245 (ET: N/A)]*  
+28. **Which are the keywords of structured programming?** *[Bangladesh Bank Assistant Programmer 2016 compact it 245 (ET: N/A)]*  
    A) Keywords  
    B) Constant  
    C) volatile  
    D) Above all
 
-27. **What does the continue statement do inside a loop?** *[49th Special BCS nipu bhai mcq 45], [49th Special BCS nipu bhai mcq 73]*  
+29. **What does the continue statement do inside a loop?** *[49th Special BCS nipu bhai mcq 45], [49th Special BCS nipu bhai mcq 73]*  
    (a) Exits the loop entirely  
    (b) Terminates the program  
    (c) Re-execute the loop twice  

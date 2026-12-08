@@ -8,13 +8,19 @@
 - [Scripting & JavaScript (8)](#scripting--javascript-8)
   - [Previous Year Questions (8)](#previous-year-questions-8)
 - [Web Services & APIs (7)](#web-services--apis-7)
-  - [Previous Year Questions (7)](#previous-year-questions-7)
+  - [REST APIs & Message Formats (6)](#rest-apis--message-formats-6)
+    - [Previous Year Questions (6)](#previous-year-questions-6)
+  - [Web Application Security (1)](#web-application-security-1)
+    - [Previous Year Questions (1)](#previous-year-questions-1)
 - [Full Stack & Web Servers (5)](#full-stack--web-servers-5)
-  - [Previous Year Questions (5)](#previous-year-questions-5)
+  - [Web Servers & CMS (3)](#web-servers--cms-3)
+    - [Previous Year Questions (3)](#previous-year-questions-3)
+  - [Cisco Telephony/Server Platforms (2)](#cisco-telephonyserver-platforms-2)
+    - [Previous Year Questions (2)](#previous-year-questions-2)
 - [HTTP & Status Codes (5)](#http--status-codes-5)
-  - [Previous Year Questions (5)](#previous-year-questions-5-1)
+  - [Previous Year Questions (5)](#previous-year-questions-5)
 - [CSS & Styling (1)](#css--styling-1)
-  - [Previous Year Questions (1)](#previous-year-questions-1)
+  - [Previous Year Questions (1)](#previous-year-questions-1-1)
 
 <!-- TOC END -->
 
@@ -342,7 +348,9 @@
 
 ## Web Services & APIs (7)
 
-### Previous Year Questions (7)
+### REST APIs & Message Formats (6)
+
+#### Previous Year Questions (6)
 
 1. **Which data format is commonly used in REST API communication?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) CSV  
@@ -362,16 +370,7 @@
    answer: d — None of the above statements is false  
    explanation: REST uses GET to read, DELETE to remove, and works over plain HTTP so any HTTP client can call it — all three statements are true.
 
-3. **Between a client and a web server, which of the following used for inspecting the data that is sent from the client to the web server and blocking attacks such as SQL injection?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 100 (ET: N/A)]*  
-   (a) Cluster configuration  
-   (b) Load balancing function  
-   (c) SSL-VPN function  
-   (d) WAF
-
-   answer: d — WAF  
-   explanation: A Web Application Firewall inspects HTTP traffic at the application layer and blocks SQL injection, XSS and similar attacks.
-
-4. **Which is the lightweight message format?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 168 (ET: N/A)]*  
+3. **Which is the lightweight message format?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 168 (ET: N/A)]*  
    a) XML  
    b) JSON  
    c) SQL  
@@ -380,7 +379,7 @@
    answer: b — JSON  
    explanation: JSON carries data as simple key-value text with far less markup overhead than XML.
 
-5. **Which one is modern light weight message exchange format?** *[Probashi Kallyan Bank Assistant Programmer: 2019 compact it 215 (ET: AUST)]*  
+4. **Which one is modern light weight message exchange format?** *[Probashi Kallyan Bank Assistant Programmer: 2019 compact it 215 (ET: AUST)]*  
    A) JSON  
    B) XML  
    C) MX  
@@ -389,7 +388,7 @@
    answer: A — JSON  
    explanation: JSON is the compact, human-readable format used for modern data exchange.
 
-6. **Which one is modern lightweight message exchange format?** *[Combined Bank Maintenance Engineer 2018 compact it 224 (ET: N/A)]*  
+5. **Which one is modern lightweight message exchange format?** *[Combined Bank Maintenance Engineer 2018 compact it 224 (ET: N/A)]*  
    A) JSON  
    B) MX  
    C) HTML  
@@ -398,7 +397,7 @@
    answer: A — JSON  
    explanation: JavaScript Object Notation is lightweight, easy to parse and widely used by web APIs.
 
-7. **Which one is modern lightweight message exchange format?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 246 (ET: N/A)]*  
+6. **Which one is modern lightweight message exchange format?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 246 (ET: N/A)]*  
    A) XM  
    B) MX  
    C) HTML  
@@ -407,9 +406,24 @@
    answer: D — JSON (JavaScript Object Notation)  
    explanation: JSON is the modern lightweight data interchange format.
 
+### Web Application Security (1)
+
+#### Previous Year Questions (1)
+
+1. **Between a client and a web server, which of the following used for inspecting the data that is sent from the client to the web server and blocking attacks such as SQL injection?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 100 (ET: N/A)]*  
+   (a) Cluster configuration  
+   (b) Load balancing function  
+   (c) SSL-VPN function  
+   (d) WAF
+
+   answer: d — WAF  
+   explanation: A Web Application Firewall inspects HTTP traffic at the application layer and blocks SQL injection, XSS and similar attacks.
+
 ## Full Stack & Web Servers (5)
 
-### Previous Year Questions (5)
+### Web Servers & CMS (3)
+
+#### Previous Year Questions (3)
 
 1. **Which of the following is not a web server?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xix (ET: DU)]*  
    (a) Apache tomcat  
@@ -438,7 +452,11 @@
    answer: C — Content Managed website  
    explanation: WordPress is a content management system, so pages are created and edited through its admin interface.
 
-4. **What type of system is Cisco mail platform?** *[Pubali Bank Limited Officer (IT) 2012 compact it 267 (ET: N/A)]*  
+### Cisco Telephony/Server Platforms (2)
+
+#### Previous Year Questions (2)
+
+1. **What type of system is Cisco mail platform?** *[Pubali Bank Limited Officer (IT) 2012 compact it 267 (ET: N/A)]*  
    a. Linux  
    b. MAC  
    c. Windows  
@@ -447,7 +465,7 @@
    answer: a — Linux  
    explanation: Cisco's mail and messaging platforms run on a hardened Linux-based appliance operating system.
 
-5. **Where the application server is installed for the web server?** *[Pubali Bank Limited Officer (IT) 2012 compact it 269 (ET: N/A)]*  
+2. **Where the application server is installed for the web server?** *[Pubali Bank Limited Officer (IT) 2012 compact it 269 (ET: N/A)]*  
    a. Cisco MCS with cisco-based Windows operating system  
    b. Cisco MCS with cisco-based Unix operating system  
    c. Cisco MCS with cisco-based Linux operating system  

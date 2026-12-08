@@ -979,7 +979,7 @@ int main ()\{
 2. **What is a distributed ledger on a peer-to-peer network called?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
    **Ans:** Block Chain
 
-3. **In which way blockchain data can be modifued?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
+3. **In which way blockchain data can be modified?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
    **Ans:** Cannot Modify
 
 4. **What is Smart Bangladesh?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 29 (ET: BUET)]*  
@@ -1048,7 +1048,7 @@ int main ()\{
    C) Artificial Report  
    D) Augmented Reality
 
-15. **What is pipilika form www.pipilika.com?** *[BREB Assistant General Manager (IT) 2016 compact it 253 (ET: N/A)]*  
+15. **What is pipilika from www.pipilika.com?** *[BREB Assistant General Manager (IT) 2016 compact it 253 (ET: N/A)]*  
    A) A Bangla Font  
    B) A Bangladeshi graphic Software  
    C) A Bangladeshi Browser  
@@ -1170,7 +1170,7 @@ int main ()\{
    c) Ctrl + N  
    d) Ctrl + Q
 
-3. **Which operation dose F1 key perform for all types of application?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 20 (ET: BIBM)], [Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 160 (ET: N/A)]*  
+3. **Which operation does F1 key perform for all types of application?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 20 (ET: BIBM)], [Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 160 (ET: N/A)]*  
    A) Windows shut down  
    B) File open  
    C) Help  
@@ -1179,7 +1179,7 @@ int main ()\{
 4. **কি-বোর্ডের Del বাটন চাপলে কি হয়?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
    **Ans:** কার্সরের পরের শব্দ মুছে যায়।
 
-5. **In the keyboard of a computer processing F8 Key for three times selects?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
+5. **In the keyboard of a computer pressing F8 Key for three times selects?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
    a. A paragraph  
    b. A sentence  
    c. Entire document  

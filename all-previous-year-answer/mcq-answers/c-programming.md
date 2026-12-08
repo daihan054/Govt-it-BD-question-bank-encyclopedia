@@ -2194,41 +2194,7 @@
 
    answer: d — 2^31 - 1
 
-11. **Variable which use same name in whole program and in its all routines thus best classified as-** *[Probashi Kallyan Bank Programmer: 2019 compact it 213 (ET: AUST)]*  
-   A) middle variable  
-   B) default variable  
-   C) local variable  
-   D) global variable
-
-   answer: D — global variable  
-   explanation: A global variable is declared outside every function, so the same name is visible to the whole program and all its routines.
-
-12. **Which format specifier is used for typing double data?** *[BREB Assistant Junior Engineer (IT) 2019 compact it 218 (ET: N/A)]*  
-   A) %f  
-   B) %lf  
-   C) %d  
-   D) %s
-
-   answer: B — %lf  
-   explanation: scanf needs %lf for a double; %f reads a float.
-
-13. **‘b’ এর ASCII value কত?** *[BPSC Assistant Programmer 2019 nipu bhai mcq 33]*  
-   (a) 66  
-   (b) 98  
-   (c) 3000  
-   (d) 1
-
-   answer: b — 98
-
-14. **Which of the declaration is correct?** *[Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 74]*  
-   (a) int length  
-   (b) char int  
-   (c) int long  
-   (d) float double
-
-   answer: a — int length
-
-15. **Suppose a C program has floating constant 1.414, what's the best way to convert it as a float data type?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 203 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 74]*  
+11. **Suppose a C program has floating constant 1.414, what's the best way to convert it as a float data type?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 203 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 74]*  
     A) (float)1.414  
     B) float (1.414)  
     C) 1.414f or 1.414F  
@@ -2237,7 +2203,7 @@
     answer: C — 1.414f or 1.414F  
     explanation: An unsuffixed floating constant is a double; the f or F suffix makes it a float without a cast.
 
-16. **Consider the following variable declarations and definitions in C: (i) int var_9=1 (ii) int 9_var=2 (iii) int _=3. Choose the correct statement w.r.t above variables.** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 203 (ET: AUST)]*  
+12. **Consider the following variable declarations and definitions in C: (i) int var_9=1 (ii) int 9_var=2 (iii) int _=3. Choose the correct statement w.r.t above variables.** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 203 (ET: AUST)]*  
     A) Both (i) and (ii) are valid  
     B) Only (i) is valid  
     C) Both (i) and (iii) are valid  
@@ -2245,6 +2211,40 @@
 
     answer: C — Both (i) and (iii) are valid  
     explanation: An identifier cannot begin with a digit but _ alone is legal. So (i) and (iii) are valid, but (ii) is not.
+
+13. **Variable which use same name in whole program and in its all routines thus best classified as-** *[Probashi Kallyan Bank Programmer: 2019 compact it 213 (ET: AUST)]*  
+   A) middle variable  
+   B) default variable  
+   C) local variable  
+   D) global variable
+
+   answer: D — global variable  
+   explanation: A global variable is declared outside every function, so the same name is visible to the whole program and all its routines.
+
+14. **Which format specifier is used for typing double data?** *[BREB Assistant Junior Engineer (IT) 2019 compact it 218 (ET: N/A)]*  
+   A) %f  
+   B) %lf  
+   C) %d  
+   D) %s
+
+   answer: B — %lf  
+   explanation: scanf needs %lf for a double; %f reads a float.
+
+15. **‘b’ এর ASCII value কত?** *[BPSC Assistant Programmer 2019 nipu bhai mcq 33]*  
+   (a) 66  
+   (b) 98  
+   (c) 3000  
+   (d) 1
+
+   answer: b — 98
+
+16. **Which of the declaration is correct?** *[Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 74]*  
+   (a) int length  
+   (b) char int  
+   (c) int long  
+   (d) float double
+
+   answer: a — int length
 
 17. **Which one of the following is not a valid identifier?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 235 (ET: N/A)]*  
     A) _compact  

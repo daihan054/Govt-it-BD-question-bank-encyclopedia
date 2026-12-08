@@ -360,7 +360,16 @@
    answer: a³ - 7a - 6 = (a+1)(a+2)(a-3)  
    explanation: a = -1 বসালে রাশিটি শূন্য হয়, তাই (a+1) একটি উৎপাদক; ভাগ করে বাকিটা a²-a-6 = (a+2)(a-3) পাওয়া যায় (ছাপা রাশি ও বিকল্প দুটোই বিকৃত)। 
 
-36. **If a² - b² = 20, a+b= 5, What is the value of a-b?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
+36. **x+y=5, x+4y=4, what is the value of 4x² + 20xy + 16y²?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
+   a. 60  
+   b. 40  
+   c. 20  
+   d. 80
+
+   answer: d — 80  
+   explanation: 4x² + 20xy + 16y² = 4(x+y)(x+4y), and with x+y = 5 and x+4y = 4 this gives 4 × 5 × 4 = 80.
+
+37. **If a² - b² = 20, a+b= 5, What is the value of a-b?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
    a. 3  
    b. 15  
    c. 5  
@@ -369,7 +378,7 @@
    answer: d — 4  
    explanation: a² - b² = (a+b)(a-b), so 20 = 5(a-b) and a-b = 4.
 
-37. **What is the value of a, if 3x² + ax + a + 3 is divisible by x+2?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
+38. **What is the value of a, if 3x² + ax + a + 3 is divisible by x+2?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
    a. 12  
    b. 13  
    c. 14  
@@ -378,7 +387,7 @@
    answer: d — 15  
    explanation: Divisibility by x+2 means f(-2) = 0, so 12 - 2a + a + 3 = 0 and a = 15.
 
-38. **A vegetable cart sells a potato for $0.24 and a tomato for $0.76. Fred bought 12 vegetables in total. He only bought potatoes and tomatoes. If Fred paid $ 6.52 total, how many potatoes did he buy?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
+39. **A vegetable cart sells a potato for $0.24 and a tomato for $0.76. Fred bought 12 vegetables in total. He only bought potatoes and tomatoes. If Fred paid $ 6.52 total, how many potatoes did he buy?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
    a. 2  
    b. 7  
    c. 5  
@@ -387,7 +396,7 @@
    answer: c — 5  
    explanation: With p potatoes, 0.24p + 0.76(12-p) = 6.52 gives 0.52p = 2.6, so p = 5.
 
-39. **The factors of 4x⁴ + 1 is-** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
+40. **The factors of 4x⁴ + 1 is-** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
    a. (2x² + 2x + 1) (2x² + 3x - 1)  
    b. (2x² + 3x + 1)(2x² + 3x - 1)  
    c. (2x² + 3x + 1) (2x² - 3x + 1)  
@@ -395,15 +404,6 @@
 
    answer: 4x⁴ + 1 = (2x² + 2x + 1)(2x² - 2x + 1)  
    explanation: Writing it as (2x²+1)² - (2x)² and using the difference of squares gives these two factors; none of the printed options states this correctly. 
-
-40. **x+y=5, x+4y=4, what is the value of 4x² + 20xy + 16y²?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
-   a. 60  
-   b. 40  
-   c. 20  
-   d. 80
-
-   answer: d — 80  
-   explanation: 4x² + 20xy + 16y² = 4(x+y)(x+4y), and with x+y = 5 and x+4y = 4 this gives 4 × 5 × 4 = 80.
 
 41. **A leading library charges c cents for the first week that a book is loaned and f cents for each day over one week. What is the cost for taking out a book for days, where d is greater than 7?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
    a) C+f(d-7)  

@@ -8,10 +8,16 @@
   - [Previous Year Questions (16)](#previous-year-questions-16)
   - [Practice Questions (29)](#practice-questions-29)
 - [Polymorphism & Overloading (35)](#polymorphism--overloading-35)
-  - [Previous Year Questions (23)](#previous-year-questions-23)
+  - [Previous Year Questions (7)](#previous-year-questions-7)
   - [Practice Questions (12)](#practice-questions-12-1)
+  - [Polymorphism & Overloading (13)](#polymorphism--overloading-13)
+    - [Previous Year Questions (13)](#previous-year-questions-13)
+  - [Destructors (2)](#destructors-2)
+    - [Previous Year Questions (2)](#previous-year-questions-2)
+  - [Abstract Classes (1)](#abstract-classes-1)
+    - [Previous Year Questions (1)](#previous-year-questions-1)
 - [Inheritance (26)](#inheritance-26)
-  - [Previous Year Questions (13)](#previous-year-questions-13)
+  - [Previous Year Questions (13)](#previous-year-questions-13-1)
   - [Practice Questions (13)](#practice-questions-13)
 - [Constructors & Destructors (24)](#constructors--destructors-24)
   - [Previous Year Questions (10)](#previous-year-questions-10)
@@ -1114,7 +1120,7 @@
 
 ## Polymorphism & Overloading (35)
 
-### Previous Year Questions (23)
+### Previous Year Questions (7)
 
 1. **Defining multiple methods within the same class containing identical names but different parameter structures is a validation of:** *[Combined Bank Officer (IT) 2026 nipu bhai mcq 303], [Combined Bank Officer (IT) 2026 nipu bhai mcq 313]*  
    (a) Method Overriding  
@@ -1124,40 +1130,7 @@
 
    answer: c — Method Overloading
 
-2. **Which of the following operators should be preferred to overload as a global function rather than a member method?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxii (ET: DU)]*  
-   (a) Postfix ++  
-   (b) Comparison Operator  
-   (c) Insertion Operator <<  
-   (d) Prefix++
-
-   answer: c — Insertion Operator <<  
-   explanation: For cout << obj the left operand is the stream, not your class, so << must be a global (usually friend) function.
-
-3. **A feature of Object oriented programming languages that allows a specific routine to use variables of different types at different times, is called OOP?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
-   **Ans:** Polymorphism
-
-   answer: Polymorphism  
-   explanation: Polymorphism lets the same operation behave differently depending on the type of object it acts on.
-
-4. **Which of the following operators cannot be overloaded in C/C++ ?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 28 (ET: BIBM)]*  
-   (a) Bitwise right shift assignment  
-   (b) Address of  
-   (c) Indirection  
-   (d) Structure reference
-
-   answer: d — Structure reference  
-   explanation: The dot member-access operator cannot be overloaded in C++; >>=, & and * all can.
-
-5. **A function having more than one distinct meaning is called ______ function** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
-   (ক) Parameter  
-   (খ) Prototype  
-   (গ) Overloaded  
-   (ঘ) Polymorphism
-
-   answer: গ — Overloaded  
-   explanation: Function overloading gives one name several versions distinguished by their parameter lists.
-
-6. **A function having more than one distinct meaning is called --------- function.** *[BPSC Assistant Programmer 2022 nipu bhai mcq 309]*  
+2. **A function having more than one distinct meaning is called --------- function.** *[BPSC Assistant Programmer 2022 nipu bhai mcq 309]*  
    (a) Parameter  
    (b) Prototype  
    (c) Overloaded  
@@ -1165,25 +1138,7 @@
 
    answer: c — Overloaded
 
-7. **The feature in object-oriented programming that allows the same operation to be carried out differently, depending on the object, is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 85 (ET: N/A)]*  
-   a. Inheritance  
-   b. Polymorphism  
-   c. Over functioning  
-   d. Overriding
-
-   answer: b — Polymorphism  
-   explanation: The same call resolves to a different implementation depending on the actual object type.
-
-8. **The most common use of ________ in OOP occurs when a parent class reference is used to refer to a child class object.** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 174 (ET: N/A)]*  
-   a) Polymorphism  
-   b) Inheritance  
-   d) Encapsulation  
-   d) Method overriding
-
-   answer: a — Polymorphism  
-   explanation: Holding a child object in a parent-type reference and having the overridden method run is runtime polymorphism.
-
-9. **What is the output of following code?** *[DESCO Assistant Engineer (CSE) 2019 nipu bhai mcq 304]*  
+3. **What is the output of following code?** *[DESCO Assistant Engineer (CSE) 2019 nipu bhai mcq 304]*  
    ```java
    Public class Car{
    Void run()
@@ -1206,7 +1161,7 @@
 
    answer: Audi is running
 
-10. **The operator that cannot be overloaded is ---** *[Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 313]*  
+4. **The operator that cannot be overloaded is ---** *[Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 313]*  
    (a) ++  
    (b) ()  
    (c) \~  
@@ -1214,7 +1169,7 @@
 
    answer: d — ::
 
-11. **Which of the following operator functions cannot be global i.e must be a member function?** *[Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 313]*  
+5. **Which of the following operator functions cannot be global i.e must be a member function?** *[Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 313]*  
    (a) Conversion operator  
    (b) new  
    (c) delete  
@@ -1222,7 +1177,7 @@
 
    answer: a — Conversion operator
 
-12. **Which functions overload the >> operator?** *[Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 314]*  
+6. **Which functions overload the >> operator?** *[Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 314]*  
    (a) gt()  
    (b) more()  
    (c) ge()  
@@ -1231,97 +1186,7 @@
    answer: d — None of this  
    explanation: rshift() overloads the >> operator
 
-13. **The operator that cannot be overloaded is ________.** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 207 (ET: AUST)]*  
-   A) ++  
-   B) ()  
-   C) ~  
-   D) ::
-
-   answer: D — ::  
-   explanation: The scope resolution operator ::, along with ., .* and ?:, cannot be overloaded.
-
-14. **Which functions overloads the ">>" operator?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 208 (ET: AUST)]*  
-   A) gt()  
-   B) more()  
-   C) ge()  
-   D) None of this
-
-   answer: D — None of this  
-   explanation: The extraction operator is overloaded by defining operator>>, not by any function called gt, more or ge.
-
-15. **Which of the following operator functions cannot be global i.e. must be a member function?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 208 (ET: AUST)]*  
-   A) Conversion operator  
-   B) new  
-   C) delete  
-   D) all of these
-
-   answer: A — Conversion operator  
-   explanation: A conversion operator converts the object it belongs to, so it must be a member; new and delete may be defined globally.
-
-16. **What is the process of defining two or more methods within the same class that have same name but different parameters declaration?** *[Combined 3 Bank Assistant Programmer 2018 compact it 232 (ET: N/A)], [Combined Bank Assistant Programmer 2018 nipu bhai mcq 306], [Combined Bank Assistant Programmer 2019 nipu bhai mcq 309], [Combined Bank Assistant Programmer 2018 nipu bhai mcq 316]*  
-   A) Method overriding  
-   B) Method overloading  
-   C) Method hiding  
-   D) Method duplicating
-
-   answer: B — Method overloading  
-   explanation: Same name with different parameter lists inside one class is overloading, resolved at compile time.
-
-17. **Which of the following is the destructor of class Vehicle?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 207 (ET: AUST)]*  
-   A) *Vehicle()  
-   B) ~Vehicle ()  
-   C) ~Vehicle (int value)  
-   D) *Vehicle (int value)
-
-   answer: B — ~Vehicle ()  
-   explanation: A destructor has the class name preceded by ~, takes no parameters and returns nothing.
-
-18. **Which operator that can be overloaded is?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 237 (ET: N/A)]*  
-   A) ++  
-   B) ::  
-   C) . (dot)  
-   D) 0
-
-   answer: A — ++  
-   explanation: The increment operator can be overloaded; ::, . and .* cannot.
-
-19. **If same message is passed to objects of several different classes and all of those can respond in a different way, what is this feature called?** *[Combined Bank Senior Officer (IT) 2018 compact it 221 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 315]*  
-   A) Inheritance  
-   B) Overloading  
-   C) Polymorphism  
-   D) Overriding
-
-   answer: C — Polymorphism  
-   explanation: One message producing different behaviour in different classes is exactly polymorphism.
-
-20. **Which of the following is the destructor for class “vehicle”?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 236 (ET: N/A)]*  
-   A) *vehicle()  
-   B) *vehicle (int value)  
-   C) ~vehicle()  
-   D) ~vehicle (int value)
-
-   answer: C — ~vehicle()  
-   explanation: The destructor is named ~ClassName, takes no arguments and cannot be overloaded.
-
-21. **How many instances of an abstract can be created?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 237 (ET: N/A)]*  
-   A) 0  
-   B) 1  
-   C) 2  
-   D) 13
-
-   answer: A — 0  
-   explanation: An abstract class has at least one method with no implementation, so it can never be instantiated directly.
-
-22. **Overloaded functions are ________** *[Bangladesh Bank Assistant Programmer 2011 compact it 271 (ET: N/A)]*  
-   a. Very long functions that can hardly run  
-   b. One function containing another one or more functions inside it  
-   c. Two or more functions with same name but different number of parameter or type  
-   d. None of above
-
-   answer: c — Two or more functions with same name but different number of parameter or type  
-   explanation: The compiler picks the right version by matching the argument list.
-
-23. **Which one is a compile-time polymorphism?** *[49th Special BCS nipu bhai mcq 313]*  
+7. **Which one is a compile-time polymorphism?** *[49th Special BCS nipu bhai mcq 313]*  
    (a) Virtual function  
    (b) Operator overloading  
    (c) Function overriding  
@@ -1424,6 +1289,159 @@
 
    answer: c — All the derived classes must implement the undefined functions  
    explanation: The undefined functions must be defined is a problem, because one may need to implement few undefined functions from abstract class, but he will have to define each of the functions declared in abstract class. Being useless task, it is a problem sometimes.
+
+### Polymorphism & Overloading (13)
+
+#### Previous Year Questions (13)
+
+1. **Which of the following operators should be preferred to overload as a global function rather than a member method?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxii (ET: DU)]*  
+   (a) Postfix ++  
+   (b) Comparison Operator  
+   (c) Insertion Operator <<  
+   (d) Prefix++
+
+   answer: c — Insertion Operator <<  
+   explanation: For cout << obj the left operand is the stream, not your class, so << must be a global (usually friend) function.
+
+2. **A feature of Object oriented programming languages that allows a specific routine to use variables of different types at different times, is called OOP?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
+   **Ans:** Polymorphism
+
+   answer: Polymorphism  
+   explanation: Polymorphism lets the same operation behave differently depending on the type of object it acts on.
+
+3. **Which of the following operators cannot be overloaded in C/C++ ?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 28 (ET: BIBM)]*  
+   (a) Bitwise right shift assignment  
+   (b) Address of  
+   (c) Indirection  
+   (d) Structure reference
+
+   answer: d — Structure reference  
+   explanation: The dot member-access operator cannot be overloaded in C++; >>=, & and * all can.
+
+4. **A function having more than one distinct meaning is called ______ function** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
+   (ক) Parameter  
+   (খ) Prototype  
+   (গ) Overloaded  
+   (ঘ) Polymorphism
+
+   answer: গ — Overloaded  
+   explanation: Function overloading gives one name several versions distinguished by their parameter lists.
+
+5. **The feature in object-oriented programming that allows the same operation to be carried out differently, depending on the object, is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 85 (ET: N/A)]*  
+   a. Inheritance  
+   b. Polymorphism  
+   c. Over functioning  
+   d. Overriding
+
+   answer: b — Polymorphism  
+   explanation: The same call resolves to a different implementation depending on the actual object type.
+
+6. **The most common use of ________ in OOP occurs when a parent class reference is used to refer to a child class object.** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 174 (ET: N/A)]*  
+   a) Polymorphism  
+   b) Inheritance  
+   d) Encapsulation  
+   d) Method overriding
+
+   answer: a — Polymorphism  
+   explanation: Holding a child object in a parent-type reference and having the overridden method run is runtime polymorphism.
+
+7. **The operator that cannot be overloaded is ________.** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 207 (ET: AUST)]*  
+   A) ++  
+   B) ()  
+   C) ~  
+   D) ::
+
+   answer: D — ::  
+   explanation: The scope resolution operator ::, along with ., .* and ?:, cannot be overloaded.
+
+8. **Which functions overloads the ">>" operator?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 208 (ET: AUST)]*  
+   A) gt()  
+   B) more()  
+   C) ge()  
+   D) None of this
+
+   answer: D — None of this  
+   explanation: The extraction operator is overloaded by defining operator>>, not by any function called gt, more or ge.
+
+9. **Which of the following operator functions cannot be global i.e. must be a member function?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 208 (ET: AUST)]*  
+   A) Conversion operator  
+   B) new  
+   C) delete  
+   D) all of these
+
+   answer: A — Conversion operator  
+   explanation: A conversion operator converts the object it belongs to, so it must be a member; new and delete may be defined globally.
+
+10. **What is the process of defining two or more methods within the same class that have same name but different parameters declaration?** *[Combined 3 Bank Assistant Programmer 2018 compact it 232 (ET: N/A)], [Combined Bank Assistant Programmer 2018 nipu bhai mcq 306], [Combined Bank Assistant Programmer 2019 nipu bhai mcq 309], [Combined Bank Assistant Programmer 2018 nipu bhai mcq 316]*  
+   A) Method overriding  
+   B) Method overloading  
+   C) Method hiding  
+   D) Method duplicating
+
+   answer: B — Method overloading  
+   explanation: Same name with different parameter lists inside one class is overloading, resolved at compile time.
+
+11. **Which operator that can be overloaded is?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 237 (ET: N/A)]*  
+   A) ++  
+   B) ::  
+   C) . (dot)  
+   D) 0
+
+   answer: A — ++  
+   explanation: The increment operator can be overloaded; ::, . and .* cannot.
+
+12. **If same message is passed to objects of several different classes and all of those can respond in a different way, what is this feature called?** *[Combined Bank Senior Officer (IT) 2018 compact it 221 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 315]*  
+   A) Inheritance  
+   B) Overloading  
+   C) Polymorphism  
+   D) Overriding
+
+   answer: C — Polymorphism  
+   explanation: One message producing different behaviour in different classes is exactly polymorphism.
+
+13. **Overloaded functions are ________** *[Bangladesh Bank Assistant Programmer 2011 compact it 271 (ET: N/A)]*  
+   a. Very long functions that can hardly run  
+   b. One function containing another one or more functions inside it  
+   c. Two or more functions with same name but different number of parameter or type  
+   d. None of above
+
+   answer: c — Two or more functions with same name but different number of parameter or type  
+   explanation: The compiler picks the right version by matching the argument list.
+
+### Destructors (2)
+
+#### Previous Year Questions (2)
+
+1. **Which of the following is the destructor of class Vehicle?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 207 (ET: AUST)]*  
+   A) *Vehicle()  
+   B) ~Vehicle ()  
+   C) ~Vehicle (int value)  
+   D) *Vehicle (int value)
+
+   answer: B — ~Vehicle ()  
+   explanation: A destructor has the class name preceded by ~, takes no parameters and returns nothing.
+
+2. **Which of the following is the destructor for class “vehicle”?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 236 (ET: N/A)]*  
+   A) *vehicle()  
+   B) *vehicle (int value)  
+   C) ~vehicle()  
+   D) ~vehicle (int value)
+
+   answer: C — ~vehicle()  
+   explanation: The destructor is named ~ClassName, takes no arguments and cannot be overloaded.
+
+### Abstract Classes (1)
+
+#### Previous Year Questions (1)
+
+1. **How many instances of an abstract can be created?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 237 (ET: N/A)]*  
+   A) 0  
+   B) 1  
+   C) 2  
+   D) 13
+
+   answer: A — 0  
+   explanation: An abstract class has at least one method with no implementation, so it can never be instantiated directly.
 
 ## Inheritance (26)
 

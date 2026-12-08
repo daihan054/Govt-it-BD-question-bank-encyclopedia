@@ -1,13 +1,13 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 38 questions
+**Table of Contents** — 7 subtopics · 39 questions
 
-- [Engineering Mechanics & Strength of Materials (10)](#engineering-mechanics--strength-of-materials-10)
-  - [Previous Year Questions (10)](#previous-year-questions-10)
-- [Thermodynamics & Heat Transfer (10)](#thermodynamics--heat-transfer-10)
-  - [Thermodynamics & Heat Transfer (8)](#thermodynamics--heat-transfer-8)
-    - [Previous Year Questions (8)](#previous-year-questions-8)
+- [Thermodynamics & Heat Transfer (11)](#thermodynamics--heat-transfer-11)
+  - [Thermodynamics & Heat Transfer (9)](#thermodynamics--heat-transfer-9)
+    - [Previous Year Questions (9)](#previous-year-questions-9)
   - [Off-topic / Misplaced (2)](#off-topic--misplaced-2)
     - [Previous Year Questions (2)](#previous-year-questions-2)
+- [Engineering Mechanics & Strength of Materials (10)](#engineering-mechanics--strength-of-materials-10)
+  - [Previous Year Questions (10)](#previous-year-questions-10)
 - [Engineering Materials & Manufacturing (7)](#engineering-materials--manufacturing-7)
   - [Previous Year Questions (7)](#previous-year-questions-7)
 - [Machining & Workshop Practice (6)](#machining--workshop-practice-6)
@@ -22,6 +22,88 @@
 <!-- TOC END -->
 
 ---
+
+## Thermodynamics & Heat Transfer (11)
+
+### Thermodynamics & Heat Transfer (9)
+
+#### Previous Year Questions (9)
+
+1. **আপেক্ষিক তাপের একক কি ?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 46]]*
+   ক. \text{J/Kg}
+   খ. \text{Pa-5}
+   গ. \text{J/Kg-K}
+   ঘ. উপরের সবগুলি
+
+2. **একটি হিমায়ন চক্রের হিমায়ক কর্তৃক তাপ শোষিত হয়** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
+   (ক) কন্ডেন্সারে  
+   (খ) ইভাপোরেটরে  
+   (গ) কম্প্রেসরে  
+   (ঘ) থ্রোটল ভালবে
+
+3. **এক বায়ুমন্ডলীয় চাপ সমান-** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
+   (ক) ১৪.৭ কেজি/সে.মি  
+   (খ) ১ কেজি/মি.  
+   (গ) ১.০৩৩ কেজি/সে.মি  
+   (ঘ) ১.০৩৩ কেজি/মি
+
+4. **IC ইঞ্জিনের জ্বালানী দহন ঘটে-** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
+   (ক) সিলিন্ডারের বাইরে  
+   (খ) সিলিন্ডারের অভ্যন্তরে  
+   (গ) কোথাও দহন ঘটে না  
+   (ঘ) উপরের কোনটি নয়।
+
+5. **যে কোন মুহূর্তে বয়লারের পানির সঠিক লেভেল জানা যায় যে যন্ত্রের সাহায্যে সেটি হল-** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
+   (ক) ওয়াটার লেভেল ইন্ডিকেটর  
+   (খ) ফিড চেক ভালব  
+   (গ) ব্লো অফ-কক  
+   (ঘ) স্টপ ভালব
+
+6. **ডোমেস্টিক রেফ্রিজারেটরের কো-এফিসিয়েন্ট অফ পারফরমেন্স (COP) হলো-** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
+   (ক) ১.০ এর সমান  
+   (খ) ১.০ কম  
+   (গ) ১.০ এর বেশি  
+   (ঘ) ক, খ, গ এর যে কোন মান
+
+7. **কোনটি নন-পজিটিভ ডিসপ্লেসমেন্ট কম্প্রেসর** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
+   (ক) রেসিপ্রোকেটিং কম্প্রেসর  
+   (খ) সেন্ট্রিফিউগাল কম্প্রেসর  
+   (গ) এক্সিয়াল কম্প্রেসর  
+   (ঘ) খ ও গ উভয়টি সঠিক
+
+8. **থার্মোডাইনামিক্স এর প্রথম সূত্রটি কোন সমীকরণ দ্বারা প্রকাশ করা হয়।** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
+   (ক) W = JH  
+   (খ) H = JW  
+   (গ) W = J + H  
+   (ঘ) H = J + W
+
+9. **একটি গ্যাসের রুদ্ধতাপীয় প্রসারণ কোন সূত্র দ্বারা প্রকাশ করা হয়-** *[BPSC Senior Instructor (MEW) 2021 compact it 147 (ET: N/A)]*  
+   (a) \text{PV} = \text{constant}  
+   (b) \text{PV}^\gamma = \text{constant}  
+   (c) \text{PV}^\alpha = \text{constant}  
+   (d) \text{PV}^\circ = \text{constant}
+
+**আপেক্ষিক তাপের একক কি ?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 46]]*
+   ক. \\text\{J/Kg\}
+   খ. \\text\{Pa-5\}
+   গ. \\text\{J/Kg-K\}
+   ঘ. উপরের সবগুলি
+
+### Off-topic / Misplaced (2)
+
+#### Previous Year Questions (2)
+
+1. **'একুশ মানে মাথা নত না করা' এই প্রতিজ্ঞা কে করেছেন?** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 447]]*  
+   ক) আবুল ফজল  
+   খ) শেখর আহমদ  
+   গ) অর্থ অপুর্বর  
+   ঘ) সিরাজুল ইসলাম চৌধুরী
+
+2. **Which one is the first search engine? [ বিশ্বের প্রথম সার্চ ইঞ্জিন কোনটি? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 347]]*  
+   (a) Google  
+   (b) Archie  
+   (c) Alta vista  
+   (d) WAIS
 
 ## Engineering Mechanics & Strength of Materials (10)
 
@@ -87,82 +169,6 @@
    (গ) সর্বনিম্ন  
    (ঘ) সর্বনিম্ন অথবা সর্বোচ্চ
 
-## Thermodynamics & Heat Transfer (10)
-
-### Thermodynamics & Heat Transfer (8)
-
-#### Previous Year Questions (8)
-
-1. **একটি হিমায়ন চক্রের হিমায়ক কর্তৃক তাপ শোষিত হয়** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
-   (ক) কন্ডেন্সারে  
-   (খ) ইভাপোরেটরে  
-   (গ) কম্প্রেসরে  
-   (ঘ) থ্রোটল ভালবে
-
-2. **এক বায়ুমন্ডলীয় চাপ সমান-** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
-   (ক) ১৪.৭ কেজি/সে.মি  
-   (খ) ১ কেজি/মি.  
-   (গ) ১.০৩৩ কেজি/সে.মি  
-   (ঘ) ১.০৩৩ কেজি/মি
-
-3. **IC ইঞ্জিনের জ্বালানী দহন ঘটে-** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
-   (ক) সিলিন্ডারের বাইরে  
-   (খ) সিলিন্ডারের অভ্যন্তরে  
-   (গ) কোথাও দহন ঘটে না  
-   (ঘ) উপরের কোনটি নয়।
-
-4. **যে কোন মুহূর্তে বয়লারের পানির সঠিক লেভেল জানা যায় যে যন্ত্রের সাহায্যে সেটি হল-** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
-   (ক) ওয়াটার লেভেল ইন্ডিকেটর  
-   (খ) ফিড চেক ভালব  
-   (গ) ব্লো অফ-কক  
-   (ঘ) স্টপ ভালব
-
-5. **ডোমেস্টিক রেফ্রিজারেটরের কো-এফিসিয়েন্ট অফ পারফরমেন্স (COP) হলো-** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
-   (ক) ১.০ এর সমান  
-   (খ) ১.০ কম  
-   (গ) ১.০ এর বেশি  
-   (ঘ) ক, খ, গ এর যে কোন মান
-
-6. **কোনটি নন-পজিটিভ ডিসপ্লেসমেন্ট কম্প্রেসর** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
-   (ক) রেসিপ্রোকেটিং কম্প্রেসর  
-   (খ) সেন্ট্রিফিউগাল কম্প্রেসর  
-   (গ) এক্সিয়াল কম্প্রেসর  
-   (ঘ) খ ও গ উভয়টি সঠিক
-
-7. **থার্মোডাইনামিক্স এর প্রথম সূত্রটি কোন সমীকরণ দ্বারা প্রকাশ করা হয়।** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
-   (ক) W = JH  
-   (খ) H = JW  
-   (গ) W = J + H  
-   (ঘ) H = J + W
-
-8. **একটি গ্যাসের রুদ্ধতাপীয় প্রসারণ কোন সূত্র দ্বারা প্রকাশ করা হয়-** *[BPSC Senior Instructor (MEW) 2021 compact it 147 (ET: N/A)]*  
-   (a) \text{PV} = \text{constant}  
-   (b) \text{PV}^\gamma = \text{constant}  
-   (c) \text{PV}^\alpha = \text{constant}  
-   (d) \text{PV}^\circ = \text{constant}
-
-**আপেক্ষিক তাপের একক কি ?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 46]]*
-   ক. \\text\{J/Kg\}
-   খ. \\text\{Pa-5\}
-   গ. \\text\{J/Kg-K\}
-   ঘ. উপরের সবগুলি
-
-### Off-topic / Misplaced (2)
-
-#### Previous Year Questions (2)
-
-1. **'একুশ মানে মাথা নত না করা' এই প্রতিজ্ঞা কে করেছেন?** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 447]]*  
-   ক) আবুল ফজল  
-   খ) শেখর আহমদ  
-   গ) অর্থ অপুর্বর  
-   ঘ) সিরাজুল ইসলাম চৌধুরী
-
-2. **Which one is the first search engine? [ বিশ্বের প্রথম সার্চ ইঞ্জিন কোনটি? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 347]]*  
-   (a) Google  
-   (b) Archie  
-   (c) Alta vista  
-   (d) WAIS
-
 ## Engineering Materials & Manufacturing (7)
 
 ### Previous Year Questions (7)
@@ -197,7 +203,7 @@
    (গ) Resin  
    (ঘ) Soft Plastic
 
-6. **কান ধাতুর Duetility সর্বোচ্চ?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
+6. **কোন ধাতুর Ductility সর্বোচ্চ?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
    (ক) Mild steel  
    (খ) Copper  
    (গ) Zinc  
@@ -213,7 +219,7 @@
 
 ### Previous Year Questions (6)
 
-1. **ডিলিং মেসিন কর্তৃক কোন অপারেশন সম্পন্ন করা হয়-** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
+1. **ড্রিলিং মেশিন কর্তৃক কোন অপারেশন সম্পন্ন করা হয়-** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
    (ক) Spot facing  
    (খ) Reaming  
    (গ) Boring  
@@ -275,7 +281,7 @@
 
 ### Previous Year Questions (1)
 
-1. **কোন Technical drawing এর ক্ষেত্রে উর্ধ্বরিহম এ দৈর্ঘ্য ও বস্তুর প্রকৃত দৈর্ঘ্যের অনুপাতকে বলে-** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
+1. **কোন Technical drawing এর ক্ষেত্রে অঙ্কিত দৈর্ঘ্য ও বস্তুর প্রকৃত দৈর্ঘ্যের অনুপাতকে বলে-** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
    (ক) Representative fraction  
    (খ) Scale  
    (গ) Dimension ratio  

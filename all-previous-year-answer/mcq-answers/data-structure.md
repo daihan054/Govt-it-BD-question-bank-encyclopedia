@@ -128,16 +128,7 @@
    answer: For height h, maximum nodes = 2^(h+1) - 1 and minimum nodes = h + 1  
    explanation: A perfect tree fills every level, while the minimum case is a single chain with one node per level.
 
-12. **Access time of the symbolic table will be logarithmic if it is implemented by-** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 28 (ET: BIBM)]*  
-   (a) Linear list  
-   (b) Search tree  
-   (c) Hash table  
-   (d) Self organization list
-
-   answer: b — Search tree  
-   explanation: A balanced search tree halves the search space at each level, giving O(log n) access; a linear list is O(n) and a hash table is O(1).
-
-13. **In a complete k-ary tree, every internal node has exactly k children. The number of leaves in such a tree with n internal nodes is-** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 26 (ET: BIBM)]*  
+12. **In a complete k-ary tree, every internal node has exactly k children. The number of leaves in such a tree with n internal nodes is-** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 26 (ET: BIBM)]*  
    (a) (n-1)k+1  
    (b) nk  
    (c) n(k-1)  
@@ -145,6 +136,15 @@
 
    answer: d — n(k-1)+1  
    explanation: The n internal nodes have nk children in total, and n of those are themselves internal, so the leaves number nk - n + 1 = n(k-1)+1.
+
+13. **Access time of the symbolic table will be logarithmic if it is implemented by-** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 28 (ET: BIBM)]*  
+   (a) Linear list  
+   (b) Search tree  
+   (c) Hash table  
+   (d) Self organization list
+
+   answer: b — Search tree  
+   explanation: A balanced search tree halves the search space at each level, giving O(log n) access; a linear list is O(n) and a hash table is O(1).
 
 14. **Which data structure is suitable to represent hierarchical relationship between elements?** *[NPCBL Executive Trainee (Software) 2023 compact it 39 (ET: N/A)]*  
    a) Stack  
@@ -898,31 +898,7 @@
    answer: c — 4, 5  
    explanation: A queue removes from the front: the first pop takes 1 and the second takes 2, leaving 4 and 5.
 
-23. **LIFO data structure কোনটি ?** *[BPSC Assistant Network Engineer 2019 nipu bhai mcq 106], [BPSC Assistant Network Engineer 2019 nipu bhai mcq 123], [BPSC Assistant Programmer 2020 nipu bhai mcq 123]*  
-   (a) Queue  
-   (b) Stack  
-   (c) File  
-   (d) কোনটি নয়
-
-   answer: b — Stack
-
-24. **নিচের কোনটি valid postfix expression?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 107]*  
-   (a) a\*b(c + d)  
-   (b) abc\*+de-+  
-   (c) +ab  
-   (d) a+b-c
-
-   answer: b — abc\*+de-+
-
-25. **নিচের কোনটি valid postfix expression?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 123]*  
-   (a) a\*b(c+(d)  
-   (b) abc\*+de-+  
-   (c) +ab  
-   (d) a+b-c
-
-   answer: b — abc\*+de-+
-
-26. **Suppose you want to insert n elements into an empty linked list while maintaining the sorted order. What is the worst-case time complexity?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 184 (ET: N/A)]*  
+23. **Suppose you want to insert n elements into an empty linked list while maintaining the sorted order. What is the worst-case time complexity?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 184 (ET: N/A)]*  
    a) \theta(n)  
    b) \theta(n \log n)  
    c) \theta(1)  
@@ -930,6 +906,30 @@
 
    answer: d — θ(n²)  
    explanation: Each new element may have to be compared past every element already in the list, giving 1+2+...+n comparisons.
+
+24. **LIFO data structure কোনটি ?** *[BPSC Assistant Network Engineer 2019 nipu bhai mcq 106], [BPSC Assistant Network Engineer 2019 nipu bhai mcq 123], [BPSC Assistant Programmer 2020 nipu bhai mcq 123]*  
+   (a) Queue  
+   (b) Stack  
+   (c) File  
+   (d) কোনটি নয়
+
+   answer: b — Stack
+
+25. **নিচের কোনটি valid postfix expression?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 107]*  
+   (a) a\*b(c + d)  
+   (b) abc\*+de-+  
+   (c) +ab  
+   (d) a+b-c
+
+   answer: b — abc\*+de-+
+
+26. **নিচের কোনটি valid postfix expression?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 123]*  
+   (a) a\*b(c+(d)  
+   (b) abc\*+de-+  
+   (c) +ab  
+   (d) a+b-c
+
+   answer: b — abc\*+de-+
 
 27. **The term push and pop are related to the-** *[Probashi Kallyan Bank Programmer: 2019 compact it 212 (ET: AUST)]*  
    A) array  

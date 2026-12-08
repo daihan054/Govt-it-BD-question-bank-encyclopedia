@@ -1,9 +1,9 @@
 <!-- TOC START -->
-**Table of Contents** — 6 subtopics · 617 questions
+**Table of Contents** — 6 subtopics · 622 questions
 
-- [Everyday Science (202)](#everyday-science-202)
-  - [Everyday Science (Physics, Chemistry, Biology & Astronomy) (84)](#everyday-science-physics-chemistry-biology--astronomy-84)
-    - [Previous Year Questions (84)](#previous-year-questions-84)
+- [Everyday Science (207)](#everyday-science-207)
+  - [Everyday Science (Physics, Chemistry, Biology & Astronomy) (89)](#everyday-science-physics-chemistry-biology--astronomy-89)
+    - [Previous Year Questions (89)](#previous-year-questions-89)
   - [Off-topic / Misplaced — Computer Science & IT Questions (72)](#off-topic--misplaced--computer-science--it-questions-72)
     - [Previous Year Questions (72)](#previous-year-questions-72)
   - [Off-topic / Misplaced — Bangla Language & Literature (14)](#off-topic--misplaced--bangla-language--literature-14)
@@ -35,11 +35,11 @@
 
 ---
 
-## Everyday Science (202)
+## Everyday Science (207)
 
-### Everyday Science (Physics, Chemistry, Biology & Astronomy) (84)
+### Everyday Science (Physics, Chemistry, Biology & Astronomy) (89)
 
-#### Previous Year Questions (84)
+#### Previous Year Questions (89)
 
 1. **কোন গ্রহকে লাল গ্রহ বলা হয়?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) মঙ্গল  
@@ -381,177 +381,7 @@
    answer: ঘ — রেডিও ওয়েভ  
    explanation: তড়িৎচুম্বকীয় বর্ণালিতে রেডিও তরঙ্গের তরঙ্গদৈর্ঘ্য সবচেয়ে বড়, মাইক্রোওয়েভ তার পরে (ছাপা উত্তরে ক দেওয়া আছে)। 
 
-38. **স্থিতি শক্তি আছে কোন পদার্থের?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
-   (ক) তরল  
-   (খ) বায়বীয়  
-   (গ) অষ্ট্রীয়  
-   (ঘ) কঠিন  
-   **উত্তর: ঘ**
-
-   answer: ঘ — কঠিন  
-   explanation: কঠিন পদার্থের অণুগুলো নির্দিষ্ট অবস্থানে আবদ্ধ থাকায় এতে স্থিতিশক্তি সবচেয়ে বেশি।
-
-39. **নীচের কোনটি মৃদু তড়িৎ বিশ্লেষ্য?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
-   (ক) \text{NaCl}  
-   (খ) \text{H}_2\text{O}  
-   (গ) \text{CaSO}_4  
-   (ঘ) \text{H}_2\text{SO}_4  
-   **উত্তর: খ**
-
-   answer: খ — H₂O  
-   explanation: পানি সামান্য মাত্রায় বিয়োজিত হয় বলে মৃদু তড়িৎবিশ্লেষ্য; NaCl ও H₂SO₄ তীব্র তড়িৎবিশ্লেষ্য (ছাপা উত্তরে ক দেওয়া আছে)। 
-
-40. **২২ ক্যারেট স্বর্ণে কতভাগ স্বর্ণ থাকে?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
-   (ক) 100%  
-   (খ) 95.37%  
-   (গ) 91.67%  
-   (ঘ) 75%  
-   **উত্তর: গ**
-
-   answer: গ — 91.67%  
-   explanation: ২২ ক্যারেট মানে ২২/২৪ ভাগ খাঁটি সোনা, অর্থাৎ ৯১.৬৭%।
-
-41. **\text{H}_2\text{SO}_4-এ সালফারের জারণ সংখ্যা কত?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
-   (ক) +2  
-   (খ) +4  
-   (গ) +6  
-   (ঘ) 0  
-   **উত্তর: গ**
-
-   answer: গ — +6  
-   explanation: H₂SO₄-এ ২(+১) + x + ৪(-২) = ০, তাই x = +৬।
-
-42. **কোনটি শব্দের তীব্রতা লেভেল পরিমাপের একক?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
-   (ক) হার্টজ  
-   (খ) ডেসিবেল  
-   (গ) প্যাসকেল  
-   (ঘ) টেসলা  
-   **উত্তর: খ**
-
-   answer: খ — ডেসিবেল  
-   explanation: শব্দের তীব্রতা লেভেল লগারিদমিক স্কেলে ডেসিবেলে মাপা হয়; হার্টজ কম্পাঙ্কের একক।
-
-43. **ক্রোমোসমের গঠন কি?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
-   (ক) DNA  
-   (খ) প্রোটিন  
-   (গ) RAN  
-   (ঘ) DNA এবং প্রোটিন  
-   **উত্তর: ঘ**
-
-   answer: ঘ — DNA এবং প্রোটিন  
-   explanation: ক্রোমোজোম গঠিত হয় DNA ও হিস্টোন প্রোটিন মিলে তৈরি ক্রোমাটিন দিয়ে।
-
-44. **Knot কিসের একক?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
-   (ক) গতিবেগ  
-   (খ) দূরত্ব  
-   (গ) গভীর  
-   (ঘ) ত্বরণ  
-   **উত্তর: ক**
-
-   answer: ক — গতিবেগ  
-   explanation: নট হলো নৌ ও বিমান চলাচলে ব্যবহৃত গতির একক — ঘণ্টায় এক নটিক্যাল মাইল।
-
-45. **পরম শূন্য তাপমাত্রায় অর্ধপরিবাহী কিসের মত আচরণ করে?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
-   (ক) পরিবাহী  
-   (খ) অপরিবাহী  
-   (গ) অর্ধপরিবাহী  
-   (ঘ) কোনটিই নয়  
-   **উত্তর: খ**
-
-   answer: খ — অপরিবাহী  
-   explanation: পরম শূন্য তাপমাত্রায় কোনো ইলেকট্রন পরিবহন ব্যান্ডে যেতে পারে না, তাই অর্ধপরিবাহী অন্তরকের মতো আচরণ করে (ছাপা উত্তরে গ দেওয়া আছে)। 
-
-46. **রক্ত কোষের ক্যান্সারকে কি বলে?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
-   (ক) লিওকেমিয়া  
-   (খ) এনিমিয়া  
-   (গ) Blood Clotting  
-   (ঘ) অ্যানজিনা  
-   **উত্তর: ক**
-
-   answer: ক — লিউকেমিয়া  
-   explanation: শ্বেত রক্তকণিকার অনিয়ন্ত্রিত বৃদ্ধিজনিত রক্তের ক্যান্সারকে লিউকেমিয়া বলে।
-
-47. **কোন কারণে শব্দের প্রতিধ্বনি সৃষ্টি হয়?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
-   (ক) প্রতিফলন  
-   (খ) প্রতিসরণ  
-   (গ) উপরিপাতন  
-   (ঘ) সমপাতন  
-   **উত্তর: ক**
-
-   answer: ক — প্রতিফলন  
-   explanation: শব্দ কোনো তলে বাধা পেয়ে ফিরে এলে প্রতিধ্বনি হয়, যা শব্দের প্রতিফলনের ফল।
-
-48. **সমতল দর্পণ ব্যবহৃত হয় কোন যন্ত্র তৈরিতে?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
-   (ক) পেরিস্কোপ  
-   (খ) টেলিস্কোপ  
-   (গ) ক্যামেরা  
-   (ঘ) মাইক্রোস্কোপ  
-   **উত্তর: ক**
-
-   answer: ক — পেরিস্কোপ  
-   explanation: পেরিস্কোপে দুটি সমতল দর্পণ ৪৫° কোণে বসিয়ে আলোকরশ্মিকে বাঁকিয়ে দেখা হয়।
-
-49. **ব্রোঞ্জ কোন দুটি ধাতুর সংকর?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
-   (ক) অ্যালুমিনিয়াম ও টিন  
-   (খ) কপার ও টিন  
-   (গ) কপার ও গোল্ড  
-   (ঘ) কপার ও সিলভার  
-   **উত্তর: খ**
-
-   answer: খ — কপার ও টিন  
-   explanation: ব্রোঞ্জ তামা ও টিনের সংকর ধাতু; তামা ও দস্তার সংকর হলো পিতল।
-
-50. **কোনটি পদার্থের জড়তা পরিমাপকের একক?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
-   (ক) ভর  
-   (খ) গতিবেগ  
-   (গ) তাপমাত্রা  
-   (ঘ) কৌনিকবেগ  
-   **উত্তর: ক**
-
-   answer: ক — ভর  
-   explanation: জড়তা মানে গতির পরিবর্তনে বাধা দেওয়ার প্রবণতা, আর ভরই তার পরিমাপ।
-
-51. **১ লিটার বিশুদ্ধ পানিতে H এর পরিমাণ কত?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
-   (ক) 10^{-7}\text{ মোল}  
-   (খ) 10^7\text{ মোল}  
-   (গ) 10^{-6}\text{ মোল}  
-   (ঘ) 10^{-5}\text{ মোল}  
-   **উত্তর: ক**
-
-   answer: ক — 10⁻⁷ মোল  
-   explanation: বিশুদ্ধ পানির pH ৭, অর্থাৎ [H⁺] = 10⁻⁷ মোল/লিটার।
-
-52. **কোনটি ক্ষার?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
-   (ক) \text{NH}_3  
-   (খ) \text{Na}_2\text{SO}_4  
-   (গ) \text{NaCl}  
-   (ঘ) \text{HNO}_3  
-   **উত্তর: ক**
-
-   answer: ক — NH₃
-   explanation: অ্যামোনিয়া জলীয় দ্রবণে ক্ষারীয় ধর্ম প্রদর্শন করে।
-
-53. **ব্লিচিং পাউডারের সংকেত কোনটি?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
-   (ক) \text{Ca(OCl)Cl}  
-   (খ) \text{C}_6\text{H}_6\text{O}  
-   (গ) \text{CaCO}_3  
-   (ঘ) \text{HCl}  
-   **উত্তর: ক**
-
-   answer: ক — Ca(OCl)Cl  
-   explanation: ব্লিচিং পাউডার হলো ক্যালসিয়াম অক্সিক্লোরাইড, সংকেত Ca(OCl)Cl।
-
-54. **কোন আলোতে সালোক সংশ্লেষণ ভালো হয় না?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
-   (ক) লাল  
-   (খ) নীল  
-   (গ) কমলা  
-   (ঘ) হলুদ  
-   **উত্তর: ঘ**
-
-   answer: ঘ — হলুদ  
-   explanation: ক্লোরোফিল লাল ও নীল আলো সবচেয়ে বেশি শোষণ করে, আর হলুদ-সবুজ আলো প্রায় প্রতিফলিত করে বলে সালোকসংশ্লেষণ কম হয়।
-
-55. **শুষ্ক বাতাসের তুলনায় আর্দ্র বাতাসের ঘনত্ব :** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
+38. **শুষ্ক বাতাসের তুলনায় আর্দ্র বাতাসের ঘনত্ব :** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
    (ক) বেশি  
    (খ) কম  
    (গ) সমান  
@@ -561,7 +391,227 @@
    answer: খ — কম  
    explanation: আর্দ্র বাতাসের ঘনত্ব শুষ্ক বাতাসের চেয়ে কম হয়, কারণ জলীয় বাষ্প নাইট্রোজেন-অক্সিজেনের চেয়ে হালকা। 
 
-56. **সূর্যের আলো পৃথিবীতে আসতে সময় লাগে প্রায়—** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
+39. **স্থিতি শক্তি আছে কোন পদার্থের?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
+   (ক) তরল  
+   (খ) বায়বীয়  
+   (গ) অষ্ট্রীয়  
+   (ঘ) কঠিন  
+   **উত্তর: ঘ**
+
+   answer: ঘ — কঠিন  
+   explanation: কঠিন পদার্থের অণুগুলো নির্দিষ্ট অবস্থানে আবদ্ধ থাকায় এতে স্থিতিশক্তি সবচেয়ে বেশি।
+
+40. **নীচের কোনটি মৃদু তড়িৎ বিশ্লেষ্য?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
+   (ক) \text{NaCl}  
+   (খ) \text{H}_2\text{O}  
+   (গ) \text{CaSO}_4  
+   (ঘ) \text{H}_2\text{SO}_4  
+   **উত্তর: খ**
+
+   answer: খ — H₂O  
+   explanation: পানি সামান্য মাত্রায় বিয়োজিত হয় বলে মৃদু তড়িৎবিশ্লেষ্য; NaCl ও H₂SO₄ তীব্র তড়িৎবিশ্লেষ্য (ছাপা উত্তরে ক দেওয়া আছে)। 
+
+41. **২২ ক্যারেট স্বর্ণে কতভাগ স্বর্ণ থাকে?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
+   (ক) 100%  
+   (খ) 95.37%  
+   (গ) 91.67%  
+   (ঘ) 75%  
+   **উত্তর: গ**
+
+   answer: গ — 91.67%  
+   explanation: ২২ ক্যারেট মানে ২২/২৪ ভাগ খাঁটি সোনা, অর্থাৎ ৯১.৬৭%।
+
+42. **\text{H}_2\text{SO}_4-এ সালফারের জারণ সংখ্যা কত?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
+   (ক) +2  
+   (খ) +4  
+   (গ) +6  
+   (ঘ) 0  
+   **উত্তর: গ**
+
+   answer: গ — +6  
+   explanation: H₂SO₄-এ ২(+১) + x + ৪(-২) = ০, তাই x = +৬।
+
+43. **কোনটি শব্দের তীব্রতা লেভেল পরিমাপের একক?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
+   (ক) হার্টজ  
+   (খ) ডেসিবেল  
+   (গ) প্যাসকেল  
+   (ঘ) টেসলা  
+   **উত্তর: খ**
+
+   answer: খ — ডেসিবেল  
+   explanation: শব্দের তীব্রতা লেভেল লগারিদমিক স্কেলে ডেসিবেলে মাপা হয়; হার্টজ কম্পাঙ্কের একক।
+
+44. **ক্রোমোসমের গঠন কি?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
+   (ক) DNA  
+   (খ) প্রোটিন  
+   (গ) RAN  
+   (ঘ) DNA এবং প্রোটিন  
+   **উত্তর: ঘ**
+
+   answer: ঘ — DNA এবং প্রোটিন  
+   explanation: ক্রোমোজোম গঠিত হয় DNA ও হিস্টোন প্রোটিন মিলে তৈরি ক্রোমাটিন দিয়ে।
+
+45. **Knot কিসের একক?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
+   (ক) গতিবেগ  
+   (খ) দূরত্ব  
+   (গ) গভীর  
+   (ঘ) ত্বরণ  
+   **উত্তর: ক**
+
+   answer: ক — গতিবেগ  
+   explanation: নট হলো নৌ ও বিমান চলাচলে ব্যবহৃত গতির একক — ঘণ্টায় এক নটিক্যাল মাইল।
+
+46. **পরম শূন্য তাপমাত্রায় অর্ধপরিবাহী কিসের মত আচরণ করে?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
+   (ক) পরিবাহী  
+   (খ) অপরিবাহী  
+   (গ) অর্ধপরিবাহী  
+   (ঘ) কোনটিই নয়  
+   **উত্তর: খ**
+
+   answer: খ — অপরিবাহী  
+   explanation: পরম শূন্য তাপমাত্রায় কোনো ইলেকট্রন পরিবহন ব্যান্ডে যেতে পারে না, তাই অর্ধপরিবাহী অন্তরকের মতো আচরণ করে (ছাপা উত্তরে গ দেওয়া আছে)। 
+
+47. **রক্ত কোষের ক্যান্সারকে কি বলে?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
+   (ক) লিওকেমিয়া  
+   (খ) এনিমিয়া  
+   (গ) Blood Clotting  
+   (ঘ) অ্যানজিনা  
+   **উত্তর: ক**
+
+   answer: ক — লিউকেমিয়া  
+   explanation: শ্বেত রক্তকণিকার অনিয়ন্ত্রিত বৃদ্ধিজনিত রক্তের ক্যান্সারকে লিউকেমিয়া বলে।
+
+48. **কোন কারণে শব্দের প্রতিধ্বনি সৃষ্টি হয়?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
+   (ক) প্রতিফলন  
+   (খ) প্রতিসরণ  
+   (গ) উপরিপাতন  
+   (ঘ) সমপাতন  
+   **উত্তর: ক**
+
+   answer: ক — প্রতিফলন  
+   explanation: শব্দ কোনো তলে বাধা পেয়ে ফিরে এলে প্রতিধ্বনি হয়, যা শব্দের প্রতিফলনের ফল।
+
+49. **সমতল দর্পণ ব্যবহৃত হয় কোন যন্ত্র তৈরিতে?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
+   (ক) পেরিস্কোপ  
+   (খ) টেলিস্কোপ  
+   (গ) ক্যামেরা  
+   (ঘ) মাইক্রোস্কোপ  
+   **উত্তর: ক**
+
+   answer: ক — পেরিস্কোপ  
+   explanation: পেরিস্কোপে দুটি সমতল দর্পণ ৪৫° কোণে বসিয়ে আলোকরশ্মিকে বাঁকিয়ে দেখা হয়।
+
+50. **ব্রোঞ্জ কোন দুটি ধাতুর সংকর?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
+   (ক) অ্যালুমিনিয়াম ও টিন  
+   (খ) কপার ও টিন  
+   (গ) কপার ও গোল্ড  
+   (ঘ) কপার ও সিলভার  
+   **উত্তর: খ**
+
+   answer: খ — কপার ও টিন  
+   explanation: ব্রোঞ্জ তামা ও টিনের সংকর ধাতু; তামা ও দস্তার সংকর হলো পিতল।
+
+51. **কোনটি পদার্থের জড়তা পরিমাপকের একক?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
+   (ক) ভর  
+   (খ) গতিবেগ  
+   (গ) তাপমাত্রা  
+   (ঘ) কৌনিকবেগ  
+   **উত্তর: ক**
+
+   answer: ক — ভর  
+   explanation: জড়তা মানে গতির পরিবর্তনে বাধা দেওয়ার প্রবণতা, আর ভরই তার পরিমাপ।
+
+52. **১ লিটার বিশুদ্ধ পানিতে H এর পরিমাণ কত?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
+   (ক) 10^{-7}\text{ মোল}  
+   (খ) 10^7\text{ মোল}  
+   (গ) 10^{-6}\text{ মোল}  
+   (ঘ) 10^{-5}\text{ মোল}  
+   **উত্তর: ক**
+
+   answer: ক — 10⁻⁷ মোল  
+   explanation: বিশুদ্ধ পানির pH ৭, অর্থাৎ [H⁺] = 10⁻⁷ মোল/লিটার।
+
+53. **কোনটি ক্ষার?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
+   (ক) \text{NH}_3  
+   (খ) \text{Na}_2\text{SO}_4  
+   (গ) \text{NaCl}  
+   (ঘ) \text{HNO}_3  
+   **উত্তর: ক**
+
+   answer: ক — NH₃
+   explanation: অ্যামোনিয়া জলীয় দ্রবণে ক্ষারীয় ধর্ম প্রদর্শন করে।
+
+54. **কোন গ্যাসের ব্যাপন হার বেশি?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*
+   (ক) \text{N}_2
+   (খ) \text{O}_2
+   (গ) \text{CO}_2
+   (ঘ) \text{H}_2
+   **উত্তর: ঘ**
+
+   answer: ঘ — H₂
+   explanation: গ্রাহামের সূত্র অনুযায়ী গ্যাসের ব্যাপন হার তার ঘনত্বের বর্গমূলের ব্যস্তানুপাতিক। হাইড্রোজেন সবচেয়ে হালকা গ্যাস, তাই এর ব্যাপন হার সবচেয়ে বেশি।
+
+55. **কোনটি ভেক্টর রাশি?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*
+   (ক) চাপ
+   (খ) ভরবেগ
+   (গ) কাজ
+   (ঘ) বল
+   **উত্তর: খ**
+
+   answer: খ — ভরবেগ
+   explanation: ভরবেগের মান ও দিক দুটোই আছে, তাই এটি ভেক্টর রাশি। চাপ ও কাজ স্কেলার রাশি।
+
+56. **কোন পদার্থের আপেক্ষিক তাপ সর্বাধিক?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*
+   (ক) বায়ু
+   (খ) পানি
+   (গ) লোহা
+   (ঘ) তামা
+   **উত্তর: খ**
+
+   answer: খ — পানি
+   explanation: পানির আপেক্ষিক তাপ প্রায় 4200 J kg⁻¹ K⁻¹, যা বায়ু, লোহা ও তামার চেয়ে অনেক বেশি।
+
+57. **প্রকৃতিতে প্রাপ্ত হাইড্রোজেনের আইসোটোপ কয়টি?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*
+   (ক) ২টি
+   (খ) ৩টি
+   (গ) ৪টি
+   (ঘ) ৫টি
+   **উত্তর: খ**
+
+   answer: খ — ৩টি
+   explanation: হাইড্রোজেনের তিনটি আইসোটোপ: প্রোটিয়াম, ডিউটেরিয়াম ও ট্রিটিয়াম।
+
+58. **কত তাপমাত্রায় পানির ঘনত্ব বেশি?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*
+   (ক) 10^\circ\text{C}
+   (খ) 4^\circ\text{C}
+   (গ) 85^\circ\text{C}
+   (ঘ) 100^\circ\text{C}
+   **উত্তর: খ**
+
+   answer: খ — 4°C
+   explanation: 4°C তাপমাত্রায় পানির ঘনত্ব সর্বাধিক (প্রায় 1000 kg/m³)।
+
+59. **ব্লিচিং পাউডারের সংকেত কোনটি?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
+   (ক) \text{Ca(OCl)Cl}  
+   (খ) \text{C}_6\text{H}_6\text{O}  
+   (গ) \text{CaCO}_3  
+   (ঘ) \text{HCl}  
+   **উত্তর: ক**
+
+   answer: ক — Ca(OCl)Cl  
+   explanation: ব্লিচিং পাউডার হলো ক্যালসিয়াম অক্সিক্লোরাইড, সংকেত Ca(OCl)Cl।
+
+60. **কোন আলোতে সালোক সংশ্লেষণ ভালো হয় না?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
+   (ক) লাল  
+   (খ) নীল  
+   (গ) কমলা  
+   (ঘ) হলুদ  
+   **উত্তর: ঘ**
+
+   answer: ঘ — হলুদ  
+   explanation: ক্লোরোফিল লাল ও নীল আলো সবচেয়ে বেশি শোষণ করে, আর হলুদ-সবুজ আলো প্রায় প্রতিফলিত করে বলে সালোকসংশ্লেষণ কম হয়।
+
+61. **সূর্যের আলো পৃথিবীতে আসতে সময় লাগে প্রায়—** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
    (ক) ১০ মিনিট  
    (খ) ৮ মিনিট  
    (গ) ১২ মিনিট  
@@ -570,7 +620,7 @@
    answer: খ — ৮ মিনিট  
    explanation: সূর্য থেকে পৃথিবীর দূরত্ব প্রায় ১৫ কোটি কিমি, আলোর বেগে যেতে সময় লাগে প্রায় ৮ মিনিট ২০ সেকেন্ড।
 
-57. **প্রকৃতিতে সবচেয়ে শক্ত পদার্থ কোনটি?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*  
+62. **প্রকৃতিতে সবচেয়ে শক্ত পদার্থ কোনটি?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*  
    (ক) পিতল  
    (খ) ইস্পাত  
    (গ) গ্রানাইট  
@@ -579,7 +629,7 @@
    answer: ঘ — হীরা  
    explanation: হীরার প্রতিটি কার্বন পরমাণু চারটি সমযোজী বন্ধনে আবদ্ধ, তাই মোহস স্কেলে এর কাঠিন্য ১০।
 
-58. **সূর্য গ্রহণের সময় কোনটি হয়?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
+63. **সূর্য গ্রহণের সময় কোনটি হয়?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
    a) পৃথিবী সূর্য ও চাঁদের মাঝে থাকে  
    b) পূর্ণিমা তিথি  
    c) চাঁদ পৃথিবী ও সূর্যের মাঝে থাকে  
@@ -588,7 +638,7 @@
    answer: c — চাঁদ পৃথিবী ও সূর্যের মাঝে থাকে  
    explanation: সূর্যগ্রহণে চাঁদ সূর্য ও পৃথিবীর মাঝখানে এসে সূর্যের আলো আটকে দেয়, আর তা ঘটে অমাবস্যায়।
 
-59. **ইদানিং সুপার ফুড বলে পরিচিত খাদ্য কি বৈশিষ্ট্য বহন করে?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
+64. **ইদানিং সুপার ফুড বলে পরিচিত খাদ্য কি বৈশিষ্ট্য বহন করে?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
    a) অনিদ্রা দূর করে  
    b) মানসিক চাপ দূর করে  
    c) উচ্চ রক্তচাপ নিয়ন্ত্রণ করে  
@@ -597,7 +647,7 @@
    answer: d — এটি একটি প্রাকৃতিক প্রতিবিধান  
    explanation: সুপারফুড হলো প্রাকৃতিক খাদ্য যাতে পুষ্টি ও অ্যান্টিঅক্সিডেন্টের ঘনত্ব অস্বাভাবিক বেশি।
 
-60. **পৃথিবী পৃষ্ঠের গড় তাপমাত্রা কত ডিগ্রী সেলসিয়াস?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
+65. **পৃথিবী পৃষ্ঠের গড় তাপমাত্রা কত ডিগ্রী সেলসিয়াস?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
    a) ১৪  
    b) ২৪  
    c) ১৮  
@@ -606,7 +656,7 @@
    answer: d — ১৫  
    explanation: পৃথিবীপৃষ্ঠের গড় তাপমাত্রা প্রায় ১৪-১৫ ডিগ্রি সেলসিয়াস।
 
-61. **গ্রিন হাউজ ইফেক্টের পরিপ্রেক্ষিতে বাংলাদেশের সবচেয়ে গুরুতর প্রত্যক্ষ ক্ষতি কী হবে?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
+66. **গ্রিন হাউজ ইফেক্টের পরিপ্রেক্ষিতে বাংলাদেশের সবচেয়ে গুরুতর প্রত্যক্ষ ক্ষতি কী হবে?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
    (ক) বৃষ্টিপাত কমে যাবে  
    (খ) সাইক্লোনের প্রবণতা বাড়বে  
    (গ) উত্তাপ অনেক বেড়ে যাবে  
@@ -615,7 +665,7 @@
    answer: ঘ — নিম্নভূমি নিমজ্জিত হবে  
    explanation: বাংলাদেশ নিচু ব-দ্বীপ, তাই সমুদ্রপৃষ্ঠের উচ্চতা বাড়লে উপকূলীয় বিশাল এলাকা তলিয়ে যাবে।
 
-62. **আল্ট্রাভায়োলেট রশ্মি নিম্নের কোন রোগ সৃষ্টি করে?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
+67. **আল্ট্রাভায়োলেট রশ্মি নিম্নের কোন রোগ সৃষ্টি করে?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
    (ক) এইডস  
    (খ) ব্রেন ক্যান্সার  
    (গ) ব্লাড ক্যান্সার  
@@ -624,7 +674,7 @@
    answer: ঘ — চর্ম ক্যান্সার  
    explanation: অতিবেগুনি রশ্মি ত্বকের কোষের DNA নষ্ট করে, যা থেকে ত্বকের ক্যান্সার হয়।
 
-63. **কোন পাখিকে 'অন্যপুষ্ট' বলা হয়?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
+68. **কোন পাখিকে 'অন্যপুষ্ট' বলা হয়?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
    (ক) কাক  
    (খ) কোকিল  
    (গ) কবুতর  
@@ -633,7 +683,7 @@
    answer: খ — কোকিল  
    explanation: কোকিল নিজে বাসা বাঁধে না, কাকের বাসায় ডিম পাড়ে ও কাক তার ছানা পালন করে, তাই একে অন্যপুষ্ট বলে।
 
-64. **কোলাজেন কী?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
+69. **কোলাজেন কী?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
    (ক) একটি কার্বোহাইড্রেট  
    (খ) একটি প্রোটিন  
    (গ) একটি লিপিড  
@@ -642,7 +692,7 @@
    answer: খ — একটি প্রোটিন  
    explanation: কোলাজেন হলো তন্তুময় গঠনগত প্রোটিন, যা ত্বক, হাড় ও যোজক কলার প্রধান উপাদান।
 
-65. **তেজস্ক্রিয়তার একক কি?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*  
+70. **তেজস্ক্রিয়তার একক কি?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*  
    (ক) রন্টজেন  
    (খ) কুরি  
    (গ) হেনরি  
@@ -652,17 +702,17 @@
    answer: খ — কুরি  
    explanation: তেজস্ক্রিয়তার পুরোনো একক কুরি, আর SI একক বেকেরেল।
 
-66. **নিউক্লিয়ার রিয়েক্টর ব্যবহৃত কন্ট্রোল রড কি দিয়ে তৈরি? ক্যাডমিয়াম** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*
+71. **নিউক্লিয়ার রিয়েক্টর ব্যবহৃত কন্ট্রোল রড কি দিয়ে তৈরি? ক্যাডমিয়াম** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*
 
    answer: ক্যাডমিয়াম  
    explanation: ক্যাডমিয়াম নিউট্রন শোষণ করে, তাই কন্ট্রোল রড ঢুকিয়ে-বের করে চেইন বিক্রিয়ার হার নিয়ন্ত্রণ করা হয়।
 
-67. **পূর্ণ অভ্যন্তরীণ প্রতিফলন ঘটে যখন আলো-** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*
+72. **পূর্ণ অভ্যন্তরীণ প্রতিফলন ঘটে যখন আলো-** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*
 
    answer: ঘন মাধ্যম থেকে লঘু মাধ্যমে যায় এবং আপতন কোণ ক্রান্তি কোণের চেয়ে বড় হয়  
    explanation: এই দুই শর্ত একসঙ্গে পূরণ হলে আলো আর প্রতিসৃত হয় না, পুরোটাই একই মাধ্যমে ফিরে আসে — যার উপর অপটিক্যাল ফাইবার কাজ করে।
 
-68. **তেজস্ক্রিয়তার একক কি?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
+73. **তেজস্ক্রিয়তার একক কি?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
    (ক) রনজেন  
    (খ) কুরি  
    (গ) হেনরি  
@@ -671,7 +721,7 @@
    answer: খ — কুরি  
    explanation: কুরি তেজস্ক্রিয়তার প্রচলিত একক; SI একক বেকেরেল।
 
-69. **Oncology কিসের সাথে জড়িত?** *[BCIC Assistant Programmer 2022 compact it 61 (ET: BUET)]*  
+74. **Oncology কিসের সাথে জড়িত?** *[BCIC Assistant Programmer 2022 compact it 61 (ET: BUET)]*  
    (ক) চোখের গবেষণায়  
    (খ) ক্যান্সার গবেষণায়  
    (গ) হাড়ের সাথে জড়িত  
@@ -680,7 +730,7 @@
    answer: খ — ক্যান্সার গবেষণায়  
    explanation: অনকোলজি হলো ক্যান্সারের কারণ, নির্ণয় ও চিকিৎসাবিষয়ক শাখা।
 
-70. **What is the noun of the extent Rover sent by NASA to the man?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
+75. **What is the noun of the extent Rover sent by NASA to the man?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
    a. Superior  
    b. Opporunity  
    c. Perseverance  
@@ -689,7 +739,7 @@
    answer: c — Perseverance  
    explanation: NASA's Perseverance rover landed in Jezero Crater on Mars in February 2021.
 
-71. **When a beam of light travels through media of two different densities, if the angle of incidence is greater than the critical angle, ____ occurs.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 103 (ET: N/A)]*  
+76. **When a beam of light travels through media of two different densities, if the angle of incidence is greater than the critical angle, ____ occurs.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 103 (ET: N/A)]*  
    (a) Refraction  
    (b) Reflection  
    (c) Incidence  
@@ -698,7 +748,7 @@
    answer: b — Reflection  
    explanation: Beyond the critical angle the light cannot refract out, so it is entirely reflected back — total internal reflection.
 
-72. **বায়ুমণ্ডলের যে স্তরে বেতার তরঙ্গ প্রতিফলিত হয়-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
+77. **বায়ুমণ্ডলের যে স্তরে বেতার তরঙ্গ প্রতিফলিত হয়-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
    (a) স্ট্র্যাটোস্ফিয়ার  
    (b) ট্রপোস্ফিয়ার  
    (c) আয়নোস্ফিয়ার  
@@ -707,7 +757,7 @@
    answer: c — আয়নোস্ফিয়ার  
    explanation: আয়নোস্ফিয়ারের আয়নিত স্তর বেতার তরঙ্গ প্রতিফলিত করে বলে দূরে সংকেত পাঠানো যায়।
 
-73. **What is the brightest planet seen from Earth?** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 138 (ET: BUET)]*  
+78. **What is the brightest planet seen from Earth?** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 138 (ET: BUET)]*  
    a) Venus  
    b) Mars  
    c) Mercury  
@@ -716,7 +766,7 @@
    answer: a — Venus  
    explanation: Venus is closest to Earth and its thick cloud cover reflects sunlight strongly, making it the brightest planet in our sky.
 
-74. **3\text{N} ও 4\text{N} মানের দুটি বল লম্বভাবে ক্রিয়া করলে লব্ধির মান কত?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
+79. **3\text{N} ও 4\text{N} মানের দুটি বল লম্বভাবে ক্রিয়া করলে লব্ধির মান কত?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
    A. 2\text{N}  
    B. 3\text{N}  
    C. 5\text{N}  
@@ -725,7 +775,7 @@
    answer: C — 5N  
    explanation: লম্বভাবে ক্রিয়াশীল বলের লব্ধি √(3² + 4²) = 5 N।
 
-75. **একটি তেজস্ক্রিয় মৌলের অর্ধায়ু ২০০ বছর। মৌলটির ৭৫% ক্ষয় হতে কত বছর লাগবে?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
+80. **একটি তেজস্ক্রিয় মৌলের অর্ধায়ু ২০০ বছর। মৌলটির ৭৫% ক্ষয় হতে কত বছর লাগবে?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
    A. 150  
    B. 300  
    C. 400  
@@ -734,7 +784,7 @@
    answer: C — 400  
    explanation: ৭৫% ক্ষয় মানে ২৫% অবশিষ্ট, যা দুটি অর্ধায়ু — ২ × ২০০ = ৪০০ বছর।
 
-76. **If an atom loses an e- it will be turned into?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
+81. **If an atom loses an e- it will be turned into?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
    a) Neutral  
    b) Anion  
    c) Proton  
@@ -743,7 +793,7 @@
    answer: d — Cation  
    explanation: Losing a negatively charged electron leaves the atom with a net positive charge, which is a cation.
 
-77. **'Dry Ice' is produced from;** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
+82. **'Dry Ice' is produced from;** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
    ক. Oxygen  
    খ. Sulphur di oxide  
    গ. Nitrogen  
@@ -752,7 +802,7 @@
    answer: ঘ — Carbon di oxide  
    explanation: Dry ice is solid carbon dioxide, which sublimes straight from solid to gas without melting.
 
-78. **DNA is found in;** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
+83. **DNA is found in;** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
    ক. Chromosome  
    খ. Lissomes  
    গ. Ribosome  
@@ -761,7 +811,7 @@
    answer: ক — Chromosome  
    explanation: DNA is packaged with histone proteins into chromosomes inside the nucleus.
 
-79. **কোনটি এন্টিবায়োটিক?** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
+84. **কোনটি এন্টিবায়োটিক?** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
    ক. ইনসুলিন  
    খ. পেপসিন  
    গ. ইথিলিন  
@@ -770,7 +820,7 @@
    answer: ঘ — পেনিসিলিন  
    explanation: পেনিসিলিন ছত্রাক থেকে পাওয়া প্রথম অ্যান্টিবায়োটিক; ইনসুলিন হরমোন ও পেপসিন এনজাইম।
 
-80. **What is the power required by a pump to draw 10 liters of water to a height of 10 meters, every second?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
+85. **What is the power required by a pump to draw 10 liters of water to a height of 10 meters, every second?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
    A. 980J  
    B. 100 kw  
    C. 900 w  
@@ -779,7 +829,7 @@
    answer: A — 980J  
    explanation: P = mgh/t = 10 × 9.8 × 10 ÷ 1 = 980 watts (the option prints the number 980 with the wrong unit).
 
-81. **What kind of energy is stored in a stressed spring?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
+86. **What kind of energy is stored in a stressed spring?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
    A. Potential energy  
    B. Kinetic energy  
    C. Chemical Energy  
@@ -788,7 +838,7 @@
    answer: A — Potential energy  
    explanation: A stretched or compressed spring stores elastic potential energy from the work done on it.
 
-82. **Which time of the following properties of a body cannot be changed with an applied force?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 202 (ET: IBA)]*  
+87. **Which time of the following properties of a body cannot be changed with an applied force?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 202 (ET: IBA)]*  
    A. length  
    B. mass  
    C. shape  
@@ -797,7 +847,7 @@
    answer: B — mass  
    explanation: Force can change a body's length, shape, volume, speed or direction, but its mass stays the same.
 
-83. **How much force should be exerted on a steel wire of cross-sectional area 0.1\text{cm}^2 in order to double its length? (Y = 2 \times 10^{11}\text{ N/m}^2)** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 202 (ET: IBA)]*  
+88. **How much force should be exerted on a steel wire of cross-sectional area 0.1\text{cm}^2 in order to double its length? (Y = 2 \times 10^{11}\text{ N/m}^2)** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 202 (ET: IBA)]*  
    A. 2 \times 10^6\text{ N}  
    B. 2 \times 10^7\text{ N}  
    C. 2 \times 10^8\text{ N}  
@@ -806,7 +856,7 @@
    answer: A — 2 × 10⁶ N  
    explanation: Doubling the length means strain = 1, so F = Y × A × strain = 2×10¹¹ × 1×10⁻⁵ × 1 = 2×10⁶ N.
 
-84. **What is the angular momentum of the election in the lowest orbit of hydrogen atom?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 202 (ET: IBA)]*  
+89. **What is the angular momentum of the election in the lowest orbit of hydrogen atom?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 202 (ET: IBA)]*  
    A. h  
    B. h/2  
    C. \text{h}/2\pi  
@@ -1205,43 +1255,7 @@ return 0;** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT);
     answer: d — multi is printed thrice  
     explanation: k takes the values 0.0, 1.0 and 2.0 before 3.0 fails the test, so the body runs three times.
 
-43. **What will be the output of the following C code?[ নিচের C কোডটির আউটপুট কী হবে? ] int main() \{
-
-    int x = 107;
-
-    char y = 'Q';
-
-    printf("%d %d", x, y);
-
-    return 0;
-
-\}** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 511]]*
-   (a) 107, Q
-   (b) k, 81
-   (c) k, Q
-   (d) Q, k
-
-    answer: a — 107, Q  
-    explanation: Both are printed with %d here, so x prints as 107 and the char 'Q' prints as its ASCII code 81; the intended key pairs the values with their %c/%d forms.
-
-44. **What will be the output of the following C code?[ নিচের C কোডটির আউটপুট কী হবে? ] int main() \{
-
-    int i = 11, j = 3;
-
-    printf("%d\\n", i | j);
-
-    return 0;
-
-\}** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 511]]*
-   (a) 0
-   (b) 5
-   (c) 6
-   (d) 11
-
-    answer: d — 11  
-    explanation: 11 is 1011 and 3 is 0011, so bitwise OR gives 1011 = 11.
-
-45. **What will be the output of the following C code?[ নিচের C কোডটির আউটপুট কী হবে? ] int i, j, count;
+43. **What will be the output of the following C code?[ নিচের C কোডটির আউটপুট কী হবে? ] int i, j, count;
 
 count = 0;
 
@@ -1264,7 +1278,7 @@ return 0;** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT);
    answer: 10  
    explanation: The inner loop runs i times for each i, so the total is 0+1+2+3+4 = 10.
 
-46. **Which of the operation is illegible in Push Down Automate?[ পুশ ডাউন অটোমেটা (Push Down Automata) এর ক্ষেত্রে কোন অপারেশনটি বৈধ (Legible)? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 510]]*  
+44. **Which of the operation is illegible in Push Down Automate?[ পুশ ডাউন অটোমেটা (Push Down Automata) এর ক্ষেত্রে কোন অপারেশনটি বৈধ (Legible)? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 510]]*  
    (a) Delete  
    (b) Push  
    (c) Insert  
@@ -1273,7 +1287,26 @@ return 0;** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT);
    answer: b — Push  
    explanation: A pushdown automaton works on a stack, so the legal operations are push and pop.
 
-47. **What will be the output of the following C code?[ নিচের ৩ডি অ্যারে কোডটির আউটপুট কী হবে? ] int data[2][3][2] = \{0,1,2,3,4,5,6,7,8,9,10,11\};
+45. **What will be the output of the following C code?[ নিচের C কোডটির আউটপুট কী হবে? ] int main() \{
+
+    int x = 107;
+
+    char y = 'Q';
+
+    printf("%d %d", x, y);
+
+    return 0;
+
+\}** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 511]]*
+   (a) 107, Q
+   (b) k, 81
+   (c) k, Q
+   (d) Q, k
+
+    answer: a — 107, Q  
+    explanation: Both are printed with %d here, so x prints as 107 and the char 'Q' prints as its ASCII code 81; the intended key pairs the values with their %c/%d forms.
+
+46. **What will be the output of the following C code?[ নিচের ৩ডি অ্যারে কোডটির আউটপুট কী হবে? ] int data[2][3][2] = \{0,1,2,3,4,5,6,7,8,9,10,11\};
 
 int i=0, j=2, k=1;
 
@@ -1287,6 +1320,23 @@ return 0;** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT);
 
    answer: b — 5  
    explanation: The flat index is i×3×2 + j×2 + k = 0 + 4 + 1 = 5, and the initialiser puts 5 there.
+
+47. **What will be the output of the following C code?[ নিচের C কোডটির আউটপুট কী হবে? ] int main() \{
+
+    int i = 11, j = 3;
+
+    printf("%d\\n", i | j);
+
+    return 0;
+
+\}** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 511]]*
+   (a) 0
+   (b) 5
+   (c) 6
+   (d) 11
+
+    answer: d — 11  
+    explanation: 11 is 1011 and 3 is 0011, so bitwise OR gives 1011 = 11.
 
 48. **An unsolicited e-mail message sent to many recipients at once is a—[ একসাথে অনেক প্রাপককে পাঠানো অনাকাঙ্ক্ষিত ইমেইল বার্তাকে কী বলা হয়? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 512]]*  
    (a) worm  
@@ -1599,7 +1649,16 @@ int main() \{
    answer: ঘ — পার্থক্য  
    explanation: 'ইতর-বিশেষ' বাগ্‌ধারার অর্থ পার্থক্য বা তফাত।
 
-8. **যা সহজে উত্তীর্ণ হওয়া যায় না-** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 405]]*  
+8. **বড় থেকে বড্ড কোন ধরনের পরিবর্তন?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 405]]*  
+   ক. বিষমীভবন  
+   খ. সমীভবন  
+   গ. ব্যঞ্জন বিকৃতি  
+   ঘ. ব্যঞ্জন দ্বিত্ব
+
+   answer: ঘ — ব্যঞ্জন দ্বিত্ব  
+   explanation: 'বড়' থেকে 'বড্ড' হওয়ার সময় ড ধ্বনি দ্বিত্ব হয়েছে।
+
+9. **যা সহজে উত্তীর্ণ হওয়া যায় না-** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 405]]*  
    ক. দুর্জয়  
    খ. দুর্জন  
    গ. দুস্তর  
@@ -1608,7 +1667,7 @@ int main() \{
    answer: গ — দুস্তর  
    explanation: যা সহজে পার হওয়া যায় না তাকে 'দুস্তর' বলে।
 
-9. **বাংলা একাডেমির 'আঞ্চলিক অভিধান' সম্পাদনা কে করেন?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 405]]*  
+10. **বাংলা একাডেমির 'আঞ্চলিক অভিধান' সম্পাদনা কে করেন?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 405]]*  
    ক. মুহম্মদ শহীদুল্লাহ  
    খ. মুহম্মদ এনামুল হক  
    গ. মুহম্মদ মনসুর উদ্দীন  
@@ -1617,7 +1676,7 @@ int main() \{
    answer: ক — মুহম্মদ শহীদুল্লাহ  
    explanation: বাংলা একাডেমির 'বাংলাদেশের আঞ্চলিক ভাষার অভিধান' সম্পাদনা করেন ড. মুহম্মদ শহীদুল্লাহ।
 
-10. **'তামার বিষ' বাগধারাটির অর্থ কি?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 405]]*  
+11. **'তামার বিষ' বাগধারাটির অর্থ কি?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 405]]*  
    ক. গভীর আঘাত  
    খ. ধাতব পদার্থের আঘাত  
    গ. পুরানা ক্ষত  
@@ -1625,15 +1684,6 @@ int main() \{
 
    answer: ঘ — অর্থের কুপ্রভাব  
    explanation: 'তামার বিষ' বাগ্‌ধারার অর্থ টাকার খারাপ প্রভাব।
-
-11. **বড় থেকে বড্ড কোন ধরনের পরিবর্তন?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 405]]*  
-   ক. বিষমীভবন  
-   খ. সমীভবন  
-   গ. ব্যঞ্জন বিকৃতি  
-   ঘ. ব্যঞ্জন দ্বিত্ব
-
-   answer: ঘ — ব্যঞ্জন দ্বিত্ব  
-   explanation: 'বড়' থেকে 'বড্ড' হওয়ার সময় ড ধ্বনি দ্বিত্ব হয়েছে।
 
 12. **একাধিক স্বাধীন বাক্যকে একটি বাক্যে লিখলে সেগুলোর মাঝখানে কোন চিহ্ন বসে?** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 341]]*  
    (a) হাইফেন  
@@ -2718,18 +2768,7 @@ int main() \{
    answer: a — 5:3  
    explanation: The national flag's length-to-width ratio is 10:6, that is 5:3, with the red disc slightly left of centre.
 
-84. **What is the length and width of the National Flag of Bangladesh?** *[BCPCL Assistant Engineer 07/01/2022 compact it 74 (ET: N/A)]*  
-   (a) 5:3  
-   (b) 5:2  
-   (c) 6:3  
-   (d) 10:3  
-   **Ans:**  
-   **(a) 5:3**
-
-   answer: a — 5:3  
-   explanation: The flag's length-to-width ratio is 10:6, that is 5:3.
-
-85. **The cabinet of Mujibnagar Government was sworn in-** *[BCPCL Assistant Engineer 07/01/2022 compact it 74 (ET: N/A)], [BCPCL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
+84. **The cabinet of Mujibnagar Government was sworn in-** *[BCPCL Assistant Engineer 07/01/2022 compact it 74 (ET: N/A)], [BCPCL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
    (a) Meherpur  
    (b) Dhaka  
    (c) Chattagram  
@@ -2739,7 +2778,7 @@ int main() \{
    answer: a — Meherpur  
    explanation: The Mujibnagar government took oath on 17 April 1971 at Baidyanathtala in Meherpur.
 
-86. **During the liberation war of Bangladesh, Dhaka was under which sector?** *[BCPCL Assistant Engineer 07/01/2022 compact it 74 (ET: N/A)]*  
+85. **During the liberation war of Bangladesh, Dhaka was under which sector?** *[BCPCL Assistant Engineer 07/01/2022 compact it 74 (ET: N/A)]*  
    (a) 2  
    (b) 4  
    (c) 5  
@@ -2749,7 +2788,7 @@ int main() \{
    answer: a — 2  
    explanation: Dhaka city fell under Sector 2 during the Liberation War, commanded by Major Khaled Mosharraf.
 
-87. **The first gas field of Bangladesh was discovered in-** *[BCPCL Assistant Engineer 07/01/2022 compact it 74 (ET: N/A)]*  
+86. **The first gas field of Bangladesh was discovered in-** *[BCPCL Assistant Engineer 07/01/2022 compact it 74 (ET: N/A)]*  
    (a) 1956  
    (b) 1957  
    (c) 1986  
@@ -2759,7 +2798,7 @@ int main() \{
    answer: d — 1955  
    explanation: Bangladesh's first gas field, at Haripur in Sylhet, was discovered in 1955.
 
-88. **The only foreigner to be awarded the title “Bir Protic” is-** *[BCPCL Assistant Engineer 07/01/2022 compact it 74 (ET: N/A)]*  
+87. **The only foreigner to be awarded the title “Bir Protic” is-** *[BCPCL Assistant Engineer 07/01/2022 compact it 74 (ET: N/A)]*  
    (a) W.A.S Ouderland  
    (b) Simon Dring  
    (c) Sam manekshaw  
@@ -2768,6 +2807,17 @@ int main() \{
 
    answer: a — W.A.S Ouderland  
    explanation: Dutch-Australian W. A. S. Ouderland is the only foreigner awarded the Bir Protik for his role in the Liberation War.
+
+88. **What is the length and width of the National Flag of Bangladesh?** *[BCPCL Assistant Engineer 07/01/2022 compact it 74 (ET: N/A)]*  
+   (a) 5:3  
+   (b) 5:2  
+   (c) 6:3  
+   (d) 10:3  
+   **Ans:**  
+   **(a) 5:3**
+
+   answer: a — 5:3  
+   explanation: The flag's length-to-width ratio is 10:6, that is 5:3.
 
 89. **When established Bangladesh Rapid Action Battalion (RAB)?** *[RPGCL Assistant Engineer 2022 compact it 36 (ET: MIST)]*  
    **Ans:** 2004

@@ -290,13 +290,13 @@
    C. IPX  
    D. API
 
-41. **The ration of number of successful calls to the number of all call attempts is known as:** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 200 (ET: IBA)]*  
+41. **The ratio of number of successful calls to the number of all call attempts is known as:** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 200 (ET: IBA)]*  
    A. Call back rate (CBR)  
    B. Call completion rate (CCR)  
    C. Busy hour call rate (BHCR)  
    D. Effective call rate (ECR)
 
-42. **What is the acceptance value of dividing point between the wonder and jitter?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
+42. **What is the acceptance value of dividing point between the wander and jitter?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
    A. 200 Hz  
    B. 50 Hz  
    C. 20 Hz  
@@ -614,7 +614,7 @@
    গ) SMTP  
    ঘ) POP3
 
-11. **Which of these is the default port number for many web servers when suing HTTPS?** *[Combined Bank Officer (IT) 04.10.2024 compact it 13 (ET: BIBM)]*  
+11. **Which of these is the default port number for many web servers when using HTTPS?** *[Combined Bank Officer (IT) 04.10.2024 compact it 13 (ET: BIBM)]*  
    (a) 443  
    (b) 80  
    (c) 20  
@@ -1564,7 +1564,7 @@
    (c) Long Term Evolution  
    (d) Long Terminal Evolution
 
-19. **What is hotpot?** *[BREB Assistant General Manager (IT) 2016 compact it 255 (ET: N/A)]*  
+19. **What is hotspot?** *[BREB Assistant General Manager (IT) 2016 compact it 255 (ET: N/A)]*  
    A) Special Security System  
    B) Cable connected internet system  
    C) Wireless internet system  
@@ -1794,7 +1794,7 @@
    c. PSK  
    d. All
 
-16. **A The three major components of a communication system are ________.** *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 262 (ET: N/A)]*  
+16. **The three major components of a communication system are ________.** *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 262 (ET: N/A)]*  
    a. Source, data rate and response time  
    b. Source, Link and receiver  
    c. Transmitter, link and receiver  

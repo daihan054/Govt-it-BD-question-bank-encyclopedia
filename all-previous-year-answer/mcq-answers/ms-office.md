@@ -5,8 +5,11 @@
   - [Previous Year Questions (10)](#previous-year-questions-10)
 - [MS Word (5)](#ms-word-5)
   - [Previous Year Questions (5)](#previous-year-questions-5)
-- [Off-topic / Misplaced Questions (4)](#off-topic--misplaced-questions-4)
-  - [Previous Year Questions (4)](#previous-year-questions-4)
+- [MS Office & Shortcuts (4)](#ms-office--shortcuts-4)
+  - [General Computer & OS Knowledge (2)](#general-computer--os-knowledge-2)
+    - [Previous Year Questions (2)](#previous-year-questions-2)
+  - [English Language & Literature (2)](#english-language--literature-2)
+    - [Previous Year Questions (2)](#previous-year-questions-2-1)
 - [MS PowerPoint (3)](#ms-powerpoint-3)
   - [Previous Year Questions (3)](#previous-year-questions-3)
 - [MS Access (1)](#ms-access-1)
@@ -159,16 +162,31 @@
    answer: b — From File Menu choose close Sub Menu  
    explanation: File > Close only closes the current document and leaves Word running; Exit, the X button and Alt+F4 all close the application.
 
-## Off-topic / Misplaced Questions (4)
+## MS Office & Shortcuts (4)
 
-### Previous Year Questions (4)
+### General Computer & OS Knowledge (2)
+
+#### Previous Year Questions (2)
 
 1. **(a) Write the Linux/Unix commands.** *[Dhaka Power Distribution Company Limited Assistant Engineer (ICT) Exam Date: 17.10.2025 Time: 1 Hour, Total Marks: 100 (MCQ: 20, Written: 8×10 = 80) [bitbox it book 235]]*
 
    answer: [None/Missing]
    explanation: এটি একটি লিখিত (Written) প্রশ্ন, এমসিকিউ (MCQ) নয়, তাই এর কোনো অপশন বা উত্তর দেওয়া হয়নি।
 
-2. **Find the correctly spelt word** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 447]]*  
+2. **Which of the following is an example of system software? [ নিচের কোনটি সিস্টেম সফটওয়্যারের উদাহরণ? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 349]]*  
+   (a) MS Word  
+   (b) Google Chrome  
+   (c) Operating System  
+   (d) Photoshop
+
+   answer: c — Operating System  
+   explanation: The operating system manages the hardware and provides services to other programs, which is what makes it system software.
+
+### English Language & Literature (2)
+
+#### Previous Year Questions (2)
+
+1. **Find the correctly spelt word** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 447]]*  
    a) aggrandize  
    b) aggrandiize  
    c) aggrandice  
@@ -177,7 +195,7 @@
    answer: a — aggrandize  
    explanation: "Aggrandize" means to increase power or importance; the -ize spelling is the standard form.
 
-3. **The most famous romantic poet of English literature is-** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 406]]*  
+2. **The most famous romantic poet of English literature is-** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 406]]*  
    a. John Dryden  
    b. Alexander Pope  
    c. William Wordsworth  
@@ -185,15 +203,6 @@
 
    answer: c — William Wordsworth  
    explanation: Wordsworth led the English Romantic movement with the Lyrical Ballads (1798).
-
-4. **Which of the following is an example of system software? [ নিচের কোনটি সিস্টেম সফটওয়্যারের উদাহরণ? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 349]]*  
-   (a) MS Word  
-   (b) Google Chrome  
-   (c) Operating System  
-   (d) Photoshop
-
-   answer: c — Operating System  
-   explanation: The operating system manages the hardware and provides services to other programs, which is what makes it system software.
 
 ## MS PowerPoint (3)
 

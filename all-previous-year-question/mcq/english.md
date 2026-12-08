@@ -1,31 +1,31 @@
 <!-- TOC START -->
-**Table of Contents** — 5 subtopics · 330 questions
+**Table of Contents** — 5 subtopics · 334 questions
 
-- [English Grammar (194)](#english-grammar-194)
+- [English Grammar (197)](#english-grammar-197)
   - [Prepositions (34)](#prepositions-34)
     - [Previous Year Questions (34)](#previous-year-questions-34)
   - [Sentence Correction, Transformation & Structure (29)](#sentence-correction-transformation--structure-29)
     - [Previous Year Questions (29)](#previous-year-questions-29)
   - [Tenses, Verb Forms & Conditionals (29)](#tenses-verb-forms--conditionals-29)
     - [Previous Year Questions (29)](#previous-year-questions-29-1)
+  - [Parts of Speech & Sentence Elements (23)](#parts-of-speech--sentence-elements-23)
+    - [Previous Year Questions (23)](#previous-year-questions-23)
   - [Idioms, Phrasal Verbs & Vocabulary Usage (22)](#idioms-phrasal-verbs--vocabulary-usage-22)
     - [Previous Year Questions (22)](#previous-year-questions-22)
-  - [Parts of Speech & Sentence Elements (22)](#parts-of-speech--sentence-elements-22)
-    - [Previous Year Questions (22)](#previous-year-questions-22-1)
+  - [Number, Plural & Gender (14)](#number-plural--gender-14)
+    - [Previous Year Questions (14)](#previous-year-questions-14)
   - [Articles & Determiners (13)](#articles--determiners-13)
     - [Previous Year Questions (13)](#previous-year-questions-13)
-  - [Number, Plural & Gender (13)](#number-plural--gender-13)
+  - [Active & Passive Voice (13)](#active--passive-voice-13)
     - [Previous Year Questions (13)](#previous-year-questions-13-1)
-  - [Active & Passive Voice (12)](#active--passive-voice-12)
-    - [Previous Year Questions (12)](#previous-year-questions-12)
   - [Narration (Direct & Indirect Speech) (10)](#narration-direct--indirect-speech-10)
     - [Previous Year Questions (10)](#previous-year-questions-10)
   - [Word Formation (Noun, Verb & Adjective Derivatives) (7)](#word-formation-noun-verb--adjective-derivatives-7)
     - [Previous Year Questions (7)](#previous-year-questions-7)
   - [Off-topic / Misplaced (3)](#off-topic--misplaced-3)
     - [Previous Year Questions (3)](#previous-year-questions-3)
-- [Vocabulary, Synonyms & Antonyms (67)](#vocabulary-synonyms--antonyms-67)
-  - [Previous Year Questions (67)](#previous-year-questions-67)
+- [Vocabulary, Synonyms & Antonyms (68)](#vocabulary-synonyms--antonyms-68)
+  - [Previous Year Questions (68)](#previous-year-questions-68)
 - [Idioms & Phrases (29)](#idioms--phrases-29)
   - [Previous Year Questions (29)](#previous-year-questions-29-2)
 - [English Literature (21)](#english-literature-21)
@@ -37,7 +37,7 @@
 
 ---
 
-## English Grammar (194)
+## English Grammar (197)
 
 ### Prepositions (34)
 
@@ -607,6 +607,149 @@
    (c) can  
    (d) has
 
+### Parts of Speech & Sentence Elements (23)
+
+#### Previous Year Questions (23)
+
+1. **“Children have no respect for their elders nowadays.” Here “elders” is used as a/an–** *[CAAB Assistant Programmer 03-12-26]*  
+   ক) verb  
+   খ) noun  
+   গ) pronoun  
+   ঘ) adjective
+
+2. **Depression is often hereditary. Here, the underlined word is a/an ________.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+   ক) noun  
+   খ) adverb  
+   গ) adjective  
+   ঘ) verb
+
+3. **Karim is a rather disagreeable man. Here, the underlined word is a/an ________.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+   ক) noun  
+   খ) verb  
+   গ) adjective  
+   ঘ) adverb
+
+4. **The word 'Friendly' is-** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 46]]*
+   ক. adverb
+   খ. adjective
+   গ. noun
+   ঘ. Verb
+
+5. **A clause must have.** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
+   ক. A subject  
+   খ. A verb  
+   গ. Subject & predicate  
+   ঘ. Subject & verb
+
+6. **It makes me nostalgic. Here nostalgic is a/an-** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
+   (ক) Verb  
+   (খ) Noun  
+   (গ) Adjective  
+   (ঘ) Adverb  
+   **উত্তর: গ**
+
+7. **‘Look before you leap.’ Here, before ‘ is used as a/an —** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
+   (ক) adverb  
+   (খ) preposition  
+   (গ) conjunction  
+   (ঘ) interjection
+
+8. **‘The door opened automatically.’ The verb in this sentence is –** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
+   (ক) transitive  
+   (খ) intransitive  
+   (গ) linking  
+   (ঘ) modal
+
+9. **'Do you enjoy teaching?' Here 'teaching' is a/an-** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*  
+   (ক) gerund  
+   (খ) adjective  
+   (গ) infinitive  
+   (ঘ) participle
+
+10. **Survival is a/an ______.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
+   (ক) noun  
+   (খ) verb  
+   (গ) adjective  
+   (ঘ) adverb
+
+11. **We are waiting for the bus The underlined part is ______.** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 118 (ET: N/A)]*  
+   a) A noun phrase  
+   b) An infinitive phrase  
+   c) A prepositional phrase  
+   d) A verb phrase
+
+12. **The warning of the authority falls on deaf ears. Here warning does the function of-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
+   (a) adverb  
+   (b) adjective  
+   (c) verb  
+   (d) noun
+
+13. **Education is enlightening. Here 'enlightening' is:** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
+   (a) A gerund  
+   (b) A participle  
+   (c) An infinitive  
+   (d) A finite verb
+
+14. **Please come in. Here 'in' is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)]*  
+   (a) Preposition  
+   (b) Adverb  
+   (c) Verb  
+   (d) None of above
+
+15. **The word “beautiful” is ________?** *[PGCB Sub-Assistant Engineer (Computer) 2021 compact it 138 (ET: BUET)]*  
+   a) a noun  
+   b) a verb  
+   c) a verb  
+   d) an adjective
+
+16. **Girl কোন ধরনের noun?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
+   a) Collective Noun  
+   b) Proper Noun  
+   c) Common Noun  
+   d) Abstract Noun
+
+17. **What type of noun is 'Kindness'?** *[BREB Assistant Enforcement Coordinator 2021 compact it 142 (ET: N/A)]*  
+   ক. Abstract  
+   খ. Proper  
+   গ. Common  
+   ঘ. Material
+
+18. **A barking dog seldom bites. In the sentence, 'barking' is ________** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
+   (a) a gerund  
+   (b) an adverb  
+   (c) a verb  
+   (d) an adjective
+
+19. **Choose the verb phrase:** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
+   (a) Ought to obey  
+   (b) what a pity  
+   (c) at the point of  
+   (d) With black eyes.
+
+20. **Fill in the blank with the right option: River is a/an ________ noun.** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
+   (a) Proper  
+   (b) abstract  
+   (c) collective  
+   (d) common
+
+21. **They while their evenings with books and games. Here while is-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 168 (ET: N/A)]*  
+   (a) Noun  
+   (b) Verb  
+   (c) Adjective  
+   (d) Adverb
+
+22. **People who pay their debts are trusted. Here who pay their debts is** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 168 (ET: N/A)]*  
+   (a) Phrase  
+   (b) Clause  
+   (c) Idioms  
+   (d) Gerund
+
+23. **I’ve got a week to finish this, ________ is just about long enough** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)]*  
+   (a) what  
+   (b) which  
+   (c) whether  
+   (d) who
+
 ### Idioms, Phrasal Verbs & Vocabulary Usage (22)
 
 #### Previous Year Questions (22)
@@ -738,142 +881,93 @@
    (c) essential  
    (d) fanciful
 
-### Parts of Speech & Sentence Elements (22)
+### Number, Plural & Gender (14)
 
-#### Previous Year Questions (22)
+#### Previous Year Questions (14)
 
-1. **“Children have no respect for their elders nowadays.” Here “elders” is used as a/an–** *[CAAB Assistant Programmer 03-12-26]*  
-   ক) verb  
-   খ) noun  
-   গ) pronoun  
-   ঘ) adjective
+1. **Identify the correct plural form.** *[CAAB Assistant Programmer 03-12-26]*  
+   ক) Phenomenous  
+   খ) Phenomenones  
+   গ) Phenomenon  
+   ঘ) Phenomena
 
-2. **Depression is often hereditary. Here, the underlined word is a/an ________.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
-   ক) noun  
-   খ) adverb  
-   গ) adjective  
-   ঘ) verb
+2. **What is the plural of the word 'index'?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 46]]*
+   ক. indices
+   খ. Indexes
+   গ. Index
+   ঘ Indexs
 
-3. **Karim is a rather disagreeable man. Here, the underlined word is a/an ________.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
-   ক) noun  
-   খ) verb  
-   গ) adjective  
-   ঘ) adverb
+3. **What is the plural number of 'Ovum'?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
+   ক. Ovams  
+   খ. Ovames  
+   গ. Ova  
+   ঘ. None
 
-4. **A clause must have.** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
-   ক. A subject  
-   খ. A verb  
-   গ. Subject & predicate  
-   ঘ. Subject & verb
+4. **Masculine gender of 'deer'.....** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
+   ক. Buck  
+   খ. Doe  
+   গ. Mate  
+   ঘ. Duck
 
-5. **It makes me nostalgic. Here nostalgic is a/an-** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
-   (ক) Verb  
-   (খ) Noun  
-   (গ) Adjective  
-   (ঘ) Adverb  
-   **উত্তর: গ**
+5. **Which of the following has no plural form?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 53 (ET: N/A)]*  
+   (ক) analysis  
+   (খ) crisis  
+   (গ) louse  
+   (ঘ) soap
 
-6. **‘Look before you leap.’ Here, before ‘ is used as a/an —** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
-   (ক) adverb  
-   (খ) preposition  
-   (গ) conjunction  
-   (ঘ) interjection
+6. **Identify the feminine gender.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*  
+   (ক) peer  
+   (খ) parent  
+   (গ) spinster  
+   (ঘ) boar
 
-7. **‘The door opened automatically.’ The verb in this sentence is –** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
-   (ক) transitive  
-   (খ) intransitive  
-   (গ) linking  
-   (ঘ) modal
+7. **Which is not plural?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
+   (ক) Analysis  
+   (খ) Flora  
+   (গ) Seraphim  
+   (ঘ) Oxen
 
-8. **'Do you enjoy teaching?' Here 'teaching' is a/an-** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*  
-   (ক) gerund  
-   (খ) adjective  
-   (গ) infinitive  
-   (ঘ) participle
+8. **Which one of the following words is masculine?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
+   a) Mare  
+   b) Lad  
+   c) pillow  
+   d) Pony
 
-9. **Survival is a/an ______.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
-   (ক) noun  
-   (খ) verb  
-   (গ) adjective  
-   (ঘ) adverb
+9. **The plural form of index is?** *[PGCB Sub-Assistant Engineer (Computer) 2021 compact it 138 (ET: BUET)]*  
+   a) Indices  
+   b) Indexes  
+   c) Indexis  
+   d) Indicess
 
-10. **We are waiting for the bus The underlined part is ______.** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 118 (ET: N/A)]*  
-   a) A noun phrase  
-   b) An infinitive phrase  
-   c) A prepositional phrase  
-   d) A verb phrase
+10. **Which is plural –** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
+   a) Formula  
+   b) Memoranda  
+   c) Vertex  
+   d) Agendam
 
-11. **The warning of the authority falls on deaf ears. Here warning does the function of-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
-   (a) adverb  
-   (b) adjective  
-   (c) verb  
-   (d) noun
+11. **Which one is masculine word?** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
+   ক. Marc  
+   খ. Lad  
+   গ. Pillow  
+   ঘ. Pony
 
-12. **Education is enlightening. Here 'enlightening' is:** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
-   (a) A gerund  
-   (b) A participle  
-   (c) An infinitive  
-   (d) A finite verb
+12. **Which word remains same in plural form?** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
+   ক. Aircraft  
+   খ. Intention  
+   গ. Mouse  
+   ঘ. Teach
 
-13. **Please come in. Here 'in' is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)]*  
-   (a) Preposition  
-   (b) Adverb  
-   (c) Verb  
-   (d) None of above
+13. **'Alumni' is the plural of:** *[BREB Assistant Enforcement Coordinator 2021 compact it 142 (ET: N/A)]*  
+   ক. Aluminus  
+   খ. Alumnous  
+   গ. Alumnus  
+   ঘ. Aluminise
 
-14. **The word “beautiful” is ________?** *[PGCB Sub-Assistant Engineer (Computer) 2021 compact it 138 (ET: BUET)]*  
-   a) a noun  
-   b) a verb  
-   c) a verb  
-   d) an adjective
-
-15. **Girl কোন ধরনের noun?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
-   a) Collective Noun  
-   b) Proper Noun  
-   c) Common Noun  
-   d) Abstract Noun
-
-16. **What type of noun is 'Kindness'?** *[BREB Assistant Enforcement Coordinator 2021 compact it 142 (ET: N/A)]*  
-   ক. Abstract  
-   খ. Proper  
-   গ. Common  
-   ঘ. Material
-
-17. **A barking dog seldom bites. In the sentence, 'barking' is ________** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
-   (a) a gerund  
-   (b) an adverb  
-   (c) a verb  
-   (d) an adjective
-
-18. **Choose the verb phrase:** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
-   (a) Ought to obey  
-   (b) what a pity  
-   (c) at the point of  
-   (d) With black eyes.
-
-19. **Fill in the blank with the right option: River is a/an ________ noun.** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
-   (a) Proper  
-   (b) abstract  
-   (c) collective  
-   (d) common
-
-20. **They while their evenings with books and games. Here while is-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 168 (ET: N/A)]*  
-   (a) Noun  
-   (b) Verb  
-   (c) Adjective  
-   (d) Adverb
-
-21. **People who pay their debts are trusted. Here who pay their debts is** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 168 (ET: N/A)]*  
-   (a) Phrase  
-   (b) Clause  
-   (c) Idioms  
-   (d) Gerund
-
-22. **I’ve got a week to finish this, ________ is just about long enough** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)]*  
-   (a) what  
-   (b) which  
-   (c) whether  
-   (d) who
+14. **Which one of the following is singular number?** *[BPSC Senior Instructor (MEW) 2021 compact it 147 (ET: N/A)]*  
+   (a) Phenomenon  
+   (b) lice  
+   (c) mice  
+   (d) crises
 
 ### Articles & Determiners (13)
 
@@ -958,91 +1052,9 @@
    (c) more/much  
    (d) many/little
 
-### Number, Plural & Gender (13)
+### Active & Passive Voice (13)
 
 #### Previous Year Questions (13)
-
-1. **Identify the correct plural form.** *[CAAB Assistant Programmer 03-12-26]*  
-   ক) Phenomenous  
-   খ) Phenomenones  
-   গ) Phenomenon  
-   ঘ) Phenomena
-
-2. **What is the plural number of 'Ovum'?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
-   ক. Ovams  
-   খ. Ovames  
-   গ. Ova  
-   ঘ. None
-
-3. **Masculine gender of 'deer'.....** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
-   ক. Buck  
-   খ. Doe  
-   গ. Mate  
-   ঘ. Duck
-
-4. **Which of the following has no plural form?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 53 (ET: N/A)]*  
-   (ক) analysis  
-   (খ) crisis  
-   (গ) louse  
-   (ঘ) soap
-
-5. **Identify the feminine gender.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*  
-   (ক) peer  
-   (খ) parent  
-   (গ) spinster  
-   (ঘ) boar
-
-6. **Which is not plural?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
-   (ক) Analysis  
-   (খ) Flora  
-   (গ) Seraphim  
-   (ঘ) Oxen
-
-7. **Which one of the following words is masculine?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
-   a) Mare  
-   b) Lad  
-   c) pillow  
-   d) Pony
-
-8. **The plural form of index is?** *[PGCB Sub-Assistant Engineer (Computer) 2021 compact it 138 (ET: BUET)]*  
-   a) Indices  
-   b) Indexes  
-   c) Indexis  
-   d) Indicess
-
-9. **Which is plural –** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
-   a) Formula  
-   b) Memoranda  
-   c) Vertex  
-   d) Agendam
-
-10. **Which one is masculine word?** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
-   ক. Marc  
-   খ. Lad  
-   গ. Pillow  
-   ঘ. Pony
-
-11. **Which word remains same in plural form?** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
-   ক. Aircraft  
-   খ. Intention  
-   গ. Mouse  
-   ঘ. Teach
-
-12. **'Alumni' is the plural of:** *[BREB Assistant Enforcement Coordinator 2021 compact it 142 (ET: N/A)]*  
-   ক. Aluminus  
-   খ. Alumnous  
-   গ. Alumnus  
-   ঘ. Aluminise
-
-13. **Which one of the following is singular number?** *[BPSC Senior Instructor (MEW) 2021 compact it 147 (ET: N/A)]*  
-   (a) Phenomenon  
-   (b) lice  
-   (c) mice  
-   (d) crises
-
-### Active & Passive Voice (12)
-
-#### Previous Year Questions (12)
 
 1. **“We shall be taking tea” বাক্যটির passive form হবে–** *[CAAB Assistant Programmer 03-12-26]*  
    ক) Tea shall have been taken by us.  
@@ -1050,70 +1062,76 @@
    গ) Tea will be being taken by us.  
    ঘ) Tea should be being taken by us.
 
-2. **Who taught her such things? [ (Passive Voice) ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 343]]*  
+2. **The correct passive form of 'Someone has stolen his pen'.** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 47]]*
+   ক. His pen was stolen.
+   খ. His pen has been stolen.
+   গ. His pen was being stolen.
+   ঘ. None of above.
+
+3. **Who taught her such things? [ (Passive Voice) ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 343]]*  
    (a) She was taught such things by boy.  
    (b) She was taught such things by who.  
    (c) By whom she was taught such things?  
    (d) By whom was she taught such things?
 
-3. **We hope that we shall win the match. (Passive Voice)** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 343]]*  
+4. **We hope that we shall win the match. (Passive Voice)** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 343]]*  
    (a) It is hoped to be won by us.  
    (b) It is hoped that the match will be won by us.  
    (c) Winning the match is hoped by us.  
    (d) Match winning is our hope.
 
-4. **Who taught her such things?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)]*  
+5. **Who taught her such things?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)]*  
    (a) Who was she taught such things by?  
    (b) She was taught such things by who?  
    (c) By whom she was taught such things?  
    (d) By whom was she taught such things?
 
-5. **We hope that we shall win the match.** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)]*  
+6. **We hope that we shall win the match.** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)]*  
    (a) The match is hoped to be won.  
    (b) Match winning is our hope.  
    (c) It is hoped that the match will be won by us.  
    (d) Winning the match is hoped by us.  
    *In each of the following questions, a sentence has been given in Direct Speech. Out of the four alternatives suggested select the one which best expresses the same sentence in Indirect Speech.*
 
-6. **The passive form of the sentence ‘He wrote a letter to me’-is-** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
+7. **The passive form of the sentence ‘He wrote a letter to me’-is-** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
    (ক) A letter was written to me by him.  
    (খ) A letter is written to my by him.  
    (গ) A letter had written to me by him.  
    (ঘ) A letter had written by me to him.  
    **উত্তর: ক**
 
-7. **I know you- the correct passive form is –** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
+8. **I know you- the correct passive form is –** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
    (ক) you are known by me  
    (খ) you are known to me  
    (গ) you are knowing to me  
    (ঘ) you are known at me  
    **উত্তর: খ**
 
-8. **Which one is the correct passive form of "He has done a great job?"** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
+9. **Which one is the correct passive form of "He has done a great job?"** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
    (ক) A great job have been done by him.  
    (খ) A great job have been doing by him.  
    (গ) A great job has been done by him.  
    (ঘ) A great job has been doing by him.
 
-9. **It is time to shut up the shop. (Passive)** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
+10. **It is time to shut up the shop. (Passive)** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
    a) It is time to the shop the be shuted up  
    b) It is time for the shop to shut up  
    c) It is time for the shop to be shut up  
    d) It is time for the shop to be shuted up
 
-10. **There was somebody waling behind us. I thought we ________.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
+11. **There was somebody waling behind us. I thought we ________.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
    a. were following  
    b. were being followed  
    c. were followed  
    d. have been followed by somebody
 
-11. **What is the Active voice of – "What she thinks was known to us"** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)]*  
+12. **What is the Active voice of – "What she thinks was known to us"** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)]*  
    (a) We knew what she thinks  
    (b) We have known about her thinking  
    (c) We knew what she is thinks  
    (d) We know what she thinks
 
-12. **Change the voice of, who is calling me?** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
+13. **Change the voice of, who is calling me?** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
    ক. By whom am I called?  
    খ. By whom I am called?  
    গ. By whom I was called?  
@@ -1253,9 +1271,9 @@
    (c) 26th March  
    (d) 14th December
 
-## Vocabulary, Synonyms & Antonyms (67)
+## Vocabulary, Synonyms & Antonyms (68)
 
-### Previous Year Questions (67)
+### Previous Year Questions (68)
 
 1. **The word “obligatory” means–** *[CAAB Assistant Programmer 03-12-26]*  
    ক) preference  
@@ -1316,261 +1334,267 @@
    (b) In the face of  
    (c) Barking on
 
-11. **Which of the following resembles OATH: PROMISE?** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)]*  
+11. **The synonym of 'Mutiny'** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 46]]*
+   ক. Malignity
+   খ. Revolt
+   গ. Moron
+   ঘ. Deep
+
+12. **Which of the following resembles OATH: PROMISE?** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)]*  
    (a) Contract: Agreement  
    (b) Deed: Attorney  
    (c) Title: Estate  
    (d) Job: Loyalty
 
-12. **Which of the following is the opposite of the word INGENIOUS?** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)]*  
+13. **Which of the following is the opposite of the word INGENIOUS?** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)]*  
    (a) Crafty  
    (b) Inane  
    (c) Incompetent  
    (d) Skillful
 
-13. **The synonym of ENIGMA is** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)]*  
+14. **The synonym of ENIGMA is** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)]*  
    (a) Obstruction  
    (b) Nonsense  
    (c) Flaw  
    (d) Puzzle
 
-14. **What does "Epistemology" mean?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 9 (ET: BIBM)]*  
+15. **What does "Epistemology" mean?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 9 (ET: BIBM)]*  
    a) Epistemology is the branch of philosophy concerned with knowledge  
    b) The study of the nature and scope of knowledge.  
    c) The study of human behavior and cognition.  
    d) The study of moral principles and values.
 
-15. **What is the antonym of 'transparent'?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 9 (ET: BIBM)]*  
+16. **What is the antonym of 'transparent'?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 9 (ET: BIBM)]*  
    a) Transform  
    b) Lubricant  
    c) Pure  
    d) Hazy
 
-16. **What is the antonym of 'famous '?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
+17. **What is the antonym of 'famous '?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
    ক. Opeque  
    খ. illiterate  
    গ. Obscure  
    ঘ. Immature
 
-17. **What is the synonym of 'bona fide'?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
+18. **What is the synonym of 'bona fide'?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
    ক. Cheat  
    খ. Authentic  
    গ. Contaminate  
    ঘ. Adulterate
 
-18. **The word 'precedence' means.** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
+19. **The word 'precedence' means.** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
    ক. example  
    খ. priority  
    গ. importance  
    ঘ. none
 
-19. **Antonym of word ‘Stiff’** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 29 (ET: BUET)]*  
+20. **Antonym of word ‘Stiff’** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 29 (ET: BUET)]*  
    (a) rigid  
    (b) hard  
    (c) flexible  
    (d) inflexible
 
-20. **The abbreviation of a.m is –** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
+21. **The abbreviation of a.m is –** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
    (ক) Anno meridiem  
    (খ) After morning  
    (গ) Ante meridiem  
    (ঘ) Anti-meriden  
    **উত্তর: গ**
 
-21. **I could not read the words because they were too blurry. Here ‘blurry’ means :** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
+22. **I could not read the words because they were too blurry. Here ‘blurry’ means :** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
    (ক) small  
    (খ) unclear  
    (গ) unknown  
    (ঘ) difficult  
    **উত্তর: খ**
 
-22. **What is the meaning of the word "lately"?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
+23. **What is the meaning of the word "lately"?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
    (ক) in the past  
    (খ) at this moment  
    (গ) in the recent time  
    (ঘ) one more time  
    **উত্তর: গ**
 
-23. **Which is the correct synonym of the word INDISPENSABLE?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
+24. **Which is the correct synonym of the word INDISPENSABLE?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
    (ক) Trivial  
    (খ) Essential  
    (গ) Negligible  
    (ঘ) Worthy  
    **উত্তর: খ**
 
-24. **What is the opposite word of facilitate?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
+25. **What is the opposite word of facilitate?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
    (ক) encourage  
    (খ) impede  
    (গ) increase  
    (ঘ) promote  
    **উত্তর: খ**
 
-25. **IELTS stands for-** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
+26. **IELTS stands for-** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
    (ক) International English Language Teaching System  
    (খ) International English Language Testing Skill  
    (গ) International English Language Testing System  
    (ঘ) International English Language Teaching Skill  
    **উত্তর: গ**
 
-26. **The antonym of the word copious’ is ______** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
+27. **The antonym of the word copious’ is ______** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
    (ক) plenty  
    (খ) abundant  
    (গ) brave  
    (ঘ) scanty
 
-27. **The Synonym of the word 'docile' is-** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 53 (ET: N/A)]*  
+28. **The Synonym of the word 'docile' is-** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 53 (ET: N/A)]*  
    (ক) obedient  
    (খ) disobedient  
    (গ) hostile  
    (ঘ) friendly
 
-28. **A large building in which aircraft are kept is called –** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
+29. **A large building in which aircraft are kept is called –** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
    (ক) terminal  
    (খ) harbour  
    (গ) hanger  
    (ঘ) hangar
 
-29. **A doctor who treats kidney patients is known as a/an ______.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*  
+30. **A doctor who treats kidney patients is known as a/an ______.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*  
    (ক) oncologist  
    (খ) pathologist  
    (গ) urologist  
    (ঘ) gynecologist
 
-30. **Write is related to reader in the same way as producer is related to ______** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
+31. **Write is related to reader in the same way as producer is related to ______** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
    **Ans:** Consumer
 
-31. **Nearest meaning of ‘AUGUST’** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
+32. **Nearest meaning of ‘AUGUST’** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
    **Ans:** Dignified
 
-32. **Synonym of ‘EXTRANEOUS’** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
+33. **Synonym of ‘EXTRANEOUS’** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
    **Ans:** Irrelevant
 
-33. **Plagiarism means- **Ans: Theft of Idea**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
+34. **Plagiarism means- **Ans: Theft of Idea**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
 
-34. **Could: Rain :: Vapour : **Ans: Moistrue**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
+35. **Cloud: Rain :: Vapour : **Ans: Moisture**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
 
-35. **Select the pair which has the same relationship. ORTHOPEDIC: BONE** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 58 (ET: BUET)]*  
+36. **Select the pair which has the same relationship. ORTHOPEDIC: BONE** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 58 (ET: BUET)]*  
    a) Psychiatry: Mind  
    b) Skin: Allergy  
    c) Antibiotics: Fever  
    d) Fracture: Plaster
 
-36. **Choose the word which is most opposite in meaning to the word EMBRACE** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 58 (ET: BUET)]*  
+37. **Choose the word which is most opposite in meaning to the word EMBRACE** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 58 (ET: BUET)]*  
    a) Disobey  
    b) Contradict  
    c) Reject  
    d) Obscure
 
-37. **The suitable synonym of the word honest is.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
+38. **The suitable synonym of the word honest is.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
    a) kind  
    b) ample  
    c) Magnificent  
    d) candid
 
-38. **The suitable antonym of the word feasible is.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
+39. **The suitable antonym of the word feasible is.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
    a) weak  
    b) bad  
    c) Small  
    d) unattainable
 
-39. **'Quarterly' শব্দের অর্থ কী?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
+40. **'Quarterly' শব্দের অর্থ কী?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
    (ক) সাপ্তাহিক  
    (খ) পাক্ষিক  
    (গ) মাসিক  
    (ঘ) ত্রৈমাসিক
 
-40. **What is the correct antonym of 'Panic'?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
+41. **What is the correct antonym of 'Panic'?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
    (ক) laugh  
    (খ) relaxed  
    (গ) sit  
    (ঘ) meditate
 
-41. **A song expressing grief is called ______** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
+42. **A song expressing grief is called ______** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
    (ক) Balled  
    (খ) Elegy  
    (গ) Hymn  
    (ঘ) Dirge
 
-42. **The word ‘Imbibe’ means-** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
+43. **The word ‘Imbibe’ means-** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
    (a) to learn  
    (b) to cry  
    (c) to drink  
    (d) to acquire  
    **Ans: c**
 
-43. **Synonym of "Reverently" is ______ ?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
+44. **Synonym of "Reverently" is ______ ?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
    (ক) Adversely  
    (খ) Negatively  
    (গ) Disapprovingly  
    (ঘ) Respectfully
 
-44. **"Proportion" means ______ ?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
+45. **"Proportion" means ______ ?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
    (ক) Aggregate  
    (খ) ensemble  
    (গ) bulk  
    (ঘ) ratio
 
-45. **Which one word is closest in meaning to 'Franchise'?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
+46. **Which one word is closest in meaning to 'Franchise'?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
    a) privilege  
    b) superficial  
    c) frankness  
    d) openness
 
-46. **The people who carry a coffin at a funeral are called ________** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
+47. **The people who carry a coffin at a funeral are called ________** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
    a) undertakers  
    b) supporters  
    c) pallbearers  
    d) mourners
 
-47. **Which phrase contains words opposed to each other in meaning?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
+48. **Which phrase contains words opposed to each other in meaning?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
    a) heat and dust  
    b) reproduction and death  
    c) hopes and aspirations  
    d) emerged and advanced
 
-48. **The ________ of the forest will result in the ________ of many animal species.** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
+49. **The ________ of the forest will result in the ________ of many animal species.** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
    a) destruction / disappear  
    b) destruction / disappearance  
    c) destructing / disappear  
    d) destruct/disappearance
 
-49. **What is the antonym of “Segregate”?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
+50. **What is the antonym of “Segregate”?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
    a. isolate  
    b. combine  
    c. divide  
    d. severs
 
-50. **What is the synonym of the word “Erudite”?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
+51. **What is the synonym of the word “Erudite”?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
    a. knowledgeable  
    b. angry  
    c. illiterate  
    d. smart
 
-51. **Love for the whole world is called ______ .** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
+52. **Love for the whole world is called ______ .** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
    a) Philanthropy  
    b) Misogyny  
    c) Benevolence  
    d) Misanthropy
 
-52. **Misanthropist means-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
+53. **Misanthropist means-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
    a) One who flirts with ladies  
    b) A person of narrow views  
    c) A hater of mankind  
    d) One who believe that God is in everything
 
-53. **Choose the pair of words that expresses a relationship similar to that of “Harm:Damage”=** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
+54. **Choose the pair of words that expresses a relationship similar to that of “Harm:Damage”=** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
    (a) Sweet:Sour  
    (b) Injure:Incapacitate  
    (c) Stout:Weak  
    (d) Hook:Crook
 
-54. **Give the antonym of the word 'transitory'.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
+55. **Give the antonym of the word 'transitory'.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
    (a) temporary  
    (b) permanent  
    (c) transparent  
    (d) short-lived
 
-55. **Synonym of "Bargain" is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)]*  
+56. **Synonym of "Bargain" is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)]*  
    (a) Dissent  
    (b) Quarrel  
    (c) Stipulation  
@@ -1582,73 +1606,73 @@
    গ. Moron
    ঘ. Deep
 
-56. **Our Fates Seemed Intertwined. Which one is similar to the underlined word?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 147 (ET: IBA)]*  
+57. **Our Fates Seemed Intertwined. Which one is similar to the underlined word?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 147 (ET: IBA)]*  
    A. Complicated  
    B. Destined  
    C. Linked  
    D. Complex
 
-57. **Find the synonym of the word Morose.** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 147 (ET: IBA)]*  
+58. **Find the synonym of the word Morose.** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 147 (ET: IBA)]*  
    A. Annoyed  
    B. Gloomy  
    C. Moody  
    D. Displeased
 
-58. **The antonym of the word Terrible is:** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 147 (ET: IBA)]*  
+59. **The antonym of the word Terrible is:** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 147 (ET: IBA)]*  
    A. Soothing  
    B. Frightening  
    C. Scaring  
    D. Horrible
 
-59. **A legal authorization of debtors to postpone payment is known as:** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 147 (ET: IBA)]*  
+60. **A legal authorization of debtors to postpone payment is known as:** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 147 (ET: IBA)]*  
    A. Moratorium  
    B. Deferment  
    C. Preemption  
    D. Bed debt
 
-60. **Initiative এর বিপরীত শব্দ কোনটি?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
+61. **Initiative এর বিপরীত শব্দ কোনটি?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
    a) Non Initiative  
    b) Iminitiative  
    c) Uninitiative  
    d) None of these.
 
-61. **Obligate এর adjective form কোনটি?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
+62. **Obligate এর adjective form কোনটি?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
    a) Obligatory  
    b) Obligative  
    c) Obligator  
    d) Obligate
 
-62. **To do away with meaning.** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
+63. **To do away with meaning.** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
    a) To get rid of something or stop using something  
    b) To do pass away  
    c) To remove it completely or put an end to it  
    d) all of these
 
-63. **Spring এর past form.** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
+64. **Spring এর past form.** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
    a) Sprang  
    b) Springed  
    c) Spring  
    d) All of these
 
-64. **Brochure means;** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
+65. **Brochure means;** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
    ক. Opening  
    খ. Bureau  
    গ. Consor  
    ঘ. Pamphlet
 
-65. **What is the synonym of 'Incite'?** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
+66. **What is the synonym of 'Incite'?** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
    ক. Urge  
    খ. Permit  
    গ. Instigate  
    ঘ. Deceive
 
-66. **What is the antonym of 'noble'?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
+67. **What is the antonym of 'noble'?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
    (a) Grand  
    (b) dignified  
    (c) elevated  
    (d) mean
 
-67. **What is the synonym of 'pardon'?** *[BPSC Senior Instructor (MEW) 2021 compact it 147 (ET: N/A)]*  
+68. **What is the synonym of 'pardon'?** *[BPSC Senior Instructor (MEW) 2021 compact it 147 (ET: N/A)]*  
    (a) Condemne  
    (b) accuse  
    (c) forgive  
@@ -1739,7 +1763,7 @@
 15. **To bring of - অর্থ কি?** *[BTRC Assistant Director (Technical) 2022 compact it 65 (ET: MIST)]*  
    উত্তর: Look after a child until it an adult
 
-16. **'A cook and bull story' means —** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
+16. **'A cock and bull story' means —** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
    (ক) An animal story  
    (খ) A comedy  
    (গ) A story about birds  
@@ -1939,7 +1963,7 @@
    (c) Sir Don Bradman  
    (d) Tiger Woods
 
-20. **"Glimpes of world history " was written by** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 137 (ET: BUET)]*  
+20. **"Glimpses of world history " was written by** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 137 (ET: BUET)]*  
    a) leo Tolstoy  
    b) Jawaharlal Nehru  
    c) A.P.J abdul kalam  

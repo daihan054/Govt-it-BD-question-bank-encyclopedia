@@ -2,13 +2,27 @@
 **Table of Contents** — 7 subtopics · 89 questions
 
 - [Process Management & Scheduling (25)](#process-management--scheduling-25)
-  - [Previous Year Questions (25)](#previous-year-questions-25)
+  - [Process States & Scheduling (21)](#process-states--scheduling-21)
+    - [Previous Year Questions (21)](#previous-year-questions-21)
+  - [Digital Logic Circuits (1)](#digital-logic-circuits-1)
+    - [Previous Year Questions (1)](#previous-year-questions-1)
+  - [Virtual Memory & Paging (1)](#virtual-memory--paging-1)
+    - [Previous Year Questions (1)](#previous-year-questions-1-1)
+  - [File System Mounting (1)](#file-system-mounting-1)
+    - [Previous Year Questions (1)](#previous-year-questions-1-2)
+  - [OS Kernel Concept (1)](#os-kernel-concept-1)
+    - [Previous Year Questions (1)](#previous-year-questions-1-3)
 - [OS Concepts & Multiprogramming (20)](#os-concepts--multiprogramming-20)
   - [Previous Year Questions (20)](#previous-year-questions-20)
 - [Linux Commands & Administration (16)](#linux-commands--administration-16)
-  - [Previous Year Questions (16)](#previous-year-questions-16)
+  - [Linux/UNIX Commands & Administration (14)](#linuxunix-commands--administration-14)
+    - [Previous Year Questions (14)](#previous-year-questions-14)
+  - [Database Roles & Privileges (1)](#database-roles--privileges-1)
+    - [Previous Year Questions (1)](#previous-year-questions-1-4)
+  - [Windows Networking Utilities (1)](#windows-networking-utilities-1)
+    - [Previous Year Questions (1)](#previous-year-questions-1-5)
 - [Virtual Memory & Paging (14)](#virtual-memory--paging-14)
-  - [Previous Year Questions (14)](#previous-year-questions-14)
+  - [Previous Year Questions (14)](#previous-year-questions-14-1)
 - [Deadlock (8)](#deadlock-8)
   - [Previous Year Questions (8)](#previous-year-questions-8)
 - [File Systems & Disk Management (4)](#file-systems--disk-management-4)
@@ -22,7 +36,9 @@
 
 ## Process Management & Scheduling (25)
 
-### Previous Year Questions (25)
+### Process States & Scheduling (21)
+
+#### Previous Year Questions (21)
 
 1. **Which technique helps prevent starvation in priority scheduling?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Thrashing  
@@ -123,7 +139,101 @@
    answer: b — Sleep  
    explanation: The standard states are new, ready, running, waiting/blocked and terminated; "sleep" is not one of them.
 
-12. **A jet Aircraft employs a system for monitoring the rpm, pressure and temperature values of its engines using sensors that operate as follows:** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 179 (ET: N/A)]*  
+12. **The maximum number of processes that can be in ready state in computer system with n CPU's is—** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 204 (ET: AUST)]*  
+   A) n  
+   B) \text{n}^2  
+   C) 2n  
+   D) independent of n
+
+   answer: D — independent of n  
+   explanation: Ready simply means waiting for a CPU, so any number of processes can queue there regardless of how many CPUs exist.
+
+13. **In UNIX, processes that have finished execution but have not yet had their status collected are known as-** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 205 (ET: AUST)]*  
+   A) Sleeping processes  
+   B) Stopped processes  
+   C) Zombie processes  
+   D) Orphan processes
+
+   answer: C — Zombie processes  
+   explanation: A zombie has finished but its entry stays in the process table until the parent calls wait() to collect the exit status.
+
+14. **Which of the following process scheduling algorithm may lead to starvation?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 206 (ET: AUST)]*  
+   A) FIFO  
+   B) Round Robin  
+   C) Shortest Job Next  
+   D) None of these
+
+   answer: C — Shortest Job Next  
+   explanation: A steady supply of short jobs can keep a long job waiting forever, which is starvation.
+
+15. **A common representation of process scheduling is -** *[BPSC Assistant Maintenance Engineer 2019 compact it 192 (ET: N/A)]*  
+   (a) Static diagram  
+   (b) Scheduling queues  
+   (c) Queuing diagram  
+   (d) Process control block
+
+   answer: c — Queuing diagram  
+   explanation: A queueing diagram shows the ready queue, device queues and how processes move between them.
+
+16. **The scheduling queue is generally stored as-** *[BPSC Assistant Maintenance Engineer 2019 compact it 193 (ET: N/A)]*  
+   (a) A liner array  
+   (b) A stack  
+   (c) A linked list  
+   (d) A tree
+
+   answer: c — A linked list  
+   explanation: A linked list lets processes be inserted and removed anywhere without shifting, which suits a scheduling queue.
+
+17. **To execute a program, an OS creates a number of ________, each one for, running a different program.** *[BPSC Assistant Maintenance Engineer 2019 compact it 194 (ET: N/A)]*  
+   (a) Processors  
+   (b) Threads  
+   (c) Virtual processors  
+   (d) Kernel
+
+   answer: c — Virtual processors  
+   explanation: Multiprogramming gives each running program the illusion of having its own processor, which the OS multiplexes onto the real CPU. 
+
+18. **What is long term scheduling?** *[Combined 3 Bank Assistant Programmer 2018 compact it 230 (ET: N/A)]*  
+   A) It selects which process has to be brought into the ready queue  
+   B) It selects which process has to be executed next and allocates CPU  
+   C) It selects which process to remove from memory by swapping  
+   D) It selects which process needs to be killed next
+
+   answer: A — It selects which process has to be brought into the ready queue  
+   explanation: The long-term (job) scheduler controls the degree of multiprogramming by admitting jobs from disk into memory.
+
+19. **Multi-Threaded programs are-** *[Combined 3 Bank Assistant Programmer 2018 compact it 230 (ET: N/A)]*  
+   A) Lesser prone to deadlocks  
+   B) more prone to deadlocks  
+   C) not at all prone to deadlock  
+   D) always results in deadlocks
+
+   answer: B — more prone to deadlocks  
+   explanation: Threads share resources and take locks, so circular waits between them are easy to create.
+
+20. **The interval from the time of submission of a process to the time of completion is termed is ________.** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 259 (ET: N/A)]*  
+   A) Waiting time  
+   B) processing time  
+   C) turnaround time  
+   D) throughput
+
+   answer: C — turnaround time  
+   explanation: Turnaround time is the total elapsed time from submission to completion.
+
+21. **Which of the following is not the state of a process in process Control Block (PCB)?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 260 (ET: N/A)]*  
+   A) Old  
+   B) New  
+   C) waiting  
+   D) Running
+
+   answer: A — Old  
+   explanation: The states recorded in a PCB are new, ready, running, waiting and terminated — there is no "old" state.
+
+### Digital Logic Circuits (1)
+
+#### Previous Year Questions (1)
+
+1. **A jet Aircraft employs a system for monitoring the rpm, pressure and temperature values of its engines using sensors that operate as follows:** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 179 (ET: N/A)]*  
    RPM sensor (R) output = 0 only when \text{speed} < 4800\text{rpm}  
    Pressure sensor (P) output = 0 only when \text{pressure} < 220\text{ psi}  
    Temperature sensor (T) output = 0 only when \text{temperature} < 200^{\circ}\text{F}  
@@ -148,79 +258,11 @@
    answer: c — Option (a) and (b)  
    explanation: The circuit gives W = T·(P + R̄), so the light comes on when the temperature is high and either the pressure is high or the speed is low.
 
-13. **The maximum number of processes that can be in ready state in computer system with n CPU's is—** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 204 (ET: AUST)]*  
-   A) n  
-   B) \text{n}^2  
-   C) 2n  
-   D) independent of n
+### Virtual Memory & Paging (1)
 
-   answer: D — independent of n  
-   explanation: Ready simply means waiting for a CPU, so any number of processes can queue there regardless of how many CPUs exist.
+#### Previous Year Questions (1)
 
-14. **In UNIX, processes that have finished execution but have not yet had their status collected are known as-** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 205 (ET: AUST)]*  
-   A) Sleeping processes  
-   B) Stopped processes  
-   C) Zombie processes  
-   D) Orphan processes
-
-   answer: C — Zombie processes  
-   explanation: A zombie has finished but its entry stays in the process table until the parent calls wait() to collect the exit status.
-
-15. **Which of the following process scheduling algorithm may lead to starvation?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 206 (ET: AUST)]*  
-   A) FIFO  
-   B) Round Robin  
-   C) Shortest Job Next  
-   D) None of these
-
-   answer: C — Shortest Job Next  
-   explanation: A steady supply of short jobs can keep a long job waiting forever, which is starvation.
-
-16. **A common representation of process scheduling is -** *[BPSC Assistant Maintenance Engineer 2019 compact it 192 (ET: N/A)]*  
-   (a) Static diagram  
-   (b) Scheduling queues  
-   (c) Queuing diagram  
-   (d) Process control block
-
-   answer: c — Queuing diagram  
-   explanation: A queueing diagram shows the ready queue, device queues and how processes move between them.
-
-17. **The scheduling queue is generally stored as-** *[BPSC Assistant Maintenance Engineer 2019 compact it 193 (ET: N/A)]*  
-   (a) A liner array  
-   (b) A stack  
-   (c) A linked list  
-   (d) A tree
-
-   answer: c — A linked list  
-   explanation: A linked list lets processes be inserted and removed anywhere without shifting, which suits a scheduling queue.
-
-18. **To execute a program, an OS creates a number of ________, each one for, running a different program.** *[BPSC Assistant Maintenance Engineer 2019 compact it 194 (ET: N/A)]*  
-   (a) Processors  
-   (b) Threads  
-   (c) Virtual processors  
-   (d) Kernel
-
-   answer: c — Virtual processors  
-   explanation: Multiprogramming gives each running program the illusion of having its own processor, which the OS multiplexes onto the real CPU. 
-
-19. **What is long term scheduling?** *[Combined 3 Bank Assistant Programmer 2018 compact it 230 (ET: N/A)]*  
-   A) It selects which process has to be brought into the ready queue  
-   B) It selects which process has to be executed next and allocates CPU  
-   C) It selects which process to remove from memory by swapping  
-   D) It selects which process needs to be killed next
-
-   answer: A — It selects which process has to be brought into the ready queue  
-   explanation: The long-term (job) scheduler controls the degree of multiprogramming by admitting jobs from disk into memory.
-
-20. **Multi-Threaded programs are-** *[Combined 3 Bank Assistant Programmer 2018 compact it 230 (ET: N/A)]*  
-   A) Lesser prone to deadlocks  
-   B) more prone to deadlocks  
-   C) not at all prone to deadlock  
-   D) always results in deadlocks
-
-   answer: B — more prone to deadlocks  
-   explanation: Threads share resources and take locks, so circular waits between them are easy to create.
-
-21. **When there is a large logical address space, the best way of paging would be ________.** *[Combined 3 Bank Assistant Programmer 2018 compact it 231 (ET: N/A)]*  
+1. **When there is a large logical address space, the best way of paging would be ________.** *[Combined 3 Bank Assistant Programmer 2018 compact it 231 (ET: N/A)]*  
    A) Not to page  
    B) a two-level paging algorithm  
    C) not all prone to deadlock  
@@ -229,7 +271,11 @@
    answer: B — a two-level paging algorithm  
    explanation: A single page table for a huge address space would be enormous, so it is itself paged into a two-level (or deeper) structure.
 
-22. **What is the mounting of file system?** *[Combined 3 Bank Assistant Programmer 2018 compact it 231 (ET: N/A)]*  
+### File System Mounting (1)
+
+#### Previous Year Questions (1)
+
+1. **What is the mounting of file system?** *[Combined 3 Bank Assistant Programmer 2018 compact it 231 (ET: N/A)]*  
    A) creating of a file system  
    B) deleting a file system  
    C) attaching portion of the file system into a directory structure  
@@ -238,7 +284,11 @@
    answer: C — attaching portion of the file system into a directory structure  
    explanation: Mounting grafts a file system onto a directory (the mount point) so its contents become reachable from the main tree.
 
-23. **The main program in an operating system is called:** *[Combined 3 Bank Assistant Programmer 2018 compact it 232 (ET: N/A)]*  
+### OS Kernel Concept (1)
+
+#### Previous Year Questions (1)
+
+1. **The main program in an operating system is called:** *[Combined 3 Bank Assistant Programmer 2018 compact it 232 (ET: N/A)]*  
    A) kernel  
    B) file manager  
    C) Directory  
@@ -246,24 +296,6 @@
 
    answer: A — kernel  
    explanation: The kernel is the core of the OS, managing memory, processes, devices and system calls.
-
-24. **The interval from the time of submission of a process to the time of completion is termed is ________.** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 259 (ET: N/A)]*  
-   A) Waiting time  
-   B) processing time  
-   C) turnaround time  
-   D) throughput
-
-   answer: C — turnaround time  
-   explanation: Turnaround time is the total elapsed time from submission to completion.
-
-25. **Which of the following is not the state of a process in process Control Block (PCB)?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 260 (ET: N/A)]*  
-   A) Old  
-   B) New  
-   C) waiting  
-   D) Running
-
-   answer: A — Old  
-   explanation: The states recorded in a PCB are new, ready, running, waiting and terminated — there is no "old" state.
 
 ## OS Concepts & Multiprogramming (20)
 
@@ -451,7 +483,9 @@
 
 ## Linux Commands & Administration (16)
 
-### Previous Year Questions (16)
+### Linux/UNIX Commands & Administration (14)
+
+#### Previous Year Questions (14)
 
 1. **Which Linux command displays running processes in real time?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) mkdir  
@@ -552,7 +586,38 @@
    answer: a — chmod -R a+x progs  
    explanation: -R applies the change recursively through the directory, and a+x adds execute permission for all users.
 
-12. **USER150, USER153 can do certain tasks and USER151, USER152 can also do certain tasks as depicted in the picture. For this reason, two ________ have been created.** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 179 (ET: N/A)]*
+12. **In UNIX, the login prompt can be changed by changing the content of the file-** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 205 (ET: AUST)]*  
+   A) gettydefs  
+   B) contrab  
+   C) inittab  
+   D) init
+
+   answer: A — gettydefs  
+   explanation: /etc/gettydefs holds the terminal line settings and the login prompt string that getty displays.
+
+13. **Which of the following UNIX commands allows scheduling a program to be executed at specifies time?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 205 (ET: AUST)]*  
+   A) nice  
+   B) cron  
+   C) date and time  
+   D) schedule
+
+   answer: B — cron  
+   explanation: The cron daemon runs jobs at the times listed in crontab.
+
+14. **What command is used to remove files UNIX?** *[BREB Assistant Junior Engineer (IT) 2019 compact it 218 (ET: N/A)]*  
+   A) dm  
+   B) rm  
+   C) delete  
+   D) erase
+
+   answer: B — rm  
+   explanation: rm removes files, and rm -r removes directories with their contents.
+
+### Database Roles & Privileges (1)
+
+#### Previous Year Questions (1)
+
+1. **USER150, USER153 can do certain tasks and USER151, USER152 can also do certain tasks as depicted in the picture. For this reason, two ________ have been created.** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 179 (ET: N/A)]*
    ```
    CREATE                    SELECT                   INSERT
    TABLE                   ON Orders                 ON Orders
@@ -573,34 +638,11 @@
    answer: a — Roles  
    explanation: A role bundles a set of privileges and is granted to several users at once, which is exactly the grouping shown.
 
-13. **In UNIX, the login prompt can be changed by changing the content of the file-** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 205 (ET: AUST)]*  
-   A) gettydefs  
-   B) contrab  
-   C) inittab  
-   D) init
+### Windows Networking Utilities (1)
 
-   answer: A — gettydefs  
-   explanation: /etc/gettydefs holds the terminal line settings and the login prompt string that getty displays.
+#### Previous Year Questions (1)
 
-14. **Which of the following UNIX commands allows scheduling a program to be executed at specifies time?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 205 (ET: AUST)]*  
-   A) nice  
-   B) cron  
-   C) date and time  
-   D) schedule
-
-   answer: B — cron  
-   explanation: The cron daemon runs jobs at the times listed in crontab.
-
-15. **What command is used to remove files UNIX?** *[BREB Assistant Junior Engineer (IT) 2019 compact it 218 (ET: N/A)]*  
-   A) dm  
-   B) rm  
-   C) delete  
-   D) erase
-
-   answer: B — rm  
-   explanation: rm removes files, and rm -r removes directories with their contents.
-
-16. **You need to determine whether IP information has been assigned to your Windows NT. Which utility should you use?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 250 (ET: N/A)]*  
+1. **You need to determine whether IP information has been assigned to your Windows NT. Which utility should you use?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 250 (ET: N/A)]*  
    A) NBTSTAT  
    B) NETSTAT  
    C) IPCONFIG  

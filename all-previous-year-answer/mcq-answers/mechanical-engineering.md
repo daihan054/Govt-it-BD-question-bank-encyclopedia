@@ -274,16 +274,7 @@
    answer: খ — Elastomer  
    explanation: Rubber is an elastomer — a polymer that stretches greatly and returns to its original shape.
 
-6. **কোনটি Mechanical Property?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
-   (ক) Density  
-   (খ) Thermal conductivity  
-   (গ) Hardness  
-   (ঘ) Porosity
-
-   answer: গ — Hardness  
-   explanation: Hardness measures resistance to indentation and wear, which is a mechanical property; density, thermal conductivity and porosity are physical properties.
-
-7. **কোন ধাতুর Ductility সর্বোচ্চ?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
+6. **কোন ধাতুর Ductility সর্বোচ্চ?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
    (ক) Mild steel  
    (খ) Copper  
    (গ) Zinc  
@@ -292,11 +283,29 @@
    answer: খ — Copper  
    explanation: Copper's face-centred cubic structure lets it deform a great deal before fracture, making it the most ductile of the four.
 
+7. **কোনটি Mechanical Property?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
+   (ক) Density  
+   (খ) Thermal conductivity  
+   (গ) Hardness  
+   (ঘ) Porosity
+
+   answer: গ — Hardness  
+   explanation: Hardness measures resistance to indentation and wear, which is a mechanical property; density, thermal conductivity and porosity are physical properties.
+
 ## Machining & Workshop Practice (6)
 
 ### Previous Year Questions (6)
 
-1. **টুল ম্যাটেরিয়াল হিসেবে ব্যবহৃত হয়-** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
+1. **ড্রিলিং মেশিন কর্তৃক কোন অপারেশন সম্পন্ন করা হয়-** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
+   (ক) Spot facing  
+   (খ) Reaming  
+   (গ) Boring  
+   (ঘ) সবকটি
+
+   answer: ঘ — সবকটি  
+   explanation: A drilling machine can also perform spot facing, reaming, boring, counterboring and tapping with the right tool.
+
+2. **টুল ম্যাটেরিয়াল হিসেবে ব্যবহৃত হয়-** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
    (ক) টুল স্টিল  
    (খ) কার্বন স্টিল  
    (গ) সিরামিক স্টিল  
@@ -305,7 +314,7 @@
    answer: ক — টুল স্টিল  
    explanation: Tool steel is hardened high-carbon alloy steel that keeps a cutting edge under heat and pressure.
 
-2. **Screw thread Gi Major Dia. I Minor dia. এর পার্থক্য-** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
+3. **Screw thread Gi Major Dia. I Minor dia. এর পার্থক্য-** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
    (ক) Depth of thread  
    (খ) Depth of teeth  
    (গ) Pitch  
@@ -314,7 +323,7 @@
    answer: ক — Depth of thread  
    explanation: The major and minor diameters differ by twice the thread depth, so the depth of thread is what separates them radially. 
 
-3. **Planer Machine এ কার্যবস্তু-** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
+4. **Planer Machine এ কার্যবস্তু-** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
    (ক) স্থির থাকে  
    (খ) চলমান থাকে  
    (গ) উভয়ই চলমান থাকে  
@@ -323,7 +332,7 @@
    answer: খ — চলমান থাকে  
    explanation: On a planer the table carrying the workpiece reciprocates while the tool stays fixed and feeds sideways; a shaper is the opposite.
 
-4. **নাট ও বোল্ট কর্তৃক গঠিত জোড়া হলো-** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
+5. **নাট ও বোল্ট কর্তৃক গঠিত জোড়া হলো-** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
    (ক) টার্নিং জোড়া  
    (খ) রোলিং জোড়া  
    (গ) স্ক্রু জোড়া  
@@ -332,7 +341,7 @@
    answer: গ — স্ক্রু জোড়া  
    explanation: A nut on a bolt turns and advances along the axis at the same time, which is a screw pair.
 
-5. **Dead centre কোন মেশিনে থাকে?** *[BPSC Senior Instructor (MEW) 2021 compact it 147 (ET: N/A)]*  
+6. **Dead centre কোন মেশিনে থাকে?** *[BPSC Senior Instructor (MEW) 2021 compact it 147 (ET: N/A)]*  
    (a) Lathe  
    (b) Shaper  
    (c) Milling  
@@ -340,15 +349,6 @@
 
    answer: a — Lathe  
    explanation: The dead centre sits in the tailstock of a lathe and supports the free end of the workpiece without rotating.
-
-6. **ড্রিলিং মেশিন কর্তৃক কোন অপারেশন সম্পন্ন করা হয়-** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
-   (ক) Spot facing  
-   (খ) Reaming  
-   (গ) Boring  
-   (ঘ) সবকটি
-
-   answer: ঘ — সবকটি  
-   explanation: A drilling machine can also perform spot facing, reaming, boring, counterboring and tapping with the right tool.
 
 ## Industrial & Production Engineering (3)
 

@@ -412,34 +412,7 @@
    answer: D — API  
    explanation: Sockets and Winsock are programming interfaces that let applications call network services, which makes them APIs.
 
-41. **If the voice channel is free in PSTN then what would be the maximum data rate supported by 3.1 KHz bandwidth of voice channel?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
-   A. 4000 bps  
-   B. 5000 bps  
-   C. 6000 bps  
-   D. 8000 bps
-
-   answer: C — 6000 bps  
-   explanation: By Nyquist the maximum binary signalling rate is 2 × bandwidth = 2 × 3100 ≈ 6200 bps, which matches the 6000 bps option.
-
-42. **Which one transfers data at the highest speed?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
-   A. UTP  
-   B. STP  
-   C. Co-axial-cable  
-   D. Fiber optic cable
-
-   answer: D — Fiber optic cable  
-   explanation: Optical fibre carries light and offers far higher bandwidth and speed than any copper cable.
-
-43. **Which one acts as the backbone of global village?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
-   A. Hardware  
-   B. Software  
-   C. Networks and connectivity  
-   D. Data
-
-   answer: C — Networks and connectivity  
-   explanation: The global village exists because networks connect people worldwide; hardware, software and data ride on that connectivity.
-
-44. **The ratio of number of successful calls to the number of all call attempts is known as:** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 200 (ET: IBA)]*  
+41. **The ratio of number of successful calls to the number of all call attempts is known as:** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 200 (ET: IBA)]*  
    A. Call back rate (CBR)  
    B. Call completion rate (CCR)  
    C. Busy hour call rate (BHCR)  
@@ -448,7 +421,7 @@
    answer: B — Call completion rate (CCR)  
    explanation: CCR is the proportion of attempted calls that are successfully connected.
 
-45. **What is the acceptance value of dividing point between the wander and jitter?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
+42. **What is the acceptance value of dividing point between the wander and jitter?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
    A. 200 Hz  
    B. 50 Hz  
    C. 20 Hz  
@@ -456,6 +429,33 @@
 
    answer: D — 10 Hz  
    explanation: Phase variation faster than 10 Hz is called jitter and slower than 10 Hz is called wander.
+
+43. **If the voice channel is free in PSTN then what would be the maximum data rate supported by 3.1 KHz bandwidth of voice channel?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
+   A. 4000 bps  
+   B. 5000 bps  
+   C. 6000 bps  
+   D. 8000 bps
+
+   answer: C — 6000 bps  
+   explanation: By Nyquist the maximum binary signalling rate is 2 × bandwidth = 2 × 3100 ≈ 6200 bps, which matches the 6000 bps option.
+
+44. **Which one transfers data at the highest speed?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
+   A. UTP  
+   B. STP  
+   C. Co-axial-cable  
+   D. Fiber optic cable
+
+   answer: D — Fiber optic cable  
+   explanation: Optical fibre carries light and offers far higher bandwidth and speed than any copper cable.
+
+45. **Which one acts as the backbone of global village?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
+   A. Hardware  
+   B. Software  
+   C. Networks and connectivity  
+   D. Data
+
+   answer: C — Networks and connectivity  
+   explanation: The global village exists because networks connect people worldwide; hardware, software and data ride on that connectivity.
 
 46. **Which of the following defines the addressing capabilities of the networking?** *[Combined Bank Senior Officer (IT) 2018 compact it 223 (ET: DU)]*  
    A) OSL  
