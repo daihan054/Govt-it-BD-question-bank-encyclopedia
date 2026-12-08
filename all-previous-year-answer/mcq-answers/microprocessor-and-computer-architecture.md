@@ -371,6 +371,7 @@
    (d) None
 
    answer: b — Computer architecture
+   explanation: Computer architecture (the instruction set and programmer's view) is the interface that links hardware and software.
 
 9. **In a Von Neumann architecture, where are the data and instructions stored?** *[nipu bhai mcq 237]*  
    (a) CPU  
@@ -379,6 +380,7 @@
    (d) Registers
 
    answer: c — Main memory
+   explanation: In a von Neumann architecture, data and instructions are kept in the same main memory.
 
 10. **Which of the following is the correct order of the CPU components that process data?** *[nipu bhai mcq 243]*  
    (a) CU → ALU → Register  
@@ -387,6 +389,7 @@
    (d) Register → ALU → CU
 
    answer: d — Register → ALU → CU
+   explanation: In this book's order, data is taken from registers, the ALU processes it, and the CU controls the whole process.
 
 11. **Which register in a CPU holds the result of an arithmetic or logical operation?** *[nipu bhai mcq 246]*  
    (a) Memory Address Register (MAR)  
@@ -395,6 +398,7 @@
    (d) Instruction Register (IR)
 
    answer: b — Accumulator (AC)
+   explanation: The accumulator (AC) holds the result of arithmetic and logic operations.
 
 12. **What is Microprocessor?** *[nipu bhai mcq 274]*  
    (a) A multipurpose PLD that accepts binary data as input  
@@ -403,6 +407,7 @@
    (d) A multipurpose PLD that accepts prime numbers as input
 
    answer: a — A multipurpose PLD that accepts binary data as input
+   explanation: A microprocessor is a multipurpose, programmable logic device that takes binary data as input, processes it by instructions and gives binary output.
 
 13. **What is the role of a microprocessor in a computer system?** *[nipu bhai mcq 274]*  
    (a) To manage input/output  
@@ -411,6 +416,7 @@
    (d) To provide power to the system
 
    answer: c — To process instructions
+   explanation: The microprocessor (CPU) fetches, decodes and executes instructions, so its main job is processing instructions.
 
 14. **The instruction that is used when either of the logical processors is idle is** *[nipu bhai mcq 276]*  
    (a) HOLD  
@@ -419,6 +425,7 @@
    (d) NONE
 
    answer: c — HALT
+   explanation: In hyper-threading, an idle logical processor runs the HALT instruction so that its resources go to the other logical processor.
 
 15. **The additional functionality that can be placed on the same chip of RISC is ___** *[nipu bhai mcq 276]*  
    (a) Memory management units  
@@ -427,6 +434,7 @@
    (d) RAM, ROM
 
    answer: c — Memory management and floating point arithmetic units
+   explanation: With a RISC design's simple control unit, chip space is left over for an MMU and an FPU on the same chip.
 
 16. **The instruction cycle of a microprocessor consists of:** *[nipu bhai mcq 277]*  
    (a) Fetch and Decode  
@@ -435,6 +443,7 @@
    (d) Only Execute
 
    answer: b — Fetch, Decode, Execute
+   explanation: The basic instruction cycle is Fetch → Decode → Execute.
 
 17. **In a tightly coupled system, when a processor is using the bus then the local bus of other processors is in ______** *[nipu bhai mcq 278]*  
    (a) hold state  
@@ -443,6 +452,7 @@
    (d) low impedance state
 
    answer: b — high impedance state
+   explanation: When one processor is using the common bus, the local bus of the others is put in the high-impedance (tri-state) state.
 
 18. **Communication between processors using a common system bus and common memory takes place in ______** *[nipu bhai mcq 278]*  
    (a) loosely coupled system  
@@ -451,6 +461,7 @@
    (d) none of the mentioned
 
    answer: b — tightly coupled system
+   explanation: In a tightly coupled multiprocessor, processors share a common system bus and memory and communicate through it.
 
 19. **If the segment descriptor bit, S=0, then the descriptor is** *[nipu bhai mcq 278]*  
    (a) data segment descriptor  
@@ -459,6 +470,7 @@
    (d) all of the mentioned
 
    answer: c — system descriptor
+   explanation: In an x86 segment descriptor, S = 0 marks a system descriptor and S = 1 a code or data descriptor.
 
 20. **Each logical processor maintains a set of architecture state which consists of ______** *[nipu bhai mcq 278]*  
    (a) general purpose registers  
@@ -467,6 +479,7 @@
    (d) all of the mentioned
 
    answer: d — all of the mentioned
+   explanation: Each logical processor has its own architecture state: general-purpose registers, control/machine-state registers and an APIC.
 
 21. **What is computer architecture?** *[nipu bhai mcq 267]*  
    (a) set of categories and methods that specify the functioning, organisation, and implementation of computer systems  
@@ -610,6 +623,7 @@
    (d) All of the mentioned
 
    answer: d — All of the mentioned
+   explanation: Changing the mode, changing other processes' priority or accessing another user's memory are all privileged actions, so a user process doing any of them raises a privilege exception.
 
 ### Processor Generations & RISC vs CISC (26)
 
@@ -687,6 +701,7 @@
    (d) Motorola 68000
 
    answer: b — Intel 4004
+   explanation: The Intel 4004 (1971, 4-bit) was the first commercial microprocessor.
 
 3. **Which of the following microprocessors is a 32-bit processor?** *[nipu bhai mcq 278]*  
    (a) 8085  
@@ -695,6 +710,7 @@
    (d) 80386
 
    answer: d — 80386
+   explanation: The 80386 is Intel's first 32-bit processor; the 8085 is 8-bit and the 8086 and 80286 are 16-bit.
 
 4. **Which of the following is a type of microprocessor?** *[nipu bhai mcq 279]*  
    (a) CISC  
@@ -703,6 +719,7 @@
    (d) All of the mentioned
 
    answer: d — All of the mentioned
+   explanation: CISC, RISC and EPIC (e.g. Itanium) are all microprocessor architecture types.
 
 5. **Which type of architecture is used in most modern computers?** *[nipu bhai mcq 268]*  
    (a) Harvard  
@@ -978,6 +995,7 @@
    (d) CPU bus
 
    answer: b — Belongs to the control bus
+   explanation: Read and write signals are control signals, so they belong to the control bus.
 
 6. **How does a microprocessor communicate with memory?** *[nipu bhai mcq 274]*  
    (a) Using interrupts  
@@ -986,6 +1004,7 @@
    (d) Using DMA
 
    answer: b — Using buses
+   explanation: The microprocessor talks to memory over the address, data and control buses.
 
 7. **Which bus carries control signals between CPU and other units?** *[nipu bhai mcq 268]*  
    (a) Data bus  
@@ -1387,6 +1406,7 @@
    (d) EPROM
 
    answer: c — PROM
+   explanation: PROM keeps its data without power (non-volatile), unlike CCDs and RAM; EPROM is also non-volatile, but the book's key is PROM.
 
 2. **Which of the following memory medium is not used as main memory system?** *[nipu bhai mcq 224]*  
    (a) Magnetic core  
@@ -1394,7 +1414,8 @@
    (c) Magnetic tape  
    (d) Both (a) and (c)
 
-   answer: d — Both (a) and (c)
+   answer: c — Magnetic tape
+   explanation: Magnetic core memory was used as main memory in early computers, and semiconductor memory is used today; magnetic tape is sequential-access secondary storage and is never used as main memory.
 
 3. **EE-ROM is** *[nipu bhai mcq 224]*  
    (a) Electrically erasable  
@@ -1403,6 +1424,7 @@
    (d) Effective erasable
 
    answer: a — Electrically erasable
+   explanation: EEPROM (E²PROM) stands for Electrically Erasable PROM.
 
 4. **EPROM consist of** *[nipu bhai mcq 224]*  
    (a) Bipolar transistors  
@@ -1411,6 +1433,7 @@
    (d) Diodes
 
    answer: b — MOSFETs
+   explanation: An EPROM cell is a floating-gate MOSFET.
 
 5. **Which of the following memories has the shortest access time?** *[nipu bhai mcq 224]*  
    (a) Cache memory  
@@ -1418,7 +1441,8 @@
    (c) Magnetic core memory  
    (d) RAM
 
-   answer: b — Magnetic bubble
+   answer: a — Cache memory
+   explanation: Cache (SRAM) has the shortest access time here; magnetic bubble and core memories are much slower.
 
 6. **Semiconductor memory is** *[nipu bhai mcq 225]*  
    (a) Somewhat slower than magnetic core memory  
@@ -1427,6 +1451,7 @@
    (d) None of these
 
    answer: b — A volatile memory
+   explanation: Semiconductor RAM loses its data without power, so it is volatile.
 
 7. **What is the primary purpose of a cache memory?** *[nipu bhai mcq 243]*  
    (a) Store large amounts of data  
@@ -1435,6 +1460,7 @@
    (d) Store permanent data
 
    answer: b — Store frequently accessed data to speed up processing
+   explanation: Cache keeps frequently used data close to the CPU to speed up processing.
 
 8. **Cache memory** *[nipu bhai mcq 244]*  
    (a) Has greater capacity than RAM  
@@ -1443,6 +1469,7 @@
    (d) Faster to access than RAM
 
    answer: d — Faster to access than RAM
+   explanation: Cache is faster than RAM but slower than CPU registers, and it is smaller and volatile.
 
 9. **Which of the following lists memory types from highest to lowest access speed?** *[nipu bhai mcq 244]*  
    (a) Secondary storage, main memory, cache, registers  
@@ -1451,6 +1478,7 @@
    (d) Cache, registers, main memory, secondary storage
 
    answer: c — Registers, cache, main memory, secondary storage
+   explanation: The speed order is Registers > Cache > Main memory > Secondary storage.
 
 10. **Which of the following statements is false about dynamic RAM?** *[nipu bhai mcq 244]*  
    (a) Power consumption of dynamic RAMS is more than that of static RAMS.  
@@ -1458,7 +1486,8 @@
    (c) Dynamic RAMs require a memory refresh cycle after each memory read cycle.  
    (d) Main memory of a general purpose computer system is usually built using dynamic RAMs.
 
-   answer: b — Gate density of dynamic RAMs is higher than that of static RAMS.
+   answer: a — Power consumption of dynamic RAMS is more than that of static RAMS.
+   explanation: DRAM (1 transistor + 1 capacitor per cell) is denser and uses less power than SRAM, so statement (a) is false; reads are destructive and need a rewrite (refresh), and main memory is built from DRAM.
 
 11. **More than one words are put in one cache block to** *[nipu bhai mcq 244]*  
    (a) exploit the temporal locality of reference in a program  
@@ -1467,6 +1496,7 @@
    (d) None of the above
 
    answer: b — exploit the spatial locality of reference in program
+   explanation: Putting neighbouring words in one block exploits spatial locality: nearby words are likely to be used soon.
 
 12. **Which of the following is not a form of main memory?** *[nipu bhai mcq 245]*  
    (a) Instruction cache  
@@ -1475,6 +1505,7 @@
    (d) Translation look-aside buffer
 
    answer: c — Instruction opcode
+   explanation: An opcode is part of an instruction, not a memory; instruction cache, instruction register and TLB are all storage.
 
 13. **A 32-bit address bus allows access to a memory of capacity** *[nipu bhai mcq 245]*  
    (a) 64 MB  
@@ -1483,6 +1514,7 @@
    (d) 4 GB
 
    answer: d — 4 GB
+   explanation: A 32-bit address can reach 2³² = 4 G locations, i.e. 4 GB of byte-addressable memory.
 
 14. **Cache memory enhances** *[nipu bhai mcq 245]*  
    (a) Memory capacity  
@@ -1491,6 +1523,7 @@
    (d) Secondary storage access time
 
    answer: c — Effective memory access time
+   explanation: Cache lowers the average (effective) memory access time.
 
 15. **Which of the following statements is false with regard to fully associative and direct mapped cache organizations?** *[nipu bhai mcq 245]*  
    (a) Direct mapped caches do not need a cache block replacement policy, whereas fully associative caches do.  
@@ -1498,7 +1531,8 @@
    (c) A direct mapped cache is organized according to an 'index', and the 'tag' part of the memory address is stored alongside the data block.  
    (d) Direct mapped caches may produce more misses if programs refer to memory words that occupy a single tag value.
 
-   answer: a — Direct mapped caches do not need a cache block replacement policy, whereas fully associative caches do.
+   answer: d — Direct mapped caches may produce more misses if programs refer to memory words that occupy a single tag value.
+   explanation: Statements (a), (b) and (c) are true. Words with the same tag do not conflict; misses come from different tags sharing an index, so (d) is the false one.
 
 16. **The minimum time delay between the initiations of two independent memory operations is called** *[nipu bhai mcq 246]*  
    (a) Access time  
@@ -1507,6 +1541,7 @@
    (d) Latency time
 
    answer: b — Cycle time
+   explanation: Cycle time is the minimum time between the starts of two successive independent memory operations.
 
 17. **A computer system has 4 K-word cache organized in a block-set-associative manner, with 4 blocks per set, 64 words per block. Memory is word addressable. The number of bits in the SET and WORD fields of the main memory address format is** *[nipu bhai mcq 246]*  
    (a) 15, 4  
@@ -1515,6 +1550,7 @@
    (d) 4, 6
 
    answer: d — 4, 6
+   explanation: Cache blocks = 4096/64 = 64; sets = 64/4 = 16 → SET = 4 bits; words per block 64 → WORD = 6 bits.
 
 18. **According to temporal locality, processes are likely to reference pages that ——** *[nipu bhai mcq 246]*  
    (a) Have been referenced recently  
@@ -1523,6 +1559,7 @@
    (d) None of these
 
    answer: a — Have been referenced recently
+   explanation: Temporal locality means a page referenced recently is likely to be referenced again soon.
 
 19. **In caching system, the memory reference made in any short time interval tend to use only a small fraction of the total memory is called ——** *[nipu bhai mcq 246]*  
    (a) Checker boarding  
@@ -1531,6 +1568,7 @@
    (d) None of these
 
    answer: b — Locality principle
+   explanation: Programs use only a small part of memory in a short time; this is the principle of locality of reference.
 
 20. **The dirty bit(D) is set, before which operation is carried out** *[nipu bhai mcq 274]*  
    (a) write  
@@ -1539,6 +1577,7 @@
    (d) none of the mentioned
 
    answer: a — write
+   explanation: The dirty bit is set when a cache block is written (changed), so the block is written back to memory when replaced.
 
 21. **Which of the following is the fastest memory in a microprocessor system?** *[nipu bhai mcq 278]*  
    (a) Cache  
@@ -1547,6 +1586,7 @@
    (d) Hard disk
 
    answer: a — Cache
+   explanation: Cache is the fastest of these options; registers are faster still but are not listed.
 
 22. **The page table cache is also known as ___** *[nipu bhai mcq 279]*  
    (a) page table storage  
@@ -1555,6 +1595,7 @@
    (d) all of the mentioned
 
    answer: c — translation look aside buffer
+   explanation: The cache for page-table entries is the Translation Look-aside Buffer (TLB).
 
 23. **The small extremely fast, RAM's all called as ______** *[nipu bhai mcq 267]*  
    (a) Heaps  
@@ -1761,6 +1802,7 @@
    (d) ROM
 
    answer: a — Secondary storage
+   explanation: Virtual memory keeps the parts not currently needed on secondary storage (disk) and brings them into RAM when needed.
 
 46. **The associatively mapped virtual memory makes use of ______** *[nipu bhai mcq 273]*  
    (a) TLB  
@@ -1849,6 +1891,7 @@
    (d) 64
 
    answer: b — 16
+   explanation: The 8086 has a 16-bit data bus and 16-bit registers, so it is a 16-bit processor.
 
 2. **Maximum memory addressable by Intel 8086 is:** *[nipu bhai mcq 275]*  
    (a) 64 KB  
@@ -1857,6 +1900,7 @@
    (d) 4 GB
 
    answer: c — 1 MB
+   explanation: The 8086 has 20 address lines, so 2²⁰ = 1 MB.
 
 3. **Number of general-purpose registers in 8086 is:** *[nipu bhai mcq 275]*  
    (a) 4  
@@ -1865,6 +1909,7 @@
    (d) 10
 
    answer: c — 8
+   explanation: The 8086 has 8 general-purpose registers: AX, BX, CX, DX, SP, BP, SI and DI.
 
 4. **Segment registers in 8086 are:** *[nipu bhai mcq 275]*  
    (a) 2  
@@ -1873,6 +1918,7 @@
    (d) 5
 
    answer: c — 4
+   explanation: The 8086 has 4 segment registers: CS, DS, SS and ES.
 
 5. **Each segment in 8086 has a maximum size of:** *[nipu bhai mcq 275]*  
    (a) 16 KB  
@@ -1881,6 +1927,7 @@
    (d) 128 KB
 
    answer: c — 64 KB
+   explanation: The offset is 16 bits, so each segment can be at most 2¹⁶ = 64 KB.
 
 6. **Physical address calculation in 8086 is:** *[nipu bhai mcq 275]*  
    (a) Segment + Offset  
@@ -1889,6 +1936,7 @@
    (d) Offset only
 
    answer: b — Segment × 16 + Offset
+   explanation: Physical address = Segment × 16 (10h) + Offset, which is a 20-bit address.
 
 7. **Instruction queue size in 8086 is:** *[nipu bhai mcq 275]*  
    (a) 3 bytes  
@@ -1897,6 +1945,7 @@
    (d) 12 bytes
 
    answer: b — 6 bytes
+   explanation: The 8086's BIU has a 6-byte instruction queue for prefetching.
 
 8. **The two main units of 8086 are:** *[nipu bhai mcq 275]*  
    (a) ALU & CU  
@@ -1905,6 +1954,7 @@
    (d) CU & MMU
 
    answer: b — EU & BIU
+   explanation: The 8086 has two units: the Execution Unit (EU) and the Bus Interface Unit (BIU).
 
 9. **The flag register in 8086 is of size:** *[nipu bhai mcq 275]*  
    (a) 8 bits  
@@ -1913,6 +1963,7 @@
    (d) 32 bits
 
    answer: c — 16 bits
+   explanation: The 8086 flag register is 16 bits wide, with 9 active flags.
 
 10. **The Intel 8085 microprocessor is a ___ bit processor.** *[nipu bhai mcq 275]*  
    (a) 4  
@@ -1921,6 +1972,7 @@
    (d) 32
 
    answer: b — 8
+   explanation: The 8085 has an 8-bit data bus, so it is an 8-bit processor.
 
 11. **Clock frequency of Intel 8085 is typically:** *[nipu bhai mcq 275]*  
    (a) 1 MHz  
@@ -1929,6 +1981,7 @@
    (d) 12 MHz
 
    answer: b — 3 MHz
+   explanation: The 8085 typically runs at 3 MHz (from a 6 MHz crystal divided by 2).
 
 12. **The Intel 8085 uses how many address lines?** *[nipu bhai mcq 275]*  
    (a) 8  
@@ -1937,6 +1990,7 @@
    (d) 20
 
    answer: c — 16
+   explanation: The 8085 has 16 address lines (A0–A15), addressing 64 KB.
 
 13. **Intel 8086 belongs to which generation of microprocessors?** *[nipu bhai mcq 275]*  
    (a) First  
@@ -1945,6 +1999,7 @@
    (d) Fourth
 
    answer: c — Third
+   explanation: By generation, 4-bit (4004) is first, 8-bit (8080/8085) is second and 16-bit (8086) is third.
 
 14. **The stack in 8086 grows in which direction?** *[nipu bhai mcq 275]*  
    (a) Upward  
@@ -1953,6 +2008,7 @@
    (d) None
 
    answer: b — Downward
+   explanation: In the 8086, SP decreases on PUSH, so the stack grows downward (toward lower addresses).
 
 15. **Which register holds the address of the next instruction to be executed?** *[nipu bhai mcq 276]*  
    (a) SP  
@@ -1961,6 +2017,7 @@
    (d) AX
 
    answer: c — IP
+   explanation: The Program Counter (PC) holds the address of the next instruction to be executed.
 
 16. **Intel 8086 supports how many addressing modes?** *[nipu bhai mcq 276]*  
    (a) 4  
@@ -1969,6 +2026,7 @@
    (d) 10
 
    answer: c — 8
+   explanation: The 8086 has 8 main addressing modes: immediate, register, direct, register indirect, based, indexed, based-indexed and relative/string.
 
 17. **The 8086 divides memory into blocks called:** *[nipu bhai mcq 276]*  
    (a) Words  
@@ -1977,6 +2035,7 @@
    (d) Clusters
 
    answer: b — Segments
+   explanation: The 8086 divides memory into segments of up to 64 KB each.
 
 18. **The minimum and maximum mode in 8086 are decided by:** *[nipu bhai mcq 276]*  
    (a) A15 pin  
@@ -1985,6 +2044,7 @@
    (d) READY pin
 
    answer: b — MN/MX pin
+   explanation: The level on the MN/MX̄ pin selects minimum or maximum mode.
 
 19. **Which of the following is NOT a flag in 8086?** *[nipu bhai mcq 276]*  
    (a) Carry Flag  
@@ -1992,7 +2052,8 @@
    (c) Overflow Flag  
    (d) Program Counter Flag
 
-   answer: b — Zero Flag
+   answer: d — Program Counter Flag
+   explanation: The 8086 has CF, PF, AF, ZF, SF, OF, TF, IF and DF; there is no "Program Counter Flag".
 
 20. **The maximum clock frequency of Intel 8086 is:** *[nipu bhai mcq 276]*  
    (a) 5 MHz  
@@ -2000,7 +2061,8 @@
    (c) 10 MHz  
    (d) 12 MHz
 
-   answer: b — 8 MHz
+   answer: c — 10 MHz
+   explanation: The 8086 came in 5 MHz (8086), 8 MHz (8086-2) and 10 MHz (8086-1) versions, so the maximum is 10 MHz.
 
 21. **In 8086, the BIU (Bus Interface Unit) is responsible for:** *[nipu bhai mcq 276]*  
    (a) Execution of instructions  
@@ -2009,6 +2071,7 @@
    (d) Handling interrupts
 
    answer: b — Fetching instructions and data
+   explanation: The BIU fetches instructions and data from memory, calculates addresses and fills the queue.
 
 22. **Which microprocessor introduced the concept of pipelining first?** *[nipu bhai mcq 276]*  
    (a) Intel 8085  
@@ -2017,6 +2080,7 @@
    (d) Intel 80386
 
    answer: b — Intel 8086
+   explanation: The 8086's instruction queue (fetch overlapping execute) was Intel's first simple pipelining.
 
 23. **The size of an instruction in 8086 can vary from:** *[nipu bhai mcq 276]*  
    (a) 1 to 3 bytes  
@@ -2024,7 +2088,8 @@
    (c) 1 to 6 bytes  
    (d) 1 to 7 bytes
 
-   answer: d — 1 to 7 bytes
+   answer: c — 1 to 6 bytes
+   explanation: An 8086 instruction is 1 to 6 bytes long.
 
 24. **In 8086, the default segment register for stack operations is:** *[nipu bhai mcq 277]*  
    (a) DS  
@@ -2033,6 +2098,7 @@
    (d) ES
 
    answer: b — SS
+   explanation: Stack operations use SS (with SP/BP) by default.
 
 25. **Which register in 8086 holds the address of the next instruction within a code segment?** *[nipu bhai mcq 277]*  
    (a) IP  
@@ -2041,6 +2107,7 @@
    (d) AX
 
    answer: a — IP
+   explanation: In the 8086, IP (Instruction Pointer) holds the offset of the next instruction within CS.
 
 26. **What is the size of the address bus in 8085?** *[nipu bhai mcq 277]*  
    (a) 8 bits  
@@ -2049,6 +2116,7 @@
    (d) 20 bits
 
    answer: c — 16 bits
+   explanation: The 8085 has a 16-bit address bus.
 
 27. **In 8086, which flag is set when the result of an operation is zero?** *[nipu bhai mcq 277]*  
    (a) CF  
@@ -2057,6 +2125,7 @@
    (d) OF
 
    answer: b — ZF
+   explanation: When a result is zero the Zero Flag (ZF) is set to 1.
 
 28. **What is the size of the program counter in 8085?** *[nipu bhai mcq 277]*  
    (a) 8 bits  
@@ -2065,6 +2134,7 @@
    (d) 20 bits
 
    answer: c — 16 bits
+   explanation: The PC holds a 16-bit address, so it is 16 bits.
 
 29. **The 8086 microprocessor can access up to how much memory?** *[nipu bhai mcq 277]*  
    (a) 64 KB  
@@ -2073,6 +2143,7 @@
    (d) 4 GB
 
    answer: c — 1 MB
+   explanation: A 20-bit address bus gives 2²⁰ = 1 MB.
 
 30. **In 8085, which register pair is used as a 16-bit register?** *[nipu bhai mcq 277]*  
    (a) HL  
@@ -2081,6 +2152,7 @@
    (d) All of these
 
    answer: d — All of these
+   explanation: In the 8085, BC, DE and HL can each be used as a 16-bit register pair.
 
 31. **The 8086 microprocessor has how many pins?** *[nipu bhai mcq 277]*  
    (a) 20  
@@ -2089,6 +2161,7 @@
    (d) 64
 
    answer: c — 40
+   explanation: The 8086 comes in a 40-pin DIP package.
 
 32. **Which flag indicates arithmetic overflow in 8086?** *[nipu bhai mcq 277]*  
    (a) CF  
@@ -2097,6 +2170,7 @@
    (d) SF
 
    answer: c — OF
+   explanation: The Overflow Flag (OF) shows signed arithmetic overflow.
 
 33. **The 8085 microprocessor has how many machine cycles?** *[nipu bhai mcq 278]*  
    (a) 2  
@@ -2105,6 +2179,7 @@
    (d) 5
 
    answer: d — 5
+   explanation: This book counts the 8085's basic machine cycles as 5: opcode fetch, memory read, memory write, I/O read and I/O write.
 
 34. **Which of the following is a general-purpose register in Intel 80386/80486?** *[nipu bhai mcq 278]*  
    (a) AX  
@@ -2113,6 +2188,7 @@
    (d) All of the above
 
    answer: d — All of the above
+   explanation: In the 80386/486, AX, BX and CX are the lower 16-bit parts of EAX, EBX and ECX, and are general-purpose registers.
 
 ## Pipelining & Hazards (29)
 
@@ -2286,8 +2362,8 @@
    (c) Both latency and throughput  
    (d) None
 
-   answer: a — Instruction latency  
-   explanation: Pipelining doesn't reduce single instruction latency but increases throughput.
+   answer: d — None
+   explanation: Pipelining does not shorten the latency of a single instruction (it may even grow slightly); it increases throughput, so of the options listed it reduces neither latency nor throughput.
 
 20. **Control hazards in pipeline occur due to:** *[nipu bhai mcq 270]*  
    (a) Branch instructions  
@@ -2322,8 +2398,8 @@
    (c) II and III only  
    (d) I, II and III
 
-   answer: d — I, II and III  
-   explanation: All the statements are true.
+   answer: b — I and III only
+   explanation: I is false, since bypassing cannot fully handle a load-use RAW hazard and a stall is still needed. II is true: register renaming removes all register WAR (and WAW) hazards. III is false, since dynamic branch prediction can reduce control-hazard penalties but cannot remove them. So the untrue statements are I and III (GATE CS 2015).
 
 24. **______ have been developed specifically for pipelined systems.** *[nipu bhai mcq 272]*  
    (a) Utility software  
@@ -2600,6 +2676,7 @@
    (d) 2$^{n+k}$, 2$^{n+1}$
 
    answer: c — 2$^k$.2$^n$
+   explanation: A k-bit opcode allows 2ᵏ operations and an n-bit address allows 2ⁿ memory cells.
 
 19. **In assembly, what does the instruction ADD R1, R2, R3 do?** *[nipu bhai mcq 278]*  
    (a) Adds R1 to R2 and stores in R3  
@@ -2608,6 +2685,7 @@
    (d) Adds R2 to R3 and stores in R1
 
    answer: b — Adds R2 and R3 and stores in R1
+   explanation: In three-address format, the first operand is the destination: R1 ← R2 + R3.
 
 20. **Which of the following addressing method does the instruction, MOV AX,[BX] represent?** *[nipu bhai mcq 279]*  
    (a) register indirect addressing mode  
@@ -2616,6 +2694,7 @@
    (d) register relative addressing mode
 
    answer: a — register indirect addressing mode
+   explanation: [BX] means the operand's address is in a register, which is register indirect addressing.
 
 21. **Which addressing mode uses actual data in the instruction?** *[nipu bhai mcq 268]*  
    (a) Immediate  
@@ -2766,6 +2845,7 @@
    (d) A more efficient I/O mechanism than 'programmed I/O' for single byte transfer operations.
 
    answer: d — A more efficient I/O mechanism than 'programmed I/O' for single byte transfer operations.
+   explanation: For I/O, DMA is more efficient than programmed I/O because the CPU does not have to move each byte itself (this book's key).
 
 8. **Which one is required while establishing the communication link between CPU and peripherals?** *[nipu bhai mcq 245]*  
    (a) Synchronization mechanism  
@@ -2774,6 +2854,7 @@
    (d) All of these
 
    answer: d — All of these
+   explanation: CPU–peripheral communication needs synchronization, signal conversion and operating modes all at once, so an interface is used.
 
 9. **Which one is not a type of I/O channel?** *[nipu bhai mcq 246]*  
    (a) Multiplexer  
@@ -2782,6 +2863,7 @@
    (d) None of these
 
    answer: d — None of these
+   explanation: Multiplexer, selector and block-multiplexer are all types of I/O channel.
 
 10. **The interrupt request that is independent of IF flag is** *[nipu bhai mcq 274]*  
    (a) NMI  
@@ -2790,6 +2872,7 @@
    (d) All of the mentioned
 
    answer: d — All of the mentioned
+   explanation: IF masks only INTR; NMI, TRAP (single step) and divide-by-zero do not depend on IF.
 
 11. **Which type of interrupts are triggered by external devices?** *[nipu bhai mcq 277]*  
    (a) Hardware interrupts  
@@ -2798,6 +2881,7 @@
    (d) Non-maskable interrupts
 
    answer: a — Hardware interrupts
+   explanation: Interrupts raised by external devices on interrupt pins are hardware interrupts.
 
 12. **Which of the following is a non-maskable interrupt in 8085?** *[nipu bhai mcq 277]*  
    (a) RST 5.5  
@@ -2806,6 +2890,7 @@
    (d) TRAP
 
    answer: d — TRAP
+   explanation: TRAP is the 8085's non-maskable, highest-priority interrupt.
 
 13. **Which interrupt type is used by the INT instruction in 8086?** *[nipu bhai mcq 277]*  
    (a) Software interrupt  
@@ -2814,6 +2899,7 @@
    (d) TRAP
 
    answer: a — Software interrupt
+   explanation: The INT n instruction is a software interrupt.
 
 14. **During DMA transfer, the DMA controller takes over the buses to manage the transfer** *[nipu bhai mcq 267]*  
    (a) Directly from CPU to memory  
@@ -2929,6 +3015,7 @@
    (d) JUMP
 
    answer: a — MOV
+   explanation: MOV copies data from memory into a register (or vice versa).
 
 2. **Which instruction sets the carry flag?** *[nipu bhai mcq 274]*  
    (a) CLC  
@@ -2937,6 +3024,7 @@
    (d) STI
 
    answer: b — STC
+   explanation: STC sets CF to 1, CLC clears it, and CLI/STI change IF.
 
 3. **Which instruction is used to restart execution from a specific memory location in 8085?** *[nipu bhai mcq 276]*  
    (a) CALL  
@@ -2945,6 +3033,7 @@
    (d) RET
 
    answer: c — RST
+   explanation: RST n is a one-byte call that restarts execution at a fixed address (n × 8).
 
 4. **Which instruction in 8086 is used to halt the CPU?** *[nipu bhai mcq 276]*  
    (a) JMP  
@@ -2953,6 +3042,7 @@
    (d) INT
 
    answer: c — HLT
+   explanation: HLT stops the CPU until an interrupt or reset.
 
 5. **In 8086, the MOV instruction is used for:** *[nipu bhai mcq 277]*  
    (a) Data transfer  
@@ -2961,6 +3051,7 @@
    (d) Interrupt handling
 
    answer: a — Data transfer
+   explanation: MOV is a data transfer instruction.
 
 6. **Which instruction is used to load the effective address into a register?** *[nipu bhai mcq 277]*  
    (a) LEA  
@@ -2969,6 +3060,7 @@
    (d) LDA
 
    answer: a — LEA
+   explanation: LEA loads the effective address (offset) of the operand into a register.
 
 7. **In 8086, which instruction is used to divide two numbers?** *[nipu bhai mcq 277]*  
    (a) DIV  
@@ -2977,6 +3069,7 @@
    (d) IMUL
 
    answer: a — DIV
+   explanation: DIV divides unsigned numbers (IDIV divides signed ones).
 
 8. **Which instruction is used to multiply numbers in 8086?** *[nipu bhai mcq 277]*  
    (a) ADD  
@@ -2985,6 +3078,7 @@
    (d) INC
 
    answer: b — MUL
+   explanation: MUL multiplies unsigned numbers (IMUL signed ones); the book's key is MUL.
 
 9. **Which of the following is a conditional jump instruction in 8086?** *[nipu bhai mcq 278]*  
    (a) JMP  
@@ -2993,6 +3087,7 @@
    (d) INT
 
    answer: c — JZ
+   explanation: JZ jumps only when ZF = 1, so it is a conditional jump.
 
 10. **The instruction RAL in 8085 performs:** *[nipu bhai mcq 278]*  
    (a) Rotate left without carry  
@@ -3001,6 +3096,7 @@
    (d) Rotate right without carry
 
    answer: b — Rotate left through carry
+   explanation: RAL rotates the accumulator left through carry: CY goes into D0 and D7 goes into CY.
 
 11. **Which instruction in assembly language can exchange the contents of two registers?** *[nipu bhai mcq 278]*  
    (a) MOV  
@@ -3009,6 +3105,7 @@
    (d) ADD
 
    answer: b — XCHG
+   explanation: XCHG swaps the contents of two operands.
 
 12. **Which instruction is used to increment the contents of a register in assembly language?** *[nipu bhai mcq 278]*  
    (a) INC  
@@ -3017,6 +3114,7 @@
    (d) SUB
 
    answer: a — INC
+   explanation: INC adds 1 to a register or memory.
 
 13. **The instruction CALL in 8086 is used for:** *[nipu bhai mcq 278]*  
    (a) Looping  
@@ -3025,6 +3123,7 @@
    (d) Stack pointer initialization
 
    answer: b — Subroutine call
+   explanation: CALL pushes the return address on the stack and jumps to a subroutine.
 
 14. **RET instruction in 8086 is used for:** *[nipu bhai mcq 279]*  
    (a) Returning from an interrupt  
@@ -3033,6 +3132,7 @@
    (d) Returning to DOS
 
    answer: b — Returning from a subroutine
+   explanation: RET pops the return address from the stack and returns from the subroutine (IRET returns from an interrupt).
 
 15. **The two facilities provided by the debugger is ______** *[nipu bhai mcq 274]*  
    (a) Trace points  
@@ -3182,6 +3282,7 @@
    (d) Block
 
    answer: b — Track
+   explanation: Concentric rings on a platter are tracks; tracks are divided into sectors.
 
 2. **Which of the following is not a magnetic memory?** *[nipu bhai mcq 225]*  
    (a) Core  
@@ -3190,6 +3291,7 @@
    (d) Tape
 
    answer: c — Flip-flop
+   explanation: A flip-flop is a semiconductor (electronic) memory element, not a magnetic one.
 
 3. **For a magnetic disk with concentric circular tracks, the seek latency is not linearly proportional to the seek distance due to** *[nipu bhai mcq 271]*  
    (a) non-uniform distribution of requests  
@@ -3352,6 +3454,7 @@
    (d) Progressively
 
    answer: a — Synchronously
+   explanation: Program controllers in digital computers work synchronously with the clock.
 
 14. **The control unit is responsible for:** *[nipu bhai mcq 268]*  
    (a) Performing arithmetic  

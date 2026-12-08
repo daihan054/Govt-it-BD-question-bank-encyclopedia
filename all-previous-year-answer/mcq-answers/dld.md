@@ -619,6 +619,7 @@
    (d) 110001
 
    answer: c — 101111
+   explanation: +17 in 6 bits is 010001; inverting gives 101110 and adding 1 gives 101111.
 
 2. **The number of 1s in the binary representation of (3× 4096 + 15×256 + 5× 16 + 3) are** *[nipu bhai mcq 194]*  
    (a) 8  
@@ -627,6 +628,7 @@
    (d) 12
 
    answer: c — 10
+   explanation: The number is 3F53 in hex = 0011 1111 0101 0011, which has 2 + 4 + 2 + 2 = 10 ones.
 
 3. **Zero has two representation in** *[nipu bhai mcq 194]*  
    (a) Sign magnitude  
@@ -635,6 +637,7 @@
    (d) Both (a) and (b)
 
    answer: d — Both (a) and (b)
+   explanation: Sign-magnitude and 1's complement both have +0 and −0; 2's complement has only one zero.
 
 4. **The 2's complement representation of (539)$_{10}$ in hexadecimal is** *[nipu bhai mcq 195]*  
    (a) ABE  
@@ -643,6 +646,7 @@
    (d) 9E7
 
    answer: c — DE5
+   explanation: 539 = 21B (hex); its 12-bit 2's complement is 1000 − 21B = DE5 (hex).
 
 5. **The decimal value 0.25** *[nipu bhai mcq 195]*  
    (a) Is equivalent to the binary value 0.1  
@@ -651,6 +655,7 @@
    (d) Cannot be represented precisely in binary
 
    answer: b — is equivalent to the binary value 0.01
+   explanation: 0.25 = 1/4 = 2⁻², which is 0.01 in binary.
 
 6. **A half byte is known as** *[nipu bhai mcq 195]*  
    (a) Bug  
@@ -659,6 +664,7 @@
    (d) Bit
 
    answer: b — Nibble
+   explanation: Four bits (half a byte) are called a nibble.
 
 7. **The square 23 (answer in octol).** *[nipu bhai mcq 195]*  
    (a) 529  
@@ -667,6 +673,7 @@
    (d) 650
 
    answer: c — 551
+   explanation: (23)₈ = 19, and 19² = 361 = (551)₈.
 
 8. **If (123)$_5$ = (X3)$_Y$ then the number of possible values of x is** *[nipu bhai mcq 196]*  
    (a) 4  
@@ -675,6 +682,7 @@
    (d) 1
 
    answer: c — 2
+   explanation: (123)₅ = 38, so x·y + 3 = 38 and x·y = 35 with x < y: (1, 35) and (5, 7) give 2 values.
 
 9. **The binary equivalent of the decimal number 0.4375 is** *[nipu bhai mcq 196]*  
    (a) 0.0111  
@@ -683,6 +691,7 @@
    (d) 0.1010
 
    answer: a — 0.0111
+   explanation: 0.4375 = 0.25 + 0.125 + 0.0625 = 2⁻² + 2⁻³ + 2⁻⁴ = 0.0111.
 
 10. **Negative numbers can't be represented in** *[nipu bhai mcq 196]*  
    (a) Signed magnitude form  
@@ -691,6 +700,7 @@
    (d) None of these
 
    answer: d — None of these
+   explanation: Sign-magnitude, 1's complement and 2's complement can all represent negative numbers.
 
 11. **(10110011100011110000)$_2$ in base 32 is** *[nipu bhai mcq 196]*  
    (a) 2214716  
@@ -699,6 +709,7 @@
    (d) 11142316
 
    answer: a — 2214716
+   explanation: Grouping the bits in fives from the right: 10110 01110 00111 10000 = 22, 14, 7, 16 in base 32.
 
 12. **(1101101.1011)$_2$ = ( )$_{10}$** *[nipu bhai mcq 197]*  
    (a) 109.6875  
@@ -707,6 +718,7 @@
    (d) 119.08
 
    answer: a — 109.6875
+   explanation: 1101101 = 109 and .1011 = 0.5 + 0.125 + 0.0625 = 0.6875.
 
 13. **The decimal number + 122 is expressed in 2's complement form as** *[nipu bhai mcq 197]*  
    (a) 01111010  
@@ -715,6 +727,7 @@
    (d) 01110010
 
    answer: a — 01111010
+   explanation: A positive number in 2's complement is just its binary form: 122 = 01111010.
 
 14. **The 9's complement of 33 is** *[nipu bhai mcq 197]*  
    (a) 33  
@@ -723,6 +736,7 @@
    (d) 66
 
    answer: d — 66
+   explanation: The 9's complement subtracts each digit from 9: 99 − 33 = 66.
 
 15. **The 10's complement of 15 is** *[nipu bhai mcq 197]*  
    (a) 85  
@@ -731,6 +745,7 @@
    (d) 25
 
    answer: a — 85
+   explanation: The 10's complement is 100 − 15 = 85.
 
 16. **The binary equivalent of (33)$_{10}$** *[nipu bhai mcq 197]*  
    (a) 100001  
@@ -739,6 +754,7 @@
    (d) None of these
 
    answer: a — 100001
+   explanation: 33 = 32 + 1 = 100001 in binary.
 
 17. **1101 – 0011 = ?** *[nipu bhai mcq 198]*  
    (a) 0110  
@@ -747,6 +763,7 @@
    (d) 0111
 
    answer: c — 1010
+   explanation: 13 − 3 = 10, which is 1010 in binary.
 
 18. **The result of the addition of the binary numbers 1101.111 and 1100.010 is** *[nipu bhai mcq 198]*  
    (a) 11011.111  
@@ -755,6 +772,7 @@
    (d) 11011.010
 
    answer: c — 11010.001
+   explanation: 13.875 + 12.25 = 26.125 = 11010.001 in binary.
 
 19. **With 2's complement representation, the range of values that can be represented on the data bus of 8-bit microprocessor is given by** *[nipu bhai mcq 199]*  
    (a) –128 to +127  
@@ -763,6 +781,7 @@
    (d) –256 to +256
 
    answer: a — –128 to +127
+   explanation: An n-bit 2's complement number ranges from −2ⁿ⁻¹ to 2ⁿ⁻¹ − 1: −128 to +127 for 8 bits.
 
 20. **Determine the value of x if (211)$_x$ = (152)$_8$** *[nipu bhai mcq 225]*  
    (a) –7.5  
@@ -770,7 +789,8 @@
    (c) 7  
    (d) 0
 
-   answer: a — –7.5
+   answer: c — 7
+   explanation: (152)₈ = 106, so 2x² + x + 1 = 106, i.e. 2x² + x − 105 = 0, giving x = 7 or −7.5; a base must be a positive integer, so x = 7.
 
 21. **Multiplication of (296)$_{12}$ and (57)$_{12}$ is** *[nipu bhai mcq 225]*  
    (a) 11706  
@@ -779,6 +799,7 @@
    (d) None of these
 
    answer: b — 13706
+   explanation: (296)₁₂ = 402 and (57)₁₂ = 67; 402 × 67 = 26934 = (13706)₁₂.
 
 22. **(11)$_2$ + (22)$_3$ + (44)$_5$ + (66)$_7$ is** *[nipu bhai mcq 225]*  
    (a) (55)$_6$  
@@ -787,6 +808,7 @@
    (d) None of these
 
    answer: d — None of these
+   explanation: 3 + 8 + 24 + 48 = 83 = (215)₆, which is none of the given options.
 
 23. **10th element of base-3 number system is** *[nipu bhai mcq 225]*  
    (a) 22  
@@ -795,6 +817,7 @@
    (d) None of these
 
    answer: c — 100
+   explanation: Counting in base 3 from 0: 0, 1, 2, 10, 11, 12, 20, 21, 22, 100 — the 10th is 100.
 
 24. **What is the Hexadecimal form of (2016) $_{10}$?** *[nipu bhai mcq 228]*  
    (a) 5A0  
@@ -803,6 +826,7 @@
    (d) 7E0
 
    answer: d — 7E0
+   explanation: 2016 = 7 × 256 + 14 × 16 + 0 = (7E0)₁₆.
 
 25. **When we subtract 3 from 2, the answer is------** *[nipu bhai mcq 228]*  
    (a) 0001  
@@ -811,6 +835,7 @@
    (d) 1111
 
    answer: d — 1111
+   explanation: 2 − 3 = −1, which is 1111 in 4-bit 2's complement.
 
 26. **Any signed negative binary number is recognized by its ______** *[nipu bhai mcq 231]*  
    (a) MSB  
@@ -819,6 +844,7 @@
    (d) Nibble
 
    answer: a — MSB
+   explanation: In signed binary the most significant bit is the sign bit; 1 means negative.
 
 ## Boolean Algebra & Simplification (43)
 
@@ -903,6 +929,7 @@
    (d) None of these
 
    answer: b — (A + B) (A + C)
+   explanation: By the distributive law of Boolean algebra, A + BC = (A + B)(A + C).
 
 2. **Match List-I with List-II and select the correct answer using the codes given below the lists:** *[nipu bhai mcq 204]*  
    | List-I | List-II |
@@ -927,6 +954,7 @@
    (d) 2 4 1 3
 
    answer: b — 2 3 4 1
+   explanation: A ⊕ B = 0 means A = B; NOR = 0 holds when A = B = 1 (among the choices); ĀB = 0 holds for A = 1, B = 0; XNOR = 0 means A ≠ B.
 
 3. **The minimum Boolean expression for the following circuit is:** *[nipu bhai mcq 204]*  
    (a) AB + AC + BC  
@@ -935,6 +963,7 @@
    (d) A + B + C
 
    answer: a — AB + AC + BC
+   explanation: The circuit in the figure gives the majority function: output is 1 when at least two inputs are 1, i.e. AB + AC + BC.
 
 4. **The complement of the Boolean expression $AB(\overline{B}C + AC)$ is** *[nipu bhai mcq 204]*  
    (a) $(\overline{A} + \overline{B}) + (B + \overline{C})(A + \overline{C})$  
@@ -943,6 +972,7 @@
    (d) $(A + B).(\overline{B} + C)(A + C)$
 
    answer: a — $(\overline{A} + \overline{B}) + (B + \overline{C})(A + \overline{C})$
+   explanation: By De Morgan, the complement is Ā + B̄ + (B̄C + AC)' = (Ā + B̄) + (B + C̄)(Ā + C̄); option (a) gives this form.
 
 5. **The minimum number of NAND gates required to implement $A + A\overline{B} + A\overline{B}C$ is equal to** *[nipu bhai mcq 205]*  
    (a) Zero  
@@ -951,6 +981,7 @@
    (d) 7
 
    answer: a — Zero
+   explanation: A + AB̄ + AB̄C = A (absorption), so no gate is needed.
 
 6. **What is the equivalent boolean expression in product-of-sums form for the Karnaugh map given in the figure below?** *[nipu bhai mcq 205]*  
    ![Karnaugh map for the product-of-sums question](images/dld-p205-q53-karnaugh-map-pos.jpg)
@@ -961,6 +992,7 @@
    (d) $(B + \overline{D}) (\overline{B} + D)$
 
    answer: c — $(B + \overline{D}) (\overline{B} + D)$
+   explanation: Grouping the 0s of the map gives (B + D̄)(B̄ + D) in product-of-sums form.
 
 7. **Which of the following boolean algebra statements represent distributive law?** *[nipu bhai mcq 205]*  
    (a) (A + B) + C = A + (B + C)  
@@ -969,6 +1001,7 @@
    (d) None of these
 
    answer: b — A (B + C) = (A .B) + (A .C)
+   explanation: The distributive law is A(B + C) = AB + AC.
 
 8. **Which of the following boolean algebra statements represent commutative law?** *[nipu bhai mcq 205]*  
    (a) (A + B) + C = A(B + C)  
@@ -977,6 +1010,7 @@
    (d) A + A = A
 
    answer: c — A + B = B + A
+   explanation: The commutative law says the order does not matter: A + B = B + A.
 
 9. **Which of the following logic expression is incorrect?** *[nipu bhai mcq 205]*  
    (a) 1⊕0 = 1  
@@ -985,6 +1019,7 @@
    (d) 1⊕1 = 0
 
    answer: b — 1⊕1⊕0 = 1
+   explanation: 1 ⊕ 1 ⊕ 0 = 0 ⊕ 0 = 0, so writing it as 1 is incorrect.
 
 10. **What values of A, B, C and D satisfy the following simultaneous boolean equation?** *[nipu bhai mcq 206]*  
    $\overline{A} + AB = 0, AB = AC, AB + A\overline{C} + CD = \overline{CD}$
@@ -999,6 +1034,7 @@
    (d) None of these
 
    answer: a — 1 and 4
+   explanation: Ā + AB = 0 gives A = 1, B = 0; AB = AC gives C = 0; then the third equation gives CD = 0, true for D = 0 or 1. So options 1 and 4.
 
 11. **Which of the following expressions is not equivalent to x?** *[nipu bhai mcq 211]*  
    (a) x NAND x  
@@ -1007,6 +1043,7 @@
    (d) x NOR 1
 
    answer: d — x NOR 1
+   explanation: x NAND x, x NOR x and x NAND 1 all equal x̄, but x NOR 1 is always 0 (the question means "not equivalent to x̄").
 
 12. **To get boolean expression in the product of sum form, from a given Karnaugh map** *[nipu bhai mcq 211]*  
    (a) Don't care conditions should not be taken.  
@@ -1015,6 +1052,7 @@
    (d) One should cover all the 1's present and complement the resulting expression.
 
    answer: c — One should cover all the O's present and complement the resulting expression.
+   explanation: For POS, group the 0s of the map to get the complement in SOP form, then complement it.
 
 13. **The boolean expression AB + AB' + A'C + AC is independent of the boolean variable** *[nipu bhai mcq 211]*  
    (a) A  
@@ -1023,6 +1061,7 @@
    (d) None of these
 
    answer: b — B
+   explanation: AB + AB̄ = A and A + ĀC + AC = A + C, so the result does not depend on B.
 
 14. **The number of possible boolean functions that can be defined for n boolean variables over n-valued boolean algebra is** *[nipu bhai mcq 211]*  
    (a) $2^{2^n}$  
@@ -1031,6 +1070,7 @@
    (d) $n^{n^n}$
 
    answer: d — $n^{n^n}$
+   explanation: There are nⁿ input combinations and each can map to any of n values, giving n^(nⁿ) functions.
 
 15. **The Karnaugh map for the boolean function for boolean variables is given below where A, B, Care don't care conditions. What values of A, B C, will result in the minimal expression?** *[nipu bhai mcq 212]*  
    ![Karnaugh map with don't-care cells A, B and C](images/dld-p211-q67-karnaugh-map-dont-care.jpg)
@@ -1041,6 +1081,7 @@
    (d) A = B = 1; C = 0
 
    answer: d — A = B = 1; C = 0
+   explanation: Choosing the don't-cares as A = B = 1 and C = 0 makes the largest groups in the map and so the smallest expression.
 
 16. **Find odd one out:** *[nipu bhai mcq 212]*  
    1. AA = A
@@ -1054,6 +1095,7 @@
    (d) 4 only
 
    answer: d — 4 only
+   explanation: Ā + AC = Ā + C, not A + C, so statement 4 is the odd (false) one.
 
 17. **Which of the following operation is commutative but not associative?** *[nipu bhai mcq 212]*  
    (a) AND  
@@ -1062,6 +1104,7 @@
    (d) XOR
 
    answer: c — NAND
+   explanation: NAND is commutative (A NAND B = B NAND A) but (A NAND B) NAND C ≠ A NAND (B NAND C).
 
 18. **Choose the false statement:** *[nipu bhai mcq 212]*  
    (a) The leftmost column is adjacent to the rightmost column.  
@@ -1070,6 +1113,7 @@
    (d) Groupings may occur in the size of 2, where = 1.2.3.....n
 
    answer: b — Maxterm groups may be formed by diagonal connection of cells.
+   explanation: K-map groups must be made of adjacent cells in rows or columns; diagonal cells cannot be grouped.
 
 19. **Minimize expression of the expression: y = A(A + B) + B($\overline{A}$ + B) is** *[nipu bhai mcq 212]*  
    (a) $\overline{A}$ + AB  
@@ -1078,6 +1122,7 @@
    (d) $A\overline{B} + \overline{A}B$
 
    answer: c — A + B
+   explanation: A(A + B) = A and B(Ā + B) = B, so y = A + B.
 
 20. **The function represented by the Karnaugh map given below is:** *[nipu bhai mcq 213]*  
    | BC/A | 00 | 01 | 11 | 10 |
@@ -1091,6 +1136,7 @@
    (d) ABC
 
    answer: c — $\overline{B \oplus C}$
+   explanation: The 1s are where B = C (BC = 00 or 11) for both values of A, which is the XNOR of B and C.
 
 21. **The don't care condition in K-map represented by X, the value of X is** *[nipu bhai mcq 213]*  
    (a) 0  
@@ -1099,6 +1145,7 @@
    (d) 0 and 1
 
    answer: b — 0 or 1
+   explanation: A don't-care can be taken as 0 or 1, whichever gives a simpler expression.
 
 22. **Which is odd one in K-map?** *[nipu bhai mcq 213]*  
    (a) Pairs  
@@ -1107,6 +1154,7 @@
    (d) Octets
 
    answer: b — Triples
+   explanation: K-map groups must have 2ⁿ cells (pairs, quads, octets); a group of 3 is not allowed.
 
 23. **When solving Boolean expression, the precedence in descending order is** *[nipu bhai mcq 213]*  
    (a) OR, AND, NOT, Parenthesis  
@@ -1115,6 +1163,7 @@
    (d) Parenthesis, AND, NOT, OR
 
    answer: b — Parenthesis, NOT, AND, OR
+   explanation: Parentheses are evaluated first, then NOT, then AND, then OR.
 
 24. **Simplify the Boolean function: f = A.B.C.D + A.C.D + A.D Which one of the following is true?** *[nipu bhai mcq 213]*  
    (a) A.D  
@@ -1123,6 +1172,7 @@
    (d) None of these
 
    answer: a — A.D
+   explanation: A·D is common to all terms and absorbs them: ABCD + ACD + AD = AD.
 
 25. **Karnaugh map is used to** *[nipu bhai mcq 213]*  
    (a) Minimize the number of flip-flops in a digital circuit  
@@ -1131,6 +1181,7 @@
    (d) Design gates
 
    answer: c — Minimize the number of gates and fan in of a digital circuit
+   explanation: A K-map minimises the expression, reducing the number of gates and gate inputs.
 
 26. **The term Product-of-sum in Boolean algebra means** *[nipu bhai mcq 215]*  
    (a) AND function of several OR functions  
@@ -1139,6 +1190,7 @@
    (d) AND function of several AND functions
 
    answer: a — AND function of several OR functions
+   explanation: A product of sums is an AND of several OR terms.
 
 27. **What is the Boolean expression for the following circuit** *[nipu bhai mcq 215]*  
    ![Logic circuit for the Boolean expression question](images/dld-p215-q85-logic-circuit.jpg)
@@ -1149,6 +1201,7 @@
    (d) F(A, B) = A⊕B (A exclusive OR' ed with B)
 
    answer: c — F(A, B) = A ⊙ B
+   explanation: The circuit in the figure produces 1 when A and B are equal, which is the XNOR function A ⊙ B.
 
 28. **The logic expression for the output of the circuit shown in the figure below is:** *[nipu bhai mcq 216]*  
    ![Logic circuit whose output expression is asked](images/dld-p216-q92-logic-circuit.jpg)
@@ -1159,6 +1212,7 @@
    (d) $\overline{AB} + \overline{BC} + \overline{CD}$
 
    answer: c — $\overline{A}\,\overline{B}C + CD$
+   explanation: Following the gates in the figure gives the output ĀB̄C + CD.
 
 29. **The SOP form of given function: y = $\overline{(A+\overline{B}+\overline{C}+D).(\overline{A}+B)}$ is** *[nipu bhai mcq 217]*  
    (a) y = $A\overline{B}\,\overline{C}D + \overline{A}B$  
@@ -1167,6 +1221,7 @@
    (d) y = $\overline{A}BC\overline{D} + A\overline{B}$
 
    answer: d — y = $\overline{A}BC\overline{D} + A\overline{B}$
+   explanation: By De Morgan, y = (A + B̄ + C̄ + D)' + (Ā + B)' = ĀBCD̄ + AB̄.
 
 30. **The output Y for the logic circuit shown in the figure is:** *[nipu bhai mcq 218]*  
    ![Logic circuit of NOR, AND and OR gates with inputs A and B](images/dld-p218-q101-logic-circuit.jpg)
@@ -1177,6 +1232,7 @@
    (d) A + $\overline{B}$
 
    answer: b — $\overline{A} + \overline{B}$
+   explanation: Working through the NOR, AND and OR gates in the figure gives Ā + B̄.
 
 31. **How many AND gates are required to realize the following expression Y = AB + BC?** *[nipu bhai mcq 229]*  
    (a) 4  
@@ -1185,6 +1241,7 @@
    (d) 2
 
    answer: d — 2
+   explanation: One AND gate makes AB and another makes BC; an OR gate joins them, so 2 AND gates.
 
 32. **Product-of-Sums expressions can be implemented using ______** *[nipu bhai mcq 231]*  
    (a) 2-level OR-AND logic circuits  
@@ -1193,6 +1250,7 @@
    (d) Both 2-level OR-AND and NOR logic circuits
 
    answer: d — Both 2-level OR-AND and NOR logic circuits
+   explanation: A POS expression maps to OR gates feeding an AND gate, and the same structure can be built with NOR gates only.
 
 33. **Don't care conditions can be used for simplifying Boolean expressions in ______** *[nipu bhai mcq 231]*  
    (a) Registers  
@@ -1201,6 +1259,7 @@
    (d) Latches
 
    answer: c — K-maps
+   explanation: Don't-care cells in a K-map can be used as 0 or 1 to make larger groups.
 
 34. **A product term containing all K variables of the function in either complemented or uncomplemented form is called a ______** *[nipu bhai mcq 231]*  
    (a) Minterm  
@@ -1209,6 +1268,7 @@
    (d) $\sum$ term
 
    answer: a — Minterm
+   explanation: A minterm is a product (AND) term that contains every variable once, plain or complemented.
 
 35. **Canonical form is a unique way of representing ______** *[nipu bhai mcq 232]*  
    (a) SOP  
@@ -1217,6 +1277,7 @@
    (d) POS
 
    answer: c — Boolean Expressions
+   explanation: Canonical form (sum of minterms or product of maxterms) represents a Boolean expression in a unique way.
 
 ## Logic Gates & Universal Gates (38)
 
@@ -1413,6 +1474,7 @@
    (d) None of above
 
    answer: a — 2 only
+   explanation: A 2-to-1 multiplexer can make NOT, AND and OR using constants, so it can build any Boolean function.
 
 2. **Let X and Y be the input and Z be the output of a AND gate. The value of Z is given by** *[nipu bhai mcq 203]*  
    (a) X + Y  
@@ -1421,6 +1483,7 @@
    (d) $\overline{X}.\overline{Y}$
 
    answer: b — X .Y
+   explanation: An AND gate's output is X · Y.
 
 3. **A positive AND gate is also a negative** *[nipu bhai mcq 203]*  
    (a) NAND gate  
@@ -1429,6 +1492,7 @@
    (d) OR gate
 
    answer: d — OR gate
+   explanation: In negative logic the roles of 0 and 1 swap, and by De Morgan a positive-logic AND behaves as a negative-logic OR.
 
 4. **A gate in which all inputs must be low to get a highoutput is called a/an** *[nipu bhai mcq 203]*  
    (a) Inverter  
@@ -1437,6 +1501,7 @@
    (d) NAND gate
 
    answer: b — NOR gate
+   explanation: A NOR gate gives 1 only when all inputs are 0.
 
 5. **Logic 1 in + ve logic system is represented by** *[nipu bhai mcq 203]*  
    (a) Zero level  
@@ -1445,6 +1510,7 @@
    (d) Negative voltage
 
    answer: c — Higher voltage level
+   explanation: In positive logic, the higher voltage level means logic 1.
 
 6. **An AND circuit** *[nipu bhai mcq 203]*  
    (a) Is a memory CKT  
@@ -1453,6 +1519,7 @@
    (d) Is a linear CKT
 
    answer: b — Gives an output when all input signals are present simultaneously
+   explanation: An AND gate gives a 1 output only when all its inputs are 1 at the same time.
 
 7. **The XOR operator is** *[nipu bhai mcq 211]*  
    (a) Commutative  
@@ -1461,6 +1528,7 @@
    (d) Both (a) and (b)
 
    answer: d — Both (a) and (b)
+   explanation: A ⊕ B = B ⊕ A and (A ⊕ B) ⊕ C = A ⊕ (B ⊕ C), so XOR is commutative and associative.
 
 8. **If one of the input to ____ gate is inverted then it becomes an INHIBITOR.** *[nipu bhai mcq 212]*  
    (a) AND  
@@ -1469,6 +1537,7 @@
    (d) XOR
 
    answer: a — AND
+   explanation: An AND gate with one inverted input passes the other input only when the inhibit input is 0, so it acts as an inhibitor.
 
 9. **The number of NOR gates required to implement NAND gate is** *[nipu bhai mcq 212]*  
    (a) 3  
@@ -1477,6 +1546,7 @@
    (d) 2
 
    answer: b — 4
+   explanation: A NAND needs 3 NOR gates for the inverted inputs and the OR part plus 1 more for the final inversion: 4 NOR gates.
 
 10. **The NAND gate is equivalent to** *[nipu bhai mcq 213]*  
    (a) Bubbled AND  
@@ -1485,6 +1555,7 @@
    (d) None of these
 
    answer: c — Bubbled OR
+   explanation: By De Morgan, (AB)' = Ā + B̄, which is an OR gate with bubbled (inverted) inputs.
 
 11. **The expression Y = AB + $\overline{A}\,\overline{B}$ is represented by** *[nipu bhai mcq 213]*  
    (a) A⊙B  
@@ -1493,6 +1564,7 @@
    (d) A⊕B
 
    answer: a — A⊙B
+   explanation: AB + ĀB̄ is 1 when A and B are equal, which is XNOR (A ⊙ B).
 
 12. **Which one of the following sets of gates are best suited for parity checking and parity generation?** *[nipu bhai mcq 213]*  
    (a) AND, OR, NOT gates  
@@ -1501,6 +1573,7 @@
    (d) NAND gates
 
    answer: b — XOR, XNOR gates
+   explanation: XOR gives 1 for an odd number of 1s, so XOR/XNOR gates generate and check parity.
 
 13. **Which of the following is not a functionally complete set?** *[nipu bhai mcq 213]*  
    (a) AND, OR  
@@ -1509,6 +1582,7 @@
    (d) AND, OR, NOT
 
    answer: a — AND, OR
+   explanation: AND and OR cannot make NOT, so they are not functionally complete; NAND or NOR alone are.
 
 14. **Which of the following gate will give a 0 when both of its inputs are 1?** *[nipu bhai mcq 229]*  
    (a) AND  
@@ -1517,6 +1591,7 @@
    (d) EXOR
 
    answer: c, d — NAND; EXOR
+   explanation: NAND(1, 1) = 0 and XOR(1, 1) = 0, while AND and OR give 1.
 
 15. **The universal gate that can be used to implement any Boolean expression is ---** *[nipu bhai mcq 229]*  
    (a) NAND  
@@ -1525,6 +1600,7 @@
    (d) AND
 
    answer: a — NAND
+   explanation: NAND is a universal gate: any Boolean function can be built from NAND gates alone.
 
 16. **The expression of an EXOR gate is ________** *[nipu bhai mcq 229]*  
    (a) $\overline{A}B + A\overline{B}$  
@@ -1533,6 +1609,7 @@
    (d) $\overline{A} + \overline{B}$
 
    answer: a — $\overline{A}B + A\overline{B}$
+   explanation: XOR is 1 when exactly one input is 1: ĀB + AB̄.
 
 17. **The ________ gate is an OR gate followed by a NOT gate.** *[nipu bhai mcq 229]*  
    (a) NAND  
@@ -1541,6 +1618,7 @@
    (d) EXNOR
 
    answer: c — NOR
+   explanation: NOR = NOT(OR): an OR gate followed by an inverter.
 
 ### Off-topic / Misplaced Content (1)
 
@@ -1662,6 +1740,7 @@
    (d) 2 2 1
 
    answer: c — 1 1 2
+   explanation: A ⊕ B = 0 means A = B; NOR = 0 holds when A = B = 1 (among the choices); ĀB = 0 holds for A = 1, B = 0; XNOR = 0 means A ≠ B.
 
 2. **The clock signals are used in sequential logic circuits to** *[nipu bhai mcq 221]*  
    (a) Tell the time of the day  
@@ -1670,6 +1749,7 @@
    (d) Synchronize events in various parts of system
 
    answer: d — Synchronize events in various parts of system
+   explanation: The clock gives a common timing signal so that all parts of a sequential circuit change state together.
 
 3. **A 2 MHz signal is applied to the input of a J-K flip-flop which is operating in the "toggle' mode. The frequency of the signal at the output will be** *[nipu bhai mcq 221]*  
    (a) 1 MHz  
@@ -1678,6 +1758,7 @@
    (d) 8 MHz
 
    answer: a — 1 MHz
+   explanation: In toggle mode the output changes once per clock cycle, so it has half the input frequency: 1 MHz.
 
 4. **Which of the following circuit is called latch** *[nipu bhai mcq 221]*  
    (a) AND circuit  
@@ -1685,7 +1766,8 @@
    (c) Flip-flop  
    (d) ROM circuit
 
-   answer: b — NAND circuit
+   answer: c — Flip-flop
+   explanation: A latch is a basic flip-flop — a bistable circuit that stores one bit.
 
 5. **T flip-flop is commonly used as** *[nipu bhai mcq 221]*  
    (a) A digital counter only  
@@ -1694,6 +1776,7 @@
    (d) None of these
 
    answer: c — A digital counter and frequency divider
+   explanation: A T flip-flop toggles on each clock, dividing the frequency by 2, so it is used in counters and frequency dividers.
 
 6. **When a J-K flip-flop is constructed from an SRflip-flop** *[nipu bhai mcq 221]*  
    (a) S JQ, R = K + JQ  
@@ -1702,6 +1785,7 @@
    (d) S = JQ, R = KQ
 
    answer: d — S = JQ, R = KQ
+   explanation: Feeding back the outputs, S = JQ̄ and R = KQ turn an SR flip-flop into a JK flip-flop (bars lost in print).
 
 7. **The following arrangement of master-slave flip flops has the initial state of P, Q as 0, 1 (respectively). After three clock cycles the output state P, Q (respectively).** *[nipu bhai mcq 222]*  
    (a) 1,0  
@@ -1710,6 +1794,7 @@
    (d) 0, 1
 
    answer: a — 1,0
+   explanation: Tracing the master-slave flip-flops in the figure for three clock pulses from P, Q = 0, 1 ends at P, Q = 1, 0.
 
 8. **The number of columns is a state table for a sequential circuit with 'm' flip-flops and 'n' inputs** *[nipu bhai mcq 222]*  
    (a) m + n  
@@ -1718,6 +1803,7 @@
    (d) 2m + 2n
 
    answer: c — 2m + n
+   explanation: The state table has columns for the present state (m), the inputs (n) and the next state (m), giving 2m + n.
 
 9. **In a positive edge triggered JK flip-flop, a low J and a low K produces** *[nipu bhai mcq 222]*  
    (a) High state  
@@ -1726,6 +1812,7 @@
    (d) No change
 
    answer: d — No change
+   explanation: For JK, J = K = 0 keeps the output unchanged (no change / hold).
 
 10. **Flip-Flop is used to store bit information** *[nipu bhai mcq 222]*  
    (a) 0  
@@ -1734,6 +1821,7 @@
    (d) None of these
 
    answer: c — Either 0 or 1
+   explanation: A flip-flop is a bistable element that stores one bit, either 0 or 1.
 
 11. **Preset and clear are present in clocked RS flip-flop because** *[nipu bhai mcq 223]*  
    (a) When power is switched off, the state of flip- flop is retained.  
@@ -1742,6 +1830,7 @@
    (d) Both (b) and (c)
 
    answer: d — Both (b) and (c)
+   explanation: At power-on the flip-flop's state is uncertain, so preset and clear set a known starting condition.
 
 12. **The sequential circuit contains** *[nipu bhai mcq 223]*  
    (a) Combinational circuit and memory elements  
@@ -1750,6 +1839,7 @@
    (d) Any of these
 
    answer: a — Combinational circuit and memory elements
+   explanation: A sequential circuit is combinational logic plus memory elements (flip-flops) whose state is fed back.
 
 13. **The flip-flop can be constructed using only** *[nipu bhai mcq 223]*  
    (a) AND gates  
@@ -1758,6 +1848,7 @@
    (d) Universal gates
 
    answer: d — Universal gates
+   explanation: A flip-flop can be built from NAND or NOR gates only, which are the universal gates.
 
 14. **In clocked RS flip-flop, the output is remain as previous output until** *[nipu bhai mcq 223]*  
    Truth table of clocked RS flip-flop is:
@@ -1779,6 +1870,7 @@
    (d) R = 1, S = 1
 
    answer: c — R = 0, S = 0
+   explanation: With S = R = 0 the clocked RS flip-flop keeps its previous output.
 
 15. **The JK flip-flop is obtained by adding** *[nipu bhai mcq 223]*  
    (a) 2 AND gate to the input of RS flip-flop.  
@@ -1787,6 +1879,7 @@
    (d) Not possible
 
    answer: b — 2 AND gate to the input of clocked SR flip-flop with feedback of outputs of RS flip-flop
+   explanation: A JK flip-flop is a clocked SR flip-flop with two AND gates at the inputs, fed back from Q and Q̄.
 
 16. **Which of the following problem of RS flip-flop is eliminated by JK flip-flop?** *[nipu bhai mcq 223]*  
    (a) S = R = 1  
@@ -1795,6 +1888,7 @@
    (d) R = 0, CP = 0
 
    answer: a — S = R = 1
+   explanation: S = R = 1 is the invalid state of an RS flip-flop; in a JK flip-flop J = K = 1 makes it toggle instead.
 
 17. **The number of states in state diagram determines** *[nipu bhai mcq 224]*  
    (a) Number of inputs  
@@ -1803,6 +1897,7 @@
    (d) Number of combinations of inputs
 
    answer: b — Number of flip-flops
+   explanation: k states need ⌈log₂ k⌉ flip-flops, so the number of states fixes the number of flip-flops.
 
 18. **A toggle operation cannot be performed using asingle** *[nipu bhai mcq 224]*  
    (a) NOR gate  
@@ -1811,6 +1906,7 @@
    (d) XOR gate
 
    answer: b — AND gate
+   explanation: NAND, NOR and XOR can each invert a signal (and so toggle), but an AND gate cannot invert.
 
 19. **State transition table and state transition diagram form part of the design steps in** *[nipu bhai mcq 224]*  
    (a) Combinational circuits  
@@ -1819,6 +1915,7 @@
    (d) Sequential circuits
 
    answer: d — Sequential circuits
+   explanation: State tables and state diagrams are used in designing sequential circuits.
 
 20. **Clock signals are used in sequential logic circuits to** *[nipu bhai mcq 225]*  
    (a) Tell the time of the day  
@@ -1827,6 +1924,7 @@
    (d) Synchronize events in various parts of a system
 
    answer: d — Synchronize events in various parts of a system
+   explanation: The clock synchronizes state changes in every part of the system.
 
 21. **The S-R, J-K and D inputs are called ______** *[nipu bhai mcq 231]*  
    (a) Asynchronous inputs  
@@ -1835,6 +1933,7 @@
    (d) Unidirectional inputs
 
    answer: b — Synchronous inputs
+   explanation: The S-R, J-K and D inputs act only with the clock edge, so they are synchronous inputs; preset and clear are asynchronous.
 
 22. **Flip-flops are ______** *[nipu bhai mcq 231]*  
    (a) Stable devices  
@@ -1843,6 +1942,7 @@
    (d) Monostable devices
 
    answer: c — Bistable devices
+   explanation: A flip-flop has two stable states, so it is bistable.
 
 23. **Which of the following is the Universal Flip-flop?** *[nipu bhai mcq 231]*  
    (a) S-R flip-flop  
@@ -1851,6 +1951,7 @@
    (d) D Flip-flop
 
    answer: b — J-K flip-flop
+   explanation: A JK flip-flop can be set up to work as an SR, D or T flip-flop, so it is called universal.
 
 24. **In a positive edge triggered JK flip flop, a low J and low K produces?** *[nipu bhai mcq 231]*  
    (a) High state  
@@ -1859,6 +1960,7 @@
    (d) No change State
 
    answer: d — No change State
+   explanation: J = K = 0 keeps the previous state of a JK flip-flop (no change).
 
 25. **In D flip-flop, if clock input is LOW, the D input ______** *[nipu bhai mcq 231]*  
    (a) Has no effect  
@@ -1867,6 +1969,7 @@
    (d) Has effect
 
    answer: a — Has no effect
+   explanation: A D flip-flop or latch samples D only when the clock is active; with the clock LOW, D has no effect.
 
 26. **When both inputs of SR latches are low, the latch ______** *[nipu bhai mcq 231]*  
    (a) Q output goes high  
@@ -1875,6 +1978,7 @@
    (d) it goes to its next set or reset state
 
    answer: c — It remains in its previously set or reset state
+   explanation: S = R = 0 is the hold condition, so the latch keeps its previous state.
 
 27. **Why latches are called memory devices?** *[nipu bhai mcq 231]*  
    (a) It has capability to stare 8 bits of data  
@@ -1883,6 +1987,7 @@
    (d) It can store infinite amount of data
 
    answer: c — It can store one bit of data
+   explanation: A latch has two stable states and can store one bit, so it is a memory element.
 
 ## Counters & Shift Registers (18)
 
@@ -1895,6 +2000,7 @@
    (d) 2$^{n-1}$
 
    answer: b — 2$^n$ – 1
+   explanation: n flip-flops give 2ⁿ states, counting from 0 up to 2ⁿ − 1.
 
 2. **Register is a** *[nipu bhai mcq 221]*  
    (a) Set of capacitor used to register input instructions in a digital computer.  
@@ -1903,6 +2009,7 @@
    (d) Part of the auxiliary memory.
 
    answer: c — Temporary storage unit within the CPU having dedicated or general purpose use.
+   explanation: A register is a small, fast storage unit inside the CPU, used for general or dedicated purposes.
 
 3. **If in a shift resistor Q, is fed back to input the resulting counter is** *[nipu bhai mcq 221]*  
    (a) Twisted ring with N 1 scale  
@@ -1911,6 +2018,7 @@
    (d) Ring counter with 2 N 1 scale
 
    answer: c — Twisted ring with 2 N 1 scale
+   explanation: Feeding Q̄ of the last stage back to the input makes a twisted-ring (Johnson) counter with 2N states.
 
 4. **A switch-tail ring counter is made by using asingle DFF. The resulting circuit is** *[nipu bhai mcq 222]*  
    (a) SR flip-flop  
@@ -1919,6 +2027,7 @@
    (d) T-flip-flop
 
    answer: d — T-flip-flop
+   explanation: A single D flip-flop with Q̄ fed back to D toggles on each clock, which is how a T flip-flop works.
 
 5. **A pulse train can be delayed by a finite number periods using of clock** *[nipu bhai mcq 222]*  
    (a) A serial - in serial-out shift register  
@@ -1927,6 +2036,7 @@
    (d) A serial in parallel-out shift register
 
    answer: a — A serial - in serial-out shift register
+   explanation: A SISO shift register delays the data by n clock periods, where n is the number of stages.
 
 6. **For the initial state of 000, the function performed by the arrangement of the J-K flip-flop in the given figure is** *[nipu bhai mcq 222]*  
    ![Three J-K flip-flops connected in a ring with a common clock](images/dld-p222-q4-jk-flip-flop-ring-arrangement.jpg)
@@ -1937,6 +2047,7 @@
    (d) Mod-2 Counter
 
    answer: c — Mod-6 Counter
+   explanation: Tracing the J-K ring in the figure from 000 goes through six distinct states before repeating, so it is a mod-6 counter.
 
 7. **A register is** *[nipu bhai mcq 223]*  
    (a) Individual memory unit  
@@ -1945,6 +2056,7 @@
    (d) Used to store 1-bit value
 
    answer: c — Composed of flip-flop
+   explanation: A register is a group of flip-flops, each storing one bit.
 
 8. **The data entered in serial form is called** *[nipu bhai mcq 223]*  
    (a) Serial data  
@@ -1953,6 +2065,7 @@
    (d) Temporal code
 
    answer: d — Temporal code
+   explanation: Data sent one bit at a time over time is called temporal code.
 
 9. **The data entered in parallel form to registers is called** *[nipu bhai mcq 223]*  
    (a) Spatial code  
@@ -1961,6 +2074,7 @@
    (d) None of these
 
    answer: a — Spatial code
+   explanation: Data loaded in parallel, with all bits at once in space, is called spatial code.
 
 10. **Which one is not a type of shift register?** *[nipu bhai mcq 224]*  
    (a) Bidirectional  
@@ -1969,6 +2083,7 @@
    (d) Right shift
 
    answer: b — Unidirectional
+   explanation: Shift registers are classed as left shift, right shift and bidirectional; this book does not list "unidirectional" as a type.
 
 11. **In a ripple counter using edge-triggered JK flip- flops, the pulse input is applied to the** *[nipu bhai mcq 224]*  
    (a) Clock input of all flip-flops  
@@ -1977,6 +2092,7 @@
    (d) J and K input of all flip-flops
 
    answer: b — Clock input of one flip-flops
+   explanation: In a ripple counter only the first flip-flop gets the external clock; each later stage is clocked by the previous output.
 
 12. **Ring shift and Johnson counters are ______** *[nipu bhai mcq 230]*  
    (a) Synchronous counters  
@@ -1985,6 +2101,7 @@
    (d) Synchronous and true binary counters
 
    answer: a — Synchronous counters
+   explanation: Ring and Johnson counters share one clock across all flip-flops, so they are synchronous (but not true binary counters).
 
 13. **Ripple counters are also called ______** *[nipu bhai mcq 230]*  
    (a) SSI counters  
@@ -1993,6 +2110,7 @@
    (d) VLSI counters
 
    answer: b — Asynchronous counters
+   explanation: In a ripple counter the clock ripples from stage to stage, so it is asynchronous.
 
 14. **The main difference between a register and a counter is ______** *[nipu bhai mcq 230]*  
    (a) A register has no specific sequence of states  
@@ -2001,6 +2119,7 @@
    (d) A register counts data
 
    answer: a — A register has no specific sequence of states
+   explanation: A counter moves through a fixed sequence of states; a register only stores data, with no set sequence.
 
 15. **A register that is used to store binary information is called ______** *[nipu bhai mcq 230]*  
    (a) Data register  
@@ -2009,6 +2128,7 @@
    (d) D Register
 
    answer: b — Binary register
+   explanation: A group of flip-flops that stores 0s and 1s is called a binary register.
 
 16. **In serial shifting method, data shifting occurs ______** *[nipu bhai mcq 230]*  
    (a) One bit at a time  
@@ -2017,6 +2137,7 @@
    (d) Four bit at a time
 
    answer: a — One bit at a time
+   explanation: In serial shifting, data moves one bit per clock pulse.
 
 17. **MOD-16 counter requires ______ no. of states.** *[nipu bhai mcq 231]*  
    (a) 8  
@@ -2025,6 +2146,7 @@
    (d) 32
 
    answer: c — 16
+   explanation: A MOD-N counter has N states, so MOD-16 has 16.
 
 18. **High speed counter is ______** *[nipu bhai mcq 231]*  
    (a) Ring counter  
@@ -2033,6 +2155,7 @@
    (d) Asynchronous counter
 
    answer: c — Synchronous counter
+   explanation: In a synchronous counter all flip-flops clock together with no ripple delay, so it is faster.
 
 ## Binary Codes (BCD, Gray, Excess-3) (13)
 
@@ -2055,6 +2178,7 @@
    (d) 5211
 
    answer: d — 5211
+   explanation: In 5211 each bit position has a weight (5, 2, 1, 1); Gray and Excess-3 are not weighted.
 
 2. **Which of the following 4 bit combination are invalid in the BCD code?** *[nipu bhai mcq 195]*  
    (a) 0010  
@@ -2063,6 +2187,7 @@
    (d) 1100
 
    answer: d — 1100
+   explanation: BCD uses only 0000–1001; 1010–1111 (including 1100) are invalid.
 
 3. **In BCD code, each decimal digit is represented by** *[nipu bhai mcq 195]*  
    (a) 3 bits  
@@ -2071,6 +2196,7 @@
    (d) 8 bits
 
    answer: b — 4 bits
+   explanation: In BCD each decimal digit is written with 4 bits.
 
 4. **The BCD equivalent of decimal number 29 is** *[nipu bhai mcq 196]*  
    (a) 0010 1001  
@@ -2079,6 +2205,7 @@
    (d) 1110 1001
 
    answer: a — 0010 1001
+   explanation: 2 = 0010 and 9 = 1001, so 29 = 0010 1001.
 
 5. **BCD is mainly used in** *[nipu bhai mcq 196]*  
    (a) Microprocessors  
@@ -2087,6 +2214,7 @@
    (d) Memory addressing
 
    answer: c — Digital displays
+   explanation: BCD is used in digital displays (seven-segment), calculators and clocks, where decimal digits are shown.
 
 6. **The code which uses 7 bits to represent characters** *[nipu bhai mcq 196]*  
    (a) ASCII  
@@ -2095,6 +2223,7 @@
    (d) GRAY
 
    answer: a — ASCII
+   explanation: ASCII is a 7-bit code (128 characters).
 
 7. **The equivalent binary code of BCD number10011000 is** *[nipu bhai mcq 197]*  
    (a) 01001100  
@@ -2103,6 +2232,7 @@
    (d) 1100010
 
    answer: d — 1100010
+   explanation: BCD 1001 1000 = 98 in decimal, and 98 = 1100010 in binary.
 
 8. **The Gray code of binary 10110 is equivalent to** *[nipu bhai mcq 198]*  
    (a) 01001  
@@ -2111,6 +2241,7 @@
    (d) 11011
 
    answer: c — 11101
+   explanation: The first Gray bit is the MSB (1); then XOR adjacent bits: 1⊕0 = 1, 0⊕1 = 1, 1⊕1 = 0, 1⊕0 = 1, giving 11101.
 
 9. **Match List-I with List-II and select the correct answer using the codes given below the lists:** *[nipu bhai mcq 198]*  
    | List-I | List-II |
@@ -2134,6 +2265,7 @@
    (d) 3 2 1
 
    answer: d — 3 2 1
+   explanation: A⊕B = 0 → A = B (2); (A + B)' = 0 → here A = B = 1 (3); ĀB = 0 → A = 1, B = 0 (4); A⊙B = 0 → A ≠ B (1). So 2, 3, 4, 1.
 
 10. **The quantity 837 in excess-3 BCD code would be represented as** *[nipu bhai mcq 216]*  
    (a) 10010011 0111  
@@ -2142,6 +2274,7 @@
    (d) 1000 0011 0111
 
    answer: c — 1011 0110 1010
+   explanation: Add 3 to each digit: 8 + 3 = 1011, 3 + 3 = 0110, 7 + 3 = 1010.
 
 11. **Which of the following is termed as minimum error code?** *[nipu bhai mcq 217]*  
    (a) Binary code  
@@ -2150,6 +2283,7 @@
    (d) Octal code
 
    answer: b — Gray code
+   explanation: Consecutive Gray code values differ in only one bit, so errors are minimal; it is called a minimum-error code.
 
 12. **The addition of two decimal digits in BCD can be done through ______** *[nipu bhai mcq 230]*  
    (a) BCD adder  
@@ -2158,6 +2292,7 @@
    (d) Carry look ahead
 
    answer: a — BCD adder
+   explanation: A BCD adder adds two BCD digits and corrects the result (adds 6 when it exceeds 9).
 
 ## Digital Logic & Number Systems (12)
 
@@ -2210,6 +2345,7 @@
    (d) Handle information in digital form internally
 
    answer: d — Handle information in digital form internally
+   explanation: Digital systems handle information internally in digital (discrete) form.
 
 2. **Analog systems are different from digital systems because** *[nipu bhai mcq 193]*  
    (a) They use transistors  
@@ -2218,6 +2354,7 @@
    (d) They are slow
 
    answer: b — They handle information in analog form
+   explanation: Analog systems handle information in analog (continuous) form, while digital systems use discrete form.
 
 3. **Why are digital circuits easier to design than analog circuits?** *[nipu bhai mcq 193]*  
    (a) They do not control electricity precisely over a wide range.  
@@ -2226,6 +2363,7 @@
    (d) They are smaller in size.
 
    answer: a — They do not control electricity precisely over a wide range.
+   explanation: Digital circuits only need to tell HIGH from LOW, not control electricity precisely over a wide range, so they are easier to design.
 
 4. **A digital gate can respond to an input signal in** *[nipu bhai mcq 193]*  
    (a) About a second  
@@ -2234,6 +2372,7 @@
    (d) milliseconds
 
    answer: c — A few billionth of a second
+   explanation: Digital gates switch in nanoseconds, a few billionths of a second.
 
 5. **Analog methods are not used for handling extremely precise information because** *[nipu bhai mcq 193]*  
    (a) Precise information always involves numbers which are inherently digital.  
@@ -2242,6 +2381,7 @@
    (d) They are very expensive.
 
    answer: b — There are limits to how closely an analog signal can reproduce the information.
+   explanation: Noise and drift limit how closely an analog signal can reproduce information, so analog methods are not used where high precision is needed.
 
 6. **A digital system consists of ____ types of circuits.** *[nipu bhai mcq 210]*  
    (a) 2  
@@ -2250,6 +2390,7 @@
    (d) 5
 
    answer: a — 2
+   explanation: Digital circuits are of two types: combinational and sequential.
 
 ### Off-topic / Misplaced Content (2)
 
@@ -2284,6 +2425,7 @@
    (d) Operating speed
 
    answer: a — Rise time
+   explanation: The time to rise from a low percentage to a high percentage of the maximum (usually 10%–90%) is the rise time.
 
 2. **The time required for a gate or inverter to change its state is defined as** *[nipu bhai mcq 224]*  
    (a) Rise time  
@@ -2292,6 +2434,7 @@
    (d) Charging time
 
    answer: c — Propagation time
+   explanation: The delay between an input change and the resulting output change of a gate is the propagation delay.
 
 3. **Which of the following is the first integrated logic family?** *[nipu bhai mcq 224]*  
    (a) RTL  
@@ -2300,6 +2443,7 @@
    (d) MOS
 
    answer: a — RTL
+   explanation: RTL (Resistor-Transistor Logic) was the first integrated logic family.
 
 4. **The main advantages of CMOS as compared to TTL are** *[nipu bhai mcq 224]*  
    (a) Lower power consumption and better noise margins.  
@@ -2308,6 +2452,7 @@
    (d) Higher power consumption with high fan-out.
 
    answer: a — Lower power consumption and better noise margins.
+   explanation: CMOS uses very little static power and has better noise margins than TTL.
 
 5. **Standard TTL has a multiple emitter input transistor and a...output** *[nipu bhai mcq 224]*  
    (a) Totem-pole  
@@ -2316,6 +2461,7 @@
    (d) Loading-point
 
    answer: a — Totem-pole
+   explanation: Standard TTL has a multi-emitter input transistor and a totem-pole output.
 
 6. **In standard TTL, the 'totem pole' stage refers to** *[nipu bhai mcq 225]*  
    (a) The multi-emitter input stage  
@@ -2324,6 +2470,7 @@
    (d) Open collector output stage
 
    answer: c — The output buffer
+   explanation: The totem-pole is the output stage (output buffer) of TTL.
 
 7. **What is a transceiver circuit?** *[nipu bhai mcq 230]*  
    (a) A buffer that transfers data from input to output  
@@ -2332,6 +2479,7 @@
    (d) A buffer that can operate in one direction
 
    answer: c — A buffer that can operate in both directions
+   explanation: A transceiver is a bidirectional buffer that transfers data in both directions.
 
 8. **What is the function of a buffer circuit?** *[nipu bhai mcq 230]*  
    (a) To provide an output that is inverted from that on the input  
@@ -2340,6 +2488,7 @@
    (d) To clean up the output
 
    answer: b — To provide an output that is equal to its input
+   explanation: A buffer passes its input unchanged (non-inverting) and provides drive current or isolation.
 
 9. **A multivibrator is an electronic circuit used to implement ______** *[nipu bhai mcq 230]*  
    (a) Oscillator  
@@ -2348,6 +2497,7 @@
    (d) All of the Mentioned
 
    answer: d — All of the Mentioned
+   explanation: Multivibrators are used to build oscillators (astable), timers (monostable) and flip-flops (bistable).
 
 10. **In an astable multivibrator, the amplifying elements are ______** *[nipu bhai mcq 230]*  
    (a) FET  
@@ -2356,6 +2506,7 @@
    (d) All of the Mentioned
 
    answer: d — All of the Mentioned
+   explanation: An astable multivibrator can be built with BJTs, FETs, JFETs or op-amps as the amplifying elements.
 
 11. **Which of the following logic families has the highest maximum clock frequency?** *[nipu bhai mcq 230]*  
    (a) S-TTL  
@@ -2364,6 +2515,7 @@
    (d) HCMOS
 
    answer: b — AS-TTL
+   explanation: Advanced Schottky TTL (AS-TTL) has the highest maximum clock frequency among these (about 200 MHz).
 
 12. **The time required for a gate or inverter to change its state is called ______** *[nipu bhai mcq 231]*  
    (a) Rise time  
@@ -2372,6 +2524,7 @@
    (d) Charging time
 
    answer: c — Propagation time
+   explanation: The time a gate takes to change state after an input change is the propagation time.
 
 ## Combinational Circuits (MUX, Decoder) (11)
 
@@ -2412,6 +2565,7 @@
    (d) Multivibrator
 
    answer: c — Data selector
+   explanation: A multiplexer selects one of several inputs, so it is called a data selector.
 
 2. **For a n -to -m line decoder which is true?** *[nipu bhai mcq 217]*  
    (a) m < 2$^n$  
@@ -2420,6 +2574,7 @@
    (d) m ≥ 2$^n$
 
    answer: c — m ≤ 2$^n$
+   explanation: An n-input decoder can have at most 2ⁿ outputs, so m ≤ 2ⁿ.
 
 3. **In a n-to-m line decoder, the m and n represent the number of** *[nipu bhai mcq 217]*  
    (a) Input lines and output lines respectively  
@@ -2428,6 +2583,7 @@
    (d) None of these
 
    answer: b — Output lines and input lines respectively
+   explanation: In an n-to-m line decoder, n is the number of input lines and m the number of output lines.
 
 4. **The reverse operation of decoder is** *[nipu bhai mcq 217]*  
    (a) Demultiplexer  
@@ -2436,6 +2592,7 @@
    (d) None of these
 
    answer: b — Encoder
+   explanation: An encoder does the reverse of a decoder.
 
 5. **Which statement is true for multiplexer?** *[nipu bhai mcq 217]*  
    (a) Number of input lines equals to number of outputs lines.  
@@ -2444,6 +2601,7 @@
    (d) Any number of input and output lines.
 
    answer: c — Number of input lines greater than the number of output lines.
+   explanation: A MUX has 2ⁿ inputs and 1 output, so it has more inputs than outputs.
 
 6. **In multiplexer, the number of input lines depends on** *[nipu bhai mcq 217]*  
    (a) The number of output lines  
@@ -2452,6 +2610,7 @@
    (d) None of these
 
    answer: b — The number of selector lines
+   explanation: n selector lines can select 2ⁿ inputs, so the number of inputs depends on the selector lines.
 
 7. **The dynamic hazard problem occurs in** *[nipu bhai mcq 222]*  
    (a) Combinational circuit alone  
@@ -2460,6 +2619,7 @@
    (d) None of these
 
    answer: a — Combinational circuit alone
+   explanation: In this book, hazards (static or dynamic) are discussed as a problem of combinational circuits caused by unequal path delays.
 
 8. **A PLA can be used** *[nipu bhai mcq 225]*  
    (a) As a microprocessor  
@@ -2468,6 +2628,7 @@
    (d) To realise a combinational logic
 
    answer: d — To realise a combinational logic
+   explanation: A PLA (programmable AND-OR array) realizes combinational logic in SOP form.
 
 ## Adders & Arithmetic Circuits (9)
 
@@ -2490,6 +2651,7 @@
    (d) EX-OR gate
 
    answer: d — EX-OR gate
+   explanation: A half adder's sum is A ⊕ B, so this book calls it an EX-OR gate (the carry comes from an AND gate).
 
 2. **A comparison between serial and parallel adder reveals that serial adder** *[nipu bhai mcq 216]*  
    (a) Is slower  
@@ -2498,6 +2660,7 @@
    (d) Is more complicate
 
    answer: a — Is slower
+   explanation: A serial adder adds one bit per clock pulse, so it is slower than a parallel adder.
 
 3. **How many full adders are needed to construct an m-bit parallel adder** *[nipu bhai mcq 216]*  
    (a) m/2  
@@ -2506,6 +2669,7 @@
    (d) m + 1
 
    answer: b — m
+   explanation: An m-bit parallel adder needs one full adder per bit, so m full adders (the first one with carry-in 0).
 
 4. **Full adder forms:** *[nipu bhai mcq 217]*  
    (a) The sum of two bits and a previous carry  
@@ -2514,6 +2678,7 @@
    (d) The sum of two octal values with carry
 
    answer: a — The sum of two bits and a previous carry
+   explanation: A full adder adds two bits and a previous carry (3 inputs) and gives a sum and a carry.
 
 5. **How many full adders are required to construct an m-bit parallel adder?** *[nipu bhai mcq 231]*  
    (a) m/2  
@@ -2522,6 +2687,7 @@
    (d) m+1
 
    answer: c — m-1
+   explanation: The first stage has no carry-in, so it can be a half adder; this book counts m − 1 full adders (plus one half adder).
 
 6. **Which of the following will give the sum of full adders as output?** *[nipu bhai mcq 231]*  
    (a) Three point major circuit  
@@ -2529,7 +2695,8 @@
    (c) Three bit comparator  
    (d) Three bit counter
 
-   answer: d — Three bit counter
+   answer: b — Three bit parity checker
+   explanation: A full adder's sum is A ⊕ B ⊕ C, which is 1 for an odd number of 1s — the same output as a 3-bit parity checker.
 
 7. **What distinguishes the look-ahead-carry adder?** *[nipu bhai mcq 232]*  
    (a) It is slower than the ripple-carry adder  
@@ -2538,6 +2705,7 @@
    (d) It requires advance knowledge of the final answer
 
    answer: c — It is faster than a ripple-carry adder
+   explanation: A carry look-ahead adder computes the carries directly from the inputs, so it is faster than a ripple-carry adder.
 
 8. **Carry look ahead logic uses the concepts of ______** *[nipu bhai mcq 232]*  
    (a) Inverting the inputs  
@@ -2546,3 +2714,4 @@
    (d) Ripple factor
 
    answer: c — Generating and propagating carries
+   explanation: CLA uses the generate (Gᵢ = AᵢBᵢ) and propagate (Pᵢ = Aᵢ ⊕ Bᵢ) carry signals.

@@ -1416,6 +1416,7 @@ int main ()\{
    (d) Super computer
 
    answer: b — Micro computer
+   explanation: Microcomputers (personal computers) have the least processing power; supercomputers have the most.
 
 2. **A device that works in conjunction with a computer but not as part of it is called** *[nipu bhai mcq 195]*  
    (a) Microprocessor  
@@ -1424,6 +1425,7 @@ int main ()\{
    (d) Memory
 
    answer: b — Peripheral device
+   explanation: A peripheral (printer, scanner, etc.) is attached to the computer and works with it, but is not part of the core CPU and memory.
 
 3. **Digital computers are more widely used as compared to analog computers because they are** *[nipu bhai mcq 195]*  
    (a) Easier to maintain  
@@ -1432,6 +1434,7 @@ int main ()\{
    (d) Useful over wider ranges of problem types
 
    answer: d — Useful over wider ranges of problem types
+   explanation: Digital computers can be programmed to solve almost any kind of problem, while an analog computer is built for a narrow set of problems.
 
 ## ICT & Emerging Technology (17)
 

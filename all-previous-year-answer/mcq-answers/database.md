@@ -678,6 +678,7 @@
    (d) All of the above.
 
    answer: d — All of the above.
+   explanation: SQL was designed to define data structures and to give the syntax and meaning of both its data definition and data manipulation parts.
 
 4. **SQL can be used to:** *[nipu bhai mcq 347]*  
    (a) create database structures only.  
@@ -686,6 +687,7 @@
    (d) All of the above can be done by SQL.
 
    answer: d — All of the above can be done by SQL.
+   explanation: SQL can create structures (DDL), query data (SELECT) and change data (INSERT, UPDATE, DELETE).
 
 5. **Which of the following do you need to consider when you make a table in SQL?** *[nipu bhai mcq 347]*  
    (a) Data types  
@@ -694,6 +696,7 @@
    (d) All of the above
 
    answer: d — All of the above
+   explanation: When creating a table you choose each column's data type, the primary key and any default values.
 
 6. **Which operator performs pattern matching?** *[nipu bhai mcq 348]*  
    (a) BETWEEN operators  
@@ -741,6 +744,7 @@
    (d) All of the above
 
    answer: d — All of the above
+   explanation: Aggregate functions such as MAX, SUM and COUNT(column) skip NULL values (only COUNT(*) counts every row).
 
 9. **________ removes all rows from a table without logging the individual row deletions.** *[nipu bhai mcq 349]*  
    (a) DELETE  
@@ -769,6 +773,7 @@
    (d) not a value
 
    answer: d — not a value
+   explanation: NULL means "unknown or missing"; it is not 0 and not a blank string.
 
 12. **In SQL, which command(s) is(are) used to change a table's storage characteristics?** *[nipu bhai mcq 349]*  
    (a) ALTER TABLE  
@@ -809,6 +814,7 @@
    (d) Neither A nor B are correct.
 
    answer: a — limits the row data are returned.
+   explanation: WHERE filters rows; the SELECT list decides which columns are returned.
 
 15. **The HAVING clause does which of the following?** *[nipu bhai mcq 350]*  
    (a) Acts EXACTLY like a WHERE clause.  
@@ -817,6 +823,7 @@
    (d) Acts like a WHERE clause but is used for rows rather than columns.
 
    answer: c — Acts like a WHERE clause but is used for groups rather than rows.
+   explanation: HAVING filters groups made by GROUP BY, while WHERE filters individual rows.
 
 16. **What does the SQL function "LENGTH()" do?** *[nipu bhai mcq 352]*  
    (a) Adds two numbers together  
@@ -834,6 +841,7 @@
    (d) DIFFERENT
 
    answer: c — DISTINCT
+   explanation: SELECT DISTINCT returns each different value only once.
 
 18. **A command that lets you change one or more fields in a record is** *[nipu bhai mcq 353]*  
    (a) Insert  
@@ -866,6 +874,7 @@
    (d) SORT
 
    answer: c — ORDER BY
+   explanation: ORDER BY sorts the result set, ascending by default or descending with DESC.
 
 21. **Table Employee has 10 records. It has a non-NULL SALARY column which is also UNIQUE. The SQL statement SELECT COUNT(\*) FROM Employee WHERE SALARY > ANY (SELECT SALARY FROM EMPLOYEE); So result is..** *[nipu bhai mcq 353]*  
    (a) 10  
@@ -886,6 +895,7 @@
    (d) Subqueries cannot use aggregate functions
 
    answer: c — Non-correlated Subqueries are executed before outer query
+   explanation: A non-correlated subquery does not depend on the outer query, so it runs once first and its result is used by the outer query.
 
 23. **Which of the following is true about the result of a sub-query?** *[nipu bhai mcq 355]*  
    (a) The result of a sub-query is generally ignored when executed.  
@@ -894,6 +904,7 @@
    (d) The result of a sub-query is always NULL
 
    answer: c — The result of a sub-query is used by the main query.
+   explanation: The outer (main) query uses the value or rows returned by the subquery.
 
 24. **How would you use a subquery in a SELECT statement to return values based on a column in another table?** *[nipu bhai mcq 355]*  
    (a) SELECT column1 FROM table1 WHERE column2 = (SELECT column2 FROM table2);  
@@ -920,6 +931,7 @@
    (d) All of the above
 
    answer: a — View with a single defining table if view attributes contain the primary key or some other candidate key of the base relation.
+   explanation: A view on a single table that includes a key of the base table can be updated, because each view row maps to exactly one base row.
 
 27. **Which of the following is correct statement about SQL?** *[nipu bhai mcq 358]*  
    (a) Data Control Language provides facilities to retrieve data.  
@@ -928,6 +940,7 @@
    (d) Data Definition Language provides facilities to modify structures of tables.
 
    answer: d — Data Definition Language provides facilities to modify structures of tables.
+   explanation: DDL commands such as ALTER TABLE change the structure of tables.
 
 28. **Which of the following is correct?** *[nipu bhai mcq 359]*  
    (a) An SQL query automatically eliminates duplicates.  
@@ -936,6 +949,7 @@
    (d) None of the above
 
    answer: d — None of the above
+   explanation: SQL keeps duplicates unless DISTINCT is used, works without indexes, and does not allow two attributes with the same name in one relation.
 
 29. **In SQL, relations can contain null values, and comparisons with null values are treated as unknown. Which of the following pairs is not equivalent?** *[nipu bhai mcq 359]*  
    (a) x = 5 not (not (x = 5))  
@@ -958,6 +972,7 @@
    (d) None of the above
 
    answer: d — None of the above
+   explanation: DML works with logical data (not physical addresses), can be embedded in high-level languages, and does not define physical storage, so none applies.
 
 31. **Consider the following statements:** *[nipu bhai mcq 359]*  
    S₁ : We can use IN in place of = ANY.
@@ -1512,6 +1527,7 @@
    (d) File systems provide robust data security features, which are absent in DBMSs.
 
    answer: a — File systems primarily manage data in a hierarchical structure of files and directories, while DBMSs manage structured data with defined relationships.
+   explanation: A file system stores data as files in folders, while a DBMS stores structured data with defined relationships and constraints.
 
 2. **Redundancy is dangerous as it is a potential threat to data** *[nipu bhai mcq 324]*  
    (a) Integrity  
@@ -1529,6 +1545,7 @@
    (d) All of the above
 
    answer: d — All of the above
+   explanation: Less redundancy means less repeated work, less wasted storage and fewer inconsistent copies of data.
 
 4. **Which of the following is not usually part of the responsibilities of a database administrator?** *[nipu bhai mcq 325]*  
    (a) Approving structural changes to the database.  
@@ -1554,8 +1571,8 @@
    (c) Data capturing  
    (d) Data consistency
 
-   answer: a — Data modeling  
-   explanation: Data Independency in DBMS is known as Data Modelling.
+   answer: b — Data hiding
+   explanation: Data independence hides how and where data is stored from the users and programs, so it is also called data hiding.
 
 7. **The database environment has all of the following components except** *[nipu bhai mcq 325]*  
    (a) Users  
@@ -1564,6 +1581,7 @@
    (d) Database administration
 
    answer: b — Separate files
+   explanation: A database environment has users, the database and its administration; separate stand-alone files belong to the older file-processing approach.
 
 8. **The way a particular application views the data from the database that the application uses is a** *[nipu bhai mcq 325]*  
    (a) Module  
@@ -1590,6 +1608,7 @@
    (d) Application programs; users
 
    answer: c — Database; users
+   explanation: The DBA links the users' needs to the database, managing access, structure and performance.
 
 11. **Which of the following is not an advantage of the database approach?** *[nipu bhai mcq 326]*  
    (a) Elimination of the data redundancy  
@@ -1598,6 +1617,7 @@
    (d) All of the above are advantages
 
    answer: d — All of the above are advantages
+   explanation: Removing redundancy, linking related data and better security are all advantages of the database approach.
 
 12. **What does the data dictionary identify?** *[nipu bhai mcq 326]*  
    (a) Field names  
@@ -1615,6 +1635,7 @@
    (d) Preventing errors arising, while enabling multiple, simultaneous users
 
    answer: d — Preventing errors arising, while enabling multiple, simultaneous users
+   explanation: A DBMS controls concurrent access so that many users can work at the same time without corrupting the data.
 
 14. **Which of the following best describes the internal level of the ANSI/SPARC three level architecture?** *[nipu bhai mcq 326]*  
    (a) The internal level is concerned with the layout of records and their locations within disk blocks.  
@@ -1623,6 +1644,7 @@
    (d) The internal level provides a conceptual view of the data structure.
 
    answer: a — The internal level is concerned with the layout of records and their locations within disk blocks.
+   explanation: The internal (physical) level describes how records are stored on disk and where they are placed in blocks.
 
 15. **Manager's salary details are hidden from the employee. This is** *[nipu bhai mcq 330]*  
    (a) Conceptual level data hiding  
@@ -1747,6 +1769,7 @@
    (d) Indexed
 
    answer: b — Sequential
+   explanation: In a sequential file new records cannot be placed in their sorted position easily, so they go into overflow blocks.
 
 2. **Choose the correct statements:** *[nipu bhai mcq 363]*  
    (a) For fixed length records unspanned organization is preferred.  
@@ -1755,6 +1778,7 @@
    (d) None of the above
 
    answer: a — For fixed length records unspanned organization is preferred.
+   explanation: For fixed-length records an unspanned layout (no record split across blocks) is simple and wastes little space.
 
 3. **Which of the following is not a file operation?** *[nipu bhai mcq 363]*  
    (a) Find Next  
@@ -1763,6 +1787,7 @@
    (d) None of these
 
    answer: c — Reset
+   explanation: Find and Find Next are standard record-level file operations; Reset (book's key) is not one of the listed record operations.
 
 4. **Index sequential file is made of all of these except** *[nipu bhai mcq 363]*  
    (a) Primary data storage area  
@@ -1771,6 +1796,7 @@
    (d) Address of prime data track
 
    answer: d — Address of prime data track
+   explanation: An indexed sequential file has a prime data area, an overflow area and a hierarchy of indices (book's key).
 
 5. **In Sequential File Organization using the Pile File Method, how are new records inserted?** *[nipu bhai mcq 375]*  
    (a) In sorted order based on primary key  
@@ -1809,6 +1835,7 @@
    (d) A unique index assigned randomly
 
    answer: c — A shared field like foreign key used to group related records
+   explanation: In a clustered file, records of related tables are stored together, grouped by a shared field such as a foreign key — the cluster key.
 
 ### Off-topic / Misplaced (3)
 
@@ -2101,8 +2128,8 @@
    (c) X → WY  
    (d) None of these
 
-   answer: c — X → WY  
-   explanation: Here, X → W, X → Y, Y → Z, Z → PQ. Since, X → Y, Y → Z ⇒ X → Z; X → Y, X → W ⇒ X → YW. Since there is no FD's for which W functionally depends on other attributes.
+   answer: b — W → Z
+   explanation: From X we get W, Y, then Z and PQ, so X → Z and X → WY hold; but W determines nothing, so W → Z does not hold.
 
 9. **For a database relation A(a, b, c, d) where the domains of a, b, c and d include only atomic values, only the following functional dependencies and those that can be inferred from them hold. a → c, b → d. The relation is in** *[nipu bhai mcq 341]*  
    (a) First normal form but not in second normal form  
@@ -2137,8 +2164,8 @@
    (c) D  
    (d) F
 
-   answer: d — F  
-   explanation: According to the given set of functional dependencies A+ = ACE (hence not a key) C+ = CEA (hence not a key) D+ = DEAC (hence not a key) F+ = ABDEFC (key)
+   answer: a — A
+   explanation: A → BC → D → E, F, so A determines every attribute and is a candidate key (C and D are keys too); F determines nothing, so F is not a key.
 
 13. **A set of FDs is given for a relation R(A, B, C, D, E, F, G): (A → B, BC → DE, AEF → G). What is the closure of {A, C}+ under this set?** *[nipu bhai mcq 342]*  
    (a) A, B, C  
@@ -2198,8 +2225,8 @@
    (c) Have a composite key  
    (d) Have all non key fields depend on the whole primary key
 
-   answer: a — Eliminate all hidden dependencies  
-   explanation: The relation in second normal form is also in first normal form and no partial dependencies on any column in primary key.
+   answer: d — Have all non key fields depend on the whole primary key
+   explanation: In 2NF there are no partial dependencies: every non-key field depends on the whole primary key, not on part of it.
 
 19. **Functional Dependencies are the types of constraints that are based on** *[nipu bhai mcq 370]*  
    (a) Key  
@@ -2313,6 +2340,7 @@
    (d) To increase the speed of INSERT and UPDATE operations by simplifying the table structure
 
    answer: b — To improve the performance of read-intensive queries by reducing the number of joins
+   explanation: Denormalization adds some redundancy so that frequent read queries need fewer joins and run faster.
 
 28. **In which of the following scenarios is Denormalization most likely to be preferred over high levels of Normalization?** *[nipu bhai mcq 376]*  
    (a) A banking system where data consistency and atomicity of transactions are the highest priority  
@@ -2339,6 +2367,7 @@
    (d) Denormalization ensures referential integrity
 
    answer: b — Normalization removes redundant data; denormalization adds it for performance
+   explanation: Normalization removes redundancy; denormalization adds some back on purpose to speed up reads.
 
 31. **In which scenario is denormalization most beneficial?** *[nipu bhai mcq 376]*  
    (a) When updates are frequent  
@@ -2347,6 +2376,7 @@
    (d) When memory usage must be minimized
 
    answer: c — When reads are frequent and joins are expensive
+   explanation: Denormalization helps read-heavy systems where joins are costly, at the price of harder updates.
 
 32. **R(A, B, C, D) is a relation. Which of the following does not have a lossless-join, dependency preserving BCNF decomposition?** *[nipu bhai mcq 376]*  
    (a) A→B, B→CD  
@@ -2605,6 +2635,7 @@
    (d) Only 1 and 2
 
    answer: d — Only 1 and 2
+   explanation: A primary key can never be NULL and referential integrity links two relations; a foreign key can refer to its own relation, so 3 is false.
 
 12. **Which of the following statements concerning relational database is true?** *[nipu bhai mcq 338]*  
    (a) A foreign key field may be null.  
@@ -2622,6 +2653,7 @@
    (d) One to One, Many to Many
 
    answer: a — One to one, many to one
+   explanation: An arrow towards loan means each borrower link involves at most one loan for a customer, i.e. one-to-one or many-to-one.
 
 14. **If a system can enforce referential integrity, then this ensures that** *[nipu bhai mcq 338]*  
    (a) A record can never contain a null value for a foreign key attribute.  
@@ -2630,6 +2662,7 @@
    (d) A foreign key attribute in a record always refers to another record which does not contain nulls.
 
    answer: b — A non-null foreign key attribute always refers to another record.
+   explanation: Referential integrity means every non-null foreign key value must match an existing referenced record.
 
 15. **Which of the following statements is correct with respect to entity integrity?** *[nipu bhai mcq 354]*  
    (a) Entity integrity constraints specify that primary key values can be composite.  
@@ -2683,6 +2716,7 @@
    (d) None of these
 
    answer: a — Data definition
+   explanation: Constraints such as PRIMARY KEY and CHECK are declared with DDL, as part of data definition.
 
 19. **Which statement is true?** *[nipu bhai mcq 368]*  
    (a) A candidate Key is a set of attributes that can uniquely identify a tuple.  
@@ -3296,6 +3330,7 @@
    (d) None of the above
 
    answer: b — The arity of C is greater than the arity of A.
+   explanation: A join's result has the attributes of both relations, so its arity (number of columns) is larger; its number of rows can be anything.
 
 6. **A relation (from the relational database model) consists of a set of tuples, which implies that** *[nipu bhai mcq 353]*  
    (a) Relational model supports multi-valued attributes whose values can be represented in sets.  
@@ -3304,6 +3339,7 @@
    (d) All tuples in a particular relation may have different attributes.
 
    answer: c — For any two tuples, the value associated with one or more of their attributes must differ.
+   explanation: A relation is a set, so no two tuples can be identical; they must differ in at least one attribute.
 
 7. **Which of the following operations is not pen the five basic set operations in relational** *[nipu bhai mcq 356]*  
    (a) Union  
@@ -3321,6 +3357,7 @@
    (d) Projection
 
    answer: d — Projection
+   explanation: Union, intersection and selection give the same result in either order, but projecting in a different order can fail or give different columns.
 
 9. **Consider a banking database with the following relation with three attributes loans (br_name loan_no, amount). Find the appropriate query for the given statements below: "Find the loan number for each loan of an amount greater than 20000"** *[nipu bhai mcq 357]*  
    (a) {t|t∈ loans ^ t [amount] > 20000) where 't' is a tuple  
@@ -3341,6 +3378,7 @@
    (d) None of these
 
    answer: c — σA=a (r) ⋈ s
+   explanation: The condition A = a only involves r's attribute, so the selection can be done on r before the join.
 
 11. **Which of the following is wrong?** *[nipu bhai mcq 357]*  
    (a) πl₁ l₂ (E₁ ⋈θ E₂) = (πl₁ (E₁)) ⋈θ (πl₁ (E₂))  
@@ -3358,6 +3396,7 @@
    (d) None of the above
 
    answer: a — Ratio of the distinct attribute values for attribute A participating in the join to the total number of distinct attributes for the same attribute in R
+   explanation: Join selectivity is the fraction of R's distinct values of the join attribute that actually take part in the join.
 
 13. **Information about a collection of students is given by the relation studinfo (studId, name, sex). The relation enroll (studid, CourseId) gives which student has enrolled for (or taken) what course(s). Assume that every course is taken by at least one male and at least one female student. What does the following relational algebra expression represent?** *[nipu bhai mcq 358]*  
    πcourseid ((πstudid(σsex="female" (studinfo)) × πcourseid (enroll))− enroll)
@@ -3368,6 +3407,7 @@
    (d) None of the above
 
    answer: b — Courses in which a proper subset of female students are enrolled
+   explanation: The expression finds (female student, course) pairs that are missing from enroll, so it returns courses that not all female students took — a proper subset of them.
 
 14. **Select the relational expression which could possibly return the following result:** *[nipu bhai mcq 358]*  
    ![Result table with attributes a and c: rows (1, 2) and (2, 3)](images/database-p358-q140-relational-result-table.jpg)
@@ -3432,9 +3472,8 @@
    (c) Degree = 50, Cardinality = 50  
    (d) Degree = 10, Cardinality = 10
 
-   answer: d — Degree = 10, Cardinality = 10  
-   explanation: Degree = Number of attributes = 10
-   Cardinality = Number of tuples = 50
+   answer: b — Degree = 10, Cardinality = 50
+   explanation: Degree is the number of attributes (10) and cardinality is the number of tuples (50).
 
 21. **In relational databases, a NULL value represents:** *[nipu bhai mcq 373]*  
    (a) Zero  
@@ -3615,6 +3654,7 @@
    (d) All are correct
 
    answer: c — 3 and 4 only
+   explanation: In the hierarchical model records form trees and in the network model they form general graphs, so statements 3 and 4 are wrong.
 
 3. **Choose the correct statement:** *[nipu bhai mcq 329]*  
    (a) Network models are complicated by physical keys, but the relational model is faster because it uses logical keys.  
@@ -3622,7 +3662,8 @@
    (c) Network model are complicated by logical keys, but the relational model is slower because it uses physical keys.  
    (d) Network model are complicated by physical keys, but the relational model is slower because it uses logical keys.
 
-   answer: b — Network models are complicated by logical keys, but the relational model is faster because it uses physical keys.
+   answer: d — Network model are complicated by physical keys, but the relational model is slower because it uses logical keys.
+   explanation: The network model uses physical pointers (physical keys), which make it complex; the relational model uses logical keys, which make it slower but simpler.
 
 4. **The data in the database at particular moment of time is called** *[nipu bhai mcq 335]*  
    (a) Specialization  
@@ -3639,7 +3680,8 @@
    (c) Left-right approach  
    (d) Both top-down and bottom-up
 
-   answer: d — Both top-down and bottom-up
+   answer: a — Top-down approach
+   explanation: ER modelling starts from the overall entities and breaks them into attributes and relationships, a top-down approach.
 
 6. **In an E-R diagram ellipses represent** *[nipu bhai mcq 335]*  
    (a) Entity sets  
@@ -3920,8 +3962,8 @@
    (c) Wait-for graph  
    (d) All of the mentioned
 
-   answer: a — Read-only graph  
-   explanation: Each transaction involved in the cycle is said to be deadlocked.
+   answer: c — Wait-for graph
+   explanation: A wait-for graph has an edge Ti → Tj when Ti waits for a lock held by Tj; a cycle in it means deadlock.
 
 7. **During the execution of a transaction, a deadlock occurs. What is a typical solution to resolve this issue?** *[nipu bhai mcq 370]*  
    (a) Increasing the transaction timeout period  
@@ -4041,6 +4083,7 @@
    (d) Neither I nor II
 
    answer: b — II only
+   explanation: 2PL gives serializability but can deadlock; timestamp ordering gives conflict serializability and never makes transactions wait, so no deadlock.
 
 17. **Which of the following properties is ALWAYS guaranteed by any schedule that strictly follows the Two-Phase Locking (2PL) protocol?** *[nipu bhai mcq 375]*  
    (a) Freedom from Deadlocks  
@@ -4060,6 +4103,7 @@
    (d) It neither ensures serializability nor prevents deadlocks
 
    answer: a — It ensures serializability but may cause deadlocks
+   explanation: Strict 2PL holds exclusive locks until commit, giving serializable and cascade-free schedules, but transactions can still deadlock.
 
 19. **In a database management system using Multiple Granularity Locking (MGL), the data    items are organized in a tree hierarchy. If a transaction intends to explicitly lock a node at a lower level of the hierarchy in an Exclusive (X) mode, what lock must it first implicitly or explicitly obtain on all the ancestor nodes of that target node?** *[nipu bhai mcq 375]*  
    (a) Shared (S) lock  
@@ -4080,6 +4124,7 @@
    (d) Transactions skip certain operations
 
    answer: c — Transactions are executed one after another
+   explanation: In a serial schedule one transaction finishes completely before the next one starts.
 
 21. **Which of the following types of schedule always preserves consistency?** *[nipu bhai mcq 377]*  
    (a) Non-serial schedule  
@@ -4088,6 +4133,7 @@
    (d) Parallel schedule
 
    answer: b — Serial schedule
+   explanation: Running transactions one at a time, each taking the database from one consistent state to another, always keeps it consistent.
 
 22. **Which schedule allows concurrent execution but still ensures correctness like a serial schedule?** *[nipu bhai mcq 377]*  
    (a) Non-serializable schedule  
@@ -4119,6 +4165,7 @@
    (d) Wait-Die is for detection; Wound-Wait is for avoidance
 
    answer: c — Wait-Die lets older transactions wait; Wound-Wait forces younger to abort
+   explanation: In wait-die an older transaction waits and a younger one is aborted; in wound-wait an older transaction forces (wounds) the younger one to abort.
 
 25. **Which strategy can be used to avoid deadlocks in smaller databases?** *[nipu bhai mcq 377]*  
    (a) Restart the database frequently  
@@ -4127,6 +4174,7 @@
    (d) Abort all long transactions
 
    answer: c — Enforce lock ordering and use READ COMMITTED level
+   explanation: Always taking locks in the same order and holding them for less time (READ COMMITTED) greatly reduces deadlocks.
 
 ## Transaction Management & ACID (26)
 
@@ -4273,6 +4321,7 @@
    (d) None of the Mentioned
 
    answer: a — Transaction control language
+   explanation: TCL (Transaction Control Language) has commands like COMMIT, ROLLBACK and SAVEPOINT.
 
 2. **A transaction completes its execution is said to be** *[nipu bhai mcq 346]*  
    (a) Committed  
@@ -4308,6 +4357,7 @@
    (d) None of the mentioned
 
    answer: c — Atomicity
+   explanation: Atomicity means a transaction is done completely or not at all.
 
 6. **Which of the following schemes are used for ensuring atomicity?** *[nipu bhai mcq 362]*  
    (a) Log with deferred modification  
@@ -4327,6 +4377,7 @@
    (d) Observable external writes.
 
    answer: d — Observable external writes.
+   explanation: Once a transaction has written something visible outside the system (for example printed or sent), that action cannot be undone or restarted.
 
 8. **Identify the characteristics of transactions** *[nipu bhai mcq 371]*  
    (a) Atomicity  
@@ -4772,8 +4823,8 @@
    (c) demand and supply responsiveness.  
    (d) storage of transactions.
 
-   answer: a — transaction responsiveness.  
-   explanation: It provides data storage and responsive ness to queries.
+   answer: b — storage, functionality responsiveness to queries.
+   explanation: A data warehouse stores integrated historical data and is designed to answer analytical queries quickly, not to process transactions.
 
 ## SQL Joins (11)
 
@@ -4867,6 +4918,7 @@
    (d) No condition
 
    answer: c — All common attributes
+   explanation: A natural join matches rows on all attributes with the same name in both tables.
 
 7. **In SQL, the JOIN clause is used to:** *[nipu bhai mcq 372]*  
    (a) Combine rows from only two tables based on related columns  

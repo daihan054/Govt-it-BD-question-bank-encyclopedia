@@ -88,3 +88,4 @@
    (d) Intermediate code generation
 
    answer: c — Semantic Analysis
+   explanation: The syntax analyser builds the abstract syntax tree, and the semantic analyser takes it as input to check types and meaning.

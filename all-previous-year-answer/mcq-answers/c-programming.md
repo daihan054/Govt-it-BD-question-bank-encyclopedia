@@ -810,6 +810,7 @@
    (d) An infinite loop
 
    answer: c — Printing of starting address of the function main
+   explanation: A function name used without () gives the function's address, so %u prints the starting address of main.
 
 2. **The statement printf("%d", 10? 0? 5: 11: 12); prints** *[nipu bhai mcq 42]*  
    (a) 10  
@@ -818,6 +819,7 @@
    (d) 11
 
    answer: d — 11
+   explanation: 10 is true, so the inner 0 ? 5 : 11 is evaluated; 0 is false, so the result is 11.
 
 3. **The statement printf("%d", (a++)); prints** *[nipu bhai mcq 42]*  
    (a) The current value of a  
@@ -826,6 +828,7 @@
    (d) Garbage
 
    answer: a — The current value of a
+   explanation: a++ is post-increment: the old value is used in the expression and a is increased afterwards.
 
 4. **The statement printf("%d", ++5); prints** *[nipu bhai mcq 42]*  
    (a) 5  
@@ -834,6 +837,7 @@
    (d) Garbage
 
    answer: c — An error message
+   explanation: ++ needs a variable (lvalue); 5 is a constant, so ++5 is a compile error.
 
 5. **The statement printf("%d", size of ("")); prints** *[nipu bhai mcq 43]*  
    (a) An error message  
@@ -842,6 +846,7 @@
    (d) 1
 
    answer: d — 1
+   explanation: The empty string "" still holds the terminating '\0', so sizeof("") is 1.
 
 6. **printf("%c", 50);** *[nipu bhai mcq 44]*  
    (a) Prints 50  
@@ -850,6 +855,7 @@
    (d) None of the above
 
    answer: b — Prints the ASCII equivalent of 50
+   explanation: %c prints the character whose ASCII code is 50, which is '2'.
 
 7. **The following program fragment:** *[nipu bhai mcq 44]*  
    ```c
@@ -863,6 +869,7 @@
    (d) None of the above
 
    answer: b — Prints 0
+   explanation: a == b is false, and a false relational expression has the value 0.
 
 8. **The following program fragment** *[nipu bhai mcq 45]*  
    ```c
@@ -876,6 +883,7 @@
    (d) None of the above
 
    answer: c — Prints 1
+   explanation: a != b is true, and a true relational expression has the value 1.
 
 9. **The following program:** *[nipu bhai mcq 59]*  
    ```c
@@ -898,6 +906,7 @@
    (d) None of these
 
    answer: a — PSU
+   explanation: 0.7 stored in a float is slightly less than the double 0.7, so b <= 0.7 is true; a < 0.5 is false, so the inner else prints PSU.
 
 10. **Consider the following program:** *[nipu bhai mcq 60]*  
    ```c
@@ -918,6 +927,7 @@
    (d) Garbage
 
    answer: c — efg
+   explanation: change() gets the address of x[4], so puts(a) prints the string from the 5th character: "efg".
 
 11. **What is the output of the following program segment?** *[nipu bhai mcq 61]*  
    ```c
@@ -938,6 +948,7 @@
    (d) None of these
 
    answer: c — 0
+   explanation: C passes arguments by value; changing m inside max() does not change k in main, so 0 is printed.
 
 12. **Consider the following program:** *[nipu bhai mcq 70]*  
    ```c
@@ -958,6 +969,7 @@
    (d) None of the above
 
    answer: c — Putchar ('a'); second (); printf ("%C", 'a');
+   explanation: To print "Madam", first() must print 'a', call second() to print 'd', and print 'a' again; main then prints the final 'm'.
 
 13. **What does the following program print?** *[nipu bhai mcq 76]*  
    ```c
@@ -979,6 +991,9 @@
    (b) 2 1  
    (c) 0 1  
    (d) 0 2
+
+   answer: d — 0 2
+   explanation: p = q only changes the local pointer p to point to j, so *p = 2 sets j to 2 while i stays 0. Output: 0 2.
 
 14. **What is the value printed by the following C program?** *[nipu bhai mcq 77]*  
    ```c
@@ -1003,6 +1018,9 @@
    (c) 15  
    (d) 19
 
+   answer: c — 15
+   explanation: Even numbers are added and odd numbers subtract the rest: 12 + (7 − (13 − (4 + (11 − (6 + 0))))) = 12 + 3 = 15.
+
 15. **What does the following fragment of C program print?** *[nipu bhai mcq 77]*  
    ```c
    char c[] = "GATE2026";
@@ -1014,6 +1032,9 @@
    (b) E2011  
    (c) 2011  
    (d) 011
+
+   answer: c — 2011
+   explanation: p[3] is 'E' (69) and p[1] is 'A' (65), so p + 4 points to the part after "GATE"; printed with %s it gives "2011" (the original GATE 2011 string was "GATE2011").
 
 16. **Consider the C function given below:** *[nipu bhai mcq 78]*  
    ```c
@@ -1035,6 +1056,9 @@
    (c) The function returns 0 when i = 50  
    (d) The function will exhaust the runtime stack or run into an infinite loop when j = 50
 
+   answer: d — The function will exhaust the runtime stack or run into an infinite loop when j = 50
+   explanation: For j = 50 the condition i == j is true and f(i) calls f(50) again with the same value, forever, until the stack overflows.
+
 17. **Consider the following C program segment:** *[nipu bhai mcq 78]*  
    ```c
    #include <stdio.h>
@@ -1052,6 +1076,9 @@
    (c) 1204  
    (d) 1034
 
+   answer: c — 1204
+   explanation: p points to s1[2]; *p = '0' changes "1234" to "1204", and printf("%s", s1) prints 1204.
+
 18. **Consider the function:** *[nipu bhai mcq 81]*  
    ```c
    find (int x, int y)
@@ -1064,11 +1091,17 @@
    (c) Sum of a, b  
    (d) Minimum of a, b
 
+   answer: d — Minimum of a, b
+   explanation: find(x, y) returns x − y when x ≥ y, else 0. If a ≥ b, find(a, a − b) = b; if a < b, find(a, 0) = a. So the result is min(a, b).
+
 19. **Let a, b be two non-negative integers. Which of the following calls, finds the positive difference of a and b?** *[nipu bhai mcq 81]*  
    (a) find (a, b) + find (b, a)  
    (b) find (a, find (a, b))  
    (c) a + find (a, b)  
    (d) b + find (a, b)
+
+   answer: a — find (a, b) + find (b, a)
+   explanation: One of find(a, b) and find(b, a) is 0 and the other is |a − b|, so their sum is the positive difference.
 
 20. **The program fragment:** *[nipu bhai mcq 81]*  
    ```c
@@ -1081,6 +1114,9 @@
    (c) Rings the bell  
    (d) Prints garbage
 
+   answer: c — Rings the bell
+   explanation: putchar takes the value as an unsigned char: 263 mod 256 = 7, which is the bell (BEL) character.
+
 21. **The following statement:** *[nipu bhai mcq 82]*  
    ```c
    printf("%f", 9/5);
@@ -1092,6 +1128,9 @@
    (c) 2.0  
    (d) None of these
 
+   answer: d — None of these
+   explanation: 9/5 is integer division giving the int 1, and passing an int to %f is undefined behaviour, so it prints garbage (often 0.000000), none of the given values.
+
 22. **The statements:** *[nipu bhai mcq 82]*  
    ```c
    printf("%f", (float) 9/5);
@@ -1102,6 +1141,9 @@
    (b) 1.0  
    (c) 2.0  
    (d) None of these
+
+   answer: a — 1.8
+   explanation: (float)9 makes the division floating-point: 9.0/5 = 1.8, printed by %f as 1.800000.
 
 23. **The following program fragment:** *[nipu bhai mcq 82]*  
    ```c
@@ -1115,6 +1157,9 @@
    (b) $y \times (1 + 2 + 3 + 4)$  
    (c) $y \times 4$  
    (d) $y \times y$
+
+   answer: a — $8 \times y$
+   explanation: x doubles three times (i = 1, 2, 3): 4 → 8 → 16 → 32, which is 8 × y.
 
 24. **The following program fragment:** *[nipu bhai mcq 82]*  
    ```c
@@ -1130,6 +1175,9 @@
    (c) Nothing  
    (d) Garbage
 
+   answer: a — $8 \times y$
+   explanation: x doubles three times (i = 1, 2, 3): 4 → 8 → 16 → 32, which is 8 × y.
+
 25. **The following loop:** *[nipu bhai mcq 82]*  
    ```c
    for (i = 1,j= 10; i < 6; ++i, --j)
@@ -1142,6 +1190,9 @@
    (c) 1 1 1 1 1 9 9 9 9 9  
    (d) None of the above
 
+   answer: a — 1 10 2 9 3 8 4 7 5 6
+   explanation: i goes 1 to 5 while j goes 10 down to 6, and each pair is printed together.
+
 26. **The following loop:** *[nipu bhai mcq 82]*  
    ```c
    for (putchar ('c'); putchar ('a'); putchar ('r'))
@@ -1153,6 +1204,9 @@
    (b) Cartrt  
    (c) Catrat  
    (d) Catratratrat....
+
+   answer: a — 1 10 2 9 3 8 4 7 5 6
+   explanation: i goes 1 to 5 while j goes 10 down to 6, and each pair is printed together.
 
 27. **The following program:** *[nipu bhai mcq 82]*  
    ```c
@@ -1170,6 +1224,9 @@
    (c) Printing of over  
    (d) Execution termination, without printing anything
 
+   answer: d — Execution termination, without printing anything
+   explanation: i is 5, so the return statement ends main before anything is printed (the missing "(" is a printing error in the book).
+
 28. **The following program fragment:** *[nipu bhai mcq 83]*  
    ```c
    int i = 5;
@@ -1185,6 +1242,9 @@
    (c) An error message  
    (d) None of these
 
+   answer: a — i 5 h 4 g 3 f 2 e 1
+   explanation: putchar(i + 100) prints the character with code 105, 104, … ('i', 'h', …) and then i-- prints the current i: i5h4g3f2e1.
+
 29. **The following program fragment:** *[nipu bhai mcq 83]*  
    ```c
    int i= 107, x = 5;
@@ -1197,11 +1257,17 @@
    (c) Printing of k  
    (d) None of these
 
+   answer: a — i 5 h 4 g 3 f 2 e 1
+   explanation: putchar(i + 100) prints the character with code 105, 104, … ('i', 'h', …) and then i-- prints the current i: i5h4g3f2e1.
+
 30. **Replacing > by < in the previous question results in** *[nipu bhai mcq 83]*  
    (a) Printing of 107  
    (b) A syntax error  
    (c) Printing of k  
    (d) None of these
+
+   answer: d — None of these
+   explanation: The earlier question this refers to is not printed in the book, so none of the given outputs can be confirmed; (d) is taken as the answer.
 
 31. **The following loop:** *[nipu bhai mcq 83]*  
    ```c
@@ -1213,6 +1279,9 @@
    (b) Prints axbyazbyazby....  
    (c) Results in a syntax error  
    (d) None of the above
+
+   answer: d — None of the above
+   explanation: printf("az") prints az and returns 2; printf("%d", 2) prints 2 and returns 1 (true), so it prints az2by forever — none of the given outputs.
 
 32. **The following statements:** *[nipu bhai mcq 83]*  
    ```c
@@ -1228,6 +1297,9 @@
    (b) 3 6 9 12 15  
    (c) 3 7 11  
    (d) 3 7 11 15
+
+   answer: c — 3 7 11
+   explanation: The condition is i < 15 in the original (misprinted here). i = 3 is printed, ++i and i += 3 make it 7, then 11; the next value 15 stops the loop.
 
 33. **What will be the output of the following C code?** *[nipu bhai mcq 87]*  
    ```c
@@ -1248,6 +1320,9 @@
    (c) CloudIT.com is printed infinite times  
    (d) Blank screen, no output
 
+   answer: b — CloudIT.com
+   explanation: const on the return type is allowed (it is just ignored for an int value), so the call prints CloudIT.com once.
+
 34. **What will be the output of the following C code considering the size of a short int is 2, char is 1 and int is 4 bytes?** *[nipu bhai mcq 87]*  
    ```c
    #include <stdio.h>
@@ -1264,6 +1339,9 @@
    (b) 2, 1, 1  
    (c) 2, 1, 4  
    (d) 2, 2, 8
+
+   answer: c — 2, 1, 4
+   explanation: sizeof(short) = 2 and sizeof(char) = 1; in c + i both are promoted to int, so sizeof(c + i) = 4.
 
 ## Arrays & Functions (46)
 
@@ -1434,6 +1512,7 @@
    (d) Structure stores data of the same type
 
    answer: d — Structure stores data of the same type
+   explanation: A structure can hold members of different types; storing only the same type is an array's property.
 
 2. **Pick the correct answers.** *[nipu bhai mcq 52]*  
    If x is an one dimensional array, then
@@ -1444,6 +1523,8 @@
    (d) Both (b) and (c)
 
    answer: d — Both (b) and (c)
+   explanation: x[i] is defined as *(x + i), and &x[i] equals x + i, so *(&x[i]) is x[i]; (b) and (c) are the intended correct statements.
+   explanation: x[i] is defined as *(x + i), and &x[i] equals x + i, so *(&x[i]) is x[i]; (b) and (c) are the intended correct statements.
 
 3. **Let x be an array. Which of the following operations are illegal?** *[nipu bhai mcq 53]*  
    1. ++ x
@@ -1457,6 +1538,7 @@
    (d) 1, 3 and 4
 
    answer: d — 1, 3 and 4
+   explanation: An array name is a constant address, so it cannot be changed (++x, x++) and cannot be multiplied (x*2); x + 1 is fine.
 
 4. **If func is a function needing three arguments a1, a2, a3, then func can be invoked by** *[nipu bhai mcq 53]*  
    (a) func(a1, a2, a3);  
@@ -1464,7 +1546,8 @@
    (c) \*func(a1, a2, a3);  
    (d) Both (a) and (b)
 
-   answer: a — func(a1, a2, a3);
+   answer: d — Both (a) and (b)
+   explanation: A function name decays to a pointer, so func(a1, a2, a3) and (*func)(a1, a2, a3) both call the function.
 
 5. **The following program fragment:** *[nipu bhai mcq 53]*  
    ```c
@@ -1480,6 +1563,7 @@
    (d) None of the above
 
    answer: b — Makes the given matrix x, symmetric
+   explanation: Going row by row, each x[i][j] gets x[j][i]; the lower values are copied into the upper half, so the result is symmetric, not a transpose.
 
 6. **Consider the array definition:** *[nipu bhai mcq 53]*  
    ```c
@@ -1493,6 +1577,7 @@
    (d) None of the above
 
    answer: c — The value of num [3] is 0
+   explanation: Missing initial values become 0, so num[3] is 0 (num[9] is also the last element, but the book's key is (c)).
 
 7. **Consider the following type definition.** *[nipu bhai mcq 54]*  
    ```c
@@ -1507,6 +1592,7 @@
    (d) 30 bytes
 
    answer: c — 50 bytes
+   explanation: x is a type of 10 chars, so an array of 5 such x takes 5 × 10 = 50 bytes.
 
 8. **While passing an array as an actual argument, the function call must have the array name** *[nipu bhai mcq 54]*  
    (a) With empty brackets or void within the brackets  
@@ -1515,6 +1601,7 @@
    (d) None of the above
 
    answer: c — Alone
+   explanation: An array is passed by writing just its name, which passes the address of its first element.
 
 9. **Consider the statement:** *[nipu bhai mcq 54]*  
    ```c
@@ -1528,6 +1615,7 @@
    (d) None of these
 
    answer: d — None of these
+   explanation: Row-major storage puts 4 in val[0][3]; none of the listed positions hold 4.
 
 10. **The maximum number of dimension an array can have in C is** *[nipu bhai mcq 54]*  
    (a) 3  
@@ -1536,6 +1624,7 @@
    (d) None of these
 
    answer: d — None of these
+   explanation: The C standard sets no fixed limit on array dimensions (compilers allow many), so none of these.
 
 11. **Under which of the following conditions, the size of an one-dimensional array needs to be specified?** *[nipu bhai mcq 54]*  
    (a) When initialization is a part of definition  
@@ -1544,6 +1633,7 @@
    (d) None of the above
 
    answer: d — None of the above
+   explanation: The size may be left out when the array is initialised, in an extern declaration, or as a parameter, so it never strictly needs to be given in these cases.
 
 12. **If n has the value 3, then the statement** *[nipu bhai mcq 54]*  
    ```c
@@ -1556,6 +1646,7 @@
    (d) What is assigned is complier-dependent
 
    answer: d — What is assigned is complier-dependent
+   explanation: n is changed twice without a sequence point, which is undefined behaviour, so the result depends on the compiler.
 
 13. **Lengths of the string "correct" and "correct string" are** *[nipu bhai mcq 55]*  
    (a) 7, 14  
@@ -1564,6 +1655,7 @@
    (d) Implementation dependant
 
    answer: a — 7, 14
+   explanation: strlen counts characters without '\0': "correct" has 7 and "correct string" has 14 (including the space).
 
 14. **Consider the declaration:** *[nipu bhai mcq 60]*  
    ```c
@@ -1578,6 +1670,7 @@
    (d) None of the above comments are true.
 
    answer: a — The output of puts(x) and puts(y) will be the same.
+   explanation: Both x and y hold the characters "SUCCESS", so puts prints the same text for both.
 
 15. **In which of the following case(s) is it possible to obtain different results for call-by-reference and call-by-name parameter passing?** *[nipu bhai mcq 61]*  
    (a) Passing an expression as a parameter  
@@ -1586,6 +1679,7 @@
    (d) Passing an array element as a parameter
 
    answer: d — Passing an array element as a parameter
+   explanation: With call-by-name an array element like a[i] is re-evaluated each time it is used, so if i changes inside the function the result can differ from call-by-reference.
 
 16. **In which one of the following cases is it possible to obtain different results for call-by reference and call-by-name parameter passing methods?** *[nipu bhai mcq 62]*  
    (a) Passing a constant value as a parameter  
@@ -1594,6 +1688,7 @@
    (d) Passing an array
 
    answer: c — Passing an array element as a parameter
+   explanation: With call-by-name a[i] is re-evaluated on each use, so if i changes inside the function the result can differ from call-by-reference.
 
 17. **Consider the following C function** *[nipu bhai mcq 62]*  
    ```c
@@ -1613,6 +1708,7 @@
    (d) swap (x, y) cannot be used as the parameters are passed by value
 
    answer: d — swap (x, y) cannot be used as the parameters are passed by value
+   explanation: swap gets copies of x and y; exchanging the copies does not change the original variables.
 
 18. **Use of functions:** *[nipu bhai mcq 63]*  
    1. Helps to avoid repeating a set of statement many times.
@@ -1626,6 +1722,7 @@
    (d) 1, 2, 3 and 4
 
    answer: d — 1, 2, 3 and 4
+   explanation: Functions avoid repeated code, make the program clearer, can be reused in other programs and make debugging easier.
 
 19. **Pick the correct statements:** *[nipu bhai mcq 63]*  
    (a) The body of a function should have only on return statements.  
@@ -1634,6 +1731,7 @@
    (d) Both (b) and (c)
 
    answer: d — Both (b) and (c)
+   explanation: A function may have several return statements, but each call returns only one value.
 
 20. **Max is a function that returns the larger of the two integers, given as arguments. Which of the following statements does not finds the large of three given numbers?** *[nipu bhai mcq 63]*  
    (a) max (max (a, b), max (a, c))  
@@ -1642,6 +1740,7 @@
    (d) max (b, max (a, c))
 
    answer: b — max (a, max (a, c))
+   explanation: max(a, max(a, c)) never looks at b, so it can miss the largest number.
 
 21. **Forward declaration is absolutely necessary** *[nipu bhai mcq 63]*  
    (a) If a function returns a non-integer quantity.  
@@ -1650,6 +1749,7 @@
    (d) None of the above
 
    answer: c — If the function call precedes its definition and the function returns a non integer quantity.
+   explanation: In old C an undeclared function is assumed to return int, so a forward declaration is required when it is called before its definition and returns a non-int.
 
 22. **The results returned by function under value-result and reference parameter passing conventions** *[nipu bhai mcq 67]*  
    (a) Do not differ  
@@ -1657,7 +1757,8 @@
    (c) Differ in all cases  
    (d) May differ in the presence of exception
 
-   answer: b — Differ in the presence of loops
+   answer: d — May differ in the presence of exception
+   explanation: Value-result copies the values back only when the function returns normally; if an exception ends it early the copies are lost, while reference changes already took effect.
 
 23. **Consider the following declaration of a two-dimensional array in C** *[nipu bhai mcq 67]*  
    ```c
@@ -1671,6 +1772,7 @@
    (d) 5050
 
    answer: b — 4050
+   explanation: Row-major address = 40 × 100 + 50 = 4050 bytes from 0.
 
 24. **C does no automatic array bound checking. This is** *[nipu bhai mcq 78]*  
    (a) Not true always  
@@ -1678,11 +1780,17 @@
    (c) C's asset  
    (d) C's shortcoming and always true
 
+   answer: c — C's asset
+   explanation: It is true that C does not check array bounds; this keeps C programs fast (an asset), though it is also a source of bugs.
+
 25. **If arr is a two dimensional array of 10 rows and 12 columns, then arr [5] logically points to the** *[nipu bhai mcq 80]*  
    (a) Sixth row  
    (b) Fifth row  
    (c) Fifth column  
    (d) Sixth columns
+
+   answer: a — Sixth row
+   explanation: Indexing starts at 0, so arr[5] is the sixth row.
 
 26. **A string that is a formal parameter can be declared** *[nipu bhai mcq 80]*  
    (a) An array with empty bracket  
@@ -1690,11 +1798,17 @@
    (c) None of the above  
    (d) Both (a) and (b) above
 
+   answer: d — Both (a) and (b) above
+   explanation: A string parameter can be written as char s[] or char *s; both mean a pointer to char.
+
 27. **Choose the correct statements:** *[nipu bhai mcq 80]*  
    (a) An entire array can be passed as argument to a function.  
    (b) A part of an array can be passed as argument to a function.  
    (c) Any change done to an array that is passed as an argument to a function will be local to the function.  
    (d) Both (a) and (b)
+
+   answer: d — Both (a) and (b)
+   explanation: Passing the array name passes the whole array, and passing &a[i] passes a part of it; changes are not local because the function works on the original memory.
 
 28. **What is the output of the above program?** *[nipu bhai mcq 99]*  
    ```c
@@ -1711,6 +1825,7 @@
    (d) None of these
 
    answer: a — 1200 10
+   explanation: arr gives the starting address 1200, and sizeof(arr) is 5 × 2 = 10 bytes.
 
 ### Off-topic / Misplaced Questions (1)
 
@@ -1811,6 +1926,7 @@
    (d) Ray Boyce
 
    answer: c — Dennis Ritchie
+   explanation: Dennis Ritchie developed C at Bell Labs in the early 1970s.
 
 2. **Which is not true? The scope of a macro definition** *[nipu bhai mcq 34]*  
    (a) Cannot be beyond the file in which it is defined  
@@ -1819,6 +1935,7 @@
    (d) Excludes string of characters within double quotes
 
    answer: c — Is the entire program
+   explanation: A macro is visible only from its #define to the end of that file (or an #undef), not in the whole program.
 
 3. **For C preprocessor, which of the following is/are true?** *[nipu bhai mcq 43]*  
    1. Takes care of conditional compilation.
@@ -1832,6 +1949,7 @@
    (d) All of these
 
    answer: d — All of these
+   explanation: The preprocessor runs before compilation and handles #include, #define macros and #if-style conditional compilation.
 
 4. **Choose the correct statements:** *[nipu bhai mcq 43]*  
    (a) Constant expressions are evaluated at compile time  
@@ -1840,6 +1958,7 @@
    (d) All of the above
 
    answer: d — All of the above
+   explanation: Constant expressions are folded at compile time, adjacent string literals are joined at compile time, and a normal array's size must be known when compiling.
 
 5. **The correct matching for the following pairs is** *[nipu bhai mcq 44]*  
    | List-I | List-II |
@@ -1857,6 +1976,7 @@
    (d) A-3, B-4, C-2, D-1
 
    answer: d — A-3, B-4, C-2, D-1
+   explanation: Activation records are made on a subroutine call, the location counter belongs to the assembler, reference counts are used in garbage collection, and relocation is done by the linking loader.
 
 6. **It is not advisable to use macros instead of functions because** *[nipu bhai mcq 62]*  
    (a) No type checking will be done and it increases the code size.  
@@ -1865,6 +1985,7 @@
    (d) All of the above
 
    answer: d — All of the above
+   explanation: Macros are plain text substitution: no type checking, code grows at each use, and they cannot call themselves recursively.
 
 7. **Use of macro instead of function is recommended** *[nipu bhai mcq 62]*  
    (a) When one wants to reduce the execution time.  
@@ -1873,6 +1994,7 @@
    (d) In (a) and (b) above
 
    answer: d — In (a) and (b) above
+   explanation: A macro avoids the call overhead, which saves time when the code is small and called often, for example inside a loop.
 
 8. **A file is preferable to an array of structures because** *[nipu bhai mcq 66]*  
    (a) File lives even after the program that created it terminates  
@@ -1881,6 +2003,7 @@
    (d) All of the above
 
    answer: d — All of the above
+   explanation: A file stays after the program ends, does not occupy main memory, and many system tools can work with it.
 
 9. **In the C language** *[nipu bhai mcq 67]*  
    (a) At most one activation record exists between the current activation record and the activation record for the main.  
@@ -1889,6 +2012,7 @@
    (d) Recursion requires the activation record for the recursive function to be saved on a different stack before the recursive function can be called.
 
    answer: b — The number of activation records between the current activation record and the activation record for the main depends on the actual function calling sequence.
+   explanation: How many activation records lie between main and the current function depends on the chain of calls made at run time.
 
 10. **The goal of structured programming is to** *[nipu bhai mcq 68]*  
    (a) Have well indented programs  
@@ -1897,6 +2021,7 @@
    (d) Avoid the use of GOTO statements
 
    answer: c — Be able to infer the flow of control from the program text
+   explanation: Structured programming aims for code whose flow of control can be understood by reading the program text.
 
 11. **If a file is opened in w+ mode then which is not possible?** *[nipu bhai mcq 68]*  
    (a) Appending is possible  
@@ -1905,6 +2030,7 @@
    (d) After write operation reading is possible without closing and re-opening.
 
    answer: a — Appending is possible
+   explanation: w+ truncates the file to zero length when it opens, so the old contents cannot be appended to; reading and writing are both allowed.
 
 12. **If a file is opened in r+ mode then** *[nipu bhai mcq 68]*  
    1. Reading is possible.
@@ -1917,6 +2043,7 @@
    (d) 1, 2 and 3 are true
 
    answer: c — 1 and 2 are true
+   explanation: r+ opens an existing file for reading and writing; it fails if the file does not exist.
 
 13. **The contents of a file will be lost if it is opened in** *[nipu bhai mcq 68]*  
    (a) a mode  
@@ -1924,7 +2051,8 @@
    (c) r+ mode  
    (d) a+ mode
 
-   answer: d — a+ mode
+   answer: b — w mode and w+ mode
+   explanation: w and w+ truncate an existing file to zero length, so its old contents are lost; a and a+ keep them and add at the end.
 
 14. **Which is false about ftell?** *[nipu bhai mcq 69]*  
    (a) Is a function  
@@ -1933,6 +2061,7 @@
    (d) Is meant for checking whether a given file exists or not
 
    answer: d — Is meant for checking whether a given file exists or not
+   explanation: ftell returns the current position in a file (and with fseek to the end can give the file size); it does not check whether a file exists.
 
 15. **Which of the following is true about fseek function** *[nipu bhai mcq 69]*  
    (a) It needs 2 arguments  
@@ -1941,6 +2070,7 @@
    (d) It needs 1 argument
 
    answer: b — It makes the rewind function unnecessary
+   explanation: fseek(fp, 0, SEEK_SET) does the same job as rewind(fp), so rewind is not strictly needed. fseek takes 3 arguments.
 
 16. **Consider the following statements:** *[nipu bhai mcq 69]*  
    ```c
@@ -1954,6 +2084,7 @@
    (d) Finds the square root of 3\*a + 4\*b + 5
 
    answer: d — Finds the square root of 3\*a + 4\*b + 5
+   explanation: Without brackets the macro expands to sqrt(a + 2*a + 2 + b + 3*b + 3) = sqrt(3a + 4b + 5).
 
 17. **For the previous question, which of the following macro-calls, will find the hypotenuse of a right angled triangle with sides a + 1 and b + 1?** *[nipu bhai mcq 69]*  
    (a) Hypotenuse (a + 1, b + 1)  
@@ -1962,6 +2093,7 @@
    (d) None of the above
 
    answer: d — None of the above
+   explanation: The macro does not bracket its arguments, so a + 1 breaks the expression, and ++a or a++ would change the variables twice.
 
 18. **Faster access to non-local variables is achieved using an array of pointers to activation records called a** *[nipu bhai mcq 70]*  
    (a) Stack  
@@ -1969,7 +2101,8 @@
    (c) Heap  
    (d) Activation tree
 
-   answer: d — Activation tree
+   answer: b — Display
+   explanation: A display is an array of pointers to the activation records of enclosing scopes, giving direct access to non-local variables.
 
 19. **Match the programming paradigms and languages given in the following table:** *[nipu bhai mcq 76]*  
    | List-I (Paradigms) | List-II (Languages) |
@@ -1986,6 +2119,9 @@
    (c) I-D, II-C, III-B, IV-A  
    (d) I-C, II-D, III-A, IV-B
 
+   answer: a — I-C, II-D, III-B, IV-A
+   explanation: Fortran 77 and Pascal are imperative, C++/Smalltalk/Java are object-oriented, Lisp is functional and Prolog is a logic language.
+
 20. **Which of the following comments are not true?** *[nipu bhai mcq 78]*  
    1. C provides no input-output features
    2. C provides no file access features
@@ -1997,11 +2133,17 @@
    (c) 1, 2, 3 and 4  
    (d) None of these
 
+   answer: d — None of these
+   explanation: All four are true of the C language itself: I/O and file access come from the standard library, C grew from BCPL (via B), and it has no built-in operators for whole composite objects.
+
 21. **Any C program** *[nipu bhai mcq 78]*  
    (a) Must contain at least one function  
    (b) Need not contain any function  
    (c) Needs input data  
    (d) None of the above
+
+   answer: a — Must contain at least one function
+   explanation: Every C program needs at least the main() function, where execution starts.
 
 22. **Preprocessing is typically done** *[nipu bhai mcq 79]*  
    (a) Either before or at the beginning of the compilation process  
@@ -2009,17 +2151,26 @@
    (c) After loading  
    (d) None of the above
 
+   answer: a — Either before or at the beginning of the compilation process
+   explanation: The preprocessor runs before (or as the first phase of) compilation, handling # directives.
+
 23. **Which of the following comments about the preprocessor directive # are correct?** *[nipu bhai mcq 79]*  
    (a) It converts the formal argument in the macro definition into a string.  
    (b) It strips out redundant blanks.  
    (c) It concatenates adjacent strings, if any.  
    (d) All of the above
 
+   answer: a — It converts the formal argument in the macro definition into a string.
+   explanation: The # operator turns a macro argument into a string literal (it also squeezes the spaces in it); joining adjacent strings is done later by the compiler.
+
 24. **In a program constant is defined** *[nipu bhai mcq 79]*  
    (a) Before main  
    (b) After main  
    (c) Anywhere, but starting on a new line  
    (d) None of the above
+
+   answer: c — Anywhere, but starting on a new line
+   explanation: A #define constant can appear anywhere in the file, but a preprocessor directive must start on its own line.
 
 25. **Which of the following about conditional compilation is not true?** *[nipu bhai mcq 79]*  
    1. It is taken care of by the compiler.
@@ -2032,11 +2183,17 @@
    (c) 1 and 2  
    (d) All of these
 
+   answer: c — 1 and 2
+   explanation: Conditional compilation (#if, #ifdef) is handled by the preprocessor and compiles code based on a condition; it is not done by the compiler and is not about compiler options.
+
 26. **A common property of logic programming languages and functional languages is** *[nipu bhai mcq 86]*  
    (a) Both are procedural language  
    (b) Both are based on $\lambda$-calculus  
    (c) Both are declarative  
    (d) All of the above
+
+   answer: c — Both are declarative
+   explanation: Logic and functional languages both describe what to compute rather than step-by-step how, so both are declarative.
 
 27. **Early binding refers to a binding performed at compile time and late binding refers to a binding performed at execution time. Consider the following statements** *[nipu bhai mcq 86]*  
    (i) Static scope facilitates w1 bindings.
@@ -2050,6 +2207,9 @@
    (c) Late, early decrease, increase  
    (d) Early, late, increase, decrease
 
+   answer: d — Early, late, increase, decrease
+   explanation: Static scope lets names be bound at compile time (early), dynamic scope needs run-time (late) binding; early binding makes execution faster and late binding slower.
+
 28. **What is meant by ‘a’ in the following C operation?** *[nipu bhai mcq 87]*  
    ```c
    fp = fopen("Random.txt", "a");
@@ -2060,11 +2220,17 @@
    (c) Apprehend  
    (d) Add
 
+   answer: b — Append
+   explanation: Mode "a" opens the file for appending: new data is written at the end.
+
 29. **The (C) preprocessors are specified with _______ symbol.** *[nipu bhai mcq 87]*  
    (a) #  
    (b) $  
    (c) " "  
    (d) &
+
+   answer: a — #
+   explanation: Preprocessor directives begin with # (for example #include and #define).
 
 ### Off-topic / Misplaced Questions (4)
 
@@ -2334,6 +2500,7 @@
    (d) Variable can be of any length
 
    answer: c — Variable names cannot start with a digit
+   explanation: A variable name must start with a letter or underscore, never a digit; keywords and special characters are not allowed.
 
 2. **How many bits are absolutely necessary to store an ASCII character?** *[nipu bhai mcq 33]*  
    (a) 7  
@@ -2342,6 +2509,7 @@
    (d) 15
 
    answer: a — 7
+   explanation: Standard ASCII has 128 codes, so 7 bits are enough.
 
 3. **If 7 bits are used to store a character, the percentage reduction of needed storage will be** *[nipu bhai mcq 33]*  
    (a) 22.5  
@@ -2350,6 +2518,7 @@
    (d) 12.5
 
    answer: d — 12.5
+   explanation: Using 7 bits instead of 8 saves 1/8 = 12.5% of the storage.
 
 4. **Choose the correct comments: In a bit-field** *[nipu bhai mcq 33]*  
    (a) A field can be un-named  
@@ -2358,6 +2527,7 @@
    (d) A field must have a name
 
    answer: a, b — A field can be un-named; A field can be of width 0
+   explanation: A bit-field may be unnamed (used for padding), and an unnamed field of width 0 forces alignment to the next unit.
 
 5. **The declaration : int x: 4; means** *[nipu bhai mcq 33]*  
    (a) x is a four digit integer  
@@ -2366,6 +2536,7 @@
    (d) None of the above
 
    answer: c — x is four-bit integer
+   explanation: In a structure, int x : 4; declares a bit-field x that is 4 bits wide.
 
 6. **Bit-fields will be accommodated in a word** *[nipu bhai mcq 33]*  
    (a) From left to right  
@@ -2374,6 +2545,7 @@
    (d) None of the above
 
    answer: c — In a way that depends on the implementation
+   explanation: The order in which bit-fields are placed in a word (left to right or right to left) is implementation-defined.
 
 7. **Choose the correct statements:** *[nipu bhai mcq 43]*  
    (a) Casting refers to implicit type conversion  
@@ -2382,6 +2554,7 @@
    (d) Both (b) and (c)
 
    answer: d — Both (b) and (c)
+   explanation: Constant expressions are folded at compile time, adjacent string literals are joined at compile time, and a normal array's size must be known when compiling.
 
 8. **Choose the correct statements:** *[nipu bhai mcq 66]*  
    (a) Enum variables can be assigned new values.  
@@ -2390,6 +2563,7 @@
    (d) All of the above
 
    answer: d — All of the above
+   explanation: Enum variables behave like integers, so they can be assigned and compared; enums mainly make code clearer.
 
 9. **The declaration** *[nipu bhai mcq 66]*  
    ```c
@@ -2404,6 +2578,7 @@
    (d) jessore and natore
 
    answer: d — jessore and natore
+   explanation: barisal = 0, jessore = 1, natore is set to 1 and jeru = 2, so jessore and natore both have value 1.
 
 10. **Bit field** *[nipu bhai mcq 69]*  
    (a) Is a field having many sub-fields  
@@ -2412,6 +2587,7 @@
    (d) None of the above
 
    answer: c — Is a member of a structure whose size is specified in terms of bits
+   explanation: A bit-field is a structure member whose width is given in bits.
 
 11. **Which Format Specifier is used for typing double data type?** *[nipu bhai mcq 75]*  
    (a) %f  
@@ -2420,6 +2596,7 @@
    (d) %s
 
    answer: b — %1f
+   explanation: %lf (written %1f in the book) reads a double with scanf; printf accepts %f or %lf for double.
 
 12. **Which of the following are not keywords in C?** *[nipu bhai mcq 78]*  
    (a) printf  
@@ -2427,11 +2604,17 @@
    (c) IF  
    (d) None of these
 
+   answer: a, b, c — printf; main; IF
+   explanation: printf and main are ordinary identifiers (a library function and the entry function), and IF is not a keyword because C is case-sensitive (the keyword is if).
+
 13. **If integer needs two bytes of storage, then maximum value of an unsigned integer is** *[nipu bhai mcq 79]*  
    (a) $2^{16} - 1$  
    (b) $2^{15} - 1$  
    (c) $2^{16}$  
    (d) $2^{15}$
+
+   answer: a — $2^{16} - 1$
+   explanation: 16 unsigned bits hold 0 to 2¹⁶ − 1 = 65535.
 
 14. **If integer needs two bytes of storage, then maximum value of a signed integer is** *[nipu bhai mcq 79]*  
    (a) $2^{16} - 1$  
@@ -2439,11 +2622,17 @@
    (c) $2^{16}$  
    (d) $2^{15}$
 
+   answer: b — $2^{15} - 1$
+   explanation: One bit is used for the sign, so a 16-bit signed int goes up to 2¹⁵ − 1 = 32767.
+
 15. **Choose the false statements:** *[nipu bhai mcq 80]*  
    (a) An identifier may start with an underscore  
    (b) An identifier any end with an underscore  
    (c) If is a valid identifier  
    (d) The number of significant characters in an identifier is implementation dependent
+
+   answer: None — all four statements are true
+   explanation: An identifier may start or end with _, "If" is valid because C is case-sensitive (only "if" is a keyword), and the number of significant characters is implementation-defined, so no statement is false.
 
 16. **int i = 5; is a statement in a C program. Which of the following are true?** *[nipu bhai mcq 80]*  
    (a) During execution, value of i may change but not its address  
@@ -2451,11 +2640,17 @@
    (c) Repeated execution may result in different addresses for i  
    (d) i may not have an associated address
 
+   answer: a, c — During execution, value of i may change but not its address; Repeated execution may result in different addresses for i
+   explanation: Within one run i keeps the same address while its value can change; running the program again may place i at a different address.
+
 17. **What is the sizeof(char) in a 32-bit C compiler?** *[nipu bhai mcq 87]*  
    (a) 1 bit  
    (b) 2 bits  
    (c) 1 Byte  
    (d) 2 Bytes
+
+   answer: c — 1 Byte
+   explanation: sizeof(char) is always 1 byte in C, whatever the compiler.
 
 18. **What will be the output of the following C code?** *[nipu bhai mcq 87]*  
    ```c
@@ -2473,6 +2668,9 @@
    (b) -128  
    (c) Depends on the compiler  
    (d) None of the mentioned
+
+   answer: b — CloudIT.com
+   explanation: const on the return type is allowed (it is ignored for an int value), so the call prints CloudIT.com once.
 
 ## Control Statements & Loops (38)
 
@@ -2754,6 +2952,7 @@
    (d) Results in the compiler generating longer machine code
 
    answer: a — Makes debugging difficult
+   explanation: Free jumps make the flow of control hard to follow, so programs become hard to debug and verify.
 
 2. **An unrestricted use of the "goto" statement is harmful because** *[nipu bhai mcq 45]*  
    (a) It makes it more difficult to verify programs  
@@ -2762,6 +2961,7 @@
    (d) It results in the compiler generating longer machine code
 
    answer: a — It makes it more difficult to verify programs
+   explanation: Free jumps make the flow of control hard to follow, so correctness is harder to verify.
 
 3. **Which of the following is/are syntactically correct?** *[nipu bhai mcq 45]*  
    (a) for ();  
@@ -2770,6 +2970,7 @@
    (d) for (;;);
 
    answer: d — for (;;);
+   explanation: A for header needs exactly two semicolons; for(;;); is a valid (infinite) loop.
 
 4. **In a for loop, if the condition is missing, then, which of the following is true** *[nipu bhai mcq 45]*  
    (a) It is assumed to be present and taken to be false by a goto state.  
@@ -2778,6 +2979,7 @@
    (d) Execution will be terminated abruptly; an infinite loop cannot be avoided by a break statement.
 
    answer: b — It is assumed to be present and taken to be true and infinite loop can not be avoided by a continue statement.
+   explanation: A missing condition is treated as true, so the loop is infinite; continue only skips to the next iteration and cannot end it.
 
 5. **Which of the following comments about for loop are correct?** *[nipu bhai mcq 46]*  
    1. Index value is retained outside the loop.
@@ -2791,6 +2993,7 @@
    (d) None are correct
 
    answer: c — All are correct
+   explanation: The index keeps its last value after the loop, can be changed inside it, goto can jump out, and the body may be empty.
 
 6. **Which of the following comments about for loop are correct?** *[nipu bhai mcq 46]*  
    1. Using break is equivalent to using a goto that jumps to the statement immediately following the loop.
@@ -2804,6 +3007,7 @@
    (d) None are correct
 
    answer: c — All are correct
+   explanation: The index keeps its last value after the loop, can be changed inside it, goto can jump out, and the body may be empty.
 
 7. **Consider the following program fragment:** *[nipu bhai mcq 46]*  
    ```c
@@ -2820,6 +3024,7 @@
    (d) a > b and b <= c
 
    answer: d — a > b and b <= c
+   explanation: The else belongs to the nearest if, so S2 runs when a > b is true and b > c is false.
 
 8. **If switch feature is used, then** *[nipu bhai mcq 46]*  
    (a) Default case must be present  
@@ -2828,12 +3033,16 @@
    (d) None of the above.
 
    answer: c — Default case, if used, can be placed anywhere.
+   explanation: default is optional and may be written anywhere among the cases.
 
 9. **Choose the correct statement:** *[nipu bhai mcq 79]*  
    (a) Use of goto enhances the logical clarity of a code  
    (b) Use of goto makes the debugging task easier  
    (c) Use goto when you want to jump out of a nested loop  
    (d) Never use goto
+
+   answer: c — Use goto when you want to jump out of a nested loop
+   explanation: break leaves only one loop; goto is the accepted way to leave several nested loops at once.
 
 ## Operators & Expressions (31)
 
@@ -2993,6 +3202,7 @@
    (d) None of these
 
    answer: a — Multiplying a by 2
+   explanation: Shifting left by one bit doubles the value (if no overflow).
 
 2. **The most significant bit will be lost in which of the following operations?** *[nipu bhai mcq 34]*  
    (a) >>  
@@ -3001,6 +3211,7 @@
    (d) None of these
 
    answer: c — <<
+   explanation: A left shift moves every bit one place left, so the most significant bit falls off.
 
 3. **In an expression involving || operator, evaluation** *[nipu bhai mcq 43]*  
    1. Will be stopped if one of its components evaluates to false.
@@ -3014,6 +3225,7 @@
    (d) All of these
 
    answer: b — 2 and 4
+   explanation: || evaluates left to right and stops as soon as one operand is true (short-circuit).
 
 4. **What does the following code do?** *[nipu bhai mcq 62]*  
    ```
@@ -3031,6 +3243,7 @@
    (d) Leaves (a) and (b) unchanged
 
    answer: a — Exchanges (a) and (b)
+   explanation: a = a + b; b = (a + b) − b = old a; a = (a + b) − old a = old b, so the values are swapped.
 
 5. **Let x be an integer which can take a value of 0 or 1.** *[nipu bhai mcq 63]*  
    The statement
@@ -3046,6 +3259,7 @@
    (d) x = 1% x;
 
    answer: b — x = 1-x;
+   explanation: 1 − x gives 1 when x = 0 and 0 when x = 1.
 
 6. **The order in which actual arguments are evaluated in a function call** *[nipu bhai mcq 66]*  
    (a) Is from the left  
@@ -3054,6 +3268,7 @@
    (d) None of the above
 
    answer: c — Is compiler-dependent
+   explanation: C does not fix the order in which function arguments are evaluated; it depends on the compiler.
 
 7. **What will be the value of the following assignment expression?** *[nipu bhai mcq 76]*  
    ```c
@@ -3065,6 +3280,9 @@
    (c) 1  
    (d) 0
 
+   answer: c — 1
+   explanation: x becomes 2, but the whole expression is 2 != 1, which is true and has the value 1.
+
 8. **Which combination of the integer variables x, y and z makes the variable a get the value 4 in the following expression?** *[nipu bhai mcq 76]*  
    ```c
    a = (x > y)? ((x > z)? x : z): ((y > z)? y : z)
@@ -3075,11 +3293,17 @@
    (c) x = 6, y = 3,z = 5  
    (d) x = 5, y = 4, z = 5
 
+   answer: a — x = 3, y = 4, z = 2
+   explanation: The expression gives the largest of x, y and z; only (a) has 4 as the largest.
+
 9. **The minimum number of temporary variables needed to swap the contents of two variables is** *[nipu bhai mcq 79]*  
    (a) 1  
    (b) 2  
    (c) 3  
    (d) 0
+
+   answer: d — 0
+   explanation: Two variables can be swapped without a temporary using arithmetic (a = a + b; b = a − b; a = a − b) or XOR.
 
 10. **The purpose of the following program fragment** *[nipu bhai mcq 79]*  
    ```c
@@ -3094,11 +3318,17 @@
    (c) Exchange (swap) the contents of s and b  
    (d) Negate the contents of s and b
 
+   answer: c — Exchange (swap) the contents of s and b
+   explanation: b = s + b; s = b − s gives old b; b = b − s gives old s, so the values are swapped.
+
 11. **Let a, b be two positive integers. Which of the following options correctly relates / and %?** *[nipu bhai mcq 81]*  
    (a) b= (a/b) b + a%b  
    (b) a = (a/b) b + a%b  
    (c) b= (8%) b + a/b  
    (d) a (a% b)+ a/b
+
+   answer: b — a = (a/b) b + a%b
+   explanation: Integer division and remainder satisfy a = (a / b) × b + a % b.
 
 12. **If y is of integer type then the expressions:** *[nipu bhai mcq 81]*  
    $3 \times (y - 8)/9$ and $(y - 8)/9 \times 3$.
@@ -3107,6 +3337,9 @@
    (b) Must yield different values  
    (c) May or may not yield the same value  
    (d) None of the above
+
+   answer: c — May or may not yield the same value
+   explanation: Integer division truncates, so 3(y − 8)/9 and ((y − 8)/9) × 3 can differ (for y = 11: 1 vs 0) but are equal when y − 8 is a multiple of 9.
 
 13. **The following code fragment:** *[nipu bhai mcq 81]*  
    ```c
@@ -3120,17 +3353,26 @@
    (c) Prints 6 or 8 depending on the compiler implementation  
    (d) Is syntactically wrong
 
+   answer: c — Prints 6 or 8 depending on the compiler implementation
+   explanation: y is changed by y *= 2 and also read in z = a = y without a sequence point, so the result depends on evaluation order (undefined behaviour).
+
 14. **The expression 5-2-3 5-2 will evaluate to 18, if** *[nipu bhai mcq 81]*  
    (a) - is left associative and \* has precedence over -  
    (b) - is right associative and \* has precedence over -  
    (c) - is right associative and - has precedence over\*  
    (d) - is left associative and - has precedence over \*
 
+   answer: c — - is right associative and - has precedence over*
+   explanation: If − binds tighter and groups from the right: (5 − (2 − 3)) × (5 − 2) = 6 × 3 = 18.
+
 15. **Choose the correct statements:** *[nipu bhai mcq 81]*  
    (a) O represents a false condition.  
    (b) Non-zero value represents a false condition.  
    (c) 1 represents a false condition.  
    (d) Anything that is not 1, represents a false condition.
+
+   answer: a — O represents a false condition.
+   explanation: In C, 0 means false and any non-zero value means true.
 
 ## Pointers & Memory Allocation (29)
 
@@ -3198,6 +3440,7 @@
    (d) Value of a variable can be an address.
 
    answer: c — Address is bound to a variable by the compiler.
+   explanation: Book's key: addresses are given at load/run time (by the loader or on the stack), not fixed by the compiler; the other statements are true (e.g. union members share one address).
 
 2. **If p is pointer to an integer and t is a pointer to a character then size of (p) will be** *[nipu bhai mcq 58]*  
    (a) Same as that of sizeof (t)  
@@ -3206,6 +3449,7 @@
    (d) None of the above.
 
    answer: a — Same as that of sizeof (t)
+   explanation: All data pointers on the same machine usually have the same size (an address), whatever they point to.
 
 3. **Which of the following comments about arrays and pointers is/are true?** *[nipu bhai mcq 58]*  
    1. Both are exactly the same.
@@ -3218,7 +3462,8 @@
    (c) 2, 3 and 4  
    (d) 1, 2, 3 and 4
 
-   answer: d — 1, 2, 3 and 4
+   answer: c — 2, 3 and 4
+   explanation: Arrays and pointers are not exactly the same (sizeof and assignment differ), but an array name acts like a constant pointer, and a pointer can be used as a 1-D or dynamic array.
 
 4. **While sorting a set of names, representing the names as an array of pointers is preferable to representing the name as a two dimensional. array of characters, because** *[nipu bhai mcq 58]*  
    (a) Storage needed will be proportional to the size of the data  
@@ -3227,6 +3472,7 @@
    (d) All of the above
 
    answer: d — All of the above
+   explanation: Pointers let each name use only the space it needs, and sorting swaps pointers instead of copying whole strings, which is faster.
 
 5. **Consider the two declarations:** *[nipu bhai mcq 59]*  
    ```c
@@ -3240,7 +3486,8 @@
    (c) \*voidPtr = \*charPtr  
    (d) \*charPtr = voidPtr
 
-   answer: a — voidPtr = charPtr
+   answer: a, b — voidPtr = charPtr; charPtr = voidPtr
+   explanation: In C, a void* can be assigned to and from any object pointer, so both voidPtr = charPtr and charPtr = voidPtr are legal; a void* cannot be dereferenced.
 
 6. **The declaration int (\*p) [5]; means** *[nipu bhai mcq 59]*  
    (a) p is a one dimensional array of size 5, of pointers to integers  
@@ -3248,7 +3495,8 @@
    (c) the same as int \*p[5]:  
    (d) None of the above
 
-   answer: d — None of the above
+   answer: b — p is a pointer to a 5 element integer array
+   explanation: The brackets make p a pointer first: p is a pointer to an array of 5 ints. int *p[5] would be an array of 5 pointers.
 
 7. **The possible output of printf("%d %d", ptr, ptr + 1); is** *[nipu bhai mcq 59]*  
    (a) 262 262  
@@ -3257,6 +3505,7 @@
    (d) 262 265
 
    answer: b — 262 266
+   explanation: Adding 1 to an int pointer moves it by sizeof(int); with 4-byte ints, 262 becomes 266.
 
 8. **For the previous problem the function calls change (x); and change (ptr);** *[nipu bhai mcq 60]*  
    (a) Serves the same purpose  
@@ -3265,6 +3514,7 @@
    (d) None of the above
 
    answer: b — The second call is illegal
+   explanation: In the earlier question, change() expects an array/char pointer type that ptr does not match, so the second call is the illegal one (book's key).
 
 9. **Consider the declaration:** *[nipu bhai mcq 60]*  
    ```c
@@ -3279,6 +3529,7 @@
    (d) None of these
 
    answer: c — First (second);
+   explanation: Both x and y hold the characters "SUCCESS", so puts prints the same text for both.
 
 10. **A function q that accepts a pointer to a character as argument and returns a pointer to an array c integer can be declared as** *[nipu bhai mcq 61]*  
    (a) int(\*q(char\*))[ ]  
@@ -3287,6 +3538,7 @@
    (d) None of these
 
    answer: a — int(\*q(char\*))[ ]
+   explanation: q(char *) is a function, *q(...) means it returns a pointer, and (*q(...))[] means a pointer to an array of int.
 
 11. **Consider the declaration:** *[nipu bhai mcq 61]*  
    ```c
@@ -3304,6 +3556,7 @@
    (d) An error message
 
    answer: d — An error message
+   explanation: b is a pointer (int *b = &a), and multiplying an int by a pointer is not allowed, so the compiler gives an error.
 
 12. **In the previous question, printf("%d", a\*\*b); prints** *[nipu bhai mcq 61]*  
    (a) 25  
@@ -3312,6 +3565,7 @@
    (d) An error
 
    answer: a — 25
+   explanation: a**b is parsed as a * (*b) = 5 × 5 = 25.
 
 13. **a -> b is syntactically correct if** *[nipu bhai mcq 64]*  
    (a) a and b are structures  
@@ -3320,6 +3574,7 @@
    (d) a is a pointer to a structure in which b is a field
 
    answer: d — a is a pointer to a structure in which b is a field
+   explanation: The -> operator needs a pointer to a structure on the left and a member name on the right.
 
 14. **The following C declarations** *[nipu bhai mcq 67]*  
    ```c
@@ -3336,6 +3591,7 @@
    (d) An array, each element of which is a structure of type node.
 
    answer: a — An array, each element of which is a pointer to a structure of type node.
+   explanation: struct node *s[10] declares an array of 10 elements, each a pointer to struct node.
 
 15. **The most appropriate matching for the following pairs:** *[nipu bhai mcq 67]*  
    | List-I | List-II |
@@ -3352,6 +3608,7 @@
    (d) X - 3 Y - 1 Z - 2
 
    answer: d — X - 3 Y - 1 Z - 2
+   explanation: Losing the only pointer to malloc'd memory leaks it (lost memory), using n after free is a dangling pointer, and *p = 'a' with p unset uses an uninitialised pointer.
 
 16. **Heap allocation is required for languages** *[nipu bhai mcq 69]*  
    (a) That support recursion  
@@ -3360,6 +3617,7 @@
    (d) None of the above
 
    answer: b — That support dynamic data structures
+   explanation: Dynamic data structures (like linked lists) need memory allocated and freed at any time, which requires a heap.
 
 17. **Consider the following program in C language:** *[nipu bhai mcq 77]*  
    ```c
@@ -3379,6 +3637,9 @@
    (c) On execution, the value printed is 5 more than the address of variable i  
    (d) On execution, the value printed is 5 more than the integer value entered.
 
+   answer: d — On execution, the value printed is 5 more than the integer value entered.
+   explanation: pi points to i, so scanf stores the number into i, and i + 5 is printed.
+
 18. **The statements** *[nipu bhai mcq 80]*  
    ```c
    int **a;
@@ -3388,6 +3649,9 @@
    (b) is legal but meaningless  
    (c) is syntactically and semantically correct  
    (d) None of the above
+
+   answer: c — is syntactically and semantically correct
+   explanation: int **a declares a pointer to a pointer to int, which is a normal and useful declaration.
 
 19. **Consider the following declaration** *[nipu bhai mcq 80]*  
    ```c
@@ -3404,17 +3668,26 @@
    (c) Assigns the value of b to at  
    (d) Assigns 5 to a
 
+   answer: d — Assigns 5 to a
+   explanation: c points to b and b points to a, so **c refers to a; **c = 5 sets a to 5.
+
 20. **Pointers are of** *[nipu bhai mcq 80]*  
    (a) Integer data type  
    (b) Character data type  
    (c) Unsigned integer data type  
    (d) None of these
 
+   answer: d — None of these
+   explanation: A pointer is its own derived type that stores an address; it is not an integer or character type.
+
 21. **A pointer variable cannot be** *[nipu bhai mcq 80]*  
    (a) Passed to a function as argument  
    (b) Changed within a function  
    (c) Returned by a function  
    (d) Assigned an integer value
+
+   answer: d — Assigned an integer value
+   explanation: A pointer can be passed, changed and returned, but assigning a plain integer to it is not allowed (except the constant 0 / NULL).
 
 22. **What does the following C-statement declare?** *[nipu bhai mcq 86]*  
    ```c
@@ -3426,11 +3699,17 @@
    (c) A pointer to a function that takes an integer pointer as argument and returns an integer  
    (d) A function that takes an integer pointer as argument returns a function pointer
 
+   answer: c — A pointer to a function that takes an integer pointer as argument and returns an integer
+   explanation: The brackets make f a pointer first; it points to a function taking int * and returning int.
+
 23. **How many number of pointer (\*) does C have against a pointer variable declaration?** *[nipu bhai mcq 87]*  
    (a) 7  
    (b) 127  
    (c) 255  
    (d) No limits
+
+   answer: d — No limits
+   explanation: The C standard sets no fixed maximum for pointer levels (it only requires compilers to support at least 12), so there is no fixed limit.
 
 ## Storage Classes & Scope (12)
 
@@ -3473,6 +3752,7 @@
    (d) None of these
 
    answer: c — Unpredictable
+   explanation: Automatic (local) variables are not initialised, so they hold whatever value was already in that memory.
 
 2. **If storage class is missing in the array definition, by default it will be taken to be** *[nipu bhai mcq 47]*  
    (a) Automatic  
@@ -3481,6 +3761,7 @@
    (d) Either automatic or external depending on the place of occurrence
 
    answer: d — Either automatic or external depending on the place of occurrence
+   explanation: An array defined inside a function is automatic, and one defined outside all functions is external.
 
 3. **Choose the false statements:** *[nipu bhai mcq 63]*  
    (a) During external variable definition, storage is set aside by the compiler.  
@@ -3489,6 +3770,7 @@
    (d) None of the above
 
    answer: d — None of the above
+   explanation: All three statements are true: a definition reserves storage, a declaration does not, and many external variables make debugging harder.
 
 4. **If a global variable is of storage class static then** *[nipu bhai mcq 66]*  
    (a) The static declaration is unnecessary if the entire source code is in a single file  
@@ -3497,6 +3779,7 @@
    (d) Both (a) and (b)
 
    answer: d — Both (a) and (b)
+   explanation: A static global is visible only in its own file; if the whole program is in one file the static adds nothing.
 
 5. **Which of the following statements are correct?** *[nipu bhai mcq 67]*  
    (a) It is possible for a function to access variable that is local to another function.  
@@ -3505,6 +3788,7 @@
    (d) None of the above
 
    answer: b — Two local variables may have the same name and scope of a local variable may be a single statement.
+   explanation: Local variables in different blocks can share a name, and a variable declared in a block (even a one-statement block) is visible only there.
 
 6. **The storage class static can be used to** *[nipu bhai mcq 70]*  
    (a) Restrict the scope of an external identifier  
@@ -3513,6 +3797,7 @@
    (d) All of the above
 
    answer: d — All of the above
+   explanation: static limits an external name to its file, keeps a local variable's value between calls, and can keep functions private to a file.
 
 7. **To use extern variable ______** *[nipu bhai mcq 320]*  
    (a) The source file must not be included in the new file code  
@@ -3601,6 +3886,7 @@
    (d) It is not possible to implement recursion on all machines.
 
    answer: a — They use static allocation for variables.
+   explanation: Old FORTRAN allocated all variables statically, with no stack frame per call, so a recursive call would overwrite the previous call's values.
 
 2. **Consider the following C function definition:** *[nipu bhai mcq 44]*  
    ```c
@@ -3619,6 +3905,7 @@
    (d) None of the above
 
    answer: d — None of the above
+   explanation: The code has a syntax error (`> =` and a missing parenthesis), and even read as intended, for inputs like a = b it does not reliably give the max, min or middle value, so the answer is None of the above.
 
 3. **The following program:** *[nipu bhai mcq 70]*  
    ```c
@@ -3633,6 +3920,7 @@
    (d) None of these
 
    answer: b — Keeps on printing tim
+   explanation: main() calls itself with no stop condition, so it prints tim again and again (until the stack overflows).
 
 ## Flowcharts & Algorithms (1)
 
