@@ -17,9 +17,14 @@ written/                  22 topic files — written exam questions
 mcq/                      24 topic files — MCQ exam questions
   suggestion/
     mcq-question-count.md          count report for mcq/
+practice mcq questions/   practice MCQs — NOT from any real exam
+  mcq-practice-question.md         question + options only
+  mcq-practice-answer.md           question + options + answer + explanation
 Suggestion/               exam-specific suggestion sheets
 prompts/                  the original task prompts
 ```
+
+`all-previous-year-question/` and `all-previous-year-answer/` hold **previous-year questions only**. Practice questions — the ones RULE 1c classifies as non-exam — live in `practice mcq questions/` at the repo root and nowhere else.
 
 Every topic file (`written/*.md`, `mcq/*.md`) has the same shape:
 
@@ -209,7 +214,7 @@ There are four, one per topic folder, each in that folder's `suggestion/`:
 
 This is the one place where the report's count deliberately **disagrees** with the `## Subtopic (N)` heading in the topic file. The heading counts every question in the section, practice included, because RULE 1's anchors depend on it. The report counts only the previous-year ones. Both are correct; they answer different questions. Never "fix" one to match the other.
 
-**Update all four reports whenever a previous-year question is added, removed or merged** — in the same commit, exactly as RULE 1 requires for the headings and the TOC. Adding a practice question changes the headings and the TOC but leaves the report's numbers alone.
+**Update all four reports whenever a previous-year question is added, removed or merged** — in the same commit, exactly as RULE 1 requires for the headings and the TOC. A practice question never reaches these folders at all, so it can never change these numbers — it goes to `practice mcq questions/`.
 
 Classify with **RULE 1c**, which is a prefix test on each part of the `*[source]*` tag. Split the tag on `], [` and test each part; a part is **not** from a real exam when it starts with:
 
@@ -222,8 +227,17 @@ A question counts as previous-year unless **every** part of its tag starts with 
 
 A question with **no tag at all** is counted as previous-year, because nothing marks it as practice. Report how many there are in the header so they get tagged. Keep that note accurate; if it reaches zero, drop it.
 
-Current split in `all-previous-year-question/mcq/` — 5,777 question lines: **3,613 previous-year**, 2,164 practice, 15 untagged.
-`all-previous-year-question/written/` — 3,540 question lines: **3,540 previous-year**, 0 practice, 101 untagged.
+Current counts, after the 2,164 practice questions were moved to `practice mcq questions/`:
+
+| Folder | Question lines | Previous-year | Practice | Untagged |
+|---|---|---|---|---|
+| `all-previous-year-question/mcq/` | 3,613 | **3,613** | 0 | 15 |
+| `all-previous-year-answer/mcq-answers/` | 3,613 | **3,613** | 0 | 15 |
+| `all-previous-year-question/written/` | 3,540 | **3,540** | 0 | 101 |
+| `all-previous-year-answer/written-answers/` | 3,540 | **3,540** | 0 | 88 |
+| `practice mcq questions/` (per file) | 2,164 | 0 | 2,164 | 0 |
+
+So for these four folders the report's total now **equals** the sum of the `## Subtopic (N)` headings. Keep running the RULE 1c prefix test anyway — it is what catches a practice question that was filed in the wrong folder.
 
 When a new practice marker appears in the bank, add its prefix to the table above in the same commit that introduces it — otherwise it is silently counted as a real exam.
 
@@ -286,21 +300,23 @@ So this is a **prefix test, not a substring test**. `"nipu bhai mcq" in part` is
 
 **Match the tag with a non-greedy regex**: `\*\[(.+?)\]\*`. `\*\[([^\]]+)\]\*` silently misses every merged tag, because in `*[A], [B]*` the first `]` is followed by `,` and not `*` — that one mistake misclassified 616 questions.
 
-Current split in `all-previous-year-question/mcq/` (5,777 question lines):
+Current split of the 5,777 MCQ questions, now that the two kinds live in different folders:
 
-| Class | Questions |
-|---|---|
-| previous-year, original bank | 3,318 |
-| previous-year, from the book | 280 |
-| book practice only | 2,124 |
-| coaching centre model test only | 40 |
-| no tag yet — tag it when you touch it, counted as previous-year | 15 |
-| **previous-year total** | **3,613** |
+| Class | Questions | Lives in |
+|---|---|---|
+| previous-year, original bank | 3,318 | `all-previous-year-question/mcq/` |
+| previous-year, from the book | 280 | `all-previous-year-question/mcq/` |
+| no tag yet — tag it when you touch it, counted as previous-year | 15 | `all-previous-year-question/mcq/` |
+| **previous-year total** | **3,613** | **`all-previous-year-question/mcq/`** |
+| book practice only | 2,124 | `practice mcq questions/` |
+| coaching centre model test only | 40 | `practice mcq questions/` |
+| **practice total** | **2,164** | **`practice mcq questions/`** |
 
-Two consequences that are easy to get wrong:
+Three consequences that are easy to get wrong:
 
-- **`Suggestion/` statistics and all four count reports must exclude the non-exam questions.** They are ~37% of the MCQ bank and came from no exam, so counting them inflates topic frequency and makes a suggestion sheet lie. See **Regenerating the count report** under RULE 1.
-- **Both kinds stay in the same topic file.** They are separated by tag, not by folder. Keeping them together is what makes dedupe possible — 79 questions are already merged, and some of those merges proved that a book question and a bank past-paper question were the same question. Splitting them into separate folders would also strand the 280 real past-paper questions outside the previous-year set.
+- **`Suggestion/` statistics and all four count reports must exclude the non-exam questions.** They are ~37% of the MCQ questions and came from no exam, so counting them inflates topic frequency and makes a suggestion sheet lie. See **Regenerating the count report** under RULE 1.
+- **The folder is now a consequence of the tag, not a substitute for it.** Classify with the tag, then file the question: a previous-year question goes to `all-previous-year-question/mcq/` + `all-previous-year-answer/mcq-answers/`, a practice question to `practice mcq questions/` (both files — question-only and with-answer). Never classify by which folder a question happens to sit in; that is how a mis-filed question survives.
+- **Dedupe still has to look across both folders.** 79 questions are already merged, and some of those merges proved that a book question and a bank past-paper question were the same question. Now that they sit apart, a new question must be checked against `all-previous-year-question/mcq/` *and* `practice mcq questions/`. When a practice question turns out to be a real past paper, it moves into the bank with both tags, exactly as the 280 book-sourced past papers did.
 
 Tags are spelled out in full, never as acronyms — see **RULE 1d**.
 
@@ -382,29 +398,34 @@ The book printed these with the post missing, garbled or ambiguous, so they were
 
 ---
 
-# RULE 1e — Previous year vs practice split inside every MCQ and written subtopic
+# RULE 1e — Practice questions live in their own folder, never inside the bank
 
-In `all-previous-year-question/{mcq,written}/*.md` and `all-previous-year-answer/{mcq-answers,written-answers}/*.md`, the questions of every leaf section (a `### Theory`, or a `## Subtopic` that has no theories) are split into two groups, classified by **RULE 1c**:
+`all-previous-year-question/{mcq,written}/*.md` and `all-previous-year-answer/{mcq-answers,written-answers}/*.md` contain **previous-year questions only**. Everything RULE 1c classifies as non-exam lives at the repo root:
 
 ```
-## Subtopic (N)
-### Theory (M)
-#### Previous Year Questions (k)
-1. ...
-#### Practice Questions (j)
-1. ...
+practice mcq questions/
+  mcq-practice-question.md   2,164 questions — question + options only
+  mcq-practice-answer.md     2,164 questions — question + options + answer + explanation
 ```
 
-A subtopic with no theories uses `### Previous Year Questions (k)` / `### Practice Questions (j)` directly. Rules:
+Both practice files are grouped `## Subject (N)` → `### Subtopic (M)`, with the same nested TOC, count-in-heading and descending-sort rules as RULE 1 and RULE 1b. The two files hold the same questions in the same order — only the answer and explanation differ.
 
-- Previous Year Questions always come first; an empty group is left out.
-- Numbering restarts at 1 inside each group.
-- **Previous Year Questions are sorted by exam date, descending (most recent on top).** The date is the latest date among the question's non-practice tag parts (`dd.mm.yyyy`, `dd-mm-yyyy`, `yyyy-mm-dd`, `Mon yyyy`, or year only). Equal dates keep their existing order; questions whose tag has no date (e.g. a book or coaching reference) go to the bottom of the group. Answer files follow the same order as their question-file counterpart.
-- Practice Questions keep their existing order.
-- Both group headings are in the TOC, nested under their subtopic/theory, with their counts.
-- The same heading text repeats in a file, so anchors use GitHub's duplicate suffixes (`#previous-year-questions-5`, `#previous-year-questions-5-1`, ...), counted over every heading in document order.
-- **Adding a new question:** if it is a previous year question (its tag names a real exam), put it in that leaf's `Previous Year Questions` group at the position its exam date gives (above every older question, below every newer one); otherwise (tag starts with `nipu bhai mcq`, per RULE 1c) put it in `Practice Questions`. Do the same in the answer file, then renumber and update counts/TOC.
-- The RULE 1 reference implementation does not know about these headings — **after adding or moving questions, run `python3 mcq-exam/scripts/split_previous_year_and_practice.py all-previous-year-question/mcq all-previous-year-question/written all-previous-year-answer/mcq-answers all-previous-year-answer/written-answers`** instead. It is idempotent: it drops the old group headings, re-classifies, sorts previous year questions by date, re-sorts sections by count, rebuilds the TOC and renumbers.
+**There are no `Previous Year Questions` / `Practice Questions` group headings any more.** They used to split every leaf section in four; 382 of them in each MCQ folder and 361 in each written folder were removed when the practice questions moved out, because a folder that holds only one kind needs no heading to say so. A leaf section is now just its numbered questions, directly under its `## Subtopic (N)` or `### Theory (M)`. `mcq-exam/scripts/split_previous_year_and_practice.py` was deleted with them — do not resurrect it; it would put the headings back.
+
+Rules that survive the change:
+
+- **Questions inside a leaf are sorted by exam date, descending (most recent on top).** The date is the latest date among the question's tag parts (`dd.mm.yyyy`, `dd-mm-yyyy`, `yyyy-mm-dd`, `Mon yyyy`, or year only). Equal dates keep their existing order; a question whose tag carries no date goes to the bottom. The answer file follows the same order as its question-file counterpart.
+- Numbering restarts at 1 inside each leaf section.
+- Practice questions keep their existing order inside `practice mcq questions/`.
+
+**Adding a new question** — classify it with RULE 1c *first*, then file it:
+
+| It is | Put it in | Then |
+|---|---|---|
+| a previous-year question | `all-previous-year-question/<kind>/<topic>.md` **and** the matching answer file, in the right leaf, at the position its exam date gives | renumber, fix the heading counts, rebuild the TOC, update all four count reports |
+| a practice question | **both** files in `practice mcq questions/` | renumber, fix the heading counts, rebuild the TOC — the count reports do **not** change |
+
+Never put a practice question into `all-previous-year-*`, and never put a previous-year question into `practice mcq questions/`. The tag decides, not convenience.
 
 ---
 
