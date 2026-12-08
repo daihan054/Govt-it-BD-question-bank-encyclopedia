@@ -1,10 +1,10 @@
 <!-- TOC START -->
-**Table of Contents** — 15 subtopics · 553 questions
+**Table of Contents** — 15 subtopics · 552 questions
 
-- [SQL Commands & Queries (130)](#sql-commands--queries-130)
-  - [SQL Commands & Query Writing (113)](#sql-commands--query-writing-113)
+- [SQL Commands & Queries (129)](#sql-commands--queries-129)
+  - [SQL Commands & Query Writing (112)](#sql-commands--query-writing-112)
     - [Previous Year Questions (65)](#previous-year-questions-65)
-    - [Practice Questions (48)](#practice-questions-48)
+    - [Practice Questions (47)](#practice-questions-47)
   - [SQL Query Output Analysis & Tracing (9)](#sql-query-output-analysis--tracing-9)
     - [Previous Year Questions (9)](#previous-year-questions-9)
   - [Off-topic / Misplaced (DBMS & Relational Concepts) (8)](#off-topic--misplaced-dbms--relational-concepts-8)
@@ -71,9 +71,9 @@
 
 ---
 
-## SQL Commands & Queries (130)
+## SQL Commands & Queries (129)
 
-### SQL Commands & Query Writing (113)
+### SQL Commands & Query Writing (112)
 
 #### Previous Year Questions (65)
 
@@ -139,7 +139,7 @@
    answer: c — SELECT
    explanation: SELECT retrieves data from one or more tables.
 
-8. **After groups have been established, SQL applies predicates in the HAVING Clause, allowing aggregate functions to be used.** *[Officer (IT) 2026 nipu bhai mcq 364]*  
+8. **After groups have been established, SQL applies predicates in the HAVING Clause, allowing aggregate functions to be used.** *[Officer (IT) 2026 nipu bhai mcq 364], [nipu bhai mcq clouditorg exam]*  
    (a) Having  
    (b) Where  
    (c) With  
@@ -658,7 +658,7 @@
 
    answer: d — TRUNCATE
 
-#### Practice Questions (48)
+#### Practice Questions (47)
 
 1. **The database language that allows you to access or maintain data in a database** *[nipu bhai mcq 346]*  
    (a) DCL  
@@ -1044,16 +1044,7 @@
    - WHERE clause selects only TRUE  
    - NULL rows are ignored
 
-37. **After groups have been established, SQL applies predicates in the ________ clause, allowing aggregate functions to be used.** *[nipu bhai mcq clouditorg exam]*  
-   (a) Having  
-   (b) Where  
-   (c) With  
-   (d) Select
-
-   answer: a — Having
-   explanation: The HAVING clause is used to apply conditions after GROUP BY. It allows the use of aggregate functions such as SUM(), COUNT(), and AVG(), which cannot be used in the WHERE clause.
-
-38. **Which SQL command removes a table's structure and data completely?** *[nipu bhai mcq clouditorg exam]*  
+37. **Which SQL command removes a table's structure and data completely?** *[nipu bhai mcq clouditorg exam]*  
    (a) TRUNCATE  
    (b) DELETE  
    (c) DROP  
@@ -1062,7 +1053,7 @@
    answer: c — DROP
    explanation: DROP TABLE deletes the table definition along with its data.
 
-39. **Which SQL clause is used to filter groups created by GROUP BY?** *[nipu bhai mcq clouditorg exam]*  
+38. **Which SQL clause is used to filter groups created by GROUP BY?** *[nipu bhai mcq clouditorg exam]*  
    (a) ORDER BY  
    (b) WHERE  
    (c) LIMIT  
@@ -1071,7 +1062,7 @@
    answer: d — HAVING
    explanation: WHERE filters rows before grouping; HAVING filters groups after aggregation.
 
-40. **Query replacement: SELECT name FROM instructor1 WHERE salary\<=100000 AND salary>=90000** *[nipu bhai mcq clouditorg exam]*  
+39. **Query replacement: SELECT name FROM instructor1 WHERE salary\<=100000 AND salary>=90000** *[nipu bhai mcq clouditorg exam]*  
    (a) salary BETWEEN 100000 AND 90000  
    (b) salary BETWEEN 90000 AND 100000 (instructor|)  
    (c) salary BETWEEN 90000 AND 100000 (instructor1)  
@@ -1080,7 +1071,7 @@
    answer: c — salary BETWEEN 90000 AND 100000 (instructor1)
    explanation: Correct BETWEEN range is lower to higher.
 
-41. **Command used to remove/delete a relation from SQL database** *[nipu bhai mcq clouditorg exam]*  
+40. **Command used to remove/delete a relation from SQL database** *[nipu bhai mcq clouditorg exam]*  
    (a) Delete  
    (b) Drop  
    (c) Remove  
@@ -1089,7 +1080,7 @@
    answer: b — Drop
    explanation: DROP removes schema objects such as table/relation.
 
-42. **SQL stands for** *[nipu bhai mcq clouditorg exam]*  
+41. **SQL stands for** *[nipu bhai mcq clouditorg exam]*  
    (a) Standard query language  
    (b) Sequential query language  
    (c) Structured query language  
@@ -1098,7 +1089,7 @@
    answer: c — Structured query language
    explanation: SQL expands to Structured Query Language.
 
-43. **Which statement possibly contains an error?** *[nipu bhai mcq clouditorg exam]*  
+42. **Which statement possibly contains an error?** *[nipu bhai mcq clouditorg exam]*  
    (a) select \* from emp where empid = 10003;  
    (b) select empid from emp where empid = 10006;  
    (c) select empid from emp;  
@@ -1107,7 +1098,7 @@
    answer: d — select empid where empid = 1009 and Lastname = 'GELLER';
    explanation: Option D misses FROM clause.
 
-44. **LIKE blank to match dept_name ending with "Computer Science"** *[nipu bhai mcq clouditorg exam]*  
+43. **LIKE blank to match dept_name ending with "Computer Science"** *[nipu bhai mcq clouditorg exam]*  
    (a) &  
    (b) _  
    (c) %  
@@ -1116,7 +1107,7 @@
    answer: c — %
    explanation: % wildcard is used for pattern matching.
 
-45. **ORDER BY salary ____, name ____ for high-to-low salary and A-Z name** *[nipu bhai mcq clouditorg exam]*  
+44. **ORDER BY salary ____, name ____ for high-to-low salary and A-Z name** *[nipu bhai mcq clouditorg exam]*  
    (a) Ascending, Descending  
    (b) Asc, Desc  
    (c) Desc, Asc  
@@ -1125,7 +1116,7 @@
    answer: c — Desc, Asc
    explanation: Correct ordering is salary DESC then name ASC.
 
-46. **Which is a Data Manipulation Command?** *[nipu bhai mcq clouditorg exam]*  
+45. **Which is a Data Manipulation Command?** *[nipu bhai mcq clouditorg exam]*  
    (a) Create  
    (b) Alter  
    (c) Delete  
@@ -1134,7 +1125,7 @@
    answer: c — Delete
    explanation: DELETE is a DML command.
 
-47. **Which is a Data Definition Language command?** *[nipu bhai mcq clouditorg exam]*  
+46. **Which is a Data Definition Language command?** *[nipu bhai mcq clouditorg exam]*  
    (a) Create  
    (b) Update  
    (c) Delete  
@@ -1143,7 +1134,7 @@
    answer: a — Create
    explanation: CREATE is DDL.
 
-48. **Command used to delete an existing row in a table** *[nipu bhai mcq clouditorg exam]*  
+47. **Command used to delete an existing row in a table** *[nipu bhai mcq clouditorg exam]*  
    (a) Delete  
    (b) Update  
    (c) Insert  

@@ -1,9 +1,9 @@
 <!-- TOC START -->
-**Table of Contents** — 3 subtopics · 29 questions
+**Table of Contents** — 3 subtopics · 28 questions
 
-- [Python (15)](#python-15)
+- [Python (14)](#python-14)
   - [Previous Year Questions (13)](#previous-year-questions-13)
-  - [Practice Questions (2)](#practice-questions-2)
+  - [Practice Questions (1)](#practice-questions-1)
 - [Mobile & Android Development (7)](#mobile--android-development-7)
   - [Previous Year Questions (7)](#previous-year-questions-7)
 - [Visual Basic & .NET (7)](#visual-basic--net-7)
@@ -13,7 +13,7 @@
 
 ---
 
-## Python (15)
+## Python (14)
 
 ### Previous Year Questions (13)
 
@@ -53,7 +53,7 @@
    answer: c — python  
    explanation: Typing python (or python3) at the shell prompt starts the interactive interpreter.
 
-5. **What is the output of the following code?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 28 (ET: BIBM)]*
+5. **What is the output of the following code?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 28 (ET: BIBM)], [nipu bhai mcq clouditorg exam]*
    ```python
    print 9//2
    ```
@@ -137,18 +137,9 @@
    answer: D — 512, 64, 512  
    explanation: The `**` operator is right-associative, so `2**(3**2)` and `2**3**2` both give 2⁹ = 512, while `(2**3)**2` is 8² = 64.
 
-### Practice Questions (2)
+### Practice Questions (1)
 
-1. **What is the output of the following code? print 9//2** *[nipu bhai mcq clouditorg exam]*  
-   (a) 4  
-   (b) 4.0  
-   (c) 4.5  
-   (d) Error
-
-   answer: a — 4
-   explanation: In Python, // is the floor division operator, which returns the integer part of the quotient (9 divided by 2 is 4.5, floor is 4).
-
-2. **Which of the following function convert a string to a float in python?** *[nipu bhai mcq clouditorg exam]*  
+1. **Which of the following function convert a string to a float in python?** *[nipu bhai mcq clouditorg exam]*  
    (a) int(x [,base])  
    (b) float(x)  
    (c) long(x [,base])  

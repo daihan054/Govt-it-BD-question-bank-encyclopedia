@@ -1,18 +1,18 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 250 questions
+**Table of Contents** — 7 subtopics · 247 questions
 
-- [Java Programming (83)](#java-programming-83)
+- [Java Programming (82)](#java-programming-82)
   - [Previous Year Questions (63)](#previous-year-questions-63)
-  - [Practice Questions (20)](#practice-questions-20)
+  - [Practice Questions (19)](#practice-questions-19)
 - [OOP Concepts & Principles (45)](#oop-concepts--principles-45)
   - [Previous Year Questions (16)](#previous-year-questions-16)
   - [Practice Questions (29)](#practice-questions-29)
-- [Polymorphism & Overloading (39)](#polymorphism--overloading-39)
+- [Polymorphism & Overloading (38)](#polymorphism--overloading-38)
   - [Previous Year Questions (7)](#previous-year-questions-7)
   - [Practice Questions (12)](#practice-questions-12)
-  - [Polymorphism & Overloading (17)](#polymorphism--overloading-17)
+  - [Polymorphism & Overloading (16)](#polymorphism--overloading-16)
     - [Previous Year Questions (13)](#previous-year-questions-13)
-    - [Practice Questions (4)](#practice-questions-4)
+    - [Practice Questions (3)](#practice-questions-3)
   - [Destructors (2)](#destructors-2)
     - [Previous Year Questions (2)](#previous-year-questions-2)
   - [Abstract Classes (1)](#abstract-classes-1)
@@ -20,9 +20,9 @@
 - [Inheritance (26)](#inheritance-26)
   - [Previous Year Questions (13)](#previous-year-questions-13-1)
   - [Practice Questions (13)](#practice-questions-13)
-- [Constructors & Destructors (25)](#constructors--destructors-25)
+- [Constructors & Destructors (24)](#constructors--destructors-24)
   - [Previous Year Questions (10)](#previous-year-questions-10)
-  - [Practice Questions (15)](#practice-questions-15)
+  - [Practice Questions (14)](#practice-questions-14)
 - [Encapsulation & Access Modifiers (17)](#encapsulation--access-modifiers-17)
   - [Previous Year Questions (9)](#previous-year-questions-9)
   - [Practice Questions (8)](#practice-questions-8)
@@ -34,7 +34,7 @@
 
 ---
 
-## Java Programming (83)
+## Java Programming (82)
 
 ### Previous Year Questions (63)
 
@@ -399,7 +399,7 @@
 
    answer: d — None of these
 
-36. **Find the output of following Java code line:** *[Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 313]*  
+36. **Find the output of following Java code line:** *[Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 313], [nipu bhai mcq clouditorg exam]*  
    ```java
    System.out.println(math.floor(-7.4)
    ```
@@ -648,7 +648,7 @@
    answer: b — public void run()  
    explanation: Runnable declares run() as public, and an implementing class may not reduce that visibility.
 
-### Practice Questions (20)
+### Practice Questions (19)
 
 1. **In java, _______ takes care of managing memory for objects dynamically.** *[nipu bhai mcq 76]*  
    (a) Free collector  
@@ -758,16 +758,7 @@
    answer: b — equals()
    explanation: equals() compares the content (logical equality) of two objects; == compares references.
 
-13. **Find the output of the following Java code line: System.out.println(math.floor(-7.4))** *[nipu bhai mcq clouditorg exam]*  
-   (a) -7  
-   (b) -7.4  
-   (c) -8  
-   (d) -7.2
-
-   answer: c — -8
-   explanation: The floor function returns the largest integer less than or equal to the argument. For -7.4, that is -8.
-
-14. **Which primitive type could be promoted to another type?** *[nipu bhai mcq clouditorg exam]*  
+13. **Which primitive type could be promoted to another type?** *[nipu bhai mcq clouditorg exam]*  
    (a) long  
    (b) double  
    (c) int  
@@ -776,7 +767,7 @@
    answer: c — int
    explanation: int can be promoted to larger numeric types.
 
-15. **The keyword used at method declaration to specify the method returns nothing is** *[nipu bhai mcq clouditorg exam]*  
+14. **The keyword used at method declaration to specify the method returns nothing is** *[nipu bhai mcq clouditorg exam]*  
    (a) int  
    (b) boolean  
    (c) static  
@@ -785,7 +776,7 @@
    answer: d — void
    explanation: void means no return value.
 
-16. **Any field declared with keyword ___ is constant.** *[nipu bhai mcq clouditorg exam]*  
+15. **Any field declared with keyword ___ is constant.** *[nipu bhai mcq clouditorg exam]*  
    (a) constant  
    (b) static  
    (c) const  
@@ -794,7 +785,7 @@
    answer: d — final
    explanation: final makes variable value constant after initialization.
 
-17. **For int[] array={7,2,12,9,3,10,11,8,3}; expression result is** *[nipu bhai mcq clouditorg exam]*  
+16. **For int[] array={7,2,12,9,3,10,11,8,3}; expression result is** *[nipu bhai mcq clouditorg exam]*  
    (a) 18  
    (b) 3  
    (c) 5  
@@ -803,7 +794,7 @@
    answer: a — 18
    explanation: The expression is missing from the source; the key given is 18.
 
-18. **To check if two strings str1 and str2 have same value, use** *[nipu bhai mcq clouditorg exam]*  
+17. **To check if two strings str1 and str2 have same value, use** *[nipu bhai mcq clouditorg exam]*  
    (a) s1=s2  
    (b) s1==s2  
    (c) str1.equals(str2)  
@@ -812,7 +803,7 @@
    answer: c — str1.equals(str2)
    explanation: equals compares string content.
 
-19. **Parameter list in method header and method call arguments must agree in** *[nipu bhai mcq clouditorg exam]*  
+18. **Parameter list in method header and method call arguments must agree in** *[nipu bhai mcq clouditorg exam]*  
    (a) number  
    (b) type  
    (c) order  
@@ -821,7 +812,7 @@
    answer: d — All the above
    explanation: Correct call requires all three to match.
 
-20. **Java primitive type with largest integer range is** *[nipu bhai mcq clouditorg exam]*  
+19. **Java primitive type with largest integer range is** *[nipu bhai mcq clouditorg exam]*  
    (a) byte  
    (b) int  
    (c) short  
@@ -1252,7 +1243,7 @@
    answer: c — abstract a;  
    explanation: The abstract keyword in the declaration of data members is not allowed. This is because the abstract keyword features can't be used with the data members of the class. We can have all other syntax given, but not abstract.
 
-## Polymorphism & Overloading (39)
+## Polymorphism & Overloading (38)
 
 ### Previous Year Questions (7)
 
@@ -1313,7 +1304,7 @@
    answer: a — Conversion operator
    explanation: Operators like =, [], (), and ->, as well as conversion operators, must be implemented as member functions.
 
-6. **Which functions overload the >> operator?** *[Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 314]*  
+6. **Which functions overload the >> operator?** *[Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 314], [nipu bhai mcq clouditorg exam]*  
    (a) gt()  
    (b) more()  
    (c) ge()  
@@ -1440,7 +1431,7 @@
    answer: c — All the derived classes must implement the undefined functions  
    explanation: The undefined functions must be defined is a problem, because one may need to implement few undefined functions from abstract class, but he will have to define each of the functions declared in abstract class. Being useless task, it is a problem sometimes.
 
-### Polymorphism & Overloading (17)
+### Polymorphism & Overloading (16)
 
 #### Previous Year Questions (13)
 
@@ -1558,7 +1549,7 @@
    answer: c — Two or more functions with same name but different number of parameter or type  
    explanation: The compiler picks the right version by matching the argument list.
 
-#### Practice Questions (4)
+#### Practice Questions (3)
 
 1. **Function overloading is an example of:** *[nipu bhai mcq clouditorg exam]*  
    (a) Run-time polymorphism  
@@ -1578,16 +1569,7 @@
    answer: a — Abstract class
    explanation: An abstract class cannot be instantiated and exists to be extended.
 
-3. **Which function overloads the >> operator?** *[nipu bhai mcq clouditorg exam]*  
-   (a) gt()  
-   (b) more()  
-   (c) get()  
-   (d) None of these
-
-   answer: d — None of these
-   explanation: In C++, the >> operator (extraction) is typically overloaded by an 'operator>>' function.
-
-4. **An overloaded method is one that** *[nipu bhai mcq clouditorg exam]*  
+3. **An overloaded method is one that** *[nipu bhai mcq clouditorg exam]*  
    (a) same name and arguments but different return type  
    (b) different name but same arguments  
    (c) same name with different number/types of parameters  
@@ -1861,7 +1843,7 @@
    answer: a — Private  
    explanation: It is a rule, that when a derived class inherits the base class in private access mode, all the members of base class gets derived as private members of the derived class.
 
-## Constructors & Destructors (25)
+## Constructors & Destructors (24)
 
 ### Previous Year Questions (10)
 
@@ -1899,7 +1881,7 @@
 
    answer: c — public Test()
 
-5. **Which of the following is the destructor of class Vehicle?** *[Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 297], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 313]*  
+5. **Which of the following is the destructor of class Vehicle?** *[Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 297], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 313], [nipu bhai mcq clouditorg exam]*  
    (a) \*Vehicle0  
    (b) \~Vehicle()  
    (c) \~Vehicle(int value)  
@@ -1953,7 +1935,7 @@
    answer: D — No, constructors don't have any return type  
    explanation: Constructors are overloaded by differing parameter lists only, since they have no return type to differ in.
 
-### Practice Questions (15)
+### Practice Questions (14)
 
 1. **If in multiple inheritance, class C inherits class B, and Class B inherits class A. In which sequence are their destructors called if an object of class C was declared?** *[nipu bhai mcq 84]*  
    (a) \~C() then \~B() then \~A()  
@@ -2105,15 +2087,6 @@
 
    answer: a — Base class constructor  
    explanation: First the base class constructor is invoked. When we create a derived class object, the system tries to invoke its constructor but the class is derived so first the base class must be initialized, hence in turn the base class constructor is invoked before the derived class constructor.
-
-15. **Which of the following is the destructor for the class Vehicle?** *[nipu bhai mcq clouditorg exam]*  
-   (a) \~Vehicle()  
-   (b) -Vehicle()  
-   (c) \~Vehicle(int value)  
-   (d) \*Vehicle(int value)
-
-   answer: a — \~Vehicle()
-   explanation: A destructor has the same name as the class, preceded by a tilde (\~), and takes no arguments.
 
 ## Encapsulation & Access Modifiers (17)
 

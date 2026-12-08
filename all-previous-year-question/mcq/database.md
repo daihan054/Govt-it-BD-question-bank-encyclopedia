@@ -1,10 +1,10 @@
 <!-- TOC START -->
-**Table of Contents** — 15 subtopics · 553 questions
+**Table of Contents** — 15 subtopics · 552 questions
 
-- [SQL Commands & Queries (130)](#sql-commands--queries-130)
-  - [SQL Commands & Query Writing (113)](#sql-commands--query-writing-113)
+- [SQL Commands & Queries (129)](#sql-commands--queries-129)
+  - [SQL Commands & Query Writing (112)](#sql-commands--query-writing-112)
     - [Previous Year Questions (65)](#previous-year-questions-65)
-    - [Practice Questions (48)](#practice-questions-48)
+    - [Practice Questions (47)](#practice-questions-47)
   - [SQL Query Output Analysis & Tracing (9)](#sql-query-output-analysis--tracing-9)
     - [Previous Year Questions (9)](#previous-year-questions-9)
   - [Off-topic / Misplaced (DBMS & Relational Concepts) (8)](#off-topic--misplaced-dbms--relational-concepts-8)
@@ -71,9 +71,9 @@
 
 ---
 
-## SQL Commands & Queries (130)
+## SQL Commands & Queries (129)
 
-### SQL Commands & Query Writing (113)
+### SQL Commands & Query Writing (112)
 
 #### Previous Year Questions (65)
 
@@ -119,7 +119,7 @@
    (c) SELECT  
    (d) DELETE
 
-8. **After groups have been established, SQL applies predicates in the HAVING Clause, allowing aggregate functions to be used.** *[Officer (IT) 2026 nipu bhai mcq 364]*  
+8. **After groups have been established, SQL applies predicates in the HAVING Clause, allowing aggregate functions to be used.** *[Officer (IT) 2026 nipu bhai mcq 364], [nipu bhai mcq clouditorg exam]*  
    (a) Having  
    (b) Where  
    (c) With  
@@ -480,7 +480,7 @@
    (c) DROP  
    (d) TRUNCATE
 
-#### Practice Questions (48)
+#### Practice Questions (47)
 
 1. **The database language that allows you to access or maintain data in a database** *[nipu bhai mcq 346]*  
    (a) DCL  
@@ -702,73 +702,67 @@
    (c) NULL values are ignored  
    (d) Query returns error
 
-37. **After groups have been established, SQL applies predicates in the ________ clause, allowing aggregate functions to be used.** *[nipu bhai mcq clouditorg exam]*  
-   (a) Having  
-   (b) Where  
-   (c) With  
-   (d) Select
-
-38. **Which SQL command removes a table's structure and data completely?** *[nipu bhai mcq clouditorg exam]*  
+37. **Which SQL command removes a table's structure and data completely?** *[nipu bhai mcq clouditorg exam]*  
    (a) TRUNCATE  
    (b) DELETE  
    (c) DROP  
    (d) REMOVE
 
-39. **Which SQL clause is used to filter groups created by GROUP BY?** *[nipu bhai mcq clouditorg exam]*  
+38. **Which SQL clause is used to filter groups created by GROUP BY?** *[nipu bhai mcq clouditorg exam]*  
    (a) ORDER BY  
    (b) WHERE  
    (c) LIMIT  
    (d) HAVING
 
-40. **Query replacement: SELECT name FROM instructor1 WHERE salary\<=100000 AND salary>=90000** *[nipu bhai mcq clouditorg exam]*  
+39. **Query replacement: SELECT name FROM instructor1 WHERE salary\<=100000 AND salary>=90000** *[nipu bhai mcq clouditorg exam]*  
    (a) salary BETWEEN 100000 AND 90000  
    (b) salary BETWEEN 90000 AND 100000 (instructor|)  
    (c) salary BETWEEN 90000 AND 100000 (instructor1)  
    (d) salary\<=90000 AND salary>=100000
 
-41. **Command used to remove/delete a relation from SQL database** *[nipu bhai mcq clouditorg exam]*  
+40. **Command used to remove/delete a relation from SQL database** *[nipu bhai mcq clouditorg exam]*  
    (a) Delete  
    (b) Drop  
    (c) Remove  
    (d) All of the above
 
-42. **SQL stands for** *[nipu bhai mcq clouditorg exam]*  
+41. **SQL stands for** *[nipu bhai mcq clouditorg exam]*  
    (a) Standard query language  
    (b) Sequential query language  
    (c) Structured query language  
    (d) Server-side query language
 
-43. **Which statement possibly contains an error?** *[nipu bhai mcq clouditorg exam]*  
+42. **Which statement possibly contains an error?** *[nipu bhai mcq clouditorg exam]*  
    (a) select \* from emp where empid = 10003;  
    (b) select empid from emp where empid = 10006;  
    (c) select empid from emp;  
    (d) select empid where empid = 1009 and Lastname = 'GELLER';
 
-44. **LIKE blank to match dept_name ending with "Computer Science"** *[nipu bhai mcq clouditorg exam]*  
+43. **LIKE blank to match dept_name ending with "Computer Science"** *[nipu bhai mcq clouditorg exam]*  
    (a) &  
    (b) _  
    (c) %  
    (d) $
 
-45. **ORDER BY salary ____, name ____ for high-to-low salary and A-Z name** *[nipu bhai mcq clouditorg exam]*  
+44. **ORDER BY salary ____, name ____ for high-to-low salary and A-Z name** *[nipu bhai mcq clouditorg exam]*  
    (a) Ascending, Descending  
    (b) Asc, Desc  
    (c) Desc, Asc  
    (d) All of the above
 
-46. **Which is a Data Manipulation Command?** *[nipu bhai mcq clouditorg exam]*  
+45. **Which is a Data Manipulation Command?** *[nipu bhai mcq clouditorg exam]*  
    (a) Create  
    (b) Alter  
    (c) Delete  
    (d) All of the above
 
-47. **Which is a Data Definition Language command?** *[nipu bhai mcq clouditorg exam]*  
+46. **Which is a Data Definition Language command?** *[nipu bhai mcq clouditorg exam]*  
    (a) Create  
    (b) Update  
    (c) Delete  
    (d) Merge
 
-48. **Command used to delete an existing row in a table** *[nipu bhai mcq clouditorg exam]*  
+47. **Command used to delete an existing row in a table** *[nipu bhai mcq clouditorg exam]*  
    (a) Delete  
    (b) Update  
    (c) Insert  

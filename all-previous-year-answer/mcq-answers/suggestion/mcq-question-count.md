@@ -1,16 +1,16 @@
 # MCQ Question Count (Last 16 Years)
 
 Category and subcategory wise question count from every mcq paper in the [`mcq/`](../) folder.
-Sorted by count, highest first. Total **5801** questions.
+Sorted by count, highest first. Total **5778** questions.
 
 ## IT questions
 
-Total: **4165** questions.
+Total: **4142** questions.
 
 | Category | Subcategory | Questions |
 |---|---|---|
-| **Database** | **— all subcategories —** | **553** |
-| | SQL Commands & Queries | 130 |
+| **Database** | **— all subcategories —** | **552** |
+| | SQL Commands & Queries | 129 |
 | | DBMS Concepts & Architecture | 83 |
 | | Normalization | 57 |
 | | Keys in DBMS | 47 |
@@ -39,18 +39,18 @@ Total: **4165** questions.
 | | IPv6 Addressing | 13 |
 | | Switching Techniques | 8 |
 | | Error Detection & Correction | 4 |
-| **C Programming** | **— all subcategories —** | **413** |
-| | Output Tracing | 92 |
+| **C Programming** | **— all subcategories —** | **406** |
+| | Output Tracing | 90 |
 | | Arrays & Functions | 59 |
 | | Data Types & Variables | 57 |
-| | Operators & Expressions | 52 |
-| | Control Statements & Loops | 48 |
-| | Programming Concepts | 45 |
+| | Operators & Expressions | 50 |
+| | Control Statements & Loops | 47 |
+| | Programming Concepts | 43 |
 | | Pointers & Memory Allocation | 35 |
 | | Storage Classes & Scope | 15 |
 | | Recursion | 9 |
 | | Flowcharts & Algorithms | 1 |
-| **Microprocessor & Computer Architecture** | **— all subcategories —** | **407** |
+| **Microprocessor & Computer Architecture** | **— all subcategories —** | **406** |
 | | CPU & Registers | 120 |
 | | Memory Hierarchy | 95 |
 | | Intel 8085 & 8086 Microprocessors | 37 |
@@ -60,30 +60,30 @@ Total: **4165** questions.
 | | Interrupts & I/O | 20 |
 | | Secondary Storage (HDD & Disk Organization) | 20 |
 | | Control Unit & Microprogramming | 18 |
-| | RAID & Storage Architecture | 12 |
-| **Data Structure** | **— all subcategories —** | **401** |
-| | Tree & Binary Search Tree | 113 |
-| | Stack & Queue | 103 |
+| | RAID & Storage Architecture | 11 |
+| **Data Structure** | **— all subcategories —** | **396** |
+| | Tree & Binary Search Tree | 111 |
+| | Stack & Queue | 100 |
 | | Data Structure Basics | 57 |
 | | Linked List | 36 |
 | | Hashing & Hash Tables | 30 |
 | | Graphs & Graph Theory | 30 |
 | | Priority Queue & Heap | 20 |
 | | Data Structures & Algorithms | 12 |
-| **Software Engineering** | **— all subcategories —** | **317** |
+| **Software Engineering** | **— all subcategories —** | **316** |
 | | SDLC Models | 79 |
 | | Software Engineering Fundamentals | 58 |
 | | Software Testing | 43 |
-| | Software Design & Metrics | 41 |
+| | Software Design & Metrics | 40 |
 | | Cost Estimation & COCOMO | 34 |
 | | Software Requirements Engineering | 34 |
 | | Software Quality & Reliability | 25 |
 | | Design Patterns | 3 |
-| **Algorithm** | **— all subcategories —** | **310** |
+| **Algorithm** | **— all subcategories —** | **306** |
 | | Sorting Algorithms | 78 |
-| | Graph Algorithms | 62 |
-| | Complexity & Analysis | 43 |
-| | Dynamic Programming & Greedy | 43 |
+| | Graph Algorithms | 60 |
+| | Complexity & Analysis | 42 |
+| | Dynamic Programming & Greedy | 42 |
 | | Algorithm Design Paradigms | 37 |
 | | Searching Algorithms | 34 |
 | | NP-Completeness & Computability | 6 |
@@ -100,12 +100,12 @@ Total: **4165** questions.
 | | Logic Families & Digital ICs | 12 |
 | | Combinational Circuits (MUX, Decoder) | 11 |
 | | Adders & Arithmetic Circuits | 10 |
-| **Object-Oriented Programming (OOP)** | **— all subcategories —** | **250** |
-| | Java Programming | 83 |
+| **Object-Oriented Programming (OOP)** | **— all subcategories —** | **247** |
+| | Java Programming | 82 |
 | | OOP Concepts & Principles | 45 |
-| | Polymorphism & Overloading | 39 |
+| | Polymorphism & Overloading | 38 |
 | | Inheritance | 26 |
-| | Constructors & Destructors | 25 |
+| | Constructors & Destructors | 24 |
 | | Encapsulation & Access Modifiers | 17 |
 | | Exception Handling | 15 |
 | **Computer Fundamentals** | **— all subcategories —** | **197** |
@@ -155,8 +155,8 @@ Total: **4165** questions.
 | | Fluid Mechanics | 1 |
 | **AI & Machine Learning** | **— all subcategories —** | **36** |
 | | Machine Learning & AI Concepts | 36 |
-| **Programming Languages** | **— all subcategories —** | **29** |
-| | Python | 15 |
+| **Programming Languages** | **— all subcategories —** | **28** |
+| | Python | 14 |
 | | Mobile & Android Development | 7 |
 | | Visual Basic & .NET | 7 |
 | **Cloud Computing** | **— all subcategories —** | **25** |

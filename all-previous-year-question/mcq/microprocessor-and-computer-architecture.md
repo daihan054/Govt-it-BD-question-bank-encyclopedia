@@ -1,5 +1,5 @@
 <!-- TOC START -->
-**Table of Contents** — 10 subtopics · 407 questions
+**Table of Contents** — 10 subtopics · 406 questions
 
 - [CPU & Registers (120)](#cpu--registers-120)
   - [CPU Architecture, ALU & Registers (69)](#cpu-architecture-alu--registers-69)
@@ -38,9 +38,9 @@
     - [Previous Year Questions (1)](#previous-year-questions-1-1)
 - [Control Unit & Microprogramming (18)](#control-unit--microprogramming-18)
   - [Practice Questions (18)](#practice-questions-18-1)
-- [RAID & Storage Architecture (12)](#raid--storage-architecture-12)
+- [RAID & Storage Architecture (11)](#raid--storage-architecture-11)
   - [Previous Year Questions (10)](#previous-year-questions-10)
-  - [Practice Questions (2)](#practice-questions-2)
+  - [Practice Questions (1)](#practice-questions-1)
 
 <!-- TOC END -->
 
@@ -2601,7 +2601,7 @@
    (c) To perform arithmetic operations  
    (d) To store data
 
-## RAID & Storage Architecture (12)
+## RAID & Storage Architecture (11)
 
 ### Previous Year Questions (10)
 
@@ -2617,7 +2617,7 @@
    C) 6 TB  
    D) 2 TB
 
-3. **Which of the following in the RAID configuration for achieving the highest-speed disk access at the cost I reliability?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 364]*  
+3. **Which of the following in the RAID configuration for achieving the highest-speed disk access at the cost I reliability?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 364], [nipu bhai mcq clouditorg exam]*  
    (a) RAID 0  
    (b) RAID 1  
    (c) RAID S  
@@ -2665,15 +2665,9 @@
    c) RAID 01  
    d) RAID 10
 
-### Practice Questions (2)
+### Practice Questions (1)
 
 1. **Which RAID level provides fault tolerance and striping without parity?** *[nipu bhai mcq 374]*  
-   (a) RAID 0  
-   (b) RAID 1  
-   (c) RAID 5  
-   (d) RAID 6
-
-2. **Which of the following is the RAID configuration for achieving the highest-speed disk access at the cost of reliability?** *[nipu bhai mcq clouditorg exam]*  
    (a) RAID 0  
    (b) RAID 1  
    (c) RAID 5  

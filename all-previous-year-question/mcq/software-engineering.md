@@ -1,5 +1,5 @@
 <!-- TOC START -->
-**Table of Contents** — 8 subtopics · 317 questions
+**Table of Contents** — 8 subtopics · 316 questions
 
 - [SDLC Models (79)](#sdlc-models-79)
   - [Previous Year Questions (18)](#previous-year-questions-18)
@@ -10,9 +10,9 @@
 - [Software Testing (43)](#software-testing-43)
   - [Previous Year Questions (25)](#previous-year-questions-25)
   - [Practice Questions (18)](#practice-questions-18)
-- [Software Design & Metrics (41)](#software-design--metrics-41)
+- [Software Design & Metrics (40)](#software-design--metrics-40)
   - [Previous Year Questions (11)](#previous-year-questions-11)
-  - [Practice Questions (30)](#practice-questions-30)
+  - [Practice Questions (29)](#practice-questions-29)
 - [Cost Estimation & COCOMO (34)](#cost-estimation--cocomo-34)
   - [Practice Questions (34)](#practice-questions-34)
 - [Software Requirements Engineering (34)](#software-requirements-engineering-34)
@@ -1168,7 +1168,7 @@
    (c) Only memory usage  
    (d) Internal code structure
 
-## Software Design & Metrics (41)
+## Software Design & Metrics (40)
 
 ### Previous Year Questions (11)
 
@@ -1238,7 +1238,7 @@
    C) disk flat database  
    D) disk file database
 
-### Practice Questions (30)
+### Practice Questions (29)
 
 1. **Which is not a product metric?** *[nipu bhai mcq 396]*  
    (a) Size  
@@ -1419,12 +1419,6 @@
    (b) Low cohesion and low coupling  
    (c) High cohesion and high coupling  
    (d) Low cohesion and high coupling
-
-30. **The term "DFD" stands for?** *[nipu bhai mcq clouditorg exam]*  
-   (a) Data file diagram  
-   (b) Data flow document  
-   (c) Data flow diagram  
-   (d) None of the above
 
 ## Cost Estimation & COCOMO (34)
 
@@ -1735,7 +1729,7 @@
    (c) The entities of the system  
    (d) None of the above
 
-14. **DFD stands for** *[nipu bhai mcq 401]*  
+14. **DFD stands for** *[nipu bhai mcq 401], [nipu bhai mcq clouditorg exam]*  
    (a) Data Flow design  
    (b) Descriptive functional design  
    (c) Data flow diagram  

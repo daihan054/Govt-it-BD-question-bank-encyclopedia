@@ -1,5 +1,5 @@
 <!-- TOC START -->
-**Table of Contents** — 10 subtopics · 407 questions
+**Table of Contents** — 10 subtopics · 406 questions
 
 - [CPU & Registers (120)](#cpu--registers-120)
   - [CPU Architecture, ALU & Registers (69)](#cpu-architecture-alu--registers-69)
@@ -38,9 +38,9 @@
     - [Previous Year Questions (1)](#previous-year-questions-1-1)
 - [Control Unit & Microprogramming (18)](#control-unit--microprogramming-18)
   - [Practice Questions (18)](#practice-questions-18-1)
-- [RAID & Storage Architecture (12)](#raid--storage-architecture-12)
+- [RAID & Storage Architecture (11)](#raid--storage-architecture-11)
   - [Previous Year Questions (10)](#previous-year-questions-10)
-  - [Practice Questions (2)](#practice-questions-2)
+  - [Practice Questions (1)](#practice-questions-1)
 
 <!-- TOC END -->
 
@@ -3786,7 +3786,7 @@
    answer: a — To execute instructions  
    explanation: The Control Unit directs the CPU's operation by fetching, decoding, and executing instructions. ✓ The Control Unit (CU) manages and coordinates the activities of the computer. ✓ Its main function is to fetch, decode, and direct the execution of instructions. ✓ It does not itself perform arithmetic or logic (that's the job of the ALU). ✓ It does not primarily store data (that's the role of Memory). ✓ It does not handle raw data transfer between I/O devices directly (I/O controllers handle that).
 
-## RAID & Storage Architecture (12)
+## RAID & Storage Architecture (11)
 
 ### Previous Year Questions (10)
 
@@ -3808,7 +3808,7 @@
    answer: B — 4 TB  
    explanation: RAID 10 mirrors data and stripes across mirrored pairs; with four equal disks, usable capacity is approximately half the raw capacity: 4 TB.
 
-3. **Which of the following in the RAID configuration for achieving the highest-speed disk access at the cost I reliability?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 364]*  
+3. **Which of the following in the RAID configuration for achieving the highest-speed disk access at the cost I reliability?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 364], [nipu bhai mcq clouditorg exam]*  
    (a) RAID 0  
    (b) RAID 1  
    (c) RAID S  
@@ -3880,7 +3880,7 @@
    answer: [None/Missing]
    explanation: অসম্পূর্ণ প্রশ্ন (প্রয়োজনীয় চিত্র, কোড বা ডেটা দেওয়া নেই), তাই সঠিক উত্তর দেওয়া সম্ভব নয়।
 
-### Practice Questions (2)
+### Practice Questions (1)
 
 1. **Which RAID level provides fault tolerance and striping without parity?** *[nipu bhai mcq 374]*  
    (a) RAID 0  
@@ -3892,12 +3892,3 @@
    explanation: - RAID 0 → striping only (no fault tolerance)
    - RAID 1 → mirroring (fault tolerant)  
    - RAID 5/6 → parity-based
-
-2. **Which of the following is the RAID configuration for achieving the highest-speed disk access at the cost of reliability?** *[nipu bhai mcq clouditorg exam]*  
-   (a) RAID 0  
-   (b) RAID 1  
-   (c) RAID 5  
-   (d) RAID 6
-
-   answer: a — RAID 0
-   explanation: RAID 0 uses striping without parity or redundancy, providing maximum speed but no fault tolerance. If one disk fails, all data is lost.

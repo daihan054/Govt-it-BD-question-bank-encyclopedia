@@ -1,9 +1,9 @@
 <!-- TOC START -->
-**Table of Contents** — 10 subtopics · 413 questions
+**Table of Contents** — 10 subtopics · 406 questions
 
-- [Output Tracing (92)](#output-tracing-92)
+- [Output Tracing (90)](#output-tracing-90)
   - [Previous Year Questions (47)](#previous-year-questions-47)
-  - [Practice Questions (45)](#practice-questions-45)
+  - [Practice Questions (43)](#practice-questions-43)
 - [Arrays & Functions (59)](#arrays--functions-59)
   - [Arrays & Functions (58)](#arrays--functions-58)
     - [Previous Year Questions (17)](#previous-year-questions-17)
@@ -13,17 +13,17 @@
 - [Data Types & Variables (57)](#data-types--variables-57)
   - [Previous Year Questions (22)](#previous-year-questions-22)
   - [Practice Questions (35)](#practice-questions-35)
-- [Operators & Expressions (52)](#operators--expressions-52)
+- [Operators & Expressions (50)](#operators--expressions-50)
   - [Previous Year Questions (16)](#previous-year-questions-16)
-  - [Practice Questions (36)](#practice-questions-36)
-- [Control Statements & Loops (48)](#control-statements--loops-48)
+  - [Practice Questions (34)](#practice-questions-34)
+- [Control Statements & Loops (47)](#control-statements--loops-47)
   - [Previous Year Questions (29)](#previous-year-questions-29)
-  - [Practice Questions (19)](#practice-questions-19)
-- [Programming Concepts (45)](#programming-concepts-45)
+  - [Practice Questions (18)](#practice-questions-18)
+- [Programming Concepts (43)](#programming-concepts-43)
   - [Previous Year Questions (1)](#previous-year-questions-1-1)
-  - [Programming & OOP Concepts (40)](#programming--oop-concepts-40)
+  - [Programming & OOP Concepts (38)](#programming--oop-concepts-38)
     - [Previous Year Questions (7)](#previous-year-questions-7)
-    - [Practice Questions (33)](#practice-questions-33)
+    - [Practice Questions (31)](#practice-questions-31)
   - [Off-topic / Misplaced Questions (4)](#off-topic--misplaced-questions-4)
     - [Previous Year Questions (4)](#previous-year-questions-4)
 - [Pointers & Memory Allocation (35)](#pointers--memory-allocation-35)
@@ -42,7 +42,7 @@
 
 ---
 
-## Output Tracing (92)
+## Output Tracing (90)
 
 ### Previous Year Questions (47)
 
@@ -80,7 +80,7 @@
    (c) 2 3  
    (d) 3 1
 
-3. **What is the output for the following C code segment?** *[Combined Bank Senior Officer (IT) 2025 nipu bhai mcq 42], [Combined Bank Senior Officer (IT) 2025 nipu bhai mcq 73]*  
+3. **What is the output for the following C code segment?** *[Combined Bank Senior Officer (IT) 2025 nipu bhai mcq 42], [Combined Bank Senior Officer (IT) 2025 nipu bhai mcq 73], [nipu bhai mcq clouditorg exam]*  
    ```c
    int i;
    if ( printf ("0") ) i = 5;
@@ -663,7 +663,7 @@
    (c) 9  
    (d) Runtime error
 
-### Practice Questions (45)
+### Practice Questions (43)
 
 1. **The following program:** *[nipu bhai mcq 34]*  
    ```c
@@ -679,7 +679,7 @@
    (c) Printing of starting address of the function main  
    (d) An infinite loop
 
-2. **The statement printf("%d", 10? 0? 5: 11: 12); prints** *[nipu bhai mcq 42]*  
+2. **The statement printf("%d", 10? 0? 5: 11: 12); prints** *[nipu bhai mcq 42], [nipu bhai mcq clouditorg exam]*  
    (a) 10  
    (b) 0  
    (c) 12  
@@ -1113,27 +1113,6 @@
 
 35. **What is the output for the following C code segment?** *[nipu bhai mcq clouditorg exam]*  
    ```c
-   int i;
-   if ( printf ("0") ) i = 5;
-   else i = 3;
-   printf("%d", i);
-   ```
-   (a) 3  
-   (b) 5  
-   (c) 03  
-   (d) 05
-
-36. **What is the length of character pointer in below code?** *[nipu bhai mcq clouditorg exam]*  
-   ```c
-   char *str = "Hello"; printf("%d",strlen(str));
-   ```
-   (a) 3  
-   (b) 5  
-   (c) 2  
-   (d) undefined
-
-37. **What is the output for the following C code segment?** *[nipu bhai mcq clouditorg exam]*  
-   ```c
    int i; if (printf("12")) i = 7; else i = 2; printf("%d", i);
    ```
    (a) 122  
@@ -1141,7 +1120,7 @@
    (c) 7  
    (d) 2
 
-38. **#define DIVIDE(a,b) a/b** *[nipu bhai mcq clouditorg exam]*  
+36. **#define DIVIDE(a,b) a/b** *[nipu bhai mcq clouditorg exam]*  
    ```c
    int x = 8, y = 3, result;
    result = DIVIDE(y+x, y+x);
@@ -1152,7 +1131,7 @@
    (c) 1  
    (d) 13
 
-39. **What is the output?** *[nipu bhai mcq clouditorg exam]*  
+37. **What is the output?** *[nipu bhai mcq clouditorg exam]*  
    ```c
    int i; if (printf("0")) i = 5; else i = 3; printf("%d", i);
    ```
@@ -1161,7 +1140,7 @@
    (c) 3  
    (d) 03
 
-40. **What is the output?** *[nipu bhai mcq clouditorg exam]*  
+38. **What is the output?** *[nipu bhai mcq clouditorg exam]*  
    ```c
    int i = 2;
    printf("%d %d", ++i, ++i);
@@ -1171,7 +1150,7 @@
    (c) Output may vary from compiler to compiler  
    (d) 4 4
 
-41. **What does this print?** *[nipu bhai mcq clouditorg exam]*  
+39. **What does this print?** *[nipu bhai mcq clouditorg exam]*  
    ```c
    int i = 1234;
    printf("%d %2d %4d", i, i, i);
@@ -1181,7 +1160,7 @@
    (c) 12 12 12  
    (d) 1234
 
-42. **What is printed?** *[nipu bhai mcq clouditorg exam]*  
+40. **What is printed?** *[nipu bhai mcq clouditorg exam]*  
    ```c
    #define int char
    ...
@@ -1193,7 +1172,7 @@
    (c) Compiler error  
    (d) Runtime error
 
-43. **What is the result?** *[nipu bhai mcq clouditorg exam]*  
+41. **What is the result?** *[nipu bhai mcq clouditorg exam]*  
    ```c
    #define F(g, h) g##h
    int main() {
@@ -1206,13 +1185,13 @@
    (c) 100##10  
    (d) Compiler error
 
-44. **What is the output of: int a=5; printf('%d', a++);** *[nipu bhai mcq clouditorg exam]*  
+42. **What is the output of: int a=5; printf('%d', a++);** *[nipu bhai mcq clouditorg exam]*  
    (a) 5  
    (b) 6  
    (c) 0  
    (d) Garbage value
 
-45. **Output of code with i=5; a=i++; printf("%d", a);** *[nipu bhai mcq clouditorg exam]*  
+43. **Output of code with i=5; a=i++; printf("%d", a);** *[nipu bhai mcq clouditorg exam]*  
    (a) 6  
    (b) 5  
    (c) 0  
@@ -1308,7 +1287,7 @@
    (c) T  
    (d) 1
 
-15. **What is the length of character pointer in below code?** *[ICB Assistant Programmer 2017 nipu bhai mcq 75]*  
+15. **What is the length of character pointer in below code?** *[ICB Assistant Programmer 2017 nipu bhai mcq 75], [nipu bhai mcq clouditorg exam]*  
    ```c
    char *str = "Hello"; printf("%d",strlen(str));
    ```
@@ -2084,11 +2063,11 @@
    (c) variable_name int;  
    (d) int 2variablename;
 
-## Operators & Expressions (52)
+## Operators & Expressions (50)
 
 ### Previous Year Questions (16)
 
-1. **Which operator is used for assignment in C/C++ programming language?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+1. **Which operator is used for assignment in C/C++ programming language?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026], [nipu bhai mcq clouditorg exam]*  
    ক) =  
    খ) ==  
    গ) !=  
@@ -2188,7 +2167,7 @@
    c. ||  
    d. |
 
-### Practice Questions (36)
+### Practice Questions (34)
 
 1. **a << 1 is equivalent to** *[nipu bhai mcq 34]*  
    (a) Multiplying a by 2  
@@ -2366,13 +2345,7 @@
    (c) Compiler error  
    (d) Unexpected result
 
-21. **What does printf("%d", 10 ? (0 ? 5 : 11) : 12); print?** *[nipu bhai mcq clouditorg exam]*  
-   (a) 10  
-   (b) 0  
-   (c) 12  
-   (d) 11
-
-22. **In what order are the functions called?** *[nipu bhai mcq clouditorg exam]*  
+21. **In what order are the functions called?** *[nipu bhai mcq clouditorg exam]*  
    ```c
    a = (f1(23, 14) * f2(12/4)) + f3();
    ```
@@ -2381,13 +2354,13 @@
    (c) The order may vary from compiler to compiler  
    (d) None of the above
 
-23. **If a = 9, b = 5 and c = 3, the expression (a - a / b \* b % c) > a % b % c evaluates to** *[nipu bhai mcq clouditorg exam]*  
+22. **If a = 9, b = 5 and c = 3, the expression (a - a / b \* b % c) > a % b % c evaluates to** *[nipu bhai mcq clouditorg exam]*  
    (a) true  
    (b) false  
    (c) invalid  
    (d) 0
 
-24. **What is printed?** *[nipu bhai mcq clouditorg exam]*  
+23. **What is printed?** *[nipu bhai mcq clouditorg exam]*  
    ```c
    int a = 4, b = 2;
    printf("%d", a+++b);
@@ -2397,7 +2370,7 @@
    (c) 7  
    (d) 8
 
-25. **What is the output?** *[nipu bhai mcq clouditorg exam]*  
+24. **What is the output?** *[nipu bhai mcq clouditorg exam]*  
    ```c
    int i = -3, j = 2, k = 0, m;
    m = ++i && j || ++k;
@@ -2408,7 +2381,7 @@
    (c) -2 3 1 1  
    (d) -3 3 1 1
 
-26. **What is the result?** *[nipu bhai mcq clouditorg exam]*  
+25. **What is the result?** *[nipu bhai mcq clouditorg exam]*  
    ```c
    int i = 5;
    printf("%d", i+++++i);
@@ -2418,67 +2391,61 @@
    (c) Unexpected result  
    (d) Compiler error
 
-27. **What does the 'sizeof' operator return?** *[nipu bhai mcq clouditorg exam]*  
+26. **What does the 'sizeof' operator return?** *[nipu bhai mcq clouditorg exam]*  
    (a) Size of variable in bits  
    (b) Size of variable in bytes  
    (c) Size of variable in words  
    (d) Address of variable
 
-28. **What is the result of 5 & 3 in C?** *[nipu bhai mcq clouditorg exam]*  
+27. **What is the result of 5 & 3 in C?** *[nipu bhai mcq clouditorg exam]*  
    (a) 8  
    (b) 1  
    (c) 7  
    (d) 6
 
-29. **Which operator has the highest precedence?** *[nipu bhai mcq clouditorg exam]*  
+28. **Which operator has the highest precedence?** *[nipu bhai mcq clouditorg exam]*  
    (a) ||  
    (b) &&  
    (c) ==  
    (d) ()
 
-30. **What is the result of printf('%d', 5 > 3 ? 1 : 0);** *[nipu bhai mcq clouditorg exam]*  
+29. **What is the result of printf('%d', 5 > 3 ? 1 : 0);** *[nipu bhai mcq clouditorg exam]*  
    (a) 0  
    (b) 1  
    (c) 5  
    (d) 3
 
-31. **What is the output: int x=5; int y= x---2; printf('%d', y);** *[nipu bhai mcq clouditorg exam]*  
+30. **What is the output: int x=5; int y= x---2; printf('%d', y);** *[nipu bhai mcq clouditorg exam]*  
    (a) 3  
    (b) 4  
    (c) 5  
    (d) Compiler error
 
-32. **Which of these is a logical operator?** *[nipu bhai mcq clouditorg exam]*  
+31. **Which of these is a logical operator?** *[nipu bhai mcq clouditorg exam]*  
    (a) &  
    (b) &&  
    (c) |  
    (d) ^
 
-33. **Which operator is used for assignment in C?** *[nipu bhai mcq clouditorg exam]*  
-   (a) ==  
-   (b) =  
-   (c) !=  
-   (d) :=
-
-34. **Output of code with a=b=c=10; then a=b=c=50; printf("%d", a);** *[nipu bhai mcq clouditorg exam]*  
+32. **Output of code with a=b=c=10; then a=b=c=50; printf("%d", a);** *[nipu bhai mcq clouditorg exam]*  
    (a) 10  
    (b) 0  
    (c) 50  
    (d) None
 
-35. **Which operator is used to perform a bitwise AND operation in C?** *[nipu bhai mcq clouditorg exam]*  
+33. **Which operator is used to perform a bitwise AND operation in C?** *[nipu bhai mcq clouditorg exam]*  
    (a) &  
    (b) &&  
    (c) |  
    (d) ^
 
-36. **What does the sizeof operator do in C?** *[nipu bhai mcq clouditorg exam]*  
+34. **What does the sizeof operator do in C?** *[nipu bhai mcq clouditorg exam]*  
    (a) Returns the size of an array  
    (b) Returns the size of a variable type in bytes  
    (c) Returns the total size of all variables  
    (d) None of the above
 
-## Control Statements & Loops (48)
+## Control Statements & Loops (47)
 
 ### Previous Year Questions (29)
 
@@ -2527,7 +2494,7 @@
    c) continue  
    d) skip
 
-9. **How many times will the loop iterate?** *[NPCBL 2023 nipu bhai mcq 47], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 74]*  
+9. **How many times will the loop iterate?** *[NPCBL 2023 nipu bhai mcq 47], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 74], [nipu bhai mcq clouditorg exam]*  
    ```c
    for (i=0; i!= 11; i+=2)
    printf(" i= %d\n", i) ;
@@ -2689,7 +2656,7 @@
    (c) Re-execute the loop twice  
    (d) Skip the rest of the current iteration and move to the next
 
-### Practice Questions (19)
+### Practice Questions (18)
 
 1. **Unrestricted use of goto is harmful, because it** *[nipu bhai mcq 173]*  
    (a) Makes debugging difficult  
@@ -2763,17 +2730,7 @@
    (c) Use goto when you want to jump out of a nested loop  
    (d) Never use goto
 
-10. **How many times will the loop iterate?** *[nipu bhai mcq clouditorg exam]*  
-   ```c
-   for (i = 0; i != 11; i += 2)
-   printf("i = %d\n", i);
-   ```
-   (a) 9  
-   (b) 10  
-   (c) 8  
-   (d) infinite
-
-11. **What will be the output of the following C code?** *[nipu bhai mcq clouditorg exam]*  
+10. **What will be the output of the following C code?** *[nipu bhai mcq clouditorg exam]*  
    ```c
    for (i = 0; i < 6; i++) for (j = 0; j < i; j++) count++;  (count starts at 0)
    ```
@@ -2782,7 +2739,7 @@
    (c) 6  
    (d) 10
 
-12. **What will be the output of the following C code?** *[nipu bhai mcq clouditorg exam]*  
+11. **What will be the output of the following C code?** *[nipu bhai mcq clouditorg exam]*  
    ```c
    x = 0; while (x < 50) x += 3; printf("%d", x);
    ```
@@ -2791,7 +2748,7 @@
    (c) 51  
    (d) 50
 
-13. **How many times will the loop iterate?** *[nipu bhai mcq clouditorg exam]*  
+12. **How many times will the loop iterate?** *[nipu bhai mcq clouditorg exam]*  
    ```c
    for (i = 0; i != 15; i += 3) printf("i=%d\n", i);
    ```
@@ -2800,7 +2757,7 @@
    (c) Infinite  
    (d) 15
 
-14. **What is the output?** *[nipu bhai mcq clouditorg exam]*  
+13. **What is the output?** *[nipu bhai mcq clouditorg exam]*  
    ```c
    for (i = 1; i <= 10; ++i) {
      if (i == 3) continue;
@@ -2813,7 +2770,7 @@
    (c) 1 2 3 4 5 6  
    (d) Unexpected result
 
-15. **What is the value of j when the loop terminates?** *[nipu bhai mcq clouditorg exam]*  
+14. **What is the value of j when the loop terminates?** *[nipu bhai mcq clouditorg exam]*  
    ```c
    i = 6720; j = 4;
    while ((i % j) == 0) {
@@ -2826,7 +2783,7 @@
    (c) 9  
    (d) 6720
 
-16. **What does this loop output?** *[nipu bhai mcq clouditorg exam]*  
+15. **What does this loop output?** *[nipu bhai mcq clouditorg exam]*  
    ```c
    for (putchar('c'); putchar('a'); putchar('r'))
      putchar('t');
@@ -2836,7 +2793,7 @@
    (c) catrat  
    (d) catratratrat... (forever)
 
-17. **What is the output?** *[nipu bhai mcq clouditorg exam]*  
+16. **What is the output?** *[nipu bhai mcq clouditorg exam]*  
    ```c
    int i = 0;
    for (; i++; printf("%d", i));
@@ -2847,7 +2804,7 @@
    (c) 1  
    (d) 11
 
-18. **What is the result?** *[nipu bhai mcq clouditorg exam]*  
+17. **What is the result?** *[nipu bhai mcq clouditorg exam]*  
    ```c
    int i = 1, j = 2;
    switch (i) {
@@ -2860,23 +2817,23 @@
    (c) Compiler error  
    (d) Runtime error
 
-19. **Which of the following is a loop structure in C?** *[nipu bhai mcq clouditorg exam]*  
+18. **Which of the following is a loop structure in C?** *[nipu bhai mcq clouditorg exam]*  
    (a) for  
    (b) repeat  
    (c) loop  
    (d) iterate
 
-## Programming Concepts (45)
+## Programming Concepts (43)
 
 ### Previous Year Questions (1)
 
-1. **Which symbol is used to end a statement in C/C++?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+1. **Which symbol is used to end a statement in C/C++?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026], [nipu bhai mcq clouditorg exam]*  
    ক) :  
    খ) ;  
    গ) .  
    ঘ) ,
 
-### Programming & OOP Concepts (40)
+### Programming & OOP Concepts (38)
 
 #### Previous Year Questions (7)
 
@@ -2916,13 +2873,13 @@
    (c) Charles Baddage  
    (d) None of this
 
-7. **C কি ধরনের programming language?** *[BPSC Assistant Programmer 2019 nipu bhai mcq 32], [BPSC Assistant Programmer 2019 nipu bhai mcq 73]*  
+7. **C কি ধরনের programming language?** *[BPSC Assistant Programmer 2019 nipu bhai mcq 32], [BPSC Assistant Programmer 2019 nipu bhai mcq 73], [nipu bhai mcq clouditorg exam]*  
    (a) Low level language  
    (b) Mid-level language  
    (c) High level  
    (d) None
 
-#### Practice Questions (33)
+#### Practice Questions (31)
 
 1. **Who developed the C programming language?** *[nipu bhai mcq 24], [nipu bhai mcq clouditorg exam]*  
    (a) Bjarne Stroustrup  
@@ -3150,25 +3107,13 @@
    (c) " "  
    (d) &
 
-30. **C is which kind of programming language?** *[nipu bhai mcq clouditorg exam]*  
-   (a) Low level language  
-   (b) Mid-level language  
-   (c) High level  
-   (d) None
-
-31. **Which symbol is used to end a statement in C?** *[nipu bhai mcq clouditorg exam]*  
-   (a) :  
-   (b) ;  
-   (c) .  
-   (d) ,
-
-32. **Which of the following is a correct comment in C?** *[nipu bhai mcq clouditorg exam]*  
+30. **Which of the following is a correct comment in C?** *[nipu bhai mcq clouditorg exam]*  
    (a) // comment  
    (b) # comment  
    (c) \<!-- comment -->  
    (d) \*\* comment \*\*
 
-33. **Which of the following is a high-level computer programming language?** *[nipu bhai mcq clouditorg exam]*  
+31. **Which of the following is a high-level computer programming language?** *[nipu bhai mcq clouditorg exam]*  
    (a) Machine language  
    (b) Assembly language  
    (c) Japan language  

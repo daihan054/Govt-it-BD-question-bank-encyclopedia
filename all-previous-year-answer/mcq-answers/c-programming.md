@@ -1,9 +1,9 @@
 <!-- TOC START -->
-**Table of Contents** — 10 subtopics · 413 questions
+**Table of Contents** — 10 subtopics · 406 questions
 
-- [Output Tracing (92)](#output-tracing-92)
+- [Output Tracing (90)](#output-tracing-90)
   - [Previous Year Questions (47)](#previous-year-questions-47)
-  - [Practice Questions (45)](#practice-questions-45)
+  - [Practice Questions (43)](#practice-questions-43)
 - [Arrays & Functions (59)](#arrays--functions-59)
   - [Arrays & Functions (58)](#arrays--functions-58)
     - [Previous Year Questions (17)](#previous-year-questions-17)
@@ -13,17 +13,17 @@
 - [Data Types & Variables (57)](#data-types--variables-57)
   - [Previous Year Questions (22)](#previous-year-questions-22)
   - [Practice Questions (35)](#practice-questions-35)
-- [Operators & Expressions (52)](#operators--expressions-52)
+- [Operators & Expressions (50)](#operators--expressions-50)
   - [Previous Year Questions (16)](#previous-year-questions-16)
-  - [Practice Questions (36)](#practice-questions-36)
-- [Control Statements & Loops (48)](#control-statements--loops-48)
+  - [Practice Questions (34)](#practice-questions-34)
+- [Control Statements & Loops (47)](#control-statements--loops-47)
   - [Previous Year Questions (29)](#previous-year-questions-29)
-  - [Practice Questions (19)](#practice-questions-19)
-- [Programming Concepts (45)](#programming-concepts-45)
+  - [Practice Questions (18)](#practice-questions-18)
+- [Programming Concepts (43)](#programming-concepts-43)
   - [Previous Year Questions (1)](#previous-year-questions-1-1)
-  - [Programming & OOP Concepts (40)](#programming--oop-concepts-40)
+  - [Programming & OOP Concepts (38)](#programming--oop-concepts-38)
     - [Previous Year Questions (7)](#previous-year-questions-7)
-    - [Practice Questions (33)](#practice-questions-33)
+    - [Practice Questions (31)](#practice-questions-31)
   - [Off-topic / Misplaced Questions (4)](#off-topic--misplaced-questions-4)
     - [Previous Year Questions (4)](#previous-year-questions-4)
 - [Pointers & Memory Allocation (35)](#pointers--memory-allocation-35)
@@ -42,7 +42,7 @@
 
 ---
 
-## Output Tracing (92)
+## Output Tracing (90)
 
 ### Previous Year Questions (47)
 
@@ -86,7 +86,7 @@
    answer: b — 3 2  
    explanation: x is 3 so the if branch runs and keeps y = 2; the program prints "3 2".
 
-3. **What is the output for the following C code segment?** *[Combined Bank Senior Officer (IT) 2025 nipu bhai mcq 42], [Combined Bank Senior Officer (IT) 2025 nipu bhai mcq 73]*  
+3. **What is the output for the following C code segment?** *[Combined Bank Senior Officer (IT) 2025 nipu bhai mcq 42], [Combined Bank Senior Officer (IT) 2025 nipu bhai mcq 73], [nipu bhai mcq clouditorg exam]*  
    ```c
    int i;
    if ( printf ("0") ) i = 5;
@@ -793,7 +793,7 @@
 
    answer: c — 9
 
-### Practice Questions (45)
+### Practice Questions (43)
 
 1. **The following program:** *[nipu bhai mcq 34]*  
    ```c
@@ -812,7 +812,7 @@
    answer: c — Printing of starting address of the function main
    explanation: A function name used without () gives the function's address, so %u prints the starting address of main.
 
-2. **The statement printf("%d", 10? 0? 5: 11: 12); prints** *[nipu bhai mcq 42]*  
+2. **The statement printf("%d", 10? 0? 5: 11: 12); prints** *[nipu bhai mcq 42], [nipu bhai mcq clouditorg exam]*  
    (a) 10  
    (b) 0  
    (c) 12  
@@ -1345,33 +1345,6 @@
 
 35. **What is the output for the following C code segment?** *[nipu bhai mcq clouditorg exam]*  
    ```c
-   int i;
-   if ( printf ("0") ) i = 5;
-   else i = 3;
-   printf("%d", i);
-   ```
-   (a) 3  
-   (b) 5  
-   (c) 03  
-   (d) 05
-
-   answer: d — 05
-   explanation: printf("0") prints 0 and returns 1 (true), so i = 5 and the output is 05.
-
-36. **What is the length of character pointer in below code?** *[nipu bhai mcq clouditorg exam]*  
-   ```c
-   char *str = "Hello"; printf("%d",strlen(str));
-   ```
-   (a) 3  
-   (b) 5  
-   (c) 2  
-   (d) undefined
-
-   answer: b — 5
-   explanation: strlen("Hello") counts 5 characters (excluding the null terminator).
-
-37. **What is the output for the following C code segment?** *[nipu bhai mcq clouditorg exam]*  
-   ```c
    int i; if (printf("12")) i = 7; else i = 2; printf("%d", i);
    ```
    (a) 122  
@@ -1382,7 +1355,7 @@
    answer: b — 127
    explanation: printf("12") prints 12 and returns 2 (non-zero, true), so i = 7 and the program prints 12 then 7.
 
-38. **#define DIVIDE(a,b) a/b** *[nipu bhai mcq clouditorg exam]*  
+36. **#define DIVIDE(a,b) a/b** *[nipu bhai mcq clouditorg exam]*  
    ```c
    int x = 8, y = 3, result;
    result = DIVIDE(y+x, y+x);
@@ -1396,7 +1369,7 @@
    answer: d — 13
    explanation: The macro expands to y + x / y + x = 3 + (8/3) + 8 = 3 + 2 + 8 = 13 (integer division).
 
-39. **What is the output?** *[nipu bhai mcq clouditorg exam]*  
+37. **What is the output?** *[nipu bhai mcq clouditorg exam]*  
    ```c
    int i; if (printf("0")) i = 5; else i = 3; printf("%d", i);
    ```
@@ -1408,7 +1381,7 @@
    answer: b — 05
    explanation: printf("0") prints 0 and returns 1 (true), so i = 5 and the output is 05.
 
-40. **What is the output?** *[nipu bhai mcq clouditorg exam]*  
+38. **What is the output?** *[nipu bhai mcq clouditorg exam]*  
    ```c
    int i = 2;
    printf("%d %d", ++i, ++i);
@@ -1421,7 +1394,7 @@
    answer: c — Output may vary from compiler to compiler
    explanation: i is modified twice with no sequence point between the function arguments. This is undefined behavior, and the order in which arguments are evaluated is unspecified, so different compilers print different results.
 
-41. **What does this print?** *[nipu bhai mcq clouditorg exam]*  
+39. **What does this print?** *[nipu bhai mcq clouditorg exam]*  
    ```c
    int i = 1234;
    printf("%d %2d %4d", i, i, i);
@@ -1434,7 +1407,7 @@
    answer: a — 1234 1234 1234
    explanation: A field width in printf is a minimum. A number wider than the width is printed in full and never truncated, so all three print 1234.
 
-42. **What is printed?** *[nipu bhai mcq clouditorg exam]*  
+40. **What is printed?** *[nipu bhai mcq clouditorg exam]*  
    ```c
    #define int char
    ...
@@ -1449,7 +1422,7 @@
    answer: a — 1
    explanation: The preprocessor replaces int with char before compilation, so i is a char, and sizeof(char) is always 1.
 
-43. **What is the result?** *[nipu bhai mcq clouditorg exam]*  
+41. **What is the result?** *[nipu bhai mcq clouditorg exam]*  
    ```c
    #define F(g, h) g##h
    int main() {
@@ -1465,7 +1438,7 @@
    answer: d — Compiler error
    explanation: ## pastes tokens together, so F(var, 10) becomes the identifier var10. var10 is not declared, so compilation fails.
 
-44. **What is the output of: int a=5; printf('%d', a++);** *[nipu bhai mcq clouditorg exam]*  
+42. **What is the output of: int a=5; printf('%d', a++);** *[nipu bhai mcq clouditorg exam]*  
    (a) 5  
    (b) 6  
    (c) 0  
@@ -1474,7 +1447,7 @@
    answer: a — 5
    explanation: Post-increment uses current value (5) then increments.
 
-45. **Output of code with i=5; a=i++; printf("%d", a);** *[nipu bhai mcq clouditorg exam]*  
+43. **Output of code with i=5; a=i++; printf("%d", a);** *[nipu bhai mcq clouditorg exam]*  
    (a) 6  
    (b) 5  
    (c) 0  
@@ -1614,7 +1587,7 @@
 
    answer: b — C
 
-15. **What is the length of character pointer in below code?** *[ICB Assistant Programmer 2017 nipu bhai mcq 75]*  
+15. **What is the length of character pointer in below code?** *[ICB Assistant Programmer 2017 nipu bhai mcq 75], [nipu bhai mcq clouditorg exam]*  
    ```c
    char *str = "Hello"; printf("%d",strlen(str));
    ```
@@ -2700,11 +2673,11 @@
    answer: a — int variable_name;
    explanation: Valid C identifier cannot contain hyphen and cannot start with digit.
 
-## Operators & Expressions (52)
+## Operators & Expressions (50)
 
 ### Previous Year Questions (16)
 
-1. **Which operator is used for assignment in C/C++ programming language?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+1. **Which operator is used for assignment in C/C++ programming language?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026], [nipu bhai mcq clouditorg exam]*  
     ক) =  
     খ) ==  
     গ) !=  
@@ -2849,7 +2822,7 @@
    answer: a — &  
    explanation: & is bitwise AND, not a logical operator — the logical ones are && and ||. Note | is also bitwise, so the option set is loose.
 
-### Practice Questions (36)
+### Practice Questions (34)
 
 1. **a << 1 is equivalent to** *[nipu bhai mcq 34]*  
    (a) Multiplying a by 2  
@@ -3087,16 +3060,7 @@
    answer: a — 0 0 1 3 1
    explanation: i++ yields -1 (true) and j++ yields -1 (true), so k++ is evaluated. It yields 0 (false), so the && chain is false; i, j and k become 0, 0 and 1. Because the left side of || is false, l++ is evaluated: it yields 2 (true), l becomes 3 and m = 1.
 
-21. **What does printf("%d", 10 ? (0 ? 5 : 11) : 12); print?** *[nipu bhai mcq clouditorg exam]*  
-   (a) 10  
-   (b) 0  
-   (c) 12  
-   (d) 11
-
-   answer: d — 11
-   explanation: The inner expression 0 ? 5 : 11 gives 11. The outer condition 10 is true, so the result is the inner value, 11.
-
-22. **In what order are the functions called?** *[nipu bhai mcq clouditorg exam]*  
+21. **In what order are the functions called?** *[nipu bhai mcq clouditorg exam]*  
    ```c
    a = (f1(23, 14) * f2(12/4)) + f3();
    ```
@@ -3108,7 +3072,7 @@
    answer: c — The order may vary from compiler to compiler
    explanation: Precedence and associativity decide how the results are combined, not the order in which operands are evaluated. C leaves that order unspecified, so it depends on the compiler.
 
-23. **If a = 9, b = 5 and c = 3, the expression (a - a / b \* b % c) > a % b % c evaluates to** *[nipu bhai mcq clouditorg exam]*  
+22. **If a = 9, b = 5 and c = 3, the expression (a - a / b \* b % c) > a % b % c evaluates to** *[nipu bhai mcq clouditorg exam]*  
    (a) true  
    (b) false  
    (c) invalid  
@@ -3117,7 +3081,7 @@
    answer: a — true
    explanation: a / b \* b % c = ((9/5)\*5) % 3 = 5 % 3 = 2, so the left side is 9 - 2 = 7. The right side is (9 % 5) % 3 = 4 % 3 = 1. 7 > 1 is true.
 
-24. **What is printed?** *[nipu bhai mcq clouditorg exam]*  
+23. **What is printed?** *[nipu bhai mcq clouditorg exam]*  
    ```c
    int a = 4, b = 2;
    printf("%d", a+++b);
@@ -3130,7 +3094,7 @@
    answer: b — 6
    explanation: The compiler reads the longest possible token first, so a+++b is parsed as (a++) + b = 4 + 2 = 6. a becomes 5 afterwards.
 
-25. **What is the output?** *[nipu bhai mcq clouditorg exam]*  
+24. **What is the output?** *[nipu bhai mcq clouditorg exam]*  
    ```c
    int i = -3, j = 2, k = 0, m;
    m = ++i && j || ++k;
@@ -3144,7 +3108,7 @@
    answer: a — -2 2 0 1
    explanation: && binds tighter than ||, so this is (++i && j) || ++k. ++i is -2 (true) and j is 2 (true), so the left side is true and || short-circuits: ++k never runs. m = 1.
 
-26. **What is the result?** *[nipu bhai mcq clouditorg exam]*  
+25. **What is the result?** *[nipu bhai mcq clouditorg exam]*  
    ```c
    int i = 5;
    printf("%d", i+++++i);
@@ -3157,7 +3121,7 @@
    answer: d — Compiler error
    explanation: The compiler reads the longest tokens first, giving i ++ ++ + i. The second ++ is applied to the result of i++, which is not an lvalue, so compilation fails (lvalue required).
 
-27. **What does the 'sizeof' operator return?** *[nipu bhai mcq clouditorg exam]*  
+26. **What does the 'sizeof' operator return?** *[nipu bhai mcq clouditorg exam]*  
    (a) Size of variable in bits  
    (b) Size of variable in bytes  
    (c) Size of variable in words  
@@ -3166,7 +3130,7 @@
    answer: b — Size of variable in bytes
    explanation: sizeof returns size in bytes (of the object or type).
 
-28. **What is the result of 5 & 3 in C?** *[nipu bhai mcq clouditorg exam]*  
+27. **What is the result of 5 & 3 in C?** *[nipu bhai mcq clouditorg exam]*  
    (a) 8  
    (b) 1  
    (c) 7  
@@ -3175,7 +3139,7 @@
    answer: b — 1
    explanation: Bitwise AND: 101 & 011 = 001 (1).
 
-29. **Which operator has the highest precedence?** *[nipu bhai mcq clouditorg exam]*  
+28. **Which operator has the highest precedence?** *[nipu bhai mcq clouditorg exam]*  
    (a) ||  
    (b) &&  
    (c) ==  
@@ -3184,7 +3148,7 @@
    answer: d — ()
    explanation: Parentheses (function call or grouping) have highest precedence.
 
-30. **What is the result of printf('%d', 5 > 3 ? 1 : 0);** *[nipu bhai mcq clouditorg exam]*  
+29. **What is the result of printf('%d', 5 > 3 ? 1 : 0);** *[nipu bhai mcq clouditorg exam]*  
    (a) 0  
    (b) 1  
    (c) 5  
@@ -3193,7 +3157,7 @@
    answer: b — 1
    explanation: 5>3 is true, so ternary returns 1.
 
-31. **What is the output: int x=5; int y= x---2; printf('%d', y);** *[nipu bhai mcq clouditorg exam]*  
+30. **What is the output: int x=5; int y= x---2; printf('%d', y);** *[nipu bhai mcq clouditorg exam]*  
    (a) 3  
    (b) 4  
    (c) 5  
@@ -3202,7 +3166,7 @@
    answer: a — 3
    explanation: x---2 is parsed as (x--) - 2 → (5) - 2 = 3, then x becomes 4.
 
-32. **Which of these is a logical operator?** *[nipu bhai mcq clouditorg exam]*  
+31. **Which of these is a logical operator?** *[nipu bhai mcq clouditorg exam]*  
    (a) &  
    (b) &&  
    (c) |  
@@ -3211,16 +3175,7 @@
    answer: b — &&
    explanation: && is logical AND; & is bitwise AND.
 
-33. **Which operator is used for assignment in C?** *[nipu bhai mcq clouditorg exam]*  
-   (a) ==  
-   (b) =  
-   (c) !=  
-   (d) :=
-
-   answer: b — =
-   explanation: = is the assignment operator
-
-34. **Output of code with a=b=c=10; then a=b=c=50; printf("%d", a);** *[nipu bhai mcq clouditorg exam]*  
+32. **Output of code with a=b=c=10; then a=b=c=50; printf("%d", a);** *[nipu bhai mcq clouditorg exam]*  
    (a) 10  
    (b) 0  
    (c) 50  
@@ -3229,7 +3184,7 @@
    answer: c — 50
    explanation: Chained assignment sets all three variables to
 
-35. **Which operator is used to perform a bitwise AND operation in C?** *[nipu bhai mcq clouditorg exam]*  
+33. **Which operator is used to perform a bitwise AND operation in C?** *[nipu bhai mcq clouditorg exam]*  
    (a) &  
    (b) &&  
    (c) |  
@@ -3238,7 +3193,7 @@
    answer: a — &
    explanation: Single ampersand performs bitwise AND.
 
-36. **What does the sizeof operator do in C?** *[nipu bhai mcq clouditorg exam]*  
+34. **What does the sizeof operator do in C?** *[nipu bhai mcq clouditorg exam]*  
    (a) Returns the size of an array  
    (b) Returns the size of a variable type in bytes  
    (c) Returns the total size of all variables  
@@ -3247,7 +3202,7 @@
    answer: b — Returns the size of a variable type in bytes
    explanation: sizeof returns memory size in bytes of the operand/type.
 
-## Control Statements & Loops (48)
+## Control Statements & Loops (47)
 
 ### Previous Year Questions (29)
 
@@ -3319,7 +3274,7 @@
    answer: c — continue  
    explanation: continue abandons the rest of the current iteration and jumps to the next one; break leaves the loop entirely.
 
-9. **How many times will the loop iterate?** *[NPCBL 2023 nipu bhai mcq 47], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 74]*  
+9. **How many times will the loop iterate?** *[NPCBL 2023 nipu bhai mcq 47], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 74], [nipu bhai mcq clouditorg exam]*  
    ```c
    for (i=0; i!= 11; i+=2)
    printf(" i= %d\n", i) ;
@@ -3520,7 +3475,7 @@
    answer: d — Skip the rest of the current iteration and move to the next
    explanation: continue skips the remaining statements of the current iteration and goes to the next one.
 
-### Practice Questions (19)
+### Practice Questions (18)
 
 1. **Unrestricted use of goto is harmful, because it** *[nipu bhai mcq 173]*  
    (a) Makes debugging difficult  
@@ -3621,20 +3576,7 @@
    answer: c — Use goto when you want to jump out of a nested loop
    explanation: break leaves only one loop; goto is the accepted way to leave several nested loops at once.
 
-10. **How many times will the loop iterate?** *[nipu bhai mcq clouditorg exam]*  
-   ```c
-   for (i = 0; i != 11; i += 2)
-   printf("i = %d\n", i);
-   ```
-   (a) 9  
-   (b) 10  
-   (c) 8  
-   (d) infinite
-
-   answer: d — infinite
-   explanation: i takes only even values and never equals 11, so the loop never ends.
-
-11. **What will be the output of the following C code?** *[nipu bhai mcq clouditorg exam]*  
+10. **What will be the output of the following C code?** *[nipu bhai mcq clouditorg exam]*  
    ```c
    for (i = 0; i < 6; i++) for (j = 0; j < i; j++) count++;  (count starts at 0)
    ```
@@ -3646,7 +3588,7 @@
    answer: b — 15
    explanation: The inner loop runs 0 + 1 + 2 + 3 + 4 + 5 = 15 times.
 
-12. **What will be the output of the following C code?** *[nipu bhai mcq clouditorg exam]*  
+11. **What will be the output of the following C code?** *[nipu bhai mcq clouditorg exam]*  
    ```c
    x = 0; while (x < 50) x += 3; printf("%d", x);
    ```
@@ -3658,7 +3600,7 @@
    answer: c — 51
    explanation: x goes 0, 3, 6, ... 48, 51. The loop stops when x = 51, which is the first multiple of 3 that is not less than 50.
 
-13. **How many times will the loop iterate?** *[nipu bhai mcq clouditorg exam]*  
+12. **How many times will the loop iterate?** *[nipu bhai mcq clouditorg exam]*  
    ```c
    for (i = 0; i != 15; i += 3) printf("i=%d\n", i);
    ```
@@ -3670,7 +3612,7 @@
    answer: a — 5
    explanation: i takes the values 0, 3, 6, 9, 12; when i becomes 15 the condition i != 15 fails, so the body runs 5 times.
 
-14. **What is the output?** *[nipu bhai mcq clouditorg exam]*  
+13. **What is the output?** *[nipu bhai mcq clouditorg exam]*  
    ```c
    for (i = 1; i <= 10; ++i) {
      if (i == 3) continue;
@@ -3686,7 +3628,7 @@
    answer: a — 1 2 4 5 6
    explanation: continue skips printing when i is 3, and break ends the loop when i is 7, so only 1, 2, 4, 5 and 6 are printed.
 
-15. **What is the value of j when the loop terminates?** *[nipu bhai mcq clouditorg exam]*  
+14. **What is the value of j when the loop terminates?** *[nipu bhai mcq clouditorg exam]*  
    ```c
    i = 6720; j = 4;
    while ((i % j) == 0) {
@@ -3702,7 +3644,7 @@
    answer: c — 9
    explanation: 6720/4 = 1680 (j=5), 1680/5 = 336 (j=6), 336/6 = 56 (j=7), 56/7 = 8 (j=8), 8/8 = 1 (j=9). Then 1 % 9 is not 0, so the loop stops with j = 9.
 
-16. **What does this loop output?** *[nipu bhai mcq clouditorg exam]*  
+15. **What does this loop output?** *[nipu bhai mcq clouditorg exam]*  
    ```c
    for (putchar('c'); putchar('a'); putchar('r'))
      putchar('t');
@@ -3715,7 +3657,7 @@
    answer: d — catratratrat... (forever)
    explanation: The initialization prints 'c' once. The condition putchar('a') prints 'a' and returns 'a', which is non-zero and therefore always true. The body prints 't' and the increment prints 'r', so it loops forever.
 
-17. **What is the output?** *[nipu bhai mcq clouditorg exam]*  
+16. **What is the output?** *[nipu bhai mcq clouditorg exam]*  
    ```c
    int i = 0;
    for (; i++; printf("%d", i));
@@ -3729,7 +3671,7 @@
    answer: c — 1
    explanation: The condition i++ yields 0 (false) and sets i to 1. The loop exits immediately, so the printf in the increment part never runs, and the final printf prints 1.
 
-18. **What is the result?** *[nipu bhai mcq clouditorg exam]*  
+17. **What is the result?** *[nipu bhai mcq clouditorg exam]*  
    ```c
    int i = 1, j = 2;
    switch (i) {
@@ -3745,7 +3687,7 @@
    answer: c — Compiler error
    explanation: A case label must be an integer constant expression. Variables such as i and j are not allowed.
 
-19. **Which of the following is a loop structure in C?** *[nipu bhai mcq clouditorg exam]*  
+18. **Which of the following is a loop structure in C?** *[nipu bhai mcq clouditorg exam]*  
    (a) for  
    (b) repeat  
    (c) loop  
@@ -3754,11 +3696,11 @@
    answer: a — for
    explanation: for is a valid loop in C
 
-## Programming Concepts (45)
+## Programming Concepts (43)
 
 ### Previous Year Questions (1)
 
-1. **Which symbol is used to end a statement in C/C++?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+1. **Which symbol is used to end a statement in C/C++?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026], [nipu bhai mcq clouditorg exam]*  
     ক) :  
     খ) ;  
     গ) .  
@@ -3767,7 +3709,7 @@
     answer: খ — ;  
     explanation: C/C++ ভাষায় প্রতিটি স্টেটমেন্ট শেষ করতে সেমিকোলন (`;`) চিহ্ন ব্যবহৃত হয়।
 
-### Programming & OOP Concepts (40)
+### Programming & OOP Concepts (38)
 
 #### Previous Year Questions (7)
 
@@ -3823,7 +3765,7 @@
 
    answer: b — Ada Lovelace
 
-7. **C কি ধরনের programming language?** *[BPSC Assistant Programmer 2019 nipu bhai mcq 32], [BPSC Assistant Programmer 2019 nipu bhai mcq 73]*  
+7. **C কি ধরনের programming language?** *[BPSC Assistant Programmer 2019 nipu bhai mcq 32], [BPSC Assistant Programmer 2019 nipu bhai mcq 73], [nipu bhai mcq clouditorg exam]*  
    (a) Low level language  
    (b) Mid-level language  
    (c) High level  
@@ -3831,7 +3773,7 @@
 
    answer: b — Mid-level language
 
-#### Practice Questions (33)
+#### Practice Questions (31)
 
 1. **Who developed the C programming language?** *[nipu bhai mcq 24], [nipu bhai mcq clouditorg exam]*  
    (a) Bjarne Stroustrup  
@@ -4146,25 +4088,7 @@
    answer: a — #
    explanation: Preprocessor directives begin with # (for example #include and #define).
 
-30. **C is which kind of programming language?** *[nipu bhai mcq clouditorg exam]*  
-   (a) Low level language  
-   (b) Mid-level language  
-   (c) High level  
-   (d) None
-
-   answer: b — Mid-level language
-   explanation: C combines low-level features (pointers, memory access) with high-level features (functions, structures), so it is called a mid-level language.
-
-31. **Which symbol is used to end a statement in C?** *[nipu bhai mcq clouditorg exam]*  
-   (a) :  
-   (b) ;  
-   (c) .  
-   (d) ,
-
-   answer: b — ;
-   explanation: Semicolon (;) is used to terminate statements in C
-
-32. **Which of the following is a correct comment in C?** *[nipu bhai mcq clouditorg exam]*  
+30. **Which of the following is a correct comment in C?** *[nipu bhai mcq clouditorg exam]*  
    (a) // comment  
    (b) # comment  
    (c) \<!-- comment -->  
@@ -4173,7 +4097,7 @@
    answer: a — // comment
    explanation: // is used for single-line comments in C
 
-33. **Which of the following is a high-level computer programming language?** *[nipu bhai mcq clouditorg exam]*  
+31. **Which of the following is a high-level computer programming language?** *[nipu bhai mcq clouditorg exam]*  
    (a) Machine language  
    (b) Assembly language  
    (c) Japan language  

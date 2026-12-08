@@ -1,5 +1,5 @@
 <!-- TOC START -->
-**Table of Contents** — 9 subtopics · 310 questions
+**Table of Contents** — 9 subtopics · 306 questions
 
 - [Sorting Algorithms (78)](#sorting-algorithms-78)
   - [Sorting Algorithms (77)](#sorting-algorithms-77)
@@ -7,15 +7,15 @@
     - [Practice Questions (55)](#practice-questions-55)
   - [Off-topic / Misplaced (Data Compression) (1)](#off-topic--misplaced-data-compression-1)
     - [Previous Year Questions (1)](#previous-year-questions-1)
-- [Graph Algorithms (62)](#graph-algorithms-62)
+- [Graph Algorithms (60)](#graph-algorithms-60)
   - [Previous Year Questions (17)](#previous-year-questions-17)
-  - [Practice Questions (45)](#practice-questions-45)
-- [Complexity & Analysis (43)](#complexity--analysis-43)
+  - [Practice Questions (43)](#practice-questions-43)
+- [Complexity & Analysis (42)](#complexity--analysis-42)
   - [Previous Year Questions (5)](#previous-year-questions-5)
-  - [Practice Questions (38)](#practice-questions-38)
-- [Dynamic Programming & Greedy (43)](#dynamic-programming--greedy-43)
+  - [Practice Questions (37)](#practice-questions-37)
+- [Dynamic Programming & Greedy (42)](#dynamic-programming--greedy-42)
   - [Previous Year Questions (7)](#previous-year-questions-7)
-  - [Practice Questions (36)](#practice-questions-36)
+  - [Practice Questions (35)](#practice-questions-35)
 - [Algorithm Design Paradigms (37)](#algorithm-design-paradigms-37)
   - [Algorithm Design Paradigms (26)](#algorithm-design-paradigms-26)
     - [Previous Year Questions (5)](#previous-year-questions-5-1)
@@ -524,7 +524,7 @@
    c) Huffman Coding  
    d) Red Black Tree
 
-## Graph Algorithms (62)
+## Graph Algorithms (60)
 
 ### Previous Year Questions (17)
 
@@ -590,7 +590,7 @@
    c. Both P and Q  
    d. Neither P nor Q
 
-11. **To implement Dijkstra's shortest path algorithm on unweighted graph is so that it runs in linear time, the data structure to be used is-** *[Combined 6 Bank Assistant Programmer 2021 nipu bhai mcq 163]*  
+11. **To implement Dijkstra's shortest path algorithm on unweighted graph is so that it runs in linear time, the data structure to be used is-** *[Combined 6 Bank Assistant Programmer 2021 nipu bhai mcq 163], [nipu bhai mcq clouditorg exam]*  
    (a) Queue  
    (b) Stack  
    (c) Heap  
@@ -623,7 +623,7 @@
    c) Dijkstra’s algorithm  
    d) Floyd-Warshall algorithm
 
-15. **Suppose you have compiled undirected graph with 4 nodes. What is the maximum number of Minimum Spanning Tree (MST) you can form?** *[Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 163]*  
+15. **Suppose you have compiled undirected graph with 4 nodes. What is the maximum number of Minimum Spanning Tree (MST) you can form?** *[Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 163], [nipu bhai mcq clouditorg exam]*  
    (a) 4  
    (b) 8  
    (c) 16  
@@ -641,7 +641,7 @@
    C) Number of Vertices Adjacent to The Vertex  
    D) Number of edges incident to the vertex of the graph
 
-### Practice Questions (45)
+### Practice Questions (43)
 
 1. **Which traversal method uses a queue?** *[nipu bhai mcq 122]*  
    (a) DFS  
@@ -865,79 +865,67 @@
    (c) Floyd–Warshall algorithm  
    (d) DJP Algorithm
 
-34. **Suppose you have a complete undirected graph with 4 nodes. What is the maximum number of Minimum Spanning Trees (MST) you can form?** *[nipu bhai mcq clouditorg exam]*  
-   (a) 4  
-   (b) 8  
-   (c) 16  
-   (d) 1
-
-35. **Undirected weighted graph: AB=4, AC=1, BC=2, BD=5, CD=8, CE=10, DE=3. The weight of its minimum spanning tree is** *[nipu bhai mcq clouditorg exam]*  
+34. **Undirected weighted graph: AB=4, AC=1, BC=2, BD=5, CD=8, CE=10, DE=3. The weight of its minimum spanning tree is** *[nipu bhai mcq clouditorg exam]*  
    (a) 10  
    (b) 13  
    (c) 12  
    (d) 11
 
-36. **In the same graph (AB=4, AC=1, BC=2, BD=5, CD=8, CE=10, DE=3), the shortest distance from A to E is** *[nipu bhai mcq clouditorg exam]*  
+35. **In the same graph (AB=4, AC=1, BC=2, BD=5, CD=8, CE=10, DE=3), the shortest distance from A to E is** *[nipu bhai mcq clouditorg exam]*  
    (a) 11  
    (b) 10  
    (c) 12  
    (d) 13
 
-37. **Prim's algorithm with a binary heap and adjacency lists runs in** *[nipu bhai mcq clouditorg exam]*  
+36. **Prim's algorithm with a binary heap and adjacency lists runs in** *[nipu bhai mcq clouditorg exam]*  
    (a) O(V³)  
    (b) O(E log V)  
    (c) O(V + E)  
    (d) O(E²)
 
-38. **Kahn's algorithm for topological sorting repeatedly removes vertices with in-degree zero using a** *[nipu bhai mcq clouditorg exam]*  
+37. **Kahn's algorithm for topological sorting repeatedly removes vertices with in-degree zero using a** *[nipu bhai mcq clouditorg exam]*  
    (a) Priority queue by weight  
    (b) Hash table of paths  
    (c) Queue  
    (d) Stack of edges
 
-39. **Dijkstra's algorithm is used to find:** *[nipu bhai mcq clouditorg exam]*  
+38. **Dijkstra's algorithm is used to find:** *[nipu bhai mcq clouditorg exam]*  
    (a) Maximum flow  
    (b) Topological order  
    (c) Minimum spanning tree  
    (d) Single-source shortest paths with non-negative weights
 
-40. **Which is the odd one out?** *[nipu bhai mcq clouditorg exam]*  
+39. **Which is the odd one out?** *[nipu bhai mcq clouditorg exam]*  
    (a) Prim's minimum spanning tree algorithm  
    (b) Kruskal's minimum spanning tree algorithm  
    (c) Floyd-Warshall all-pairs shortest path algorithm  
    (d) Dijkstra's single-source shortest path algorithm
 
-41. **What is the time complexity of depth-first search (DFS) on a graph stored as an adjacency list? (V = number of vertices, E = number of edges)** *[nipu bhai mcq clouditorg exam]*  
+40. **What is the time complexity of depth-first search (DFS) on a graph stored as an adjacency list? (V = number of vertices, E = number of edges)** *[nipu bhai mcq clouditorg exam]*  
    (a) O(V)  
    (b) O(V + E)  
    (c) O(E)  
    (d) O(V × E)
 
-42. **To run Dijkstra's shortest path algorithm on an unweighted graph in linear time, which data structure should be used?** *[nipu bhai mcq clouditorg exam]*  
-   (a) Queue  
-   (b) Stack  
-   (c) Heap  
-   (d) B-tree
-
-43. **Which algorithm is used to find shortest path in weighted graph without negative edges?** *[nipu bhai mcq clouditorg exam]*  
+41. **Which algorithm is used to find shortest path in weighted graph without negative edges?** *[nipu bhai mcq clouditorg exam]*  
    (a) DFS  
    (b) BFS  
    (c) Dijkstra  
    (d) Prim
 
-44. **Dijkstra's shortest path algorithm is NOT guaranteed to work correctly for graphs that contain:** *[nipu bhai mcq clouditorg exam]*  
+42. **Dijkstra's shortest path algorithm is NOT guaranteed to work correctly for graphs that contain:** *[nipu bhai mcq clouditorg exam]*  
    (a) Cycles  
    (b) Directed edges  
    (c) Negative weight edges  
    (d) Self-loops
 
-45. **Which algorithm finds Minimum Spanning Tree?** *[nipu bhai mcq clouditorg exam]*  
+43. **Which algorithm finds Minimum Spanning Tree?** *[nipu bhai mcq clouditorg exam]*  
    (a) Kruskal  
    (b) Dijkstra  
    (c) Bellman-Ford  
    (d) Floyd-Warshall
 
-## Complexity & Analysis (43)
+## Complexity & Analysis (42)
 
 ### Previous Year Questions (5)
 
@@ -971,7 +959,7 @@
    C) Time and space  
    D) Data and space
 
-### Practice Questions (38)
+### Practice Questions (37)
 
 1. **The Complexity of an algorithm depends upon ________** *[nipu bhai mcq 143]*  
    (a) Time only  
@@ -979,7 +967,7 @@
    (c) Both Time and Space  
    (d) None of the mentioned
 
-2. **Which of the following best describes time complexity?** *[nipu bhai mcq 144]*  
+2. **Which of the following best describes time complexity?** *[nipu bhai mcq 144], [nipu bhai mcq clouditorg exam]*  
    (a) The amount of memory an algorithm uses.  
    (b) The number of lines of code in an algorithm.  
    (c) The rate at which the runtime of an algorithm grows as the input size increases.  
@@ -1258,19 +1246,13 @@
    (c) val(j) = Θ(n)  
    (d) val(j) = Θ(n log n)
 
-37. **Which best describes time complexity?** *[nipu bhai mcq clouditorg exam]*  
-   (a) The amount of memory used by an algorithm  
-   (b) The number of steps an algorithm takes as input size increases  
-   (c) The size of the input data  
-   (d) The execution time in seconds
-
-38. **What is the time complexity of the nested for-loop code?** *[nipu bhai mcq clouditorg exam]*  
+37. **What is the time complexity of the nested for-loop code?** *[nipu bhai mcq clouditorg exam]*  
    (a) O(n)  
    (b) O(n log n)  
    (c) O(n²)  
    (d) O(log n)
 
-## Dynamic Programming & Greedy (43)
+## Dynamic Programming & Greedy (42)
 
 ### Previous Year Questions (7)
 
@@ -1316,7 +1298,7 @@
    c. Prim’s Algorithm  
    d. None of these
 
-### Practice Questions (36)
+### Practice Questions (35)
 
 1. **An algorithm which uses the past results and uses them to find the new results is ____** *[nipu bhai mcq 143]*  
    (a) Brute Force  
@@ -1342,7 +1324,7 @@
    (c) Both a and b  
    (d) Backtracking only
 
-5. **Which of the following problems is best solved using Dynamic Programming?** *[nipu bhai mcq 175]*  
+5. **Which of the following problems is best solved using Dynamic Programming?** *[nipu bhai mcq 175], [nipu bhai mcq clouditorg exam]*  
    (a) Binary Search  
    (b) Fibonacci Sequence  
    (c) Kruskal's MST  
@@ -1527,12 +1509,6 @@
    (b) Solve problems using recursion only  
    (c) Solve overlapping subproblems and store results  
    (d) Use greedy choice at every step
-
-36. **Which problem is typically solved using Dynamic Programming?** *[nipu bhai mcq clouditorg exam]*  
-   (a) Binary Search  
-   (b) Merge Sort  
-   (c) Fibonacci Series  
-   (d) Linear Search
 
 ## Algorithm Design Paradigms (37)
 

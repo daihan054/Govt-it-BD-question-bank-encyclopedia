@@ -1,5 +1,5 @@
 <!-- TOC START -->
-**Table of Contents** — 9 subtopics · 310 questions
+**Table of Contents** — 9 subtopics · 306 questions
 
 - [Sorting Algorithms (78)](#sorting-algorithms-78)
   - [Sorting Algorithms (77)](#sorting-algorithms-77)
@@ -7,15 +7,15 @@
     - [Practice Questions (55)](#practice-questions-55)
   - [Off-topic / Misplaced (Data Compression) (1)](#off-topic--misplaced-data-compression-1)
     - [Previous Year Questions (1)](#previous-year-questions-1)
-- [Graph Algorithms (62)](#graph-algorithms-62)
+- [Graph Algorithms (60)](#graph-algorithms-60)
   - [Previous Year Questions (17)](#previous-year-questions-17)
-  - [Practice Questions (45)](#practice-questions-45)
-- [Complexity & Analysis (43)](#complexity--analysis-43)
+  - [Practice Questions (43)](#practice-questions-43)
+- [Complexity & Analysis (42)](#complexity--analysis-42)
   - [Previous Year Questions (5)](#previous-year-questions-5)
-  - [Practice Questions (38)](#practice-questions-38)
-- [Dynamic Programming & Greedy (43)](#dynamic-programming--greedy-43)
+  - [Practice Questions (37)](#practice-questions-37)
+- [Dynamic Programming & Greedy (42)](#dynamic-programming--greedy-42)
   - [Previous Year Questions (7)](#previous-year-questions-7)
-  - [Practice Questions (36)](#practice-questions-36)
+  - [Practice Questions (35)](#practice-questions-35)
 - [Algorithm Design Paradigms (37)](#algorithm-design-paradigms-37)
   - [Algorithm Design Paradigms (26)](#algorithm-design-paradigms-26)
     - [Previous Year Questions (5)](#previous-year-questions-5-1)
@@ -757,7 +757,7 @@
    answer: c — Huffman Coding  
    explanation: Huffman Coding হলো সবচেয়ে জনপ্রিয় Lossless Data Compression টেকনিক যা Greedy algorithm ব্যবহার করে optimal prefix-free binary code তৈরি করে। মূল ধারণা: বেশি ব্যবহৃত character-কে ছোট binary code দাও এবং কম ব্যবহৃতকে লম্বা code দাও — যেমন 'e' অনেক বার থাকলে তাকে '01' দাও, বিরল 'z'কে '10110' দাও। এটি min-heap/priority queue দিয়ে Huffman tree তৈরি করে O(n log n)-এ কাজ করে। JPEG, MP3, ZIP, PDF-এ Huffman coding ব্যবহৃত হয়। Alpha-Beta pruning হলো game tree search-এর pruning technique, Checksum হলো error detection, Red Black Tree হলো self-balancing BST — এগুলো compression নয়।
 
-## Graph Algorithms (62)
+## Graph Algorithms (60)
 
 ### Previous Year Questions (17)
 
@@ -852,7 +852,7 @@
    answer: c — Both P and Q  
    explanation: এটি Graph Theory-র Handshaking Lemma: একটি undirected graph-এ প্রতিটি edge দুটি vertex-এর degree-এ অবদান রাখে, তাই সব vertices-এর degree-এর যোগফল = 2 × (edge সংখ্যা) — সবসময় even (P: Q সত্য)। যেহেতু sum even, তাই odd-degree vertices-এর সংখ্যাও অবশ্যই even হতে হবে (even সংখ্যক odd numbers যোগ করলেই even হয়) — তাই P সত্য। Application: কোনো graph-এ odd-degree vertex-এর সংখ্যা কখনও odd হবে না — এটি যেকোনো graph problem verify করতে ব্যবহৃত হয়।
 
-11. **To implement Dijkstra's shortest path algorithm on unweighted graph is so that it runs in linear time, the data structure to be used is-** *[Combined 6 Bank Assistant Programmer 2021 nipu bhai mcq 163]*  
+11. **To implement Dijkstra's shortest path algorithm on unweighted graph is so that it runs in linear time, the data structure to be used is-** *[Combined 6 Bank Assistant Programmer 2021 nipu bhai mcq 163], [nipu bhai mcq clouditorg exam]*  
    (a) Queue  
    (b) Stack  
    (c) Heap  
@@ -896,7 +896,7 @@
     answer: c — Dijkstra's algorithm  
     explanation: Non-negative weighted graph-এ single-source shortest path বের করার জন্য Dijkstra's algorithm সবচেয়ে দক্ষ — Priority Queue (min-heap) দিয়ে O(E log V) complexity-তে কাজ করে। BFS শুধুমাত্র unweighted graph-এ shortest path দেয় (weighted-এ incorrect result দেবে কারণ সে hop count minimize করে, weight নয়)। DFS কোনোভাবেই shortest path guarantee করে না। Floyd-Warshall সব pair-এর shortest path দেয় O(V³)-তে — দুটি নির্দিষ্ট node-এর জন্য এটি overkill। তাই "two nodes, weighted, non-negative = Dijkstra's"।
 
-15. **Suppose you have compiled undirected graph with 4 nodes. What is the maximum number of Minimum Spanning Tree (MST) you can form?** *[Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 163]*  
+15. **Suppose you have compiled undirected graph with 4 nodes. What is the maximum number of Minimum Spanning Tree (MST) you can form?** *[Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 163], [nipu bhai mcq clouditorg exam]*  
    (a) 4  
    (b) 8  
    (c) 16  
@@ -922,7 +922,7 @@
     answer: D — Number of edges incident to the vertex of the graph  
     explanation: Graph-এ কোনো vertex-এর Degree হলো সেই vertex-এ যতটি edge যুক্ত (incident) আছে তার সংখ্যা। Undirected graph-এ self-loop (নিজের সাথে নিজের edge) থাকলে তা degree-এ 2 যোগ করে। Directed graph-এ in-degree (আসা edge) ও out-degree (যাওয়া edge) আলাদাভাবে গণনা করা হয়। Adjacent vertex মানে যে vertex-এর সাথে edge আছে — option C adjacent vertex সংখ্যা বলছে যা simple graph-এ degree-এর সমান হলেও সংজ্ঞাগতভাবে edge count-ই degree। Handshaking Lemma: সব vertices-এর degree-এর সমষ্টি = 2 × edge সংখ্যা।
 
-### Practice Questions (45)
+### Practice Questions (43)
 
 1. **Which traversal method uses a queue?** *[nipu bhai mcq 122]*  
    (a) DFS  
@@ -1245,16 +1245,7 @@
    answer: d — DJP Algorithm
    explanation: Prim's algorithm was found by Jarník, Prim and Dijkstra, so it is also called the DJP algorithm.
 
-34. **Suppose you have a complete undirected graph with 4 nodes. What is the maximum number of Minimum Spanning Trees (MST) you can form?** *[nipu bhai mcq clouditorg exam]*  
-   (a) 4  
-   (b) 8  
-   (c) 16  
-   (d) 1
-
-   answer: c — 16
-   explanation: K4 has 4^(4-2) = 16 spanning trees, and all of them are MSTs if all edge weights are equal.
-
-35. **Undirected weighted graph: AB=4, AC=1, BC=2, BD=5, CD=8, CE=10, DE=3. The weight of its minimum spanning tree is** *[nipu bhai mcq clouditorg exam]*  
+34. **Undirected weighted graph: AB=4, AC=1, BC=2, BD=5, CD=8, CE=10, DE=3. The weight of its minimum spanning tree is** *[nipu bhai mcq clouditorg exam]*  
    (a) 10  
    (b) 13  
    (c) 12  
@@ -1263,7 +1254,7 @@
    answer: d — 11
    explanation: Kruskal picks AC(1), BC(2), DE(3), BD(5) = 11.
 
-36. **In the same graph (AB=4, AC=1, BC=2, BD=5, CD=8, CE=10, DE=3), the shortest distance from A to E is** *[nipu bhai mcq clouditorg exam]*  
+35. **In the same graph (AB=4, AC=1, BC=2, BD=5, CD=8, CE=10, DE=3), the shortest distance from A to E is** *[nipu bhai mcq clouditorg exam]*  
    (a) 11  
    (b) 10  
    (c) 12  
@@ -1272,7 +1263,7 @@
    answer: a — 11
    explanation: A → C → B → D → E = 1 + 2 + 5 + 3 = 11 (A → C → E also costs 11).
 
-37. **Prim's algorithm with a binary heap and adjacency lists runs in** *[nipu bhai mcq clouditorg exam]*  
+36. **Prim's algorithm with a binary heap and adjacency lists runs in** *[nipu bhai mcq clouditorg exam]*  
    (a) O(V³)  
    (b) O(E log V)  
    (c) O(V + E)  
@@ -1281,7 +1272,7 @@
    answer: b — O(E log V)
    explanation: Each edge may cause a heap decrease-key/insert costing O(log V).
 
-38. **Kahn's algorithm for topological sorting repeatedly removes vertices with in-degree zero using a** *[nipu bhai mcq clouditorg exam]*  
+37. **Kahn's algorithm for topological sorting repeatedly removes vertices with in-degree zero using a** *[nipu bhai mcq clouditorg exam]*  
    (a) Priority queue by weight  
    (b) Hash table of paths  
    (c) Queue  
@@ -1290,7 +1281,7 @@
    answer: c — Queue
    explanation: Vertices with in-degree 0 are processed in queue order, giving O(V + E).
 
-39. **Dijkstra's algorithm is used to find:** *[nipu bhai mcq clouditorg exam]*  
+38. **Dijkstra's algorithm is used to find:** *[nipu bhai mcq clouditorg exam]*  
    (a) Maximum flow  
    (b) Topological order  
    (c) Minimum spanning tree  
@@ -1299,7 +1290,7 @@
    answer: d — Single-source shortest paths with non-negative weights
    explanation: It computes the shortest paths from one source to all other vertices when edge weights are non-negative.
 
-40. **Which is the odd one out?** *[nipu bhai mcq clouditorg exam]*  
+39. **Which is the odd one out?** *[nipu bhai mcq clouditorg exam]*  
    (a) Prim's minimum spanning tree algorithm  
    (b) Kruskal's minimum spanning tree algorithm  
    (c) Floyd-Warshall all-pairs shortest path algorithm  
@@ -1308,7 +1299,7 @@
    answer: c — Floyd-Warshall all-pairs shortest path algorithm
    explanation: Floyd-Warshall uses dynamic programming. Prim's, Kruskal's and Dijkstra's algorithms are all greedy.
 
-41. **What is the time complexity of depth-first search (DFS) on a graph stored as an adjacency list? (V = number of vertices, E = number of edges)** *[nipu bhai mcq clouditorg exam]*  
+40. **What is the time complexity of depth-first search (DFS) on a graph stored as an adjacency list? (V = number of vertices, E = number of edges)** *[nipu bhai mcq clouditorg exam]*  
    (a) O(V)  
    (b) O(V + E)  
    (c) O(E)  
@@ -1317,16 +1308,7 @@
    answer: b — O(V + E)
    explanation: DFS visits every vertex once and examines every edge once (twice for an undirected graph), so the total work is O(V + E).
 
-42. **To run Dijkstra's shortest path algorithm on an unweighted graph in linear time, which data structure should be used?** *[nipu bhai mcq clouditorg exam]*  
-   (a) Queue  
-   (b) Stack  
-   (c) Heap  
-   (d) B-tree
-
-   answer: a — Queue
-   explanation: When every edge has the same weight, breadth-first search with a FIFO queue already processes vertices in order of distance, giving O(V + E). A heap (priority queue) is needed only for weighted graphs.
-
-43. **Which algorithm is used to find shortest path in weighted graph without negative edges?** *[nipu bhai mcq clouditorg exam]*  
+41. **Which algorithm is used to find shortest path in weighted graph without negative edges?** *[nipu bhai mcq clouditorg exam]*  
    (a) DFS  
    (b) BFS  
    (c) Dijkstra  
@@ -1335,7 +1317,7 @@
    answer: c — Dijkstra
    explanation: Dijkstra finds shortest paths when all edge weights are non-negative.
 
-44. **Dijkstra's shortest path algorithm is NOT guaranteed to work correctly for graphs that contain:** *[nipu bhai mcq clouditorg exam]*  
+42. **Dijkstra's shortest path algorithm is NOT guaranteed to work correctly for graphs that contain:** *[nipu bhai mcq clouditorg exam]*  
    (a) Cycles  
    (b) Directed edges  
    (c) Negative weight edges  
@@ -1344,7 +1326,7 @@
    answer: c — Negative weight edges
    explanation: Dijkstra's algorithm assumes that once a node's shortest path is finalized, it cannot be improved. Negative weight edges can violate this assumption, leading to incorrect results.
 
-45. **Which algorithm finds Minimum Spanning Tree?** *[nipu bhai mcq clouditorg exam]*  
+43. **Which algorithm finds Minimum Spanning Tree?** *[nipu bhai mcq clouditorg exam]*  
    (a) Kruskal  
    (b) Dijkstra  
    (c) Bellman-Ford  
@@ -1353,7 +1335,7 @@
    answer: a — Kruskal
    explanation: Kruskal is a classic MST algorithm.
 
-## Complexity & Analysis (43)
+## Complexity & Analysis (42)
 
 ### Previous Year Questions (5)
 
@@ -1402,7 +1384,7 @@
    answer: C — Time and space  
    explanation: Algorithm-এর efficiency দুটি মূল dimension দিয়ে পরিমাপ করা হয়: (১) Time Complexity — algorithm কতটুকু সময় নেয়, input size n-এর function হিসেবে express করা হয় Big-O notation-এ (যেমন O(n log n), O(n²)); (২) Space Complexity — algorithm কতটুকু memory ব্যবহার করে, auxiliary space সহ। এই দুটি প্রায়শই trade-off — বেশি memory ব্যবহার করলে সময় কমানো যায় (Dynamic Programming memoization) অথবা বেশি সময় নিয়ে memory বাঁচানো যায় (in-place algorithms)। "Processor" processing unit, "capacity" storage term — এরা algorithm efficiency measurement term নয়।
 
-### Practice Questions (38)
+### Practice Questions (37)
 
 1. **The Complexity of an algorithm depends upon ________** *[nipu bhai mcq 143]*  
    (a) Time only  
@@ -1413,7 +1395,7 @@
    answer: c — Both Time and Space
    explanation: Complexity is measured both as time (running time) and as space (memory used).
 
-2. **Which of the following best describes time complexity?** *[nipu bhai mcq 144]*  
+2. **Which of the following best describes time complexity?** *[nipu bhai mcq 144], [nipu bhai mcq clouditorg exam]*  
    (a) The amount of memory an algorithm uses.  
    (b) The number of lines of code in an algorithm.  
    (c) The rate at which the runtime of an algorithm grows as the input size increases.  
@@ -1797,16 +1779,7 @@
    answer: c — val(j) = Θ(n)
    explanation: Each iteration halves i and then adds it to j, so j = n/2 + n/4 + n/8 + ... + 1, a geometric series just under n. The loop runs about log n times, but j sums the values of i, so val(j) = Θ(n).
 
-37. **Which best describes time complexity?** *[nipu bhai mcq clouditorg exam]*  
-   (a) The amount of memory used by an algorithm  
-   (b) The number of steps an algorithm takes as input size increases  
-   (c) The size of the input data  
-   (d) The execution time in seconds
-
-   answer: b — The number of steps an algorithm takes as input size increases
-   explanation: Time complexity measures growth of operation count with input size.
-
-38. **What is the time complexity of the nested for-loop code?** *[nipu bhai mcq clouditorg exam]*  
+37. **What is the time complexity of the nested for-loop code?** *[nipu bhai mcq clouditorg exam]*  
    (a) O(n)  
    (b) O(n log n)  
    (c) O(n²)  
@@ -1815,7 +1788,7 @@
    answer: c — O(n²)
    explanation: The two nested loops each run n times, so the time complexity is O(n²).
 
-## Dynamic Programming & Greedy (43)
+## Dynamic Programming & Greedy (42)
 
 ### Previous Year Questions (7)
 
@@ -1881,7 +1854,7 @@
    answer: d — None of these  
    explanation: Dijkstra, Kruskal ও Prim — তিনটিই Greedy Algorithm-এর উদাহরণ, Dynamic Programming নয়। Dijkstra: প্রতিটি step-এ সবচেয়ে কম distance-এর unvisited vertex বেছে নেয় (greedy choice), Kruskal: সবচেয়ে কম weight-এর edge cycle না করলে নেয় (greedy), Prim: current tree-র সাথে সবচেয়ে কম weight-এর edge যোগ করে (greedy)। Dynamic Programming shortest path algorithm: Floyd-Warshall (all-pairs) এবং Bellman-Ford (negative edges handle করে)। মনে রাখুন: "Dijkstra/Kruskal/Prim = Greedy; Floyd-Warshall/Bellman-Ford = DP"।
 
-### Practice Questions (36)
+### Practice Questions (35)
 
 1. **An algorithm which uses the past results and uses them to find the new results is ____** *[nipu bhai mcq 143]*  
    (a) Brute Force  
@@ -1919,7 +1892,7 @@
    answer: c — Both a and b
    explanation: The 0/1 knapsack is solved by dynamic programming and the fractional knapsack by the greedy method.
 
-5. **Which of the following problems is best solved using Dynamic Programming?** *[nipu bhai mcq 175]*  
+5. **Which of the following problems is best solved using Dynamic Programming?** *[nipu bhai mcq 175], [nipu bhai mcq clouditorg exam]*  
    (a) Binary Search  
    (b) Fibonacci Sequence  
    (c) Kruskal's MST  
@@ -2197,15 +2170,6 @@
 
    answer: c — Solve overlapping subproblems and store results
    explanation: DP stores solved overlapping subproblems to avoid recomputation.
-
-36. **Which problem is typically solved using Dynamic Programming?** *[nipu bhai mcq clouditorg exam]*  
-   (a) Binary Search  
-   (b) Merge Sort  
-   (c) Fibonacci Series  
-   (d) Linear Search
-
-   answer: c — Fibonacci Series
-   explanation: Fibonacci has overlapping subproblems, making DP effective.
 
 ## Algorithm Design Paradigms (37)
 

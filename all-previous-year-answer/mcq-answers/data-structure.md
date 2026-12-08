@@ -1,12 +1,12 @@
 <!-- TOC START -->
-**Table of Contents** — 8 subtopics · 401 questions
+**Table of Contents** — 8 subtopics · 396 questions
 
-- [Tree & Binary Search Tree (113)](#tree--binary-search-tree-113)
+- [Tree & Binary Search Tree (111)](#tree--binary-search-tree-111)
   - [Previous Year Questions (27)](#previous-year-questions-27)
-  - [Practice Questions (86)](#practice-questions-86)
-- [Stack & Queue (103)](#stack--queue-103)
+  - [Practice Questions (84)](#practice-questions-84)
+- [Stack & Queue (100)](#stack--queue-100)
   - [Previous Year Questions (40)](#previous-year-questions-40)
-  - [Practice Questions (63)](#practice-questions-63)
+  - [Practice Questions (60)](#practice-questions-60)
 - [Data Structure Basics (57)](#data-structure-basics-57)
   - [Core Data Structure Concepts (56)](#core-data-structure-concepts-56)
     - [Previous Year Questions (27)](#previous-year-questions-27-1)
@@ -34,7 +34,7 @@
 
 ---
 
-## Tree & Binary Search Tree (113)
+## Tree & Binary Search Tree (111)
 
 ### Previous Year Questions (27)
 
@@ -274,7 +274,7 @@
    answer: D — In order sequence gives decreasing order of elements  
    explanation: In-order traversal of a BST gives increasing order, not decreasing, so this statement is false.
 
-### Practice Questions (86)
+### Practice Questions (84)
 
 1. **Which of the following is not an advantage of trees?** *[nipu bhai mcq 111]*  
    (a) Hierarchical structure  
@@ -516,7 +516,7 @@
    answer: a — debfgca
    explanation: Preorder starts with a (root); inorder splits it into dbe (left) and fcg (right). Building the tree gives postorder d e b f g c a.
 
-27. **How many distinct BSTS can be constructed with 3 distinct keys?** *[nipu bhai mcq 128]*  
+27. **How many distinct BSTS can be constructed with 3 distinct keys?** *[nipu bhai mcq 128], [nipu bhai mcq clouditorg exam]*  
    (a) 4  
    (b) 5  
    (c) 6  
@@ -750,16 +750,7 @@
    answer: c — $\frac{(n-1)}{2}$
    explanation: With order n meaning at most n children, a non-root node has at least ⌈n/2⌉ children and so about (n − 1)/2 keys.
 
-53. **A tree with n nodes has how many edges?** *[nipu bhai mcq clouditorg exam]*  
-   (a) n  
-   (b) n - 1  
-   (c) n + 1  
-   (d) 2n
-
-   answer: b — n - 1
-   explanation: Every node except the root has exactly one parent edge.
-
-54. **A node that has no child is called a** *[nipu bhai mcq clouditorg exam]*  
+53. **A node that has no child is called a** *[nipu bhai mcq clouditorg exam]*  
    (a) leaf  
    (b) root  
    (c) parent  
@@ -768,7 +759,7 @@
    answer: a — leaf
    explanation: Leaf nodes are at the bottom.
 
-55. **Inorder traversal of a Binary Search Tree gives** *[nipu bhai mcq clouditorg exam]*  
+54. **Inorder traversal of a Binary Search Tree gives** *[nipu bhai mcq clouditorg exam]*  
    (a) descending order  
    (b) random order  
    (c) level order  
@@ -777,7 +768,7 @@
    answer: d — ascending sorted order
    explanation: Left, Root, Right gives sorted output.
 
-56. **In a BST, the left subtree of a node contains** *[nipu bhai mcq clouditorg exam]*  
+55. **In a BST, the left subtree of a node contains** *[nipu bhai mcq clouditorg exam]*  
    (a) values larger than the node  
    (b) only equal values  
    (c) values smaller than the node  
@@ -786,7 +777,7 @@
    answer: c — values smaller than the node
    explanation: Left is smaller, right is larger.
 
-57. **Worst-case search time in a skewed BST is** *[nipu bhai mcq clouditorg exam]*  
+56. **Worst-case search time in a skewed BST is** *[nipu bhai mcq clouditorg exam]*  
    (a) O(1)  
    (b) O(n)  
    (c) O(log n)  
@@ -795,7 +786,7 @@
    answer: b — O(n)
    explanation: A skewed tree is like a linked list.
 
-58. **What is the minimum possible height of a binary tree with 31 nodes (height of a single node = 0)?** *[nipu bhai mcq clouditorg exam]*  
+57. **What is the minimum possible height of a binary tree with 31 nodes (height of a single node = 0)?** *[nipu bhai mcq clouditorg exam]*  
    (a) 15  
    (b) 3  
    (c) 5  
@@ -804,7 +795,7 @@
    answer: d — 4
    explanation: A complete tree holds up to 2^(h+1) - 1 nodes, so h = 4 gives exactly 31.
 
-59. **A binary tree has preorder 1 2 4 5 3 6 and inorder 4 2 5 1 6 3. Its postorder traversal is** *[nipu bhai mcq clouditorg exam]*  
+58. **A binary tree has preorder 1 2 4 5 3 6 and inorder 4 2 5 1 6 3. Its postorder traversal is** *[nipu bhai mcq clouditorg exam]*  
    (a) 4 5 2 6 3 1  
    (b) 4 5 2 3 6 1  
    (c) 5 4 2 6 3 1  
@@ -813,7 +804,7 @@
    answer: a — 4 5 2 6 3 1
    explanation: Root 1; left subtree (2,4,5), right subtree (3,6). Postorder: 4 5 2, then 6 3, then 1.
 
-60. **Keys 8, 3, 10, 1, 6, 14, 4, 7, 13 are inserted into an empty BST. What is the inorder successor of 6?** *[nipu bhai mcq clouditorg exam]*  
+59. **Keys 8, 3, 10, 1, 6, 14, 4, 7, 13 are inserted into an empty BST. What is the inorder successor of 6?** *[nipu bhai mcq clouditorg exam]*  
    (a) 4  
    (b) 10  
    (c) 8  
@@ -822,7 +813,7 @@
    answer: d — 7
    explanation: The inorder sequence is 1 3 4 6 7 8 10 13 14; the successor of 6 is 7.
 
-61. **For the BST built from 8, 3, 10, 1, 6, 14, 4, 7, 13, what is its height (the maximum number of edges from the root to a leaf)?** *[nipu bhai mcq clouditorg exam]*  
+60. **For the BST built from 8, 3, 10, 1, 6, 14, 4, 7, 13, what is its height (the maximum number of edges from the root to a leaf)?** *[nipu bhai mcq clouditorg exam]*  
    (a) 3  
    (b) 2  
    (c) 5  
@@ -831,7 +822,7 @@
    answer: a — 3
    explanation: The longest path is 8 → 3 → 6 → 4 (3 edges).
 
-62. **In the BST built from 8, 3, 10, 1, 6, 14, 4, 7, 13, node 3 is deleted and replaced by its inorder successor. The new left child of the root is** *[nipu bhai mcq clouditorg exam]*  
+61. **In the BST built from 8, 3, 10, 1, 6, 14, 4, 7, 13, node 3 is deleted and replaced by its inorder successor. The new left child of the root is** *[nipu bhai mcq clouditorg exam]*  
    (a) 1  
    (b) 6  
    (c) 4  
@@ -840,7 +831,7 @@
    answer: c — 4
    explanation: The inorder successor of 3 is the smallest key in its right subtree, which is 4.
 
-63. **Keys 10, 20, 30 are inserted into an empty AVL tree. Which rotation restores balance?** *[nipu bhai mcq clouditorg exam]*  
+62. **Keys 10, 20, 30 are inserted into an empty AVL tree. Which rotation restores balance?** *[nipu bhai mcq clouditorg exam]*  
    (a) Left-right double rotation  
    (b) Right-left double rotation  
    (c) Single left rotation (RR case)  
@@ -849,7 +840,7 @@
    answer: c — Single left rotation (RR case)
    explanation: Inserting increasing keys makes a right-heavy chain; a single left rotation makes 20 the root.
 
-64. **Keys 30, 10, 20 are inserted into an empty AVL tree. Which rotation restores balance?** *[nipu bhai mcq clouditorg exam]*  
+63. **Keys 30, 10, 20 are inserted into an empty AVL tree. Which rotation restores balance?** *[nipu bhai mcq clouditorg exam]*  
    (a) No rotation needed  
    (b) Single right rotation  
    (c) Left-right double rotation  
@@ -858,7 +849,7 @@
    answer: c — Left-right double rotation
    explanation: 20 is inserted as the right child of 10, which is the left child of 30: an LR case.
 
-65. **The minimum number of nodes in an AVL tree of height 6 (single node has height 0) is** *[nipu bhai mcq clouditorg exam]*  
+64. **The minimum number of nodes in an AVL tree of height 6 (single node has height 0) is** *[nipu bhai mcq clouditorg exam]*  
    (a) 32  
    (b) 20  
    (c) 33  
@@ -867,7 +858,7 @@
    answer: c — 33
    explanation: N(h) = N(h-1) + N(h-2) + 1: 1, 2, 4, 7, 12, 20, 33.
 
-66. **In a B-tree of order 5, the minimum number of keys in a non-root node is** *[nipu bhai mcq clouditorg exam]*  
+65. **In a B-tree of order 5, the minimum number of keys in a non-root node is** *[nipu bhai mcq clouditorg exam]*  
    (a) 1  
    (b) 4  
    (c) 2  
@@ -876,7 +867,7 @@
    answer: c — 2
    explanation: A non-root node has at least ceil(5/2) = 3 children, hence at least 2 keys.
 
-67. **A recursive inorder traversal of a completely skewed BST with n nodes uses how much call-stack space?** *[nipu bhai mcq clouditorg exam]*  
+66. **A recursive inorder traversal of a completely skewed BST with n nodes uses how much call-stack space?** *[nipu bhai mcq clouditorg exam]*  
    (a) O(log n)  
    (b) O(1)  
    (c) O(n²)  
@@ -885,7 +876,7 @@
    answer: d — O(n)
    explanation: Recursion depth equals the height of the tree, which is n for a skewed tree.
 
-68. **A binary search tree is generated by inserting in order the integers 45, 20, 60, 10, 30, 55, 80, 5, 15, 25, 35, 70. The number of nodes in the left subtree and right subtree of the root respectively is** *[nipu bhai mcq clouditorg exam]*  
+67. **A binary search tree is generated by inserting in order the integers 45, 20, 60, 10, 30, 55, 80, 5, 15, 25, 35, 70. The number of nodes in the left subtree and right subtree of the root respectively is** *[nipu bhai mcq clouditorg exam]*  
    (a) (6, 5)  
    (b) (7, 4)  
    (c) (8, 3)  
@@ -894,7 +885,7 @@
    answer: b — (7, 4)
    explanation: Keys less than 45 form the left subtree (7 nodes: 20,10,30,5,15,25,35) and the others form the right subtree (4 nodes: 60,55,80,70).
 
-69. **The following numbers are inserted into an empty binary search tree in the given order: 15, 4, 6, 9, 12, 30, 22, 40. What is the height of the tree (the maximum distance of a leaf node from the root)?** *[nipu bhai mcq clouditorg exam]*  
+68. **The following numbers are inserted into an empty binary search tree in the given order: 15, 4, 6, 9, 12, 30, 22, 40. What is the height of the tree (the maximum distance of a leaf node from the root)?** *[nipu bhai mcq clouditorg exam]*  
    (a) 4  
    (b) 3  
    (c) 5  
@@ -903,7 +894,7 @@
    answer: a — 4
    explanation: The longest path is 15 → 4 → 6 → 9 → 12, which has 4 edges.
 
-70. **A complete 4-ary tree is one in which every node has 0 or 4 children. If it has 6 internal nodes, the number of leaves is** *[nipu bhai mcq clouditorg exam]*  
+69. **A complete 4-ary tree is one in which every node has 0 or 4 children. If it has 6 internal nodes, the number of leaves is** *[nipu bhai mcq clouditorg exam]*  
    (a) 19  
    (b) 18  
    (c) 23  
@@ -912,7 +903,7 @@
    answer: a — 19
    explanation: Leaves = (n-1) x i + 1 = 3 x 6 + 1 = 19.
 
-71. **A binary tree in which every non-leaf node has non-empty left and right subtrees is called a strictly binary tree. Such a tree with 12 leaf nodes has exactly** *[nipu bhai mcq clouditorg exam]*  
+70. **A binary tree in which every non-leaf node has non-empty left and right subtrees is called a strictly binary tree. Such a tree with 12 leaf nodes has exactly** *[nipu bhai mcq clouditorg exam]*  
    (a) 23 nodes  
    (b) 24 nodes  
    (c) 22 nodes  
@@ -921,7 +912,7 @@
    answer: a — 23 nodes
    explanation: A strictly binary tree with n leaves has 2n - 1 nodes = 23.
 
-72. **A binary tree T has 15 leaf nodes. The number of nodes of degree 2 in T is** *[nipu bhai mcq clouditorg exam]*  
+71. **A binary tree T has 15 leaf nodes. The number of nodes of degree 2 in T is** *[nipu bhai mcq clouditorg exam]*  
    (a) 15  
    (b) 16  
    (c) 14  
@@ -930,7 +921,7 @@
    answer: c — 14
    explanation: In a binary tree, the number of degree-2 nodes is always one less than the number of leaves: 15 - 1 = 14.
 
-73. **The number of possible binary search trees with 4 nodes is** *[nipu bhai mcq clouditorg exam]*  
+72. **The number of possible binary search trees with 4 nodes is** *[nipu bhai mcq clouditorg exam]*  
    (a) 24  
    (b) 16  
    (c) 10  
@@ -939,7 +930,7 @@
    answer: d — 14
    explanation: The count is the Catalan number C4 = C(8,4)/5 = 14.
 
-74. **What is the minimum height of a binary search tree with 16 nodes? (Height is counted in edges, with the root at height 0.)** *[nipu bhai mcq clouditorg exam]*  
+73. **What is the minimum height of a binary search tree with 16 nodes? (Height is counted in edges, with the root at height 0.)** *[nipu bhai mcq clouditorg exam]*  
    (a) 16  
    (b) 4  
    (c) 3  
@@ -948,7 +939,7 @@
    answer: b — 4
    explanation: Levels 0 to 3 can hold at most 1 + 2 + 4 + 8 = 15 nodes, so the 16th node needs level 4. The minimum height is floor(log2 16) = 4.
 
-75. **A binary tree is stored in an array with 1-based indexing. Where is the right child of the node at position 10?** *[nipu bhai mcq clouditorg exam]*  
+74. **A binary tree is stored in an array with 1-based indexing. Where is the right child of the node at position 10?** *[nipu bhai mcq clouditorg exam]*  
    (a) 9  
    (b) 21  
    (c) 11  
@@ -957,7 +948,7 @@
    answer: b — 21
    explanation: With 1-based indexing, the right child of node i is at 2i + 1 = 21. The left child is at 2i = 20 and the parent is at floor(i/2) = 5.
 
-76. **Searching a binary search tree takes O(log n) time in the best case. What is the worst case?** *[nipu bhai mcq clouditorg exam]*  
+75. **Searching a binary search tree takes O(log n) time in the best case. What is the worst case?** *[nipu bhai mcq clouditorg exam]*  
    (a) O(1)  
    (b) O(n log n)  
    (c) O(n)  
@@ -966,7 +957,7 @@
    answer: c — O(n)
    explanation: If keys are inserted in sorted order, the tree becomes skewed like a linked list with height n - 1, so a search may have to visit all n nodes.
 
-77. **A binary tree is stored in an array X with 1-based indexing: the root is at X[1], and for a node at X[i] the left child is at X[2i] and the right child at X[2i + 1]. To be able to store any binary tree with n vertices, the minimum size of X must be** *[nipu bhai mcq clouditorg exam]*  
+76. **A binary tree is stored in an array X with 1-based indexing: the root is at X[1], and for a node at X[i] the left child is at X[2i] and the right child at X[2i + 1]. To be able to store any binary tree with n vertices, the minimum size of X must be** *[nipu bhai mcq clouditorg exam]*  
    (a) log2 n  
    (b) n  
    (c) 2n + 1  
@@ -975,7 +966,7 @@
    answer: d — 2^n - 1
    explanation: The worst case is a skewed tree where every node has only a right child. The nodes then sit at indices 1, 3, 7, 15, ..., so the n-th node lands at index 2^n - 1.
 
-78. **How many different binary trees can be formed with 3 unlabelled nodes?** *[nipu bhai mcq clouditorg exam]*  
+77. **How many different binary trees can be formed with 3 unlabelled nodes?** *[nipu bhai mcq clouditorg exam]*  
    (a) 1  
    (b) 5  
    (c) 4  
@@ -984,16 +975,7 @@
    answer: b — 5
    explanation: The number of binary tree shapes with n nodes is the Catalan number C(n) = (2n)! / ((n+1)! n!). For n = 3 this is 720 / (24 × 6) = 5.
 
-79. **How many distinct Binary Search Trees can be created with 3 distinct keys?** *[nipu bhai mcq clouditorg exam]*  
-   (a) 3  
-   (b) 4  
-   (c) 5  
-   (d) 6
-
-   answer: c — 5
-   explanation: The number of distinct BSTs is given by the Catalan number (2n)! / ((n+1)!n!). For n=3, it is 6! / (4! \* 3!) = 720 / 144 = 5.
-
-80. **What is the height of a perfectly balanced binary tree with 15 nodes?** *[nipu bhai mcq clouditorg exam]*  
+78. **What is the height of a perfectly balanced binary tree with 15 nodes?** *[nipu bhai mcq clouditorg exam]*  
    (a) 3  
    (b) 4  
    (c) 5  
@@ -1002,7 +984,7 @@
    answer: a — 3
    explanation: 15 = 2^4 - 1, so height is 3 if root starts at level 0.
 
-81. **What is the total number of NULL pointers in a standard Binary Tree containing N nodes?** *[nipu bhai mcq clouditorg exam]*  
+79. **What is the total number of NULL pointers in a standard Binary Tree containing N nodes?** *[nipu bhai mcq clouditorg exam]*  
    (a) N  
    (b) N - 1  
    (c) N + 1  
@@ -1011,7 +993,7 @@
    answer: c — N + 1
    explanation: Every node has 2 pointers, meaning 2N total pointers. Since N-1 pointers are used to connect the N nodes, the remaining NULL pointers are 2N - (N - 1) = N + 1.
 
-82. **Which traversal uses a queue internally?** *[nipu bhai mcq clouditorg exam]*  
+80. **Which traversal uses a queue internally?** *[nipu bhai mcq clouditorg exam]*  
    (a) DFS  
    (b) Inorder  
    (c) Level Order  
@@ -1020,7 +1002,7 @@
    answer: c — Level Order
    explanation: Level order traversal processes nodes level by level using a queue.
 
-83. **If the pre-order traversal sequence of a Binary Search Tree is given, what other traversal sequence can be deduced automatically?** *[nipu bhai mcq clouditorg exam]*  
+81. **If the pre-order traversal sequence of a Binary Search Tree is given, what other traversal sequence can be deduced automatically?** *[nipu bhai mcq clouditorg exam]*  
    (a) Post-order  
    (b) In-order  
    (c) Level-order  
@@ -1029,7 +1011,7 @@
    answer: b — In-order
    explanation: The in-order traversal of any Binary Search Tree is always a sorted (ascending) sequence of its elements. Therefore, sorting the pre-order elements automatically gives the in-order traversal.
 
-84. **Which data structure is commonly used for autocomplete?** *[nipu bhai mcq clouditorg exam]*  
+82. **Which data structure is commonly used for autocomplete?** *[nipu bhai mcq clouditorg exam]*  
    (a) Trie  
    (b) Heap  
    (c) Stack  
@@ -1038,7 +1020,7 @@
    answer: a — Trie
    explanation: Trie stores prefixes efficiently.
 
-85. **In an AVL tree, what are the permitted values for the balance factor of any node?** *[nipu bhai mcq clouditorg exam]*  
+83. **In an AVL tree, what are the permitted values for the balance factor of any node?** *[nipu bhai mcq clouditorg exam]*  
    (a) 0, 1  
    (b) -1, 0, 1  
    (c) -2, -1, 0, 1, 2  
@@ -1047,7 +1029,7 @@
    answer: b — -1, 0, 1
    explanation: The balance factor is the height of the left subtree minus the height of the right subtree. In an AVL tree, this difference must be strictly -1, 0, or 1 to remain balanced.
 
-86. **Are all Full Binary Trees also Complete Binary Trees?** *[nipu bhai mcq clouditorg exam]*  
+84. **Are all Full Binary Trees also Complete Binary Trees?** *[nipu bhai mcq clouditorg exam]*  
    (a) Yes, always  
    (b) No, a full binary tree is not necessarily complete  
    (c) Only if all leaf nodes are at the same level  
@@ -1056,7 +1038,7 @@
    answer: b — No, a full binary tree is not necessarily complete
    explanation: A Full Binary Tree has nodes with either 0 or 2 children. A Complete Binary Tree requires all levels to be fully filled except possibly the last, which must be filled left to right. They are distinct structural concepts.
 
-## Stack & Queue (103)
+## Stack & Queue (100)
 
 ### Previous Year Questions (40)
 
@@ -1087,7 +1069,7 @@
    answer: a — Stack
    explanation: A stack matches each closing bracket with the latest unmatched opening bracket.
 
-4. **Which data structure is generally used for implementing recursion?** *[Officer (IT) 2026 nipu bhai mcq 122]*  
+4. **Which data structure is generally used for implementing recursion?** *[Officer (IT) 2026 nipu bhai mcq 122], [nipu bhai mcq clouditorg exam]*  
    (a) Stack  
    (b) Queue  
    (c) List  
@@ -1427,7 +1409,7 @@
 
    answer: c — push, pop
 
-### Practice Questions (63)
+### Practice Questions (60)
 
 1. **Consider the implementation of the stack using partially filled array. What goes wrong, if we try to store the top of the stack at location [0] and the bottom of the stack at the last position of the array:** *[nipu bhai mcq 106]*  
    (a) Both push and pop would require non-linear time  
@@ -1465,7 +1447,7 @@
    answer: b — stack
    explanation: Push each opening bracket and pop it when the matching closing bracket comes; the stack must be empty at the end.
 
-5. **Which of the following is essential for converting an infix expression to the postfix form efficiently?** *[nipu bhai mcq 106]*  
+5. **Which of the following is essential for converting an infix expression to the postfix form efficiently?** *[nipu bhai mcq 106], [nipu bhai mcq clouditorg exam]*  
    (a) An operator stack  
    (b) An operand stack  
    (c) An operator stack and an operand stack  
@@ -1474,7 +1456,7 @@
    answer: a — An operator stack
    explanation: The infix-to-postfix algorithm keeps operators on a stack until operators of lower precedence or a ")" come; operands go straight to the output.
 
-6. **The postfix expression for the infix expression A + B \* (C+D)/F+D\*E is** *[nipu bhai mcq 106]*  
+6. **The postfix expression for the infix expression A + B \* (C+D)/F+D\*E is** *[nipu bhai mcq 106], [nipu bhai mcq clouditorg exam]*  
    (a) AB + CD + \*F/D + E\*  
    (b) ABCD + \*F/+DE\*+  
    (c) A \*B+ CD/F \*DE++  
@@ -1945,25 +1927,7 @@
    answer: c — abc\*+def^^-
    explanation: ^ is right-associative, so d ^ e ^ f = d ^ (e ^ f), giving def^^. b \* c gives bc\*. + and - are left-associative, so the expression is (a + b\*c) - (d^e^f), which gives abc\*+ followed by def^^-.
 
-57. **What is the postfix form of A + B \* (C + D) / F + D \* E?** *[nipu bhai mcq clouditorg exam]*  
-   (a) AB+CD+\*F/D+E\*  
-   (b) ABCD+\*F/+DE\*+  
-   (c) A\*B+CD/F\*DE++  
-   (d) A+\*BCD/F\*DE++
-
-   answer: b — ABCD+\*F/+DE\*+
-   explanation: B \* (C + D) gives BCD+\*, and dividing by F gives BCD+\*F/. Adding A gives ABCD+\*F/+. Adding D \* E (DE\*) last gives ABCD+\*F/+DE\*+.
-
-58. **Which of the following is essential for converting an infix expression to postfix form efficiently?** *[nipu bhai mcq clouditorg exam]*  
-   (a) An operator stack  
-   (b) An operand stack  
-   (c) Both an operator stack and an operand stack  
-   (d) A parse tree
-
-   answer: a — An operator stack
-   explanation: During conversion, operands go straight to the output. Only operators and parentheses have to wait, and they wait on a stack. An operand stack is needed to evaluate a postfix expression, not to produce one.
-
-59. **In a circular queue of size 'n', which condition indicates that the queue is full? (Assume 'front' and 'rear' are initialized to 0)** *[nipu bhai mcq clouditorg exam]*  
+57. **In a circular queue of size 'n', which condition indicates that the queue is full? (Assume 'front' and 'rear' are initialized to 0)** *[nipu bhai mcq clouditorg exam]*  
    (a) front == rear  
    (b) (rear + 1) % n == front  
    (c) rear == n - 1  
@@ -1972,16 +1936,7 @@
    answer: b — (rear + 1) % n == front
    explanation: In a standard circular queue implementation using arrays, the queue is full when the next position of 'rear' equals 'front', which is (rear + 1) % n == front.
 
-60. **Which data structure is best for implementing recursion?** *[nipu bhai mcq clouditorg exam]*  
-   (a) Queue  
-   (b) Stack  
-   (c) Heap  
-   (d) Linked List
-
-   answer: b — Stack
-   explanation: Recursion uses the call stack internally.
-
-61. **Which data structure allows insertion/deletion at both ends?** *[nipu bhai mcq clouditorg exam]*  
+58. **Which data structure allows insertion/deletion at both ends?** *[nipu bhai mcq clouditorg exam]*  
    (a) Stack  
    (b) Deque  
    (c) Heap  
@@ -1990,7 +1945,7 @@
    answer: b — Deque
    explanation: Deque supports operations at front and rear.
 
-62. **What is the result of evaluating the postfix expression: 5 3 + 8 2 / - ?** *[nipu bhai mcq clouditorg exam]*  
+59. **What is the result of evaluating the postfix expression: 5 3 + 8 2 / - ?** *[nipu bhai mcq clouditorg exam]*  
    (a) 4  
    (b) 6  
    (c) 8  
@@ -1999,7 +1954,7 @@
    answer: a — 4
    explanation: Using a stack: Push 5, Push 3, Pop both and add (5+3=8), Push 8. Push 8, Push 2, Pop both and divide (8/2=4), Push 4. Pop 4 and 8, subtract (8-4=4). Result is 4.
 
-63. **If you implement a Queue using two Stacks, what is the amortized time complexity of the enqueue operation? (Assuming enqueue pushes directly to Stack 1)** *[nipu bhai mcq clouditorg exam]*  
+60. **If you implement a Queue using two Stacks, what is the amortized time complexity of the enqueue operation? (Assuming enqueue pushes directly to Stack 1)** *[nipu bhai mcq clouditorg exam]*  
    (a) O(1)  
    (b) O(n)  
    (c) O(log n)  
@@ -3285,7 +3240,7 @@
    answer: c — Twice the number of edges
    explanation: Each edge adds 1 to the degree of both its ends, so the degrees add up to 2 × edges.
 
-5. **A tree with n vertices contains how many edges?** *[nipu bhai mcq 121]*  
+5. **A tree with n vertices contains how many edges?** *[nipu bhai mcq 121], [nipu bhai mcq clouditorg exam]*  
    (a) n  
    (b) n+1  
    (c) n−1  
