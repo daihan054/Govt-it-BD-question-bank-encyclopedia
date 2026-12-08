@@ -15,3 +15,6 @@ scripts/resume-logs/
 # mcq-exam app: its exams, results, configs and scripts must be tracked
 !mcq-exam/**/*.json
 !mcq-exam/**/*.py
+
+# personal study copy of clouditbd.org's own exam content - not ours to republish
+clouditbd-extract/
