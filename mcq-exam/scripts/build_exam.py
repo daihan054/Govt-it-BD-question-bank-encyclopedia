@@ -40,7 +40,7 @@ def parse_file(path):
             flush(); cur = None
             sub = re.sub(r"\s*\(\d+\)$", "", l[3:].strip())
             continue
-        if not fence and l.startswith("### "):
+        if not fence and (l.startswith("### ") or l.startswith("#### ")):
             flush(); cur = None
             continue
         m = None if fence else START.match(l)

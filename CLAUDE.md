@@ -344,6 +344,29 @@ The book printed these with the post missing, garbled or ambiguous, so they were
 
 ---
 
+# RULE 1e — Previous year vs practice split inside every MCQ subtopic
+
+In `all-previous-year-question/mcq/*.md` and `all-previous-year-answer/mcq-answers/*.md`, the questions of every leaf section (a `### Theory`, or a `## Subtopic` that has no theories) are split into two groups, classified by **RULE 1c**:
+
+```
+## Subtopic (N)
+### Theory (M)
+#### Previous Year Questions (k)
+1. ...
+#### Practice Questions (j)
+1. ...
+```
+
+A subtopic with no theories uses `### Previous Year Questions (k)` / `### Practice Questions (j)` directly. Rules:
+
+- Previous Year Questions always come first; an empty group is left out.
+- Numbering restarts at 1 inside each group; the relative order of questions is kept.
+- Both group headings are in the TOC, nested under their subtopic/theory, with their counts.
+- The same heading text repeats in a file, so anchors use GitHub's duplicate suffixes (`#previous-year-questions-5`, `#previous-year-questions-5-1`, ...), counted over every heading in document order.
+- The RULE 1 reference implementation does not know about these headings — **after adding or moving questions, run `python3 mcq-exam/scripts/split_previous_year_and_practice.py all-previous-year-question/mcq all-previous-year-answer/mcq-answers`** instead. It is idempotent: it drops the old group headings, re-classifies, re-sorts sections by count, rebuilds the TOC and renumbers.
+
+---
+
 # RULE 2 — Commits
 
 - Commit body must say **`Committed by Daihan`**.
