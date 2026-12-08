@@ -1,58 +1,32 @@
 <!-- TOC START -->
-**Table of Contents** — 9 subtopics · 384 questions
+**Table of Contents** — 9 subtopics · 364 questions
 
-- [বাংলা ব্যাকরণ (199)](#বাংলা-ব্যাকরণ-199)
-  - [শব্দ গঠন, শ্রেণি ও উৎস (Word Formation, Classification & Origin) (42)](#শব্দ-গঠন-শ্রেণি-ও-উৎস-word-formation-classification--origin-42)
-    - [Previous Year Questions (41)](#previous-year-questions-41)
-    - [Practice Questions (1)](#practice-questions-1)
-  - [শব্দার্থ, সমার্থক ও বিপরীত শব্দ (Word Meaning, Synonyms & Antonyms) (36)](#শব্দার্থ-সমার্থক-ও-বিপরীত-শব্দ-word-meaning-synonyms--antonyms-36)
-    - [Previous Year Questions (32)](#previous-year-questions-32)
-    - [Practice Questions (4)](#practice-questions-4)
+- [বাংলা ব্যাকরণ (194)](#বাংলা-ব্যাকরণ-194)
+  - [শব্দ গঠন, শ্রেণি ও উৎস (Word Formation, Classification & Origin) (41)](#শব্দ-গঠন-শ্রেণি-ও-উৎস-word-formation-classification--origin-41)
+  - [শব্দার্থ, সমার্থক ও বিপরীত শব্দ (Word Meaning, Synonyms & Antonyms) (32)](#শব্দার্থ-সমার্থক-ও-বিপরীত-শব্দ-word-meaning-synonyms--antonyms-32)
   - [ধ্বনিতত্ত্ব ও ভাষার মৌলিক উপাদান (Phonetics & Language Fundamentals) (26)](#ধ্বনিতত্ত্ব-ও-ভাষার-মৌলিক-উপাদান-phonetics--language-fundamentals-26)
-    - [Previous Year Questions (26)](#previous-year-questions-26)
   - [বাক্য ও বাক্যতত্ত্ব (Sentence Structure & Syntax) (18)](#বাক্য-ও-বাক্যতত্ত্ব-sentence-structure--syntax-18)
-    - [Previous Year Questions (18)](#previous-year-questions-18)
   - [বানান ও শুদ্ধিকরণ (17)](#বানান-ও-শুদ্ধিকরণ-17)
-    - [Previous Year Questions (17)](#previous-year-questions-17)
   - [সমাস (17)](#সমাস-17)
-    - [Previous Year Questions (17)](#previous-year-questions-17-1)
   - [Off-topic / Misplaced (17)](#off-topic--misplaced-17)
-    - [Previous Year Questions (17)](#previous-year-questions-17-2)
   - [সন্ধি ও বিচ্ছেদ (14)](#সন্ধি-ও-বিচ্ছেদ-14)
-    - [Previous Year Questions (14)](#previous-year-questions-14)
   - [কারক ও বিভক্তি (12)](#কারক-ও-বিভক্তি-12)
-    - [Previous Year Questions (12)](#previous-year-questions-12)
-- [বাংলা সাহিত্য (140)](#বাংলা-সাহিত্য-140)
-  - [Previous Year Questions (131)](#previous-year-questions-131)
-  - [Practice Questions (9)](#practice-questions-9)
-- [বাগধারা ও প্রবাদ (21)](#বাগধারা-ও-প্রবাদ-21)
-  - [Previous Year Questions (19)](#previous-year-questions-19)
-  - [Practice Questions (2)](#practice-questions-2)
+- [বাংলা সাহিত্য (131)](#বাংলা-সাহিত্য-131)
+- [বাগধারা ও প্রবাদ (19)](#বাগধারা-ও-প্রবাদ-19)
 - [এক কথায় প্রকাশ (6)](#এক-কথায়-প্রকাশ-6)
-  - [Previous Year Questions (6)](#previous-year-questions-6)
-- [সন্ধি ও বিচ্ছেদ (5)](#সন্ধি-ও-বিচ্ছেদ-5)
-  - [Previous Year Questions (3)](#previous-year-questions-3)
-  - [Practice Questions (2)](#practice-questions-2-1)
 - [কারক ও বিভক্তি (4)](#কারক-ও-বিভক্তি-4)
-  - [Previous Year Questions (4)](#previous-year-questions-4)
-- [বাংলা ভাষা বিষয়ক তথ্য (4)](#বাংলা-ভাষা-বিষয়ক-তথ্য-4)
-  - [Previous Year Questions (3)](#previous-year-questions-3-1)
-  - [Practice Questions (1)](#practice-questions-1-1)
-- [সমাস (3)](#সমাস-3)
-  - [Previous Year Questions (2)](#previous-year-questions-2)
-  - [Practice Questions (1)](#practice-questions-1-2)
+- [সন্ধি ও বিচ্ছেদ (3)](#সন্ধি-ও-বিচ্ছেদ-3)
+- [বাংলা ভাষা বিষয়ক তথ্য (3)](#বাংলা-ভাষা-বিষয়ক-তথ্য-3)
+- [সমাস (2)](#সমাস-2)
 - [বানান ও শুদ্ধিকরণ (2)](#বানান-ও-শুদ্ধিকরণ-2)
-  - [Previous Year Questions (2)](#previous-year-questions-2-1)
 
 <!-- TOC END -->
 
 ---
 
-## বাংলা ব্যাকরণ (199)
+## বাংলা ব্যাকরণ (194)
 
-### শব্দ গঠন, শ্রেণি ও উৎস (Word Formation, Classification & Origin) (42)
-
-#### Previous Year Questions (41)
+### শব্দ গঠন, শ্রেণি ও উৎস (Word Formation, Classification & Origin) (41)
 
 1. **নিচের কোনটি মূল ভাষার অনুসরণে বহুবচন?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
    ক. সাহেবান  
@@ -295,17 +269,7 @@
    (c) তোশক  
    (d) হাত
 
-#### Practice Questions (1)
-
-1. **‘অবশেষে’ শব্দে কোন উপসর্গ আছে?** *[nipu bhai mcq clouditorg exam]*  
-   (a) অব  
-   (b) অ  
-   (c) শেষ  
-   (d) অবে
-
-### শব্দার্থ, সমার্থক ও বিপরীত শব্দ (Word Meaning, Synonyms & Antonyms) (36)
-
-#### Previous Year Questions (32)
+### শব্দার্থ, সমার্থক ও বিপরীত শব্দ (Word Meaning, Synonyms & Antonyms) (32)
 
 1. **“হরণ” শব্দের বিপরীত শব্দ কোনটি?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) গ্রহণ  
@@ -486,35 +450,7 @@
    (c) কানন  
    (d) মহীরুহ
 
-#### Practice Questions (4)
-
-1. **‘অপভ্রংশ’ শব্দের অর্থ কী?** *[nipu bhai mcq clouditorg exam]*  
-   (a) ভাষার শুদ্ধ রূপ  
-   (b) ভাষার বিকৃত রূপ  
-   (c) ভাষার প্রাচীন রূপ  
-   (d) ভাষার সাহিত্যিক রূপ
-
-2. **‘কপোলকল্পিত’ শব্দের সঠিক অর্থ কোনটি?** *[nipu bhai mcq clouditorg exam]*  
-   (a) বাস্তব  
-   (b) কল্পিত  
-   (c) অতীত  
-   (d) অলঙ্কৃত
-
-3. **‘নদী’ শব্দের সমার্থক নয় কোনটি?** *[nipu bhai mcq clouditorg exam]*  
-   (a) তটিনী  
-   (b) সরিতা  
-   (c) বারিধি  
-   (d) প্রবাহিণী
-
-4. **‘অদ্য’ শব্দের অর্থ কী?** *[nipu bhai mcq clouditorg exam]*  
-   (a) আজ  
-   (b) আগামীকাল  
-   (c) গতকাল  
-   (d) এখনও
-
 ### ধ্বনিতত্ত্ব ও ভাষার মৌলিক উপাদান (Phonetics & Language Fundamentals) (26)
-
-#### Previous Year Questions (26)
 
 1. **বাগযন্ত্রের অংশ কোনটি?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) স্বরযন্ত্র  
@@ -673,8 +609,6 @@
 
 ### বাক্য ও বাক্যতত্ত্ব (Sentence Structure & Syntax) (18)
 
-#### Previous Year Questions (18)
-
 1. **কোনটি শুদ্ধ বাক্য?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) একটি গোপন কথা বলি  
    খ) একটি গুহ্য কথা বলি  
@@ -783,8 +717,6 @@
 
 ### বানান ও শুদ্ধিকরণ (17)
 
-#### Previous Year Questions (17)
-
 1. **কোনটি শুদ্ধ?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) উপরোক্ত  
    খ) দূরবস্থা  
@@ -884,8 +816,6 @@
 
 ### সমাস (17)
 
-#### Previous Year Questions (17)
-
 1. **“হাভাতে” কোন সমাস?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) দ্বন্দ্ব  
    খ) অব্যয়ীভাব  
@@ -981,8 +911,6 @@
    (ঘ) গায়ে হলুদ
 
 ### Off-topic / Misplaced (17)
-
-#### Previous Year Questions (17)
 
 1. **কোনটি ফারসি শব্দ?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 46]]*
    ক. মুসাফির
@@ -1126,8 +1054,6 @@
 
 ### সন্ধি ও বিচ্ছেদ (14)
 
-#### Previous Year Questions (14)
-
 1. **“শান্ত” শব্দটির সন্ধি বিচ্ছেদ কোনটি?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) শা + অন্ত  
    খ) শম্ + ত  
@@ -1207,8 +1133,6 @@
 
 ### কারক ও বিভক্তি (12)
 
-#### Previous Year Questions (12)
-
 1. **“তিলে তৈল আছে” বাক্যে “তিলে” কোন কারক?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) কর্ম কারক  
    খ) করণ কারক  
@@ -1279,9 +1203,7 @@
    (c) অধিকরণে পঞ্চমী  
    (d) কর্মে সপ্তমী
 
-## বাংলা সাহিত্য (140)
-
-### Previous Year Questions (131)
+## বাংলা সাহিত্য (131)
 
 1. **ঈশ্বরচন্দ্র বিদ্যাসাগরকে কবে “বিদ্যাসাগর” উপাধি দেওয়া হয়?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) ১৮৪১  
@@ -2054,65 +1976,7 @@
    গ. বলাকা
    ঘ. সোনার তরি
 
-### Practice Questions (9)
-
-1. **‘বনফুল’ কার ছদ্মনাম?** *[nipu bhai mcq clouditorg exam]*  
-   (a) বিভূতিভূষণ বন্দ্যোপাধ্যায়  
-   (b) বলাইচাঁদ মুখোপাধ্যায়  
-   (c) মানিক বন্দ্যোপাধ্যায়  
-   (d) তারাশঙ্কর বন্দ্যোপাধ্যায়
-
-2. **‘মেঘনাদবধ কাব্য’ কোন ছন্দে রচিত?** *[nipu bhai mcq clouditorg exam]*  
-   (a) পয়ার  
-   (b) ত্রিপদী  
-   (c) অমিত্রাক্ষর  
-   (d) মাত্রাবৃত্ত
-
-3. **‘ধূমকেতু’ পত্রিকার সম্পাদক কে ছিলেন?** *[nipu bhai mcq clouditorg exam]*  
-   (a) রবীন্দ্রনাথ ঠাকুর  
-   (b) কাজী নজরুল ইসলাম  
-   (c) শরৎচন্দ্র চট্টোপাধ্যায়  
-   (d) দীনেশচন্দ্র সেন
-
-4. **বাংলা ভাষার আদি নিদর্শন কোনটি?** *[nipu bhai mcq clouditorg exam]*  
-   (a) শ্রীকৃষ্ণকীর্তন  
-   (b) চর্যাপদ  
-   (c) মঙ্গলকাব্য  
-   (d) গীতাঞ্জলি
-
-5. **‘হাজার বছর ধরে’ উপন্যাসের রচয়িতা কে?** *[nipu bhai mcq clouditorg exam]*  
-   (a) জহির রায়হান  
-   (b) শওকত ওসমান  
-   (c) জহিরুল ইসলাম  
-   (d) সৈয়দ ওয়ালীউল্লাহ
-
-6. **‘বিদ্রোহী’ কবিতার কবি কে?** *[nipu bhai mcq clouditorg exam]*  
-   (a) জসীমউদ্দীন  
-   (b) কাজী নজরুল ইসলাম  
-   (c) রবীন্দ্রনাথ ঠাকুর  
-   (d) সুকান্ত ভট্টাচার্য
-
-7. **‘রাখিব বন্ধনহীন গ্রন্থি’ পঙক্তিটি কার?** *[nipu bhai mcq clouditorg exam]*  
-   (a) রবীন্দ্রনাথ ঠাকুর  
-   (b) কাজী নজরুল ইসলাম  
-   (c) জীবনানন্দ দাশ  
-   (d) সুকান্ত ভট্টাচার্য
-
-8. **‘কাবুলিওয়ালা’ গল্পের রচয়িতা কে?** *[nipu bhai mcq clouditorg exam]*  
-   (a) মানিক বন্দ্যোপাধ্যায়  
-   (b) রবীন্দ্রনাথ ঠাকুর  
-   (c) শরৎচন্দ্র চট্টোপাধ্যায়  
-   (d) বিভূতিভূষণ বন্দ্যোপাধ্যায়
-
-9. **‘পদ্মা নদীর মাঝি’ উপন্যাসের লেখক কে?** *[nipu bhai mcq clouditorg exam]*  
-   (a) মানিক বন্দ্যোপাধ্যায়  
-   (b) তারাশঙ্কর বন্দ্যোপাধ্যায়  
-   (c) বিভূতিভূষণ বন্দ্যোপাধ্যায়  
-   (d) শরৎচন্দ্র চট্টোপাধ্যায়
-
-## বাগধারা ও প্রবাদ (21)
-
-### Previous Year Questions (19)
+## বাগধারা ও প্রবাদ (19)
 
 1. **কোন প্রবচন বাক্য ব্যবহারিক দিক থেকে সঠিক?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) যত গর্জে তত বৃষ্টি হয় না  
@@ -2223,23 +2087,7 @@
    গ. পাগলের প্রলাপ  
    ঘ. নিষ্ফল আবেদন
 
-### Practice Questions (2)
-
-1. **‘চোখে সর্ষেফুল দেখা’ বাগধারার অর্থ কী?** *[nipu bhai mcq clouditorg exam]*  
-   (a) আনন্দিত হওয়া  
-   (b) মূর্ছা যাওয়া  
-   (c) রাগ করা  
-   (d) হতবাক হওয়া
-
-2. **‘মাথা নত করা’ বাগধারার অর্থ কী?** *[nipu bhai mcq clouditorg exam]*  
-   (a) ঘুমানো  
-   (b) পরাজয় স্বীকার করা  
-   (c) রাগ করা  
-   (d) লজ্জা পাওয়া
-
 ## এক কথায় প্রকাশ (6)
-
-### Previous Year Questions (6)
 
 1. **‘যা নিবারণ করা যায় না’-এক কথায় কী বলে?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) দুর্নিবার  
@@ -2274,45 +2122,7 @@
    c. সমক্ষ  
    d. চাক্ষুস
 
-## সন্ধি ও বিচ্ছেদ (5)
-
-### Previous Year Questions (3)
-
-1. **'মাথায়' শব্দটির সঠিক সন্ধি-বিচ্ছেদ কোনটি?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 46]]*  
-   ক. মাথা+আয়  
-   খ মাথা+য়  
-   গ. মাথা+অয়া  
-   ঘ মাথা+এ
-
-2. **'গীতাঞ্জলি' কোন সন্ধির উদাহরণ?** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 492]]*  
-   (a) সংস্কৃত স্বরসন্ধি  
-   (b) সংস্কৃত ব্যঞ্জনসন্ধি  
-   (c) সংস্কৃত বিসর্গ সন্ধি  
-   (d) কোনটিই নয়
-
-3. **'আবির্ভাব' শব্দটি গঠিত হয়েছে-** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 342]]*  
-   (a) প্রত্যয় দ্বারা  
-   (b) উপসর্গ দ্বারা  
-   (c) সন্ধি দ্বারা  
-   (d) বিভক্তি দ্বারা
-
-### Practice Questions (2)
-
-1. **‘সন্ধি’ শব্দের অর্থ কী?** *[nipu bhai mcq clouditorg exam]*  
-   (a) বিচ্ছেদ  
-   (b) মিলন  
-   (c) পরিবর্তন  
-   (d) প্রত্যয়
-
-2. **‘যদ্যপি’ এর সঠিক সন্ধি বিচ্ছেদ কোনটি?** *[nipu bhai mcq clouditorg exam]*  
-   (a) যদি+অপি  
-   (b) যদ+অপি  
-   (c) যৎ+অপি  
-   (d) যদি+পি
-
 ## কারক ও বিভক্তি (4)
-
-### Previous Year Questions (4)
 
 1. **কারক ও বিভক্তি নির্ণয় করুন: (০৩)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 315]]*  
    (ক) কাননে কুসুম কলি সকলি ফুটিল  
@@ -2337,9 +2147,27 @@
    (c) অধিকরণ কারকে সপ্তমী  
    (d) অপাদান কারকে সপ্তমী
 
-## বাংলা ভাষা বিষয়ক তথ্য (4)
+## সন্ধি ও বিচ্ছেদ (3)
 
-### Previous Year Questions (3)
+1. **'মাথায়' শব্দটির সঠিক সন্ধি-বিচ্ছেদ কোনটি?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 46]]*  
+   ক. মাথা+আয়  
+   খ মাথা+য়  
+   গ. মাথা+অয়া  
+   ঘ মাথা+এ
+
+2. **'গীতাঞ্জলি' কোন সন্ধির উদাহরণ?** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 492]]*  
+   (a) সংস্কৃত স্বরসন্ধি  
+   (b) সংস্কৃত ব্যঞ্জনসন্ধি  
+   (c) সংস্কৃত বিসর্গ সন্ধি  
+   (d) কোনটিই নয়
+
+3. **'আবির্ভাব' শব্দটি গঠিত হয়েছে-** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 342]]*  
+   (a) প্রত্যয় দ্বারা  
+   (b) উপসর্গ দ্বারা  
+   (c) সন্ধি দ্বারা  
+   (d) বিভক্তি দ্বারা
+
+## বাংলা ভাষা বিষয়ক তথ্য (3)
 
 1. **“ব্রজবুলি” কোন স্থানের ভাষা?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) আসাম  
@@ -2359,17 +2187,7 @@
    গ. ৭ম  
    ঘ. ৮ম
 
-### Practice Questions (1)
-
-1. **‘একুশে ফেব্রুয়ারি’ কোন দিবস?** *[nipu bhai mcq clouditorg exam]*  
-   (a) স্বাধীনতা দিবস  
-   (b) আন্তর্জাতিক মাতৃভাষা দিবস  
-   (c) বিজয় দিবস  
-   (d) জাতীয় শোক দিবস
-
-## সমাস (3)
-
-### Previous Year Questions (2)
+## সমাস (2)
 
 1. **তৎপুরুষ সমাসের উদাহরণ কোনটি?** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 492]]*  
    (a) বি-ভাত  
@@ -2383,17 +2201,7 @@
    গ. কর্মধারয়  
    ঘ. দ্বিগু
 
-### Practice Questions (1)
-
-1. **‘শিক্ষাগুরু’ সমাসের প্রকৃতি কী?** *[nipu bhai mcq clouditorg exam]*  
-   (a) দ্বন্দ্ব  
-   (b) কর্মধারয়  
-   (c) তৎপুরুষ  
-   (d) বহুব্রীহি
-
 ## বানান ও শুদ্ধিকরণ (2)
-
-### Previous Year Questions (2)
 
 1. **নিচের কোন বানানটি শুদ্ধ?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 46]]*  
    ক. মুমুর্ষু  

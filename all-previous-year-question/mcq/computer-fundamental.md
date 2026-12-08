@@ -1,34 +1,22 @@
 <!-- TOC START -->
-**Table of Contents** — 6 subtopics · 197 questions
+**Table of Contents** — 6 subtopics · 189 questions
 
-- [Hardware Components & Peripherals (84)](#hardware-components--peripherals-84)
-  - [Hardware Components & Peripherals (62)](#hardware-components--peripherals-62)
-    - [Previous Year Questions (61)](#previous-year-questions-61)
-    - [Practice Questions (1)](#practice-questions-1)
+- [Hardware Components & Peripherals (83)](#hardware-components--peripherals-83)
+  - [Hardware Components & Peripherals (61)](#hardware-components--peripherals-61)
   - [Off-topic / Misplaced Questions (22)](#off-topic--misplaced-questions-22)
-    - [Previous Year Questions (22)](#previous-year-questions-22)
-- [Software Types & Classification (41)](#software-types--classification-41)
-  - [Previous Year Questions (40)](#previous-year-questions-40)
-  - [Practice Questions (1)](#practice-questions-1-1)
-- [Computer Fundamentals & Generations (36)](#computer-fundamentals--generations-36)
-  - [Previous Year Questions (30)](#previous-year-questions-30)
-  - [Practice Questions (6)](#practice-questions-6)
+- [Software Types & Classification (40)](#software-types--classification-40)
+- [Computer Fundamentals & Generations (30)](#computer-fundamentals--generations-30)
 - [ICT & Emerging Technology (17)](#ict--emerging-technology-17)
-  - [Previous Year Questions (17)](#previous-year-questions-17)
 - [Acronyms & Abbreviations (14)](#acronyms--abbreviations-14)
-  - [Previous Year Questions (14)](#previous-year-questions-14)
 - [Keyboard Shortcuts (5)](#keyboard-shortcuts-5)
-  - [Previous Year Questions (5)](#previous-year-questions-5)
 
 <!-- TOC END -->
 
 ---
 
-## Hardware Components & Peripherals (84)
+## Hardware Components & Peripherals (83)
 
-### Hardware Components & Peripherals (62)
-
-#### Previous Year Questions (61)
+### Hardware Components & Peripherals (61)
 
 1. **Which component regulates the voltage supplied to computer components?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) RAM  
@@ -395,17 +383,7 @@
    গ. printer
    ঘ. Speaker
 
-#### Practice Questions (1)
-
-1. **কম্পিউটারের মস্তিষ্ক বলা হয় কোন অংশকে?** *[nipu bhai mcq clouditorg exam]*  
-   (a) RAM  
-   (b) Monitor  
-   (c) CPU  
-   (d) Hard Disk
-
 ### Off-topic / Misplaced Questions (22)
-
-#### Previous Year Questions (22)
 
 1. **What is the value printed by the following program? (05) \#include <stdio.h>
 
@@ -528,9 +506,7 @@ int main ()\{
    (C) Static  
    (D) Register
 
-## Software Types & Classification (41)
-
-### Previous Year Questions (40)
+## Software Types & Classification (40)
 
 1. **Which of the following file format is not a Video file format?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
    (ক) AVI  
@@ -772,17 +748,7 @@ int main ()\{
    c. BASIC interpreter instructions  
    d. Flowchart instructions
 
-### Practice Questions (1)
-
-1. **A program written in a high-level language, before it is compiled, is called a(n):** *[nipu bhai mcq clouditorg exam]*  
-   (a) Object program  
-   (b) Source program  
-   (c) Executable program  
-   (d) Machine code
-
-## Computer Fundamentals & Generations (36)
-
-### Previous Year Questions (30)
+## Computer Fundamentals & Generations (30)
 
 1. **What is the primary function of POST (Power-On Self-Test)?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Load the operating system  
@@ -964,47 +930,7 @@ int main ()\{
    c. Nibble  
    d. Word
 
-### Practice Questions (6)
-
-1. **Which of the following computers is least powerful?** *[nipu bhai mcq 195]*  
-   (a) Minicomputer  
-   (b) Micro computer  
-   (c) Main frame computer  
-   (d) Super computer
-
-2. **A device that works in conjunction with a computer but not as part of it is called** *[nipu bhai mcq 195]*  
-   (a) Microprocessor  
-   (b) Peripheral device  
-   (c) Hardware  
-   (d) Memory
-
-3. **Digital computers are more widely used as compared to analog computers because they are** *[nipu bhai mcq 195]*  
-   (a) Easier to maintain  
-   (b) Less expensive  
-   (c) Always more accurate and faster  
-   (d) Useful over wider ranges of problem types
-
-4. **In which aspect are analog computers better than digital?** *[nipu bhai mcq clouditorg exam]*  
-   (a) Speed  
-   (b) Accuracy  
-   (c) Reliability  
-   (d) Automatic
-
-5. **Fourth-generation computers are mainly based on:** *[nipu bhai mcq clouditorg exam]*  
-   (a) Vacuum tubes  
-   (b) Transistors  
-   (c) VLSI circuits  
-   (d) Artificial intelligence
-
-6. **Which of the following is NOT one of the main functional units of a computer?** *[nipu bhai mcq clouditorg exam]*  
-   (a) Input unit  
-   (b) Arithmetic & Logic Unit  
-   (c) Control unit  
-   (d) Compiler
-
 ## ICT & Emerging Technology (17)
-
-### Previous Year Questions (17)
 
 1. **Which disaster recovery site is ready to operate with minimal delay?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Cold site  
@@ -1104,8 +1030,6 @@ int main ()\{
 
 ## Acronyms & Abbreviations (14)
 
-### Previous Year Questions (14)
-
 1. **What does DPI stand for in scanner or printer resolution?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Data Per Inch  
    B) Dots Per Inch  
@@ -1191,8 +1115,6 @@ int main ()\{
    d. Dual Independent
 
 ## Keyboard Shortcuts (5)
-
-### Previous Year Questions (5)
 
 1. **Which shortcut key is used for creating a new folder in Windows OS?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) Ctrl+N  

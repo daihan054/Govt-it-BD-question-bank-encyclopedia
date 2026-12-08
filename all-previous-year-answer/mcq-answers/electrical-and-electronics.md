@@ -3,28 +3,17 @@
 
 - [Circuits & Components (90)](#circuits--components-90)
   - [Power Systems, Transformers, Machines & Protection (24)](#power-systems-transformers-machines--protection-24)
-    - [Previous Year Questions (24)](#previous-year-questions-24)
   - [Circuit Analysis & Network Theorems (20)](#circuit-analysis--network-theorems-20)
-    - [Previous Year Questions (20)](#previous-year-questions-20)
   - [Transistors, Op-Amps & Amplifier Circuits (19)](#transistors-op-amps--amplifier-circuits-19)
-    - [Previous Year Questions (19)](#previous-year-questions-19)
   - [Passive Components & Materials (12)](#passive-components--materials-12)
-    - [Previous Year Questions (12)](#previous-year-questions-12)
   - [Semiconductor Devices & Diodes (11)](#semiconductor-devices--diodes-11)
-    - [Previous Year Questions (11)](#previous-year-questions-11)
   - [Signals & Waveforms (Misplaced) (3)](#signals--waveforms-misplaced-3)
-    - [Previous Year Questions (3)](#previous-year-questions-3)
   - [Off-topic / Misplaced (1)](#off-topic--misplaced-1)
-    - [Previous Year Questions (1)](#previous-year-questions-1)
 - [Power Systems & Generation (18)](#power-systems--generation-18)
   - [Power Systems & Generation (15)](#power-systems--generation-15)
-    - [Previous Year Questions (15)](#previous-year-questions-15)
   - [Off-topic / Misplaced (Mechanical Engineering) (3)](#off-topic--misplaced-mechanical-engineering-3)
-    - [Previous Year Questions (3)](#previous-year-questions-3-1)
 - [Signals & Systems (11)](#signals--systems-11)
-  - [Previous Year Questions (11)](#previous-year-questions-11-1)
 - [Diodes & Rectifiers (5)](#diodes--rectifiers-5)
-  - [Previous Year Questions (5)](#previous-year-questions-5)
 
 <!-- TOC END -->
 
@@ -33,8 +22,6 @@
 ## Circuits & Components (90)
 
 ### Power Systems, Transformers, Machines & Protection (24)
-
-#### Previous Year Questions (24)
 
 1. **In 3-phase system, phase difference between two consecutive phases is:** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) 60^{\circ}  
@@ -244,8 +231,6 @@
 
 ### Circuit Analysis & Network Theorems (20)
 
-#### Previous Year Questions (20)
-
 1. **Power factor of a purely resistive circuit is:** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) 0  
     খ) 0.5  
@@ -429,8 +414,6 @@
 
 ### Transistors, Op-Amps & Amplifier Circuits (19)
 
-#### Previous Year Questions (19)
-
 1. **আদর্শ ভোল্টেজ উৎসের অভ্যন্তরীণ রোধ কত?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 48]]*
    ক. অসীম
    খ. অতি ক্ষুদ্র
@@ -592,8 +575,6 @@
 
 ### Passive Components & Materials (12)
 
-#### Previous Year Questions (12)
-
 1. **Which element stores electrical energy in an electric field?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) inductor  
     খ) capacitor  
@@ -704,8 +685,6 @@
 
 ### Semiconductor Devices & Diodes (11)
 
-#### Previous Year Questions (11)
-
 1. **একটি ডায়োডের সাংকেতিক চিত্রে দেখানো তীর চিহ্নটি কী নির্দেশ করে?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
    a) গ্রাউন্ড  
    b) ইলেকট্রন প্রবাহের দিক  
@@ -807,8 +786,6 @@
 
 ### Signals & Waveforms (Misplaced) (3)
 
-#### Previous Year Questions (3)
-
 1. **একটি সূষম সাইন তরঙ্গের পিক-টু-পিক ভোল্টেজ ২০ ভোল্ট হলে-** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
    (ক) তরঙ্গটির গড়মান ১০ ভোল্ট  
    (খ) তরঙ্গটির গড়মান ৭.০৭ ভোল্ট  
@@ -840,8 +817,6 @@
 
 ### Off-topic / Misplaced (1)
 
-#### Previous Year Questions (1)
-
 1. **In a two-level memory hierarchy, the access time of the memory is 12 nanoseconds, and the access time of the main memory is 1.5 microseconds. The hit ratio is 0.98. What is the average access time of the two-level memory system?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 106 (ET: N/A)]*  
    (a) 13.5 nsec  
    (b) 42 nsec  
@@ -854,8 +829,6 @@
 ## Power Systems & Generation (18)
 
 ### Power Systems & Generation (15)
-
-#### Previous Year Questions (15)
 
 1. **For the protection of transformer, harmonic restraint is used to guard against ______.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 53 (ET: N/A)]*  
    (ক) Magnetizing inrush current  
@@ -982,8 +955,6 @@
 
 ### Off-topic / Misplaced (Mechanical Engineering) (3)
 
-#### Previous Year Questions (3)
-
 1. **N rpm গতিতে ঘূর্ণায়মান, D ব্যাসবিশিষ্ট একটি পুলিতে তার দিয়ে সংযুক্ত বস্তুর প্রতি সেকেন্ডে রৈখিক বেল কত হবে?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
    a) IIND/60  
    b) IIND/180  
@@ -1012,8 +983,6 @@
    explanation: In a thin cylinder the hoop stress is pd/2t and the longitudinal stress is pd/4t, so their ratio is 1:2.
 
 ## Signals & Systems (11)
-
-### Previous Year Questions (11)
 
 1. **The transfer function of an LTI system is given as \frac{1}{s+2}. What is the value of its impulse response at t=0?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
    (ক) 0.0  
@@ -1116,8 +1085,6 @@
    explanation: A band pass filter has one continuous pass band with finite, non-zero lower and upper cutoff frequencies.
 
 ## Diodes & Rectifiers (5)
-
-### Previous Year Questions (5)
 
 1. **The device used for AC to DC conversion is:** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) Inverter  

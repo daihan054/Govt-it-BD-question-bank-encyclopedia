@@ -1,58 +1,30 @@
 <!-- TOC START -->
-**Table of Contents** — 5 subtopics · 354 questions
+**Table of Contents** — 5 subtopics · 334 questions
 
-- [English Grammar (207)](#english-grammar-207)
-  - [Prepositions (36)](#prepositions-36)
-    - [Previous Year Questions (34)](#previous-year-questions-34)
-    - [Practice Questions (2)](#practice-questions-2)
-  - [Tenses, Verb Forms & Conditionals (31)](#tenses-verb-forms--conditionals-31)
-    - [Previous Year Questions (29)](#previous-year-questions-29)
-    - [Practice Questions (2)](#practice-questions-2-1)
-  - [Sentence Correction, Transformation & Structure (30)](#sentence-correction-transformation--structure-30)
-    - [Previous Year Questions (29)](#previous-year-questions-29-1)
-    - [Practice Questions (1)](#practice-questions-1)
-  - [Parts of Speech & Sentence Elements (25)](#parts-of-speech--sentence-elements-25)
-    - [Previous Year Questions (23)](#previous-year-questions-23)
-    - [Practice Questions (2)](#practice-questions-2-2)
+- [English Grammar (197)](#english-grammar-197)
+  - [Prepositions (34)](#prepositions-34)
+  - [Tenses, Verb Forms & Conditionals (29)](#tenses-verb-forms--conditionals-29)
+  - [Sentence Correction, Transformation & Structure (29)](#sentence-correction-transformation--structure-29)
+  - [Parts of Speech & Sentence Elements (23)](#parts-of-speech--sentence-elements-23)
   - [Idioms, Phrasal Verbs & Vocabulary Usage (22)](#idioms-phrasal-verbs--vocabulary-usage-22)
-    - [Previous Year Questions (22)](#previous-year-questions-22)
   - [Number, Plural & Gender (14)](#number-plural--gender-14)
-    - [Previous Year Questions (14)](#previous-year-questions-14)
-  - [Articles & Determiners (14)](#articles--determiners-14)
-    - [Previous Year Questions (13)](#previous-year-questions-13)
-    - [Practice Questions (1)](#practice-questions-1-1)
-  - [Active & Passive Voice (14)](#active--passive-voice-14)
-    - [Previous Year Questions (13)](#previous-year-questions-13-1)
-    - [Practice Questions (1)](#practice-questions-1-2)
-  - [Narration (Direct & Indirect Speech) (11)](#narration-direct--indirect-speech-11)
-    - [Previous Year Questions (10)](#previous-year-questions-10)
-    - [Practice Questions (1)](#practice-questions-1-3)
+  - [Articles & Determiners (13)](#articles--determiners-13)
+  - [Active & Passive Voice (13)](#active--passive-voice-13)
+  - [Narration (Direct & Indirect Speech) (10)](#narration-direct--indirect-speech-10)
   - [Word Formation (Noun, Verb & Adjective Derivatives) (7)](#word-formation-noun-verb--adjective-derivatives-7)
-    - [Previous Year Questions (7)](#previous-year-questions-7)
   - [Off-topic / Misplaced (3)](#off-topic--misplaced-3)
-    - [Previous Year Questions (3)](#previous-year-questions-3)
-- [Vocabulary, Synonyms & Antonyms (73)](#vocabulary-synonyms--antonyms-73)
-  - [Previous Year Questions (68)](#previous-year-questions-68)
-  - [Practice Questions (5)](#practice-questions-5)
-- [Idioms & Phrases (30)](#idioms--phrases-30)
-  - [Previous Year Questions (29)](#previous-year-questions-29-2)
-  - [Practice Questions (1)](#practice-questions-1-4)
-- [English Literature (24)](#english-literature-24)
-  - [Previous Year Questions (21)](#previous-year-questions-21)
-  - [Practice Questions (3)](#practice-questions-3)
-- [Spelling (20)](#spelling-20)
-  - [Previous Year Questions (19)](#previous-year-questions-19)
-  - [Practice Questions (1)](#practice-questions-1-5)
+- [Vocabulary, Synonyms & Antonyms (68)](#vocabulary-synonyms--antonyms-68)
+- [Idioms & Phrases (29)](#idioms--phrases-29)
+- [English Literature (21)](#english-literature-21)
+- [Spelling (19)](#spelling-19)
 
 <!-- TOC END -->
 
 ---
 
-## English Grammar (207)
+## English Grammar (197)
 
-### Prepositions (36)
-
-#### Previous Year Questions (34)
+### Prepositions (34)
 
 1. **He turned ______ my proposal.** *[CAAB Assistant Programmer 03-12-26]*  
    ক) down  
@@ -268,23 +240,7 @@
    গ. His pen was being stolen.
    ঘ. None of above.
 
-#### Practice Questions (2)
-
-1. **He is devoid ___ common sense.** *[nipu bhai mcq clouditorg exam]*  
-   (a) of  
-   (b) from  
-   (c) to  
-   (d) with
-
-2. **She parted ___ her friends in tears.** *[nipu bhai mcq clouditorg exam]*  
-   (a) from  
-   (b) with  
-   (c) away  
-   (d) to
-
-### Tenses, Verb Forms & Conditionals (31)
-
-#### Previous Year Questions (29)
+### Tenses, Verb Forms & Conditionals (29)
 
 1. **It is high time he (change) his behaviour.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) change  
@@ -454,23 +410,7 @@
    (c) can  
    (d) has
 
-#### Practice Questions (2)
-
-1. **If I had known you were coming, I ___ to the station.** *[nipu bhai mcq clouditorg exam]*  
-   (a) will go  
-   (b) would go  
-   (c) would have gone  
-   (d) had gone
-
-2. **It is high time we ___ the place.** *[nipu bhai mcq clouditorg exam]*  
-   (a) leave  
-   (b) left  
-   (c) had left  
-   (d) leaving
-
-### Sentence Correction, Transformation & Structure (30)
-
-#### Previous Year Questions (29)
+### Sentence Correction, Transformation & Structure (29)
 
 1. **Which sentence is incorrect?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) I feel unwell.  
@@ -646,17 +586,7 @@
    (c) what, to  
    (d) for, which
 
-#### Practice Questions (1)
-
-1. **One of my friends ___ a lawyer.** *[nipu bhai mcq clouditorg exam]*  
-   (a) is  
-   (b) are  
-   (c) were  
-   (d) be
-
-### Parts of Speech & Sentence Elements (25)
-
-#### Previous Year Questions (23)
+### Parts of Speech & Sentence Elements (23)
 
 1. **“Children have no respect for their elders nowadays.” Here “elders” is used as a/an–** *[CAAB Assistant Programmer 03-12-26]*  
    ক) verb  
@@ -797,23 +727,7 @@
    (c) whether  
    (d) who
 
-#### Practice Questions (2)
-
-1. **The superlative degree of 'bad' is:** *[nipu bhai mcq clouditorg exam]*  
-   (a) badder  
-   (b) baddest  
-   (c) worse  
-   (d) worst
-
-2. **Let you and ___ go there.** *[nipu bhai mcq clouditorg exam]*  
-   (a) I  
-   (b) me  
-   (c) mine  
-   (d) myself
-
 ### Idioms, Phrasal Verbs & Vocabulary Usage (22)
-
-#### Previous Year Questions (22)
 
 1. **পাখি আকাশে ওড়ে- Correct translation of this sentence is :** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
    (ক) Bird fly in the sky.  
@@ -944,8 +858,6 @@
 
 ### Number, Plural & Gender (14)
 
-#### Previous Year Questions (14)
-
 1. **Identify the correct plural form.** *[CAAB Assistant Programmer 03-12-26]*  
    ক) Phenomenous  
    খ) Phenomenones  
@@ -1030,9 +942,7 @@
    (c) mice  
    (d) crises
 
-### Articles & Determiners (14)
-
-#### Previous Year Questions (13)
+### Articles & Determiners (13)
 
 1. **_____ sugar do you want in your tea?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
    a) How much  
@@ -1113,17 +1023,7 @@
    (c) more/much  
    (d) many/little
 
-#### Practice Questions (1)
-
-1. **He is ___ European.** *[nipu bhai mcq clouditorg exam]*  
-   (a) a  
-   (b) an  
-   (c) the  
-   (d) no article
-
-### Active & Passive Voice (14)
-
-#### Previous Year Questions (13)
+### Active & Passive Voice (13)
 
 1. **“We shall be taking tea” বাক্যটির passive form হবে–** *[CAAB Assistant Programmer 03-12-26]*  
    ক) Tea shall have been taken by us.  
@@ -1206,17 +1106,7 @@
    গ. By whom I was called?  
    ঘ. By Whom am I being called?
 
-#### Practice Questions (1)
-
-1. **Choose the correct passive voice: 'Who is calling me?'** *[nipu bhai mcq clouditorg exam]*  
-   (a) By whom am I called?  
-   (b) By whom am I being called?  
-   (c) Who am I called by?  
-   (d) By who I am called?
-
-### Narration (Direct & Indirect Speech) (11)
-
-#### Previous Year Questions (10)
+### Narration (Direct & Indirect Speech) (10)
 
 1. **Which is the correct indirect speech? The man said, “No, I refused to confer guilt.”** *[CAAB Assistant Programmer 03-12-26]*  
    ক) The man emphatically refused to confer guilt.  
@@ -1279,17 +1169,7 @@
    (c) I advised him not to go  
    (d) I requested him not to go
 
-#### Practice Questions (1)
-
-1. **He said, 'I have been working for two hours.' (Choose the correct indirect narration)** *[nipu bhai mcq clouditorg exam]*  
-   (a) He said that he has been working for two hours.  
-   (b) He said that he had been working for two hours.  
-   (c) He said he worked for two hours.  
-   (d) He told that he was working for two hours.
-
 ### Word Formation (Noun, Verb & Adjective Derivatives) (7)
-
-#### Previous Year Questions (7)
 
 1. **Which of the following words has been formed with a prefix?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) Amoral  
@@ -1336,8 +1216,6 @@
 
 ### Off-topic / Misplaced (3)
 
-#### Previous Year Questions (3)
-
 1. **Which clause is required in an SQL query for getting information from a database?[ ডাটাবেজ থেকে তথ্য পাওয়ার জন্য SQL কুয়েরিতে কোন ক্লজটি প্রয়োজন? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 509]]*  
    (a) Update  
    (b) Select  
@@ -1356,9 +1234,7 @@
    (c) 26th March  
    (d) 14th December
 
-## Vocabulary, Synonyms & Antonyms (73)
-
-### Previous Year Questions (68)
+## Vocabulary, Synonyms & Antonyms (68)
 
 1. **The word “obligatory” means–** *[CAAB Assistant Programmer 03-12-26]*  
    ক) preference  
@@ -1763,41 +1639,7 @@
    (c) forgive  
    (d) convict
 
-### Practice Questions (5)
-
-1. **What is the synonym of 'Candid'?** *[nipu bhai mcq clouditorg exam]*  
-   (a) Deceptive  
-   (b) Frank  
-   (c) Secretive  
-   (d) Cunning
-
-2. **What is the synonym of 'Amicable'?** *[nipu bhai mcq clouditorg exam]*  
-   (a) Hostile  
-   (b) Friendly  
-   (c) Bitter  
-   (d) Angry
-
-3. **What is the antonym of 'Diligence'?** *[nipu bhai mcq clouditorg exam]*  
-   (a) Laziness  
-   (b) Hard work  
-   (c) Industry  
-   (d) Punctuality
-
-4. **What is the antonym of 'Mitigate'?** *[nipu bhai mcq clouditorg exam]*  
-   (a) Lessen  
-   (b) Reduce  
-   (c) Aggravate  
-   (d) Relieve
-
-5. **What is the synonym of 'Lucid'?** *[nipu bhai mcq clouditorg exam]*  
-   (a) Obscure  
-   (b) Clear  
-   (c) Confusing  
-   (d) Dark
-
-## Idioms & Phrases (30)
-
-### Previous Year Questions (29)
+## Idioms & Phrases (29)
 
 1. **The phrase “To embrace a habit” means–** *[CAAB Assistant Programmer 03-12-26]*  
    ক) to reject it  
@@ -1964,17 +1806,7 @@
    (c) attacks  
    (d) none
 
-### Practice Questions (1)
-
-1. **What is the meaning of the idiom 'To smell a rat'?** *[nipu bhai mcq clouditorg exam]*  
-   (a) To see signs of plague  
-   (b) To suspect a trick or deceit  
-   (c) To be in a bad mood  
-   (d) To misunderstand
-
-## English Literature (24)
-
-### Previous Year Questions (21)
+## English Literature (21)
 
 1. **What is an epic?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) A heroic depiction  
@@ -2100,29 +1932,7 @@
    (c) Romeo and Juliet  
    (d) None
 
-### Practice Questions (3)
-
-1. **Who wrote 'Hamlet'?** *[nipu bhai mcq clouditorg exam]*  
-   (a) Christopher Marlowe  
-   (b) William Shakespeare  
-   (c) John Milton  
-   (d) George Bernard Shaw
-
-2. **'A thing of beauty is a joy forever' - was stated by:** *[nipu bhai mcq clouditorg exam]*  
-   (a) William Wordsworth  
-   (b) John Keats  
-   (c) P.B. Shelley  
-   (d) Lord Byron
-
-3. **Who is known as the poet of nature in English literature?** *[nipu bhai mcq clouditorg exam]*  
-   (a) John Milton  
-   (b) William Wordsworth  
-   (c) Charles Dickens  
-   (d) T.S. Eliot
-
-## Spelling (20)
-
-### Previous Year Questions (19)
+## Spelling (19)
 
 1. **Which of the following is correctly spelt?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) maintinance  
@@ -2239,11 +2049,3 @@
    (b) disease  
    (c) desease  
    (d) disese
-
-### Practice Questions (1)
-
-1. **Choose the correctly spelt word.** *[nipu bhai mcq clouditorg exam]*  
-   (a) Acommodation  
-   (b) Accomodation  
-   (c) Accommodation  
-   (d) Accomoddation

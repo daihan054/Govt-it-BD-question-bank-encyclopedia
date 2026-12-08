@@ -1,17 +1,13 @@
 <!-- TOC START -->
-**Table of Contents** — 1 subtopics · 36 questions
+**Table of Contents** — 1 subtopics · 29 questions
 
-- [Machine Learning & AI Concepts (36)](#machine-learning--ai-concepts-36)
-  - [Previous Year Questions (29)](#previous-year-questions-29)
-  - [Practice Questions (7)](#practice-questions-7)
+- [Machine Learning & AI Concepts (29)](#machine-learning--ai-concepts-29)
 
 <!-- TOC END -->
 
 ---
 
-## Machine Learning & AI Concepts (36)
-
-### Previous Year Questions (29)
+## Machine Learning & AI Concepts (29)
 
 1. **Which metric is the harmonic mean of precision and recall?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) ROC  
@@ -180,47 +176,3 @@
    B) Population  
    C) Gene  
    D) Individual
-
-### Practice Questions (7)
-
-1. **...... is computer system that can act like or simulate the functioning of the human brain.** *[nipu bhai mcq clouditorg exam]*  
-   (a) Neural network  
-   (b) Perceptive system  
-   (c) Robotics  
-   (d) Expert system
-
-2. **The two most fundamental concerns of AI researchers are:** *[nipu bhai mcq clouditorg exam]*  
-   (a) Knowledge Representation and Search  
-   (b) Knowledge Representation and Machine learning  
-   (c) Search and Expert Systems  
-   (d) Robotics and machine learning
-
-3. **...... is a process of achieving a specific goal based on the given knowledge.** *[nipu bhai mcq clouditorg exam]*  
-   (a) Problem Representation  
-   (b) Automated Reasoning  
-   (c) Planning  
-   (d) Search
-
-4. **Which is not the commonly used programming language for AI?** *[nipu bhai mcq clouditorg exam]*  
-   (a) PROLOG  
-   (b) Java  
-   (c) LISP  
-   (d) Java script
-
-5. **Who coined the term 'Artificial Intelligence' in 1956?** *[nipu bhai mcq clouditorg exam]*  
-   (a) Charles Babbage  
-   (b) John McCarthy  
-   (c) Alan Turing  
-   (d) Dennis Ritchie
-
-6. **The Turing Test is used to evaluate:** *[nipu bhai mcq clouditorg exam]*  
-   (a) The memory size of a computer  
-   (b) The speed of a processor  
-   (c) The accuracy of a compiler  
-   (d) A machine's ability to exhibit human-like intelligent behaviour
-
-7. **In the A\* search algorithm, the evaluation function is:** *[nipu bhai mcq clouditorg exam]*  
-   (a) f(n) = g(n) + h(n)  
-   (b) f(n) = g(n) x h(n)  
-   (c) f(n) = g(n) - h(n)  
-   (d) f(n) = h(n) only

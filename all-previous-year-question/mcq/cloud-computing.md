@@ -2,19 +2,14 @@
 **Table of Contents** — 3 subtopics · 25 questions
 
 - [Cloud Computing Fundamentals (17)](#cloud-computing-fundamentals-17)
-  - [Previous Year Questions (17)](#previous-year-questions-17)
 - [Cloud Service Models (5)](#cloud-service-models-5)
-  - [Previous Year Questions (5)](#previous-year-questions-5)
 - [Containers & Virtualization (3)](#containers--virtualization-3)
-  - [Previous Year Questions (3)](#previous-year-questions-3)
 
 <!-- TOC END -->
 
 ---
 
 ## Cloud Computing Fundamentals (17)
-
-### Previous Year Questions (17)
 
 1. **Which concept refers to the ability to move applications between cloud environments with minimal modification?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Scalability  
@@ -120,8 +115,6 @@
 
 ## Cloud Service Models (5)
 
-### Previous Year Questions (5)
-
 1. **Which of the following is an example of Software as a Service (SaaS)?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Amazon EC2  
    B) Azure Virtual Machines  
@@ -153,8 +146,6 @@
    D) Openstack
 
 ## Containers & Virtualization (3)
-
-### Previous Year Questions (3)
 
 1. **What is the primary purpose of Kubernetes?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Database normalization  

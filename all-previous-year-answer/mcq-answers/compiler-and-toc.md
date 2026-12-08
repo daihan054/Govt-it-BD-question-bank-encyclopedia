@@ -1,18 +1,13 @@
 <!-- TOC START -->
-**Table of Contents** — 2 subtopics · 11 questions
+**Table of Contents** — 1 subtopics · 7 questions
 
 - [Automata & Formal Languages (7)](#automata--formal-languages-7)
-  - [Previous Year Questions (7)](#previous-year-questions-7)
-- [Compiler Design (4)](#compiler-design-4)
-  - [Practice Questions (4)](#practice-questions-4)
 
 <!-- TOC END -->
 
 ---
 
 ## Automata & Formal Languages (7)
-
-### Previous Year Questions (7)
 
 1. **Which one is an example of non-turing machine type of language?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) Python  
@@ -76,43 +71,3 @@
 
    answer: d — None  
    explanation: Option (a) cannot produce 0100, (b) forces the string to end in 1 so it misses 10, and (c) includes 1* which allows an even number of 1s.
-
-## Compiler Design (4)
-
-### Practice Questions (4)
-
-1. **Abstract syntax tree is an input to which phase of compiler?** *[nipu bhai mcq 127]*  
-   (a) Lexical Analysis  
-   (b) Syntax Analysis  
-   (c) Semantic Analysis  
-   (d) Intermediate code generation
-
-   answer: c — Semantic Analysis
-   explanation: The syntax analyser builds the abstract syntax tree, and the semantic analyser takes it as input to check types and meaning.
-
-2. **Which compiler phase converts source code into tokens?** *[nipu bhai mcq clouditorg exam]*  
-   (a) Semantic analysis  
-   (b) Code generation  
-   (c) Lexical analysis  
-   (d) Syntax analysis
-
-   answer: c — Lexical analysis
-   explanation: The lexical analyzer (scanner) groups characters into tokens.
-
-3. **The output of the syntax analysis phase is:** *[nipu bhai mcq clouditorg exam]*  
-   (a) Symbol table only  
-   (b) Parse tree  
-   (c) Machine code  
-   (d) Token stream
-
-   answer: b — Parse tree
-   explanation: The parser builds a parse (syntax) tree from the tokens.
-
-4. **A missing semicolon in a C program is detected during:** *[nipu bhai mcq clouditorg exam]*  
-   (a) Code optimization  
-   (b) Syntax analysis  
-   (c) Linking  
-   (d) Lexical analysis
-
-   answer: b — Syntax analysis
-   explanation: Violations of grammar rules are reported by the syntax analyzer.

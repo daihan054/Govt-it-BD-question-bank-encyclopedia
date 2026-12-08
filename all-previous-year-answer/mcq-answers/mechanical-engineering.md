@@ -3,21 +3,13 @@
 
 - [Thermodynamics & Heat Transfer (11)](#thermodynamics--heat-transfer-11)
   - [Thermodynamics & Heat Transfer (9)](#thermodynamics--heat-transfer-9)
-    - [Previous Year Questions (9)](#previous-year-questions-9)
   - [Off-topic / Misplaced (2)](#off-topic--misplaced-2)
-    - [Previous Year Questions (2)](#previous-year-questions-2)
 - [Engineering Mechanics & Strength of Materials (10)](#engineering-mechanics--strength-of-materials-10)
-  - [Previous Year Questions (10)](#previous-year-questions-10)
 - [Engineering Materials & Manufacturing (7)](#engineering-materials--manufacturing-7)
-  - [Previous Year Questions (7)](#previous-year-questions-7)
 - [Machining & Workshop Practice (6)](#machining--workshop-practice-6)
-  - [Previous Year Questions (6)](#previous-year-questions-6)
 - [Industrial & Production Engineering (3)](#industrial--production-engineering-3)
-  - [Previous Year Questions (3)](#previous-year-questions-3)
 - [Engineering Drawing (1)](#engineering-drawing-1)
-  - [Previous Year Questions (1)](#previous-year-questions-1)
 - [Fluid Mechanics (1)](#fluid-mechanics-1)
-  - [Previous Year Questions (1)](#previous-year-questions-1-1)
 
 <!-- TOC END -->
 
@@ -26,8 +18,6 @@
 ## Thermodynamics & Heat Transfer (11)
 
 ### Thermodynamics & Heat Transfer (9)
-
-#### Previous Year Questions (9)
 
 1. **আপেক্ষিক তাপের একক কি ?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 46]]*
    ক. \text{J/Kg}
@@ -111,8 +101,6 @@
 
 ### Off-topic / Misplaced (2)
 
-#### Previous Year Questions (2)
-
 1. **'একুশ মানে মাথা নত না করা' এই প্রতিজ্ঞা কে করেছেন?** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 447]]*  
    ক) আবুল ফজল  
    খ) শেখর আহমদ  
@@ -132,8 +120,6 @@
    explanation: Archie, created in 1990, indexed FTP file listings and is regarded as the first internet search engine.
 
 ## Engineering Mechanics & Strength of Materials (10)
-
-### Previous Year Questions (10)
 
 1. **Moment of Inertia এর একক হলো-** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
    (ক) \text{mm}^4  
@@ -227,8 +213,6 @@
 
 ## Engineering Materials & Manufacturing (7)
 
-### Previous Year Questions (7)
-
 1. **গিয়ার তৈরিতে সাধারণত ব্যবহৃত হয়-** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
    (ক) Cast Iron  
    (খ) Steel  
@@ -294,8 +278,6 @@
 
 ## Machining & Workshop Practice (6)
 
-### Previous Year Questions (6)
-
 1. **ড্রিলিং মেশিন কর্তৃক কোন অপারেশন সম্পন্ন করা হয়-** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
    (ক) Spot facing  
    (খ) Reaming  
@@ -352,8 +334,6 @@
 
 ## Industrial & Production Engineering (3)
 
-### Previous Year Questions (3)
-
 1. **Motion study chart I Therbligs symbol হল-** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
    (ক) ২১টি  
    (খ) ১৭টি  
@@ -383,8 +363,6 @@
 
 ## Engineering Drawing (1)
 
-### Previous Year Questions (1)
-
 1. **কোন Technical drawing এর ক্ষেত্রে অঙ্কিত দৈর্ঘ্য ও বস্তুর প্রকৃত দৈর্ঘ্যের অনুপাতকে বলে-** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
    (ক) Representative fraction  
    (খ) Scale  
@@ -395,8 +373,6 @@
    explanation: The representative fraction is the ratio of a length on the drawing to the corresponding real length of the object.
 
 ## Fluid Mechanics (1)
-
-### Previous Year Questions (1)
 
 1. **স্থির তরলের ক্ষেত্রে শেয়ার পীড়ন হল:** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
    (ক) সর্বোচ্চ  

@@ -1,21 +1,15 @@
 <!-- TOC START -->
-**Table of Contents** — 3 subtopics · 28 questions
+**Table of Contents** — 3 subtopics · 27 questions
 
-- [Python (14)](#python-14)
-  - [Previous Year Questions (13)](#previous-year-questions-13)
-  - [Practice Questions (1)](#practice-questions-1)
+- [Python (13)](#python-13)
 - [Mobile & Android Development (7)](#mobile--android-development-7)
-  - [Previous Year Questions (7)](#previous-year-questions-7)
 - [Visual Basic & .NET (7)](#visual-basic--net-7)
-  - [Previous Year Questions (7)](#previous-year-questions-7-1)
 
 <!-- TOC END -->
 
 ---
 
-## Python (14)
-
-### Previous Year Questions (13)
+## Python (13)
 
 1. **Which keyword is used to define a function in Python programming language?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) function  
@@ -137,20 +131,7 @@
    answer: D — 512, 64, 512  
    explanation: The `**` operator is right-associative, so `2**(3**2)` and `2**3**2` both give 2⁹ = 512, while `(2**3)**2` is 8² = 64.
 
-### Practice Questions (1)
-
-1. **Which of the following function convert a string to a float in python?** *[nipu bhai mcq clouditorg exam]*  
-   (a) int(x [,base])  
-   (b) float(x)  
-   (c) long(x [,base])  
-   (d) str(x)
-
-   answer: b — float(x)
-   explanation: The float(x) function in Python is used to convert a string or number into a floating-point value.
-
 ## Mobile & Android Development (7)
-
-### Previous Year Questions (7)
 
 1. **What is the API level of Android version 11?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 101 (ET: N/A)]*  
    (a) 24  
@@ -216,8 +197,6 @@
    explanation: An .apk is an Android Package, the installer format for Android apps.
 
 ## Visual Basic & .NET (7)
-
-### Previous Year Questions (7)
 
 1. **.NET can be used in the following-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 101 (ET: N/A)]*  
    (a) Development of Desktop Applications  

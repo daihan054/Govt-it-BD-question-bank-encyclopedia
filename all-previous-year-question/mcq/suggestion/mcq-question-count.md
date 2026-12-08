@@ -1,9 +1,9 @@
 # MCQ Question Count (Last 16 Years)
 
-Category and subcategory wise count of **previous-year questions only** from the [`mcq/`](../) folder. Book practice questions are excluded.
+Category and subcategory wise count of **previous-year questions only** from the [`mcq/`](../) folder. Practice questions are excluded.
 Sorted by count, highest first. Total **3613** previous-year questions.
 
-> Counted per CLAUDE.md RULE 1c: a question is previous-year unless every part of its `*[source]*` tag starts with `nipu bhai mcq` or `Coaching Exam`. Of 5777 question lines in the folder, **3613** are previous-year and **2164** are book practice questions.
+> Counted per CLAUDE.md RULE 1c: a question is previous-year unless every part of its `*[source]*` tag starts with `nipu bhai mcq` or `Coaching Exam`. All **3613** question lines in the folder are previous-year questions — the practice questions live in [`practice mcq questions/`](../../../practice%20mcq%20questions/) and are never counted here.
 >
 > **15** questions carry no source tag yet and are counted as previous-year, because nothing marks them as practice. Tag them when you touch them.
 

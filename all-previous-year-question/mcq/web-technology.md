@@ -2,33 +2,22 @@
 **Table of Contents** — 7 subtopics · 51 questions
 
 - [HTML, XML & Web Fundamentals (16)](#html-xml--web-fundamentals-16)
-  - [Previous Year Questions (16)](#previous-year-questions-16)
 - [PHP & Server-Side (9)](#php--server-side-9)
-  - [Previous Year Questions (9)](#previous-year-questions-9)
 - [Scripting & JavaScript (8)](#scripting--javascript-8)
-  - [Previous Year Questions (8)](#previous-year-questions-8)
 - [Web Services & APIs (7)](#web-services--apis-7)
   - [REST APIs & Message Formats (6)](#rest-apis--message-formats-6)
-    - [Previous Year Questions (6)](#previous-year-questions-6)
   - [Web Application Security (1)](#web-application-security-1)
-    - [Previous Year Questions (1)](#previous-year-questions-1)
 - [Full Stack & Web Servers (5)](#full-stack--web-servers-5)
   - [Web Servers & CMS (3)](#web-servers--cms-3)
-    - [Previous Year Questions (3)](#previous-year-questions-3)
   - [Cisco Telephony/Server Platforms (2)](#cisco-telephonyserver-platforms-2)
-    - [Previous Year Questions (2)](#previous-year-questions-2)
 - [HTTP & Status Codes (5)](#http--status-codes-5)
-  - [Previous Year Questions (5)](#previous-year-questions-5)
 - [CSS & Styling (1)](#css--styling-1)
-  - [Previous Year Questions (1)](#previous-year-questions-1-1)
 
 <!-- TOC END -->
 
 ---
 
 ## HTML, XML & Web Fundamentals (16)
-
-### Previous Year Questions (16)
 
 1. **Which one of the following is the full form of URL?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) Uniform Resource Locator  
@@ -130,8 +119,6 @@
 
 ## PHP & Server-Side (9)
 
-### Previous Year Questions (9)
-
 1. **Which is not a valid variable name in PHP?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 6 (ET: BIBM)]*  
    a) age  
    b) _age  
@@ -194,8 +181,6 @@
 
 ## Scripting & JavaScript (8)
 
-### Previous Year Questions (8)
-
 1. **Where can JavaScript code be placed in an html page?** *[Combined Bank Maintenance Engineer 2018 compact it 228 (ET: N/A)]*  
    A) <head>  
    B) <body>  
@@ -248,8 +233,6 @@
 
 ### REST APIs & Message Formats (6)
 
-#### Previous Year Questions (6)
-
 1. **Which data format is commonly used in REST API communication?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) CSV  
    B) XML  
@@ -288,8 +271,6 @@
 
 ### Web Application Security (1)
 
-#### Previous Year Questions (1)
-
 1. **Between a client and a web server, which of the following used for inspecting the data that is sent from the client to the web server and blocking attacks such as SQL injection?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 100 (ET: N/A)]*  
    (a) Cluster configuration  
    (b) Load balancing function  
@@ -299,8 +280,6 @@
 ## Full Stack & Web Servers (5)
 
 ### Web Servers & CMS (3)
-
-#### Previous Year Questions (3)
 
 1. **Which of the following is not a web server?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xix (ET: DU)]*  
    (a) Apache tomcat  
@@ -322,8 +301,6 @@
 
 ### Cisco Telephony/Server Platforms (2)
 
-#### Previous Year Questions (2)
-
 1. **What type of system is Cisco mail platform?** *[Pubali Bank Limited Officer (IT) 2012 compact it 267 (ET: N/A)]*  
    a. Linux  
    b. MAC  
@@ -337,8 +314,6 @@
    d. Cisco MCS with cisco-based MAC operating system
 
 ## HTTP & Status Codes (5)
-
-### Previous Year Questions (5)
 
 1. **What does HTTP Status Code 500 indicate?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xx (ET: DU)]*  
    (a) Bad Request  
@@ -371,8 +346,6 @@
    D) It is client-side program
 
 ## CSS & Styling (1)
-
-### Previous Year Questions (1)
 
 1. **Which CSS property is used to set the thickness or boldness of the text?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 7 (ET: BIBM)]*  
    a) font-size  

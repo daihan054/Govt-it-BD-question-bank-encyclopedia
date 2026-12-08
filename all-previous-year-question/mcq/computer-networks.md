@@ -1,57 +1,535 @@
 <!-- TOC START -->
-**Table of Contents** — 13 subtopics · 418 questions
+**Table of Contents** — 13 subtopics · 342 questions
 
-- [Application Layer Protocols (86)](#application-layer-protocols-86)
-  - [Previous Year Questions (68)](#previous-year-questions-68)
-  - [Practice Questions (18)](#practice-questions-18)
-- [Networking Fundamentals & Terminology (84)](#networking-fundamentals--terminology-84)
-  - [Core Networking Concepts & Protocols (65)](#core-networking-concepts--protocols-65)
-    - [Previous Year Questions (61)](#previous-year-questions-61)
-    - [Practice Questions (4)](#practice-questions-4)
+- [Networking Fundamentals & Terminology (80)](#networking-fundamentals--terminology-80)
+  - [Core Networking Concepts & Protocols (61)](#core-networking-concepts--protocols-61)
   - [Off-topic / Misplaced Content (10)](#off-topic--misplaced-content-10)
-    - [Previous Year Questions (10)](#previous-year-questions-10)
   - [Network Types & Topology (9)](#network-types--topology-9)
-    - [Previous Year Questions (9)](#previous-year-questions-9)
-- [Network Devices & Configuration (52)](#network-devices--configuration-52)
-  - [Previous Year Questions (39)](#previous-year-questions-39)
-  - [Practice Questions (13)](#practice-questions-13)
-- [Subnetting & IP Addressing (47)](#subnetting--ip-addressing-47)
-  - [Previous Year Questions (35)](#previous-year-questions-35)
-  - [Practice Questions (12)](#practice-questions-12)
-- [OSI & TCP-IP Model (28)](#osi--tcp-ip-model-28)
-  - [Previous Year Questions (17)](#previous-year-questions-17)
-  - [Practice Questions (11)](#practice-questions-11)
-- [Wireless & Mobile Communication (25)](#wireless--mobile-communication-25)
-  - [Previous Year Questions (23)](#previous-year-questions-23)
-  - [Practice Questions (2)](#practice-questions-2)
-- [Physical Layer & Transmission Media (21)](#physical-layer--transmission-media-21)
-  - [Previous Year Questions (16)](#previous-year-questions-16)
-  - [Practice Questions (5)](#practice-questions-5)
-- [Data Transmission & Modes (17)](#data-transmission--modes-17)
-  - [Previous Year Questions (16)](#previous-year-questions-16-1)
-  - [Practice Questions (1)](#practice-questions-1)
-- [Multiplexing & Data Rate (17)](#multiplexing--data-rate-17)
-  - [Previous Year Questions (15)](#previous-year-questions-15)
-  - [Practice Questions (2)](#practice-questions-2-1)
-- [Routing Protocols (16)](#routing-protocols-16)
-  - [Previous Year Questions (14)](#previous-year-questions-14)
-  - [Practice Questions (2)](#practice-questions-2-2)
+- [Application Layer Protocols (68)](#application-layer-protocols-68)
+- [Network Devices & Configuration (39)](#network-devices--configuration-39)
+- [Subnetting & IP Addressing (35)](#subnetting--ip-addressing-35)
+- [Wireless & Mobile Communication (23)](#wireless--mobile-communication-23)
+- [OSI & TCP-IP Model (17)](#osi--tcp-ip-model-17)
+- [Physical Layer & Transmission Media (16)](#physical-layer--transmission-media-16)
+- [Data Transmission & Modes (16)](#data-transmission--modes-16)
+- [Multiplexing & Data Rate (15)](#multiplexing--data-rate-15)
+- [Routing Protocols (14)](#routing-protocols-14)
 - [IPv6 Addressing (13)](#ipv6-addressing-13)
-  - [Previous Year Questions (13)](#previous-year-questions-13)
-- [Switching Techniques (8)](#switching-techniques-8)
-  - [Previous Year Questions (3)](#previous-year-questions-3)
-  - [Practice Questions (5)](#practice-questions-5-1)
-- [Error Detection & Correction (4)](#error-detection--correction-4)
-  - [Previous Year Questions (3)](#previous-year-questions-3-1)
-  - [Practice Questions (1)](#practice-questions-1-1)
+- [Switching Techniques (3)](#switching-techniques-3)
+- [Error Detection & Correction (3)](#error-detection--correction-3)
 
 <!-- TOC END -->
 
 ---
 
-## Application Layer Protocols (86)
+## Networking Fundamentals & Terminology (80)
 
-### Previous Year Questions (68)
+### Core Networking Concepts & Protocols (61)
+
+1. **Which command is commonly used to test network connectivity between two hosts?** *[Assistant Maintenance Engineer 28-11-2026]*  
+   A) format  
+   B) ping  
+   C) chkdsk  
+   D) netstat
+
+2. **Which Windows command displays the current IP configuration?** *[Assistant Maintenance Engineer 28-11-2026]*  
+   A) net user  
+   B) ipconfig  
+   C) diskpart  
+   D) ping
+
+3. **Which Windows command displays active network connections and listening ports?** *[Assistant Maintenance Engineer 28-11-2026]*  
+   A) dir  
+   B) copy  
+   C) netstat  
+   D) cls
+
+4. **Which protocol resolves an IPv4 address to a MAC address on a local network?** *[Assistant Maintenance Engineer 28-11-2026]*  
+   A) DNS  
+   B) ARP  
+   C) DHCP  
+   D) Default gateway
+
+5. **Which protocol is used by the ping utility to test network reachability?** *[Assistant Maintenance Engineer 28-11-2026]*  
+   A) FTP  
+   B) HTTP  
+   C) ICMP  
+   D) SMTP
+
+6. **Short Questions: 5\*2=10** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 240]]*  
+   a) Which are the transmission protocols?  
+   b) What is SSL?  
+   c) What is DHCP?  
+   d) In which layer does routing occur? e) [সম্পূর্ণ প্রশ্ন সংগ্রহ করা সম্ভব হয়নি]
+
+7. **What is the primary function of a Repeater in a computer network?** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 217]]*  
+   (a) To filter network traffic and manage bandwidth  
+   (b) To route data packets between different networks based on IP addresses  
+   (c) To regenerate and amplify signals to extend the physical length of the network  
+   (d) To connect networks with different architectures or protocols
+
+8. **(b) Which transmission medium is usually used in a LAN? What is its maximum length and bit rate? Write the name of data at different layers of the TCP/IP model.** *[Dhaka Power Distribution Company Limited Assistant Engineer (ICT) Exam Date: 17.10.2025 Time: 1 Hour, Total Marks: 100 (MCQ: 20, Written: 8×10 = 80) [bitbox it book 236]]*
+
+9. **In a network, the response and transit time is used to assess-** *[Combined Bank Officer (IT) 04.10.2024 compact it 13 (ET: BIBM)], [nipu bhai mcq clouditorg exam]*  
+   (a) Reliability  
+   (b) Longevity  
+   (c) Performance  
+   (d) Security
+
+10. **Which of these is the default port number when using HTTPS?[ HTTPS ব্যবহারের সময় ডিফল্ট পোর্ট নম্বর কোনটি? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 502]]*  
+   (a) 443  
+   (b) 80  
+   (c) 20  
+   (d) 40
+
+11. **In a network, the response and transit time is used to assess—[ নেটওয়ার্কে রেসপন্স এবং ট্রানজিট টাইম কী মূল্যায়নের জন্য ব্যবহৃত হয়? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 502]]*  
+   (a) Reliability  
+   (b) Longevity  
+   (c) Performance  
+   (d) Security
+
+12. **Given, IP address: 102.168.1.50 and Subnet Mask: 255.255.255.240** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 397]]*  
+   i. Find the range of valid host address?  
+   ii. Find Network Address?  
+   iii. Find Broadcast address?
+
+13. **Set of rules is called _____** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 6 (ET: BIBM)]*  
+   a) domain  
+   b) resource locator  
+   c) hypertext  
+   d) protocol
+
+14. **a) Write full form: DHCP and ARP** *[Financial Reporting Council Bangladesh Post: Junior IT Manager; Date: 10 May, 2024 Exam taker: FRCB; Marks: Non:60 Tech:40 [compact it 402]]*  
+   b) Answer the following question give IP  
+   192. 168.10.100/26  
+   (i) Find Network address.  
+   (ii) Maximum Number of Host.  
+   (iii) Broadcast address of the IP address  
+   9. 1.5.31 and default subnet mask  
+   250. 0.0.0
+
+15. **From the given table of IP addresses, identify which address is a Loopback address. Explain the reason behind your answer and mention the standard range of loopback addresses.** *[Bakhrabad Gas Distribution Company limited (BGDCL) Post: Assistant Engineer Date: 15 March, 2024 Exam Taker: BUET Marks: 20 MCQ; Written: 5\*8=40 [bitbox it book 382]]*
+
+16. **You are given the IP address 192.168.10.100/26. Answer the following question.** *[National Skills Development Authority – NSDA Post: Assistant Programmer; Date: 10 March, 2024 Exam Taker: NSDA; Total:100 GK:60, T:40 [bitbox it book 378]]*  
+   a) What is the subnet address?  
+   b) What is the first valid host address?  
+   b) What is the last valid host address?  
+   c) What is the broadcast address?  
+   d) What is the subnet mask?
+
+17. **Which protocol is used to send emails? [ ইমেইল পাঠানোর জন্য কোন প্রোটোকল ব্যবহৃত হয়? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 349]]*  
+   (a) FTP  
+   (b) HTTP  
+   (c) SMTP  
+   (d) SNMP
+
+18. **When a host on network A sends a message to a host on network B, which address does the router look at?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 24 (ET: BIBM)]*  
+   (a) Port  
+   (b) IP  
+   (c) Physical  
+   (d) Subnet mask  
+   Page fault occurs when *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 25 (ET: BIBM)]*  
+   (a) When a requested page is in memory  
+   (b) When a requested page is not in memory  
+   (c) When a page is corrupted  
+   (d) When an exception is thrown
+
+19. **Mapping of a known IP address to a MAC layer address is done by which of the following protocols?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 128 (ET: N/A)]*  
+   a) Dynamic Host Control Protocol (DHCP)  
+   b) Open Shorts Path First (OSP) Protocol  
+   c) Address Resolution Protocol (ARP)  
+   d) Network Address Translation (NAT)
+
+20. **A workstation has just been installed on an Ethernet LAN, but cannot communicate with the network. What should you check first?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 129 (ET: N/A)]*  
+   a) Reinstall the network protocols  
+   b) Reinstall the network interface card driver  
+   c) Verify the IP configuration on the workstation  
+   d) Verify the link status on the computer's network card
+
+21. **The combination of an IP address and a port number is known as ____.** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 86 (ET: N/A)]*  
+   a. network number  
+   b. socket address  
+   c. subnet mask number  
+   d. MAC address  
+   16. An n x n array v is- defined as follows;  
+   v[i, j]=i-j for all i, j, 1<=i <=n, 1<=j <=n  
+   The sum of the elements of the array v is- *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 86 (ET: N/A)]*  
+   a. 0  
+   b. n-1  
+   c. n^2-3n+2  
+   d. n^2(n+1)/2
+
+22. **The combination of an IP address and a port number is known as ____.** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 79 (ET: N/A)]*  
+   a. Network number  
+   b. Socket address  
+   c. Subnet mask number  
+   d. MAC address
+
+23. **The address resolution protocol (ARP) is used for-** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 79 (ET: N/A)]*  
+   a. Finding the IP address from the DNS  
+   b. Finding the IP address of the default gateway  
+   c. Finding the IP address that corresponds to a MAC address  
+   d. Finding the MAC address the corresponds to an IP address
+
+24. **Handshaking procedure takes place in ________.** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 179 (ET: N/A)]*  
+   a) TCP  
+   b) UDP  
+   c) ARP  
+   d) Both A and B
+
+25. **ARPANET stands for-** *[Bangladesh Bank Data Entry Operator (IT) 2020 compact it 189 (ET: N/A)]*  
+   a. Advanced Research Project Automatic Network  
+   b. Advanced Research Programmed Auto Network  
+   c. Advanced Research Project Agency Network  
+   d. Advanced Research Project Authorized Network
+
+26. **কম্পিউটারকে নিম্নলিখিতভাবে Internet এর সাথে সংযুক্ত করা যায়?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)]*  
+   A) Phase-line modem  
+   B) DSL  
+   C) Cable modem  
+   D) All of these
+
+27. **কোনটি প্রথম Network?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)]*  
+   A) CNNET  
+   B) NSFNET  
+   C) ASPANET  
+   D) ARPANET
+
+28. **IP address থেকে MAC address আনার protocol কোনটি?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)], [BPSC Assistant Network Engineer 2019 compact it 195 (ET: N/A)]*  
+   A) RIP  
+   B) BGP  
+   C) ARP  
+   D) TCP
+
+29. **Which of the following is not standard synchronous communication protocol?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 205 (ET: AUST)]*  
+   A) PAS  
+   B) SDLC  
+   C) SLIP  
+   D) SMTP
+
+30. **Which of the standard protocol for network management features?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 206 (ET: AUST)], [nipu bhai mcq clouditorg exam]*  
+   A) FTP  
+   B) SNA  
+   C) SNMP  
+   D) SMTP
+
+31. **A path for carrying signals between a source and a destination is known as-** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 206 (ET: AUST)], [Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 248 (ET: N/A)], [Probashi Kallyan Bank Assistant Programmer: 2019 compact it 216 (ET: AUST)], [nipu bhai mcq clouditorg exam]*  
+   A) Router  
+   B) Channel  
+   C) Link  
+   D) Block
+
+32. **Which of the following medium is used for broadband local networks?** *[Probashi Kallyan Bank Programmer: 2019 compact it 213 (ET: AUST)]*  
+   A) Coaxial  
+   B) Optic fiber  
+   C) CATV  
+   D) DUTP
+
+33. **“The time to communicate between Bangladesh and USA is the same as that to communicate between two adjacent houses is Bangladesh”- In which case is the above true?** *[Probashi Kallyan Bank Assistant Programmer: 2019 compact it 216 (ET: AUST)]*  
+   A) Satellite  
+   B) Fiber Optic  
+   C) Twisted Pair  
+   D) Radio Link
+
+34. **Which of the standard protocol for network management features?** *[Probashi Kallyan Bank Assistant Programmer: 2019 compact it 216 (ET: AUST)], [Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 250 (ET: N/A)]*  
+   A) SNMP  
+   B) SNA  
+   C) FTP  
+   D) SMTP
+
+35. **Which of the following is not a standard synchronous communication protocol?** *[Probashi Kallyan Bank Assistant Programmer: 2019 compact it 217 (ET: AUST)], [nipu bhai mcq clouditorg exam]*  
+   A) SDLC  
+   B) SLIP  
+   C) PAS  
+   D) SMTP
+
+36. **The abbreviation of bps stands for-** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 199 (ET: IBA)]*  
+   A. bytes per second  
+   B. bit per second  
+   C. bandwidth per second  
+   D. baud rate per second.
+
+37. **FTP site are often called ________** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 199 (ET: IBA)]*  
+   A. Server  
+   B. host  
+   C. groups  
+   D. domain
+
+38. **An email address has a user name, the @ symbol and the ________ computer's Name** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 200 (ET: IBA)]*  
+   A. Provider  
+   B. Host  
+   C. Server  
+   D. Client
+
+39. **Wi-Fi stands for the Wireless ________** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 200 (ET: IBA)]*  
+   A. Fidelity  
+   B. Final  
+   C. Fidel  
+   D. Field
+
+40. **Sockets and Winsock কোন ধরনের সফটওয়্যারের উদাহরণ?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 200 (ET: IBA)]*  
+   A. VCR  
+   B. DSL  
+   C. IPX  
+   D. API
+
+41. **The ratio of number of successful calls to the number of all call attempts is known as:** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 200 (ET: IBA)]*  
+   A. Call back rate (CBR)  
+   B. Call completion rate (CCR)  
+   C. Busy hour call rate (BHCR)  
+   D. Effective call rate (ECR)
+
+42. **What is the acceptance value of dividing point between the wander and jitter?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
+   A. 200 Hz  
+   B. 50 Hz  
+   C. 20 Hz  
+   D. 10 Hz
+
+43. **If the voice channel is free in PSTN then what would be the maximum data rate supported by 3.1 KHz bandwidth of voice channel?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
+   A. 4000 bps  
+   B. 5000 bps  
+   C. 6000 bps  
+   D. 8000 bps
+
+44. **Which one transfers data at the highest speed?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
+   A. UTP  
+   B. STP  
+   C. Co-axial-cable  
+   D. Fiber optic cable
+
+45. **Which one acts as the backbone of global village?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
+   A. Hardware  
+   B. Software  
+   C. Networks and connectivity  
+   D. Data
+
+46. **Which of the following defines the addressing capabilities of the networking?** *[Combined Bank Senior Officer (IT) 2018 compact it 223 (ET: DU)]*  
+   A) OSL  
+   B) NAT  
+   C) TCP  
+   D) UDP
+
+47. **How many layers are there in the software part of networking framework?** *[Combined Bank Senior Officer (IT) 2018 compact it 223 (ET: DU)]*  
+   A) Three  
+   B) Seven  
+   C) Four  
+   D) Five
+
+48. **The full form of “Wi-Fi” is-** *[Combined Bank Senior Officer (IT) 2018 compact it 224 (ET: DU)]*  
+   A) Wireless Internet  
+   B) Wireless-Fidelity  
+   C) Wireless Field  
+   D) Wireless Fiction
+
+49. **RPC provides a(an) ________ on the client side, a separate one for each remote procedure.** *[Combined 3 Bank Assistant Programmer 2018 compact it 229 (ET: N/A)]*  
+   A) stub  
+   B) identifier  
+   C) name  
+   D) process identifier
+
+50. **“The time to communicate between Bangladesh and USA is the same as that to communicate between two adjacent houses in Bangladesh,”- In which case is the above true?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 248 (ET: N/A)]*  
+   A) Fiber optic  
+   B) Satellite  
+   C) Twisted pair  
+   D) Radio link
+
+51. **Which of the following is not a standard synchronous communication protocol?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 250 (ET: N/A)]*  
+   A) SDLC  
+   B) PAS  
+   C) SLIP  
+   D) SMTP
+
+52. **Which of the following medium is used for broadband local networks?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 250 (ET: N/A)]*  
+   A) Coaxial  
+   B) Optic fiber  
+   C) CATV  
+   D) UTP
+
+53. **Which of the following is an example of a client server model?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 250 (ET: N/A)]*  
+   A) TELNET  
+   B) FTP  
+   C) DNS  
+   D) All
+
+54. **In client server system what does the client program?** *[DESCO Assistant Engineer (CSE) 2016 compact it 258 (ET: N/A)]*  
+   a. Share data with other computer  
+   b. Serve information to others computer  
+   c. control others connected computers  
+   d. Asked for information
+
+55. **Typical data transfer rates in LAN are of the order of-** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 242 (ET: N/A)]*  
+   A) Bits per sec  
+   B) Kilobits per sec  
+   C) Megabits per sec  
+   D) None of them
+
+56. **What type of architecture does Skype use while conversation?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 259 (ET: N/A)]*  
+   A) Client Server Architecture  
+   B) Peer to Peer Architecture  
+   C) Service oriented architecture  
+   D) MVC architecture
+
+57. **Which approach is used in the client server model of the cluster?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 261 (ET: N/A)]*  
+   A) Load configuration  
+   B) FIFO  
+   C) LIFO  
+   D) Round robin
+
+58. **An administrator would like to monitor the network to evaluate which employees are using an excessive amount of bandwidth on peer to peer sharing services. Which of the following monitoring techniques would be best?** *[Pubali Bank Limited Officer (IT) 2012 compact it 266 (ET: N/A)]*  
+   a. Stateful packet inspection  
+   b. Load balancing  
+   c. Packet sniffing  
+   d. Throughput testing
+
+59. **Rules used to establish & maintain communication is called ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 271 (ET: N/A)]*  
+   a. Dialogue  
+   b. Protocol  
+   c. Agenda  
+   d. Constraint
+
+60. **Which of the following does not require a computer for transmission?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 271 (ET: N/A)]*  
+   a. E-mail  
+   b. Fax  
+   c. Webiner  
+   d. Video conferencing
+
+**Starlink একটি-** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 45]]*
+   ক. কম্পিউটার
+   খ. সফটওয়্যার
+   গ. স্যাটেলাইট
+   ঘ. ইন্টারনেট সেবাদানকারী প্রতিষ্ঠান
+
+61. **Answer the following short questions: 5*2=10 \*\*(Bangladesh Computer Council (BCC) Post: AP/TW Mark: 4*10=40; Date: 18 Oct 2025) \*\*** *[bitbox it book 242]*  
+   a. What is API?  
+   b. What is the port number of DNS?  
+   c. Why is NAND called a universal gate?  
+   d. What is the private IP address range for Class B? e. Which protocol is used to send mail?
+
+### Off-topic / Misplaced Content (10)
+
+1. **Fill in the blanks: (05)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 316]]*  
+   (a) You cannot count ________ him to get the job done.  
+   (b) We must adapt ourselves ________ all circumstances.  
+   (c) No sooner had I seen the bird ________ it flew away.  
+   (d) He speaks ________ he were a scientist. (e) If I ________ you, I wouldn't risk it.
+
+2. **On a 2 km road, a total of 201 trees are planted on the side of the road at equal distances. How many such trees will be planted on a 50 km road such that the distance between two consecutive trees is the same as that of the consecutive trees on the 2 km road. [ একটি ২ কিমি রাস্তার পাশে সমান দূরত্বে মোট ২০১টি গাছ লাগানো হয়েছে। যদি ৫০ কিমি রাস্তার পাশে একই ধরণের গাছ লাগানো হয়, যেখানে দুটি গাছের মধ্যে দূরত্ব একই থাকে, কতটি গাছ লাগানো হবে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 495]]*  
+   (a) 501  
+   (b) 1000  
+   (c) 5000  
+   (d) 5001
+
+3. **Which of the following ecosystem covers the largest area of the earth’s surface?[ পৃথিবীর সর্বাধিক এলাকা আচ্ছাদিত ইকোসিস্টেম কোনটি? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 498]]*  
+   (a) Desert Ecosystem  
+   (b) Grassland Ecosystem  
+   (c) Mountain Ecosystem  
+   (d) Marine Ecosystem
+
+4. **What does Cross-validation mean in AI?[ AI-তে ক্রস-ভ্যালিডেশন (Cross-validation) বলতে কী বোঝায়? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 503]]*  
+   (a) The process of training a model on a neural network  
+   (b) The process of training model on multiple datasets  
+   (c) The process of splitting data into training and testing sets  
+   (d) The technique for evaluating model performance using multiple subsets of data
+
+5. **What is the name of American built spacecraft landed in the lunar's southern polar region on February 22, 2024? [ ২২শে ফেব্রুয়ারি ২০২৪ সালে চাঁদের দক্ষিণ মেরু অঞ্চলে অবতরণকারী আমেরিকান মহাকাশযানটির নাম কী? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 342]]*  
+   (a) Apollo-17  
+   (b) Odysseus  
+   (c) Chandrayaan-3  
+   (d) Luna-25
+
+6. **The Manager said, “Well, what can I do for you?”** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 344]]*  
+   (a) The Manager asked what he could do for him.  
+   (b) The Manager wondered what he could do for him.  
+   (c) The Manager wanted to know what he could do for him.  
+   (d) The Manager said that he could do anything for him.
+
+7. **Which one of the following statements is false?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 103 (ET: N/A)]*  
+   (a) Data mining is considered as a process of extracting data from large data sets  
+   (b) Data warehouse is the process of pooling all the relevant data together.  
+   (c) Data warehouse is created with the data generated by data mining for future use.  
+   (d) None of the above statements is false
+
+8. **Which of the following statements is false?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 103 (ET: N/A)]*  
+   (a) 64-bit processor is more capable than a 32-bit processor because it can handle more data at once  
+   (b) A Computer works with Hexa-Decimal number system  
+   (c) A 32-bit system can access 232 memory addresses  
+   (d) None of the above statements is false
+
+9. **Which one of the following statements is true?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 104 (ET: N/A)]*  
+   (a) Cache memory is a small amount of memory which is a part of the Random-Access memory  
+   (b) Cache memory is used to temporarily hold instructions and data that the CPU is likely to reuse  
+   (c) Cache Memory is cheaper memory  
+   (d) All of the above statements are true
+
+10. **Answer the following questions (i–x)** *[compact it 522]*  
+   i. Which organization was created as a result of the language movement?  
+   ii. UNDP works in different countries and territories to eradicate poverty while protecting the planet. The headquarters of UNDP is located in which country?  
+   iii. On 17 November 2015, UNESCO declared International Day for Universal Access to Information. Which day is observed as International Information Day?  
+   iv. In which year did the first coal-fired Ultra Super Critical Thermal Power Plant start the commercial power supply to the national grid of Bangladesh?  
+   v. What is the name of the first Bangladeshi film at the Oscars?  
+   vi. Which campaign works toward building an international consensus and sustained global movement of leaders and citizens to eliminate nuclear weapons?  
+   vii. American poet and activist Allen Ginsberg wrote a poem, inspired by the plight of the East Bengali refugees from the 1971 Bangladesh Liberation War. What is the name of the poem?  
+   viii. How many priority sector(s) fall under the Blue Economy for Bangladesh?  
+   ix. What is the hardest substance available on earth?  
+   x. As per the declaration of the government, Bangladesh will turn into ‘Smart Bangladesh’ by which year?
+
+### Network Types & Topology (9)
+
+1. **What type of network provides access to the regional service providers and typically span distances greater than 100 miles?** *[Probashi Kallyan Bank Programmer: 2019 compact it 211 (ET: AUST)]*  
+   A) LAN  
+   B) MAN  
+   C) WAN  
+   D) WLAN
+
+2. **Which one is an example of hybrid network?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 199 (ET: IBA)]*  
+   A. LAN  
+   B. RAN  
+   C. WAN  
+   D. TAN
+
+3. **Which one of the following is a private network based on public network?** *[BPSC Assistant Maintenance Engineer 2019 compact it 193 (ET: N/A)]*  
+   (a) Local Area Network  
+   (b) Virtual Private Network  
+   (c) Storage Area Network  
+   (d) Enterprise Private Network
+
+4. **Extranet allows-** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 239 (ET: N/A)]*  
+   A) insiders only  
+   B) authorized outsides only  
+   C) all outside  
+   D) both inside and authentic outsides
+
+5. **Distributed Queue Dual Bus is a standard for------** *[Combined Bank Maintenance Engineer 2018 compact it 228 (ET: N/A)]*  
+   A) MAN  
+   B) LAN  
+   C) WAN  
+   D) Wireless LAN
+
+6. **Distributed Queue Dual Bus is a standard for-** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 250 (ET: N/A)]*  
+   A) MAN  
+   B) WAN  
+   C) Wireless LAN  
+   D) PAN
+
+7. **A network that requires human intervention of route signals is called a-** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 250 (ET: N/A)]*  
+   A) T-switched network  
+   B) Bus network  
+   C) Ring network  
+   D) Star network
+
+8. **A communication network which is used by large organizations over regional, national or global area is called-** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 251 (ET: N/A)]*  
+   A) LAN  
+   B) WAN  
+   C) MAN  
+   D) Intranet
+
+9. **Whole network will break if node is defect in which network topology?** *[Bangladesh Bank Assistant Programmer 2016 compact it 245 (ET: N/A)]*  
+   A) Star  
+   B) Bus  
+   C) Mesh  
+   D) Hybrid
+
+## Application Layer Protocols (68)
 
 1. **What is the default port number of HTTPS?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) 22  
@@ -465,656 +943,7 @@
    c. Variable Optical Internet Protocol  
    d. None of these
 
-### Practice Questions (18)
-
-1. **The range of port numbers (16-bit) is** *[nipu bhai mcq clouditorg exam]*  
-   (a) 0 to 65535  
-   (b) 0 to 255  
-   (c) 0 to 1023 only  
-   (d) 1 to 32767
-
-2. **SSH uses port number** *[nipu bhai mcq clouditorg exam]*  
-   (a) 21  
-   (b) 23  
-   (c) 25  
-   (d) 22
-
-3. **DNS is used to** *[nipu bhai mcq clouditorg exam]*  
-   (a) give IP addresses automatically  
-   (b) encrypt traffic  
-   (c) convert a domain name to an IP address  
-   (d) filter packets
-
-4. **The DNS record that shows the mail server of a domain is** *[nipu bhai mcq clouditorg exam]*  
-   (a) A  
-   (b) MX  
-   (c) NS  
-   (d) PTR
-
-5. **The first message sent by a DHCP client is** *[nipu bhai mcq clouditorg exam]*  
-   (a) Discover  
-   (b) Offer  
-   (c) Request  
-   (d) Acknowledge
-
-6. **The DHCP server listens on UDP port** *[nipu bhai mcq clouditorg exam]*  
-   (a) 53  
-   (b) 68  
-   (c) 25  
-   (d) 67
-
-7. **A bank employee uses Microsoft Outlook to receive emails. Which protocol downloads emails to the local computer and usually removes them from the mail server?** *[nipu bhai mcq clouditorg exam]*  
-   (a) SMTP  
-   (b) IMAP  
-   (c) POP3  
-   (d) SNMP
-
-8. **What is the Port number of HTTPS?** *[nipu bhai mcq clouditorg exam]*  
-   (a) 21  
-   (b) 25  
-   (c) 80  
-   (d) 443
-
-9. **HTTP stands for** *[nipu bhai mcq clouditorg exam]*  
-   (a) Hyper Text Transfer Protocol  
-   (b) HighText Transfer Program  
-   (c) Hyper Transfer Text Process  
-   (d) Hyper Tool Transfer Protocol
-
-10. **What is DHCP?** *[nipu bhai mcq clouditorg exam]*  
-   (a) Dynamic Host Configuration Protocol  
-   (b) Data Host Control Protocol  
-   (c) Digital Hypertext Configuration Protocol  
-   (d) Dynamic Hardware Communication Protocol
-
-11. **Which protocol is used to send an email over the Internet?** *[nipu bhai mcq clouditorg exam]*  
-   (a) FTP  
-   (b) SMTP  
-   (c) HTTP  
-   (d) SNMP
-
-12. **Which of the following does Domain Name to IP mapping?** *[nipu bhai mcq clouditorg exam]*  
-   (a) HTTP  
-   (b) SMTP  
-   (c) DNS  
-   (d) Telnet
-
-13. **Which of the following does the FTP protocol use?** *[nipu bhai mcq clouditorg exam]*  
-   (a) IP  
-   (b) TCP  
-   (c) UDP  
-   (d) SMTP
-
-14. **What is the default port number of HTTP?** *[nipu bhai mcq clouditorg exam]*  
-   (a) 443  
-   (b) 21  
-   (c) 25  
-   (d) 80
-
-15. **DNS client is called** *[nipu bhai mcq clouditorg exam]*  
-   (a) DNS server  
-   (b) DNS Name  
-   (c) DNS resolver  
-   (d) DNS inquirer
-
-16. **Entire hostname can have maximum** *[nipu bhai mcq clouditorg exam]*  
-   (a) 511 characters  
-   (b) 255 characters  
-   (c) 127 characters  
-   (d) 31 characters
-
-17. **Wildcard domain labels begin with** *[nipu bhai mcq clouditorg exam]*  
-   (a) .  
-   (b) 0
-
-18. **Correct statement about IRC** *[nipu bhai mcq clouditorg exam]*  
-   (a) sends messages in virtual time  
-   (b) it is an application layer protocol  
-   (c) works on proxy model  
-   (d) all of these
-
-## Networking Fundamentals & Terminology (84)
-
-### Core Networking Concepts & Protocols (65)
-
-#### Previous Year Questions (61)
-
-1. **Which command is commonly used to test network connectivity between two hosts?** *[Assistant Maintenance Engineer 28-11-2026]*  
-   A) format  
-   B) ping  
-   C) chkdsk  
-   D) netstat
-
-2. **Which Windows command displays the current IP configuration?** *[Assistant Maintenance Engineer 28-11-2026]*  
-   A) net user  
-   B) ipconfig  
-   C) diskpart  
-   D) ping
-
-3. **Which Windows command displays active network connections and listening ports?** *[Assistant Maintenance Engineer 28-11-2026]*  
-   A) dir  
-   B) copy  
-   C) netstat  
-   D) cls
-
-4. **Which protocol resolves an IPv4 address to a MAC address on a local network?** *[Assistant Maintenance Engineer 28-11-2026]*  
-   A) DNS  
-   B) ARP  
-   C) DHCP  
-   D) Default gateway
-
-5. **Which protocol is used by the ping utility to test network reachability?** *[Assistant Maintenance Engineer 28-11-2026]*  
-   A) FTP  
-   B) HTTP  
-   C) ICMP  
-   D) SMTP
-
-6. **Short Questions: 5\*2=10** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 240]]*  
-   a) Which are the transmission protocols?  
-   b) What is SSL?  
-   c) What is DHCP?  
-   d) In which layer does routing occur? e) [সম্পূর্ণ প্রশ্ন সংগ্রহ করা সম্ভব হয়নি]
-
-7. **What is the primary function of a Repeater in a computer network?** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 217]]*  
-   (a) To filter network traffic and manage bandwidth  
-   (b) To route data packets between different networks based on IP addresses  
-   (c) To regenerate and amplify signals to extend the physical length of the network  
-   (d) To connect networks with different architectures or protocols
-
-8. **(b) Which transmission medium is usually used in a LAN? What is its maximum length and bit rate? Write the name of data at different layers of the TCP/IP model.** *[Dhaka Power Distribution Company Limited Assistant Engineer (ICT) Exam Date: 17.10.2025 Time: 1 Hour, Total Marks: 100 (MCQ: 20, Written: 8×10 = 80) [bitbox it book 236]]*
-
-9. **In a network, the response and transit time is used to assess-** *[Combined Bank Officer (IT) 04.10.2024 compact it 13 (ET: BIBM)], [nipu bhai mcq clouditorg exam]*  
-   (a) Reliability  
-   (b) Longevity  
-   (c) Performance  
-   (d) Security
-
-10. **Which of these is the default port number when using HTTPS?[ HTTPS ব্যবহারের সময় ডিফল্ট পোর্ট নম্বর কোনটি? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 502]]*  
-   (a) 443  
-   (b) 80  
-   (c) 20  
-   (d) 40
-
-11. **In a network, the response and transit time is used to assess—[ নেটওয়ার্কে রেসপন্স এবং ট্রানজিট টাইম কী মূল্যায়নের জন্য ব্যবহৃত হয়? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 502]]*  
-   (a) Reliability  
-   (b) Longevity  
-   (c) Performance  
-   (d) Security
-
-12. **Given, IP address: 102.168.1.50 and Subnet Mask: 255.255.255.240** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 397]]*  
-   i. Find the range of valid host address?  
-   ii. Find Network Address?  
-   iii. Find Broadcast address?
-
-13. **Set of rules is called _____** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 6 (ET: BIBM)]*  
-   a) domain  
-   b) resource locator  
-   c) hypertext  
-   d) protocol
-
-14. **a) Write full form: DHCP and ARP** *[Financial Reporting Council Bangladesh Post: Junior IT Manager; Date: 10 May, 2024 Exam taker: FRCB; Marks: Non:60 Tech:40 [compact it 402]]*  
-   b) Answer the following question give IP  
-   192. 168.10.100/26  
-   (i) Find Network address.  
-   (ii) Maximum Number of Host.  
-   (iii) Broadcast address of the IP address  
-   9. 1.5.31 and default subnet mask  
-   250. 0.0.0
-
-15. **From the given table of IP addresses, identify which address is a Loopback address. Explain the reason behind your answer and mention the standard range of loopback addresses.** *[Bakhrabad Gas Distribution Company limited (BGDCL) Post: Assistant Engineer Date: 15 March, 2024 Exam Taker: BUET Marks: 20 MCQ; Written: 5\*8=40 [bitbox it book 382]]*
-
-16. **You are given the IP address 192.168.10.100/26. Answer the following question.** *[National Skills Development Authority – NSDA Post: Assistant Programmer; Date: 10 March, 2024 Exam Taker: NSDA; Total:100 GK:60, T:40 [bitbox it book 378]]*  
-   a) What is the subnet address?  
-   b) What is the first valid host address?  
-   b) What is the last valid host address?  
-   c) What is the broadcast address?  
-   d) What is the subnet mask?
-
-17. **Which protocol is used to send emails? [ ইমেইল পাঠানোর জন্য কোন প্রোটোকল ব্যবহৃত হয়? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 349]]*  
-   (a) FTP  
-   (b) HTTP  
-   (c) SMTP  
-   (d) SNMP
-
-18. **When a host on network A sends a message to a host on network B, which address does the router look at?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 24 (ET: BIBM)]*  
-   (a) Port  
-   (b) IP  
-   (c) Physical  
-   (d) Subnet mask  
-   Page fault occurs when *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 25 (ET: BIBM)]*  
-   (a) When a requested page is in memory  
-   (b) When a requested page is not in memory  
-   (c) When a page is corrupted  
-   (d) When an exception is thrown
-
-19. **Mapping of a known IP address to a MAC layer address is done by which of the following protocols?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 128 (ET: N/A)]*  
-   a) Dynamic Host Control Protocol (DHCP)  
-   b) Open Shorts Path First (OSP) Protocol  
-   c) Address Resolution Protocol (ARP)  
-   d) Network Address Translation (NAT)
-
-20. **A workstation has just been installed on an Ethernet LAN, but cannot communicate with the network. What should you check first?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 129 (ET: N/A)]*  
-   a) Reinstall the network protocols  
-   b) Reinstall the network interface card driver  
-   c) Verify the IP configuration on the workstation  
-   d) Verify the link status on the computer's network card
-
-21. **The combination of an IP address and a port number is known as ____.** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 86 (ET: N/A)]*  
-   a. network number  
-   b. socket address  
-   c. subnet mask number  
-   d. MAC address  
-   16. An n x n array v is- defined as follows;  
-   v[i, j]=i-j for all i, j, 1<=i <=n, 1<=j <=n  
-   The sum of the elements of the array v is- *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 86 (ET: N/A)]*  
-   a. 0  
-   b. n-1  
-   c. n^2-3n+2  
-   d. n^2(n+1)/2
-
-22. **The combination of an IP address and a port number is known as ____.** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 79 (ET: N/A)]*  
-   a. Network number  
-   b. Socket address  
-   c. Subnet mask number  
-   d. MAC address
-
-23. **The address resolution protocol (ARP) is used for-** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 79 (ET: N/A)]*  
-   a. Finding the IP address from the DNS  
-   b. Finding the IP address of the default gateway  
-   c. Finding the IP address that corresponds to a MAC address  
-   d. Finding the MAC address the corresponds to an IP address
-
-24. **Handshaking procedure takes place in ________.** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 179 (ET: N/A)]*  
-   a) TCP  
-   b) UDP  
-   c) ARP  
-   d) Both A and B
-
-25. **ARPANET stands for-** *[Bangladesh Bank Data Entry Operator (IT) 2020 compact it 189 (ET: N/A)]*  
-   a. Advanced Research Project Automatic Network  
-   b. Advanced Research Programmed Auto Network  
-   c. Advanced Research Project Agency Network  
-   d. Advanced Research Project Authorized Network
-
-26. **কম্পিউটারকে নিম্নলিখিতভাবে Internet এর সাথে সংযুক্ত করা যায়?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)]*  
-   A) Phase-line modem  
-   B) DSL  
-   C) Cable modem  
-   D) All of these
-
-27. **কোনটি প্রথম Network?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)]*  
-   A) CNNET  
-   B) NSFNET  
-   C) ASPANET  
-   D) ARPANET
-
-28. **IP address থেকে MAC address আনার protocol কোনটি?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)], [BPSC Assistant Network Engineer 2019 compact it 195 (ET: N/A)]*  
-   A) RIP  
-   B) BGP  
-   C) ARP  
-   D) TCP
-
-29. **Which of the following is not standard synchronous communication protocol?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 205 (ET: AUST)]*  
-   A) PAS  
-   B) SDLC  
-   C) SLIP  
-   D) SMTP
-
-30. **Which of the standard protocol for network management features?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 206 (ET: AUST)], [nipu bhai mcq clouditorg exam]*  
-   A) FTP  
-   B) SNA  
-   C) SNMP  
-   D) SMTP
-
-31. **A path for carrying signals between a source and a destination is known as-** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 206 (ET: AUST)], [Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 248 (ET: N/A)], [Probashi Kallyan Bank Assistant Programmer: 2019 compact it 216 (ET: AUST)], [nipu bhai mcq clouditorg exam]*  
-   A) Router  
-   B) Channel  
-   C) Link  
-   D) Block
-
-32. **Which of the following medium is used for broadband local networks?** *[Probashi Kallyan Bank Programmer: 2019 compact it 213 (ET: AUST)]*  
-   A) Coaxial  
-   B) Optic fiber  
-   C) CATV  
-   D) DUTP
-
-33. **“The time to communicate between Bangladesh and USA is the same as that to communicate between two adjacent houses is Bangladesh”- In which case is the above true?** *[Probashi Kallyan Bank Assistant Programmer: 2019 compact it 216 (ET: AUST)]*  
-   A) Satellite  
-   B) Fiber Optic  
-   C) Twisted Pair  
-   D) Radio Link
-
-34. **Which of the standard protocol for network management features?** *[Probashi Kallyan Bank Assistant Programmer: 2019 compact it 216 (ET: AUST)], [Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 250 (ET: N/A)]*  
-   A) SNMP  
-   B) SNA  
-   C) FTP  
-   D) SMTP
-
-35. **Which of the following is not a standard synchronous communication protocol?** *[Probashi Kallyan Bank Assistant Programmer: 2019 compact it 217 (ET: AUST)], [nipu bhai mcq clouditorg exam]*  
-   A) SDLC  
-   B) SLIP  
-   C) PAS  
-   D) SMTP
-
-36. **The abbreviation of bps stands for-** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 199 (ET: IBA)]*  
-   A. bytes per second  
-   B. bit per second  
-   C. bandwidth per second  
-   D. baud rate per second.
-
-37. **FTP site are often called ________** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 199 (ET: IBA)]*  
-   A. Server  
-   B. host  
-   C. groups  
-   D. domain
-
-38. **An email address has a user name, the @ symbol and the ________ computer's Name** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 200 (ET: IBA)]*  
-   A. Provider  
-   B. Host  
-   C. Server  
-   D. Client
-
-39. **Wi-Fi stands for the Wireless ________** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 200 (ET: IBA)]*  
-   A. Fidelity  
-   B. Final  
-   C. Fidel  
-   D. Field
-
-40. **Sockets and Winsock কোন ধরনের সফটওয়্যারের উদাহরণ?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 200 (ET: IBA)]*  
-   A. VCR  
-   B. DSL  
-   C. IPX  
-   D. API
-
-41. **The ratio of number of successful calls to the number of all call attempts is known as:** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 200 (ET: IBA)]*  
-   A. Call back rate (CBR)  
-   B. Call completion rate (CCR)  
-   C. Busy hour call rate (BHCR)  
-   D. Effective call rate (ECR)
-
-42. **What is the acceptance value of dividing point between the wander and jitter?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
-   A. 200 Hz  
-   B. 50 Hz  
-   C. 20 Hz  
-   D. 10 Hz
-
-43. **If the voice channel is free in PSTN then what would be the maximum data rate supported by 3.1 KHz bandwidth of voice channel?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
-   A. 4000 bps  
-   B. 5000 bps  
-   C. 6000 bps  
-   D. 8000 bps
-
-44. **Which one transfers data at the highest speed?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
-   A. UTP  
-   B. STP  
-   C. Co-axial-cable  
-   D. Fiber optic cable
-
-45. **Which one acts as the backbone of global village?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
-   A. Hardware  
-   B. Software  
-   C. Networks and connectivity  
-   D. Data
-
-46. **Which of the following defines the addressing capabilities of the networking?** *[Combined Bank Senior Officer (IT) 2018 compact it 223 (ET: DU)]*  
-   A) OSL  
-   B) NAT  
-   C) TCP  
-   D) UDP
-
-47. **How many layers are there in the software part of networking framework?** *[Combined Bank Senior Officer (IT) 2018 compact it 223 (ET: DU)]*  
-   A) Three  
-   B) Seven  
-   C) Four  
-   D) Five
-
-48. **The full form of “Wi-Fi” is-** *[Combined Bank Senior Officer (IT) 2018 compact it 224 (ET: DU)]*  
-   A) Wireless Internet  
-   B) Wireless-Fidelity  
-   C) Wireless Field  
-   D) Wireless Fiction
-
-49. **RPC provides a(an) ________ on the client side, a separate one for each remote procedure.** *[Combined 3 Bank Assistant Programmer 2018 compact it 229 (ET: N/A)]*  
-   A) stub  
-   B) identifier  
-   C) name  
-   D) process identifier
-
-50. **“The time to communicate between Bangladesh and USA is the same as that to communicate between two adjacent houses in Bangladesh,”- In which case is the above true?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 248 (ET: N/A)]*  
-   A) Fiber optic  
-   B) Satellite  
-   C) Twisted pair  
-   D) Radio link
-
-51. **Which of the following is not a standard synchronous communication protocol?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 250 (ET: N/A)]*  
-   A) SDLC  
-   B) PAS  
-   C) SLIP  
-   D) SMTP
-
-52. **Which of the following medium is used for broadband local networks?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 250 (ET: N/A)]*  
-   A) Coaxial  
-   B) Optic fiber  
-   C) CATV  
-   D) UTP
-
-53. **Which of the following is an example of a client server model?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 250 (ET: N/A)]*  
-   A) TELNET  
-   B) FTP  
-   C) DNS  
-   D) All
-
-54. **In client server system what does the client program?** *[DESCO Assistant Engineer (CSE) 2016 compact it 258 (ET: N/A)]*  
-   a. Share data with other computer  
-   b. Serve information to others computer  
-   c. control others connected computers  
-   d. Asked for information
-
-55. **Typical data transfer rates in LAN are of the order of-** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 242 (ET: N/A)]*  
-   A) Bits per sec  
-   B) Kilobits per sec  
-   C) Megabits per sec  
-   D) None of them
-
-56. **What type of architecture does Skype use while conversation?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 259 (ET: N/A)]*  
-   A) Client Server Architecture  
-   B) Peer to Peer Architecture  
-   C) Service oriented architecture  
-   D) MVC architecture
-
-57. **Which approach is used in the client server model of the cluster?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 261 (ET: N/A)]*  
-   A) Load configuration  
-   B) FIFO  
-   C) LIFO  
-   D) Round robin
-
-58. **An administrator would like to monitor the network to evaluate which employees are using an excessive amount of bandwidth on peer to peer sharing services. Which of the following monitoring techniques would be best?** *[Pubali Bank Limited Officer (IT) 2012 compact it 266 (ET: N/A)]*  
-   a. Stateful packet inspection  
-   b. Load balancing  
-   c. Packet sniffing  
-   d. Throughput testing
-
-59. **Rules used to establish & maintain communication is called ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 271 (ET: N/A)]*  
-   a. Dialogue  
-   b. Protocol  
-   c. Agenda  
-   d. Constraint
-
-60. **Which of the following does not require a computer for transmission?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 271 (ET: N/A)]*  
-   a. E-mail  
-   b. Fax  
-   c. Webiner  
-   d. Video conferencing
-
-**Starlink একটি-** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 45]]*
-   ক. কম্পিউটার
-   খ. সফটওয়্যার
-   গ. স্যাটেলাইট
-   ঘ. ইন্টারনেট সেবাদানকারী প্রতিষ্ঠান
-
-61. **Answer the following short questions: 5*2=10 \*\*(Bangladesh Computer Council (BCC) Post: AP/TW Mark: 4*10=40; Date: 18 Oct 2025) \*\*** *[bitbox it book 242]*  
-   a. What is API?  
-   b. What is the port number of DNS?  
-   c. Why is NAND called a universal gate?  
-   d. What is the private IP address range for Class B? e. Which protocol is used to send mail?
-
-#### Practice Questions (4)
-
-1. **The server that stores the Active Directory database and checks logins is the** *[nipu bhai mcq clouditorg exam]*  
-   (a) Print server  
-   (b) DHCP relay  
-   (c) Domain Controller  
-   (d) Web proxy
-
-2. **What is the internet?** *[nipu bhai mcq clouditorg exam]*  
-   (a) A network of interconnected local area networks  
-   (b) A collection of unrelated computers  
-   (c) Interconnection of wide area networks  
-   (d) A single network
-
-3. **MAC Address কয় bit?** *[nipu bhai mcq clouditorg exam]*  
-   (a) 32  
-   (b) 48  
-   (c) 64  
-   (d) 128
-
-4. **Which server allows LAN users to share data?** *[nipu bhai mcq clouditorg exam]*  
-   (a) Data server  
-   (b) Point server  
-   (c) File server  
-   (d) Communication server
-
-### Off-topic / Misplaced Content (10)
-
-#### Previous Year Questions (10)
-
-1. **Fill in the blanks: (05)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 316]]*  
-   (a) You cannot count ________ him to get the job done.  
-   (b) We must adapt ourselves ________ all circumstances.  
-   (c) No sooner had I seen the bird ________ it flew away.  
-   (d) He speaks ________ he were a scientist. (e) If I ________ you, I wouldn't risk it.
-
-2. **On a 2 km road, a total of 201 trees are planted on the side of the road at equal distances. How many such trees will be planted on a 50 km road such that the distance between two consecutive trees is the same as that of the consecutive trees on the 2 km road. [ একটি ২ কিমি রাস্তার পাশে সমান দূরত্বে মোট ২০১টি গাছ লাগানো হয়েছে। যদি ৫০ কিমি রাস্তার পাশে একই ধরণের গাছ লাগানো হয়, যেখানে দুটি গাছের মধ্যে দূরত্ব একই থাকে, কতটি গাছ লাগানো হবে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 495]]*  
-   (a) 501  
-   (b) 1000  
-   (c) 5000  
-   (d) 5001
-
-3. **Which of the following ecosystem covers the largest area of the earth’s surface?[ পৃথিবীর সর্বাধিক এলাকা আচ্ছাদিত ইকোসিস্টেম কোনটি? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 498]]*  
-   (a) Desert Ecosystem  
-   (b) Grassland Ecosystem  
-   (c) Mountain Ecosystem  
-   (d) Marine Ecosystem
-
-4. **What does Cross-validation mean in AI?[ AI-তে ক্রস-ভ্যালিডেশন (Cross-validation) বলতে কী বোঝায়? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 503]]*  
-   (a) The process of training a model on a neural network  
-   (b) The process of training model on multiple datasets  
-   (c) The process of splitting data into training and testing sets  
-   (d) The technique for evaluating model performance using multiple subsets of data
-
-5. **What is the name of American built spacecraft landed in the lunar's southern polar region on February 22, 2024? [ ২২শে ফেব্রুয়ারি ২০২৪ সালে চাঁদের দক্ষিণ মেরু অঞ্চলে অবতরণকারী আমেরিকান মহাকাশযানটির নাম কী? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 342]]*  
-   (a) Apollo-17  
-   (b) Odysseus  
-   (c) Chandrayaan-3  
-   (d) Luna-25
-
-6. **The Manager said, “Well, what can I do for you?”** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 344]]*  
-   (a) The Manager asked what he could do for him.  
-   (b) The Manager wondered what he could do for him.  
-   (c) The Manager wanted to know what he could do for him.  
-   (d) The Manager said that he could do anything for him.
-
-7. **Which one of the following statements is false?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 103 (ET: N/A)]*  
-   (a) Data mining is considered as a process of extracting data from large data sets  
-   (b) Data warehouse is the process of pooling all the relevant data together.  
-   (c) Data warehouse is created with the data generated by data mining for future use.  
-   (d) None of the above statements is false
-
-8. **Which of the following statements is false?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 103 (ET: N/A)]*  
-   (a) 64-bit processor is more capable than a 32-bit processor because it can handle more data at once  
-   (b) A Computer works with Hexa-Decimal number system  
-   (c) A 32-bit system can access 232 memory addresses  
-   (d) None of the above statements is false
-
-9. **Which one of the following statements is true?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 104 (ET: N/A)]*  
-   (a) Cache memory is a small amount of memory which is a part of the Random-Access memory  
-   (b) Cache memory is used to temporarily hold instructions and data that the CPU is likely to reuse  
-   (c) Cache Memory is cheaper memory  
-   (d) All of the above statements are true
-
-10. **Answer the following questions (i–x)** *[compact it 522]*  
-   i. Which organization was created as a result of the language movement?  
-   ii. UNDP works in different countries and territories to eradicate poverty while protecting the planet. The headquarters of UNDP is located in which country?  
-   iii. On 17 November 2015, UNESCO declared International Day for Universal Access to Information. Which day is observed as International Information Day?  
-   iv. In which year did the first coal-fired Ultra Super Critical Thermal Power Plant start the commercial power supply to the national grid of Bangladesh?  
-   v. What is the name of the first Bangladeshi film at the Oscars?  
-   vi. Which campaign works toward building an international consensus and sustained global movement of leaders and citizens to eliminate nuclear weapons?  
-   vii. American poet and activist Allen Ginsberg wrote a poem, inspired by the plight of the East Bengali refugees from the 1971 Bangladesh Liberation War. What is the name of the poem?  
-   viii. How many priority sector(s) fall under the Blue Economy for Bangladesh?  
-   ix. What is the hardest substance available on earth?  
-   x. As per the declaration of the government, Bangladesh will turn into ‘Smart Bangladesh’ by which year?
-
-### Network Types & Topology (9)
-
-#### Previous Year Questions (9)
-
-1. **What type of network provides access to the regional service providers and typically span distances greater than 100 miles?** *[Probashi Kallyan Bank Programmer: 2019 compact it 211 (ET: AUST)]*  
-   A) LAN  
-   B) MAN  
-   C) WAN  
-   D) WLAN
-
-2. **Which one is an example of hybrid network?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 199 (ET: IBA)]*  
-   A. LAN  
-   B. RAN  
-   C. WAN  
-   D. TAN
-
-3. **Which one of the following is a private network based on public network?** *[BPSC Assistant Maintenance Engineer 2019 compact it 193 (ET: N/A)]*  
-   (a) Local Area Network  
-   (b) Virtual Private Network  
-   (c) Storage Area Network  
-   (d) Enterprise Private Network
-
-4. **Extranet allows-** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 239 (ET: N/A)]*  
-   A) insiders only  
-   B) authorized outsides only  
-   C) all outside  
-   D) both inside and authentic outsides
-
-5. **Distributed Queue Dual Bus is a standard for------** *[Combined Bank Maintenance Engineer 2018 compact it 228 (ET: N/A)]*  
-   A) MAN  
-   B) LAN  
-   C) WAN  
-   D) Wireless LAN
-
-6. **Distributed Queue Dual Bus is a standard for-** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 250 (ET: N/A)]*  
-   A) MAN  
-   B) WAN  
-   C) Wireless LAN  
-   D) PAN
-
-7. **A network that requires human intervention of route signals is called a-** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 250 (ET: N/A)]*  
-   A) T-switched network  
-   B) Bus network  
-   C) Ring network  
-   D) Star network
-
-8. **A communication network which is used by large organizations over regional, national or global area is called-** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 251 (ET: N/A)]*  
-   A) LAN  
-   B) WAN  
-   C) MAN  
-   D) Intranet
-
-9. **Whole network will break if node is defect in which network topology?** *[Bangladesh Bank Assistant Programmer 2016 compact it 245 (ET: N/A)]*  
-   A) Star  
-   B) Bus  
-   C) Mesh  
-   D) Hybrid
-
-## Network Devices & Configuration (52)
-
-### Previous Year Questions (39)
+## Network Devices & Configuration (39)
 
 1. **Which device regenerates network signals to extend a transmission distance?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Router  
@@ -1375,89 +1204,7 @@
    c. dig  
    d. nbtstat
 
-### Practice Questions (13)
-
-1. **The device that connects different networks and forwards packets using IP addresses is a** *[nipu bhai mcq clouditorg exam]*  
-   (a) hub  
-   (b) router  
-   (c) repeater  
-   (d) switch
-
-2. **A switch forwards frames using the** *[nipu bhai mcq clouditorg exam]*  
-   (a) MAC address table  
-   (b) IP routing table only  
-   (c) DNS cache  
-   (d) port number list
-
-3. **Which device sends incoming data to all of its ports?** *[nipu bhai mcq clouditorg exam]*  
-   (a) switch  
-   (b) router  
-   (c) firewall  
-   (d) hub
-
-4. **Which of the following devices takes data sent from one network device and forwards it to the destination node based on MAC address?** *[nipu bhai mcq clouditorg exam]*  
-   (a) Modem  
-   (b) Switch  
-   (c) Hub  
-   (d) Gateway
-
-5. **Which command is used to find the MAC (Physical) address of a computer in Windows?** *[nipu bhai mcq clouditorg exam]*  
-   (a) ping  
-   (b) tracert  
-   (c) ipconfig /all  
-   (d) nslookup
-
-6. **Which network device connects multiple computers within a Local Area Network (LAN)?** *[nipu bhai mcq clouditorg exam]*  
-   (a) Modem  
-   (b) Switch  
-   (c) Scanner  
-   (d) Printer
-
-7. **Which command is used to test connectivity between devices?** *[nipu bhai mcq clouditorg exam]*  
-   (a) ipconfig  
-   (b) ping  
-   (c) tracert  
-   (d) nslookup
-
-8. **Which is a Layer 2 Device?** *[nipu bhai mcq clouditorg exam]*  
-   (a) Router  
-   (b) Switch  
-   (c) Gateway  
-   (d) Repeater
-
-9. **Which device operates at the network layer and is used to connect different networks?** *[nipu bhai mcq clouditorg exam]*  
-   (a) Hub  
-   (b) Switch  
-   (c) Router  
-   (d) Repeater
-
-10. **Which is true about ping command?** *[nipu bhai mcq clouditorg exam]*  
-   (a) Ping stands for Packet Internet Generator  
-   (b) checks port-level connectivity  
-   (c) summarizes packet loss and round-trip delay between two IP endpoints  
-   (d) activates RARP protocol
-
-11. **Second name of proxy server is** *[nipu bhai mcq clouditorg exam]*  
-   (a) Proxy tools  
-   (b) Application proxy  
-   (c) Application-level gateway  
-   (d) All of these
-
-12. **Which utility uses TTL to elicit ICMP errors?** *[nipu bhai mcq clouditorg exam]*  
-   (a) Ping  
-   (b) Route  
-   (c) Traceroute  
-   (d) Ifconfig
-
-13. **Which is not a networking device?** *[nipu bhai mcq clouditorg exam]*  
-   (a) Hub  
-   (b) Switch  
-   (c) Bridge  
-   (d) None of these
-
-## Subnetting & IP Addressing (47)
-
-### Previous Year Questions (35)
+## Subnetting & IP Addressing (35)
 
 1. **How many usable host addresses are available in a conventional IPv4 /27 subnet?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) 14  
@@ -1680,257 +1427,7 @@
    c. 255.255.255.0  
    d. 255.255.255.240
 
-### Practice Questions (12)
-
-1. **The default subnet mask of a Class C network is** *[nipu bhai mcq clouditorg exam]*  
-   (a) 255.0.0.0  
-   (b) 255.255.0.0  
-   (c) 255.255.255.0  
-   (d) 255.255.255.128
-
-2. **The subnet mask for /26 is** *[nipu bhai mcq clouditorg exam]*  
-   (a) 255.255.255.128  
-   (b) 255.255.255.192  
-   (c) 255.255.255.224  
-   (d) 255.255.255.240
-
-3. **Usable host addresses in a /24 network are** *[nipu bhai mcq clouditorg exam]*  
-   (a) 254  
-   (b) 256  
-   (c) 255  
-   (d) 253
-
-4. **Usable host addresses in a /27 network are** *[nipu bhai mcq clouditorg exam]*  
-   (a) 32  
-   (b) 62  
-   (c) 14  
-   (d) 30
-
-5. **You have an IP address of 172.16.13.5 with a 255.255.255.128 subnet mask. What is your class of address, subnet address, and broadcast address?** *[nipu bhai mcq clouditorg exam]*  
-   (a) Class A, Subnet 172.16.13.0, Broadcast address 172.16.13.127  
-   (b) Class B, Subnet 172.16.13.0, Broadcast address 172.16.13.127  
-   (c) Class B, Subnet 172.16.13.0, Broadcast address 172.16.13.255  
-   (d) Class B, Subnet 172.16.0.0, Broadcast address 172.16.255.255
-
-6. **Default network mask for CLASS B is?** *[nipu bhai mcq clouditorg exam]*  
-   (a) 255.0.0.0  
-   (b) 255.255.0.0  
-   (c) 255.255.255.0  
-   (d) 255.255.255.255
-
-7. **What is the primary function of Network Address Translation (NAT)?** *[nipu bhai mcq clouditorg exam]*  
-   (a) Encrypt network traffic  
-   (b) Convert private IP addresses into public IP addresses  
-   (c) Assign MAC addresses  
-   (d) Block viruses
-
-8. **Which is a Class A IP Address?** *[nipu bhai mcq clouditorg exam]*  
-   (a) 10.25.16.5  
-   (b) 172.16.10.1  
-   (c) 192.168.1.10  
-   (d) 224.0.0.5
-
-9. **Which is a Private IP Address?** *[nipu bhai mcq clouditorg exam]*  
-   (a) 8.8.8.8  
-   (b) 172.16.5.10  
-   (c) 200.1.1.1  
-   (d) 150.10.10.5
-
-10. **What is the broadcast address of 192.168.10.1/26?** *[nipu bhai mcq clouditorg exam]*  
-   (a) 192.168.10.0  
-   (b) 192.168.10.62  
-   (c) 192.168.10.63  
-   (d) 192.168.10.255
-
-11. **Address block 192.168.16.0/20 contains ______ IP addresses.** *[nipu bhai mcq clouditorg exam]*  
-   (a) 1024  
-   (b) 4096  
-   (c) 2048  
-   (d) 65536
-
-12. **The first octet of a Class A IP address ranges from:** *[nipu bhai mcq clouditorg exam]*  
-   (a) 192 to 223  
-   (b) 128 to 191  
-   (c) 1 to 126  
-   (d) 224 to 239
-
-## OSI & TCP-IP Model (28)
-
-### Previous Year Questions (17)
-
-1. **Which OSI layer is responsible for logical addressing and routing?** *[Assistant Maintenance Engineer 28-11-2026]*  
-   A) Data Link layer  
-   B) Network layer  
-   C) Transport layer  
-   D) Session layer
-
-2. **Which of the following pairs is an example of transport layer protocols of the OSI model?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 43 (ET: N/A)]*  
-   (ক) IP, ICMP  
-   (খ) ARP, IP  
-   (গ) TCP, IP  
-   (ঘ) UDP, TCP
-
-3. **TCP দিয়ে কোনটি বোঝানো হয়?** *[BCIC Assistant Programmer 2022 compact it 61 (ET: BUET)]*  
-   (ক) প্রোগ্রাম  
-   (খ) প্রোটোকল  
-   (গ) প্রোগ্রামিং  
-   (ঘ) ফ্লোচার্ট
-
-4. **Major function of a transport layer in the OSI model is to perform** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 105 (ET: N/A)]*  
-   (a) Peer to peer message encryption  
-   (b) Node to node message delivery  
-   (c) Transparent transfer of data between end users  
-   (d) None of the above
-
-5. **In the diagram shown below. L1 is an Ethernet LAN and L2 is a Token-Ring LAN. An IP packet originates from sender S and traverses to R, as shown. The link within each ISP, and across two ISPs, are all point to point optical links. The initial value of TTL is 32. The maximum possible value of TTL field when R receives the datagram is-** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 76 (ET: N/A)]*  
-   a. 25  
-   b. 24  
-   c. 26  
-   d. 28
-
-6. **Assume that Source S and Destination D are connected through an intermediate router R. How many times a packet has to visit the network layer and data link layer during a transmission from S to D?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 79 (ET: N/A)]*  
-   a. Network layer -4 times, Data link layer -4 times  
-   b. Network layer -4 times, Data link layer -6 times  
-   c. Network layer -2 times, Data link layer -4 times  
-   d. Network layer -3 times, Data link layer -4 times
-
-7. **Open System Interconnection (OSI) model has ________ layer.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 160 (ET: N/A)]*  
-   A) 6  
-   B) 5  
-   C) 9  
-   D) 7
-
-8. **________ Provides a connection oriented reliable service for sending message.** *[Probashi Kallyan Bank Programmer: 2019 compact it 211 (ET: AUST)]*  
-   A) TCP  
-   B) IP  
-   C) UDP  
-   D) None of these
-
-9. **Which layer of OSI determines the interface of the system with the user?** *[BREB Assistant Junior Engineer (IT) 2019 compact it 218 (ET: N/A)]*  
-   A) Network  
-   B) Application  
-   C) Data-link  
-   D) Session
-
-10. **Congestion Control কোন layer-এ করা হয়?** *[BPSC Assistant Network Engineer 2019 compact it 196 (ET: N/A)]*  
-   A) Physical  
-   B) Data link  
-   C) Network  
-   D) Transport
-
-11. **Which is not work of Data link layer?** *[Bangladesh Bank Assistant Programmer 2016 compact it 244 (ET: N/A)]*  
-   A) Error control  
-   B) Adding MAC address  
-   C) Cabling  
-   D) None
-
-12. **In TCP/IP model, which one is not a valid layer?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 258 (ET: N/A)]*  
-   A) Application Layer  
-   B) Internet Layer  
-   C) Transport Layer  
-   D) Protocol Layer
-
-13. **The end-to-end delivery of the entire message is the responsibility of the ________ layer.** *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 262 (ET: N/A)]*  
-   a. Network  
-   b. Transport  
-   c. Session  
-   d. Presentation
-
-14. **Which of the following BEST explains the functions of OSI layer 4?** *[Pubali Bank Limited Officer (IT) 2012 compact it 265 (ET: N/A)]*  
-   a. Connecting hosts on the same segment  
-   b. Specifying signal timing and amplitude  
-   c. Reliable delivery of packets  
-   d. Routing packets across segments
-
-15. **Which of the following transport protocols should be used to avoid retransmitting lost packets?** *[Pubali Bank Limited Officer (IT) 2012 compact it 266 (ET: N/A)]*  
-   a. UDP  
-   b. TCP  
-   c. ARP  
-   d. IGMP
-
-16. **In Which layer basic packet filtering firewall works of OSI model?** *[Pubali Bank Limited Officer (IT) 2012 compact it 267 (ET: N/A)]*  
-   a. Layer 1  
-   b. Layer 3  
-   c. Layer 7  
-   d. Layer 4
-
-17. **Which of the following OSI layers handles the routing of data across segments?** *[Pubali Bank Limited Officer (IT) 2012 compact it 267 (ET: N/A)]*  
-   a. Network  
-   b. Transport  
-   c. Session  
-   d. Data Link
-
-### Practice Questions (11)
-
-1. **How many layers are there in the OSI model?** *[nipu bhai mcq clouditorg exam]*  
-   (a) 7  
-   (b) 4  
-   (c) 5  
-   (d) 6
-
-2. **IP addressing and routing work in the** *[nipu bhai mcq clouditorg exam]*  
-   (a) Data link layer  
-   (b) Transport layer  
-   (c) Session layer  
-   (d) Network layer
-
-3. **Encryption, compression and data format translation are done in the** *[nipu bhai mcq clouditorg exam]*  
-   (a) Session layer  
-   (b) Transport layer  
-   (c) Presentation layer  
-   (d) Application layer
-
-4. **The data unit (PDU) of the Data Link layer is called a** *[nipu bhai mcq clouditorg exam]*  
-   (a) packet  
-   (b) frame  
-   (c) segment  
-   (d) bit
-
-5. **Which transport layer protocol operates in a connection-oriented, connection-based, reliable, real-time streaming environment, typically associated with live communications?** *[nipu bhai mcq clouditorg exam]*  
-   (a) Transmission Control Protocol (TCP)  
-   (b) User Datagram Protocol (UDP)  
-   (c) Internet Control Message Protocol (ICMP)  
-   (d) Address Resolution Protocol (ARP)
-
-6. **Routing is performed at which layer of the OSI model?** *[nipu bhai mcq clouditorg exam]*  
-   (a) Physical Layer  
-   (b) Data Link Layer  
-   (c) Network Layer  
-   (d) Transport Layer
-
-7. **The ______ layer of the TCP/IP model is responsible for port binding.** *[nipu bhai mcq clouditorg exam]*  
-   (a) Application  
-   (b) Internet  
-   (c) Transport  
-   (d) Network
-
-8. **The ______ OSI layer establishes, manages and terminates logical connections between applications.** *[nipu bhai mcq clouditorg exam]*  
-   (a) Transport  
-   (b) Network  
-   (c) Session  
-   (d) Data link
-
-9. **UDP is a ______ protocol.** *[nipu bhai mcq clouditorg exam]*  
-   (a) Connection-less  
-   (b) Connection-oriented  
-   (c) Application layer  
-   (d) Network access layer
-
-10. **HTTP protocol works on which layer?** *[nipu bhai mcq clouditorg exam]*  
-   (a) Physical  
-   (b) Data-link  
-   (c) Application  
-   (d) None of these
-
-11. **Destination port size in UDP is** *[nipu bhai mcq clouditorg exam]*  
-   (a) 8 bits  
-   (b) 16 bits  
-   (c) 20 bits  
-   (d) 32 bits
-
-## Wireless & Mobile Communication (25)
-
-### Previous Year Questions (23)
+## Wireless & Mobile Communication (23)
 
 1. **Bluetooth is a type of radio wave information transmission system that is good for about-** *[Combined Bank Officer (IT) 04.10.2024 compact it 17 (ET: BIBM)]*  
    (a) 30 feet  
@@ -2068,23 +1565,111 @@
    c. LED source  
    d. Radio waves
 
-### Practice Questions (2)
+## OSI & TCP-IP Model (17)
 
-1. **Which of the following is a type of wireless communication?** *[nipu bhai mcq clouditorg exam]*  
-   (a) LAN  
-   (b) WAN  
-   (c) PAN  
-   (d) All of the mentioned
+1. **Which OSI layer is responsible for logical addressing and routing?** *[Assistant Maintenance Engineer 28-11-2026]*  
+   A) Data Link layer  
+   B) Network layer  
+   C) Transport layer  
+   D) Session layer
 
-2. **Which modulation scheme is used by Bluetooth?** *[nipu bhai mcq clouditorg exam]*  
-   (a) GFSK  
-   (b) DQPSK  
-   (c) BPSK  
-   (d) MSK
+2. **Which of the following pairs is an example of transport layer protocols of the OSI model?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 43 (ET: N/A)]*  
+   (ক) IP, ICMP  
+   (খ) ARP, IP  
+   (গ) TCP, IP  
+   (ঘ) UDP, TCP
 
-## Physical Layer & Transmission Media (21)
+3. **TCP দিয়ে কোনটি বোঝানো হয়?** *[BCIC Assistant Programmer 2022 compact it 61 (ET: BUET)]*  
+   (ক) প্রোগ্রাম  
+   (খ) প্রোটোকল  
+   (গ) প্রোগ্রামিং  
+   (ঘ) ফ্লোচার্ট
 
-### Previous Year Questions (16)
+4. **Major function of a transport layer in the OSI model is to perform** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 105 (ET: N/A)]*  
+   (a) Peer to peer message encryption  
+   (b) Node to node message delivery  
+   (c) Transparent transfer of data between end users  
+   (d) None of the above
+
+5. **In the diagram shown below. L1 is an Ethernet LAN and L2 is a Token-Ring LAN. An IP packet originates from sender S and traverses to R, as shown. The link within each ISP, and across two ISPs, are all point to point optical links. The initial value of TTL is 32. The maximum possible value of TTL field when R receives the datagram is-** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 76 (ET: N/A)]*  
+   a. 25  
+   b. 24  
+   c. 26  
+   d. 28
+
+6. **Assume that Source S and Destination D are connected through an intermediate router R. How many times a packet has to visit the network layer and data link layer during a transmission from S to D?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 79 (ET: N/A)]*  
+   a. Network layer -4 times, Data link layer -4 times  
+   b. Network layer -4 times, Data link layer -6 times  
+   c. Network layer -2 times, Data link layer -4 times  
+   d. Network layer -3 times, Data link layer -4 times
+
+7. **Open System Interconnection (OSI) model has ________ layer.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 160 (ET: N/A)]*  
+   A) 6  
+   B) 5  
+   C) 9  
+   D) 7
+
+8. **________ Provides a connection oriented reliable service for sending message.** *[Probashi Kallyan Bank Programmer: 2019 compact it 211 (ET: AUST)]*  
+   A) TCP  
+   B) IP  
+   C) UDP  
+   D) None of these
+
+9. **Which layer of OSI determines the interface of the system with the user?** *[BREB Assistant Junior Engineer (IT) 2019 compact it 218 (ET: N/A)]*  
+   A) Network  
+   B) Application  
+   C) Data-link  
+   D) Session
+
+10. **Congestion Control কোন layer-এ করা হয়?** *[BPSC Assistant Network Engineer 2019 compact it 196 (ET: N/A)]*  
+   A) Physical  
+   B) Data link  
+   C) Network  
+   D) Transport
+
+11. **Which is not work of Data link layer?** *[Bangladesh Bank Assistant Programmer 2016 compact it 244 (ET: N/A)]*  
+   A) Error control  
+   B) Adding MAC address  
+   C) Cabling  
+   D) None
+
+12. **In TCP/IP model, which one is not a valid layer?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 258 (ET: N/A)]*  
+   A) Application Layer  
+   B) Internet Layer  
+   C) Transport Layer  
+   D) Protocol Layer
+
+13. **The end-to-end delivery of the entire message is the responsibility of the ________ layer.** *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 262 (ET: N/A)]*  
+   a. Network  
+   b. Transport  
+   c. Session  
+   d. Presentation
+
+14. **Which of the following BEST explains the functions of OSI layer 4?** *[Pubali Bank Limited Officer (IT) 2012 compact it 265 (ET: N/A)]*  
+   a. Connecting hosts on the same segment  
+   b. Specifying signal timing and amplitude  
+   c. Reliable delivery of packets  
+   d. Routing packets across segments
+
+15. **Which of the following transport protocols should be used to avoid retransmitting lost packets?** *[Pubali Bank Limited Officer (IT) 2012 compact it 266 (ET: N/A)]*  
+   a. UDP  
+   b. TCP  
+   c. ARP  
+   d. IGMP
+
+16. **In Which layer basic packet filtering firewall works of OSI model?** *[Pubali Bank Limited Officer (IT) 2012 compact it 267 (ET: N/A)]*  
+   a. Layer 1  
+   b. Layer 3  
+   c. Layer 7  
+   d. Layer 4
+
+17. **Which of the following OSI layers handles the routing of data across segments?** *[Pubali Bank Limited Officer (IT) 2012 compact it 267 (ET: N/A)]*  
+   a. Network  
+   b. Transport  
+   c. Session  
+   d. Data Link
+
+## Physical Layer & Transmission Media (16)
 
 1. **Which small-form-factor fiber connector is commonly used in SFP/SFP+ transceivers?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) ST  
@@ -2181,41 +1766,7 @@
    c. Repeater  
    d. Hub
 
-### Practice Questions (5)
-
-1. **Which cable is commonly used for analog CCTV cameras?** *[nipu bhai mcq clouditorg exam]*  
-   (a) Coaxial Cable  
-   (b) Fiber Optic Cable  
-   (c) HDMI Cable  
-   (d) SATA Cable
-
-2. **Which of the following is a guided transmission medium?** *[nipu bhai mcq clouditorg exam]*  
-   (a) Radiowave  
-   (b) Microwave  
-   (c) Coaxial Cable  
-   (d) Infrared
-
-3. **Maximum data transfer rate of optical fiber wire (given options)** *[nipu bhai mcq clouditorg exam]*  
-   (a) 50 kbps  
-   (b) 1000 kbps  
-   (c) 1000 Mbps  
-   (d) None of these
-
-4. **SONET stands for** *[nipu bhai mcq clouditorg exam]*  
-   (a) Signal Operation Network  
-   (b) Synchronous Optical Network  
-   (c) System Optical Network  
-   (d) Signal Optical Network
-
-5. **Maximum length of STP wire is** *[nipu bhai mcq clouditorg exam]*  
-   (a) 20 ft  
-   (b) 50 ft  
-   (c) 50 meters  
-   (d) 100 meters
-
-## Data Transmission & Modes (17)
-
-### Previous Year Questions (16)
+## Data Transmission & Modes (16)
 
 1. **Communication between a computer and a keyboard involves ______ transmission.** *[NPCBL Executive Trainee (Software) 2023 compact it 39 (ET: N/A)]*  
    a) Automatic  
@@ -2313,17 +1864,7 @@
    c. Transmitter, link and receiver  
    d. Source, link and detector
 
-### Practice Questions (1)
-
-1. **Maximum efficiency of slotted aloha at G=1 is** *[nipu bhai mcq clouditorg exam]*  
-   (a) 36.8  
-   (b) 35.8  
-   (c) 35.5  
-   (d) 37.8
-
-## Multiplexing & Data Rate (17)
-
-### Previous Year Questions (15)
+## Multiplexing & Data Rate (15)
 
 1. **If link transmits 4000 frames per second and each slot has 8 bits, the transmission rate of circuit of this TDM is _____** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
    a) 64 Kbps  
@@ -2415,23 +1956,7 @@
    C) 9600 bps  
    D) 9600 kbps
 
-### Practice Questions (2)
-
-1. **Router processes packets at 1 Gbps; if 10 packets (1200 bytes each) arrive at once, queuing delay for the 10th packet (in µs) is:** *[nipu bhai mcq clouditorg exam]*  
-   (a) 96  
-   (b) 86.4  
-   (c) 115.2  
-   (d) 120
-
-2. **Correct statement about DWDM** *[nipu bhai mcq clouditorg exam]*  
-   (a) It can transmit data at very high speeds  
-   (b) It can transmit very slow speeds  
-   (c) DWSM stands for digital wave division multiplexing  
-   (d) None of these
-
-## Routing Protocols (16)
-
-### Previous Year Questions (14)
+## Routing Protocols (14)
 
 1. **Which of the following pairs is an example of intra-domain routing protocols?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 24 (ET: BIBM)]*  
    (a) ALOHA, RIP  
@@ -2517,23 +2042,7 @@
    c. BGP  
    d. EIGRP
 
-### Practice Questions (2)
-
-1. **Which Routing Protocol Uses Hop Count as a Metric?** *[nipu bhai mcq clouditorg exam]*  
-   (a) OSPF  
-   (b) RIP  
-   (c) BGP  
-   (d) EIGRP
-
-2. **During IP forwarding by router, which header field is updated?** *[nipu bhai mcq clouditorg exam]*  
-   (a) Repeater  
-   (b) Source address  
-   (c) Destination address  
-   (d) Checksum
-
 ## IPv6 Addressing (13)
-
-### Previous Year Questions (13)
 
 1. **How long is an IPv6 address?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 6 (ET: BIBM)]*  
    a) 32 bits  
@@ -2610,9 +2119,7 @@
    c. 64  
    d. 256
 
-## Switching Techniques (8)
-
-### Previous Year Questions (3)
+## Switching Techniques (3)
 
 1. **In which type of circuit switching, delivery of data is delayed because data must be stored and retrieved from RAM.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 102 (ET: N/A)]*  
    (a) Space-division  
@@ -2632,41 +2139,7 @@
    c. Message switching  
    d. Data switching
 
-### Practice Questions (5)
-
-1. **ATM networks are?** *[nipu bhai mcq clouditorg exam]*  
-   (a) connectionless  
-   (b) Connection oriented  
-   (c) Interconnected  
-   (d) All of the mentioned
-
-2. **Which switching technique is used by the Internet?** *[nipu bhai mcq clouditorg exam]*  
-   (a) Circuit Switching  
-   (b) Packet Switching  
-   (c) Message Switching  
-   (d) Bus Switching
-
-3. **In which switching method message is divided into small packets?** *[nipu bhai mcq clouditorg exam]*  
-   (a) Message switching  
-   (b) Packet switching  
-   (c) Virtual switching  
-   (d) None of these
-
-4. **Which switching method creates point-to-point physical connection?** *[nipu bhai mcq clouditorg exam]*  
-   (a) Message switching  
-   (b) Packet switching  
-   (c) Circuit switching  
-   (d) None of these
-
-5. **POTS network works on principle of** *[nipu bhai mcq clouditorg exam]*  
-   (a) Telephone switching  
-   (b) Proxy server  
-   (c) File system  
-   (d) Circuit system
-
-## Error Detection & Correction (4)
-
-### Previous Year Questions (3)
+## Error Detection & Correction (3)
 
 1. **Full meaning of CRC is-** *[BREB Assistant Programmer 2023 compact it 32 (ET: N/A)]*  
    (a) Cyclic Redundancy Check  
@@ -2685,11 +2158,3 @@
    B) interval error  
    C) software error  
    D) discontinued error
-
-### Practice Questions (1)
-
-1. **Which statement is true about error detection techniques?** *[nipu bhai mcq clouditorg exam]*  
-   (a) CRC can detect and correct errors  
-   (b) Error detection cannot be used on simplex links  
-   (c) Hamming code can detect up to 3-bit errors  
-   (d) All of these
