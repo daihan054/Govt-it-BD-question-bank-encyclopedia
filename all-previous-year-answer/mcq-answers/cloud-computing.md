@@ -1,17 +1,20 @@
 <!-- TOC START -->
 **Table of Contents** — 3 subtopics · 25 questions
 
-| # | Subtopic | Questions |
-|---|---|---|
-| 1 | [Cloud Computing Fundamentals](#cloud-computing-fundamentals-17) | 17 |
-| 2 | [Cloud Service Models](#cloud-service-models-5) | 5 |
-| 3 | [Containers & Virtualization](#containers--virtualization-3) | 3 |
+- [Cloud Computing Fundamentals (17)](#cloud-computing-fundamentals-17)
+  - [Previous Year Questions (17)](#previous-year-questions-17)
+- [Cloud Service Models (5)](#cloud-service-models-5)
+  - [Previous Year Questions (5)](#previous-year-questions-5)
+- [Containers & Virtualization (3)](#containers--virtualization-3)
+  - [Previous Year Questions (3)](#previous-year-questions-3)
 
 <!-- TOC END -->
 
 ---
 
 ## Cloud Computing Fundamentals (17)
+
+### Previous Year Questions (17)
 
 1. **What type of computing technology refers to services and applications that typically run on a distributed network through virtualized resources?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 23 (ET: BIBM)]*  
    (a) Distributed Computing  
@@ -168,6 +171,8 @@
 
 ## Cloud Service Models (5)
 
+### Previous Year Questions (5)
+
 1. **Which one of the following is related to the services provided by cloud?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 22 (ET: BIBM)]*  
    (a) Sourcing  
    (b) Ownership  
@@ -214,6 +219,8 @@
    explanation: SaaS delivers ready-to-use software over the internet. Examples include Microsoft 365, Slack, Salesforce, and Dropbox.
 
 ## Containers & Virtualization (3)
+
+### Previous Year Questions (3)
 
 1. **What is Docker Hub and Docker?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxii (ET: DU)]*  
    (a) Docker is a container platform, and Docker Hub is a cloud repository for Docker images  

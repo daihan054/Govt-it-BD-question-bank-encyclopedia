@@ -3,12 +3,20 @@
 
 - [Hardware Components & Peripherals (83)](#hardware-components--peripherals-83)
   - [Hardware Components & Peripherals (61)](#hardware-components--peripherals-61)
+    - [Previous Year Questions (61)](#previous-year-questions-61)
   - [Off-topic / Misplaced Questions (22)](#off-topic--misplaced-questions-22)
+    - [Previous Year Questions (22)](#previous-year-questions-22)
 - [Software Types & Classification (40)](#software-types--classification-40)
+  - [Previous Year Questions (40)](#previous-year-questions-40)
 - [Computer Fundamentals & Generations (33)](#computer-fundamentals--generations-33)
+  - [Previous Year Questions (30)](#previous-year-questions-30)
+  - [Practice Questions (3)](#practice-questions-3)
 - [ICT & Emerging Technology (17)](#ict--emerging-technology-17)
+  - [Previous Year Questions (17)](#previous-year-questions-17)
 - [Acronyms & Abbreviations (14)](#acronyms--abbreviations-14)
+  - [Previous Year Questions (14)](#previous-year-questions-14)
 - [Keyboard Shortcuts (5)](#keyboard-shortcuts-5)
+  - [Previous Year Questions (5)](#previous-year-questions-5)
 
 <!-- TOC END -->
 
@@ -17,6 +25,8 @@
 ## Hardware Components & Peripherals (83)
 
 ### Hardware Components & Peripherals (61)
+
+#### Previous Year Questions (61)
 
 1. **The Expansion cards are inserted into ______ in a computer.** *[Pubali Bank Limited Hardware Engineer 18.03.2023 compact it 41 (ET: N/A)]*  
    (a) Slots of CPU  
@@ -570,6 +580,8 @@
 
 ### Off-topic / Misplaced Questions (22)
 
+#### Previous Year Questions (22)
+
 1. **The main drawback of hill climbing is— [Hill climbing-এর প্রধান দুর্বলতা কী?]** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 218]]*  
    (a) Expands all nodes  
    (b) Requires heuristic functions  
@@ -758,6 +770,8 @@ int main ()\{
    explanation: Level order traversal visits all nodes at one depth before the next, which is exactly BFS using a queue.
 
 ## Software Types & Classification (40)
+
+### Previous Year Questions (40)
 
 1. **নিচের কোনটি Browser নয়?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
    a) Chrome  
@@ -1121,6 +1135,8 @@ int main ()\{
 
 ## Computer Fundamentals & Generations (33)
 
+### Previous Year Questions (30)
+
 1. **একটি কম্পিউটারের আইকিউ কত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
    ক. ০  
    খ. ১০০  
@@ -1391,7 +1407,9 @@ int main ()\{
    answer: B — Check hardware components during startup  
    explanation: BIOS/UEFI performs POST to check essential hardware during startup.
 
-31. **Which of the following computers is least powerful?** *[nipu bhai mcq 195]*  
+### Practice Questions (3)
+
+1. **Which of the following computers is least powerful?** *[nipu bhai mcq 195]*  
    (a) Minicomputer  
    (b) Micro computer  
    (c) Main frame computer  
@@ -1399,7 +1417,7 @@ int main ()\{
 
    answer: b — Micro computer
 
-32. **A device that works in conjunction with a computer but not as part of it is called** *[nipu bhai mcq 195]*  
+2. **A device that works in conjunction with a computer but not as part of it is called** *[nipu bhai mcq 195]*  
    (a) Microprocessor  
    (b) Peripheral device  
    (c) Hardware  
@@ -1407,7 +1425,7 @@ int main ()\{
 
    answer: b — Peripheral device
 
-33. **Digital computers are more widely used as compared to analog computers because they are** *[nipu bhai mcq 195]*  
+3. **Digital computers are more widely used as compared to analog computers because they are** *[nipu bhai mcq 195]*  
    (a) Easier to maintain  
    (b) Less expensive  
    (c) Always more accurate and faster  
@@ -1416,6 +1434,8 @@ int main ()\{
    answer: d — Useful over wider ranges of problem types
 
 ## ICT & Emerging Technology (17)
+
+### Previous Year Questions (17)
 
 1. **What does a block in a Blockchain?** *[BREB Assistant Programmer 2023 compact it 32 (ET: N/A)]*  
    (a) A blockchain is a centralized digital ledger consisting of records called blocks  
@@ -1566,6 +1586,8 @@ int main ()\{
 
 ## Acronyms & Abbreviations (14)
 
+### Previous Year Questions (14)
+
 1. **CMP এর পূর্ণ অভিব্যক্তি হলো-** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
    (ক) Common Project Method  
    (খ) Common Path Method a  
@@ -1693,6 +1715,8 @@ int main ()\{
    explanation: DPI measures the number of dots represented or printed per inch.
 
 ## Keyboard Shortcuts (5)
+
+### Previous Year Questions (5)
 
 1. **Which of the following keyboard shortcuts is commonly used to close a tab in most web browsers?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
    a) Ctrl + T  

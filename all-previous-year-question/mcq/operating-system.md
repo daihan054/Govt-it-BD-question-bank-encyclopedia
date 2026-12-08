@@ -3,19 +3,32 @@
 
 - [Process Management & Scheduling (25)](#process-management--scheduling-25)
   - [Process States & Scheduling (21)](#process-states--scheduling-21)
+    - [Previous Year Questions (21)](#previous-year-questions-21)
   - [Digital Logic Circuits (1)](#digital-logic-circuits-1)
+    - [Previous Year Questions (1)](#previous-year-questions-1)
   - [Virtual Memory & Paging (1)](#virtual-memory--paging-1)
+    - [Previous Year Questions (1)](#previous-year-questions-1-1)
   - [File System Mounting (1)](#file-system-mounting-1)
+    - [Previous Year Questions (1)](#previous-year-questions-1-2)
   - [OS Kernel Concept (1)](#os-kernel-concept-1)
+    - [Previous Year Questions (1)](#previous-year-questions-1-3)
 - [OS Concepts & Multiprogramming (20)](#os-concepts--multiprogramming-20)
+  - [Previous Year Questions (20)](#previous-year-questions-20)
 - [Linux Commands & Administration (16)](#linux-commands--administration-16)
   - [Linux/UNIX Commands & Administration (14)](#linuxunix-commands--administration-14)
+    - [Previous Year Questions (14)](#previous-year-questions-14)
   - [Database Roles & Privileges (1)](#database-roles--privileges-1)
+    - [Previous Year Questions (1)](#previous-year-questions-1-4)
   - [Windows Networking Utilities (1)](#windows-networking-utilities-1)
+    - [Previous Year Questions (1)](#previous-year-questions-1-5)
 - [Virtual Memory & Paging (14)](#virtual-memory--paging-14)
+  - [Previous Year Questions (14)](#previous-year-questions-14-1)
 - [Deadlock (7)](#deadlock-7)
+  - [Previous Year Questions (7)](#previous-year-questions-7)
 - [File Systems & Disk Management (4)](#file-systems--disk-management-4)
+  - [Previous Year Questions (4)](#previous-year-questions-4)
 - [Process Synchronization (2)](#process-synchronization-2)
+  - [Previous Year Questions (2)](#previous-year-questions-2)
 
 <!-- TOC END -->
 
@@ -24,6 +37,8 @@
 ## Process Management & Scheduling (25)
 
 ### Process States & Scheduling (21)
+
+#### Previous Year Questions (21)
 
 1. **A process needs I/O operations, it switches to _____** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xix (ET: DU)]*  
    (a) Ready  
@@ -153,6 +168,8 @@
 
 ### Digital Logic Circuits (1)
 
+#### Previous Year Questions (1)
+
 1. **A jet Aircraft employs a system for monitoring the rpm, pressure and temperature values of its engines using sensors that operate as follows:** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 179 (ET: N/A)]*  
    RPM sensor (R) output = 0 only when \text{speed} < 4800\text{rpm}  
    Pressure sensor (P) output = 0 only when \text{pressure} < 220\text{ psi}  
@@ -177,6 +194,8 @@
 
 ### Virtual Memory & Paging (1)
 
+#### Previous Year Questions (1)
+
 1. **When there is a large logical address space, the best way of paging would be ________.** *[Combined 3 Bank Assistant Programmer 2018 compact it 231 (ET: N/A)]*  
    A) Not to page  
    B) a two-level paging algorithm  
@@ -184,6 +203,8 @@
    D) all of the above
 
 ### File System Mounting (1)
+
+#### Previous Year Questions (1)
 
 1. **What is the mounting of file system?** *[Combined 3 Bank Assistant Programmer 2018 compact it 231 (ET: N/A)]*  
    A) creating of a file system  
@@ -193,6 +214,8 @@
 
 ### OS Kernel Concept (1)
 
+#### Previous Year Questions (1)
+
 1. **The main program in an operating system is called:** *[Combined 3 Bank Assistant Programmer 2018 compact it 232 (ET: N/A)]*  
    A) kernel  
    B) file manager  
@@ -200,6 +223,8 @@
    D) NOS
 
 ## OS Concepts & Multiprogramming (20)
+
+### Previous Year Questions (20)
 
 1. **The ______ system may manage a high degree of interaction between processes and is very useful for high speed and real-time processing.** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 25 (ET: BIBM)]*  
    (a) strongly coupled and loosely cohesive  
@@ -325,6 +350,8 @@
 
 ### Linux/UNIX Commands & Administration (14)
 
+#### Previous Year Questions (14)
+
 1. **User passwords in Linux are stored as-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 100 (ET: N/A)]*  
    (a) Direct text data  
    (b) Encrypted using some sort of hashing function  
@@ -411,6 +438,8 @@
 
 ### Database Roles & Privileges (1)
 
+#### Previous Year Questions (1)
+
 1. **USER150, USER153 can do certain tasks and USER151, USER152 can also do certain tasks as depicted in the picture. For this reason, two ________ have been created.** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 179 (ET: N/A)]*
    ```
    CREATE                    SELECT                   INSERT
@@ -431,6 +460,8 @@
 
 ### Windows Networking Utilities (1)
 
+#### Previous Year Questions (1)
+
 1. **You need to determine whether IP information has been assigned to your Windows NT. Which utility should you use?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 250 (ET: N/A)]*  
    A) NBTSTAT  
    B) NETSTAT  
@@ -438,6 +469,8 @@
    D) WINTPCFG
 
 ## Virtual Memory & Paging (14)
+
+### Previous Year Questions (14)
 
 1. **Which of the following page replacement algorithms suffers from Belady’s anomaly?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
    a) FIFO  
@@ -525,6 +558,8 @@
 
 ## Deadlock (7)
 
+### Previous Year Questions (7)
+
 1. **A system has 6 identical resources and N processes competing for them. Each process can request at most 2 resources. Which one of the following values of N could lead to a deadlock?** *[Combined Bank Officer (IT) 04.10.2024 compact it 12 (ET: BIBM)]*  
    (a) 1  
    (b) 2  
@@ -578,6 +613,8 @@
 
 ## File Systems & Disk Management (4)
 
+### Previous Year Questions (4)
+
 1. **A system has two IDE hard drives that are each divided into primary and extended partitions, which drive letter is assigned to the primary partition of the second drive?** *[Pubali Bank Limited Hardware Engineer 18.03.2023 compact it 42 (ET: N/A)]*  
    (a) C  
    (b) D  
@@ -603,6 +640,8 @@
    d. Image Color Matching Profile file
 
 ## Process Synchronization (2)
+
+### Previous Year Questions (2)
 
 1. **A counting semaphore was initialized to 10. Then 6 wait operations and 4 signal operations were completed on this semaphore. The resulting value of the semaphore is___** *[Combined Bank Officer (IT) 04.10.2024 compact it 13 (ET: BIBM)]*  
    (a) 0  

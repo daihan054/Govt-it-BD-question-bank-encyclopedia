@@ -2,25 +2,49 @@
 **Table of Contents** — 10 subtopics · 324 questions
 
 - [Output Tracing (81)](#output-tracing-81)
+  - [Previous Year Questions (47)](#previous-year-questions-47)
+  - [Practice Questions (34)](#practice-questions-34)
 - [Arrays & Functions (46)](#arrays--functions-46)
   - [Arrays & Functions (45)](#arrays--functions-45)
+    - [Previous Year Questions (17)](#previous-year-questions-17)
+    - [Practice Questions (28)](#practice-questions-28)
   - [Off-topic / Misplaced Questions (1)](#off-topic--misplaced-questions-1)
+    - [Previous Year Questions (1)](#previous-year-questions-1)
 - [Programming Concepts (41)](#programming-concepts-41)
+  - [Previous Year Questions (1)](#previous-year-questions-1-1)
   - [Programming & OOP Concepts (36)](#programming--oop-concepts-36)
+    - [Previous Year Questions (7)](#previous-year-questions-7)
+    - [Practice Questions (29)](#practice-questions-29)
   - [Off-topic / Misplaced Questions (4)](#off-topic--misplaced-questions-4)
+    - [Previous Year Questions (4)](#previous-year-questions-4)
 - [Data Types & Variables (40)](#data-types--variables-40)
+  - [Previous Year Questions (22)](#previous-year-questions-22)
+  - [Practice Questions (18)](#practice-questions-18)
 - [Control Statements & Loops (36)](#control-statements--loops-36)
+  - [Previous Year Questions (27)](#previous-year-questions-27)
+  - [Practice Questions (9)](#practice-questions-9)
 - [Operators & Expressions (31)](#operators--expressions-31)
+  - [Previous Year Questions (16)](#previous-year-questions-16)
+  - [Practice Questions (15)](#practice-questions-15)
 - [Pointers & Memory Allocation (29)](#pointers--memory-allocation-29)
+  - [Previous Year Questions (6)](#previous-year-questions-6)
+  - [Practice Questions (23)](#practice-questions-23)
 - [Storage Classes & Scope (12)](#storage-classes--scope-12)
+  - [Previous Year Questions (3)](#previous-year-questions-3)
+  - [Practice Questions (9)](#practice-questions-9-1)
 - [Recursion (7)](#recursion-7)
+  - [Previous Year Questions (4)](#previous-year-questions-4-1)
+  - [Practice Questions (3)](#practice-questions-3)
 - [Flowcharts & Algorithms (1)](#flowcharts--algorithms-1)
+  - [Previous Year Questions (1)](#previous-year-questions-1-2)
 
 <!-- TOC END -->
 
 ---
 
 ## Output Tracing (81)
+
+### Previous Year Questions (47)
 
 1. **Find Output:** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xviii (ET: DU)]*
    ```cpp
@@ -470,21 +494,7 @@
    c. 0  
    d. Compiler Error
 
-37. **The following program:** *[nipu bhai mcq 34]*  
-   ```c
-   main( )
-   {
-       printf("%u", main);
-   }
-   ```
-   results in
-
-   (a) Printing of a garbage number  
-   (b) An execution error  
-   (c) Printing of starting address of the function main  
-   (d) An infinite loop
-
-38. **What is the output for the following C code segment?** *[Combined Bank Senior Officer (IT) 2025 nipu bhai mcq 42], [Combined Bank Senior Officer (IT) 2025 nipu bhai mcq 73]*  
+37. **What is the output for the following C code segment?** *[Combined Bank Senior Officer (IT) 2025 nipu bhai mcq 42], [Combined Bank Senior Officer (IT) 2025 nipu bhai mcq 73]*  
    ```c
    int i;
    if ( printf ("0") ) i = 5;
@@ -497,59 +507,7 @@
    (c) 03  
    (d) 05
 
-39. **The statement printf("%d", 10? 0? 5: 11: 12); prints** *[nipu bhai mcq 42]*  
-   (a) 10  
-   (b) 0  
-   (c) 12  
-   (d) 11
-
-40. **The statement printf("%d", (a++)); prints** *[nipu bhai mcq 42]*  
-   (a) The current value of a  
-   (b) The value of a + 1  
-   (c) An error message  
-   (d) Garbage
-
-41. **The statement printf("%d", ++5); prints** *[nipu bhai mcq 42]*  
-   (a) 5  
-   (b) 6  
-   (c) An error message  
-   (d) Garbage
-
-42. **The statement printf("%d", size of ("")); prints** *[nipu bhai mcq 43]*  
-   (a) An error message  
-   (b) 0  
-   (c) Garbage  
-   (d) 1
-
-43. **printf("%c", 50);** *[nipu bhai mcq 44]*  
-   (a) Prints 50  
-   (b) Prints the ASCII equivalent of 50  
-   (c) Prints garbage  
-   (d) None of the above
-
-44. **The following program fragment:** *[nipu bhai mcq 44]*  
-   ```c
-   int a = 4, b= 6;
-   printf("%d", a==b);
-   ```
-
-   (a) Outputs an error message  
-   (b) Prints 0  
-   (c) Prints 1  
-   (d) None of the above
-
-45. **The following program fragment** *[nipu bhai mcq 45]*  
-   ```c
-   int a=4, b=6;
-   printf("%d", a != b);
-   ```
-
-   (a) Outputs an error message  
-   (b) Prints 0  
-   (c) Prints 1  
-   (d) None of the above
-
-46. **What is the output of the following C code?** *[49th Special BCS nipu bhai mcq 58]*  
+38. **What is the output of the following C code?** *[49th Special BCS nipu bhai mcq 58]*  
    ```c
    int main() {
        int arr[5] = {1, 2, 3, 4, 5};
@@ -564,81 +522,7 @@
    (c) Undefined behaviour  
    (d) Compilation error
 
-47. **The following program:** *[nipu bhai mcq 59]*  
-   ```c
-   main( ){
-       float a = 0.5, b = 0.7;
-       if(b <= 0.7)
-           if(a <0.5)
-               printf("IES");
-       else
-           printf("PSU");
-       else
-           printf("IT");
-   }
-   ```
-   outputs
-
-   (a) PSU  
-   (b) IES  
-   (c) IT  
-   (d) None of these
-
-48. **Consider the following program:** *[nipu bhai mcq 60]*  
-   ```c
-   main ( )
-   {
-       char x[10], *ptr = x;
-       scanf("%s", x);
-       change (& x[4]); }
-       change (char a[])}
-       puts(a);
-   }
-   ```
-   If abcdefg is the input, the output will be
-
-   (a) abcd  
-   (b) abc  
-   (c) efg  
-   (d) Garbage
-
-49. **What is the output of the following program segment?** *[nipu bhai mcq 61]*  
-   ```c
-   void max (int x, int y, int m)
-   {
-       if (x >5) m = x;
-       else y = 1;
-   }
-   int main(){
-       int i= 20, j= 5, k = 0;
-       max(i, j, k); printf("%d", k);
-   }
-   ```
-
-   (a) 5  
-   (b) 20  
-   (c) 0  
-   (d) None of these
-
-50. **Consider the following program:** *[nipu bhai mcq 70]*  
-   ```c
-   main ()
-   {putchar ('M');
-       first ();
-       putchar ('m'); }
-   first ()
-   {-------}
-   second ()
-   {putchar ('d'); }
-   ```
-   If M is the required output, then the body of first ( ) must be
-
-   (a) Empty  
-   (b) Second (); putchar ('a');  
-   (c) Putchar ('a'); second (); printf ("%C", 'a');  
-   (d) None of the above
-
-51. **Find the output of the following code snippet:** *[49th Special BCS nipu bhai mcq 70]*  
+39. **Find the output of the following code snippet:** *[49th Special BCS nipu bhai mcq 70]*  
    ```c
    #include <stdio.h>
    #define MULTIPLY(a,b) a/b
@@ -655,7 +539,7 @@
    (c) 9  
    (d) Runtime error
 
-52. **What will be the output of the following C code?** *[Officer (IT) 2024 nipu bhai mcq 71]*  
+40. **What will be the output of the following C code?** *[Officer (IT) 2024 nipu bhai mcq 71]*  
    ```c
    int main() {
        int x=20, y=10, z=5;
@@ -669,7 +553,7 @@
    (c) 0  
    (d) 1
 
-53. **What will be the output of the following C code?** *[Officer (IT) 2024 nipu bhai mcq 71]*  
+41. **What will be the output of the following C code?** *[Officer (IT) 2024 nipu bhai mcq 71]*  
    ```c
    int main() {
        double k=0;
@@ -684,7 +568,7 @@
    (c) muli is printed twice  
    (d) muli is printed thrice
 
-54. **What will be the output of the following C code?** *[Officer (IT) 2024 nipu bhai mcq 71]*  
+42. **What will be the output of the following C code?** *[Officer (IT) 2024 nipu bhai mcq 71]*  
    ```c
    int main() {
        int i,j, count;
@@ -704,313 +588,7 @@
    (c) 10  
    (d) 25
 
-55. **What does the following program print?** *[nipu bhai mcq 76]*  
-   ```c
-   #include <stdio.h>
-   void f(int *p, int *q)
-   {
-       p = q
-       *p = 2;
-   }
-   int i = 0, j = 1;
-   int main( )
-   {
-       f(&i, &j); printf("%d %d\n", i, ));
-   return 0;
-   }
-   ```
-
-   (a) 2 2  
-   (b) 2 1  
-   (c) 0 1  
-   (d) 0 2
-
-56. **What is the value printed by the following C program?** *[nipu bhai mcq 77]*  
-   ```c
-   #include <stdio.h>
-   int f(int *a, int n)
-   {
-       if (n <= 0) return 0;
-       else if (*a % 2 == 0)
-           return *a + f(a + 1, n - 1);
-       else return *a - f(a + 1, n - 1);
-   }
-   int main( )
-   {
-       int a[ ] = {12, 7, 13, 4, 11, 6};
-       printf("%d", f(a, 6));
-       return 0;
-   }
-   ```
-
-   (a) - 9  
-   (b) 5  
-   (c) 15  
-   (d) 19
-
-57. **What does the following fragment of C program print?** *[nipu bhai mcq 77]*  
-   ```c
-   char c[] = "GATE2026";
-   char *p = c;
-   printf("%d", p + p[3] - p[1]);
-   ```
-
-   (a) GATE 2026  
-   (b) E2011  
-   (c) 2011  
-   (d) 011
-
-58. **Consider the C function given below:** *[nipu bhai mcq 78]*  
-   ```c
-   int main()
-       static int i = 50,
-       int k
-       if (i == 1) 1 {
-           printf("something"):
-           k = f(i):
-           return 0:
-       }
-       else return 0;
-   }
-   ```
-   Which one of the following is TRUE?
-
-   (a) The function returns 0 for all values of j  
-   (b) The function prints the string something for all values of j  
-   (c) The function returns 0 when i = 50  
-   (d) The function will exhaust the runtime stack or run into an infinite loop when j = 50
-
-59. **Consider the following C program segment:** *[nipu bhai mcq 78]*  
-   ```c
-   #include <stdio.h>
-   int main() {
-       char s1[7]="1234", *p
-       p = s1 + 2;
-       'p = '0';
-       printf("%s", 1);
-   }
-   ```
-   What will be printed by the program?
-
-   (a) 12  
-   (b) 120400  
-   (c) 1204  
-   (d) 1034
-
-60. **Consider the function:** *[nipu bhai mcq 81]*  
-   ```c
-   find (int x, int y)
-   (return ((xy)?0: (x-y));)
-   ```
-   Let a, b be two non-negative integers. The call find (a, find (a, b)) can be used to find the
-
-   (a) Maximum of a, b  
-   (b) Positive difference of a, b  
-   (c) Sum of a, b  
-   (d) Minimum of a, b
-
-61. **Let a, b be two non-negative integers. Which of the following calls, finds the positive difference of a and b?** *[nipu bhai mcq 81]*  
-   (a) find (a, b) + find (b, a)  
-   (b) find (a, find (a, b))  
-   (c) a + find (a, b)  
-   (d) b + find (a, b)
-
-62. **The program fragment:** *[nipu bhai mcq 81]*  
-   ```c
-   int i = 263;
-   putchar (i);
-   ```
-
-   (a) Prints 263  
-   (b) Prints the ASCII equivalent of 263  
-   (c) Rings the bell  
-   (d) Prints garbage
-
-63. **The following statement:** *[nipu bhai mcq 82]*  
-   ```c
-   printf("%f", 9/5);
-   ```
-   prints
-
-   (a) 1.8  
-   (b) 1.0  
-   (c) 2.0  
-   (d) None of these
-
-64. **The statements:** *[nipu bhai mcq 82]*  
-   ```c
-   printf("%f", (float) 9/5);
-   ```
-   prints
-
-   (a) 1.8  
-   (b) 1.0  
-   (c) 2.0  
-   (d) None of these
-
-65. **The following program fragment:** *[nipu bhai mcq 82]*  
-   ```c
-   int x = 4, y = x, i
-   for (i = 1; i < 4; ++i)
-   x += x;
-   ```
-   Outputs an integer that is same as
-
-   (a) $8 \times y$  
-   (b) $y \times (1 + 2 + 3 + 4)$  
-   (c) $y \times 4$  
-   (d) $y \times y$
-
-66. **The following program fragment:** *[nipu bhai mcq 82]*  
-   ```c
-   if (a = 0)
-   printf("a is zero");
-   else
-   printf("a is not zero");
-   ```
-   results in the printing of
-
-   (a) a is zero  
-   (b) a is not zero  
-   (c) Nothing  
-   (d) Garbage
-
-67. **The following loop:** *[nipu bhai mcq 82]*  
-   ```c
-   for (i = 1,j= 10; i < 6; ++i, --j)
-   printf("%d %d", i, j);
-   ```
-   prints
-
-   (a) 1 10 2 9 3 8 4 7 5 6  
-   (b) 1 2 3 4 5 10 9 8 7 9  
-   (c) 1 1 1 1 1 9 9 9 9 9  
-   (d) None of the above
-
-68. **The following loop:** *[nipu bhai mcq 82]*  
-   ```c
-   for (putchar ('c'); putchar ('a'); putchar ('r'))
-   putchar ('t');
-   ```
-   outputs
-
-   (a) A syntax error  
-   (b) Cartrt  
-   (c) Catrat  
-   (d) Catratratrat....
-
-69. **The following program:** *[nipu bhai mcq 82]*  
-   ```c
-   main( )
-   {
-       int i = 5;
-       if (i == 5)return;
-       else printf "i is not five"); printf("over");
-   }
-   ```
-   results in
-
-   (a) A syntax error  
-   (b) An execution error  
-   (c) Printing of over  
-   (d) Execution termination, without printing anything
-
-70. **The following program fragment:** *[nipu bhai mcq 83]*  
-   ```c
-   int i = 5;
-   do{
-   putchar (i + 100);
-   printf("%d", i--);}
-   while (i);
-   ```
-   results in the printing of
-
-   (a) i 5 h 4 g 3 f 2 e 1  
-   (b) i 4 h 3 g 2 f 1 e 0  
-   (c) An error message  
-   (d) None of these
-
-71. **The following program fragment:** *[nipu bhai mcq 83]*  
-   ```c
-   int i= 107, x = 5;
-   printf((x >7)? "%d": "%c", i);
-   ```
-   results in
-
-   (a) An execution error  
-   (b) A syntax error  
-   (c) Printing of k  
-   (d) None of these
-
-72. **Replacing > by < in the previous question results in** *[nipu bhai mcq 83]*  
-   (a) Printing of 107  
-   (b) A syntax error  
-   (c) Printing of k  
-   (d) None of these
-
-73. **The following loop:** *[nipu bhai mcq 83]*  
-   ```c
-   while (printf("%d", printf("az")))
-   printf("by");
-   ```
-
-   (a) Prints azbybyby...  
-   (b) Prints axbyazbyazby....  
-   (c) Results in a syntax error  
-   (d) None of the above
-
-74. **The following statements:** *[nipu bhai mcq 83]*  
-   ```c
-   for (i= 3; i = 5; i += 3)
-   {
-       printf("%d", i);
-       ++ i;
-   }
-   ```
-   will result in the printing of
-
-   (a) 3 6 9 12  
-   (b) 3 6 9 12 15  
-   (c) 3 7 11  
-   (d) 3 7 11 15
-
-75. **What will be the output of the following C code?** *[nipu bhai mcq 87]*  
-   ```c
-   #include <stdio.h>
-   int const print()
-   {
-       printf("CloudIT.com");
-       return 0;
-   }
-   void main()
-   {
-       print();
-   }
-   ```
-
-   (a) Error because function name cannot be preceded by const  
-   (b) CloudIT.com  
-   (c) CloudIT.com is printed infinite times  
-   (d) Blank screen, no output
-
-76. **What will be the output of the following C code considering the size of a short int is 2, char is 1 and int is 4 bytes?** *[nipu bhai mcq 87]*  
-   ```c
-   #include <stdio.h>
-   int main()
-   {
-       short int i = 20;
-       char c = 97;
-       printf("%d, %d, %d\n", sizeof(i), sizeof((c), sizeof(c + i)));
-       return 0;
-   }
-   ```
-
-   (a) 2, 1, 2  
-   (b) 2, 1, 1  
-   (c) 2, 1, 4  
-   (d) 2, 2, 8
-
-77. **Find output:** *[Bangladesh Bank Assistant Programmer 2011 nipu bhai mcq 311]*  
+43. **Find output:** *[Bangladesh Bank Assistant Programmer 2011 nipu bhai mcq 311]*  
    ```c
    void main()
    {
@@ -1026,7 +604,7 @@
    (c) 0  
    (d) Compile error
 
-78. **Find output:** *[Bangladesh Bank Assistant Programmer 2007 nipu bhai mcq 311]*  
+44. **Find output:** *[Bangladesh Bank Assistant Programmer 2007 nipu bhai mcq 311]*  
    ```c
    int x = 0, y = 5;
    x = y++;
@@ -1038,7 +616,7 @@
    (c) 6, 15  
    (d) 5, 5
 
-79. **What will be a value of x?** *[JU CSE Admission 2016 nipu bhai mcq 311]*  
+45. **What will be a value of x?** *[JU CSE Admission 2016 nipu bhai mcq 311]*  
    ```c
    int number = 4;
    printf ("x=%d", (number < 0) ? -1 : (number == 0) ? 0 : 1);
@@ -1049,7 +627,7 @@
    (c) 0  
    (d) None
 
-80. **Find output:** *[DPDC Junior Assistant Manager (ICT) 2020 nipu bhai mcq 311]*  
+46. **Find output:** *[DPDC Junior Assistant Manager (ICT) 2020 nipu bhai mcq 311]*  
    ```c
    int main ()
    {
@@ -1060,7 +638,7 @@
    }
    ```
 
-81. **Write down the output of the program:** *[NACTAR AI (ICT) 2020 nipu bhai mcq 312]*  
+47. **Write down the output of the program:** *[NACTAR AI (ICT) 2020 nipu bhai mcq 312]*  
    ```c
    int main ()
    {
@@ -1085,9 +663,459 @@
    }
    ```
 
+### Practice Questions (34)
+
+1. **The following program:** *[nipu bhai mcq 34]*  
+   ```c
+   main( )
+   {
+       printf("%u", main);
+   }
+   ```
+   results in
+
+   (a) Printing of a garbage number  
+   (b) An execution error  
+   (c) Printing of starting address of the function main  
+   (d) An infinite loop
+
+2. **The statement printf("%d", 10? 0? 5: 11: 12); prints** *[nipu bhai mcq 42]*  
+   (a) 10  
+   (b) 0  
+   (c) 12  
+   (d) 11
+
+3. **The statement printf("%d", (a++)); prints** *[nipu bhai mcq 42]*  
+   (a) The current value of a  
+   (b) The value of a + 1  
+   (c) An error message  
+   (d) Garbage
+
+4. **The statement printf("%d", ++5); prints** *[nipu bhai mcq 42]*  
+   (a) 5  
+   (b) 6  
+   (c) An error message  
+   (d) Garbage
+
+5. **The statement printf("%d", size of ("")); prints** *[nipu bhai mcq 43]*  
+   (a) An error message  
+   (b) 0  
+   (c) Garbage  
+   (d) 1
+
+6. **printf("%c", 50);** *[nipu bhai mcq 44]*  
+   (a) Prints 50  
+   (b) Prints the ASCII equivalent of 50  
+   (c) Prints garbage  
+   (d) None of the above
+
+7. **The following program fragment:** *[nipu bhai mcq 44]*  
+   ```c
+   int a = 4, b= 6;
+   printf("%d", a==b);
+   ```
+
+   (a) Outputs an error message  
+   (b) Prints 0  
+   (c) Prints 1  
+   (d) None of the above
+
+8. **The following program fragment** *[nipu bhai mcq 45]*  
+   ```c
+   int a=4, b=6;
+   printf("%d", a != b);
+   ```
+
+   (a) Outputs an error message  
+   (b) Prints 0  
+   (c) Prints 1  
+   (d) None of the above
+
+9. **The following program:** *[nipu bhai mcq 59]*  
+   ```c
+   main( ){
+       float a = 0.5, b = 0.7;
+       if(b <= 0.7)
+           if(a <0.5)
+               printf("IES");
+       else
+           printf("PSU");
+       else
+           printf("IT");
+   }
+   ```
+   outputs
+
+   (a) PSU  
+   (b) IES  
+   (c) IT  
+   (d) None of these
+
+10. **Consider the following program:** *[nipu bhai mcq 60]*  
+   ```c
+   main ( )
+   {
+       char x[10], *ptr = x;
+       scanf("%s", x);
+       change (& x[4]); }
+       change (char a[])}
+       puts(a);
+   }
+   ```
+   If abcdefg is the input, the output will be
+
+   (a) abcd  
+   (b) abc  
+   (c) efg  
+   (d) Garbage
+
+11. **What is the output of the following program segment?** *[nipu bhai mcq 61]*  
+   ```c
+   void max (int x, int y, int m)
+   {
+       if (x >5) m = x;
+       else y = 1;
+   }
+   int main(){
+       int i= 20, j= 5, k = 0;
+       max(i, j, k); printf("%d", k);
+   }
+   ```
+
+   (a) 5  
+   (b) 20  
+   (c) 0  
+   (d) None of these
+
+12. **Consider the following program:** *[nipu bhai mcq 70]*  
+   ```c
+   main ()
+   {putchar ('M');
+       first ();
+       putchar ('m'); }
+   first ()
+   {-------}
+   second ()
+   {putchar ('d'); }
+   ```
+   If M is the required output, then the body of first ( ) must be
+
+   (a) Empty  
+   (b) Second (); putchar ('a');  
+   (c) Putchar ('a'); second (); printf ("%C", 'a');  
+   (d) None of the above
+
+13. **What does the following program print?** *[nipu bhai mcq 76]*  
+   ```c
+   #include <stdio.h>
+   void f(int *p, int *q)
+   {
+       p = q
+       *p = 2;
+   }
+   int i = 0, j = 1;
+   int main( )
+   {
+       f(&i, &j); printf("%d %d\n", i, ));
+   return 0;
+   }
+   ```
+
+   (a) 2 2  
+   (b) 2 1  
+   (c) 0 1  
+   (d) 0 2
+
+14. **What is the value printed by the following C program?** *[nipu bhai mcq 77]*  
+   ```c
+   #include <stdio.h>
+   int f(int *a, int n)
+   {
+       if (n <= 0) return 0;
+       else if (*a % 2 == 0)
+           return *a + f(a + 1, n - 1);
+       else return *a - f(a + 1, n - 1);
+   }
+   int main( )
+   {
+       int a[ ] = {12, 7, 13, 4, 11, 6};
+       printf("%d", f(a, 6));
+       return 0;
+   }
+   ```
+
+   (a) - 9  
+   (b) 5  
+   (c) 15  
+   (d) 19
+
+15. **What does the following fragment of C program print?** *[nipu bhai mcq 77]*  
+   ```c
+   char c[] = "GATE2026";
+   char *p = c;
+   printf("%d", p + p[3] - p[1]);
+   ```
+
+   (a) GATE 2026  
+   (b) E2011  
+   (c) 2011  
+   (d) 011
+
+16. **Consider the C function given below:** *[nipu bhai mcq 78]*  
+   ```c
+   int main()
+       static int i = 50,
+       int k
+       if (i == 1) 1 {
+           printf("something"):
+           k = f(i):
+           return 0:
+       }
+       else return 0;
+   }
+   ```
+   Which one of the following is TRUE?
+
+   (a) The function returns 0 for all values of j  
+   (b) The function prints the string something for all values of j  
+   (c) The function returns 0 when i = 50  
+   (d) The function will exhaust the runtime stack or run into an infinite loop when j = 50
+
+17. **Consider the following C program segment:** *[nipu bhai mcq 78]*  
+   ```c
+   #include <stdio.h>
+   int main() {
+       char s1[7]="1234", *p
+       p = s1 + 2;
+       'p = '0';
+       printf("%s", 1);
+   }
+   ```
+   What will be printed by the program?
+
+   (a) 12  
+   (b) 120400  
+   (c) 1204  
+   (d) 1034
+
+18. **Consider the function:** *[nipu bhai mcq 81]*  
+   ```c
+   find (int x, int y)
+   (return ((xy)?0: (x-y));)
+   ```
+   Let a, b be two non-negative integers. The call find (a, find (a, b)) can be used to find the
+
+   (a) Maximum of a, b  
+   (b) Positive difference of a, b  
+   (c) Sum of a, b  
+   (d) Minimum of a, b
+
+19. **Let a, b be two non-negative integers. Which of the following calls, finds the positive difference of a and b?** *[nipu bhai mcq 81]*  
+   (a) find (a, b) + find (b, a)  
+   (b) find (a, find (a, b))  
+   (c) a + find (a, b)  
+   (d) b + find (a, b)
+
+20. **The program fragment:** *[nipu bhai mcq 81]*  
+   ```c
+   int i = 263;
+   putchar (i);
+   ```
+
+   (a) Prints 263  
+   (b) Prints the ASCII equivalent of 263  
+   (c) Rings the bell  
+   (d) Prints garbage
+
+21. **The following statement:** *[nipu bhai mcq 82]*  
+   ```c
+   printf("%f", 9/5);
+   ```
+   prints
+
+   (a) 1.8  
+   (b) 1.0  
+   (c) 2.0  
+   (d) None of these
+
+22. **The statements:** *[nipu bhai mcq 82]*  
+   ```c
+   printf("%f", (float) 9/5);
+   ```
+   prints
+
+   (a) 1.8  
+   (b) 1.0  
+   (c) 2.0  
+   (d) None of these
+
+23. **The following program fragment:** *[nipu bhai mcq 82]*  
+   ```c
+   int x = 4, y = x, i
+   for (i = 1; i < 4; ++i)
+   x += x;
+   ```
+   Outputs an integer that is same as
+
+   (a) $8 \times y$  
+   (b) $y \times (1 + 2 + 3 + 4)$  
+   (c) $y \times 4$  
+   (d) $y \times y$
+
+24. **The following program fragment:** *[nipu bhai mcq 82]*  
+   ```c
+   if (a = 0)
+   printf("a is zero");
+   else
+   printf("a is not zero");
+   ```
+   results in the printing of
+
+   (a) a is zero  
+   (b) a is not zero  
+   (c) Nothing  
+   (d) Garbage
+
+25. **The following loop:** *[nipu bhai mcq 82]*  
+   ```c
+   for (i = 1,j= 10; i < 6; ++i, --j)
+   printf("%d %d", i, j);
+   ```
+   prints
+
+   (a) 1 10 2 9 3 8 4 7 5 6  
+   (b) 1 2 3 4 5 10 9 8 7 9  
+   (c) 1 1 1 1 1 9 9 9 9 9  
+   (d) None of the above
+
+26. **The following loop:** *[nipu bhai mcq 82]*  
+   ```c
+   for (putchar ('c'); putchar ('a'); putchar ('r'))
+   putchar ('t');
+   ```
+   outputs
+
+   (a) A syntax error  
+   (b) Cartrt  
+   (c) Catrat  
+   (d) Catratratrat....
+
+27. **The following program:** *[nipu bhai mcq 82]*  
+   ```c
+   main( )
+   {
+       int i = 5;
+       if (i == 5)return;
+       else printf "i is not five"); printf("over");
+   }
+   ```
+   results in
+
+   (a) A syntax error  
+   (b) An execution error  
+   (c) Printing of over  
+   (d) Execution termination, without printing anything
+
+28. **The following program fragment:** *[nipu bhai mcq 83]*  
+   ```c
+   int i = 5;
+   do{
+   putchar (i + 100);
+   printf("%d", i--);}
+   while (i);
+   ```
+   results in the printing of
+
+   (a) i 5 h 4 g 3 f 2 e 1  
+   (b) i 4 h 3 g 2 f 1 e 0  
+   (c) An error message  
+   (d) None of these
+
+29. **The following program fragment:** *[nipu bhai mcq 83]*  
+   ```c
+   int i= 107, x = 5;
+   printf((x >7)? "%d": "%c", i);
+   ```
+   results in
+
+   (a) An execution error  
+   (b) A syntax error  
+   (c) Printing of k  
+   (d) None of these
+
+30. **Replacing > by < in the previous question results in** *[nipu bhai mcq 83]*  
+   (a) Printing of 107  
+   (b) A syntax error  
+   (c) Printing of k  
+   (d) None of these
+
+31. **The following loop:** *[nipu bhai mcq 83]*  
+   ```c
+   while (printf("%d", printf("az")))
+   printf("by");
+   ```
+
+   (a) Prints azbybyby...  
+   (b) Prints axbyazbyazby....  
+   (c) Results in a syntax error  
+   (d) None of the above
+
+32. **The following statements:** *[nipu bhai mcq 83]*  
+   ```c
+   for (i= 3; i = 5; i += 3)
+   {
+       printf("%d", i);
+       ++ i;
+   }
+   ```
+   will result in the printing of
+
+   (a) 3 6 9 12  
+   (b) 3 6 9 12 15  
+   (c) 3 7 11  
+   (d) 3 7 11 15
+
+33. **What will be the output of the following C code?** *[nipu bhai mcq 87]*  
+   ```c
+   #include <stdio.h>
+   int const print()
+   {
+       printf("CloudIT.com");
+       return 0;
+   }
+   void main()
+   {
+       print();
+   }
+   ```
+
+   (a) Error because function name cannot be preceded by const  
+   (b) CloudIT.com  
+   (c) CloudIT.com is printed infinite times  
+   (d) Blank screen, no output
+
+34. **What will be the output of the following C code considering the size of a short int is 2, char is 1 and int is 4 bytes?** *[nipu bhai mcq 87]*  
+   ```c
+   #include <stdio.h>
+   int main()
+   {
+       short int i = 20;
+       char c = 97;
+       printf("%d, %d, %d\n", sizeof(i), sizeof((c), sizeof(c + i)));
+       return 0;
+   }
+   ```
+
+   (a) 2, 1, 2  
+   (b) 2, 1, 1  
+   (c) 2, 1, 4  
+   (d) 2, 2, 8
+
 ## Arrays & Functions (46)
 
 ### Arrays & Functions (45)
+
+#### Previous Year Questions (17)
 
 1. **The number of values a function can return at a time?** *[NPCBL Executive Trainee (Software) 2023 compact it 40 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 73]*  
    a) 1  
@@ -1173,19 +1201,37 @@
    c. Base address of the array  
    d. Address of the last element of the array
 
-15. **Choose the false statements** *[nipu bhai mcq 52]*  
-   (a) Array stores data of the same type  
-   (b) Array can be a part of a structure  
-   (c) Array of structure is allowed  
-   (d) Structure stores data of the same type
-
-16. **Which one is correct to declare and initialize an array in C?** *[49th Special BCS nipu bhai mcq 52], [49th Special BCS nipu bhai mcq 73]*  
+15. **Which one is correct to declare and initialize an array in C?** *[49th Special BCS nipu bhai mcq 52], [49th Special BCS nipu bhai mcq 73]*  
    (a) int arr(5) = {1,2,3,4,5};  
    (b) int arr[5] = {1,2,3,4,5};  
    (c) int arr() = 1,2,3,4,5;  
    (d) Array arr(5) = {1,2,3,4,5};
 
-17. **Pick the correct answers.** *[nipu bhai mcq 52]*  
+16. **An array contains the following letters, Color = {E, L,E,C,T,I,O,N} The value of the variable, E = 3. Color [E] points to which value?** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 74]*  
+   (a) E  
+   (b) C  
+   (c) T  
+   (d) 1
+
+17. **What is the length of character pointer in below code?** *[ICB Assistant Programmer 2017 nipu bhai mcq 75]*  
+   ```c
+   char *str = "Hello"; printf("%d",strlen(str));
+   ```
+
+   (a) 3  
+   (b) 5  
+   (c) 2  
+   (d) undefined
+
+#### Practice Questions (28)
+
+1. **Choose the false statements** *[nipu bhai mcq 52]*  
+   (a) Array stores data of the same type  
+   (b) Array can be a part of a structure  
+   (c) Array of structure is allowed  
+   (d) Structure stores data of the same type
+
+2. **Pick the correct answers.** *[nipu bhai mcq 52]*  
    If x is an one dimensional array, then
 
    (a) &x[i] is same as x + i - 1  
@@ -1193,7 +1239,7 @@
    (c) (x + i) is same as x[i]  
    (d) Both (b) and (c)
 
-18. **Let x be an array. Which of the following operations are illegal?** *[nipu bhai mcq 53]*  
+3. **Let x be an array. Which of the following operations are illegal?** *[nipu bhai mcq 53]*  
    1. ++ x
    2. x + 1
    3. x++
@@ -1204,13 +1250,13 @@
    (c) 2, 3 and 4  
    (d) 1, 3 and 4
 
-19. **If func is a function needing three arguments a1, a2, a3, then func can be invoked by** *[nipu bhai mcq 53]*  
+4. **If func is a function needing three arguments a1, a2, a3, then func can be invoked by** *[nipu bhai mcq 53]*  
    (a) func(a1, a2, a3);  
    (b) (\*func) (a1, a2, a3);  
    (c) \*func(a1, a2, a3);  
    (d) Both (a) and (b)
 
-20. **The following program fragment:** *[nipu bhai mcq 53]*  
+5. **The following program fragment:** *[nipu bhai mcq 53]*  
    ```c
    int x[5][5], i, j;
    for (i=0; i < 5 ; ++i)
@@ -1223,7 +1269,7 @@
    (c) Doesn't alter the matrix x  
    (d) None of the above
 
-21. **Consider the array definition:** *[nipu bhai mcq 53]*  
+6. **Consider the array definition:** *[nipu bhai mcq 53]*  
    ```c
    int num [10] = {3, 3, 3};
    ```
@@ -1234,7 +1280,7 @@
    (c) The value of num [3] is 0  
    (d) None of the above
 
-22. **Consider the following type definition.** *[nipu bhai mcq 54]*  
+7. **Consider the following type definition.** *[nipu bhai mcq 54]*  
    ```c
    typedef char x[10];
    x myArray [5];
@@ -1246,13 +1292,13 @@
    (c) 50 bytes  
    (d) 30 bytes
 
-23. **While passing an array as an actual argument, the function call must have the array name** *[nipu bhai mcq 54]*  
+8. **While passing an array as an actual argument, the function call must have the array name** *[nipu bhai mcq 54]*  
    (a) With empty brackets or void within the brackets  
    (b) With its size  
    (c) Alone  
    (d) None of the above
 
-24. **Consider the statement:** *[nipu bhai mcq 54]*  
+9. **Consider the statement:** *[nipu bhai mcq 54]*  
    ```c
    int val[2][4] = {1, 2, 3, 4, 5, 6, 7, 8};
    ```
@@ -1263,19 +1309,19 @@
    (c) val [1] [1]  
    (d) None of these
 
-25. **The maximum number of dimension an array can have in C is** *[nipu bhai mcq 54]*  
+10. **The maximum number of dimension an array can have in C is** *[nipu bhai mcq 54]*  
    (a) 3  
    (b) 4  
    (c) 5  
    (d) None of these
 
-26. **Under which of the following conditions, the size of an one-dimensional array needs to be specified?** *[nipu bhai mcq 54]*  
+11. **Under which of the following conditions, the size of an one-dimensional array needs to be specified?** *[nipu bhai mcq 54]*  
    (a) When initialization is a part of definition  
    (b) When it is a declaration  
    (c) When it is a formal parameter or actual parameter  
    (d) None of the above
 
-27. **If n has the value 3, then the statement** *[nipu bhai mcq 54]*  
+12. **If n has the value 3, then the statement** *[nipu bhai mcq 54]*  
    ```c
    a[++n] = n++;
    ```
@@ -1285,13 +1331,13 @@
    (c) Assigns 4 to a[4]  
    (d) What is assigned is complier-dependent
 
-28. **Lengths of the string "correct" and "correct string" are** *[nipu bhai mcq 55]*  
+13. **Lengths of the string "correct" and "correct string" are** *[nipu bhai mcq 55]*  
    (a) 7, 14  
    (b) 8, 14  
    (c) 6, 13  
    (d) Implementation dependant
 
-29. **Consider the declaration:** *[nipu bhai mcq 60]*  
+14. **Consider the declaration:** *[nipu bhai mcq 60]*  
    ```c
    char x[ ] = "SUCCESS";
    char *y = "SUCCESS";
@@ -1303,19 +1349,19 @@
    (c) The output of and puts(y) is implementation dependent.  
    (d) None of the above comments are true.
 
-30. **In which of the following case(s) is it possible to obtain different results for call-by-reference and call-by-name parameter passing?** *[nipu bhai mcq 61]*  
+15. **In which of the following case(s) is it possible to obtain different results for call-by-reference and call-by-name parameter passing?** *[nipu bhai mcq 61]*  
    (a) Passing an expression as a parameter  
    (b) Passing an array as a parameter  
    (c) Passing a pointer as a parameter  
    (d) Passing an array element as a parameter
 
-31. **In which one of the following cases is it possible to obtain different results for call-by reference and call-by-name parameter passing methods?** *[nipu bhai mcq 62]*  
+16. **In which one of the following cases is it possible to obtain different results for call-by reference and call-by-name parameter passing methods?** *[nipu bhai mcq 62]*  
    (a) Passing a constant value as a parameter  
    (b) Passing the address of an array as a parameter  
    (c) Passing an array element as a parameter  
    (d) Passing an array
 
-32. **Consider the following C function** *[nipu bhai mcq 62]*  
+17. **Consider the following C function** *[nipu bhai mcq 62]*  
    ```c
    void swap (int a, int b)
    {
@@ -1332,7 +1378,7 @@
    (c) swap (x, y) cannot be used as it does not return any value  
    (d) swap (x, y) cannot be used as the parameters are passed by value
 
-33. **Use of functions:** *[nipu bhai mcq 63]*  
+18. **Use of functions:** *[nipu bhai mcq 63]*  
    1. Helps to avoid repeating a set of statement many times.
    2. Enhances the logical clarity of the program
    3. Helps to avoid repeated programming across programs.
@@ -1343,31 +1389,31 @@
    (c) 1, 2 and 4  
    (d) 1, 2, 3 and 4
 
-34. **Pick the correct statements:** *[nipu bhai mcq 63]*  
+19. **Pick the correct statements:** *[nipu bhai mcq 63]*  
    (a) The body of a function should have only on return statements.  
    (b) The body of function may have many return statements.  
    (c) A function can return only one value to the calling environment.  
    (d) Both (b) and (c)
 
-35. **Max is a function that returns the larger of the two integers, given as arguments. Which of the following statements does not finds the large of three given numbers?** *[nipu bhai mcq 63]*  
+20. **Max is a function that returns the larger of the two integers, given as arguments. Which of the following statements does not finds the large of three given numbers?** *[nipu bhai mcq 63]*  
    (a) max (max (a, b), max (a, c))  
    (b) max (a, max (a, c))  
    (c) max (max (a, b), max (b, c))  
    (d) max (b, max (a, c))
 
-36. **Forward declaration is absolutely necessary** *[nipu bhai mcq 63]*  
+21. **Forward declaration is absolutely necessary** *[nipu bhai mcq 63]*  
    (a) If a function returns a non-integer quantity.  
    (b) If the function call precedes its definition.  
    (c) If the function call precedes its definition and the function returns a non integer quantity.  
    (d) None of the above
 
-37. **The results returned by function under value-result and reference parameter passing conventions** *[nipu bhai mcq 67]*  
+22. **The results returned by function under value-result and reference parameter passing conventions** *[nipu bhai mcq 67]*  
    (a) Do not differ  
    (b) Differ in the presence of loops  
    (c) Differ in all cases  
    (d) May differ in the presence of exception
 
-38. **Consider the following declaration of a two-dimensional array in C** *[nipu bhai mcq 67]*  
+23. **Consider the following declaration of a two-dimensional array in C** *[nipu bhai mcq 67]*  
    ```c
    char a[100][100];
    ```
@@ -1378,47 +1424,31 @@
    (c) 5040  
    (d) 5050
 
-39. **An array contains the following letters, Color = {E, L,E,C,T,I,O,N} The value of the variable, E = 3. Color [E] points to which value?** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 74]*  
-   (a) E  
-   (b) C  
-   (c) T  
-   (d) 1
-
-40. **What is the length of character pointer in below code?** *[ICB Assistant Programmer 2017 nipu bhai mcq 75]*  
-   ```c
-   char *str = "Hello"; printf("%d",strlen(str));
-   ```
-
-   (a) 3  
-   (b) 5  
-   (c) 2  
-   (d) undefined
-
-41. **C does no automatic array bound checking. This is** *[nipu bhai mcq 78]*  
+24. **C does no automatic array bound checking. This is** *[nipu bhai mcq 78]*  
    (a) Not true always  
    (b) False  
    (c) C's asset  
    (d) C's shortcoming and always true
 
-42. **If arr is a two dimensional array of 10 rows and 12 columns, then arr [5] logically points to the** *[nipu bhai mcq 80]*  
+25. **If arr is a two dimensional array of 10 rows and 12 columns, then arr [5] logically points to the** *[nipu bhai mcq 80]*  
    (a) Sixth row  
    (b) Fifth row  
    (c) Fifth column  
    (d) Sixth columns
 
-43. **A string that is a formal parameter can be declared** *[nipu bhai mcq 80]*  
+26. **A string that is a formal parameter can be declared** *[nipu bhai mcq 80]*  
    (a) An array with empty bracket  
    (b) A pointer to character  
    (c) None of the above  
    (d) Both (a) and (b) above
 
-44. **Choose the correct statements:** *[nipu bhai mcq 80]*  
+27. **Choose the correct statements:** *[nipu bhai mcq 80]*  
    (a) An entire array can be passed as argument to a function.  
    (b) A part of an array can be passed as argument to a function.  
    (c) Any change done to an array that is passed as an argument to a function will be local to the function.  
    (d) Both (a) and (b)
 
-45. **What is the output of the above program?** *[nipu bhai mcq 99]*  
+28. **What is the output of the above program?** *[nipu bhai mcq 99]*  
    ```c
    void main (/* Assume array begins at 1200 and int size = 2 byte */)
    {
@@ -1434,6 +1464,8 @@
 
 ### Off-topic / Misplaced Questions (1)
 
+#### Previous Year Questions (1)
+
 1. **Which of the following is correct?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 84 (ET: N/A)]*  
    a. “X extends Y” is correct if and only if X is a class and Y is an interface  
    b. “X extends Y” is correct if and only if X is an interface and Y is a class  
@@ -1442,6 +1474,8 @@
 
 ## Programming Concepts (41)
 
+### Previous Year Questions (1)
+
 1. **Which symbol is used to end a statement in C/C++?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) :  
    খ) ;  
@@ -1449,6 +1483,8 @@
    ঘ) ,
 
 ### Programming & OOP Concepts (36)
+
+#### Previous Year Questions (7)
 
 1. **Which of the following is used to restrict access to certain details of an object in OOP? [ OOP-এ কোনটি object-এর কিছু বিস্তারিত তথ্য অ্যাক্সেস সীমিত করতে ব্যবহৃত হয়?]** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 218]]*  
    (a) Polymorphism  
@@ -1474,31 +1510,39 @@
    (c) Instance  
    (d) Class
 
-5. **Who developed the C programming language?** *[nipu bhai mcq 24]*  
-   (a) Bjarne Stroustrup  
-   (b) James Gosling  
-   (c) Dennis Ritchie  
-   (d) Ray Boyce
-
-6. **Which of the following languages does not need any translation?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 24]*  
+5. **Which of the following languages does not need any translation?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 24]*  
    (a) Machine language  
    (b) 4GL  
    (c) 3GL  
    (d) Assembly language
 
-7. **C কি ধরনের programming language?** *[BPSC Assistant Programmer 2019 nipu bhai mcq 32], [BPSC Assistant Programmer 2019 nipu bhai mcq 73]*  
+6. **C কি ধরনের programming language?** *[BPSC Assistant Programmer 2019 nipu bhai mcq 32], [BPSC Assistant Programmer 2019 nipu bhai mcq 73]*  
    (a) Low level language  
    (b) Mid-level language  
    (c) High level  
    (d) None
 
-8. **Which is not true? The scope of a macro definition** *[nipu bhai mcq 34]*  
+7. **Who is known as the first computer programmer?** *[Combined Bank Assistant Programmer 2020 nipu bhai mcq 74]*  
+   (a) Alan Turing  
+   (b) Ada Lovelace  
+   (c) Charles Baddage  
+   (d) None of this
+
+#### Practice Questions (29)
+
+1. **Who developed the C programming language?** *[nipu bhai mcq 24]*  
+   (a) Bjarne Stroustrup  
+   (b) James Gosling  
+   (c) Dennis Ritchie  
+   (d) Ray Boyce
+
+2. **Which is not true? The scope of a macro definition** *[nipu bhai mcq 34]*  
    (a) Cannot be beyond the file in which it is defined  
    (b) May be part of a file  
    (c) Is the entire program  
    (d) Excludes string of characters within double quotes
 
-9. **For C preprocessor, which of the following is/are true?** *[nipu bhai mcq 43]*  
+3. **For C preprocessor, which of the following is/are true?** *[nipu bhai mcq 43]*  
    1. Takes care of conditional compilation.
    2. Takes care of macros.
    3. Takes care of includes files.
@@ -1509,13 +1553,13 @@
    (c) 1, 2 and 3  
    (d) All of these
 
-10. **Choose the correct statements:** *[nipu bhai mcq 43]*  
+4. **Choose the correct statements:** *[nipu bhai mcq 43]*  
    (a) Constant expressions are evaluated at compile time  
    (b) String constants can be concatenated at compile time  
    (c) Size of array must be known at compile time  
    (d) All of the above
 
-11. **The correct matching for the following pairs is** *[nipu bhai mcq 44]*  
+5. **The correct matching for the following pairs is** *[nipu bhai mcq 44]*  
    | List-I | List-II |
    | :--- | :--- |
    | A. Activation record | 1. Linking loader |
@@ -1530,43 +1574,43 @@
    (c) A-4, B-3, C-2, D-1  
    (d) A-3, B-4, C-2, D-1
 
-12. **It is not advisable to use macros instead of functions because** *[nipu bhai mcq 62]*  
+6. **It is not advisable to use macros instead of functions because** *[nipu bhai mcq 62]*  
    (a) No type checking will be done and it increases the code size.  
    (b) Recursion is not possible.  
    (c) Pointers cannot be used with macro identifiers.  
    (d) All of the above
 
-13. **Use of macro instead of function is recommended** *[nipu bhai mcq 62]*  
+7. **Use of macro instead of function is recommended** *[nipu bhai mcq 62]*  
    (a) When one wants to reduce the execution time.  
    (b) When there is a loop with a function call inside.  
    (c) When a function is called in many places in a program.  
    (d) In (a) and (b) above
 
-14. **A file is preferable to an array of structures because** *[nipu bhai mcq 66]*  
+8. **A file is preferable to an array of structures because** *[nipu bhai mcq 66]*  
    (a) File lives even after the program that created it terminates  
    (b) Memory space will not be wasted.  
    (c) There are many system tools to manipulate files.  
    (d) All of the above
 
-15. **In the C language** *[nipu bhai mcq 67]*  
+9. **In the C language** *[nipu bhai mcq 67]*  
    (a) At most one activation record exists between the current activation record and the activation record for the main.  
    (b) The number of activation records between the current activation record and the activation record for the main depends on the actual function calling sequence.  
    (c) The visibility of global variables depends on the actual function calling sequence.  
    (d) Recursion requires the activation record for the recursive function to be saved on a different stack before the recursive function can be called.
 
-16. **The goal of structured programming is to** *[nipu bhai mcq 68]*  
+10. **The goal of structured programming is to** *[nipu bhai mcq 68]*  
    (a) Have well indented programs  
    (b) Be able to infer the flow of control from the compiled code  
    (c) Be able to infer the flow of control from the program text  
    (d) Avoid the use of GOTO statements
 
-17. **If a file is opened in w+ mode then which is not possible?** *[nipu bhai mcq 68]*  
+11. **If a file is opened in w+ mode then which is not possible?** *[nipu bhai mcq 68]*  
    (a) Appending is possible  
    (b) Reading is possible  
    (c) Writing is possible  
    (d) After write operation reading is possible without closing and re-opening.
 
-18. **If a file is opened in r+ mode then** *[nipu bhai mcq 68]*  
+12. **If a file is opened in r+ mode then** *[nipu bhai mcq 68]*  
    1. Reading is possible.
    2. Writing is possible.
    3. It will be created if it does not exist.
@@ -1576,25 +1620,25 @@
    (c) 1 and 2 are true  
    (d) 1, 2 and 3 are true
 
-19. **The contents of a file will be lost if it is opened in** *[nipu bhai mcq 68]*  
+13. **The contents of a file will be lost if it is opened in** *[nipu bhai mcq 68]*  
    (a) a mode  
    (b) w mode and w+ mode  
    (c) r+ mode  
    (d) a+ mode
 
-20. **Which is false about ftell?** *[nipu bhai mcq 69]*  
+14. **Which is false about ftell?** *[nipu bhai mcq 69]*  
    (a) Is a function  
    (b) Gives the current file position indicator  
    (c) Can be used to find the size of a file  
    (d) Is meant for checking whether a given file exists or not
 
-21. **Which of the following is true about fseek function** *[nipu bhai mcq 69]*  
+15. **Which of the following is true about fseek function** *[nipu bhai mcq 69]*  
    (a) It needs 2 arguments  
    (b) It makes the rewind function unnecessary  
    (c) It is meant for checking whether a given file exists or not  
    (d) It needs 1 argument
 
-22. **Consider the following statements:** *[nipu bhai mcq 69]*  
+16. **Consider the following statements:** *[nipu bhai mcq 69]*  
    ```c
    #define hypotenuse (a, b) sqrt (a*a + b*b);
    ```
@@ -1605,25 +1649,19 @@
    (c) is invalid  
    (d) Finds the square root of 3\*a + 4\*b + 5
 
-23. **For the previous question, which of the following macro-calls, will find the hypotenuse of a right angled triangle with sides a + 1 and b + 1?** *[nipu bhai mcq 69]*  
+17. **For the previous question, which of the following macro-calls, will find the hypotenuse of a right angled triangle with sides a + 1 and b + 1?** *[nipu bhai mcq 69]*  
    (a) Hypotenuse (a + 1, b + 1)  
    (b) Hypotenuse (++a, ++b)  
    (c) Hypotenuse (a++, b++)  
    (d) None of the above
 
-24. **Faster access to non-local variables is achieved using an array of pointers to activation records called a** *[nipu bhai mcq 70]*  
+18. **Faster access to non-local variables is achieved using an array of pointers to activation records called a** *[nipu bhai mcq 70]*  
    (a) Stack  
    (b) Display  
    (c) Heap  
    (d) Activation tree
 
-25. **Who is known as the first computer programmer?** *[Combined Bank Assistant Programmer 2020 nipu bhai mcq 74]*  
-   (a) Alan Turing  
-   (b) Ada Lovelace  
-   (c) Charles Baddage  
-   (d) None of this
-
-26. **Match the programming paradigms and languages given in the following table:** *[nipu bhai mcq 76]*  
+19. **Match the programming paradigms and languages given in the following table:** *[nipu bhai mcq 76]*  
    | List-I (Paradigms) | List-II (Languages) |
    | :--- | :--- |
    | I. Imperative | A. Prolog |
@@ -1638,7 +1676,7 @@
    (c) I-D, II-C, III-B, IV-A  
    (d) I-C, II-D, III-A, IV-B
 
-27. **Which of the following comments are not true?** *[nipu bhai mcq 78]*  
+20. **Which of the following comments are not true?** *[nipu bhai mcq 78]*  
    1. C provides no input-output features
    2. C provides no file access features
    3. C borrowed most of its ideas from BCPL
@@ -1649,31 +1687,31 @@
    (c) 1, 2, 3 and 4  
    (d) None of these
 
-28. **Any C program** *[nipu bhai mcq 78]*  
+21. **Any C program** *[nipu bhai mcq 78]*  
    (a) Must contain at least one function  
    (b) Need not contain any function  
    (c) Needs input data  
    (d) None of the above
 
-29. **Preprocessing is typically done** *[nipu bhai mcq 79]*  
+22. **Preprocessing is typically done** *[nipu bhai mcq 79]*  
    (a) Either before or at the beginning of the compilation process  
    (b) After compilation but before execution  
    (c) After loading  
    (d) None of the above
 
-30. **Which of the following comments about the preprocessor directive # are correct?** *[nipu bhai mcq 79]*  
+23. **Which of the following comments about the preprocessor directive # are correct?** *[nipu bhai mcq 79]*  
    (a) It converts the formal argument in the macro definition into a string.  
    (b) It strips out redundant blanks.  
    (c) It concatenates adjacent strings, if any.  
    (d) All of the above
 
-31. **In a program constant is defined** *[nipu bhai mcq 79]*  
+24. **In a program constant is defined** *[nipu bhai mcq 79]*  
    (a) Before main  
    (b) After main  
    (c) Anywhere, but starting on a new line  
    (d) None of the above
 
-32. **Which of the following about conditional compilation is not true?** *[nipu bhai mcq 79]*  
+25. **Which of the following about conditional compilation is not true?** *[nipu bhai mcq 79]*  
    1. It is taken care of by the compiler.
    2. It is setting the complier option conditionally.
    3. It is compiling a program based on a condition.
@@ -1684,13 +1722,13 @@
    (c) 1 and 2  
    (d) All of these
 
-33. **A common property of logic programming languages and functional languages is** *[nipu bhai mcq 86]*  
+26. **A common property of logic programming languages and functional languages is** *[nipu bhai mcq 86]*  
    (a) Both are procedural language  
    (b) Both are based on $\lambda$-calculus  
    (c) Both are declarative  
    (d) All of the above
 
-34. **Early binding refers to a binding performed at compile time and late binding refers to a binding performed at execution time. Consider the following statements** *[nipu bhai mcq 86]*  
+27. **Early binding refers to a binding performed at compile time and late binding refers to a binding performed at execution time. Consider the following statements** *[nipu bhai mcq 86]*  
    (i) Static scope facilitates w1 bindings.
    (ii) Dynamic scope requires w2 bindings.
    (iii) Early bindings w3 execution efficiency.
@@ -1702,7 +1740,7 @@
    (c) Late, early decrease, increase  
    (d) Early, late, increase, decrease
 
-35. **What is meant by ‘a’ in the following C operation?** *[nipu bhai mcq 87]*  
+28. **What is meant by ‘a’ in the following C operation?** *[nipu bhai mcq 87]*  
    ```c
    fp = fopen("Random.txt", "a");
    ```
@@ -1712,13 +1750,15 @@
    (c) Apprehend  
    (d) Add
 
-36. **The (C) preprocessors are specified with _______ symbol.** *[nipu bhai mcq 87]*  
+29. **The (C) preprocessors are specified with _______ symbol.** *[nipu bhai mcq 87]*  
    (a) #  
    (b) $  
    (c) " "  
    (d) &
 
 ### Off-topic / Misplaced Questions (4)
+
+#### Previous Year Questions (4)
 
 1. **(a) Write a JavaScript function to validate an email.** *[Dhaka Power Distribution Company Limited Assistant Engineer (ICT) Exam Date: 17.10.2025 Time: 1 Hour, Total Marks: 100 (MCQ: 20, Written: 8×10 = 80) [bitbox it book 236]]*
 
@@ -1741,6 +1781,8 @@
    (d) To learn optima actions through trail and error
 
 ## Data Types & Variables (40)
+
+### Previous Year Questions (22)
 
 1. **What is the minimum value that can be stored accurately in a 32-bit signed integer of C programming language?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 179 (ET: N/A)]*  
    a) 0  
@@ -1865,61 +1907,93 @@
    গ) total-marks  
    ঘ) First-name
 
-17. **Which of the following is true for variable names in C?** *[nipu bhai mcq 32]*  
-   (a) They can contain alphanumeric characters as well as special characters  
-   (b) It is not an error to declare a variable to be one of the keywords(like goto, static)  
-   (c) Variable names cannot start with a digit  
-   (d) Variable can be of any length
-
-18. **How many bits are absolutely necessary to store an ASCII character?** *[nipu bhai mcq 33]*  
-   (a) 7  
-   (b) 8  
-   (c) 16  
-   (d) 15
-
-19. **‘b’ এর ASCII value কত?** *[BPSC Assistant Programmer 2019 nipu bhai mcq 33]*  
+17. **‘b’ এর ASCII value কত?** *[BPSC Assistant Programmer 2019 nipu bhai mcq 33]*  
    (a) 66  
    (b) 98  
    (c) 3000  
    (d) 1
 
-20. **If 7 bits are used to store a character, the percentage reduction of needed storage will be** *[nipu bhai mcq 33]*  
+18. **A computer system needs to store 100 different symbols. In this case, how many bits of data is required for each symbol?** *[NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 73]*  
+   (a) 4  
+   (b) 5  
+   (c) 6  
+   (d) 7
+
+19. **What is the maximum value that can be stored in a 32-bit signed integer of C language?** *[Combined Bank Assistant Programmer 2020 nipu bhai mcq 74]*  
+   (a) 10^32  
+   (b) 2^32  
+   (c) 2^32  
+   (d) 2^31 - 1
+
+20. **Suppose a C program has floating constant 1.414, what's the best way to convert it as a float data type?** *[Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 74]*  
+   (a) (float)1.414  
+   (b) float(1.414)  
+   (c) 1.414f or 1.414F  
+   (d) None of these
+
+21. **Which of the declaration is correct?** *[Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 74]*  
+   (a) int length  
+   (b) char int  
+   (c) int long  
+   (d) float double
+
+22. **Which of the following doesn't require an & for the input in scanf()?** *[Combined Bank Assistant Programmer 2018 nipu bhai mcq 74]*  
+   (a) char name[10];  
+   (b) int name[10];  
+   (c) float name[10];  
+   (d) double name[10];
+
+### Practice Questions (18)
+
+1. **Which of the following is true for variable names in C?** *[nipu bhai mcq 32]*  
+   (a) They can contain alphanumeric characters as well as special characters  
+   (b) It is not an error to declare a variable to be one of the keywords(like goto, static)  
+   (c) Variable names cannot start with a digit  
+   (d) Variable can be of any length
+
+2. **How many bits are absolutely necessary to store an ASCII character?** *[nipu bhai mcq 33]*  
+   (a) 7  
+   (b) 8  
+   (c) 16  
+   (d) 15
+
+3. **If 7 bits are used to store a character, the percentage reduction of needed storage will be** *[nipu bhai mcq 33]*  
    (a) 22.5  
    (b) 2.5  
    (c) 8  
    (d) 12.5
 
-21. **Choose the correct comments: In a bit-field** *[nipu bhai mcq 33]*  
+4. **Choose the correct comments: In a bit-field** *[nipu bhai mcq 33]*  
    (a) A field can be un-named  
    (b) A field can be of width 0  
    (c) If a field is un-named, its width must not be zero  
    (d) A field must have a name
 
-22. **The declaration : int x: 4; means** *[nipu bhai mcq 33]*  
+5. **The declaration : int x: 4; means** *[nipu bhai mcq 33]*  
    (a) x is a four digit integer  
    (b) x cannot be greater than a four digit integer  
    (c) x is four-bit integer  
    (d) None of the above
 
-23. **Bit-fields will be accommodated in a word** *[nipu bhai mcq 33]*  
+6. **Bit-fields will be accommodated in a word** *[nipu bhai mcq 33]*  
    (a) From left to right  
    (b) From right to left  
    (c) In a way that depends on the implementation  
    (d) None of the above
 
-24. **Choose the correct statements:** *[nipu bhai mcq 43]*  
+7. **Choose the correct statements:** *[nipu bhai mcq 43]*  
    (a) Casting refers to implicit type conversion  
    (b) Coercion refers to implicit type conversion  
    (c) Casting refers to explicit type conversion  
    (d) Both (b) and (c)
 
-25. **Choose the correct statements:** *[nipu bhai mcq 66]*  
+8. **Choose the correct statements:** *[nipu bhai mcq 66]*  
    (a) Enum variables can be assigned new values.  
    (b) Enum variables can be compared.  
    (c) Use of enumeration enhances the logical clarity of a program, Although it does not increase the power of C.  
    (d) All of the above
 
-26. **The declaration** *[nipu bhai mcq 66]*  
+9. **The declaration** *[nipu bhai mcq 66]*  
    ```c
    enum cities
        { barisal, jessore, natore = 1, jeru)
@@ -1931,85 +2005,55 @@
    (c) barisal and natore  
    (d) jessore and natore
 
-27. **Bit field** *[nipu bhai mcq 69]*  
+10. **Bit field** *[nipu bhai mcq 69]*  
    (a) Is a field having many sub-fields  
    (b) Is a structure declaring the sizes of the members in terms of bits  
    (c) Is a member of a structure whose size is specified in terms of bits  
    (d) None of the above
 
-28. **A computer system needs to store 100 different symbols. In this case, how many bits of data is required for each symbol?** *[NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 73]*  
-   (a) 4  
-   (b) 5  
-   (c) 6  
-   (d) 7
-
-29. **What is the maximum value that can be stored in a 32-bit signed integer of C language?** *[Combined Bank Assistant Programmer 2020 nipu bhai mcq 74]*  
-   (a) 10^32  
-   (b) 2^32  
-   (c) 2^32  
-   (d) 2^31 - 1
-
-30. **Suppose a C program has floating constant 1.414, what's the best way to convert it as a float data type?** *[Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 74]*  
-   (a) (float)1.414  
-   (b) float(1.414)  
-   (c) 1.414f or 1.414F  
-   (d) None of these
-
-31. **Which of the declaration is correct?** *[Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 74]*  
-   (a) int length  
-   (b) char int  
-   (c) int long  
-   (d) float double
-
-32. **Which of the following doesn't require an & for the input in scanf()?** *[Combined Bank Assistant Programmer 2018 nipu bhai mcq 74]*  
-   (a) char name[10];  
-   (b) int name[10];  
-   (c) float name[10];  
-   (d) double name[10];
-
-33. **Which Format Specifier is used for typing double data type?** *[nipu bhai mcq 75]*  
+11. **Which Format Specifier is used for typing double data type?** *[nipu bhai mcq 75]*  
    (a) %f  
    (b) %1f  
    (c) %d  
    (d) %s
 
-34. **Which of the following are not keywords in C?** *[nipu bhai mcq 78]*  
+12. **Which of the following are not keywords in C?** *[nipu bhai mcq 78]*  
    (a) printf  
    (b) main  
    (c) IF  
    (d) None of these
 
-35. **If integer needs two bytes of storage, then maximum value of an unsigned integer is** *[nipu bhai mcq 79]*  
+13. **If integer needs two bytes of storage, then maximum value of an unsigned integer is** *[nipu bhai mcq 79]*  
    (a) $2^{16} - 1$  
    (b) $2^{15} - 1$  
    (c) $2^{16}$  
    (d) $2^{15}$
 
-36. **If integer needs two bytes of storage, then maximum value of a signed integer is** *[nipu bhai mcq 79]*  
+14. **If integer needs two bytes of storage, then maximum value of a signed integer is** *[nipu bhai mcq 79]*  
    (a) $2^{16} - 1$  
    (b) $2^{15} - 1$  
    (c) $2^{16}$  
    (d) $2^{15}$
 
-37. **Choose the false statements:** *[nipu bhai mcq 80]*  
+15. **Choose the false statements:** *[nipu bhai mcq 80]*  
    (a) An identifier may start with an underscore  
    (b) An identifier any end with an underscore  
    (c) If is a valid identifier  
    (d) The number of significant characters in an identifier is implementation dependent
 
-38. **int i = 5; is a statement in a C program. Which of the following are true?** *[nipu bhai mcq 80]*  
+16. **int i = 5; is a statement in a C program. Which of the following are true?** *[nipu bhai mcq 80]*  
    (a) During execution, value of i may change but not its address  
    (b) During execution both the address and value may change  
    (c) Repeated execution may result in different addresses for i  
    (d) i may not have an associated address
 
-39. **What is the sizeof(char) in a 32-bit C compiler?** *[nipu bhai mcq 87]*  
+17. **What is the sizeof(char) in a 32-bit C compiler?** *[nipu bhai mcq 87]*  
    (a) 1 bit  
    (b) 2 bits  
    (c) 1 Byte  
    (d) 2 Bytes
 
-40. **What will be the output of the following C code?** *[nipu bhai mcq 87]*  
+18. **What will be the output of the following C code?** *[nipu bhai mcq 87]*  
    ```c
    #include <stdio.h>
    int main()
@@ -2027,6 +2071,8 @@
    (d) None of the mentioned
 
 ## Control Statements & Loops (36)
+
+### Previous Year Questions (27)
 
 1. **Which of the following statements about the "do while" loop is correct?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 6 (ET: BIBM)]*  
    a) The condition is checked before the loop body is executed for the first time.  
@@ -2144,55 +2190,105 @@
    গ) do while  
    ঘ) for each
 
-18. **Unrestricted use of goto is harmful, because it** *[nipu bhai mcq 173]*  
-   (a) Makes debugging difficult  
-   (b) Increases the running time of programs  
-   (c) Increases memory requirement of programs  
-   (d) Results in the compiler generating longer machine code
-
-19. **Which loop is guaranteed to execute at least once?** *[Combined Bank Officer (IT) 2026 nipu bhai mcq 42], [Combined Bank Officer (IT) 2026 nipu bhai mcq 73]*  
+18. **Which loop is guaranteed to execute at least once?** *[Combined Bank Officer (IT) 2026 nipu bhai mcq 42], [Combined Bank Officer (IT) 2026 nipu bhai mcq 73]*  
    (a) for  
    (b) while  
    (c) do...while  
    (d) None of the above
 
-20. **C programming language এ নিচের কোনটিকে “if” দিয়ে Replace করা যায়?** *[BPSC Assistant Programmer 2019 nipu bhai mcq 42]*  
+19. **C programming language এ নিচের কোনটিকে “if” দিয়ে Replace করা যায়?** *[BPSC Assistant Programmer 2019 nipu bhai mcq 42]*  
    (a) switch  
    (b) structure  
    (c) return  
    (d) for
 
-21. **An unrestricted use of the "goto" statement is harmful because** *[nipu bhai mcq 45]*  
-   (a) It makes it more difficult to verify programs  
-   (b) It increases the running time of the programs  
-   (c) It increases the memory required for the programs  
-   (d) It results in the compiler generating longer machine code
-
-22. **C programming Language এ কোনো loop থেকে তৎক্ষণাৎ বের করার জন্য উল্লিখিত কোনটি ব্যবহৃত হয়?** *[BPSC Assistant Network Engineer 2019 nipu bhai mcq 45], [BPSC Assistant Network Engineer 2019 nipu bhai mcq 73]*  
+20. **C programming Language এ কোনো loop থেকে তৎক্ষণাৎ বের করার জন্য উল্লিখিত কোনটি ব্যবহৃত হয়?** *[BPSC Assistant Network Engineer 2019 nipu bhai mcq 45], [BPSC Assistant Network Engineer 2019 nipu bhai mcq 73]*  
    (a) break  
    (b) switch  
    (c) continue  
    (d) if
 
-23. **What does the continue statement do inside a loop?** *[49th Special BCS nipu bhai mcq 45], [49th Special BCS nipu bhai mcq 73]*  
+21. **What does the continue statement do inside a loop?** *[49th Special BCS nipu bhai mcq 45], [49th Special BCS nipu bhai mcq 73]*  
    (a) Exits the loop entirely  
    (b) Terminates the program  
    (c) Re-execute the loop twice  
    (d) Skip the rest of the current iteration and move to the next
 
-24. **Which of the following is/are syntactically correct?** *[nipu bhai mcq 45]*  
+22. **How many times will the loop iterate?** *[NPCBL 2023 nipu bhai mcq 47], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 74]*  
+   ```c
+   for (i=0; i!= 11; i+=2)
+   printf(" i= %d\n", i) ;
+   ```
+
+   (a) 9  
+   (b) 10  
+   (c) 8  
+   (d) infinite
+
+23. **Which for loop has range of similar indexes of 'i' used in for (i = 0; i < n; i++)?** *[Officer (IT) 2024 nipu bhai mcq 47]*  
+   (a) for (i= n; i>0; i--)  
+   (b) for (i= n; i >= 0; i --)  
+   (c) for (i=n-1; i>0; i --)  
+   (d) for (i=n-1; i>-1; i --)
+
+24. **Consider int i = 0; Then which of the following is not an infinite loop?** *[NPCBL 2023 nipu bhai mcq 47]*  
+   (a) for(;;) { }  
+   (b) while() { }  
+   (c) while( ++i<=0 ) { --i;}  
+   (d) do{++i;} while( --i<= 0) ;
+
+25. **What will be the output of the following "C" code fragment?** *[NPCBL 2023 nipu bhai mcq 47], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 74]*  
+   ```c
+   x = 0;
+   while (x <100)
+   x += 2;
+   print(x) ;
+   ```
+
+   (a) 99  
+   (b) 100  
+   (c) 101  
+   (d) 98
+
+26. **Consider int i = 0; Then which of the following is not an infinite loop?** *[NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 73]*  
+   (a) for(;;) { }  
+   (b) while() { }  
+   (c) while( ++i<= 0 ) { --i;}  
+   (d) do{ ++i; while( --i<= 0);
+
+27. **Which of the following cannot be checked in a switch-case statement?** *[ICB Assistant Programmer 2017 nipu bhai mcq 75]*  
+   (a) Character  
+   (b) Integer  
+   (c) Float  
+   (d) None of the above
+
+### Practice Questions (9)
+
+1. **Unrestricted use of goto is harmful, because it** *[nipu bhai mcq 173]*  
+   (a) Makes debugging difficult  
+   (b) Increases the running time of programs  
+   (c) Increases memory requirement of programs  
+   (d) Results in the compiler generating longer machine code
+
+2. **An unrestricted use of the "goto" statement is harmful because** *[nipu bhai mcq 45]*  
+   (a) It makes it more difficult to verify programs  
+   (b) It increases the running time of the programs  
+   (c) It increases the memory required for the programs  
+   (d) It results in the compiler generating longer machine code
+
+3. **Which of the following is/are syntactically correct?** *[nipu bhai mcq 45]*  
    (a) for ();  
    (b) for (;);  
    (c) for (,);  
    (d) for (;;);
 
-25. **In a for loop, if the condition is missing, then, which of the following is true** *[nipu bhai mcq 45]*  
+4. **In a for loop, if the condition is missing, then, which of the following is true** *[nipu bhai mcq 45]*  
    (a) It is assumed to be present and taken to be false by a goto state.  
    (b) It is assumed to be present and taken to be true and infinite loop can not be avoided by a continue statement.  
    (c) It results in a syntax error, infinite loop cannot be avoided by a return statement.  
    (d) Execution will be terminated abruptly; an infinite loop cannot be avoided by a break statement.
 
-26. **Which of the following comments about for loop are correct?** *[nipu bhai mcq 46]*  
+5. **Which of the following comments about for loop are correct?** *[nipu bhai mcq 46]*  
    1. Index value is retained outside the loop.
    2. Index value can be changed from within the loop.
    3. goto can be used to jump, out of loop.
@@ -2203,7 +2299,7 @@
    (c) All are correct  
    (d) None are correct
 
-27. **Which of the following comments about for loop are correct?** *[nipu bhai mcq 46]*  
+6. **Which of the following comments about for loop are correct?** *[nipu bhai mcq 46]*  
    1. Using break is equivalent to using a goto that jumps to the statement immediately following the loop.
    2. Continue is used to by-pass the remainder of the current pass of the loop.
    3. If comma operator is used, then the value returned is the value of the right operand.
@@ -2214,7 +2310,7 @@
    (c) All are correct  
    (d) None are correct
 
-28. **Consider the following program fragment:** *[nipu bhai mcq 46]*  
+7. **Consider the following program fragment:** *[nipu bhai mcq 46]*  
    ```c
    if (a > b)
    if (b > c)
@@ -2228,67 +2324,21 @@
    (c) b <= c and a <= b  
    (d) a > b and b <= c
 
-29. **If switch feature is used, then** *[nipu bhai mcq 46]*  
+8. **If switch feature is used, then** *[nipu bhai mcq 46]*  
    (a) Default case must be present  
    (b) Default case, if used, should be the last case  
    (c) Default case, if used, can be placed anywhere.  
    (d) None of the above.
 
-30. **How many times will the loop iterate?** *[NPCBL 2023 nipu bhai mcq 47], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 74]*  
-   ```c
-   for (i=0; i!= 11; i+=2)
-   printf(" i= %d\n", i) ;
-   ```
-
-   (a) 9  
-   (b) 10  
-   (c) 8  
-   (d) infinite
-
-31. **Which for loop has range of similar indexes of 'i' used in for (i = 0; i < n; i++)?** *[Officer (IT) 2024 nipu bhai mcq 47]*  
-   (a) for (i= n; i>0; i--)  
-   (b) for (i= n; i >= 0; i --)  
-   (c) for (i=n-1; i>0; i --)  
-   (d) for (i=n-1; i>-1; i --)
-
-32. **Consider int i = 0; Then which of the following is not an infinite loop?** *[NPCBL 2023 nipu bhai mcq 47]*  
-   (a) for(;;) { }  
-   (b) while() { }  
-   (c) while( ++i<=0 ) { --i;}  
-   (d) do{++i;} while( --i<= 0) ;
-
-33. **What will be the output of the following "C" code fragment?** *[NPCBL 2023 nipu bhai mcq 47], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 74]*  
-   ```c
-   x = 0;
-   while (x <100)
-   x += 2;
-   print(x) ;
-   ```
-
-   (a) 99  
-   (b) 100  
-   (c) 101  
-   (d) 98
-
-34. **Consider int i = 0; Then which of the following is not an infinite loop?** *[NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 73]*  
-   (a) for(;;) { }  
-   (b) while() { }  
-   (c) while( ++i<= 0 ) { --i;}  
-   (d) do{ ++i; while( --i<= 0);
-
-35. **Which of the following cannot be checked in a switch-case statement?** *[ICB Assistant Programmer 2017 nipu bhai mcq 75]*  
-   (a) Character  
-   (b) Integer  
-   (c) Float  
-   (d) None of the above
-
-36. **Choose the correct statement:** *[nipu bhai mcq 79]*  
+9. **Choose the correct statement:** *[nipu bhai mcq 79]*  
    (a) Use of goto enhances the logical clarity of a code  
    (b) Use of goto makes the debugging task easier  
    (c) Use goto when you want to jump out of a nested loop  
    (d) Never use goto
 
 ## Operators & Expressions (31)
+
+### Previous Year Questions (16)
 
 1. **Let x be an integer which can take a value of 0 or 1. The statement if (x==0) x=1; else x=0; is equivalent to which of the following?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 203 (ET: AUST)]*  
    A) x=1+x  
@@ -2368,19 +2418,43 @@
    গ) 2  
    ঘ) 2.5
 
-14. **a << 1 is equivalent to** *[nipu bhai mcq 34]*  
+14. **int C = 10; System.out.println(C--); gives a output of ----** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 74]*  
+   (a) 10  
+   (b) 11  
+   (c) 9  
+   (d) 8
+
+15. **What is the final values of a and c in the following C statement?** *[Combined Bank Assistant Programmer 2018 nipu bhai mcq 75]*  
+   ```c
+   (initialize value a = 2,c = 1) c = c? a = 0:2;
+   ```
+
+   (a) a = 0,c = 0  
+   (b) a = 2, c = 2  
+   (c) a = 2,c = 2  
+   (d) a = 1,c = 2
+
+16. **Which of the following will not increase the value of variable c by 1?** *[BREB 2016 nipu bhai mcq 75]*  
+   (a) C++  
+   (b) C = C + 1  
+   (c) C + 1 >= C  
+   (d) C += 1
+
+### Practice Questions (15)
+
+1. **a << 1 is equivalent to** *[nipu bhai mcq 34]*  
    (a) Multiplying a by 2  
    (b) Dividing a by 2  
    (c) Adding 2 to a  
    (d) None of these
 
-15. **The most significant bit will be lost in which of the following operations?** *[nipu bhai mcq 34]*  
+2. **The most significant bit will be lost in which of the following operations?** *[nipu bhai mcq 34]*  
    (a) >>  
    (b) Complementation  
    (c) <<  
    (d) None of these
 
-16. **In an expression involving || operator, evaluation** *[nipu bhai mcq 43]*  
+3. **In an expression involving || operator, evaluation** *[nipu bhai mcq 43]*  
    1. Will be stopped if one of its components evaluates to false.
    2. If one of its components evaluates to true then run or result.
    3. Takes place from right to left.
@@ -2391,7 +2465,7 @@
    (c) 3 and 4  
    (d) All of these
 
-17. **What does the following code do?** *[nipu bhai mcq 62]*  
+4. **What does the following code do?** *[nipu bhai mcq 62]*  
    ```
    var a, b: integer;
    begin
@@ -2406,7 +2480,7 @@
    (c) Doubles (b) and stores in (a)  
    (d) Leaves (a) and (b) unchanged
 
-18. **Let x be an integer which can take a value of 0 or 1.** *[nipu bhai mcq 63]*  
+5. **Let x be an integer which can take a value of 0 or 1.** *[nipu bhai mcq 63]*  
    The statement
    ```c
    if (x == 0) x = 1;
@@ -2419,35 +2493,13 @@
    (c) x = x -1;  
    (d) x = 1% x;
 
-19. **The order in which actual arguments are evaluated in a function call** *[nipu bhai mcq 66]*  
+6. **The order in which actual arguments are evaluated in a function call** *[nipu bhai mcq 66]*  
    (a) Is from the left  
    (b) Is from the right.  
    (c) Is compiler-dependent  
    (d) None of the above
 
-20. **int C = 10; System.out.println(C--); gives a output of ----** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 74]*  
-   (a) 10  
-   (b) 11  
-   (c) 9  
-   (d) 8
-
-21. **What is the final values of a and c in the following C statement?** *[Combined Bank Assistant Programmer 2018 nipu bhai mcq 75]*  
-   ```c
-   (initialize value a = 2,c = 1) c = c? a = 0:2;
-   ```
-
-   (a) a = 0,c = 0  
-   (b) a = 2, c = 2  
-   (c) a = 2,c = 2  
-   (d) a = 1,c = 2
-
-22. **Which of the following will not increase the value of variable c by 1?** *[BREB 2016 nipu bhai mcq 75]*  
-   (a) C++  
-   (b) C = C + 1  
-   (c) C + 1 >= C  
-   (d) C += 1
-
-23. **What will be the value of the following assignment expression?** *[nipu bhai mcq 76]*  
+7. **What will be the value of the following assignment expression?** *[nipu bhai mcq 76]*  
    ```c
    (x = foo())!= 1 considering foo() returns 2
    ```
@@ -2457,7 +2509,7 @@
    (c) 1  
    (d) 0
 
-24. **Which combination of the integer variables x, y and z makes the variable a get the value 4 in the following expression?** *[nipu bhai mcq 76]*  
+8. **Which combination of the integer variables x, y and z makes the variable a get the value 4 in the following expression?** *[nipu bhai mcq 76]*  
    ```c
    a = (x > y)? ((x > z)? x : z): ((y > z)? y : z)
    ```
@@ -2467,13 +2519,13 @@
    (c) x = 6, y = 3,z = 5  
    (d) x = 5, y = 4, z = 5
 
-25. **The minimum number of temporary variables needed to swap the contents of two variables is** *[nipu bhai mcq 79]*  
+9. **The minimum number of temporary variables needed to swap the contents of two variables is** *[nipu bhai mcq 79]*  
    (a) 1  
    (b) 2  
    (c) 3  
    (d) 0
 
-26. **The purpose of the following program fragment** *[nipu bhai mcq 79]*  
+10. **The purpose of the following program fragment** *[nipu bhai mcq 79]*  
    ```c
    b = s + b;
    s = b - s
@@ -2486,13 +2538,13 @@
    (c) Exchange (swap) the contents of s and b  
    (d) Negate the contents of s and b
 
-27. **Let a, b be two positive integers. Which of the following options correctly relates / and %?** *[nipu bhai mcq 81]*  
+11. **Let a, b be two positive integers. Which of the following options correctly relates / and %?** *[nipu bhai mcq 81]*  
    (a) b= (a/b) b + a%b  
    (b) a = (a/b) b + a%b  
    (c) b= (8%) b + a/b  
    (d) a (a% b)+ a/b
 
-28. **If y is of integer type then the expressions:** *[nipu bhai mcq 81]*  
+12. **If y is of integer type then the expressions:** *[nipu bhai mcq 81]*  
    $3 \times (y - 8)/9$ and $(y - 8)/9 \times 3$.
 
    (a) Must yield the same value  
@@ -2500,7 +2552,7 @@
    (c) May or may not yield the same value  
    (d) None of the above
 
-29. **The following code fragment:** *[nipu bhai mcq 81]*  
+13. **The following code fragment:** *[nipu bhai mcq 81]*  
    ```c
    int x, y = 2, z, a;
    x = (y* = 2) + (z = a = y);
@@ -2512,19 +2564,21 @@
    (c) Prints 6 or 8 depending on the compiler implementation  
    (d) Is syntactically wrong
 
-30. **The expression 5-2-3 5-2 will evaluate to 18, if** *[nipu bhai mcq 81]*  
+14. **The expression 5-2-3 5-2 will evaluate to 18, if** *[nipu bhai mcq 81]*  
    (a) - is left associative and \* has precedence over -  
    (b) - is right associative and \* has precedence over -  
    (c) - is right associative and - has precedence over\*  
    (d) - is left associative and - has precedence over \*
 
-31. **Choose the correct statements:** *[nipu bhai mcq 81]*  
+15. **Choose the correct statements:** *[nipu bhai mcq 81]*  
    (a) O represents a false condition.  
    (b) Non-zero value represents a false condition.  
    (c) 1 represents a false condition.  
    (d) Anything that is not 1, represents a false condition.
 
 ## Pointers & Memory Allocation (29)
+
+### Previous Year Questions (6)
 
 1. **Address stored in the pointer variable is of type ______** *[NPCBL Executive Trainee (Software) 2023 compact it 40 (ET: N/A)]*  
    a) Integer  
@@ -2556,19 +2610,27 @@
    c. string.h  
    d. dos.h
 
-6. **Which of the following is false?** *[nipu bhai mcq 34]*  
+6. **Address stored in the pointer variable is of type-----** *[NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 73]*  
+   (a) Integer  
+   (b) Float  
+   (c) Character  
+   (d) Double
+
+### Practice Questions (23)
+
+1. **Which of the following is false?** *[nipu bhai mcq 34]*  
    (a) Address is the numeric value associated with a memory location.  
    (b) Two variables can have the same address.  
    (c) Address is bound to a variable by the compiler.  
    (d) Value of a variable can be an address.
 
-7. **If p is pointer to an integer and t is a pointer to a character then size of (p) will be** *[nipu bhai mcq 58]*  
+2. **If p is pointer to an integer and t is a pointer to a character then size of (p) will be** *[nipu bhai mcq 58]*  
    (a) Same as that of sizeof (t)  
    (b) Greater than that of size of (t)  
    (c) Less than that of sizeof (t)  
    (d) None of the above.
 
-8. **Which of the following comments about arrays and pointers is/are true?** *[nipu bhai mcq 58]*  
+3. **Which of the following comments about arrays and pointers is/are true?** *[nipu bhai mcq 58]*  
    1. Both are exactly the same.
    2. Array is a constant pointer.
    3. Pointer is a one-dimensional array.
@@ -2579,13 +2641,13 @@
    (c) 2, 3 and 4  
    (d) 1, 2, 3 and 4
 
-9. **While sorting a set of names, representing the names as an array of pointers is preferable to representing the name as a two dimensional. array of characters, because** *[nipu bhai mcq 58]*  
+4. **While sorting a set of names, representing the names as an array of pointers is preferable to representing the name as a two dimensional. array of characters, because** *[nipu bhai mcq 58]*  
    (a) Storage needed will be proportional to the size of the data  
    (b) Execution will be faster  
    (c) Swapping process becomes easier and faster  
    (d) All of the above
 
-10. **Consider the two declarations:** *[nipu bhai mcq 59]*  
+5. **Consider the two declarations:** *[nipu bhai mcq 59]*  
    ```c
    void* voidptr;
    char* charPtr;
@@ -2597,25 +2659,25 @@
    (c) \*voidPtr = \*charPtr  
    (d) \*charPtr = voidPtr
 
-11. **The declaration int (\*p) [5]; means** *[nipu bhai mcq 59]*  
+6. **The declaration int (\*p) [5]; means** *[nipu bhai mcq 59]*  
    (a) p is a one dimensional array of size 5, of pointers to integers  
    (b) p is a pointer to a 5 element integer array  
    (c) the same as int \*p[5]:  
    (d) None of the above
 
-12. **The possible output of printf("%d %d", ptr, ptr + 1); is** *[nipu bhai mcq 59]*  
+7. **The possible output of printf("%d %d", ptr, ptr + 1); is** *[nipu bhai mcq 59]*  
    (a) 262 262  
    (b) 262 266  
    (c) 262 263  
    (d) 262 265
 
-13. **For the previous problem the function calls change (x); and change (ptr);** *[nipu bhai mcq 60]*  
+8. **For the previous problem the function calls change (x); and change (ptr);** *[nipu bhai mcq 60]*  
    (a) Serves the same purpose  
    (b) The second call is illegal  
    (c) Both the calls are illegal  
    (d) None of the above
 
-14. **Consider the declaration:** *[nipu bhai mcq 60]*  
+9. **Consider the declaration:** *[nipu bhai mcq 60]*  
    ```c
    char first (int (*) (char, float));
    int second (char, float);
@@ -2627,13 +2689,13 @@
    (c) First (second);  
    (d) None of these
 
-15. **A function q that accepts a pointer to a character as argument and returns a pointer to an array c integer can be declared as** *[nipu bhai mcq 61]*  
+10. **A function q that accepts a pointer to a character as argument and returns a pointer to an array c integer can be declared as** *[nipu bhai mcq 61]*  
    (a) int(\*q(char\*))[ ]  
    (b) int \*q(char \*)[ ]  
    (c) int(\*q) (char \*)[ ]  
    (d) None of these
 
-16. **Consider the declaration:** *[nipu bhai mcq 61]*  
+11. **Consider the declaration:** *[nipu bhai mcq 61]*  
    ```c
    int a = 5, b= &a;
    ```
@@ -2648,19 +2710,19 @@
    (c) 5 \* address of b  
    (d) An error message
 
-17. **In the previous question, printf("%d", a\*\*b); prints** *[nipu bhai mcq 61]*  
+12. **In the previous question, printf("%d", a\*\*b); prints** *[nipu bhai mcq 61]*  
    (a) 25  
    (b) Garbage  
    (c) 0  
    (d) An error
 
-18. **a -> b is syntactically correct if** *[nipu bhai mcq 64]*  
+13. **a -> b is syntactically correct if** *[nipu bhai mcq 64]*  
    (a) a and b are structures  
    (b) a is a structure and b is a pointer to a structure  
    (c) a is a pointer to a structure and b is a structure  
    (d) a is a pointer to a structure in which b is a field
 
-19. **The following C declarations** *[nipu bhai mcq 67]*  
+14. **The following C declarations** *[nipu bhai mcq 67]*  
    ```c
    struct node {
        int i;
@@ -2674,7 +2736,7 @@
    (c) A structure of 3 fields: an integer, a float, and an array of 10 elements.  
    (d) An array, each element of which is a structure of type node.
 
-20. **The most appropriate matching for the following pairs:** *[nipu bhai mcq 67]*  
+15. **The most appropriate matching for the following pairs:** *[nipu bhai mcq 67]*  
    | List-I | List-II |
    | :--- | :--- |
    | X. m = malloc(5); m = NULL; | 1. Using dangling pointers |
@@ -2688,19 +2750,13 @@
    (c) X - 3 Y - 2 Z - 1  
    (d) X - 3 Y - 1 Z - 2
 
-21. **Heap allocation is required for languages** *[nipu bhai mcq 69]*  
+16. **Heap allocation is required for languages** *[nipu bhai mcq 69]*  
    (a) That support recursion  
    (b) That support dynamic data structures  
    (c) That use dynamic scope rules  
    (d) None of the above
 
-22. **Address stored in the pointer variable is of type-----** *[NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 73]*  
-   (a) Integer  
-   (b) Float  
-   (c) Character  
-   (d) Double
-
-23. **Consider the following program in C language:** *[nipu bhai mcq 77]*  
+17. **Consider the following program in C language:** *[nipu bhai mcq 77]*  
    ```c
    #include <stdio.h>
    main( )
@@ -2718,7 +2774,7 @@
    (c) On execution, the value printed is 5 more than the address of variable i  
    (d) On execution, the value printed is 5 more than the integer value entered.
 
-24. **The statements** *[nipu bhai mcq 80]*  
+18. **The statements** *[nipu bhai mcq 80]*  
    ```c
    int **a;
    ```
@@ -2728,7 +2784,7 @@
    (c) is syntactically and semantically correct  
    (d) None of the above
 
-25. **Consider the following declaration** *[nipu bhai mcq 80]*  
+19. **Consider the following declaration** *[nipu bhai mcq 80]*  
    ```c
    int a,b = & a,**c = &b,
    ```
@@ -2743,19 +2799,19 @@
    (c) Assigns the value of b to at  
    (d) Assigns 5 to a
 
-26. **Pointers are of** *[nipu bhai mcq 80]*  
+20. **Pointers are of** *[nipu bhai mcq 80]*  
    (a) Integer data type  
    (b) Character data type  
    (c) Unsigned integer data type  
    (d) None of these
 
-27. **A pointer variable cannot be** *[nipu bhai mcq 80]*  
+21. **A pointer variable cannot be** *[nipu bhai mcq 80]*  
    (a) Passed to a function as argument  
    (b) Changed within a function  
    (c) Returned by a function  
    (d) Assigned an integer value
 
-28. **What does the following C-statement declare?** *[nipu bhai mcq 86]*  
+22. **What does the following C-statement declare?** *[nipu bhai mcq 86]*  
    ```c
    int (*f) (int *);
    ```
@@ -2765,13 +2821,15 @@
    (c) A pointer to a function that takes an integer pointer as argument and returns an integer  
    (d) A function that takes an integer pointer as argument returns a function pointer
 
-29. **How many number of pointer (\*) does C have against a pointer variable declaration?** *[nipu bhai mcq 87]*  
+23. **How many number of pointer (\*) does C have against a pointer variable declaration?** *[nipu bhai mcq 87]*  
    (a) 7  
    (b) 127  
    (c) 255  
    (d) No limits
 
 ## Storage Classes & Scope (12)
+
+### Previous Year Questions (3)
 
 1. **Which of the following is not a storage class specifier in C?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 21 (ET: BIBM)]*  
    (A) auto  
@@ -2792,61 +2850,65 @@
    (C) Static  
    (D) Register
 
-4. **The value of an automatic variable that is declared but not initialized will be** *[nipu bhai mcq 43]*  
+### Practice Questions (9)
+
+1. **The value of an automatic variable that is declared but not initialized will be** *[nipu bhai mcq 43]*  
    (a) 0  
    (b) -1  
    (c) Unpredictable  
    (d) None of these
 
-5. **If storage class is missing in the array definition, by default it will be taken to be** *[nipu bhai mcq 47]*  
+2. **If storage class is missing in the array definition, by default it will be taken to be** *[nipu bhai mcq 47]*  
    (a) Automatic  
    (b) External  
    (c) Static  
    (d) Either automatic or external depending on the place of occurrence
 
-6. **Choose the false statements:** *[nipu bhai mcq 63]*  
+3. **Choose the false statements:** *[nipu bhai mcq 63]*  
    (a) During external variable definition, storage is set aside by the compiler.  
    (b) During external variable declaration, no storage is set aside by the compiler.  
    (c) The use of external variables may make debugging difficult.  
    (d) None of the above
 
-7. **If a global variable is of storage class static then** *[nipu bhai mcq 66]*  
+4. **If a global variable is of storage class static then** *[nipu bhai mcq 66]*  
    (a) The static declaration is unnecessary if the entire source code is in a single file  
    (b) The variable is recognized only in the file in which it is defined  
    (c) It results in a syntax error  
    (d) Both (a) and (b)
 
-8. **Which of the following statements are correct?** *[nipu bhai mcq 67]*  
+5. **Which of the following statements are correct?** *[nipu bhai mcq 67]*  
    (a) It is possible for a function to access variable that is local to another function.  
    (b) Two local variables may have the same name and scope of a local variable may be a single statement.  
    (c) The scope of a local variable should be a function.  
    (d) None of the above
 
-9. **The storage class static can be used to** *[nipu bhai mcq 70]*  
+6. **The storage class static can be used to** *[nipu bhai mcq 70]*  
    (a) Restrict the scope of an external identifier  
    (b) Preserve the exit value of variables  
    (c) Provide privacy to a set of functions  
    (d) All of the above
 
-10. **To use extern variable ______** *[nipu bhai mcq 320]*  
+7. **To use extern variable ______** *[nipu bhai mcq 320]*  
    (a) The source file must not be included in the new file code  
    (b) The source file itself must be used for a new program  
    (c) The source file must be included in the new file  
    (d) The source file doesn't matter for extern variables
 
-11. **What does a header file contain for an extern variable?** *[nipu bhai mcq 320]*  
+8. **What does a header file contain for an extern variable?** *[nipu bhai mcq 320]*  
    (a) Only declaration of variables  
    (b) Only definition of variables  
    (c) Both declaration and definition of variables  
    (d) Neither declaration nor definition
 
-12. **Which of the following results in the allocation of memory for the extern variables?** *[nipu bhai mcq 320]*  
+9. **Which of the following results in the allocation of memory for the extern variables?** *[nipu bhai mcq 320]*  
    (a) Declaration  
    (b) Definition  
    (c) Including file  
    (d) Memory is not allocated for extern variables
 
 ## Recursion (7)
+
+### Previous Year Questions (4)
 
 1. **When a function is called more than one time that is called?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
    **Ans:** This is known as function reusability or recursion or Idempotence
@@ -2883,13 +2945,15 @@
    C) Polish Notation  
    D) Traversal algorithm
 
-5. **FORTRAN implementation do not permit recursion because** *[nipu bhai mcq 44]*  
+### Practice Questions (3)
+
+1. **FORTRAN implementation do not permit recursion because** *[nipu bhai mcq 44]*  
    (a) They use static allocation for variables.  
    (b) They use dynamic allocation for variables.  
    (c) Stacks are not available on all machines  
    (d) It is not possible to implement recursion on all machines.
 
-6. **Consider the following C function definition:** *[nipu bhai mcq 44]*  
+2. **Consider the following C function definition:** *[nipu bhai mcq 44]*  
    ```c
    int Trial (int a, int b, int c)
    {
@@ -2905,7 +2969,7 @@
    (c) Finds the middle number of a, b and c  
    (d) None of the above
 
-7. **The following program:** *[nipu bhai mcq 70]*  
+3. **The following program:** *[nipu bhai mcq 70]*  
    ```c
    main()
        {printf("tim");
@@ -2918,6 +2982,8 @@
    (d) None of these
 
 ## Flowcharts & Algorithms (1)
+
+### Previous Year Questions (1)
 
 1. **In flowchart what does below represent?** *[Bangladesh Bank Data Entry Operator (IT) 2020 compact it 189 (ET: N/A)]*
    ```

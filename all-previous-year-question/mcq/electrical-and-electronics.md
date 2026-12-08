@@ -3,17 +3,28 @@
 
 - [Circuits & Components (89)](#circuits--components-89)
   - [Power Systems, Transformers, Machines & Protection (24)](#power-systems-transformers-machines--protection-24)
-  - [Transistors, Op-Amps & Amplifier Circuits (18)](#transistors-op-amps--amplifier-circuits-18)
+    - [Previous Year Questions (24)](#previous-year-questions-24)
   - [Circuit Analysis & Network Theorems (20)](#circuit-analysis--network-theorems-20)
-  - [Semiconductor Devices & Diodes (11)](#semiconductor-devices--diodes-11)
+    - [Previous Year Questions (20)](#previous-year-questions-20)
+  - [Transistors, Op-Amps & Amplifier Circuits (18)](#transistors-op-amps--amplifier-circuits-18)
+    - [Previous Year Questions (18)](#previous-year-questions-18)
   - [Passive Components & Materials (12)](#passive-components--materials-12)
+    - [Previous Year Questions (12)](#previous-year-questions-12)
+  - [Semiconductor Devices & Diodes (11)](#semiconductor-devices--diodes-11)
+    - [Previous Year Questions (11)](#previous-year-questions-11)
   - [Signals & Waveforms (Misplaced) (3)](#signals--waveforms-misplaced-3)
+    - [Previous Year Questions (3)](#previous-year-questions-3)
   - [Off-topic / Misplaced (1)](#off-topic--misplaced-1)
+    - [Previous Year Questions (1)](#previous-year-questions-1)
 - [Power Systems & Generation (18)](#power-systems--generation-18)
   - [Power Systems & Generation (15)](#power-systems--generation-15)
+    - [Previous Year Questions (15)](#previous-year-questions-15)
   - [Off-topic / Misplaced (Mechanical Engineering) (3)](#off-topic--misplaced-mechanical-engineering-3)
+    - [Previous Year Questions (3)](#previous-year-questions-3-1)
 - [Signals & Systems (11)](#signals--systems-11)
+  - [Previous Year Questions (11)](#previous-year-questions-11-1)
 - [Diodes & Rectifiers (5)](#diodes--rectifiers-5)
+  - [Previous Year Questions (5)](#previous-year-questions-5)
 
 <!-- TOC END -->
 
@@ -22,6 +33,8 @@
 ## Circuits & Components (89)
 
 ### Power Systems, Transformers, Machines & Protection (24)
+
+#### Previous Year Questions (24)
 
 1. **DC current invented by ______.** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 29 (ET: BUET)]*  
    (a) Edison  
@@ -157,111 +170,9 @@
    গ) 120^{\circ}  
    ঘ) 180^{\circ}
 
-### Transistors, Op-Amps & Amplifier Circuits (18)
-
-1. **Which configuration of Bipolar Junction Transistor is known as voltage follower?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
-   (ক) Common collector  
-   (খ) Common base  
-   (গ) Common emitter  
-   (ঘ) None of them
-
-2. **When a step signal input is applying to an-amp integrator, the output will be-** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 47 (ET: N/A)]*  
-   (ক) A ramp  
-   (খ) A sinusoidal wave  
-   (গ) A Rectangular Wave  
-   (ঘ) A triangular wave with bc bias
-
-3. **Generally, the gain of a transistor amplifier falls at high frequency due to the** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 47 (ET: N/A)]*  
-   (ক) Internal capacitance of the device  
-   (খ) coupling capacitor at the input  
-   (গ) Skin effect  
-   (ঘ) coupling capacitor at the output
-
-4. **Which of the following amplifier is used in a digital to analog coverter circuit?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
-   (ক) Non-inverting amplifier  
-   (খ) Summer circuit  
-   (গ) Voltage follower circuit  
-   (ঘ) Difference amplifier circuit
-
-5. **নন-ইনভারটিং অপারেশনাল অ্যাম্প্লিফায়ারের ইনপুট রেজিস্টেন্স ১০ কিলো ওহম এবং ফিডব্যাক রেজিস্টেন্স ২০ কিলো ওহম হলে ক্লোজড-লুপ গেইন কত?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
-   (ক) ১  
-   (খ) ২  
-   (গ) ৩  
-   (ঘ) ৪  
-   **Ans: গ**
-
-6. **জাংশন ফিল্ড ইফেক্ট ট্রানজিস্টর- কারেন্ট নিয়ন্ত্রিত** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*
-
-7. **বাইপোলার জংশন ট্রানজিস্টরের-** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
-   (ক) মাঝের লেয়ারটি সর্বদা N টাইপ  
-   (খ) ইমিটার লেয়ার সবচেয়ে বেশি প্রশস্ত  
-   (গ) বেস লেয়ারের ডোপিং ঘনত্ব সবচেয়ে বেশি  
-   (ঘ) কালেক্টর লেয়ার সবচেয়ে বেশি প্রশস্ত
-
-8. **জংশন ফিল্ড ইফেক্ট ট্রানজিস্টর-** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
-   **Ans:** কারেন্ট নিয়ন্ত্রিত
-
-9. **ইমিটার ফলোয়ার ব্যবহারের প্রধান উদ্দেশ্য কি?-** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)], [BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*  
-   **Ans:** কারেন্ট গেইন
-
-10. **ট্রানজিস্টরের সার্কিট সঠিকভাবে বায়াসিং করা না হলে-** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)], [BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*  
-   **Ans:** আউটপুট সিগন্যাল বিকৃত হতে পারে
-
-11. **n-p-n ট্রানজিস্টরে 'P' অংশটি কী?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
-   A. নিঃসরক  
-   B. সংগ্রাহক  
-   C. ভিত্তি  
-   D. বিাবর্ধক
-
-12. **Active region এ BJT এর base-emitter and base collector কোন bias এ থাকে?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
-   a) Forward - Reverse  
-   b) Reverse - Forward  
-   c) Forward -Forward  
-   d) Reverse -Reverse
-
-13. **For an n-channel enhancement type MOSFET, if the source is connected at a higher potential than that of the bulk (i.e. V_{SB} > 0), the threshold voltage V_T of the MOSFET will-** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
-   a) Remain unchanged  
-   b) decrease  
-   c) Change polarity  
-   d) increase
-
-14. **Op-amp এর ক্ষেত্রে কোনটি সত্য?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
-   a) Large input impedance  
-   b) Large output impedance  
-   c) Small input impedance  
-   d) All of these
-
-15. **With zero volts on both inputs, what is the ideal output of an Operational Amplifier?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 174 (ET: N/A)]*  
-   a) Equal to Zero  
-   b) Same as positive input voltage  
-   c) None of the above  
-   d) Same as negative input voltage
-
-16. **In common base circuit of a transistor, current amplification factor is 0.95. Calculate the emitter current if base current is 0.2mA.** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 202 (ET: IBA)]*  
-   A. 2mA  
-   B. 4mA  
-   C. 6mA  
-   D. 8mA
-
-17. **The common collector amplifier is also known as ________.** *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 262 (ET: N/A)]*  
-   a. Collector follower  
-   b. Base follower  
-   c. Emitter follower  
-   d. Integrator
-
-18. **Negative feedback in an amplifier ________.** *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 262 (ET: N/A)]*  
-   a. Reduces the gain  
-   b. Increases the gain  
-   c. Is harmful  
-   d. Converts the amplifier into an oscillator
-
-**আদর্শ ভোল্টেজ উৎসের অভ্যন্তরীণ রোধ কত?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 48]]*
-   ক. অসীম
-   খ. অতি ক্ষুদ্র
-   গ. শূন্য
-   ঘ. অনেক বড়
-
 ### Circuit Analysis & Network Theorems (20)
+
+#### Previous Year Questions (20)
 
 1. **In the given circuit, resistors of 10$\Omega$, 20$\Omega$, and 30$\Omega$ are connected in parallel, and a voltage source of 60V is applied across them. What is the equivalent current flowing from the voltage source?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xix (ET: DU)]*  
    (a) 8 A  
@@ -384,75 +295,115 @@
    গ) 0.5A, 10W  
    ঘ) 0.5A, 40W
 
-### Semiconductor Devices & Diodes (11)
+### Transistors, Op-Amps & Amplifier Circuits (18)
 
-1. **একটি ডায়োডের সাংকেতিক চিত্রে দেখানো তীর চিহ্নটি কী নির্দেশ করে?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
-   a) গ্রাউন্ড  
-   b) ইলেকট্রন প্রবাহের দিক  
-   c) অ্যানোড কারেন্ট প্রবাহের দিক  
-   d) বিদ্যুৎ (current) প্রবাহের দিক
+#### Previous Year Questions (18)
 
-2. **একটি ডায়োডে ডিপলেশন লেয়ার কখন তৈরি হয়?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
-   (ক) ফরওয়ার্ড বায়াস করলে  
-   (খ) রিভার্স বায়াস করলে  
-   (গ) ডায়োড তৈরির সময়  
-   (ঘ) তাপমাত্রা বাড়লে  
+1. **Which configuration of Bipolar Junction Transistor is known as voltage follower?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
+   (ক) Common collector  
+   (খ) Common base  
+   (গ) Common emitter  
+   (ঘ) None of them
+
+2. **When a step signal input is applying to an-amp integrator, the output will be-** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 47 (ET: N/A)]*  
+   (ক) A ramp  
+   (খ) A sinusoidal wave  
+   (গ) A Rectangular Wave  
+   (ঘ) A triangular wave with bc bias
+
+3. **Generally, the gain of a transistor amplifier falls at high frequency due to the** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 47 (ET: N/A)]*  
+   (ক) Internal capacitance of the device  
+   (খ) coupling capacitor at the input  
+   (গ) Skin effect  
+   (ঘ) coupling capacitor at the output
+
+4. **Which of the following amplifier is used in a digital to analog coverter circuit?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
+   (ক) Non-inverting amplifier  
+   (খ) Summer circuit  
+   (গ) Voltage follower circuit  
+   (ঘ) Difference amplifier circuit
+
+5. **নন-ইনভারটিং অপারেশনাল অ্যাম্প্লিফায়ারের ইনপুট রেজিস্টেন্স ১০ কিলো ওহম এবং ফিডব্যাক রেজিস্টেন্স ২০ কিলো ওহম হলে ক্লোজড-লুপ গেইন কত?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
+   (ক) ১  
+   (খ) ২  
+   (গ) ৩  
+   (ঘ) ৪  
    **Ans: গ**
 
-3. **ব্রেকডাউন ঘটলে জিনার ডায়োডের ক্ষেত্রে কোনটি প্রায় অপরিবর্তিত থাকে?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
-   (ক) ভোল্টেজ  
-   (খ) কারেন্ট  
-   (গ) ইম্পিডেন্স  
-   (ঘ) ক্যাপাসিটেন্স  
-   **Ans: ক**
+6. **জাংশন ফিল্ড ইফেক্ট ট্রানজিস্টর- কারেন্ট নিয়ন্ত্রিত** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*
 
-4. **ফুল-ওয়েভ রেক্টিফায়ারের কর্মদক্ষতা কত?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
-   (ক) ৪০.৬%  
-   (খ) ৮১.২%  
-   (গ) ৯১.৬%  
-   (ঘ) ১০০%  
-   **Ans: খ**
+7. **বাইপোলার জংশন ট্রানজিস্টরের-** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
+   (ক) মাঝের লেয়ারটি সর্বদা N টাইপ  
+   (খ) ইমিটার লেয়ার সবচেয়ে বেশি প্রশস্ত  
+   (গ) বেস লেয়ারের ডোপিং ঘনত্ব সবচেয়ে বেশি  
+   (ঘ) কালেক্টর লেয়ার সবচেয়ে বেশি প্রশস্ত
 
-5. **নিম্নের কোনটি চার লেয়ার বিশিষ্ট ডিভাইস?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)], [BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*  
-   **Ans:** সিলিকন কন্ট্রোল রেক্টিফায়ার
+8. **জংশন ফিল্ড ইফেক্ট ট্রানজিস্টর-** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
+   **Ans:** কারেন্ট নিয়ন্ত্রিত
 
-6. **নিচের কোন ইলেকট্রনিক্স যন্ত্র AC থেকে DC তৈরি করতে পারে?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
-   A. Diode  
-   B. Transistor  
-   C. JET  
-   D. FET
+9. **ইমিটার ফলোয়ার ব্যবহারের প্রধান উদ্দেশ্য কি?-** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)], [BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*  
+   **Ans:** কারেন্ট গেইন
 
-7. **ট্রানজিস্টরের সাথে ডায়াড বা রেজিস্টর এবং ক্যাপাসিটর দিয়ে তৈরি পূর্ণাঙ্গ সার্কিটকে কী বলে?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
-   A. Motherboard  
-   B. RAM  
-   C. Processor  
-   D. IC
+10. **ট্রানজিস্টরের সার্কিট সঠিকভাবে বায়াসিং করা না হলে-** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)], [BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*  
+   **Ans:** আউটপুট সিগন্যাল বিকৃত হতে পারে
 
-8. **সিলিকনের সাথে কোন পদার্থ যোগ করলে তা p-টাইপে পরিণত হয়?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
-   A. ফসফরাস  
-   B. বোরন  
-   C. হাইড্রোজেন  
-   D. কার্বন
+11. **n-p-n ট্রানজিস্টরে 'P' অংশটি কী?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
+   A. নিঃসরক  
+   B. সংগ্রাহক  
+   C. ভিত্তি  
+   D. বিাবর্ধক
 
-9. **Which type of capacitance form in forward bias.** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
-   a) Transition  
-   b) Junction  
-   c) Diffusion Capacitance  
-   d) a & b
+12. **Active region এ BJT এর base-emitter and base collector কোন bias এ থাকে?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
+   a) Forward - Reverse  
+   b) Reverse - Forward  
+   c) Forward -Forward  
+   d) Reverse -Reverse
 
-10. **When there is no forbidden region between the conductance band and valence band, the substance is called.** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 202 (ET: IBA)]*  
-   A. semiconductor  
-   B. super conductor  
-   C. conductor  
-   D. insulator
+13. **For an n-channel enhancement type MOSFET, if the source is connected at a higher potential than that of the bulk (i.e. V_{SB} > 0), the threshold voltage V_T of the MOSFET will-** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
+   a) Remain unchanged  
+   b) decrease  
+   c) Change polarity  
+   d) increase
 
-11. **At absolute zero temperature, a semiconductor behaves as a/an-** *[BPSC Assistant Maintenance Engineer 2019 compact it 191 (ET: N/A)]*  
-   (a) Good conductor  
-   (b) Superconductor  
-   (c) Insulator  
-   (d) Variable resistor
+14. **Op-amp এর ক্ষেত্রে কোনটি সত্য?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
+   a) Large input impedance  
+   b) Large output impedance  
+   c) Small input impedance  
+   d) All of these
+
+15. **With zero volts on both inputs, what is the ideal output of an Operational Amplifier?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 174 (ET: N/A)]*  
+   a) Equal to Zero  
+   b) Same as positive input voltage  
+   c) None of the above  
+   d) Same as negative input voltage
+
+16. **In common base circuit of a transistor, current amplification factor is 0.95. Calculate the emitter current if base current is 0.2mA.** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 202 (ET: IBA)]*  
+   A. 2mA  
+   B. 4mA  
+   C. 6mA  
+   D. 8mA
+
+17. **The common collector amplifier is also known as ________.** *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 262 (ET: N/A)]*  
+   a. Collector follower  
+   b. Base follower  
+   c. Emitter follower  
+   d. Integrator
+
+18. **Negative feedback in an amplifier ________.** *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 262 (ET: N/A)]*  
+   a. Reduces the gain  
+   b. Increases the gain  
+   c. Is harmful  
+   d. Converts the amplifier into an oscillator
+
+**আদর্শ ভোল্টেজ উৎসের অভ্যন্তরীণ রোধ কত?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 48]]*
+   ক. অসীম
+   খ. অতি ক্ষুদ্র
+   গ. শূন্য
+   ঘ. অনেক বড়
 
 ### Passive Components & Materials (12)
+
+#### Previous Year Questions (12)
 
 1. **What does inductance depend on?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xix (ET: DU)]*  
    (a) Number of turns in the coil  
@@ -526,7 +477,79 @@
    গ) Resistor  
    ঘ) SCR
 
+### Semiconductor Devices & Diodes (11)
+
+#### Previous Year Questions (11)
+
+1. **একটি ডায়োডের সাংকেতিক চিত্রে দেখানো তীর চিহ্নটি কী নির্দেশ করে?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
+   a) গ্রাউন্ড  
+   b) ইলেকট্রন প্রবাহের দিক  
+   c) অ্যানোড কারেন্ট প্রবাহের দিক  
+   d) বিদ্যুৎ (current) প্রবাহের দিক
+
+2. **একটি ডায়োডে ডিপলেশন লেয়ার কখন তৈরি হয়?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
+   (ক) ফরওয়ার্ড বায়াস করলে  
+   (খ) রিভার্স বায়াস করলে  
+   (গ) ডায়োড তৈরির সময়  
+   (ঘ) তাপমাত্রা বাড়লে  
+   **Ans: গ**
+
+3. **ব্রেকডাউন ঘটলে জিনার ডায়োডের ক্ষেত্রে কোনটি প্রায় অপরিবর্তিত থাকে?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
+   (ক) ভোল্টেজ  
+   (খ) কারেন্ট  
+   (গ) ইম্পিডেন্স  
+   (ঘ) ক্যাপাসিটেন্স  
+   **Ans: ক**
+
+4. **ফুল-ওয়েভ রেক্টিফায়ারের কর্মদক্ষতা কত?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
+   (ক) ৪০.৬%  
+   (খ) ৮১.২%  
+   (গ) ৯১.৬%  
+   (ঘ) ১০০%  
+   **Ans: খ**
+
+5. **নিম্নের কোনটি চার লেয়ার বিশিষ্ট ডিভাইস?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)], [BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*  
+   **Ans:** সিলিকন কন্ট্রোল রেক্টিফায়ার
+
+6. **নিচের কোন ইলেকট্রনিক্স যন্ত্র AC থেকে DC তৈরি করতে পারে?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
+   A. Diode  
+   B. Transistor  
+   C. JET  
+   D. FET
+
+7. **ট্রানজিস্টরের সাথে ডায়াড বা রেজিস্টর এবং ক্যাপাসিটর দিয়ে তৈরি পূর্ণাঙ্গ সার্কিটকে কী বলে?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
+   A. Motherboard  
+   B. RAM  
+   C. Processor  
+   D. IC
+
+8. **সিলিকনের সাথে কোন পদার্থ যোগ করলে তা p-টাইপে পরিণত হয়?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
+   A. ফসফরাস  
+   B. বোরন  
+   C. হাইড্রোজেন  
+   D. কার্বন
+
+9. **Which type of capacitance form in forward bias.** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
+   a) Transition  
+   b) Junction  
+   c) Diffusion Capacitance  
+   d) a & b
+
+10. **When there is no forbidden region between the conductance band and valence band, the substance is called.** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 202 (ET: IBA)]*  
+   A. semiconductor  
+   B. super conductor  
+   C. conductor  
+   D. insulator
+
+11. **At absolute zero temperature, a semiconductor behaves as a/an-** *[BPSC Assistant Maintenance Engineer 2019 compact it 191 (ET: N/A)]*  
+   (a) Good conductor  
+   (b) Superconductor  
+   (c) Insulator  
+   (d) Variable resistor
+
 ### Signals & Waveforms (Misplaced) (3)
+
+#### Previous Year Questions (3)
 
 1. **একটি সূষম সাইন তরঙ্গের পিক-টু-পিক ভোল্টেজ ২০ ভোল্ট হলে-** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
    (ক) তরঙ্গটির গড়মান ১০ ভোল্ট  
@@ -550,6 +573,8 @@
 
 ### Off-topic / Misplaced (1)
 
+#### Previous Year Questions (1)
+
 1. **In a two-level memory hierarchy, the access time of the memory is 12 nanoseconds, and the access time of the main memory is 1.5 microseconds. The hit ratio is 0.98. What is the average access time of the two-level memory system?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 106 (ET: N/A)]*  
    (a) 13.5 nsec  
    (b) 42 nsec  
@@ -559,6 +584,8 @@
 ## Power Systems & Generation (18)
 
 ### Power Systems & Generation (15)
+
+#### Previous Year Questions (15)
 
 1. **কোনো সাইকেলকে কম্বাইন্ড সাইকেলে রূপান্তর করতে নিচের কোনটির প্রয়োজন হয়?** *[EGCB Sub-Assistant Engineer (ICT) 2022 compact it 64 (ET: BUET)]*  
    (ক) গ্যাস টারবাইন  
@@ -640,6 +667,8 @@
 
 ### Off-topic / Misplaced (Mechanical Engineering) (3)
 
+#### Previous Year Questions (3)
+
 1. **N rpm গতিতে ঘূর্ণায়মান, D ব্যাসবিশিষ্ট একটি পুলিতে তার দিয়ে সংযুক্ত বস্তুর প্রতি সেকেন্ডে রৈখিক বেল কত হবে?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
    a) IIND/60  
    b) IIND/180  
@@ -659,6 +688,8 @@
    d) 3
 
 ## Signals & Systems (11)
+
+### Previous Year Questions (11)
 
 1. **The transfer function of an LTI system is given as \frac{1}{s+2}. What is the value of its impulse response at t=0?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
    (ক) 0.0  
@@ -729,6 +760,8 @@
 
 ## Diodes & Rectifiers (5)
 
+### Previous Year Questions (5)
+
 1. **What is the Work of a Rectifier?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xviii (ET: DU)]*  
    (a) Converts DC to AC  
    (b) Converts AC to DC  
@@ -758,4 +791,3 @@
    খ) Oscillator  
    গ) Rectifier  
    ঘ) Transformer
-

@@ -1,16 +1,18 @@
 <!-- TOC START -->
 **Table of Contents** — 2 subtopics · 8 questions
 
-| # | Subtopic | Questions |
-|---|---|---|
-| 1 | [Automata & Formal Languages](#automata--formal-languages-7) | 7 |
-| 2 | [Compiler Design](#compiler-design-1) | 1 |
+- [Automata & Formal Languages (7)](#automata--formal-languages-7)
+  - [Previous Year Questions (7)](#previous-year-questions-7)
+- [Compiler Design (1)](#compiler-design-1)
+  - [Practice Questions (1)](#practice-questions-1)
 
 <!-- TOC END -->
 
 ---
 
 ## Automata & Formal Languages (7)
+
+### Previous Year Questions (7)
 
 1. **Complement of a regular set is-** *[Combined Bank Officer (IT) 04.10.2024 compact it 12 (ET: BIBM)]*  
    (a) CFG  
@@ -55,6 +57,8 @@
    ঘ) C++
 
 ## Compiler Design (1)
+
+### Practice Questions (1)
 
 1. **Abstract syntax tree is an input to which phase of compiler?** *[nipu bhai mcq 127]*  
    (a) Lexical Analysis  

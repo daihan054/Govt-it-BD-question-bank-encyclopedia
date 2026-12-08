@@ -2,23 +2,41 @@
 **Table of Contents** — 8 subtopics · 300 questions
 
 - [Tree & Binary Search Tree (79)](#tree--binary-search-tree-79)
+  - [Previous Year Questions (27)](#previous-year-questions-27)
+  - [Practice Questions (52)](#practice-questions-52)
 - [Stack & Queue (78)](#stack--queue-78)
+  - [Previous Year Questions (40)](#previous-year-questions-40)
+  - [Practice Questions (38)](#practice-questions-38)
 - [Data Structure Basics (47)](#data-structure-basics-47)
   - [Core Data Structure Concepts (46)](#core-data-structure-concepts-46)
+    - [Previous Year Questions (27)](#previous-year-questions-27-1)
+    - [Practice Questions (19)](#practice-questions-19)
   - [Off-topic / Misplaced Content (1)](#off-topic--misplaced-content-1)
+    - [Previous Year Questions (1)](#previous-year-questions-1)
 - [Linked List (32)](#linked-list-32)
+  - [Previous Year Questions (14)](#previous-year-questions-14)
+  - [Practice Questions (18)](#practice-questions-18)
 - [Hashing & Hash Tables (23)](#hashing--hash-tables-23)
+  - [Previous Year Questions (3)](#previous-year-questions-3)
+  - [Practice Questions (20)](#practice-questions-20)
 - [Graphs & Graph Theory (17)](#graphs--graph-theory-17)
+  - [Practice Questions (17)](#practice-questions-17)
 - [Data Structures & Algorithms (12)](#data-structures--algorithms-12)
   - [Core Data Structures & Algorithms Concepts (11)](#core-data-structures--algorithms-concepts-11)
-  - [Off-topic / Misplaced Content (1)](#off-topic--misplaced-content-1)
+    - [Previous Year Questions (11)](#previous-year-questions-11)
+  - [Off-topic / Misplaced Content (1)](#off-topic--misplaced-content-1-1)
+    - [Previous Year Questions (1)](#previous-year-questions-1-1)
 - [Priority Queue & Heap (12)](#priority-queue--heap-12)
+  - [Previous Year Questions (4)](#previous-year-questions-4)
+  - [Practice Questions (8)](#practice-questions-8)
 
 <!-- TOC END -->
 
 ---
 
 ## Tree & Binary Search Tree (79)
+
+### Previous Year Questions (27)
 
 1. **Suppose the numbers 7, 5, 1, 8, 3, 6, 0, 9, 4, 2 are inserted in that order into an initially empty binary search tree. The binary search tree uses the usual ordering on natural numbers. What is the in-order traversal sequence of the resultant tree?** *[Combined Bank Officer (IT) 04.10.2024 compact it 15 (ET: BIBM)], [Combined Bank Officer (IT) 2024 nipu bhai mcq 123]*  
    (a) 9 8 6 4 2 3 0 1 5 7  
@@ -137,103 +155,141 @@
    C) The left and right subtrees should also be binary search trees  
    D) In order sequence gives decreasing order of elements
 
-21. **Which of the following is not an advantage of trees?** *[nipu bhai mcq 111]*  
-   (a) Hierarchical structure  
-   (b) Faster search  
-   (c) Router algorithms  
-   (d) Undo/Redo operations in a notepad
-
-22. **A binary tree T has n leaf nodes. The number of nodes of degree 2 in T is** *[nipu bhai mcq 113]*  
-   (a) log₂n  
-   (b) n − 1  
-   (c) n  
-   (d) 2ⁿ
-
-23. **Complete Binary tree height n তার মধ্যে node কতটি?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 114]*  
+21. **Complete Binary tree height n তার মধ্যে node কতটি?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 114]*  
    (a) n  
    (b) 2ⁿ  
    (c) 2ⁿ⁻¹  
    (d) 2ⁿ⁺¹ − 1
 
-24. **Which of the following statements is false?** *[nipu bhai mcq 114]*  
+22. **Which traversal of a Binary Search Tree (BST) visits the nodes in ascending order?** *[Senior Officer (IT) 2026 nipu bhai mcq 122]*  
+   (a) Preorder Traversal  
+   (b) Preorder Inorder  
+   (c) Level-order Traversal  
+   (d) Inorder Traversal
+
+23. **Which traversal method is used to visit nodes in a tree?** *[Senior Officer (IT) 2026 nipu bhai mcq 122]*  
+   (a) Deque  
+   (b) BFS  
+   (c) Queue  
+   (d) Stack
+
+24. **Given a binary tree with root 10, left subtree rooted at 5, and right subtree rooted at 15, which of the following is the post-order traversal?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 122]*  
+   (a) 10, 5, 15  
+   (b) 5, 15, 10  
+   (c) 15, 5, 10  
+   (d) 5, 10, 15
+
+25. **Which of the following represents the post-order traversal of a binary tree?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 122]*  
+   (a) 2, 3, 4, 7, 8, 10, 13, 15, 18  
+   (b) 2, 4, 8, 7, 3, 15, 18, 13, 10  
+   (c) 10,3, 2, 7, 4, 8, 13, 18, 15  
+   (d) 10, 3, 13, 2, 7, 18, 4, 8, 15
+
+26. **A binary search tree is constructed by inserting the numbers, 60 25 72 15 30 68 13 18 in order. The number of nodes in the left sub tree is —** *[Combined Bank Officer (IT) 2024 nipu bhai mcq 123]*  
+   (a) 4  
+   (b) 5  
+   (c) 6  
+   (d) 8
+
+27. **Suppose you are given a binary tree with 11 nodes, such that each node has exactly either zero or two children. The maximum height of the tree will be —** *[Combined Bank Officer (IT) 2024 nipu bhai mcq 123]*  
+   (a) 2  
+   (b) 3  
+   (c) 4  
+   (d) 5
+
+### Practice Questions (52)
+
+1. **Which of the following is not an advantage of trees?** *[nipu bhai mcq 111]*  
+   (a) Hierarchical structure  
+   (b) Faster search  
+   (c) Router algorithms  
+   (d) Undo/Redo operations in a notepad
+
+2. **A binary tree T has n leaf nodes. The number of nodes of degree 2 in T is** *[nipu bhai mcq 113]*  
+   (a) log₂n  
+   (b) n − 1  
+   (c) n  
+   (d) 2ⁿ
+
+3. **Which of the following statements is false?** *[nipu bhai mcq 114]*  
    (a) A tree with n nodes has (n − 1) edges.  
    (b) A labeled rooted binary tree can be uniquely constructed given its post order and preorder traversal results.  
    (c) A complete binary tree with n internal nodes has (n + 1) leaves.  
    (d) The maximum number of nodes in a binary tree of height h is (2ʰ⁺¹ − 1).
 
-25. **In tree construction, which one will be suitable and efficient data structure?** *[nipu bhai mcq 116]*  
+4. **In tree construction, which one will be suitable and efficient data structure?** *[nipu bhai mcq 116]*  
    (a) array  
    (b) linked list  
    (c) stack  
    (d) queue
 
-26. **How many children does a binary tree have?** *[nipu bhai mcq 116]*  
+5. **How many children does a binary tree have?** *[nipu bhai mcq 116]*  
    (a) 2  
    (b) any number of children  
    (c) 0 or 1 or 2  
    (d) 0 or 1
 
-27. **Can a tree stored in an array using either one of inorder or post order or pre order traversals be again reformed?** *[nipu bhai mcq 116]*  
+6. **Can a tree stored in an array using either one of inorder or post order or pre order traversals be again reformed?** *[nipu bhai mcq 116]*  
    (a) Yes just traverse through the array and form the tree  
    (b) No we need one more traversal to form a tree  
    (c) No in case of sparse trees  
    (d) Yes by using both inorder and array elements
 
-28. **In the balanced binary tree in the figure given below, how many nodes will become unbalanced when a node is inserted as a child of the node "g"?** *[nipu bhai mcq 117]*  
+7. **In the balanced binary tree in the figure given below, how many nodes will become unbalanced when a node is inserted as a child of the node "g"?** *[nipu bhai mcq 117]*  
    (a) 1  
    (b) 3  
    (c) 7  
    (d) 8
 
-29. **Which of the following sequences denotes the post order traversal sequence of the tree of above question?** *[nipu bhai mcq 117]*  
+8. **Which of the following sequences denotes the post order traversal sequence of the tree of above question?** *[nipu bhai mcq 117]*  
    (a) fegcbdba  
    (b) gcbdafe  
    (c) gcdbfea  
    (d) fedgcba
 
-30. **A binary search tree is generated by inserting in order of the following integers: 50, 15, 62, 5, 20, 58, 91, 3, 8, 37, 60, 24. The number of nodes in the left subtree and right subtree of the root respectively is** *[nipu bhai mcq 117]*  
+9. **A binary search tree is generated by inserting in order of the following integers: 50, 15, 62, 5, 20, 58, 91, 3, 8, 37, 60, 24. The number of nodes in the left subtree and right subtree of the root respectively is** *[nipu bhai mcq 117]*  
    (a) (4, 7)  
    (b) (7, 4)  
    (c) (8, 3)  
    (d) (3, 8)
 
-31. **A binary search tree contains the values 1, 2, 3, 4, 5, 6, 7, 8. The tree is traversed in pre-order and the values are printed out. Which of the following sequences is a valid output?** *[nipu bhai mcq 117]*  
+10. **A binary search tree contains the values 1, 2, 3, 4, 5, 6, 7, 8. The tree is traversed in pre-order and the values are printed out. Which of the following sequences is a valid output?** *[nipu bhai mcq 117]*  
    (a) 53124786  
    (b) 53126487  
    (c) 53241678  
    (d) None of these
 
-32. **A complete n-ary tree is one in which every node has 0 or n sons. If x is the number of internal nodes of a complete n-ary tree, the number of leaves in it is given by** *[nipu bhai mcq 118]*  
+11. **A complete n-ary tree is one in which every node has 0 or n sons. If x is the number of internal nodes of a complete n-ary tree, the number of leaves in it is given by** *[nipu bhai mcq 118]*  
    (a) x(n − 1) + 1  
    (b) xn − 1  
    (c) xn + 1  
    (d) x(n + 1)
 
-33. **Consider the following nested representation of binary trees: (X Y Z) indicates Y and Z are the left and right subtrees, respectively, of node X. Note that Y and Z may be NULL, or further nested. Which of the following represents a valid binary tree?** *[nipu bhai mcq 118]*  
+12. **Consider the following nested representation of binary trees: (X Y Z) indicates Y and Z are the left and right subtrees, respectively, of node X. Note that Y and Z may be NULL, or further nested. Which of the following represents a valid binary tree?** *[nipu bhai mcq 118]*  
    (a) (1 2 (4 5 6 7))  
    (b) (1 ((2 3 4) 5 6) 7)  
    (c) (1 (2 (3 4)) (5 (6 7))  
    (d) (1(2 3 NULL) (4 5))
 
-34. **Let LASTPOST, LASTIN and LASTPRE denote the last vertex visited in a post order, in order and preorder traversal. Respectively, of a complete binary tree. Which of the following is always true?** *[nipu bhai mcq 118]*  
+13. **Let LASTPOST, LASTIN and LASTPRE denote the last vertex visited in a post order, in order and preorder traversal. Respectively, of a complete binary tree. Which of the following is always true?** *[nipu bhai mcq 118]*  
    (a) LASTIN = LASTPOST  
    (b) LASTIN = LASTPRE  
    (c) LASTPRE = LASTPOST  
    (d) None of the above
 
-35. **The number of leaf nodes in a rooted tree of n nodes, with each node having 0 or 3 children is** *[nipu bhai mcq 118]*  
+14. **The number of leaf nodes in a rooted tree of n nodes, with each node having 0 or 3 children is** *[nipu bhai mcq 118]*  
    (a) n/2  
    (b) (n-1)/2  
    (c) (n+1)/2  
    (d) ceil((2n+1)/3)
 
-36. **Let T(n) be the number of different binary search trees on n distinct elements. Then T(n)= Σ T(k − 1) T(x), where x is** *[nipu bhai mcq 119]*  
+15. **Let T(n) be the number of different binary search trees on n distinct elements. Then T(n)= Σ T(k − 1) T(x), where x is** *[nipu bhai mcq 119]*  
    (a) n − k + 1  
    (b) n − k  
    (c) n − k − 1  
    (d) n − k − 2
 
-37. **A data structure is required for storing a set of integers such that each of the following operations can be done in O(logn) time, where n is the number of elements in the set.** *[nipu bhai mcq 119]*  
+16. **A data structure is required for storing a set of integers such that each of the following operations can be done in O(logn) time, where n is the number of elements in the set.** *[nipu bhai mcq 119]*  
    1. Deletion of the smallest element.
 
    2. Insertion of an element if it is not already present in the set.
@@ -245,259 +301,225 @@
    (c) Both balanced binary search tree and heap can be used  
    (d) Neither balanced binary search tree nor heap. can be used
 
-38. **The following numbers are inserted into an empty binary search tree in the given order: 10, 1, 3, 5, 15, 12, 16. What is the height of the binary search tree (the height is the maximum distance of a leaf node from the root)?** *[nipu bhai mcq 119]*  
+17. **The following numbers are inserted into an empty binary search tree in the given order: 10, 1, 3, 5, 15, 12, 16. What is the height of the binary search tree (the height is the maximum distance of a leaf node from the root)?** *[nipu bhai mcq 119]*  
    (a) 2  
    (b) 3  
    (c) 4  
    (d) 6
 
-39. **Which traversal of a Binary Search Tree (BST) visits the nodes in ascending order?** *[Senior Officer (IT) 2026 nipu bhai mcq 122]*  
-   (a) Preorder Traversal  
-   (b) Preorder Inorder  
-   (c) Level-order Traversal  
-   (d) Inorder Traversal
-
-40. **Which traversal method is used to visit nodes in a tree?** *[Senior Officer (IT) 2026 nipu bhai mcq 122]*  
-   (a) Deque  
-   (b) BFS  
-   (c) Queue  
-   (d) Stack
-
-41. **Given a binary tree with root 10, left subtree rooted at 5, and right subtree rooted at 15, which of the following is the post-order traversal?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 122]*  
-   (a) 10, 5, 15  
-   (b) 5, 15, 10  
-   (c) 15, 5, 10  
-   (d) 5, 10, 15
-
-42. **Which of the following represents the post-order traversal of a binary tree?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 122]*  
-   (a) 2, 3, 4, 7, 8, 10, 13, 15, 18  
-   (b) 2, 4, 8, 7, 3, 15, 18, 13, 10  
-   (c) 10,3, 2, 7, 4, 8, 13, 18, 15  
-   (d) 10, 3, 13, 2, 7, 18, 4, 8, 15
-
-43. **A binary search tree is constructed by inserting the numbers, 60 25 72 15 30 68 13 18 in order. The number of nodes in the left sub tree is —** *[Combined Bank Officer (IT) 2024 nipu bhai mcq 123]*  
-   (a) 4  
-   (b) 5  
-   (c) 6  
-   (d) 8
-
-44. **Suppose you are given a binary tree with 11 nodes, such that each node has exactly either zero or two children. The maximum height of the tree will be —** *[Combined Bank Officer (IT) 2024 nipu bhai mcq 123]*  
-   (a) 2  
-   (b) 3  
-   (c) 4  
-   (d) 5
-
-45. **Level order traversal of a rooted tree can be done by starting from the root and performing** *[nipu bhai mcq 127]*  
+18. **Level order traversal of a rooted tree can be done by starting from the root and performing** *[nipu bhai mcq 127]*  
    (a) Preorder traversal  
    (b) Inorder traversal  
    (c) Depth first search  
    (d) Breadth first search
 
-46. **The maximum number of nodes in a binary tree of height $h$ is:** *[nipu bhai mcq 127]*  
+19. **The maximum number of nodes in a binary tree of height $h$ is:** *[nipu bhai mcq 127]*  
    (a) $2^h - 1$  
    (b) $2^{h+1} - 1$  
    (c) $h^2 - 1$  
    (d) None of these
 
-47. **In a full binary tree, every non-leaf node has:** *[nipu bhai mcq 127]*  
+20. **In a full binary tree, every non-leaf node has:** *[nipu bhai mcq 127]*  
    (a) Only left child  
    (b) Only right child  
    (c) Either 0 or 2 children  
    (d) Exactly 3 children
 
-48. **The numbers 1, 2,..., n are inserted in a binary search tree in some order. In the resulting tree, the right subtree of the root contains p nodes. The first number to be inserted in the tree must be** *[nipu bhai mcq 127]*  
+21. **The numbers 1, 2,..., n are inserted in a binary search tree in some order. In the resulting tree, the right subtree of the root contains p nodes. The first number to be inserted in the tree must be** *[nipu bhai mcq 127]*  
    (a) p  
    (b) p+1  
    (c) n - p  
    (d) n – p + 1
 
-49. **A binary search tree contains the numbers 1,2, 3, 4, 5, 6, 7, 8. When the tree is traversed in preorder and the values in each node printed out, the sequence of values obtained is 5, 3, 1, 2, 4, 6, 8, 7. If the tree is traversed in post order, the sequence obtained would be** *[nipu bhai mcq 128]*  
+22. **A binary search tree contains the numbers 1,2, 3, 4, 5, 6, 7, 8. When the tree is traversed in preorder and the values in each node printed out, the sequence of values obtained is 5, 3, 1, 2, 4, 6, 8, 7. If the tree is traversed in post order, the sequence obtained would be** *[nipu bhai mcq 128]*  
    (a) 8, 7, 6, 5, 4, 3, 2, 1  
    (b) 1, 2, 3, 4, 8, 7, 6, 5  
    (c) 2, 1, 4, 3, 6, 7, 8, 5  
    (d) 2, 1, 4, 3, 7, 8, 6,5
 
-50. **How many distinct binary search trees can be created out of 4 distinct keys?** *[nipu bhai mcq 128]*  
+23. **How many distinct binary search trees can be created out of 4 distinct keys?** *[nipu bhai mcq 128]*  
    (a) 5  
    (b) 14  
    (c) 24  
    (d) 35
 
-51. **In a complete k-ary, every internal node has exactly k children. The number of leaves in such a tree with n internal nodes is** *[nipu bhai mcq 128]*  
+24. **In a complete k-ary, every internal node has exactly k children. The number of leaves in such a tree with n internal nodes is** *[nipu bhai mcq 128]*  
    (a) n k  
    (b) (n – 1) k + 1  
    (c) n(k – 1) + 1  
    (d) n(k – 1)
 
-52. **In a binary tree, the number of internal nodes of degree 1 is 5, and the number of internal nodes of degree 2 is 10. The number of leaf nodes in the binary tree is** *[nipu bhai mcq 128]*  
+25. **In a binary tree, the number of internal nodes of degree 1 is 5, and the number of internal nodes of degree 2 is 10. The number of leaf nodes in the binary tree is** *[nipu bhai mcq 128]*  
    (a) 10  
    (b) 11  
    (c) 12  
    (d) 15
 
-53. **The inorder and preorder traversal of a binary tree are "dbeafcg" and "abdecfg" respectively. The postorder traversal of the binary tree is** *[nipu bhai mcq 128]*  
+26. **The inorder and preorder traversal of a binary tree are "dbeafcg" and "abdecfg" respectively. The postorder traversal of the binary tree is** *[nipu bhai mcq 128]*  
    (a) debfgca  
    (b) edbgfca  
    (c) edbfgca  
    (d) defgbca
 
-54. **How many distinct BSTS can be constructed with 3 distinct keys?** *[nipu bhai mcq 128]*  
+27. **How many distinct BSTS can be constructed with 3 distinct keys?** *[nipu bhai mcq 128]*  
    (a) 4  
    (b) 5  
    (c) 6  
    (d) 9
 
-55. **What is the maximum height of any AVL-tree with 7 nodes? Assume that the height of a tree with a single node is 0** *[nipu bhai mcq 128]*  
+28. **What is the maximum height of any AVL-tree with 7 nodes? Assume that the height of a tree with a single node is 0** *[nipu bhai mcq 128]*  
    (a) 2  
    (b) 3  
    (c) 4  
    (d) 5
 
-56. **The height of a tree with a single node is:** *[nipu bhai mcq 128]*  
+29. **The height of a tree with a single node is:** *[nipu bhai mcq 128]*  
    (a) 0  
    (b) 1  
    (c) -1  
    (d) Infinite
 
-57. **We are given a set of n distinct elements and an unlabeled binary tree with n nodes. In how many ways can we populate the tree with the given. set so that it becomes a binary search tree?** *[nipu bhai mcq 128]*  
+30. **We are given a set of n distinct elements and an unlabeled binary tree with n nodes. In how many ways can we populate the tree with the given. set so that it becomes a binary search tree?** *[nipu bhai mcq 128]*  
    (a) 0  
    (b) 1  
    (c) n!  
    (d) $\frac{{}^{2n}C_{o}}{(n+1)}$
 
-58. **Which of the following is not a type of binary tree?** *[nipu bhai mcq 128]*  
+31. **Which of the following is not a type of binary tree?** *[nipu bhai mcq 128]*  
    (a) Full Binary Tree  
    (b) Complete Binary Tree  
    (c) Skewed Binary Tree  
    (d) Circular Binary Tree
 
-59. **The height of a tree is the length of the longest root-to-leaf path in it. The maximum and minimum number of nodes in a binary tree of height 5 are** *[nipu bhai mcq 129]*  
+32. **The height of a tree is the length of the longest root-to-leaf path in it. The maximum and minimum number of nodes in a binary tree of height 5 are** *[nipu bhai mcq 129]*  
    (a) 63 and 6, respectively  
    (b) 64 and 5, respectively  
    (c) 32 and 6, respectively  
    (d) 31 and 5, respectively
 
-60. **While inserting the elements 71, 65, 84, 69, 67, 83 in an empty Binary Search Tree (BST) in the sequence shown, the element in the lowest level is** *[nipu bhai mcq 129]*  
+33. **While inserting the elements 71, 65, 84, 69, 67, 83 in an empty Binary Search Tree (BST) in the sequence shown, the element in the lowest level is** *[nipu bhai mcq 129]*  
    (a) 65  
    (b) 67  
    (c) 69  
    (d) 83
 
-61. **A complete binary tree of level 5 has how many nodes? (Assume root node at level 0)** *[nipu bhai mcq 129]*  
+34. **A complete binary tree of level 5 has how many nodes? (Assume root node at level 0)** *[nipu bhai mcq 129]*  
    (a) 15  
    (b) 25  
    (c) 63  
    (d) 33
 
-62. **How many child nodes does each node of K-ary Tree contain?** *[nipu bhai mcq 131]*  
+35. **How many child nodes does each node of K-ary Tree contain?** *[nipu bhai mcq 131]*  
    (a) 2  
    (b) 3  
    (c) more than k  
    (d) at most k
 
-63. **What maximum difference in heights between the leafs of a AVL tree is possible?** *[nipu bhai mcq 132]*  
+36. **What maximum difference in heights between the leafs of a AVL tree is possible?** *[nipu bhai mcq 132]*  
    (a) log(n) where n is the number of nodes  
    (b) n where n is the number of nodes  
    (c) 0 or 1  
    (d) atmost 1
 
-64. **Associative arrays can be implemented using ______** *[nipu bhai mcq 132]*  
+37. **Associative arrays can be implemented using ______** *[nipu bhai mcq 132]*  
    (a) B-tree  
    (b) A doubly linked list  
    (c) A single linked list  
    (d) A self-balancing binary search tree
 
-65. **Which one of the following data structures are preferred in database-system implementation?** *[nipu bhai mcq 132]*  
+38. **Which one of the following data structures are preferred in database-system implementation?** *[nipu bhai mcq 132]*  
    (a) AVL tree  
    (b) B tree  
    (c) B+ tree  
    (d) Splay tree
 
-66. **A binary search tree contains the values -1, 2, 3, 4, 5, 6, 7 and 8. The tree is traversed in preorder and the values are printed out. Which of the following sequences is a valid output?** *[nipu bhai mcq 157]*  
+39. **A binary search tree contains the values -1, 2, 3, 4, 5, 6, 7 and 8. The tree is traversed in preorder and the values are printed out. Which of the following sequences is a valid output?** *[nipu bhai mcq 157]*  
    (a) 5 3 1 2 4 7 8 6  
    (b) 5 3 1 2 6 4 8 7  
    (c) 5 3 2 4 1 6 7 8  
    (d) 5 3 1 2 4 7 6 8
 
-67. **A binary search tree is generated by inserting in order the following integers: 50, 15, 62, 5, 20, 58, 91, 3, 8, 37, 60, 24. The number of nodes in the left subtree and right subtree of the root respectively is** *[nipu bhai mcq 164]*  
+40. **A binary search tree is generated by inserting in order the following integers: 50, 15, 62, 5, 20, 58, 91, 3, 8, 37, 60, 24. The number of nodes in the left subtree and right subtree of the root respectively is** *[nipu bhai mcq 164]*  
    (a) (4, 7)  
    (b) (7, 4)  
    (c) (8, 3)  
    (d) (3, 8)
 
-68. **A B-tree of order 4 is built from scratch by 10 successive insertions. What is the maximum number of node splitting operations that may take place?** *[nipu bhai mcq 164]*  
+41. **A B-tree of order 4 is built from scratch by 10 successive insertions. What is the maximum number of node splitting operations that may take place?** *[nipu bhai mcq 164]*  
    (a) 3  
    (b) 4  
    (c) 5  
    (d) 6
 
-69. **A binary tree in which every non-leaf node has non-empty left and right subtrees is called a strictly binary tree. Such a tree with 10 leaf nodes** *[nipu bhai mcq 167]*  
+42. **A binary tree in which every non-leaf node has non-empty left and right subtrees is called a strictly binary tree. Such a tree with 10 leaf nodes** *[nipu bhai mcq 167]*  
    (a) Cannot have more than 19 nodes  
    (b) Has exactly 19 nodes  
    (c) Has exactly 17 nodes  
    (d) Cannot have more than 17 nodes
 
-70. **A complete binary tree with n non-leaf nodes contains** *[nipu bhai mcq 169]*  
+43. **A complete binary tree with n non-leaf nodes contains** *[nipu bhai mcq 169]*  
    (a) log$_2$ n nodes  
    (b) n + 1 nodes  
    (c) 2n + 1 nodes  
    (d) 2n + 1 nodes
 
-71. **If a node has K children in B tree, then the node contains exactly ______keys.** *[nipu bhai mcq 170]*  
+44. **If a node has K children in B tree, then the node contains exactly ______keys.** *[nipu bhai mcq 170]*  
    (a) K$^2$  
    (b) K – 1  
    (c) K+1  
    (d) $\sqrt{K}$
 
-72. **Consider the following tree: If this tree is used for sorting, then a new number8 should be place as the** *[nipu bhai mcq 171]*  
+45. **Consider the following tree: If this tree is used for sorting, then a new number8 should be place as the** *[nipu bhai mcq 171]*  
    (a) Left child of the node labeled 30  
    (b) Right child of the node labeled 5  
    (c) Right child of the node labeled 30  
    (d) Left child of the node labeled 10
 
-73. **The order of a B-tree is defined as the** *[nipu bhai mcq 172]*  
+46. **The order of a B-tree is defined as the** *[nipu bhai mcq 172]*  
    (a) Minimum number of keys in a non root node  
    (b) Maximum number of keys in non root node  
    (c) none of this  
    (d) Maximum number of pointers in any node
 
-74. **The depth of a perfect binary tree with 'n' nodes is (log is to the base two)** *[nipu bhai mcq 172]*  
+47. **The depth of a perfect binary tree with 'n' nodes is (log is to the base two)** *[nipu bhai mcq 172]*  
    (a) log(n+ 1) – 1  
    (b) log(n)  
    (c) log(n – 1)+1  
    (d) log(n) + 1
 
-75. **Preorder is same as** *[nipu bhai mcq 172]*  
+48. **Preorder is same as** *[nipu bhai mcq 172]*  
    (a) Depth-first order  
    (b) Breadth-first order  
    (c) Topological order  
    (d) Linear order
 
-76. **Which of the following traversal techniques lists the nodes of a binary search tree in ascending order?** *[nipu bhai mcq 172]*  
+49. **Which of the following traversal techniques lists the nodes of a binary search tree in ascending order?** *[nipu bhai mcq 172]*  
    (a) Post-order  
    (b) In-order  
    (c) Pre-order  
    (d) None of these
 
-77. **The number of possible binary search trees with 3 nodes is** *[nipu bhai mcq 172]*  
+50. **The number of possible binary search trees with 3 nodes is** *[nipu bhai mcq 172]*  
    (a) 12  
    (b) 13  
    (c) 5  
    (d) 15
 
-78. **A binary tree has n leaf nodes. The maximum numbers of nodes of degree 2 in this tree is** *[nipu bhai mcq 172]*  
+51. **A binary tree has n leaf nodes. The maximum numbers of nodes of degree 2 in this tree is** *[nipu bhai mcq 172]*  
    (a) log$_2$$^n$  
    (b) n – 1  
    (c) n  
    (d) 20
 
-79. **Each non root node in a B-tree of order n contains at least** *[nipu bhai mcq 173]*  
+52. **Each non root node in a B-tree of order n contains at least** *[nipu bhai mcq 173]*  
    (a) $\frac{(n+1)}{2}$ keys  
    (b) $\frac{n(n+1)}{2}$ keys  
    (c) $\frac{(n-1)}{2}$  
    (d) $\frac{n(n-1)}{2}$
 
 ## Stack & Queue (78)
+
+### Previous Year Questions (40)
 
 1. **Which one of the following is an application of Stack Data Structure?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xx (ET: DU)]*  
    (a) Managing function calls  
@@ -658,61 +680,145 @@
    (c) File  
    (d) কোনটি নয়
 
-27. **Consider the implementation of the stack using partially filled array. What goes wrong, if we try to store the top of the stack at location [0] and the bottom of the stack at the last position of the array:** *[nipu bhai mcq 106]*  
-   (a) Both push and pop would require non-linear time  
-   (b) Both push and pop would require linear time  
-   (c) The stack could not be used to check balanced parenthesis  
-   (d) The stack could not be used to evaluate postfix expression.
-
-28. **The following sequence of operations is performed on a stack: PUSH (10), PUSH (20), POP, PUSH (10), PUSH (20), POP, POP, POP, PUSH (20), POP The sequence of values popped out is:** *[nipu bhai mcq 106]*  
-   (a) 20, 10, 20, 10, 20  
-   (b) 20, 20, 10, 10, 20  
-   (c) 10, 20, 20, 10, 20  
-   (d) 20, 20, 10, 20, 10
-
-29. **Which of the following permutations can be obtained in the output (in the same order) using a stack assuming that the input is the sequence 1, 2, 3, 4, 5 in that order?** *[nipu bhai mcq 106]*  
-   (a) 3, 4, 5, 1, 2  
-   (b) 3, 4, 5, 2, 1  
-   (c) 1, 5, 2, 3, 4  
-   (d) 5, 4, 3, 1, 2
-
-30. **The best data structure to check whether an arithmetic expression has balanced parentheses is a** *[nipu bhai mcq 106]*  
-   (a) queue  
-   (b) stack  
-   (c) tree  
-   (d) list
-
-31. **Which of the following is essential for converting an infix expression to the postfix form efficiently?** *[nipu bhai mcq 106]*  
-   (a) An operator stack  
-   (b) An operand stack  
-   (c) An operator stack and an operand stack  
-   (d) A parse tree
-
-32. **The postfix expression for the infix expression A + B \* (C+D)/F+D\*E is** *[nipu bhai mcq 106]*  
-   (a) AB + CD + \*F/D + E\*  
-   (b) ABCD + \*F/+DE\*+  
-   (c) A \*B+ CD/F \*DE++  
-   (d) A + BCD/F\* DE++
-
-33. **নিচের কোনটি valid postfix expression?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 107]*  
+27. **নিচের কোনটি valid postfix expression?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 107]*  
    (a) a\*b(c + d)  
    (b) abc\*+de-+  
    (c) +ab  
    (d) a+b-c
 
-34. **An item that is read as input can be either pushed to a stack and later popped and printed, or printed directly. Which of the following will be the output if the input is the sequence of items:- 1, 2, 3, 4, 5?** *[nipu bhai mcq 107]*  
+28. **The data structure required to check whether an expression contains a balanced parenthesis is?** *[Officer (IT) 2026 nipu bhai mcq 122]*  
+   (a) Stack  
+   (b) Queue  
+   (c) Tree  
+   (d) Array
+
+29. **Which data structure is generally used for implementing recursion?** *[Officer (IT) 2026 nipu bhai mcq 122]*  
+   (a) Stack  
+   (b) Queue  
+   (c) List  
+   (d) Array
+
+30. **The following postfix expression is evaluated where A-4, B-3, C-5, and D = 6. What is its result?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 122]*  
+   A B 2 −+ D B − C −
+
+   (a) – 5  
+   (b) 0  
+   (c) 3  
+   (d) 403
+
+31. **The minimum number of stacks needed to implement a queue is —** *[Combined Bank Officer (IT) 2024 nipu bhai mcq 123]*  
+   (a) 1  
+   (b) 2  
+   (c) 3  
+   (d) 4
+
+32. **নিচের কোনটি valid postfix expression?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 123]*  
+   (a) a\*b(c+(d)  
+   (b) abc\*+de-+  
+   (c) +ab  
+   (d) a+b-c
+
+33. **Which data structure allow deleting data elements front and inserting at rear from both end?** *[ICB Assistant Programmer 2017 nipu bhai mcq 123]*  
+   (a) Stack  
+   (b) Queue  
+   (c) Dequeue  
+   (d) Binary search tree
+
+34. **Which of the following name does not related to stacks?** *[ICB Assistant Programmer 2017, HBFC & KB Assistant Programmer 2018 nipu bhai mcq 124]*  
+   (a) FIFO List  
+   (b) LIFO List  
+   (c) Piles  
+   (d) Push Down List
+
+35. **The term push and pop related to** *[Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 124]*  
+   (a) Array  
+   (b) list  
+   (c) stack  
+   (d) all of this
+
+36. **Which of these data types is used by operating system to manage the Recursion in Java?** *[Combined Bank (IT/ICT) 2018 nipu bhai mcq 124]*  
+   (a) Array  
+   (b) Stack  
+   (c) Queue  
+   (d) Tree
+
+37. **Pushing an element into stack already having five elements and stack size of 5. Result in** *[Combined Bank Assistant Programmer 2018 nipu bhai mcq 124]*  
+   (a) Overflow  
+   (b) Crash  
+   (c) Underflow  
+   (d) User flow
+
+38. **The data structure required to evaluate a postfix expression is?** *[ICB Assistant Programmer 2017 nipu bhai mcq 124]*  
+   (a) Stack  
+   (b) Queue  
+   (c) Array  
+   (d) Tree
+
+39. **Find the correct arranged data after stack operation?** *[Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 124]*  
+   push(1) , push(2) , pop, push(1) , push(2) , pop, pop, pop, push(2)
+
+   (a) 2 2 1 1  
+   (b) 2 2 1 2 1  
+   (c) 2 2 2 2 1  
+   (d) 2 2 2 1 2
+
+40. **Stack operations are** *[Sonali Bank Ltd. Assistant Programmer 2016 nipu bhai mcq 124]*  
+   (a) delete, insertion  
+   (b) insertion, delete  
+   (c) push, pop  
+   (d) pop, raer
+
+### Practice Questions (38)
+
+1. **Consider the implementation of the stack using partially filled array. What goes wrong, if we try to store the top of the stack at location [0] and the bottom of the stack at the last position of the array:** *[nipu bhai mcq 106]*  
+   (a) Both push and pop would require non-linear time  
+   (b) Both push and pop would require linear time  
+   (c) The stack could not be used to check balanced parenthesis  
+   (d) The stack could not be used to evaluate postfix expression.
+
+2. **The following sequence of operations is performed on a stack: PUSH (10), PUSH (20), POP, PUSH (10), PUSH (20), POP, POP, POP, PUSH (20), POP The sequence of values popped out is:** *[nipu bhai mcq 106]*  
+   (a) 20, 10, 20, 10, 20  
+   (b) 20, 20, 10, 10, 20  
+   (c) 10, 20, 20, 10, 20  
+   (d) 20, 20, 10, 20, 10
+
+3. **Which of the following permutations can be obtained in the output (in the same order) using a stack assuming that the input is the sequence 1, 2, 3, 4, 5 in that order?** *[nipu bhai mcq 106]*  
    (a) 3, 4, 5, 1, 2  
    (b) 3, 4, 5, 2, 1  
    (c) 1, 5, 2, 3, 4  
    (d) 5, 4, 3, 1, 2
 
-35. **The best data structure to check whether an arithmetic expression has balanced parentheses is a** *[nipu bhai mcq 107]*  
+4. **The best data structure to check whether an arithmetic expression has balanced parentheses is a** *[nipu bhai mcq 106]*  
+   (a) queue  
+   (b) stack  
+   (c) tree  
+   (d) list
+
+5. **Which of the following is essential for converting an infix expression to the postfix form efficiently?** *[nipu bhai mcq 106]*  
+   (a) An operator stack  
+   (b) An operand stack  
+   (c) An operator stack and an operand stack  
+   (d) A parse tree
+
+6. **The postfix expression for the infix expression A + B \* (C+D)/F+D\*E is** *[nipu bhai mcq 106]*  
+   (a) AB + CD + \*F/D + E\*  
+   (b) ABCD + \*F/+DE\*+  
+   (c) A \*B+ CD/F \*DE++  
+   (d) A + BCD/F\* DE++
+
+7. **An item that is read as input can be either pushed to a stack and later popped and printed, or printed directly. Which of the following will be the output if the input is the sequence of items:- 1, 2, 3, 4, 5?** *[nipu bhai mcq 107]*  
+   (a) 3, 4, 5, 1, 2  
+   (b) 3, 4, 5, 2, 1  
+   (c) 1, 5, 2, 3, 4  
+   (d) 5, 4, 3, 1, 2
+
+8. **The best data structure to check whether an arithmetic expression has balanced parentheses is a** *[nipu bhai mcq 107]*  
    (a) Queue  
    (b) Stack  
    (c) Tree  
    (d) List
 
-36. **Consider the following statements:** *[nipu bhai mcq 107]*  
+9. **Consider the following statements:** *[nipu bhai mcq 107]*  
    (i) First-in-first out types of computations is efficiently supported by STACKS.
 
    (ii) Implementing LISTS on linked lists is more efficient than implementing LISTS on an array for almost all the basic LIST operations.
@@ -726,257 +832,175 @@
    (c) (iii), (iv) are true  
    (d) (ii), (iv) are true
 
-37. **A program attempts to generate as many permutations as possible of the string, 'abcd' by pushing the characters a, b, c, d in the same order onto a stack, but it may pop off the top character at any time. Which one of the following strings cannot be generated using this program?** *[nipu bhai mcq 107]*  
+10. **A program attempts to generate as many permutations as possible of the string, 'abcd' by pushing the characters a, b, c, d in the same order onto a stack, but it may pop off the top character at any time. Which one of the following strings cannot be generated using this program?** *[nipu bhai mcq 107]*  
    (a) abcd  
    (b) dcba  
    (c) cbad  
    (d) cabd
 
-38. **The following postfix expression with single digit operands in evaluated using a stack 8 2 3^ / 2 3 \* + 5 1\* − Note that ^ is the exponentiation operator. The top two elements of the stack after the first\* is evaluated are** *[nipu bhai mcq 108]*  
+11. **The following postfix expression with single digit operands in evaluated using a stack 8 2 3^ / 2 3 \* + 5 1\* − Note that ^ is the exponentiation operator. The top two elements of the stack after the first\* is evaluated are** *[nipu bhai mcq 108]*  
    (a) 6, 1  
    (b) 5, 7  
    (c) 3, 2  
    (d) 1, 5
 
-39. **What can we say about the array representation of a circular queue when it contains only one element?** *[nipu bhai mcq 108]*  
+12. **What can we say about the array representation of a circular queue when it contains only one element?** *[nipu bhai mcq 108]*  
    (a) Front = Rear = Null  
    (b) Front = Rear + 1  
    (c) Front = Rear = −1  
    (d) Front = Rear ≠ Null
 
-40. **Stack is useful for implementing** *[nipu bhai mcq 108]*  
+13. **Stack is useful for implementing** *[nipu bhai mcq 108]*  
    (a) radix sort  
    (b) breadth first search  
    (c) recursion  
    (d) None
 
-41. **Reverse polish notation is often called** *[nipu bhai mcq 108]*  
+14. **Reverse polish notation is often called** *[nipu bhai mcq 108]*  
    (a) postfix  
    (b) prefix  
    (c) infix  
    (d) None
 
-42. **Consider the following operations performed on a stack of size 5 : Push (a); Pop() ; Push(b); Push(c); Pop(); Push(d); Pop();Pop(); Push (e) Which of the following statements is correct?** *[nipu bhai mcq 108]*  
+15. **Consider the following operations performed on a stack of size 5 : Push (a); Pop() ; Push(b); Push(c); Pop(); Push(d); Pop();Pop(); Push (e) Which of the following statements is correct?** *[nipu bhai mcq 108]*  
    (a) Underflow occurs  
    (b) Stack operations are performed smoothly  
    (c) Overflow occurs  
    (d) None of the above
 
-43. **In an empty queue rear and front can be initialized as** *[nipu bhai mcq 110]*  
+16. **In an empty queue rear and front can be initialized as** *[nipu bhai mcq 110]*  
    (a) rear = front = −1  
    (b) rear = front = 1  
    (c) rear=0 front= −1  
    (d) rear = −1, front = 0
 
-44. **Deque is called** *[nipu bhai mcq 110]*  
+17. **Deque is called** *[nipu bhai mcq 110]*  
    (a) double ended queue  
    (b) single ended queue  
    (c) an operation  
    (d) None of these
 
-45. **A priority queue Q is used to implement a stack that stores characters. PUSH (C) is implemented INSERT (Q, C, K) where K is an appropriate integer key chosen by the implementation. POP is implemented as DELETE MIN(Q). For a sequence of operations, the keys chosen are in** *[nipu bhai mcq 110]*  
+18. **A priority queue Q is used to implement a stack that stores characters. PUSH (C) is implemented INSERT (Q, C, K) where K is an appropriate integer key chosen by the implementation. POP is implemented as DELETE MIN(Q). For a sequence of operations, the keys chosen are in** *[nipu bhai mcq 110]*  
    (a) Non-increasing order  
    (b) Non-decreasing order  
    (c) Strictly increasing order  
    (d) Strictly decreasing order
 
-46. **Suppose a stack implementation supports an instruction REVERSE, which reverses the order of elements on the stack, in addition to the PUSH and POP instructions. Which one of the following statements is TRUE with respect to this modified stack?** *[nipu bhai mcq 111]*  
+19. **Suppose a stack implementation supports an instruction REVERSE, which reverses the order of elements on the stack, in addition to the PUSH and POP instructions. Which one of the following statements is TRUE with respect to this modified stack?** *[nipu bhai mcq 111]*  
    (a) A queue cannot be implemented using this stack  
    (b) A queue can be implemented where ENQUEUE takes a single instruction and DEQUEUE takes a sequence of two instructions.  
    (c) A queue can be implemented where ENQUEUE takes a sequence of three instructions and DEQUEUE takes a single instruction.  
    (d) A queue can be implemented where both ENQUEUE and DEQUEUE take a single instruction each.
 
-47. **The result evaluating the postfix expression 10 5 + 60 6/\* 8 – is** *[nipu bhai mcq 111]*  
+20. **The result evaluating the postfix expression 10 5 + 60 6/\* 8 – is** *[nipu bhai mcq 111]*  
    (a) 284  
    (b) 213  
    (c) 142  
    (d) 71
 
-48. **The initial configuration of a queue is a, b, c, d, ('a' is in the front end). To get the configuration d. c. b. a. one needs a minimum of** *[nipu bhai mcq 111]*  
+21. **The initial configuration of a queue is a, b, c, d, ('a' is in the front end). To get the configuration d. c. b. a. one needs a minimum of** *[nipu bhai mcq 111]*  
    (a) 2 deletions and 3 additions.  
    (b) 3 deletions and 2 additions  
    (c) 3 deletions and 3 additions  
    (d) 3 deletions and 4 additions
 
-49. **If the sequence of operations: push(1), push(2). pop. push(1), push (2), pop, pop, pop, push (2). pop, are performed on a stack, the sequence of popped out values are** *[nipu bhai mcq 111]*  
+22. **If the sequence of operations: push(1), push(2). pop. push(1), push (2), pop, pop, pop, push (2). pop, are performed on a stack, the sequence of popped out values are** *[nipu bhai mcq 111]*  
    (a) 2, 2, 1, 1, 2  
    (b) 2, 2, 1, 2, 2  
    (c) 2, 1, 2, 2, 1  
    (d) 2, 1, 2, 2, 2
 
-50. **The data structure required to check whether an expression contains a balanced parenthesis is?** *[Officer (IT) 2026 nipu bhai mcq 122]*  
-   (a) Stack  
-   (b) Queue  
-   (c) Tree  
-   (d) Array
-
-51. **Which data structure is generally used for implementing recursion?** *[Officer (IT) 2026 nipu bhai mcq 122]*  
-   (a) Stack  
-   (b) Queue  
-   (c) List  
-   (d) Array
-
-52. **The following postfix expression is evaluated where A-4, B-3, C-5, and D = 6. What is its result?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 122]*  
-   A B 2 −+ D B − C −
-
-   (a) – 5  
-   (b) 0  
-   (c) 3  
-   (d) 403
-
-53. **The minimum number of stacks needed to implement a queue is —** *[Combined Bank Officer (IT) 2024 nipu bhai mcq 123]*  
-   (a) 1  
-   (b) 2  
-   (c) 3  
-   (d) 4
-
-54. **নিচের কোনটি valid postfix expression?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 123]*  
-   (a) a\*b(c+(d)  
-   (b) abc\*+de-+  
-   (c) +ab  
-   (d) a+b-c
-
-55. **Which data structure allow deleting data elements front and inserting at rear from both end?** *[ICB Assistant Programmer 2017 nipu bhai mcq 123]*  
-   (a) Stack  
-   (b) Queue  
-   (c) Dequeue  
-   (d) Binary search tree
-
-56. **Which of the following name does not related to stacks?** *[ICB Assistant Programmer 2017, HBFC & KB Assistant Programmer 2018 nipu bhai mcq 124]*  
-   (a) FIFO List  
-   (b) LIFO List  
-   (c) Piles  
-   (d) Push Down List
-
-57. **The term push and pop related to** *[Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 124]*  
-   (a) Array  
-   (b) list  
-   (c) stack  
-   (d) all of this
-
-58. **Which of these data types is used by operating system to manage the Recursion in Java?** *[Combined Bank (IT/ICT) 2018 nipu bhai mcq 124]*  
-   (a) Array  
-   (b) Stack  
-   (c) Queue  
-   (d) Tree
-
-59. **Pushing an element into stack already having five elements and stack size of 5. Result in** *[Combined Bank Assistant Programmer 2018 nipu bhai mcq 124]*  
-   (a) Overflow  
-   (b) Crash  
-   (c) Underflow  
-   (d) User flow
-
-60. **The data structure required to evaluate a postfix expression is?** *[ICB Assistant Programmer 2017 nipu bhai mcq 124]*  
-   (a) Stack  
-   (b) Queue  
-   (c) Array  
-   (d) Tree
-
-61. **Find the correct arranged data after stack operation?** *[Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 124]*  
-   push(1) , push(2) , pop, push(1) , push(2) , pop, pop, pop, push(2)
-
-   (a) 2 2 1 1  
-   (b) 2 2 1 2 1  
-   (c) 2 2 2 2 1  
-   (d) 2 2 2 1 2
-
-62. **Stack operations are** *[Sonali Bank Ltd. Assistant Programmer 2016 nipu bhai mcq 124]*  
-   (a) delete, insertion  
-   (b) insertion, delete  
-   (c) push, pop  
-   (d) pop, raer
-
-63. **The postfix equivalent of the prefix \* + ab – c d is** *[nipu bhai mcq 125]*  
+23. **The postfix equivalent of the prefix \* + ab – c d is** *[nipu bhai mcq 125]*  
    (a) ab + cd – \*  
    (b) ab cd + – \*  
    (c) ab + cd \* –  
    (d) ab + – cd \*
 
-64. **Stacks cannot be used to** *[nipu bhai mcq 125]*  
+24. **Stacks cannot be used to** *[nipu bhai mcq 125]*  
    (a) Evaluate an arithmetic expression in postfix form.  
    (b) Implement recursion.  
    (c) Convert a given arithmetic expression in infix form to its equivalent postfix form.  
    (d) Allocate resources (like CPU) by the operating system.
 
-65. **The postfix expression for the infix expression: A + B\* (C + D)/F+ D\*E is:** *[nipu bhai mcq 125]*  
+25. **The postfix expression for the infix expression: A + B\* (C + D)/F+ D\*E is:** *[nipu bhai mcq 125]*  
    (a) AB + CD + \*F/D + E\*  
    (b) ABCD + \*F/ + DE\* +  
    (c) A\*B + CD? F\* DE ++  
    (d) F\*DE ++
 
-66. **Stack is useful for implementing** *[nipu bhai mcq 125]*  
+26. **Stack is useful for implementing** *[nipu bhai mcq 125]*  
    (a) Recursion  
    (b) Breadth first search  
    (c) Depth first search  
    (d) Both (a) and (c)
 
-67. **Which of the following is useful in implementing quick sort?** *[nipu bhai mcq 125]*  
+27. **Which of the following is useful in implementing quick sort?** *[nipu bhai mcq 125]*  
    (a) Stack  
    (b) Set  
    (c) List  
    (d) Queue
 
-68. **The following sequence of operations is performed on a stack, PUSH(10), PUSH (20), POP, PUSH (10), PUSH (20), POP, POP, POP, PUSH(20), POP The sequence of values popped out is** *[nipu bhai mcq 126]*  
+28. **The following sequence of operations is performed on a stack, PUSH(10), PUSH (20), POP, PUSH (10), PUSH (20), POP, POP, POP, PUSH(20), POP The sequence of values popped out is** *[nipu bhai mcq 126]*  
    (a) 10, 10, 20, 10, 20  
    (b) 20, 20, 10, 10, 20  
    (c) 10, 20, 20, 10, 20  
    (d) 20, 20, 10, 20, 10
 
-69. **The post fix form A + (B\* C) is** *[nipu bhai mcq 126]*  
+29. **The post fix form A + (B\* C) is** *[nipu bhai mcq 126]*  
    (a) ABC + \*  
    (b) AB + C\*  
    (c) AB\* C +  
    (d) AB\* C+
 
-70. **The post fix form of (A + B) \* C is** *[nipu bhai mcq 126]*  
+30. **The post fix form of (A + B) \* C is** *[nipu bhai mcq 126]*  
    (a) AB + C\*  
    (b) ABC\* +  
    (c) ABC\* C+  
    (d) ABC + \*
 
-71. **The post fix form of A$ B * C – D + E/F/ (G + H) is** *[nipu bhai mcq 126]*  
+31. **The post fix form of A$ B * C – D + E/F/ (G + H) is** *[nipu bhai mcq 126]*  
    (a) AB $ C * D – EF/GH +/+  
    (b) AB$ C – D + EF/GH +  
    (c) AB $ C+ D – EF/GH –/+  
    (d) AB $ C – D* EF/GH++
 
-72. **The postfix form of A – B/(C*D$E) is** *[nipu bhai mcq 126]*  
+32. **The postfix form of A – B/(C*D$E) is** *[nipu bhai mcq 126]*  
    (a) ABCDE$*/–  
    (b) AB/C*DE$  
    (c) ABCDE$ –/*  
    (d) ABCDE/–*$
 
-73. **The prefix form of A – B/(C*D$ E) is** *[nipu bhai mcq 126]*  
+33. **The prefix form of A – B/(C*D$ E) is** *[nipu bhai mcq 126]*  
    (a) –/\* AB(C – D)  
    (b) – ABCD* DE$  
    (c) – A/B C$DE  
    (d) –A/BC* $DE
 
-74. **The prefix of (A + B)** *[nipu bhai mcq 126]*  
+34. **The prefix of (A + B)** *[nipu bhai mcq 126]*  
    (a) + – AB (C – D)  
    (b) A – BCDE $*/–  
    (c) \*+ AB – CD  
    (d) \*AB + CD
 
-75. **What is the post fix form of the following prefix – A/B* C$DE** *[nipu bhai mcq 126]*  
+35. **What is the post fix form of the following prefix – A/B* C$DE** *[nipu bhai mcq 126]*  
    (a) ABCDE $*/–  
    (b) ABC + \* –  
    (c) ABC\* ED\*/  
    (d) AB + \* CD –
 
-76. **Deque is called** *[nipu bhai mcq 127]*  
+36. **Deque is called** *[nipu bhai mcq 127]*  
    (a) Double ended queue  
    (b) Single ended queue  
    (c) An operation  
    (d) None of the above.
 
-77. **The correct pop function is** *[nipu bhai mcq 127]*  
+37. **The correct pop function is** *[nipu bhai mcq 127]*  
    (a) S → arr [(S → top) – –];  
    (b) S → arr (S → top)]:  
    (c) S → arr [S → top]:  
    (d) None of the above
 
-78. **In an empty queue, rear and front can be initialized as** *[nipu bhai mcq 127]*  
+38. **In an empty queue, rear and front can be initialized as** *[nipu bhai mcq 127]*  
    (a) rear = front = –1  
    (b) rear = front = 1  
    (c) rear = 0, front = –1  
@@ -985,6 +1009,8 @@
 ## Data Structure Basics (47)
 
 ### Core Data Structure Concepts (46)
+
+#### Previous Year Questions (27)
 
 1. **Which of the following is a non linear data structure?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 26 (ET: BIBM)]*  
    (a) Array  
@@ -1136,79 +1162,81 @@
    (c) Same type many data  
    (d) Classes data
 
-26. **An array of similar data types which themselves are a collection of dissimilar data type are ----** *[nipu bhai mcq 125]*  
-   (a) Stack  
-   (b) Trees  
-   (c) Array of Structure  
-   (d) All of the mentioned
-
-27. **Which of the following expressions accesses the (i, j)$^{th}$ entry of a (m × n) matrix stored in column major form?** *[nipu bhai mcq 125]*  
-   (a) n × (i – 1) + j  
-   (b) m × (j – 1) + i  
-   (c) m × (n – j) + j  
-   (d) n × (m – i) + j
-
-28. **The process of accessing data stored in tape is similar to manipulating data on a** *[nipu bhai mcq 125]*  
-   (a) Stack  
-   (b) Set  
-   (c) List  
-   (d) Heap
-
-29. **The smallest element of an array's index is called its** *[nipu bhai mcq 126]*  
-   (a) Lower bound  
-   (b) Upper bound  
-   (c) Range  
-   (d) Extraction
-
-30. **Sparse matrices have** *[nipu bhai mcq 132]*  
-   (a) Many zero entries  
-   (b) Many non-zero entries  
-   (c) Higher dimension  
-   (d) None of the above
-
-31. **In which of the following cases, linked list implementations of sparse matrices consume the same memory space as the conventional way of storing the entire array? (Assume all data-types need the same amount of storage.)** *[nipu bhai mcq 168]*  
-   (a) 5 x 6 matrix with 9 non-zero entries  
-   (b) 5 x 6 matrix with 8 non-zero entries  
-   (c) 6 x 5 matrix with 8 non-zero entries  
-   (d) 6 x 5 matrix with 9 non-zero entries
-
-32. **How many real links are required to store a sparse matrix of 10 rows, 10 columns, and 15 non-zero entries, (Pick the closest answer)** *[nipu bhai mcq 168]*  
-   (a) 15  
-   (b) 20  
-   (c) 50  
-   (d) 100
-
-33. **An Abstract Data Type (ADT) is** *[nipu bhai mcq 86]*  
-   (a) Same as an abstract class  
-   (b) A data type that cannot be instantiated  
-   (c) A data type for which only the operations defined on it can be used, but none else  
-   (d) All of the above
-
-34. **What is a data structure?** *[nipu bhai mcq 98]*  
-   (a) A programming language  
-   (b) A collection of algorithms  
-   (c) A way to store and organize data  
-   (d) A type of computer hardware
-
-35. **Which data Structure is suitable to represent hierarchical relationship between elements?** *[NPCBL 2023 nipu bhai mcq 98]*  
+26. **Which data Structure is suitable to represent hierarchical relationship between elements?** *[NPCBL 2023 nipu bhai mcq 98]*  
    (a) Stack  
    (b) Queue  
    (c) List  
    (d) Tree
 
-36. **Which is not linear?** *[Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 98]*  
+27. **Which is not linear?** *[Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 98]*  
    (a) linked list  
    (b) array  
    (c) graph  
    (d) None
 
-37. **Abstract Data Type (ADT) specifies** *[nipu bhai mcq 99]*  
+#### Practice Questions (19)
+
+1. **An array of similar data types which themselves are a collection of dissimilar data type are ----** *[nipu bhai mcq 125]*  
+   (a) Stack  
+   (b) Trees  
+   (c) Array of Structure  
+   (d) All of the mentioned
+
+2. **Which of the following expressions accesses the (i, j)$^{th}$ entry of a (m × n) matrix stored in column major form?** *[nipu bhai mcq 125]*  
+   (a) n × (i – 1) + j  
+   (b) m × (j – 1) + i  
+   (c) m × (n – j) + j  
+   (d) n × (m – i) + j
+
+3. **The process of accessing data stored in tape is similar to manipulating data on a** *[nipu bhai mcq 125]*  
+   (a) Stack  
+   (b) Set  
+   (c) List  
+   (d) Heap
+
+4. **The smallest element of an array's index is called its** *[nipu bhai mcq 126]*  
+   (a) Lower bound  
+   (b) Upper bound  
+   (c) Range  
+   (d) Extraction
+
+5. **Sparse matrices have** *[nipu bhai mcq 132]*  
+   (a) Many zero entries  
+   (b) Many non-zero entries  
+   (c) Higher dimension  
+   (d) None of the above
+
+6. **In which of the following cases, linked list implementations of sparse matrices consume the same memory space as the conventional way of storing the entire array? (Assume all data-types need the same amount of storage.)** *[nipu bhai mcq 168]*  
+   (a) 5 x 6 matrix with 9 non-zero entries  
+   (b) 5 x 6 matrix with 8 non-zero entries  
+   (c) 6 x 5 matrix with 8 non-zero entries  
+   (d) 6 x 5 matrix with 9 non-zero entries
+
+7. **How many real links are required to store a sparse matrix of 10 rows, 10 columns, and 15 non-zero entries, (Pick the closest answer)** *[nipu bhai mcq 168]*  
+   (a) 15  
+   (b) 20  
+   (c) 50  
+   (d) 100
+
+8. **An Abstract Data Type (ADT) is** *[nipu bhai mcq 86]*  
+   (a) Same as an abstract class  
+   (b) A data type that cannot be instantiated  
+   (c) A data type for which only the operations defined on it can be used, but none else  
+   (d) All of the above
+
+9. **What is a data structure?** *[nipu bhai mcq 98]*  
+   (a) A programming language  
+   (b) A collection of algorithms  
+   (c) A way to store and organize data  
+   (d) A type of computer hardware
+
+10. **Abstract Data Type (ADT) specifies** *[nipu bhai mcq 99]*  
    (a) The components, their structural relationship  
    (b) The list of operations that are allowed to be performed  
    (c) Both (a) and (b)  
    (d) None of the above
 
-38. **Let A be a two-dimensional array declared as follows:** *[nipu bhai mcq 99]*  
+11. **Let A be a two-dimensional array declared as follows:** *[nipu bhai mcq 99]*  
    A: array [1... 10] [1.....15] of integer;
    Assuming that each integer takes one memory location. The array is stored in row-major order and the first element of the array is stored at a location 100, what is the address of the element A[i][j]?
 
@@ -1217,13 +1245,13 @@
    (c) 10i + j + 89  
    (d) 10j + i + 89
 
-39. **In a compact single dimensional array representation for lower triangular matrices (i.e all the elements above the diagonal are zero of size n x n, non-zero elements (i.e. elements o the lower triangle of each row) are stored one after another, starting from the first row, the index o the (i, j)th element of the lower triangular matrix in this new representation is:** *[nipu bhai mcq 100]*  
+12. **In a compact single dimensional array representation for lower triangular matrices (i.e all the elements above the diagonal are zero of size n x n, non-zero elements (i.e. elements o the lower triangle of each row) are stored one after another, starting from the first row, the index o the (i, j)th element of the lower triangular matrix in this new representation is:** *[nipu bhai mcq 100]*  
    (a) i + j  
    (b) i + j - 1  
    (c) (j - 1) + i(i - 1)/2  
    (d) i + j(j - 1)/2
 
-40. **An n \* n array v is defined as follows:** *[nipu bhai mcq 100]*  
+13. **An n \* n array v is defined as follows:** *[nipu bhai mcq 100]*  
    V[i, j] = i - j for all i, j, 1 ≤ i ≤ n, 1 ≤ j ≤ n
    The sum of the elements of the array v is
 
@@ -1232,7 +1260,7 @@
    (c) $n^2 - 3n + 2$  
    (d) $n^2(n + 1)/2$
 
-41. **Suppose you are given an array s[1...n] and a procedure reverse (s, i. j) which reverses the order of elements in between positions i and j (both inclusive). What does the following sequence do, where 1 ≤ k ≤ n:** *[nipu bhai mcq 100]*  
+14. **Suppose you are given an array s[1...n] and a procedure reverse (s, i. j) which reverses the order of elements in between positions i and j (both inclusive). What does the following sequence do, where 1 ≤ k ≤ n:** *[nipu bhai mcq 100]*  
    ```c
    reverse (s, 1, k);
    reverse (s, k + 1, n);
@@ -1244,13 +1272,13 @@
    (c) Reverses all elements of s  
    (d) None of the above
 
-42. **A program P reads in 500 integers in the range (0, 100) representing the scores of 500 students. If prints the frequency of each score above 50, what would be the best way for P to store the frequencies?** *[nipu bhai mcq 100]*  
+15. **A program P reads in 500 integers in the range (0, 100) representing the scores of 500 students. If prints the frequency of each score above 50, what would be the best way for P to store the frequencies?** *[nipu bhai mcq 100]*  
    (a) An array of 50 numbers  
    (b) An array of 100 numbers  
    (c) An array of 500 numbers  
    (d) A dynamically allocated array of 550 numbers
 
-43. **Let A be a square matrix of size n x n. Consider the following pseudo code. What is the expected output?** *[nipu bhai mcq 101]*  
+16. **Let A be a square matrix of size n x n. Consider the following pseudo code. What is the expected output?** *[nipu bhai mcq 101]*  
    ```c
    C = 100;
    for i = 1 to n do
@@ -1270,25 +1298,27 @@
    (c) Adding 100 to the upper diagonal elements and subtracting 100 from lower diagonal elements of A  
    (d) None of the above
 
-44. **If an array is declared as int A[-3..5], then total number of elements in the array is:** *[nipu bhai mcq 102]*  
+17. **If an array is declared as int A[-3..5], then total number of elements in the array is:** *[nipu bhai mcq 102]*  
    (a) 7  
    (b) 8  
    (c) 9  
    (d) 10
 
-45. **Record in C is called—** *[nipu bhai mcq 102]*  
+18. **Record in C is called—** *[nipu bhai mcq 102]*  
    (a) structure  
    (b) union  
    (c) array  
    (d) linked list
 
-46. **The array is a ___ data structure and a linked list is a ___ data structure?** *[nipu bhai mcq 102]*  
+19. **The array is a ___ data structure and a linked list is a ___ data structure?** *[nipu bhai mcq 102]*  
    (a) static, static  
    (b) dynamic, static  
    (c) static, dynamic  
    (d) dynamic, dynamic
 
 ### Off-topic / Misplaced Content (1)
+
+#### Previous Year Questions (1)
 
 1. **Which is correct?** *[Bangladesh Bank Assistant Programmer 2016 compact it 243 (ET: N/A)]*  
    A) <body color= 'yello'>  
@@ -1297,6 +1327,8 @@
    D) <body background= 'yellow'>
 
 ## Linked List (32)
+
+### Previous Year Questions (14)
 
 1. **What is the worst case time complexity of inserting n elements into an empty linked list, if the linked list needs to be maintained in sorted order?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xx (ET: DU)]*  
    (a) \Theta(n)  
@@ -1366,13 +1398,39 @@
    C) O(\log n)  
    D) O(n \log n)
 
-11. **In the worst case, the number of comparisons needed to search singly linked list of length n for a given element is** *[nipu bhai mcq 104]*  
+11. **What is the time complexity used for inserting a new node at the beginning of a singly linked list?** *[Officer (IT) 2026 nipu bhai mcq 122]*  
+   (a) O(1)  
+   (b) O(log n)  
+   (c) O(n)  
+   (d) O(n²)
+
+12. **In the worst case, the number of comparisons needed to search a singly linked list of length n for a given element is —** *[Combined Bank Officer (IT) 2024 nipu bhai mcq 122]*  
+   (a) log(2\*n)  
+   (b) n/2  
+   (c) n  
+   (d) log(2\*n) − 1
+
+13. **Linked list এর ন্যূনতম দুইটি field থাকে একটি হচ্ছে data field,তবে অন্যটি কি?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 103]*  
+   (a) Pointer to char  
+   (b) Node  
+   (c) Pointer  
+   (d) node
+
+14. **What is the term commonly used for inserting a new node at the beginning of a singly linked list?** *[Officer (IT) 2026 nipu bhai mcq 103]*  
+   (a) O(1)  
+   (b) O(log n)  
+   (c) O(n)  
+   (d) O($n^2$)
+
+### Practice Questions (18)
+
+1. **In the worst case, the number of comparisons needed to search singly linked list of length n for a given element is** *[nipu bhai mcq 104]*  
    (a) log₂n  
    (b) O(n²)  
    (c) log₂n − 1  
    (d) n
 
-12. **Consider the function defined below:** *[nipu bhai mcq 104]*  
+2. **Consider the function defined below:** *[nipu bhai mcq 104]*  
    ```c
    struct item
    {
@@ -1393,61 +1451,49 @@
    (c) The elements in the list are sorted in non-increasing order of data value.  
    (d) Not all elements in the list have the same data value
 
-13. **Let P be a singly linked list. Let Q be the pointer to an intermediate node x in the list. What is the worst-case time complexity of the best-known algorithm to delete the node x from the list?** *[nipu bhai mcq 104]*  
+3. **Let P be a singly linked list. Let Q be the pointer to an intermediate node x in the list. What is the worst-case time complexity of the best-known algorithm to delete the node x from the list?** *[nipu bhai mcq 104]*  
    (a) O(n)  
    (b) O(logn)  
    (c) O(log²n)  
    (d) O(1)
 
-14. **What is the time complexity used for inserting a new node at the beginning of a singly linked list?** *[Officer (IT) 2026 nipu bhai mcq 122]*  
-   (a) O(1)  
-   (b) O(log n)  
-   (c) O(n)  
-   (d) O(n²)
-
-15. **In the worst case, the number of comparisons needed to search a singly linked list of length n for a given element is —** *[Combined Bank Officer (IT) 2024 nipu bhai mcq 122]*  
-   (a) log(2\*n)  
-   (b) n/2  
-   (c) n  
-   (d) log(2\*n) − 1
-
-16. **In a circularly linked list organization, insertion of a record involves the modification of** *[nipu bhai mcq 125]*  
+4. **In a circularly linked list organization, insertion of a record involves the modification of** *[nipu bhai mcq 125]*  
    (a) No pointer  
    (b) 1 pointer  
    (c) 2 pointers  
    (d) 3 pointers
 
-17. **Linked lists is not suitable for implementing** *[nipu bhai mcq 125]*  
+5. **Linked lists is not suitable for implementing** *[nipu bhai mcq 125]*  
    (a) Insertion sort  
    (b) Binary search  
    (c) Radix sort  
    (d) Polynomial manipulation
 
-18. **Which of the following operations is performed more efficiently by double linked list than by linear linked list?** *[nipu bhai mcq 126]*  
+6. **Which of the following operations is performed more efficiently by double linked list than by linear linked list?** *[nipu bhai mcq 126]*  
    (a) Deleting nodes whose location is given.  
    (b) Searching an unsorted list for a given item.  
    (c) Inserting a node after the node with a given location.  
    (d) Traversing the list to process each node.
 
-19. **If we want to find last node of a linked list then the correct coding is** *[nipu bhai mcq 126]*  
+7. **If we want to find last node of a linked list then the correct coding is** *[nipu bhai mcq 126]*  
    (a) if (temp → link!= NULL) temp = temp → link  
    (b) if (temp→ data = Num) temp = temp → link  
    (c) while (temp → link!= NULL) temp = temp → link  
    (d) while (temp → link!= data) temp temp → link
 
-20. **In linked list data is stored in** *[nipu bhai mcq 126]*  
+8. **In linked list data is stored in** *[nipu bhai mcq 126]*  
    (a) Adjacent location  
    (b) Different location in memory  
    (c) Neither (a) nor (b)  
    (d) None of the above
 
-21. **---- is called self referential structure** *[nipu bhai mcq 126]*  
+9. **---- is called self referential structure** *[nipu bhai mcq 126]*  
    (a) Linked list  
    (b) Stack  
    (c) Queue  
    (d) Graph
 
-22. **Correct declaration of linked list is** *[nipu bhai mcq 127]*  
+10. **Correct declaration of linked list is** *[nipu bhai mcq 127]*  
    (a)  
    ```c
    struct node
@@ -1481,19 +1527,19 @@
    }
    ```
 
-23. **Which of the following is not good for linked list?** *[nipu bhai mcq 127]*  
+11. **Which of the following is not good for linked list?** *[nipu bhai mcq 127]*  
    (a) Sorting  
    (b) Queues  
    (c) Binary reach  
    (d) None of these
 
-24. **If we want to make the above function a last node then we want to have** *[nipu bhai mcq 127]*  
+12. **If we want to make the above function a last node then we want to have** *[nipu bhai mcq 127]*  
    (a) temp → data = NULL  
    (b) temp → link = NULL  
    (c) \*q → link = NULL  
    (d) None of the above
 
-25. **void function (struct node \*\*q, int num)** *[nipu bhai mcq 131]*  
+13. **void function (struct node \*\*q, int num)** *[nipu bhai mcq 131]*  
    ```c
    {
        struct node * temp;
@@ -1511,49 +1557,39 @@
    (c) Middle  
    (d) None of the above
 
-26. **The concatenation of two lists is to be performed in O(1) time. Which of the following implementations of a list could be used?** *[nipu bhai mcq 101]*  
+14. **The concatenation of two lists is to be performed in O(1) time. Which of the following implementations of a list could be used?** *[nipu bhai mcq 101]*  
    (a) Singly linked list  
    (b) Doubly linked list  
    (c) Circular doubly linked list  
    (d) Array implementation of list
 
-27. **Linked list এর ন্যূনতম দুইটি field থাকে একটি হচ্ছে data field,তবে অন্যটি কি?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 103]*  
-   (a) Pointer to char  
-   (b) Node  
-   (c) Pointer  
-   (d) node
-
-28. **What is the term commonly used for inserting a new node at the beginning of a singly linked list?** *[Officer (IT) 2026 nipu bhai mcq 103]*  
-   (a) O(1)  
-   (b) O(log n)  
-   (c) O(n)  
-   (d) O($n^2$)
-
-29. **The address field of linked list** *[nipu bhai mcq 103]*  
+15. **The address field of linked list** *[nipu bhai mcq 103]*  
    (a) contains address of the next node  
    (b) address of next pointer  
    (c) may contain NULL value  
    (d) Both (a) and (c)
 
-30. **A list can be initialized to the empty list by which operation?** *[nipu bhai mcq 103]*  
+16. **A list can be initialized to the empty list by which operation?** *[nipu bhai mcq 103]*  
    (a) List = 1  
    (b) List = 0  
    (c) List = Null  
    (d) None of these
 
-31. **In a circular linked list organization, insertion of a record involves modification of** *[nipu bhai mcq 103]*  
+17. **In a circular linked list organization, insertion of a record involves modification of** *[nipu bhai mcq 103]*  
    (a) One pointer  
    (b) Two pointers  
    (c) Multiple pointers  
    (d) No pointer
 
-32. **Linked lists are not suitable data structures of which one of the following problems?** *[nipu bhai mcq 103]*  
+18. **Linked lists are not suitable data structures of which one of the following problems?** *[nipu bhai mcq 103]*  
    (a) Insertion sort  
    (b) Binary search  
    (c) Radix sort  
    (d) Polynomial manipulation
 
 ## Hashing & Hash Tables (23)
+
+### Previous Year Questions (3)
 
 1. **Given a hash table with 25 slots that stores 2000 elements, the load factor for the hash table is-** *[Combined Bank Officer (IT) 04.10.2024 compact it 15 (ET: BIBM)]*  
    (a) 0.012506  
@@ -1573,7 +1609,9 @@
    (c) Stacks  
    (d) Queues
 
-4. **Which of the following statement(s) is TRUE?** *[nipu bhai mcq 129]*  
+### Practice Questions (20)
+
+1. **Which of the following statement(s) is TRUE?** *[nipu bhai mcq 129]*  
    I. A hash function takes a message of arbitrary length and generates a fixed length code.
 
    II. A hash function takes a message of fixed length and generates a code of variable length.
@@ -1585,13 +1623,13 @@
    (c) I and III only  
    (d) II only
 
-5. **An advantage of chained hash table (external hashing) over the open addressing scheme is** *[nipu bhai mcq 130]*  
+2. **An advantage of chained hash table (external hashing) over the open addressing scheme is** *[nipu bhai mcq 130]*  
    (a) Worst case complexity of search operations is less  
    (b) Space used is less  
    (c) Deletion is easier  
    (d) None of the above
 
-6. **Given the following input (4322, 1334, 1471, 9679, 1989, 6171, 6173, 4199) and the hash function x mod 10, which of the following statements are true?** *[nipu bhai mcq 130]*  
+3. **Given the following input (4322, 1334, 1471, 9679, 1989, 6171, 6173, 4199) and the hash function x mod 10, which of the following statements are true?** *[nipu bhai mcq 130]*  
    1. 9679, 1989, 4199 hash to the same value
 
    2. 1471, 6171 hash to the same value
@@ -1605,109 +1643,111 @@
    (c) 1 and 2 only  
    (d) 3 and 4 only
 
-7. **A hash table contains 10 buckets and uses linear probing to resolve collisions. The key values are integers and the hash function used is key % 10. If the values 43, 165, 62, 123, 142 are inserted in the table, in what location would the key value 142 be inserted?** *[nipu bhai mcq 130]*  
+4. **A hash table contains 10 buckets and uses linear probing to resolve collisions. The key values are integers and the hash function used is key % 10. If the values 43, 165, 62, 123, 142 are inserted in the table, in what location would the key value 142 be inserted?** *[nipu bhai mcq 130]*  
    (a) 2  
    (b) 3  
    (c) 4  
    (d) 6
 
-8. **What is the main advantage of using a hash table?** *[nipu bhai mcq 130]*  
+5. **What is the main advantage of using a hash table?** *[nipu bhai mcq 130]*  
    (a) Faster sorting  
    (b) Constant time search on average  
    (c) Memory efficiency  
    (d) Simple implementation
 
-9. **Consider the hash table of size seven, with starting index zero, and a hash function (3r + 4) mod 7. Assuming the has table is initially empty, which of the following is the contents of the table when the sequence 1, 3, 8, 10 is inserted into the table using closed hashing? Note that- denotes an empty location in the table (b) 1, 8, 10, –, –, –, 3** *[nipu bhai mcq 130]*  
+6. **Consider the hash table of size seven, with starting index zero, and a hash function (3r + 4) mod 7. Assuming the has table is initially empty, which of the following is the contents of the table when the sequence 1, 3, 8, 10 is inserted into the table using closed hashing? Note that- denotes an empty location in the table (b) 1, 8, 10, –, –, –, 3** *[nipu bhai mcq 130]*  
    (a) 8, –, –, –, –, –, 10  
    (b) 1, 8, 10, –, –, –, 3  
    (c) 1, –, –, –, –, –, 3  
    (d) 1, 10, 8, –, –, –, 3
 
-10. **Consider a hash table of size 11 that uses open addressing with linear probing. Let /(k) k mod 11 be the hash function used. A sequence of records with keys 43 36 92 87 11 4 71 13 14 is inserted into an initially empty hash table, the bins of which are indexed from zero to ten. What is the index of the bin into which the last record is inserted?** *[nipu bhai mcq 130]*  
+7. **Consider a hash table of size 11 that uses open addressing with linear probing. Let /(k) k mod 11 be the hash function used. A sequence of records with keys 43 36 92 87 11 4 71 13 14 is inserted into an initially empty hash table, the bins of which are indexed from zero to ten. What is the index of the bin into which the last record is inserted?** *[nipu bhai mcq 130]*  
    (a) 3  
    (b) 4  
    (c) 6  
    (d) 7
 
-11. **Consider a hash table with 9 slots. The hash function is h(k) = k mod 9. The collisions are resolved by chaining. The following 9 keys are inserted in the order: 5, 28, 19, 15, 20, 33, 12, 17, 10 The maximum, minimum, and average chain lengths in the hash table, respectively, are** *[nipu bhai mcq 130]*  
+8. **Consider a hash table with 9 slots. The hash function is h(k) = k mod 9. The collisions are resolved by chaining. The following 9 keys are inserted in the order: 5, 28, 19, 15, 20, 33, 12, 17, 10 The maximum, minimum, and average chain lengths in the hash table, respectively, are** *[nipu bhai mcq 130]*  
    (a) 3.0, and 1  
    (b) 3, 3, and 3  
    (c) 4, 0, and 1  
    (d) 3,0, and 2
 
-12. **Consider a hash table with 100 slots. Collisions are resolved using chaining. Assuming simple uniform hashing, what is the probability that the first 3 slots are unfilled after the first 3 insertions?** *[nipu bhai mcq 131]*  
+9. **Consider a hash table with 100 slots. Collisions are resolved using chaining. Assuming simple uniform hashing, what is the probability that the first 3 slots are unfilled after the first 3 insertions?** *[nipu bhai mcq 131]*  
    (a) $(97 \times 97 \times 97)/100^3$  
    (b) $(99 \times 98 \times 97)/100^3$  
    (c) $(97 \times 96 \times 95)/100^3$  
    (d) $(97 \times 96 \times 95)/(3! \times 100^3)$
 
-13. **A hash function f defined as f(key) key mod 7, with linear probing, is used to insert the keys 37, 38, 72, 48, 98, 11, 56, into a table indexed from 0 to 6. What will be the location of key 11?** *[nipu bhai mcq 131]*  
+10. **A hash function f defined as f(key) key mod 7, with linear probing, is used to insert the keys 37, 38, 72, 48, 98, 11, 56, into a table indexed from 0 to 6. What will be the location of key 11?** *[nipu bhai mcq 131]*  
    (a) 3  
    (b) 4  
    (c) 5  
    (d) 6
 
-14. **Which among the following is the best technique to handle collision?** *[nipu bhai mcq 131]*  
+11. **Which among the following is the best technique to handle collision?** *[nipu bhai mcq 131]*  
    (a) Quadratic probing  
    (b) Linear probing  
    (c) Double hashing  
    (d) Separate chaining
 
-15. **An advantage of chained hash table over the open addressing scheme is** *[nipu bhai mcq 131]*  
+12. **An advantage of chained hash table over the open addressing scheme is** *[nipu bhai mcq 131]*  
    (a) Worst case complexity of search operation is less  
    (b) Space used is less  
    (c) Deletion easier  
    (d) None of the above
 
-16. **The goal of hashing is to produce a search that takes** *[nipu bhai mcq 131]*  
+13. **The goal of hashing is to produce a search that takes** *[nipu bhai mcq 131]*  
    (a) O(1) time  
    (b) O(n2) time  
    (c) O(log n) time  
    (d) O(n log n) time
 
-17. **What is the hash function used in Double Hashing?** *[nipu bhai mcq 131]*  
+14. **What is the hash function used in Double Hashing?** *[nipu bhai mcq 131]*  
    (a) (h1(k) – i\*h2(k))mod m  
    (b) h1(k) + h2(k)  
    (c) (h1(k) + i\*h2(k))mod m  
    (d) (h1(k) + h2(k))mod m
 
-18. **Which of the following techniques offer better cache performance?** *[nipu bhai mcq 131]*  
+15. **Which of the following techniques offer better cache performance?** *[nipu bhai mcq 131]*  
    (a) Quadratic probing  
    (b) Linear probing  
    (c) Double hashing  
    (d) Rehashing
 
-19. **The average search time of hashing with linear probing will be less if the load factor** *[nipu bhai mcq 166]*  
+16. **The average search time of hashing with linear probing will be less if the load factor** *[nipu bhai mcq 166]*  
    (a) Is far less than one  
    (b) Equals one  
    (c) Is far greater than one  
    (d) None of these
 
-20. **A hash table can store a maximum of 10 records. Currently there are records in locations 1, 3, 4, 7,8,9,10. The probability of a new record going into location 2, with a hash function resolving collisions by linear probing is** *[nipu bhai mcq 166]*  
+17. **A hash table can store a maximum of 10 records. Currently there are records in locations 1, 3, 4, 7,8,9,10. The probability of a new record going into location 2, with a hash function resolving collisions by linear probing is** *[nipu bhai mcq 166]*  
    (a) 0.6  
    (b) 0.1  
    (c) 0.2  
    (d) 0.5
 
-21. **Consider a hashing function that resolves collision by quadratic probing. Assume the address space is indexed from 1 to 8. Which of the following locations will never be probed if a collision occurs at position 4?** *[nipu bhai mcq 166]*  
+18. **Consider a hashing function that resolves collision by quadratic probing. Assume the address space is indexed from 1 to 8. Which of the following locations will never be probed if a collision occurs at position 4?** *[nipu bhai mcq 166]*  
    (a) 4  
    (b) 5  
    (c) 8  
    (d) 2
 
-22. **A hash table has space for 100 records. What is the probability of collision before the table is 10% full?** *[nipu bhai mcq 166]*  
+19. **A hash table has space for 100 records. What is the probability of collision before the table is 10% full?** *[nipu bhai mcq 166]*  
    (a) 0.45  
    (b) 0.5  
    (c) 0.3  
    (d) 0.34 (approximately)
 
-23. **A hash function randomly distributes records one by one in a space that can hold x number of records. The probability that the m$^{th}$ record is the first record to result in collision is** *[nipu bhai mcq 166]*  
+20. **A hash function randomly distributes records one by one in a space that can hold x number of records. The probability that the m$^{th}$ record is the first record to result in collision is** *[nipu bhai mcq 166]*  
    (a) (x – 1) (x – 2)...(x – (m – 2))(m – 1)/X$^{m-1}$  
    (b) (x – 1)(x – 2)...(x – (m – 1))(m – 1)/X$^{m-1}$  
    (c) (x – 1)(x – 2)...(x – (m – 2))(m – 1)/X$^{m}$  
    (d) (x – 1)(x – 2)...(x – (m – 2))(m – 1)/X$^{m}$
 
 ## Graphs & Graph Theory (17)
+
+### Practice Questions (17)
 
 1. **What is the maximum number of edges in a simple graph with 5 vertices?** *[nipu bhai mcq 121]*  
    (a) 5  
@@ -1817,6 +1857,8 @@
 
 ### Core Data Structures & Algorithms Concepts (11)
 
+#### Previous Year Questions (11)
+
 1. **When sorting an array using randomized quicksort (pivot chosen randomly), what are the average-case and worst-case time complexities? [ যখন একটি অ্যারে randomized quicksort ব্যবহার করে sort করা হয় (pivot র‍্যান্ডমভাবে নির্বাচন করা হয়), তখন এর average-case এবং worst-case time complexity কী হবে?]** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 216]]*  
    (a) O(n \\log n), O(n)  
    (b) O(n \\log n), O(n^2)  
@@ -1881,6 +1923,8 @@
 
 ### Off-topic / Misplaced Content (1)
 
+#### Previous Year Questions (1)
+
 1. **Which OS concept allows multiple processes to run simultaneously? [ কোন OS concept একাধিক process একসাথে চলার অনুমতি দেয়?]** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 219]]*  
    (a) Multithreading  
    (b) Multiprocessing  
@@ -1888,6 +1932,8 @@
    (d) Time slicing
 
 ## Priority Queue & Heap (12)
+
+### Previous Year Questions (4)
 
 1. **Which data structure is preferred for Priority Queue?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xviii (ET: DU)]*  
    (a) Heap Tree  
@@ -1907,55 +1953,57 @@
    c) Only at the rear end  
    d) Any position
 
-4. **What is the prototype of a priority queue?** *[nipu bhai mcq 111]*  
-   (a) Time sharing system  
-   (b) Batch processing system  
-   (c) Multitasking  
-   (d) None of these
-
-5. **Binary heap data structure look like** *[nipu bhai mcq 116]*  
-   (a) Tree  
-   (b) Complete binary tree  
-   (c) Graph  
-   (d) None of these
-
-6. **Max-Heap data structure এর সবচেয়ে বড় নম্বরটি কোথায় থাকে?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 118]*  
+4. **Max-Heap data structure এর সবচেয়ে বড় নম্বরটি কোথায় থাকে?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 118]*  
    (a) Leaf  
    (b) Internal node  
    (c) Root  
    (d) Outside
 
-7. **In a heap with n elements with the smallest element at the root, the 7th smallest element can be found in time.** *[nipu bhai mcq 118]*  
+### Practice Questions (8)
+
+1. **What is the prototype of a priority queue?** *[nipu bhai mcq 111]*  
+   (a) Time sharing system  
+   (b) Batch processing system  
+   (c) Multitasking  
+   (d) None of these
+
+2. **Binary heap data structure look like** *[nipu bhai mcq 116]*  
+   (a) Tree  
+   (b) Complete binary tree  
+   (c) Graph  
+   (d) None of these
+
+3. **In a heap with n elements with the smallest element at the root, the 7th smallest element can be found in time.** *[nipu bhai mcq 118]*  
    (a) θ(nlogn)  
    (b) θ(n)  
    (c) θ(logn)  
    (d) θ(1)
 
-8. **Which of the following is not an application of priority queue?** *[nipu bhai mcq 125]*  
+4. **Which of the following is not an application of priority queue?** *[nipu bhai mcq 125]*  
    (a) Huffman codes  
    (b) Interrupt handling in operating system  
    (c) Undo operation in text editors  
    (d) Bayesian spam filter
 
-9. **In a binary max heap containing n numbers, the smallest element can be found in time** *[nipu bhai mcq 128]*  
+5. **In a binary max heap containing n numbers, the smallest element can be found in time** *[nipu bhai mcq 128]*  
    (a) θ(n)  
    (b) θ (log n)  
    (c) θ(log log n)  
    (d) θ (1)
 
-10. **Consider the process of inserting an element into a Max Heap, where the Max Heap is represented by an array. Suppose we perform a binary search on the path from the new leaf to the root to find the position for the newly inserted element, the number of comparisons performed is** *[nipu bhai mcq 128]*  
+6. **Consider the process of inserting an element into a Max Heap, where the Max Heap is represented by an array. Suppose we perform a binary search on the path from the new leaf to the root to find the position for the newly inserted element, the number of comparisons performed is** *[nipu bhai mcq 128]*  
    (a) θ (logn)  
    (b) θ (log₂ log₂n)  
    (c) θ (n)  
    (d) θ (nlog₂n)
 
-11. **A priority queue is implemented as a Max-Heap Initially, it has 5 elements. The level-order traversal of the heap is: 10, 8, 5, 3, 2. Two new elements 1 and 7 are inserted into the heap in that order. The level-order traversal of the heap after the insertion of the elements is:** *[nipu bhai mcq 129]*  
+7. **A priority queue is implemented as a Max-Heap Initially, it has 5 elements. The level-order traversal of the heap is: 10, 8, 5, 3, 2. Two new elements 1 and 7 are inserted into the heap in that order. The level-order traversal of the heap after the insertion of the elements is:** *[nipu bhai mcq 129]*  
    (a) 10, 8, 7, 3, 2, 1, 5  
    (b) 10, 8, 7, 2, 3, 1, 5  
    (c) 10, 8, 7, 1, 2, 3, 5  
    (d) 10, 8, 7, 5, 3, 2, 1
 
-12. **Consider the following array of elements (89, 19, 50, 17, 12, 15, 2, 5, 7, 11, 6, 9, 100). The minimum number of interchanges needed to convert it into a max-heap is** *[nipu bhai mcq 129]*  
+8. **Consider the following array of elements (89, 19, 50, 17, 12, 15, 2, 5, 7, 11, 6, 9, 100). The minimum number of interchanges needed to convert it into a max-heap is** *[nipu bhai mcq 129]*  
    (a) 4  
    (b) 5  
    (c) 2  

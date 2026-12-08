@@ -3,17 +3,36 @@
 
 - [Sorting Algorithms (58)](#sorting-algorithms-58)
   - [Sorting Algorithms (57)](#sorting-algorithms-57)
+    - [Previous Year Questions (22)](#previous-year-questions-22)
+    - [Practice Questions (35)](#practice-questions-35)
   - [Off-topic / Misplaced (Data Compression) (1)](#off-topic--misplaced-data-compression-1)
+    - [Previous Year Questions (1)](#previous-year-questions-1)
 - [Graph Algorithms (50)](#graph-algorithms-50)
+  - [Previous Year Questions (17)](#previous-year-questions-17)
+  - [Practice Questions (33)](#practice-questions-33)
 - [Algorithm Design Paradigms (34)](#algorithm-design-paradigms-34)
   - [Algorithm Design Paradigms (23)](#algorithm-design-paradigms-23)
+    - [Previous Year Questions (5)](#previous-year-questions-5)
+    - [Practice Questions (18)](#practice-questions-18)
   - [Algorithm Fundamentals & Definition (11)](#algorithm-fundamentals--definition-11)
+    - [Previous Year Questions (4)](#previous-year-questions-4)
+    - [Practice Questions (7)](#practice-questions-7)
 - [Complexity & Analysis (31)](#complexity--analysis-31)
+  - [Previous Year Questions (5)](#previous-year-questions-5-1)
+  - [Practice Questions (26)](#practice-questions-26)
 - [Searching Algorithms (29)](#searching-algorithms-29)
+  - [Previous Year Questions (21)](#previous-year-questions-21)
+  - [Practice Questions (8)](#practice-questions-8)
 - [Dynamic Programming & Greedy (26)](#dynamic-programming--greedy-26)
+  - [Previous Year Questions (7)](#previous-year-questions-7)
+  - [Practice Questions (19)](#practice-questions-19)
 - [NP-Completeness & Computability (4)](#np-completeness--computability-4)
+  - [Previous Year Questions (1)](#previous-year-questions-1-1)
+  - [Practice Questions (3)](#practice-questions-3)
 - [String Matching & Computational Geometry (4)](#string-matching--computational-geometry-4)
+  - [Practice Questions (4)](#practice-questions-4)
 - [Parallel Algorithms & Speedup (3)](#parallel-algorithms--speedup-3)
+  - [Practice Questions (3)](#practice-questions-3-1)
 
 <!-- TOC END -->
 
@@ -22,6 +41,8 @@
 ## Sorting Algorithms (58)
 
 ### Sorting Algorithms (57)
+
+#### Previous Year Questions (22)
 
 1. **Which of the following sorting algorithms can be used to sort a random linked list with minimum time complexity?** *[Combined Bank Officer (IT) 04.10.2024 compact it 15 (ET: BIBM)], [Combined Bank Assistant Programmer 09.02.2024 compact it 20 (ET: BIBM)], [Combined Bank Officer (IT) 2024 nipu bhai mcq 123]*  
    (a) Insertion sort  
@@ -137,151 +158,153 @@
    C) Heap sort  
    D) None
 
-20. **The binary tree sort implemented using a self–balancing binary search tree takes ____ time is worst case.** *[nipu bhai mcq 132]*  
-   (a) O(nlogn)  
-   (b) O(n)  
-   (c) O(n²)  
-   (d) O(logn)
-
-21. **Sorting is useful for** *[nipu bhai mcq 151]*  
-   (a) Report generation  
-   (b) Minimizing the storage needed and responding to queries easily  
-   (c) Making searching easier and efficient  
-   (d) Both a and c
-
-22. **When sorting an array using randomized quicksort (pivot chosen randomly), what are its average-case and worst-case time complexities?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 154]*  
+20. **When sorting an array using randomized quicksort (pivot chosen randomly), what are its average-case and worst-case time complexities?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 154]*  
    (a) O(n log n), O(n)  
    (b) O(n log n), O(n²)  
    (c) O(n log n), O(n³)  
    (d) O(nlogn), O(2n)
 
-23. **Which of the following correctly describes the Bubble Sort algorithm?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 154]*  
+21. **Which of the following correctly describes the Bubble Sort algorithm?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 154]*  
    (a) It repeatedly selects the smallest element and swaps it with the first unsorted element.  
    (b) It divides the list into halves recursively and merges sorted halves  
    (c) It repeatedly compares adjacent elements and swaps them if out of order.  
    (d) It inserts each element into its correct position in the sorted part of the array.
 
-24. **How many swaps are required in bubble sort when N elements are sorted in reverse order?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 154]*  
+22. **How many swaps are required in bubble sort when N elements are sorted in reverse order?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 154]*  
    (a) N(N-1)/2  
    (b) N²/2  
    (c) N(N-1)  
    (d) N
 
-25. **Which of the following sorting algorithms is the fastest for sorting small arrays?** *[nipu bhai mcq 154]*  
+#### Practice Questions (35)
+
+1. **The binary tree sort implemented using a self–balancing binary search tree takes ____ time is worst case.** *[nipu bhai mcq 132]*  
+   (a) O(nlogn)  
+   (b) O(n)  
+   (c) O(n²)  
+   (d) O(logn)
+
+2. **Sorting is useful for** *[nipu bhai mcq 151]*  
+   (a) Report generation  
+   (b) Minimizing the storage needed and responding to queries easily  
+   (c) Making searching easier and efficient  
+   (d) Both a and c
+
+3. **Which of the following sorting algorithms is the fastest for sorting small arrays?** *[nipu bhai mcq 154]*  
    (a) Quick sort  
    (b) Shell sort  
    (c) Insertion sort  
    (d) Heap sort
 
-26. **Which of the following sorting algorithm does not use recursion?** *[nipu bhai mcq 154]*  
+4. **Which of the following sorting algorithm does not use recursion?** *[nipu bhai mcq 154]*  
    (a) bottom up merge sort  
    (b) merge sort  
    (c) heap sort  
    (d) quick sort
 
-27. **Which of the following sorting algorithms is the fastest?** *[nipu bhai mcq 154]*  
+5. **Which of the following sorting algorithms is the fastest?** *[nipu bhai mcq 154]*  
    (a) Merge sort  
    (b) Shell sort  
    (c) Insertion sort  
    (d) Quick sort
 
-28. **For merging two sorted lists of sizes m and n into a sorted list of size m+ n. Find out the time complexity of this merging process.** *[nipu bhai mcq 155]*  
+6. **For merging two sorted lists of sizes m and n into a sorted list of size m+ n. Find out the time complexity of this merging process.** *[nipu bhai mcq 155]*  
    (a) O(m)  
    (b) O(n)  
    (c) O(m + n)  
    (d) O(log(m) + log(n))
 
-29. **A machine needs a minimum of 100 sec to sort 1000 names by quick sort. The minimum time needed to sort 100 names will be approximately** *[nipu bhai mcq 155], [nipu bhai mcq 170]*  
+7. **A machine needs a minimum of 100 sec to sort 1000 names by quick sort. The minimum time needed to sort 100 names will be approximately** *[nipu bhai mcq 155], [nipu bhai mcq 170]*  
    (a) 50.2 sec  
    (b) 6.7 sec  
    (c) 72.7 sec  
    (d) 11.2 sec
 
-30. **A machine took 200 sec to sort 200 names, using bubble sort. In 800 sec, it can approximately sort.** *[nipu bhai mcq 155]*  
+8. **A machine took 200 sec to sort 200 names, using bubble sort. In 800 sec, it can approximately sort.** *[nipu bhai mcq 155]*  
    (a) 400 names  
    (b) 800 names  
    (c) 750 names  
    (d) 900 names
 
-31. **Which sort will operate in quadratic time relative to the number of elements in the array (on the average)?** *[nipu bhai mcq 155]*  
+9. **Which sort will operate in quadratic time relative to the number of elements in the array (on the average)?** *[nipu bhai mcq 155]*  
    (a) Quick sort  
    (b) Bubble sort  
    (c) Heap sort  
    (d) Merge sort
 
-32. **If one uses straight two-way merge sort algorithm to sort the following elements in ascending order: 20, 47, 15,8,9,4, 40, 30, 12, 17 Then the order of these elements after the 2nd pass of the algorithm is** *[nipu bhai mcq 156]*  
+10. **If one uses straight two-way merge sort algorithm to sort the following elements in ascending order: 20, 47, 15,8,9,4, 40, 30, 12, 17 Then the order of these elements after the 2nd pass of the algorithm is** *[nipu bhai mcq 156]*  
    (a) 8, 9, 15, 20, 47, 4, 12, 17, 30, 40  
    (b) 8, 15, 20, 47, 4, 9, 30, 40, 12, 17  
    (c) 15, 20, 47, 4, 8, 9, 12, 30, 40, 17  
    (d) 4, 8, 9, 15, 20, 47, 12, 17, 30, 40
 
-33. **The way a card game player arranges his cards as he picks them up one by one, is an example of** *[nipu bhai mcq 156]*  
+11. **The way a card game player arranges his cards as he picks them up one by one, is an example of** *[nipu bhai mcq 156]*  
    (a) Bubble sort  
    (b) Selection sort  
    (c) Insertion sort  
    (d) Merge sort
 
-34. **You want to check whether a given set of items is sorted. Which of the following sorting methods will be the most efficient if it is already is sorted order?** *[nipu bhai mcq 156]*  
+12. **You want to check whether a given set of items is sorted. Which of the following sorting methods will be the most efficient if it is already is sorted order?** *[nipu bhai mcq 156]*  
    (a) Bubble sort  
    (b) Selection sort  
    (c) Insertion sort  
    (d) Merge sort
 
-35. **Which of the following sorting methods will be the best if number of swapping done, is the only measure of efficiency?** *[nipu bhai mcq 156]*  
+13. **Which of the following sorting methods will be the best if number of swapping done, is the only measure of efficiency?** *[nipu bhai mcq 156]*  
    (a) Bubble sort  
    (b) Selection sort  
    (c) Insertion sort  
    (d) Quick sort
 
-36. **You are asked to sort 15 randomly generated numbers. You should prefer** *[nipu bhai mcq 156]*  
+14. **You are asked to sort 15 randomly generated numbers. You should prefer** *[nipu bhai mcq 156]*  
    (a) Bubble sort  
    (b) Selection sort  
    (c) Insertion sort  
    (d) Heap sort
 
-37. **As part of the maintenance work, you are entrusted with the work of rearranging the library books in a shelf in proper order, at the end of each day. The ideal choice will be** *[nipu bhai mcq 156]*  
+15. **As part of the maintenance work, you are entrusted with the work of rearranging the library books in a shelf in proper order, at the end of each day. The ideal choice will be** *[nipu bhai mcq 156]*  
    (a) Bubble sort  
    (b) Insertion sort  
    (c) Selection sort  
    (d) Heap sort
 
-38. **Which of the following algorithms exhibits the unnatural behaviour that, minimum number of comparisons are needed if the list to be sorted is in the reverse order and maximum number of comparisons are needed if they are already in sorted order?** *[nipu bhai mcq 156]*  
+16. **Which of the following algorithms exhibits the unnatural behaviour that, minimum number of comparisons are needed if the list to be sorted is in the reverse order and maximum number of comparisons are needed if they are already in sorted order?** *[nipu bhai mcq 156]*  
    (a) Heap sort  
    (b) Radix sort  
    (c) Binary insertion sort  
    (d) There can't be any such sorting method
 
-39. **Which of the following algorithm design technique is used in the quick sort algorithm?** *[nipu bhai mcq 156]*  
+17. **Which of the following algorithm design technique is used in the quick sort algorithm?** *[nipu bhai mcq 156]*  
    (a) Dynamic programming  
    (b) Backtracking  
    (c) Divide and conquer  
    (d) Greedy method
 
-40. **Which of the following also called "diminishing increment sort"?** *[nipu bhai mcq 157]*  
+18. **Which of the following also called "diminishing increment sort"?** *[nipu bhai mcq 157]*  
    (a) Quick sort  
    (b) Heap sort  
    (c) Merge sort  
    (d) Shell sort
 
-41. **Which of the following is useful in increment quick sort?** *[nipu bhai mcq 157]*  
+19. **Which of the following is useful in increment quick sort?** *[nipu bhai mcq 157]*  
    (a) Stack  
    (b) Set  
    (c) List  
    (d) Queue
 
-42. **Following algorithm (s) can be used to sort n integers in the range [1... n³] in O(n) time?** *[nipu bhai mcq 157]*  
+20. **Following algorithm (s) can be used to sort n integers in the range [1... n³] in O(n) time?** *[nipu bhai mcq 157]*  
    (a) Heap sort  
    (b) Quick sort  
    (c) Merge sort  
    (d) Radix sort
 
-43. **For merging two sorted lists of sizes m and n into a sorted list of size m + n, we required comparisons of** *[nipu bhai mcq 157]*  
+21. **For merging two sorted lists of sizes m and n into a sorted list of size m + n, we required comparisons of** *[nipu bhai mcq 157]*  
    (a) O(m)  
    (b) O(n)  
    (c) O(m+ n)  
    (d) O(log m + log n)
 
-44. **Quicksort is run on two inputs shown below to sort in ascending order:** *[nipu bhai mcq 158]*  
+22. **Quicksort is run on two inputs shown below to sort in ascending order:** *[nipu bhai mcq 158]*  
    (i) 1, 2, 3... n
 
    (ii) n, n – 1, n – 2, n,
@@ -293,85 +316,87 @@
    (c) C₁= C₂  
    (d) We cannot say anything for arbitrary n
 
-45. **A sorting technique is called stable if** *[nipu bhai mcq 158]*  
+23. **A sorting technique is called stable if** *[nipu bhai mcq 158]*  
    (a) It takes O(nlogn) time  
    (b) It maintains the relative order of occurrence of non-distinct elements  
    (c) It uses divide and conquer paradigm  
    (d) It takes O(n) space
 
-46. **If one uses straight two-way merge sort algorithm to sort the following elements ascending order: 20, 47, 15, 8, 9, 4, 40, 30, 12, 17 Then the order of these elements after sect pass of the algorithm is** *[nipu bhai mcq 158]*  
+24. **If one uses straight two-way merge sort algorithm to sort the following elements ascending order: 20, 47, 15, 8, 9, 4, 40, 30, 12, 17 Then the order of these elements after sect pass of the algorithm is** *[nipu bhai mcq 158]*  
    (a) 8, 9, 15, 20, 47, 4, 12, 17, 30, 40  
    (b) 8, 15, 20, 47, 4, 9, 30, 40, 12, 17  
    (c) 15, 20, 47, 4, 8, 9, 12, 30, 40, 17  
    (d) 4, 8, 9, 15, 20, 47, 12, 17, 30, 40
 
-47. **The number of swap's needed to sort numbers 8,22,7,9,31, 5, 13 in ascending order using bubble sort is** *[nipu bhai mcq 158]*  
+25. **The number of swap's needed to sort numbers 8,22,7,9,31, 5, 13 in ascending order using bubble sort is** *[nipu bhai mcq 158]*  
    (a) 11  
    (b) 12  
    (c) 13  
    (d) 10
 
-48. **Given two sorted list of size 'm' and 'n' respective. The number of comparisons needed in the worst case by the merge sort algorithm will be** *[nipu bhai mcq 158]*  
+26. **Given two sorted list of size 'm' and 'n' respective. The number of comparisons needed in the worst case by the merge sort algorithm will be** *[nipu bhai mcq 158]*  
    (a) m × n  
    (b) maximum of m, n  
    (c) minimum of m, n  
    (d) m + n – 1
 
-49. **Quick Sort relies on which key element to partition an array into smaller and larger subsets?** *[nipu bhai mcq 159]*  
+27. **Quick Sort relies on which key element to partition an array into smaller and larger subsets?** *[nipu bhai mcq 159]*  
    (a) Median  
    (b) Midpoint  
    (c) Pivot  
    (d) Minimum element
 
-50. **one uses straight two-way merge sort algorithm to sort the following elements in ascending order: 20, 47, 15, 8, 9, 4, 40, 30, 12, 17 Then the order of these elements after second pass of the algorithm is** *[nipu bhai mcq 171]*  
+28. **one uses straight two-way merge sort algorithm to sort the following elements in ascending order: 20, 47, 15, 8, 9, 4, 40, 30, 12, 17 Then the order of these elements after second pass of the algorithm is** *[nipu bhai mcq 171]*  
    (a) 8, 9, 15, 20, 47, 4, 12, 17, 30, 40  
    (b) 8, 15, 20, 47, 4, 9, 30, 40, 12, 17  
    (c) 15, 20, 47, 4, 8, 9, 12, 30, 40, 17  
    (d) 4, 8, 9, 15, 20, 47, 12, 17, 30, 40
 
-51. **Consider the following sorting algorithms: 1. Quicksort, 2. Heapsort, 3. Mergesort Which of them perform in least time in the worst case?** *[nipu bhai mcq 171]*  
+29. **Consider the following sorting algorithms: 1. Quicksort, 2. Heapsort, 3. Mergesort Which of them perform in least time in the worst case?** *[nipu bhai mcq 171]*  
    (a) 1 and 2 only  
    (b) 2 and 3 only  
    (c) 3 only  
    (d) 1, 2 and 3
 
-52. **What is the advantage of counting sort over quick sort?** *[nipu bhai mcq 174]*  
+30. **What is the advantage of counting sort over quick sort?** *[nipu bhai mcq 174]*  
    (a) counting sort has lesser time complexity when range is comparable to number of input elements  
    (b) counting sort has lesser space complexity  
    (c) counting sort is not a comparison based sorting technique  
    (d) it has no advantage
 
-53. **Which of the following sorting algorithms is closely related to shell sort?** *[nipu bhai mcq 174]*  
+31. **Which of the following sorting algorithms is closely related to shell sort?** *[nipu bhai mcq 174]*  
    (a) Selection sort  
    (b) Merge sort  
    (c) Insertion sort  
    (d) Bucket sort
 
-54. **Which of the following is not true about comparison-based sorting algorithms?** *[nipu bhai mcq 174]*  
+32. **Which of the following is not true about comparison-based sorting algorithms?** *[nipu bhai mcq 174]*  
    (a) The minimum possible time complexity of a comparison-based sorting algorithm is O(n(log(n)) for a random input array  
    (b) Any comparison based sorting algorithm can be made stable by using position as a criteria when two elements are compared  
    (c) Counting Sort is not a comparison based sorting algorithm  
    (d) Heap Sort is not a comparison based sorting algorithm.
 
-55. **The worst-case time complexity of Quick Sort occurs when:** *[nipu bhai mcq 175]*  
+33. **The worst-case time complexity of Quick Sort occurs when:** *[nipu bhai mcq 175]*  
    (a) The pivot is always the middle element  
    (b) The pivot divides the array into two equal parts  
    (c) The pivot is always the smallest or largest element  
    (d) The array is already sorted
 
-56. **Who invented the shell sort algorithm?** *[nipu bhai mcq 178]*  
+34. **Who invented the shell sort algorithm?** *[nipu bhai mcq 178]*  
    (a) John Von Neumann  
    (b) Donald Shell  
    (c) Tony Hoare  
    (d) Alan Shell
 
-57. **Shell sort algorithm is an example of?** *[nipu bhai mcq 178]*  
+35. **Shell sort algorithm is an example of?** *[nipu bhai mcq 178]*  
    (a) External sorting  
    (b) Internal sorting  
    (c) In-place sorting  
    (d) Bottom-up sorting
 
 ### Off-topic / Misplaced (Data Compression) (1)
+
+#### Previous Year Questions (1)
 
 1. **Which of the following techniques is popular for Data Compression?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 156 (ET: DU)]*  
    a) Alpha-Beta pruning  
@@ -380,6 +405,8 @@
    d) Red Black Tree
 
 ## Graph Algorithms (50)
+
+### Previous Year Questions (17)
 
 1. **What is the maximum number of possible nonzero values in an adjacency matrix of a simple graph with n vertices?** *[NPCBL Executive Trainee (Software) 2023 compact it 38 (ET: N/A)]*  
    (a) n(n-1)/2  
@@ -476,55 +503,75 @@
    C) Greedy search  
    D) Backtracking
 
-15. **Which traversal method uses a queue?** *[nipu bhai mcq 122]*  
+15. **To implement Dijkstra's shortest path algorithm on unweighted graph is so that it runs in linear time, the data structure to be used is-** *[Combined 6 Bank Assistant Programmer 2021 nipu bhai mcq 163]*  
+   (a) Queue  
+   (b) Stack  
+   (c) Heap  
+   (d) B-Tree
+
+16. **Suppose you have compiled undirected graph with 4 nodes. What is the maximum number of Minimum Spanning Tree (MST) you can form?** *[Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 163]*  
+   (a) 4  
+   (b) 8  
+   (c) 16  
+   (d) 1
+
+17. **In which of the following graphs can we apply topological sort?** *[BPSC Assistant Maintenance Engineer 2022 nipu bhai mcq 173]*  
+   (a) Undirected Cyclic graph  
+   (b) Directed Cyclic graph  
+   (c) Undirected Acyclic graph  
+   (d) Directed Aylic graph
+
+### Practice Questions (33)
+
+1. **Which traversal method uses a queue?** *[nipu bhai mcq 122]*  
    (a) DFS  
    (b) BFS  
    (c) Dijkstra  
    (d) Prim
 
-16. **In a depth-first traversal of a graph G with n vertices, k edges are marked as tree edges. The number of connected components in G is** *[nipu bhai mcq 129]*  
+2. **In a depth-first traversal of a graph G with n vertices, k edges are marked as tree edges. The number of connected components in G is** *[nipu bhai mcq 129]*  
    (a) k  
    (b) k + 1  
    (c) n – k – 1  
    (d) n – k
 
-17. **Which traversal method is used in Topological Sorting?** *[nipu bhai mcq 129]*  
+3. **Which traversal method is used in Topological Sorting?** *[nipu bhai mcq 129]*  
    (a) BFS  
    (b) DFS  
    (c) Inorder  
    (d) Level-order
 
-18. **What is the largest integer m such that every simple connected graph with n vertices and n edges contains at least m different spanning trees?** *[nipu bhai mcq 129]*  
+4. **What is the largest integer m such that every simple connected graph with n vertices and n edges contains at least m different spanning trees?** *[nipu bhai mcq 129]*  
    (a) 1  
    (b) 2  
    (c) 3  
    (d) n
 
-19. **The most efficient algorithm for finding the number of connected components in an undirected graph on n vertices and medges has time complexity.** *[nipu bhai mcq 129]*  
+5. **The most efficient algorithm for finding the number of connected components in an undirected graph on n vertices and medges has time complexity.** *[nipu bhai mcq 129]*  
    (a) Θ(n)  
    (b) Θ(m)  
    (c) Θ(m + n)  
    (d) Θ(mn)
 
-20. **Let G of be a graph with n vertices and medges. What is the tightest upper bound on the running time of Depth First Search on G, when G is represented as an adjacency matrix?** *[nipu bhai mcq 130]*  
+6. **Let G of be a graph with n vertices and medges. What is the tightest upper bound on the running time of Depth First Search on G, when G is represented as an adjacency matrix?** *[nipu bhai mcq 130]*  
    (a) Θ(n)  
    (b) Θ(n + m)  
    (c) Θ(n²)  
    (d) Θ(m²)
 
-21. **Which one of the following statements is false?** *[nipu bhai mcq 157]*  
+7. **Which one of the following statements is false?** *[nipu bhai mcq 157]*  
    (a) Optimal binary search tree construction can be performed efficiently using dynamic programming.  
    (b) Breadth-first search cannot be used to find connected components of a graph.  
    (c) Given the prefix and postfix walks over a binary tree, the binary tree cannot be uniquely constructed.  
    (d) Depth-first search can be used to find connected components of a graph.
 
-22. **Which of the following algorithms solves the all pair shortest path problem?** *[nipu bhai mcq 161]*  
+8. **Which of the following algorithms solves the all pair shortest path problem?** *[nipu bhai mcq 161]*  
    (a) Dijkstra's algorithm  
    (b) Floyd's algorithm  
    (c) Prim's algorithm  
    (d) Warshall's algorithm
 
-23. **Consider the graph in figure:** *[nipu bhai mcq 161]*  
+9. **Consider the graph in figure:** *[nipu bhai mcq 161]*  
    Which of the following is a valid topological sorting?
 
    (a) ABCD  
@@ -532,19 +579,19 @@
    (c) BADC  
    (d) ABDC
 
-24. **Kruskal's algorithm for finding a minimum spanning tree of a weighted graph G with vertices and m edges has the time complexity of** *[nipu bhai mcq 161]*  
+10. **Kruskal's algorithm for finding a minimum spanning tree of a weighted graph G with vertices and m edges has the time complexity of** *[nipu bhai mcq 161]*  
    (a) O(n²)  
    (b) O(mn)  
    (c) O(m+ n)  
    (d) O(mlogn)
 
-25. **Let G be an undirected connected graph with distinct edge weights. Let e_max be the edge with maximum weight and e_min the edge with minimum weight. Which of the following statements is false?** *[nipu bhai mcq 162]*  
+11. **Let G be an undirected connected graph with distinct edge weights. Let e_max be the edge with maximum weight and e_min the edge with minimum weight. Which of the following statements is false?** *[nipu bhai mcq 162]*  
    (a) Every minimum spanning tree of G must contain e_min  
    (b) If e_max is in a minimum spanning tree, then its removal must disconnect G  
    (c) No minimum spanning tree contains e_max  
    (d) G has a unique minimum spanning tree
 
-26. **Consider the undirected graph below:** *[nipu bhai mcq 162]*  
+12. **Consider the undirected graph below:** *[nipu bhai mcq 162]*  
    Using Prim's algorithm to construct a minimum spanning tree starting with node A, which one of the following sequences of edges represents a possible order in which the edges would be added to construct the minimum spanning tree?
 
    (a) (E,G), (C,F), (F,G), (A,D), (A,B), (A,C)  
@@ -552,7 +599,7 @@
    (c) (A,B), (A,D), (D,F), (F,G), (G,E), (F,C)  
    (d) (A,D), (A,B), (D,F), (F,C), (F,G), (G,E)
 
-27. **In the following table, the left column contains the names of standard graph algorithms and the right column contains the time complexities of the algorithms. Match each algorithm with its time complexity.** *[nipu bhai mcq 162]*  
+13. **In the following table, the left column contains the names of standard graph algorithms and the right column contains the time complexities of the algorithms. Match each algorithm with its time complexity.** *[nipu bhai mcq 162]*  
    List-I
 
    1. Bellman-Ford algorithm
@@ -578,139 +625,121 @@
    (c) 1-C, 2-D, 3-A, 4-B  
    (d) 1-B, 2-A, 3-C, 4-D
 
-28. **To implement Dijkstra's shortest path algorithm on unweighted graph is so that it runs in linear time, the data structure to be used is-** *[Combined 6 Bank Assistant Programmer 2021 nipu bhai mcq 163]*  
-   (a) Queue  
-   (b) Stack  
-   (c) Heap  
-   (d) B-Tree
-
-29. **Suppose you have compiled undirected graph with 4 nodes. What is the maximum number of Minimum Spanning Tree (MST) you can form?** *[Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 163]*  
-   (a) 4  
-   (b) 8  
-   (c) 16  
-   (d) 1
-
-30. **Let G(V, E) an undirected graph with positive edge weights. Dijkstra's single source-shortest path algorithm can be implemented using the binary heap data structure with time complexity?** *[nipu bhai mcq 163]*  
+14. **Let G(V, E) an undirected graph with positive edge weights. Dijkstra's single source-shortest path algorithm can be implemented using the binary heap data structure with time complexity?** *[nipu bhai mcq 163]*  
    (a) O(|V|²)  
    (b) O(|E|+|V|log |V|)  
    (c) O(|V|log|V|)  
    (d) O(|E| + |V| ) log |V|)
 
-31. **Consider a weighted complete graph G on the vertex set {v₁, v₂, ... vₙ} such that the weight of the edge (vᵢ, vⱼ) is 2|ᵢ – ⱼ|. The weight of a minimum spanning tree of G is** *[nipu bhai mcq 163]*  
+15. **Consider a weighted complete graph G on the vertex set {v₁, v₂, ... vₙ} such that the weight of the edge (vᵢ, vⱼ) is 2|ᵢ – ⱼ|. The weight of a minimum spanning tree of G is** *[nipu bhai mcq 163]*  
    (a) n – 1  
    (b) 2n – 2  
    (c) $\binom{n}{2}$  
    (d) n²
 
-32. **Which one of the following statements is false?** *[nipu bhai mcq 168]*  
+16. **Which one of the following statements is false?** *[nipu bhai mcq 168]*  
    (a) Optimal binary search tree construction can be performed efficiently using dynamic programming.  
    (b) Breadth-first search cannot be used to find connected components of a graph  
    (c) Given the prefix and postfix walks of a binary tree. the binary tree cannot be uniquely reconstructed.  
    (d) Depth-first search can be used to find the connected components of a graph.
 
-33. **The number of spanning trees for a complete graph with seven vertices is** *[nipu bhai mcq 170]*  
+17. **The number of spanning trees for a complete graph with seven vertices is** *[nipu bhai mcq 170]*  
    (a) 2$^5$  
    (b) 7$^5$  
    (c) 3$^5$  
    (d) 2$^2$×5
 
-34. **In which of the following graphs can we apply topological sort?** *[BPSC Assistant Maintenance Engineer 2022 nipu bhai mcq 173]*  
-   (a) Undirected Cyclic graph  
-   (b) Directed Cyclic graph  
-   (c) Undirected Acyclic graph  
-   (d) Directed Aylic graph
-
-35. **What type of graph edges does Dijkstra's Algorithm not handle correctly?** *[nipu bhai mcq 174]*  
+18. **What type of graph edges does Dijkstra's Algorithm not handle correctly?** *[nipu bhai mcq 174]*  
    (a) Parallel edges  
    (b) Negative weights  
    (c) Zero-weight edges  
    (d) All of the above
 
-36. **The data structure primarily used to implement Dijkstra's Algorithm is ____.** *[nipu bhai mcq 176]*  
+19. **The data structure primarily used to implement Dijkstra's Algorithm is ____.** *[nipu bhai mcq 176]*  
    (a) Stack  
    (b) ArrayList  
    (c) Priority Queue  
    (d) Linked List
 
-37. **The best-case time complexity of Dijkstra's Algorithm is ____.** *[nipu bhai mcq 176]*  
+20. **The best-case time complexity of Dijkstra's Algorithm is ____.** *[nipu bhai mcq 176]*  
    (a) O(V^2)  
    (b) O(E + V)  
    (c) O(V + E log V)  
    (d) O(E log V)
 
-38. **One of the best applications of Dijkstra's Algorithm is____.** *[nipu bhai mcq 176]*  
+21. **One of the best applications of Dijkstra's Algorithm is____.** *[nipu bhai mcq 176]*  
    (a) Google Maps  
    (b) Predicting weather patterns  
    (c) Sorting a list of numbers  
    (d) None of the above
 
-39. **What is the primary goal of Kruskal's Algorithm?** *[nipu bhai mcq 176]*  
+22. **What is the primary goal of Kruskal's Algorithm?** *[nipu bhai mcq 176]*  
    (a) To find the shortest path between two vertices  
    (b) To find the minimum spanning tree for a connected weighted graph  
    (c) To sort all edges of a graph in descending order  
    (d) To traverse a graph using a depth-first search
 
-40. **Kruskal algorithm is considered a ____.** *[nipu bhai mcq 177]*  
+23. **Kruskal algorithm is considered a ____.** *[nipu bhai mcq 177]*  
    (a) Greedy algorithm  
    (b) Brute force approach  
    (c) Two-pointer approach  
    (d) None of the above
 
-41. **What happens if adding an edge creates a cycle in the spanning tree?** *[nipu bhai mcq 177]*  
+24. **What happens if adding an edge creates a cycle in the spanning tree?** *[nipu bhai mcq 177]*  
    (a) The edge is added to the spanning tree  
    (b) The algorithm restarts  
    (c) The edge is discarded  
    (d) The edge's weight is increased
 
-42. **In BFS, what condition indicates the presence of a cycle in an undirected graph?** *[nipu bhai mcq 177]*  
+25. **In BFS, what condition indicates the presence of a cycle in an undirected graph?** *[nipu bhai mcq 177]*  
    (a) If a node is visited twice during traversal.  
    (b) If the graph is connected.  
    (c) If the graph has more edges than vertices.  
    (d) If a node has no adjacent nodes.
 
-43. **Fill in the blank: BFS is particularly useful for finding the ____ in an unweighted graph.** *[nipu bhai mcq 177]*  
+26. **Fill in the blank: BFS is particularly useful for finding the ____ in an unweighted graph.** *[nipu bhai mcq 177]*  
    (a) Shortest path  
    (b) Longest path  
    (c) Minimal spanning tree  
    (d) Maximum flow
 
-44. **Which of the following is NOT an application of Breadth-First Search (BFS)?** *[nipu bhai mcq 177]*  
+27. **Which of the following is NOT an application of Breadth-First Search (BFS)?** *[nipu bhai mcq 177]*  
    (a) Shortest path finding in an unweighted graph  
    (b) Topological sorting in a directed acyclic graph  
    (c) Level order traversal of a binary tree  
    (d) Finding the minimum spanning tree
 
-45. **What is the primary purpose of the Floyd-Warshall algorithm?** *[nipu bhai mcq 177]*  
+28. **What is the primary purpose of the Floyd-Warshall algorithm?** *[nipu bhai mcq 177]*  
    (a) To find the shortest path from a single source to all other nodes  
    (b) To find the shortest path from a single source to a single destination  
    (c) To find the shortest paths between all pairs of nodes  
    (d) To find the longest paths between all pairs of nodes
 
-46. **Which algorithm is commonly used for finding the shortest path in a graph with negative edge weights?** *[nipu bhai mcq 177]*  
+29. **Which algorithm is commonly used for finding the shortest path in a graph with negative edge weights?** *[nipu bhai mcq 177]*  
    (a) Dijkstra's Algorithm  
    (b) Bellman-Ford Algorithm  
    (c) Kruskal's Algorithm  
    (d) Prim's Algorithm
 
-47. **Prim's algorithm starts with an arbitrary vertex and grows the MST by adding the ____ edge that connects a vertex in the MST to a vertex outside the MST.** *[nipu bhai mcq 177]*  
+30. **Prim's algorithm starts with an arbitrary vertex and grows the MST by adding the ____ edge that connects a vertex in the MST to a vertex outside the MST.** *[nipu bhai mcq 177]*  
    (a) Longest  
    (b) Shortest  
    (c) Heaviest  
    (d) Lightest
 
-48. **What is the time complexity of Kruskal's algorithm?** *[nipu bhai mcq 178]*  
+31. **What is the time complexity of Kruskal's algorithm?** *[nipu bhai mcq 178]*  
    (a) O(log V)  
    (b) O(E log V)  
    (c) O(E$^2$)  
    (d) O(V log E)
 
-49. **How many times the for loop in the Bellman Ford Algorithm gets executed?** *[nipu bhai mcq 179]*  
+32. **How many times the for loop in the Bellman Ford Algorithm gets executed?** *[nipu bhai mcq 179]*  
    (a) V times  
    (b) V-1  
    (c) E  
    (d) E-1
 
-50. **Prim's algorithm is also known as ______** *[nipu bhai mcq 179]*  
+33. **Prim's algorithm is also known as ______** *[nipu bhai mcq 179]*  
    (a) Dijkstra–Scholten algorithm  
    (b) Borůvka's algorithm  
    (c) Floyd–Warshall algorithm  
@@ -719,6 +748,8 @@
 ## Algorithm Design Paradigms (34)
 
 ### Algorithm Design Paradigms (23)
+
+#### Previous Year Questions (5)
 
 1. **Which of the following belongs to the algorithm paradigm?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 26 (ET: BIBM)]*  
    (a) Minimum & Maximum problem  
@@ -750,25 +781,27 @@
    c. Quick sort  
    d. Both a & c
 
-6. **An algorithm in which we divide the problem into subproblems and then we combine the subsolutions to form a solution to is known as ____________** *[nipu bhai mcq 142]*  
+#### Practice Questions (18)
+
+1. **An algorithm in which we divide the problem into subproblems and then we combine the subsolutions to form a solution to is known as ____________** *[nipu bhai mcq 142]*  
    (a) Brute Force  
    (b) Divide and Conquer  
    (c) Greedy Algorithm  
    (d) None of the mentioned
 
-7. **An algorithm which tries all the possibilities until a satisfactory result is found and is generally time consuming ________** *[nipu bhai mcq 143]*  
+2. **An algorithm which tries all the possibilities until a satisfactory result is found and is generally time consuming ________** *[nipu bhai mcq 143]*  
    (a) Brute Force  
    (b) Divide and Conquer  
    (c) Dynamic programming algorithms  
    (d) None of the mentioned
 
-8. **For a recursive algorithm ________** *[nipu bhai mcq 143]*  
+3. **For a recursive algorithm ________** *[nipu bhai mcq 143]*  
    (a) a base case is necessary and is solved without recursion.  
    (b) a base case is not necessary  
    (c) doesnot solve a base case directly  
    (d) none of the mentioned
 
-9. **Match the following with respect to algorithm paradigms:** *[nipu bhai mcq 143]*  
+4. **Match the following with respect to algorithm paradigms:** *[nipu bhai mcq 143]*  
    List-I
 
    A. Merge sort
@@ -798,43 +831,43 @@
    | c) | 2 | 1 | 3 | 4 |
    | d) | 3 | 2 | 1 | 4 |
 
-10. **Merge sort uses** *[nipu bhai mcq 157]*  
+5. **Merge sort uses** *[nipu bhai mcq 157]*  
    (a) Divide and conquer strategy  
    (b) Backtracking approach  
    (c) Heuristic search  
    (d) Greedy approach
 
-11. **What is the main idea behind the Divide and Conquer approach?** *[nipu bhai mcq 159]*  
+6. **What is the main idea behind the Divide and Conquer approach?** *[nipu bhai mcq 159]*  
    (a) Iteratively solving a problem.  
    (b) Dividing a problem into smaller subproblems, solving them independently, and combining the solutions.  
    (c) Using a greedy approach to find the optimal solution.  
    (d) Sorting elements in ascending order.
 
-12. **Which problem is NOT typically solved using Divide and Conquer?** *[nipu bhai mcq 160]*  
+7. **Which problem is NOT typically solved using Divide and Conquer?** *[nipu bhai mcq 160]*  
    (a) Quick Sort  
    (b) Linear Search  
    (c) Merge Sort  
    (d) Binary Search
 
-13. **Divide and Conquer algorithms generally have which time complexity?** *[nipu bhai mcq 160]*  
+8. **Divide and Conquer algorithms generally have which time complexity?** *[nipu bhai mcq 160]*  
    (a) O(n²)  
    (b) O(log n)  
    (c) O(n log n)  
    (d) O(n!)
 
-14. **What is a common disadvantage of Divide and Conquer algorithms?** *[nipu bhai mcq 160]*  
+9. **What is a common disadvantage of Divide and Conquer algorithms?** *[nipu bhai mcq 160]*  
    (a) Simple implementation  
    (b) High memory usage for recursion  
    (c) Always unstable  
    (d) Cannot sort arrays
 
-15. **Algorithm design technique used in quick sort algorithm is** *[nipu bhai mcq 169]*  
+10. **Algorithm design technique used in quick sort algorithm is** *[nipu bhai mcq 169]*  
    (a) Dynamic programming  
    (b) Backtracking  
    (c) Divide and conquer  
    (d) Greedy method
 
-16. **Match List-I with List-II and select the correct answer using the codes given below the lists:** *[nipu bhai mcq 171]*  
+11. **Match List-I with List-II and select the correct answer using the codes given below the lists:** *[nipu bhai mcq 171]*  
    List-I
 
    A. All pairs shortest path
@@ -864,49 +897,51 @@
    | (c) | 3 | 4 | 2 | 1 |
    | (d) | 4 | 1 | 2 | 3 |
 
-17. **Which of the following is NOT based on Divide and Conquer?** *[nipu bhai mcq 175]*  
+12. **Which of the following is NOT based on Divide and Conquer?** *[nipu bhai mcq 175]*  
    (a) Binary Search  
    (b) Strassen's Matrix Multiplication  
    (c) Euclidean Algorithm for GCD  
    (d) Dijkstra's Algorithm
 
-18. **Strassen's Matrix Multiplication algorithm improves over classical matrix multiplication by:** *[nipu bhai mcq 175]*  
+13. **Strassen's Matrix Multiplication algorithm improves over classical matrix multiplication by:** *[nipu bhai mcq 175]*  
    (a) Using Greedy strategy  
    (b) Reducing number of recursive multiplications  
    (c) Avoiding recursion  
    (d) Using hashing
 
-19. **Which property makes a problem suitable for Divide and Conquer?** *[nipu bhai mcq 176]*  
+14. **Which property makes a problem suitable for Divide and Conquer?** *[nipu bhai mcq 176]*  
    (a) Overlapping subproblems  
    (b) Subproblems can be solved independently  
    (c) Uses heuristic  
    (d) Always optimal solution
 
-20. **Branch and Bound is mainly used for solving:** *[nipu bhai mcq 178]*  
+15. **Branch and Bound is mainly used for solving:** *[nipu bhai mcq 178]*  
    (a) Sorting problems  
    (b) Optimization problems  
    (c) String matching problems  
    (d) Graph traversal problems
 
-21. **Which of the following is typically solved using Branch and Bound?** *[nipu bhai mcq 178]*  
+16. **Which of the following is typically solved using Branch and Bound?** *[nipu bhai mcq 178]*  
    (a) TSP (Travelling Salesman Problem)  
    (b) Minimum Spanning Tree  
    (c) Fibonacci Series  
    (d) DFS Traversal
 
-22. **What is the objective of tower of hanoi puzzle?** *[nipu bhai mcq 179]*  
+17. **What is the objective of tower of hanoi puzzle?** *[nipu bhai mcq 179]*  
    (a) To move all disks to some other rod by following rules  
    (b) To divide the disks equally among the three rods by following rules  
    (c) To move all disks to some other rod in random order  
    (d) To divide the disks equally among three rods in random order
 
-23. **Which Divide and Conquer algorithm is used to multiply large numbers faster than O(n$^2$)?** *[nipu bhai mcq 179]*  
+18. **Which Divide and Conquer algorithm is used to multiply large numbers faster than O(n$^2$)?** *[nipu bhai mcq 179]*  
    (a) Rabin-Karp  
    (b) Karatsuba Algorithm  
    (c) Bellman-Ford  
    (d) Prim's Algorithm
 
 ### Algorithm Fundamentals & Definition (11)
+
+#### Previous Year Questions (4)
 
 1. **The step-by-step instruction that solve a problem is called:** *[BREB Assistant Junior Engineer (IT) 2019 compact it 217 (ET: N/A)]*  
    A) an algorithm  
@@ -932,49 +967,53 @@
    c. Flowcharts  
    d. Debugging
 
-5. **The word ____________comes from the name of a Persian mathematician Abu Ja'far Mohammed ibn-i Musa al Khowarizmi.** *[nipu bhai mcq 142]*  
+#### Practice Questions (7)
+
+1. **The word ____________comes from the name of a Persian mathematician Abu Ja'far Mohammed ibn-i Musa al Khowarizmi.** *[nipu bhai mcq 142]*  
    (a) Flowchart  
    (b) Flow  
    (c) Algorithm  
    (d) Syntax
 
-6. **An Algorithm is ____________** *[nipu bhai mcq 142]*  
+2. **An Algorithm is ____________** *[nipu bhai mcq 142]*  
    (a) A procedure for solving a problem  
    (b) A problem  
    (c) A real life mathematical problem  
    (d) None of the mentioned
 
-7. **Which category does the Euclidean Algorithm for GCD fall under?** *[nipu bhai mcq 177]*  
+3. **Which category does the Euclidean Algorithm for GCD fall under?** *[nipu bhai mcq 177]*  
    (a) Graph Algorithm  
    (b) Mathematical Algorithm  
    (c) Greedy Algorithm  
    (d) Divide and Conquer
 
-8. **Which of the following is a characteristic of an efficient algorithm?** *[nipu bhai mcq 178]*  
+4. **Which of the following is a characteristic of an efficient algorithm?** *[nipu bhai mcq 178]*  
    (a) Uses minimal CPU time  
    (b) Uses minimal memory  
    (c) Is easy to implement  
    (d) All of the above
 
-9. **What is the primary purpose of pseudo code?** *[nipu bhai mcq 178]*  
+5. **What is the primary purpose of pseudo code?** *[nipu bhai mcq 178]*  
    (a) To document algorithms in natural language  
    (b) To compile and execute algorithms  
    (c) To debug code  
    (d) To optimize algorithms
 
-10. **Euclid's algorithm is used for finding ______** *[nipu bhai mcq 179]*  
+6. **Euclid's algorithm is used for finding ______** *[nipu bhai mcq 179]*  
    (a) GCD of two numbers  
    (b) GCD of more than three numbers  
    (c) LCM of two numbers  
    (d) LCM of more than two numbers
 
-11. **Which of the following counts the number of integers between 1 and N, which are relatively prime to N?** *[nipu bhai mcq 179]*  
+7. **Which of the following counts the number of integers between 1 and N, which are relatively prime to N?** *[nipu bhai mcq 179]*  
    (a) Euler's totient function  
    (b) Catalan numbers  
    (c) Factorial of a number  
    (d) Fibonacci series
 
 ## Complexity & Analysis (31)
+
+### Previous Year Questions (5)
 
 1. **The time taken by NP-class sorting algorithm is-** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 25 (ET: BIBM)]*  
    (a) O (1)  
@@ -1006,37 +1045,39 @@
    গ) O(\log n)  
    ঘ) O(1)
 
-6. **The Complexity of an algorithm depends upon ________** *[nipu bhai mcq 143]*  
+### Practice Questions (26)
+
+1. **The Complexity of an algorithm depends upon ________** *[nipu bhai mcq 143]*  
    (a) Time only  
    (b) Space only  
    (c) Both Time and Space  
    (d) None of the mentioned
 
-7. **Which of the following best describes time complexity?** *[nipu bhai mcq 144]*  
+2. **Which of the following best describes time complexity?** *[nipu bhai mcq 144]*  
    (a) The amount of memory an algorithm uses.  
    (b) The number of lines of code in an algorithm.  
    (c) The rate at which the runtime of an algorithm grows as the input size increases.  
    (d) The actual execution time of an algorithm on a specific machine.
 
-8. **Which of the following case does not exist in complexity theory?** *[nipu bhai mcq 144]*  
+3. **Which of the following case does not exist in complexity theory?** *[nipu bhai mcq 144]*  
    (a) Best case  
    (b) Worst case  
    (c) Average case  
    (d) Null case
 
-9. **The order of an algorithm that finds whether a given Boolean function of 'n' variables, produces a 1 is** *[nipu bhai mcq 145]*  
+4. **The order of an algorithm that finds whether a given Boolean function of 'n' variables, produces a 1 is** *[nipu bhai mcq 145]*  
    (a) Constant  
    (b) Logarithmic  
    (c) Linear  
    (d) Exponential
 
-10. **The concept of order (Big O) is important because-** *[nipu bhai mcq 145]*  
+5. **The concept of order (Big O) is important because-** *[nipu bhai mcq 145]*  
    (a) It can be used to decide the best algorithm that solves a given problem  
    (b) It determines the maximum size of a problem that can be solved in a given amount of time  
    (c) it is the lower bound of the growth rate of algorithm  
    (d) Both (a) and (b) above
 
-11. **Consider the following two functions:** *[nipu bhai mcq 145]*  
+6. **Consider the following two functions:** *[nipu bhai mcq 145]*  
    $$f(n) = \begin{cases} n^3, & \text{if } 0 \le n < 10{,}000 \\ n^2, & \text{otherwise} \end{cases}$$
 
    $$g(n) = \begin{cases} n, & \text{if } 0 \le n < 100 \\ n^2 + 5n, & \text{otherwise} \end{cases}$$
@@ -1056,19 +1097,19 @@
    (c) 1, 2 and 4  
    (d) All of these
 
-12. **Suppose f, g, h, k: N→ N. If f= O(h) and g = O(k), then** *[nipu bhai mcq 145]*  
+7. **Suppose f, g, h, k: N→ N. If f= O(h) and g = O(k), then** *[nipu bhai mcq 145]*  
    (a) f+g= O(h+ k)  
    (b) fg = O(hk)  
    (c) Both (a) and (b) above  
    (d) None of the above
 
-13. **Each of the function $2^{\sqrt{n}}$ and $n^{\log n}$ has a growth rate....than that of any polynomial.** *[nipu bhai mcq 146]*  
+8. **Each of the function $2^{\sqrt{n}}$ and $n^{\log n}$ has a growth rate....than that of any polynomial.** *[nipu bhai mcq 146]*  
    (a) Greater  
    (b) Less  
    (c) Equal to  
    (d) Uncertain
 
-14. **Time complexity of an algorithm T(n), where n is the input size is given by** *[nipu bhai mcq 146]*  
+9. **Time complexity of an algorithm T(n), where n is the input size is given by** *[nipu bhai mcq 146]*  
    $$T(n) = T(n-1) + 1/n, \quad \text{if } n > 1$$
 
    $$= 1, \quad \text{otherwise}$$
@@ -1080,7 +1121,7 @@
    (c) n²  
    (d) nⁿ
 
-15. **The recurrence relation:** *[nipu bhai mcq 146]*  
+10. **The recurrence relation:** *[nipu bhai mcq 146]*  
    T(1) = 2
 
    $T(n) = 3T\left(\frac{n}{4}\right) + n$, has the solution T(n) equal to
@@ -1090,7 +1131,7 @@
    (c) O(n²)  
    (d) None of these
 
-16. **Solve the recurrence relation to find:** *[nipu bhai mcq 147]*  
+11. **Solve the recurrence relation to find:** *[nipu bhai mcq 147]*  
    T(n), $T(n) = 4T\left(\frac{n}{2}\right) + n$
 
    (a) Θ(log₂n)  
@@ -1098,7 +1139,7 @@
    (c) Θ(n² log₂n)  
    (d) None of these
 
-17. **Let T(n) be the function defined by T(1) = 1,** *[nipu bhai mcq 147]*  
+12. **Let T(n) be the function defined by T(1) = 1,** *[nipu bhai mcq 147]*  
    $T(n) = T\left(\frac{n}{2}\right) + \sqrt{n}$ for n≥2
 
    Which of the following statements is true?
@@ -1108,19 +1149,19 @@
    (c) T(n) = O(log n)  
    (d) None of these
 
-18. **Solve $T(n) = 4T\left(\frac{n}{2}\right) + n^2$** *[nipu bhai mcq 147]*  
+13. **Solve $T(n) = 4T\left(\frac{n}{2}\right) + n^2$** *[nipu bhai mcq 147]*  
    (a) Θ(n²)  
    (b) (n²log₂n)  
    (c) Θ(n²log₂n)  
    (d) None of these
 
-19. **Solve $T(n) = 2T\left(\frac{n}{2}\right) + n^3$** *[nipu bhai mcq 148]*  
+14. **Solve $T(n) = 2T\left(\frac{n}{2}\right) + n^3$** *[nipu bhai mcq 148]*  
    (a) Θ(n³)  
    (b) Θ (n³log₂n)  
    (c) Θ(nlogn₂n)  
    (d) None of these
 
-20. **Consider the following functions:** *[nipu bhai mcq 148]*  
+15. **Consider the following functions:** *[nipu bhai mcq 148]*  
    $f(n) = 3n^{\sqrt{n}}$
 
    $g(n) = 2^{\sqrt{n}\log_2 n}$
@@ -1134,13 +1175,13 @@
    (c) g(n) is not O(F(n))  
    (d) f(n) is O(g(n))
 
-21. **f(n) = 3n² + 4n+ 2 which will be the exact value for f(n)?** *[nipu bhai mcq 148]*  
+16. **f(n) = 3n² + 4n+ 2 which will be the exact value for f(n)?** *[nipu bhai mcq 148]*  
    (a) θ(n²)  
    (b) O(n)  
    (c) O(n³)  
    (d) O(n4)
 
-22. **Consider the following two functions:** *[nipu bhai mcq 148]*  
+17. **Consider the following two functions:** *[nipu bhai mcq 148]*  
    $$g_1(n) = \begin{cases} n^3 & \text{for } 0 \le n \le 10{,}000 \\ n^2 & \text{for } n \ge 10{,}000 \end{cases}$$
 
    $$g_2(n) = \begin{cases} n & \text{for } 0 \le n \le 100 \\ n^3 & \text{for } n > 100 \end{cases}$$
@@ -1152,7 +1193,7 @@
    (c) g₂(n) is O(g₁ (n))  
    (d) g₂(n) is O(n)
 
-23. **Which one of the following is true?** *[nipu bhai mcq 149]*  
+18. **Which one of the following is true?** *[nipu bhai mcq 149]*  
    1. a.n = O(n²) (small oh) a≥0
 
    2. a.n²=O(n²) (big oh) a > 0
@@ -1164,7 +1205,7 @@
    (c) 1 and 3 are correct only  
    (d) All are correct
 
-24. **1. $\frac{1}{2}n^2 = \omega(n)$, 2. $\frac{1}{2}n^2 = \omega(n^2)$** *[nipu bhai mcq 149]*  
+19. **1. $\frac{1}{2}n^2 = \omega(n)$, 2. $\frac{1}{2}n^2 = \omega(n^2)$** *[nipu bhai mcq 149]*  
    Which of the following is true?
 
    (a) 1 is correct  
@@ -1172,25 +1213,25 @@
    (c) 1 and 2 both are correct  
    (d) None of these
 
-25. **f(n) = O(g(n)) If and only if** *[nipu bhai mcq 149]*  
+20. **f(n) = O(g(n)) If and only if** *[nipu bhai mcq 149]*  
    (a) g(n) = O(f(n))  
    (b) g(n) = ω(f(n))  
    (c) g(n) = Ω(f(n))  
    (d) None of these
 
-26. **Let T(n) be the function defined by T(1)= 1, $T(n) = 2T\left(\left\lfloor\frac{n}{2}\right\rfloor\right) + \sqrt{n}$ for n≥2. Which of the following statements is true?** *[nipu bhai mcq 158]*  
+21. **Let T(n) be the function defined by T(1)= 1, $T(n) = 2T\left(\left\lfloor\frac{n}{2}\right\rfloor\right) + \sqrt{n}$ for n≥2. Which of the following statements is true?** *[nipu bhai mcq 158]*  
    (a) T(n) = O(√n)  
    (b) T(n) = O(n)  
    (c) T(n) = O(log n)  
    (d) None of these
 
-27. **Consider the polynominal p(x) = a₀ + a₁x+a₂x²+a₃x³, where aᵢ≠ 0, ∀ᵢ. The minimum number of multiplications needed to evaluate p on an input x is** *[nipu bhai mcq 163]*  
+22. **Consider the polynominal p(x) = a₀ + a₁x+a₂x²+a₃x³, where aᵢ≠ 0, ∀ᵢ. The minimum number of multiplications needed to evaluate p on an input x is** *[nipu bhai mcq 163]*  
    (a) 3  
    (b) 4  
    (c) 6  
    (d) 9
 
-28. **Consider the following recurrence:** *[nipu bhai mcq 169]*  
+23. **Consider the following recurrence:** *[nipu bhai mcq 169]*  
    T(n) = 2T (√n)+1,T(1)=1
 
    Which one of the following is true?
@@ -1200,7 +1241,7 @@
    (c) T(n)=Θ(√n)  
    (d) T(n) = Θ(n)
 
-29. **The time complexity of the following C function is (assume n > 0)** *[nipu bhai mcq 170]*  
+24. **The time complexity of the following C function is (assume n > 0)** *[nipu bhai mcq 170]*  
    ```c
    int recursive (int n)
    {
@@ -1215,19 +1256,21 @@
    (c) O(n$^2$)  
    (d) O(2$^n$)
 
-30. **Consider the following algorithm for calculating the nth Fibonacci number: function fib(n): if n <= 1 return n else return fib(n-1) + fib(n-2). What is the time complexity of this algorithm?** *[nipu bhai mcq 174]*  
+25. **Consider the following algorithm for calculating the nth Fibonacci number: function fib(n): if n <= 1 return n else return fib(n-1) + fib(n-2). What is the time complexity of this algorithm?** *[nipu bhai mcq 174]*  
    (a) O(n)  
    (b) O(log n)  
    (c) O(n$^2$)  
    (d) O(2$^n$)
 
-31. **In Big O notation, what does O(log n) typically represent?** *[nipu bhai mcq 174]*  
+26. **In Big O notation, what does O(log n) typically represent?** *[nipu bhai mcq 174]*  
    (a) The time complexity of binary search  
    (b) The time complexity of linear search  
    (c) The space complexity of sorting algorithms  
    (d) The space complexity of hashing
 
 ## Searching Algorithms (29)
+
+### Previous Year Questions (21)
 
 1. **What are the advantages of Linear Search over Binary Search?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxii (ET: DU)]*  
    (a) The array is ordered.  
@@ -1349,61 +1392,65 @@
    গ) 1234321  
    ঘ) 1024
 
-21. **Where is linear searching used?** *[nipu bhai mcq 150]*  
-   (a) Used all the time  
-   (b) When the list has only a few elements  
-   (c) When performing a single search in an unordered list  
-   (d) When the list has only a few elements and when performing a single search in an unordered list
-
-22. **The order of the binary search algorithm is** *[BPSC Assistant Network Engineer 2019 nipu bhai mcq 151]*  
+21. **The order of the binary search algorithm is** *[BPSC Assistant Network Engineer 2019 nipu bhai mcq 151]*  
    (a) n  
    (b) n²  
    (c) nlog(n)  
    (d) log(n)
 
-23. **The recurrence relation that arises in relation with the complexity of binary search is** *[nipu bhai mcq 151]*  
+### Practice Questions (8)
+
+1. **Where is linear searching used?** *[nipu bhai mcq 150]*  
+   (a) Used all the time  
+   (b) When the list has only a few elements  
+   (c) When performing a single search in an unordered list  
+   (d) When the list has only a few elements and when performing a single search in an unordered list
+
+2. **The recurrence relation that arises in relation with the complexity of binary search is** *[nipu bhai mcq 151]*  
    (a) T(n) = T(n/2)+k, where k is a constant  
    (b) T(n) = 2T(n/2)+k, where k is a constant  
    (c) T(n) = T(n/2) + log(n)  
    (d) T(n) = T(n/2) + n
 
-24. **Which of the following searching algorithm is fastest?** *[nipu bhai mcq 154]*  
+3. **Which of the following searching algorithm is fastest?** *[nipu bhai mcq 154]*  
    (a) binary search  
    (b) linear search  
    (c) jump search  
    (d) all are equally fast
 
-25. **Which of the following is the average number of key comparisons done by sequential search in the successful case?** *[nipu bhai mcq 155]*  
+4. **Which of the following is the average number of key comparisons done by sequential search in the successful case?** *[nipu bhai mcq 155]*  
    (a) $\frac{(n+1)}{2}$  
    (b) $\frac{n}{2}$  
    (c) (n + 1)  
    (d) 2n
 
-26. **The average successful search time taken by balanced binary search on a sorted array of 10 items is** *[nipu bhai mcq 159]*  
+5. **The average successful search time taken by balanced binary search on a sorted array of 10 items is** *[nipu bhai mcq 159]*  
    (a) 2.6  
    (b) 2.7  
    (c) 2.8  
    (d) 2.9
 
-27. **The searching technique in which there are no unnecessary comparisons is called.** *[nipu bhai mcq 159]*  
+6. **The searching technique in which there are no unnecessary comparisons is called.** *[nipu bhai mcq 159]*  
    (a) Binary searching  
    (b) Sequential searching  
    (c) Hashing  
    (d) None of these
 
-28. **The average number of key comparisons required for a successful search for sequential search on n items is** *[nipu bhai mcq 169]*  
+7. **The average number of key comparisons required for a successful search for sequential search on n items is** *[nipu bhai mcq 169]*  
    (a) $\frac{n}{2}$  
    (b) $\frac{n-1}{2}$  
    (c) $\frac{n+1}{2}$  
    (d) None of these
 
-29. **For a linear search in an unsorted array of n elements, what is the average case time complexity?** *[nipu bhai mcq 174]*  
+8. **For a linear search in an unsorted array of n elements, what is the average case time complexity?** *[nipu bhai mcq 174]*  
    (a) O(1)  
    (b) O(n)  
    (c) O(log n)  
    (d) O(n^2)
 
 ## Dynamic Programming & Greedy (26)
+
+### Previous Year Questions (7)
 
 1. **Which of the following is an example of dynamic programming approach?** *[NPCBL Executive Trainee (Software) 2023 compact it 39 (ET: N/A)]*  
    a) Fibonacci Series  
@@ -1441,127 +1488,139 @@
    c. Prim’s Algorithm  
    d. None of these
 
-7. **An algorithm which uses the past results and uses them to find the new results is ____** *[nipu bhai mcq 143]*  
-   (a) Brute Force  
-   (b) Divide and Conquer  
-   (c) Dynamic programming algorithms  
-   (d) None of the mentioned
-
-8. **Which of the following is an example of dynamic programming approach?** *[NPCBL 2023 nipu bhai mcq 143]*  
+7. **Which of the following is an example of dynamic programming approach?** *[NPCBL 2023 nipu bhai mcq 143]*  
    (a) Fibonacci series  
    (b) Tower of Hanoi  
    (c) Dijkstra sortest path  
    (d) None of this
 
-9. **6 files F1, F2, F3, F4, F5 and F6 have 100, 200, 50, 80, 120, 150 records respectively. In what order should they be stored so as to optimize access. Assume each file is accessed with the same frequency.** *[nipu bhai mcq 161]*  
+### Practice Questions (19)
+
+1. **An algorithm which uses the past results and uses them to find the new results is ____** *[nipu bhai mcq 143]*  
+   (a) Brute Force  
+   (b) Divide and Conquer  
+   (c) Dynamic programming algorithms  
+   (d) None of the mentioned
+
+2. **6 files F1, F2, F3, F4, F5 and F6 have 100, 200, 50, 80, 120, 150 records respectively. In what order should they be stored so as to optimize access. Assume each file is accessed with the same frequency.** *[nipu bhai mcq 161]*  
    (a) F3, F4, F1, F5, F6, F2  
    (b) F2, F6, F5, F1, F4, F3  
    (c) F1, F2, F3, F4, F5, F6  
    (d) Ordering is immaterial as all files are accessed with the same frequency.
 
-10. **Six files F1, F2, F3, F4, F5 and F6 have 100, 200, 50, 80, 120, 150 records respectively. In what order should they be stored so as to optimize access. Assume each file is accessed with the same frequency** *[nipu bhai mcq 170]*  
+3. **Six files F1, F2, F3, F4, F5 and F6 have 100, 200, 50, 80, 120, 150 records respectively. In what order should they be stored so as to optimize access. Assume each file is accessed with the same frequency** *[nipu bhai mcq 170]*  
    (a) F3, F4, F1, F5, F6, F2  
    (b) F2, F6, F5, F1, F4, F3  
    (c) F1, F2, F3, F4, F5, F6  
    (d) Ordering is immaterial as all files are accessed with the same frequency.
 
-11. **The Knapsack Problem can be solved using which technique(s)?** *[nipu bhai mcq 174]*  
+4. **The Knapsack Problem can be solved using which technique(s)?** *[nipu bhai mcq 174]*  
    (a) Dynamic Programming  
    (b) Greedy Algorithm  
    (c) Both a and b  
    (d) Backtracking only
 
-12. **Which of the following problems is best solved using Dynamic Programming?** *[nipu bhai mcq 175]*  
+5. **Which of the following problems is best solved using Dynamic Programming?** *[nipu bhai mcq 175]*  
    (a) Binary Search  
    (b) Fibonacci Sequence  
    (c) Kruskal's MST  
    (d) Depth First Search
 
-13. **Dynamic Programming is mainly used when the problem has:** *[nipu bhai mcq 175]*  
+6. **Dynamic Programming is mainly used when the problem has:** *[nipu bhai mcq 175]*  
    (a) Only Greedy choice property  
    (b) Only Optimal substructure  
    (c) Both Optimal substructure and Overlapping subproblems  
    (d) None of the above
 
-14. **Which of the following problems can be solved using Dynamic Programming?** *[nipu bhai mcq 175]*  
+7. **Which of the following problems can be solved using Dynamic Programming?** *[nipu bhai mcq 175]*  
    (a) Longest Common Subsequence  
    (b) Matrix Chain Multiplication  
    (c) 0/1 Knapsack  
    (d) All of the above
 
-15. **Time complexity of Dynamic Programming solution for Matrix Chain Multiplication is:** *[nipu bhai mcq 175]*  
+8. **Time complexity of Dynamic Programming solution for Matrix Chain Multiplication is:** *[nipu bhai mcq 175]*  
    (a) O(n$^2$)  
    (b) O(n$^3$)  
    (c) O(n log n)  
    (d) O(2$^n$)
 
-16. **Which of the following statements about DP is NOT true?** *[nipu bhai mcq 175]*  
+9. **Which of the following statements about DP is NOT true?** *[nipu bhai mcq 175]*  
    (a) DP can be implemented using recursion + memoization  
    (b) DP can be implemented using iterative tabulation  
    (c) DP is always faster than Greedy algorithms  
    (d) DP uses extra memory to save solutions to subproblems
 
-17. **Bellman-Ford Algorithm can be considered a DP algorithm because:** *[nipu bhai mcq 175]*  
+10. **Bellman-Ford Algorithm can be considered a DP algorithm because:** *[nipu bhai mcq 175]*  
    (a) It uses Greedy choices  
    (b) It solves subproblems and reuses solutions  
    (c) It only works with DAGs  
    (d) None of the above
 
-18. **In Huffman coding, data in a tree always occur?** *[nipu bhai mcq 175]*  
+11. **In Huffman coding, data in a tree always occur?** *[nipu bhai mcq 175]*  
    (a) roots  
    (b) leaves  
    (c) left sub trees  
    (d) right sub trees
 
-19. **Which of the following algorithms is based on the Greedy method?** *[nipu bhai mcq 176]*  
+12. **Which of the following algorithms is based on the Greedy method?** *[nipu bhai mcq 176]*  
    (a) Dijkstra's Algorithm  
    (b) Kruskal's Algorithm  
    (c) Prim's Algorithm  
    (d) All of the above
 
-20. **Huffman Coding is an example of which technique?** *[nipu bhai mcq 176]*  
+13. **Huffman Coding is an example of which technique?** *[nipu bhai mcq 176]*  
    (a) Dynamic Programming  
    (b) Backtracking  
    (c) Greedy Algorithm  
    (d) Divide and Conquer
 
-21. **Which problem CANNOT be solved using Greedy Algorithm always?** *[nipu bhai mcq 176]*  
+14. **Which problem CANNOT be solved using Greedy Algorithm always?** *[nipu bhai mcq 176]*  
    (a) Minimum Spanning Tree (MST)  
    (b) Fractional Knapsack Problem  
    (c) 0/1 Knapsack Problem  
    (d) Job Sequencing Problem
 
-22. **In Job Sequencing with Deadlines (Greedy), the main goal is to:** *[nipu bhai mcq 176]*  
+15. **In Job Sequencing with Deadlines (Greedy), the main goal is to:** *[nipu bhai mcq 176]*  
    (a) Minimize the completion time  
    (b) Maximize profit  
    (c) Minimize number of jobs  
    (d) Minimize job deadlines
 
-23. **Which property is necessary for Greedy Algorithms to work correctly?** *[nipu bhai mcq 176]*  
+16. **Which property is necessary for Greedy Algorithms to work correctly?** *[nipu bhai mcq 176]*  
    (a) Overlapping Subproblems  
    (b) Optimal Substructure + Greedy Choice Property  
    (c) Backtracking Property  
    (d) Divide and Conquer Property
 
-24. **The Fractional Knapsack Problem using Greedy method has time complexity:** *[nipu bhai mcq 176]*  
+17. **The Fractional Knapsack Problem using Greedy method has time complexity:** *[nipu bhai mcq 176]*  
    (a) O(n log n)  
    (b) O(n$^2$)  
    (c) O(nW)  
    (d) O(2$^n$)
 
-25. **Which type of algorithm is Huffman Coding?** *[nipu bhai mcq 177]*  
+18. **Which type of algorithm is Huffman Coding?** *[nipu bhai mcq 177]*  
    (a) Greedy  
    (b) Backtracking  
    (c) Divide and Conquer  
    (d) Dynamic Programming
 
-26. **Which of the following algorithms is the best approach for solving Huffman codes?** *[nipu bhai mcq 179]*  
+19. **Which of the following algorithms is the best approach for solving Huffman codes?** *[nipu bhai mcq 179]*  
    (a) exhaustive search  
    (b) greedy algorithm  
    (c) brute force algorithm  
    (d) divide and conquer algorithm
 
 ## NP-Completeness & Computability (4)
+
+### Previous Year Questions (1)
+
+1. **Travelling Salesperson Problem is an example of-** *[BPSC Assistant Maintenance Engineer 2022 nipu bhai mcq 173]*  
+   (a) Polynomial-time  
+   (b) NP-Complete  
+   (c) NP  
+   (d) NP-Hard
+
+### Practice Questions (3)
 
 1. **A problem in NP is NP-complete if** *[nipu bhai mcq 164]*  
    (a) It can be reduced to the 3-SAT problem in polynomial time.  
@@ -1581,13 +1640,9 @@
    (c) If A NP-hard, then it is NP-complete  
    (d) may be undecidable
 
-4. **Travelling Salesperson Problem is an example of-** *[BPSC Assistant Maintenance Engineer 2022 nipu bhai mcq 173]*  
-   (a) Polynomial-time  
-   (b) NP-Complete  
-   (c) NP  
-   (d) NP-Hard
-
 ## String Matching & Computational Geometry (4)
+
+### Practice Questions (4)
 
 1. **Which of the following is NOT a string matching algorithm?** *[nipu bhai mcq 178]*  
    (a) Rabin-Karp  
@@ -1614,6 +1669,8 @@
    (d) O(log n)
 
 ## Parallel Algorithms & Speedup (3)
+
+### Practice Questions (3)
 
 1. **Which of the following problems is often solved using parallel algorithms?** *[nipu bhai mcq 178]*  
    (a) Matrix Multiplication  

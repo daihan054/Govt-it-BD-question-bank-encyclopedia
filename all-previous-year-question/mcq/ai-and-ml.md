@@ -1,15 +1,16 @@
 <!-- TOC START -->
 **Table of Contents** — 1 subtopics · 29 questions
 
-| # | Subtopic | Questions |
-|---|---|---|
-| 1 | [Machine Learning & AI Concepts](#machine-learning--ai-concepts-29) | 29 |
+- [Machine Learning & AI Concepts (29)](#machine-learning--ai-concepts-29)
+  - [Previous Year Questions (29)](#previous-year-questions-29)
 
 <!-- TOC END -->
 
 ---
 
 ## Machine Learning & AI Concepts (29)
+
+### Previous Year Questions (29)
 
 1. **Which AI application involves teaching a computer to perform a task by example,rather than through explicit programming?** *[Combined Bank Officer (IT) 04.10.2024 compact it 13 (ET: BIBM)]*  
    (a) Unsupervised learning  

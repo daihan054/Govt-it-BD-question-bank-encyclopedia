@@ -3,20 +3,35 @@
 
 - [English Grammar (197)](#english-grammar-197)
   - [Prepositions (34)](#prepositions-34)
+    - [Previous Year Questions (34)](#previous-year-questions-34)
   - [Sentence Correction, Transformation & Structure (29)](#sentence-correction-transformation--structure-29)
+    - [Previous Year Questions (29)](#previous-year-questions-29)
   - [Tenses, Verb Forms & Conditionals (29)](#tenses-verb-forms--conditionals-29)
+    - [Previous Year Questions (29)](#previous-year-questions-29-1)
   - [Parts of Speech & Sentence Elements (23)](#parts-of-speech--sentence-elements-23)
+    - [Previous Year Questions (23)](#previous-year-questions-23)
   - [Idioms, Phrasal Verbs & Vocabulary Usage (22)](#idioms-phrasal-verbs--vocabulary-usage-22)
+    - [Previous Year Questions (22)](#previous-year-questions-22)
   - [Number, Plural & Gender (14)](#number-plural--gender-14)
+    - [Previous Year Questions (14)](#previous-year-questions-14)
   - [Articles & Determiners (13)](#articles--determiners-13)
+    - [Previous Year Questions (13)](#previous-year-questions-13)
   - [Active & Passive Voice (13)](#active--passive-voice-13)
+    - [Previous Year Questions (13)](#previous-year-questions-13-1)
   - [Narration (Direct & Indirect Speech) (10)](#narration-direct--indirect-speech-10)
+    - [Previous Year Questions (10)](#previous-year-questions-10)
   - [Word Formation (Noun, Verb & Adjective Derivatives) (7)](#word-formation-noun-verb--adjective-derivatives-7)
+    - [Previous Year Questions (7)](#previous-year-questions-7)
   - [Off-topic / Misplaced (3)](#off-topic--misplaced-3)
+    - [Previous Year Questions (3)](#previous-year-questions-3)
 - [Vocabulary, Synonyms & Antonyms (68)](#vocabulary-synonyms--antonyms-68)
+  - [Previous Year Questions (68)](#previous-year-questions-68)
 - [Idioms & Phrases (29)](#idioms--phrases-29)
+  - [Previous Year Questions (29)](#previous-year-questions-29-2)
 - [English Literature (21)](#english-literature-21)
+  - [Previous Year Questions (21)](#previous-year-questions-21)
 - [Spelling (19)](#spelling-19)
+  - [Previous Year Questions (19)](#previous-year-questions-19)
 
 <!-- TOC END -->
 
@@ -25,6 +40,8 @@
 ## English Grammar (197)
 
 ### Prepositions (34)
+
+#### Previous Year Questions (34)
 
 1. **Fill in the blank: The scientist looked _____ the microscope.** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*
 
@@ -326,6 +343,8 @@
 
 ### Sentence Correction, Transformation & Structure (29)
 
+#### Previous Year Questions (29)
+
 1. **Which underlined part of the following sentence is incorrect?** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)]*  
    I will always remember you standing by me and offering me encouragement.  
    (a) (b) (c) (d)
@@ -589,6 +608,8 @@
 
 ### Tenses, Verb Forms & Conditionals (29)
 
+#### Previous Year Questions (29)
+
 1. **You should not _____ back with your teachers.** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
    a) talk  
    b) talks  
@@ -846,6 +867,8 @@
 
 ### Parts of Speech & Sentence Elements (23)
 
+#### Previous Year Questions (23)
+
 1. **A clause must have.** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
    ক. A subject  
    খ. A verb  
@@ -1056,6 +1079,8 @@
 
 ### Idioms, Phrasal Verbs & Vocabulary Usage (22)
 
+#### Previous Year Questions (22)
+
 1. **Rahima carry ______ his language.** *[NPCBL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
    (a) Out  
    (b) Down  
@@ -1251,6 +1276,8 @@
 
 ### Number, Plural & Gender (14)
 
+#### Previous Year Questions (14)
+
 1. **What is the plural number of 'Ovum'?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
    ক. Ovams  
    খ. Ovames  
@@ -1379,6 +1406,8 @@
 
 ### Articles & Determiners (13)
 
+#### Previous Year Questions (13)
+
 1. **_____ sugar do you want in your tea?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
    a) How much  
    b) How many  
@@ -1498,6 +1527,8 @@
    explanation: The idiom is "no more and no less", meaning exactly that number.
 
 ### Active & Passive Voice (13)
+
+#### Previous Year Questions (13)
 
 1. **Who taught her such things?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)]*  
    (a) Who was she taught such things by?  
@@ -1621,6 +1652,8 @@
 
 ### Narration (Direct & Indirect Speech) (10)
 
+#### Previous Year Questions (10)
+
 1. **Pick appropriate word and complete the sentence: 'We asked him why he telephoned earlier.'** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)]*  
    (a) did not  
    (b) has not  
@@ -1714,6 +1747,8 @@
 
 ### Word Formation (Noun, Verb & Adjective Derivatives) (7)
 
+#### Previous Year Questions (7)
+
 1. **Which is the noun form of ‘Waste’?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
    (a) Waste  
    (b) Wasting  
@@ -1780,6 +1815,8 @@
 
 ### Off-topic / Misplaced (3)
 
+#### Previous Year Questions (3)
+
 1. **Complete the sentence: ________ is observed as the victory Day in Bangladesh.** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
    (a) 16th December  
    (b) 17th April  
@@ -1808,6 +1845,8 @@
    explanation: Every query that retrieves data must have a SELECT clause naming the columns wanted.
 
 ## Vocabulary, Synonyms & Antonyms (68)
+
+### Previous Year Questions (68)
 
 1. **What is the antonym of 'famous '?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
    ক. Opeque  
@@ -2412,6 +2451,8 @@
 
 ## Idioms & Phrases (29)
 
+### Previous Year Questions (29)
+
 1. **'Cut and dry' means:** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
    ক. Humorous  
    খ. Fixed  
@@ -2666,6 +2707,8 @@
 
 ## English Literature (21)
 
+### Previous Year Questions (21)
+
 1. **Who is the author of the drama 'You Never Can Tell'?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
    ক. William Shakespeare  
    খ. George Bernard Shaw  
@@ -2854,6 +2897,8 @@
    explanation: শেক্সপিয়রের Henry IV, Part 2 থেকে পূর্ণ পঙ্‌ক্তি: “Uneasy lies the head that wears a crown.”
 
 ## Spelling (19)
+
+### Previous Year Questions (19)
 
 1. **Choose the word that is correctly spelt:** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
    a) ridiculous  

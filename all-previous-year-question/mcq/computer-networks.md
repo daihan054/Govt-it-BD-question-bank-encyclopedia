@@ -3,20 +3,35 @@
 
 - [Networking Fundamentals & Terminology (80)](#networking-fundamentals--terminology-80)
   - [Core Networking Concepts & Protocols (61)](#core-networking-concepts--protocols-61)
+    - [Previous Year Questions (61)](#previous-year-questions-61)
   - [Off-topic / Misplaced Content (10)](#off-topic--misplaced-content-10)
+    - [Previous Year Questions (10)](#previous-year-questions-10)
   - [Network Types & Topology (9)](#network-types--topology-9)
+    - [Previous Year Questions (9)](#previous-year-questions-9)
 - [Application Layer Protocols (68)](#application-layer-protocols-68)
+  - [Previous Year Questions (68)](#previous-year-questions-68)
 - [Network Devices & Configuration (39)](#network-devices--configuration-39)
+  - [Previous Year Questions (39)](#previous-year-questions-39)
 - [Subnetting & IP Addressing (35)](#subnetting--ip-addressing-35)
+  - [Previous Year Questions (35)](#previous-year-questions-35)
 - [Wireless & Mobile Communication (23)](#wireless--mobile-communication-23)
+  - [Previous Year Questions (23)](#previous-year-questions-23)
 - [OSI & TCP-IP Model (17)](#osi--tcp-ip-model-17)
+  - [Previous Year Questions (17)](#previous-year-questions-17)
 - [Data Transmission & Modes (16)](#data-transmission--modes-16)
+  - [Previous Year Questions (16)](#previous-year-questions-16)
 - [Physical Layer & Transmission Media (16)](#physical-layer--transmission-media-16)
+  - [Previous Year Questions (16)](#previous-year-questions-16-1)
 - [Multiplexing & Data Rate (15)](#multiplexing--data-rate-15)
+  - [Previous Year Questions (15)](#previous-year-questions-15)
 - [Routing Protocols (14)](#routing-protocols-14)
+  - [Previous Year Questions (14)](#previous-year-questions-14)
 - [IPv6 Addressing (13)](#ipv6-addressing-13)
+  - [Previous Year Questions (13)](#previous-year-questions-13)
 - [Error Detection & Correction (3)](#error-detection--correction-3)
+  - [Previous Year Questions (3)](#previous-year-questions-3)
 - [Switching Techniques (3)](#switching-techniques-3)
+  - [Previous Year Questions (3)](#previous-year-questions-3-1)
 
 <!-- TOC END -->
 
@@ -25,6 +40,8 @@
 ## Networking Fundamentals & Terminology (80)
 
 ### Core Networking Concepts & Protocols (61)
+
+#### Previous Year Questions (61)
 
 1. **Set of rules is called _____** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 6 (ET: BIBM)]*  
    a) domain  
@@ -407,6 +424,8 @@
 
 ### Off-topic / Misplaced Content (10)
 
+#### Previous Year Questions (10)
+
 1. **Which one of the following statements is false?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 103 (ET: N/A)]*  
    (a) Data mining is considered as a process of extracting data from large data sets  
    (b) Data warehouse is the process of pooling all the relevant data together.  
@@ -475,6 +494,8 @@
 
 ### Network Types & Topology (9)
 
+#### Previous Year Questions (9)
+
 1. **What type of network provides access to the regional service providers and typically span distances greater than 100 miles?** *[Probashi Kallyan Bank Programmer: 2019 compact it 211 (ET: AUST)]*  
    A) LAN  
    B) MAN  
@@ -530,6 +551,8 @@
    D) Hybrid
 
 ## Application Layer Protocols (68)
+
+### Previous Year Questions (68)
 
 1. **Expansion of FTP is _____** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 6 (ET: BIBM)]*  
    a) Fine Transfer Protocol  
@@ -945,6 +968,8 @@
 
 ## Network Devices & Configuration (39)
 
+### Previous Year Questions (39)
+
 1. **Which command loads a new version of the Cisco IOS into a router** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 24 (ET: BIBM)]*  
    a) copy flash ftp  
    b) copy ftp flash  
@@ -1206,6 +1231,8 @@
 
 ## Subnetting & IP Addressing (35)
 
+### Previous Year Questions (35)
+
 1. **An IP address is given 192.168.3.0, need to 254 useable host. What is the CIDR value and subnet mask?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxii (ET: DU)]*  
    a) 255.255.255.0  
    b) 255.255.255.128  
@@ -1429,6 +1456,8 @@
 
 ## Wireless & Mobile Communication (23)
 
+### Previous Year Questions (23)
+
 1. **Bluetooth is a type of radio wave information transmission system that is good for about-** *[Combined Bank Officer (IT) 04.10.2024 compact it 17 (ET: BIBM)]*  
    (a) 30 feet  
    (b) 30 yards  
@@ -1567,6 +1596,8 @@
 
 ## OSI & TCP-IP Model (17)
 
+### Previous Year Questions (17)
+
 1. **Which of the following pairs is an example of transport layer protocols of the OSI model?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 43 (ET: N/A)]*  
    (ক) IP, ICMP  
    (খ) ARP, IP  
@@ -1671,6 +1702,8 @@
 
 ## Data Transmission & Modes (16)
 
+### Previous Year Questions (16)
+
 1. **Communication between a computer and a keyboard involves ______ transmission.** *[NPCBL Executive Trainee (Software) 2023 compact it 39 (ET: N/A)]*  
    a) Automatic  
    b) Half-duplex  
@@ -1769,6 +1802,8 @@
 
 ## Physical Layer & Transmission Media (16)
 
+### Previous Year Questions (16)
+
 1. **অপটিক্যাল ফাইবারে আলোর কোন ঘটনাটি ঘটে?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
    ক. প্রতিসরণ  
    খ. বিচ্ছুরণ  
@@ -1866,6 +1901,8 @@
 
 ## Multiplexing & Data Rate (15)
 
+### Previous Year Questions (15)
+
 1. **If link transmits 4000 frames per second and each slot has 8 bits, the transmission rate of circuit of this TDM is _____** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
    a) 64 Kbps  
    b) 32 Mbps  
@@ -1958,6 +1995,8 @@
 
 ## Routing Protocols (14)
 
+### Previous Year Questions (14)
+
 1. **Which of the following pairs is an example of intra-domain routing protocols?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 24 (ET: BIBM)]*  
    (a) ALOHA, RIP  
    (b) OSPF, RIP  
@@ -2044,6 +2083,8 @@
 
 ## IPv6 Addressing (13)
 
+### Previous Year Questions (13)
+
 1. **How long is an IPv6 address?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 6 (ET: BIBM)]*  
    a) 32 bits  
    b) 128 bits  
@@ -2121,6 +2162,8 @@
 
 ## Error Detection & Correction (3)
 
+### Previous Year Questions (3)
+
 1. **Full meaning of CRC is-** *[BREB Assistant Programmer 2023 compact it 32 (ET: N/A)]*  
    (a) Cyclic Redundancy Check  
    (b) Cyclic Redundant Check  
@@ -2140,6 +2183,8 @@
    D) discontinued error
 
 ## Switching Techniques (3)
+
+### Previous Year Questions (3)
 
 1. **In which type of circuit switching, delivery of data is delayed because data must be stored and retrieved from RAM.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 102 (ET: N/A)]*  
    (a) Space-division  

@@ -1,17 +1,20 @@
 <!-- TOC START -->
 **Table of Contents** — 3 subtopics · 27 questions
 
-| # | Subtopic | Questions |
-|---|---|---|
-| 1 | [Python](#python-13) | 13 |
-| 2 | [Mobile & Android Development](#mobile--android-development-7) | 7 |
-| 3 | [Visual Basic & .NET](#visual-basic--net-7) | 7 |
+- [Python (13)](#python-13)
+  - [Previous Year Questions (13)](#previous-year-questions-13)
+- [Mobile & Android Development (7)](#mobile--android-development-7)
+  - [Previous Year Questions (7)](#previous-year-questions-7)
+- [Visual Basic & .NET (7)](#visual-basic--net-7)
+  - [Previous Year Questions (7)](#previous-year-questions-7-1)
 
 <!-- TOC END -->
 
 ---
 
 ## Python (13)
+
+### Previous Year Questions (13)
 
 1. **To start Python from the command prompt, use the command _____** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 7 (ET: BIBM)]*  
    a) execute python  
@@ -134,6 +137,8 @@
 
 ## Mobile & Android Development (7)
 
+### Previous Year Questions (7)
+
 1. **What is the API level of Android version 11?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 101 (ET: N/A)]*  
    (a) 24  
    (b) 25  
@@ -198,6 +203,8 @@
    explanation: An .apk is an Android Package, the installer format for Android apps.
 
 ## Visual Basic & .NET (7)
+
+### Previous Year Questions (7)
 
 1. **.NET can be used in the following-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 101 (ET: N/A)]*  
    (a) Development of Desktop Applications  

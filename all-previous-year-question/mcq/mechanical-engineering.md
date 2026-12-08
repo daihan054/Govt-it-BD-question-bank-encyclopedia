@@ -2,20 +2,30 @@
 **Table of Contents** — 7 subtopics · 38 questions
 
 - [Engineering Mechanics & Strength of Materials (10)](#engineering-mechanics--strength-of-materials-10)
+  - [Previous Year Questions (10)](#previous-year-questions-10)
 - [Thermodynamics & Heat Transfer (10)](#thermodynamics--heat-transfer-10)
   - [Thermodynamics & Heat Transfer (8)](#thermodynamics--heat-transfer-8)
+    - [Previous Year Questions (8)](#previous-year-questions-8)
   - [Off-topic / Misplaced (2)](#off-topic--misplaced-2)
+    - [Previous Year Questions (2)](#previous-year-questions-2)
 - [Engineering Materials & Manufacturing (7)](#engineering-materials--manufacturing-7)
+  - [Previous Year Questions (7)](#previous-year-questions-7)
 - [Machining & Workshop Practice (6)](#machining--workshop-practice-6)
+  - [Previous Year Questions (6)](#previous-year-questions-6)
 - [Industrial & Production Engineering (3)](#industrial--production-engineering-3)
+  - [Previous Year Questions (3)](#previous-year-questions-3)
 - [Engineering Drawing (1)](#engineering-drawing-1)
+  - [Previous Year Questions (1)](#previous-year-questions-1)
 - [Fluid Mechanics (1)](#fluid-mechanics-1)
+  - [Previous Year Questions (1)](#previous-year-questions-1-1)
 
 <!-- TOC END -->
 
 ---
 
 ## Engineering Mechanics & Strength of Materials (10)
+
+### Previous Year Questions (10)
 
 1. **Moment of Inertia এর একক হলো-** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
    (ক) \text{mm}^4  
@@ -81,6 +91,8 @@
 
 ### Thermodynamics & Heat Transfer (8)
 
+#### Previous Year Questions (8)
+
 1. **একটি হিমায়ন চক্রের হিমায়ক কর্তৃক তাপ শোষিত হয়** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
    (ক) কন্ডেন্সারে  
    (খ) ইভাপোরেটরে  
@@ -137,6 +149,8 @@
 
 ### Off-topic / Misplaced (2)
 
+#### Previous Year Questions (2)
+
 1. **Which one is the first search engine? [ বিশ্বের প্রথম সার্চ ইঞ্জিন কোনটি? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 347]]*  
    (a) Google  
    (b) Archie  
@@ -150,6 +164,8 @@
    ঘ) সিরাজুল ইসলাম চৌধুরী
 
 ## Engineering Materials & Manufacturing (7)
+
+### Previous Year Questions (7)
 
 1. **গিয়ার তৈরিতে সাধারণত ব্যবহৃত হয়-** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
    (ক) Cast Iron  
@@ -195,6 +211,8 @@
 
 ## Machining & Workshop Practice (6)
 
+### Previous Year Questions (6)
+
 1. **ডিলিং মেসিন কর্তৃক কোন অপারেশন সম্পন্ন করা হয়-** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
    (ক) Spot facing  
    (খ) Reaming  
@@ -233,6 +251,8 @@
 
 ## Industrial & Production Engineering (3)
 
+### Previous Year Questions (3)
+
 1. **Motion study chart I Therbligs symbol হল-** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
    (ক) ২১টি  
    (খ) ১৭টি  
@@ -253,6 +273,8 @@
 
 ## Engineering Drawing (1)
 
+### Previous Year Questions (1)
+
 1. **কোন Technical drawing এর ক্ষেত্রে উর্ধ্বরিহম এ দৈর্ঘ্য ও বস্তুর প্রকৃত দৈর্ঘ্যের অনুপাতকে বলে-** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
    (ক) Representative fraction  
    (খ) Scale  
@@ -260,6 +282,8 @@
    (ঘ) Distance fraction
 
 ## Fluid Mechanics (1)
+
+### Previous Year Questions (1)
 
 1. **স্থির তরলের ক্ষেত্রে শেয়ার পীড়ন হল:** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
    (ক) সর্বোচ্চ  

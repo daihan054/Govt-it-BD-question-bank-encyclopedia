@@ -1,21 +1,28 @@
 <!-- TOC START -->
 **Table of Contents** — 7 subtopics · 89 questions
 
-| # | Subtopic | Questions |
-|---|---|---|
-| 1 | [Process Management & Scheduling](#process-management--scheduling-25) | 25 |
-| 2 | [OS Concepts & Multiprogramming](#os-concepts--multiprogramming-20) | 20 |
-| 3 | [Linux Commands & Administration](#linux-commands--administration-16) | 16 |
-| 4 | [Virtual Memory & Paging](#virtual-memory--paging-14) | 14 |
-| 5 | [Deadlock](#deadlock-8) | 8 |
-| 6 | [File Systems & Disk Management](#file-systems--disk-management-4) | 4 |
-| 7 | [Process Synchronization](#process-synchronization-2) | 2 |
+- [Process Management & Scheduling (25)](#process-management--scheduling-25)
+  - [Previous Year Questions (25)](#previous-year-questions-25)
+- [OS Concepts & Multiprogramming (20)](#os-concepts--multiprogramming-20)
+  - [Previous Year Questions (20)](#previous-year-questions-20)
+- [Linux Commands & Administration (16)](#linux-commands--administration-16)
+  - [Previous Year Questions (16)](#previous-year-questions-16)
+- [Virtual Memory & Paging (14)](#virtual-memory--paging-14)
+  - [Previous Year Questions (14)](#previous-year-questions-14)
+- [Deadlock (8)](#deadlock-8)
+  - [Previous Year Questions (8)](#previous-year-questions-8)
+- [File Systems & Disk Management (4)](#file-systems--disk-management-4)
+  - [Previous Year Questions (4)](#previous-year-questions-4)
+- [Process Synchronization (2)](#process-synchronization-2)
+  - [Previous Year Questions (2)](#previous-year-questions-2)
 
 <!-- TOC END -->
 
 ---
 
 ## Process Management & Scheduling (25)
+
+### Previous Year Questions (25)
 
 1. **A process needs I/O operations, it switches to _____** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xix (ET: DU)]*  
    (a) Ready  
@@ -260,6 +267,8 @@
 
 ## OS Concepts & Multiprogramming (20)
 
+### Previous Year Questions (20)
+
 1. **The ______ system may manage a high degree of interaction between processes and is very useful for high speed and real-time processing.** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 25 (ET: BIBM)]*  
    (a) strongly coupled and loosely cohesive  
    (b) loosely coupled and strongly cohesive  
@@ -442,6 +451,8 @@
 
 ## Linux Commands & Administration (16)
 
+### Previous Year Questions (16)
+
 1. **User passwords in Linux are stored as-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 100 (ET: N/A)]*  
    (a) Direct text data  
    (b) Encrypted using some sort of hashing function  
@@ -600,6 +611,8 @@
 
 ## Virtual Memory & Paging (14)
 
+### Previous Year Questions (14)
+
 1. **Which of the following page replacement algorithms suffers from Belady’s anomaly?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
    a) FIFO  
    b) LRU  
@@ -728,6 +741,8 @@
 
 ## Deadlock (8)
 
+### Previous Year Questions (8)
+
 1. **A system has 6 identical resources and N processes competing for them. Each process can request at most 2 resources. Which one of the following values of N could lead to a deadlock?** *[Combined Bank Officer (IT) 04.10.2024 compact it 12 (ET: BIBM)]*  
    (a) 1  
    (b) 2  
@@ -806,6 +821,8 @@
 
 ## File Systems & Disk Management (4)
 
+### Previous Year Questions (4)
+
 1. **A system has two IDE hard drives that are each divided into primary and extended partitions, which drive letter is assigned to the primary partition of the second drive?** *[Pubali Bank Limited Hardware Engineer 18.03.2023 compact it 42 (ET: N/A)]*  
    (a) C  
    (b) D  
@@ -843,6 +860,8 @@
    explanation: .INI files hold initialisation and configuration settings for Windows and its applications.
 
 ## Process Synchronization (2)
+
+### Previous Year Questions (2)
 
 1. **A counting semaphore was initialized to 10. Then 6 wait operations and 4 signal operations were completed on this semaphore. The resulting value of the semaphore is___** *[Combined Bank Officer (IT) 04.10.2024 compact it 13 (ET: BIBM)]*  
    (a) 0  

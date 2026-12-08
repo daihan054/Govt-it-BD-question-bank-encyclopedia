@@ -1,11 +1,11 @@
 # MCQ Question Count (Last 16 Years)
 
 Category and subcategory wise question count from every mcq paper in the [`mcq/`](../) folder.
-Sorted by count, highest first. Total **5111** questions.
+Sorted by count, highest first. Total **5112** questions.
 
 ## IT questions
 
-Total: **3589** questions.
+Total: **3590** questions.
 
 | Category | Subcategory | Questions |
 |---|---|---|
@@ -145,9 +145,9 @@ Total: **3589** questions.
 | | Full Stack & Web Servers | 5 |
 | | HTTP & Status Codes | 5 |
 | | CSS & Styling | 1 |
-| **Mechanical Engineering** | **— all subcategories —** | **38** |
+| **Mechanical Engineering** | **— all subcategories —** | **39** |
+| | Thermodynamics & Heat Transfer | 11 |
 | | Engineering Mechanics & Strength of Materials | 10 |
-| | Thermodynamics & Heat Transfer | 10 |
 | | Engineering Materials & Manufacturing | 7 |
 | | Machining & Workshop Practice | 6 |
 | | Industrial & Production Engineering | 3 |

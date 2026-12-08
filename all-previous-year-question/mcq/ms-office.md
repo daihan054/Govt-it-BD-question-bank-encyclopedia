@@ -2,18 +2,26 @@
 **Table of Contents** — 5 subtopics · 23 questions
 
 - [MS Excel (10)](#ms-excel-10)
+  - [Previous Year Questions (10)](#previous-year-questions-10)
 - [MS Word (5)](#ms-word-5)
+  - [Previous Year Questions (5)](#previous-year-questions-5)
 - [MS Office & Shortcuts (4)](#ms-office--shortcuts-4)
   - [General Computer & OS Knowledge (2)](#general-computer--os-knowledge-2)
+    - [Previous Year Questions (2)](#previous-year-questions-2)
   - [English Language & Literature (2)](#english-language--literature-2)
+    - [Previous Year Questions (2)](#previous-year-questions-2-1)
 - [MS PowerPoint (3)](#ms-powerpoint-3)
+  - [Previous Year Questions (3)](#previous-year-questions-3)
 - [MS Access (1)](#ms-access-1)
+  - [Previous Year Questions (1)](#previous-year-questions-1)
 
 <!-- TOC END -->
 
 ---
 
 ## MS Excel (10)
+
+### Previous Year Questions (10)
 
 1. **Which is the correct Addition formula in MS Excel?** *[BREB Assistant Programmer 2023 compact it 32 (ET: N/A)]*  
    (a) sum(C9:C12)  
@@ -77,6 +85,8 @@
 
 ## MS Word (5)
 
+### Previous Year Questions (5)
+
 1. **What is the range of Font Size available in Font Size drop down toolbar?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
    A. From 10 to Large 70  
    B. From 8 to Large 72  
@@ -111,6 +121,8 @@
 
 ### General Computer & OS Knowledge (2)
 
+#### Previous Year Questions (2)
+
 1. **(a) Write the Linux/Unix commands.** *[Dhaka Power Distribution Company Limited Assistant Engineer (ICT) Exam Date: 17.10.2025 Time: 1 Hour, Total Marks: 100 (MCQ: 20, Written: 8×10 = 80) [bitbox it book 235]]*
 
 2. **Which of the following is an example of system software? [ নিচের কোনটি সিস্টেম সফটওয়্যারের উদাহরণ? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 349]]*  
@@ -120,6 +132,8 @@
    (d) Photoshop
 
 ### English Language & Literature (2)
+
+#### Previous Year Questions (2)
 
 1. **The most famous romantic poet of English literature is-** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 406]]*  
    a. John Dryden  
@@ -134,6 +148,8 @@
    d) aggrandise
 
 ## MS PowerPoint (3)
+
+### Previous Year Questions (3)
 
 1. **Which file format can be added to a PowerPoint show?** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 170 (ET: N/A)]*  
    a) .jpg  
@@ -154,6 +170,8 @@
    d. Moving
 
 ## MS Access (1)
+
+### Previous Year Questions (1)
 
 1. **Which of the following is not a type of Microsoft Access Database object?** *[Bangladesh Bank Assistant Programmer 2011 compact it 274 (ET: N/A)]*  
    a. Table  

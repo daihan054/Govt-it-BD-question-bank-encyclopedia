@@ -3,18 +3,29 @@
 
 - [Cyber Attacks & Threats (21)](#cyber-attacks--threats-21)
   - [Cyber Attacks & Threats (17)](#cyber-attacks--threats-17)
+    - [Previous Year Questions (17)](#previous-year-questions-17)
   - [Security Devices & Firewalls (4)](#security-devices--firewalls-4)
+    - [Previous Year Questions (4)](#previous-year-questions-4)
 - [Cryptography (18)](#cryptography-18)
+  - [Previous Year Questions (18)](#previous-year-questions-18)
 - [Security Protocols (12)](#security-protocols-12)
+  - [Previous Year Questions (12)](#previous-year-questions-12)
 - [Malware & Security Threats (8)](#malware--security-threats-8)
+  - [Previous Year Questions (8)](#previous-year-questions-8)
 - [Security Principles (CIA Triad) (7)](#security-principles-cia-triad-7)
   - [Security Principles (CIA Triad) (6)](#security-principles-cia-triad-6)
+    - [Previous Year Questions (6)](#previous-year-questions-6)
   - [Off-topic / Misplaced (1)](#off-topic--misplaced-1)
+    - [Previous Year Questions (1)](#previous-year-questions-1)
 - [Cyber Ethics & Cyber Law (6)](#cyber-ethics--cyber-law-6)
   - [Cyber Ethics & Cyber Law (4)](#cyber-ethics--cyber-law-4)
+    - [Previous Year Questions (4)](#previous-year-questions-4-1)
   - [Off-topic / Misplaced (2)](#off-topic--misplaced-2)
+    - [Previous Year Questions (2)](#previous-year-questions-2)
 - [Web Security Vulnerabilities (4)](#web-security-vulnerabilities-4)
+  - [Previous Year Questions (4)](#previous-year-questions-4-2)
 - [Email Security & Spam (2)](#email-security--spam-2)
+  - [Previous Year Questions (2)](#previous-year-questions-2-1)
 
 <!-- TOC END -->
 
@@ -23,6 +34,8 @@
 ## Cyber Attacks & Threats (21)
 
 ### Cyber Attacks & Threats (17)
+
+#### Previous Year Questions (17)
 
 1. **An attacker sits between the sender and receiver and captures the information and retransmits to the receiver after some time without altering the information. This attack is called as ____** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 83 (ET: N/A)]*  
    a. Denial of service attack  
@@ -179,6 +192,8 @@
 
 ### Security Devices & Firewalls (4)
 
+#### Previous Year Questions (4)
+
 1. **In computers, why is Firewall used for?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 161 (ET: N/A)]*  
    A) Securing the computer  
    B) Data Transmission  
@@ -216,6 +231,8 @@
    explanation: An Intrusion Prevention System inspects traffic and blocks attacks; routers, switches and hubs are connectivity devices.
 
 ## Cryptography (18)
+
+### Previous Year Questions (18)
 
 1. **Which algorithm is used in email security?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xix (ET: DU)]*  
    (a) AES  
@@ -381,6 +398,8 @@
 
 ## Security Protocols (12)
 
+### Previous Year Questions (12)
+
 1. **Which of the items listed below is the least strong security protocol?** *[Combined Bank Officer (IT) 04.10.2024 compact it 14 (ET: BIBM)]*  
    (a) SFTP  
    (b) SMTP  
@@ -488,6 +507,8 @@
 
 ## Malware & Security Threats (8)
 
+### Previous Year Questions (8)
+
 1. **Software downloaded from internet and installed that is malicious is called-** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
    **Ans:** Malware
 
@@ -562,6 +583,8 @@
 
 ### Security Principles (CIA Triad) (6)
 
+#### Previous Year Questions (6)
+
 1. **Which of the following statements best describes how the principle would be broken if a computer was no longer accessible?** *[Combined Bank Officer (IT) 04.10.2024 compact it 13 (ET: BIBM)]*  
    (a) Availability  
    (b) Access control  
@@ -618,6 +641,8 @@
 
 ### Off-topic / Misplaced (1)
 
+#### Previous Year Questions (1)
+
 1. **Issuance of cash through terminal outside bank is an example of-** *[Probashi Kallyan Bank Programmer: 2019 compact it 213 (ET: AUST)]*  
    A) terminals  
    B) interfaces  
@@ -630,6 +655,8 @@
 ## Cyber Ethics & Cyber Law (6)
 
 ### Cyber Ethics & Cyber Law (4)
+
+#### Previous Year Questions (4)
 
 1. **Which of the following describes investigating moral conduct concerning the digital media landscape?** *[Combined Bank Officer (IT) 04.10.2024 compact it 13 (ET: BIBM)]*  
    (a) Cyber law  
@@ -666,6 +693,8 @@
 
 ### Off-topic / Misplaced (2)
 
+#### Previous Year Questions (2)
+
 1. **A student breaks the door of a professor's office to obtain a copy of the next day's examination. Define the type of security attack in this case.** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 128 (ET: N/A)]*  
    a) Snooping  
    b) Repudiation  
@@ -685,6 +714,8 @@
    explanation: Cyberchondria is the health anxiety people develop after repeatedly searching symptoms online and reading the worst possible diagnoses.
 
 ## Web Security Vulnerabilities (4)
+
+### Previous Year Questions (4)
 
 1. **How can we prevent SQL Injection Attack?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 131 (ET: N/A)]*  
    a) Show the database error to the users  
@@ -723,6 +754,8 @@
    explanation: Metasploit is the penetration-testing framework used to find and exploit SQL injection vulnerabilities.
 
 ## Email Security & Spam (2)
+
+### Previous Year Questions (2)
 
 1. **What kind of encryption is used for securing emails in transit?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xx (ET: DU)]*  
    (a) Symmetric Encryption  

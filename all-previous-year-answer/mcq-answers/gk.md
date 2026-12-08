@@ -3,20 +3,33 @@
 
 - [Everyday Science (202)](#everyday-science-202)
   - [Everyday Science (Physics, Chemistry, Biology & Astronomy) (84)](#everyday-science-physics-chemistry-biology--astronomy-84)
+    - [Previous Year Questions (84)](#previous-year-questions-84)
   - [Off-topic / Misplaced — Computer Science & IT Questions (72)](#off-topic--misplaced--computer-science--it-questions-72)
+    - [Previous Year Questions (72)](#previous-year-questions-72)
   - [Off-topic / Misplaced — Bangla Language & Literature (14)](#off-topic--misplaced--bangla-language--literature-14)
+    - [Previous Year Questions (14)](#previous-year-questions-14)
   - [Off-topic / Misplaced — General Knowledge & Current Affairs (12)](#off-topic--misplaced--general-knowledge--current-affairs-12)
+    - [Previous Year Questions (12)](#previous-year-questions-12)
   - [Off-topic / Misplaced — Mathematics & Aptitude (10)](#off-topic--misplaced--mathematics--aptitude-10)
+    - [Previous Year Questions (10)](#previous-year-questions-10)
   - [Off-topic / Misplaced — English Language & Grammar (10)](#off-topic--misplaced--english-language--grammar-10)
+    - [Previous Year Questions (10)](#previous-year-questions-10-1)
 - [Bangladesh Affairs (191)](#bangladesh-affairs-191)
   - [Bangladesh Affairs (189)](#bangladesh-affairs-189)
+    - [Previous Year Questions (189)](#previous-year-questions-189)
   - [Off-topic / Misplaced (2)](#off-topic--misplaced-2)
+    - [Previous Year Questions (2)](#previous-year-questions-2)
 - [International Affairs (145)](#international-affairs-145)
   - [International Affairs (138)](#international-affairs-138)
+    - [Previous Year Questions (138)](#previous-year-questions-138)
   - [Off-topic / Misplaced (7)](#off-topic--misplaced-7)
+    - [Previous Year Questions (7)](#previous-year-questions-7)
 - [Geography & Environment (31)](#geography--environment-31)
+  - [Previous Year Questions (31)](#previous-year-questions-31)
 - [Power Sector & Energy (Bangladesh) (28)](#power-sector--energy-bangladesh-28)
+  - [Previous Year Questions (28)](#previous-year-questions-28)
 - [Sports (20)](#sports-20)
+  - [Previous Year Questions (20)](#previous-year-questions-20)
 
 <!-- TOC END -->
 
@@ -25,6 +38,8 @@
 ## Everyday Science (202)
 
 ### Everyday Science (Physics, Chemistry, Biology & Astronomy) (84)
+
+#### Previous Year Questions (84)
 
 1. **ফটোগ্রাফিক প্লেটে আবরণ থাকে-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
    ক. সিলভার ব্রোমাইড  
@@ -680,8 +695,6 @@
    C. \text{h}/2\pi  
    D. 2\pi/\text{h}
 
-
-
    answer: C — h/2π  
    explanation: Bohr's condition gives L = nh/2π, and for the lowest orbit n = 1.
 
@@ -803,6 +816,8 @@
     explanation: আয়রন অক্সাইডের আধিক্যের কারণে `মঙ্গল` (Mars) গ্রহকে লাল গ্রহ (Red Planet) বলা হয়।
 
 ### Off-topic / Misplaced — Computer Science & IT Questions (72)
+
+#### Previous Year Questions (72)
 
 1. **নিচের কোনটি সর্বোচ্চ?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
    (ক) ১ গিগাবাইট  
@@ -1519,6 +1534,8 @@ return 0;** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT);
 
 ### Off-topic / Misplaced — Bangla Language & Literature (14)
 
+#### Previous Year Questions (14)
+
 1. **একাধিক স্বাধীন বাক্যকে একটি বাক্যে লিখলে সেগুলোর মাঝখানে কোন চিহ্ন বসে?** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 341]]*  
    (a) হাইফেন  
    (b) সেমিকোলন  
@@ -1647,6 +1664,8 @@ return 0;** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT);
 
 ### Off-topic / Misplaced — General Knowledge & Current Affairs (12)
 
+#### Previous Year Questions (12)
+
 1. **** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 316]]*  
    (ক) হাওয়াই দ্বীপপুঞ্জ কোন রাষ্ট্রের অংশ?  
    (02)  
@@ -1758,6 +1777,8 @@ return 0;** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT);
 
 ### Off-topic / Misplaced — Mathematics & Aptitude (10)
 
+#### Previous Year Questions (10)
+
 1. **If x = 2 and y = 3, what is the value of 2x^2 + 3y^2? [ যদি x = 2 এবং y = 3, তাহলে 2x^2 + 3y^2 কত হবে?]** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 219]]*  
    (a) 25  
    (b) 30  
@@ -1853,6 +1874,8 @@ return 0;** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT);
 
 ### Off-topic / Misplaced — English Language & Grammar (10)
 
+#### Previous Year Questions (10)
+
 1. **He said, “Can you sing?” And I said, “No.”** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 344]]*  
    (a) He asked me that could I sing and I refused.  
    (b) He asked me if I could sing and I said that I couldn't.  
@@ -1946,6 +1969,8 @@ return 0;** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT);
 ## Bangladesh Affairs (191)
 
 ### Bangladesh Affairs (189)
+
+#### Previous Year Questions (189)
 
 1. **বাংলাদেশের মোট উপজেলা কতটি?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
    a) 492  
@@ -3596,6 +3621,8 @@ return 0;** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT);
 
 ### Off-topic / Misplaced (2)
 
+#### Previous Year Questions (2)
+
 1. **Which one is not correct?** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
    ক. A+0=A  
    খ. A.1=A  
@@ -3617,6 +3644,8 @@ return 0;** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT);
 ## International Affairs (145)
 
 ### International Affairs (138)
+
+#### Previous Year Questions (138)
 
 1. **Who won Nobel Peace prize in 2024?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)]*  
    (a) David Baker  
@@ -4935,6 +4964,8 @@ return 0;** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT);
 
 ### Off-topic / Misplaced (7)
 
+#### Previous Year Questions (7)
+
 1. **গ) কোনো বিক্রেতাকে ৩.২৫ টাকা, ৪.৭৫ টাকা এবং ১১.৫০ টাকা একই ধরনের মুদ্রা দ্বারা পরিশোধ করতে গেলে সবচেয়ে বড় কত পয়সার মুদ্রার প্রয়োজন?** *[BARC Post: Programmer Exam Taker: BARC Time: 1 Hour; Date: 4 Oct, 2025 Full Marks: 40 [bitbox it book 162]]*  
    ঘ) নদী ও স্রোতের ম্যাথ। __(BARC Post: Programmer Exam Taker: BARC Time: 1 Hour; Date: 4 Oct, 2025 Full Marks:  
    40) [bitbox it book 162]__  
@@ -5041,6 +5072,8 @@ return 0;** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT);
    explanation: Integration testing combines modules to check that they pass data and call each other correctly across their interfaces.
 
 ## Geography & Environment (31)
+
+### Previous Year Questions (31)
 
 1. **Which connect the two Sea in Suez Canal?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)]*  
    (a) Arabian Sea and Mediterranean Sea  
@@ -5324,6 +5357,8 @@ return 0;** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT);
 
 ## Power Sector & Energy (Bangladesh) (28)
 
+### Previous Year Questions (28)
+
 1. **ইজিসিবি'র মোট বিদ্যুৎ ক্ষমতা প্রায় কত মেগাওয়াট (প্রায়)?** *[EGCB Sub-Assistant Engineer (ICT) 2022 compact it 63 (ET: BUET)]*  
    (ক) ৮৫০ মে: ও:  
    (খ) ৯০০ মে: ও:  
@@ -5558,6 +5593,8 @@ return 0;** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT);
     explanation: মজুদ বিবেচনায় বাংলাদেশের সবচেয়ে বড় গ্যাসক্ষেত্র হলো তিতাস গ্যাসক্ষেত্র (ব্রাহ্মণবাড়িয়া)।
 
 ## Sports (20)
+
+### Previous Year Questions (20)
 
 1. **Who is first ICC ODI men's world Cup winner captain?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)]*  
    (a) Clive Lloyd  

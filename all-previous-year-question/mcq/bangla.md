@@ -3,22 +3,39 @@
 
 - [বাংলা ব্যাকরণ (187)](#বাংলা-ব্যাকরণ-187)
   - [শব্দ গঠন, শ্রেণি ও উৎস (Word Formation, Classification & Origin) (41)](#শব্দ-গঠন-শ্রেণি-ও-উৎস-word-formation-classification--origin-41)
+    - [Previous Year Questions (41)](#previous-year-questions-41)
   - [শব্দার্থ, সমার্থক ও বিপরীত শব্দ (Word Meaning, Synonyms & Antonyms) (32)](#শব্দার্থ-সমার্থক-ও-বিপরীত-শব্দ-word-meaning-synonyms--antonyms-32)
+    - [Previous Year Questions (32)](#previous-year-questions-32)
   - [ধ্বনিতত্ত্ব ও ভাষার মৌলিক উপাদান (Phonetics & Language Fundamentals) (26)](#ধ্বনিতত্ত্ব-ও-ভাষার-মৌলিক-উপাদান-phonetics--language-fundamentals-26)
+    - [Previous Year Questions (26)](#previous-year-questions-26)
   - [বাক্য ও বাক্যতত্ত্ব (Sentence Structure & Syntax) (18)](#বাক্য-ও-বাক্যতত্ত্ব-sentence-structure--syntax-18)
+    - [Previous Year Questions (18)](#previous-year-questions-18)
   - [বানান ও শুদ্ধিকরণ (17)](#বানান-ও-শুদ্ধিকরণ-17)
+    - [Previous Year Questions (17)](#previous-year-questions-17)
   - [সমাস (17)](#সমাস-17)
+    - [Previous Year Questions (17)](#previous-year-questions-17-1)
   - [সন্ধি ও বিচ্ছেদ (14)](#সন্ধি-ও-বিচ্ছেদ-14)
+    - [Previous Year Questions (14)](#previous-year-questions-14)
   - [কারক ও বিভক্তি (12)](#কারক-ও-বিভক্তি-12)
+    - [Previous Year Questions (12)](#previous-year-questions-12)
   - [Off-topic / Misplaced (10)](#off-topic--misplaced-10)
+    - [Previous Year Questions (10)](#previous-year-questions-10)
 - [বাংলা সাহিত্য (130)](#বাংলা-সাহিত্য-130)
+  - [Previous Year Questions (130)](#previous-year-questions-130)
 - [বাগধারা ও প্রবাদ (19)](#বাগধারা-ও-প্রবাদ-19)
+  - [Previous Year Questions (19)](#previous-year-questions-19)
 - [এক কথায় প্রকাশ (6)](#এক-কথায়-প্রকাশ-6)
+  - [Previous Year Questions (6)](#previous-year-questions-6)
 - [কারক ও বিভক্তি (4)](#কারক-ও-বিভক্তি-4)
+  - [Previous Year Questions (4)](#previous-year-questions-4)
 - [সন্ধি ও বিচ্ছেদ (3)](#সন্ধি-ও-বিচ্ছেদ-3)
+  - [Previous Year Questions (3)](#previous-year-questions-3)
 - [বাংলা ভাষা বিষয়ক তথ্য (3)](#বাংলা-ভাষা-বিষয়ক-তথ্য-3)
+  - [Previous Year Questions (3)](#previous-year-questions-3-1)
 - [সমাস (2)](#সমাস-2)
+  - [Previous Year Questions (2)](#previous-year-questions-2)
 - [বানান ও শুদ্ধিকরণ (2)](#বানান-ও-শুদ্ধিকরণ-2)
+  - [Previous Year Questions (2)](#previous-year-questions-2-1)
 
 <!-- TOC END -->
 
@@ -27,6 +44,8 @@
 ## বাংলা ব্যাকরণ (187)
 
 ### শব্দ গঠন, শ্রেণি ও উৎস (Word Formation, Classification & Origin) (41)
+
+#### Previous Year Questions (41)
 
 1. **'জলধি' কোন শব্দ?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
    a) যৌগিক  
@@ -271,6 +290,8 @@
 
 ### শব্দার্থ, সমার্থক ও বিপরীত শব্দ (Word Meaning, Synonyms & Antonyms) (32)
 
+#### Previous Year Questions (32)
+
 1. **‘Lyric’ শব্দের প্রতিশব্দ-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*  
    ক. সংগীত  
    খ. সুর  
@@ -452,6 +473,8 @@
 
 ### ধ্বনিতত্ত্ব ও ভাষার মৌলিক উপাদান (Phonetics & Language Fundamentals) (26)
 
+#### Previous Year Questions (26)
+
 1. **বড় থেকে বড্ড কোন ধরনের পরিবর্তন?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*  
    ক. বিষমীভবন  
    খ. সমীভবন  
@@ -609,6 +632,8 @@
 
 ### বাক্য ও বাক্যতত্ত্ব (Sentence Structure & Syntax) (18)
 
+#### Previous Year Questions (18)
+
 1. **ইঙ্গিতময়, অর্থপূর্ণ, ভাবঘন বাক্যকে সম্প্রসারিত করার নাম কী?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
    a) সারাংশ  
    b) সারমর্ম  
@@ -717,6 +742,8 @@
 
 ### বানান ও শুদ্ধিকরণ (17)
 
+#### Previous Year Questions (17)
+
 1. **নিচের কোন বানানটি শুদ্ধ?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
    a) নীরিহ  
    b) নিরইহ  
@@ -816,6 +843,8 @@
 
 ### সমাস (17)
 
+#### Previous Year Questions (17)
+
 1. **'সপ্তাহ' কোন সমাস?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
    ক. দ্বন্দ্ব  
    খ. তৎপুরুষ  
@@ -912,6 +941,8 @@
 
 ### সন্ধি ও বিচ্ছেদ (14)
 
+#### Previous Year Questions (14)
+
 1. **তন্ময় এর সন্ধি বিচ্ছেদ কি?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 9 (ET: BIBM)]*  
    a) তদ্ + ময়  
    b) তন্ + অময়  
@@ -991,6 +1022,8 @@
 
 ### কারক ও বিভক্তি (12)
 
+#### Previous Year Questions (12)
+
 1. **আরিফ বই পড়ে। "বই" শব্দটি কোন কারক ও বিভক্তি?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
    a) কর্মকারকে শূন্য  
    b) করণকারকে শূন্য  
@@ -1062,6 +1095,8 @@
    ঘ) অপাদান কারক
 
 ### Off-topic / Misplaced (10)
+
+#### Previous Year Questions (10)
 
 1. **'RAPIS' শব্দটি সাজালে হয়;** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
    ক. মহাসাগর  
@@ -1162,6 +1197,8 @@
    (d) to have seen
 
 ## বাংলা সাহিত্য (130)
+
+### Previous Year Questions (130)
 
 1. **মীর মশাররফ হোসেনের “বিষাদ সিন্ধু” একটি-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*  
    ক. কাব্যগ্রন্থ  
@@ -1930,6 +1967,8 @@
 
 ## বাগধারা ও প্রবাদ (19)
 
+### Previous Year Questions (19)
+
 1. **‘ইতর-বিশেষ’ বলতে বুঝায়-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*  
    ক. দুর্বৃত্ত  
    খ. অপদার্থ  
@@ -2041,6 +2080,8 @@
 
 ## এক কথায় প্রকাশ (6)
 
+### Previous Year Questions (6)
+
 1. **যা সহজে উত্তীর্ণ হওয়া যায় না-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*  
    ক. দুর্গম  
    খ. দুর্জয়  
@@ -2076,6 +2117,8 @@
 
 ## কারক ও বিভক্তি (4)
 
+### Previous Year Questions (4)
+
 1. **'ঘোড়া গাড়ি টানে।' কোন কারক?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 46]]*  
    ক. কর্তৃকারক  
    খ. কর্মকারক  
@@ -2101,6 +2144,8 @@
 
 ## সন্ধি ও বিচ্ছেদ (3)
 
+### Previous Year Questions (3)
+
 1. **'মাথাঘষা' শব্দটির সঠিক সন্ধি-বিচ্ছেদ কোনটি?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 46]]*  
    ক. মাথা+আয়  
    খ মাথা+য়  
@@ -2120,6 +2165,8 @@
    (d) কোনটিই নয়
 
 ## বাংলা ভাষা বিষয়ক তথ্য (3)
+
+### Previous Year Questions (3)
 
 1. **ভাষাভাষী জনসংখ্যার দিক দিয়ে বাংলা ভাষার অবস্থান-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
    ক. ৫ম  
@@ -2141,6 +2188,8 @@
 
 ## সমাস (2)
 
+### Previous Year Questions (2)
+
 1. **'সপ্তাহ' কোন সমাস?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 405]]*  
    ক. দ্বন্দ্ব  
    খ. তৎপুরুষ  
@@ -2154,6 +2203,8 @@
    (d) জীবনানন্দ
 
 ## বানান ও শুদ্ধিকরণ (2)
+
+### Previous Year Questions (2)
 
 1. **নিচের কোন বানানটি শুদ্ধ?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 46]]*  
    ক. মুমুর্ষু  

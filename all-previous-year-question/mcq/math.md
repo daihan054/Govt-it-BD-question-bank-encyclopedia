@@ -3,29 +3,49 @@
 
 - [Algebra (58)](#algebra-58)
   - [Core Algebra & Equations (52)](#core-algebra--equations-52)
+    - [Previous Year Questions (52)](#previous-year-questions-52)
   - [Off-topic / Misplaced (CS, OS & Security) (6)](#off-topic--misplaced-cs-os--security-6)
+    - [Previous Year Questions (6)](#previous-year-questions-6)
 - [Geometry (32)](#geometry-32)
+  - [Previous Year Questions (32)](#previous-year-questions-32)
 - [Percentage, Profit & Loss (30)](#percentage-profit--loss-30)
   - [Percentage, Profit, Loss & Interest (27)](#percentage-profit-loss--interest-27)
+    - [Previous Year Questions (27)](#previous-year-questions-27)
   - [Off-topic / Misplaced (GK, Web & Security) (3)](#off-topic--misplaced-gk-web--security-3)
+    - [Previous Year Questions (3)](#previous-year-questions-3)
 - [Arithmetic & Number Series (17)](#arithmetic--number-series-17)
+  - [Previous Year Questions (17)](#previous-year-questions-17)
 - [Analytical Reasoning (13)](#analytical-reasoning-13)
   - [Analytical Reasoning Puzzles (7)](#analytical-reasoning-puzzles-7)
+    - [Previous Year Questions (7)](#previous-year-questions-7)
   - [Off-topic / Misplaced (Computer Architecture & Testing) (6)](#off-topic--misplaced-computer-architecture--testing-6)
+    - [Previous Year Questions (6)](#previous-year-questions-6-1)
 - [Time, Work & Distance (11)](#time-work--distance-11)
+  - [Previous Year Questions (11)](#previous-year-questions-11)
 - [Time & Work (11)](#time--work-11)
   - [Time & Work Rate Problems (6)](#time--work-rate-problems-6)
+    - [Previous Year Questions (6)](#previous-year-questions-6-2)
   - [Off-topic / Misplaced (Networking & GK) (5)](#off-topic--misplaced-networking--gk-5)
+    - [Previous Year Questions (5)](#previous-year-questions-5)
 - [Set Theory (10)](#set-theory-10)
+  - [Previous Year Questions (10)](#previous-year-questions-10)
 - [Ratio & Proportion (8)](#ratio--proportion-8)
+  - [Previous Year Questions (8)](#previous-year-questions-8)
 - [Average & Age Problems (7)](#average--age-problems-7)
+  - [Previous Year Questions (7)](#previous-year-questions-7-1)
 - [Speed, Time & Distance (7)](#speed-time--distance-7)
+  - [Previous Year Questions (7)](#previous-year-questions-7-2)
 - [Basic Arithmetic (7)](#basic-arithmetic-7)
   - [Basic Arithmetic Problems (6)](#basic-arithmetic-problems-6)
+    - [Previous Year Questions (6)](#previous-year-questions-6-3)
   - [Off-topic / Misplaced (Bangla Vocabulary) (1)](#off-topic--misplaced-bangla-vocabulary-1)
+    - [Previous Year Questions (1)](#previous-year-questions-1)
 - [Permutation & Combination (6)](#permutation--combination-6)
+  - [Previous Year Questions (6)](#previous-year-questions-6-4)
 - [Trigonometry (6)](#trigonometry-6)
+  - [Previous Year Questions (6)](#previous-year-questions-6-5)
 - [Probability & Statistics (5)](#probability--statistics-5)
+  - [Previous Year Questions (5)](#previous-year-questions-5-1)
 
 <!-- TOC END -->
 
@@ -34,6 +54,8 @@
 ## Algebra (58)
 
 ### Core Algebra & Equations (52)
+
+#### Previous Year Questions (52)
 
 1. **২০ মিটার দৈর্ঘ্যের একটি মেঝেতে কার্পেট বিছাতে ৭৫০০ টাকা খরচ হয়। যদি প্রস্থ ৪ মিটার কম হতো, তাহলে ৬০০০ টাকা খরচ হতো। মেঝেটির প্রস্থ কত?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*
 
@@ -361,6 +383,8 @@
 
 ### Off-topic / Misplaced (CS, OS & Security) (6)
 
+#### Previous Year Questions (6)
+
 1. **Which search algorithm expands nodes level by level before moving deeper? [ কোন সার্চ অ্যালগরিদমটি নোডগুলোকে স্তর (level) অনুযায়ী প্রসারিত করে তারপর গভীরে যায়?]** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 217]]*  
    (a) DFS  
    (b) BFS  
@@ -398,6 +422,8 @@
    (d) Merge sort
 
 ## Geometry (32)
+
+### Previous Year Questions (32)
 
 1. **একটি ষড়ভুজের বাহুগুলোকে একই দিকে বর্ধিত করলে উৎপন্ন বহিঃস্থ কোণসমূহের সমষ্টি কত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
    ক. ১২০°  
@@ -595,6 +621,8 @@
 
 ### Percentage, Profit, Loss & Interest (27)
 
+#### Previous Year Questions (27)
+
 1. **৮০ লক্ষ জনসংখ্যার একটি দেশে প্রতি হাজারে ৩০ জন মানুষ জন্মগ্রহণ করে। ৩ বছর পর দেশটির মোট জনসংখ্যা কত হবে?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*
 
 2. **Mr. X uses 30% of his salary for one expense, 20% for another, and 10% for another. His remaining amount is 12,000 Taka. What is his total salary?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)]*  
@@ -760,6 +788,8 @@
 
 ### Off-topic / Misplaced (GK, Web & Security) (3)
 
+#### Previous Year Questions (3)
+
 1. **কোন বোমায় মানুষ মরে, কিন্তু কোন স্থাপনার ক্ষতি হয় না?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 404]]*  
    ক. নাপাম  
    খ. নিউট্রন  
@@ -771,6 +801,8 @@
 3. **SQL ইনজেকশন Attack কি এবং এটি কিভাবে ক্ষতি করে?** *[Petro bangla (Bangladesh Oil, Gas & Mineral Corporation) Post: Sub Assistant Enginner; Date: 07 June, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 476]]*
 
 ## Arithmetic & Number Series (17)
+
+### Previous Year Questions (17)
 
 1. **তিন ক্রমের ম্যাজিক বর্গে ম্যাজিক সংখ্যা কোনটি?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
    a) ১২  
@@ -876,6 +908,8 @@
 
 ### Analytical Reasoning Puzzles (7)
 
+#### Previous Year Questions (7)
+
 1. **A went 5 meters to the north, then 3 meters to the east, and then 2 meters to the south. What is the distance from A's starting point to his final position?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)]*  
    (a) 4.24 meters  
    (b) 5.24 meters  
@@ -952,6 +986,8 @@
 
 ### Off-topic / Misplaced (Computer Architecture & Testing) (6)
 
+#### Previous Year Questions (6)
+
 1. **Which of the following is an appropriate CPU operation associated with cache memory? [ Cache memory-এর সাথে সম্পর্কিত CPU-এর কোন অপারেশনটি সঠিক?]** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 213]]*  
    (a) When a cache hit occurs, the CPU fetches data from ROM.  
    (b) When a cache hit occurs, the CPU fetches data from main memory.  
@@ -989,6 +1025,8 @@
    (d) Warehouse
 
 ## Time, Work & Distance (11)
+
+### Previous Year Questions (11)
 
 1. **A pipe can fill a tank in 4 hours, and another pipe can fill it in 6 hours. How much time will they take to fill the tank together?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)]*  
    (a) 40 hours  
@@ -1060,6 +1098,8 @@
 
 ### Time & Work Rate Problems (6)
 
+#### Previous Year Questions (6)
+
 1. **যদি ৬ জন পুরুষ ও ৮ জন ছেলে একটি কাজ ১০ দিনে শেষ করতে পারে, এবং ২৬ জন পুরুষ ও ৪৮ জন ছেলে সেই একই কাজ ২ দিনে শেষ করতে পারে, তবে ১৫ জন পুরুষ ও ২০ জন ছেলে ঐ কাজ কত দিনে শেষ করতে পারবে?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 47]]*  
    ক. ৪ দিন  
    খ. ৫ দিন  
@@ -1104,6 +1144,8 @@
 
 ### Off-topic / Misplaced (Networking & GK) (5)
 
+#### Previous Year Questions (5)
+
 1. **Which device operates at Layer 2 of OSI? [ কোন ডিভাইস OSI Layer 2-এ কাজ করে?]** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 218]]*  
    (a) Switch  
    (b) Hub  
@@ -1131,6 +1173,8 @@
    (d) 300 miles
 
 ## Set Theory (10)
+
+### Previous Year Questions (10)
 
 1. **Two sets are called disjoint if their ______ is an empty set.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*  
    (ক) Union  
@@ -1194,6 +1238,8 @@
 
 ## Ratio & Proportion (8)
 
+### Previous Year Questions (8)
+
 1. **The ratio of milk and water in 64 liters of a mixture is 5:3. What amount of water is added to make the ratio 3:5?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
    a) 42\frac{2}{3}  
    b) 50\frac{5}{2}  
@@ -1244,6 +1290,8 @@
 
 ## Average & Age Problems (7)
 
+### Previous Year Questions (7)
+
 1. **The father's age is 36 and the son's age is 16. How many years ago was the father's age three times the son's age?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)]*  
    (a) 6 years ago  
    (b) 36 years ago  
@@ -1288,6 +1336,8 @@
    ঘ) ১০
 
 ## Speed, Time & Distance (7)
+
+### Previous Year Questions (7)
 
 1. **সান্দ্রতা (Viscosity) কী?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 46]]*  
    ক. তরলের প্রবাহের মসৃণতা  
@@ -1337,6 +1387,8 @@
 
 ### Basic Arithmetic Problems (6)
 
+#### Previous Year Questions (6)
+
 1. **তিন বছর আগে স্বামী, স্ত্রী ও তাদের সন্তানের গড় বয়স ছিল ২৭ বছর এবং পাঁচ বছর আগে স্ত্রী ও সন্তানের গড় বয়স ছিল ২০ বছর। স্বামীর বর্তমান বয়স কত?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 48]]*  
    ক. ৩৫ বছর  
    খ. ৪০ বছর  
@@ -1375,6 +1427,8 @@
 
 ### Off-topic / Misplaced (Bangla Vocabulary) (1)
 
+#### Previous Year Questions (1)
+
 1. **যে স্বামীর স্ত্রী প্রবাসে থাকে তাকে কী বলে?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 405]]*  
    ক. প্রোষিতভর্তৃকা  
    খ. প্রোষিতা  
@@ -1382,6 +1436,8 @@
    ঘ. প্রোষিতপত্নীক
 
 ## Permutation & Combination (6)
+
+### Previous Year Questions (6)
 
 1. **In how many ways can a group of 5 men and 2 women be made out of a total of 7 men and 3 women?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)]*  
    (a) 45  
@@ -1422,6 +1478,8 @@
 
 ## Trigonometry (6)
 
+### Previous Year Questions (6)
+
 1. **\sec A + \tan A = 5/2 হলে \sec A - \tan A = ?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
    ক. 1/2  
    খ. 1/5  
@@ -1456,6 +1514,8 @@
    ঘ) −1/a
 
 ## Probability & Statistics (5)
+
+### Previous Year Questions (5)
 
 1. **The mode and mean is given by 7 and 8 respectively. Then the median is:** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
    (ক) 1/13  

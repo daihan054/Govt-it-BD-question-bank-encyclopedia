@@ -2,25 +2,47 @@
 **Table of Contents** — 10 subtopics · 279 questions
 
 - [Number Systems & Binary Arithmetic (89)](#number-systems--binary-arithmetic-89)
+  - [Previous Year Questions (63)](#previous-year-questions-63)
+  - [Practice Questions (26)](#practice-questions-26)
 - [Boolean Algebra & Simplification (43)](#boolean-algebra--simplification-43)
+  - [Previous Year Questions (8)](#previous-year-questions-8)
+  - [Practice Questions (35)](#practice-questions-35)
 - [Logic Gates & Universal Gates (38)](#logic-gates--universal-gates-38)
   - [Core Logic Gates & Universal Gates (37)](#core-logic-gates--universal-gates-37)
+    - [Previous Year Questions (20)](#previous-year-questions-20)
+    - [Practice Questions (17)](#practice-questions-17)
   - [Off-topic / Misplaced Content (1)](#off-topic--misplaced-content-1)
+    - [Previous Year Questions (1)](#previous-year-questions-1)
 - [Sequential Circuits (Flip-Flops) (34)](#sequential-circuits-flip-flops-34)
+  - [Previous Year Questions (7)](#previous-year-questions-7)
+  - [Practice Questions (27)](#practice-questions-27)
 - [Counters & Shift Registers (18)](#counters--shift-registers-18)
+  - [Practice Questions (18)](#practice-questions-18)
 - [Binary Codes (BCD, Gray, Excess-3) (13)](#binary-codes-bcd-gray-excess-3-13)
+  - [Previous Year Questions (1)](#previous-year-questions-1-1)
+  - [Practice Questions (12)](#practice-questions-12)
 - [Digital Logic & Number Systems (12)](#digital-logic--number-systems-12)
   - [Core Digital Logic & Number Systems (10)](#core-digital-logic--number-systems-10)
+    - [Previous Year Questions (4)](#previous-year-questions-4)
+    - [Practice Questions (6)](#practice-questions-6)
   - [Off-topic / Misplaced Content (2)](#off-topic--misplaced-content-2)
+    - [Previous Year Questions (2)](#previous-year-questions-2)
 - [Logic Families & Digital ICs (12)](#logic-families--digital-ics-12)
+  - [Practice Questions (12)](#practice-questions-12-1)
 - [Combinational Circuits (MUX, Decoder) (11)](#combinational-circuits-mux-decoder-11)
+  - [Previous Year Questions (3)](#previous-year-questions-3)
+  - [Practice Questions (8)](#practice-questions-8)
 - [Adders & Arithmetic Circuits (9)](#adders--arithmetic-circuits-9)
+  - [Previous Year Questions (1)](#previous-year-questions-1-2)
+  - [Practice Questions (8)](#practice-questions-8-1)
 
 <!-- TOC END -->
 
 ---
 
 ## Number Systems & Binary Arithmetic (89)
+
+### Previous Year Questions (63)
 
 1. **What is the 2's complement of (65)_{16} number?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xix (ET: DU)]*  
    (a) 10011011  
@@ -317,259 +339,263 @@
    C) 47  
    D) 53
 
-48. **The 2's complement representation of -17 is** *[nipu bhai mcq 193]*  
-   (a) 101110  
-   (b) 111110  
-   (c) 101111  
-   (d) 110001
-
-49. **The number of 1s in the binary representation of (3× 4096 + 15×256 + 5× 16 + 3) are** *[nipu bhai mcq 194]*  
-   (a) 8  
-   (b) 9  
-   (c) 10  
-   (d) 12
-
-50. **Convert: (1E.53)$_{16}$ = (?)$_8$** *[Senior Officer (IT) 2026 nipu bhai mcq 194]*  
+48. **Convert: (1E.53)$_{16}$ = (?)$_8$** *[Senior Officer (IT) 2026 nipu bhai mcq 194]*  
    (a) (35.246)$_8$  
    (b) (46.246)$_8$  
    (c) (26.246)$_8$  
    (d) (36.246)$_8$
 
-51. **Zero has two representation in** *[nipu bhai mcq 194]*  
-   (a) Sign magnitude  
-   (b) 1's complement  
-   (c) 2's complement  
-   (d) Both (a) and (b)
-
-52. **The 2's complement representation of (539)$_{10}$ in hexadecimal is** *[nipu bhai mcq 195]*  
-   (a) ABE  
-   (b) DBC  
-   (c) DE5  
-   (d) 9E7
-
-53. **The decimal value 0.25** *[nipu bhai mcq 195]*  
-   (a) Is equivalent to the binary value 0.1  
-   (b) is equivalent to the binary value 0.01  
-   (c) is equivalent to the binary value 0.00111  
-   (d) Cannot be represented precisely in binary
-
-54. **A half byte is known as** *[nipu bhai mcq 195]*  
-   (a) Bug  
-   (b) Nibble  
-   (c) Data  
-   (d) Bit
-
-55. **The square 23 (answer in octol).** *[nipu bhai mcq 195]*  
-   (a) 529  
-   (b) 539  
-   (c) 551  
-   (d) 650
-
-56. **If (123)$_5$ = (X3)$_Y$ then the number of possible values of x is** *[nipu bhai mcq 196]*  
-   (a) 4  
-   (b) 3  
-   (c) 2  
-   (d) 1
-
-57. **The binary equivalent of the decimal number 0.4375 is** *[nipu bhai mcq 196]*  
-   (a) 0.0111  
-   (b) 0.1011  
-   (c) 0.1100  
-   (d) 0.1010
-
-58. **Negative numbers can't be represented in** *[nipu bhai mcq 196]*  
-   (a) Signed magnitude form  
-   (b) 1's complement form  
-   (c) 2's complement form  
-   (d) None of these
-
-59. **(10110011100011110000)$_2$ in base 32 is** *[nipu bhai mcq 196]*  
-   (a) 2214716  
-   (b) 1192331  
-   (c) 119716  
-   (d) 11142316
-
-60. **(1101101.1011)$_2$ = ( )$_{10}$** *[nipu bhai mcq 197]*  
-   (a) 109.6875  
-   (b) 109.7865  
-   (c) 109.6880  
-   (d) 119.08
-
-61. **The decimal number + 122 is expressed in 2's complement form as** *[nipu bhai mcq 197]*  
-   (a) 01111010  
-   (b) 10000101  
-   (c) 01001011  
-   (d) 01110010
-
-62. **The 9's complement of 33 is** *[nipu bhai mcq 197]*  
-   (a) 33  
-   (b) 44  
-   (c) 39  
-   (d) 66
-
-63. **The 10's complement of 15 is** *[nipu bhai mcq 197]*  
-   (a) 85  
-   (b) 65  
-   (c) 45  
-   (d) 25
-
-64. **The binary equivalent of (33)$_{10}$** *[nipu bhai mcq 197]*  
-   (a) 100001  
-   (b) 0010001  
-   (c) 100011  
-   (d) None of these
-
-65. **1101 – 0011 = ?** *[nipu bhai mcq 198]*  
-   (a) 0110  
-   (b) 0101  
-   (c) 1010  
-   (d) 0111
-
-66. **Convert: 15$_{10}$ = (?)$_2$** *[Senior Officer (IT) 2026 nipu bhai mcq 198]*  
+49. **Convert: 15$_{10}$ = (?)$_2$** *[Senior Officer (IT) 2026 nipu bhai mcq 198]*  
    (a) 1010  
    (b) 1111  
    (c) 1101  
    (d) 1001
 
-67. **Calculate: 1010$_2$ - 10$_2$ = (?)$_2$** *[Senior Officer (IT) 2026 nipu bhai mcq 198]*  
+50. **Calculate: 1010$_2$ - 10$_2$ = (?)$_2$** *[Senior Officer (IT) 2026 nipu bhai mcq 198]*  
    (a) 1110$_2$  
    (b) 1000$_2$  
    (c) 0110$_2$  
    (d) 1010$_2$
 
-68. **The result of the addition of the binary numbers 1101.111 and 1100.010 is** *[nipu bhai mcq 198]*  
-   (a) 11011.111  
-   (b) 11010.111  
-   (c) 11010.001  
-   (d) 11011.010
-
-69. **With 2's complement representation, the range of values that can be represented on the data bus of 8-bit microprocessor is given by** *[nipu bhai mcq 199]*  
-   (a) –128 to +127  
-   (b) –127 to +128  
-   (c) –127 to +127  
-   (d) –256 to +256
-
-70. **Determine the value of x if (211)$_x$ = (152)$_8$** *[nipu bhai mcq 225]*  
-   (a) –7.5  
-   (b) – 6.5  
-   (c) 7  
-   (d) 0
-
-71. **Multiplication of (296)$_{12}$ and (57)$_{12}$ is** *[nipu bhai mcq 225]*  
-   (a) 11706  
-   (b) 13706  
-   (c) 12706  
-   (d) None of these
-
-72. **(11)$_2$ + (22)$_3$ + (44)$_5$ + (66)$_7$ is** *[nipu bhai mcq 225]*  
-   (a) (55)$_6$  
-   (b) (155)$_6$  
-   (c) (555)$_6$  
-   (d) None of these
-
-73. **10th element of base-3 number system is** *[nipu bhai mcq 225]*  
-   (a) 22  
-   (b) 12  
-   (c) 100  
-   (d) None of these
-
-74. **What is the correct binary representation of the IP address 192.168.1.1** *[Officer (IT) 2026 nipu bhai mcq 226]*  
+51. **What is the correct binary representation of the IP address 192.168.1.1** *[Officer (IT) 2026 nipu bhai mcq 226]*  
    (a) 11000000.10101110.00000001.00000001  
    (b) 10100000.10101000.00000001.00000001  
    (c) 11000000.10001000.00000001.00000001  
    (d) 11000000.10101000.00000001.00000001
 
-75. **What is the decimal value of binary number 111?** *[Officer (IT) 2026 nipu bhai mcq 226]*  
+52. **What is the decimal value of binary number 111?** *[Officer (IT) 2026 nipu bhai mcq 226]*  
    (a) 3  
    (b) 5  
    (c) 7  
    (d) 9
 
-76. **When the hexadecimal value ABCD in a 32-bit register is logically shifted right by two bits, which of the following is the resulting hexadecimal value?** *[Senior Officer (IT) 2025 nipu bhai mcq 226]*  
+53. **When the hexadecimal value ABCD in a 32-bit register is logically shifted right by two bits, which of the following is the resulting hexadecimal value?** *[Senior Officer (IT) 2025 nipu bhai mcq 226]*  
    (a) 2AF3  
    (b) 6AF3  
    (c) AF34  
    (d) EAF3
 
-77. **For two 8-bit signed integers A and B in 2's complement format, which of the following will cause an overflow when A and B are added?** *[Senior Officer (IT) 2025 nipu bhai mcq 226]*  
+54. **For two 8-bit signed integers A and B in 2's complement format, which of the following will cause an overflow when A and B are added?** *[Senior Officer (IT) 2025 nipu bhai mcq 226]*  
    (a) 0111 1111 and 1111 1110  
    (b) 0111 1111 and 0111 1110  
    (c) 1000 0000 and 0111 0000  
    (d) 1111 1111 and 1111 1111
 
-78. **Which of the following is the octal equivalent of the hexadecimal number 7B5?** *[Senior Officer (IT) 2025 nipu bhai mcq 227]*  
+55. **Which of the following is the octal equivalent of the hexadecimal number 7B5?** *[Senior Officer (IT) 2025 nipu bhai mcq 227]*  
    (a) 735  
    (b) 3665  
    (c) 7551  
    (d) 7561
 
-79. **For a non-negative integer x, which of the following operations gives the remainder after division of x by 8?** *[Senior Officer (IT) 2025 nipu bhai mcq 227]*  
+56. **For a non-negative integer x, which of the following operations gives the remainder after division of x by 8?** *[Senior Officer (IT) 2025 nipu bhai mcq 227]*  
    (a) Bitwise AND with 7  
    (b) Bitwise AND with 248  
    (c) Bitwise OR with 8  
    (d) Bitwise OR with 15
 
-80. **For an 8-bit binary integer, which operation extracts the most significant 4 bits while making the others zero?** *[Senior Officer (IT) 2025 nipu bhai mcq 228]*  
+57. **For an 8-bit binary integer, which operation extracts the most significant 4 bits while making the others zero?** *[Senior Officer (IT) 2025 nipu bhai mcq 228]*  
    (a) Bitwise AND with 1111 0000  
    (b) Bitwise NAND with 1111 0000  
    (c) Bitwise OR with 0000 1111  
    (d) Bitwise XOR with 0000 1111
 
-81. **What is the hexadecimal value of 1111011011$_2$** *[49th Special BCS nipu bhai mcq 228]*  
+58. **What is the hexadecimal value of 1111011011$_2$** *[49th Special BCS nipu bhai mcq 228]*  
    (a) 3BD  
    (b) 3DB  
    (c) 3CB  
    (d) 3DA
 
-82. **Binary Summation: 1 + 1 + 1 = ?** *[BDCCL 2022 nipu bhai mcq 228]*  
+59. **Binary Summation: 1 + 1 + 1 = ?** *[BDCCL 2022 nipu bhai mcq 228]*  
    (a) 10  
    (b) 11  
    (c) 101  
    (d) 111
 
-83. **(111111110)$_2$ = ?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 228]*  
+60. **(111111110)$_2$ = ?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 228]*  
    (a) 256  
    (b) 511  
    (c) 510  
    (d) 512
 
-84. **What is the Hexadecimal form of (2016) $_{10}$?** *[nipu bhai mcq 228]*  
-   (a) 5A0  
-   (b) 7A0  
-   (c) 5E0  
-   (d) 7E0
-
-85. **When we subtract 3 from 2, the answer is------** *[nipu bhai mcq 228]*  
-   (a) 0001  
-   (b) 1101  
-   (c) 0101  
-   (d) 1111
-
-86. **2019 in Binary is---------** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 229]*  
+61. **2019 in Binary is---------** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 229]*  
    (a) 0000011111100010  
    (b) 0000001111110011  
    (c) 0000001111110010  
    (d) 0000011111100011
 
-87. **11100010 has a decimal value of--------** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 229]*  
+62. **11100010 has a decimal value of--------** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 229]*  
    (a) 252  
    (b) 225  
    (c) 226  
    (d) 220
 
-88. **If a processor has 8-bit register, what is the value of (11111111)$_2$ represented in 2's complement form?** *[BPSC Assistant Maintenance Engineer 2022 nipu bhai mcq 229]*  
+63. **If a processor has 8-bit register, what is the value of (11111111)$_2$ represented in 2's complement form?** *[BPSC Assistant Maintenance Engineer 2022 nipu bhai mcq 229]*  
    (a) 255  
    (b) – 1  
    (c) 256  
    (d) 0
 
-89. **Any signed negative binary number is recognized by its ______** *[nipu bhai mcq 231]*  
+### Practice Questions (26)
+
+1. **The 2's complement representation of -17 is** *[nipu bhai mcq 193]*  
+   (a) 101110  
+   (b) 111110  
+   (c) 101111  
+   (d) 110001
+
+2. **The number of 1s in the binary representation of (3× 4096 + 15×256 + 5× 16 + 3) are** *[nipu bhai mcq 194]*  
+   (a) 8  
+   (b) 9  
+   (c) 10  
+   (d) 12
+
+3. **Zero has two representation in** *[nipu bhai mcq 194]*  
+   (a) Sign magnitude  
+   (b) 1's complement  
+   (c) 2's complement  
+   (d) Both (a) and (b)
+
+4. **The 2's complement representation of (539)$_{10}$ in hexadecimal is** *[nipu bhai mcq 195]*  
+   (a) ABE  
+   (b) DBC  
+   (c) DE5  
+   (d) 9E7
+
+5. **The decimal value 0.25** *[nipu bhai mcq 195]*  
+   (a) Is equivalent to the binary value 0.1  
+   (b) is equivalent to the binary value 0.01  
+   (c) is equivalent to the binary value 0.00111  
+   (d) Cannot be represented precisely in binary
+
+6. **A half byte is known as** *[nipu bhai mcq 195]*  
+   (a) Bug  
+   (b) Nibble  
+   (c) Data  
+   (d) Bit
+
+7. **The square 23 (answer in octol).** *[nipu bhai mcq 195]*  
+   (a) 529  
+   (b) 539  
+   (c) 551  
+   (d) 650
+
+8. **If (123)$_5$ = (X3)$_Y$ then the number of possible values of x is** *[nipu bhai mcq 196]*  
+   (a) 4  
+   (b) 3  
+   (c) 2  
+   (d) 1
+
+9. **The binary equivalent of the decimal number 0.4375 is** *[nipu bhai mcq 196]*  
+   (a) 0.0111  
+   (b) 0.1011  
+   (c) 0.1100  
+   (d) 0.1010
+
+10. **Negative numbers can't be represented in** *[nipu bhai mcq 196]*  
+   (a) Signed magnitude form  
+   (b) 1's complement form  
+   (c) 2's complement form  
+   (d) None of these
+
+11. **(10110011100011110000)$_2$ in base 32 is** *[nipu bhai mcq 196]*  
+   (a) 2214716  
+   (b) 1192331  
+   (c) 119716  
+   (d) 11142316
+
+12. **(1101101.1011)$_2$ = ( )$_{10}$** *[nipu bhai mcq 197]*  
+   (a) 109.6875  
+   (b) 109.7865  
+   (c) 109.6880  
+   (d) 119.08
+
+13. **The decimal number + 122 is expressed in 2's complement form as** *[nipu bhai mcq 197]*  
+   (a) 01111010  
+   (b) 10000101  
+   (c) 01001011  
+   (d) 01110010
+
+14. **The 9's complement of 33 is** *[nipu bhai mcq 197]*  
+   (a) 33  
+   (b) 44  
+   (c) 39  
+   (d) 66
+
+15. **The 10's complement of 15 is** *[nipu bhai mcq 197]*  
+   (a) 85  
+   (b) 65  
+   (c) 45  
+   (d) 25
+
+16. **The binary equivalent of (33)$_{10}$** *[nipu bhai mcq 197]*  
+   (a) 100001  
+   (b) 0010001  
+   (c) 100011  
+   (d) None of these
+
+17. **1101 – 0011 = ?** *[nipu bhai mcq 198]*  
+   (a) 0110  
+   (b) 0101  
+   (c) 1010  
+   (d) 0111
+
+18. **The result of the addition of the binary numbers 1101.111 and 1100.010 is** *[nipu bhai mcq 198]*  
+   (a) 11011.111  
+   (b) 11010.111  
+   (c) 11010.001  
+   (d) 11011.010
+
+19. **With 2's complement representation, the range of values that can be represented on the data bus of 8-bit microprocessor is given by** *[nipu bhai mcq 199]*  
+   (a) –128 to +127  
+   (b) –127 to +128  
+   (c) –127 to +127  
+   (d) –256 to +256
+
+20. **Determine the value of x if (211)$_x$ = (152)$_8$** *[nipu bhai mcq 225]*  
+   (a) –7.5  
+   (b) – 6.5  
+   (c) 7  
+   (d) 0
+
+21. **Multiplication of (296)$_{12}$ and (57)$_{12}$ is** *[nipu bhai mcq 225]*  
+   (a) 11706  
+   (b) 13706  
+   (c) 12706  
+   (d) None of these
+
+22. **(11)$_2$ + (22)$_3$ + (44)$_5$ + (66)$_7$ is** *[nipu bhai mcq 225]*  
+   (a) (55)$_6$  
+   (b) (155)$_6$  
+   (c) (555)$_6$  
+   (d) None of these
+
+23. **10th element of base-3 number system is** *[nipu bhai mcq 225]*  
+   (a) 22  
+   (b) 12  
+   (c) 100  
+   (d) None of these
+
+24. **What is the Hexadecimal form of (2016) $_{10}$?** *[nipu bhai mcq 228]*  
+   (a) 5A0  
+   (b) 7A0  
+   (c) 5E0  
+   (d) 7E0
+
+25. **When we subtract 3 from 2, the answer is------** *[nipu bhai mcq 228]*  
+   (a) 0001  
+   (b) 1101  
+   (c) 0101  
+   (d) 1111
+
+26. **Any signed negative binary number is recognized by its ______** *[nipu bhai mcq 231]*  
    (a) MSB  
    (b) LSB  
    (c) Byte  
    (d) Nibble
 
 ## Boolean Algebra & Simplification (43)
+
+### Previous Year Questions (8)
 
 1. **The simplified form of the Boolean expression (A+B+AB) (A+C) is–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 131 (ET: N/A)]*  
    a) A + B + C  
@@ -601,19 +627,35 @@
    (c) AB  
    (d) 1
 
-6. **The boolean expression A + BC equals** *[nipu bhai mcq 203]*  
-   (a) (A.B)(A + C)  
-   (b) (A + B) (A + C)  
-   (c) (A + B)(A.C)  
-   (d) None of these
-
-7. **A+AB = A; What type of theorem is this?** *[Senior Officer (IT) 2026 nipu bhai mcq 203]*  
+6. **A+AB = A; What type of theorem is this?** *[Senior Officer (IT) 2026 nipu bhai mcq 203]*  
    (a) Associative Theorem  
    (b) Absorption Theorem  
    (c) Distributive Theorem  
    (d) Complement Theorem
 
-8. **Match List-I with List-II and select the correct answer using the codes given below the lists:** *[nipu bhai mcq 204]*  
+7. **Which of the following logic expressions represents the logic diagram shown?** *[Officer (IT) 2020 nipu bhai mcq 211]*  
+   ![Logic diagram of two gate inputs A and B](images/dld-p211-q60-logic-diagram.jpg)
+
+   (a) $X = A\overline{B} + \overline{A}B$  
+   (b) $X = \overline{AB} + AB$  
+   (c) $X = \overline{A}\,\overline{B} + AB$  
+   (d) None
+
+8. **Which of the following is the simplified version of Boolean function F = Y(X + XY)** *[49th Special BCS nipu bhai mcq 228]*  
+   (a) X.Y  
+   (b) X.Y'  
+   (c) X'Y'  
+   (d) X'Y
+
+### Practice Questions (35)
+
+1. **The boolean expression A + BC equals** *[nipu bhai mcq 203]*  
+   (a) (A.B)(A + C)  
+   (b) (A + B) (A + C)  
+   (c) (A + B)(A.C)  
+   (d) None of these
+
+2. **Match List-I with List-II and select the correct answer using the codes given below the lists:** *[nipu bhai mcq 204]*  
    | List-I | List-II |
    |---|---|
    | A. $A \oplus B = 0$ | 1. $A \neq B$ |
@@ -635,25 +677,25 @@
    (c) 1 3 3 4  
    (d) 2 4 1 3
 
-9. **The minimum Boolean expression for the following circuit is:** *[nipu bhai mcq 204]*  
+3. **The minimum Boolean expression for the following circuit is:** *[nipu bhai mcq 204]*  
    (a) AB + AC + BC  
    (b) A + BC  
    (c) A + B  
    (d) A + B + C
 
-10. **The complement of the Boolean expression $AB(\overline{B}C + AC)$ is** *[nipu bhai mcq 204]*  
+4. **The complement of the Boolean expression $AB(\overline{B}C + AC)$ is** *[nipu bhai mcq 204]*  
    (a) $(\overline{A} + \overline{B}) + (B + \overline{C})(A + \overline{C})$  
    (b) $(\overline{A}.\overline{B}) + (B\overline{C} + A\overline{C})$  
    (c) $(\overline{A} + \overline{B}) . (B + \overline{C}) + (\overline{A} + \overline{C})$  
    (d) $(A + B).(\overline{B} + C)(A + C)$
 
-11. **The minimum number of NAND gates required to implement $A + A\overline{B} + A\overline{B}C$ is equal to** *[nipu bhai mcq 205]*  
+5. **The minimum number of NAND gates required to implement $A + A\overline{B} + A\overline{B}C$ is equal to** *[nipu bhai mcq 205]*  
    (a) Zero  
    (b) 1  
    (c) 4  
    (d) 7
 
-12. **What is the equivalent boolean expression in product-of-sums form for the Karnaugh map given in the figure below?** *[nipu bhai mcq 205]*  
+6. **What is the equivalent boolean expression in product-of-sums form for the Karnaugh map given in the figure below?** *[nipu bhai mcq 205]*  
    ![Karnaugh map for the product-of-sums question](images/dld-p205-q53-karnaugh-map-pos.jpg)
 
    (a) $B\overline{D} + \overline{B}D$  
@@ -661,25 +703,25 @@
    (c) $(B + \overline{D}) (\overline{B} + D)$  
    (d) $(B + \overline{D}) (\overline{B} + D)$
 
-13. **Which of the following boolean algebra statements represent distributive law?** *[nipu bhai mcq 205]*  
+7. **Which of the following boolean algebra statements represent distributive law?** *[nipu bhai mcq 205]*  
    (a) (A + B) + C = A + (B + C)  
    (b) A (B + C) = (A .B) + (A .C)  
    (c) A .(B .C) = (A .B) . C  
    (d) None of these
 
-14. **Which of the following boolean algebra statements represent commutative law?** *[nipu bhai mcq 205]*  
+8. **Which of the following boolean algebra statements represent commutative law?** *[nipu bhai mcq 205]*  
    (a) (A + B) + C = A(B + C)  
    (b) A .(B + C) = (A .B) + (A .C)  
    (c) A + B = B + A  
    (d) A + A = A
 
-15. **Which of the following logic expression is incorrect?** *[nipu bhai mcq 205]*  
+9. **Which of the following logic expression is incorrect?** *[nipu bhai mcq 205]*  
    (a) 1⊕0 = 1  
    (b) 1⊕1⊕0 = 1  
    (c) 1⊕1⊕1 = 1  
    (d) 1⊕1 = 0
 
-16. **What values of A, B, C and D satisfy the following simultaneous boolean equation?** *[nipu bhai mcq 206]*  
+10. **What values of A, B, C and D satisfy the following simultaneous boolean equation?** *[nipu bhai mcq 206]*  
    $\overline{A} + AB = 0, AB = AC, AB + A\overline{C} + CD = \overline{CD}$
    1. A = 1, B = 0, C = 0, D = 1
    2. A = 1, B = 1, C = 0, D = 0
@@ -691,39 +733,31 @@
    (c) 1 only  
    (d) None of these
 
-17. **Which of the following logic expressions represents the logic diagram shown?** *[Officer (IT) 2020 nipu bhai mcq 211]*  
-   ![Logic diagram of two gate inputs A and B](images/dld-p211-q60-logic-diagram.jpg)
-
-   (a) $X = A\overline{B} + \overline{A}B$  
-   (b) $X = \overline{AB} + AB$  
-   (c) $X = \overline{A}\,\overline{B} + AB$  
-   (d) None
-
-18. **Which of the following expressions is not equivalent to x?** *[nipu bhai mcq 211]*  
+11. **Which of the following expressions is not equivalent to x?** *[nipu bhai mcq 211]*  
    (a) x NAND x  
    (b) x NOR x  
    (c) x NAND 1  
    (d) x NOR 1
 
-19. **To get boolean expression in the product of sum form, from a given Karnaugh map** *[nipu bhai mcq 211]*  
+12. **To get boolean expression in the product of sum form, from a given Karnaugh map** *[nipu bhai mcq 211]*  
    (a) Don't care conditions should not be taken.  
    (b) Don't care conditions, if present, should be taken as zeroes.  
    (c) One should cover all the O's present and complement the resulting expression.  
    (d) One should cover all the 1's present and complement the resulting expression.
 
-20. **The boolean expression AB + AB' + A'C + AC is independent of the boolean variable** *[nipu bhai mcq 211]*  
+13. **The boolean expression AB + AB' + A'C + AC is independent of the boolean variable** *[nipu bhai mcq 211]*  
    (a) A  
    (b) B  
    (c) C  
    (d) None of these
 
-21. **The number of possible boolean functions that can be defined for n boolean variables over n-valued boolean algebra is** *[nipu bhai mcq 211]*  
+14. **The number of possible boolean functions that can be defined for n boolean variables over n-valued boolean algebra is** *[nipu bhai mcq 211]*  
    (a) $2^{2^n}$  
    (b) $2^{n^2}$  
    (c) $n^{2^n}$  
    (d) $n^{n^n}$
 
-22. **The Karnaugh map for the boolean function for boolean variables is given below where A, B, Care don't care conditions. What values of A, B C, will result in the minimal expression?** *[nipu bhai mcq 212]*  
+15. **The Karnaugh map for the boolean function for boolean variables is given below where A, B, Care don't care conditions. What values of A, B C, will result in the minimal expression?** *[nipu bhai mcq 212]*  
    ![Karnaugh map with don't-care cells A, B and C](images/dld-p211-q67-karnaugh-map-dont-care.jpg)
 
    (a) A = B = C=1  
@@ -731,7 +765,7 @@
    (c) A = C 1; B = 0  
    (d) A = B = 1; C = 0
 
-23. **Find odd one out:** *[nipu bhai mcq 212]*  
+16. **Find odd one out:** *[nipu bhai mcq 212]*  
    1. AA = A
    2. 1 + A = 1 + $\overline{A}$
    3. A + BC = (A + B) (A + C)
@@ -742,25 +776,25 @@
    (c) 1 and 4  
    (d) 4 only
 
-24. **Which of the following operation is commutative but not associative?** *[nipu bhai mcq 212]*  
+17. **Which of the following operation is commutative but not associative?** *[nipu bhai mcq 212]*  
    (a) AND  
    (b) OR  
    (c) NAND  
    (d) XOR
 
-25. **Choose the false statement:** *[nipu bhai mcq 212]*  
+18. **Choose the false statement:** *[nipu bhai mcq 212]*  
    (a) The leftmost column is adjacent to the rightmost column.  
    (b) Maxterm groups may be formed by diagonal connection of cells.  
    (c) Minterm groups may be formed by vertical or horizontal connection of cells.  
    (d) Groupings may occur in the size of 2, where = 1.2.3.....n
 
-26. **Minimize expression of the expression: y = A(A + B) + B($\overline{A}$ + B) is** *[nipu bhai mcq 212]*  
+19. **Minimize expression of the expression: y = A(A + B) + B($\overline{A}$ + B) is** *[nipu bhai mcq 212]*  
    (a) $\overline{A}$ + AB  
    (b) A + $\overline{B}$  
    (c) A + B  
    (d) $A\overline{B} + \overline{A}B$
 
-27. **The function represented by the Karnaugh map given below is:** *[nipu bhai mcq 213]*  
+20. **The function represented by the Karnaugh map given below is:** *[nipu bhai mcq 213]*  
    | BC/A | 00 | 01 | 11 | 10 |
    |---|---|---|---|---|
    | 0 | 1 | 0 | 1 | 0 |
@@ -771,43 +805,43 @@
    (c) $\overline{B \oplus C}$  
    (d) ABC
 
-28. **The don't care condition in K-map represented by X, the value of X is** *[nipu bhai mcq 213]*  
+21. **The don't care condition in K-map represented by X, the value of X is** *[nipu bhai mcq 213]*  
    (a) 0  
    (b) 0 or 1  
    (c) 1  
    (d) 0 and 1
 
-29. **Which is odd one in K-map?** *[nipu bhai mcq 213]*  
+22. **Which is odd one in K-map?** *[nipu bhai mcq 213]*  
    (a) Pairs  
    (b) Triples  
    (c) Quads  
    (d) Octets
 
-30. **When solving Boolean expression, the precedence in descending order is** *[nipu bhai mcq 213]*  
+23. **When solving Boolean expression, the precedence in descending order is** *[nipu bhai mcq 213]*  
    (a) OR, AND, NOT, Parenthesis  
    (b) Parenthesis, NOT, AND, OR  
    (c) Parenthesis, OR, AND, NOT  
    (d) Parenthesis, AND, NOT, OR
 
-31. **Simplify the Boolean function: f = A.B.C.D + A.C.D + A.D Which one of the following is true?** *[nipu bhai mcq 213]*  
+24. **Simplify the Boolean function: f = A.B.C.D + A.C.D + A.D Which one of the following is true?** *[nipu bhai mcq 213]*  
    (a) A.D  
    (b) B.C  
    (c) A.D + C  
    (d) None of these
 
-32. **Karnaugh map is used to** *[nipu bhai mcq 213]*  
+25. **Karnaugh map is used to** *[nipu bhai mcq 213]*  
    (a) Minimize the number of flip-flops in a digital circuit  
    (b) Minimize the number of gates only in digital circuit  
    (c) Minimize the number of gates and fan in of a digital circuit  
    (d) Design gates
 
-33. **The term Product-of-sum in Boolean algebra means** *[nipu bhai mcq 215]*  
+26. **The term Product-of-sum in Boolean algebra means** *[nipu bhai mcq 215]*  
    (a) AND function of several OR functions  
    (b) OR function of several AND functions  
    (c) OR function of several OR functions  
    (d) AND function of several AND functions
 
-34. **What is the Boolean expression for the following circuit** *[nipu bhai mcq 215]*  
+27. **What is the Boolean expression for the following circuit** *[nipu bhai mcq 215]*  
    ![Logic circuit for the Boolean expression question](images/dld-p215-q85-logic-circuit.jpg)
 
    (a) F(A, B) = (A + B) (B + A')  
@@ -815,7 +849,7 @@
    (c) F(A, B) = A ⊙ B  
    (d) F(A, B) = A⊕B (A exclusive OR' ed with B)
 
-35. **The logic expression for the output of the circuit shown in the figure below is:** *[nipu bhai mcq 216]*  
+28. **The logic expression for the output of the circuit shown in the figure below is:** *[nipu bhai mcq 216]*  
    ![Logic circuit whose output expression is asked](images/dld-p216-q92-logic-circuit.jpg)
 
    (a) $\overline{AC} + \overline{BC} + CD$  
@@ -823,13 +857,13 @@
    (c) $\overline{A}\,\overline{B}C + CD$  
    (d) $\overline{AB} + \overline{BC} + \overline{CD}$
 
-36. **The SOP form of given function: y = $\overline{(A+\overline{B}+\overline{C}+D).(\overline{A}+B)}$ is** *[nipu bhai mcq 217]*  
+29. **The SOP form of given function: y = $\overline{(A+\overline{B}+\overline{C}+D).(\overline{A}+B)}$ is** *[nipu bhai mcq 217]*  
    (a) y = $A\overline{B}\,\overline{C}D + \overline{A}B$  
    (b) y = $\overline{A\overline{B}\,\overline{C}D + \overline{A}B}$  
    (c) y = $\overline{A}BC\overline{D} + A\overline{B}$  
    (d) y = $\overline{A}BC\overline{D} + A\overline{B}$
 
-37. **The output Y for the logic circuit shown in the figure is:** *[nipu bhai mcq 218]*  
+30. **The output Y for the logic circuit shown in the figure is:** *[nipu bhai mcq 218]*  
    ![Logic circuit of NOR, AND and OR gates with inputs A and B](images/dld-p218-q101-logic-circuit.jpg)
 
    (a) $A\overline{B}$  
@@ -837,37 +871,31 @@
    (c) $\overline{AB}$  
    (d) A + $\overline{B}$
 
-38. **Which of the following is the simplified version of Boolean function F = Y(X + XY)** *[49th Special BCS nipu bhai mcq 228]*  
-   (a) X.Y  
-   (b) X.Y'  
-   (c) X'Y'  
-   (d) X'Y
-
-39. **How many AND gates are required to realize the following expression Y = AB + BC?** *[nipu bhai mcq 229]*  
+31. **How many AND gates are required to realize the following expression Y = AB + BC?** *[nipu bhai mcq 229]*  
    (a) 4  
    (b) 8  
    (c) 1  
    (d) 2
 
-40. **Product-of-Sums expressions can be implemented using ______** *[nipu bhai mcq 231]*  
+32. **Product-of-Sums expressions can be implemented using ______** *[nipu bhai mcq 231]*  
    (a) 2-level OR-AND logic circuits  
    (b) 2-level NOR logic circuits  
    (c) 2-level XOR logic circuits  
    (d) Both 2-level OR-AND and NOR logic circuits
 
-41. **Don't care conditions can be used for simplifying Boolean expressions in ______** *[nipu bhai mcq 231]*  
+33. **Don't care conditions can be used for simplifying Boolean expressions in ______** *[nipu bhai mcq 231]*  
    (a) Registers  
    (b) Terms  
    (c) K-maps  
    (d) Latches
 
-42. **A product term containing all K variables of the function in either complemented or uncomplemented form is called a ______** *[nipu bhai mcq 231]*  
+34. **A product term containing all K variables of the function in either complemented or uncomplemented form is called a ______** *[nipu bhai mcq 231]*  
    (a) Minterm  
    (b) Maxterm  
    (c) Midterm  
    (d) $\sum$ term
 
-43. **Canonical form is a unique way of representing ______** *[nipu bhai mcq 232]*  
+35. **Canonical form is a unique way of representing ______** *[nipu bhai mcq 232]*  
    (a) SOP  
    (b) Minterm  
    (c) Boolean Expressions  
@@ -876,6 +904,8 @@
 ## Logic Gates & Universal Gates (38)
 
 ### Core Logic Gates & Universal Gates (37)
+
+#### Previous Year Questions (20)
 
 1. **Which one is a Universal logic gate?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xviii (ET: DU)], [Probashi Kallyan Bank Assistant Programmer 2018 compact it 237 (ET: N/A)], [Combined Bank Maintenance Engineer 2018 compact it 228 (ET: N/A)], [Sonali Bank Limited Assistant Programmer 2016 compact it 252 (ET: N/A)]*  
    (a) NAND  
@@ -967,7 +997,39 @@
    c. Consume least electronic power  
    d. Provide maximum density in a chip
 
-16. **Which of the following sets of components is/are sufficient to implement any arbitrary boolean function:** *[nipu bhai mcq 194]*  
+16. **Which of the following pairs of logic gates are widely classified as "Universal Gates" because they can replace any other logic gate?** *[Officer (IT) 2026 nipu bhai mcq 211]*  
+   (a) AND and OR  
+   (b) NAND and NOR  
+   (c) XOR and XNOR  
+   (d) NOT and NAND
+
+17. **What is the result of the logic operation: (1 AND O) OR (1 AND 1)?** *[Officer (IT) 2026 nipu bhai mcq 225]*  
+   (a) 0  
+   (b) 1  
+   (c) Null  
+   (d) -1
+
+18. **What is a "Logic Gate" that outputs 1 only if the inputs are diferent (e.g, 1 and 0)** *[Officer (IT) 2026 nipu bhai mcq 226]*  
+   (a) AND  
+   (b) OR  
+   (c) XOR  
+   (d) NAND
+
+19. **The minimum number of NAND gates required to implement an OR gate is** *[49th Special BCS nipu bhai mcq 227]*  
+   (a) 1  
+   (b) 2  
+   (c) 3  
+   (d) 4
+
+20. **Which one of the following is correct logic operation?** *[BDCCL 2022 nipu bhai mcq 229]*  
+   (a) A + A = 1  
+   (b) AA = 0  
+   (c) A + 1 = 1  
+   (d) A + 1 = 0
+
+#### Practice Questions (17)
+
+1. **Which of the following sets of components is/are sufficient to implement any arbitrary boolean function:** *[nipu bhai mcq 194]*  
    1. XOR gates, NOT gates
    2. 2 to 1 multiplexers
    3. AND gates, XOR gates
@@ -978,133 +1040,105 @@
    (c) 4 only  
    (d) None of above
 
-17. **Let X and Y be the input and Z be the output of a AND gate. The value of Z is given by** *[nipu bhai mcq 203]*  
+2. **Let X and Y be the input and Z be the output of a AND gate. The value of Z is given by** *[nipu bhai mcq 203]*  
    (a) X + Y  
    (b) X .Y  
    (c) $\overline{X.Y}$  
    (d) $\overline{X}.\overline{Y}$
 
-18. **A positive AND gate is also a negative** *[nipu bhai mcq 203]*  
+3. **A positive AND gate is also a negative** *[nipu bhai mcq 203]*  
    (a) NAND gate  
    (b) NOR gate  
    (c) AND gate  
    (d) OR gate
 
-19. **A gate in which all inputs must be low to get a highoutput is called a/an** *[nipu bhai mcq 203]*  
+4. **A gate in which all inputs must be low to get a highoutput is called a/an** *[nipu bhai mcq 203]*  
    (a) Inverter  
    (b) NOR gate  
    (c) AND gate  
    (d) NAND gate
 
-20. **Logic 1 in + ve logic system is represented by** *[nipu bhai mcq 203]*  
+5. **Logic 1 in + ve logic system is represented by** *[nipu bhai mcq 203]*  
    (a) Zero level  
    (b) Lower voltage level  
    (c) Higher voltage level  
    (d) Negative voltage
 
-21. **An AND circuit** *[nipu bhai mcq 203]*  
+6. **An AND circuit** *[nipu bhai mcq 203]*  
    (a) Is a memory CKT  
    (b) Gives an output when all input signals are present simultaneously  
    (c) Is a-ve OR gate  
    (d) Is a linear CKT
 
-22. **Which of the following pairs of logic gates are widely classified as "Universal Gates" because they can replace any other logic gate?** *[Officer (IT) 2026 nipu bhai mcq 211]*  
-   (a) AND and OR  
-   (b) NAND and NOR  
-   (c) XOR and XNOR  
-   (d) NOT and NAND
-
-23. **The XOR operator is** *[nipu bhai mcq 211]*  
+7. **The XOR operator is** *[nipu bhai mcq 211]*  
    (a) Commutative  
    (b) Associative  
    (c) Distributive over AND operator  
    (d) Both (a) and (b)
 
-24. **If one of the input to ____ gate is inverted then it becomes an INHIBITOR.** *[nipu bhai mcq 212]*  
+8. **If one of the input to ____ gate is inverted then it becomes an INHIBITOR.** *[nipu bhai mcq 212]*  
    (a) AND  
    (b) NAND  
    (c) NOR  
    (d) XOR
 
-25. **The number of NOR gates required to implement NAND gate is** *[nipu bhai mcq 212]*  
+9. **The number of NOR gates required to implement NAND gate is** *[nipu bhai mcq 212]*  
    (a) 3  
    (b) 4  
    (c) 5  
    (d) 2
 
-26. **The NAND gate is equivalent to** *[nipu bhai mcq 213]*  
+10. **The NAND gate is equivalent to** *[nipu bhai mcq 213]*  
    (a) Bubbled AND  
    (b) Bubbled XOR  
    (c) Bubbled OR  
    (d) None of these
 
-27. **The expression Y = AB + $\overline{A}\,\overline{B}$ is represented by** *[nipu bhai mcq 213]*  
+11. **The expression Y = AB + $\overline{A}\,\overline{B}$ is represented by** *[nipu bhai mcq 213]*  
    (a) A⊙B  
    (b) $\overline{A+B}$  
    (c) $\overline{A \odot B}$  
    (d) A⊕B
 
-28. **Which one of the following sets of gates are best suited for parity checking and parity generation?** *[nipu bhai mcq 213]*  
+12. **Which one of the following sets of gates are best suited for parity checking and parity generation?** *[nipu bhai mcq 213]*  
    (a) AND, OR, NOT gates  
    (b) XOR, XNOR gates  
    (c) NOR gates  
    (d) NAND gates
 
-29. **Which of the following is not a functionally complete set?** *[nipu bhai mcq 213]*  
+13. **Which of the following is not a functionally complete set?** *[nipu bhai mcq 213]*  
    (a) AND, OR  
    (b) NOR  
    (c) NAND  
    (d) AND, OR, NOT
 
-30. **What is the result of the logic operation: (1 AND O) OR (1 AND 1)?** *[Officer (IT) 2026 nipu bhai mcq 225]*  
-   (a) 0  
-   (b) 1  
-   (c) Null  
-   (d) -1
-
-31. **What is a "Logic Gate" that outputs 1 only if the inputs are diferent (e.g, 1 and 0)** *[Officer (IT) 2026 nipu bhai mcq 226]*  
-   (a) AND  
-   (b) OR  
-   (c) XOR  
-   (d) NAND
-
-32. **The minimum number of NAND gates required to implement an OR gate is** *[49th Special BCS nipu bhai mcq 227]*  
-   (a) 1  
-   (b) 2  
-   (c) 3  
-   (d) 4
-
-33. **Which one of the following is correct logic operation?** *[BDCCL 2022 nipu bhai mcq 229]*  
-   (a) A + A = 1  
-   (b) AA = 0  
-   (c) A + 1 = 1  
-   (d) A + 1 = 0
-
-34. **Which of the following gate will give a 0 when both of its inputs are 1?** *[nipu bhai mcq 229]*  
+14. **Which of the following gate will give a 0 when both of its inputs are 1?** *[nipu bhai mcq 229]*  
    (a) AND  
    (b) OR  
    (c) NAND  
    (d) EXOR
 
-35. **The universal gate that can be used to implement any Boolean expression is ---** *[nipu bhai mcq 229]*  
+15. **The universal gate that can be used to implement any Boolean expression is ---** *[nipu bhai mcq 229]*  
    (a) NAND  
    (b) EXOR  
    (c) OR  
    (d) AND
 
-36. **The expression of an EXOR gate is ________** *[nipu bhai mcq 229]*  
+16. **The expression of an EXOR gate is ________** *[nipu bhai mcq 229]*  
    (a) $\overline{A}B + A\overline{B}$  
    (b) $AB + \overline{A}\,\overline{B}$  
    (c) A + A.B  
    (d) $\overline{A} + \overline{B}$
 
-37. **The ________ gate is an OR gate followed by a NOT gate.** *[nipu bhai mcq 229]*  
+17. **The ________ gate is an OR gate followed by a NOT gate.** *[nipu bhai mcq 229]*  
    (a) NAND  
    (b) EXOR  
    (c) NOR  
    (d) EXNOR
 
 ### Off-topic / Misplaced Content (1)
+
+#### Previous Year Questions (1)
 
 1. **What is the name of the following symbol?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
    a) FET  
@@ -1113,6 +1147,8 @@
    d) SCR
 
 ## Sequential Circuits (Flip-Flops) (34)
+
+### Previous Year Questions (7)
 
 1. **In which flip flop the present input will be the next output?** *[Combined Bank Officer (IT) 04.10.2024 compact it 12 (ET: BIBM)]*  
    (a) S-R  
@@ -1167,7 +1203,15 @@
    C) ডিকোডার  
    D) ফ্লিপ-ফ্লপ
 
-7. **Match List-I with List-II and select the correct answer using the codes given below the lists:** *[nipu bhai mcq 218]*  
+7. **Which sequential circuit stores one bit of information?** *[Officer (IT) 2026 nipu bhai mcq 221]*  
+   (a) Encoder  
+   (b) Multiplexer  
+   (c) Flip-Flop  
+   (d) Decoder
+
+### Practice Questions (27)
+
+1. **Match List-I with List-II and select the correct answer using the codes given below the lists:** *[nipu bhai mcq 218]*  
    | List-I | List-II |
    |---|---|
    | A. Multiplexer | 1. Combinational circuit |
@@ -1188,85 +1232,79 @@
    (c) 1 1 2  
    (d) 2 2 1
 
-8. **Which sequential circuit stores one bit of information?** *[Officer (IT) 2026 nipu bhai mcq 221]*  
-   (a) Encoder  
-   (b) Multiplexer  
-   (c) Flip-Flop  
-   (d) Decoder
-
-9. **The clock signals are used in sequential logic circuits to** *[nipu bhai mcq 221]*  
+2. **The clock signals are used in sequential logic circuits to** *[nipu bhai mcq 221]*  
    (a) Tell the time of the day  
    (b) Tell how much time has elapsed since the system was turned on  
    (c) Carry serial data signals  
    (d) Synchronize events in various parts of system
 
-10. **A 2 MHz signal is applied to the input of a J-K flip-flop which is operating in the "toggle' mode. The frequency of the signal at the output will be** *[nipu bhai mcq 221]*  
+3. **A 2 MHz signal is applied to the input of a J-K flip-flop which is operating in the "toggle' mode. The frequency of the signal at the output will be** *[nipu bhai mcq 221]*  
    (a) 1 MHz  
    (b) 2 MHz  
    (c) 4 MHz  
    (d) 8 MHz
 
-11. **Which of the following circuit is called latch** *[nipu bhai mcq 221]*  
+4. **Which of the following circuit is called latch** *[nipu bhai mcq 221]*  
    (a) AND circuit  
    (b) NAND circuit  
    (c) Flip-flop  
    (d) ROM circuit
 
-12. **T flip-flop is commonly used as** *[nipu bhai mcq 221]*  
+5. **T flip-flop is commonly used as** *[nipu bhai mcq 221]*  
    (a) A digital counter only  
    (b) A delay switch  
    (c) A digital counter and frequency divider  
    (d) None of these
 
-13. **When a J-K flip-flop is constructed from an SRflip-flop** *[nipu bhai mcq 221]*  
+6. **When a J-K flip-flop is constructed from an SRflip-flop** *[nipu bhai mcq 221]*  
    (a) S JQ, R = K + JQ  
    (b) J=S, K=R  
    (c) J = stR' Q, K = S' (R + Q)  
    (d) S = JQ, R = KQ
 
-14. **The following arrangement of master-slave flip flops has the initial state of P, Q as 0, 1 (respectively). After three clock cycles the output state P, Q (respectively).** *[nipu bhai mcq 222]*  
+7. **The following arrangement of master-slave flip flops has the initial state of P, Q as 0, 1 (respectively). After three clock cycles the output state P, Q (respectively).** *[nipu bhai mcq 222]*  
    (a) 1,0  
    (b) 1, 1  
    (c) 0,0  
    (d) 0, 1
 
-15. **The number of columns is a state table for a sequential circuit with 'm' flip-flops and 'n' inputs** *[nipu bhai mcq 222]*  
+8. **The number of columns is a state table for a sequential circuit with 'm' flip-flops and 'n' inputs** *[nipu bhai mcq 222]*  
    (a) m + n  
    (b) m + 2n  
    (c) 2m + n  
    (d) 2m + 2n
 
-16. **In a positive edge triggered JK flip-flop, a low J and a low K produces** *[nipu bhai mcq 222]*  
+9. **In a positive edge triggered JK flip-flop, a low J and a low K produces** *[nipu bhai mcq 222]*  
    (a) High state  
    (b) Low state  
    (c) Toggle state  
    (d) No change
 
-17. **Flip-Flop is used to store bit information** *[nipu bhai mcq 222]*  
+10. **Flip-Flop is used to store bit information** *[nipu bhai mcq 222]*  
    (a) 0  
    (b) 1  
    (c) Either 0 or 1  
    (d) None of these
 
-18. **Preset and clear are present in clocked RS flip-flop because** *[nipu bhai mcq 223]*  
+11. **Preset and clear are present in clocked RS flip-flop because** *[nipu bhai mcq 223]*  
    (a) When power is switched off, the state of flip- flop is retained.  
    (b) When power is switched on, the state of flip- flop is uncertain.  
    (c) It provides initial condition to set flip-flop.  
    (d) Both (b) and (c)
 
-19. **The sequential circuit contains** *[nipu bhai mcq 223]*  
+12. **The sequential circuit contains** *[nipu bhai mcq 223]*  
    (a) Combinational circuit and memory elements  
    (b) Only combinational circuit with clock  
    (c) Gates and clock pulse  
    (d) Any of these
 
-20. **The flip-flop can be constructed using only** *[nipu bhai mcq 223]*  
+13. **The flip-flop can be constructed using only** *[nipu bhai mcq 223]*  
    (a) AND gates  
    (b) OR gates  
    (c) Not gates  
    (d) Universal gates
 
-21. **In clocked RS flip-flop, the output is remain as previous output until** *[nipu bhai mcq 223]*  
+14. **In clocked RS flip-flop, the output is remain as previous output until** *[nipu bhai mcq 223]*  
    Truth table of clocked RS flip-flop is:
 
    | CP | S | R | Q$_R$ |
@@ -1285,85 +1323,87 @@
    (c) R = 0, S = 0  
    (d) R = 1, S = 1
 
-22. **The JK flip-flop is obtained by adding** *[nipu bhai mcq 223]*  
+15. **The JK flip-flop is obtained by adding** *[nipu bhai mcq 223]*  
    (a) 2 AND gate to the input of RS flip-flop.  
    (b) 2 AND gate to the input of clocked SR flip-flop with feedback of outputs of RS flip-flop  
    (c) Applying only feedback to the inputs of RS flip-flops.  
    (d) Not possible
 
-23. **Which of the following problem of RS flip-flop is eliminated by JK flip-flop?** *[nipu bhai mcq 223]*  
+16. **Which of the following problem of RS flip-flop is eliminated by JK flip-flop?** *[nipu bhai mcq 223]*  
    (a) S = R = 1  
    (b) CP = D  
    (c) R = 1, CP = 1  
    (d) R = 0, CP = 0
 
-24. **The number of states in state diagram determines** *[nipu bhai mcq 224]*  
+17. **The number of states in state diagram determines** *[nipu bhai mcq 224]*  
    (a) Number of inputs  
    (b) Number of flip-flops  
    (c) Number of output  
    (d) Number of combinations of inputs
 
-25. **A toggle operation cannot be performed using asingle** *[nipu bhai mcq 224]*  
+18. **A toggle operation cannot be performed using asingle** *[nipu bhai mcq 224]*  
    (a) NOR gate  
    (b) AND gate  
    (c) NAND gate  
    (d) XOR gate
 
-26. **State transition table and state transition diagram form part of the design steps in** *[nipu bhai mcq 224]*  
+19. **State transition table and state transition diagram form part of the design steps in** *[nipu bhai mcq 224]*  
    (a) Combinational circuits  
    (b) Amplifier circuits  
    (c) Delay circuits  
    (d) Sequential circuits
 
-27. **Clock signals are used in sequential logic circuits to** *[nipu bhai mcq 225]*  
+20. **Clock signals are used in sequential logic circuits to** *[nipu bhai mcq 225]*  
    (a) Tell the time of the day  
    (b) Tell how much time has elapsed since the system was turned on  
    (c) Carry serial data signals  
    (d) Synchronize events in various parts of a system
 
-28. **The S-R, J-K and D inputs are called ______** *[nipu bhai mcq 231]*  
+21. **The S-R, J-K and D inputs are called ______** *[nipu bhai mcq 231]*  
    (a) Asynchronous inputs  
    (b) Synchronous inputs  
    (c) Bidirectional inputs  
    (d) Unidirectional inputs
 
-29. **Flip-flops are ______** *[nipu bhai mcq 231]*  
+22. **Flip-flops are ______** *[nipu bhai mcq 231]*  
    (a) Stable devices  
    (b) Astable devices  
    (c) Bistable devices  
    (d) Monostable devices
 
-30. **Which of the following is the Universal Flip-flop?** *[nipu bhai mcq 231]*  
+23. **Which of the following is the Universal Flip-flop?** *[nipu bhai mcq 231]*  
    (a) S-R flip-flop  
    (b) J-K flip-flop  
    (c) Master slave flip-flop  
    (d) D Flip-flop
 
-31. **In a positive edge triggered JK flip flop, a low J and low K produces?** *[nipu bhai mcq 231]*  
+24. **In a positive edge triggered JK flip flop, a low J and low K produces?** *[nipu bhai mcq 231]*  
    (a) High state  
    (b) Low state  
    (c) Toggle state  
    (d) No change State
 
-32. **In D flip-flop, if clock input is LOW, the D input ______** *[nipu bhai mcq 231]*  
+25. **In D flip-flop, if clock input is LOW, the D input ______** *[nipu bhai mcq 231]*  
    (a) Has no effect  
    (b) Goes high  
    (c) Goes low  
    (d) Has effect
 
-33. **When both inputs of SR latches are low, the latch ______** *[nipu bhai mcq 231]*  
+26. **When both inputs of SR latches are low, the latch ______** *[nipu bhai mcq 231]*  
    (a) Q output goes high  
    (b) Q' output goes high  
    (c) It remains in its previously set or reset state  
    (d) it goes to its next set or reset state
 
-34. **Why latches are called memory devices?** *[nipu bhai mcq 231]*  
+27. **Why latches are called memory devices?** *[nipu bhai mcq 231]*  
    (a) It has capability to stare 8 bits of data  
    (b) It has internal memory of 4 bit  
    (c) It can store one bit of data  
    (d) It can store infinite amount of data
 
 ## Counters & Shift Registers (18)
+
+### Practice Questions (18)
 
 1. **A n stage ripple counter can count up to** *[nipu bhai mcq 221]*  
    (a) 2$^n$  
@@ -1477,6 +1517,16 @@
 
 ## Binary Codes (BCD, Gray, Excess-3) (13)
 
+### Previous Year Questions (1)
+
+1. **The number of bit in BCD Code?** *[BDCCL 2022 nipu bhai mcq 229]*  
+   (a) 2  
+   (b) 7  
+   (c) 8  
+   (d) 4
+
+### Practice Questions (12)
+
 1. **Which of the following code is a weighted code?** *[nipu bhai mcq 195]*  
    (a) Gray  
    (b) Excess-3  
@@ -1558,13 +1608,7 @@
    (c) Excess 3 code  
    (d) Octal code
 
-12. **The number of bit in BCD Code?** *[BDCCL 2022 nipu bhai mcq 229]*  
-   (a) 2  
-   (b) 7  
-   (c) 8  
-   (d) 4
-
-13. **The addition of two decimal digits in BCD can be done through ______** *[nipu bhai mcq 230]*  
+12. **The addition of two decimal digits in BCD can be done through ______** *[nipu bhai mcq 230]*  
    (a) BCD adder  
    (b) Full adder  
    (c) Ripple carry adder  
@@ -1573,6 +1617,8 @@
 ## Digital Logic & Number Systems (12)
 
 ### Core Digital Logic & Number Systems (10)
+
+#### Previous Year Questions (4)
 
 1. **When the hexadecimal value ABCD in a 32-bit register is logically shifted right by two bits, which of the following is the resulting value in hexadecimal? [ একটি 32-bit register-এ থাকা hexadecimal মান ABCD কে logically right shift করা হলো 2 bit। তাহলে resulting hexadecimal মান কোনটি হবে?]** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 212]]*  
    (a) 2AF3  
@@ -1598,43 +1644,47 @@
    (c) 100000  
    (d) 111100
 
-5. **Digital systems are the systems which** *[nipu bhai mcq 193]*  
+#### Practice Questions (6)
+
+1. **Digital systems are the systems which** *[nipu bhai mcq 193]*  
    (a) Deal with digital information in the external world  
    (b) Use analog signals  
    (c) Manipulate information  
    (d) Handle information in digital form internally
 
-6. **Analog systems are different from digital systems because** *[nipu bhai mcq 193]*  
+2. **Analog systems are different from digital systems because** *[nipu bhai mcq 193]*  
    (a) They use transistors  
    (b) They handle information in analog form  
    (c) They handle information in digital form  
    (d) They are slow
 
-7. **Why are digital circuits easier to design than analog circuits?** *[nipu bhai mcq 193]*  
+3. **Why are digital circuits easier to design than analog circuits?** *[nipu bhai mcq 193]*  
    (a) They do not control electricity precisely over a wide range.  
    (b) They are made in the form of ICs.  
    (c) All elements of digital circuits are from the same family.  
    (d) They are smaller in size.
 
-8. **A digital gate can respond to an input signal in** *[nipu bhai mcq 193]*  
+4. **A digital gate can respond to an input signal in** *[nipu bhai mcq 193]*  
    (a) About a second  
    (b) About a hundredth of a second  
    (c) A few billionth of a second  
    (d) milliseconds
 
-9. **Analog methods are not used for handling extremely precise information because** *[nipu bhai mcq 193]*  
+5. **Analog methods are not used for handling extremely precise information because** *[nipu bhai mcq 193]*  
    (a) Precise information always involves numbers which are inherently digital.  
    (b) There are limits to how closely an analog signal can reproduce the information.  
    (c) Analog information never need to be precise.  
    (d) They are very expensive.
 
-10. **A digital system consists of ____ types of circuits.** *[nipu bhai mcq 210]*  
+6. **A digital system consists of ____ types of circuits.** *[nipu bhai mcq 210]*  
    (a) 2  
    (b) 3  
    (c) 4  
    (d) 5
 
 ### Off-topic / Misplaced Content (2)
+
+#### Previous Year Questions (2)
 
 1. **Suppose the numbers 7, 5, 1, 8, 3, 6, 0, 9, 4, 2 are inserted in that order into an initially empty binary search tree.The binary search tree uses the usual ordering on natural numbers.What is the in-order traversal sequence of the resultant tree?[ যদি ৭, ৫, ১, ৮, ৩, ৬, ০, ৯, ৪, ২ সংখ্যাগুলো এই ক্রম অনুযায়ী একটি খালি বাইনারি সার্চ ট্রিতে (BST) প্রবেশ করানো হয়, তবে ইন-অর্ডার ট্রাভার্সাল (In-order traversal) সিকোয়েন্স কী হবে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 506]]*  
    (a) 9 8 6 4 2 3 0 1 5 7  
@@ -1649,6 +1699,8 @@
    (d) 8
 
 ## Logic Families & Digital ICs (12)
+
+### Practice Questions (12)
 
 1. **The time required for a pulse to change from 10% to 99% percent of its maximum value is defined as** *[nipu bhai mcq 221]*  
    (a) Rise time  
@@ -1724,6 +1776,8 @@
 
 ## Combinational Circuits (MUX, Decoder) (11)
 
+### Previous Year Questions (3)
+
 1. **How many select line would be there if the inputs of a MUX are 8?** *[Combined Bank Officer (IT) 04.10.2024 compact it 15 (ET: BIBM)]*  
    (a) 2  
    (b) 3  
@@ -1742,49 +1796,51 @@
    (c) Analog to Digital  
    (d) Serial to Parallel
 
-4. **A multiplexer is also known as** *[nipu bhai mcq 216]*  
+### Practice Questions (8)
+
+1. **A multiplexer is also known as** *[nipu bhai mcq 216]*  
    (a) Coder  
    (b) Decoder  
    (c) Data selector  
    (d) Multivibrator
 
-5. **For a n -to -m line decoder which is true?** *[nipu bhai mcq 217]*  
+2. **For a n -to -m line decoder which is true?** *[nipu bhai mcq 217]*  
    (a) m < 2$^n$  
    (b) m > 2$^n$  
    (c) m ≤ 2$^n$  
    (d) m ≥ 2$^n$
 
-6. **In a n-to-m line decoder, the m and n represent the number of** *[nipu bhai mcq 217]*  
+3. **In a n-to-m line decoder, the m and n represent the number of** *[nipu bhai mcq 217]*  
    (a) Input lines and output lines respectively  
    (b) Output lines and input lines respectively  
    (c) Number of gates and output lines respectively  
    (d) None of these
 
-7. **The reverse operation of decoder is** *[nipu bhai mcq 217]*  
+4. **The reverse operation of decoder is** *[nipu bhai mcq 217]*  
    (a) Demultiplexer  
    (b) Encoder  
    (c) Converter  
    (d) None of these
 
-8. **Which statement is true for multiplexer?** *[nipu bhai mcq 217]*  
+5. **Which statement is true for multiplexer?** *[nipu bhai mcq 217]*  
    (a) Number of input lines equals to number of outputs lines.  
    (b) Number of input lines less than number of output lines.  
    (c) Number of input lines greater than the number of output lines.  
    (d) Any number of input and output lines.
 
-9. **In multiplexer, the number of input lines depends on** *[nipu bhai mcq 217]*  
+6. **In multiplexer, the number of input lines depends on** *[nipu bhai mcq 217]*  
    (a) The number of output lines  
    (b) The number of selector lines  
    (c) The number of gates  
    (d) None of these
 
-10. **The dynamic hazard problem occurs in** *[nipu bhai mcq 222]*  
+7. **The dynamic hazard problem occurs in** *[nipu bhai mcq 222]*  
    (a) Combinational circuit alone  
    (b) Sequential circuit only  
    (c) Both (a) and (b)  
    (d) None of these
 
-11. **A PLA can be used** *[nipu bhai mcq 225]*  
+8. **A PLA can be used** *[nipu bhai mcq 225]*  
    (a) As a microprocessor  
    (b) As a dynamic memory  
    (c) To realise a sequential logic  
@@ -1792,55 +1848,59 @@
 
 ## Adders & Arithmetic Circuits (9)
 
+### Previous Year Questions (1)
+
 1. **A Full Adder has:** *[Officer (IT) 2026 nipu bhai mcq 210]*  
    (a) One input and one output  
    (b) Two inputs only  
    (c) Three inputs and two outputs  
    (d) Four inputs
 
-2. **Half-adder is also known as** *[nipu bhai mcq 216]*  
+### Practice Questions (8)
+
+1. **Half-adder is also known as** *[nipu bhai mcq 216]*  
    (a) AND gate  
    (b) NAND gate  
    (c) NOR gate  
    (d) EX-OR gate
 
-3. **A comparison between serial and parallel adder reveals that serial adder** *[nipu bhai mcq 216]*  
+2. **A comparison between serial and parallel adder reveals that serial adder** *[nipu bhai mcq 216]*  
    (a) Is slower  
    (b) Is faster  
    (c) Operates at the same speed as parallel adder  
    (d) Is more complicate
 
-4. **How many full adders are needed to construct an m-bit parallel adder** *[nipu bhai mcq 216]*  
+3. **How many full adders are needed to construct an m-bit parallel adder** *[nipu bhai mcq 216]*  
    (a) m/2  
    (b) m  
    (c) m-1  
    (d) m + 1
 
-5. **Full adder forms:** *[nipu bhai mcq 217]*  
+4. **Full adder forms:** *[nipu bhai mcq 217]*  
    (a) The sum of two bits and a previous carry  
    (b) The sum of two binary values of 4-bit  
    (c) The sum of two decimal values  
    (d) The sum of two octal values with carry
 
-6. **How many full adders are required to construct an m-bit parallel adder?** *[nipu bhai mcq 231]*  
+5. **How many full adders are required to construct an m-bit parallel adder?** *[nipu bhai mcq 231]*  
    (a) m/2  
    (b) m  
    (c) m-1  
    (d) m+1
 
-7. **Which of the following will give the sum of full adders as output?** *[nipu bhai mcq 231]*  
+6. **Which of the following will give the sum of full adders as output?** *[nipu bhai mcq 231]*  
    (a) Three point major circuit  
    (b) Three bit parity checker  
    (c) Three bit comparator  
    (d) Three bit counter
 
-8. **What distinguishes the look-ahead-carry adder?** *[nipu bhai mcq 232]*  
+7. **What distinguishes the look-ahead-carry adder?** *[nipu bhai mcq 232]*  
    (a) It is slower than the ripple-carry adder  
    (b) It is easier to implement logically than a full adder  
    (c) It is faster than a ripple-carry adder  
    (d) It requires advance knowledge of the final answer
 
-9. **Carry look ahead logic uses the concepts of ______** *[nipu bhai mcq 232]*  
+8. **Carry look ahead logic uses the concepts of ______** *[nipu bhai mcq 232]*  
    (a) Inverting the inputs  
    (b) Complementing the outputs  
    (c) Generating and propagating carries  
