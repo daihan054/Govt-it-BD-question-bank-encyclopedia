@@ -1,29 +1,37 @@
 <!-- TOC START -->
-**Table of Contents** — 8 subtopics · 78 questions
+**Table of Contents** — 8 subtopics · 142 questions
 
-- [Cyber Attacks & Threats (21)](#cyber-attacks--threats-21)
-  - [Cyber Attacks & Threats (17)](#cyber-attacks--threats-17)
+- [Cyber Attacks & Threats (54)](#cyber-attacks--threats-54)
+  - [Cyber Attacks & Threats (35)](#cyber-attacks--threats-35)
     - [Previous Year Questions (17)](#previous-year-questions-17)
-  - [Security Devices & Firewalls (4)](#security-devices--firewalls-4)
+    - [Practice Questions (18)](#practice-questions-18)
+  - [Security Devices & Firewalls (19)](#security-devices--firewalls-19)
     - [Previous Year Questions (4)](#previous-year-questions-4)
-- [Cryptography (18)](#cryptography-18)
+    - [Practice Questions (15)](#practice-questions-15)
+- [Cryptography (27)](#cryptography-27)
   - [Previous Year Questions (18)](#previous-year-questions-18)
-- [Security Protocols (12)](#security-protocols-12)
-  - [Previous Year Questions (12)](#previous-year-questions-12)
-- [Malware & Security Threats (8)](#malware--security-threats-8)
-  - [Previous Year Questions (8)](#previous-year-questions-8)
-- [Security Principles (CIA Triad) (7)](#security-principles-cia-triad-7)
-  - [Security Principles (CIA Triad) (6)](#security-principles-cia-triad-6)
+  - [Practice Questions (9)](#practice-questions-9)
+- [Security Principles (CIA Triad) (17)](#security-principles-cia-triad-17)
+  - [Security Principles (CIA Triad) (16)](#security-principles-cia-triad-16)
     - [Previous Year Questions (6)](#previous-year-questions-6)
+    - [Practice Questions (10)](#practice-questions-10)
   - [Off-topic / Misplaced (1)](#off-topic--misplaced-1)
     - [Previous Year Questions (1)](#previous-year-questions-1)
-- [Cyber Ethics & Cyber Law (6)](#cyber-ethics--cyber-law-6)
-  - [Cyber Ethics & Cyber Law (4)](#cyber-ethics--cyber-law-4)
+- [Security Protocols (16)](#security-protocols-16)
+  - [Previous Year Questions (12)](#previous-year-questions-12)
+  - [Practice Questions (4)](#practice-questions-4)
+- [Malware & Security Threats (14)](#malware--security-threats-14)
+  - [Previous Year Questions (8)](#previous-year-questions-8)
+  - [Practice Questions (6)](#practice-questions-6)
+- [Cyber Ethics & Cyber Law (7)](#cyber-ethics--cyber-law-7)
+  - [Cyber Ethics & Cyber Law (5)](#cyber-ethics--cyber-law-5)
     - [Previous Year Questions (4)](#previous-year-questions-4-1)
+    - [Practice Questions (1)](#practice-questions-1)
   - [Off-topic / Misplaced (2)](#off-topic--misplaced-2)
     - [Previous Year Questions (2)](#previous-year-questions-2)
-- [Web Security Vulnerabilities (4)](#web-security-vulnerabilities-4)
+- [Web Security Vulnerabilities (5)](#web-security-vulnerabilities-5)
   - [Previous Year Questions (4)](#previous-year-questions-4-2)
+  - [Practice Questions (1)](#practice-questions-1-1)
 - [Email Security & Spam (2)](#email-security--spam-2)
   - [Previous Year Questions (2)](#previous-year-questions-2-1)
 
@@ -31,9 +39,9 @@
 
 ---
 
-## Cyber Attacks & Threats (21)
+## Cyber Attacks & Threats (54)
 
-### Cyber Attacks & Threats (17)
+### Cyber Attacks & Threats (35)
 
 #### Previous Year Questions (17)
 
@@ -139,7 +147,117 @@
    c. Popup blocker  
    d. ACL
 
-### Security Devices & Firewalls (4)
+#### Practice Questions (18)
+
+1. **An attack that floods a server with traffic from many sources is** *[nipu bhai mcq clouditorg exam]*  
+   (a) phishing  
+   (b) SQL injection  
+   (c) DDoS  
+   (d) spoofing
+
+2. **Inserting malicious SQL code through an input field is** *[nipu bhai mcq clouditorg exam]*  
+   (a) DDoS  
+   (b) SQL injection  
+   (c) man-in-the-middle  
+   (d) ransomware
+
+3. **Sending fake emails to trick users into giving passwords is** *[nipu bhai mcq clouditorg exam]*  
+   (a) phishing  
+   (b) sniffing  
+   (c) DDoS  
+   (d) brute force
+
+4. **An attacker sits between the sender and receiver and captures the information and retransmits it to the receiver after some time without altering the information. This attack is called as?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Simple attack  
+   (b) Denial of service attack  
+   (c) Masquerade attack  
+   (d) Complex attack
+
+5. **An attacker puts false entries into a DNS server's cache so that users who type a real website name are sent to a fake site. This is called:** *[nipu bhai mcq clouditorg exam]*  
+   (a) DNS poisoning  
+   (b) Packet sniffing  
+   (c) Replay attack  
+   (d) Brute force attack
+
+6. **In IP spoofing, what does the attacker fake?** *[nipu bhai mcq clouditorg exam]*  
+   (a) The user's password  
+   (b) The source IP address of the packets  
+   (c) The hash value  
+   (d) The encryption key
+
+7. **Which pairing of attack type and example is correct?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Passive: packet sniffing; Active: man-in-the-middle  
+   (b) Passive: MITM; Active: eavesdropping  
+   (c) Passive: DoS; Active: eavesdropping  
+   (d) Passive: replay; Active: sniffing
+
+8. **An attacker steals a logged-in user's session ID through XSS and then acts as that user without knowing the password. This attack is:** *[nipu bhai mcq clouditorg exam]*  
+   (a) Ransomware  
+   (b) Session hijacking  
+   (c) Brute force attack  
+   (d) Phishing
+
+9. **Which of the following is a passive attack?** *[nipu bhai mcq clouditorg exam]*  
+   (a) DoS  
+   (b) IP spoofing  
+   (c) Packet sniffing  
+   (d) Replay attack
+
+10. **Which of the following is an active attack?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Eavesdropping  
+   (b) Packet sniffing  
+   (c) Traffic monitoring  
+   (d) Replay attack
+
+11. **What is the main difference between DoS and DDoS?** *[nipu bhai mcq clouditorg exam]*  
+   (a) DoS is always stronger  
+   (b) DDoS uses only one source  
+   (c) DDoS encrypts data  
+   (d) DDoS uses many sources at the same time
+
+12. **Which protection helps most against a man-in-the-middle (MITM) attack?** *[nipu bhai mcq clouditorg exam]*  
+   (a) HTTP  
+   (b) HTTPS/TLS  
+   (c) FTP  
+   (d) Telnet
+
+13. **Phishing is:** *[nipu bhai mcq clouditorg exam]*  
+   (a) A method of data compression  
+   (b) A type of hardware failure  
+   (c) A backup technique  
+   (d) A fake email or website that tricks users into giving secret information
+
+14. **Why are passive attacks such as sniffing hard to notice?** *[nipu bhai mcq clouditorg exam]*  
+   (a) They always delete log files  
+   (b) They do not change the data or disturb the service  
+   (c) They only happen at night  
+   (d) They use very large amounts of bandwidth
+
+15. **An attacker records a valid payment request and sends it again later. Which control stops this even if the message is encrypted?** *[nipu bhai mcq clouditorg exam]*  
+   (a) A proxy cache  
+   (b) A nonce or timestamp  
+   (c) A bigger hard disk  
+   (d) A longer password
+
+16. **ARP spoofing can be carried out only by an attacker who is:** *[nipu bhai mcq clouditorg exam]*  
+   (a) In the same local network (LAN)  
+   (b) Anywhere on the internet  
+   (c) Only inside the DNS server  
+   (d) Only on the web server
+
+17. **Why is a DDoS attack harder to stop than a simple DoS attack with IP-based blocking?** *[nipu bhai mcq clouditorg exam]*  
+   (a) It uses stronger encryption  
+   (b) The traffic comes from thousands of different IP addresses  
+   (c) It never uses a botnet  
+   (d) It only targets one port
+
+18. **A DDoS attack makes a website unreachable but steals no data. It is best classified as:** *[nipu bhai mcq clouditorg exam]*  
+   (a) An active attack on availability  
+   (b) An active attack on integrity  
+   (c) A passive attack on availability  
+   (d) A passive attack on confidentiality
+
+### Security Devices & Firewalls (19)
 
 #### Previous Year Questions (4)
 
@@ -167,7 +285,99 @@
    C) Switch  
    D) Hub
 
-## Cryptography (18)
+#### Practice Questions (15)
+
+1. **A firewall** *[nipu bhai mcq clouditorg exam]*  
+   (a) stores user emails  
+   (b) converts names to IP  
+   (c) filters network traffic using security rules  
+   (d) gives IP addresses
+
+2. **What is Firewall?** *[nipu bhai mcq clouditorg exam]*  
+   (a) A device used for printing documents  
+   (b) A network security system that filters network traffic  
+   (c) A software used for creating presentations  
+   (d) A device used for storing data
+
+3. **Where is a firewall normally placed?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Between a trusted network and an untrusted network (like the internet)  
+   (b) Between the keyboard and the monitor  
+   (c) Only on the printer  
+   (d) Inside the CPU
+
+4. **Which system monitors the activity of a single computer (host) and alerts about suspicious behaviour?** *[nipu bhai mcq clouditorg exam]*  
+   (a) HIDS  
+   (b) NIDS  
+   (c) WAF  
+   (d) VPN
+
+5. **Which device stands between users and the internet, can hide the user's IP address and store web pages in a cache?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Proxy server  
+   (b) Hub  
+   (c) Modem  
+   (d) Repeater
+
+6. **What is the main job of a firewall?** *[nipu bhai mcq clouditorg exam]*  
+   (a) To encrypt all files  
+   (b) To allow or block network traffic using rules  
+   (c) To remove viruses from files  
+   (d) To speed up the internet
+
+7. **An IDS (Intrusion Detection System) will:** *[nipu bhai mcq clouditorg exam]*  
+   (a) Detect suspicious activity and send an alert  
+   (b) Encrypt the traffic  
+   (c) Automatically block every attack  
+   (d) Assign IP addresses
+
+8. **Which device detects an attack and also blocks it automatically?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Hub  
+   (b) Sniffer  
+   (c) IPS  
+   (d) IDS
+
+9. **Why can an IPS block an attack while an IDS only raises an alert?** *[nipu bhai mcq clouditorg exam]*  
+   (a) An IDS cannot read packets  
+   (b) An IPS sits inline in the traffic path  
+   (c) An IDS works only on Wi-Fi  
+   (d) An IPS uses a bigger hard disk
+
+10. **Which security tool is specially designed to protect web applications from attacks like SQL injection and XSS?** *[nipu bhai mcq clouditorg exam]*  
+   (a) WAF  
+   (b) ARP  
+   (c) DHCP  
+   (d) NAT
+
+11. **A reverse proxy is placed:** *[nipu bhai mcq clouditorg exam]*  
+   (a) In front of servers to protect them and share the load  
+   (b) Inside the CPU  
+   (c) Between users and their own laptop  
+   (d) Only on mobile phones
+
+12. **Which firewall type adds deep packet inspection (DPI) and threat prevention?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Hub  
+   (b) Repeater  
+   (c) NGFW  
+   (d) Packet-filtering firewall
+
+13. **A stateful firewall differs from a simple packet filter because it:** *[nipu bhai mcq clouditorg exam]*  
+   (a) Never blocks anything  
+   (b) Only checks the MAC address  
+   (c) Remembers active connections  
+   (d) Encrypts every packet
+
+14. **Which detection method can discover new, previously unknown attacks, but may also produce more false alarms?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Anomaly-based detection  
+   (b) Port-based filtering  
+   (c) Signature-based detection  
+   (d) MAC-based filtering
+
+15. **A company's web application is being hit by SQL injection attempts over HTTPS. Which device is the best fit to block these requests?** *[nipu bhai mcq clouditorg exam]*  
+   (a) A basic packet-filtering firewall  
+   (b) A repeater  
+   (c) A WAF  
+   (d) A hub
+
+## Cryptography (27)
 
 ### Previous Year Questions (18)
 
@@ -279,7 +489,177 @@
    C) Decoding  
    D) None of them
 
-## Security Protocols (12)
+### Practice Questions (9)
+
+1. **Which one is a symmetric-key algorithm?** *[nipu bhai mcq clouditorg exam]*  
+   (a) RSA  
+   (b) ECC  
+   (c) DSA  
+   (d) AES
+
+2. **Which one is an asymmetric (public-key) algorithm?** *[nipu bhai mcq clouditorg exam]*  
+   (a) AES  
+   (b) DES  
+   (c) RSA  
+   (d) RC4
+
+3. **Which one is a hashing algorithm?** *[nipu bhai mcq clouditorg exam]*  
+   (a) AES  
+   (b) SHA-256  
+   (c) RSA  
+   (d) DES
+
+4. **What of the following is a useful technique of Password security?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Storing passwords in a text file  
+   (b) Encryption  
+   (c) Salted Hash  
+   (d) Plain text storage
+
+5. **Which cryptographic algorithm is asymmetric?** *[nipu bhai mcq clouditorg exam]*  
+   (a) DES  
+   (b) AES  
+   (c) Triple DES  
+   (d) RSA
+
+6. **Which of the following is mainly used to check the integrity of a file?** *[nipu bhai mcq clouditorg exam]*  
+   (a) A VPN  
+   (b) A firewall  
+   (c) A proxy server  
+   (d) A hash function (e.g. SHA-256)
+
+7. **Which of the following is NOT provided by a digital signature alone?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Confidentiality  
+   (b) Non-repudiation  
+   (c) Authentication  
+   (d) Integrity
+
+8. **Diffie-Hellman key exchange is vulnerable to a MITM attack unless:** *[nipu bhai mcq clouditorg exam]*  
+   (a) The hash is removed  
+   (b) It is used over HTTP  
+   (c) Authentication is added  
+   (d) The key is made shorter
+
+9. **Which technique makes pre-computed rainbow table attacks on stored password hashes fail?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Using a larger monitor  
+   (b) Using a proxy  
+   (c) Clearing the cookies  
+   (d) Adding a random salt before hashing
+
+## Security Principles (CIA Triad) (17)
+
+### Security Principles (CIA Triad) (16)
+
+#### Previous Year Questions (6)
+
+1. **Which mechanism determines what an authenticated user is allowed to do?** *[Assistant Maintenance Engineer 28-11-2026]*  
+   A) Authentication  
+   B) Authorization  
+   C) Accounting  
+   D) Auditing
+
+2. **What does the CIA Triad stand for in cybersecurity?** *[Assistant Maintenance Engineer 28-11-2026]*  
+   A) Control, Intelligence, Authentication  
+   B) Confidentiality, Integrity, Availability  
+   C) Cryptography, Inspection, Authorization  
+   D) Compliance, Identity, Auditing
+
+3. **Which of the following statements best describes how the principle would be broken if a computer was no longer accessible?** *[Combined Bank Officer (IT) 04.10.2024 compact it 13 (ET: BIBM)]*  
+   (a) Availability  
+   (b) Access control  
+   (c) Confidentiality  
+   (d) All of the above
+
+4. **Cyber security Triad means-** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 151 (ET: DU)]*  
+   a) Confidentiality, Reliability and Availability  
+   b) Confidentiality, Reliability and Accessibility  
+   c) Confidentiality, Integrity and Availability  
+   d) Privacy, Integrity and Approachability
+
+5. **ACL (Access Control List) এর দুটি প্রধান ধরন হল?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)]*  
+   A) Standard and Extended  
+   B) Standard and Specialized  
+   C) Extended and Specialized  
+   D) Standard and IEEE
+
+6. **Special set of characters that computer associates with specific user identification is classified as ____.** *[Probashi Kallyan Bank Programmer: 2019 compact it 210 (ET: AUST)]*  
+   A) password  
+   B) identity code  
+   C) inquiry code  
+   D) dump code
+
+#### Practice Questions (10)
+
+1. **The CIA triad stands for** *[nipu bhai mcq clouditorg exam]*  
+   (a) Control, Identity, Access  
+   (b) Cipher, Integrity, Authentication  
+   (c) Confidentiality, Identity, Authorization  
+   (d) Confidentiality, Integrity, Availability
+
+2. **Which of the following is the most secure practice for protecting a computer system?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Share passwords with colleagues.  
+   (b) Disable antivirus software.  
+   (c) Regularly update the operating system.  
+   (d) Use the same password for every account.
+
+3. **Which of the following is the best practice before installing new software on a bank computer?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Disable the firewall permanently.  
+   (b) Verify that the software is from a trusted source.  
+   (c) Turn off the antivirus permanently.  
+   (d) Remove all existing software.
+
+4. **What is Two-Factor Authentication?** *[nipu bhai mcq clouditorg exam]*  
+   (a) A security process that requires two different methods of verification  
+   (b) A method of creating two user accounts  
+   (c) A technique used to store two copies of data  
+   (d) A process of using two passwords only
+
+5. **Which of the following is an Administrative Control?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Security Guards  
+   (b) User Training Program  
+   (c) Smart Cards  
+   (d) Encryption
+
+6. **Encryption mainly protects which goal of the CIA Triad?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Accounting  
+   (b) Confidentiality  
+   (c) Availability  
+   (d) Integrity
+
+7. **Which of the following is NOT one of the three goals of the CIA Triad?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Availability  
+   (b) Authorization  
+   (c) Integrity  
+   (d) Confidentiality
+
+8. **An attacker secretly changes the balance in a bank record. Which CIA goal is violated?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Integrity  
+   (b) Authentication  
+   (c) Confidentiality  
+   (d) Availability
+
+9. **Regular backups and redundant servers mainly support which CIA goal?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Non-repudiation  
+   (b) Integrity  
+   (c) Confidentiality  
+   (d) Availability
+
+10. **Which comes first in a secure login process?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Authorization, then authentication  
+   (b) Both at the same time  
+   (c) Neither is needed  
+   (d) Authentication, then authorization
+
+### Off-topic / Misplaced (1)
+
+#### Previous Year Questions (1)
+
+1. **Issuance of cash through terminal outside bank is an example of-** *[Probashi Kallyan Bank Programmer: 2019 compact it 213 (ET: AUST)]*  
+   A) terminals  
+   B) interfaces  
+   C) hardware devices  
+   D) telecommunication
+
+## Security Protocols (16)
 
 ### Previous Year Questions (12)
 
@@ -301,7 +681,7 @@
    গ) Blockchain  
    ঘ) 2FA
 
-4. **Which of the items listed below is the least strong security protocol?** *[Combined Bank Officer (IT) 04.10.2024 compact it 14 (ET: BIBM)]*  
+4. **Which of the items listed below is the least strong security protocol?** *[Combined Bank Officer (IT) 04.10.2024 compact it 14 (ET: BIBM)], [nipu bhai mcq clouditorg exam]*  
    (a) SFTP  
    (b) SMTP  
    (c) SSL  
@@ -352,7 +732,33 @@
    c. HTTPS  
    d. TELNET
 
-## Malware & Security Threats (8)
+### Practice Questions (4)
+
+1. **A VPN creates** *[nipu bhai mcq clouditorg exam]*  
+   (a) a faster fibre cable  
+   (b) a secure encrypted tunnel over a public network  
+   (c) a new IP class  
+   (d) a backup of the database
+
+2. **Which of these is commonly used for VPN?** *[nipu bhai mcq clouditorg exam]*  
+   (a) IPsec  
+   (b) SMTP  
+   (c) DHCP  
+   (d) FTP
+
+3. **Which of the following VPN protocols is considered weak and outdated?** *[nipu bhai mcq clouditorg exam]*  
+   (a) IKEv2  
+   (b) PPTP  
+   (c) OpenVPN  
+   (d) WireGuard
+
+4. **A VPN mainly provides:** *[nipu bhai mcq clouditorg exam]*  
+   (a) Virus scanning  
+   (b) Extra storage  
+   (c) An encrypted tunnel over a public network  
+   (d) Faster disk access
+
+## Malware & Security Threats (14)
 
 ### Previous Year Questions (8)
 
@@ -378,13 +784,13 @@
    C) Dr. Solomon toolkit  
    D) Security Point
 
-5. **Which of the following is not antivirus software?** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 240 (ET: N/A)]*  
+5. **Which of the following is not antivirus software?** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 240 (ET: N/A)], [nipu bhai mcq clouditorg exam]*  
    A) Win-pro  
    B) AVG  
    C) McAfee  
    D) Symantec
 
-6. **Which of the following is not a malware?** *[Combined Bank Senior Officer (IT) 2018 compact it 222 (ET: DU)]*  
+6. **Which of the following is not a malware?** *[Combined Bank Senior Officer (IT) 2018 compact it 222 (ET: DU)], [nipu bhai mcq clouditorg exam]*  
    A) Virus  
    B) Worm  
    C) Bug  
@@ -402,65 +808,51 @@
    c. Program  
    d. Machine
 
-## Security Principles (CIA Triad) (7)
+### Practice Questions (6)
 
-### Security Principles (CIA Triad) (6)
+1. **Elaboration of VIRUS is ------------** *[nipu bhai mcq clouditorg exam]*  
+   (a) Versatile Information Research Under Seize  
+   (b) Vital Information Resources Under Seize.  
+   (c) Volume of information Resource under Seize  
+   (d) Video Information Resource Under Seize
 
-#### Previous Year Questions (6)
+2. **The full form of Malware is ________** *[nipu bhai mcq clouditorg exam]*  
+   (a) Malfunctioned Software  
+   (b) Multipurpose Software  
+   (c) Malicious Software  
+   (d) Malfunctioning of Security
 
-1. **Which mechanism determines what an authenticated user is allowed to do?** *[Assistant Maintenance Engineer 28-11-2026]*  
-   A) Authentication  
-   B) Authorization  
-   C) Accounting  
-   D) Auditing
+3. **------- is a means of regaining access to a compromised system by installing software or configuring existing software to enable remote access under attacker-defined conditions.** *[nipu bhai mcq clouditorg exam]*  
+   (a) Spyware  
+   (b) Ransomware  
+   (c) Cross-site Scripting  
+   (d) Backdoor
 
-2. **What does the CIA Triad stand for in cybersecurity?** *[Assistant Maintenance Engineer 28-11-2026]*  
-   A) Control, Intelligence, Authentication  
-   B) Confidentiality, Integrity, Availability  
-   C) Cryptography, Inspection, Authorization  
-   D) Compliance, Identity, Auditing
+4. **Which malware spreads by itself across a network without needing a host file or user action?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Virus  
+   (b) Trojan  
+   (c) Worm  
+   (d) Adware
 
-3. **Which of the following statements best describes how the principle would be broken if a computer was no longer accessible?** *[Combined Bank Officer (IT) 04.10.2024 compact it 13 (ET: BIBM)]*  
-   (a) Availability  
-   (b) Access control  
-   (c) Confidentiality  
-   (d) All of the above
+5. **What is the best way to recover from a ransomware attack?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Add more RAM  
+   (b) Restore from an offline backup  
+   (c) Pay the ransom  
+   (d) Defragment the disk
 
-4. **Cyber security Triad means-** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 151 (ET: DU)]*  
-   a) Confidentiality, Reliability and Availability  
-   b) Confidentiality, Reliability and Accessibility  
-   c) Confidentiality, Integrity and Availability  
-   d) Privacy, Integrity and Approachability
+6. **Ransomware is malware that:** *[nipu bhai mcq clouditorg exam]*  
+   (a) Blocks only advertisements  
+   (b) Speeds up the computer  
+   (c) Encrypts the victim's files and demands payment  
+   (d) Deletes only temporary files
 
-5. **ACL (Access Control List) এর দুটি প্রধান ধরন হল?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)]*  
-   A) Standard and Extended  
-   B) Standard and Specialized  
-   C) Extended and Specialized  
-   D) Standard and IEEE
+## Cyber Ethics & Cyber Law (7)
 
-6. **Special set of characters that computer associates with specific user identification is classified as ____.** *[Probashi Kallyan Bank Programmer: 2019 compact it 210 (ET: AUST)]*  
-   A) password  
-   B) identity code  
-   C) inquiry code  
-   D) dump code
-
-### Off-topic / Misplaced (1)
-
-#### Previous Year Questions (1)
-
-1. **Issuance of cash through terminal outside bank is an example of-** *[Probashi Kallyan Bank Programmer: 2019 compact it 213 (ET: AUST)]*  
-   A) terminals  
-   B) interfaces  
-   C) hardware devices  
-   D) telecommunication
-
-## Cyber Ethics & Cyber Law (6)
-
-### Cyber Ethics & Cyber Law (4)
+### Cyber Ethics & Cyber Law (5)
 
 #### Previous Year Questions (4)
 
-1. **Which of the following describes investigating moral conduct concerning the digital media landscape?** *[Combined Bank Officer (IT) 04.10.2024 compact it 13 (ET: BIBM)]*  
+1. **Which of the following describes investigating moral conduct concerning the digital media landscape?** *[Combined Bank Officer (IT) 04.10.2024 compact it 13 (ET: BIBM)], [nipu bhai mcq clouditorg exam]*  
    (a) Cyber law  
    (b) Cyber safety  
    (c) Cyber ethics  
@@ -481,6 +873,14 @@
    (c) Software  
    (d) All
 
+#### Practice Questions (1)
+
+1. **What are computer crimes conducted using the Internet called?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Cyber Crimes  
+   (b) Computer Hardware Crimes  
+   (c) Software Errors  
+   (d) Network Maintenance
+
 ### Off-topic / Misplaced (2)
 
 #### Previous Year Questions (2)
@@ -497,7 +897,7 @@
    C) excessive anxiety due to online search  
    D) radiation
 
-## Web Security Vulnerabilities (4)
+## Web Security Vulnerabilities (5)
 
 ### Previous Year Questions (4)
 
@@ -513,7 +913,7 @@
    c) Delivering a Trojan  
    d) All of the above
 
-3. **Which tool could be used for detecting vulnerability through SQL injection?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 206 (ET: AUST)]*  
+3. **Which tool could be used for detecting vulnerability through SQL injection?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 206 (ET: AUST)], [nipu bhai mcq clouditorg exam]*  
    A) nmap  
    B) metasploit  
    C) bit defender  
@@ -524,6 +924,14 @@
    B) Metasploit  
    C) Bitdefender  
    D) UML
+
+### Practice Questions (1)
+
+1. **If data is stored in a SQL database, which attack is possible to hack the data?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Phishing Attack  
+   (b) SQL Injection Attack  
+   (c) DDoS Attack  
+   (d) Man-in-the-Middle Attack
 
 ## Email Security & Spam (2)
 

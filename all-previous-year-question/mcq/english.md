@@ -1,45 +1,56 @@
 <!-- TOC START -->
-**Table of Contents** — 5 subtopics · 334 questions
+**Table of Contents** — 5 subtopics · 354 questions
 
-- [English Grammar (197)](#english-grammar-197)
-  - [Prepositions (34)](#prepositions-34)
+- [English Grammar (207)](#english-grammar-207)
+  - [Prepositions (36)](#prepositions-36)
     - [Previous Year Questions (34)](#previous-year-questions-34)
-  - [Sentence Correction, Transformation & Structure (29)](#sentence-correction-transformation--structure-29)
+    - [Practice Questions (2)](#practice-questions-2)
+  - [Tenses, Verb Forms & Conditionals (31)](#tenses-verb-forms--conditionals-31)
     - [Previous Year Questions (29)](#previous-year-questions-29)
-  - [Tenses, Verb Forms & Conditionals (29)](#tenses-verb-forms--conditionals-29)
+    - [Practice Questions (2)](#practice-questions-2-1)
+  - [Sentence Correction, Transformation & Structure (30)](#sentence-correction-transformation--structure-30)
     - [Previous Year Questions (29)](#previous-year-questions-29-1)
-  - [Parts of Speech & Sentence Elements (23)](#parts-of-speech--sentence-elements-23)
+    - [Practice Questions (1)](#practice-questions-1)
+  - [Parts of Speech & Sentence Elements (25)](#parts-of-speech--sentence-elements-25)
     - [Previous Year Questions (23)](#previous-year-questions-23)
+    - [Practice Questions (2)](#practice-questions-2-2)
   - [Idioms, Phrasal Verbs & Vocabulary Usage (22)](#idioms-phrasal-verbs--vocabulary-usage-22)
     - [Previous Year Questions (22)](#previous-year-questions-22)
   - [Number, Plural & Gender (14)](#number-plural--gender-14)
     - [Previous Year Questions (14)](#previous-year-questions-14)
-  - [Articles & Determiners (13)](#articles--determiners-13)
+  - [Articles & Determiners (14)](#articles--determiners-14)
     - [Previous Year Questions (13)](#previous-year-questions-13)
-  - [Active & Passive Voice (13)](#active--passive-voice-13)
+    - [Practice Questions (1)](#practice-questions-1-1)
+  - [Active & Passive Voice (14)](#active--passive-voice-14)
     - [Previous Year Questions (13)](#previous-year-questions-13-1)
-  - [Narration (Direct & Indirect Speech) (10)](#narration-direct--indirect-speech-10)
+    - [Practice Questions (1)](#practice-questions-1-2)
+  - [Narration (Direct & Indirect Speech) (11)](#narration-direct--indirect-speech-11)
     - [Previous Year Questions (10)](#previous-year-questions-10)
+    - [Practice Questions (1)](#practice-questions-1-3)
   - [Word Formation (Noun, Verb & Adjective Derivatives) (7)](#word-formation-noun-verb--adjective-derivatives-7)
     - [Previous Year Questions (7)](#previous-year-questions-7)
   - [Off-topic / Misplaced (3)](#off-topic--misplaced-3)
     - [Previous Year Questions (3)](#previous-year-questions-3)
-- [Vocabulary, Synonyms & Antonyms (68)](#vocabulary-synonyms--antonyms-68)
+- [Vocabulary, Synonyms & Antonyms (73)](#vocabulary-synonyms--antonyms-73)
   - [Previous Year Questions (68)](#previous-year-questions-68)
-- [Idioms & Phrases (29)](#idioms--phrases-29)
+  - [Practice Questions (5)](#practice-questions-5)
+- [Idioms & Phrases (30)](#idioms--phrases-30)
   - [Previous Year Questions (29)](#previous-year-questions-29-2)
-- [English Literature (21)](#english-literature-21)
+  - [Practice Questions (1)](#practice-questions-1-4)
+- [English Literature (24)](#english-literature-24)
   - [Previous Year Questions (21)](#previous-year-questions-21)
-- [Spelling (19)](#spelling-19)
+  - [Practice Questions (3)](#practice-questions-3)
+- [Spelling (20)](#spelling-20)
   - [Previous Year Questions (19)](#previous-year-questions-19)
+  - [Practice Questions (1)](#practice-questions-1-5)
 
 <!-- TOC END -->
 
 ---
 
-## English Grammar (197)
+## English Grammar (207)
 
-### Prepositions (34)
+### Prepositions (36)
 
 #### Previous Year Questions (34)
 
@@ -257,7 +268,207 @@
    গ. His pen was being stolen.
    ঘ. None of above.
 
-### Sentence Correction, Transformation & Structure (29)
+#### Practice Questions (2)
+
+1. **He is devoid ___ common sense.** *[nipu bhai mcq clouditorg exam]*  
+   (a) of  
+   (b) from  
+   (c) to  
+   (d) with
+
+2. **She parted ___ her friends in tears.** *[nipu bhai mcq clouditorg exam]*  
+   (a) from  
+   (b) with  
+   (c) away  
+   (d) to
+
+### Tenses, Verb Forms & Conditionals (31)
+
+#### Previous Year Questions (29)
+
+1. **It is high time he (change) his behaviour.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+   ক) change  
+   খ) has changed  
+   গ) changed  
+   ঘ) did change
+
+2. **No sooner had I run the program than the system ________.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+   ক) had failed  
+   খ) fail  
+   গ) would fail  
+   ঘ) failed
+
+3. **Will you mind ________ the accounts one more time?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+   ক) check  
+   খ) checked  
+   গ) to check  
+   ঘ) checking
+
+4. **I look forward to ________ from you.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+   ক) hearing  
+   খ) heard  
+   গ) hear  
+   ঘ) have heard
+
+5. **The boy was so dirty that he looked as if he ________ in the mud.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+   ক) rolled  
+   খ) has rolled  
+   গ) had rolled  
+   ঘ) is rolling
+
+6. **Had the engineers _______ the warning signs earlier, the disruption could have been avoided.** *[BPDB Assistant Engineer CSE 09-10-2026]*  
+   ক. Notice  
+   খ. noticed  
+   গ. Noticing  
+   ঘ. had noticed
+
+7. **You should not _____ back with your teachers.** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
+   a) talk  
+   b) talks  
+   c) had talked  
+   d) had
+
+8. **I would ______ left the job than** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 29 (ET: BUET)]*
+
+9. **Choose the correct form of verb: I (watch) an English movie last night.** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
+   (ক) have watch  
+   (খ) had watched  
+   (গ) watched  
+   (ঘ) have been watching  
+   **উত্তর: গ**
+
+10. **My doctor knew that I would eventually recover and to kind of work ______ before.** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
+   **Ans:** had been doing
+
+11. **It ______ I would not lose temper.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 58 (ET: BUET)]*  
+   a) I were you  
+   b) I was you  
+   c) I am not you  
+   d) I am you
+
+12. **The price of gold as well as silver ______ risen.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 58 (ET: BUET)]*  
+   a) is  
+   b) has  
+   c) have  
+   d) are
+
+13. **Shariful ______ overtime for the last two weeks.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 58 (ET: BUET)]*  
+   a) is working  
+   b) has been working  
+   c) is being working  
+   d) does
+
+14. **Big Ship Ltd. set up a cold storage in Rajshahi for preserving agricultural products, but so far the company ______ the clearance from the Agriculture Ministry.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
+   a) will take  
+   b) never takes  
+   c) has not taken  
+   d) would not take
+
+15. **We hope that, by the end of this month, the cost of the maintenance of the tower ______.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
+   a) would have been estimated  
+   b) would estimate  
+   c) has been estimated  
+   d) will be estimated
+
+16. **Would you mind ______ a folk song?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
+   (ক) for  
+   (খ) singing  
+   (গ) to sing  
+   (ঘ) sing
+
+17. **If I had another pen, I ______ you.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
+   (ক) would have helped you  
+   (খ) might have helped  
+   (গ) could help  
+   (ঘ) should help
+
+18. **Are you sure that you ________ the killer before?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
+   a. will have seen  
+   b. had seen  
+   c. would have seen  
+   d. must have seen
+
+19. **The Children were too flabbergasted ________.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
+   a. so they could not speak  
+   b. that they started speaking  
+   c. to speak  
+   d. to stop speaking
+
+20. **Good morning, ________ see the manager, please.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
+   a. am interested to  
+   b. wish I can  
+   c. like to  
+   d. would like to
+
+21. **You have been working since morning ________. (You have) your lunch yet?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
+   a. do you have  
+   b. have you  
+   c. have you had  
+   d. did you have
+
+22. **I would have made sure Rana was here ______ were coming.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
+   a. if I have known you  
+   b. if I knew you  
+   c. if I had known you  
+   d. when I had known
+
+23. **Complete the following sentence ‘Had I known you were waiting outside, I ______** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 118 (ET: N/A)]*  
+   a) Had invited you to come in  
+   b) Would invite you to come in  
+   c) Would be inviting you to come in  
+   d) Would have invited you to come in
+
+24. **I wish you ________ the problem.** *[PGCB Sub-Assistant Engineer (Computer) 2021 compact it 138 (ET: BUET)]*  
+   a) Can Solve  
+   b) Could Solve  
+   c) Would  
+   d) Would Solve
+
+25. **He speaks as if he ________ a leader.** *[PGCB Sub-Assistant Engineer (Computer) 2021 compact it 138 (ET: BUET)]*  
+   a) as  
+   b) was  
+   c) were  
+   d) is
+
+26. **Use the right form of verb is the following sentence: I wish I ________ a car.** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
+   (a) have  
+   (b) shall have  
+   (c) have had  
+   (d) had
+
+27. **Fill in the blank with the right option: The poor ________ born to suffer.** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
+   (a) are  
+   (b) is  
+   (c) were  
+   (d) has
+
+28. **Choose the correct option: Would you mind ________ the door?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
+   (a) open  
+   (b) to open  
+   (c) opening.  
+   (d) opened
+
+29. **If you had come earlier, you would ________ found a good seat** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 168 (ET: N/A)]*  
+   (a) have  
+   (b) had  
+   (c) can  
+   (d) has
+
+#### Practice Questions (2)
+
+1. **If I had known you were coming, I ___ to the station.** *[nipu bhai mcq clouditorg exam]*  
+   (a) will go  
+   (b) would go  
+   (c) would have gone  
+   (d) had gone
+
+2. **It is high time we ___ the place.** *[nipu bhai mcq clouditorg exam]*  
+   (a) leave  
+   (b) left  
+   (c) had left  
+   (d) leaving
+
+### Sentence Correction, Transformation & Structure (30)
 
 #### Previous Year Questions (29)
 
@@ -435,179 +646,15 @@
    (c) what, to  
    (d) for, which
 
-### Tenses, Verb Forms & Conditionals (29)
+#### Practice Questions (1)
 
-#### Previous Year Questions (29)
-
-1. **It is high time he (change) his behaviour.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
-   ক) change  
-   খ) has changed  
-   গ) changed  
-   ঘ) did change
-
-2. **No sooner had I run the program than the system ________.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
-   ক) had failed  
-   খ) fail  
-   গ) would fail  
-   ঘ) failed
-
-3. **Will you mind ________ the accounts one more time?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
-   ক) check  
-   খ) checked  
-   গ) to check  
-   ঘ) checking
-
-4. **I look forward to ________ from you.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
-   ক) hearing  
-   খ) heard  
-   গ) hear  
-   ঘ) have heard
-
-5. **The boy was so dirty that he looked as if he ________ in the mud.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
-   ক) rolled  
-   খ) has rolled  
-   গ) had rolled  
-   ঘ) is rolling
-
-6. **Had the engineers _______ the warning signs earlier, the disruption could have been avoided.** *[BPDB Assistant Engineer CSE 09-10-2026]*  
-   ক. Notice  
-   খ. noticed  
-   গ. Noticing  
-   ঘ. had noticed
-
-7. **You should not _____ back with your teachers.** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
-   a) talk  
-   b) talks  
-   c) had talked  
-   d) had
-
-8. **I would ______ left the job than** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 29 (ET: BUET)]*
-
-9. **Choose the correct form of verb: I (watch) an English movie last night.** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
-   (ক) have watch  
-   (খ) had watched  
-   (গ) watched  
-   (ঘ) have been watching  
-   **উত্তর: গ**
-
-10. **My doctor knew that I would eventually recover and to kind of work ______ before.** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
-   **Ans:** had been doing
-
-11. **It ______ I would not lose temper.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 58 (ET: BUET)]*  
-   a) I were you  
-   b) I was you  
-   c) I am not you  
-   d) I am you
-
-12. **The price of gold as well as silver ______ risen.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 58 (ET: BUET)]*  
-   a) is  
-   b) has  
-   c) have  
-   d) are
-
-13. **Shariful ______ overtime for the last two weeks.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 58 (ET: BUET)]*  
-   a) is working  
-   b) has been working  
-   c) is being working  
-   d) does
-
-14. **Big Ship Ltd. set up a cold storage in Rajshahi for preserving agricultural products, but so far the company ______ the clearance from the Agriculture Ministry.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
-   a) will take  
-   b) never takes  
-   c) has not taken  
-   d) would not take
-
-15. **We hope that, by the end of this month, the cost of the maintenance of the tower ______.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
-   a) would have been estimated  
-   b) would estimate  
-   c) has been estimated  
-   d) will be estimated
-
-16. **Would you mind ______ a folk song?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
-   (ক) for  
-   (খ) singing  
-   (গ) to sing  
-   (ঘ) sing
-
-17. **If I had another pen, I ______ you.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
-   (ক) would have helped you  
-   (খ) might have helped  
-   (গ) could help  
-   (ঘ) should help
-
-18. **Are you sure that you ________ the killer before?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
-   a. will have seen  
-   b. had seen  
-   c. would have seen  
-   d. must have seen
-
-19. **The Children were too flabbergasted ________.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
-   a. so they could not speak  
-   b. that they started speaking  
-   c. to speak  
-   d. to stop speaking
-
-20. **Good morning, ________ see the manager, please.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
-   a. am interested to  
-   b. wish I can  
-   c. like to  
-   d. would like to
-
-21. **You have been working since morning ________. (You have) your lunch yet?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
-   a. do you have  
-   b. have you  
-   c. have you had  
-   d. did you have
-
-22. **I would have made sure Rana was here ______ were coming.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
-   a. if I have known you  
-   b. if I knew you  
-   c. if I had known you  
-   d. when I had known
-
-23. **Complete the following sentence ‘Had I known you were waiting outside, I ______** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 118 (ET: N/A)]*  
-   a) Had invited you to come in  
-   b) Would invite you to come in  
-   c) Would be inviting you to come in  
-   d) Would have invited you to come in
-
-24. **I wish you ________ the problem.** *[PGCB Sub-Assistant Engineer (Computer) 2021 compact it 138 (ET: BUET)]*  
-   a) Can Solve  
-   b) Could Solve  
-   c) Would  
-   d) Would Solve
-
-25. **He speaks as if he ________ a leader.** *[PGCB Sub-Assistant Engineer (Computer) 2021 compact it 138 (ET: BUET)]*  
-   a) as  
-   b) was  
-   c) were  
-   d) is
-
-26. **Use the right form of verb is the following sentence: I wish I ________ a car.** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
-   (a) have  
-   (b) shall have  
-   (c) have had  
-   (d) had
-
-27. **Fill in the blank with the right option: The poor ________ born to suffer.** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
-   (a) are  
-   (b) is  
+1. **One of my friends ___ a lawyer.** *[nipu bhai mcq clouditorg exam]*  
+   (a) is  
+   (b) are  
    (c) were  
-   (d) has
+   (d) be
 
-28. **Choose the correct option: Would you mind ________ the door?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
-   (a) open  
-   (b) to open  
-   (c) opening.  
-   (d) opened
-
-29. **If you had come earlier, you would ________ found a good seat** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 168 (ET: N/A)]*  
-   (a) have  
-   (b) had  
-   (c) can  
-   (d) has
-
-### Parts of Speech & Sentence Elements (23)
+### Parts of Speech & Sentence Elements (25)
 
 #### Previous Year Questions (23)
 
@@ -749,6 +796,20 @@
    (b) which  
    (c) whether  
    (d) who
+
+#### Practice Questions (2)
+
+1. **The superlative degree of 'bad' is:** *[nipu bhai mcq clouditorg exam]*  
+   (a) badder  
+   (b) baddest  
+   (c) worse  
+   (d) worst
+
+2. **Let you and ___ go there.** *[nipu bhai mcq clouditorg exam]*  
+   (a) I  
+   (b) me  
+   (c) mine  
+   (d) myself
 
 ### Idioms, Phrasal Verbs & Vocabulary Usage (22)
 
@@ -969,7 +1030,7 @@
    (c) mice  
    (d) crises
 
-### Articles & Determiners (13)
+### Articles & Determiners (14)
 
 #### Previous Year Questions (13)
 
@@ -1052,7 +1113,15 @@
    (c) more/much  
    (d) many/little
 
-### Active & Passive Voice (13)
+#### Practice Questions (1)
+
+1. **He is ___ European.** *[nipu bhai mcq clouditorg exam]*  
+   (a) a  
+   (b) an  
+   (c) the  
+   (d) no article
+
+### Active & Passive Voice (14)
 
 #### Previous Year Questions (13)
 
@@ -1137,7 +1206,15 @@
    গ. By whom I was called?  
    ঘ. By Whom am I being called?
 
-### Narration (Direct & Indirect Speech) (10)
+#### Practice Questions (1)
+
+1. **Choose the correct passive voice: 'Who is calling me?'** *[nipu bhai mcq clouditorg exam]*  
+   (a) By whom am I called?  
+   (b) By whom am I being called?  
+   (c) Who am I called by?  
+   (d) By who I am called?
+
+### Narration (Direct & Indirect Speech) (11)
 
 #### Previous Year Questions (10)
 
@@ -1201,6 +1278,14 @@
    (b) I said him do not go  
    (c) I advised him not to go  
    (d) I requested him not to go
+
+#### Practice Questions (1)
+
+1. **He said, 'I have been working for two hours.' (Choose the correct indirect narration)** *[nipu bhai mcq clouditorg exam]*  
+   (a) He said that he has been working for two hours.  
+   (b) He said that he had been working for two hours.  
+   (c) He said he worked for two hours.  
+   (d) He told that he was working for two hours.
 
 ### Word Formation (Noun, Verb & Adjective Derivatives) (7)
 
@@ -1271,7 +1356,7 @@
    (c) 26th March  
    (d) 14th December
 
-## Vocabulary, Synonyms & Antonyms (68)
+## Vocabulary, Synonyms & Antonyms (73)
 
 ### Previous Year Questions (68)
 
@@ -1678,7 +1763,39 @@
    (c) forgive  
    (d) convict
 
-## Idioms & Phrases (29)
+### Practice Questions (5)
+
+1. **What is the synonym of 'Candid'?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Deceptive  
+   (b) Frank  
+   (c) Secretive  
+   (d) Cunning
+
+2. **What is the synonym of 'Amicable'?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Hostile  
+   (b) Friendly  
+   (c) Bitter  
+   (d) Angry
+
+3. **What is the antonym of 'Diligence'?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Laziness  
+   (b) Hard work  
+   (c) Industry  
+   (d) Punctuality
+
+4. **What is the antonym of 'Mitigate'?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Lessen  
+   (b) Reduce  
+   (c) Aggravate  
+   (d) Relieve
+
+5. **What is the synonym of 'Lucid'?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Obscure  
+   (b) Clear  
+   (c) Confusing  
+   (d) Dark
+
+## Idioms & Phrases (30)
 
 ### Previous Year Questions (29)
 
@@ -1847,7 +1964,15 @@
    (c) attacks  
    (d) none
 
-## English Literature (21)
+### Practice Questions (1)
+
+1. **What is the meaning of the idiom 'To smell a rat'?** *[nipu bhai mcq clouditorg exam]*  
+   (a) To see signs of plague  
+   (b) To suspect a trick or deceit  
+   (c) To be in a bad mood  
+   (d) To misunderstand
+
+## English Literature (24)
 
 ### Previous Year Questions (21)
 
@@ -1975,7 +2100,27 @@
    (c) Romeo and Juliet  
    (d) None
 
-## Spelling (19)
+### Practice Questions (3)
+
+1. **Who wrote 'Hamlet'?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Christopher Marlowe  
+   (b) William Shakespeare  
+   (c) John Milton  
+   (d) George Bernard Shaw
+
+2. **'A thing of beauty is a joy forever' - was stated by:** *[nipu bhai mcq clouditorg exam]*  
+   (a) William Wordsworth  
+   (b) John Keats  
+   (c) P.B. Shelley  
+   (d) Lord Byron
+
+3. **Who is known as the poet of nature in English literature?** *[nipu bhai mcq clouditorg exam]*  
+   (a) John Milton  
+   (b) William Wordsworth  
+   (c) Charles Dickens  
+   (d) T.S. Eliot
+
+## Spelling (20)
 
 ### Previous Year Questions (19)
 
@@ -2094,3 +2239,11 @@
    (b) disease  
    (c) desease  
    (d) disese
+
+### Practice Questions (1)
+
+1. **Choose the correctly spelt word.** *[nipu bhai mcq clouditorg exam]*  
+   (a) Acommodation  
+   (b) Accomodation  
+   (c) Accommodation  
+   (d) Accomoddation

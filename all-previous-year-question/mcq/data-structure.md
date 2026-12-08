@@ -1,56 +1,56 @@
 <!-- TOC START -->
-**Table of Contents** — 8 subtopics · 300 questions
+**Table of Contents** — 8 subtopics · 401 questions
 
-- [Tree & Binary Search Tree (79)](#tree--binary-search-tree-79)
+- [Tree & Binary Search Tree (113)](#tree--binary-search-tree-113)
   - [Previous Year Questions (27)](#previous-year-questions-27)
-  - [Practice Questions (52)](#practice-questions-52)
-- [Stack & Queue (78)](#stack--queue-78)
+  - [Practice Questions (86)](#practice-questions-86)
+- [Stack & Queue (103)](#stack--queue-103)
   - [Previous Year Questions (40)](#previous-year-questions-40)
-  - [Practice Questions (38)](#practice-questions-38)
-- [Data Structure Basics (47)](#data-structure-basics-47)
-  - [Core Data Structure Concepts (46)](#core-data-structure-concepts-46)
+  - [Practice Questions (63)](#practice-questions-63)
+- [Data Structure Basics (57)](#data-structure-basics-57)
+  - [Core Data Structure Concepts (56)](#core-data-structure-concepts-56)
     - [Previous Year Questions (27)](#previous-year-questions-27-1)
-    - [Practice Questions (19)](#practice-questions-19)
+    - [Practice Questions (29)](#practice-questions-29)
   - [Off-topic / Misplaced Content (1)](#off-topic--misplaced-content-1)
     - [Previous Year Questions (1)](#previous-year-questions-1)
-- [Linked List (32)](#linked-list-32)
+- [Linked List (36)](#linked-list-36)
   - [Previous Year Questions (14)](#previous-year-questions-14)
-  - [Practice Questions (18)](#practice-questions-18)
-- [Hashing & Hash Tables (23)](#hashing--hash-tables-23)
+  - [Practice Questions (22)](#practice-questions-22)
+- [Hashing & Hash Tables (30)](#hashing--hash-tables-30)
   - [Previous Year Questions (3)](#previous-year-questions-3)
-  - [Practice Questions (20)](#practice-questions-20)
-- [Graphs & Graph Theory (17)](#graphs--graph-theory-17)
-  - [Practice Questions (17)](#practice-questions-17)
+  - [Practice Questions (27)](#practice-questions-27)
+- [Graphs & Graph Theory (30)](#graphs--graph-theory-30)
+  - [Practice Questions (30)](#practice-questions-30)
+- [Priority Queue & Heap (20)](#priority-queue--heap-20)
+  - [Previous Year Questions (4)](#previous-year-questions-4)
+  - [Practice Questions (16)](#practice-questions-16)
 - [Data Structures & Algorithms (12)](#data-structures--algorithms-12)
   - [Core Data Structures & Algorithms Concepts (11)](#core-data-structures--algorithms-concepts-11)
     - [Previous Year Questions (11)](#previous-year-questions-11)
   - [Off-topic / Misplaced Content (1)](#off-topic--misplaced-content-1-1)
     - [Previous Year Questions (1)](#previous-year-questions-1-1)
-- [Priority Queue & Heap (12)](#priority-queue--heap-12)
-  - [Previous Year Questions (4)](#previous-year-questions-4)
-  - [Practice Questions (8)](#practice-questions-8)
 
 <!-- TOC END -->
 
 ---
 
-## Tree & Binary Search Tree (79)
+## Tree & Binary Search Tree (113)
 
 ### Previous Year Questions (27)
 
-1. **Which traversal of a Binary Search Tree (BST) visits the nodes in ascending order?** *[Senior Officer (IT) 2026 nipu bhai mcq 122]*  
+1. **Which traversal of a Binary Search Tree (BST) visits the nodes in ascending order?** *[Senior Officer (IT) 2026 nipu bhai mcq 122], [nipu bhai mcq clouditorg exam]*  
    (a) Preorder Traversal  
    (b) Preorder Inorder  
    (c) Level-order Traversal  
    (d) Inorder Traversal
 
-2. **Which traversal method is used to visit nodes in a tree?** *[Senior Officer (IT) 2026 nipu bhai mcq 122]*  
+2. **Which traversal method is used to visit nodes in a tree?** *[Senior Officer (IT) 2026 nipu bhai mcq 122], [nipu bhai mcq clouditorg exam]*  
    (a) Deque  
    (b) BFS  
    (c) Queue  
    (d) Stack
 
-3. **Given a binary tree with root 10, left subtree rooted at 5, and right subtree rooted at 15, which of the following is the post-order traversal?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 122]*  
+3. **Given a binary tree with root 10, left subtree rooted at 5, and right subtree rooted at 15, which of the following is the post-order traversal?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 122], [nipu bhai mcq clouditorg exam]*  
    (a) 10, 5, 15  
    (b) 5, 15, 10  
    (c) 15, 5, 10  
@@ -62,19 +62,19 @@
    (c) 10,3, 2, 7, 4, 8, 13, 18, 15  
    (d) 10, 3, 13, 2, 7, 18, 4, 8, 15
 
-5. **Suppose the numbers 7, 5, 1, 8, 3, 6, 0, 9, 4, 2 are inserted in that order into an initially empty binary search tree. The binary search tree uses the usual ordering on natural numbers. What is the in-order traversal sequence of the resultant tree?** *[Combined Bank Officer (IT) 04.10.2024 compact it 15 (ET: BIBM)], [Combined Bank Officer (IT) 2024 nipu bhai mcq 123]*  
+5. **Suppose the numbers 7, 5, 1, 8, 3, 6, 0, 9, 4, 2 are inserted in that order into an initially empty binary search tree. The binary search tree uses the usual ordering on natural numbers. What is the in-order traversal sequence of the resultant tree?** *[Combined Bank Officer (IT) 04.10.2024 compact it 15 (ET: BIBM)], [Combined Bank Officer (IT) 2024 nipu bhai mcq 123], [nipu bhai mcq clouditorg exam]*  
    (a) 9 8 6 4 2 3 0 1 5 7  
    (b) 0 2 4 3 1 6 5 9 8 7  
    (c) 7 5 1 0 3 2 4 6 8 9  
    (d) 0 1 2 3 4 5 6 7 8 9
 
-6. **A binary search tree is constructed by inserting the numbers, 60 25 72 15 30 68 13 18 in order. The number of nodes in the left sub tree is-** *[Combined Bank Officer (IT) 04.10.2024 compact it 15 (ET: BIBM)]*  
+6. **A binary search tree is constructed by inserting the numbers, 60 25 72 15 30 68 13 18 in order. The number of nodes in the left sub tree is-** *[Combined Bank Officer (IT) 04.10.2024 compact it 15 (ET: BIBM)], [nipu bhai mcq clouditorg exam]*  
    (a) 4  
    (b) 5  
    (c) 6  
    (d) 8
 
-7. **Suppose you are given a binary tree with 11 nodes, such that each node has exactly either zero or two children. The maximum height of the tree will be-** *[Combined Bank Officer (IT) 04.10.2024 compact it 15 (ET: BIBM)]*  
+7. **Suppose you are given a binary tree with 11 nodes, such that each node has exactly either zero or two children. The maximum height of the tree will be-** *[Combined Bank Officer (IT) 04.10.2024 compact it 15 (ET: BIBM)], [nipu bhai mcq clouditorg exam]*  
    (a) 2  
    (b) 3  
    (c) 4  
@@ -197,7 +197,7 @@
    C) The left and right subtrees should also be binary search trees  
    D) In order sequence gives decreasing order of elements
 
-### Practice Questions (52)
+### Practice Questions (86)
 
 1. **Which of the following is not an advantage of trees?** *[nipu bhai mcq 111]*  
    (a) Hierarchical structure  
@@ -223,7 +223,7 @@
    (c) stack  
    (d) queue
 
-5. **How many children does a binary tree have?** *[nipu bhai mcq 116]*  
+5. **How many children does a binary tree have?** *[nipu bhai mcq 116], [nipu bhai mcq clouditorg exam]*  
    (a) 2  
    (b) any number of children  
    (c) 0 or 1 or 2  
@@ -253,7 +253,7 @@
    (c) (8, 3)  
    (d) (3, 8)
 
-10. **A binary search tree contains the values 1, 2, 3, 4, 5, 6, 7, 8. The tree is traversed in pre-order and the values are printed out. Which of the following sequences is a valid output?** *[nipu bhai mcq 117]*  
+10. **A binary search tree contains the values 1, 2, 3, 4, 5, 6, 7, 8. The tree is traversed in pre-order and the values are printed out. Which of the following sequences is a valid output?** *[nipu bhai mcq 117], [nipu bhai mcq clouditorg exam]*  
    (a) 53124786  
    (b) 53126487  
    (c) 53241678  
@@ -301,7 +301,7 @@
    (c) Both balanced binary search tree and heap can be used  
    (d) Neither balanced binary search tree nor heap. can be used
 
-17. **The following numbers are inserted into an empty binary search tree in the given order: 10, 1, 3, 5, 15, 12, 16. What is the height of the binary search tree (the height is the maximum distance of a leaf node from the root)?** *[nipu bhai mcq 119]*  
+17. **The following numbers are inserted into an empty binary search tree in the given order: 10, 1, 3, 5, 15, 12, 16. What is the height of the binary search tree (the height is the maximum distance of a leaf node from the root)?** *[nipu bhai mcq 119], [nipu bhai mcq clouditorg exam]*  
    (a) 2  
    (b) 3  
    (c) 4  
@@ -517,7 +517,211 @@
    (c) $\frac{(n-1)}{2}$  
    (d) $\frac{n(n-1)}{2}$
 
-## Stack & Queue (78)
+53. **A tree with n nodes has how many edges?** *[nipu bhai mcq clouditorg exam]*  
+   (a) n  
+   (b) n - 1  
+   (c) n + 1  
+   (d) 2n
+
+54. **A node that has no child is called a** *[nipu bhai mcq clouditorg exam]*  
+   (a) leaf  
+   (b) root  
+   (c) parent  
+   (d) sibling
+
+55. **Inorder traversal of a Binary Search Tree gives** *[nipu bhai mcq clouditorg exam]*  
+   (a) descending order  
+   (b) random order  
+   (c) level order  
+   (d) ascending sorted order
+
+56. **In a BST, the left subtree of a node contains** *[nipu bhai mcq clouditorg exam]*  
+   (a) values larger than the node  
+   (b) only equal values  
+   (c) values smaller than the node  
+   (d) random values
+
+57. **Worst-case search time in a skewed BST is** *[nipu bhai mcq clouditorg exam]*  
+   (a) O(1)  
+   (b) O(n)  
+   (c) O(log n)  
+   (d) O(n log n)
+
+58. **What is the minimum possible height of a binary tree with 31 nodes (height of a single node = 0)?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 15  
+   (b) 3  
+   (c) 5  
+   (d) 4
+
+59. **A binary tree has preorder 1 2 4 5 3 6 and inorder 4 2 5 1 6 3. Its postorder traversal is** *[nipu bhai mcq clouditorg exam]*  
+   (a) 4 5 2 6 3 1  
+   (b) 4 5 2 3 6 1  
+   (c) 5 4 2 6 3 1  
+   (d) 4 2 5 6 3 1
+
+60. **Keys 8, 3, 10, 1, 6, 14, 4, 7, 13 are inserted into an empty BST. What is the inorder successor of 6?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 4  
+   (b) 10  
+   (c) 8  
+   (d) 7
+
+61. **For the BST built from 8, 3, 10, 1, 6, 14, 4, 7, 13, what is its height (the maximum number of edges from the root to a leaf)?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 3  
+   (b) 2  
+   (c) 5  
+   (d) 4
+
+62. **In the BST built from 8, 3, 10, 1, 6, 14, 4, 7, 13, node 3 is deleted and replaced by its inorder successor. The new left child of the root is** *[nipu bhai mcq clouditorg exam]*  
+   (a) 1  
+   (b) 6  
+   (c) 4  
+   (d) 7
+
+63. **Keys 10, 20, 30 are inserted into an empty AVL tree. Which rotation restores balance?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Left-right double rotation  
+   (b) Right-left double rotation  
+   (c) Single left rotation (RR case)  
+   (d) Single right rotation
+
+64. **Keys 30, 10, 20 are inserted into an empty AVL tree. Which rotation restores balance?** *[nipu bhai mcq clouditorg exam]*  
+   (a) No rotation needed  
+   (b) Single right rotation  
+   (c) Left-right double rotation  
+   (d) Single left rotation
+
+65. **The minimum number of nodes in an AVL tree of height 6 (single node has height 0) is** *[nipu bhai mcq clouditorg exam]*  
+   (a) 32  
+   (b) 20  
+   (c) 33  
+   (d) 64
+
+66. **In a B-tree of order 5, the minimum number of keys in a non-root node is** *[nipu bhai mcq clouditorg exam]*  
+   (a) 1  
+   (b) 4  
+   (c) 2  
+   (d) 3
+
+67. **A recursive inorder traversal of a completely skewed BST with n nodes uses how much call-stack space?** *[nipu bhai mcq clouditorg exam]*  
+   (a) O(log n)  
+   (b) O(1)  
+   (c) O(n²)  
+   (d) O(n)
+
+68. **A binary search tree is generated by inserting in order the integers 45, 20, 60, 10, 30, 55, 80, 5, 15, 25, 35, 70. The number of nodes in the left subtree and right subtree of the root respectively is** *[nipu bhai mcq clouditorg exam]*  
+   (a) (6, 5)  
+   (b) (7, 4)  
+   (c) (8, 3)  
+   (d) (4, 7)
+
+69. **The following numbers are inserted into an empty binary search tree in the given order: 15, 4, 6, 9, 12, 30, 22, 40. What is the height of the tree (the maximum distance of a leaf node from the root)?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 4  
+   (b) 3  
+   (c) 5  
+   (d) 6
+
+70. **A complete 4-ary tree is one in which every node has 0 or 4 children. If it has 6 internal nodes, the number of leaves is** *[nipu bhai mcq clouditorg exam]*  
+   (a) 19  
+   (b) 18  
+   (c) 23  
+   (d) 24
+
+71. **A binary tree in which every non-leaf node has non-empty left and right subtrees is called a strictly binary tree. Such a tree with 12 leaf nodes has exactly** *[nipu bhai mcq clouditorg exam]*  
+   (a) 23 nodes  
+   (b) 24 nodes  
+   (c) 22 nodes  
+   (d) 12 nodes
+
+72. **A binary tree T has 15 leaf nodes. The number of nodes of degree 2 in T is** *[nipu bhai mcq clouditorg exam]*  
+   (a) 15  
+   (b) 16  
+   (c) 14  
+   (d) 7
+
+73. **The number of possible binary search trees with 4 nodes is** *[nipu bhai mcq clouditorg exam]*  
+   (a) 24  
+   (b) 16  
+   (c) 10  
+   (d) 14
+
+74. **What is the minimum height of a binary search tree with 16 nodes? (Height is counted in edges, with the root at height 0.)** *[nipu bhai mcq clouditorg exam]*  
+   (a) 16  
+   (b) 4  
+   (c) 3  
+   (d) None of these
+
+75. **A binary tree is stored in an array with 1-based indexing. Where is the right child of the node at position 10?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 9  
+   (b) 21  
+   (c) 11  
+   (d) 20
+
+76. **Searching a binary search tree takes O(log n) time in the best case. What is the worst case?** *[nipu bhai mcq clouditorg exam]*  
+   (a) O(1)  
+   (b) O(n log n)  
+   (c) O(n)  
+   (d) O(n²)
+
+77. **A binary tree is stored in an array X with 1-based indexing: the root is at X[1], and for a node at X[i] the left child is at X[2i] and the right child at X[2i + 1]. To be able to store any binary tree with n vertices, the minimum size of X must be** *[nipu bhai mcq clouditorg exam]*  
+   (a) log2 n  
+   (b) n  
+   (c) 2n + 1  
+   (d) 2^n - 1
+
+78. **How many different binary trees can be formed with 3 unlabelled nodes?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 1  
+   (b) 5  
+   (c) 4  
+   (d) 3
+
+79. **How many distinct Binary Search Trees can be created with 3 distinct keys?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 3  
+   (b) 4  
+   (c) 5  
+   (d) 6
+
+80. **What is the height of a perfectly balanced binary tree with 15 nodes?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 3  
+   (b) 4  
+   (c) 5  
+   (d) 6
+
+81. **What is the total number of NULL pointers in a standard Binary Tree containing N nodes?** *[nipu bhai mcq clouditorg exam]*  
+   (a) N  
+   (b) N - 1  
+   (c) N + 1  
+   (d) 2N
+
+82. **Which traversal uses a queue internally?** *[nipu bhai mcq clouditorg exam]*  
+   (a) DFS  
+   (b) Inorder  
+   (c) Level Order  
+   (d) Postorder
+
+83. **If the pre-order traversal sequence of a Binary Search Tree is given, what other traversal sequence can be deduced automatically?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Post-order  
+   (b) In-order  
+   (c) Level-order  
+   (d) None of the above
+
+84. **Which data structure is commonly used for autocomplete?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Trie  
+   (b) Heap  
+   (c) Stack  
+   (d) Queue
+
+85. **In an AVL tree, what are the permitted values for the balance factor of any node?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 0, 1  
+   (b) -1, 0, 1  
+   (c) -2, -1, 0, 1, 2  
+   (d) Any integer
+
+86. **Are all Full Binary Trees also Complete Binary Trees?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Yes, always  
+   (b) No, a full binary tree is not necessarily complete  
+   (c) Only if all leaf nodes are at the same level  
+   (d) Only if the tree has an odd number of nodes
+
+## Stack & Queue (103)
 
 ### Previous Year Questions (40)
 
@@ -533,7 +737,7 @@
    গ) Tree  
    ঘ) Graph
 
-3. **The data structure required to check whether an expression contains a balanced parenthesis is?** *[Officer (IT) 2026 nipu bhai mcq 122]*  
+3. **The data structure required to check whether an expression contains a balanced parenthesis is?** *[Officer (IT) 2026 nipu bhai mcq 122], [nipu bhai mcq clouditorg exam]*  
    (a) Stack  
    (b) Queue  
    (c) Tree  
@@ -768,7 +972,7 @@
    (c) push, pop  
    (d) pop, raer
 
-### Practice Questions (38)
+### Practice Questions (63)
 
 1. **Consider the implementation of the stack using partially filled array. What goes wrong, if we try to store the top of the stack at location [0] and the bottom of the stack at the last position of the array:** *[nipu bhai mcq 106]*  
    (a) Both push and pop would require non-linear time  
@@ -964,7 +1168,7 @@
    (c) AB $ C+ D – EF/GH –/+  
    (d) AB $ C – D* EF/GH++
 
-32. **The postfix form of A – B/(C*D$E) is** *[nipu bhai mcq 126]*  
+32. **The postfix form of A – B/(C*D$E) is** *[nipu bhai mcq 126], [nipu bhai mcq clouditorg exam]*  
    (a) ABCDE$*/–  
    (b) AB/C*DE$  
    (c) ABCDE$ –/*  
@@ -1006,9 +1210,163 @@
    (c) rear = 0, front = –1  
    (d) rear = –1, front = 0
 
-## Data Structure Basics (47)
+39. **A stack follows which principle?** *[nipu bhai mcq clouditorg exam]*  
+   (a) LIFO  
+   (b) FIFO  
+   (c) Random access  
+   (d) Priority order
 
-### Core Data Structure Concepts (46)
+40. **The value of the postfix expression 2 3 + 4 \* is** *[nipu bhai mcq clouditorg exam]*  
+   (a) 14  
+   (b) 24  
+   (c) 9  
+   (d) 20
+
+41. **A circular queue uses an array of size 8. The front is at index 6 and the rear (last element) is at index 1. How many elements are in the queue?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 5  
+   (b) 3  
+   (c) 6  
+   (d) 4
+
+42. **The value of the postfix expression 5 6 2 + \* 12 4 / - is** *[nipu bhai mcq clouditorg exam]*  
+   (a) 42  
+   (b) 40  
+   (c) 27  
+   (d) 37
+
+43. **If the numbers 1, 2, 3, 4 are pushed in this order and pops may occur at any time, how many different pop orders are possible?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 16  
+   (b) 24  
+   (c) 14  
+   (d) 10
+
+44. **A queue is implemented using two stacks. The amortised cost of dequeue is** *[nipu bhai mcq clouditorg exam]*  
+   (a) O(log n)  
+   (b) O(n²)  
+   (c) O(n)  
+   (d) O(1)
+
+45. **The following sequence of operations is performed on a stack: PUSH(5), PUSH(8), POP, PUSH(3), PUSH(9), POP, POP, POP, PUSH(7), POP. The sequence of values popped out is:** *[nipu bhai mcq clouditorg exam]*  
+   (a) 8, 9, 5, 3, 7  
+   (b) 9, 8, 3, 5, 7  
+   (c) 8, 9, 3, 5, 7  
+   (d) 8, 3, 9, 5, 7
+
+46. **Which of the following permutations can be obtained in the output (in the same order) using a stack, assuming the input is the sequence 1, 2, 3, 4, 5 in that order?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 5, 3, 4, 1, 2  
+   (b) 4, 1, 2, 3, 5  
+   (c) 3, 1, 2, 4, 5  
+   (d) 2, 3, 5, 4, 1
+
+47. **The result of evaluating the postfix expression 12 3 + 40 8 / \* 5 - is** *[nipu bhai mcq clouditorg exam]*  
+   (a) 60  
+   (b) 70  
+   (c) 85  
+   (d) 75
+
+48. **The postfix expression for the infix expression A \* B + (C - D) / F \* E is** *[nipu bhai mcq clouditorg exam]*  
+   (a) AB\*C-DF/E\*+  
+   (b) AB\*CD-F/E\*+  
+   (c) ABCD-\*F/E\*+  
+   (d) AB\*CD-/FE\*+
+
+49. **The initial configuration of a queue is p, q, r, s, t (p is at the front). To get the configuration t, s, r, q, p one needs a minimum of** *[nipu bhai mcq clouditorg exam]*  
+   (a) 4 deletions and 4 additions  
+   (b) 3 deletions and 4 additions  
+   (c) 5 deletions and 5 additions  
+   (d) 4 deletions and 3 additions
+
+50. **Which data structure follows the FIFO principle?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Queue  
+   (b) Binary tree  
+   (c) Stack  
+   (d) Graph
+
+51. **Which of the following applications may use a stack?** *[nipu bhai mcq clouditorg exam]*  
+   (a) A parenthesis balancing program  
+   (b) Keeping track of local variables at run time  
+   (c) Syntax analyzer for a compiler  
+   (d) All of the above
+
+52. **What is the maximum number of parentheses on the stack at any one time when a balancing algorithm analyzes ((())(())(()))?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 1  
+   (b) 2  
+   (c) 3  
+   (d) 4
+
+53. **Evaluate the postfix expression: 6 9 2 + \* 12 3 / -** *[nipu bhai mcq clouditorg exam]*  
+   (a) 66  
+   (b) 83  
+   (c) 62  
+   (d) None of these
+
+54. **What is the prefix form of [a + (b - c)] \* [(d - e) / (f + g - h)]?** *[nipu bhai mcq clouditorg exam]*  
+   (a) \* + a - b c - / d e - + f g h  
+   (b) \* + a - b c / - d e - + f g h  
+   (c) \* + a - b c / - e d + - f g h  
+   (d) \* + a b - c / - e d + - f g h
+
+55. **The following operations are performed on an empty stack:** *[nipu bhai mcq clouditorg exam]*  
+   ```text
+   PUSH(10), PUSH(20), POP, PUSH(10), PUSH(20), POP, POP, POP, PUSH(20), POP
+   What is the sequence of popped values?
+   ```
+   (a) 20, 10, 20, 10, 20  
+   (b) 10, 20, 10, 10, 20  
+   (c) 10, 20, 20, 10, 20  
+   (d) None of these
+
+56. **Assume +, - and \* are left-associative and ^ is right-associative, with precedence ^ > \* > + = -. What is the postfix form of a + b \* c - d ^ e ^ f?** *[nipu bhai mcq clouditorg exam]*  
+   (a) ab+c\*def^^-  
+   (b) abc\*+de^f^-  
+   (c) abc\*+def^^-  
+   (d) abc\*def^^-+
+
+57. **What is the postfix form of A + B \* (C + D) / F + D \* E?** *[nipu bhai mcq clouditorg exam]*  
+   (a) AB+CD+\*F/D+E\*  
+   (b) ABCD+\*F/+DE\*+  
+   (c) A\*B+CD/F\*DE++  
+   (d) A+\*BCD/F\*DE++
+
+58. **Which of the following is essential for converting an infix expression to postfix form efficiently?** *[nipu bhai mcq clouditorg exam]*  
+   (a) An operator stack  
+   (b) An operand stack  
+   (c) Both an operator stack and an operand stack  
+   (d) A parse tree
+
+59. **In a circular queue of size 'n', which condition indicates that the queue is full? (Assume 'front' and 'rear' are initialized to 0)** *[nipu bhai mcq clouditorg exam]*  
+   (a) front == rear  
+   (b) (rear + 1) % n == front  
+   (c) rear == n - 1  
+   (d) front == (rear + 1) % n
+
+60. **Which data structure is best for implementing recursion?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Queue  
+   (b) Stack  
+   (c) Heap  
+   (d) Linked List
+
+61. **Which data structure allows insertion/deletion at both ends?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Stack  
+   (b) Deque  
+   (c) Heap  
+   (d) Trie
+
+62. **What is the result of evaluating the postfix expression: 5 3 + 8 2 / - ?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 4  
+   (b) 6  
+   (c) 8  
+   (d) 12
+
+63. **If you implement a Queue using two Stacks, what is the amortized time complexity of the enqueue operation? (Assuming enqueue pushes directly to Stack 1)** *[nipu bhai mcq clouditorg exam]*  
+   (a) O(1)  
+   (b) O(n)  
+   (c) O(log n)  
+   (d) O(n^2)
+
+## Data Structure Basics (57)
+
+### Core Data Structure Concepts (56)
 
 #### Previous Year Questions (27)
 
@@ -1060,13 +1418,13 @@
    (c) Same type many data  
    (d) Classes data
 
-9. **Which of the following data structure is non-linear type?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 206 (ET: AUST)]*  
+9. **Which of the following data structure is non-linear type?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 206 (ET: AUST)], [nipu bhai mcq clouditorg exam]*  
    A) Strings  
    B) Lists  
    C) Stacks  
    D) None of these
 
-10. **The maximum number of binary trees that can be formed with three unlabeled nodes is-** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 208 (ET: AUST)]*  
+10. **The maximum number of binary trees that can be formed with three unlabeled nodes is-** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 208 (ET: AUST)], [nipu bhai mcq clouditorg exam]*  
    A) 1  
    B) 3  
    C) 5  
@@ -1174,7 +1532,7 @@
    C) Tree  
    D) Graph
 
-#### Practice Questions (19)
+#### Practice Questions (29)
 
 1. **An array of similar data types which themselves are a collection of dissimilar data type are ----** *[nipu bhai mcq 125]*  
    (a) Stack  
@@ -1316,6 +1674,66 @@
    (c) static, dynamic  
    (d) dynamic, dynamic
 
+20. **An integer array a[10] (0-indexed) starts at address 2000 and each int takes 4 bytes. What is the address of a[7]?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 2028  
+   (b) 2024  
+   (c) 2036  
+   (d) 2032
+
+21. **int m[5][6] is stored in row-major order starting at address 1000, and each element takes 2 bytes (0-indexed). The address of m[3][4] is** *[nipu bhai mcq clouditorg exam]*  
+   (a) 1036  
+   (b) 1052  
+   (c) 1044  
+   (d) 1028
+
+22. **A 100 x 100 sparse matrix has 50 non-zero entries stored in triplet form (row, column, value). How many values are stored (ignoring any header)?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 150  
+   (b) 100  
+   (c) 10000  
+   (d) 50
+
+23. **char a[50][80]; Assuming byte addressing and that the array starts at address 0, the address of a[20][30] is** *[nipu bhai mcq clouditorg exam]*  
+   (a) 1030  
+   (b) 1630  
+   (c) 2030  
+   (d) 1600
+
+24. **Let A be a two-dimensional array declared as A: array [1..8][1..12] of integer. Each integer takes one memory location, the array is stored in row-major order and the first element is at location 200. The address of A[i][j] is** *[nipu bhai mcq clouditorg exam]*  
+   (a) 8i + j + 191  
+   (b) 12i + j + 187  
+   (c) 12j + i + 187  
+   (d) 8j + i + 191
+
+25. **If an array is declared as int A[-5..4], then the total number of elements in the array is** *[nipu bhai mcq clouditorg exam]*  
+   (a) 8  
+   (b) 10  
+   (c) 11  
+   (d) 9
+
+26. **Given an array S[1..8] = [1,2,3,4,5,6,7,8] and the sequence reverse(S,1,3); reverse(S,4,8); reverse(S,1,8); what does S contain afterwards?** *[nipu bhai mcq clouditorg exam]*  
+   (a) [8,7,6,5,4,3,2,1]  
+   (b) [6,7,8,1,2,3,4,5]  
+   (c) [3,2,1,8,7,6,5,4]  
+   (d) [4,5,6,7,8,1,2,3]
+
+27. **An n x n array v is defined as follows: v[i, j] = i-j for all i, j, 1 \<= i, j \<= n. The sum of the elements of the array v is** *[nipu bhai mcq clouditorg exam]*  
+   (a) 0  
+   (b) n-1  
+   (c) n^2 - 3n + 2  
+   (d) n^2 (n+1)/2
+
+28. **What is the amortized complexity of push_back in dynamic array/vector?** *[nipu bhai mcq clouditorg exam]*  
+   (a) O(1)  
+   (b) O(log n)  
+   (c) O(n)  
+   (d) O(n log n)
+
+29. **Which of the following highly uses the concept of an array?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Binary Search tree  
+   (b) Caching  
+   (c) Spatial locality  
+   (d) Scheduling of Processes
+
 ### Off-topic / Misplaced Content (1)
 
 #### Previous Year Questions (1)
@@ -1326,11 +1744,11 @@
    C) <body background> yellow<body>  
    D) <body background= 'yellow'>
 
-## Linked List (32)
+## Linked List (36)
 
 ### Previous Year Questions (14)
 
-1. **What is the time complexity used for inserting a new node at the beginning of a singly linked list?** *[Officer (IT) 2026 nipu bhai mcq 122]*  
+1. **What is the time complexity used for inserting a new node at the beginning of a singly linked list?** *[Officer (IT) 2026 nipu bhai mcq 122], [nipu bhai mcq clouditorg exam]*  
    (a) O(1)  
    (b) O(log n)  
    (c) O(n)  
@@ -1422,7 +1840,7 @@
    C) O(\log n)  
    D) O(n \log n)
 
-### Practice Questions (18)
+### Practice Questions (22)
 
 1. **In the worst case, the number of comparisons needed to search singly linked list of length n for a given element is** *[nipu bhai mcq 104]*  
    (a) log₂n  
@@ -1587,11 +2005,44 @@
    (c) Radix sort  
    (d) Polynomial manipulation
 
-## Hashing & Hash Tables (23)
+19. **What are the time and extra space needed to reverse a singly linked list of n nodes iteratively?** *[nipu bhai mcq clouditorg exam]*  
+   (a) O(log n) time, O(1) space  
+   (b) O(n) time, O(1) space  
+   (c) O(n) time, O(n) space  
+   (d) O(n²) time, O(1) space
+
+20. **Which technique detects a cycle in a linked list using O(1) extra space?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Huffman coding  
+   (b) Dijkstra's algorithm  
+   (c) Floyd's tortoise and hare  
+   (d) Kadane's algorithm
+
+21. **Where does this function insert the new node in a linked list?** *[nipu bhai mcq clouditorg exam]*  
+   ```c
+   void insert(struct node **q, int num) {
+     struct node *temp;
+     temp = malloc(sizeof(struct node));
+     temp->data = num;
+     temp->link = *q;
+     *q = temp;
+   }
+   ```
+   (a) At the beginning  
+   (b) At the end  
+   (c) In the middle  
+   (d) None of these
+
+22. **What is the time complexity of deleting a specific node from a Doubly Linked List, given a pointer directly to that node?** *[nipu bhai mcq clouditorg exam]*  
+   (a) O(1)  
+   (b) O(n)  
+   (c) O(log n)  
+   (d) O(n log n)
+
+## Hashing & Hash Tables (30)
 
 ### Previous Year Questions (3)
 
-1. **What data structure is often results in a time-space tradeoff by using extra memory to speed up operations?** *[Officer (IT) 2026 nipu bhai mcq 122]*  
+1. **What data structure is often results in a time-space tradeoff by using extra memory to speed up operations?** *[Officer (IT) 2026 nipu bhai mcq 122], [nipu bhai mcq clouditorg exam]*  
    (a) Arrays  
    (b) Hash tables  
    (c) Stacks  
@@ -1603,13 +2054,13 @@
    (c) 80  
    (d) 8000
 
-3. **Which of the following symbol table implementation is best suited if access time is to be minimum?** *[Combined Bank Officer (IT) 04.10.2024 compact it 15 (ET: BIBM)], [Combined Bank Officer (IT) 2024 nipu bhai mcq 123]*  
+3. **Which of the following symbol table implementation is best suited if access time is to be minimum?** *[Combined Bank Officer (IT) 04.10.2024 compact it 15 (ET: BIBM)], [Combined Bank Officer (IT) 2024 nipu bhai mcq 123], [nipu bhai mcq clouditorg exam]*  
    (a) Linear list  
    (b) Linked list  
    (c) Hash table  
    (d) Self-organizing list
 
-### Practice Questions (20)
+### Practice Questions (27)
 
 1. **Which of the following statement(s) is TRUE?** *[nipu bhai mcq 129]*  
    I. A hash function takes a message of arbitrary length and generates a fixed length code.
@@ -1745,11 +2196,53 @@
    (c) (x – 1)(x – 2)...(x – (m – 2))(m – 1)/X$^{m}$  
    (d) (x – 1)(x – 2)...(x – (m – 2))(m – 1)/X$^{m}$
 
-## Graphs & Graph Theory (17)
+21. **Keys 10, 17, 24, 5, 12 are inserted into a hash table of size 7 using h(k) = k mod 7 with chaining. The length of the longest chain is** *[nipu bhai mcq clouditorg exam]*  
+   (a) 5  
+   (b) 3  
+   (c) 4  
+   (d) 2
 
-### Practice Questions (17)
+22. **A table of size 10 uses h(k) = k mod 10 with linear probing. After inserting 27, 18, 29, 28, 39 in order, key 39 is stored at index** *[nipu bhai mcq clouditorg exam]*  
+   (a) 9  
+   (b) 0  
+   (c) 1  
+   (d) 2
 
-1. **What is the maximum number of edges in a simple graph with 5 vertices?** *[nipu bhai mcq 121]*  
+23. **A hash table can store a maximum of 10 records (locations 1 to 10). Currently there are records in locations 2, 3, 5, 6, 7, 8 and 9. The probability of a new record going into location 4, with collisions resolved by linear probing, is** *[nipu bhai mcq clouditorg exam]*  
+   (a) 0.2  
+   (b) 0.1  
+   (c) 0.6  
+   (d) 0.3
+
+24. **A hash table has space for 80 records. What is the probability of collision before the table is 10% full?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 0.35  
+   (b) 0.1  
+   (c) 0.28  
+   (d) 0.5
+
+25. **Which collision resolution method uses linked lists?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Linear Probing  
+   (b) Quadratic Probing  
+   (c) Chaining  
+   (d) Rehashing
+
+26. **What is the worst-case time complexity of searching for an element in a Hash Table that uses chaining for collision resolution?** *[nipu bhai mcq clouditorg exam]*  
+   (a) O(1)  
+   (b) O(log n)  
+   (c) O(n)  
+   (d) O(n log n)
+
+27. **Which data structure gives O(1) average search time?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Binary Tree  
+   (b) Hash Table  
+   (c) Linked List  
+   (d) Queue
+
+## Graphs & Graph Theory (30)
+
+### Practice Questions (30)
+
+1. **What is the maximum number of edges in a simple graph with 5 vertices?** *[nipu bhai mcq 121], [nipu bhai mcq clouditorg exam]*  
    (a) 5  
    (b) 10  
    (c) 15  
@@ -1853,6 +2346,210 @@
    (c) n + 1  
    (d) None of these
 
+18. **Graph edges (undirected): A-B, A-C, B-D, C-D, D-E. Neighbours are visited alphabetically. The BFS order from A is** *[nipu bhai mcq clouditorg exam]*  
+   (a) A D B C E  
+   (b) A B C D E  
+   (c) A B D C E  
+   (d) A C B D E
+
+19. **For the same graph (A-B, A-C, B-D, C-D, D-E, alphabetical neighbours), the DFS order from A is** *[nipu bhai mcq clouditorg exam]*  
+   (a) A B D C E  
+   (b) A C D B E  
+   (c) A B C D E  
+   (d) A B D E C
+
+20. **A graph has 1000 vertices and 2000 edges. Which representation is more space efficient?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Both use equal space  
+   (b) Adjacency list  
+   (c) Incidence matrix only  
+   (d) Adjacency matrix
+
+21. **An undirected graph has degree sequence 3, 3, 2, 2, 2. How many edges does it have?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 6  
+   (b) 12  
+   (c) 7  
+   (d) 5
+
+22. **The DAG has edges A→B, A→C, B→D, C→D. How many valid topological orders does it have?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 2  
+   (b) 3  
+   (c) 4  
+   (d) 1
+
+23. **A graph contains a cycle of length 5. Which statement is true?** *[nipu bhai mcq clouditorg exam]*  
+   (a) It is not bipartite  
+   (b) It has no spanning tree  
+   (c) It is bipartite  
+   (d) It is a tree
+
+24. **What is the maximum number of edges in a simple graph with 8 vertices?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 56  
+   (b) 64  
+   (c) 8  
+   (d) 28
+
+25. **The number of spanning trees for a complete graph with six vertices is** *[nipu bhai mcq clouditorg exam]*  
+   (a) 1296  
+   (b) 216  
+   (c) 36  
+   (d) 720
+
+26. **Which data structure is used to traverse a graph by breadth-first search (BFS)?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Stack  
+   (b) Set  
+   (c) List  
+   (d) Queue
+
+27. **What is the maximum number of edges in a spanning tree of a connected graph with 'V' vertices and 'E' edges?** *[nipu bhai mcq clouditorg exam]*  
+   (a) V  
+   (b) V - 1  
+   (c) E - 1  
+   (d) V + E
+
+28. **In a connected bipartite graph, what is the minimum length of an odd cycle?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 3  
+   (b) 5  
+   (c) 1  
+   (d) Odd cycles do not exist
+
+29. **A complete graph with 4 vertices has how many distinct spanning trees?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 4  
+   (b) 8  
+   (c) 16  
+   (d) 24
+
+30. **Which graph traversal can detect cycles in an undirected graph using parent tracking?** *[nipu bhai mcq clouditorg exam]*  
+   (a) BFS  
+   (b) DFS  
+   (c) Both BFS and DFS  
+   (d) None
+
+## Priority Queue & Heap (20)
+
+### Previous Year Questions (4)
+
+1. **Which data structure is preferred for Priority Queue?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xviii (ET: DU)]*  
+   (a) Heap Tree  
+   (b) Graph  
+   (c) Stack  
+   (d) Table
+
+2. **What is the best way to implement priority queue?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xx (ET: DU)]*  
+   (a) Array  
+   (b) Linked List  
+   (c) Heap  
+   (d) Stack
+
+3. **In the priority queue, insertion and deletion take place at –** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 126 (ET: N/A)]*  
+   a) Front and rear end  
+   b) Only at the front end  
+   c) Only at the rear end  
+   d) Any position
+
+4. **Max-Heap data structure এর সবচেয়ে বড় নম্বরটি কোথায় থাকে?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 118]*  
+   (a) Leaf  
+   (b) Internal node  
+   (c) Root  
+   (d) Outside
+
+### Practice Questions (16)
+
+1. **What is the prototype of a priority queue?** *[nipu bhai mcq 111], [nipu bhai mcq clouditorg exam]*  
+   (a) Time sharing system  
+   (b) Batch processing system  
+   (c) Multitasking  
+   (d) None of these
+
+2. **Binary heap data structure look like** *[nipu bhai mcq 116], [nipu bhai mcq clouditorg exam]*  
+   (a) Tree  
+   (b) Complete binary tree  
+   (c) Graph  
+   (d) None of these
+
+3. **In a heap with n elements with the smallest element at the root, the 7th smallest element can be found in time.** *[nipu bhai mcq 118]*  
+   (a) θ(nlogn)  
+   (b) θ(n)  
+   (c) θ(logn)  
+   (d) θ(1)
+
+4. **Which of the following is not an application of priority queue?** *[nipu bhai mcq 125]*  
+   (a) Huffman codes  
+   (b) Interrupt handling in operating system  
+   (c) Undo operation in text editors  
+   (d) Bayesian spam filter
+
+5. **In a binary max heap containing n numbers, the smallest element can be found in time** *[nipu bhai mcq 128], [nipu bhai mcq clouditorg exam]*  
+   (a) θ(n)  
+   (b) θ (log n)  
+   (c) θ(log log n)  
+   (d) θ (1)
+
+6. **Consider the process of inserting an element into a Max Heap, where the Max Heap is represented by an array. Suppose we perform a binary search on the path from the new leaf to the root to find the position for the newly inserted element, the number of comparisons performed is** *[nipu bhai mcq 128]*  
+   (a) θ (logn)  
+   (b) θ (log₂ log₂n)  
+   (c) θ (n)  
+   (d) θ (nlog₂n)
+
+7. **A priority queue is implemented as a Max-Heap Initially, it has 5 elements. The level-order traversal of the heap is: 10, 8, 5, 3, 2. Two new elements 1 and 7 are inserted into the heap in that order. The level-order traversal of the heap after the insertion of the elements is:** *[nipu bhai mcq 129]*  
+   (a) 10, 8, 7, 3, 2, 1, 5  
+   (b) 10, 8, 7, 2, 3, 1, 5  
+   (c) 10, 8, 7, 1, 2, 3, 5  
+   (d) 10, 8, 7, 5, 3, 2, 1
+
+8. **Consider the following array of elements (89, 19, 50, 17, 12, 15, 2, 5, 7, 11, 6, 9, 100). The minimum number of interchanges needed to convert it into a max-heap is** *[nipu bhai mcq 129]*  
+   (a) 4  
+   (b) 5  
+   (c) 2  
+   (d) 3
+
+9. **Insert 60 into the max-heap array [50, 30, 40, 10, 20]. The resulting array is** *[nipu bhai mcq clouditorg exam]*  
+   (a) [60, 30, 40, 10, 20, 50]  
+   (b) [50, 30, 40, 10, 20, 60]  
+   (c) [60, 50, 40, 10, 20, 30]  
+   (d) [60, 30, 50, 10, 20, 40]
+
+10. **The time to build a binary heap from n unsorted elements using bottom-up heapify is** *[nipu bhai mcq clouditorg exam]*  
+   (a) Θ(n log n)  
+   (b) Θ(n²)  
+   (c) Θ(n)  
+   (d) Θ(log n)
+
+11. **Merging k sorted lists with a total of n elements using a min-heap takes** *[nipu bhai mcq clouditorg exam]*  
+   (a) O(k log n)  
+   (b) O(n log k)  
+   (c) O(nk)  
+   (d) O(n log n)
+
+12. **An unordered list is used as a priority queue with n nodes. How many nodes must be examined for an insertion and for a deletion?** *[nipu bhai mcq clouditorg exam]*  
+   (a) One node, n/2 nodes  
+   (b) n nodes, n nodes  
+   (c) One node, n nodes  
+   (d) n/2 nodes, n/2 nodes
+
+13. **Which of the following is the max-heap property, where A is the heap array and i is an index?** *[nipu bhai mcq clouditorg exam]*  
+   (a) A[parent(i)] ≤ A[i]  
+   (b) A[parent(i)] \< A[i]  
+   (c) A[parent(i)] ≥ A[i]  
+   (d) A[parent(i)] > A[i]
+
+14. **A heap is a** *[nipu bhai mcq clouditorg exam]*  
+   (a) Complete binary tree  
+   (b) Full binary tree  
+   (c) Strictly binary tree  
+   (d) B-tree
+
+15. **What is the worst-case time complexity of inserting a new element into a heap of n elements?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Θ(n)  
+   (b) Θ(log n)  
+   (c) Θ(n log n)  
+   (d) Θ(n²)
+
+16. **What is the time complexity to find the minimum element in a Max-Heap?** *[nipu bhai mcq clouditorg exam]*  
+   (a) O(1)  
+   (b) O(log n)  
+   (c) O(n)  
+   (d) O(n log n)
+
 ## Data Structures & Algorithms (12)
 
 ### Core Data Structures & Algorithms Concepts (11)
@@ -1924,81 +2621,3 @@
    (b) Multiprocessing  
    (c) Multilevel Queue  
    (d) Time slicing
-
-## Priority Queue & Heap (12)
-
-### Previous Year Questions (4)
-
-1. **Which data structure is preferred for Priority Queue?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xviii (ET: DU)]*  
-   (a) Heap Tree  
-   (b) Graph  
-   (c) Stack  
-   (d) Table
-
-2. **What is the best way to implement priority queue?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xx (ET: DU)]*  
-   (a) Array  
-   (b) Linked List  
-   (c) Heap  
-   (d) Stack
-
-3. **In the priority queue, insertion and deletion take place at –** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 126 (ET: N/A)]*  
-   a) Front and rear end  
-   b) Only at the front end  
-   c) Only at the rear end  
-   d) Any position
-
-4. **Max-Heap data structure এর সবচেয়ে বড় নম্বরটি কোথায় থাকে?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 118]*  
-   (a) Leaf  
-   (b) Internal node  
-   (c) Root  
-   (d) Outside
-
-### Practice Questions (8)
-
-1. **What is the prototype of a priority queue?** *[nipu bhai mcq 111]*  
-   (a) Time sharing system  
-   (b) Batch processing system  
-   (c) Multitasking  
-   (d) None of these
-
-2. **Binary heap data structure look like** *[nipu bhai mcq 116]*  
-   (a) Tree  
-   (b) Complete binary tree  
-   (c) Graph  
-   (d) None of these
-
-3. **In a heap with n elements with the smallest element at the root, the 7th smallest element can be found in time.** *[nipu bhai mcq 118]*  
-   (a) θ(nlogn)  
-   (b) θ(n)  
-   (c) θ(logn)  
-   (d) θ(1)
-
-4. **Which of the following is not an application of priority queue?** *[nipu bhai mcq 125]*  
-   (a) Huffman codes  
-   (b) Interrupt handling in operating system  
-   (c) Undo operation in text editors  
-   (d) Bayesian spam filter
-
-5. **In a binary max heap containing n numbers, the smallest element can be found in time** *[nipu bhai mcq 128]*  
-   (a) θ(n)  
-   (b) θ (log n)  
-   (c) θ(log log n)  
-   (d) θ (1)
-
-6. **Consider the process of inserting an element into a Max Heap, where the Max Heap is represented by an array. Suppose we perform a binary search on the path from the new leaf to the root to find the position for the newly inserted element, the number of comparisons performed is** *[nipu bhai mcq 128]*  
-   (a) θ (logn)  
-   (b) θ (log₂ log₂n)  
-   (c) θ (n)  
-   (d) θ (nlog₂n)
-
-7. **A priority queue is implemented as a Max-Heap Initially, it has 5 elements. The level-order traversal of the heap is: 10, 8, 5, 3, 2. Two new elements 1 and 7 are inserted into the heap in that order. The level-order traversal of the heap after the insertion of the elements is:** *[nipu bhai mcq 129]*  
-   (a) 10, 8, 7, 3, 2, 1, 5  
-   (b) 10, 8, 7, 2, 3, 1, 5  
-   (c) 10, 8, 7, 1, 2, 3, 5  
-   (d) 10, 8, 7, 5, 3, 2, 1
-
-8. **Consider the following array of elements (89, 19, 50, 17, 12, 15, 2, 5, 7, 11, 6, 9, 100). The minimum number of interchanges needed to convert it into a max-heap is** *[nipu bhai mcq 129]*  
-   (a) 4  
-   (b) 5  
-   (c) 2  
-   (d) 3

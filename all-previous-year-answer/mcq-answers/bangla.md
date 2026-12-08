@@ -1,11 +1,13 @@
 <!-- TOC START -->
-**Table of Contents** — 9 subtopics · 364 questions
+**Table of Contents** — 9 subtopics · 384 questions
 
-- [বাংলা ব্যাকরণ (194)](#বাংলা-ব্যাকরণ-194)
-  - [শব্দ গঠন, শ্রেণি ও উৎস (Word Formation, Classification & Origin) (41)](#শব্দ-গঠন-শ্রেণি-ও-উৎস-word-formation-classification--origin-41)
+- [বাংলা ব্যাকরণ (199)](#বাংলা-ব্যাকরণ-199)
+  - [শব্দ গঠন, শ্রেণি ও উৎস (Word Formation, Classification & Origin) (42)](#শব্দ-গঠন-শ্রেণি-ও-উৎস-word-formation-classification--origin-42)
     - [Previous Year Questions (41)](#previous-year-questions-41)
-  - [শব্দার্থ, সমার্থক ও বিপরীত শব্দ (Word Meaning, Synonyms & Antonyms) (32)](#শব্দার্থ-সমার্থক-ও-বিপরীত-শব্দ-word-meaning-synonyms--antonyms-32)
+    - [Practice Questions (1)](#practice-questions-1)
+  - [শব্দার্থ, সমার্থক ও বিপরীত শব্দ (Word Meaning, Synonyms & Antonyms) (36)](#শব্দার্থ-সমার্থক-ও-বিপরীত-শব্দ-word-meaning-synonyms--antonyms-36)
     - [Previous Year Questions (32)](#previous-year-questions-32)
+    - [Practice Questions (4)](#practice-questions-4)
   - [ধ্বনিতত্ত্ব ও ভাষার মৌলিক উপাদান (Phonetics & Language Fundamentals) (26)](#ধ্বনিতত্ত্ব-ও-ভাষার-মৌলিক-উপাদান-phonetics--language-fundamentals-26)
     - [Previous Year Questions (26)](#previous-year-questions-26)
   - [বাক্য ও বাক্যতত্ত্ব (Sentence Structure & Syntax) (18)](#বাক্য-ও-বাক্যতত্ত্ব-sentence-structure--syntax-18)
@@ -20,20 +22,25 @@
     - [Previous Year Questions (14)](#previous-year-questions-14)
   - [কারক ও বিভক্তি (12)](#কারক-ও-বিভক্তি-12)
     - [Previous Year Questions (12)](#previous-year-questions-12)
-- [বাংলা সাহিত্য (131)](#বাংলা-সাহিত্য-131)
+- [বাংলা সাহিত্য (140)](#বাংলা-সাহিত্য-140)
   - [Previous Year Questions (131)](#previous-year-questions-131)
-- [বাগধারা ও প্রবাদ (19)](#বাগধারা-ও-প্রবাদ-19)
+  - [Practice Questions (9)](#practice-questions-9)
+- [বাগধারা ও প্রবাদ (21)](#বাগধারা-ও-প্রবাদ-21)
   - [Previous Year Questions (19)](#previous-year-questions-19)
+  - [Practice Questions (2)](#practice-questions-2)
 - [এক কথায় প্রকাশ (6)](#এক-কথায়-প্রকাশ-6)
   - [Previous Year Questions (6)](#previous-year-questions-6)
+- [সন্ধি ও বিচ্ছেদ (5)](#সন্ধি-ও-বিচ্ছেদ-5)
+  - [Previous Year Questions (3)](#previous-year-questions-3)
+  - [Practice Questions (2)](#practice-questions-2-1)
 - [কারক ও বিভক্তি (4)](#কারক-ও-বিভক্তি-4)
   - [Previous Year Questions (4)](#previous-year-questions-4)
-- [সন্ধি ও বিচ্ছেদ (3)](#সন্ধি-ও-বিচ্ছেদ-3)
-  - [Previous Year Questions (3)](#previous-year-questions-3)
-- [বাংলা ভাষা বিষয়ক তথ্য (3)](#বাংলা-ভাষা-বিষয়ক-তথ্য-3)
+- [বাংলা ভাষা বিষয়ক তথ্য (4)](#বাংলা-ভাষা-বিষয়ক-তথ্য-4)
   - [Previous Year Questions (3)](#previous-year-questions-3-1)
-- [সমাস (2)](#সমাস-2)
+  - [Practice Questions (1)](#practice-questions-1-1)
+- [সমাস (3)](#সমাস-3)
   - [Previous Year Questions (2)](#previous-year-questions-2)
+  - [Practice Questions (1)](#practice-questions-1-2)
 - [বানান ও শুদ্ধিকরণ (2)](#বানান-ও-শুদ্ধিকরণ-2)
   - [Previous Year Questions (2)](#previous-year-questions-2-1)
 
@@ -41,9 +48,9 @@
 
 ---
 
-## বাংলা ব্যাকরণ (194)
+## বাংলা ব্যাকরণ (199)
 
-### শব্দ গঠন, শ্রেণি ও উৎস (Word Formation, Classification & Origin) (41)
+### শব্দ গঠন, শ্রেণি ও উৎস (Word Formation, Classification & Origin) (42)
 
 #### Previous Year Questions (41)
 
@@ -411,7 +418,18 @@
    answer: a — ডাব  
    explanation: 'ডাব' খাঁটি বাংলা তথা দেশি শব্দ; ধর্ম ও হাত তৎসম-তদ্ভব এবং তোশক তুর্কি।
 
-### শব্দার্থ, সমার্থক ও বিপরীত শব্দ (Word Meaning, Synonyms & Antonyms) (32)
+#### Practice Questions (1)
+
+1. **‘অবশেষে’ শব্দে কোন উপসর্গ আছে?** *[nipu bhai mcq clouditorg exam]*  
+   (a) অব  
+   (b) অ  
+   (c) শেষ  
+   (d) অবে
+
+   answer: a — অব
+   explanation: অব + শেষ + এ। এখানে উপসর্গ ‘অব’।
+
+### শব্দার্থ, সমার্থক ও বিপরীত শব্দ (Word Meaning, Synonyms & Antonyms) (36)
 
 #### Previous Year Questions (32)
 
@@ -689,6 +707,44 @@
 
    answer: c — কানন  
    explanation: কানন অর্থ বন বা উদ্যান; তরু, বিটপী ও মহীরুহ — তিনটিই গাছ বোঝায়।
+
+#### Practice Questions (4)
+
+1. **‘অপভ্রংশ’ শব্দের অর্থ কী?** *[nipu bhai mcq clouditorg exam]*  
+   (a) ভাষার শুদ্ধ রূপ  
+   (b) ভাষার বিকৃত রূপ  
+   (c) ভাষার প্রাচীন রূপ  
+   (d) ভাষার সাহিত্যিক রূপ
+
+   answer: b — ভাষার বিকৃত রূপ
+   explanation: অপভ্রংশ অর্থ বিকৃত বা পরিবর্তিত ভাষার রূপ।
+
+2. **‘কপোলকল্পিত’ শব্দের সঠিক অর্থ কোনটি?** *[nipu bhai mcq clouditorg exam]*  
+   (a) বাস্তব  
+   (b) কল্পিত  
+   (c) অতীত  
+   (d) অলঙ্কৃত
+
+   answer: b — কল্পিত
+   explanation: কপোলকল্পিত অর্থ মনগড়া বা কল্পিত।
+
+3. **‘নদী’ শব্দের সমার্থক নয় কোনটি?** *[nipu bhai mcq clouditorg exam]*  
+   (a) তটিনী  
+   (b) সরিতা  
+   (c) বারিধি  
+   (d) প্রবাহিণী
+
+   answer: c — বারিধি
+   explanation: বারিধি অর্থ সমুদ্র।
+
+4. **‘অদ্য’ শব্দের অর্থ কী?** *[nipu bhai mcq clouditorg exam]*  
+   (a) আজ  
+   (b) আগামীকাল  
+   (c) গতকাল  
+   (d) এখনও
+
+   answer: a — আজ
+   explanation: অদ্য অর্থ আজ।
 
 ### ধ্বনিতত্ত্ব ও ভাষার মৌলিক উপাদান (Phonetics & Language Fundamentals) (26)
 
@@ -1778,7 +1834,7 @@
    answer: b — অপাদানে সপ্তমী  
    explanation: যাকে ভয় করা হয় বা যা থেকে ভীত হওয়া বোঝায়, তা অপাদান কারক হয়। এখানে 'রাঘবে' (রাঘবকে) দেখে ভয়ের কথা বলা হয়েছে, আর 'এ' সপ্তমী বিভক্তি।
 
-## বাংলা সাহিত্য (131)
+## বাংলা সাহিত্য (140)
 
 ### Previous Year Questions (131)
 
@@ -2940,7 +2996,90 @@
    answer: d — মুনীর চৌধুরী  
    explanation: মুনীর চৌধুরী কারাবন্দি অবস্থায় ভাষা আন্দোলনের পটভূমিতে 'কবর' নাটকটি লেখেন।
 
-## বাগধারা ও প্রবাদ (19)
+### Practice Questions (9)
+
+1. **‘বনফুল’ কার ছদ্মনাম?** *[nipu bhai mcq clouditorg exam]*  
+   (a) বিভূতিভূষণ বন্দ্যোপাধ্যায়  
+   (b) বলাইচাঁদ মুখোপাধ্যায়  
+   (c) মানিক বন্দ্যোপাধ্যায়  
+   (d) তারাশঙ্কর বন্দ্যোপাধ্যায়
+
+   answer: b — বলাইচাঁদ মুখোপাধ্যায়
+   explanation: বলাইচাঁদ মুখোপাধ্যায় ‘বনফুল’ নামে পরিচিত।
+
+2. **‘মেঘনাদবধ কাব্য’ কোন ছন্দে রচিত?** *[nipu bhai mcq clouditorg exam]*  
+   (a) পয়ার  
+   (b) ত্রিপদী  
+   (c) অমিত্রাক্ষর  
+   (d) মাত্রাবৃত্ত
+
+   answer: c — অমিত্রাক্ষর
+   explanation: মাইকেল মধুসূদন দত্ত অমিত্রাক্ষর ছন্দে এটি রচনা করেন।
+
+3. **‘ধূমকেতু’ পত্রিকার সম্পাদক কে ছিলেন?** *[nipu bhai mcq clouditorg exam]*  
+   (a) রবীন্দ্রনাথ ঠাকুর  
+   (b) কাজী নজরুল ইসলাম  
+   (c) শরৎচন্দ্র চট্টোপাধ্যায়  
+   (d) দীনেশচন্দ্র সেন
+
+   answer: b — কাজী নজরুল ইসলাম
+   explanation: ধূমকেতু পত্রিকার সম্পাদক ছিলেন নজরুল।
+
+4. **বাংলা ভাষার আদি নিদর্শন কোনটি?** *[nipu bhai mcq clouditorg exam]*  
+   (a) শ্রীকৃষ্ণকীর্তন  
+   (b) চর্যাপদ  
+   (c) মঙ্গলকাব্য  
+   (d) গীতাঞ্জলি
+
+   answer: b — চর্যাপদ
+   explanation: চর্যাপদ বাংলা ভাষার প্রাচীনতম নিদর্শন।
+
+5. **‘হাজার বছর ধরে’ উপন্যাসের রচয়িতা কে?** *[nipu bhai mcq clouditorg exam]*  
+   (a) জহির রায়হান  
+   (b) শওকত ওসমান  
+   (c) জহিরুল ইসলাম  
+   (d) সৈয়দ ওয়ালীউল্লাহ
+
+   answer: a — জহির রায়হান
+   explanation: জহির রায়হান এই উপন্যাসের রচয়িতা।
+
+6. **‘বিদ্রোহী’ কবিতার কবি কে?** *[nipu bhai mcq clouditorg exam]*  
+   (a) জসীমউদ্দীন  
+   (b) কাজী নজরুল ইসলাম  
+   (c) রবীন্দ্রনাথ ঠাকুর  
+   (d) সুকান্ত ভট্টাচার্য
+
+   answer: b — কাজী নজরুল ইসলাম
+   explanation: বিদ্রোহী কবিতা নজরুলের বিখ্যাত সৃষ্টি।
+
+7. **‘রাখিব বন্ধনহীন গ্রন্থি’ পঙক্তিটি কার?** *[nipu bhai mcq clouditorg exam]*  
+   (a) রবীন্দ্রনাথ ঠাকুর  
+   (b) কাজী নজরুল ইসলাম  
+   (c) জীবনানন্দ দাশ  
+   (d) সুকান্ত ভট্টাচার্য
+
+   answer: a — রবীন্দ্রনাথ ঠাকুর
+   explanation: এটি রবীন্দ্রনাথের বিখ্যাত পঙক্তি।
+
+8. **‘কাবুলিওয়ালা’ গল্পের রচয়িতা কে?** *[nipu bhai mcq clouditorg exam]*  
+   (a) মানিক বন্দ্যোপাধ্যায়  
+   (b) রবীন্দ্রনাথ ঠাকুর  
+   (c) শরৎচন্দ্র চট্টোপাধ্যায়  
+   (d) বিভূতিভূষণ বন্দ্যোপাধ্যায়
+
+   answer: b — রবীন্দ্রনাথ ঠাকুর
+   explanation: কাবুলিওয়ালা রবীন্দ্রনাথের গল্প।
+
+9. **‘পদ্মা নদীর মাঝি’ উপন্যাসের লেখক কে?** *[nipu bhai mcq clouditorg exam]*  
+   (a) মানিক বন্দ্যোপাধ্যায়  
+   (b) তারাশঙ্কর বন্দ্যোপাধ্যায়  
+   (c) বিভূতিভূষণ বন্দ্যোপাধ্যায়  
+   (d) শরৎচন্দ্র চট্টোপাধ্যায়
+
+   answer: a — মানিক বন্দ্যোপাধ্যায়
+   explanation: মানিক বন্দ্যোপাধ্যায় এই উপন্যাসের রচয়িতা।
+
+## বাগধারা ও প্রবাদ (21)
 
 ### Previous Year Questions (19)
 
@@ -3110,6 +3249,26 @@
    answer: ঘ — নিষ্ফল আবেদন  
    explanation: বনে কেঁদে কেউ শোনে না, তাই 'অরণ্যে রোদন' মানে বৃথা বা নিষ্ফল আবেদন।
 
+### Practice Questions (2)
+
+1. **‘চোখে সর্ষেফুল দেখা’ বাগধারার অর্থ কী?** *[nipu bhai mcq clouditorg exam]*  
+   (a) আনন্দিত হওয়া  
+   (b) মূর্ছা যাওয়া  
+   (c) রাগ করা  
+   (d) হতবাক হওয়া
+
+   answer: b — মূর্ছা যাওয়া
+   explanation: ‘চোখে সর্ষেফুল দেখা’ মানে হঠাৎ আঘাত বা বিপদে দিশেহারা হয়ে প্রায় মূর্ছা যাওয়ার অবস্থা।
+
+2. **‘মাথা নত করা’ বাগধারার অর্থ কী?** *[nipu bhai mcq clouditorg exam]*  
+   (a) ঘুমানো  
+   (b) পরাজয় স্বীকার করা  
+   (c) রাগ করা  
+   (d) লজ্জা পাওয়া
+
+   answer: b — পরাজয় স্বীকার করা
+   explanation: মাথা নত করা অর্থ আত্মসমর্পণ বা পরাজয় স্বীকার।
+
 ## এক কথায় প্রকাশ (6)
 
 ### Previous Year Questions (6)
@@ -3165,6 +3324,57 @@
    answer: c — সমক্ষ  
    explanation: অক্ষির অভিমুখে অর্থাৎ চোখের সামনে হলে তাকে 'সমক্ষ' বলে।
 
+## সন্ধি ও বিচ্ছেদ (5)
+
+### Previous Year Questions (3)
+
+1. **'মাথায়' শব্দটির সঠিক সন্ধি-বিচ্ছেদ কোনটি?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 46]]*  
+   ক. মাথা+আয়  
+   খ মাথা+য়  
+   গ. মাথা+অয়া  
+   ঘ মাথা+এ
+
+   answer: ঘ — মাথা+এ  
+   explanation: প্রশ্নে উদ্দিষ্ট শব্দটি 'মাথায়', যেখানে মাথা + এ যুক্ত হয়ে মাঝে য়-শ্রুতি এসেছে। 
+
+2. **'গীতাঞ্জলি' কোন সন্ধির উদাহরণ?** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 492]]*  
+   (a) সংস্কৃত স্বরসন্ধি  
+   (b) সংস্কৃত ব্যঞ্জনসন্ধি  
+   (c) সংস্কৃত বিসর্গ সন্ধি  
+   (d) কোনটিই নয়
+
+   answer: a — সংস্কৃত স্বরসন্ধি  
+   explanation: গীত + অঞ্জলি = গীতাঞ্জলি; অ + অ মিলে আ হয়েছে, তাই স্বরসন্ধি।
+
+3. **'আবির্ভাব' শব্দটি গঠিত হয়েছে-** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 342]]*  
+   (a) প্রত্যয় দ্বারা  
+   (b) উপসর্গ দ্বারা  
+   (c) সন্ধি দ্বারা  
+   (d) বিভক্তি দ্বারা
+
+   answer: c — সন্ধি দ্বারা  
+   explanation: আবিঃ + ভাব = আবির্ভাব; বিসর্গ সন্ধির নিয়মে বিসর্গ 'র্' হয়েছে।
+
+### Practice Questions (2)
+
+1. **‘সন্ধি’ শব্দের অর্থ কী?** *[nipu bhai mcq clouditorg exam]*  
+   (a) বিচ্ছেদ  
+   (b) মিলন  
+   (c) পরিবর্তন  
+   (d) প্রত্যয়
+
+   answer: b — মিলন
+   explanation: সন্ধি অর্থ মিলন।
+
+2. **‘যদ্যপি’ এর সঠিক সন্ধি বিচ্ছেদ কোনটি?** *[nipu bhai mcq clouditorg exam]*  
+   (a) যদি+অপি  
+   (b) যদ+অপি  
+   (c) যৎ+অপি  
+   (d) যদি+পি
+
+   answer: a — যদি+অপি
+   explanation: যদি + অপি = যদ্যপি।
+
 ## কারক ও বিভক্তি (4)
 
 ### Previous Year Questions (4)
@@ -3204,38 +3414,7 @@
    answer: c — অধিকরণ কারকে সপ্তমী  
    explanation: 'পাঠেতে' ক্রিয়া সম্পাদনের বিষয় বা আধার বোঝাচ্ছে, আর 'তে' সপ্তমী বিভক্তি।
 
-## সন্ধি ও বিচ্ছেদ (3)
-
-### Previous Year Questions (3)
-
-1. **'মাথায়' শব্দটির সঠিক সন্ধি-বিচ্ছেদ কোনটি?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 46]]*  
-   ক. মাথা+আয়  
-   খ মাথা+য়  
-   গ. মাথা+অয়া  
-   ঘ মাথা+এ
-
-   answer: ঘ — মাথা+এ  
-   explanation: প্রশ্নে উদ্দিষ্ট শব্দটি 'মাথায়', যেখানে মাথা + এ যুক্ত হয়ে মাঝে য়-শ্রুতি এসেছে। 
-
-2. **'গীতাঞ্জলি' কোন সন্ধির উদাহরণ?** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 492]]*  
-   (a) সংস্কৃত স্বরসন্ধি  
-   (b) সংস্কৃত ব্যঞ্জনসন্ধি  
-   (c) সংস্কৃত বিসর্গ সন্ধি  
-   (d) কোনটিই নয়
-
-   answer: a — সংস্কৃত স্বরসন্ধি  
-   explanation: গীত + অঞ্জলি = গীতাঞ্জলি; অ + অ মিলে আ হয়েছে, তাই স্বরসন্ধি।
-
-3. **'আবির্ভাব' শব্দটি গঠিত হয়েছে-** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 342]]*  
-   (a) প্রত্যয় দ্বারা  
-   (b) উপসর্গ দ্বারা  
-   (c) সন্ধি দ্বারা  
-   (d) বিভক্তি দ্বারা
-
-   answer: c — সন্ধি দ্বারা  
-   explanation: আবিঃ + ভাব = আবির্ভাব; বিসর্গ সন্ধির নিয়মে বিসর্গ 'র্' হয়েছে।
-
-## বাংলা ভাষা বিষয়ক তথ্য (3)
+## বাংলা ভাষা বিষয়ক তথ্য (4)
 
 ### Previous Year Questions (3)
 
@@ -3266,7 +3445,18 @@
    answer: ক — ৫ম  
    explanation: মাতৃভাষীর সংখ্যার বিচারে বাংলা পৃথিবীতে পঞ্চম স্থানে; মোট ভাষাভাষী ধরলে সাম্প্রতিক তালিকায় সপ্তম।
 
-## সমাস (2)
+### Practice Questions (1)
+
+1. **‘একুশে ফেব্রুয়ারি’ কোন দিবস?** *[nipu bhai mcq clouditorg exam]*  
+   (a) স্বাধীনতা দিবস  
+   (b) আন্তর্জাতিক মাতৃভাষা দিবস  
+   (c) বিজয় দিবস  
+   (d) জাতীয় শোক দিবস
+
+   answer: b — আন্তর্জাতিক মাতৃভাষা দিবস
+   explanation: ২১ ফেব্রুয়ারি আন্তর্জাতিক মাতৃভাষা দিবস।
+
+## সমাস (3)
 
 ### Previous Year Questions (2)
 
@@ -3287,6 +3477,17 @@
 
    answer: ঘ — দ্বিগু  
    explanation: সপ্তাহ = সপ্ত অহের সমাহার; সংখ্যাবাচক পূর্বপদে সমাহার বোঝালে দ্বিগু সমাস হয়।
+
+### Practice Questions (1)
+
+1. **‘শিক্ষাগুরু’ সমাসের প্রকৃতি কী?** *[nipu bhai mcq clouditorg exam]*  
+   (a) দ্বন্দ্ব  
+   (b) কর্মধারয়  
+   (c) তৎপুরুষ  
+   (d) বহুব্রীহি
+
+   answer: c — তৎপুরুষ
+   explanation: শিক্ষাগুরু = শিক্ষার গুরু (ষষ্ঠী তৎপুরুষ); কোনো কোনো ব্যাকরণ বইয়ে একে শিক্ষাদাতা গুরু (মধ্যপদলোপী কর্মধারয়) হিসেবেও দেখানো হয়।
 
 ## বানান ও শুদ্ধিকরণ (2)
 

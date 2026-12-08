@@ -1,25 +1,25 @@
 <!-- TOC START -->
-**Table of Contents** — 8 subtopics · 306 questions
+**Table of Contents** — 8 subtopics · 317 questions
 
-- [SDLC Models (77)](#sdlc-models-77)
+- [SDLC Models (79)](#sdlc-models-79)
   - [Previous Year Questions (18)](#previous-year-questions-18)
-  - [Practice Questions (59)](#practice-questions-59)
+  - [Practice Questions (61)](#practice-questions-61)
 - [Software Engineering Fundamentals (58)](#software-engineering-fundamentals-58)
   - [Previous Year Questions (2)](#previous-year-questions-2)
   - [Practice Questions (56)](#practice-questions-56)
-- [Software Testing (41)](#software-testing-41)
+- [Software Testing (43)](#software-testing-43)
   - [Previous Year Questions (25)](#previous-year-questions-25)
-  - [Practice Questions (16)](#practice-questions-16)
-- [Software Design & Metrics (38)](#software-design--metrics-38)
+  - [Practice Questions (18)](#practice-questions-18)
+- [Software Design & Metrics (41)](#software-design--metrics-41)
   - [Previous Year Questions (11)](#previous-year-questions-11)
-  - [Practice Questions (27)](#practice-questions-27)
+  - [Practice Questions (30)](#practice-questions-30)
 - [Cost Estimation & COCOMO (34)](#cost-estimation--cocomo-34)
   - [Practice Questions (34)](#practice-questions-34)
-- [Software Requirements Engineering (32)](#software-requirements-engineering-32)
+- [Software Requirements Engineering (34)](#software-requirements-engineering-34)
   - [Previous Year Questions (2)](#previous-year-questions-2-1)
-  - [Practice Questions (30)](#practice-questions-30)
-- [Software Quality & Reliability (23)](#software-quality--reliability-23)
-  - [Practice Questions (23)](#practice-questions-23)
+  - [Practice Questions (32)](#practice-questions-32)
+- [Software Quality & Reliability (25)](#software-quality--reliability-25)
+  - [Practice Questions (25)](#practice-questions-25)
 - [Design Patterns (3)](#design-patterns-3)
   - [Previous Year Questions (3)](#previous-year-questions-3)
 
@@ -27,7 +27,7 @@
 
 ---
 
-## SDLC Models (77)
+## SDLC Models (79)
 
 ### Previous Year Questions (18)
 
@@ -112,7 +112,7 @@
    answer: a — Beta test data  
    explanation: Running the new system at a real branch under normal conditions for months is beta testing with live data.
 
-10. **Which of the following requires the most time in SDLC?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 206 (ET: AUST)], [Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 249 (ET: N/A)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 395], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 419]*  
+10. **Which of the following requires the most time in SDLC?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 206 (ET: AUST)], [Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 249 (ET: N/A)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 395], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 419], [nipu bhai mcq clouditorg exam]*  
    A) Requirement Analysis  
    B) Testing  
    C) Deployment  
@@ -191,7 +191,7 @@
 
    answer: c — Lack of client feedback
 
-### Practice Questions (59)
+### Practice Questions (61)
 
 1. **Spiral Model was developed by** *[nipu bhai mcq 397]*  
    (a) Bev Little wood  
@@ -766,6 +766,24 @@
    answer: c — Eliminate the use of project planning and testing  
    explanation: Testing is a major part of each software development process which can't be avoided.
 
+60. **Which SDLC model is built around risk analysis in every cycle?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Spiral model  
+   (b) Waterfall model  
+   (c) Big bang model  
+   (d) Code-and-fix model
+
+   answer: a — Spiral model
+   explanation: Spiral repeats cycles with risk analysis.
+
+61. **In the Waterfall model, which phase comes immediately after requirement analysis?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Maintenance  
+   (b) Design  
+   (c) Testing  
+   (d) Coding
+
+   answer: b — Design
+   explanation: The usual order is requirements, design, implementation, testing, maintenance.
+
 ## Software Engineering Fundamentals (58)
 
 ### Previous Year Questions (2)
@@ -1316,7 +1334,7 @@
    answer: d — online system re-engineering tools  
    explanation: For example these tools convert IDMS or DB2 files into entity-relationship format.
 
-## Software Testing (41)
+## Software Testing (43)
 
 ### Previous Year Questions (25)
 
@@ -1544,7 +1562,7 @@
 
    answer: b — Black box
 
-### Practice Questions (16)
+### Practice Questions (18)
 
 1. **Software testing is** *[nipu bhai mcq 404]*  
    (a) The process of demonstrating that errors are not present  
@@ -1725,7 +1743,25 @@
    - (c) High device storage → Not critical for testing app functionality.  
    - (d) Desktop resolution → Relevant for desktop apps, not mobile.
 
-## Software Design & Metrics (38)
+17. **Testing done by real users in the real environment with actual data is** *[nipu bhai mcq clouditorg exam]*  
+   (a) alpha testing  
+   (b) beta testing  
+   (c) unit testing  
+   (d) smoke testing
+
+   answer: b — beta testing
+   explanation: Alpha is done internally; beta by real users.
+
+18. **Black-box testing checks:** *[nipu bhai mcq clouditorg exam]*  
+   (a) Functionality without knowledge of the internal code  
+   (b) Only the compiler output  
+   (c) Only memory usage  
+   (d) Internal code structure
+
+   answer: a — Functionality without knowledge of the internal code
+   explanation: Black-box testers focus on inputs and expected outputs.
+
+## Software Design & Metrics (41)
 
 ### Previous Year Questions (11)
 
@@ -1738,13 +1774,14 @@
    answer: C — Microservices architecture  
    explanation: Microservices divide an application into independently deployable services that can be scaled separately.
 
-2. **Which UML diagram is primarily used to represent the interactions between users and a software system?** *[Combined Bank Officer (IT) 2026 nipu bhai mcq 313], [Combined Bank Officer (IT) 2026 nipu bhai mcq 364]*  
+2. **Which UML diagram is primarily used to represent the interactions between users and a software system?** *[Combined Bank Officer (IT) 2026 nipu bhai mcq 313], [Combined Bank Officer (IT) 2026 nipu bhai mcq 364], [nipu bhai mcq clouditorg exam]*  
    (a) Class Diagram  
    (b) Sequence Diagram  
    (c) Use Case Diagram  
    (d) Activity Diagram
 
    answer: c — Use Case Diagram
+   explanation: Use case diagrams show actors (users) and the functions of the system they use.
 
 3. **In a class definition with 10 methods, to make the class maximally cohesive number ofconnections required among the methods are-** *[Combined Bank Officer (IT) 04.10.2024 compact it 14 (ET: BIBM)]*  
    (a) 90  
@@ -1817,7 +1854,7 @@
 
    answer: b — top-down method
 
-11. **DFD stands for-** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 240 (ET: N/A)]*  
+11. **DFD stands for-** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 240 (ET: N/A)], [nipu bhai mcq clouditorg exam]*  
    A) data file disk  
    B) data flow diagram  
    C) disk flat database  
@@ -1826,7 +1863,7 @@
    answer: B — data flow diagram  
    explanation: A DFD shows how data moves between processes, stores and external entities.
 
-### Practice Questions (27)
+### Practice Questions (30)
 
 1. **Which is not a product metric?** *[nipu bhai mcq 396]*  
    (a) Size  
@@ -2079,6 +2116,33 @@
 
    answer: b — Context model  
    explanation: Context models are used to illustrate the operational context of a system. They show what lies outside the system boundaries.
+
+28. **Which of the followings is not the fundamental principles guiding the design?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Classification  
+   (b) Abstraction  
+   (c) Coupling  
+   (d) Separation of concern
+
+   answer: a — Classification
+   explanation: Abstraction, coupling (with cohesion — functional independence) and separation of concerns are basic design concepts; classification is not one of them (the source key said Separation of concern, which is wrong).
+
+29. **A good software design should have:** *[nipu bhai mcq clouditorg exam]*  
+   (a) High cohesion and low coupling  
+   (b) Low cohesion and low coupling  
+   (c) High cohesion and high coupling  
+   (d) Low cohesion and high coupling
+
+   answer: a — High cohesion and low coupling
+   explanation: Modules should be internally focused and minimally dependent on each other.
+
+30. **The term "DFD" stands for?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Data file diagram  
+   (b) Data flow document  
+   (c) Data flow diagram  
+   (d) None of the above
+
+   answer: c — Data flow diagram
+   explanation: DFD means Data Flow Diagram.
 
 ## Cost Estimation & COCOMO (34)
 
@@ -2422,7 +2486,7 @@
    answer: d — Risk projection  
    explanation: By identifying known and predictable risks, the project manager takes a first step toward avoiding them when possible and controlling them when necessary.
 
-## Software Requirements Engineering (32)
+## Software Requirements Engineering (34)
 
 ### Previous Year Questions (2)
 
@@ -2444,7 +2508,7 @@
    answer: c — Verifiable  
    explanation: An SRS is verifiable when every requirement can be checked by a finite, cost-effective process such as a test or an inspection.
 
-### Practice Questions (30)
+### Practice Questions (32)
 
 1. **Which one is not a step of requirement engineering?** *[nipu bhai mcq 399]*  
    (a) Requirements elicitation  
@@ -2716,9 +2780,27 @@
    answer: c — Requirements changes  
    explanation: Tracing the requirements can help us understand the risk.
 
-## Software Quality & Reliability (23)
+31. **Which one is the most correct statement?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Systems constraints are usually negotiable  
+   (b) System constraints are usually non-negotiable  
+   (c) System constraints do not impose any restriction on the software/hardware  
+   (d) System constraints are always avoidable
 
-### Practice Questions (23)
+   answer: b — System constraints are usually non-negotiable
+   explanation: System constraints are normally fixed and non-negotiable.
+
+32. **Amazon website should allow to search for a product within 2 seconds for 95% of customers' requests. This statement fits well with which one of the following quality properties:** *[nipu bhai mcq clouditorg exam]*  
+   (a) Scalability  
+   (b) Security  
+   (c) Performance  
+   (d) Modifiability
+
+   answer: c — Performance
+   explanation: Response-time targets describe performance.
+
+## Software Quality & Reliability (25)
+
+### Practice Questions (25)
 
 1. **Which one is a quality attribute?** *[nipu bhai mcq 401]*  
    (a) Reliability  
@@ -2950,6 +3032,24 @@
 
    answer: a — Process control
    explanation: In this book, ISO 9001's inspection and testing clause falls under process control.
+
+24. **The application is not available maximum 2 seconds per day. This statement fits well with which one of the following quality properties:** *[nipu bhai mcq clouditorg exam]*  
+   (a) Security  
+   (b) Interoperability  
+   (c) Reliability  
+   (d) Availability
+
+   answer: d — Availability
+   explanation: A limit on downtime describes availability.
+
+25. **Select the most correct statement?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Low availability usually results in low performance  
+   (b) High availability usually results in high performance  
+   (c) High portability usually results in high performance  
+   (d) High availability usually results in low performance
+
+   answer: d — High availability usually results in low performance
+   explanation: Making a system highly available needs redundancy, replication and health checks, which add overhead and usually lower performance; portability also tends to cost performance (the source key said C, which is doubtful).
 
 ## Design Patterns (3)
 

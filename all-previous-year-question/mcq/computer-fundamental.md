@@ -1,16 +1,18 @@
 <!-- TOC START -->
-**Table of Contents** — 6 subtopics · 192 questions
+**Table of Contents** — 6 subtopics · 197 questions
 
-- [Hardware Components & Peripherals (83)](#hardware-components--peripherals-83)
-  - [Hardware Components & Peripherals (61)](#hardware-components--peripherals-61)
+- [Hardware Components & Peripherals (84)](#hardware-components--peripherals-84)
+  - [Hardware Components & Peripherals (62)](#hardware-components--peripherals-62)
     - [Previous Year Questions (61)](#previous-year-questions-61)
+    - [Practice Questions (1)](#practice-questions-1)
   - [Off-topic / Misplaced Questions (22)](#off-topic--misplaced-questions-22)
     - [Previous Year Questions (22)](#previous-year-questions-22)
-- [Software Types & Classification (40)](#software-types--classification-40)
+- [Software Types & Classification (41)](#software-types--classification-41)
   - [Previous Year Questions (40)](#previous-year-questions-40)
-- [Computer Fundamentals & Generations (33)](#computer-fundamentals--generations-33)
+  - [Practice Questions (1)](#practice-questions-1-1)
+- [Computer Fundamentals & Generations (36)](#computer-fundamentals--generations-36)
   - [Previous Year Questions (30)](#previous-year-questions-30)
-  - [Practice Questions (3)](#practice-questions-3)
+  - [Practice Questions (6)](#practice-questions-6)
 - [ICT & Emerging Technology (17)](#ict--emerging-technology-17)
   - [Previous Year Questions (17)](#previous-year-questions-17)
 - [Acronyms & Abbreviations (14)](#acronyms--abbreviations-14)
@@ -22,9 +24,9 @@
 
 ---
 
-## Hardware Components & Peripherals (83)
+## Hardware Components & Peripherals (84)
 
-### Hardware Components & Peripherals (61)
+### Hardware Components & Peripherals (62)
 
 #### Previous Year Questions (61)
 
@@ -393,6 +395,14 @@
    গ. printer
    ঘ. Speaker
 
+#### Practice Questions (1)
+
+1. **কম্পিউটারের মস্তিষ্ক বলা হয় কোন অংশকে?** *[nipu bhai mcq clouditorg exam]*  
+   (a) RAM  
+   (b) Monitor  
+   (c) CPU  
+   (d) Hard Disk
+
 ### Off-topic / Misplaced Questions (22)
 
 #### Previous Year Questions (22)
@@ -518,7 +528,7 @@ int main ()\{
    (C) Static  
    (D) Register
 
-## Software Types & Classification (40)
+## Software Types & Classification (41)
 
 ### Previous Year Questions (40)
 
@@ -762,7 +772,15 @@ int main ()\{
    c. BASIC interpreter instructions  
    d. Flowchart instructions
 
-## Computer Fundamentals & Generations (33)
+### Practice Questions (1)
+
+1. **A program written in a high-level language, before it is compiled, is called a(n):** *[nipu bhai mcq clouditorg exam]*  
+   (a) Object program  
+   (b) Source program  
+   (c) Executable program  
+   (d) Machine code
+
+## Computer Fundamentals & Generations (36)
 
 ### Previous Year Questions (30)
 
@@ -946,7 +964,7 @@ int main ()\{
    c. Nibble  
    d. Word
 
-### Practice Questions (3)
+### Practice Questions (6)
 
 1. **Which of the following computers is least powerful?** *[nipu bhai mcq 195]*  
    (a) Minicomputer  
@@ -965,6 +983,24 @@ int main ()\{
    (b) Less expensive  
    (c) Always more accurate and faster  
    (d) Useful over wider ranges of problem types
+
+4. **In which aspect are analog computers better than digital?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Speed  
+   (b) Accuracy  
+   (c) Reliability  
+   (d) Automatic
+
+5. **Fourth-generation computers are mainly based on:** *[nipu bhai mcq clouditorg exam]*  
+   (a) Vacuum tubes  
+   (b) Transistors  
+   (c) VLSI circuits  
+   (d) Artificial intelligence
+
+6. **Which of the following is NOT one of the main functional units of a computer?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Input unit  
+   (b) Arithmetic & Logic Unit  
+   (c) Control unit  
+   (d) Compiler
 
 ## ICT & Emerging Technology (17)
 

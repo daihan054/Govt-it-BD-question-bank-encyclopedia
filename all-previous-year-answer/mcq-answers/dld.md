@@ -1,23 +1,23 @@
 <!-- TOC START -->
-**Table of Contents** — 10 subtopics · 279 questions
+**Table of Contents** — 10 subtopics · 287 questions
 
-- [Number Systems & Binary Arithmetic (89)](#number-systems--binary-arithmetic-89)
+- [Number Systems & Binary Arithmetic (90)](#number-systems--binary-arithmetic-90)
   - [Previous Year Questions (63)](#previous-year-questions-63)
-  - [Practice Questions (26)](#practice-questions-26)
-- [Boolean Algebra & Simplification (43)](#boolean-algebra--simplification-43)
+  - [Practice Questions (27)](#practice-questions-27)
+- [Boolean Algebra & Simplification (44)](#boolean-algebra--simplification-44)
   - [Previous Year Questions (8)](#previous-year-questions-8)
-  - [Practice Questions (35)](#practice-questions-35)
-- [Logic Gates & Universal Gates (38)](#logic-gates--universal-gates-38)
-  - [Core Logic Gates & Universal Gates (37)](#core-logic-gates--universal-gates-37)
+  - [Practice Questions (36)](#practice-questions-36)
+- [Logic Gates & Universal Gates (39)](#logic-gates--universal-gates-39)
+  - [Core Logic Gates & Universal Gates (38)](#core-logic-gates--universal-gates-38)
     - [Previous Year Questions (20)](#previous-year-questions-20)
-    - [Practice Questions (17)](#practice-questions-17)
+    - [Practice Questions (18)](#practice-questions-18)
   - [Off-topic / Misplaced Content (1)](#off-topic--misplaced-content-1)
     - [Previous Year Questions (1)](#previous-year-questions-1)
-- [Sequential Circuits (Flip-Flops) (34)](#sequential-circuits-flip-flops-34)
+- [Sequential Circuits (Flip-Flops) (37)](#sequential-circuits-flip-flops-37)
   - [Previous Year Questions (7)](#previous-year-questions-7)
-  - [Practice Questions (27)](#practice-questions-27)
-- [Counters & Shift Registers (18)](#counters--shift-registers-18)
-  - [Practice Questions (18)](#practice-questions-18)
+  - [Practice Questions (30)](#practice-questions-30)
+- [Counters & Shift Registers (19)](#counters--shift-registers-19)
+  - [Practice Questions (19)](#practice-questions-19)
 - [Binary Codes (BCD, Gray, Excess-3) (13)](#binary-codes-bcd-gray-excess-3-13)
   - [Previous Year Questions (1)](#previous-year-questions-1-1)
   - [Practice Questions (12)](#practice-questions-12)
@@ -32,15 +32,15 @@
 - [Combinational Circuits (MUX, Decoder) (11)](#combinational-circuits-mux-decoder-11)
   - [Previous Year Questions (3)](#previous-year-questions-3)
   - [Practice Questions (8)](#practice-questions-8)
-- [Adders & Arithmetic Circuits (9)](#adders--arithmetic-circuits-9)
+- [Adders & Arithmetic Circuits (10)](#adders--arithmetic-circuits-10)
   - [Previous Year Questions (1)](#previous-year-questions-1-2)
-  - [Practice Questions (8)](#practice-questions-8-1)
+  - [Practice Questions (9)](#practice-questions-9)
 
 <!-- TOC END -->
 
 ---
 
-## Number Systems & Binary Arithmetic (89)
+## Number Systems & Binary Arithmetic (90)
 
 ### Previous Year Questions (63)
 
@@ -610,7 +610,7 @@
 
    answer: b — 3DB
 
-### Practice Questions (26)
+### Practice Questions (27)
 
 1. **The 2's complement representation of -17 is** *[nipu bhai mcq 193]*  
    (a) 101110  
@@ -846,7 +846,16 @@
    answer: a — MSB
    explanation: In signed binary the most significant bit is the sign bit; 1 means negative.
 
-## Boolean Algebra & Simplification (43)
+27. **What is the binary equivalent of decimal 25?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 10101  
+   (b) 11010  
+   (c) 10011  
+   (d) 11001
+
+   answer: d — 11001
+   explanation: 25 = 16 + 8 + 1 = 11001.
+
+## Boolean Algebra & Simplification (44)
 
 ### Previous Year Questions (8)
 
@@ -920,7 +929,7 @@
 
    answer: a — X.Y
 
-### Practice Questions (35)
+### Practice Questions (36)
 
 1. **The boolean expression A + BC equals** *[nipu bhai mcq 203]*  
    (a) (A.B)(A + C)  
@@ -1279,9 +1288,18 @@
    answer: c — Boolean Expressions
    explanation: Canonical form (sum of minterms or product of maxterms) represents a Boolean expression in a unique way.
 
-## Logic Gates & Universal Gates (38)
+36. **According to the absorption law, A + A·B equals:** *[nipu bhai mcq clouditorg exam]*  
+   (a) B  
+   (b) A + B  
+   (c) A  
+   (d) A·B
 
-### Core Logic Gates & Universal Gates (37)
+   answer: c — A
+   explanation: A + AB = A(1 + B) = A.
+
+## Logic Gates & Universal Gates (39)
+
+### Core Logic Gates & Universal Gates (38)
 
 #### Previous Year Questions (20)
 
@@ -1460,7 +1478,7 @@
 
    answer: c — 3
 
-#### Practice Questions (17)
+#### Practice Questions (18)
 
 1. **Which of the following sets of components is/are sufficient to implement any arbitrary boolean function:** *[nipu bhai mcq 194]*  
    1. XOR gates, NOT gates
@@ -1620,6 +1638,15 @@
    answer: c — NOR
    explanation: NOR = NOT(OR): an OR gate followed by an inverter.
 
+18. **Which of the following are universal gates?** *[nipu bhai mcq clouditorg exam]*  
+   (a) NAND and NOR  
+   (b) AND and OR  
+   (c) XOR and XNOR  
+   (d) NOT and OR
+
+   answer: a — NAND and NOR
+   explanation: Any logic function can be built using only NAND or only NOR gates.
+
 ### Off-topic / Misplaced Content (1)
 
 #### Previous Year Questions (1)
@@ -1633,7 +1660,7 @@
    answer: [None/Missing]
    explanation: অসম্পূর্ণ প্রশ্ন (প্রয়োজনীয় চিত্র, কোড বা ডেটা দেওয়া নেই), তাই সঠিক উত্তর দেওয়া সম্ভব নয়।
 
-## Sequential Circuits (Flip-Flops) (34)
+## Sequential Circuits (Flip-Flops) (37)
 
 ### Previous Year Questions (7)
 
@@ -1716,7 +1743,7 @@
    answer: D — ফ্লিপ-ফ্লপ  
    explanation: A flip-flop is the bistable circuit that stores one bit; a register is built from several of them.
 
-### Practice Questions (27)
+### Practice Questions (30)
 
 1. **Match List-I with List-II and select the correct answer using the codes given below the lists:** *[nipu bhai mcq 218]*  
    | List-I | List-II |
@@ -1989,9 +2016,36 @@
    answer: c — It can store one bit of data
    explanation: A latch has two stable states and can store one bit, so it is a memory element.
 
-## Counters & Shift Registers (18)
+28. **Which gates in Digital Circuits are required to convert a NOR-based SR latch to an SR flipflop?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Two 2 input AND gates  
+   (b) Two 3 input AND gates  
+   (c) Two 2 input OR gates  
+   (d) Two 3 input OR gates
 
-### Practice Questions (18)
+   answer: a — Two 2 input AND gates
+   explanation: Two 2-input AND gates combine S and R with the clock.
+
+29. **What must be used along with synchronous control inputs to trigger a change in the flip flop?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 0  
+   (b) 1  
+   (c) Clock  
+   (d) Previous output
+
+   answer: c — Clock
+   explanation: Synchronous inputs only take effect on a clock pulse.
+
+30. **What input should be given to 'S' when SR flip-flop is converted to JK flip-flop?** *[nipu bhai mcq clouditorg exam]*  
+   (a) K.Q  
+   (b) K.Q'  
+   (c) J.Q  
+   (d) J.Q'
+
+   answer: d — J.Q'
+   explanation: For the conversion S = J·Q' and R = K·Q.
+
+## Counters & Shift Registers (19)
+
+### Practice Questions (19)
 
 1. **A n stage ripple counter can count up to** *[nipu bhai mcq 221]*  
    (a) 2$^n$  
@@ -2156,6 +2210,15 @@
 
    answer: c — Synchronous counter
    explanation: In a synchronous counter all flip-flops clock together with no ripple delay, so it is faster.
+
+19. **How many flip-flops are needed to build a mod-16 counter?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 5  
+   (b) 3  
+   (c) 16  
+   (d) 4
+
+   answer: d — 4
+   explanation: 2^4 = 16, so 4 flip-flops are required.
 
 ## Binary Codes (BCD, Gray, Excess-3) (13)
 
@@ -2630,7 +2693,7 @@
    answer: d — To realise a combinational logic
    explanation: A PLA (programmable AND-OR array) realizes combinational logic in SOP form.
 
-## Adders & Arithmetic Circuits (9)
+## Adders & Arithmetic Circuits (10)
 
 ### Previous Year Questions (1)
 
@@ -2642,7 +2705,7 @@
 
    answer: c — Three inputs and two outputs
 
-### Practice Questions (8)
+### Practice Questions (9)
 
 1. **Half-adder is also known as** *[nipu bhai mcq 216]*  
    (a) AND gate  
@@ -2715,3 +2778,12 @@
 
    answer: c — Generating and propagating carries
    explanation: CLA uses the generate (Gᵢ = AᵢBᵢ) and propagate (Pᵢ = Aᵢ ⊕ Bᵢ) carry signals.
+
+9. **In a half adder, the SUM output is given by:** *[nipu bhai mcq clouditorg exam]*  
+   (a) NAND of the two inputs  
+   (b) AND of the two inputs  
+   (c) OR of the two inputs  
+   (d) XOR of the two inputs
+
+   answer: d — XOR of the two inputs
+   explanation: Sum = A ⊕ B and Carry = A · B.

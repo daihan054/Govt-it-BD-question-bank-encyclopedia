@@ -1,8 +1,9 @@
 <!-- TOC START -->
-**Table of Contents** — 3 subtopics · 27 questions
+**Table of Contents** — 3 subtopics · 29 questions
 
-- [Python (13)](#python-13)
+- [Python (15)](#python-15)
   - [Previous Year Questions (13)](#previous-year-questions-13)
+  - [Practice Questions (2)](#practice-questions-2)
 - [Mobile & Android Development (7)](#mobile--android-development-7)
   - [Previous Year Questions (7)](#previous-year-questions-7)
 - [Visual Basic & .NET (7)](#visual-basic--net-7)
@@ -12,7 +13,7 @@
 
 ---
 
-## Python (13)
+## Python (15)
 
 ### Previous Year Questions (13)
 
@@ -34,13 +35,14 @@
     answer: খ — range  
     explanation: Python-এ `for` লুপ নির্দিষ্ট সংখ্যক বার চালানোর জন্য সাধারণত `range()` ফাংশন ব্যবহৃত হয় (যেমন: `for i in range(5):`)।
 
-3. **Which keyword is used to define a function in Python?** *[Combined Bank Officer (IT) 2026 nipu bhai mcq 52], [Combined Bank Officer (IT) 2026 nipu bhai mcq 73]*  
+3. **Which keyword is used to define a function in Python?** *[Combined Bank Officer (IT) 2026 nipu bhai mcq 52], [Combined Bank Officer (IT) 2026 nipu bhai mcq 73], [nipu bhai mcq clouditorg exam]*  
    (a) function  
    (b) define  
    (c) def  
    (d) func
 
    answer: c — def
+   explanation: def is the keyword that starts a function definition in Python.
 
 4. **To start Python from the command prompt, use the command _____** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 7 (ET: BIBM)]*  
    a) execute python  
@@ -117,7 +119,7 @@
    answer: A — 4  
    explanation: Floor division of two integers gives an integer, so 9//2 is 4.
 
-12. **Which of these is not a core data type?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 208 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 314]*  
+12. **Which of these is not a core data type?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 208 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 314], [nipu bhai mcq clouditorg exam]*  
    A) Lists  
    B) Dictionary  
    C) Class  
@@ -134,6 +136,26 @@
 
    answer: D — 512, 64, 512  
    explanation: The `**` operator is right-associative, so `2**(3**2)` and `2**3**2` both give 2⁹ = 512, while `(2**3)**2` is 8² = 64.
+
+### Practice Questions (2)
+
+1. **What is the output of the following code? print 9//2** *[nipu bhai mcq clouditorg exam]*  
+   (a) 4  
+   (b) 4.0  
+   (c) 4.5  
+   (d) Error
+
+   answer: a — 4
+   explanation: In Python, // is the floor division operator, which returns the integer part of the quotient (9 divided by 2 is 4.5, floor is 4).
+
+2. **Which of the following function convert a string to a float in python?** *[nipu bhai mcq clouditorg exam]*  
+   (a) int(x [,base])  
+   (b) float(x)  
+   (c) long(x [,base])  
+   (d) str(x)
+
+   answer: b — float(x)
+   explanation: The float(x) function in Python is used to convert a string or number into a floating-point value.
 
 ## Mobile & Android Development (7)
 

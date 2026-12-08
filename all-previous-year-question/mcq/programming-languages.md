@@ -1,8 +1,9 @@
 <!-- TOC START -->
-**Table of Contents** — 3 subtopics · 27 questions
+**Table of Contents** — 3 subtopics · 29 questions
 
-- [Python (13)](#python-13)
+- [Python (15)](#python-15)
   - [Previous Year Questions (13)](#previous-year-questions-13)
+  - [Practice Questions (2)](#practice-questions-2)
 - [Mobile & Android Development (7)](#mobile--android-development-7)
   - [Previous Year Questions (7)](#previous-year-questions-7)
 - [Visual Basic & .NET (7)](#visual-basic--net-7)
@@ -12,7 +13,7 @@
 
 ---
 
-## Python (13)
+## Python (15)
 
 ### Previous Year Questions (13)
 
@@ -28,7 +29,7 @@
    গ) excuse  
    ঘ) control
 
-3. **Which keyword is used to define a function in Python?** *[Combined Bank Officer (IT) 2026 nipu bhai mcq 52], [Combined Bank Officer (IT) 2026 nipu bhai mcq 73]*  
+3. **Which keyword is used to define a function in Python?** *[Combined Bank Officer (IT) 2026 nipu bhai mcq 52], [Combined Bank Officer (IT) 2026 nipu bhai mcq 73], [nipu bhai mcq clouditorg exam]*  
    (a) function  
    (b) define  
    (c) def  
@@ -85,7 +86,7 @@
    C) 4.5  
    D) Error
 
-12. **Which of these is not a core data type?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 208 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 314]*  
+12. **Which of these is not a core data type?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 208 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 314], [nipu bhai mcq clouditorg exam]*  
    A) Lists  
    B) Dictionary  
    C) Class  
@@ -96,6 +97,20 @@
    B) 64, 64, 64  
    C) 512, 512, 512  
    D) 512, 64, 512
+
+### Practice Questions (2)
+
+1. **What is the output of the following code? print 9//2** *[nipu bhai mcq clouditorg exam]*  
+   (a) 4  
+   (b) 4.0  
+   (c) 4.5  
+   (d) Error
+
+2. **Which of the following function convert a string to a float in python?** *[nipu bhai mcq clouditorg exam]*  
+   (a) int(x [,base])  
+   (b) float(x)  
+   (c) long(x [,base])  
+   (d) str(x)
 
 ## Mobile & Android Development (7)
 

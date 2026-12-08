@@ -1,64 +1,66 @@
 <!-- TOC START -->
-**Table of Contents** — 9 subtopics · 239 questions
+**Table of Contents** — 9 subtopics · 310 questions
 
-- [Sorting Algorithms (58)](#sorting-algorithms-58)
-  - [Sorting Algorithms (57)](#sorting-algorithms-57)
+- [Sorting Algorithms (78)](#sorting-algorithms-78)
+  - [Sorting Algorithms (77)](#sorting-algorithms-77)
     - [Previous Year Questions (22)](#previous-year-questions-22)
-    - [Practice Questions (35)](#practice-questions-35)
+    - [Practice Questions (55)](#practice-questions-55)
   - [Off-topic / Misplaced (Data Compression) (1)](#off-topic--misplaced-data-compression-1)
     - [Previous Year Questions (1)](#previous-year-questions-1)
-- [Graph Algorithms (50)](#graph-algorithms-50)
+- [Graph Algorithms (62)](#graph-algorithms-62)
   - [Previous Year Questions (17)](#previous-year-questions-17)
-  - [Practice Questions (33)](#practice-questions-33)
-- [Algorithm Design Paradigms (34)](#algorithm-design-paradigms-34)
-  - [Algorithm Design Paradigms (23)](#algorithm-design-paradigms-23)
-    - [Previous Year Questions (5)](#previous-year-questions-5)
-    - [Practice Questions (18)](#practice-questions-18)
+  - [Practice Questions (45)](#practice-questions-45)
+- [Complexity & Analysis (43)](#complexity--analysis-43)
+  - [Previous Year Questions (5)](#previous-year-questions-5)
+  - [Practice Questions (38)](#practice-questions-38)
+- [Dynamic Programming & Greedy (43)](#dynamic-programming--greedy-43)
+  - [Previous Year Questions (7)](#previous-year-questions-7)
+  - [Practice Questions (36)](#practice-questions-36)
+- [Algorithm Design Paradigms (37)](#algorithm-design-paradigms-37)
+  - [Algorithm Design Paradigms (26)](#algorithm-design-paradigms-26)
+    - [Previous Year Questions (5)](#previous-year-questions-5-1)
+    - [Practice Questions (21)](#practice-questions-21)
   - [Algorithm Fundamentals & Definition (11)](#algorithm-fundamentals--definition-11)
     - [Previous Year Questions (4)](#previous-year-questions-4)
     - [Practice Questions (7)](#practice-questions-7)
-- [Complexity & Analysis (31)](#complexity--analysis-31)
-  - [Previous Year Questions (5)](#previous-year-questions-5-1)
-  - [Practice Questions (26)](#practice-questions-26)
-- [Searching Algorithms (29)](#searching-algorithms-29)
+- [Searching Algorithms (34)](#searching-algorithms-34)
   - [Previous Year Questions (21)](#previous-year-questions-21)
-  - [Practice Questions (8)](#practice-questions-8)
-- [Dynamic Programming & Greedy (26)](#dynamic-programming--greedy-26)
-  - [Previous Year Questions (7)](#previous-year-questions-7)
-  - [Practice Questions (19)](#practice-questions-19)
-- [NP-Completeness & Computability (4)](#np-completeness--computability-4)
+  - [Practice Questions (13)](#practice-questions-13)
+- [NP-Completeness & Computability (6)](#np-completeness--computability-6)
   - [Previous Year Questions (1)](#previous-year-questions-1-1)
-  - [Practice Questions (3)](#practice-questions-3)
+  - [Practice Questions (5)](#practice-questions-5)
 - [String Matching & Computational Geometry (4)](#string-matching--computational-geometry-4)
   - [Practice Questions (4)](#practice-questions-4)
 - [Parallel Algorithms & Speedup (3)](#parallel-algorithms--speedup-3)
-  - [Practice Questions (3)](#practice-questions-3-1)
+  - [Practice Questions (3)](#practice-questions-3)
 
 <!-- TOC END -->
 
 ---
 
-## Sorting Algorithms (58)
+## Sorting Algorithms (78)
 
-### Sorting Algorithms (57)
+### Sorting Algorithms (77)
 
 #### Previous Year Questions (22)
 
-1. **When sorting an array using randomized quicksort (pivot chosen randomly), what are its average-case and worst-case time complexities?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 154]*  
+1. **When sorting an array using randomized quicksort (pivot chosen randomly), what are its average-case and worst-case time complexities?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 154], [nipu bhai mcq clouditorg exam]*  
    (a) O(n log n), O(n)  
    (b) O(n log n), O(n²)  
    (c) O(n log n), O(n³)  
    (d) O(nlogn), O(2n)
 
    answer: b — O(n log n), O(n²)
+   explanation: Random pivots give O(n log n) on average, but the worst case is still O(n^2).
 
-2. **Which of the following correctly describes the Bubble Sort algorithm?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 154]*  
+2. **Which of the following correctly describes the Bubble Sort algorithm?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 154], [nipu bhai mcq clouditorg exam]*  
    (a) It repeatedly selects the smallest element and swaps it with the first unsorted element.  
    (b) It divides the list into halves recursively and merges sorted halves  
    (c) It repeatedly compares adjacent elements and swaps them if out of order.  
    (d) It inserts each element into its correct position in the sorted part of the array.
 
    answer: c — It repeatedly compares adjacent elements and swaps them if out of order.
+   explanation: Bubble sort repeatedly compares adjacent elements and swaps them if they are out of order.
 
 3. **How many swaps are required in bubble sort when N elements are sorted in reverse order?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 154]*  
    (a) N(N-1)/2  
@@ -68,7 +70,7 @@
 
    answer: a — N(N-1)/2
 
-4. **Which of the following sorting algorithms can be used to sort a random linked list with minimum time complexity?** *[Combined Bank Officer (IT) 04.10.2024 compact it 15 (ET: BIBM)], [Combined Bank Assistant Programmer 09.02.2024 compact it 20 (ET: BIBM)], [Combined Bank Officer (IT) 2024 nipu bhai mcq 123]*  
+4. **Which of the following sorting algorithms can be used to sort a random linked list with minimum time complexity?** *[Combined Bank Officer (IT) 04.10.2024 compact it 15 (ET: BIBM)], [Combined Bank Assistant Programmer 09.02.2024 compact it 20 (ET: BIBM)], [Combined Bank Officer (IT) 2024 nipu bhai mcq 123], [nipu bhai mcq clouditorg exam]*  
    (a) Insertion sort  
    (b) Quick sort  
    (c) Heap sort  
@@ -239,7 +241,7 @@
     answer: A — Bubble Sort  
     explanation: অপশনগুলোর মধ্যে Bubble sort সবচেয়ে ধীরগতির কারণ এর Average ও Worst case Time Complexity O(n²) এবং এটি অনেক বেশি swap করে (Quick sort ও Heap sort-এর তুলনায়)। Quick sort Average case-এ O(n log n) এবং Heap sort সব ক্ষেত্রে O(n log n) — তারা অনেক দ্রুত। এছাড়া Bubble sort-এর cache performance খারাপ এবং practical constant factor বড়। অপশনে যদি Insertion sort থাকত, সেটিও O(n²) কিন্তু Bubble sort-এর চেয়ে কিছুটা দ্রুত কারণ Insertion sort-এ comparison ও swap সংখ্যা generally কম। Bubble sort মূলত educational purpose-এ পড়ানো হয়।
 
-#### Practice Questions (35)
+#### Practice Questions (55)
 
 1. **The binary tree sort implemented using a self–balancing binary search tree takes ____ time is worst case.** *[nipu bhai mcq 132]*  
    (a) O(nlogn)  
@@ -562,6 +564,186 @@
    answer: b — Internal sorting
    explanation: Shell sort works on data held in main memory, so it is an internal sorting algorithm.
 
+36. **The number of swaps bubble sort performs on 5, 1, 4, 2, 8 is** *[nipu bhai mcq clouditorg exam]*  
+   (a) 3  
+   (b) 4  
+   (c) 5  
+   (d) 6
+
+   answer: b — 4
+   explanation: Swaps equal the number of inversions: (5,1), (5,4), (5,2), (4,2) = 4.
+
+37. **The number of element shifts insertion sort needs for 4, 3, 2, 1 is** *[nipu bhai mcq clouditorg exam]*  
+   (a) 6  
+   (b) 10  
+   (c) 4  
+   (d) 3
+
+   answer: a — 6
+   explanation: A reversed list of 4 has 4 x 3 / 2 = 6 inversions.
+
+38. **Selection sort is run on 64, 25, 12, 22, 11. The array after two passes is** *[nipu bhai mcq clouditorg exam]*  
+   (a) 12, 11, 25, 22, 64  
+   (b) 11, 12, 22, 25, 64  
+   (c) 11, 25, 12, 22, 64  
+   (d) 11, 12, 25, 22, 64
+
+   answer: d — 11, 12, 25, 22, 64
+   explanation: Pass 1 puts 11 first; pass 2 puts 12 second.
+
+39. **Lomuto partition with the last element as pivot is applied to 10, 80, 30, 90, 40, 50, 70. The final index of the pivot 70 is** *[nipu bhai mcq clouditorg exam]*  
+   (a) 3  
+   (b) 4  
+   (c) 5  
+   (d) 6
+
+   answer: b — 4
+   explanation: Four elements (10, 30, 40, 50) are smaller than 70, so 70 lands at index 4.
+
+40. **What is the minimum number of comparisons any comparison-based algorithm needs, in the worst case, to sort 5 distinct elements?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 10  
+   (b) 7  
+   (c) 5  
+   (d) 8
+
+   answer: b — 7
+   explanation: ceil(log₂ 5!) = ceil(log₂ 120) = 7.
+
+41. **Which input makes quick sort with the last element as pivot run in O(n²) time?** *[nipu bhai mcq clouditorg exam]*  
+   (a) An already sorted array  
+   (b) A random array  
+   (c) An array of distinct random values  
+   (d) An array with a perfect median pivot
+
+   answer: a — An already sorted array
+   explanation: Every partition is maximally unbalanced on sorted input.
+
+42. **A machine needs a minimum of 120 sec to sort 2000 names by quick sort. The minimum time needed to sort 200 names will be approximately** *[nipu bhai mcq clouditorg exam]*  
+   (a) 24 sec  
+   (b) 6.0 sec  
+   (c) 8.4 sec  
+   (d) 12 sec
+
+   answer: c — 8.4 sec
+   explanation: Time ∝ n log2 n. T = 120 x (200 x log2 200)/(2000 x log2 2000) ≈ 120 x 1528.8/21931.6 ≈ 8.4 sec.
+
+43. **A machine took 100 sec to sort 100 names using bubble sort. In 400 sec, it can approximately sort** *[nipu bhai mcq clouditorg exam]*  
+   (a) 150 names  
+   (b) 400 names  
+   (c) 200 names  
+   (d) 300 names
+
+   answer: c — 200 names
+   explanation: 100 names need 100x99/2 = 4950 comparisons in 100 s, so 400 s allow 19800; n(n-1)/2 = 19800 gives n ≈ 200.
+
+44. **The number of swaps needed to sort the numbers 9, 3, 12, 5, 20, 1, 14 in ascending order using bubble sort is** *[nipu bhai mcq clouditorg exam]*  
+   (a) 7  
+   (b) 11  
+   (c) 9  
+   (d) 13
+
+   answer: c — 9
+   explanation: Bubble sort performs exactly one swap per inversion; counting inversions gives this value.
+
+45. **How many swaps are required in bubble sort when N = 12 elements are sorted from reverse order?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 144  
+   (b) 66  
+   (c) 132  
+   (d) 12
+
+   answer: b — 66
+   explanation: Reverse order has N(N-1)/2 inversions = 12 x 11 / 2 = 66.
+
+46. **If one uses straight two-way merge sort to sort 31, 7, 22, 15, 4, 18, 50, 9, 26, 12 in ascending order, the order of the elements after the 2nd pass is** *[nipu bhai mcq clouditorg exam]*  
+   (a) 4, 7, 9, 15, 18, 22, 31, 50, 12, 26  
+   (b) 7, 22, 31, 4, 15, 18, 50, 9, 12, 26  
+   (c) 7, 15, 22, 31, 4, 9, 18, 50, 12, 26  
+   (d) 7, 31, 15, 22, 4, 18, 9, 50, 12, 26
+
+   answer: c — 7, 15, 22, 31, 4, 9, 18, 50, 12, 26
+   explanation: Pass 1 merges adjacent pairs; pass 2 merges adjacent sorted runs of 2 into runs of 4 (the last run of 2 stays as it is).
+
+47. **Given two sorted lists of sizes m = 12 and n = 9, the number of comparisons needed in the worst case to merge them is** *[nipu bhai mcq clouditorg exam]*  
+   (a) 108  
+   (b) 21  
+   (c) 9  
+   (d) 20
+
+   answer: d — 20
+   explanation: Each comparison outputs one element and the last one is copied without comparison: m + n - 1 = 20.
+
+48. **What is the worst-case time complexity of merge sort?** *[nipu bhai mcq clouditorg exam]*  
+   (a) O(n log n)  
+   (b) O(log n)  
+   (c) O(n^2)  
+   (d) O(n)
+
+   answer: a — O(n log n)
+   explanation: Merge sort always divides in half and merges in linear time.
+
+49. **What is the worst-case time complexity of quick sort?** *[nipu bhai mcq clouditorg exam]*  
+   (a) O(n^2)  
+   (b) O(n log n)  
+   (c) O(n)  
+   (d) O(log n)
+
+   answer: a — O(n^2)
+   explanation: Poor pivot choices (e.g. an already sorted array) lead to quadratic time.
+
+50. **Which of the following in-place sorting algorithms needs the minimum number of swaps?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Quick sort  
+   (b) Insertion sort  
+   (c) Heap sort  
+   (d) Selection sort
+
+   answer: d — Selection sort
+   explanation: Selection sort does at most one swap per pass, so at most n - 1 swaps in total. The other algorithms can need O(n²) or O(n log n) swaps.
+
+51. **Which of the following sorting algorithms has the lowest worst-case time complexity?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Merge sort  
+   (b) Bubble sort  
+   (c) Quick sort  
+   (d) Selection sort
+
+   answer: a — Merge sort
+   explanation: Merge sort is O(n log n) in every case. Bubble sort and selection sort are O(n²), and quick sort is also O(n²) in the worst case when the pivots are chosen badly.
+
+52. **What is the best-case complexity of Merge Sort?** *[nipu bhai mcq clouditorg exam]*  
+   (a) O(n)  
+   (b) O(log n)  
+   (c) O(n log n)  
+   (d) O(n²)
+
+   answer: c — O(n log n)
+   explanation: Merge Sort always divides and merges, giving O(n log n).
+
+53. **Which sorting algorithm is stable?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Heap Sort  
+   (b) Quick Sort  
+   (c) Merge Sort  
+   (d) Selection Sort
+
+   answer: c — Merge Sort
+   explanation: Merge Sort preserves relative order of equal elements.
+
+54. **Which sorting algorithm has the best average-case time complexity?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Bubble Sort  
+   (b) Selection Sort  
+   (c) Merge Sort  
+   (d) Insertion Sort
+
+   answer: c — Merge Sort
+   explanation: Merge Sort has average-case O(n log n), better than O(n^2) options.
+
+55. **Which sorting algorithm repeatedly swaps adjacent elements if they are in wrong order?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Selection Sort  
+   (b) Bubble Sort  
+   (c) Quick Sort  
+   (d) Merge Sort
+
+   answer: b — Bubble Sort
+   explanation: Bubble Sort compares adjacent pairs and swaps if needed.
+
 ### Off-topic / Misplaced (Data Compression) (1)
 
 #### Previous Year Questions (1)
@@ -575,7 +757,7 @@
    answer: c — Huffman Coding  
    explanation: Huffman Coding হলো সবচেয়ে জনপ্রিয় Lossless Data Compression টেকনিক যা Greedy algorithm ব্যবহার করে optimal prefix-free binary code তৈরি করে। মূল ধারণা: বেশি ব্যবহৃত character-কে ছোট binary code দাও এবং কম ব্যবহৃতকে লম্বা code দাও — যেমন 'e' অনেক বার থাকলে তাকে '01' দাও, বিরল 'z'কে '10110' দাও। এটি min-heap/priority queue দিয়ে Huffman tree তৈরি করে O(n log n)-এ কাজ করে। JPEG, MP3, ZIP, PDF-এ Huffman coding ব্যবহৃত হয়। Alpha-Beta pruning হলো game tree search-এর pruning technique, Checksum হলো error detection, Red Black Tree হলো self-balancing BST — এগুলো compression নয়।
 
-## Graph Algorithms (50)
+## Graph Algorithms (62)
 
 ### Previous Year Questions (17)
 
@@ -740,7 +922,7 @@
     answer: D — Number of edges incident to the vertex of the graph  
     explanation: Graph-এ কোনো vertex-এর Degree হলো সেই vertex-এ যতটি edge যুক্ত (incident) আছে তার সংখ্যা। Undirected graph-এ self-loop (নিজের সাথে নিজের edge) থাকলে তা degree-এ 2 যোগ করে। Directed graph-এ in-degree (আসা edge) ও out-degree (যাওয়া edge) আলাদাভাবে গণনা করা হয়। Adjacent vertex মানে যে vertex-এর সাথে edge আছে — option C adjacent vertex সংখ্যা বলছে যা simple graph-এ degree-এর সমান হলেও সংজ্ঞাগতভাবে edge count-ই degree। Handshaking Lemma: সব vertices-এর degree-এর সমষ্টি = 2 × edge সংখ্যা।
 
-### Practice Questions (33)
+### Practice Questions (45)
 
 1. **Which traversal method uses a queue?** *[nipu bhai mcq 122]*  
    (a) DFS  
@@ -1063,375 +1245,115 @@
    answer: d — DJP Algorithm
    explanation: Prim's algorithm was found by Jarník, Prim and Dijkstra, so it is also called the DJP algorithm.
 
-## Algorithm Design Paradigms (34)
-
-### Algorithm Design Paradigms (23)
-
-#### Previous Year Questions (5)
-
-1. **Which of the following belongs to the algorithm paradigm?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 26 (ET: BIBM)]*  
-   (a) Minimum & Maximum problem  
-   (b) Knapsack problem  
-   (c) Selection problem  
-   (d) Merge sort
-
-   answer: d — Merge sort  
-   explanation: Algorithm paradigm হলো problem solve করার একটি সাধারণ কৌশল বা পদ্ধতি (যেমন Divide and Conquer, Greedy, Dynamic Programming)। Merge sort হলো Divide and Conquer paradigm-এর একটি concrete algorithm implementation। Option (a) Minimum & Maximum finding একটি problem, (b) Knapsack problem একটি optimization problem, (c) Selection problem-ও একটি problem — এরা সবাই problem, paradigm বা algorithm নয়। Algorithm paradigm-এর উদাহরণ: Divide and Conquer (Merge sort, Quick sort, Binary search), Greedy (Dijkstra, Kruskal, Huffman), Dynamic Programming (Floyd-Warshall, Fibonacci)।
-
-2. **Quick sort algorithm is an example of –** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
-   (ক) Greedy approach  
-   (খ) Improved binary search  
-   (গ) Dynamic programming  
-   (ঘ) Divide and conquer
-
-   answer: ঘ — Divide and conquer  
-   explanation: Quick sort হলো Divide and Conquer paradigm-এর একটি উদাহরণ — (১) Divide: একটি pivot বেছে array-কে দুই ভাগে partition করা (pivot-এর বাম দিকে ছোট, ডান দিকে বড়), (২) Conquer: দুই অর্ধেককে recursively sort করা, (৩) Combine: কোনো extra step নেই। Greedy approach-এ প্রতিটি step-এ locally optimal choice নেওয়া হয় (যেমন Huffman, Dijkstra) — Quick sort locally optimal choice নেয় না। Dynamic Programming-এ overlapping subproblems এবং memoization থাকে — Quick sort-এ নেই। Divide and Conquer-এ subproblems independent (overlapping নয়)।
-
-3. **Travelling Salesperson Problem is an example of-** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 45 (ET: N/A)]*  
-   (ক) Polynomial time  
-   (খ) NP Complete  
-   (গ) NP  
-   (ঘ) NP-Hard
-
-   answer: ঘ — NP-Hard  
-   explanation: Travelling Salesman Problem (TSP)-এর optimization version (সবচেয়ে ছোট tour খোঁজা) হলো NP-Hard। NP-Hard মানে এটি কমপক্ষে NP-Complete-এর মতো কঠিন কিন্তু নিজে NP-তে নাও থাকতে পারে। TSP-এর decision version ("cost ≤ k-এর কোনো tour আছে কি?") হলো NP-Complete (NP-Hard ও NP উভয়)। সহজ ব্যাখ্যা: TSP-র জন্য কোনো polynomial time algorithm জানা নেই, n বাড়লে complexity exponentially বাড়ে। Polynomial time = P class (সহজ সমাধানযোগ্য), NP = polynomial time-এ verify করা যায়, NP-Complete = NP-তে আছে ও NP-Hard, NP-Hard = সব NP problems এতে reduce করা যায়।
-
-4. **Which of the following algorithms can not be designed without recursion?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 46 (ET: N/A)]*  
-   (ক) Fibonacci series  
-   (খ) Tower of Hanoi  
-   (গ) None of (ক) and (খ)  
-   (ঘ) Both (ক) and (খ)
-
-   answer: গ — None of (ক) and (খ)  
-   explanation: যেকোনো recursive algorithm-কে iterative equivalently implement করা যায় — হয় explicit loop দিয়ে অথবা explicit stack data structure দিয়ে (কারণ recursion নিজেই call stack ব্যবহার করে)। Fibonacci series একটি simple loop দিয়ে: F(0)=0, F(1)=1, F(n)=F(n-1)+F(n-2) — prev ও curr variable রেখে iterate করলেই হয়। Tower of Hanoi-ও iterative করা যায় explicit stack দিয়ে (bit manipulation trick দিয়েও)। তাই "recursion ছাড়া করা যাবে না" এমন কোনো algorithm নেই — সব recursive algorithm-ই iterative equivalent আছে।
-
-5. **Divide and Conquer method is used in-** *[DESCO Assistant Engineer (CSE) 2016 compact it 256 (ET: N/A)]*  
-   a. Merge sort  
-   b. Bubble sort  
-   c. Quick sort  
-   d. Both a & c
-
-   answer: d — Both a & c  
-   explanation: Merge sort এবং Quick sort উভয়ই Divide and Conquer paradigm ব্যবহার করে: Merge sort array-কে মাঝামাঝি দুই ভাগে divide করে, recursively sort করে, তারপর merge করে; Quick sort pivot দিয়ে partition করে (divide), recursively দুই অংশ sort করে। Bubble sort Divide and Conquer নয় — এটি iterative algorithm যা পাশাপাশি elements compare ও swap করে, কোনো divide step নেই। Divide and Conquer algorithms: Merge sort, Quick sort, Binary search, Strassen's matrix multiplication, Karatsuba multiplication।
-
-#### Practice Questions (18)
-
-1. **An algorithm in which we divide the problem into subproblems and then we combine the subsolutions to form a solution to is known as ____________** *[nipu bhai mcq 142]*  
-   (a) Brute Force  
-   (b) Divide and Conquer  
-   (c) Greedy Algorithm  
-   (d) None of the mentioned
-
-   answer: b — Divide and Conquer
-   explanation: Divide and conquer splits a problem into sub-problems, solves them and combines the sub-solutions.
-
-2. **An algorithm which tries all the possibilities until a satisfactory result is found and is generally time consuming ________** *[nipu bhai mcq 143]*  
-   (a) Brute Force  
-   (b) Divide and Conquer  
-   (c) Dynamic programming algorithms  
-   (d) None of the mentioned
-
-   answer: a — Brute Force
-   explanation: Brute force tries every possibility until it finds a solution, which is usually slow.
-
-3. **For a recursive algorithm ________** *[nipu bhai mcq 143]*  
-   (a) a base case is necessary and is solved without recursion.  
-   (b) a base case is not necessary  
-   (c) doesnot solve a base case directly  
-   (d) none of the mentioned
-
-   answer: a — a base case is necessary and is solved without recursion.
-   explanation: Recursion must stop somewhere, so a base case that is solved directly (without recursion) is necessary.
-
-4. **Match the following with respect to algorithm paradigms:** *[nipu bhai mcq 143]*  
-   List-I
-
-   A. Merge sort
-
-   B. Huffman coding
-
-   C. Optimal polygon triangulation
-
-   D. Subset sum problem
-
-   List-II
-
-   1. Dynamic programming
-
-   2. Greedy approach
-
-   3. Divide and conquer
-
-   4. Backtracking
-
-   Codes:
-
-   | | A | B | C | D |
-   |---|---|---|---|---|
-   | a) | 3 | 1 | 2 | 4 |
-   | b) | 2 | 1 | 4 | 3 |
-   | c) | 2 | 1 | 3 | 4 |
-   | d) | 3 | 2 | 1 | 4 |
-
-   answer: d
-   explanation: Merge sort is divide and conquer (3), Huffman coding is greedy (2), optimal polygon triangulation is dynamic programming (1) and subset sum uses backtracking (4).
-
-5. **Merge sort uses** *[nipu bhai mcq 157]*  
-   (a) Divide and conquer strategy  
-   (b) Backtracking approach  
-   (c) Heuristic search  
-   (d) Greedy approach
-
-   answer: a — Divide and conquer strategy
-   explanation: Merge sort divides the array into halves, sorts each half and merges them — divide and conquer.
-
-6. **What is the main idea behind the Divide and Conquer approach?** *[nipu bhai mcq 159]*  
-   (a) Iteratively solving a problem.  
-   (b) Dividing a problem into smaller subproblems, solving them independently, and combining the solutions.  
-   (c) Using a greedy approach to find the optimal solution.  
-   (d) Sorting elements in ascending order.
-
-   answer: b — Dividing a problem into smaller subproblems, solving them independently, and combining the solutions.
-   explanation: Divide and conquer breaks a problem into smaller sub-problems, solves each one, and combines their answers.
-
-7. **Which problem is NOT typically solved using Divide and Conquer?** *[nipu bhai mcq 160]*  
-   (a) Quick Sort  
-   (b) Linear Search  
-   (c) Merge Sort  
-   (d) Binary Search
-
-   answer: b — Linear Search
-   explanation: Linear search simply checks the elements one by one; it does not divide the problem.
-
-8. **Divide and Conquer algorithms generally have which time complexity?** *[nipu bhai mcq 160]*  
-   (a) O(n²)  
-   (b) O(log n)  
-   (c) O(n log n)  
-   (d) O(n!)
-
-   answer: c — O(n log n)
-   explanation: Typical divide and conquer algorithms such as merge sort split into halves and do linear work per level, giving O(n log n).
-
-9. **What is a common disadvantage of Divide and Conquer algorithms?** *[nipu bhai mcq 160]*  
-   (a) Simple implementation  
-   (b) High memory usage for recursion  
-   (c) Always unstable  
-   (d) Cannot sort arrays
-
-   answer: b — High memory usage for recursion
-   explanation: Recursive calls use stack space and sometimes extra arrays, so memory use can be high.
-
-10. **Algorithm design technique used in quick sort algorithm is** *[nipu bhai mcq 169]*  
-   (a) Dynamic programming  
-   (b) Backtracking  
-   (c) Divide and conquer  
-   (d) Greedy method
-
-   answer: c — Divide and conquer
-   explanation: Quick sort divides the array around a pivot and solves the parts recursively — divide and conquer.
-
-11. **Match List-I with List-II and select the correct answer using the codes given below the lists:** *[nipu bhai mcq 171]*  
-   List-I
-
-   A. All pairs shortest path
-
-   B. Quick sort
-
-   C. Minimum weight spanning tree
-
-   D. Connected Components
-
-   List-II
-
-   1. Greedy
-
-   2. Depth-first search
-
-   3. Dynamic programming
-
-   4. Divide and conquer
-
-   Codes:
-
-   | | A | B | C | D |
-   |---|---|---|---|---|
-   | (a) | 2 | 4 | 1 | 3 |
-   | (b) | 3 | 4 | 1 | 2 |
-   | (c) | 3 | 4 | 2 | 1 |
-   | (d) | 4 | 1 | 2 | 3 |
-
-   answer: b
-   explanation: All pairs shortest path uses dynamic programming (3), quick sort is divide and conquer (4), MST uses greedy (1), and connected components use DFS (2).
-
-12. **Which of the following is NOT based on Divide and Conquer?** *[nipu bhai mcq 175]*  
-   (a) Binary Search  
-   (b) Strassen's Matrix Multiplication  
-   (c) Euclidean Algorithm for GCD  
-   (d) Dijkstra's Algorithm
-
-   answer: d — Dijkstra's Algorithm
-   explanation: Dijkstra's algorithm is a greedy algorithm; binary search, Strassen's method and (in its recursive form) Euclid's GCD reduce the problem into smaller parts.
-
-13. **Strassen's Matrix Multiplication algorithm improves over classical matrix multiplication by:** *[nipu bhai mcq 175]*  
-   (a) Using Greedy strategy  
-   (b) Reducing number of recursive multiplications  
-   (c) Avoiding recursion  
-   (d) Using hashing
-
-   answer: b — Reducing number of recursive multiplications
-   explanation: Strassen's method multiplies 2×2 blocks with 7 recursive multiplications instead of 8, giving O(n^2.81) instead of O(n³).
-
-14. **Which property makes a problem suitable for Divide and Conquer?** *[nipu bhai mcq 176]*  
-   (a) Overlapping subproblems  
-   (b) Subproblems can be solved independently  
-   (c) Uses heuristic  
-   (d) Always optimal solution
-
-   answer: b — Subproblems can be solved independently
-   explanation: Divide and conquer works when the sub-problems do not overlap and can be solved independently; overlapping sub-problems call for dynamic programming.
-
-15. **Branch and Bound is mainly used for solving:** *[nipu bhai mcq 178]*  
-   (a) Sorting problems  
-   (b) Optimization problems  
-   (c) String matching problems  
-   (d) Graph traversal problems
-
-   answer: b — Optimization problems
-   explanation: Branch and bound searches for the best (minimum or maximum) solution and cuts off branches whose bound cannot beat the best found so far.
-
-16. **Which of the following is typically solved using Branch and Bound?** *[nipu bhai mcq 178]*  
-   (a) TSP (Travelling Salesman Problem)  
-   (b) Minimum Spanning Tree  
-   (c) Fibonacci Series  
-   (d) DFS Traversal
-
-   answer: a — TSP (Travelling Salesman Problem)
-   explanation: TSP is an optimisation problem with a huge search space, which branch and bound prunes using cost bounds.
-
-17. **What is the objective of tower of hanoi puzzle?** *[nipu bhai mcq 179]*  
-   (a) To move all disks to some other rod by following rules  
-   (b) To divide the disks equally among the three rods by following rules  
-   (c) To move all disks to some other rod in random order  
-   (d) To divide the disks equally among three rods in random order
-
-   answer: a — To move all disks to some other rod by following rules
-   explanation: The goal is to move the whole stack of disks to another rod, moving one disk at a time and never putting a larger disk on a smaller one.
-
-18. **Which Divide and Conquer algorithm is used to multiply large numbers faster than O(n$^2$)?** *[nipu bhai mcq 179]*  
-   (a) Rabin-Karp  
-   (b) Karatsuba Algorithm  
+34. **Suppose you have a complete undirected graph with 4 nodes. What is the maximum number of Minimum Spanning Trees (MST) you can form?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 4  
+   (b) 8  
+   (c) 16  
+   (d) 1
+
+   answer: c — 16
+   explanation: K4 has 4^(4-2) = 16 spanning trees, and all of them are MSTs if all edge weights are equal.
+
+35. **Undirected weighted graph: AB=4, AC=1, BC=2, BD=5, CD=8, CE=10, DE=3. The weight of its minimum spanning tree is** *[nipu bhai mcq clouditorg exam]*  
+   (a) 10  
+   (b) 13  
+   (c) 12  
+   (d) 11
+
+   answer: d — 11
+   explanation: Kruskal picks AC(1), BC(2), DE(3), BD(5) = 11.
+
+36. **In the same graph (AB=4, AC=1, BC=2, BD=5, CD=8, CE=10, DE=3), the shortest distance from A to E is** *[nipu bhai mcq clouditorg exam]*  
+   (a) 11  
+   (b) 10  
+   (c) 12  
+   (d) 13
+
+   answer: a — 11
+   explanation: A → C → B → D → E = 1 + 2 + 5 + 3 = 11 (A → C → E also costs 11).
+
+37. **Prim's algorithm with a binary heap and adjacency lists runs in** *[nipu bhai mcq clouditorg exam]*  
+   (a) O(V³)  
+   (b) O(E log V)  
+   (c) O(V + E)  
+   (d) O(E²)
+
+   answer: b — O(E log V)
+   explanation: Each edge may cause a heap decrease-key/insert costing O(log V).
+
+38. **Kahn's algorithm for topological sorting repeatedly removes vertices with in-degree zero using a** *[nipu bhai mcq clouditorg exam]*  
+   (a) Priority queue by weight  
+   (b) Hash table of paths  
+   (c) Queue  
+   (d) Stack of edges
+
+   answer: c — Queue
+   explanation: Vertices with in-degree 0 are processed in queue order, giving O(V + E).
+
+39. **Dijkstra's algorithm is used to find:** *[nipu bhai mcq clouditorg exam]*  
+   (a) Maximum flow  
+   (b) Topological order  
+   (c) Minimum spanning tree  
+   (d) Single-source shortest paths with non-negative weights
+
+   answer: d — Single-source shortest paths with non-negative weights
+   explanation: It computes the shortest paths from one source to all other vertices when edge weights are non-negative.
+
+40. **Which is the odd one out?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Prim's minimum spanning tree algorithm  
+   (b) Kruskal's minimum spanning tree algorithm  
+   (c) Floyd-Warshall all-pairs shortest path algorithm  
+   (d) Dijkstra's single-source shortest path algorithm
+
+   answer: c — Floyd-Warshall all-pairs shortest path algorithm
+   explanation: Floyd-Warshall uses dynamic programming. Prim's, Kruskal's and Dijkstra's algorithms are all greedy.
+
+41. **What is the time complexity of depth-first search (DFS) on a graph stored as an adjacency list? (V = number of vertices, E = number of edges)** *[nipu bhai mcq clouditorg exam]*  
+   (a) O(V)  
+   (b) O(V + E)  
+   (c) O(E)  
+   (d) O(V × E)
+
+   answer: b — O(V + E)
+   explanation: DFS visits every vertex once and examines every edge once (twice for an undirected graph), so the total work is O(V + E).
+
+42. **To run Dijkstra's shortest path algorithm on an unweighted graph in linear time, which data structure should be used?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Queue  
+   (b) Stack  
+   (c) Heap  
+   (d) B-tree
+
+   answer: a — Queue
+   explanation: When every edge has the same weight, breadth-first search with a FIFO queue already processes vertices in order of distance, giving O(V + E). A heap (priority queue) is needed only for weighted graphs.
+
+43. **Which algorithm is used to find shortest path in weighted graph without negative edges?** *[nipu bhai mcq clouditorg exam]*  
+   (a) DFS  
+   (b) BFS  
+   (c) Dijkstra  
+   (d) Prim
+
+   answer: c — Dijkstra
+   explanation: Dijkstra finds shortest paths when all edge weights are non-negative.
+
+44. **Dijkstra's shortest path algorithm is NOT guaranteed to work correctly for graphs that contain:** *[nipu bhai mcq clouditorg exam]*  
+   (a) Cycles  
+   (b) Directed edges  
+   (c) Negative weight edges  
+   (d) Self-loops
+
+   answer: c — Negative weight edges
+   explanation: Dijkstra's algorithm assumes that once a node's shortest path is finalized, it cannot be improved. Negative weight edges can violate this assumption, leading to incorrect results.
+
+45. **Which algorithm finds Minimum Spanning Tree?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Kruskal  
+   (b) Dijkstra  
    (c) Bellman-Ford  
-   (d) Prim's Algorithm
+   (d) Floyd-Warshall
 
-   answer: b — Karatsuba Algorithm
-   explanation: Karatsuba's algorithm multiplies two n-digit numbers with 3 half-size multiplications instead of 4, giving about O(n^1.585).
+   answer: a — Kruskal
+   explanation: Kruskal is a classic MST algorithm.
 
-### Algorithm Fundamentals & Definition (11)
-
-#### Previous Year Questions (4)
-
-1. **The step-by-step instruction that solve a problem is called:** *[BREB Assistant Junior Engineer (IT) 2019 compact it 217 (ET: N/A)]*  
-   A) an algorithm  
-   B) a list  
-   C) a plan  
-   D) a sequential structure
-
-   answer: A — an algorithm  
-   explanation: Algorithm হলো একটি finite (সীমিত), well-defined (সুনির্দিষ্ট) step-by-step instruction-এর sequence যা একটি নির্দিষ্ট problem সমাধান করে বা computation সম্পন্ন করে। Algorithm-এর পাঁচটি মূল বৈশিষ্ট্য: (১) Input — কিছু input নেয়, (২) Output — অন্তত একটি output দেয়, (৩) Definiteness — প্রতিটি step স্পষ্টভাবে সংজ্ঞায়িত, (৪) Finiteness — সীমিত সংখ্যক step-এ শেষ হয়, (৫) Effectiveness — প্রতিটি step practical ও executable। "A list" শুধু তথ্যের সংকলন, "a plan" সুনির্দিষ্ট steps ছাড়া, "sequential structure" programming construct।
-
-2. **The step by step instruction that solved a problem are called ________.** *[Combined Bank Maintenance Engineer 2018 compact it 228 (ET: N/A)]*  
-   A) An algorithm  
-   B) A list  
-   C) A plan  
-   D) None of the above
-
-   answer: A — An algorithm  
-   explanation: Problem সমাধানের জন্য সুনির্দিষ্ট ধাপে ধাপে নির্দেশনার সমষ্টিকে Algorithm বলা হয়। Computer science-এ algorithm-কে বিভিন্নভাবে express করা যায়: Pseudocode (informal programming language), Flowchart (graphical representation), বা actual programming language-এ। বিখ্যাত algorithms: Euclidean GCD algorithm (খ্রিস্টপূর্ব ৩০০ — ইতিহাসের প্রথম algorithm-গুলোর একটি), Bubble sort, Dijkstra's shortest path। "Algorithm" নামটি এসেছে পারস্য গণিতবিদ Al-Khwarizmi-এর নাম থেকে।
-
-3. **The step by step instructions that solve a problem are called?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 247 (ET: N/A)]*  
-   A) An algorithm  
-   B) A list  
-   C) A plan  
-   D) None of them
-
-   answer: A — An algorithm  
-   explanation: Algorithm হলো একটি finite sequence of well-defined, computer-implementable instructions যা একটি নির্দিষ্ট computation বা problem সমাধান করে। একটি ভালো algorithm হতে হলে: correct (সঠিক output দেয়), efficient (time ও space কম লাগে), ও clear (সুবোধ্য)। Algorithm analysis করতে Big-O notation ব্যবহার করা হয় যা worst case complexity express করে। Programming এর মূল ভিত্তি হলো algorithm — যেকোনো program লেখার আগে algorithm design করা হয়।
-
-4. **What is the name given to the sequence of steps which a computer follows?** *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 262 (ET: N/A)]*  
-   a. Instructions  
-   b. Algorithms  
-   c. Flowcharts  
-   d. Debugging
-
-   answer: b — Algorithms  
-   explanation: Computer যে sequence of steps follow করে problem সমাধান করে তাকে Algorithm বলে। Instructions হলো individual একটি নির্দেশনা, algorithm হলো সেই instructions-এর ordered sequence। Flowchart হলো algorithm-কে graphically diagram আকারে represent করার পদ্ধতি (diamond = decision, rectangle = process, oval = start/end) — এটি algorithm-এর visual representation, algorithm নিজে নয়। Debugging হলো program-এর error খোঁজা ও ঠিক করার প্রক্রিয়া। Algorithm = "what to do and in what order"।
-
-#### Practice Questions (7)
-
-1. **The word ____________comes from the name of a Persian mathematician Abu Ja'far Mohammed ibn-i Musa al Khowarizmi.** *[nipu bhai mcq 142]*  
-   (a) Flowchart  
-   (b) Flow  
-   (c) Algorithm  
-   (d) Syntax
-
-   answer: c — Algorithm
-   explanation: The word "algorithm" comes from the name of the Persian mathematician al-Khwarizmi.
-
-2. **An Algorithm is ____________** *[nipu bhai mcq 142]*  
-   (a) A procedure for solving a problem  
-   (b) A problem  
-   (c) A real life mathematical problem  
-   (d) None of the mentioned
-
-   answer: a — A procedure for solving a problem
-   explanation: An algorithm is a finite, step-by-step procedure for solving a problem.
-
-3. **Which category does the Euclidean Algorithm for GCD fall under?** *[nipu bhai mcq 177]*  
-   (a) Graph Algorithm  
-   (b) Mathematical Algorithm  
-   (c) Greedy Algorithm  
-   (d) Divide and Conquer
-
-   answer: b — Mathematical Algorithm
-   explanation: Euclid's algorithm finds the GCD with the rule gcd(a, b) = gcd(b, a mod b), a number-theory (mathematical) algorithm.
-
-4. **Which of the following is a characteristic of an efficient algorithm?** *[nipu bhai mcq 178]*  
-   (a) Uses minimal CPU time  
-   (b) Uses minimal memory  
-   (c) Is easy to implement  
-   (d) All of the above
-
-   answer: d — All of the above
-   explanation: An efficient algorithm uses little time and memory and should also be practical to implement.
-
-5. **What is the primary purpose of pseudo code?** *[nipu bhai mcq 178]*  
-   (a) To document algorithms in natural language  
-   (b) To compile and execute algorithms  
-   (c) To debug code  
-   (d) To optimize algorithms
-
-   answer: a — To document algorithms in natural language
-   explanation: Pseudo code describes an algorithm's steps in plain, language-like form so people can read it; it is not compiled or run.
-
-6. **Euclid's algorithm is used for finding ______** *[nipu bhai mcq 179]*  
-   (a) GCD of two numbers  
-   (b) GCD of more than three numbers  
-   (c) LCM of two numbers  
-   (d) LCM of more than two numbers
-
-   answer: a — GCD of two numbers
-   explanation: Euclid's algorithm computes the greatest common divisor of two numbers by repeated division (gcd(a, b) = gcd(b, a mod b)).
-
-7. **Which of the following counts the number of integers between 1 and N, which are relatively prime to N?** *[nipu bhai mcq 179]*  
-   (a) Euler's totient function  
-   (b) Catalan numbers  
-   (c) Factorial of a number  
-   (d) Fibonacci series
-
-   answer: a — Euler's totient function
-   explanation: Euler's totient function φ(N) counts the integers from 1 to N that are coprime to N.
-
-## Complexity & Analysis (31)
+## Complexity & Analysis (43)
 
 ### Previous Year Questions (5)
 
@@ -1480,7 +1402,7 @@
    answer: C — Time and space  
    explanation: Algorithm-এর efficiency দুটি মূল dimension দিয়ে পরিমাপ করা হয়: (১) Time Complexity — algorithm কতটুকু সময় নেয়, input size n-এর function হিসেবে express করা হয় Big-O notation-এ (যেমন O(n log n), O(n²)); (২) Space Complexity — algorithm কতটুকু memory ব্যবহার করে, auxiliary space সহ। এই দুটি প্রায়শই trade-off — বেশি memory ব্যবহার করলে সময় কমানো যায় (Dynamic Programming memoization) অথবা বেশি সময় নিয়ে memory বাঁচানো যায় (in-place algorithms)। "Processor" processing unit, "capacity" storage term — এরা algorithm efficiency measurement term নয়।
 
-### Practice Questions (26)
+### Practice Questions (38)
 
 1. **The Complexity of an algorithm depends upon ________** *[nipu bhai mcq 143]*  
    (a) Time only  
@@ -1781,7 +1703,906 @@
    answer: a — The time complexity of binary search
    explanation: Binary search halves the search range each step, so it needs about log n steps.
 
-## Searching Algorithms (29)
+27. **The time complexity of f(n) = 3n² + 10n + 5 is** *[nipu bhai mcq clouditorg exam]*  
+   (a) Θ(n³)  
+   (b) Θ(n²)  
+   (c) Θ(10n)  
+   (d) Θ(n)
+
+   answer: b — Θ(n²)
+   explanation: The dominant term is n²; constants are ignored.
+
+28. **The time complexity of: for (i = 1; i \< n; i \*= 2) { ... } is** *[nipu bhai mcq clouditorg exam]*  
+   (a) O(n)  
+   (b) O(√n)  
+   (c) O(log n)  
+   (d) O(n log n)
+
+   answer: c — O(log n)
+   explanation: i doubles every iteration, so the loop runs about log₂ n times.
+
+29. **The time complexity of: for (i = 1; i \<= n; i++) for (j = 1; j \<= n; j += i) { ... } is** *[nipu bhai mcq clouditorg exam]*  
+   (a) O(n log n)  
+   (b) O(log n)  
+   (c) O(n²)  
+   (d) O(n)
+
+   answer: a — O(n log n)
+   explanation: The inner loop runs n/i times, and n(1 + 1/2 + ... + 1/n) = O(n log n).
+
+30. **Solve T(n) = 2T(n/2) + n².** *[nipu bhai mcq clouditorg exam]*  
+   (a) Θ(n²)  
+   (b) Θ(n³)  
+   (c) Θ(n² log n)  
+   (d) Θ(n log n)
+
+   answer: a — Θ(n²)
+   explanation: n^(log₂ 2) = n grows slower than f(n) = n², so f(n) dominates.
+
+31. **Solve T(n) = 4T(n/2) + n log n.** *[nipu bhai mcq clouditorg exam]*  
+   (a) Θ(n³)  
+   (b) Θ(n² log n)  
+   (c) Θ(n²)  
+   (d) Θ(n log n)
+
+   answer: c — Θ(n²)
+   explanation: n log n is polynomially smaller than n^(log₂ 4) = n², so Θ(n²).
+
+32. **Solve T(n) = 9T(n/3) + n^2.** *[nipu bhai mcq clouditorg exam]*  
+   (a) Θ(n²)  
+   (b) Θ(n log n)  
+   (c) Θ(n² log n)  
+   (d) Θ(n³)
+
+   answer: c — Θ(n² log n)
+   explanation: Here n^(log_3 9) = n² matches f(n) = n², so the Master theorem gives Θ(n² log n).
+
+33. **Solve T(n) = 3T(n/2) + n³.** *[nipu bhai mcq clouditorg exam]*  
+   (a) Θ(n³ log n)  
+   (b) Θ(n²)  
+   (c) Θ(n^1.58)  
+   (d) Θ(n³)
+
+   answer: d — Θ(n³)
+   explanation: n^(log_2 3) ≈ n^1.58 is smaller than n³, so f(n) dominates: Θ(n³).
+
+34. **Solve T(n) = 8T(n/2) + n².** *[nipu bhai mcq clouditorg exam]*  
+   (a) Θ(n²)  
+   (b) Θ(n³)  
+   (c) Θ(n⁴)  
+   (d) Θ(n² log n)
+
+   answer: b — Θ(n³)
+   explanation: n^(log_2 8) = n³ is larger than n², so T(n) = Θ(n³).
+
+35. **An element of an array X is called a leader if it is greater than all elements to its right. The best algorithm to find all leaders** *[nipu bhai mcq clouditorg exam]*  
+   (a) Solves it in linear time using a left-to-right pass  
+   (b) Solves it in linear time using a right-to-left pass  
+   (c) Solves it using divide and conquer in Θ(n log n) time  
+   (d) Solves it in Θ(n²) time
+
+   answer: b — Solves it in linear time using a right-to-left pass
+   explanation: Scan from the right end while keeping the largest value seen so far. Any element greater than that maximum is a leader, and the maximum is then updated. One pass gives O(n).
+
+36. **Consider this C fragment, where i, j and n are integers:** *[nipu bhai mcq clouditorg exam]*  
+   ```c
+   for (i = n, j = 0; i > 0; i /= 2, j += i);
+   Let val(j) be the value of j after the loop ends. Which is true?
+   ```
+   (a) val(j) = Θ(log n)  
+   (b) val(j) = Θ(√n)  
+   (c) val(j) = Θ(n)  
+   (d) val(j) = Θ(n log n)
+
+   answer: c — val(j) = Θ(n)
+   explanation: Each iteration halves i and then adds it to j, so j = n/2 + n/4 + n/8 + ... + 1, a geometric series just under n. The loop runs about log n times, but j sums the values of i, so val(j) = Θ(n).
+
+37. **Which best describes time complexity?** *[nipu bhai mcq clouditorg exam]*  
+   (a) The amount of memory used by an algorithm  
+   (b) The number of steps an algorithm takes as input size increases  
+   (c) The size of the input data  
+   (d) The execution time in seconds
+
+   answer: b — The number of steps an algorithm takes as input size increases
+   explanation: Time complexity measures growth of operation count with input size.
+
+38. **What is the time complexity of the nested for-loop code?** *[nipu bhai mcq clouditorg exam]*  
+   (a) O(n)  
+   (b) O(n log n)  
+   (c) O(n²)  
+   (d) O(log n)
+
+   answer: c — O(n²)
+   explanation: The two nested loops each run n times, so the time complexity is O(n²).
+
+## Dynamic Programming & Greedy (43)
+
+### Previous Year Questions (7)
+
+1. **Which one of the following algorithm design techniques is used in finding all pairs of shortest distances in a graph?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 28 (ET: BIBM)], [nipu bhai mcq 164]*  
+   (a) Dynamic programming  
+   (b) Backtracking  
+   (c) Greedy  
+   (d) Divide and Conquer
+
+   answer: a — Dynamic programming  
+   explanation: All-pairs shortest path বের করার জন্য Floyd-Warshall Algorithm ব্যবহার হয় যা Dynamic Programming-এর উপর ভিত্তি করে কাজ করে — এটি intermediate vertex k = 0 থেকে n-1 পর্যন্ত বিবেচনা করে dist[i][j] ক্রমাগত আপডেট করে: dist[i][j] = min(dist[i][j], dist[i][k]+dist[k][j])। প্রতিটি subproblem (i,j,k)-র সমাধান পূর্ববর্তী ছোট subproblem-এর ফলাফলের উপর নির্ভর করে — এটি DP-র hallmark। Greedy — Dijkstra (single source), Kruskal/Prim (MST); Divide and Conquer — Merge sort; Backtracking — N-Queens।
+
+2. **Which of the following is an example of dynamic programming approach?** *[NPCBL Executive Trainee (Software) 2023 compact it 39 (ET: N/A)]*  
+   a) Fibonacci Series  
+   b) Tower of Hanoi  
+   c) Dijkstra Shortest Path  
+   d) None of the above
+
+   answer: a — Fibonacci Series  
+   explanation: Dynamic Programming (DP) দুটি মূল property-র উপর নির্ভর করে: (১) Overlapping Subproblems — একই subproblem বারবার solve করতে হয়, (২) Optimal Substructure — সমস্যার optimal solution ছোট subproblem-গুলোর optimal solution থেকে তৈরি। Fibonacci Series-এ F(n) = F(n-1) + F(n-2) — F(3) calculate করতে F(2) লাগে, F(4) calculate করতেও F(2) লাগে — এটি overlapping subproblem। DP-তে এই পুনরাবৃত্তি এড়াতে memoization (top-down) বা tabulation (bottom-up) ব্যবহার হয়। Tower of Hanoi recursion, Dijkstra greedy — উভয়ই DP নয়।
+
+3. **Which algorithm used in memoization?** *[BREB Assistant Programmer 2023 compact it 31 (ET: N/A)]*  
+   (a) Dynamic Programming  
+   (b) Backtraking  
+   (c) Static Programming  
+   (d) Xtreme Programming
+
+   answer: a — Dynamic Programming  
+   explanation: Memoization হলো Dynamic Programming-এর top-down approach — যখন কোনো subproblem প্রথমবার solve করা হয়, তার result একটি cache (সাধারণত hash map বা array) -এ সংরক্ষণ করা হয়; পরবর্তীবার একই subproblem আসলে cache থেকে সরাসরি result নেওয়া হয়, পুনরায় compute করতে হয় না। এতে exponential recursive complexity polynomial-এ নামিয়ে আনা যায়। উদাহরণ: Fibonacci-র naive recursion O(2^n), memoization দিয়ে O(n)। Backtracking ভুল পথে গেলে ফিরে আসে, DP overlapping subproblems store করে।
+
+4. **Which of the following is an example of dynamic programming approach?** *[NPCBL 2023 nipu bhai mcq 143]*  
+   (a) Fibonacci series  
+   (b) Tower of Hanoi  
+   (c) Dijkstra sortest path  
+   (d) None of this
+
+   answer: a — Fibonacci series
+
+5. **Which of the following technique uses memoization?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 127 (ET: N/A)]*  
+   a) Greedy algorithms  
+   b) Dynamic Programming  
+   c) Divide and Conquer approach  
+   d) None of them
+
+   answer: b — Dynamic Programming  
+   explanation: Dynamic Programming-এ memoization ব্যবহার করা হয় overlapping subproblems-এর পুনরাবৃত্তি এড়াতে — একবার compute করা result store করে পরে reuse করা হয়। DP-এর দুটি implementation: Top-down (Memoization) — recursive + cache, Bottom-up (Tabulation) — iterative + table fill। Greedy algorithm প্রতিটি step-এ locally optimal choice নেয়, কোনো backtrack বা store করে না। Divide and Conquer-এ subproblems independent (overlapping নয়) তাই memoization দরকার হয় না — Merge sort-এ একই subarray দুবার sort করা হয় না। "Memoization = DP" মনে রাখুন।
+
+6. **An algorithm which is use previous step for calculation-** *[Combined 3 Bank Assistant Programmer 2018 compact it 230 (ET: N/A)]*  
+   A) Brute force  
+   B) divide and conquer  
+   C) Dynamic programming  
+   D) All the above
+
+   answer: C — Dynamic programming  
+   explanation: Dynamic Programming-এর মূল বৈশিষ্ট্য হলো এটি পূর্ববর্তী step বা subproblem-এর result ব্যবহার করে বর্তমান step calculate করে — এটিকে "using previously computed results" বলা হয়। উদাহরণ: DP table-এ dp[n] = dp[n-1] + dp[n-2] (Fibonacci), বা shortest path table-এ dist[i][j] পূর্ববর্তী dist values থেকে update হয়। Brute force সব possibilities exhaustively চেষ্টা করে (previous result store করে না), Divide and Conquer independent subproblems solve করে (previous results reuse করে না)। DP = "previous computed values store করে পরে use করা"।
+
+7. **Dynamic programming approach is used to solve-** *[DESCO Assistant Engineer (CSE) 2016 compact it 256 (ET: N/A)]*  
+   a. Dijkstra Algorithm  
+   b. Kruskal's Algorithm  
+   c. Prim's Algorithm  
+   d. None of these
+
+   answer: d — None of these  
+   explanation: Dijkstra, Kruskal ও Prim — তিনটিই Greedy Algorithm-এর উদাহরণ, Dynamic Programming নয়। Dijkstra: প্রতিটি step-এ সবচেয়ে কম distance-এর unvisited vertex বেছে নেয় (greedy choice), Kruskal: সবচেয়ে কম weight-এর edge cycle না করলে নেয় (greedy), Prim: current tree-র সাথে সবচেয়ে কম weight-এর edge যোগ করে (greedy)। Dynamic Programming shortest path algorithm: Floyd-Warshall (all-pairs) এবং Bellman-Ford (negative edges handle করে)। মনে রাখুন: "Dijkstra/Kruskal/Prim = Greedy; Floyd-Warshall/Bellman-Ford = DP"।
+
+### Practice Questions (36)
+
+1. **An algorithm which uses the past results and uses them to find the new results is ____** *[nipu bhai mcq 143]*  
+   (a) Brute Force  
+   (b) Divide and Conquer  
+   (c) Dynamic programming algorithms  
+   (d) None of the mentioned
+
+   answer: c — Dynamic programming algorithms
+   explanation: Dynamic programming stores the results of sub-problems and reuses them to build new results.
+
+2. **6 files F1, F2, F3, F4, F5 and F6 have 100, 200, 50, 80, 120, 150 records respectively. In what order should they be stored so as to optimize access. Assume each file is accessed with the same frequency.** *[nipu bhai mcq 161]*  
+   (a) F3, F4, F1, F5, F6, F2  
+   (b) F2, F6, F5, F1, F4, F3  
+   (c) F1, F2, F3, F4, F5, F6  
+   (d) Ordering is immaterial as all files are accessed with the same frequency.
+
+   answer: a — F3, F4, F1, F5, F6, F2
+   explanation: To minimise the average access time on sequential storage, store the smallest files first: 50, 80, 100, 120, 150, 200.
+
+3. **Six files F1, F2, F3, F4, F5 and F6 have 100, 200, 50, 80, 120, 150 records respectively. In what order should they be stored so as to optimize access. Assume each file is accessed with the same frequency** *[nipu bhai mcq 170]*  
+   (a) F3, F4, F1, F5, F6, F2  
+   (b) F2, F6, F5, F1, F4, F3  
+   (c) F1, F2, F3, F4, F5, F6  
+   (d) Ordering is immaterial as all files are accessed with the same frequency.
+
+   answer: a — F3, F4, F1, F5, F6, F2
+   explanation: To minimise the average access time on sequential storage, store the smallest files first: 50, 80, 100, 120, 150, 200.
+
+4. **The Knapsack Problem can be solved using which technique(s)?** *[nipu bhai mcq 174]*  
+   (a) Dynamic Programming  
+   (b) Greedy Algorithm  
+   (c) Both a and b  
+   (d) Backtracking only
+
+   answer: c — Both a and b
+   explanation: The 0/1 knapsack is solved by dynamic programming and the fractional knapsack by the greedy method.
+
+5. **Which of the following problems is best solved using Dynamic Programming?** *[nipu bhai mcq 175]*  
+   (a) Binary Search  
+   (b) Fibonacci Sequence  
+   (c) Kruskal's MST  
+   (d) Depth First Search
+
+   answer: b — Fibonacci Sequence
+   explanation: Fibonacci has overlapping sub-problems (F(n−1) and F(n−2) share work), which DP solves in O(n).
+
+6. **Dynamic Programming is mainly used when the problem has:** *[nipu bhai mcq 175]*  
+   (a) Only Greedy choice property  
+   (b) Only Optimal substructure  
+   (c) Both Optimal substructure and Overlapping subproblems  
+   (d) None of the above
+
+   answer: c — Both Optimal substructure and Overlapping subproblems
+   explanation: DP needs optimal substructure (the best answer is built from best sub-answers) and overlapping sub-problems (the same sub-problems repeat).
+
+7. **Which of the following problems can be solved using Dynamic Programming?** *[nipu bhai mcq 175]*  
+   (a) Longest Common Subsequence  
+   (b) Matrix Chain Multiplication  
+   (c) 0/1 Knapsack  
+   (d) All of the above
+
+   answer: d — All of the above
+   explanation: LCS, matrix chain multiplication and 0/1 knapsack are all classic dynamic programming problems.
+
+8. **Time complexity of Dynamic Programming solution for Matrix Chain Multiplication is:** *[nipu bhai mcq 175]*  
+   (a) O(n$^2$)  
+   (b) O(n$^3$)  
+   (c) O(n log n)  
+   (d) O(2$^n$)
+
+   answer: b — O(n$^3$)
+   explanation: The DP fills an n × n table, and each entry tries up to n split points, giving O(n³).
+
+9. **Which of the following statements about DP is NOT true?** *[nipu bhai mcq 175]*  
+   (a) DP can be implemented using recursion + memoization  
+   (b) DP can be implemented using iterative tabulation  
+   (c) DP is always faster than Greedy algorithms  
+   (d) DP uses extra memory to save solutions to subproblems
+
+   answer: c — DP is always faster than Greedy algorithms
+   explanation: DP is not always faster than greedy; greedy algorithms are usually faster when they work, while DP uses more time and memory.
+
+10. **Bellman-Ford Algorithm can be considered a DP algorithm because:** *[nipu bhai mcq 175]*  
+   (a) It uses Greedy choices  
+   (b) It solves subproblems and reuses solutions  
+   (c) It only works with DAGs  
+   (d) None of the above
+
+   answer: b — It solves subproblems and reuses solutions
+   explanation: Bellman-Ford builds the shortest paths using at most i edges from those using at most i − 1 edges, reusing earlier results.
+
+11. **In Huffman coding, data in a tree always occur?** *[nipu bhai mcq 175]*  
+   (a) roots  
+   (b) leaves  
+   (c) left sub trees  
+   (d) right sub trees
+
+   answer: b — leaves
+   explanation: In a Huffman tree every symbol is stored at a leaf, so no code is a prefix of another.
+
+12. **Which of the following algorithms is based on the Greedy method?** *[nipu bhai mcq 176]*  
+   (a) Dijkstra's Algorithm  
+   (b) Kruskal's Algorithm  
+   (c) Prim's Algorithm  
+   (d) All of the above
+
+   answer: d — All of the above
+   explanation: Dijkstra, Kruskal and Prim each make the best local choice at every step, so all are greedy algorithms.
+
+13. **Huffman Coding is an example of which technique?** *[nipu bhai mcq 176]*  
+   (a) Dynamic Programming  
+   (b) Backtracking  
+   (c) Greedy Algorithm  
+   (d) Divide and Conquer
+
+   answer: c — Greedy Algorithm
+   explanation: Huffman coding repeatedly merges the two least frequent nodes, a greedy choice.
+
+14. **Which problem CANNOT be solved using Greedy Algorithm always?** *[nipu bhai mcq 176]*  
+   (a) Minimum Spanning Tree (MST)  
+   (b) Fractional Knapsack Problem  
+   (c) 0/1 Knapsack Problem  
+   (d) Job Sequencing Problem
+
+   answer: c — 0/1 Knapsack Problem
+   explanation: Greedy by value/weight ratio can fail for 0/1 knapsack because items cannot be split; it needs dynamic programming.
+
+15. **In Job Sequencing with Deadlines (Greedy), the main goal is to:** *[nipu bhai mcq 176]*  
+   (a) Minimize the completion time  
+   (b) Maximize profit  
+   (c) Minimize number of jobs  
+   (d) Minimize job deadlines
+
+   answer: b — Maximize profit
+   explanation: Each job gives a profit if finished before its deadline; the greedy method picks jobs to maximise the total profit.
+
+16. **Which property is necessary for Greedy Algorithms to work correctly?** *[nipu bhai mcq 176]*  
+   (a) Overlapping Subproblems  
+   (b) Optimal Substructure + Greedy Choice Property  
+   (c) Backtracking Property  
+   (d) Divide and Conquer Property
+
+   answer: b — Optimal Substructure + Greedy Choice Property
+   explanation: Greedy works when a locally best choice can lead to a global optimum (greedy-choice property) and the optimum contains optimal sub-solutions (optimal substructure).
+
+17. **The Fractional Knapsack Problem using Greedy method has time complexity:** *[nipu bhai mcq 176]*  
+   (a) O(n log n)  
+   (b) O(n$^2$)  
+   (c) O(nW)  
+   (d) O(2$^n$)
+
+   answer: a — O(n log n)
+   explanation: Sorting items by value/weight ratio takes O(n log n), and filling the knapsack then takes O(n).
+
+18. **Which type of algorithm is Huffman Coding?** *[nipu bhai mcq 177]*  
+   (a) Greedy  
+   (b) Backtracking  
+   (c) Divide and Conquer  
+   (d) Dynamic Programming
+
+   answer: a — Greedy
+   explanation: Huffman coding always merges the two lowest-frequency nodes first, which is a greedy choice.
+
+19. **Which of the following algorithms is the best approach for solving Huffman codes?** *[nipu bhai mcq 179]*  
+   (a) exhaustive search  
+   (b) greedy algorithm  
+   (c) brute force algorithm  
+   (d) divide and conquer algorithm
+
+   answer: b — greedy algorithm
+   explanation: Huffman coding is built with a greedy algorithm that merges the two least frequent nodes at each step.
+
+20. **Activities (start, finish): (1,4), (3,5), (0,6), (5,7), (3,9), (5,9), (8,11), (6,10), (8,12), (2,14), (12,16). The maximum number of mutually compatible activities is** *[nipu bhai mcq clouditorg exam]*  
+   (a) 3  
+   (b) 5  
+   (c) 4  
+   (d) 6
+
+   answer: c — 4
+   explanation: Greedy by earliest finish picks (1,4), (5,7), (8,11), (12,16).
+
+21. **Huffman coding is applied to frequencies a:5, b:9, c:12, d:13, e:16, f:45. The total weighted code length (sum of frequency x code length) is** *[nipu bhai mcq clouditorg exam]*  
+   (a) 232  
+   (b) 210  
+   (c) 245  
+   (d) 224
+
+   answer: d — 224
+   explanation: Lengths: f=1, c=d=e=3, a=b=4, giving 45 + 36 + 39 + 48 + 20 + 36 = 224.
+
+22. **Fractional knapsack: items (value, weight) = (60,10), (100,20), (120,30) and capacity 50. The maximum value is** *[nipu bhai mcq clouditorg exam]*  
+   (a) 200  
+   (b) 240  
+   (c) 220  
+   (d) 280
+
+   answer: b — 240
+   explanation: Take items 1 and 2 fully and 2/3 of item 3: 60 + 100 + 80 = 240.
+
+23. **0/1 knapsack with the same items (60,10), (100,20), (120,30) and capacity 50 has maximum value** *[nipu bhai mcq clouditorg exam]*  
+   (a) 220  
+   (b) 160  
+   (c) 180  
+   (d) 240
+
+   answer: a — 220
+   explanation: The best subset is items 2 and 3: 100 + 120 = 220.
+
+24. **Coins of {1, 3, 4} are available. The minimum number of coins needed to make 6 is** *[nipu bhai mcq clouditorg exam]*  
+   (a) 1  
+   (b) 2  
+   (c) 4  
+   (d) 3
+
+   answer: b — 2
+   explanation: 3 + 3 = 6 uses only two coins, whereas the greedy choice (4+1+1) needs three.
+
+25. **The length of the longest common subsequence of ABCBDAB and BDCABA is** *[nipu bhai mcq clouditorg exam]*  
+   (a) 6  
+   (b) 3  
+   (c) 5  
+   (d) 4
+
+   answer: d — 4
+   explanation: One LCS is BCBA (length 4).
+
+26. **The minimum edit distance between "sunday" and "saturday" is** *[nipu bhai mcq clouditorg exam]*  
+   (a) 4  
+   (b) 3  
+   (c) 2  
+   (d) 5
+
+   answer: b — 3
+   explanation: Insert 'a' and 't', and replace 'n' with 'r'.
+
+27. **The length of the longest increasing subsequence of 10, 9, 2, 5, 3, 7, 101, 18 is** *[nipu bhai mcq clouditorg exam]*  
+   (a) 3  
+   (b) 5  
+   (c) 6  
+   (d) 4
+
+   answer: d — 4
+   explanation: For example 2, 3, 7, 18 (or 2, 5, 7, 101).
+
+28. **Matrices A (10x20), B (20x30), C (30x40) are multiplied. The minimum number of scalar multiplications is** *[nipu bhai mcq clouditorg exam]*  
+   (a) 24000  
+   (b) 18000  
+   (c) 20000  
+   (d) 32000
+
+   answer: b — 18000
+   explanation: (AB)C costs 6000 + 12000 = 18000; A(BC) costs 24000 + 8000 = 32000.
+
+29. **A problem has both optimal substructure and overlapping sub-problems. Which technique is most appropriate?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Divide and conquer  
+   (b) Brute force  
+   (c) Randomised algorithm  
+   (d) Dynamic programming
+
+   answer: d — Dynamic programming
+   explanation: Overlapping sub-problems let DP store and reuse results; optimal substructure lets them be combined.
+
+30. **You have coins of denominations 1, 3 and 4. A greedy algorithm always picks the largest coin that is not greater than the remaining sum. For which sum does the greedy algorithm give an optimal answer?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 10  
+   (b) 6  
+   (c) 14  
+   (d) 100
+
+   answer: d — 100
+   explanation: 100 = 25 coins of 4, which is optimal. For 6, greedy uses 4+1+1 (3 coins) but 3+3 needs 2. For 10, greedy uses 4+4+1+1 (4 coins) but 4+3+3 needs 3. For 14, greedy uses 4+4+4+1+1 (5 coins) but 4+4+3+3 needs 4.
+
+31. **Dijkstra's algorithm is a prime example of** *[nipu bhai mcq clouditorg exam]*  
+   (a) Dynamic programming  
+   (b) Backtracking  
+   (c) Branch and bound  
+   (d) Greedy algorithm
+
+   answer: d — Greedy algorithm
+   explanation: At each step Dijkstra's algorithm picks the unvisited vertex with the smallest known distance and never reconsiders that choice. Making the locally best choice at each stage is the greedy approach.
+
+32. **What is the time complexity of Huffman Coding?** *[nipu bhai mcq clouditorg exam]*  
+   (a) O(N)  
+   (b) O(NlogN)  
+   (c) O(N(logN)^2)  
+   (d) O(N^2)
+
+   answer: b — O(NlogN)
+   explanation: Huffman coding uses a priority queue, leading to a complexity of O(N log N).
+
+33. **Which algorithmic approach does the Floyd-Warshall algorithm use to find the all-pairs shortest path?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Greedy Method  
+   (b) Divide and Conquer  
+   (c) Dynamic Programming  
+   (d) Backtracking
+
+   answer: c — Dynamic Programming
+   explanation: The Floyd-Warshall algorithm breaks the problem down into smaller subproblems and stores their results (tabulation), which is the core principle of Dynamic Programming.
+
+34. **Which technique stores solutions of overlapping subproblems?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Greedy  
+   (b) Backtracking  
+   (c) Dynamic Programming  
+   (d) Divide and Conquer
+
+   answer: c — Dynamic Programming
+   explanation: Dynamic Programming uses memoization/tabulation.
+
+35. **What is the main idea of Dynamic Programming?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Divide problem into unrelated subproblems  
+   (b) Solve problems using recursion only  
+   (c) Solve overlapping subproblems and store results  
+   (d) Use greedy choice at every step
+
+   answer: c — Solve overlapping subproblems and store results
+   explanation: DP stores solved overlapping subproblems to avoid recomputation.
+
+36. **Which problem is typically solved using Dynamic Programming?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Binary Search  
+   (b) Merge Sort  
+   (c) Fibonacci Series  
+   (d) Linear Search
+
+   answer: c — Fibonacci Series
+   explanation: Fibonacci has overlapping subproblems, making DP effective.
+
+## Algorithm Design Paradigms (37)
+
+### Algorithm Design Paradigms (26)
+
+#### Previous Year Questions (5)
+
+1. **Which of the following belongs to the algorithm paradigm?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 26 (ET: BIBM)]*  
+   (a) Minimum & Maximum problem  
+   (b) Knapsack problem  
+   (c) Selection problem  
+   (d) Merge sort
+
+   answer: d — Merge sort  
+   explanation: Algorithm paradigm হলো problem solve করার একটি সাধারণ কৌশল বা পদ্ধতি (যেমন Divide and Conquer, Greedy, Dynamic Programming)। Merge sort হলো Divide and Conquer paradigm-এর একটি concrete algorithm implementation। Option (a) Minimum & Maximum finding একটি problem, (b) Knapsack problem একটি optimization problem, (c) Selection problem-ও একটি problem — এরা সবাই problem, paradigm বা algorithm নয়। Algorithm paradigm-এর উদাহরণ: Divide and Conquer (Merge sort, Quick sort, Binary search), Greedy (Dijkstra, Kruskal, Huffman), Dynamic Programming (Floyd-Warshall, Fibonacci)।
+
+2. **Quick sort algorithm is an example of –** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
+   (ক) Greedy approach  
+   (খ) Improved binary search  
+   (গ) Dynamic programming  
+   (ঘ) Divide and conquer
+
+   answer: ঘ — Divide and conquer  
+   explanation: Quick sort হলো Divide and Conquer paradigm-এর একটি উদাহরণ — (১) Divide: একটি pivot বেছে array-কে দুই ভাগে partition করা (pivot-এর বাম দিকে ছোট, ডান দিকে বড়), (২) Conquer: দুই অর্ধেককে recursively sort করা, (৩) Combine: কোনো extra step নেই। Greedy approach-এ প্রতিটি step-এ locally optimal choice নেওয়া হয় (যেমন Huffman, Dijkstra) — Quick sort locally optimal choice নেয় না। Dynamic Programming-এ overlapping subproblems এবং memoization থাকে — Quick sort-এ নেই। Divide and Conquer-এ subproblems independent (overlapping নয়)।
+
+3. **Travelling Salesperson Problem is an example of-** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 45 (ET: N/A)]*  
+   (ক) Polynomial time  
+   (খ) NP Complete  
+   (গ) NP  
+   (ঘ) NP-Hard
+
+   answer: ঘ — NP-Hard  
+   explanation: Travelling Salesman Problem (TSP)-এর optimization version (সবচেয়ে ছোট tour খোঁজা) হলো NP-Hard। NP-Hard মানে এটি কমপক্ষে NP-Complete-এর মতো কঠিন কিন্তু নিজে NP-তে নাও থাকতে পারে। TSP-এর decision version ("cost ≤ k-এর কোনো tour আছে কি?") হলো NP-Complete (NP-Hard ও NP উভয়)। সহজ ব্যাখ্যা: TSP-র জন্য কোনো polynomial time algorithm জানা নেই, n বাড়লে complexity exponentially বাড়ে। Polynomial time = P class (সহজ সমাধানযোগ্য), NP = polynomial time-এ verify করা যায়, NP-Complete = NP-তে আছে ও NP-Hard, NP-Hard = সব NP problems এতে reduce করা যায়।
+
+4. **Which of the following algorithms can not be designed without recursion?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 46 (ET: N/A)]*  
+   (ক) Fibonacci series  
+   (খ) Tower of Hanoi  
+   (গ) None of (ক) and (খ)  
+   (ঘ) Both (ক) and (খ)
+
+   answer: গ — None of (ক) and (খ)  
+   explanation: যেকোনো recursive algorithm-কে iterative equivalently implement করা যায় — হয় explicit loop দিয়ে অথবা explicit stack data structure দিয়ে (কারণ recursion নিজেই call stack ব্যবহার করে)। Fibonacci series একটি simple loop দিয়ে: F(0)=0, F(1)=1, F(n)=F(n-1)+F(n-2) — prev ও curr variable রেখে iterate করলেই হয়। Tower of Hanoi-ও iterative করা যায় explicit stack দিয়ে (bit manipulation trick দিয়েও)। তাই "recursion ছাড়া করা যাবে না" এমন কোনো algorithm নেই — সব recursive algorithm-ই iterative equivalent আছে।
+
+5. **Divide and Conquer method is used in-** *[DESCO Assistant Engineer (CSE) 2016 compact it 256 (ET: N/A)]*  
+   a. Merge sort  
+   b. Bubble sort  
+   c. Quick sort  
+   d. Both a & c
+
+   answer: d — Both a & c  
+   explanation: Merge sort এবং Quick sort উভয়ই Divide and Conquer paradigm ব্যবহার করে: Merge sort array-কে মাঝামাঝি দুই ভাগে divide করে, recursively sort করে, তারপর merge করে; Quick sort pivot দিয়ে partition করে (divide), recursively দুই অংশ sort করে। Bubble sort Divide and Conquer নয় — এটি iterative algorithm যা পাশাপাশি elements compare ও swap করে, কোনো divide step নেই। Divide and Conquer algorithms: Merge sort, Quick sort, Binary search, Strassen's matrix multiplication, Karatsuba multiplication।
+
+#### Practice Questions (21)
+
+1. **An algorithm in which we divide the problem into subproblems and then we combine the subsolutions to form a solution to is known as ____________** *[nipu bhai mcq 142]*  
+   (a) Brute Force  
+   (b) Divide and Conquer  
+   (c) Greedy Algorithm  
+   (d) None of the mentioned
+
+   answer: b — Divide and Conquer
+   explanation: Divide and conquer splits a problem into sub-problems, solves them and combines the sub-solutions.
+
+2. **An algorithm which tries all the possibilities until a satisfactory result is found and is generally time consuming ________** *[nipu bhai mcq 143]*  
+   (a) Brute Force  
+   (b) Divide and Conquer  
+   (c) Dynamic programming algorithms  
+   (d) None of the mentioned
+
+   answer: a — Brute Force
+   explanation: Brute force tries every possibility until it finds a solution, which is usually slow.
+
+3. **For a recursive algorithm ________** *[nipu bhai mcq 143]*  
+   (a) a base case is necessary and is solved without recursion.  
+   (b) a base case is not necessary  
+   (c) doesnot solve a base case directly  
+   (d) none of the mentioned
+
+   answer: a — a base case is necessary and is solved without recursion.
+   explanation: Recursion must stop somewhere, so a base case that is solved directly (without recursion) is necessary.
+
+4. **Match the following with respect to algorithm paradigms:** *[nipu bhai mcq 143]*  
+   List-I
+
+   A. Merge sort
+
+   B. Huffman coding
+
+   C. Optimal polygon triangulation
+
+   D. Subset sum problem
+
+   List-II
+
+   1. Dynamic programming
+
+   2. Greedy approach
+
+   3. Divide and conquer
+
+   4. Backtracking
+
+   Codes:
+
+   | | A | B | C | D |
+   |---|---|---|---|---|
+   | a) | 3 | 1 | 2 | 4 |
+   | b) | 2 | 1 | 4 | 3 |
+   | c) | 2 | 1 | 3 | 4 |
+   | d) | 3 | 2 | 1 | 4 |
+
+   answer: d
+   explanation: Merge sort is divide and conquer (3), Huffman coding is greedy (2), optimal polygon triangulation is dynamic programming (1) and subset sum uses backtracking (4).
+
+5. **Merge sort uses** *[nipu bhai mcq 157]*  
+   (a) Divide and conquer strategy  
+   (b) Backtracking approach  
+   (c) Heuristic search  
+   (d) Greedy approach
+
+   answer: a — Divide and conquer strategy
+   explanation: Merge sort divides the array into halves, sorts each half and merges them — divide and conquer.
+
+6. **What is the main idea behind the Divide and Conquer approach?** *[nipu bhai mcq 159]*  
+   (a) Iteratively solving a problem.  
+   (b) Dividing a problem into smaller subproblems, solving them independently, and combining the solutions.  
+   (c) Using a greedy approach to find the optimal solution.  
+   (d) Sorting elements in ascending order.
+
+   answer: b — Dividing a problem into smaller subproblems, solving them independently, and combining the solutions.
+   explanation: Divide and conquer breaks a problem into smaller sub-problems, solves each one, and combines their answers.
+
+7. **Which problem is NOT typically solved using Divide and Conquer?** *[nipu bhai mcq 160]*  
+   (a) Quick Sort  
+   (b) Linear Search  
+   (c) Merge Sort  
+   (d) Binary Search
+
+   answer: b — Linear Search
+   explanation: Linear search simply checks the elements one by one; it does not divide the problem.
+
+8. **Divide and Conquer algorithms generally have which time complexity?** *[nipu bhai mcq 160]*  
+   (a) O(n²)  
+   (b) O(log n)  
+   (c) O(n log n)  
+   (d) O(n!)
+
+   answer: c — O(n log n)
+   explanation: Typical divide and conquer algorithms such as merge sort split into halves and do linear work per level, giving O(n log n).
+
+9. **What is a common disadvantage of Divide and Conquer algorithms?** *[nipu bhai mcq 160]*  
+   (a) Simple implementation  
+   (b) High memory usage for recursion  
+   (c) Always unstable  
+   (d) Cannot sort arrays
+
+   answer: b — High memory usage for recursion
+   explanation: Recursive calls use stack space and sometimes extra arrays, so memory use can be high.
+
+10. **Algorithm design technique used in quick sort algorithm is** *[nipu bhai mcq 169]*  
+   (a) Dynamic programming  
+   (b) Backtracking  
+   (c) Divide and conquer  
+   (d) Greedy method
+
+   answer: c — Divide and conquer
+   explanation: Quick sort divides the array around a pivot and solves the parts recursively — divide and conquer.
+
+11. **Match List-I with List-II and select the correct answer using the codes given below the lists:** *[nipu bhai mcq 171]*  
+   List-I
+
+   A. All pairs shortest path
+
+   B. Quick sort
+
+   C. Minimum weight spanning tree
+
+   D. Connected Components
+
+   List-II
+
+   1. Greedy
+
+   2. Depth-first search
+
+   3. Dynamic programming
+
+   4. Divide and conquer
+
+   Codes:
+
+   | | A | B | C | D |
+   |---|---|---|---|---|
+   | (a) | 2 | 4 | 1 | 3 |
+   | (b) | 3 | 4 | 1 | 2 |
+   | (c) | 3 | 4 | 2 | 1 |
+   | (d) | 4 | 1 | 2 | 3 |
+
+   answer: b
+   explanation: All pairs shortest path uses dynamic programming (3), quick sort is divide and conquer (4), MST uses greedy (1), and connected components use DFS (2).
+
+12. **Which of the following is NOT based on Divide and Conquer?** *[nipu bhai mcq 175]*  
+   (a) Binary Search  
+   (b) Strassen's Matrix Multiplication  
+   (c) Euclidean Algorithm for GCD  
+   (d) Dijkstra's Algorithm
+
+   answer: d — Dijkstra's Algorithm
+   explanation: Dijkstra's algorithm is a greedy algorithm; binary search, Strassen's method and (in its recursive form) Euclid's GCD reduce the problem into smaller parts.
+
+13. **Strassen's Matrix Multiplication algorithm improves over classical matrix multiplication by:** *[nipu bhai mcq 175]*  
+   (a) Using Greedy strategy  
+   (b) Reducing number of recursive multiplications  
+   (c) Avoiding recursion  
+   (d) Using hashing
+
+   answer: b — Reducing number of recursive multiplications
+   explanation: Strassen's method multiplies 2×2 blocks with 7 recursive multiplications instead of 8, giving O(n^2.81) instead of O(n³).
+
+14. **Which property makes a problem suitable for Divide and Conquer?** *[nipu bhai mcq 176]*  
+   (a) Overlapping subproblems  
+   (b) Subproblems can be solved independently  
+   (c) Uses heuristic  
+   (d) Always optimal solution
+
+   answer: b — Subproblems can be solved independently
+   explanation: Divide and conquer works when the sub-problems do not overlap and can be solved independently; overlapping sub-problems call for dynamic programming.
+
+15. **Branch and Bound is mainly used for solving:** *[nipu bhai mcq 178]*  
+   (a) Sorting problems  
+   (b) Optimization problems  
+   (c) String matching problems  
+   (d) Graph traversal problems
+
+   answer: b — Optimization problems
+   explanation: Branch and bound searches for the best (minimum or maximum) solution and cuts off branches whose bound cannot beat the best found so far.
+
+16. **Which of the following is typically solved using Branch and Bound?** *[nipu bhai mcq 178]*  
+   (a) TSP (Travelling Salesman Problem)  
+   (b) Minimum Spanning Tree  
+   (c) Fibonacci Series  
+   (d) DFS Traversal
+
+   answer: a — TSP (Travelling Salesman Problem)
+   explanation: TSP is an optimisation problem with a huge search space, which branch and bound prunes using cost bounds.
+
+17. **What is the objective of tower of hanoi puzzle?** *[nipu bhai mcq 179]*  
+   (a) To move all disks to some other rod by following rules  
+   (b) To divide the disks equally among the three rods by following rules  
+   (c) To move all disks to some other rod in random order  
+   (d) To divide the disks equally among three rods in random order
+
+   answer: a — To move all disks to some other rod by following rules
+   explanation: The goal is to move the whole stack of disks to another rod, moving one disk at a time and never putting a larger disk on a smaller one.
+
+18. **Which Divide and Conquer algorithm is used to multiply large numbers faster than O(n$^2$)?** *[nipu bhai mcq 179]*  
+   (a) Rabin-Karp  
+   (b) Karatsuba Algorithm  
+   (c) Bellman-Ford  
+   (d) Prim's Algorithm
+
+   answer: b — Karatsuba Algorithm
+   explanation: Karatsuba's algorithm multiplies two n-digit numbers with 3 half-size multiplications instead of 4, giving about O(n^1.585).
+
+19. **Which algorithm uses divide and conquer?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Bubble sort  
+   (b) Selection sort  
+   (c) Merge sort  
+   (d) Linear search
+
+   answer: c — Merge sort
+   explanation: Merge sort splits the list, sorts the parts and merges.
+
+20. **The number of distinct solutions of the 6-Queens problem is** *[nipu bhai mcq clouditorg exam]*  
+   (a) 10  
+   (b) 2  
+   (c) 4  
+   (d) 92
+
+   answer: c — 4
+   explanation: The numbers of solutions for n = 4, 5, 6, 8 are 2, 10, 4, 92.
+
+21. **Match algorithms with techniques: Prim, Floyd-Warshall, Mergesort, Hamiltonian circuit** *[nipu bhai mcq clouditorg exam]*  
+   (a) P-ii, Q-iii, R-iv, S-i  
+   (b) P-iii, Q-ii, R-i, S-iv  
+   (c) P-i, Q-ii, R-iii, S-iv  
+   (d) P-iii, Q-iv, R-i, S-ii
+
+   answer: a — P-ii, Q-iii, R-iv, S-i
+   explanation: Prim is Greedy, Floyd-Warshall is Dynamic Programming, Mergesort is Divide and Conquer, Hamiltonian is Backtracking.
+
+### Algorithm Fundamentals & Definition (11)
+
+#### Previous Year Questions (4)
+
+1. **The step-by-step instruction that solve a problem is called:** *[BREB Assistant Junior Engineer (IT) 2019 compact it 217 (ET: N/A)]*  
+   A) an algorithm  
+   B) a list  
+   C) a plan  
+   D) a sequential structure
+
+   answer: A — an algorithm  
+   explanation: Algorithm হলো একটি finite (সীমিত), well-defined (সুনির্দিষ্ট) step-by-step instruction-এর sequence যা একটি নির্দিষ্ট problem সমাধান করে বা computation সম্পন্ন করে। Algorithm-এর পাঁচটি মূল বৈশিষ্ট্য: (১) Input — কিছু input নেয়, (২) Output — অন্তত একটি output দেয়, (৩) Definiteness — প্রতিটি step স্পষ্টভাবে সংজ্ঞায়িত, (৪) Finiteness — সীমিত সংখ্যক step-এ শেষ হয়, (৫) Effectiveness — প্রতিটি step practical ও executable। "A list" শুধু তথ্যের সংকলন, "a plan" সুনির্দিষ্ট steps ছাড়া, "sequential structure" programming construct।
+
+2. **The step by step instruction that solved a problem are called ________.** *[Combined Bank Maintenance Engineer 2018 compact it 228 (ET: N/A)]*  
+   A) An algorithm  
+   B) A list  
+   C) A plan  
+   D) None of the above
+
+   answer: A — An algorithm  
+   explanation: Problem সমাধানের জন্য সুনির্দিষ্ট ধাপে ধাপে নির্দেশনার সমষ্টিকে Algorithm বলা হয়। Computer science-এ algorithm-কে বিভিন্নভাবে express করা যায়: Pseudocode (informal programming language), Flowchart (graphical representation), বা actual programming language-এ। বিখ্যাত algorithms: Euclidean GCD algorithm (খ্রিস্টপূর্ব ৩০০ — ইতিহাসের প্রথম algorithm-গুলোর একটি), Bubble sort, Dijkstra's shortest path। "Algorithm" নামটি এসেছে পারস্য গণিতবিদ Al-Khwarizmi-এর নাম থেকে।
+
+3. **The step by step instructions that solve a problem are called?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 247 (ET: N/A)]*  
+   A) An algorithm  
+   B) A list  
+   C) A plan  
+   D) None of them
+
+   answer: A — An algorithm  
+   explanation: Algorithm হলো একটি finite sequence of well-defined, computer-implementable instructions যা একটি নির্দিষ্ট computation বা problem সমাধান করে। একটি ভালো algorithm হতে হলে: correct (সঠিক output দেয়), efficient (time ও space কম লাগে), ও clear (সুবোধ্য)। Algorithm analysis করতে Big-O notation ব্যবহার করা হয় যা worst case complexity express করে। Programming এর মূল ভিত্তি হলো algorithm — যেকোনো program লেখার আগে algorithm design করা হয়।
+
+4. **What is the name given to the sequence of steps which a computer follows?** *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 262 (ET: N/A)]*  
+   a. Instructions  
+   b. Algorithms  
+   c. Flowcharts  
+   d. Debugging
+
+   answer: b — Algorithms  
+   explanation: Computer যে sequence of steps follow করে problem সমাধান করে তাকে Algorithm বলে। Instructions হলো individual একটি নির্দেশনা, algorithm হলো সেই instructions-এর ordered sequence। Flowchart হলো algorithm-কে graphically diagram আকারে represent করার পদ্ধতি (diamond = decision, rectangle = process, oval = start/end) — এটি algorithm-এর visual representation, algorithm নিজে নয়। Debugging হলো program-এর error খোঁজা ও ঠিক করার প্রক্রিয়া। Algorithm = "what to do and in what order"।
+
+#### Practice Questions (7)
+
+1. **The word ____________comes from the name of a Persian mathematician Abu Ja'far Mohammed ibn-i Musa al Khowarizmi.** *[nipu bhai mcq 142]*  
+   (a) Flowchart  
+   (b) Flow  
+   (c) Algorithm  
+   (d) Syntax
+
+   answer: c — Algorithm
+   explanation: The word "algorithm" comes from the name of the Persian mathematician al-Khwarizmi.
+
+2. **An Algorithm is ____________** *[nipu bhai mcq 142]*  
+   (a) A procedure for solving a problem  
+   (b) A problem  
+   (c) A real life mathematical problem  
+   (d) None of the mentioned
+
+   answer: a — A procedure for solving a problem
+   explanation: An algorithm is a finite, step-by-step procedure for solving a problem.
+
+3. **Which category does the Euclidean Algorithm for GCD fall under?** *[nipu bhai mcq 177]*  
+   (a) Graph Algorithm  
+   (b) Mathematical Algorithm  
+   (c) Greedy Algorithm  
+   (d) Divide and Conquer
+
+   answer: b — Mathematical Algorithm
+   explanation: Euclid's algorithm finds the GCD with the rule gcd(a, b) = gcd(b, a mod b), a number-theory (mathematical) algorithm.
+
+4. **Which of the following is a characteristic of an efficient algorithm?** *[nipu bhai mcq 178]*  
+   (a) Uses minimal CPU time  
+   (b) Uses minimal memory  
+   (c) Is easy to implement  
+   (d) All of the above
+
+   answer: d — All of the above
+   explanation: An efficient algorithm uses little time and memory and should also be practical to implement.
+
+5. **What is the primary purpose of pseudo code?** *[nipu bhai mcq 178]*  
+   (a) To document algorithms in natural language  
+   (b) To compile and execute algorithms  
+   (c) To debug code  
+   (d) To optimize algorithms
+
+   answer: a — To document algorithms in natural language
+   explanation: Pseudo code describes an algorithm's steps in plain, language-like form so people can read it; it is not compiled or run.
+
+6. **Euclid's algorithm is used for finding ______** *[nipu bhai mcq 179]*  
+   (a) GCD of two numbers  
+   (b) GCD of more than three numbers  
+   (c) LCM of two numbers  
+   (d) LCM of more than two numbers
+
+   answer: a — GCD of two numbers
+   explanation: Euclid's algorithm computes the greatest common divisor of two numbers by repeated division (gcd(a, b) = gcd(b, a mod b)).
+
+7. **Which of the following counts the number of integers between 1 and N, which are relatively prime to N?** *[nipu bhai mcq 179]*  
+   (a) Euler's totient function  
+   (b) Catalan numbers  
+   (c) Factorial of a number  
+   (d) Fibonacci series
+
+   answer: a — Euler's totient function
+   explanation: Euler's totient function φ(N) counts the integers from 1 to N that are coprime to N.
+
+## Searching Algorithms (34)
 
 ### Previous Year Questions (21)
 
@@ -1973,7 +2794,7 @@
     answer: b — Binary search  
     explanation: Sorted array-এ সবচেয়ে দ্রুত search algorithm হলো Binary search — O(log n) complexity। Sorted থাকলে Binary search তার sorted structure exploit করে প্রতিটি comparison-এ অর্ধেক data বাদ দিতে পারে, যা Linear search O(n)-এর চেয়ে অনেক দ্রুত। "Quick search" এবং "Selection search" সুনির্দিষ্ট standard searching algorithm নয়। Hashing O(1) দেয় কিন্তু সেটি এই অপশনে নেই। মনে রাখুন: "Sorted array + search = Binary search সবচেয়ে দ্রুত"।
 
-### Practice Questions (8)
+### Practice Questions (13)
 
 1. **Where is linear searching used?** *[nipu bhai mcq 150]*  
    (a) Used all the time  
@@ -2047,246 +2868,52 @@
    answer: b — O(n)
    explanation: On average linear search checks about n/2 elements, which is O(n).
 
-## Dynamic Programming & Greedy (26)
-
-### Previous Year Questions (7)
-
-1. **Which one of the following algorithm design techniques is used in finding all pairs of shortest distances in a graph?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 28 (ET: BIBM)], [nipu bhai mcq 164]*  
-   (a) Dynamic programming  
-   (b) Backtracking  
-   (c) Greedy  
-   (d) Divide and Conquer
-
-   answer: a — Dynamic programming  
-   explanation: All-pairs shortest path বের করার জন্য Floyd-Warshall Algorithm ব্যবহার হয় যা Dynamic Programming-এর উপর ভিত্তি করে কাজ করে — এটি intermediate vertex k = 0 থেকে n-1 পর্যন্ত বিবেচনা করে dist[i][j] ক্রমাগত আপডেট করে: dist[i][j] = min(dist[i][j], dist[i][k]+dist[k][j])। প্রতিটি subproblem (i,j,k)-র সমাধান পূর্ববর্তী ছোট subproblem-এর ফলাফলের উপর নির্ভর করে — এটি DP-র hallmark। Greedy — Dijkstra (single source), Kruskal/Prim (MST); Divide and Conquer — Merge sort; Backtracking — N-Queens।
-
-2. **Which of the following is an example of dynamic programming approach?** *[NPCBL Executive Trainee (Software) 2023 compact it 39 (ET: N/A)]*  
-   a) Fibonacci Series  
-   b) Tower of Hanoi  
-   c) Dijkstra Shortest Path  
-   d) None of the above
-
-   answer: a — Fibonacci Series  
-   explanation: Dynamic Programming (DP) দুটি মূল property-র উপর নির্ভর করে: (১) Overlapping Subproblems — একই subproblem বারবার solve করতে হয়, (২) Optimal Substructure — সমস্যার optimal solution ছোট subproblem-গুলোর optimal solution থেকে তৈরি। Fibonacci Series-এ F(n) = F(n-1) + F(n-2) — F(3) calculate করতে F(2) লাগে, F(4) calculate করতেও F(2) লাগে — এটি overlapping subproblem। DP-তে এই পুনরাবৃত্তি এড়াতে memoization (top-down) বা tabulation (bottom-up) ব্যবহার হয়। Tower of Hanoi recursion, Dijkstra greedy — উভয়ই DP নয়।
-
-3. **Which algorithm used in memoization?** *[BREB Assistant Programmer 2023 compact it 31 (ET: N/A)]*  
-   (a) Dynamic Programming  
-   (b) Backtraking  
-   (c) Static Programming  
-   (d) Xtreme Programming
-
-   answer: a — Dynamic Programming  
-   explanation: Memoization হলো Dynamic Programming-এর top-down approach — যখন কোনো subproblem প্রথমবার solve করা হয়, তার result একটি cache (সাধারণত hash map বা array) -এ সংরক্ষণ করা হয়; পরবর্তীবার একই subproblem আসলে cache থেকে সরাসরি result নেওয়া হয়, পুনরায় compute করতে হয় না। এতে exponential recursive complexity polynomial-এ নামিয়ে আনা যায়। উদাহরণ: Fibonacci-র naive recursion O(2^n), memoization দিয়ে O(n)। Backtracking ভুল পথে গেলে ফিরে আসে, DP overlapping subproblems store করে।
-
-4. **Which of the following is an example of dynamic programming approach?** *[NPCBL 2023 nipu bhai mcq 143]*  
-   (a) Fibonacci series  
-   (b) Tower of Hanoi  
-   (c) Dijkstra sortest path  
-   (d) None of this
-
-   answer: a — Fibonacci series
-
-5. **Which of the following technique uses memoization?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 127 (ET: N/A)]*  
-   a) Greedy algorithms  
-   b) Dynamic Programming  
-   c) Divide and Conquer approach  
-   d) None of them
-
-   answer: b — Dynamic Programming  
-   explanation: Dynamic Programming-এ memoization ব্যবহার করা হয় overlapping subproblems-এর পুনরাবৃত্তি এড়াতে — একবার compute করা result store করে পরে reuse করা হয়। DP-এর দুটি implementation: Top-down (Memoization) — recursive + cache, Bottom-up (Tabulation) — iterative + table fill। Greedy algorithm প্রতিটি step-এ locally optimal choice নেয়, কোনো backtrack বা store করে না। Divide and Conquer-এ subproblems independent (overlapping নয়) তাই memoization দরকার হয় না — Merge sort-এ একই subarray দুবার sort করা হয় না। "Memoization = DP" মনে রাখুন।
-
-6. **An algorithm which is use previous step for calculation-** *[Combined 3 Bank Assistant Programmer 2018 compact it 230 (ET: N/A)]*  
-   A) Brute force  
-   B) divide and conquer  
-   C) Dynamic programming  
-   D) All the above
-
-   answer: C — Dynamic programming  
-   explanation: Dynamic Programming-এর মূল বৈশিষ্ট্য হলো এটি পূর্ববর্তী step বা subproblem-এর result ব্যবহার করে বর্তমান step calculate করে — এটিকে "using previously computed results" বলা হয়। উদাহরণ: DP table-এ dp[n] = dp[n-1] + dp[n-2] (Fibonacci), বা shortest path table-এ dist[i][j] পূর্ববর্তী dist values থেকে update হয়। Brute force সব possibilities exhaustively চেষ্টা করে (previous result store করে না), Divide and Conquer independent subproblems solve করে (previous results reuse করে না)। DP = "previous computed values store করে পরে use করা"।
-
-7. **Dynamic programming approach is used to solve-** *[DESCO Assistant Engineer (CSE) 2016 compact it 256 (ET: N/A)]*  
-   a. Dijkstra Algorithm  
-   b. Kruskal's Algorithm  
-   c. Prim's Algorithm  
-   d. None of these
-
-   answer: d — None of these  
-   explanation: Dijkstra, Kruskal ও Prim — তিনটিই Greedy Algorithm-এর উদাহরণ, Dynamic Programming নয়। Dijkstra: প্রতিটি step-এ সবচেয়ে কম distance-এর unvisited vertex বেছে নেয় (greedy choice), Kruskal: সবচেয়ে কম weight-এর edge cycle না করলে নেয় (greedy), Prim: current tree-র সাথে সবচেয়ে কম weight-এর edge যোগ করে (greedy)। Dynamic Programming shortest path algorithm: Floyd-Warshall (all-pairs) এবং Bellman-Ford (negative edges handle করে)। মনে রাখুন: "Dijkstra/Kruskal/Prim = Greedy; Floyd-Warshall/Bellman-Ford = DP"।
-
-### Practice Questions (19)
-
-1. **An algorithm which uses the past results and uses them to find the new results is ____** *[nipu bhai mcq 143]*  
-   (a) Brute Force  
-   (b) Divide and Conquer  
-   (c) Dynamic programming algorithms  
-   (d) None of the mentioned
-
-   answer: c — Dynamic programming algorithms
-   explanation: Dynamic programming stores the results of sub-problems and reuses them to build new results.
-
-2. **6 files F1, F2, F3, F4, F5 and F6 have 100, 200, 50, 80, 120, 150 records respectively. In what order should they be stored so as to optimize access. Assume each file is accessed with the same frequency.** *[nipu bhai mcq 161]*  
-   (a) F3, F4, F1, F5, F6, F2  
-   (b) F2, F6, F5, F1, F4, F3  
-   (c) F1, F2, F3, F4, F5, F6  
-   (d) Ordering is immaterial as all files are accessed with the same frequency.
-
-   answer: a — F3, F4, F1, F5, F6, F2
-   explanation: To minimise the average access time on sequential storage, store the smallest files first: 50, 80, 100, 120, 150, 200.
-
-3. **Six files F1, F2, F3, F4, F5 and F6 have 100, 200, 50, 80, 120, 150 records respectively. In what order should they be stored so as to optimize access. Assume each file is accessed with the same frequency** *[nipu bhai mcq 170]*  
-   (a) F3, F4, F1, F5, F6, F2  
-   (b) F2, F6, F5, F1, F4, F3  
-   (c) F1, F2, F3, F4, F5, F6  
-   (d) Ordering is immaterial as all files are accessed with the same frequency.
-
-   answer: a — F3, F4, F1, F5, F6, F2
-   explanation: To minimise the average access time on sequential storage, store the smallest files first: 50, 80, 100, 120, 150, 200.
-
-4. **The Knapsack Problem can be solved using which technique(s)?** *[nipu bhai mcq 174]*  
-   (a) Dynamic Programming  
-   (b) Greedy Algorithm  
-   (c) Both a and b  
-   (d) Backtracking only
-
-   answer: c — Both a and b
-   explanation: The 0/1 knapsack is solved by dynamic programming and the fractional knapsack by the greedy method.
-
-5. **Which of the following problems is best solved using Dynamic Programming?** *[nipu bhai mcq 175]*  
-   (a) Binary Search  
-   (b) Fibonacci Sequence  
-   (c) Kruskal's MST  
-   (d) Depth First Search
-
-   answer: b — Fibonacci Sequence
-   explanation: Fibonacci has overlapping sub-problems (F(n−1) and F(n−2) share work), which DP solves in O(n).
-
-6. **Dynamic Programming is mainly used when the problem has:** *[nipu bhai mcq 175]*  
-   (a) Only Greedy choice property  
-   (b) Only Optimal substructure  
-   (c) Both Optimal substructure and Overlapping subproblems  
-   (d) None of the above
-
-   answer: c — Both Optimal substructure and Overlapping subproblems
-   explanation: DP needs optimal substructure (the best answer is built from best sub-answers) and overlapping sub-problems (the same sub-problems repeat).
-
-7. **Which of the following problems can be solved using Dynamic Programming?** *[nipu bhai mcq 175]*  
-   (a) Longest Common Subsequence  
-   (b) Matrix Chain Multiplication  
-   (c) 0/1 Knapsack  
-   (d) All of the above
-
-   answer: d — All of the above
-   explanation: LCS, matrix chain multiplication and 0/1 knapsack are all classic dynamic programming problems.
-
-8. **Time complexity of Dynamic Programming solution for Matrix Chain Multiplication is:** *[nipu bhai mcq 175]*  
-   (a) O(n$^2$)  
-   (b) O(n$^3$)  
+9. **Time complexity of binary search is** *[nipu bhai mcq clouditorg exam]*  
+   (a) O(n)  
+   (b) O(log n)  
    (c) O(n log n)  
-   (d) O(2$^n$)
+   (d) O(1)
 
-   answer: b — O(n$^3$)
-   explanation: The DP fills an n × n table, and each entry tries up to n split points, giving O(n³).
+   answer: b — O(log n)
+   explanation: The search range is halved each step.
 
-9. **Which of the following statements about DP is NOT true?** *[nipu bhai mcq 175]*  
-   (a) DP can be implemented using recursion + memoization  
-   (b) DP can be implemented using iterative tabulation  
-   (c) DP is always faster than Greedy algorithms  
-   (d) DP uses extra memory to save solutions to subproblems
+10. **What is the maximum number of comparisons binary search makes on a sorted array of 4096 elements?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 11  
+   (b) 4096  
+   (c) 12  
+   (d) 13
 
-   answer: c — DP is always faster than Greedy algorithms
-   explanation: DP is not always faster than greedy; greedy algorithms are usually faster when they work, while DP uses more time and memory.
+   answer: d — 13
+   explanation: floor(log₂ 4096) + 1 = 13.
 
-10. **Bellman-Ford Algorithm can be considered a DP algorithm because:** *[nipu bhai mcq 175]*  
-   (a) It uses Greedy choices  
-   (b) It solves subproblems and reuses solutions  
-   (c) It only works with DAGs  
-   (d) None of the above
+11. **The average successful search time taken by binary search on a sorted array of 14 items (balanced search tree, comparisons per level) is approximately** *[nipu bhai mcq clouditorg exam]*  
+   (a) 3.6  
+   (b) 3.0  
+   (c) 3.21  
+   (d) 3.4
 
-   answer: b — It solves subproblems and reuses solutions
-   explanation: Bellman-Ford builds the shortest paths using at most i edges from those using at most i − 1 edges, reusing earlier results.
+   answer: c — 3.21
+   explanation: The levels hold 1, 2, 4, 7 nodes: (1x1 + 2x2 + 4x3 + 7x4)/14 = 45/14 ≈ 3.21.
 
-11. **In Huffman coding, data in a tree always occur?** *[nipu bhai mcq 175]*  
-   (a) roots  
-   (b) leaves  
-   (c) left sub trees  
-   (d) right sub trees
+12. **Which is the average number of key comparisons done by sequential search in the successful case for n = 99 items?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 49  
+   (b) 99  
+   (c) 100  
+   (d) 50
 
-   answer: b — leaves
-   explanation: In a Huffman tree every symbol is stored at a leaf, so no code is a prefix of another.
+   answer: d — 50
+   explanation: The average is (n+1)/2 = (99+1)/2 = 50.
 
-12. **Which of the following algorithms is based on the Greedy method?** *[nipu bhai mcq 176]*  
-   (a) Dijkstra's Algorithm  
-   (b) Kruskal's Algorithm  
-   (c) Prim's Algorithm  
-   (d) All of the above
+13. **Which search works efficiently on sorted linked list?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Binary Search  
+   (b) Linear Search  
+   (c) Jump Search  
+   (d) Hash Search
 
-   answer: d — All of the above
-   explanation: Dijkstra, Kruskal and Prim each make the best local choice at every step, so all are greedy algorithms.
+   answer: b — Linear Search
+   explanation: Binary search is inefficient due to no random access; linear search is practical.
 
-13. **Huffman Coding is an example of which technique?** *[nipu bhai mcq 176]*  
-   (a) Dynamic Programming  
-   (b) Backtracking  
-   (c) Greedy Algorithm  
-   (d) Divide and Conquer
-
-   answer: c — Greedy Algorithm
-   explanation: Huffman coding repeatedly merges the two least frequent nodes, a greedy choice.
-
-14. **Which problem CANNOT be solved using Greedy Algorithm always?** *[nipu bhai mcq 176]*  
-   (a) Minimum Spanning Tree (MST)  
-   (b) Fractional Knapsack Problem  
-   (c) 0/1 Knapsack Problem  
-   (d) Job Sequencing Problem
-
-   answer: c — 0/1 Knapsack Problem
-   explanation: Greedy by value/weight ratio can fail for 0/1 knapsack because items cannot be split; it needs dynamic programming.
-
-15. **In Job Sequencing with Deadlines (Greedy), the main goal is to:** *[nipu bhai mcq 176]*  
-   (a) Minimize the completion time  
-   (b) Maximize profit  
-   (c) Minimize number of jobs  
-   (d) Minimize job deadlines
-
-   answer: b — Maximize profit
-   explanation: Each job gives a profit if finished before its deadline; the greedy method picks jobs to maximise the total profit.
-
-16. **Which property is necessary for Greedy Algorithms to work correctly?** *[nipu bhai mcq 176]*  
-   (a) Overlapping Subproblems  
-   (b) Optimal Substructure + Greedy Choice Property  
-   (c) Backtracking Property  
-   (d) Divide and Conquer Property
-
-   answer: b — Optimal Substructure + Greedy Choice Property
-   explanation: Greedy works when a locally best choice can lead to a global optimum (greedy-choice property) and the optimum contains optimal sub-solutions (optimal substructure).
-
-17. **The Fractional Knapsack Problem using Greedy method has time complexity:** *[nipu bhai mcq 176]*  
-   (a) O(n log n)  
-   (b) O(n$^2$)  
-   (c) O(nW)  
-   (d) O(2$^n$)
-
-   answer: a — O(n log n)
-   explanation: Sorting items by value/weight ratio takes O(n log n), and filling the knapsack then takes O(n).
-
-18. **Which type of algorithm is Huffman Coding?** *[nipu bhai mcq 177]*  
-   (a) Greedy  
-   (b) Backtracking  
-   (c) Divide and Conquer  
-   (d) Dynamic Programming
-
-   answer: a — Greedy
-   explanation: Huffman coding always merges the two lowest-frequency nodes first, which is a greedy choice.
-
-19. **Which of the following algorithms is the best approach for solving Huffman codes?** *[nipu bhai mcq 179]*  
-   (a) exhaustive search  
-   (b) greedy algorithm  
-   (c) brute force algorithm  
-   (d) divide and conquer algorithm
-
-   answer: b — greedy algorithm
-   explanation: Huffman coding is built with a greedy algorithm that merges the two least frequent nodes at each step.
-
-## NP-Completeness & Computability (4)
+## NP-Completeness & Computability (6)
 
 ### Previous Year Questions (1)
 
@@ -2298,7 +2925,7 @@
 
    answer: b — NP-Complete
 
-### Practice Questions (3)
+### Practice Questions (5)
 
 1. **A problem in NP is NP-complete if** *[nipu bhai mcq 164]*  
    (a) It can be reduced to the 3-SAT problem in polynomial time.  
@@ -2326,6 +2953,24 @@
 
    answer: c — If A NP-hard, then it is NP-complete
    explanation: NP-complete means in NP and NP-hard; since A is already in NP, being NP-hard makes it NP-complete.
+
+4. **Which of the following problems can be solved in polynomial time?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Deciding whether a graph is 2-colourable  
+   (b) Deciding whether a graph is 3-colourable  
+   (c) Hamiltonian cycle  
+   (d) 3-SAT
+
+   answer: a — Deciding whether a graph is 2-colourable
+   explanation: 2-colourability is bipartiteness, checkable with BFS in O(V + E); the others are NP-complete.
+
+5. **If problem A is polynomial-time reducible to problem B and B is in P, then** *[nipu bhai mcq clouditorg exam]*  
+   (a) A is NP-complete  
+   (b) A is in P  
+   (c) A is undecidable  
+   (d) B is NP-hard
+
+   answer: b — A is in P
+   explanation: Solve A by reducing it to B and calling B's polynomial algorithm.
 
 ## String Matching & Computational Geometry (4)
 

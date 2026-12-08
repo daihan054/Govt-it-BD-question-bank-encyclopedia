@@ -1,56 +1,56 @@
 <!-- TOC START -->
-**Table of Contents** — 9 subtopics · 239 questions
+**Table of Contents** — 9 subtopics · 310 questions
 
-- [Sorting Algorithms (58)](#sorting-algorithms-58)
-  - [Sorting Algorithms (57)](#sorting-algorithms-57)
+- [Sorting Algorithms (78)](#sorting-algorithms-78)
+  - [Sorting Algorithms (77)](#sorting-algorithms-77)
     - [Previous Year Questions (22)](#previous-year-questions-22)
-    - [Practice Questions (35)](#practice-questions-35)
+    - [Practice Questions (55)](#practice-questions-55)
   - [Off-topic / Misplaced (Data Compression) (1)](#off-topic--misplaced-data-compression-1)
     - [Previous Year Questions (1)](#previous-year-questions-1)
-- [Graph Algorithms (50)](#graph-algorithms-50)
+- [Graph Algorithms (62)](#graph-algorithms-62)
   - [Previous Year Questions (17)](#previous-year-questions-17)
-  - [Practice Questions (33)](#practice-questions-33)
-- [Algorithm Design Paradigms (34)](#algorithm-design-paradigms-34)
-  - [Algorithm Design Paradigms (23)](#algorithm-design-paradigms-23)
-    - [Previous Year Questions (5)](#previous-year-questions-5)
-    - [Practice Questions (18)](#practice-questions-18)
+  - [Practice Questions (45)](#practice-questions-45)
+- [Complexity & Analysis (43)](#complexity--analysis-43)
+  - [Previous Year Questions (5)](#previous-year-questions-5)
+  - [Practice Questions (38)](#practice-questions-38)
+- [Dynamic Programming & Greedy (43)](#dynamic-programming--greedy-43)
+  - [Previous Year Questions (7)](#previous-year-questions-7)
+  - [Practice Questions (36)](#practice-questions-36)
+- [Algorithm Design Paradigms (37)](#algorithm-design-paradigms-37)
+  - [Algorithm Design Paradigms (26)](#algorithm-design-paradigms-26)
+    - [Previous Year Questions (5)](#previous-year-questions-5-1)
+    - [Practice Questions (21)](#practice-questions-21)
   - [Algorithm Fundamentals & Definition (11)](#algorithm-fundamentals--definition-11)
     - [Previous Year Questions (4)](#previous-year-questions-4)
     - [Practice Questions (7)](#practice-questions-7)
-- [Complexity & Analysis (31)](#complexity--analysis-31)
-  - [Previous Year Questions (5)](#previous-year-questions-5-1)
-  - [Practice Questions (26)](#practice-questions-26)
-- [Searching Algorithms (29)](#searching-algorithms-29)
+- [Searching Algorithms (34)](#searching-algorithms-34)
   - [Previous Year Questions (21)](#previous-year-questions-21)
-  - [Practice Questions (8)](#practice-questions-8)
-- [Dynamic Programming & Greedy (26)](#dynamic-programming--greedy-26)
-  - [Previous Year Questions (7)](#previous-year-questions-7)
-  - [Practice Questions (19)](#practice-questions-19)
-- [NP-Completeness & Computability (4)](#np-completeness--computability-4)
+  - [Practice Questions (13)](#practice-questions-13)
+- [NP-Completeness & Computability (6)](#np-completeness--computability-6)
   - [Previous Year Questions (1)](#previous-year-questions-1-1)
-  - [Practice Questions (3)](#practice-questions-3)
+  - [Practice Questions (5)](#practice-questions-5)
 - [String Matching & Computational Geometry (4)](#string-matching--computational-geometry-4)
   - [Practice Questions (4)](#practice-questions-4)
 - [Parallel Algorithms & Speedup (3)](#parallel-algorithms--speedup-3)
-  - [Practice Questions (3)](#practice-questions-3-1)
+  - [Practice Questions (3)](#practice-questions-3)
 
 <!-- TOC END -->
 
 ---
 
-## Sorting Algorithms (58)
+## Sorting Algorithms (78)
 
-### Sorting Algorithms (57)
+### Sorting Algorithms (77)
 
 #### Previous Year Questions (22)
 
-1. **When sorting an array using randomized quicksort (pivot chosen randomly), what are its average-case and worst-case time complexities?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 154]*  
+1. **When sorting an array using randomized quicksort (pivot chosen randomly), what are its average-case and worst-case time complexities?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 154], [nipu bhai mcq clouditorg exam]*  
    (a) O(n log n), O(n)  
    (b) O(n log n), O(n²)  
    (c) O(n log n), O(n³)  
    (d) O(nlogn), O(2n)
 
-2. **Which of the following correctly describes the Bubble Sort algorithm?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 154]*  
+2. **Which of the following correctly describes the Bubble Sort algorithm?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 154], [nipu bhai mcq clouditorg exam]*  
    (a) It repeatedly selects the smallest element and swaps it with the first unsorted element.  
    (b) It divides the list into halves recursively and merges sorted halves  
    (c) It repeatedly compares adjacent elements and swaps them if out of order.  
@@ -62,7 +62,7 @@
    (c) N(N-1)  
    (d) N
 
-4. **Which of the following sorting algorithms can be used to sort a random linked list with minimum time complexity?** *[Combined Bank Officer (IT) 04.10.2024 compact it 15 (ET: BIBM)], [Combined Bank Assistant Programmer 09.02.2024 compact it 20 (ET: BIBM)], [Combined Bank Officer (IT) 2024 nipu bhai mcq 123]*  
+4. **Which of the following sorting algorithms can be used to sort a random linked list with minimum time complexity?** *[Combined Bank Officer (IT) 04.10.2024 compact it 15 (ET: BIBM)], [Combined Bank Assistant Programmer 09.02.2024 compact it 20 (ET: BIBM)], [Combined Bank Officer (IT) 2024 nipu bhai mcq 123], [nipu bhai mcq clouditorg exam]*  
    (a) Insertion sort  
    (b) Quick sort  
    (c) Heap sort  
@@ -176,7 +176,7 @@
    C) Heap sort  
    D) None
 
-#### Practice Questions (35)
+#### Practice Questions (55)
 
 1. **The binary tree sort implemented using a self–balancing binary search tree takes ____ time is worst case.** *[nipu bhai mcq 132]*  
    (a) O(nlogn)  
@@ -394,6 +394,126 @@
    (c) In-place sorting  
    (d) Bottom-up sorting
 
+36. **The number of swaps bubble sort performs on 5, 1, 4, 2, 8 is** *[nipu bhai mcq clouditorg exam]*  
+   (a) 3  
+   (b) 4  
+   (c) 5  
+   (d) 6
+
+37. **The number of element shifts insertion sort needs for 4, 3, 2, 1 is** *[nipu bhai mcq clouditorg exam]*  
+   (a) 6  
+   (b) 10  
+   (c) 4  
+   (d) 3
+
+38. **Selection sort is run on 64, 25, 12, 22, 11. The array after two passes is** *[nipu bhai mcq clouditorg exam]*  
+   (a) 12, 11, 25, 22, 64  
+   (b) 11, 12, 22, 25, 64  
+   (c) 11, 25, 12, 22, 64  
+   (d) 11, 12, 25, 22, 64
+
+39. **Lomuto partition with the last element as pivot is applied to 10, 80, 30, 90, 40, 50, 70. The final index of the pivot 70 is** *[nipu bhai mcq clouditorg exam]*  
+   (a) 3  
+   (b) 4  
+   (c) 5  
+   (d) 6
+
+40. **What is the minimum number of comparisons any comparison-based algorithm needs, in the worst case, to sort 5 distinct elements?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 10  
+   (b) 7  
+   (c) 5  
+   (d) 8
+
+41. **Which input makes quick sort with the last element as pivot run in O(n²) time?** *[nipu bhai mcq clouditorg exam]*  
+   (a) An already sorted array  
+   (b) A random array  
+   (c) An array of distinct random values  
+   (d) An array with a perfect median pivot
+
+42. **A machine needs a minimum of 120 sec to sort 2000 names by quick sort. The minimum time needed to sort 200 names will be approximately** *[nipu bhai mcq clouditorg exam]*  
+   (a) 24 sec  
+   (b) 6.0 sec  
+   (c) 8.4 sec  
+   (d) 12 sec
+
+43. **A machine took 100 sec to sort 100 names using bubble sort. In 400 sec, it can approximately sort** *[nipu bhai mcq clouditorg exam]*  
+   (a) 150 names  
+   (b) 400 names  
+   (c) 200 names  
+   (d) 300 names
+
+44. **The number of swaps needed to sort the numbers 9, 3, 12, 5, 20, 1, 14 in ascending order using bubble sort is** *[nipu bhai mcq clouditorg exam]*  
+   (a) 7  
+   (b) 11  
+   (c) 9  
+   (d) 13
+
+45. **How many swaps are required in bubble sort when N = 12 elements are sorted from reverse order?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 144  
+   (b) 66  
+   (c) 132  
+   (d) 12
+
+46. **If one uses straight two-way merge sort to sort 31, 7, 22, 15, 4, 18, 50, 9, 26, 12 in ascending order, the order of the elements after the 2nd pass is** *[nipu bhai mcq clouditorg exam]*  
+   (a) 4, 7, 9, 15, 18, 22, 31, 50, 12, 26  
+   (b) 7, 22, 31, 4, 15, 18, 50, 9, 12, 26  
+   (c) 7, 15, 22, 31, 4, 9, 18, 50, 12, 26  
+   (d) 7, 31, 15, 22, 4, 18, 9, 50, 12, 26
+
+47. **Given two sorted lists of sizes m = 12 and n = 9, the number of comparisons needed in the worst case to merge them is** *[nipu bhai mcq clouditorg exam]*  
+   (a) 108  
+   (b) 21  
+   (c) 9  
+   (d) 20
+
+48. **What is the worst-case time complexity of merge sort?** *[nipu bhai mcq clouditorg exam]*  
+   (a) O(n log n)  
+   (b) O(log n)  
+   (c) O(n^2)  
+   (d) O(n)
+
+49. **What is the worst-case time complexity of quick sort?** *[nipu bhai mcq clouditorg exam]*  
+   (a) O(n^2)  
+   (b) O(n log n)  
+   (c) O(n)  
+   (d) O(log n)
+
+50. **Which of the following in-place sorting algorithms needs the minimum number of swaps?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Quick sort  
+   (b) Insertion sort  
+   (c) Heap sort  
+   (d) Selection sort
+
+51. **Which of the following sorting algorithms has the lowest worst-case time complexity?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Merge sort  
+   (b) Bubble sort  
+   (c) Quick sort  
+   (d) Selection sort
+
+52. **What is the best-case complexity of Merge Sort?** *[nipu bhai mcq clouditorg exam]*  
+   (a) O(n)  
+   (b) O(log n)  
+   (c) O(n log n)  
+   (d) O(n²)
+
+53. **Which sorting algorithm is stable?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Heap Sort  
+   (b) Quick Sort  
+   (c) Merge Sort  
+   (d) Selection Sort
+
+54. **Which sorting algorithm has the best average-case time complexity?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Bubble Sort  
+   (b) Selection Sort  
+   (c) Merge Sort  
+   (d) Insertion Sort
+
+55. **Which sorting algorithm repeatedly swaps adjacent elements if they are in wrong order?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Selection Sort  
+   (b) Bubble Sort  
+   (c) Quick Sort  
+   (d) Merge Sort
+
 ### Off-topic / Misplaced (Data Compression) (1)
 
 #### Previous Year Questions (1)
@@ -404,7 +524,7 @@
    c) Huffman Coding  
    d) Red Black Tree
 
-## Graph Algorithms (50)
+## Graph Algorithms (62)
 
 ### Previous Year Questions (17)
 
@@ -521,7 +641,7 @@
    C) Number of Vertices Adjacent to The Vertex  
    D) Number of edges incident to the vertex of the graph
 
-### Practice Questions (33)
+### Practice Questions (45)
 
 1. **Which traversal method uses a queue?** *[nipu bhai mcq 122]*  
    (a) DFS  
@@ -745,273 +865,79 @@
    (c) Floyd–Warshall algorithm  
    (d) DJP Algorithm
 
-## Algorithm Design Paradigms (34)
+34. **Suppose you have a complete undirected graph with 4 nodes. What is the maximum number of Minimum Spanning Trees (MST) you can form?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 4  
+   (b) 8  
+   (c) 16  
+   (d) 1
 
-### Algorithm Design Paradigms (23)
+35. **Undirected weighted graph: AB=4, AC=1, BC=2, BD=5, CD=8, CE=10, DE=3. The weight of its minimum spanning tree is** *[nipu bhai mcq clouditorg exam]*  
+   (a) 10  
+   (b) 13  
+   (c) 12  
+   (d) 11
 
-#### Previous Year Questions (5)
+36. **In the same graph (AB=4, AC=1, BC=2, BD=5, CD=8, CE=10, DE=3), the shortest distance from A to E is** *[nipu bhai mcq clouditorg exam]*  
+   (a) 11  
+   (b) 10  
+   (c) 12  
+   (d) 13
 
-1. **Which of the following belongs to the algorithm paradigm?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 26 (ET: BIBM)]*  
-   (a) Minimum & Maximum problem  
-   (b) Knapsack problem  
-   (c) Selection problem  
-   (d) Merge sort
+37. **Prim's algorithm with a binary heap and adjacency lists runs in** *[nipu bhai mcq clouditorg exam]*  
+   (a) O(V³)  
+   (b) O(E log V)  
+   (c) O(V + E)  
+   (d) O(E²)
 
-2. **Quick sort algorithm is an example of –** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
-   (ক) Greedy approach  
-   (খ) Improved binary search  
-   (গ) Dynamic programming  
-   (ঘ) Divide and conquer
+38. **Kahn's algorithm for topological sorting repeatedly removes vertices with in-degree zero using a** *[nipu bhai mcq clouditorg exam]*  
+   (a) Priority queue by weight  
+   (b) Hash table of paths  
+   (c) Queue  
+   (d) Stack of edges
 
-3. **Travelling Salesperson Problem is an example of-** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 45 (ET: N/A)]*  
-   (ক) Polynomial time  
-   (খ) NP Complete  
-   (গ) NP  
-   (ঘ) NP-Hard
+39. **Dijkstra's algorithm is used to find:** *[nipu bhai mcq clouditorg exam]*  
+   (a) Maximum flow  
+   (b) Topological order  
+   (c) Minimum spanning tree  
+   (d) Single-source shortest paths with non-negative weights
 
-4. **Which of the following algorithms can not be designed without recursion?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 46 (ET: N/A)]*  
-   (ক) Fibonacci series  
-   (খ) Tower of Hanoi  
-   (গ) None of (ক) and (খ)  
-   (ঘ) Both (ক) and (খ)
+40. **Which is the odd one out?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Prim's minimum spanning tree algorithm  
+   (b) Kruskal's minimum spanning tree algorithm  
+   (c) Floyd-Warshall all-pairs shortest path algorithm  
+   (d) Dijkstra's single-source shortest path algorithm
 
-5. **Divide and Conquer method is used in-** *[DESCO Assistant Engineer (CSE) 2016 compact it 256 (ET: N/A)]*  
-   a. Merge sort  
-   b. Bubble sort  
-   c. Quick sort  
-   d. Both a & c
+41. **What is the time complexity of depth-first search (DFS) on a graph stored as an adjacency list? (V = number of vertices, E = number of edges)** *[nipu bhai mcq clouditorg exam]*  
+   (a) O(V)  
+   (b) O(V + E)  
+   (c) O(E)  
+   (d) O(V × E)
 
-#### Practice Questions (18)
+42. **To run Dijkstra's shortest path algorithm on an unweighted graph in linear time, which data structure should be used?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Queue  
+   (b) Stack  
+   (c) Heap  
+   (d) B-tree
 
-1. **An algorithm in which we divide the problem into subproblems and then we combine the subsolutions to form a solution to is known as ____________** *[nipu bhai mcq 142]*  
-   (a) Brute Force  
-   (b) Divide and Conquer  
-   (c) Greedy Algorithm  
-   (d) None of the mentioned
+43. **Which algorithm is used to find shortest path in weighted graph without negative edges?** *[nipu bhai mcq clouditorg exam]*  
+   (a) DFS  
+   (b) BFS  
+   (c) Dijkstra  
+   (d) Prim
 
-2. **An algorithm which tries all the possibilities until a satisfactory result is found and is generally time consuming ________** *[nipu bhai mcq 143]*  
-   (a) Brute Force  
-   (b) Divide and Conquer  
-   (c) Dynamic programming algorithms  
-   (d) None of the mentioned
+44. **Dijkstra's shortest path algorithm is NOT guaranteed to work correctly for graphs that contain:** *[nipu bhai mcq clouditorg exam]*  
+   (a) Cycles  
+   (b) Directed edges  
+   (c) Negative weight edges  
+   (d) Self-loops
 
-3. **For a recursive algorithm ________** *[nipu bhai mcq 143]*  
-   (a) a base case is necessary and is solved without recursion.  
-   (b) a base case is not necessary  
-   (c) doesnot solve a base case directly  
-   (d) none of the mentioned
-
-4. **Match the following with respect to algorithm paradigms:** *[nipu bhai mcq 143]*  
-   List-I
-
-   A. Merge sort
-
-   B. Huffman coding
-
-   C. Optimal polygon triangulation
-
-   D. Subset sum problem
-
-   List-II
-
-   1. Dynamic programming
-
-   2. Greedy approach
-
-   3. Divide and conquer
-
-   4. Backtracking
-
-   Codes:
-
-   | | A | B | C | D |
-   |---|---|---|---|---|
-   | a) | 3 | 1 | 2 | 4 |
-   | b) | 2 | 1 | 4 | 3 |
-   | c) | 2 | 1 | 3 | 4 |
-   | d) | 3 | 2 | 1 | 4 |
-
-5. **Merge sort uses** *[nipu bhai mcq 157]*  
-   (a) Divide and conquer strategy  
-   (b) Backtracking approach  
-   (c) Heuristic search  
-   (d) Greedy approach
-
-6. **What is the main idea behind the Divide and Conquer approach?** *[nipu bhai mcq 159]*  
-   (a) Iteratively solving a problem.  
-   (b) Dividing a problem into smaller subproblems, solving them independently, and combining the solutions.  
-   (c) Using a greedy approach to find the optimal solution.  
-   (d) Sorting elements in ascending order.
-
-7. **Which problem is NOT typically solved using Divide and Conquer?** *[nipu bhai mcq 160]*  
-   (a) Quick Sort  
-   (b) Linear Search  
-   (c) Merge Sort  
-   (d) Binary Search
-
-8. **Divide and Conquer algorithms generally have which time complexity?** *[nipu bhai mcq 160]*  
-   (a) O(n²)  
-   (b) O(log n)  
-   (c) O(n log n)  
-   (d) O(n!)
-
-9. **What is a common disadvantage of Divide and Conquer algorithms?** *[nipu bhai mcq 160]*  
-   (a) Simple implementation  
-   (b) High memory usage for recursion  
-   (c) Always unstable  
-   (d) Cannot sort arrays
-
-10. **Algorithm design technique used in quick sort algorithm is** *[nipu bhai mcq 169]*  
-   (a) Dynamic programming  
-   (b) Backtracking  
-   (c) Divide and conquer  
-   (d) Greedy method
-
-11. **Match List-I with List-II and select the correct answer using the codes given below the lists:** *[nipu bhai mcq 171]*  
-   List-I
-
-   A. All pairs shortest path
-
-   B. Quick sort
-
-   C. Minimum weight spanning tree
-
-   D. Connected Components
-
-   List-II
-
-   1. Greedy
-
-   2. Depth-first search
-
-   3. Dynamic programming
-
-   4. Divide and conquer
-
-   Codes:
-
-   | | A | B | C | D |
-   |---|---|---|---|---|
-   | (a) | 2 | 4 | 1 | 3 |
-   | (b) | 3 | 4 | 1 | 2 |
-   | (c) | 3 | 4 | 2 | 1 |
-   | (d) | 4 | 1 | 2 | 3 |
-
-12. **Which of the following is NOT based on Divide and Conquer?** *[nipu bhai mcq 175]*  
-   (a) Binary Search  
-   (b) Strassen's Matrix Multiplication  
-   (c) Euclidean Algorithm for GCD  
-   (d) Dijkstra's Algorithm
-
-13. **Strassen's Matrix Multiplication algorithm improves over classical matrix multiplication by:** *[nipu bhai mcq 175]*  
-   (a) Using Greedy strategy  
-   (b) Reducing number of recursive multiplications  
-   (c) Avoiding recursion  
-   (d) Using hashing
-
-14. **Which property makes a problem suitable for Divide and Conquer?** *[nipu bhai mcq 176]*  
-   (a) Overlapping subproblems  
-   (b) Subproblems can be solved independently  
-   (c) Uses heuristic  
-   (d) Always optimal solution
-
-15. **Branch and Bound is mainly used for solving:** *[nipu bhai mcq 178]*  
-   (a) Sorting problems  
-   (b) Optimization problems  
-   (c) String matching problems  
-   (d) Graph traversal problems
-
-16. **Which of the following is typically solved using Branch and Bound?** *[nipu bhai mcq 178]*  
-   (a) TSP (Travelling Salesman Problem)  
-   (b) Minimum Spanning Tree  
-   (c) Fibonacci Series  
-   (d) DFS Traversal
-
-17. **What is the objective of tower of hanoi puzzle?** *[nipu bhai mcq 179]*  
-   (a) To move all disks to some other rod by following rules  
-   (b) To divide the disks equally among the three rods by following rules  
-   (c) To move all disks to some other rod in random order  
-   (d) To divide the disks equally among three rods in random order
-
-18. **Which Divide and Conquer algorithm is used to multiply large numbers faster than O(n$^2$)?** *[nipu bhai mcq 179]*  
-   (a) Rabin-Karp  
-   (b) Karatsuba Algorithm  
+45. **Which algorithm finds Minimum Spanning Tree?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Kruskal  
+   (b) Dijkstra  
    (c) Bellman-Ford  
-   (d) Prim's Algorithm
+   (d) Floyd-Warshall
 
-### Algorithm Fundamentals & Definition (11)
-
-#### Previous Year Questions (4)
-
-1. **The step-by-step instruction that solve a problem is called:** *[BREB Assistant Junior Engineer (IT) 2019 compact it 217 (ET: N/A)]*  
-   A) an algorithm  
-   B) a list  
-   C) a plan  
-   D) a sequential structure
-
-2. **The step by step instruction that solved a problem are called ________.** *[Combined Bank Maintenance Engineer 2018 compact it 228 (ET: N/A)]*  
-   A) An algorithm  
-   B) A list  
-   C) A plan  
-   D) None of the above
-
-3. **The step by step instructions that solve a problem are called?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 247 (ET: N/A)]*  
-   A) An algorithm  
-   B) A list  
-   C) A plan  
-   D) None of them
-
-4. **What is the name given to the sequence of steps which a computer follows?** *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 262 (ET: N/A)]*  
-   a. Instructions  
-   b. Algorithms  
-   c. Flowcharts  
-   d. Debugging
-
-#### Practice Questions (7)
-
-1. **The word ____________comes from the name of a Persian mathematician Abu Ja'far Mohammed ibn-i Musa al Khowarizmi.** *[nipu bhai mcq 142]*  
-   (a) Flowchart  
-   (b) Flow  
-   (c) Algorithm  
-   (d) Syntax
-
-2. **An Algorithm is ____________** *[nipu bhai mcq 142]*  
-   (a) A procedure for solving a problem  
-   (b) A problem  
-   (c) A real life mathematical problem  
-   (d) None of the mentioned
-
-3. **Which category does the Euclidean Algorithm for GCD fall under?** *[nipu bhai mcq 177]*  
-   (a) Graph Algorithm  
-   (b) Mathematical Algorithm  
-   (c) Greedy Algorithm  
-   (d) Divide and Conquer
-
-4. **Which of the following is a characteristic of an efficient algorithm?** *[nipu bhai mcq 178]*  
-   (a) Uses minimal CPU time  
-   (b) Uses minimal memory  
-   (c) Is easy to implement  
-   (d) All of the above
-
-5. **What is the primary purpose of pseudo code?** *[nipu bhai mcq 178]*  
-   (a) To document algorithms in natural language  
-   (b) To compile and execute algorithms  
-   (c) To debug code  
-   (d) To optimize algorithms
-
-6. **Euclid's algorithm is used for finding ______** *[nipu bhai mcq 179]*  
-   (a) GCD of two numbers  
-   (b) GCD of more than three numbers  
-   (c) LCM of two numbers  
-   (d) LCM of more than two numbers
-
-7. **Which of the following counts the number of integers between 1 and N, which are relatively prime to N?** *[nipu bhai mcq 179]*  
-   (a) Euler's totient function  
-   (b) Catalan numbers  
-   (c) Factorial of a number  
-   (d) Fibonacci series
-
-## Complexity & Analysis (31)
+## Complexity & Analysis (43)
 
 ### Previous Year Questions (5)
 
@@ -1045,7 +971,7 @@
    C) Time and space  
    D) Data and space
 
-### Practice Questions (26)
+### Practice Questions (38)
 
 1. **The Complexity of an algorithm depends upon ________** *[nipu bhai mcq 143]*  
    (a) Time only  
@@ -1268,7 +1194,631 @@
    (c) The space complexity of sorting algorithms  
    (d) The space complexity of hashing
 
-## Searching Algorithms (29)
+27. **The time complexity of f(n) = 3n² + 10n + 5 is** *[nipu bhai mcq clouditorg exam]*  
+   (a) Θ(n³)  
+   (b) Θ(n²)  
+   (c) Θ(10n)  
+   (d) Θ(n)
+
+28. **The time complexity of: for (i = 1; i \< n; i \*= 2) { ... } is** *[nipu bhai mcq clouditorg exam]*  
+   (a) O(n)  
+   (b) O(√n)  
+   (c) O(log n)  
+   (d) O(n log n)
+
+29. **The time complexity of: for (i = 1; i \<= n; i++) for (j = 1; j \<= n; j += i) { ... } is** *[nipu bhai mcq clouditorg exam]*  
+   (a) O(n log n)  
+   (b) O(log n)  
+   (c) O(n²)  
+   (d) O(n)
+
+30. **Solve T(n) = 2T(n/2) + n².** *[nipu bhai mcq clouditorg exam]*  
+   (a) Θ(n²)  
+   (b) Θ(n³)  
+   (c) Θ(n² log n)  
+   (d) Θ(n log n)
+
+31. **Solve T(n) = 4T(n/2) + n log n.** *[nipu bhai mcq clouditorg exam]*  
+   (a) Θ(n³)  
+   (b) Θ(n² log n)  
+   (c) Θ(n²)  
+   (d) Θ(n log n)
+
+32. **Solve T(n) = 9T(n/3) + n^2.** *[nipu bhai mcq clouditorg exam]*  
+   (a) Θ(n²)  
+   (b) Θ(n log n)  
+   (c) Θ(n² log n)  
+   (d) Θ(n³)
+
+33. **Solve T(n) = 3T(n/2) + n³.** *[nipu bhai mcq clouditorg exam]*  
+   (a) Θ(n³ log n)  
+   (b) Θ(n²)  
+   (c) Θ(n^1.58)  
+   (d) Θ(n³)
+
+34. **Solve T(n) = 8T(n/2) + n².** *[nipu bhai mcq clouditorg exam]*  
+   (a) Θ(n²)  
+   (b) Θ(n³)  
+   (c) Θ(n⁴)  
+   (d) Θ(n² log n)
+
+35. **An element of an array X is called a leader if it is greater than all elements to its right. The best algorithm to find all leaders** *[nipu bhai mcq clouditorg exam]*  
+   (a) Solves it in linear time using a left-to-right pass  
+   (b) Solves it in linear time using a right-to-left pass  
+   (c) Solves it using divide and conquer in Θ(n log n) time  
+   (d) Solves it in Θ(n²) time
+
+36. **Consider this C fragment, where i, j and n are integers:** *[nipu bhai mcq clouditorg exam]*  
+   ```c
+   for (i = n, j = 0; i > 0; i /= 2, j += i);
+   Let val(j) be the value of j after the loop ends. Which is true?
+   ```
+   (a) val(j) = Θ(log n)  
+   (b) val(j) = Θ(√n)  
+   (c) val(j) = Θ(n)  
+   (d) val(j) = Θ(n log n)
+
+37. **Which best describes time complexity?** *[nipu bhai mcq clouditorg exam]*  
+   (a) The amount of memory used by an algorithm  
+   (b) The number of steps an algorithm takes as input size increases  
+   (c) The size of the input data  
+   (d) The execution time in seconds
+
+38. **What is the time complexity of the nested for-loop code?** *[nipu bhai mcq clouditorg exam]*  
+   (a) O(n)  
+   (b) O(n log n)  
+   (c) O(n²)  
+   (d) O(log n)
+
+## Dynamic Programming & Greedy (43)
+
+### Previous Year Questions (7)
+
+1. **Which one of the following algorithm design techniques is used in finding all pairs of shortest distances in a graph?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 28 (ET: BIBM)], [nipu bhai mcq 164]*  
+   (a) Dynamic programming  
+   (b) Backtracking  
+   (c) Greedy  
+   (d) Divide and Conquer
+
+2. **Which of the following is an example of dynamic programming approach?** *[NPCBL Executive Trainee (Software) 2023 compact it 39 (ET: N/A)]*  
+   a) Fibonacci Series  
+   b) Tower of Hanoi  
+   c) Dijkstra Shortest Path  
+   d) None of the above
+
+3. **Which algorithm used in memoization?** *[BREB Assistant Programmer 2023 compact it 31 (ET: N/A)]*  
+   (a) Dynamic Programming  
+   (b) Backtraking  
+   (c) Static Programming  
+   (d) Xtreme Programming
+
+4. **Which of the following is an example of dynamic programming approach?** *[NPCBL 2023 nipu bhai mcq 143]*  
+   (a) Fibonacci series  
+   (b) Tower of Hanoi  
+   (c) Dijkstra sortest path  
+   (d) None of this
+
+5. **Which of the following technique uses memoization?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 127 (ET: N/A)]*  
+   a) Greedy algorithms  
+   b) Dynamic Programming  
+   c) Divide and Conquer approach  
+   d) None of them
+
+6. **An algorithm which is use previous step for calculation-** *[Combined 3 Bank Assistant Programmer 2018 compact it 230 (ET: N/A)]*  
+   A) Brute force  
+   B) divide and conquer  
+   C) Dynamic programming  
+   D) All the above
+
+7. **Dynamic programming approach is used to solve-** *[DESCO Assistant Engineer (CSE) 2016 compact it 256 (ET: N/A)]*  
+   a. Dijkstra Algorithm  
+   b. Kruskal’s Algorithm  
+   c. Prim’s Algorithm  
+   d. None of these
+
+### Practice Questions (36)
+
+1. **An algorithm which uses the past results and uses them to find the new results is ____** *[nipu bhai mcq 143]*  
+   (a) Brute Force  
+   (b) Divide and Conquer  
+   (c) Dynamic programming algorithms  
+   (d) None of the mentioned
+
+2. **6 files F1, F2, F3, F4, F5 and F6 have 100, 200, 50, 80, 120, 150 records respectively. In what order should they be stored so as to optimize access. Assume each file is accessed with the same frequency.** *[nipu bhai mcq 161]*  
+   (a) F3, F4, F1, F5, F6, F2  
+   (b) F2, F6, F5, F1, F4, F3  
+   (c) F1, F2, F3, F4, F5, F6  
+   (d) Ordering is immaterial as all files are accessed with the same frequency.
+
+3. **Six files F1, F2, F3, F4, F5 and F6 have 100, 200, 50, 80, 120, 150 records respectively. In what order should they be stored so as to optimize access. Assume each file is accessed with the same frequency** *[nipu bhai mcq 170]*  
+   (a) F3, F4, F1, F5, F6, F2  
+   (b) F2, F6, F5, F1, F4, F3  
+   (c) F1, F2, F3, F4, F5, F6  
+   (d) Ordering is immaterial as all files are accessed with the same frequency.
+
+4. **The Knapsack Problem can be solved using which technique(s)?** *[nipu bhai mcq 174]*  
+   (a) Dynamic Programming  
+   (b) Greedy Algorithm  
+   (c) Both a and b  
+   (d) Backtracking only
+
+5. **Which of the following problems is best solved using Dynamic Programming?** *[nipu bhai mcq 175]*  
+   (a) Binary Search  
+   (b) Fibonacci Sequence  
+   (c) Kruskal's MST  
+   (d) Depth First Search
+
+6. **Dynamic Programming is mainly used when the problem has:** *[nipu bhai mcq 175]*  
+   (a) Only Greedy choice property  
+   (b) Only Optimal substructure  
+   (c) Both Optimal substructure and Overlapping subproblems  
+   (d) None of the above
+
+7. **Which of the following problems can be solved using Dynamic Programming?** *[nipu bhai mcq 175]*  
+   (a) Longest Common Subsequence  
+   (b) Matrix Chain Multiplication  
+   (c) 0/1 Knapsack  
+   (d) All of the above
+
+8. **Time complexity of Dynamic Programming solution for Matrix Chain Multiplication is:** *[nipu bhai mcq 175]*  
+   (a) O(n$^2$)  
+   (b) O(n$^3$)  
+   (c) O(n log n)  
+   (d) O(2$^n$)
+
+9. **Which of the following statements about DP is NOT true?** *[nipu bhai mcq 175]*  
+   (a) DP can be implemented using recursion + memoization  
+   (b) DP can be implemented using iterative tabulation  
+   (c) DP is always faster than Greedy algorithms  
+   (d) DP uses extra memory to save solutions to subproblems
+
+10. **Bellman-Ford Algorithm can be considered a DP algorithm because:** *[nipu bhai mcq 175]*  
+   (a) It uses Greedy choices  
+   (b) It solves subproblems and reuses solutions  
+   (c) It only works with DAGs  
+   (d) None of the above
+
+11. **In Huffman coding, data in a tree always occur?** *[nipu bhai mcq 175]*  
+   (a) roots  
+   (b) leaves  
+   (c) left sub trees  
+   (d) right sub trees
+
+12. **Which of the following algorithms is based on the Greedy method?** *[nipu bhai mcq 176]*  
+   (a) Dijkstra's Algorithm  
+   (b) Kruskal's Algorithm  
+   (c) Prim's Algorithm  
+   (d) All of the above
+
+13. **Huffman Coding is an example of which technique?** *[nipu bhai mcq 176]*  
+   (a) Dynamic Programming  
+   (b) Backtracking  
+   (c) Greedy Algorithm  
+   (d) Divide and Conquer
+
+14. **Which problem CANNOT be solved using Greedy Algorithm always?** *[nipu bhai mcq 176]*  
+   (a) Minimum Spanning Tree (MST)  
+   (b) Fractional Knapsack Problem  
+   (c) 0/1 Knapsack Problem  
+   (d) Job Sequencing Problem
+
+15. **In Job Sequencing with Deadlines (Greedy), the main goal is to:** *[nipu bhai mcq 176]*  
+   (a) Minimize the completion time  
+   (b) Maximize profit  
+   (c) Minimize number of jobs  
+   (d) Minimize job deadlines
+
+16. **Which property is necessary for Greedy Algorithms to work correctly?** *[nipu bhai mcq 176]*  
+   (a) Overlapping Subproblems  
+   (b) Optimal Substructure + Greedy Choice Property  
+   (c) Backtracking Property  
+   (d) Divide and Conquer Property
+
+17. **The Fractional Knapsack Problem using Greedy method has time complexity:** *[nipu bhai mcq 176]*  
+   (a) O(n log n)  
+   (b) O(n$^2$)  
+   (c) O(nW)  
+   (d) O(2$^n$)
+
+18. **Which type of algorithm is Huffman Coding?** *[nipu bhai mcq 177]*  
+   (a) Greedy  
+   (b) Backtracking  
+   (c) Divide and Conquer  
+   (d) Dynamic Programming
+
+19. **Which of the following algorithms is the best approach for solving Huffman codes?** *[nipu bhai mcq 179]*  
+   (a) exhaustive search  
+   (b) greedy algorithm  
+   (c) brute force algorithm  
+   (d) divide and conquer algorithm
+
+20. **Activities (start, finish): (1,4), (3,5), (0,6), (5,7), (3,9), (5,9), (8,11), (6,10), (8,12), (2,14), (12,16). The maximum number of mutually compatible activities is** *[nipu bhai mcq clouditorg exam]*  
+   (a) 3  
+   (b) 5  
+   (c) 4  
+   (d) 6
+
+21. **Huffman coding is applied to frequencies a:5, b:9, c:12, d:13, e:16, f:45. The total weighted code length (sum of frequency x code length) is** *[nipu bhai mcq clouditorg exam]*  
+   (a) 232  
+   (b) 210  
+   (c) 245  
+   (d) 224
+
+22. **Fractional knapsack: items (value, weight) = (60,10), (100,20), (120,30) and capacity 50. The maximum value is** *[nipu bhai mcq clouditorg exam]*  
+   (a) 200  
+   (b) 240  
+   (c) 220  
+   (d) 280
+
+23. **0/1 knapsack with the same items (60,10), (100,20), (120,30) and capacity 50 has maximum value** *[nipu bhai mcq clouditorg exam]*  
+   (a) 220  
+   (b) 160  
+   (c) 180  
+   (d) 240
+
+24. **Coins of {1, 3, 4} are available. The minimum number of coins needed to make 6 is** *[nipu bhai mcq clouditorg exam]*  
+   (a) 1  
+   (b) 2  
+   (c) 4  
+   (d) 3
+
+25. **The length of the longest common subsequence of ABCBDAB and BDCABA is** *[nipu bhai mcq clouditorg exam]*  
+   (a) 6  
+   (b) 3  
+   (c) 5  
+   (d) 4
+
+26. **The minimum edit distance between "sunday" and "saturday" is** *[nipu bhai mcq clouditorg exam]*  
+   (a) 4  
+   (b) 3  
+   (c) 2  
+   (d) 5
+
+27. **The length of the longest increasing subsequence of 10, 9, 2, 5, 3, 7, 101, 18 is** *[nipu bhai mcq clouditorg exam]*  
+   (a) 3  
+   (b) 5  
+   (c) 6  
+   (d) 4
+
+28. **Matrices A (10x20), B (20x30), C (30x40) are multiplied. The minimum number of scalar multiplications is** *[nipu bhai mcq clouditorg exam]*  
+   (a) 24000  
+   (b) 18000  
+   (c) 20000  
+   (d) 32000
+
+29. **A problem has both optimal substructure and overlapping sub-problems. Which technique is most appropriate?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Divide and conquer  
+   (b) Brute force  
+   (c) Randomised algorithm  
+   (d) Dynamic programming
+
+30. **You have coins of denominations 1, 3 and 4. A greedy algorithm always picks the largest coin that is not greater than the remaining sum. For which sum does the greedy algorithm give an optimal answer?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 10  
+   (b) 6  
+   (c) 14  
+   (d) 100
+
+31. **Dijkstra's algorithm is a prime example of** *[nipu bhai mcq clouditorg exam]*  
+   (a) Dynamic programming  
+   (b) Backtracking  
+   (c) Branch and bound  
+   (d) Greedy algorithm
+
+32. **What is the time complexity of Huffman Coding?** *[nipu bhai mcq clouditorg exam]*  
+   (a) O(N)  
+   (b) O(NlogN)  
+   (c) O(N(logN)^2)  
+   (d) O(N^2)
+
+33. **Which algorithmic approach does the Floyd-Warshall algorithm use to find the all-pairs shortest path?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Greedy Method  
+   (b) Divide and Conquer  
+   (c) Dynamic Programming  
+   (d) Backtracking
+
+34. **Which technique stores solutions of overlapping subproblems?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Greedy  
+   (b) Backtracking  
+   (c) Dynamic Programming  
+   (d) Divide and Conquer
+
+35. **What is the main idea of Dynamic Programming?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Divide problem into unrelated subproblems  
+   (b) Solve problems using recursion only  
+   (c) Solve overlapping subproblems and store results  
+   (d) Use greedy choice at every step
+
+36. **Which problem is typically solved using Dynamic Programming?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Binary Search  
+   (b) Merge Sort  
+   (c) Fibonacci Series  
+   (d) Linear Search
+
+## Algorithm Design Paradigms (37)
+
+### Algorithm Design Paradigms (26)
+
+#### Previous Year Questions (5)
+
+1. **Which of the following belongs to the algorithm paradigm?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 26 (ET: BIBM)]*  
+   (a) Minimum & Maximum problem  
+   (b) Knapsack problem  
+   (c) Selection problem  
+   (d) Merge sort
+
+2. **Quick sort algorithm is an example of –** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
+   (ক) Greedy approach  
+   (খ) Improved binary search  
+   (গ) Dynamic programming  
+   (ঘ) Divide and conquer
+
+3. **Travelling Salesperson Problem is an example of-** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 45 (ET: N/A)]*  
+   (ক) Polynomial time  
+   (খ) NP Complete  
+   (গ) NP  
+   (ঘ) NP-Hard
+
+4. **Which of the following algorithms can not be designed without recursion?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 46 (ET: N/A)]*  
+   (ক) Fibonacci series  
+   (খ) Tower of Hanoi  
+   (গ) None of (ক) and (খ)  
+   (ঘ) Both (ক) and (খ)
+
+5. **Divide and Conquer method is used in-** *[DESCO Assistant Engineer (CSE) 2016 compact it 256 (ET: N/A)]*  
+   a. Merge sort  
+   b. Bubble sort  
+   c. Quick sort  
+   d. Both a & c
+
+#### Practice Questions (21)
+
+1. **An algorithm in which we divide the problem into subproblems and then we combine the subsolutions to form a solution to is known as ____________** *[nipu bhai mcq 142]*  
+   (a) Brute Force  
+   (b) Divide and Conquer  
+   (c) Greedy Algorithm  
+   (d) None of the mentioned
+
+2. **An algorithm which tries all the possibilities until a satisfactory result is found and is generally time consuming ________** *[nipu bhai mcq 143]*  
+   (a) Brute Force  
+   (b) Divide and Conquer  
+   (c) Dynamic programming algorithms  
+   (d) None of the mentioned
+
+3. **For a recursive algorithm ________** *[nipu bhai mcq 143]*  
+   (a) a base case is necessary and is solved without recursion.  
+   (b) a base case is not necessary  
+   (c) doesnot solve a base case directly  
+   (d) none of the mentioned
+
+4. **Match the following with respect to algorithm paradigms:** *[nipu bhai mcq 143]*  
+   List-I
+
+   A. Merge sort
+
+   B. Huffman coding
+
+   C. Optimal polygon triangulation
+
+   D. Subset sum problem
+
+   List-II
+
+   1. Dynamic programming
+
+   2. Greedy approach
+
+   3. Divide and conquer
+
+   4. Backtracking
+
+   Codes:
+
+   | | A | B | C | D |
+   |---|---|---|---|---|
+   | a) | 3 | 1 | 2 | 4 |
+   | b) | 2 | 1 | 4 | 3 |
+   | c) | 2 | 1 | 3 | 4 |
+   | d) | 3 | 2 | 1 | 4 |
+
+5. **Merge sort uses** *[nipu bhai mcq 157]*  
+   (a) Divide and conquer strategy  
+   (b) Backtracking approach  
+   (c) Heuristic search  
+   (d) Greedy approach
+
+6. **What is the main idea behind the Divide and Conquer approach?** *[nipu bhai mcq 159]*  
+   (a) Iteratively solving a problem.  
+   (b) Dividing a problem into smaller subproblems, solving them independently, and combining the solutions.  
+   (c) Using a greedy approach to find the optimal solution.  
+   (d) Sorting elements in ascending order.
+
+7. **Which problem is NOT typically solved using Divide and Conquer?** *[nipu bhai mcq 160]*  
+   (a) Quick Sort  
+   (b) Linear Search  
+   (c) Merge Sort  
+   (d) Binary Search
+
+8. **Divide and Conquer algorithms generally have which time complexity?** *[nipu bhai mcq 160]*  
+   (a) O(n²)  
+   (b) O(log n)  
+   (c) O(n log n)  
+   (d) O(n!)
+
+9. **What is a common disadvantage of Divide and Conquer algorithms?** *[nipu bhai mcq 160]*  
+   (a) Simple implementation  
+   (b) High memory usage for recursion  
+   (c) Always unstable  
+   (d) Cannot sort arrays
+
+10. **Algorithm design technique used in quick sort algorithm is** *[nipu bhai mcq 169]*  
+   (a) Dynamic programming  
+   (b) Backtracking  
+   (c) Divide and conquer  
+   (d) Greedy method
+
+11. **Match List-I with List-II and select the correct answer using the codes given below the lists:** *[nipu bhai mcq 171]*  
+   List-I
+
+   A. All pairs shortest path
+
+   B. Quick sort
+
+   C. Minimum weight spanning tree
+
+   D. Connected Components
+
+   List-II
+
+   1. Greedy
+
+   2. Depth-first search
+
+   3. Dynamic programming
+
+   4. Divide and conquer
+
+   Codes:
+
+   | | A | B | C | D |
+   |---|---|---|---|---|
+   | (a) | 2 | 4 | 1 | 3 |
+   | (b) | 3 | 4 | 1 | 2 |
+   | (c) | 3 | 4 | 2 | 1 |
+   | (d) | 4 | 1 | 2 | 3 |
+
+12. **Which of the following is NOT based on Divide and Conquer?** *[nipu bhai mcq 175]*  
+   (a) Binary Search  
+   (b) Strassen's Matrix Multiplication  
+   (c) Euclidean Algorithm for GCD  
+   (d) Dijkstra's Algorithm
+
+13. **Strassen's Matrix Multiplication algorithm improves over classical matrix multiplication by:** *[nipu bhai mcq 175]*  
+   (a) Using Greedy strategy  
+   (b) Reducing number of recursive multiplications  
+   (c) Avoiding recursion  
+   (d) Using hashing
+
+14. **Which property makes a problem suitable for Divide and Conquer?** *[nipu bhai mcq 176]*  
+   (a) Overlapping subproblems  
+   (b) Subproblems can be solved independently  
+   (c) Uses heuristic  
+   (d) Always optimal solution
+
+15. **Branch and Bound is mainly used for solving:** *[nipu bhai mcq 178]*  
+   (a) Sorting problems  
+   (b) Optimization problems  
+   (c) String matching problems  
+   (d) Graph traversal problems
+
+16. **Which of the following is typically solved using Branch and Bound?** *[nipu bhai mcq 178]*  
+   (a) TSP (Travelling Salesman Problem)  
+   (b) Minimum Spanning Tree  
+   (c) Fibonacci Series  
+   (d) DFS Traversal
+
+17. **What is the objective of tower of hanoi puzzle?** *[nipu bhai mcq 179]*  
+   (a) To move all disks to some other rod by following rules  
+   (b) To divide the disks equally among the three rods by following rules  
+   (c) To move all disks to some other rod in random order  
+   (d) To divide the disks equally among three rods in random order
+
+18. **Which Divide and Conquer algorithm is used to multiply large numbers faster than O(n$^2$)?** *[nipu bhai mcq 179]*  
+   (a) Rabin-Karp  
+   (b) Karatsuba Algorithm  
+   (c) Bellman-Ford  
+   (d) Prim's Algorithm
+
+19. **Which algorithm uses divide and conquer?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Bubble sort  
+   (b) Selection sort  
+   (c) Merge sort  
+   (d) Linear search
+
+20. **The number of distinct solutions of the 6-Queens problem is** *[nipu bhai mcq clouditorg exam]*  
+   (a) 10  
+   (b) 2  
+   (c) 4  
+   (d) 92
+
+21. **Match algorithms with techniques: Prim, Floyd-Warshall, Mergesort, Hamiltonian circuit** *[nipu bhai mcq clouditorg exam]*  
+   (a) P-ii, Q-iii, R-iv, S-i  
+   (b) P-iii, Q-ii, R-i, S-iv  
+   (c) P-i, Q-ii, R-iii, S-iv  
+   (d) P-iii, Q-iv, R-i, S-ii
+
+### Algorithm Fundamentals & Definition (11)
+
+#### Previous Year Questions (4)
+
+1. **The step-by-step instruction that solve a problem is called:** *[BREB Assistant Junior Engineer (IT) 2019 compact it 217 (ET: N/A)]*  
+   A) an algorithm  
+   B) a list  
+   C) a plan  
+   D) a sequential structure
+
+2. **The step by step instruction that solved a problem are called ________.** *[Combined Bank Maintenance Engineer 2018 compact it 228 (ET: N/A)]*  
+   A) An algorithm  
+   B) A list  
+   C) A plan  
+   D) None of the above
+
+3. **The step by step instructions that solve a problem are called?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 247 (ET: N/A)]*  
+   A) An algorithm  
+   B) A list  
+   C) A plan  
+   D) None of them
+
+4. **What is the name given to the sequence of steps which a computer follows?** *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 262 (ET: N/A)]*  
+   a. Instructions  
+   b. Algorithms  
+   c. Flowcharts  
+   d. Debugging
+
+#### Practice Questions (7)
+
+1. **The word ____________comes from the name of a Persian mathematician Abu Ja'far Mohammed ibn-i Musa al Khowarizmi.** *[nipu bhai mcq 142]*  
+   (a) Flowchart  
+   (b) Flow  
+   (c) Algorithm  
+   (d) Syntax
+
+2. **An Algorithm is ____________** *[nipu bhai mcq 142]*  
+   (a) A procedure for solving a problem  
+   (b) A problem  
+   (c) A real life mathematical problem  
+   (d) None of the mentioned
+
+3. **Which category does the Euclidean Algorithm for GCD fall under?** *[nipu bhai mcq 177]*  
+   (a) Graph Algorithm  
+   (b) Mathematical Algorithm  
+   (c) Greedy Algorithm  
+   (d) Divide and Conquer
+
+4. **Which of the following is a characteristic of an efficient algorithm?** *[nipu bhai mcq 178]*  
+   (a) Uses minimal CPU time  
+   (b) Uses minimal memory  
+   (c) Is easy to implement  
+   (d) All of the above
+
+5. **What is the primary purpose of pseudo code?** *[nipu bhai mcq 178]*  
+   (a) To document algorithms in natural language  
+   (b) To compile and execute algorithms  
+   (c) To debug code  
+   (d) To optimize algorithms
+
+6. **Euclid's algorithm is used for finding ______** *[nipu bhai mcq 179]*  
+   (a) GCD of two numbers  
+   (b) GCD of more than three numbers  
+   (c) LCM of two numbers  
+   (d) LCM of more than two numbers
+
+7. **Which of the following counts the number of integers between 1 and N, which are relatively prime to N?** *[nipu bhai mcq 179]*  
+   (a) Euler's totient function  
+   (b) Catalan numbers  
+   (c) Factorial of a number  
+   (d) Fibonacci series
+
+## Searching Algorithms (34)
 
 ### Previous Year Questions (21)
 
@@ -1398,7 +1948,7 @@
    c. Quick search  
    d. Selection search
 
-### Practice Questions (8)
+### Practice Questions (13)
 
 1. **Where is linear searching used?** *[nipu bhai mcq 150]*  
    (a) Used all the time  
@@ -1448,169 +1998,37 @@
    (c) O(log n)  
    (d) O(n^2)
 
-## Dynamic Programming & Greedy (26)
-
-### Previous Year Questions (7)
-
-1. **Which one of the following algorithm design techniques is used in finding all pairs of shortest distances in a graph?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 28 (ET: BIBM)], [nipu bhai mcq 164]*  
-   (a) Dynamic programming  
-   (b) Backtracking  
-   (c) Greedy  
-   (d) Divide and Conquer
-
-2. **Which of the following is an example of dynamic programming approach?** *[NPCBL Executive Trainee (Software) 2023 compact it 39 (ET: N/A)]*  
-   a) Fibonacci Series  
-   b) Tower of Hanoi  
-   c) Dijkstra Shortest Path  
-   d) None of the above
-
-3. **Which algorithm used in memoization?** *[BREB Assistant Programmer 2023 compact it 31 (ET: N/A)]*  
-   (a) Dynamic Programming  
-   (b) Backtraking  
-   (c) Static Programming  
-   (d) Xtreme Programming
-
-4. **Which of the following is an example of dynamic programming approach?** *[NPCBL 2023 nipu bhai mcq 143]*  
-   (a) Fibonacci series  
-   (b) Tower of Hanoi  
-   (c) Dijkstra sortest path  
-   (d) None of this
-
-5. **Which of the following technique uses memoization?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 127 (ET: N/A)]*  
-   a) Greedy algorithms  
-   b) Dynamic Programming  
-   c) Divide and Conquer approach  
-   d) None of them
-
-6. **An algorithm which is use previous step for calculation-** *[Combined 3 Bank Assistant Programmer 2018 compact it 230 (ET: N/A)]*  
-   A) Brute force  
-   B) divide and conquer  
-   C) Dynamic programming  
-   D) All the above
-
-7. **Dynamic programming approach is used to solve-** *[DESCO Assistant Engineer (CSE) 2016 compact it 256 (ET: N/A)]*  
-   a. Dijkstra Algorithm  
-   b. Kruskal’s Algorithm  
-   c. Prim’s Algorithm  
-   d. None of these
-
-### Practice Questions (19)
-
-1. **An algorithm which uses the past results and uses them to find the new results is ____** *[nipu bhai mcq 143]*  
-   (a) Brute Force  
-   (b) Divide and Conquer  
-   (c) Dynamic programming algorithms  
-   (d) None of the mentioned
-
-2. **6 files F1, F2, F3, F4, F5 and F6 have 100, 200, 50, 80, 120, 150 records respectively. In what order should they be stored so as to optimize access. Assume each file is accessed with the same frequency.** *[nipu bhai mcq 161]*  
-   (a) F3, F4, F1, F5, F6, F2  
-   (b) F2, F6, F5, F1, F4, F3  
-   (c) F1, F2, F3, F4, F5, F6  
-   (d) Ordering is immaterial as all files are accessed with the same frequency.
-
-3. **Six files F1, F2, F3, F4, F5 and F6 have 100, 200, 50, 80, 120, 150 records respectively. In what order should they be stored so as to optimize access. Assume each file is accessed with the same frequency** *[nipu bhai mcq 170]*  
-   (a) F3, F4, F1, F5, F6, F2  
-   (b) F2, F6, F5, F1, F4, F3  
-   (c) F1, F2, F3, F4, F5, F6  
-   (d) Ordering is immaterial as all files are accessed with the same frequency.
-
-4. **The Knapsack Problem can be solved using which technique(s)?** *[nipu bhai mcq 174]*  
-   (a) Dynamic Programming  
-   (b) Greedy Algorithm  
-   (c) Both a and b  
-   (d) Backtracking only
-
-5. **Which of the following problems is best solved using Dynamic Programming?** *[nipu bhai mcq 175]*  
-   (a) Binary Search  
-   (b) Fibonacci Sequence  
-   (c) Kruskal's MST  
-   (d) Depth First Search
-
-6. **Dynamic Programming is mainly used when the problem has:** *[nipu bhai mcq 175]*  
-   (a) Only Greedy choice property  
-   (b) Only Optimal substructure  
-   (c) Both Optimal substructure and Overlapping subproblems  
-   (d) None of the above
-
-7. **Which of the following problems can be solved using Dynamic Programming?** *[nipu bhai mcq 175]*  
-   (a) Longest Common Subsequence  
-   (b) Matrix Chain Multiplication  
-   (c) 0/1 Knapsack  
-   (d) All of the above
-
-8. **Time complexity of Dynamic Programming solution for Matrix Chain Multiplication is:** *[nipu bhai mcq 175]*  
-   (a) O(n$^2$)  
-   (b) O(n$^3$)  
+9. **Time complexity of binary search is** *[nipu bhai mcq clouditorg exam]*  
+   (a) O(n)  
+   (b) O(log n)  
    (c) O(n log n)  
-   (d) O(2$^n$)
+   (d) O(1)
 
-9. **Which of the following statements about DP is NOT true?** *[nipu bhai mcq 175]*  
-   (a) DP can be implemented using recursion + memoization  
-   (b) DP can be implemented using iterative tabulation  
-   (c) DP is always faster than Greedy algorithms  
-   (d) DP uses extra memory to save solutions to subproblems
+10. **What is the maximum number of comparisons binary search makes on a sorted array of 4096 elements?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 11  
+   (b) 4096  
+   (c) 12  
+   (d) 13
 
-10. **Bellman-Ford Algorithm can be considered a DP algorithm because:** *[nipu bhai mcq 175]*  
-   (a) It uses Greedy choices  
-   (b) It solves subproblems and reuses solutions  
-   (c) It only works with DAGs  
-   (d) None of the above
+11. **The average successful search time taken by binary search on a sorted array of 14 items (balanced search tree, comparisons per level) is approximately** *[nipu bhai mcq clouditorg exam]*  
+   (a) 3.6  
+   (b) 3.0  
+   (c) 3.21  
+   (d) 3.4
 
-11. **In Huffman coding, data in a tree always occur?** *[nipu bhai mcq 175]*  
-   (a) roots  
-   (b) leaves  
-   (c) left sub trees  
-   (d) right sub trees
+12. **Which is the average number of key comparisons done by sequential search in the successful case for n = 99 items?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 49  
+   (b) 99  
+   (c) 100  
+   (d) 50
 
-12. **Which of the following algorithms is based on the Greedy method?** *[nipu bhai mcq 176]*  
-   (a) Dijkstra's Algorithm  
-   (b) Kruskal's Algorithm  
-   (c) Prim's Algorithm  
-   (d) All of the above
+13. **Which search works efficiently on sorted linked list?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Binary Search  
+   (b) Linear Search  
+   (c) Jump Search  
+   (d) Hash Search
 
-13. **Huffman Coding is an example of which technique?** *[nipu bhai mcq 176]*  
-   (a) Dynamic Programming  
-   (b) Backtracking  
-   (c) Greedy Algorithm  
-   (d) Divide and Conquer
-
-14. **Which problem CANNOT be solved using Greedy Algorithm always?** *[nipu bhai mcq 176]*  
-   (a) Minimum Spanning Tree (MST)  
-   (b) Fractional Knapsack Problem  
-   (c) 0/1 Knapsack Problem  
-   (d) Job Sequencing Problem
-
-15. **In Job Sequencing with Deadlines (Greedy), the main goal is to:** *[nipu bhai mcq 176]*  
-   (a) Minimize the completion time  
-   (b) Maximize profit  
-   (c) Minimize number of jobs  
-   (d) Minimize job deadlines
-
-16. **Which property is necessary for Greedy Algorithms to work correctly?** *[nipu bhai mcq 176]*  
-   (a) Overlapping Subproblems  
-   (b) Optimal Substructure + Greedy Choice Property  
-   (c) Backtracking Property  
-   (d) Divide and Conquer Property
-
-17. **The Fractional Knapsack Problem using Greedy method has time complexity:** *[nipu bhai mcq 176]*  
-   (a) O(n log n)  
-   (b) O(n$^2$)  
-   (c) O(nW)  
-   (d) O(2$^n$)
-
-18. **Which type of algorithm is Huffman Coding?** *[nipu bhai mcq 177]*  
-   (a) Greedy  
-   (b) Backtracking  
-   (c) Divide and Conquer  
-   (d) Dynamic Programming
-
-19. **Which of the following algorithms is the best approach for solving Huffman codes?** *[nipu bhai mcq 179]*  
-   (a) exhaustive search  
-   (b) greedy algorithm  
-   (c) brute force algorithm  
-   (d) divide and conquer algorithm
-
-## NP-Completeness & Computability (4)
+## NP-Completeness & Computability (6)
 
 ### Previous Year Questions (1)
 
@@ -1620,7 +2038,7 @@
    (c) NP  
    (d) NP-Hard
 
-### Practice Questions (3)
+### Practice Questions (5)
 
 1. **A problem in NP is NP-complete if** *[nipu bhai mcq 164]*  
    (a) It can be reduced to the 3-SAT problem in polynomial time.  
@@ -1639,6 +2057,18 @@
    (b) If A can be solved deterministically in polynomial time, then P = NP  
    (c) If A NP-hard, then it is NP-complete  
    (d) may be undecidable
+
+4. **Which of the following problems can be solved in polynomial time?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Deciding whether a graph is 2-colourable  
+   (b) Deciding whether a graph is 3-colourable  
+   (c) Hamiltonian cycle  
+   (d) 3-SAT
+
+5. **If problem A is polynomial-time reducible to problem B and B is in P, then** *[nipu bhai mcq clouditorg exam]*  
+   (a) A is NP-complete  
+   (b) A is in P  
+   (c) A is undecidable  
+   (d) B is NP-hard
 
 ## String Matching & Computational Geometry (4)
 

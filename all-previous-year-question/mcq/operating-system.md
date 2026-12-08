@@ -1,9 +1,10 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 89 questions
+**Table of Contents** — 7 subtopics · 132 questions
 
-- [Process Management & Scheduling (25)](#process-management--scheduling-25)
-  - [Process States & Scheduling (21)](#process-states--scheduling-21)
+- [Process Management & Scheduling (37)](#process-management--scheduling-37)
+  - [Process States & Scheduling (33)](#process-states--scheduling-33)
     - [Previous Year Questions (21)](#previous-year-questions-21)
+    - [Practice Questions (12)](#practice-questions-12)
   - [Digital Logic Circuits (1)](#digital-logic-circuits-1)
     - [Previous Year Questions (1)](#previous-year-questions-1)
   - [Virtual Memory & Paging (1)](#virtual-memory--paging-1)
@@ -12,21 +13,25 @@
     - [Previous Year Questions (1)](#previous-year-questions-1-2)
   - [OS Kernel Concept (1)](#os-kernel-concept-1)
     - [Previous Year Questions (1)](#previous-year-questions-1-3)
-- [OS Concepts & Multiprogramming (20)](#os-concepts--multiprogramming-20)
+- [OS Concepts & Multiprogramming (33)](#os-concepts--multiprogramming-33)
   - [Previous Year Questions (20)](#previous-year-questions-20)
+  - [Practice Questions (13)](#practice-questions-13)
+- [Virtual Memory & Paging (23)](#virtual-memory--paging-23)
+  - [Previous Year Questions (14)](#previous-year-questions-14)
+  - [Practice Questions (9)](#practice-questions-9)
 - [Linux Commands & Administration (16)](#linux-commands--administration-16)
   - [Linux/UNIX Commands & Administration (14)](#linuxunix-commands--administration-14)
-    - [Previous Year Questions (14)](#previous-year-questions-14)
+    - [Previous Year Questions (14)](#previous-year-questions-14-1)
   - [Database Roles & Privileges (1)](#database-roles--privileges-1)
     - [Previous Year Questions (1)](#previous-year-questions-1-4)
   - [Windows Networking Utilities (1)](#windows-networking-utilities-1)
     - [Previous Year Questions (1)](#previous-year-questions-1-5)
-- [Virtual Memory & Paging (14)](#virtual-memory--paging-14)
-  - [Previous Year Questions (14)](#previous-year-questions-14-1)
-- [Deadlock (8)](#deadlock-8)
+- [Deadlock (12)](#deadlock-12)
   - [Previous Year Questions (8)](#previous-year-questions-8)
-- [File Systems & Disk Management (4)](#file-systems--disk-management-4)
+  - [Practice Questions (4)](#practice-questions-4)
+- [File Systems & Disk Management (9)](#file-systems--disk-management-9)
   - [Previous Year Questions (4)](#previous-year-questions-4)
+  - [Practice Questions (5)](#practice-questions-5)
 - [Process Synchronization (2)](#process-synchronization-2)
   - [Previous Year Questions (2)](#previous-year-questions-2)
 
@@ -34,9 +39,9 @@
 
 ---
 
-## Process Management & Scheduling (25)
+## Process Management & Scheduling (37)
 
-### Process States & Scheduling (21)
+### Process States & Scheduling (33)
 
 #### Previous Year Questions (21)
 
@@ -118,7 +123,7 @@
    C) Zombie processes  
    D) Orphan processes
 
-14. **Which of the following process scheduling algorithm may lead to starvation?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 206 (ET: AUST)]*  
+14. **Which of the following process scheduling algorithm may lead to starvation?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 206 (ET: AUST)], [nipu bhai mcq clouditorg exam]*  
    A) FIFO  
    B) Round Robin  
    C) Shortest Job Next  
@@ -165,6 +170,80 @@
    B) New  
    C) waiting  
    D) Running
+
+#### Practice Questions (12)
+
+1. **Which of the following is a static (as opposed to a dynamic) entity?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Task  
+   (b) Program  
+   (c) Process  
+   (d) Thread
+
+2. **If a time quantum used in round-robin preemptive CPU scheduling is allowed to grow too large, the algorithm degenerates to:** *[nipu bhai mcq clouditorg exam]*  
+   (a) Shortest-Job-First (SJF)  
+   (b) Shortest-Time-Remaining (STR)  
+   (c) Job Exclusion (JBE)  
+   (d) First-Come-First-Served (FCFS)
+
+3. **Which CPU scheduling algorithm uses a time quantum?** *[nipu bhai mcq clouditorg exam]*  
+   (a) First Come First Served  
+   (b) Shortest Job First  
+   (c) Priority scheduling  
+   (d) Round Robin
+
+4. **A process that has all the resources it needs and is waiting only to be assigned the CPU is in which state?** *[nipu bhai mcq clouditorg exam]*  
+   (a) New  
+   (b) Waiting  
+   (c) Terminated  
+   (d) Ready
+
+5. **A running process moves to the Waiting state when it:** *[nipu bhai mcq clouditorg exam]*  
+   (a) Requests an I/O operation or waits for an event  
+   (b) Is admitted into the system  
+   (c) Is selected by the scheduler dispatch  
+   (d) Finishes its execution
+
+6. **Information such as process ID, process state, priority and program counter is stored in the:** *[nipu bhai mcq clouditorg exam]*  
+   (a) Page table  
+   (b) File Allocation Table  
+   (c) Process Control Block (PCB)  
+   (d) Frame table
+
+7. **Which statement is TRUE when comparing threads with processes?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Threads take more time to create than processes  
+   (b) Threads of the same process share code, data and files  
+   (c) Context switching between threads is slower than between processes  
+   (d) Threads are heavyweight while processes are lightweight
+
+8. **In UNIX, a child process that has terminated but whose exit status has not yet been read by its parent is called a(n):** *[nipu bhai mcq clouditorg exam]*  
+   (a) Orphan process  
+   (b) Daemon process  
+   (c) Zombie process  
+   (d) Sleeping process
+
+9. **Which CPU scheduling algorithm gives each process a fixed time quantum in turn?** *[nipu bhai mcq clouditorg exam]*  
+   (a) First-Come First-Served  
+   (b) Shortest Job First  
+   (c) Priority scheduling  
+   (d) Round Robin
+
+10. **After the short-term scheduler selects a process, which module actually gives that process control of the CPU?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Dispatcher  
+   (b) Loader  
+   (c) Spooler  
+   (d) Linker
+
+11. **Which scheduling criterion is defined as the number of processes completed per unit time?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Turnaround time  
+   (b) Response time  
+   (c) Throughput  
+   (d) Waiting time
+
+12. **The maximum number of processes that can be in Ready state for a computer system with n CPUs is** *[nipu bhai mcq clouditorg exam]*  
+   (a) n  
+   (b) n^2  
+   (c) 2n  
+   (d) Independent of n
 
 ### Digital Logic Circuits (1)
 
@@ -222,7 +301,7 @@
    C) Directory  
    D) NOS
 
-## OS Concepts & Multiprogramming (20)
+## OS Concepts & Multiprogramming (33)
 
 ### Previous Year Questions (20)
 
@@ -346,6 +425,230 @@
    c. Execute more jobs in the same time  
    d. Are used only on large mainframe computers.
 
+### Practice Questions (13)
+
+1. **Which of the following services is not an operating system service?** *[nipu bhai mcq clouditorg exam]*  
+   (a) User interface  
+   (b) Program execution  
+   (c) System calls  
+   (d) Error detection
+
+2. **Which of the following best describes an operating system?** *[nipu bhai mcq clouditorg exam]*  
+   (a) A program that translates source code into machine code  
+   (b) Software that acts as an interface between the user and the computer hardware  
+   (c) A hardware chip that stores the BIOS  
+   (d) An application used only for managing files
+
+3. **When a computer is powered on, the bootstrap program that starts it is usually stored in:** *[nipu bhai mcq clouditorg exam]*  
+   (a) RAM  
+   (b) Cache memory  
+   (c) The swap area of the hard disk  
+   (d) ROM or EEPROM (firmware)
+
+4. **Which part of the operating system is loaded into memory first during booting and stays there for the whole session?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Kernel  
+   (b) Shell  
+   (c) Terminal  
+   (d) Text editor
+
+5. **A user program asks the operating system for a service, such as reading a file, through a:** *[nipu bhai mcq clouditorg exam]*  
+   (a) Bootstrap loader  
+   (b) Page table  
+   (c) System call  
+   (d) Device controller
+
+6. **In which type of kernel are most operating system services run in a separate address space from the core kernel?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Monolithic kernel  
+   (b) Microkernel  
+   (c) Batch kernel  
+   (d) Spooling kernel
+
+7. **The program that reads and interprets the commands typed by a user is called the:** *[nipu bhai mcq clouditorg exam]*  
+   (a) Shell  
+   (b) Kernel  
+   (c) Loader  
+   (d) Linker
+
+8. **In a batch operating system:** *[nipu bhai mcq clouditorg exam]*  
+   (a) Users interact with the computer directly through a terminal  
+   (b) Every task must respond within a strict time limit  
+   (c) Users prepare jobs offline and submit them to an operator, with no direct interaction  
+   (d) Processors in different machines share the workload
+
+9. **Which type of operating system suits military and space systems, where input must be processed within a very short, fixed time?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Batch OS  
+   (b) Time-sharing OS  
+   (c) Network OS  
+   (d) Real-time OS
+
+10. **Which statement about a 64-bit operating system is correct?** *[nipu bhai mcq clouditorg exam]*  
+   (a) It can run only on a 32-bit processor  
+   (b) It can address far more RAM than a 32-bit operating system  
+   (c) It processes only 32 bits of data at a time  
+   (d) It cannot run any 64-bit applications
+
+11. **The main advantage of multiprogramming is that it:** *[nipu bhai mcq clouditorg exam]*  
+   (a) Keeps the CPU busy by always having a job to run, increasing CPU utilization  
+   (b) Allows only one program in memory at a time  
+   (c) Removes the need for an operating system  
+   (d) Requires at least two processors
+
+12. **The ability of a computer system to use two or more CPUs at the same time is called:** *[nipu bhai mcq clouditorg exam]*  
+   (a) Multiprogramming  
+   (b) Multithreading  
+   (c) Batch processing  
+   (d) Multiprocessing
+
+13. **Initial program needed for computer start-up is** *[nipu bhai mcq clouditorg exam]*  
+   (a) Firmware  
+   (b) BIOS  
+   (c) Bootstrap program  
+   (d) Kernel
+
+## Virtual Memory & Paging (23)
+
+### Previous Year Questions (14)
+
+1. **Which memory allocation strategy selects the smallest free block that fits a request?** *[Assistant Maintenance Engineer 28-11-2026]*  
+   A) First Fit  
+   B) Worst Fit  
+   C) Best Fit  
+   D) Next Fit
+
+2. **To keep track of how many frames have been allocated, how many are there, and how many are available, operating system maintain a—** *[Combined Bank Officer (IT) 04.10.2024 compact it 12 (ET: BIBM)]*  
+   (a) Memory table  
+   (b) Page table  
+   (c) mapping table  
+   (d) frame table
+
+3. **Which of the following page replacement algorithms suffers from Belady’s anomaly?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
+   a) FIFO  
+   b) LRU  
+   c) Optimal Page Replacement  
+   d) Both LRU and FIFO
+
+4. **A CPU generates 32-bit virtual addresses. The page size is 4 KB. The processor has a translation look-aside buffer (TLB) which can hold a total of 128 page table entries and is 4-way set associative. The minimum size of the TLB tag is:** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 24 (ET: BIBM)]*  
+   (a) 11 bits  
+   (b) 13 bits  
+   (c) 15 bits  
+   (d) 20 bits
+
+5. **Logical Memory is broken into blocks of the same size called-** *[NPCBL Executive Trainee (Software) 2023 compact it 38 (ET: N/A)]*  
+   a) Frames  
+   b) Pages  
+   c) raids  
+   d) Blocks
+
+6. **What is the relationship between Paging and Virtual memory?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 45 (ET: N/A)]*  
+   (ক) Virtual memory came before Paging  
+   (খ) When pages are created in disks, it is called a virtual memory  
+   (গ) Virtual memory can never be implemented without paging  
+   (ঘ) Both have the same concepts
+
+7. **Consider a virtual memory system with FIFO page replacement policy. For an arbitrary page access pattern, increasing the number of page frames in main memory will–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 127 (ET: N/A)]*  
+   a) Always decrease the number of page faults  
+   b) Always increase the number of page faults  
+   c) Sometimes increase the number of page faults  
+   d) Never affect the number of page faults
+
+8. **Applying the LRU page replacement to the reference string 1 2 4 5 2 1 2 4. The main memory can accommodate pages and it already has pages and 2. Pape I came in before page 2 How many page faults will court?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 128 (ET: N/A)]*  
+   a) 3  
+   b) 4  
+   c) 5  
+   d) 6
+
+9. **Consider a virtual memory system where three pages are allocated for real memory. If the page replacement algorithm used is FIFO, how many page replacements take place for the access sequence: 1, 3, 2, 1, 4, 5, 2, 3, 4, 5?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 90 (ET: N/A)]*  
+   a. 2  
+   b. 3  
+   c. 4  
+   d. 6
+
+10. **Virtual memory located on:** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 171 (ET: N/A)]*  
+   a) RAM  
+   b) CPU  
+   c) Flash drive  
+   d) Hard drive
+
+11. **Virtually memory হিসেবে RAM এর পাশাপাশি কোনটি ব্যবহার হয়?** *[BPSC Assistant Network Engineer 2019 compact it 196 (ET: N/A)]*  
+   A) Cache  
+   B) CPU Register  
+   C) CD-ROM  
+   D) Hard disk
+
+12. **Memory management scheme by which a computer stores and retrieves data from secondary storage for use in main memory is-** *[Combined Bank Senior Officer (IT) 2018 compact it 223 (ET: DU)]*  
+   A) Paging  
+   B) Scheduling  
+   C) Batch processing  
+   D) Virtual storage
+
+13. **Swap space exists in ---** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 260 (ET: N/A)]*  
+   A) CPU  
+   B) random memory  
+   C) primary memory  
+   D) secondary memory
+
+14. **A page fault occurs ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 270 (ET: N/A)]*  
+   a. When the page is not in the memory  
+   b. When the page is in the memory  
+   c. When the process inters into the blocked state  
+   d. When the process is in the ready state
+
+### Practice Questions (9)
+
+1. **Thrashing in an operating system refers to:** *[nipu bhai mcq clouditorg exam]*  
+   (a) CPU overheating  
+   (b) Excessive paging that degrades performance  
+   (c) A deadlock between processes  
+   (d) A virus attack
+
+2. **Which memory management technique divides memory into fixed-size blocks?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Segmentation  
+   (b) Paging  
+   (c) Overlaying  
+   (d) Swapping only
+
+3. **The address generated by the CPU, which is mapped to a physical address at run time, is also known as a:** *[nipu bhai mcq clouditorg exam]*  
+   (a) Absolute address  
+   (b) Virtual address  
+   (c) Frame address  
+   (d) Symbolic address
+
+4. **Which hardware unit translates virtual addresses into physical addresses while a program is running?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Memory Management Unit (MMU)  
+   (b) Arithmetic Logic Unit (ALU)  
+   (c) DMA controller  
+   (d) Program counter
+
+5. **In paging, physical memory is divided into fixed-size blocks called ______, and logical memory is divided into blocks of the same size called ______.** *[nipu bhai mcq clouditorg exam]*  
+   (a) pages, frames  
+   (b) segments, pages  
+   (c) sectors, tracks  
+   (d) frames, pages
+
+6. **In demand paging, the lazy swapper brings a page into memory:** *[nipu bhai mcq clouditorg exam]*  
+   (a) Only when that page is actually needed  
+   (b) All pages of the process at once, before execution  
+   (c) Only pages that were modified  
+   (d) In random order at fixed intervals
+
+7. **Which page replacement algorithm replaces the page that has not been used for the longest period of time?** *[nipu bhai mcq clouditorg exam]*  
+   (a) FIFO  
+   (b) LRU  
+   (c) Optimal  
+   (d) MFU
+
+8. **Why is the Optimal page replacement algorithm considered the best?** *[nipu bhai mcq clouditorg exam]*  
+   (a) It is easiest to implement  
+   (b) It uses past information  
+   (c) It replaces the page that will not be used for the longest time in future  
+   (d) It uses queue
+
+9. **Which is a disadvantage of FIFO page replacement?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Uses future knowledge  
+   (b) Suffers from Belady's Anomaly  
+   (c) Always gives optimal result  
+   (d) Requires stack implementation
+
 ## Linux Commands & Administration (16)
 
 ### Linux/UNIX Commands & Administration (14)
@@ -468,95 +771,7 @@
    C) IPCONFIG  
    D) WINTPCFG
 
-## Virtual Memory & Paging (14)
-
-### Previous Year Questions (14)
-
-1. **Which memory allocation strategy selects the smallest free block that fits a request?** *[Assistant Maintenance Engineer 28-11-2026]*  
-   A) First Fit  
-   B) Worst Fit  
-   C) Best Fit  
-   D) Next Fit
-
-2. **To keep track of how many frames have been allocated, how many are there, and how many are available, operating system maintain a—** *[Combined Bank Officer (IT) 04.10.2024 compact it 12 (ET: BIBM)]*  
-   (a) Memory table  
-   (b) Page table  
-   (c) mapping table  
-   (d) frame table
-
-3. **Which of the following page replacement algorithms suffers from Belady’s anomaly?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
-   a) FIFO  
-   b) LRU  
-   c) Optimal Page Replacement  
-   d) Both LRU and FIFO
-
-4. **A CPU generates 32-bit virtual addresses. The page size is 4 KB. The processor has a translation look-aside buffer (TLB) which can hold a total of 128 page table entries and is 4-way set associative. The minimum size of the TLB tag is:** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 24 (ET: BIBM)]*  
-   (a) 11 bits  
-   (b) 13 bits  
-   (c) 15 bits  
-   (d) 20 bits
-
-5. **Logical Memory is broken into blocks of the same size called-** *[NPCBL Executive Trainee (Software) 2023 compact it 38 (ET: N/A)]*  
-   a) Frames  
-   b) Pages  
-   c) raids  
-   d) Blocks
-
-6. **What is the relationship between Paging and Virtual memory?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 45 (ET: N/A)]*  
-   (ক) Virtual memory came before Paging  
-   (খ) When pages are created in disks, it is called a virtual memory  
-   (গ) Virtual memory can never be implemented without paging  
-   (ঘ) Both have the same concepts
-
-7. **Consider a virtual memory system with FIFO page replacement policy. For an arbitrary page access pattern, increasing the number of page frames in main memory will–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 127 (ET: N/A)]*  
-   a) Always decrease the number of page faults  
-   b) Always increase the number of page faults  
-   c) Sometimes increase the number of page faults  
-   d) Never affect the number of page faults
-
-8. **Applying the LRU page replacement to the reference string 1 2 4 5 2 1 2 4. The main memory can accommodate pages and it already has pages and 2. Pape I came in before page 2 How many page faults will court?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 128 (ET: N/A)]*  
-   a) 3  
-   b) 4  
-   c) 5  
-   d) 6
-
-9. **Consider a virtual memory system where three pages are allocated for real memory. If the page replacement algorithm used is FIFO, how many page replacements take place for the access sequence: 1, 3, 2, 1, 4, 5, 2, 3, 4, 5?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 90 (ET: N/A)]*  
-   a. 2  
-   b. 3  
-   c. 4  
-   d. 6
-
-10. **Virtual memory located on:** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 171 (ET: N/A)]*  
-   a) RAM  
-   b) CPU  
-   c) Flash drive  
-   d) Hard drive
-
-11. **Virtually memory হিসেবে RAM এর পাশাপাশি কোনটি ব্যবহার হয়?** *[BPSC Assistant Network Engineer 2019 compact it 196 (ET: N/A)]*  
-   A) Cache  
-   B) CPU Register  
-   C) CD-ROM  
-   D) Hard disk
-
-12. **Memory management scheme by which a computer stores and retrieves data from secondary storage for use in main memory is-** *[Combined Bank Senior Officer (IT) 2018 compact it 223 (ET: DU)]*  
-   A) Paging  
-   B) Scheduling  
-   C) Batch processing  
-   D) Virtual storage
-
-13. **Swap space exists in ---** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 260 (ET: N/A)]*  
-   A) CPU  
-   B) random memory  
-   C) primary memory  
-   D) secondary memory
-
-14. **A page fault occurs ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 270 (ET: N/A)]*  
-   a. When the page is not in the memory  
-   b. When the page is in the memory  
-   c. When the process inters into the blocked state  
-   d. When the process is in the ready state
-
-## Deadlock (8)
+## Deadlock (12)
 
 ### Previous Year Questions (8)
 
@@ -621,7 +836,33 @@
    (c) System calls  
    (d) Special program
 
-## File Systems & Disk Management (4)
+### Practice Questions (4)
+
+1. **Which of the following is NOT a necessary condition for deadlock?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Hold and wait  
+   (b) Mutual exclusion  
+   (c) Circular wait  
+   (d) Preemption
+
+2. **Which of the following is NOT one of the four necessary conditions for a deadlock?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Mutual exclusion  
+   (b) Hold and wait  
+   (c) Preemption  
+   (d) Circular wait
+
+3. **Banker's algorithm is used for:** *[nipu bhai mcq clouditorg exam]*  
+   (a) Deadlock avoidance  
+   (b) Page replacement  
+   (c) Disk scheduling  
+   (d) CPU scheduling
+
+4. **Requiring every process to request resources in a fixed, increasing order of resource types prevents which deadlock condition?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Mutual exclusion  
+   (b) Hold and wait  
+   (c) No preemption  
+   (d) Circular wait
+
+## File Systems & Disk Management (9)
 
 ### Previous Year Questions (4)
 
@@ -648,6 +889,38 @@
    b. System file  
    c. Hypertext file  
    d. Image Color Matching Profile file
+
+### Practice Questions (5)
+
+1. **The time taken by a disk's read/write head to move to the required track is called:** *[nipu bhai mcq clouditorg exam]*  
+   (a) Latency time  
+   (b) Seek time  
+   (c) Transfer time  
+   (d) Rotational delay
+
+2. **FAT stands for** *[nipu bhai mcq clouditorg exam]*  
+   (a) File Allocation Tree  
+   (b) File Allocation Table  
+   (c) File Allocation Graph  
+   (d) All of the above
+
+3. **Maximum size supported by FAT (as given)** *[nipu bhai mcq clouditorg exam]*  
+   (a) 8GB  
+   (b) 4GB  
+   (c) 4TB  
+   (d) None of the above
+
+4. **NTFS refers to** *[nipu bhai mcq clouditorg exam]*  
+   (a) New Technology File System  
+   (b) New Tree File System  
+   (c) New Table type File System  
+   (d) Both A and C
+
+5. **Maximum size supported by NTFS (as per provided key)** *[nipu bhai mcq clouditorg exam]*  
+   (a) 4GB  
+   (b) 16TB  
+   (c) 64TB  
+   (d) 8TB
 
 ## Process Synchronization (2)
 

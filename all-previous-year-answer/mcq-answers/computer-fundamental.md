@@ -1,16 +1,18 @@
 <!-- TOC START -->
-**Table of Contents** — 6 subtopics · 192 questions
+**Table of Contents** — 6 subtopics · 197 questions
 
-- [Hardware Components & Peripherals (83)](#hardware-components--peripherals-83)
-  - [Hardware Components & Peripherals (61)](#hardware-components--peripherals-61)
+- [Hardware Components & Peripherals (84)](#hardware-components--peripherals-84)
+  - [Hardware Components & Peripherals (62)](#hardware-components--peripherals-62)
     - [Previous Year Questions (61)](#previous-year-questions-61)
+    - [Practice Questions (1)](#practice-questions-1)
   - [Off-topic / Misplaced Questions (22)](#off-topic--misplaced-questions-22)
     - [Previous Year Questions (22)](#previous-year-questions-22)
-- [Software Types & Classification (40)](#software-types--classification-40)
+- [Software Types & Classification (41)](#software-types--classification-41)
   - [Previous Year Questions (40)](#previous-year-questions-40)
-- [Computer Fundamentals & Generations (33)](#computer-fundamentals--generations-33)
+  - [Practice Questions (1)](#practice-questions-1-1)
+- [Computer Fundamentals & Generations (36)](#computer-fundamentals--generations-36)
   - [Previous Year Questions (30)](#previous-year-questions-30)
-  - [Practice Questions (3)](#practice-questions-3)
+  - [Practice Questions (6)](#practice-questions-6)
 - [ICT & Emerging Technology (17)](#ict--emerging-technology-17)
   - [Previous Year Questions (17)](#previous-year-questions-17)
 - [Acronyms & Abbreviations (14)](#acronyms--abbreviations-14)
@@ -22,9 +24,9 @@
 
 ---
 
-## Hardware Components & Peripherals (83)
+## Hardware Components & Peripherals (84)
 
-### Hardware Components & Peripherals (61)
+### Hardware Components & Peripherals (62)
 
 #### Previous Year Questions (61)
 
@@ -578,6 +580,17 @@
    answer: খ — microphone
    explanation: Microphone is an input device used to input audio; monitor, printer and speaker are output devices.
 
+#### Practice Questions (1)
+
+1. **কম্পিউটারের মস্তিষ্ক বলা হয় কোন অংশকে?** *[nipu bhai mcq clouditorg exam]*  
+   (a) RAM  
+   (b) Monitor  
+   (c) CPU  
+   (d) Hard Disk
+
+   answer: c — CPU
+   explanation: CPU (Central Processing Unit) কম্পিউটারের সব গাণিতিক ও যৌক্তিক কাজ সম্পন্ন করে বলে একে কম্পিউটারের মস্তিষ্ক বলা হয়।
+
 ### Off-topic / Misplaced Questions (22)
 
 #### Previous Year Questions (22)
@@ -769,7 +782,7 @@ int main ()\{
    answer: B — Extern  
    explanation: extern gives a name external linkage so it is visible across all files of the program.
 
-## Software Types & Classification (40)
+## Software Types & Classification (41)
 
 ### Previous Year Questions (40)
 
@@ -1133,7 +1146,18 @@ int main ()\{
    answer: b — Firmware  
    explanation: Firmware is software stored permanently in ROM or flash inside a microprocessor-based device to drive its hardware.
 
-## Computer Fundamentals & Generations (33)
+### Practice Questions (1)
+
+1. **A program written in a high-level language, before it is compiled, is called a(n):** *[nipu bhai mcq clouditorg exam]*  
+   (a) Object program  
+   (b) Source program  
+   (c) Executable program  
+   (d) Machine code
+
+   answer: b — Source program
+   explanation: The original human-written program is the source program. After compiling it becomes an object program or machine code.
+
+## Computer Fundamentals & Generations (36)
 
 ### Previous Year Questions (30)
 
@@ -1407,7 +1431,7 @@ int main ()\{
    answer: a — Bit  
    explanation: A bit holds a single 0 or 1 and is the smallest unit of data; 4 bits make a nibble and 8 make a byte.
 
-### Practice Questions (3)
+### Practice Questions (6)
 
 1. **Which of the following computers is least powerful?** *[nipu bhai mcq 195]*  
    (a) Minicomputer  
@@ -1435,6 +1459,33 @@ int main ()\{
 
    answer: d — Useful over wider ranges of problem types
    explanation: Digital computers can be programmed to solve almost any kind of problem, while an analog computer is built for a narrow set of problems.
+
+4. **In which aspect are analog computers better than digital?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Speed  
+   (b) Accuracy  
+   (c) Reliability  
+   (d) Automatic
+
+   answer: a — Speed
+   explanation: Analog computers work on continuous signals and compute in parallel, so they are faster; digital computers are more accurate (the source key said Accuracy, which is wrong).
+
+5. **Fourth-generation computers are mainly based on:** *[nipu bhai mcq clouditorg exam]*  
+   (a) Vacuum tubes  
+   (b) Transistors  
+   (c) VLSI circuits  
+   (d) Artificial intelligence
+
+   answer: c — VLSI circuits
+   explanation: Generation 1 used vacuum tubes, 2 transistors, 3 integrated circuits, 4 VLSI, and generation 5 is based on artificial intelligence.
+
+6. **Which of the following is NOT one of the main functional units of a computer?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Input unit  
+   (b) Arithmetic & Logic Unit  
+   (c) Control unit  
+   (d) Compiler
+
+   answer: d — Compiler
+   explanation: The functional units are input, memory, ALU, control and output. A compiler is software, not a hardware functional unit.
 
 ## ICT & Emerging Technology (17)
 

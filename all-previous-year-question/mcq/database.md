@@ -1,64 +1,64 @@
 <!-- TOC START -->
-**Table of Contents** — 15 subtopics · 504 questions
+**Table of Contents** — 15 subtopics · 553 questions
 
-- [SQL Commands & Queries (118)](#sql-commands--queries-118)
-  - [SQL Commands & Query Writing (101)](#sql-commands--query-writing-101)
+- [SQL Commands & Queries (130)](#sql-commands--queries-130)
+  - [SQL Commands & Query Writing (113)](#sql-commands--query-writing-113)
     - [Previous Year Questions (65)](#previous-year-questions-65)
-    - [Practice Questions (36)](#practice-questions-36)
+    - [Practice Questions (48)](#practice-questions-48)
   - [SQL Query Output Analysis & Tracing (9)](#sql-query-output-analysis--tracing-9)
     - [Previous Year Questions (9)](#previous-year-questions-9)
   - [Off-topic / Misplaced (DBMS & Relational Concepts) (8)](#off-topic--misplaced-dbms--relational-concepts-8)
     - [Previous Year Questions (8)](#previous-year-questions-8)
-- [DBMS Concepts & Architecture (67)](#dbms-concepts--architecture-67)
-  - [DBMS Concepts, Architecture & Administration (50)](#dbms-concepts-architecture--administration-50)
+- [DBMS Concepts & Architecture (83)](#dbms-concepts--architecture-83)
+  - [DBMS Concepts, Architecture & Administration (64)](#dbms-concepts-architecture--administration-64)
     - [Previous Year Questions (31)](#previous-year-questions-31)
-    - [Practice Questions (19)](#practice-questions-19)
-  - [File Processing & Data Organization (14)](#file-processing--data-organization-14)
+    - [Practice Questions (33)](#practice-questions-33)
+  - [File Processing & Data Organization (16)](#file-processing--data-organization-16)
     - [Previous Year Questions (6)](#previous-year-questions-6)
-    - [Practice Questions (8)](#practice-questions-8)
+    - [Practice Questions (10)](#practice-questions-10)
   - [Off-topic / Misplaced (3)](#off-topic--misplaced-3)
     - [Previous Year Questions (3)](#previous-year-questions-3)
-- [Normalization (54)](#normalization-54)
+- [Normalization (57)](#normalization-57)
   - [Previous Year Questions (21)](#previous-year-questions-21)
-  - [Practice Questions (33)](#practice-questions-33)
-- [Keys in DBMS (44)](#keys-in-dbms-44)
-  - [Keys, Constraints & Uniqueness (42)](#keys-constraints--uniqueness-42)
+  - [Practice Questions (36)](#practice-questions-36)
+- [Keys in DBMS (47)](#keys-in-dbms-47)
+  - [Keys, Constraints & Uniqueness (45)](#keys-constraints--uniqueness-45)
     - [Previous Year Questions (15)](#previous-year-questions-15)
-    - [Practice Questions (27)](#practice-questions-27)
+    - [Practice Questions (30)](#practice-questions-30)
   - [Off-topic / Misplaced (2)](#off-topic--misplaced-2)
     - [Previous Year Questions (2)](#previous-year-questions-2)
 - [Model Test: BB AD (ICT) Exam Two — Database Management (40)](#model-test-bb-ad-ict-exam-two--database-management-40)
   - [Previous Year Questions (40)](#previous-year-questions-40)
-- [Relational Model & Terminology (33)](#relational-model--terminology-33)
-  - [Relational Model Fundamentals (32)](#relational-model-fundamentals-32)
+- [Relational Model & Terminology (39)](#relational-model--terminology-39)
+  - [Relational Model Fundamentals (38)](#relational-model-fundamentals-38)
     - [Previous Year Questions (9)](#previous-year-questions-9-1)
-    - [Practice Questions (23)](#practice-questions-23)
+    - [Practice Questions (29)](#practice-questions-29)
   - [Off-topic / Misplaced (Networking/Hardware) (1)](#off-topic--misplaced-networkinghardware-1)
     - [Previous Year Questions (1)](#previous-year-questions-1)
-- [ER Diagram & Data Modeling (32)](#er-diagram--data-modeling-32)
+- [ER Diagram & Data Modeling (36)](#er-diagram--data-modeling-36)
   - [Previous Year Questions (11)](#previous-year-questions-11)
-  - [Practice Questions (21)](#practice-questions-21)
+  - [Practice Questions (25)](#practice-questions-25)
 - [Concurrency Control & Locking (30)](#concurrency-control--locking-30)
   - [Previous Year Questions (5)](#previous-year-questions-5)
-  - [Practice Questions (25)](#practice-questions-25)
-- [Transaction Management & ACID (26)](#transaction-management--acid-26)
-  - [ACID Properties & Transaction Control (25)](#acid-properties--transaction-control-25)
+  - [Practice Questions (25)](#practice-questions-25-1)
+- [Transaction Management & ACID (28)](#transaction-management--acid-28)
+  - [ACID Properties & Transaction Control (27)](#acid-properties--transaction-control-27)
     - [Previous Year Questions (15)](#previous-year-questions-15-1)
-    - [Practice Questions (10)](#practice-questions-10)
+    - [Practice Questions (12)](#practice-questions-12)
   - [Off-topic / Misplaced (SQL Clause) (1)](#off-topic--misplaced-sql-clause-1)
     - [Previous Year Questions (1)](#previous-year-questions-1-1)
 - [PL/SQL & Triggers (14)](#plsql--triggers-14)
   - [Previous Year Questions (7)](#previous-year-questions-7)
   - [Practice Questions (7)](#practice-questions-7)
+- [Data Warehousing & Data Mining (13)](#data-warehousing--data-mining-13)
+  - [Previous Year Questions (10)](#previous-year-questions-10)
+  - [Practice Questions (3)](#practice-questions-3)
 - [Indexing & Query Optimization (12)](#indexing--query-optimization-12)
   - [Previous Year Questions (7)](#previous-year-questions-7-1)
   - [Practice Questions (5)](#practice-questions-5)
-- [Data Warehousing & Data Mining (11)](#data-warehousing--data-mining-11)
-  - [Previous Year Questions (10)](#previous-year-questions-10)
-  - [Practice Questions (1)](#practice-questions-1)
-- [SQL Joins (11)](#sql-joins-11)
+- [SQL Joins (12)](#sql-joins-12)
   - [Previous Year Questions (4)](#previous-year-questions-4)
-  - [Practice Questions (7)](#practice-questions-7-1)
+  - [Practice Questions (8)](#practice-questions-8)
 - [Database Fundamentals & SQL (7)](#database-fundamentals--sql-7)
   - [SQL Query Writing Tasks (5)](#sql-query-writing-tasks-5)
     - [Previous Year Questions (5)](#previous-year-questions-5-1)
@@ -71,9 +71,9 @@
 
 ---
 
-## SQL Commands & Queries (118)
+## SQL Commands & Queries (130)
 
-### SQL Commands & Query Writing (101)
+### SQL Commands & Query Writing (113)
 
 #### Previous Year Questions (65)
 
@@ -83,7 +83,7 @@
    C) DELETE  
    D) REMOVE
 
-2. **Which SQL command is used to give user permission to access a table?** *[Senior Officer (IT) 2026 nipu bhai mcq 346], [Senior Officer (IT) 2026 nipu bhai mcq 363]*  
+2. **Which SQL command is used to give user permission to access a table?** *[Senior Officer (IT) 2026 nipu bhai mcq 346], [Senior Officer (IT) 2026 nipu bhai mcq 363], [nipu bhai mcq clouditorg exam]*  
    (a) GRANT  
    (b) REVOKE  
    (c) COMMIT  
@@ -95,25 +95,25 @@
    (c) QUERY  
    (d) None of the above
 
-4. **Which SQL clause is used to filter rows (records) in a query?** *[Senior Officer (IT) 2026 nipu bhai mcq 348], [Senior Officer (IT) 2026 nipu bhai mcq 363]*  
+4. **Which SQL clause is used to filter rows (records) in a query?** *[Senior Officer (IT) 2026 nipu bhai mcq 348], [Senior Officer (IT) 2026 nipu bhai mcq 363], [nipu bhai mcq clouditorg exam]*  
    (a) SELECT  
    (b) WHERE  
    (c) ORDER BY  
    (d) GROUP BY
 
-5. **Which symbol is used as a wildcard in SQL LIKE operator?** *[Senior Officer (IT) 2026 nipu bhai mcq 348], [Senior Officer (IT) 2026 nipu bhai mcq 363]*  
+5. **Which symbol is used as a wildcard in SQL LIKE operator?** *[Senior Officer (IT) 2026 nipu bhai mcq 348], [Senior Officer (IT) 2026 nipu bhai mcq 363], [nipu bhai mcq clouditorg exam]*  
    (a) #  
    (b) %  
    (c) &  
    (d) @
 
-6. **If you want to sort the results of a student list query based on their GPA from highest to lowest, which clause would you append?** *[Combined Bank Officer (IT) 2026 nipu bhai mcq 352], [Combined Bank Officer (IT) 2026 nipu bhai mcq 364]*  
+6. **If you want to sort the results of a student list query based on their GPA from highest to lowest, which clause would you append?** *[Combined Bank Officer (IT) 2026 nipu bhai mcq 352], [Combined Bank Officer (IT) 2026 nipu bhai mcq 364], [nipu bhai mcq clouditorg exam]*  
    (a) GROUP BY GPA ASC  
    (b) ORDER BY GPA DESC  
    (c) SORT BY GPA  
    (d) HAVING GPA HIGHEST
 
-7. **Which SQL command is used to retrieve data from a database?** *[Senior Officer (IT) 2026 nipu bhai mcq 363]*  
+7. **Which SQL command is used to retrieve data from a database?** *[Senior Officer (IT) 2026 nipu bhai mcq 363], [nipu bhai mcq clouditorg exam]*  
    (a) INSERT  
    (b) UPDATE  
    (c) SELECT  
@@ -125,31 +125,31 @@
    (c) With  
    (d) Select
 
-9. **Which language is used to manage databases?** *[Officer (IT) 2026 nipu bhai mcq 364]*  
+9. **Which language is used to manage databases?** *[Officer (IT) 2026 nipu bhai mcq 364], [nipu bhai mcq clouditorg exam]*  
    (a) HTML  
    (b) SQL  
    (c) XML  
    (d) JAVA
 
-10. **Which command is used to remove a table?** *[Officer (IT) 2026 nipu bhai mcq 364]*  
+10. **Which command is used to remove a table?** *[Officer (IT) 2026 nipu bhai mcq 364], [nipu bhai mcq clouditorg exam]*  
    (a) DELETE  
    (b) DROP  
    (c) REMOVE  
    (d) Truncate
 
-11. **Which clause is executed first in an SQL query?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xix (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 2025 nipu bhai mcq 347], [Bangladesh Bank Assistant Director (ICT) 2025 nipu bhai mcq 364]*  
+11. **Which clause is executed first in an SQL query?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xix (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 2025 nipu bhai mcq 347], [Bangladesh Bank Assistant Director (ICT) 2025 nipu bhai mcq 364], [nipu bhai mcq clouditorg exam]*  
    (a) WHERE  
    (b) SELECT  
    (c) FROM  
    (d) ORDER BY
 
-12. **Which of the following is a DML (Data Manipulation Language) command?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xix (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 2025 nipu bhai mcq 345], [Bangladesh Bank Assistant Director (ICT) 2025 nipu bhai mcq 364]*  
+12. **Which of the following is a DML (Data Manipulation Language) command?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xix (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 2025 nipu bhai mcq 345], [Bangladesh Bank Assistant Director (ICT) 2025 nipu bhai mcq 364], [nipu bhai mcq clouditorg exam]*  
    (a) CREATE  
    (b) DELETE  
    (c) DROP  
    (d) ALTER
 
-13. **Which of the following is a command of Data Definition Language (DDL)?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 2025 nipu bhai mcq 345], [Bangladesh Bank Assistant Director (ICT) 2025 nipu bhai mcq 364]*  
+13. **Which of the following is a command of Data Definition Language (DDL)?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 2025 nipu bhai mcq 345], [Bangladesh Bank Assistant Director (ICT) 2025 nipu bhai mcq 364], [nipu bhai mcq clouditorg exam]*  
    (a) SELECT  
    (b) INSERT  
    (c) UPDATE  
@@ -336,7 +336,7 @@
    (c) drop  
    (d) grant
 
-42. **In SQL, the ________ command is used to recompile a view.** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 206 (ET: AUST)], [Probashi Kallyan Bank Assistant Programmer: 2019 compact it 216 (ET: AUST)]*  
+42. **In SQL, the ________ command is used to recompile a view.** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 206 (ET: AUST)], [Probashi Kallyan Bank Assistant Programmer: 2019 compact it 216 (ET: AUST)], [nipu bhai mcq clouditorg exam]*  
    A) COMPILE VIEW  
    B) DEFINE VIEW  
    C) ALTER VIEW  
@@ -480,7 +480,7 @@
    (c) DROP  
    (d) TRUNCATE
 
-#### Practice Questions (36)
+#### Practice Questions (48)
 
 1. **The database language that allows you to access or maintain data in a database** *[nipu bhai mcq 346]*  
    (a) DCL  
@@ -702,6 +702,78 @@
    (c) NULL values are ignored  
    (d) Query returns error
 
+37. **After groups have been established, SQL applies predicates in the ________ clause, allowing aggregate functions to be used.** *[nipu bhai mcq clouditorg exam]*  
+   (a) Having  
+   (b) Where  
+   (c) With  
+   (d) Select
+
+38. **Which SQL command removes a table's structure and data completely?** *[nipu bhai mcq clouditorg exam]*  
+   (a) TRUNCATE  
+   (b) DELETE  
+   (c) DROP  
+   (d) REMOVE
+
+39. **Which SQL clause is used to filter groups created by GROUP BY?** *[nipu bhai mcq clouditorg exam]*  
+   (a) ORDER BY  
+   (b) WHERE  
+   (c) LIMIT  
+   (d) HAVING
+
+40. **Query replacement: SELECT name FROM instructor1 WHERE salary\<=100000 AND salary>=90000** *[nipu bhai mcq clouditorg exam]*  
+   (a) salary BETWEEN 100000 AND 90000  
+   (b) salary BETWEEN 90000 AND 100000 (instructor|)  
+   (c) salary BETWEEN 90000 AND 100000 (instructor1)  
+   (d) salary\<=90000 AND salary>=100000
+
+41. **Command used to remove/delete a relation from SQL database** *[nipu bhai mcq clouditorg exam]*  
+   (a) Delete  
+   (b) Drop  
+   (c) Remove  
+   (d) All of the above
+
+42. **SQL stands for** *[nipu bhai mcq clouditorg exam]*  
+   (a) Standard query language  
+   (b) Sequential query language  
+   (c) Structured query language  
+   (d) Server-side query language
+
+43. **Which statement possibly contains an error?** *[nipu bhai mcq clouditorg exam]*  
+   (a) select \* from emp where empid = 10003;  
+   (b) select empid from emp where empid = 10006;  
+   (c) select empid from emp;  
+   (d) select empid where empid = 1009 and Lastname = 'GELLER';
+
+44. **LIKE blank to match dept_name ending with "Computer Science"** *[nipu bhai mcq clouditorg exam]*  
+   (a) &  
+   (b) _  
+   (c) %  
+   (d) $
+
+45. **ORDER BY salary ____, name ____ for high-to-low salary and A-Z name** *[nipu bhai mcq clouditorg exam]*  
+   (a) Ascending, Descending  
+   (b) Asc, Desc  
+   (c) Desc, Asc  
+   (d) All of the above
+
+46. **Which is a Data Manipulation Command?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Create  
+   (b) Alter  
+   (c) Delete  
+   (d) All of the above
+
+47. **Which is a Data Definition Language command?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Create  
+   (b) Update  
+   (c) Delete  
+   (d) Merge
+
+48. **Command used to delete an existing row in a table** *[nipu bhai mcq clouditorg exam]*  
+   (a) Delete  
+   (b) Update  
+   (c) Insert  
+   (d) None of the above
+
 ### SQL Query Output Analysis & Tracing (9)
 
 #### Previous Year Questions (9)
@@ -854,9 +926,9 @@
    c. ORDBMS  
    d. All of these
 
-## DBMS Concepts & Architecture (67)
+## DBMS Concepts & Architecture (83)
 
-### DBMS Concepts, Architecture & Administration (50)
+### DBMS Concepts, Architecture & Administration (64)
 
 #### Previous Year Questions (31)
 
@@ -872,7 +944,7 @@
    গ) Java  
    ঘ) Linux
 
-3. **Data about data is called-** *[Combined Bank Officer (IT) 04.10.2024 compact it 16 (ET: BIBM)]*  
+3. **Data about data is called-** *[Combined Bank Officer (IT) 04.10.2024 compact it 16 (ET: BIBM)], [nipu bhai mcq clouditorg exam]*  
    (a) Data dictionary  
    (b) Data bank  
    (c) Meta Data  
@@ -959,7 +1031,7 @@
    (c) High Priority Process  
    (d) Batch Process
 
-18. **Which one of the following is a No-SQL Database?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 103 (ET: N/A)], [Senior Officer (IT) 2021 nipu bhai mcq 366]*  
+18. **Which one of the following is a No-SQL Database?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 103 (ET: N/A)], [Senior Officer (IT) 2021 nipu bhai mcq 366], [nipu bhai mcq clouditorg exam]*  
    (a) MongoDB  
    (b) CasperDB  
    (c) ZBase  
@@ -1043,7 +1115,7 @@
    (c) Oracle  
    (d) PostgreSQL
 
-#### Practice Questions (19)
+#### Practice Questions (33)
 
 1. **What is the primary difference between a file system and a DBMS in terms of data organization?** *[nipu bhai mcq 324]*  
    (a) File systems primarily manage data in a hierarchical structure of files and directories, while DBMSs manage structured data with defined relationships.  
@@ -1135,7 +1207,7 @@
    (c) External level data hiding  
    (d) None of the above
 
-16. **____ is a database management system which supports multiple users concurrently.** *[nipu bhai mcq 368]*  
+16. **____ is a database management system which supports multiple users concurrently.** *[nipu bhai mcq 368], [nipu bhai mcq clouditorg exam]*  
    (a) distributed database system  
    (b) multiuser database system  
    (c) single-user database system  
@@ -1159,7 +1231,91 @@
    (c) Defining the schema  
    (d) Data access through authorization
 
-### File Processing & Data Organization (14)
+20. **Copies of same data at multiple places is** *[nipu bhai mcq clouditorg exam]*  
+   (a) Data Repository  
+   (b) Data Inconsistency  
+   (c) Data Mining  
+   (d) Data Redundancy
+
+21. **Data about data is** *[nipu bhai mcq clouditorg exam]*  
+   (a) Directory  
+   (b) Sub Data  
+   (c) Warehouse  
+   (d) Meta Data
+
+22. **Database Management Query language is generally designed for _____** *[nipu bhai mcq clouditorg exam]*  
+   (a) Support end-users using English-like commands  
+   (b) Specifying database structure  
+   (c) Supporting complex application development  
+   (d) All of the above
+
+23. **Used for creating relation structure and deleting relation** *[nipu bhai mcq clouditorg exam]*  
+   (a) DML  
+   (b) Query  
+   (c) Relational Schema  
+   (d) DDL
+
+24. **DBMS is a type of _____ software** *[nipu bhai mcq clouditorg exam]*  
+   (a) System software  
+   (b) Application software  
+   (c) General software  
+   (d) Both A and C
+
+25. **Ability to query/insert/delete/modify tuples is provided by** *[nipu bhai mcq clouditorg exam]*  
+   (a) DML  
+   (b) DDL  
+   (c) Query  
+   (d) Relational Schema
+
+26. **DBA refers to** *[nipu bhai mcq clouditorg exam]*  
+   (a) Data Bank Administrator  
+   (b) Database Administrator  
+   (c) Data Administrator  
+   (d) None of the above
+
+27. **Purpose of DML** *[nipu bhai mcq clouditorg exam]*  
+   (a) Addition of new structure  
+   (b) Manipulation and processing of database data  
+   (c) Definition of physical structure  
+   (d) All of the above
+
+28. **The term Data refers to** *[nipu bhai mcq clouditorg exam]*  
+   (a) Electronic representation of information  
+   (b) Basic information  
+   (c) Raw facts and figures  
+   (d) Both A and C
+
+29. **Used in application programs to request data from DBMS** *[nipu bhai mcq clouditorg exam]*  
+   (a) Data Manipulation Language  
+   (b) Data Definition Language  
+   (c) Data Control Language  
+   (d) All of the above
+
+30. **DBMS can be considered as a collection of _____ enabling create/maintain database** *[nipu bhai mcq clouditorg exam]*  
+   (a) Translators  
+   (b) Programs  
+   (c) Keys  
+   (d) Language activity
+
+31. **Collection of information stored in DB at a specific time is** *[nipu bhai mcq clouditorg exam]*  
+   (a) Independence  
+   (b) Instance of database  
+   (c) Schema  
+   (d) Data domain
+
+32. **Data independence refers to** *[nipu bhai mcq clouditorg exam]*  
+   (a) Data defined separately from programs  
+   (b) Program independence from logical attributes  
+   (c) Program independence from physical attributes  
+   (d) Both B and C
+
+33. **Total view of database content is** *[nipu bhai mcq clouditorg exam]*  
+   (a) Conceptual view  
+   (b) Physical view  
+   (c) Internal view  
+   (d) External view
+
+### File Processing & Data Organization (16)
 
 #### Previous Year Questions (6)
 
@@ -1199,7 +1355,7 @@
    C) translating  
    D) data organization
 
-#### Practice Questions (8)
+#### Practice Questions (10)
 
 1. **Which file organization requires overflow blocks?** *[nipu bhai mcq 363]*  
    (a) Heap  
@@ -1249,6 +1405,18 @@
    (c) A shared field like foreign key used to group related records  
    (d) A unique index assigned randomly
 
+9. **Each data file has a _____ describing how data is stored** *[nipu bhai mcq clouditorg exam]*  
+   (a) File structure  
+   (b) Records  
+   (c) Fields  
+   (d) Database
+
+10. **A file is basically a collection of related _____** *[nipu bhai mcq clouditorg exam]*  
+   (a) Rows and Columns  
+   (b) Fields  
+   (c) Database  
+   (d) Records
+
 ### Off-topic / Misplaced (3)
 
 #### Previous Year Questions (3)
@@ -1271,7 +1439,7 @@
    c. keeps the code for the tracking  
    d. keeps automatic call distribution
 
-## Normalization (54)
+## Normalization (57)
 
 ### Previous Year Questions (21)
 
@@ -1281,7 +1449,7 @@
    গ) Indexing mechanism  
    ঘ) Hashing
 
-2. **Which normal form is used to remove partial dependency?** *[Senior Officer (IT) 2026 nipu bhai mcq 340], [Senior Officer (IT) 2026 nipu bhai mcq 363]*  
+2. **Which normal form is used to remove partial dependency?** *[Senior Officer (IT) 2026 nipu bhai mcq 340], [Senior Officer (IT) 2026 nipu bhai mcq 363], [nipu bhai mcq clouditorg exam]*  
    (a) First Normal Form (1NF)  
    (b) Second Normal Form (2NF)  
    (c) Third Normal Form (3NF)  
@@ -1380,7 +1548,7 @@
    (c) Third  
    (d) Fourth
 
-19. **Repeated data exist at—** *[Bangladesh Bank Assistant Programmer 2016 compact it 246 (ET: N/A)]*  
+19. **Repeated data exist at—** *[Bangladesh Bank Assistant Programmer 2016 compact it 246 (ET: N/A)], [nipu bhai mcq clouditorg exam]*  
    A) unnormalized  
    B) 1NF  
    C) 2NF  
@@ -1398,7 +1566,7 @@
    C) To make data meaningful  
    D) To make database Consistency
 
-### Practice Questions (33)
+### Practice Questions (36)
 
 1. **Which normal form is considered adequate for relational database design?** *[nipu bhai mcq 340]*  
    (a) 2 NF  
@@ -1603,13 +1771,31 @@
    (c) Proportional to the size of F⁺  
    (d) Indeterminate
 
-## Keys in DBMS (44)
+34. **The main purpose of normalization is to** *[nipu bhai mcq clouditorg exam]*  
+   (a) increase redundancy  
+   (b) reduce data redundancy  
+   (c) encrypt data  
+   (d) speed up the network
 
-### Keys, Constraints & Uniqueness (42)
+35. **Second Normal Form (2NF) removes** *[nipu bhai mcq clouditorg exam]*  
+   (a) partial dependency  
+   (b) transitive dependency  
+   (c) all null values  
+   (d) primary keys
+
+36. **Third Normal Form (3NF) removes:** *[nipu bhai mcq clouditorg exam]*  
+   (a) Transitive dependency  
+   (b) Partial dependency  
+   (c) Primary keys  
+   (d) Multivalued attributes
+
+## Keys in DBMS (47)
+
+### Keys, Constraints & Uniqueness (45)
 
 #### Previous Year Questions (15)
 
-1. **Which one is used to uniquely identify a record in a database table?** *[Senior Officer (IT) 2026 nipu bhai mcq 332], [Senior Officer (IT) 2026 nipu bhai mcq 364]*  
+1. **Which one is used to uniquely identify a record in a database table?** *[Senior Officer (IT) 2026 nipu bhai mcq 332], [Senior Officer (IT) 2026 nipu bhai mcq 364], [nipu bhai mcq clouditorg exam]*  
    (a) Foreign Key  
    (b) Primary Key  
    (c) Candidate Key  
@@ -1621,7 +1807,7 @@
    (c) A field that stores calculated results of expressions.  
    (d) A field that stores non-key attributes.
 
-3. **Which of the following is a database key used to link one table to another?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 365]*  
+3. **Which of the following is a database key used to link one table to another?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 365], [nipu bhai mcq clouditorg exam]*  
    (a) Primary key  
    (b) Candidate key  
    (c) Foreign key  
@@ -1699,7 +1885,7 @@
    (c) must be a foreign key  
    (d) Can have duplicates
 
-#### Practice Questions (27)
+#### Practice Questions (30)
 
 1. **In airline reservation system, the entities are date, flight number, place of departure, destination, type of plane and seats available. The primary key is** *[nipu bhai mcq 330]*  
    (a) Flight number  
@@ -1825,7 +2011,7 @@
    (c) A super Key uniquely identifies each tuple in a relation. It must contain unique values and cannot have NULL values.  
    (d) A Foreign Key is an attribute in one relation that refers to the primary key of another relation.
 
-20. **Which of the following is not an integrity constraint?** *[nipu bhai mcq 369]*  
+20. **Which of the following is not an integrity constraint?** *[nipu bhai mcq 369], [nipu bhai mcq clouditorg exam]*  
    (a) Not null  
    (b) Positive  
    (c) Unique  
@@ -1871,11 +2057,29 @@
    (c) Attributes must be atomic  
    (d) Domains must be predefined
 
-27. **In a relational database, which of the following represents a foreign key?** *[nipu bhai mcq 373]*  
+27. **In a relational database, which of the following represents a foreign key?** *[nipu bhai mcq 373], [nipu bhai mcq clouditorg exam]*  
    (a) A field that uniquely identifies a record within its own table.  
    (b) A field that links one table to another by referencing the primary key of the other table.  
    (c) A field that stores calculated results of expressions.  
    (d) A field that stores non-key attributes.
+
+28. **A key that uniquely identifies each row and cannot be NULL is the** *[nipu bhai mcq clouditorg exam]*  
+   (a) primary key  
+   (b) foreign key  
+   (c) composite attribute  
+   (d) index only
+
+29. **A foreign key** *[nipu bhai mcq clouditorg exam]*  
+   (a) must be unique in its own table always  
+   (b) is the same as a candidate key  
+   (c) cannot be NULL ever  
+   (d) refers to the primary key of another table
+
+30. **A minimal set of attributes that can uniquely identify a row is a** *[nipu bhai mcq clouditorg exam]*  
+   (a) foreign key  
+   (b) non-key attribute  
+   (c) candidate key  
+   (d) composite attribute
 
 ### Off-topic / Misplaced (2)
 
@@ -1897,25 +2101,25 @@
 
 ### Previous Year Questions (40)
 
-1. **What is the primary function of a Database Management System (DBMS)?** *[Coaching Exam: BB AD (ICT) EXAM TWO], [nipu bhai mcq 368]*  
+1. **What is the primary function of a Database Management System (DBMS)?** *[Coaching Exam: BB AD (ICT) EXAM TWO], [nipu bhai mcq 368], [nipu bhai mcq clouditorg exam]*  
    (a) Managing software installation  
    (b) Data processing  
    (c) Data storage and retrieval  
    (d) Computer networking
 
-2. **Which of the following is NOT a characteristic of a DBMS?** *[Coaching Exam: BB AD (ICT) EXAM TWO], [nipu bhai mcq 368]*  
+2. **Which of the following is NOT a characteristic of a DBMS?** *[Coaching Exam: BB AD (ICT) EXAM TWO], [nipu bhai mcq 368], [nipu bhai mcq clouditorg exam]*  
    (a) Data redundancy  
    (b) Data integrity  
    (c) Data security  
    (d) Data independence
 
-3. **Which of the following is NOT a component of DBMS?** *[Coaching Exam: BB AD (ICT) EXAM TWO], [nipu bhai mcq 368]*  
+3. **Which of the following is NOT a component of DBMS?** *[Coaching Exam: BB AD (ICT) EXAM TWO], [nipu bhai mcq 368], [nipu bhai mcq clouditorg exam]*  
    (a) Query Processor  
    (b) Database Engine  
    (c) Database Table  
    (d) Indexing Engine
 
-4. **Which one is not true for DBMS?** *[Coaching Exam: BB AD (ICT) EXAM TWO], [nipu bhai mcq 368]*  
+4. **Which one is not true for DBMS?** *[Coaching Exam: BB AD (ICT) EXAM TWO], [nipu bhai mcq 368], [nipu bhai mcq clouditorg exam]*  
    (a) DBMS ensures data accuracy  
    (b) DBMS is designed to handle large volumes of data  
    (c) DBMS provides frails security  
@@ -1927,37 +2131,37 @@
    (c) single-user database system  
    (d) centralized database system
 
-6. **In which of the following formats data is stored in the database management system?** *[Coaching Exam: BB AD (ICT) EXAM TWO], [nipu bhai mcq 368]*  
+6. **In which of the following formats data is stored in the database management system?** *[Coaching Exam: BB AD (ICT) EXAM TWO], [nipu bhai mcq 368], [nipu bhai mcq clouditorg exam]*  
    (a) Image  
    (b) Text  
    (c) Table  
    (d) Graph
 
-7. **Which of the following is a component of the DBMS?** *[Coaching Exam: BB AD (ICT) EXAM TWO], [nipu bhai mcq 368]*  
+7. **Which of the following is a component of the DBMS?** *[Coaching Exam: BB AD (ICT) EXAM TWO], [nipu bhai mcq 368], [nipu bhai mcq clouditorg exam]*  
    (a) Data  
    (b) Data Languages  
    (c) Data Manager  
    (d) All of the above
 
-8. **The core components of an ER model are:** *[Coaching Exam: BB AD (ICT) EXAM TWO], [nipu bhai mcq 368]*  
+8. **The core components of an ER model are:** *[Coaching Exam: BB AD (ICT) EXAM TWO], [nipu bhai mcq 368], [nipu bhai mcq clouditorg exam]*  
    (a) Entities  
    (b) Attributes  
    (c) Relationships  
    (d) All of the mentioned
 
-9. **Which one is not a true statement?** *[Coaching Exam: BB AD (ICT) EXAM TWO]*  
+9. **Which one is not a true statement?** *[Coaching Exam: BB AD (ICT) EXAM TWO], [nipu bhai mcq clouditorg exam]*  
    (a) Attribute is a connection between entities  
    (b) ER diagrams represent the E-R model in a database, making them easy to convert into relations  
    (c) These diagrams serve the purpose of real-world modeling of objects  
    (d) All of the above
 
-10. **Which statement is true?** *[Coaching Exam: BB AD (ICT) EXAM TWO]*  
+10. **Which statement is true?** *[Coaching Exam: BB AD (ICT) EXAM TWO], [nipu bhai mcq clouditorg exam]*  
    (a) A candidate Key is a set of attributes that can uniquely identify a tuple  
    (b) A primary Key is a set of attributes that can uniquely identify a tuple in a relation  
    (c) A super Key uniquely identifies each tuple and cannot have NULL values  
    (d) A Foreign Key is an attribute in one relation that refers to the primary key of another relation
 
-11. **Which of the following is not an example of DBMS?** *[Coaching Exam: BB AD (ICT) EXAM TWO], [nipu bhai mcq 369]*  
+11. **Which of the following is not an example of DBMS?** *[Coaching Exam: BB AD (ICT) EXAM TWO], [nipu bhai mcq 369], [nipu bhai mcq clouditorg exam]*  
    (a) MySQL  
    (b) Microsoft Access  
    (c) IBM DB2  
@@ -1969,177 +2173,177 @@
    (c) Unique  
    (d) Check 'predicate'
 
-13. **Student(ID, name, dept name, tot_credit). In this query which attributes form the primary key?** *[Coaching Exam: BB AD (ICT) EXAM TWO]*  
+13. **Student(ID, name, dept name, tot_credit). In this query which attributes form the primary key?** *[Coaching Exam: BB AD (ICT) EXAM TWO], [nipu bhai mcq clouditorg exam]*  
    (a) Name  
    (b) Dept  
    (c) tot_credit  
    (d) ID
 
-14. **The ______ operation performs a set union of two 'similarly structured' tables.** *[Coaching Exam: BB AD (ICT) EXAM TWO]*  
+14. **The ______ operation performs a set union of two 'similarly structured' tables.** *[Coaching Exam: BB AD (ICT) EXAM TWO], [nipu bhai mcq clouditorg exam]*  
    (a) Union  
    (b) Join  
    (c) Product  
    (d) Intersect
 
-15. **The ______ provides a set of operations that take one or more relations as input and return a relation as an output.** *[Coaching Exam: BB AD (ICT) EXAM TWO]*  
+15. **The ______ provides a set of operations that take one or more relations as input and return a relation as an output.** *[Coaching Exam: BB AD (ICT) EXAM TWO], [nipu bhai mcq clouditorg exam]*  
    (a) Schematic representation  
    (b) Relational algebra  
    (c) Scheme diagram  
    (d) Relation flow
 
-16. **Which statement is not true for functional dependency?** *[Coaching Exam: BB AD (ICT) EXAM TWO]*  
+16. **Which statement is not true for functional dependency?** *[Coaching Exam: BB AD (ICT) EXAM TWO], [nipu bhai mcq clouditorg exam]*  
    (a) A functional dependency is denoted as X -> Y  
    (b) It is the foundation of database normalization  
    (c) It describes a relationship between two sets  
    (d) A many-to-many relationship is a functional dependency
 
-17. **In SQL, which command is used to remove all rows from a table but keep its structure?** *[Coaching Exam: BB AD (ICT) EXAM TWO]*  
+17. **In SQL, which command is used to remove all rows from a table but keep its structure?** *[Coaching Exam: BB AD (ICT) EXAM TWO], [nipu bhai mcq clouditorg exam]*  
    (a) DELETE  
    (b) DROP  
    (c) TRUNCATE  
    (d) REMOVE
 
-18. **Which normal form removes transitive dependency?** *[Coaching Exam: BB AD (ICT) EXAM TWO]*  
+18. **Which normal form removes transitive dependency?** *[Coaching Exam: BB AD (ICT) EXAM TWO], [nipu bhai mcq clouditorg exam]*  
    (a) 1NF  
    (b) 2NF  
    (c) 3NF  
    (d) BCNF
 
-19. **Which of the following ensures that transactions are processed reliably?** *[Coaching Exam: BB AD (ICT) EXAM TWO]*  
+19. **Which of the following ensures that transactions are processed reliably?** *[Coaching Exam: BB AD (ICT) EXAM TWO], [nipu bhai mcq clouditorg exam]*  
    (a) Normalization  
    (b) Indexing  
    (c) ACID properties  
    (d) Deadlock
 
-20. **Which SQL clause is used to group rows that have the same values in specified columns?** *[Coaching Exam: BB AD (ICT) EXAM TWO]*  
+20. **Which SQL clause is used to group rows that have the same values in specified columns?** *[Coaching Exam: BB AD (ICT) EXAM TWO], [nipu bhai mcq clouditorg exam]*  
    (a) ORDER BY  
    (b) GROUP BY  
    (c) HAVING  
    (d) DISTINCT
 
-21. **In relational databases, what does a foreign key represent?** *[Coaching Exam: BB AD (ICT) EXAM TWO]*  
+21. **In relational databases, what does a foreign key represent?** *[Coaching Exam: BB AD (ICT) EXAM TWO], [nipu bhai mcq clouditorg exam]*  
    (a) A unique identifier within the same table  
    (b) A reference to a primary key in another table  
    (c) A composite key within the same table  
    (d) A key that has NULL values
 
-22. **Which of the following is NOT a valid SQL aggregate function?** *[Coaching Exam: BB AD (ICT) EXAM TWO]*  
+22. **Which of the following is NOT a valid SQL aggregate function?** *[Coaching Exam: BB AD (ICT) EXAM TWO], [nipu bhai mcq clouditorg exam]*  
    (a) SUM()  
    (b) COUNT()  
    (c) AVG()  
    (d) UPDATE()
 
-23. **Deadlock in a database occurs when:** *[Coaching Exam: BB AD (ICT) EXAM TWO]*  
+23. **Deadlock in a database occurs when:** *[Coaching Exam: BB AD (ICT) EXAM TWO], [nipu bhai mcq clouditorg exam]*  
    (a) Two transactions wait for each other's locked resources  
    (b) A transaction runs indefinitely  
    (c) Indexing fails in a database  
    (d) Data is normalized incorrectly
 
-24. **Which of the following statements about indexes is TRUE?** *[Coaching Exam: BB AD (ICT) EXAM TWO]*  
+24. **Which of the following statements about indexes is TRUE?** *[Coaching Exam: BB AD (ICT) EXAM TWO], [nipu bhai mcq clouditorg exam]*  
    (a) Index improves query performance but slows down updates/inserts  
    (b) Indexes always decrease database size  
    (c) Indexes remove duplicate rows  
    (d) Indexes are used only for foreign keys
 
-25. **What is the Cartesian product of two relations R(A,B) with 3 rows and S(C,D) with 4 rows?** *[Coaching Exam: BB AD (ICT) EXAM TWO]*  
+25. **What is the Cartesian product of two relations R(A,B) with 3 rows and S(C,D) with 4 rows?** *[Coaching Exam: BB AD (ICT) EXAM TWO], [nipu bhai mcq clouditorg exam]*  
    (a) 7  
    (b) 12  
    (c) 16  
    (d) 24
 
-26. **SET concept is used in:** *[Coaching Exam: BB AD (ICT) EXAM TWO]*  
+26. **SET concept is used in:** *[Coaching Exam: BB AD (ICT) EXAM TWO], [nipu bhai mcq clouditorg exam]*  
    (a) Network Model  
    (b) Hierarchical Model  
    (c) Relational Model  
    (d) None of these
 
-27. **Relational Algebra is:** *[Coaching Exam: BB AD (ICT) EXAM TWO]*  
+27. **Relational Algebra is:** *[Coaching Exam: BB AD (ICT) EXAM TWO], [nipu bhai mcq clouditorg exam]*  
    (a) Data Definition Language  
    (b) Meta Language  
    (c) Procedural Query Language  
    (d) None of the above
 
-28. **Key to represent the relationship between tables is called:** *[Coaching Exam: BB AD (ICT) EXAM TWO]*  
+28. **Key to represent the relationship between tables is called:** *[Coaching Exam: BB AD (ICT) EXAM TWO], [nipu bhai mcq clouditorg exam]*  
    (a) Primary key  
    (b) Secondary Key  
    (c) Foreign Key  
    (d) None of these
 
-29. **______ produces the relation that has attributes of R1 and R2.** *[Coaching Exam: BB AD (ICT) EXAM TWO]*  
+29. **______ produces the relation that has attributes of R1 and R2.** *[Coaching Exam: BB AD (ICT) EXAM TWO], [nipu bhai mcq clouditorg exam]*  
    (a) Cartesian product  
    (b) Difference  
    (c) Intersection  
    (d) Product
 
-30. **Which of the following is a valid SQL type?** *[Coaching Exam: BB AD (ICT) EXAM TWO], [nipu bhai mcq 349]*  
+30. **Which of the following is a valid SQL type?** *[Coaching Exam: BB AD (ICT) EXAM TWO], [nipu bhai mcq 349], [nipu bhai mcq clouditorg exam]*  
    (a) CHARACTER  
    (b) NUMERIC  
    (c) FLOAT  
    (d) All of the above
 
-31. **Which of the following statements are syntactically valid SQL expressions? (1) SELECT NAME FROM EMPLOYEE; (2) SELECT * FROM EMPLOYEE WHERE SALARY = NULL; (3) SELECT * FROM EMPLOYEE WHERE NAME LIKE 'A%'; (4) SELECT * FROM EMPLOYEE WHERE SALARY BETWEEN 30000 AND 50000; (5) SELECT NULL FROM EMPLOYEE;** *[Coaching Exam: BB AD (ICT) EXAM TWO]*  
+31. **Which of the following statements are syntactically valid SQL expressions? (1) SELECT NAME FROM EMPLOYEE; (2) SELECT * FROM EMPLOYEE WHERE SALARY = NULL; (3) SELECT * FROM EMPLOYEE WHERE NAME LIKE 'A%'; (4) SELECT * FROM EMPLOYEE WHERE SALARY BETWEEN 30000 AND 50000; (5) SELECT NULL FROM EMPLOYEE;** *[Coaching Exam: BB AD (ICT) EXAM TWO], [nipu bhai mcq clouditorg exam]*  
    (a) 1, 2, 3 and 4 only  
    (b) 1, 3, 4 and 5 only  
    (c) 1, 2 and 5 only  
    (d) 1, 3 and 5 only
 
-32. **Which of the following is a comparison operator in SQL?** *[Coaching Exam: BB AD (ICT) EXAM TWO]*  
+32. **Which of the following is a comparison operator in SQL?** *[Coaching Exam: BB AD (ICT) EXAM TWO], [nipu bhai mcq clouditorg exam]*  
    (a) =  
    (b) LIKE  
    (c) BETWEEN  
    (d) All of the above
 
-33. **A set of possible data values is called:** *[Coaching Exam: BB AD (ICT) EXAM TWO]*  
+33. **A set of possible data values is called:** *[Coaching Exam: BB AD (ICT) EXAM TWO], [nipu bhai mcq clouditorg exam]*  
    (a) attribute  
    (b) degree  
    (c) tuple  
    (d) domain
 
-34. **A data dictionary is a special file that contains:** *[Coaching Exam: BB AD (ICT) EXAM TWO]*  
+34. **A data dictionary is a special file that contains:** *[Coaching Exam: BB AD (ICT) EXAM TWO], [nipu bhai mcq clouditorg exam]*  
    (a) The name of all fields in all files  
    (b) The width of all fields in all files  
    (c) The data type of all fields in all files  
    (d) All of the above
 
-35. **An instance of relational schema R(A,B,C) has distinct values of A, including NULL values. Which one of the following is true?** *[Coaching Exam: BB AD (ICT) EXAM TWO]*  
+35. **An instance of relational schema R(A,B,C) has distinct values of A, including NULL values. Which one of the following is true?** *[Coaching Exam: BB AD (ICT) EXAM TWO], [nipu bhai mcq clouditorg exam]*  
    (a) A is a candidate key  
    (b) A is not a candidate key  
    (c) A is a Primary Key  
    (d) Both A and C
 
-36. **The natural join is equal to:** *[Coaching Exam: BB AD (ICT) EXAM TWO]*  
+36. **The natural join is equal to:** *[Coaching Exam: BB AD (ICT) EXAM TWO], [nipu bhai mcq clouditorg exam]*  
    (a) Cartesian Product  
    (b) Combination of Union and Cartesian product  
    (c) Combination of selection and Cartesian product  
    (d) Combination of projection and Cartesian product
 
-37. **A data manipulation command that combines the records from one or more tables is called:** *[Coaching Exam: BB AD (ICT) EXAM TWO]*  
+37. **A data manipulation command that combines the records from one or more tables is called:** *[Coaching Exam: BB AD (ICT) EXAM TWO], [nipu bhai mcq clouditorg exam]*  
    (a) SELECT  
    (b) PROJECT  
    (c) JOIN  
    (d) PRODUCT
 
-38. **In E-R diagram generalisation is represented by:** *[Coaching Exam: BB AD (ICT) EXAM TWO]*  
+38. **In E-R diagram generalisation is represented by:** *[Coaching Exam: BB AD (ICT) EXAM TWO], [nipu bhai mcq clouditorg exam]*  
    (a) Ellipse  
    (b) Dashed ellipse  
    (c) Rectangle  
    (d) Triangle
 
-39. **A table joined with itself is called:** *[Coaching Exam: BB AD (ICT) EXAM TWO]*  
+39. **A table joined with itself is called:** *[Coaching Exam: BB AD (ICT) EXAM TWO], [nipu bhai mcq clouditorg exam]*  
    (a) Join  
    (b) Self Join  
    (c) Outer Join  
    (d) Equal Join
 
-40. **______ data type can store unstructured data.** *[Coaching Exam: BB AD (ICT) EXAM TWO]*  
+40. **______ data type can store unstructured data.** *[Coaching Exam: BB AD (ICT) EXAM TWO], [nipu bhai mcq clouditorg exam]*  
    (a) RAW  
    (b) CHAR  
    (c) NUMERIC  
    (d) VARCHAR
 
-## Relational Model & Terminology (33)
+## Relational Model & Terminology (39)
 
-### Relational Model Fundamentals (32)
+### Relational Model Fundamentals (38)
 
 #### Previous Year Questions (9)
 
@@ -2165,7 +2369,7 @@
    C) Union  
    D) Renames
 
-5. **Which one is an entity?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 157 (ET: N/A)]*  
+5. **Which one is an entity?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 157 (ET: N/A)], [nipu bhai mcq clouditorg exam]*  
    A) Roll No.  
    B) Student  
    C) Passport No.  
@@ -2195,7 +2399,7 @@
    (c) Fields/Ranges  
    (d) Records/Ranges
 
-#### Practice Questions (23)
+#### Practice Questions (29)
 
 1. **The set of permitted values for each attribute is called its** *[nipu bhai mcq 329]*  
    (a) Attribute set  
@@ -2339,6 +2543,42 @@
    (c) Tuples have no order  
    (d) Tuples must be sorted by primary key
 
+24. **What is relation calculus?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Procedural language  
+   (b) Non-procedural language  
+   (c) High-level language  
+   (d) Data Definition language
+
+25. **Rows of a relation are known as _____** *[nipu bhai mcq clouditorg exam]*  
+   (a) Degree  
+   (b) Tuples  
+   (c) Entity  
+   (d) All of the above
+
+26. **Number of tuples in a relation is called** *[nipu bhai mcq clouditorg exam]*  
+   (a) Entity  
+   (b) Column  
+   (c) Cardinality  
+   (d) None of the above
+
+27. **In relation database, tuples divided into fields are known as** *[nipu bhai mcq clouditorg exam]*  
+   (a) Queries  
+   (b) Domains  
+   (c) Relations  
+   (d) All of the above
+
+28. **In relational table, attribute corresponds to** *[nipu bhai mcq clouditorg exam]*  
+   (a) Entity  
+   (b) Row  
+   (c) Column  
+   (d) Both B and C
+
+29. **Number of attributes in a relation is** *[nipu bhai mcq clouditorg exam]*  
+   (a) Degree  
+   (b) Row  
+   (c) Column  
+   (d) All of the above
+
 ### Off-topic / Misplaced (Networking/Hardware) (1)
 
 #### Previous Year Questions (1)
@@ -2349,11 +2589,11 @@
    C) Uses optical signal  
    D) Uses infrared
 
-## ER Diagram & Data Modeling (32)
+## ER Diagram & Data Modeling (36)
 
 ### Previous Year Questions (11)
 
-1. **In an ER diagram, a rectangle represents:** *[Combined Bank Officer (IT) 2026 nipu bhai mcq 335], [Combined Bank Officer (IT) 2026 nipu bhai mcq 364]*  
+1. **In an ER diagram, a rectangle represents:** *[Combined Bank Officer (IT) 2026 nipu bhai mcq 335], [Combined Bank Officer (IT) 2026 nipu bhai mcq 364], [nipu bhai mcq clouditorg exam]*  
    (a) Relationship  
    (b) Attribute  
    (c) Entity  
@@ -2437,7 +2677,7 @@
    (c) row  
    (d) primary key
 
-### Practice Questions (21)
+### Practice Questions (25)
 
 1. **A data model is a collection of conceptual tools for describing** *[nipu bhai mcq 329]*  
    (a) Data and data relationships.  
@@ -2576,6 +2816,30 @@
    (b) W will include primary key of S as foreign key  
    (c) W cannot have any key  
    (d) W does not require a table
+
+22. **In an ER diagram, an entity is shown by a** *[nipu bhai mcq clouditorg exam]*  
+   (a) diamond  
+   (b) ellipse  
+   (c) triangle  
+   (d) rectangle
+
+23. **In an ER diagram, a relationship is shown by a** *[nipu bhai mcq clouditorg exam]*  
+   (a) rectangle  
+   (b) ellipse  
+   (c) diamond  
+   (d) circle
+
+24. **One-to-many relationship means** *[nipu bhai mcq clouditorg exam]*  
+   (a) One class may have many teachers  
+   (b) One teacher can have many classes  
+   (c) Many classes may have many teachers  
+   (d) Many teachers may have many classes
+
+25. **Grouping lower entities into one higher-level entity is** *[nipu bhai mcq clouditorg exam]*  
+   (a) Specialization  
+   (b) Generalization  
+   (c) Aggregation  
+   (d) None of the above
 
 ## Concurrency Control & Locking (30)
 
@@ -2780,9 +3044,9 @@
    (c) Enforce lock ordering and use READ COMMITTED level  
    (d) Abort all long transactions
 
-## Transaction Management & ACID (26)
+## Transaction Management & ACID (28)
 
-### ACID Properties & Transaction Control (25)
+### ACID Properties & Transaction Control (27)
 
 #### Previous Year Questions (15)
 
@@ -2813,7 +3077,7 @@
    (c) Rolled back  
    (d) Successful
 
-6. **Which one of the following commands is used to restore the database to the last committed state?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 129 (ET: N/A)]*  
+6. **Which one of the following commands is used to restore the database to the last committed state?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 129 (ET: N/A)], [nipu bhai mcq clouditorg exam]*  
    a) Save point  
    b) Rollback  
    c) Commit  
@@ -2873,7 +3137,7 @@
    (c) Isolation  
    (d) Durability
 
-#### Practice Questions (10)
+#### Practice Questions (12)
 
 1. **TCL stands for:** *[nipu bhai mcq 346]*  
    (a) Transaction control language  
@@ -2934,6 +3198,18 @@
    (b) atomicity, consistency, isolation, durability.  
    (c) atomicity, compact, in-built, durability.  
    (d) automatically, consistency, isolation, database.
+
+11. **Command used to restore database to last committed state** *[nipu bhai mcq clouditorg exam]*  
+   (a) Save point  
+   (b) Rollback  
+   (c) Commit  
+   (d) Both A and B
+
+12. **Command used to save transaction permanently** *[nipu bhai mcq clouditorg exam]*  
+   (a) Commit  
+   (b) Rollback  
+   (c) Save point  
+   (d) None of the above
 
 ### Off-topic / Misplaced (SQL Clause) (1)
 
@@ -3035,11 +3311,95 @@
    (c) INSTEAD OF triggers cause their source DML operation to skip  
    (d) AFTER triggers cause their source DML operation to skip
 
+## Data Warehousing & Data Mining (13)
+
+### Previous Year Questions (10)
+
+1. **Where is data warehousing used?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 22 (ET: BIBM)]*  
+   (a) Transaction System  
+   (b) Logical system  
+   (c) Decision support system  
+   (d) None
+
+2. **What is the use of data cleaning?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 23 (ET: BIBM)]*  
+   (a) To remove the noisy data  
+   (b) Transformations to correct the wrong data  
+   (c) Correct the inconsistencies in data  
+   (d) All of the above
+
+3. **Small logical units where data warehouse hold large amounts of data is known as ______.** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 23 (ET: BIBM)]*  
+   (a) Access layers  
+   (b) Data marts  
+   (c) Data storage  
+   (d) Data miners
+
+4. **Which of the following is an essential process in which the intelligent methods are applied to extract data patterns?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 23 (ET: BIBM)]*  
+   (a) Warehousing  
+   (b) Data Mining  
+   (c) Text Mining  
+   (d) Data Selection
+
+5. **Hadoop written in which language?** *[BREB Assistant Programmer 2023 compact it 32 (ET: N/A)]*  
+   (a) Java  
+   (b) C++  
+   (c) Pascal  
+   (d) Kotlin
+
+6. **Business Intelligence (BI) reporting analyses can be performed using** *[Sonali and Janata Bank Assistant Database Administrator 25.09.2021 compact it 111 (ET: N/A)]*  
+   a) standard SQL only  
+   b) extensions to SQL only  
+   c) OLAP only  
+   d) Both standard SQL and extensions to SQL
+
+7. **A star schema has what type of relationship between a dimension and fact table?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 115 (ET: N/A)], [nipu bhai mcq clouditorg exam]*  
+   a) Many-to-many  
+   b) One-to-one  
+   c) One-to-many  
+   d) All of the above
+
+8. **Finding useful pattern from the data in a database is known as-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 101 (ET: N/A)]*  
+   (a) Data Visualization  
+   (b) Data Mining  
+   (c) Data Analytics  
+   (d) All of the above
+
+9. **Finding valuable patterns from the data in a database is known as** *[Senior Officer (IT) 2021 nipu bhai mcq 366]*  
+   (a) Data Visualization  
+   (b) Data Mining  
+   (c) Data Analytics  
+   (d) All of the above
+
+10. **Dark data represents ________.** *[Combined Bank Senior Officer (IT) 2018 compact it 222 (ET: DU)]*  
+   A) Unused data  
+   B) Harmful data  
+   C) Highlighted data  
+   D) Important data
+
+### Practice Questions (3)
+
+1. **Data warehouse provides** *[nipu bhai mcq 374]*  
+   (a) transaction responsiveness.  
+   (b) storage, functionality responsiveness to queries.  
+   (c) demand and supply responsiveness.  
+   (d) storage of transactions.
+
+2. **Huge collection of data from many sources is called** *[nipu bhai mcq clouditorg exam]*  
+   (a) Data Management  
+   (b) Data Mining  
+   (c) Data Warehouse  
+   (d) Both B and C
+
+3. **Used to extract/filter information from data warehouse** *[nipu bhai mcq clouditorg exam]*  
+   (a) Data redundancy  
+   (b) Data recovery tool  
+   (c) Data mining  
+   (d) Both B and C
+
 ## Indexing & Query Optimization (12)
 
 ### Previous Year Questions (7)
 
-1. **Which one make data access from a database faster?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xx (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 2025 nipu bhai mcq 340], [Bangladesh Bank Assistant Director (ICT) 2025 nipu bhai mcq 364]*  
+1. **Which one make data access from a database faster?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xx (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 2025 nipu bhai mcq 340], [Bangladesh Bank Assistant Director (ICT) 2025 nipu bhai mcq 364], [nipu bhai mcq clouditorg exam]*  
     (a) Indexing  
     (b) Normalization  
     (c) Denormalization  
@@ -3113,83 +3473,11 @@
    (c) Faster  
    (d) Stopped
 
-## Data Warehousing & Data Mining (11)
-
-### Previous Year Questions (10)
-
-1. **Where is data warehousing used?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 22 (ET: BIBM)]*  
-   (a) Transaction System  
-   (b) Logical system  
-   (c) Decision support system  
-   (d) None
-
-2. **What is the use of data cleaning?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 23 (ET: BIBM)]*  
-   (a) To remove the noisy data  
-   (b) Transformations to correct the wrong data  
-   (c) Correct the inconsistencies in data  
-   (d) All of the above
-
-3. **Small logical units where data warehouse hold large amounts of data is known as ______.** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 23 (ET: BIBM)]*  
-   (a) Access layers  
-   (b) Data marts  
-   (c) Data storage  
-   (d) Data miners
-
-4. **Which of the following is an essential process in which the intelligent methods are applied to extract data patterns?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 23 (ET: BIBM)]*  
-   (a) Warehousing  
-   (b) Data Mining  
-   (c) Text Mining  
-   (d) Data Selection
-
-5. **Hadoop written in which language?** *[BREB Assistant Programmer 2023 compact it 32 (ET: N/A)]*  
-   (a) Java  
-   (b) C++  
-   (c) Pascal  
-   (d) Kotlin
-
-6. **Business Intelligence (BI) reporting analyses can be performed using** *[Sonali and Janata Bank Assistant Database Administrator 25.09.2021 compact it 111 (ET: N/A)]*  
-   a) standard SQL only  
-   b) extensions to SQL only  
-   c) OLAP only  
-   d) Both standard SQL and extensions to SQL
-
-7. **A star schema has what type of relationship between a dimension and fact table?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 115 (ET: N/A)]*  
-   a) Many-to-many  
-   b) One-to-one  
-   c) One-to-many  
-   d) All of the above
-
-8. **Finding useful pattern from the data in a database is known as-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 101 (ET: N/A)]*  
-   (a) Data Visualization  
-   (b) Data Mining  
-   (c) Data Analytics  
-   (d) All of the above
-
-9. **Finding valuable patterns from the data in a database is known as** *[Senior Officer (IT) 2021 nipu bhai mcq 366]*  
-   (a) Data Visualization  
-   (b) Data Mining  
-   (c) Data Analytics  
-   (d) All of the above
-
-10. **Dark data represents ________.** *[Combined Bank Senior Officer (IT) 2018 compact it 222 (ET: DU)]*  
-   A) Unused data  
-   B) Harmful data  
-   C) Highlighted data  
-   D) Important data
-
-### Practice Questions (1)
-
-1. **Data warehouse provides** *[nipu bhai mcq 374]*  
-   (a) transaction responsiveness.  
-   (b) storage, functionality responsiveness to queries.  
-   (c) demand and supply responsiveness.  
-   (d) storage of transactions.
-
-## SQL Joins (11)
+## SQL Joins (12)
 
 ### Previous Year Questions (4)
 
-1. **Which of the following statements correctly explains the function of SQL's JOIN clause?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 365]*  
+1. **Which of the following statements correctly explains the function of SQL's JOIN clause?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 365], [nipu bhai mcq clouditorg exam]*  
    (a) It combines rows from two or more tables based on related columns  
    (b) It groups records with identical values in specified columns  
    (c) It retrieves only records that satisfy a given condition  
@@ -3213,7 +3501,7 @@
    c) Outer Join  
    d) All of the above
 
-### Practice Questions (7)
+### Practice Questions (8)
 
 1. **How many join types in join condition:** *[nipu bhai mcq 352]*  
    (a) 2  
@@ -3256,6 +3544,12 @@
    (b) Delete matching rows in two tables  
    (c) Update matching columns in two tables  
    (d) Combine rows from two or more tables based on related columns
+
+8. **Equivalent replacement of: SELECT name, course_id FROM instructor, teaches WHERE instructor_ID=teaches_ID;** *[nipu bhai mcq clouditorg exam]*  
+   (a) Select name,course_id from teaches,instructor where instructor_id = course_id;  
+   (b) Select name, course_id from instructor natural join teaches;  
+   (c) Select name, course_id from instructor;  
+   (d) Select course_id from instructor join teaches;
 
 ## Database Fundamentals & SQL (7)
 

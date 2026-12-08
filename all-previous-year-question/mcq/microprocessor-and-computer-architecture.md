@@ -1,54 +1,54 @@
 <!-- TOC START -->
-**Table of Contents** — 10 subtopics · 375 questions
+**Table of Contents** — 10 subtopics · 407 questions
 
-- [CPU & Registers (111)](#cpu--registers-111)
-  - [CPU Architecture, ALU & Registers (63)](#cpu-architecture-alu--registers-63)
+- [CPU & Registers (120)](#cpu--registers-120)
+  - [CPU Architecture, ALU & Registers (69)](#cpu-architecture-alu--registers-69)
     - [Previous Year Questions (27)](#previous-year-questions-27)
-    - [Practice Questions (36)](#practice-questions-36)
-  - [Processor Generations & RISC vs CISC (26)](#processor-generations--risc-vs-cisc-26)
+    - [Practice Questions (42)](#practice-questions-42)
+  - [Processor Generations & RISC vs CISC (29)](#processor-generations--risc-vs-cisc-29)
     - [Previous Year Questions (6)](#previous-year-questions-6)
-    - [Practice Questions (20)](#practice-questions-20)
+    - [Practice Questions (23)](#practice-questions-23)
   - [Bus Architecture & Interfaces (22)](#bus-architecture--interfaces-22)
     - [Previous Year Questions (9)](#previous-year-questions-9)
     - [Practice Questions (13)](#practice-questions-13)
-- [Memory Hierarchy (89)](#memory-hierarchy-89)
-  - [Memory Hierarchy (86)](#memory-hierarchy-86)
+- [Memory Hierarchy (95)](#memory-hierarchy-95)
+  - [Memory Hierarchy (92)](#memory-hierarchy-92)
     - [Previous Year Questions (36)](#previous-year-questions-36)
-    - [Practice Questions (50)](#practice-questions-50)
+    - [Practice Questions (56)](#practice-questions-56)
   - [Off-topic / Misplaced Questions (3)](#off-topic--misplaced-questions-3)
     - [Previous Year Questions (3)](#previous-year-questions-3)
-- [Intel 8085 & 8086 Microprocessors (34)](#intel-8085--8086-microprocessors-34)
-  - [Practice Questions (34)](#practice-questions-34)
-- [Pipelining & Hazards (29)](#pipelining--hazards-29)
-  - [Practice Questions (29)](#practice-questions-29)
-- [Addressing Modes & Instruction Formats (25)](#addressing-modes--instruction-formats-25)
+- [Intel 8085 & 8086 Microprocessors (37)](#intel-8085--8086-microprocessors-37)
+  - [Practice Questions (37)](#practice-questions-37)
+- [Pipelining & Hazards (33)](#pipelining--hazards-33)
+  - [Practice Questions (33)](#practice-questions-33)
+- [Addressing Modes & Instruction Formats (30)](#addressing-modes--instruction-formats-30)
   - [Previous Year Questions (1)](#previous-year-questions-1)
-  - [Practice Questions (24)](#practice-questions-24)
+  - [Practice Questions (29)](#practice-questions-29)
+- [Assembly Language & Machine Code (22)](#assembly-language--machine-code-22)
+  - [Previous Year Questions (4)](#previous-year-questions-4)
+  - [Practice Questions (18)](#practice-questions-18)
 - [Interrupts & I/O (20)](#interrupts--io-20)
   - [Previous Year Questions (3)](#previous-year-questions-3-1)
   - [Practice Questions (17)](#practice-questions-17)
-- [Assembly Language & Machine Code (19)](#assembly-language--machine-code-19)
-  - [Previous Year Questions (4)](#previous-year-questions-4)
-  - [Practice Questions (15)](#practice-questions-15)
-- [Secondary Storage (HDD & Disk Organization) (19)](#secondary-storage-hdd--disk-organization-19)
-  - [Secondary Storage (HDD & Disk Organization) (18)](#secondary-storage-hdd--disk-organization-18)
+- [Secondary Storage (HDD & Disk Organization) (20)](#secondary-storage-hdd--disk-organization-20)
+  - [Secondary Storage (HDD & Disk Organization) (19)](#secondary-storage-hdd--disk-organization-19)
     - [Previous Year Questions (14)](#previous-year-questions-14)
-    - [Practice Questions (4)](#practice-questions-4)
+    - [Practice Questions (5)](#practice-questions-5)
   - [Off-topic / Misplaced Questions (1)](#off-topic--misplaced-questions-1)
     - [Previous Year Questions (1)](#previous-year-questions-1-1)
 - [Control Unit & Microprogramming (18)](#control-unit--microprogramming-18)
-  - [Practice Questions (18)](#practice-questions-18)
-- [RAID & Storage Architecture (11)](#raid--storage-architecture-11)
+  - [Practice Questions (18)](#practice-questions-18-1)
+- [RAID & Storage Architecture (12)](#raid--storage-architecture-12)
   - [Previous Year Questions (10)](#previous-year-questions-10)
-  - [Practice Questions (1)](#practice-questions-1)
+  - [Practice Questions (2)](#practice-questions-2)
 
 <!-- TOC END -->
 
 ---
 
-## CPU & Registers (111)
+## CPU & Registers (120)
 
-### CPU Architecture, ALU & Registers (63)
+### CPU Architecture, ALU & Registers (69)
 
 #### Previous Year Questions (27)
 
@@ -190,7 +190,7 @@
    C) General registers  
    D) Accumulator
 
-24. **The word length of a computer is measured in-** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 241 (ET: N/A)]*  
+24. **The word length of a computer is measured in-** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 241 (ET: N/A)], [nipu bhai mcq clouditorg exam]*  
    A) Bytes  
    B) Millimeters  
    C) Metes  
@@ -214,7 +214,7 @@
    (c) Stack Pointer (SP)  
    (d) Program Counter (PC)
 
-#### Practice Questions (36)
+#### Practice Questions (42)
 
 1. **The register which keeps track of the execution of a program and which contains the memory address of the instruction which is to be executed next is known as —** *[nipu bhai mcq 252]*  
    (a) Index-Register  
@@ -436,7 +436,43 @@
    (c) When a process tries to access the memory allocated to other users  
    (d) All of the mentioned
 
-### Processor Generations & RISC vs CISC (26)
+37. **How many Single Precision 32 bit Floating point registers are available in the MIPS32 ISA** *[nipu bhai mcq clouditorg exam]*  
+   (a) 32  
+   (b) 16  
+   (c) 64  
+   (d) 8
+
+38. **By what other name is the Sequence Control Register known?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Program Counter  
+   (b) Instruction Counter  
+   (c) Sequence Register  
+   (d) Controlling Register
+
+39. **The Program Counter (PC) holds:** *[nipu bhai mcq clouditorg exam]*  
+   (a) The stack size  
+   (b) The current instruction's opcode  
+   (c) The address of the next instruction to be executed  
+   (d) The result of the last operation
+
+40. **Which register holds the memory address of the next instruction to be fetched and executed?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Accumulator  
+   (b) Stack pointer  
+   (c) Program counter  
+   (d) Instruction register
+
+41. **Zero, Carry and Sign bits, which are set or reset after an ALU operation, are known as:** *[nipu bhai mcq clouditorg exam]*  
+   (a) Flags  
+   (b) Opcodes  
+   (c) Mnemonics  
+   (d) Address lines
+
+42. **Which unit of the CPU tells the memory, ALU and I/O devices how to respond to a program's instructions?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Arithmetic Logic Unit  
+   (b) Input unit  
+   (c) Control unit  
+   (d) Output unit
+
+### Processor Generations & RISC vs CISC (29)
 
 #### Previous Year Questions (6)
 
@@ -476,7 +512,7 @@
    c. at same speed  
    d. none
 
-#### Practice Questions (20)
+#### Practice Questions (23)
 
 1. **Which of the following statements is false about CISC architectures?** *[nipu bhai mcq 261]*  
    (a) CISC machine instructions may include complex addressing modes, which require many clock cycles to carry out.  
@@ -597,6 +633,24 @@
    (b) Diodes  
    (c) CMOS  
    (d) Transistors
+
+21. **Which one is the 14th Generation intel processor?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Intel core i7-9850HL  
+   (b) Intel core i5-9400H  
+   (c) Intel core i9-1400k  
+   (d) All of the above
+
+22. **Which of the following is a type of computer architecture?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Microarchitecture  
+   (b) Harvard Architecture  
+   (c) Von-Neumann Architecture  
+   (d) All of the mentioned
+
+23. **Intel 4004, the first microprocessor (introduced in 1971), was a:** *[nipu bhai mcq clouditorg exam]*  
+   (a) 4-bit processor  
+   (b) 8-bit processor  
+   (c) 16-bit processor  
+   (d) 32-bit processor
 
 ### Bus Architecture & Interfaces (22)
 
@@ -736,9 +790,9 @@
    (c) Daisy chain  
    (d) Hybrid
 
-## Memory Hierarchy (89)
+## Memory Hierarchy (95)
 
-### Memory Hierarchy (86)
+### Memory Hierarchy (92)
 
 #### Previous Year Questions (36)
 
@@ -850,7 +904,7 @@
    (c) Low-Programmable Double Data Rate  
    (d) None of the above
 
-19. **Which of the following uses the flip-flop circuit in a memory cell?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 82 (ET: N/A)]*  
+19. **Which of the following uses the flip-flop circuit in a memory cell?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 82 (ET: N/A)], [nipu bhai mcq clouditorg exam]*  
    a. DRAM  
    b. EEPROM  
    c. SDRAM  
@@ -946,7 +1000,7 @@
    C) RAM  
    D) CDs
 
-35. **Which of the following memories needs refreshing?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 243 (ET: N/A)]*  
+35. **Which of the following memories needs refreshing?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 243 (ET: N/A)], [nipu bhai mcq clouditorg exam]*  
    A) SRAM  
    B) DRAM  
    C) ROM  
@@ -958,7 +1012,7 @@
    C) Rom  
    D) RAM
 
-#### Practice Questions (50)
+#### Practice Questions (56)
 
 1. **Non-volatility is an important advantage of** *[nipu bhai mcq 224]*  
    (a) CCD's  
@@ -1260,6 +1314,42 @@
    (c) PC  
    (d) IR
 
+51. **Which of the following would most likely be at the top of the memory storage hierarchy?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Registers  
+   (b) Magnetic tape  
+   (c) Main memory  
+   (d) Secondary storage
+
+52. **Which one is the Main Memory?** *[nipu bhai mcq clouditorg exam]*  
+   (a) RAM  
+   (b) ROM  
+   (c) HDD  
+   (d) Floppy
+
+53. **Cache memory is placed between:** *[nipu bhai mcq clouditorg exam]*  
+   (a) The CPU and main memory  
+   (b) Input and output devices  
+   (c) Main memory and hard disk  
+   (d) Hard disk and network
+
+54. **Cache memory improves performance because programs tend to access the same and nearby memory locations repeatedly. This principle is called:** *[nipu bhai mcq clouditorg exam]*  
+   (a) Locality of reference  
+   (b) Virtual addressing  
+   (c) Memory interleaving  
+   (d) Demand paging
+
+55. **The small, extremely fast memory placed between the CPU and main memory is called:** *[nipu bhai mcq clouditorg exam]*  
+   (a) Virtual memory  
+   (b) Secondary memory  
+   (c) ROM  
+   (d) Cache memory
+
+56. **Main memory (RAM) is generally made of:** *[nipu bhai mcq clouditorg exam]*  
+   (a) Semiconductors  
+   (b) Magnetic platters  
+   (c) Optical discs  
+   (d) Magnetic tape
+
 ### Off-topic / Misplaced Questions (3)
 
 #### Previous Year Questions (3)
@@ -1282,9 +1372,9 @@
    (c) 8/8  
    (d) 8/16
 
-## Intel 8085 & 8086 Microprocessors (34)
+## Intel 8085 & 8086 Microprocessors (37)
 
-### Practice Questions (34)
+### Practice Questions (37)
 
 1. **Intel 8086 is a ___ bit processor.** *[nipu bhai mcq 274]*  
    (a) 8  
@@ -1490,9 +1580,27 @@
    (c) CX  
    (d) All of the above
 
-## Pipelining & Hazards (29)
+35. **The Intel 8085 microprocessor has a 16-bit address bus. How much memory can it address?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 256 KB  
+   (b) 64 KB  
+   (c) 16 KB  
+   (d) 1 MB
 
-### Practice Questions (29)
+36. **Which statement correctly compares the 8085 and 8086 microprocessors?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 8085 is a 16-bit processor and 8086 is an 8-bit processor  
+   (b) 8085 has a 20-bit address bus  
+   (c) 8085 supports a pipelined architecture but 8086 does not  
+   (d) 8086 can access 1 MB of memory while 8085 can access only 64 KB
+
+37. **In the 8086, the fetch stage can prefetch up to how many instruction bytes into the instruction queue?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 4  
+   (b) 6  
+   (c) 8  
+   (d) 16
+
+## Pipelining & Hazards (33)
+
+### Practice Questions (33)
 
 1. **Pipelining improves CPU performance due to** *[nipu bhai mcq 260]*  
    (a) Reduced memory access time  
@@ -1668,7 +1776,31 @@
    (c) ISA  
    (d) IANA
 
-## Addressing Modes & Instruction Formats (25)
+30. **What causes a data hazard in pipelining?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Simultaneous access to memory  
+   (b) Instructions requiring the same resource  
+   (c) An instruction depending on the result of a previous instruction  
+   (d) Branch instructions
+
+31. **What is the primary advantage of instruction pipelining?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Reduced memory usage  
+   (b) Increased throughput  
+   (c) Simplified control unit  
+   (d) Reduced instruction count
+
+32. **A processor with multiple pipelines that can execute more than one instruction per clock cycle is called a:** *[nipu bhai mcq clouditorg exam]*  
+   (a) Scalar processor  
+   (b) Superscalar processor  
+   (c) Microcontroller  
+   (d) Co-processor
+
+33. **Which technique reduces data hazards in pipelining?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Paging  
+   (b) Data forwarding (bypassing)  
+   (c) Segmentation  
+   (d) Virtual memory
+
+## Addressing Modes & Instruction Formats (30)
 
 ### Previous Year Questions (1)
 
@@ -1678,7 +1810,7 @@
    (c) Indirect  
    (d) Sequential
 
-### Practice Questions (24)
+### Practice Questions (29)
 
 1. **Which of the following instructions required 1-address space?** *[nipu bhai mcq 251]*  
    (a) 2050  
@@ -1870,6 +2002,205 @@
    (c) Index with Offset  
    (d) Immediate
 
+25. **The 8085 instruction MVI B, 45H (load the value 45H into register B) uses which addressing mode?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Direct  
+   (b) Register  
+   (c) Register indirect  
+   (d) Immediate
+
+26. **The instruction LDA 3050H (load the accumulator with the content of memory location 3050H) uses:** *[nipu bhai mcq clouditorg exam]*  
+   (a) Immediate addressing  
+   (b) Direct addressing  
+   (c) Implicit addressing  
+   (d) Register addressing
+
+27. **In the 8085 instruction MOV B, M, the memory address of the operand is taken from the HL register pair. This is:** *[nipu bhai mcq clouditorg exam]*  
+   (a) Direct addressing  
+   (b) Immediate addressing  
+   (c) Register indirect addressing  
+   (d) Implicit addressing
+
+28. **Instructions such as RLC and RRC, which work only on the accumulator and need no operand address, use:** *[nipu bhai mcq clouditorg exam]*  
+   (a) Implicit addressing  
+   (b) Direct addressing  
+   (c) Immediate addressing  
+   (d) Register indirect addressing
+
+29. **Which addressing mode uses a register to store the address of operand?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Immediate Addressing  
+   (b) Register Addressing  
+   (c) Register Indirect Addressing  
+   (d) Direct Addressing
+
+## Assembly Language & Machine Code (22)
+
+### Previous Year Questions (4)
+
+1. **In which addressing mode, the effective address of the operand is generated by adding a constant value to the contents of the register?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 131 (ET: N/A)]*  
+   a) Absolute mode  
+   b) Indirect mode  
+   c) Immediate mode  
+   d) Index mode
+
+2. **Consider the following program fragment in assembly language:** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 107 (ET: N/A)]*
+   ```assembly
+   mov ax, 0h
+   mov cx, 0A h
+   doloop:
+   dac ax
+   loop doloop
+   ```
+   What is the value of ax and cx registers after the completion of the do loop?  
+   (a) ax=FFF5 h and cx=0h  
+   (b) ax=FFF6 h and cx=0h  
+   (c) ax=FFF7 h and cx=A h  
+   (d) ax=FFF5 h and cx=0A h
+
+3. **Which is the immediate addressing mode in an 8086 microprocessor?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 164 (ET: N/A)]*  
+   a) MOV, AX, BX  
+   b) MOV, AX, [BX]  
+   c) MOV AX, 1000  
+   d) MOV Ax, [BX+1000]  
+   7. Consider the following relation-  
+   | employee |  
+   |---|  
+   | ID |  
+   | name |  
+   | \quad first_name |  
+   | \quad last_name |  
+   | address |  
+   | \quad city |  
+   | \quad zip |  
+   | birth_date |  
+   | age() |  
+   Which is the composite attribute in the “employee” relation? *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 164 (ET: N/A)]*  
+   a) age, ID  
+   b) birth_date  
+   c) name, address  
+   d) name, age
+
+4. **What is the difference between mnemonic codes & machine codes?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 270 (ET: N/A)]*  
+   a. Machine codes are in shorthand English & Mnemonic codes are high level language  
+   b. Machine codes are in Binary & Mnemonic codes are in shorthand English  
+   c. Mnemonic codes are in Binary & Machine codes are in shorthand English  
+   d. There is no difference
+
+### Practice Questions (18)
+
+1. **Which assembly instruction loads data from memory into a register in a typical microprocessor?** *[nipu bhai mcq 274]*  
+   (a) MOV  
+   (b) STORE  
+   (c) ADD  
+   (d) JUMP
+
+2. **Which instruction sets the carry flag?** *[nipu bhai mcq 274]*  
+   (a) CLC  
+   (b) STC  
+   (c) CLI  
+   (d) STI
+
+3. **Which instruction is used to restart execution from a specific memory location in 8085?** *[nipu bhai mcq 276]*  
+   (a) CALL  
+   (b) JMP  
+   (c) RST  
+   (d) RET
+
+4. **Which instruction in 8086 is used to halt the CPU?** *[nipu bhai mcq 276]*  
+   (a) JMP  
+   (b) CALL  
+   (c) HLT  
+   (d) INT
+
+5. **In 8086, the MOV instruction is used for:** *[nipu bhai mcq 277]*  
+   (a) Data transfer  
+   (b) Arithmetic operation  
+   (c) Logical operation  
+   (d) Interrupt handling
+
+6. **Which instruction is used to load the effective address into a register?** *[nipu bhai mcq 277]*  
+   (a) LEA  
+   (b) LDS  
+   (c) LES  
+   (d) LDA
+
+7. **In 8086, which instruction is used to divide two numbers?** *[nipu bhai mcq 277]*  
+   (a) DIV  
+   (b) MUL  
+   (c) IDIV  
+   (d) IMUL
+
+8. **Which instruction is used to multiply numbers in 8086?** *[nipu bhai mcq 277]*  
+   (a) ADD  
+   (b) MUL  
+   (c) IMUL  
+   (d) INC
+
+9. **Which of the following is a conditional jump instruction in 8086?** *[nipu bhai mcq 278]*  
+   (a) JMP  
+   (b) CALL  
+   (c) JZ  
+   (d) INT
+
+10. **The instruction RAL in 8085 performs:** *[nipu bhai mcq 278]*  
+   (a) Rotate left without carry  
+   (b) Rotate left through carry  
+   (c) Rotate right through carry  
+   (d) Rotate right without carry
+
+11. **Which instruction in assembly language can exchange the contents of two registers?** *[nipu bhai mcq 278]*  
+   (a) MOV  
+   (b) XCHG  
+   (c) CMP  
+   (d) ADD
+
+12. **Which instruction is used to increment the contents of a register in assembly language?** *[nipu bhai mcq 278]*  
+   (a) INC  
+   (b) ADD  
+   (c) MOV  
+   (d) SUB
+
+13. **The instruction CALL in 8086 is used for:** *[nipu bhai mcq 278]*  
+   (a) Looping  
+   (b) Subroutine call  
+   (c) Interrupt request  
+   (d) Stack pointer initialization
+
+14. **RET instruction in 8086 is used for:** *[nipu bhai mcq 279]*  
+   (a) Returning from an interrupt  
+   (b) Returning from a subroutine  
+   (c) Restarting execution  
+   (d) Returning to DOS
+
+15. **The two facilities provided by the debugger is ______** *[nipu bhai mcq 274]*  
+   (a) Trace points  
+   (b) Break points  
+   (c) Compile  
+   (d) Both Trace and Break points
+
+16. **What is the result of executing this MIPS instruction sequence?** *[nipu bhai mcq clouditorg exam]*  
+   ```text
+   lw $t0, 24($s4) , add $t1, $t0, $s1, sw $t1, 16($s4)
+   ```
+   (a) A[4] = A[6] - g  
+   (b) A[4] =A[6] + g  
+   (c) A[6] = A[4] + g  
+   (d) A[4] =A[6] + 24
+
+17. **Given that the array A is stored at base address in $s4 and each element is 4 bytes, what is the byte offset for A[4]?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 8  
+   (b) 16  
+   (c) 12  
+   (d) 24
+
+18. **What is the purpose of the following instruction** *[nipu bhai mcq clouditorg exam]*  
+   ```text
+   lw $t0, 24($s4)
+   ```
+   (a) Load the base address of array A into $t0.  
+   (b) Load the value of A[6] into $t0.  
+   (c) Store the value at $t0 into memory.  
+   (d) Add 24 to the value in $s4 and store in $t0.
+
 ## Interrupts & I/O (20)
 
 ### Previous Year Questions (3)
@@ -2015,154 +2346,9 @@
    (c) Main memory  
    (d) Disk
 
-## Assembly Language & Machine Code (19)
+## Secondary Storage (HDD & Disk Organization) (20)
 
-### Previous Year Questions (4)
-
-1. **In which addressing mode, the effective address of the operand is generated by adding a constant value to the contents of the register?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 131 (ET: N/A)]*  
-   a) Absolute mode  
-   b) Indirect mode  
-   c) Immediate mode  
-   d) Index mode
-
-2. **Consider the following program fragment in assembly language:** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 107 (ET: N/A)]*
-   ```assembly
-   mov ax, 0h
-   mov cx, 0A h
-   doloop:
-   dac ax
-   loop doloop
-   ```
-   What is the value of ax and cx registers after the completion of the do loop?  
-   (a) ax=FFF5 h and cx=0h  
-   (b) ax=FFF6 h and cx=0h  
-   (c) ax=FFF7 h and cx=A h  
-   (d) ax=FFF5 h and cx=0A h
-
-3. **Which is the immediate addressing mode in an 8086 microprocessor?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 164 (ET: N/A)]*  
-   a) MOV, AX, BX  
-   b) MOV, AX, [BX]  
-   c) MOV AX, 1000  
-   d) MOV Ax, [BX+1000]  
-   7. Consider the following relation-  
-   | employee |  
-   |---|  
-   | ID |  
-   | name |  
-   | \quad first_name |  
-   | \quad last_name |  
-   | address |  
-   | \quad city |  
-   | \quad zip |  
-   | birth_date |  
-   | age() |  
-   Which is the composite attribute in the “employee” relation? *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 164 (ET: N/A)]*  
-   a) age, ID  
-   b) birth_date  
-   c) name, address  
-   d) name, age
-
-4. **What is the difference between mnemonic codes & machine codes?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 270 (ET: N/A)]*  
-   a. Machine codes are in shorthand English & Mnemonic codes are high level language  
-   b. Machine codes are in Binary & Mnemonic codes are in shorthand English  
-   c. Mnemonic codes are in Binary & Machine codes are in shorthand English  
-   d. There is no difference
-
-### Practice Questions (15)
-
-1. **Which assembly instruction loads data from memory into a register in a typical microprocessor?** *[nipu bhai mcq 274]*  
-   (a) MOV  
-   (b) STORE  
-   (c) ADD  
-   (d) JUMP
-
-2. **Which instruction sets the carry flag?** *[nipu bhai mcq 274]*  
-   (a) CLC  
-   (b) STC  
-   (c) CLI  
-   (d) STI
-
-3. **Which instruction is used to restart execution from a specific memory location in 8085?** *[nipu bhai mcq 276]*  
-   (a) CALL  
-   (b) JMP  
-   (c) RST  
-   (d) RET
-
-4. **Which instruction in 8086 is used to halt the CPU?** *[nipu bhai mcq 276]*  
-   (a) JMP  
-   (b) CALL  
-   (c) HLT  
-   (d) INT
-
-5. **In 8086, the MOV instruction is used for:** *[nipu bhai mcq 277]*  
-   (a) Data transfer  
-   (b) Arithmetic operation  
-   (c) Logical operation  
-   (d) Interrupt handling
-
-6. **Which instruction is used to load the effective address into a register?** *[nipu bhai mcq 277]*  
-   (a) LEA  
-   (b) LDS  
-   (c) LES  
-   (d) LDA
-
-7. **In 8086, which instruction is used to divide two numbers?** *[nipu bhai mcq 277]*  
-   (a) DIV  
-   (b) MUL  
-   (c) IDIV  
-   (d) IMUL
-
-8. **Which instruction is used to multiply numbers in 8086?** *[nipu bhai mcq 277]*  
-   (a) ADD  
-   (b) MUL  
-   (c) IMUL  
-   (d) INC
-
-9. **Which of the following is a conditional jump instruction in 8086?** *[nipu bhai mcq 278]*  
-   (a) JMP  
-   (b) CALL  
-   (c) JZ  
-   (d) INT
-
-10. **The instruction RAL in 8085 performs:** *[nipu bhai mcq 278]*  
-   (a) Rotate left without carry  
-   (b) Rotate left through carry  
-   (c) Rotate right through carry  
-   (d) Rotate right without carry
-
-11. **Which instruction in assembly language can exchange the contents of two registers?** *[nipu bhai mcq 278]*  
-   (a) MOV  
-   (b) XCHG  
-   (c) CMP  
-   (d) ADD
-
-12. **Which instruction is used to increment the contents of a register in assembly language?** *[nipu bhai mcq 278]*  
-   (a) INC  
-   (b) ADD  
-   (c) MOV  
-   (d) SUB
-
-13. **The instruction CALL in 8086 is used for:** *[nipu bhai mcq 278]*  
-   (a) Looping  
-   (b) Subroutine call  
-   (c) Interrupt request  
-   (d) Stack pointer initialization
-
-14. **RET instruction in 8086 is used for:** *[nipu bhai mcq 279]*  
-   (a) Returning from an interrupt  
-   (b) Returning from a subroutine  
-   (c) Restarting execution  
-   (d) Returning to DOS
-
-15. **The two facilities provided by the debugger is ______** *[nipu bhai mcq 274]*  
-   (a) Trace points  
-   (b) Break points  
-   (c) Compile  
-   (d) Both Trace and Break points
-
-## Secondary Storage (HDD & Disk Organization) (19)
-
-### Secondary Storage (HDD & Disk Organization) (18)
+### Secondary Storage (HDD & Disk Organization) (19)
 
 #### Previous Year Questions (14)
 
@@ -2220,7 +2406,7 @@
    C) Addressed  
    D) None
 
-10. **Which technology is used in Compact disks?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 241 (ET: N/A)]*  
+10. **Which technology is used in Compact disks?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 241 (ET: N/A)], [nipu bhai mcq clouditorg exam]*  
    A) Mechanical  
    B) Electrical  
    C) Electromagnetic  
@@ -2250,7 +2436,7 @@
    c. Vectors  
    d. Heads
 
-#### Practice Questions (4)
+#### Practice Questions (5)
 
 1. **In magnetic disks, data is organized on the platter in a concentric sets of rings called** *[nipu bhai mcq 224]*  
    (a) Sector  
@@ -2275,6 +2461,12 @@
    (b) International Device Encoding  
    (c) Industrial Decoder Electronics  
    (d) International Decoder Encoder
+
+5. **A Hard disk with 4 disc platters normally has 8 surfaces and ...... read/write heads** *[nipu bhai mcq clouditorg exam]*  
+   (a) 1  
+   (b) 2  
+   (c) 4  
+   (d) 8
 
 ### Off-topic / Misplaced Questions (1)
 
@@ -2409,7 +2601,7 @@
    (c) To perform arithmetic operations  
    (d) To store data
 
-## RAID & Storage Architecture (11)
+## RAID & Storage Architecture (12)
 
 ### Previous Year Questions (10)
 
@@ -2431,7 +2623,7 @@
    (c) RAID S  
    (d) RAID 6
 
-4. **Which of the following RAID levels allows data recovery if one disk fails?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 365]*  
+4. **Which of the following RAID levels allows data recovery if one disk fails?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 365], [nipu bhai mcq clouditorg exam]*  
    (a) RAID 0  
    (b) RAID 1  
    (c) RAID 5  
@@ -2449,7 +2641,7 @@
    c) RAID Level 2  
    d) RAID Level 3
 
-7. **The fastest read/write time and most efficient data storage of any disk array type is:** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 114 (ET: N/A)]*  
+7. **The fastest read/write time and most efficient data storage of any disk array type is:** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 114 (ET: N/A)], [nipu bhai mcq clouditorg exam]*  
    a) RAID-0  
    b) RAID-1  
    c) RAID-2  
@@ -2473,9 +2665,15 @@
    c) RAID 01  
    d) RAID 10
 
-### Practice Questions (1)
+### Practice Questions (2)
 
 1. **Which RAID level provides fault tolerance and striping without parity?** *[nipu bhai mcq 374]*  
+   (a) RAID 0  
+   (b) RAID 1  
+   (c) RAID 5  
+   (d) RAID 6
+
+2. **Which of the following is the RAID configuration for achieving the highest-speed disk access at the cost of reliability?** *[nipu bhai mcq clouditorg exam]*  
    (a) RAID 0  
    (b) RAID 1  
    (c) RAID 5  

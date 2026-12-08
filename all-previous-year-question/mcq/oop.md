@@ -1,17 +1,18 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 236 questions
+**Table of Contents** — 7 subtopics · 250 questions
 
-- [Java Programming (75)](#java-programming-75)
+- [Java Programming (83)](#java-programming-83)
   - [Previous Year Questions (63)](#previous-year-questions-63)
-  - [Practice Questions (12)](#practice-questions-12)
+  - [Practice Questions (20)](#practice-questions-20)
 - [OOP Concepts & Principles (45)](#oop-concepts--principles-45)
   - [Previous Year Questions (16)](#previous-year-questions-16)
   - [Practice Questions (29)](#practice-questions-29)
-- [Polymorphism & Overloading (35)](#polymorphism--overloading-35)
+- [Polymorphism & Overloading (39)](#polymorphism--overloading-39)
   - [Previous Year Questions (7)](#previous-year-questions-7)
-  - [Practice Questions (12)](#practice-questions-12-1)
-  - [Polymorphism & Overloading (13)](#polymorphism--overloading-13)
+  - [Practice Questions (12)](#practice-questions-12)
+  - [Polymorphism & Overloading (17)](#polymorphism--overloading-17)
     - [Previous Year Questions (13)](#previous-year-questions-13)
+    - [Practice Questions (4)](#practice-questions-4)
   - [Destructors (2)](#destructors-2)
     - [Previous Year Questions (2)](#previous-year-questions-2)
   - [Abstract Classes (1)](#abstract-classes-1)
@@ -19,21 +20,21 @@
 - [Inheritance (26)](#inheritance-26)
   - [Previous Year Questions (13)](#previous-year-questions-13-1)
   - [Practice Questions (13)](#practice-questions-13)
-- [Constructors & Destructors (24)](#constructors--destructors-24)
+- [Constructors & Destructors (25)](#constructors--destructors-25)
   - [Previous Year Questions (10)](#previous-year-questions-10)
-  - [Practice Questions (14)](#practice-questions-14)
-- [Encapsulation & Access Modifiers (16)](#encapsulation--access-modifiers-16)
+  - [Practice Questions (15)](#practice-questions-15)
+- [Encapsulation & Access Modifiers (17)](#encapsulation--access-modifiers-17)
   - [Previous Year Questions (9)](#previous-year-questions-9)
-  - [Practice Questions (7)](#practice-questions-7)
+  - [Practice Questions (8)](#practice-questions-8)
 - [Exception Handling (15)](#exception-handling-15)
   - [Previous Year Questions (8)](#previous-year-questions-8)
-  - [Practice Questions (7)](#practice-questions-7-1)
+  - [Practice Questions (7)](#practice-questions-7)
 
 <!-- TOC END -->
 
 ---
 
-## Java Programming (75)
+## Java Programming (83)
 
 ### Previous Year Questions (63)
 
@@ -148,7 +149,7 @@
    (c) None of the above  
    (d) Compilation error, it is length () not length
 
-16. **The number of values a function can return at a time?** *[NPCBL (Software) 2023 nipu bhai mcq 297]*  
+16. **The number of values a function can return at a time?** *[NPCBL (Software) 2023 nipu bhai mcq 297], [nipu bhai mcq clouditorg exam]*  
    (a) 1  
    (b) 2  
    (c) 0  
@@ -177,7 +178,7 @@
    (c) Is known as the Compiler of Java programming language  
    (d) Manages system memory and provides a portable execution environment for Java-bases applications
 
-20. **Which of the following is not a method of the Thread class?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 84 (ET: N/A)]*  
+20. **Which of the following is not a method of the Thread class?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 84 (ET: N/A)], [nipu bhai mcq clouditorg exam]*  
    a. sleep (long msec)  
    b. stop()  
    c. go()  
@@ -263,7 +264,7 @@
    C) -8  
    D) -7.2
 
-30. **Which of the following is not an operator in Java?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 208 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 313]*  
+30. **Which of the following is not an operator in Java?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 208 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 313], [nipu bhai mcq clouditorg exam]*  
    A) instanceof  
    B) sizeof  
    C) new  
@@ -471,7 +472,7 @@
    c. public void start()  
    d. void run(int priority)
 
-### Practice Questions (12)
+### Practice Questions (20)
 
 1. **In java, _______ takes care of managing memory for objects dynamically.** *[nipu bhai mcq 76]*  
    (a) Free collector  
@@ -544,6 +545,54 @@
    (b) equals()  
    (c) hashCode()  
    (d) toString()
+
+13. **Find the output of the following Java code line: System.out.println(math.floor(-7.4))** *[nipu bhai mcq clouditorg exam]*  
+   (a) -7  
+   (b) -7.4  
+   (c) -8  
+   (d) -7.2
+
+14. **Which primitive type could be promoted to another type?** *[nipu bhai mcq clouditorg exam]*  
+   (a) long  
+   (b) double  
+   (c) int  
+   (d) none of the above
+
+15. **The keyword used at method declaration to specify the method returns nothing is** *[nipu bhai mcq clouditorg exam]*  
+   (a) int  
+   (b) boolean  
+   (c) static  
+   (d) void
+
+16. **Any field declared with keyword ___ is constant.** *[nipu bhai mcq clouditorg exam]*  
+   (a) constant  
+   (b) static  
+   (c) const  
+   (d) final
+
+17. **For int[] array={7,2,12,9,3,10,11,8,3}; expression result is** *[nipu bhai mcq clouditorg exam]*  
+   (a) 18  
+   (b) 3  
+   (c) 5  
+   (d) 12
+
+18. **To check if two strings str1 and str2 have same value, use** *[nipu bhai mcq clouditorg exam]*  
+   (a) s1=s2  
+   (b) s1==s2  
+   (c) str1.equals(str2)  
+   (d) None of the above
+
+19. **Parameter list in method header and method call arguments must agree in** *[nipu bhai mcq clouditorg exam]*  
+   (a) number  
+   (b) type  
+   (c) order  
+   (d) All the above
+
+20. **Java primitive type with largest integer range is** *[nipu bhai mcq clouditorg exam]*  
+   (a) byte  
+   (b) int  
+   (c) short  
+   (d) long
 
 ## OOP Concepts & Principles (45)
 
@@ -836,7 +885,7 @@
    (c) abstract a;  
    (d) Boolean a;
 
-## Polymorphism & Overloading (35)
+## Polymorphism & Overloading (39)
 
 ### Previous Year Questions (7)
 
@@ -873,13 +922,13 @@
    }
    ```
 
-4. **The operator that cannot be overloaded is ---** *[Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 313]*  
+4. **The operator that cannot be overloaded is ---** *[Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 313], [nipu bhai mcq clouditorg exam]*  
    (a) ++  
    (b) ()  
    (c) \~  
    (d) ::
 
-5. **Which of the following operator functions cannot be global i.e must be a member function?** *[Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 313]*  
+5. **Which of the following operator functions cannot be global i.e must be a member function?** *[Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 313], [nipu bhai mcq clouditorg exam]*  
    (a) Conversion operator  
    (b) new  
    (c) delete  
@@ -971,7 +1020,7 @@
    (c) All the derived classes must implement the undefined functions  
    (d) Derived classes can't redefine the function
 
-### Polymorphism & Overloading (13)
+### Polymorphism & Overloading (17)
 
 #### Previous Year Questions (13)
 
@@ -996,7 +1045,7 @@
    (গ) Overloaded  
    (ঘ) Polymorphism
 
-5. **The feature in object-oriented programming that allows the same operation to be carried out differently, depending on the object, is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 85 (ET: N/A)]*  
+5. **The feature in object-oriented programming that allows the same operation to be carried out differently, depending on the object, is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 85 (ET: N/A)], [nipu bhai mcq clouditorg exam]*  
    a. Inheritance  
    b. Polymorphism  
    c. Over functioning  
@@ -1049,6 +1098,32 @@
    b. One function containing another one or more functions inside it  
    c. Two or more functions with same name but different number of parameter or type  
    d. None of above
+
+#### Practice Questions (4)
+
+1. **Function overloading is an example of:** *[nipu bhai mcq clouditorg exam]*  
+   (a) Run-time polymorphism  
+   (b) Compile-time polymorphism  
+   (c) Encapsulation  
+   (d) Inheritance
+
+2. **A class that contains at least one pure virtual function is called:** *[nipu bhai mcq clouditorg exam]*  
+   (a) Abstract class  
+   (b) Static class  
+   (c) Friend class  
+   (d) Final class
+
+3. **Which function overloads the >> operator?** *[nipu bhai mcq clouditorg exam]*  
+   (a) gt()  
+   (b) more()  
+   (c) get()  
+   (d) None of these
+
+4. **An overloaded method is one that** *[nipu bhai mcq clouditorg exam]*  
+   (a) same name and arguments but different return type  
+   (b) different name but same arguments  
+   (c) same name with different number/types of parameters  
+   (d) None of the above
 
 ### Destructors (2)
 
@@ -1235,7 +1310,7 @@
    (c) Protected  
    (d) Protected and Private
 
-## Constructors & Destructors (24)
+## Constructors & Destructors (25)
 
 ### Previous Year Questions (10)
 
@@ -1299,7 +1374,7 @@
    C) No, return type can't differentiate two functions  
    D) No, constructors don't have any return type
 
-### Practice Questions (14)
+### Practice Questions (15)
 
 1. **If in multiple inheritance, class C inherits class B, and Class B inherits class A. In which sequence are their destructors called if an object of class C was declared?** *[nipu bhai mcq 84]*  
    (a) \~C() then \~B() then \~A()  
@@ -1410,7 +1485,13 @@
    (c) Depends on how we call the object  
    (d) Not possible
 
-## Encapsulation & Access Modifiers (16)
+15. **Which of the following is the destructor for the class Vehicle?** *[nipu bhai mcq clouditorg exam]*  
+   (a) \~Vehicle()  
+   (b) -Vehicle()  
+   (c) \~Vehicle(int value)  
+   (d) \*Vehicle(int value)
+
+## Encapsulation & Access Modifiers (17)
 
 ### Previous Year Questions (9)
 
@@ -1429,7 +1510,7 @@
    c) Inheritance  
    d) All of the above
 
-4. **What is the characteristic of OOP programming that allows binding data and methods to work as a unit?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 81 (ET: N/A)]*  
+4. **What is the characteristic of OOP programming that allows binding data and methods to work as a unit?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 81 (ET: N/A)], [nipu bhai mcq clouditorg exam]*  
    a. Inheritance  
    b. Encapsulation  
    c. Polymorphism  
@@ -1461,7 +1542,7 @@
    (c) abstraction  
    (d) Encapsulation
 
-### Practice Questions (7)
+### Practice Questions (8)
 
 1. **Data hiding in OOP is achieved using:** *[nipu bhai mcq 83]*  
    (a) Inheritance  
@@ -1504,6 +1585,12 @@
    (b) Ensured to some extent  
    (c) Purely ensured  
    (d) Very low
+
+8. **Which OOP concept binds data and the methods that operate on it and hides internal details?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Compilation  
+   (b) Encapsulation  
+   (c) Polymorphism  
+   (d) Inheritance
 
 ## Exception Handling (15)
 

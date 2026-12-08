@@ -168,7 +168,7 @@
    (c) Docker is a programming language, and Docker Hub is a code editor  
    (d) Docker is a firewall, and Docker Hub is a security tool
 
-3. **Which software is mostly used for virtualization?** *[Combined Bank Maintenance Engineer 2018 compact it 225 (ET: N/A)], [Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 247 (ET: N/A)]*  
+3. **Which software is mostly used for virtualization?** *[Combined Bank Maintenance Engineer 2018 compact it 225 (ET: N/A)], [Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 247 (ET: N/A)], [nipu bhai mcq clouditorg exam]*  
    A) VMware  
    B) Oracle DBMS  
    C) Windows XP  

@@ -301,7 +301,7 @@
    answer: A — <a href=http://www.example.com target= "_blank"> new window/tab</a>  
    explanation: target="_blank" tells the browser to open the link in a new tab or window; the underscore is required.
 
-4. **Which is the correct variable declaration in JavaScript?** *[Bangladesh Bank Assistant Programmer 2016 compact it 244 (ET: N/A)]*  
+4. **Which is the correct variable declaration in JavaScript?** *[Bangladesh Bank Assistant Programmer 2016 compact it 244 (ET: N/A)], [nipu bhai mcq clouditorg exam]*  
    A) var a= {'a', 'b', 'c'};  
    B) var a= {'a' 'b' 'c'}  
    C) var a= {“a” “b” “c”}  

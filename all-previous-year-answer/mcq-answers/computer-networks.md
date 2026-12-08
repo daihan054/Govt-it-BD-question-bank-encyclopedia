@@ -1,45 +1,839 @@
 <!-- TOC START -->
-**Table of Contents** — 13 subtopics · 342 questions
+**Table of Contents** — 13 subtopics · 418 questions
 
-- [Networking Fundamentals & Terminology (80)](#networking-fundamentals--terminology-80)
-  - [Core Networking Concepts & Protocols (61)](#core-networking-concepts--protocols-61)
+- [Application Layer Protocols (86)](#application-layer-protocols-86)
+  - [Previous Year Questions (68)](#previous-year-questions-68)
+  - [Practice Questions (18)](#practice-questions-18)
+- [Networking Fundamentals & Terminology (84)](#networking-fundamentals--terminology-84)
+  - [Core Networking Concepts & Protocols (65)](#core-networking-concepts--protocols-65)
     - [Previous Year Questions (61)](#previous-year-questions-61)
+    - [Practice Questions (4)](#practice-questions-4)
   - [Off-topic / Misplaced Content (10)](#off-topic--misplaced-content-10)
     - [Previous Year Questions (10)](#previous-year-questions-10)
   - [Network Types & Topology (9)](#network-types--topology-9)
     - [Previous Year Questions (9)](#previous-year-questions-9)
-- [Application Layer Protocols (68)](#application-layer-protocols-68)
-  - [Previous Year Questions (68)](#previous-year-questions-68)
-- [Network Devices & Configuration (39)](#network-devices--configuration-39)
+- [Network Devices & Configuration (52)](#network-devices--configuration-52)
   - [Previous Year Questions (39)](#previous-year-questions-39)
-- [Subnetting & IP Addressing (35)](#subnetting--ip-addressing-35)
+  - [Practice Questions (13)](#practice-questions-13)
+- [Subnetting & IP Addressing (47)](#subnetting--ip-addressing-47)
   - [Previous Year Questions (35)](#previous-year-questions-35)
-- [Wireless & Mobile Communication (23)](#wireless--mobile-communication-23)
-  - [Previous Year Questions (23)](#previous-year-questions-23)
-- [OSI & TCP-IP Model (17)](#osi--tcp-ip-model-17)
+  - [Practice Questions (12)](#practice-questions-12)
+- [OSI & TCP-IP Model (28)](#osi--tcp-ip-model-28)
   - [Previous Year Questions (17)](#previous-year-questions-17)
-- [Data Transmission & Modes (16)](#data-transmission--modes-16)
+  - [Practice Questions (11)](#practice-questions-11)
+- [Wireless & Mobile Communication (25)](#wireless--mobile-communication-25)
+  - [Previous Year Questions (23)](#previous-year-questions-23)
+  - [Practice Questions (2)](#practice-questions-2)
+- [Physical Layer & Transmission Media (21)](#physical-layer--transmission-media-21)
   - [Previous Year Questions (16)](#previous-year-questions-16)
-- [Physical Layer & Transmission Media (16)](#physical-layer--transmission-media-16)
+  - [Practice Questions (5)](#practice-questions-5)
+- [Data Transmission & Modes (17)](#data-transmission--modes-17)
   - [Previous Year Questions (16)](#previous-year-questions-16-1)
-- [Multiplexing & Data Rate (15)](#multiplexing--data-rate-15)
+  - [Practice Questions (1)](#practice-questions-1)
+- [Multiplexing & Data Rate (17)](#multiplexing--data-rate-17)
   - [Previous Year Questions (15)](#previous-year-questions-15)
-- [Routing Protocols (14)](#routing-protocols-14)
+  - [Practice Questions (2)](#practice-questions-2-1)
+- [Routing Protocols (16)](#routing-protocols-16)
   - [Previous Year Questions (14)](#previous-year-questions-14)
+  - [Practice Questions (2)](#practice-questions-2-2)
 - [IPv6 Addressing (13)](#ipv6-addressing-13)
   - [Previous Year Questions (13)](#previous-year-questions-13)
-- [Error Detection & Correction (3)](#error-detection--correction-3)
+- [Switching Techniques (8)](#switching-techniques-8)
   - [Previous Year Questions (3)](#previous-year-questions-3)
-- [Switching Techniques (3)](#switching-techniques-3)
+  - [Practice Questions (5)](#practice-questions-5-1)
+- [Error Detection & Correction (4)](#error-detection--correction-4)
   - [Previous Year Questions (3)](#previous-year-questions-3-1)
+  - [Practice Questions (1)](#practice-questions-1-1)
 
 <!-- TOC END -->
 
 ---
 
-## Networking Fundamentals & Terminology (80)
+## Application Layer Protocols (86)
 
-### Core Networking Concepts & Protocols (61)
+### Previous Year Questions (68)
+
+1. **What is the default port number of HTTPS?** *[Assistant Maintenance Engineer 28-11-2026]*  
+   A) 22  
+   B) 80  
+   C) 443  
+   D) 25
+
+   answer: C — 443  
+   explanation: HTTPS commonly uses TCP port 443.
+
+2. **Which protocol automatically assigns IP addresses to network devices?** *[Assistant Maintenance Engineer 28-11-2026]*  
+   A) DNS  
+   B) DHCP  
+   C) SMTP  
+   D) FTP
+
+   answer: B — DHCP  
+   explanation: DHCP automatically provides IP configuration such as IP address, subnet mask, gateway, and DNS server.
+
+3. **Which protocol translates domain names into IP addresses?** *[Assistant Maintenance Engineer 28-11-2026]*  
+   A) FTP  
+   B) DNS  
+   C) SNMP  
+   D) SSH
+
+   answer: B — DNS  
+   explanation: DNS resolves names such as example.com to IP addresses.
+
+4. **Which protocol is commonly used to securely access and manage a remote Linux server?** *[Assistant Maintenance Engineer 28-11-2026]*  
+   A) Telnet  
+   B) FTP  
+   C) SSH  
+   D) HTTP
+
+   answer: C — SSH  
+   explanation: SSH provides encrypted remote command-line access; its default TCP port is 22.
+
+5. **Which protocol is used to retrieve email from a mail server?** *[Assistant Maintenance Engineer 28-11-2026]*  
+   A) SMTP  
+   B) POP3  
+   C) ARP  
+   D) DHCP
+
+   answer: B — POP3  
+   explanation: POP3 retrieves email from a mail server. IMAP is another retrieval protocol; SMTP is used to send email.
+
+6. **Which port is used by DNS by default?** *[Assistant Maintenance Engineer 28-11-2026]*  
+   A) 25  
+   B) 80  
+   C) 53  
+   D) 110
+
+   answer: C — 53  
+   explanation: DNS normally uses port 53 over UDP and TCP.
+
+7. **Which protocol is commonly used to synchronize network device clocks?** *[Assistant Maintenance Engineer 28-11-2026]*  
+   A) SMTP  
+   B) LDAP  
+   C) NTP  
+   D) TFTP
+
+   answer: C — NTP  
+   explanation: Network Time Protocol synchronizes clocks across networked devices.
+
+8. **Which protocol provides directory access and is commonly used with centralized authentication services?** *[Assistant Maintenance Engineer 28-11-2026]*  
+   A) DHCP  
+   B) DNS  
+   C) LDAP  
+   D) SMTP
+
+   answer: C — LDAP  
+   explanation: LDAP accesses and manages directory information. Active Directory commonly supports LDAP; authentication may also use Kerberos or other mechanisms.
+
+9. **Which server is used to map ip address dynamically while connecting to the internet?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+    ক) DNS  
+    খ) Proxy  
+    গ) DHCP  
+    ঘ) All of the above
+
+    answer: গ — DHCP  
+    explanation: `DHCP` (Dynamic Host Configuration Protocol) সার্ভার নেটওয়ার্কে যুক্ত ডিভাইসগুলোকে স্বয়ংক্রিয়ভাবে ও ডায়নামিকভাবে IP address বরাদ্দ (assign/map) করে।
+
+10. **Which protocol is primarily used to browse websites?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+    ক) FTP  
+    খ) HTTP  
+    গ) SMTP  
+    ঘ) POP3
+
+    answer: খ — HTTP  
+    explanation: ওয়েবসাইট ব্রাউজ করার জন্য প্রাথমিক প্রোটোকল হিসেবে `HTTP` (Hypertext Transfer Protocol) বা এর নিরাপদ সংস্করণ HTTPS ব্যবহৃত হয়। FTP ফাইল ট্রান্সফার এবং SMTP/POP3 ইমেইলের জন্য ব্যবহৃত হয়।
+
+11. **Which of these is the default port number for many web servers when using HTTPS?** *[Combined Bank Officer (IT) 04.10.2024 compact it 13 (ET: BIBM)]*  
+   (a) 443  
+   (b) 80  
+   (c) 20  
+   (d) 40
+
+   answer: a — 443  
+   explanation: HTTPS listens on TCP port 443 by default.
+
+12. **Expansion of FTP is _____** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 6 (ET: BIBM)]*  
+   a) Fine Transfer Protocol  
+   b) File Transfer Protocol  
+   c) First Transfer Protocol  
+   d) Fast Transfer Protocol
+
+   answer: b — File Transfer Protocol  
+   explanation: FTP moves files between a client and a server, using port 21 for control and port 20 for data.
+
+13. **What does stands for HTTPs?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 6 (ET: BIBM)]*  
+   a) Hyper Text Transfer Protocol Secure  
+   b) Hyper Text Transfer Protocol System  
+   c) Hyper Text Transfer Packet System  
+   d) Hyper Text Transport Protocol Secure
+
+   answer: a — Hyper Text Transfer Protocol Secure  
+   explanation: HTTPS is HTTP carried inside an encrypted TLS connection.
+
+14. **Which of the following is commonly used to remotely access a computer system?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 7 (ET: BIBM)]*  
+   a HTTP  
+   b) FTP  
+   c) SSH  
+   d) SMTP
+
+   answer: c — SSH  
+   explanation: SSH gives an encrypted remote login and command shell on another machine.
+
+15. **Which of the following protocols is used for receiving e-mails?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 7 (ET: BIBM)], [Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 161 (ET: N/A)]*  
+   a) SMTP  
+   b) POP3  
+   c) HTTP  
+   d) FTP
+
+   answer: b — POP3  
+   explanation: POP3 downloads mail from the server to the client; SMTP is for sending.
+
+16. **What is the port address of Oracle Database?** *[BREB Assistant Programmer 2023 compact it 32 (ET: N/A)]*  
+   (a) 1520  
+   (b) 1521  
+   (c) 1522  
+   (d) 1523
+
+   answer: b — 1521  
+   explanation: The Oracle TNS listener uses TCP port 1521 by default.
+
+17. **What is the port address of FTP protocol?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
+   (a) 21  
+   (b) 23  
+   (c) 80  
+   (d) 25
+
+   answer: a — 21  
+   explanation: FTP uses port 21 for the control connection and port 20 for data transfer.
+
+18. **DNS port number is:** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 53 (ET: N/A)]*  
+   (ক) 63  
+   (খ) 21  
+   (গ) 53  
+   (ঘ) 24
+
+   answer: গ — 53  
+   explanation: DNS queries use port 53, over UDP normally and TCP for large replies or zone transfers.
+
+19. **Who is controlling "Domain" in the world?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*  
+   (ক) CCNA  
+   (খ) WWW3  
+   (গ) ICANN  
+   (ঘ) ISDN
+
+   answer: গ — ICANN  
+   explanation: ICANN coordinates the global domain name system and IP address allocation.
+
+20. **In an email address "abc@xxx.bd", the portion 'xxx' indicate** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 43 (ET: N/A)]*  
+   (ক) Domain name  
+   (খ) TCPAP layer name  
+   (গ) Domain type  
+   (ঘ) Protocol name
+
+   answer: ক — Domain name  
+   explanation: In user@domain, everything after the @ names the mail domain, and .bd is the country top-level domain.
+
+21. **Which protocol assigns IP address to the client connected in the internet?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 45 (ET: N/A)]*  
+   (ক) DHCP  
+   (খ) IP  
+   (গ) RFC  
+   (ঘ) WWW
+
+   answer: ক — DHCP  
+   explanation: DHCP leases an IP address, subnet mask, gateway and DNS server to a client automatically.
+
+22. **DHCP is–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 130 (ET: N/A)]*  
+   a) Dynamic Host Control Protocol  
+   b) Distributed Host Configuration Protocol  
+   c) Dynamic Host Configuration Protocol  
+   d) Domain Host Configuration Protocol
+
+   answer: c — Dynamic Host Configuration Protocol  
+   explanation: DHCP hands out IP configuration to hosts automatically as they join the network.
+
+23. **A DNS client is called a ____________** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 116 (ET: N/A)]*  
+   a) DNS updater  
+   b) DNS resolver  
+   c) DNS handler  
+   d) DNS host
+
+   answer: b — DNS resolver  
+   explanation: The resolver is the client-side code that sends queries to DNS servers and returns the answer to the application.
+
+24. **A DNS response is classified as ____ if the information comes from a cache memory.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 104 (ET: N/A)]*  
+   (a) Authoritative  
+   (b) Recursive  
+   (c) Unauthoritative  
+   (d) Iterative
+
+   answer: c — Unauthoritative  
+   explanation: An answer served from cache rather than by the zone's own name server is marked non-authoritative.
+
+25. **An email contains a textual birthday greeting, a picture of a cake, and a song. The order is not important. What is the Content-type?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 104 (ET: N/A)]*  
+   (a) Multipart/digest  
+   (b) Multipart/alternative  
+   (c) Multipart/mixed  
+   (d) Multipart/parallel
+
+   answer: d — Multipart/parallel  
+   explanation: multipart/parallel is used when the parts should be presented together and their order does not matter; multipart/mixed keeps them in sequence.
+
+26. **_______ is a client-server program that provides and IP address, subnet mask, IP address of a router, and IP address of a name server to a computer.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 104 (ET: N/A)]*  
+   (a) NAT  
+   (b) DHCP  
+   (c) CIDR  
+   (d) ISP
+
+   answer: b — DHCP  
+   explanation: A DHCP server supplies the IP address, subnet mask, default gateway and DNS server to a client.
+
+27. **Which of the following services uses both TCP and UDP ports?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 106 (ET: N/A)], [nipu bhai mcq clouditorg exam]*  
+   (a) DNS  
+   (b) TFTP  
+   (c) SSH  
+   (d) TELNET
+
+   answer: a — DNS  
+   explanation: DNS uses UDP port 53 for ordinary queries and TCP port 53 for zone transfers and oversized responses.
+
+28. **What is the full form of SMTP?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 87 (ET: N/A)]*  
+   a. Single Mail Text Protocol  
+   b. Single Mail Transfer Problem  
+   c. Simple Mail Transfer Protocol  
+   d. Simple Mail Textual Protocol
+
+   answer: c — Simple Mail Transfer Protocol  
+   explanation: SMTP is the standard protocol for sending and relaying email between servers.
+
+29. **Which protocol dynamically assigns IP addresses in a TCP/IP network?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 88 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 175 (ET: N/A)]*  
+   a. ARP  
+   b. RIP  
+   c. SMTP  
+   d. DHCP
+
+   answer: d — DHCP  
+   explanation: DHCP dynamically leases IP addresses to hosts on a TCP/IP network.
+
+30. **Which protocol is used to send a destination network unknown message back to the originating host?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 76 (ET: N/A)], [nipu bhai mcq clouditorg exam]*  
+   a. TCP  
+   b. ARP  
+   c. ICMP  
+   d. BootP
+
+   answer: c — ICMP  
+   explanation: A router reports "destination network unreachable" back to the source with an ICMP error message.
+
+31. **A receiving host has failed to receive all of the segments that is should acknowledge what can the host do the improve the reliability of this communication session?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 79 (ET: N/A)]*  
+   a. Send a different source port number  
+   b. Restart the virtual circuit  
+   c. Decrease the sequence number  
+   d. Decrease the window size
+
+   answer: d — Decrease the window size  
+   explanation: A smaller TCP window means fewer unacknowledged segments in flight, so the receiver is less likely to be overrun.
+
+32. **Which symbol must remain in e-mail address?** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
+   ক. $  
+   খ. N  
+   গ. @  
+   ঘ. &
+
+   answer: গ — @  
+   explanation: The @ sign separates the user name from the domain in every email address.
+
+33. **Consider the activities A1, A2 and A3 related to email:** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 174 (ET: N/A)]*  
+   A1: Send an email from a mail client to a mail server  
+   A2: download an email from mailbox server to a mail client  
+   A3: Checking email in a web browser  
+   Which is the application level protocols used in each activity?  
+   a) A1: HTTP A2: SMTP A3: POP  
+   b) A1: SMTP A2: FTP A3: HTTP  
+   c) A1: SMTP A2: POP A3: HTTP  
+   d) A1: POP A2: SMTP A3: IMAP
+
+   answer: c — A1: SMTP A2: POP A3: HTTP  
+   explanation: The client pushes mail out with SMTP, pulls it down with POP3, and webmail is read in a browser over HTTP.
+
+34. **URL stands for-** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 176 (ET: N/A)]*  
+   a) Universal Resource Locator  
+   b) Uniform Resource Locator  
+   c) Unique Resource Locator  
+   d) None
+
+   answer: b — Uniform Resource Locator  
+   explanation: A URL is the uniform way of writing the address of a resource on the web.
+
+35. **Which one of the following is the default port of HTTP?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 181 (ET: N/A)]*  
+   a) 23  
+   b) 25  
+   c) 80  
+   d) 45
+
+   answer: c — 80  
+   explanation: HTTP uses TCP port 80 by default.
+
+36. **DHCP means?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 181 (ET: N/A)]*  
+   a) Dynamic Host Control Protocol  
+   b) Domain Host Configuration Protocol  
+   c) Distributed Host Configuration Protocol  
+   d) Dynamic Host Configuration Protocol
+
+   answer: d — Dynamic Host Configuration Protocol  
+   explanation: DHCP automatically configures hosts with IP address, mask, gateway and DNS.
+
+37. **Which of the followings is the Protocol Data Unit (PDU) for the application layer in the Internet stack?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 183 (ET: N/A)]*  
+   a) Segment  
+   b) Datagram  
+   c) Message  
+   d) Frame
+
+   answer: c — Message  
+   explanation: The application layer PDU is a message; transport uses segments, network datagrams and data link frames.
+
+38. **নিচের কোনটি E-mail protocol?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 186 (ET: N/A)], [BPSC Assistant Network Engineer 2019 compact it 197 (ET: N/A)]*  
+   A) SMTP  
+   B) USB  
+   C) IOT  
+   D) OTB
+
+   answer: A — SMTP  
+   explanation: SMTP is the mail transfer protocol; USB, IoT and OTB are not email protocols.
+
+39. **FTP protocol নিচের কোনটি ব্যবহার করে?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)], [BPSC Assistant Network Engineer 2019 compact it 196 (ET: N/A)]*  
+   A) IP  
+   B) TCP  
+   C) UDP  
+   D) SMTP
+
+   answer: B — TCP  
+   explanation: FTP needs reliable, ordered delivery for files, so it runs over TCP.
+
+40. **E-mail service এর সাথে সম্পর্কযুক্ত কোনটি?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)]*  
+   A) Telnet  
+   B) SSH  
+   C) DHCP  
+   D) SMTP
+
+   answer: D — SMTP  
+   explanation: SMTP is the protocol used to send email.
+
+41. **POP3 is a protocol for-** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 206 (ET: AUST)], [nipu bhai mcq clouditorg exam]*  
+   A) Email Sending  
+   B) Email Composing  
+   C) Email Receiving  
+   D) Email Storing
+
+   answer: C — Email Receiving  
+   explanation: POP3 retrieves messages from the mail server to the client.
+
+42. **Which server can you use to dynamically assign IP addresses to the PCs in a LAN?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 207 (ET: AUST)], [nipu bhai mcq clouditorg exam]*  
+   A) DHCP Server  
+   B) Web Server  
+   C) DNS Server  
+   D) FTP Server
+
+   answer: A — DHCP Server  
+   explanation: A DHCP server leases IP addresses to LAN clients automatically.
+
+43. **To cheek to see of the Web server you are trying to reach is available or is down, which command line utility should you use?** *[Probashi Kallyan Bank Programmer: 2019 compact it 211 (ET: AUST)]*  
+   A) PING  
+   B) ICS  
+   C) Telnet  
+   D) None of these
+
+   answer: A — PING  
+   explanation: ping sends ICMP echo requests, and a reply shows the host is reachable and responding.
+
+44. **What can greatly reduce TCP/IP configuration problem?** *[BREB Assistant Junior Engineer (IT) 2019 compact it 219 (ET: N/A)]*  
+   A) WINS Server  
+   B) WINS Power  
+   C) DHCP Server  
+   D) PDC
+
+   answer: C — DHCP Server  
+   explanation: Central automatic configuration removes the typing mistakes and duplicate addresses that come with manual setup.
+
+45. **Domain Name থেকে IP-mapping করতে কোনটি কাজ করে?** *[BPSC Assistant Network Engineer 2019 compact it 195 (ET: N/A)]*  
+   A) HTTP  
+   B) SMTP  
+   C) DNS  
+   D) Telnet
+
+   answer: C — DNS  
+   explanation: DNS translates human-readable domain names into IP addresses.
+
+46. **DHCP discover message টি কোন ধরনের?** *[BPSC Assistant Network Engineer 2019 compact it 197 (ET: N/A)]*  
+   A) Unicast  
+   B) Multicast  
+   C) Broadcast  
+   D) Anycast
+
+   answer: C — Broadcast  
+   explanation: The client has no address yet and does not know the server, so DHCPDISCOVER goes to 255.255.255.255 as a broadcast.
+
+47. **Email service এর সাথে কোনটি সম্পৃক্ত?** *[BPSC Assistant Network Engineer 2019 compact it 198 (ET: N/A)]*  
+   A) Telnet  
+   B) SMTP  
+   C) SSH  
+   D) DHCP
+
+   answer: B — SMTP  
+   explanation: SMTP is the email sending protocol.
+
+48. **কোনটি UDP protocol use করে?** *[BPSC Assistant Network Engineer 2019 compact it 198 (ET: N/A)]*  
+   A) SMTP  
+   B) HTTP  
+   C) DNS  
+   D) FTP
+
+   answer: C — DNS  
+   explanation: DNS uses UDP for normal queries because a single small request and reply does not need a connection.
+
+49. **Which protocol can cause overload on a CPU of a managed device?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 233 (ET: N/A)], [Sonali Bank Limited Assistant Programmer 2016 compact it 252 (ET: N/A)]*  
+   A) Net flow  
+   B) WCCP  
+   C) IP SLA  
+   D) SNMP
+
+   answer: D — SNMP  
+   explanation: Frequent SNMP polling makes the managed device build many responses, which can load its CPU heavily.
+
+50. **Which of the following protocol used TCP and UDP ports?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 234 (ET: N/A)]*  
+   A) FTP  
+   B) SMTP  
+   C) Telnet  
+   D) DNS
+
+   answer: D — DNS  
+   explanation: DNS runs on both UDP 53 for queries and TCP 53 for zone transfers and large answers.
+
+51. **Which of the following TCP/IP address constitute the loopback address?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 236 (ET: N/A)]*  
+   A) 1.1.1.1  
+   B) 255.255.255.255  
+   C) 127.0.0.0  
+   D) 127.0.0.1
+
+   answer: D — 127.0.0.1  
+   explanation: 127.0.0.1 is the standard loopback address that a host uses to reach itself.
+
+52. **A host machine is unable to communicate with google server. Which command is the most appropriate to run at host machine to determine which intermediary device is responsible for this failure?** *[Combined Bank Maintenance Engineer 2018 compact it 225 (ET: N/A)]*  
+   A) telnet 192.168.1.1  
+   B) ping 192.168.1.1  
+   C) tracert 192.168.1.1  
+   D) ftp 192.168.1.1
+
+   answer: C — tracert 192.168.1.1  
+   explanation: tracert lists each hop along the path, so the last hop that answers shows where the failure begins.
+
+53. **Which of the following protocols uses both TCP and UDP ports?** *[Combined Bank Maintenance Engineer 2018 compact it 225 (ET: N/A)], [Sonali Bank Limited Assistant Programmer 2016 compact it 252 (ET: N/A)]*  
+   A) SMTP  
+   B) Telnet  
+   C) FTP  
+   D) DNS
+
+   answer: D — DNS  
+   explanation: DNS is the classic service that listens on both TCP and UDP port 53.
+
+54. **Email is a protocol of following layer-** *[Combined Bank Maintenance Engineer 2018 compact it 225 (ET: N/A)]*  
+   A) Physical layer  
+   B) Data Link Layer  
+   C) Application layer  
+   D) TCP layer
+
+   answer: C — Application layer  
+   explanation: Email protocols such as SMTP, POP3 and IMAP are application layer protocols.
+
+55. **Which protocol is used for secure web browsing?** *[Combined Bank Maintenance Engineer 2018 compact it 225 (ET: N/A)]*  
+   A) WWW  
+   B) RSA  
+   C) ftp  
+   D) https
+
+   answer: D — https  
+   explanation: HTTPS encrypts web traffic with TLS, protecting it from eavesdropping and tampering.
+
+56. **How many layer internet protocol suites?** *[Combined Bank Maintenance Engineer 2018 compact it 226 (ET: N/A)]*  
+   A) 7  
+   B) 5  
+   C) 3  
+   D) 4
+
+   answer: D — 4  
+   explanation: The TCP/IP suite has four layers: Application, Transport, Internet and Network Access.
+
+57. **Domain name to IP address mapping is done by-** *[Combined Bank Maintenance Engineer 2018 compact it 228 (ET: N/A)]*  
+   A) Web server  
+   B) Database server  
+   C) DNS server  
+   D) Proxy Server
+
+   answer: C — DNS server  
+   explanation: A DNS server resolves domain names to IP addresses.
+
+58. **Which of the following TCP/IP address constitute the loopback address?** *[Sonali Bank Limited Assistant Programmer 2016 compact it 252 (ET: N/A)]*  
+   A) 1.1.1.1  
+   B) 255.255.255.0  
+   C) 127.0.0.0  
+   D) 127.0.0.1
+
+   answer: D — 127.0.0.1  
+   explanation: 127.0.0.1 is the loopback address pointing back at the local host.
+
+59. **Email is a protocol of the following layer?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 246 (ET: N/A)], [nipu bhai mcq clouditorg exam]*  
+   A) Physical Layer  
+   B) Datalink layer  
+   C) Application Layer  
+   D) TCP layer
+
+   answer: C — Application Layer  
+   explanation: Email works through application layer protocols like SMTP and POP3.
+
+60. **Which protocol is used for secured web browsing?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 247 (ET: N/A)]*  
+   A) WWW  
+   B) RSA  
+   C) https  
+   D) ftp
+
+   answer: C — https  
+   explanation: HTTPS secures browsing by running HTTP over TLS.
+
+61. **How many layers Internet protocol suite?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 247 (ET: N/A)]*  
+   A) 7  
+   B) 5  
+   C) 3  
+   D) 4
+
+   answer: D — 4  
+   explanation: The internet protocol suite is a four-layer model: Application, Transport, Internet, Network Access.
+
+62. **POP3(Post Office Protocol V3) is a protocol for-** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 247 (ET: N/A)]*  
+   A) Email Sending  
+   B) Email Receiving  
+   C) Email Composing  
+   D) Email Storing
+
+   answer: B — Email Receiving  
+   explanation: POP3 downloads incoming mail from the server to the user's client.
+
+63. **What does DNS database contain?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 259 (ET: N/A)]*  
+   A) Name server Records  
+   B) Hostname-to-address records  
+   C) Hostname Aliases  
+   D) All of these
+
+   answer: D — All of these  
+   explanation: A DNS zone holds NS records, A records mapping hostnames to addresses, and CNAME alias records.
+
+64. **Which of the following ports would be commonly used for FTP traffic?** *[Pubali Bank Limited Officer (IT) 2012 compact it 263 (ET: N/A)]*  
+   a. 23  
+   b. 22  
+   c. 21  
+   d. 25
+
+   answer: c — 21  
+   explanation: FTP's control connection uses TCP port 21.
+
+65. **Which of the following is a commonly used protocol for VoIP network communication?** *[Pubali Bank Limited Officer (IT) 2012 compact it 264 (ET: N/A)]*  
+   a. SNMP  
+   b. SSH  
+   c. DNS  
+   d. RTP
+
+   answer: d — RTP  
+   explanation: RTP carries the actual voice and video stream in VoIP, usually over UDP with SIP handling call setup.
+
+66. **A reserved set of IP addresses in a DHCP scope is commonly assigned to which of the following network devices?** *[Pubali Bank Limited Officer (IT) 2012 compact it 265 (ET: N/A)]*  
+   a. Server  
+   b. Workstation  
+   c. Hub  
+   d. Laptop
+
+   answer: a — Server  
+   explanation: Servers, printers and other fixed infrastructure get reserved DHCP addresses so their IP never changes.
+
+67. **What is SMTP?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 271 (ET: N/A)]*  
+   a. Simple Mail Transport protocol  
+   b. Simple Mailer Transport protocol  
+   c. Single Mail Transfer Protocol  
+   d. None of These
+
+   answer: a — Simple Mail Transport protocol  
+   explanation: SMTP is properly "Simple Mail Transfer Protocol"; option (a) is the intended choice despite writing "Transport".
+
+68. **VOID stands for ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 271 (ET: N/A)]*  
+   a. Voice Over Internet Protocol  
+   b. Voice Over Instant Protocol  
+   c. Variable Optical Internet Protocol  
+   d. None of these
+
+   answer: a — Voice Over Internet Protocol  
+   explanation: VoIP carries voice calls as digital packets across an IP network instead of the traditional phone circuit.
+
+### Practice Questions (18)
+
+1. **The range of port numbers (16-bit) is** *[nipu bhai mcq clouditorg exam]*  
+   (a) 0 to 65535  
+   (b) 0 to 255  
+   (c) 0 to 1023 only  
+   (d) 1 to 32767
+
+   answer: a — 0 to 65535
+   explanation: Well-known ports are 0 to 1023.
+
+2. **SSH uses port number** *[nipu bhai mcq clouditorg exam]*  
+   (a) 21  
+   (b) 23  
+   (c) 25  
+   (d) 22
+
+   answer: d — 22
+   explanation: 21 = FTP, 23 = Telnet, 25 = SMTP.
+
+3. **DNS is used to** *[nipu bhai mcq clouditorg exam]*  
+   (a) give IP addresses automatically  
+   (b) encrypt traffic  
+   (c) convert a domain name to an IP address  
+   (d) filter packets
+
+   answer: c — convert a domain name to an IP address
+   explanation: It is the phonebook of the Internet.
+
+4. **The DNS record that shows the mail server of a domain is** *[nipu bhai mcq clouditorg exam]*  
+   (a) A  
+   (b) MX  
+   (c) NS  
+   (d) PTR
+
+   answer: b — MX
+   explanation: MX = Mail Exchanger.
+
+5. **The first message sent by a DHCP client is** *[nipu bhai mcq clouditorg exam]*  
+   (a) Discover  
+   (b) Offer  
+   (c) Request  
+   (d) Acknowledge
+
+   answer: a — Discover
+   explanation: DORA = Discover, Offer, Request, Acknowledge.
+
+6. **The DHCP server listens on UDP port** *[nipu bhai mcq clouditorg exam]*  
+   (a) 53  
+   (b) 68  
+   (c) 25  
+   (d) 67
+
+   answer: d — 67
+   explanation: The client uses 68.
+
+7. **A bank employee uses Microsoft Outlook to receive emails. Which protocol downloads emails to the local computer and usually removes them from the mail server?** *[nipu bhai mcq clouditorg exam]*  
+   (a) SMTP  
+   (b) IMAP  
+   (c) POP3  
+   (d) SNMP
+
+   answer: c — POP3
+   explanation: POP3 downloads emails to the local computer and usually deletes them from the server; IMAP keeps them on the server.
+
+8. **What is the Port number of HTTPS?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 21  
+   (b) 25  
+   (c) 80  
+   (d) 443
+
+   answer: d — 443
+   explanation: HTTPS uses port 443 (HTTP uses 80).
+
+9. **HTTP stands for** *[nipu bhai mcq clouditorg exam]*  
+   (a) Hyper Text Transfer Protocol  
+   (b) HighText Transfer Program  
+   (c) Hyper Transfer Text Process  
+   (d) Hyper Tool Transfer Protocol
+
+   answer: a — Hyper Text Transfer Protocol
+   explanation: HTTP = Hyper Text Transfer Protocol.
+
+10. **What is DHCP?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Dynamic Host Configuration Protocol  
+   (b) Data Host Control Protocol  
+   (c) Digital Hypertext Configuration Protocol  
+   (d) Dynamic Hardware Communication Protocol
+
+   answer: a — Dynamic Host Configuration Protocol
+   explanation: DHCP automatically assigns IP configuration to hosts.
+
+11. **Which protocol is used to send an email over the Internet?** *[nipu bhai mcq clouditorg exam]*  
+   (a) FTP  
+   (b) SMTP  
+   (c) HTTP  
+   (d) SNMP
+
+   answer: b — SMTP
+   explanation: SMTP is used to send email.
+
+12. **Which of the following does Domain Name to IP mapping?** *[nipu bhai mcq clouditorg exam]*  
+   (a) HTTP  
+   (b) SMTP  
+   (c) DNS  
+   (d) Telnet
+
+   answer: c — DNS
+   explanation: DNS translates domain names into IP addresses.
+
+13. **Which of the following does the FTP protocol use?** *[nipu bhai mcq clouditorg exam]*  
+   (a) IP  
+   (b) TCP  
+   (c) UDP  
+   (d) SMTP
+
+   answer: b — TCP
+   explanation: FTP uses TCP (ports 20/21) for reliable file transfer.
+
+14. **What is the default port number of HTTP?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 443  
+   (b) 21  
+   (c) 25  
+   (d) 80
+
+   answer: d — 80
+   explanation: HTTP uses port 80; HTTPS uses 443.
+
+15. **DNS client is called** *[nipu bhai mcq clouditorg exam]*  
+   (a) DNS server  
+   (b) DNS Name  
+   (c) DNS resolver  
+   (d) DNS inquirer
+
+   answer: c — DNS resolver
+   explanation: DNS resolver sends queries to DNS servers.
+
+16. **Entire hostname can have maximum** *[nipu bhai mcq clouditorg exam]*  
+   (a) 511 characters  
+   (b) 255 characters  
+   (c) 127 characters  
+   (d) 31 characters
+
+   answer: b — 255 characters
+   explanation: In DNS a full domain name (hostname) can be at most 255 characters (each label up to 63) (the source key said 511).
+
+17. **Wildcard domain labels begin with** *[nipu bhai mcq clouditorg exam]*  
+   (a) .  
+   (b) 0
+
+   answer: a — .
+   explanation: A wildcard DNS label actually starts with an asterisk (\*.example.com); the options do not include it, and the source key is '.'.
+
+18. **Correct statement about IRC** *[nipu bhai mcq clouditorg exam]*  
+   (a) sends messages in virtual time  
+   (b) it is an application layer protocol  
+   (c) works on proxy model  
+   (d) all of these
+
+   answer: b — it is an application layer protocol
+   explanation: IRC is an application-layer real-time chat protocol.
+
+## Networking Fundamentals & Terminology (84)
+
+### Core Networking Concepts & Protocols (65)
 
 #### Previous Year Questions (61)
 
@@ -111,7 +905,7 @@
    answer: Twisted pair (UTP) cable — maximum 100 m per segment, up to 1 Gbps on Cat5e/Cat6  
    explanation: TCP/IP data units by layer: Application — message/data; Transport — segment (TCP) or datagram (UDP); Internet — packet/datagram; Network Access — frame, and bits on the wire.
 
-9. **In a network, the response and transit time is used to assess-** *[Combined Bank Officer (IT) 04.10.2024 compact it 13 (ET: BIBM)]*  
+9. **In a network, the response and transit time is used to assess-** *[Combined Bank Officer (IT) 04.10.2024 compact it 13 (ET: BIBM)], [nipu bhai mcq clouditorg exam]*  
    (a) Reliability  
    (b) Longevity  
    (c) Performance  
@@ -313,7 +1107,7 @@
    answer: A — PAS  
    explanation: SDLC is a genuine synchronous protocol and SLIP and SMTP are real protocols, but PAS is not a standard communication protocol at all.
 
-30. **Which of the standard protocol for network management features?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 206 (ET: AUST)]*  
+30. **Which of the standard protocol for network management features?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 206 (ET: AUST)], [nipu bhai mcq clouditorg exam]*  
    A) FTP  
    B) SNA  
    C) SNMP  
@@ -322,7 +1116,7 @@
    answer: C — SNMP  
    explanation: Simple Network Management Protocol is the standard for monitoring and managing network devices.
 
-31. **A path for carrying signals between a source and a destination is known as-** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 206 (ET: AUST)], [Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 248 (ET: N/A)], [Probashi Kallyan Bank Assistant Programmer: 2019 compact it 216 (ET: AUST)]*  
+31. **A path for carrying signals between a source and a destination is known as-** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 206 (ET: AUST)], [Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 248 (ET: N/A)], [Probashi Kallyan Bank Assistant Programmer: 2019 compact it 216 (ET: AUST)], [nipu bhai mcq clouditorg exam]*  
    A) Router  
    B) Channel  
    C) Link  
@@ -358,7 +1152,7 @@
    answer: A — SNMP  
    explanation: SNMP is the standard protocol for network management, letting a manager poll and set values on agents.
 
-35. **Which of the following is not a standard synchronous communication protocol?** *[Probashi Kallyan Bank Assistant Programmer: 2019 compact it 217 (ET: AUST)]*  
+35. **Which of the following is not a standard synchronous communication protocol?** *[Probashi Kallyan Bank Assistant Programmer: 2019 compact it 217 (ET: AUST)], [nipu bhai mcq clouditorg exam]*  
    A) SDLC  
    B) SLIP  
    C) PAS  
@@ -607,6 +1401,44 @@
    answer: a) API is an Application Programming Interface; b) DNS uses port 53; c) NAND is universal because AND, OR and NOT can all be built from it; d) Class B private range is 172.16.0.0–172.31.255.255; e) SMTP sends mail  
    explanation: A universal gate can implement any Boolean function on its own — NOT is a NAND with tied inputs, AND is a NAND followed by that NOT, and OR is a NAND of two inverted inputs.
 
+#### Practice Questions (4)
+
+1. **The server that stores the Active Directory database and checks logins is the** *[nipu bhai mcq clouditorg exam]*  
+   (a) Print server  
+   (b) DHCP relay  
+   (c) Domain Controller  
+   (d) Web proxy
+
+   answer: c — Domain Controller
+   explanation: It uses Kerberos and LDAP.
+
+2. **What is the internet?** *[nipu bhai mcq clouditorg exam]*  
+   (a) A network of interconnected local area networks  
+   (b) A collection of unrelated computers  
+   (c) Interconnection of wide area networks  
+   (d) A single network
+
+   answer: a — A network of interconnected local area networks
+   explanation: The Internet is a global network of interconnected networks (the source key said C).
+
+3. **MAC Address কয় bit?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 32  
+   (b) 48  
+   (c) 64  
+   (d) 128
+
+   answer: b — 48
+   explanation: MAC address length is 48 bits.
+
+4. **Which server allows LAN users to share data?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Data server  
+   (b) Point server  
+   (c) File server  
+   (d) Communication server
+
+   answer: c — File server
+   explanation: File server provides shared file/data services.
+
 ### Off-topic / Misplaced Content (10)
 
 #### Previous Year Questions (10)
@@ -792,627 +1624,7 @@
    answer: B — Bus  
    explanation: All stations share one backbone cable in a bus topology, so a break or fault on that cable brings the whole network down.
 
-## Application Layer Protocols (68)
-
-### Previous Year Questions (68)
-
-1. **What is the default port number of HTTPS?** *[Assistant Maintenance Engineer 28-11-2026]*  
-   A) 22  
-   B) 80  
-   C) 443  
-   D) 25
-
-   answer: C — 443  
-   explanation: HTTPS commonly uses TCP port 443.
-
-2. **Which protocol automatically assigns IP addresses to network devices?** *[Assistant Maintenance Engineer 28-11-2026]*  
-   A) DNS  
-   B) DHCP  
-   C) SMTP  
-   D) FTP
-
-   answer: B — DHCP  
-   explanation: DHCP automatically provides IP configuration such as IP address, subnet mask, gateway, and DNS server.
-
-3. **Which protocol translates domain names into IP addresses?** *[Assistant Maintenance Engineer 28-11-2026]*  
-   A) FTP  
-   B) DNS  
-   C) SNMP  
-   D) SSH
-
-   answer: B — DNS  
-   explanation: DNS resolves names such as example.com to IP addresses.
-
-4. **Which protocol is commonly used to securely access and manage a remote Linux server?** *[Assistant Maintenance Engineer 28-11-2026]*  
-   A) Telnet  
-   B) FTP  
-   C) SSH  
-   D) HTTP
-
-   answer: C — SSH  
-   explanation: SSH provides encrypted remote command-line access; its default TCP port is 22.
-
-5. **Which protocol is used to retrieve email from a mail server?** *[Assistant Maintenance Engineer 28-11-2026]*  
-   A) SMTP  
-   B) POP3  
-   C) ARP  
-   D) DHCP
-
-   answer: B — POP3  
-   explanation: POP3 retrieves email from a mail server. IMAP is another retrieval protocol; SMTP is used to send email.
-
-6. **Which port is used by DNS by default?** *[Assistant Maintenance Engineer 28-11-2026]*  
-   A) 25  
-   B) 80  
-   C) 53  
-   D) 110
-
-   answer: C — 53  
-   explanation: DNS normally uses port 53 over UDP and TCP.
-
-7. **Which protocol is commonly used to synchronize network device clocks?** *[Assistant Maintenance Engineer 28-11-2026]*  
-   A) SMTP  
-   B) LDAP  
-   C) NTP  
-   D) TFTP
-
-   answer: C — NTP  
-   explanation: Network Time Protocol synchronizes clocks across networked devices.
-
-8. **Which protocol provides directory access and is commonly used with centralized authentication services?** *[Assistant Maintenance Engineer 28-11-2026]*  
-   A) DHCP  
-   B) DNS  
-   C) LDAP  
-   D) SMTP
-
-   answer: C — LDAP  
-   explanation: LDAP accesses and manages directory information. Active Directory commonly supports LDAP; authentication may also use Kerberos or other mechanisms.
-
-9. **Which server is used to map ip address dynamically while connecting to the internet?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
-    ক) DNS  
-    খ) Proxy  
-    গ) DHCP  
-    ঘ) All of the above
-
-    answer: গ — DHCP  
-    explanation: `DHCP` (Dynamic Host Configuration Protocol) সার্ভার নেটওয়ার্কে যুক্ত ডিভাইসগুলোকে স্বয়ংক্রিয়ভাবে ও ডায়নামিকভাবে IP address বরাদ্দ (assign/map) করে।
-
-10. **Which protocol is primarily used to browse websites?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
-    ক) FTP  
-    খ) HTTP  
-    গ) SMTP  
-    ঘ) POP3
-
-    answer: খ — HTTP  
-    explanation: ওয়েবসাইট ব্রাউজ করার জন্য প্রাথমিক প্রোটোকল হিসেবে `HTTP` (Hypertext Transfer Protocol) বা এর নিরাপদ সংস্করণ HTTPS ব্যবহৃত হয়। FTP ফাইল ট্রান্সফার এবং SMTP/POP3 ইমেইলের জন্য ব্যবহৃত হয়।
-
-11. **Which of these is the default port number for many web servers when using HTTPS?** *[Combined Bank Officer (IT) 04.10.2024 compact it 13 (ET: BIBM)]*  
-   (a) 443  
-   (b) 80  
-   (c) 20  
-   (d) 40
-
-   answer: a — 443  
-   explanation: HTTPS listens on TCP port 443 by default.
-
-12. **Expansion of FTP is _____** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 6 (ET: BIBM)]*  
-   a) Fine Transfer Protocol  
-   b) File Transfer Protocol  
-   c) First Transfer Protocol  
-   d) Fast Transfer Protocol
-
-   answer: b — File Transfer Protocol  
-   explanation: FTP moves files between a client and a server, using port 21 for control and port 20 for data.
-
-13. **What does stands for HTTPs?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 6 (ET: BIBM)]*  
-   a) Hyper Text Transfer Protocol Secure  
-   b) Hyper Text Transfer Protocol System  
-   c) Hyper Text Transfer Packet System  
-   d) Hyper Text Transport Protocol Secure
-
-   answer: a — Hyper Text Transfer Protocol Secure  
-   explanation: HTTPS is HTTP carried inside an encrypted TLS connection.
-
-14. **Which of the following is commonly used to remotely access a computer system?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 7 (ET: BIBM)]*  
-   a HTTP  
-   b) FTP  
-   c) SSH  
-   d) SMTP
-
-   answer: c — SSH  
-   explanation: SSH gives an encrypted remote login and command shell on another machine.
-
-15. **Which of the following protocols is used for receiving e-mails?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 7 (ET: BIBM)], [Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 161 (ET: N/A)]*  
-   a) SMTP  
-   b) POP3  
-   c) HTTP  
-   d) FTP
-
-   answer: b — POP3  
-   explanation: POP3 downloads mail from the server to the client; SMTP is for sending.
-
-16. **What is the port address of Oracle Database?** *[BREB Assistant Programmer 2023 compact it 32 (ET: N/A)]*  
-   (a) 1520  
-   (b) 1521  
-   (c) 1522  
-   (d) 1523
-
-   answer: b — 1521  
-   explanation: The Oracle TNS listener uses TCP port 1521 by default.
-
-17. **What is the port address of FTP protocol?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
-   (a) 21  
-   (b) 23  
-   (c) 80  
-   (d) 25
-
-   answer: a — 21  
-   explanation: FTP uses port 21 for the control connection and port 20 for data transfer.
-
-18. **DNS port number is:** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 53 (ET: N/A)]*  
-   (ক) 63  
-   (খ) 21  
-   (গ) 53  
-   (ঘ) 24
-
-   answer: গ — 53  
-   explanation: DNS queries use port 53, over UDP normally and TCP for large replies or zone transfers.
-
-19. **Who is controlling "Domain" in the world?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*  
-   (ক) CCNA  
-   (খ) WWW3  
-   (গ) ICANN  
-   (ঘ) ISDN
-
-   answer: গ — ICANN  
-   explanation: ICANN coordinates the global domain name system and IP address allocation.
-
-20. **In an email address "abc@xxx.bd", the portion 'xxx' indicate** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 43 (ET: N/A)]*  
-   (ক) Domain name  
-   (খ) TCPAP layer name  
-   (গ) Domain type  
-   (ঘ) Protocol name
-
-   answer: ক — Domain name  
-   explanation: In user@domain, everything after the @ names the mail domain, and .bd is the country top-level domain.
-
-21. **Which protocol assigns IP address to the client connected in the internet?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 45 (ET: N/A)]*  
-   (ক) DHCP  
-   (খ) IP  
-   (গ) RFC  
-   (ঘ) WWW
-
-   answer: ক — DHCP  
-   explanation: DHCP leases an IP address, subnet mask, gateway and DNS server to a client automatically.
-
-22. **DHCP is–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 130 (ET: N/A)]*  
-   a) Dynamic Host Control Protocol  
-   b) Distributed Host Configuration Protocol  
-   c) Dynamic Host Configuration Protocol  
-   d) Domain Host Configuration Protocol
-
-   answer: c — Dynamic Host Configuration Protocol  
-   explanation: DHCP hands out IP configuration to hosts automatically as they join the network.
-
-23. **A DNS client is called a ____________** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 116 (ET: N/A)]*  
-   a) DNS updater  
-   b) DNS resolver  
-   c) DNS handler  
-   d) DNS host
-
-   answer: b — DNS resolver  
-   explanation: The resolver is the client-side code that sends queries to DNS servers and returns the answer to the application.
-
-24. **A DNS response is classified as ____ if the information comes from a cache memory.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 104 (ET: N/A)]*  
-   (a) Authoritative  
-   (b) Recursive  
-   (c) Unauthoritative  
-   (d) Iterative
-
-   answer: c — Unauthoritative  
-   explanation: An answer served from cache rather than by the zone's own name server is marked non-authoritative.
-
-25. **An email contains a textual birthday greeting, a picture of a cake, and a song. The order is not important. What is the Content-type?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 104 (ET: N/A)]*  
-   (a) Multipart/digest  
-   (b) Multipart/alternative  
-   (c) Multipart/mixed  
-   (d) Multipart/parallel
-
-   answer: d — Multipart/parallel  
-   explanation: multipart/parallel is used when the parts should be presented together and their order does not matter; multipart/mixed keeps them in sequence.
-
-26. **_______ is a client-server program that provides and IP address, subnet mask, IP address of a router, and IP address of a name server to a computer.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 104 (ET: N/A)]*  
-   (a) NAT  
-   (b) DHCP  
-   (c) CIDR  
-   (d) ISP
-
-   answer: b — DHCP  
-   explanation: A DHCP server supplies the IP address, subnet mask, default gateway and DNS server to a client.
-
-27. **Which of the following services uses both TCP and UDP ports?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 106 (ET: N/A)]*  
-   (a) DNS  
-   (b) TFTP  
-   (c) SSH  
-   (d) TELNET
-
-   answer: a — DNS  
-   explanation: DNS uses UDP port 53 for ordinary queries and TCP port 53 for zone transfers and oversized responses.
-
-28. **What is the full form of SMTP?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 87 (ET: N/A)]*  
-   a. Single Mail Text Protocol  
-   b. Single Mail Transfer Problem  
-   c. Simple Mail Transfer Protocol  
-   d. Simple Mail Textual Protocol
-
-   answer: c — Simple Mail Transfer Protocol  
-   explanation: SMTP is the standard protocol for sending and relaying email between servers.
-
-29. **Which protocol dynamically assigns IP addresses in a TCP/IP network?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 88 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 175 (ET: N/A)]*  
-   a. ARP  
-   b. RIP  
-   c. SMTP  
-   d. DHCP
-
-   answer: d — DHCP  
-   explanation: DHCP dynamically leases IP addresses to hosts on a TCP/IP network.
-
-30. **Which protocol is used to send a destination network unknown message back to the originating host?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 76 (ET: N/A)]*  
-   a. TCP  
-   b. ARP  
-   c. ICMP  
-   d. BootP
-
-   answer: c — ICMP  
-   explanation: A router reports "destination network unreachable" back to the source with an ICMP error message.
-
-31. **A receiving host has failed to receive all of the segments that is should acknowledge what can the host do the improve the reliability of this communication session?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 79 (ET: N/A)]*  
-   a. Send a different source port number  
-   b. Restart the virtual circuit  
-   c. Decrease the sequence number  
-   d. Decrease the window size
-
-   answer: d — Decrease the window size  
-   explanation: A smaller TCP window means fewer unacknowledged segments in flight, so the receiver is less likely to be overrun.
-
-32. **Which symbol must remain in e-mail address?** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
-   ক. $  
-   খ. N  
-   গ. @  
-   ঘ. &
-
-   answer: গ — @  
-   explanation: The @ sign separates the user name from the domain in every email address.
-
-33. **Consider the activities A1, A2 and A3 related to email:** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 174 (ET: N/A)]*  
-   A1: Send an email from a mail client to a mail server  
-   A2: download an email from mailbox server to a mail client  
-   A3: Checking email in a web browser  
-   Which is the application level protocols used in each activity?  
-   a) A1: HTTP A2: SMTP A3: POP  
-   b) A1: SMTP A2: FTP A3: HTTP  
-   c) A1: SMTP A2: POP A3: HTTP  
-   d) A1: POP A2: SMTP A3: IMAP
-
-   answer: c — A1: SMTP A2: POP A3: HTTP  
-   explanation: The client pushes mail out with SMTP, pulls it down with POP3, and webmail is read in a browser over HTTP.
-
-34. **URL stands for-** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 176 (ET: N/A)]*  
-   a) Universal Resource Locator  
-   b) Uniform Resource Locator  
-   c) Unique Resource Locator  
-   d) None
-
-   answer: b — Uniform Resource Locator  
-   explanation: A URL is the uniform way of writing the address of a resource on the web.
-
-35. **Which one of the following is the default port of HTTP?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 181 (ET: N/A)]*  
-   a) 23  
-   b) 25  
-   c) 80  
-   d) 45
-
-   answer: c — 80  
-   explanation: HTTP uses TCP port 80 by default.
-
-36. **DHCP means?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 181 (ET: N/A)]*  
-   a) Dynamic Host Control Protocol  
-   b) Domain Host Configuration Protocol  
-   c) Distributed Host Configuration Protocol  
-   d) Dynamic Host Configuration Protocol
-
-   answer: d — Dynamic Host Configuration Protocol  
-   explanation: DHCP automatically configures hosts with IP address, mask, gateway and DNS.
-
-37. **Which of the followings is the Protocol Data Unit (PDU) for the application layer in the Internet stack?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 183 (ET: N/A)]*  
-   a) Segment  
-   b) Datagram  
-   c) Message  
-   d) Frame
-
-   answer: c — Message  
-   explanation: The application layer PDU is a message; transport uses segments, network datagrams and data link frames.
-
-38. **নিচের কোনটি E-mail protocol?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 186 (ET: N/A)], [BPSC Assistant Network Engineer 2019 compact it 197 (ET: N/A)]*  
-   A) SMTP  
-   B) USB  
-   C) IOT  
-   D) OTB
-
-   answer: A — SMTP  
-   explanation: SMTP is the mail transfer protocol; USB, IoT and OTB are not email protocols.
-
-39. **FTP protocol নিচের কোনটি ব্যবহার করে?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)], [BPSC Assistant Network Engineer 2019 compact it 196 (ET: N/A)]*  
-   A) IP  
-   B) TCP  
-   C) UDP  
-   D) SMTP
-
-   answer: B — TCP  
-   explanation: FTP needs reliable, ordered delivery for files, so it runs over TCP.
-
-40. **E-mail service এর সাথে সম্পর্কযুক্ত কোনটি?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)]*  
-   A) Telnet  
-   B) SSH  
-   C) DHCP  
-   D) SMTP
-
-   answer: D — SMTP  
-   explanation: SMTP is the protocol used to send email.
-
-41. **POP3 is a protocol for-** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 206 (ET: AUST)]*  
-   A) Email Sending  
-   B) Email Composing  
-   C) Email Receiving  
-   D) Email Storing
-
-   answer: C — Email Receiving  
-   explanation: POP3 retrieves messages from the mail server to the client.
-
-42. **Which server can you use to dynamically assign IP addresses to the PCs in a LAN?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 207 (ET: AUST)]*  
-   A) DHCP Server  
-   B) Web Server  
-   C) DNS Server  
-   D) FTP Server
-
-   answer: A — DHCP Server  
-   explanation: A DHCP server leases IP addresses to LAN clients automatically.
-
-43. **To cheek to see of the Web server you are trying to reach is available or is down, which command line utility should you use?** *[Probashi Kallyan Bank Programmer: 2019 compact it 211 (ET: AUST)]*  
-   A) PING  
-   B) ICS  
-   C) Telnet  
-   D) None of these
-
-   answer: A — PING  
-   explanation: ping sends ICMP echo requests, and a reply shows the host is reachable and responding.
-
-44. **What can greatly reduce TCP/IP configuration problem?** *[BREB Assistant Junior Engineer (IT) 2019 compact it 219 (ET: N/A)]*  
-   A) WINS Server  
-   B) WINS Power  
-   C) DHCP Server  
-   D) PDC
-
-   answer: C — DHCP Server  
-   explanation: Central automatic configuration removes the typing mistakes and duplicate addresses that come with manual setup.
-
-45. **Domain Name থেকে IP-mapping করতে কোনটি কাজ করে?** *[BPSC Assistant Network Engineer 2019 compact it 195 (ET: N/A)]*  
-   A) HTTP  
-   B) SMTP  
-   C) DNS  
-   D) Telnet
-
-   answer: C — DNS  
-   explanation: DNS translates human-readable domain names into IP addresses.
-
-46. **DHCP discover message টি কোন ধরনের?** *[BPSC Assistant Network Engineer 2019 compact it 197 (ET: N/A)]*  
-   A) Unicast  
-   B) Multicast  
-   C) Broadcast  
-   D) Anycast
-
-   answer: C — Broadcast  
-   explanation: The client has no address yet and does not know the server, so DHCPDISCOVER goes to 255.255.255.255 as a broadcast.
-
-47. **Email service এর সাথে কোনটি সম্পৃক্ত?** *[BPSC Assistant Network Engineer 2019 compact it 198 (ET: N/A)]*  
-   A) Telnet  
-   B) SMTP  
-   C) SSH  
-   D) DHCP
-
-   answer: B — SMTP  
-   explanation: SMTP is the email sending protocol.
-
-48. **কোনটি UDP protocol use করে?** *[BPSC Assistant Network Engineer 2019 compact it 198 (ET: N/A)]*  
-   A) SMTP  
-   B) HTTP  
-   C) DNS  
-   D) FTP
-
-   answer: C — DNS  
-   explanation: DNS uses UDP for normal queries because a single small request and reply does not need a connection.
-
-49. **Which protocol can cause overload on a CPU of a managed device?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 233 (ET: N/A)], [Sonali Bank Limited Assistant Programmer 2016 compact it 252 (ET: N/A)]*  
-   A) Net flow  
-   B) WCCP  
-   C) IP SLA  
-   D) SNMP
-
-   answer: D — SNMP  
-   explanation: Frequent SNMP polling makes the managed device build many responses, which can load its CPU heavily.
-
-50. **Which of the following protocol used TCP and UDP ports?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 234 (ET: N/A)]*  
-   A) FTP  
-   B) SMTP  
-   C) Telnet  
-   D) DNS
-
-   answer: D — DNS  
-   explanation: DNS runs on both UDP 53 for queries and TCP 53 for zone transfers and large answers.
-
-51. **Which of the following TCP/IP address constitute the loopback address?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 236 (ET: N/A)]*  
-   A) 1.1.1.1  
-   B) 255.255.255.255  
-   C) 127.0.0.0  
-   D) 127.0.0.1
-
-   answer: D — 127.0.0.1  
-   explanation: 127.0.0.1 is the standard loopback address that a host uses to reach itself.
-
-52. **A host machine is unable to communicate with google server. Which command is the most appropriate to run at host machine to determine which intermediary device is responsible for this failure?** *[Combined Bank Maintenance Engineer 2018 compact it 225 (ET: N/A)]*  
-   A) telnet 192.168.1.1  
-   B) ping 192.168.1.1  
-   C) tracert 192.168.1.1  
-   D) ftp 192.168.1.1
-
-   answer: C — tracert 192.168.1.1  
-   explanation: tracert lists each hop along the path, so the last hop that answers shows where the failure begins.
-
-53. **Which of the following protocols uses both TCP and UDP ports?** *[Combined Bank Maintenance Engineer 2018 compact it 225 (ET: N/A)], [Sonali Bank Limited Assistant Programmer 2016 compact it 252 (ET: N/A)]*  
-   A) SMTP  
-   B) Telnet  
-   C) FTP  
-   D) DNS
-
-   answer: D — DNS  
-   explanation: DNS is the classic service that listens on both TCP and UDP port 53.
-
-54. **Email is a protocol of following layer-** *[Combined Bank Maintenance Engineer 2018 compact it 225 (ET: N/A)]*  
-   A) Physical layer  
-   B) Data Link Layer  
-   C) Application layer  
-   D) TCP layer
-
-   answer: C — Application layer  
-   explanation: Email protocols such as SMTP, POP3 and IMAP are application layer protocols.
-
-55. **Which protocol is used for secure web browsing?** *[Combined Bank Maintenance Engineer 2018 compact it 225 (ET: N/A)]*  
-   A) WWW  
-   B) RSA  
-   C) ftp  
-   D) https
-
-   answer: D — https  
-   explanation: HTTPS encrypts web traffic with TLS, protecting it from eavesdropping and tampering.
-
-56. **How many layer internet protocol suites?** *[Combined Bank Maintenance Engineer 2018 compact it 226 (ET: N/A)]*  
-   A) 7  
-   B) 5  
-   C) 3  
-   D) 4
-
-   answer: D — 4  
-   explanation: The TCP/IP suite has four layers: Application, Transport, Internet and Network Access.
-
-57. **Domain name to IP address mapping is done by-** *[Combined Bank Maintenance Engineer 2018 compact it 228 (ET: N/A)]*  
-   A) Web server  
-   B) Database server  
-   C) DNS server  
-   D) Proxy Server
-
-   answer: C — DNS server  
-   explanation: A DNS server resolves domain names to IP addresses.
-
-58. **Which of the following TCP/IP address constitute the loopback address?** *[Sonali Bank Limited Assistant Programmer 2016 compact it 252 (ET: N/A)]*  
-   A) 1.1.1.1  
-   B) 255.255.255.0  
-   C) 127.0.0.0  
-   D) 127.0.0.1
-
-   answer: D — 127.0.0.1  
-   explanation: 127.0.0.1 is the loopback address pointing back at the local host.
-
-59. **Email is a protocol of the following layer?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 246 (ET: N/A)]*  
-   A) Physical Layer  
-   B) Datalink layer  
-   C) Application Layer  
-   D) TCP layer
-
-   answer: C — Application Layer  
-   explanation: Email works through application layer protocols like SMTP and POP3.
-
-60. **Which protocol is used for secured web browsing?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 247 (ET: N/A)]*  
-   A) WWW  
-   B) RSA  
-   C) https  
-   D) ftp
-
-   answer: C — https  
-   explanation: HTTPS secures browsing by running HTTP over TLS.
-
-61. **How many layers Internet protocol suite?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 247 (ET: N/A)]*  
-   A) 7  
-   B) 5  
-   C) 3  
-   D) 4
-
-   answer: D — 4  
-   explanation: The internet protocol suite is a four-layer model: Application, Transport, Internet, Network Access.
-
-62. **POP3(Post Office Protocol V3) is a protocol for-** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 247 (ET: N/A)]*  
-   A) Email Sending  
-   B) Email Receiving  
-   C) Email Composing  
-   D) Email Storing
-
-   answer: B — Email Receiving  
-   explanation: POP3 downloads incoming mail from the server to the user's client.
-
-63. **What does DNS database contain?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 259 (ET: N/A)]*  
-   A) Name server Records  
-   B) Hostname-to-address records  
-   C) Hostname Aliases  
-   D) All of these
-
-   answer: D — All of these  
-   explanation: A DNS zone holds NS records, A records mapping hostnames to addresses, and CNAME alias records.
-
-64. **Which of the following ports would be commonly used for FTP traffic?** *[Pubali Bank Limited Officer (IT) 2012 compact it 263 (ET: N/A)]*  
-   a. 23  
-   b. 22  
-   c. 21  
-   d. 25
-
-   answer: c — 21  
-   explanation: FTP's control connection uses TCP port 21.
-
-65. **Which of the following is a commonly used protocol for VoIP network communication?** *[Pubali Bank Limited Officer (IT) 2012 compact it 264 (ET: N/A)]*  
-   a. SNMP  
-   b. SSH  
-   c. DNS  
-   d. RTP
-
-   answer: d — RTP  
-   explanation: RTP carries the actual voice and video stream in VoIP, usually over UDP with SIP handling call setup.
-
-66. **A reserved set of IP addresses in a DHCP scope is commonly assigned to which of the following network devices?** *[Pubali Bank Limited Officer (IT) 2012 compact it 265 (ET: N/A)]*  
-   a. Server  
-   b. Workstation  
-   c. Hub  
-   d. Laptop
-
-   answer: a — Server  
-   explanation: Servers, printers and other fixed infrastructure get reserved DHCP addresses so their IP never changes.
-
-67. **What is SMTP?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 271 (ET: N/A)]*  
-   a. Simple Mail Transport protocol  
-   b. Simple Mailer Transport protocol  
-   c. Single Mail Transfer Protocol  
-   d. None of These
-
-   answer: a — Simple Mail Transport protocol  
-   explanation: SMTP is properly "Simple Mail Transfer Protocol"; option (a) is the intended choice despite writing "Transport".
-
-68. **VOID stands for ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 271 (ET: N/A)]*  
-   a. Voice Over Internet Protocol  
-   b. Voice Over Instant Protocol  
-   c. Variable Optical Internet Protocol  
-   d. None of these
-
-   answer: a — Voice Over Internet Protocol  
-   explanation: VoIP carries voice calls as digital packets across an IP network instead of the traditional phone circuit.
-
-## Network Devices & Configuration (39)
+## Network Devices & Configuration (52)
 
 ### Previous Year Questions (39)
 
@@ -1598,7 +1810,7 @@
    answer: d — a(1-(1-b)^2)c  
    explanation: The server and printer must both work (a × c) and at least one of the two clients must work, whose probability is 1-(1-b)².
 
-18. **How many pairs of stations can simultaneously communicate on Ethernet LAN?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 206 (ET: AUST)], [Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 250 (ET: N/A)]*  
+18. **How many pairs of stations can simultaneously communicate on Ethernet LAN?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 206 (ET: AUST)], [Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 250 (ET: N/A)], [nipu bhai mcq clouditorg exam]*  
    A) 1  
    B) 2  
    C) 3  
@@ -1670,7 +1882,7 @@
    answer: a — Layer-2  
    explanation: A bridge forwards frames using MAC addresses, which is the data link layer.
 
-26. **Server machine is connected to—** *[Bangladesh Bank Assistant Programmer 2016 compact it 245 (ET: N/A)]*  
+26. **Server machine is connected to—** *[Bangladesh Bank Assistant Programmer 2016 compact it 245 (ET: N/A)], [nipu bhai mcq clouditorg exam]*  
    A) Network  
    B) Client  
    C) supercomputer  
@@ -1796,7 +2008,126 @@
    answer: a — arp  
    explanation: The ARP cache lists the destination MAC addresses learned for the IP addresses the host has contacted.
 
-## Subnetting & IP Addressing (35)
+### Practice Questions (13)
+
+1. **The device that connects different networks and forwards packets using IP addresses is a** *[nipu bhai mcq clouditorg exam]*  
+   (a) hub  
+   (b) router  
+   (c) repeater  
+   (d) switch
+
+   answer: b — router
+   explanation: Router works at the Network layer.
+
+2. **A switch forwards frames using the** *[nipu bhai mcq clouditorg exam]*  
+   (a) MAC address table  
+   (b) IP routing table only  
+   (c) DNS cache  
+   (d) port number list
+
+   answer: a — MAC address table
+   explanation: Switch works at the Data Link layer.
+
+3. **Which device sends incoming data to all of its ports?** *[nipu bhai mcq clouditorg exam]*  
+   (a) switch  
+   (b) router  
+   (c) firewall  
+   (d) hub
+
+   answer: d — hub
+   explanation: A hub is a simple Layer 1 device.
+
+4. **Which of the following devices takes data sent from one network device and forwards it to the destination node based on MAC address?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Modem  
+   (b) Switch  
+   (c) Hub  
+   (d) Gateway
+
+   answer: b — Switch
+   explanation: A switch forwards frames using MAC addresses.
+
+5. **Which command is used to find the MAC (Physical) address of a computer in Windows?** *[nipu bhai mcq clouditorg exam]*  
+   (a) ping  
+   (b) tracert  
+   (c) ipconfig /all  
+   (d) nslookup
+
+   answer: c — ipconfig /all
+   explanation: ipconfig /all shows the physical (MAC) address along with other network details.
+
+6. **Which network device connects multiple computers within a Local Area Network (LAN)?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Modem  
+   (b) Switch  
+   (c) Scanner  
+   (d) Printer
+
+   answer: b — Switch
+   explanation: A switch connects multiple devices in a LAN.
+
+7. **Which command is used to test connectivity between devices?** *[nipu bhai mcq clouditorg exam]*  
+   (a) ipconfig  
+   (b) ping  
+   (c) tracert  
+   (d) nslookup
+
+   answer: b — ping
+   explanation: ping sends ICMP echo requests to test connectivity.
+
+8. **Which is a Layer 2 Device?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Router  
+   (b) Switch  
+   (c) Gateway  
+   (d) Repeater
+
+   answer: b — Switch
+   explanation: A switch works at the Data Link layer (Layer 2).
+
+9. **Which device operates at the network layer and is used to connect different networks?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Hub  
+   (b) Switch  
+   (c) Router  
+   (d) Repeater
+
+   answer: c — Router
+   explanation: A router connects different networks at the Network layer.
+
+10. **Which is true about ping command?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Ping stands for Packet Internet Generator  
+   (b) checks port-level connectivity  
+   (c) summarizes packet loss and round-trip delay between two IP endpoints  
+   (d) activates RARP protocol
+
+   answer: c — summarizes packet loss and round-trip delay between two IP endpoints
+   explanation: ping reports latency and packet loss statistics.
+
+11. **Second name of proxy server is** *[nipu bhai mcq clouditorg exam]*  
+   (a) Proxy tools  
+   (b) Application proxy  
+   (c) Application-level gateway  
+   (d) All of these
+
+   answer: c — Application-level gateway
+   explanation: Proxy server is commonly called application-level gateway.
+
+12. **Which utility uses TTL to elicit ICMP errors?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Ping  
+   (b) Route  
+   (c) Traceroute  
+   (d) Ifconfig
+
+   answer: c — Traceroute
+   explanation: traceroute sends packets with increasing TTL values.
+
+13. **Which is not a networking device?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Hub  
+   (b) Switch  
+   (c) Bridge  
+   (d) None of these
+
+   answer: d — None of these
+   explanation: Hub, switch, and bridge are all networking devices.
+
+## Subnetting & IP Addressing (47)
 
 ### Previous Year Questions (35)
 
@@ -2009,7 +2340,7 @@
    answer: D — 172.16.5.3  
    explanation: 172.16.0.0–172.31.255.255 is private; note 192.169.10.10 is public because the private block is 192.168, not 192.169.
 
-23. **Which of the following TCP/IP addresses constitute the loopback address?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 208 (ET: AUST)]*  
+23. **Which of the following TCP/IP addresses constitute the loopback address?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 208 (ET: AUST)], [nipu bhai mcq clouditorg exam]*  
    A) 1.1.1.1  
    B) 255.255.255.255  
    C) 127.0.0.0  
@@ -2063,7 +2394,7 @@
    answer: D — 255.255.255.240  
    explanation: Four subnet bits and four host bits produce 16 subnets of 14 hosts each.
 
-29. **What is the maximum number of IP addresses that can be assigned to hosts on a local subnet that uses the 255.255.255.224 subnet mask?** *[Pubali Bank Limited Officer (IT) 2012 compact it 263 (ET: N/A)]*  
+29. **What is the maximum number of IP addresses that can be assigned to hosts on a local subnet that uses the 255.255.255.224 subnet mask?** *[Pubali Bank Limited Officer (IT) 2012 compact it 263 (ET: N/A)], [nipu bhai mcq clouditorg exam]*  
    a. 14  
    b. 15  
    c. 16  
@@ -2126,7 +2457,375 @@
    answer: a — 255.255.240.0  
    explanation: /20 makes the third-octet block size 16, so both 192.168.7.1 and 192.168.8.1 sit in the 192.168.0.0 block.
 
-## Wireless & Mobile Communication (23)
+### Practice Questions (12)
+
+1. **The default subnet mask of a Class C network is** *[nipu bhai mcq clouditorg exam]*  
+   (a) 255.0.0.0  
+   (b) 255.255.0.0  
+   (c) 255.255.255.0  
+   (d) 255.255.255.128
+
+   answer: c — 255.255.255.0
+   explanation: Class A = /8, B = /16, C = /24.
+
+2. **The subnet mask for /26 is** *[nipu bhai mcq clouditorg exam]*  
+   (a) 255.255.255.128  
+   (b) 255.255.255.192  
+   (c) 255.255.255.224  
+   (d) 255.255.255.240
+
+   answer: b — 255.255.255.192
+   explanation: 26 bits = 24 + 2; the last octet = 11000000 = 192.
+
+3. **Usable host addresses in a /24 network are** *[nipu bhai mcq clouditorg exam]*  
+   (a) 254  
+   (b) 256  
+   (c) 255  
+   (d) 253
+
+   answer: a — 254
+   explanation: 2^8 - 2 = 254 (network and broadcast removed).
+
+4. **Usable host addresses in a /27 network are** *[nipu bhai mcq clouditorg exam]*  
+   (a) 32  
+   (b) 62  
+   (c) 14  
+   (d) 30
+
+   answer: d — 30
+   explanation: 2^5 - 2 = 30.
+
+5. **You have an IP address of 172.16.13.5 with a 255.255.255.128 subnet mask. What is your class of address, subnet address, and broadcast address?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Class A, Subnet 172.16.13.0, Broadcast address 172.16.13.127  
+   (b) Class B, Subnet 172.16.13.0, Broadcast address 172.16.13.127  
+   (c) Class B, Subnet 172.16.13.0, Broadcast address 172.16.13.255  
+   (d) Class B, Subnet 172.16.0.0, Broadcast address 172.16.255.255
+
+   answer: b — Class B, Subnet 172.16.13.0, Broadcast address 172.16.13.127
+   explanation: 172.x is Class B; /25 mask gives subnet 172.16.13.0 with broadcast 172.16.13.127.
+
+6. **Default network mask for CLASS B is?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 255.0.0.0  
+   (b) 255.255.0.0  
+   (c) 255.255.255.0  
+   (d) 255.255.255.255
+
+   answer: b — 255.255.0.0
+   explanation: Class B uses /16 = 255.255.0.0.
+
+7. **What is the primary function of Network Address Translation (NAT)?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Encrypt network traffic  
+   (b) Convert private IP addresses into public IP addresses  
+   (c) Assign MAC addresses  
+   (d) Block viruses
+
+   answer: b — Convert private IP addresses into public IP addresses
+   explanation: NAT translates private IP addresses to public IP addresses so many devices can share one public address.
+
+8. **Which is a Class A IP Address?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 10.25.16.5  
+   (b) 172.16.10.1  
+   (c) 192.168.1.10  
+   (d) 224.0.0.5
+
+   answer: a — 10.25.16.5
+   explanation: Class A addresses start with 1-126, so 10.x.x.x is Class A.
+
+9. **Which is a Private IP Address?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 8.8.8.8  
+   (b) 172.16.5.10  
+   (c) 200.1.1.1  
+   (d) 150.10.10.5
+
+   answer: b — 172.16.5.10
+   explanation: Private ranges are 10.0.0.0/8, 172.16.0.0-172.31.255.255 and 192.168.0.0/16.
+
+10. **What is the broadcast address of 192.168.10.1/26?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 192.168.10.0  
+   (b) 192.168.10.62  
+   (c) 192.168.10.63  
+   (d) 192.168.10.255
+
+   answer: c — 192.168.10.63
+   explanation: Subnet mask 255.255.255.192, block size 256 - 192 = 64. Subnet range: 192.168.10.0 - 192.168.10.63, so the broadcast address is 192.168.10.63.
+
+11. **Address block 192.168.16.0/20 contains ______ IP addresses.** *[nipu bhai mcq clouditorg exam]*  
+   (a) 1024  
+   (b) 4096  
+   (c) 2048  
+   (d) 65536
+
+   answer: b — 4096
+   explanation: 2^(32-20) = 2^12 = 4096 addresses.
+
+12. **The first octet of a Class A IP address ranges from:** *[nipu bhai mcq clouditorg exam]*  
+   (a) 192 to 223  
+   (b) 128 to 191  
+   (c) 1 to 126  
+   (d) 224 to 239
+
+   answer: c — 1 to 126
+   explanation: Class A addresses start with 1-126 (127 is reserved for loopback).
+
+## OSI & TCP-IP Model (28)
+
+### Previous Year Questions (17)
+
+1. **Which OSI layer is responsible for logical addressing and routing?** *[Assistant Maintenance Engineer 28-11-2026]*  
+   A) Data Link layer  
+   B) Network layer  
+   C) Transport layer  
+   D) Session layer
+
+   answer: B — Network layer  
+   explanation: The Network layer (Layer 3\) handles logical addressing and packet routing; IP operates at this layer.
+
+2. **Which of the following pairs is an example of transport layer protocols of the OSI model?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 43 (ET: N/A)]*  
+   (ক) IP, ICMP  
+   (খ) ARP, IP  
+   (গ) TCP, IP  
+   (ঘ) UDP, TCP
+
+   answer: ঘ — UDP, TCP  
+   explanation: TCP and UDP are the transport layer protocols; IP, ICMP and ARP work at the network layer and below.
+
+3. **TCP দিয়ে কোনটি বোঝানো হয়?** *[BCIC Assistant Programmer 2022 compact it 61 (ET: BUET)]*  
+   (ক) প্রোগ্রাম  
+   (খ) প্রোটোকল  
+   (গ) প্রোগ্রামিং  
+   (ঘ) ফ্লোচার্ট
+
+   answer: খ — প্রোটোকল  
+   explanation: TCP (Transmission Control Protocol) is a communication protocol, not a program or a language.
+
+4. **Major function of a transport layer in the OSI model is to perform** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 105 (ET: N/A)]*  
+   (a) Peer to peer message encryption  
+   (b) Node to node message delivery  
+   (c) Transparent transfer of data between end users  
+   (d) None of the above
+
+   answer: c — Transparent transfer of data between end users  
+   explanation: The transport layer gives end-to-end delivery between processes, hiding segmentation, error recovery and flow control from the application.
+
+5. **In the diagram shown below. L1 is an Ethernet LAN and L2 is a Token-Ring LAN. An IP packet originates from sender S and traverses to R, as shown. The link within each ISP, and across two ISPs, are all point to point optical links. The initial value of TTL is 32. The maximum possible value of TTL field when R receives the datagram is-** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 76 (ET: N/A)]*  
+   a. 25  
+   b. 24  
+   c. 26  
+   d. 28
+
+   answer: c — 26  
+   explanation: TTL drops by one at each router on the path; with the maximum possible routing the datagram passes 6 routers, leaving 32 - 6 = 26.
+
+6. **Assume that Source S and Destination D are connected through an intermediate router R. How many times a packet has to visit the network layer and data link layer during a transmission from S to D?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 79 (ET: N/A)]*  
+   a. Network layer -4 times, Data link layer -4 times  
+   b. Network layer -4 times, Data link layer -6 times  
+   c. Network layer -2 times, Data link layer -4 times  
+   d. Network layer -3 times, Data link layer -4 times
+
+   answer: d — Network layer -3 times, Data link layer -4 times  
+   explanation: The packet reaches the network layer at S, R and D (3), but crosses a data link on each of the two hops, so the data link layer is used twice per hop at the ends and once each way at R — 4 in total.
+
+7. **Open System Interconnection (OSI) model has ________ layer.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 160 (ET: N/A)]*  
+   A) 6  
+   B) 5  
+   C) 9  
+   D) 7
+
+   answer: D — 7  
+   explanation: OSI has seven layers: physical, data link, network, transport, session, presentation and application.
+
+8. **________ Provides a connection oriented reliable service for sending message.** *[Probashi Kallyan Bank Programmer: 2019 compact it 211 (ET: AUST)]*  
+   A) TCP  
+   B) IP  
+   C) UDP  
+   D) None of these
+
+   answer: A — TCP  
+   explanation: TCP sets up a connection with a handshake and guarantees ordered, error-checked delivery; UDP does neither.
+
+9. **Which layer of OSI determines the interface of the system with the user?** *[BREB Assistant Junior Engineer (IT) 2019 compact it 218 (ET: N/A)]*  
+   A) Network  
+   B) Application  
+   C) Data-link  
+   D) Session
+
+   answer: B — Application  
+   explanation: The application layer is the topmost layer and is where user programs interact with the network.
+
+10. **Congestion Control কোন layer-এ করা হয়?** *[BPSC Assistant Network Engineer 2019 compact it 196 (ET: N/A)]*  
+   A) Physical  
+   B) Data link  
+   C) Network  
+   D) Transport
+
+   answer: C — Network  
+   explanation: Congestion control belongs to the network layer, which decides how much traffic the subnet can carry (TCP adds its own control at transport).
+
+11. **Which is not work of Data link layer?** *[Bangladesh Bank Assistant Programmer 2016 compact it 244 (ET: N/A)]*  
+   A) Error control  
+   B) Adding MAC address  
+   C) Cabling  
+   D) None
+
+   answer: C — Cabling  
+   explanation: Cabling is physical layer work; the data link layer does framing, MAC addressing and error control.
+
+12. **In TCP/IP model, which one is not a valid layer?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 258 (ET: N/A)]*  
+   A) Application Layer  
+   B) Internet Layer  
+   C) Transport Layer  
+   D) Protocol Layer
+
+   answer: D — Protocol Layer  
+   explanation: TCP/IP has Application, Transport, Internet and Network Access layers — there is no "Protocol Layer".
+
+13. **The end-to-end delivery of the entire message is the responsibility of the ________ layer.** *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 262 (ET: N/A)]*  
+   a. Network  
+   b. Transport  
+   c. Session  
+   d. Presentation
+
+   answer: b — Transport  
+   explanation: The transport layer takes responsibility for delivering the complete message from the source process to the destination process.
+
+14. **Which of the following BEST explains the functions of OSI layer 4?** *[Pubali Bank Limited Officer (IT) 2012 compact it 265 (ET: N/A)]*  
+   a. Connecting hosts on the same segment  
+   b. Specifying signal timing and amplitude  
+   c. Reliable delivery of packets  
+   d. Routing packets across segments
+
+   answer: c — Reliable delivery of packets  
+   explanation: Layer 4 is transport, which handles segmentation, flow control, error recovery and reliable end-to-end delivery.
+
+15. **Which of the following transport protocols should be used to avoid retransmitting lost packets?** *[Pubali Bank Limited Officer (IT) 2012 compact it 266 (ET: N/A)]*  
+   a. UDP  
+   b. TCP  
+   c. ARP  
+   d. IGMP
+
+   answer: a — UDP  
+   explanation: UDP does not acknowledge or retransmit, so lost packets are simply dropped — which suits voice and video.
+
+16. **In Which layer basic packet filtering firewall works of OSI model?** *[Pubali Bank Limited Officer (IT) 2012 compact it 267 (ET: N/A)]*  
+   a. Layer 1  
+   b. Layer 3  
+   c. Layer 7  
+   d. Layer 4
+
+   answer: b — Layer 3  
+   explanation: A basic packet filter inspects the IP header — source and destination addresses — which is the network layer.
+
+17. **Which of the following OSI layers handles the routing of data across segments?** *[Pubali Bank Limited Officer (IT) 2012 compact it 267 (ET: N/A)]*  
+   a. Network  
+   b. Transport  
+   c. Session  
+   d. Data Link
+
+   answer: a — Network  
+   explanation: The network layer chooses paths and forwards packets between different network segments.
+
+### Practice Questions (11)
+
+1. **How many layers are there in the OSI model?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 7  
+   (b) 4  
+   (c) 5  
+   (d) 6
+
+   answer: a — 7
+   explanation: Physical, Data link, Network, Transport, Session, Presentation, Application.
+
+2. **IP addressing and routing work in the** *[nipu bhai mcq clouditorg exam]*  
+   (a) Data link layer  
+   (b) Transport layer  
+   (c) Session layer  
+   (d) Network layer
+
+   answer: d — Network layer
+   explanation: Layer 3 handles logical addressing and routing.
+
+3. **Encryption, compression and data format translation are done in the** *[nipu bhai mcq clouditorg exam]*  
+   (a) Session layer  
+   (b) Transport layer  
+   (c) Presentation layer  
+   (d) Application layer
+
+   answer: c — Presentation layer
+   explanation: Layer 6 = Presentation.
+
+4. **The data unit (PDU) of the Data Link layer is called a** *[nipu bhai mcq clouditorg exam]*  
+   (a) packet  
+   (b) frame  
+   (c) segment  
+   (d) bit
+
+   answer: b — frame
+   explanation: Network = packet, Transport = segment, Data link = frame, Physical = bit.
+
+5. **Which transport layer protocol operates in a connection-oriented, connection-based, reliable, real-time streaming environment, typically associated with live communications?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Transmission Control Protocol (TCP)  
+   (b) User Datagram Protocol (UDP)  
+   (c) Internet Control Message Protocol (ICMP)  
+   (d) Address Resolution Protocol (ARP)
+
+   answer: a — Transmission Control Protocol (TCP)
+   explanation: TCP is the connection-oriented, reliable transport protocol; it delivers ordered data streams.
+
+6. **Routing is performed at which layer of the OSI model?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Physical Layer  
+   (b) Data Link Layer  
+   (c) Network Layer  
+   (d) Transport Layer
+
+   answer: c — Network Layer
+   explanation: Routing uses IP addresses at the Network layer (Layer 3).
+
+7. **The ______ layer of the TCP/IP model is responsible for port binding.** *[nipu bhai mcq clouditorg exam]*  
+   (a) Application  
+   (b) Internet  
+   (c) Transport  
+   (d) Network
+
+   answer: c — Transport
+   explanation: Port numbers are handled by the Transport layer.
+
+8. **The ______ OSI layer establishes, manages and terminates logical connections between applications.** *[nipu bhai mcq clouditorg exam]*  
+   (a) Transport  
+   (b) Network  
+   (c) Session  
+   (d) Data link
+
+   answer: c — Session
+   explanation: The Session layer controls dialogues (sessions) between applications.
+
+9. **UDP is a ______ protocol.** *[nipu bhai mcq clouditorg exam]*  
+   (a) Connection-less  
+   (b) Connection-oriented  
+   (c) Application layer  
+   (d) Network access layer
+
+   answer: a — Connection-less
+   explanation: UDP is a connection-less transport protocol.
+
+10. **HTTP protocol works on which layer?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Physical  
+   (b) Data-link  
+   (c) Application  
+   (d) None of these
+
+   answer: c — Application
+   explanation: HTTP is an application-layer protocol.
+
+11. **Destination port size in UDP is** *[nipu bhai mcq clouditorg exam]*  
+   (a) 8 bits  
+   (b) 16 bits  
+   (c) 20 bits  
+   (d) 32 bits
+
+   answer: b — 16 bits
+   explanation: UDP source/destination ports are 16-bit fields.
+
+## Wireless & Mobile Communication (25)
 
 ### Previous Year Questions (23)
 
@@ -2335,164 +3034,221 @@
    answer: d — Radio waves  
    explanation: Mobile phones exchange data with the base station over radio frequency electromagnetic waves.
 
-## OSI & TCP-IP Model (17)
+### Practice Questions (2)
 
-### Previous Year Questions (17)
+1. **Which of the following is a type of wireless communication?** *[nipu bhai mcq clouditorg exam]*  
+   (a) LAN  
+   (b) WAN  
+   (c) PAN  
+   (d) All of the mentioned
 
-1. **Which OSI layer is responsible for logical addressing and routing?** *[Assistant Maintenance Engineer 28-11-2026]*  
-   A) Data Link layer  
-   B) Network layer  
-   C) Transport layer  
-   D) Session layer
+   answer: d — All of the mentioned
+   explanation: WLAN, WWAN and WPAN are all wireless network types.
 
-   answer: B — Network layer  
-   explanation: The Network layer (Layer 3\) handles logical addressing and packet routing; IP operates at this layer.
+2. **Which modulation scheme is used by Bluetooth?** *[nipu bhai mcq clouditorg exam]*  
+   (a) GFSK  
+   (b) DQPSK  
+   (c) BPSK  
+   (d) MSK
 
-2. **Which of the following pairs is an example of transport layer protocols of the OSI model?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 43 (ET: N/A)]*  
-   (ক) IP, ICMP  
-   (খ) ARP, IP  
-   (গ) TCP, IP  
-   (ঘ) UDP, TCP
+   answer: a — GFSK
+   explanation: Basic-rate Bluetooth uses Gaussian frequency-shift keying (GFSK).
 
-   answer: ঘ — UDP, TCP  
-   explanation: TCP and UDP are the transport layer protocols; IP, ICMP and ARP work at the network layer and below.
+## Physical Layer & Transmission Media (21)
 
-3. **TCP দিয়ে কোনটি বোঝানো হয়?** *[BCIC Assistant Programmer 2022 compact it 61 (ET: BUET)]*  
-   (ক) প্রোগ্রাম  
-   (খ) প্রোটোকল  
-   (গ) প্রোগ্রামিং  
-   (ঘ) ফ্লোচার্ট
+### Previous Year Questions (16)
 
-   answer: খ — প্রোটোকল  
-   explanation: TCP (Transmission Control Protocol) is a communication protocol, not a program or a language.
+1. **Which small-form-factor fiber connector is commonly used in SFP/SFP+ transceivers?** *[Assistant Maintenance Engineer 28-11-2026]*  
+   A) ST  
+   B) SC  
+   C) LC  
+   D) BNC
 
-4. **Major function of a transport layer in the OSI model is to perform** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 105 (ET: N/A)]*  
-   (a) Peer to peer message encryption  
-   (b) Node to node message delivery  
-   (c) Transparent transfer of data between end users  
-   (d) None of the above
+   answer: C — LC  
+   explanation: LC (Lucent Connector) is a small-form-factor fiber connector commonly used with SFP/SFP+ optics.
 
-   answer: c — Transparent transfer of data between end users  
-   explanation: The transport layer gives end-to-end delivery between processes, hiding segmentation, error recovery and flow control from the application.
+2. **Which connector is commonly used for a wired Ethernet network connection?** *[Assistant Maintenance Engineer 28-11-2026]*  
+   A) VGA  
+   B) HDMI  
+   C) RJ-45  
+   D) PS/2
 
-5. **In the diagram shown below. L1 is an Ethernet LAN and L2 is a Token-Ring LAN. An IP packet originates from sender S and traverses to R, as shown. The link within each ISP, and across two ISPs, are all point to point optical links. The initial value of TTL is 32. The maximum possible value of TTL field when R receives the datagram is-** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 76 (ET: N/A)]*  
-   a. 25  
-   b. 24  
-   c. 26  
-   d. 28
+   answer: C — RJ-45  
+   explanation: An 8P8C connector commonly called RJ-45 is used for Ethernet twisted-pair cabling.
 
-   answer: c — 26  
-   explanation: TTL drops by one at each router on the path; with the maximum possible routing the datagram passes 6 routers, leaving 32 - 6 = 26.
+3. **অপটিক্যাল ফাইবারে আলোর কোন ঘটনাটি ঘটে?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
+   ক. প্রতিসরণ  
+   খ. বিচ্ছুরণ  
+   গ. অপবর্তন  
+   ঘ. অভ্যন্তরীণ প্রতিসরণ
 
-6. **Assume that Source S and Destination D are connected through an intermediate router R. How many times a packet has to visit the network layer and data link layer during a transmission from S to D?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 79 (ET: N/A)]*  
-   a. Network layer -4 times, Data link layer -4 times  
-   b. Network layer -4 times, Data link layer -6 times  
-   c. Network layer -2 times, Data link layer -4 times  
-   d. Network layer -3 times, Data link layer -4 times
+   answer: ঘ — অভ্যন্তরীণ প্রতিসরণ (পূর্ণ অভ্যন্তরীণ প্রতিফলন)  
+   explanation: Light stays inside the fibre core because it strikes the cladding beyond the critical angle and is totally internally reflected.
 
-   answer: d — Network layer -3 times, Data link layer -4 times  
-   explanation: The packet reaches the network layer at S, R and D (3), but crosses a data link on each of the two hops, so the data link layer is used twice per hop at the ends and once each way at R — 4 in total.
+4. **An optical fiber has a signal solid dielectric cylinder knowns as the core which is surrounded by a solid dielectric ______ is called?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
+   **Ans:** cladding
 
-7. **Open System Interconnection (OSI) model has ________ layer.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 160 (ET: N/A)]*  
-   A) 6  
-   B) 5  
-   C) 9  
-   D) 7
+   answer: cladding  
+   explanation: The cladding is the lower-refractive-index layer around the core that keeps the light trapped inside by total internal reflection.
 
-   answer: D — 7  
-   explanation: OSI has seven layers: physical, data link, network, transport, session, presentation and application.
+5. **অপটিক্যাল ফাইবার আলোর কোন নীতিতে কাজ করে?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
+   (ক) প্রতিফলন  
+   (খ) প্রতিসরন  
+   (গ) অপবর্তন  
+   (ঘ) পূর্ণ অভ্যন্তরীণ প্রতিফলন  
+   **উত্তর: ঘ**
 
-8. **________ Provides a connection oriented reliable service for sending message.** *[Probashi Kallyan Bank Programmer: 2019 compact it 211 (ET: AUST)]*  
-   A) TCP  
-   B) IP  
-   C) UDP  
-   D) None of these
+   answer: ঘ — পূর্ণ অভ্যন্তরীণ প্রতিফলন  
+   explanation: Optical fibre works on total internal reflection at the core-cladding boundary.
 
-   answer: A — TCP  
-   explanation: TCP sets up a connection with a handshake and guarantees ordered, error-checked delivery; UDP does neither.
+6. **Submarine ক্যাবল কয়টি?** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 73 (ET: N/A)]*  
+   ক) ২  
+   খ) ৩  
+   গ) 8  
+   ঘ) ৬  
+   **Ans: ক**
 
-9. **Which layer of OSI determines the interface of the system with the user?** *[BREB Assistant Junior Engineer (IT) 2019 compact it 218 (ET: N/A)]*  
-   A) Network  
-   B) Application  
-   C) Data-link  
-   D) Session
+   answer: ক — ২  
+   explanation: At the time of the exam Bangladesh was connected by two submarine cables, SEA-ME-WE 4 and SEA-ME-WE 5.
 
-   answer: B — Application  
-   explanation: The application layer is the topmost layer and is where user programs interact with the network.
+7. **Which of the following communication medium requires ‘line-of-sight’?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
+   (ক) Micro wave  
+   (খ) Fiber optic cable  
+   (গ) Twisted-pair cable  
+   (ঘ) Co-axial cable
 
-10. **Congestion Control কোন layer-এ করা হয়?** *[BPSC Assistant Network Engineer 2019 compact it 196 (ET: N/A)]*  
-   A) Physical  
-   B) Data link  
-   C) Network  
-   D) Transport
+   answer: ক — Micro wave  
+   explanation: Terrestrial microwave travels in a straight beam, so the transmitting and receiving antennas must see each other.
 
-   answer: C — Network  
-   explanation: Congestion control belongs to the network layer, which decides how much traffic the subnet can carry (TCP adds its own control at transport).
+8. **Which is the disadvantage of Optical Fiber?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 130 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 177 (ET: N/A)]*  
+   a) Resistance to corrosive materials  
+   b) Greater immunity to tapping  
+   c) Unidirectional light propagation  
+   d) None of these
 
-11. **Which is not work of Data link layer?** *[Bangladesh Bank Assistant Programmer 2016 compact it 244 (ET: N/A)]*  
-   A) Error control  
-   B) Adding MAC address  
-   C) Cabling  
-   D) None
+   answer: c — Unidirectional light propagation  
+   explanation: Light travels one way in a fibre, so two-way communication needs two fibres or two wavelengths — that is a drawback, while corrosion resistance and tap immunity are advantages.
 
-   answer: C — Cabling  
-   explanation: Cabling is physical layer work; the data link layer does framing, MAC addressing and error control.
+9. **Which one of the following have higher bandwidth?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 177 (ET: N/A)]*  
+   a) Shielded Twisted Pair  
+   b) Unshielded Twisted Pair  
+   c) Coaxial Cables  
+   d) Fiber Optic Cables
 
-12. **In TCP/IP model, which one is not a valid layer?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 258 (ET: N/A)]*  
-   A) Application Layer  
-   B) Internet Layer  
-   C) Transport Layer  
-   D) Protocol Layer
+   answer: d — Fiber Optic Cables  
+   explanation: Optical fibre carries light and offers far more bandwidth than any copper medium.
 
-   answer: D — Protocol Layer  
-   explanation: TCP/IP has Application, Transport, Internet and Network Access layers — there is no "Protocol Layer".
+10. **Which type of cable is used to connect the COM port of a host to the COM port of a router or switch?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 234 (ET: N/A)]*  
+   A) Crossover  
+   B) Straight through  
+   C) Rolled  
+   D) Shield twisted pair
 
-13. **The end-to-end delivery of the entire message is the responsibility of the ________ layer.** *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 262 (ET: N/A)]*  
-   a. Network  
-   b. Transport  
-   c. Session  
-   d. Presentation
+   answer: C — Rolled  
+   explanation: A rollover (console) cable connects a PC's COM/serial port to the console port of a router or switch.
 
-   answer: b — Transport  
-   explanation: The transport layer takes responsibility for delivering the complete message from the source process to the destination process.
+11. **Which type of cable is used to connect the COM port of a host to the COM port of a router or switch?** *[Sonali Bank Limited Assistant Programmer 2016 compact it 252 (ET: N/A)]*  
+   A) Crossover  
+   B) Straight-through  
+   C) Rolled  
+   D) Shielded twisted pair
 
-14. **Which of the following BEST explains the functions of OSI layer 4?** *[Pubali Bank Limited Officer (IT) 2012 compact it 265 (ET: N/A)]*  
-   a. Connecting hosts on the same segment  
-   b. Specifying signal timing and amplitude  
-   c. Reliable delivery of packets  
-   d. Routing packets across segments
+   answer: C — Rolled  
+   explanation: The rollover cable reverses all the pins and is the standard console cable for router and switch management.
 
-   answer: c — Reliable delivery of packets  
-   explanation: Layer 4 is transport, which handles segmentation, flow control, error recovery and reliable end-to-end delivery.
+12. **Fiber optical cable is used for-** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 251 (ET: N/A)]*  
+   A) LAN in an office  
+   B) telephone lines  
+   C) data connectivity among the branches of offices  
+   D) None of the above
 
-15. **Which of the following transport protocols should be used to avoid retransmitting lost packets?** *[Pubali Bank Limited Officer (IT) 2012 compact it 266 (ET: N/A)]*  
-   a. UDP  
-   b. TCP  
-   c. ARP  
-   d. IGMP
+   answer: C — data connectivity among the branches of offices  
+   explanation: Fibre's high bandwidth and long reach without repeaters make it the choice for linking sites over distance.
 
-   answer: a — UDP  
-   explanation: UDP does not acknowledge or retransmit, so lost packets are simply dropped — which suits voice and video.
+13. **Which of the following wiring standards would most likely be used to connect a single network node to a switch?** *[Pubali Bank Limited Officer (IT) 2012 compact it 263 (ET: N/A)]*  
+   a. Loopback  
+   b. Straight  
+   c. Rollover  
+   d. Crossover
 
-16. **In Which layer basic packet filtering firewall works of OSI model?** *[Pubali Bank Limited Officer (IT) 2012 compact it 267 (ET: N/A)]*  
-   a. Layer 1  
-   b. Layer 3  
-   c. Layer 7  
-   d. Layer 4
+   answer: b — Straight  
+   explanation: Connecting unlike devices — a PC to a switch — uses a straight-through cable; crossover is for like devices.
 
-   answer: b — Layer 3  
-   explanation: A basic packet filter inspects the IP header — source and destination addresses — which is the network layer.
+14. **Which of the following WAN technologies requires fiber optics?** *[Pubali Bank Limited Officer (IT) 2012 compact it 263 (ET: N/A)]*  
+   a. POTS  
+   b. SONET  
+   c. ADSL  
+   d. PSTN
 
-17. **Which of the following OSI layers handles the routing of data across segments?** *[Pubali Bank Limited Officer (IT) 2012 compact it 267 (ET: N/A)]*  
-   a. Network  
-   b. Transport  
-   c. Session  
-   d. Data Link
+   answer: b — SONET  
+   explanation: SONET is an optical carrier standard and runs only over fibre; POTS, ADSL and PSTN use copper.
 
-   answer: a — Network  
-   explanation: The network layer chooses paths and forwards packets between different network segments.
+15. **Which of the following WAN technology types does not use an Ethernet cable as a medium for communication and is used for long distances?** *[Pubali Bank Limited Officer (IT) 2012 compact it 265 (ET: N/A)]*  
+   a. DSL  
+   b. WiMAX  
+   c. E3/T3  
+   d. ATM
 
-## Data Transmission & Modes (16)
+   answer: b — WiMAX  
+   explanation: WiMAX is a wireless broadband technology for long distances, so it uses radio rather than any cable.
+
+16. **Which of the following is strictly used to convert analog to digital signals?** *[Pubali Bank Limited Officer (IT) 2012 compact it 267 (ET: N/A)]*  
+   a. NIC  
+   b. Modem  
+   c. Repeater  
+   d. Hub
+
+   answer: b — Modem  
+   explanation: A modem is the only listed device that converts between analog and digital signals; NIC, repeater and hub do not.
+
+### Practice Questions (5)
+
+1. **Which cable is commonly used for analog CCTV cameras?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Coaxial Cable  
+   (b) Fiber Optic Cable  
+   (c) HDMI Cable  
+   (d) SATA Cable
+
+   answer: a — Coaxial Cable
+   explanation: Analog CCTV cameras commonly use coaxial cable.
+
+2. **Which of the following is a guided transmission medium?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Radiowave  
+   (b) Microwave  
+   (c) Coaxial Cable  
+   (d) Infrared
+
+   answer: c — Coaxial Cable
+   explanation: Guided media use a physical path such as coaxial cable; the others are wireless.
+
+3. **Maximum data transfer rate of optical fiber wire (given options)** *[nipu bhai mcq clouditorg exam]*  
+   (a) 50 kbps  
+   (b) 1000 kbps  
+   (c) 1000 Mbps  
+   (d) None of these
+
+   answer: c — 1000 Mbps
+   explanation: Among the options, optical fiber's data rate is at least 1000 Mbps (1 Gbps); in reality it can be much higher.
+
+4. **SONET stands for** *[nipu bhai mcq clouditorg exam]*  
+   (a) Signal Operation Network  
+   (b) Synchronous Optical Network  
+   (c) System Optical Network  
+   (d) Signal Optical Network
+
+   answer: b — Synchronous Optical Network
+   explanation: SONET means Synchronous Optical Network.
+
+5. **Maximum length of STP wire is** *[nipu bhai mcq clouditorg exam]*  
+   (a) 20 ft  
+   (b) 50 ft  
+   (c) 50 meters  
+   (d) 100 meters
+
+   answer: d — 100 meters
+   explanation: Typical Ethernet twisted-pair limit is 100 meters.
+
+## Data Transmission & Modes (17)
 
 ### Previous Year Questions (16)
 
@@ -2640,154 +3396,18 @@
    answer: c — Transmitter, link and receiver  
    explanation: Every communication system needs something to send, a medium to carry the signal, and something to receive.
 
-## Physical Layer & Transmission Media (16)
+### Practice Questions (1)
 
-### Previous Year Questions (16)
+1. **Maximum efficiency of slotted aloha at G=1 is** *[nipu bhai mcq clouditorg exam]*  
+   (a) 36.8  
+   (b) 35.8  
+   (c) 35.5  
+   (d) 37.8
 
-1. **Which small-form-factor fiber connector is commonly used in SFP/SFP+ transceivers?** *[Assistant Maintenance Engineer 28-11-2026]*  
-   A) ST  
-   B) SC  
-   C) LC  
-   D) BNC
+   answer: a — 36.8
+   explanation: Efficiency is 1/e = 0.368 = 36.8%.
 
-   answer: C — LC  
-   explanation: LC (Lucent Connector) is a small-form-factor fiber connector commonly used with SFP/SFP+ optics.
-
-2. **Which connector is commonly used for a wired Ethernet network connection?** *[Assistant Maintenance Engineer 28-11-2026]*  
-   A) VGA  
-   B) HDMI  
-   C) RJ-45  
-   D) PS/2
-
-   answer: C — RJ-45  
-   explanation: An 8P8C connector commonly called RJ-45 is used for Ethernet twisted-pair cabling.
-
-3. **অপটিক্যাল ফাইবারে আলোর কোন ঘটনাটি ঘটে?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
-   ক. প্রতিসরণ  
-   খ. বিচ্ছুরণ  
-   গ. অপবর্তন  
-   ঘ. অভ্যন্তরীণ প্রতিসরণ
-
-   answer: ঘ — অভ্যন্তরীণ প্রতিসরণ (পূর্ণ অভ্যন্তরীণ প্রতিফলন)  
-   explanation: Light stays inside the fibre core because it strikes the cladding beyond the critical angle and is totally internally reflected.
-
-4. **An optical fiber has a signal solid dielectric cylinder knowns as the core which is surrounded by a solid dielectric ______ is called?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
-   **Ans:** cladding
-
-   answer: cladding  
-   explanation: The cladding is the lower-refractive-index layer around the core that keeps the light trapped inside by total internal reflection.
-
-5. **অপটিক্যাল ফাইবার আলোর কোন নীতিতে কাজ করে?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
-   (ক) প্রতিফলন  
-   (খ) প্রতিসরন  
-   (গ) অপবর্তন  
-   (ঘ) পূর্ণ অভ্যন্তরীণ প্রতিফলন  
-   **উত্তর: ঘ**
-
-   answer: ঘ — পূর্ণ অভ্যন্তরীণ প্রতিফলন  
-   explanation: Optical fibre works on total internal reflection at the core-cladding boundary.
-
-6. **Submarine ক্যাবল কয়টি?** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 73 (ET: N/A)]*  
-   ক) ২  
-   খ) ৩  
-   গ) 8  
-   ঘ) ৬  
-   **Ans: ক**
-
-   answer: ক — ২  
-   explanation: At the time of the exam Bangladesh was connected by two submarine cables, SEA-ME-WE 4 and SEA-ME-WE 5.
-
-7. **Which of the following communication medium requires ‘line-of-sight’?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
-   (ক) Micro wave  
-   (খ) Fiber optic cable  
-   (গ) Twisted-pair cable  
-   (ঘ) Co-axial cable
-
-   answer: ক — Micro wave  
-   explanation: Terrestrial microwave travels in a straight beam, so the transmitting and receiving antennas must see each other.
-
-8. **Which is the disadvantage of Optical Fiber?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 130 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 177 (ET: N/A)]*  
-   a) Resistance to corrosive materials  
-   b) Greater immunity to tapping  
-   c) Unidirectional light propagation  
-   d) None of these
-
-   answer: c — Unidirectional light propagation  
-   explanation: Light travels one way in a fibre, so two-way communication needs two fibres or two wavelengths — that is a drawback, while corrosion resistance and tap immunity are advantages.
-
-9. **Which one of the following have higher bandwidth?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 177 (ET: N/A)]*  
-   a) Shielded Twisted Pair  
-   b) Unshielded Twisted Pair  
-   c) Coaxial Cables  
-   d) Fiber Optic Cables
-
-   answer: d — Fiber Optic Cables  
-   explanation: Optical fibre carries light and offers far more bandwidth than any copper medium.
-
-10. **Which type of cable is used to connect the COM port of a host to the COM port of a router or switch?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 234 (ET: N/A)]*  
-   A) Crossover  
-   B) Straight through  
-   C) Rolled  
-   D) Shield twisted pair
-
-   answer: C — Rolled  
-   explanation: A rollover (console) cable connects a PC's COM/serial port to the console port of a router or switch.
-
-11. **Which type of cable is used to connect the COM port of a host to the COM port of a router or switch?** *[Sonali Bank Limited Assistant Programmer 2016 compact it 252 (ET: N/A)]*  
-   A) Crossover  
-   B) Straight-through  
-   C) Rolled  
-   D) Shielded twisted pair
-
-   answer: C — Rolled  
-   explanation: The rollover cable reverses all the pins and is the standard console cable for router and switch management.
-
-12. **Fiber optical cable is used for-** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 251 (ET: N/A)]*  
-   A) LAN in an office  
-   B) telephone lines  
-   C) data connectivity among the branches of offices  
-   D) None of the above
-
-   answer: C — data connectivity among the branches of offices  
-   explanation: Fibre's high bandwidth and long reach without repeaters make it the choice for linking sites over distance.
-
-13. **Which of the following wiring standards would most likely be used to connect a single network node to a switch?** *[Pubali Bank Limited Officer (IT) 2012 compact it 263 (ET: N/A)]*  
-   a. Loopback  
-   b. Straight  
-   c. Rollover  
-   d. Crossover
-
-   answer: b — Straight  
-   explanation: Connecting unlike devices — a PC to a switch — uses a straight-through cable; crossover is for like devices.
-
-14. **Which of the following WAN technologies requires fiber optics?** *[Pubali Bank Limited Officer (IT) 2012 compact it 263 (ET: N/A)]*  
-   a. POTS  
-   b. SONET  
-   c. ADSL  
-   d. PSTN
-
-   answer: b — SONET  
-   explanation: SONET is an optical carrier standard and runs only over fibre; POTS, ADSL and PSTN use copper.
-
-15. **Which of the following WAN technology types does not use an Ethernet cable as a medium for communication and is used for long distances?** *[Pubali Bank Limited Officer (IT) 2012 compact it 265 (ET: N/A)]*  
-   a. DSL  
-   b. WiMAX  
-   c. E3/T3  
-   d. ATM
-
-   answer: b — WiMAX  
-   explanation: WiMAX is a wireless broadband technology for long distances, so it uses radio rather than any cable.
-
-16. **Which of the following is strictly used to convert analog to digital signals?** *[Pubali Bank Limited Officer (IT) 2012 compact it 267 (ET: N/A)]*  
-   a. NIC  
-   b. Modem  
-   c. Repeater  
-   d. Hub
-
-   answer: b — Modem  
-   explanation: A modem is the only listed device that converts between analog and digital signals; NIC, repeater and hub do not.
-
-## Multiplexing & Data Rate (15)
+## Multiplexing & Data Rate (17)
 
 ### Previous Year Questions (15)
 
@@ -2926,7 +3546,27 @@
    answer: C — 9600 bps  
    explanation: A standard analog voice-band telephone channel supports up to about 9600 bps with conventional modulation.
 
-## Routing Protocols (14)
+### Practice Questions (2)
+
+1. **Router processes packets at 1 Gbps; if 10 packets (1200 bytes each) arrive at once, queuing delay for the 10th packet (in µs) is:** *[nipu bhai mcq clouditorg exam]*  
+   (a) 96  
+   (b) 86.4  
+   (c) 115.2  
+   (d) 120
+
+   answer: b — 86.4
+   explanation: Each packet takes 1200 x 8 / 10^9 s = 9.6 µs. The 10th packet waits for 9 packets: 9 x 9.6 = 86.4 µs.
+
+2. **Correct statement about DWDM** *[nipu bhai mcq clouditorg exam]*  
+   (a) It can transmit data at very high speeds  
+   (b) It can transmit very slow speeds  
+   (c) DWSM stands for digital wave division multiplexing  
+   (d) None of these
+
+   answer: a — It can transmit data at very high speeds
+   explanation: DWDM supports high-capacity optical transmission.
+
+## Routing Protocols (16)
 
 ### Previous Year Questions (14)
 
@@ -3055,6 +3695,26 @@
    answer: c — BGP  
    explanation: BGP is a path-vector protocol that records the list of autonomous systems (the AS-path) a route has crossed and uses it to choose and to avoid loops.
 
+### Practice Questions (2)
+
+1. **Which Routing Protocol Uses Hop Count as a Metric?** *[nipu bhai mcq clouditorg exam]*  
+   (a) OSPF  
+   (b) RIP  
+   (c) BGP  
+   (d) EIGRP
+
+   answer: b — RIP
+   explanation: RIP uses hop count (maximum 15) as its metric.
+
+2. **During IP forwarding by router, which header field is updated?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Repeater  
+   (b) Source address  
+   (c) Destination address  
+   (d) Checksum
+
+   answer: d — Checksum
+   explanation: TTL changes and header checksum is recalculated.
+
 ## IPv6 Addressing (13)
 
 ### Previous Year Questions (13)
@@ -3173,7 +3833,85 @@
    answer: a — 128  
    explanation: IPv6 uses 128 bits per address.
 
-## Error Detection & Correction (3)
+## Switching Techniques (8)
+
+### Previous Year Questions (3)
+
+1. **In which type of circuit switching, delivery of data is delayed because data must be stored and retrieved from RAM.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 102 (ET: N/A)]*  
+   (a) Space-division  
+   (b) Time-division  
+   (c) Virtual  
+   (d) Packet
+
+   answer: b — Time-division  
+   explanation: A time-division switch writes incoming samples into RAM and reads them out in a different order, and that store-and-read step adds delay.
+
+2. **The ________ was the first wide-area packet-switching network with distributed control and one of the first networks to implement the TCP/IP protocol suite.** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 166 (ET: N/A)]*  
+   a) INTRANET  
+   b) UCLA  
+   c) CREN  
+   d) ARPANET
+
+   answer: d — ARPANET  
+   explanation: ARPANET was the first wide-area packet-switched network with distributed control and the first to adopt TCP/IP.
+
+3. **The direct connection is made between sender & Receiver so data can be transmitted ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 271 (ET: N/A)]*  
+   a. Packet switching  
+   b. Circuit switching  
+   c. Message switching  
+   d. Data switching
+
+   answer: b — Circuit switching  
+   explanation: Circuit switching sets up a dedicated end-to-end path that stays reserved for the whole conversation.
+
+### Practice Questions (5)
+
+1. **ATM networks are?** *[nipu bhai mcq clouditorg exam]*  
+   (a) connectionless  
+   (b) Connection oriented  
+   (c) Interconnected  
+   (d) All of the mentioned
+
+   answer: b — Connection oriented
+   explanation: ATM sets up virtual circuits before sending cells, so it is connection oriented.
+
+2. **Which switching technique is used by the Internet?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Circuit Switching  
+   (b) Packet Switching  
+   (c) Message Switching  
+   (d) Bus Switching
+
+   answer: b — Packet Switching
+   explanation: The Internet is a packet-switched network.
+
+3. **In which switching method message is divided into small packets?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Message switching  
+   (b) Packet switching  
+   (c) Virtual switching  
+   (d) None of these
+
+   answer: b — Packet switching
+   explanation: Packet switching sends data in packets.
+
+4. **Which switching method creates point-to-point physical connection?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Message switching  
+   (b) Packet switching  
+   (c) Circuit switching  
+   (d) None of these
+
+   answer: c — Circuit switching
+   explanation: Circuit switching sets up a dedicated physical path (point-to-point) between two ends before communication; message switching is store-and-forward (the source key said Message switching).
+
+5. **POTS network works on principle of** *[nipu bhai mcq clouditorg exam]*  
+   (a) Telephone switching  
+   (b) Proxy server  
+   (c) File system  
+   (d) Circuit system
+
+   answer: d — Circuit system
+   explanation: POTS is based on circuit-switched communication. In two-port network, second port is used as
+
+## Error Detection & Correction (4)
 
 ### Previous Year Questions (3)
 
@@ -3204,33 +3942,13 @@
    answer: A — transmission error  
    explanation: Errors introduced while data travels between devices — from noise, attenuation or interference — are transmission errors.
 
-## Switching Techniques (3)
+### Practice Questions (1)
 
-### Previous Year Questions (3)
+1. **Which statement is true about error detection techniques?** *[nipu bhai mcq clouditorg exam]*  
+   (a) CRC can detect and correct errors  
+   (b) Error detection cannot be used on simplex links  
+   (c) Hamming code can detect up to 3-bit errors  
+   (d) All of these
 
-1. **In which type of circuit switching, delivery of data is delayed because data must be stored and retrieved from RAM.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 102 (ET: N/A)]*  
-   (a) Space-division  
-   (b) Time-division  
-   (c) Virtual  
-   (d) Packet
-
-   answer: b — Time-division  
-   explanation: A time-division switch writes incoming samples into RAM and reads them out in a different order, and that store-and-read step adds delay.
-
-2. **The ________ was the first wide-area packet-switching network with distributed control and one of the first networks to implement the TCP/IP protocol suite.** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 166 (ET: N/A)]*  
-   a) INTRANET  
-   b) UCLA  
-   c) CREN  
-   d) ARPANET
-
-   answer: d — ARPANET  
-   explanation: ARPANET was the first wide-area packet-switched network with distributed control and the first to adopt TCP/IP.
-
-3. **The direct connection is made between sender & Receiver so data can be transmitted ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 271 (ET: N/A)]*  
-   a. Packet switching  
-   b. Circuit switching  
-   c. Message switching  
-   d. Data switching
-
-   answer: b — Circuit switching  
-   explanation: Circuit switching sets up a dedicated end-to-end path that stays reserved for the whole conversation.
+   answer: d — All of these
+   explanation: The key given is All of these, but CRC only detects errors (it cannot correct them) and Hamming code (d=3) detects up to 2-bit errors, so the question looks flawed.

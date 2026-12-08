@@ -1,45 +1,54 @@
 <!-- TOC START -->
-**Table of Contents** — 15 subtopics · 232 questions
+**Table of Contents** — 15 subtopics · 257 questions
 
-- [Algebra (60)](#algebra-60)
-  - [Core Algebra & Equations (54)](#core-algebra--equations-54)
+- [Algebra (65)](#algebra-65)
+  - [Core Algebra & Equations (59)](#core-algebra--equations-59)
     - [Previous Year Questions (54)](#previous-year-questions-54)
+    - [Practice Questions (5)](#practice-questions-5)
   - [Off-topic / Misplaced (CS, OS & Security) (6)](#off-topic--misplaced-cs-os--security-6)
     - [Previous Year Questions (6)](#previous-year-questions-6)
-- [Geometry (32)](#geometry-32)
+- [Geometry (36)](#geometry-36)
   - [Previous Year Questions (32)](#previous-year-questions-32)
-- [Percentage, Profit & Loss (30)](#percentage-profit--loss-30)
-  - [Percentage, Profit, Loss & Interest (27)](#percentage-profit-loss--interest-27)
+  - [Practice Questions (4)](#practice-questions-4)
+- [Percentage, Profit & Loss (33)](#percentage-profit--loss-33)
+  - [Percentage, Profit, Loss & Interest (30)](#percentage-profit-loss--interest-30)
     - [Previous Year Questions (27)](#previous-year-questions-27)
+    - [Practice Questions (3)](#practice-questions-3)
   - [Off-topic / Misplaced (GK, Web & Security) (3)](#off-topic--misplaced-gk-web--security-3)
     - [Previous Year Questions (3)](#previous-year-questions-3)
 - [Arithmetic & Number Series (17)](#arithmetic--number-series-17)
   - [Previous Year Questions (17)](#previous-year-questions-17)
-- [Analytical Reasoning (13)](#analytical-reasoning-13)
-  - [Analytical Reasoning Puzzles (7)](#analytical-reasoning-puzzles-7)
+- [Analytical Reasoning (15)](#analytical-reasoning-15)
+  - [Analytical Reasoning Puzzles (9)](#analytical-reasoning-puzzles-9)
     - [Previous Year Questions (7)](#previous-year-questions-7)
+    - [Practice Questions (2)](#practice-questions-2)
   - [Off-topic / Misplaced (Computer Architecture & Testing) (6)](#off-topic--misplaced-computer-architecture--testing-6)
     - [Previous Year Questions (6)](#previous-year-questions-6-1)
-- [Time, Work & Distance (11)](#time-work--distance-11)
-  - [Previous Year Questions (11)](#previous-year-questions-11)
-- [Time & Work (11)](#time--work-11)
-  - [Time & Work Rate Problems (6)](#time--work-rate-problems-6)
-    - [Previous Year Questions (6)](#previous-year-questions-6-2)
-  - [Off-topic / Misplaced (Networking & GK) (5)](#off-topic--misplaced-networking--gk-5)
-    - [Previous Year Questions (5)](#previous-year-questions-5)
-- [Set Theory (10)](#set-theory-10)
-  - [Previous Year Questions (10)](#previous-year-questions-10)
-- [Basic Arithmetic (9)](#basic-arithmetic-9)
-  - [Basic Arithmetic Problems (8)](#basic-arithmetic-problems-8)
+- [Basic Arithmetic (15)](#basic-arithmetic-15)
+  - [Basic Arithmetic Problems (14)](#basic-arithmetic-problems-14)
     - [Previous Year Questions (8)](#previous-year-questions-8)
+    - [Practice Questions (6)](#practice-questions-6)
   - [Off-topic / Misplaced (Bangla Vocabulary) (1)](#off-topic--misplaced-bangla-vocabulary-1)
     - [Previous Year Questions (1)](#previous-year-questions-1)
-- [Ratio & Proportion (8)](#ratio--proportion-8)
+- [Time & Work (12)](#time--work-12)
+  - [Time & Work Rate Problems (7)](#time--work-rate-problems-7)
+    - [Previous Year Questions (6)](#previous-year-questions-6-2)
+    - [Practice Questions (1)](#practice-questions-1)
+  - [Off-topic / Misplaced (Networking & GK) (5)](#off-topic--misplaced-networking--gk-5)
+    - [Previous Year Questions (5)](#previous-year-questions-5)
+- [Time, Work & Distance (11)](#time-work--distance-11)
+  - [Previous Year Questions (11)](#previous-year-questions-11)
+- [Set Theory (10)](#set-theory-10)
+  - [Previous Year Questions (10)](#previous-year-questions-10)
+- [Ratio & Proportion (10)](#ratio--proportion-10)
   - [Previous Year Questions (8)](#previous-year-questions-8-1)
-- [Average & Age Problems (7)](#average--age-problems-7)
+  - [Practice Questions (2)](#practice-questions-2-1)
+- [Average & Age Problems (8)](#average--age-problems-8)
   - [Previous Year Questions (7)](#previous-year-questions-7-1)
-- [Speed, Time & Distance (7)](#speed-time--distance-7)
+  - [Practice Questions (1)](#practice-questions-1-1)
+- [Speed, Time & Distance (8)](#speed-time--distance-8)
   - [Previous Year Questions (7)](#previous-year-questions-7-2)
+  - [Practice Questions (1)](#practice-questions-1-2)
 - [Permutation & Combination (6)](#permutation--combination-6)
   - [Previous Year Questions (6)](#previous-year-questions-6-3)
 - [Trigonometry (6)](#trigonometry-6)
@@ -51,9 +60,9 @@
 
 ---
 
-## Algebra (60)
+## Algebra (65)
 
-### Core Algebra & Equations (54)
+### Core Algebra & Equations (59)
 
 #### Previous Year Questions (54)
 
@@ -393,6 +402,38 @@
    গ. ১৭
    ঘ. ২০
 
+#### Practice Questions (5)
+
+1. **The Newton-Raphson iteration formula is:** *[nipu bhai mcq clouditorg exam]*  
+   (a) x1 = x0 + f(x0)/f'(x0)  
+   (b) x1 = x0 - f(x0)/f'(x0)  
+   (c) x1 = f(x0)/f'(x0)  
+   (d) x1 = x0 - f'(x0)/f(x0)
+
+2. **The bisection method requires that f(a) and f(b):** *[nipu bhai mcq clouditorg exam]*  
+   (a) Are equal  
+   (b) Are both positive  
+   (c) Have opposite signs  
+   (d) Are both zero
+
+3. **Simpson's 1/3 rule requires the number of sub-intervals to be:** *[nipu bhai mcq clouditorg exam]*  
+   (a) Odd  
+   (b) A multiple of 3  
+   (c) Even  
+   (d) Prime
+
+4. **What is the value of x if 2^(x+3) = 32?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 2  
+   (b) 3  
+   (c) 4  
+   (d) 5
+
+5. **If x + y = 12 and x - y = 2, what is the value of xy?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 35  
+   (b) 30  
+   (c) 25  
+   (d) 20
+
 ### Off-topic / Misplaced (CS, OS & Security) (6)
 
 #### Previous Year Questions (6)
@@ -433,7 +474,7 @@
    (c) Priority Scheduling  
    (d) FIFO
 
-## Geometry (32)
+## Geometry (36)
 
 ### Previous Year Questions (32)
 
@@ -629,9 +670,35 @@
    গ ৬.৪৫
    ঘ ৫.৪৫
 
-## Percentage, Profit & Loss (30)
+### Practice Questions (4)
 
-### Percentage, Profit, Loss & Interest (27)
+1. **If the radius of a circle is doubled, its area becomes how many times?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 2 times  
+   (b) 3 times  
+   (c) 4 times  
+   (d) 8 times
+
+2. **The sum of the interior angles of a triangle is:** *[nipu bhai mcq clouditorg exam]*  
+   (a) 90°  
+   (b) 180°  
+   (c) 270°  
+   (d) 360°
+
+3. **A rectangle has a length of 10cm and width of 5cm. What is its perimeter?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 15cm  
+   (b) 30cm  
+   (c) 50cm  
+   (d) 25cm
+
+4. **The base and height of a triangle are 12cm and 8cm respectively. Find the area.** *[nipu bhai mcq clouditorg exam]*  
+   (a) 96 sq cm  
+   (b) 48 sq cm  
+   (c) 24 sq cm  
+   (d) 20 sq cm
+
+## Percentage, Profit & Loss (33)
+
+### Percentage, Profit, Loss & Interest (30)
 
 #### Previous Year Questions (27)
 
@@ -798,6 +865,26 @@
    গ. ২৪০০ টাকা
    ঘ. ২৩০০ টাকা
 
+#### Practice Questions (3)
+
+1. **A person buys a product for 500 TK and sells it for 600 TK. What is the percentage of profit?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 10%  
+   (b) 15%  
+   (c) 20%  
+   (d) 25%
+
+2. **What is 25% of 25% of 400?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 25  
+   (b) 50  
+   (c) 75  
+   (d) 100
+
+3. **Convert 3/4 into percentage.** *[nipu bhai mcq clouditorg exam]*  
+   (a) 30%  
+   (b) 40%  
+   (c) 75%  
+   (d) 80%
+
 ### Off-topic / Misplaced (GK, Web & Security) (3)
 
 #### Previous Year Questions (3)
@@ -916,9 +1003,9 @@
    C) 15  
    D) 16
 
-## Analytical Reasoning (13)
+## Analytical Reasoning (15)
 
-### Analytical Reasoning Puzzles (7)
+### Analytical Reasoning Puzzles (9)
 
 #### Previous Year Questions (7)
 
@@ -996,6 +1083,20 @@
    গ. ৬০
    ঘ. ৭২
 
+#### Practice Questions (2)
+
+1. **Book : Cover :: Painting : ?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Example  
+   (b) Wall  
+   (c) Color  
+   (d) Frame
+
+2. **12 : 144 :: 15 : ?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 215  
+   (b) 250  
+   (c) 195  
+   (d) 225
+
 ### Off-topic / Misplaced (Computer Architecture & Testing) (6)
 
 #### Previous Year Questions (6)
@@ -1035,6 +1136,194 @@
    খ. তামা  
    গ. কার্বন ডাই-অক্সাইড  
    ঘ. নাইট্রোজেন
+
+## Basic Arithmetic (15)
+
+### Basic Arithmetic Problems (14)
+
+#### Previous Year Questions (8)
+
+1. **এক মাইলে কত ফুট?** *[CAAB Assistant Programmer 03-12-26]*  
+   ক) ১,৫৭০  
+   খ) ১,৬৮০  
+   গ) ১,৭৬০  
+   ঘ) ৫,২৮০
+
+2. **0.1 × 0.1 × 0.1 = কত?** *[CAAB Assistant Programmer 03-12-26]*  
+   ক) 0.1  
+   খ) 0.001  
+   গ) 0.0001  
+   ঘ) 1.0
+
+3. **৫, ৬ ও ৮-এর ল.সা.গু কত?** *[CAAB Assistant Programmer 03-12-26]*  
+   ক) ৮০  
+   খ) ১০০  
+   গ) ১২০  
+   ঘ) ১৪০
+
+4. **Find the greatest number that divides 148, 246, and 623 leaving remainders 4, 6, and 11 respectively.** *[Assistant Maintenance Engineer 28-11-2026]*  
+   A) 6  
+   B) 38  
+   C) 18  
+   D) 12
+
+5. **তিন বছর আগে স্বামী, স্ত্রী ও তাদের সন্তানের গড় বয়স ছিল ২৭ বছর এবং পাঁচ বছর আগে স্ত্রী ও সন্তানের গড় বয়স ছিল ২০ বছর। স্বামীর বর্তমান বয়স কত?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 48]]*  
+   ক. ৩৫ বছর  
+   খ. ৪০ বছর  
+   গ. ৫০ বছর  
+   ঘ. কোনটিই নয়
+
+6. **৪.০০৬ কে ০.০৪ দিয়ে ভাগ করলে ফলাফল হবে-** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 48]]*
+   ক. ১.০০৯
+   খ. ১০.০৯
+   গ. ১০০.৯
+   ঘ. কোনোটিই নয়
+
+7. **১ বর্গ ইঞ্চি সমান কত বর্গ সেন্টিমিটার?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 48]]*
+   ক. ১
+   খ. ৪.৪৬
+   গ ৬.৪৫
+   ঘ ৫.৪৫
+
+8. **M is older than N but younger than O. If m, n and o are the ages of M, N and O respectively, then which of the following is true? [ M বয়সে N থেকে বড়, O থেকে ছোট। M, N, O-এর বয়স m, n, o। কোনটি সঠিক? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 497]]*  
+   (a) m > n > o  
+   (b) o > m > n  
+   (c) n > m > o  
+   (d) o > n > m
+
+#### Practice Questions (6)
+
+1. **Find the value of (0.2 \* 0.2 \* 0.2).** *[nipu bhai mcq clouditorg exam]*  
+   (a) 0.8  
+   (b) 0.08  
+   (c) 0.008  
+   (d) 0.0008
+
+2. **What is the LCM of 12, 18, and 24?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 36  
+   (b) 48  
+   (c) 72  
+   (d) 96
+
+3. **Which of the following is a prime number?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 51  
+   (b) 87  
+   (c) 91  
+   (d) 97
+
+4. **Solve: 5 + 5 / 5 \* 5 - 5** *[nipu bhai mcq clouditorg exam]*  
+   (a) 0  
+   (b) 5  
+   (c) 25  
+   (d) 10
+
+5. **What is the square root of 0.0016?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 0.4  
+   (b) 0.04  
+   (c) 0.004  
+   (d) 4
+
+6. **How many minutes are there in 2/5 of an hour?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 12  
+   (b) 20  
+   (c) 24  
+   (d) 30
+
+### Off-topic / Misplaced (Bangla Vocabulary) (1)
+
+#### Previous Year Questions (1)
+
+1. **যে স্বামীর স্ত্রী প্রবাসে থাকে তাকে কী বলে?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 405]]*  
+   ক. প্রোষিতভর্তৃকা  
+   খ. প্রোষিতা  
+   গ. প্রবাসিনী  
+   ঘ. প্রোষিতপত্নীক
+
+## Time & Work (12)
+
+### Time & Work Rate Problems (7)
+
+#### Previous Year Questions (6)
+
+1. **দুটি নল একটি চৌবাচ্চা যথাক্রমে ১০ ও ১৫ ঘণ্টায় পূর্ণ করে। নল দুটি একত্রে খোলা রাখলে কত সময়ে পূর্ণ হবে?** *[CAAB Assistant Programmer 03-12-26]*  
+   ক) ৪ ঘণ্টায়  
+   খ) ৫ ঘণ্টায়  
+   গ) ৬ ঘণ্টায়  
+   ঘ) ৭ ঘণ্টায়
+
+2. **A is twice as efficient as B. Together they finish a job in 14 days. How long would A alone take?** *[Assistant Maintenance Engineer 28-11-2026]*  
+   A) 18 days  
+   B) 28 days  
+   C) 42 days  
+   D) 21 days
+
+3. **যদি ৬ জন পুরুষ ও ৮ জন ছেলে একটি কাজ ১০ দিনে শেষ করতে পারে, এবং ২৬ জন পুরুষ ও ৪৮ জন ছেলে সেই একই কাজ ২ দিনে শেষ করতে পারে, তবে ১৫ জন পুরুষ ও ২০ জন ছেলে ঐ কাজ কত দিনে শেষ করতে পারবে?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 47]]*  
+   ক. ৪ দিন  
+   খ. ৫ দিন  
+   গ. ৬ দিন  
+   ঘ. ৭ দিন
+
+**পাইপ A একটি ট্যাঙ্ক ২০ মিনিটে ভর্তি করতে পারে, পাইপ B ৩০ মিনিটে ভর্তি করতে পারে এবং পাইপ C সেই ট্যাঙ্কটি ৪০ মিনিটে খালি করতে পারে। যদি এই তিনটি পাইপ একসাথে চালু করা হয়, তাহলে ট্যাঙ্কটি ভর্তি হতে কত সময় লাগবে?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 48]]*
+   ক. ১৭.১৪ মিনিট
+   খ. ২০ মিনিট
+   গ. ৮ মিনিট
+   ঘ. কোনোটিই নয়
+
+4. **A man borrowed some money for 120 days. He asked the banker for the money and the banker charged Tk. 360 interest @ 6% per annum. What is the amount he borrowed?[ একজন ব্যক্তি ১২০ দিনের জন্য কিছু টাকা ধার নিলেন। ব্যাংক 6% বার্ষিক হারে 360 টাকা সুদ চার্জ করল। তিনি কত টাকা ধার নিয়েছিলেন? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 496]]*  
+   (a) Tk.  
+   18. 000  
+   (b) Tk. 16,000  
+   (c) Tk. 15,000  
+   (d) None of these
+
+5. **Math: 15 marks** *[Bangladesh Institute of Development Studies Programmer; Date: 06 July, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [bitbox it book 486]]*  
+   i. যদি x^a = y^b = z^c এবং xyz = 1 হয় তবে ab + bc + ca এর মান নির্ণয় করুন।  
+   ii. একটি বৃত্তের ব্যাসার্ধ ২ সেমি ঐ বৃত্তের অন্তস্থ বর্গের ক্ষেত্রফল কত?  
+   iii. কোন একটি গ্রামের জনসংখ্যার ৯০% পুরুষ ৫০% যদি ৩০% পুরুষ বিবাহিত তাহলে ঐ গ্রামের মোট জনসংখ্যার কত ভাগ মহিলা অবিবাহিত।
+
+6. **In how many ways can a group of 5 men and 2 women be made out of a total of 7 men and 3 women? [ ৭ জন পুরুষ এবং ৩ জন মহিলার মধ্য থেকে ৫ জন পুরুষ ও ২ জন মহিলার একটি দল কতভাবে গঠন করা যাবে? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 345]]*  
+   (a) 45  
+   (b) 90  
+   (c) 63  
+   (d) 126
+
+#### Practice Questions (1)
+
+1. **If 15 men can complete a work in 20 days, how many days will it take for 10 men to complete the same work?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 25  
+   (b) 30  
+   (c) 35  
+   (d) 40
+
+### Off-topic / Misplaced (Networking & GK) (5)
+
+#### Previous Year Questions (5)
+
+1. **Which device operates at Layer 2 of OSI? [ কোন ডিভাইস OSI Layer 2-এ কাজ করে?]** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 218]]*  
+   (a) Switch  
+   (b) Hub  
+   (c) Router  
+   (d) Modem
+
+2. **Bluetooth is a type of radio wave information transmission system that is good for about—[ ব্লুটুথ হলো রেডিও ওয়েভ ভিত্তিক তথ্য আদান-প্রদান ব্যবস্থা যা সাধারণত কত দূর পর্যন্ত কাজ করে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 512]]*  
+   (a) 30 feet  
+   (b) 30 yards  
+   (c) 30 miles  
+   (d) 300 miles
+
+3. **DHCP কি এবং এর কাজ কি?** *[Petro bangla (Bangladesh Oil, Gas & Mineral Corporation) Post: Sub Assistant Enginner; Date: 07 June, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 475]]*
+
+4. **মুজিবনগর সরকারের অর্থমন্ত্রী কে ছিলেন?** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 448]]*  
+   ক) ফজলুর রহমান  
+   খ) ইউসুফ আলী  
+   গ) তাজউদ্দিন আহমেদ  
+   ঘ) মনসুর আলী
+
+5. **Which operation does F1 key perform for all types of application? [ সব অ্যাপ্লিকেশনে F1 কী (key) দিয়ে কোন কাজ করা হয়? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 348]]*  
+   (A) Print screen  
+   (B) File open  
+   (C) Help  
+   (D) Save
 
 ## Time, Work & Distance (11)
 
@@ -1106,84 +1395,6 @@
    (c) 365 m  
    (d) 312 m
 
-## Time & Work (11)
-
-### Time & Work Rate Problems (6)
-
-#### Previous Year Questions (6)
-
-1. **দুটি নল একটি চৌবাচ্চা যথাক্রমে ১০ ও ১৫ ঘণ্টায় পূর্ণ করে। নল দুটি একত্রে খোলা রাখলে কত সময়ে পূর্ণ হবে?** *[CAAB Assistant Programmer 03-12-26]*  
-   ক) ৪ ঘণ্টায়  
-   খ) ৫ ঘণ্টায়  
-   গ) ৬ ঘণ্টায়  
-   ঘ) ৭ ঘণ্টায়
-
-2. **A is twice as efficient as B. Together they finish a job in 14 days. How long would A alone take?** *[Assistant Maintenance Engineer 28-11-2026]*  
-   A) 18 days  
-   B) 28 days  
-   C) 42 days  
-   D) 21 days
-
-3. **যদি ৬ জন পুরুষ ও ৮ জন ছেলে একটি কাজ ১০ দিনে শেষ করতে পারে, এবং ২৬ জন পুরুষ ও ৪৮ জন ছেলে সেই একই কাজ ২ দিনে শেষ করতে পারে, তবে ১৫ জন পুরুষ ও ২০ জন ছেলে ঐ কাজ কত দিনে শেষ করতে পারবে?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 47]]*  
-   ক. ৪ দিন  
-   খ. ৫ দিন  
-   গ. ৬ দিন  
-   ঘ. ৭ দিন
-
-**পাইপ A একটি ট্যাঙ্ক ২০ মিনিটে ভর্তি করতে পারে, পাইপ B ৩০ মিনিটে ভর্তি করতে পারে এবং পাইপ C সেই ট্যাঙ্কটি ৪০ মিনিটে খালি করতে পারে। যদি এই তিনটি পাইপ একসাথে চালু করা হয়, তাহলে ট্যাঙ্কটি ভর্তি হতে কত সময় লাগবে?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 48]]*
-   ক. ১৭.১৪ মিনিট
-   খ. ২০ মিনিট
-   গ. ৮ মিনিট
-   ঘ. কোনোটিই নয়
-
-4. **A man borrowed some money for 120 days. He asked the banker for the money and the banker charged Tk. 360 interest @ 6% per annum. What is the amount he borrowed?[ একজন ব্যক্তি ১২০ দিনের জন্য কিছু টাকা ধার নিলেন। ব্যাংক 6% বার্ষিক হারে 360 টাকা সুদ চার্জ করল। তিনি কত টাকা ধার নিয়েছিলেন? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 496]]*  
-   (a) Tk.  
-   18. 000  
-   (b) Tk. 16,000  
-   (c) Tk. 15,000  
-   (d) None of these
-
-5. **Math: 15 marks** *[Bangladesh Institute of Development Studies Programmer; Date: 06 July, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [bitbox it book 486]]*  
-   i. যদি x^a = y^b = z^c এবং xyz = 1 হয় তবে ab + bc + ca এর মান নির্ণয় করুন।  
-   ii. একটি বৃত্তের ব্যাসার্ধ ২ সেমি ঐ বৃত্তের অন্তস্থ বর্গের ক্ষেত্রফল কত?  
-   iii. কোন একটি গ্রামের জনসংখ্যার ৯০% পুরুষ ৫০% যদি ৩০% পুরুষ বিবাহিত তাহলে ঐ গ্রামের মোট জনসংখ্যার কত ভাগ মহিলা অবিবাহিত।
-
-6. **In how many ways can a group of 5 men and 2 women be made out of a total of 7 men and 3 women? [ ৭ জন পুরুষ এবং ৩ জন মহিলার মধ্য থেকে ৫ জন পুরুষ ও ২ জন মহিলার একটি দল কতভাবে গঠন করা যাবে? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 345]]*  
-   (a) 45  
-   (b) 90  
-   (c) 63  
-   (d) 126
-
-### Off-topic / Misplaced (Networking & GK) (5)
-
-#### Previous Year Questions (5)
-
-1. **Which device operates at Layer 2 of OSI? [ কোন ডিভাইস OSI Layer 2-এ কাজ করে?]** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 218]]*  
-   (a) Switch  
-   (b) Hub  
-   (c) Router  
-   (d) Modem
-
-2. **Bluetooth is a type of radio wave information transmission system that is good for about—[ ব্লুটুথ হলো রেডিও ওয়েভ ভিত্তিক তথ্য আদান-প্রদান ব্যবস্থা যা সাধারণত কত দূর পর্যন্ত কাজ করে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 512]]*  
-   (a) 30 feet  
-   (b) 30 yards  
-   (c) 30 miles  
-   (d) 300 miles
-
-3. **DHCP কি এবং এর কাজ কি?** *[Petro bangla (Bangladesh Oil, Gas & Mineral Corporation) Post: Sub Assistant Enginner; Date: 07 June, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 475]]*
-
-4. **মুজিবনগর সরকারের অর্থমন্ত্রী কে ছিলেন?** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 448]]*  
-   ক) ফজলুর রহমান  
-   খ) ইউসুফ আলী  
-   গ) তাজউদ্দিন আহমেদ  
-   ঘ) মনসুর আলী
-
-5. **Which operation does F1 key perform for all types of application? [ সব অ্যাপ্লিকেশনে F1 কী (key) দিয়ে কোন কাজ করা হয়? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 348]]*  
-   (A) Print screen  
-   (B) File open  
-   (C) Help  
-   (D) Save
-
 ## Set Theory (10)
 
 ### Previous Year Questions (10)
@@ -1248,71 +1459,7 @@
    C) difference  
    D) complement
 
-## Basic Arithmetic (9)
-
-### Basic Arithmetic Problems (8)
-
-#### Previous Year Questions (8)
-
-1. **এক মাইলে কত ফুট?** *[CAAB Assistant Programmer 03-12-26]*  
-   ক) ১,৫৭০  
-   খ) ১,৬৮০  
-   গ) ১,৭৬০  
-   ঘ) ৫,২৮০
-
-2. **0.1 × 0.1 × 0.1 = কত?** *[CAAB Assistant Programmer 03-12-26]*  
-   ক) 0.1  
-   খ) 0.001  
-   গ) 0.0001  
-   ঘ) 1.0
-
-3. **৫, ৬ ও ৮-এর ল.সা.গু কত?** *[CAAB Assistant Programmer 03-12-26]*  
-   ক) ৮০  
-   খ) ১০০  
-   গ) ১২০  
-   ঘ) ১৪০
-
-4. **Find the greatest number that divides 148, 246, and 623 leaving remainders 4, 6, and 11 respectively.** *[Assistant Maintenance Engineer 28-11-2026]*  
-   A) 6  
-   B) 38  
-   C) 18  
-   D) 12
-
-5. **তিন বছর আগে স্বামী, স্ত্রী ও তাদের সন্তানের গড় বয়স ছিল ২৭ বছর এবং পাঁচ বছর আগে স্ত্রী ও সন্তানের গড় বয়স ছিল ২০ বছর। স্বামীর বর্তমান বয়স কত?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 48]]*  
-   ক. ৩৫ বছর  
-   খ. ৪০ বছর  
-   গ. ৫০ বছর  
-   ঘ. কোনটিই নয়
-
-6. **৪.০০৬ কে ০.০৪ দিয়ে ভাগ করলে ফলাফল হবে-** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 48]]*
-   ক. ১.০০৯
-   খ. ১০.০৯
-   গ. ১০০.৯
-   ঘ. কোনোটিই নয়
-
-7. **১ বর্গ ইঞ্চি সমান কত বর্গ সেন্টিমিটার?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 48]]*
-   ক. ১
-   খ. ৪.৪৬
-   গ ৬.৪৫
-   ঘ ৫.৪৫
-
-8. **M is older than N but younger than O. If m, n and o are the ages of M, N and O respectively, then which of the following is true? [ M বয়সে N থেকে বড়, O থেকে ছোট। M, N, O-এর বয়স m, n, o। কোনটি সঠিক? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 497]]*  
-   (a) m > n > o  
-   (b) o > m > n  
-   (c) n > m > o  
-   (d) o > n > m
-
-### Off-topic / Misplaced (Bangla Vocabulary) (1)
-
-#### Previous Year Questions (1)
-
-1. **যে স্বামীর স্ত্রী প্রবাসে থাকে তাকে কী বলে?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 405]]*  
-   ক. প্রোষিতভর্তৃকা  
-   খ. প্রোষিতা  
-   গ. প্রবাসিনী  
-   ঘ. প্রোষিতপত্নীক
-
-## Ratio & Proportion (8)
+## Ratio & Proportion (10)
 
 ### Previous Year Questions (8)
 
@@ -1364,7 +1511,21 @@
    (c) 1/5  
    (d) 1/2
 
-## Average & Age Problems (7)
+### Practice Questions (2)
+
+1. **The ratio of two numbers is 5:8 and their difference is 69. What is the value of the smaller number?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 105  
+   (b) 115  
+   (c) 125  
+   (d) 135
+
+2. **If a:b = 2:3 and b:c = 4:5, then a:c = ?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 8:15  
+   (b) 2:5  
+   (c) 6:15  
+   (d) 10:12
+
+## Average & Age Problems (8)
 
 ### Previous Year Questions (7)
 
@@ -1411,7 +1572,15 @@
    c. 10:3  
    d. 11:7
 
-## Speed, Time & Distance (7)
+### Practice Questions (1)
+
+1. **The average age of 3 boys is 15 years. If their ages are in the ratio 3:5:7, what is the age of the youngest boy?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 7  
+   (b) 8  
+   (c) 9  
+   (d) 10
+
+## Speed, Time & Distance (8)
 
 ### Previous Year Questions (7)
 
@@ -1458,6 +1627,14 @@
    (d) 45
 
 7. **a) নিম্নোক্ত মেমোরিগুলোকে গতির দ্রুততার ভিত্তিতে ক্রমানুসারে সাজিয়ে লিখুন।** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 450]]*
+
+### Practice Questions (1)
+
+1. **A train 150m long is running at 54 km/hr. How much time will it take to pass a pole?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 8 sec  
+   (b) 10 sec  
+   (c) 12 sec  
+   (d) 15 sec
 
 ## Permutation & Combination (6)
 

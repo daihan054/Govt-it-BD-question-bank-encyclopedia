@@ -1,10 +1,10 @@
 <!-- TOC START -->
-**Table of Contents** — 2 subtopics · 8 questions
+**Table of Contents** — 2 subtopics · 11 questions
 
 - [Automata & Formal Languages (7)](#automata--formal-languages-7)
   - [Previous Year Questions (7)](#previous-year-questions-7)
-- [Compiler Design (1)](#compiler-design-1)
-  - [Practice Questions (1)](#practice-questions-1)
+- [Compiler Design (4)](#compiler-design-4)
+  - [Practice Questions (4)](#practice-questions-4)
 
 <!-- TOC END -->
 
@@ -56,12 +56,30 @@
    c) 1*+(1*01*0)*1*  
    d) None
 
-## Compiler Design (1)
+## Compiler Design (4)
 
-### Practice Questions (1)
+### Practice Questions (4)
 
 1. **Abstract syntax tree is an input to which phase of compiler?** *[nipu bhai mcq 127]*  
    (a) Lexical Analysis  
    (b) Syntax Analysis  
    (c) Semantic Analysis  
    (d) Intermediate code generation
+
+2. **Which compiler phase converts source code into tokens?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Semantic analysis  
+   (b) Code generation  
+   (c) Lexical analysis  
+   (d) Syntax analysis
+
+3. **The output of the syntax analysis phase is:** *[nipu bhai mcq clouditorg exam]*  
+   (a) Symbol table only  
+   (b) Parse tree  
+   (c) Machine code  
+   (d) Token stream
+
+4. **A missing semicolon in a C program is detected during:** *[nipu bhai mcq clouditorg exam]*  
+   (a) Code optimization  
+   (b) Syntax analysis  
+   (c) Linking  
+   (d) Lexical analysis
