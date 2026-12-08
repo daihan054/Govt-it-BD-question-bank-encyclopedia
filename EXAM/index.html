@@ -50,7 +50,7 @@ async function load() {
   } catch (e) {
     $('msg').innerHTML = `<div class="note warn">${ICON.warn}<div>
       <div class="note-title">Server is not running</div>
-      <div class="note-text">Double-click <code>start-exam.bat</code> in the <code>mcq-exam</code> folder, then open
+      <div class="note-text">Double-click <code>start-exam.bat</code> in the <code>EXAM</code> folder, then open
       <code>http://localhost:8000</code>.<br>Offline, you can still load saved result files here:
       <input type="file" multiple accept=".json" id="pick"></div></div></div>`;
     $('pick').onchange = async ev => {

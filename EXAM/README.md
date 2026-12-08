@@ -9,7 +9,7 @@ travels with the repo (commit + push the new result files).
 Or from a terminal:
 ```
 git pull
-cd mcq-exam
+cd EXAM
 python serve.py          # opens http://localhost:8000
 ```
 Python 3 only, nothing to install. Press Ctrl+C to stop.

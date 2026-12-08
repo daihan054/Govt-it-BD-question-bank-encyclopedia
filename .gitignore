@@ -12,9 +12,9 @@ scripts/.resume-lock/
 scripts/.resume-off
 scripts/resume-logs/
 
-# mcq-exam app: its exams, results, configs and scripts must be tracked
-!mcq-exam/**/*.json
-!mcq-exam/**/*.py
+# EXAM app: its exams, results, configs and scripts must be tracked
+!EXAM/**/*.json
+!EXAM/**/*.py
 
 # personal study copy of clouditbd.org's own exam content - not ours to republish
 clouditbd-extract/

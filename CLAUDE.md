@@ -412,7 +412,7 @@ practice mcq questions/
 
 Each practice topic file has exactly the shape of a bank topic file: a `<!-- TOC START -->` block, then `## Subtopic (N)` sections sorted by count descending — same counts-in-the-heading, same anchors, same rules as RULE 1 and RULE 1b. `question/<topic>.md` and `answer/<topic>.md` hold the same questions in the same order; only the answer and explanation differ, so a change to one is a change to both.
 
-**There are no `Previous Year Questions` / `Practice Questions` group headings any more.** They used to split every leaf section in four; 382 of them in each MCQ folder and 361 in each written folder were removed when the practice questions moved out, because a folder that holds only one kind needs no heading to say so. A leaf section is now just its numbered questions, directly under its `## Subtopic (N)` or `### Theory (M)`. `mcq-exam/scripts/split_previous_year_and_practice.py` was deleted with them — do not resurrect it; it would put the headings back.
+**There are no `Previous Year Questions` / `Practice Questions` group headings any more.** They used to split every leaf section in four; 382 of them in each MCQ folder and 361 in each written folder were removed when the practice questions moved out, because a folder that holds only one kind needs no heading to say so. A leaf section is now just its numbered questions, directly under its `## Subtopic (N)` or `### Theory (M)`. `EXAM/scripts/split_previous_year_and_practice.py` was deleted with them — do not resurrect it; it would put the headings back.
 
 Rules that survive the change:
 

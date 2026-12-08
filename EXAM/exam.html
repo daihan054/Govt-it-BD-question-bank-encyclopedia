@@ -49,7 +49,7 @@ async function init() {
       <p class="muted small" style="margin-bottom:12px">${esc(e.message)}</p>
       <div class="note warn" style="margin-bottom:16px">${ICON.warn}<div>
         <div class="note-title">Start the app through the local server</div>
-        <div class="note-text">Double-click <code>start-exam.bat</code> in the <code>mcq-exam</code> folder,
+        <div class="note-text">Double-click <code>start-exam.bat</code> in the <code>EXAM</code> folder,
         then open <code>http://localhost:8000</code>. Opening the HTML file directly does not work.</div></div></div>
       <p class="small muted">Or load an exam file by hand: <input type="file" accept=".json" id="pick"></p>
     </div></div>`;
@@ -284,7 +284,7 @@ async function saveResult(res) {
     box.className = 'note warn';
     box.innerHTML = `${ICON.warn}<div><div class="note-title">Could not save automatically</div>
       <div class="note-text">${esc(e.message)}. Click <b>Download result</b> and drop the file into
-      <code>mcq-exam/tracker/results/</code>.</div></div>`;
+      <code>EXAM/tracker/results/</code>.</div></div>`;
   }
 }
 function download(res) {
