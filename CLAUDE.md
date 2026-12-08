@@ -344,9 +344,9 @@ The book printed these with the post missing, garbled or ambiguous, so they were
 
 ---
 
-# RULE 1e — Previous year vs practice split inside every MCQ subtopic
+# RULE 1e — Previous year vs practice split inside every MCQ and written subtopic
 
-In `all-previous-year-question/mcq/*.md` and `all-previous-year-answer/mcq-answers/*.md`, the questions of every leaf section (a `### Theory`, or a `## Subtopic` that has no theories) are split into two groups, classified by **RULE 1c**:
+In `all-previous-year-question/{mcq,written}/*.md` and `all-previous-year-answer/{mcq-answers,written-answers}/*.md`, the questions of every leaf section (a `### Theory`, or a `## Subtopic` that has no theories) are split into two groups, classified by **RULE 1c**:
 
 ```
 ## Subtopic (N)
@@ -360,10 +360,13 @@ In `all-previous-year-question/mcq/*.md` and `all-previous-year-answer/mcq-answe
 A subtopic with no theories uses `### Previous Year Questions (k)` / `### Practice Questions (j)` directly. Rules:
 
 - Previous Year Questions always come first; an empty group is left out.
-- Numbering restarts at 1 inside each group; the relative order of questions is kept.
+- Numbering restarts at 1 inside each group.
+- **Previous Year Questions are sorted by exam date, descending (most recent on top).** The date is the latest date among the question's non-practice tag parts (`dd.mm.yyyy`, `dd-mm-yyyy`, `yyyy-mm-dd`, `Mon yyyy`, or year only). Equal dates keep their existing order; questions whose tag has no date (e.g. a book or coaching reference) go to the bottom of the group. Answer files follow the same order as their question-file counterpart.
+- Practice Questions keep their existing order.
 - Both group headings are in the TOC, nested under their subtopic/theory, with their counts.
 - The same heading text repeats in a file, so anchors use GitHub's duplicate suffixes (`#previous-year-questions-5`, `#previous-year-questions-5-1`, ...), counted over every heading in document order.
-- The RULE 1 reference implementation does not know about these headings — **after adding or moving questions, run `python3 mcq-exam/scripts/split_previous_year_and_practice.py all-previous-year-question/mcq all-previous-year-answer/mcq-answers`** instead. It is idempotent: it drops the old group headings, re-classifies, re-sorts sections by count, rebuilds the TOC and renumbers.
+- **Adding a new question:** if it is a previous year question (its tag names a real exam), put it in that leaf's `Previous Year Questions` group at the position its exam date gives (above every older question, below every newer one); otherwise (tag starts with `nipu bhai mcq`, per RULE 1c) put it in `Practice Questions`. Do the same in the answer file, then renumber and update counts/TOC.
+- The RULE 1 reference implementation does not know about these headings — **after adding or moving questions, run `python3 mcq-exam/scripts/split_previous_year_and_practice.py all-previous-year-question/mcq all-previous-year-question/written all-previous-year-answer/mcq-answers all-previous-year-answer/written-answers`** instead. It is idempotent: it drops the old group headings, re-classifies, sorts previous year questions by date, re-sorts sections by count, rebuilds the TOC and renumbers.
 
 ---
 

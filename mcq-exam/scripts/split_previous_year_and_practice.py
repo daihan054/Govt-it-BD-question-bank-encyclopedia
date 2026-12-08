@@ -5,6 +5,72 @@ CNT = re.compile(r"\s*\(\d+\)$")
 TAG = re.compile(r"\*\[(.+?)\]\*")
 START, END = "<!-- TOC START -->", "<!-- TOC END -->"
 PY, PR = "Previous Year Questions", "Practice Questions"
+
+# ---- exam date from a tag part: (year, month, day); 0 = unknown ----
+MON={m:i+1 for i,m in enumerate("jan feb mar apr may jun jul aug sep oct nov dec".split())}
+CLEAN=[r"compact it\s*[\w]+",r"nipu bhai mcq\s*\d+",r"bitbox it book\s*\d+",r"book\s*\d+",r"Post:\s*\d+",r"Total:[^\]]*",r"MCQ:\s*\d+",r"Written:\s*\d+",r"bscs\s*\d+",r"page\s*\d+",r"q\d+"]
+def Y(y):
+    y=int(y); return y if 1990<=y<=2035 else None
+def part_date(p):
+    s=p
+    for c in CLEAN: s=re.sub(c," ",s,flags=re.I)
+    best=None
+    for m in re.finditer(r"(?<!\d)(\d{1,2})[./-](\d{1,2})[./-](\d{4})(?!\d)",s):
+        d,mo,y=int(m.group(1)),int(m.group(2)),Y(m.group(3))
+        if y and 1<=mo<=12 and 1<=d<=31: return (y,mo,d)
+    for m in re.finditer(r"(?<!\d)(\d{4})[./-](\d{1,2})[./-](\d{1,2})(?!\d)",s):
+        y,mo,d=Y(m.group(1)),int(m.group(2)),int(m.group(3))
+        if y and 1<=mo<=12 and 1<=d<=31: return (y,mo,d)
+    for m in re.finditer(r"(?<!\d)(\d{1,2})(?:st|nd|rd|th)?[\s-]+([A-Za-z]{3,9})[,.]?[\s-]+(\d{4})(?!\d)",s):
+        mo=MON.get(m.group(2)[:3].lower()); y=Y(m.group(3))
+        if mo and y: return (y,mo,int(m.group(1)))
+    for m in re.finditer(r"([A-Za-z]{3,9})[\s-]+(\d{1,2})(?:st|nd|rd|th)?,?[\s-]+(\d{4})(?!\d)",s):
+        mo=MON.get(m.group(1)[:3].lower()); y=Y(m.group(3))
+        if mo and y and 1<=int(m.group(2))<=31: return (y,mo,int(m.group(2)))
+    for m in re.finditer(r"([A-Za-z]{3,9})[,.]?[\s-]+(\d{4})(?!\d)",s):
+        mo=MON.get(m.group(1)[:3].lower()); y=Y(m.group(2))
+        if mo and y and m.group(1).lower()[:3] in MON and m.group(1).lower() in ("jan","feb","mar","apr","may","jun","jul","aug","sep","sept","oct","nov","dec","january","february","march","april","june","july","august","september","october","november","december"):
+            return (y,mo,0)
+    for m in re.finditer(r"(?<![\d.])(\d{1,2})[./-](\d{1,2})[./-](\d{2})(?![\d.])",s):
+        d_,mo,y=int(m.group(1)),int(m.group(2)),2000+int(m.group(3))
+        if 1<=mo<=12 and 1<=d_<=31: return (y,mo,d_)
+    ys=[Y(m.group(1)) for m in re.finditer(r"(?<!\d)(\d{4})(?!\d)",s)]
+    ys=[y for y in ys if y]
+    if ys: return (max(ys),0,0)
+    m=re.search(r"(?<![\d.])(\d{2})-(\d{2})(?!\d)",s)  # nothing
+    return None
+
+REF = {}   # answer files: question text -> date taken from the question-only file
+
+def qkey(line):
+    t = NUM.sub("", line, count=1)
+    t = re.sub(r"\*\[.*", "", t)
+    return re.sub(r"[\W_]", "", t)[:60]
+
+def qdate(block):
+    """Sort key. Question files: (date, 0). Answer files: the date and position the
+    same question has in the question-only file, so both files keep one order."""
+    if not REF:
+        return (_qdate(block), 0)
+    full = re.sub(r"[\W_]", "", NUM.sub("", block[0], count=1))
+    ref = REF.get(("full", full)) or REF.get(("title", qkey(block[0])))
+    if ref:
+        return (max(_qdate(block), ref[0]), -ref[1])
+    return (_qdate(block), -10 ** 9)
+
+def _qdate(block):
+    """Most recent exam date among the previous-year parts of the block's tag."""
+    for l in block:
+        m = TAG.search(l)
+        if m:
+            ds = [part_date(p) for t in TAG.findall(l) for p in t.split("], [")
+                  if not p.strip().startswith("nipu bhai mcq")]
+            ds = [x for x in ds if x]
+            return max(ds) if ds else (0, 0, 0)
+    # no *[tag]*: some written questions carry a plain [source] on the first line
+    ds = [part_date(x) for x in re.findall(r"\[([^\[\]]+)\]", block[0])]
+    ds = [x for x in ds if x]
+    return max(ds) if ds else (0, 0, 0)
 STATS = {}
 
 def slug(t):
@@ -72,6 +138,9 @@ def leaf(body, level, fname, where):
         if p is None:
             STATS.setdefault("untagged", []).append((fname, where, b[0][:80]))
         (pr if p else py).append(b)
+    # previous-year questions: most recent exam first; same date keeps its order;
+    # undated questions go last
+    py = sorted(py, key=qdate, reverse=True)
     out = trim(pre)
     if out: out.append("")
     groups = []
@@ -156,9 +225,22 @@ def process(path):
     return total
 
 if __name__ == "__main__":
+    PAIR = {"mcq-answers": "all-previous-year-question/mcq",
+            "written-answers": "all-previous-year-question/written"}
     for d in sys.argv[1:]:
         for fn in sorted(os.listdir(d)):
             if fn.endswith(".md"):
+                REF.clear()
+                q = PAIR.get(os.path.basename(os.path.normpath(d)))
+                if q and os.path.exists(os.path.join(q, fn)):
+                    seen = {}
+                    qb = blocks(io.open(os.path.join(q, fn), encoding="utf-8").read().split("\n"))[1]
+                    for i, b in enumerate(qb):
+                        full = re.sub(r"[\W_]", "", NUM.sub("", b[0], count=1))
+                        REF.setdefault(("full", full), (_qdate(b), i))
+                        seen.setdefault(qkey(b[0]), []).append((_qdate(b), i))
+                    for k, v in seen.items():       # title-only match only when unambiguous
+                        if len(v) == 1: REF[("title", k)] = v[0]
                 t = process(os.path.join(d, fn))
                 print(d.split("/")[-1], fn, t)
     print("py", STATS.get("py"), "pr", STATS.get("pr"))
