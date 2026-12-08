@@ -2,25 +2,17 @@
 **Table of Contents** — 6 subtopics · 27 questions
 
 - [Compiler vs Interpreter (8)](#compiler-vs-interpreter-8)
-  - [Previous Year Questions (8)](#previous-year-questions-8)
 - [Regular Expressions & Finite Automata (7)](#regular-expressions--finite-automata-7)
-  - [Previous Year Questions (7)](#previous-year-questions-7)
 - [Grammar & Ambiguity (5)](#grammar--ambiguity-5)
-  - [Previous Year Questions (5)](#previous-year-questions-5)
 - [Lexical Analysis & Compiler Phases (5)](#lexical-analysis--compiler-phases-5)
-  - [Previous Year Questions (5)](#previous-year-questions-5-1)
 - [Linker & Loader (1)](#linker--loader-1)
-  - [Previous Year Questions (1)](#previous-year-questions-1)
 - [Compiler Design & Theory of Computation (1)](#compiler-design--theory-of-computation-1)
-  - [Previous Year Questions (1)](#previous-year-questions-1-1)
 
 <!-- TOC END -->
 
 ---
 
 ## Compiler vs Interpreter (8)
-
-### Previous Year Questions (8)
 
 1. **What are a compiler, an interpreter, and an assembler? Explain their functions and differences.** *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
 
@@ -279,8 +271,6 @@ Answer:
    *Four points of difference worth memorising: **when** translation happens, **how errors are reported**, whether an **object file** is produced, and **execution speed**. (Diagram: GeeksforGeeks, "Compiler vs Interpreter".)*
 
 ## Regular Expressions & Finite Automata (7)
-
-### Previous Year Questions (7)
 
 1. **Which one of the following regular expressions represents the language: The set of all binary strings having two consecutive 0's and two consecutive 1's? Explain why?** *[BITAC Assistant Programmer 27.10.2023 compact it 561 (ET: BUTEX)]*
 
@@ -588,8 +578,6 @@ Answer:
 
 ## Grammar & Ambiguity (5)
 
-### Previous Year Questions (5)
-
 1. **Consider the grammar: E -> E + E | E * E | id. Show that the grammar is ambiguous for the string: id + id * id.** [SO IT 25-07-2026]
 
 Answer: A grammar is ambiguous if a single string has MORE THAN ONE parse tree (or more than one leftmost derivation). For `id + id * id` two different parse trees exist, so the grammar is ambiguous.
@@ -835,8 +823,6 @@ Answer: The question is incomplete — the grammar referenced ("like as....") wa
 
 ## Lexical Analysis & Compiler Phases (5)
 
-### Previous Year Questions (5)
-
 1. **(a) How does a compiler handle comments in source code?** *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 compact it 483 (ET: N/A)]*
 
 Answer: Comments are removed during lexical analysis, the very first phase of the compiler. They never reach the parser and never appear in the generated code.
@@ -997,8 +983,6 @@ Answer: Parsing, or syntax analysis, is the second phase of a compiler. It takes
 
 ## Linker & Loader (1)
 
-### Previous Year Questions (1)
-
 1. **(b) What are the tasks of linker and loader? Describe briefly using examples.** *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 compact it 479 (ET: N/A)]*
 
 Answer: The linker and the loader are the last two system programs in the path from source code to a running process.
@@ -1072,8 +1056,6 @@ Answer: The linker and the loader are the last two system programs in the path f
    *The **linker** works **before** the program runs: it joins the object files and library code into one executable and resolves every external reference — which function lives at which address. The **loader** works **when** the program runs: it copies the executable into memory, allocates the stack and heap, fixes up addresses and jumps to the entry point. Linker = build time, loader = run time. (Diagram: GeeksforGeeks, "Compiling a C Program".)*
 
 ## Compiler Design & Theory of Computation (1)
-
-### Previous Year Questions (1)
 
 1. **Write difference between compiler and interpreter.** *[ICB Asset Management Company Ltd Assistant Programmer; Date: 01 January 2024 Exam taker: FBS, DU; Marks: Non:50 Tech:50 [bitbox it book 317]]*
 

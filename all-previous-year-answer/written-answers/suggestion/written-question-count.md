@@ -1,9 +1,9 @@
 # Written Question Count (Last 16 Years)
 
-Category and subcategory wise count of **previous-year questions only** from the [`written-answers/`](../) folder. Book practice questions are excluded.
+Category and subcategory wise count of **previous-year questions only** from the [`written-answers/`](../) folder. Practice questions are excluded.
 Sorted by count, highest first. Total **3540** previous-year questions.
 
-> Counted per CLAUDE.md RULE 1c: a question is previous-year unless every part of its `*[source]*` tag starts with `nipu bhai mcq` or `Coaching Exam`. Of 3540 question lines in the folder, **3540** are previous-year and **0** are book practice questions.
+> Counted per CLAUDE.md RULE 1c: a question is previous-year unless every part of its `*[source]*` tag starts with `nipu bhai mcq` or `Coaching Exam`. All **3540** question lines in the folder are previous-year questions — this folder holds no practice questions.
 >
 > **88** questions carry no source tag yet and are counted as previous-year, because nothing marks them as practice. Tag them when you touch them.
 

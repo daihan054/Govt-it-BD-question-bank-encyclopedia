@@ -3,101 +3,56 @@
 
 - [Subnetting & IP Addressing (125)](#subnetting--ip-addressing-125)
   - [Subnetting & CIDR Calculations (85)](#subnetting--cidr-calculations-85)
-    - [Previous Year Questions (85)](#previous-year-questions-85)
   - [IP Address Classes & Public/Private Ranges (28)](#ip-address-classes--publicprivate-ranges-28)
-    - [Previous Year Questions (28)](#previous-year-questions-28)
   - [IP Addressing Fundamentals & Special Addresses (12)](#ip-addressing-fundamentals--special-addresses-12)
-    - [Previous Year Questions (12)](#previous-year-questions-12)
 - [OSI & TCP/IP Reference Model (59)](#osi--tcpip-reference-model-59)
   - [OSI Model (31)](#osi-model-31)
-    - [Previous Year Questions (31)](#previous-year-questions-31)
   - [TCP/IP Model (12)](#tcpip-model-12)
-    - [Previous Year Questions (12)](#previous-year-questions-12-1)
   - [OSI vs TCP/IP Comparison (7)](#osi-vs-tcpip-comparison-7)
-    - [Previous Year Questions (7)](#previous-year-questions-7)
   - [Off-topic / Misplaced Content (5)](#off-topic--misplaced-content-5)
-    - [Previous Year Questions (5)](#previous-year-questions-5)
   - [Networking Protocols & PDU Concepts (4)](#networking-protocols--pdu-concepts-4)
-    - [Previous Year Questions (4)](#previous-year-questions-4)
 - [Networking Fundamentals & Terminology (32)](#networking-fundamentals--terminology-32)
-  - [Previous Year Questions (32)](#previous-year-questions-32)
 - [Application Layer Protocols & Troubleshooting (DNS, DHCP, HTTPS) (26)](#application-layer-protocols--troubleshooting-dns-dhcp-https-26)
-  - [Previous Year Questions (26)](#previous-year-questions-26)
 - [Networking Devices (24)](#networking-devices-24)
   - [Networking Devices (Hub, Switch, Router, Bridge, Gateway) (19)](#networking-devices-hub-switch-router-bridge-gateway-19)
-    - [Previous Year Questions (19)](#previous-year-questions-19)
   - [Off-topic / Misplaced (4)](#off-topic--misplaced-4)
-    - [Previous Year Questions (4)](#previous-year-questions-4-1)
   - [Network Topology (1)](#network-topology-1)
-    - [Previous Year Questions (1)](#previous-year-questions-1)
 - [Transport Layer (TCP & UDP) (22)](#transport-layer-tcp--udp-22)
-  - [Previous Year Questions (22)](#previous-year-questions-22)
 - [Routing Protocols & Route Configuration (22)](#routing-protocols--route-configuration-22)
   - [Routing Protocols & Route Configuration (21)](#routing-protocols--route-configuration-21)
-    - [Previous Year Questions (21)](#previous-year-questions-21)
   - [Off-topic Math Problem (1)](#off-topic-math-problem-1)
-    - [Previous Year Questions (1)](#previous-year-questions-1-1)
 - [Physical Layer & Transmission Media (Cables & Wiring) (21)](#physical-layer--transmission-media-cables--wiring-21)
   - [Physical Layer & Transmission Media (15)](#physical-layer--transmission-media-15)
-    - [Previous Year Questions (15)](#previous-year-questions-15)
   - [Off-topic / Misplaced (6)](#off-topic--misplaced-6)
-    - [Previous Year Questions (6)](#previous-year-questions-6)
 - [Wireless Networks & IoT (mmWave) (19)](#wireless-networks--iot-mmwave-19)
-  - [Previous Year Questions (19)](#previous-year-questions-19-1)
 - [Multiplexing & Bandwidth (19)](#multiplexing--bandwidth-19)
   - [Multiplexing & Bandwidth Calculations (18)](#multiplexing--bandwidth-calculations-18)
-    - [Previous Year Questions (18)](#previous-year-questions-18)
-  - [Off-topic Math Problem (1)](#off-topic-math-problem-1-1)
-    - [Previous Year Questions (1)](#previous-year-questions-1-2)
+  - [Off-topic Math Problem (1)](#off-topic-math-problem-1)
 - [Network Address Translation (NAT) (18)](#network-address-translation-nat-18)
   - [NAT & PAT (14)](#nat--pat-14)
-    - [Previous Year Questions (14)](#previous-year-questions-14)
   - [Off-topic (English/GK/math) (4)](#off-topic-englishgkmath-4)
-    - [Previous Year Questions (4)](#previous-year-questions-4-2)
 - [Communication System & Transmission Modes (17)](#communication-system--transmission-modes-17)
-  - [Previous Year Questions (17)](#previous-year-questions-17)
 - [Data Rate & Channel Capacity (Nyquist, Shannon) (16)](#data-rate--channel-capacity-nyquist-shannon-16)
-  - [Previous Year Questions (16)](#previous-year-questions-16)
 - [Error Detection & Data Communication (CRC, Throughput) (15)](#error-detection--data-communication-crc-throughput-15)
-  - [Previous Year Questions (15)](#previous-year-questions-15-1)
 - [Network Topologies (15)](#network-topologies-15)
-  - [Previous Year Questions (15)](#previous-year-questions-15-2)
 - [IPv6 Addressing (15)](#ipv6-addressing-15)
-  - [Previous Year Questions (15)](#previous-year-questions-15-3)
 - [Flow Control & Data Link Layer (Stop-and-Wait) (15)](#flow-control--data-link-layer-stop-and-wait-15)
-  - [Previous Year Questions (15)](#previous-year-questions-15-4)
 - [Physical Layer & Optical Fiber (Attenuation & Power Budget) (13)](#physical-layer--optical-fiber-attenuation--power-budget-13)
-  - [Previous Year Questions (13)](#previous-year-questions-13)
 - [Network Services (DHCP, NAT) (11)](#network-services-dhcp-nat-11)
-  - [Previous Year Questions (11)](#previous-year-questions-11)
 - [Digital Modulation & Signal Processing (BPSK, QPSK) (11)](#digital-modulation--signal-processing-bpsk-qpsk-11)
-  - [Previous Year Questions (11)](#previous-year-questions-11-1)
 - [Email Architecture & Protocols (SMTP, POP3, IMAP) (10)](#email-architecture--protocols-smtp-pop3-imap-10)
-  - [Previous Year Questions (10)](#previous-year-questions-10)
 - [Application Layer & Well-Known Port Numbers (6)](#application-layer--well-known-port-numbers-6)
-  - [Previous Year Questions (6)](#previous-year-questions-6-1)
 - [Pulse Code Modulation (PCM) & Signal Processing (6)](#pulse-code-modulation-pcm--signal-processing-6)
-  - [Previous Year Questions (6)](#previous-year-questions-6-2)
 - [Switching Techniques (Circuit vs Packet Switching) (5)](#switching-techniques-circuit-vs-packet-switching-5)
-  - [Previous Year Questions (5)](#previous-year-questions-5-1)
 - [WAN Technologies (SONET/SDH, ATM, WDM) (5)](#wan-technologies-sonetsdh-atm-wdm-5)
-  - [Previous Year Questions (5)](#previous-year-questions-5-2)
 - [Network Layer (Packet Fragmentation & Tunneling) (4)](#network-layer-packet-fragmentation--tunneling-4)
-  - [Previous Year Questions (4)](#previous-year-questions-4-3)
 - [Satellite Communication (4)](#satellite-communication-4)
-  - [Previous Year Questions (4)](#previous-year-questions-4-4)
 - [Analog Modulation & Radio Receivers (3)](#analog-modulation--radio-receivers-3)
-  - [Previous Year Questions (3)](#previous-year-questions-3)
 - [Spread Spectrum & Multiple Access (CDMA, FHSS, DSSS) (3)](#spread-spectrum--multiple-access-cdma-fhss-dsss-3)
-  - [Previous Year Questions (3)](#previous-year-questions-3-1)
 - [Line Coding & Digital Encoding (2)](#line-coding--digital-encoding-2)
-  - [Previous Year Questions (2)](#previous-year-questions-2)
 - [Address Resolution (ARP & RARP) (2)](#address-resolution-arp--rarp-2)
-  - [Previous Year Questions (2)](#previous-year-questions-2-1)
 - [VLANs & Subnetting Comparison (2)](#vlans--subnetting-comparison-2)
-  - [Previous Year Questions (2)](#previous-year-questions-2-2)
 - [High Availability & Redundancy Protocols (VRRP, HSRP) (1)](#high-availability--redundancy-protocols-vrrp-hsrp-1)
-  - [Previous Year Questions (1)](#previous-year-questions-1-3)
 
 <!-- TOC END -->
 
@@ -106,8 +61,6 @@
 ## Subnetting & IP Addressing (125)
 
 ### Subnetting & CIDR Calculations (85)
-
-#### Previous Year Questions (85)
 
 1. **Divide the network 192.168.10.0/24 into four equal-sized subnets and determine the following for each subnet:** *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
    - Network address
@@ -4430,8 +4383,6 @@ Answer: The address 172.16.2.1/22 is a **host** address. The first job is to fin
 
 ### IP Address Classes & Public/Private Ranges (28)
 
-#### Previous Year Questions (28)
-
 1. **(a) IP address এবং MAC/MU এর পার্থক্য লেখ।**
    (b) Classfull এবং Classless IP address এর মধ্যে পার্থক্য লেখ।
    (c) 11000001 00001001 00001010 00010101 এই IP এর Class লিখ। *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1464 (ET: N/A)]*
@@ -5546,8 +5497,6 @@ Answer: A subnet mask is used because an IP address alone does not say where the
 
 ### IP Addressing Fundamentals & Special Addresses (12)
 
-#### Previous Year Questions (12)
-
 1. **Complete the following table by identifying the source IP address and destination IP address of each packet (P1-P5) based on the network diagram.** *[BPDB Assistant Engineer (CSE) 09.10.2026 (ET: N/A)]*
 
     ```
@@ -5944,8 +5893,6 @@ Answer: The Domain Name System (DNS) is a hierarchical, decentralized naming sys
 > Best Tutorial: [GeeksforGeeks - Open Systems Interconnection Model (OSI)](https://www.geeksforgeeks.org/computer-networks/open-systems-interconnection-model-osi/)
 
 ### OSI Model (31)
-
-#### Previous Year Questions (31)
 
 1. **Explain the OSI reference model and the functions of its seven layers.** *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
 
@@ -7070,8 +7017,6 @@ Answer:
 
 ### TCP/IP Model (12)
 
-#### Previous Year Questions (12)
-
 1. **In the TCP/IP model, how is data known in the different layers?** *[DPDC Assistant Engineer (CSE) 17.10.2025 compact it 1453 (ET: N/A)]*
 
 Answer: The name given to the data changes at every layer. The unit is called the PDU (Protocol Data Unit).
@@ -7395,8 +7340,6 @@ Answer: (Answered in English, as required for IT topics.) The TCP/IP protocol su
 
 ### OSI vs TCP/IP Comparison (7)
 
-#### Previous Year Questions (7)
-
 1. **Differentiate between OSI Model and TCP/IP Model. Draw the diagram of 4 Layers of TCP/IP Model including the main function of each layer and related protocols. List some basic functions performed at MAC layer.** *[Rupali Bank Ltd. Assistant Network Engineer 04.11.2023 compact it 530 (ET: MIST)]*
 
 Answer:
@@ -7683,8 +7626,6 @@ Mapping and comparison
 
 ### Off-topic / Misplaced Content (5)
 
-#### Previous Year Questions (5)
-
 1. **Add suitable prepositions (২টি বাক্য দেওয়া হয়).** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 238]]*
 
 Answer: (This is an English grammar question that appears inside the networks paper.)
@@ -7952,8 +7893,6 @@ Answer: (This is a Java / OOP question that appears inside the networks paper.) 
 
 ### Networking Protocols & PDU Concepts (4)
 
-#### Previous Year Questions (4)
-
 1. **Fill up the following protocol table by work at which layer?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 452 (ET: BUET)]*
 
 | Protocol Name | Layer |
@@ -8087,8 +8026,6 @@ Answer: PDU stands for `Protocol Data Unit` — the name given to a unit of data
    - HTTP is an application-layer protocol that runs over TCP, because a web page must arrive complete and in order.
 
 ## Networking Fundamentals & Terminology (32)
-
-### Previous Year Questions (32)
 
 1. **Define Computer Network. Describe different types of Computer Networks.** *[Senior Officer IT (Job ID: 10225) Date: 22-05-2026 (ET: N/A)]*
 
@@ -8965,8 +8902,6 @@ Answer: A computer network means an interconnected collection of two or more **a
 
 ## Application Layer Protocols & Troubleshooting (DNS, DHCP, HTTPS) (26)
 
-### Previous Year Questions (26)
-
 1. **A bank branch can communicate with its local network devices but cannot connect to the central server. Identify the possible causes of the problem and suggest appropriate troubleshooting steps to resolve it.** *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
 
    Answer: Because local devices can still talk to each other, the branch's internal LAN switch and local IPs are working. The failure is between the branch and the outside WAN—most likely a **Default Gateway/Router issue**, **VPN/WAN link failure**, **routing or firewall block**, or **DNS failure**.
@@ -9684,8 +9619,6 @@ Answer:
 
 ### Networking Devices (Hub, Switch, Router, Bridge, Gateway) (19)
 
-#### Previous Year Questions (19)
-
 1. **Describe the functions of a Switch and a Router and explain two key differences between these networking devices.** *[Officer (IT) 31 Jul 2026 bscs 02 (ET: N/A)]*
 
 Answer:
@@ -10204,8 +10137,6 @@ Answer:
 
 ### Off-topic / Misplaced (4)
 
-#### Previous Year Questions (4)
-
 1. **(ক) একটি বিদ্যালয়ে প্রত্যেকে ১০পয়সা করে চাঁদা দিলে ৯০ টাকা হয়।কতজন শিক্ষার্থী ছিলো?** *[Bangladesh Bridge Authority Post: Assistant Programmer; Date: 12 July, 2025 Exam Taker: IBA; Written: 80 Marks Tech: 3*10=30, Non-Tech: Bangla 10, Math 10, English 15, GK 15 [bitbox it book 92]]*
 (খ) a+b=7, ab=10 হলে (1/a^2 + 1/b^2) এর মান কত? __(Bangladesh Bridge Authority Post: Assistant Programmer; Date: 12 July, 2025 Exam Taker: IBA; Written: 80 Marks Tech: 3*10=30, Non-Tech: Bangla 10, Math 10, English 15, GK 15) [bitbox it book 92]__
 
@@ -10367,8 +10298,6 @@ Answer: (This is an operating-systems question that appears inside the networks 
 
 ### Network Topology (1)
 
-#### Previous Year Questions (1)
-
 1. **What is the topology in data communication? What are the differences between Bus, Ring, Tree & star topology?** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 515]]*
 
 Answer:
@@ -10390,8 +10319,6 @@ Comparison of Network Topologies:
    *Compare the four by asking two questions of each: what happens when one cable breaks, and how much cable is needed in total. (Diagram: GeeksforGeeks, "Types of Network Topology".)*
 
 ## Transport Layer (TCP & UDP) (22)
-
-### Previous Year Questions (22)
 
 1. **A client needs to send 4000\text{ bytes} of data to a database server. The client divides the data into packets of 500\text{ bytes} each. The sequence number of the first packet is 3001. After 2500\text{ bytes} have been successfully sent, 2 packets are lost/failed. Assuming TCP cumulative ACK, complete the following table:** [BSCCPL AME 21-08-2026 (BUET)]
 
@@ -11214,8 +11141,6 @@ Protocols that run over UDP
 
 ### Routing Protocols & Route Configuration (21)
 
-#### Previous Year Questions (21)
-
 1. **OSPF & Dijkstra Algorithm: What is Link-State Advertisement (LSA) used for in OSPF? How does Dijkstra's shortest path algorithm work in OSPF routing?** *[Combined Bank Assistant Network Engineer 16-10-2026]*
 
     Answer: Open Shortest Path First (OSPF) is an Interior Gateway Protocol (IGP) based on the link-state routing algorithm.
@@ -11975,8 +11900,6 @@ Answer:
 
 ### Off-topic Math Problem (1)
 
-#### Previous Year Questions (1)
-
 1. **The trip from Dhata to Rajshahi takes 4\frac{1}{2} hours when travelling at a constant speed of 70 miles per hour. How long, in hours, does the trip take when travelling at a constant speed of 60 miles per hour.** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 357]]*
 
 Answer: (This is an arithmetic question that appears inside the networks paper.)
@@ -12013,8 +11936,6 @@ Answer: (This is an arithmetic question that appears inside the networks paper.)
 ## Physical Layer & Transmission Media (Cables & Wiring) (21)
 
 ### Physical Layer & Transmission Media (15)
-
-#### Previous Year Questions (15)
 
 1. **IEEE __________ Standard used Ethernet LAN?** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1451 (ET: N/A)]*
 
@@ -12503,8 +12424,6 @@ Comparison
 
 ### Off-topic / Misplaced (6)
 
-#### Previous Year Questions (6)
-
 1. **Consider the following C Program. (05)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 310]]*
 ```c
 #include <stdio.h>
@@ -12756,8 +12675,6 @@ Answer: (This is a recursion question that appears inside the networks paper.)
    - Watch the indexing. With F(0) = 0, the 10th term F(10) is 55. Some books start at F(1) = 1, F(2) = 1, which shifts every answer by one — always state which convention you used.
 
 ## Wireless Networks & IoT (mmWave) (19)
-
-### Previous Year Questions (19)
 
 1. **Describe Wi-Fi, Bluetooth, and WiMAX.** *[NPCBL Sub Assistant Engineer: Cyber Security Analyst Date: 11 July 2026 (ET: N/A)]*
 
@@ -13283,8 +13200,6 @@ Answer:
 ## Multiplexing & Bandwidth (19)
 
 ### Multiplexing & Bandwidth Calculations (18)
-
-#### Previous Year Questions (18)
 
 1. **Five channels, each with a 100-kHz bandwidth, are to be multiplexed together. What is the minimum bandwidth of the link if there is a need for a guard band of 10 kHz between the channels to prevent interference?** [SO IT 25-07-2026]
 
@@ -13980,8 +13895,6 @@ Answer: The figure was not printed with the question. The standard version of th
 
 ### Off-topic Math Problem (1)
 
-#### Previous Year Questions (1)
-
 1. **What are the propagation time and the transmission time for a 2.5-Kbyte message and if the bandwidth of the network is 1Gbps? Assume that the distance between the sender and the receiver is 12,000 km and that light travels at 2.4*10^8 m/s.** *[ICB Asset Management Company Ltd Assistant Programmer; Date: 01 January 2024 Exam taker: FBS, DU; Marks: Non:50 Tech:50 [bitbox it book 317]]*
 
 Answer:
@@ -14006,8 +13919,6 @@ Answer:
 ## Network Address Translation (NAT) (18)
 
 ### NAT & PAT (14)
-
-#### Previous Year Questions (14)
 
 1. **What is Port Address Translation (PAT) and how does it work?** *[Combined Bank Assistant Network Engineer 16-10-2026]*
 
@@ -14576,8 +14487,6 @@ Translation table structure
 
 ### Off-topic (English/GK/math) (4)
 
-#### Previous Year Questions (4)
-
 1. **Prove that n^2 < 2^n, for all natural number n \ge 5.** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 398]]*
 
 Answer:
@@ -14668,8 +14577,6 @@ Answer: (এটি আন্তর্জাতিক বিষয়াবলি
    - বাংলাদেশ ন্যাটোর সদস্য নয়; বাংলাদেশ **জোটনিরপেক্ষ আন্দোলনের (NAM)** সদস্য।
 
 ## Communication System & Transmission Modes (17)
-
-### Previous Year Questions (17)
 
 1. What is a communication system? Describe the different types of transmission modes with examples. *[Combined Bank Officer (IT) 09.05.2026 debug it (ET: N/A)]*
 
@@ -15223,8 +15130,6 @@ Answer:
    *Everyday examples fix them in memory: keyboard to computer, walkie-talkie, telephone. (Diagram: GeeksforGeeks, "Transmission Modes in Computer Networks".)*
 
 ## Data Rate & Channel Capacity (Nyquist, Shannon) (16)
-
-### Previous Year Questions (16)
 
 1. **Nyquist math: See in Data Communication & Networking Chapter** *[Bangladesh Livestock Research Institute Assistant Maintenance Engineer 20.05.2023 compact it 499 (ET: N/A)]*
 
@@ -16197,8 +16102,6 @@ Answer:
 
 ## Error Detection & Data Communication (CRC, Throughput) (15)
 
-### Previous Year Questions (15)
-
 1. **Networking Related Math: (just figure is given)** *[BUET Msc 03.10.2026 compact it 1465 (ET: BUET)]*
 
     Answer: *(Only a figure was printed with this question, and it could not be recovered. The three kinds of "figure-based" networking sums that appear in these papers are worked below.)*
@@ -16964,8 +16867,6 @@ Answer:
 
 ## Network Topologies (15)
 
-### Previous Year Questions (15)
-
 1. **What is network topology? Define and describe different types of network topology.** *[Combined Bank Assistant Network Engineer 16-10-2026]*
 
     Answer: Network topology is the schematic layout and arrangement of network nodes and connecting communication links in a computer network.
@@ -17457,8 +17358,6 @@ Answer:
 
 ## IPv6 Addressing (15)
 
-### Previous Year Questions (15)
-
 1. **IPv4 vs IPv6: List 3 major differences between IPv4 and IPv6. What is used as a substitute for ARP in IPv6?** *[Combined Bank Assistant Network Engineer 16-10-2026]*
 
     Answer: In IPv6, the Neighbor Discovery Protocol (NDP) is used as a substitute for ARP.
@@ -17840,8 +17739,6 @@ Answer:
    - Count carefully — 8 groups × 4 hex digits × 4 bits = 128 bits. A common exam mistake is answering 64 or 256.
 
 ## Flow Control & Data Link Layer (Stop-and-Wait) (15)
-
-### Previous Year Questions (15)
 
 1. **Spanning Tree Protocol (STP): Why is Spanning Tree Protocol used? Why do loops occur in switches, and how does STP work to prevent loops?** *[Combined Bank Assistant Network Engineer 16-10-2026]*
 
@@ -18321,8 +18218,6 @@ Answer:
 
 ## Physical Layer & Optical Fiber (Attenuation & Power Budget) (13)
 
-### Previous Year Questions (13)
-
 1. **A fiber optic network is designed using single-mode fiber with an attenuation of 0.35 dB/km. The network includes a splitter with a 14 dB loss as specified in the datasheet. Additionally, there are two mechanical splices (each with 0.1 dB loss) and two connectors (each with 0.75 dB loss). Given the following parameters:**
    * **Transmitter Power: 5 dBm**
    * **Receiver Sensitivity: -14 dBm**
@@ -18783,8 +18678,6 @@ Answer:
 
 ## Network Services (DHCP, NAT) (11)
 
-### Previous Year Questions (11)
-
 1. **NAT Stands for __________?** *[BARI Assistant Maintenance Engineer 10.05.2024 compact it 1461 (ET: N/A)]*
 
    Answer: **NAT** stands for **Network Address Translation**.
@@ -19177,8 +19070,6 @@ Answer:
 
 ## Digital Modulation & Signal Processing (BPSK, QPSK) (11)
 
-### Previous Year Questions (11)
-
 1. **A net link utilizes 16QAM. If the underlying signal system operates at bound rate 2400 Baud. Calculate exact Corresponding data in bps.** *[RAKUB Assistant Network Engineer 05-06-2026]*
 
 Answer:
@@ -19561,8 +19452,6 @@ Answer:
     - In both cases 16 symbols means log2(16) = 4 bits per symbol, so with a baud rate of 1000 the bit rate is 4000 bps.
 
 ## Email Architecture & Protocols (SMTP, POP3, IMAP) (10)
-
-### Previous Year Questions (10)
 
 1. **Sinthia wants to send an email to her friend (Afsana). He sends the email through application and transport layer.** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it 1323 (ET: DU)]*
    * (a) Mention the protocol of application layer and transport layer.
@@ -19991,8 +19880,6 @@ Answer:
 
 ## Application Layer & Well-Known Port Numbers (6)
 
-### Previous Year Questions (6)
-
 1. Full Form and Port Number – SSH, FTP, SMTP, DNS, IMAP. *[BEPRC Assistant Programmer 08.08.2026 (ET: N/A)]*
 
 Answer:
@@ -20214,8 +20101,6 @@ Answer:
    - Test the path step by step: ping the host, then telnet www.example.com 1223 or use nmap to see whether the port is open, then check the server logs.
 
 ## Pulse Code Modulation (PCM) & Signal Processing (6)
-
-### Previous Year Questions (6)
 
 1. **A PCM system have step resolution of 2V. Sinusoidal signal amplitude 10V. SNR=? And total number of bits=?** *[DPDC Assistant Engineer (CSE) 17.10.2025 compact it 1453 (ET: N/A)], [BTCL Assistant Manager (Technical) 2021 compact it 765 (ET: BUET)]*
 
@@ -20549,8 +20434,6 @@ Answer:
 
 ## Switching Techniques (Circuit vs Packet Switching) (5)
 
-### Previous Year Questions (5)
-
 1. **Why is packet switching more suitable for internet communication?** *[NPCBL Sub Assistant Engineer: Cyber Security Analyst Date: 11 July 2026 (ET: N/A)]*
 
 Answer:
@@ -20688,8 +20571,6 @@ Answer:
 
 ## WAN Technologies (SONET/SDH, ATM, WDM) (5)
 
-### Previous Year Questions (5)
-
 1. **White short notes on: (i) SONET/SDH; (ii) IP telephony; (iii) WDM technology; (iv) ATM network** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 compact it 675 (ET: N/A)]*
 
 Answer:
@@ -20807,8 +20688,6 @@ Answer:
    - Headsets, and a codec such as G.711, G.729 or Opus running on the endpoints.
 
 ## Network Layer (Packet Fragmentation & Tunneling) (4)
-
-### Previous Year Questions (4)
 
 1. **(a) How do you define packet fragmentation? Explain briefly the transparent and non-transparent fragmentation with necessary diagram.** *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 compact it 481 (ET: N/A)]*
 
@@ -21046,8 +20925,6 @@ Answer:
 
 ## Satellite Communication (4)
 
-### Previous Year Questions (4)
-
 1. **(b) Difference between active and passive satellites.** *[BPSC (Ministry of Home Affairs) Senior Computer Operator (ICT) 13.09.2022 compact it 695 (ET: N/A)]*
 
 Answer:
@@ -21143,8 +21020,6 @@ Answer:
    *Three geostationary satellites spaced 120° apart give near-global coverage, leaving only the extreme polar regions uncovered — which is why polar-orbit constellations exist. (Diagram: GeeksforGeeks, "Satellite Communication".)*
 
 ## Analog Modulation & Radio Receivers (3)
-
-### Previous Year Questions (3)
 
 1. **With appropriate figures, distinguish between homodyne and heterodyne detection processes. Draw the block diagram of a super heterodyne AM receiver.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 compact it 675 (ET: N/A)]*
 
@@ -21298,8 +21173,6 @@ Answer:
 
 ## Spread Spectrum & Multiple Access (CDMA, FHSS, DSSS) (3)
 
-### Previous Year Questions (3)
-
 1. **What are the limitaions of CDMA?** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 compact it 675 (ET: N/A)]*
 
 Answer:
@@ -21358,8 +21231,6 @@ Answer:
    *CDMA is DSSS used for multiple access: every user gets a different, mutually orthogonal code, so all of them can transmit on the same frequency at the same time and each receiver recovers only its own. (Diagram: GeeksforGeeks, "Spread Spectrum".)*
 
 ## Line Coding & Digital Encoding (2)
-
-### Previous Year Questions (2)
 
 1. **Assume we want to transmit the following binary string: 01001110. Show the resulting signal on the one using the following line coding techniques: (i) NRZ-L (ii) Manchester NRZ (iii) Unipolar RZ (binary string: 11011000100)** *[BPSC (Ministry of Home Affairs) Assistant Engineer 17.05.2022 compact it 638 (ET: N/A)]*
 
@@ -21445,8 +21316,6 @@ Answer:
 
 ## Address Resolution (ARP & RARP) (2)
 
-### Previous Year Questions (2)
-
 1. **(a) Discuss the main role of Address Resolution Protocol (ARP) in the network layer of TCP/IP protocol suite.** *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 compact it 490 (ET: N/A)]*
 
 Answer:
@@ -21527,8 +21396,6 @@ Answer:
 
 ## VLANs & Subnetting Comparison (2)
 
-### Previous Year Questions (2)
-
 1. A large organization wants to isolate different departments and user groups within the same physical network to improve security, reduce broadcast traffic, and manage network resources efficiently. The network administrator is considering either subnetting or VLANs to achieve this isolation. Compare subnetting and VLANs in this scenario and determine which technique is more appropriate for logical network isolation, explaining how the selected technique improves security and traffic management. [BSCCPL AME 21-08-2026 (BUET)]
 
 Answer:
@@ -21582,8 +21449,6 @@ Answer:
    *A VLAN splits one physical switch into several logical switches. Broadcast traffic stays inside its own VLAN, and traffic between VLANs must pass through a router or a Layer-3 switch. (Diagram: GeeksforGeeks, "Virtual LAN (VLAN)".)*
 
 ## High Availability & Redundancy Protocols (VRRP, HSRP) (1)
-
-### Previous Year Questions (1)
 
 1. **State the network protocol of VRRP?** *[DESCO Sub-Assistant Engineer 20.06.2025 compact it 1359 (ET: BUET)]*
 

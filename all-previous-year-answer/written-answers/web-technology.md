@@ -3,23 +3,14 @@
 
 - [HTML & Web Fundamentals (32)](#html--web-fundamentals-32)
   - [HTML & Web Fundamentals (30)](#html--web-fundamentals-30)
-    - [Previous Year Questions (30)](#previous-year-questions-30)
   - [Web Services (SOAP vs REST) (1)](#web-services-soap-vs-rest-1)
-    - [Previous Year Questions (1)](#previous-year-questions-1)
   - [General English Translation (1)](#general-english-translation-1)
-    - [Previous Year Questions (1)](#previous-year-questions-1-1)
 - [JavaScript & jQuery (DOM & Validation) (16)](#javascript--jquery-dom--validation-16)
-  - [Previous Year Questions (16)](#previous-year-questions-16)
 - [HTTP Protocol (11)](#http-protocol-11)
-  - [Previous Year Questions (11)](#previous-year-questions-11)
 - [Web Services & APIs (SOAP vs REST) (8)](#web-services--apis-soap-vs-rest-8)
-  - [Previous Year Questions (8)](#previous-year-questions-8)
 - [Full Stack & Backend Web Development (8)](#full-stack--backend-web-development-8)
-  - [Previous Year Questions (8)](#previous-year-questions-8-1)
 - [CSS & Styling (Inline, Internal, External) (4)](#css--styling-inline-internal-external-4)
-  - [Previous Year Questions (4)](#previous-year-questions-4)
 - [Web Security & Browser Same-Origin Policy (Iframe) (2)](#web-security--browser-same-origin-policy-iframe-2)
-  - [Previous Year Questions (2)](#previous-year-questions-2)
 
 <!-- TOC END -->
 
@@ -28,8 +19,6 @@
 ## HTML & Web Fundamentals (32)
 
 ### HTML & Web Fundamentals (30)
-
-#### Previous Year Questions (30)
 
 1. **What is HTML Image tag?** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1451 (ET: N/A)]*
 
@@ -2815,8 +2804,6 @@ Answer: The minimum HTML tags used in a web page
 
 ### Web Services (SOAP vs REST) (1)
 
-#### Previous Year Questions (1)
-
 1. **What are SOAP and RESTful APIs? Discuss the differences between them in terms of architecture, format, and usage.** *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [bitbox it book 223]]*
 
 Answer:
@@ -2842,8 +2829,6 @@ Answer:
 
 ### General English Translation (1)
 
-#### Previous Year Questions (1)
-
 1. **Translation [Bangla to English]** *[compact it 522]*
 Capacity development in banking is crucial as the industry faces evolving challenges and opportunities in a rapidly changing landscape. It encompasses enhancing the knowledge, skills, and capabilities of banking professionals to effectively navigate complex financial environments. This includes training in areas such as financial literacy, risk management, regulatory compliance, and technological proficiency. As banks integrate advanced technologies, and digital banking solutions, there is a growing need for specialized expertise to harness these tools for operational efficiency and customer service enhancement. Capacity development initiatives also focus on leadership development, fostering strategic thinking and decision-making abilities among senior executives to steer banks through economic uncertainties and competitive pressures.
 
@@ -2852,8 +2837,6 @@ Answer:
     ব্যাংকিং খাতে সক্ষমতা উন্নয়ন অত্যন্ত গুরুত্বপূর্ণ, কারণ দ্রুত পরিবর্তনশীল প্রেক্ষাপটে এ শিল্প প্রতিনিয়ত নতুন নতুন চ্যালেঞ্জ ও সম্ভাবনার মুখোমুখি হচ্ছে। জটিল আর্থিক পরিবেশকে কার্যকরভাবে পরিচালনার লক্ষ্যে ব্যাংকিং পেশাজীবীদের জ্ঞান, দক্ষতা ও সামর্থ্য বৃদ্ধি করাই এর মূল লক্ষ্য। এর অন্তর্ভুক্ত রয়েছে আর্থিক সাক্ষরতা, ঝুঁকি ব্যবস্থাপনা, আইনি ও নীতিগত বাধ্যবাধকতা পরিপালন এবং প্রযুক্তিগত দক্ষতার মতো ক্ষেত্রসমূহে প্রশিক্ষণ প্রদান। ব্যাংকসমূহ যখন উন্নত প্রযুক্তি ও ডিজিটাল ব্যাংকিং সলিউশন সমন্বিত করছে, তখন পরিচালনগত দক্ষতা বৃদ্ধি এবং গ্রাহকসেবার মানোন্নয়নে এসব প্রযুক্তি ব্যবহারের জন্য বিশেষায়িত দক্ষতার প্রয়োজনীয়তা ক্রমাগত বাড়ছে। সক্ষমতা উন্নয়নমূলক উদ্যোগসমূহ নেতৃত্ব বিকাশের ওপরও গুরুত্বারোপ করে, যা অর্থনৈতিক অনিশ্চয়তা ও প্রতিযোগিতামূলক চাপের মধ্য দিয়ে ব্যাংকগুলোকে পরিচালিত করতে ঊর্ধ্বতন নির্বাহীদের কৌশলগত চিন্তাভাবনা ও সিদ্ধান্ত গ্রহণের সক্ষমতা বৃদ্ধি করে।
 
 ## JavaScript & jQuery (DOM & Validation) (16)
-
-### Previous Year Questions (16)
 
 1. **Jquery for email validation** *[DPDC Assistant Engineer (CSE) 17.10.2025 compact it 1453 (ET: N/A)]*
 
@@ -4821,8 +4804,6 @@ Answer: What AJAX is
 
 ## HTTP Protocol (11)
 
-### Previous Year Questions (11)
-
 1. **What is the difference between HTTP and HTTPS? Explain the HTTP request-response cycle and common HTTP methods.** *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
 
    Answer: `HTTP (HyperText Transfer Protocol)` is the protocol web browsers and servers use to exchange web pages and data in plain text. `HTTPS (HTTP Secure)` is the encrypted version of HTTP that uses `SSL/TLS` to protect data in transit.
@@ -5881,8 +5862,6 @@ Answer: The answer is a `cookie` — more precisely an `HTTP cookie`, also calle
 
 ## Web Services & APIs (SOAP vs REST) (8)
 
-### Previous Year Questions (8)
-
 1. **What is API?** *[BCC Assistant Programmer 18.10.2025 compact it 1442 (ET: BCC)]*
 
 Answer: What an API is
@@ -6582,8 +6561,6 @@ Answer: What SOAP is
    - Why SOAP survives despite REST: for a funds transfer crossing several institutions, `WS-Security` and `WS-AtomicTransaction` provide guarantees REST has no equivalent of. Where those guarantees are not needed — a public web API, a mobile back end, a microservice — `REST` with JSON is smaller, faster and far simpler, which is why it has taken over everywhere else.
 
 ## Full Stack & Backend Web Development (8)
-
-### Previous Year Questions (8)
 
 1. **A web application has 120,000 users, of whom 20% are active during peak hours. Each active user generates 5 requests per minute. Each application server handles 800 requests per second, and each request generates 2 database queries. Each database server can process 1,000 queries per second. Calculate the minimum number of application and database servers required.** *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
 
@@ -7506,8 +7483,6 @@ Answer: Three-tier architecture of web technology
 
 ## CSS & Styling (Inline, Internal, External) (4)
 
-### Previous Year Questions (4)
-
 1. **(ক) CSS কী? CSS এর প্রকারভেদসমূহ উদাহরণসহ আলোচনা করুন।** *[18th NTRCA - College Lecturer (ICT) 13.07.2024 compact it 411 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) What CSS is
@@ -7951,8 +7926,6 @@ Answer: (Answered in English, as required for IT topics.) What CSS is
    *CSS প্রয়োগের তিনটি উপায় — **Inline** (ট্যাগের ভেতরে `style=""`), **Internal** (`<head>`-এ `<style>`), **External** (আলাদা `.css` ফাইল, `<link>` দিয়ে যুক্ত)। অগ্রাধিকার: Inline > Internal > External। (Diagram: GeeksforGeeks, "CSS Box Model".)*
 
 ## Web Security & Browser Same-Origin Policy (Iframe) (2)
-
-### Previous Year Questions (2)
 
 1. **A & B two frames in a browser loaded from different origins. Why is it a reasonable security policy to allow A to navigate B to another origin base only on whether the display area of A contains dis-pare of B and A has the control over area.** *[Combined Bank Assistant Programmer 09.06.2023 compact it 494 (ET: N/A)]*
 

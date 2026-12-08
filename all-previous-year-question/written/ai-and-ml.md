@@ -3,45 +3,25 @@
 
 - [Artificial Intelligence & Machine Learning (23)](#artificial-intelligence--machine-learning-23)
   - [Cybersecurity & Information Security (6)](#cybersecurity--information-security-6)
-    - [Previous Year Questions (6)](#previous-year-questions-6)
   - [Machine Learning Concepts (4)](#machine-learning-concepts-4)
-    - [Previous Year Questions (4)](#previous-year-questions-4)
   - [Mathematics & Aptitude (3)](#mathematics--aptitude-3)
-    - [Previous Year Questions (3)](#previous-year-questions-3)
   - [Writing & Composition (3)](#writing--composition-3)
-    - [Previous Year Questions (3)](#previous-year-questions-3-1)
   - [Software Engineering & Programming Concepts (2)](#software-engineering--programming-concepts-2)
-    - [Previous Year Questions (2)](#previous-year-questions-2)
   - [Algorithms & Problem Solving (2)](#algorithms--problem-solving-2)
-    - [Previous Year Questions (2)](#previous-year-questions-2-1)
   - [Database Concepts (1)](#database-concepts-1)
-    - [Previous Year Questions (1)](#previous-year-questions-1)
   - [General Knowledge & Trivia (1)](#general-knowledge--trivia-1)
-    - [Previous Year Questions (1)](#previous-year-questions-1-1)
   - [Digital Communication & Modulation (1)](#digital-communication--modulation-1)
-    - [Previous Year Questions (1)](#previous-year-questions-1-2)
 - [Artificial Intelligence & Expert Systems (9)](#artificial-intelligence--expert-systems-9)
-  - [Previous Year Questions (9)](#previous-year-questions-9)
 - [Generative AI & Explainable AI (XAI) (9)](#generative-ai--explainable-ai-xai-9)
-  - [Previous Year Questions (9)](#previous-year-questions-9-1)
 - [Deep Learning & Neural Networks (ANN, CNN, RNN) (8)](#deep-learning--neural-networks-ann-cnn-rnn-8)
-  - [Previous Year Questions (8)](#previous-year-questions-8)
 - [Machine Learning Paradigms (Supervised vs Unsupervised) (6)](#machine-learning-paradigms-supervised-vs-unsupervised-6)
-  - [Previous Year Questions (6)](#previous-year-questions-6-1)
 - [Model Evaluation & Datasets (6)](#model-evaluation--datasets-6)
-  - [Previous Year Questions (6)](#previous-year-questions-6-2)
 - [Supervised Learning (Decision Trees) (4)](#supervised-learning-decision-trees-4)
-  - [Previous Year Questions (4)](#previous-year-questions-4-1)
 - [Advanced Machine Learning & Deep Learning (RL, DL, Federated Learning) (3)](#advanced-machine-learning--deep-learning-rl-dl-federated-learning-3)
-  - [Previous Year Questions (3)](#previous-year-questions-3-2)
 - [Overfitting, Underfitting & Model Generalization (3)](#overfitting-underfitting--model-generalization-3)
-  - [Previous Year Questions (3)](#previous-year-questions-3-3)
 - [Search Algorithms (Informed vs Uninformed Search) (2)](#search-algorithms-informed-vs-uninformed-search-2)
-  - [Previous Year Questions (2)](#previous-year-questions-2-2)
 - [Association Rule Learning (Market Basket Analysis) (1)](#association-rule-learning-market-basket-analysis-1)
-  - [Previous Year Questions (1)](#previous-year-questions-1-3)
 - [Clustering & Unsupervised Learning (K-Means, Hierarchical) (1)](#clustering--unsupervised-learning-k-means-hierarchical-1)
-  - [Previous Year Questions (1)](#previous-year-questions-1-4)
 
 <!-- TOC END -->
 
@@ -50,8 +30,6 @@
 ## Artificial Intelligence & Machine Learning (23)
 
 ### Cybersecurity & Information Security (6)
-
-#### Previous Year Questions (6)
 
 1. **Explain Different types of Cyber-attack.** *[Dhaka Power Distribution Company (DPDC) Post: Junior Assistant Manager Exam Taker: BUET Date: 27.06.2025 [bitbox it book 84-85]]*
 
@@ -67,8 +45,6 @@
 
 ### Machine Learning Concepts (4)
 
-#### Previous Year Questions (4)
-
 1. **What is the difference between Supervised and Unsupervised learning?** *[Dhaka Power Distribution Company (DPDC) Post: Junior Assistant Manager Exam Taker: BUET Date: 27.06.2025 [bitbox it book 82]]*
 
 2. **(a) Describe the following terms: 3** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 69]]*
@@ -80,8 +56,6 @@
 
 ### Mathematics & Aptitude (3)
 
-#### Previous Year Questions (3)
-
 1. **A box contains 10 red and 10 black marbles. If you close your eyes and pick 3 marbles, what is the probability that all 3 marbles will be black?** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 441]]*
 
 2. **Three friends A, B, and C invest money in a business in the ratio 3:4:5. After 1 year, the profit is Tk36,000. How much profit gain by B?** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 356]]*
@@ -89,8 +63,6 @@
 3. **Determine which pair of graphs are isomorphic. Justify your answer with reasoning or proof. [সম্পূর্ণ প্রশ্ন সংগ্রহ করা সম্ভব হয়নি]** *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [bitbox it book 229]]*
 
 ### Writing & Composition (3)
-
-#### Previous Year Questions (3)
 
 1. **Letter your younger brother about the importance of vocational training.** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 357]]*
 
@@ -100,15 +72,11 @@
 
 ### Software Engineering & Programming Concepts (2)
 
-#### Previous Year Questions (2)
-
 1. **(c) What are the main components of flowchart? [5 marks]** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 334]]*
 
 2. **A banking application requires a 4-digit PIN fo. login. If a wrong PIN is entered, an error message should be displayed. Design a test case for this scenario and explain with examples. [সম্পূর্ণ প্রশ্ন সংগ্রহ করা সম্ভব হয়নি]** *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [bitbox it book 229]]*
 
 ### Algorithms & Problem Solving (2)
-
-#### Previous Year Questions (2)
 
 1. **You have 1Gb data, but your computer can handle 64 kb data at a time. No how can you sort them. Explain your answer and write the pseudocode of the sorting code.** *[National Skills Development Authority – NSDA Post: Programmer; Date: 10 March, 2024 Exam Taker: NSDA; Total:90 GK:60, T:30 [bitbox it book 376]]*
 
@@ -116,13 +84,9 @@
 
 ### Database Concepts (1)
 
-#### Previous Year Questions (1)
-
 1. **What is trigger, explain with example. Why trigger needed?** *[ICB Asset Management Company Ltd Assistant Programmer; Date: 01 January 2024 Exam taker: FBS, DU; Marks: Non:50 Tech:50 [bitbox it book 322]]*
 
 ### General Knowledge & Trivia (1)
-
-#### Previous Year Questions (1)
 
 1. **ক) Deep Blue কী?** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 331]]*
 খ) Android কী? __(Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written) [bitbox it book 331]__
@@ -131,13 +95,9 @@
 
 ### Digital Communication & Modulation (1)
 
-#### Previous Year Questions (1)
-
 1. **Draw bit error rate curve and comparison between BER and SNR and QPSK with explained.** *[North-West Power Generation Company Limited Assistant Manager (ICT); Date: 24 Feburary, 2024 Exam taker: BUET; GK:60, Written:40 [bitbox it book 373-374]]*
 
 ## Artificial Intelligence & Expert Systems (9)
-
-### Previous Year Questions (9)
 
 1. **What is Natural Language Processing (NLP)? Discuss its major techniques and applications.** *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
 
@@ -159,8 +119,6 @@
 
 ## Generative AI & Explainable AI (XAI) (9)
 
-### Previous Year Questions (9)
-
 1. **What is Agentic AI? Explain its major components and working mechanism. How does Agentic AI differ from a standard chatbot?** *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
 
 2. **What is Generative AI? Explain how Large Language Models (LLMs) work and discuss their applications and challenges.** *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
@@ -181,8 +139,6 @@
 
 ## Deep Learning & Neural Networks (ANN, CNN, RNN) (8)
 
-### Previous Year Questions (8)
-
 1. **(c) What is activation function in Deep Neural Network? What is the usability of this?** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1353 (ET: N/A)]*
 
 2. **What does the axon of neural network do?** *[BCC Assistant Programmer 11.11.2023 compact it 546 (ET: N/A)]*
@@ -201,8 +157,6 @@
 
 ## Machine Learning Paradigms (Supervised vs Unsupervised) (6)
 
-### Previous Year Questions (6)
-
 1. **(b) What is the difference between supervised and unsupervised learning? Explain with examples.** *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 compact it 887 (ET: N/A)], [SGFL Assistant General Engineer 2021 compact it 936 (ET: BUET)], [DPDC Junior Assistant Manager (JAM) 27.06.2025 compact it 1440 (ET: BUET)]*
 
 2. **(a) Describe the following terms:** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1353 (ET: N/A)]*
@@ -219,8 +173,6 @@
 6. **What do you mean by machine learning? Name three machine learning application in our daily life?** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 compact it 680 (ET: N/A)]*
 
 ## Model Evaluation & Datasets (6)
-
-### Previous Year Questions (6)
 
 1. **An engineering model is deployed to identify critical network hardware failures. Explain why an administrator must optimize for recall instead of precision if the business penalty for a missed failure is catastrophic.** *[RAKUB Assistant Network Engineer 05-06-2026]*
 
@@ -241,8 +193,6 @@
 
 ## Supervised Learning (Decision Trees) (4)
 
-### Previous Year Questions (4)
-
 1. **What is Machine Learning? Mention some real-life applications.** *[Combined Bank Officer (IT) 09.05.2026 debug it (ET: N/A)]*
 
 2. **Decisiontree model in Machine Learning.** *[National Legal Aid Services Organization Assistant Maintenance Engineer 18.10.2025 compact it 1448 (ET: N/A)]*
@@ -253,8 +203,6 @@
 
 ## Advanced Machine Learning & Deep Learning (RL, DL, Federated Learning) (3)
 
-### Previous Year Questions (3)
-
 1. **Explain the concepts of Reinforcement Learning (RL), Deep Learning (DL), and Federated Learning (FL) in the context of Machine Learning. Briefly describe how each approach differs in its learning mechanism, data usage, and real-world applications.** *[Combined Bank Senior Officer (IT) 17.10.2025 compact it 1427 (ET: E-Zone)]*
 
 2. **Explain reinforcement learning in the field of Machine Learning?** *[BTCL Assistant Manager (Technical) 2023 compact it 593 (ET: BUET)]*
@@ -262,8 +210,6 @@
 3. **Weak and strong learner ensemble learning in Machine learning.** *[GTCL Assistant Engineer (CSE) 2022 compact it 686 (ET: BUET)]*
 
 ## Overfitting, Underfitting & Model Generalization (3)
-
-### Previous Year Questions (3)
 
 1. **Define overfitting in machine learning. Explain the ways of reducing training dataset in prediction model.** *[BPDB Assistant Engineer (CSE) 09.10.2026 (ET: N/A)]*
 
@@ -273,20 +219,14 @@
 
 ## Search Algorithms (Informed vs Uninformed Search) (2)
 
-### Previous Year Questions (2)
-
 1. **Write down the difference between informed and uninformed search algorithm.** *[DPDC Junior Assistant Manager (JAM) 27.06.2025 compact it 1440 (ET: BUET)]*
 
 2. **How $\alpha$-$\beta$ pruning is better than minimax search in game planning?** *[ICT Ministry Assistant Programmer 2017 compact it 1243 (ET: N/A)]*
 
 ## Association Rule Learning (Market Basket Analysis) (1)
 
-### Previous Year Questions (1)
-
 1. **Which Machine Learning Algorithm is suitable for the case of Market - Basket Analysis? Explain the steps involved.** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1364 (ET: BUET)]*
 
 ## Clustering & Unsupervised Learning (K-Means, Hierarchical) (1)
-
-### Previous Year Questions (1)
 
 1. **Consider the five points: P1 (0.07, 0.83), P2 (0.85, 0.14), P3 (0.66, 0.89), P4 (0.49, 0.64), and P5 (0.80, 0.46). Group first two points considering single-linkage hierarchical clustering technique.** *[Milk Vita Assistant Manager (CSE/MIS) 2023 compact it 473 (ET: N/A)]*

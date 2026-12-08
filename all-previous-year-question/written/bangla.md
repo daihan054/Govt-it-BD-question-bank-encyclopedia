@@ -3,26 +3,16 @@
 
 - [বাংলা ব্যাকরণ ও সাহিত্য (61)](#বাংলা-ব্যাকরণ-ও-সাহিত্য-61)
   - [বাংলা ব্যাকরণ (Bangla Grammar) (49)](#বাংলা-ব্যাকরণ-bangla-grammar-49)
-    - [Previous Year Questions (49)](#previous-year-questions-49)
   - [বাংলা সাহিত্য (Bangla Literature) (12)](#বাংলা-সাহিত্য-bangla-literature-12)
-    - [Previous Year Questions (12)](#previous-year-questions-12)
 - [Focus Writing (42)](#focus-writing-42)
   - [Essay & Composition Writing (30)](#essay--composition-writing-30)
-    - [Previous Year Questions (30)](#previous-year-questions-30)
   - [General Knowledge (Bangladesh Facts) (8)](#general-knowledge-bangladesh-facts-8)
-    - [Previous Year Questions (8)](#previous-year-questions-8)
   - [Reading Comprehension (Bangla Passage) (2)](#reading-comprehension-bangla-passage-2)
-    - [Previous Year Questions (2)](#previous-year-questions-2)
   - [Translation (2)](#translation-2)
-    - [Previous Year Questions (2)](#previous-year-questions-2-1)
 - [Translation (19)](#translation-19)
-  - [Previous Year Questions (19)](#previous-year-questions-19)
 - [পত্র লিখন (7)](#পত্র-লিখন-7)
-  - [Previous Year Questions (7)](#previous-year-questions-7)
 - [সারমর্ম / সারাংশ (6)](#সারমর্ম--সারাংশ-6)
-  - [Previous Year Questions (6)](#previous-year-questions-6)
 - [এক কথায় প্রকাশ (One Word Substitution) (5)](#এক-কথায়-প্রকাশ-one-word-substitution-5)
-  - [Previous Year Questions (5)](#previous-year-questions-5)
 
 <!-- TOC END -->
 
@@ -31,8 +21,6 @@
 ## বাংলা ব্যাকরণ ও সাহিত্য (61)
 
 ### বাংলা ব্যাকরণ (Bangla Grammar) (49)
-
-#### Previous Year Questions (49)
 
 1. **নিচের প্রশ্নগুলোর উত্তর লিখুন:** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1463 (ET: N/A)]*
 (ক) উপস্বর্গাত্নক ধাতুর সংজ্ঞা লিখুন।
@@ -151,8 +139,6 @@
 
 ### বাংলা সাহিত্য (Bangla Literature) (12)
 
-#### Previous Year Questions (12)
-
 1. **রক্তাক্ত প্রান্তরের রচয়িতা কে এবং এর প্রেক্ষাপট কি?** *[PGCB Assistant Engineer (CSE) 17.05.2024 compact it 402 (ET: BUET)]*
 
 2. **“রক্তে আঁকা ভোর” কার লেখা?** *[BCC Assistant Programmer 11.11.2023 compact it 548 (ET: N/A)]*
@@ -182,8 +168,6 @@
 ## Focus Writing (42)
 
 ### Essay & Composition Writing (30)
-
-#### Previous Year Questions (30)
 
 1. **তথ্য ও প্রযুক্তির ব্যবহারে সচেতনতা বৃদ্ধি ও করণীয়। (১৫ নম্বর)** *[Combined Bank Assistant Network Engineer 16-10-2026]*
 
@@ -247,8 +231,6 @@
 
 ### General Knowledge (Bangladesh Facts) (8)
 
-#### Previous Year Questions (8)
-
 1. **বাংলাদেশের দীর্ঘতম নদী কোনটি?** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 441]]*
 
 2. **বাংলাদেশের রপ্তানিযোগ্য পণ্যের নাম লেখ।** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 330]]*
@@ -267,8 +249,6 @@
 
 ### Reading Comprehension (Bangla Passage) (2)
 
-#### Previous Year Questions (2)
-
 1. **অনুধাবনমূলক প্রশ্নের উত্তরের ভিত্তিতে নিচের প্রশ্নগুলোর উত্তর দাও:** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 328]]*
 সহনশীলতা একটি মহৎ গুণ। ধৈর্য না থাকলে কোনো উন্নতি সম্ভব নয়। কাজ করতে গিয়ে যদি একবার ব্যর্থ হও তবে ত্যাগ করো না। বারবার চেষ্টা করতে থাকো। একদিন সফলতা আসবেই। জীবনের প্রতিটি ক্ষেত্রে ধৈর্যের প্রয়োজন। উপরের অনুচ্ছেদটি পড়ে নিচের প্রশ্নগুলোর উত্তর দাও: (ক) সহনশীলতা কী? (খ) কাজ করতে গিয়ে একবার ব্যর্থ হলে কী করব? (গ) জীবনের কোন ক্ষেত্রে ধৈর্যের প্রয়োজন? (ঘ) অনুচ্ছেদটির সারাংশ লেখ।
 
@@ -277,16 +257,12 @@
 
 ### Translation (2)
 
-#### Previous Year Questions (2)
-
 1. **Translate ৩টি বাক্য বাংলা থেকে ইংরেজিতে।** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 238]]*
 
 2. **Translation [Bangla to English]** *[compact it 523]*
 মুক্তিযুদ্ধের ফল সরূপ নীতিগত ভিত্তিতে ব্যাংক খাতের প্রতিষ্ঠানসমূহ জাতীয়করণ করা হয় ১৯৭২ সালে। এ সময়ে ব্যাংক খাতের প্রতিষ্ঠান ও বেসরকারি শেয়ার কেটে নিয়ে সাঙ্গভাবে অর্থনীতির রপ্তানির প্রয়োজনে শিক্ষিতদের নিয়ে একটি প্রস্তাবনার উপর ভিত্তি করে বাংলাদেশ অর্থনৈতিক পুনর্গঠনের মধ্য দিয়ে মৌলিক চাহিদাগুলো মেটাতে একটি সরকার গঠন করে। বাস্তবতায়, জাতীয়করণ কার্যক্রমের আগে ও পরে ব্যাংক ও শিল্পখাতের মধ্যে যথার্থভাবে তত্ব না দেয়ার অবস্থান ছিল। এ অবস্থায় সময়ের বড় একটি ফ্যাক্টর সরকারপ্রধান অর্থে মুক্তিযুদ্ধ ছিল।
 
 ## Translation (19)
-
-### Previous Year Questions (19)
 
 1. Translate the following passage into Bangla:
 "The boy found a lost wallet on his way to school. Instead of keeping it, he looked for the owner and returned it. The owner, impressed by his honesty, offered him a reward. The boy politely refused, saying that honesty is its own reward." *[Officer (IT) 31 Jul 2026 bscs 01 (ET: N/A)]*
@@ -340,8 +316,6 @@ Honoring three medical scientists with the Nobel Medicine Prize 2020 for their h
 
 ## পত্র লিখন (7)
 
-### Previous Year Questions (7)
-
 1. **অনুকৃতিশীল নারী সমাজের জীবনে সত্যের গুরুত্ব বর্ণনা করে ছোট বোনকে একটি পত্র লিখুন।** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1463 (ET: N/A)]*
 
 2. **ছোট বোনকে স্বাবলম্বী হওয়ার অনুপ্রেরণা দিয়ে একটি পত্র লিখুন।** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1357 (ET: N/A)]*
@@ -357,8 +331,6 @@ Honoring three medical scientists with the Nobel Medicine Prize 2020 for their h
 7. **একটি দৈনিক পত্রিকায় আপনার বিরুদ্ধে একটু মিথ্যা প্রতিবেদন করা হলে, ওই পত্রিকার সম্পাদকের কাছে এর বিপক্ষে একটি আবেদন করুন।** *[BSEC Assistant Director (MIS) 2021 compact it 938 (ET: IBA)]*
 
 ## সারমর্ম / সারাংশ (6)
-
-### Previous Year Questions (6)
 
 1. **সারমর্ম লিখুন:** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1463 (ET: N/A)]*
 > এই বিধা ধাত্রীর সংসারে
@@ -406,8 +378,6 @@ Honoring three medical scientists with the Nobel Medicine Prize 2020 for their h
 6. **২. সারমর্ম লিখুন: এসেছে নতুন শিশু, তাকে ছেড়ে দিতে হবে স্থান, জীর্ণ পৃথিবীতে ব্যর্থ, মৃত আর ধ্বংস স্তূপ পিঠে চলে যেতে হবে আমাদের, চলে যাবো তবু আজ যতক্ষণ দেহে আছে জ্ঞান। প্রাণপণে পৃথিবীর সরাবো জঞ্জাল, এ বিশ্বকে এ শিশুর বাসযোগ্য করে যাবো আমি নবজাতকের কাছে এ আমার দৃঢ় অঙ্গীকার।** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 compact it 668 (ET: N/A)]*
 
 ## এক কথায় প্রকাশ (One Word Substitution) (5)
-
-### Previous Year Questions (5)
 
 1. **এক কথায় প্রকাশ: ৫ টি?** *[BREB Assistant Programmer (AP) 21.02.2025 compact it 1336 (ET: N/A)]*
 

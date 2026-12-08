@@ -3,19 +3,12 @@
 
 - [Core Programming Languages (7)](#core-programming-languages-7)
   - [Sustainable Development Goals (SDG) (2)](#sustainable-development-goals-sdg-2)
-    - [Previous Year Questions (2)](#previous-year-questions-2)
   - [Programming Exercise (Leap Year) (1)](#programming-exercise-leap-year-1)
-    - [Previous Year Questions (1)](#previous-year-questions-1)
   - [AI Search Algorithms (1)](#ai-search-algorithms-1)
-    - [Previous Year Questions (1)](#previous-year-questions-1-1)
   - [RSA Algorithm & Cryptography (1)](#rsa-algorithm--cryptography-1)
-    - [Previous Year Questions (1)](#previous-year-questions-1-2)
   - [English Grammar Correction (1)](#english-grammar-correction-1)
-    - [Previous Year Questions (1)](#previous-year-questions-1-3)
   - [OS Page Replacement (LRU) (1)](#os-page-replacement-lru-1)
-    - [Previous Year Questions (1)](#previous-year-questions-1-4)
 - [Visual Basic & .NET (6)](#visual-basic--net-6)
-  - [Previous Year Questions (6)](#previous-year-questions-6)
 
 <!-- TOC END -->
 
@@ -24,8 +17,6 @@
 ## Core Programming Languages (7)
 
 ### Sustainable Development Goals (SDG) (2)
-
-#### Previous Year Questions (2)
 
 1. **Number of SDGs (Sustainable Development Goals)?** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 238]]*
 
@@ -128,8 +119,6 @@
 
 ### Programming Exercise (Leap Year) (1)
 
-#### Previous Year Questions (1)
-
 1. **Write a C/JAVA program to determine if a given year is a leap year or not.** *[Dhaka Power Distribution Company (DPDC) Post: Junior Assistant Manager Exam Taker: BUET Date: 27.06.2025 [bitbox it book 81]]*
 
    Answer:
@@ -215,8 +204,6 @@
 
 ### AI Search Algorithms (1)
 
-#### Previous Year Questions (1)
-
 1. **Write down the difference between informed and uninformed search algorithm.** *[Dhaka Power Distribution Company (DPDC) Post: Junior Assistant Manager Exam Taker: BUET Date: 27.06.2025 [bitbox it book 82]]*
 
    Answer:
@@ -259,8 +246,6 @@
    - **Greedy best-first** uses `h(n)` alone and is fast but **not optimal**; **A\*** uses `g(n) + h(n)` and is optimal with an admissible heuristic. That is the pair examiners most often ask to be separated.
 
 ### RSA Algorithm & Cryptography (1)
-
-#### Previous Year Questions (1)
 
 1. **Write the RSA Algorithm used for public key cryptography.** *[ICB Asset Management Company Ltd Assistant Programmer; Date: 01 January 2024 Exam taker: FBS, DU; Marks: Non:50 Tech:50 [bitbox it book 318-319]]*
 
@@ -332,8 +317,6 @@
 
 ### English Grammar Correction (1)
 
-#### Previous Year Questions (1)
-
 1. **Change the following sentences as directed:** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 330]]*
 (a) He is capable to do the work. (Correct the sentence) (b) It is high time he leave the place. (Use the right form of verb) (c) Honesty is the best policy. (Transform the sentence into comparative degree) (d) Man is never content with long life. (e) The player (wear) Jersey No-10 is Messy. (Use the right form of verb) (f) I had been there. (Complete the sentence) (g) John, Tom and his friends were going to the playground. (Correct the sentence) (h) Four years - long time to complete the course. (Fill in the gap) (i) He is not loyal to me. (Correct the sentence) (j) He has said to me, “When will you come?” (Change the narration)
 
@@ -350,8 +333,6 @@ Answer:
     - (j) Indirect narration: He has asked me when I would come (or would go).
 
 ### OS Page Replacement (LRU) (1)
-
-#### Previous Year Questions (1)
 
 1. **Consider the page reference of LRU Page Replacement Algorithm string in 7, 0, 1, 2, 0, 3, 0, 4, 2, 3, 0, 3, 2, 3. Assume number for frame 4. Find number of page faults.** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 397]]*
 
@@ -380,8 +361,6 @@ Answer:
     - Total Hits = 8
 
 ## Visual Basic & .NET (6)
-
-### Previous Year Questions (6)
 
 1. **What is .NET framework? Write down the different component of .NET Framework.** *[Combined 5 Banks Assistant Maintenance Engineer 2019 compact it 1056 (ET: AUST)]*, *[Probashi Kallyan Bank Programmer 2019 compact it 1158 (ET: AUST)]*
 

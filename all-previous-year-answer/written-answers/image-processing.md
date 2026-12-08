@@ -2,23 +2,16 @@
 **Table of Contents** — 5 subtopics · 7 questions
 
 - [Computer Graphics (Vector & Raster) (3)](#computer-graphics-vector--raster-3)
-  - [Previous Year Questions (3)](#previous-year-questions-3)
 - [Color Models (1)](#color-models-1)
-  - [Previous Year Questions (1)](#previous-year-questions-1)
 - [Frequency Domain Filtering (1)](#frequency-domain-filtering-1)
-  - [Previous Year Questions (1)](#previous-year-questions-1-1)
 - [Edge Detection (1)](#edge-detection-1)
-  - [Previous Year Questions (1)](#previous-year-questions-1-2)
 - [Morphological Operations (1)](#morphological-operations-1)
-  - [Previous Year Questions (1)](#previous-year-questions-1-3)
 
 <!-- TOC END -->
 
 ---
 
 ## Computer Graphics (Vector & Raster) (3)
-
-### Previous Year Questions (3)
 
 1. **(ক) Vector এবং Raster graphics- এর সংজ্ঞাসহ পার্থক্য লিখুন।** *[প্রাসঙ্গিক টেকনিক্যাল, বিষয় কোড: ১০৫, মান: ৮০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
 
@@ -142,8 +135,6 @@ Answer: (Answered in English, as required for IT topics.) A `raster image` is an
 
 ## Color Models (1)
 
-### Previous Year Questions (1)
-
 1. **(ক) বিভিন্ন Color model-এর নাম লিখুন। CMY color model-এর ব্যবহার কী?** *[প্রাসঙ্গিক টেকনিক্যাল, বিষয় কোড: ১০৫, মান: ৮০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
 
 Answer: (Answered in English, as required for IT topics.) A `colour model` is a mathematical way of describing a colour as a set of numbers, so a computer can store, transmit and reproduce it.
@@ -169,8 +160,6 @@ Answer: (Answered in English, as required for IT topics.) A `colour model` is a 
    - Consequence: a design bright on an RGB monitor looks duller printed, because the CMYK `gamut` is smaller than RGB's — so designers work in CMYK for print.
 
 ## Frequency Domain Filtering (1)
-
-### Previous Year Questions (1)
 
 1. **How does Butterworth High pass Filter works?** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 compact it 674 (ET: N/A)]*
 
@@ -250,8 +239,6 @@ Answer: A `high-pass filter` in the frequency domain keeps the `high frequencies
 
 ## Edge Detection (1)
 
-### Previous Year Questions (1)
-
 1. **What are the basic objectives of canny edge detection method?** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 compact it 674 (ET: N/A)]*
 
 Answer: The `Canny edge detector` (John F. Canny, 1986) was designed around three mathematical objectives, which the algorithm's steps exist to satisfy.
@@ -303,8 +290,6 @@ Answer: The `Canny edge detector` (John F. Canny, 1986) was designed around thre
    - Trade-off: a large `sigma` removes more noise but blurs/displaces edges; a small sigma keeps detail but lets noise through.
 
 ## Morphological Operations (1)
-
-### Previous Year Questions (1)
 
 1. **Define: (i) Erosion and Dilation; (ii) Opening and Closing.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 compact it 674 (ET: N/A)]*
 

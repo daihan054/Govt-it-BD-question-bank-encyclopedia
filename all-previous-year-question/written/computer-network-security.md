@@ -3,51 +3,29 @@
 
 - [Social Engineering & Cyber Attacks (35)](#social-engineering--cyber-attacks-35)
   - [Network & Infrastructure Attacks (MITM, Spoofing, DoS/DDoS, MAC/DNS/DHCP attacks) (21)](#network--infrastructure-attacks-mitm-spoofing-dosddos-macdnsdhcp-attacks-21)
-    - [Previous Year Questions (21)](#previous-year-questions-21)
   - [Cyber Attack Overview & Classification (10)](#cyber-attack-overview--classification-10)
-    - [Previous Year Questions (10)](#previous-year-questions-10)
   - [Social Engineering Attacks (Phishing & Pharming) (4)](#social-engineering-attacks-phishing--pharming-4)
-    - [Previous Year Questions (4)](#previous-year-questions-4)
 - [Cryptography (31)](#cryptography-31)
-  - [Previous Year Questions (31)](#previous-year-questions-31)
 - [Firewalls & Network Defense (22)](#firewalls--network-defense-22)
-  - [Previous Year Questions (22)](#previous-year-questions-22)
 - [Malware & Security Threats (21)](#malware--security-threats-21)
-  - [Previous Year Questions (21)](#previous-year-questions-21-1)
 - [Web Security Vulnerabilities (21)](#web-security-vulnerabilities-21)
-  - [Previous Year Questions (21)](#previous-year-questions-21-2)
 - [Authentication & Access Control (17)](#authentication--access-control-17)
   - [Two-Factor / Multi-Factor Authentication (8)](#two-factor--multi-factor-authentication-8)
-    - [Previous Year Questions (8)](#previous-year-questions-8)
   - [Digital Signatures & Certificates (7)](#digital-signatures--certificates-7)
-    - [Previous Year Questions (7)](#previous-year-questions-7)
   - [Other (LDAP, Password Protection) (2)](#other-ldap-password-protection-2)
-    - [Previous Year Questions (2)](#previous-year-questions-2)
 - [Cryptography & Network Security (14)](#cryptography--network-security-14)
   - [GK / English Essay Questions (Off-topic) (6)](#gk--english-essay-questions-off-topic-6)
-    - [Previous Year Questions (6)](#previous-year-questions-6)
   - [Cryptography & Network Security Core (5)](#cryptography--network-security-core-5)
-    - [Previous Year Questions (5)](#previous-year-questions-5)
   - [Operating System Questions (Misplaced) (2)](#operating-system-questions-misplaced-2)
-    - [Previous Year Questions (2)](#previous-year-questions-2-1)
   - [Software Release Security Practices (1)](#software-release-security-practices-1)
-    - [Previous Year Questions (1)](#previous-year-questions-1)
 - [Security Protocols (SSL/TLS, HTTPS) (12)](#security-protocols-ssltls-https-12)
-  - [Previous Year Questions (12)](#previous-year-questions-12)
 - [Cyber Crime & Security (10)](#cyber-crime--security-10)
-  - [Previous Year Questions (10)](#previous-year-questions-10-1)
 - [Security Principles (CIA Triad) (9)](#security-principles-cia-triad-9)
-  - [Previous Year Questions (9)](#previous-year-questions-9)
 - [VPN & Tunneling Protocols (IPsec, SSL VPN) (7)](#vpn--tunneling-protocols-ipsec-ssl-vpn-7)
-  - [Previous Year Questions (7)](#previous-year-questions-7-1)
 - [Critical Information Infrastructure (CII) & Cyber Governance (3)](#critical-information-infrastructure-cii--cyber-governance-3)
-  - [Previous Year Questions (3)](#previous-year-questions-3)
 - [Cryptography & Network Security Scenarios (3)](#cryptography--network-security-scenarios-3)
-  - [Previous Year Questions (3)](#previous-year-questions-3-1)
 - [Email & Messaging Security (Spam, Phishing) (3)](#email--messaging-security-spam-phishing-3)
-  - [Previous Year Questions (3)](#previous-year-questions-3-2)
 - [Buffer Overflow & Software Vulnerabilities (1)](#buffer-overflow--software-vulnerabilities-1)
-  - [Previous Year Questions (1)](#previous-year-questions-1-1)
 
 <!-- TOC END -->
 
@@ -56,8 +34,6 @@
 ## Social Engineering & Cyber Attacks (35)
 
 ### Network & Infrastructure Attacks (MITM, Spoofing, DoS/DDoS, MAC/DNS/DHCP attacks) (21)
-
-#### Previous Year Questions (21)
 
 1. **Man-in-the-Middle (MitM) Attack: How does a MitM attack occur in banking transactions, and what specific steps should be taken to prevent and mitigate it?** *[Combined Bank Assistant Network Engineer 16-10-2026]*
 
@@ -103,8 +79,6 @@
 
 ### Cyber Attack Overview & Classification (10)
 
-#### Previous Year Questions (10)
-
 1. **Why is a Zero-Day Attack dangerous for ICB? Mention two reasons.** *[ICB Securities Trading Company Limited Assistant Programmer 27.06.2026 debug it (ET: N/A)]*
 
 2. **Let you procure a microfinance application and host it in your office's data centre. What kind of cyber-security threats should you be aware of and what steps would you take to mitigate the threats?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 332 (ET: BIBM)]*
@@ -127,8 +101,6 @@
 
 ### Social Engineering Attacks (Phishing & Pharming) (4)
 
-#### Previous Year Questions (4)
-
 1. What is a phishing attack? Explain its types and discuss methods to prevent it. *[Combined Bank Officer (IT) 09.05.2026 debug it (ET: N/A)]*
 
 2. **Briefly explain phishing attack and denial-of-service (DoS) attack.** *[BPSC (Ministry of Food) Network/Website Manager (CSE) 21.05.2025 compact it 1341 (ET: N/A)]*
@@ -138,8 +110,6 @@
 4. **Phishing attack এর মাধ্যমে কীভাবে attack করা হয়। উহার কারণে কি ক্ষতি হতে পারে?** *[NESCO Junior Assistant Manager (ICT) 2021 compact it 913 (ET: BUET)]*
 
 ## Cryptography (31)
-
-### Previous Year Questions (31)
 
 1. **Write the differences among encryption, hashing, and digital signatures. Mention their uses in cybersecurity.** *[NPCBL Sub Assistant Engineer: Cyber Security Analyst Date: 11 July 2026 (ET: N/A)]*
 
@@ -205,8 +175,6 @@
 
 ## Firewalls & Network Defense (22)
 
-### Previous Year Questions (22)
-
 1. **Define Firewall. Explain its major functions and differentiate between Proxy Firewall and Next-Generation Firewall (NGFW).** *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
 
 2. **Differentiate between a Firewall, an Intrusion Detection System (IDS), and an Intrusion Prevention System (IPS).** *[Combined Bank Assistant Network Engineer 16-10-2026]*
@@ -260,8 +228,6 @@
 
 ## Malware & Security Threats (21)
 
-### Previous Year Questions (21)
-
 1. **Ransomware Incident Response: If a bank's branches experience a ransomware attack, outline the step-by-step actions an IT personnel / cybersecurity administrator should take.** *[Combined Bank Assistant Network Engineer 16-10-2026]*
 
 2. Differentiate between a Computer Virus and a Computer Worm based on how they spread and replicate across host networks. *[Officer (IT) 31 Jul 2026 bscs 02 (ET: N/A)]*
@@ -305,8 +271,6 @@
 21. **c) What is a computer virus? Name of the two software that are used to prevent the virus.** *[Ministry of Finance Programmer 2013 compact it 1272 (ET: N/A)]*
 
 ## Web Security Vulnerabilities (21)
-
-### Previous Year Questions (21)
 
 1. **A login page constructs SQL queries by directly concatenating user-supplied usernames and passwords into SQL statements. Identify and explain the potential security vulnerability, demonstrate with an example how it can be exploited to bypass authentication, and recommend measures to prevent the vulnerability and store passwords securely.** *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
 
@@ -354,8 +318,6 @@
 
 ### Two-Factor / Multi-Factor Authentication (8)
 
-#### Previous Year Questions (8)
-
 1. **টু-ফ্যাক্টর অথেনটিকেশন এবং ডিজিটাল সিগনেচার দিয়ে ডেটার সুরক্ষা কীভাবে করা হয়?** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1464 (ET: N/A)]*
 
 2. Multi-Factor Authentication (MFA) is mandatory in modern banking infrastructure. (a) Define the concept of MFA and explicitly list the three globally recognized categories of authentication factors. *[Combined Bank Officer (IT) 09.05.2026 debug it (ET: N/A)]*
@@ -374,8 +336,6 @@
 
 ### Digital Signatures & Certificates (7)
 
-#### Previous Year Questions (7)
-
 1. **What is Public Key Infrastructure (PKI)? Explain Digital Signature and Digital Certificate, and describe the working process of a Certificate Authority (CA).** *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
 
 2. **ডিজিটাল সিগনেচার (Digital Signature) কী? এর কার্যকারিতা ব্যাখ্যা করুন।** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1464 (ET: N/A)]*
@@ -392,8 +352,6 @@
 
 ### Other (LDAP, Password Protection) (2)
 
-#### Previous Year Questions (2)
-
 1. **Write down the full form of LDAP?** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1451 (ET: N/A)]*
 
 2. **১৮. পাসওয়ার্ড সুরক্ষা জন্য যে পদ্ধতি ব্যবহার করা হয় তার নাম কী?** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 compact it 942 (ET: N/A)]*
@@ -401,8 +359,6 @@
 ## Cryptography & Network Security (14)
 
 ### GK / English Essay Questions (Off-topic) (6)
-
-#### Previous Year Questions (6)
 
 1. **Write a paragraph on "Tourism Development in Bangladesh". (07)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 316]]*
 
@@ -418,8 +374,6 @@
 
 ### Cryptography & Network Security Core (5)
 
-#### Previous Year Questions (5)
-
 1. **What is IPSec? Describe components of IPSec. (05)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 313]]*
 
 2. **(a) What is 2-factor authentication? Describe it with an example.** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 65]]*
@@ -432,21 +386,15 @@
 
 ### Operating System Questions (Misplaced) (2)
 
-#### Previous Year Questions (2)
-
 1. **What is Operating System? Describe functions of Operating System and its services. (05)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 315]]*
 
 2. **List and briefly describe five principal functions of an operating system.** *[Bangladesh Planning Commission Assistant Programmer; Date: 03 February 2024 Exam taker: BPSC; Sort Question and Broad Question:20+60 [bitbox it book 325]]*
 
 ### Software Release Security Practices (1)
 
-#### Previous Year Questions (1)
-
 1. **As a programmer when you release a software What security should you check before release your software.** *[National Skills Development Authority – NSDA Post: Programmer; Date: 10 March, 2024 Exam Taker: NSDA; Total:90 GK:60, T:30 [bitbox it book 376-377]]*
 
 ## Security Protocols (SSL/TLS, HTTPS) (12)
-
-### Previous Year Questions (12)
 
 1. **Which client is used to security cannot to a remote server?** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1452 (ET: N/A)]*
 
@@ -481,8 +429,6 @@
 
 ## Cyber Crime & Security (10)
 
-### Previous Year Questions (10)
-
 1. **সাইবার অপরাধের প্রকারভেদ পরিবেশের স্থায়িত্ব বর্ণনা করুন।** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1464 (ET: N/A)]*
 
 2. **Why is cyber security important? What are the common types of cyber threats? Explain cyber security measures.** *[Senior Officer IT (Job ID: 10225) Date: 22-05-2026 (ET: N/A)]*
@@ -505,8 +451,6 @@
 
 ## Security Principles (CIA Triad) (9)
 
-### Previous Year Questions (9)
-
 1. **Person A gives Person B access to an account. Person B discovers a weakness and subsequently sends an unauthorized or malicious request that appears to originate from Person A. Answer the following:** *[BPDB Assistant Engineer (CSE) 09.10.2026 (ET: N/A)]*
 (i) Which property of the CIA triad is violated when an unauthorized person modifies data? (ii) What is the attack called when someone pretends to be another user? (iii) What security mechanism should be used to verify the identity of the person making a request? (iv) What security problem arises when multiple people share the same user account? (v) What measures should an organization implement to prevent this problem and maintain accountability?
 
@@ -528,8 +472,6 @@
 
 ## VPN & Tunneling Protocols (IPsec, SSL VPN) (7)
 
-### Previous Year Questions (7)
-
 1. **Define Virtual Private Network (VPN). Explain how VPN works and distinguish between Site-to-Site VPN and Remote Access VPN with suitable examples in a banking network.** *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
 
 2. **In which layer IPsec works?** *[BCC Assistant Programmer 11.11.2023 compact it 547 (ET: N/A)]*
@@ -546,8 +488,6 @@
 
 ## Critical Information Infrastructure (CII) & Cyber Governance (3)
 
-### Previous Year Questions (3)
-
 1. What is CII? How many CII organizations? Name 10 CII organization name. *[BEPRC Assistant Programmer 08.08.2026 (ET: N/A)]*
 
 2. **CTC কী? কী কাজে ব্যবহার হয়?** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1464 (ET: N/A)]*
@@ -555,8 +495,6 @@
 3. **(c) Briefly write about the cybersecurity laws of Bangladesh.** *[NPCBL Sub Assistant Engineer: Cyber Security Analyst Date: 11 July 2026 (ET: N/A)]*
 
 ## Cryptography & Network Security Scenarios (3)
-
-### Previous Year Questions (3)
 
 1. Cryptography and Network Security Scenario: [BSCCPL AME 21-08-2026 (BUET)] Cox's Bazar wants to send confidential information to Kuakata through an insecure network. Cox's Bazar first generates a hash value using a Hash Function (H). The message, hash value, and routing data are combined and encrypted using Kuakata's Public Key (Ku). The encrypted ciphertext is transmitted through the network. During transmission, an attacker positioned between Cox's Bazar and Kuakata intercepts the encrypted data. The attacker captures the ciphertext and deliberately blocks it so that Kuakata never receives the message. However, the attacker is unable to read or decrypt the original message because Kuakata's Private Key (\text{Ku}^{-1}) is not available to the attacker. Kuakata is expected to decrypt the received ciphertext using its Private Key (\text{Ku}^{-1}) and verify the integrity of the message using the hash value whenever the message is successfully delivered. Questions: (a) Is there any digital signature? (b) Identify attack. (c) How to identify origin of the? (d) How to manage the attack. (e) Does the described communication provide a Digital Signature? Give reasons. If not, explain how Cox's Bazar can add a Digital Signature using Cox's Bazar's Private Key (\text{Kc}^{-1}) and verification using Cox's Bazar's Public Key (\text{Kc}). (f) Which security services are provided by the system among Confidentiality, Integrity, Authentication, Non-repudiation, and Availability? (g) Suggest suitable techniques or mechanisms to protect the communication against the attack identified in question (b). (h) Draw a complete communication diagram showing \text{Message} \to \text{Hash} \to \text{Routing Data} \to \text{Encryption with Ku} \to \text{Attacker} \to \text{Kuakata} \to \text{Decryption with } \text{Ku}^{-1}, and indicate the keys used in each stage.
 
@@ -566,8 +504,6 @@
 
 ## Email & Messaging Security (Spam, Phishing) (3)
 
-### Previous Year Questions (3)
-
 1. **Unsoliciated email is called?** *[BARI Assistant Maintenance Engineer 10.05.2024 compact it 1462 (ET: N/A)]*
 
 2. **If you downloaded the email, you will be able to face the problem. Which attack do you face?** *[BCC Assistant Programmer 11.11.2023 compact it 546 (ET: N/A)]*
@@ -575,7 +511,5 @@
 3. **e) What is email? What precautions can be taken to prevent unnecessary and unwanted e-mails?** *[Ministry of Finance Programmer 2013 compact it 1272 (ET: N/A)]*
 
 ## Buffer Overflow & Software Vulnerabilities (1)
-
-### Previous Year Questions (1)
 
 1. **Explain buffer overflow attack with an example.** *[BTCL Assistant Manager (Technical) 2023 compact it 592 (ET: BUET)]*

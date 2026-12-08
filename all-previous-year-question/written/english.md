@@ -2,29 +2,19 @@
 **Table of Contents** — 8 subtopics · 119 questions
 
 - [Focus Writing (41)](#focus-writing-41)
-  - [Previous Year Questions (41)](#previous-year-questions-41)
 - [English Grammar (30)](#english-grammar-30)
-  - [Previous Year Questions (30)](#previous-year-questions-30)
 - [Translation (20)](#translation-20)
-  - [Previous Year Questions (20)](#previous-year-questions-20)
 - [Idioms & Phrases (9)](#idioms--phrases-9)
-  - [Previous Year Questions (9)](#previous-year-questions-9)
 - [English Vocabulary & Antonyms (7)](#english-vocabulary--antonyms-7)
-  - [Previous Year Questions (7)](#previous-year-questions-7)
 - [Letter & Application Writing (6)](#letter--application-writing-6)
-  - [Previous Year Questions (6)](#previous-year-questions-6)
 - [Reading Comprehension (5)](#reading-comprehension-5)
-  - [Previous Year Questions (5)](#previous-year-questions-5)
 - [English Literature & Authors (1)](#english-literature--authors-1)
-  - [Previous Year Questions (1)](#previous-year-questions-1)
 
 <!-- TOC END -->
 
 ---
 
 ## Focus Writing (41)
-
-### Previous Year Questions (41)
 
 1. **Write an essay on: Impacts of Cashless Society** *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
 
@@ -111,8 +101,6 @@
 41. **Focus Writing: Impact of ICT in Banking.** *[Combined Bank (HBFC and BKB) Assistant Programmer 2018 compact it 1165 (ET: N/A)]*
 
 ## English Grammar (30)
-
-### Previous Year Questions (30)
 
 1. **Write only the correct answers:** *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
    a) Choose the correct option: By the time we arrived, the film _________ (started / had started / has started)
@@ -218,8 +206,6 @@ ii. The data were collected and it were analyzed carefully.
 
 ## Translation (20)
 
-### Previous Year Questions (20)
-
 1. Translate the following passage into English:
 "এক কুখ্যাত চোর একটি আঙুর ক্ষেতের পাশ দিয়ে যাচ্ছিল। উঁচুতে ঝুলানো আঙুর দেখে সে তা খাওয়ার চেষ্টা করল, কিন্তু বারবার চেষ্টা করেও ব্যর্থ হলো। অবশেষে সে হতাশ হয়ে চলে গেল। যাওয়ার সময় বলল, আঙুরগুলো আসলেও টক।" *[Officer (IT) 31 Jul 2026 bscs 01 (ET: N/A)]*
 
@@ -269,8 +255,6 @@ ii. The data were collected and it were analyzed carefully.
 
 ## Idioms & Phrases (9)
 
-### Previous Year Questions (9)
-
 1. **What is the meaning of “see eye to eye”?** *[BCC Assistant Programmer 11.11.2023 compact it 548 (ET: N/A)]*
 
 2. **Make sentences with the following: (a) Play fast and loose. (b) A piece of cake. (c) Beat around the bush. (d) Back against the wall. (e) Eat like a horse.** *[Software Assistant Programmer 13.10.2022 compact it 712 (ET: N/A)]*
@@ -291,8 +275,6 @@ ii. The data were collected and it were analyzed carefully.
 
 ## English Vocabulary & Antonyms (7)
 
-### Previous Year Questions (7)
-
 1. **What is the Opposite word of Transparent?** *[PGCB Assistant Engineer (CSE) 17.05.2024 compact it 402 (ET: BUET)]*
 
 2. **Antonym of “fantasy”:** *[BCC Assistant Programmer 11.11.2023 compact it 547 (ET: N/A)]*
@@ -309,8 +291,6 @@ ii. The data were collected and it were analyzed carefully.
 
 ## Letter & Application Writing (6)
 
-### Previous Year Questions (6)
-
 1. **Write a letter to the editor of a Newspaper drawing public attention against the ‘Wide spread of corruption’ in every sphere of life.** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1463 (ET: N/A)], [ENGLISH, Subject Code: 102, Marks: 40 - Passport Office Assistant Programmer 2024 (ET: N/A)]*
 
 2. **Imagine that you have purchased a laptop from a local showroom a week back. The warranty period is on and the laptop is not functioning well. Write a letter of complaint to the manager of the showroom about it. Your letter should contain information about the problem and what you want.** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1357 (ET: N/A)]*
@@ -324,8 +304,6 @@ ii. The data were collected and it were analyzed carefully.
 6. **(a) Write a letter to your friend condoling the death of his/her mother. Or, (b) Write an application to the Upazila Nirbahi Officer for taking steps to repair damaged road in your locality.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 compact it 668 (ET: N/A)]*
 
 ## Reading Comprehension (5)
-
-### Previous Year Questions (5)
 
 1. **Read the passage and answer the questions that follow:** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1463 (ET: N/A)], [ENGLISH, Subject Code: 102, Marks: 40 - Passport Office Assistant Programmer 2024 (ET: N/A)]*
 Various kinds of nuclear weapons have been produced in the past few years by many countries. There is a new and terrible development in the history of man. Very few events can be more frightful than nuclear war. In a nuclear war, most of the world’s population will be exterminated. The few living creatures that survive will be exposed to radiation or to electrical rays harmful to life. It has been said by scientists that many new diseases will be caused by radiation. There will also be an acute shortage of food. Most of the areas on which nuclear bombs have been dropped have been ruined. Therefore, the survivors of a nuclear war will be sick, hungry and homeless. It might be better, perhaps, to be killed in a nuclear war than to survive it. It would be better still for men to learn to live in peace with one another. If this can be achieved, there will be no nuclear wars.
@@ -359,7 +337,5 @@ Various kinds of nuclear weapons have been produced in the past few years by man
 5. **Read the following passage and then answer the questions given below: War is the worst of all evils of human civilisation. It is an ancient institution which has existed for at least six thousand years. It was always wicked and usually foolish, but in the past, human race managed to live with it. Modern ingenuity has changed this drastically. Either man will abolish war or war will abolish man. In the present, it is nuclear weapons that cause the gravest danger, but bacteriological or chemical weapons may, before long, offer an even greater threat. If we succeed at any cost in abolishing nuclear weapons, our work will not be done completely. It will never be completed until we have succeeded in abolishing war for ever. To do this, we need to persuade mankind to look upon international disputes in a new intellectual and mutual way, not as contest of force or power, in which the victory goes to the side which is the most skillful in massacre, but by arbitration in accordance with agreed principles of law. It is not easy to change age-old mental habits, but this is what must be attempted. It is the destructive war that must be checked for the existence of life on earth. Questions: a) Why should we avoid war? b) Why is war more dangerous at present? c) What should we do to abolish war forever? d) How should all international problems be solved? e) Why should we check the destructive war at any cost?** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 compact it 668 (ET: N/A)]*
 
 ## English Literature & Authors (1)
-
-### Previous Year Questions (1)
 
 1. **Who is the writer of “Gulliver's Travels”?** *[BWMRI Assistant Maintenance Engineer 2022 compact it 736 (ET: N/A)]*

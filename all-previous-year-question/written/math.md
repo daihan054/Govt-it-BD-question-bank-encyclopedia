@@ -3,60 +3,35 @@
 
 - [Arithmetic & Algebra Problems (20)](#arithmetic--algebra-problems-20)
   - [Word Problems (Linear Equations, Ages, Population, Loans) (9)](#word-problems-linear-equations-ages-population-loans-9)
-    - [Previous Year Questions (9)](#previous-year-questions-9)
   - [Algebraic Identities (x + 1/x family) (5)](#algebraic-identities-x--1x-family-5)
-    - [Previous Year Questions (5)](#previous-year-questions-5)
   - [Surds & Logarithms (3)](#surds--logarithms-3)
-    - [Previous Year Questions (3)](#previous-year-questions-3)
   - [Number Series & Sequences (2)](#number-series--sequences-2)
-    - [Previous Year Questions (2)](#previous-year-questions-2)
   - [Magic Square (1)](#magic-square-1)
-    - [Previous Year Questions (1)](#previous-year-questions-1)
 - [Set Theory & Discrete Math (14)](#set-theory--discrete-math-14)
   - [Set Theory (8)](#set-theory-8)
-    - [Previous Year Questions (8)](#previous-year-questions-8)
   - [Propositional & Predicate Logic (6)](#propositional--predicate-logic-6)
-    - [Previous Year Questions (6)](#previous-year-questions-6)
 - [Percentage, Profit & Loss, Simple & Compound Interest (12)](#percentage-profit--loss-simple--compound-interest-12)
-  - [Previous Year Questions (12)](#previous-year-questions-12)
 - [Basic Arithmetic & Average (11)](#basic-arithmetic--average-11)
   - [Number Theory (GCD, LCM, Primes, Divisibility) (6)](#number-theory-gcd-lcm-primes-divisibility-6)
-    - [Previous Year Questions (6)](#previous-year-questions-6-1)
   - [Averages (4)](#averages-4)
-    - [Previous Year Questions (4)](#previous-year-questions-4)
   - [Number Series (1)](#number-series-1)
-    - [Previous Year Questions (1)](#previous-year-questions-1-1)
 - [Geometry & Coordinate Geometry (10)](#geometry--coordinate-geometry-10)
-  - [Previous Year Questions (10)](#previous-year-questions-10)
 - [Permutations & Combinations (6)](#permutations--combinations-6)
-  - [Previous Year Questions (6)](#previous-year-questions-6-2)
 - [Probability & Statistics (6)](#probability--statistics-6)
   - [Probability (5)](#probability-5)
-    - [Previous Year Questions (5)](#previous-year-questions-5-1)
   - [Statistics (Mean, Median, Mode) (1)](#statistics-mean-median-mode-1)
-    - [Previous Year Questions (1)](#previous-year-questions-1-2)
 - [Ratio, Proportion & Mixtures (6)](#ratio-proportion--mixtures-6)
   - [Ratio, Proportion & Mixtures (4)](#ratio-proportion--mixtures-4)
-    - [Previous Year Questions (4)](#previous-year-questions-4-1)
   - [Time & Work (2)](#time--work-2)
-    - [Previous Year Questions (2)](#previous-year-questions-2-1)
 - [Propositional Logic & Logical Equivalence (5)](#propositional-logic--logical-equivalence-5)
-  - [Previous Year Questions (5)](#previous-year-questions-5-2)
 - [Speed, Time, Distance & Boats (5)](#speed-time-distance--boats-5)
-  - [Previous Year Questions (5)](#previous-year-questions-5-3)
 - [Discrete Mathematics & Recurrence Relations (3)](#discrete-mathematics--recurrence-relations-3)
   - [Mathematical Induction (2)](#mathematical-induction-2)
-    - [Previous Year Questions (2)](#previous-year-questions-2-2)
   - [Recurrence Relations (1)](#recurrence-relations-1)
-    - [Previous Year Questions (1)](#previous-year-questions-1-3)
 - [Analytical Ability & Logical Reasoning (3)](#analytical-ability--logical-reasoning-3)
-  - [Previous Year Questions (3)](#previous-year-questions-3-1)
 - [Calculus & Integration (2)](#calculus--integration-2)
-  - [Previous Year Questions (2)](#previous-year-questions-2-3)
 - [Comprehensive Math Problems (2)](#comprehensive-math-problems-2)
-  - [Previous Year Questions (2)](#previous-year-questions-2-4)
 - [Numerical Methods & Root Finding (2)](#numerical-methods--root-finding-2)
-  - [Previous Year Questions (2)](#previous-year-questions-2-5)
 
 <!-- TOC END -->
 
@@ -65,8 +40,6 @@
 ## Arithmetic & Algebra Problems (20)
 
 ### Word Problems (Linear Equations, Ages, Population, Loans) (9)
-
-#### Previous Year Questions (9)
 
 1. **The product of two consecutive positive odd numbers is 143. Find the numbers.** *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
 
@@ -88,8 +61,6 @@
 
 ### Algebraic Identities (x + 1/x family) (5)
 
-#### Previous Year Questions (5)
-
 1. **If $a + b + c = 6$ and $a^2 + b^2 + c^2 = 14$, find the value of $(a - b)^2 + (b - c)^2 + (c - a)^2$.** *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
 
 2. **If x is an Integer and x + \frac{1}{x} = \frac{17}{4}, then value of x - \frac{1}{x} = ?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 439 (ET: BIBM)]*
@@ -102,8 +73,6 @@
 
 ### Surds & Logarithms (3)
 
-#### Previous Year Questions (3)
-
 1. **\frac{4(\sqrt{6}+\sqrt{2})}{\sqrt{6}-\sqrt{2}} - \frac{2+\sqrt{3}}{2-\sqrt{3}} = ?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 447 (ET: BIBM)]*
 
 2. **\log_3 \frac{1}{81} এর মান কত?** *[BWMRI Assistant Maintenance Engineer 2022 compact it 736 (ET: N/A)]*
@@ -112,23 +81,17 @@
 
 ### Number Series & Sequences (2)
 
-#### Previous Year Questions (2)
-
 1. **প্রথম ক সংখ্যক বিজোড় স্বাভাবিক সংখ্যার সমষ্টি কত?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1368 (ET: BUET)]*
 
 2. **9+7+5+.......ধারাটির যোগফল -১৪৪ হলে, n = কত?** *[BARC Data Entry Officer 10.09.2022 compact it 703 (ET: N/A)]*
 
 ### Magic Square (1)
 
-#### Previous Year Questions (1)
-
 1. **তিন ক্রমের ম্যাজিক সংখ্যা কোনটি?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1368 (ET: BUET)]*
 
 ## Set Theory & Discrete Math (14)
 
 ### Set Theory (8)
-
-#### Previous Year Questions (8)
 
 1. **A class consists of 120 students, of whom 70 take Physics, 55 take Mathematics, and 15 take neither subject. Find the number of students taking both subjects and the probability that a randomly selected student takes exactly one subject.** *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
 
@@ -148,8 +111,6 @@
 
 ### Propositional & Predicate Logic (6)
 
-#### Previous Year Questions (6)
-
 1. **(ক) p \land (\neg p \lor q) - logical expression টির জন্য Truth table প্রস্তুত করুন। যেখানে p, q- Boolean variable.** *[BPSC Sub-Assistant Maintenance Engineer 13.10.2022 compact it 706 (ET: N/A)]*
 
 2. **Express the following statement as a logical expression, “If someone is female and is a parent, then this person is someone's mother”.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 compact it 664 (ET: N/A)]*
@@ -163,8 +124,6 @@
 6. **Propositional Logic and Predicate Logic উদাহরণসহ বুঝিয়ে লিখুন?** *[BPSC Assistant Maintenance Engineer (CSE) 2020 compact it 1020 (ET: N/A)]*
 
 ## Percentage, Profit & Loss, Simple & Compound Interest (12)
-
-### Previous Year Questions (12)
 
 1. **Math: Interest realated** *[Combined Bank Assistant Programmer 09.02.2024 compact it 299 (ET: BIBM)]*
 
@@ -194,8 +153,6 @@
 
 ### Number Theory (GCD, LCM, Primes, Divisibility) (6)
 
-#### Previous Year Questions (6)
-
 1. **What is the largest two-digit natural number (a part of the number system, which includes all positive integers from 1 to infinity)?** *[BCC Assistant Programmer 11.11.2023 compact it 547 (ET: N/A)]*
 
 2. **দুইটি সংখ্যার গ.সা.গু. ১১ এবং ল.সা.গু. ৭৭০০। একটি সংখ্যা ২৭৫ হলে অপর সংখ্যাটি কত?** *[Ministry of Land Assistant Maintenance Engineer 2023 compact it 597 (ET: N/A)]*
@@ -210,8 +167,6 @@
 
 ### Averages (4)
 
-#### Previous Year Questions (4)
-
 1. **What is the Average of 1 to 49 numbers?** *[BARI Assistant Maintenance Engineer 10.05.2024 compact it 1462 (ET: N/A)]*
 
 2. **If the average of seven consecutive even numbers is 62, then the one-fourth of twice of total of first and sixth number is?** *[BCC Assistant Programmer 11.11.2023 compact it 548 (ET: N/A)]*
@@ -222,13 +177,9 @@
 
 ### Number Series (1)
 
-#### Previous Year Questions (1)
-
 1. **৯৯ + ৯৮ + ৯৭ + ------+৪০ = কত?** *[BWMRI Assistant Maintenance Engineer 2022 compact it 736 (ET: N/A)]*
 
 ## Geometry & Coordinate Geometry (10)
-
-### Previous Year Questions (10)
 
 1. **একটি বৃত্তের সমীকরণ দেয়া ছিল এবং একটি বিন্দুতে স্পর্শক এর সমীকরণ চাওয়া হয়েছিল** *[PGCB Assistant Engineer (CSE) 17.05.2024 compact it 402 (ET: BUET)]*
 
@@ -252,8 +203,6 @@
 
 ## Permutations & Combinations (6)
 
-### Previous Year Questions (6)
-
 1. **CARBON word permutations that vowel must occupy odd positions?** *[BCIC Assistant Programmer 14.02.2025 compact it 1329 (ET: BUET)]*
 
 2. **PROBLEMS শব্দটির P ও S কে প্রথমে এবং শেষে যথাক্রমে রেখে কতগুলো শব্দ গঠন করা যায়?** *[PGCB Assistant Engineer (CSE) 17.05.2024 compact it 402 (ET: BUET)]*
@@ -270,8 +219,6 @@
 
 ### Probability (5)
 
-#### Previous Year Questions (5)
-
 1. **In a survey of 500 people, 180 are smokers, 90 have lung cancer, and 54 are both smokers and diagnosed with lung cancer. Determine the probability that a randomly selected smoker has lung cancer. Determine the probability, P(Lung Cancer | Smoker).** *[BUET Msc 03.10.2026 compact it 1465 (ET: BUET)]*
 
 2. **Server X handles 60% of the traffic and has a 2% failure rate. Server Y handles 40% of the traffic and has a 5% failure rate.** *[ICB Securities Trading Company Limited Assistant Programmer 27.06.2026 debug it (ET: N/A)]*
@@ -285,15 +232,11 @@ a. Find the probability of total failure. b. Find the probability that a failed 
 
 ### Statistics (Mean, Median, Mode) (1)
 
-#### Previous Year Questions (1)
-
 1. **(b) Find out the mean, median, mode from the following sequence: 24, 24, 23, 25, 28, 30, 22, 12.** *[Bangladesh Submarine Cables PLC (BSCPLC) Assistant Manager (Engineering) 13.12.2024 compact it 433 (ET: BUET)]*
 
 ## Ratio, Proportion & Mixtures (6)
 
 ### Ratio, Proportion & Mixtures (4)
-
-#### Previous Year Questions (4)
 
 1. **The amount of money held by A, B, and C satisfy A:B = 3:4 and B:C = 5:6. If A gives Tk 5,000 to B, the ratio of their amount becomes 1:2. Find the total amount of money originally held by all three.** *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
 
@@ -305,15 +248,11 @@ a. Find the probability of total failure. b. Find the probability that a failed 
 
 ### Time & Work (2)
 
-#### Previous Year Questions (2)
-
 1. **Pipe A can fill a tank in 10 hours and pipe B in 15 hours. Pipe C can empty the full tank in 12 hours. If all three are opened together, how long will it take to fill the tank?** *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
 
 2. **১২ জন লোক একটি কাজ ৯ দিনে করতে পারে। একই হারে কাজ করলে ১৮ জনে কাজটি কত দিনে করতে পারবে?** *[BWMRI Assistant Maintenance Engineer 2022 compact it 736 (ET: N/A)]*
 
 ## Propositional Logic & Logical Equivalence (5)
-
-### Previous Year Questions (5)
 
 1. **Given a propositional logic expression, determine whether it is a tautology, contradiction, or contingency. Show the result using a truth table.** *[ICB Securities Trading Company Limited Assistant Programmer 27.06.2026 debug it (ET: N/A)]*
 
@@ -326,8 +265,6 @@ a. Find the probability of total failure. b. Find the probability that a failed 
 5. **What is tautology? A statement like $[(A \rightarrow B) \land A] \rightarrow A$ was given and said to prove it is a tautology by using truth table.** *[Bangladesh Bank Assistant Programmer 2016 compact it 1264 (ET: N/A)]*
 
 ## Speed, Time, Distance & Boats (5)
-
-### Previous Year Questions (5)
 
 1. **A car A starts travelling from a certain point at 8:00 AM with a speed of 60 km/h. Another car B starts from the same point in the same direction at 9:30 AM with a speed of 80 km/h. At what time will car B catch up with car A?** *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
 
@@ -343,21 +280,15 @@ a. Find the probability of total failure. b. Find the probability that a failed 
 
 ### Mathematical Induction (2)
 
-#### Previous Year Questions (2)
-
 1. **(b) Using mathematical induction, show that 3^n-1 is multiple of 2 for n>=1.** *[BPSC Sub-Assistant Engineer (Ministry of Agriculture) 2021 compact it 806 (ET: N/A)]*
 
 2. **Proved that $1+2+3+4+\dots\dots\dots\dots+n = \frac{n(n+1)}{2}$** *[DESCO Sub-Assistant Engineer (CSE) 2019 compact it 1121 (ET: BUET)]*
 
 ### Recurrence Relations (1)
 
-#### Previous Year Questions (1)
-
 1. **Find a recurrence relation and give initial conditions for the number of bit strings of length n that do not have two consecutive 0s.** *[Sylhet Gas Field Limited (SGFL) Assistant Engineer (IT) 2023 compact it 592 (ET: BUET)]*
 
 ## Analytical Ability & Logical Reasoning (3)
-
-### Previous Year Questions (3)
 
 1. **A, B, C, D, E, F, G are sitting in a circular arrangement. Each of them wears caps of either red, blue, or green color. Conditions are (i) D sits two seats right of A. A is wearing green cap (ii) C sits two seats left of B. C is wearing blue cap (iii) E sits in between F and G. E is wearing red cap (iv) No two person sitting next to each other can have same color cap Find the cap color of everyone.** *[PGCB Assistant Engineer (CSE) 17.05.2024 compact it 402 (ET: BUET)]*
 
@@ -367,23 +298,17 @@ a. Find the probability of total failure. b. Find the probability that a failed 
 
 ## Calculus & Integration (2)
 
-### Previous Year Questions (2)
-
 1. **(a)** $\int_0^2 (2x^2+3x)dx$ *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it 1324 (ET: DU)]*
 
 2. **Solve the problem: \int e^x \cos x\,dx** *[BREB Assistant General Manager (IT) 2021 compact it 935 (ET: N/A)]*
 
 ## Comprehensive Math Problems (2)
 
-### Previous Year Questions (2)
-
 1. **৫ টা ম্যাথ সংক্রান্ত প্রশ্নাবলি।** *[BRiCM Assistant Maintenance Engineer 24.02.2024 compact it 405 (ET: N/A)]*
 
 2. **Math: 3 \times 5 = 15 Marks** *[BSEC Assistant Director (MIS) 2021 compact it 938 (ET: IBA)]*
 
 ## Numerical Methods & Root Finding (2)
-
-### Previous Year Questions (2)
 
 1. **Determine the root of the given equation x^2 - 3 = 0 for x \in [1, 2]** *[BIWTA Assistant Engineer (CSE) 24.02.2023 compact it 458 (ET: BUET)]*
 

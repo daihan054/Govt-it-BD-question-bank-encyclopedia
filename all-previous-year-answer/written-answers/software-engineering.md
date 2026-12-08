@@ -2,49 +2,30 @@
 **Table of Contents** — 15 subtopics · 159 questions
 
 - [SDLC Phases & Models (48)](#sdlc-phases--models-48)
-  - [Previous Year Questions (48)](#previous-year-questions-48)
 - [Software Testing & Evaluation (42)](#software-testing--evaluation-42)
-  - [Previous Year Questions (42)](#previous-year-questions-42)
 - [UML Diagrams (Class, Use Case, Sequence) (14)](#uml-diagrams-class-use-case-sequence-14)
-  - [Previous Year Questions (14)](#previous-year-questions-14)
 - [Software Architecture & Design Patterns (MVC) (13)](#software-architecture--design-patterns-mvc-13)
-  - [Previous Year Questions (13)](#previous-year-questions-13)
 - [Software Requirements Engineering (10)](#software-requirements-engineering-10)
-  - [Previous Year Questions (10)](#previous-year-questions-10)
 - [Software Project Management & Organization (10)](#software-project-management--organization-10)
   - [Project Management & Team Leadership (7)](#project-management--team-leadership-7)
-    - [Previous Year Questions (7)](#previous-year-questions-7)
   - [Version Control & Software Maintenance (3)](#version-control--software-maintenance-3)
-    - [Previous Year Questions (3)](#previous-year-questions-3)
 - [Software Design Principles (Coupling & Cohesion) (5)](#software-design-principles-coupling--cohesion-5)
   - [Software Design Principles (4)](#software-design-principles-4)
-    - [Previous Year Questions (4)](#previous-year-questions-4)
   - [UI Design Mistakes (1)](#ui-design-mistakes-1)
-    - [Previous Year Questions (1)](#previous-year-questions-1)
 - [Software Cost Estimation & Build vs Buy Decisions (4)](#software-cost-estimation--build-vs-buy-decisions-4)
-  - [Previous Year Questions (4)](#previous-year-questions-4-1)
 - [IT Governance, Audit & Risk Management (4)](#it-governance-audit--risk-management-4)
-  - [Previous Year Questions (4)](#previous-year-questions-4-2)
 - [Data Flow Diagrams (DFD) (2)](#data-flow-diagrams-dfd-2)
-  - [Previous Year Questions (2)](#previous-year-questions-2)
 - [Code Smells & Refactoring (2)](#code-smells--refactoring-2)
-  - [Previous Year Questions (2)](#previous-year-questions-2-1)
 - [Open Source Software & Licensing (2)](#open-source-software--licensing-2)
-  - [Previous Year Questions (2)](#previous-year-questions-2-2)
 - [CI/CD & DevOps Methodologies (1)](#cicd--devops-methodologies-1)
-  - [Previous Year Questions (1)](#previous-year-questions-1-1)
 - [UI/UX Design (1)](#uiux-design-1)
-  - [Previous Year Questions (1)](#previous-year-questions-1-2)
 - [Software Design, Architecture & Patterns (1)](#software-design-architecture--patterns-1)
-  - [Previous Year Questions (1)](#previous-year-questions-1-3)
 
 <!-- TOC END -->
 
 ---
 
 ## SDLC Phases & Models (48)
-
-### Previous Year Questions (48)
 
 1. **What is SDLC, Steps of SDLC, in which Step user acceptance assured?** *[BEPRC Assistant Programmer 08.08.2026 (ET: N/A)]*
 
@@ -1978,8 +1959,6 @@ Answer: Software engineering according to IEEE
     - Other models worth naming in one line: `Spiral` adds explicit `risk analysis` to every loop, for large/costly/uncertain systems; the `V-model` pairs each development phase with its test level; `Prototype` builds a throwaway model first to settle unclear requirements.
 
 ## Software Testing & Evaluation (42)
-
-### Previous Year Questions (42)
 
 1. **Match each testing scenario in the following table with the appropriate testing type from the options given below. (A) Unit Testing (B) Integration Testing (C) Acceptance Testing (D) System Testing (E) Regression Testing** *[BPDB Assistant Engineer (CSE) 09.10.2026 (ET: N/A)]*
 
@@ -5075,8 +5054,6 @@ Answer: The test program below drives the sorting function and checks `two prope
 
 ## UML Diagrams (Class, Use Case, Sequence) (14)
 
-### Previous Year Questions (14)
-
 1. **An e-commerce platform has Customers, Orders, and Payment methods (Credit Card, Mobile Banking). Draw a Class Diagram showing attributes, methods, and relationships (inheritance, association). [SO IT 25-07-2026]**
 
 Answer:
@@ -5912,8 +5889,6 @@ Answer: (Answered in English, as required for IT topics.)
 
 ## Software Architecture & Design Patterns (MVC) (13)
 
-### Previous Year Questions (13)
-
 1. **Why is it essential to maintain proper MVC structure in web applications?** *[Islami Bank PLC Quality Assurance (QA) Engineer 14.03.2025 compact it 1333 (ET: BUET)]*
 
 Answer: Keeping a proper MVC structure matters because it is what keeps a web application **changeable**. Without it, the data access, the business rules and the HTML end up in one file, and every change risks breaking something unrelated.
@@ -6566,8 +6541,6 @@ Answer: (Answered in English, as required for IT topics.)
 
 ## Software Requirements Engineering (10)
 
-### Previous Year Questions (10)
-
 1. **What is the difference between functional and non-functional requirements? What is requirement validation?** *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*
 
 Answer: The question has two parts — the comparison, then requirement validation.
@@ -7017,8 +6990,6 @@ Answer: (Answered in English, as required for IT topics.) "Feasibility analysis"
 
 ### Project Management & Team Leadership (7)
 
-#### Previous Year Questions (7)
-
 1. **সংগঠনিক নির্দেশকগুলো কী?** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1464 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) "সাংগঠনিক নির্দেশক" is read here as **organisational directives** — the standing rules, standards and policies that an organisation's management lays down, which **every project inside that organisation must follow**. They are given to the project; the project does not choose them.
@@ -7280,8 +7251,6 @@ Answer: Read as: **the advantages and disadvantages of selecting candidates on t
 
 ### Version Control & Software Maintenance (3)
 
-#### Previous Year Questions (3)
-
 1. **What is Software Maintenance? Discuss its four major types: Corrective, Adaptive, Perfective, and Preventive Maintenance with appropriate examples.** *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
 
    Answer: `Software Maintenance` is the process of updating, fixing, and improving software after it has been delivered to users. Its goal is to keep the system bug-free, compatible with new environments, and useful as business needs change.
@@ -7391,8 +7360,6 @@ Answer:
 ## Software Design Principles (Coupling & Cohesion) (5)
 
 ### Software Design Principles (4)
-
-#### Previous Year Questions (4)
 
 1. **Write concepts of Coupling and Cohesion with Example?** *[Bangladesh Satellite Company Limited Assistant Engineer (CSE) 23.08.2025 compact it 1431 (ET: BUET)]*
 
@@ -7575,8 +7542,6 @@ Answer: (Answered in English, as required for IT topics.)
 
 ### UI Design Mistakes (1)
 
-#### Previous Year Questions (1)
-
 1. **What is the common mistake of UI design?** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 compact it 1036 (ET: BUET)]*
 
 Answer: The mistakes below are the ones that appear again and again in real interfaces. The thread running through all of them is the same: the interface was designed around the **system** or the **developer**, not around the **user's task**.
@@ -7636,8 +7601,6 @@ Answer: The mistakes below are the ones that appear again and again in real inte
    ***Cohesion** measures how strongly the pieces **inside** one module belong together. High cohesion is good: the module does one job and does it completely. Worst to best: coincidental, logical, temporal, procedural, communicational, sequential, functional cohesion. The design rule is one line — **high cohesion, low coupling**. (Diagram: GeeksforGeeks, "Coupling and Cohesion".)*
 
 ## Software Cost Estimation & Build vs Buy Decisions (4)
-
-### Previous Year Questions (4)
 
 1. **If you are CEO of a software company. You need to develop an ERP software from following three options (i) Buy (ii) Build (iii) Open Source Modification** *[NWPGCL Assistant Manager (ICT) 12.01.2024 compact it 292 (ET: BUET)]*
 
@@ -7852,8 +7815,6 @@ Answer: An important idea first: **price is not the same as cost.** Cost is what
 
 ## IT Governance, Audit & Risk Management (4)
 
-### Previous Year Questions (4)
-
 1. **Difference between: Policy, Guideline, Procedure; why auditor must focus on control as a system? Explain four types of risks auditor faces, Explain each of theme.** *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 compact it 310 (ET: BIBM)]*
 
 Answer:
@@ -8015,8 +7976,6 @@ Answer: **Risk analysis** is the second step of risk management: every identifie
 
 ## Data Flow Diagrams (DFD) (2)
 
-### Previous Year Questions (2)
-
 1. **(ক) Data Flow diagram (DFD) কী? DFD- তে কী কী Symbols ব্যবহার করা হয়?** *[Software Assistant Programmer 13.10.2022 compact it 707 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.)
@@ -8105,8 +8064,6 @@ Answer: (Answered in English, as required for IT topics.)
    - The customer fills a form, which Process 1.0 verifies; the Manager's signature drives Process 2.0, which stores the account in the Account DB; the customer's deposit then drives Process 3.0, which updates the balance and activates the account.
 
 ## Code Smells & Refactoring (2)
-
-### Previous Year Questions (2)
 
 1. **Give examples of the following code smells:** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1366 (ET: BUET)]*
 
@@ -8214,8 +8171,6 @@ Answer:
 
 ## Open Source Software & Licensing (2)
 
-### Previous Year Questions (2)
-
 1. **Write down the advantages and disadvantages of Open source software with example.** *[RAKUB Assistant Network System Engineer 03.11.2023 compact it 549 (ET: BIBM)]*
 
 Answer: **Open source software (OSS)** is software whose **source code is published**, so that anyone may read it, run it, modify it and redistribute it, under the terms of its licence.
@@ -8288,8 +8243,6 @@ Answer: (Answered in English, as required for IT topics.)
 
 ## CI/CD & DevOps Methodologies (1)
 
-### Previous Year Questions (1)
-
 1. **What is CI/DI development model?** *[Islami Bank PLC Quality Assurance (QA) Engineer 14.03.2025 compact it 1333 (ET: BUET)]*
 
 Answer: **CI/CD** stands for **Continuous Integration / Continuous Delivery (or Continuous Deployment)**. It is the DevOps practice of **automating the build, test and release of software**, so that a change can go from a developer's machine to production safely and often — many times a day instead of once every few months.
@@ -8353,8 +8306,6 @@ Answer: **CI/CD** stands for **Continuous Integration / Continuous Delivery (or 
 
 ## UI/UX Design (1)
 
-### Previous Year Questions (1)
-
 1. **What is UI/UX? What is the difference between them?** *[BREB Assistant Junior Engineer (IT) 2019 compact it 1123-1124 (ET: BREB)]*
 
 Answer:
@@ -8391,8 +8342,6 @@ Answer:
    - UX is decided **before** UI. Choosing colours before knowing the user's task is designing backwards.
 
 ## Software Design, Architecture & Patterns (1)
-
-### Previous Year Questions (1)
 
 1. **(b) What is design pattern? List the basic design patterns with example codes. [5 marks]** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 336]]*
 

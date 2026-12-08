@@ -3,38 +3,23 @@
 
 - [Logic Gates & Universal Gates (34)](#logic-gates--universal-gates-34)
   - [Universal Gates (NAND & NOR) Proofs & Implementation (22)](#universal-gates-nand--nor-proofs--implementation-22)
-    - [Previous Year Questions (22)](#previous-year-questions-22)
   - [Basic Logic Gates, Boolean Circuits & Digital Fundamentals (12)](#basic-logic-gates-boolean-circuits--digital-fundamentals-12)
-    - [Previous Year Questions (12)](#previous-year-questions-12)
 - [Number Systems & Base Conversions (26)](#number-systems--base-conversions-26)
-  - [Previous Year Questions (26)](#previous-year-questions-26)
 - [Karnaugh Map (K-Map) (24)](#karnaugh-map-k-map-24)
   - [Karnaugh Map Simplification (21)](#karnaugh-map-simplification-21)
-    - [Previous Year Questions (21)](#previous-year-questions-21)
   - [Miscellaneous Off-Topic Content (3)](#miscellaneous-off-topic-content-3)
-    - [Previous Year Questions (3)](#previous-year-questions-3)
 - [Combinational Circuits (Adders, Encoders, MUX) (24)](#combinational-circuits-adders-encoders-mux-24)
   - [Adders & Custom Combinational Logic Design (12)](#adders--custom-combinational-logic-design-12)
-    - [Previous Year Questions (12)](#previous-year-questions-12-1)
   - [Multiplexers, Decoders & Displays (12)](#multiplexers-decoders--displays-12)
-    - [Previous Year Questions (12)](#previous-year-questions-12-2)
 - [Boolean Algebra & De Morgan’s Theorem (19)](#boolean-algebra--de-morgans-theorem-19)
-  - [Previous Year Questions (19)](#previous-year-questions-19)
 - [Sequential Circuits (Latches & Flip-Flops) (17)](#sequential-circuits-latches--flip-flops-17)
   - [Latch vs Flip-Flop Fundamentals (7)](#latch-vs-flip-flop-fundamentals-7)
-    - [Previous Year Questions (7)](#previous-year-questions-7)
   - [Counters & Clock Circuits (7)](#counters--clock-circuits-7)
-    - [Previous Year Questions (7)](#previous-year-questions-7-1)
   - [Combinational vs Sequential Circuits Comparison (3)](#combinational-vs-sequential-circuits-comparison-3)
-    - [Previous Year Questions (3)](#previous-year-questions-3-1)
 - [Logic Families (TTL vs CMOS) (6)](#logic-families-ttl-vs-cmos-6)
-  - [Previous Year Questions (6)](#previous-year-questions-6)
 - [2's Complement & Binary Arithmetic (4)](#2s-complement--binary-arithmetic-4)
-  - [Previous Year Questions (4)](#previous-year-questions-4)
 - [Number Systems & Codes (3)](#number-systems--codes-3)
-  - [Previous Year Questions (3)](#previous-year-questions-3-2)
 - [Finite State Machines (FSM) (1)](#finite-state-machines-fsm-1)
-  - [Previous Year Questions (1)](#previous-year-questions-1)
 
 <!-- TOC END -->
 
@@ -43,8 +28,6 @@
 ## Logic Gates & Universal Gates (34)
 
 ### Universal Gates (NAND & NOR) Proofs & Implementation (22)
-
-#### Previous Year Questions (22)
 
 1. Draw the circuit schematic diagrams to build an Exclusive-OR (XOR) logic function using only universal NAND gates. *[Officer (IT) 31 Jul 2026 bscs 02 (ET: N/A)]*
 
@@ -94,8 +77,6 @@
 
 ### Basic Logic Gates, Boolean Circuits & Digital Fundamentals (12)
 
-#### Previous Year Questions (12)
-
 1. **NOR গেইট এর দুটি ইনপুট a, b হলে আউটপুট x কত?** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1451 (ET: N/A)]*
 
 2. **(a) Consider the following logic circuit.** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 75-76]]*
@@ -122,8 +103,6 @@
 12. **Why binary logic is used for digital system?** *[Bangladesh Water Development Board Assistant Programmer 2018 compact it 1188 (ET: N/A)]*
 
 ## Number Systems & Base Conversions (26)
-
-### Previous Year Questions (26)
 
 1. **ডেসিমেল ৬১ এর বাইনারি মান কত?** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1450 (ET: N/A)]*
 
@@ -187,8 +166,6 @@
 
 ### Karnaugh Map Simplification (21)
 
-#### Previous Year Questions (21)
-
 1. Simplify the following boolean expression using 4 variable K-map: F(A,B,C,D) = ∑ m(0,3,5,7,8,10,11,12,13,14,15). Draw the K-map grid, clearly show your groupings (loops), and write the final simplified Sum-of-Products (SOP) expression. [SO IT 25-07-2026]
 
 2. **Simplification using K-map?** *[DPDC Assistant Engineer (CSE) 17.10.2025 compact it 1453 (ET: N/A)]*
@@ -236,8 +213,6 @@
 
 ### Miscellaneous Off-Topic Content (3)
 
-#### Previous Year Questions (3)
-
 1. **Sentence correction -5** *[Bangladesh Bridge Authority Post: Assistant Programmer; Date: 12 July, 2025 Exam Taker: IBA; Written: 80 Marks Tech: 3\*10=30, Non-Tech: Bangla 10, Math 10, English 15, GK 15 [bitbox it book 92]]*
 ক) (a+b)^4 - (a-b)^4 = 8ab(a^2+b^2) __(BARC Post: Programmer Exam Taker: BARC Time: 1 Hour; Date: 4 Oct, 2025 Full Marks: 40) [bitbox it book 161]__
 
@@ -251,8 +226,6 @@
 ## Combinational Circuits (Adders, Encoders, MUX) (24)
 
 ### Adders & Custom Combinational Logic Design (12)
-
-#### Previous Year Questions (12)
 
 1. **A 3-bit input (ABC) is given to a combinational logic circuit. The output (D) should be 1 when the number of 1s in the input combination (ABC) is odd; otherwise, (D) should be 0. Construct the truth table and determine the Boolean expression for the output (D).** *[BUET Msc 03.10.2026 compact it 1465 (ET: BUET)]*
 
@@ -279,8 +252,6 @@
 12. **দুটি 1-bit full adder এর মাধ্যমে 2-bit full adder তৈরি করুন।** *[NPCBL Junior Technical Engineer 2019 compact it 1149 (ET: BUET)]*
 
 ### Multiplexers, Decoders & Displays (12)
-
-#### Previous Year Questions (12)
 
 1. What is the difference between a Multiplexer and a Demultiplexer? Explain one practical application of each in digital systems. *[Officer (IT) 31 Jul 2026 bscs 02 (ET: N/A)]*
 
@@ -319,8 +290,6 @@
 12. **Design $4\times1$ MUX with two selection line & 4 input (A,B,C,D) of the following sum of product (0,3,4,5,6,7) and CD as a selection line.** *[BTCL Assistant Manager (Technical) 2017 compact it 1253-1254 (ET: N/A)]*
 
 ## Boolean Algebra & De Morgan’s Theorem (19)
-
-### Previous Year Questions (19)
 
 1. **(a) State De-Morgan’s law with an appropriate example.** *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 compact it 488 (ET: N/A)]*
 
@@ -364,8 +333,6 @@
 
 ### Latch vs Flip-Flop Fundamentals (7)
 
-#### Previous Year Questions (7)
-
 1. **What is Multiplexer? Difference between D latch and D flip-flop?** *[BCIC Assistant Programmer 14.02.2025 compact it 1328 (ET: BUET)]*
 
 2. **What is the difference between latch and flip-flop?** *[SPCBL Assistant Maintenance Engineer 20.11.2021 compact it 874 (ET: N/A)]*
@@ -381,8 +348,6 @@
 7. **What is the difference between latch and flip-flop?** *[Bangladesh Bank Assistant Maintenance Engineer 2017 compact it 1227 (ET: N/A)]*
 
 ### Counters & Clock Circuits (7)
-
-#### Previous Year Questions (7)
 
 1. **(b) Design a 4-bit ring counter using flip-flops. Write down its working principle using.** *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 compact it 687 (ET: N/A)]*
 
@@ -400,8 +365,6 @@
 
 ### Combinational vs Sequential Circuits Comparison (3)
 
-#### Previous Year Questions (3)
-
 1. **Difference between combinational and sequential circuits.** *[Bangladesh Livestock Research Institute Assistant Maintenance Engineer 20.05.2023 compact it 498 (ET: N/A)]*
 
 2. **(খ) Combinational এবং Sequential circuit এর মধ্যে পার্থক্য ডায়াগ্রাম সহকারে লিখুন।** *[BPSC Sub-Assistant Engineer (Ministry of Food) 2021 compact it 773 (ET: N/A)]*
@@ -409,8 +372,6 @@
 3. **Main difference between Combinational and Sequential circuits.** *[WZPDCL Assistant Engineer (CSE) 2019 compact it 1151 (ET: KUET)]*
 
 ## Logic Families (TTL vs CMOS) (6)
-
-### Previous Year Questions (6)
 
 1. **(c) Compare TTL and CMOS logic family in terms of-** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1351 (ET: N/A)]*
  * **(i) Speed**
@@ -429,8 +390,6 @@
 
 ## 2's Complement & Binary Arithmetic (4)
 
-### Previous Year Questions (4)
-
 1. **2-এর পরিপূরক পদ্ধতি কী? 2-এর পরিপূরক পদ্ধতি ব্যবহার করে (-15)_{10} থেকে (+11)_{10} বিয়োগ করুন।** *[18th NTRCA Assistant Teacher (ICT) 12.07.2024 compact it 406 (ET: N/A)]*
 
 2. **BCD Addition: 00010011 + 00100110** *[NPCBL Junior Assistant Manager (ICT) 2022 compact it 644 (ET: BUET)]*
@@ -441,8 +400,6 @@
 
 ## Number Systems & Codes (3)
 
-### Previous Year Questions (3)
-
 1. **X = 00110, Y = 11100 are represented in 5-bit signed 2's complement system. Then their sum X + Y in 6-bit signed 2's complemented representation is? (05)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 310]]*
 
 2. **(b) Represent - 25 in 8 bit binary using 2's complement.** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 76]]*
@@ -450,7 +407,5 @@
 3. **Convert the following octal number into decimal and hexadecimal: (651.124)_8.** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 397]]*
 
 ## Finite State Machines (FSM) (1)
-
-### Previous Year Questions (1)
 
 1. **A traffic signal cycles from RED to YELLOW, YELLOW to GREEN and GREEN to RED. In each cycle RED is turned for 100 seconds, YELLOW is turned for 40 seconds and GREEN is turned for 80 seconds. The traffic has to be implemented using FSM. The only input to this FSM is a clock of 10 second period. The minimum number of flip-flops require to implement this FSM is?** *[Bangladesh Oil Gas Mineral Corporation (PetroBangla) Assistant Manager (CSE/IT) 31.06.2024 compact it 1455 (ET: BUET)]*

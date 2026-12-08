@@ -3,23 +3,14 @@
 
 - [HTML & Web Fundamentals (32)](#html--web-fundamentals-32)
   - [HTML & Web Fundamentals (30)](#html--web-fundamentals-30)
-    - [Previous Year Questions (30)](#previous-year-questions-30)
   - [Web Services (SOAP vs REST) (1)](#web-services-soap-vs-rest-1)
-    - [Previous Year Questions (1)](#previous-year-questions-1)
   - [General English Translation (1)](#general-english-translation-1)
-    - [Previous Year Questions (1)](#previous-year-questions-1-1)
 - [JavaScript & jQuery (DOM & Validation) (16)](#javascript--jquery-dom--validation-16)
-  - [Previous Year Questions (16)](#previous-year-questions-16)
 - [HTTP Protocol (11)](#http-protocol-11)
-  - [Previous Year Questions (11)](#previous-year-questions-11)
 - [Web Services & APIs (SOAP vs REST) (8)](#web-services--apis-soap-vs-rest-8)
-  - [Previous Year Questions (8)](#previous-year-questions-8)
 - [Full Stack & Backend Web Development (8)](#full-stack--backend-web-development-8)
-  - [Previous Year Questions (8)](#previous-year-questions-8-1)
 - [CSS & Styling (Inline, Internal, External) (4)](#css--styling-inline-internal-external-4)
-  - [Previous Year Questions (4)](#previous-year-questions-4)
 - [Web Security & Browser Same-Origin Policy (Iframe) (2)](#web-security--browser-same-origin-policy-iframe-2)
-  - [Previous Year Questions (2)](#previous-year-questions-2)
 
 <!-- TOC END -->
 
@@ -28,8 +19,6 @@
 ## HTML & Web Fundamentals (32)
 
 ### HTML & Web Fundamentals (30)
-
-#### Previous Year Questions (30)
 
 1. **What is HTML Image tag?** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1451 (ET: N/A)]*
 
@@ -111,20 +100,14 @@
 
 ### Web Services (SOAP vs REST) (1)
 
-#### Previous Year Questions (1)
-
 1. **What are SOAP and RESTful APIs? Discuss the differences between them in terms of architecture, format, and usage.** *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [bitbox it book 223]]*
 
 ### General English Translation (1)
-
-#### Previous Year Questions (1)
 
 1. **Translation [Bangla to English]** *[compact it 522]*
 Capacity development in banking is crucial as the industry faces evolving challenges and opportunities in a rapidly changing landscape. It encompasses enhancing the knowledge, skills, and capabilities of banking professionals to effectively navigate complex financial environments. This includes training in areas such as financial literacy, risk management, regulatory compliance, and technological proficiency. As banks integrate advanced technologies, and digital banking solutions, there is a growing need for specialized expertise to harness these tools for operational efficiency and customer service enhancement. Capacity development initiatives also focus on leadership development, fostering strategic thinking and decision-making abilities among senior executives to steer banks through economic uncertainties and competitive pressures.
 
 ## JavaScript & jQuery (DOM & Validation) (16)
-
-### Previous Year Questions (16)
 
 1. **Jquery for email validation** *[DPDC Assistant Engineer (CSE) 17.10.2025 compact it 1453 (ET: N/A)]*
 
@@ -176,8 +159,6 @@ Capacity development in banking is crucial as the industry faces evolving challe
 
 ## HTTP Protocol (11)
 
-### Previous Year Questions (11)
-
 1. **What is the difference between HTTP and HTTPS? Explain the HTTP request-response cycle and common HTTP methods.** *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
 
 2. Describe any two key differences between the HTTP GET and HTTP POST methods used for communication between a web browser and a web server. *[Officer (IT) 31 Jul 2026 bscs 02 (ET: N/A)]*
@@ -202,8 +183,6 @@ Capacity development in banking is crucial as the industry faces evolving challe
 
 ## Web Services & APIs (SOAP vs REST) (8)
 
-### Previous Year Questions (8)
-
 1. **What is API?** *[BCC Assistant Programmer 18.10.2025 compact it 1442 (ET: BCC)]*
 
 2. **What are SOAP and RESTful APIs in web services? State one main difference between SOAP and REST in terms of how they exchange data.** *[Combined Bank Senior Officer (IT) 17.10.2025 compact it 1426 (ET: E-Zone)]*
@@ -221,8 +200,6 @@ Capacity development in banking is crucial as the industry faces evolving challe
 8. **What is SOAP?** *[Bangladesh Bank Assistant Programmer 2019 compact it 1157 (ET: DU)]*
 
 ## Full Stack & Backend Web Development (8)
-
-### Previous Year Questions (8)
 
 1. **A web application has 120,000 users, of whom 20% are active during peak hours. Each active user generates 5 requests per minute. Each application server handles 800 requests per second, and each request generates 2 database queries. Each database server can process 1,000 queries per second. Calculate the minimum number of application and database servers required.** *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
 
@@ -242,8 +219,6 @@ Capacity development in banking is crucial as the industry faces evolving challe
 
 ## CSS & Styling (Inline, Internal, External) (4)
 
-### Previous Year Questions (4)
-
 1. **(ক) CSS কী? CSS এর প্রকারভেদসমূহ উদাহরণসহ আলোচনা করুন।** *[18th NTRCA - College Lecturer (ICT) 13.07.2024 compact it 411 (ET: N/A)]*
 
 2. **What is CSS? What is CSS framework? Write down 3 CSS framework name?** *[BEPZA Programmer 03.11.2023 compact it 562 (ET: N/A)]*
@@ -253,8 +228,6 @@ Capacity development in banking is crucial as the industry faces evolving challe
 4. **(খ) CSS কী? কতভাবে একজন Website develop কারী তার page-এ CSS ব্যবহার করতে পারে।** *[Software Assistant Programmer 13.10.2022 compact it 708 (ET: N/A)]*
 
 ## Web Security & Browser Same-Origin Policy (Iframe) (2)
-
-### Previous Year Questions (2)
 
 1. **A & B two frames in a browser loaded from different origins. Why is it a reasonable security policy to allow A to navigate B to another origin base only on whether the display area of A contains dis-pare of B and A has the control over area.** *[Combined Bank Assistant Programmer 09.06.2023 compact it 494 (ET: N/A)]*
 

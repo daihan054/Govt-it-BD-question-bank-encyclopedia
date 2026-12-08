@@ -2,33 +2,21 @@
 **Table of Contents** — 10 subtopics · 303 questions
 
 - [Basic Programs & Control Statements (135)](#basic-programs--control-statements-135)
-  - [Previous Year Questions (135)](#previous-year-questions-135)
 - [Output Tracing & Control Flow (57)](#output-tracing--control-flow-57)
-  - [Previous Year Questions (57)](#previous-year-questions-57)
 - [Recursion & Functions (39)](#recursion--functions-39)
-  - [Previous Year Questions (39)](#previous-year-questions-39)
 - [Operators, Data Types & Language Concepts (26)](#operators-data-types--language-concepts-26)
-  - [Previous Year Questions (26)](#previous-year-questions-26)
 - [Flowcharts & Algorithms (16)](#flowcharts--algorithms-16)
-  - [Previous Year Questions (16)](#previous-year-questions-16)
 - [String Manipulation & Algorithms (16)](#string-manipulation--algorithms-16)
-  - [Previous Year Questions (16)](#previous-year-questions-16-1)
 - [Formula-Based Series (Practice) (5)](#formula-based-series-practice-5)
-  - [Previous Year Questions (5)](#previous-year-questions-5)
 - [File Handling (4)](#file-handling-4)
-  - [Previous Year Questions (4)](#previous-year-questions-4)
 - [Pointers (4)](#pointers-4)
-  - [Previous Year Questions (4)](#previous-year-questions-4-1)
 - [Command Line Arguments & Basic Programs (1)](#command-line-arguments--basic-programs-1)
-  - [Previous Year Questions (1)](#previous-year-questions-1)
 
 <!-- TOC END -->
 
 ---
 
 ## Basic Programs & Control Statements (135)
-
-### Previous Year Questions (135)
 
 1. **Given the following examples, write a program in C, C++, or Java that takes an array of integers as input and determines whether the array is sorted in ascending order, descending order, or is unordered.** *[BUET Msc 03.10.2026 compact it 1465 (ET: BUET)]*
     arr[] = {-3, -2, -1, 0, 1, 2} -> Ascending order
@@ -9083,8 +9071,6 @@ Answer:
 
 ## Output Tracing & Control Flow (57)
 
-### Previous Year Questions (57)
-
 1. **C output problem.** *[DPDC Assistant Engineer (CSE) 17.10.2025 compact it 1453 (ET: N/A)]*
 
 Answer: The question is `incomplete` — the paper's code snippet was not captured. The common traps such questions test are set out below with worked examples.
@@ -12574,8 +12560,6 @@ int main() {
 
 ## Recursion & Functions (39)
 
-### Previous Year Questions (39)
-
 1. **(a) Microprocessor এবং Microcontroller এর মধ্যে পার্থক্য লিখুন।**
    (b) কোন প্রোগ্রামিং ভাষাকে 'C' programming language বলা হয়? একটি ছোট প্রোগ্রাম লিখুন, যা recursive function ব্যবহার করে ডিসপ্লেতে ৫ এর ফ্যাক্টোরিয়াল গণনা করবে। *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1464 (ET: N/A)]*
 
@@ -14603,8 +14587,6 @@ Answer:
 
 ## Operators, Data Types & Language Concepts (26)
 
-### Previous Year Questions (26)
-
 1. **Describe run time error vs compile time error.** *[RAKUB Assistant Network Engineer 05-06-2026]*
 
     Answer: Compile-time errors occur during the translation of source code into machine code before program execution, whereas run-time errors occur while the program is actively executing after successful compilation.
@@ -15701,8 +15683,6 @@ Answer: A loop repeats a block of statements while a condition holds. C provides
 
 ## Flowcharts & Algorithms (16)
 
-### Previous Year Questions (16)
-
 1. **Draw and clearly describe a step-by-step flowchart for a User Login system. Your login must include: Taking a Username and Password as input. Checking the database. If correct: Granting access. If wrong: Adding 1 to a failed attempt counter. Access denied and block the account if the counter reaches 3.** *[Senior Officer IT (Job ID: 10225) Date: 22-05-2026 (ET: N/A)]*
 
 Answer:
@@ -16613,8 +16593,6 @@ Answer: Bubble sort is used, since it is the easiest to draw as a flowchart.
     - Time complexity `O(n²)`, space `O(1)`.
 
 ## String Manipulation & Algorithms (16)
-
-### Previous Year Questions (16)
 
 1. **Write a function that takes a string as input and changes each alphabetic character to the next character. Non-alphabetic characters should remain unchanged while maintaining case sensitivity. Also mention the time complexity of your solution.** *[ICB Securities Trading Company Limited Assistant Programmer 27.06.2026 debug it (ET: N/A)]*
 
@@ -17596,8 +17574,6 @@ Answer:
 
 ## Formula-Based Series (Practice) (5)
 
-### Previous Year Questions (5)
-
 1. **Sum of Cubes — find the sum of the series $1^3 + 2^3 + 3^3 + \dots\dots\dots\dots + n^3$ using its closed-form formula.** *[Huo Academy Coding Practice Set habib collection 25 (ET: N/A)]*
 
 Answer:
@@ -17767,8 +17743,6 @@ Answer:
    - Never compute this with a naive recursive `fib()` inside a loop — that is exponential, O(2ⁿ), because the same subproblems are recomputed over and over.
 
 ## File Handling (4)
-
-### Previous Year Questions (4)
 
 1. **Name Top C 5 File Management Function Name.** *[BEPRC Assistant Programmer 08.08.2026 (ET: N/A)]*
 
@@ -17952,8 +17926,6 @@ Answer: Two things could be meant — renaming the extension only, or actually c
 
 ## Pointers (4)
 
-### Previous Year Questions (4)
-
 1. **অথবা, (ক) Pointer কী? Pointer ব্যবহারের সুবিধাগুলো লিখুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 compact it 600 (ET: N/A)]*
 
 Answer: A pointer is a variable that stores the memory address of another variable instead of storing a value directly.
@@ -18113,8 +18085,6 @@ Answer:
    *An array name is a **constant** address — you cannot assign to it, `sizeof` gives the whole block rather than one address, and the memory is allocated at declaration rather than at run time. They behave alike in expressions, which is what makes the difference easy to miss. (Diagram: GeeksforGeeks, "Arrays in C".)*
 
 ## Command Line Arguments & Basic Programs (1)
-
-### Previous Year Questions (1)
 
 1. **Write a C program that takes inputs integer values from command line interface and print the summation of the integers.** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1361 (ET: BUET)]*
 

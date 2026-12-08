@@ -2,29 +2,19 @@
 **Table of Contents** — 8 subtopics · 119 questions
 
 - [Focus Writing (41)](#focus-writing-41)
-  - [Previous Year Questions (41)](#previous-year-questions-41)
 - [English Grammar (30)](#english-grammar-30)
-  - [Previous Year Questions (30)](#previous-year-questions-30)
 - [Translation (20)](#translation-20)
-  - [Previous Year Questions (20)](#previous-year-questions-20)
 - [Idioms & Phrases (9)](#idioms--phrases-9)
-  - [Previous Year Questions (9)](#previous-year-questions-9)
 - [English Vocabulary & Antonyms (7)](#english-vocabulary--antonyms-7)
-  - [Previous Year Questions (7)](#previous-year-questions-7)
 - [Letter & Application Writing (6)](#letter--application-writing-6)
-  - [Previous Year Questions (6)](#previous-year-questions-6)
 - [Reading Comprehension (5)](#reading-comprehension-5)
-  - [Previous Year Questions (5)](#previous-year-questions-5)
 - [English Literature & Authors (1)](#english-literature--authors-1)
-  - [Previous Year Questions (1)](#previous-year-questions-1)
 
 <!-- TOC END -->
 
 ---
 
 ## Focus Writing (41)
-
-### Previous Year Questions (41)
 
 1. **Write an essay on: Impacts of Cashless Society** *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
 
@@ -1648,8 +1638,6 @@ visible immediately.
 
 ## English Grammar (30)
 
-### Previous Year Questions (30)
-
 1. **Write only the correct answers:** *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
    a) Choose the correct option: By the time we arrived, the film _________ (started / had started / has started)
    b) Fill in the blank with the correct preposition: She is good _________ solving problems.
@@ -2985,8 +2973,6 @@ wrong    : He need not to go.     /   He does not need go.
 
 ## Translation (20)
 
-### Previous Year Questions (20)
-
 1. **Translate the following passage into English:**
 "এক কুখ্যাত চোর একটি আঙুর ক্ষেতের পাশ দিয়ে যাচ্ছিল। উঁচুতে ঝুলানো আঙুর দেখে সে তা খাওয়ার চেষ্টা করল, কিন্তু বারবার চেষ্টা করেও ব্যর্থ হলো। অবশেষে সে হতাশ হয়ে চলে গেল। যাওয়ার সময় বলল, আঙুরগুলো আসলেও টক।" *[Officer (IT) 31 Jul 2026 bscs 01 (ET: N/A)]*
 
@@ -3808,8 +3794,6 @@ Ministry  of  Women  and  Children  Affairs
 
 ## Idioms & Phrases (9)
 
-### Previous Year Questions (9)
-
 1. **What is the meaning of “see eye to eye”?** *[BCC Assistant Programmer 11.11.2023 compact it 548 (ET: N/A)]*
 
 Answer: **"See eye to eye" means to agree completely with someone** — to share exactly the same opinion or point of view.
@@ -4173,8 +4157,6 @@ An eleventh-hour decision saved the company from closing.
 
 ## English Vocabulary & Antonyms (7)
 
-### Previous Year Questions (7)
-
 1. **What is the Opposite word of Transparent?** *[PGCB Assistant Engineer (CSE) 17.05.2024 compact it 402 (ET: BUET)]*
 
 Answer: The opposite of **transparent** is **opaque**.
@@ -4391,8 +4373,6 @@ remember      : it is -geneous, NOT -genious (that is "genius")
 - **Use word roots.** Most "difficult" English spellings become easy once the Greek or Latin parts are visible — *hetero/homo*, *geo*, *bio*, *tele*, *graph*, *photo*.
 
 ## Letter & Application Writing (6)
-
-### Previous Year Questions (6)
 
 1. **Write a letter to the editor of a Newspaper drawing public attention against the ‘Wide spread of corruption’ in every sphere of life.** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1463 (ET: N/A)], [ENGLISH, Subject Code: 102, Marks: 40 - Passport Office Assistant Programmer 2024 (ET: N/A)]*
 
@@ -4647,8 +4627,6 @@ Answer:
 
 ## Reading Comprehension (5)
 
-### Previous Year Questions (5)
-
 1. **Read the passage and answer the questions that follow:** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1463 (ET: N/A)], [ENGLISH, Subject Code: 102, Marks: 40 - Passport Office Assistant Programmer 2024 (ET: N/A)]*
 Various kinds of nuclear weapons have been produced in the past few years by many countries. There is a new and terrible development in the history of man. Very few events can be more frightful than nuclear war. In a nuclear war, most of the world’s population will be exterminated. The few living creatures that survive will be exposed to radiation or to electrical rays harmful to life. It has been said by scientists that many new diseases will be caused by radiation. There will also be an acute shortage of food. Most of the areas on which nuclear bombs have been dropped have been ruined. Therefore, the survivors of a nuclear war will be sick, hungry and homeless. It might be better, perhaps, to be killed in a nuclear war than to survive it. It would be better still for men to learn to live in peace with one another. If this can be achieved, there will be no nuclear wars.
 (a) What is the result of a nuclear war?
@@ -4760,8 +4738,6 @@ Step 5 : never add information that is not in the passage
 - **A note on the passage:** this argument is characteristic of the philosopher **Bertrand Russell**, who campaigned against nuclear weapons after the Second World War and co-signed the Russell–Einstein Manifesto of 1955.
 
 ## English Literature & Authors (1)
-
-### Previous Year Questions (1)
 
 1. **Who is the writer of “Gulliver's Travels”?** *[BWMRI Assistant Maintenance Engineer 2022 compact it 736 (ET: N/A)]*
 

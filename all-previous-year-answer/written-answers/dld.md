@@ -3,38 +3,23 @@
 
 - [Logic Gates & Universal Gates (34)](#logic-gates--universal-gates-34)
   - [Universal Gates (NAND & NOR) Proofs & Implementation (22)](#universal-gates-nand--nor-proofs--implementation-22)
-    - [Previous Year Questions (22)](#previous-year-questions-22)
   - [Basic Logic Gates, Boolean Circuits & Digital Fundamentals (12)](#basic-logic-gates-boolean-circuits--digital-fundamentals-12)
-    - [Previous Year Questions (12)](#previous-year-questions-12)
 - [Number Systems & Base Conversions (26)](#number-systems--base-conversions-26)
-  - [Previous Year Questions (26)](#previous-year-questions-26)
 - [Karnaugh Map (K-Map) (24)](#karnaugh-map-k-map-24)
   - [Karnaugh Map Simplification (21)](#karnaugh-map-simplification-21)
-    - [Previous Year Questions (21)](#previous-year-questions-21)
   - [Miscellaneous Off-Topic Content (3)](#miscellaneous-off-topic-content-3)
-    - [Previous Year Questions (3)](#previous-year-questions-3)
 - [Combinational Circuits (Adders, Encoders, MUX) (24)](#combinational-circuits-adders-encoders-mux-24)
   - [Adders & Custom Combinational Logic Design (12)](#adders--custom-combinational-logic-design-12)
-    - [Previous Year Questions (12)](#previous-year-questions-12-1)
   - [Multiplexers, Decoders & Displays (12)](#multiplexers-decoders--displays-12)
-    - [Previous Year Questions (12)](#previous-year-questions-12-2)
 - [Boolean Algebra & De Morgan’s Theorem (19)](#boolean-algebra--de-morgans-theorem-19)
-  - [Previous Year Questions (19)](#previous-year-questions-19)
 - [Sequential Circuits (Latches & Flip-Flops) (17)](#sequential-circuits-latches--flip-flops-17)
   - [Latch vs Flip-Flop Fundamentals (7)](#latch-vs-flip-flop-fundamentals-7)
-    - [Previous Year Questions (7)](#previous-year-questions-7)
   - [Counters & Clock Circuits (7)](#counters--clock-circuits-7)
-    - [Previous Year Questions (7)](#previous-year-questions-7-1)
   - [Combinational vs Sequential Circuits Comparison (3)](#combinational-vs-sequential-circuits-comparison-3)
-    - [Previous Year Questions (3)](#previous-year-questions-3-1)
 - [Logic Families (TTL vs CMOS) (6)](#logic-families-ttl-vs-cmos-6)
-  - [Previous Year Questions (6)](#previous-year-questions-6)
 - [2's Complement & Binary Arithmetic (4)](#2s-complement--binary-arithmetic-4)
-  - [Previous Year Questions (4)](#previous-year-questions-4)
 - [Number Systems & Codes (3)](#number-systems--codes-3)
-  - [Previous Year Questions (3)](#previous-year-questions-3-2)
 - [Finite State Machines (FSM) (1)](#finite-state-machines-fsm-1)
-  - [Previous Year Questions (1)](#previous-year-questions-1)
 
 <!-- TOC END -->
 
@@ -43,8 +28,6 @@
 ## Logic Gates & Universal Gates (34)
 
 ### Universal Gates (NAND & NOR) Proofs & Implementation (22)
-
-#### Previous Year Questions (22)
 
 1. **Draw the circuit schematic diagrams to build an Exclusive-OR (XOR) logic function using only universal NAND gates.** *[Officer (IT) 31 Jul 2026 bscs 02 (ET: N/A)]*
 
@@ -1478,8 +1461,6 @@ Answer: Universality of a logic gate
 
 ### Basic Logic Gates, Boolean Circuits & Digital Fundamentals (12)
 
-#### Previous Year Questions (12)
-
 1. **NOR গেইট এর দুটি ইনপুট a, b হলে আউটপুট x কত?** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1451 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) For a two-input NOR gate with inputs a and b, the output is
@@ -2211,8 +2192,6 @@ Answer: `Binary logic` uses only two values, 0 and 1, represented by two voltage
     - Summary: binary gives `maximum reliability for minimum hardware` — the cost (more digits needed, e.g. 255 needs 8 bits vs 3 decimal digits) is trivial next to the gain in accuracy and simplicity.
 
 ## Number Systems & Base Conversions (26)
-
-### Previous Year Questions (26)
 
 1. **ডেসিমেল ৬১ এর বাইনারি মান কত?** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1450 (ET: N/A)]*
 
@@ -3472,8 +3451,6 @@ Answer: Binary number system
 ## Karnaugh Map (K-Map) (24)
 
 ### Karnaugh Map Simplification (21)
-
-#### Previous Year Questions (21)
 
 1. **Simplify the following boolean expression using 4 variable K-map: F(A,B,C,D) = ∑ m(0,3,5,7,8,10,11,12,13,14,15). Draw the K-map grid, clearly show your groupings (loops), and write the final simplified Sum-of-Products (SOP) expression.** [SO IT 25-07-2026]
 
@@ -5028,8 +5005,6 @@ Answer: F(A, B, C, D) = ACD + AB + D' + AC'D
 
 ### Miscellaneous Off-Topic Content (3)
 
-#### Previous Year Questions (3)
-
 1. **Sentence correction -5** *[Bangladesh Bridge Authority Post: Assistant Programmer; Date: 12 July, 2025 Exam Taker: IBA; Written: 80 Marks Tech: 3*10=30, Non-Tech: Bangla 10, Math 10, English 15, GK 15 [bitbox it book 92]]*
 ক) (a+b)^4 - (a-b)^4 = 8ab(a^2+b^2) __(BARC Post: Programmer Exam Taker: BARC Time: 1 Hour; Date: 4 Oct, 2025 Full Marks: 40) [bitbox it book 161]__
 
@@ -5183,8 +5158,6 @@ Answer:
 ## Combinational Circuits (Adders, Encoders, MUX) (24)
 
 ### Adders & Custom Combinational Logic Design (12)
-
-#### Previous Year Questions (12)
 
 1. **A 3-bit input (ABC) is given to a combinational logic circuit. The output (D) should be 1 when the number of 1s in the input combination (ABC) is odd; otherwise, (D) should be 0. Construct the truth table and determine the Boolean expression for the output (D).** *[BUET Msc 03.10.2026 compact it 1465 (ET: BUET)]*
 
@@ -5956,8 +5929,6 @@ Answer: (Answered in English, as required for IT topics.) A 2-bit adder adds two
     - `n` full adders in a chain make an `n-bit ripple carry adder` (four form the 7483 IC), but delay grows with bit count since each stage waits for the previous carry — solved in wide adders by `carry look-ahead` logic. Setting `C0=1` with B complemented turns the same circuit into a subtractor (`A-B = A+B'+1`).
 
 ### Multiplexers, Decoders & Displays (12)
-
-#### Previous Year Questions (12)
 
 1. **What is the difference between a Multiplexer and a Demultiplexer? Explain one practical application of each in digital systems.** *[Officer (IT) 31 Jul 2026 bscs 02 (ET: N/A)]*
 
@@ -6794,8 +6765,6 @@ Answer: The function is
     - Method: put the higher-order variables on the select lines, split the truth table into one block per select value, and read off the remaining-variable pattern (`0`, `1`, a variable, or its complement) as each MUX input.
 
 ## Boolean Algebra & De Morgan’s Theorem (19)
-
-### Previous Year Questions (19)
 
 1. **(a) State De-Morgan’s law with an appropriate example.** *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 compact it 488 (ET: N/A)]*
 
@@ -7965,8 +7934,6 @@ Answer: The function is
 
 ### Latch vs Flip-Flop Fundamentals (7)
 
-#### Previous Year Questions (7)
-
 1. **What is Multiplexer? Difference between D latch and D flip-flop?** *[BCIC Assistant Programmer 14.02.2025 compact it 1328 (ET: BUET)]*
 
 Answer: Multiplexer
@@ -8357,8 +8324,6 @@ Answer: Both store one bit of data. The difference is `when` each responds to it
     - Latches are still used where area and power matter more than timing safety, for example in low-power pipelines — and every flip-flop is itself made of two of them.
 
 ### Counters & Clock Circuits (7)
-
-#### Previous Year Questions (7)
 
 1. **(b) Design a 4-bit ring counter using flip-flops. Write down its working principle using.** *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 compact it 687 (ET: N/A)]*
 
@@ -8753,8 +8718,6 @@ Answer: Synchronous
 
 ### Combinational vs Sequential Circuits Comparison (3)
 
-#### Previous Year Questions (3)
-
 1. **Difference between combinational and sequential circuits.** *[Bangladesh Livestock Research Institute Assistant Maintenance Engineer 20.05.2023 compact it 498 (ET: N/A)]*
 
 Answer: Combinational circuit
@@ -8931,8 +8894,6 @@ Answer: The main difference is `memory`. A combinational circuit has none; a seq
    *Feedback through memory → sequential. (Diagram: GeeksforGeeks, "Difference between Combinational and Sequential Circuit".)*
 
 ## Logic Families (TTL vs CMOS) (6)
-
-### Previous Year Questions (6)
 
 1. **(c) Compare TTL and CMOS logic family in terms of-** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1351 (ET: N/A)]*
  * **(i) Speed**
@@ -9142,8 +9103,6 @@ Answer: What an IC is
    - Result: a discrete gate may dissipate tens of milliwatts, while an equivalent CMOS gate on-chip dissipates nanowatts idle — this is what makes battery-powered devices possible.
 
 ## 2's Complement & Binary Arithmetic (4)
-
-### Previous Year Questions (4)
 
 1. **2-এর পরিপূরক পদ্ধতি কী? 2-এর পরিপূরক পদ্ধতি ব্যবহার করে (-15)_{10} থেকে (+11)_{10} বিয়োগ করুন।** *[18th NTRCA Assistant Teacher (ICT) 12.07.2024 compact it 406 (ET: N/A)]*
 
@@ -9383,8 +9342,6 @@ Answer: The number of bit positions in which two numbers differ is called their 
 
 ## Number Systems & Codes (3)
 
-### Previous Year Questions (3)
-
 1. **X = 00110, Y = 11100 are represented in 5-bit signed 2's complement system. Then their sum X + Y in 6-bit signed 2's complemented representation is? (05)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 310]]*
 
     Answer: **The answer is `000010`.**
@@ -9566,8 +9523,6 @@ Answer: 2's complement is the standard way computers store negative numbers. The
     - Quick check: 425 ÷ 16 = 26 remainder 9; 26 ÷ 16 = 1 remainder 10 (A); 1 ÷ 16 = 0 remainder 1 → **1A9** ✓
 
 ## Finite State Machines (FSM) (1)
-
-### Previous Year Questions (1)
 
 1. **A traffic signal cycles from RED to YELLOW, YELLOW to GREEN and GREEN to RED. In each cycle RED is turned for 100 seconds, YELLOW is turned for 40 seconds and GREEN is turned for 80 seconds. The traffic has to be implemented using FSM. The only input to this FSM is a clock of 10 second period. The minimum number of flip-flops require to implement this FSM is?** *[Bangladesh Oil Gas Mineral Corporation (PetroBangla) Assistant Manager (CSE/IT) 31.06.2024 compact it 1455 (ET: BUET)]*
 

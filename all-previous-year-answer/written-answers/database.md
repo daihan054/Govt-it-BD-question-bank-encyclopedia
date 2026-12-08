@@ -3,59 +3,33 @@
 
 - [SQL Queries (99)](#sql-queries-99)
   - [SQL Query Writing Practice (85)](#sql-query-writing-practice-85)
-    - [Previous Year Questions (85)](#previous-year-questions-85)
   - [SQL Output Analysis & Query Tracing (8)](#sql-output-analysis--query-tracing-8)
-    - [Previous Year Questions (8)](#previous-year-questions-8)
   - [Views, DDL & Relational Algebra Concepts (6)](#views-ddl--relational-algebra-concepts-6)
-    - [Previous Year Questions (6)](#previous-year-questions-6)
 - [Keys in DBMS (34)](#keys-in-dbms-34)
-  - [Previous Year Questions (34)](#previous-year-questions-34)
 - [DBMS Architecture & Features (26)](#dbms-architecture--features-26)
   - [DBMS Fundamentals & Advantages (13)](#dbms-fundamentals--advantages-13)
-    - [Previous Year Questions (13)](#previous-year-questions-13)
   - [Database Administrator Roles & Responsibilities (6)](#database-administrator-roles--responsibilities-6)
-    - [Previous Year Questions (6)](#previous-year-questions-6-1)
   - [DBMS Architecture (3-Tier, Client-Server, Data Independence, Schema) (4)](#dbms-architecture-3-tier-client-server-data-independence-schema-4)
-    - [Previous Year Questions (4)](#previous-year-questions-4)
   - [Table vs View & Materialized View (3)](#table-vs-view--materialized-view-3)
-    - [Previous Year Questions (3)](#previous-year-questions-3)
 - [ER Diagram & Database Design (26)](#er-diagram--database-design-26)
-  - [Previous Year Questions (26)](#previous-year-questions-26)
 - [Normalization & Database Design (23)](#normalization--database-design-23)
   - [Normalization Concepts (1NF/2NF/3NF/BCNF, Functional Dependency) (22)](#normalization-concepts-1nf2nf3nfbcnf-functional-dependency-22)
-    - [Previous Year Questions (22)](#previous-year-questions-22)
   - [Off-topic / Misplaced (duplicate ER-diagram question) (1)](#off-topic--misplaced-duplicate-er-diagram-question-1)
-    - [Previous Year Questions (1)](#previous-year-questions-1)
 - [SQL Commands (DDL, DML, DCL, TCL) (19)](#sql-commands-ddl-dml-dcl-tcl-19)
-  - [Previous Year Questions (19)](#previous-year-questions-19)
 - [Transaction Management & ACID Properties (17)](#transaction-management--acid-properties-17)
-  - [Previous Year Questions (17)](#previous-year-questions-17)
 - [Relational Data Model & ER Relationships (14)](#relational-data-model--er-relationships-14)
-  - [Previous Year Questions (14)](#previous-year-questions-14)
 - [Indexing & Query Optimization (B-Tree, B+ Tree) (10)](#indexing--query-optimization-b-tree-b-tree-10)
-  - [Previous Year Questions (10)](#previous-year-questions-10)
 - [Data Warehousing, Data Mining & Business Intelligence (9)](#data-warehousing-data-mining--business-intelligence-9)
-  - [Previous Year Questions (9)](#previous-year-questions-9)
 - [Database Backup & Disaster Recovery (9)](#database-backup--disaster-recovery-9)
-  - [Previous Year Questions (9)](#previous-year-questions-9-1)
 - [PL/SQL & Database Triggers (7)](#plsql--database-triggers-7)
-  - [Previous Year Questions (7)](#previous-year-questions-7)
 - [SQL Joins & Operations (7)](#sql-joins--operations-7)
-  - [Previous Year Questions (7)](#previous-year-questions-7-1)
 - [Distributed & Parallel Databases (5)](#distributed--parallel-databases-5)
-  - [Previous Year Questions (5)](#previous-year-questions-5)
 - [Database Design & Data Types (3)](#database-design--data-types-3)
-  - [Previous Year Questions (3)](#previous-year-questions-3-1)
 - [NoSQL, NewSQL & Modern Databases (2)](#nosql-newsql--modern-databases-2)
-  - [Previous Year Questions (2)](#previous-year-questions-2)
 - [Database Connectivity (JDBC) (2)](#database-connectivity-jdbc-2)
-  - [Previous Year Questions (2)](#previous-year-questions-2-1)
 - [Relational Keys (Candidate, Super, Primary, Foreign Key) (1)](#relational-keys-candidate-super-primary-foreign-key-1)
-  - [Previous Year Questions (1)](#previous-year-questions-1-1)
 - [Indexing in DBMS (1)](#indexing-in-dbms-1)
-  - [Previous Year Questions (1)](#previous-year-questions-1-2)
 - [Keys, Constraints & Database Objects (1)](#keys-constraints--database-objects-1)
-  - [Previous Year Questions (1)](#previous-year-questions-1-3)
 
 <!-- TOC END -->
 
@@ -64,8 +38,6 @@
 ## SQL Queries (99)
 
 ### SQL Query Writing Practice (85)
-
-#### Previous Year Questions (85)
 
 1. **Write an SQL query to retrieve employees whose salary is greater than the average salary of their respective department from an employees table (Columns: employee_id, name, salary, department).** *[Combined Bank Assistant Network Engineer 16-10-2026]*
 
@@ -6390,8 +6362,6 @@ Answer: The modifier used to remove duplicate rows is `DISTINCT`.
 
 ### SQL Output Analysis & Query Tracing (8)
 
-#### Previous Year Questions (8)
-
 1. **Given the following two tables (Students and Marks) in a database, write down the output of the given SQL queries and write down the SQL queries for the outputs:** *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 compact it 1344 (ET: N/A)]*
 
 | Students |  |
@@ -7046,8 +7016,6 @@ SELECT *FROM students ORDER BY ID, NAME DESC
 
 ### Views, DDL & Relational Algebra Concepts (6)
 
-#### Previous Year Questions (6)
-
 1. **$\Pi_{\text{s.name, s.id}}(\sigma_{\text{d.name='ECE'}}(\text{Student } s \bowtie_{\text{s.dept\_id=d.dept\_id}} \text{Department } d))$ Write the equivalent SQL query for the given relational algebra expression.** *[BUET Msc 03.10.2026 compact it 1465 (ET: BUET)]*
 
    Answer: Read a relational algebra expression **from the inside outwards** — the innermost operation runs first.
@@ -7503,8 +7471,6 @@ Answer:
     - The general translation rule: `σ` becomes `WHERE`, `π` becomes the `SELECT` list, `⋈` becomes `JOIN`, and `G` becomes `GROUP BY` with an aggregate. Aggregate conditions become `HAVING`, as in part (i). <!-- verify -->
 
 ## Keys in DBMS (34)
-
-### Previous Year Questions (34)
 
 1. **Difference Between Primary Key, Foreign Key, Candidate Key.** *[BEPRC Assistant Programmer 08.08.2026 (ET: N/A)]*
 
@@ -9058,8 +9024,6 @@ Answer:
 
 ### DBMS Fundamentals & Advantages (13)
 
-#### Previous Year Questions (13)
-
 1. **(a) DBMS এর মূল বৈশিষ্ট্য লিখুন। (b) HTTP ও HTTPS প্রোটোকলের মধ্যে সুরক্ষার দিক থেকে পার্থক্য ব্যাখ্যা করুন।** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1464 (ET: N/A)]*
 
    Answer:
@@ -9508,8 +9472,6 @@ Answer:
 
 ### Database Administrator Roles & Responsibilities (6)
 
-#### Previous Year Questions (6)
-
 1. **(ক) একজন ডাটাবেস এডমিন এর কাজ কী? কিছু ডাটাবেস সিস্টেম অ্যাপ্লিকেশনের নাম লিখুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 compact it 625 (ET: N/A)]*
 
    Answer:
@@ -9704,8 +9666,6 @@ Answer:
     - These functions are carried out by the `Database Administrator (DBA)`. In large organisations the role splits into System DBA, Application DBA, Database Architect and Performance Analyst.
 
 ### DBMS Architecture (3-Tier, Client-Server, Data Independence, Schema) (4)
-
-#### Previous Year Questions (4)
 
 1. **(খ) Centralized System ও Client Server System সম্পর্কে সচিত্র বর্ণনা করুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 compact it 612 (ET: N/A)]*
 
@@ -9914,8 +9874,6 @@ Answer:
 
 ### Table vs View & Materialized View (3)
 
-#### Previous Year Questions (3)
-
 1. **(ii) Database এর Table and View এর মধ্যে পার্থক্য লিখুন। E-R diagram এর প্রয়োজনীয়তা লিখুন।** *[BPSC Assistant Programmer (Ministry of Commerce) 2021 compact it 785 (ET: N/A)]*
 
     Answer:
@@ -10085,8 +10043,6 @@ Answer:
     - Note that a plain view containing `GROUP BY`, as `branch_totals` does, is **non-updatable** — you cannot `INSERT` or `UPDATE` through it.
 
 ## ER Diagram & Database Design (26)
-
-### Previous Year Questions (26)
 
 1. **Given the entities: Course (c_id, c_name, total_credit) and Program (prog_no, prog_name). Assuming a relationship where a Course can be part of multiple Programs, but a Program contains only one Course:** *[BUET Msc 03.10.2026 compact it 1465 (ET: BUET)]*
     (a) Draw an ER Diagram (ERD).
@@ -11788,8 +11744,6 @@ Answer:
 
 ### Normalization Concepts (1NF/2NF/3NF/BCNF, Functional Dependency) (22)
 
-#### Previous Year Questions (22)
-
 1. **What is Normalization? How do 1NF and 2NF work in a database? Give examples.** *[Senior Officer IT (Job ID: 10225) Date: 22-05-2026 (ET: N/A)]*
 
 Answer:
@@ -13417,8 +13371,6 @@ Answer: The properties a database gains from normalisation are the guarantees th
 
 ### Off-topic / Misplaced (duplicate ER-diagram question) (1)
 
-#### Previous Year Questions (1)
-
 1. **(a) Draw an E-R diagram of a Library Management System. Where** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 74]]*
 (i) A library has multiple books. (ii) Each book can have multiple copies.
 
@@ -13474,8 +13426,6 @@ Answer:
     - `BOOK_COPY` to `MEMBER` via `LOAN`: Many-to-Many resolved through loan issue records.
 
 ## SQL Commands (DDL, DML, DCL, TCL) (19)
-
-### Previous Year Questions (19)
 
 1. **Example Query of DDL, DML, DCL.** *[BEPRC Assistant Programmer 08.08.2026 (ET: N/A)]*
 
@@ -14346,8 +14296,6 @@ Answer:
 
 ## Transaction Management & ACID Properties (17)
 
-### Previous Year Questions (17)
-
 1. **A banking transaction debits money from one account but fails to credit it to the recipient's account. Which ACID property is violated, and how can the database system handle this situation to ensure transaction consistency?** *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
 
    Answer: The **Atomicity** property is violated (which in turn breaks **Consistency** if left unfixed). A database handles this by wrapping both steps in one transaction and running a **ROLLBACK** as soon as the credit step fails.
@@ -15217,8 +15165,6 @@ Answer:
 
 ## Relational Data Model & ER Relationships (14)
 
-### Previous Year Questions (14)
-
 1. **What are the different types of relationships in a relational database? Explain each with examples.** *[Combined Bank Officer (IT) 09.05.2026 debug it (ET: N/A)]*
 
    Answer: In a relational database a `relationship` is an association between two tables, created with a `foreign key`. There are three kinds, decided by the `cardinality` — the maximum number of times an entity can take part.
@@ -15968,8 +15914,6 @@ Answer:
 
 ## Indexing & Query Optimization (B-Tree, B+ Tree) (10)
 
-### Previous Year Questions (10)
-
 1. **How indexing improve query performance?** *[Bangladesh Satellite Company Limited Assistant Engineer (CSE) 23.08.2025 compact it 1431 (ET: BUET)]*
 
    Answer: An `index` is a data structure that speeds up data retrieval by **reducing the number of disk accesses** needed to find a record. Without one the database must scan the whole table.
@@ -16454,8 +16398,6 @@ Answer:
 
 ## Data Warehousing, Data Mining & Business Intelligence (9)
 
-### Previous Year Questions (9)
-
 1. **Differentiate among Database, Data Warehouse and Data Mining with real world example.** *[Combined Bank Senior Officer (IT) 13.10.2023 compact it 517 (ET: MIST)]*
 
    Answer: The three belong to different stages of the same journey — a `database` **runs** the business, a `data warehouse` **stores its history**, and `data mining` **finds patterns** in that history.
@@ -16787,8 +16729,6 @@ Answer:
    - Together they form a star schema: one central fact table surrounded by its dimension tables, which is the standard layout for a data warehouse.
 
 ## Database Backup & Disaster Recovery (9)
-
-### Previous Year Questions (9)
 
 1. **Differentiate between full, incremental, and differential backups, and recommend a backup strategy for a bank that needs to minimize data loss and recovery time.** *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
 
@@ -17176,8 +17116,6 @@ Answer:
     - A transaction still in flight when the server dies was never committed, so losing it is correct — that is `atomicity` working as designed. Zero data loss refers only to **committed** transactions.
 
 ## PL/SQL & Database Triggers (7)
-
-### Previous Year Questions (7)
 
 1. **Explain Database Trigger with example.** *[DPDC Assistant Engineer (CSE) 17.10.2025 compact it 1453 (ET: N/A)]*
 
@@ -17674,8 +17612,6 @@ Answer:
    - For a large table, Method 1 is far faster: one SQL statement instead of a row-by-row loop. The PL/SQL version is shown because the question asks for a *program*, and because it demonstrates cursors and exception handling.
 
 ## SQL Joins & Operations (7)
-
-### Previous Year Questions (7)
 
 1. **Which join is used for including not matching all records with output?** *[BCC Assistant Programmer 11.11.2023 compact it 548 (ET: N/A)]*
 
@@ -18175,8 +18111,6 @@ Answer:
 
 ## Distributed & Parallel Databases (5)
 
-### Previous Year Questions (5)
-
 1. **(খ) Speedup এবং Scaleup চিত্রসহ ব্যাখ্যা করুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 compact it 613 (ET: N/A)]*
 
    Answer: Speedup and scaleup are the two standard measures used to judge how well a parallel or distributed database performs as resources are added.
@@ -18382,8 +18316,6 @@ Answer:
 
 ## Database Design & Data Types (3)
 
-### Previous Year Questions (3)
-
 1. **An institute wants to create a database table named STUDENT to store student information. The table should include the columns Roll Number, Name, Department, Email, and Admission Date. Specify the most appropriate SQL data type for each column and identify which column should be defined as the Primary Key, giving a brief justification for your choice.** *[Officer (IT) 31 Jul 2026 bscs 03 (ET: N/A)]*
 
     Answer: Choosing the right data type matters: it saves storage, blocks impossible values, and keeps sorting and arithmetic correct.
@@ -18574,8 +18506,6 @@ Answer:
 
 ## NoSQL, NewSQL & Modern Databases (2)
 
-### Previous Year Questions (2)
-
 1. **What are the limitations of DBMS and how to related newsql with SQL and No-SQL.** *[Islami Bank PLC Quality Assurance (QA) Engineer 14.03.2025 compact it 1332 (ET: BUET)]*
 
    Answer: **Limitations of a traditional DBMS (relational)**
@@ -18674,8 +18604,6 @@ Answer:
    *The **CAP theorem** is why the two families differ. A relational database chooses **consistency** and gives ACID, fixed schemas, SQL and joins — ideal for banking. A NoSQL store usually chooses **availability** and gives BASE semantics, flexible or schema-less documents, horizontal scaling and no joins — ideal for huge, fast-changing, loosely structured data. Neither is better; they sit on different corners of the triangle. (Diagram: GeeksforGeeks, "CAP Theorem".)*
 
 ## Database Connectivity (JDBC) (2)
-
-### Previous Year Questions (2)
 
 1. **What is JDBC? Explain the steps required to connect a Java application to a MySQL database.** *[Officer (IT) 31 Jul 2026 bscs 02 (ET: N/A)]*
 
@@ -18852,8 +18780,6 @@ Answer:
 
 ## Relational Keys (Candidate, Super, Primary, Foreign Key) (1)
 
-### Previous Year Questions (1)
-
 1. **Employee table( NID, Company_ID, Name, Mobile Number). Assume every record has a unique Mobile number. Find the number of super key, candidate key. And give example of two candidate key.** *[PGCB Assistant Engineer (CSE) 17.05.2024 compact it 399 (ET: BUET)]*
 
    Answer: NID (National ID) and Mobile Number are each guaranteed unique per person, so both qualify as minimal unique identifiers.
@@ -18874,8 +18800,6 @@ Answer:
 
 ## Indexing in DBMS (1)
 
-### Previous Year Questions (1)
-
 1. **সূচকের ধরন কি? এখানে প্রশ্নের উত্তর বিষয়ভিত্তিক প্রকার লেখ।** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1464 (ET: N/A)]*
 
    Answer: An index is a data structure that speeds up row lookup on a table, at the cost of extra storage and slower writes.
@@ -18889,8 +18813,6 @@ Answer:
    - Multilevel index - an index built on top of another index, used when the first-level index itself grows too large for memory; a B+ tree is the standard multilevel structure used in real databases.
 
 ## Keys, Constraints & Database Objects (1)
-
-### Previous Year Questions (1)
 
 1. **(d) What are the purpose of Primary Key and Foreign Key in context with ‘Relational Database’? Write in short with examples. [5 marks]** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 334-335]]*
 

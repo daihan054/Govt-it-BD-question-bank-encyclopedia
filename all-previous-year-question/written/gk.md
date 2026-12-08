@@ -3,40 +3,23 @@
 
 - [Bangladesh Affairs (117)](#bangladesh-affairs-117)
   - [Liberation War & Bangabandhu History (39)](#liberation-war--bangabandhu-history-39)
-    - [Previous Year Questions (39)](#previous-year-questions-39)
   - [Geography & Natural Resources (16)](#geography--natural-resources-16)
-    - [Previous Year Questions (16)](#previous-year-questions-16)
   - [Constitution, Politics & Governance (13)](#constitution-politics--governance-13)
-    - [Previous Year Questions (13)](#previous-year-questions-13)
   - [Economy, Banking & Institutions (13)](#economy-banking--institutions-13)
-    - [Previous Year Questions (13)](#previous-year-questions-13-1)
   - [Culture, Literature & Awards (10)](#culture-literature--awards-10)
-    - [Previous Year Questions (10)](#previous-year-questions-10)
   - [ICT & Digital Bangladesh (9)](#ict--digital-bangladesh-9)
-    - [Previous Year Questions (9)](#previous-year-questions-9)
   - [Current Affairs & Miscellaneous (9)](#current-affairs--miscellaneous-9)
-    - [Previous Year Questions (9)](#previous-year-questions-9-1)
   - [Energy & Power Sector (6)](#energy--power-sector-6)
-    - [Previous Year Questions (6)](#previous-year-questions-6)
   - [Sports (2)](#sports-2)
-    - [Previous Year Questions (2)](#previous-year-questions-2)
 - [International Affairs (73)](#international-affairs-73)
   - [International Organizations & Abbreviations (20)](#international-organizations--abbreviations-20)
-    - [Previous Year Questions (20)](#previous-year-questions-20)
   - [Global Economy & Development (13)](#global-economy--development-13)
-    - [Previous Year Questions (13)](#previous-year-questions-13-2)
   - [World Geography (12)](#world-geography-12)
-    - [Previous Year Questions (12)](#previous-year-questions-12)
   - [History, Civilization & Personalities (12)](#history-civilization--personalities-12)
-    - [Previous Year Questions (12)](#previous-year-questions-12-1)
   - [Current Conflicts & Geopolitics (9)](#current-conflicts--geopolitics-9)
-    - [Previous Year Questions (9)](#previous-year-questions-9-2)
   - [Sports (7)](#sports-7)
-    - [Previous Year Questions (7)](#previous-year-questions-7)
 - [Everyday Science & Environment (23)](#everyday-science--environment-23)
-  - [Previous Year Questions (23)](#previous-year-questions-23)
 - [Banking & ICT Abbreviations (8)](#banking--ict-abbreviations-8)
-  - [Previous Year Questions (8)](#previous-year-questions-8)
 
 <!-- TOC END -->
 
@@ -45,8 +28,6 @@
 ## Bangladesh Affairs (117)
 
 ### Liberation War & Bangabandhu History (39)
-
-#### Previous Year Questions (39)
 
 1. Who is the architect of the National Martyrs' Memorial in Savar? [SO IT 25-07-2026]
 
@@ -128,8 +109,6 @@
 
 ### Geography & Natural Resources (16)
 
-#### Previous Year Questions (16)
-
 1. **Where is the Shaat Gombuj Mosque (ষাট গম্বুজ মসজিদ) located in Bangladesh?** *[Combined Bank Assistant Network Engineer 16-10-2026]*
 
 2. Which river is known as the "Lifeline of Bangladesh"? *[Officer (IT) 31 Jul 2026 bscs 01 (ET: N/A)]*
@@ -164,8 +143,6 @@
 
 ### Constitution, Politics & Governance (13)
 
-#### Previous Year Questions (13)
-
 1. **What are the fundamental principles of the Bangladesh Constitution (BD Constitution principles)?** *[Combined Bank Assistant Network Engineer 16-10-2026]*
 
 2. **প্রধান উপদেষ্টা জুলাই সনদে কত তারিখে স্বাক্ষর করেন?** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1450 (ET: N/A)]*
@@ -193,8 +170,6 @@
 13. **৯. বাংলাদেশের রাষ্ট্রপ্রধান এর নাম কি?** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 946 (ET: N/A)]*
 
 ### Economy, Banking & Institutions (13)
-
-#### Previous Year Questions (13)
 
 1. **How many foreign commercial banks are currently operating in Bangladesh?** *[Combined Bank Assistant Network Engineer 16-10-2026]*
 
@@ -224,8 +199,6 @@
 
 ### Culture, Literature & Awards (10)
 
-#### Previous Year Questions (10)
-
 1. **জাতীয় সংগীত এর প্রথম কত লাইন পরিবেশন করা হয়?** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1450 (ET: N/A)]*
 
 2. **২০২৫ সালে প্রতিবাদী তারুণ্য ক্ষেত্রে "স্বাধীনতা পুরস্কার" কাকে প্রদান করা হয়?** *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 compact it 1349 (ET: N/A)]*
@@ -248,8 +221,6 @@
 
 ### ICT & Digital Bangladesh (9)
 
-#### Previous Year Questions (9)
-
 1. What is the name of the first submarine communications cable system that Bangladesh is connected to? [SO IT 25-07-2026]
 
 2. **স্মার্ট বাংলাদেশের মূল স্তম্ভ কোনগুলো এবং সেগুলো কী?** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1464 (ET: N/A)]*
@@ -269,8 +240,6 @@
 9. **২০. সাবমেরিন কেবল নেটওয়ার্কের সাথে বাংলাদেশ যুক্ত হয়েছে কত সালে?** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 compact it 942 (ET: N/A)]*
 
 ### Current Affairs & Miscellaneous (9)
-
-#### Previous Year Questions (9)
 
 1. **FTR এবং TIP এর পার্থক্য উল্লেখ করে এদের মধ্যে পার্থক্য কি?** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1464 (ET: N/A)]*
 
@@ -292,8 +261,6 @@
 
 ### Energy & Power Sector (6)
 
-#### Previous Year Questions (6)
-
 1. **In which year did the first coal-fired Ultra Super Critical Thermal Power Plant start the commercial power supply to the national grid of Bangladesh?** *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 compact it 429 (ET: BIBM)]*
 
 2. **মাথাপিছু বিদ্যুৎ শক্তির ফর্মুলা লিখুন।** *[PGCB Assistant Engineer (CSE) 17.05.2024 compact it 402 (ET: BUET)]*
@@ -308,8 +275,6 @@
 
 ### Sports (2)
 
-#### Previous Year Questions (2)
-
 1. **বাংলাদেশ কত সালে টেস্ট ক্রিকেটের মর্যাদা পায়?** *[Ministry of Land Assistant Maintenance Engineer 2023 compact it 597 (ET: N/A)]*
 
 2. **৬. T-20 World Cup এ বাংলাদেশ মূল পর্বে কয়টি ম্যাচ জয়লাভ করেছে।** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 946 (ET: N/A)]*
@@ -317,8 +282,6 @@
 ## International Affairs (73)
 
 ### International Organizations & Abbreviations (20)
-
-#### Previous Year Questions (20)
 
 1. What is the name of the international organization that monitors global health standards and coordinates the response to pandemics? *[Officer (IT) 31 Jul 2026 bscs 01 (ET: N/A)]*
 
@@ -362,8 +325,6 @@
 
 ### Global Economy & Development (13)
 
-#### Previous Year Questions (13)
-
 1. **সবুজ গ্রিন হাউস গ্যাসের প্রভাবের LDC এর ভূমিকা কী?** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1464 (ET: N/A)]*
 
 2. **SDG কী? এর কয়টি লক্ষ্যমাত্রা রয়েছে? যে কোন ১০টি লক্ষ্যমাত্রার নাম লিখুন।** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1358 (ET: N/A)]*
@@ -392,8 +353,6 @@
 
 ### World Geography (12)
 
-#### Previous Year Questions (12)
-
 1. **The Durand Line separates which two countries?** *[Combined Bank Assistant Network Engineer 16-10-2026]*
 
 2. Which country has the world's longest coastline? *[Officer (IT) 31 Jul 2026 bscs 01 (ET: N/A)]*
@@ -419,8 +378,6 @@
 12. **৭. সোয়াজিল্যান্ড কোন মহাদেশে অবস্থিত?** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 946 (ET: N/A)]*
 
 ### History, Civilization & Personalities (12)
-
-#### Previous Year Questions (12)
 
 1. **Which city was the first paperless city in the world?** *[Combined Bank Assistant Network Engineer 16-10-2026]*
 
@@ -448,8 +405,6 @@
 
 ### Current Conflicts & Geopolitics (9)
 
-#### Previous Year Questions (9)
-
 1. **Which is China's first domestically developed aircraft carrier?** *[Combined Bank Assistant Network Engineer 16-10-2026]*
 
 2. **ভারত-চীন যুদ্ধ কত সালে হয়?** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1450 (ET: N/A)]*
@@ -470,8 +425,6 @@
 
 ### Sports (7)
 
-#### Previous Year Questions (7)
-
 1. **2026 সালে ফিফা ফুটবল বিশ্বকাপ কোথায় হবে?** *[PGCB Assistant Engineer (CSE) 17.05.2024 compact it 402 (ET: BUET)]*
 
 2. **Carlos Ancelotti কোন দেশের কোন ক্লাবের ম্যানেজার?** *[PGCB Assistant Engineer (CSE) 17.05.2024 compact it 402 (ET: BUET)]*
@@ -487,8 +440,6 @@
 7. **Which city of China, the Asian Olympic be held in 2023?** *[Combined Bank Senior Officer (IT) 13.10.2023 compact it 521 (ET: MIST)]*
 
 ## Everyday Science & Environment (23)
-
-### Previous Year Questions (23)
 
 1. **In which continent was COP30 held?** *[Combined Bank Assistant Network Engineer 16-10-2026]*
 
@@ -537,8 +488,6 @@
 23. **২০. আইনস্টাইনকে বিংশশতাব্দীর সর্বশ্রেষ্ঠ বিজ্ঞানী বলা হয় কেন?** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 compact it 670 (ET: N/A)]*
 
 ## Banking & ICT Abbreviations (8)
-
-### Previous Year Questions (8)
 
 1. What is the full form of NPSB in the banking sector of Bangladesh? [SO IT 25-07-2026]
 

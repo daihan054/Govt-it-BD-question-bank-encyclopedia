@@ -3,45 +3,25 @@
 
 - [Artificial Intelligence & Machine Learning (23)](#artificial-intelligence--machine-learning-23)
   - [Cybersecurity & Information Security (6)](#cybersecurity--information-security-6)
-    - [Previous Year Questions (6)](#previous-year-questions-6)
   - [Machine Learning Concepts (4)](#machine-learning-concepts-4)
-    - [Previous Year Questions (4)](#previous-year-questions-4)
   - [Mathematics & Aptitude (3)](#mathematics--aptitude-3)
-    - [Previous Year Questions (3)](#previous-year-questions-3)
   - [Writing & Composition (3)](#writing--composition-3)
-    - [Previous Year Questions (3)](#previous-year-questions-3-1)
   - [Software Engineering & Programming Concepts (2)](#software-engineering--programming-concepts-2)
-    - [Previous Year Questions (2)](#previous-year-questions-2)
   - [Algorithms & Problem Solving (2)](#algorithms--problem-solving-2)
-    - [Previous Year Questions (2)](#previous-year-questions-2-1)
   - [Database Concepts (1)](#database-concepts-1)
-    - [Previous Year Questions (1)](#previous-year-questions-1)
   - [General Knowledge & Trivia (1)](#general-knowledge--trivia-1)
-    - [Previous Year Questions (1)](#previous-year-questions-1-1)
   - [Digital Communication & Modulation (1)](#digital-communication--modulation-1)
-    - [Previous Year Questions (1)](#previous-year-questions-1-2)
 - [Artificial Intelligence & Expert Systems (9)](#artificial-intelligence--expert-systems-9)
-  - [Previous Year Questions (9)](#previous-year-questions-9)
 - [Generative AI & Explainable AI (XAI) (9)](#generative-ai--explainable-ai-xai-9)
-  - [Previous Year Questions (9)](#previous-year-questions-9-1)
 - [Deep Learning & Neural Networks (ANN, CNN, RNN) (8)](#deep-learning--neural-networks-ann-cnn-rnn-8)
-  - [Previous Year Questions (8)](#previous-year-questions-8)
 - [Machine Learning Paradigms (Supervised vs Unsupervised) (6)](#machine-learning-paradigms-supervised-vs-unsupervised-6)
-  - [Previous Year Questions (6)](#previous-year-questions-6-1)
 - [Model Evaluation & Datasets (6)](#model-evaluation--datasets-6)
-  - [Previous Year Questions (6)](#previous-year-questions-6-2)
 - [Supervised Learning (Decision Trees) (4)](#supervised-learning-decision-trees-4)
-  - [Previous Year Questions (4)](#previous-year-questions-4-1)
 - [Advanced Machine Learning & Deep Learning (RL, DL, Federated Learning) (3)](#advanced-machine-learning--deep-learning-rl-dl-federated-learning-3)
-  - [Previous Year Questions (3)](#previous-year-questions-3-2)
 - [Overfitting, Underfitting & Model Generalization (3)](#overfitting-underfitting--model-generalization-3)
-  - [Previous Year Questions (3)](#previous-year-questions-3-3)
 - [Search Algorithms (Informed vs Uninformed Search) (2)](#search-algorithms-informed-vs-uninformed-search-2)
-  - [Previous Year Questions (2)](#previous-year-questions-2-2)
 - [Association Rule Learning (Market Basket Analysis) (1)](#association-rule-learning-market-basket-analysis-1)
-  - [Previous Year Questions (1)](#previous-year-questions-1-3)
 - [Clustering & Unsupervised Learning (K-Means, Hierarchical) (1)](#clustering--unsupervised-learning-k-means-hierarchical-1)
-  - [Previous Year Questions (1)](#previous-year-questions-1-4)
 
 <!-- TOC END -->
 
@@ -50,8 +30,6 @@
 ## Artificial Intelligence & Machine Learning (23)
 
 ### Cybersecurity & Information Security (6)
-
-#### Previous Year Questions (6)
 
 1. **Explain Different types of Cyber-attack.** *[Dhaka Power Distribution Company (DPDC) Post: Junior Assistant Manager Exam Taker: BUET Date: 27.06.2025 [bitbox it book 84-85]]*
 
@@ -320,8 +298,6 @@
 
 ### Machine Learning Concepts (4)
 
-#### Previous Year Questions (4)
-
 1. **What is the difference between Supervised and Unsupervised learning?** *[Dhaka Power Distribution Company (DPDC) Post: Junior Assistant Manager Exam Taker: BUET Date: 27.06.2025 [bitbox it book 82]]*
 
    Answer: The difference comes down to one question: **does the training data come with the correct answers attached?** In supervised learning it does; in unsupervised learning it does not.
@@ -504,8 +480,6 @@
 - The trade-off runs in one direction: as you move inward from AI to DL, you need **more data and more computing power** but **less human feature engineering**, and the model becomes **harder to explain**.
 
 ### Mathematics & Aptitude (3)
-
-#### Previous Year Questions (3)
 
 1. **A box contains 10 red and 10 black marbles. If you close your eyes and pick 3 marbles, what is the probability that all 3 marbles will be black?** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 441]]*
 
@@ -704,8 +678,6 @@
 
 ### Writing & Composition (3)
 
-#### Previous Year Questions (3)
-
 1. **Letter your younger brother about the importance of vocational training.** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 357]]*
 
     Answer:
@@ -805,8 +777,6 @@
    AI নিজে ভালোও নয়, মন্দও নয় — এটি একটি শক্তিশালী হাতিয়ার মাত্র। এর সুফল নির্ভর করে আমরা কীভাবে ব্যবহার করছি তার উপর। প্রযুক্তিগত দক্ষতা ও নৈতিক মূল্যবোধের সুষম সমন্বয়ই কেবল AI-এর নিরাপদ, ন্যায়সঙ্গত ও টেকসই বিকাশ নিশ্চিত করতে পারে।
 
 ### Software Engineering & Programming Concepts (2)
-
-#### Previous Year Questions (2)
 
 1. **(c) What are the main components of flowchart? [5 marks]** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 334]]*
 
@@ -913,8 +883,6 @@
    - A good test case is `repeatable` — any tester following the steps must get the same result, which is why the pre-condition and the exact test data are written down.
 
 ### Algorithms & Problem Solving (2)
-
-#### Previous Year Questions (2)
 
 1. **You have 1Gb data, but your computer can handle 64 kb data at a time. No how can you sort them. Explain your answer and write the pseudocode of the sorting code.** *[National Skills Development Authority – NSDA Post: Programmer; Date: 10 March, 2024 Exam Taker: NSDA; Total:90 GK:60, T:30 [bitbox it book 376]]*
 
@@ -1080,8 +1048,6 @@
 
 ### Database Concepts (1)
 
-#### Previous Year Questions (1)
-
 1. **What is trigger, explain with example. Why trigger needed?** *[ICB Asset Management Company Ltd Assistant Programmer; Date: 01 January 2024 Exam taker: FBS, DU; Marks: Non:50 Tech:50 [bitbox it book 322]]*
 
     Answer: A `trigger` is a stored procedure that runs **automatically** when an `INSERT`, `UPDATE` or `DELETE` happens on a table. Nobody calls it — the database fires it by itself. It is used to automate actions and to help keep data consistent. That is the difference from an ordinary stored procedure, which must be called.
@@ -1162,8 +1128,6 @@
 
 ### General Knowledge & Trivia (1)
 
-#### Previous Year Questions (1)
-
 1. **ক) Deep Blue কী?** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 331]]*
 খ) Android কী? __(Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written) [bitbox it book 331]__
 
@@ -1193,8 +1157,6 @@
     - **উৎস ও প্রতিরোধ:** সূর্যের আলো (ত্বকে সরাসরি রোদ লাগলে শরীর নিজেই ভিটামিন D তৈরি করে — তাই একে "sunshine vitamin" বলা হয়), চর্বিযুক্ত মাছ, ডিমের কুসুম, কলিজা ও ভিটামিন D-সমৃদ্ধ দুধ। প্রয়োজনে চিকিৎসকের পরামর্শে সাপ্লিমেন্ট নেওয়া যায়।
 
 ### Digital Communication & Modulation (1)
-
-#### Previous Year Questions (1)
 
 1. **Draw bit error rate curve and comparison between BER and SNR and QPSK with explained.** *[North-West Power Generation Company Limited Assistant Manager (ICT); Date: 24 Feburary, 2024 Exam taker: BUET; GK:60, Written:40 [bitbox it book 373-374]]*
 
@@ -1259,8 +1221,6 @@
     - Going further to 8-PSK or 16-QAM packs more bits into each symbol but needs a higher Eb/N0 for the same BER. This is the permanent trade-off in digital modulation: **bandwidth efficiency versus power efficiency.**
 
 ## Artificial Intelligence & Expert Systems (9)
-
-### Previous Year Questions (9)
 
 1. **What is Natural Language Processing (NLP)? Discuss its major techniques and applications.** *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
 
@@ -1590,8 +1550,6 @@ Answer: **Alan Turing.**
 
 ## Generative AI & Explainable AI (XAI) (9)
 
-### Previous Year Questions (9)
-
 1. **What is Agentic AI? Explain its major components and working mechanism. How does Agentic AI differ from a standard chatbot?** *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
 
    Answer: `Agentic AI` refers to AI systems that can independently plan multi-step tasks, use external tools (like APIs, databases, or files), and make decisions to achieve a goal with minimal human help. While a standard chatbot only replies to prompts, Agentic AI actively *takes actions*.
@@ -1846,8 +1804,6 @@ Answer: `ChatGPT` is a conversational AI chatbot developed by `OpenAI`. It is bu
    - A safe line for an exam: ChatGPT is an excellent **assistant**, not an **authority**. Use it to draft, explain and brainstorm, then check the facts against a reliable source.
 
 ## Deep Learning & Neural Networks (ANN, CNN, RNN) (8)
-
-### Previous Year Questions (8)
 
 1. **(c) What is activation function in Deep Neural Network? What is the usability of this?** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1353 (ET: N/A)]*
 
@@ -2257,8 +2213,6 @@ Answer: An `Artificial Neural Network` is a model made of interconnected artific
 
 ## Machine Learning Paradigms (Supervised vs Unsupervised) (6)
 
-### Previous Year Questions (6)
-
 1. **(b) What is the difference between supervised and unsupervised learning? Explain with examples.** *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 compact it 887 (ET: N/A)], [SGFL Assistant General Engineer 2021 compact it 936 (ET: BUET)], [DPDC Junior Assistant Manager (JAM) 27.06.2025 compact it 1440 (ET: BUET)]*
 
 Answer: The difference comes down to one question: **does the training data come with the correct answers attached?** In supervised learning it does; in unsupervised learning it does not. Everything else follows from that.
@@ -2490,8 +2444,6 @@ Answer: `Machine learning` is a branch of Artificial Intelligence in which syste
    *Three applications worth naming: **spam filtering** (supervised classification), **customer segmentation** (unsupervised clustering) and **game playing or robot control** (reinforcement learning). (Diagram: GeeksforGeeks, "Types of Machine Learning".)*
 
 ## Model Evaluation & Datasets (6)
-
-### Previous Year Questions (6)
 
 1. **An engineering model is deployed to identify critical network hardware failures. Explain why an administrator must optimize for recall instead of precision if the business penalty for a missed failure is catastrophic.** *[RAKUB Assistant Network Engineer 05-06-2026]*
 
@@ -2784,8 +2736,6 @@ Answer: Both the validation set and the test set are held out of training, but t
 
 ## Supervised Learning (Decision Trees) (4)
 
-### Previous Year Questions (4)
-
 1. **What is Machine Learning? Mention some real-life applications.** *[Combined Bank Officer (IT) 09.05.2026 debug it (ET: N/A)]*
 
 Answer: `Machine learning` is a branch of AI in which systems find patterns in data and use them to make predictions or decisions, without a human coding every rule. The algorithm is given training data, builds a `model` from it, and that model then handles new, unseen data.
@@ -2961,8 +2911,6 @@ Answer: A `decision tree` is a supervised learning method used for both classifi
 
 ## Advanced Machine Learning & Deep Learning (RL, DL, Federated Learning) (3)
 
-### Previous Year Questions (3)
-
 1. **Explain the concepts of Reinforcement Learning (RL), Deep Learning (DL), and Federated Learning (FL) in the context of Machine Learning. Briefly describe how each approach differs in its learning mechanism, data usage, and real-world applications.** *[Combined Bank Senior Officer (IT) 17.10.2025 compact it 1427 (ET: E-Zone)]*
 
 Answer:
@@ -3112,8 +3060,6 @@ Answer: `Ensemble learning` combines several machine learning models so that the
 
 ## Overfitting, Underfitting & Model Generalization (3)
 
-### Previous Year Questions (3)
-
 1. **Define overfitting in machine learning. Explain the ways of reducing training dataset in prediction model.** *[BPDB Assistant Engineer (CSE) 09.10.2026 (ET: N/A)]*
 
    Answer: Overfitting happens when a model learns the training data too well. It memorises the noise and the random details instead of the general pattern, so it gives very high training accuracy but poor accuracy on new (test) data.
@@ -3228,8 +3174,6 @@ Answer: Training a model too much causes overfitting, and training it too little
 
 ## Search Algorithms (Informed vs Uninformed Search) (2)
 
-### Previous Year Questions (2)
-
 1. **Write down the difference between informed and uninformed search algorithm.** *[DPDC Junior Assistant Manager (JAM) 27.06.2025 compact it 1440 (ET: BUET)]*
 
 Answer: The difference is simple: an **informed** search has extra information telling it roughly how close it is to the goal; an **uninformed** search has none and must search blindly.
@@ -3328,8 +3272,6 @@ Answer: `Minimax` is the standard game-tree search. Two players take turns: the 
 
 ## Association Rule Learning (Market Basket Analysis) (1)
 
-### Previous Year Questions (1)
-
 1. **Which Machine Learning Algorithm is suitable for the case of Market - Basket Analysis? Explain the steps involved.** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1364 (ET: BUET)]*
 
 Answer: The Apriori algorithm is used for market basket analysis. It is an unsupervised association rule mining algorithm that finds which items customers buy together. FP-Growth is a faster alternative on very large datasets.
@@ -3362,8 +3304,6 @@ Answer: The Apriori algorithm is used for market basket analysis. It is an unsup
    *The answer is **Apriori** (or its faster successor, FP-Growth). It rests on one observation — the **Apriori property**: if an itemset is frequent then all its subsets are frequent, so any itemset with an infrequent subset can be discarded without counting it. Rules are then scored by **support**, **confidence** and **lift**. (Diagram: GeeksforGeeks, "Apriori Algorithm".)*
 
 ## Clustering & Unsupervised Learning (K-Means, Hierarchical) (1)
-
-### Previous Year Questions (1)
 
 1. **Consider the five points: P1 (0.07, 0.83), P2 (0.85, 0.14), P3 (0.66, 0.89), P4 (0.49, 0.64), and P5 (0.80, 0.46). Group first two points considering single-linkage hierarchical clustering technique.** *[Milk Vita Assistant Manager (CSE/MIS) 2023 compact it 473 (ET: N/A)]*
 

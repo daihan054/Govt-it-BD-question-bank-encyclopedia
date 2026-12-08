@@ -3,59 +3,33 @@
 
 - [SQL Queries (99)](#sql-queries-99)
   - [SQL Query Writing Practice (85)](#sql-query-writing-practice-85)
-    - [Previous Year Questions (85)](#previous-year-questions-85)
   - [SQL Output Analysis & Query Tracing (8)](#sql-output-analysis--query-tracing-8)
-    - [Previous Year Questions (8)](#previous-year-questions-8)
   - [Views, DDL & Relational Algebra Concepts (6)](#views-ddl--relational-algebra-concepts-6)
-    - [Previous Year Questions (6)](#previous-year-questions-6)
 - [Keys in DBMS (34)](#keys-in-dbms-34)
-  - [Previous Year Questions (34)](#previous-year-questions-34)
 - [DBMS Architecture & Features (26)](#dbms-architecture--features-26)
   - [DBMS Fundamentals & Advantages (13)](#dbms-fundamentals--advantages-13)
-    - [Previous Year Questions (13)](#previous-year-questions-13)
   - [Database Administrator Roles & Responsibilities (6)](#database-administrator-roles--responsibilities-6)
-    - [Previous Year Questions (6)](#previous-year-questions-6-1)
   - [DBMS Architecture (3-Tier, Client-Server, Data Independence, Schema) (4)](#dbms-architecture-3-tier-client-server-data-independence-schema-4)
-    - [Previous Year Questions (4)](#previous-year-questions-4)
   - [Table vs View & Materialized View (3)](#table-vs-view--materialized-view-3)
-    - [Previous Year Questions (3)](#previous-year-questions-3)
 - [ER Diagram & Database Design (26)](#er-diagram--database-design-26)
-  - [Previous Year Questions (26)](#previous-year-questions-26)
 - [Normalization & Database Design (23)](#normalization--database-design-23)
   - [Normalization Concepts (1NF/2NF/3NF/BCNF, Functional Dependency) (22)](#normalization-concepts-1nf2nf3nfbcnf-functional-dependency-22)
-    - [Previous Year Questions (22)](#previous-year-questions-22)
   - [Off-topic / Misplaced (duplicate ER-diagram question) (1)](#off-topic--misplaced-duplicate-er-diagram-question-1)
-    - [Previous Year Questions (1)](#previous-year-questions-1)
 - [SQL Commands (DDL, DML, DCL, TCL) (19)](#sql-commands-ddl-dml-dcl-tcl-19)
-  - [Previous Year Questions (19)](#previous-year-questions-19)
 - [Transaction Management & ACID Properties (17)](#transaction-management--acid-properties-17)
-  - [Previous Year Questions (17)](#previous-year-questions-17)
 - [Relational Data Model & ER Relationships (14)](#relational-data-model--er-relationships-14)
-  - [Previous Year Questions (14)](#previous-year-questions-14)
 - [Indexing & Query Optimization (B-Tree, B+ Tree) (10)](#indexing--query-optimization-b-tree-b-tree-10)
-  - [Previous Year Questions (10)](#previous-year-questions-10)
 - [Data Warehousing, Data Mining & Business Intelligence (9)](#data-warehousing-data-mining--business-intelligence-9)
-  - [Previous Year Questions (9)](#previous-year-questions-9)
 - [Database Backup & Disaster Recovery (9)](#database-backup--disaster-recovery-9)
-  - [Previous Year Questions (9)](#previous-year-questions-9-1)
 - [PL/SQL & Database Triggers (7)](#plsql--database-triggers-7)
-  - [Previous Year Questions (7)](#previous-year-questions-7)
 - [SQL Joins & Operations (7)](#sql-joins--operations-7)
-  - [Previous Year Questions (7)](#previous-year-questions-7-1)
 - [Distributed & Parallel Databases (5)](#distributed--parallel-databases-5)
-  - [Previous Year Questions (5)](#previous-year-questions-5)
 - [Database Design & Data Types (3)](#database-design--data-types-3)
-  - [Previous Year Questions (3)](#previous-year-questions-3-1)
 - [NoSQL, NewSQL & Modern Databases (2)](#nosql-newsql--modern-databases-2)
-  - [Previous Year Questions (2)](#previous-year-questions-2)
 - [Database Connectivity (JDBC) (2)](#database-connectivity-jdbc-2)
-  - [Previous Year Questions (2)](#previous-year-questions-2-1)
 - [Relational Keys (Candidate, Super, Primary, Foreign Key) (1)](#relational-keys-candidate-super-primary-foreign-key-1)
-  - [Previous Year Questions (1)](#previous-year-questions-1-1)
 - [Indexing in DBMS (1)](#indexing-in-dbms-1)
-  - [Previous Year Questions (1)](#previous-year-questions-1-2)
 - [Keys, Constraints & Database Objects (1)](#keys-constraints--database-objects-1)
-  - [Previous Year Questions (1)](#previous-year-questions-1-3)
 
 <!-- TOC END -->
 
@@ -64,8 +38,6 @@
 ## SQL Queries (99)
 
 ### SQL Query Writing Practice (85)
-
-#### Previous Year Questions (85)
 
 1. **Write an SQL query to retrieve employees whose salary is greater than the average salary of their respective department from an employees table (Columns: employee_id, name, salary, department).** *[Combined Bank Assistant Network Engineer 16-10-2026]*
 
@@ -444,8 +416,6 @@ Product(pid, name, price, category, maker_cid) Purchase(buyer-ssn, seller-ssn, s
 
 ### SQL Output Analysis & Query Tracing (8)
 
-#### Previous Year Questions (8)
-
 1. **Given the following two tables (Students and Marks) in a database, write down the output of the given SQL queries and write down the SQL queries for the outputs:** *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 compact it 1344 (ET: N/A)]*
 
 | Students |  |
@@ -530,8 +500,6 @@ SELECT *FROM students ORDER BY ID, NAME DESC
 
 ### Views, DDL & Relational Algebra Concepts (6)
 
-#### Previous Year Questions (6)
-
 1. **$\Pi_{\text{s.name, s.id}}(\sigma_{\text{d.name='ECE'}}(\text{Student } s \bowtie_{\text{s.dept\_id=d.dept\_id}} \text{Department } d))$ Write the equivalent SQL query for the given relational algebra expression.** *[BUET Msc 03.10.2026 compact it 1465 (ET: BUET)]*
 
 2. **Write SQL Query For create, insert of a table Emp (id, name, designation, Dept_name, Salary). Write SQL Query that show department wise salary of Employee.** *[BKSP Assistant Programmer 13.07.2024 compact it 1459 (ET: N/A)]*
@@ -545,8 +513,6 @@ SELECT *FROM students ORDER BY ID, NAME DESC
 6. **Consider the Electrical Powr company database which has the following tables: Powerplant(Powerplant_ID, location, type, capacity.unit_price) Customer(Customer_ID, name, address, DoB, monthly_demand) Customer_usage_profile(ID, month_name, Customer_ID, Powrplant_ID) The powerplant relation has attributes powerplan_ID, loation, Type{Thrmal power, hydro power, nuclear power, nuclear power, capacity, and unit_price of power generated by the powerplant. The customer relation has attributes Customer_ID, name, address, date of birth(DoB) and monthly_demand of electrical power. The customer_usesge_profile relation stores the user profile of a customer. A customer more usage hydropower during the rainy season and thermal or nuclear power during the dry season. Write the relational algebra expressions for the following queries: (i) List the customers with a yearly bill of more than taka 5,000. (ii) List the customers who uses nuclear power during December and has a monthly bill less then 500 in December.** *[BPDB Assistant Engineer (CSE) 2021 compact it 818 (ET: BUET)]*
 
 ## Keys in DBMS (34)
-
-### Previous Year Questions (34)
 
 1. Difference Between Primary Key, Foreign Key, Candidate Key. *[BEPRC Assistant Programmer 08.08.2026 (ET: N/A)]*
 
@@ -640,8 +606,6 @@ SELECT *FROM students ORDER BY ID, NAME DESC
 
 ### DBMS Fundamentals & Advantages (13)
 
-#### Previous Year Questions (13)
-
 1. (a) DBMS এর মূল বৈশিষ্ট্য লিখুন।
    (b) HTTP ও HTTPS প্রোটোকলের মধ্যে সুরক্ষার দিক থেকে পার্থক্য ব্যাখ্যা করুন। *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1464 (ET: N/A)]*
 
@@ -671,8 +635,6 @@ SELECT *FROM students ORDER BY ID, NAME DESC
 
 ### Database Administrator Roles & Responsibilities (6)
 
-#### Previous Year Questions (6)
-
 1. **(ক) একজন ডাটাবেস এডমিন এর কাজ কী? কিছু ডাটাবেস সিস্টেম অ্যাপ্লিকেশনের নাম লিখুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 compact it 625 (ET: N/A)]*
 
 2. **Explain difference between Data Administrator and Database Administrator.** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 compact it 681 (ET: N/A)]*
@@ -687,8 +649,6 @@ SELECT *FROM students ORDER BY ID, NAME DESC
 
 ### DBMS Architecture (3-Tier, Client-Server, Data Independence, Schema) (4)
 
-#### Previous Year Questions (4)
-
 1. **(খ) Centralized System ও Client Server System সম্পর্কে সচিত্র বর্ণনা করুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 compact it 612 (ET: N/A)]*
 
 2. **(খ) ডাটাবেস ব্যবস্থাপনা সিস্টেমের তিন স্তরবিশিষ্ট আর্কিটেকচার ব্যাখ্যা করুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 compact it 626 (ET: N/A)]*
@@ -699,8 +659,6 @@ SELECT *FROM students ORDER BY ID, NAME DESC
 
 ### Table vs View & Materialized View (3)
 
-#### Previous Year Questions (3)
-
 1. **(ii) Database এর Table and View এর মধ্যে পার্থক্য লিখুন। E-R diagram এর প্রয়োজনীয়তা লিখুন।** *[BPSC Assistant Programmer (Ministry of Commerce) 2021 compact it 785 (ET: N/A)]*
 
 2. **(a) Distinguish between table and view in database management system.** *[BPSC Sub-Assistant Engineer (Ministry of Agriculture) 2021 compact it 802 (ET: N/A)]*
@@ -708,8 +666,6 @@ SELECT *FROM students ORDER BY ID, NAME DESC
 3. **Define View, Materialized View. Difference between View and Materialized View and Usage of two.** *[RAKUB Assistant Database Administrator 2020 compact it 1012-1013 (ET: E-Zone)]*
 
 ## ER Diagram & Database Design (26)
-
-### Previous Year Questions (26)
 
 1. **Given the entities: Course (c_id, c_name, total_credit) and Program (prog_no, prog_name). Assuming a relationship where a Course can be part of multiple Programs, but a Program contains only one Course:** *[BUET Msc 03.10.2026 compact it 1465 (ET: BUET)]*
     (a) Draw an ER Diagram (ERD).
@@ -777,8 +733,6 @@ SELECT *FROM students ORDER BY ID, NAME DESC
 
 ### Normalization Concepts (1NF/2NF/3NF/BCNF, Functional Dependency) (22)
 
-#### Previous Year Questions (22)
-
 1. **What is Normalization? How do 1NF and 2NF work in a database? Give examples.** *[Senior Officer IT (Job ID: 10225) Date: 22-05-2026 (ET: N/A)]*
 
 2. **What is Logical design database is called?** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1451 (ET: N/A)]*
@@ -840,14 +794,10 @@ SELECT *FROM students ORDER BY ID, NAME DESC
 
 ### Off-topic / Misplaced (duplicate ER-diagram question) (1)
 
-#### Previous Year Questions (1)
-
 1. **(a) Draw an E-R diagram of a Library Management System. Where** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 74]]*
 (i) A library has multiple books. (ii) Each book can have multiple copies.
 
 ## SQL Commands (DDL, DML, DCL, TCL) (19)
-
-### Previous Year Questions (19)
 
 1. Example Query of DDL, DML, DCL. *[BEPRC Assistant Programmer 08.08.2026 (ET: N/A)]*
 
@@ -895,8 +845,6 @@ SELECT *FROM students ORDER BY ID, NAME DESC
 
 ## Transaction Management & ACID Properties (17)
 
-### Previous Year Questions (17)
-
 1. **A banking transaction debits money from one account but fails to credit it to the recipient's account. Which ACID property is violated, and how can the database system handle this situation to ensure transaction consistency?** *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
 
 2. **Explain the ACID properties of database transactions.** *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
@@ -933,8 +881,6 @@ SELECT *FROM students ORDER BY ID, NAME DESC
 
 ## Relational Data Model & ER Relationships (14)
 
-### Previous Year Questions (14)
-
 1. What are the different types of relationships in a relational database? Explain each with examples. *[Combined Bank Officer (IT) 09.05.2026 debug it (ET: N/A)]*
 
 2. **Discuss about different types of relations in DBMS.** *[Combined Bank Assistant Programmer 09.02.2024 compact it 297 (ET: BIBM)]*
@@ -964,8 +910,6 @@ SELECT *FROM students ORDER BY ID, NAME DESC
 14. **What is cardinality and modality?** *[Bangladesh Bank Assistant Programmer 2016 compact it 1265-1266 (ET: N/A)]*
 
 ## Indexing & Query Optimization (B-Tree, B+ Tree) (10)
-
-### Previous Year Questions (10)
 
 1. **How indexing improve query performance?** *[Bangladesh Satellite Company Limited Assistant Engineer (CSE) 23.08.2025 compact it 1431 (ET: BUET)]*
 
@@ -1009,8 +953,6 @@ SELECT *FROM students ORDER BY ID, NAME DESC
 
 ## Data Warehousing, Data Mining & Business Intelligence (9)
 
-### Previous Year Questions (9)
-
 1. **Differentiate among Database, Data Warehouse and Data Mining with real world example.** *[Combined Bank Senior Officer (IT) 13.10.2023 compact it 517 (ET: MIST)]*
 
 2. **Discuss different tools and techniques to develop a Business Intelligence Dashboard for a bank. How can data be captured and aggregated from various sources within the bank to monitor the business performance?** *[Combined Bank Senior Officer (IT) 13.10.2023 compact it 519 (ET: MIST)]*
@@ -1038,8 +980,6 @@ SELECT *FROM students ORDER BY ID, NAME DESC
 
 ## Database Backup & Disaster Recovery (9)
 
-### Previous Year Questions (9)
-
 1. **Differentiate between full, incremental, and differential backups, and recommend a backup strategy for a bank that needs to minimize data loss and recovery time.** *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
 
 2. **What do you understand about the IT disaster recovery plan? Describe your approach to disaster recovery and business continuity planning for the data centre of your office.** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 333 (ET: BIBM)]*
@@ -1060,8 +1000,6 @@ SELECT *FROM students ORDER BY ID, NAME DESC
 
 ## PL/SQL & Database Triggers (7)
 
-### Previous Year Questions (7)
-
 1. **Explain Database Trigger with example.** *[DPDC Assistant Engineer (CSE) 17.10.2025 compact it 1453 (ET: N/A)]*
 
 2. **Database program with base and high- level language (SQL) to find out the interest rate from the given database table.** *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 compact it 321 (ET: N/A)]*
@@ -1077,8 +1015,6 @@ SELECT *FROM students ORDER BY ID, NAME DESC
 7. **Write a program in pl/SQL to find the heighest paid employees from employee table and store the data in HighestPaidEmp table.** *[Dutch Bangla Bank Ltd. Probationary Officer (Software) 2018 compact it 1199 (ET: N/A)]*
 
 ## SQL Joins & Operations (7)
-
-### Previous Year Questions (7)
 
 1. **Which join is used for including not matching all records with output?** *[BCC Assistant Programmer 11.11.2023 compact it 548 (ET: N/A)]*
 
@@ -1096,8 +1032,6 @@ SELECT *FROM students ORDER BY ID, NAME DESC
 
 ## Distributed & Parallel Databases (5)
 
-### Previous Year Questions (5)
-
 1. **(খ) Speedup এবং Scaleup চিত্রসহ ব্যাখ্যা করুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 compact it 613 (ET: N/A)]*
 
 2. **(ক) Data Fragmentation কী? ব্যাখ্যা করুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 compact it 613 (ET: N/A)]*
@@ -1110,8 +1044,6 @@ SELECT *FROM students ORDER BY ID, NAME DESC
 
 ## Database Design & Data Types (3)
 
-### Previous Year Questions (3)
-
 1. An institute wants to create a database table named STUDENT to store student information. The table should include the columns Roll Number, Name, Department, Email, and Admission Date. Specify the most appropriate SQL data type for each column and identify which column should be defined as the Primary Key, giving a brief justification for your choice. *[Officer (IT) 31 Jul 2026 bscs 03 (ET: N/A)]*
 
 2. **(c) Describe the difference between CHAR and VARCHAR data type.** *[BPSC Workshop Maintenance Engineer (CSE) 2021 compact it 795 (ET: N/A)]*
@@ -1120,15 +1052,11 @@ SELECT *FROM students ORDER BY ID, NAME DESC
 
 ## NoSQL, NewSQL & Modern Databases (2)
 
-### Previous Year Questions (2)
-
 1. **What are the limitations of DBMS and how to related newsql with SQL and No-SQL.** *[Islami Bank PLC Quality Assurance (QA) Engineer 14.03.2025 compact it 1332 (ET: BUET)]*
 
 2. **Write difference between relational database and NoSQL database.** *[Sonali Bank Ltd. Officer IT 2021 compact it 909 (ET: N/A)]*
 
 ## Database Connectivity (JDBC) (2)
-
-### Previous Year Questions (2)
 
 1. What is JDBC? Explain the steps required to connect a Java application to a MySQL database. *[Officer (IT) 31 Jul 2026 bscs 02 (ET: N/A)]*
 
@@ -1136,18 +1064,12 @@ SELECT *FROM students ORDER BY ID, NAME DESC
 
 ## Relational Keys (Candidate, Super, Primary, Foreign Key) (1)
 
-### Previous Year Questions (1)
-
 1. **Employee table( NID, Company_ID, Name, Mobile Number). Assume every record has a unique Mobile number. Find the number of super key, candidate key. And give example of two candidate key.** *[PGCB Assistant Engineer (CSE) 17.05.2024 compact it 399 (ET: BUET)]*
 
 ## Indexing in DBMS (1)
 
-### Previous Year Questions (1)
-
 1. **সূচকের ধরন কি? এখানে প্রশ্নের উত্তর বিষয়ভিত্তিক প্রকার লেখ।** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1464 (ET: N/A)]*
 
 ## Keys, Constraints & Database Objects (1)
-
-### Previous Year Questions (1)
 
 1. **(d) What are the purpose of Primary Key and Foreign Key in context with ‘Relational Database’? Write in short with examples. [5 marks]** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 334-335]]*

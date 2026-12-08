@@ -3,26 +3,16 @@
 
 - [বাংলা ব্যাকরণ ও সাহিত্য (61)](#বাংলা-ব্যাকরণ-ও-সাহিত্য-61)
   - [বাংলা ব্যাকরণ (Bangla Grammar) (49)](#বাংলা-ব্যাকরণ-bangla-grammar-49)
-    - [Previous Year Questions (49)](#previous-year-questions-49)
   - [বাংলা সাহিত্য (Bangla Literature) (12)](#বাংলা-সাহিত্য-bangla-literature-12)
-    - [Previous Year Questions (12)](#previous-year-questions-12)
 - [Focus Writing (42)](#focus-writing-42)
   - [Essay & Composition Writing (30)](#essay--composition-writing-30)
-    - [Previous Year Questions (30)](#previous-year-questions-30)
   - [General Knowledge (Bangladesh Facts) (8)](#general-knowledge-bangladesh-facts-8)
-    - [Previous Year Questions (8)](#previous-year-questions-8)
   - [Reading Comprehension (Bangla Passage) (2)](#reading-comprehension-bangla-passage-2)
-    - [Previous Year Questions (2)](#previous-year-questions-2)
   - [Translation (2)](#translation-2)
-    - [Previous Year Questions (2)](#previous-year-questions-2-1)
 - [Translation (19)](#translation-19)
-  - [Previous Year Questions (19)](#previous-year-questions-19)
 - [পত্র লিখন (7)](#পত্র-লিখন-7)
-  - [Previous Year Questions (7)](#previous-year-questions-7)
 - [সারমর্ম / সারাংশ (6)](#সারমর্ম--সারাংশ-6)
-  - [Previous Year Questions (6)](#previous-year-questions-6)
 - [এক কথায় প্রকাশ (One Word Substitution) (5)](#এক-কথায়-প্রকাশ-one-word-substitution-5)
-  - [Previous Year Questions (5)](#previous-year-questions-5)
 
 <!-- TOC END -->
 
@@ -31,8 +21,6 @@
 ## বাংলা ব্যাকরণ ও সাহিত্য (61)
 
 ### বাংলা ব্যাকরণ (Bangla Grammar) (49)
-
-#### Previous Year Questions (49)
 
 1. **নিচের প্রশ্নগুলোর উত্তর লিখুন:** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1463 (ET: N/A)]*
 (ক) উপস্বর্গাত্নক ধাতুর সংজ্ঞা লিখুন।
@@ -2964,8 +2952,6 @@ Answer: বাক্য শুদ্ধিকরণ
 
 ### বাংলা সাহিত্য (Bangla Literature) (12)
 
-#### Previous Year Questions (12)
-
 1. **রক্তাক্ত প্রান্তরের রচয়িতা কে এবং এর প্রেক্ষাপট কি?** *[PGCB Assistant Engineer (CSE) 17.05.2024 compact it 402 (ET: BUET)]*
 
 Answer: 'রক্তাক্ত প্রান্তর' নাটকের রচয়িতা `মুনীর চৌধুরী`।
@@ -3715,8 +3701,6 @@ Answer: 'চক্রবাক' কাব্যগ্রন্থের লে�
 ## Focus Writing (42)
 
 ### Essay & Composition Writing (30)
-
-#### Previous Year Questions (30)
 
 1. **তথ্য ও প্রযুক্তির ব্যবহারে সচেতনতা বৃদ্ধি ও করণীয়। (১৫ নম্বর)** *[Combined Bank Assistant Network Engineer 16-10-2026]*
 
@@ -4691,8 +4675,6 @@ Answer: 'চক্রবাক' কাব্যগ্রন্থের লে�
 
 ### General Knowledge (Bangladesh Facts) (8)
 
-#### Previous Year Questions (8)
-
 1. **বাংলাদেশের দীর্ঘতম নদী কোনটি?** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 441]]*
 
 Answer: প্রশ্নটির উত্তর নির্ভর করে **‘দীর্ঘতম’ বলতে কী মাপা হচ্ছে** তার ওপর — বাংলাদেশের ভেতরের প্রবাহ, না নদীটির সামগ্রিক দৈর্ঘ্য।
@@ -4925,8 +4907,6 @@ Answer: বর্তমানে (২০২৬) জাতীয় সংসদ�
 
 ### Reading Comprehension (Bangla Passage) (2)
 
-#### Previous Year Questions (2)
-
 1. **অনুধাবনমূলক প্রশ্নের উত্তরের ভিত্তিতে নিচের প্রশ্নগুলোর উত্তর দাও:** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 328]]*
 সহনশীলতা একটি মহৎ গুণ। ধৈর্য না থাকলে কোনো উন্নতি সম্ভব নয়। কাজ করতে গিয়ে যদি একবার ব্যর্থ হও তবে ত্যাগ করো না। বারবার চেষ্টা করতে থাকো। একদিন সফলতা আসবেই। জীবনের প্রতিটি ক্ষেত্রে ধৈর্যের প্রয়োজন। উপরের অনুচ্ছেদটি পড়ে নিচের প্রশ্নগুলোর উত্তর দাও: (ক) সহনশীলতা কী? (খ) কাজ করতে গিয়ে একবার ব্যর্থ হলে কী করব? (গ) জীবনের কোন ক্ষেত্রে ধৈর্যের প্রয়োজন? (ঘ) অনুচ্ছেদটির সারাংশ লেখ।
 
@@ -4966,8 +4946,6 @@ Answer:
 - **সতর্কতা:** সারাংশে নতুন তথ্য বা নিজের মতামত যোগ করা যাবে না — কেবল মূল রচনার ভাবটুকুই সংক্ষেপে প্রকাশ করতে হবে।
 
 ### Translation (2)
-
-#### Previous Year Questions (2)
 
 1. **Translate ৩টি বাক্য বাংলা থেকে ইংরেজিতে।** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 238]]*
 
@@ -5024,8 +5002,6 @@ He cannot swim.                     correct - সহজ বিকল্প
    Answer: As a result of the Liberation War, the banking-sector institutions were nationalized on a policy basis in 1972. At that time, private shares in banking-sector institutions were withdrawn, and, based on a proposal drawn up with educated people for the needs of the economy's exports, a government was formed to meet basic needs through the economic reconstruction of Bangladesh. In reality, both before and after the nationalization process, there was a lack of proper coordination between the banking and industrial sectors. In this situation, a major factor of that time, in terms of the head of government, was the Liberation War. <!-- verify -->
 
 ## Translation (19)
-
-### Previous Year Questions (19)
 
 1. **Translate the following passage into Bangla:**
 "The boy found a lost wallet on his way to school. Instead of keeping it, he looked for the owner and returned it. The owner, impressed by his honesty, offered him a reward. The boy politely refused, saying that honesty is its own reward." *[Officer (IT) 31 Jul 2026 bscs 01 (ET: N/A)]*
@@ -5464,8 +5440,6 @@ Honoring three medical scientists with the Nobel Medicine Prize 2020 for their h
 
 ## পত্র লিখন (7)
 
-### Previous Year Questions (7)
-
 1. **অনুকৃতিশীল নারী সমাজের জীবনে সত্যের গুরুত্ব বর্ণনা করে ছোট বোনকে একটি পত্র লিখুন।** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1463 (ET: N/A)]*
 
 Answer:
@@ -5731,8 +5705,6 @@ Answer:
 
 ## সারমর্ম / সারাংশ (6)
 
-### Previous Year Questions (6)
-
 1. **সারমর্ম লিখুন:** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1463 (ET: N/A)]*
 > এই বিধা ধাত্রীর সংসারে
 > সেই বাংলাদেশে ছিল সহতের একটি কুটির।
@@ -5943,8 +5915,6 @@ Answer:
 - **মনে রাখার মতো বিষয়:** সারমর্মে কেবল ‘পৃথিবী সুন্দর করতে হবে’ লিখলে চলবে না; **‘নতুন প্রজন্মের জন্য’** এবং **‘অঙ্গীকার’** — এই দুটি ভাবও অবশ্যই থাকতে হবে, কারণ এখানেই কবিতাটির প্রাণ।
 
 ## এক কথায় প্রকাশ (One Word Substitution) (5)
-
-### Previous Year Questions (5)
 
 1. **এক কথায় প্রকাশ: ৫ টি?** *[BREB Assistant Programmer (AP) 21.02.2025 compact it 1336 (ET: N/A)]*
 

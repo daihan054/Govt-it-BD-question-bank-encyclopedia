@@ -2,48 +2,29 @@
 **Table of Contents** — 15 subtopics · 220 questions
 
 - [Linux / Unix Commands & Administration (53)](#linux--unix-commands--administration-53)
-  - [Previous Year Questions (53)](#previous-year-questions-53)
 - [CPU Scheduling Algorithms (27)](#cpu-scheduling-algorithms-27)
-  - [Previous Year Questions (27)](#previous-year-questions-27)
 - [OS Concepts & System Software (25)](#os-concepts--system-software-25)
-  - [Previous Year Questions (25)](#previous-year-questions-25)
 - [Deadlock & Resource Allocation (24)](#deadlock--resource-allocation-24)
-  - [Previous Year Questions (24)](#previous-year-questions-24)
 - [Memory Management & Paging (18)](#memory-management--paging-18)
-  - [Previous Year Questions (18)](#previous-year-questions-18)
 - [Virtual Memory & Page Replacement (Thrashing) (16)](#virtual-memory--page-replacement-thrashing-16)
-  - [Previous Year Questions (16)](#previous-year-questions-16)
 - [Process Management & Process States (12)](#process-management--process-states-12)
-  - [Previous Year Questions (12)](#previous-year-questions-12)
 - [Concurrency, Threads & Synchronization (12)](#concurrency-threads--synchronization-12)
-  - [Previous Year Questions (12)](#previous-year-questions-12-1)
 - [File Systems & Disk Management (7)](#file-systems--disk-management-7)
-  - [Previous Year Questions (7)](#previous-year-questions-7)
 - [OS Concepts & Process Management (7)](#os-concepts--process-management-7)
   - [Process States & Multithreading (3)](#process-states--multithreading-3)
-    - [Previous Year Questions (3)](#previous-year-questions-3)
   - [Hardware & Microprocessor Comparisons (3)](#hardware--microprocessor-comparisons-3)
-    - [Previous Year Questions (3)](#previous-year-questions-3-1)
   - [Software Engineering Challenges (1)](#software-engineering-challenges-1)
-    - [Previous Year Questions (1)](#previous-year-questions-1)
 - [CPU Scheduling (6)](#cpu-scheduling-6)
-  - [Previous Year Questions (6)](#previous-year-questions-6)
 - [Windows & System Administration (6)](#windows--system-administration-6)
-  - [Previous Year Questions (6)](#previous-year-questions-6-1)
 - [Process Synchronization & Concurrency (4)](#process-synchronization--concurrency-4)
-  - [Previous Year Questions (4)](#previous-year-questions-4)
 - [Deadlock & Concurrency Control (2)](#deadlock--concurrency-control-2)
-  - [Previous Year Questions (2)](#previous-year-questions-2)
 - [Linux, Shell & System Commands (1)](#linux-shell--system-commands-1)
-  - [Previous Year Questions (1)](#previous-year-questions-1-1)
 
 <!-- TOC END -->
 
 ---
 
 ## Linux / Unix Commands & Administration (53)
-
-### Previous Year Questions (53)
 
 1. **Explain what the command chmod 750 means in terms of permissions.** *[Combined Bank Assistant Network Engineer 16-10-2026]*
 
@@ -4009,8 +3990,6 @@ Answer: (Answered in English, as required for IT topics.) Several commands creat
 
 ## CPU Scheduling Algorithms (27)
 
-### Previous Year Questions (27)
-
 1. **Consider the following processes with their CPU burst times. Assume that all processes arrive at time t = 0 and are scheduled using the Non-Preemptive Shortest Job First (SJF) scheduling algorithm.** *[BPDB Assistant Engineer (CSE) 09.10.2026 (ET: N/A)]*
 (i) Calculate the completion time of each process (P1, P2, P3 and P4). (ii) Calculate the waiting time of each process and the average waiting time.
 
@@ -6154,8 +6133,6 @@ Answer: Turnaround time
 
 ## OS Concepts & System Software (25)
 
-### Previous Year Questions (25)
-
 1. **Differentiate between Multitasking, Multiprogramming, Multithreading, and Multiprocessing in an Operating System with suitable examples.** *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
 
    Answer: These four OS concepts all aim to get more work done in less time, but they operate at different levels: **Multiprogramming** keeps one CPU busy during I/O waits, **Multitasking** shares one CPU rapidly among user apps, **Multithreading** splits one app into concurrent threads, and **Multiprocessing** uses multiple CPUs/cores at the exact same time.
@@ -7223,8 +7200,6 @@ Answer: Turnaround time
    *Six functions worth listing: **process management** (creation, scheduling, termination), **memory management** (allocation, paging, protection), **file management** (storage, directories, access rights), **device management** (drivers, buffering, spooling), **security and protection**, and the **user interface**. (Diagram: GeeksforGeeks, "Functions of Operating System".)*
 
 ## Deadlock & Resource Allocation (24)
-
-### Previous Year Questions (24)
 
 1. **What is deadlock in an operating system? Explain its necessary conditions and methods of handling deadlocks.** *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
 
@@ -8453,8 +8428,6 @@ Answer: Turnaround time
 
 ## Memory Management & Paging (18)
 
-### Previous Year Questions (18)
-
 1. **The __________ swaps process in and out of the memory.** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1451 (ET: N/A)]*
 
 Answer: The blank is filled by the `medium-term scheduler` (also called the `swapper`).
@@ -9518,8 +9491,6 @@ Answer:
 
 ## Virtual Memory & Page Replacement (Thrashing) (16)
 
-### Previous Year Questions (16)
-
 1. **Consider the following page reference string: 7, 0, 1, 2, 0, 3, 0, 4, 2, 3, 0, 3, 2, 1, 2, 0, 1, 7, 0, 1. Assuming a system with 3 page frames initially empty, calculate the number of page faults using the following page replacement algorithms: (i) FIFO (First-In, First-Out), (ii) LRU (Least Recently Used), and (iii) Optimal Page Replacement.** *[BSCCPL Assistant Maintenance Engineer 21-08-2026 (BUET)]*
 
    Answer:
@@ -10331,8 +10302,6 @@ Answer:
 
 ## Process Management & Process States (12)
 
-### Previous Year Questions (12)
-
 1. **(b) What is process? Describe different states of a process.** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1352 (ET: N/A)]*
 
    Answer: A `process` is a **program in execution** — a program is a passive file sitting on disk, and a process is that program actually running, with its own memory, registers and program counter.
@@ -10959,8 +10928,6 @@ Answer:
 
 ## Concurrency, Threads & Synchronization (12)
 
-### Previous Year Questions (12)
-
 1. **Differentiate process from a thread regarding memory space allocation.** *[RAKUB Assistant Network Engineer 05-06-2026]*
 
     Answer: A process is allocated an independent, isolated virtual memory address space by the operating system, whereas threads created within the same process share that common memory address space while maintaining their own private stack and register contexts.
@@ -11494,8 +11461,6 @@ Answer:
 
 ## File Systems & Disk Management (7)
 
-### Previous Year Questions (7)
-
 1. **NTFS stands for __________?** *[BARI Assistant Maintenance Engineer 10.05.2024 compact it 1462 (ET: N/A)]*
 
    Answer: `NTFS` stands for **New Technology File System**.
@@ -11912,8 +11877,6 @@ Answer:
 
 ### Process States & Multithreading (3)
 
-#### Previous Year Questions (3)
-
 1. **(b) What is process? Describe different states of a process.** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 72-73]]*
 
 Answer: What a process is
@@ -12085,8 +12048,6 @@ Answer: What a process is
 
 ### Hardware & Microprocessor Comparisons (3)
 
-#### Previous Year Questions (3)
-
 1. **Write advantages of Microcontroller over Microprocessor. (05)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 313]]*
 
    Answer: A **microcontroller** puts the CPU, RAM, ROM, timers and I/O ports **all on one chip**. A **microprocessor** contains only the CPU core and needs external chips for everything else.
@@ -12230,8 +12191,6 @@ Answer:
 
 ### Software Engineering Challenges (1)
 
-#### Previous Year Questions (1)
-
 1. **What are the major challenges faced by software engineers during software development? Explain with examples how these challenges affect the development process and how they can be mitigated.** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 356]]*
 
    Answer: Software engineering is difficult less because of code than because of **people, changing requirements and time pressure**. The major challenges are below, each with its effect and how it is reduced.
@@ -12296,8 +12255,6 @@ Answer:
    - Classic reading on this is Fred Brooks's *The Mythical Man-Month*, which is where Brooks's Law and the "no silver bullet" argument come from.
 
 ## CPU Scheduling (6)
-
-### Previous Year Questions (6)
 
 1. **A system has three processes with the following arrival times and CPU burst times:** *[Officer (IT) 31 Jul 2026 bscs 02 (ET: N/A)]*
 
@@ -12635,8 +12592,6 @@ Answer:
 
 ## Windows & System Administration (6)
 
-### Previous Year Questions (6)
-
 1. **What is Active Directory? Mention its major components and explain its working process in a bank.** *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
 
    Answer: `Active Directory (AD)` is a centralized directory service developed by Microsoft for Windows networks. It acts like a secure digital phonebook and security guard that stores information about users, computers, printers, and groups, and controls who can log in and what resources they can access.
@@ -12901,8 +12856,6 @@ Answer:
 
 ## Process Synchronization & Concurrency (4)
 
-### Previous Year Questions (4)
-
 1. **Two independent applications running concurrently attempt to update the same file located at the same file location. Both applications may read and modify the file at nearly the same time, creating a possibility of race conditions, lost updates, or inconsistent data. What type of consistency problem can occur in this situation, and which synchronization technique(s) should be used to ensure that only one application can safely update the file at a time? Explain the mechanism and justify the most appropriate solution.** *[BSCCPL Assistant Maintenance Engineer 21-08-2026 (BUET)]*
 
    Answer: This is a classic race condition, specifically a lost-update problem, since two processes can read the same old value and each write back their own update, silently discarding one of them.
@@ -13026,8 +12979,6 @@ Answer:
 
 ## Deadlock & Concurrency Control (2)
 
-### Previous Year Questions (2)
-
 1. **Describe three basic techniques that exist to control deadlocks in databases. (05)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 312-313]]*
 
 Answer:
@@ -13089,8 +13040,6 @@ Answer:
    - "Always acquire your locks in the same global order" is exactly this rule applied to real multithreaded programming, and it is the single most effective deadlock cure a programmer has.
 
 ## Linux, Shell & System Commands (1)
-
-### Previous Year Questions (1)
 
 1. **Answer the following Linux Command.** *[BR-Powergen Post: Assistant Engineer Date: 29 March, 2024 Exam Taker: BUET Marks: GK:60; Written: 5\*8=40 [bitbox it book 386]]*
 

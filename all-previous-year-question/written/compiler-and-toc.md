@@ -2,25 +2,17 @@
 **Table of Contents** — 6 subtopics · 27 questions
 
 - [Compiler vs Interpreter (8)](#compiler-vs-interpreter-8)
-  - [Previous Year Questions (8)](#previous-year-questions-8)
 - [Regular Expressions & Finite Automata (7)](#regular-expressions--finite-automata-7)
-  - [Previous Year Questions (7)](#previous-year-questions-7)
 - [Grammar & Ambiguity (5)](#grammar--ambiguity-5)
-  - [Previous Year Questions (5)](#previous-year-questions-5)
 - [Lexical Analysis & Compiler Phases (5)](#lexical-analysis--compiler-phases-5)
-  - [Previous Year Questions (5)](#previous-year-questions-5-1)
 - [Linker & Loader (1)](#linker--loader-1)
-  - [Previous Year Questions (1)](#previous-year-questions-1)
 - [Compiler Design & Theory of Computation (1)](#compiler-design--theory-of-computation-1)
-  - [Previous Year Questions (1)](#previous-year-questions-1-1)
 
 <!-- TOC END -->
 
 ---
 
 ## Compiler vs Interpreter (8)
-
-### Previous Year Questions (8)
 
 1. **What are a compiler, an interpreter, and an assembler? Explain their functions and differences.** *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
 
@@ -39,8 +31,6 @@
 8. **Difference between Interpreter and Compiler.** *[Palli Sanchay Bank Assistant Database Administrator 2018 compact it 1169 (ET: N/A)]*
 
 ## Regular Expressions & Finite Automata (7)
-
-### Previous Year Questions (7)
 
 1. **Which one of the following regular expressions represents the language: The set of all binary strings having two consecutive 0's and two consecutive 1's? Explain why?** *[BITAC Assistant Programmer 27.10.2023 compact it 561 (ET: BUTEX)]*
 
@@ -62,8 +52,6 @@
 
 ## Grammar & Ambiguity (5)
 
-### Previous Year Questions (5)
-
 1. Consider the grammar: E -> E + E | E * E | id. Show that the grammar is ambiguous for the string: id + id * id. [SO IT 25-07-2026]
 
 2. **6.15 Consider the grammar: E \to E + E \mid E * E \mid id. Show that the grammar is ambiguous for the string: id + id * id.** *[Bangladesh Bank Senior Officer (IT), Grade-9 (Job ID-25104) 2024 (ET: N/A)]*
@@ -75,8 +63,6 @@
 5. **Context free Grammar: (like as....)** *[PGCB Assistant Engineer (CSE) 30.09.2021 compact it 864 (ET: BUET)]*
 
 ## Lexical Analysis & Compiler Phases (5)
-
-### Previous Year Questions (5)
 
 1. **(a) How does a compiler handle comments in source code?** *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 compact it 483 (ET: N/A)]*
 
@@ -91,12 +77,8 @@
 
 ## Linker & Loader (1)
 
-### Previous Year Questions (1)
-
 1. **(b) What are the tasks of linker and loader? Describe briefly using examples.** *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 compact it 479 (ET: N/A)]*
 
 ## Compiler Design & Theory of Computation (1)
-
-### Previous Year Questions (1)
 
 1. **Write difference between compiler and interpreter.** *[ICB Asset Management Company Ltd Assistant Programmer; Date: 01 January 2024 Exam taker: FBS, DU; Marks: Non:50 Tech:50 [bitbox it book 317]]*

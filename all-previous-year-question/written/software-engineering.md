@@ -2,49 +2,30 @@
 **Table of Contents** — 15 subtopics · 159 questions
 
 - [SDLC Phases & Models (48)](#sdlc-phases--models-48)
-  - [Previous Year Questions (48)](#previous-year-questions-48)
 - [Software Testing & Evaluation (42)](#software-testing--evaluation-42)
-  - [Previous Year Questions (42)](#previous-year-questions-42)
 - [UML Diagrams (Class, Use Case, Sequence) (14)](#uml-diagrams-class-use-case-sequence-14)
-  - [Previous Year Questions (14)](#previous-year-questions-14)
 - [Software Architecture & Design Patterns (MVC) (13)](#software-architecture--design-patterns-mvc-13)
-  - [Previous Year Questions (13)](#previous-year-questions-13)
 - [Software Requirements Engineering (10)](#software-requirements-engineering-10)
-  - [Previous Year Questions (10)](#previous-year-questions-10)
 - [Software Project Management & Organization (10)](#software-project-management--organization-10)
   - [Project Management & Team Leadership (7)](#project-management--team-leadership-7)
-    - [Previous Year Questions (7)](#previous-year-questions-7)
   - [Version Control & Software Maintenance (3)](#version-control--software-maintenance-3)
-    - [Previous Year Questions (3)](#previous-year-questions-3)
 - [Software Design Principles (Coupling & Cohesion) (5)](#software-design-principles-coupling--cohesion-5)
   - [Software Design Principles (4)](#software-design-principles-4)
-    - [Previous Year Questions (4)](#previous-year-questions-4)
   - [UI Design Mistakes (1)](#ui-design-mistakes-1)
-    - [Previous Year Questions (1)](#previous-year-questions-1)
 - [Software Cost Estimation & Build vs Buy Decisions (4)](#software-cost-estimation--build-vs-buy-decisions-4)
-  - [Previous Year Questions (4)](#previous-year-questions-4-1)
 - [IT Governance, Audit & Risk Management (4)](#it-governance-audit--risk-management-4)
-  - [Previous Year Questions (4)](#previous-year-questions-4-2)
 - [Data Flow Diagrams (DFD) (2)](#data-flow-diagrams-dfd-2)
-  - [Previous Year Questions (2)](#previous-year-questions-2)
 - [Code Smells & Refactoring (2)](#code-smells--refactoring-2)
-  - [Previous Year Questions (2)](#previous-year-questions-2-1)
 - [Open Source Software & Licensing (2)](#open-source-software--licensing-2)
-  - [Previous Year Questions (2)](#previous-year-questions-2-2)
 - [CI/CD & DevOps Methodologies (1)](#cicd--devops-methodologies-1)
-  - [Previous Year Questions (1)](#previous-year-questions-1-1)
 - [UI/UX Design (1)](#uiux-design-1)
-  - [Previous Year Questions (1)](#previous-year-questions-1-2)
 - [Software Design, Architecture & Patterns (1)](#software-design-architecture--patterns-1)
-  - [Previous Year Questions (1)](#previous-year-questions-1-3)
 
 <!-- TOC END -->
 
 ---
 
 ## SDLC Phases & Models (48)
-
-### Previous Year Questions (48)
 
 1. What is SDLC, Steps of SDLC, in which Step user acceptance assured? *[BEPRC Assistant Programmer 08.08.2026 (ET: N/A)]*
 
@@ -145,8 +126,6 @@
 **What methodology would you use for software engineering?** *[BRiCM Assistant Maintenance Engineer; Date: 24 Feburary, 2025 Exam Taker: BRiCM; Exam Type: Written [bitbox it book 41]]*
 
 ## Software Testing & Evaluation (42)
-
-### Previous Year Questions (42)
 
 1. **Match each testing scenario in the following table with the appropriate testing type from the options given below. (A) Unit Testing (B) Integration Testing (C) Acceptance Testing (D) System Testing (E) Regression Testing** *[BPDB Assistant Engineer (CSE) 09.10.2026 (ET: N/A)]*
 
@@ -262,8 +241,6 @@
 
 ## UML Diagrams (Class, Use Case, Sequence) (14)
 
-### Previous Year Questions (14)
-
 1. An e-commerce platform has Customers, Orders, and Payment methods (Credit Card, Mobile Banking). Draw a **Class Diagram** showing attributes, methods, and relationships (inheritance, association). [SO IT 25-07-2026]
 
 2. Draw a Use Case Diagram for an Online Banking System with two actors: Customer and Bank Admin. *[Combined Bank Officer (IT) 09.05.2026 debug it (ET: N/A)]*
@@ -294,8 +271,6 @@
 
 ## Software Architecture & Design Patterns (MVC) (13)
 
-### Previous Year Questions (13)
-
 1. **Why is it essential to maintain proper MVC structure in web applications?** *[Islami Bank PLC Quality Assurance (QA) Engineer 14.03.2025 compact it 1333 (ET: BUET)]*
 
 2. **What is MVC? Write down the MVC design pattern.** *[WZPGCL Assistant Engineer (CSE) 27.05.2023 compact it 502 (ET: N/A)]*
@@ -323,8 +298,6 @@
 13. **Explain desin pattern MVC with appropriate figure.** *[NESCO Manager (Software) 2018 compact it 1209 (ET: N/A)]*
 
 ## Software Requirements Engineering (10)
-
-### Previous Year Questions (10)
 
 1. What is the difference between functional and non-functional requirements? What is requirement validation? *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*
 
@@ -354,8 +327,6 @@
 
 ### Project Management & Team Leadership (7)
 
-#### Previous Year Questions (7)
-
 1. **সংগঠনিক নির্দেশকগুলো কী?** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1464 (ET: N/A)]*
 
 2. **Which you build about real life software project? What problems you faced during that time and how to solve this?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 299 (ET: BIBM)]*
@@ -372,8 +343,6 @@
 
 ### Version Control & Software Maintenance (3)
 
-#### Previous Year Questions (3)
-
 1. **What is Software Maintenance? Discuss its four major types: Corrective, Adaptive, Perfective, and Preventive Maintenance with appropriate examples.** *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
 
 2. **a) What is conflict in git? How to resolve it?** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 compact it 1032 (ET: BUET)]*
@@ -383,8 +352,6 @@
 ## Software Design Principles (Coupling & Cohesion) (5)
 
 ### Software Design Principles (4)
-
-#### Previous Year Questions (4)
 
 1. **Write concepts of Coupling and Cohesion with Example?** *[Bangladesh Satellite Company Limited Assistant Engineer (CSE) 23.08.2025 compact it 1431 (ET: BUET)]*
 
@@ -396,13 +363,9 @@
 
 ### UI Design Mistakes (1)
 
-#### Previous Year Questions (1)
-
 1. **What is the common mistake of UI design?** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 compact it 1036 (ET: BUET)]*
 
 ## Software Cost Estimation & Build vs Buy Decisions (4)
-
-### Previous Year Questions (4)
 
 1. **If you are CEO of a software company. You need to develop an ERP software from following three options (i) Buy (ii) Build (iii) Open Source Modification**
    * **a) Buy: Buy a software with cost 50 lac.**
@@ -423,8 +386,6 @@
 
 ## IT Governance, Audit & Risk Management (4)
 
-### Previous Year Questions (4)
-
 1. **Difference between: Policy, Guideline, Procedure; why auditor must focus on control as a system? Explain four types of risks auditor faces, Explain each of theme.** *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 compact it 310 (ET: BIBM)]*
 
 2. **A bank has association with two different service providers as their payment gateways. The bank hires Mr. X to audit the payment gateway based on risk and threat detection. Which possible scenarios Mr. X will face?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 443 (ET: BIBM)]*
@@ -435,15 +396,11 @@
 
 ## Data Flow Diagrams (DFD) (2)
 
-### Previous Year Questions (2)
-
 1. **(ক) Data Flow diagram (DFD) কী? DFD- তে কী কী Symbols ব্যবহার করা হয়?** *[Software Assistant Programmer 13.10.2022 compact it 707 (ET: N/A)]*
 
 2. **১ জন ব্যক্তি ১টি Bank Account খোলার জন্য একটি form fillup করেন। এরপর তাতে Manager স্বাক্ষর করেন। এবার উক্ত Account-এ ঐ ব্যক্তি কিছু টাকা Deposit করলে Account সচল হয়। এই Process টি DFD এর মাধ্যমে প্রকাশ করুন।** *[NESCO Junior Assistant Manager (ICT) 2021 compact it 913 (ET: BUET)]*
 
 ## Code Smells & Refactoring (2)
-
-### Previous Year Questions (2)
 
 1. **Give examples of the following code smells:** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1366 (ET: BUET)]*
    * **(a) Feature envy**
@@ -455,26 +412,18 @@
 
 ## Open Source Software & Licensing (2)
 
-### Previous Year Questions (2)
-
 1. **Write down the advantages and disadvantages of Open source software with example.** *[RAKUB Assistant Network System Engineer 03.11.2023 compact it 549 (ET: BIBM)]*
 
 2. **Open source এবং Proprietary Software -এর মধ্যে পার্থক্য লিখুন। একটি Open source এবং একটি Proprietary Operating system এর উদাহরণ দিন।** *[41th BCS 2021 compact it 881-882 (ET: N/A)]*
 
 ## CI/CD & DevOps Methodologies (1)
 
-### Previous Year Questions (1)
-
 1. **What is CI/DI development model?** *[Islami Bank PLC Quality Assurance (QA) Engineer 14.03.2025 compact it 1333 (ET: BUET)]*
 
 ## UI/UX Design (1)
 
-### Previous Year Questions (1)
-
 1. **What is UI/UX? What is the difference between them?** *[BREB Assistant Junior Engineer (IT) 2019 compact it 1123-1124 (ET: BREB)]*
 
 ## Software Design, Architecture & Patterns (1)
-
-### Previous Year Questions (1)
 
 1. **(b) What is design pattern? List the basic design patterns with example codes. [5 marks]** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 336]]*

@@ -3,45 +3,25 @@
 
 - [Microprocessor Architecture & Functions (38)](#microprocessor-architecture--functions-38)
   - [Microprocessor vs Microcontroller (6)](#microprocessor-vs-microcontroller-6)
-    - [Previous Year Questions (6)](#previous-year-questions-6)
   - [Registers & Flag Register (6)](#registers--flag-register-6)
-    - [Previous Year Questions (6)](#previous-year-questions-6-1)
   - [CPU, ALU & Control Unit (5)](#cpu-alu--control-unit-5)
-    - [Previous Year Questions (5)](#previous-year-questions-5)
   - [Microprocessor Definition & Functions (4)](#microprocessor-definition--functions-4)
-    - [Previous Year Questions (4)](#previous-year-questions-4)
   - [Bus Architecture (System/Data/USB) (4)](#bus-architecture-systemdatausb-4)
-    - [Previous Year Questions (4)](#previous-year-questions-4-1)
   - [Bit-Width & Speed Comparisons (4)](#bit-width--speed-comparisons-4)
-    - [Previous Year Questions (4)](#previous-year-questions-4-2)
   - [GPU (3)](#gpu-3)
-    - [Previous Year Questions (3)](#previous-year-questions-3)
   - [I/O & Peripheral Interfacing (DMA, PPI, SPI) (3)](#io--peripheral-interfacing-dma-ppi-spi-3)
-    - [Previous Year Questions (3)](#previous-year-questions-3-1)
   - [8086/8088 Architecture (2)](#80868088-architecture-2)
-    - [Previous Year Questions (2)](#previous-year-questions-2)
   - [Cache Memory (1)](#cache-memory-1)
-    - [Previous Year Questions (1)](#previous-year-questions-1)
 - [Memory Hierarchy & Storage (27)](#memory-hierarchy--storage-27)
-  - [Previous Year Questions (27)](#previous-year-questions-27)
 - [RAID Architecture & Storage (16)](#raid-architecture--storage-16)
-  - [Previous Year Questions (16)](#previous-year-questions-16)
 - [Cache Memory (15)](#cache-memory-15)
-  - [Previous Year Questions (15)](#previous-year-questions-15)
 - [Secondary Storage (HDD vs SSD) (10)](#secondary-storage-hdd-vs-ssd-10)
-  - [Previous Year Questions (10)](#previous-year-questions-10)
 - [Instruction Pipelining & Hazards (9)](#instruction-pipelining--hazards-9)
-  - [Previous Year Questions (9)](#previous-year-questions-9)
 - [Assembly Language & Addressing Modes (8)](#assembly-language--addressing-modes-8)
-  - [Previous Year Questions (8)](#previous-year-questions-8)
 - [CPU Performance & Instruction Cycle (8)](#cpu-performance--instruction-cycle-8)
-  - [Previous Year Questions (8)](#previous-year-questions-8-1)
 - [Multi-Core & Multi-Threading (5)](#multi-core--multi-threading-5)
-  - [Previous Year Questions (5)](#previous-year-questions-5-1)
 - [RISC vs CISC Architecture (4)](#risc-vs-cisc-architecture-4)
-  - [Previous Year Questions (4)](#previous-year-questions-4-3)
 - [8085 Microprocessor & Edge Computing (3)](#8085-microprocessor--edge-computing-3)
-  - [Previous Year Questions (3)](#previous-year-questions-3-2)
 
 <!-- TOC END -->
 
@@ -50,8 +30,6 @@
 ## Microprocessor Architecture & Functions (38)
 
 ### Microprocessor vs Microcontroller (6)
-
-#### Previous Year Questions (6)
 
 1. **Differentiate between a microprocessor and a microcontroller.** *[BUET Msc 03.10.2026 compact it 1465 (ET: BUET)]*
 
@@ -67,8 +45,6 @@
 
 ### Registers & Flag Register (6)
 
-#### Previous Year Questions (6)
-
 1. **Flag Register কী? Intel 8086 Microprocessor-এর Control Flag গুলোর কাজ লিখুন।** *[DESCO Sub-Assistant Engineer (CSE) 16.09.2022 compact it 697 (ET: DPI)]*
 
 2. **Explain four type of register.** *[Microcredit Regulatory Authority (MRA) Assistant Maintenance Engineer 2022 compact it 719 (ET: N/A)]*
@@ -83,8 +59,6 @@
 
 ### CPU, ALU & Control Unit (5)
 
-#### Previous Year Questions (5)
-
 1. **ALU কী? এর কার্যপদ্ধতি চিত্রসহ বর্ণনা করুন।** *[18th NTRCA Assistant Teacher (ICT) 12.07.2024 compact it 405 (ET: N/A)]*
 
 2. **CPU এর অর্থ কি? এর কয়টি অংশ ও কি কি?** *[BPSC Computer Operator 2021 compact it 780 (ET: N/A)]*
@@ -97,8 +71,6 @@
 
 ### Microprocessor Definition & Functions (4)
 
-#### Previous Year Questions (4)
-
 1. **ছোট প্রসেসরের (Microprocessor) কাজ এক নজরে এবং কী কী?** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1464 (ET: N/A)]*
 
 2. **What is Microprocessor?** *[BARI Assistant Maintenance Engineer 26.08.2022 compact it 702 (ET: N/A)]*
@@ -108,8 +80,6 @@
 4. **Microprocessor কি? এর আবিষ্কারে তথ্য ও যোগাযোগ প্রযুক্তিতে কি ধরনের অগ্রগতি সাধিত হয়েছে ব্যাখ্যা করুন।** *[DMLC Assistant Teacher (ICT) 2021 compact it 827 (ET: N/A)]*
 
 ### Bus Architecture (System/Data/USB) (4)
-
-#### Previous Year Questions (4)
 
 1. **Maximum three word complete this below section:** *[Bangladesh Submarine Cables PLC (BSCPLC) Assistant Manager (Engineering) 13.12.2024 compact it 431 (ET: BUET)]*
 
@@ -129,8 +99,6 @@
 
 ### Bit-Width & Speed Comparisons (4)
 
-#### Previous Year Questions (4)
-
 1. **What is a 32-bit microprocessor? Explain its key characteristics.** *[BUET Msc 03.10.2026 compact it 1465 (ET: BUET)]*
 
 2. **Discuss the factors that affect the Speed of a CPU.** *[Rupali Bank Ltd. Assistant Network Engineer 04.11.2023 compact it 541 (ET: MIST)]*
@@ -141,8 +109,6 @@
 
 ### GPU (3)
 
-#### Previous Year Questions (3)
-
 1. **b) Compare and contrast between CPU and GPU.** *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 compact it 1342 (ET: N/A)]*
 
 2. **GPU stands for __________?** *[BARI Assistant Maintenance Engineer 10.05.2024 compact it 1461 (ET: N/A)]*
@@ -150,8 +116,6 @@
 3. **What is the function of GPU?** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 compact it 676 (ET: N/A)]*
 
 ### I/O & Peripheral Interfacing (DMA, PPI, SPI) (3)
-
-#### Previous Year Questions (3)
 
 1. **Explain the necessary steps to communicate through a programmable peripheral interfacing device (8255 Microprocessor).** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 compact it 672 (ET: N/A)]*
 
@@ -161,22 +125,16 @@
 
 ### 8086/8088 Architecture (2)
 
-#### Previous Year Questions (2)
-
 1. **8086 microprocessor সম্বলিত একটি ডায়াগ্রাম বা ফিগার হতে ২টি পার্ট এর নাম উল্লেখ কর?** *[BTCL Junior Assistant Manager 2022 compact it 640 (ET: BUET)]*
 
 2. **What are the difference between 8086 and 8088 microprocessors? Mention the flags of 8086 micriprocessor.** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 1273-1275 (ET: N/A)]*
 
 ### Cache Memory (1)
 
-#### Previous Year Questions (1)
-
 1. **(d) What is cache memory? Explain the concepts of cache memory.** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 73-74]]*
 (i) Cache hit and (ii) Cache miss.
 
 ## Memory Hierarchy & Storage (27)
-
-### Previous Year Questions (27)
 
 1. **The CPU is fast, but the RAM is slow, causing the CPU to wait for memory access and resulting in slow response time.** *[ICB Securities Trading Company Limited Assistant Programmer 27.06.2026 debug it (ET: N/A)]*
    * **a.** To improve response time, should the CPU or RAM be upgraded? Explain.
@@ -236,8 +194,6 @@
 
 ## RAID Architecture & Storage (16)
 
-### Previous Year Questions (16)
-
 1. **Define RAID. Explain RAID 0, RAID 1, RAID 5, and RAID 10, highlighting their working principles, advantages, and disadvantages.** *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
 
 2. **Which RAID level is best and why?** *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 compact it 319 (ET: N/A)], [BEPRC Assistant Programmer 08.08.2026 (ET: N/A)]*
@@ -272,8 +228,6 @@
 
 ## Cache Memory (15)
 
-### Previous Year Questions (15)
-
 1. **A processor has a cache hit ratio of 90%, a cache access time of 5 ns, and a main-memory access time of 80 ns. Calculate the average memory access time, assuming a cache miss requires an additional main-memory access after the cache lookup.** *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
 
 2. Explain the difference between a "Compulsory Miss" (Cold Miss) and a "Capacity Miss" in cache memory. [SO IT 25-07-2026]
@@ -306,8 +260,6 @@
 
 ## Secondary Storage (HDD vs SSD) (10)
 
-### Previous Year Questions (10)
-
 1. Storage technology selection directly impacts banking operations. Server A will host the Core Banking Database. Server B will host 10 years of immutable archive data. Compare Hard Disk Drives (HDD) and Solid State Drives (SSD). *[Combined Bank Officer (IT) 09.05.2026 debug it (ET: N/A)]*
 
 2. **a) Define the term "SSD". Briefly describe the working principle of "SSD".** *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 compact it 1342 (ET: N/A)]*
@@ -329,8 +281,6 @@
 10. **(i) Optical disk কীভাবে data Read/Write করে বর্ণনা করুন।** *[BPSC Assistant Network Engineer 2020 compact it 951 (ET: N/A)], [BPSC Assistant Maintenance Engineer (CSE) 2020 compact it 1019 (ET: N/A)]*
 
 ## Instruction Pipelining & Hazards (9)
-
-### Previous Year Questions (9)
 
 1. Why do modern processor designs favor a multi-stage pipelined approach over a single-cycle implementation? [SO IT 25-07-2026]
 
@@ -356,8 +306,6 @@
 
 ## Assembly Language & Addressing Modes (8)
 
-### Previous Year Questions (8)
-
 1. (a) চয়ন করুন: (i) Propagation delay; (ii) Transmission delay;
    (b) SIMD instruction এর সংক্ষিপ্ত বর্ণনা লিখুন: MOV AX, A334H এবং MOV AX, [A334H] *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1464 (ET: N/A)]*
 
@@ -377,8 +325,6 @@ MOV AX, A534H এবং MOV AX, [A534H]
 8. **Explain the instructions LDS, PUSHF, TEST and CLD.** *[Multiple Ministry Assistant Programmer 2017 compact it 1235 (ET: N/A)]*
 
 ## CPU Performance & Instruction Cycle (8)
-
-### Previous Year Questions (8)
 
 1. **A processor operates at a clock frequency of 500 MHz. The instruction mix for a benchmark program is given below. (i) Calculate the total CPU execution time. (ii) Calculate the processor performance in Million Instructions Per Second (MIPS).** *[BPDB Assistant Engineer (CSE) 09.10.2026 (ET: N/A)]*
 
@@ -405,8 +351,6 @@ MOV AX, A534H এবং MOV AX, [A534H]
 
 ## Multi-Core & Multi-Threading (5)
 
-### Previous Year Questions (5)
-
 1. **Core vs thread in networking?** *[National Legal Aid Services Organization Assistant Maintenance Engineer 18.10.2025 compact it 1450 (ET: N/A)]*
 
 2. **Core i5 and i7 Microprocessor এর মধ্যে হার্ডওয়্যারগত মূল পার্থক্য কী?** *[DESCO Sub-Assistant Engineer (CSE) 16.09.2022 compact it 698 (ET: DPI)]*
@@ -419,8 +363,6 @@ MOV AX, A534H এবং MOV AX, [A534H]
 
 ## RISC vs CISC Architecture (4)
 
-### Previous Year Questions (4)
-
 1. **RISC stand for __________? Write two characteristics of it's?** *[BARI Assistant Maintenance Engineer 10.05.2024 compact it 1462 (ET: N/A)]*
 
 2. **Difference between RISC and CISC.** *[NPCBL Executive Trainee (IT) 2022 compact it 644 (ET: BUET)]*
@@ -430,8 +372,6 @@ MOV AX, A534H এবং MOV AX, [A534H]
 4. **What is CISC and RISC?** *[BREB Assistant Hardware & Network Engineer 2019 compact it 1124 (ET: BREB)]*
 
 ## 8085 Microprocessor & Edge Computing (3)
-
-### Previous Year Questions (3)
 
 1. (a) Edge Computing এর ধারণা সংক্ষেপে ব্যাখ্যা করুন।
    (b) 8085 মাইক্রোপ্রসেসর কী? রেজিস্টারের ইফেক্টিভ মেমোরি অ্যাড্রেসিং কার্যকারিতা ব্যাখ্যা করুন। *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1464 (ET: N/A)]*

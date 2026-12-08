@@ -3,51 +3,29 @@
 
 - [Social Engineering & Cyber Attacks (35)](#social-engineering--cyber-attacks-35)
   - [Network & Infrastructure Attacks (MITM, Spoofing, DoS/DDoS, MAC/DNS/DHCP attacks) (21)](#network--infrastructure-attacks-mitm-spoofing-dosddos-macdnsdhcp-attacks-21)
-    - [Previous Year Questions (21)](#previous-year-questions-21)
   - [Cyber Attack Overview & Classification (10)](#cyber-attack-overview--classification-10)
-    - [Previous Year Questions (10)](#previous-year-questions-10)
   - [Social Engineering Attacks (Phishing & Pharming) (4)](#social-engineering-attacks-phishing--pharming-4)
-    - [Previous Year Questions (4)](#previous-year-questions-4)
 - [Cryptography (31)](#cryptography-31)
-  - [Previous Year Questions (31)](#previous-year-questions-31)
 - [Firewalls & Network Defense (22)](#firewalls--network-defense-22)
-  - [Previous Year Questions (22)](#previous-year-questions-22)
 - [Malware & Security Threats (21)](#malware--security-threats-21)
-  - [Previous Year Questions (21)](#previous-year-questions-21-1)
 - [Web Security Vulnerabilities (21)](#web-security-vulnerabilities-21)
-  - [Previous Year Questions (21)](#previous-year-questions-21-2)
 - [Authentication & Access Control (17)](#authentication--access-control-17)
   - [Two-Factor / Multi-Factor Authentication (8)](#two-factor--multi-factor-authentication-8)
-    - [Previous Year Questions (8)](#previous-year-questions-8)
   - [Digital Signatures & Certificates (7)](#digital-signatures--certificates-7)
-    - [Previous Year Questions (7)](#previous-year-questions-7)
   - [Other (LDAP, Password Protection) (2)](#other-ldap-password-protection-2)
-    - [Previous Year Questions (2)](#previous-year-questions-2)
 - [Cryptography & Network Security (14)](#cryptography--network-security-14)
   - [GK / English Essay Questions (Off-topic) (6)](#gk--english-essay-questions-off-topic-6)
-    - [Previous Year Questions (6)](#previous-year-questions-6)
   - [Cryptography & Network Security Core (5)](#cryptography--network-security-core-5)
-    - [Previous Year Questions (5)](#previous-year-questions-5)
   - [Operating System Questions (Misplaced) (2)](#operating-system-questions-misplaced-2)
-    - [Previous Year Questions (2)](#previous-year-questions-2-1)
   - [Software Release Security Practices (1)](#software-release-security-practices-1)
-    - [Previous Year Questions (1)](#previous-year-questions-1)
 - [Security Protocols (SSL/TLS, HTTPS) (12)](#security-protocols-ssltls-https-12)
-  - [Previous Year Questions (12)](#previous-year-questions-12)
 - [Cyber Crime & Security (10)](#cyber-crime--security-10)
-  - [Previous Year Questions (10)](#previous-year-questions-10-1)
 - [Security Principles (CIA Triad) (9)](#security-principles-cia-triad-9)
-  - [Previous Year Questions (9)](#previous-year-questions-9)
 - [VPN & Tunneling Protocols (IPsec, SSL VPN) (7)](#vpn--tunneling-protocols-ipsec-ssl-vpn-7)
-  - [Previous Year Questions (7)](#previous-year-questions-7-1)
 - [Critical Information Infrastructure (CII) & Cyber Governance (3)](#critical-information-infrastructure-cii--cyber-governance-3)
-  - [Previous Year Questions (3)](#previous-year-questions-3)
 - [Cryptography & Network Security Scenarios (3)](#cryptography--network-security-scenarios-3)
-  - [Previous Year Questions (3)](#previous-year-questions-3-1)
 - [Email & Messaging Security (Spam, Phishing) (3)](#email--messaging-security-spam-phishing-3)
-  - [Previous Year Questions (3)](#previous-year-questions-3-2)
 - [Buffer Overflow & Software Vulnerabilities (1)](#buffer-overflow--software-vulnerabilities-1)
-  - [Previous Year Questions (1)](#previous-year-questions-1-1)
 
 <!-- TOC END -->
 
@@ -56,8 +34,6 @@
 ## Social Engineering & Cyber Attacks (35)
 
 ### Network & Infrastructure Attacks (MITM, Spoofing, DoS/DDoS, MAC/DNS/DHCP attacks) (21)
-
-#### Previous Year Questions (21)
 
 1. **Man-in-the-Middle (MitM) Attack: How does a MitM attack occur in banking transactions, and what specific steps should be taken to prevent and mitigate it?** *[Combined Bank Assistant Network Engineer 16-10-2026]*
 
@@ -785,8 +761,6 @@ Answer: MAC flooding is an attack that overflows a switch's CAM (MAC address) ta
 
    ***DHCP snooping** builds a trusted table of which IP address was legitimately handed to which MAC on which switch port. **Dynamic ARP Inspection** then checks every ARP packet arriving on an untrusted port against that table and drops any whose IP–MAC pair does not match. The forged reply never reaches the victim, so the cache is never poisoned. (Diagram: GeeksforGeeks, "ARP Spoofing".)*
 
-#### Previous Year Questions (10)
-
 1. **Why is a Zero-Day Attack dangerous for ICB? Mention two reasons.** *[ICB Securities Trading Company Limited Assistant Programmer 27.06.2026 debug it (ET: N/A)]*
 
     Answer: A **zero-day attack** exploits a software vulnerability that the vendor **does not yet know about**, so **no patch exists** on the day the attack happens. The name comes from the vendor having had "zero days" to fix it.
@@ -1146,8 +1120,6 @@ Answer: Internet attacks are easiest to learn when grouped by **what the attacke
 
    *The attacker races the real DNS server with a forged reply, or poisons the resolver's cache directly. The victim types the correct address, gets the attacker's IP back, and lands on a cloned site while the address bar still shows the right name. Defences: **DNSSEC** (signed responses), randomised source ports and query IDs, short cache lifetimes, and HTTPS with certificate checking so the clone cannot present a valid certificate. (Diagram: GeeksforGeeks, "DNS Spoofing or DNS Cache Poisoning".)*
 
-#### Previous Year Questions (4)
-
 1. **What is a phishing attack? Explain its types and discuss methods to prevent it.** *[Combined Bank Officer (IT) 09.05.2026 debug it (ET: N/A)]*
 
 Answer: Phishing is a social engineering attack in which the attacker impersonates a trusted entity — a bank, a colleague, a service provider — to trick the victim into revealing credentials, card details or installing malware.
@@ -1286,8 +1258,6 @@ Answer:
    *আক্রমণকারী বিশ্বাসযোগ্য প্রতিষ্ঠানের (ব্যাংক, অফিস, কুরিয়ার) ছদ্মবেশে ইমেইল বা SMS পাঠায়, তাতে থাকে নকল ওয়েবসাইটের লিংক। ব্যবহারকারী সেখানে ইউজারনেম-পাসওয়ার্ড বা কার্ডের তথ্য দিলে তা সরাসরি আক্রমণকারীর কাছে চলে যায়। ক্ষতি — অ্যাকাউন্ট দখল, আর্থিক ক্ষতি, প্রতিষ্ঠানের নেটওয়ার্কে প্রবেশ (ransomware-এর প্রথম ধাপ প্রায়ই phishing), এবং সুনামহানি। (Diagram: GeeksforGeeks, "Phishing in Cyber Security".)*
 
 ## Cryptography (31)
-
-### Previous Year Questions (31)
 
 1. **Write the differences among encryption, hashing, and digital signatures. Mention their uses in cybersecurity.** *[NPCBL Sub Assistant Engineer: Cyber Security Analyst Date: 11 July 2026 (ET: N/A)]*
 
@@ -2368,8 +2338,6 @@ Answer: A digital signature is a cryptographic value attached to a digital docum
 
 ## Firewalls & Network Defense (22)
 
-### Previous Year Questions (22)
-
 1. **Define Firewall. Explain its major functions and differentiate between Proxy Firewall and Next-Generation Firewall (NGFW).** *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
 
    Answer: A `Firewall` is a network security device or software that monitors incoming and outgoing network traffic and decides whether to allow or block it based on defined security rules. It acts as a barrier between a trusted internal network and the untrusted internet.
@@ -3149,8 +3117,6 @@ Answer: A DMZ (Demilitarized Zone) is a separate network segment placed between 
 
 ## Malware & Security Threats (21)
 
-### Previous Year Questions (21)
-
 1. **Ransomware Incident Response: If a bank's branches experience a ransomware attack, outline the step-by-step actions an IT personnel / cybersecurity administrator should take.** *[Combined Bank Assistant Network Engineer 16-10-2026]*
 
     Answer: If a ransomware attack strikes bank branches, IT personnel must immediately contain the spread, preserve evidence, neutralize the threat, and restore critical banking services following standard incident response phases:
@@ -3762,8 +3728,6 @@ Answer:
     - Web and email protection, blocking malicious sites and attachments before they reach the user.
 
 ## Web Security Vulnerabilities (21)
-
-### Previous Year Questions (21)
 
 1. **A login page constructs SQL queries by directly concatenating user-supplied usernames and passwords into SQL statements. Identify and explain the potential security vulnerability, demonstrate with an example how it can be exploited to bypass authentication, and recommend measures to prevent the vulnerability and store passwords securely.** *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
 
@@ -4613,8 +4577,6 @@ Answer:
 
 ### Two-Factor / Multi-Factor Authentication (8)
 
-#### Previous Year Questions (8)
-
 1. **টু-ফ্যাক্টর অথেনটিকেশন এবং ডিজিটাল সিগনেচার দিয়ে ডেটার সুরক্ষা কীভাবে করা হয়?** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1464 (ET: N/A)]*
 
 Answer:
@@ -4875,8 +4837,6 @@ Answer: Two-Factor Authentication means verifying a user's identity using two in
 
 ### Digital Signatures & Certificates (7)
 
-#### Previous Year Questions (7)
-
 1. **What is Public Key Infrastructure (PKI)? Explain Digital Signature and Digital Certificate, and describe the working process of a Certificate Authority (CA).** *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
 
    Answer: `Public Key Infrastructure (PKI)` is the complete framework of hardware, software, policies, and trusted authorities used to create, manage, distribute, and revoke digital certificates. It solves a core problem in public-key cryptography: **how do you trust that a public key really belongs to the person or bank it claims?**
@@ -5088,8 +5048,6 @@ Answer: A Certification Authority (CA) is a trusted third party that issues, man
 
 ### Other (LDAP, Password Protection) (2)
 
-#### Previous Year Questions (2)
-
 1. **Write down the full form of LDAP?** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1451 (ET: N/A)]*
 
 Answer: **LDAP — Lightweight Directory Access Protocol.**
@@ -5168,8 +5126,6 @@ Answer: The method used to protect passwords is hashing with a salt — commonly
 ## Cryptography & Network Security (14)
 
 ### GK / English Essay Questions (Off-topic) (6)
-
-#### Previous Year Questions (6)
 
 1. **Write a paragraph on "Tourism Development in Bangladesh". (07)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 316]]*
 
@@ -5342,8 +5298,6 @@ Answer: (This is an English focus-writing question that appears inside the netwo
     *(Figures as of 2026.)*
 
 ### Cryptography & Network Security Core (5)
-
-#### Previous Year Questions (5)
 
 1. **What is IPSec? Describe components of IPSec. (05)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 313]]*
 
@@ -5554,8 +5508,6 @@ Answer: A **spoofed packet** is an IP packet in which the sender has **deliberat
 
 ### Operating System Questions (Misplaced) (2)
 
-#### Previous Year Questions (2)
-
 1. **What is Operating System? Describe functions of Operating System and its services. (05)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 315]]*
 
     Answer: (This is an operating-systems question that appears inside the network-security paper.)
@@ -5657,8 +5609,6 @@ Answer: A **spoofed packet** is an IP packet in which the sender has **deliberat
 
 ### Software Release Security Practices (1)
 
-#### Previous Year Questions (1)
-
 1. **As a programmer when you release a software What security should you check before release your software.** *[National Skills Development Authority – NSDA Post: Programmer; Date: 10 March, 2024 Exam Taker: NSDA; Total:90 GK:60, T:30 [bitbox it book 376-377]]*
 
 Answer: Before deploying software to production, a programmer must execute the following security verifications:
@@ -5672,8 +5622,6 @@ Answer: Before deploying software to production, a programmer must execute the f
     - Error Handling and Logging: Ensure detailed system error traces and stack traces are suppressed in user responses while audit logs are securely recorded.
 
 ## Security Protocols (SSL/TLS, HTTPS) (12)
-
-### Previous Year Questions (12)
 
 1. **Which client is used to security cannot to a remote server?** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1452 (ET: N/A)]*
 
@@ -6053,8 +6001,6 @@ Answer:
 
 ## Cyber Crime & Security (10)
 
-### Previous Year Questions (10)
-
 1. **সাইবার অপরাধের প্রকারভেদ পরিবেশের স্থায়িত্ব বর্ণনা করুন।** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1464 (ET: N/A)]*
 
 Answer: Cybercrime is any criminal activity that targets or uses a computer, network or digital device.
@@ -6397,8 +6343,6 @@ Answer: Broadly yes — but with a qualification: employees are the largest risk
 
 ## Security Principles (CIA Triad) (9)
 
-### Previous Year Questions (9)
-
 1. **Person A gives Person B access to an account. Person B discovers a weakness and subsequently sends an unauthorized or malicious request that appears to originate from Person A. Answer the following:** *[BPDB Assistant Engineer (CSE) 09.10.2026 (ET: N/A)]*
 (i) Which property of the CIA triad is violated when an unauthorized person modifies data? (ii) What is the attack called when someone pretends to be another user? (iii) What security mechanism should be used to verify the identity of the person making a request? (iv) What security problem arises when multiple people share the same user account? (v) What measures should an organization implement to prevent this problem and maintain accountability?
 
@@ -6687,8 +6631,6 @@ Answer: Non-repudiation is the assurance that someone cannot later DENY having s
 
 ## VPN & Tunneling Protocols (IPsec, SSL VPN) (7)
 
-### Previous Year Questions (7)
-
 1. **Define Virtual Private Network (VPN). Explain how VPN works and distinguish between Site-to-Site VPN and Remote Access VPN with suitable examples in a banking network.** *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
 
    Answer: A `Virtual Private Network (VPN)` is a technology that creates a secure, encrypted connection ("tunnel") over a public network like the internet. It lets remote users or branch offices safely connect to a private corporate network as if they were physically inside the building.
@@ -6940,8 +6882,6 @@ Answer:
 
 ## Critical Information Infrastructure (CII) & Cyber Governance (3)
 
-### Previous Year Questions (3)
-
 1. **What is CII? How many CII organizations? Name 10 CII organization name.** *[BEPRC Assistant Programmer 08.08.2026 (ET: N/A)]*
 
 Answer:
@@ -7050,8 +6990,6 @@ Answer: Bangladesh's cyber law has been rewritten repeatedly, so the **sequence*
    - *(Position as of 2026.)*
 
 ## Cryptography & Network Security Scenarios (3)
-
-### Previous Year Questions (3)
 
 1. **Cryptography and Network Security Scenario: [BSCCPL AME 21-08-2026 (BUET)] Cox's Bazar wants to send confidential information to Kuakata through an insecure network. Cox's Bazar first generates a hash value using a Hash Function (H). The message, hash value, and routing data are combined and encrypted using Kuakata's Public Key (Ku). The encrypted ciphertext is transmitted through the network. During transmission, an attacker positioned between Cox's Bazar and Kuakata intercepts the encrypted data. The attacker captures the ciphertext and deliberately blocks it so that Kuakata never receives the message. However, the attacker is unable to read or decrypt the original message because Kuakata's Private Key (\text{Ku}^{-1}) is not available to the attacker. Kuakata is expected to decrypt the received ciphertext using its Private Key (\text{Ku}^{-1}) and verify the integrity of the message using the hash value whenever the message is successfully delivered. Questions: (a) Is there any digital signature? (b) Identify attack. (c) How to identify origin of the? (d) How to manage the attack. (e) Does the described communication provide a Digital Signature? Give reasons. If not, explain how Cox's Bazar can add a Digital Signature using Cox's Bazar's Private Key (\text{Kc}^{-1}) and verification using Cox's Bazar's Public Key (\text{Kc}). (f) Which security services are provided by the system among Confidentiality, Integrity, Authentication, Non-repudiation, and Availability? (g) Suggest suitable techniques or mechanisms to protect the communication against the attack identified in question (b). (h) Draw a complete communication diagram showing \text{Message} \to \text{Hash} \to \text{Routing Data} \to \text{Encryption with Ku} \to \text{Attacker} \to \text{Kuakata} \to \text{Decryption with } \text{Ku}^{-1}, and indicate the keys used in each stage.**
 
@@ -7224,8 +7162,6 @@ Answer: The design combines secret sharing / message splitting with multipath ro
 
 ## Email & Messaging Security (Spam, Phishing) (3)
 
-### Previous Year Questions (3)
-
 1. **Unsoliciated email is called?** *[BARI Assistant Maintenance Engineer 10.05.2024 compact it 1462 (ET: N/A)]*
 
 Answer: Unsolicited email is called SPAM (also called junk email or Unsolicited Bulk Email, UBE).
@@ -7308,8 +7244,6 @@ Answer:
    - Regular review of filter effectiveness and false positives.
 
 ## Buffer Overflow & Software Vulnerabilities (1)
-
-### Previous Year Questions (1)
 
 1. **Explain buffer overflow attack with an example.** *[BTCL Assistant Manager (Technical) 2023 compact it 592 (ET: BUET)]*
 

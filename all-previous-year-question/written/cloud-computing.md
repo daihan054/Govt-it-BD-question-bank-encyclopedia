@@ -2,31 +2,20 @@
 **Table of Contents** — 9 subtopics · 42 questions
 
 - [Cloud Service Models (14)](#cloud-service-models-14)
-  - [Previous Year Questions (14)](#previous-year-questions-14)
 - [Virtualization & Containers (VM vs Container) (9)](#virtualization--containers-vm-vs-container-9)
-  - [Previous Year Questions (9)](#previous-year-questions-9)
 - [Cloud Storage & Fundamentals (7)](#cloud-storage--fundamentals-7)
-  - [Previous Year Questions (7)](#previous-year-questions-7)
 - [Cluster, Grid & Distributed Computing (4)](#cluster-grid--distributed-computing-4)
-  - [Previous Year Questions (4)](#previous-year-questions-4)
 - [Scalability (Horizontal & Vertical Scaling) (3)](#scalability-horizontal--vertical-scaling-3)
-  - [Previous Year Questions (3)](#previous-year-questions-3)
 - [Edge Computing & Fog Computing (2)](#edge-computing--fog-computing-2)
-  - [Previous Year Questions (2)](#previous-year-questions-2)
 - [Virtualization & Resource Allocation (1)](#virtualization--resource-allocation-1)
-  - [Previous Year Questions (1)](#previous-year-questions-1)
 - [High Availability & System Redundancy (1)](#high-availability--system-redundancy-1)
-  - [Previous Year Questions (1)](#previous-year-questions-1-1)
 - [Cloud Security & Compliance (1)](#cloud-security--compliance-1)
-  - [Previous Year Questions (1)](#previous-year-questions-1-2)
 
 <!-- TOC END -->
 
 ---
 
 ## Cloud Service Models (14)
-
-### Previous Year Questions (14)
 
 1. **Define Cloud Computing. Explain its major service models and discuss their applications and potential uses in the banking sector.** *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
 
@@ -63,8 +52,6 @@
 
 ## Virtualization & Containers (VM vs Container) (9)
 
-### Previous Year Questions (9)
-
 1. **Define Virtualization. Describe the working principles of Type 1 and Type 2 Hypervisors with examples.** *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
 
 2. VM vs Container in Submarine Cable Network: [BSCCPL AME 21-08-2026 (BUET)] A national submarine cable landing station provides international connectivity to several organizations. The organization wants to deploy DNS, Web, Database, Monitoring, and Network Management services on a shared physical server. The network administrator is considering two approaches:
@@ -88,8 +75,6 @@ A submarine cable connects Bangladesh to an international data center. At the ca
 
 ## Cloud Storage & Fundamentals (7)
 
-### Previous Year Questions (7)
-
 1. **A server processes 2 million requests per day, with each request generating 1 KB of data. An additional 20% storage overhead is required for metadata and indexing. If the system maintains 3 copies of the data for redundancy, calculate the total storage capacity required to store the data for 30 days.** *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
 
 2. **Explain cloud computing and evaluate its advantages and disadvantages.** *[NPCBL Sub Assistant Engineer: Cyber Security Analyst Date: 11 July 2026 (ET: N/A)]*
@@ -106,8 +91,6 @@ A submarine cable connects Bangladesh to an international data center. At the ca
 
 ## Cluster, Grid & Distributed Computing (4)
 
-### Previous Year Questions (4)
-
 1. **(ক) উদাহরণসহ distributed এবং centralized computing -এর সংজ্ঞা লিখুন।** *[প্রাসঙ্গিক টেকনিক্যাল, বিষয় কোড: ১০৫, মান: ৮০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
 
 2. **Difference between cluster computing and grid computing.** *[BDCCL Assistant Manager (Cloud) 14.10.2022 compact it 750 (ET: N/A)]*
@@ -118,8 +101,6 @@ A submarine cable connects Bangladesh to an international data center. At the ca
 
 ## Scalability (Horizontal & Vertical Scaling) (3)
 
-### Previous Year Questions (3)
-
 1. **Suppose ICB's server traffic increases from 10,000 to 50,000 hits, but ICB does not migrate to the cloud. Discuss the possible consequences from both the business and technical perspectives.** *[ICB Securities Trading Company Limited Assistant Programmer 27.06.2026 debug it (ET: N/A)]*
 
 2. **Difference between elasticity and scalability of resources in the cloud.** *[BDCCL Assistant Manager (Cloud) 14.10.2022 compact it 749 (ET: N/A)]*
@@ -128,26 +109,18 @@ A submarine cable connects Bangladesh to an international data center. At the ca
 
 ## Edge Computing & Fog Computing (2)
 
-### Previous Year Questions (2)
-
 1. **What is the need of edge server?** *[Bangladesh Oil Gas Mineral Corporation (PetroBangla) Assistant Manager (CSE/IT) 31.06.2024 compact it 1455 (ET: BUET)]*
 
 2. **(গ) Edge Computing এর ধারণা সংক্ষেপে উপস্থাপন করুন।** *[প্রাসঙ্গিক টেকনিক্যাল, বিষয় কোড: ১০৫, মান: ৮০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
 
 ## Virtualization & Resource Allocation (1)
 
-### Previous Year Questions (1)
-
 1. A physical server has 32 CPU cores, 96\text{ GB} RAM, and 4\text{ TB} storage. Each virtual machine (VM) requires 4 CPU cores, 16\text{ GB} RAM, and 500\text{ GB} storage. Calculate the maximum number of VMs that can be hosted on the server without overcommitting resources. Identify which hardware resource limits the number of VMs. *[Officer (IT) 31 Jul 2026 bscs 02 (ET: N/A)]*
 
 ## High Availability & System Redundancy (1)
 
-### Previous Year Questions (1)
-
 1. High-Availability Design: [BSCCPL AME 21-08-2026 (BUET)] A submarine cable operator wants to ensure that a DNS service remains available even if one physical server fails. where VM/container technology helps and where network redundancy is required.
 
 ## Cloud Security & Compliance (1)
-
-### Previous Year Questions (1)
 
 1. **How do assessment and audit reports help detect vulnerabilities and ensure compliance to cloud security posture?** *[Bangladesh Satellite Company Limited Assistant Engineer (CSE) 23.08.2025 compact it 1431 (ET: BUET)]*

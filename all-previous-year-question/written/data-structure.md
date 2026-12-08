@@ -2,39 +2,25 @@
 **Table of Contents** — 10 subtopics · 104 questions
 
 - [Tree (28)](#tree-28)
-  - [Previous Year Questions (28)](#previous-year-questions-28)
 - [Stack (20)](#stack-20)
   - [Stack Operations & Expression Conversion (15)](#stack-operations--expression-conversion-15)
-    - [Previous Year Questions (15)](#previous-year-questions-15)
   - [Stack vs Queue / LIFO vs FIFO Comparison (5)](#stack-vs-queue--lifo-vs-fifo-comparison-5)
-    - [Previous Year Questions (5)](#previous-year-questions-5)
 - [Linked List (15)](#linked-list-15)
   - [Linked List Fundamentals & Operations (9)](#linked-list-fundamentals--operations-9)
-    - [Previous Year Questions (9)](#previous-year-questions-9)
   - [Array vs Linked List Comparison (6)](#array-vs-linked-list-comparison-6)
-    - [Previous Year Questions (6)](#previous-year-questions-6)
 - [Binary Search Tree (BST) (10)](#binary-search-tree-bst-10)
-  - [Previous Year Questions (10)](#previous-year-questions-10)
 - [Priority Queues & Heaps (Min/Max Heap) (8)](#priority-queues--heaps-minmax-heap-8)
-  - [Previous Year Questions (8)](#previous-year-questions-8)
 - [Hashing & Hash Tables (7)](#hashing--hash-tables-7)
-  - [Previous Year Questions (7)](#previous-year-questions-7)
 - [Queue (6)](#queue-6)
-  - [Previous Year Questions (6)](#previous-year-questions-6-1)
 - [Data Structure Fundamentals (6)](#data-structure-fundamentals-6)
-  - [Previous Year Questions (6)](#previous-year-questions-6-2)
 - [Tree Data Structures (BST, AVL, B-Tree, Heaps) (2)](#tree-data-structures-bst-avl-b-tree-heaps-2)
-  - [Previous Year Questions (2)](#previous-year-questions-2)
 - [Linear Data Structures (Arrays, Stacks, Queues, Linked Lists) (2)](#linear-data-structures-arrays-stacks-queues-linked-lists-2)
-  - [Previous Year Questions (2)](#previous-year-questions-2-1)
 
 <!-- TOC END -->
 
 ---
 
 ## Tree (28)
-
-### Previous Year Questions (28)
 
 1. **Given the following traversal sequences of a binary tree - Postorder: 4, 3, 5, 1, 7, 6, 2 and Reference (Inorder) Order: 4, 3, 1, 5, 2, 7, 6 - construct the binary tree using the given Postorder and Reference Order sequences.** *[BPDB Assistant Engineer (CSE) 09.10.2026 (ET: N/A)]*
 
@@ -100,8 +86,6 @@
 
 ### Stack Operations & Expression Conversion (15)
 
-#### Previous Year Questions (15)
-
 1. **Explain the push and pop operations of the stack.** *[Cadet College (Combined) Lecturer ICT 11.05.2025 compact it 1448 (ET: N/A)]*
 
 2. **Implementation of Stack using two Queues?** *[BCIC Assistant Programmer 14.02.2025 compact it 1326 (ET: BUET)]*
@@ -140,8 +124,6 @@ Output: Not Balanced
 
 ### Stack vs Queue / LIFO vs FIFO Comparison (5)
 
-#### Previous Year Questions (5)
-
 1. **(খ) Stack ও Queue এর মধ্যে পার্থক্য লিখুন।** *[18th NTRCA - College Lecturer (ICT) 13.07.2024 compact it 410 (ET: N/A)]*
 
 2. **Difference between Stack and Queue. Write about 2 problems solved by stack and queue.** *[Combined Bank Assistant Programmer 09.02.2024 compact it 297 (ET: BIBM)]*
@@ -155,8 +137,6 @@ Output: Not Balanced
 ## Linked List (15)
 
 ### Linked List Fundamentals & Operations (9)
-
-#### Previous Year Questions (9)
 
 1. **Explain with proper example of singly linked list.** *[DESCO Sub-Assistant Engineer 20.06.2025 compact it 1358 (ET: BUET)]*
 
@@ -178,8 +158,6 @@ Output: Not Balanced
 
 ### Array vs Linked List Comparison (6)
 
-#### Previous Year Questions (6)
-
 1. **(a) Compare array and linked list with necessary diagram.** *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 compact it 485 (ET: N/A)]*
 
 2. **(খ) উদাহরণসহ Array এবং Linked List এর মধ্যে পার্থক্য লিখুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 compact it 622 (ET: N/A)]*
@@ -193,8 +171,6 @@ Output: Not Balanced
 6. **(ii) For which data structure operations, Linked List is better than Array? (Insert, Delete, Search).** *[NESCO Assistant Manager (ICT) 2021 compact it 908 (ET: BUET)]*
 
 ## Binary Search Tree (BST) (10)
-
-### Previous Year Questions (10)
 
 1. **Given the following sequence of integers, construct a Binary Search Tree (BST) by inserting the elements in the order given: 50, 30, 70, 20, 40, 60, 80, 35. Draw the resulting BST and determine its inorder, preorder, and postorder traversal sequences.** *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
 
@@ -218,8 +194,6 @@ Output: Not Balanced
 
 ## Priority Queues & Heaps (Min/Max Heap) (8)
 
-### Previous Year Questions (8)
-
 1. **Max Heap Operation [a-j] show heap.** *[Combined Bank Assistant Programmer 09.06.2023 compact it 497 (ET: N/A)]*
 
 2. **Max heap:** *[Dhaka Mass Transit Company Limited (DMTCL) Assistant Engineer (ICT) 27.01.2023 compact it 476 (ET: N/A)]*
@@ -238,8 +212,6 @@ Output: Not Balanced
 
 ## Hashing & Hash Tables (7)
 
-### Previous Year Questions (7)
-
 1. **(b) What is hash table? What are the advantages of using hash table.** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 65-66]]*
 
 2. **(b) What is hash table? What are the advantages of using hash table?** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1356 (ET: N/A)]*
@@ -256,8 +228,6 @@ Output: Not Balanced
 
 ## Queue (6)
 
-### Previous Year Questions (6)
-
 1. Why is a **Circular Queue** preferred over a **Linear Queue** in many operating systems? Explain with one example. [SO IT 25-07-2026]
 
 2. **FIFO is used which data structure?** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1452 (ET: N/A)]*
@@ -271,8 +241,6 @@ Output: Not Balanced
 6. **Queue is an abstract data structure. A queue is open at both its ends. One end is always used to insert data (enqueue) and the other is used to remove data (dequeue). Write the steps of Enqueue Operation of Queue.** *[Sonali & Janata Bank Officer (IT) 2020 compact it 983 (ET: DU)]* *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
 
 ## Data Structure Fundamentals (6)
-
-### Previous Year Questions (6)
 
 1. **(ক) ডাটা স্ট্রাকচার কী? Linear এবং non-linear data structures উদাহরণসহ ব্যাখ্যা করুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 compact it 621 (ET: N/A)]*
 
@@ -292,15 +260,11 @@ Output: Not Balanced
 
 ## Tree Data Structures (BST, AVL, B-Tree, Heaps) (2)
 
-### Previous Year Questions (2)
-
 1. **Compare an Interface and an Abstract Class in OOP. (05)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 314]]*
 
 2. **Explain Abstraction with a simple code example.** *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [bitbox it book 228-229]]*
 
 ## Linear Data Structures (Arrays, Stacks, Queues, Linked Lists) (2)
-
-### Previous Year Questions (2)
 
 1. **Different data structures are used based on how data needs to be accessed and processed. Compare Stack and Queue in terms of how they handle data. Then, provide two real-life scenarios — one where a Stack is the most appropriate solution, and one where a Queue would be more effective.** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 355]]*
 

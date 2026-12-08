@@ -2,31 +2,20 @@
 **Table of Contents** — 9 subtopics · 42 questions
 
 - [Cloud Service Models (14)](#cloud-service-models-14)
-  - [Previous Year Questions (14)](#previous-year-questions-14)
 - [Virtualization & Containers (VM vs Container) (9)](#virtualization--containers-vm-vs-container-9)
-  - [Previous Year Questions (9)](#previous-year-questions-9)
 - [Cloud Storage & Fundamentals (7)](#cloud-storage--fundamentals-7)
-  - [Previous Year Questions (7)](#previous-year-questions-7)
 - [Cluster, Grid & Distributed Computing (4)](#cluster-grid--distributed-computing-4)
-  - [Previous Year Questions (4)](#previous-year-questions-4)
 - [Scalability (Horizontal & Vertical Scaling) (3)](#scalability-horizontal--vertical-scaling-3)
-  - [Previous Year Questions (3)](#previous-year-questions-3)
 - [Edge Computing & Fog Computing (2)](#edge-computing--fog-computing-2)
-  - [Previous Year Questions (2)](#previous-year-questions-2)
 - [Virtualization & Resource Allocation (1)](#virtualization--resource-allocation-1)
-  - [Previous Year Questions (1)](#previous-year-questions-1)
 - [High Availability & System Redundancy (1)](#high-availability--system-redundancy-1)
-  - [Previous Year Questions (1)](#previous-year-questions-1-1)
 - [Cloud Security & Compliance (1)](#cloud-security--compliance-1)
-  - [Previous Year Questions (1)](#previous-year-questions-1-2)
 
 <!-- TOC END -->
 
 ---
 
 ## Cloud Service Models (14)
-
-### Previous Year Questions (14)
 
 1. **Define Cloud Computing. Explain its major service models and discuss their applications and potential uses in the banking sector.** *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
 
@@ -430,8 +419,6 @@ Answer:
 
 ## Virtualization & Containers (VM vs Container) (9)
 
-### Previous Year Questions (9)
-
 1. **Define Virtualization. Describe the working principles of Type 1 and Type 2 Hypervisors with examples.** *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
 
    Answer: `Virtualization` is a technology that uses software to divide one physical computer (CPU, RAM, storage, network) into multiple isolated `Virtual Machines (VMs)`. Each VM acts like a complete, independent computer with its own operating system. The software layer that creates and manages these VMs is called a `hypervisor` (or Virtual Machine Monitor).
@@ -774,8 +761,6 @@ Answer: A hypervisor, or Virtual Machine Monitor, is the software that creates a
 
 ## Cloud Storage & Fundamentals (7)
 
-### Previous Year Questions (7)
-
 1. **A server processes 2 million requests per day, with each request generating 1 KB of data. An additional 20% storage overhead is required for metadata and indexing. If the system maintains 3 copies of the data for redundancy, calculate the total storage capacity required to store the data for 30 days.** *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
 
    Answer: The total storage capacity required for 30 days is **216 GB** (using decimal units, $1\text{ GB} = 10^6\text{ KB}$; or about **206 GiB** in binary units).
@@ -967,8 +952,6 @@ Answer: Cloud computing is the delivery of IT resources — computing power, sto
 
 ## Cluster, Grid & Distributed Computing (4)
 
-### Previous Year Questions (4)
-
 1. **(ক) উদাহরণসহ distributed এবং centralized computing -এর সংজ্ঞা লিখুন।** *[প্রাসঙ্গিক টেকনিক্যাল, বিষয় কোড: ১০৫, মান: ৮০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
 
 Answer:
@@ -1119,8 +1102,6 @@ Answer: Distributed processing means dividing a computing task among several com
 
 ## Scalability (Horizontal & Vertical Scaling) (3)
 
-### Previous Year Questions (3)
-
 1. **Suppose ICB's server traffic increases from 10,000 to 50,000 hits, but ICB does not migrate to the cloud. Discuss the possible consequences from both the business and technical perspectives.** *[ICB Securities Trading Company Limited Assistant Programmer 27.06.2026 debug it (ET: N/A)]*
 
     Answer: On-premises servers are sized for a fixed capacity, so a 5x jump in traffic with no cloud elasticity to fall back on hits both the business and the technical side hard.
@@ -1220,8 +1201,6 @@ Answer: Vertical scaling makes ONE server bigger; horizontal scaling adds MORE s
 
 ## Edge Computing & Fog Computing (2)
 
-### Previous Year Questions (2)
-
 1. **What is the need of edge server?** *[Bangladesh Oil Gas Mineral Corporation (PetroBangla) Assistant Manager (CSE/IT) 31.06.2024 compact it 1455 (ET: BUET)]*
 
 Answer: An edge server is a computing node placed close to where the data is produced and consumed, instead of in a distant central data centre. It processes data locally and sends only what is necessary to the cloud.
@@ -1285,8 +1264,6 @@ Answer: Edge computing is a distributed model in which data is processed near th
 
 ## Virtualization & Resource Allocation (1)
 
-### Previous Year Questions (1)
-
 1. **A physical server has 32 CPU cores, 96\text{ GB} RAM, and 4\text{ TB} storage. Each virtual machine (VM) requires 4 CPU cores, 16\text{ GB} RAM, and 500\text{ GB} storage. Calculate the maximum number of VMs that can be hosted on the server without overcommitting resources. Identify which hardware resource limits the number of VMs.** *[Officer (IT) 31 Jul 2026 bscs 02 (ET: N/A)]*
 
 Answer:
@@ -1325,8 +1302,6 @@ Answer:
    - Note that RAM is the one resource hypervisors overcommit most cautiously, because unlike CPU time it cannot be time-shared without heavy swapping.
 
 ## High Availability & System Redundancy (1)
-
-### Previous Year Questions (1)
 
 1. **High-Availability Design: [BSCCPL AME 21-08-2026 (BUET)] A submarine cable operator wants to ensure that a DNS service remains available even if one physical server fails. where VM/container technology helps and where network redundancy is required.**
 
@@ -1387,8 +1362,6 @@ Answer: High availability means the service keeps running even when a component 
    *High availability is built from three ideas: **redundancy** (no component without a twin), **failure detection** (health checks), and **automatic failover** (traffic rerouted before users notice). The load balancer provides all three for the server tier; equivalents exist for links, power and sites. (Diagram: GeeksforGeeks, "Load Balancing".)*
 
 ## Cloud Security & Compliance (1)
-
-### Previous Year Questions (1)
 
 1. **How do assessment and audit reports help detect vulnerabilities and ensure compliance to cloud security posture?** *[Bangladesh Satellite Company Limited Assistant Engineer (CSE) 23.08.2025 compact it 1431 (ET: BUET)]*
 

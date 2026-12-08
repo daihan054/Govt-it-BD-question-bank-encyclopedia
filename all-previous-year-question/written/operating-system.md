@@ -2,48 +2,29 @@
 **Table of Contents** — 15 subtopics · 220 questions
 
 - [Linux / Unix Commands & Administration (53)](#linux--unix-commands--administration-53)
-  - [Previous Year Questions (53)](#previous-year-questions-53)
 - [CPU Scheduling Algorithms (27)](#cpu-scheduling-algorithms-27)
-  - [Previous Year Questions (27)](#previous-year-questions-27)
 - [OS Concepts & System Software (25)](#os-concepts--system-software-25)
-  - [Previous Year Questions (25)](#previous-year-questions-25)
 - [Deadlock & Resource Allocation (24)](#deadlock--resource-allocation-24)
-  - [Previous Year Questions (24)](#previous-year-questions-24)
 - [Memory Management & Paging (18)](#memory-management--paging-18)
-  - [Previous Year Questions (18)](#previous-year-questions-18)
 - [Virtual Memory & Page Replacement (Thrashing) (16)](#virtual-memory--page-replacement-thrashing-16)
-  - [Previous Year Questions (16)](#previous-year-questions-16)
 - [Process Management & Process States (12)](#process-management--process-states-12)
-  - [Previous Year Questions (12)](#previous-year-questions-12)
 - [Concurrency, Threads & Synchronization (12)](#concurrency-threads--synchronization-12)
-  - [Previous Year Questions (12)](#previous-year-questions-12-1)
 - [File Systems & Disk Management (7)](#file-systems--disk-management-7)
-  - [Previous Year Questions (7)](#previous-year-questions-7)
 - [OS Concepts & Process Management (7)](#os-concepts--process-management-7)
   - [Process States & Multithreading (3)](#process-states--multithreading-3)
-    - [Previous Year Questions (3)](#previous-year-questions-3)
   - [Hardware & Microprocessor Comparisons (3)](#hardware--microprocessor-comparisons-3)
-    - [Previous Year Questions (3)](#previous-year-questions-3-1)
   - [Software Engineering Challenges (1)](#software-engineering-challenges-1)
-    - [Previous Year Questions (1)](#previous-year-questions-1)
 - [CPU Scheduling (6)](#cpu-scheduling-6)
-  - [Previous Year Questions (6)](#previous-year-questions-6)
 - [Windows & System Administration (6)](#windows--system-administration-6)
-  - [Previous Year Questions (6)](#previous-year-questions-6-1)
 - [Process Synchronization & Concurrency (4)](#process-synchronization--concurrency-4)
-  - [Previous Year Questions (4)](#previous-year-questions-4)
 - [Deadlock & Concurrency Control (2)](#deadlock--concurrency-control-2)
-  - [Previous Year Questions (2)](#previous-year-questions-2)
 - [Linux, Shell & System Commands (1)](#linux-shell--system-commands-1)
-  - [Previous Year Questions (1)](#previous-year-questions-1-1)
 
 <!-- TOC END -->
 
 ---
 
 ## Linux / Unix Commands & Administration (53)
-
-### Previous Year Questions (53)
 
 1. **Explain what the command chmod 750 means in terms of permissions.** *[Combined Bank Assistant Network Engineer 16-10-2026]*
 
@@ -194,8 +175,6 @@
 
 ## CPU Scheduling Algorithms (27)
 
-### Previous Year Questions (27)
-
 1. **Consider the following processes with their CPU burst times. Assume that all processes arrive at time t = 0 and are scheduled using the Non-Preemptive Shortest Job First (SJF) scheduling algorithm.** *[BPDB Assistant Engineer (CSE) 09.10.2026 (ET: N/A)]*
 (i) Calculate the completion time of each process (P1, P2, P3 and P4). (ii) Calculate the waiting time of each process and the average waiting time.
 
@@ -303,8 +282,6 @@ ii) উপরের উভয় algorithm এর জন্য প্রত্�
 
 ## OS Concepts & System Software (25)
 
-### Previous Year Questions (25)
-
 1. **Differentiate between Multitasking, Multiprogramming, Multithreading, and Multiprocessing in an Operating System with suitable examples.** *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
 
 2. Difference Between Firmware and OS. *[BEPRC Assistant Programmer 08.08.2026 (ET: N/A)]*
@@ -356,8 +333,6 @@ ii) উপরের উভয় algorithm এর জন্য প্রত্�
 25. **Explain the functionalities of operating system.** *[ICT Ministry Assistant Programmer 2017 compact it 1239-1240 (ET: N/A)]*
 
 ## Deadlock & Resource Allocation (24)
-
-### Previous Year Questions (24)
 
 1. **What is deadlock in an operating system? Explain its necessary conditions and methods of handling deadlocks.** *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
 
@@ -413,8 +388,6 @@ The content of the matrix. Need is defined to be Max – Allocation.
 
 ## Memory Management & Paging (18)
 
-### Previous Year Questions (18)
-
 1. **The __________ swaps process in and out of the memory.** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1451 (ET: N/A)]*
 
 2. **Consider a logical address space of 512 pages, each of 2-KB page size, mapped onto a physical memory containing 128 frames.**
@@ -465,8 +438,6 @@ Physical memory (RAM): 4 GB, Page size: 4 KB, Virtual address space: 32 bits, Pa
 
 ## Virtual Memory & Page Replacement (Thrashing) (16)
 
-### Previous Year Questions (16)
-
 1. Consider the following page reference string: 7, 0, 1, 2, 0, 3, 0, 4, 2, 3, 0, 3, 2, 1, 2, 0, 1, 7, 0, 1. Assuming a system with 3 page frames initially empty, calculate the number of page faults using the following page replacement algorithms: (i) FIFO (First-In, First-Out), (ii) LRU (Least Recently Used), and (iii) Optimal Page Replacement. [BSCCPL AME 21-08-2026 (BUET)]
 
 2. **Explain the concept of thrashing in an operating system, describing how it occurs in a demand-paged virtual memory system and how it impacts CPU utilization and overall system performance.** *[Combined Bank Senior Officer (IT) 17.10.2025 compact it 1422 (ET: E-Zone)]*
@@ -501,8 +472,6 @@ Physical memory (RAM): 4 GB, Page size: 4 KB, Virtual address space: 32 bits, Pa
 
 ## Process Management & Process States (12)
 
-### Previous Year Questions (12)
-
 1. **(b) What is process? Describe different states of a process.** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1352 (ET: N/A)]*
 
 2. **(c) Define context switch with proper example.** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1352 (ET: N/A)]*
@@ -528,8 +497,6 @@ Physical memory (RAM): 4 GB, Page size: 4 KB, Virtual address space: 32 bits, Pa
 12. **(b) What are the difference between process and thread?** *[BPSC Assistant Programmer (ICT) 2019 compact it 1139 (ET: N/A)]*
 
 ## Concurrency, Threads & Synchronization (12)
-
-### Previous Year Questions (12)
 
 1. **Differentiate process from a thread regarding memory space allocation.** *[RAKUB Assistant Network Engineer 05-06-2026]*
 
@@ -577,8 +544,6 @@ int main(int argc, char *argv[]){
 
 ## File Systems & Disk Management (7)
 
-### Previous Year Questions (7)
-
 1. **NTFS stands for __________?** *[BARI Assistant Maintenance Engineer 10.05.2024 compact it 1462 (ET: N/A)]*
 
 2. **(খ) Unix file system এর প্রকারভেদ বর্ণনা করুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 compact it 610 (ET: N/A)]*
@@ -597,8 +562,6 @@ int main(int argc, char *argv[]){
 
 ### Process States & Multithreading (3)
 
-#### Previous Year Questions (3)
-
 1. **(b) What is process? Describe different states of a process.** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 72-73]]*
 
 2. **What are the five states of a process in an operating system?** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 439]]*
@@ -606,8 +569,6 @@ int main(int argc, char *argv[]){
 3. **Why is multithreading used in programming? Explain the advantages of using multithreads in software development.** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 354]]*
 
 ### Hardware & Microprocessor Comparisons (3)
-
-#### Previous Year Questions (3)
 
 1. **Write advantages of Microcontroller over Microprocessor. (05)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 313]]*
 
@@ -617,13 +578,9 @@ int main(int argc, char *argv[]){
 
 ### Software Engineering Challenges (1)
 
-#### Previous Year Questions (1)
-
 1. **What are the major challenges faced by software engineers during software development? Explain with examples how these challenges affect the development process and how they can be mitigated.** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 356]]*
 
 ## CPU Scheduling (6)
-
-### Previous Year Questions (6)
 
 1. A system has three processes with the following arrival times and CPU burst times:
 
@@ -680,8 +637,6 @@ Using the First-Come, First-Served (FCFS) CPU scheduling algorithm calculate the
 
 ## Windows & System Administration (6)
 
-### Previous Year Questions (6)
-
 1. **What is Active Directory? Mention its major components and explain its working process in a bank.** *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
 
 2. **How to check the IP address in the Windows Command Prompt?** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1451 (ET: N/A)]*
@@ -697,8 +652,6 @@ Using the First-Come, First-Served (FCFS) CPU scheduling algorithm calculate the
 
 ## Process Synchronization & Concurrency (4)
 
-### Previous Year Questions (4)
-
 1. Two independent applications running concurrently attempt to update the same file located at a same file location. Both applications may read and modify the file at nearly the same time, creating a possibility of race conditions, lost updates, or inconsistent data. What type of consistency problem can occur in this situation, and which synchronization technique(s) should be used to ensure that only one application can safely update the file at a time? Explain the mechanism and justify the most appropriate solution. [BSCCPL AME 21-08-2026 (BUET)]
 
 2. **What is Semaphore? How would you improve performance when using semaphores?** *[WZPGCL Assistant Engineer (CSE) 27.05.2023 compact it 504 (ET: N/A)]*
@@ -709,14 +662,10 @@ Using the First-Come, First-Served (FCFS) CPU scheduling algorithm calculate the
 
 ## Deadlock & Concurrency Control (2)
 
-### Previous Year Questions (2)
-
 1. **Describe three basic techniques that exist to control deadlocks in databases. (05)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 312-313]]*
 
 2. **What are the four necessary conditions for a deadlock to occur?** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 439]]*
 
 ## Linux, Shell & System Commands (1)
-
-### Previous Year Questions (1)
 
 1. **Answer the following Linux Command.** *[BR-Powergen Post: Assistant Engineer Date: 29 March, 2024 Exam Taker: BUET Marks: GK:60; Written: 5\*8=40 [bitbox it book 386]]*

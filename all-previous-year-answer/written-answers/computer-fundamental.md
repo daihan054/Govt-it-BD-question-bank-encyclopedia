@@ -3,33 +3,19 @@
 
 - [Computer Fundamentals & Acronyms (114)](#computer-fundamentals--acronyms-114)
   - [Computer Fundamentals & Acronyms (80)](#computer-fundamentals--acronyms-80)
-    - [Previous Year Questions (80)](#previous-year-questions-80)
   - [English Language (Grammar & Usage) (11)](#english-language-grammar--usage-11)
-    - [Previous Year Questions (11)](#previous-year-questions-11)
   - [Bangla Language (Grammar & Vocabulary) (8)](#bangla-language-grammar--vocabulary-8)
-    - [Previous Year Questions (8)](#previous-year-questions-8)
   - [General Knowledge (Bangladesh & World) (8)](#general-knowledge-bangladesh--world-8)
-    - [Previous Year Questions (8)](#previous-year-questions-8-1)
   - [Mathematics & Aptitude (7)](#mathematics--aptitude-7)
-    - [Previous Year Questions (7)](#previous-year-questions-7)
 - [Hardware Components & BIOS (CMOS Battery) (25)](#hardware-components--bios-cmos-battery-25)
-  - [Previous Year Questions (25)](#previous-year-questions-25)
 - [ICT in Society & Governance (24)](#ict-in-society--governance-24)
-  - [Previous Year Questions (24)](#previous-year-questions-24)
 - [Software Types & Classification (17)](#software-types--classification-17)
-  - [Previous Year Questions (17)](#previous-year-questions-17)
 - [Data Center Infrastructure & Power Management (10)](#data-center-infrastructure--power-management-10)
-  - [Previous Year Questions (10)](#previous-year-questions-10)
 - [Blockchain & Emerging Technologies (8)](#blockchain--emerging-technologies-8)
-  - [Previous Year Questions (8)](#previous-year-questions-8-2)
 - [Server Hardware & Enterprise Systems (5)](#server-hardware--enterprise-systems-5)
-  - [Previous Year Questions (5)](#previous-year-questions-5)
 - [Quantum Computing & Emerging Technologies (3)](#quantum-computing--emerging-technologies-3)
-  - [Previous Year Questions (3)](#previous-year-questions-3)
 - [Digital Banking & Financial Inclusion (2)](#digital-banking--financial-inclusion-2)
-  - [Previous Year Questions (2)](#previous-year-questions-2)
 - [User Interfaces (CLI vs GUI) (1)](#user-interfaces-cli-vs-gui-1)
-  - [Previous Year Questions (1)](#previous-year-questions-1)
 
 <!-- TOC END -->
 
@@ -38,8 +24,6 @@
 ## Computer Fundamentals & Acronyms (114)
 
 ### Computer Fundamentals & Acronyms (80)
-
-#### Previous Year Questions (80)
 
 1. **সব প্রশ্নের উত্তর দিতে হবে। ব্র্যাকেটে সংক্ষেপান এবং বিস্তারিত সূচক সংক্ষেপের সংক্ষেপের রূপ বিশ্লেষণ কি?** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1464 (ET: N/A)]*
 
@@ -2848,8 +2832,6 @@ Answer:
 
 ### English Language (Grammar & Usage) (11)
 
-#### Previous Year Questions (11)
-
 1. **Correct the spelling: neumonia** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 238]]*
 
    Answer:
@@ -3310,8 +3292,6 @@ Answer:
 
 ### Bangla Language (Grammar & Vocabulary) (8)
 
-#### Previous Year Questions (8)
-
 1. **এক কথায় প্রকাশ করো: (০২)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 314]]*
 (ক) যা পূর্বে দেখা যায়নি- (খ) অক্ষির সমীপে-
 
@@ -3593,8 +3573,6 @@ Answer:
 
 ### General Knowledge (Bangladesh & World) (8)
 
-#### Previous Year Questions (8)
-
 1. **BCC establishment year.** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 238]]*
 
    Answer: **Bangladesh Computer Council (BCC)** প্রতিষ্ঠিত হয় **১৯৯০** সালে।
@@ -3874,8 +3852,6 @@ Answer:
    - Bangladesh is **not a signatory** to the 1951 Refugee Convention, so it officially calls them **"Forcibly Displaced Myanmar Nationals" (FDMN)** rather than refugees. That term is worth using in an exam answer.
 
 ### Mathematics & Aptitude (7)
-
-#### Previous Year Questions (7)
 
 1. **রহিমের মাসিক বেতন ১৬ শতাংশ বৃদ্ধি পেলে তিনি প্রতি মাসে ৮১২ টাকা অতিরিক্ত পেতে পারেন। যদি তার মাসিক বেতন ২০ শতাংশ বৃদ্ধি পায় তবে তিনি প্রতি মাসে মোট কত টাকা পাবেন? (০৪)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 314]]*
 
@@ -4260,8 +4236,6 @@ Answer:
    - The same multiply-don't-add rule applies to successive **increases** too: two 10% rises give 21%, not 20%.
 
 ## Hardware Components & BIOS (CMOS Battery) (25)
-
-### Previous Year Questions (25)
 
 1. **What are BIOS and UEFI? Explain their functions, working principles, and key differences. Also, describe the troubleshooting process when a computer fails to boot due to BIOS or UEFI-related issues.** *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
 
@@ -4957,8 +4931,6 @@ Answer:
 
 ## ICT in Society & Governance (24)
 
-### Previous Year Questions (24)
-
 1. **Discuss the impact of Artificial Intelligence and Automation on the banking sector of Bangladesh. What strategies should financial institutions adopt to balance technological advancement and employment?** [SO IT 25-07-2026]
 
 Answer:
@@ -5620,8 +5592,6 @@ Answer: E-commerce (electronic commerce) is the buying and selling of goods and 
 
 ## Software Types & Classification (17)
 
-### Previous Year Questions (17)
-
 1. **What is the difference between System Software and Application Software?** *[NPCBL Junior Assistant Manager (ICT) 2022 compact it 642 (ET: BUET)], [Combined Bank Officer (IT) 09.05.2026 debug it (ET: N/A)]*
 
 Answer:
@@ -6181,8 +6151,6 @@ Answer:
 
 ## Data Center Infrastructure & Power Management (10)
 
-### Previous Year Questions (10)
-
 1. **To maintain a data center cooling system sometimes where you need a DC generator. Which type of generator do you prefer based on fuel type generator type, cost, energy, and budget?** *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 compact it 305 (ET: BIBM)]*
 
 Answer: For a data centre cooling load, a diesel standby generator is the standard and preferred choice.
@@ -6486,8 +6454,6 @@ Answer: A data centre has five component groups, each essential.
 
 ## Blockchain & Emerging Technologies (8)
 
-### Previous Year Questions (8)
-
 1. **What is Blockchain technology? How it works?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 324 (ET: BIBM)]*
 
 Answer: Blockchain is a distributed, decentralised digital ledger that records transactions across many computers in such a way that a recorded entry cannot be altered retroactively without altering every block after it and gaining the agreement of the network.
@@ -6775,8 +6741,6 @@ Answer:
 
 ## Server Hardware & Enterprise Systems (5)
 
-### Previous Year Questions (5)
-
 1. **What should be checked before buying servers?** *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 compact it 318 (ET: N/A)]*
 
 Answer: Server purchase decisions should start from the WORKLOAD, then match hardware to it.
@@ -6938,8 +6902,6 @@ Answer:
 
 ## Quantum Computing & Emerging Technologies (3)
 
-### Previous Year Questions (3)
-
 1. **কোয়ান্টাম কম্পিউটিং কি? এর গুরুত্ব এবং অসুবিধাগুলো কি কি? সংক্ষেপে আলোচনা করুন।** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1464 (ET: N/A)]*
 
 Answer: Quantum computing uses the principles of quantum mechanics to process information. Instead of the classical bit, which is either 0 or 1, it uses the qubit, which can be 0, 1, or both at the same time.
@@ -7012,8 +6974,6 @@ Answer: Virtual Reality (VR) is a computer-generated simulation of a three-dimen
    - Limitations: expensive hardware, motion sickness, limited content, physical space requirement, and eye strain during long sessions.
 
 ## Digital Banking & Financial Inclusion (2)
-
-### Previous Year Questions (2)
 
 1. **What is digital banking and how does it differ from traditional banking? How can digital banking promote financial inclusion?** *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 compact it 554 (ET: BIBM)]*
 
@@ -7115,8 +7075,6 @@ Answer: An Electronic Payment System (EPS) is a system that allows money to be t
    *Every electronic payment system rests on this: the payer's instruction is **signed**, so the bank can prove who sent it, that nothing was altered in transit, and that the sender cannot later deny it. Five common types: card payment, internet banking, mobile financial services, e-wallet and QR-code payment. (Diagram: GeeksforGeeks, "Digital Signature".)*
 
 ## User Interfaces (CLI vs GUI) (1)
-
-### Previous Year Questions (1)
 
 1. **What is CLI?** *[DESCO Sub-Assistant Engineer 20.06.2025 compact it 1358 (ET: BUET)]*
 

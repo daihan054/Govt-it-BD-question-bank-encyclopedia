@@ -3,45 +3,25 @@
 
 - [Microprocessor Architecture & Functions (38)](#microprocessor-architecture--functions-38)
   - [Microprocessor vs Microcontroller (6)](#microprocessor-vs-microcontroller-6)
-    - [Previous Year Questions (6)](#previous-year-questions-6)
   - [Registers & Flag Register (6)](#registers--flag-register-6)
-    - [Previous Year Questions (6)](#previous-year-questions-6-1)
   - [CPU, ALU & Control Unit (5)](#cpu-alu--control-unit-5)
-    - [Previous Year Questions (5)](#previous-year-questions-5)
   - [Microprocessor Definition & Functions (4)](#microprocessor-definition--functions-4)
-    - [Previous Year Questions (4)](#previous-year-questions-4)
   - [Bus Architecture (System/Data/USB) (4)](#bus-architecture-systemdatausb-4)
-    - [Previous Year Questions (4)](#previous-year-questions-4-1)
   - [Bit-Width & Speed Comparisons (4)](#bit-width--speed-comparisons-4)
-    - [Previous Year Questions (4)](#previous-year-questions-4-2)
   - [GPU (3)](#gpu-3)
-    - [Previous Year Questions (3)](#previous-year-questions-3)
   - [I/O & Peripheral Interfacing (DMA, PPI, SPI) (3)](#io--peripheral-interfacing-dma-ppi-spi-3)
-    - [Previous Year Questions (3)](#previous-year-questions-3-1)
   - [8086/8088 Architecture (2)](#80868088-architecture-2)
-    - [Previous Year Questions (2)](#previous-year-questions-2)
   - [Cache Memory (1)](#cache-memory-1)
-    - [Previous Year Questions (1)](#previous-year-questions-1)
 - [Memory Hierarchy & Storage (27)](#memory-hierarchy--storage-27)
-  - [Previous Year Questions (27)](#previous-year-questions-27)
 - [RAID Architecture & Storage (16)](#raid-architecture--storage-16)
-  - [Previous Year Questions (16)](#previous-year-questions-16)
 - [Cache Memory (15)](#cache-memory-15)
-  - [Previous Year Questions (15)](#previous-year-questions-15)
 - [Secondary Storage (HDD vs SSD) (10)](#secondary-storage-hdd-vs-ssd-10)
-  - [Previous Year Questions (10)](#previous-year-questions-10)
 - [Instruction Pipelining & Hazards (9)](#instruction-pipelining--hazards-9)
-  - [Previous Year Questions (9)](#previous-year-questions-9)
 - [Assembly Language & Addressing Modes (8)](#assembly-language--addressing-modes-8)
-  - [Previous Year Questions (8)](#previous-year-questions-8)
 - [CPU Performance & Instruction Cycle (8)](#cpu-performance--instruction-cycle-8)
-  - [Previous Year Questions (8)](#previous-year-questions-8-1)
 - [Multi-Core & Multi-Threading (5)](#multi-core--multi-threading-5)
-  - [Previous Year Questions (5)](#previous-year-questions-5-1)
 - [RISC vs CISC Architecture (4)](#risc-vs-cisc-architecture-4)
-  - [Previous Year Questions (4)](#previous-year-questions-4-3)
 - [8085 Microprocessor & Edge Computing (3)](#8085-microprocessor--edge-computing-3)
-  - [Previous Year Questions (3)](#previous-year-questions-3-2)
 
 <!-- TOC END -->
 
@@ -50,8 +30,6 @@
 ## Microprocessor Architecture & Functions (38)
 
 ### Microprocessor vs Microcontroller (6)
-
-#### Previous Year Questions (6)
 
 1. **Differentiate between a microprocessor and a microcontroller.** *[BUET Msc 03.10.2026 compact it 1465 (ET: BUET)]*
 
@@ -372,8 +350,6 @@ Answer: A `microprocessor` contains only the CPU — the ALU, control unit and r
     - The clearest one-line statement: a `microprocessor is the brain alone and needs a body built around it`; a `microcontroller is brain plus body already on a single chip`.
 
 ### Registers & Flag Register (6)
-
-#### Previous Year Questions (6)
 
 1. **Flag Register কী? Intel 8086 Microprocessor-এর Control Flag গুলোর কাজ লিখুন।** *[DESCO Sub-Assistant Engineer (CSE) 16.09.2022 compact it 697 (ET: DPI)]*
 
@@ -700,8 +676,6 @@ Answer: The question describes `two separate operations`, so the flags must be r
     - These flags are what conditional jumps test — `JZ` (jump if zero), `JNZ`, `JPE` (jump if parity even), `JPO`, `JC`, `JNC` — which is how loops and `if` statements are built in machine code.
 
 ### CPU, ALU & Control Unit (5)
-
-#### Previous Year Questions (5)
 
 1. **ALU কী? এর কার্যপদ্ধতি চিত্রসহ বর্ণনা করুন।** *[18th NTRCA Assistant Teacher (ICT) 12.07.2024 compact it 405 (ET: N/A)]*
 
@@ -1121,8 +1095,6 @@ Answer: The `central processing unit (CPU)` executes the instructions of a progr
 
 ### Microprocessor Definition & Functions (4)
 
-#### Previous Year Questions (4)
-
 1. **ছোট প্রসেসরের (Microprocessor) কাজ এক নজরে এবং কী কী?** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1464 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) A `microprocessor` is a single integrated circuit that contains the entire central processing unit of a computer — the ALU, the control unit and the registers. It fetches instructions from memory, decodes them and executes them.
@@ -1334,8 +1306,6 @@ Answer: (Answered in English, as required for IT topics.) What a microprocessor 
     - Summary: the microprocessor turned computing from a rare institutional resource into a cheap component usable anywhere — the PC, the Internet, mobile phones, embedded automation and AI all followed from that one change.
 
 ### Bus Architecture (System/Data/USB) (4)
-
-#### Previous Year Questions (4)
 
 1. **Maximum three word complete this below section:** *[Bangladesh Submarine Cables PLC (BSCPLC) Assistant Manager (Engineering) 13.12.2024 compact it 431 (ET: BUET)]*
 
@@ -1670,8 +1640,6 @@ Answer: `USB` (Universal Serial Bus) is a serial interface standard for connecti
 
 ### Bit-Width & Speed Comparisons (4)
 
-#### Previous Year Questions (4)
-
 1. **What is a 32-bit microprocessor? Explain its key characteristics.** *[BUET Msc 03.10.2026 compact it 1465 (ET: BUET)]*
 
    Answer: A **32-bit microprocessor** is one whose **ALU, registers and data bus are 32 bits wide**, so it processes **32 bits of data in a single operation**. The **Intel 80386** (1985) was the first 32-bit x86 processor.
@@ -1841,8 +1809,6 @@ Answer: The `data bus width` is how many bits the processor transfers at once. T
 
 ### GPU (3)
 
-#### Previous Year Questions (3)
-
 1. **b) Compare and contrast between CPU and GPU.** *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 compact it 1342 (ET: N/A)]*
 
 Answer: A `CPU` is a general-purpose processor built to run a few complex tasks quickly, one after another. A `GPU` is built to run thousands of simple, identical tasks at the same time.
@@ -1976,8 +1942,6 @@ Answer: A `GPU (Graphics Processing Unit)` is a specialised processor with thous
    *The GPU renders graphics by computing millions of pixels in parallel — and the same parallelism serves video encoding, scientific simulation, cryptocurrency mining and AI training. (Diagram: GeeksforGeeks, "Difference between CPU and GPU".)*
 
 ### I/O & Peripheral Interfacing (DMA, PPI, SPI) (3)
-
-#### Previous Year Questions (3)
 
 1. **Explain the necessary steps to communicate through a programmable peripheral interfacing device (8255 Microprocessor).** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 compact it 672 (ET: N/A)]*
 
@@ -2203,8 +2167,6 @@ Answer: What SPI is
 
 ### 8086/8088 Architecture (2)
 
-#### Previous Year Questions (2)
-
 1. **8086 microprocessor সম্বলিত একটি ডায়াগ্রাম বা ফিগার হতে ২টি পার্ট এর নাম উল্লেখ কর?** *[BTCL Junior Assistant Manager 2022 compact it 640 (ET: BUET)]*
 
 Answer: (Answered in English, as required for IT topics.) The 8086 architecture is divided into `two independent units`. Naming these two parts is what the question asks for.
@@ -2329,8 +2291,6 @@ Answer: Differences between the 8086 and 8088
 
 ### Cache Memory (1)
 
-#### Previous Year Questions (1)
-
 1. **(d) What is cache memory? Explain the concepts of cache memory.** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 73-74]]*
 (i) Cache hit and (ii) Cache miss.
 
@@ -2357,8 +2317,6 @@ Answer:
    *Cache is a small, very fast memory that keeps copies of frequently used main-memory blocks. Levels are numbered by distance from the core: **L1** (smallest and fastest, per core), **L2**, then **L3** (largest, usually shared). (Diagram: GeeksforGeeks, "Cache Memory in Computer Organization".)*
 
 ## Memory Hierarchy & Storage (27)
-
-### Previous Year Questions (27)
 
 1. **The CPU is fast, but the RAM is slow, causing the CPU to wait for memory access and resulting in slow response time.** *[ICB Securities Trading Company Limited Assistant Programmer 27.06.2026 debug it (ET: N/A)]*
    * **a.** To improve response time, should the CPU or RAM be upgraded? Explain.
@@ -3564,8 +3522,6 @@ Answer: `ROM` holds permanent firmware — non-volatile and normally read only. 
 
 ## RAID Architecture & Storage (16)
 
-### Previous Year Questions (16)
-
 1. **Define RAID. Explain RAID 0, RAID 1, RAID 5, and RAID 10, highlighting their working principles, advantages, and disadvantages.** *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
 
    Answer: `RAID (Redundant Array of Independent Disks)` is a storage technique that combines multiple physical hard drives or SSDs into a single logical drive. It is used to boost read/write speed, protect against disk failure (fault tolerance), or both.
@@ -4366,8 +4322,6 @@ Answer: A `RAID level` defines how data is arranged across the disks of an array
     - Remember the caveat: `RAID is not a backup`. It survives disk failure alone; deletion, corruption, ransomware and fire reach every disk at once.
 
 ## Cache Memory (15)
-
-### Previous Year Questions (15)
 
 1. **A processor has a cache hit ratio of 90%, a cache access time of 5 ns, and a main-memory access time of 80 ns. Calculate the average memory access time, assuming a cache miss requires an additional main-memory access after the cache lookup.** *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
 
@@ -5188,8 +5142,6 @@ Answer: The cache increases processing speed by making sure the CPU almost never
 
 ## Secondary Storage (HDD vs SSD) (10)
 
-### Previous Year Questions (10)
-
 1. **Storage technology selection directly impacts banking operations. Server A will host the Core Banking Database. Server B will host 10 years of immutable archive data. Compare Hard Disk Drives (HDD) and Solid State Drives (SSD).** *[Combined Bank Officer (IT) 09.05.2026 debug it (ET: N/A)]*
 
 Answer: Server A — the Core Banking Database → use `SSD` (NVMe)
@@ -5839,8 +5791,6 @@ Answer: (Answered in English, as required for IT topics.) An `optical disc` — 
     - Advantages: cheap to duplicate, removable, immune to magnetic fields, and long-lived if stored properly. Disadvantages: slow (1-22 MB/s), small capacity by modern standards, and easily damaged by scratches — which is why optical media has largely been replaced by pen drives and cloud storage.
 
 ## Instruction Pipelining & Hazards (9)
-
-### Previous Year Questions (9)
 
 1. **Why do modern processor designs favor a multi-stage pipelined approach over a single-cycle implementation?** [SO IT 25-07-2026]
 
@@ -6585,8 +6535,6 @@ Answer: What pipelining is
 
 ## Assembly Language & Addressing Modes (8)
 
-### Previous Year Questions (8)
-
 1. **(a) চয়ন করুন: (i) Propagation delay; (ii) Transmission delay;**
    (b) SIMD instruction এর সংক্ষিপ্ত বর্ণনা লিখুন: MOV AX, A334H এবং MOV AX, [A334H] *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1464 (ET: N/A)]*
 
@@ -7252,8 +7200,6 @@ Answer: LDS — Load pointer using DS
 
 ## CPU Performance & Instruction Cycle (8)
 
-### Previous Year Questions (8)
-
 1. **A processor operates at a clock frequency of 500 MHz. The instruction mix for a benchmark program is given below. (i) Calculate the total CPU execution time. (ii) Calculate the processor performance in Million Instructions Per Second (MIPS).** *[BPDB Assistant Engineer (CSE) 09.10.2026 (ET: N/A)]*
 
    | Instruction Class | Instruction Count | Clock Cycles Per Instruction |
@@ -7756,8 +7702,6 @@ Answer: Microprocessor speed depends on several factors together, not clock freq
 
 ## Multi-Core & Multi-Threading (5)
 
-### Previous Year Questions (5)
-
 1. **Core vs thread in networking?** *[National Legal Aid Services Organization Assistant Maintenance Engineer 18.10.2025 compact it 1450 (ET: N/A)]*
 
 Answer: `Core` and `thread` are processor terms rather than networking ones, though the same words appear in networking with different meanings. Both senses are given.
@@ -7987,8 +7931,6 @@ Answer: (Answered in English, as required for IT topics.) An Intel `Core i7` pro
 
 ## RISC vs CISC Architecture (4)
 
-### Previous Year Questions (4)
-
 1. **RISC stand for __________? Write two characteristics of it's?** *[BARI Assistant Maintenance Engineer 10.05.2024 compact it 1462 (ET: N/A)]*
 
 Answer: `RISC` stands for `Reduced Instruction Set Computer`.
@@ -8171,8 +8113,6 @@ Answer: `CISC` and `RISC` are the two design philosophies for a processor's inst
    *Modern reality blurs the line: x86 chips are CISC on the outside but translate instructions into RISC-like micro-operations internally. (Diagram: GeeksforGeeks, "Computer Organization | RISC and CISC".)*
 
 ## 8085 Microprocessor & Edge Computing (3)
-
-### Previous Year Questions (3)
 
 1. **(a) Edge Computing এর ধারণা সংক্ষেপে ব্যাখ্যা করুন।**
    (b) 8085 মাইক্রোপ্রসেসর কী? রেজিস্টারের ইফেক্টিভ মেমোরি অ্যাড্রেসিং কার্যকারিতা ব্যাখ্যা করুন। *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1464 (ET: N/A)]*

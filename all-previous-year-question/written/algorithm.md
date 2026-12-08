@@ -2,52 +2,31 @@
 **Table of Contents** — 15 subtopics · 146 questions
 
 - [Sorting Algorithms & Complexity (40)](#sorting-algorithms--complexity-40)
-  - [Previous Year Questions (40)](#previous-year-questions-40)
 - [Graph Traversal Algorithms (BFS & DFS) (17)](#graph-traversal-algorithms-bfs--dfs-17)
-  - [Previous Year Questions (17)](#previous-year-questions-17)
 - [Graph Algorithms (Shortest Path & Minimum Spanning Tree) (16)](#graph-algorithms-shortest-path--minimum-spanning-tree-16)
-  - [Previous Year Questions (16)](#previous-year-questions-16)
 - [Algorithm Analysis & Asymptotic Complexity (15)](#algorithm-analysis--asymptotic-complexity-15)
-  - [Previous Year Questions (15)](#previous-year-questions-15)
 - [Searching Algorithms (14)](#searching-algorithms-14)
-  - [Previous Year Questions (14)](#previous-year-questions-14)
 - [Dynamic Programming & Greedy Algorithms (9)](#dynamic-programming--greedy-algorithms-9)
-  - [Previous Year Questions (9)](#previous-year-questions-9)
 - [Graph Theory & Isomorphism (7)](#graph-theory--isomorphism-7)
-  - [Previous Year Questions (7)](#previous-year-questions-7)
 - [Greedy Algorithms (Fractional Knapsack) (6)](#greedy-algorithms-fractional-knapsack-6)
-  - [Previous Year Questions (6)](#previous-year-questions-6)
 - [Searching & Graph Algorithms (6)](#searching--graph-algorithms-6)
   - [Number Theory Programs (Prime Numbers) (2)](#number-theory-programs-prime-numbers-2)
-    - [Previous Year Questions (2)](#previous-year-questions-2)
   - [Graph Algorithms (MST) (1)](#graph-algorithms-mst-1)
-    - [Previous Year Questions (1)](#previous-year-questions-1)
   - [Searching Algorithms (1)](#searching-algorithms-1)
-    - [Previous Year Questions (1)](#previous-year-questions-1-1)
   - [General Knowledge (1)](#general-knowledge-1)
-    - [Previous Year Questions (1)](#previous-year-questions-1-2)
   - [Binary Search Tree Construction (1)](#binary-search-tree-construction-1)
-    - [Previous Year Questions (1)](#previous-year-questions-1-3)
 - [Dynamic Programming (5)](#dynamic-programming-5)
-  - [Previous Year Questions (5)](#previous-year-questions-5)
 - [Graph Representation (Adjacency Matrix vs List) (4)](#graph-representation-adjacency-matrix-vs-list-4)
-  - [Previous Year Questions (4)](#previous-year-questions-4)
 - [Divide and Conquer & Matrix Multiplication (3)](#divide-and-conquer--matrix-multiplication-3)
-  - [Previous Year Questions (3)](#previous-year-questions-3)
 - [Heap & Priority Queue (2)](#heap--priority-queue-2)
-  - [Previous Year Questions (2)](#previous-year-questions-2-1)
 - [Huffman Coding & Data Compression (1)](#huffman-coding--data-compression-1)
-  - [Previous Year Questions (1)](#previous-year-questions-1-4)
 - [NP-Completeness & Complexity Reduction (1)](#np-completeness--complexity-reduction-1)
-  - [Previous Year Questions (1)](#previous-year-questions-1-5)
 
 <!-- TOC END -->
 
 ---
 
 ## Sorting Algorithms & Complexity (40)
-
-### Previous Year Questions (40)
 
 1. Explain the **QuickSort** algorithm with an example. Analyze its best-case, average-case, and worst-case time complexities. *[Officer (IT) 31 Jul 2026 bscs 03 (ET: N/A)]*
 
@@ -164,8 +143,6 @@ void findDuplicates(int arr[], int n) \{
 
 ## Graph Traversal Algorithms (BFS & DFS) (17)
 
-### Previous Year Questions (17)
-
 1. **Why DFS better than BFS, Explain?** *[DPDC Assistant Engineer (CSE) 17.10.2025 compact it 1453 (ET: N/A)]*
 
 2. **Write an Algorithm to detect a cycle in a directed graph.** *[BPSC (Ministry of Food) Network/Website Manager (CSE) 21.05.2025 compact it 1336 (ET: N/A)]*
@@ -202,8 +179,6 @@ void findDuplicates(int arr[], int n) \{
 
 ## Graph Algorithms (Shortest Path & Minimum Spanning Tree) (16)
 
-### Previous Year Questions (16)
-
 1. **Which algorithm is used to find the shortest path from a single source vertex to all other vertices in a weighted graph? Which algorithm is used to find the shortest path in a graph containing negative edge weights?** *[BUET Msc 03.10.2026 compact it 1465 (ET: BUET)]*
 
 2. **A pathfinding robot is searching for shortest path. Which algorithm you will select? Why? Write the steps how your chosen algorithm works.** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1365 (ET: BUET)]*
@@ -237,8 +212,6 @@ void findDuplicates(int arr[], int n) \{
 16. **S1, S2, S3, S4, S5 are five nodes and a value on lines denotes the cost to transmit power. (i) Draw a graph to find the shortest path to transmit power. (ii) Calculates the average cost.** *[NESCO Assistant Manager (MIS & ICT) 2018 compact it 1177 (ET: N/A)]*
 
 ## Algorithm Analysis & Asymptotic Complexity (15)
-
-### Previous Year Questions (15)
 
 1. **What is a parameterized algorithm, and how does it improve code reusability and efficiency?** *[BUET Msc 03.10.2026 compact it 1465 (ET: BUET)]*
 
@@ -284,8 +257,6 @@ count++;
 
 ## Searching Algorithms (14)
 
-### Previous Year Questions (14)
-
 1. An array contains one million sorted integers. Which searching algorithm would you choose to find a given element? Justify your answer. [SO IT 25-07-2026]
 
 2. **What is the complexity of Binary algorithm?** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1451 (ET: N/A)]*
@@ -316,8 +287,6 @@ count++;
 
 ## Dynamic Programming & Greedy Algorithms (9)
 
-### Previous Year Questions (9)
-
 1. **State the Principle of Optimality in Dynamic Programming. How does it distinguish Dynamic Programming from Greedy Algorithms?** *[Combined Bank Senior Officer (IT) 17.10.2025 compact it 1420 (ET: E-Zone)]*
 
 2. **(খ) Greedy Method ও Dynamic Algorithm এর মধ্যে পার্থক্য লিখুন।** *[18th NTRCA - College Lecturer (ICT) 13.07.2024 compact it 411 (ET: N/A)]*
@@ -338,8 +307,6 @@ count++;
 
 ## Graph Theory & Isomorphism (7)
 
-### Previous Year Questions (7)
-
 1. **Determine whether the following pair of graphs are isomorphic, and justify your answer in one sentence.** *[Combined Bank Senior Officer (IT) 17.10.2025 compact it 1419 (ET: E-Zone)]*
 
 2. **(b) Define the following terms- (i) Chromatic number (ii) Bipartite Graph (iii) Clique** *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 compact it 488 (ET: N/A)]*
@@ -359,8 +326,6 @@ count++;
    d) Unique path on different weight on graph
 
 ## Greedy Algorithms (Fractional Knapsack) (6)
-
-### Previous Year Questions (6)
 
 1. (a) Vector এবং Raster graphics এর মধ্যে প্রধান পার্থক্য গুলি লেখ।
    (b)
@@ -395,39 +360,27 @@ ii) বস্তুগুলো থলিতে রাখার ক্রম ক
 
 ### Number Theory Programs (Prime Numbers) (2)
 
-#### Previous Year Questions (2)
-
 1. **Write a C/C++/ Java Program to Print the prime number from 1 to n^\{th\}** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 351]]*, *[National Skills Development Authority – NSDA Post: Assistant Programmer; Date: 10 March, 2024 Exam Taker: NSDA; Total:100 GK:60, T:40 [bitbox it book 378-379]]*
 
 2. **Write a program that check a number is prime number.** *[ICB Asset Management Company Ltd Assistant Programmer; Date: 01 January 2024 Exam taker: FBS, DU; Marks: Non:50 Tech:50 [bitbox it book 320-321]]*
 
 ### Graph Algorithms (MST) (1)
 
-#### Previous Year Questions (1)
-
 1. **(a) Apply the Krushkal's algorithm for the following graph to find out the cost of the Minimum Spanning Tree (MST).** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 67]]*
 
 ### Searching Algorithms (1)
-
-#### Previous Year Questions (1)
 
 1. **You are given a sorted array of integers. Write an algorithm using Binary Search to search for a given key element in the array. If the element is found, return its index; otherwise, return -1.** *[ICB Asset Management Company Ltd Assistant Programmer; Date: 01 January 2024 Exam taker: FBS, DU; Marks: Non:50 Tech:50 [bitbox it book 319]]*
 
 ### General Knowledge (1)
 
-#### Previous Year Questions (1)
-
 1. **BIMSTEC কী? এর সদস্য রাষ্ট্রসমূহের নাম লিখ।** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 331]]*
 
 ### Binary Search Tree Construction (1)
 
-#### Previous Year Questions (1)
-
 1. **Construct a Binary Search tree using the following set of data: 45, 9, 5, 19, 23, 19, 46, 2, 12, 10.** *[BR-Powergen Post: Assistant Engineer Date: 29 March, 2024 Exam Taker: BUET Marks: GK:60; Written: 5\*8=40 [bitbox it book 384]]*
 
 ## Dynamic Programming (5)
-
-### Previous Year Questions (5)
 
 1. A communication link is established from Cox’s Bazar to Kuakata through a sequence of stations M_1, M_2, M_3, \dots, M_n. Each location can have at most one repeater, and the distance between consecutive locations is given by P_i > 0. For reliable communication, two selected repeater stations must be at least K kilometers apart. Using Dynamic Programming, determine the maximum number of repeaters that can be installed while maintaining the required minimum distance between any two selected stations. [BSCCPL AME 21-08-2026 (BUET)]
 
@@ -441,8 +394,6 @@ ii) বস্তুগুলো থলিতে রাখার ক্রম ক
 
 ## Graph Representation (Adjacency Matrix vs List) (4)
 
-### Previous Year Questions (4)
-
 1. **Problem solved more efficiently in adjacency list representation then adjacency matrix representation and problem solved more effective in adjacency matrix adjacency list.** *[Combined Bank Assistant Programmer 09.06.2023 compact it 495 (ET: N/A)]*
 
 2. **Given an adjacency list representation for a complete binary tree on 7 vertices. Given an equivalent adjacency matrix representation. Assume that vertices are numbered from 1 to 7 as in a binary heap.** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 437 (ET: BIBM)]*
@@ -453,8 +404,6 @@ ii) বস্তুগুলো থলিতে রাখার ক্রম ক
 
 ## Divide and Conquer & Matrix Multiplication (3)
 
-### Previous Year Questions (3)
-
 1. **You have given two 16 \times 16 metrics but your processor support 8 \times 8 matrices how can you multiply write algorithm?** *[BGDCL Assistant Manager (CSE) 15.03.2024 compact it 378 (ET: BUET)]*
 
 2. **(খ) Divide and Conquer technique কী? একটি সমস্যা বর্ণনা করুন যা Divide and Conquer Technique এ সমাধান করা যায়।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 compact it 1089 (ET: N/A)]*
@@ -463,20 +412,14 @@ ii) বস্তুগুলো থলিতে রাখার ক্রম ক
 
 ## Heap & Priority Queue (2)
 
-### Previous Year Questions (2)
-
 1. **Construction of Min Heap: Given Value 12, 29, 33, 56, 66, 99, 100, and 344** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it 1321 (ET: DU)]*
 
 2. **Describe, and estimate the costs of, a procedure to insert a new item into an existing binary max-heap.** *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 compact it 427 (ET: BIBM)]*
 
 ## Huffman Coding & Data Compression (1)
 
-### Previous Year Questions (1)
-
 1. **Huffman encoding draw huffman tree. Given word “CONNECTION”.** *[NPCBL Executive Trainee (IT) 2022 compact it 645 (ET: BUET)]*
 
 ## NP-Completeness & Complexity Reduction (1)
-
-### Previous Year Questions (1)
 
 1. **A reduces to B Polynomial time. Which is better and why?** *[Titas Gas Assistant Engineer (CSE) 24.05.2024 compact it 418 (ET: BUET)]*

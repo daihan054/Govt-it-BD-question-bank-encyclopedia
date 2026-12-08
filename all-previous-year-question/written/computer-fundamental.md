@@ -3,33 +3,19 @@
 
 - [Computer Fundamentals & Acronyms (114)](#computer-fundamentals--acronyms-114)
   - [Computer Fundamentals & Acronyms (80)](#computer-fundamentals--acronyms-80)
-    - [Previous Year Questions (80)](#previous-year-questions-80)
   - [English Language (Grammar & Usage) (11)](#english-language-grammar--usage-11)
-    - [Previous Year Questions (11)](#previous-year-questions-11)
   - [Bangla Language (Grammar & Vocabulary) (8)](#bangla-language-grammar--vocabulary-8)
-    - [Previous Year Questions (8)](#previous-year-questions-8)
   - [General Knowledge (Bangladesh & World) (8)](#general-knowledge-bangladesh--world-8)
-    - [Previous Year Questions (8)](#previous-year-questions-8-1)
   - [Mathematics & Aptitude (7)](#mathematics--aptitude-7)
-    - [Previous Year Questions (7)](#previous-year-questions-7)
 - [Hardware Components & BIOS (CMOS Battery) (25)](#hardware-components--bios-cmos-battery-25)
-  - [Previous Year Questions (25)](#previous-year-questions-25)
 - [ICT in Society & Governance (24)](#ict-in-society--governance-24)
-  - [Previous Year Questions (24)](#previous-year-questions-24)
 - [Software Types & Classification (17)](#software-types--classification-17)
-  - [Previous Year Questions (17)](#previous-year-questions-17)
 - [Data Center Infrastructure & Power Management (10)](#data-center-infrastructure--power-management-10)
-  - [Previous Year Questions (10)](#previous-year-questions-10)
 - [Blockchain & Emerging Technologies (8)](#blockchain--emerging-technologies-8)
-  - [Previous Year Questions (8)](#previous-year-questions-8-2)
 - [Server Hardware & Enterprise Systems (5)](#server-hardware--enterprise-systems-5)
-  - [Previous Year Questions (5)](#previous-year-questions-5)
 - [Quantum Computing & Emerging Technologies (3)](#quantum-computing--emerging-technologies-3)
-  - [Previous Year Questions (3)](#previous-year-questions-3)
 - [Digital Banking & Financial Inclusion (2)](#digital-banking--financial-inclusion-2)
-  - [Previous Year Questions (2)](#previous-year-questions-2)
 - [User Interfaces (CLI vs GUI) (1)](#user-interfaces-cli-vs-gui-1)
-  - [Previous Year Questions (1)](#previous-year-questions-1)
 
 <!-- TOC END -->
 
@@ -38,8 +24,6 @@
 ## Computer Fundamentals & Acronyms (114)
 
 ### Computer Fundamentals & Acronyms (80)
-
-#### Previous Year Questions (80)
 
 1. **সব প্রশ্নের উত্তর দিতে হবে। ব্র্যাকেটে সংক্ষেপান এবং বিস্তারিত সূচক সংক্ষেপের সংক্ষেপের রূপ বিশ্লেষণ কি?** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1464 (ET: N/A)]*
 
@@ -267,8 +251,6 @@ a) Write a funtcion using any language that calculates a person tax. b) If three
 
 ### English Language (Grammar & Usage) (11)
 
-#### Previous Year Questions (11)
-
 1. **Correct the spelling: neumonia** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 238]]*
 
 2. **Make it passive: Do not close the door.** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 238]]*
@@ -293,8 +275,6 @@ a) Write a funtcion using any language that calculates a person tax. b) If three
 
 ### Bangla Language (Grammar & Vocabulary) (8)
 
-#### Previous Year Questions (8)
-
 1. **এক কথায় প্রকাশ করো: (০২)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 315]]*
 (ক) যা অতিক্রম করা যায় না (খ) দমন করা কষ্টকর যাকে
 
@@ -314,8 +294,6 @@ a) Write a funtcion using any language that calculates a person tax. b) If three
 
 ### General Knowledge (Bangladesh & World) (8)
 
-#### Previous Year Questions (8)
-
 1. **BCC establishment year.** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 238]]*
 
 2. **দীর্ঘতম নদী?** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 238]]*
@@ -334,8 +312,6 @@ a) Write a funtcion using any language that calculates a person tax. b) If three
 
 ### Mathematics & Aptitude (7)
 
-#### Previous Year Questions (7)
-
 1. **রহিমের মাসিক বেতন ১৬ শতাংশ বৃদ্ধি পেলে তিনি প্রতি মাসে ৮১২ টাকা অতিরিক্ত পেতে পারেন। যদি তার মাসিক বেতন ১০ শতাংশ বৃদ্ধি পেত, তিনি প্রতি মাসে কত টাকা উপার্জন করতেন? (05)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 316]]*
 
 2. **(a+b)^2 = 36 এবং (a-b)^2 = 16 হলে ab এবং (a^2+b^2)-এর মান নির্ণয় কর। (05)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 316]]*
@@ -351,8 +327,6 @@ a) Write a funtcion using any language that calculates a person tax. b) If three
 7. **An instrument store gives a 10% discount to all students off the original cost of an instrument. During a back to school sale an additional 15% is taken off the discounted price. James, a student at the local high school, purchases a flute for Tk 306. How much did it originally cost?** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 357]]*
 
 ## Hardware Components & BIOS (CMOS Battery) (25)
-
-### Previous Year Questions (25)
 
 1. **What are BIOS and UEFI? Explain their functions, working principles, and key differences. Also, describe the troubleshooting process when a computer fails to boot due to BIOS or UEFI-related issues.** *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
 
@@ -406,8 +380,6 @@ a) Write a funtcion using any language that calculates a person tax. b) If three
 
 ## ICT in Society & Governance (24)
 
-### Previous Year Questions (24)
-
 1. Discuss the impact of Artificial Intelligence and Automation on the banking sector of Bangladesh. What strategies should financial institutions adopt to balance technological advancement and employment? [SO IT 25-07-2026]
 
 2. **Describe the transformative power of ICT with ten innovative applications for the online banking system.** *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 compact it 304 (ET: BIBM)]*
@@ -458,8 +430,6 @@ a) Write a funtcion using any language that calculates a person tax. b) If three
 
 ## Software Types & Classification (17)
 
-### Previous Year Questions (17)
-
 1. **What is the difference between System Software and Application Software?** *[NPCBL Junior Assistant Manager (ICT) 2022 compact it 642 (ET: BUET)], [Combined Bank Officer (IT) 09.05.2026 debug it (ET: N/A)]*
 
 2. **What is platform independent software discuss with example?** *[Combined Bank Senior Officer (IT) 13.10.2023 compact it 514 (ET: MIST)]*
@@ -496,8 +466,6 @@ a) Write a funtcion using any language that calculates a person tax. b) If three
 
 ## Data Center Infrastructure & Power Management (10)
 
-### Previous Year Questions (10)
-
 1. **To maintain a data center cooling system sometimes where you need a DC generator. Which type of generator do you prefer based on fuel type generator type, cost, energy, and budget?** *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 compact it 305 (ET: BIBM)]*
 
 2. **Describe the most important factors of data center for banking organization.** *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 compact it 557 (ET: BIBM)]*
@@ -519,8 +487,6 @@ a) Write a funtcion using any language that calculates a person tax. b) If three
 10. **Explain the component of Data Center.** *[Agrani Bank Ltd. Senior Officer (IT) 2017 compact it 1222-1223 (ET: N/A)]*
 
 ## Blockchain & Emerging Technologies (8)
-
-### Previous Year Questions (8)
 
 1. **What is Blockchain technology? How it works?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 324 (ET: BIBM)]*
 
@@ -544,8 +510,6 @@ a) Write a funtcion using any language that calculates a person tax. b) If three
 
 ## Server Hardware & Enterprise Systems (5)
 
-### Previous Year Questions (5)
-
 1. **What should be checked before buying servers?** *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 compact it 318 (ET: N/A)]*
 
 2. **What are the key hardware components that make up a typical server, and how do they contribute to its overall performance and functionality?** *[Rupali Bank Ltd. Assistant Network Engineer 04.11.2023 compact it 537 (ET: MIST)]*
@@ -558,8 +522,6 @@ a) Write a funtcion using any language that calculates a person tax. b) If three
 
 ## Quantum Computing & Emerging Technologies (3)
 
-### Previous Year Questions (3)
-
 1. **কোয়ান্টাম কম্পিউটিং কি? এর গুরুত্ব এবং অসুবিধাগুলো কি কি? সংক্ষেপে আলোচনা করুন।** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1464 (ET: N/A)]*
 
 2. **What is the name of molecular scale computer?** *[BARI Assistant Maintenance Engineer 10.05.2024 compact it 1462 (ET: N/A)]*
@@ -568,14 +530,10 @@ a) Write a funtcion using any language that calculates a person tax. b) If three
 
 ## Digital Banking & Financial Inclusion (2)
 
-### Previous Year Questions (2)
-
 1. **What is digital banking and how does it differ from traditional banking? How can digital banking promote financial inclusion?** *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 compact it 554 (ET: BIBM)]*
 
 2. **(a) Define Electronic Payment System (EPS) with necessary diagram. Name 5 types of EPS.** *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 compact it 486 (ET: N/A)]*
 
 ## User Interfaces (CLI vs GUI) (1)
-
-### Previous Year Questions (1)
 
 1. **What is CLI?** *[DESCO Sub-Assistant Engineer 20.06.2025 compact it 1358 (ET: BUET)]*

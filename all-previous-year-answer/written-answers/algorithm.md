@@ -2,52 +2,31 @@
 **Table of Contents** — 15 subtopics · 146 questions
 
 - [Sorting Algorithms & Complexity (40)](#sorting-algorithms--complexity-40)
-  - [Previous Year Questions (40)](#previous-year-questions-40)
 - [Graph Traversal Algorithms (BFS & DFS) (17)](#graph-traversal-algorithms-bfs--dfs-17)
-  - [Previous Year Questions (17)](#previous-year-questions-17)
 - [Graph Algorithms (Shortest Path & Minimum Spanning Tree) (16)](#graph-algorithms-shortest-path--minimum-spanning-tree-16)
-  - [Previous Year Questions (16)](#previous-year-questions-16)
 - [Algorithm Analysis & Asymptotic Complexity (15)](#algorithm-analysis--asymptotic-complexity-15)
-  - [Previous Year Questions (15)](#previous-year-questions-15)
 - [Searching Algorithms (14)](#searching-algorithms-14)
-  - [Previous Year Questions (14)](#previous-year-questions-14)
 - [Dynamic Programming & Greedy Algorithms (9)](#dynamic-programming--greedy-algorithms-9)
-  - [Previous Year Questions (9)](#previous-year-questions-9)
 - [Graph Theory & Isomorphism (7)](#graph-theory--isomorphism-7)
-  - [Previous Year Questions (7)](#previous-year-questions-7)
 - [Greedy Algorithms (Fractional Knapsack) (6)](#greedy-algorithms-fractional-knapsack-6)
-  - [Previous Year Questions (6)](#previous-year-questions-6)
 - [Searching & Graph Algorithms (6)](#searching--graph-algorithms-6)
   - [Number Theory Programs (Prime Numbers) (2)](#number-theory-programs-prime-numbers-2)
-    - [Previous Year Questions (2)](#previous-year-questions-2)
   - [Graph Algorithms (MST) (1)](#graph-algorithms-mst-1)
-    - [Previous Year Questions (1)](#previous-year-questions-1)
   - [Searching Algorithms (1)](#searching-algorithms-1)
-    - [Previous Year Questions (1)](#previous-year-questions-1-1)
   - [General Knowledge (1)](#general-knowledge-1)
-    - [Previous Year Questions (1)](#previous-year-questions-1-2)
   - [Binary Search Tree Construction (1)](#binary-search-tree-construction-1)
-    - [Previous Year Questions (1)](#previous-year-questions-1-3)
 - [Dynamic Programming (5)](#dynamic-programming-5)
-  - [Previous Year Questions (5)](#previous-year-questions-5)
 - [Graph Representation (Adjacency Matrix vs List) (4)](#graph-representation-adjacency-matrix-vs-list-4)
-  - [Previous Year Questions (4)](#previous-year-questions-4)
 - [Divide and Conquer & Matrix Multiplication (3)](#divide-and-conquer--matrix-multiplication-3)
-  - [Previous Year Questions (3)](#previous-year-questions-3)
 - [Heap & Priority Queue (2)](#heap--priority-queue-2)
-  - [Previous Year Questions (2)](#previous-year-questions-2-1)
 - [Huffman Coding & Data Compression (1)](#huffman-coding--data-compression-1)
-  - [Previous Year Questions (1)](#previous-year-questions-1-4)
 - [NP-Completeness & Complexity Reduction (1)](#np-completeness--complexity-reduction-1)
-  - [Previous Year Questions (1)](#previous-year-questions-1-5)
 
 <!-- TOC END -->
 
 ---
 
 ## Sorting Algorithms & Complexity (40)
-
-### Previous Year Questions (40)
 
 1. **Explain the **QuickSort** algorithm with an example. Analyze its best-case, average-case, and worst-case time complexities.** *[Officer (IT) 31 Jul 2026 bscs 03 (ET: N/A)]*
 
@@ -1671,8 +1650,6 @@ Answer: Radix sort sorts one digit at a time, starting from the least significan
 
 ## Graph Traversal Algorithms (BFS & DFS) (17)
 
-### Previous Year Questions (17)
-
 1. **Why DFS better than BFS, Explain?** *[DPDC Assistant Engineer (CSE) 17.10.2025 compact it 1453 (ET: N/A)]*
 
 Answer: DFS beats BFS in several situations, mainly because it uses far less memory.
@@ -2306,8 +2283,6 @@ Answer: The graph figure was not printed with the question, so this graph is use
 
 ## Graph Algorithms (Shortest Path & Minimum Spanning Tree) (16)
 
-### Previous Year Questions (16)
-
 1. **Which algorithm is used to find the shortest path from a single source vertex to all other vertices in a weighted graph? Which algorithm is used to find the shortest path in a graph containing negative edge weights?** *[BUET Msc 03.10.2026 compact it 1465 (ET: BUET)]*
 
     Answer:
@@ -2793,8 +2768,6 @@ Answer: The cost values were not printed with the question, so these costs are a
     - Average cost of transmitting power from S1 to the other four substations = `5.75` units.
 
 ## Algorithm Analysis & Asymptotic Complexity (15)
-
-### Previous Year Questions (15)
 
 1. **What is a parameterized algorithm, and how does it improve code reusability and efficiency?** *[BUET Msc 03.10.2026 compact it 1465 (ET: BUET)]*
 
@@ -3328,8 +3301,6 @@ count++;
     - Time and space are independent: this algorithm is cubic in time yet constant in space, because it computes a great deal but **stores** almost nothing.
 
 ## Searching Algorithms (14)
-
-### Previous Year Questions (14)
 
 1. **An array contains one million sorted integers. Which searching algorithm would you choose to find a given element? Justify your answer.** [SO IT 25-07-2026]
 
@@ -3934,8 +3905,6 @@ Answer: An algorithm is a finite, ordered set of unambiguous steps that takes so
 
 ## Dynamic Programming & Greedy Algorithms (9)
 
-### Previous Year Questions (9)
-
 1. **State the Principle of Optimality in Dynamic Programming. How does it distinguish Dynamic Programming from Greedy Algorithms?** *[Combined Bank Senior Officer (IT) 17.10.2025 compact it 1420 (ET: E-Zone)]*
 
 Answer: The Principle of Optimality, given by Richard Bellman, says that an optimal solution to a problem contains within it optimal solutions to all of its subproblems. In short, if a sequence of decisions is optimal, then every subsequence of it must also be optimal.
@@ -4218,8 +4187,6 @@ Answer: A greedy algorithm is one that constructs the answer piece by piece, alw
 
 ## Graph Theory & Isomorphism (7)
 
-### Previous Year Questions (7)
-
 1. **Determine whether the following pair of graphs are isomorphic, and justify your answer in one sentence.** *[Combined Bank Senior Officer (IT) 17.10.2025 compact it 1419 (ET: E-Zone)]*
 
 Answer: The graph figures were not printed with the question, so the checking method is shown instead.
@@ -4355,8 +4322,6 @@ Answer: The two statements were not printed with the question, so two commonly a
    - Shortest paths are also unique when all weights are distinct and no two different paths happen to add up to the same total. Distinct edge weights alone do not force distinct path sums, so this part must be stated carefully.
 
 ## Greedy Algorithms (Fractional Knapsack) (6)
-
-### Previous Year Questions (6)
 
 1. **(a) Vector এবং Raster graphics এর মধ্যে প্রধান পার্থক্য গুলি লেখ।**
    (b)
@@ -4611,8 +4576,6 @@ Answer: Duration is given instead of finish time, so first compute `finish[i] = 
 
 ### Number Theory Programs (Prime Numbers) (2)
 
-#### Previous Year Questions (2)
-
 1. **Write a C/C++/ Java Program to Print the prime number from 1 to n^{th}** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 351]]*, *[National Skills Development Authority – NSDA Post: Assistant Programmer; Date: 10 March, 2024 Exam Taker: NSDA; Total:100 GK:60, T:40 [bitbox it book 378-379]]*
 
    Answer: The straightforward way is to test each number from 2 to `n` for primality.
@@ -4772,8 +4735,6 @@ Answer: Duration is given instead of finish time, so first compute `finish[i] = 
 
 ### Graph Algorithms (MST) (1)
 
-#### Previous Year Questions (1)
-
 1. **(a) Apply the Krushkal's algorithm for the following graph to find out the cost of the Minimum Spanning Tree (MST).** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 67]]*
 
    Answer: (**The graph figure was not captured with this question**, so the standard worked example below is used to show the method. Substitute your paper's edge weights into the same table and the procedure is identical.)
@@ -4838,8 +4799,6 @@ Answer: Duration is given instead of finish time, so first compute `finish[i] = 
    - The MST is unique when all edge weights are distinct; with ties, several MSTs of equal cost may exist.
 
 ### Searching Algorithms (1)
-
-#### Previous Year Questions (1)
 
 1. **You are given a sorted array of integers. Write an algorithm using Binary Search to search for a given key element in the array. If the element is found, return its index; otherwise, return -1.** *[ICB Asset Management Company Ltd Assistant Programmer; Date: 01 January 2024 Exam taker: FBS, DU; Marks: Non:50 Tech:50 [bitbox it book 319]]*
 
@@ -4906,8 +4865,6 @@ Answer: Duration is given instead of finish time, so first compute `finish[i] = 
 
 ### General Knowledge (1)
 
-#### Previous Year Questions (1)
-
 1. **BIMSTEC কী? এর সদস্য রাষ্ট্রসমূহের নাম লিখ।** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 331]]*
 
    Answer: (এটি সাধারণ জ্ঞানের প্রশ্ন, অ্যালগরিদমের ফাইলে ভুল করে এসেছে।)
@@ -4946,8 +4903,6 @@ Answer: Duration is given instead of finish time, so first compute `finish[i] = 
 
 ### Binary Search Tree Construction (1)
 
-#### Previous Year Questions (1)
-
 1. **Construct a Binary Search tree using the following set of data: 45, 9, 5, 19, 23, 19, 46, 2, 12, 10.** *[BR-Powergen Post: Assistant Engineer Date: 29 March, 2024 Exam Taker: BUET Marks: GK:60; Written: 5\*8=40 [bitbox it book 384]]*
 
    Answer: In a Binary Search Tree (BST), for every node, all values in its left subtree are smaller, and all values in its right subtree are greater.
@@ -4977,8 +4932,6 @@ Answer: Duration is given instead of finish time, so first compute `finish[i] = 
    ```
 
 ## Dynamic Programming (5)
-
-### Previous Year Questions (5)
 
 1. **A communication link is established from Cox’s Bazar to Kuakata through a sequence of stations M_1, M_2, M_3, \dots, M_n. Each location can have at most one repeater, and the distance between consecutive locations is given by P_i > 0. For reliable communication, two selected repeater stations must be at least K kilometers apart. Using Dynamic Programming, determine the maximum number of repeaters that can be installed while maintaining the required minimum distance between any two selected stations.** [BSCCPL AME 21-08-2026 (BUET)]
 
@@ -5225,8 +5178,6 @@ Answer: For the dynamic programming Fibonacci algorithm of the previous question
 
 ## Graph Representation (Adjacency Matrix vs List) (4)
 
-### Previous Year Questions (4)
-
 1. **Problem solved more efficiently in adjacency list representation then adjacency matrix representation and problem solved more effective in adjacency matrix adjacency list.** *[Combined Bank Assistant Programmer 09.06.2023 compact it 495 (ET: N/A)]*
 
 Answer: The right representation depends on whether the graph is sparse or dense, and on which operation is performed most often.
@@ -5389,8 +5340,6 @@ Answer: The graph figure was not printed with the question, so this graph is use
 
 ## Divide and Conquer & Matrix Multiplication (3)
 
-### Previous Year Questions (3)
-
 1. **You have given two 16 \times 16 metrics but your processor support 8 \times 8 matrices how can you multiply write algorithm?** *[BGDCL Assistant Manager (CSE) 15.03.2024 compact it 378 (ET: BUET)]*
 
 Answer: Use block partitioning — the divide-and-conquer idea behind Strassen's method. Split each 16×16 matrix into four 8×8 blocks and multiply the blocks as if they were single elements, since blocks obey the same multiplication rule as scalars.
@@ -5482,8 +5431,6 @@ Answer: Two matrices `A (m × n)` and `B (n × p)` can be multiplied only when t
 
 ## Heap & Priority Queue (2)
 
-### Previous Year Questions (2)
-
 1. **Construction of Min Heap: Given Value 12, 29, 33, 56, 66, 99, 100, and 344** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it 1321 (ET: DU)]*
 
 Answer: A min-heap is a complete binary tree in which every parent is smaller than or equal to both of its children, so the smallest value sits at the root. It is stored in an array where, for index `i`, the parent is at `(i−1)/2`, the left child at `2i+1` and the right child at `2i+2`.
@@ -5555,8 +5502,6 @@ Answer: Insertion into a max-heap has two phases — place the item, then restor
 
 ## Huffman Coding & Data Compression (1)
 
-### Previous Year Questions (1)
-
 1. **Huffman encoding draw huffman tree. Given word “CONNECTION”.** *[NPCBL Executive Trainee (IT) 2022 compact it 645 (ET: BUET)]*
 
 Answer: Huffman coding is a greedy lossless compression method giving short codes to frequent characters and longer codes to rare ones; every code is a `prefix code` (unambiguous to decode).
@@ -5619,8 +5564,6 @@ Answer: Huffman coding is a greedy lossless compression method giving short code
    *Build it bottom-up: take the two **least frequent** nodes, join them under a new node whose frequency is their sum, and repeat. Reading 0 for left and 1 for right from the root gives each character a code, and because every character sits at a **leaf**, no code is a prefix of another. (Diagram: GeeksforGeeks, "Huffman Coding".)*
 
 ## NP-Completeness & Complexity Reduction (1)
-
-### Previous Year Questions (1)
 
 1. **A reduces to B Polynomial time. Which is better and why?** *[Titas Gas Assistant Engineer (CSE) 24.05.2024 compact it 418 (ET: BUET)]*
 

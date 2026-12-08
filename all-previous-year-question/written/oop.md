@@ -2,43 +2,27 @@
 **Table of Contents** — 10 subtopics · 132 questions
 
 - [OOP Concepts (Inheritance & Polymorphism) (56)](#oop-concepts-inheritance--polymorphism-56)
-  - [Previous Year Questions (56)](#previous-year-questions-56)
 - [Java Programming & Methods (19)](#java-programming--methods-19)
   - [Java/C# Coding Exercises (12)](#javac-coding-exercises-12)
-    - [Previous Year Questions (12)](#previous-year-questions-12)
   - [Java Platform Concepts (JVM/JDK/JRE/GC) (7)](#java-platform-concepts-jvmjdkjregc-7)
-    - [Previous Year Questions (7)](#previous-year-questions-7)
 - [Class Design & Object-Oriented Modeling (12)](#class-design--object-oriented-modeling-12)
-  - [Previous Year Questions (12)](#previous-year-questions-12-1)
 - [OOP Concepts (Inheritance, Polymorphism, Encapsulation) (11)](#oop-concepts-inheritance-polymorphism-encapsulation-11)
   - [OOP Concepts (Polymorphism, Inheritance, Friend Function) (5)](#oop-concepts-polymorphism-inheritance-friend-function-5)
-    - [Previous Year Questions (5)](#previous-year-questions-5)
   - [Basic Programming (Loops & Series) (3)](#basic-programming-loops--series-3)
-    - [Previous Year Questions (3)](#previous-year-questions-3)
   - [Math & Aptitude Problems (2)](#math--aptitude-problems-2)
-    - [Previous Year Questions (2)](#previous-year-questions-2)
   - [General English Essay (1)](#general-english-essay-1)
-    - [Previous Year Questions (1)](#previous-year-questions-1)
 - [Output Tracing & Recursion (10)](#output-tracing--recursion-10)
-  - [Previous Year Questions (10)](#previous-year-questions-10)
 - [Constructors & Destructors (8)](#constructors--destructors-8)
-  - [Previous Year Questions (8)](#previous-year-questions-8)
 - [Encapsulation & Access Modifiers (7)](#encapsulation--access-modifiers-7)
-  - [Previous Year Questions (7)](#previous-year-questions-7-1)
 - [Exception Handling (4)](#exception-handling-4)
-  - [Previous Year Questions (4)](#previous-year-questions-4)
 - [C++ OOP Concepts & Friend Functions (3)](#c-oop-concepts--friend-functions-3)
-  - [Previous Year Questions (3)](#previous-year-questions-3-1)
 - [Interfaces & Abstract Classes (2)](#interfaces--abstract-classes-2)
-  - [Previous Year Questions (2)](#previous-year-questions-2-1)
 
 <!-- TOC END -->
 
 ---
 
 ## OOP Concepts (Inheritance & Polymorphism) (56)
-
-### Previous Year Questions (56)
 
 1. **What is compile-time polymorphism in Object-Oriented Programming (OOP)? Explain how it is achieved and illustrate the concept with a suitable code example.** *[BUET Msc 03.10.2026 compact it 1465 (ET: BUET)]*
 
@@ -190,8 +174,6 @@ public class main{
 
 ### Java/C# Coding Exercises (12)
 
-#### Previous Year Questions (12)
-
 1. **Write a program in C++ / Java using method overriding to calculate electricity bills for Residential and Commercial customers. Create a base class Customer with a method calculateBill(int units) and override it in the Residential class to charge 6 TK per unit and in the Commercial class to charge 10 TK per unit. In the main method, create objects of both classes, calculate the bills for given units, and display the results.** *[BPDB Assistant Engineer (CSE) 09.10.2026 (ET: N/A)]*
 
 2. **Write a Java Code which return a value.** *[Islami Bank PLC Quality Assurance (QA) Engineer 14.03.2025 compact it 1334 (ET: BUET)]*
@@ -240,8 +222,6 @@ Public class class B extends class A {
 
 ### Java Platform Concepts (JVM/JDK/JRE/GC) (7)
 
-#### Previous Year Questions (7)
-
 1. **What does run Finalization do?** *[BCC Assistant Programmer 11.11.2023 compact it 547 (ET: N/A)]*
 
 2. **What syntax is used for calling static methods in class?** *[BCC Assistant Programmer 11.11.2023 compact it 548 (ET: N/A)]*
@@ -261,8 +241,6 @@ Public class class B extends class A {
 7. **Discus architecture of Java virtual machine.** *[Bangladesh Development Bank Senior Officer (IT) 2017 compact it 1218-1219 (ET: N/A)]*
 
 ## Class Design & Object-Oriented Modeling (12)
-
-### Previous Year Questions (12)
 
 1. **A ride-sharing application supports cars, motorbikes, and CNG auto-rickshaws, each with a different fare calculation method. Design the system using appropriate object-oriented programming (OOP) principles and draw a UML class diagram illustrating your design.** *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
 
@@ -292,8 +270,6 @@ Public class class B extends class A {
 
 ### OOP Concepts (Polymorphism, Inheritance, Friend Function) (5)
 
-#### Previous Year Questions (5)
-
 1. **(b) What is friend function? Given the following class, show how to add a friend function, named isneg() that takes one parameter of type myclass and return true if num is negative and false otherwise.** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 68-69]]*
 class myclass \{
 
@@ -315,8 +291,6 @@ public:
 
 ### Basic Programming (Loops & Series) (3)
 
-#### Previous Year Questions (3)
-
 1. **Answer the following Questions** *[National Skills Development Authority – NSDA Post: Programmer; Date: 10 March, 2024 Exam Taker: NSDA; Total:90 GK:60, T:30 [bitbox it book 375]]*
 a) What is Series? b) Write a program using C/C++ to find n^\{th\} Fibonacci.
 
@@ -326,22 +300,16 @@ a) What is Series? b) Write a program using C/C++ to find n^\{th\} Fibonacci.
 
 ### Math & Aptitude Problems (2)
 
-#### Previous Year Questions (2)
-
 1. **In a class of 100 students, 80 passed in Bengali, 88 passed in English, and 70 passed in both subjects. How many students failed in both subjects?** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 441]]*
 
 2. **The ratio of boys to girls in a classroom is 2:3. After 3 more boys enter the classroom, the ratio is 3:4. How many people were there in the room at the start?** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 356]]*
 
 ### General English Essay (1)
 
-#### Previous Year Questions (1)
-
 1. **Write an essay on the following topic using the hints given below: Objectives of Education (15 \\times 1 = 15)** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 329]]*
 Hints: Introduction — kinds of education — importance of vocational education — competency-based education and its importance — importance of morals and values in education — material progress and moral progress must have equal emphasis — objectives of education — conclusion.
 
 ## Output Tracing & Recursion (10)
-
-### Previous Year Questions (10)
 
 1. **(খ) কোন object-oriented programming language ব্যবহার করে একটি program লিখুন, যা recursive function ব্যবহার করে Fibonacci series প্রদান করবে।** *[প্রাসঙ্গিক টেকনিক্যাল, বিষয় কোড: ১০৫, মান: ৮০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
 
@@ -522,8 +490,6 @@ class Test {
 
 ## Constructors & Destructors (8)
 
-### Previous Year Questions (8)
-
 1. **What is constructor function? Write the properties of it.** *[WZPGCL Assistant Engineer (CSE) 27.05.2023 compact it 505 (ET: N/A)]*
 
 2. **Define copy constructor. What Static binding and Dynamic binding?** *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 compact it 507 (ET: N/A)]*
@@ -542,8 +508,6 @@ class Test {
 
 ## Encapsulation & Access Modifiers (7)
 
-### Previous Year Questions (7)
-
 1. **You have three access specifiers in java object oriented language. You have to find which access specifiers are worked with Public, Private and Protected Mode. If yes you have to right Y and if No you have to write N.** *[Bangladesh Oil Gas Mineral Corporation (PetroBangla) Assistant Manager (CSE/IT) 31.06.2024 compact it 1456 (ET: BUET)]*
 
 2. **Which type of variable violates encapsulation rules?** *[BCC Assistant Programmer 11.11.2023 compact it 544 (ET: N/A)], [BCC Assistant Programmer 11.11.2023 compact it 548 (ET: N/A)]*
@@ -560,8 +524,6 @@ class Test {
 
 ## Exception Handling (4)
 
-### Previous Year Questions (4)
-
 1. **(b) What is exception? Explain how it can be used for debugging a program.** *[BPSC (Ministry of Home Affairs) Senior Computer Operator (ICT) 13.09.2022 compact it 695 (ET: N/A)]*
 
 2. **What is difference between exception and error in Java?** *[SPCB Sub-Assistant Programmer 2022 compact it 737 (ET: N/A)]*
@@ -571,8 +533,6 @@ class Test {
 4. **Write the difference between throw and throws using Exception handling?** *[Pubali Bank Ltd. Senior Officer (SD) 2018 compact it 1172-1173 (ET: N/A)]*
 
 ## C++ OOP Concepts & Friend Functions (3)
-
-### Previous Year Questions (3)
 
 1. **(b) What is friend function? Given the following class, show how to add a friend function, named isneg() that takes one parameter of type myclass and return true if num is negative and false otherwise.** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1355 (ET: N/A)]*
 ```cpp
@@ -588,8 +548,6 @@ public:
 3. **(খ) Friend Function কী? উহার সুবিধা ও অসুবিধা গুলো লিখুন?** *[16th NTRCA Lecturer (ICT) (ICT): 2019 compact it 1086 (ET: N/A)]*
 
 ## Interfaces & Abstract Classes (2)
-
-### Previous Year Questions (2)
 
 1. **Class/Interface implementation of code?** *[BCIC Assistant Programmer 14.02.2025 compact it 1329 (ET: BUET)]*
 
