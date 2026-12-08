@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-import io, os, re, sys, unicodedata
+import difflib, io, os, re, sys, unicodedata
 NUM = re.compile(r"^(\d+)\.\s")
 CNT = re.compile(r"\s*\(\d+\)$")
 TAG = re.compile(r"\*\[(.+?)\]\*")
@@ -53,9 +53,13 @@ def qdate(block):
     if not REF:
         return (_qdate(block), 0)
     full = re.sub(r"[\W_]", "", NUM.sub("", block[0], count=1))
-    ref = REF.get(("full", full)) or REF.get(("title", qkey(block[0])))
+    same = REF.get(("full", full))    # duplicates are taken in file order
+    ref = (same.pop(0) if len(same) > 1 else same[0]) if same else REF.get(("title", qkey(block[0])))
+    if not ref:   # wording differs between the two files: take the closest question line
+        best = max(REF["lines"], key=lambda e: difflib.SequenceMatcher(None, e[0][:200], full[:200]).ratio())
+        if difflib.SequenceMatcher(None, best[0][:200], full[:200]).ratio() >= 0.4: ref = best[1]
     if ref:
-        return (max(_qdate(block), ref[0]), -ref[1])
+        return (ref[0], -ref[1])
     return (_qdate(block), -10 ** 9)
 
 def _qdate(block):
@@ -237,7 +241,8 @@ if __name__ == "__main__":
                     qb = blocks(io.open(os.path.join(q, fn), encoding="utf-8").read().split("\n"))[1]
                     for i, b in enumerate(qb):
                         full = re.sub(r"[\W_]", "", NUM.sub("", b[0], count=1))
-                        REF.setdefault(("full", full), (_qdate(b), i))
+                        REF.setdefault(("full", full), []).append((_qdate(b), i))
+                        REF.setdefault("lines", []).append((full, (_qdate(b), i)))
                         seen.setdefault(qkey(b[0]), []).append((_qdate(b), i))
                     for k, v in seen.items():       # title-only match only when unambiguous
                         if len(v) == 1: REF[("title", k)] = v[0]
