@@ -57,235 +57,301 @@
 
 #### Previous Year Questions (52)
 
-1. **২০ মিটার দৈর্ঘ্যের একটি মেঝেতে কার্পেট বিছাতে ৭৫০০ টাকা খরচ হয়। যদি প্রস্থ ৪ মিটার কম হতো, তাহলে ৬০০০ টাকা খরচ হতো। মেঝেটির প্রস্থ কত?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*
+1. **x² + x + 1 = 0 হলে, x²¹ + 1/x²¹ এর মান কত?** *[CAAB Assistant Programmer 03-12-26]*  
+   ক) ১  
+   খ) ২  
+   গ) ৪  
+   ঘ) ৮
 
-2. **দুটি ধনাত্মক সংখ্যার পার্থক্য ৬। এদের বর্গের পার্থক্য ১০৮। সংখ্যা দুইটির যোগফল কত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
-   ক. ৬  
-   খ. ১২  
-   গ. ১৮  
-   ঘ. ২৪
+2. **a + b = √3 এবং b = a − 2√3 হলে, a/b এর মান কত?** *[CAAB Assistant Programmer 03-12-26]*  
+   ক) −৩  
+   খ) ৩  
+   গ) √3/2  
+   ঘ) −৩√3
 
-3. **If \frac{x}{y} = \frac{1}{3}, then the value of (x^2 + y^2)/(x^2 - y^2) is-** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)]*  
+3. **16x² + px + 25 রাশিটি পূর্ণবর্গ হতে হলে p-এর ধনাত্মক মান কত?** *[CAAB Assistant Programmer 03-12-26]*  
+   ক) ২০  
+   খ) ১০  
+   গ) ৪০  
+   ঘ) ১৫
+
+4. **logₐ √2 = 1/6 হলে a-এর মান কত?** *[CAAB Assistant Programmer 03-12-26]*  
+   ক) 3√2  
+   খ) ১  
+   গ) ৮  
+   ঘ) 4√3
+
+5. **যদি x³ − 1 = 0 হয়, তবে x-এর মান কত?** *[CAAB Assistant Programmer 03-12-26]*  
+   ক) ১  
+   খ) ০  
+   গ) ২  
+   ঘ) ৪
+
+6. **The average of p, q, and r is 10. If p − q = 2 and pq = 48, what is r?** *[Assistant Maintenance Engineer 28-11-2026]*  
+   A) 14  
+   B) 16  
+   C) 11  
+   D) 18
+
+7. **If x − y = 5 and xy = 24, what is x + y?** *[Assistant Maintenance Engineer 28-11-2026]*  
+   A) 7  
+   B) ±11  
+   C) 12  
+   D) 18
+
+8. **If the roots of x² − px + q = 0 differ by 1, which relation is true?** *[Assistant Maintenance Engineer 28-11-2026]*  
+   A) p² = 4q + 1  
+   B) p² = 4q − 1  
+   C) q² = 4p + 1  
+   D) p² = 4q
+
+9. **If a+b+c=10 and ab+bc+ca=31, find a²+b²+c².** *[Assistant Maintenance Engineer 28-11-2026]*  
+   A) a²+b²+c² = 38  
+   B) a²+b²+c² = 31  
+   C) a+b+c = 31  
+   D) abc = 10
+
+10. **A group of ducks and goats is in a place. The total number of legs is 16 more than twice the total number of heads. How many goats are there?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
+   ক. 4  
+   খ. 8  
+   গ. 12  
+   ঘ. 16
+
+11. **২০ মিটার দৈর্ঘ্যের একটি মেঝেতে কার্পেট বিছাতে ৭৫০০ টাকা খরচ হয়। যদি প্রস্থ ৪ মিটার কম হতো, তাহলে ৬০০০ টাকা খরচ হতো। মেঝেটির প্রস্থ কত?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*
+
+12. **If \frac{x}{y} = \frac{1}{3}, then the value of (x^2 + y^2)/(x^2 - y^2) is-** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)]*  
    (a) \frac{-10}{9}  
    (b) \frac{5}{4}  
    (c) -\frac{5}{4}  
    (d) -\frac{5}{3}
 
-4. **The total number obtained by a student in Physics, Chemistry and Mathematics together is 120 more than the marks obtained by him in Chemistry. What is the average mark obtained by him in Physics and Mathematics together?** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)]*  
+13. **The total number obtained by a student in Physics, Chemistry and Mathematics together is 120 more than the marks obtained by him in Chemistry. What is the average mark obtained by him in Physics and Mathematics together?** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)]*  
    (a) 40  
    (b) 60  
    (c) 120  
    (d) Cannot be determined
 
-5. **In a T-20 cricket match, the number of boundaries scored was twice the number of over boundaries by a team. The team took 22 single runs, no two or three runs and could not score from 38 deliveries. How many runs did the team score?** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)]*, *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 496]]*  
+14. **In a T-20 cricket match, the number of boundaries scored was twice the number of over boundaries by a team. The team took 22 single runs, no two or three runs and could not score from 38 deliveries. How many runs did the team score?** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)]*, *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 496]]*  
    (a) 124  
    (b) 144  
    (c) 150  
    (d) 302
 
-6. **3^{20}+3^{20}+3^{20}=?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 23 (ET: BIBM)]*  
+15. **দুটি ধনাত্মক সংখ্যার পার্থক্য ৬। এদের বর্গের পার্থক্য ১০৮। সংখ্যা দুইটির যোগফল কত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
+   ক. ৬  
+   খ. ১২  
+   গ. ১৮  
+   ঘ. ২৪
+
+16. **The number 3 divides ‘a’ with a result of ‘b’ and a remainder of 2. The number 3 divides ‘b’ with a result of 2 and a remainder of 1. What is the value of ‘a’? [ ৩ দিয়ে ‘a’-কে ভাগ করলে ভাগফল হয় ‘b’ এবং ভাগশেষ ২। ৩ দিয়ে ‘b’-কে ভাগ করলে ভাগফল ২ এবং ভাগশেষ ১। ‘a’ এর মান কত? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 345]]*  
+   (a) 13  
+   (b) 17  
+   (c) 23  
+   (d) 21
+
+17. **3^{20}+3^{20}+3^{20}=?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 23 (ET: BIBM)]*  
    (a) 3^{20}  
    (b) 9^{20}  
    (c) 9^{60}  
    (d) 3^{60}
 
-7. **x+y = 7, xy = 10, (x-y)^2 এর মান কত?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
+18. **x+y = 7, xy = 10, (x-y)^2 এর মান কত?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
    **Ans:** 9
 
-8. **Given, x is a real number. What is the minimim value of x^2-4x+5?** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
-   **Ans:** 1
-
-9. **32^{x+y} = 16^{x+y}, what is the value x?** *[Petrobangla; Assistant Engineer 16/12/2022 compact it 73 (ET: N/A)]*  
+19. **32^{x+y} = 16^{x+y}, what is the value x?** *[Petrobangla; Assistant Engineer 16/12/2022 compact it 73 (ET: N/A)]*  
    (a) Y  
    (b) -y  
    (c) 2y  
    (d) \text{X}(2y+2)  
    **Ans: b**
 
-10. **\sqrt{-4} \times \sqrt{-4} = কত?** *[BTRC Assistant Director (Technical) 2022 compact it 65 (ET: MIST)]*  
-   উত্তর: -4
-
-11. **If \log_4(x)=12 then find \log_2(4/x)** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 73 (ET: N/A)]*  
+20. **If \log_4(x)=12 then find \log_2(4/x)** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 73 (ET: N/A)]*  
    (a) 22  
    (b) 23  
    (c) 26  
    (d) 12  
    **Ans: a**
 
-12. **2^{30}+2^{30}+2^{30}+2^{30}= কত?** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 74 (ET: N/A)]*  
+21. **2^{30}+2^{30}+2^{30}+2^{30}= কত?** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 74 (ET: N/A)]*  
    ক) 2^{120}  
    খ) 8^{30}  
    গ) 2^{32}  
    ঘ) 8^{120}  
    **Ans: গ**
 
-13. **The function f(x)=x+\cos x is ______ ?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
+22. **Given, x is a real number. What is the minimim value of x^2-4x+5?** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
+   **Ans:** 1
+
+23. **\sqrt{-4} \times \sqrt{-4} = কত?** *[BTRC Assistant Director (Technical) 2022 compact it 65 (ET: MIST)]*  
+   উত্তর: -4
+
+24. **The function f(x)=x+\cos x is ______ ?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
    (ক) Always increasing  
    (খ) always decreasing  
    (গ) Increasing for a certain range of x  
    (ঘ) none of these
 
-14. **If 6\sin^{-1}(x^2-6x+8.5) = \pi, then the value of x is ______ ?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
+25. **If 6\sin^{-1}(x^2-6x+8.5) = \pi, then the value of x is ______ ?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
    (ক) 1  
    (খ) 2  
    (গ) 3  
    (ঘ) 5
 
-15. **If \log_4 x = 12, then \log_2 \frac{x}{4} = ?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
+26. **If \log_4 x = 12, then \log_2 \frac{x}{4} = ?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
    (ক) 11  
    (খ) 22  
    (গ) 44  
    (ঘ) 2
 
-16. **Value for k, for which A = \begin{bmatrix} k & 8 \\ 4 & 2k \end{bmatrix} is a singular matrix is---?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
+27. **Value for k, for which A = \begin{bmatrix} k & 8 \\ 4 & 2k \end{bmatrix} is a singular matrix is---?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
    (ক) -4  
    (খ) 4  
    (গ) +4  
    (ঘ) 0
 
-17. **A fraction becomes 1/3 when 1 is subtracted from the numerator and it becomes 1/4 when 8 is added to its denominator. Find the fraction.** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
+28. **A fraction becomes 1/3 when 1 is subtracted from the numerator and it becomes 1/4 when 8 is added to its denominator. Find the fraction.** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
    (ক) 5/12  
    (খ) 3/32  
    (গ) 12/5  
    (ঘ) 8
 
-18. **The scalar product of 5\hat{i}+\hat{j}-3\hat{k} and 3\hat{i}-4\hat{j}+7\hat{k} is ______ ?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
+29. **The scalar product of 5\hat{i}+\hat{j}-3\hat{k} and 3\hat{i}-4\hat{j}+7\hat{k} is ______ ?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
    (ক) 10  
    (খ) -10  
    (গ) 15  
    (ঘ) -15
 
-19. **If 5x+4y=22, 3x+3y-21, what is the value of x and y?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
+30. **If 5x+4y=22, 3x+3y-21, what is the value of x and y?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
    a) x=2, y=3  
    b) x=2, y=-4  
    c) x=3, y=7  
    d) x=2, y=-3
 
-20. **If 3x+5y =14 and x-y = 6 then what is the average of x and y?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
+31. **If 3x+5y =14 and x-y = 6 then what is the average of x and y?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
    a) 1  
    b) 1.25  
    c) 2  
    d) 2.5
 
-21. **If a = \sqrt{3} + \sqrt{2} then value of a^3 + \frac{1}{a^3} = ?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
+32. **If a = \sqrt{3} + \sqrt{2} then value of a^3 + \frac{1}{a^3} = ?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
    a) 10\sqrt{3}  
    b) 12\sqrt{3}  
    c) 12\sqrt{3}  
    d) 18\sqrt{3}
 
-22. **Factorize a^3 - 70a - 6** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
+33. **Factorize a^3 - 70a - 6** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
    a) (a + 1) (a - 2) (a - 3)  
    b) (a - 1) (-2) (a - 3)
 
-23. **A leading library charges c cents for the first week that a book is loaned and f cents for each day over one week. What is the cost for taking out a book for days, where d is greater than 7?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
-   a) C+f(d-7)  
-   b) C+fd  
-   c) cd  
-   d) Cd+f
-
-24. **At any iteration of simplex method, if \Delta_j\ (Z_j - C_j) corresponding to any non-basic variable X_j is obtained as zero, the solution under the test is-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 106 (ET: N/A)]*  
-   (a) Degenerate solution  
-   (b) Unbounded solution  
-   (c) Alternative solution  
-   (d) Optimal solution
-
-25. **The product of two positive numbers is p. If each of the numbers is increased by 2, the new product is how much greater than twice the sum of the two original numbers?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*  
-   (a) p times  
-   (b) 2p times  
-   (c) (p+4) times  
-   (d) (2p+3) times
-
-26. **If a, b and c are 3 consecutive integers and a>b>c, which of the following has the maximum value?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*  
-   (a) c + \frac{b}{a}  
-   (b) a + \frac{b}{c}  
-   (c) b + \frac{c}{a}  
-   (d) c + \frac{a}{b}
-
-27. **One dozen eggs and ten pounds of apples are currently of the same price. If the price of a dozen eggs rises by 10% and that of apples rises by 2% how much more will it cost to buy a dozen of eggs and ten pounds of apples?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*  
-   (a) 2%  
-   (b) 10%  
-   (c) 6%  
-   (d) 12%
-
-28. **There are n students in a school. If r % among the students are 12 years or younger, which of the following expressions represents the number of students who are older than 12?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
-   (a) n(1-r)  
-   (b) 100(1-r)  
-   (c) n(1-r)/100  
-   (d) n(100-r)/100
-
-29. **If x^3 < x^2 < x then the value of x could be** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
-   (a) 0  
-   (b) 1  
-   (c) 1/3  
-   (d) \sqrt{3}
-
-30. **x+y=535, x+4y=4, what is the value of 4x² + 20xy + 16y²?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
+34. **x+y=535, x+4y=4, what is the value of 4x² + 20xy + 16y²?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
    a. 60  
    b. 40  
    c. 20  
    d. 80
 
-31. **If a² - b² = 20, a+b= 5, What is the value of a-b?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
+35. **If a² - b² = 20, a+b= 5, What is the value of a-b?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
    a. 3  
    b. 15  
    c. 5  
    d. 4
 
-32. **What is the value of a, if 3x² + ax + a + 3 is divisible by x+2?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
+36. **What is the value of a, if 3x² + ax + a + 3 is divisible by x+2?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
    a. 12  
    b. 13  
    c. 14  
    d. 15
 
-33. **A vegetable cart sells a potato for $0.24 and a tomato for $0.76. Fred bought 12 vegetables in total. He only bought potatoes and tomatoes. If Fred paid $ 6.52 total, how many potatoes did he buy?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
+37. **A vegetable cart sells a potato for $0.24 and a tomato for $0.76. Fred bought 12 vegetables in total. He only bought potatoes and tomatoes. If Fred paid $ 6.52 total, how many potatoes did he buy?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
    a. 2  
    b. 7  
    c. 5  
    d. 8
 
-34. **The factors of 4x⁴ + 1 is-** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
+38. **The factors of 4x⁴ + 1 is-** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
    a. (2x² + 2x + 1) (2x² + 3x - 1)  
    b. (2x² + 3x + 1)(2x² + 3x - 1)  
    c. (2x² + 3x + 1) (2x² - 3x + 1)  
    d. (2x² + 3x + 1) (2x² - 2x + 1)
 
-35. **If \log 2 = a and \log 5 = b, then \log 50 =?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
+39. **A leading library charges c cents for the first week that a book is loaned and f cents for each day over one week. What is the cost for taking out a book for days, where d is greater than 7?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
+   a) C+f(d-7)  
+   b) C+fd  
+   c) cd  
+   d) Cd+f
+
+40. **At any iteration of simplex method, if \Delta_j\ (Z_j - C_j) corresponding to any non-basic variable X_j is obtained as zero, the solution under the test is-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 106 (ET: N/A)]*  
+   (a) Degenerate solution  
+   (b) Unbounded solution  
+   (c) Alternative solution  
+   (d) Optimal solution
+
+41. **The product of two positive numbers is p. If each of the numbers is increased by 2, the new product is how much greater than twice the sum of the two original numbers?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*  
+   (a) p times  
+   (b) 2p times  
+   (c) (p+4) times  
+   (d) (2p+3) times
+
+42. **If a, b and c are 3 consecutive integers and a>b>c, which of the following has the maximum value?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*  
+   (a) c + \frac{b}{a}  
+   (b) a + \frac{b}{c}  
+   (c) b + \frac{c}{a}  
+   (d) c + \frac{a}{b}
+
+43. **One dozen eggs and ten pounds of apples are currently of the same price. If the price of a dozen eggs rises by 10% and that of apples rises by 2% how much more will it cost to buy a dozen of eggs and ten pounds of apples?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*  
+   (a) 2%  
+   (b) 10%  
+   (c) 6%  
+   (d) 12%
+
+44. **There are n students in a school. If r % among the students are 12 years or younger, which of the following expressions represents the number of students who are older than 12?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
+   (a) n(1-r)  
+   (b) 100(1-r)  
+   (c) n(1-r)/100  
+   (d) n(100-r)/100
+
+45. **If x^3 < x^2 < x then the value of x could be** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
+   (a) 0  
+   (b) 1  
+   (c) 1/3  
+   (d) \sqrt{3}
+
+46. **If \log 2 = a and \log 5 = b, then \log 50 =?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
    a) a + b  
    b) a + b^2  
    c) ab^2  
    d) a + 2b
 
-36. **If, xy = 5, xy = 6, then x+y=?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
+47. **If, xy = 5, xy = 6, then x+y=?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
    ক. 7  
    খ. \pm 7  
    গ. 1  
    ঘ. None
 
-37. **The solution of equations x-y=2 and x+y=4;** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
+48. **The solution of equations x-y=2 and x+y=4;** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
    ক. 3 and 1  
    খ. 4 and 3  
    গ. 5 and 1  
    ঘ. -1 and -3
 
-38. **0.1 \times 0.01 + 1 = ?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
+49. **0.1 \times 0.01 + 1 = ?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
    ক. 1.01  
    খ. 1.001  
    গ. 2.01  
    ঘ. 0.001
 
-39. **K iteration by Newton-Raphson of a following square root of a number increases accuracy in number of digits?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 234 (ET: N/A)]*  
+50. **K iteration by Newton-Raphson of a following square root of a number increases accuracy in number of digits?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 234 (ET: N/A)]*  
    A) k  
    B) 2k  
    C) 3k  
    D) 4k
 
-40. **If for a square matrix A, A^2 = A then such a matrix known as-** *[Combined 3 Bank Assistant Programmer 2018 compact it 229 (ET: N/A)]*  
+51. **If for a square matrix A, A^2 = A then such a matrix known as-** *[Combined 3 Bank Assistant Programmer 2018 compact it 229 (ET: N/A)]*  
    A) Idempotent matrix  
    B) Orthogonal Matrix  
    C) Null Matrix  
    D) Identity matrix
 
-41. **Domain of a function is-** *[Combined 3 Bank Assistant Programmer 2018 compact it 230 (ET: N/A)]*  
+52. **Domain of a function is-** *[Combined 3 Bank Assistant Programmer 2018 compact it 230 (ET: N/A)]*  
    A) the maximal set of numbers for which function is defined  
    B) the maximal set of numbers which a function can take value.  
    C) it is the set of natural numbers for which a function is defined  
@@ -315,72 +381,6 @@
    গ. ১৭
    ঘ. ২০
 
-42. **The number 3 divides ‘a’ with a result of ‘b’ and a remainder of 2. The number 3 divides ‘b’ with a result of 2 and a remainder of 1. What is the value of ‘a’? [ ৩ দিয়ে ‘a’-কে ভাগ করলে ভাগফল হয় ‘b’ এবং ভাগশেষ ২। ৩ দিয়ে ‘b’-কে ভাগ করলে ভাগফল ২ এবং ভাগশেষ ১। ‘a’ এর মান কত? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 345]]*  
-   (a) 13  
-   (b) 17  
-   (c) 23  
-   (d) 21
-
-43. **A group of ducks and goats is in a place. The total number of legs is 16 more than twice the total number of heads. How many goats are there?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
-   ক. 4  
-   খ. 8  
-   গ. 12  
-   ঘ. 16
-
-44. **The average of p, q, and r is 10. If p − q = 2 and pq = 48, what is r?** *[Assistant Maintenance Engineer 28-11-2026]*  
-   A) 14  
-   B) 16  
-   C) 11  
-   D) 18
-
-45. **If x − y = 5 and xy = 24, what is x + y?** *[Assistant Maintenance Engineer 28-11-2026]*  
-   A) 7  
-   B) ±11  
-   C) 12  
-   D) 18
-
-46. **If the roots of x² − px + q = 0 differ by 1, which relation is true?** *[Assistant Maintenance Engineer 28-11-2026]*  
-   A) p² = 4q + 1  
-   B) p² = 4q − 1  
-   C) q² = 4p + 1  
-   D) p² = 4q
-
-47. **If a+b+c=10 and ab+bc+ca=31, find a²+b²+c².** *[Assistant Maintenance Engineer 28-11-2026]*  
-   A) a²+b²+c² = 38  
-   B) a²+b²+c² = 31  
-   C) a+b+c = 31  
-   D) abc = 10
-
-48. **x² + x + 1 = 0 হলে, x²¹ + 1/x²¹ এর মান কত?** *[CAAB Assistant Programmer 03-12-26]*  
-   ক) ১  
-   খ) ২  
-   গ) ৪  
-   ঘ) ৮
-
-49. **a + b = √3 এবং b = a − 2√3 হলে, a/b এর মান কত?** *[CAAB Assistant Programmer 03-12-26]*  
-   ক) −৩  
-   খ) ৩  
-   গ) √3/2  
-   ঘ) −৩√3
-
-50. **16x² + px + 25 রাশিটি পূর্ণবর্গ হতে হলে p-এর ধনাত্মক মান কত?** *[CAAB Assistant Programmer 03-12-26]*  
-   ক) ২০  
-   খ) ১০  
-   গ) ৪০  
-   ঘ) ১৫
-
-51. **logₐ √2 = 1/6 হলে a-এর মান কত?** *[CAAB Assistant Programmer 03-12-26]*  
-   ক) 3√2  
-   খ) ১  
-   গ) ৮  
-   ঘ) 4√3
-
-52. **যদি x³ − 1 = 0 হয়, তবে x-এর মান কত?** *[CAAB Assistant Programmer 03-12-26]*  
-   ক) ১  
-   খ) ০  
-   গ) ২  
-   ঘ) ৪
-
 ### Off-topic / Misplaced (CS, OS & Security) (6)
 
 #### Previous Year Questions (6)
@@ -391,167 +391,221 @@
    (c) Hill climbing  
    (d) A\*
 
-2. **Which of the following sorting algorithms can be used to sort a random linked list with minimum time complexity? [ র‍্যান্ডম লিঙ্কড লিস্ট সর্ট করার জন্য সবচেয়ে কম টাইম কমপ্লেক্সিটির অ্যালগরিদম কোনটি? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 347]]*  
-   (a) Bubble Sort  
-   (b) Quick Sort  
-   (c) Heap Sort  
-   (d) Merge Sort
-
-3. **Which scheduling algorithm may cause starvation? [ কোন শিডিউলিং অ্যালগরিদমে স্টারভেশন (Starvation) হতে পারে? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 350]]*  
-   (a) FCFS  
-   (b) Round Robin  
-   (c) Priority Scheduling  
-   (d) FIFO
-
-4. **A counting semaphore was initialized to 10. Then 6 wait operations and 4 signal operations were completed on the semaphore. The resulting value of the semaphore is—[ Semaphore শুরুতে ১০ ছিল। ৬টি wait এবং ৪টি signal অপারেশন হলে শেষ মান কত? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 501]]*  
+2. **A counting semaphore was initialized to 10. Then 6 wait operations and 4 signal operations were completed on the semaphore. The resulting value of the semaphore is—[ Semaphore শুরুতে ১০ ছিল। ৬টি wait এবং ৪টি signal অপারেশন হলে শেষ মান কত? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 501]]*  
    (a) 0  
    (b) 10  
    (c) 8  
    (d) 12
 
-5. **Which of the items listed below is the least strong security protocol?[ নিচের তালিকায় থাকা সিকিউরিটি প্রোটোকলগুলোর মধ্যে কোনটি সবচেয়ে দুর্বল? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 503]]*  
+3. **Which of the items listed below is the least strong security protocol?[ নিচের তালিকায় থাকা সিকিউরিটি প্রোটোকলগুলোর মধ্যে কোনটি সবচেয়ে দুর্বল? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 503]]*  
    (a) SFTP  
    (b) SMTP  
    (c) SSL  
    (d) HTTP
 
-6. **Which of the following sorting algorithms can be used to sort a random linked list with minimum time complexity?[ একটি র‍্যান্ডম লিঙ্কড লিস্টকে সর্বনিম্ন টাইম কমপ্লেক্সিটিতে সর্ট (Sort) করার জন্য নিচের কোন অ্যালগরিদমটি ব্যবহার করা যায়? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 506]]*  
+4. **Which of the following sorting algorithms can be used to sort a random linked list with minimum time complexity?[ একটি র‍্যান্ডম লিঙ্কড লিস্টকে সর্বনিম্ন টাইম কমপ্লেক্সিটিতে সর্ট (Sort) করার জন্য নিচের কোন অ্যালগরিদমটি ব্যবহার করা যায়? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 506]]*  
    (a) Insertion sort  
    (b) Quick sort  
    (c) Heap sort  
    (d) Merge sort
 
+5. **Which of the following sorting algorithms can be used to sort a random linked list with minimum time complexity? [ র‍্যান্ডম লিঙ্কড লিস্ট সর্ট করার জন্য সবচেয়ে কম টাইম কমপ্লেক্সিটির অ্যালগরিদম কোনটি? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 347]]*  
+   (a) Bubble Sort  
+   (b) Quick Sort  
+   (c) Heap Sort  
+   (d) Merge Sort
+
+6. **Which scheduling algorithm may cause starvation? [ কোন শিডিউলিং অ্যালগরিদমে স্টারভেশন (Starvation) হতে পারে? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 350]]*  
+   (a) FCFS  
+   (b) Round Robin  
+   (c) Priority Scheduling  
+   (d) FIFO
+
 ## Geometry (32)
 
 ### Previous Year Questions (32)
 
-1. **একটি ষড়ভুজের বাহুগুলোকে একই দিকে বর্ধিত করলে উৎপন্ন বহিঃস্থ কোণসমূহের সমষ্টি কত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
-   ক. ১২০°  
-   খ. ১৮০°  
-   গ. ২৮০°  
-   ঘ. ৩৬০°
+1. **কোনো বৃত্তের ১২ মিটার দীর্ঘ একটি জ্যা কেন্দ্র থেকে ৮ মিটার দূরে অবস্থিত হলে বৃত্তটির ব্যাস কত?** *[CAAB Assistant Programmer 03-12-26]*  
+   ক) ১০  
+   খ) ১২  
+   গ) ১৮  
+   ঘ) ২০
 
-2. **একটি গাড়ির ঢাকা প্রতি মিনিটে ৯০ বার ঘুরলে ১ সেকেন্ডে কত ডিগ্রি ঘুরবে?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
-   ক. ১৮০°  
-   খ. ২৭০°  
-   গ. ৩৭০°  
-   ঘ. ৫৪০°
+2. **একটি বর্গের এক বাহুর দৈর্ঘ্য ৫ ইঞ্চি হলে বর্গটির পরিসীমা কত?** *[CAAB Assistant Programmer 03-12-26]*  
+   ক) ২০  
+   খ) ২৫  
+   গ) ২৪  
+   ঘ) ২৬
 
-3. **সাড়ে ছয়টার সময় ঘণ্টা ও মিনিটের কাঁটার মধ্যে ক্ষুদ্রতম কোণের পরিমাণ কত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
-   ক. ৭.৫°  
-   খ. ১৫°  
-   গ. ২২.৫°  
-   ঘ. ৩০°
+3. **সমকোণী ত্রিভুজের একটি কোণ ৩০° হলে সমকোণ ব্যতীত অপর কোণটি কত?** *[CAAB Assistant Programmer 03-12-26]*  
+   ক) ১২০°  
+   খ) ৬০°  
+   গ) ৯০°  
+   ঘ) ৪৫°
 
-4. **Two small circular parks of diameter 16 meter and 12 meter are to be replaced by a bigger circular park. What would be the radius of this new park, if the new park has to occupy the same space as the two small parks?** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)]*  
+4. **Each interior angle of a regular polygon is 135°. How many diagonals does it have?** *[Assistant Maintenance Engineer 28-11-2026]*  
+   A) 44  
+   B) 54  
+   C) 20  
+   D) 66
+
+5. **The inradius of an equilateral triangle is 2√3 cm. Find its area.** *[Assistant Maintenance Engineer 28-11-2026]*  
+   A) 12√3 cm²  
+   B) 24√3 cm²  
+   C) 36√3 cm²  
+   D) 48√3 cm²
+
+6. **Two small circular parks of diameter 16 meter and 12 meter are to be replaced by a bigger circular park. What would be the radius of this new park, if the new park has to occupy the same space as the two small parks?** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)]*  
    (a) 20 meter  
    (b) 15 meter  
    (c) 10 meter  
    (d) 100 meter
 
-5. **The area of a rectangle R with width 4 feet is equal to the area of a square S, which has a perimeter of 24 feet. The perimeter of the rectangle R is-** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)]*  
+7. **The area of a rectangle R with width 4 feet is equal to the area of a square S, which has a perimeter of 24 feet. The perimeter of the rectangle R is-** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)]*  
    (a) 9 ft  
    (b) 16 ft  
    (c) 24 ft  
    (d) 26 ft
 
-6. **The area of a square is three-fifths the area of a rectangle. The length of the rectangle is 25 cm and its breadth is 10 cm less than its length. What is the perimeter of the square?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)]*  
+8. **Two small circular parks of diameter 16 meter and 12 meter are to be replaced by a bigger circular park. What would be the radius of this new park, if the new park has to occupy the same space as the two small parks? [ দুইটি ছোট বৃত্তাকার পার্কের ব্যাসার্ধ 16m এবং 12m। এই দুটি পার্ক মিলিয়ে নতুন বড় পার্ক বানালে নতুন পার্কের ব্যাসার্ধ কত হবে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 497]]*  
+   (a) 10 meter  
+   (b) 14 meter  
+   (c) 20 meter  
+   (d) 100 meter
+
+9. **The area of a rectangle R with width 4 feet is equal to the area of a square S, which has a perimeter of 24 feet. The perimeter of the rectangle R is— [ একটি আয়তক্ষেত্র R যার প্রস্থ 4 ft, এটি একটি বর্গক্ষেত্র S এর সমান এলাকা যার পরিধি 24 ft। আয়তক্ষেত্র R এর পরিধি কত? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 497]]*  
+   (a) 9 ft  
+   (b) 16 ft  
+   (c) 24 ft  
+   (d) 26 ft
+
+10. **সমকোণী ত্রিভুজের অতিভুজ 10 অপর বাহুদ্বয়ের একটি 6 হলে, অপরটি কত?** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 448]]*  
+   ক) ৭  
+   খ) ৮  
+   গ) ৯  
+   ঘ) ১০
+
+11. **একটি ষড়ভুজের বাহুগুলোকে একই দিকে বর্ধিত করলে উৎপন্ন বহিঃস্থ কোণসমূহের সমষ্টি কত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
+   ক. ১২০°  
+   খ. ১৮০°  
+   গ. ২৮০°  
+   ঘ. ৩৬০°
+
+12. **একটি গাড়ির ঢাকা প্রতি মিনিটে ৯০ বার ঘুরলে ১ সেকেন্ডে কত ডিগ্রি ঘুরবে?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
+   ক. ১৮০°  
+   খ. ২৭০°  
+   গ. ৩৭০°  
+   ঘ. ৫৪০°
+
+13. **সাড়ে ছয়টার সময় ঘণ্টা ও মিনিটের কাঁটার মধ্যে ক্ষুদ্রতম কোণের পরিমাণ কত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
+   ক. ৭.৫°  
+   খ. ১৫°  
+   গ. ২২.৫°  
+   ঘ. ৩০°
+
+14. **The area of a square is three-fifths the area of a rectangle. The length of the rectangle is 25 cm and its breadth is 10 cm. What is the perimeter of the square? [ একটি বর্গক্ষেত্রের ক্ষেত্রফল একটি আয়তক্ষেত্রের ক্ষেত্রফলের তিন-পঞ্চমাংশ। আয়তক্ষেত্রটির দৈর্ঘ্য ২৫ সেমি এবং প্রস্থ ১০ সেমি হলে বর্গক্ষেত্রটির পরিসীমা কত? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 345]]*  
+   (a) 60 cm  
+   (b) 44 cm  
+   (c) 80 cm  
+   (d) Cannot be determined
+
+15. **The area of a square is three-fifths the area of a rectangle. The length of the rectangle is 25 cm and its breadth is 10 cm less than its length. What is the perimeter of the square?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)]*  
    (a) 60cm  
    (b) 44cm  
    (c) 80cm  
    (d) cannot be determined
 
-7. **If the radius is increased by 100% then by how much will the area of circle be increased?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 27 (ET: BIBM)]*  
+16. **If the radius is increased by 100% then by how much will the area of circle be increased?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 27 (ET: BIBM)]*  
    (a) 100  
    (b) 200  
    (c) 300  
    (d) 400
 
-8. **With reference to a 2 dimensional coordinate system, the vertices of a uniform and thin triangular pate are given by (0,0), (1,4) and (-7, 8) points. The centroid of the plate is-** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
-   **Ans:** (-2, 4)
-
-9. **ত্রিভুজের তিন বাহুর দৈর্ঘ্য যথাক্রমে a,b এবং c** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
+17. **ত্রিভুজের তিন বাহুর দৈর্ঘ্য যথাক্রমে a,b এবং c** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
    (ক) a+b > c  
    (খ) a+b = c  
    (গ) a+b < c  
    (ঘ) a+b \approx c  
    **উত্তর: ক**
 
-10. **একটি কোণের পরিমাপ ১৮১° হলে তাকে কি কোণ বলে?** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
+18. **একটি কোণের পরিমাপ ১৮১° হলে তাকে কি কোণ বলে?** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
    (ক) স্থূল কোণ  
    (খ) সমকোণ  
    (গ) সূক্ষ্ম কোণ  
    (ঘ) প্রবৃদ্ধ কোণ  
    **উত্তর: ঘ**
 
-11. **কোনটি ত্রিমাত্রিক বস্তু?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
+19. **কোনটি ত্রিমাত্রিক বস্তু?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
    (ক) তল  
    (খ) ঘনক  
    (গ) রেখা  
    (ঘ) বিন্দু  
    **উত্তর: খ**
 
-12. **বৃত্তস্থ সামান্তরিক কোনটি?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
+20. **বৃত্তস্থ সামান্তরিক কোনটি?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
    (ক) রম্বস  
    (খ) আয়ত  
    (গ) বর্গ  
    (ঘ) ট্রাপিজিয়াম  
    **উত্তর: খ**
 
-13. **ঘড়িতে এখন ৪ টা বাজে, ঘণ্টার কাটা ও মিনিটের কাটার মধ্যকার কোণ কত? ১২০ ডিগ্রি** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*
+21. **With reference to a 2 dimensional coordinate system, the vertices of a uniform and thin triangular pate are given by (0,0), (1,4) and (-7, 8) points. The centroid of the plate is-** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
+   **Ans:** (-2, 4)
 
-14. **ঘড়িতে এখন ৪ টা বাজে, ঘণ্টার কাঁটা ও মিনিটের কাঁটার মধ্যকার কোণ কত?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
+22. **ঘড়িতে এখন ৪ টা বাজে, ঘণ্টার কাটা ও মিনিটের কাটার মধ্যকার কোণ কত? ১২০ ডিগ্রি** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*
+
+23. **ঘড়িতে এখন ৪ টা বাজে, ঘণ্টার কাঁটা ও মিনিটের কাঁটার মধ্যকার কোণ কত?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
    **Ans:** ১২০ ডিগ্রি
 
-15. **Find the area of a circle whose circumference is 22\text{ cm}?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
+24. **Find the area of a circle whose circumference is 22\text{ cm}?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
    (ক) 35.2\text{ cm}^2  
    (খ) 38.5\text{ cm}^2  
    (গ) 41.7\text{ cm}^2  
    (ঘ) 47.6\text{ cm}^2
 
-16. **A pole 6\text{m} high casts a shadow 2\sqrt{3}\text{ m} long on the ground, they find the angle of elevation of sun.** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
+25. **A pole 6\text{m} high casts a shadow 2\sqrt{3}\text{ m} long on the ground, they find the angle of elevation of sun.** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
    (ক) 30^\circ  
    (খ) 60^\circ  
    (গ) 45^\circ  
    (ঘ) 90^\circ
 
-17. **The triangular base of a prism is a right triangle of sides a and b =2a. The height h of the prism is equal to 10mm and its volume is equal to 40 mm³. What will be the lengths of the sides a and b of the triangle?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
-   a) 2mm and 3mm  
-   b) 1 mm and 4 mm  
-   c) 2 mm and 2 mm  
-   d) 2 mm and 4 mm
-
-18. **The hypotenuse of a right triangle is 2 centimeters more than the longer side of the triangle. The shorter side of the triangle is 7 centimeters less than the longer side. Find the length of the hypotenuse.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
-   (a) 13  
-   (b) 15  
-   (c) 17  
-   (d) 19
-
-19. **You are looking at a billboard 40m away with an angle of elevation of 30⁰. At what height is the billboard?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
+26. **You are looking at a billboard 40m away with an angle of elevation of 30⁰. At what height is the billboard?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
    a. 20  
    b. 30  
    c. 40  
    d. 80
 
-20. **A ladder against a wall that tis perpendicular to the ground. If the bottom of the ladder is 4m away from the bottom of the wall, while the tip of the ladders is at a height of 3m, what is the length of the ladder?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
+27. **A ladder against a wall that tis perpendicular to the ground. If the bottom of the ladder is 4m away from the bottom of the wall, while the tip of the ladders is at a height of 3m, what is the length of the ladder?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
    a. 7 m  
    b. 35 m  
    c. 5 m  
    d. 25 m
 
-21. **When base is 12 inch and height is 8inch of a triangle, its area?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
+28. **The triangular base of a prism is a right triangle of sides a and b =2a. The height h of the prism is equal to 10mm and its volume is equal to 40 mm³. What will be the lengths of the sides a and b of the triangle?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
+   a) 2mm and 3mm  
+   b) 1 mm and 4 mm  
+   c) 2 mm and 2 mm  
+   d) 2 mm and 4 mm
+
+29. **The hypotenuse of a right triangle is 2 centimeters more than the longer side of the triangle. The shorter side of the triangle is 7 centimeters less than the longer side. Find the length of the hypotenuse.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
+   (a) 13  
+   (b) 15  
+   (c) 17  
+   (d) 19
+
+30. **When base is 12 inch and height is 8inch of a triangle, its area?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
    ক. 96 sq-in  
    খ. 48 sq-in  
    গ. 48 in  
    ঘ. 46 in
 
-22. **What is the perimeter of a square, if its area is 400sq-m?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
+31. **What is the perimeter of a square, if its area is 400sq-m?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
    ক. 40m  
    খ. 80m  
    গ. 20m  
    ঘ. 20sq-m
 
-23. **What is the distance between the line 8x+6y=17 and 8x+6y-37=0?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
+32. **What is the distance between the line 8x+6y=17 and 8x+6y-37=0?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
    A. -2  
    B. 1  
    C. 2  
@@ -563,182 +617,164 @@
    গ ৬.৪৫
    ঘ ৫.৪৫
 
-24. **The area of a square is three-fifths the area of a rectangle. The length of the rectangle is 25 cm and its breadth is 10 cm. What is the perimeter of the square? [ একটি বর্গক্ষেত্রের ক্ষেত্রফল একটি আয়তক্ষেত্রের ক্ষেত্রফলের তিন-পঞ্চমাংশ। আয়তক্ষেত্রটির দৈর্ঘ্য ২৫ সেমি এবং প্রস্থ ১০ সেমি হলে বর্গক্ষেত্রটির পরিসীমা কত? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 345]]*  
-   (a) 60 cm  
-   (b) 44 cm  
-   (c) 80 cm  
-   (d) Cannot be determined
-
-25. **সমকোণী ত্রিভুজের অতিভুজ 10 অপর বাহুদ্বয়ের একটি 6 হলে, অপরটি কত?** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 448]]*  
-   ক) ৭  
-   খ) ৮  
-   গ) ৯  
-   ঘ) ১০
-
-26. **Two small circular parks of diameter 16 meter and 12 meter are to be replaced by a bigger circular park. What would be the radius of this new park, if the new park has to occupy the same space as the two small parks? [ দুইটি ছোট বৃত্তাকার পার্কের ব্যাসার্ধ 16m এবং 12m। এই দুটি পার্ক মিলিয়ে নতুন বড় পার্ক বানালে নতুন পার্কের ব্যাসার্ধ কত হবে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 497]]*  
-   (a) 10 meter  
-   (b) 14 meter  
-   (c) 20 meter  
-   (d) 100 meter
-
-27. **The area of a rectangle R with width 4 feet is equal to the area of a square S, which has a perimeter of 24 feet. The perimeter of the rectangle R is— [ একটি আয়তক্ষেত্র R যার প্রস্থ 4 ft, এটি একটি বর্গক্ষেত্র S এর সমান এলাকা যার পরিধি 24 ft। আয়তক্ষেত্র R এর পরিধি কত? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 497]]*  
-   (a) 9 ft  
-   (b) 16 ft  
-   (c) 24 ft  
-   (d) 26 ft
-
-28. **Each interior angle of a regular polygon is 135°. How many diagonals does it have?** *[Assistant Maintenance Engineer 28-11-2026]*  
-   A) 44  
-   B) 54  
-   C) 20  
-   D) 66
-
-29. **The inradius of an equilateral triangle is 2√3 cm. Find its area.** *[Assistant Maintenance Engineer 28-11-2026]*  
-   A) 12√3 cm²  
-   B) 24√3 cm²  
-   C) 36√3 cm²  
-   D) 48√3 cm²
-
-30. **কোনো বৃত্তের ১২ মিটার দীর্ঘ একটি জ্যা কেন্দ্র থেকে ৮ মিটার দূরে অবস্থিত হলে বৃত্তটির ব্যাস কত?** *[CAAB Assistant Programmer 03-12-26]*  
-   ক) ১০  
-   খ) ১২  
-   গ) ১৮  
-   ঘ) ২০
-
-31. **একটি বর্গের এক বাহুর দৈর্ঘ্য ৫ ইঞ্চি হলে বর্গটির পরিসীমা কত?** *[CAAB Assistant Programmer 03-12-26]*  
-   ক) ২০  
-   খ) ২৫  
-   গ) ২৪  
-   ঘ) ২৬
-
-32. **সমকোণী ত্রিভুজের একটি কোণ ৩০° হলে সমকোণ ব্যতীত অপর কোণটি কত?** *[CAAB Assistant Programmer 03-12-26]*  
-   ক) ১২০°  
-   খ) ৬০°  
-   গ) ৯০°  
-   ঘ) ৪৫°
-
 ## Percentage, Profit & Loss (30)
 
 ### Percentage, Profit, Loss & Interest (27)
 
 #### Previous Year Questions (27)
 
-1. **৮০ লক্ষ জনসংখ্যার একটি দেশে প্রতি হাজারে ৩০ জন মানুষ জন্মগ্রহণ করে। ৩ বছর পর দেশটির মোট জনসংখ্যা কত হবে?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*
+1. **কোন সংখ্যার ৬% বেড়ে ৩৭১ হয়?** *[CAAB Assistant Programmer 03-12-26]*  
+   ক) ২৮০  
+   খ) ৩১৯  
+   গ) ৩৫০  
+   ঘ) ৩৬১
 
-2. **Mr. X uses 30% of his salary for one expense, 20% for another, and 10% for another. His remaining amount is 12,000 Taka. What is his total salary?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)]*  
+2. **২০ টাকায় ১ ডজন কলা কিনে প্রতিটি ২ টাকা দরে বিক্রি করলে শতকরা কত লাভ হবে?** *[CAAB Assistant Programmer 03-12-26]*  
+   ক) ২০%  
+   খ) ১২.৫%  
+   গ) ১৫%  
+   ঘ) ১০%
+
+3. **A population of 20,000 grows by 10% in year 1, decreases by 10% in year 2, and grows by 10% in year 3. What is the final population?** *[Assistant Maintenance Engineer 28-11-2026]*  
+   A) 21,780  
+   B) 22,000  
+   C) 21,800  
+   D) 22,220
+
+4. **Two items are each sold for Tk 990. One is sold at a 10% gain and the other at a 10% loss. What is the overall result?** *[Assistant Maintenance Engineer 28-11-2026]*  
+   A) No gain or loss  
+   B) Gain of Tk 20  
+   C) Loss of Tk 20  
+   D) Loss of Tk 10
+
+5. **A sum at compound interest doubles in 5 years. In how many years will it become 8 times?** *[Assistant Maintenance Engineer 28-11-2026]*  
+   A) 10 years  
+   B) 20 years  
+   C) 15 years  
+   D) 40 years
+
+6. **৮০ লক্ষ জনসংখ্যার একটি দেশে প্রতি হাজারে ৩০ জন মানুষ জন্মগ্রহণ করে। ৩ বছর পর দেশটির মোট জনসংখ্যা কত হবে?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*
+
+7. **Mr. X uses 30% of his salary for one expense, 20% for another, and 10% for another. His remaining amount is 12,000 Taka. What is his total salary?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)]*  
    (a) 25,000TK  
    (b) 30,000TK  
    (c) 35,000TK  
    (d) 3,000TK
 
-3. **কোন সংখ্যার ৩৭% থেকে ৩৭ বিয়োগ করলে বিয়োগফল ৩৭ হয়?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
-   ক. ৭৪  
-   খ. ১১১  
-   গ. ১৪৮  
-   ঘ. ২০০
-
-4. **A man borrowed some money for 120 days. He asked the banker for the money and the banker charged Tk.360 interest @6% per annum. What was the amount heborrowed?** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)]*  
+8. **A man borrowed some money for 120 days. He asked the banker for the money and the banker charged Tk.360 interest @6% per annum. What was the amount heborrowed?** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)]*  
    (a) Tk. 18,000  
    (b) Tk.16,000  
    (c) Tk.15,000  
    (d) None of these
 
-5. **A man bought some eggs of which 10% are rotten. He gives 80% of the remainder to his neighbors. Now he is left with 36 eggs. How many eggs he bought?** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)]*  
+9. **A man bought some eggs of which 10% are rotten. He gives 80% of the remainder to his neighbors. Now he is left with 36 eggs. How many eggs he bought?** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)]*  
    (a) 40  
    (b) 100  
    (c) 201  
    (d) 72
 
-6. **৪ টাকায় ৫ টি করে কিনে ৫ টাকায় ৪ টি করে বিক্রি করলে শতকরা কত লাভ হবে?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
+10. **১২% এর মুনাফা ২০০ টাকার মুনাফা ৯৬ টাকা হয় কত বছরে?** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 448]]*  
+   ক) ৪  
+   খ) ৫  
+   গ) ৬  
+   ঘ) ৭
+
+11. **কোন সংখ্যার ৩৭% থেকে ৩৭ বিয়োগ করলে বিয়োগফল ৩৭ হয়?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
+   ক. ৭৪  
+   খ. ১১১  
+   গ. ১৪৮  
+   ঘ. ২০০
+
+12. **৪ টাকায় ৫ টি করে কিনে ৫ টাকায় ৪ টি করে বিক্রি করলে শতকরা কত লাভ হবে?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
    **Ans:** ৫৬.২৫%
 
-7. **যদি তেলের মূল্য ২৫% বৃদ্ধি পায় তবে তেলের ব্যবহার শতকরা কত কমালে তেল বাবদ খরচ বৃদ্ধি পাবে না?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
+13. **যদি তেলের মূল্য ২৫% বৃদ্ধি পায় তবে তেলের ব্যবহার শতকরা কত কমালে তেল বাবদ খরচ বৃদ্ধি পাবে না?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
    **Ans:** ২০%
 
-8. **A tank is 40% full. If 16 liters of water is added to the tank, it becomes 4/5 full. The capacity of the tank is:** *[Petrobangla; Assistant Engineer 16/12/2022 compact it 72 (ET: N/A)]*  
+14. **A tank is 40% full. If 16 liters of water is added to the tank, it becomes 4/5 full. The capacity of the tank is:** *[Petrobangla; Assistant Engineer 16/12/2022 compact it 72 (ET: N/A)]*  
    (a) 32 liters  
    (b) 35liters  
    (c) 40 liters  
    (d) 42 liters  
    **Ans: c**
 
-9. **In a class of 24 students, one half of the student take higher math & one third take physics and one fourth take both. How many take neither?** *[Petrobangla; Assistant Engineer 16/12/2022 compact it 72 (ET: N/A)]*  
+15. **In a class of 24 students, one half of the student take higher math & one third take physics and one fourth take both. How many take neither?** *[Petrobangla; Assistant Engineer 16/12/2022 compact it 72 (ET: N/A)]*  
    (a) 14  
    (b) 15  
    (c) 10  
    (d) 8  
    **Ans: c**
 
-10. **কোন আসল ৫ বছরে সরল সুদে বৃদ্ধি পেয়ে ১০,০০০ টাকা এবং ১০ বছরে বৃদ্ধি পেয়ে ১২,০০০ টাকা হবে?** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 74 (ET: N/A)]*  
+16. **কোন আসল ৫ বছরে সরল সুদে বৃদ্ধি পেয়ে ১০,০০০ টাকা এবং ১০ বছরে বৃদ্ধি পেয়ে ১২,০০০ টাকা হবে?** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 74 (ET: N/A)]*  
    ক) ৫০০০ টাকা  
    খ) ৬,৫০০ টাকা  
    গ) ৮০০০ টাকা  
    ঘ) ৯,৫০০ টাকা  
    **Ans: গ**
 
-11. **একটি পরীক্ষায় ৫২% শিক্ষার্থী বাংলায় এবং ৪২% শিক্ষার্থী ইংরেজীতে অকৃতকার্য হয়। উভয় বিষয়ে অকৃতকার্য শিক্ষার্থী ১৭% হলে উভয় বিষয়ে কৃতকার্য শিক্ষার্থী?** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 74 (ET: N/A)]*  
+17. **একটি পরীক্ষায় ৫২% শিক্ষার্থী বাংলায় এবং ৪২% শিক্ষার্থী ইংরেজীতে অকৃতকার্য হয়। উভয় বিষয়ে অকৃতকার্য শিক্ষার্থী ১৭% হলে উভয় বিষয়ে কৃতকার্য শিক্ষার্থী?** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 74 (ET: N/A)]*  
    ক) ২৩%  
    খ) ২৭%  
    গ) ২৮%  
    ঘ) ৩৩%  
    **Ans: ক**
 
-12. **১০০ টাকায় ১২টি কলা ক্রয় করে, ১২০ টাকায় ১০টি কলা বিক্রয় করলে শতকরা লাভ হবে?** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 74 (ET: N/A)]*  
+18. **১০০ টাকায় ১২টি কলা ক্রয় করে, ১২০ টাকায় ১০টি কলা বিক্রয় করলে শতকরা লাভ হবে?** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 74 (ET: N/A)]*  
    ক) ২২%  
    খ) ৩০%  
    গ) ৩৩%  
    ঘ) ৪৪%  
    **Ans: ঘ**
 
-13. **Alom sold a radio at the cost of 1950 taka at a loss of 25%. At what cost will he have to sell it to get a profit of 30%?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
+19. **Alom sold a radio at the cost of 1950 taka at a loss of 25%. At what cost will he have to sell it to get a profit of 30%?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
    a) 4000  
    b) 3380  
    c) 3580  
    d) 3400
 
-14. **The loss is 30% when 10 lemons are sold per taka. How many lemons are to be sold per taka to make a profit of 40%?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
+20. **The loss is 30% when 10 lemons are sold per taka. How many lemons are to be sold per taka to make a profit of 40%?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
    a) 2  
    b) 6  
    c) 5  
    d) 10
 
-15. **A lamp is manufactured to sell for $35.00, which yields a profit of 25% of cost. If the profit is to be reduced to 15% of cost, what will be the new retail price of the lamp?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
-   a) $21.00  
-   b) $28.00  
-   c) $31.50  
-   d) $32.20
-
-16. **A manufacturer sells three products i.e. A, B and C Product A costs 200 and sells for 250. Product B costs 150 and sells for 180, product C costs 1000 and sells for 110. On which product, he has maximum percentage of profit?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
-   a) B only  
-   b) A and B both  
-   c) A only  
-   d) C only
-
-17. **A wholesaler sells goods to a retailer at a profit of 20%. The retailer sells to the customer, who pays 80% more than the cost of the wholesaler. What is the retailer's profit?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
-   (a) 40%  
-   (b) 50%  
-   (c) 60%  
-   (d) 70%
-
-18. **Ahmed sold a t-shirt for TK. 810, and gain 8%. How much did he purchase it for?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
+21. **Ahmed sold a t-shirt for TK. 810, and gain 8%. How much did he purchase it for?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
    a. Tk. 750  
    b. Tk. 875  
    c. Tk. 745  
    d. Tk. 756
 
-19. **A restaurant makes 20% profit after selling a set menu at a discount of 20%. What is the percentage increase of marked price?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
+22. **A restaurant makes 20% profit after selling a set menu at a discount of 20%. What is the percentage increase of marked price?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
    a. 30%  
    b. 20%  
    c. 40%  
    d. 50%
 
-20. **If a pen is sold at taka 55 it makes a profit of 10%. What is its purchase cost?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
+23. **A lamp is manufactured to sell for $35.00, which yields a profit of 25% of cost. If the profit is to be reduced to 15% of cost, what will be the new retail price of the lamp?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
+   a) $21.00  
+   b) $28.00  
+   c) $31.50  
+   d) $32.20
+
+24. **A manufacturer sells three products i.e. A, B and C Product A costs 200 and sells for 250. Product B costs 150 and sells for 180, product C costs 1000 and sells for 110. On which product, he has maximum percentage of profit?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
+   a) B only  
+   b) A and B both  
+   c) A only  
+   d) C only
+
+25. **A wholesaler sells goods to a retailer at a profit of 20%. The retailer sells to the customer, who pays 80% more than the cost of the wholesaler. What is the retailer's profit?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
+   (a) 40%  
+   (b) 50%  
+   (c) 60%  
+   (d) 70%
+
+26. **If a pen is sold at taka 55 it makes a profit of 10%. What is its purchase cost?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
    ক. 50  
    খ. 110  
    গ. 45  
    ঘ. 60
 
-21. **What is 3% of 0.07?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
+27. **What is 3% of 0.07?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
    ক. 21  
    খ. 0.21  
    গ. 0.021  
@@ -750,159 +786,123 @@
    গ. ২৪০০ টাকা
    ঘ. ২৩০০ টাকা
 
-22. **১২% এর মুনাফা ২০০ টাকার মুনাফা ৯৬ টাকা হয় কত বছরে?** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 448]]*  
-   ক) ৪  
-   খ) ৫  
-   গ) ৬  
-   ঘ) ৭
-
-23. **A population of 20,000 grows by 10% in year 1, decreases by 10% in year 2, and grows by 10% in year 3. What is the final population?** *[Assistant Maintenance Engineer 28-11-2026]*  
-   A) 21,780  
-   B) 22,000  
-   C) 21,800  
-   D) 22,220
-
-24. **Two items are each sold for Tk 990. One is sold at a 10% gain and the other at a 10% loss. What is the overall result?** *[Assistant Maintenance Engineer 28-11-2026]*  
-   A) No gain or loss  
-   B) Gain of Tk 20  
-   C) Loss of Tk 20  
-   D) Loss of Tk 10
-
-25. **A sum at compound interest doubles in 5 years. In how many years will it become 8 times?** *[Assistant Maintenance Engineer 28-11-2026]*  
-   A) 10 years  
-   B) 20 years  
-   C) 15 years  
-   D) 40 years
-
-26. **কোন সংখ্যার ৬% বেড়ে ৩৭১ হয়?** *[CAAB Assistant Programmer 03-12-26]*  
-   ক) ২৮০  
-   খ) ৩১৯  
-   গ) ৩৫০  
-   ঘ) ৩৬১
-
-27. **২০ টাকায় ১ ডজন কলা কিনে প্রতিটি ২ টাকা দরে বিক্রি করলে শতকরা কত লাভ হবে?** *[CAAB Assistant Programmer 03-12-26]*  
-   ক) ২০%  
-   খ) ১২.৫%  
-   গ) ১৫%  
-   ঘ) ১০%
-
 ### Off-topic / Misplaced (GK, Web & Security) (3)
 
 #### Previous Year Questions (3)
 
-1. **কোন বোমায় মানুষ মরে, কিন্তু কোন স্থাপনার ক্ষতি হয় না?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 404]]*  
+1. **একটি অফিসের কর্মচারীর ১০০০ টাকার কম সেলারে বের করার এবং ১০% কমিশন যুক্ত করার এক্সেল syntax লিখুন। HTML এর কোন tag ব্যবহার করে স্ক্রলিং text করা হয়।** *[Petro bangla (Bangladesh Oil, Gas & Mineral Corporation) Post: Sub Assistant Enginner; Date: 07 June, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 475]]*
+
+2. **SQL ইনজেকশন Attack কি এবং এটি কিভাবে ক্ষতি করে?** *[Petro bangla (Bangladesh Oil, Gas & Mineral Corporation) Post: Sub Assistant Enginner; Date: 07 June, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 476]]*
+
+3. **কোন বোমায় মানুষ মরে, কিন্তু কোন স্থাপনার ক্ষতি হয় না?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 404]]*  
    ক. নাপাম  
    খ. নিউট্রন  
    গ. হাইড্রোজেন  
    ঘ. এটম
 
-2. **একটি অফিসের কর্মচারীর ১০০০ টাকার কম সেলারে বের করার এবং ১০% কমিশন যুক্ত করার এক্সেল syntax লিখুন। HTML এর কোন tag ব্যবহার করে স্ক্রলিং text করা হয়।** *[Petro bangla (Bangladesh Oil, Gas & Mineral Corporation) Post: Sub Assistant Enginner; Date: 07 June, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 475]]*
-
-3. **SQL ইনজেকশন Attack কি এবং এটি কিভাবে ক্ষতি করে?** *[Petro bangla (Bangladesh Oil, Gas & Mineral Corporation) Post: Sub Assistant Enginner; Date: 07 June, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 476]]*
-
 ## Arithmetic & Number Series (17)
 
 ### Previous Year Questions (17)
 
-1. **তিন ক্রমের ম্যাজিক বর্গে ম্যাজিক সংখ্যা কোনটি?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
+1. **K সংখ্যক ক্রমিক পূর্ণসংখ্যার যোগফল ৪১। সবচেয়ে ছোট সংখ্যাটি −৪০ হলে K-এর মান কত?** *[CAAB Assistant Programmer 03-12-26]*  
+   ক) ৪০  
+   খ) ৪১  
+   গ) ৮১  
+   ঘ) ৮২
+
+2. **তিন ক্রমের ম্যাজিক বর্গে ম্যাজিক সংখ্যা কোনটি?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
    a) ১২  
    b) ১৫  
    c) ১৬  
    d) ৩৪
 
-2. **প্রথম n সংখ্যক বিজোড় স্বাভাবিক সংখ্যার সমষ্টি কত?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
+3. **প্রথম n সংখ্যক বিজোড় স্বাভাবিক সংখ্যার সমষ্টি কত?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
    a) 2n  
    b) n^2  
    c) n^3  
    d) \frac{n^2}{2}
 
-3. **১ থেকে ৩০ পর্যন্ত সংখ্যাসমূহের যোগফল কত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
-   ক. ৩৫৫  
-   খ. ৪৬৫  
-   গ. ৫২৫  
-   ঘ. ৬৭৫
-
-4. **1^2 + 2^2 + 3^2 + ................ + 7^2 ধারাটির সমষ্টি কত?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 9 (ET: BIBM)]*  
-   a) \frac{n(n+1)}{2}  
-   b) \left\{\frac{n(n+1)}{2}\right\}  
-   c) \frac{n(n+1)(n+2)}{6}  
-   d) \frac{n(n+1)(2n+1)}{6}
-
-5. **On a2 km road, a total of 201 trees are planted on the side of the road at equal distances. How many such trees will be planted on a 50 km road such that the distance between two consecutive trees is the same as that of the consecutive trees on the 2 km road?** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)]*  
+4. **On a2 km road, a total of 201 trees are planted on the side of the road at equal distances. How many such trees will be planted on a 50 km road such that the distance between two consecutive trees is the same as that of the consecutive trees on the 2 km road?** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)]*  
    (a) 501  
    (b) 1000  
    (c) 5000  
    (d) 5001
 
-6. **The number 3 divides 'a' with a result of 'b' and a reminder of 2. The number 3 divides 'b' with a result of 2 and 'a' reminder of 1. What is the value of 'a'?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)]*  
+5. **1^2 + 2^2 + 3^2 + ................ + 7^2 ধারাটির সমষ্টি কত?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 9 (ET: BIBM)]*  
+   a) \frac{n(n+1)}{2}  
+   b) \left\{\frac{n(n+1)}{2}\right\}  
+   c) \frac{n(n+1)(n+2)}{6}  
+   d) \frac{n(n+1)(2n+1)}{6}
+
+6. **১ থেকে ৩০ পর্যন্ত সংখ্যাসমূহের যোগফল কত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
+   ক. ৩৫৫  
+   খ. ৪৬৫  
+   গ. ৫২৫  
+   ঘ. ৬৭৫
+
+7. **The number 3 divides 'a' with a result of 'b' and a reminder of 2. The number 3 divides 'b' with a result of 2 and 'a' reminder of 1. What is the value of 'a'?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)]*  
    (a) 13  
    (b) 17  
    (c) 23  
    (d) 21
 
-7. **A prime number is a number that is divisible only by itself and 1. Which of the following is not a prime number?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)], [Combined 4 Bank Assistant Programmer (AP) 2020 compact it 153 (ET: DU)]*  
+8. **A prime number is a number that is divisible only by itself and 1. Which of the following is not a prime number?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)], [Combined 4 Bank Assistant Programmer (AP) 2020 compact it 153 (ET: DU)]*  
    (a) 2  
    (b) 7  
    (c) 99  
    (d) 181
 
-8. **৬০ থেকে ৮০ এর মধ্যে বৃহত্তর ও ক্ষুদ্রতম মৌলিক সংখ্যার অন্তর কত?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
+9. **৬০ থেকে ৮০ এর মধ্যে বৃহত্তর ও ক্ষুদ্রতম মৌলিক সংখ্যার অন্তর কত?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
    **Ans:** ১৮
 
-9. **1\text{ cm}^3 কত \text{m}^3 এর সমান?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
+10. **1\text{ cm}^3 কত \text{m}^3 এর সমান?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
    (ক) 10^{-6}\text{ m}^3  
    (খ) 10^{-3}\text{ m}^3  
    (গ) 10^{-2}\text{ m}^3  
    (ঘ) 0.1\text{ m}^3  
    **উত্তর: ক**
 
-10. **Of the series 5+8+11+14 ________ which term is 383?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
+11. **Of the series 5+8+11+14 ________ which term is 383?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
    a) 122ᵗʰ  
    b) 127ᵗʰ  
    c) 136ᵗʰ  
    d) 144ᵗʰ
 
-11. **How many positive integers less than ten thousand are multiples of both eight and eighteen?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
+12. **How many positive integers less than ten thousand are multiples of both eight and eighteen?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
    a. 70  
    b. 72  
    c. 138  
    d. 139
 
-12. **The H.S.F and L.C.M of two number are 12 and 288 respectively. If one of the numbers is 96, find the other.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
+13. **The H.S.F and L.C.M of two number are 12 and 288 respectively. If one of the numbers is 96, find the other.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
    a. 34  
    b. 36  
    c. 38  
    d. 40
 
-13. **How many prime numbers are there from 1 to 10?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
+14. **How many prime numbers are there from 1 to 10?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
    ক. 10  
    খ. 5  
    গ. 4  
    ঘ. 3
 
-14. **If each of the six members of a family gives money as per their membership number, then what will be the total amount?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
+15. **If each of the six members of a family gives money as per their membership number, then what will be the total amount?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
    ক. 216  
    খ. 125  
    গ. 100  
    ঘ. 64
 
-15. **Which one is the smallest?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
+16. **Which one is the smallest?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
    ক. 0.02  
    খ. 1/100  
    গ. 10  
    ঘ. None
 
-16. **In the given AP series find the number of items 5,8,11,14,17,20, .......,50** *[Combined 3 Bank Assistant Programmer 2018 compact it 229 (ET: N/A)]*  
+17. **In the given AP series find the number of items 5,8,11,14,17,20, .......,50** *[Combined 3 Bank Assistant Programmer 2018 compact it 229 (ET: N/A)]*  
    A) 11  
    B) 13  
    C) 15  
    D) 16
-
-17. **K সংখ্যক ক্রমিক পূর্ণসংখ্যার যোগফল ৪১। সবচেয়ে ছোট সংখ্যাটি −৪০ হলে K-এর মান কত?** *[CAAB Assistant Programmer 03-12-26]*  
-   ক) ৪০  
-   খ) ৪১  
-   গ) ৮১  
-   ঘ) ৮২
 
 ## Analytical Reasoning (13)
 
@@ -910,19 +910,43 @@
 
 #### Previous Year Questions (7)
 
-1. **A went 5 meters to the north, then 3 meters to the east, and then 2 meters to the south. What is the distance from A's starting point to his final position?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)]*  
+1. **X is 40 meters to the southwest of Z. Y is 40 meters to the southeast of Z. In which direction is Y from X?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
+   ক. North  
+   খ. South  
+   গ. East  
+   ঘ. West
+
+2. **A's father's wife's mother has only one child, C. What is C's relationship to A?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
+   ক. Father  
+   খ. Mother  
+   গ. Grandmother  
+   ঘ. Aunt
+
+3. **A's father's wife's father has only one child, B. What is A's relationship to B?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
+   ক. Son  
+   খ. Daughter  
+   গ. Nephew/Niece  
+   ঘ. Cousin
+
+4. **A went 5 meters to the north, then 3 meters to the east, and then 2 meters to the south. What is the distance from A's starting point to his final position?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)]*  
    (a) 4.24 meters  
    (b) 5.24 meters  
    (c) 3.24 meters  
    (d) 4 meters
 
-2. **There are 8 balls, and one of them is heavier than the other 7, which are of the same weight. How many weddings are required to guarantee finding the heavier ball?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)]*  
+5. **There are 8 balls, and one of them is heavier than the other 7, which are of the same weight. How many weddings are required to guarantee finding the heavier ball?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)]*  
    (a) 1  
    (b) 2  
    (c) 3  
    (d) 4
 
-3. **All birds have beaks, and all sparrows are birds, so all sparrows must have beaks. **Ans: Syllogism**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
+6. **Which of the following resembles OATH: PROMISE? [ নিচের কোনটি OATH : PROMISE-এর মতো সম্পর্ক প্রকাশ করে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 493]]*  
+   (a) Contract : Agreement  
+   (b) Deed : Attorney  
+   (c) Title : Estate  
+   (d) Job : Loyalty
+
+7. **All birds have beaks, and all sparrows are birds, so all sparrows must have beaks. **Ans: Syllogism**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
 
 **বিদ্যুৎ আবিষ্কার কততম শিল্প বিপ্লবের সূচনা সম্পর্কিত?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 45]]*
    ক. ২য়
@@ -960,30 +984,6 @@
    গ. ৬০
    ঘ. ৭২
 
-4. **Which of the following resembles OATH: PROMISE? [ নিচের কোনটি OATH : PROMISE-এর মতো সম্পর্ক প্রকাশ করে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 493]]*  
-   (a) Contract : Agreement  
-   (b) Deed : Attorney  
-   (c) Title : Estate  
-   (d) Job : Loyalty
-
-5. **X is 40 meters to the southwest of Z. Y is 40 meters to the southeast of Z. In which direction is Y from X?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
-   ক. North  
-   খ. South  
-   গ. East  
-   ঘ. West
-
-6. **A's father's wife's mother has only one child, C. What is C's relationship to A?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
-   ক. Father  
-   খ. Mother  
-   গ. Grandmother  
-   ঘ. Aunt
-
-7. **A's father's wife's father has only one child, B. What is A's relationship to B?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
-   ক. Son  
-   খ. Daughter  
-   গ. Nephew/Niece  
-   ঘ. Cousin
-
 ### Off-topic / Misplaced (Computer Architecture & Testing) (6)
 
 #### Previous Year Questions (6)
@@ -1006,23 +1006,23 @@
    (c) It can be rewritten at high speed and used as CPU cache  
    (d) Its entire content is erased by ultraviolet light
 
-4. **বিদ্যুৎধারায় সবচেয়ে বেশি প্রচলিত ধাতু কোনটি?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 404]]*  
-   ক. হাইড্রোজেন  
-   খ. তামা  
-   গ. কার্বন ডাই-অক্সাইড  
-   ঘ. নাইট্রোজেন
-
-5. **Which of the following testing strategy is related to the boundary value analysis?[ নিচের কোন টেস্টিং কৌশলটি বাউন্ডারি ভ্যালু অ্যানালাইসিস (Boundary Value Analysis)-এর সাথে সম্পর্কিত? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 504]]*  
+4. **Which of the following testing strategy is related to the boundary value analysis?[ নিচের কোন টেস্টিং কৌশলটি বাউন্ডারি ভ্যালু অ্যানালাইসিস (Boundary Value Analysis)-এর সাথে সম্পর্কিত? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 504]]*  
    (a) White-box testing  
    (b) Black box testing  
    (c) Unit testing  
    (d) None of these
 
-6. **Data about data is also called—[ ডেটা সম্পর্কে ডেটা (Data about data)—কে কী বলা হয়? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 509]]*  
+5. **Data about data is also called—[ ডেটা সম্পর্কে ডেটা (Data about data)—কে কী বলা হয়? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 509]]*  
    (a) Data store  
    (b) Data bank  
    (c) Meta Data  
    (d) Warehouse
+
+6. **বিদ্যুৎধারায় সবচেয়ে বেশি প্রচলিত ধাতু কোনটি?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 404]]*  
+   ক. হাইড্রোজেন  
+   খ. তামা  
+   গ. কার্বন ডাই-অক্সাইড  
+   ঘ. নাইট্রোজেন
 
 ## Time, Work & Distance (11)
 
@@ -1046,53 +1046,53 @@
    c) 6 km  
    d) 6.5km
 
-4. **A floor with dimension of 20 feet to 35 feet is needed to be tiled. Two workers can tile that floor in 2 hours and 30 minutes. If they are joined by three other workers of similar ability. How many hours will it take to tile the floor?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 118 (ET: N/A)]*  
-   a) 1 hr  
-   b) 1.25 hr  
-   c) 1.5 hr  
-   d) 1.75 hr
-
-5. **A train went 300 km from city X to city Y at an average speed of 100 km/h. At what speed did it travel on the way back if its average speed for the whole trip was 120 km/h.** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
-   a) 120 km/h  
-   b) 125 km/h  
-   c) 130 km/h  
-   d) 150 km/h
-
-6. **A boat sailing against a stream of river takes 6 hours to travel 24 kms, while sailing with the stream it takes 4 hours to travel the same distance. What is the speed of the stream?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
-   a) 2.5 km/hr  
-   b) 1.5 km/hr  
-   c) 1 km/hr  
-   d) 0.5 km / hr
-
-7. **Length of a train is 170 meters and speed of train is 63 km/hour. This train can pass a bridge in 30 seconds, then find the length of the bridge.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
-   (a) 355 m  
-   (b) 325 m  
-   (c) 365 m  
-   (d) 312 m
-
-8. **It takes 5 hours to fill a container using machine A. The same container can be filled suing Machin B in 10 hours. When the container is full, Machine C can fully empty the container in 20 containers how long will it take for the container to be completely filled?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
+4. **It takes 5 hours to fill a container using machine A. The same container can be filled suing Machin B in 10 hours. When the container is full, Machine C can fully empty the container in 20 containers how long will it take for the container to be completely filled?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
    a. 1/4 hours  
    b. 4 hours  
    c. 2 hours  
    d. 15 hours
 
-9. **Two trucks 300 km away are travelling towards each other with a constant speed. Truck A is moving at a constant speed of 50 km/h. How long does it take for them to meet?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
+5. **Two trucks 300 km away are travelling towards each other with a constant speed. Truck A is moving at a constant speed of 50 km/h. How long does it take for them to meet?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
    a. 5 hours  
    b. 3 hours  
    c. 2.5 hours  
    d. 6 hours
 
-10. **If 12 men work on a particular task. it takes them 24 days to complete it. On the other hand, 12 women can complete the same task in 12 days. How many days it takes if the 12 men and 12 women cooperated with each other to finish to finish the same task?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
+6. **If 12 men work on a particular task. it takes them 24 days to complete it. On the other hand, 12 women can complete the same task in 12 days. How many days it takes if the 12 men and 12 women cooperated with each other to finish to finish the same task?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
    a. 5 days  
    b. 6 days  
    c. 8 days  
    d. 16 days
 
-11. **A train 220 m long is moving at 45km/h. The time taken by the train to cross a tunnel 260m long. Is** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
+7. **A train 220 m long is moving at 45km/h. The time taken by the train to cross a tunnel 260m long. Is** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
    a. 25 sec  
    b. 35 sec  
    c. 38 sec  
    d. 40 sec
+
+8. **A floor with dimension of 20 feet to 35 feet is needed to be tiled. Two workers can tile that floor in 2 hours and 30 minutes. If they are joined by three other workers of similar ability. How many hours will it take to tile the floor?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 118 (ET: N/A)]*  
+   a) 1 hr  
+   b) 1.25 hr  
+   c) 1.5 hr  
+   d) 1.75 hr
+
+9. **A train went 300 km from city X to city Y at an average speed of 100 km/h. At what speed did it travel on the way back if its average speed for the whole trip was 120 km/h.** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
+   a) 120 km/h  
+   b) 125 km/h  
+   c) 130 km/h  
+   d) 150 km/h
+
+10. **A boat sailing against a stream of river takes 6 hours to travel 24 kms, while sailing with the stream it takes 4 hours to travel the same distance. What is the speed of the stream?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
+   a) 2.5 km/hr  
+   b) 1.5 km/hr  
+   c) 1 km/hr  
+   d) 0.5 km / hr
+
+11. **Length of a train is 170 meters and speed of train is 63 km/hour. This train can pass a bridge in 30 seconds, then find the length of the bridge.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
+   (a) 355 m  
+   (b) 325 m  
+   (c) 365 m  
+   (d) 312 m
 
 ## Time & Work (11)
 
@@ -1100,7 +1100,19 @@
 
 #### Previous Year Questions (6)
 
-1. **যদি ৬ জন পুরুষ ও ৮ জন ছেলে একটি কাজ ১০ দিনে শেষ করতে পারে, এবং ২৬ জন পুরুষ ও ৪৮ জন ছেলে সেই একই কাজ ২ দিনে শেষ করতে পারে, তবে ১৫ জন পুরুষ ও ২০ জন ছেলে ঐ কাজ কত দিনে শেষ করতে পারবে?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 47]]*  
+1. **দুটি নল একটি চৌবাচ্চা যথাক্রমে ১০ ও ১৫ ঘণ্টায় পূর্ণ করে। নল দুটি একত্রে খোলা রাখলে কত সময়ে পূর্ণ হবে?** *[CAAB Assistant Programmer 03-12-26]*  
+   ক) ৪ ঘণ্টায়  
+   খ) ৫ ঘণ্টায়  
+   গ) ৬ ঘণ্টায়  
+   ঘ) ৭ ঘণ্টায়
+
+2. **A is twice as efficient as B. Together they finish a job in 14 days. How long would A alone take?** *[Assistant Maintenance Engineer 28-11-2026]*  
+   A) 18 days  
+   B) 28 days  
+   C) 42 days  
+   D) 21 days
+
+3. **যদি ৬ জন পুরুষ ও ৮ জন ছেলে একটি কাজ ১০ দিনে শেষ করতে পারে, এবং ২৬ জন পুরুষ ও ৪৮ জন ছেলে সেই একই কাজ ২ দিনে শেষ করতে পারে, তবে ১৫ জন পুরুষ ও ২০ জন ছেলে ঐ কাজ কত দিনে শেষ করতে পারবে?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 47]]*  
    ক. ৪ দিন  
    খ. ৫ দিন  
    গ. ৬ দিন  
@@ -1112,17 +1124,6 @@
    গ. ৮ মিনিট
    ঘ. কোনোটিই নয়
 
-2. **In how many ways can a group of 5 men and 2 women be made out of a total of 7 men and 3 women? [ ৭ জন পুরুষ এবং ৩ জন মহিলার মধ্য থেকে ৫ জন পুরুষ ও ২ জন মহিলার একটি দল কতভাবে গঠন করা যাবে? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 345]]*  
-   (a) 45  
-   (b) 90  
-   (c) 63  
-   (d) 126
-
-3. **Math: 15 marks** *[Bangladesh Institute of Development Studies Programmer; Date: 06 July, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [bitbox it book 486]]*  
-   i. যদি x^a = y^b = z^c এবং xyz = 1 হয় তবে ab + bc + ca এর মান নির্ণয় করুন।  
-   ii. একটি বৃত্তের ব্যাসার্ধ ২ সেমি ঐ বৃত্তের অন্তস্থ বর্গের ক্ষেত্রফল কত?  
-   iii. কোন একটি গ্রামের জনসংখ্যার ৯০% পুরুষ ৫০% যদি ৩০% পুরুষ বিবাহিত তাহলে ঐ গ্রামের মোট জনসংখ্যার কত ভাগ মহিলা অবিবাহিত।
-
 4. **A man borrowed some money for 120 days. He asked the banker for the money and the banker charged Tk. 360 interest @ 6% per annum. What is the amount he borrowed?[ একজন ব্যক্তি ১২০ দিনের জন্য কিছু টাকা ধার নিলেন। ব্যাংক 6% বার্ষিক হারে 360 টাকা সুদ চার্জ করল। তিনি কত টাকা ধার নিয়েছিলেন? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 496]]*  
    (a) Tk.  
    18. 000  
@@ -1130,17 +1131,16 @@
    (c) Tk. 15,000  
    (d) None of these
 
-5. **A is twice as efficient as B. Together they finish a job in 14 days. How long would A alone take?** *[Assistant Maintenance Engineer 28-11-2026]*  
-   A) 18 days  
-   B) 28 days  
-   C) 42 days  
-   D) 21 days
+5. **Math: 15 marks** *[Bangladesh Institute of Development Studies Programmer; Date: 06 July, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [bitbox it book 486]]*  
+   i. যদি x^a = y^b = z^c এবং xyz = 1 হয় তবে ab + bc + ca এর মান নির্ণয় করুন।  
+   ii. একটি বৃত্তের ব্যাসার্ধ ২ সেমি ঐ বৃত্তের অন্তস্থ বর্গের ক্ষেত্রফল কত?  
+   iii. কোন একটি গ্রামের জনসংখ্যার ৯০% পুরুষ ৫০% যদি ৩০% পুরুষ বিবাহিত তাহলে ঐ গ্রামের মোট জনসংখ্যার কত ভাগ মহিলা অবিবাহিত।
 
-6. **দুটি নল একটি চৌবাচ্চা যথাক্রমে ১০ ও ১৫ ঘণ্টায় পূর্ণ করে। নল দুটি একত্রে খোলা রাখলে কত সময়ে পূর্ণ হবে?** *[CAAB Assistant Programmer 03-12-26]*  
-   ক) ৪ ঘণ্টায়  
-   খ) ৫ ঘণ্টায়  
-   গ) ৬ ঘণ্টায়  
-   ঘ) ৭ ঘণ্টায়
+6. **In how many ways can a group of 5 men and 2 women be made out of a total of 7 men and 3 women? [ ৭ জন পুরুষ এবং ৩ জন মহিলার মধ্য থেকে ৫ জন পুরুষ ও ২ জন মহিলার একটি দল কতভাবে গঠন করা যাবে? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 345]]*  
+   (a) 45  
+   (b) 90  
+   (c) 63  
+   (d) 126
 
 ### Off-topic / Misplaced (Networking & GK) (5)
 
@@ -1152,157 +1152,157 @@
    (c) Router  
    (d) Modem
 
-2. **Which operation does F1 key perform for all types of application? [ সব অ্যাপ্লিকেশনে F1 কী (key) দিয়ে কোন কাজ করা হয়? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 348]]*  
-   (A) Print screen  
-   (B) File open  
-   (C) Help  
-   (D) Save
-
-3. **মুজিবনগর সরকারের অর্থমন্ত্রী কে ছিলেন?** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 448]]*  
-   ক) ফজলুর রহমান  
-   খ) ইউসুফ আলী  
-   গ) তাজউদ্দিন আহমেদ  
-   ঘ) মনসুর আলী
-
-4. **DHCP কি এবং এর কাজ কি?** *[Petro bangla (Bangladesh Oil, Gas & Mineral Corporation) Post: Sub Assistant Enginner; Date: 07 June, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 475]]*
-
-5. **Bluetooth is a type of radio wave information transmission system that is good for about—[ ব্লুটুথ হলো রেডিও ওয়েভ ভিত্তিক তথ্য আদান-প্রদান ব্যবস্থা যা সাধারণত কত দূর পর্যন্ত কাজ করে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 512]]*  
+2. **Bluetooth is a type of radio wave information transmission system that is good for about—[ ব্লুটুথ হলো রেডিও ওয়েভ ভিত্তিক তথ্য আদান-প্রদান ব্যবস্থা যা সাধারণত কত দূর পর্যন্ত কাজ করে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 512]]*  
    (a) 30 feet  
    (b) 30 yards  
    (c) 30 miles  
    (d) 300 miles
 
+3. **DHCP কি এবং এর কাজ কি?** *[Petro bangla (Bangladesh Oil, Gas & Mineral Corporation) Post: Sub Assistant Enginner; Date: 07 June, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 475]]*
+
+4. **মুজিবনগর সরকারের অর্থমন্ত্রী কে ছিলেন?** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 448]]*  
+   ক) ফজলুর রহমান  
+   খ) ইউসুফ আলী  
+   গ) তাজউদ্দিন আহমেদ  
+   ঘ) মনসুর আলী
+
+5. **Which operation does F1 key perform for all types of application? [ সব অ্যাপ্লিকেশনে F1 কী (key) দিয়ে কোন কাজ করা হয়? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 348]]*  
+   (A) Print screen  
+   (B) File open  
+   (C) Help  
+   (D) Save
+
 ## Set Theory (10)
 
 ### Previous Year Questions (10)
 
-1. **Two sets are called disjoint if their ______ is an empty set.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*  
-   (ক) Union  
-   (খ) Difference  
-   (গ) Intersection  
-   (ঘ) Complement
-
-2. **Of 100 students 90 passed in Bangla, 85 in Mathematics and 80 in both subjects. How many students fasted in both subjects?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
-   a) 7  
-   b) 5  
-   c) 15  
-   d) 10
-
-3. **In a Group of 15, 7 can speak Spanish, 8 can speak French and 3 can speak neither. What fraction of the group can speak both French and Spanish?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
-   a) 1/5  
-   b) 4/15  
-   c) 1/3  
-   d) 7/15
-
-4. **In a room of 36 people, 20 players play chess while 28 players play poker. How many players pay both?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
-   a. 48  
-   b. 20  
-   c. 12  
-   d. 28
-
-5. **Which of the following statements is the negation of the statements “4 is odd or -9 is positive”?** *[Combined Bank Senior Officer (IT) 2018 compact it 220 (ET: DU)]*  
-   A) 4 is even or -9 is not negative  
-   B) 4 is odd or -9 is not negative  
-   C) 4 is even and -9 is negative  
-   D) 4 is odd and -9 is not negative
-
-6. **If A= {1,2,3} and B= {1,2,5} then A-B=?** *[Combined Bank Senior Officer (IT) 2018 compact it 221 (ET: DU)]*  
-   A) {1}  
-   B) {5}  
-   C) {3}  
-   D) {2}
-
-7. **If A has 4 elements and B has 8 elements, then the minimum and maximum number of elements is A \cup B respectively?** *[Combined 3 Bank Assistant Programmer 2018 compact it 229 (ET: N/A)]*  
-   A) 4, 8  
-   B) 8, 12  
-   C) 4, 12  
-   D) 6, 12
-
-8. **Two sets are called disjoint if the ________ is an empty set.** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 259 (ET: N/A)]*  
-   A) intersection  
-   B) union  
-   C) difference  
-   D) complement
-
-9. **Which one is the principle of inclusion/exclusion of two sets intersecting each other?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
-   ক) |A ∪ B| = |A| + |B| - |A ∩ B|  
-   খ) |A ∪ B| = |A| + |B|  
-   গ) |A ∩ B| = |A| + |B|  
-   ঘ) |A ∩ B| = |A| - |B| + |A ∪ B|
-
-10. **Of 60 employees, 38 speak English, 30 speak Arabic, and 8 speak neither. How many speak both?** *[Assistant Maintenance Engineer 28-11-2026]*  
+1. **Of 60 employees, 38 speak English, 30 speak Arabic, and 8 speak neither. How many speak both?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) 16  
    B) 8  
    C) 14  
    D) 22
 
+2. **Which one is the principle of inclusion/exclusion of two sets intersecting each other?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+   ক) |A ∪ B| = |A| + |B| - |A ∩ B|  
+   খ) |A ∪ B| = |A| + |B|  
+   গ) |A ∩ B| = |A| + |B|  
+   ঘ) |A ∩ B| = |A| - |B| + |A ∪ B|
+
+3. **Two sets are called disjoint if their ______ is an empty set.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*  
+   (ক) Union  
+   (খ) Difference  
+   (গ) Intersection  
+   (ঘ) Complement
+
+4. **Of 100 students 90 passed in Bangla, 85 in Mathematics and 80 in both subjects. How many students fasted in both subjects?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
+   a) 7  
+   b) 5  
+   c) 15  
+   d) 10
+
+5. **In a room of 36 people, 20 players play chess while 28 players play poker. How many players pay both?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
+   a. 48  
+   b. 20  
+   c. 12  
+   d. 28
+
+6. **In a Group of 15, 7 can speak Spanish, 8 can speak French and 3 can speak neither. What fraction of the group can speak both French and Spanish?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
+   a) 1/5  
+   b) 4/15  
+   c) 1/3  
+   d) 7/15
+
+7. **Which of the following statements is the negation of the statements “4 is odd or -9 is positive”?** *[Combined Bank Senior Officer (IT) 2018 compact it 220 (ET: DU)]*  
+   A) 4 is even or -9 is not negative  
+   B) 4 is odd or -9 is not negative  
+   C) 4 is even and -9 is negative  
+   D) 4 is odd and -9 is not negative
+
+8. **If A= {1,2,3} and B= {1,2,5} then A-B=?** *[Combined Bank Senior Officer (IT) 2018 compact it 221 (ET: DU)]*  
+   A) {1}  
+   B) {5}  
+   C) {3}  
+   D) {2}
+
+9. **If A has 4 elements and B has 8 elements, then the minimum and maximum number of elements is A \cup B respectively?** *[Combined 3 Bank Assistant Programmer 2018 compact it 229 (ET: N/A)]*  
+   A) 4, 8  
+   B) 8, 12  
+   C) 4, 12  
+   D) 6, 12
+
+10. **Two sets are called disjoint if the ________ is an empty set.** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 259 (ET: N/A)]*  
+   A) intersection  
+   B) union  
+   C) difference  
+   D) complement
+
 ## Ratio & Proportion (8)
 
 ### Previous Year Questions (8)
 
-1. **The ratio of milk and water in 64 liters of a mixture is 5:3. What amount of water is added to make the ratio 3:5?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
-   a) 42\frac{2}{3}  
-   b) 50\frac{5}{2}  
-   c) 35\frac{2}{3}  
-   d) 40\frac{5}{3}
-
-2. **Three boys have marbles in the ration of 19:5:3. If the boy with the least number has 9 marbles, how many marbles does the boy with the highest number have?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
-   a) 23  
-   b) 37  
-   c) 45  
-   d) 57
-
-3. **In distributing milk at a summer camp, it is found that a quart of milk will fill wither 3 large glass tumblers or 5 small glass tumblers. How many small glass tumblers can be filled with one large glass tumbler?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
-   a) 11/5  
-   b) 7/5  
-   c) 5/3  
-   d) 7/3
-
-4. **A jar contains white, red and green marbles in the ratios 2:3:5 Six more green marbles are added to the jars, and then the ratio becomes 2:3:7. How many white marbles are there in the jar?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*  
-   (a) 2  
-   (b) 4  
-   (c) 6  
-   (d) 8
-
-5. **Equal amounts of water were poured into two empty jars of different capacities, which made one jar 1/4 full and the other jar 1/3 full. If the water in the jar with the lesser capacity is then poured into the jar with the greater capacity, what fraction of the larger jar will be filled with water?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
-   (a) 1/3  
-   (b) 1/4  
-   (c) 1/5  
-   (d) 1/2
-
-6. **The ratio of male students to female students in a class is 13 to 19. If there are 224 people in the class, including one teacher, one administrator, and thirty evaluators, how many people in the class are male students?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
-   a. 78  
-   b. 80  
-   c. 91  
-   d. 114
-
-7. **The incomes of A and B are in the ratio 5:4 and their expenses are in the ratio 3:2. Each saves Tk 4,000. What is A's income?** *[Assistant Maintenance Engineer 28-11-2026]*  
-   A) Tk 10,000  
-   B) Tk 8,000  
-   C) Tk 12,000  
-   D) Tk 15,000
-
-8. **সুমনের বেতন রহিমের বেতনের ২১০%। লিটনের বেতন লিজার বেতনের ৭০%। লিজার বেতন রহিমের বেতনের দ্বিগুণ। সুমন ও লিটনের বেতনের অনুপাত কত?** *[CAAB Assistant Programmer 03-12-26]*  
+1. **সুমনের বেতন রহিমের বেতনের ২১০%। লিটনের বেতন লিজার বেতনের ৭০%। লিজার বেতন রহিমের বেতনের দ্বিগুণ। সুমন ও লিটনের বেতনের অনুপাত কত?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) ৩:২  
    খ) ২:১  
    গ) ৭:২  
    ঘ) ৫:২
 
+2. **The incomes of A and B are in the ratio 5:4 and their expenses are in the ratio 3:2. Each saves Tk 4,000. What is A's income?** *[Assistant Maintenance Engineer 28-11-2026]*  
+   A) Tk 10,000  
+   B) Tk 8,000  
+   C) Tk 12,000  
+   D) Tk 15,000
+
+3. **The ratio of milk and water in 64 liters of a mixture is 5:3. What amount of water is added to make the ratio 3:5?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
+   a) 42\frac{2}{3}  
+   b) 50\frac{5}{2}  
+   c) 35\frac{2}{3}  
+   d) 40\frac{5}{3}
+
+4. **The ratio of male students to female students in a class is 13 to 19. If there are 224 people in the class, including one teacher, one administrator, and thirty evaluators, how many people in the class are male students?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
+   a. 78  
+   b. 80  
+   c. 91  
+   d. 114
+
+5. **Three boys have marbles in the ration of 19:5:3. If the boy with the least number has 9 marbles, how many marbles does the boy with the highest number have?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
+   a) 23  
+   b) 37  
+   c) 45  
+   d) 57
+
+6. **In distributing milk at a summer camp, it is found that a quart of milk will fill wither 3 large glass tumblers or 5 small glass tumblers. How many small glass tumblers can be filled with one large glass tumbler?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
+   a) 11/5  
+   b) 7/5  
+   c) 5/3  
+   d) 7/3
+
+7. **A jar contains white, red and green marbles in the ratios 2:3:5 Six more green marbles are added to the jars, and then the ratio becomes 2:3:7. How many white marbles are there in the jar?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*  
+   (a) 2  
+   (b) 4  
+   (c) 6  
+   (d) 8
+
+8. **Equal amounts of water were poured into two empty jars of different capacities, which made one jar 1/4 full and the other jar 1/3 full. If the water in the jar with the lesser capacity is then poured into the jar with the greater capacity, what fraction of the larger jar will be filled with water?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
+   (a) 1/3  
+   (b) 1/4  
+   (c) 1/5  
+   (d) 1/2
+
 ## Average & Age Problems (7)
 
 ### Previous Year Questions (7)
 
-1. **The father's age is 36 and the son's age is 16. How many years ago was the father's age three times the son's age?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)]*  
+1. **বাবার বয়স কন্যার বয়সের চারগুণ। পাঁচ বছর পূর্বে বাবার বয়স কন্যার বয়সের সাতগুণ হলে কন্যার বর্তমান বয়স কত?** *[CAAB Assistant Programmer 03-12-26]*  
+   ক) ১৮  
+   খ) ১৪  
+   গ) ১২  
+   ঘ) ১০
+
+2. **The father's age is 36 and the son's age is 16. How many years ago was the father's age three times the son's age?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)]*  
    (a) 6 years ago  
    (b) 36 years ago  
    (c) 12 years ago  
    (d) 4 years ago
-
-2. **মাতা ও তিন পুত্রের বয়সের গড় অপেক্ষা পিতা ও তিন পুত্রের বয়সের গড় ২.৫ বছর বেশি। পিতার বয়স ৫০ বছর হলে মাতার বয়স কত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
-   ক. ৪৫ বছর  
-   খ. ৪০ বছর  
-   গ. ৩৫ বছর  
-   ঘ. ৩০ বছর
 
 3. **The average temperature for the first 4-days of a week is 40.2° C and that of the last 4-days is 41.3° C. If the average temperature for the whole week is 40.6° C, then temperature on the fourth day is-** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)]*  
    (a) 38.5°C  
@@ -1316,30 +1316,48 @@
    (c) o<n<m  
    (d) o<m<n
 
-5. **If age is P times then y after 6 years x age is 17 then find the age of y with respect to p.** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 73 (ET: N/A)]*  
+5. **মাতা ও তিন পুত্রের বয়সের গড় অপেক্ষা পিতা ও তিন পুত্রের বয়সের গড় ২.৫ বছর বেশি। পিতার বয়স ৫০ বছর হলে মাতার বয়স কত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
+   ক. ৪৫ বছর  
+   খ. ৪০ বছর  
+   গ. ৩৫ বছর  
+   ঘ. ৩০ বছর
+
+6. **If age is P times then y after 6 years x age is 17 then find the age of y with respect to p.** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 73 (ET: N/A)]*  
    (a) 11p  
    (b) 11p+6  
    (c) P+6  
    (d) P+11  
    **Ans: b**
 
-6. **5 years ago the ration of father's age to son's age was 5:1 and 2 years later father's age will be 3 times his son's age. What is the ration of their present age?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
+7. **5 years ago the ration of father's age to son's age was 5:1 and 2 years later father's age will be 3 times his son's age. What is the ration of their present age?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
    a. 5:2  
    b. 7:3  
    c. 10:3  
    d. 11:7
 
-7. **বাবার বয়স কন্যার বয়সের চারগুণ। পাঁচ বছর পূর্বে বাবার বয়স কন্যার বয়সের সাতগুণ হলে কন্যার বর্তমান বয়স কত?** *[CAAB Assistant Programmer 03-12-26]*  
-   ক) ১৮  
-   খ) ১৪  
-   গ) ১২  
-   ঘ) ১০
-
 ## Speed, Time & Distance (7)
 
 ### Previous Year Questions (7)
 
-1. **সান্দ্রতা (Viscosity) কী?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 46]]*  
+1. **ঘণ্টায় ৬০ কিলোমিটার বেগে ১০০ মিটার দীর্ঘ একটি ট্রেন ৩০০ মিটার দীর্ঘ একটি প্ল্যাটফর্ম অতিক্রম করতে কত সময় লাগবে?** *[CAAB Assistant Programmer 03-12-26]*  
+   ক) ২৪ সেকেন্ড  
+   খ) ২৬ সেকেন্ড  
+   গ) ২৮ সেকেন্ড  
+   ঘ) ৩০ সেকেন্ড
+
+2. **Two trains travel in the same direction at 72 km/h and 54 km/h. The faster train passes a person sitting in the slower train in 40 seconds. Find the length of the faster train.** *[Assistant Maintenance Engineer 28-11-2026]*  
+   A) 200 m  
+   B) 150 m  
+   C) 180 m  
+   D) 250 m
+
+3. **Between 7 and 8 o'clock, at what time will the hour and minute hands lie on the same straight line but point in opposite directions?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
+   ক. 7 hours 5 minutes 27 seconds  
+   খ. 7 hours 10 minutes 55 seconds  
+   গ. 7 hours 16 minutes 22 seconds  
+   ঘ. 7 hours 21 minutes 49 seconds
+
+4. **সান্দ্রতা (Viscosity) কী?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 46]]*  
    ক. তরলের প্রবাহের মসৃণতা  
    খ. তরলের প্রবাহের আপেক্ষিক গতি  
    গ. তরলের প্রবাহে বাধা দেওয়ার ধর্ম  
@@ -1351,37 +1369,19 @@
    গ. ২৩০ কি.মি.
    ঘ. ২৩৪ কি.মি.
 
-2. **a) নিম্নোক্ত মেমোরিগুলোকে গতির দ্রুততার ভিত্তিতে ক্রমানুসারে সাজিয়ে লিখুন।** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 450]]*
-
-3. **Considering computer memory speed, which one is correct order from highest to lowest?[ কম্পিউটার মেমোরির গতির দিক থেকে (speed) সর্বোচ্চ থেকে সর্বনিম্ন কোন ক্রমটি সঠিক? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 499]]*  
+5. **Considering computer memory speed, which one is correct order from highest to lowest?[ কম্পিউটার মেমোরির গতির দিক থেকে (speed) সর্বোচ্চ থেকে সর্বনিম্ন কোন ক্রমটি সঠিক? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 499]]*  
    (a) RAM > Cache > SSD > HDD  
    (b) Cache > RAM > SSD > HDD  
    (c) RAM > SSD > Cache > HDD  
    (d) Cache > RAM > HDD > SSD
 
-4. **In a class definition with 10 methods, to make the class maximally cohesive number of connections required among the methods are—[ ১০টি মেথড বিশিষ্ট একটি ক্লাস সংজ্ঞায়, ক্লাসটিকে সর্বোচ্চ সংগতিপূর্ণ (Maximally Cohesive) করতে মেথডগুলোর মধ্যে কতটি সংযোগ প্রয়োজন? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 504]]*  
+6. **In a class definition with 10 methods, to make the class maximally cohesive number of connections required among the methods are—[ ১০টি মেথড বিশিষ্ট একটি ক্লাস সংজ্ঞায়, ক্লাসটিকে সর্বোচ্চ সংগতিপূর্ণ (Maximally Cohesive) করতে মেথডগুলোর মধ্যে কতটি সংযোগ প্রয়োজন? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 504]]*  
    (a) 90  
    (b) 100  
    (c) 10  
    (d) 45
 
-5. **Between 7 and 8 o'clock, at what time will the hour and minute hands lie on the same straight line but point in opposite directions?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
-   ক. 7 hours 5 minutes 27 seconds  
-   খ. 7 hours 10 minutes 55 seconds  
-   গ. 7 hours 16 minutes 22 seconds  
-   ঘ. 7 hours 21 minutes 49 seconds
-
-6. **Two trains travel in the same direction at 72 km/h and 54 km/h. The faster train passes a person sitting in the slower train in 40 seconds. Find the length of the faster train.** *[Assistant Maintenance Engineer 28-11-2026]*  
-   A) 200 m  
-   B) 150 m  
-   C) 180 m  
-   D) 250 m
-
-7. **ঘণ্টায় ৬০ কিলোমিটার বেগে ১০০ মিটার দীর্ঘ একটি ট্রেন ৩০০ মিটার দীর্ঘ একটি প্ল্যাটফর্ম অতিক্রম করতে কত সময় লাগবে?** *[CAAB Assistant Programmer 03-12-26]*  
-   ক) ২৪ সেকেন্ড  
-   খ) ২৬ সেকেন্ড  
-   গ) ২৮ সেকেন্ড  
-   ঘ) ৩০ সেকেন্ড
+7. **a) নিম্নোক্ত মেমোরিগুলোকে গতির দ্রুততার ভিত্তিতে ক্রমানুসারে সাজিয়ে লিখুন।** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 450]]*
 
 ## Basic Arithmetic (7)
 
@@ -1389,41 +1389,41 @@
 
 #### Previous Year Questions (6)
 
-1. **তিন বছর আগে স্বামী, স্ত্রী ও তাদের সন্তানের গড় বয়স ছিল ২৭ বছর এবং পাঁচ বছর আগে স্ত্রী ও সন্তানের গড় বয়স ছিল ২০ বছর। স্বামীর বর্তমান বয়স কত?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 48]]*  
-   ক. ৩৫ বছর  
-   খ. ৪০ বছর  
-   গ. ৫০ বছর  
-   ঘ. কোনটিই নয়
-
-2. **M is older than N but younger than O. If m, n and o are the ages of M, N and O respectively, then which of the following is true? [ M বয়সে N থেকে বড়, O থেকে ছোট। M, N, O-এর বয়স m, n, o। কোনটি সঠিক? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 497]]*  
-   (a) m > n > o  
-   (b) o > m > n  
-   (c) n > m > o  
-   (d) o > n > m
-
-3. **Find the greatest number that divides 148, 246, and 623 leaving remainders 4, 6, and 11 respectively.** *[Assistant Maintenance Engineer 28-11-2026]*  
-   A) 6  
-   B) 38  
-   C) 18  
-   D) 12
-
-4. **এক মাইলে কত ফুট?** *[CAAB Assistant Programmer 03-12-26]*  
+1. **এক মাইলে কত ফুট?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) ১,৫৭০  
    খ) ১,৬৮০  
    গ) ১,৭৬০  
    ঘ) ৫,২৮০
 
-5. **0.1 × 0.1 × 0.1 = কত?** *[CAAB Assistant Programmer 03-12-26]*  
+2. **0.1 × 0.1 × 0.1 = কত?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) 0.1  
    খ) 0.001  
    গ) 0.0001  
    ঘ) 1.0
 
-6. **৫, ৬ ও ৮-এর ল.সা.গু কত?** *[CAAB Assistant Programmer 03-12-26]*  
+3. **৫, ৬ ও ৮-এর ল.সা.গু কত?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) ৮০  
    খ) ১০০  
    গ) ১২০  
    ঘ) ১৪০
+
+4. **Find the greatest number that divides 148, 246, and 623 leaving remainders 4, 6, and 11 respectively.** *[Assistant Maintenance Engineer 28-11-2026]*  
+   A) 6  
+   B) 38  
+   C) 18  
+   D) 12
+
+5. **তিন বছর আগে স্বামী, স্ত্রী ও তাদের সন্তানের গড় বয়স ছিল ২৭ বছর এবং পাঁচ বছর আগে স্ত্রী ও সন্তানের গড় বয়স ছিল ২০ বছর। স্বামীর বর্তমান বয়স কত?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 48]]*  
+   ক. ৩৫ বছর  
+   খ. ৪০ বছর  
+   গ. ৫০ বছর  
+   ঘ. কোনটিই নয়
+
+6. **M is older than N but younger than O. If m, n and o are the ages of M, N and O respectively, then which of the following is true? [ M বয়সে N থেকে বড়, O থেকে ছোট। M, N, O-এর বয়স m, n, o। কোনটি সঠিক? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 497]]*  
+   (a) m > n > o  
+   (b) o > m > n  
+   (c) n > m > o  
+   (d) o > n > m
 
 ### Off-topic / Misplaced (Bangla Vocabulary) (1)
 
@@ -1439,110 +1439,110 @@
 
 ### Previous Year Questions (6)
 
-1. **In how many ways can a group of 5 men and 2 women be made out of a total of 7 men and 3 women?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)]*  
+1. **A meeting is attended by several people, and everyone shakes hands with everyone else exactly once. If the total number of handshakes is 36, how many people attended the meeting?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
+   ক. 8  
+   খ. 9  
+   গ. 10  
+   ঘ. 12
+
+2. **In how many ways can a group of 5 men and 2 women be made out of a total of 7 men and 3 women?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)]*  
    (a) 45  
    (b) 90  
    (c) 63  
    (d) 126
 
-2. **In a class there are 4 boys and 4 girls. Two students are selected at random, what is the probability that both will be girls?** *[Petrobangla; Assistant Engineer 16/12/2022 compact it 73 (ET: N/A)]*  
+3. **In a class there are 4 boys and 4 girls. Two students are selected at random, what is the probability that both will be girls?** *[Petrobangla; Assistant Engineer 16/12/2022 compact it 73 (ET: N/A)]*  
    (a) \frac{1}{2}  
    (b) \frac{3}{7}  
    (c) \frac{3}{4}  
    (d) \frac{3}{14}  
    **Ans: d**
 
-3. **১০ টি বইয়ের মধ্যে ৪টি বই কত প্রকারে বাছাই করা যায়, যাতে নির্দিষ্ট দুইটি বই সর্বদা বাদ থাকে?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 147 (ET: IBA)]*  
+4. **১০ টি বইয়ের মধ্যে ৪টি বই কত প্রকারে বাছাই করা যায়, যাতে নির্দিষ্ট দুইটি বই সর্বদা বাদ থাকে?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 147 (ET: IBA)]*  
    A. 210  
    B. 70  
    C. 45  
    D. 360
 
-4. **DIGITAL শব্দটি বর্ণগুলিকে কত প্রকারে সাজানো যায় যাতে স্বরবর্ণগুলি একত্রে থাকে?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
+5. **DIGITAL শব্দটি বর্ণগুলিকে কত প্রকারে সাজানো যায় যাতে স্বরবর্ণগুলি একত্রে থাকে?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
    A. 320  
    B. 430  
    C. 210  
    D. 360
 
-5. **How many bits string of length 4 bit possible such that they contain 2 ones and 2 zeros?** *[Combined 3 Bank Assistant Programmer 2018 compact it 229 (ET: N/A)]*  
+6. **How many bits string of length 4 bit possible such that they contain 2 ones and 2 zeros?** *[Combined 3 Bank Assistant Programmer 2018 compact it 229 (ET: N/A)]*  
    A) 4  
    B) 2  
    C) 5  
    D) 6
 
-6. **A meeting is attended by several people, and everyone shakes hands with everyone else exactly once. If the total number of handshakes is 36, how many people attended the meeting?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
-   ক. 8  
-   খ. 9  
-   গ. 10  
-   ঘ. 12
-
 ## Trigonometry (6)
 
 ### Previous Year Questions (6)
 
-1. **\sec A + \tan A = 5/2 হলে \sec A - \tan A = ?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
-   ক. 1/2  
-   খ. 1/5  
-   গ. 2/5  
-   ঘ. 5/2
-
-2. **একটি ৪৮ মিটার লম্বা খুঁটি ভেঙ্গে সম্পূর্ণভাবে বিচ্ছিন্ন না হয়ে ভূমির সাথে 30^\circ কোন উৎপন্ন করে। খুঁটিটি কত উচুতে ভেঙ্গে ছিল?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
-   **Ans:** ১৬
-
-3. **\tan A = 5/12 হলে, \sin A এর মান কত?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
-   A. \frac{5}{13}  
-   B. \frac{3}{4}  
-   C. \frac{5}{17}  
-   D. \frac{5}{12}
-
-4. **\sin A + \cos A = \sin B + \cos B এবং A + B = ?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
-   A. \pi  
-   B. 2\pi  
-   C. \pi/2  
-   D. \pi/4
-
-5. **A 20 m ladder leans against a wall and makes a 30° angle with the ground. How high up the wall does it reach?** *[Assistant Maintenance Engineer 28-11-2026]*  
-   A) 10√3 m  
-   B) 10 m  
-   C) 15 m  
-   D) 20 m
-
-6. **cosec θ + cot θ = a হলে cosec θ − cot θ-এর মান কত?** *[CAAB Assistant Programmer 03-12-26]*  
+1. **cosec θ + cot θ = a হলে cosec θ − cot θ-এর মান কত?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) a²  
    খ) −a  
    গ) 1/a  
    ঘ) −1/a
 
+2. **A 20 m ladder leans against a wall and makes a 30° angle with the ground. How high up the wall does it reach?** *[Assistant Maintenance Engineer 28-11-2026]*  
+   A) 10√3 m  
+   B) 10 m  
+   C) 15 m  
+   D) 20 m
+
+3. **\sec A + \tan A = 5/2 হলে \sec A - \tan A = ?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
+   ক. 1/2  
+   খ. 1/5  
+   গ. 2/5  
+   ঘ. 5/2
+
+4. **একটি ৪৮ মিটার লম্বা খুঁটি ভেঙ্গে সম্পূর্ণভাবে বিচ্ছিন্ন না হয়ে ভূমির সাথে 30^\circ কোন উৎপন্ন করে। খুঁটিটি কত উচুতে ভেঙ্গে ছিল?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
+   **Ans:** ১৬
+
+5. **\tan A = 5/12 হলে, \sin A এর মান কত?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
+   A. \frac{5}{13}  
+   B. \frac{3}{4}  
+   C. \frac{5}{17}  
+   D. \frac{5}{12}
+
+6. **\sin A + \cos A = \sin B + \cos B এবং A + B = ?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
+   A. \pi  
+   B. 2\pi  
+   C. \pi/2  
+   D. \pi/4
+
 ## Probability & Statistics (5)
 
 ### Previous Year Questions (5)
 
-1. **The mode and mean is given by 7 and 8 respectively. Then the median is:** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
+1. **তিনটি মুদ্রা একত্রে নিক্ষেপ করা হলো। কমপক্ষে একটি হেড হওয়ার সম্ভাবনা কত?** *[CAAB Assistant Programmer 03-12-26]*  
+   ক) ৩/৮  
+   খ) ১/২  
+   গ) ২/৩  
+   ঘ) ৭/৮
+
+2. **The mode and mean is given by 7 and 8 respectively. Then the median is:** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
    (ক) 1/13  
    (খ) 13/3  
    (গ) 23/3  
    (ঘ) 33
 
-2. **If P(A) = 0.6, P(B) = 0.4, P(B/A) = 0.2 then find P(A \cup B) = ?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
+3. **If P(A) = 0.6, P(B) = 0.4, P(B/A) = 0.2 then find P(A \cup B) = ?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
    (ক) 0.76  
    (খ) 0.88  
    (গ) 0.56  
    (ঘ) 0.69
 
-3. **What is the probability of getting a sum of six if two dices are thrown at one?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
+4. **What is the probability of getting a sum of six if two dices are thrown at one?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
    a. 5/36  
    b. 7/36  
    c. 2/26  
    d. 1/36
 
-4. **A fair six-sided die is rolled. Find the probability of getting an odd number or a number less than 4.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
+5. **A fair six-sided die is rolled. Find the probability of getting an odd number or a number less than 4.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
    a. 2/3  
    b. 2/4  
    c. 5/6  
    d. 1/6
-
-5. **তিনটি মুদ্রা একত্রে নিক্ষেপ করা হলো। কমপক্ষে একটি হেড হওয়ার সম্ভাবনা কত?** *[CAAB Assistant Programmer 03-12-26]*  
-   ক) ৩/৮  
-   খ) ১/২  
-   গ) ২/৩  
-   ঘ) ৭/৮

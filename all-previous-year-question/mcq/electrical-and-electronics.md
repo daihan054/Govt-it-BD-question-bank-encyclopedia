@@ -36,17 +36,17 @@
 
 #### Previous Year Questions (24)
 
-1. **DC current invented by ______.** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 29 (ET: BUET)]*  
+1. **In 3-phase system, phase difference between two consecutive phases is:** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+   ক) 60^{\circ}  
+   খ) 90^{\circ}  
+   গ) 120^{\circ}  
+   ঘ) 180^{\circ}
+
+2. **DC current invented by ______.** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 29 (ET: BUET)]*  
    (a) Edison  
    (b) William Stanley Jr  
    (c) Michael Faraday  
    (d) Westinghouse
-
-2. **পাওয়ার ফ্যাক্টর কি?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
-   a) ভোল্টেজ এবং কারেন্টের কৌণিক পার্থক্যের কোসাইন  
-   b) ভোল্টেজ এবং কারেন্টের অনুপাত  
-   c) ভোল্টেজ এবং কারেন্টের কৌণিক পার্থক্যের সাইন  
-   d) উপরে কোনটিই না।
 
 3. **The rating of fuse is expressed as ______** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
    (ক) Ampere-hours  
@@ -54,246 +54,246 @@
    (গ) KWH  
    (ঘ) Ampers
 
-4. **The use of a high speed circuit breaker-** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 43 (ET: N/A)]*  
+4. **পাওয়ার ফ্যাক্টর কি?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
+   a) ভোল্টেজ এবং কারেন্টের কৌণিক পার্থক্যের কোসাইন  
+   b) ভোল্টেজ এবং কারেন্টের অনুপাত  
+   c) ভোল্টেজ এবং কারেন্টের কৌণিক পার্থক্যের সাইন  
+   d) উপরে কোনটিই না।
+
+5. **The use of a high speed circuit breaker-** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 43 (ET: N/A)]*  
    (ক) reduces the short circuit current  
    (খ) increases the short circuit current  
    (গ) improves system stability  
    (ঘ) decrease system stability
 
-5. **Condition of electricity transmission is-** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 46 (ET: N/A)]*  
+6. **Condition of electricity transmission is-** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 46 (ET: N/A)]*  
    (ক) high voltage transmission  
    (খ) using heavy wire  
    (গ) using copper conductor  
    (ঘ) using bundled conductor
 
-6. **In a step down transformer, there is a change of 15A in the load current. This results in changing of supply current of -** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 47 (ET: N/A)]*  
+7. **In a step down transformer, there is a change of 15A in the load current. This results in changing of supply current of -** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 47 (ET: N/A)]*  
    (ক) Less than 15 A  
    (খ) Greater than 21 A  
    (গ) More than 15 A  
    (ঘ) None of the above
 
-7. **The emf generated in a DC generator is directly proportional to-** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 47 (ET: N/A)]*  
+8. **The emf generated in a DC generator is directly proportional to-** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 47 (ET: N/A)]*  
    (ক) Flux per pole  
    (খ) No. of poles  
    (গ) speed of armature  
    (ঘ) all of the above
 
-8. **Impedance and capacitance of a transmission line depend upon-** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 47 (ET: N/A)]*  
+9. **Impedance and capacitance of a transmission line depend upon-** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 47 (ET: N/A)]*  
    (ক) current in the line alone  
    (খ) voltage in the line alone  
    (গ) Both (ক) and (খ)  
    (ঘ) Physical configuration of conductors in space
 
-9. **For successful operation of two single phase transformers connected in parallel, the most essential condition is that them** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
+10. **For successful operation of two single phase transformers connected in parallel, the most essential condition is that them** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
    (ক) Percentage independence are equal  
    (খ) Polaritles me properly connected  
    (গ) Turns ration are exactly equal  
    (ঘ) KVA rating are equal
 
-10. **The affected parameter by shunt capacitance are ______** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
+11. **The affected parameter by shunt capacitance are ______** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
    (ক) real power  
    (খ) reactive power  
    (গ) frequency  
    (ঘ) all of these
 
-11. **The applied voltage of a certain transformer is increased by 50%, while the frequency is reduced by 50%. The Maximum core flux density will.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
+12. **The applied voltage of a certain transformer is increased by 50%, while the frequency is reduced by 50%. The Maximum core flux density will.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
    (ক) become three times  
    (খ) become 1.5 times  
    (গ) become half  
    (ঘ) remain the same
 
-12. **ট্রান্সফরমারের কোন উইন্ডিং এ বেশি প্যাঁচ থাকে? সেকন্ডারি উইন্ডিং** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*
+13. **ট্রান্সফরমারের কোন উইন্ডিং এ বেশি প্যাঁচ থাকে? সেকন্ডারি উইন্ডিং** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*
 
-13. **ট্রান্সফরমারের কোন উইন্ডিং এ বেশি প্যাঁচ থাকে?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
+14. **ট্রান্সফরমারের কোন উইন্ডিং এ বেশি প্যাঁচ থাকে?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
    **Ans:** সেকেন্ডারি উইন্ডিং
 
-14. **নিম্নের কোনটি কমানোর জন্য ট্রান্সফরমারের কোর লেমিনেটিং করা হয়?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)], [BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*  
+15. **নিম্নের কোনটি কমানোর জন্য ট্রান্সফরমারের কোর লেমিনেটিং করা হয়?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)], [BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*  
    **Ans:** এডি কারেন্ট লস
 
-15. **_______ helps prevent power surges.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 101 (ET: N/A)]*  
+16. **_______ helps prevent power surges.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 101 (ET: N/A)]*  
    (a) Surge suppressor  
    (b) Surge protector  
    (c) UPS system  
    (d) High-grade multi-meter
 
-16. **Y-Y Connection এ neutral করা হয় কেন?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
+17. **Y-Y Connection এ neutral করা হয় কেন?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
    a) শূন্য বিদ্যুৎ প্রবাহিত করার জন্য  
    b) সম্পূর্ণ বিদ্যুৎ প্রবাহিত করার জন্য  
    c) বিদ্যুৎ প্রবাহের হার সমান রাখার জন্য  
    d) কোনটি নয়
 
-17. **Efficiency এবং power factor বাড়ালে induction motor Gi speed কি হবে?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
+18. **Efficiency এবং power factor বাড়ালে induction motor Gi speed কি হবে?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
    a) Neutral  
    b) Decrease  
    c) Increase  
    d) a&b
 
-18. **Stator winding single phase motor 97 PETIT RT?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
+19. **Stator winding single phase motor 97 PETIT RT?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
    a) Stator এর ভিতর  
    b) Rotor এর ভিতর  
    c) Stator এর বাহিরে  
    d) Rotor এর বাহিরে
 
-19. **Synchronous motor run in What type of power factor at under excitation** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
+20. **Synchronous motor run in What type of power factor at under excitation** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
    a) Unity  
    b) Lagging  
    c) Leading  
    d) None of these
 
-20. **What will be speed if pole no is increased in alternator?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
+21. **What will be speed if pole no is increased in alternator?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
    a) Increase  
    b) Decrease  
    c) Synchronous  
    d) None of these
 
-21. **Which device converts mechanical energy into electrical energy?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 175 (ET: N/A)]*  
+22. **Which device converts mechanical energy into electrical energy?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 175 (ET: N/A)]*  
    a) Solar cell  
    b) Motor  
    c) Generator  
    c) Chemical cell
 
-22. **The fact that the conductor carries more current on the surface of core is known as-** *[BPSC Assistant Maintenance Engineer 2019 compact it 191 (ET: N/A)]*  
+23. **The fact that the conductor carries more current on the surface of core is known as-** *[BPSC Assistant Maintenance Engineer 2019 compact it 191 (ET: N/A)]*  
    (a) Permeability  
    (b) Surface tension  
    (c) Corona  
    (d) skin effect
 
-23. **A transformer transforms ________.** *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 262 (ET: N/A)]*  
+24. **A transformer transforms ________.** *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 262 (ET: N/A)]*  
    a. Frequency  
    b. Voltage  
    c. Current  
    d. Voltage and Current
 
-24. **In 3-phase system, phase difference between two consecutive phases is:** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
-   ক) 60^{\circ}  
-   খ) 90^{\circ}  
-   গ) 120^{\circ}  
-   ঘ) 180^{\circ}
-
 ### Circuit Analysis & Network Theorems (20)
 
 #### Previous Year Questions (20)
 
-1. **In the given circuit, resistors of 10$\Omega$, 20$\Omega$, and 30$\Omega$ are connected in parallel, and a voltage source of 60V is applied across them. What is the equivalent current flowing from the voltage source?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xix (ET: DU)]*  
+1. **Power factor of a purely resistive circuit is:** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+   ক) 0  
+   খ) 0.5  
+   গ) 1  
+   ঘ) -1
+
+2. **An electrical circuit consists of a resistor R Ohm, inductor H Henry and capacitor C Farad which are connected in series. A voltage with frequency f is applied. Which relation is true during resonance?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+   ক) f^2 = \frac{1}{4\pi LC}  
+   খ) f^2 = \frac{1}{2\pi LC}  
+   গ) f = \frac{1}{\sqrt{LC}}  
+   ঘ) f = \frac{1}{2\pi\sqrt{LC}}
+
+3. **If voltage across a 10\Omega resistor is 20V, its current and power are:** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+   ক) 1A, 1W  
+   খ) 2A, 40W  
+   গ) 0.5A, 10W  
+   ঘ) 0.5A, 40W
+
+4. **In the given circuit, resistors of 10$\Omega$, 20$\Omega$, and 30$\Omega$ are connected in parallel, and a voltage source of 60V is applied across them. What is the equivalent current flowing from the voltage source?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xix (ET: DU)]*  
    (a) 8 A  
    (b) 9 A  
    (c) 11 A  
    (d) 12 A
 
-2. **Two resistors R1 and R2 are connected in parallel with R1 < R2. Choose all correct answers below. The total resistance of the combination below is: ______.** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 23 (ET: BIBM)]*  
+5. **Two resistors R1 and R2 are connected in parallel with R1 < R2. Choose all correct answers below. The total resistance of the combination below is: ______.** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 23 (ET: BIBM)]*  
    (a) less than R1  
    (b) less than R2  
    (c) greater than R2  
    (d) greater than 2*R2
 
-3. **একটি ঘরে ব্যবহৃত বৈদ্যুতিক যন্ত্রপাতি কিভাবে লাগানো থাকে?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
-   a) শ্রেণী সংযোগে  
-   b) শ্রেণী এবং সমান্তরাল উভয় সংযোগেই  
-   c) সমান্তরাল সংযোগে  
-   d) T-সংযোগে
-
-4. **The total charge entering a terminal is given by q=5t\sin 4\mu t\text{ mC}. What is the current at t=0.5\text{ S}?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
+6. **The total charge entering a terminal is given by q=5t\sin 4\mu t\text{ mC}. What is the current at t=0.5\text{ S}?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
    (ক) 3.142\text{ mA}  
    (খ) 31.42\text{ mA}  
    (গ) 28.37\text{ mA}  
    (ঘ) 8.34\text{ mA}
 
-5. **A certain amount of water is boiled by inserting a current carrying resistor in water. The heat energy required to boil the water is 99kJ. The current taken by the resistor is 5A at 220V. What is the time required to boil water?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 53 (ET: N/A)]*  
+7. **A certain amount of water is boiled by inserting a current carrying resistor in water. The heat energy required to boil the water is 99kJ. The current taken by the resistor is 5A at 220V. What is the time required to boil water?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 53 (ET: N/A)]*  
    (ক) 120\text{s}  
    (খ) 180\text{s}  
    (গ) 90\text{s}  
    (ঘ) 70\text{s}
 
-6. **Bulbs in street lighting are connected in ______.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*  
+8. **Bulbs in street lighting are connected in ______.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*  
    (ক) Parallel  
    (খ) Series  
    (গ) Series-parallel  
    (ঘ) End to end
 
-7. **কোন পরিবাহীর তারের ব্যাস দ্বিগুণ এবং দৈর্ঘ্য চারগুণ করা হলে উহার রোধ কত হবে?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
+9. **একটি ঘরে ব্যবহৃত বৈদ্যুতিক যন্ত্রপাতি কিভাবে লাগানো থাকে?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
+   a) শ্রেণী সংযোগে  
+   b) শ্রেণী এবং সমান্তরাল উভয় সংযোগেই  
+   c) সমান্তরাল সংযোগে  
+   d) T-সংযোগে
+
+10. **কোন পরিবাহীর তারের ব্যাস দ্বিগুণ এবং দৈর্ঘ্য চারগুণ করা হলে উহার রোধ কত হবে?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
    (ক) অর্ধেক  
    (খ) দ্বিগুণ  
    (গ) চারগুণ  
    (ঘ) একই থাকবে  
    **Ans: গ**
 
-8. **A circuit has two different voltage sources that are connected in a series-opposing form. If the sources are rated at 6V and 9V, what is the total source voltage?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 102 (ET: N/A)]*  
+11. **A circuit has two different voltage sources that are connected in a series-opposing form. If the sources are rated at 6V and 9V, what is the total source voltage?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 102 (ET: N/A)]*  
    (a) 3 V  
    (b) 16 V  
    (c) 7.5 V  
    (d) 8 V
 
-9. **একটি বাল্বে 60W-220V লেখা থাকলে তার রোধ কত ওহম?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
+12. **একটি বাল্বে 60W-220V লেখা থাকলে তার রোধ কত ওহম?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
    A. 16.36  
    B. 160.67  
    C. 280.36  
    D. 806.67
 
-10. **33 (ohm) resistor সার্কিটে 2amp তড়িৎপ্রবাহ চালিত হলে রেজিস্টারের ভোল্টেজ কত?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
+13. **33 (ohm) resistor সার্কিটে 2amp তড়িৎপ্রবাহ চালিত হলে রেজিস্টারের ভোল্টেজ কত?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
    A. 33 V  
    B. 66V  
    C. 80V  
    D. 132V
 
-11. **বর্তনীতে তড়িৎ প্রবাহে সৃষ্টি করে কোনটি?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
+14. **বর্তনীতে তড়িৎ প্রবাহে সৃষ্টি করে কোনটি?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
    A. প্রোটনের প্রবাহ  
    B. নিউট্রনের প্রবাহ  
    C. ইলেকট্রনের প্রবাহ  
    D. তাপের প্রবাহ
 
-12. **১০০ ওয়াটের একটি বৈদ্যুতিক বাতি প্রতিদিন ৭ ঘণ্টা জ্বললে ২০২০ সালের ফেব্রুয়ারী মাসে কত তড়িৎ শক্তি খরচ হবে?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
+15. **১০০ ওয়াটের একটি বৈদ্যুতিক বাতি প্রতিদিন ৭ ঘণ্টা জ্বললে ২০২০ সালের ফেব্রুয়ারী মাসে কত তড়িৎ শক্তি খরচ হবে?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
    A. 20.3k Wh  
    B. 203k Wh  
    C. 21.3k Wh  
    D. 290k Wh
 
-13. **১০০ ওয়াট ও ২০০ ভোল্ট বিশিষ্ট একটি বাতির রোধ কত?** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
+16. **১০০ ওয়াট ও ২০০ ভোল্ট বিশিষ্ট একটি বাতির রোধ কত?** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
    (ক) ১০০ ওহম  
    (খ) ২০০ ওহম  
    (গ) ৪০০ ওহম  
    (ঘ) ৫০ ওহম
 
-14. **A wire resistance is 12 ohms. If it is divided into two parts and the parts are then connected in a parallel combination what will be resistance?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 202 (ET: IBA)]*  
+17. **A wire resistance is 12 ohms. If it is divided into two parts and the parts are then connected in a parallel combination what will be resistance?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 202 (ET: IBA)]*  
    A. 3 ohm  
    B. 6 ohm  
    C. 12 ohm  
    D. 24 ohm
 
-15. **The concept of which Superposition theorem is based on-** *[BPSC Assistant Maintenance Engineer 2019 compact it 190 (ET: N/A)]*  
+18. **The concept of which Superposition theorem is based on-** *[BPSC Assistant Maintenance Engineer 2019 compact it 190 (ET: N/A)]*  
    (a) Reciprocity  
    (b) duality  
    (c) non-linearity  
    (d) linearity
 
-16. **A load is connected to a network. At the terminal to which the load is connected, R_{\text{th}}=10 and V_{\text{th}}=40\text{V}. The maximum possible power supplied to the load is-** *[BPSC Assistant Maintenance Engineer 2019 compact it 191 (ET: N/A)]*  
+19. **A load is connected to a network. At the terminal to which the load is connected, R_{\text{th}}=10 and V_{\text{th}}=40\text{V}. The maximum possible power supplied to the load is-** *[BPSC Assistant Maintenance Engineer 2019 compact it 191 (ET: N/A)]*  
    (a) 160\text{ W}  
    (b) 80\text{ W}  
    (c) 40\text{ W}  
    (d) 1\text{ W}
 
-17. **A power system is providing 200\text{ V ac at }25\text{ A}. The phase angle between current and voltage is 25^\circ. What is the power consumed by the system?** *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 262 (ET: N/A)]*  
+20. **A power system is providing 200\text{ V ac at }25\text{ A}. The phase angle between current and voltage is 25^\circ. What is the power consumed by the system?** *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 262 (ET: N/A)]*  
    a. 2113 w  
    b. 4531 w  
    c. 5517 w  
    d. 11831 w
-
-18. **Power factor of a purely resistive circuit is:** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
-   ক) 0  
-   খ) 0.5  
-   গ) 1  
-   ঘ) -1
-
-19. **An electrical circuit consists of a resistor R Ohm, inductor H Henry and capacitor C Farad which are connected in series. A voltage with frequency f is applied. Which relation is true during resonance?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
-   ক) f^2 = \frac{1}{4\pi LC}  
-   খ) f^2 = \frac{1}{2\pi LC}  
-   গ) f = \frac{1}{\sqrt{LC}}  
-   ঘ) f = \frac{1}{2\pi\sqrt{LC}}
-
-20. **If voltage across a 10\Omega resistor is 20V, its current and power are:** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
-   ক) 1A, 1W  
-   খ) 2A, 40W  
-   গ) 0.5A, 10W  
-   ঘ) 0.5A, 40W
 
 ### Transistors, Op-Amps & Amplifier Circuits (18)
 
@@ -405,77 +405,77 @@
 
 #### Previous Year Questions (12)
 
-1. **What does inductance depend on?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xix (ET: DU)]*  
+1. **Which element stores electrical energy in an electric field?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+   ক) inductor  
+   খ) capacitor  
+   গ) transformer  
+   ঘ) resistor
+
+2. **Which one is a passive electronic component?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+   ক) Transistor  
+   খ) Operational Amplifier  
+   গ) Resistor  
+   ঘ) SCR
+
+3. **What does inductance depend on?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xix (ET: DU)]*  
    (a) Number of turns in the coil  
    (b) Permeability of the core material  
    (c) Cross-sectional area of the coil  
    (d) All of the above
 
-2. **কোন পদার্থ দিয়ে ইনসুলেটর তৈরি করা হয়?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
+4. **কোন পদার্থ দিয়ে ইনসুলেটর তৈরি করা হয়?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
    a) স্টিল  
    b) কপার  
    c) পোরসেলিন  
    d) এলুমিনিয়াম
 
-3. **১ পিকো ফ্যারাডে = কত ফ্যারাডে?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
+5. **১ পিকো ফ্যারাডে = কত ফ্যারাডে?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
    (ক) 10^{-9}  
    (খ) 10^{-10}  
    (গ) 10^{-11}  
    (ঘ) 10^{-12}  
    **Ans: ঘ**
 
-4. **পাইজোইলেক্ট্রিক ইফেক্টও কারণ কি?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
+6. **পাইজোইলেক্ট্রিক ইফেক্টও কারণ কি?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
    (ক) ক্রিস্টাল উপর ম্যাগনেটিক ফিল্ডের প্রভাব  
    (খ) দুটি ক্রিস্টালের সংযোগস্থলে তাপ প্রভাব  
    (গ) ক্রিস্টালের উপর চাপ প্রয়োগ  
    (ঘ) ক্রিস্টালের সাথে ভেজাল মিশ্রণ  
    **Ans: গ**
 
-5. **ইন্ডাক্টরের ইন্ডাক্টেন্স নিম্নের কোনটির উপর নির্ভর করেনা?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)]*  
+7. **ইন্ডাক্টরের ইন্ডাক্টেন্স নিম্নের কোনটির উপর নির্ভর করেনা?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)]*  
    (ক) ব্যবহৃত কোরের প্রস্থচ্ছেদের ক্ষেত্রফল  
    (খ) ব্যবহৃত তারের প্যাচ সংখ্যা  
    (গ) ব্যবহৃত তারের পুরুত্ব  
    (ঘ) ব্যবহৃত কোরের দৈর্ঘ্য  
    **Ans: গ**
 
-6. **নিচের কোন সেলটি শুষ্ক কিন্তু পুনরায় চার্জযোগ্য?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*  
+8. **নিচের কোন সেলটি শুষ্ক কিন্তু পুনরায় চার্জযোগ্য?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*  
    (ক) নিকেল-ক্যাডমিয়াম  
    (খ) মারকারি  
    (গ) লেড এসিড  
    (ঘ) সোলার  
    **Ans: ক**
 
-7. **দুইটি সমান্তরাল পরিবাহী কে কোন অপরিবাহী দ্বারা পৃথক করা হলে তাকে কি বলে?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*
+9. **দুইটি সমান্তরাল পরিবাহী কে কোন অপরিবাহী দ্বারা পৃথক করা হলে তাকে কি বলে?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*
 
-8. **ইন্ডাক্টরের ইন্ডাক্টেন্স নিম্নের কোনটির উপর নির্ভর করে না?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
+10. **ইন্ডাক্টরের ইন্ডাক্টেন্স নিম্নের কোনটির উপর নির্ভর করে না?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
    (ক) ব্যবহৃত কোরের প্রস্থচ্ছেদের ক্ষেত্রফল  
    (খ) ব্যবহৃত তারের প্যাচ সংখ্যা  
    (গ) ব্যবহৃত তারের পুরুত্ব  
    (ঘ) ব্যবহৃত কোরের দৈর্ঘ্য
 
-9. **নিচের কোন সেলটি শুষ্ক কিন্তু পুনরায় চার্জযোগ্য?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
+11. **নিচের কোন সেলটি শুষ্ক কিন্তু পুনরায় চার্জযোগ্য?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
    (ক) নিকেল-ক্যাডমিয়াম  
    (খ) মার্কারি  
    (গ) লোড এসিড  
    (ঘ) সোলার
 
-10. **কোন ধরনের ম্যাটেরিয়ালের Permeability স্পেস এর তুলনায় কম?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
+12. **কোন ধরনের ম্যাটেরিয়ালের Permeability স্পেস এর তুলনায় কম?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
    a) Ferromagnetic  
    b) Paramagnetic  
    c) Diamagnetic  
    d) Bipolar
-
-11. **Which element stores electrical energy in an electric field?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
-   ক) inductor  
-   খ) capacitor  
-   গ) transformer  
-   ঘ) resistor
-
-12. **Which one is a passive electronic component?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
-   ক) Transistor  
-   খ) Operational Amplifier  
-   গ) Resistor  
-   ঘ) SCR
 
 ### Semiconductor Devices & Diodes (11)
 
@@ -587,59 +587,59 @@
 
 #### Previous Year Questions (15)
 
-1. **কোনো সাইকেলকে কম্বাইন্ড সাইকেলে রূপান্তর করতে নিচের কোনটির প্রয়োজন হয়?** *[EGCB Sub-Assistant Engineer (ICT) 2022 compact it 64 (ET: BUET)]*  
-   (ক) গ্যাস টারবাইন  
-   (খ) স্টিম টারবাইন  
-   (গ) কোল টারবাইন  
-   (ঘ) হাইড্রো টারবাই
-
-2. **নিউক্লিয়ার পাওয়ার প্লান্টের পাওয়ার ট্রান্সমিশনের জন্য সর্বোচ্চ কত ট্রান্সমিশন ভোল্টেজ ব্যবহার করা হবে?** *[EGCB Sub-Assistant Engineer (ICT) 2022 compact it 64 (ET: BUET)]*  
-   (ক) ১৩৩ কেভি  
-   (খ) ৩৩ কেভি  
-   (গ) ২৩০ কেভি  
-   (ঘ) ৪০০ কেভি
-
-3. **নিউক্লিয়ার পাওয়ার প্লান্টের পাওয়ার ইউনিটের আয়ুষ্কাল কত?** *[EGCB Sub-Assistant Engineer (ICT) 2022 compact it 64 (ET: BUET)]*  
-   (ক) ৪০ বছর  
-   (খ) ৫০ বছর  
-   (গ) ৬০ বছর  
-   (ঘ) ৭০ বছর।
-
-4. **নিউক্লিয়ার পাওয়ার প্ল্যান্টের পাওয়ার ট্রান্সমিশনের জন্য সর্বোচ্চ ট্রান্সমিশন ভোল্টেজ কত? **Ans: 400KB**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
-
-5. **নিউক্লিয়ার পাওয়ার প্ল্যান্টের “পাওয়ার ইউনিট” এর আয়ুষ্কাল কত বছর? **Ans: 50 Year**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
-
-6. **কোনো সাইকেলকে কম্বাইন্ড সাইকেলে রূপান্তর করতে নিচের কোন টারবাইনের প্রয়োজন হয়? **Ans: গ্যাস টারবাইন**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
-
-7. **তাপ শক্তিকে যান্ত্রিক শক্তিতে রূপান্তর করা হয় কীভাবে?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
-   a) অন্তর্দাহ ইঞ্জিনের সাহায্যে  
-   b) স্টিম টারবাইনের সাহায্যে  
-   c) গ্যাস টারবাইনের সাহায্যে  
-   d) উপরের সবগুলোটি।
-
-8. **For the protection of transformer, harmonic restraint is used to guard against ______.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 53 (ET: N/A)]*  
+1. **For the protection of transformer, harmonic restraint is used to guard against ______.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 53 (ET: N/A)]*  
    (ক) Magnetizing inrush current  
    (খ) Unbalanced operation  
    (গ) Lightning  
    (ঘ) Switching over voltage
 
-9. **A 4-pole 50Hz induction motor running at 1300 rpm. The speed of stator magnetic field with respect to rotor is ______.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 53 (ET: N/A)]*  
+2. **A 4-pole 50Hz induction motor running at 1300 rpm. The speed of stator magnetic field with respect to rotor is ______.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 53 (ET: N/A)]*  
    (ক) 1500\text{rpm}  
    (খ) 200\text{ rpm}  
    (গ) 1300\text{ rpm}  
    (ঘ) 300\text{ rpm}
 
-10. **A nuclear power plant is invariably used as a ______ plant.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
+3. **A nuclear power plant is invariably used as a ______ plant.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
    (ক) Peak load  
    (খ) Base load  
    (গ) Standby  
    (ঘ) Spinning reserve
 
-11. **In a 3-phase power measurement by two-wattmeters method, both wattmeters have identical reading. The power factor of the load is ______.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*  
+4. **In a 3-phase power measurement by two-wattmeters method, both wattmeters have identical reading. The power factor of the load is ______.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*  
    (ক) Unity  
    (খ) 0.8 lagging  
    (গ) 0.8 leading  
    (ঘ) Zero
+
+5. **কোনো সাইকেলকে কম্বাইন্ড সাইকেলে রূপান্তর করতে নিচের কোনটির প্রয়োজন হয়?** *[EGCB Sub-Assistant Engineer (ICT) 2022 compact it 64 (ET: BUET)]*  
+   (ক) গ্যাস টারবাইন  
+   (খ) স্টিম টারবাইন  
+   (গ) কোল টারবাইন  
+   (ঘ) হাইড্রো টারবাই
+
+6. **নিউক্লিয়ার পাওয়ার প্লান্টের পাওয়ার ট্রান্সমিশনের জন্য সর্বোচ্চ কত ট্রান্সমিশন ভোল্টেজ ব্যবহার করা হবে?** *[EGCB Sub-Assistant Engineer (ICT) 2022 compact it 64 (ET: BUET)]*  
+   (ক) ১৩৩ কেভি  
+   (খ) ৩৩ কেভি  
+   (গ) ২৩০ কেভি  
+   (ঘ) ৪০০ কেভি
+
+7. **নিউক্লিয়ার পাওয়ার প্লান্টের পাওয়ার ইউনিটের আয়ুষ্কাল কত?** *[EGCB Sub-Assistant Engineer (ICT) 2022 compact it 64 (ET: BUET)]*  
+   (ক) ৪০ বছর  
+   (খ) ৫০ বছর  
+   (গ) ৬০ বছর  
+   (ঘ) ৭০ বছর।
+
+8. **নিউক্লিয়ার পাওয়ার প্ল্যান্টের পাওয়ার ট্রান্সমিশনের জন্য সর্বোচ্চ ট্রান্সমিশন ভোল্টেজ কত? **Ans: 400KB**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
+
+9. **নিউক্লিয়ার পাওয়ার প্ল্যান্টের “পাওয়ার ইউনিট” এর আয়ুষ্কাল কত বছর? **Ans: 50 Year**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
+
+10. **কোনো সাইকেলকে কম্বাইন্ড সাইকেলে রূপান্তর করতে নিচের কোন টারবাইনের প্রয়োজন হয়? **Ans: গ্যাস টারবাইন**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
+
+11. **তাপ শক্তিকে যান্ত্রিক শক্তিতে রূপান্তর করা হয় কীভাবে?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
+   a) অন্তর্দাহ ইঞ্জিনের সাহায্যে  
+   b) স্টিম টারবাইনের সাহায্যে  
+   c) গ্যাস টারবাইনের সাহায্যে  
+   d) উপরের সবগুলোটি।
 
 12. **The speed of a DC shunt motor is required to be more than full load speed. This is possible by-** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 46 (ET: N/A)]*  
    (ক) reducing the field current  
@@ -762,32 +762,32 @@
 
 ### Previous Year Questions (5)
 
-1. **What is the Work of a Rectifier?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xviii (ET: DU)]*  
+1. **The device used for AC to DC conversion is:** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+   ক) Inverter  
+   খ) Oscillator  
+   গ) Rectifier  
+   ঘ) Transformer
+
+2. **What is the Work of a Rectifier?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xviii (ET: DU)]*  
    (a) Converts DC to AC  
    (b) Converts AC to DC  
    (c) Stores Electrical Energy  
    (d) Increases Voltage
 
-2. **Zener diode is a _____ conducting device.** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xix (ET: DU)]*  
+3. **Zener diode is a _____ conducting device.** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xix (ET: DU)]*  
    (a) Unidirectional  
    (b) Bidirectional  
    (c) Multidirectional  
    (d) Tri-directional
 
-3. **What should be true for a Zener Diode?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xix (ET: DU)]*  
+4. **What should be true for a Zener Diode?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xix (ET: DU)]*  
    (a) Reverse bias for amplifying  
    (b) Operates in forward bias only  
    (c) Works in reverse breakdown region  
    (d) Used for rectification
 
-4. **Which device is need to converts AC to DC?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxii (ET: DU)]*  
+5. **Which device is need to converts AC to DC?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxii (ET: DU)]*  
    (a) Transformer  
    (b) Rectifier  
    (c) Inverter  
    (d) Amplifier
-
-5. **The device used for AC to DC conversion is:** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
-   ক) Inverter  
-   খ) Oscillator  
-   গ) Rectifier  
-   ঘ) Transformer

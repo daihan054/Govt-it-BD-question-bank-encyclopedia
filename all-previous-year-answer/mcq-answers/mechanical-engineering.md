@@ -29,78 +29,7 @@
 
 #### Previous Year Questions (9)
 
-1. **একটি হিমায়ন চক্রের হিমায়ক কর্তৃক তাপ শোষিত হয়** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
-   (ক) কন্ডেন্সারে  
-   (খ) ইভাপোরেটরে  
-   (গ) কম্প্রেসরে  
-   (ঘ) থ্রোটল ভালবে
-
-   answer: খ — ইভাপোরেটরে  
-   explanation: The refrigerant absorbs heat from the cold space as it evaporates in the evaporator coil; it rejects that heat in the condenser.
-
-2. **এক বায়ুমন্ডলীয় চাপ সমান-** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
-   (ক) ১৪.৭ কেজি/সে.মি  
-   (খ) ১ কেজি/মি.  
-   (গ) ১.০৩৩ কেজি/সে.মি  
-   (ঘ) ১.০৩৩ কেজি/মি
-
-   answer: গ — ১.০৩৩ কেজি/সে.মি  
-   explanation: One standard atmosphere is 1.033 kgf/cm², equal to 14.7 psi or 101.325 kPa.
-
-3. **IC ইঞ্জিনের জ্বালানী দহন ঘটে-** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
-   (ক) সিলিন্ডারের বাইরে  
-   (খ) সিলিন্ডারের অভ্যন্তরে  
-   (গ) কোথাও দহন ঘটে না  
-   (ঘ) উপরের কোনটি নয়।
-
-   answer: খ — সিলিন্ডারের অভ্যন্তরে  
-   explanation: In an internal combustion engine the fuel burns inside the cylinder and the expanding gases push the piston directly.
-
-4. **যে কোন মুহূর্তে বয়লারের পানির সঠিক লেভেল জানা যায় যে যন্ত্রের সাহায্যে সেটি হল-** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
-   (ক) ওয়াটার লেভেল ইন্ডিকেটর  
-   (খ) ফিড চেক ভালব  
-   (গ) ব্লো অফ-কক  
-   (ঘ) স্টপ ভালব
-
-   answer: ক — ওয়াটার লেভেল ইন্ডিকেটর  
-   explanation: The water level indicator (gauge glass) shows the boiler water level at any moment, which is a mandatory safety fitting.
-
-5. **ডোমেস্টিক রেফ্রিজারেটরের কো-এফিসিয়েন্ট অফ পারফরমেন্স (COP) হলো-** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
-   (ক) ১.০ এর সমান  
-   (খ) ১.০ কম  
-   (গ) ১.০ এর বেশি  
-   (ঘ) ক, খ, গ এর যে কোন মান
-
-   answer: গ — ১.০ এর বেশি  
-   explanation: A domestic refrigerator moves more heat than the work it consumes, so its COP is typically 2 to 4.
-
-6. **কোনটি নন-পজিটিভ ডিসপ্লেসমেন্ট কম্প্রেসর** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
-   (ক) রেসিপ্রোকেটিং কম্প্রেসর  
-   (খ) সেন্ট্রিফিউগাল কম্প্রেসর  
-   (গ) এক্সিয়াল কম্প্রেসর  
-   (ঘ) খ ও গ উভয়টি সঠিক
-
-   answer: ঘ — খ ও গ উভয়টি সঠিক  
-   explanation: Centrifugal and axial compressors raise pressure dynamically with rotating blades, so both are non-positive-displacement machines.
-
-7. **থার্মোডাইনামিক্স এর প্রথম সূত্রটি কোন সমীকরণ দ্বারা প্রকাশ করা হয়।** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
-   (ক) W = JH  
-   (খ) H = JW  
-   (গ) W = J + H  
-   (ঘ) H = J + W
-
-   answer: ক — W = JH  
-   explanation: The first law in this form states that work and heat are equivalent, with J the mechanical equivalent of heat.
-
-8. **একটি গ্যাসের রুদ্ধতাপীয় প্রসারণ কোন সূত্র দ্বারা প্রকাশ করা হয়-** *[BPSC Senior Instructor (MEW) 2021 compact it 147 (ET: N/A)]*  
-   (a) \text{PV} = \text{constant}  
-   (b) \text{PV}^\gamma = \text{constant}  
-   (c) \text{PV}^\alpha = \text{constant}  
-   (d) \text{PV}^\circ = \text{constant}
-   answer: b — PV^γ = constant  
-   explanation: In an adiabatic process no heat is exchanged, and the pressure-volume relation follows PV^γ = constant with γ = Cp/Cv.
-
-9. **আপেক্ষিক তাপের একক কি ?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 46]]*
+1. **আপেক্ষিক তাপের একক কি ?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 46]]*
    ক. \text{J/Kg}
    খ. \text{Pa-5}
    গ. \text{J/Kg-K}
@@ -109,20 +38,82 @@
    answer: গ — J/Kg-K
    explanation: Specific heat capacity is the amount of heat energy required to raise the temperature of a substance per unit of mass, measured in J/(kg·K).
 
+2. **একটি হিমায়ন চক্রের হিমায়ক কর্তৃক তাপ শোষিত হয়** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
+   (ক) কন্ডেন্সারে  
+   (খ) ইভাপোরেটরে  
+   (গ) কম্প্রেসরে  
+   (ঘ) থ্রোটল ভালবে
+
+   answer: খ — ইভাপোরেটরে  
+   explanation: The refrigerant absorbs heat from the cold space as it evaporates in the evaporator coil; it rejects that heat in the condenser.
+
+3. **এক বায়ুমন্ডলীয় চাপ সমান-** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
+   (ক) ১৪.৭ কেজি/সে.মি  
+   (খ) ১ কেজি/মি.  
+   (গ) ১.০৩৩ কেজি/সে.মি  
+   (ঘ) ১.০৩৩ কেজি/মি
+
+   answer: গ — ১.০৩৩ কেজি/সে.মি  
+   explanation: One standard atmosphere is 1.033 kgf/cm², equal to 14.7 psi or 101.325 kPa.
+
+4. **IC ইঞ্জিনের জ্বালানী দহন ঘটে-** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
+   (ক) সিলিন্ডারের বাইরে  
+   (খ) সিলিন্ডারের অভ্যন্তরে  
+   (গ) কোথাও দহন ঘটে না  
+   (ঘ) উপরের কোনটি নয়।
+
+   answer: খ — সিলিন্ডারের অভ্যন্তরে  
+   explanation: In an internal combustion engine the fuel burns inside the cylinder and the expanding gases push the piston directly.
+
+5. **যে কোন মুহূর্তে বয়লারের পানির সঠিক লেভেল জানা যায় যে যন্ত্রের সাহায্যে সেটি হল-** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
+   (ক) ওয়াটার লেভেল ইন্ডিকেটর  
+   (খ) ফিড চেক ভালব  
+   (গ) ব্লো অফ-কক  
+   (ঘ) স্টপ ভালব
+
+   answer: ক — ওয়াটার লেভেল ইন্ডিকেটর  
+   explanation: The water level indicator (gauge glass) shows the boiler water level at any moment, which is a mandatory safety fitting.
+
+6. **ডোমেস্টিক রেফ্রিজারেটরের কো-এফিসিয়েন্ট অফ পারফরমেন্স (COP) হলো-** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
+   (ক) ১.০ এর সমান  
+   (খ) ১.০ কম  
+   (গ) ১.০ এর বেশি  
+   (ঘ) ক, খ, গ এর যে কোন মান
+
+   answer: গ — ১.০ এর বেশি  
+   explanation: A domestic refrigerator moves more heat than the work it consumes, so its COP is typically 2 to 4.
+
+7. **কোনটি নন-পজিটিভ ডিসপ্লেসমেন্ট কম্প্রেসর** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
+   (ক) রেসিপ্রোকেটিং কম্প্রেসর  
+   (খ) সেন্ট্রিফিউগাল কম্প্রেসর  
+   (গ) এক্সিয়াল কম্প্রেসর  
+   (ঘ) খ ও গ উভয়টি সঠিক
+
+   answer: ঘ — খ ও গ উভয়টি সঠিক  
+   explanation: Centrifugal and axial compressors raise pressure dynamically with rotating blades, so both are non-positive-displacement machines.
+
+8. **থার্মোডাইনামিক্স এর প্রথম সূত্রটি কোন সমীকরণ দ্বারা প্রকাশ করা হয়।** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
+   (ক) W = JH  
+   (খ) H = JW  
+   (গ) W = J + H  
+   (ঘ) H = J + W
+
+   answer: ক — W = JH  
+   explanation: The first law in this form states that work and heat are equivalent, with J the mechanical equivalent of heat.
+
+9. **একটি গ্যাসের রুদ্ধতাপীয় প্রসারণ কোন সূত্র দ্বারা প্রকাশ করা হয়-** *[BPSC Senior Instructor (MEW) 2021 compact it 147 (ET: N/A)]*  
+   (a) \text{PV} = \text{constant}  
+   (b) \text{PV}^\gamma = \text{constant}  
+   (c) \text{PV}^\alpha = \text{constant}  
+   (d) \text{PV}^\circ = \text{constant}
+   answer: b — PV^γ = constant  
+   explanation: In an adiabatic process no heat is exchanged, and the pressure-volume relation follows PV^γ = constant with γ = Cp/Cv.
+
 ### Off-topic / Misplaced (2)
 
 #### Previous Year Questions (2)
 
-1. **Which one is the first search engine? [ বিশ্বের প্রথম সার্চ ইঞ্জিন কোনটি? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 347]]*  
-   (a) Google  
-   (b) Archie  
-   (c) Alta vista  
-   (d) WAIS
-
-   answer: b — Archie  
-   explanation: Archie, created in 1990, indexed FTP file listings and is regarded as the first internet search engine.
-
-2. **'একুশ মানে মাথা নত না করা' এই প্রতিজ্ঞা কে করেছেন?** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 447]]*  
+1. **'একুশ মানে মাথা নত না করা' এই প্রতিজ্ঞা কে করেছেন?** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 447]]*  
    ক) আবুল ফজল  
    খ) শেখর আহমদ  
    গ) অর্থ অপুর্বর  
@@ -130,6 +121,15 @@
 
    answer: ক — আবুল ফজল  
    explanation: Abul Fazal wrote the line "একুশ মানে মাথা নত না করা" about the spirit of the Language Movement.
+
+2. **Which one is the first search engine? [ বিশ্বের প্রথম সার্চ ইঞ্জিন কোনটি? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 347]]*  
+   (a) Google  
+   (b) Archie  
+   (c) Alta vista  
+   (d) WAIS
+
+   answer: b — Archie  
+   explanation: Archie, created in 1990, indexed FTP file listings and is regarded as the first internet search engine.
 
 ## Engineering Mechanics & Strength of Materials (10)
 
@@ -274,16 +274,7 @@
    answer: খ — Elastomer  
    explanation: Rubber is an elastomer — a polymer that stretches greatly and returns to its original shape.
 
-6. **কোন ধাতুর Ductility সর্বোচ্চ?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
-   (ক) Mild steel  
-   (খ) Copper  
-   (গ) Zinc  
-   (ঘ) Aluminum
-
-   answer: খ — Copper  
-   explanation: Copper's face-centred cubic structure lets it deform a great deal before fracture, making it the most ductile of the four.
-
-7. **কোনটি Mechanical Property?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
+6. **কোনটি Mechanical Property?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
    (ক) Density  
    (খ) Thermal conductivity  
    (গ) Hardness  
@@ -292,20 +283,20 @@
    answer: গ — Hardness  
    explanation: Hardness measures resistance to indentation and wear, which is a mechanical property; density, thermal conductivity and porosity are physical properties.
 
+7. **কোন ধাতুর Ductility সর্বোচ্চ?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
+   (ক) Mild steel  
+   (খ) Copper  
+   (গ) Zinc  
+   (ঘ) Aluminum
+
+   answer: খ — Copper  
+   explanation: Copper's face-centred cubic structure lets it deform a great deal before fracture, making it the most ductile of the four.
+
 ## Machining & Workshop Practice (6)
 
 ### Previous Year Questions (6)
 
-1. **ড্রিলিং মেশিন কর্তৃক কোন অপারেশন সম্পন্ন করা হয়-** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
-   (ক) Spot facing  
-   (খ) Reaming  
-   (গ) Boring  
-   (ঘ) সবকটি
-
-   answer: ঘ — সবকটি  
-   explanation: A drilling machine can also perform spot facing, reaming, boring, counterboring and tapping with the right tool.
-
-2. **টুল ম্যাটেরিয়াল হিসেবে ব্যবহৃত হয়-** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
+1. **টুল ম্যাটেরিয়াল হিসেবে ব্যবহৃত হয়-** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
    (ক) টুল স্টিল  
    (খ) কার্বন স্টিল  
    (গ) সিরামিক স্টিল  
@@ -314,7 +305,7 @@
    answer: ক — টুল স্টিল  
    explanation: Tool steel is hardened high-carbon alloy steel that keeps a cutting edge under heat and pressure.
 
-3. **Screw thread Gi Major Dia. I Minor dia. এর পার্থক্য-** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
+2. **Screw thread Gi Major Dia. I Minor dia. এর পার্থক্য-** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
    (ক) Depth of thread  
    (খ) Depth of teeth  
    (গ) Pitch  
@@ -323,7 +314,7 @@
    answer: ক — Depth of thread  
    explanation: The major and minor diameters differ by twice the thread depth, so the depth of thread is what separates them radially. 
 
-4. **Planer Machine এ কার্যবস্তু-** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
+3. **Planer Machine এ কার্যবস্তু-** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
    (ক) স্থির থাকে  
    (খ) চলমান থাকে  
    (গ) উভয়ই চলমান থাকে  
@@ -332,7 +323,7 @@
    answer: খ — চলমান থাকে  
    explanation: On a planer the table carrying the workpiece reciprocates while the tool stays fixed and feeds sideways; a shaper is the opposite.
 
-5. **নাট ও বোল্ট কর্তৃক গঠিত জোড়া হলো-** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
+4. **নাট ও বোল্ট কর্তৃক গঠিত জোড়া হলো-** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
    (ক) টার্নিং জোড়া  
    (খ) রোলিং জোড়া  
    (গ) স্ক্রু জোড়া  
@@ -341,7 +332,7 @@
    answer: গ — স্ক্রু জোড়া  
    explanation: A nut on a bolt turns and advances along the axis at the same time, which is a screw pair.
 
-6. **Dead centre কোন মেশিনে থাকে?** *[BPSC Senior Instructor (MEW) 2021 compact it 147 (ET: N/A)]*  
+5. **Dead centre কোন মেশিনে থাকে?** *[BPSC Senior Instructor (MEW) 2021 compact it 147 (ET: N/A)]*  
    (a) Lathe  
    (b) Shaper  
    (c) Milling  
@@ -349,6 +340,15 @@
 
    answer: a — Lathe  
    explanation: The dead centre sits in the tailstock of a lathe and supports the free end of the workpiece without rotating.
+
+6. **ড্রিলিং মেশিন কর্তৃক কোন অপারেশন সম্পন্ন করা হয়-** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
+   (ক) Spot facing  
+   (খ) Reaming  
+   (গ) Boring  
+   (ঘ) সবকটি
+
+   answer: ঘ — সবকটি  
+   explanation: A drilling machine can also perform spot facing, reaming, boring, counterboring and tapping with the right tool.
 
 ## Industrial & Production Engineering (3)
 

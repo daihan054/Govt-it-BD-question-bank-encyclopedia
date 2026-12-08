@@ -24,7 +24,16 @@
 
 ### Previous Year Questions (16)
 
-1. **Which of the following is the root tag of the HTML document?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 6 (ET: BIBM)]*  
+1. **Which one of the following is the full form of URL?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+    ক) Uniform Resource Locator  
+    খ) Uniform Resource Link  
+    গ) Uniform Reference Link  
+    ঘ) Uniform Record Locator
+
+    answer: ক — Uniform Resource Locator  
+    explanation: `URL`-এর পূর্ণরূপ হলো `Uniform Resource Locator`।
+
+2. **Which of the following is the root tag of the HTML document?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 6 (ET: BIBM)]*  
    a) <body>  
    b) <head>  
    c) <title>  
@@ -33,7 +42,7 @@
    answer: d — <html>  
    explanation: Everything in the document sits inside the <html> element, which is the root of the tree.
 
-2. **How to create an unordered list (a list with the list items in bullets) in HTML?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 6 (ET: BIBM)]*  
+3. **How to create an unordered list (a list with the list items in bullets) in HTML?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 6 (ET: BIBM)]*  
    a) <ul>  
    b) <ol>  
    c) <li>  
@@ -42,13 +51,13 @@
    answer: a — <ul>  
    explanation: <ul> creates an unordered (bulleted) list, with each item in an <li>.
 
-3. **What is the popular way to linking many documents?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
+4. **What is the popular way to linking many documents?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
    **Ans:** hyperlink
 
    answer: Hyperlink  
    explanation: A hyperlink, written with the anchor tag <a href="...">, connects one document to another so users can jump between them.
 
-4. **URL stands for–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 130 (ET: N/A)]*  
+5. **URL stands for–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 130 (ET: N/A)]*  
    a) Universal Resource Locator  
    b) Uniform Resource Locator  
    c) Unique Resource Locator  
@@ -57,7 +66,7 @@
    answer: b — Uniform Resource Locator  
    explanation: A URL gives the uniform address of a resource — its scheme, host and path.
 
-5. **XSLT processors evaluate each statement in the context of the match that has been made. That is, XSLT processors are:** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 113 (ET: N/A)]*  
+6. **XSLT processors evaluate each statement in the context of the match that has been made. That is, XSLT processors are:** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 113 (ET: N/A)]*  
    a) Context oriented  
    b) Procedural oriented  
    c) Object oriented  
@@ -66,7 +75,7 @@
    answer: a — Context oriented  
    explanation: XSLT evaluates each instruction relative to the current node it has matched, so the context node determines the result.
 
-6. **Suppose you are using an HTML browser at a client machine C to access a static HTML webpage hosted in a HTTP server S. The page contains exactly one static embedded image which also resides at S. Assuming no web caching which of the following is correct when you load the webpage along with the embedded image?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 85 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 183 (ET: N/A)]*  
+7. **Suppose you are using an HTML browser at a client machine C to access a static HTML webpage hosted in a HTTP server S. The page contains exactly one static embedded image which also resides at S. Assuming no web caching which of the following is correct when you load the webpage along with the embedded image?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 85 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 183 (ET: N/A)]*  
    a. C need to send at least 2 HTTP requests to S using two different TCP connection.  
    b. C need to send at least 2 HTTP requests to S but a single TCP connection is sufficient.  
    c. A single HTTP request is sufficient without using any TCP connection from C to S.  
@@ -75,7 +84,7 @@
    answer: b — C need to send at least 2 HTTP requests to S but a single TCP connection is sufficient  
    explanation: The page and the image are separate resources needing separate GETs, but HTTP/1.1 keeps the connection alive so one TCP connection carries both.
 
-7. **Which one is the first search engine?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 160 (ET: N/A)]*  
+8. **Which one is the first search engine?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 160 (ET: N/A)]*  
    A) Google  
    B) Archie  
    C) Alta vista  
@@ -84,7 +93,7 @@
    answer: B — Archie  
    explanation: Archie, built in 1990, indexed FTP file listings and is regarded as the first internet search engine.
 
-8. **The newest version of HTML is:** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 161 (ET: N/A)]*  
+9. **The newest version of HTML is:** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 161 (ET: N/A)]*  
    A) WML  
    B) HTML5  
    C) XSL  
@@ -93,7 +102,7 @@
    answer: B — HTML5  
    explanation: HTML5 is the current standard, adding native audio, video, canvas and semantic elements.
 
-9. **When a web browser interacts with a web server, the following actions take place?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 183 (ET: N/A)]*  
+10. **When a web browser interacts with a web server, the following actions take place?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 183 (ET: N/A)]*  
    A1: The web browser requests a webpage using HTTP.  
    A2: The web browser establishes a TCP connection with the web server.  
    A3: The web server sends the requested webpage using HTTP.  
@@ -107,7 +116,7 @@
    answer: a — A4, A2, A1, A3  
    explanation: The browser first resolves the name through DNS, then opens a TCP connection, sends the HTTP request and finally receives the response.
 
-10. **Which HTML attribute is used to hide characters of an input password?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 156 (ET: DU)]*  
+11. **Which HTML attribute is used to hide characters of an input password?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 156 (ET: DU)]*  
    a) href  
    b) type  
    c) tyle  
@@ -116,7 +125,7 @@
    answer: b — type  
    explanation: Setting type="password" on an input makes the browser mask the characters as they are typed.
 
-11. **Which of the followings is not a built-in HTML tag?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 157 (ET: DU)]*  
+12. **Which of the followings is not a built-in HTML tag?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 157 (ET: DU)]*  
    a) <script>  
    b) <form>  
    c) <html>  
@@ -125,7 +134,7 @@
    answer: d — All of these are valid built-in HTML tags  
    explanation: <script>, <form> and <html> are all standard HTML elements.
 
-12. **Which of the following converts the documents written by HTML?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
+13. **Which of the following converts the documents written by HTML?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
    A. Browser  
    B. FTP  
    C. HTPP  
@@ -134,7 +143,7 @@
    answer: A. Browser  
    explanation: The browser parses the HTML and renders it as the formatted page the user sees.
 
-13. **A nonstandard HTML extension that causes scrolling text to appear as pan of a Web page is-** *[Combined Bank Senior Officer (IT) 2018 compact it 221 (ET: DU)]*  
+14. **A nonstandard HTML extension that causes scrolling text to appear as pan of a Web page is-** *[Combined Bank Senior Officer (IT) 2018 compact it 221 (ET: DU)]*  
    A) DHCP  
    B) mask off  
    C) Dhrystone  
@@ -143,7 +152,7 @@
    answer: D — marquee  
    explanation: <marquee> was a non-standard tag that scrolled text across the page; it is deprecated and CSS animation replaces it.
 
-14. **Which of the following tags is used to create a paragraph in HTML?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 250 (ET: N/A)]*  
+15. **Which of the following tags is used to create a paragraph in HTML?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 250 (ET: N/A)]*  
    A) <para>content</para>  
    B) <cont>para</cont>  
    C) <p> content</p>  
@@ -152,7 +161,7 @@
    answer: C — <p> content</p>  
    explanation: The <p> element marks a paragraph of text.
 
-15. **One advantage of XML compared to HTML is ________** *[Bangladesh Bank Assistant Programmer 2011 compact it 272 (ET: N/A)]*  
+16. **One advantage of XML compared to HTML is ________** *[Bangladesh Bank Assistant Programmer 2011 compact it 272 (ET: N/A)]*  
    a. XML works on more platforms  
    b. XML is suited to using webpage as frontend to database  
    c. XML was designed for portable phone  
@@ -160,15 +169,6 @@
 
    answer: b — XML is suited to using webpage as frontend to database  
    explanation: XML separates data from presentation and carries self-describing structured content, which makes it good for exchanging database records.
-
-16. **Which one of the following is the full form of URL?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
-    ক) Uniform Resource Locator  
-    খ) Uniform Resource Link  
-    গ) Uniform Reference Link  
-    ঘ) Uniform Record Locator
-
-    answer: ক — Uniform Resource Locator  
-    explanation: `URL`-এর পূর্ণরূপ হলো `Uniform Resource Locator`।
 
 ## PHP & Server-Side (9)
 
@@ -344,14 +344,14 @@
 
 ### Previous Year Questions (7)
 
-1. **Between a client and a web server, which of the following used for inspecting the data that is sent from the client to the web server and blocking attacks such as SQL injection?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 100 (ET: N/A)]*  
-   (a) Cluster configuration  
-   (b) Load balancing function  
-   (c) SSL-VPN function  
-   (d) WAF
+1. **Which data format is commonly used in REST API communication?** *[Assistant Maintenance Engineer 28-11-2026]*  
+   A) CSV  
+   B) XML  
+   C) JSON  
+   D) BSON
 
-   answer: d — WAF  
-   explanation: A Web Application Firewall inspects HTTP traffic at the application layer and blocks SQL injection, XSS and similar attacks.
+   answer: C — JSON  
+   explanation: JSON is a widely used lightweight, human-readable data-interchange format for REST APIs.
 
 2. **Which one of the following statements with respect to REST API is false?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 102 (ET: N/A)]*  
    (a) A REST API would use a GET request to retrieve a record  
@@ -362,7 +362,16 @@
    answer: d — None of the above statements is false  
    explanation: REST uses GET to read, DELETE to remove, and works over plain HTTP so any HTTP client can call it — all three statements are true.
 
-3. **Which is the lightweight message format?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 168 (ET: N/A)]*  
+3. **Between a client and a web server, which of the following used for inspecting the data that is sent from the client to the web server and blocking attacks such as SQL injection?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 100 (ET: N/A)]*  
+   (a) Cluster configuration  
+   (b) Load balancing function  
+   (c) SSL-VPN function  
+   (d) WAF
+
+   answer: d — WAF  
+   explanation: A Web Application Firewall inspects HTTP traffic at the application layer and blocks SQL injection, XSS and similar attacks.
+
+4. **Which is the lightweight message format?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 168 (ET: N/A)]*  
    a) XML  
    b) JSON  
    c) SQL  
@@ -371,7 +380,7 @@
    answer: b — JSON  
    explanation: JSON carries data as simple key-value text with far less markup overhead than XML.
 
-4. **Which one is modern light weight message exchange format?** *[Probashi Kallyan Bank Assistant Programmer: 2019 compact it 215 (ET: AUST)]*  
+5. **Which one is modern light weight message exchange format?** *[Probashi Kallyan Bank Assistant Programmer: 2019 compact it 215 (ET: AUST)]*  
    A) JSON  
    B) XML  
    C) MX  
@@ -380,7 +389,7 @@
    answer: A — JSON  
    explanation: JSON is the compact, human-readable format used for modern data exchange.
 
-5. **Which one is modern lightweight message exchange format?** *[Combined Bank Maintenance Engineer 2018 compact it 224 (ET: N/A)]*  
+6. **Which one is modern lightweight message exchange format?** *[Combined Bank Maintenance Engineer 2018 compact it 224 (ET: N/A)]*  
    A) JSON  
    B) MX  
    C) HTML  
@@ -389,7 +398,7 @@
    answer: A — JSON  
    explanation: JavaScript Object Notation is lightweight, easy to parse and widely used by web APIs.
 
-6. **Which one is modern lightweight message exchange format?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 246 (ET: N/A)]*  
+7. **Which one is modern lightweight message exchange format?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 246 (ET: N/A)]*  
    A) XM  
    B) MX  
    C) HTML  
@@ -397,15 +406,6 @@
 
    answer: D — JSON (JavaScript Object Notation)  
    explanation: JSON is the modern lightweight data interchange format.
-
-7. **Which data format is commonly used in REST API communication?** *[Assistant Maintenance Engineer 28-11-2026]*  
-   A) CSV  
-   B) XML  
-   C) JSON  
-   D) BSON
-
-   answer: C — JSON  
-   explanation: JSON is a widely used lightweight, human-readable data-interchange format for REST APIs.
 
 ## Full Stack & Web Servers (5)
 

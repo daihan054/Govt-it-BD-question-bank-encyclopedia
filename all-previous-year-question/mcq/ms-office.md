@@ -135,17 +135,17 @@
 
 #### Previous Year Questions (2)
 
-1. **The most famous romantic poet of English literature is-** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 406]]*  
-   a. John Dryden  
-   b. Alexander Pope  
-   c. William Wordsworth  
-   d. T.S Eliot
-
-2. **Find the correctly spelt word** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 447]]*  
+1. **Find the correctly spelt word** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 447]]*  
    a) aggrandize  
    b) aggrandiize  
    c) aggrandice  
    d) aggrandise
+
+2. **The most famous romantic poet of English literature is-** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 406]]*  
+   a. John Dryden  
+   b. Alexander Pope  
+   c. William Wordsworth  
+   d. T.S Eliot
 
 ## MS PowerPoint (3)
 

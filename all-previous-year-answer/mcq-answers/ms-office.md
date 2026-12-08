@@ -168,14 +168,14 @@
    answer: [None/Missing]
    explanation: এটি একটি লিখিত (Written) প্রশ্ন, এমসিকিউ (MCQ) নয়, তাই এর কোনো অপশন বা উত্তর দেওয়া হয়নি।
 
-2. **Which of the following is an example of system software? [ নিচের কোনটি সিস্টেম সফটওয়্যারের উদাহরণ? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 349]]*  
-   (a) MS Word  
-   (b) Google Chrome  
-   (c) Operating System  
-   (d) Photoshop
+2. **Find the correctly spelt word** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 447]]*  
+   a) aggrandize  
+   b) aggrandiize  
+   c) aggrandice  
+   d) aggrandise
 
-   answer: c — Operating System  
-   explanation: The operating system manages the hardware and provides services to other programs, which is what makes it system software.
+   answer: a — aggrandize  
+   explanation: "Aggrandize" means to increase power or importance; the -ize spelling is the standard form.
 
 3. **The most famous romantic poet of English literature is-** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 406]]*  
    a. John Dryden  
@@ -186,14 +186,14 @@
    answer: c — William Wordsworth  
    explanation: Wordsworth led the English Romantic movement with the Lyrical Ballads (1798).
 
-4. **Find the correctly spelt word** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 447]]*  
-   a) aggrandize  
-   b) aggrandiize  
-   c) aggrandice  
-   d) aggrandise
+4. **Which of the following is an example of system software? [ নিচের কোনটি সিস্টেম সফটওয়্যারের উদাহরণ? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 349]]*  
+   (a) MS Word  
+   (b) Google Chrome  
+   (c) Operating System  
+   (d) Photoshop
 
-   answer: a — aggrandize  
-   explanation: "Aggrandize" means to increase power or importance; the -ize spelling is the standard form.
+   answer: c — Operating System  
+   explanation: The operating system manages the hardware and provides services to other programs, which is what makes it system software.
 
 ## MS PowerPoint (3)
 

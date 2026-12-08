@@ -44,137 +44,137 @@
 
 #### Previous Year Questions (22)
 
-1. **Which of the following sorting algorithms can be used to sort a random linked list with minimum time complexity?** *[Combined Bank Officer (IT) 04.10.2024 compact it 15 (ET: BIBM)], [Combined Bank Assistant Programmer 09.02.2024 compact it 20 (ET: BIBM)], [Combined Bank Officer (IT) 2024 nipu bhai mcq 123]*  
-   (a) Insertion sort  
-   (b) Quick sort  
-   (c) Heap sort  
-   (d) Merge sort
-
-2. **Which of the following sorting algorithms is a divide and conquer algorithm?** *[NPCBL Executive Trainee (Software) 2023 compact it 41 (ET: N/A)]*  
-   a) merge sort  
-   b) Bubble sort  
-   c) Insertion sort  
-   d) Counting sort
-
-3. **What is the complexity of Merge sort?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 25 (ET: BIBM)]*  
-   (a) O(n^2 \log n)  
-   (b) O(n \log n)  
-   (c) O(n^2)  
-   (d) O(n)
-
-4. **Which of the following sort algorithms has execution time that is least dependent on initial ordering of the input?** *[BREB Assistant Programmer 2023 compact it 32 (ET: N/A)]*  
-   (a) Merge Sort  
-   (b) Insertion Sort  
-   (c) Selection Sort  
-   (d) Quick Sort
-
-5. **If we have a very small amount of additional memory, but a large number of items to sort, which of the following sorting algorithm should we use?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 44 (ET: N/A)]*  
-   (ক) Merge sort  
-   (খ) Heap sort  
-   (গ) Bubble sort  
-   (ঘ) Bogo sort
-
-6. **Which is correct characteristic of Selection Sort?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 129 (ET: N/A)]*  
-   a) Time complexity O(n)  
-   b) Not Comparison-based sorting algorithm  
-   c) Time complexity O(n²)  
-   d) It is not in place sort
-
-7. **Which is correct for Merge sort–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 130 (ET: N/A)]*  
-   a) Time complexity, O(n²)  
-   b) Time complexity, O (n log n)  
-   c) Time complexity, O (log n)  
-   d) Not stable sort
-
-8. **Which of the following is not an in-place algorithm?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 87 (ET: N/A)]*  
-   a. Insertion sort  
-   b. Selection sort  
-   c. Merge sort  
-   d. Heap sort
-
-9. **An inversion in a an array A[] is a pair (A[i], A[j] such that A[i]>A[j} and i<j. An array will have maximum number of inversions if it is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 87 (ET: N/A)]*  
-   a. Sorted in increasing order  
-   b. Sorted in decreasing order  
-   c. Sorted in alternate fashion  
-   d. Both A and B
-
-10. **Given a sequence, S= {1, 2, 3, 8, 15, 10}; which of the following algorithms will be the fasted to sort this sequence in ascending order?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 153 (ET: DU)]*  
-   a) Bubble sort  
-   b) Merge sort  
-   c) Quick sort  
-   d) Heap sort
-
-11. **কোন Algorithm টি দ্রুত sorting করে?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)], [BPSC Assistant Programmer 2020 nipu bhai mcq 124], [BPSC Assistant Programmer 2020 nipu bhai mcq 155]*  
-   A) Bubble sort  
-   B) Selection sort  
-   C) Quick sort  
-   D) Insertion sort
-
-12. **Which of the following is not a stable sorting algorithm in its typical implementation?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 204 (ET: AUST)]*  
-   A) Selection Sort  
-   B) Quick Sort  
-   C) Marge sort  
-   D) Insertion Sort
-
-13. **You have to sort 1GB of data with only 100MB of available main memory. Which sorting technique will be more appropriate?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 204 (ET: AUST)]*  
-   A) Heap sort  
-   B) Insertion sort  
-   C) Quick sort  
-   D) Marge sort
-
-14. **Randomized quicksort is an extension of quicksort where the pivot is chosen randomly. What is the worst-case complexity of sorting n numbers using randomized quicksort?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 204 (ET: AUST)]*  
-   A) \text{O(n)}  
-   B) \text{O(n}^2)  
-   C) \text{O (n log n)}  
-   D) \text{O(n!)}
-
-15. **The complexity of Bubble short algorithm is-** *[Combined Bank Maintenance Engineer 2018 compact it 225 (ET: N/A)], [Probashi Kallyan Bank Assistant Programmer: 2019 compact it 217 (ET: AUST)]*  
-   A) O(n)  
-   B) O(\log n)  
-   C) O(n^2)  
-   D) O(n \log n)
-
-16. **Bubble sort algorithm sorts n data items using?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 235 (ET: N/A)]*  
-   A) O(n^2) Comparisons  
-   B) O(n) Comparisons  
-   C) O(n \log n) Comparisons  
-   D) O(n) Comparisons
-
-17. **Quicksort can be categorized as:** *[Combined 3 Bank Assistant Programmer 2018 compact it 231 (ET: N/A)]*  
-   A) Brute force technique  
-   B) Divide and conquer  
-   C) Greedy algorithm  
-   D) Dynamic programming
-
-18. **The complexity of Bubble sort algorithm is-** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 248 (ET: N/A)]*  
-   A) O(n)  
-   B) O(\text{long } n)  
-   C) O(n^2)  
-   D) O(n \log n)
-
-19. **Which is the slowest algorithm?** *[Bangladesh Bank Assistant Programmer 2016 compact it 244 (ET: N/A)]*  
-   A) Bubble Sort  
-   B) Quick sort  
-   C) Heap sort  
-   D) None
-
-20. **When sorting an array using randomized quicksort (pivot chosen randomly), what are its average-case and worst-case time complexities?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 154]*  
+1. **When sorting an array using randomized quicksort (pivot chosen randomly), what are its average-case and worst-case time complexities?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 154]*  
    (a) O(n log n), O(n)  
    (b) O(n log n), O(n²)  
    (c) O(n log n), O(n³)  
    (d) O(nlogn), O(2n)
 
-21. **Which of the following correctly describes the Bubble Sort algorithm?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 154]*  
+2. **Which of the following correctly describes the Bubble Sort algorithm?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 154]*  
    (a) It repeatedly selects the smallest element and swaps it with the first unsorted element.  
    (b) It divides the list into halves recursively and merges sorted halves  
    (c) It repeatedly compares adjacent elements and swaps them if out of order.  
    (d) It inserts each element into its correct position in the sorted part of the array.
 
-22. **How many swaps are required in bubble sort when N elements are sorted in reverse order?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 154]*  
+3. **How many swaps are required in bubble sort when N elements are sorted in reverse order?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 154]*  
    (a) N(N-1)/2  
    (b) N²/2  
    (c) N(N-1)  
    (d) N
+
+4. **Which of the following sorting algorithms can be used to sort a random linked list with minimum time complexity?** *[Combined Bank Officer (IT) 04.10.2024 compact it 15 (ET: BIBM)], [Combined Bank Assistant Programmer 09.02.2024 compact it 20 (ET: BIBM)], [Combined Bank Officer (IT) 2024 nipu bhai mcq 123]*  
+   (a) Insertion sort  
+   (b) Quick sort  
+   (c) Heap sort  
+   (d) Merge sort
+
+5. **What is the complexity of Merge sort?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 25 (ET: BIBM)]*  
+   (a) O(n^2 \log n)  
+   (b) O(n \log n)  
+   (c) O(n^2)  
+   (d) O(n)
+
+6. **Which of the following sorting algorithms is a divide and conquer algorithm?** *[NPCBL Executive Trainee (Software) 2023 compact it 41 (ET: N/A)]*  
+   a) merge sort  
+   b) Bubble sort  
+   c) Insertion sort  
+   d) Counting sort
+
+7. **Which of the following sort algorithms has execution time that is least dependent on initial ordering of the input?** *[BREB Assistant Programmer 2023 compact it 32 (ET: N/A)]*  
+   (a) Merge Sort  
+   (b) Insertion Sort  
+   (c) Selection Sort  
+   (d) Quick Sort
+
+8. **If we have a very small amount of additional memory, but a large number of items to sort, which of the following sorting algorithm should we use?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 44 (ET: N/A)]*  
+   (ক) Merge sort  
+   (খ) Heap sort  
+   (গ) Bubble sort  
+   (ঘ) Bogo sort
+
+9. **Which is correct characteristic of Selection Sort?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 129 (ET: N/A)]*  
+   a) Time complexity O(n)  
+   b) Not Comparison-based sorting algorithm  
+   c) Time complexity O(n²)  
+   d) It is not in place sort
+
+10. **Which is correct for Merge sort–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 130 (ET: N/A)]*  
+   a) Time complexity, O(n²)  
+   b) Time complexity, O (n log n)  
+   c) Time complexity, O (log n)  
+   d) Not stable sort
+
+11. **Which of the following is not an in-place algorithm?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 87 (ET: N/A)]*  
+   a. Insertion sort  
+   b. Selection sort  
+   c. Merge sort  
+   d. Heap sort
+
+12. **An inversion in a an array A[] is a pair (A[i], A[j] such that A[i]>A[j} and i<j. An array will have maximum number of inversions if it is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 87 (ET: N/A)]*  
+   a. Sorted in increasing order  
+   b. Sorted in decreasing order  
+   c. Sorted in alternate fashion  
+   d. Both A and B
+
+13. **Given a sequence, S= {1, 2, 3, 8, 15, 10}; which of the following algorithms will be the fasted to sort this sequence in ascending order?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 153 (ET: DU)]*  
+   a) Bubble sort  
+   b) Merge sort  
+   c) Quick sort  
+   d) Heap sort
+
+14. **কোন Algorithm টি দ্রুত sorting করে?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)], [BPSC Assistant Programmer 2020 nipu bhai mcq 124], [BPSC Assistant Programmer 2020 nipu bhai mcq 155]*  
+   A) Bubble sort  
+   B) Selection sort  
+   C) Quick sort  
+   D) Insertion sort
+
+15. **Which of the following is not a stable sorting algorithm in its typical implementation?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 204 (ET: AUST)]*  
+   A) Selection Sort  
+   B) Quick Sort  
+   C) Marge sort  
+   D) Insertion Sort
+
+16. **You have to sort 1GB of data with only 100MB of available main memory. Which sorting technique will be more appropriate?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 204 (ET: AUST)]*  
+   A) Heap sort  
+   B) Insertion sort  
+   C) Quick sort  
+   D) Marge sort
+
+17. **Randomized quicksort is an extension of quicksort where the pivot is chosen randomly. What is the worst-case complexity of sorting n numbers using randomized quicksort?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 204 (ET: AUST)]*  
+   A) \text{O(n)}  
+   B) \text{O(n}^2)  
+   C) \text{O (n log n)}  
+   D) \text{O(n!)}
+
+18. **The complexity of Bubble short algorithm is-** *[Combined Bank Maintenance Engineer 2018 compact it 225 (ET: N/A)], [Probashi Kallyan Bank Assistant Programmer: 2019 compact it 217 (ET: AUST)]*  
+   A) O(n)  
+   B) O(\log n)  
+   C) O(n^2)  
+   D) O(n \log n)
+
+19. **Bubble sort algorithm sorts n data items using?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 235 (ET: N/A)]*  
+   A) O(n^2) Comparisons  
+   B) O(n) Comparisons  
+   C) O(n \log n) Comparisons  
+   D) O(n) Comparisons
+
+20. **Quicksort can be categorized as:** *[Combined 3 Bank Assistant Programmer 2018 compact it 231 (ET: N/A)]*  
+   A) Brute force technique  
+   B) Divide and conquer  
+   C) Greedy algorithm  
+   D) Dynamic programming
+
+21. **The complexity of Bubble sort algorithm is-** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 248 (ET: N/A)]*  
+   A) O(n)  
+   B) O(\text{long } n)  
+   C) O(n^2)  
+   D) O(n \log n)
+
+22. **Which is the slowest algorithm?** *[Bangladesh Bank Assistant Programmer 2016 compact it 244 (ET: N/A)]*  
+   A) Bubble Sort  
+   B) Quick sort  
+   C) Heap sort  
+   D) None
 
 #### Practice Questions (35)
 
@@ -408,49 +408,61 @@
 
 ### Previous Year Questions (17)
 
-1. **What is the maximum number of possible nonzero values in an adjacency matrix of a simple graph with n vertices?** *[NPCBL Executive Trainee (Software) 2023 compact it 38 (ET: N/A)]*  
+1. **Which algorithm explores a graph level by level?** *[Assistant Maintenance Engineer 28-11-2026]*  
+   A) DFS  
+   B) BFS  
+   C) Greedy search  
+   D) Backtracking
+
+2. **What is the maximum number of possible nonzero values in an adjacency matrix of a simple graph with n vertices?** *[NPCBL Executive Trainee (Software) 2023 compact it 38 (ET: N/A)]*  
    (a) n(n-1)/2  
    (b) n(n+1)/2  
    (c) n(n-1)  
    (d) n(n+1)
 
-2. **What is the number of edges in a complete graph with 5 nodes?** *[NPCBL Executive Trainee (Software) 2023 compact it 39 (ET: N/A)]*  
+3. **What is the number of edges in a complete graph with 5 nodes?** *[NPCBL Executive Trainee (Software) 2023 compact it 39 (ET: N/A)]*  
    a) 1  
    b) 4  
    c) 5  
    d) 10
 
-3. **In which of the following graphs can we apply topological sort?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 46 (ET: N/A)]*  
+4. **In which of the following graphs can we apply topological sort?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 46 (ET: N/A)]*  
    (ক) Undirected Cyclic graph  
    (খ) Directed Cyclic graph  
    (গ) Undirected Acyclic graph  
    (ঘ) Directed Acyclic graph
 
-4. **Suppose you have a complete undirected graph with 4 nodes. What is the maximum number of Minimum Spanning Tree (MST) you can form?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 129 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 180 (ET: N/A)]*  
+5. **In which of the following graphs can we apply topological sort?** *[BPSC Assistant Maintenance Engineer 2022 nipu bhai mcq 173]*  
+   (a) Undirected Cyclic graph  
+   (b) Directed Cyclic graph  
+   (c) Undirected Acyclic graph  
+   (d) Directed Aylic graph
+
+6. **Suppose you have a complete undirected graph with 4 nodes. What is the maximum number of Minimum Spanning Tree (MST) you can form?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 129 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 180 (ET: N/A)]*  
    a) 4  
    b) 8  
    c) 16  
    d) 1
 
-5. **Which of the following data structures is more suitable for graph representation in Floyd Warshall Algorithm?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 84 (ET: N/A)]*  
+7. **Which of the following data structures is more suitable for graph representation in Floyd Warshall Algorithm?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 84 (ET: N/A)]*  
    a. Adjacency Matrix  
    b. Adjacency List  
    c. Incidence Matrix  
    d. Incidence List
 
-6. **In the following graph, determine the cost of the shortest path between node 1 to node 4.** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 85 (ET: N/A)]*  
+8. **In the following graph, determine the cost of the shortest path between node 1 to node 4.** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 85 (ET: N/A)]*  
    a. 0  
    b. 4  
    c. -5  
    d. \infty
 
-7. **To implement Dijkstra's shortest path algorithm on unweighted graphs so that it runs in linear time, the data structure to be used is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 86 (ET: N/A)]*  
+9. **To implement Dijkstra's shortest path algorithm on unweighted graphs so that it runs in linear time, the data structure to be used is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 86 (ET: N/A)]*  
    a. Queue  
    b. Stack  
    c. Heap  
    d. B-Tree
 
-8. **Which of the following statements is/are TRUE for an undirected graph?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 87 (ET: N/A)]*  
+10. **Which of the following statements is/are TRUE for an undirected graph?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 87 (ET: N/A)]*  
    P: Number of odd degree vertices is even  
    Q: Sum of degrees of all vertices is even  
    a. P Only  
@@ -458,13 +470,19 @@
    c. Both P and Q  
    d. Neither P nor Q
 
-9. **Which of the following techniques/algorithms cannot be used to detect cycles in an undirected and unweighted graph?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 179 (ET: N/A)]*  
+11. **To implement Dijkstra's shortest path algorithm on unweighted graph is so that it runs in linear time, the data structure to be used is-** *[Combined 6 Bank Assistant Programmer 2021 nipu bhai mcq 163]*  
+   (a) Queue  
+   (b) Stack  
+   (c) Heap  
+   (d) B-Tree
+
+12. **Which of the following techniques/algorithms cannot be used to detect cycles in an undirected and unweighted graph?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 179 (ET: N/A)]*  
    a) Disjoint Set Data Structure  
    b) Breadth First Search  
    c) Depth First Search  
    d) Floyd-Warshall algorithm
 
-10. **In the following graph, determine the cost of the shortest path between node 1 to node 4** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 167 (ET: N/A)]*
+13. **In the following graph, determine the cost of the shortest path between node 1 to node 4** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 167 (ET: N/A)]*
    ```
    (1)
    2/   \3
@@ -479,47 +497,29 @@
    c) -5  
    d) -\infty
 
-11. **Which algorithm will be the most efficient to find out the shortest path between two given nodes in an undirected weighted graph?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 156 (ET: DU)]*  
+14. **Which algorithm will be the most efficient to find out the shortest path between two given nodes in an undirected weighted graph?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 156 (ET: DU)]*  
    a) Breadth First Search  
    b) Depth First Search  
    c) Dijkstra’s algorithm  
    d) Floyd-Warshall algorithm
 
-12. **A graph having an edge from each vertex to every other vertex is called:** *[Combined 3 Bank Assistant Programmer 2018 compact it 233 (ET: N/A)]*  
-   A) Tightly connected  
-   B) Strongly connected  
-   C) Weakly connected  
-   D) Loosely connected
-
-13. **The degree of any vertex of a graph is:** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 261 (ET: N/A)]*  
-   A) Number of Vertices in a Graph  
-   B) Number of vertices incident with the Vertex  
-   C) Number of Vertices Adjacent to The Vertex  
-   D) Number of edges incident to the vertex of the graph
-
-14. **Which algorithm explores a graph level by level?** *[Assistant Maintenance Engineer 28-11-2026]*  
-   A) DFS  
-   B) BFS  
-   C) Greedy search  
-   D) Backtracking
-
-15. **To implement Dijkstra's shortest path algorithm on unweighted graph is so that it runs in linear time, the data structure to be used is-** *[Combined 6 Bank Assistant Programmer 2021 nipu bhai mcq 163]*  
-   (a) Queue  
-   (b) Stack  
-   (c) Heap  
-   (d) B-Tree
-
-16. **Suppose you have compiled undirected graph with 4 nodes. What is the maximum number of Minimum Spanning Tree (MST) you can form?** *[Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 163]*  
+15. **Suppose you have compiled undirected graph with 4 nodes. What is the maximum number of Minimum Spanning Tree (MST) you can form?** *[Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 163]*  
    (a) 4  
    (b) 8  
    (c) 16  
    (d) 1
 
-17. **In which of the following graphs can we apply topological sort?** *[BPSC Assistant Maintenance Engineer 2022 nipu bhai mcq 173]*  
-   (a) Undirected Cyclic graph  
-   (b) Directed Cyclic graph  
-   (c) Undirected Acyclic graph  
-   (d) Directed Aylic graph
+16. **A graph having an edge from each vertex to every other vertex is called:** *[Combined 3 Bank Assistant Programmer 2018 compact it 233 (ET: N/A)]*  
+   A) Tightly connected  
+   B) Strongly connected  
+   C) Weakly connected  
+   D) Loosely connected
+
+17. **The degree of any vertex of a graph is:** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 261 (ET: N/A)]*  
+   A) Number of Vertices in a Graph  
+   B) Number of vertices incident with the Vertex  
+   C) Number of Vertices Adjacent to The Vertex  
+   D) Number of edges incident to the vertex of the graph
 
 ### Practice Questions (33)
 
@@ -1015,35 +1015,35 @@
 
 ### Previous Year Questions (5)
 
-1. **The time taken by NP-class sorting algorithm is-** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 25 (ET: BIBM)]*  
+1. **What is the time complexity of binary search?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+   ক) O(n)  
+   খ) O(n^2)  
+   গ) O(\log n)  
+   ঘ) O(1)
+
+2. **The time taken by NP-class sorting algorithm is-** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 25 (ET: BIBM)]*  
    (a) O (1)  
    (b) O (\log n)  
    (c) O(n^2)  
    (d) O(n)
 
-2. **The \Theta notation in asymptotic evaluation represents—** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 129 (ET: N/A)]*  
+3. **The \Theta notation in asymptotic evaluation represents—** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 129 (ET: N/A)]*  
    a) Best case  
    b) Base case  
    c) Average case  
    d) Worst case
 
-3. **What is time complexity of Huffman coding?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 207 (ET: AUST)]*  
+4. **What is time complexity of Huffman coding?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 207 (ET: AUST)]*  
    A) O(n)  
    B) O(n log n)  
    C) O(n (log n)^2)  
    D) O(n^2)
 
-4. **Two main measures for the efficiency of an algorithm are?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 235 (ET: N/A)]*  
+5. **Two main measures for the efficiency of an algorithm are?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 235 (ET: N/A)]*  
    A) Processor and memory  
    B) complexity and capacity  
    C) Time and space  
    D) Data and space
-
-5. **What is the time complexity of binary search?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
-   ক) O(n)  
-   খ) O(n^2)  
-   গ) O(\log n)  
-   ঘ) O(1)
 
 ### Practice Questions (26)
 
@@ -1272,131 +1272,131 @@
 
 ### Previous Year Questions (21)
 
-1. **What are the advantages of Linear Search over Binary Search?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxii (ET: DU)]*  
-   (a) The array is ordered.  
-   (b) Less number of comparison  
-   (c) less time and space complexity  
-   (d) Linear search can be used irrespective of whether the array is sorted or not
-
-2. **Linear search is also called _____** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
-   a) Random Search  
-   b) Sequential search  
-   c) Perfect search  
-   d) None
-
-3. **Which of the following is not the required condition for a binary search algorithm?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 25 (ET: BIBM)]*  
-   (a) The list must be sorted  
-   (b) There should be direct access to the middle element in any sub list  
-   (c) There must be a mechanism to delete and/or insert elements in the list.  
-   (d) Number values should only be present
-
-4. **What is the worst case time complexity of linear search algorithm?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
-   (ক) O(1)  
-   (খ) O(n)  
-   (গ) O(\log n)  
-   (ঘ) O(n^2)
-
-5. **Which of the following search algorithm requires less memory?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 44 (ET: N/A)]*  
-   (ক) Optimal Search  
-   (খ) Breadth-First Search  
-   (গ) Depth First Search  
-   (ঘ) Linear Search
-
-6. **Which searching algorithm can take O (1) time to find a data from a list?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 127 (ET: N/A)]*  
-   a) Tree search  
-   b) Linear Search  
-   c) Binary Search  
-   d) Hashing
-
-7. **In binary search, what is the average number of comparison required for search an element in a list is the element number is–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 127 (ET: N/A)]*  
-   a) 2/n  
-   b) n  
-   c) log2n  
-   d) n - 1
-
-8. **The Average-case Time Complexity of the binary search algorithm is-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 104 (ET: N/A)]*  
-   (a) O(n/2 logn)  
-   (b) O(n log n)  
-   (c) O(log n)  
-   (d) O(1)
-
-9. **The binary search algorithm is used to search for a given item when items are sorted. If the number of items is 1 million, which of the following is the closest to the maximum number of comparisons required to find the item.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 105 (ET: N/A)]*  
-   (a) 15  
-   (b) 20  
-   (c) 25  
-   (d) 30
-
-10. **Suppose you searching student data using student number as the key. Which of following arrangement of the student data is suited for binary search?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 85 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 183 (ET: N/A)]*  
-   a. Student data are arranged in the positions indicated by the student numbers hash values.  
-   b. Student data are arranged randomly irrespective of the student numbers.  
-   c. Student data are arranged in ascending order of student numbers.  
-   d. Student data are arranged in the order of the cell addresses of the student numbers' locations.
-
-11. **Which of the following operations is not O(1) for an array of sorted data. You may assume that array elements are distinct.** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 88 (ET: N/A)]*  
-   a. Find the ith largest element  
-   b. Delete an element  
-   c. Find the ith smallest element  
-   d. All of the above
-
-12. **The minimum number of comparisons required to determine if an integer appears more than n/2 times in a sorted array of n integers is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 89 (ET: N/A)]*  
-   a. \Theta(n)  
-   b. \Theta(\log n)  
-   c. \Theta(\log*n)  
-   d. \Theta(1)
-
-13. **The average number of key comparisons done in a successful sequential search in a list of length n, it is-** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 204 (ET: AUST)]*  
-   A) \log n  
-   B) (n+1)/2  
-   C) (n-1)/2  
-   D) n/2
-
-14. **The complexity of Binary search algorithm is-** *[Combined Bank Senior Officer (IT) 2018 compact it 221 (ET: DU)], [Probashi Kallyan Bank Assistant Programmer 2018 compact it 235 (ET: N/A)]*  
-   A) O(n)  
-   B) O(\log n)  
-   C) O(n^2)  
-   D) O(n \log n)
-
-15. **The time complexity of binary search is -----** *[Combined 3 Bank Assistant Programmer 2018 compact it 229 (ET: N/A)]*  
-   A) constant  
-   B) quadratic  
-   C) exponent  
-   D) logarithmic
-
-16. **When the linear search used?** *[Combined 3 Bank Assistant Programmer 2018 compact it 233 (ET: N/A)]*  
-   A) When the list has only few elements.  
-   B) When performing a single search in an unordered list  
-   C) Used all the time  
-   D) When the list has only a few elements and when performing a single search in an unordered list
-
-17. **Binary search worst time complexity is-** *[DESCO Assistant Engineer (CSE) 2016 compact it 256 (ET: N/A)]*  
-   a. O(n)  
-   b. O(\log n)  
-   c. O(1)  
-   d. O(n^2)
-
-18. **For s sorted linear array, which is the fastest algorithm to find the location?** *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 262 (ET: N/A)]*  
-   a. Linear search  
-   b. Binary search  
-   c. Quick search  
-   d. Selection search
-
-19. **Which searching algorithm requires sorted data?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+1. **Which searching algorithm requires sorted data?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) Linear  
    খ) Binary  
    গ) Sequential  
    ঘ) Hash
 
-20. **Which one is an example of a palindrome?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+2. **Which one is an example of a palindrome?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) Argentina  
    খ) Brazil  
    গ) 1234321  
    ঘ) 1024
 
-21. **The order of the binary search algorithm is** *[BPSC Assistant Network Engineer 2019 nipu bhai mcq 151]*  
+3. **What are the advantages of Linear Search over Binary Search?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxii (ET: DU)]*  
+   (a) The array is ordered.  
+   (b) Less number of comparison  
+   (c) less time and space complexity  
+   (d) Linear search can be used irrespective of whether the array is sorted or not
+
+4. **Linear search is also called _____** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
+   a) Random Search  
+   b) Sequential search  
+   c) Perfect search  
+   d) None
+
+5. **Which of the following is not the required condition for a binary search algorithm?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 25 (ET: BIBM)]*  
+   (a) The list must be sorted  
+   (b) There should be direct access to the middle element in any sub list  
+   (c) There must be a mechanism to delete and/or insert elements in the list.  
+   (d) Number values should only be present
+
+6. **What is the worst case time complexity of linear search algorithm?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
+   (ক) O(1)  
+   (খ) O(n)  
+   (গ) O(\log n)  
+   (ঘ) O(n^2)
+
+7. **Which of the following search algorithm requires less memory?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 44 (ET: N/A)]*  
+   (ক) Optimal Search  
+   (খ) Breadth-First Search  
+   (গ) Depth First Search  
+   (ঘ) Linear Search
+
+8. **Which searching algorithm can take O (1) time to find a data from a list?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 127 (ET: N/A)]*  
+   a) Tree search  
+   b) Linear Search  
+   c) Binary Search  
+   d) Hashing
+
+9. **In binary search, what is the average number of comparison required for search an element in a list is the element number is–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 127 (ET: N/A)]*  
+   a) 2/n  
+   b) n  
+   c) log2n  
+   d) n - 1
+
+10. **The Average-case Time Complexity of the binary search algorithm is-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 104 (ET: N/A)]*  
+   (a) O(n/2 logn)  
+   (b) O(n log n)  
+   (c) O(log n)  
+   (d) O(1)
+
+11. **The binary search algorithm is used to search for a given item when items are sorted. If the number of items is 1 million, which of the following is the closest to the maximum number of comparisons required to find the item.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 105 (ET: N/A)]*  
+   (a) 15  
+   (b) 20  
+   (c) 25  
+   (d) 30
+
+12. **Suppose you searching student data using student number as the key. Which of following arrangement of the student data is suited for binary search?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 85 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 183 (ET: N/A)]*  
+   a. Student data are arranged in the positions indicated by the student numbers hash values.  
+   b. Student data are arranged randomly irrespective of the student numbers.  
+   c. Student data are arranged in ascending order of student numbers.  
+   d. Student data are arranged in the order of the cell addresses of the student numbers' locations.
+
+13. **Which of the following operations is not O(1) for an array of sorted data. You may assume that array elements are distinct.** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 88 (ET: N/A)]*  
+   a. Find the ith largest element  
+   b. Delete an element  
+   c. Find the ith smallest element  
+   d. All of the above
+
+14. **The minimum number of comparisons required to determine if an integer appears more than n/2 times in a sorted array of n integers is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 89 (ET: N/A)]*  
+   a. \Theta(n)  
+   b. \Theta(\log n)  
+   c. \Theta(\log*n)  
+   d. \Theta(1)
+
+15. **The average number of key comparisons done in a successful sequential search in a list of length n, it is-** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 204 (ET: AUST)]*  
+   A) \log n  
+   B) (n+1)/2  
+   C) (n-1)/2  
+   D) n/2
+
+16. **The order of the binary search algorithm is** *[BPSC Assistant Network Engineer 2019 nipu bhai mcq 151]*  
    (a) n  
    (b) n²  
    (c) nlog(n)  
    (d) log(n)
+
+17. **The complexity of Binary search algorithm is-** *[Combined Bank Senior Officer (IT) 2018 compact it 221 (ET: DU)], [Probashi Kallyan Bank Assistant Programmer 2018 compact it 235 (ET: N/A)]*  
+   A) O(n)  
+   B) O(\log n)  
+   C) O(n^2)  
+   D) O(n \log n)
+
+18. **The time complexity of binary search is -----** *[Combined 3 Bank Assistant Programmer 2018 compact it 229 (ET: N/A)]*  
+   A) constant  
+   B) quadratic  
+   C) exponent  
+   D) logarithmic
+
+19. **When the linear search used?** *[Combined 3 Bank Assistant Programmer 2018 compact it 233 (ET: N/A)]*  
+   A) When the list has only few elements.  
+   B) When performing a single search in an unordered list  
+   C) Used all the time  
+   D) When the list has only a few elements and when performing a single search in an unordered list
+
+20. **Binary search worst time complexity is-** *[DESCO Assistant Engineer (CSE) 2016 compact it 256 (ET: N/A)]*  
+   a. O(n)  
+   b. O(\log n)  
+   c. O(1)  
+   d. O(n^2)
+
+21. **For s sorted linear array, which is the fastest algorithm to find the location?** *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 262 (ET: N/A)]*  
+   a. Linear search  
+   b. Binary search  
+   c. Quick search  
+   d. Selection search
 
 ### Practice Questions (8)
 
@@ -1452,17 +1452,17 @@
 
 ### Previous Year Questions (7)
 
-1. **Which of the following is an example of dynamic programming approach?** *[NPCBL Executive Trainee (Software) 2023 compact it 39 (ET: N/A)]*  
-   a) Fibonacci Series  
-   b) Tower of Hanoi  
-   c) Dijkstra Shortest Path  
-   d) None of the above
-
-2. **Which one of the following algorithm design techniques is used in finding all pairs of shortest distances in a graph?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 28 (ET: BIBM)], [nipu bhai mcq 164]*  
+1. **Which one of the following algorithm design techniques is used in finding all pairs of shortest distances in a graph?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 28 (ET: BIBM)], [nipu bhai mcq 164]*  
    (a) Dynamic programming  
    (b) Backtracking  
    (c) Greedy  
    (d) Divide and Conquer
+
+2. **Which of the following is an example of dynamic programming approach?** *[NPCBL Executive Trainee (Software) 2023 compact it 39 (ET: N/A)]*  
+   a) Fibonacci Series  
+   b) Tower of Hanoi  
+   c) Dijkstra Shortest Path  
+   d) None of the above
 
 3. **Which algorithm used in memorization?** *[BREB Assistant Programmer 2023 compact it 31 (ET: N/A)]*  
    (a) Dynamic Programming  
@@ -1470,29 +1470,29 @@
    (c) Static Programming  
    (d) Xtreme Programming
 
-4. **Which of the following technique uses memorizations?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 127 (ET: N/A)]*  
+4. **Which of the following is an example of dynamic programming approach?** *[NPCBL 2023 nipu bhai mcq 143]*  
+   (a) Fibonacci series  
+   (b) Tower of Hanoi  
+   (c) Dijkstra sortest path  
+   (d) None of this
+
+5. **Which of the following technique uses memorizations?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 127 (ET: N/A)]*  
    a) Greedy algorithms  
    b) Dynamic Programming  
    c) Divide and Conquer approach  
    d) None of them
 
-5. **An algorithm which is use previous step for calculation-** *[Combined 3 Bank Assistant Programmer 2018 compact it 230 (ET: N/A)]*  
+6. **An algorithm which is use previous step for calculation-** *[Combined 3 Bank Assistant Programmer 2018 compact it 230 (ET: N/A)]*  
    A) Brute force  
    B) divide and conquer  
    C) Dynamic programming  
    D) All the above
 
-6. **Dynamic programming approach is used to solve-** *[DESCO Assistant Engineer (CSE) 2016 compact it 256 (ET: N/A)]*  
+7. **Dynamic programming approach is used to solve-** *[DESCO Assistant Engineer (CSE) 2016 compact it 256 (ET: N/A)]*  
    a. Dijkstra Algorithm  
    b. Kruskal’s Algorithm  
    c. Prim’s Algorithm  
    d. None of these
-
-7. **Which of the following is an example of dynamic programming approach?** *[NPCBL 2023 nipu bhai mcq 143]*  
-   (a) Fibonacci series  
-   (b) Tower of Hanoi  
-   (c) Dijkstra sortest path  
-   (d) None of this
 
 ### Practice Questions (19)
 
