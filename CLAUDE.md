@@ -18,8 +18,8 @@ mcq/                      24 topic files — MCQ exam questions
   suggestion/
     mcq-question-count.md          count report for mcq/
 practice mcq questions/   practice MCQs — NOT from any real exam
-  mcq-practice-question.md         question + options only
-  mcq-practice-answer.md           question + options + answer + explanation
+  question/                        19 topic files — question + options only
+  answer/                          19 topic files — + answer + explanation
 Suggestion/               exam-specific suggestion sheets
 prompts/                  the original task prompts
 ```
@@ -404,11 +404,13 @@ The book printed these with the post missing, garbled or ambiguous, so they were
 
 ```
 practice mcq questions/
-  mcq-practice-question.md   2,164 questions — question + options only
-  mcq-practice-answer.md     2,164 questions — question + options + answer + explanation
+  question/<topic>.md    2,164 questions in 19 topic files — question + options only
+  answer/<topic>.md      2,164 questions in 19 topic files — + answer + explanation
 ```
 
-Both practice files are grouped `## Subject (N)` → `### Subtopic (M)`, with the same nested TOC, count-in-heading and descending-sort rules as RULE 1 and RULE 1b. The two files hold the same questions in the same order — only the answer and explanation differ.
+**One file per topic, not one big file**, and the file names are the bank's own topic names — `database.md`, `dld.md`, `oop.md` … — so `practice mcq questions/question/database.md` is the practice counterpart of `all-previous-year-question/mcq/database.md`. A topic file exists only if that topic actually has practice questions, which is why there are 19 and not 24.
+
+Each practice topic file has exactly the shape of a bank topic file: a `<!-- TOC START -->` block, then `## Subtopic (N)` sections sorted by count descending — same counts-in-the-heading, same anchors, same rules as RULE 1 and RULE 1b. `question/<topic>.md` and `answer/<topic>.md` hold the same questions in the same order; only the answer and explanation differ, so a change to one is a change to both.
 
 **There are no `Previous Year Questions` / `Practice Questions` group headings any more.** They used to split every leaf section in four; 382 of them in each MCQ folder and 361 in each written folder were removed when the practice questions moved out, because a folder that holds only one kind needs no heading to say so. A leaf section is now just its numbered questions, directly under its `## Subtopic (N)` or `### Theory (M)`. `mcq-exam/scripts/split_previous_year_and_practice.py` was deleted with them — do not resurrect it; it would put the headings back.
 
@@ -416,14 +418,14 @@ Rules that survive the change:
 
 - **Questions inside a leaf are sorted by exam date, descending (most recent on top).** The date is the latest date among the question's tag parts (`dd.mm.yyyy`, `dd-mm-yyyy`, `yyyy-mm-dd`, `Mon yyyy`, or year only). Equal dates keep their existing order; a question whose tag carries no date goes to the bottom. The answer file follows the same order as its question-file counterpart.
 - Numbering restarts at 1 inside each leaf section.
-- Practice questions keep their existing order inside `practice mcq questions/`.
+- Practice questions keep their existing order inside `practice mcq questions/` — they carry no exam date to sort by.
 
 **Adding a new question** — classify it with RULE 1c *first*, then file it:
 
 | It is | Put it in | Then |
 |---|---|---|
 | a previous-year question | `all-previous-year-question/<kind>/<topic>.md` **and** the matching answer file, in the right leaf, at the position its exam date gives | renumber, fix the heading counts, rebuild the TOC, update all four count reports |
-| a practice question | **both** files in `practice mcq questions/` | renumber, fix the heading counts, rebuild the TOC — the count reports do **not** change |
+| a practice question | `practice mcq questions/question/<topic>.md` **and** `practice mcq questions/answer/<topic>.md` | renumber, fix the heading counts, rebuild the TOC — the count reports do **not** change |
 
 Never put a practice question into `all-previous-year-*`, and never put a previous-year question into `practice mcq questions/`. The tag decides, not convenience.
 
