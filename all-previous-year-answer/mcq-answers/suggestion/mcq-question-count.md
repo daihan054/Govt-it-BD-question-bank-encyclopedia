@@ -1,11 +1,11 @@
 # MCQ Question Count (Last 16 Years)
 
 Category and subcategory wise question count from every mcq paper in the [`mcq/`](../) folder.
-Sorted by count, highest first. Total **5778** questions.
+Sorted by count, highest first. Total **5777** questions.
 
 ## IT questions
 
-Total: **4142** questions.
+Total: **4141** questions.
 
 | Category | Subcategory | Questions |
 |---|---|---|
@@ -61,10 +61,10 @@ Total: **4142** questions.
 | | Secondary Storage (HDD & Disk Organization) | 20 |
 | | Control Unit & Microprogramming | 18 |
 | | RAID & Storage Architecture | 11 |
-| **Data Structure** | **— all subcategories —** | **396** |
+| **Data Structure** | **— all subcategories —** | **395** |
 | | Tree & Binary Search Tree | 111 |
 | | Stack & Queue | 100 |
-| | Data Structure Basics | 57 |
+| | Data Structure Basics | 56 |
 | | Linked List | 36 |
 | | Hashing & Hash Tables | 30 |
 | | Graphs & Graph Theory | 30 |

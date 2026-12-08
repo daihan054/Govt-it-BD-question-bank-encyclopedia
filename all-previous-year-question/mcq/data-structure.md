@@ -1,5 +1,5 @@
 <!-- TOC START -->
-**Table of Contents** — 8 subtopics · 396 questions
+**Table of Contents** — 8 subtopics · 395 questions
 
 - [Tree & Binary Search Tree (111)](#tree--binary-search-tree-111)
   - [Previous Year Questions (27)](#previous-year-questions-27)
@@ -7,10 +7,10 @@
 - [Stack & Queue (100)](#stack--queue-100)
   - [Previous Year Questions (40)](#previous-year-questions-40)
   - [Practice Questions (60)](#practice-questions-60)
-- [Data Structure Basics (57)](#data-structure-basics-57)
-  - [Core Data Structure Concepts (56)](#core-data-structure-concepts-56)
+- [Data Structure Basics (56)](#data-structure-basics-56)
+  - [Core Data Structure Concepts (55)](#core-data-structure-concepts-55)
     - [Previous Year Questions (27)](#previous-year-questions-27-1)
-    - [Practice Questions (29)](#practice-questions-29)
+    - [Practice Questions (28)](#practice-questions-28)
   - [Off-topic / Misplaced Content (1)](#off-topic--misplaced-content-1)
     - [Previous Year Questions (1)](#previous-year-questions-1)
 - [Linked List (36)](#linked-list-36)
@@ -1334,9 +1334,9 @@
    (c) O(log n)  
    (d) O(n^2)
 
-## Data Structure Basics (57)
+## Data Structure Basics (56)
 
-### Core Data Structure Concepts (56)
+### Core Data Structure Concepts (55)
 
 #### Previous Year Questions (27)
 
@@ -1502,7 +1502,7 @@
    C) Tree  
    D) Graph
 
-#### Practice Questions (29)
+#### Practice Questions (28)
 
 1. **An array of similar data types which themselves are a collection of dissimilar data type are ----** *[nipu bhai mcq 125]*  
    (a) Stack  
@@ -1686,19 +1686,13 @@
    (c) [3,2,1,8,7,6,5,4]  
    (d) [4,5,6,7,8,1,2,3]
 
-27. **An n x n array v is defined as follows: v[i, j] = i-j for all i, j, 1 \<= i, j \<= n. The sum of the elements of the array v is** *[nipu bhai mcq clouditorg exam]*  
-   (a) 0  
-   (b) n-1  
-   (c) n^2 - 3n + 2  
-   (d) n^2 (n+1)/2
-
-28. **What is the amortized complexity of push_back in dynamic array/vector?** *[nipu bhai mcq clouditorg exam]*  
+27. **What is the amortized complexity of push_back in dynamic array/vector?** *[nipu bhai mcq clouditorg exam]*  
    (a) O(1)  
    (b) O(log n)  
    (c) O(n)  
    (d) O(n log n)
 
-29. **Which of the following highly uses the concept of an array?** *[nipu bhai mcq clouditorg exam]*  
+28. **Which of the following highly uses the concept of an array?** *[nipu bhai mcq clouditorg exam]*  
    (a) Binary Search tree  
    (b) Caching  
    (c) Spatial locality  

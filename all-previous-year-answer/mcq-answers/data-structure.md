@@ -1,5 +1,5 @@
 <!-- TOC START -->
-**Table of Contents** — 8 subtopics · 396 questions
+**Table of Contents** — 8 subtopics · 395 questions
 
 - [Tree & Binary Search Tree (111)](#tree--binary-search-tree-111)
   - [Previous Year Questions (27)](#previous-year-questions-27)
@@ -7,10 +7,10 @@
 - [Stack & Queue (100)](#stack--queue-100)
   - [Previous Year Questions (40)](#previous-year-questions-40)
   - [Practice Questions (60)](#practice-questions-60)
-- [Data Structure Basics (57)](#data-structure-basics-57)
-  - [Core Data Structure Concepts (56)](#core-data-structure-concepts-56)
+- [Data Structure Basics (56)](#data-structure-basics-56)
+  - [Core Data Structure Concepts (55)](#core-data-structure-concepts-55)
     - [Previous Year Questions (27)](#previous-year-questions-27-1)
-    - [Practice Questions (29)](#practice-questions-29)
+    - [Practice Questions (28)](#practice-questions-28)
   - [Off-topic / Misplaced Content (1)](#off-topic--misplaced-content-1)
     - [Previous Year Questions (1)](#previous-year-questions-1)
 - [Linked List (36)](#linked-list-36)
@@ -1963,9 +1963,9 @@
    answer: a — O(1)
    explanation: If enqueue simply pushes the element onto Stack 1, the operation takes O(1) time. The expensive O(n) operation of moving elements between stacks only happens during a dequeue.
 
-## Data Structure Basics (57)
+## Data Structure Basics (56)
 
-### Core Data Structure Concepts (56)
+### Core Data Structure Concepts (55)
 
 #### Previous Year Questions (27)
 
@@ -2209,7 +2209,7 @@
    answer: C — Tree  
    explanation: A tree naturally models parent-child relationships, which is exactly a hierarchy.
 
-#### Practice Questions (29)
+#### Practice Questions (28)
 
 1. **An array of similar data types which themselves are a collection of dissimilar data type are ----** *[nipu bhai mcq 125]*  
    (a) Stack  
@@ -2471,16 +2471,7 @@
    answer: d — [4,5,6,7,8,1,2,3]
    explanation: The three reversals rotate the array left by k = 3 positions.
 
-27. **An n x n array v is defined as follows: v[i, j] = i-j for all i, j, 1 \<= i, j \<= n. The sum of the elements of the array v is** *[nipu bhai mcq clouditorg exam]*  
-   (a) 0  
-   (b) n-1  
-   (c) n^2 - 3n + 2  
-   (d) n^2 (n+1)/2
-
-   answer: a — 0
-   explanation: Since v[i,j] = i-j and v[j,i] = j-i, every element has a corresponding negative, resulting in a total sum of zero.
-
-28. **What is the amortized complexity of push_back in dynamic array/vector?** *[nipu bhai mcq clouditorg exam]*  
+27. **What is the amortized complexity of push_back in dynamic array/vector?** *[nipu bhai mcq clouditorg exam]*  
    (a) O(1)  
    (b) O(log n)  
    (c) O(n)  
@@ -2489,7 +2480,7 @@
    answer: a — O(1)
    explanation: Occasional resizing happens, but average insertion is O(1).
 
-29. **Which of the following highly uses the concept of an array?** *[nipu bhai mcq clouditorg exam]*  
+28. **Which of the following highly uses the concept of an array?** *[nipu bhai mcq clouditorg exam]*  
    (a) Binary Search tree  
    (b) Caching  
    (c) Spatial locality  
