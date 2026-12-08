@@ -3,56 +3,101 @@
 
 - [Subnetting & IP Addressing (125)](#subnetting--ip-addressing-125)
   - [Subnetting & CIDR Calculations (85)](#subnetting--cidr-calculations-85)
+    - [Previous Year Questions (85)](#previous-year-questions-85)
   - [IP Address Classes & Public/Private Ranges (28)](#ip-address-classes--publicprivate-ranges-28)
+    - [Previous Year Questions (28)](#previous-year-questions-28)
   - [IP Addressing Fundamentals & Special Addresses (12)](#ip-addressing-fundamentals--special-addresses-12)
+    - [Previous Year Questions (12)](#previous-year-questions-12)
 - [OSI & TCP/IP Reference Model (59)](#osi--tcpip-reference-model-59)
   - [OSI Model (31)](#osi-model-31)
+    - [Previous Year Questions (31)](#previous-year-questions-31)
   - [TCP/IP Model (12)](#tcpip-model-12)
+    - [Previous Year Questions (12)](#previous-year-questions-12-1)
   - [OSI vs TCP/IP Comparison (7)](#osi-vs-tcpip-comparison-7)
+    - [Previous Year Questions (7)](#previous-year-questions-7)
   - [Off-topic / Misplaced Content (5)](#off-topic--misplaced-content-5)
+    - [Previous Year Questions (5)](#previous-year-questions-5)
   - [Networking Protocols & PDU Concepts (4)](#networking-protocols--pdu-concepts-4)
+    - [Previous Year Questions (4)](#previous-year-questions-4)
 - [Networking Fundamentals & Terminology (32)](#networking-fundamentals--terminology-32)
+  - [Previous Year Questions (32)](#previous-year-questions-32)
 - [Application Layer Protocols & Troubleshooting (DNS, DHCP, HTTPS) (26)](#application-layer-protocols--troubleshooting-dns-dhcp-https-26)
+  - [Previous Year Questions (26)](#previous-year-questions-26)
 - [Networking Devices (24)](#networking-devices-24)
   - [Networking Devices (Hub, Switch, Router, Bridge, Gateway) (19)](#networking-devices-hub-switch-router-bridge-gateway-19)
+    - [Previous Year Questions (19)](#previous-year-questions-19)
   - [Off-topic / Misplaced (4)](#off-topic--misplaced-4)
+    - [Previous Year Questions (4)](#previous-year-questions-4-1)
   - [Network Topology (1)](#network-topology-1)
+    - [Previous Year Questions (1)](#previous-year-questions-1)
 - [Transport Layer (TCP & UDP) (22)](#transport-layer-tcp--udp-22)
+  - [Previous Year Questions (22)](#previous-year-questions-22)
 - [Routing Protocols & Route Configuration (22)](#routing-protocols--route-configuration-22)
   - [Routing Protocols & Route Configuration (21)](#routing-protocols--route-configuration-21)
+    - [Previous Year Questions (21)](#previous-year-questions-21)
   - [Off-topic Math Problem (1)](#off-topic-math-problem-1)
+    - [Previous Year Questions (1)](#previous-year-questions-1-1)
 - [Physical Layer & Transmission Media (Cables & Wiring) (21)](#physical-layer--transmission-media-cables--wiring-21)
   - [Physical Layer & Transmission Media (15)](#physical-layer--transmission-media-15)
+    - [Previous Year Questions (15)](#previous-year-questions-15)
   - [Off-topic / Misplaced (6)](#off-topic--misplaced-6)
+    - [Previous Year Questions (6)](#previous-year-questions-6)
 - [Wireless Networks & IoT (mmWave) (19)](#wireless-networks--iot-mmwave-19)
+  - [Previous Year Questions (19)](#previous-year-questions-19-1)
 - [Multiplexing & Bandwidth (19)](#multiplexing--bandwidth-19)
   - [Multiplexing & Bandwidth Calculations (18)](#multiplexing--bandwidth-calculations-18)
-  - [Off-topic Math Problem (1)](#off-topic-math-problem-1)
+    - [Previous Year Questions (18)](#previous-year-questions-18)
+  - [Off-topic Math Problem (1)](#off-topic-math-problem-1-1)
+    - [Previous Year Questions (1)](#previous-year-questions-1-2)
 - [Network Address Translation (NAT) (18)](#network-address-translation-nat-18)
   - [NAT & PAT (14)](#nat--pat-14)
+    - [Previous Year Questions (14)](#previous-year-questions-14)
   - [Off-topic (English/GK/math) (4)](#off-topic-englishgkmath-4)
+    - [Previous Year Questions (4)](#previous-year-questions-4-2)
 - [Communication System & Transmission Modes (17)](#communication-system--transmission-modes-17)
+  - [Previous Year Questions (17)](#previous-year-questions-17)
 - [Data Rate & Channel Capacity (Nyquist, Shannon) (16)](#data-rate--channel-capacity-nyquist-shannon-16)
+  - [Previous Year Questions (16)](#previous-year-questions-16)
 - [Error Detection & Data Communication (CRC, Throughput) (15)](#error-detection--data-communication-crc-throughput-15)
+  - [Previous Year Questions (15)](#previous-year-questions-15-1)
 - [Network Topologies (15)](#network-topologies-15)
+  - [Previous Year Questions (15)](#previous-year-questions-15-2)
 - [IPv6 Addressing (15)](#ipv6-addressing-15)
+  - [Previous Year Questions (15)](#previous-year-questions-15-3)
 - [Flow Control & Data Link Layer (Stop-and-Wait) (15)](#flow-control--data-link-layer-stop-and-wait-15)
+  - [Previous Year Questions (15)](#previous-year-questions-15-4)
 - [Physical Layer & Optical Fiber (Attenuation & Power Budget) (13)](#physical-layer--optical-fiber-attenuation--power-budget-13)
+  - [Previous Year Questions (13)](#previous-year-questions-13)
 - [Network Services (DHCP, NAT) (11)](#network-services-dhcp-nat-11)
+  - [Previous Year Questions (11)](#previous-year-questions-11)
 - [Digital Modulation & Signal Processing (BPSK, QPSK) (11)](#digital-modulation--signal-processing-bpsk-qpsk-11)
+  - [Previous Year Questions (11)](#previous-year-questions-11-1)
 - [Email Architecture & Protocols (SMTP, POP3, IMAP) (10)](#email-architecture--protocols-smtp-pop3-imap-10)
+  - [Previous Year Questions (10)](#previous-year-questions-10)
 - [Application Layer & Well-Known Port Numbers (6)](#application-layer--well-known-port-numbers-6)
+  - [Previous Year Questions (6)](#previous-year-questions-6-1)
 - [Pulse Code Modulation (PCM) & Signal Processing (6)](#pulse-code-modulation-pcm--signal-processing-6)
+  - [Previous Year Questions (6)](#previous-year-questions-6-2)
 - [Switching Techniques (Circuit vs Packet Switching) (5)](#switching-techniques-circuit-vs-packet-switching-5)
+  - [Previous Year Questions (5)](#previous-year-questions-5-1)
 - [WAN Technologies (SONET/SDH, ATM, WDM) (5)](#wan-technologies-sonetsdh-atm-wdm-5)
+  - [Previous Year Questions (5)](#previous-year-questions-5-2)
 - [Network Layer (Packet Fragmentation & Tunneling) (4)](#network-layer-packet-fragmentation--tunneling-4)
+  - [Previous Year Questions (4)](#previous-year-questions-4-3)
 - [Satellite Communication (4)](#satellite-communication-4)
+  - [Previous Year Questions (4)](#previous-year-questions-4-4)
 - [Analog Modulation & Radio Receivers (3)](#analog-modulation--radio-receivers-3)
+  - [Previous Year Questions (3)](#previous-year-questions-3)
 - [Spread Spectrum & Multiple Access (CDMA, FHSS, DSSS) (3)](#spread-spectrum--multiple-access-cdma-fhss-dsss-3)
+  - [Previous Year Questions (3)](#previous-year-questions-3-1)
 - [Line Coding & Digital Encoding (2)](#line-coding--digital-encoding-2)
+  - [Previous Year Questions (2)](#previous-year-questions-2)
 - [Address Resolution (ARP & RARP) (2)](#address-resolution-arp--rarp-2)
+  - [Previous Year Questions (2)](#previous-year-questions-2-1)
 - [VLANs & Subnetting Comparison (2)](#vlans--subnetting-comparison-2)
+  - [Previous Year Questions (2)](#previous-year-questions-2-2)
 - [High Availability & Redundancy Protocols (VRRP, HSRP) (1)](#high-availability--redundancy-protocols-vrrp-hsrp-1)
+  - [Previous Year Questions (1)](#previous-year-questions-1-3)
 
 <!-- TOC END -->
 
@@ -60,144 +105,162 @@
 
 ## Subnetting & IP Addressing (125)
 
-
 ### Subnetting & CIDR Calculations (85)
 
-1. **An organization is granted the IPv4 network block 14.24.74.0/24 and needs to segment it into two subnets: Subnet A (requires 120 addresses) and Subnet B (requires 60 addresses). Allocating sequentially from the requirement first to maximize remaining address space, state only the Network Address (with its CIDR mask) and the Broadcast Address for both subnets.** [SO IT 25-07-2026]
+#### Previous Year Questions (85)
 
-Answer: This is a VLSM (Variable Length Subnet Mask) problem. VLSM means the subnets inside one block are allowed to have *different* sizes. The rule for VLSM is simple: serve the biggest requirement first, then cut the next one out of the space that is left. If you start with the small one, the big one may no longer fit on a clean boundary.
+1. **Divide the network 192.168.10.0/24 into four equal-sized subnets and determine the following for each subnet:** *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
+   - Network address
+   - Subnet mask
+   - Usable host
+   - Broadcast address
 
-   Given block: 14.24.74.0/24 = 2^8 = 256 addresses (14.24.74.0 – 14.24.74.255)
+   Answer: To split `192.168.10.0/24` into `4` equal subnets, we borrow `2` bits from the host part ($2^2 = 4$). This changes the prefix from `/24` to `/26`, giving a subnet mask of `255.255.255.192` and `62` usable hosts per subnet.
 
-   Step 1 – Subnet A (needs 120 addresses)
-   - Pick the smallest power of 2 that is at least 120: 2^7 = 128. So 7 host bits are needed.
-   - Prefix = 32 − 7 = `/25`, mask `255.255.255.128`, block size 128
-   - The block starts at the beginning of the space: 14.24.74.0
-   - Range 14.24.74.0 – 14.24.74.127
-   - Network address: `14.24.74.0/25`
-   - Broadcast address: `14.24.74.127`
-   - Usable hosts = 128 − 2 = 126, which covers the 120 needed.
+   ![Example of dividing a network into four equal subnets with network, usable host range, and broadcast addresses](images/subnetting-example.webp)
 
-   Step 2 – Subnet B (needs 60 addresses)
-   - Smallest power of 2 that is at least 60: 2^6 = 64. So 6 host bits.
-   - Prefix = 32 − 6 = `/26`, mask `255.255.255.192`, block size 64
-   - It starts at the next free address after A, which is 14.24.74.128
-   - Range 14.24.74.128 – 14.24.74.191
-   - Network address: `14.24.74.128/26`
-   - Broadcast address: `14.24.74.191`
-   - Usable hosts = 64 − 2 = 62, which covers the 60 needed.
+   *Splitting one network block into four equal subnets. (Diagram: GeeksforGeeks, "Subnetting".)*
 
-   Final answer
+   Step-by-Step Calculation
+   - **Original Network:** `192.168.10.0/24` (`24` network bits, `8` host bits).
+   - **Bits to Borrow:** We need `4` subnets, and $2^2 = 4$, so we borrow `2` host bits.
+   - **New Prefix & Mask:** `/24 + 2 = /26`. The 4th octet becomes `11000000` in binary $= 128 + 64 = 192$, so the subnet mask is `255.255.255.192`.
+   - **Block Size & Hosts:** Remaining host bits $= 8 - 2 = 6$. Total IPs per subnet $= 2^6 = 64$. Usable hosts per subnet $= 64 - 2 = 62$.
 
-| Subnet | Requirement | Network address | Broadcast address |
-|---|---|---|---|
-| A | 120 | `14.24.74.0/25` | `14.24.74.127` |
-| B | 60 | `14.24.74.128/26` | `14.24.74.191` |
+   | Subnet | Network Address | Subnet Mask | Usable Host Range | Broadcast Address |
+   |---|---|---|---|---|
+   | Subnet 1 | `192.168.10.0/26` | `255.255.255.192` | `192.168.10.1` – `192.168.10.62` | `192.168.10.63` |
+   | Subnet 2 | `192.168.10.64/26` | `255.255.255.192` | `192.168.10.65` – `192.168.10.126` | `192.168.10.127` |
+   | Subnet 3 | `192.168.10.128/26` | `255.255.255.192` | `192.168.10.129` – `192.168.10.190` | `192.168.10.191` |
+   | Subnet 4 | `192.168.10.192/26` | `255.255.255.192` | `192.168.10.193` – `192.168.10.254` | `192.168.10.255` |
 
-   Check
-   - 128 + 64 = 192 addresses used out of 256.
-   - Remaining free: `14.24.74.192/26` (64 addresses) for future growth. This is the "maximum remaining address space" the question asks for — a single clean /26, not scattered leftovers.
+2. **Given the network 192.168.0.0/24, divide it into 4 equal subnets. For each subnet, find the Network Address, Subnet Mask, Usable IP Range, and Broadcast Address.** *[Combined Bank Assistant Network Engineer 16-10-2026]*
+
+   Answer: To create **4 equal subnets** from a /24, borrow **2 bits** because `2² = 4`. The new prefix is `/24 + 2 = /26`.
+
+   **Working**
+   ```
+      Step 1 - bits to borrow :  2^n >= 4  ->  n = 2
+      Step 2 - new prefix     :  24 + 2 = /26
+      Step 3 - subnet mask    :  /26 = 11111111.11111111.11111111.11000000
+                                     = 255.255.255.192
+      Step 4 - block size     :  256 - 192 = 64
+      Step 5 - usable hosts   :  2^6 - 2 = 62 per subnet
+   ```
+
+   **The four subnets**
+
+   | # | Network address | Subnet mask | Usable host range | Broadcast address |
+   |---|---|---|---|---|
+   | 1 | **192.168.0.0/26** | 255.255.255.192 | 192.168.0.1 – 192.168.0.62 | 192.168.0.63 |
+   | 2 | **192.168.0.64/26** | 255.255.255.192 | 192.168.0.65 – 192.168.0.126 | 192.168.0.127 |
+   | 3 | **192.168.0.128/26** | 255.255.255.192 | 192.168.0.129 – 192.168.0.190 | 192.168.0.191 |
+   | 4 | **192.168.0.192/26** | 255.255.255.192 | 192.168.0.193 – 192.168.0.254 | 192.168.0.255 |
+
+   How the boundaries follow from the block size
+   ```
+      Block size 64  ->  subnets start at 0, 64, 128, 192
+
+      For each one :
+         network   = the start
+         broadcast = start + 64 - 1
+         usable    = everything between
+   ```
+
+   Verification
+   ```
+      4 subnets x 64 addresses  =  256  =  the whole /24   ✓
+
+      Usable : 4 x 62 = 248
+      (against 254 for one unsplit /24 - the 6 lost are the
+       extra network and broadcast addresses of 3 new subnets)
+   ```
+
+   In binary
+   ```
+      The last octet splits 2 network bits + 6 host bits :
+
+         00 000000 =   0      00 111111 =  63     subnet 1
+         01 000000 =  64      01 111111 = 127     subnet 2
+         10 000000 = 128      10 111111 = 191     subnet 3
+         11 000000 = 192      11 111111 = 255     subnet 4
+         ^^
+         the two borrowed bits count 00, 01, 10, 11
+   ```
 
    Points to note
-   - Always size for *hosts + 2*. A subnet loses one address to the network ID and one to the broadcast, so 120 hosts cannot fit in exactly 120 addresses.
-   - Each subnet must begin at a multiple of its own block size. /25 blocks start at 0 and 128; /26 blocks start at 0, 64, 128, 192. 14.24.74.128 is a legal /26 start, so step 2 works.
-   - Common mistake: giving B a /25 as well. That would use the whole /24 and leave nothing free, which fails the "maximize remaining space" condition.
+   - Count subnets from **1** but start addresses at **0**. The second subnet begins at `.64`, not `.128`.
+   - The mask is the **same for all four** subnets — that is what "equal subnets" means. Unequal subnets would need **VLSM**, with a different prefix for each.
 
-2. **An organization has been assigned the IPv4 network address 192.168.1.0/24. As part of the network deployment, the network administrator is required to divide the address space into four equal-sized subnets to support different departments. Determine the Network Address, Subnet Mask (both CIDR and dotted-decimal notation).** *[Officer (IT) 31 Jul 2026 bscs 01 (ET: N/A)]*
+3. **Design a VLSM subnet scheme for network 10.100.0.0/22 to accommodate subnets for 250 hosts, 120 hosts, and 50 hosts. State the CIDR notation, subnet mask, network address, broadcast address, and usable IP range for each subnet.** *[Combined Bank Assistant Network Engineer 16-10-2026]*
 
-Answer: Four equal subnets means we keep borrowing host bits until 2^n reaches 4. "Equal" is the keyword — every subnet gets the same mask, so this is fixed-length subnetting (FLSM), not VLSM.
+    Answer: Sort host requirements in descending order: Subnet A (250 hosts), Subnet B (120 hosts), Subnet C (50 hosts).
 
-   Given: 192.168.1.0/24, default mask 255.255.255.0 (Class C)
+    - Step 1: Subnet A (250 hosts)
+      - Host bits needed: 2^h - 2 >= 250 => h = 8 bits (2^8 - 2 = 254 usable hosts).
+      - CIDR Prefix: 32 - 8 = /24. Subnet Mask: 255.255.255.0.
+      - Network Address: 10.100.0.0/24
+      - Usable IP Range: 10.100.0.1 – 10.100.0.254
+      - Broadcast Address: 10.100.0.255
 
-   Step 1 – bits to borrow
-   - Number of subnets = 2^n, where n = borrowed bits
-   - 2^1 = 2 (too few), 2^2 = 4 ✓ → n = 2 bits
+    - Step 2: Subnet B (120 hosts)
+      - Next available address: 10.100.1.0
+      - Host bits needed: 2^h - 2 >= 120 => h = 7 bits (2^7 - 2 = 126 usable hosts).
+      - CIDR Prefix: 32 - 7 = /25. Subnet Mask: 255.255.255.128.
+      - Network Address: 10.100.1.0/25
+      - Usable IP Range: 10.100.1.1 – 10.100.1.126
+      - Broadcast Address: 10.100.1.127
 
-   Step 2 – new prefix
-   - New prefix = 24 + 2 = `/26`
+    - Step 3: Subnet C (50 hosts)
+      - Next available address: 10.100.1.128
+      - Host bits needed: 2^h - 2 >= 50 => h = 6 bits (2^6 - 2 = 62 usable hosts).
+      - CIDR Prefix: 32 - 6 = /26. Subnet Mask: 255.255.255.192.
+      - Network Address: 10.100.1.128/26
+      - Usable IP Range: 10.100.1.129 – 10.100.1.190
+      - Broadcast Address: 10.100.1.191
 
-   Step 3 – the mask in binary and decimal
-   ```
-   /24 : 11111111.11111111.11111111.00000000 = 255.255.255.0
-   /26 : 11111111.11111111.11111111.11000000 = 255.255.255.192
-                                    ^^ the 2 borrowed bits
-   ```
-   - Last octet 11000000 = 128 + 64 = 192, so the mask is `255.255.255.192`.
+    - Summary Table:
+      | Subnet | Hosts Needed | CIDR | Subnet Mask | Network Address | Usable IP Range | Broadcast Address |
+      |---|---|---|---|---|---|---|
+      | A | 250 | /24 | 255.255.255.0 | 10.100.0.0 | 10.100.0.1 – 10.100.0.254 | 10.100.0.255 |
+      | B | 120 | /25 | 255.255.255.128 | 10.100.1.0 | 10.100.1.1 – 10.100.1.126 | 10.100.1.127 |
+      | C | 50 | /26 | 255.255.255.192 | 10.100.1.128 | 10.100.1.129 – 10.100.1.190 | 10.100.1.191 |
 
-   Step 4 – block size (the shortcut that saves time in the exam)
-   - Block size = 256 − (interesting octet of the mask) = 256 − 192 = 64
-   - So the subnets start 64 apart: 0, 64, 128, 192.
+4. **Given the base network address 192.168.10.0/24, perform Variable Length Subnet Masking (VLSM) to accommodate the following host requirements. Determine the network address and subnet mask for each subnet.** *[BPDB Assistant Engineer (CSE) 09.10.2026 (ET: N/A)]*
 
-   Final answer – network address `192.168.1.0`, mask `/26` = `255.255.255.192` for all four subnets:
+    | Subnet | Required Hosts |
+    |---|---|
+    | A | 25 |
+    | B | 22 |
+    | C | 8 |
+    | D | 2 |
+    | E | 2 |
 
-| # | Network address | Broadcast address | Usable host range | Usable hosts |
-|---|---|---|---|---|
-| 1 | 192.168.1.0/26 | 192.168.1.63 | 192.168.1.1 – 192.168.1.62 | 62 |
-| 2 | 192.168.1.64/26 | 192.168.1.127 | 192.168.1.65 – 192.168.1.126 | 62 |
-| 3 | 192.168.1.128/26 | 192.168.1.191 | 192.168.1.129 – 192.168.1.190 | 62 |
-| 4 | 192.168.1.192/26 | 192.168.1.255 | 192.168.1.193 – 192.168.1.254 | 62 |
+    Answer: In VLSM each subnet gets only the block size it needs, allocated from the largest requirement down to the smallest, so no address space is wasted.
 
-   How to read each row
-   - Network address = the first address of the block (all host bits 0).
-   - Broadcast address = the last address of the block (all host bits 1) = next network address − 1.
-   - Usable range = everything in between.
+    Step 1 - block size for each requirement (usable hosts = 2^h - 2)
+    ```
+       A : 25 hosts -> needs 27 addresses -> 32 (2^5) -> /27 -> 255.255.255.224
+       B : 22 hosts -> needs 24 addresses -> 32 (2^5) -> /27 -> 255.255.255.224
+       C :  8 hosts -> needs 10 addresses -> 16 (2^4) -> /28 -> 255.255.255.240
+       D :  2 hosts -> needs  4 addresses ->  4 (2^2) -> /30 -> 255.255.255.252
+       E :  2 hosts -> needs  4 addresses ->  4 (2^2) -> /30 -> 255.255.255.252
+    ```
 
-   Check
-   - Host bits left = 32 − 26 = 6, so 2^6 = 64 addresses per subnet, 64 − 2 = 62 usable.
-   - 4 × 64 = 256 = exactly one /24. Nothing is wasted and nothing overlaps.
+    Step 2 - allocate the blocks in descending order, starting at 192.168.10.0
 
-   Points to note
-   - Borrowing bits never touches the network bits — only host bits move across the line.
-   - More subnets always means fewer hosts each. Here 254 usable hosts became 4 × 62 = 248, because each of the four subnets now spends its own 2 addresses on network ID and broadcast.
+    | Subnet | Hosts needed | Network address | Subnet mask | Usable host range | Broadcast |
+    |---|---|---|---|---|---|
+    | A | 25 | 192.168.10.0/27 | 255.255.255.224 | 192.168.10.1 - .30 | 192.168.10.31 |
+    | B | 22 | 192.168.10.32/27 | 255.255.255.224 | 192.168.10.33 - .62 | 192.168.10.63 |
+    | C | 8 | 192.168.10.64/28 | 255.255.255.240 | 192.168.10.65 - .78 | 192.168.10.79 |
+    | D | 2 | 192.168.10.80/30 | 255.255.255.252 | 192.168.10.81 - .82 | 192.168.10.83 |
+    | E | 2 | 192.168.10.84/30 | 255.255.255.252 | 192.168.10.85 - .86 | 192.168.10.87 |
 
-3. **Subnetting logic requires precise binary calculation. A network engineer is tasked with dividing the internal network 192.168.10.0/24 into exactly 4 equal subnets for four different bank branches. Show the mathematical calculation to determine how many bits must be borrowed to create 4 subnets, and state the new Subnet Mask in both CIDR notation and decimal format.** *[Combined Bank Officer (IT) 09.05.2026 debug it (ET: N/A)]*
+    - Addresses 192.168.10.88 to 192.168.10.255 stay free for future growth.
+    - The /30 blocks for D and E are the standard choice for point-to-point links, where exactly two usable addresses are needed.
 
-Answer: Given 192.168.10.0/24 (Class C), default mask 255.255.255.0, and we need exactly 4 equal subnets, one per bank branch.
-
-   Step 1 – the mathematical calculation for bits to borrow
-   - The formula is: number of subnets = 2^n, where n = number of borrowed host bits.
-   - We need 2^n ≥ 4
-   - 2^1 = 2 → not enough (only 2 branches)
-   - 2^2 = 4 → exactly enough ✓
-   - Therefore **n = 2 bits must be borrowed** from the host portion.
-
-   Step 2 – new prefix
-   - New prefix = old prefix + borrowed bits = 24 + 2 = `/26`
-   - Host bits left = 32 − 26 = 6
-
-   Step 3 – the mask in binary, then decimal
-   ```
-   Default /24 : 11111111.11111111.11111111.00000000 = 255.255.255.0
-   Borrow 2    : 11111111.11111111.11111111.11000000 = 255.255.255.192
-                                            ^^ these 2 bits were borrowed
-   ```
-   - Borrowed bits are turned into 1s in the mask; the remaining host bits stay 0.
-   - Last octet 11000000 = 128 + 64 + 0 + 0 + 0 + 0 + 0 + 0 = 192
-
-   Answer
-   - Bits borrowed: **2**
-   - CIDR notation: **`/26`**
-   - Decimal (dotted) mask: **`255.255.255.192`**
-
-   Step 4 – what those 2 bits actually produce
-   - The 2 borrowed bits can take 4 values, and each value is one branch:
-
-| Borrowed bits | Last octet starts at | Branch subnet | Broadcast |
-|---|---|---|---|
-| 00 | 0 | 192.168.10.0/26 | 192.168.10.63 |
-| 01 | 64 | 192.168.10.64/26 | 192.168.10.127 |
-| 10 | 128 | 192.168.10.128/26 | 192.168.10.191 |
-| 11 | 192 | 192.168.10.192/26 | 192.168.10.255 |
-
-   - Block size = 256 − 192 = 64, which is why the subnets step 0, 64, 128, 192.
-   - Usable hosts per branch = 2^6 − 2 = **62**.
-
-   Points to note
-   - Use 2^n ≥ required subnets, never 2^n − 2. The old "subtract 2 for subnet-zero and all-ones subnet" rule is obsolete; modern routers (CIDR) use all 2^n subnets.
-   - The −2 still applies to *hosts* inside a subnet, because the network ID and the broadcast address can never be given to a PC.
-   - Check your work by multiplying: 4 subnets × 64 addresses = 256 = one full /24.
-
-4. **Network Address, Broadcast Address, Subnet Mask and Usable Host IP Range of: 10.0.0.0/30, 192.168.0.0/23, 172.16.1.0/24.** *[BEPRC Assistant Programmer 08.08.2026 (ET: N/A)]*
+5. **Network Address, Broadcast Address, Subnet Mask and Usable Host IP Range of: 10.0.0.0/30, 192.168.0.0/23, 172.16.1.0/24.** *[BEPRC Assistant Programmer 08.08.2026 (ET: N/A)]*
 
 Answer: For each block the method is the same three steps: find the block size from the mask, find where the block starts, then the first address is the network ID and the last is the broadcast.
 
@@ -260,35 +323,94 @@ Answer: For each block the method is the same three steps: find the block size f
    - Broadcast address = (next block's network address) − 1. That one line gets you the broadcast every time without binary.
    - Usable hosts = 2^(host bits) − 2, always.
 
-5. **A bank has the network block 192.168.10.0/24. The IT manager wants to divide this into 4 equal subnets.** *[Senior Officer IT (Job ID: 10225) Date: 22-05-2026 (ET: N/A)]*
-(a) How many bits do you need to borrow to make 4 subnets?
-(b) What is the new Subnet Mask in dotted-decimal format?
-(c) Write down the Network Address, the First Usable IP, and the Broadcast Address for the second subnet created. Show your calculation.
+6. **An organization has been assigned the IPv4 network address 192.168.1.0/24. As part of the network deployment, the network administrator is required to divide the address space into four equal-sized subnets to support different departments. Determine the Network Address, Subnet Mask (both CIDR and dotted-decimal notation).** *[Officer (IT) 31 Jul 2026 bscs 01 (ET: N/A)]*
 
-   Answer: Given 192.168.10.0/24, four equal subnets required.
+Answer: Four equal subnets means we keep borrowing host bits until 2^n reaches 4. "Equal" is the keyword — every subnet gets the same mask, so this is fixed-length subnetting (FLSM), not VLSM.
 
-   (a) Bits to borrow
-   - 2^n >= 4 -> 2^2 = 4, so 2 bits are borrowed
-   - New prefix = 24 + 2 = /26
+   Given: 192.168.1.0/24, default mask 255.255.255.0 (Class C)
 
-   (b) New subnet mask
-   - /26 = 11111111.11111111.11111111.11000000
-   - Dotted decimal: `255.255.255.192`
+   Step 1 – bits to borrow
+   - Number of subnets = 2^n, where n = borrowed bits
+   - 2^1 = 2 (too few), 2^2 = 4 ✓ → n = 2 bits
 
-   (c) The second subnet
-   - Block size = 256 − 192 = 64, so subnets begin at .0, .64, .128, .192
-   - Second subnet therefore starts at 192.168.10.64
+   Step 2 – new prefix
+   - New prefix = 24 + 2 = `/26`
 
-| Item | Value | How it is found |
-|---|---|---|
-| Network address | 192.168.10.64 | Second multiple of the block size |
-| First usable IP | 192.168.10.65 | Network address + 1 |
-| Last usable IP | 192.168.10.126 | Broadcast − 1 |
-| Broadcast address | 192.168.10.127 | Next network (128) − 1 |
+   Step 3 – the mask in binary and decimal
+   ```
+   /24 : 11111111.11111111.11111111.00000000 = 255.255.255.0
+   /26 : 11111111.11111111.11111111.11000000 = 255.255.255.192
+                                    ^^ the 2 borrowed bits
+   ```
+   - Last octet 11000000 = 128 + 64 = 192, so the mask is `255.255.255.192`.
 
-   - Each subnet gives 64 − 2 = 62 usable host addresses.
+   Step 4 – block size (the shortcut that saves time in the exam)
+   - Block size = 256 − (interesting octet of the mask) = 256 − 192 = 64
+   - So the subnets start 64 apart: 0, 64, 128, 192.
 
-6. **What is subnetting? For the network 192.168.1.0/22, how many usable host addresses does it have?** *[NPCBL Sub Assistant Engineer: Cyber Security Analyst Date: 11 July 2026 (ET: N/A)]*
+   Final answer – network address `192.168.1.0`, mask `/26` = `255.255.255.192` for all four subnets:
+
+| # | Network address | Broadcast address | Usable host range | Usable hosts |
+|---|---|---|---|---|
+| 1 | 192.168.1.0/26 | 192.168.1.63 | 192.168.1.1 – 192.168.1.62 | 62 |
+| 2 | 192.168.1.64/26 | 192.168.1.127 | 192.168.1.65 – 192.168.1.126 | 62 |
+| 3 | 192.168.1.128/26 | 192.168.1.191 | 192.168.1.129 – 192.168.1.190 | 62 |
+| 4 | 192.168.1.192/26 | 192.168.1.255 | 192.168.1.193 – 192.168.1.254 | 62 |
+
+   How to read each row
+   - Network address = the first address of the block (all host bits 0).
+   - Broadcast address = the last address of the block (all host bits 1) = next network address − 1.
+   - Usable range = everything in between.
+
+   Check
+   - Host bits left = 32 − 26 = 6, so 2^6 = 64 addresses per subnet, 64 − 2 = 62 usable.
+   - 4 × 64 = 256 = exactly one /24. Nothing is wasted and nothing overlaps.
+
+   Points to note
+   - Borrowing bits never touches the network bits — only host bits move across the line.
+   - More subnets always means fewer hosts each. Here 254 usable hosts became 4 × 62 = 248, because each of the four subnets now spends its own 2 addresses on network ID and broadcast.
+
+7. **An organization is granted the IPv4 network block 14.24.74.0/24 and needs to segment it into two subnets: Subnet A (requires 120 addresses) and Subnet B (requires 60 addresses). Allocating sequentially from the requirement first to maximize remaining address space, state only the Network Address (with its CIDR mask) and the Broadcast Address for both subnets.** [SO IT 25-07-2026]
+
+Answer: This is a VLSM (Variable Length Subnet Mask) problem. VLSM means the subnets inside one block are allowed to have *different* sizes. The rule for VLSM is simple: serve the biggest requirement first, then cut the next one out of the space that is left. If you start with the small one, the big one may no longer fit on a clean boundary.
+
+   Given block: 14.24.74.0/24 = 2^8 = 256 addresses (14.24.74.0 – 14.24.74.255)
+
+   Step 1 – Subnet A (needs 120 addresses)
+   - Pick the smallest power of 2 that is at least 120: 2^7 = 128. So 7 host bits are needed.
+   - Prefix = 32 − 7 = `/25`, mask `255.255.255.128`, block size 128
+   - The block starts at the beginning of the space: 14.24.74.0
+   - Range 14.24.74.0 – 14.24.74.127
+   - Network address: `14.24.74.0/25`
+   - Broadcast address: `14.24.74.127`
+   - Usable hosts = 128 − 2 = 126, which covers the 120 needed.
+
+   Step 2 – Subnet B (needs 60 addresses)
+   - Smallest power of 2 that is at least 60: 2^6 = 64. So 6 host bits.
+   - Prefix = 32 − 6 = `/26`, mask `255.255.255.192`, block size 64
+   - It starts at the next free address after A, which is 14.24.74.128
+   - Range 14.24.74.128 – 14.24.74.191
+   - Network address: `14.24.74.128/26`
+   - Broadcast address: `14.24.74.191`
+   - Usable hosts = 64 − 2 = 62, which covers the 60 needed.
+
+   Final answer
+
+| Subnet | Requirement | Network address | Broadcast address |
+|---|---|---|---|
+| A | 120 | `14.24.74.0/25` | `14.24.74.127` |
+| B | 60 | `14.24.74.128/26` | `14.24.74.191` |
+
+   Check
+   - 128 + 64 = 192 addresses used out of 256.
+   - Remaining free: `14.24.74.192/26` (64 addresses) for future growth. This is the "maximum remaining address space" the question asks for — a single clean /26, not scattered leftovers.
+
+   Points to note
+   - Always size for *hosts + 2*. A subnet loses one address to the network ID and one to the broadcast, so 120 hosts cannot fit in exactly 120 addresses.
+   - Each subnet must begin at a multiple of its own block size. /25 blocks start at 0 and 128; /26 blocks start at 0, 64, 128, 192. 14.24.74.128 is a legal /26 start, so step 2 works.
+   - Common mistake: giving B a /25 as well. That would use the whole /24 and leave nothing free, which fails the "maximize remaining space" condition.
+
+8. **What is subnetting? For the network 192.168.1.0/22, how many usable host addresses does it have?** *[NPCBL Sub Assistant Engineer: Cyber Security Analyst Date: 11 July 2026 (ET: N/A)]*
 
 Answer:
 
@@ -330,7 +452,215 @@ Answer:
 
    *Subnetting borrows bits from the **host** part and gives them to the **network** part. Every borrowed bit doubles the number of subnets and halves the hosts in each one. (Diagram: GeeksforGeeks, "Introduction of Subnetting".)*
 
-7. **Given IP address 10.0.0.100 and Subnet mask 255.255.240.0 which is network address?** *[National Legal Aid Services Organization Assistant Maintenance Engineer 18.10.2025 compact it 1449 (ET: N/A)]*
+9. **A /22 network is to be divided into five subnets for five departments with host requirements of 250, 250, 125, 120, and 60. Determine the network address, subnet mask, and usable host range for each subnet.** *[ICB Securities Trading Company Limited Assistant Programmer 27.06.2026 debug it (ET: N/A)]*
+
+    Answer:
+    - This is a VLSM (Variable Length Subnet Mask) problem — the departments need different host counts, so a plain equal-size /22 split will not fit them well.
+    - List departments biggest host need first, then give each one just enough host bits to cover its need plus 2 (network + broadcast address).
+    - Base block used: 192.168.0.0/22 (192.168.0.0 – 192.168.3.255, 1024 addresses total).
+
+    | Dept | Hosts needed | Host bits | Mask | Network Address | Usable Host Range | Broadcast |
+    |---|---|---|---|---|---|---|
+    | A | 250 | 8 ($2^8-2=254$) | /24 (255.255.255.0) | 192.168.0.0 | 192.168.0.1 – 192.168.0.254 | 192.168.0.255 |
+    | B | 250 | 8 | /24 (255.255.255.0) | 192.168.1.0 | 192.168.1.1 – 192.168.1.254 | 192.168.1.255 |
+    | C | 125 | 7 ($2^7-2=126$) | /25 (255.255.255.128) | 192.168.2.0 | 192.168.2.1 – 192.168.2.126 | 192.168.2.127 |
+    | D | 120 | 7 | /25 (255.255.255.128) | 192.168.2.128 | 192.168.2.129 – 192.168.2.254 | 192.168.2.255 |
+    | E | 60 | 6 ($2^6-2=62$) | /26 (255.255.255.192) | 192.168.3.0 | 192.168.3.1 – 192.168.3.62 | 192.168.3.63 |
+
+    - Addresses used = 256 + 256 + 128 + 128 + 64 = 832, leaving 192 addresses (192.168.3.64/26 and 192.168.3.128/25) spare for future growth.
+
+10. **A bank has the network block 192.168.10.0/24. The IT manager wants to divide this into 4 equal subnets.** *[Senior Officer IT (Job ID: 10225) Date: 22-05-2026 (ET: N/A)]*
+(a) How many bits do you need to borrow to make 4 subnets?
+(b) What is the new Subnet Mask in dotted-decimal format?
+(c) Write down the Network Address, the First Usable IP, and the Broadcast Address for the second subnet created. Show your calculation.
+
+   Answer: Given 192.168.10.0/24, four equal subnets required.
+
+   (a) Bits to borrow
+   - 2^n >= 4 -> 2^2 = 4, so 2 bits are borrowed
+   - New prefix = 24 + 2 = /26
+
+   (b) New subnet mask
+   - /26 = 11111111.11111111.11111111.11000000
+   - Dotted decimal: `255.255.255.192`
+
+   (c) The second subnet
+   - Block size = 256 − 192 = 64, so subnets begin at .0, .64, .128, .192
+   - Second subnet therefore starts at 192.168.10.64
+
+| Item | Value | How it is found |
+|---|---|---|
+| Network address | 192.168.10.64 | Second multiple of the block size |
+| First usable IP | 192.168.10.65 | Network address + 1 |
+| Last usable IP | 192.168.10.126 | Broadcast − 1 |
+| Broadcast address | 192.168.10.127 | Next network (128) − 1 |
+
+   - Each subnet gives 64 − 2 = 62 usable host addresses.
+
+11. **Subnetting logic requires precise binary calculation. A network engineer is tasked with dividing the internal network 192.168.10.0/24 into exactly 4 equal subnets for four different bank branches. Show the mathematical calculation to determine how many bits must be borrowed to create 4 subnets, and state the new Subnet Mask in both CIDR notation and decimal format.** *[Combined Bank Officer (IT) 09.05.2026 debug it (ET: N/A)]*
+
+Answer: Given 192.168.10.0/24 (Class C), default mask 255.255.255.0, and we need exactly 4 equal subnets, one per bank branch.
+
+   Step 1 – the mathematical calculation for bits to borrow
+   - The formula is: number of subnets = 2^n, where n = number of borrowed host bits.
+   - We need 2^n ≥ 4
+   - 2^1 = 2 → not enough (only 2 branches)
+   - 2^2 = 4 → exactly enough ✓
+   - Therefore **n = 2 bits must be borrowed** from the host portion.
+
+   Step 2 – new prefix
+   - New prefix = old prefix + borrowed bits = 24 + 2 = `/26`
+   - Host bits left = 32 − 26 = 6
+
+   Step 3 – the mask in binary, then decimal
+   ```
+   Default /24 : 11111111.11111111.11111111.00000000 = 255.255.255.0
+   Borrow 2    : 11111111.11111111.11111111.11000000 = 255.255.255.192
+                                            ^^ these 2 bits were borrowed
+   ```
+   - Borrowed bits are turned into 1s in the mask; the remaining host bits stay 0.
+   - Last octet 11000000 = 128 + 64 + 0 + 0 + 0 + 0 + 0 + 0 = 192
+
+   Answer
+   - Bits borrowed: **2**
+   - CIDR notation: **`/26`**
+   - Decimal (dotted) mask: **`255.255.255.192`**
+
+   Step 4 – what those 2 bits actually produce
+   - The 2 borrowed bits can take 4 values, and each value is one branch:
+
+| Borrowed bits | Last octet starts at | Branch subnet | Broadcast |
+|---|---|---|---|
+| 00 | 0 | 192.168.10.0/26 | 192.168.10.63 |
+| 01 | 64 | 192.168.10.64/26 | 192.168.10.127 |
+| 10 | 128 | 192.168.10.128/26 | 192.168.10.191 |
+| 11 | 192 | 192.168.10.192/26 | 192.168.10.255 |
+
+   - Block size = 256 − 192 = 64, which is why the subnets step 0, 64, 128, 192.
+   - Usable hosts per branch = 2^6 − 2 = **62**.
+
+   Points to note
+   - Use 2^n ≥ required subnets, never 2^n − 2. The old "subtract 2 for subnet-zero and all-ones subnet" rule is obsolete; modern routers (CIDR) use all 2^n subnets.
+   - The −2 still applies to *hosts* inside a subnet, because the network ID and the broadcast address can never be given to a PC.
+   - Check your work by multiplying: 4 subnets × 64 addresses = 256 = one full /24.
+
+12. **What is the maximum number of valid hosts in a network?** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1451 (ET: N/A)]*
+
+   Answer: The maximum number of valid (usable) hosts in a network is
+   ```
+      Usable hosts  =  2^h  -  2
+
+      where  h = number of host bits = 32 - prefix length
+   ```
+
+   **Why two addresses are subtracted**
+   ```
+      In EVERY subnet, two addresses are reserved :
+
+         all host bits 0  ->  the NETWORK ID
+                              names the subnet itself
+
+         all host bits 1  ->  the BROADCAST address
+                              reaches every host in the subnet
+
+      Neither can be given to a device, so they come off the total.
+   ```
+
+   Worked examples
+
+   | Prefix | Host bits | Total addresses | **Usable hosts** |
+   |---|---|---|---|
+   | /30 | 2 | 4 | **2** |
+   | /29 | 3 | 8 | **6** |
+   | /28 | 4 | 16 | **14** |
+   | /27 | 5 | 32 | **30** |
+   | /26 | 6 | 64 | **62** |
+   | /25 | 7 | 128 | **126** |
+   | **/24** | 8 | 256 | **254** |
+   | /16 | 16 | 65,536 | **65,534** |
+   | **/8** | 24 | 16,777,216 | **16,777,214** |
+
+   **The largest possible in classful IPv4**
+   ```
+      A Class A network (/8) has 24 host bits :
+
+         2^24 - 2  =  16,777,216 - 2  =  16,777,214 hosts
+
+      That is the maximum a single IPv4 network can hold.
+   ```
+
+   Two exceptions worth knowing
+   ```
+      /31  -  RFC 3021 allows BOTH addresses to be used on a
+              point-to-point link, because a link with exactly
+              two ends needs no broadcast. So a /31 gives 2
+              usable addresses, not 0.
+
+      /32  -  a single host route. One address, used for
+              loopback interfaces and host-specific routes.
+   ```
+
+   Points to note
+   - A `/30` giving exactly **2 usable addresses** is the classic mask for a **router-to-router link** — one address at each end, nothing wasted.
+   - Remember the pattern in the last octet: **254, 126, 62, 30, 14, 6, 2** for /24 down to /30. Memorising that short list answers most subnetting MCQs instantly.
+
+13. **Given IP address 10.2.3.20/22 find the Total valid Host address in this IP?** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1451 (ET: N/A)]*
+
+   Answer: **1,022 valid host addresses.**
+
+   **Given:** `10.2.3.20/22`
+
+   Step 1 — host bits
+   ```
+      h  =  32 - 22  =  10
+   ```
+
+   Step 2 — total and valid addresses
+   ```
+      Total addresses  =  2^10  =  1024
+      Valid hosts      =  1024 - 2  =  1022
+                                  ^
+                     minus the network ID and the broadcast
+   ```
+
+   **Working out which subnet .20 actually belongs to**
+   ```
+      /22 = 11111111.11111111.11111100.00000000 = 255.255.252.0
+
+      Interesting octet = the THIRD (mask value 252)
+      Block size        = 256 - 252 = 4
+
+      Blocks in the third octet : 0, 4, 8, 12, 16, 20, ...
+
+      The IP's third octet is 3, which falls in the block 0-3.
+   ```
+
+   The full subnet
+
+   | Item | Value |
+   |---|---|
+   | Subnet mask | 255.255.252.0 (`/22`) |
+   | Network address | 10.2.0.0 |
+   | Broadcast address | 10.2.3.255 |
+   | Usable host range | 10.2.0.1 – 10.2.3.254 |
+   | **Valid hosts** | **1,022** |
+
+   ```
+      A /22 covers FOUR consecutive /24 blocks :
+
+         10.2.0.0 - 10.2.0.255
+         10.2.1.0 - 10.2.1.255
+         10.2.2.0 - 10.2.2.255
+         10.2.3.0 - 10.2.3.255
+         ------------------------
+         4 x 256 = 1024 addresses , 1022 usable
+   ```
+
+   Points to note
+   - The **host portion of the given address never affects the host count**. `10.2.3.20/22` and `10.2.1.200/22` have exactly the same 1,022 usable addresses.
+   - A quick way to read any prefix between /17 and /24: the third-octet block size is **256 − mask octet**, and the subnet spans that many whole /24s.
+
+14. **Given IP address 10.0.0.100 and Subnet mask 255.255.240.0 which is network address?** *[National Legal Aid Services Organization Assistant Maintenance Engineer 18.10.2025 compact it 1449 (ET: N/A)]*
 
    Answer: Network address = **`10.0.0.0/20`**
 
@@ -397,7 +727,230 @@ Answer:
    - **The AND method and the block-size method always agree.** Use binary when you need to show the working, and the block-size shortcut when you need speed in a multiple-choice paper.
    - Only **one octet** is ever "interesting" — the one that is neither 255 nor 0. Everything to its left is copied from the IP, everything to its right becomes 0 for the network address.
 
-8. **Given IP address 10.10.0.0/16, you have divide the network into eight equal subnets. Find the subnet mask in dotted decimal and CIDR notation. Also find the first and last usable IP addresses of third subnet.** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1362 (ET: BUET)], [DPDC Junior Assistant Manager (JAM) 27.06.2025 compact it 1440 (ET: BUET)]*
+15. **Given IP address 192.168.0.0/28, determine Network address, Broadcast address, First usable IP, Last usable IP.** *[BCC Assistant Network Engineer 18.10.2025 compact it 1441 (ET: BCC)]*
+
+   Answer:
+
+   **Given:** `192.168.0.0/28`
+
+   Working
+   ```
+      Host bits   =  32 - 28  =  4
+      Block size  =  2^4      =  16
+      Subnet mask =  255.255.255.240
+   ```
+   ```
+      The last octet splits into 4 network bits + 4 host bits :
+
+      Network   :  192.168.0. 0000 0000  =  192.168.0.0
+      Broadcast :  192.168.0. 0000 1111  =  192.168.0.15
+                              ^^^^ ^^^^
+                           network  host bits
+   ```
+
+   **Results**
+
+   | Item | Value | How it is found |
+   |---|---|---|
+   | **Network address** | **192.168.0.0** | all host bits = 0 |
+   | **Broadcast address** | **192.168.0.15** | all host bits = 1 |
+   | **First usable IP** | **192.168.0.1** | network + 1 |
+   | **Last usable IP** | **192.168.0.14** | broadcast − 1 |
+   | Usable hosts | **14** | 2⁴ − 2 |
+
+   The /28 blocks in the last octet
+   ```
+      0-15 , 16-31 , 32-47 , 48-63 , 64-79 , 80-95 , ... 240-255
+
+      16 blocks, 16 addresses each, 14 usable in every one.
+   ```
+
+   Why a /28 is so common in practice
+   - 14 usable hosts fits a small office, a server VLAN or a DMZ exactly, without wasting a whole /24's 254 addresses on a handful of machines.
+
+   Points to note
+   - The **network and broadcast addresses can never be assigned to a device**, which is why the usable count is `2ʰ − 2` and not `2ʰ`.
+   - The fastest route is **block size = 256 − 240 = 16**. Once you have that one number, every other answer follows: the block starts, the broadcast is start + 15, and the usable range is everything between.
+
+16. **Calculate the Network address, Broadcast address, Minimum host address, and Maximum host address of the following IP: 192.168.111.165/28** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 239]]*
+
+   Answer:
+
+   **Given:** `192.168.111.165/28`
+
+   Working
+   ```
+      /28 = 11111111.11111111.11111111.11110000
+          = 255.255.255.240
+
+      Host bits  = 32 - 28 = 4
+      Block size = 2^4 = 16       (or 256 - 240 = 16)
+   ```
+
+   Finding the block containing `.165`
+   ```
+      Blocks in the last octet : 0, 16, 32, ... 144, 160, 176, ...
+                                                 ^^^
+                       165 falls between 160 and 175
+
+      Shortcut :  165 / 16 = 10 remainder 5
+                  10 x 16  = 160   ->  block starts at 160
+                  160 + 15 = 175   ->  block ends at 175
+   ```
+
+   **Results**
+
+   | Item | Value | How it is found |
+   |---|---|---|
+   | **Network address** | **192.168.111.160** | start of the block |
+   | **Minimum host address** | **192.168.111.161** | network + 1 |
+   | **Maximum host address** | **192.168.111.174** | broadcast − 1 |
+   | **Broadcast address** | **192.168.111.175** | 160 + 16 − 1 |
+   | Subnet mask | 255.255.255.240 | /28 |
+   | Usable hosts | **14** | 2⁴ − 2 |
+
+   Verification in binary
+   ```
+      165 = 1010 0101
+            ^^^^ ^^^^
+        network  host bits (4)
+
+      Network   : 1010 0000 = 160    (host bits cleared)
+      Broadcast : 1010 1111 = 175    (host bits set)      ✓
+   ```
+
+   The block laid out
+   ```
+      192.168.111.160   <- NETWORK      (cannot be assigned)
+      192.168.111.161   <- minimum host
+          ...
+      192.168.111.174   <- maximum host
+      192.168.111.175   <- BROADCAST    (cannot be assigned)
+
+      16 addresses in all, 14 usable.
+   ```
+
+   Points to note
+   - The host part of the given address (`.165`) tells you only **which block** to use. Any address from .160 to .175 gives the same four answers.
+   - The division shortcut **`(octet ÷ block size) rounded down × block size`** works for every prefix and is far faster than counting up through the blocks.
+
+17. **Subnet mask & Total host calculation.** *[DPDC Assistant Engineer (CSE) 17.10.2025 compact it 1453 (ET: N/A)]*
+
+Answer:
+
+   Subnet mask
+   - A 32-bit number that separates the network portion from the host portion of an IP address. Network bits are 1, host bits are 0.
+   - Example: /26 = 255.255.255.192 = 11111111.11111111.11111111.11000000.
+
+   Total host calculation
+   - Total addresses = 2^h, where h = 32 − prefix length
+   - Usable hosts = 2^h − 2 (one address is the network ID, one is the broadcast address)
+   - Number of subnets created = 2^n, where n = number of borrowed bits
+   - Block size = 256 − (value of the interesting octet in the mask)
+
+Quick reference table
+
+| CIDR | Mask | Block | Total | Usable |
+|---|---|---|---|---|
+| /24 | 255.255.255.0 | 256 | 256 | 254 |
+| /25 | 255.255.255.128 | 128 | 128 | 126 |
+| /26 | 255.255.255.192 | 64 | 64 | 62 |
+| /27 | 255.255.255.224 | 32 | 32 | 30 |
+| /28 | 255.255.255.240 | 16 | 16 | 14 |
+| /29 | 255.255.255.248 | 8 | 8 | 6 |
+| /30 | 255.255.255.252 | 4 | 4 | 2 |
+
+   - Exception: /31 links (RFC 3021) use both addresses, and /32 is a single host route.
+
+18. **Given an IP address 192.168.111.169/28. Then Determine the (i) Network address (ii) Broadcast address (iii) First usable Host (iv) Last usable Host.** *[BBA Assistant Maintenance Engineer 12.07.2025 compact it 1431 (ET: BUET)]*
+
+   Answer:
+
+   **Given:** `192.168.111.169/28`
+
+   Step 1 — block size
+   ```
+      Host bits   =  32 - 28  =  4
+      Block size  =  2^4      =  16
+      Subnet mask =  255.255.255.240
+      Block size  =  256 - 240 = 16      (the quick check)
+   ```
+
+   Step 2 — find the block that contains `.169`
+   ```
+      Blocks in the last octet, stepping by 16 :
+
+         0, 16, 32, 48, 64, 80, 96, 112, 128, 144, 160, 176, ...
+                                                   ^^^
+                             169 falls between 160 and 175
+
+      So the block is  160 - 175 .
+   ```
+   ```
+      The arithmetic shortcut :
+
+         169 / 16 = 10 remainder 9
+         10 x 16  = 160      ->  the block starts at 160
+         160 + 16 - 1 = 175  ->  the block ends at 175
+   ```
+
+   **Results**
+
+   | # | Item | Value | How it is found |
+   |---|---|---|---|
+   | i | **Network address** | **192.168.111.160** | start of the block |
+   | ii | **Broadcast address** | **192.168.111.175** | end of the block |
+   | iii | **First usable host** | **192.168.111.161** | network + 1 |
+   | iv | **Last usable host** | **192.168.111.174** | broadcast − 1 |
+   | | Usable hosts | **14** | 2⁴ − 2 |
+
+   Verification in binary
+   ```
+      169 = 1010 1001
+            ^^^^ ^^^^
+         network  host bits
+
+      Network   : 1010 0000 = 160    (host bits cleared)
+      Broadcast : 1010 1111 = 175    (host bits set)
+
+      Both agree with the block method.   ✓
+   ```
+
+   Points to note
+   - **The host part of the given address is irrelevant to the answer** — any address from .160 to .175 produces exactly the same four results. What matters is only *which block* it falls in.
+   - The division shortcut works for every prefix: **`(octet ÷ block size) × block size`** gives the start of the block.
+
+19. **Given the network 245.248.128.0/20, divide the address space among three departments as follows:**
+   **(a) Manager: half of the address space.**
+   **(b) HR: one-quarter of the address space.**
+   **(c) Admin: the remaining one-quarter.** *[Dhaka WASA Assistant Maintenance Engineer (Network) 04.07.2025 compact it 1437 (ET: BUET)]*
+
+   **For each department, determine:**
+   **(i) The network block (in CIDR notation).**
+   **(ii) The IP address valid range.**
+   **(iii) The number of valid hosts.** *[Dhaka WASA Assistant Maintenance Engineer (Network) 04.07.2025 compact it 1438 (ET: BUET)]*
+
+   Answer: Given 245.248.128.0/20 = 4096 addresses, range 245.248.128.0 – 245.248.143.255.
+
+   Step 1 – size each share
+   - Manager = half of 4096 = 2048 -> host bits 11 -> prefix /21
+   - HR = one quarter = 1024 -> host bits 10 -> prefix /22
+   - Admin = remaining quarter = 1024 -> prefix /22
+
+Step 2 – allocate sequentially
+
+| Dept | (i) Block (CIDR) | (ii) Valid IP range | (iii) Valid hosts |
+|---|---|---|---|
+| Manager | 245.248.128.0/21 | 245.248.128.1 – 245.248.135.254 | 2046 |
+| HR | 245.248.136.0/22 | 245.248.136.1 – 245.248.139.254 | 1022 |
+| Admin | 245.248.140.0/22 | 245.248.140.1 – 245.248.143.254 | 1022 |
+
+   Broadcast addresses
+   - Manager: 245.248.135.255, HR: 245.248.139.255, Admin: 245.248.143.255
+   - Masks: /21 = 255.255.248.0, /22 = 255.255.252.0
+   - Check: 2048 + 1024 + 1024 = 4096, so the whole block is used with nothing left over.
+
+20. **Given IP address 10.10.0.0/16, you have divide the network into eight equal subnets. Find the subnet mask in dotted decimal and CIDR notation. Also find the first and last usable IP addresses of third subnet.** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1362 (ET: BUET)], [DPDC Junior Assistant Manager (JAM) 27.06.2025 compact it 1440 (ET: BUET)]*
 
    Answer:
 
@@ -465,65 +1018,52 @@ Answer:
    - **Count the subnets from 1, but start the addresses at 0.** The third subnet begins at `64`, not `96` — a very common off-by-one error. Write the list out rather than trying to jump straight to the answer.
    - Borrowing bits always trades **more subnets for fewer hosts each**: here one /16 with 65,534 hosts becomes eight /19s with 8,190 hosts each.
 
-9. **Subnet mask & Total host calculation.** *[DPDC Assistant Engineer (CSE) 17.10.2025 compact it 1453 (ET: N/A)]*
+21. **Given IP address 10.10.0.0/16, you have divided the network into eight equal subnets. Find the subnet mask in dotted decimal and CIDR notation. Also find the first and last usable IP address of the third subnet.** *[Dhaka Power Distribution Company (DPDC) Post: Junior Assistant Manager Exam Taker: BUET Date: 27.06.2025 [bitbox it book 83]]*
 
 Answer:
 
-   Subnet mask
-   - A 32-bit number that separates the network portion from the host portion of an IP address. Network bits are 1, host bits are 0.
-   - Example: /26 = 255.255.255.192 = 11111111.11111111.11111111.11000000.
+   Step 1 – bits to borrow
+   - Subnets required = 8 = 2^3, so **3 bits** are borrowed from the host portion.
+   - New prefix = 16 + 3 = **`/19`** (CIDR notation)
 
-   Total host calculation
-   - Total addresses = 2^h, where h = 32 − prefix length
-   - Usable hosts = 2^h − 2 (one address is the network ID, one is the broadcast address)
-   - Number of subnets created = 2^n, where n = number of borrowed bits
-   - Block size = 256 − (value of the interesting octet in the mask)
+   Step 2 – subnet mask in dotted decimal
+   ```
+   /16 : 11111111.11111111.00000000.00000000 = 255.255.0.0
+   /19 : 11111111.11111111.11100000.00000000 = 255.255.224.0
+                            ^^^ 3 borrowed bits
+   ```
+   - Third octet 11100000 = 128 + 64 + 32 = 224
+   - **Subnet mask = `255.255.224.0`**
 
-Quick reference table
+   Step 3 – block size and subnet boundaries
+   - Interesting octet is the **third**; block size = 256 − 224 = **32**
+   - So the third octet steps 0, 32, 64, 96, 128, 160, 192, 224 — exactly 8 subnets.
+   - Host bits left = 32 − 19 = 13, so each subnet holds 2^13 = 8192 addresses and 8190 usable hosts.
 
-| CIDR | Mask | Block | Total | Usable |
-|---|---|---|---|---|
-| /24 | 255.255.255.0 | 256 | 256 | 254 |
-| /25 | 255.255.255.128 | 128 | 128 | 126 |
-| /26 | 255.255.255.192 | 64 | 64 | 62 |
-| /27 | 255.255.255.224 | 32 | 32 | 30 |
-| /28 | 255.255.255.240 | 16 | 16 | 14 |
-| /29 | 255.255.255.248 | 8 | 8 | 6 |
-| /30 | 255.255.255.252 | 4 | 4 | 2 |
-
-   - Exception: /31 links (RFC 3021) use both addresses, and /32 is a single host route.
-
-10. **Given the network 245.248.128.0/20, divide the address space among three departments as follows:**
-   **(a) Manager: half of the address space.**
-   **(b) HR: one-quarter of the address space.**
-   **(c) Admin: the remaining one-quarter.** *[Dhaka WASA Assistant Maintenance Engineer (Network) 04.07.2025 compact it 1437 (ET: BUET)]*
-
-   **For each department, determine:**
-   **(i) The network block (in CIDR notation).**
-   **(ii) The IP address valid range.**
-   **(iii) The number of valid hosts.** *[Dhaka WASA Assistant Maintenance Engineer (Network) 04.07.2025 compact it 1438 (ET: BUET)]*
-
-   Answer: Given 245.248.128.0/20 = 4096 addresses, range 245.248.128.0 – 245.248.143.255.
-
-   Step 1 – size each share
-   - Manager = half of 4096 = 2048 -> host bits 11 -> prefix /21
-   - HR = one quarter = 1024 -> host bits 10 -> prefix /22
-   - Admin = remaining quarter = 1024 -> prefix /22
-
-Step 2 – allocate sequentially
-
-| Dept | (i) Block (CIDR) | (ii) Valid IP range | (iii) Valid hosts |
+| Subnet | Network | Broadcast | Usable range |
 |---|---|---|---|
-| Manager | 245.248.128.0/21 | 245.248.128.1 – 245.248.135.254 | 2046 |
-| HR | 245.248.136.0/22 | 245.248.136.1 – 245.248.139.254 | 1022 |
-| Admin | 245.248.140.0/22 | 245.248.140.1 – 245.248.143.254 | 1022 |
+| 1 | 10.10.0.0/19 | 10.10.31.255 | 10.10.0.1 – 10.10.31.254 |
+| 2 | 10.10.32.0/19 | 10.10.63.255 | 10.10.32.1 – 10.10.63.254 |
+| **3** | **10.10.64.0/19** | **10.10.95.255** | **10.10.64.1 – 10.10.95.254** |
+| 4 | 10.10.96.0/19 | 10.10.127.255 | 10.10.96.1 – 10.10.127.254 |
+| … | … | … | … |
+| 8 | 10.10.224.0/19 | 10.10.255.255 | 10.10.224.1 – 10.10.255.254 |
 
-   Broadcast addresses
-   - Manager: 245.248.135.255, HR: 245.248.139.255, Admin: 245.248.143.255
-   - Masks: /21 = 255.255.248.0, /22 = 255.255.252.0
-   - Check: 2048 + 1024 + 1024 = 4096, so the whole block is used with nothing left over.
+   Step 4 – the answers asked for
+   - Subnet mask: **`/19`** and **`255.255.224.0`**
+   - Third subnet network address: 10.10.64.0 (from (3 − 1) × 32 = 64)
+   - **First usable IP of the third subnet: `10.10.64.1`**
+   - **Last usable IP of the third subnet: `10.10.95.254`**
 
-11. **Find out the network address and Broadcast address of the address: 192.168.0.0/28** *[DESCO Sub-Assistant Engineer 20.06.2025 compact it 1360 (ET: BUET)]*
+   Check
+   - 8 subnets × 8192 addresses = 65,536 = exactly one /16. ✓
+   - The third subnet's broadcast 10.10.95.255 is one less than the fourth subnet's network address 10.10.96.0. ✓
+
+   Points to note
+   - The last usable address is the broadcast **minus one**, so it is 10.10.95.254 — not 10.10.95.255 and not 10.10.96.0.
+   - Formula for subnet k: network = (k − 1) × block size, placed in the interesting octet.
+
+22. **Find out the network address and Broadcast address of the address: 192.168.0.0/28** *[DESCO Sub-Assistant Engineer 20.06.2025 compact it 1360 (ET: BUET)]*
 
    Answer:
 
@@ -573,44 +1113,52 @@ Step 2 – allocate sequentially
    - **Two addresses in every subnet can never be given to a device** — the all-zeros network ID and the all-ones broadcast. That is where the `− 2` in `2ʰ − 2` comes from.
    - The quickest route: **block size = 256 − (interesting mask octet)**. Here `256 − 240 = 16`, and that single number gives the boundaries, the broadcast, and the host count all at once.
 
-12. **(a) An organization wants to divide its LAN IP address 192.168.0.0/24 into 4 subnets according to buildings. The buildings IP address creiteria are given below.**
+23. **(a) A network has been assigned to the IP address 200.1.2.0/24 It has 3 subnets. Determine the following for each subnet:** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 71]]*
+(i) Total number of IP addresses (ii) Range of usable IP addresses (iii) Network address (iv) Direct broadcast address (v) Limited broadcast address.
 
-| Building block | Hosts need |
-|---|---|
-| A | 110 |
-| B | 50 |
-| C | 20 |
-| D | 8 |
+Answer:
 
-**Calculate the network and broadcast address of this network for each building block.** *[Cadet College (Combined) Lecturer ICT 11.05.2025 compact it 1443 (ET: N/A)]*
+   Step 1 – how many bits to borrow
+   - The block is 200.1.2.0/24 and we need **at least 3** subnets.
+   - Subnets = 2^k, so we need 2^k ≥ 3. With k = 1 we get 2 (too few); with k = 2 we get 4 ✓
+   - So **k = 2 bits** are borrowed. We get 4 subnets and use 3 of them; the fourth stays free for future use.
 
-   Answer: This is VLSM. Sort the requirements largest first, then allocate sequentially.
+   Step 2 – new mask and block size
+   - New prefix = 24 + 2 = `/26`
+   - Mask = 11111111.11111111.11111111.11000000 = `255.255.255.192`
+   - Host bits left = 32 − 26 = 6, so block size = 2^6 = **64 addresses**
+   - Subnets begin at 0, 64, 128 (and 192 is the unused fourth).
 
-   Given 192.168.0.0/24 = 256 addresses.
+   Step 3 – the answers for each subnet
 
-Step 1 – block size for each building
+| Item | Subnet 1 | Subnet 2 | Subnet 3 |
+|---|---|---|---|
+| (i) Total IP addresses | 64 | 64 | 64 |
+| (ii) Usable IP range | 200.1.2.1 – 200.1.2.62 | 200.1.2.65 – 200.1.2.126 | 200.1.2.129 – 200.1.2.190 |
+| (iii) Network address | 200.1.2.0 | 200.1.2.64 | 200.1.2.128 |
+| (iv) Direct broadcast address | 200.1.2.63 | 200.1.2.127 | 200.1.2.191 |
+| (v) Limited broadcast address | 255.255.255.255 | 255.255.255.255 | 255.255.255.255 |
 
-| Block | Hosts needed | Needs (hosts + 2) | Power of 2 | Prefix |
-|---|---|---|---|---|
-| A | 110 | 112 | 128 | /25 |
-| B | 50 | 52 | 64 | /26 |
-| C | 20 | 22 | 32 | /27 |
-| D | 8 | 10 | 16 | /28 |
+   - Usable hosts per subnet = 64 − 2 = 62.
+   - Subnet mask for all three = `255.255.255.192` (/26).
 
-Step 2 – allocate in order, largest first
+   The two kinds of broadcast — the point of part (v)
 
-| Block | Network address | Broadcast address | Usable range | Usable hosts |
-|---|---|---|---|---|
-| A | 192.168.0.0/25 | 192.168.0.127 | .1 – .126 | 126 |
-| B | 192.168.0.128/26 | 192.168.0.191 | .129 – .190 | 62 |
-| C | 192.168.0.192/27 | 192.168.0.223 | .193 – .222 | 30 |
-| D | 192.168.0.224/28 | 192.168.0.239 | .225 – .238 | 14 |
+| | Direct broadcast | Limited broadcast |
+|---|---|---|
+| Address | last address of that subnet (e.g. 200.1.2.63) | always `255.255.255.255` |
+| Reaches | every host of **one specific** subnet | every host of the **sender's own** subnet |
+| Crosses a router? | yes, it can be routed to the target subnet | no, routers always drop it |
+| Different per subnet? | yes | no — it is the same for every network |
 
-   - Total used = 128 + 64 + 32 + 16 = 240 addresses.
-   - Left free: 192.168.0.240/28 (16 addresses) for future expansion.
-   - Note: always add 2 to the host requirement before rounding up, because the network and broadcast addresses cannot be given to a host.
+   - That is why (v) gives the same answer for all three subnets, while (iv) is different for each.
 
-13. **(a) A network has been assigned the IP address 200.1.2.0/24. It has 3 subnets. Determine the following for each subnet:** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1352 (ET: N/A)]*
+   Points to note
+   - 200.1.2.0 is a Class C address (first octet 192–223), so its default mask is /24 — that is where the starting 24 comes from.
+   - Use 2^k ≥ 3, not 2^k = 3. Three is not a power of two, so one subnet is always left spare.
+   - A device can never be given the network address or the direct broadcast address, which is where the "−2" comes from.
+
+24. **(a) A network has been assigned the IP address 200.1.2.0/24. It has 3 subnets. Determine the following for each subnet:** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1352 (ET: N/A)]*
  * **(i) Total number of IP addresses**
  * **(ii) Range of usable IP addresses**
  * **(iii) Network address**
@@ -635,7 +1183,7 @@ Step 2 – details for each subnet
    - (v) Limited broadcast address = `255.255.255.255` for every subnet. It is the same for all networks, it is never routed, and it reaches only the local segment.
    - Difference to remember: a directed broadcast (200.1.2.63) targets one specific subnet and can in principle be routed; a limited broadcast (255.255.255.255) never leaves the local link.
 
-14. **The IP address of a device in a network is 172.16.128.123/22. Answer the following questions:** *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 compact it 1343 (ET: N/A)]*
+25. **The IP address of a device in a network is 172.16.128.123/22. Answer the following questions:** *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 compact it 1343 (ET: N/A)]*
    * **i) What is the network address?**
    * **ii) What is the subnet mask for the given network?**
    * **iii) What is the broadcast address?**
@@ -685,7 +1233,7 @@ Step 2 – details for each subnet
    - "Maximum number of devices" means **usable hosts**, so the −2 must be applied. Writing 1024 is the most common mistake here.
    - The host part of a /22 spans the last 2 bits of the third octet plus the whole fourth octet, which is why the block is 4 full "/24-sized" rows wide.
 
-15. **Find the network address, subnet mask, broadcast address, and usable host IP range for the following IP address: 192.9.205.31/16.** *[BPSC (Ministry of Food) Network/Website Manager (CSE) 21.05.2025 compact it 1339 (ET: N/A)]*
+26. **Find the network address, subnet mask, broadcast address, and usable host IP range for the following IP address: 192.9.205.31/16.** *[BPSC (Ministry of Food) Network/Website Manager (CSE) 21.05.2025 compact it 1339 (ET: N/A)]*
 
    Answer: *(The prefix `/16` is applied exactly as written. The address is Class C by its first octet, but CIDR overrides classful defaults — that is the whole point of CIDR.)*
 
@@ -739,7 +1287,44 @@ Step 2 – details for each subnet
    - When a question gives a **prefix**, always use it. The class is relevant only when the question asks for the *default* mask or the *class*.
    - The host address `.31` plays no part in finding the network — it is masked away. Any address from 192.9.0.1 to 192.9.255.254 would give the same answer.
 
-16. **What is the CIDR Prefixes exactly represents the range of IP addresses 10.12.2.0 to 10.12.3.255?** *[BCIC Assistant Programmer 14.02.2025 compact it 1328 (ET: BUET)]*
+27. **(a) An organization wants to divide its LAN IP address 192.168.0.0/24 into 4 subnets according to buildings. The buildings IP address creiteria are given below.**
+
+| Building block | Hosts need |
+|---|---|
+| A | 110 |
+| B | 50 |
+| C | 20 |
+| D | 8 |
+
+**Calculate the network and broadcast address of this network for each building block.** *[Cadet College (Combined) Lecturer ICT 11.05.2025 compact it 1443 (ET: N/A)]*
+
+   Answer: This is VLSM. Sort the requirements largest first, then allocate sequentially.
+
+   Given 192.168.0.0/24 = 256 addresses.
+
+Step 1 – block size for each building
+
+| Block | Hosts needed | Needs (hosts + 2) | Power of 2 | Prefix |
+|---|---|---|---|---|
+| A | 110 | 112 | 128 | /25 |
+| B | 50 | 52 | 64 | /26 |
+| C | 20 | 22 | 32 | /27 |
+| D | 8 | 10 | 16 | /28 |
+
+Step 2 – allocate in order, largest first
+
+| Block | Network address | Broadcast address | Usable range | Usable hosts |
+|---|---|---|---|---|
+| A | 192.168.0.0/25 | 192.168.0.127 | .1 – .126 | 126 |
+| B | 192.168.0.128/26 | 192.168.0.191 | .129 – .190 | 62 |
+| C | 192.168.0.192/27 | 192.168.0.223 | .193 – .222 | 30 |
+| D | 192.168.0.224/28 | 192.168.0.239 | .225 – .238 | 14 |
+
+   - Total used = 128 + 64 + 32 + 16 = 240 addresses.
+   - Left free: 192.168.0.240/28 (16 addresses) for future expansion.
+   - Note: always add 2 to the host requirement before rounding up, because the network and broadcast addresses cannot be given to a host.
+
+28. **What is the CIDR Prefixes exactly represents the range of IP addresses 10.12.2.0 to 10.12.3.255?** *[BCIC Assistant Programmer 14.02.2025 compact it 1328 (ET: BUET)]*
 
    Answer: The prefix is **`/23`** — the block is `10.12.2.0/23`.
 
@@ -803,287 +1388,52 @@ Step 2 – details for each subnet
    - A valid CIDR block must satisfy **two** conditions: the size is a power of 2, **and** the start address is a multiple of that size. Checking only the size is the usual mistake.
    - A handy pattern: a **/23 always covers two consecutive /24s**, and the first of them has an **even** third octet.
 
-17. **Given IP address 192.168.0.0/28, determine Network address, Broadcast address, First usable IP, Last usable IP.** *[BCC Assistant Network Engineer 18.10.2025 compact it 1441 (ET: BCC)]*
+29. **(a) Given 4 Network interface in a table and find which of the following network is on which network.** *[Bangladesh Submarine Cables PLC (BSCPLC) Assistant Manager (Engineering) 13.12.2024 compact it 433 (ET: BUET)]*
 
-   Answer:
+Answer: The interface table was not printed with the question, so the method for deciding which interface belongs to which network is given.
 
-   **Given:** `192.168.0.0/28`
+   Method – AND the IP address with its subnet mask
+   - The result of the bitwise AND is the network address of that interface.
+   - Two interfaces are on the same network only when their network addresses AND their masks are both identical.
 
-   Working
+   Worked example
    ```
-      Host bits   =  32 - 28  =  4
-      Block size  =  2^4      =  16
-      Subnet mask =  255.255.255.240
+   Interface 1 : 192.168.1.10 /26   -> block size 64, 10 lies in 0–63  -> network 192.168.1.0/26
+   Interface 2 : 192.168.1.70 /26   -> 70 lies in 64–127               -> network 192.168.1.64/26
+   Interface 3 : 192.168.1.100/26   -> 100 lies in 64–127              -> network 192.168.1.64/26
+   Interface 4 : 192.168.2.10 /26   -> different third octet           -> network 192.168.2.0/26
    ```
-   ```
-      The last octet splits into 4 network bits + 4 host bits :
+   - Result: interfaces 2 and 3 are on the same network and can talk directly. Interfaces 1 and 4 each sit on their own network and need a router.
 
-      Network   :  192.168.0. 0000 0000  =  192.168.0.0
-      Broadcast :  192.168.0. 0000 1111  =  192.168.0.15
-                              ^^^^ ^^^^
-                           network  host bits
-   ```
+   Quick shortcut without binary
+   - Block size = 256 − (mask value of the interesting octet).
+   - Network address = the largest multiple of the block size that is not greater than the octet value.
 
-   **Results**
+30. **Given a (slash) /26 based network address. Find Subnet mask, broadcast address, number of host, Number of valid host and number of subnet.** *[BKSP Assistant Programmer 13.07.2024 compact it 1459 (ET: N/A)]*
 
-   | Item | Value | How it is found |
-   |---|---|---|
-   | **Network address** | **192.168.0.0** | all host bits = 0 |
-   | **Broadcast address** | **192.168.0.15** | all host bits = 1 |
-   | **First usable IP** | **192.168.0.1** | network + 1 |
-   | **Last usable IP** | **192.168.0.14** | broadcast − 1 |
-   | Usable hosts | **14** | 2⁴ − 2 |
+Answer: A /26 network — assuming it is carved out of a Class C /24 block.
 
-   The /28 blocks in the last octet
-   ```
-      0-15 , 16-31 , 32-47 , 48-63 , 64-79 , 80-95 , ... 240-255
+| Item | Value | Working |
+|---|---|---|
+| Subnet mask | `255.255.255.192` | 11111111.11111111.11111111.11000000 |
+| Block size | 64 | 256 − 192 |
+| Number of hosts (total addresses) | 64 | 2^(32−26) = 2^6 |
+| Number of valid hosts | 62 | 64 − 2 |
+| Number of subnets | 4 | 2^2, borrowing 2 bits from /24 |
+| Broadcast address | last address of each block | e.g. for 192.168.1.0/26 it is 192.168.1.63 |
 
-      16 blocks, 16 addresses each, 14 usable in every one.
-   ```
+The four subnets of 192.168.1.0/24
 
-   Why a /28 is so common in practice
-   - 14 usable hosts fits a small office, a server VLAN or a DMZ exactly, without wasting a whole /24's 254 addresses on a handful of machines.
+| Subnet | Network | Broadcast | Usable range |
+|---|---|---|---|
+| 1 | 192.168.1.0 | 192.168.1.63 | .1 – .62 |
+| 2 | 192.168.1.64 | 192.168.1.127 | .65 – .126 |
+| 3 | 192.168.1.128 | 192.168.1.191 | .129 – .190 |
+| 4 | 192.168.1.192 | 192.168.1.255 | .193 – .254 |
 
-   Points to note
-   - The **network and broadcast addresses can never be assigned to a device**, which is why the usable count is `2ʰ − 2` and not `2ʰ`.
-   - The fastest route is **block size = 256 − 240 = 16**. Once you have that one number, every other answer follows: the block starts, the broadcast is start + 15, and the usable range is everything between.
+   - Note: the number of subnets depends on the parent block. From a /16 parent, a /26 would give 2^10 = 1024 subnets.
 
-18. **Given an IP address 192.168.111.169/28. Then Determine the (i) Network address (ii) Broadcast address (iii) First usable Host (iv) Last usable Host.** *[BBA Assistant Maintenance Engineer 12.07.2025 compact it 1431 (ET: BUET)]*
-
-   Answer:
-
-   **Given:** `192.168.111.169/28`
-
-   Step 1 — block size
-   ```
-      Host bits   =  32 - 28  =  4
-      Block size  =  2^4      =  16
-      Subnet mask =  255.255.255.240
-      Block size  =  256 - 240 = 16      (the quick check)
-   ```
-
-   Step 2 — find the block that contains `.169`
-   ```
-      Blocks in the last octet, stepping by 16 :
-
-         0, 16, 32, 48, 64, 80, 96, 112, 128, 144, 160, 176, ...
-                                                   ^^^
-                             169 falls between 160 and 175
-
-      So the block is  160 - 175 .
-   ```
-   ```
-      The arithmetic shortcut :
-
-         169 / 16 = 10 remainder 9
-         10 x 16  = 160      ->  the block starts at 160
-         160 + 16 - 1 = 175  ->  the block ends at 175
-   ```
-
-   **Results**
-
-   | # | Item | Value | How it is found |
-   |---|---|---|---|
-   | i | **Network address** | **192.168.111.160** | start of the block |
-   | ii | **Broadcast address** | **192.168.111.175** | end of the block |
-   | iii | **First usable host** | **192.168.111.161** | network + 1 |
-   | iv | **Last usable host** | **192.168.111.174** | broadcast − 1 |
-   | | Usable hosts | **14** | 2⁴ − 2 |
-
-   Verification in binary
-   ```
-      169 = 1010 1001
-            ^^^^ ^^^^
-         network  host bits
-
-      Network   : 1010 0000 = 160    (host bits cleared)
-      Broadcast : 1010 1111 = 175    (host bits set)
-
-      Both agree with the block method.   ✓
-   ```
-
-   Points to note
-   - **The host part of the given address is irrelevant to the answer** — any address from .160 to .175 produces exactly the same four results. What matters is only *which block* it falls in.
-   - The division shortcut works for every prefix: **`(octet ÷ block size) × block size`** gives the start of the block.
-
-19. **What is the maximum number of valid hosts in a network?** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1451 (ET: N/A)]*
-
-   Answer: The maximum number of valid (usable) hosts in a network is
-   ```
-      Usable hosts  =  2^h  -  2
-
-      where  h = number of host bits = 32 - prefix length
-   ```
-
-   **Why two addresses are subtracted**
-   ```
-      In EVERY subnet, two addresses are reserved :
-
-         all host bits 0  ->  the NETWORK ID
-                              names the subnet itself
-
-         all host bits 1  ->  the BROADCAST address
-                              reaches every host in the subnet
-
-      Neither can be given to a device, so they come off the total.
-   ```
-
-   Worked examples
-
-   | Prefix | Host bits | Total addresses | **Usable hosts** |
-   |---|---|---|---|
-   | /30 | 2 | 4 | **2** |
-   | /29 | 3 | 8 | **6** |
-   | /28 | 4 | 16 | **14** |
-   | /27 | 5 | 32 | **30** |
-   | /26 | 6 | 64 | **62** |
-   | /25 | 7 | 128 | **126** |
-   | **/24** | 8 | 256 | **254** |
-   | /16 | 16 | 65,536 | **65,534** |
-   | **/8** | 24 | 16,777,216 | **16,777,214** |
-
-   **The largest possible in classful IPv4**
-   ```
-      A Class A network (/8) has 24 host bits :
-
-         2^24 - 2  =  16,777,216 - 2  =  16,777,214 hosts
-
-      That is the maximum a single IPv4 network can hold.
-   ```
-
-   Two exceptions worth knowing
-   ```
-      /31  -  RFC 3021 allows BOTH addresses to be used on a
-              point-to-point link, because a link with exactly
-              two ends needs no broadcast. So a /31 gives 2
-              usable addresses, not 0.
-
-      /32  -  a single host route. One address, used for
-              loopback interfaces and host-specific routes.
-   ```
-
-   Points to note
-   - A `/30` giving exactly **2 usable addresses** is the classic mask for a **router-to-router link** — one address at each end, nothing wasted.
-   - Remember the pattern in the last octet: **254, 126, 62, 30, 14, 6, 2** for /24 down to /30. Memorising that short list answers most subnetting MCQs instantly.
-
-20. **Given IP address 10.2.3.20/22 find the Total valid Host address in this IP?** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1451 (ET: N/A)]*
-
-   Answer: **1,022 valid host addresses.**
-
-   **Given:** `10.2.3.20/22`
-
-   Step 1 — host bits
-   ```
-      h  =  32 - 22  =  10
-   ```
-
-   Step 2 — total and valid addresses
-   ```
-      Total addresses  =  2^10  =  1024
-      Valid hosts      =  1024 - 2  =  1022
-                                  ^
-                     minus the network ID and the broadcast
-   ```
-
-   **Working out which subnet .20 actually belongs to**
-   ```
-      /22 = 11111111.11111111.11111100.00000000 = 255.255.252.0
-
-      Interesting octet = the THIRD (mask value 252)
-      Block size        = 256 - 252 = 4
-
-      Blocks in the third octet : 0, 4, 8, 12, 16, 20, ...
-
-      The IP's third octet is 3, which falls in the block 0-3.
-   ```
-
-   The full subnet
-
-   | Item | Value |
-   |---|---|
-   | Subnet mask | 255.255.252.0 (`/22`) |
-   | Network address | 10.2.0.0 |
-   | Broadcast address | 10.2.3.255 |
-   | Usable host range | 10.2.0.1 – 10.2.3.254 |
-   | **Valid hosts** | **1,022** |
-
-   ```
-      A /22 covers FOUR consecutive /24 blocks :
-
-         10.2.0.0 - 10.2.0.255
-         10.2.1.0 - 10.2.1.255
-         10.2.2.0 - 10.2.2.255
-         10.2.3.0 - 10.2.3.255
-         ------------------------
-         4 x 256 = 1024 addresses , 1022 usable
-   ```
-
-   Points to note
-   - The **host portion of the given address never affects the host count**. `10.2.3.20/22` and `10.2.1.200/22` have exactly the same 1,022 usable addresses.
-   - A quick way to read any prefix between /17 and /24: the third-octet block size is **256 − mask octet**, and the subnet spans that many whole /24s.
-
-21. **Given IP address 192.168.1.50, Subnet Mask: 255.255.255.240. Find the valid IP range. Also find Network address and Broadcast address.** *[NWPGCL Assistant Manager (ICT) 12.01.2024 compact it 292 (ET: BUET)], [BTCL Assistant Manager (Technical) 2023 compact it 594 (ET: BUET)], [BPDB Assistant Engineer (CSE) 10.05.2024 compact it 389 (ET: BUET)], [BIWTA Assistant Engineer (CSE) 24.02.2023 compact it 456 (ET: BUET)]*
-
-   Answer:
-
-   **Given:** IP `192.168.1.50`, mask `255.255.255.240`
-
-   Step 1 — convert the mask to a prefix and a block size
-   ```
-      255.255.255.240
-
-      240 = 11110000  ->  4 ones
-      Prefix = 8 + 8 + 8 + 4 = /28
-
-      Host bits  = 32 - 28 = 4
-      Block size = 2^4 = 16     (or 256 - 240 = 16)
-   ```
-
-   Step 2 — find the block containing `.50`
-   ```
-      Blocks in the last octet, stepping by 16 :
-
-         0, 16, 32, 48, 64, 80, ...
-                    ^^
-            50 falls between 48 and 63
-
-      Shortcut :  50 / 16 = 3 remainder 2
-                  3 x 16  = 48    ->  block starts at 48
-                  48 + 15 = 63    ->  block ends at 63
-   ```
-
-   **Results**
-
-   | Item | Value | How it is found |
-   |---|---|---|
-   | **Network address** | **192.168.1.48** | start of the block |
-   | **Broadcast address** | **192.168.1.63** | end of the block |
-   | **Valid IP range** | **192.168.1.49 – 192.168.1.62** | between the two |
-   | Subnet mask | 255.255.255.240 (`/28`) | given |
-   | Usable hosts | **14** | 2⁴ − 2 |
-
-   Verification in binary
-   ```
-      50 = 0011 0010
-           ^^^^ ^^^^
-        network  host
-
-      Network   : 0011 0000 = 48    (host bits cleared)
-      Broadcast : 0011 1111 = 63    (host bits set)      ✓
-   ```
-
-   Where this subnet sits among its neighbours
-   ```
-      ... 192.168.1.32 - 47   (previous block)
-          192.168.1.48 - 63   <- our block, .50 lives here
-          192.168.1.64 - 79   (next block)
-   ```
-
-   Points to note
-   - **The host address itself is never part of the answer.** Any address from .48 to .63 gives the same network, broadcast and range — the question is really asking "which block does this fall in?"
-   - `255.255.255.240` (`/28`, 14 hosts) is one of the most common masks in exam papers, along with `/27` (30 hosts) and `/26` (62 hosts). Learning the block sizes 16, 32 and 64 covers most questions.
-
-22. **Given IP Address: 192.168.5.154/27, Calculate a) Network Address b) First valid host c) Last valid host d) Broadcast address e) Subnet mask** *[NSDA Assistant Maintenance Engineer 11.05.2024 compact it 383 (ET: N/A)]*
+31. **Given IP Address: 192.168.5.154/27, Calculate a) Network Address b) First valid host c) Last valid host d) Broadcast address e) Subnet mask** *[NSDA Assistant Maintenance Engineer 11.05.2024 compact it 383 (ET: N/A)]*
 
    Answer:
 
@@ -1144,7 +1494,155 @@ Step 2 – details for each subnet
    - **Write the block boundaries out before answering.** Trying to compute the network address directly from `.154` is where mistakes happen; listing `0, 32, 64, 96, 128…` takes five seconds and removes all doubt.
    - Learn the three masks that appear most often: **/26 = 64 block, 62 hosts**; **/27 = 32 block, 30 hosts**; **/28 = 16 block, 14 hosts**.
 
-23. **Given IP address 192.168. 2.0/ 24; Determine to network address and broadcast address.** *[BRiCM Assistant Maintenance Engineer 24.02.2024 compact it 405 (ET: N/A)]*
+32. **Given IP address 192.168.1.50, Subnet Mask: 255.255.255.240. Find the valid IP range. Also find Network address and Broadcast address.** *[NWPGCL Assistant Manager (ICT) 12.01.2024 compact it 292 (ET: BUET)], [BTCL Assistant Manager (Technical) 2023 compact it 594 (ET: BUET)], [BPDB Assistant Engineer (CSE) 10.05.2024 compact it 389 (ET: BUET)], [BIWTA Assistant Engineer (CSE) 24.02.2023 compact it 456 (ET: BUET)]*
+
+   Answer:
+
+   **Given:** IP `192.168.1.50`, mask `255.255.255.240`
+
+   Step 1 — convert the mask to a prefix and a block size
+   ```
+      255.255.255.240
+
+      240 = 11110000  ->  4 ones
+      Prefix = 8 + 8 + 8 + 4 = /28
+
+      Host bits  = 32 - 28 = 4
+      Block size = 2^4 = 16     (or 256 - 240 = 16)
+   ```
+
+   Step 2 — find the block containing `.50`
+   ```
+      Blocks in the last octet, stepping by 16 :
+
+         0, 16, 32, 48, 64, 80, ...
+                    ^^
+            50 falls between 48 and 63
+
+      Shortcut :  50 / 16 = 3 remainder 2
+                  3 x 16  = 48    ->  block starts at 48
+                  48 + 15 = 63    ->  block ends at 63
+   ```
+
+   **Results**
+
+   | Item | Value | How it is found |
+   |---|---|---|
+   | **Network address** | **192.168.1.48** | start of the block |
+   | **Broadcast address** | **192.168.1.63** | end of the block |
+   | **Valid IP range** | **192.168.1.49 – 192.168.1.62** | between the two |
+   | Subnet mask | 255.255.255.240 (`/28`) | given |
+   | Usable hosts | **14** | 2⁴ − 2 |
+
+   Verification in binary
+   ```
+      50 = 0011 0010
+           ^^^^ ^^^^
+        network  host
+
+      Network   : 0011 0000 = 48    (host bits cleared)
+      Broadcast : 0011 1111 = 63    (host bits set)      ✓
+   ```
+
+   Where this subnet sits among its neighbours
+   ```
+      ... 192.168.1.32 - 47   (previous block)
+          192.168.1.48 - 63   <- our block, .50 lives here
+          192.168.1.64 - 79   (next block)
+   ```
+
+   Points to note
+   - **The host address itself is never part of the answer.** Any address from .48 to .63 gives the same network, broadcast and range — the question is really asking "which block does this fall in?"
+   - `255.255.255.240` (`/28`, 14 hosts) is one of the most common masks in exam papers, along with `/27` (30 hosts) and `/26` (62 hosts). Learning the block sizes 16, 32 and 64 covers most questions.
+
+33. **Given an IP address: 212.15.180.0/24 and wants to divide into 16 subnet.** *[Financial Reporting Council Bangladesh Assistant Programmer; Date: 10 May, 2024 Exam taker: FRCB; Marks: Non:60 Tech:40 [compact it 401]]*
+a) What will be the subnet mask and how many hosts belongs to every subnet. b) What is the first and last address of first and last subnet address?
+
+   Answer:
+
+   **Given:** `212.15.180.0/24`, to be divided into **16 subnets**.
+
+   **(a) Subnet mask and hosts per subnet**
+   ```
+      Step 1 - bits to borrow
+         2^n >= 16   ->   2^4 = 16   ->   n = 4 bits
+
+      Step 2 - new prefix
+         24 + 4 = /28
+
+      Step 3 - subnet mask
+         /28 = 11111111.11111111.11111111.11110000
+             = 255.255.255.240
+
+      Step 4 - addresses per subnet
+         Host bits = 32 - 28 = 4
+         Total     = 2^4 = 16 addresses
+         Usable    = 16 - 2 = 14 hosts
+   ```
+
+   | Item | Value |
+   |---|---|
+   | Bits borrowed | 4 |
+   | **Subnet mask** | **255.255.255.240** (`/28`) |
+   | Block size | 16 |
+   | Addresses per subnet | 16 |
+   | **Usable hosts per subnet** | **14** |
+
+   **(b) First and last address of the first and last subnet**
+
+   | Subnet | Network (first address) | Broadcast (last address) | Usable range |
+   |---|---|---|---|
+   | **1st** | **212.15.180.0** | **212.15.180.15** | .1 – .14 |
+   | 2nd | 212.15.180.16 | 212.15.180.31 | .17 – .30 |
+   | 3rd | 212.15.180.32 | 212.15.180.47 | .33 – .46 |
+   | … | … | … | … |
+   | **16th** | **212.15.180.240** | **212.15.180.255** | .241 – .254 |
+
+   **How the 16th subnet is found without listing all of them**
+   ```
+      Subnet k starts at  (k - 1) x block size
+
+         16th subnet  ->  (16 - 1) x 16  =  15 x 16  =  240
+
+      So it runs 212.15.180.240 to 212.15.180.255 .
+   ```
+
+   Verification
+   ```
+      16 subnets x 16 addresses = 256 = the whole /24   ✓
+
+      Usable addresses : 16 x 14 = 224
+      (against 254 for one unsplit /24 - the 30 lost are the
+       extra network and broadcast addresses of 15 new subnets)
+   ```
+
+   Points to note
+   - Count the subnets from **1** but start the addresses at **0**. The first subnet is `.0`, not `.16` — the commonest off-by-one error in this question.
+   - Borrowing bits always trades **more subnets for fewer hosts each**: one network of 254 becomes 16 networks of 14.
+
+34. **Given the IP address 192.2.1.0/24** *[BR-Powergen Post: Assistant Engineer Date: 29 March, 2024 Exam Taker: BUET Marks: GK:60; Written: 5*8=40 [bitbox it book 386-387]]*
+(i) Design subnets for each of the 5 floors in a building. Determine the IP address and IP address range for each subnet. Provide a brief explanation for your subnetting choices. (ii) What is the usable host of the IP address 20.20.20.20/20?
+
+Answer:
+   (i) Subnet Design for 5 Floors:
+   - To create 5 subnets, borrow $k = 3$ bits ($2^3 = 8 \ge 5$).
+   - New Subnet Mask: `/27` (`255.255.255.224`). Block size per subnet = 32 addresses (30 usable hosts per floor).
+
+| Floor | Subnet Network ID | Usable Host IP Range | Broadcast IP |
+|---|---|---|---|
+| Floor 1 | 192.2.1.0/27 | 192.2.1.1 – 192.2.1.30 | 192.2.1.31 |
+| Floor 2 | 192.2.1.32/27 | 192.2.1.33 – 192.2.1.62 | 192.2.1.63 |
+| Floor 3 | 192.2.1.64/27 | 192.2.1.65 – 192.2.1.94 | 192.2.1.95 |
+| Floor 4 | 192.2.1.96/27 | 192.2.1.97 – 192.2.1.126 | 192.2.1.127 |
+| Floor 5 | 192.2.1.128/27 | 192.2.1.129 – 192.2.1.158 | 192.2.1.159 |
+
+   - Explanation: Borrowing 3 bits yields 8 equal subnets of 30 usable hosts each, fulfilling the 5-floor requirement with 3 spare subnets for future expansion.
+
+   (ii) Usable host capacity for `20.20.20.20/20`:
+   - Number of host bits = $32 - 20 = 12	ext{ bits}$.
+   - Total Usable Hosts = $2^{12} - 2 = 4096 - 2 =$ 4,094 usable hosts.
+
+35. **Given IP address 192.168. 2.0/ 24; Determine to network address and broadcast address.** *[BRiCM Assistant Maintenance Engineer 24.02.2024 compact it 405 (ET: N/A)]*
 
    Answer:
 
@@ -1201,52 +1699,137 @@ Step 2 – details for each subnet
    - **192.168.x.x is a private range** (RFC 1918), so this block is for internal use only and is never routed on the public internet.
    - The `.0` and `.255` addresses are **reserved in every subnet**, not only in a /24. People sometimes think `.255` is "always the broadcast"; in a /26 the broadcasts are `.63`, `.127`, `.191` and `.255`.
 
-24. **Given a (slash) /26 based network address. Find Subnet mask, broadcast address, number of host, Number of valid host and number of subnet.** *[BKSP Assistant Programmer 13.07.2024 compact it 1459 (ET: N/A)]*
+36. **Given a Sub net mask 255.255.255.240 and IP address 192.168.1.50. Then find the network address, usable host range and broadcast address.** *[North-West Power Generation Company Limited Assistant Manager (ICT); Date: 24 Feburary, 2024 Exam taker: BUET; GK:60, Written:40 [bitbox it book 372]]*
 
-Answer: A /26 network — assuming it is carved out of a Class C /24 block.
+   Answer:
 
-| Item | Value | Working |
-|---|---|---|
-| Subnet mask | `255.255.255.192` | 11111111.11111111.11111111.11000000 |
-| Block size | 64 | 256 − 192 |
-| Number of hosts (total addresses) | 64 | 2^(32−26) = 2^6 |
-| Number of valid hosts | 62 | 64 − 2 |
-| Number of subnets | 4 | 2^2, borrowing 2 bits from /24 |
-| Broadcast address | last address of each block | e.g. for 192.168.1.0/26 it is 192.168.1.63 |
+   **Given:** IP `192.168.1.50`, mask `255.255.255.240`
 
-The four subnets of 192.168.1.0/24
-
-| Subnet | Network | Broadcast | Usable range |
-|---|---|---|---|
-| 1 | 192.168.1.0 | 192.168.1.63 | .1 – .62 |
-| 2 | 192.168.1.64 | 192.168.1.127 | .65 – .126 |
-| 3 | 192.168.1.128 | 192.168.1.191 | .129 – .190 |
-| 4 | 192.168.1.192 | 192.168.1.255 | .193 – .254 |
-
-   - Note: the number of subnets depends on the parent block. From a /16 parent, a /26 would give 2^10 = 1024 subnets.
-
-25. **(a) Given 4 Network interface in a table and find which of the following network is on which network.** *[Bangladesh Submarine Cables PLC (BSCPLC) Assistant Manager (Engineering) 13.12.2024 compact it 433 (ET: BUET)]*
-
-Answer: The interface table was not printed with the question, so the method for deciding which interface belongs to which network is given.
-
-   Method – AND the IP address with its subnet mask
-   - The result of the bitwise AND is the network address of that interface.
-   - Two interfaces are on the same network only when their network addresses AND their masks are both identical.
-
-   Worked example
+   Step 1 — convert the mask to a prefix and block size
    ```
-   Interface 1 : 192.168.1.10 /26   -> block size 64, 10 lies in 0–63  -> network 192.168.1.0/26
-   Interface 2 : 192.168.1.70 /26   -> 70 lies in 64–127               -> network 192.168.1.64/26
-   Interface 3 : 192.168.1.100/26   -> 100 lies in 64–127              -> network 192.168.1.64/26
-   Interface 4 : 192.168.2.10 /26   -> different third octet           -> network 192.168.2.0/26
+      255.255.255.240
+
+      240 = 11110000  ->  4 ones
+      Prefix = 8 + 8 + 8 + 4 = /28
+
+      Host bits  = 32 - 28 = 4
+      Block size = 2^4 = 16       (or 256 - 240 = 16)
    ```
-   - Result: interfaces 2 and 3 are on the same network and can talk directly. Interfaces 1 and 4 each sit on their own network and need a router.
 
-   Quick shortcut without binary
-   - Block size = 256 − (mask value of the interesting octet).
-   - Network address = the largest multiple of the block size that is not greater than the octet value.
+   Step 2 — find the block containing `.50`
+   ```
+      Blocks in the last octet : 0, 16, 32, 48, 64, ...
+                                          ^^
+                       50 falls between 48 and 63
 
-26. **6.10 An organization is granted the IPv4 network block 14.24.74.0/24 and needs to segment it into two subnets: Subnet A (requires 120 addresses) and Subnet B (requires 60 addresses). Allocating sequentially from the requirement first to maximize remaining address space, state only the Network Address (with its CIDR mask) and the Broadcast Address for both subnets.** *[Bangladesh Bank Senior Officer (IT), Grade-9 (Job ID-25104) 2024 (ET: N/A)]*
+      Shortcut :  50 / 16 = 3 remainder 2
+                  3 x 16  = 48    ->  block starts at 48
+                  48 + 15 = 63    ->  block ends at 63
+   ```
+
+   **Results**
+
+   | Item | Value | How it is found |
+   |---|---|---|
+   | **Network address** | **192.168.1.48** | start of the block |
+   | **Usable host range** | **192.168.1.49 – 192.168.1.62** | network+1 to broadcast−1 |
+   | **Broadcast address** | **192.168.1.63** | 48 + 16 − 1 |
+   | Subnet mask | 255.255.255.240 (`/28`) | given |
+   | Usable hosts | **14** | 2⁴ − 2 |
+
+   Verification in binary
+   ```
+      50 = 0011 0010
+           ^^^^ ^^^^
+       network  host bits (4)
+
+      Network   : 0011 0000 = 48
+      Broadcast : 0011 1111 = 63       ✓
+   ```
+
+   Where this block sits among its neighbours
+   ```
+      ... 192.168.1.32 - 47    (previous block)
+          192.168.1.48 - 63    <- our block, .50 lives here
+          192.168.1.64 - 79    (next block)
+   ```
+
+   Points to note
+   - **The host address is never part of the answer** beyond telling you which block it falls in. Any address from .48 to .63 gives identical results.
+   - `255.255.255.240` (/28, 14 hosts) is one of the three masks that appear most often in exam papers, alongside /27 (30 hosts) and /26 (62 hosts).
+
+37. **A device in a network has an IP Address 172.16.128.120/25. Based on this information answer the following: [5 marks]** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 335]]*
+(i) What is the network address for this network? (ii) What is the maximum number of devices can be connected with this network?
+
+   Answer:
+
+   **Given:** `172.16.128.120/25`
+
+   Working
+   ```
+      /25 = 11111111.11111111.11111111.10000000
+          = 255.255.255.128
+
+      Host bits  = 32 - 25 = 7
+      Block size = 2^7 = 128      (or 256 - 128 = 128)
+
+      A /25 gives TWO blocks in the last octet :
+         0 - 127   <- .120 falls here
+         128 - 255
+   ```
+
+   **Results**
+
+   | # | Question | Answer |
+   |---|---|---|
+   | i | **Network address** | **172.16.128.0** |
+   | ii | **Maximum number of devices** | **126** |
+   | | Subnet mask | 255.255.255.128 |
+   | | Broadcast address | 172.16.128.127 |
+   | | Usable host range | 172.16.128.1 – 172.16.128.126 |
+
+   **Why 126 and not 128**
+   ```
+      The block holds 128 addresses, but two can NEVER be
+      given to a device :
+
+         172.16.128.0     ->  the NETWORK ID
+         172.16.128.127   ->  the BROADCAST address
+
+      Usable = 2^7 - 2 = 126 devices.
+   ```
+
+   Verification in binary
+   ```
+      120 = 0 1111000
+            ^ ^^^^^^^
+      network  host bits (7)
+
+      Network   : 0 0000000 =   0
+      Broadcast : 0 1111111 = 127       ✓
+   ```
+
+   **The trap: two different 128s**
+   ```
+      The THIRD octet is 128, and the block size is also 128.
+      They have nothing to do with each other.
+
+      The /25 boundary falls inside the FOURTH octet, so the
+      third octet is simply part of the network portion and
+      is copied unchanged into every answer.
+   ```
+
+   The two /25 halves of this /24
+   ```
+      172.16.128.0/25    ->  .0   - .127   (126 hosts)   <- ours
+      172.16.128.128/25  ->  .128 - .255   (126 hosts)
+   ```
+
+   Points to note
+   - A `/25` borrows just **one bit**, splitting a /24 into two halves — the gentlest possible subnetting.
+   - Note the cost: one /24 has 254 usable addresses, but two /25s have only 252, because each subnet needs its own network and broadcast addresses.
+
+38. **6.10 An organization is granted the IPv4 network block 14.24.74.0/24 and needs to segment it into two subnets: Subnet A (requires 120 addresses) and Subnet B (requires 60 addresses). Allocating sequentially from the requirement first to maximize remaining address space, state only the Network Address (with its CIDR mask) and the Broadcast Address for both subnets.** *[Bangladesh Bank Senior Officer (IT), Grade-9 (Job ID-25104) 2024 (ET: N/A)]*
 
 Answer: This is the same VLSM problem as before — allocate the largest subnet first, then cut the smaller one from what is left.
 
@@ -1283,7 +1866,92 @@ Answer: This is the same VLSM problem as before — allocate the largest subnet 
    - Each subnet must start at a multiple of its own block size: /25 at 0 or 128; /26 at 0, 64, 128, 192.
    - Size for hosts + 2, never exactly the host count.
 
-27. **An IP address subnet mask is 255.255.255.224 which is the subnet address in this block?** *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 compact it 507 (ET: N/A)]*
+39. **What do you mean by Subnet and Subnet Mask? The network address of 172.16.0.0/19 provides how many subnets and hosts? What is the function of OSPF?** *[Rupali Bank Ltd. Assistant Network Engineer 04.11.2023 compact it 536 (ET: MIST)]*
+
+Answer:
+
+   Subnet and subnet mask
+   - A subnet is a smaller network created by dividing a larger IP block, by borrowing bits from the host portion.
+   - A subnet mask is the 32-bit number that shows which bits are network and which are host: network bits are 1, host bits are 0. Example: /26 = 255.255.255.192.
+
+   Subnets and hosts in 172.16.0.0/19
+   - 172.16.0.0 is a Class B address, so the default prefix is /16.
+   - Borrowed bits = 19 − 16 = 3
+   - Number of subnets = 2^3 = `8`
+   - Host bits = 32 − 19 = 13
+   - Hosts per subnet = 2^13 − 2 = `8190`
+   - Mask = 255.255.224.0, block size in the third octet = 32
+   - The eight subnets are 172.16.0.0, 172.16.32.0, 172.16.64.0, 172.16.96.0, 172.16.128.0, 172.16.160.0, 172.16.192.0, 172.16.224.0.
+
+   Function of OSPF
+   - OSPF (Open Shortest Path First) is a link-state, classless interior gateway protocol that finds the best path inside one autonomous system.
+   - Each router builds a complete map of the area (the link-state database) and runs Dijkstra's shortest path first algorithm on it.
+   - Metric is cost, based on bandwidth. It supports VLSM and CIDR, converges quickly, and sends only incremental updates rather than the whole table.
+   - It uses areas (with Area 0 as the backbone) to keep large networks scalable, and authentication to secure routing updates.
+
+   Subnet and subnet mask
+   ![A network block split into subnets, with the subnet mask shown as the line that separates the network portion of the address from the host portion](images/subnetting-example.webp)
+
+   *The mask is simply a row of 1s over the network part and 0s over the host part. Counting the 0s tells you the hosts; counting the borrowed 1s tells you the subnets. (Diagram: GeeksforGeeks, "Introduction of Subnetting".)*
+
+40. **(b) Find out the default mask, network address and broadcast address of the classful IPv4 address: 172.16.99.45** *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 compact it 480 (ET: N/A)]*
+
+   Answer: *(The question says **classful**, so the address is read with its class default mask, ignoring CIDR.)*
+
+   **Given:** `172.16.99.45`
+
+   Step 1 — identify the class
+   ```
+      First octet = 172
+
+      Class A :   1 - 126
+      Class B : 128 - 191     <- 172 falls here
+      Class C : 192 - 223
+      Class D : 224 - 239  (multicast)
+      Class E : 240 - 255  (reserved)
+
+      ->  CLASS B
+   ```
+
+   Step 2 — the default mask
+   ```
+      Class A default :  255.0.0.0      (/8)
+      Class B default :  255.255.0.0    (/16)     <- this one
+      Class C default :  255.255.255.0  (/24)
+   ```
+
+   Step 3 — the network address (AND the IP with the mask)
+   ```
+      IP    172 . 16 . 99 . 45   ->  10101100.00010000.01100011.00101101
+      Mask  255 .255 .  0 .  0   ->  11111111.11111111.00000000.00000000
+      AND   ------------------       -----------------------------------
+                                     10101100.00010000.00000000.00000000
+                                      172   .  16   .   0    .   0
+
+      Network address = 172.16.0.0
+   ```
+
+   Step 4 — the broadcast address (set all 16 host bits to 1)
+   ```
+      172 . 16 . 11111111 . 11111111   =   172.16.255.255
+   ```
+
+   **Results**
+
+   | Item | Value |
+   |---|---|
+   | **Class** | **B** |
+   | **Default mask** | **255.255.0.0** (`/16`) |
+   | **Network address** | **172.16.0.0** |
+   | **Broadcast address** | **172.16.255.255** |
+   | Usable host range | 172.16.0.1 – 172.16.255.254 |
+   | Usable hosts | 2¹⁶ − 2 = **65,534** |
+
+   Points to note
+   - With a Class B default mask the answer needs no arithmetic: **the first two octets are the network, the last two become 0 for the network address and 255 for the broadcast.**
+   - `172.16.0.0 – 172.31.255.255` is a **private range** (RFC 1918). Note it is only `172.16` to `172.31`, not the whole of 172.x — `172.40.1.1` would be a public address.
+
+41. **An IP address subnet mask is 255.255.255.224 which is the subnet address in this block?** *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 compact it 507 (ET: N/A)]*
 
    Answer: With mask `255.255.255.224` (**/27**) the subnet (block) addresses are the **multiples of 32** in the last octet.
 
@@ -1347,35 +2015,7 @@ Answer: This is the same VLSM problem as before — allocate the largest subnet 
    - A `/27` is the standard choice for a LAN of **up to 30 devices** — a small office, a lab or a server VLAN.
    - Every subnet address under a /27 is a multiple of 32, so `.50` or `.100` can **never** be a network address; those are host addresses inside a block.
 
-28. **What do you mean by Subnet and Subnet Mask? The network address of 172.16.0.0/19 provides how many subnets and hosts? What is the function of OSPF?** *[Rupali Bank Ltd. Assistant Network Engineer 04.11.2023 compact it 536 (ET: MIST)]*
-
-Answer:
-
-   Subnet and subnet mask
-   - A subnet is a smaller network created by dividing a larger IP block, by borrowing bits from the host portion.
-   - A subnet mask is the 32-bit number that shows which bits are network and which are host: network bits are 1, host bits are 0. Example: /26 = 255.255.255.192.
-
-   Subnets and hosts in 172.16.0.0/19
-   - 172.16.0.0 is a Class B address, so the default prefix is /16.
-   - Borrowed bits = 19 − 16 = 3
-   - Number of subnets = 2^3 = `8`
-   - Host bits = 32 − 19 = 13
-   - Hosts per subnet = 2^13 − 2 = `8190`
-   - Mask = 255.255.224.0, block size in the third octet = 32
-   - The eight subnets are 172.16.0.0, 172.16.32.0, 172.16.64.0, 172.16.96.0, 172.16.128.0, 172.16.160.0, 172.16.192.0, 172.16.224.0.
-
-   Function of OSPF
-   - OSPF (Open Shortest Path First) is a link-state, classless interior gateway protocol that finds the best path inside one autonomous system.
-   - Each router builds a complete map of the area (the link-state database) and runs Dijkstra's shortest path first algorithm on it.
-   - Metric is cost, based on bandwidth. It supports VLSM and CIDR, converges quickly, and sends only incremental updates rather than the whole table.
-   - It uses areas (with Area 0 as the backbone) to keep large networks scalable, and authentication to secure routing updates.
-
-   Subnet and subnet mask
-   ![A network block split into subnets, with the subnet mask shown as the line that separates the network portion of the address from the host portion](images/subnetting-example.webp)
-
-   *The mask is simply a row of 1s over the network part and 0s over the host part. Counting the 0s tells you the hosts; counting the borrowed 1s tells you the subnets. (Diagram: GeeksforGeeks, "Introduction of Subnetting".)*
-
-29. **In HR department have 12 IP enable devices are available in our office and have a big IP block 172.16.5.0/24. To consider your HR department find a suitable IP block than also answer the following question.**
+42. **In HR department have 12 IP enable devices are available in our office and have a big IP block 172.16.5.0/24. To consider your HR department find a suitable IP block than also answer the following question.**
    **i. Subnet mask; ii. Number of usable IP address; iii. First and last IP Address of that block iv. Broadcast IP address** *[Ministry of Land Assistant Maintenance Engineer 2023 compact it 596 (ET: N/A)]*
 
    Answer: Given the block 172.16.5.0/24 and a requirement of 12 IP-enabled devices in HR.
@@ -1399,463 +2039,7 @@ Step 2 – the answers
    - A /29 would give only 6 usable addresses, which is too few — that is why /28 is the smallest workable choice.
    - The rest of the /24 (172.16.5.16 onwards) stays free for the other departments.
 
-30. **(b) Find out the default mask, network address and broadcast address of the classful IPv4 address: 172.16.99.45** *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 compact it 480 (ET: N/A)]*
-
-   Answer: *(The question says **classful**, so the address is read with its class default mask, ignoring CIDR.)*
-
-   **Given:** `172.16.99.45`
-
-   Step 1 — identify the class
-   ```
-      First octet = 172
-
-      Class A :   1 - 126
-      Class B : 128 - 191     <- 172 falls here
-      Class C : 192 - 223
-      Class D : 224 - 239  (multicast)
-      Class E : 240 - 255  (reserved)
-
-      ->  CLASS B
-   ```
-
-   Step 2 — the default mask
-   ```
-      Class A default :  255.0.0.0      (/8)
-      Class B default :  255.255.0.0    (/16)     <- this one
-      Class C default :  255.255.255.0  (/24)
-   ```
-
-   Step 3 — the network address (AND the IP with the mask)
-   ```
-      IP    172 . 16 . 99 . 45   ->  10101100.00010000.01100011.00101101
-      Mask  255 .255 .  0 .  0   ->  11111111.11111111.00000000.00000000
-      AND   ------------------       -----------------------------------
-                                     10101100.00010000.00000000.00000000
-                                      172   .  16   .   0    .   0
-
-      Network address = 172.16.0.0
-   ```
-
-   Step 4 — the broadcast address (set all 16 host bits to 1)
-   ```
-      172 . 16 . 11111111 . 11111111   =   172.16.255.255
-   ```
-
-   **Results**
-
-   | Item | Value |
-   |---|---|
-   | **Class** | **B** |
-   | **Default mask** | **255.255.0.0** (`/16`) |
-   | **Network address** | **172.16.0.0** |
-   | **Broadcast address** | **172.16.255.255** |
-   | Usable host range | 172.16.0.1 – 172.16.255.254 |
-   | Usable hosts | 2¹⁶ − 2 = **65,534** |
-
-   Points to note
-   - With a Class B default mask the answer needs no arithmetic: **the first two octets are the network, the last two become 0 for the network address and 255 for the broadcast.**
-   - `172.16.0.0 – 172.31.255.255` is a **private range** (RFC 1918). Note it is only `172.16` to `172.31`, not the whole of 172.x — `172.40.1.1` would be a public address.
-
-31. **Identify the class, network IP address, direct broadcast address and limited broadcast address of the following IP address: (i) 1.2.3.4 (ii) 130.1.2.3 (iii) 220.15.1.10 (iv) 200.1.10.100** *[BPSC (Ministry of Home Affairs) Assistant Engineer 17.05.2022 compact it 637 (ET: N/A)]*
-
-   Answer: Each address is read with its **classful default mask**.
-
-   | Address | Class | Default mask | **Network IP** | **Directed broadcast** | **Limited broadcast** |
-   |---|---|---|---|---|---|
-   | (i) **1.2.3.4** | **A** (1–126) | 255.0.0.0 | **1.0.0.0** | **1.255.255.255** | 255.255.255.255 |
-   | (ii) **130.1.2.3** | **B** (128–191) | 255.255.0.0 | **130.1.0.0** | **130.1.255.255** | 255.255.255.255 |
-   | (iii) **220.15.1.10** | **C** (192–223) | 255.255.255.0 | **220.15.1.0** | **220.15.1.255** | 255.255.255.255 |
-   | (iv) **200.1.10.100** | **C** (192–223) | 255.255.255.0 | **200.1.10.0** | **200.1.10.255** | 255.255.255.255 |
-
-   **How the class is decided — the first octet only**
-   ```
-      Class A :   1 - 126     leading bit  0        mask /8
-      Class B : 128 - 191     leading bits 10       mask /16
-      Class C : 192 - 223     leading bits 110      mask /24
-      Class D : 224 - 239     leading bits 1110     multicast
-      Class E : 240 - 255     leading bits 1111     reserved
-
-      127.x.x.x is reserved for LOOPBACK, which is why
-      Class A stops at 126.
-   ```
-
-   **Network address** — host bits all 0
-   ```
-      (ii) 130.1.2.3  with /16
-
-           130 . 1 . 00000000 . 00000000  =  130.1.0.0
-                     \__________________/
-                        host bits cleared
-   ```
-
-   **Directed broadcast** — host bits all 1
-   ```
-      (ii) 130 . 1 . 11111111 . 11111111  =  130.1.255.255
-
-      A packet sent here is routed to the 130.1.0.0 network
-      and then broadcast to every host ON THAT NETWORK.
-   ```
-
-   **Limited broadcast** — always `255.255.255.255`
-   ```
-      This is the SAME for every address, because it means
-      "every host on THIS local network".
-
-      A router NEVER forwards it - it stops at the first
-      router it meets.
-   ```
-
-   The two broadcasts compared
-
-   | | Directed broadcast | Limited broadcast |
-   |---|---|---|
-   | Address | Network + all host bits 1 | Always **255.255.255.255** |
-   | Scope | One **specific remote** network | Only the **local** network |
-   | Crosses routers? | **Yes** (if routers allow it) | **No, never** |
-   | Depends on the address? | Yes | **No** |
-   | Used by | Remote network management | **DHCP Discover**, ARP-like startup traffic |
-
-   Points to note
-   - A device with no IP address yet — one just powering on — sends its **DHCP Discover to 255.255.255.255**, because it has no way to know its own network address.
-   - Directed broadcasts are **disabled by default** on modern routers, because they were used in the "Smurf" amplification attack.
-
-32. **What is the subnet mask in 10.2.1.3/22 network?** *[BPSC (Ministry of Home Affairs) Assistant Engineer 17.05.2022 compact it 637 (ET: N/A)]*
-
-   Answer: Subnet mask = **`255.255.252.0`**
-
-   Step 1 — write out the /22 mask in binary
-   ```
-      /22 means the first 22 bits are 1 :
-
-      11111111 . 11111111 . 11111100 . 00000000
-       8 ones     8 ones     6 ones     0 ones
-                              \__/
-                        22 - 16 = 6 ones in the third octet
-   ```
-
-   Step 2 — convert the third octet
-   ```
-      11111100  =  128 + 64 + 32 + 16 + 8 + 4
-                =  252
-
-      Mask = 255.255.252.0
-   ```
-
-   **Supporting details for `10.2.1.3/22`**
-
-   | Item | Value | Working |
-   |---|---|---|
-   | **Subnet mask** | **255.255.252.0** | /22 |
-   | Host bits | 10 | 32 − 22 |
-   | Total addresses | 1,024 | 2¹⁰ |
-   | Usable hosts | **1,022** | 1,024 − 2 |
-   | Block size (3rd octet) | 4 | 256 − 252 |
-   | Network address | 10.2.0.0 | 3rd octet 1 falls in block 0–3 |
-   | Broadcast address | 10.2.3.255 | end of that block |
-   | Usable range | 10.2.0.1 – 10.2.3.254 | |
-
-   The /22 blocks in the third octet
-   ```
-      0-3 , 4-7 , 8-11 , 12-15 , 16-19 , ... 252-255
-
-      The IP's third octet is 1, which sits in the FIRST block,
-      so the network is 10.2.0.0/22 and it spans four /24s :
-
-         10.2.0.0 , 10.2.1.0 , 10.2.2.0 , 10.2.3.0
-   ```
-
-   The mask values worth memorising
-   ```
-      /25 = .128    /26 = .192    /27 = .224    /28 = .240
-      /29 = .248    /30 = .252    /31 = .254    /32 = .255
-
-      The same eight numbers appear in the THIRD octet for
-      /17 to /24, and in the SECOND octet for /9 to /16.
-   ```
-
-   Points to note
-   - A mask octet is always one of **0, 128, 192, 224, 240, 248, 252, 254, 255** — a run of ones followed by a run of zeros. Any other value (such as 255.255.100.0) is **invalid**.
-   - `/22 = 255.255.252.0` and `/24 = 255.255.255.0` differ by 2 bits, which multiplies the host count by 4.
-
-33. **Given IP Address: 192.168.5.154/26, Calculate network address and subnet mask.** *[NSDA Assistant Programmer Date: 04-03-2022 compact it 657 (ET: N/A)]*
-
-   Answer:
-
-   **Given:** `192.168.5.154/26`
-
-   Step 1 — mask, host bits and block size
-   ```
-      /26 = 11111111.11111111.11111111.11000000
-          = 255.255.255.192
-
-      Host bits  = 32 - 26 = 6
-      Block size = 2^6 = 64      (or 256 - 192 = 64)
-   ```
-
-   Step 2 — find the block containing `.154`
-   ```
-      A /26 gives only FOUR blocks in the last octet :
-
-         0 - 63 , 64 - 127 , 128 - 191 , 192 - 255
-                              ^^^^^^^^^
-                      154 falls in this one
-
-      Shortcut :  154 / 64 = 2 remainder 26
-                  2 x 64   = 128   ->  the block starts at 128
-   ```
-
-   **Results**
-
-   | Item | Value |
-   |---|---|
-   | **Network address** | **192.168.5.128** |
-   | **Subnet mask** | **255.255.255.192** (`/26`) |
-   | Broadcast address | 192.168.5.191 |
-   | Usable host range | 192.168.5.129 – 192.168.5.190 |
-   | Usable hosts | 2⁶ − 2 = **62** |
-
-   Verification in binary
-   ```
-      Mask /26  :  11111111.11111111.11111111.11000000
-      IP  .154  :                            10011010
-      AND       :                            10000000  =  128     ✓
-                                             ^^
-                                   only the top 2 bits survive
-   ```
-
-   The four /26 subnets of a /24
-   ```
-      192.168.5.0/26    ->  .0   - .63     (62 hosts)
-      192.168.5.64/26   ->  .64  - .127    (62 hosts)
-      192.168.5.128/26  ->  .128 - .191    (62 hosts)   <- ours
-      192.168.5.192/26  ->  .192 - .255    (62 hosts)
-   ```
-
-   Points to note
-   - Compare with the same address under a **/27**: the block size halves to 32, so `.154` would fall in `128–159` instead, with 30 usable hosts. **One bit of prefix halves the block.**
-   - `/26` with **62 usable hosts** is the standard mask for a department LAN of up to about 60 machines.
-
-34. **Which subnet mask would be appropriate for address range to submit for up to LANs, with each LAN contains 5 to 26 hosts?** *[NSDA Assistant Maintenance Engineer Date: 04-03-2022 compact it 659 (ET: N/A)]*
-
-   Answer: The appropriate mask is **`255.255.255.224`** (**/27**).
-
-   Step 1 — how many addresses each LAN needs
-   ```
-      Largest LAN  =  26 hosts
-
-      Plus 2 reserved addresses in every subnet :
-         the NETWORK ID and the BROADCAST address
-
-      Required = 26 + 2 = 28 addresses
-   ```
-
-   Step 2 — round **up** to the next power of 2
-   ```
-      2^4 = 16   ->  too small (16 < 28)
-      2^5 = 32   ->  enough    (32 >= 28)   ✓
-
-      So host bits = 5
-   ```
-
-   Step 3 — prefix and mask
-   ```
-      Prefix = 32 - 5 = /27
-
-      /27 = 11111111.11111111.11111111.11100000
-          = 255.255.255.224
-   ```
-
-   Step 4 — check it covers the whole range
-   ```
-      Usable hosts = 2^5 - 2 = 30
-
-      The LANs hold 5 to 26 hosts, so 30 covers every case
-      with 4 addresses to spare.
-   ```
-
-   Why the next smaller mask fails
-
-   | Prefix | Addresses | Usable hosts | Enough for 26? |
-   |---|---|---|---|
-   | /28 | 16 | 14 | **No** |
-   | **/27** | **32** | **30** | **Yes** ✓ |
-   | /26 | 64 | 62 | Yes, but wastes 36 addresses per LAN |
-
-   How many such LANs fit in one /24
-   ```
-      256 / 32 = 8 LANs
-
-         192.168.1.0/27    .0   - .31
-         192.168.1.32/27   .32  - .63
-         192.168.1.64/27   .64  - .95
-         192.168.1.96/27   .96  - .127
-         192.168.1.128/27  .128 - .159
-         192.168.1.160/27  .160 - .191
-         192.168.1.192/27  .192 - .223
-         192.168.1.224/27  .224 - .255
-   ```
-
-   Points to note
-   - **Always add 2 before rounding up.** A LAN of exactly 30 hosts needs 32 addresses and therefore a /27; a LAN of 31 hosts needs 64 and a /26. Forgetting the +2 is the classic error.
-   - If the LANs differ widely in size, **VLSM** is better than one fixed mask — give each LAN only the block it needs instead of /27 for all.
-
-35. **Given IP Address: 192.168.19.24/29, find out the following IP Class & type, Number of Host, Network address, Broadcast address, Wildcard, and Subnet mask.** *[NSDA Assistant Maintenance Engineer Date: 04-03-2022 compact it 659 (ET: N/A)]*
-
-   Answer:
-
-   **Given:** `192.168.19.24/29`
-
-   Working
-   ```
-      /29 = 11111111.11111111.11111111.11111000
-          = 255.255.255.248
-
-      Host bits  = 32 - 29 = 3
-      Block size = 2^3 = 8        (or 256 - 248 = 8)
-
-      Blocks in the last octet : 0, 8, 16, 24, 32, 40, ...
-                                         ^^
-                      24 is itself a multiple of 8, so it IS
-                      a network address.
-   ```
-
-   **Results**
-
-   | Item | Value | Working |
-   |---|---|---|
-   | **IP class** | **Class C** | first octet 192 is in 192–223 |
-   | **Type** | **Private** | 192.168.x.x is an RFC 1918 range |
-   | **Number of hosts** | **6 usable** (8 total) | 2³ − 2 |
-   | **Network address** | **192.168.19.24** | 24 is a multiple of the block size 8 |
-   | **Broadcast address** | **192.168.19.31** | 24 + 8 − 1 |
-   | **Wildcard mask** | **0.0.0.7** | 255.255.255.255 − 255.255.255.248 |
-   | **Subnet mask** | **255.255.255.248** | /29 |
-   | Usable host range | 192.168.19.25 – 192.168.19.30 | |
-
-   **What a wildcard mask is**
-   ```
-      A wildcard mask is the BITWISE INVERSE of the subnet mask :
-
-         Subnet mask  : 255.255.255.248  =  ...11111000
-         Wildcard     :   0.  0.  0.  7  =  ...00000111
-
-      Rule :  wildcard = 255.255.255.255 - subnet mask
-
-         255 - 255 = 0
-         255 - 255 = 0
-         255 - 255 = 0
-         255 - 248 = 7     ->  0.0.0.7
-
-      In a wildcard mask :
-         0 = "this bit MUST match"
-         1 = "don't care"
-
-      Cisco access control lists and OSPF network statements
-      use wildcard masks rather than subnet masks.
-   ```
-
-   The three private ranges, for the "type" answer
-   ```
-      10.0.0.0    - 10.255.255.255     (10.0.0.0/8)      Class A
-      172.16.0.0  - 172.31.255.255     (172.16.0.0/12)   Class B
-      192.168.0.0 - 192.168.255.255    (192.168.0.0/16)  Class C   <- ours
-   ```
-
-   Points to note
-   - A **/29 with 6 usable hosts** is the smallest practical LAN subnet — enough for a printer, a couple of servers and a router.
-   - `.24` is a valid network address here only because 24 is a multiple of 8. Under a /28 (block 16) it would be a *host* address inside the block 16–31.
-
-36. **Find network address, subnet mask, broadcast address and IP host range of 192.168.100.128/26** *[GTCL Assistant Engineer (CSE) 2022 compact it 685 (ET: BUET)]*
-
-   Answer:
-
-   **Given:** `192.168.100.128/26`
-
-   Working
-   ```
-      /26 = 11111111.11111111.11111111.11000000
-          = 255.255.255.192
-
-      Host bits  = 32 - 26 = 6
-      Block size = 2^6 = 64       (or 256 - 192 = 64)
-
-      Blocks in the last octet : 0, 64, 128, 192
-                                      ^^^
-                   128 is a multiple of 64, so it IS a
-                   valid network address in its own right.
-   ```
-
-   **Results**
-
-   | Item | Value | How it is found |
-   |---|---|---|
-   | **Network address** | **192.168.100.128** | given address is already a block start |
-   | **Subnet mask** | **255.255.255.192** | /26 |
-   | **Broadcast address** | **192.168.100.191** | 128 + 64 − 1 |
-   | **IP host range** | **192.168.100.129 – 192.168.100.190** | network+1 to broadcast−1 |
-   | Usable hosts | **62** | 2⁶ − 2 |
-
-   Where this subnet sits
-   ```
-      The four /26 subnets of 192.168.100.0/24 :
-
-         1.  192.168.100.0/26     .0   - .63
-         2.  192.168.100.64/26    .64  - .127
-         3.  192.168.100.128/26   .128 - .191     <- this one
-         4.  192.168.100.192/26   .192 - .255
-
-      Our block is the THIRD of the four.
-   ```
-
-   Verification in binary
-   ```
-      128 = 10 000000
-            ^^ ^^^^^^
-      network  host bits (6)
-
-      Network   : 10 000000 = 128    (host bits cleared)
-      Broadcast : 10 111111 = 191    (host bits set)      ✓
-   ```
-
-   Points to note
-   - **When the given address is already a multiple of the block size, it *is* the network address** — no searching is needed. Check that first; it saves time.
-   - Four /26 subnets × 62 hosts = 248 usable addresses, against 254 for one unsplit /24. Every extra subnet costs two more reserved addresses, which is the price of subnetting.
-
-37. **What is subnet mask? Given IP address 192.168.0.0/29 find 10^{\text{th}} and 22^{\text{th}} subnet first host address and last host address.** *[DESCO Assistant Engineer (CSE) 10.09.2022 compact it 701 (ET: BUET)]*
-
-Answer:
-
-   What is a subnet mask
-   - A 32-bit value that marks which bits of an IP address are the network part (1s) and which are the host part (0s). Combined with the IP address by a bitwise AND, it yields the network address, and it tells a host whether a destination is local or must go through the gateway.
-
-   Given 192.168.0.0/29
-   - Host bits = 3, block size = 2^3 = `8`, mask = `255.255.255.248`
-   - Usable hosts per subnet = 8 − 2 = 6
-   - Subnets step through the last octet in 8s: 0, 8, 16, 24 …
-
-   Finding the nth subnet
-   - Network address of subnet n = (n − 1) × 8
-
-   10th subnet
-   - (10 − 1) × 8 = 72 -> network `192.168.0.72/29`
-   - First host: `192.168.0.73`
-   - Last host: `192.168.0.78`
-   - Broadcast: 192.168.0.79
-
-   22nd subnet
-   - (22 − 1) × 8 = 168 -> network `192.168.0.168/29`
-   - First host: `192.168.0.169`
-   - Last host: `192.168.0.174`
-   - Broadcast: 192.168.0.175
-
-| Subnet | Network | First host | Last host | Broadcast |
-|---|---|---|---|---|
-| 10th | 192.168.0.72 | 192.168.0.73 | 192.168.0.78 | 192.168.0.79 |
-| 22nd | 192.168.0.168 | 192.168.0.169 | 192.168.0.174 | 192.168.0.175 |
-
-   - A /24 divided into /29 gives 32 subnets, so both the 10th and the 22nd exist.
-
-38. **Given IP: 168.20.96.63, Subnet mask: 255.255.192.0 Find network address, broadcast address and number of host.** *[Petrobangla Assistant Manager (IT) 16.09.2022 compact it 712 (ET: BUET)]*
+43. **Given IP: 168.20.96.63, Subnet mask: 255.255.192.0 Find network address, broadcast address and number of host.** *[Petrobangla Assistant Manager (IT) 16.09.2022 compact it 712 (ET: BUET)]*
 
    Answer:
 
@@ -1924,7 +2108,406 @@ Answer:
    - Class B by default is /16; this /18 means **2 bits have been borrowed**, creating 4 subnets of 16,382 hosts each from one Class B network.
    - When the prefix falls between /17 and /24, the **third octet** is the interesting one and the fourth octet simply runs 0–255 inside each block.
 
-39. **An IP address is: 172.162.100.25/27, Find out the following: (a) Network Address (b) IP class (c) Subnet mask (d) Broadcast address (e) Hosts per subnet** *[IDRA Assistant Network Administrator 2022 compact it 727 (ET: N/A)]*
+44. **What is subnet mask? Given IP address 192.168.0.0/29 find 10^{\text{th}} and 22^{\text{th}} subnet first host address and last host address.** *[DESCO Assistant Engineer (CSE) 10.09.2022 compact it 701 (ET: BUET)]*
+
+Answer:
+
+   What is a subnet mask
+   - A 32-bit value that marks which bits of an IP address are the network part (1s) and which are the host part (0s). Combined with the IP address by a bitwise AND, it yields the network address, and it tells a host whether a destination is local or must go through the gateway.
+
+   Given 192.168.0.0/29
+   - Host bits = 3, block size = 2^3 = `8`, mask = `255.255.255.248`
+   - Usable hosts per subnet = 8 − 2 = 6
+   - Subnets step through the last octet in 8s: 0, 8, 16, 24 …
+
+   Finding the nth subnet
+   - Network address of subnet n = (n − 1) × 8
+
+   10th subnet
+   - (10 − 1) × 8 = 72 -> network `192.168.0.72/29`
+   - First host: `192.168.0.73`
+   - Last host: `192.168.0.78`
+   - Broadcast: 192.168.0.79
+
+   22nd subnet
+   - (22 − 1) × 8 = 168 -> network `192.168.0.168/29`
+   - First host: `192.168.0.169`
+   - Last host: `192.168.0.174`
+   - Broadcast: 192.168.0.175
+
+| Subnet | Network | First host | Last host | Broadcast |
+|---|---|---|---|---|
+| 10th | 192.168.0.72 | 192.168.0.73 | 192.168.0.78 | 192.168.0.79 |
+| 22nd | 192.168.0.168 | 192.168.0.169 | 192.168.0.174 | 192.168.0.175 |
+
+   - A /24 divided into /29 gives 32 subnets, so both the 10th and the 22nd exist.
+
+45. **Identify the class, network IP address, direct broadcast address and limited broadcast address of the following IP address: (i) 1.2.3.4 (ii) 130.1.2.3 (iii) 220.15.1.10 (iv) 200.1.10.100** *[BPSC (Ministry of Home Affairs) Assistant Engineer 17.05.2022 compact it 637 (ET: N/A)]*
+
+   Answer: Each address is read with its **classful default mask**.
+
+   | Address | Class | Default mask | **Network IP** | **Directed broadcast** | **Limited broadcast** |
+   |---|---|---|---|---|---|
+   | (i) **1.2.3.4** | **A** (1–126) | 255.0.0.0 | **1.0.0.0** | **1.255.255.255** | 255.255.255.255 |
+   | (ii) **130.1.2.3** | **B** (128–191) | 255.255.0.0 | **130.1.0.0** | **130.1.255.255** | 255.255.255.255 |
+   | (iii) **220.15.1.10** | **C** (192–223) | 255.255.255.0 | **220.15.1.0** | **220.15.1.255** | 255.255.255.255 |
+   | (iv) **200.1.10.100** | **C** (192–223) | 255.255.255.0 | **200.1.10.0** | **200.1.10.255** | 255.255.255.255 |
+
+   **How the class is decided — the first octet only**
+   ```
+      Class A :   1 - 126     leading bit  0        mask /8
+      Class B : 128 - 191     leading bits 10       mask /16
+      Class C : 192 - 223     leading bits 110      mask /24
+      Class D : 224 - 239     leading bits 1110     multicast
+      Class E : 240 - 255     leading bits 1111     reserved
+
+      127.x.x.x is reserved for LOOPBACK, which is why
+      Class A stops at 126.
+   ```
+
+   **Network address** — host bits all 0
+   ```
+      (ii) 130.1.2.3  with /16
+
+           130 . 1 . 00000000 . 00000000  =  130.1.0.0
+                     \__________________/
+                        host bits cleared
+   ```
+
+   **Directed broadcast** — host bits all 1
+   ```
+      (ii) 130 . 1 . 11111111 . 11111111  =  130.1.255.255
+
+      A packet sent here is routed to the 130.1.0.0 network
+      and then broadcast to every host ON THAT NETWORK.
+   ```
+
+   **Limited broadcast** — always `255.255.255.255`
+   ```
+      This is the SAME for every address, because it means
+      "every host on THIS local network".
+
+      A router NEVER forwards it - it stops at the first
+      router it meets.
+   ```
+
+   The two broadcasts compared
+
+   | | Directed broadcast | Limited broadcast |
+   |---|---|---|
+   | Address | Network + all host bits 1 | Always **255.255.255.255** |
+   | Scope | One **specific remote** network | Only the **local** network |
+   | Crosses routers? | **Yes** (if routers allow it) | **No, never** |
+   | Depends on the address? | Yes | **No** |
+   | Used by | Remote network management | **DHCP Discover**, ARP-like startup traffic |
+
+   Points to note
+   - A device with no IP address yet — one just powering on — sends its **DHCP Discover to 255.255.255.255**, because it has no way to know its own network address.
+   - Directed broadcasts are **disabled by default** on modern routers, because they were used in the "Smurf" amplification attack.
+
+46. **What is the subnet mask in 10.2.1.3/22 network?** *[BPSC (Ministry of Home Affairs) Assistant Engineer 17.05.2022 compact it 637 (ET: N/A)]*
+
+   Answer: Subnet mask = **`255.255.252.0`**
+
+   Step 1 — write out the /22 mask in binary
+   ```
+      /22 means the first 22 bits are 1 :
+
+      11111111 . 11111111 . 11111100 . 00000000
+       8 ones     8 ones     6 ones     0 ones
+                              \__/
+                        22 - 16 = 6 ones in the third octet
+   ```
+
+   Step 2 — convert the third octet
+   ```
+      11111100  =  128 + 64 + 32 + 16 + 8 + 4
+                =  252
+
+      Mask = 255.255.252.0
+   ```
+
+   **Supporting details for `10.2.1.3/22`**
+
+   | Item | Value | Working |
+   |---|---|---|
+   | **Subnet mask** | **255.255.252.0** | /22 |
+   | Host bits | 10 | 32 − 22 |
+   | Total addresses | 1,024 | 2¹⁰ |
+   | Usable hosts | **1,022** | 1,024 − 2 |
+   | Block size (3rd octet) | 4 | 256 − 252 |
+   | Network address | 10.2.0.0 | 3rd octet 1 falls in block 0–3 |
+   | Broadcast address | 10.2.3.255 | end of that block |
+   | Usable range | 10.2.0.1 – 10.2.3.254 | |
+
+   The /22 blocks in the third octet
+   ```
+      0-3 , 4-7 , 8-11 , 12-15 , 16-19 , ... 252-255
+
+      The IP's third octet is 1, which sits in the FIRST block,
+      so the network is 10.2.0.0/22 and it spans four /24s :
+
+         10.2.0.0 , 10.2.1.0 , 10.2.2.0 , 10.2.3.0
+   ```
+
+   The mask values worth memorising
+   ```
+      /25 = .128    /26 = .192    /27 = .224    /28 = .240
+      /29 = .248    /30 = .252    /31 = .254    /32 = .255
+
+      The same eight numbers appear in the THIRD octet for
+      /17 to /24, and in the SECOND octet for /9 to /16.
+   ```
+
+   Points to note
+   - A mask octet is always one of **0, 128, 192, 224, 240, 248, 252, 254, 255** — a run of ones followed by a run of zeros. Any other value (such as 255.255.100.0) is **invalid**.
+   - `/22 = 255.255.252.0` and `/24 = 255.255.255.0` differ by 2 bits, which multiplies the host count by 4.
+
+47. **Given IP Address: 192.168.5.154/26, Calculate network address and subnet mask.** *[NSDA Assistant Programmer Date: 04-03-2022 compact it 657 (ET: N/A)]*
+
+   Answer:
+
+   **Given:** `192.168.5.154/26`
+
+   Step 1 — mask, host bits and block size
+   ```
+      /26 = 11111111.11111111.11111111.11000000
+          = 255.255.255.192
+
+      Host bits  = 32 - 26 = 6
+      Block size = 2^6 = 64      (or 256 - 192 = 64)
+   ```
+
+   Step 2 — find the block containing `.154`
+   ```
+      A /26 gives only FOUR blocks in the last octet :
+
+         0 - 63 , 64 - 127 , 128 - 191 , 192 - 255
+                              ^^^^^^^^^
+                      154 falls in this one
+
+      Shortcut :  154 / 64 = 2 remainder 26
+                  2 x 64   = 128   ->  the block starts at 128
+   ```
+
+   **Results**
+
+   | Item | Value |
+   |---|---|
+   | **Network address** | **192.168.5.128** |
+   | **Subnet mask** | **255.255.255.192** (`/26`) |
+   | Broadcast address | 192.168.5.191 |
+   | Usable host range | 192.168.5.129 – 192.168.5.190 |
+   | Usable hosts | 2⁶ − 2 = **62** |
+
+   Verification in binary
+   ```
+      Mask /26  :  11111111.11111111.11111111.11000000
+      IP  .154  :                            10011010
+      AND       :                            10000000  =  128     ✓
+                                             ^^
+                                   only the top 2 bits survive
+   ```
+
+   The four /26 subnets of a /24
+   ```
+      192.168.5.0/26    ->  .0   - .63     (62 hosts)
+      192.168.5.64/26   ->  .64  - .127    (62 hosts)
+      192.168.5.128/26  ->  .128 - .191    (62 hosts)   <- ours
+      192.168.5.192/26  ->  .192 - .255    (62 hosts)
+   ```
+
+   Points to note
+   - Compare with the same address under a **/27**: the block size halves to 32, so `.154` would fall in `128–159` instead, with 30 usable hosts. **One bit of prefix halves the block.**
+   - `/26` with **62 usable hosts** is the standard mask for a department LAN of up to about 60 machines.
+
+48. **Which subnet mask would be appropriate for address range to submit for up to LANs, with each LAN contains 5 to 26 hosts?** *[NSDA Assistant Maintenance Engineer Date: 04-03-2022 compact it 659 (ET: N/A)]*
+
+   Answer: The appropriate mask is **`255.255.255.224`** (**/27**).
+
+   Step 1 — how many addresses each LAN needs
+   ```
+      Largest LAN  =  26 hosts
+
+      Plus 2 reserved addresses in every subnet :
+         the NETWORK ID and the BROADCAST address
+
+      Required = 26 + 2 = 28 addresses
+   ```
+
+   Step 2 — round **up** to the next power of 2
+   ```
+      2^4 = 16   ->  too small (16 < 28)
+      2^5 = 32   ->  enough    (32 >= 28)   ✓
+
+      So host bits = 5
+   ```
+
+   Step 3 — prefix and mask
+   ```
+      Prefix = 32 - 5 = /27
+
+      /27 = 11111111.11111111.11111111.11100000
+          = 255.255.255.224
+   ```
+
+   Step 4 — check it covers the whole range
+   ```
+      Usable hosts = 2^5 - 2 = 30
+
+      The LANs hold 5 to 26 hosts, so 30 covers every case
+      with 4 addresses to spare.
+   ```
+
+   Why the next smaller mask fails
+
+   | Prefix | Addresses | Usable hosts | Enough for 26? |
+   |---|---|---|---|
+   | /28 | 16 | 14 | **No** |
+   | **/27** | **32** | **30** | **Yes** ✓ |
+   | /26 | 64 | 62 | Yes, but wastes 36 addresses per LAN |
+
+   How many such LANs fit in one /24
+   ```
+      256 / 32 = 8 LANs
+
+         192.168.1.0/27    .0   - .31
+         192.168.1.32/27   .32  - .63
+         192.168.1.64/27   .64  - .95
+         192.168.1.96/27   .96  - .127
+         192.168.1.128/27  .128 - .159
+         192.168.1.160/27  .160 - .191
+         192.168.1.192/27  .192 - .223
+         192.168.1.224/27  .224 - .255
+   ```
+
+   Points to note
+   - **Always add 2 before rounding up.** A LAN of exactly 30 hosts needs 32 addresses and therefore a /27; a LAN of 31 hosts needs 64 and a /26. Forgetting the +2 is the classic error.
+   - If the LANs differ widely in size, **VLSM** is better than one fixed mask — give each LAN only the block it needs instead of /27 for all.
+
+49. **Given IP Address: 192.168.19.24/29, find out the following IP Class & type, Number of Host, Network address, Broadcast address, Wildcard, and Subnet mask.** *[NSDA Assistant Maintenance Engineer Date: 04-03-2022 compact it 659 (ET: N/A)]*
+
+   Answer:
+
+   **Given:** `192.168.19.24/29`
+
+   Working
+   ```
+      /29 = 11111111.11111111.11111111.11111000
+          = 255.255.255.248
+
+      Host bits  = 32 - 29 = 3
+      Block size = 2^3 = 8        (or 256 - 248 = 8)
+
+      Blocks in the last octet : 0, 8, 16, 24, 32, 40, ...
+                                         ^^
+                      24 is itself a multiple of 8, so it IS
+                      a network address.
+   ```
+
+   **Results**
+
+   | Item | Value | Working |
+   |---|---|---|
+   | **IP class** | **Class C** | first octet 192 is in 192–223 |
+   | **Type** | **Private** | 192.168.x.x is an RFC 1918 range |
+   | **Number of hosts** | **6 usable** (8 total) | 2³ − 2 |
+   | **Network address** | **192.168.19.24** | 24 is a multiple of the block size 8 |
+   | **Broadcast address** | **192.168.19.31** | 24 + 8 − 1 |
+   | **Wildcard mask** | **0.0.0.7** | 255.255.255.255 − 255.255.255.248 |
+   | **Subnet mask** | **255.255.255.248** | /29 |
+   | Usable host range | 192.168.19.25 – 192.168.19.30 | |
+
+   **What a wildcard mask is**
+   ```
+      A wildcard mask is the BITWISE INVERSE of the subnet mask :
+
+         Subnet mask  : 255.255.255.248  =  ...11111000
+         Wildcard     :   0.  0.  0.  7  =  ...00000111
+
+      Rule :  wildcard = 255.255.255.255 - subnet mask
+
+         255 - 255 = 0
+         255 - 255 = 0
+         255 - 255 = 0
+         255 - 248 = 7     ->  0.0.0.7
+
+      In a wildcard mask :
+         0 = "this bit MUST match"
+         1 = "don't care"
+
+      Cisco access control lists and OSPF network statements
+      use wildcard masks rather than subnet masks.
+   ```
+
+   The three private ranges, for the "type" answer
+   ```
+      10.0.0.0    - 10.255.255.255     (10.0.0.0/8)      Class A
+      172.16.0.0  - 172.31.255.255     (172.16.0.0/12)   Class B
+      192.168.0.0 - 192.168.255.255    (192.168.0.0/16)  Class C   <- ours
+   ```
+
+   Points to note
+   - A **/29 with 6 usable hosts** is the smallest practical LAN subnet — enough for a printer, a couple of servers and a router.
+   - `.24` is a valid network address here only because 24 is a multiple of 8. Under a /28 (block 16) it would be a *host* address inside the block 16–31.
+
+50. **Find network address, subnet mask, broadcast address and IP host range of 192.168.100.128/26** *[GTCL Assistant Engineer (CSE) 2022 compact it 685 (ET: BUET)]*
+
+   Answer:
+
+   **Given:** `192.168.100.128/26`
+
+   Working
+   ```
+      /26 = 11111111.11111111.11111111.11000000
+          = 255.255.255.192
+
+      Host bits  = 32 - 26 = 6
+      Block size = 2^6 = 64       (or 256 - 192 = 64)
+
+      Blocks in the last octet : 0, 64, 128, 192
+                                      ^^^
+                   128 is a multiple of 64, so it IS a
+                   valid network address in its own right.
+   ```
+
+   **Results**
+
+   | Item | Value | How it is found |
+   |---|---|---|
+   | **Network address** | **192.168.100.128** | given address is already a block start |
+   | **Subnet mask** | **255.255.255.192** | /26 |
+   | **Broadcast address** | **192.168.100.191** | 128 + 64 − 1 |
+   | **IP host range** | **192.168.100.129 – 192.168.100.190** | network+1 to broadcast−1 |
+   | Usable hosts | **62** | 2⁶ − 2 |
+
+   Where this subnet sits
+   ```
+      The four /26 subnets of 192.168.100.0/24 :
+
+         1.  192.168.100.0/26     .0   - .63
+         2.  192.168.100.64/26    .64  - .127
+         3.  192.168.100.128/26   .128 - .191     <- this one
+         4.  192.168.100.192/26   .192 - .255
+
+      Our block is the THIRD of the four.
+   ```
+
+   Verification in binary
+   ```
+      128 = 10 000000
+            ^^ ^^^^^^
+      network  host bits (6)
+
+      Network   : 10 000000 = 128    (host bits cleared)
+      Broadcast : 10 111111 = 191    (host bits set)      ✓
+   ```
+
+   Points to note
+   - **When the given address is already a multiple of the block size, it *is* the network address** — no searching is needed. Check that first; it saves time.
+   - Four /26 subnets × 62 hosts = 248 usable addresses, against 254 for one unsplit /24. Every extra subnet costs two more reserved addresses, which is the price of subnetting.
+
+51. **An IP address is: 172.162.100.25/27, Find out the following: (a) Network Address (b) IP class (c) Subnet mask (d) Broadcast address (e) Hosts per subnet** *[IDRA Assistant Network Administrator 2022 compact it 727 (ET: N/A)]*
 
    Answer:
 
@@ -1983,7 +2566,7 @@ Answer:
    - **The class is decided by the first octet alone; the mask is whatever the prefix says.** Both can be asked in the same question, and they are independent.
    - `.25` is a host address, not a network address — only multiples of 32 are network addresses under a /27.
 
-40. **A network IP address is 172.16.236.92/27. Find out the: (a) Subnet mask (b) Network Address (c) Broadcast Address** *[NWPGCL Junior Assistant Manager (IT) 2022 compact it 731 (ET: N/A)]*
+52. **A network IP address is 172.16.236.92/27. Find out the: (a) Subnet mask (b) Network Address (c) Broadcast Address** *[NWPGCL Junior Assistant Manager (IT) 2022 compact it 731 (ET: N/A)]*
 
    Answer:
 
@@ -2039,7 +2622,7 @@ Answer:
    - The division shortcut **`(octet ÷ block size) rounded down × block size`** works for every prefix and is far faster than counting up through the blocks.
    - `172.16.x.x` is in the **private Class B range** (172.16.0.0 – 172.31.255.255), so this is an internal address that NAT would translate before it reached the internet.
 
-41. **Given IP address 172.3.16.156/23 and find out the following answer: (i) Network address (ii) Subnet mask (iii) Number of host** *[BOF Assistant Programmer 2022 compact it 733 (ET: MIST)]*
+53. **Given IP address 172.3.16.156/23 and find out the following answer: (i) Network address (ii) Subnet mask (iii) Number of host** *[BOF Assistant Programmer 2022 compact it 733 (ET: MIST)]*
 
    Answer:
 
@@ -2104,7 +2687,306 @@ Answer:
    - Verification in binary: `16 = 0001000**0**` — the last bit of the third octet is 0, which is exactly what makes it a /23 boundary.
    - The commonest error is giving the broadcast as `172.3.16.255`. That is only the end of the *first* /24; the /23 continues into `172.3.17.x`, so the true broadcast is **172.3.17.255**.
 
-42. **Answer the following: (i) 192.168.10.0/23, How many usable address? (ii) 192.168.10.0/23, Find subnet mask. (iii) 192.168.10.0/23, Find Broadcast Address. (iv) 192.168.10.0/23, What is last usable host?** *[BTCL Assistant Manager (Technical) 2021 compact it 764 (ET: BUET)]*
+54. **(a) What is the subnet mask of 10.2.1.3/26 and What is the usable number of IP address on network that has a 26 mask?** *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 compact it 886 (ET: N/A)]*
+
+   Answer:
+
+   **Part 1 — the subnet mask of `10.2.1.3/26`**
+   ```
+      /26 means 26 network bits :
+
+      11111111 . 11111111 . 11111111 . 11000000
+       8 ones     8 ones     8 ones     2 ones
+
+      Last octet : 11000000 = 128 + 64 = 192
+
+      Subnet mask = 255.255.255.192
+   ```
+
+   **Part 2 — usable IP addresses on a /26 network**
+   ```
+      Host bits  =  32 - 26  =  6
+      Total addresses  =  2^6  =  64
+      Usable hosts     =  64 - 2  =  62
+                               ^
+             the network ID and the broadcast cannot be assigned
+   ```
+
+   | Item | Value |
+   |---|---|
+   | **Subnet mask** | **255.255.255.192** (`/26`) |
+   | Host bits | 6 |
+   | Total addresses | 64 |
+   | **Usable hosts** | **62** |
+
+   Supporting detail for this particular address
+   ```
+      Block size = 256 - 192 = 64
+      Blocks in the last octet : 0, 64, 128, 192
+
+      .3 falls in the block 0 - 63 :
+
+         Network address   : 10.2.1.0
+         Broadcast address : 10.2.1.63
+         Usable range      : 10.2.1.1 - 10.2.1.62
+   ```
+
+   The four /26 subnets of a /24
+   ```
+      x.x.x.0/26    ->  .0   - .63     (62 hosts)
+      x.x.x.64/26   ->  .64  - .127    (62 hosts)
+      x.x.x.128/26  ->  .128 - .191    (62 hosts)
+      x.x.x.192/26  ->  .192 - .255    (62 hosts)
+   ```
+
+   Points to note
+   - Remember the short list for the last octet: **/25 = 128 (126 hosts), /26 = 192 (62), /27 = 224 (30), /28 = 240 (14), /29 = 248 (6), /30 = 252 (2)**. These six lines answer most subnetting questions instantly.
+   - The usable count depends **only on the prefix**, never on the address itself — every /26 anywhere has 62 usable hosts.
+
+55. **What is the range of class C IPv4 address? Suppose, Class C network has four subnets. How many usable PC needed each subnet?** *[BGDCL (Bakhrabad Gas) Assistant Engineer (CSE) 19.11.2021 compact it 875-876 (ET: BUET)]*
+
+Answer:
+
+   Range of Class C IPv4 addresses
+   - First octet 192 – 223, so the full range is `192.0.0.0 – 223.255.255.255`.
+   - Default mask 255.255.255.0 (/24); leading bits 110.
+   - Each Class C network has 2^8 − 2 = 254 usable hosts.
+
+   Class C network divided into four subnets
+   - Bits to borrow: 2^n >= 4 -> n = 2
+   - New prefix = 24 + 2 = /26, mask 255.255.255.192, block size 64
+   - Usable PCs per subnet = 2^6 − 2 = `62`
+
+| Subnet | Network | Broadcast | Usable range | Usable PCs |
+|---|---|---|---|---|
+| 1 | 192.168.1.0/26 | 192.168.1.63 | .1 – .62 | 62 |
+| 2 | 192.168.1.64/26 | 192.168.1.127 | .65 – .126 | 62 |
+| 3 | 192.168.1.128/26 | 192.168.1.191 | .129 – .190 | 62 |
+| 4 | 192.168.1.192/26 | 192.168.1.255 | .193 – .254 | 62 |
+
+   - Total usable = 4 × 62 = 248, against 254 in the unsubnetted /24. The 6 lost addresses are the extra network and broadcast addresses that subnetting creates.
+
+56. **Find Network address, Valid Host, Subnet mask and Broadcast address from 172.16.128.120/25.** *[APSCL Assistant Engineer (ICT/MIS) 12.11.2021 compact it 867 (ET: BUET)]*
+
+   Answer:
+
+   **Given:** `172.16.128.120/25`
+
+   Working
+   ```
+      /25 = 11111111.11111111.11111111.10000000
+          = 255.255.255.128
+
+      Host bits  = 32 - 25 = 7
+      Block size = 2^7 = 128      (or 256 - 128 = 128)
+
+      A /25 gives only TWO blocks in the last octet :
+
+         0 - 127      and      128 - 255
+         ^^^^^^^
+         .120 falls here
+   ```
+
+   **Results**
+
+   | Item | Value | How it is found |
+   |---|---|---|
+   | **Network address** | **172.16.128.0** | start of the block containing .120 |
+   | **Subnet mask** | **255.255.255.128** | /25 |
+   | **Valid host range** | **172.16.128.1 – 172.16.128.126** | network+1 to broadcast−1 |
+   | **Broadcast address** | **172.16.128.127** | 0 + 128 − 1 |
+   | Valid hosts | **126** | 2⁷ − 2 |
+
+   Verification in binary
+   ```
+      120 = 0 1111000
+            ^ ^^^^^^^
+      network  host bits (7)
+
+      Network   : 0 0000000 =   0
+      Broadcast : 0 1111111 = 127       ✓
+   ```
+
+   **The trap in this question**
+   ```
+      The THIRD octet is 128, and the prefix is /25 - two
+      different 128s that are easy to confuse.
+
+      The /25 boundary falls inside the FOURTH octet, so the
+      third octet 128 is simply part of the network portion
+      and is copied unchanged.
+
+      Network   : 172.16.128.0        (third octet unchanged)
+      Broadcast : 172.16.128.127
+   ```
+
+   The two /25 subnets of this /24
+   ```
+      172.16.128.0/25    ->  .0   - .127    (126 hosts)   <- ours
+      172.16.128.128/25  ->  .128 - .255    (126 hosts)
+   ```
+
+   Points to note
+   - A `/25` **halves a /24** — the simplest possible subnetting, borrowing just one bit to make two networks of 126 hosts each.
+   - Note the cost: one /24 gives 254 usable addresses, but two /25s give only 252, because each subnet needs its own network and broadcast addresses.
+
+57. **A network address is given 172.18.10.0/23, divide this network address into 4 subnets and find every subnet address, start address, subnet mask, broadcast address etc.** *[RAKUB Network System Engineer (PO) 10.10.2021 compact it 843-844 (ET: N/A)]*
+
+Answer: Given 172.18.10.0/23, to be divided into 4 equal subnets.
+
+   Step 0 – what the /23 itself covers
+   - Host bits = 32 − 23 = 9, so 2^9 = 512 addresses.
+   - Mask `255.255.254.0`; interesting octet is the third, block size = 256 − 254 = 2.
+   - 10 is a multiple of 2, so the block really does start at 172.18.10.0 and runs to **172.18.11.255**.
+
+   Step 1 – bits to borrow
+   - 2^n ≥ 4 → 2^2 = 4, so n = **2 bits**
+   - New prefix = 23 + 2 = `/25`
+   - Mask = 11111111.11111111.11111111.10000000 = `255.255.255.128`
+   - Host bits left = 32 − 25 = 7, so 2^7 = 128 addresses per subnet, 126 usable.
+   - Block size = 256 − 128 = 128, so each subnet is half of a "/24 row".
+
+   Step 2 – the four subnets
+
+| Subnet | Network (subnet address) | Start (first usable) | Last usable | Broadcast | Mask |
+|---|---|---|---|---|---|
+| 1 | `172.18.10.0/25` | 172.18.10.1 | 172.18.10.126 | 172.18.10.127 | 255.255.255.128 |
+| 2 | `172.18.10.128/25` | 172.18.10.129 | 172.18.10.254 | 172.18.10.255 | 255.255.255.128 |
+| 3 | `172.18.11.0/25` | 172.18.11.1 | 172.18.11.126 | 172.18.11.127 | 255.255.255.128 |
+| 4 | `172.18.11.128/25` | 172.18.11.129 | 172.18.11.254 | 172.18.11.255 | 255.255.255.128 |
+
+   How the boundaries were found
+   - Start at 172.18.10.0 and keep adding the block size of 128 in the last octet. When the last octet passes 255 it rolls over and the third octet goes up by 1: 10.0 → 10.128 → 11.0 → 11.128.
+   - Broadcast of each subnet = next subnet's network address − 1.
+
+   Check
+   - Usable hosts per subnet = 2^7 − 2 = 126.
+   - 4 × 128 = 512 = the full size of the /23. Every address is used once, with no gap and no overlap.
+
+   Points to note
+   - 172.18.10.255 is the **broadcast of subnet 2**, not a host address — a /25 puts a broadcast in the middle of a familiar /24 row, which surprises many students.
+   - The mask is the same for all four subnets because the question says "equal" subnets (FLSM). If the four departments had different sizes, VLSM with four different masks would be the better answer.
+
+58. **A network address is given 172.168.0.0/28, divide this network address into 4 subnets and find every subnet address, start address, subnet mask, broadcast address etc.** *[RAKUB Maintenance Engineer (PO) 05.10.2021 compact it 856 (ET: N/A)]*
+
+Answer: Given 172.168.0.0/28, to be divided into 4 equal subnets.
+
+   Step 0 – how big is a /28
+   - Host bits = 32 − 28 = 4, so 2^4 = **16 addresses only** (172.168.0.0 – 172.168.0.15).
+   - This is already a very small block, so the four subnets will be tiny.
+
+   Step 1 – bits to borrow
+   - 2^n ≥ 4 → 2^2 = 4, so n = **2 bits**
+   - New prefix = 28 + 2 = `/30`
+   - Mask = 11111111.11111111.11111111.11111100 = `255.255.255.252`
+   - Host bits left = 32 − 30 = 2, so 2^2 = 4 addresses per subnet.
+   - Block size = 256 − 252 = 4, so subnets step .0, .4, .8, .12
+
+   Step 2 – the four subnets
+
+| Subnet | Network | Start (first usable) | Last usable | Broadcast | Mask |
+|---|---|---|---|---|---|
+| 1 | `172.168.0.0/30` | 172.168.0.1 | 172.168.0.2 | 172.168.0.3 | 255.255.255.252 |
+| 2 | `172.168.0.4/30` | 172.168.0.5 | 172.168.0.6 | 172.168.0.7 | 255.255.255.252 |
+| 3 | `172.168.0.8/30` | 172.168.0.9 | 172.168.0.10 | 172.168.0.11 | 255.255.255.252 |
+| 4 | `172.168.0.12/30` | 172.168.0.13 | 172.168.0.14 | 172.168.0.15 | 255.255.255.252 |
+
+   Each subnet laid out
+   ```
+   .0  network ID      .4  network ID      .8  network ID     .12 network ID
+   .1  usable host     .5  usable host     .9  usable host    .13 usable host
+   .2  usable host     .6  usable host     .10 usable host    .14 usable host
+   .3  broadcast       .7  broadcast       .11 broadcast      .15 broadcast
+   ```
+
+   Check
+   - Usable hosts per subnet = 2^2 − 2 = **2**.
+   - 4 × 4 = 16 = the full size of the /28, so the division is exact.
+
+   Points to note
+   - Two usable addresses is exactly right for a **router-to-router WAN link** (one IP for each end), which is the normal real-world use of a /30. It is useless for a LAN of PCs.
+   - A /31 (2 addresses, 0 usable by the old rule) is used for point-to-point links under RFC 3021, where both addresses are allowed as hosts. A /32 is a single host route.
+   - Note on the address itself: 172.168.0.0 is a **public** address. The private Class B range is 172.16.0.0 – 172.31.255.255, so 172.168 is outside it. The subnetting maths is unaffected.
+
+59. **In a “Class A” network total 20 subnets are needed with maximum 260 hosts per subnets. Can 255.255.255.0 subnet mask be used in this?** *[PGCB Assistant Engineer (CSE) 30.09.2021 compact it 862 (ET: BUET)]*
+
+Answer: No — `255.255.255.0 cannot be used`.
+
+   Step 1 – what the proposed mask gives
+   - 255.255.255.0 = /24, host bits = 8
+   - Usable hosts per subnet = 2^8 − 2 = `254`
+   - Requirement is 260 hosts per subnet, and 254 < 260, so it fails.
+
+   Step 2 – the mask that does work
+   - Hosts needed = 260 + 2 = 262
+   - 2^8 = 256, too small; 2^9 = 512 >= 262, so host bits = 9
+   - Prefix = 32 − 9 = `/23`, mask = `255.255.254.0`, giving 510 usable hosts
+
+   Step 3 – check the subnet requirement
+   - Class A default is /8, so borrowed bits = 23 − 8 = 15
+   - Subnets available = 2^15 = 32,768, far more than the 20 required
+
+   Answer
+   - 255.255.255.0 is rejected because it supports only 254 hosts.
+   - Use `255.255.254.0` (/23): 510 usable hosts per subnet and 32,768 subnets, satisfying both conditions.
+   - Rule to remember: always size the mask by the host requirement first, then verify that the subnet count is still enough.
+
+60. **Answer the following: (i) 192.168.10.2/28, Find subnet mask. (ii) 192.168.10.2/28, Find Network Address. (iii) 192.168.10.2/28, Find IP Address of the first host? (iv) 192.168.10.2/28, Find IP Address of the last host? (v) 192.168.10.2/28, Find Broadcast Address.** *[BCC Assistant Programmer 12.02.2021 compact it 812 (ET: BUET)]*
+
+   Answer:
+
+   **Given:** `192.168.10.2/28`
+
+   Working
+   ```
+      /28 = 11111111.11111111.11111111.11110000
+          = 255.255.255.240
+
+      Host bits  = 32 - 28 = 4
+      Block size = 2^4 = 16       (or 256 - 240 = 16)
+
+      Blocks in the last octet : 0, 16, 32, 48, 64, ... 240
+                                 ^^^^
+                    .2 falls in the first block, 0 - 15
+   ```
+
+   **Results**
+
+   | # | Item | Value | How it is found |
+   |---|---|---|---|
+   | i | **Subnet mask** | **255.255.255.240** | /28 |
+   | ii | **Network address** | **192.168.10.0** | start of the block containing .2 |
+   | iii | **First host** | **192.168.10.1** | network + 1 |
+   | iv | **Last host** | **192.168.10.14** | broadcast − 1 |
+   | v | **Broadcast address** | **192.168.10.15** | 0 + 16 − 1 |
+   | | Usable hosts | **14** | 2⁴ − 2 |
+
+   Verification in binary
+   ```
+      2 = 0000 0010
+          ^^^^ ^^^^
+       network  host bits (4)
+
+      Network   : 0000 0000 =  0
+      Broadcast : 0000 1111 = 15       ✓
+   ```
+
+   The sixteen /28 blocks inside one /24
+   ```
+      0-15 , 16-31 , 32-47 , 48-63 , 64-79 , 80-95 , 96-111 , 112-127 ,
+      128-143 , 144-159 , 160-175 , 176-191 , 192-207 , 208-223 ,
+      224-239 , 240-255
+
+      16 blocks x 14 usable hosts = 224 usable addresses
+      (against 254 for one unsplit /24 - the cost of 15 extra
+       pairs of reserved addresses)
+   ```
+
+   Points to note
+   - **The host part `.2` plays no role in the answer** beyond telling you which block to use. Any address from .1 to .14 gives exactly the same five results.
+   - `/28` (14 hosts) is the mask most often used for a small server VLAN or a DMZ.
+
+61. **Answer the following: (i) 192.168.10.0/23, How many usable address? (ii) 192.168.10.0/23, Find subnet mask. (iii) 192.168.10.0/23, Find Broadcast Address. (iv) 192.168.10.0/23, What is last usable host?** *[BTCL Assistant Manager (Technical) 2021 compact it 764 (ET: BUET)]*
 
    Answer:
 
@@ -2171,7 +3053,7 @@ Answer:
    - A /23 always starts on an **even third octet**; a /22 always starts on a multiple of **4**.
    - Quick table: **/24 = 254 hosts, /23 = 510, /22 = 1022, /21 = 2046** — each step doubles the size.
 
-43. **(ii) CIDR কী? 192.168.100.9/26 IP address থেকে (a) Total subnets (b) Block size (c) Valid Hosts (d) Total hosts বের করুন।** *[BPSC Assistant Programmer (Ministry of Commerce) 2021 compact it 788 (ET: N/A)]*
+62. **(ii) CIDR কী? 192.168.100.9/26 IP address থেকে (a) Total subnets (b) Block size (c) Valid Hosts (d) Total hosts বের করুন।** *[BPSC Assistant Programmer (Ministry of Commerce) 2021 compact it 788 (ET: N/A)]*
 
 Answer:
 
@@ -2193,7 +3075,7 @@ Answer:
 
    - Mask = 255.255.255.192. The address .9 falls in the first block, so the network is 192.168.100.0/26, broadcast 192.168.100.63, usable 192.168.100.1 – 192.168.100.62.
 
-44. **(a) What is the usable number of host IP addresses available on a network that has a /26 mask? Write down the subset mask of this network. Write down the first and the last IP address that can be assigned to host PCs if the network address is 192.168.30.128/26. What address should be used for broadcast purpose in this Network?** *[BPSC Sub-Assistant Engineer (Ministry of Agriculture) 2021 compact it 801-802 (ET: N/A)]*
+63. **(a) What is the usable number of host IP addresses available on a network that has a /26 mask? Write down the subset mask of this network. Write down the first and the last IP address that can be assigned to host PCs if the network address is 192.168.30.128/26. What address should be used for broadcast purpose in this Network?** *[BPSC Sub-Assistant Engineer (Ministry of Agriculture) 2021 compact it 801-802 (ET: N/A)]*
 
    Answer:
 
@@ -2259,306 +3141,7 @@ Answer:
    - `/26` with **62 usable hosts** is the standard mask for a department LAN of up to about 60 machines — large enough to be useful, small enough to keep broadcast traffic contained.
    - The broadcast here is **.191, not .255**. Only in a /24 does the broadcast end in .255; in a /26 the broadcasts are .63, .127, .191 and .255.
 
-45. **Answer the following: (i) 192.168.10.2/28, Find subnet mask. (ii) 192.168.10.2/28, Find Network Address. (iii) 192.168.10.2/28, Find IP Address of the first host? (iv) 192.168.10.2/28, Find IP Address of the last host? (v) 192.168.10.2/28, Find Broadcast Address.** *[BCC Assistant Programmer 12.02.2021 compact it 812 (ET: BUET)]*
-
-   Answer:
-
-   **Given:** `192.168.10.2/28`
-
-   Working
-   ```
-      /28 = 11111111.11111111.11111111.11110000
-          = 255.255.255.240
-
-      Host bits  = 32 - 28 = 4
-      Block size = 2^4 = 16       (or 256 - 240 = 16)
-
-      Blocks in the last octet : 0, 16, 32, 48, 64, ... 240
-                                 ^^^^
-                    .2 falls in the first block, 0 - 15
-   ```
-
-   **Results**
-
-   | # | Item | Value | How it is found |
-   |---|---|---|---|
-   | i | **Subnet mask** | **255.255.255.240** | /28 |
-   | ii | **Network address** | **192.168.10.0** | start of the block containing .2 |
-   | iii | **First host** | **192.168.10.1** | network + 1 |
-   | iv | **Last host** | **192.168.10.14** | broadcast − 1 |
-   | v | **Broadcast address** | **192.168.10.15** | 0 + 16 − 1 |
-   | | Usable hosts | **14** | 2⁴ − 2 |
-
-   Verification in binary
-   ```
-      2 = 0000 0010
-          ^^^^ ^^^^
-       network  host bits (4)
-
-      Network   : 0000 0000 =  0
-      Broadcast : 0000 1111 = 15       ✓
-   ```
-
-   The sixteen /28 blocks inside one /24
-   ```
-      0-15 , 16-31 , 32-47 , 48-63 , 64-79 , 80-95 , 96-111 , 112-127 ,
-      128-143 , 144-159 , 160-175 , 176-191 , 192-207 , 208-223 ,
-      224-239 , 240-255
-
-      16 blocks x 14 usable hosts = 224 usable addresses
-      (against 254 for one unsplit /24 - the cost of 15 extra
-       pairs of reserved addresses)
-   ```
-
-   Points to note
-   - **The host part `.2` plays no role in the answer** beyond telling you which block to use. Any address from .1 to .14 gives exactly the same five results.
-   - `/28` (14 hosts) is the mask most often used for a small server VLAN or a DMZ.
-
-46. **A network address is given 172.18.10.0/23, divide this network address into 4 subnets and find every subnet address, start address, subnet mask, broadcast address etc.** *[RAKUB Network System Engineer (PO) 10.10.2021 compact it 843-844 (ET: N/A)]*
-
-Answer: Given 172.18.10.0/23, to be divided into 4 equal subnets.
-
-   Step 0 – what the /23 itself covers
-   - Host bits = 32 − 23 = 9, so 2^9 = 512 addresses.
-   - Mask `255.255.254.0`; interesting octet is the third, block size = 256 − 254 = 2.
-   - 10 is a multiple of 2, so the block really does start at 172.18.10.0 and runs to **172.18.11.255**.
-
-   Step 1 – bits to borrow
-   - 2^n ≥ 4 → 2^2 = 4, so n = **2 bits**
-   - New prefix = 23 + 2 = `/25`
-   - Mask = 11111111.11111111.11111111.10000000 = `255.255.255.128`
-   - Host bits left = 32 − 25 = 7, so 2^7 = 128 addresses per subnet, 126 usable.
-   - Block size = 256 − 128 = 128, so each subnet is half of a "/24 row".
-
-   Step 2 – the four subnets
-
-| Subnet | Network (subnet address) | Start (first usable) | Last usable | Broadcast | Mask |
-|---|---|---|---|---|---|
-| 1 | `172.18.10.0/25` | 172.18.10.1 | 172.18.10.126 | 172.18.10.127 | 255.255.255.128 |
-| 2 | `172.18.10.128/25` | 172.18.10.129 | 172.18.10.254 | 172.18.10.255 | 255.255.255.128 |
-| 3 | `172.18.11.0/25` | 172.18.11.1 | 172.18.11.126 | 172.18.11.127 | 255.255.255.128 |
-| 4 | `172.18.11.128/25` | 172.18.11.129 | 172.18.11.254 | 172.18.11.255 | 255.255.255.128 |
-
-   How the boundaries were found
-   - Start at 172.18.10.0 and keep adding the block size of 128 in the last octet. When the last octet passes 255 it rolls over and the third octet goes up by 1: 10.0 → 10.128 → 11.0 → 11.128.
-   - Broadcast of each subnet = next subnet's network address − 1.
-
-   Check
-   - Usable hosts per subnet = 2^7 − 2 = 126.
-   - 4 × 128 = 512 = the full size of the /23. Every address is used once, with no gap and no overlap.
-
-   Points to note
-   - 172.18.10.255 is the **broadcast of subnet 2**, not a host address — a /25 puts a broadcast in the middle of a familiar /24 row, which surprises many students.
-   - The mask is the same for all four subnets because the question says "equal" subnets (FLSM). If the four departments had different sizes, VLSM with four different masks would be the better answer.
-
-47. **A network address is given 172.168.0.0/28, divide this network address into 4 subnets and find every subnet address, start address, subnet mask, broadcast address etc.** *[RAKUB Maintenance Engineer (PO) 05.10.2021 compact it 856 (ET: N/A)]*
-
-Answer: Given 172.168.0.0/28, to be divided into 4 equal subnets.
-
-   Step 0 – how big is a /28
-   - Host bits = 32 − 28 = 4, so 2^4 = **16 addresses only** (172.168.0.0 – 172.168.0.15).
-   - This is already a very small block, so the four subnets will be tiny.
-
-   Step 1 – bits to borrow
-   - 2^n ≥ 4 → 2^2 = 4, so n = **2 bits**
-   - New prefix = 28 + 2 = `/30`
-   - Mask = 11111111.11111111.11111111.11111100 = `255.255.255.252`
-   - Host bits left = 32 − 30 = 2, so 2^2 = 4 addresses per subnet.
-   - Block size = 256 − 252 = 4, so subnets step .0, .4, .8, .12
-
-   Step 2 – the four subnets
-
-| Subnet | Network | Start (first usable) | Last usable | Broadcast | Mask |
-|---|---|---|---|---|---|
-| 1 | `172.168.0.0/30` | 172.168.0.1 | 172.168.0.2 | 172.168.0.3 | 255.255.255.252 |
-| 2 | `172.168.0.4/30` | 172.168.0.5 | 172.168.0.6 | 172.168.0.7 | 255.255.255.252 |
-| 3 | `172.168.0.8/30` | 172.168.0.9 | 172.168.0.10 | 172.168.0.11 | 255.255.255.252 |
-| 4 | `172.168.0.12/30` | 172.168.0.13 | 172.168.0.14 | 172.168.0.15 | 255.255.255.252 |
-
-   Each subnet laid out
-   ```
-   .0  network ID      .4  network ID      .8  network ID     .12 network ID
-   .1  usable host     .5  usable host     .9  usable host    .13 usable host
-   .2  usable host     .6  usable host     .10 usable host    .14 usable host
-   .3  broadcast       .7  broadcast       .11 broadcast      .15 broadcast
-   ```
-
-   Check
-   - Usable hosts per subnet = 2^2 − 2 = **2**.
-   - 4 × 4 = 16 = the full size of the /28, so the division is exact.
-
-   Points to note
-   - Two usable addresses is exactly right for a **router-to-router WAN link** (one IP for each end), which is the normal real-world use of a /30. It is useless for a LAN of PCs.
-   - A /31 (2 addresses, 0 usable by the old rule) is used for point-to-point links under RFC 3021, where both addresses are allowed as hosts. A /32 is a single host route.
-   - Note on the address itself: 172.168.0.0 is a **public** address. The private Class B range is 172.16.0.0 – 172.31.255.255, so 172.168 is outside it. The subnetting maths is unaffected.
-
-48. **In a “Class A” network total 20 subnets are needed with maximum 260 hosts per subnets. Can 255.255.255.0 subnet mask be used in this?** *[PGCB Assistant Engineer (CSE) 30.09.2021 compact it 862 (ET: BUET)]*
-
-Answer: No — `255.255.255.0 cannot be used`.
-
-   Step 1 – what the proposed mask gives
-   - 255.255.255.0 = /24, host bits = 8
-   - Usable hosts per subnet = 2^8 − 2 = `254`
-   - Requirement is 260 hosts per subnet, and 254 < 260, so it fails.
-
-   Step 2 – the mask that does work
-   - Hosts needed = 260 + 2 = 262
-   - 2^8 = 256, too small; 2^9 = 512 >= 262, so host bits = 9
-   - Prefix = 32 − 9 = `/23`, mask = `255.255.254.0`, giving 510 usable hosts
-
-   Step 3 – check the subnet requirement
-   - Class A default is /8, so borrowed bits = 23 − 8 = 15
-   - Subnets available = 2^15 = 32,768, far more than the 20 required
-
-   Answer
-   - 255.255.255.0 is rejected because it supports only 254 hosts.
-   - Use `255.255.254.0` (/23): 510 usable hosts per subnet and 32,768 subnets, satisfying both conditions.
-   - Rule to remember: always size the mask by the host requirement first, then verify that the subnet count is still enough.
-
-49. **Find Network address, Valid Host, Subnet mask and Broadcast address from 172.16.128.120/25.** *[APSCL Assistant Engineer (ICT/MIS) 12.11.2021 compact it 867 (ET: BUET)]*
-
-   Answer:
-
-   **Given:** `172.16.128.120/25`
-
-   Working
-   ```
-      /25 = 11111111.11111111.11111111.10000000
-          = 255.255.255.128
-
-      Host bits  = 32 - 25 = 7
-      Block size = 2^7 = 128      (or 256 - 128 = 128)
-
-      A /25 gives only TWO blocks in the last octet :
-
-         0 - 127      and      128 - 255
-         ^^^^^^^
-         .120 falls here
-   ```
-
-   **Results**
-
-   | Item | Value | How it is found |
-   |---|---|---|
-   | **Network address** | **172.16.128.0** | start of the block containing .120 |
-   | **Subnet mask** | **255.255.255.128** | /25 |
-   | **Valid host range** | **172.16.128.1 – 172.16.128.126** | network+1 to broadcast−1 |
-   | **Broadcast address** | **172.16.128.127** | 0 + 128 − 1 |
-   | Valid hosts | **126** | 2⁷ − 2 |
-
-   Verification in binary
-   ```
-      120 = 0 1111000
-            ^ ^^^^^^^
-      network  host bits (7)
-
-      Network   : 0 0000000 =   0
-      Broadcast : 0 1111111 = 127       ✓
-   ```
-
-   **The trap in this question**
-   ```
-      The THIRD octet is 128, and the prefix is /25 - two
-      different 128s that are easy to confuse.
-
-      The /25 boundary falls inside the FOURTH octet, so the
-      third octet 128 is simply part of the network portion
-      and is copied unchanged.
-
-      Network   : 172.16.128.0        (third octet unchanged)
-      Broadcast : 172.16.128.127
-   ```
-
-   The two /25 subnets of this /24
-   ```
-      172.16.128.0/25    ->  .0   - .127    (126 hosts)   <- ours
-      172.16.128.128/25  ->  .128 - .255    (126 hosts)
-   ```
-
-   Points to note
-   - A `/25` **halves a /24** — the simplest possible subnetting, borrowing just one bit to make two networks of 126 hosts each.
-   - Note the cost: one /24 gives 254 usable addresses, but two /25s give only 252, because each subnet needs its own network and broadcast addresses.
-
-50. **What is the range of class C IPv4 address? Suppose, Class C network has four subnets. How many usable PC needed each subnet?** *[BGDCL (Bakhrabad Gas) Assistant Engineer (CSE) 19.11.2021 compact it 875-876 (ET: BUET)]*
-
-Answer:
-
-   Range of Class C IPv4 addresses
-   - First octet 192 – 223, so the full range is `192.0.0.0 – 223.255.255.255`.
-   - Default mask 255.255.255.0 (/24); leading bits 110.
-   - Each Class C network has 2^8 − 2 = 254 usable hosts.
-
-   Class C network divided into four subnets
-   - Bits to borrow: 2^n >= 4 -> n = 2
-   - New prefix = 24 + 2 = /26, mask 255.255.255.192, block size 64
-   - Usable PCs per subnet = 2^6 − 2 = `62`
-
-| Subnet | Network | Broadcast | Usable range | Usable PCs |
-|---|---|---|---|---|
-| 1 | 192.168.1.0/26 | 192.168.1.63 | .1 – .62 | 62 |
-| 2 | 192.168.1.64/26 | 192.168.1.127 | .65 – .126 | 62 |
-| 3 | 192.168.1.128/26 | 192.168.1.191 | .129 – .190 | 62 |
-| 4 | 192.168.1.192/26 | 192.168.1.255 | .193 – .254 | 62 |
-
-   - Total usable = 4 × 62 = 248, against 254 in the unsubnetted /24. The 6 lost addresses are the extra network and broadcast addresses that subnetting creates.
-
-51. **(a) What is the subnet mask of 10.2.1.3/26 and What is the usable number of IP address on network that has a 26 mask?** *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 compact it 886 (ET: N/A)]*
-
-   Answer:
-
-   **Part 1 — the subnet mask of `10.2.1.3/26`**
-   ```
-      /26 means 26 network bits :
-
-      11111111 . 11111111 . 11111111 . 11000000
-       8 ones     8 ones     8 ones     2 ones
-
-      Last octet : 11000000 = 128 + 64 = 192
-
-      Subnet mask = 255.255.255.192
-   ```
-
-   **Part 2 — usable IP addresses on a /26 network**
-   ```
-      Host bits  =  32 - 26  =  6
-      Total addresses  =  2^6  =  64
-      Usable hosts     =  64 - 2  =  62
-                               ^
-             the network ID and the broadcast cannot be assigned
-   ```
-
-   | Item | Value |
-   |---|---|
-   | **Subnet mask** | **255.255.255.192** (`/26`) |
-   | Host bits | 6 |
-   | Total addresses | 64 |
-   | **Usable hosts** | **62** |
-
-   Supporting detail for this particular address
-   ```
-      Block size = 256 - 192 = 64
-      Blocks in the last octet : 0, 64, 128, 192
-
-      .3 falls in the block 0 - 63 :
-
-         Network address   : 10.2.1.0
-         Broadcast address : 10.2.1.63
-         Usable range      : 10.2.1.1 - 10.2.1.62
-   ```
-
-   The four /26 subnets of a /24
-   ```
-      x.x.x.0/26    ->  .0   - .63     (62 hosts)
-      x.x.x.64/26   ->  .64  - .127    (62 hosts)
-      x.x.x.128/26  ->  .128 - .191    (62 hosts)
-      x.x.x.192/26  ->  .192 - .255    (62 hosts)
-   ```
-
-   Points to note
-   - Remember the short list for the last octet: **/25 = 128 (126 hosts), /26 = 192 (62), /27 = 224 (30), /28 = 240 (14), /29 = 248 (6), /30 = 252 (2)**. These six lines answer most subnetting questions instantly.
-   - The usable count depends **only on the prefix**, never on the address itself — every /26 anywhere has 62 usable hosts.
-
-52. **172.168.128.0/20 এর Broadcast Address বের কর এবং কতগুলো Computer (Host) Connect করা যাবে?** *[NESCO Junior Assistant Manager (ICT) 2021 compact it 913 (ET: BUET)]*
+64. **172.168.128.0/20 এর Broadcast Address বের কর এবং কতগুলো Computer (Host) Connect করা যাবে?** *[NESCO Junior Assistant Manager (ICT) 2021 compact it 913 (ET: BUET)]*
 
    Answer:
 
@@ -2632,7 +3215,7 @@ Answer:
    - সবচেয়ে সাধারণ ভুল — broadcast-কে `172.168.128.255` লেখা। সেটি কেবল **প্রথম /24**-এর শেষ; /20 block চলতে থাকে ১৪৩ পর্যন্ত, তাই আসল broadcast **172.168.143.255**।
    - দ্রুত নিয়ম: **broadcast = পরের block-এর শুরু − 1**। এখানে পরের block শুরু 172.168.144.0, তাই broadcast 172.168.143.255।
 
-53. **Suppose a network with IP address 192.16.0.0 is divided into 2 subnets, find number of hosts per subnet. Also for the first subnet, find- (i) First Subnet address (ii) First host address (iii) Last host address (iv) Broadcast address** *[BAUST Assistant Programmer 2021 compact it 919 (ET: N/A)]*
+65. **Suppose a network with IP address 192.16.0.0 is divided into 2 subnets, find number of hosts per subnet. Also for the first subnet, find- (i) First Subnet address (ii) First host address (iii) Last host address (iv) Broadcast address** *[BAUST Assistant Programmer 2021 compact it 919 (ET: N/A)]*
 
    Answer:
 
@@ -2688,7 +3271,7 @@ Answer:
    - A `/25` is the **simplest possible subnetting** — one borrowed bit splits a network cleanly in half.
    - The question says "192.16.0.0" with no prefix, so the **Class C default /24** is assumed. Say so in the answer; with a different assumed prefix every number changes.
 
-54. **Find the Subnet mask from the following IP: 192.168.3.0/22** *[BOF Assistant Engineer (EEE/ME/CSE) 2021 compact it 922 (ET: N/A)]*
+66. **Find the Subnet mask from the following IP: 192.168.3.0/22** *[BOF Assistant Engineer (EEE/ME/CSE) 2021 compact it 922 (ET: N/A)]*
 
    Answer: Subnet mask = **`255.255.252.0`**
 
@@ -2747,7 +3330,7 @@ Answer:
    - Mask octets are always one of **0, 128, 192, 224, 240, 248, 252, 254, 255** — a run of 1s followed by a run of 0s. Nothing else is a valid mask.
    - A /22 always begins on a third octet that is a **multiple of 4**; a /23 on an **even** one. Checking that is the fastest way to tell a network address from a host address.
 
-55. **VLSM Subnetting. Given an IP address, 192.168.0.0/20 For creating 4 subnets department of A, B, C, D with 2000, 1000, 6000 and 8000 hosts, find out every department first and last IP address. Also write the subnet mask of q.x.y.z/notation.** *[Rupali Bank Limited Assistant Network Engineer (ANE) 2021 compact it 927 (ET: CTI)]*
+67. **VLSM Subnetting. Given an IP address, 192.168.0.0/20 For creating 4 subnets department of A, B, C, D with 2000, 1000, 6000 and 8000 hosts, find out every department first and last IP address. Also write the subnet mask of q.x.y.z/notation.** *[Rupali Bank Limited Assistant Network Engineer (ANE) 2021 compact it 927 (ET: CTI)]*
 
 Answer: First check whether the given block is large enough.
 
@@ -2776,7 +3359,7 @@ Step 2 – VLSM allocation, largest first
    - Free space left: 192.168.76.0 onwards, inside the /17.
    - The two rules of VLSM used here: always allocate the biggest requirement first, and always start each new block on a boundary that is a multiple of its own size. <!-- verify -->
 
-56. **You are given a IP address 172.16.20.0/25 have four subnets. For each department find the following information. (CSE, EEE, IPE, PME)** *[NRCC Assistant Programmer 2021 compact it 931 (ET: N/A)]*
+68. **You are given a IP address 172.16.20.0/25 have four subnets. For each department find the following information. (CSE, EEE, IPE, PME)** *[NRCC Assistant Programmer 2021 compact it 931 (ET: N/A)]*
 
 Answer: Given 172.16.20.0/25, to be shared by four departments — CSE, EEE, IPE and PME — as four equal subnets.
 
@@ -2813,7 +3396,7 @@ Answer: Given 172.16.20.0/25, to be shared by four departments — CSE, EEE, IPE
    - Only 30 PCs fit per department. If one department needed, say, 50 machines, equal subnets would not work and you would have to use VLSM with different masks.
    - The subnets stop at .127 because the parent block is a /25, not a /24. Writing .128, .160, .192, .224 is a common mistake — those addresses belong to the *other* half of 172.16.20.0/24 and are not ours.
 
-57. **Using the IP address 192.168.10.0/23 find out- (i) Subnet/First address (ii) Last Address (iii) Subnet mask** *[SGFL Assistant General Engineer 2021 compact it 936 (ET: BUET)]*
+69. **Using the IP address 192.168.10.0/23 find out- (i) Subnet/First address (ii) Last Address (iii) Subnet mask** *[SGFL Assistant General Engineer 2021 compact it 936 (ET: BUET)]*
 
    Answer:
 
@@ -2878,7 +3461,7 @@ Answer: Given 172.16.20.0/25, to be shared by four departments — CSE, EEE, IPE
    - A /23 block always starts on an **even** third octet, and a /22 on a multiple of **4**.
    - "First address" means the **network address**; "first usable host" is one higher. Answer both if the wording is ambiguous.
 
-58. **Consider the IP address 10.20.30.0/25 now answer the below question: (i) What is the subnet mask of the above IP address? (ii) How many host per subnet have? (iii) What is the Broadcast address of this 10.20.30.0/3 IP address?** *[Janata Bank Assistant System Administrator 2021 compact it 938 (ET: N/A)]*
+70. **Consider the IP address 10.20.30.0/25 now answer the below question: (i) What is the subnet mask of the above IP address? (ii) How many host per subnet have? (iii) What is the Broadcast address of this 10.20.30.0/3 IP address?** *[Janata Bank Assistant System Administrator 2021 compact it 938 (ET: N/A)]*
 
    Answer: *(Part (iii) of the question prints `/3`, which is clearly a typo for `/25` — the prefix used throughout the rest of the question. It is answered as /25.)*
 
@@ -2937,7 +3520,7 @@ Answer: Given 172.16.20.0/25, to be shared by four departments — CSE, EEE, IPE
    - A `/25` is the simplest possible subnetting — **one borrowed bit** splits a /24 into two halves of 126 hosts each.
    - When a question contains an obvious typo, **state the reading you used** and answer it. That earns the mark and shows you spotted the error.
 
-59. **২. 192.168.10.0/28 এর জন্য সাবনেট মাস্ক হবে কোনটি?** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 compact it 941 (ET: N/A)]*
+71. **২. 192.168.10.0/28 এর জন্য সাবনেট মাস্ক হবে কোনটি?** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 compact it 941 (ET: N/A)]*
 
    Answer: `/28`-এর subnet mask হলো **`255.255.255.240`**।
 
@@ -2991,7 +3574,7 @@ Answer: Given 172.16.20.0/25, to be shared by four departments — CSE, EEE, IPE
    - mask-এর যেকোনো octet কেবল **0, 128, 192, 224, 240, 248, 252, 254, 255** — এর বাইরের কোনো মান (যেমন 255.255.255.100) বৈধ mask নয়।
    - `/28` (১৪টি host) ছোট অফিস, DMZ বা সার্ভার VLAN-এর জন্য সবচেয়ে বেশি ব্যবহৃত mask।
 
-60. **A IP Address is: 172.16.128.120/25 now answers the following questions: (i) What is the network address of this IP? (ii) What is the subnet mask? (iii) What is the broadcast address? (iv) How many connection is possible in this network?** *[DPDC ( Technical part) Junior Assistant Manager (ICT) 2020 compact it 975 (ET: BUET)]*
+72. **A IP Address is: 172.16.128.120/25 now answers the following questions: (i) What is the network address of this IP? (ii) What is the subnet mask? (iii) What is the broadcast address? (iv) How many connection is possible in this network?** *[DPDC ( Technical part) Junior Assistant Manager (ICT) 2020 compact it 975 (ET: BUET)]*
 
    Answer:
 
@@ -3056,7 +3639,7 @@ Answer: Given 172.16.20.0/25, to be shared by four departments — CSE, EEE, IPE
    - The two /25 halves of this /24 are **172.16.128.0/25** (.0–.127) and **172.16.128.128/25** (.128–.255).
    - Splitting a /24 into two /25s costs two addresses: 254 usable becomes 126 + 126 = 252. Every subnet pays for its own network and broadcast addresses.
 
-61. **(a) A IP address is 172.20.0.0/27. How many subnets and hosts per subnet?** *[National University Assistant Programmer 2020 compact it 977 (ET: DU)]*
+73. **(a) A IP address is 172.20.0.0/27. How many subnets and hosts per subnet?** *[National University Assistant Programmer 2020 compact it 977 (ET: DU)]*
 
    Answer:
 
@@ -3121,7 +3704,7 @@ Answer: Given 172.16.20.0/25, to be shared by four departments — CSE, EEE, IPE
    - **The subnet count depends on the class default, the host count does not.** If the same /27 were applied to a Class C network, there would be only 2³ = 8 subnets — but still 30 hosts each.
    - Modern CIDR-based networks usually ignore the "number of subnets" question entirely, since the default mask is no longer meaningful. It survives in exams because the classful model is still taught.
 
-62. **Given IP address 172.16.128.120/25 what is the subnet mask, network address, broadcast address and total usable host in this network?** *[NACTAR Assistant Instructor (ICT) 2020 compact it 991 (ET: N/A)]*
+74. **Given IP address 172.16.128.120/25 what is the subnet mask, network address, broadcast address and total usable host in this network?** *[NACTAR Assistant Instructor (ICT) 2020 compact it 991 (ET: N/A)]*
 
    Answer:
 
@@ -3177,7 +3760,7 @@ Answer: Given 172.16.20.0/25, to be shared by four departments — CSE, EEE, IPE
    - A `/25` borrows exactly **one bit**, splitting a /24 into two halves. It is the gentlest possible subnetting.
    - Do not let the **third octet 128** confuse you with the **block size 128**. They are unrelated: the /25 boundary is inside the fourth octet, so the third octet is just copied.
 
-63. **Given IP address is 172.168.10.0/24, administrator wants to create 32 subnets, then find out sub netmask, number of address of each subnet, first and last address of subnet 1, first and last address of subnet 32.** *[Combined 4 Banks Assistant Programmer 2020 compact it 1012 (ET: DU)]*
+75. **Given IP address is 172.168.10.0/24, administrator wants to create 32 subnets, then find out sub netmask, number of address of each subnet, first and last address of subnet 1, first and last address of subnet 32.** *[Combined 4 Banks Assistant Programmer 2020 compact it 1012 (ET: DU)]*
 
 Answer: Given 172.168.10.0/24, the administrator wants **32 subnets**.
 
@@ -3218,7 +3801,7 @@ Answer: Given 172.168.10.0/24, the administrator wants **32 subnets**.
    - Use 2^n ≥ required subnets. Do **not** subtract 2 from the subnet count — subnet-zero and the all-ones subnet are both usable on modern routers.
    - A /29 is a handy size for a small office rack or a server segment where only a few devices live.
 
-64. **Given IP Address 180.79.35.5/24, Find the (i) Network address (ii) Broadcast address (iii) Subnet mask (iv) Total valid host (v) IP address class** *[PGCB Sub-Assistant Engineer (CSE) 2020 compact it 1043 (ET: BUET)]*
+76. **Given IP Address 180.79.35.5/24, Find the (i) Network address (ii) Broadcast address (iii) Subnet mask (iv) Total valid host (v) IP address class** *[PGCB Sub-Assistant Engineer (CSE) 2020 compact it 1043 (ET: BUET)]*
 
    Answer:
 
@@ -3278,7 +3861,7 @@ Answer: Given 172.168.10.0/24, the administrator wants **32 subnets**.
    - `180.79.x.x` is a **public** address — the private ranges are 10.x, 172.16–172.31.x and 192.168.x only.
    - A /24 is the easiest prefix to work with precisely because the boundary falls on an octet. Every other prefix needs the block-size calculation.
 
-65. **(b) Find subnet of 172.16.2.1/22 which will be applicable for your office room having 50 and 23 PCs. Also find the first and last usable ip addresses along with board cast address.** *[BPSC Assistant Programmer (ICT) 2019 compact it 1141 (ET: N/A)]*
+77. **(b) Find subnet of 172.16.2.1/22 which will be applicable for your office room having 50 and 23 PCs. Also find the first and last usable ip addresses along with board cast address.** *[BPSC Assistant Programmer (ICT) 2019 compact it 1141 (ET: N/A)]*
 
 Answer: The address 172.16.2.1/22 is a **host** address. The first job is to find which /22 network it belongs to.
 
@@ -3316,7 +3899,7 @@ Answer: The address 172.16.2.1/22 is a **host** address. The first job is to fin
    - Always allocate the biggest requirement first. If the /27 were placed at .0, the next free address .32 would not be a legal /26 boundary, and addresses would be wasted.
    - "Board cast" in the question means **broadcast** — the last address of each block, which is reserved and cannot be assigned to a PC.
 
-66. **Find the subnet and host number of 255.255.240.0** *[Dutch Bangla Bank Assistant Network/Hardware Engineer 2019 compact it 1160 (ET: BUET)]*
+78. **Find the subnet and host number of 255.255.240.0** *[Dutch Bangla Bank Assistant Network/Hardware Engineer 2019 compact it 1160 (ET: BUET)]*
 
    Answer:
 
@@ -3395,7 +3978,7 @@ Answer: The address 172.16.2.1/22 is a **host** address. The first job is to fin
    - **Host count depends only on the prefix; subnet count depends on the prefix *and* the class default.** Keeping those two facts apart solves every question of this type.
    - The verification `subnets × addresses = class size` catches almost every arithmetic mistake. Always do it.
 
-67. **Find subnet mask and number of host on each subnet mask at a class B IP address is 172.16.2.1/23.** *[Palli Sanchay Bank Assistant Programmer 2018 compact it 1168 (ET: N/A)]*
+79. **Find subnet mask and number of host on each subnet mask at a class B IP address is 172.16.2.1/23.** *[Palli Sanchay Bank Assistant Programmer 2018 compact it 1168 (ET: N/A)]*
 
    Answer:
 
@@ -3457,7 +4040,7 @@ Answer: The address 172.16.2.1/22 is a **host** address. The first job is to fin
    - A /23 is **two consecutive /24s merged**, and its block always starts on an **even** third octet. Checking that parity is the quickest way to tell a network address from a host address.
    - `172.16.x.x` is in the **private Class B range** (172.16.0.0 – 172.31.255.255), so these addresses are internal only.
 
-68. **Find Network Address, Broadcast Address, Net mask, valid host of the IP address is: 192.16.13.0/30** *[NESCO Assistant Manager (MIS & ICT) 2018 compact it 1176-1177 (ET: N/A)]*
+80. **Find Network Address, Broadcast Address, Net mask, valid host of the IP address is: 192.16.13.0/30** *[NESCO Assistant Manager (MIS & ICT) 2018 compact it 1176-1177 (ET: N/A)]*
 
    Answer:
 
@@ -3523,7 +4106,7 @@ Answer: The address 172.16.2.1/22 is a **host** address. The first job is to fin
    - `/30` is the **smallest subnet with usable hosts** under the classic rules — 2 addresses out of 4.
    - A WAN link numbering plan typically carves one /24 into 64 /30s, one per router pair, which is exactly why this mask appears so often in exam papers.
 
-69. **Given an IP address is 240.133.10.20/8 Find out network address, number of host and subnet mask.** *[Bangladesh Water Development Board Assistant Programmer 2018 compact it 1192 (ET: N/A)]*
+81. **Given an IP address is 240.133.10.20/8 Find out network address, number of host and subnet mask.** *[Bangladesh Water Development Board Assistant Programmer 2018 compact it 1192 (ET: N/A)]*
 
    Answer:
 
@@ -3594,7 +4177,7 @@ Answer: The address 172.16.2.1/22 is a **host** address. The first job is to fin
    - `255.255.255.255` sits at the very top of Class E and is the **limited broadcast** address — another reason the block is unusable for hosts.
    - **127.x.x.x** (loopback) is likewise reserved, which is why Class A stops at 126.
 
-70. **Calculate subnet mask and network address from the given IP address 192.168.5.44/26.** *[Jiban Bima Corporation Assistant Programmer 2018 compact it 1212 (ET: N/A)]*
+82. **Calculate subnet mask and network address from the given IP address 192.168.5.44/26.** *[Jiban Bima Corporation Assistant Programmer 2018 compact it 1212 (ET: N/A)]*
 
    Answer:
 
@@ -3646,7 +4229,7 @@ Answer: The address 172.16.2.1/22 is a **host** address. The first job is to fin
    - The quickest route is **block size = 256 − 192 = 64**. Once you have that one number, the block boundaries, the broadcast and the host count all follow.
    - `/26` with **62 usable hosts** is the standard mask for a department LAN of up to about 60 machines.
 
-71. **How many subnets and hosts per subnet can you get from the network 172.20.0.0/27?** *[Bangladesh Bank Assistant Maintenance Engineer 2017 compact it 1226 (ET: N/A)]*
+83. **How many subnets and hosts per subnet can you get from the network 172.20.0.0/27?** *[Bangladesh Bank Assistant Maintenance Engineer 2017 compact it 1226 (ET: N/A)]*
 
    Answer:
 
@@ -3708,7 +4291,7 @@ Answer: The address 172.16.2.1/22 is a **host** address. The first job is to fin
    - **The subnet count depends on the class default; the host count does not.** The same /27 applied to a Class C would give only 2³ = 8 subnets, but still 30 hosts each.
    - `172.16.0.0 – 172.31.255.255` is the **private** Class B range, so 172.20.x.x is an internal address.
 
-72. **A block address is granted to a small organization. If one of the addresses is 205.16.37.39/28, what is the first and last address of the block?** *[Multiple Ministry Assistant Programmer 2017 compact it 1230 (ET: N/A)]*
+84. **A block address is granted to a small organization. If one of the addresses is 205.16.37.39/28, what is the first and last address of the block?** *[Multiple Ministry Assistant Programmer 2017 compact it 1230 (ET: N/A)]*
 
    Answer: First address = **`205.16.37.32`**, last address = **`205.16.37.47`**
 
@@ -3769,7 +4352,7 @@ Answer: The address 172.16.2.1/22 is a **host** address. The first job is to fin
    - "First and last address of the block" means the **network** and **broadcast** addresses — not the first and last *usable* ones. Give both pairs if the wording is at all ambiguous.
    - The address `.39` itself is an ordinary host address somewhere in the middle of the block; any address from .32 to .47 gives the same answer.
 
-73. **Given an IP address 10.2.3.20/22, Find out the number of host and subnet mask.** *[BTCL Assistant Manager (Technical) 2017 compact it 1254 (ET: N/A)]*
+85. **Given an IP address 10.2.3.20/22, Find out the number of host and subnet mask.** *[BTCL Assistant Manager (Technical) 2017 compact it 1254 (ET: N/A)]*
 
 **Briefly explain what is meant by NAT. how can NAT help in IP address depletion?** *[BRiCM Assistant Maintenance Engineer; Date: 24 Feburary, 2025 Exam Taker: BRiCM; Exam Type: Written [bitbox it book 42]]*
 
@@ -3845,545 +4428,9 @@ Answer: The address 172.16.2.1/22 is a **host** address. The first job is to fin
    - When a paper merges several questions under one number, **answer every part**. Marks are allotted per part, and a missed part is a missed mark.
    - NAT and private addressing are two halves of the same idea: RFC 1918 provides the reusable addresses, NAT makes them reach the internet.
 
-74. **(a) A network has been assigned to the IP address 200.1.2.0/24 It has 3 subnets. Determine the following for each subnet:** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 71]]*
-(i) Total number of IP addresses (ii) Range of usable IP addresses (iii) Network address (iv) Direct broadcast address (v) Limited broadcast address.
-
-Answer:
-
-   Step 1 – how many bits to borrow
-   - The block is 200.1.2.0/24 and we need **at least 3** subnets.
-   - Subnets = 2^k, so we need 2^k ≥ 3. With k = 1 we get 2 (too few); with k = 2 we get 4 ✓
-   - So **k = 2 bits** are borrowed. We get 4 subnets and use 3 of them; the fourth stays free for future use.
-
-   Step 2 – new mask and block size
-   - New prefix = 24 + 2 = `/26`
-   - Mask = 11111111.11111111.11111111.11000000 = `255.255.255.192`
-   - Host bits left = 32 − 26 = 6, so block size = 2^6 = **64 addresses**
-   - Subnets begin at 0, 64, 128 (and 192 is the unused fourth).
-
-   Step 3 – the answers for each subnet
-
-| Item | Subnet 1 | Subnet 2 | Subnet 3 |
-|---|---|---|---|
-| (i) Total IP addresses | 64 | 64 | 64 |
-| (ii) Usable IP range | 200.1.2.1 – 200.1.2.62 | 200.1.2.65 – 200.1.2.126 | 200.1.2.129 – 200.1.2.190 |
-| (iii) Network address | 200.1.2.0 | 200.1.2.64 | 200.1.2.128 |
-| (iv) Direct broadcast address | 200.1.2.63 | 200.1.2.127 | 200.1.2.191 |
-| (v) Limited broadcast address | 255.255.255.255 | 255.255.255.255 | 255.255.255.255 |
-
-   - Usable hosts per subnet = 64 − 2 = 62.
-   - Subnet mask for all three = `255.255.255.192` (/26).
-
-   The two kinds of broadcast — the point of part (v)
-
-| | Direct broadcast | Limited broadcast |
-|---|---|---|
-| Address | last address of that subnet (e.g. 200.1.2.63) | always `255.255.255.255` |
-| Reaches | every host of **one specific** subnet | every host of the **sender's own** subnet |
-| Crosses a router? | yes, it can be routed to the target subnet | no, routers always drop it |
-| Different per subnet? | yes | no — it is the same for every network |
-
-   - That is why (v) gives the same answer for all three subnets, while (iv) is different for each.
-
-   Points to note
-   - 200.1.2.0 is a Class C address (first octet 192–223), so its default mask is /24 — that is where the starting 24 comes from.
-   - Use 2^k ≥ 3, not 2^k = 3. Three is not a power of two, so one subnet is always left spare.
-   - A device can never be given the network address or the direct broadcast address, which is where the "−2" comes from.
-
-75. **Given IP address 10.10.0.0/16, you have divided the network into eight equal subnets. Find the subnet mask in dotted decimal and CIDR notation. Also find the first and last usable IP address of the third subnet.** *[Dhaka Power Distribution Company (DPDC) Post: Junior Assistant Manager Exam Taker: BUET Date: 27.06.2025 [bitbox it book 83]]*
-
-Answer:
-
-   Step 1 – bits to borrow
-   - Subnets required = 8 = 2^3, so **3 bits** are borrowed from the host portion.
-   - New prefix = 16 + 3 = **`/19`** (CIDR notation)
-
-   Step 2 – subnet mask in dotted decimal
-   ```
-   /16 : 11111111.11111111.00000000.00000000 = 255.255.0.0
-   /19 : 11111111.11111111.11100000.00000000 = 255.255.224.0
-                            ^^^ 3 borrowed bits
-   ```
-   - Third octet 11100000 = 128 + 64 + 32 = 224
-   - **Subnet mask = `255.255.224.0`**
-
-   Step 3 – block size and subnet boundaries
-   - Interesting octet is the **third**; block size = 256 − 224 = **32**
-   - So the third octet steps 0, 32, 64, 96, 128, 160, 192, 224 — exactly 8 subnets.
-   - Host bits left = 32 − 19 = 13, so each subnet holds 2^13 = 8192 addresses and 8190 usable hosts.
-
-| Subnet | Network | Broadcast | Usable range |
-|---|---|---|---|
-| 1 | 10.10.0.0/19 | 10.10.31.255 | 10.10.0.1 – 10.10.31.254 |
-| 2 | 10.10.32.0/19 | 10.10.63.255 | 10.10.32.1 – 10.10.63.254 |
-| **3** | **10.10.64.0/19** | **10.10.95.255** | **10.10.64.1 – 10.10.95.254** |
-| 4 | 10.10.96.0/19 | 10.10.127.255 | 10.10.96.1 – 10.10.127.254 |
-| … | … | … | … |
-| 8 | 10.10.224.0/19 | 10.10.255.255 | 10.10.224.1 – 10.10.255.254 |
-
-   Step 4 – the answers asked for
-   - Subnet mask: **`/19`** and **`255.255.224.0`**
-   - Third subnet network address: 10.10.64.0 (from (3 − 1) × 32 = 64)
-   - **First usable IP of the third subnet: `10.10.64.1`**
-   - **Last usable IP of the third subnet: `10.10.95.254`**
-
-   Check
-   - 8 subnets × 8192 addresses = 65,536 = exactly one /16. ✓
-   - The third subnet's broadcast 10.10.95.255 is one less than the fourth subnet's network address 10.10.96.0. ✓
-
-   Points to note
-   - The last usable address is the broadcast **minus one**, so it is 10.10.95.254 — not 10.10.95.255 and not 10.10.96.0.
-   - Formula for subnet k: network = (k − 1) × block size, placed in the interesting octet.
-
-76. **Calculate the Network address, Broadcast address, Minimum host address, and Maximum host address of the following IP: 192.168.111.165/28** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 239]]*
-
-   Answer:
-
-   **Given:** `192.168.111.165/28`
-
-   Working
-   ```
-      /28 = 11111111.11111111.11111111.11110000
-          = 255.255.255.240
-
-      Host bits  = 32 - 28 = 4
-      Block size = 2^4 = 16       (or 256 - 240 = 16)
-   ```
-
-   Finding the block containing `.165`
-   ```
-      Blocks in the last octet : 0, 16, 32, ... 144, 160, 176, ...
-                                                 ^^^
-                       165 falls between 160 and 175
-
-      Shortcut :  165 / 16 = 10 remainder 5
-                  10 x 16  = 160   ->  block starts at 160
-                  160 + 15 = 175   ->  block ends at 175
-   ```
-
-   **Results**
-
-   | Item | Value | How it is found |
-   |---|---|---|
-   | **Network address** | **192.168.111.160** | start of the block |
-   | **Minimum host address** | **192.168.111.161** | network + 1 |
-   | **Maximum host address** | **192.168.111.174** | broadcast − 1 |
-   | **Broadcast address** | **192.168.111.175** | 160 + 16 − 1 |
-   | Subnet mask | 255.255.255.240 | /28 |
-   | Usable hosts | **14** | 2⁴ − 2 |
-
-   Verification in binary
-   ```
-      165 = 1010 0101
-            ^^^^ ^^^^
-        network  host bits (4)
-
-      Network   : 1010 0000 = 160    (host bits cleared)
-      Broadcast : 1010 1111 = 175    (host bits set)      ✓
-   ```
-
-   The block laid out
-   ```
-      192.168.111.160   <- NETWORK      (cannot be assigned)
-      192.168.111.161   <- minimum host
-          ...
-      192.168.111.174   <- maximum host
-      192.168.111.175   <- BROADCAST    (cannot be assigned)
-
-      16 addresses in all, 14 usable.
-   ```
-
-   Points to note
-   - The host part of the given address (`.165`) tells you only **which block** to use. Any address from .160 to .175 gives the same four answers.
-   - The division shortcut **`(octet ÷ block size) rounded down × block size`** works for every prefix and is far faster than counting up through the blocks.
-
-77. **A device in a network has an IP Address 172.16.128.120/25. Based on this information answer the following: [5 marks]** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 335]]*
-(i) What is the network address for this network? (ii) What is the maximum number of devices can be connected with this network?
-
-   Answer:
-
-   **Given:** `172.16.128.120/25`
-
-   Working
-   ```
-      /25 = 11111111.11111111.11111111.10000000
-          = 255.255.255.128
-
-      Host bits  = 32 - 25 = 7
-      Block size = 2^7 = 128      (or 256 - 128 = 128)
-
-      A /25 gives TWO blocks in the last octet :
-         0 - 127   <- .120 falls here
-         128 - 255
-   ```
-
-   **Results**
-
-   | # | Question | Answer |
-   |---|---|---|
-   | i | **Network address** | **172.16.128.0** |
-   | ii | **Maximum number of devices** | **126** |
-   | | Subnet mask | 255.255.255.128 |
-   | | Broadcast address | 172.16.128.127 |
-   | | Usable host range | 172.16.128.1 – 172.16.128.126 |
-
-   **Why 126 and not 128**
-   ```
-      The block holds 128 addresses, but two can NEVER be
-      given to a device :
-
-         172.16.128.0     ->  the NETWORK ID
-         172.16.128.127   ->  the BROADCAST address
-
-      Usable = 2^7 - 2 = 126 devices.
-   ```
-
-   Verification in binary
-   ```
-      120 = 0 1111000
-            ^ ^^^^^^^
-      network  host bits (7)
-
-      Network   : 0 0000000 =   0
-      Broadcast : 0 1111111 = 127       ✓
-   ```
-
-   **The trap: two different 128s**
-   ```
-      The THIRD octet is 128, and the block size is also 128.
-      They have nothing to do with each other.
-
-      The /25 boundary falls inside the FOURTH octet, so the
-      third octet is simply part of the network portion and
-      is copied unchanged into every answer.
-   ```
-
-   The two /25 halves of this /24
-   ```
-      172.16.128.0/25    ->  .0   - .127   (126 hosts)   <- ours
-      172.16.128.128/25  ->  .128 - .255   (126 hosts)
-   ```
-
-   Points to note
-   - A `/25` borrows just **one bit**, splitting a /24 into two halves — the gentlest possible subnetting.
-   - Note the cost: one /24 has 254 usable addresses, but two /25s have only 252, because each subnet needs its own network and broadcast addresses.
-
-78. **Given a Sub net mask 255.255.255.240 and IP address 192.168.1.50. Then find the network address, usable host range and broadcast address.** *[North-West Power Generation Company Limited Assistant Manager (ICT); Date: 24 Feburary, 2024 Exam taker: BUET; GK:60, Written:40 [bitbox it book 372]]*
-
-   Answer:
-
-   **Given:** IP `192.168.1.50`, mask `255.255.255.240`
-
-   Step 1 — convert the mask to a prefix and block size
-   ```
-      255.255.255.240
-
-      240 = 11110000  ->  4 ones
-      Prefix = 8 + 8 + 8 + 4 = /28
-
-      Host bits  = 32 - 28 = 4
-      Block size = 2^4 = 16       (or 256 - 240 = 16)
-   ```
-
-   Step 2 — find the block containing `.50`
-   ```
-      Blocks in the last octet : 0, 16, 32, 48, 64, ...
-                                          ^^
-                       50 falls between 48 and 63
-
-      Shortcut :  50 / 16 = 3 remainder 2
-                  3 x 16  = 48    ->  block starts at 48
-                  48 + 15 = 63    ->  block ends at 63
-   ```
-
-   **Results**
-
-   | Item | Value | How it is found |
-   |---|---|---|
-   | **Network address** | **192.168.1.48** | start of the block |
-   | **Usable host range** | **192.168.1.49 – 192.168.1.62** | network+1 to broadcast−1 |
-   | **Broadcast address** | **192.168.1.63** | 48 + 16 − 1 |
-   | Subnet mask | 255.255.255.240 (`/28`) | given |
-   | Usable hosts | **14** | 2⁴ − 2 |
-
-   Verification in binary
-   ```
-      50 = 0011 0010
-           ^^^^ ^^^^
-       network  host bits (4)
-
-      Network   : 0011 0000 = 48
-      Broadcast : 0011 1111 = 63       ✓
-   ```
-
-   Where this block sits among its neighbours
-   ```
-      ... 192.168.1.32 - 47    (previous block)
-          192.168.1.48 - 63    <- our block, .50 lives here
-          192.168.1.64 - 79    (next block)
-   ```
-
-   Points to note
-   - **The host address is never part of the answer** beyond telling you which block it falls in. Any address from .48 to .63 gives identical results.
-   - `255.255.255.240` (/28, 14 hosts) is one of the three masks that appear most often in exam papers, alongside /27 (30 hosts) and /26 (62 hosts).
-
-79. **Given the IP address 192.2.1.0/24** *[BR-Powergen Post: Assistant Engineer Date: 29 March, 2024 Exam Taker: BUET Marks: GK:60; Written: 5*8=40 [bitbox it book 386-387]]*
-(i) Design subnets for each of the 5 floors in a building. Determine the IP address and IP address range for each subnet. Provide a brief explanation for your subnetting choices. (ii) What is the usable host of the IP address 20.20.20.20/20?
-
-Answer:
-   (i) Subnet Design for 5 Floors:
-   - To create 5 subnets, borrow $k = 3$ bits ($2^3 = 8 \ge 5$).
-   - New Subnet Mask: `/27` (`255.255.255.224`). Block size per subnet = 32 addresses (30 usable hosts per floor).
-
-| Floor | Subnet Network ID | Usable Host IP Range | Broadcast IP |
-|---|---|---|---|
-| Floor 1 | 192.2.1.0/27 | 192.2.1.1 – 192.2.1.30 | 192.2.1.31 |
-| Floor 2 | 192.2.1.32/27 | 192.2.1.33 – 192.2.1.62 | 192.2.1.63 |
-| Floor 3 | 192.2.1.64/27 | 192.2.1.65 – 192.2.1.94 | 192.2.1.95 |
-| Floor 4 | 192.2.1.96/27 | 192.2.1.97 – 192.2.1.126 | 192.2.1.127 |
-| Floor 5 | 192.2.1.128/27 | 192.2.1.129 – 192.2.1.158 | 192.2.1.159 |
-
-   - Explanation: Borrowing 3 bits yields 8 equal subnets of 30 usable hosts each, fulfilling the 5-floor requirement with 3 spare subnets for future expansion.
-
-   (ii) Usable host capacity for `20.20.20.20/20`:
-   - Number of host bits = $32 - 20 = 12	ext{ bits}$.
-   - Total Usable Hosts = $2^{12} - 2 = 4096 - 2 =$ 4,094 usable hosts.
-
-80. **Given an IP address: 212.15.180.0/24 and wants to divide into 16 subnet.** *[Financial Reporting Council Bangladesh Assistant Programmer; Date: 10 May, 2024 Exam taker: FRCB; Marks: Non:60 Tech:40 [compact it 401]]*
-a) What will be the subnet mask and how many hosts belongs to every subnet. b) What is the first and last address of first and last subnet address?
-
-   Answer:
-
-   **Given:** `212.15.180.0/24`, to be divided into **16 subnets**.
-
-   **(a) Subnet mask and hosts per subnet**
-   ```
-      Step 1 - bits to borrow
-         2^n >= 16   ->   2^4 = 16   ->   n = 4 bits
-
-      Step 2 - new prefix
-         24 + 4 = /28
-
-      Step 3 - subnet mask
-         /28 = 11111111.11111111.11111111.11110000
-             = 255.255.255.240
-
-      Step 4 - addresses per subnet
-         Host bits = 32 - 28 = 4
-         Total     = 2^4 = 16 addresses
-         Usable    = 16 - 2 = 14 hosts
-   ```
-
-   | Item | Value |
-   |---|---|
-   | Bits borrowed | 4 |
-   | **Subnet mask** | **255.255.255.240** (`/28`) |
-   | Block size | 16 |
-   | Addresses per subnet | 16 |
-   | **Usable hosts per subnet** | **14** |
-
-   **(b) First and last address of the first and last subnet**
-
-   | Subnet | Network (first address) | Broadcast (last address) | Usable range |
-   |---|---|---|---|
-   | **1st** | **212.15.180.0** | **212.15.180.15** | .1 – .14 |
-   | 2nd | 212.15.180.16 | 212.15.180.31 | .17 – .30 |
-   | 3rd | 212.15.180.32 | 212.15.180.47 | .33 – .46 |
-   | … | … | … | … |
-   | **16th** | **212.15.180.240** | **212.15.180.255** | .241 – .254 |
-
-   **How the 16th subnet is found without listing all of them**
-   ```
-      Subnet k starts at  (k - 1) x block size
-
-         16th subnet  ->  (16 - 1) x 16  =  15 x 16  =  240
-
-      So it runs 212.15.180.240 to 212.15.180.255 .
-   ```
-
-   Verification
-   ```
-      16 subnets x 16 addresses = 256 = the whole /24   ✓
-
-      Usable addresses : 16 x 14 = 224
-      (against 254 for one unsplit /24 - the 30 lost are the
-       extra network and broadcast addresses of 15 new subnets)
-   ```
-
-   Points to note
-   - Count the subnets from **1** but start the addresses at **0**. The first subnet is `.0`, not `.16` — the commonest off-by-one error in this question.
-   - Borrowing bits always trades **more subnets for fewer hosts each**: one network of 254 becomes 16 networks of 14.
-
-81. **A /22 network is to be divided into five subnets for five departments with host requirements of 250, 250, 125, 120, and 60. Determine the network address, subnet mask, and usable host range for each subnet.** *[ICB Securities Trading Company Limited Assistant Programmer 27.06.2026 debug it (ET: N/A)]*
-
-    Answer:
-    - This is a VLSM (Variable Length Subnet Mask) problem — the departments need different host counts, so a plain equal-size /22 split will not fit them well.
-    - List departments biggest host need first, then give each one just enough host bits to cover its need plus 2 (network + broadcast address).
-    - Base block used: 192.168.0.0/22 (192.168.0.0 – 192.168.3.255, 1024 addresses total).
-
-    | Dept | Hosts needed | Host bits | Mask | Network Address | Usable Host Range | Broadcast |
-    |---|---|---|---|---|---|---|
-    | A | 250 | 8 ($2^8-2=254$) | /24 (255.255.255.0) | 192.168.0.0 | 192.168.0.1 – 192.168.0.254 | 192.168.0.255 |
-    | B | 250 | 8 | /24 (255.255.255.0) | 192.168.1.0 | 192.168.1.1 – 192.168.1.254 | 192.168.1.255 |
-    | C | 125 | 7 ($2^7-2=126$) | /25 (255.255.255.128) | 192.168.2.0 | 192.168.2.1 – 192.168.2.126 | 192.168.2.127 |
-    | D | 120 | 7 | /25 (255.255.255.128) | 192.168.2.128 | 192.168.2.129 – 192.168.2.254 | 192.168.2.255 |
-    | E | 60 | 6 ($2^6-2=62$) | /26 (255.255.255.192) | 192.168.3.0 | 192.168.3.1 – 192.168.3.62 | 192.168.3.63 |
-
-    - Addresses used = 256 + 256 + 128 + 128 + 64 = 832, leaving 192 addresses (192.168.3.64/26 and 192.168.3.128/25) spare for future growth.
-
-82. **Given the base network address 192.168.10.0/24, perform Variable Length Subnet Masking (VLSM) to accommodate the following host requirements. Determine the network address and subnet mask for each subnet.** *[BPDB Assistant Engineer (CSE) 09.10.2026 (ET: N/A)]*
-
-    | Subnet | Required Hosts |
-    |---|---|
-    | A | 25 |
-    | B | 22 |
-    | C | 8 |
-    | D | 2 |
-    | E | 2 |
-
-    Answer: In VLSM each subnet gets only the block size it needs, allocated from the largest requirement down to the smallest, so no address space is wasted.
-
-    Step 1 - block size for each requirement (usable hosts = 2^h - 2)
-    ```
-       A : 25 hosts -> needs 27 addresses -> 32 (2^5) -> /27 -> 255.255.255.224
-       B : 22 hosts -> needs 24 addresses -> 32 (2^5) -> /27 -> 255.255.255.224
-       C :  8 hosts -> needs 10 addresses -> 16 (2^4) -> /28 -> 255.255.255.240
-       D :  2 hosts -> needs  4 addresses ->  4 (2^2) -> /30 -> 255.255.255.252
-       E :  2 hosts -> needs  4 addresses ->  4 (2^2) -> /30 -> 255.255.255.252
-    ```
-
-    Step 2 - allocate the blocks in descending order, starting at 192.168.10.0
-
-    | Subnet | Hosts needed | Network address | Subnet mask | Usable host range | Broadcast |
-    |---|---|---|---|---|---|
-    | A | 25 | 192.168.10.0/27 | 255.255.255.224 | 192.168.10.1 - .30 | 192.168.10.31 |
-    | B | 22 | 192.168.10.32/27 | 255.255.255.224 | 192.168.10.33 - .62 | 192.168.10.63 |
-    | C | 8 | 192.168.10.64/28 | 255.255.255.240 | 192.168.10.65 - .78 | 192.168.10.79 |
-    | D | 2 | 192.168.10.80/30 | 255.255.255.252 | 192.168.10.81 - .82 | 192.168.10.83 |
-    | E | 2 | 192.168.10.84/30 | 255.255.255.252 | 192.168.10.85 - .86 | 192.168.10.87 |
-
-    - Addresses 192.168.10.88 to 192.168.10.255 stay free for future growth.
-    - The /30 blocks for D and E are the standard choice for point-to-point links, where exactly two usable addresses are needed.
-
-
-83. **Given the network 192.168.0.0/24, divide it into 4 equal subnets. For each subnet, find the Network Address, Subnet Mask, Usable IP Range, and Broadcast Address.** *[Combined Bank Assistant Network Engineer 16-10-2026]*
-
-   Answer: To create **4 equal subnets** from a /24, borrow **2 bits** because `2² = 4`. The new prefix is `/24 + 2 = /26`.
-
-   **Working**
-   ```
-      Step 1 - bits to borrow :  2^n >= 4  ->  n = 2
-      Step 2 - new prefix     :  24 + 2 = /26
-      Step 3 - subnet mask    :  /26 = 11111111.11111111.11111111.11000000
-                                     = 255.255.255.192
-      Step 4 - block size     :  256 - 192 = 64
-      Step 5 - usable hosts   :  2^6 - 2 = 62 per subnet
-   ```
-
-   **The four subnets**
-
-   | # | Network address | Subnet mask | Usable host range | Broadcast address |
-   |---|---|---|---|---|
-   | 1 | **192.168.0.0/26** | 255.255.255.192 | 192.168.0.1 – 192.168.0.62 | 192.168.0.63 |
-   | 2 | **192.168.0.64/26** | 255.255.255.192 | 192.168.0.65 – 192.168.0.126 | 192.168.0.127 |
-   | 3 | **192.168.0.128/26** | 255.255.255.192 | 192.168.0.129 – 192.168.0.190 | 192.168.0.191 |
-   | 4 | **192.168.0.192/26** | 255.255.255.192 | 192.168.0.193 – 192.168.0.254 | 192.168.0.255 |
-
-   How the boundaries follow from the block size
-   ```
-      Block size 64  ->  subnets start at 0, 64, 128, 192
-
-      For each one :
-         network   = the start
-         broadcast = start + 64 - 1
-         usable    = everything between
-   ```
-
-   Verification
-   ```
-      4 subnets x 64 addresses  =  256  =  the whole /24   ✓
-
-      Usable : 4 x 62 = 248
-      (against 254 for one unsplit /24 - the 6 lost are the
-       extra network and broadcast addresses of 3 new subnets)
-   ```
-
-   In binary
-   ```
-      The last octet splits 2 network bits + 6 host bits :
-
-         00 000000 =   0      00 111111 =  63     subnet 1
-         01 000000 =  64      01 111111 = 127     subnet 2
-         10 000000 = 128      10 111111 = 191     subnet 3
-         11 000000 = 192      11 111111 = 255     subnet 4
-         ^^
-         the two borrowed bits count 00, 01, 10, 11
-   ```
-
-   Points to note
-   - Count subnets from **1** but start addresses at **0**. The second subnet begins at `.64`, not `.128`.
-   - The mask is the **same for all four** subnets — that is what "equal subnets" means. Unequal subnets would need **VLSM**, with a different prefix for each.
-
-84. **Design a VLSM subnet scheme for network 10.100.0.0/22 to accommodate subnets for 250 hosts, 120 hosts, and 50 hosts. State the CIDR notation, subnet mask, network address, broadcast address, and usable IP range for each subnet.** *[Combined Bank Assistant Network Engineer 16-10-2026]*
-
-    Answer: Sort host requirements in descending order: Subnet A (250 hosts), Subnet B (120 hosts), Subnet C (50 hosts).
-
-    - Step 1: Subnet A (250 hosts)
-      - Host bits needed: 2^h - 2 >= 250 => h = 8 bits (2^8 - 2 = 254 usable hosts).
-      - CIDR Prefix: 32 - 8 = /24. Subnet Mask: 255.255.255.0.
-      - Network Address: 10.100.0.0/24
-      - Usable IP Range: 10.100.0.1 – 10.100.0.254
-      - Broadcast Address: 10.100.0.255
-
-    - Step 2: Subnet B (120 hosts)
-      - Next available address: 10.100.1.0
-      - Host bits needed: 2^h - 2 >= 120 => h = 7 bits (2^7 - 2 = 126 usable hosts).
-      - CIDR Prefix: 32 - 7 = /25. Subnet Mask: 255.255.255.128.
-      - Network Address: 10.100.1.0/25
-      - Usable IP Range: 10.100.1.1 – 10.100.1.126
-      - Broadcast Address: 10.100.1.127
-
-    - Step 3: Subnet C (50 hosts)
-      - Next available address: 10.100.1.128
-      - Host bits needed: 2^h - 2 >= 50 => h = 6 bits (2^6 - 2 = 62 usable hosts).
-      - CIDR Prefix: 32 - 6 = /26. Subnet Mask: 255.255.255.192.
-      - Network Address: 10.100.1.128/26
-      - Usable IP Range: 10.100.1.129 – 10.100.1.190
-      - Broadcast Address: 10.100.1.191
-
-    - Summary Table:
-      | Subnet | Hosts Needed | CIDR | Subnet Mask | Network Address | Usable IP Range | Broadcast Address |
-      |---|---|---|---|---|---|---|
-      | A | 250 | /24 | 255.255.255.0 | 10.100.0.0 | 10.100.0.1 – 10.100.0.254 | 10.100.0.255 |
-      | B | 120 | /25 | 255.255.255.128 | 10.100.1.0 | 10.100.1.1 – 10.100.1.126 | 10.100.1.127 |
-      | C | 50 | /26 | 255.255.255.192 | 10.100.1.128 | 10.100.1.129 – 10.100.1.190 | 10.100.1.191 |
-
-85. **Divide the network 192.168.10.0/24 into four equal-sized subnets and determine the following for each subnet:** *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
-   - Network address
-   - Subnet mask
-   - Usable host
-   - Broadcast address
-
-   Answer: To split `192.168.10.0/24` into `4` equal subnets, we borrow `2` bits from the host part ($2^2 = 4$). This changes the prefix from `/24` to `/26`, giving a subnet mask of `255.255.255.192` and `62` usable hosts per subnet.
-
-   ![Example of dividing a network into four equal subnets with network, usable host range, and broadcast addresses](images/subnetting-example.webp)
-
-   *Splitting one network block into four equal subnets. (Diagram: GeeksforGeeks, "Subnetting".)*
-
-   Step-by-Step Calculation
-   - **Original Network:** `192.168.10.0/24` (`24` network bits, `8` host bits).
-   - **Bits to Borrow:** We need `4` subnets, and $2^2 = 4$, so we borrow `2` host bits.
-   - **New Prefix & Mask:** `/24 + 2 = /26`. The 4th octet becomes `11000000` in binary $= 128 + 64 = 192$, so the subnet mask is `255.255.255.192`.
-   - **Block Size & Hosts:** Remaining host bits $= 8 - 2 = 6$. Total IPs per subnet $= 2^6 = 64$. Usable hosts per subnet $= 64 - 2 = 62$.
-
-   | Subnet | Network Address | Subnet Mask | Usable Host Range | Broadcast Address |
-   |---|---|---|---|---|
-   | Subnet 1 | `192.168.10.0/26` | `255.255.255.192` | `192.168.10.1` – `192.168.10.62` | `192.168.10.63` |
-   | Subnet 2 | `192.168.10.64/26` | `255.255.255.192` | `192.168.10.65` – `192.168.10.126` | `192.168.10.127` |
-   | Subnet 3 | `192.168.10.128/26` | `255.255.255.192` | `192.168.10.129` – `192.168.10.190` | `192.168.10.191` |
-   | Subnet 4 | `192.168.10.192/26` | `255.255.255.192` | `192.168.10.193` – `192.168.10.254` | `192.168.10.255` |
-
 ### IP Address Classes & Public/Private Ranges (28)
+
+#### Previous Year Questions (28)
 
 1. **(a) IP address এবং MAC/MU এর পার্থক্য লেখ।**
    (b) Classfull এবং Classless IP address এর মধ্যে পার্থক্য লেখ।
@@ -4422,34 +4469,54 @@ a) What will be the subnet mask and how many hosts belongs to every subnet. b) W
    - First octet 193 lies in 192–223, and the leading bits are `110`
    - Class: `Class C`
 
-2. **Check the valid IP address from the following table.** *[BREB Assistant Programmer (AP) 21.02.2025 compact it 1335 (ET: N/A)]*
+2. **Which is Class C Default Subnet Mask?** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1451 (ET: N/A)]*
 
-Answer: The table was not printed with the question, so the rules for checking validity are given.
+   Answer: The Class C default subnet mask is **`255.255.255.0`**, that is **`/24`**.
 
-   An IPv4 address is valid when
-   - It has exactly four octets separated by dots.
-   - Every octet is a decimal number from 0 to 255. Anything above 255 is invalid.
-   - No octet is left blank and there are no letters.
+   ```
+      Binary :  11111111 . 11111111 . 11111111 . 00000000
+                \__________ network __________/  \_ host _/
+                        24 bits                    8 bits
+   ```
+   - The first three octets are the **network ID**, the last octet is the **host ID**.
+   - Usable hosts per Class C network = `2⁸ − 2` = **254**.
 
-   Addresses that are numerically valid but cannot be assigned to a host
-   - Network address – all host bits 0 (e.g. 192.168.1.0/24)
-   - Broadcast address – all host bits 1 (e.g. 192.168.1.255/24)
-   - 127.0.0.0/8 – loopback
-   - 0.0.0.0 – "this network" / default route
-   - 169.254.0.0/16 – APIPA, self-assigned when DHCP fails
-   - 224.0.0.0 – 239.255.255.255 – Class D multicast
-   - 240.0.0.0 – 255.255.255.255 – Class E, reserved
+   **The default masks of all three usable classes**
 
-Examples
+   | Class | First octet | Default mask | CIDR | Network bits | Hosts per network |
+   |---|---|---|---|---|---|
+   | **A** | 1 – 126 | 255.0.0.0 | /8 | 8 | 16,777,214 |
+   | **B** | 128 – 191 | 255.255.0.0 | /16 | 16 | 65,534 |
+   | **C** | **192 – 223** | **255.255.255.0** | **/24** | 24 | **254** |
+   | D | 224 – 239 | — | — | multicast | — |
+   | E | 240 – 255 | — | — | reserved | — |
 
-| Address | Valid? | Reason |
-|---|---|---|
-| 192.168.1.10 | Yes | All octets 0–255, host address |
-| 256.10.10.1 | No | 256 exceeds 255 |
-| 172.16.5.256 | No | Last octet out of range |
-| 10.0.0.0/8 | Valid address, not assignable | Network address |
-| 127.0.0.1 | Valid, but loopback only | Reserved range |
-| 192.168.1 | No | Only three octets |
+   **What "default" means**
+   ```
+      The DEFAULT mask is the one that belongs to the address
+      CLASS, before any subnetting is done. It marks exactly
+      the class boundary.
+
+      Once CIDR is used, the prefix written after the slash
+      OVERRIDES the default :
+
+         192.168.1.0/26  ->  mask 255.255.255.192 , 62 hosts
+         (even though the Class C default is /24)
+   ```
+
+   Why the pattern is easy to remember
+   ```
+      Class A : 1 octet  of network  ->  255.0.0.0
+      Class B : 2 octets of network  ->  255.255.0.0
+      Class C : 3 octets of network  ->  255.255.255.0
+
+      The class number and the octet count run together:
+      A = 1 , B = 2 , C = 3.
+   ```
+
+   Points to note
+   - Classes **D (224–239)** and **E (240–255)** have **no default mask** at all, because they are not used for ordinary host addressing — D is multicast and E is reserved.
+   - **127.x.x.x is loopback**, which is why Class A stops at 126 rather than 127.
 
 3. **Write down the private IP address rang for class B?** *[BCC Assistant Programmer 18.10.2025 compact it 1442 (ET: BCC)]*
 
@@ -4558,7 +4625,65 @@ Examples
    - A quick way to recall the three: **one /8, sixteen /16s, and one /16** — 10, 172.16–31, and 192.168.
    - Seeing a `169.254.x.x` address on a PC is a diagnostic in itself: it means **DHCP failed**, and the machine gave itself an APIPA address.
 
-5. **What are the private IP Ranges for the following IP classes? Class A, Class B and Class C** *[BBA Assistant Maintenance Engineer 12.07.2025 compact it 1431 (ET: BUET)]*
+5. **Write down the Private IP address ranges of Class A, Class B, and Class C.** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 240]]*
+
+   Answer: Defined under **RFC 1918**, these ranges are reserved for internal networks and are **never routed on the public internet**.
+
+   | Class | Private IP address range | CIDR prefix | Mask | Total addresses |
+   |---|---|---|---|---|
+   | **A** | **10.0.0.0 – 10.255.255.255** | 10.0.0.0/8 | 255.0.0.0 | 16,777,216 |
+   | **B** | **172.16.0.0 – 172.31.255.255** | 172.16.0.0/12 | 255.240.0.0 | 1,048,576 |
+   | **C** | **192.168.0.0 – 192.168.255.255** | 192.168.0.0/16 | 255.255.0.0 | 65,536 |
+
+   **Why each prefix is what it is**
+   ```
+      Class A :  the whole of 10.x.x.x
+                 first octet fixed  ->  /8
+
+      Class B :  172.16 through 172.31 = 16 networks
+                 16 = 2^4 , so 4 bits freed from /16  ->  /12
+
+      Class C :  the whole of 192.168.x.x = 256 networks
+                 first two octets fixed  ->  /16
+   ```
+
+   **The Class B range is the one examiners test**
+   ```
+      172.15.0.1   ->  PUBLIC
+      172.16.0.1   ->  private
+      172.31.0.1   ->  private
+      172.32.0.1   ->  PUBLIC
+
+      Unlike 10.x and 192.168.x, this block does NOT cover the
+      whole first octet - only 16 of the 256 possible second
+      octets.
+   ```
+
+   Where each is used
+
+   | Range | Typical user |
+   |---|---|
+   | 10.0.0.0/8 | Large enterprises, data centres, cloud VPCs, mobile carriers |
+   | 172.16.0.0/12 | Medium organisations; Docker's default bridge network |
+   | 192.168.0.0/16 | Home and small-office routers (192.168.0.1 / 192.168.1.1) |
+
+   **Why they exist**
+   ```
+      IPv4 has only 2^32 = 4.3 billion addresses.
+
+      RFC 1918 lets every organisation reuse the same internal
+      addresses and share a few public ones through NAT.
+      Millions of homes use 192.168.1.1 simultaneously without
+      any conflict.
+
+      Without this, IPv4 would have been exhausted in the 1990s.
+   ```
+
+   Points to note
+   - **169.254.0.0/16 (APIPA)** is reserved but is **not** an RFC 1918 private range. A host gives itself one of these only when DHCP has failed — so seeing it is a diagnostic, not a design choice.
+   - IPv6's equivalent is the **Unique Local Address** block `FC00::/7`, but IPv6 has so many addresses that NAT is not needed.
+
+6. **What are the private IP Ranges for the following IP classes? Class A, Class B and Class C** *[BBA Assistant Maintenance Engineer 12.07.2025 compact it 1431 (ET: BUET)]*
 
    Answer: The three private ranges, defined by **RFC 1918**:
 
@@ -4611,75 +4736,58 @@ Examples
    - A packet with a private source address arriving from the internet is **spoofed** and is dropped by any properly configured router — this is called bogon filtering.
    - `169.254.x.x` (**APIPA**) is reserved but is **not** an RFC 1918 private range. A host gives itself one only when **DHCP has failed**, so seeing it is a troubleshooting clue.
 
-6. **Which is Class C Default Subnet Mask?** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1451 (ET: N/A)]*
+7. **Check the valid IP address from the following table.** *[BREB Assistant Programmer (AP) 21.02.2025 compact it 1335 (ET: N/A)]*
 
-   Answer: The Class C default subnet mask is **`255.255.255.0`**, that is **`/24`**.
+Answer: The table was not printed with the question, so the rules for checking validity are given.
 
-   ```
-      Binary :  11111111 . 11111111 . 11111111 . 00000000
-                \__________ network __________/  \_ host _/
-                        24 bits                    8 bits
-   ```
-   - The first three octets are the **network ID**, the last octet is the **host ID**.
-   - Usable hosts per Class C network = `2⁸ − 2` = **254**.
+   An IPv4 address is valid when
+   - It has exactly four octets separated by dots.
+   - Every octet is a decimal number from 0 to 255. Anything above 255 is invalid.
+   - No octet is left blank and there are no letters.
 
-   **The default masks of all three usable classes**
+   Addresses that are numerically valid but cannot be assigned to a host
+   - Network address – all host bits 0 (e.g. 192.168.1.0/24)
+   - Broadcast address – all host bits 1 (e.g. 192.168.1.255/24)
+   - 127.0.0.0/8 – loopback
+   - 0.0.0.0 – "this network" / default route
+   - 169.254.0.0/16 – APIPA, self-assigned when DHCP fails
+   - 224.0.0.0 – 239.255.255.255 – Class D multicast
+   - 240.0.0.0 – 255.255.255.255 – Class E, reserved
 
-   | Class | First octet | Default mask | CIDR | Network bits | Hosts per network |
-   |---|---|---|---|---|---|
-   | **A** | 1 – 126 | 255.0.0.0 | /8 | 8 | 16,777,214 |
-   | **B** | 128 – 191 | 255.255.0.0 | /16 | 16 | 65,534 |
-   | **C** | **192 – 223** | **255.255.255.0** | **/24** | 24 | **254** |
-   | D | 224 – 239 | — | — | multicast | — |
-   | E | 240 – 255 | — | — | reserved | — |
+Examples
 
-   **What "default" means**
-   ```
-      The DEFAULT mask is the one that belongs to the address
-      CLASS, before any subnetting is done. It marks exactly
-      the class boundary.
+| Address | Valid? | Reason |
+|---|---|---|
+| 192.168.1.10 | Yes | All octets 0–255, host address |
+| 256.10.10.1 | No | 256 exceeds 255 |
+| 172.16.5.256 | No | Last octet out of range |
+| 10.0.0.0/8 | Valid address, not assignable | Network address |
+| 127.0.0.1 | Valid, but loopback only | Reserved range |
+| 192.168.1 | No | Only three octets |
 
-      Once CIDR is used, the prefix written after the slash
-      OVERRIDES the default :
+8. **(b) What is a subnet? What benefits will you get using subnets for this office?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 324 (ET: BIBM)]*
 
-         192.168.1.0/26  ->  mask 255.255.255.192 , 62 hosts
-         (even though the Class C default is /24)
-   ```
+Answer:
 
-   Why the pattern is easy to remember
-   ```
-      Class A : 1 octet  of network  ->  255.0.0.0
-      Class B : 2 octets of network  ->  255.255.0.0
-      Class C : 3 octets of network  ->  255.255.255.0
+   What is a subnet
+   - A subnet is a smaller logical network created by dividing a larger IP network. Bits are borrowed from the host portion and added to the network portion, so one address block serves several separate segments.
+   - Example: 192.168.1.0/24 split into four /26 subnets, one per department.
 
-      The class number and the octet count run together:
-      A = 1 , B = 2 , C = 3.
-   ```
+   Benefits for an office network
+   - Smaller broadcast domains – ARP and other broadcasts stay inside one department instead of flooding every PC, which reduces congestion.
+   - Better performance – less unnecessary traffic on each segment.
+   - Security and isolation – Accounts can be separated from Sales, and an ACL on the router controls what passes between them. A problem in one subnet does not spread.
+   - Easier troubleshooting – an IP address immediately tells you which department and floor a machine belongs to.
+   - Efficient address use – VLSM gives each department only as many addresses as it needs.
+   - Simpler policy and management – QoS, firewall rules and DHCP scopes can be applied per subnet.
+   - Scalability – a new department is added as a new subnet without renumbering the whole office.
 
-   Points to note
-   - Classes **D (224–239)** and **E (240–255)** have **no default mask** at all, because they are not used for ordinary host addressing — D is multicast and E is reserved.
-   - **127.x.x.x is loopback**, which is why Class A stops at 126 rather than 127.
+   What a subnet buys you
+   ![A single network block divided into several smaller subnets, each with its own address range and broadcast domain](images/subnetting-example.webp)
 
-7. **What is the primary motivation for classful IP address to classless IP addressing?** *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 compact it 316 (ET: N/A)]*
+   *Three practical benefits: broadcast traffic is confined to a smaller group, departments can be isolated from one another, and addresses stop being wasted on links that need only a handful. (Diagram: GeeksforGeeks, "Introduction of Subnetting".)*
 
-Answer: The primary motivation was the rapid `exhaustion of IPv4 address space caused by the wastage built into classful addressing`.
-
-   The problem with classful addressing
-   - Only three block sizes existed: /8 (16.7 million hosts), /16 (65,534) and /24 (254).
-   - An organisation needing 500 hosts could not use a Class C, so it received a full Class B and wasted more than 64,000 addresses.
-   - An organisation needing 300 hosts had the same problem.
-   - Millions of addresses were allocated but never used.
-
-   Secondary motivation – routing table explosion
-   - Every allocated network needed its own routing table entry. Backbone routers were running out of memory and lookup time.
-
-   How classless (CIDR) addressing solved it
-   - Any prefix length from /0 to /32 is allowed, so a block can be sized to actual need — 500 hosts get a /23 (510 hosts) instead of a /16.
-   - VLSM lets different subnets of the same network use different mask lengths.
-   - Route aggregation (supernetting) merges many small blocks into one advertisement, shrinking global routing tables.
-   - Standardised in RFC 1519 (1993), together with NAT and later IPv6 as the long-term fix.
-
-8. **Write down the Public and Private IPv4 address for Class A, Class B and Class C.** *[NSDA Assistant Maintenance Engineer 11.05.2024 compact it 384 (ET: N/A)]*
+9. **Write down the Public and Private IPv4 address for Class A, Class B and Class C.** *[NSDA Assistant Maintenance Engineer 11.05.2024 compact it 384 (ET: N/A)]*
 
    Answer: Every class has a **public** (internet-routable) range and a reserved **private** block carved out of it by **RFC 1918**.
 
@@ -4733,28 +4841,6 @@ Answer: The primary motivation was the rapid `exhaustion of IPv4 address space c
    Points to note
    - A packet arriving **from the internet** with a private source address is **spoofed** and should be dropped — routers call this bogon filtering.
    - IPv6 has no NAT and no shortage: its equivalent of a private range is the **Unique Local Address** block `FC00::/7`.
-
-9. **(b) What is a subnet? What benefits will you get using subnets for this office?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 324 (ET: BIBM)]*
-
-Answer:
-
-   What is a subnet
-   - A subnet is a smaller logical network created by dividing a larger IP network. Bits are borrowed from the host portion and added to the network portion, so one address block serves several separate segments.
-   - Example: 192.168.1.0/24 split into four /26 subnets, one per department.
-
-   Benefits for an office network
-   - Smaller broadcast domains – ARP and other broadcasts stay inside one department instead of flooding every PC, which reduces congestion.
-   - Better performance – less unnecessary traffic on each segment.
-   - Security and isolation – Accounts can be separated from Sales, and an ACL on the router controls what passes between them. A problem in one subnet does not spread.
-   - Easier troubleshooting – an IP address immediately tells you which department and floor a machine belongs to.
-   - Efficient address use – VLSM gives each department only as many addresses as it needs.
-   - Simpler policy and management – QoS, firewall rules and DHCP scopes can be applied per subnet.
-   - Scalability – a new department is added as a new subnet without renumbering the whole office.
-
-   What a subnet buys you
-   ![A single network block divided into several smaller subnets, each with its own address range and broadcast domain](images/subnetting-example.webp)
-
-   *Three practical benefits: broadcast traffic is confined to a smaller group, departments can be isolated from one another, and addresses stop being wasted on links that need only a handful. (Diagram: GeeksforGeeks, "Introduction of Subnetting".)*
 
 10. **Write Class A private IP range.** *[BARI Assistant Maintenance Engineer 10.05.2024 compact it 1461 (ET: N/A)]*
 
@@ -4817,7 +4903,78 @@ Answer:
    - 16.7 million addresses in one block — **nearly four times the size of the other two private ranges combined**.
    - It is still a **private** range: these addresses never appear on the public internet, and NAT must translate them on the way out.
 
-11. **(খ) Classful এবং Classless IP address এর পার্থক্য কী? নিচের IP গুলোর Class নির্ণয় করুন।** *[প্রাসঙ্গিক টেকনিক্যাল, বিষয় কোড: ১০৫, মান: ৮০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
+11. **Mention the public and private address ranges of IPv4 for class A, class B and class C.** *[National Skills Development Authority – NSDA Post: Assistant Programmer; Date: 10 March, 2024 Exam Taker: NSDA; Total:100 GK:60, T:40 [bitbox it book 378]]*
+
+   Answer:
+
+   | Class | Full range | **Private range** (RFC 1918) | **Public range** |
+   |---|---|---|---|
+   | **A** | 1.0.0.0 – 126.255.255.255 | **10.0.0.0 – 10.255.255.255** | 1.0.0.0 – 9.255.255.255 and 11.0.0.0 – 126.255.255.255 |
+   | **B** | 128.0.0.0 – 191.255.255.255 | **172.16.0.0 – 172.31.255.255** | 128.0.0.0 – 172.15.255.255 and 172.32.0.0 – 191.255.255.255 |
+   | **C** | 192.0.0.0 – 223.255.255.255 | **192.168.0.0 – 192.168.255.255** | 192.0.0.0 – 192.167.255.255 and 192.169.0.0 – 223.255.255.255 |
+
+   **The reserved blocks carved out of these ranges**
+   ```
+      0.0.0.0/8        "this network" - used before a host
+                       has an address of its own
+      127.0.0.0/8      LOOPBACK (127.0.0.1 = localhost) -
+                       which is why Class A stops at 126
+      169.254.0.0/16   APIPA / link-local - self-assigned
+                       when DHCP fails
+      224.0.0.0/4      Class D, multicast
+      240.0.0.0/4      Class E, reserved
+      255.255.255.255  limited broadcast
+   ```
+
+   **Public versus private**
+
+   | Point | Public | Private |
+   |---|---|---|
+   | Routed on the internet? | **Yes** | **No** |
+   | Assigned by | **IANA** → RIR → ISP | Anyone, internally |
+   | Globally unique? | **Yes** | No — reused everywhere |
+   | Cost | Leased | Free |
+   | Reaches the internet by | Directly | **NAT** |
+
+   How they work together
+   ```
+      Office LAN :  192.168.1.10 , .11 , .12 , ...
+                             |
+                             v
+                   +--------------------+
+                   |     NAT router     |
+                   +--------------------+
+                             |
+      Internet   :     203.112.45.67     (one public address)
+
+      Hundreds of private hosts share a single public address.
+      This is what kept IPv4 usable long past exhaustion.
+   ```
+
+   Points to note
+   - Only **172.16 through 172.31** is private in Class B — `172.15.x.x` and `172.32.x.x` are public. That single detail is the most commonly examined point in this topic.
+   - A packet arriving from the internet with a **private source address** is spoofed and should be dropped (bogon filtering).
+
+12. **What is the primary motivation for classful IP address to classless IP addressing?** *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 compact it 316 (ET: N/A)]*
+
+Answer: The primary motivation was the rapid `exhaustion of IPv4 address space caused by the wastage built into classful addressing`.
+
+   The problem with classful addressing
+   - Only three block sizes existed: /8 (16.7 million hosts), /16 (65,534) and /24 (254).
+   - An organisation needing 500 hosts could not use a Class C, so it received a full Class B and wasted more than 64,000 addresses.
+   - An organisation needing 300 hosts had the same problem.
+   - Millions of addresses were allocated but never used.
+
+   Secondary motivation – routing table explosion
+   - Every allocated network needed its own routing table entry. Backbone routers were running out of memory and lookup time.
+
+   How classless (CIDR) addressing solved it
+   - Any prefix length from /0 to /32 is allowed, so a block can be sized to actual need — 500 hosts get a /23 (510 hosts) instead of a /16.
+   - VLSM lets different subnets of the same network use different mask lengths.
+   - Route aggregation (supernetting) merges many small blocks into one advertisement, shrinking global routing tables.
+   - Standardised in RFC 1519 (1993), together with NAT and later IPv6 as the long-term fix.
+
+13. **(খ) Classful এবং Classless IP address এর পার্থক্য কী? নিচের IP গুলোর Class নির্ণয় করুন।** *[প্রাসঙ্গিক টেকনিক্যাল, বিষয় কোড: ১০৫, মান: ৮০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
 i) 00000001 00001011 00001011 11101111
 ii) 211.10.15.4
 
@@ -4856,7 +5013,7 @@ ii) 211.10.15.4
    1111xxxx  240 – 255  Class E (reserved)
    ```
 
-12. **Write down the basic differences of the following:**
+14. **Write down the basic differences of the following:**
    **(i) Public vs Private IP address** *[Rupali Bank Ltd. Assistant Network Engineer 04.11.2023 compact it 534 (ET: MIST)]*
 
    Answer: Public vs Private IP address
@@ -4874,7 +5031,7 @@ ii) 211.10.15.4
 
    - How they work together: a home router holds one public IP on its WAN side and hands out private IPs on the LAN side. NAT translates between them, which is a major reason IPv4 has lasted so long.
 
-13. **Convert the decimal IP address 192.168.101.5 into binary IP address. Fill-up the following in tabular form:** *[Rupali Bank Ltd. Assistant Network Engineer 04.11.2023 compact it 539 (ET: MIST)]*
+15. **Convert the decimal IP address 192.168.101.5 into binary IP address. Fill-up the following in tabular form:** *[Rupali Bank Ltd. Assistant Network Engineer 04.11.2023 compact it 539 (ET: MIST)]*
 
 | Address Class | First Octet Decimal Range | Example of IP Address (IPA) | Network ID of IPA | Host ID of IPA |
 |---|---|---|---|---|
@@ -4905,7 +5062,7 @@ Completed table
    - Class A uses 1 octet for the network and 3 for hosts, Class B uses 2 and 2, Class C uses 3 and 1.
    - 127 is skipped because 127.0.0.0/8 is reserved for loopback.
 
-14. **What is IP address? Explain the necessity of IP address in network?** *[Pubali Bank Limited Hardware Engineer 18.03.2023 compact it 564 (ET: N/A)]*
+16. **What is IP address? Explain the necessity of IP address in network?** *[Pubali Bank Limited Hardware Engineer 18.03.2023 compact it 564 (ET: N/A)]*
 
 Answer:
 
@@ -4928,36 +5085,7 @@ Answer:
 
    *Every IPv4 address answers two questions at once: **which network** am I on (the network ID) and **which machine** on it am I (the host ID). The mask is what tells a router where to draw the line. (Diagram: GeeksforGeeks, "Introduction of Classful IP Addressing".)*
 
-15. **What is subnet mask? Why it is used?** *[Mongla Port Authority Assistant Programmer 2023 compact it 573 (ET: N/A)]*
-
-Answer:
-
-   What is a subnet mask
-   - A 32-bit number used together with an IP address to separate the network portion from the host portion.
-   - Continuous 1s mark the network bits, continuous 0s mark the host bits. Example: 255.255.255.0 = /24 = 11111111.11111111.11111111.00000000.
-   - The device performs a bitwise AND of the IP address and the mask to get the network address.
-
-   Why it is used
-   - To find the network address – AND the IP with the mask. This is how a host knows which network it belongs to.
-   - To decide local or remote delivery – the sender ANDs both its own IP and the destination IP with the mask. If the results match, it sends the frame directly; if not, it sends the packet to the default gateway.
-   - To enable subnetting – borrowing host bits into the mask splits one network into many, cutting broadcast traffic and improving security.
-   - To calculate capacity – the mask fixes the number of usable hosts, 2^h − 2.
-   - To support VLSM and CIDR – different masks on different segments avoid address wastage.
-   - To let routers work – routing table lookups use the longest matching prefix, which is a mask comparison.
-
-   Example
-   ```
-   IP      192.168.1.10   -> 11000000.10101000.00000001.00001010
-   Mask    255.255.255.0  -> 11111111.11111111.11111111.00000000
-   AND     192.168.1.0    -> the network address
-   ```
-
-   What the mask is for
-   ![An IPv4 address with its network portion and host portion marked, and the subnet mask aligned beneath showing ones over the network bits and zeros over the host bits](images/ipv4-network-id-host-id.webp)
-
-   *A router ANDs the destination address with the mask. The result is the network address, and that is what it looks up in the routing table — which is the whole reason the mask exists. (Diagram: GeeksforGeeks, "Introduction of Classful IP Addressing".)*
-
-16. **What is private IP range class A, B and C with maximum host of each class?** *[BREB Assistant Programmer 18.02.2023 compact it 470 (ET: N/A)]*
+17. **What is private IP range class A, B and C with maximum host of each class?** *[BREB Assistant Programmer 18.02.2023 compact it 470 (ET: N/A)]*
 
 Answer: These three blocks are reserved by **RFC 1918**. They can be used freely inside any organisation, are never routed on the public internet, and need **NAT** to reach the outside world.
 
@@ -4985,88 +5113,34 @@ Answer: These three blocks are reserved by **RFC 1918**. They can be used freely
    - 169.254.0.0/16 (APIPA) and 127.0.0.0/8 (loopback) are also non-routable, but they are **not** RFC 1918 private ranges.
    - Why private addresses exist: IPv4 has only about 4.3 billion addresses. Letting every organisation reuse the same internal numbers, and sharing one public address through NAT, is what kept IPv4 alive.
 
-17. **In IPv4 show the network address and host address range of class A, B and C.** *[NSDA Assistant Programmer Date: 04-03-2022 compact it 656 (ET: N/A)]*
+18. **What is subnet mask? Why it is used?** *[Mongla Port Authority Assistant Programmer 2023 compact it 573 (ET: N/A)]*
 
 Answer:
 
-| Class | First octet | Network address range | Default mask | Host address range within a network | Networks | Hosts per network |
-|---|---|---|---|---|---|---|
-| A | 1 – 126 | 1.0.0.0 – 126.0.0.0 | 255.0.0.0 (/8) | x.0.0.1 – x.255.255.254 | 2^7 − 2 = 126 | 2^24 − 2 = 16,777,214 |
-| B | 128 – 191 | 128.0.0.0 – 191.255.0.0 | 255.255.0.0 (/16) | x.y.0.1 – x.y.255.254 | 2^14 = 16,384 | 2^16 − 2 = 65,534 |
-| C | 192 – 223 | 192.0.0.0 – 223.255.255.0 | 255.255.255.0 (/24) | x.y.z.1 – x.y.z.254 | 2^21 = 2,097,152 | 2^8 − 2 = 254 |
+   What is a subnet mask
+   - A 32-bit number used together with an IP address to separate the network portion from the host portion.
+   - Continuous 1s mark the network bits, continuous 0s mark the host bits. Example: 255.255.255.0 = /24 = 11111111.11111111.11111111.00000000.
+   - The device performs a bitwise AND of the IP address and the mask to get the network address.
 
-   Notes
-   - 127.0.0.0/8 is missing from Class A because it is reserved for loopback.
-   - Class A network count is 2^7 − 2 because network 0 and network 127 are not usable.
-   - Class D (224–239) is multicast and Class E (240–255) is reserved, so neither has a host range.
-   - In every class the all-zeros host part is the network address and the all-ones host part is the broadcast address, which is why 2 is subtracted.
+   Why it is used
+   - To find the network address – AND the IP with the mask. This is how a host knows which network it belongs to.
+   - To decide local or remote delivery – the sender ANDs both its own IP and the destination IP with the mask. If the results match, it sends the frame directly; if not, it sends the packet to the default gateway.
+   - To enable subnetting – borrowing host bits into the mask splits one network into many, cutting broadcast traffic and improving security.
+   - To calculate capacity – the mask fixes the number of usable hosts, 2^h − 2.
+   - To support VLSM and CIDR – different masks on different segments avoid address wastage.
+   - To let routers work – routing table lookups use the longest matching prefix, which is a mask comparison.
 
-18. **Mention the maximum number of networks and hosts used in Class A, B and C networks.** *[NSDA Assistant Maintenance Engineer Date: 04-03-2022 compact it 659 (ET: N/A)]*
-
-   Answer:
-
-   | Class | Network bits | **Maximum networks** | Host bits | **Maximum hosts per network** |
-   |---|---|---|---|---|
-   | **A** | 8 (7 usable) | **126** | 24 | **16,777,214** |
-   | **B** | 16 (14 usable) | **16,384** | 16 | **65,534** |
-   | **C** | 24 (21 usable) | **2,097,152** | 8 | **254** |
-
-   **How the network counts are worked out**
+   Example
    ```
-      CLASS A :  first bit is fixed at 0, so only 7 of the 8
-                 network bits are free.
-                 2^7 = 128 , minus 0.x.x.x (reserved) and
-                 127.x.x.x (loopback)  ->  126 networks
-
-      CLASS B :  first two bits fixed at 10, so 14 of the 16
-                 network bits are free.
-                 2^14 = 16,384 networks
-
-      CLASS C :  first three bits fixed at 110, so 21 of the 24
-                 network bits are free.
-                 2^21 = 2,097,152 networks
+   IP      192.168.1.10   -> 11000000.10101000.00000001.00001010
+   Mask    255.255.255.0  -> 11111111.11111111.11111111.00000000
+   AND     192.168.1.0    -> the network address
    ```
 
-   **How the host counts are worked out**
-   ```
-      Hosts = 2^(host bits) - 2
+   What the mask is for
+   ![An IPv4 address with its network portion and host portion marked, and the subnet mask aligned beneath showing ones over the network bits and zeros over the host bits](images/ipv4-network-id-host-id.webp)
 
-      The -2 removes the two addresses that can never be
-      assigned to a device :
-         all host bits 0  ->  the NETWORK ID
-         all host bits 1  ->  the BROADCAST address
-
-      Class A :  2^24 - 2  =  16,777,214
-      Class B :  2^16 - 2  =      65,534
-      Class C :  2^8  - 2  =         254
-   ```
-
-   The trade-off, seen in one line
-   ```
-      FEW networks , MANY hosts each   <--  Class A
-      MANY networks , FEW hosts each   <--  Class C
-
-      Class A x hosts :    126 x 16,777,214  ~=  2.1 billion
-      Class B x hosts : 16,384 x 65,534      ~=  1.07 billion
-      Class C x hosts : 2,097,152 x 254      ~=  0.53 billion
-
-      Together with D and E they account for all 2^32 addresses.
-   ```
-
-   **Why classful addressing was abandoned**
-   ```
-      An organisation needing 300 hosts had to take a whole
-      Class B - 65,534 addresses - and waste 65,000 of them,
-      because a Class C's 254 was not enough.
-
-      CIDR replaced the fixed /8, /16 and /24 with ANY prefix
-      length, so that organisation now takes a /23 (510 hosts)
-      and wastes almost nothing.
-   ```
-
-   Points to note
-   - The leading-bit pattern is what fixes everything: **0 for A, 10 for B, 110 for C, 1110 for D, 1111 for E.**
-   - Class A loses two networks (0 and 127); B and C lose none, which is why only A's count has a "−2".
+   *A router ANDs the destination address with the mask. The result is the network address, and that is what it looks up in the routing table — which is the whole reason the mask exists. (Diagram: GeeksforGeeks, "Introduction of Classful IP Addressing".)*
 
 19. **What is the range of IPv4 address class A, B and C?** *[DESCO Assistant Engineer (CSE) 10.09.2022 compact it 699 (ET: BUET)]*
 
@@ -5168,7 +5242,90 @@ Answer:
    - Classes **D and E have no default mask**, because they are not used for host addressing — D is multicast, E is reserved.
    - A valid mask is always a **run of 1s followed by a run of 0s**, so each octet can only be 0, 128, 192, 224, 240, 248, 252, 254 or 255. Anything else is not a mask.
 
-21. **What is Public and Private IP?** *[IDRA Assistant Network Administrator 2022 compact it 728 (ET: N/A)]*
+21. **In IPv4 show the network address and host address range of class A, B and C.** *[NSDA Assistant Programmer Date: 04-03-2022 compact it 656 (ET: N/A)]*
+
+Answer:
+
+| Class | First octet | Network address range | Default mask | Host address range within a network | Networks | Hosts per network |
+|---|---|---|---|---|---|---|
+| A | 1 – 126 | 1.0.0.0 – 126.0.0.0 | 255.0.0.0 (/8) | x.0.0.1 – x.255.255.254 | 2^7 − 2 = 126 | 2^24 − 2 = 16,777,214 |
+| B | 128 – 191 | 128.0.0.0 – 191.255.0.0 | 255.255.0.0 (/16) | x.y.0.1 – x.y.255.254 | 2^14 = 16,384 | 2^16 − 2 = 65,534 |
+| C | 192 – 223 | 192.0.0.0 – 223.255.255.0 | 255.255.255.0 (/24) | x.y.z.1 – x.y.z.254 | 2^21 = 2,097,152 | 2^8 − 2 = 254 |
+
+   Notes
+   - 127.0.0.0/8 is missing from Class A because it is reserved for loopback.
+   - Class A network count is 2^7 − 2 because network 0 and network 127 are not usable.
+   - Class D (224–239) is multicast and Class E (240–255) is reserved, so neither has a host range.
+   - In every class the all-zeros host part is the network address and the all-ones host part is the broadcast address, which is why 2 is subtracted.
+
+22. **Mention the maximum number of networks and hosts used in Class A, B and C networks.** *[NSDA Assistant Maintenance Engineer Date: 04-03-2022 compact it 659 (ET: N/A)]*
+
+   Answer:
+
+   | Class | Network bits | **Maximum networks** | Host bits | **Maximum hosts per network** |
+   |---|---|---|---|---|
+   | **A** | 8 (7 usable) | **126** | 24 | **16,777,214** |
+   | **B** | 16 (14 usable) | **16,384** | 16 | **65,534** |
+   | **C** | 24 (21 usable) | **2,097,152** | 8 | **254** |
+
+   **How the network counts are worked out**
+   ```
+      CLASS A :  first bit is fixed at 0, so only 7 of the 8
+                 network bits are free.
+                 2^7 = 128 , minus 0.x.x.x (reserved) and
+                 127.x.x.x (loopback)  ->  126 networks
+
+      CLASS B :  first two bits fixed at 10, so 14 of the 16
+                 network bits are free.
+                 2^14 = 16,384 networks
+
+      CLASS C :  first three bits fixed at 110, so 21 of the 24
+                 network bits are free.
+                 2^21 = 2,097,152 networks
+   ```
+
+   **How the host counts are worked out**
+   ```
+      Hosts = 2^(host bits) - 2
+
+      The -2 removes the two addresses that can never be
+      assigned to a device :
+         all host bits 0  ->  the NETWORK ID
+         all host bits 1  ->  the BROADCAST address
+
+      Class A :  2^24 - 2  =  16,777,214
+      Class B :  2^16 - 2  =      65,534
+      Class C :  2^8  - 2  =         254
+   ```
+
+   The trade-off, seen in one line
+   ```
+      FEW networks , MANY hosts each   <--  Class A
+      MANY networks , FEW hosts each   <--  Class C
+
+      Class A x hosts :    126 x 16,777,214  ~=  2.1 billion
+      Class B x hosts : 16,384 x 65,534      ~=  1.07 billion
+      Class C x hosts : 2,097,152 x 254      ~=  0.53 billion
+
+      Together with D and E they account for all 2^32 addresses.
+   ```
+
+   **Why classful addressing was abandoned**
+   ```
+      An organisation needing 300 hosts had to take a whole
+      Class B - 65,534 addresses - and waste 65,000 of them,
+      because a Class C's 254 was not enough.
+
+      CIDR replaced the fixed /8, /16 and /24 with ANY prefix
+      length, so that organisation now takes a /23 (510 hosts)
+      and wastes almost nothing.
+   ```
+
+   Points to note
+   - The leading-bit pattern is what fixes everything: **0 for A, 10 for B, 110 for C, 1110 for D, 1111 for E.**
+   - Class A loses two networks (0 and 127); B and C lose none, which is why only A's count has a "−2".
+
+23. **What is Public and Private IP?** *[IDRA Assistant Network Administrator 2022 compact it 728 (ET: N/A)]*
 
 Answer:
 
@@ -5193,7 +5350,7 @@ Answer:
    ```
    - NAT rewrites the private source address to the router's public address on the way out, and reverses it on the way back. This lets hundreds of private hosts share one public address, which slowed IPv4 exhaustion, and it also hides internal hosts, giving a basic layer of security.
 
-22. **৯. ক্লাস C এর ডিফল্ট সাবনেট মাস্ক কত?** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 compact it 941 (ET: N/A)]*
+24. **৯. ক্লাস C এর ডিফল্ট সাবনেট মাস্ক কত?** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 compact it 941 (ET: N/A)]*
 
    Answer: ক্লাস C-এর ডিফল্ট সাবনেট মাস্ক হলো **`255.255.255.0`**, অর্থাৎ **`/24`**।
 
@@ -5238,7 +5395,7 @@ Answer:
    - ক্লাস **D (২২৪–২৩৯)** ও **E (২৪০–২৫৫)**-এর কোনো ডিফল্ট মাস্ক নেই — D হলো multicast, আর E সংরক্ষিত।
    - **১২৭.x.x.x হলো loopback**, এ কারণেই ক্লাস A ১২৭-এ নয়, ১২৬-এ শেষ হয়।
 
-23. **What is private IP? List the class B private IP.** *[Bangladesh Television Assistant Programmer 2019 compact it 1066 (ET: N/A)]*
+25. **What is private IP? List the class B private IP.** *[Bangladesh Television Assistant Programmer 2019 compact it 1066 (ET: N/A)]*
 
 Answer:
 
@@ -5276,7 +5433,7 @@ Answer:
    - This block is the one most used by large companies and by Docker's default bridge network.
    - A private address is not the same as a loopback address (127.0.0.0/8) or an APIPA address (169.254.0.0/16), although none of the three is routable on the internet.
 
-24. **Identify the IP address: (i) 192.168.1.1 (ii) 1.1.191.168** *[DESCO Sub-Assistant Engineer (CSE) 2019 compact it 1119 (ET: BUET)]*
+26. **Identify the IP address: (i) 192.168.1.1 (ii) 1.1.191.168** *[DESCO Sub-Assistant Engineer (CSE) 2019 compact it 1119 (ET: BUET)]*
 
    Answer:
 
@@ -5331,7 +5488,7 @@ Answer:
    - `1.1.1.1` (very close to the second address) is the well-known **Cloudflare public DNS resolver** — a reminder that the 1.x.x.x block is genuinely public and in use.
    - **Always read the first octet first.** It settles the class, the default mask, and whether the address is private, before any other part of the address is even looked at.
 
-25. **Write 3 private IP address range.** *[Dutch Bangla Bank Assistant Network/Hardware Engineer 2019 compact it 1160 (ET: BUET)]*
+27. **Write 3 private IP address range.** *[Dutch Bangla Bank Assistant Network/Hardware Engineer 2019 compact it 1160 (ET: BUET)]*
 
 Answer: The three private address ranges are defined by **RFC 1918**.
 
@@ -5359,7 +5516,7 @@ Answer: The three private address ranges are defined by **RFC 1918**.
    - `127.0.0.0/8` is loopback, also not private in the RFC 1918 sense.
    - In Class B remember the limits: 172.**16** to 172.**31** only.
 
-26. **Explain why subnet mask is used?** *[Multiple Ministry Assistant Programmer 2017 compact it 1232-1233 (ET: N/A)]*
+28. **Explain why subnet mask is used?** *[Multiple Ministry Assistant Programmer 2017 compact it 1232-1233 (ET: N/A)]*
 
 Answer: A subnet mask is used because an IP address alone does not say where the network part ends and the host part begins. The mask supplies that split, and everything below depends on it.
 
@@ -5387,119 +5544,42 @@ Answer: A subnet mask is used because an IP address alone does not say where the
 
    *Without the mask an address is just 32 bits — the mask is what turns it into "this network, that host". (Diagram: GeeksforGeeks, "Introduction of Classful IP Addressing".)*
 
-27. **Write down the Private IP address ranges of Class A, Class B, and Class C.** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 240]]*
-
-   Answer: Defined under **RFC 1918**, these ranges are reserved for internal networks and are **never routed on the public internet**.
-
-   | Class | Private IP address range | CIDR prefix | Mask | Total addresses |
-   |---|---|---|---|---|
-   | **A** | **10.0.0.0 – 10.255.255.255** | 10.0.0.0/8 | 255.0.0.0 | 16,777,216 |
-   | **B** | **172.16.0.0 – 172.31.255.255** | 172.16.0.0/12 | 255.240.0.0 | 1,048,576 |
-   | **C** | **192.168.0.0 – 192.168.255.255** | 192.168.0.0/16 | 255.255.0.0 | 65,536 |
-
-   **Why each prefix is what it is**
-   ```
-      Class A :  the whole of 10.x.x.x
-                 first octet fixed  ->  /8
-
-      Class B :  172.16 through 172.31 = 16 networks
-                 16 = 2^4 , so 4 bits freed from /16  ->  /12
-
-      Class C :  the whole of 192.168.x.x = 256 networks
-                 first two octets fixed  ->  /16
-   ```
-
-   **The Class B range is the one examiners test**
-   ```
-      172.15.0.1   ->  PUBLIC
-      172.16.0.1   ->  private
-      172.31.0.1   ->  private
-      172.32.0.1   ->  PUBLIC
-
-      Unlike 10.x and 192.168.x, this block does NOT cover the
-      whole first octet - only 16 of the 256 possible second
-      octets.
-   ```
-
-   Where each is used
-
-   | Range | Typical user |
-   |---|---|
-   | 10.0.0.0/8 | Large enterprises, data centres, cloud VPCs, mobile carriers |
-   | 172.16.0.0/12 | Medium organisations; Docker's default bridge network |
-   | 192.168.0.0/16 | Home and small-office routers (192.168.0.1 / 192.168.1.1) |
-
-   **Why they exist**
-   ```
-      IPv4 has only 2^32 = 4.3 billion addresses.
-
-      RFC 1918 lets every organisation reuse the same internal
-      addresses and share a few public ones through NAT.
-      Millions of homes use 192.168.1.1 simultaneously without
-      any conflict.
-
-      Without this, IPv4 would have been exhausted in the 1990s.
-   ```
-
-   Points to note
-   - **169.254.0.0/16 (APIPA)** is reserved but is **not** an RFC 1918 private range. A host gives itself one of these only when DHCP has failed — so seeing it is a diagnostic, not a design choice.
-   - IPv6's equivalent is the **Unique Local Address** block `FC00::/7`, but IPv6 has so many addresses that NAT is not needed.
-
-28. **Mention the public and private address ranges of IPv4 for class A, class B and class C.** *[National Skills Development Authority – NSDA Post: Assistant Programmer; Date: 10 March, 2024 Exam Taker: NSDA; Total:100 GK:60, T:40 [bitbox it book 378]]*
-
-   Answer:
-
-   | Class | Full range | **Private range** (RFC 1918) | **Public range** |
-   |---|---|---|---|
-   | **A** | 1.0.0.0 – 126.255.255.255 | **10.0.0.0 – 10.255.255.255** | 1.0.0.0 – 9.255.255.255 and 11.0.0.0 – 126.255.255.255 |
-   | **B** | 128.0.0.0 – 191.255.255.255 | **172.16.0.0 – 172.31.255.255** | 128.0.0.0 – 172.15.255.255 and 172.32.0.0 – 191.255.255.255 |
-   | **C** | 192.0.0.0 – 223.255.255.255 | **192.168.0.0 – 192.168.255.255** | 192.0.0.0 – 192.167.255.255 and 192.169.0.0 – 223.255.255.255 |
-
-   **The reserved blocks carved out of these ranges**
-   ```
-      0.0.0.0/8        "this network" - used before a host
-                       has an address of its own
-      127.0.0.0/8      LOOPBACK (127.0.0.1 = localhost) -
-                       which is why Class A stops at 126
-      169.254.0.0/16   APIPA / link-local - self-assigned
-                       when DHCP fails
-      224.0.0.0/4      Class D, multicast
-      240.0.0.0/4      Class E, reserved
-      255.255.255.255  limited broadcast
-   ```
-
-   **Public versus private**
-
-   | Point | Public | Private |
-   |---|---|---|
-   | Routed on the internet? | **Yes** | **No** |
-   | Assigned by | **IANA** → RIR → ISP | Anyone, internally |
-   | Globally unique? | **Yes** | No — reused everywhere |
-   | Cost | Leased | Free |
-   | Reaches the internet by | Directly | **NAT** |
-
-   How they work together
-   ```
-      Office LAN :  192.168.1.10 , .11 , .12 , ...
-                             |
-                             v
-                   +--------------------+
-                   |     NAT router     |
-                   +--------------------+
-                             |
-      Internet   :     203.112.45.67     (one public address)
-
-      Hundreds of private hosts share a single public address.
-      This is what kept IPv4 usable long past exhaustion.
-   ```
-
-   Points to note
-   - Only **172.16 through 172.31** is private in Class B — `172.15.x.x` and `172.32.x.x` are public. That single detail is the most commonly examined point in this topic.
-   - A packet arriving from the internet with a **private source address** is spoofed and should be dropped (bogon filtering).
-
 ### IP Addressing Fundamentals & Special Addresses (12)
 
-1. **Mapping between MAC to IP address?** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1451 (ET: N/A)]*
+#### Previous Year Questions (12)
+
+1. **Complete the following table by identifying the source IP address and destination IP address of each packet (P1-P5) based on the network diagram.** *[BPDB Assistant Engineer (CSE) 09.10.2026 (ET: N/A)]*
+
+    ```
+                                          [PC] 192.168.0.18
+                                                |
+                                           Process 4
+                                                v
+       [PC] 192.168.0.10 --- Process 1 --> [Switch] 192.168.0.15
+                         <-- Process 5 ---       |
+                                           Process 2
+                                                v
+                                        (Server) 192.168.0.17
+                                                |
+                                           Process 3
+                                                v
+                                          [PC] 192.168.0.19
+    ```
+
+    Answer: Each packet carries the IP of the device where the arrow starts as the source address, and the IP of the device the arrowhead points to as the destination address. Reading the five arrows of the diagram:  <!-- verify -->
+
+    | Packet | Source IP | Destination IP |
+    |---|---|---|
+    | P1 | 192.168.0.10 | 192.168.0.15 |
+    | P2 | 192.168.0.15 | 192.168.0.17 |
+    | P3 | 192.168.0.17 | 192.168.0.19 |
+    | P4 | 192.168.0.18 | 192.168.0.15 |
+    | P5 | 192.168.0.15 | 192.168.0.10 |
+
+    - All five devices are inside the same 192.168.0.0/24 private network, so the packets are delivered directly, without a router or NAT.
+    - The source and destination IP addresses sit in the IP (network layer) header and do not change while the packet stays in this LAN; only the MAC addresses change at each hop.
+
+2. **Mapping between MAC to IP address?** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1451 (ET: N/A)]*
 
 Answer: Mapping an IP address to a MAC address is done by `ARP` (Address Resolution Protocol); mapping a MAC address to an IP address is done by `RARP` (Reverse ARP), now replaced in practice by BOOTP and DHCP.
 
@@ -5520,8 +5600,7 @@ Answer: Mapping an IP address to a MAC address is done by `ARP` (Address Resolut
 
    - Related protocols: Proxy ARP (a router answers on behalf of another host), Gratuitous ARP (announces its own mapping), and NDP, which replaces ARP in IPv6.
 
-2. **How many bits are in a MAC address?** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1451 (ET: N/A)]*
-
+3. **How many bits are in a MAC address?** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1451 (ET: N/A)]*
 
    Answer: A MAC address is **48 bits** long, that is **6 bytes**.
 
@@ -5578,32 +5657,7 @@ Answer: Mapping an IP address to a MAC address is done by `ARP` (Address Resolut
    - The MAC address is also called the **physical address**, **hardware address** or **burned-in address (BIA)**.
    - It can be changed in software (**MAC spoofing**), which is why MAC-based access control is weak on its own.
 
-3. **Local loopback address কি? কোন কমান্ড ব্যবহার করে কানেক্টিভিটি টেস্ট করা হয়?** *[BTCL - Junior Assistant Manager ( Technical) 05.04.2024 compact it 383 (ET: BUET)]*
-
-Answer:
-
-   Local loopback address
-   - The loopback address is `127.0.0.1` (the whole block 127.0.0.0/8 is reserved). Its hostname is `localhost`.
-   - Packets sent to it never leave the machine — they are looped back inside the TCP/IP stack by the software.
-   - Uses: testing whether the TCP/IP stack and NIC driver are working, testing a locally running server (for example `http://127.0.0.1:8080`), and development work before deployment.
-   - In IPv6 the loopback address is `::1`.
-
-   Connectivity test command
-   - `ping` is the command used, for example `ping 127.0.0.1` or `ping 8.8.8.8`.
-   - ping uses ICMP Echo Request and Echo Reply messages, and reports round-trip time and packet loss.
-
-Other useful commands
-
-| Command | Purpose |
-|---|---|
-| `ping` | Basic reachability and round-trip time |
-| `tracert` (Windows) / `traceroute` (Linux) | Shows every router along the path |
-| `ipconfig` / `ifconfig` | Shows the local IP configuration |
-| `nslookup` / `dig` | DNS name resolution test |
-| `netstat` | Active connections and listening ports |
-
 4. **Write Command for check LAN connecte?** *[BARI Assistant Maintenance Engineer 10.05.2024 compact it 1462 (ET: N/A)]*
-
 
    Answer: The command normally used is **`ping`**.
    ```
@@ -5651,8 +5705,31 @@ Other useful commands
    - A **failed ping does not always mean the host is down** — many firewalls block ICMP. Use `telnet host port` or `nmap` to test a specific service instead.
    - `ping` is the single most useful network diagnostic there is, and it works identically on Windows, Linux and macOS.
 
-5. **How many bits need to identify an IP address in IPv4?** *[BARI Assistant Maintenance Engineer 26.08.2022 compact it 702 (ET: N/A)]*
+5. **Local loopback address কি? কোন কমান্ড ব্যবহার করে কানেক্টিভিটি টেস্ট করা হয়?** *[BTCL - Junior Assistant Manager ( Technical) 05.04.2024 compact it 383 (ET: BUET)]*
 
+Answer:
+
+   Local loopback address
+   - The loopback address is `127.0.0.1` (the whole block 127.0.0.0/8 is reserved). Its hostname is `localhost`.
+   - Packets sent to it never leave the machine — they are looped back inside the TCP/IP stack by the software.
+   - Uses: testing whether the TCP/IP stack and NIC driver are working, testing a locally running server (for example `http://127.0.0.1:8080`), and development work before deployment.
+   - In IPv6 the loopback address is `::1`.
+
+   Connectivity test command
+   - `ping` is the command used, for example `ping 127.0.0.1` or `ping 8.8.8.8`.
+   - ping uses ICMP Echo Request and Echo Reply messages, and reports round-trip time and packet loss.
+
+Other useful commands
+
+| Command | Purpose |
+|---|---|
+| `ping` | Basic reachability and round-trip time |
+| `tracert` (Windows) / `traceroute` (Linux) | Shows every router along the path |
+| `ipconfig` / `ifconfig` | Shows the local IP configuration |
+| `nslookup` / `dig` | DNS name resolution test |
+| `netstat` | Active connections and listening ports |
+
+6. **How many bits need to identify an IP address in IPv4?** *[BARI Assistant Maintenance Engineer 26.08.2022 compact it 702 (ET: N/A)]*
 
    Answer: An IPv4 address needs **32 bits** (4 bytes).
 
@@ -5702,7 +5779,7 @@ Other useful commands
    - The division into **4 octets** is purely for human readability. To the computer an IPv4 address is a single 32-bit number — which is exactly why the AND operation with the subnet mask works the way it does.
    - IPv6's 128 bits give roughly **10²⁸ addresses for every person alive** — enough that address exhaustion can never recur.
 
-6. **Select the correct answer: (i) Which cannot IP address 172.16.28.0/16- (a) .0 (b) .1 (c) .255 (d) All (ii) Which at the follow Dynamically Assign Protocol? (a) DHCP (b) ARP (c) ICMP (d) TCP (iii) Which one is Private IP address? (a) 10.10.10.10 (b) 172.172.172.172 (c) 192.192.192.192 (d) All (iv) SSH Protocol port number is _____. (v) Which is the name of Symmetric key encryption algorithm? (a) AES (b) 3DES (c) Re4 (d) None** *[Titas Gas Assistant Engineer (CSE) 2021 compact it 824 (ET: BUET)]*
+7. **Select the correct answer: (i) Which cannot IP address 172.16.28.0/16- (a) .0 (b) .1 (c) .255 (d) All (ii) Which at the follow Dynamically Assign Protocol? (a) DHCP (b) ARP (c) ICMP (d) TCP (iii) Which one is Private IP address? (a) 10.10.10.10 (b) 172.172.172.172 (c) 192.192.192.192 (d) All (iv) SSH Protocol port number is _____. (v) Which is the name of Symmetric key encryption algorithm? (a) AES (b) 3DES (c) Re4 (d) None** *[Titas Gas Assistant Engineer (CSE) 2021 compact it 824 (ET: BUET)]*
 
 Answer:
 
@@ -5726,7 +5803,7 @@ Answer:
    - AES, 3DES, DES, Blowfish and RC4 are all symmetric. The option written as "Re4" is RC4, which is also symmetric but is now deprecated as insecure.
    - Asymmetric algorithms are RSA, ECC, Diffie-Hellman and DSA.
 
-7. **Define IP 127.0.0.1, what is localhost?** *[BMA Signal Assistant Engineer (Computer) 2021 compact it 932 (ET: BUET)]*
+8. **Define IP 127.0.0.1, what is localhost?** *[BMA Signal Assistant Engineer (Computer) 2021 compact it 932 (ET: BUET)]*
 
 Answer:
 
@@ -5746,7 +5823,7 @@ Answer:
    - Developers use it constantly: a web server, database or API running locally is reached as localhost, so the application can be tested before it is deployed.
    - Because loopback traffic never leaves the machine, a service bound only to 127.0.0.1 cannot be reached from outside, which is also a useful security property.
 
-8. **What is static IP Address and dynamic IP Address?** *[BMA Signal Assistant Engineer (Computer) 2021 compact it 932 (ET: BUET)]*
+9. **What is static IP Address and dynamic IP Address?** *[BMA Signal Assistant Engineer (Computer) 2021 compact it 932 (ET: BUET)]*
 
 Answer:
 
@@ -5774,7 +5851,7 @@ Comparison
 
    - A common middle option is a DHCP reservation, which ties one MAC address to one fixed IP, giving the stability of static with the central management of DHCP.
 
-9. **১১. নিচের কোনটি লুপ ব্যাক আইপি এড্রেস?** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 compact it 941 (ET: N/A)]*
+10. **১১. নিচের কোনটি লুপ ব্যাক আইপি এড্রেস?** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 compact it 941 (ET: N/A)]*
 
 Answer: The loopback IP address is **`127.0.0.1`**.
 
@@ -5803,7 +5880,7 @@ Answer: The loopback IP address is **`127.0.0.1`**.
    - Any address in 127.x.x.x loops back, not only 127.0.0.1 — `ping 127.5.5.5` also answers from the local stack.
    - A loopback test proves nothing about the cable, the switch or the internet, because the packet never leaves the machine.
 
-10. **(c) What is loopback address of a computer?** *[BPSC Assistant Programmer (ICT) 2019 compact it 1143 (ET: N/A)]*
+11. **(c) What is loopback address of a computer?** *[BPSC Assistant Programmer (ICT) 2019 compact it 1143 (ET: N/A)]*
 
 Answer: The loopback address of a computer is **`127.0.0.1`**.
 
@@ -5839,7 +5916,7 @@ Answer: The loopback address of a computer is **`127.0.0.1`**.
    - If `ping 127.0.0.1` succeeds but the internet does not work, the stack is fine and the fault lies further out — in the cable, the gateway or DNS.
    - 127.0.0.1 is not a private address in the RFC 1918 sense; it is a reserved special-purpose address.
 
-11. **Define the states of the DNS (Domain Name System). How does DNS resolve a domain name into an IP address?** *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [bitbox it book 224-225]]*
+12. **Define the states of the DNS (Domain Name System). How does DNS resolve a domain name into an IP address?** *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [bitbox it book 224-225]]*
 
 Answer: The Domain Name System (DNS) is a hierarchical, decentralized naming system that resolves human-readable domain names (e.g., `www.example.com`) into machine-routable IP addresses.
 
@@ -5862,44 +5939,147 @@ Answer: The Domain Name System (DNS) is a hierarchical, decentralized naming sys
 
    *The hierarchy is walked only on a cache miss. Each answer carries a TTL, and until it expires the resolver answers from memory. (Diagram: GeeksforGeeks, "Domain Name System (DNS)".)*
 
-12. **Complete the following table by identifying the source IP address and destination IP address of each packet (P1-P5) based on the network diagram.** *[BPDB Assistant Engineer (CSE) 09.10.2026 (ET: N/A)]*
-
-    ```
-                                          [PC] 192.168.0.18
-                                                |
-                                           Process 4
-                                                v
-       [PC] 192.168.0.10 --- Process 1 --> [Switch] 192.168.0.15
-                         <-- Process 5 ---       |
-                                           Process 2
-                                                v
-                                        (Server) 192.168.0.17
-                                                |
-                                           Process 3
-                                                v
-                                          [PC] 192.168.0.19
-    ```
-
-    Answer: Each packet carries the IP of the device where the arrow starts as the source address, and the IP of the device the arrowhead points to as the destination address. Reading the five arrows of the diagram:  <!-- verify -->
-
-    | Packet | Source IP | Destination IP |
-    |---|---|---|
-    | P1 | 192.168.0.10 | 192.168.0.15 |
-    | P2 | 192.168.0.15 | 192.168.0.17 |
-    | P3 | 192.168.0.17 | 192.168.0.19 |
-    | P4 | 192.168.0.18 | 192.168.0.15 |
-    | P5 | 192.168.0.15 | 192.168.0.10 |
-
-    - All five devices are inside the same 192.168.0.0/24 private network, so the packets are delivered directly, without a router or NAT.
-    - The source and destination IP addresses sit in the IP (network layer) header and do not change while the packet stays in this LAN; only the MAC addresses change at each hop.
-
 ## OSI & TCP/IP Reference Model (59)
 
 > Best Tutorial: [GeeksforGeeks - Open Systems Interconnection Model (OSI)](https://www.geeksforgeeks.org/computer-networks/open-systems-interconnection-model-osi/)
 
 ### OSI Model (31)
 
-1. **Mention the layers of the OSI Model and the function of each layer.** *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*
+#### Previous Year Questions (31)
+
+1. **Explain the OSI reference model and the functions of its seven layers.** *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
+
+   Answer: The `OSI (Open Systems Interconnection) model` is a 7-layer framework created by ISO that shows how data travels from one computer to another over a network. Each layer has one clear job and passes data to the layer above or below it.
+
+   ![The seven layers of the OSI model from Physical at layer 1 up to Application at layer 7 with key functions](images/osi-seven-layers.png)
+
+   *The seven layers of the OSI model and their main roles. (Diagram: GeeksforGeeks, "OSI Model".)*
+
+   Functions of the 7 Layers (from bottom to top)
+   - **1. Physical Layer (Layer 1):** Sends raw binary bits (`0`s and `1`s) over cables, fiber optics, or wireless radio waves. It defines cable types, voltages, and bit rates (e.g., Ethernet cables, hubs).
+   - **2. Data Link Layer (Layer 2):** Groups bits into `frames` and handles node-to-node delivery on the same local network. It uses physical `MAC addresses` and detects transmission errors using checks like CRC (e.g., switches, Ethernet).
+   - **3. Network Layer (Layer 3):** Moves `packets` across different networks from source to destination. It assigns logical `IP addresses` and chooses the best path using `routing` (e.g., IP, ICMP, routers).
+   - **4. Transport Layer (Layer 4):** Provides end-to-end delivery between applications on two hosts. It splits data into `segments`, handles `flow control` and `error recovery`, and uses port numbers (e.g., `TCP` for reliable delivery, `UDP` for fast delivery).
+   - **5. Session Layer (Layer 5):** Opens, manages, and closes communication sessions between two apps. It also adds `checkpoints` so large transfers can resume after a failure.
+   - **6. Presentation Layer (Layer 6):** Acts as the translator of the network. It converts data formats (e.g., ASCII), compresses data to save bandwidth, and encrypts/decrypts data for security (e.g., SSL/TLS).
+   - **7. Application Layer (Layer 7):** The layer closest to the user. It gives software like web browsers and email apps access to network services (e.g., `HTTP`, `FTP`, `SMTP`, `DNS`).
+
+   Points to note
+   - Easy way to remember bottom-to-top: **P**lease **D**o **N**ot **T**hrow **S**ausage **P**izza **A**way (Physical, Data Link, Network, Transport, Session, Presentation, Application).
+   - Lower layers (1–3) focus on moving data across hardware and networks; upper layers (5–7) focus on application data.
+
+2. **Draw and explain the 7 layers of the OSI Model.** *[Combined Bank Assistant Network Engineer 16-10-2026]*
+
+    Answer: The Open Systems Interconnection (OSI) reference model is a 7-layer architectural framework developed by ISO for standardized network communications.
+
+    ```
+    +-----------------------------------------+
+    | 7. Application  (HTTP, DNS, SMTP, FTP)  |
+    +-----------------------------------------+
+    | 6. Presentation (SSL/TLS, JPEG, ASCII)  |
+    +-----------------------------------------+
+    | 5. Session      (RPC, NetBIOS, Sockets) |
+    +-----------------------------------------+
+    | 4. Transport    (TCP, UDP) - Segment    |
+    +-----------------------------------------+
+    | 3. Network      (IP, ICMP, OSPF) - Packet
+    +-----------------------------------------+
+    | 2. Data Link    (Ethernet, MAC) - Frame |
+    +-----------------------------------------+
+    | 1. Physical     (Bits, Cables, RJ-45)   |
+    +-----------------------------------------+
+    ```
+
+    - Layer 7 - Application Layer: Provides direct network interface to user applications and services (HTTP, FTP, SMTP, DNS).
+    - Layer 6 - Presentation Layer: Handles data formatting, syntax translation, data compression, and encryption/decryption (TLS, JPEG, ASCII).
+    - Layer 5 - Session Layer: Establishes, manages, synchronizes, and terminates communication sessions between local and remote applications.
+    - Layer 4 - Transport Layer: Provides end-to-end communication, flow control, segmentation, error recovery, and port addressing (TCP, UDP). PDU is Segment.
+    - Layer 3 - Network Layer: Manages logical addressing (IP) and determines path selection/routing across internetworks. PDU is Packet.
+    - Layer 2 - Data Link Layer: Handles physical node-to-node frame delivery, MAC addressing, error detection (CRC), and media access control. PDU is Frame.
+    - Layer 1 - Physical Layer: Transmits raw unstructured bit streams over physical transmission media (cables, connectors, electrical/optical signals).
+
+   The seven layers drawn out
+   ![The seven layers of the OSI model stacked from Physical at the bottom to Application at the top, each layer labelled with its main function](images/osi-seven-layers.png)
+
+   *When a question says "draw and explain", give the stack in order and one line of function per layer — that is what the marks are for. (Diagram: GeeksforGeeks, "Layers of OSI Model".)*
+
+3. **OSI মডেলের ৭টি স্তরের কাজ কি? এই সমগ্র স্তরগুলোর ভূমিকা কি?** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1464 (ET: N/A)]*
+
+Answer: (Answered in English, as required for IT topics.)
+
+The OSI model has 7 layers. Their work and their overall role are as follows.
+
+| # | Layer | Work it does |
+|---|---|---|
+| 7 | Application | Gives the user's program access to the network — web, mail, file transfer |
+| 6 | Presentation | Data format translation, encryption/decryption, compression |
+| 5 | Session | Opens, controls and closes the dialogue between two machines |
+| 4 | Transport | Segmentation, reassembly, port addressing, flow and error control |
+| 3 | Network | Logical (IP) addressing, routing, fragmentation |
+| 2 | Data Link | Framing, MAC addressing, error detection, media access |
+| 1 | Physical | Transmits raw bits over cable, fibre or radio |
+
+   Role of the layer structure as a whole
+   - Standardisation – equipment from different vendors can work together because every layer has an agreed interface.
+   - Modularity – each layer can be changed or upgraded without disturbing the others. Wi-Fi replaced Ethernet at Layer 1–2 without changing IP or HTTP.
+   - Simplicity – a large, complex problem is broken into seven small, manageable problems.
+   - Troubleshooting – a fault can be isolated to one layer. "No link light" is Layer 1, "wrong IP" is Layer 3, "DNS failure" is Layer 7.
+   - Teaching and design – it is the common vocabulary engineers use to describe networks.
+   - Encapsulation – as data goes down the stack each layer adds its own header; on the receiving side each layer removes its own header. Every layer talks logically to its peer layer on the other machine.
+
+4. **(b) Name the OSI layers and give one example of a cyber threat at any tree of those layers.** *[NPCBL Sub Assistant Engineer: Cyber Security Analyst Date: 11 July 2026 (ET: N/A)]*
+
+Answer:
+
+   The OSI layers (top to bottom)
+   - 7 Application, 6 Presentation, 5 Session, 4 Transport, 3 Network, 2 Data Link, 1 Physical.
+   - Memory aid: **A**ll **P**eople **S**eem **T**o **N**eed **D**ata **P**rocessing.
+
+   Why attackers think in layers
+   - Each layer has its own job and its own header, so each layer has its own weak spot. A defence that works at one layer (for example a password) does nothing against an attack aimed at another layer (for example a SYN flood). This is why security is designed layer by layer.
+
+Cyber threats at three of those layers:
+
+| Layer | Cyber threat | How it works | Defence |
+|---|---|---|---|
+| 7 Application | **Phishing** | The attacker sends a mail or link that looks genuine and leads to a fake login page. The user types the real password and the attacker captures it. Nothing in the packet is malformed, so the firewall sees normal HTTPS traffic. | Multi-factor authentication, user awareness training, mail filtering, checking the real domain name |
+| 4 Transport | **TCP SYN flood** | The attacker sends thousands of SYN packets but never sends the final ACK of the three-way handshake. The server keeps each half-open connection in memory until it times out, so its connection table fills up and real users are refused. | SYN cookies, rate limiting, shortening the SYN timeout, a firewall or scrubbing service |
+| 3 Network | **IP spoofing** | The attacker writes a fake source IP in the IP header, so the packet appears to come from a trusted machine. It is used to bypass IP-based firewall rules and to hide the source of a flood. | Ingress/egress packet filtering at the router, IPsec authentication, not trusting an IP address alone for authentication |
+
+   Two more, for completeness
+   - Layer 2 (Data Link): **ARP spoofing / MAC flooding** — the attacker answers ARP requests with their own MAC so traffic passes through their machine (man-in-the-middle). Defence: dynamic ARP inspection, port security.
+   - Layer 1 (Physical): **cable tapping or jamming** — the attacker reaches the medium itself. Defence: locked rooms, fibre instead of copper, physical access control.
+
+   Points to note
+   - The question asks for threats at **three** layers only — three clear examples with a defence each is a full answer.
+   - A single attack can appear at more than one layer. A DDoS, for example, can be a SYN flood at Layer 4 or an HTTP GET flood at Layer 7.
+
+5. **What is the OSI model? Explain the functions of each layer with examples.** *[Senior Officer IT (Job ID: 10225) Date: 22-05-2026 (ET: N/A)]*
+
+Answer:
+
+   What is the OSI model
+   - OSI (Open Systems Interconnection) is a 7-layer reference model published by ISO in 1984. It describes how data moves from an application on one computer to an application on another, dividing the work into layers so that different vendors' equipment can interoperate.
+   - It is a reference model, not a protocol. The internet actually runs on TCP/IP, but OSI remains the standard language for design and troubleshooting.
+
+The seven layers with examples:
+
+| # | Layer | Main function | Examples |
+|---|---|---|---|
+| 7 | Application | Provides network services directly to the user's program | HTTP, FTP |
+| 6 | Presentation | Translation, encryption/decryption, compression | SSL/TLS, JPEG |
+| 5 | Session | Sets up, manages and ends a session; synchronisation | NetBIOS, RPC |
+| 4 | Transport | End-to-end delivery, segmentation, flow and error control | TCP, UDP |
+| 3 | Network | Logical addressing and routing between networks | IP, ICMP |
+| 2 | Data Link | Node-to-node delivery, framing, MAC addressing, error detection | Ethernet, ARP |
+| 1 | Physical | Sends raw bits as electrical, light or radio signals | Cables, Hubs |
+
+   The seven layers
+   ![The OSI reference model shown as seven stacked layers — Physical, Data Link, Network, Transport, Session, Presentation and Application — with the responsibility of each layer labelled](images/osi-seven-layers.png)
+
+   *A useful way to remember the order from the top down is "All People Seem To Need Data Processing". (Diagram: GeeksforGeeks, "Layers of OSI Model".)*
+
+6. **Mention the layers of the OSI Model and the function of each layer.** *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*
 
 Answer: The OSI (Open Systems Interconnection) model, made by ISO in 1984, splits network communication into 7 layers. Each layer does one job and serves the layer above it.
 
@@ -5950,83 +6130,107 @@ Answer: The OSI (Open Systems Interconnection) model, made by ISO in 1984, split
 
    *Read the stack from the bottom up. Each layer uses only the service of the layer directly below it and hands its result to the layer directly above, which is what lets one layer be replaced without disturbing the rest. (Diagram: GeeksforGeeks, "Layers of OSI Model".)*
 
-2. **OSI মডেলের ৭টি স্তরের কাজ কি? এই সমগ্র স্তরগুলোর ভূমিকা কি?** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1464 (ET: N/A)]*
+7. **How many Layers of OSI?** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1450 (ET: N/A)]*
 
-Answer: (Answered in English, as required for IT topics.)
+   Answer: The OSI model has **7 layers**.
+   ```
+      7. Application
+      6. Presentation
+      5. Session
+      4. Transport
+      3. Network
+      2. Data Link
+      1. Physical
+   ```
 
-The OSI model has 7 layers. Their work and their overall role are as follows.
+   | # | Layer | Job in one line | PDU |
+   |---|---|---|---|
+   | 7 | Application | Services the user's program calls | Data |
+   | 6 | Presentation | Translation, encryption, compression | Data |
+   | 5 | Session | Opens, manages and closes sessions | Data |
+   | 4 | Transport | End-to-end delivery and reliability | **Segment** |
+   | 3 | Network | Logical addressing and routing | **Packet** |
+   | 2 | Data Link | Framing, MAC addressing, error detection | **Frame** |
+   | 1 | Physical | Bits as signals on the medium | **Bit** |
 
-| # | Layer | Work it does |
-|---|---|---|
-| 7 | Application | Gives the user's program access to the network — web, mail, file transfer |
-| 6 | Presentation | Data format translation, encryption/decryption, compression |
-| 5 | Session | Opens, controls and closes the dialogue between two machines |
-| 4 | Transport | Segmentation, reassembly, port addressing, flow and error control |
-| 3 | Network | Logical (IP) addressing, routing, fragmentation |
-| 2 | Data Link | Framing, MAC addressing, error detection, media access |
-| 1 | Physical | Transmits raw bits over cable, fibre or radio |
+   Background
+   - Defined by the **ISO** (International Organization for Standardization) in **1984**.
+   - It is a **reference model** — a way of describing and teaching networking, not a protocol stack anyone actually runs.
+   - The **TCP/IP model**, which real networks use, has **4 layers** (some textbooks show 5).
 
-   Role of the layer structure as a whole
-   - Standardisation – equipment from different vendors can work together because every layer has an agreed interface.
-   - Modularity – each layer can be changed or upgraded without disturbing the others. Wi-Fi replaced Ethernet at Layer 1–2 without changing IP or HTTP.
-   - Simplicity – a large, complex problem is broken into seven small, manageable problems.
-   - Troubleshooting – a fault can be isolated to one layer. "No link light" is Layer 1, "wrong IP" is Layer 3, "DNS failure" is Layer 7.
-   - Teaching and design – it is the common vocabulary engineers use to describe networks.
-   - Encapsulation – as data goes down the stack each layer adds its own header; on the receiving side each layer removes its own header. Every layer talks logically to its peer layer on the other machine.
+   How the two models line up
+   ```
+      OSI (7 layers)              TCP/IP (4 layers)
+      -----------------           ------------------
+      7 Application     \
+      6 Presentation     >------  Application
+      5 Session         /
+      4 Transport        ------   Transport
+      3 Network          ------   Internet
+      2 Data Link       \
+      1 Physical         >------  Network Access
+   ```
 
-3. **What is the OSI model? Explain the functions of each layer with examples.** *[Senior Officer IT (Job ID: 10225) Date: 22-05-2026 (ET: N/A)]*
-
-Answer:
-
-   What is the OSI model
-   - OSI (Open Systems Interconnection) is a 7-layer reference model published by ISO in 1984. It describes how data moves from an application on one computer to an application on another, dividing the work into layers so that different vendors' equipment can interoperate.
-   - It is a reference model, not a protocol. The internet actually runs on TCP/IP, but OSI remains the standard language for design and troubleshooting.
-
-The seven layers with examples:
-
-| # | Layer | Main function | Examples |
-|---|---|---|---|
-| 7 | Application | Provides network services directly to the user's program | HTTP, FTP |
-| 6 | Presentation | Translation, encryption/decryption, compression | SSL/TLS, JPEG |
-| 5 | Session | Sets up, manages and ends a session; synchronisation | NetBIOS, RPC |
-| 4 | Transport | End-to-end delivery, segmentation, flow and error control | TCP, UDP |
-| 3 | Network | Logical addressing and routing between networks | IP, ICMP |
-| 2 | Data Link | Node-to-node delivery, framing, MAC addressing, error detection | Ethernet, ARP |
-| 1 | Physical | Sends raw bits as electrical, light or radio signals | Cables, Hubs |
-
-   The seven layers
-   ![The OSI reference model shown as seven stacked layers — Physical, Data Link, Network, Transport, Session, Presentation and Application — with the responsibility of each layer labelled](images/osi-seven-layers.png)
-
-   *A useful way to remember the order from the top down is "All People Seem To Need Data Processing". (Diagram: GeeksforGeeks, "Layers of OSI Model".)*
-
-4. **(b) Name the OSI layers and give one example of a cyber threat at any tree of those layers.** *[NPCBL Sub Assistant Engineer: Cyber Security Analyst Date: 11 July 2026 (ET: N/A)]*
-
-Answer:
-
-   The OSI layers (top to bottom)
-   - 7 Application, 6 Presentation, 5 Session, 4 Transport, 3 Network, 2 Data Link, 1 Physical.
-   - Memory aid: **A**ll **P**eople **S**eem **T**o **N**eed **D**ata **P**rocessing.
-
-   Why attackers think in layers
-   - Each layer has its own job and its own header, so each layer has its own weak spot. A defence that works at one layer (for example a password) does nothing against an attack aimed at another layer (for example a SYN flood). This is why security is designed layer by layer.
-
-Cyber threats at three of those layers:
-
-| Layer | Cyber threat | How it works | Defence |
-|---|---|---|---|
-| 7 Application | **Phishing** | The attacker sends a mail or link that looks genuine and leads to a fake login page. The user types the real password and the attacker captures it. Nothing in the packet is malformed, so the firewall sees normal HTTPS traffic. | Multi-factor authentication, user awareness training, mail filtering, checking the real domain name |
-| 4 Transport | **TCP SYN flood** | The attacker sends thousands of SYN packets but never sends the final ACK of the three-way handshake. The server keeps each half-open connection in memory until it times out, so its connection table fills up and real users are refused. | SYN cookies, rate limiting, shortening the SYN timeout, a firewall or scrubbing service |
-| 3 Network | **IP spoofing** | The attacker writes a fake source IP in the IP header, so the packet appears to come from a trusted machine. It is used to bypass IP-based firewall rules and to hide the source of a flood. | Ingress/egress packet filtering at the router, IPsec authentication, not trusting an IP address alone for authentication |
-
-   Two more, for completeness
-   - Layer 2 (Data Link): **ARP spoofing / MAC flooding** — the attacker answers ARP requests with their own MAC so traffic passes through their machine (man-in-the-middle). Defence: dynamic ARP inspection, port security.
-   - Layer 1 (Physical): **cable tapping or jamming** — the attacker reaches the medium itself. Defence: locked rooms, fibre instead of copper, physical access control.
+   **Memory aids**
+   ```
+      Top to bottom :  All People Seem To Need Data Processing
+      Bottom to top :  Please Do Not Throw Sausage Pizza Away
+   ```
 
    Points to note
-   - The question asks for threats at **three** layers only — three clear examples with a defence each is a full answer.
-   - A single attack can appear at more than one layer. A DDoS, for example, can be a SYN flood at Layer 4 or an HTTP GET flood at Layer 7.
+   - Layers **1–3** are the **network support** layers, **5–7** the **user support** layers, and **layer 4 (Transport)** is the bridge between them.
+   - Be ready for the follow-up question on **which device works at which layer**: hub = 1, switch = 2, router = 3, firewall = 3/4, gateway = 7.
 
-5. **Write bottom to top OSI reference Model.** *[National Legal Aid Services Organization Assistant Maintenance Engineer 18.10.2025 compact it 1449 (ET: N/A)]*
+8. **রাউটার OSI এর কোন লেয়ারে থাকে?** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1450 (ET: N/A)]*
+
+   Answer: একটি রাউটার OSI মডেলের **Network layer — Layer 3**-এ কাজ করে।
+
+   কেন Layer 3
+   ```
+      রাউটার packet-এর header থেকে গন্তব্যের IP ADDRESS পড়ে,
+      তারপর নিজের routing table দেখে সবচেয়ে ভালো পথটি বেছে নেয়।
+
+      IP ADDRESS হলো একটি LOGICAL ঠিকানা, আর logical addressing
+      ও routing - এই দুটিই Network layer-এর কাজ।
+   ```
+
+   রাউটারের মূল কাজগুলো
+
+   | কাজ | বিবরণ |
+   |---|---|
+   | **Routing** | routing table দেখে পরবর্তী hop নির্বাচন |
+   | **Logical addressing** | IP ঠিকানা দেখে সিদ্ধান্ত নেওয়া |
+   | **ভিন্ন নেটওয়ার্ক জোড়া দেওয়া** | দুটি আলাদা নেটওয়ার্ককে যুক্ত করা |
+   | **Broadcast আটকে দেওয়া** | broadcast forward করে না, তাই প্রতিটি interface আলাদা **broadcast domain** |
+   | **Packet fragmentation** | MTU ছোট হলে packet ভাগ করা |
+   | **NAT ও ACL** | ঠিকানা অনুবাদ ও ফিল্টারিং |
+
+   **কোন যন্ত্র কোন layer-এ**
+
+   | Layer | যন্ত্র |
+   |---|---|
+   | 1 — Physical | Hub, Repeater, Cable, Modem |
+   | 2 — Data Link | **Switch**, Bridge, NIC |
+   | 3 — Network | **Router**, Layer-3 switch |
+   | 4 — Transport | Firewall (port অনুযায়ী), Load balancer |
+   | 7 — Application | Gateway, Proxy server |
+
+   Switch বনাম Router — প্রধান পার্থক্য
+   ```
+      SWITCH  (Layer 2) :  MAC ঠিকানা দেখে , একই নেটওয়ার্কের
+                           ভেতরে frame পাঠায় ,
+                           broadcast FORWARD করে
+
+      ROUTER  (Layer 3) :  IP ঠিকানা দেখে , ভিন্ন নেটওয়ার্কের
+                           মধ্যে packet পাঠায় ,
+                           broadcast আটকে দেয়
+   ```
+
+   Points to note
+   - **রাউটার broadcast domain ভাগ করে, switch collision domain ভাগ করে** — পরীক্ষায় সবচেয়ে বেশি জিজ্ঞাসিত পার্থক্য।
+   - আধুনিক **Layer-3 switch** রাউটিংও করতে পারে, তবে তার কাজটি Layer 3-এর বলেই গণ্য হয়।
+
+9. **Write bottom to top OSI reference Model.** *[National Legal Aid Services Organization Assistant Maintenance Engineer 18.10.2025 compact it 1449 (ET: N/A)]*
 
    Answer: Bottom to top, the OSI reference model is:
    ```
@@ -6083,107 +6287,7 @@ Cyber threats at three of those layers:
    - Layers **1–3 are the network support layers** (moving bits across the physical network); layers **5–7 are the user support layers**; **layer 4, Transport, joins the two halves**.
    - The OSI model is a **reference model** — real networks run the 4-layer **TCP/IP** model. OSI survives because its seven layers are a far clearer way to describe and teach what happens.
 
-6. **How many Layers of OSI?** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1450 (ET: N/A)]*
-
-   Answer: The OSI model has **7 layers**.
-   ```
-      7. Application
-      6. Presentation
-      5. Session
-      4. Transport
-      3. Network
-      2. Data Link
-      1. Physical
-   ```
-
-   | # | Layer | Job in one line | PDU |
-   |---|---|---|---|
-   | 7 | Application | Services the user's program calls | Data |
-   | 6 | Presentation | Translation, encryption, compression | Data |
-   | 5 | Session | Opens, manages and closes sessions | Data |
-   | 4 | Transport | End-to-end delivery and reliability | **Segment** |
-   | 3 | Network | Logical addressing and routing | **Packet** |
-   | 2 | Data Link | Framing, MAC addressing, error detection | **Frame** |
-   | 1 | Physical | Bits as signals on the medium | **Bit** |
-
-   Background
-   - Defined by the **ISO** (International Organization for Standardization) in **1984**.
-   - It is a **reference model** — a way of describing and teaching networking, not a protocol stack anyone actually runs.
-   - The **TCP/IP model**, which real networks use, has **4 layers** (some textbooks show 5).
-
-   How the two models line up
-   ```
-      OSI (7 layers)              TCP/IP (4 layers)
-      -----------------           ------------------
-      7 Application     \
-      6 Presentation     >------  Application
-      5 Session         /
-      4 Transport        ------   Transport
-      3 Network          ------   Internet
-      2 Data Link       \
-      1 Physical         >------  Network Access
-   ```
-
-   **Memory aids**
-   ```
-      Top to bottom :  All People Seem To Need Data Processing
-      Bottom to top :  Please Do Not Throw Sausage Pizza Away
-   ```
-
-   Points to note
-   - Layers **1–3** are the **network support** layers, **5–7** the **user support** layers, and **layer 4 (Transport)** is the bridge between them.
-   - Be ready for the follow-up question on **which device works at which layer**: hub = 1, switch = 2, router = 3, firewall = 3/4, gateway = 7.
-
-7. **রাউটার OSI এর কোন লেয়ারে থাকে?** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1450 (ET: N/A)]*
-
-   Answer: একটি রাউটার OSI মডেলের **Network layer — Layer 3**-এ কাজ করে।
-
-   কেন Layer 3
-   ```
-      রাউটার packet-এর header থেকে গন্তব্যের IP ADDRESS পড়ে,
-      তারপর নিজের routing table দেখে সবচেয়ে ভালো পথটি বেছে নেয়।
-
-      IP ADDRESS হলো একটি LOGICAL ঠিকানা, আর logical addressing
-      ও routing - এই দুটিই Network layer-এর কাজ।
-   ```
-
-   রাউটারের মূল কাজগুলো
-
-   | কাজ | বিবরণ |
-   |---|---|
-   | **Routing** | routing table দেখে পরবর্তী hop নির্বাচন |
-   | **Logical addressing** | IP ঠিকানা দেখে সিদ্ধান্ত নেওয়া |
-   | **ভিন্ন নেটওয়ার্ক জোড়া দেওয়া** | দুটি আলাদা নেটওয়ার্ককে যুক্ত করা |
-   | **Broadcast আটকে দেওয়া** | broadcast forward করে না, তাই প্রতিটি interface আলাদা **broadcast domain** |
-   | **Packet fragmentation** | MTU ছোট হলে packet ভাগ করা |
-   | **NAT ও ACL** | ঠিকানা অনুবাদ ও ফিল্টারিং |
-
-   **কোন যন্ত্র কোন layer-এ**
-
-   | Layer | যন্ত্র |
-   |---|---|
-   | 1 — Physical | Hub, Repeater, Cable, Modem |
-   | 2 — Data Link | **Switch**, Bridge, NIC |
-   | 3 — Network | **Router**, Layer-3 switch |
-   | 4 — Transport | Firewall (port অনুযায়ী), Load balancer |
-   | 7 — Application | Gateway, Proxy server |
-
-   Switch বনাম Router — প্রধান পার্থক্য
-   ```
-      SWITCH  (Layer 2) :  MAC ঠিকানা দেখে , একই নেটওয়ার্কের
-                           ভেতরে frame পাঠায় ,
-                           broadcast FORWARD করে
-
-      ROUTER  (Layer 3) :  IP ঠিকানা দেখে , ভিন্ন নেটওয়ার্কের
-                           মধ্যে packet পাঠায় ,
-                           broadcast আটকে দেয়
-   ```
-
-   Points to note
-   - **রাউটার broadcast domain ভাগ করে, switch collision domain ভাগ করে** — পরীক্ষায় সবচেয়ে বেশি জিজ্ঞাসিত পার্থক্য।
-   - আধুনিক **Layer-3 switch** রাউটিংও করতে পারে, তবে তার কাজটি Layer 3-এর বলেই গণ্য হয়।
-
-8. **Write the name of OSI layers.** *[NSDA Assistant Maintenance Engineer 11.05.2024 compact it 384 (ET: N/A)]*
+10. **Write the name of OSI layers.** *[NSDA Assistant Maintenance Engineer 11.05.2024 compact it 384 (ET: N/A)]*
 
    Answer: The seven layers of the OSI model:
    ```
@@ -6243,7 +6347,7 @@ Cyber threats at three of those layers:
    - The PDU names are examined constantly: **bit, frame, packet, segment**, and plain "data" for layers 5–7.
    - The model was published by **ISO in 1984**. It is a *reference* model; real networks run the 4-layer **TCP/IP** stack.
 
-9. **Write the name of OSI layers protocol for every layers.** *[NSDA Assistant Maintenance Engineer 11.05.2024 compact it 384 (ET: N/A)]*
+11. **Write the name of OSI layers protocol for every layers.** *[NSDA Assistant Maintenance Engineer 11.05.2024 compact it 384 (ET: N/A)]*
 
 Answer: Each OSI layer has its own set of protocols — the agreed rules that two machines follow when they talk at that layer.
 
@@ -6269,7 +6373,7 @@ Answer: Each OSI layer has its own set of protocols — the agreed rules that tw
    - `ICMP` rides inside an IP packet but is still a Network-layer protocol — `ping` and `traceroute` both use it.
    - TLS is shown at Layer 6 in the OSI view, but in the practical TCP/IP view it sits between Transport and Application.
 
-10. **Write down the OSI model.** *[BRiCM Assistant Maintenance Engineer 24.02.2024 compact it 404 (ET: N/A)]*
+12. **Write down the OSI model.** *[BRiCM Assistant Maintenance Engineer 24.02.2024 compact it 404 (ET: N/A)]*
 
 Answer: The OSI (Open Systems Interconnection) model was published by **ISO in 1984**. It is a reference model that splits the whole job of network communication into **7 layers**, so that each layer does one well-defined task and talks only to the layer directly above and below it.
 
@@ -6307,63 +6411,6 @@ Answer: The OSI (Open Systems Interconnection) model was published by **ISO in 1
    - Layers 1–3 are the **network support** layers, layers 5–7 are the **user support** layers, and layer 4 joins the two halves.
    - OSI is a *reference* model — the internet actually runs on the 4-layer TCP/IP model. OSI is used for teaching and for naming things ("a layer-3 switch", "a layer-7 firewall").
    - Memory aid, top down: **A**ll **P**eople **S**eem **T**o **N**eed **D**ata **P**rocessing.
-
-11. **What is OSI Model? Write all layer name sequence should be top to bottom or bottom to top.** *[DESCO Assistant Engineer 20.05.2023 compact it 581 (ET: DESCO)]*
-
-Answer:
-
-   What is the OSI model
-   - The Open Systems Interconnection model is a 7-layer reference framework published by ISO in 1984. It describes how data travels from an application on one machine to an application on another, and it lets equipment from different vendors interoperate.
-
-Layer names, both directions
-
-| Top to bottom | Bottom to top |
-|---|---|
-| 7 Application | 1 Physical |
-| 6 Presentation | 2 Data Link |
-| 5 Session | 3 Network |
-| 4 Transport | 4 Transport |
-| 3 Network | 5 Session |
-| 2 Data Link | 6 Presentation |
-| 1 Physical | 7 Application |
-
-   Which direction is correct
-   - Both are correct; the direction depends on what you are describing.
-   - Data being sent travels top to bottom (encapsulation, at the sender).
-   - Data being received travels bottom to top (decapsulation, at the receiver).
-   - Memory aids: "All People Seem To Need Data Processing" (top down) and "Please Do Not Throw Sausage Pizza Away" (bottom up).
-
-12. **(a) List down the layers of OSI model in top-down manner.** *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 compact it 480 (ET: N/A)]*
-
-Answer: The seven OSI layers, listed top-down (layer 7 first), which is the order data travels at the **sender**:
-
-   ```
-   7. Application   - services for the user's program       (HTTP, FTP, SMTP, DNS)
-   6. Presentation  - translation, encryption, compression  (TLS, JPEG, MPEG)
-   5. Session       - establishes, manages and ends sessions(NetBIOS, RPC)
-   4. Transport     - end-to-end delivery, ports, flow control (TCP, UDP)
-   3. Network       - logical addressing and routing        (IP, ICMP, OSPF)
-   2. Data Link     - framing, MAC addressing, error detection (Ethernet, PPP)
-   1. Physical      - raw bits on the medium                (cables, hubs, connectors)
-   ```
-
-   What each layer hands to the next, going down
-
-| Layer | Name of the data unit (PDU) | What it adds |
-|---|---|---|
-| 7–5 | Data | the message itself |
-| 4 | Segment | source and destination **port** numbers, sequence number, checksum |
-| 3 | Packet | source and destination **IP** addresses, TTL |
-| 2 | Frame | source and destination **MAC** addresses, FCS for error checking |
-| 1 | Bits | nothing — it only converts the frame into signals |
-
-   - Going down, each layer wraps the unit from above inside its own header. That is **encapsulation**.
-   - Going up at the receiver, each layer strips off the header its partner layer added. That is **de-encapsulation**.
-
-   Points to note
-   - Memory aid top-down: **A**ll **P**eople **S**eem **T**o **N**eed **D**ata **P**rocessing.
-   - Memory aid bottom-up: **P**lease **D**o **N**ot **T**hrow **S**ausage **P**izza **A**way.
-   - Read the question carefully: "top-down" means start at Application (7). If it says bottom-up, start at Physical (1).
 
 13. **Which layer is used to link the network support layers and user support layers?** *[BCC Assistant Programmer 11.11.2023 compact it 547 (ET: N/A)]*
 
@@ -6501,7 +6548,64 @@ Answer: The seven layers of the OSI model, with the job, the data unit and the d
    - The PDU names (bit → frame → packet → segment → data) are asked very often. Learn them in that order.
    - A hub works at layer 1 and repeats to all ports; a switch works at layer 2 and forwards by MAC; a router works at layer 3 and forwards by IP.
 
-16. **In order to prevent that the company decided to add end to end encryption techniques which layer of the OSI model is suitable to work in considering parameters like development time, software maintainability and development cost, Give reasons for your concepts.** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 438 (ET: BIBM)]*
+16. **(a) List down the layers of OSI model in top-down manner.** *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 compact it 480 (ET: N/A)]*
+
+Answer: The seven OSI layers, listed top-down (layer 7 first), which is the order data travels at the **sender**:
+
+   ```
+   7. Application   - services for the user's program       (HTTP, FTP, SMTP, DNS)
+   6. Presentation  - translation, encryption, compression  (TLS, JPEG, MPEG)
+   5. Session       - establishes, manages and ends sessions(NetBIOS, RPC)
+   4. Transport     - end-to-end delivery, ports, flow control (TCP, UDP)
+   3. Network       - logical addressing and routing        (IP, ICMP, OSPF)
+   2. Data Link     - framing, MAC addressing, error detection (Ethernet, PPP)
+   1. Physical      - raw bits on the medium                (cables, hubs, connectors)
+   ```
+
+   What each layer hands to the next, going down
+
+| Layer | Name of the data unit (PDU) | What it adds |
+|---|---|---|
+| 7–5 | Data | the message itself |
+| 4 | Segment | source and destination **port** numbers, sequence number, checksum |
+| 3 | Packet | source and destination **IP** addresses, TTL |
+| 2 | Frame | source and destination **MAC** addresses, FCS for error checking |
+| 1 | Bits | nothing — it only converts the frame into signals |
+
+   - Going down, each layer wraps the unit from above inside its own header. That is **encapsulation**.
+   - Going up at the receiver, each layer strips off the header its partner layer added. That is **de-encapsulation**.
+
+   Points to note
+   - Memory aid top-down: **A**ll **P**eople **S**eem **T**o **N**eed **D**ata **P**rocessing.
+   - Memory aid bottom-up: **P**lease **D**o **N**ot **T**hrow **S**ausage **P**izza **A**way.
+   - Read the question carefully: "top-down" means start at Application (7). If it says bottom-up, start at Physical (1).
+
+17. **What is OSI Model? Write all layer name sequence should be top to bottom or bottom to top.** *[DESCO Assistant Engineer 20.05.2023 compact it 581 (ET: DESCO)]*
+
+Answer:
+
+   What is the OSI model
+   - The Open Systems Interconnection model is a 7-layer reference framework published by ISO in 1984. It describes how data travels from an application on one machine to an application on another, and it lets equipment from different vendors interoperate.
+
+Layer names, both directions
+
+| Top to bottom | Bottom to top |
+|---|---|
+| 7 Application | 1 Physical |
+| 6 Presentation | 2 Data Link |
+| 5 Session | 3 Network |
+| 4 Transport | 4 Transport |
+| 3 Network | 5 Session |
+| 2 Data Link | 6 Presentation |
+| 1 Physical | 7 Application |
+
+   Which direction is correct
+   - Both are correct; the direction depends on what you are describing.
+   - Data being sent travels top to bottom (encapsulation, at the sender).
+   - Data being received travels bottom to top (decapsulation, at the receiver).
+   - Memory aids: "All People Seem To Need Data Processing" (top down) and "Please Do Not Throw Sausage Pizza Away" (bottom up).
+
+18. **In order to prevent that the company decided to add end to end encryption techniques which layer of the OSI model is suitable to work in considering parameters like development time, software maintainability and development cost, Give reasons for your concepts.** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 438 (ET: BIBM)]*
 
 Answer: For end-to-end encryption, the `Presentation layer (Layer 6)` is the classically correct answer, and in practice the work is done at the `Application layer (Layer 7)` using TLS.
 
@@ -6530,7 +6634,7 @@ Comparison of the alternatives
    Conclusion
    - Implement encryption at the Presentation/Application layer using TLS (or PGP for mail). It gives true end-to-end protection, reuses proven libraries, keeps maintenance in one place, and needs no new hardware — the best result on all three parameters.
 
-17. **(a) What is OSI model? Explain how two computers can exchange information using the OSI model.** *[BPSC (Ministry of Home Affairs) Senior Computer Operator (ICT) 13.09.2022 compact it 694 (ET: N/A)]*
+19. **(a) What is OSI model? Explain how two computers can exchange information using the OSI model.** *[BPSC (Ministry of Home Affairs) Senior Computer Operator (ICT) 13.09.2022 compact it 694 (ET: N/A)]*
 
 Answer:
 
@@ -6566,7 +6670,7 @@ Answer:
 
    *This is the heart of the model. The sender's data goes **down** the stack gaining a header at every layer — this is encapsulation — and the receiver's data goes **up** the stack losing one header at every layer. Layer 4 on one machine therefore talks, in effect, to layer 4 on the other. (Diagram: GeeksforGeeks, "Layers of OSI Model".)*
 
-18. **What is OSI model? Write different layers of OSI model.** *[DESCO Assistant Engineer (CSE) 10.09.2022 compact it 699 (ET: BUET)]*
+20. **What is OSI model? Write different layers of OSI model.** *[DESCO Assistant Engineer (CSE) 10.09.2022 compact it 699 (ET: BUET)]*
 
 Answer:
 
@@ -6587,7 +6691,42 @@ The seven layers
 
    - Layers 1–3 are the network support layers, 5–7 the user support layers, and 4 joins them.
 
-19. **(খ) Computer network এর OSI 7-Layer গুলো উদাহরণসহ লিখুন।** *[BPSC Assistant Programmer (ICT Ministry) 2021 compact it 767 (ET: N/A)]*
+21. **What is OSI model? Write down the name of OSI model layer.** *[RAKUB Network System Engineer (PO) 10.10.2021 compact it 837 (ET: N/A)]*
+
+Answer:
+
+   What is the OSI model
+   - **OSI** stands for **Open Systems Interconnection**. It is a 7-layer reference model published by **ISO** in 1984 that describes how data travels from an application on one computer to an application on another.
+   - "Open" means it is not owned by any company, so any vendor can build to it.
+   - Each layer does one clearly defined job, uses the service of the layer below, and offers a service to the layer above. A layer on one machine talks logically to the *same* layer on the other machine.
+   - Its purposes: make different vendors' equipment interoperate, break one hard problem into seven smaller ones, allow one layer to be changed without touching the rest, and give engineers a common vocabulary for design and fault-finding.
+
+   Names of the seven layers
+
+   ```
+   7. Application   - user services                      (HTTP, FTP, SMTP, DNS)
+   6. Presentation  - translation, encryption, compression (TLS, JPEG)
+   5. Session       - session setup, control, teardown   (NetBIOS, RPC)
+   4. Transport     - segmentation, ports, reliability   (TCP, UDP)
+   3. Network       - logical addressing and routing     (IP, ICMP)
+   2. Data Link     - framing, MAC addressing, error detection (Ethernet)
+   1. Physical      - raw bits on the medium             (cables, hubs)
+   ```
+
+| # | Layer | PDU |
+|---|---|---|
+| 7–5 | Application, Presentation, Session | Data |
+| 4 | Transport | Segment |
+| 3 | Network | Packet |
+| 2 | Data Link | Frame |
+| 1 | Physical | Bit |
+
+   Points to note
+   - Memory aid: **A**ll **P**eople **S**eem **T**o **N**eed **D**ata **P**rocessing (7 → 1).
+   - The real internet runs on the 4-layer TCP/IP model; OSI remains the teaching and troubleshooting reference.
+   - Going down the stack each layer adds a header (encapsulation); going up, each layer removes it (de-encapsulation).
+
+22. **(খ) Computer network এর OSI 7-Layer গুলো উদাহরণসহ লিখুন।** *[BPSC Assistant Programmer (ICT Ministry) 2021 compact it 767 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) The 7 layers of the OSI model with examples.
 
@@ -6604,7 +6743,7 @@ Answer: (Answered in English, as required for IT topics.) The 7 layers of the OS
    - Devices: hub at Layer 1, switch at Layer 2, router at Layer 3, firewall at Layer 4, proxy at Layer 7.
    - Memory aid: All People Seem To Need Data Processing.
 
-20. **Computer Network এ OSI Model এর Layer কয়টি?** *[BPSC Computer Operator 2021 compact it 781 (ET: N/A)]*
+23. **Computer Network এ OSI Model এর Layer কয়টি?** *[BPSC Computer Operator 2021 compact it 781 (ET: N/A)]*
 
    Answer: OSI মডেলে **৭টি layer** আছে।
    ```
@@ -6663,7 +6802,7 @@ Answer: (Answered in English, as required for IT topics.) The 7 layers of the OS
    - PDU-র নামগুলো পরীক্ষায় বারবার আসে — **bit, frame, packet, segment**, আর উপরের তিনটিতে শুধু **data**।
    - কোন যন্ত্র কোন layer-এ: **Hub = 1, Switch = 2, Router = 3, Firewall = 3/4, Gateway = 7**।
 
-21. **OSI Model এর কাজ কী? এর লেয়ারসমূহ কী কী?** *[BTRC Sub-Assistant Director (Technical) 2021 compact it 811 (ET: IBA)]*
+24. **OSI Model এর কাজ কী? এর লেয়ারসমূহ কী কী?** *[BTRC Sub-Assistant Director (Technical) 2021 compact it 811 (ET: IBA)]*
 
 Answer: (Answered in English, as required for IT topics.)
 
@@ -6686,42 +6825,7 @@ Its layers
 | 2 | Data Link | Framing, MAC addressing, error detection (Ethernet, PPP) |
 | 1 | Physical | Raw bit transmission (cable, fibre, radio) |
 
-22. **What is OSI model? Write down the name of OSI model layer.** *[RAKUB Network System Engineer (PO) 10.10.2021 compact it 837 (ET: N/A)]*
-
-Answer:
-
-   What is the OSI model
-   - **OSI** stands for **Open Systems Interconnection**. It is a 7-layer reference model published by **ISO** in 1984 that describes how data travels from an application on one computer to an application on another.
-   - "Open" means it is not owned by any company, so any vendor can build to it.
-   - Each layer does one clearly defined job, uses the service of the layer below, and offers a service to the layer above. A layer on one machine talks logically to the *same* layer on the other machine.
-   - Its purposes: make different vendors' equipment interoperate, break one hard problem into seven smaller ones, allow one layer to be changed without touching the rest, and give engineers a common vocabulary for design and fault-finding.
-
-   Names of the seven layers
-
-   ```
-   7. Application   - user services                      (HTTP, FTP, SMTP, DNS)
-   6. Presentation  - translation, encryption, compression (TLS, JPEG)
-   5. Session       - session setup, control, teardown   (NetBIOS, RPC)
-   4. Transport     - segmentation, ports, reliability   (TCP, UDP)
-   3. Network       - logical addressing and routing     (IP, ICMP)
-   2. Data Link     - framing, MAC addressing, error detection (Ethernet)
-   1. Physical      - raw bits on the medium             (cables, hubs)
-   ```
-
-| # | Layer | PDU |
-|---|---|---|
-| 7–5 | Application, Presentation, Session | Data |
-| 4 | Transport | Segment |
-| 3 | Network | Packet |
-| 2 | Data Link | Frame |
-| 1 | Physical | Bit |
-
-   Points to note
-   - Memory aid: **A**ll **P**eople **S**eem **T**o **N**eed **D**ata **P**rocessing (7 → 1).
-   - The real internet runs on the 4-layer TCP/IP model; OSI remains the teaching and troubleshooting reference.
-   - Going down the stack each layer adds a header (encapsulation); going up, each layer removes it (de-encapsulation).
-
-23. **Write down the functionality of OSI model.** *[Combined 4 Banks Assistant Programmer 2020 compact it 1007-1008 (ET: DU)]*
+25. **Write down the functionality of OSI model.** *[Combined 4 Banks Assistant Programmer 2020 compact it 1007-1008 (ET: DU)]*
 
 Answer: Functionality of the OSI model, layer by layer.
 
@@ -6742,7 +6846,7 @@ Answer: Functionality of the OSI model, layer by layer.
    - Systematic troubleshooting, layer by layer.
    - A common vocabulary for network design and teaching.
 
-24. **OSI Model এর Layer গুলো বর্ণনা করুন।** *[BPSC Assistant Maintenance Engineer (CSE) 2020 compact it 1019 (ET: N/A)]*
+26. **OSI Model এর Layer গুলো বর্ণনা করুন।** *[BPSC Assistant Maintenance Engineer (CSE) 2020 compact it 1019 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) Description of the OSI layers.
 
@@ -6756,7 +6860,7 @@ Answer: (Answered in English, as required for IT topics.) Description of the OSI
 
    - Data flows down the stack at the sender (encapsulation) and up the stack at the receiver (decapsulation): Data -> Segment -> Packet -> Frame -> Bits.
 
-25. **(ক) OSI Model (Layer) এর সাতটি Layer কী কী? প্রথম দুটি সংক্ষেপে বর্ণনা করুন।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 compact it 1097-1098 (ET: N/A)]*
+27. **(ক) OSI Model (Layer) এর সাতটি Layer কী কী? প্রথম দুটি সংক্ষেপে বর্ণনা করুন।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 compact it 1097-1098 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.)
 
@@ -6790,7 +6894,7 @@ Answer: (Answered in English, as required for IT topics.)
    - Sub-layers: LLC (interface to Layer 3) and MAC (addressing and media access).
    - PDU: frame. Devices: switch, bridge, NIC. Protocols: Ethernet, PPP, HDLC.
 
-26. **Describe the OSI layers. Draw a diagram to show the hierarchy when the data is transmitted or received.** *[Combined Bank Senior Officer (IT/ICT) 2019 compact it 1114 (ET: DU)]*
+28. **Describe the OSI layers. Draw a diagram to show the hierarchy when the data is transmitted or received.** *[Combined Bank Senior Officer (IT/ICT) 2019 compact it 1114 (ET: DU)]*
 
 Answer:
 
@@ -6834,7 +6938,7 @@ The OSI layers
 
    *Note what the unit of data is called at each stage — **data** at the top three layers, **segment** at Transport, **packet** at Network, **frame** at Data Link and **bits** at Physical. Exam questions very often ask for exactly that sequence. (Diagram: GeeksforGeeks, "Layers of OSI Model".)*
 
-27. **OSI model এর layer গুলোর নাম লিখ।** *[NPCBL Junior Technical Engineer 2019 compact it 1148 (ET: BUET)]*
+29. **OSI model এর layer গুলোর নাম লিখ।** *[NPCBL Junior Technical Engineer 2019 compact it 1148 (ET: BUET)]*
 
    Answer: *(Answered in English, as required for IT topics.)*
 
@@ -6886,7 +6990,7 @@ The OSI layers
    - The model was published by **ISO in 1984**. It is a **reference model** for describing networks; the 4-layer **TCP/IP** model is what actually runs.
    - Layers **1–3 are network support**, **5–7 user support**, and **layer 4 joins them**.
 
-28. **What is OSI model? Which layers are important for data transfer and user interaction?** *[Bangladesh Water Development Board Assistant Programmer 2018 compact it 1189 (ET: N/A)]*
+30. **What is OSI model? Which layers are important for data transfer and user interaction?** *[Bangladesh Water Development Board Assistant Programmer 2018 compact it 1189 (ET: N/A)]*
 
 Answer:
 
@@ -6906,7 +7010,7 @@ Answer:
 
    - In short: layers 1–4 are the network support (data transfer) layers, and layers 5–7 are the user support (interaction) layers, with Transport acting as the bridge between the two groups.
 
-29. **Name OSI layer that transmitted bit stream to frames.** *[NWPGCL Assistant Engineer (CSE) 2018 compact it 1213-1214 (ET: N/A)]*
+31. **Name OSI layer that transmitted bit stream to frames.** *[NWPGCL Assistant Engineer (CSE) 2018 compact it 1213-1214 (ET: N/A)]*
 
    Answer: The **Data Link layer (Layer 2)** converts a bit stream into **frames**.
 
@@ -6964,63 +7068,9 @@ Answer:
    - Keep the PDUs in order: **bit (L1) → frame (L2) → packet (L3) → segment (L4)**.
    - The Data Link layer only **detects** errors with its CRC; it does not usually correct them. Recovery is left to retransmission, either here or at the Transport layer.
 
-30. **Draw and explain the 7 layers of the OSI Model.** *[Combined Bank Assistant Network Engineer 16-10-2026]*
-
-    Answer: The Open Systems Interconnection (OSI) reference model is a 7-layer architectural framework developed by ISO for standardized network communications.
-
-    ```
-    +-----------------------------------------+
-    | 7. Application  (HTTP, DNS, SMTP, FTP)  |
-    +-----------------------------------------+
-    | 6. Presentation (SSL/TLS, JPEG, ASCII)  |
-    +-----------------------------------------+
-    | 5. Session      (RPC, NetBIOS, Sockets) |
-    +-----------------------------------------+
-    | 4. Transport    (TCP, UDP) - Segment    |
-    +-----------------------------------------+
-    | 3. Network      (IP, ICMP, OSPF) - Packet
-    +-----------------------------------------+
-    | 2. Data Link    (Ethernet, MAC) - Frame |
-    +-----------------------------------------+
-    | 1. Physical     (Bits, Cables, RJ-45)   |
-    +-----------------------------------------+
-    ```
-
-    - Layer 7 - Application Layer: Provides direct network interface to user applications and services (HTTP, FTP, SMTP, DNS).
-    - Layer 6 - Presentation Layer: Handles data formatting, syntax translation, data compression, and encryption/decryption (TLS, JPEG, ASCII).
-    - Layer 5 - Session Layer: Establishes, manages, synchronizes, and terminates communication sessions between local and remote applications.
-    - Layer 4 - Transport Layer: Provides end-to-end communication, flow control, segmentation, error recovery, and port addressing (TCP, UDP). PDU is Segment.
-    - Layer 3 - Network Layer: Manages logical addressing (IP) and determines path selection/routing across internetworks. PDU is Packet.
-    - Layer 2 - Data Link Layer: Handles physical node-to-node frame delivery, MAC addressing, error detection (CRC), and media access control. PDU is Frame.
-    - Layer 1 - Physical Layer: Transmits raw unstructured bit streams over physical transmission media (cables, connectors, electrical/optical signals).
-
-   The seven layers drawn out
-   ![The seven layers of the OSI model stacked from Physical at the bottom to Application at the top, each layer labelled with its main function](images/osi-seven-layers.png)
-
-   *When a question says "draw and explain", give the stack in order and one line of function per layer — that is what the marks are for. (Diagram: GeeksforGeeks, "Layers of OSI Model".)*
-
-31. **Explain the OSI reference model and the functions of its seven layers.** *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
-
-   Answer: The `OSI (Open Systems Interconnection) model` is a 7-layer framework created by ISO that shows how data travels from one computer to another over a network. Each layer has one clear job and passes data to the layer above or below it.
-
-   ![The seven layers of the OSI model from Physical at layer 1 up to Application at layer 7 with key functions](images/osi-seven-layers.png)
-
-   *The seven layers of the OSI model and their main roles. (Diagram: GeeksforGeeks, "OSI Model".)*
-
-   Functions of the 7 Layers (from bottom to top)
-   - **1. Physical Layer (Layer 1):** Sends raw binary bits (`0`s and `1`s) over cables, fiber optics, or wireless radio waves. It defines cable types, voltages, and bit rates (e.g., Ethernet cables, hubs).
-   - **2. Data Link Layer (Layer 2):** Groups bits into `frames` and handles node-to-node delivery on the same local network. It uses physical `MAC addresses` and detects transmission errors using checks like CRC (e.g., switches, Ethernet).
-   - **3. Network Layer (Layer 3):** Moves `packets` across different networks from source to destination. It assigns logical `IP addresses` and chooses the best path using `routing` (e.g., IP, ICMP, routers).
-   - **4. Transport Layer (Layer 4):** Provides end-to-end delivery between applications on two hosts. It splits data into `segments`, handles `flow control` and `error recovery`, and uses port numbers (e.g., `TCP` for reliable delivery, `UDP` for fast delivery).
-   - **5. Session Layer (Layer 5):** Opens, manages, and closes communication sessions between two apps. It also adds `checkpoints` so large transfers can resume after a failure.
-   - **6. Presentation Layer (Layer 6):** Acts as the translator of the network. It converts data formats (e.g., ASCII), compresses data to save bandwidth, and encrypts/decrypts data for security (e.g., SSL/TLS).
-   - **7. Application Layer (Layer 7):** The layer closest to the user. It gives software like web browsers and email apps access to network services (e.g., `HTTP`, `FTP`, `SMTP`, `DNS`).
-
-   Points to note
-   - Easy way to remember bottom-to-top: **P**lease **D**o **N**ot **T**hrow **S**ausage **P**izza **A**way (Physical, Data Link, Network, Transport, Session, Presentation, Application).
-   - Lower layers (1–3) focus on moving data across hardware and networks; upper layers (5–7) focus on application data.
-
 ### TCP/IP Model (12)
+
+#### Previous Year Questions (12)
 
 1. **In the TCP/IP model, how is data known in the different layers?** *[DPDC Assistant Engineer (CSE) 17.10.2025 compact it 1453 (ET: N/A)]*
 
@@ -7045,26 +7095,7 @@ Answer: The name given to the data changes at every layer. The unit is called th
    - This wrapping process is called encapsulation at the sender and decapsulation at the receiver.
    - Memory aid: Data, Segment, Packet, Frame, Bits — "Do Some People Fear Birthdays".
 
-2. **(b) Explain the TCP/IP protocol switch layers.** *[Cadet College (Combined) Lecturer ICT 11.05.2025 compact it 1444 (ET: N/A)]*
-
-Answer: The TCP/IP protocol suite has 4 layers. It was created by the US Department of Defense and is the model the internet actually runs on.
-
-| Layer | OSI equivalent | Function | Protocols |
-|---|---|---|---|
-| Application | 7, 6, 5 | User services, data formatting, session control — all in one layer | HTTP, HTTPS, FTP, SMTP, DNS, DHCP, SNMP, Telnet, SSH |
-| Transport | 4 | End-to-end delivery, segmentation, port addressing, reliability | TCP, UDP |
-| Internet | 3 | Logical (IP) addressing, routing, fragmentation | IP, ICMP, ARP, IGMP |
-| Network Access (Link) | 2, 1 | Framing, MAC addressing, physical transmission | Ethernet, Wi-Fi, PPP, Frame Relay |
-
-   Layer details
-   - Application – the interface for the user's program. A browser uses HTTP, mail uses SMTP/POP3/IMAP, name lookup uses DNS.
-   - Transport – TCP gives connection-oriented, reliable, ordered delivery with the three-way handshake, acknowledgements, retransmission and flow control. UDP is connectionless and fast, used for DNS, DHCP, streaming and VoIP. Port numbers identify the application.
-   - Internet – IP puts a source and destination address on every packet and routers forward it hop by hop. It is connectionless and best-effort. ICMP reports errors and carries ping; ARP resolves IP to MAC.
-   - Network Access – puts the packet into a frame, adds MAC addresses and a CRC, and drives the actual medium.
-
-   - The "switching" between layers is encapsulation: each layer adds its own header on the way down and strips it on the way up.
-
-3. **(b) Draw the diagram of TCP/IP protocol suite and mention the name of protocols used in different layers of TCP/IP.** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1352 (ET: N/A)]*
+2. **(b) Draw the diagram of TCP/IP protocol suite and mention the name of protocols used in different layers of TCP/IP.** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1352 (ET: N/A)]*
 
 Answer:
 
@@ -7106,73 +7137,26 @@ Protocols by layer
 
    *TCP/IP is the model the internet is actually built on; OSI is the teaching model. Notice that TCP/IP's Application layer alone covers what OSI splits into Application, Presentation and Session. (Diagram: GeeksforGeeks, "TCP/IP Model".)*
 
-4. **Tabular representation of TCP/IP layer, functions of each layer, Associate protocols, device, and software in each layer. Different types of network firewalls. Explain NGFW compared to traditional firewall.** *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 compact it 301 (ET: BIBM)]*
+3. **(b) Explain the TCP/IP protocol switch layers.** *[Cadet College (Combined) Lecturer ICT 11.05.2025 compact it 1444 (ET: N/A)]*
 
-Answer:
+Answer: The TCP/IP protocol suite has 4 layers. It was created by the US Department of Defense and is the model the internet actually runs on.
 
-(a) TCP/IP layers, functions, protocols, devices and software
-
-| Layer | Function | Protocols | Devices | Software |
-|---|---|---|---|---|
-| Application | User services, data format, session control | HTTP, HTTPS, FTP, SMTP, DNS, DHCP, SNMP, SSH | Proxy server, WAF, application gateway | Browser, mail client, web server, DNS server |
-| Transport | End-to-end delivery, ports, flow and error control | TCP, UDP | Stateful firewall, load balancer | Socket library, TCP stack |
-| Internet | Logical addressing, routing, fragmentation | IP, ICMP, ARP, IGMP, OSPF, BGP | Router, Layer 3 switch | Routing daemon, IP stack |
-| Network Access | Framing, MAC addressing, physical signalling | Ethernet, Wi-Fi, PPP, ARP | Switch, bridge, hub, NIC, AP | NIC driver, firmware |
-
-(b) Types of network firewall
-
-| Type | How it works |
-|---|---|
-| Packet-filtering | Checks source/destination IP, port and protocol against ACLs. Fast but stateless |
-| Stateful inspection | Keeps a connection table and allows return traffic only for sessions it saw start |
-| Application-layer (proxy) | Terminates and re-originates the connection, inspecting the payload of HTTP, FTP, DNS |
-| Circuit-level gateway | Validates the TCP handshake at the session layer, does not inspect content |
-| NAT firewall | Hides internal addresses behind one public address |
-| NGFW | All of the above plus deep packet inspection, IPS, application awareness and threat intelligence |
-| Cloud / WAF | Delivered as a service; a WAF specifically protects web applications from SQLi and XSS |
-
-(c) NGFW compared with a traditional firewall
-
-| Point | Traditional firewall | Next Generation Firewall (NGFW) |
-|---|---|---|
-| Inspection depth | Header only (IP, port, protocol) | Deep packet inspection of the payload |
-| Application awareness | Sees only port 80 or 443 | Identifies the actual application — Facebook, Skype, BitTorrent — even on port 443 |
-| User awareness | IP based | Integrates with Active Directory, so rules follow the user |
-| Threat prevention | None | Built-in IPS, antivirus, sandboxing, anti-bot |
-| Encrypted traffic | Cannot inspect | SSL/TLS decryption and inspection |
-| Intelligence | Static rules | Live threat-intelligence feeds and reputation lists |
-| Cost and load | Cheap, fast | Expensive, needs more CPU |
-
-   - In short: a traditional firewall asks "which port?", an NGFW asks "which application, which user, and is the content malicious?"
-
-5. **Explain TCP/IP model and its protocol and device.** *[BRiCM Assistant Maintenance Engineer 24.02.2024 compact it 404 (ET: N/A)]*
-
-Answer:
-
-   The TCP/IP model
-   - A 4-layer practical model developed by the US DoD and used by the internet. Each layer has real, implemented protocols, unlike the theoretical OSI model.
-
-| Layer | Function | Protocols | Devices |
+| Layer | OSI equivalent | Function | Protocols |
 |---|---|---|---|
-| Application | Services to the user program, formatting, sessions | HTTP, HTTPS, FTP, SMTP, POP3, IMAP, DNS, DHCP, SNMP, Telnet, SSH | Proxy, application gateway, WAF |
-| Transport | Segmentation, ports, reliability, flow control | TCP, UDP | Stateful firewall, load balancer |
-| Internet | IP addressing, routing, fragmentation | IP, ICMP, ARP, IGMP, OSPF, RIP, BGP | Router, Layer 3 switch |
-| Network Access | Framing, MAC addressing, media access, bit transmission | Ethernet, Wi-Fi, PPP, Frame Relay | Switch, bridge, hub, NIC, modem, cable |
+| Application | 7, 6, 5 | User services, data formatting, session control — all in one layer | HTTP, HTTPS, FTP, SMTP, DNS, DHCP, SNMP, Telnet, SSH |
+| Transport | 4 | End-to-end delivery, segmentation, port addressing, reliability | TCP, UDP |
+| Internet | 3 | Logical (IP) addressing, routing, fragmentation | IP, ICMP, ARP, IGMP |
+| Network Access (Link) | 2, 1 | Framing, MAC addressing, physical transmission | Ethernet, Wi-Fi, PPP, Frame Relay |
 
-   Short explanation of each layer
-   - Application – what the user sees: the browser, the mail client, name lookup through DNS.
-   - Transport – TCP for reliable, ordered delivery with the three-way handshake and acknowledgements; UDP for speed with no guarantee. Port numbers identify the process.
-   - Internet – IP gives every host a logical address; routers forward packets hop by hop using the longest prefix match. Best-effort and connectionless.
-   - Network Access – merges the OSI Data Link and Physical layers; builds frames, adds MAC addresses and a CRC, and puts the signal on the wire.
+   Layer details
+   - Application – the interface for the user's program. A browser uses HTTP, mail uses SMTP/POP3/IMAP, name lookup uses DNS.
+   - Transport – TCP gives connection-oriented, reliable, ordered delivery with the three-way handshake, acknowledgements, retransmission and flow control. UDP is connectionless and fast, used for DNS, DHCP, streaming and VoIP. Port numbers identify the application.
+   - Internet – IP puts a source and destination address on every packet and routers forward it hop by hop. It is connectionless and best-effort. ICMP reports errors and carries ping; ARP resolves IP to MAC.
+   - Network Access – puts the packet into a frame, adds MAC addresses and a CRC, and drives the actual medium.
 
-   - Data unit names: Data -> Segment -> Packet -> Frame -> Bits.
+   - The "switching" between layers is encapsulation: each layer adds its own header on the way down and strips it on the way up.
 
-   The four layers and their protocols
-   ![The TCP/IP model shown as four layers — Network Access, Internet, Transport and Application — each annotated with the protocols and devices that operate at that layer](images/tcpip-four-layers.webp)
-
-   *Match each protocol to its layer as you revise: Ethernet and Wi-Fi at Network Access, IP and ICMP at Internet, TCP and UDP at Transport, HTTP, FTP, SMTP and DNS at Application. (Diagram: GeeksforGeeks, "TCP/IP Model".)*
-
-6. **How many TCP/IP layer? Write its Layer name?** *[BARI Assistant Maintenance Engineer 10.05.2024 compact it 1461 (ET: N/A)]*
+4. **How many TCP/IP layer? Write its Layer name?** *[BARI Assistant Maintenance Engineer 10.05.2024 compact it 1461 (ET: N/A)]*
 
    Answer: The TCP/IP model has **4 layers**.
    ```
@@ -7216,6 +7200,72 @@ Answer:
    Points to note
    - Some books show a **5-layer** TCP/IP model, splitting Network Access back into Data Link and Physical. Both are accepted — say which version you are using.
    - The OSI model survives because its **seven layers describe what happens more clearly**, which is why network engineers still say "a layer 3 problem" or "a layer 7 firewall" even though the stack they are running is TCP/IP.
+
+5. **Tabular representation of TCP/IP layer, functions of each layer, Associate protocols, device, and software in each layer. Different types of network firewalls. Explain NGFW compared to traditional firewall.** *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 compact it 301 (ET: BIBM)]*
+
+Answer:
+
+(a) TCP/IP layers, functions, protocols, devices and software
+
+| Layer | Function | Protocols | Devices | Software |
+|---|---|---|---|---|
+| Application | User services, data format, session control | HTTP, HTTPS, FTP, SMTP, DNS, DHCP, SNMP, SSH | Proxy server, WAF, application gateway | Browser, mail client, web server, DNS server |
+| Transport | End-to-end delivery, ports, flow and error control | TCP, UDP | Stateful firewall, load balancer | Socket library, TCP stack |
+| Internet | Logical addressing, routing, fragmentation | IP, ICMP, ARP, IGMP, OSPF, BGP | Router, Layer 3 switch | Routing daemon, IP stack |
+| Network Access | Framing, MAC addressing, physical signalling | Ethernet, Wi-Fi, PPP, ARP | Switch, bridge, hub, NIC, AP | NIC driver, firmware |
+
+(b) Types of network firewall
+
+| Type | How it works |
+|---|---|
+| Packet-filtering | Checks source/destination IP, port and protocol against ACLs. Fast but stateless |
+| Stateful inspection | Keeps a connection table and allows return traffic only for sessions it saw start |
+| Application-layer (proxy) | Terminates and re-originates the connection, inspecting the payload of HTTP, FTP, DNS |
+| Circuit-level gateway | Validates the TCP handshake at the session layer, does not inspect content |
+| NAT firewall | Hides internal addresses behind one public address |
+| NGFW | All of the above plus deep packet inspection, IPS, application awareness and threat intelligence |
+| Cloud / WAF | Delivered as a service; a WAF specifically protects web applications from SQLi and XSS |
+
+(c) NGFW compared with a traditional firewall
+
+| Point | Traditional firewall | Next Generation Firewall (NGFW) |
+|---|---|---|
+| Inspection depth | Header only (IP, port, protocol) | Deep packet inspection of the payload |
+| Application awareness | Sees only port 80 or 443 | Identifies the actual application — Facebook, Skype, BitTorrent — even on port 443 |
+| User awareness | IP based | Integrates with Active Directory, so rules follow the user |
+| Threat prevention | None | Built-in IPS, antivirus, sandboxing, anti-bot |
+| Encrypted traffic | Cannot inspect | SSL/TLS decryption and inspection |
+| Intelligence | Static rules | Live threat-intelligence feeds and reputation lists |
+| Cost and load | Cheap, fast | Expensive, needs more CPU |
+
+   - In short: a traditional firewall asks "which port?", an NGFW asks "which application, which user, and is the content malicious?"
+
+6. **Explain TCP/IP model and its protocol and device.** *[BRiCM Assistant Maintenance Engineer 24.02.2024 compact it 404 (ET: N/A)]*
+
+Answer:
+
+   The TCP/IP model
+   - A 4-layer practical model developed by the US DoD and used by the internet. Each layer has real, implemented protocols, unlike the theoretical OSI model.
+
+| Layer | Function | Protocols | Devices |
+|---|---|---|---|
+| Application | Services to the user program, formatting, sessions | HTTP, HTTPS, FTP, SMTP, POP3, IMAP, DNS, DHCP, SNMP, Telnet, SSH | Proxy, application gateway, WAF |
+| Transport | Segmentation, ports, reliability, flow control | TCP, UDP | Stateful firewall, load balancer |
+| Internet | IP addressing, routing, fragmentation | IP, ICMP, ARP, IGMP, OSPF, RIP, BGP | Router, Layer 3 switch |
+| Network Access | Framing, MAC addressing, media access, bit transmission | Ethernet, Wi-Fi, PPP, Frame Relay | Switch, bridge, hub, NIC, modem, cable |
+
+   Short explanation of each layer
+   - Application – what the user sees: the browser, the mail client, name lookup through DNS.
+   - Transport – TCP for reliable, ordered delivery with the three-way handshake and acknowledgements; UDP for speed with no guarantee. Port numbers identify the process.
+   - Internet – IP gives every host a logical address; routers forward packets hop by hop using the longest prefix match. Best-effort and connectionless.
+   - Network Access – merges the OSI Data Link and Physical layers; builds frames, adds MAC addresses and a CRC, and puts the signal on the wire.
+
+   - Data unit names: Data -> Segment -> Packet -> Frame -> Bits.
+
+   The four layers and their protocols
+   ![The TCP/IP model shown as four layers — Network Access, Internet, Transport and Application — each annotated with the protocols and devices that operate at that layer](images/tcpip-four-layers.webp)
+
+   *Match each protocol to its layer as you revise: Ethernet and Wi-Fi at Network Access, IP and ICMP at Internet, TCP and UDP at Transport, HTTP, FTP, SMTP and DNS at Application. (Diagram: GeeksforGeeks, "TCP/IP Model".)*
 
 7. **What is TCP/IP model? Briefly explain TCP/IP model.** *[RAKUB Network System Engineer (PO) 10.10.2021 compact it 837 (ET: N/A)], [EGCB Sub-Divisional Engineer (ICT) 28.01.2023 compact it 563 (ET: BUET)]*
 
@@ -7344,6 +7394,8 @@ Answer: (Answered in English, as required for IT topics.) The TCP/IP protocol su
    - Together: the application hands data to TCP, TCP makes it reliable and adds ports, IP adds addresses and finds the path, and the link layer physically moves it. The result is that any two hosts on earth can exchange data.
 
 ### OSI vs TCP/IP Comparison (7)
+
+#### Previous Year Questions (7)
 
 1. **Differentiate between OSI Model and TCP/IP Model. Draw the diagram of 4 Layers of TCP/IP Model including the main function of each layer and related protocols. List some basic functions performed at MAC layer.** *[Rupali Bank Ltd. Assistant Network Engineer 04.11.2023 compact it 530 (ET: MIST)]*
 
@@ -7631,7 +7683,40 @@ Mapping and comparison
 
 ### Off-topic / Misplaced Content (5)
 
-1. **(b) Given following values:** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 70]]*
+#### Previous Year Questions (5)
+
+1. **Add suitable prepositions (২টি বাক্য দেওয়া হয়).** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 238]]*
+
+Answer: (This is an English grammar question that appears inside the networks paper.)
+
+   The two sentences
+   - 1. He is proficient **in** computer programming.
+   - 2. She has been suffering **from** fever **since** Monday.
+
+   Why each preposition is right
+   - **proficient in** — "proficient" (skilled) always takes `in` before the subject or skill. *Proficient at* is used with an activity, but `in` is the standard form with a field of study.
+   - **suffering from** — the verb "suffer" takes `from` when it is followed by an illness. (Note: *suffer for* means to bear a punishment.)
+   - **since Monday** — `since` is used with a **point** in time (Monday, 2019, morning); `for` is used with a **period** of time (two days, a week). The tense here is present perfect continuous, which goes with `since`.
+
+   Other appropriate prepositions commonly asked in these exams
+
+| Phrase | Preposition | Example |
+|---|---|---|
+| die | **of** (disease) / **from** (injury) | He died **of** malaria. |
+| senior, junior, superior, inferior, prior | **to** | He is senior **to** me. |
+| abide | **by** | We must abide **by** the rules. |
+| agree | **with** (a person) / **to** (a proposal) | I agree **with** you. I agree **to** the plan. |
+| congratulate | **on** | He congratulated me **on** my success. |
+| prevent | **from** | Rain prevented us **from** going. |
+| good, bad, expert | **at** | She is good **at** maths. |
+| depend, rely | **on** | It depends **on** the weather. |
+| married | **to** | She is married **to** a doctor. |
+
+   Points to note
+   - "Comparative-looking" Latin words — senior, junior, superior, inferior, prior, posterior — take **to**, never *than*.
+   - For time: `at` for a clock time, `on` for a day or date, `in` for a month, year or long period.
+
+2. **(b) Given following values:** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 70]]*
 True Positive (TP) = 560 True Negative (TN) = 330 False Positive (FP) = 60 False Negative (FN) = 50 Calculate the following: (i) Accuracy (ii) Precision (iii) Recall (iv) F1 Score
 
 Answer: (This is a machine-learning evaluation question that appears inside the networks paper.)
@@ -7676,7 +7761,101 @@ Answer: (This is a machine-learning evaluation question that appears inside the 
    - The F1 shortcut `2TP / (2TP + FP + FN)` avoids rounding errors — use it instead of plugging in rounded precision and recall.
    - Accuracy alone can lie when one class dominates. If 99 out of 100 samples were negative, always answering "negative" would score 99% accuracy and be useless. That is why precision, recall and F1 are reported together.
 
-2. **Write a Java class named BankAccount having the following: Private fields: account_name, account_number, balance (encapsulation), Methods: deposit(), withdraw(), display(). Show code with access control and method implementation.** *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [bitbox it book 226-228]]*
+3. **Preposition:** *[National Skills Development Authority – NSDA Post: Programmer; Date: 10 March, 2024 Exam Taker: NSDA; Total:90 GK:60, T:30 [bitbox it book 376]]*
+
+Answer: (This is an English grammar question that appears inside the networks paper.)
+
+   What a preposition is
+   - A preposition is a word placed before a noun or pronoun to show its relation to another word in the sentence — relation of **place**, **time**, **direction**, **cause** or **manner**.
+   - The noun that follows it is called its **object**: *in the room*, *after dinner*, *to Dhaka*.
+   - Examples: in, on, at, by, for, from, of, to, with, under, over, between, among, since, during, through.
+
+   1. Appropriate prepositions (fixed combinations)
+
+| Word | Preposition | Example |
+|---|---|---|
+| abide | **by** | We must abide **by** the rules. |
+| agree | **with** a person / **to** a proposal | I agree **with** him. I agree **to** the plan. |
+| congratulate | **on** | He congratulated me **on** my success. |
+| prevent | **from** | Illness prevented him **from** coming. |
+| suffer | **from** | She is suffering **from** fever. |
+| die | **of** a disease / **from** an injury | He died **of** cholera. |
+| proficient / expert | **in** | He is proficient **in** English. |
+| senior, junior, superior, inferior, prior | **to** | He is senior **to** me. |
+| depend, rely | **on** | It depends **on** you. |
+| married | **to** | She is married **to** a teacher. |
+
+   2. Prepositions of time and place
+
+| Preposition | Used for | Example |
+|---|---|---|
+| **in** | months, years, seasons, long periods, large places | in 2024, in June, in Dhaka |
+| **on** | days, dates, surfaces | on Sunday, on 26th March, on the table |
+| **at** | exact clock time, small or specific places | at 10:00 AM, at Dhanmondi, at the door |
+| **since** | a **point** of time (with perfect tenses) | since Monday, since 2019 |
+| **for** | a **period** of time | for three days, for a week |
+| **by** | not later than | Finish it **by** Friday. |
+| **from … to** | a start and an end | from Saturday **to** Thursday |
+
+   Points to note
+   - `since` needs a point in time, `for` needs a length of time. This single pair is the most frequently tested rule.
+   - The "comparative" Latin adjectives — senior, junior, superior, inferior, prior — take **to**, never *than*.
+   - A preposition is always followed by a noun, pronoun or gerund (-ing form), never a plain verb: *prevent him from going*, not *from go*.
+
+4. **Given a positive integer N, return the \text{N}^\text{th} row of Pascal's triangle. (Pascal's triangle is a triangular array of the binomial coefficients formed by summing up the elements or previous row.** *[ICB - Standard Aptitude Test (SAT) Post: Assistant Programmer; Date: 01 January 2024 Exam taker: FBS, DU; Time: 1.00 Hours [bitbox it book 324]]*
+
+Answer: (This is a programming question that appears inside the networks paper.)
+
+   What Pascal's triangle is
+   - It is a triangle of numbers where every row starts and ends with 1, and every other number is the sum of the two numbers directly above it.
+   ```
+   row 1:            1
+   row 2:           1 1
+   row 3:          1 2 1
+   row 4:         1 3 3 1
+   row 5:        1 4 6 4 1
+   ```
+   - The k-th entry of row N is the binomial coefficient C(N, k).
+
+   The slow way and the fast way
+   - **Slow:** build every row from row 1 upward, adding neighbouring pairs. That costs O(N²) time and O(N²) space if all rows are kept.
+   - **Fast:** compute the asked row directly. Each term is got from the previous term by one multiply and one divide:
+   $$C(N, k) = C(N, k-1) \times \frac{N - k + 1}{k}$$
+   This gives the whole row in **O(N)** time and **O(N)** space (just the answer row).
+
+   Code
+   ```python
+   def get_pascal_row(n):
+       """Return the n-th row of Pascal's triangle (n is 1-indexed)."""
+       row = [1]
+       for k in range(1, n):
+           val = row[-1] * (n - k) // k
+           row.append(val)
+       return row
+
+   print(get_pascal_row(1))   # [1]
+   print(get_pascal_row(5))   # [1, 4, 6, 4, 1]
+   print(get_pascal_row(6))   # [1, 5, 10, 10, 5, 1]
+   ```
+
+   Dry run for N = 5
+   ```
+   start      row = [1]
+   k = 1 :    1 * (5-1) // 1 = 4    -> row = [1, 4]
+   k = 2 :    4 * (5-2) // 2 = 6    -> row = [1, 4, 6]
+   k = 3 :    6 * (5-3) // 3 = 4    -> row = [1, 4, 6, 4]
+   k = 4 :    4 * (5-4) // 4 = 1    -> row = [1, 4, 6, 4, 1]
+   ```
+
+   Complexity
+   - Time: **O(N)** — one pass, one multiply and divide per element.
+   - Space: **O(N)** — only the output row is stored.
+
+   Points to note
+   - Multiply **before** dividing. `row[-1] * (n-k) // k` is always exact because the product is divisible by k; doing the division first would lose precision.
+   - Watch the indexing. With this 1-indexed version, N = 5 gives `[1, 4, 6, 4, 1]` — the row of C(4, k). If the question uses 0-indexing, row 5 would be `[1, 5, 10, 10, 5, 1]`. Say which convention you used.
+
+5. **Write a Java class named BankAccount having the following: Private fields: account_name, account_number, balance (encapsulation), Methods: deposit(), withdraw(), display(). Show code with access control and method implementation.** *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [bitbox it book 226-228]]*
 
 Answer: (This is a Java / OOP question that appears inside the networks paper.) The class below shows **encapsulation**: the data is `private`, so nothing outside the class can touch the balance directly; it can only be changed through the `public` methods, which check the amount first.
 
@@ -7771,132 +7950,9 @@ Answer: (This is a Java / OOP question that appears inside the networks paper.) 
    - There is a getter for the balance but no setter, so the balance can be read but never assigned from outside.
    - For real money, `BigDecimal` is used instead of `double`, because `double` cannot store decimal amounts exactly.
 
-3. **Add suitable prepositions (২টি বাক্য দেওয়া হয়).** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 238]]*
-
-Answer: (This is an English grammar question that appears inside the networks paper.)
-
-   The two sentences
-   - 1. He is proficient **in** computer programming.
-   - 2. She has been suffering **from** fever **since** Monday.
-
-   Why each preposition is right
-   - **proficient in** — "proficient" (skilled) always takes `in` before the subject or skill. *Proficient at* is used with an activity, but `in` is the standard form with a field of study.
-   - **suffering from** — the verb "suffer" takes `from` when it is followed by an illness. (Note: *suffer for* means to bear a punishment.)
-   - **since Monday** — `since` is used with a **point** in time (Monday, 2019, morning); `for` is used with a **period** of time (two days, a week). The tense here is present perfect continuous, which goes with `since`.
-
-   Other appropriate prepositions commonly asked in these exams
-
-| Phrase | Preposition | Example |
-|---|---|---|
-| die | **of** (disease) / **from** (injury) | He died **of** malaria. |
-| senior, junior, superior, inferior, prior | **to** | He is senior **to** me. |
-| abide | **by** | We must abide **by** the rules. |
-| agree | **with** (a person) / **to** (a proposal) | I agree **with** you. I agree **to** the plan. |
-| congratulate | **on** | He congratulated me **on** my success. |
-| prevent | **from** | Rain prevented us **from** going. |
-| good, bad, expert | **at** | She is good **at** maths. |
-| depend, rely | **on** | It depends **on** the weather. |
-| married | **to** | She is married **to** a doctor. |
-
-   Points to note
-   - "Comparative-looking" Latin words — senior, junior, superior, inferior, prior, posterior — take **to**, never *than*.
-   - For time: `at` for a clock time, `on` for a day or date, `in` for a month, year or long period.
-
-4. **Given a positive integer N, return the \text{N}^\text{th} row of Pascal's triangle. (Pascal's triangle is a triangular array of the binomial coefficients formed by summing up the elements or previous row.** *[ICB - Standard Aptitude Test (SAT) Post: Assistant Programmer; Date: 01 January 2024 Exam taker: FBS, DU; Time: 1.00 Hours [bitbox it book 324]]*
-
-Answer: (This is a programming question that appears inside the networks paper.)
-
-   What Pascal's triangle is
-   - It is a triangle of numbers where every row starts and ends with 1, and every other number is the sum of the two numbers directly above it.
-   ```
-   row 1:            1
-   row 2:           1 1
-   row 3:          1 2 1
-   row 4:         1 3 3 1
-   row 5:        1 4 6 4 1
-   ```
-   - The k-th entry of row N is the binomial coefficient C(N, k).
-
-   The slow way and the fast way
-   - **Slow:** build every row from row 1 upward, adding neighbouring pairs. That costs O(N²) time and O(N²) space if all rows are kept.
-   - **Fast:** compute the asked row directly. Each term is got from the previous term by one multiply and one divide:
-   $$C(N, k) = C(N, k-1) \times \frac{N - k + 1}{k}$$
-   This gives the whole row in **O(N)** time and **O(N)** space (just the answer row).
-
-   Code
-   ```python
-   def get_pascal_row(n):
-       """Return the n-th row of Pascal's triangle (n is 1-indexed)."""
-       row = [1]
-       for k in range(1, n):
-           val = row[-1] * (n - k) // k
-           row.append(val)
-       return row
-
-   print(get_pascal_row(1))   # [1]
-   print(get_pascal_row(5))   # [1, 4, 6, 4, 1]
-   print(get_pascal_row(6))   # [1, 5, 10, 10, 5, 1]
-   ```
-
-   Dry run for N = 5
-   ```
-   start      row = [1]
-   k = 1 :    1 * (5-1) // 1 = 4    -> row = [1, 4]
-   k = 2 :    4 * (5-2) // 2 = 6    -> row = [1, 4, 6]
-   k = 3 :    6 * (5-3) // 3 = 4    -> row = [1, 4, 6, 4]
-   k = 4 :    4 * (5-4) // 4 = 1    -> row = [1, 4, 6, 4, 1]
-   ```
-
-   Complexity
-   - Time: **O(N)** — one pass, one multiply and divide per element.
-   - Space: **O(N)** — only the output row is stored.
-
-   Points to note
-   - Multiply **before** dividing. `row[-1] * (n-k) // k` is always exact because the product is divisible by k; doing the division first would lose precision.
-   - Watch the indexing. With this 1-indexed version, N = 5 gives `[1, 4, 6, 4, 1]` — the row of C(4, k). If the question uses 0-indexing, row 5 would be `[1, 5, 10, 10, 5, 1]`. Say which convention you used.
-
-5. **Preposition:** *[National Skills Development Authority – NSDA Post: Programmer; Date: 10 March, 2024 Exam Taker: NSDA; Total:90 GK:60, T:30 [bitbox it book 376]]*
-
-Answer: (This is an English grammar question that appears inside the networks paper.)
-
-   What a preposition is
-   - A preposition is a word placed before a noun or pronoun to show its relation to another word in the sentence — relation of **place**, **time**, **direction**, **cause** or **manner**.
-   - The noun that follows it is called its **object**: *in the room*, *after dinner*, *to Dhaka*.
-   - Examples: in, on, at, by, for, from, of, to, with, under, over, between, among, since, during, through.
-
-   1. Appropriate prepositions (fixed combinations)
-
-| Word | Preposition | Example |
-|---|---|---|
-| abide | **by** | We must abide **by** the rules. |
-| agree | **with** a person / **to** a proposal | I agree **with** him. I agree **to** the plan. |
-| congratulate | **on** | He congratulated me **on** my success. |
-| prevent | **from** | Illness prevented him **from** coming. |
-| suffer | **from** | She is suffering **from** fever. |
-| die | **of** a disease / **from** an injury | He died **of** cholera. |
-| proficient / expert | **in** | He is proficient **in** English. |
-| senior, junior, superior, inferior, prior | **to** | He is senior **to** me. |
-| depend, rely | **on** | It depends **on** you. |
-| married | **to** | She is married **to** a teacher. |
-
-   2. Prepositions of time and place
-
-| Preposition | Used for | Example |
-|---|---|---|
-| **in** | months, years, seasons, long periods, large places | in 2024, in June, in Dhaka |
-| **on** | days, dates, surfaces | on Sunday, on 26th March, on the table |
-| **at** | exact clock time, small or specific places | at 10:00 AM, at Dhanmondi, at the door |
-| **since** | a **point** of time (with perfect tenses) | since Monday, since 2019 |
-| **for** | a **period** of time | for three days, for a week |
-| **by** | not later than | Finish it **by** Friday. |
-| **from … to** | a start and an end | from Saturday **to** Thursday |
-
-   Points to note
-   - `since` needs a point in time, `for` needs a length of time. This single pair is the most frequently tested rule.
-   - The "comparative" Latin adjectives — senior, junior, superior, inferior, prior — take **to**, never *than*.
-   - A preposition is always followed by a noun, pronoun or gerund (-ing form), never a plain verb: *prevent him from going*, not *from go*.
-
 ### Networking Protocols & PDU Concepts (4)
+
+#### Previous Year Questions (4)
 
 1. **Fill up the following protocol table by work at which layer?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 452 (ET: BUET)]*
 
@@ -8032,6 +8088,8 @@ Answer: PDU stands for `Protocol Data Unit` — the name given to a unit of data
 
 ## Networking Fundamentals & Terminology (32)
 
+### Previous Year Questions (32)
+
 1. **Define Computer Network. Describe different types of Computer Networks.** *[Senior Officer IT (Job ID: 10225) Date: 22-05-2026 (ET: N/A)]*
 
 Answer: A computer network is a collection of two or more autonomous computing devices connected by a transmission medium and following common protocols, so that they can exchange data and share resources.
@@ -8142,44 +8200,7 @@ Answer: (Answered in English, as required for IT topics.)
    - The full end-to-end delay is $T_{total} = T_t + T_p + T_q + T_{proc}$, where $T_q$ is queueing delay (waiting in a router's buffer) and $T_{proc}$ is processing delay (header checks, routing lookup).
    - On a short LAN the transmission delay dominates; on a long satellite link the propagation delay dominates (about 270 ms up and down for a geostationary satellite).
 
-4. **Write short note: Network, Protocol, link, gateway, Node.** *[BREB Assistant Programmer 18.02.2023 compact it 470 (ET: N/A)]*
-
-Answer:
-
-   `Network`
-   - Two or more **autonomous** devices joined by a transmission medium and following common rules, so that they can exchange data and share resources.
-   - Five components: **sender**, **receiver**, **message**, **medium** and **protocol**.
-   - Classified by size: **PAN** (a few metres, Bluetooth), **LAN** (one building), **MAN** (a city), **WAN** (country or worldwide — the internet is the largest WAN).
-   - Judged on three criteria: performance, reliability and security.
-
-   `Protocol`
-   - The agreed set of rules that two communicating devices must both follow. Without a shared protocol, two machines can be connected and still not understand each other.
-   - It has three elements: **syntax** (the format and order of the fields), **semantics** (what each field means and what action to take), and **timing** (when to send and how fast).
-   - Examples: HTTP for web pages, SMTP for mail, TCP for reliable transport, IP for addressing and routing.
-
-   `Link`
-   - The physical or logical path that directly joins two **adjacent** nodes — one hop, with no node in between.
-   - **Guided (wired):** twisted pair (UTP/STP), coaxial cable, optical fibre.
-   - **Unguided (wireless):** radio, microwave, infrared, satellite.
-   - By connection: **point-to-point** (one dedicated link between two devices) or **multipoint/broadcast** (one link shared by several devices).
-
-   `Gateway`
-   - A node that joins two networks using **different protocols** and translates between them, so that each side can understand the other.
-   - It can work at **any** OSI layer, right up to layer 7, which is what separates it from a router (layer 3 only, same protocol on both sides).
-   - Every host also has a **default gateway**: the router address to which it sends all traffic meant for outside its own subnet.
-   - Examples: an email gateway between SMTP and a proprietary mail system; a VoIP gateway between an IP network and the old telephone network.
-
-   `Node`
-   - Any device on the network that has an address and can send, receive or forward data.
-   - **End nodes (hosts):** PC, laptop, mobile, printer, server — they create or consume data.
-   - **Intermediate nodes:** hub, switch, router, gateway — they move data along.
-
-   Points to note
-   - "Autonomous" in the definition of a network matters: each computer runs on its own. A CPU and its co-processor are connected but are *not* a network.
-   - A link joins two **adjacent** nodes; a path may cross many links and many nodes.
-   - Router vs gateway: every gateway routes, but not every router translates protocols.
-
-5. **(b) Define following terms: (i) Bandwidth (ii) Latency (iii) MAC Address (iv) IP address** *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 compact it 491 (ET: N/A)]*
+4. **(b) Define following terms: (i) Bandwidth (ii) Latency (iii) MAC Address (iv) IP address** *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 compact it 491 (ET: N/A)]*
 
 Answer:
 
@@ -8221,41 +8242,54 @@ Answer:
    - Bandwidth is capacity; throughput is delivery; latency is delay. Exam questions often mix the three.
    - `ping` shows latency (RTT), not bandwidth. A speed test shows throughput, not bandwidth.
 
-6. **Define networking and Internetworking. What are the different types of network? Explain in details.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 compact it 672 (ET: N/A)]*
+5. **Write short note: Network, Protocol, link, gateway, Node.** *[BREB Assistant Programmer 18.02.2023 compact it 470 (ET: N/A)]*
 
 Answer:
 
-   - `Networking` — connecting computing devices with media, devices and protocols so that they can share data and resources, plus the design and management of that single network.
-   - `Internetworking` — joining two or more `separate` networks, possibly of different technologies, into one working system. It is done by `routers` (and gateways when protocols differ) and needs a common network-layer protocol, which is `IP`. The Internet is its biggest example.
-   - Three kinds of internetwork: `Internet` (public, global), `Intranet` (private, one organisation) and `Extranet` (intranet opened to selected outsiders).
+   `Network`
+   - Two or more **autonomous** devices joined by a transmission medium and following common rules, so that they can exchange data and share resources.
+   - Five components: **sender**, **receiver**, **message**, **medium** and **protocol**.
+   - Classified by size: **PAN** (a few metres, Bluetooth), **LAN** (one building), **MAN** (a city), **WAN** (country or worldwide — the internet is the largest WAN).
+   - Judged on three criteria: performance, reliability and security.
 
-Types of network
+   `Protocol`
+   - The agreed set of rules that two communicating devices must both follow. Without a shared protocol, two machines can be connected and still not understand each other.
+   - It has three elements: **syntax** (the format and order of the fields), **semantics** (what each field means and what action to take), and **timing** (when to send and how fast).
+   - Examples: HTTP for web pages, SMTP for mail, TCP for reliable transport, IP for addressing and routing.
 
-| Type | Area | Ownership | Key points |
-|---|---|---|---|
-| PAN | 1–10 m | The individual | Bluetooth, NFC, infrared; personal devices only |
-| LAN | Up to 1–2 km | The organisation | Ethernet or Wi-Fi, switches, private IPs; highest speed, lowest delay and error |
-| CAN | 1–5 km | The institution | Joins several building LANs with a fibre backbone |
-| MAN | 5–50 km | Usually an ISP | Fibre ring, Metro Ethernet, microwave; joins LANs across a city |
-| WAN | 50 km+ | Links leased from carriers | MPLS, leased lines, satellite; higher delay and cost, routers everywhere |
+   `Link`
+   - The physical or logical path that directly joins two **adjacent** nodes — one hop, with no node in between.
+   - **Guided (wired):** twisted pair (UTP/STP), coaxial cable, optical fibre.
+   - **Unguided (wireless):** radio, microwave, infrared, satellite.
+   - By connection: **point-to-point** (one dedicated link between two devices) or **multipoint/broadcast** (one link shared by several devices).
 
-   - Special-purpose: `WLAN` (802.11 radio), `SAN` (servers to storage), `VPN` (encrypted tunnel over the internet), `EPN` (all offices of one company).
+   `Gateway`
+   - A node that joins two networks using **different protocols** and translates between them, so that each side can understand the other.
+   - It can work at **any** OSI layer, right up to layer 7, which is what separates it from a router (layer 3 only, same protocol on both sides).
+   - Every host also has a **default gateway**: the router address to which it sends all traffic meant for outside its own subnet.
+   - Examples: an email gateway between SMTP and a proprietary mail system; a VoIP gateway between an IP network and the old telephone network.
 
-   Network types by area covered
-   ![A comparison of PAN, LAN, MAN and WAN showing the growing geographical reach of each](images/network-types.webp)
+   `Node`
+   - Any device on the network that has an address and can send, receive or forward data.
+   - **End nodes (hosts):** PC, laptop, mobile, printer, server — they create or consume data.
+   - **Intermediate nodes:** hub, switch, router, gateway — they move data along.
 
-   *Internetworking is what happens at the boundaries of these networks — joining two or more of them with routers so that they behave as one. (Diagram: GeeksforGeeks, "Types of Computer Networks".)*
+   Points to note
+   - "Autonomous" in the definition of a network matters: each computer runs on its own. A CPU and its co-processor are connected but are *not* a network.
+   - A link joins two **adjacent** nodes; a path may cross many links and many nodes.
+   - Router vs gateway: every gateway routes, but not every router translates protocols.
 
-7. **Write short note: (i) web server (ii) ISP (iii) Router (iv) Search Engine** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 compact it 680 (ET: N/A)]*
+6. **(ক) সংজ্ঞা লিখুন: WWW, URL, HTTP, IP Address, Router.** *[Software Assistant Programmer 13.10.2022 compact it 708 (ET: N/A)]*
 
-Answer:
+Answer: (Answered in English, as required for IT topics.)
 
-   - `Web server` — software and machine that stores website files and serves them to browsers over HTTP (port 80) or HTTPS (port 443). It answers a request such as `GET /index.html` with a status code and the content, and passes dynamic requests to PHP, Node.js or Java. Examples: Apache, Nginx, IIS.
-   - `ISP` (Internet Service Provider) — the company that sells internet connectivity along with an IP address, DNS and a route to the world. It provides the last-mile link (fibre, DSL, cable, mobile, leased line). Tiers: Tier 1 (global backbone), Tier 2 (regional), Tier 3 (local retail).
-   - `Router` — a Layer 3 device that connects different networks and forwards packets using the destination IP address and a routing table (static, RIP, OSPF, BGP). It blocks broadcasts and usually also does NAT, DHCP and firewalling.
-   - `Search engine` — a service that indexes web pages and returns ranked results for a query. It works in three stages: `crawling`, `indexing` and `ranking` (relevance, link popularity, freshness). Examples: Google, Bing, DuckDuckGo.
+   - `WWW` (World Wide Web) — the worldwide collection of linked documents stored on web servers and read with a browser, invented by Tim Berners-Lee at CERN in 1989. It stands on HTML, URL and HTTP. It is a service running `on` the internet, not the internet itself.
+   - `URL` (Uniform Resource Locator) — the complete address of a web resource. In `https://www.example.com:443/docs/index.html?id=5#top`: `https` = scheme, `www.example.com` = host, `443` = port, `/docs/index.html` = path, `?id=5` = query, `#top` = fragment.
+   - `HTTP` (HyperText Transfer Protocol) — the application-layer, request–response and `stateless` protocol used to transfer web pages, over TCP port 80 (HTTPS uses TLS on 443). Methods: GET, POST, PUT, DELETE. Status codes: 2xx success, 3xx redirect, 4xx client error, 5xx server error.
+   - `IP address` — the logical Layer 3 address used to route packets: 32 bits in IPv4, 128 bits in IPv6, split into network and host parts by the subnet mask.
+   - `Router` — a Layer 3 device joining different networks, forwarding packets by destination IP using a routing table, blocking broadcasts and often doing NAT and DHCP.
 
-8. **What is Interface protocol?** *[BARC Data Entry Officer 10.09.2022 compact it 703 (ET: N/A)]*
+7. **What is Interface protocol?** *[BARC Data Entry Officer 10.09.2022 compact it 703 (ET: N/A)]*
 
 Answer: An **interface protocol** is the agreed set of rules and data formats used at an **interface** — the boundary between two adjacent layers, two systems or two devices — defining exactly how they hand data to each other across that boundary.
 
@@ -8293,15 +8327,39 @@ Answer: An **interface protocol** is the agreed set of rules and data formats us
    - A clean one-line answer: *a protocol is between peers on different machines; an interface is between neighbouring layers on the same machine.*
    - Standards bodies define interfaces so that products from different vendors can be plugged together — the same reason the OSI model exists.
 
-9. **(ক) সংজ্ঞা লিখুন: WWW, URL, HTTP, IP Address, Router.** *[Software Assistant Programmer 13.10.2022 compact it 708 (ET: N/A)]*
+8. **Write short note: (i) web server (ii) ISP (iii) Router (iv) Search Engine** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 compact it 680 (ET: N/A)]*
 
-Answer: (Answered in English, as required for IT topics.)
+Answer:
 
-   - `WWW` (World Wide Web) — the worldwide collection of linked documents stored on web servers and read with a browser, invented by Tim Berners-Lee at CERN in 1989. It stands on HTML, URL and HTTP. It is a service running `on` the internet, not the internet itself.
-   - `URL` (Uniform Resource Locator) — the complete address of a web resource. In `https://www.example.com:443/docs/index.html?id=5#top`: `https` = scheme, `www.example.com` = host, `443` = port, `/docs/index.html` = path, `?id=5` = query, `#top` = fragment.
-   - `HTTP` (HyperText Transfer Protocol) — the application-layer, request–response and `stateless` protocol used to transfer web pages, over TCP port 80 (HTTPS uses TLS on 443). Methods: GET, POST, PUT, DELETE. Status codes: 2xx success, 3xx redirect, 4xx client error, 5xx server error.
-   - `IP address` — the logical Layer 3 address used to route packets: 32 bits in IPv4, 128 bits in IPv6, split into network and host parts by the subnet mask.
-   - `Router` — a Layer 3 device joining different networks, forwarding packets by destination IP using a routing table, blocking broadcasts and often doing NAT and DHCP.
+   - `Web server` — software and machine that stores website files and serves them to browsers over HTTP (port 80) or HTTPS (port 443). It answers a request such as `GET /index.html` with a status code and the content, and passes dynamic requests to PHP, Node.js or Java. Examples: Apache, Nginx, IIS.
+   - `ISP` (Internet Service Provider) — the company that sells internet connectivity along with an IP address, DNS and a route to the world. It provides the last-mile link (fibre, DSL, cable, mobile, leased line). Tiers: Tier 1 (global backbone), Tier 2 (regional), Tier 3 (local retail).
+   - `Router` — a Layer 3 device that connects different networks and forwards packets using the destination IP address and a routing table (static, RIP, OSPF, BGP). It blocks broadcasts and usually also does NAT, DHCP and firewalling.
+   - `Search engine` — a service that indexes web pages and returns ranked results for a query. It works in three stages: `crawling`, `indexing` and `ranking` (relevance, link popularity, freshness). Examples: Google, Bing, DuckDuckGo.
+
+9. **Define networking and Internetworking. What are the different types of network? Explain in details.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 compact it 672 (ET: N/A)]*
+
+Answer:
+
+   - `Networking` — connecting computing devices with media, devices and protocols so that they can share data and resources, plus the design and management of that single network.
+   - `Internetworking` — joining two or more `separate` networks, possibly of different technologies, into one working system. It is done by `routers` (and gateways when protocols differ) and needs a common network-layer protocol, which is `IP`. The Internet is its biggest example.
+   - Three kinds of internetwork: `Internet` (public, global), `Intranet` (private, one organisation) and `Extranet` (intranet opened to selected outsiders).
+
+Types of network
+
+| Type | Area | Ownership | Key points |
+|---|---|---|---|
+| PAN | 1–10 m | The individual | Bluetooth, NFC, infrared; personal devices only |
+| LAN | Up to 1–2 km | The organisation | Ethernet or Wi-Fi, switches, private IPs; highest speed, lowest delay and error |
+| CAN | 1–5 km | The institution | Joins several building LANs with a fibre backbone |
+| MAN | 5–50 km | Usually an ISP | Fibre ring, Metro Ethernet, microwave; joins LANs across a city |
+| WAN | 50 km+ | Links leased from carriers | MPLS, leased lines, satellite; higher delay and cost, routers everywhere |
+
+   - Special-purpose: `WLAN` (802.11 radio), `SAN` (servers to storage), `VPN` (encrypted tunnel over the internet), `EPN` (all offices of one company).
+
+   Network types by area covered
+   ![A comparison of PAN, LAN, MAN and WAN showing the growing geographical reach of each](images/network-types.webp)
+
+   *Internetworking is what happens at the boundaries of these networks — joining two or more of them with routers so that they behave as one. (Diagram: GeeksforGeeks, "Types of Computer Networks".)*
 
 10. **What is computer network?** *[CAAB Assistant Programmer (AP) 2022 compact it 726 (ET: N/A)]*
 
@@ -8389,55 +8447,46 @@ Answer: A network works by breaking data into `packets`, addressing each packet,
 
    *Almost everything on the internet works this way: your browser is the client, the website runs on the server, and the network simply carries the request and the response. (Diagram: GeeksforGeeks, "Client-Server Model".)*
 
-13. **(খ) Address গুলির সংক্ষিপ্ত বর্ণনা দিন। (i) Port Number (ii) IP অ্যাড্রেস (iii) MAC অ্যাড্রেস।** *[BPSC Sub-Assistant Engineer (Ministry of Food) 2021 compact it 775 (ET: N/A)]*
+13. **Name of the Following figure:** *[NWPGCL Assistant Engineer (IT) 03.12.2021 compact it 880 (ET: BUET)]*
+   Broadcast
+   Unicast
+   Multicast
 
-Answer: (Answered in English, as required for IT topics.)
+Answer: The three figures show the three transmission modes — **Unicast**, **Broadcast** and **Multicast**.
 
-   - `Port number` — a 16-bit number (0–65535) identifying the particular application inside a host. Ranges: `0–1023` well-known (FTP 21, SSH 22, SMTP 25, DNS 53, HTTP 80, HTTPS 443), `1024–49151` registered (MySQL 3306, RDP 3389), `49152–65535` dynamic. IP + port together is a `socket`, e.g. `192.168.1.5:443`.
-   - `IP address` — the logical Layer 3 address used to route packets: 32 bits in IPv4, 128 bits in IPv6, split into network and host parts by the subnet mask. May be public or private, static or DHCP-assigned. Gives `end-to-end` delivery.
-   - `MAC address` — the 48-bit physical address burned into the NIC, written as six hex pairs. First 3 bytes = OUI (vendor), last 3 bytes = card serial. Flat and unroutable; gives `hop-to-hop` delivery. `FF:FF:FF:FF:FF:FF` is broadcast.
-
-| Address | Size | Layer | Identifies |
-|---|---|---|---|
-| MAC address | 48 bits | 2 — Data Link | The network card |
-| IP address | 32 / 128 bits | 3 — Network | The host or interface |
-| Port number | 16 bits | 4 — Transport | The process on the host |
-
-14. **(i) নিচের MAC Address গুলো কোন ধরনের বের করুন। (a) 4C:23:10:4A:1A:2A (b) 45:24:56:2B:24:12 (c) FF:FF:FF:FF:FF:FF** *[BPSC Assistant Programmer (Ministry of Commerce) 2021 compact it 788 (ET: N/A)]*
-
-Answer: (Answered in English, as required for IT topics.)
-
-   The rule
-   - A MAC address is 48 bits, written as six hexadecimal pairs. The **type** is decided by the **least significant bit of the first octet**, called the **I/G bit** (Individual / Group).
-   - `I/G = 0` → **individual**, i.e. unicast — exactly one card.
-   - `I/G = 1` → **group**, i.e. multicast (or broadcast, when every bit is 1).
-   - The next bit, the **U/L bit**, says whether the address is universally administered (0, burned in by the vendor) or locally administered (1, set by software).
    ```
-   First octet:  b7 b6 b5 b4 b3 b2 b1 b0
-                                   ^  ^
-                                 U/L  I/G   <- the two bits that matter
+   Unicast (one-to-one)    Broadcast (one-to-all)    Multicast (one-to-many)
+                                 ,-> (A)                   ,-> (A) joined
+   [S] -----> (B)            [S] +-> (B)               [S] |   (B) not joined
+       (A) (C) (D) idle          +-> (C)                   `-> (C) joined
+                                 `-> (D)                       (D) not joined
    ```
 
-   Applying it
+| Mode | Mapping | Who receives it | IPv4 address used | MAC address used |
+|---|---|---|---|---|
+| **Unicast** | one-to-one | exactly one host | any ordinary host address | the receiver's own MAC |
+| **Broadcast** | one-to-all | every host in the segment | `255.255.255.255` (limited) or the subnet's last address (directed) | `FF:FF:FF:FF:FF:FF` |
+| **Multicast** | one-to-many | only the hosts that joined the group | `224.0.0.0 – 239.255.255.255` (Class D) | `01:00:5E:xx:xx:xx` |
 
-| MAC address | First octet in binary | I/G bit | Type |
+   How each one behaves
+
+| Point | Unicast | Broadcast | Multicast |
 |---|---|---|---|
-| `4C:23:10:4A:1A:2A` | `4C` = 0100 1**1**0**0** | 0 | **Unicast** |
-| `45:24:56:2B:24:12` | `45` = 0100 0**1**0**1** | 1 | **Multicast** |
-| `FF:FF:FF:FF:FF:FF` | `FF` = 1111 1111 | 1 (all 48 bits are 1) | **Broadcast** |
+| Network traffic | least | most | moderate |
+| Bandwidth use | moderate (one copy per receiver) | high | moderate (one copy, copied only where needed) |
+| Crosses a router? | yes | no — routers drop broadcasts | yes, if multicast routing and IGMP are enabled |
+| Security | highest, one named receiver | lowest, everyone sees it | middle, only group members |
+| Used by | web, email, file transfer | ARP request, DHCP Discover | IPTV, live video, stock tickers, online gaming |
 
-   Explanation of each
-   - **(a) `4C:23:10:4A:1A:2A`** — the last bit of `4C` (0100 1100) is 0, so it is an individual, unicast address: the frame is meant for one single NIC. The U/L bit is also 0, so it is universally administered — a genuine vendor-burned, globally unique address whose first three bytes `4C:23:10` identify the manufacturer (the OUI).
-   - **(b) `45:24:56:2B:24:12`** — the last bit of `45` (0100 0101) is 1, so it is a group address: the frame goes to all cards that have joined that multicast group, not to one card.
-   - **(c) `FF:FF:FF:FF:FF:FF`** — every one of the 48 bits is 1. This is the **broadcast** address, delivered to **every** device in the broadcast domain. ARP requests and DHCP Discover messages use it.
+   Why multicast exists
+   - Sending one live video to 1000 viewers by unicast means 1000 copies leaving the server. By multicast the server sends **one** copy, and the routers duplicate it only at the points where the paths split. Hosts say "I want this group" using **IGMP**.
 
    Points to note
-   - Shortcut for the exam: if the **second hex digit** of the address is odd (1, 3, 5, 7, 9, B, D, F) the address is a group address; if it is even, it is unicast. In (b) the second digit of `45` is 5 → odd → multicast.
-   - IPv4 multicast MAC addresses always start with `01:00:5E`; IPv6 multicast MACs start with `33:33`.
-   - A switch forwards a broadcast frame out of every port except the one it arrived on; a router never forwards it.
+   - Broadcast stays inside one broadcast domain. That is exactly why subnetting reduces broadcast traffic.
+   - There is a fourth mode, **anycast** (one-to-nearest): many servers share one address and the routing system delivers to the closest. Root DNS servers and CDNs use it.
+   - IPv6 has **no broadcast at all** — its job is done by multicast.
 
-15. **If you have a company of two branch in the same city and they are connected. Which connection is used between then? (a) LAN (b) MAN (c) WAN (d) NONE** *[BCC Assistant Programmer 12.02.2021 compact it 811 (ET: BUET)]*
-
+14. **If you have a company of two branch in the same city and they are connected. Which connection is used between then? (a) LAN (b) MAN (c) WAN (d) NONE** *[BCC Assistant Programmer 12.02.2021 compact it 811 (ET: BUET)]*
 
    Answer: **(b) MAN — Metropolitan Area Network**
 
@@ -8483,7 +8532,54 @@ Answer: (Answered in English, as required for IT topics.)
    - The exam always decides these questions on **distance**: one building → LAN, one city → **MAN**, between cities or countries → WAN.
    - A **CAN** (Campus Area Network) sits between LAN and MAN — several buildings of one university or industrial estate.
 
-16. **Short Question: a) What are the protocol for connectionless and connection oriented? b) Why UTP cable are twisted? c) What are the main requirement of optical fiber splicing? d) Why use subnet mask? e) What the major difference between multicast and broadcast?** *[BPDB Assistant Engineer (CSE) 2021 compact it 816 (ET: BUET)]*
+15. **(খ) Address গুলির সংক্ষিপ্ত বর্ণনা দিন। (i) Port Number (ii) IP অ্যাড্রেস (iii) MAC অ্যাড্রেস।** *[BPSC Sub-Assistant Engineer (Ministry of Food) 2021 compact it 775 (ET: N/A)]*
+
+Answer: (Answered in English, as required for IT topics.)
+
+   - `Port number` — a 16-bit number (0–65535) identifying the particular application inside a host. Ranges: `0–1023` well-known (FTP 21, SSH 22, SMTP 25, DNS 53, HTTP 80, HTTPS 443), `1024–49151` registered (MySQL 3306, RDP 3389), `49152–65535` dynamic. IP + port together is a `socket`, e.g. `192.168.1.5:443`.
+   - `IP address` — the logical Layer 3 address used to route packets: 32 bits in IPv4, 128 bits in IPv6, split into network and host parts by the subnet mask. May be public or private, static or DHCP-assigned. Gives `end-to-end` delivery.
+   - `MAC address` — the 48-bit physical address burned into the NIC, written as six hex pairs. First 3 bytes = OUI (vendor), last 3 bytes = card serial. Flat and unroutable; gives `hop-to-hop` delivery. `FF:FF:FF:FF:FF:FF` is broadcast.
+
+| Address | Size | Layer | Identifies |
+|---|---|---|---|
+| MAC address | 48 bits | 2 — Data Link | The network card |
+| IP address | 32 / 128 bits | 3 — Network | The host or interface |
+| Port number | 16 bits | 4 — Transport | The process on the host |
+
+16. **(i) নিচের MAC Address গুলো কোন ধরনের বের করুন। (a) 4C:23:10:4A:1A:2A (b) 45:24:56:2B:24:12 (c) FF:FF:FF:FF:FF:FF** *[BPSC Assistant Programmer (Ministry of Commerce) 2021 compact it 788 (ET: N/A)]*
+
+Answer: (Answered in English, as required for IT topics.)
+
+   The rule
+   - A MAC address is 48 bits, written as six hexadecimal pairs. The **type** is decided by the **least significant bit of the first octet**, called the **I/G bit** (Individual / Group).
+   - `I/G = 0` → **individual**, i.e. unicast — exactly one card.
+   - `I/G = 1` → **group**, i.e. multicast (or broadcast, when every bit is 1).
+   - The next bit, the **U/L bit**, says whether the address is universally administered (0, burned in by the vendor) or locally administered (1, set by software).
+   ```
+   First octet:  b7 b6 b5 b4 b3 b2 b1 b0
+                                   ^  ^
+                                 U/L  I/G   <- the two bits that matter
+   ```
+
+   Applying it
+
+| MAC address | First octet in binary | I/G bit | Type |
+|---|---|---|---|
+| `4C:23:10:4A:1A:2A` | `4C` = 0100 1**1**0**0** | 0 | **Unicast** |
+| `45:24:56:2B:24:12` | `45` = 0100 0**1**0**1** | 1 | **Multicast** |
+| `FF:FF:FF:FF:FF:FF` | `FF` = 1111 1111 | 1 (all 48 bits are 1) | **Broadcast** |
+
+   Explanation of each
+   - **(a) `4C:23:10:4A:1A:2A`** — the last bit of `4C` (0100 1100) is 0, so it is an individual, unicast address: the frame is meant for one single NIC. The U/L bit is also 0, so it is universally administered — a genuine vendor-burned, globally unique address whose first three bytes `4C:23:10` identify the manufacturer (the OUI).
+   - **(b) `45:24:56:2B:24:12`** — the last bit of `45` (0100 0101) is 1, so it is a group address: the frame goes to all cards that have joined that multicast group, not to one card.
+   - **(c) `FF:FF:FF:FF:FF:FF`** — every one of the 48 bits is 1. This is the **broadcast** address, delivered to **every** device in the broadcast domain. ARP requests and DHCP Discover messages use it.
+
+   Points to note
+   - Shortcut for the exam: if the **second hex digit** of the address is odd (1, 3, 5, 7, 9, B, D, F) the address is a group address; if it is even, it is unicast. In (b) the second digit of `45` is 5 → odd → multicast.
+   - IPv4 multicast MAC addresses always start with `01:00:5E`; IPv6 multicast MACs start with `33:33`.
+   - A switch forwards a broadcast frame out of every port except the one it arrived on; a router never forwards it.
+
+17. **Short Question: a) What are the protocol for connectionless and connection oriented? b) Why UTP cable are twisted? c) What are the main requirement of optical fiber splicing? d) Why use subnet mask? e) What the major difference between multicast and broadcast?** *[BPDB Assistant Engineer (CSE) 2021 compact it 816 (ET: BUET)]*
 
 Answer:
 
@@ -8523,45 +8619,6 @@ Answer:
 | Example | ARP request, DHCP Discover | IPTV, live streaming, OSPF updates |
 
    - In one line: broadcast disturbs everybody, multicast reaches only those who asked. IPv6 has removed broadcast entirely.
-
-17. **Name of the Following figure:** *[NWPGCL Assistant Engineer (IT) 03.12.2021 compact it 880 (ET: BUET)]*
-   Broadcast
-   Unicast
-   Multicast
-
-Answer: The three figures show the three transmission modes — **Unicast**, **Broadcast** and **Multicast**.
-
-   ```
-   Unicast (one-to-one)    Broadcast (one-to-all)    Multicast (one-to-many)
-                                 ,-> (A)                   ,-> (A) joined
-   [S] -----> (B)            [S] +-> (B)               [S] |   (B) not joined
-       (A) (C) (D) idle          +-> (C)                   `-> (C) joined
-                                 `-> (D)                       (D) not joined
-   ```
-
-| Mode | Mapping | Who receives it | IPv4 address used | MAC address used |
-|---|---|---|---|---|
-| **Unicast** | one-to-one | exactly one host | any ordinary host address | the receiver's own MAC |
-| **Broadcast** | one-to-all | every host in the segment | `255.255.255.255` (limited) or the subnet's last address (directed) | `FF:FF:FF:FF:FF:FF` |
-| **Multicast** | one-to-many | only the hosts that joined the group | `224.0.0.0 – 239.255.255.255` (Class D) | `01:00:5E:xx:xx:xx` |
-
-   How each one behaves
-
-| Point | Unicast | Broadcast | Multicast |
-|---|---|---|---|
-| Network traffic | least | most | moderate |
-| Bandwidth use | moderate (one copy per receiver) | high | moderate (one copy, copied only where needed) |
-| Crosses a router? | yes | no — routers drop broadcasts | yes, if multicast routing and IGMP are enabled |
-| Security | highest, one named receiver | lowest, everyone sees it | middle, only group members |
-| Used by | web, email, file transfer | ARP request, DHCP Discover | IPTV, live video, stock tickers, online gaming |
-
-   Why multicast exists
-   - Sending one live video to 1000 viewers by unicast means 1000 copies leaving the server. By multicast the server sends **one** copy, and the routers duplicate it only at the points where the paths split. Hosts say "I want this group" using **IGMP**.
-
-   Points to note
-   - Broadcast stays inside one broadcast domain. That is exactly why subnetting reduces broadcast traffic.
-   - There is a fourth mode, **anycast** (one-to-nearest): many servers share one address and the routing system delivers to the closest. Root DNS servers and CDNs use it.
-   - IPv6 has **no broadcast at all** — its job is done by multicast.
 
 18. **(i) Computer network কী? বিভিন্ন প্রকার Computer network সম্পর্কে আলোচনা করুন।** *[BPSC Assistant Network Engineer 2020 compact it 955-956 (ET: N/A)]*
 
@@ -8908,7 +8965,59 @@ Answer: A computer network means an interconnected collection of two or more **a
 
 ## Application Layer Protocols & Troubleshooting (DNS, DHCP, HTTPS) (26)
 
-1. **** [http://BSCPL.bd.gov](http://BSCPL.bd.gov) is connected to multiple international ISPs, and users can successfully access other websites, but they are unable to access the [http://BSCPL.bd.gov](http://BSCPL.bd.gov) website. The network uses essential services such as DNS, DHCP, and HTTPS, each performing different functions in the communication process. Identify the roles of DNS, DHCP, and HTTPS, determine which component or configuration could be responsible for this site-specific failure, and explain the possible causes and troubleshooting steps. [BSCCPL AME 21-08-2026 (BUET)]
+### Previous Year Questions (26)
+
+1. **A bank branch can communicate with its local network devices but cannot connect to the central server. Identify the possible causes of the problem and suggest appropriate troubleshooting steps to resolve it.** *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
+
+   Answer: Because local devices can still talk to each other, the branch's internal LAN switch and local IPs are working. The failure is between the branch and the outside WAN—most likely a **Default Gateway/Router issue**, **VPN/WAN link failure**, **routing or firewall block**, or **DNS failure**.
+
+   ![WAN diagram showing branch LANs connecting through routers and a wide area network link to a central office server](images/wan-diagram.webp)
+
+   *A branch LAN reaches the central server through its default gateway router and WAN/VPN link. (Diagram: GeeksforGeeks, "Wide Area Network".)*
+
+   Possible Causes
+   - **Default Gateway or Router Problem:** The branch router is down, or PCs have a missing/wrong default gateway IP, so traffic cannot leave the local subnet.
+   - **WAN Link or Site-to-Site VPN Down:** The ISP fiber link is cut, or the encrypted `IPsec VPN` tunnel to Head Office dropped.
+   - **Firewall / ACL Blocking:** A firewall rule at the branch or central data center is blocking the server's IP or port.
+   - **DNS Resolution Failure:** The branch can reach the central server by IP, but cannot resolve its domain name (e.g., `core.bank.local`).
+
+   Step-by-Step Troubleshooting
+   - **1. Check IP and Gateway (`ipconfig` / `ip route`):** Verify the PC has a valid IP, subnet mask, and default gateway, then run `ping <Default_Gateway_IP>`.
+   - **2. Test WAN & VPN Status:** Log into the branch router/firewall to check if the WAN interface is up and the `Site-to-Site VPN` tunnel to Head Office is active.
+   - **3. Test Central Server by IP vs Name:** Run `ping <Central_Server_IP>` and `nslookup <Central_Server_Domain>`. If IP works but the name fails, fix the DNS server settings.
+   - **4. Trace the Path (`tracert` / `traceroute`):** Run `tracert <Central_Server_IP>` to see the exact hop where packets stop.
+   - **5. Check Firewall & Ports:** Verify that firewall rules allow the required application port (e.g., HTTPS `443` or database port) and contact the ISP if traffic drops outside the branch router.
+
+2. **A system can successfully ping the public DNS IP 8.8.8.8, but cannot access web domains by name (e.g., website URL). What is the exact DNS/network issue, and how would you diagnose and resolve it step-by-step?** *[Combined Bank Assistant Network Engineer 16-10-2026]*
+
+    Answer: The system has healthy Layer 1–3 network connectivity and valid default gateway routing (since pinging 8.8.8.8 succeeds), but lacks operational DNS name resolution at Layer 7.
+
+    - Exact Network Issue:
+      The client cannot resolve Fully Qualified Domain Names (FQDNs) to IP addresses. Possible causes:
+      - Missing or incorrect DNS server IP configured on the network adapter.
+      - DNS server IP is configured but unreachable/timing out.
+      - Outbound UDP/TCP port 53 traffic is blocked by a local firewall, router ACL, or ISP.
+      - Corrupted local DNS resolver cache.
+
+    - Step-by-Step Diagnosis and Resolution:
+      - Step 1: Check Current DNS Configuration
+        Run `ipconfig /all` (Windows) or `cat /etc/resolv.conf` (Linux). Verify whether valid DNS server IPs are assigned.
+      - Step 2: Test DNS Resolution Directly
+        Run `nslookup google.com` or `dig google.com`.
+        - If it returns "DNS request timed out" or "Server failed", DNS resolution is failing.
+        - Run `nslookup google.com 8.8.8.8` to force query against Google DNS:
+          - If it succeeds: The client's configured DNS server is dead.
+          - If it fails/times out: Outbound UDP/TCP port 53 is being blocked by a firewall or ISP.
+      - Step 3: Flush Local DNS Cache
+        Run `ipconfig /flushdns` (Windows) or `systemd-resolve --flush-caches` (Linux) to clear stale or poisoned entries.
+      - Step 4: Configure Valid Public DNS
+        Manually set or push via DHCP reliable DNS resolvers:
+        - Primary DNS: `8.8.8.8` (Google) or `1.1.1.1` (Cloudflare).
+        - Secondary DNS: `8.8.4.4` or `1.0.0.1`.
+      - Step 5: Verify Resolution
+        Ping `google.com` by domain name and open a web browser to confirm web access is restored.
+
+3. **** [http://BSCPL.bd.gov](http://BSCPL.bd.gov) is connected to multiple international ISPs, and users can successfully access other websites, but they are unable to access the [http://BSCPL.bd.gov](http://BSCPL.bd.gov) website. The network uses essential services such as DNS, DHCP, and HTTPS, each performing different functions in the communication process. Identify the roles of DNS, DHCP, and HTTPS, determine which component or configuration could be responsible for this site-specific failure, and explain the possible causes and troubleshooting steps. [BSCCPL AME 21-08-2026 (BUET)]
 
 Answer: Other sites work but only this one site fails. That single fact narrows the problem sharply: the internet connection, DHCP and the general routing are all fine, so the fault lies in something specific to BSCPL.bd.gov.
 
@@ -8944,7 +9053,53 @@ Roles of the three services
    - Step 6 — check from outside (external checker or mobile connection): works outside but not inside → problem is local (firewall, internal DNS view, proxy).
    - Step 7 — check the server itself: confirm the web service is running, review logs, verify firewall allows 443.
 
-2. **Write down the DNS function.** *[National Legal Aid Services Organization Assistant Maintenance Engineer 18.10.2025 compact it 1449 (ET: N/A)]*
+4. **A corporate network pool experiences exhaustion due to a high volume of transient guest devices. What lease duration parameters adjustment resolves this?** *[RAKUB Assistant Network Engineer 05-06-2026]*
+
+    Answer: Reduce the DHCP lease duration for the guest network pool from the typical default (e.g., 24–72 hours or 8 days) to a significantly shorter duration, typically between 1 to 4 hours (e.g., 1–2 hours in high-turnover environments).
+
+    - Why This Resolves Pool Exhaustion:
+      - Transient guest users (visitors, clients, delivery personnel) connect briefly and leave the premises.
+      - Under standard long lease durations, their allocated IP addresses remain locked and reserved in the DHCP lease table for days after they have left.
+      - Shortening the lease duration ensures that when transient devices leave and do not renew at the T1 timer (50% of lease time), the DHCP server expires the lease promptly and returns the IP address to the available free pool for new visitors.
+
+    - Additional Recommended Adjustments:
+      - Short Lease Time Configuration: Set guest DHCP scope lease time to 3600 seconds (1 hour) or 7200 seconds (2 hours).
+      - Subnet Expansion: Expand the guest subnet pool (e.g., enlarge from a /24 to a /23 or /22 subnet) if physical guest traffic volume exceeds the pool capacity.
+      - Enable Aggressive Lease Scavenging: Configure the DHCP server to reclaim abandoned or expired leases immediately.
+      - Separate Guest VLAN/Scope: Ensure the guest network has a dedicated DHCP scope isolated from corporate devices.
+
+5. **Which protocol is used by the ping tools?** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1451 (ET: N/A)]*
+
+Answer: The ping tool uses `ICMP` (Internet Control Message Protocol).
+
+   - ping sends an ICMP Echo Request (Type 8) and waits for an ICMP Echo Reply (Type 0).
+   - ICMP is a Network layer (Layer 3) protocol carried directly inside IP, with protocol number 1. It uses no port numbers, because it is not a transport protocol.
+   - What ping reports: whether the host is reachable, the round-trip time in milliseconds, the TTL of the reply, and the percentage of packets lost.
+
+Other ICMP messages
+
+| Type | Message | Meaning |
+|---|---|---|
+| 0 | Echo Reply | Response to a ping |
+| 3 | Destination Unreachable | No route, or port closed |
+| 5 | Redirect | Use a better gateway |
+| 8 | Echo Request | The ping itself |
+| 11 | Time Exceeded | TTL reached zero — this is what traceroute exploits |
+
+   - Note: traceroute on Linux uses UDP with increasing TTL by default, while Windows tracert uses ICMP. Many firewalls block ICMP, so a failed ping does not always mean the host is down.
+
+6. **Which server can be used to dinamically assign IP address to the PCs is a LAN?** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1452 (ET: N/A)]*
+
+Answer: A `DHCP server` (Dynamic Host Configuration Protocol server) dynamically assigns IP addresses to PCs on a LAN.
+
+   - It hands out the IP address, subnet mask, default gateway and DNS server addresses automatically, so no machine has to be configured by hand.
+   - It runs on UDP port 67, with clients on port 68, and uses the DORA exchange — Discover, Offer, Request, Acknowledge.
+   - It can be a dedicated server (Windows Server, Linux ISC DHCP), or the service built into a router or Layer 3 switch. Home routers all run one.
+   - Each address is given on a lease and returned to the pool when the lease expires, so a limited pool serves many devices over time.
+   - Reservations bind a specific MAC address to a fixed IP for printers and servers.
+   - If no DHCP server answers, a Windows client self-assigns an APIPA address from 169.254.0.0/16, which only allows local communication — that address is a clear sign the DHCP server is unreachable.
+
+7. **Write down the DNS function.** *[National Legal Aid Services Organization Assistant Maintenance Engineer 18.10.2025 compact it 1449 (ET: N/A)]*
 
 Answer: DNS (Domain Name System) is the internet's naming service. Its main function is to translate human-readable domain names into machine-readable IP addresses.
 
@@ -8978,7 +9133,33 @@ Common record types
 
    *DNS is a hierarchy, and resolution walks down it — root, then `.com` or `.bd`, then the authoritative server for the domain itself. Each answer is cached so the walk is rarely needed twice. (Diagram: GeeksforGeeks, "Domain Name System (DNS)".)*
 
-3. **Why does the Domain Name System (DNS) primarily use UDP as its transport layer protocol instead of TCP? Describe the sequence of events that take place during the DNS name resolution process when a user enters www.companybd.com into a web browser and presses Enter.** *[Combined Bank Senior Officer (IT) 17.10.2025 compact it 1421 (ET: E-Zone)]*
+8. **What is DHCP?** *[BCC Assistant Network Engineer 18.10.2025 compact it 1441 (ET: BCC)]*
+
+Answer: DHCP (Dynamic Host Configuration Protocol) is an application-layer protocol that automatically assigns IP addresses and other network settings to devices when they join a network.
+
+   What it supplies
+   - IP address, subnet mask, default gateway, DNS server addresses, and often the domain name, NTP server and lease time.
+
+   Key facts
+   - Ports: UDP 67 for the server, UDP 68 for the client.
+   - It works through the four-step `DORA` exchange: Discover, Offer, Request, Acknowledge.
+   - Addresses are leased for a limited time and must be renewed, normally at 50 percent of the lease (T1) and again at 87.5 percent (T2).
+   - A relay agent (IP helper) forwards DHCP broadcasts across a router, so one server can serve many subnets.
+
+   Advantages
+   - No manual configuration, so no typing errors and no duplicate addresses.
+   - Central management; a change to the gateway or DNS server is made once, on the server.
+   - Efficient reuse of a limited address pool as devices come and go.
+   - Essential for mobile devices that move between networks.
+
+   Disadvantages and risks
+   - No built-in authentication, so a rogue DHCP server can hand out a false gateway and intercept traffic. DHCP snooping on the switch is the defence.
+   - DHCP starvation, where an attacker requests every address in the pool. Port security limits it.
+   - If the server fails, new clients cannot obtain an address.
+
+   - Reservations tie one MAC address to one fixed IP, giving static-like stability with central management.
+
+9. **Why does the Domain Name System (DNS) primarily use UDP as its transport layer protocol instead of TCP? Describe the sequence of events that take place during the DNS name resolution process when a user enters www.companybd.com into a web browser and presses Enter.** *[Combined Bank Senior Officer (IT) 17.10.2025 compact it 1421 (ET: E-Zone)]*
 
 Answer:
 
@@ -9008,500 +9189,7 @@ Answer:
    ```
    - Note the pattern: the client makes one recursive query; the resolver does the iterative work of walking down the hierarchy.
 
-4. **What is DHCP?** *[BCC Assistant Network Engineer 18.10.2025 compact it 1441 (ET: BCC)]*
-
-Answer: DHCP (Dynamic Host Configuration Protocol) is an application-layer protocol that automatically assigns IP addresses and other network settings to devices when they join a network.
-
-   What it supplies
-   - IP address, subnet mask, default gateway, DNS server addresses, and often the domain name, NTP server and lease time.
-
-   Key facts
-   - Ports: UDP 67 for the server, UDP 68 for the client.
-   - It works through the four-step `DORA` exchange: Discover, Offer, Request, Acknowledge.
-   - Addresses are leased for a limited time and must be renewed, normally at 50 percent of the lease (T1) and again at 87.5 percent (T2).
-   - A relay agent (IP helper) forwards DHCP broadcasts across a router, so one server can serve many subnets.
-
-   Advantages
-   - No manual configuration, so no typing errors and no duplicate addresses.
-   - Central management; a change to the gateway or DNS server is made once, on the server.
-   - Efficient reuse of a limited address pool as devices come and go.
-   - Essential for mobile devices that move between networks.
-
-   Disadvantages and risks
-   - No built-in authentication, so a rogue DHCP server can hand out a false gateway and intercept traffic. DHCP snooping on the switch is the defence.
-   - DHCP starvation, where an attacker requests every address in the pool. Port security limits it.
-   - If the server fails, new clients cannot obtain an address.
-
-   - Reservations tie one MAC address to one fixed IP, giving static-like stability with central management.
-
-5. **Which protocol is used by the ping tools?** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1451 (ET: N/A)]*
-
-Answer: The ping tool uses `ICMP` (Internet Control Message Protocol).
-
-   - ping sends an ICMP Echo Request (Type 8) and waits for an ICMP Echo Reply (Type 0).
-   - ICMP is a Network layer (Layer 3) protocol carried directly inside IP, with protocol number 1. It uses no port numbers, because it is not a transport protocol.
-   - What ping reports: whether the host is reachable, the round-trip time in milliseconds, the TTL of the reply, and the percentage of packets lost.
-
-Other ICMP messages
-
-| Type | Message | Meaning |
-|---|---|---|
-| 0 | Echo Reply | Response to a ping |
-| 3 | Destination Unreachable | No route, or port closed |
-| 5 | Redirect | Use a better gateway |
-| 8 | Echo Request | The ping itself |
-| 11 | Time Exceeded | TTL reached zero — this is what traceroute exploits |
-
-   - Note: traceroute on Linux uses UDP with increasing TTL by default, while Windows tracert uses ICMP. Many firewalls block ICMP, so a failed ping does not always mean the host is down.
-
-6. **Which server can be used to dinamically assign IP address to the PCs is a LAN?** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1452 (ET: N/A)]*
-
-Answer: A `DHCP server` (Dynamic Host Configuration Protocol server) dynamically assigns IP addresses to PCs on a LAN.
-
-   - It hands out the IP address, subnet mask, default gateway and DNS server addresses automatically, so no machine has to be configured by hand.
-   - It runs on UDP port 67, with clients on port 68, and uses the DORA exchange — Discover, Offer, Request, Acknowledge.
-   - It can be a dedicated server (Windows Server, Linux ISC DHCP), or the service built into a router or Layer 3 switch. Home routers all run one.
-   - Each address is given on a lease and returned to the pool when the lease expires, so a limited pool serves many devices over time.
-   - Reservations bind a specific MAC address to a fixed IP for printers and servers.
-   - If no DHCP server answers, a Windows client self-assigns an APIPA address from 169.254.0.0/16, which only allows local communication — that address is a clear sign the DHCP server is unreachable.
-
-7. **Explain how do DHCP work?** *[Pubali Bank Limited Hardware Engineer 18.03.2023 compact it 565 (ET: N/A)], [BREB Assistant Programmer (AP) 21.02.2025 compact it 1335 (ET: N/A)]*
-
-Answer: DHCP works through a four-step exchange known as `DORA` — Discover, Offer, Request, Acknowledge. It uses UDP port 67 (server) and 68 (client).
-
-   The four steps
-
-   - 1. DHCP DISCOVER — the client has no address, so it broadcasts to 255.255.255.255 from source 0.0.0.0, asking whether any DHCP server is present. The broadcast carries the client's MAC address.
-   - 2. DHCP OFFER — every DHCP server that hears the discover reserves a free address from its pool and replies with an offer containing that IP, the subnet mask, gateway, DNS servers and the lease time.
-   - 3. DHCP REQUEST — the client accepts one offer (normally the first that arrives) and broadcasts a request naming that server. The broadcast tells the other servers to release the addresses they had reserved.
-   - 4. DHCP ACK — the chosen server confirms the assignment, writes the binding into its database, and the client configures its interface. If the address has become unavailable it sends a DHCP NAK instead, and the client restarts from Discover.
-
-   ```
-   CLIENT                                  SERVER
-     |------- DHCP DISCOVER (broadcast) ----->|
-     |<------ DHCP OFFER  (IP proposed) ------|
-     |------- DHCP REQUEST (broadcast) ------>|
-     |<------ DHCP ACK   (confirmed) ---------|
-           client now has IP, mask, gateway, DNS
-   ```
-
-   Lease renewal
-   - T1, at 50 percent of the lease, the client unicasts a renewal request to the same server.
-   - T2, at 87.5 percent, if there was no reply, the client broadcasts to any server.
-   - If the lease expires with no reply, the client gives up the address and starts DORA again.
-   - `ipconfig /release` and `ipconfig /renew` force these steps manually.
-
-   Across subnets
-   - Routers do not forward broadcasts, so a DHCP relay agent (the `ip helper-address` command) converts the broadcast into a unicast towards the central server. That is how one server can serve many VLANs.
-
-   Security notes
-   - DHCP has no authentication. A rogue server can hand out a false gateway and become a man in the middle; DHCP snooping on the switch blocks offers from untrusted ports.
-   - DHCP starvation exhausts the pool with forged MAC addresses; port security limits the number of MACs per port.
-
-8. **SMTP, DNS, DHCP, NAT এর কাজ কি লিখ?** *[BTCL Junior Assistant Manager 2022 compact it 639 (ET: BUET)]*
-
-Answer: (Answered in English, as required for IT topics.)
-
-   SMTP (Simple Mail Transfer Protocol)
-   - Sends and relays email. It pushes a message from the client to its mail server, and from one mail server to the next, until it reaches the recipient's server.
-   - Ports: 25 for server-to-server relay, 587 for client submission with STARTTLS, 465 for implicit TLS.
-   - It is a push protocol and handles sending only. Retrieval is done by POP3 (port 110) or IMAP (port 143).
-
-   DNS (Domain Name System)
-   - Translates domain names into IP addresses (forward lookup) and IP addresses back into names (reverse lookup, using PTR records).
-   - Also directs mail with MX records, distributes load with multiple A records, and caches answers for the TTL period.
-   - Port 53: UDP for queries, TCP for zone transfers and large responses.
-
-   DHCP (Dynamic Host Configuration Protocol)
-   - Automatically assigns an IP address, subnet mask, default gateway and DNS servers to a client joining the network.
-   - Uses the DORA exchange over UDP ports 67 and 68; addresses are leased for a limited time and reused when returned.
-   - Removes manual configuration errors and address conflicts.
-
-   NAT (Network Address Translation)
-   - Translates private IP addresses into a public one, so many internal hosts can share a single public address. This is a major reason IPv4 has lasted so long.
-   - Types: static NAT (one-to-one), dynamic NAT (from a pool) and PAT or NAT overload (many-to-one, distinguished by port number — what home routers use).
-   - It also hides internal addressing, which gives a basic layer of security, but it breaks end-to-end connectivity and complicates protocols such as VoIP and FTP.
-
-9. **What is DNS? What is forward and reverse lookup DNS?** *[NSDA Assistant Maintenance Engineer Date: 04-03-2022 compact it 658 (ET: N/A)]*
-
-Answer:
-
-   What is DNS
-   - The Domain Name System is the internet's distributed naming service. It translates human-readable domain names into IP addresses, so users never have to remember numbers.
-   - It is hierarchical: root servers (.) at the top, then TLD servers (.com, .org, .bd), then authoritative servers for each individual domain. Each level delegates to the level below, so no single server holds the whole internet.
-   - It runs on port 53 — UDP for ordinary queries, TCP for zone transfers and large responses — and it caches answers for the TTL period.
-
-   Forward lookup
-   - Converts a `name into an IP address`, which is the normal direction. www.example.com -> 93.184.216.34.
-   - Uses A records (IPv4) and AAAA records (IPv6).
-   - It is what happens every time a browser opens a website.
-
-   Reverse lookup
-   - Converts an `IP address into a name`. 93.184.216.34 -> www.example.com.
-   - Uses PTR records held in the special zone `in-addr.arpa` for IPv4 (or ip6.arpa for IPv6). The IP is written backwards: 34.216.184.93.in-addr.arpa.
-   - Uses: email anti-spam checks (a mail server verifies that the sending IP has a matching PTR record), logging and diagnostics that show names instead of numbers, and troubleshooting with `nslookup <IP>` or `dig -x <IP>`.
-
-| Point | Forward lookup | Reverse lookup |
-|---|---|---|
-| Direction | Name -> IP | IP -> Name |
-| Record type | A / AAAA | PTR |
-| Zone | The normal domain zone | in-addr.arpa / ip6.arpa |
-| Main use | Browsing, any client connection | Mail validation, logging, diagnostics |
-
-   The resolution path
-   ![A DNS query travelling from the client's resolver to the root server, then the TLD server, then the authoritative server, with the IP address returned back along the chain](images/dns-resolution.webp)
-
-   *Forward lookup asks "what is the IP for this name"; reverse lookup asks "what name owns this IP" and uses the special `in-addr.arpa` zone. (Diagram: GeeksforGeeks, "Domain Name System (DNS)".)*
-
-10. **What is ICMP, SMTP, POP server, Boot loader and Clustering?** *[NSDA Assistant Maintenance Engineer Date: 04-03-2022 compact it 659 (ET: N/A)]*
-
-Answer:
-
-   ICMP (Internet Control Message Protocol)
-   - A Network layer protocol carried inside IP (protocol number 1) that reports errors and carries diagnostic messages. It uses no port numbers.
-   - Messages: Echo Request/Reply (ping), Destination Unreachable, Time Exceeded (used by traceroute), Redirect, Source Quench.
-   - It does not carry user data; it exists so that hosts and routers can report problems.
-
-   SMTP (Simple Mail Transfer Protocol)
-   - The application-layer protocol that sends and relays email, from client to server and between servers. Ports 25 (relay), 587 (submission with TLS) and 465 (implicit TLS).
-   - It is a push protocol; retrieval is handled by POP3 or IMAP. Related standards SPF, DKIM and DMARC verify the sender.
-
-   POP server (Post Office Protocol)
-   - A mail server that lets a client download messages from the mailbox, on port 110 (995 with SSL).
-   - POP3 normally downloads and then deletes the message from the server, so mail lives on one device and offline access is easy.
-   - IMAP (port 143, or 993 with SSL) is the alternative: it keeps mail on the server and synchronises folders and read status across many devices, which suits modern multi-device use.
-
-   Boot loader
-   - A small program that runs when a computer is switched on and loads the operating system kernel into memory.
-   - Sequence: BIOS or UEFI performs POST, reads the MBR or the EFI system partition, and hands control to the boot loader, which then loads the kernel.
-   - Examples: GRUB and LILO on Linux, Windows Boot Manager (bootmgr) on Windows, U-Boot on embedded systems. A multi-boot loader shows a menu of installed operating systems.
-
-   Clustering
-   - Joining several computers so they behave as one system, for higher availability and performance.
-   - Types: high-availability clusters (a standby takes over if the active node fails), load-balancing clusters (work is shared among nodes), and high-performance computing clusters (many nodes compute in parallel).
-   - Benefits: no single point of failure, scalability by adding nodes, and maintenance without downtime. Components include a heartbeat link, shared storage and a virtual IP that follows the active node.
-
-11. **Write a command how to find DNS www.egcb.gov.bd and which protocol uses?** *[EGCB Assistant Engineer (CSE) 2022 compact it 716 (ET: BUET)]*
-
-Answer:
-
-   Commands to find the DNS record
-   ```
-   nslookup www.egcb.gov.bd
-   dig www.egcb.gov.bd
-   dig www.egcb.gov.bd A +short
-   host www.egcb.gov.bd
-   ```
-   - `nslookup` works on both Windows and Linux. `dig` and `host` are the standard Linux tools and give more detail.
-   - To query a specific server: `nslookup www.egcb.gov.bd 8.8.8.8`
-   - To follow the full delegation chain from the root: `dig www.egcb.gov.bd +trace`
-   - For the reverse direction: `nslookup <IP>` or `dig -x <IP>`
-
-   Protocol used
-   - The query itself uses `DNS`, which runs on `UDP port 53`.
-   - TCP port 53 is used instead when the response is larger than 512 bytes (the server sets the TC flag and the resolver retries over TCP) and for zone transfers between name servers.
-   - Encrypted variants: DNS over TLS on port 853 and DNS over HTTPS on port 443.
-
-   Sample output shape
-   ```
-   Server:   8.8.8.8
-   Address:  8.8.8.8#53
-
-   Non-authoritative answer:
-   Name:     www.egcb.gov.bd
-   Address:  103.x.x.x
-   ```
-   - "Non-authoritative" means the answer came from a resolver's cache rather than from the domain's own authoritative server.
-
-12. **For the following description of various IP networking protocols write down the protocol name and its full form in the following table:** *[BTCL Assistant Manager (Technical) 2021 compact it 764 (ET: BUET)]*
-
-Answer: The description table was not printed with the question, so the standard IP networking protocols and their full forms are given.
-
-| Protocol | Full form | Layer | Function |
-|---|---|---|---|
-| IP | Internet Protocol | Network | Logical addressing and routing of packets |
-| TCP | Transmission Control Protocol | Transport | Reliable, connection-oriented, ordered delivery |
-| UDP | User Datagram Protocol | Transport | Fast, connectionless delivery with no guarantee |
-| ICMP | Internet Control Message Protocol | Network | Error reporting and diagnostics — ping, traceroute |
-| ARP | Address Resolution Protocol | Network / Data Link | Maps a known IP address to a MAC address |
-| RARP | Reverse Address Resolution Protocol | Network / Data Link | Maps a MAC address to an IP address (obsolete) |
-| DHCP | Dynamic Host Configuration Protocol | Application | Automatically assigns IP, mask, gateway and DNS |
-| DNS | Domain Name System | Application | Translates names to IP addresses and back |
-| HTTP | HyperText Transfer Protocol | Application | Transfers web pages, TCP port 80 |
-| HTTPS | HTTP Secure | Application | HTTP inside a TLS-encrypted channel, TCP port 443 |
-| FTP | File Transfer Protocol | Application | File transfer, TCP ports 20 and 21 |
-| SMTP | Simple Mail Transfer Protocol | Application | Sends and relays email, port 25/587 |
-| POP3 | Post Office Protocol version 3 | Application | Downloads mail from the server, port 110 |
-| IMAP | Internet Message Access Protocol | Application | Keeps and synchronises mail on the server, port 143 |
-| SNMP | Simple Network Management Protocol | Application | Monitors and manages network devices, port 161 |
-| Telnet | Telecommunication Network | Application | Remote login in plain text, port 23 |
-| SSH | Secure Shell | Application | Encrypted remote login, port 22 |
-| IGMP | Internet Group Management Protocol | Network | Multicast group membership |
-| OSPF | Open Shortest Path First | Network | Link-state interior routing protocol |
-| BGP | Border Gateway Protocol | Application over TCP 179 | Routing between autonomous systems |
-| NAT | Network Address Translation | Network | Translates private addresses to public |
-
-13. **(a) How does a browser retrieve IP address from URL?** *[BPSC Workshop Maintenance Engineer (CSE) 2021 compact it 794 (ET: N/A)]*
-
-Answer: The browser turns a URL into an IP address through DNS resolution, checking a series of caches first and only then querying the DNS hierarchy.
-
-   Step by step
-   - Step 1 — the browser parses the URL and extracts the hostname. From `https://www.example.com/page.html` the hostname is www.example.com.
-   - Step 2 — it checks its own DNS cache. Chrome keeps one; `chrome://net-internals/#dns` shows it.
-   - Step 3 — it asks the operating system, which checks the OS resolver cache (`ipconfig /displaydns` on Windows).
-   - Step 4 — the OS checks the hosts file, which overrides DNS entirely.
-   - Step 5 — if still unresolved, the OS sends a recursive query to the configured DNS resolver on UDP port 53.
-   - Step 6 — the resolver checks its own cache. If the record is present and within its TTL, it answers immediately.
-   - Step 7 — otherwise the resolver walks the hierarchy iteratively: a root server refers it to the `.com` TLD servers, the TLD servers refer it to the authoritative servers for example.com, and the authoritative server returns the A record.
-   - Step 8 — the resolver caches the answer for the TTL and returns it. The OS and the browser cache it too.
-   - Step 9 — the browser opens a TCP connection to that IP on port 443, completes the TLS handshake, sends the HTTP request and renders the response.
-
-   ```
-   Browser cache -> OS cache -> hosts file -> Resolver cache
-           -> Root (.) -> .com TLD -> Authoritative -> IP address
-   ```
-   - Caching at every level is what keeps this fast: most lookups never leave the machine, and few ever reach a root server.
-
-   From URL to IP address
-   ![A browser resolving a URL into an IP address by querying its DNS resolver, which in turn queries the root, TLD and authoritative name servers](images/dns-resolution.webp)
-
-   *The browser checks its own cache first, then the operating system cache, then the configured resolver — only if all of those miss does the full hierarchy get walked. (Diagram: GeeksforGeeks, "Domain Name System (DNS)".)*
-
-14. **(d) What is DNS? “TCP/IP is used in DNS”- justify the statement.** *[BPSC Workshop Maintenance Engineer (CSE) 2021 compact it 795 (ET: N/A)]*
-
-Answer:
-
-   What is DNS
-   - The Domain Name System is the internet's distributed, hierarchical naming service. It translates domain names into IP addresses and back, using port 53.
-   - Structure: root servers, TLD servers (.com, .org, .bd), and authoritative servers for each domain, with resolvers doing the lookup work on behalf of clients and caching the results for the TTL.
-   - Records include A, AAAA, CNAME, MX, NS, PTR, SOA and TXT.
-
-   Justification — "TCP/IP is used in DNS"
-   - DNS is an application-layer protocol of the TCP/IP suite. It cannot work on its own; it relies on the lower layers of TCP/IP for every message it sends. Concretely:
-
-   - It uses `UDP` (a TCP/IP transport protocol) on port 53 for ordinary queries and responses. UDP is chosen for speed, because a query is a single small exchange and a handshake would be wasteful.
-   - It uses `TCP` on port 53 when a response exceeds 512 bytes (the server sets the TC flag and the resolver retries over TCP) and for zone transfers between primary and secondary servers, which must be reliable and are large.
-   - It uses `IP` for addressing and routing: every DNS query is carried inside an IP packet from the resolver to the name server, and it is IP addresses that DNS ultimately returns.
-   - It is defined as part of the TCP/IP application layer in RFC 1034 and RFC 1035, alongside HTTP, SMTP and FTP.
-   - The dependency is mutual in practice: DNS needs TCP/IP to carry its messages, and TCP/IP applications need DNS to turn names into the addresses they must connect to.
-
-   - Conclusion: the statement is correct. DNS is a TCP/IP application-layer service that uses both UDP and TCP over IP, which is exactly why it is described as "using TCP/IP".
-
-15. **(b) How is Hierarchical DNS resolution done in Domain Naming System? Give an example resolution for xyz.uv.gov.bd domain name.** *[BPSC Sub-Assistant Engineer (Ministry of Agriculture) 2021 compact it 802 (ET: N/A)]*
-
-Answer:
-
-   Hierarchical DNS resolution
-   - The DNS namespace is a tree. No single server holds everything; each level knows only its children and delegates the rest.
-   ```
-                       . (root)
-                       |
-         +-------+-----+-----+-------+
-        com     org    net    bd    edu        <- top-level domains
-                               |
-                             gov.bd            <- second level
-                               |
-                             uv.gov.bd         <- sub-domain
-                               |
-                           xyz.uv.gov.bd       <- host
-   ```
-   - The client sends one recursive query to its resolver; the resolver then performs iterative queries down the tree.
-
-   Example — resolving xyz.uv.gov.bd
-
-   - Step 1 — the client asks its local resolver for xyz.uv.gov.bd (recursive query).
-   - Step 2 — the resolver checks its cache. If the answer is there and still within its TTL, it stops here.
-   - Step 3 — otherwise it queries a `root server`. The root does not know the address, but it returns the name servers for `.bd`.
-   - Step 4 — it queries the `.bd` TLD server, which returns the name servers for `gov.bd`.
-   - Step 5 — it queries the `gov.bd` server, which returns the name servers for `uv.gov.bd`.
-   - Step 6 — it queries the `uv.gov.bd` authoritative server, which finally returns the A record for `xyz.uv.gov.bd`, say 203.112.x.x.
-   - Step 7 — the resolver caches every referral and the final answer for their TTLs, then returns the address to the client.
-
-   ```
-   Client --recursive--> Resolver
-                           |--iterative--> Root        -> "ask .bd servers"
-                           |--iterative--> .bd         -> "ask gov.bd servers"
-                           |--iterative--> gov.bd      -> "ask uv.gov.bd servers"
-                           |--iterative--> uv.gov.bd   -> "203.112.x.x"
-   Client <--answer-------- Resolver
-   ```
-   - Why the hierarchy matters: it distributes both the data and the load, allows each organisation to manage its own zone, and makes the system scale to billions of names. Caching means a root server is rarely troubled — most queries are answered from a cache long before that.
-
-   Hierarchical resolution
-   ![The hierarchical DNS lookup: resolver to root name server, to top-level domain name server, to authoritative name server, and the address returned to the client](images/dns-resolution.webp)
-
-   *Follow the arrows for `www.example.com`: root says "ask the .com server", the .com server says "ask example.com's name server", and that server finally gives the address. (Diagram: GeeksforGeeks, "Domain Name System (DNS)".)*
-
-16. **What is Web cashing? Why we use web cashing?** *[Sonali Bank Ltd. Officer IT 2021 compact it 908 (ET: N/A)]*
-
-Answer:
-
-   What is web caching
-   - Web caching is storing a copy of a web resource — an HTML page, image, script or video segment — closer to the user, so that later requests are served from the copy instead of fetching it again from the origin server.
-   - A proxy server that does this is called a web cache or proxy cache.
-
-   Where caches exist
-   - Browser cache — on the user's own disk, private to that user.
-   - Proxy or organisational cache — one cache serving a whole office or campus.
-   - ISP cache — serving all of a provider's customers.
-   - CDN edge server — a distributed cache placed near users worldwide; this is the dominant form today.
-   - Reverse proxy — sitting in front of the origin server to protect it.
-
-   How it works
-   - The client requests a resource. If the cache holds a fresh copy (its expiry has not passed), it returns it immediately — a cache hit.
-   - If not, it forwards the request to the origin, stores the response and returns it — a cache miss.
-   - Freshness is controlled by HTTP headers: `Cache-Control: max-age`, `Expires`, `ETag` and `Last-Modified`. A conditional request (`If-None-Match`) lets the server reply `304 Not Modified` with no body, which is very cheap.
-
-   Why we use it
-   - Faster response — the content comes from nearby, so latency drops sharply. This is the single biggest reason.
-   - Less bandwidth used on the expensive upstream link, which matters greatly for an ISP or a campus.
-   - Reduced load on the origin server, so it can serve more users with the same hardware.
-   - Better availability — cached content may still be served when the origin is briefly unreachable.
-   - Lower cost, since bandwidth and server capacity are the two main expenses of a busy site.
-   - Better user experience and, indirectly, better search ranking.
-
-   Limitations
-   - Stale content if TTLs are set too long; personalised or private pages must not be cached (`Cache-Control: private, no-store`).
-   - Cache invalidation is genuinely hard — the usual solution is versioned file names such as `style.v3.css`.
-
-17. **What is DNS Resolver?** *[Sonali Bank Ltd. Officer IT 2021 compact it 908-909 (ET: N/A)]*
-
-Answer: A DNS resolver (also called a recursive resolver or recursive name server) is the DNS server that does the actual work of looking up a name on behalf of a client.
-
-   What it does
-   - Receives a recursive query from the client — "give me the IP address for www.example.com".
-   - Checks its own cache first. If a valid record is present, it answers straight away.
-   - If not, it performs iterative queries down the hierarchy: root server -> TLD server -> authoritative server.
-   - Caches the answer for its TTL, so later clients are served instantly.
-   - Returns the final answer to the client, marked "non-authoritative" if it came from cache.
-
-   Types of resolver
-   - Stub resolver — the small piece of code inside the operating system or browser. It cannot walk the hierarchy; it just forwards the query to a recursive resolver.
-   - Recursive resolver — the full resolver, run by an ISP or a public service, that does the hierarchy walk.
-   - Forwarding resolver — passes queries to another resolver rather than resolving them itself, common on office routers.
-
-   Common public resolvers
-   - Google 8.8.8.8 and 8.8.4.4, Cloudflare 1.1.1.1, Quad9 9.9.9.9, OpenDNS 208.67.222.222.
-
-   Why it matters
-   - It is the component that makes caching effective, so most lookups never reach a root or TLD server.
-   - Its choice affects speed, privacy and filtering — some resolvers block malicious domains, and DoH/DoT encrypt the query so it cannot be read or altered in transit.
-   - A misconfigured or poisoned resolver is a serious security problem, since it can silently send users to attacker-controlled addresses. DNSSEC validation at the resolver is the defence.
-
-18. **DNS server এবং DHCP server এর কাজ কী?** *[NESCO Junior Assistant Manager (ICT) 2021 compact it 911 (ET: BUET)]*
-
-Answer: (Answered in English, as required for IT topics.)
-
-   DNS server
-   - Translates domain names into IP addresses (forward lookup, A and AAAA records) and IP addresses back into names (reverse lookup, PTR records).
-   - Directs email using MX records, and supports aliases (CNAME), name servers (NS) and verification data (TXT, for SPF and DKIM).
-   - Works hierarchically — root, TLD, authoritative — and caches answers for the TTL period, which is what makes the whole system fast.
-   - Port 53: UDP for queries, TCP for zone transfers and large responses.
-   - Without DNS, users would have to type IP addresses for every site.
-
-   DHCP server
-   - Automatically assigns an IP address, subnet mask, default gateway and DNS server addresses to every device that joins the network.
-   - Uses the DORA exchange — Discover, Offer, Request, Acknowledge — over UDP ports 67 and 68.
-   - Addresses are leased for a limited time and returned to the pool when they expire, so a limited pool serves many devices.
-   - Reservations tie a specific MAC address to a fixed IP for printers and servers.
-   - Without DHCP, every device would need manual configuration, which is slow and causes duplicate-address errors.
-
-   How they work together
-   - DHCP tells a new client which DNS server to use. So DHCP configures the client, and DNS then lets that client find other hosts by name. A failure in DHCP stops a client getting on the network at all; a failure in DNS leaves it connected but unable to resolve names.
-
-19. **দূরবর্তী কম্পিউটার সংযোগ এর জন্য কোন প্রোটোকল ব্যবহার করা হয়?** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 944 (ET: N/A)]*
-
-Answer: (Answered in English, as required for IT topics.) For connecting to a remote computer, the protocols used are:
-
-   - `SSH (Secure Shell)` — TCP port 22. The standard today. It provides an encrypted command-line session, plus secure file transfer through SCP and SFTP and port forwarding. It authenticates with a password or, better, a key pair.
-   - `Telnet` — TCP port 23. The older protocol for the same purpose, but everything including the password travels in plain text, so it must not be used over an untrusted network. SSH replaced it.
-   - `RDP (Remote Desktop Protocol)` — TCP port 3389. Microsoft's protocol for a full graphical Windows desktop, with encryption.
-   - `VNC (Virtual Network Computing)` — port 5900. A cross-platform graphical remote desktop; it should be tunnelled through SSH or a VPN, since it is weakly encrypted on its own.
-
-| Protocol | Port | Interface | Encrypted |
-|---|---|---|---|
-| SSH | 22 | Command line | Yes |
-| Telnet | 23 | Command line | No |
-| RDP | 3389 | Graphical (Windows) | Yes |
-| VNC | 5900 | Graphical (cross-platform) | Weak, tunnel it |
-
-   - Best practice for remote access: use SSH with key-based authentication, disable password login and root login, change the default port, and place the whole thing behind a VPN.
-
-20. **(a) Differentiate between DNS server and caches.** *[BPSC Assistant Programmer (ICT) 2019 compact it 1142 (ET: N/A)]*
-
-Answer: A DNS server is the machine that answers name queries; a DNS cache is the temporary store of answers it has already learned.
-
-| Point | DNS server | DNS cache |
-|---|---|---|
-| What it is | A service that resolves names to IP addresses | A temporary store of previous answers |
-| Where it lives | A dedicated server, ISP resolver or router | Inside the browser, the OS, the resolver or the router |
-| Data held | The authoritative zone file, or the full resolution capability | Only recently used records, and only while the TTL lasts |
-| Persistence | Permanent, administratively maintained | Temporary; entries expire with the TTL and are lost on flush |
-| Answer type | Authoritative if it owns the zone | Always non-authoritative |
-| Purpose | To provide resolution for the namespace it serves | To make repeated lookups fast and reduce query traffic |
-| Failure effect | Names cannot be resolved at all | Lookups become slower, and stale entries can point to a dead address |
-
-   How they work together
-   - A resolver is a DNS server that keeps a cache. On each query it looks in the cache first; only on a miss does it walk the hierarchy from root to TLD to authoritative server, and it then caches what it learns.
-   - Caching exists at several levels — browser, operating system, router, ISP resolver — so most queries never leave the user's own machine.
-   - Cache problems are flushed with `ipconfig /flushdns` on Windows or `systemd-resolve --flush-caches` on Linux; this is the standard fix after a site's IP address has changed.
-
-21. **What is the difference between DNS server and caches? What is the importance of DNS cache in World Wide Web?** *[Bangladesh Water Development Board Assistant Programmer 2018 compact it 1189 (ET: N/A)]*
-
-Answer:
-
-Difference between a DNS server and a cache
-
-| Point | DNS server | DNS cache |
-|---|---|---|
-| Nature | A service that resolves names | A temporary store of already-resolved answers |
-| Location | Dedicated server, ISP resolver, or router | Browser, OS, router, resolver |
-| Contents | Zone data, or full resolution capability | Only recent records, held for their TTL |
-| Lifetime | Permanent | Temporary, expires with the TTL |
-| Authority | Authoritative for the zones it owns | Always non-authoritative |
-| Purpose | To answer queries for the namespace | To answer repeat queries instantly |
-
-   Importance of the DNS cache to the World Wide Web
-   - Speed — a cached lookup takes microseconds; a full walk from root to TLD to authoritative server can take hundreds of milliseconds. Since a single modern web page may reference dozens of hostnames, caching removes a large part of page-load time.
-   - Scale — there are billions of DNS queries per second worldwide. Without caching, the 13 root server clusters and the TLD servers would be overwhelmed instantly. Caching is what makes the hierarchy survivable.
-   - Reduced bandwidth and cost, especially on expensive international links.
-   - Resilience — if an authoritative server briefly fails, cached records keep the site reachable until they expire.
-   - Better user experience, and indirectly better search ranking, because page load time is a ranking factor.
-
-   The trade-off
-   - Stale data. When a site changes its IP address, cached entries still point to the old one until the TTL expires. Administrators therefore lower the TTL before a planned migration.
-   - Cache poisoning — an attacker injects a false record so users are silently sent to a malicious server. DNSSEC, source-port randomisation and query ID randomisation are the defences.
-   - Fix for a client: `ipconfig /flushdns` on Windows, `systemd-resolve --flush-caches` on Linux.
-
-22. **Write short notes on DHCP and SMTP.** *[Bangladesh Bank Assistant Maintenance Engineer 2017 compact it 1227 (ET: N/A)]*
-
-**What is the DHCP in computer networking? What is the purpose of DHCP in network.** *[BRiCM Assistant Maintenance Engineer; Date: 24 Feburary, 2025 Exam Taker: BRiCM; Exam Type: Written [bitbox it book 41]]*
-
-Answer:
-
-   DHCP (Dynamic Host Configuration Protocol)
-   - An application-layer protocol that automatically gives a device joining a network its IP address, subnet mask, default gateway, DNS servers and lease time.
-   - Ports: UDP 67 (server) and UDP 68 (client).
-   - Works through the `DORA` exchange:
-     - Discover — the client broadcasts, looking for a server.
-     - Offer — servers reply with an available address and settings.
-     - Request — the client broadcasts its acceptance of one offer.
-     - Acknowledge — the chosen server confirms and records the binding.
-   - Addresses are leased, renewed at T1 (50 percent) and T2 (87.5 percent) of the lease, and returned to the pool when they expire.
-   - A relay agent (`ip helper-address`) forwards the broadcast across a router so one server can serve many subnets.
-   - Benefits: no manual configuration, no duplicate addresses, central management, efficient reuse of a limited pool.
-   - Risks: no authentication, so rogue servers and starvation attacks are possible. DHCP snooping and port security are the defences. If no server answers, a Windows client falls back to an APIPA address in 169.254.0.0/16.
-
-   SMTP (Simple Mail Transfer Protocol)
-   - The application-layer protocol used to send and relay email — from the client to its mail server, and from one mail server to the next.
-   - Ports: 25 for server-to-server relay, 587 for client submission with STARTTLS, 465 for implicit TLS.
-   - It is a push protocol and handles sending only; retrieval uses POP3 (110) or IMAP (143).
-   - A session is a simple text dialogue: HELO/EHLO, MAIL FROM, RCPT TO, DATA, then the message ending with a single dot, then QUIT. The server replies with codes such as 250 OK and 550 Rejected.
-   - Components: the Mail User Agent (the client program), the Mail Transfer Agent (Postfix, Sendmail, Exchange) and the Mail Delivery Agent that puts the message in the mailbox.
-   - Weakness: SMTP by itself does not verify the sender, which is why spam and spoofing are possible. SPF, DKIM and DMARC were added to authenticate the sending domain.
-
-23. **a. What is SQL, b. What is API c. What is recursion d. DNS port number?** *[Bangladesh Bridge Authority Post: Assistant Programmer; Date: 12 July, 2025 Exam Taker: IBA; Written: 80 Marks Tech: 3*10=30, Non-Tech: Bangla 10, Math 10, English 15, GK 15 [bitbox it book 91-92]]*
-
+10. **a. What is SQL, b. What is API c. What is recursion d. DNS port number?** *[Bangladesh Bridge Authority Post: Assistant Programmer; Date: 12 July, 2025 Exam Taker: IBA; Written: 80 Marks Tech: 3*10=30, Non-Tech: Bangla 10, Math 10, English 15, GK 15 [bitbox it book 91-92]]*
 
 Answer:
 
@@ -9557,75 +9245,446 @@ Answer:
    - SQL is for databases; API is for programs talking to programs; recursion is a programming technique; DNS is the internet's name-to-IP directory. The four parts are unrelated — answer each separately and do not mix them.
    - The most common exam slip in part (d) is writing only "53" without saying **when** UDP is used and **when** TCP is used.
 
-24. **A system can successfully ping the public DNS IP 8.8.8.8, but cannot access web domains by name (e.g., website URL). What is the exact DNS/network issue, and how would you diagnose and resolve it step-by-step?** *[Combined Bank Assistant Network Engineer 16-10-2026]*
+11. **Explain how do DHCP work?** *[Pubali Bank Limited Hardware Engineer 18.03.2023 compact it 565 (ET: N/A)], [BREB Assistant Programmer (AP) 21.02.2025 compact it 1335 (ET: N/A)]*
 
-    Answer: The system has healthy Layer 1–3 network connectivity and valid default gateway routing (since pinging 8.8.8.8 succeeds), but lacks operational DNS name resolution at Layer 7.
+Answer: DHCP works through a four-step exchange known as `DORA` — Discover, Offer, Request, Acknowledge. It uses UDP port 67 (server) and 68 (client).
 
-    - Exact Network Issue:
-      The client cannot resolve Fully Qualified Domain Names (FQDNs) to IP addresses. Possible causes:
-      - Missing or incorrect DNS server IP configured on the network adapter.
-      - DNS server IP is configured but unreachable/timing out.
-      - Outbound UDP/TCP port 53 traffic is blocked by a local firewall, router ACL, or ISP.
-      - Corrupted local DNS resolver cache.
+   The four steps
 
-    - Step-by-Step Diagnosis and Resolution:
-      - Step 1: Check Current DNS Configuration
-        Run `ipconfig /all` (Windows) or `cat /etc/resolv.conf` (Linux). Verify whether valid DNS server IPs are assigned.
-      - Step 2: Test DNS Resolution Directly
-        Run `nslookup google.com` or `dig google.com`.
-        - If it returns "DNS request timed out" or "Server failed", DNS resolution is failing.
-        - Run `nslookup google.com 8.8.8.8` to force query against Google DNS:
-          - If it succeeds: The client's configured DNS server is dead.
-          - If it fails/times out: Outbound UDP/TCP port 53 is being blocked by a firewall or ISP.
-      - Step 3: Flush Local DNS Cache
-        Run `ipconfig /flushdns` (Windows) or `systemd-resolve --flush-caches` (Linux) to clear stale or poisoned entries.
-      - Step 4: Configure Valid Public DNS
-        Manually set or push via DHCP reliable DNS resolvers:
-        - Primary DNS: `8.8.8.8` (Google) or `1.1.1.1` (Cloudflare).
-        - Secondary DNS: `8.8.4.4` or `1.0.0.1`.
-      - Step 5: Verify Resolution
-        Ping `google.com` by domain name and open a web browser to confirm web access is restored.
+   - 1. DHCP DISCOVER — the client has no address, so it broadcasts to 255.255.255.255 from source 0.0.0.0, asking whether any DHCP server is present. The broadcast carries the client's MAC address.
+   - 2. DHCP OFFER — every DHCP server that hears the discover reserves a free address from its pool and replies with an offer containing that IP, the subnet mask, gateway, DNS servers and the lease time.
+   - 3. DHCP REQUEST — the client accepts one offer (normally the first that arrives) and broadcasts a request naming that server. The broadcast tells the other servers to release the addresses they had reserved.
+   - 4. DHCP ACK — the chosen server confirms the assignment, writes the binding into its database, and the client configures its interface. If the address has become unavailable it sends a DHCP NAK instead, and the client restarts from Discover.
 
-25. **A corporate network pool experiences exhaustion due to a high volume of transient guest devices. What lease duration parameters adjustment resolves this?** *[RAKUB Assistant Network Engineer 05-06-2026]*
+   ```
+   CLIENT                                  SERVER
+     |------- DHCP DISCOVER (broadcast) ----->|
+     |<------ DHCP OFFER  (IP proposed) ------|
+     |------- DHCP REQUEST (broadcast) ------>|
+     |<------ DHCP ACK   (confirmed) ---------|
+           client now has IP, mask, gateway, DNS
+   ```
 
-    Answer: Reduce the DHCP lease duration for the guest network pool from the typical default (e.g., 24–72 hours or 8 days) to a significantly shorter duration, typically between 1 to 4 hours (e.g., 1–2 hours in high-turnover environments).
+   Lease renewal
+   - T1, at 50 percent of the lease, the client unicasts a renewal request to the same server.
+   - T2, at 87.5 percent, if there was no reply, the client broadcasts to any server.
+   - If the lease expires with no reply, the client gives up the address and starts DORA again.
+   - `ipconfig /release` and `ipconfig /renew` force these steps manually.
 
-    - Why This Resolves Pool Exhaustion:
-      - Transient guest users (visitors, clients, delivery personnel) connect briefly and leave the premises.
-      - Under standard long lease durations, their allocated IP addresses remain locked and reserved in the DHCP lease table for days after they have left.
-      - Shortening the lease duration ensures that when transient devices leave and do not renew at the T1 timer (50% of lease time), the DHCP server expires the lease promptly and returns the IP address to the available free pool for new visitors.
+   Across subnets
+   - Routers do not forward broadcasts, so a DHCP relay agent (the `ip helper-address` command) converts the broadcast into a unicast towards the central server. That is how one server can serve many VLANs.
 
-    - Additional Recommended Adjustments:
-      - Short Lease Time Configuration: Set guest DHCP scope lease time to 3600 seconds (1 hour) or 7200 seconds (2 hours).
-      - Subnet Expansion: Expand the guest subnet pool (e.g., enlarge from a /24 to a /23 or /22 subnet) if physical guest traffic volume exceeds the pool capacity.
-      - Enable Aggressive Lease Scavenging: Configure the DHCP server to reclaim abandoned or expired leases immediately.
-      - Separate Guest VLAN/Scope: Ensure the guest network has a dedicated DHCP scope isolated from corporate devices.
+   Security notes
+   - DHCP has no authentication. A rogue server can hand out a false gateway and become a man in the middle; DHCP snooping on the switch blocks offers from untrusted ports.
+   - DHCP starvation exhausts the pool with forged MAC addresses; port security limits the number of MACs per port.
 
-26. **A bank branch can communicate with its local network devices but cannot connect to the central server. Identify the possible causes of the problem and suggest appropriate troubleshooting steps to resolve it.** *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
+12. **What is DNS? What is forward and reverse lookup DNS?** *[NSDA Assistant Maintenance Engineer Date: 04-03-2022 compact it 658 (ET: N/A)]*
 
-   Answer: Because local devices can still talk to each other, the branch's internal LAN switch and local IPs are working. The failure is between the branch and the outside WAN—most likely a **Default Gateway/Router issue**, **VPN/WAN link failure**, **routing or firewall block**, or **DNS failure**.
+Answer:
 
-   ![WAN diagram showing branch LANs connecting through routers and a wide area network link to a central office server](images/wan-diagram.webp)
+   What is DNS
+   - The Domain Name System is the internet's distributed naming service. It translates human-readable domain names into IP addresses, so users never have to remember numbers.
+   - It is hierarchical: root servers (.) at the top, then TLD servers (.com, .org, .bd), then authoritative servers for each individual domain. Each level delegates to the level below, so no single server holds the whole internet.
+   - It runs on port 53 — UDP for ordinary queries, TCP for zone transfers and large responses — and it caches answers for the TTL period.
 
-   *A branch LAN reaches the central server through its default gateway router and WAN/VPN link. (Diagram: GeeksforGeeks, "Wide Area Network".)*
+   Forward lookup
+   - Converts a `name into an IP address`, which is the normal direction. www.example.com -> 93.184.216.34.
+   - Uses A records (IPv4) and AAAA records (IPv6).
+   - It is what happens every time a browser opens a website.
 
-   Possible Causes
-   - **Default Gateway or Router Problem:** The branch router is down, or PCs have a missing/wrong default gateway IP, so traffic cannot leave the local subnet.
-   - **WAN Link or Site-to-Site VPN Down:** The ISP fiber link is cut, or the encrypted `IPsec VPN` tunnel to Head Office dropped.
-   - **Firewall / ACL Blocking:** A firewall rule at the branch or central data center is blocking the server's IP or port.
-   - **DNS Resolution Failure:** The branch can reach the central server by IP, but cannot resolve its domain name (e.g., `core.bank.local`).
+   Reverse lookup
+   - Converts an `IP address into a name`. 93.184.216.34 -> www.example.com.
+   - Uses PTR records held in the special zone `in-addr.arpa` for IPv4 (or ip6.arpa for IPv6). The IP is written backwards: 34.216.184.93.in-addr.arpa.
+   - Uses: email anti-spam checks (a mail server verifies that the sending IP has a matching PTR record), logging and diagnostics that show names instead of numbers, and troubleshooting with `nslookup <IP>` or `dig -x <IP>`.
 
-   Step-by-Step Troubleshooting
-   - **1. Check IP and Gateway (`ipconfig` / `ip route`):** Verify the PC has a valid IP, subnet mask, and default gateway, then run `ping <Default_Gateway_IP>`.
-   - **2. Test WAN & VPN Status:** Log into the branch router/firewall to check if the WAN interface is up and the `Site-to-Site VPN` tunnel to Head Office is active.
-   - **3. Test Central Server by IP vs Name:** Run `ping <Central_Server_IP>` and `nslookup <Central_Server_Domain>`. If IP works but the name fails, fix the DNS server settings.
-   - **4. Trace the Path (`tracert` / `traceroute`):** Run `tracert <Central_Server_IP>` to see the exact hop where packets stop.
-   - **5. Check Firewall & Ports:** Verify that firewall rules allow the required application port (e.g., HTTPS `443` or database port) and contact the ISP if traffic drops outside the branch router.
+| Point | Forward lookup | Reverse lookup |
+|---|---|---|
+| Direction | Name -> IP | IP -> Name |
+| Record type | A / AAAA | PTR |
+| Zone | The normal domain zone | in-addr.arpa / ip6.arpa |
+| Main use | Browsing, any client connection | Mail validation, logging, diagnostics |
+
+   The resolution path
+   ![A DNS query travelling from the client's resolver to the root server, then the TLD server, then the authoritative server, with the IP address returned back along the chain](images/dns-resolution.webp)
+
+   *Forward lookup asks "what is the IP for this name"; reverse lookup asks "what name owns this IP" and uses the special `in-addr.arpa` zone. (Diagram: GeeksforGeeks, "Domain Name System (DNS)".)*
+
+13. **What is ICMP, SMTP, POP server, Boot loader and Clustering?** *[NSDA Assistant Maintenance Engineer Date: 04-03-2022 compact it 659 (ET: N/A)]*
+
+Answer:
+
+   ICMP (Internet Control Message Protocol)
+   - A Network layer protocol carried inside IP (protocol number 1) that reports errors and carries diagnostic messages. It uses no port numbers.
+   - Messages: Echo Request/Reply (ping), Destination Unreachable, Time Exceeded (used by traceroute), Redirect, Source Quench.
+   - It does not carry user data; it exists so that hosts and routers can report problems.
+
+   SMTP (Simple Mail Transfer Protocol)
+   - The application-layer protocol that sends and relays email, from client to server and between servers. Ports 25 (relay), 587 (submission with TLS) and 465 (implicit TLS).
+   - It is a push protocol; retrieval is handled by POP3 or IMAP. Related standards SPF, DKIM and DMARC verify the sender.
+
+   POP server (Post Office Protocol)
+   - A mail server that lets a client download messages from the mailbox, on port 110 (995 with SSL).
+   - POP3 normally downloads and then deletes the message from the server, so mail lives on one device and offline access is easy.
+   - IMAP (port 143, or 993 with SSL) is the alternative: it keeps mail on the server and synchronises folders and read status across many devices, which suits modern multi-device use.
+
+   Boot loader
+   - A small program that runs when a computer is switched on and loads the operating system kernel into memory.
+   - Sequence: BIOS or UEFI performs POST, reads the MBR or the EFI system partition, and hands control to the boot loader, which then loads the kernel.
+   - Examples: GRUB and LILO on Linux, Windows Boot Manager (bootmgr) on Windows, U-Boot on embedded systems. A multi-boot loader shows a menu of installed operating systems.
+
+   Clustering
+   - Joining several computers so they behave as one system, for higher availability and performance.
+   - Types: high-availability clusters (a standby takes over if the active node fails), load-balancing clusters (work is shared among nodes), and high-performance computing clusters (many nodes compute in parallel).
+   - Benefits: no single point of failure, scalability by adding nodes, and maintenance without downtime. Components include a heartbeat link, shared storage and a virtual IP that follows the active node.
+
+14. **SMTP, DNS, DHCP, NAT এর কাজ কি লিখ?** *[BTCL Junior Assistant Manager 2022 compact it 639 (ET: BUET)]*
+
+Answer: (Answered in English, as required for IT topics.)
+
+   SMTP (Simple Mail Transfer Protocol)
+   - Sends and relays email. It pushes a message from the client to its mail server, and from one mail server to the next, until it reaches the recipient's server.
+   - Ports: 25 for server-to-server relay, 587 for client submission with STARTTLS, 465 for implicit TLS.
+   - It is a push protocol and handles sending only. Retrieval is done by POP3 (port 110) or IMAP (port 143).
+
+   DNS (Domain Name System)
+   - Translates domain names into IP addresses (forward lookup) and IP addresses back into names (reverse lookup, using PTR records).
+   - Also directs mail with MX records, distributes load with multiple A records, and caches answers for the TTL period.
+   - Port 53: UDP for queries, TCP for zone transfers and large responses.
+
+   DHCP (Dynamic Host Configuration Protocol)
+   - Automatically assigns an IP address, subnet mask, default gateway and DNS servers to a client joining the network.
+   - Uses the DORA exchange over UDP ports 67 and 68; addresses are leased for a limited time and reused when returned.
+   - Removes manual configuration errors and address conflicts.
+
+   NAT (Network Address Translation)
+   - Translates private IP addresses into a public one, so many internal hosts can share a single public address. This is a major reason IPv4 has lasted so long.
+   - Types: static NAT (one-to-one), dynamic NAT (from a pool) and PAT or NAT overload (many-to-one, distinguished by port number — what home routers use).
+   - It also hides internal addressing, which gives a basic layer of security, but it breaks end-to-end connectivity and complicates protocols such as VoIP and FTP.
+
+15. **Write a command how to find DNS www.egcb.gov.bd and which protocol uses?** *[EGCB Assistant Engineer (CSE) 2022 compact it 716 (ET: BUET)]*
+
+Answer:
+
+   Commands to find the DNS record
+   ```
+   nslookup www.egcb.gov.bd
+   dig www.egcb.gov.bd
+   dig www.egcb.gov.bd A +short
+   host www.egcb.gov.bd
+   ```
+   - `nslookup` works on both Windows and Linux. `dig` and `host` are the standard Linux tools and give more detail.
+   - To query a specific server: `nslookup www.egcb.gov.bd 8.8.8.8`
+   - To follow the full delegation chain from the root: `dig www.egcb.gov.bd +trace`
+   - For the reverse direction: `nslookup <IP>` or `dig -x <IP>`
+
+   Protocol used
+   - The query itself uses `DNS`, which runs on `UDP port 53`.
+   - TCP port 53 is used instead when the response is larger than 512 bytes (the server sets the TC flag and the resolver retries over TCP) and for zone transfers between name servers.
+   - Encrypted variants: DNS over TLS on port 853 and DNS over HTTPS on port 443.
+
+   Sample output shape
+   ```
+   Server:   8.8.8.8
+   Address:  8.8.8.8#53
+
+   Non-authoritative answer:
+   Name:     www.egcb.gov.bd
+   Address:  103.x.x.x
+   ```
+   - "Non-authoritative" means the answer came from a resolver's cache rather than from the domain's own authoritative server.
+
+16. **For the following description of various IP networking protocols write down the protocol name and its full form in the following table:** *[BTCL Assistant Manager (Technical) 2021 compact it 764 (ET: BUET)]*
+
+Answer: The description table was not printed with the question, so the standard IP networking protocols and their full forms are given.
+
+| Protocol | Full form | Layer | Function |
+|---|---|---|---|
+| IP | Internet Protocol | Network | Logical addressing and routing of packets |
+| TCP | Transmission Control Protocol | Transport | Reliable, connection-oriented, ordered delivery |
+| UDP | User Datagram Protocol | Transport | Fast, connectionless delivery with no guarantee |
+| ICMP | Internet Control Message Protocol | Network | Error reporting and diagnostics — ping, traceroute |
+| ARP | Address Resolution Protocol | Network / Data Link | Maps a known IP address to a MAC address |
+| RARP | Reverse Address Resolution Protocol | Network / Data Link | Maps a MAC address to an IP address (obsolete) |
+| DHCP | Dynamic Host Configuration Protocol | Application | Automatically assigns IP, mask, gateway and DNS |
+| DNS | Domain Name System | Application | Translates names to IP addresses and back |
+| HTTP | HyperText Transfer Protocol | Application | Transfers web pages, TCP port 80 |
+| HTTPS | HTTP Secure | Application | HTTP inside a TLS-encrypted channel, TCP port 443 |
+| FTP | File Transfer Protocol | Application | File transfer, TCP ports 20 and 21 |
+| SMTP | Simple Mail Transfer Protocol | Application | Sends and relays email, port 25/587 |
+| POP3 | Post Office Protocol version 3 | Application | Downloads mail from the server, port 110 |
+| IMAP | Internet Message Access Protocol | Application | Keeps and synchronises mail on the server, port 143 |
+| SNMP | Simple Network Management Protocol | Application | Monitors and manages network devices, port 161 |
+| Telnet | Telecommunication Network | Application | Remote login in plain text, port 23 |
+| SSH | Secure Shell | Application | Encrypted remote login, port 22 |
+| IGMP | Internet Group Management Protocol | Network | Multicast group membership |
+| OSPF | Open Shortest Path First | Network | Link-state interior routing protocol |
+| BGP | Border Gateway Protocol | Application over TCP 179 | Routing between autonomous systems |
+| NAT | Network Address Translation | Network | Translates private addresses to public |
+
+17. **(a) How does a browser retrieve IP address from URL?** *[BPSC Workshop Maintenance Engineer (CSE) 2021 compact it 794 (ET: N/A)]*
+
+Answer: The browser turns a URL into an IP address through DNS resolution, checking a series of caches first and only then querying the DNS hierarchy.
+
+   Step by step
+   - Step 1 — the browser parses the URL and extracts the hostname. From `https://www.example.com/page.html` the hostname is www.example.com.
+   - Step 2 — it checks its own DNS cache. Chrome keeps one; `chrome://net-internals/#dns` shows it.
+   - Step 3 — it asks the operating system, which checks the OS resolver cache (`ipconfig /displaydns` on Windows).
+   - Step 4 — the OS checks the hosts file, which overrides DNS entirely.
+   - Step 5 — if still unresolved, the OS sends a recursive query to the configured DNS resolver on UDP port 53.
+   - Step 6 — the resolver checks its own cache. If the record is present and within its TTL, it answers immediately.
+   - Step 7 — otherwise the resolver walks the hierarchy iteratively: a root server refers it to the `.com` TLD servers, the TLD servers refer it to the authoritative servers for example.com, and the authoritative server returns the A record.
+   - Step 8 — the resolver caches the answer for the TTL and returns it. The OS and the browser cache it too.
+   - Step 9 — the browser opens a TCP connection to that IP on port 443, completes the TLS handshake, sends the HTTP request and renders the response.
+
+   ```
+   Browser cache -> OS cache -> hosts file -> Resolver cache
+           -> Root (.) -> .com TLD -> Authoritative -> IP address
+   ```
+   - Caching at every level is what keeps this fast: most lookups never leave the machine, and few ever reach a root server.
+
+   From URL to IP address
+   ![A browser resolving a URL into an IP address by querying its DNS resolver, which in turn queries the root, TLD and authoritative name servers](images/dns-resolution.webp)
+
+   *The browser checks its own cache first, then the operating system cache, then the configured resolver — only if all of those miss does the full hierarchy get walked. (Diagram: GeeksforGeeks, "Domain Name System (DNS)".)*
+
+18. **(d) What is DNS? “TCP/IP is used in DNS”- justify the statement.** *[BPSC Workshop Maintenance Engineer (CSE) 2021 compact it 795 (ET: N/A)]*
+
+Answer:
+
+   What is DNS
+   - The Domain Name System is the internet's distributed, hierarchical naming service. It translates domain names into IP addresses and back, using port 53.
+   - Structure: root servers, TLD servers (.com, .org, .bd), and authoritative servers for each domain, with resolvers doing the lookup work on behalf of clients and caching the results for the TTL.
+   - Records include A, AAAA, CNAME, MX, NS, PTR, SOA and TXT.
+
+   Justification — "TCP/IP is used in DNS"
+   - DNS is an application-layer protocol of the TCP/IP suite. It cannot work on its own; it relies on the lower layers of TCP/IP for every message it sends. Concretely:
+
+   - It uses `UDP` (a TCP/IP transport protocol) on port 53 for ordinary queries and responses. UDP is chosen for speed, because a query is a single small exchange and a handshake would be wasteful.
+   - It uses `TCP` on port 53 when a response exceeds 512 bytes (the server sets the TC flag and the resolver retries over TCP) and for zone transfers between primary and secondary servers, which must be reliable and are large.
+   - It uses `IP` for addressing and routing: every DNS query is carried inside an IP packet from the resolver to the name server, and it is IP addresses that DNS ultimately returns.
+   - It is defined as part of the TCP/IP application layer in RFC 1034 and RFC 1035, alongside HTTP, SMTP and FTP.
+   - The dependency is mutual in practice: DNS needs TCP/IP to carry its messages, and TCP/IP applications need DNS to turn names into the addresses they must connect to.
+
+   - Conclusion: the statement is correct. DNS is a TCP/IP application-layer service that uses both UDP and TCP over IP, which is exactly why it is described as "using TCP/IP".
+
+19. **(b) How is Hierarchical DNS resolution done in Domain Naming System? Give an example resolution for xyz.uv.gov.bd domain name.** *[BPSC Sub-Assistant Engineer (Ministry of Agriculture) 2021 compact it 802 (ET: N/A)]*
+
+Answer:
+
+   Hierarchical DNS resolution
+   - The DNS namespace is a tree. No single server holds everything; each level knows only its children and delegates the rest.
+   ```
+                       . (root)
+                       |
+         +-------+-----+-----+-------+
+        com     org    net    bd    edu        <- top-level domains
+                               |
+                             gov.bd            <- second level
+                               |
+                             uv.gov.bd         <- sub-domain
+                               |
+                           xyz.uv.gov.bd       <- host
+   ```
+   - The client sends one recursive query to its resolver; the resolver then performs iterative queries down the tree.
+
+   Example — resolving xyz.uv.gov.bd
+
+   - Step 1 — the client asks its local resolver for xyz.uv.gov.bd (recursive query).
+   - Step 2 — the resolver checks its cache. If the answer is there and still within its TTL, it stops here.
+   - Step 3 — otherwise it queries a `root server`. The root does not know the address, but it returns the name servers for `.bd`.
+   - Step 4 — it queries the `.bd` TLD server, which returns the name servers for `gov.bd`.
+   - Step 5 — it queries the `gov.bd` server, which returns the name servers for `uv.gov.bd`.
+   - Step 6 — it queries the `uv.gov.bd` authoritative server, which finally returns the A record for `xyz.uv.gov.bd`, say 203.112.x.x.
+   - Step 7 — the resolver caches every referral and the final answer for their TTLs, then returns the address to the client.
+
+   ```
+   Client --recursive--> Resolver
+                           |--iterative--> Root        -> "ask .bd servers"
+                           |--iterative--> .bd         -> "ask gov.bd servers"
+                           |--iterative--> gov.bd      -> "ask uv.gov.bd servers"
+                           |--iterative--> uv.gov.bd   -> "203.112.x.x"
+   Client <--answer-------- Resolver
+   ```
+   - Why the hierarchy matters: it distributes both the data and the load, allows each organisation to manage its own zone, and makes the system scale to billions of names. Caching means a root server is rarely troubled — most queries are answered from a cache long before that.
+
+   Hierarchical resolution
+   ![The hierarchical DNS lookup: resolver to root name server, to top-level domain name server, to authoritative name server, and the address returned to the client](images/dns-resolution.webp)
+
+   *Follow the arrows for `www.example.com`: root says "ask the .com server", the .com server says "ask example.com's name server", and that server finally gives the address. (Diagram: GeeksforGeeks, "Domain Name System (DNS)".)*
+
+20. **What is Web cashing? Why we use web cashing?** *[Sonali Bank Ltd. Officer IT 2021 compact it 908 (ET: N/A)]*
+
+Answer:
+
+   What is web caching
+   - Web caching is storing a copy of a web resource — an HTML page, image, script or video segment — closer to the user, so that later requests are served from the copy instead of fetching it again from the origin server.
+   - A proxy server that does this is called a web cache or proxy cache.
+
+   Where caches exist
+   - Browser cache — on the user's own disk, private to that user.
+   - Proxy or organisational cache — one cache serving a whole office or campus.
+   - ISP cache — serving all of a provider's customers.
+   - CDN edge server — a distributed cache placed near users worldwide; this is the dominant form today.
+   - Reverse proxy — sitting in front of the origin server to protect it.
+
+   How it works
+   - The client requests a resource. If the cache holds a fresh copy (its expiry has not passed), it returns it immediately — a cache hit.
+   - If not, it forwards the request to the origin, stores the response and returns it — a cache miss.
+   - Freshness is controlled by HTTP headers: `Cache-Control: max-age`, `Expires`, `ETag` and `Last-Modified`. A conditional request (`If-None-Match`) lets the server reply `304 Not Modified` with no body, which is very cheap.
+
+   Why we use it
+   - Faster response — the content comes from nearby, so latency drops sharply. This is the single biggest reason.
+   - Less bandwidth used on the expensive upstream link, which matters greatly for an ISP or a campus.
+   - Reduced load on the origin server, so it can serve more users with the same hardware.
+   - Better availability — cached content may still be served when the origin is briefly unreachable.
+   - Lower cost, since bandwidth and server capacity are the two main expenses of a busy site.
+   - Better user experience and, indirectly, better search ranking.
+
+   Limitations
+   - Stale content if TTLs are set too long; personalised or private pages must not be cached (`Cache-Control: private, no-store`).
+   - Cache invalidation is genuinely hard — the usual solution is versioned file names such as `style.v3.css`.
+
+21. **What is DNS Resolver?** *[Sonali Bank Ltd. Officer IT 2021 compact it 908-909 (ET: N/A)]*
+
+Answer: A DNS resolver (also called a recursive resolver or recursive name server) is the DNS server that does the actual work of looking up a name on behalf of a client.
+
+   What it does
+   - Receives a recursive query from the client — "give me the IP address for www.example.com".
+   - Checks its own cache first. If a valid record is present, it answers straight away.
+   - If not, it performs iterative queries down the hierarchy: root server -> TLD server -> authoritative server.
+   - Caches the answer for its TTL, so later clients are served instantly.
+   - Returns the final answer to the client, marked "non-authoritative" if it came from cache.
+
+   Types of resolver
+   - Stub resolver — the small piece of code inside the operating system or browser. It cannot walk the hierarchy; it just forwards the query to a recursive resolver.
+   - Recursive resolver — the full resolver, run by an ISP or a public service, that does the hierarchy walk.
+   - Forwarding resolver — passes queries to another resolver rather than resolving them itself, common on office routers.
+
+   Common public resolvers
+   - Google 8.8.8.8 and 8.8.4.4, Cloudflare 1.1.1.1, Quad9 9.9.9.9, OpenDNS 208.67.222.222.
+
+   Why it matters
+   - It is the component that makes caching effective, so most lookups never reach a root or TLD server.
+   - Its choice affects speed, privacy and filtering — some resolvers block malicious domains, and DoH/DoT encrypt the query so it cannot be read or altered in transit.
+   - A misconfigured or poisoned resolver is a serious security problem, since it can silently send users to attacker-controlled addresses. DNSSEC validation at the resolver is the defence.
+
+22. **DNS server এবং DHCP server এর কাজ কী?** *[NESCO Junior Assistant Manager (ICT) 2021 compact it 911 (ET: BUET)]*
+
+Answer: (Answered in English, as required for IT topics.)
+
+   DNS server
+   - Translates domain names into IP addresses (forward lookup, A and AAAA records) and IP addresses back into names (reverse lookup, PTR records).
+   - Directs email using MX records, and supports aliases (CNAME), name servers (NS) and verification data (TXT, for SPF and DKIM).
+   - Works hierarchically — root, TLD, authoritative — and caches answers for the TTL period, which is what makes the whole system fast.
+   - Port 53: UDP for queries, TCP for zone transfers and large responses.
+   - Without DNS, users would have to type IP addresses for every site.
+
+   DHCP server
+   - Automatically assigns an IP address, subnet mask, default gateway and DNS server addresses to every device that joins the network.
+   - Uses the DORA exchange — Discover, Offer, Request, Acknowledge — over UDP ports 67 and 68.
+   - Addresses are leased for a limited time and returned to the pool when they expire, so a limited pool serves many devices.
+   - Reservations tie a specific MAC address to a fixed IP for printers and servers.
+   - Without DHCP, every device would need manual configuration, which is slow and causes duplicate-address errors.
+
+   How they work together
+   - DHCP tells a new client which DNS server to use. So DHCP configures the client, and DNS then lets that client find other hosts by name. A failure in DHCP stops a client getting on the network at all; a failure in DNS leaves it connected but unable to resolve names.
+
+23. **দূরবর্তী কম্পিউটার সংযোগ এর জন্য কোন প্রোটোকল ব্যবহার করা হয়?** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 944 (ET: N/A)]*
+
+Answer: (Answered in English, as required for IT topics.) For connecting to a remote computer, the protocols used are:
+
+   - `SSH (Secure Shell)` — TCP port 22. The standard today. It provides an encrypted command-line session, plus secure file transfer through SCP and SFTP and port forwarding. It authenticates with a password or, better, a key pair.
+   - `Telnet` — TCP port 23. The older protocol for the same purpose, but everything including the password travels in plain text, so it must not be used over an untrusted network. SSH replaced it.
+   - `RDP (Remote Desktop Protocol)` — TCP port 3389. Microsoft's protocol for a full graphical Windows desktop, with encryption.
+   - `VNC (Virtual Network Computing)` — port 5900. A cross-platform graphical remote desktop; it should be tunnelled through SSH or a VPN, since it is weakly encrypted on its own.
+
+| Protocol | Port | Interface | Encrypted |
+|---|---|---|---|
+| SSH | 22 | Command line | Yes |
+| Telnet | 23 | Command line | No |
+| RDP | 3389 | Graphical (Windows) | Yes |
+| VNC | 5900 | Graphical (cross-platform) | Weak, tunnel it |
+
+   - Best practice for remote access: use SSH with key-based authentication, disable password login and root login, change the default port, and place the whole thing behind a VPN.
+
+24. **(a) Differentiate between DNS server and caches.** *[BPSC Assistant Programmer (ICT) 2019 compact it 1142 (ET: N/A)]*
+
+Answer: A DNS server is the machine that answers name queries; a DNS cache is the temporary store of answers it has already learned.
+
+| Point | DNS server | DNS cache |
+|---|---|---|
+| What it is | A service that resolves names to IP addresses | A temporary store of previous answers |
+| Where it lives | A dedicated server, ISP resolver or router | Inside the browser, the OS, the resolver or the router |
+| Data held | The authoritative zone file, or the full resolution capability | Only recently used records, and only while the TTL lasts |
+| Persistence | Permanent, administratively maintained | Temporary; entries expire with the TTL and are lost on flush |
+| Answer type | Authoritative if it owns the zone | Always non-authoritative |
+| Purpose | To provide resolution for the namespace it serves | To make repeated lookups fast and reduce query traffic |
+| Failure effect | Names cannot be resolved at all | Lookups become slower, and stale entries can point to a dead address |
+
+   How they work together
+   - A resolver is a DNS server that keeps a cache. On each query it looks in the cache first; only on a miss does it walk the hierarchy from root to TLD to authoritative server, and it then caches what it learns.
+   - Caching exists at several levels — browser, operating system, router, ISP resolver — so most queries never leave the user's own machine.
+   - Cache problems are flushed with `ipconfig /flushdns` on Windows or `systemd-resolve --flush-caches` on Linux; this is the standard fix after a site's IP address has changed.
+
+25. **What is the difference between DNS server and caches? What is the importance of DNS cache in World Wide Web?** *[Bangladesh Water Development Board Assistant Programmer 2018 compact it 1189 (ET: N/A)]*
+
+Answer:
+
+Difference between a DNS server and a cache
+
+| Point | DNS server | DNS cache |
+|---|---|---|
+| Nature | A service that resolves names | A temporary store of already-resolved answers |
+| Location | Dedicated server, ISP resolver, or router | Browser, OS, router, resolver |
+| Contents | Zone data, or full resolution capability | Only recent records, held for their TTL |
+| Lifetime | Permanent | Temporary, expires with the TTL |
+| Authority | Authoritative for the zones it owns | Always non-authoritative |
+| Purpose | To answer queries for the namespace | To answer repeat queries instantly |
+
+   Importance of the DNS cache to the World Wide Web
+   - Speed — a cached lookup takes microseconds; a full walk from root to TLD to authoritative server can take hundreds of milliseconds. Since a single modern web page may reference dozens of hostnames, caching removes a large part of page-load time.
+   - Scale — there are billions of DNS queries per second worldwide. Without caching, the 13 root server clusters and the TLD servers would be overwhelmed instantly. Caching is what makes the hierarchy survivable.
+   - Reduced bandwidth and cost, especially on expensive international links.
+   - Resilience — if an authoritative server briefly fails, cached records keep the site reachable until they expire.
+   - Better user experience, and indirectly better search ranking, because page load time is a ranking factor.
+
+   The trade-off
+   - Stale data. When a site changes its IP address, cached entries still point to the old one until the TTL expires. Administrators therefore lower the TTL before a planned migration.
+   - Cache poisoning — an attacker injects a false record so users are silently sent to a malicious server. DNSSEC, source-port randomisation and query ID randomisation are the defences.
+   - Fix for a client: `ipconfig /flushdns` on Windows, `systemd-resolve --flush-caches` on Linux.
+
+26. **Write short notes on DHCP and SMTP.** *[Bangladesh Bank Assistant Maintenance Engineer 2017 compact it 1227 (ET: N/A)]*
+
+**What is the DHCP in computer networking? What is the purpose of DHCP in network.** *[BRiCM Assistant Maintenance Engineer; Date: 24 Feburary, 2025 Exam Taker: BRiCM; Exam Type: Written [bitbox it book 41]]*
+
+Answer:
+
+   DHCP (Dynamic Host Configuration Protocol)
+   - An application-layer protocol that automatically gives a device joining a network its IP address, subnet mask, default gateway, DNS servers and lease time.
+   - Ports: UDP 67 (server) and UDP 68 (client).
+   - Works through the `DORA` exchange:
+     - Discover — the client broadcasts, looking for a server.
+     - Offer — servers reply with an available address and settings.
+     - Request — the client broadcasts its acceptance of one offer.
+     - Acknowledge — the chosen server confirms and records the binding.
+   - Addresses are leased, renewed at T1 (50 percent) and T2 (87.5 percent) of the lease, and returned to the pool when they expire.
+   - A relay agent (`ip helper-address`) forwards the broadcast across a router so one server can serve many subnets.
+   - Benefits: no manual configuration, no duplicate addresses, central management, efficient reuse of a limited pool.
+   - Risks: no authentication, so rogue servers and starvation attacks are possible. DHCP snooping and port security are the defences. If no server answers, a Windows client falls back to an APIPA address in 169.254.0.0/16.
+
+   SMTP (Simple Mail Transfer Protocol)
+   - The application-layer protocol used to send and relay email — from the client to its mail server, and from one mail server to the next.
+   - Ports: 25 for server-to-server relay, 587 for client submission with STARTTLS, 465 for implicit TLS.
+   - It is a push protocol and handles sending only; retrieval uses POP3 (110) or IMAP (143).
+   - A session is a simple text dialogue: HELO/EHLO, MAIL FROM, RCPT TO, DATA, then the message ending with a single dot, then QUIT. The server replies with codes such as 250 OK and 550 Rejected.
+   - Components: the Mail User Agent (the client program), the Mail Transfer Agent (Postfix, Sendmail, Exchange) and the Mail Delivery Agent that puts the message in the mailbox.
+   - Weakness: SMTP by itself does not verify the sender, which is why spam and spoofing are possible. SPF, DKIM and DMARC were added to authenticate the sending domain.
 
 ## Networking Devices (24)
 
-
 ### Networking Devices (Hub, Switch, Router, Bridge, Gateway) (19)
+
+#### Previous Year Questions (19)
 
 1. **Describe the functions of a Switch and a Router and explain two key differences between these networking devices.** *[Officer (IT) 31 Jul 2026 bscs 02 (ET: N/A)]*
 
@@ -9718,30 +9777,7 @@ Comparison
 | 12-port switch with 3 VLANs | 12 | 3 |
 | Router with 12 interfaces | 12 | 12 |
 
-4. **Difference among Switch, Bridge and Router.** *[Sonali & Janata Bank Officer (IT) 14.10.2023 compact it 524 (ET: MIST)]*
-
-Answer:
-
-| Point | Bridge | Switch | Router |
-|---|---|---|---|
-| OSI layer | 2 (Data Link) | 2 (Data Link) | 3 (Network) |
-| Address used | MAC | MAC | IP |
-| Ports | Usually 2 | Many — 8, 24, 48 | Few, typically 2–8 |
-| Forwarding | Software based | Hardware (ASIC), very fast | Software and hardware, slower per packet |
-| Purpose | Joins two LAN segments | Connects many devices in one LAN | Connects different networks |
-| Collision domain | One per port | One per port | One per interface |
-| Broadcast domain | One (shared) | One, or one per VLAN | One per interface — it blocks broadcasts |
-| Routing table | No | No (a Layer 3 switch does) | Yes, with RIP, OSPF, BGP |
-| NAT / DHCP / firewall | No | No | Yes |
-| Speed | Slow | Very fast | Slower, because it inspects Layer 3 |
-| Cost | Low | Moderate | High |
-
-   Short summary
-   - A bridge is the ancestor: two ports, learns MAC addresses, splits a collision domain.
-   - A switch is a multi-port bridge in hardware — it is what every LAN uses today.
-   - A router works one layer higher, joining separate networks and stopping broadcasts. It is what connects the LAN to the internet.
-
-5. **Differentiate between Collision Domain and Broadcast Domain in computer network. What is the function of DNS and DHCP?** *[Rupali Bank Ltd. Assistant Network Engineer 04.11.2023 compact it 535 (ET: MIST)]*
+4. **Differentiate between Collision Domain and Broadcast Domain in computer network. What is the function of DNS and DHCP?** *[Rupali Bank Ltd. Assistant Network Engineer 04.11.2023 compact it 535 (ET: MIST)]*
 
 Answer:
 
@@ -9776,26 +9812,7 @@ Device summary
    - Uses the DORA exchange — Discover, Offer, Request, Acknowledge — on UDP ports 67 and 68.
    - Leases addresses for a limited time and reuses them, removing manual configuration and duplicate-address errors.
 
-6. **Write down the difference between gateway and firewall.** *[Dhaka Mass Transit Company Limited (DMTCL) Assistant Engineer (ICT) 27.01.2023 compact it 476 (ET: N/A)]*
-
-Answer:
-
-| Point | Gateway | Firewall |
-|---|---|---|
-| Purpose | Connects two networks that use different protocols or architectures, translating between them | Controls and filters traffic to protect a network from unauthorised access |
-| Main job | Connectivity and protocol conversion | Security enforcement |
-| OSI layer | Can operate at all seven layers | Layer 3 and 4 for a packet filter, up to Layer 7 for an NGFW or WAF |
-| Traffic handling | Passes traffic through, converting formats | Permits or denies traffic against a rule set |
-| Decision basis | Protocol and address translation rules | Source, destination, port, protocol, state, and content |
-| Direction | Usually bidirectional pass-through | Inspects both directions, blocking what is not allowed |
-| Examples | Default gateway (router), VoIP gateway (IP to PSTN), email gateway, API gateway | Packet filter, stateful firewall, proxy firewall, NGFW, WAF |
-| Without it | Two dissimilar networks cannot communicate | The network is exposed to attack |
-
-   Relationship
-   - They are complementary, not alternatives. A gateway makes communication possible; a firewall decides which of that communication is allowed.
-   - In practice a single box often does both: a home router is a gateway (NAT to the ISP) and a firewall (blocking unsolicited inbound traffic) at the same time. In an enterprise a "security gateway" or UTM device combines routing, NAT, firewall, IPS and content filtering.
-
-7. **What is gateway? Is router and gateway have any difference?** *[BEPZA Programmer 03.11.2023 compact it 562 (ET: N/A)]*
+5. **What is gateway? Is router and gateway have any difference?** *[BEPZA Programmer 03.11.2023 compact it 562 (ET: N/A)]*
 
 Answer:
 
@@ -9820,7 +9837,73 @@ Answer:
    Why the terms are used interchangeably
    - In an IP-only world, the device you send off-network traffic to is a router, and it is conventionally called the "default gateway". So in everyday networking the two words describe the same box. The distinction only becomes real when actual protocol translation is involved.
 
-8. **অথবা, (ক) ডেটা ট্রান্সমিশনে Router ও Gateway এর মধ্যে কোনটি অধিকতর সুবিধাজনক-মতামত ব্যক্ত করুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 compact it 615 (ET: N/A)]*
+6. **Difference among Switch, Bridge and Router.** *[Sonali & Janata Bank Officer (IT) 14.10.2023 compact it 524 (ET: MIST)]*
+
+Answer:
+
+| Point | Bridge | Switch | Router |
+|---|---|---|---|
+| OSI layer | 2 (Data Link) | 2 (Data Link) | 3 (Network) |
+| Address used | MAC | MAC | IP |
+| Ports | Usually 2 | Many — 8, 24, 48 | Few, typically 2–8 |
+| Forwarding | Software based | Hardware (ASIC), very fast | Software and hardware, slower per packet |
+| Purpose | Joins two LAN segments | Connects many devices in one LAN | Connects different networks |
+| Collision domain | One per port | One per port | One per interface |
+| Broadcast domain | One (shared) | One, or one per VLAN | One per interface — it blocks broadcasts |
+| Routing table | No | No (a Layer 3 switch does) | Yes, with RIP, OSPF, BGP |
+| NAT / DHCP / firewall | No | No | Yes |
+| Speed | Slow | Very fast | Slower, because it inspects Layer 3 |
+| Cost | Low | Moderate | High |
+
+   Short summary
+   - A bridge is the ancestor: two ports, learns MAC addresses, splits a collision domain.
+   - A switch is a multi-port bridge in hardware — it is what every LAN uses today.
+   - A router works one layer higher, joining separate networks and stopping broadcasts. It is what connects the LAN to the internet.
+
+7. **Write the Difference among Network Switch, Hub and Router.** *[BPSC Assistant Maintenance Engineer (ICT) 2020 compact it 1023 (ET: N/A)], [DESCO Sub-Assistant Engineer 20.05.2023 compact it 581 (ET: DESCO)], [BMA Signal Assistant Engineer (Computer) 2021 compact it 933 (ET: BUET)]*
+
+Answer:
+
+| Point | Hub | Switch | Router |
+|---|---|---|---|
+| OSI layer | 1 — Physical | 2 — Data Link | 3 — Network |
+| Address used | None | MAC address | IP address |
+| Forwarding | Broadcasts to all ports | Sends only to the correct port | Routes between networks by best path |
+| Intelligence | None | Learns a MAC address table | Maintains a routing table |
+| Collision domains | 1 for the whole device | One per port | One per interface |
+| Broadcast domains | 1 | 1 (or one per VLAN) | One per interface |
+| Duplex | Half only | Full duplex | Full duplex |
+| Bandwidth | Shared among all ports | Dedicated per port | Depends on the link |
+| Security | None — every device sees every frame | Better, frames go only where needed | Best — ACLs, NAT, firewall |
+| Speed | Slowest | Very fast (hardware ASIC) | Slower per packet, more processing |
+| Cost | Cheapest | Moderate | Highest |
+| Use | Obsolete | Connects devices within a LAN | Connects different networks, LAN to internet |
+
+   In one line each
+   - Hub — a dumb repeater that shouts everything to everyone.
+   - Switch — learns who is where and speaks only to the right port.
+   - Router — knows about whole networks and finds the path between them.
+
+8. **Write down the difference between gateway and firewall.** *[Dhaka Mass Transit Company Limited (DMTCL) Assistant Engineer (ICT) 27.01.2023 compact it 476 (ET: N/A)]*
+
+Answer:
+
+| Point | Gateway | Firewall |
+|---|---|---|
+| Purpose | Connects two networks that use different protocols or architectures, translating between them | Controls and filters traffic to protect a network from unauthorised access |
+| Main job | Connectivity and protocol conversion | Security enforcement |
+| OSI layer | Can operate at all seven layers | Layer 3 and 4 for a packet filter, up to Layer 7 for an NGFW or WAF |
+| Traffic handling | Passes traffic through, converting formats | Permits or denies traffic against a rule set |
+| Decision basis | Protocol and address translation rules | Source, destination, port, protocol, state, and content |
+| Direction | Usually bidirectional pass-through | Inspects both directions, blocking what is not allowed |
+| Examples | Default gateway (router), VoIP gateway (IP to PSTN), email gateway, API gateway | Packet filter, stateful firewall, proxy firewall, NGFW, WAF |
+| Without it | Two dissimilar networks cannot communicate | The network is exposed to attack |
+
+   Relationship
+   - They are complementary, not alternatives. A gateway makes communication possible; a firewall decides which of that communication is allowed.
+   - In practice a single box often does both: a home router is a gateway (NAT to the ISP) and a firewall (blocking unsolicited inbound traffic) at the same time. In an enterprise a "security gateway" or UTM device combines routing, NAT, firewall, IPS and content filtering.
+
+9. **অথবা, (ক) ডেটা ট্রান্সমিশনে Router ও Gateway এর মধ্যে কোনটি অধিকতর সুবিধাজনক-মতামত ব্যক্ত করুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 compact it 615 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) Which is more advantageous for data transmission, a router or a gateway?
 
@@ -9847,30 +9930,6 @@ Reasons a router is better for normal transmission
    - If both networks speak IP — which is almost always the case today — use a router: it is faster, cheaper, simpler and more scalable.
    - Use a gateway only where translation is unavoidable, accepting the performance cost as the price of connectivity that would otherwise be impossible.
    - In practice modern devices blur the line: a single enterprise box routes, does NAT, filters and translates, so the real design question is which functions you enable rather than which device you buy.
-
-9. **Write the Difference among Network Switch, Hub and Router.** *[BPSC Assistant Maintenance Engineer (ICT) 2020 compact it 1023 (ET: N/A)], [DESCO Sub-Assistant Engineer 20.05.2023 compact it 581 (ET: DESCO)], [BMA Signal Assistant Engineer (Computer) 2021 compact it 933 (ET: BUET)]*
-
-Answer:
-
-| Point | Hub | Switch | Router |
-|---|---|---|---|
-| OSI layer | 1 — Physical | 2 — Data Link | 3 — Network |
-| Address used | None | MAC address | IP address |
-| Forwarding | Broadcasts to all ports | Sends only to the correct port | Routes between networks by best path |
-| Intelligence | None | Learns a MAC address table | Maintains a routing table |
-| Collision domains | 1 for the whole device | One per port | One per interface |
-| Broadcast domains | 1 | 1 (or one per VLAN) | One per interface |
-| Duplex | Half only | Full duplex | Full duplex |
-| Bandwidth | Shared among all ports | Dedicated per port | Depends on the link |
-| Security | None — every device sees every frame | Better, frames go only where needed | Best — ACLs, NAT, firewall |
-| Speed | Slowest | Very fast (hardware ASIC) | Slower per packet, more processing |
-| Cost | Cheapest | Moderate | Highest |
-| Use | Obsolete | Connects devices within a LAN | Connects different networks, LAN to internet |
-
-   In one line each
-   - Hub — a dumb repeater that shouts everything to everyone.
-   - Switch — learns who is where and speaks only to the right port.
-   - Router — knows about whole networks and finds the path between them.
 
 10. **(iii) Router and Gateway এর ফাংশন লিখুন।** *[BPSC Assistant Programmer (Ministry of Commerce) 2021 compact it 789 (ET: N/A)]*
 
@@ -10145,8 +10204,117 @@ Answer:
 
 ### Off-topic / Misplaced (4)
 
-1. **(c) Define context switch with proper example.** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 73]]*
+#### Previous Year Questions (4)
 
+1. **(ক) একটি বিদ্যালয়ে প্রত্যেকে ১০পয়সা করে চাঁদা দিলে ৯০ টাকা হয়।কতজন শিক্ষার্থী ছিলো?** *[Bangladesh Bridge Authority Post: Assistant Programmer; Date: 12 July, 2025 Exam Taker: IBA; Written: 80 Marks Tech: 3*10=30, Non-Tech: Bangla 10, Math 10, English 15, GK 15 [bitbox it book 92]]*
+(খ) a+b=7, ab=10 হলে (1/a^2 + 1/b^2) এর মান কত? __(Bangladesh Bridge Authority Post: Assistant Programmer; Date: 12 July, 2025 Exam Taker: IBA; Written: 80 Marks Tech: 3*10=30, Non-Tech: Bangla 10, Math 10, English 15, GK 15) [bitbox it book 92]__
+
+Answer: (এটি গণিতের প্রশ্ন, নেটওয়ার্কিং-এর ফাইলে ভুল করে এসেছে।)
+
+   (ক) শিক্ষার্থীর সংখ্যা
+
+   দেওয়া আছে
+   - প্রত্যেকে চাঁদা দেয় = ১০ পয়সা
+   - মোট চাঁদা = ৯০ টাকা
+
+   ধাপ ১ — একক মিলিয়ে নিই
+   - চাঁদা পয়সায় দেওয়া, কিন্তু মোট টাকায়। তাই আগে টাকাকে পয়সায় আনতে হবে।
+   - ১ টাকা = ১০০ পয়সা
+   - মোট চাঁদা = $90 \times 100 = 9000$ পয়সা
+
+   ধাপ ২ — ভাগ করি
+   $$\text{শিক্ষার্থীর সংখ্যা} = \frac{\text{মোট চাঁদা}}{\text{জনপ্রতি চাঁদা}} = \frac{9000}{10} = 900$$
+
+   - **উত্তর: ৯০০ জন।**
+   - যাচাই: ৯০০ × ১০ পয়সা = ৯০০০ পয়সা = ৯০ টাকা ✓
+   - এই প্রশ্নে সবচেয়ে বেশি ভুল হয় একক না মিলিয়ে ৯০ ÷ ১০ = ৯ লিখে ফেলায়।
+
+   (খ) $\frac{1}{a^2} + \frac{1}{b^2}$ এর মান
+
+   দেওয়া আছে: $a + b = 7$, $ab = 10$
+
+   ধাপ ১ — রাশিটিকে এক ভগ্নাংশে আনি
+   $$\frac{1}{a^2} + \frac{1}{b^2} = \frac{b^2 + a^2}{a^2 b^2} = \frac{a^2 + b^2}{(ab)^2}$$
+
+   ধাপ ২ — লবের জন্য সূত্র ব্যবহার করি
+   $$a^2 + b^2 = (a + b)^2 - 2ab$$
+
+   ধাপ ৩ — মান বসাই
+   $$= \frac{(a+b)^2 - 2ab}{(ab)^2} = \frac{7^2 - 2(10)}{10^2} = \frac{49 - 20}{100} = \frac{29}{100}$$
+
+   - **নির্ণেয় মান: $\frac{29}{100}$ অর্থাৎ ০.২৯।**
+
+   মনে রাখার মতো
+   - $(a+b)^2 = a^2 + 2ab + b^2$ — তাই $a^2 + b^2 = (a+b)^2 - 2ab$। এই রূপান্তরটিই এ ধরনের সব প্রশ্নের চাবি।
+   - একইভাবে $\frac{1}{a} + \frac{1}{b} = \frac{a+b}{ab} = \frac{7}{10}$ এবং $a - b = \sqrt{(a+b)^2 - 4ab} = \sqrt{49-40} = 3$।
+   - এখানে $a, b$ হলো $x^2 - 7x + 10 = 0$ সমীকরণের মূল, অর্থাৎ $a = 5, b = 2$। যাচাই: $\frac{1}{25} + \frac{1}{4} = \frac{4+25}{100} = \frac{29}{100}$ ✓
+
+2. **(ক) চীন, যুক্তরাষ্ট্র, জাপান ও কানাডা এদের মধ্যে কে G-7 এর সদস্য নয়।** *[Bangladesh Bridge Authority Post: Assistant Programmer; Date: 12 July, 2025 Exam Taker: IBA; Written: 80 Marks Tech: 3*10=30, Non-Tech: Bangla 10, Math 10, English 15, GK 15 [bitbox it book 92]]*
+(খ) chat gpt এর প্রতিষ্ঠাতা কে? __(Bangladesh Bridge Authority Post: Assistant Programmer; Date: 12 July, 2025 Exam Taker: IBA; Written: 80 Marks Tech: 3*10=30, Non-Tech: Bangla 10, Math 10, English 15, GK 15) [bitbox it book 92]__
+
+(গ) Nam, Asian, oic এর মধ্যে বাংলাদেশ কোনটির সদস্য নয়। __(Bangladesh Bridge Authority Post: Assistant Programmer; Date: 12 July, 2025 Exam Taker: IBA; Written: 80 Marks Tech: 3*10=30, Non-Tech: Bangla 10, Math 10, English 15, GK 15) [bitbox it book 92]__
+
+(ঘ) বিমসটেক এর চেয়ারম্যান কোন দেশ এবং এর সদস্য সংখ্যা কয়টি? __(Bangladesh Bridge Authority Post: Assistant Programmer; Date: 12 July, 2025 Exam Taker: IBA; Written: 80 Marks Tech: 3*10=30, Non-Tech: Bangla 10, Math 10, English 15, GK 15) [bitbox it book 92]__
+
+(ঙ) নির্বাচন সংস্কার কমিশন ও সংবিধান সংস্কার কমিশনের প্রধান কে? __(Bangladesh Bridge Authority Post: Assistant Programmer; Date: 12 July, 2025 Exam Taker: IBA; Written: 80 Marks Tech: 3*10=30, Non-Tech: Bangla 10, Math 10, English 15, GK 15) [bitbox it book 92]__
+
+(চ) প্রতিবাদী তারুণ্যের জন্য ২১ শে পদক পেয়েছেন কে? __(Bangladesh Bridge Authority Post: Assistant Programmer; Date: 12 July, 2025 Exam Taker: IBA; Written: 80 Marks Tech: 3*10=30, Non-Tech: Bangla 10, Math 10, English 15, GK 15) [bitbox it book 92]__
+
+(ছ) wisi কোন দেশের উপজাতি? __(Bangladesh Bridge Authority Post: Assistant Programmer; Date: 12 July, 2025 Exam Taker: IBA; Written: 80 Marks Tech: 3*10=30, Non-Tech: Bangla 10, Math 10, English 15, GK 15) [bitbox it book 92]__
+
+(জ) নির্বাচন কমিশন সংবিধানের কত নং অনুচ্ছেদ এবং নির্বাচন কমিশন নিয়োগ দেন কে তার নাম। __(Bangladesh Bridge Authority Post: Assistant Programmer; Date: 12 July, 2025 Exam Taker: IBA; Written: 80 Marks Tech: 3*10=30, Non-Tech: Bangla 10, Math 10, English 15, GK 15) [bitbox it book 92]__
+
+(ঝ) বাংলাদেশ মহিলা ফুটবল দল আন্তর্জাতিক কোন টুর্নামেন্ট এর জন্য নির্বাচিত হয়েছেন? __(Bangladesh Bridge Authority Post: Assistant Programmer; Date: 12 July, 2025 Exam Taker: IBA; Written: 80 Marks Tech: 3*10=30, Non-Tech: Bangla 10, Math 10, English 15, GK 15) [bitbox it book 92]__
+
+Answer:
+   - (ক) চীন G-7 এর সদস্য নয় (G-7 সদস্য: যুক্তরাষ্ট্র, কানাডা, জাপান, যুক্তরাজ্য, ফ্রান্স, জার্মানি, ইতালি)।
+   - (খ) ChatGPT তৈরি করেছে কৃত্রিম বুদ্ধিমত্তা গবেষণা প্রতিষ্ঠান OpenAI (প্রতিষ্ঠাতাদের মধ্যে স্যাম অল্টম্যান, গ্রেগ ব্রকম্যান, ইলন মাস্ক প্রমুখ উল্লেখযোগ্য)।
+   - (গ) বাংলাদেশ ASEAN (আসিয়ান)-এর সদস্য নয় (বাংলাদেশ NAM ও OIC-এর সদস্য)।
+   - (ঘ) বিমসটেক (BIMSTEC)-এর সদস্য রাষ্ট্র ৭টি (বাংলাদেশ, ভুটান, ভারত, মায়ানমার, নেপাল, শ্রীলঙ্কা ও থাইল্যান্ড)।
+   - (ঙ) নির্বাচন ব্যবস্থা সংস্কার কমিশনের প্রধান: ড. বদিউল আলম মজুমদার; সংবিধান সংস্কার কমিশনের প্রধান: অধ্যাপক আলী রীয়াজ।
+   - (চ) ২০২৫ সালের একুশে পদক ও জাতীয় স্বীকৃতিতে বৈষম্যবিরোধী ছাত্র আন্দোলনের তরুণ ও শহীদদের আত্মত্যাগ বিশেষভাবে সম্মানিত হয়েছে।
+   - (ছ) উইঘুর (Uighur) চীনের জিনজিয়াং প্রদেশের প্রধান মুসলিম সংখ্যালঘু সম্প্রদায়।
+   - (জ) বাংলাদেশ সংবিধানের ১১৮ নং অনুচ্ছেদ অনুযায়ী প্রধান নির্বাচন কমিশনার ও অন্যান্য নির্বাচন কমিশনারদের রাষ্ট্রপতি নিয়োগ প্রদান করেন।
+   - (ঝ) বাংলাদেশ জাতীয় নারী ফুটবল দল সাফ নারী চ্যাম্পিয়নশিপ (SAFF Women's Championship) এবং এএফসি উইমেন্স এশিয়ান কাপ বাছাইপর্বের জন্য নির্বাচিত হয়েছে।
+
+3. **(ক) থ্রি জিরো তত্ত্বের উদ্ভাবক কে? সংক্ষেপে লিখ।** *[Bangladesh Bridge Authority Post: Assistant Programmer; Date: 12 July, 2025 Exam Taker: IBA; Written: 80 Marks Tech: 3*10=30, Non-Tech: Bangla 10, Math 10, English 15, GK 15 [bitbox it book 92]]*
+(খ) STP কত সালে প্রনয়ন করা হয়? এর সাথে মেট্রোরেলের সম্পর্ক কি? __(Bangladesh Bridge Authority Post: Assistant Programmer; Date: 12 July, 2025 Exam Taker: IBA; Written: 80 Marks Tech: 3*10=30, Non-Tech: Bangla 10, Math 10, English 15, GK 15) [bitbox it book 92]__
+
+Answer: (এটি সাধারণ জ্ঞানের প্রশ্ন, নেটওয়ার্কিং-এর ফাইলে ভুল করে এসেছে।)
+
+   (ক) থ্রি জিরো তত্ত্বের উদ্ভাবক
+
+   - **উদ্ভাবক: শান্তিতে নোবেলজয়ী অর্থনীতিবিদ অধ্যাপক ড. মুহাম্মদ ইউনূস।**
+   - তিনি ২০১৭ সালে প্রকাশিত তাঁর গ্রন্থ **"A World of Three Zeros"**-এ তত্ত্বটি বিস্তারিতভাবে উপস্থাপন করেন।
+
+   তত্ত্বটির তিনটি লক্ষ্য
+
+| # | লক্ষ্য | ব্যাখ্যা |
+|---|---|---|
+| ১ | **Zero Poverty** (শূন্য দারিদ্র্য) | দারিদ্র্য মানুষের সৃষ্ট, প্রকৃতির নয়। তাই অর্থনৈতিক ব্যবস্থা বদলে সম্পদের কেন্দ্রীভবন ঠেকালে দারিদ্র্য দূর করা সম্ভব। |
+| ২ | **Zero Unemployment** (শূন্য বেকারত্ব) | মানুষ জন্মগতভাবে চাকরিপ্রার্থী নয়, উদ্যোক্তা। তরুণদের চাকরি খোঁজার বদলে **সামাজিক ব্যবসা (social business)** ও উদ্যোক্তা হিসেবে গড়ে তুলতে হবে। |
+| ৩ | **Zero Net Carbon Emission** (শূন্য নিট কার্বন নিঃসরণ) | ভোগনির্ভর অর্থনীতির বদলে পরিবেশবান্ধব, টেকসই উৎপাদন ও জীবনযাপন, যাতে পৃথিবীর উষ্ণায়ন থামে। |
+
+   - বাস্তবায়নের হাতিয়ার হিসেবে তিনি **সামাজিক ব্যবসা** (লাভ নয়, সমস্যা সমাধানই যার উদ্দেশ্য) এবং তরুণদের নিয়ে গঠিত **Three Zero Club**-এর ধারণা দেন।
+   - ড. ইউনূস **গ্রামীণ ব্যাংক** ও **ক্ষুদ্রঋণের** জন্য ২০০৬ সালে শান্তিতে নোবেল পুরস্কার লাভ করেন।
+
+   (খ) STP এবং মেট্রোরেলের সম্পর্ক
+
+   - **STP (Strategic Transport Plan)** — ঢাকা মহানগরীর জন্য প্রণীত কৌশলগত পরিবহন পরিকল্পনা।
+   - **প্রণয়ন: ২০০৫ সালে**, **২০ বছর** মেয়াদে (২০০৪/০৫ – ২০২৪), প্রণয়নকারী সংস্থা **ঢাকা পরিবহন সমন্বয় কর্তৃপক্ষ (DTCA, তৎকালীন DTCB)**। পরামর্শক ছিল Louis Berger Group ও স্থানীয় প্রতিষ্ঠান BCL।
+   - মূল STP-তে **৩টি MRT (মেট্রোরেল)** ও **৩টি BRT** লাইনের সুপারিশ করা হয়।
+   - পরবর্তীতে **২০১৫ সালে RSTP (Revised STP)** প্রণীত হয় (অনুমোদন ২০১৬), যার মেয়াদ **২০৩৫** সাল পর্যন্ত। এতে সুপারিশ বেড়ে দাঁড়ায় **৫টি MRT লাইন ও ২টি BRT লাইন**, সঙ্গে ৩টি রিং রোড, ৮টি রেডিয়াল রোড ও ৬টি এক্সপ্রেসওয়ে।
+
+   মেট্রোরেলের সঙ্গে সম্পর্ক
+   - ঢাকার তীব্র যানজট নিরসনে **গণপরিবহনভিত্তিক সমাধান** হিসেবে **MRT (Mass Rapid Transit)** অর্থাৎ মেট্রোরেল নির্মাণের সুপারিশ প্রথম আসে এই **STP থেকেই**।
+   - অর্থাৎ **মেট্রোরেল কোনো বিচ্ছিন্ন প্রকল্প নয় — এটি STP/RSTP-এর মহাপরিকল্পনার অংশ হিসেবে বাস্তবায়িত হচ্ছে।**
+   - RSTP-এর ৫টি লাইনের মধ্যে **MRT Line-6** (উত্তরা – মতিঝিল) সবার আগে নির্মিত হয়; এটিই ঢাকার তথা বাংলাদেশের **প্রথম মেট্রোরেল**, যা **২৮ ডিসেম্বর ২০২২** তারিখে উদ্বোধন হয়। বাকি লাইনগুলো (MRT-1, 2, 4, 5) ২০৩৫ সালের মধ্যে পর্যায়ক্রমে নির্মাণের পরিকল্পনা।
+
+   মনে রাখার মতো
+   - সংক্ষিপ্ত উত্তর: **STP প্রণীত হয় ২০০৫ সালে; মেট্রোরেল (MRT) নির্মাণের সুপারিশ ও মহাপরিকল্পনা এসেছে এই STP ও এর সংশোধিত রূপ RSTP (২০১৫) থেকে।**
+   - STP-এর বাস্তবায়নকারী ও সমন্বয়কারী সংস্থা **DTCA**, আর মেট্রোরেল নির্মাণ ও পরিচালনার দায়িত্বে **DMTCL (ঢাকা ম্যাস ট্রানজিট কোম্পানি লিমিটেড)**।
+
+4. **(c) Define context switch with proper example.** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 73]]*
 
 Answer: (This is an operating-systems question that appears inside the networks paper.)
 
@@ -10197,116 +10365,9 @@ Answer: (This is an operating-systems question that appears inside the networks 
    - A **mode switch** (user mode ↔ kernel mode, for a system call) is **not** the same as a context switch: the mode changes but the *same* process keeps running. A context switch always changes the process.
    - Switching between two **threads of the same process** is cheaper than switching between processes, because the memory map and page table do not have to change.
 
-2. **(ক) একটি বিদ্যালয়ে প্রত্যেকে ১০পয়সা করে চাঁদা দিলে ৯০ টাকা হয়।কতজন শিক্ষার্থী ছিলো?** *[Bangladesh Bridge Authority Post: Assistant Programmer; Date: 12 July, 2025 Exam Taker: IBA; Written: 80 Marks Tech: 3*10=30, Non-Tech: Bangla 10, Math 10, English 15, GK 15 [bitbox it book 92]]*
-(খ) a+b=7, ab=10 হলে (1/a^2 + 1/b^2) এর মান কত? __(Bangladesh Bridge Authority Post: Assistant Programmer; Date: 12 July, 2025 Exam Taker: IBA; Written: 80 Marks Tech: 3*10=30, Non-Tech: Bangla 10, Math 10, English 15, GK 15) [bitbox it book 92]__
-
-Answer: (এটি গণিতের প্রশ্ন, নেটওয়ার্কিং-এর ফাইলে ভুল করে এসেছে।)
-
-   (ক) শিক্ষার্থীর সংখ্যা
-
-   দেওয়া আছে
-   - প্রত্যেকে চাঁদা দেয় = ১০ পয়সা
-   - মোট চাঁদা = ৯০ টাকা
-
-   ধাপ ১ — একক মিলিয়ে নিই
-   - চাঁদা পয়সায় দেওয়া, কিন্তু মোট টাকায়। তাই আগে টাকাকে পয়সায় আনতে হবে।
-   - ১ টাকা = ১০০ পয়সা
-   - মোট চাঁদা = $90 \times 100 = 9000$ পয়সা
-
-   ধাপ ২ — ভাগ করি
-   $$\text{শিক্ষার্থীর সংখ্যা} = \frac{\text{মোট চাঁদা}}{\text{জনপ্রতি চাঁদা}} = \frac{9000}{10} = 900$$
-
-   - **উত্তর: ৯০০ জন।**
-   - যাচাই: ৯০০ × ১০ পয়সা = ৯০০০ পয়সা = ৯০ টাকা ✓
-   - এই প্রশ্নে সবচেয়ে বেশি ভুল হয় একক না মিলিয়ে ৯০ ÷ ১০ = ৯ লিখে ফেলায়।
-
-   (খ) $\frac{1}{a^2} + \frac{1}{b^2}$ এর মান
-
-   দেওয়া আছে: $a + b = 7$, $ab = 10$
-
-   ধাপ ১ — রাশিটিকে এক ভগ্নাংশে আনি
-   $$\frac{1}{a^2} + \frac{1}{b^2} = \frac{b^2 + a^2}{a^2 b^2} = \frac{a^2 + b^2}{(ab)^2}$$
-
-   ধাপ ২ — লবের জন্য সূত্র ব্যবহার করি
-   $$a^2 + b^2 = (a + b)^2 - 2ab$$
-
-   ধাপ ৩ — মান বসাই
-   $$= \frac{(a+b)^2 - 2ab}{(ab)^2} = \frac{7^2 - 2(10)}{10^2} = \frac{49 - 20}{100} = \frac{29}{100}$$
-
-   - **নির্ণেয় মান: $\frac{29}{100}$ অর্থাৎ ০.২৯।**
-
-   মনে রাখার মতো
-   - $(a+b)^2 = a^2 + 2ab + b^2$ — তাই $a^2 + b^2 = (a+b)^2 - 2ab$। এই রূপান্তরটিই এ ধরনের সব প্রশ্নের চাবি।
-   - একইভাবে $\frac{1}{a} + \frac{1}{b} = \frac{a+b}{ab} = \frac{7}{10}$ এবং $a - b = \sqrt{(a+b)^2 - 4ab} = \sqrt{49-40} = 3$।
-   - এখানে $a, b$ হলো $x^2 - 7x + 10 = 0$ সমীকরণের মূল, অর্থাৎ $a = 5, b = 2$। যাচাই: $\frac{1}{25} + \frac{1}{4} = \frac{4+25}{100} = \frac{29}{100}$ ✓
-
-3. **(ক) চীন, যুক্তরাষ্ট্র, জাপান ও কানাডা এদের মধ্যে কে G-7 এর সদস্য নয়।** *[Bangladesh Bridge Authority Post: Assistant Programmer; Date: 12 July, 2025 Exam Taker: IBA; Written: 80 Marks Tech: 3*10=30, Non-Tech: Bangla 10, Math 10, English 15, GK 15 [bitbox it book 92]]*
-(খ) chat gpt এর প্রতিষ্ঠাতা কে? __(Bangladesh Bridge Authority Post: Assistant Programmer; Date: 12 July, 2025 Exam Taker: IBA; Written: 80 Marks Tech: 3*10=30, Non-Tech: Bangla 10, Math 10, English 15, GK 15) [bitbox it book 92]__
-
-(গ) Nam, Asian, oic এর মধ্যে বাংলাদেশ কোনটির সদস্য নয়। __(Bangladesh Bridge Authority Post: Assistant Programmer; Date: 12 July, 2025 Exam Taker: IBA; Written: 80 Marks Tech: 3*10=30, Non-Tech: Bangla 10, Math 10, English 15, GK 15) [bitbox it book 92]__
-
-(ঘ) বিমসটেক এর চেয়ারম্যান কোন দেশ এবং এর সদস্য সংখ্যা কয়টি? __(Bangladesh Bridge Authority Post: Assistant Programmer; Date: 12 July, 2025 Exam Taker: IBA; Written: 80 Marks Tech: 3*10=30, Non-Tech: Bangla 10, Math 10, English 15, GK 15) [bitbox it book 92]__
-
-(ঙ) নির্বাচন সংস্কার কমিশন ও সংবিধান সংস্কার কমিশনের প্রধান কে? __(Bangladesh Bridge Authority Post: Assistant Programmer; Date: 12 July, 2025 Exam Taker: IBA; Written: 80 Marks Tech: 3*10=30, Non-Tech: Bangla 10, Math 10, English 15, GK 15) [bitbox it book 92]__
-
-(চ) প্রতিবাদী তারুণ্যের জন্য ২১ শে পদক পেয়েছেন কে? __(Bangladesh Bridge Authority Post: Assistant Programmer; Date: 12 July, 2025 Exam Taker: IBA; Written: 80 Marks Tech: 3*10=30, Non-Tech: Bangla 10, Math 10, English 15, GK 15) [bitbox it book 92]__
-
-(ছ) wisi কোন দেশের উপজাতি? __(Bangladesh Bridge Authority Post: Assistant Programmer; Date: 12 July, 2025 Exam Taker: IBA; Written: 80 Marks Tech: 3*10=30, Non-Tech: Bangla 10, Math 10, English 15, GK 15) [bitbox it book 92]__
-
-(জ) নির্বাচন কমিশন সংবিধানের কত নং অনুচ্ছেদ এবং নির্বাচন কমিশন নিয়োগ দেন কে তার নাম। __(Bangladesh Bridge Authority Post: Assistant Programmer; Date: 12 July, 2025 Exam Taker: IBA; Written: 80 Marks Tech: 3*10=30, Non-Tech: Bangla 10, Math 10, English 15, GK 15) [bitbox it book 92]__
-
-(ঝ) বাংলাদেশ মহিলা ফুটবল দল আন্তর্জাতিক কোন টুর্নামেন্ট এর জন্য নির্বাচিত হয়েছেন? __(Bangladesh Bridge Authority Post: Assistant Programmer; Date: 12 July, 2025 Exam Taker: IBA; Written: 80 Marks Tech: 3*10=30, Non-Tech: Bangla 10, Math 10, English 15, GK 15) [bitbox it book 92]__
-
-Answer:
-   - (ক) চীন G-7 এর সদস্য নয় (G-7 সদস্য: যুক্তরাষ্ট্র, কানাডা, জাপান, যুক্তরাজ্য, ফ্রান্স, জার্মানি, ইতালি)।
-   - (খ) ChatGPT তৈরি করেছে কৃত্রিম বুদ্ধিমত্তা গবেষণা প্রতিষ্ঠান OpenAI (প্রতিষ্ঠাতাদের মধ্যে স্যাম অল্টম্যান, গ্রেগ ব্রকম্যান, ইলন মাস্ক প্রমুখ উল্লেখযোগ্য)।
-   - (গ) বাংলাদেশ ASEAN (আসিয়ান)-এর সদস্য নয় (বাংলাদেশ NAM ও OIC-এর সদস্য)।
-   - (ঘ) বিমসটেক (BIMSTEC)-এর সদস্য রাষ্ট্র ৭টি (বাংলাদেশ, ভুটান, ভারত, মায়ানমার, নেপাল, শ্রীলঙ্কা ও থাইল্যান্ড)।
-   - (ঙ) নির্বাচন ব্যবস্থা সংস্কার কমিশনের প্রধান: ড. বদিউল আলম মজুমদার; সংবিধান সংস্কার কমিশনের প্রধান: অধ্যাপক আলী রীয়াজ।
-   - (চ) ২০২৫ সালের একুশে পদক ও জাতীয় স্বীকৃতিতে বৈষম্যবিরোধী ছাত্র আন্দোলনের তরুণ ও শহীদদের আত্মত্যাগ বিশেষভাবে সম্মানিত হয়েছে।
-   - (ছ) উইঘুর (Uighur) চীনের জিনজিয়াং প্রদেশের প্রধান মুসলিম সংখ্যালঘু সম্প্রদায়।
-   - (জ) বাংলাদেশ সংবিধানের ১১৮ নং অনুচ্ছেদ অনুযায়ী প্রধান নির্বাচন কমিশনার ও অন্যান্য নির্বাচন কমিশনারদের রাষ্ট্রপতি নিয়োগ প্রদান করেন।
-   - (ঝ) বাংলাদেশ জাতীয় নারী ফুটবল দল সাফ নারী চ্যাম্পিয়নশিপ (SAFF Women's Championship) এবং এএফসি উইমেন্স এশিয়ান কাপ বাছাইপর্বের জন্য নির্বাচিত হয়েছে।
-
-4. **(ক) থ্রি জিরো তত্ত্বের উদ্ভাবক কে? সংক্ষেপে লিখ।** *[Bangladesh Bridge Authority Post: Assistant Programmer; Date: 12 July, 2025 Exam Taker: IBA; Written: 80 Marks Tech: 3*10=30, Non-Tech: Bangla 10, Math 10, English 15, GK 15 [bitbox it book 92]]*
-(খ) STP কত সালে প্রনয়ন করা হয়? এর সাথে মেট্রোরেলের সম্পর্ক কি? __(Bangladesh Bridge Authority Post: Assistant Programmer; Date: 12 July, 2025 Exam Taker: IBA; Written: 80 Marks Tech: 3*10=30, Non-Tech: Bangla 10, Math 10, English 15, GK 15) [bitbox it book 92]__
-
-
-Answer: (এটি সাধারণ জ্ঞানের প্রশ্ন, নেটওয়ার্কিং-এর ফাইলে ভুল করে এসেছে।)
-
-   (ক) থ্রি জিরো তত্ত্বের উদ্ভাবক
-
-   - **উদ্ভাবক: শান্তিতে নোবেলজয়ী অর্থনীতিবিদ অধ্যাপক ড. মুহাম্মদ ইউনূস।**
-   - তিনি ২০১৭ সালে প্রকাশিত তাঁর গ্রন্থ **"A World of Three Zeros"**-এ তত্ত্বটি বিস্তারিতভাবে উপস্থাপন করেন।
-
-   তত্ত্বটির তিনটি লক্ষ্য
-
-| # | লক্ষ্য | ব্যাখ্যা |
-|---|---|---|
-| ১ | **Zero Poverty** (শূন্য দারিদ্র্য) | দারিদ্র্য মানুষের সৃষ্ট, প্রকৃতির নয়। তাই অর্থনৈতিক ব্যবস্থা বদলে সম্পদের কেন্দ্রীভবন ঠেকালে দারিদ্র্য দূর করা সম্ভব। |
-| ২ | **Zero Unemployment** (শূন্য বেকারত্ব) | মানুষ জন্মগতভাবে চাকরিপ্রার্থী নয়, উদ্যোক্তা। তরুণদের চাকরি খোঁজার বদলে **সামাজিক ব্যবসা (social business)** ও উদ্যোক্তা হিসেবে গড়ে তুলতে হবে। |
-| ৩ | **Zero Net Carbon Emission** (শূন্য নিট কার্বন নিঃসরণ) | ভোগনির্ভর অর্থনীতির বদলে পরিবেশবান্ধব, টেকসই উৎপাদন ও জীবনযাপন, যাতে পৃথিবীর উষ্ণায়ন থামে। |
-
-   - বাস্তবায়নের হাতিয়ার হিসেবে তিনি **সামাজিক ব্যবসা** (লাভ নয়, সমস্যা সমাধানই যার উদ্দেশ্য) এবং তরুণদের নিয়ে গঠিত **Three Zero Club**-এর ধারণা দেন।
-   - ড. ইউনূস **গ্রামীণ ব্যাংক** ও **ক্ষুদ্রঋণের** জন্য ২০০৬ সালে শান্তিতে নোবেল পুরস্কার লাভ করেন।
-
-   (খ) STP এবং মেট্রোরেলের সম্পর্ক
-
-   - **STP (Strategic Transport Plan)** — ঢাকা মহানগরীর জন্য প্রণীত কৌশলগত পরিবহন পরিকল্পনা।
-   - **প্রণয়ন: ২০০৫ সালে**, **২০ বছর** মেয়াদে (২০০৪/০৫ – ২০২৪), প্রণয়নকারী সংস্থা **ঢাকা পরিবহন সমন্বয় কর্তৃপক্ষ (DTCA, তৎকালীন DTCB)**। পরামর্শক ছিল Louis Berger Group ও স্থানীয় প্রতিষ্ঠান BCL।
-   - মূল STP-তে **৩টি MRT (মেট্রোরেল)** ও **৩টি BRT** লাইনের সুপারিশ করা হয়।
-   - পরবর্তীতে **২০১৫ সালে RSTP (Revised STP)** প্রণীত হয় (অনুমোদন ২০১৬), যার মেয়াদ **২০৩৫** সাল পর্যন্ত। এতে সুপারিশ বেড়ে দাঁড়ায় **৫টি MRT লাইন ও ২টি BRT লাইন**, সঙ্গে ৩টি রিং রোড, ৮টি রেডিয়াল রোড ও ৬টি এক্সপ্রেসওয়ে।
-
-   মেট্রোরেলের সঙ্গে সম্পর্ক
-   - ঢাকার তীব্র যানজট নিরসনে **গণপরিবহনভিত্তিক সমাধান** হিসেবে **MRT (Mass Rapid Transit)** অর্থাৎ মেট্রোরেল নির্মাণের সুপারিশ প্রথম আসে এই **STP থেকেই**।
-   - অর্থাৎ **মেট্রোরেল কোনো বিচ্ছিন্ন প্রকল্প নয় — এটি STP/RSTP-এর মহাপরিকল্পনার অংশ হিসেবে বাস্তবায়িত হচ্ছে।**
-   - RSTP-এর ৫টি লাইনের মধ্যে **MRT Line-6** (উত্তরা – মতিঝিল) সবার আগে নির্মিত হয়; এটিই ঢাকার তথা বাংলাদেশের **প্রথম মেট্রোরেল**, যা **২৮ ডিসেম্বর ২০২২** তারিখে উদ্বোধন হয়। বাকি লাইনগুলো (MRT-1, 2, 4, 5) ২০৩৫ সালের মধ্যে পর্যায়ক্রমে নির্মাণের পরিকল্পনা।
-
-   মনে রাখার মতো
-   - সংক্ষিপ্ত উত্তর: **STP প্রণীত হয় ২০০৫ সালে; মেট্রোরেল (MRT) নির্মাণের সুপারিশ ও মহাপরিকল্পনা এসেছে এই STP ও এর সংশোধিত রূপ RSTP (২০১৫) থেকে।**
-   - STP-এর বাস্তবায়নকারী ও সমন্বয়কারী সংস্থা **DTCA**, আর মেট্রোরেল নির্মাণ ও পরিচালনার দায়িত্বে **DMTCL (ঢাকা ম্যাস ট্রানজিট কোম্পানি লিমিটেড)**।
-
 ### Network Topology (1)
+
+#### Previous Year Questions (1)
 
 1. **What is the topology in data communication? What are the differences between Bus, Ring, Tree & star topology?** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 515]]*
 
@@ -10329,6 +10390,8 @@ Comparison of Network Topologies:
    *Compare the four by asking two questions of each: what happens when one cable breaks, and how much cable is needed in total. (Diagram: GeeksforGeeks, "Types of Network Topology".)*
 
 ## Transport Layer (TCP & UDP) (22)
+
+### Previous Year Questions (22)
 
 1. **A client needs to send 4000\text{ bytes} of data to a database server. The client divides the data into packets of 500\text{ bytes} each. The sequence number of the first packet is 3001. After 2500\text{ bytes} have been successfully sent, 2 packets are lost/failed. Assuming TCP cumulative ACK, complete the following table:** [BSCCPL AME 21-08-2026 (BUET)]
 
@@ -10403,7 +10466,79 @@ Answer:
    - UDP is like an ordinary postcard: fast and cheap, but there is no guarantee it arrives.
    - A missing byte in a bank transfer is unacceptable, so TCP is used. A missing frame in a live video is barely noticed, and waiting for it would be worse than losing it, so UDP is used.
 
-3. **Show the pictorial representation of TCP 3-way handshaking protocol for establishing a connection between a server and a client.** *[BPSC (Ministry of Food) Network/Website Manager (CSE) 21.05.2025 compact it 1339 (ET: N/A)]*
+3. **What is the deference between TCP and UDP?** *[BCC Assistant Network Engineer 18.10.2025 compact it 1441 (ET: BCC)]*
+
+Answer:
+
+| Point | TCP | UDP |
+|---|---|---|
+| Connection | Connection-oriented (three-way handshake) | Connectionless |
+| Reliability | Reliable — retransmits lost data | Unreliable — no retransmission |
+| Acknowledgement | Yes | No |
+| Ordering | Guaranteed by sequence numbers | Not guaranteed |
+| Flow control | Yes, sliding window | No |
+| Congestion control | Yes | No |
+| Header | 20 bytes minimum | 8 bytes fixed |
+| Speed | Slower | Faster |
+| Data unit | Segment | Datagram |
+| Broadcast | Not supported | Supported |
+| Examples | HTTP, HTTPS, FTP, SMTP, SSH | DNS, DHCP, TFTP, SNMP, VoIP, video streaming |
+
+   - Core idea: TCP guarantees delivery and pays for it in speed and overhead; UDP gives up the guarantee to gain speed and simplicity.
+   - Choose TCP when every byte matters (file transfer, web pages, email). Choose UDP when timeliness matters more than completeness (live voice, video, DNS queries, gaming).
+
+4. **Write the difference between TCP and UDP.** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 241]]*
+
+Answer:
+
+| Feature | TCP (Transmission Control Protocol) | UDP (User Datagram Protocol) |
+|---|---|---|
+| Connection Type | Connection-oriented (Requires 3-way handshake before data transfer) | Connectionless (Sends data packets directly without establishing connection) |
+| Reliability | Highly reliable; guarantees packet delivery via acknowledgments and retransmissions | Unreliable (Best-effort delivery); no delivery confirmation or retransmission |
+| Packet Ordering | Strictly preserves packet order using sequence numbers | Does not guarantee ordering; packets may arrive out of order |
+| Speed & Overhead | Slower speed with higher computational overhead | Extremely fast and lightweight with minimal latency |
+| Header Size | 20 to 60 bytes (Variable header with control flags and options) | Fixed 8 bytes |
+| Flow & Congestion Control | Implements windowing, flow control, and adaptive congestion avoidance | No flow or congestion control mechanisms |
+| Protocols / Applications | HTTP/HTTPS, FTP, SMTP, SSH | DNS, DHCP, VoIP, Video Streaming, Online Gaming |
+
+5. **(b) Draw the diagram of TCP/IP protocol suite and mention the name of protocols used in different layers of TCP/IP.** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 71]]*
+
+Answer:
+
+   Diagram of the TCP/IP protocol suite
+   ```
+   +---------------------------------------------------------------+
+   | APPLICATION LAYER                                             |
+   |  HTTP  HTTPS  FTP  TFTP  SMTP  POP3  IMAP  DNS  DHCP          |
+   |  SNMP  Telnet  SSH  NTP                                       |
+   +---------------------------------------------------------------+
+   | TRANSPORT LAYER                                               |
+   |            TCP                 |            UDP               |
+   |  (reliable, connection-       |  (fast, connectionless)       |
+   |   oriented, ordered)          |                               |
+   +---------------------------------------------------------------+
+   | INTERNET LAYER                                                |
+   |      IPv4 / IPv6      ICMP      IGMP      ARP / RARP          |
+   |      routing: OSPF, RIP, BGP, EIGRP                           |
+   +---------------------------------------------------------------+
+   | NETWORK ACCESS LAYER (Data Link + Physical)                   |
+   |  Ethernet  Wi-Fi (802.11)  PPP  Frame Relay  ATM  DSL         |
+   |  cables, fibre, connectors, NIC drivers                       |
+   +---------------------------------------------------------------+
+   ```
+
+Protocols by layer
+
+| Layer | Protocols |
+|---|---|
+| Application | HTTP (80), HTTPS (443), FTP (20/21), SMTP (25), POP3 (110), IMAP (143), DNS (53), DHCP (67/68), SNMP (161), Telnet (23), SSH (22) |
+| Transport | TCP, UDP (and SCTP) |
+| Internet | IPv4, IPv6, ICMP, IGMP, ARP, RARP, plus routing protocols OSPF, RIP, BGP, EIGRP |
+| Network Access | Ethernet, Wi-Fi 802.11, PPP, HDLC, Frame Relay, ATM |
+
+   - ARP sits between the Internet and Network Access layers, because it maps an IP address to a MAC address.
+
+6. **Show the pictorial representation of TCP 3-way handshaking protocol for establishing a connection between a server and a client.** *[BPSC (Ministry of Food) Network/Website Manager (CSE) 21.05.2025 compact it 1339 (ET: N/A)]*
 
 Answer: TCP establishes a connection with a three-way handshake before any data is sent, so that both sides agree on initial sequence numbers and confirm the other side is ready.
 
@@ -10450,28 +10585,182 @@ Answer: TCP establishes a connection with a three-way handshake before any data 
 
    *Three messages, three purposes: SYN proposes a sequence number, SYN-ACK acknowledges it and proposes the server's own, and the final ACK confirms that. Only then may data flow. (Diagram: GeeksforGeeks, "TCP 3-Way Handshake Process".)*
 
-4. **What is the deference between TCP and UDP?** *[BCC Assistant Network Engineer 18.10.2025 compact it 1441 (ET: BCC)]*
+7. **Write a TCP/UDP used service name?** *[BARI Assistant Maintenance Engineer 10.05.2024 compact it 1461 (ET: N/A)]*
+
+Answer: Services and their transport protocol.
+
+Services that use TCP
+
+| Service | Port | Why TCP |
+|---|---|---|
+| HTTP | 80 | A web page must arrive complete and in order |
+| HTTPS | 443 | Same, plus TLS needs a reliable stream |
+| FTP | 20 (data), 21 (control) | A file must be byte-perfect |
+| SMTP | 25, 587 | Email must not lose text |
+| POP3 / IMAP | 110 / 143 | Mail retrieval must be reliable |
+| SSH | 22 | An interactive shell must not lose characters |
+| Telnet | 23 | Same, without encryption |
+| BGP | 179 | Routing updates must be reliable |
+| LDAP | 389 | Directory queries |
+
+Services that use UDP
+
+| Service | Port | Why UDP |
+|---|---|---|
+| DNS | 53 | One small query and reply; speed matters, retry is cheap |
+| DHCP | 67, 68 | Broadcast is needed, which TCP cannot do |
+| TFTP | 69 | Deliberately simple, for booting devices |
+| SNMP | 161, 162 | Small, frequent monitoring messages |
+| NTP | 123 | Time sync; a late packet is useless anyway |
+| RIP | 520 | Periodic routing broadcasts |
+| VoIP (RTP) | dynamic | Retransmitting late audio is worse than dropping it |
+| Video streaming, online games | dynamic | Low latency matters more than perfection |
+
+   Services that use both
+   - DNS — UDP 53 for normal queries, TCP 53 for zone transfers and responses over 512 bytes.
+   - HTTP/3 — runs over QUIC, which is built on UDP but adds its own reliability.
+
+8. **a) Explain Three-Way Handshaking in TCP Protocol.** *[National Skills Development Authority – NSDA Post: Assistant Programmer; Date: 10 March, 2024 Exam Taker: NSDA; Total:100 GK:60, T:40 [bitbox it book 379]]*
 
 Answer:
+   The TCP Three-Way Handshake is the connection establishment mechanism used by TCP to synchronize sequence numbers and establish a reliable, full-duplex communication channel between client and server before data transmission begins.
 
-| Point | TCP | UDP |
+   ```
+         TCP THREE-WAY HANDSHAKE
+
+         Client                                        Server
+           |                                              |
+           |  ---- 1. SYN  (seq = x) ------------------>  |
+           |                                              |
+           |  <--- 2. SYN-ACK (seq = y , ack = x + 1) --  |
+           |                                              |
+           |  ---- 3. ACK  (seq = x+1 , ack = y + 1) -->  |
+           |                                              |
+           |        connection ESTABLISHED                |
+
+         1. The client proposes its starting sequence number x.
+         2. The server acknowledges x (ack = x+1) and proposes
+            its own starting number y.
+         3. The client acknowledges y (ack = y+1).
+
+         Both sides now know the other's starting sequence number,
+         which is what makes reliable, ordered delivery possible.
+   ```
+
+   Three Steps:
+   - Step 1 (SYN): The client sends a TCP segment with the SYN (Synchronize) flag set to 1 and an initial sequence number `seq = x` to initiate connection.
+   - Step 2 (SYN-ACK): The server receives the SYN, allocates buffer resources, and replies with SYN = 1 and ACK (Acknowledgment) = 1, setting its own sequence number `seq = y` and acknowledgment number `ack = x + 1`.
+   - Step 3 (ACK): The client confirms receipt by sending an ACK segment with `ack = y + 1` and `seq = x + 1`. The connection enters the ESTABLISHED state on both sides, allowing application data to flow.
+
+   Handshaking in picture form
+   ![The TCP three-way handshake shown as a sequence of three arrows between client and server, labelled SYN, SYN-ACK and ACK](images/tcp-three-way-handshake.png)
+
+   *A half-open connection — SYN received but the final ACK never sent — is exactly what a SYN-flood attack exploits. (Diagram: GeeksforGeeks, "TCP 3-Way Handshake Process".)*
+
+9. **b) Draw the TCP/IP and OSI reference Model diagram.** *[National Skills Development Authority – NSDA Post: Assistant Programmer; Date: 10 March, 2024 Exam Taker: NSDA; Total:100 GK:60, T:40 [bitbox it book 379]]*
+
+Answer: The two models side by side, showing which OSI layers map onto which TCP/IP layer.
+
+   ```
+   +-----------------------------+        +------------------------------+
+   |       OSI  (7 layers)       |        |      TCP/IP  (4 layers)      |
+   +-----------------------------+        +------------------------------+
+   | 7. Application              | \      |                              |
+   |    HTTP, FTP, SMTP, DNS     |  \     |  4. Application Layer        |
+   +-----------------------------+   \    |     HTTP, FTP, SMTP, DNS,    |
+   | 6. Presentation             | -------|     SSH, SNMP, DHCP          |
+   |    TLS/SSL, JPEG, MPEG      |   /    |                              |
+   +-----------------------------+  /     |                              |
+   | 5. Session                  | /      |                              |
+   |    NetBIOS, RPC             |        |                              |
+   +-----------------------------+        +------------------------------+
+   | 4. Transport                | ------>|  3. Transport Layer          |
+   |    TCP, UDP                 |        |     TCP, UDP                 |
+   +-----------------------------+        +------------------------------+
+   | 3. Network                  | ------>|  2. Internet Layer           |
+   |    IP, ICMP, ARP, OSPF      |        |     IP, ICMP, IGMP, ARP      |
+   +-----------------------------+        +------------------------------+
+   | 2. Data Link                | \      |  1. Network Access Layer     |
+   |    Ethernet, PPP, MAC       |  ----->|     Ethernet, Wi-Fi, PPP,    |
+   +-----------------------------+  /     |     cables and connectors    |
+   | 1. Physical                 | /      |                              |
+   |    cables, hubs, signals    |        |                              |
+   +-----------------------------+        +------------------------------+
+   ```
+
+   The mapping in one table
+
+| OSI layers | TCP/IP layer | What it does |
 |---|---|---|
-| Connection | Connection-oriented (three-way handshake) | Connectionless |
-| Reliability | Reliable — retransmits lost data | Unreliable — no retransmission |
-| Acknowledgement | Yes | No |
-| Ordering | Guaranteed by sequence numbers | Not guaranteed |
-| Flow control | Yes, sliding window | No |
-| Congestion control | Yes | No |
-| Header | 20 bytes minimum | 8 bytes fixed |
-| Speed | Slower | Faster |
-| Data unit | Segment | Datagram |
-| Broadcast | Not supported | Supported |
-| Examples | HTTP, HTTPS, FTP, SMTP, SSH | DNS, DHCP, TFTP, SNMP, VoIP, video streaming |
+| 7 Application + 6 Presentation + 5 Session | **Application** | services for the user's program, formatting, encryption, session control |
+| 4 Transport | **Transport** | end-to-end delivery, ports, segmentation, reliability |
+| 3 Network | **Internet** | IP addressing, routing, fragmentation |
+| 2 Data Link + 1 Physical | **Network Access (Link)** | framing, MAC addressing, and putting bits on the medium |
 
-   - Core idea: TCP guarantees delivery and pays for it in speed and overhead; UDP gives up the guarantee to gain speed and simplicity.
-   - Choose TCP when every byte matters (file transfer, web pages, email). Choose UDP when timeliness matters more than completeness (live voice, video, DNS queries, gaming).
+   Key differences
 
-5. **3-way handshake protocol for TCP connection using diagram.** *[BRiCM Assistant Maintenance Engineer 24.02.2024 compact it 403 (ET: N/A)], [BGDCL (Bakhrabad Gas) Assistant Engineer (CSE) 19.11.2021 compact it 876-877 (ET: BUET)]*
+| Point | OSI | TCP/IP |
+|---|---|---|
+| Layers | 7 | 4 |
+| Developed by | ISO, 1984 | DARPA, standardised in RFC 1122 |
+| Approach | model first, then protocols | protocols first, then the model |
+| Layer boundaries | strict | flexible |
+| Use today | teaching, design and fault-finding vocabulary | the model the real internet runs on |
+
+   Points to note
+   - The TCP/IP Application layer alone does the work of three OSI layers, which is why "layer 7" in practice often means "anything above TCP".
+   - Some books draw TCP/IP with 5 layers by splitting Network Access back into Data Link and Physical. Either version is accepted if the mapping is consistent.
+
+10. **Write the full form of the protocols: NAT, DHCP, MAC, TCP-IP, HTTPS** *[National Skills Development Authority – NSDA Post: Assistant Programmer; Date: 10 March, 2024 Exam Taker: NSDA; Total:100 GK:60, T:40 [bitbox it book 379]]*
+
+   Answer:
+
+   | Abbreviation | Full form | What it does |
+   |---|---|---|
+   | **NAT** | **Network Address Translation** | Rewrites private IP addresses into a public one at the router, so many hosts share one public address |
+   | **DHCP** | **Dynamic Host Configuration Protocol** | Hands out IP address, mask, gateway and DNS automatically. UDP ports 67/68 |
+   | **MAC** | **Media Access Control** | The 48-bit hardware address burned into every network card; also the lower sublayer of the Data Link layer |
+   | **TCP/IP** | **Transmission Control Protocol / Internet Protocol** | The four-layer protocol suite the whole internet runs on |
+   | **HTTPS** | **HyperText Transfer Protocol Secure** | HTTP carried inside a TLS-encrypted session. TCP port 443 |
+
+   A little more on each
+   ```
+      NAT    :  192.168.1.10 -+                     one public
+                192.168.1.11 -+--> NAT router -->   address
+                192.168.1.12 -+                     203.112.45.67
+
+                This is what kept IPv4 from running out.
+
+      DHCP   :  the DORA exchange -
+                Discover -> Offer -> Request -> Acknowledge
+
+      MAC    :  00:1A:2B:3C:4D:5E
+                first 24 bits = manufacturer (OUI)
+                last  24 bits = serial number
+
+      TCP/IP :  Application - Transport - Internet - Network Access
+
+      HTTPS  :  HTTP + TLS on port 443 , against plain HTTP on 80
+   ```
+
+   Other abbreviations that appear with these
+
+   | Short | Full form |
+   |---|---|
+   | DNS | Domain Name System |
+   | ARP | Address Resolution Protocol |
+   | ICMP | Internet Control Message Protocol |
+   | SMTP | Simple Mail Transfer Protocol |
+   | FTP | File Transfer Protocol |
+   | SSH | Secure Shell |
+   | VPN | Virtual Private Network |
+   | VLAN | Virtual Local Area Network |
+
+   Points to note
+   - **MAC has two meanings in networking** — the hardware address, and the Media Access Control *sublayer* of layer 2 (the half that decides who may transmit). Both expand to the same words.
+   - **TCP/IP is a suite, not a single protocol.** It is named after its two most important members, TCP and IP, but it also includes UDP, ICMP, ARP and the whole application layer.
+
+11. **3-way handshake protocol for TCP connection using diagram.** *[BRiCM Assistant Maintenance Engineer 24.02.2024 compact it 403 (ET: N/A)], [BGDCL (Bakhrabad Gas) Assistant Engineer (CSE) 19.11.2021 compact it 876-877 (ET: BUET)]*
 
 Answer: The three-way handshake is how TCP opens a connection and synchronises sequence numbers in both directions.
 
@@ -10516,42 +10805,7 @@ Answer: The three-way handshake is how TCP opens a connection and synchronises s
 
    *Both sides must learn and acknowledge the other's starting sequence number before a single byte of data is sent — that is what makes TCP connection-oriented. (Diagram: GeeksforGeeks, "TCP 3-Way Handshake Process".)*
 
-6. **Write a TCP/UDP used service name?** *[BARI Assistant Maintenance Engineer 10.05.2024 compact it 1461 (ET: N/A)]*
-
-Answer: Services and their transport protocol.
-
-Services that use TCP
-
-| Service | Port | Why TCP |
-|---|---|---|
-| HTTP | 80 | A web page must arrive complete and in order |
-| HTTPS | 443 | Same, plus TLS needs a reliable stream |
-| FTP | 20 (data), 21 (control) | A file must be byte-perfect |
-| SMTP | 25, 587 | Email must not lose text |
-| POP3 / IMAP | 110 / 143 | Mail retrieval must be reliable |
-| SSH | 22 | An interactive shell must not lose characters |
-| Telnet | 23 | Same, without encryption |
-| BGP | 179 | Routing updates must be reliable |
-| LDAP | 389 | Directory queries |
-
-Services that use UDP
-
-| Service | Port | Why UDP |
-|---|---|---|
-| DNS | 53 | One small query and reply; speed matters, retry is cheap |
-| DHCP | 67, 68 | Broadcast is needed, which TCP cannot do |
-| TFTP | 69 | Deliberately simple, for booting devices |
-| SNMP | 161, 162 | Small, frequent monitoring messages |
-| NTP | 123 | Time sync; a late packet is useless anyway |
-| RIP | 520 | Periodic routing broadcasts |
-| VoIP (RTP) | dynamic | Retransmitting late audio is worse than dropping it |
-| Video streaming, online games | dynamic | Low latency matters more than perfection |
-
-   Services that use both
-   - DNS — UDP 53 for normal queries, TCP 53 for zone transfers and responses over 512 bytes.
-   - HTTP/3 — runs over QUIC, which is built on UDP but adds its own reliability.
-
-7. **Difference between TCP and UDP. Distinguish between Cat5 and Cat6. Difference among exFAT, FAT32 and NTFS.** *[Sonali & Janata Bank Officer (IT) 14.10.2023 compact it 523 (ET: MIST)]*
+12. **Difference between TCP and UDP. Distinguish between Cat5 and Cat6. Difference among exFAT, FAT32 and NTFS.** *[Sonali & Janata Bank Officer (IT) 14.10.2023 compact it 523 (ET: MIST)]*
 
 Answer:
 
@@ -10596,7 +10850,63 @@ Answer:
 
    - Rule of thumb: NTFS for the Windows system drive, exFAT for a large removable drive shared between operating systems, FAT32 only when maximum compatibility with old hardware is required.
 
-8. **Show a 3-way handshake protocol in TCP connection established using a diagram.** *[BICIC Assistant Programmer 2022 compact it 630 (ET: BUET)]*
+13. **What is UDP protocol? UDP is reliable or not? Explain why or why not?** *[BDCCL Assistant Manager (Cyber Security) 14.10.2022 compact it 754 (ET: N/A)]*
+
+Answer:
+
+   What is UDP
+   - UDP (User Datagram Protocol) is a connectionless transport-layer protocol defined in RFC 768. It simply wraps the application's data in an 8-byte header and hands it to IP.
+   - Header fields: source port, destination port, length and checksum — nothing else.
+   - No handshake, no acknowledgements, no sequence numbers, no retransmission, no flow control, no congestion control.
+   - Data unit: datagram. It supports broadcast and multicast, which TCP does not.
+
+   Is UDP reliable? — `No, UDP is not reliable.`
+
+   Why it is unreliable
+   - No acknowledgement — the sender never learns whether the datagram arrived. It sends and forgets.
+   - No retransmission — a datagram lost to congestion, a full buffer or a bit error is simply gone.
+   - No sequencing — datagrams may take different paths and arrive out of order, and UDP will not reorder them.
+   - No duplicate detection — the same datagram may be delivered twice with no complaint.
+   - No flow control — a fast sender can overwhelm a slow receiver, and the excess is dropped.
+   - No congestion control — UDP keeps sending at the same rate even when the network is saturated, which can make congestion worse.
+   - Its only error check is the checksum, and a datagram that fails it is silently discarded rather than repaired.
+
+   Why UDP is still used, and used heavily
+   - Speed — no handshake means no setup delay, so a DNS query and its reply take one round trip instead of four.
+   - Low overhead — 8 header bytes against TCP's 20, which matters greatly for small messages.
+   - No head-of-line blocking — in live audio or video, waiting for a lost packet ruins the stream. Dropping it and moving on is the correct behaviour.
+   - Broadcast and multicast are possible, which is why DHCP and IPTV need UDP.
+   - Statelessness lets a server handle far more clients, since there is no per-connection state to keep.
+   - Applications that need reliability can add it themselves at the application layer, tuned to their own needs — this is exactly what QUIC (and therefore HTTP/3) does on top of UDP.
+
+   - Uses: DNS, DHCP, TFTP, SNMP, NTP, RTP for voice and video, online games, and QUIC.
+
+14. **Differecne between TCP and UDP.** *[NSDA Assistant Maintenance Engineer Date: 04-03-2022 compact it 658 (ET: N/A)]*
+
+Answer:
+
+| Point | TCP | UDP |
+|---|---|---|
+| Full form | Transmission Control Protocol | User Datagram Protocol |
+| Connection | Connection-oriented | Connectionless |
+| Handshake | Three-way handshake before data | None |
+| Reliability | Reliable — lost segments are retransmitted | Unreliable — no retransmission |
+| Acknowledgement | Every segment acknowledged | None |
+| Sequencing | Guaranteed in-order delivery | No ordering |
+| Flow control | Sliding window | None |
+| Congestion control | Slow start, congestion avoidance, fast recovery | None |
+| Error checking | Checksum plus recovery | Checksum only, bad datagrams discarded |
+| Header size | 20–60 bytes | 8 bytes |
+| Data unit | Segment | Datagram |
+| Speed | Slower | Faster |
+| Overhead | High | Very low |
+| Broadcast / multicast | Not supported | Supported |
+| Weight | Heavyweight | Lightweight |
+| Examples | HTTP, HTTPS, FTP, SMTP, SSH, Telnet | DNS, DHCP, TFTP, SNMP, NTP, VoIP, streaming, gaming |
+
+   - Choose TCP when correctness matters more than speed; choose UDP when timeliness matters more than completeness.
+
+15. **Show a 3-way handshake protocol in TCP connection established using a diagram.** *[BICIC Assistant Programmer 2022 compact it 630 (ET: BUET)]*
 
 Answer: The three-way handshake opens a TCP connection and synchronises sequence numbers in both directions before any data is sent.
 
@@ -10639,90 +10949,7 @@ Answer: The three-way handshake opens a TCP connection and synchronises sequence
 
    *Closing a connection, by contrast, takes **four** messages — FIN, ACK, FIN, ACK — because each direction is shut down separately. (Diagram: GeeksforGeeks, "TCP 3-Way Handshake Process".)*
 
-9. **Differecne between TCP and UDP.** *[NSDA Assistant Maintenance Engineer Date: 04-03-2022 compact it 658 (ET: N/A)]*
-
-Answer:
-
-| Point | TCP | UDP |
-|---|---|---|
-| Full form | Transmission Control Protocol | User Datagram Protocol |
-| Connection | Connection-oriented | Connectionless |
-| Handshake | Three-way handshake before data | None |
-| Reliability | Reliable — lost segments are retransmitted | Unreliable — no retransmission |
-| Acknowledgement | Every segment acknowledged | None |
-| Sequencing | Guaranteed in-order delivery | No ordering |
-| Flow control | Sliding window | None |
-| Congestion control | Slow start, congestion avoidance, fast recovery | None |
-| Error checking | Checksum plus recovery | Checksum only, bad datagrams discarded |
-| Header size | 20–60 bytes | 8 bytes |
-| Data unit | Segment | Datagram |
-| Speed | Slower | Faster |
-| Overhead | High | Very low |
-| Broadcast / multicast | Not supported | Supported |
-| Weight | Heavyweight | Lightweight |
-| Examples | HTTP, HTTPS, FTP, SMTP, SSH, Telnet | DNS, DHCP, TFTP, SNMP, NTP, VoIP, streaming, gaming |
-
-   - Choose TCP when correctness matters more than speed; choose UDP when timeliness matters more than completeness.
-
-10. **What is UDP protocol? UDP is reliable or not? Explain why or why not?** *[BDCCL Assistant Manager (Cyber Security) 14.10.2022 compact it 754 (ET: N/A)]*
-
-Answer:
-
-   What is UDP
-   - UDP (User Datagram Protocol) is a connectionless transport-layer protocol defined in RFC 768. It simply wraps the application's data in an 8-byte header and hands it to IP.
-   - Header fields: source port, destination port, length and checksum — nothing else.
-   - No handshake, no acknowledgements, no sequence numbers, no retransmission, no flow control, no congestion control.
-   - Data unit: datagram. It supports broadcast and multicast, which TCP does not.
-
-   Is UDP reliable? — `No, UDP is not reliable.`
-
-   Why it is unreliable
-   - No acknowledgement — the sender never learns whether the datagram arrived. It sends and forgets.
-   - No retransmission — a datagram lost to congestion, a full buffer or a bit error is simply gone.
-   - No sequencing — datagrams may take different paths and arrive out of order, and UDP will not reorder them.
-   - No duplicate detection — the same datagram may be delivered twice with no complaint.
-   - No flow control — a fast sender can overwhelm a slow receiver, and the excess is dropped.
-   - No congestion control — UDP keeps sending at the same rate even when the network is saturated, which can make congestion worse.
-   - Its only error check is the checksum, and a datagram that fails it is silently discarded rather than repaired.
-
-   Why UDP is still used, and used heavily
-   - Speed — no handshake means no setup delay, so a DNS query and its reply take one round trip instead of four.
-   - Low overhead — 8 header bytes against TCP's 20, which matters greatly for small messages.
-   - No head-of-line blocking — in live audio or video, waiting for a lost packet ruins the stream. Dropping it and moving on is the correct behaviour.
-   - Broadcast and multicast are possible, which is why DHCP and IPTV need UDP.
-   - Statelessness lets a server handle far more clients, since there is no per-connection state to keep.
-   - Applications that need reliability can add it themselves at the application layer, tuned to their own needs — this is exactly what QUIC (and therefore HTTP/3) does on top of UDP.
-
-   - Uses: DNS, DHCP, TFTP, SNMP, NTP, RTP for voice and video, online games, and QUIC.
-
-11. **The primary function of the Transmission Control Protocol (TCP). TCP performs six basic functions. What are the basic function performing by TCP?** *[BTRC Assistant Director (Technical) 2021 compact it 807-808 (ET: IBA)]*
-
-Answer: The primary function of TCP is to provide reliable, ordered, error-checked delivery of a byte stream between two applications, turning the unreliable, best-effort service of IP into something an application can depend on.
-
-   The six basic functions
-
-   1. Connection establishment and termination
-   - Sets up a connection with the three-way handshake (SYN, SYN-ACK, ACK) before any data flows, and closes it with a four-way exchange (FIN, ACK, FIN, ACK). Both sides agree on initial sequence numbers and options such as MSS and window scaling.
-
-   2. Segmentation and reassembly
-   - Breaks the application's byte stream into segments no larger than the MSS, numbers every byte, and reassembles them in the correct order at the receiver, regardless of the order in which they arrived.
-
-   3. Reliable delivery — acknowledgement and retransmission
-   - Every segment is acknowledged. If an ACK does not arrive before the retransmission timer expires, or three duplicate ACKs are seen, the segment is retransmitted. This is what makes an unreliable network reliable.
-
-   4. Error control
-   - A 16-bit checksum covers the header, the data and a pseudo-header containing the IP addresses. A corrupted segment is discarded and, because it is never acknowledged, it is retransmitted. Duplicates are detected and dropped using sequence numbers.
-
-   5. Flow control
-   - The receiver advertises a window size in every ACK, stating how many more bytes it can accept. The sender never has more than that amount unacknowledged, so a fast sender cannot overwhelm a slow receiver. This is the sliding window mechanism.
-
-   6. Congestion control
-   - TCP infers network congestion from packet loss and adjusts its sending rate: slow start, congestion avoidance, fast retransmit and fast recovery. This protects the network itself, not just the receiver.
-
-   Also commonly listed
-   - Multiplexing with port numbers, so many applications share one IP address; and full-duplex operation, with independent data flow and sequence numbering in each direction.
-
-12. **(c) What is purpose of routers? How congestion control works in the TCP?** *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 compact it 886-887 (ET: N/A)]*
+16. **(c) What is purpose of routers? How congestion control works in the TCP?** *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 compact it 886-887 (ET: N/A)]*
 
 Answer:
 
@@ -10757,7 +10984,34 @@ Answer:
    - The overall behaviour is called AIMD — Additive Increase, Multiplicative Decrease — and it is what keeps the internet from congestion collapse while sharing capacity roughly fairly between flows.
    - Modern variants: Reno, NewReno, CUBIC (the Linux default, which grows by a cubic function of time) and BBR (which models bandwidth and RTT instead of relying on loss).
 
-13. **What is a TCP Three-way handshaking step?** *[Sonali Bank Ltd. Officer IT 2021 compact it 909 (ET: N/A)]*
+17. **The primary function of the Transmission Control Protocol (TCP). TCP performs six basic functions. What are the basic function performing by TCP?** *[BTRC Assistant Director (Technical) 2021 compact it 807-808 (ET: IBA)]*
+
+Answer: The primary function of TCP is to provide reliable, ordered, error-checked delivery of a byte stream between two applications, turning the unreliable, best-effort service of IP into something an application can depend on.
+
+   The six basic functions
+
+   1. Connection establishment and termination
+   - Sets up a connection with the three-way handshake (SYN, SYN-ACK, ACK) before any data flows, and closes it with a four-way exchange (FIN, ACK, FIN, ACK). Both sides agree on initial sequence numbers and options such as MSS and window scaling.
+
+   2. Segmentation and reassembly
+   - Breaks the application's byte stream into segments no larger than the MSS, numbers every byte, and reassembles them in the correct order at the receiver, regardless of the order in which they arrived.
+
+   3. Reliable delivery — acknowledgement and retransmission
+   - Every segment is acknowledged. If an ACK does not arrive before the retransmission timer expires, or three duplicate ACKs are seen, the segment is retransmitted. This is what makes an unreliable network reliable.
+
+   4. Error control
+   - A 16-bit checksum covers the header, the data and a pseudo-header containing the IP addresses. A corrupted segment is discarded and, because it is never acknowledged, it is retransmitted. Duplicates are detected and dropped using sequence numbers.
+
+   5. Flow control
+   - The receiver advertises a window size in every ACK, stating how many more bytes it can accept. The sender never has more than that amount unacknowledged, so a fast sender cannot overwhelm a slow receiver. This is the sliding window mechanism.
+
+   6. Congestion control
+   - TCP infers network congestion from packet loss and adjusts its sending rate: slow start, congestion avoidance, fast retransmit and fast recovery. This protects the network itself, not just the receiver.
+
+   Also commonly listed
+   - Multiplexing with port numbers, so many applications share one IP address; and full-duplex operation, with independent data flow and sequence numbering in each direction.
+
+18. **What is a TCP Three-way handshaking step?** *[Sonali Bank Ltd. Officer IT 2021 compact it 909 (ET: N/A)]*
 
 Answer: The TCP three-way handshake has three steps and is used to open a connection before any data is transferred.
 
@@ -10793,7 +11047,7 @@ Answer: The TCP three-way handshake has three steps and is used to open a connec
 
    *Step 1 SYN, step 2 SYN-ACK, step 3 ACK — then the connection is in the ESTABLISHED state. (Diagram: GeeksforGeeks, "TCP 3-Way Handshake Process".)*
 
-14. **The primary function of the Transmission Control Protocol (TCP) is to turn an unreliable network into a reliable network that is free from lost and duplicate packets. What are the functions performed by TCP to make a network more reliable?** *[Sonali & Janata Bank Officer (IT) 2020 compact it 990 (ET: DU)]* *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
+19. **The primary function of the Transmission Control Protocol (TCP) is to turn an unreliable network into a reliable network that is free from lost and duplicate packets. What are the functions performed by TCP to make a network more reliable?** *[Sonali & Janata Bank Officer (IT) 2020 compact it 990 (ET: DU)]* *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
 
 Answer: TCP makes an unreliable IP network reliable through the following mechanisms.
 
@@ -10826,7 +11080,7 @@ Answer: TCP makes an unreliable IP network reliable through the following mechan
 
    - The combined result: the application sees a reliable, ordered, full-duplex byte stream, even though IP underneath offers no guarantee at all.
 
-15. **a) A live video stream will be transmitted. Which Transport layer protocol will you use and why?** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 compact it 1033 (ET: BUET)]*
+20. **a) A live video stream will be transmitted. Which Transport layer protocol will you use and why?** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 compact it 1033 (ET: BUET)]*
 
 Answer: For a live video stream, use `UDP` (in practice RTP running over UDP).
 
@@ -10850,7 +11104,7 @@ Answer: For a live video stream, use `UDP` (in practice RTP running over UDP).
    - Some live streaming also uses TCP-based protocols (RTMP, or HLS with low-latency extensions) for exactly that firewall-traversal reason, accepting the extra latency.
    - The rule: `interactive and live` -> UDP/RTP; `buffered playback` -> TCP/HTTP.
 
-16. **(c) What is TCP protocol? How does it work?** *[BPSC Assistant Programmer (CSE) 2019 compact it 1125-1127 (ET: N/A)]*
+21. **(c) What is TCP protocol? How does it work?** *[BPSC Assistant Programmer (CSE) 2019 compact it 1125-1127 (ET: N/A)]*
 
 Answer:
 
@@ -10901,7 +11155,7 @@ Answer:
 
    - Applications that use TCP: HTTP, HTTPS, FTP, SMTP, POP3, IMAP, SSH, Telnet and BGP — everything where losing a byte is unacceptable.
 
-17. **Write down difference between TCP and UDP with write down some TCP and UDP protocols.** *[Dutch Bangla Bank Assistant Network/Hardware Engineer 2019 compact it 1160 (ET: BUET)]*
+22. **Write down difference between TCP and UDP with write down some TCP and UDP protocols.** *[Dutch Bangla Bank Assistant Network/Hardware Engineer 2019 compact it 1160 (ET: BUET)]*
 
 **Explain Three-Way Handshaking in TCP Protocol.** *[BRiCM Assistant Maintenance Engineer; Date: 24 Feburary, 2025 Exam Taker: BRiCM; Exam Type: Written [bitbox it book 39]]*
 
@@ -10956,203 +11210,49 @@ Protocols that run over UDP
 | RTP | dynamic | Voice and video streams |
 | QUIC | 443 | The transport under HTTP/3 |
 
-18. **(b) Draw the diagram of TCP/IP protocol suite and mention the name of protocols used in different layers of TCP/IP.** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 71]]*
-
-Answer:
-
-   Diagram of the TCP/IP protocol suite
-   ```
-   +---------------------------------------------------------------+
-   | APPLICATION LAYER                                             |
-   |  HTTP  HTTPS  FTP  TFTP  SMTP  POP3  IMAP  DNS  DHCP          |
-   |  SNMP  Telnet  SSH  NTP                                       |
-   +---------------------------------------------------------------+
-   | TRANSPORT LAYER                                               |
-   |            TCP                 |            UDP               |
-   |  (reliable, connection-       |  (fast, connectionless)       |
-   |   oriented, ordered)          |                               |
-   +---------------------------------------------------------------+
-   | INTERNET LAYER                                                |
-   |      IPv4 / IPv6      ICMP      IGMP      ARP / RARP          |
-   |      routing: OSPF, RIP, BGP, EIGRP                           |
-   +---------------------------------------------------------------+
-   | NETWORK ACCESS LAYER (Data Link + Physical)                   |
-   |  Ethernet  Wi-Fi (802.11)  PPP  Frame Relay  ATM  DSL         |
-   |  cables, fibre, connectors, NIC drivers                       |
-   +---------------------------------------------------------------+
-   ```
-
-Protocols by layer
-
-| Layer | Protocols |
-|---|---|
-| Application | HTTP (80), HTTPS (443), FTP (20/21), SMTP (25), POP3 (110), IMAP (143), DNS (53), DHCP (67/68), SNMP (161), Telnet (23), SSH (22) |
-| Transport | TCP, UDP (and SCTP) |
-| Internet | IPv4, IPv6, ICMP, IGMP, ARP, RARP, plus routing protocols OSPF, RIP, BGP, EIGRP |
-| Network Access | Ethernet, Wi-Fi 802.11, PPP, HDLC, Frame Relay, ATM |
-
-   - ARP sits between the Internet and Network Access layers, because it maps an IP address to a MAC address.
-
-19. **Write the difference between TCP and UDP.** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 241]]*
-
-Answer:
-
-| Feature | TCP (Transmission Control Protocol) | UDP (User Datagram Protocol) |
-|---|---|---|
-| Connection Type | Connection-oriented (Requires 3-way handshake before data transfer) | Connectionless (Sends data packets directly without establishing connection) |
-| Reliability | Highly reliable; guarantees packet delivery via acknowledgments and retransmissions | Unreliable (Best-effort delivery); no delivery confirmation or retransmission |
-| Packet Ordering | Strictly preserves packet order using sequence numbers | Does not guarantee ordering; packets may arrive out of order |
-| Speed & Overhead | Slower speed with higher computational overhead | Extremely fast and lightweight with minimal latency |
-| Header Size | 20 to 60 bytes (Variable header with control flags and options) | Fixed 8 bytes |
-| Flow & Congestion Control | Implements windowing, flow control, and adaptive congestion avoidance | No flow or congestion control mechanisms |
-| Protocols / Applications | HTTP/HTTPS, FTP, SMTP, SSH | DNS, DHCP, VoIP, Video Streaming, Online Gaming |
-
-20. **a) Explain Three-Way Handshaking in TCP Protocol.** *[National Skills Development Authority – NSDA Post: Assistant Programmer; Date: 10 March, 2024 Exam Taker: NSDA; Total:100 GK:60, T:40 [bitbox it book 379]]*
-
-Answer:
-   The TCP Three-Way Handshake is the connection establishment mechanism used by TCP to synchronize sequence numbers and establish a reliable, full-duplex communication channel between client and server before data transmission begins.
-
-   ```
-         TCP THREE-WAY HANDSHAKE
-
-         Client                                        Server
-           |                                              |
-           |  ---- 1. SYN  (seq = x) ------------------>  |
-           |                                              |
-           |  <--- 2. SYN-ACK (seq = y , ack = x + 1) --  |
-           |                                              |
-           |  ---- 3. ACK  (seq = x+1 , ack = y + 1) -->  |
-           |                                              |
-           |        connection ESTABLISHED                |
-
-         1. The client proposes its starting sequence number x.
-         2. The server acknowledges x (ack = x+1) and proposes
-            its own starting number y.
-         3. The client acknowledges y (ack = y+1).
-
-         Both sides now know the other's starting sequence number,
-         which is what makes reliable, ordered delivery possible.
-   ```
-
-   Three Steps:
-   - Step 1 (SYN): The client sends a TCP segment with the SYN (Synchronize) flag set to 1 and an initial sequence number `seq = x` to initiate connection.
-   - Step 2 (SYN-ACK): The server receives the SYN, allocates buffer resources, and replies with SYN = 1 and ACK (Acknowledgment) = 1, setting its own sequence number `seq = y` and acknowledgment number `ack = x + 1`.
-   - Step 3 (ACK): The client confirms receipt by sending an ACK segment with `ack = y + 1` and `seq = x + 1`. The connection enters the ESTABLISHED state on both sides, allowing application data to flow.
-
-   Handshaking in picture form
-   ![The TCP three-way handshake shown as a sequence of three arrows between client and server, labelled SYN, SYN-ACK and ACK](images/tcp-three-way-handshake.png)
-
-   *A half-open connection — SYN received but the final ACK never sent — is exactly what a SYN-flood attack exploits. (Diagram: GeeksforGeeks, "TCP 3-Way Handshake Process".)*
-
-21. **b) Draw the TCP/IP and OSI reference Model diagram.** *[National Skills Development Authority – NSDA Post: Assistant Programmer; Date: 10 March, 2024 Exam Taker: NSDA; Total:100 GK:60, T:40 [bitbox it book 379]]*
-
-Answer: The two models side by side, showing which OSI layers map onto which TCP/IP layer.
-
-   ```
-   +-----------------------------+        +------------------------------+
-   |       OSI  (7 layers)       |        |      TCP/IP  (4 layers)      |
-   +-----------------------------+        +------------------------------+
-   | 7. Application              | \      |                              |
-   |    HTTP, FTP, SMTP, DNS     |  \     |  4. Application Layer        |
-   +-----------------------------+   \    |     HTTP, FTP, SMTP, DNS,    |
-   | 6. Presentation             | -------|     SSH, SNMP, DHCP          |
-   |    TLS/SSL, JPEG, MPEG      |   /    |                              |
-   +-----------------------------+  /     |                              |
-   | 5. Session                  | /      |                              |
-   |    NetBIOS, RPC             |        |                              |
-   +-----------------------------+        +------------------------------+
-   | 4. Transport                | ------>|  3. Transport Layer          |
-   |    TCP, UDP                 |        |     TCP, UDP                 |
-   +-----------------------------+        +------------------------------+
-   | 3. Network                  | ------>|  2. Internet Layer           |
-   |    IP, ICMP, ARP, OSPF      |        |     IP, ICMP, IGMP, ARP      |
-   +-----------------------------+        +------------------------------+
-   | 2. Data Link                | \      |  1. Network Access Layer     |
-   |    Ethernet, PPP, MAC       |  ----->|     Ethernet, Wi-Fi, PPP,    |
-   +-----------------------------+  /     |     cables and connectors    |
-   | 1. Physical                 | /      |                              |
-   |    cables, hubs, signals    |        |                              |
-   +-----------------------------+        +------------------------------+
-   ```
-
-   The mapping in one table
-
-| OSI layers | TCP/IP layer | What it does |
-|---|---|---|
-| 7 Application + 6 Presentation + 5 Session | **Application** | services for the user's program, formatting, encryption, session control |
-| 4 Transport | **Transport** | end-to-end delivery, ports, segmentation, reliability |
-| 3 Network | **Internet** | IP addressing, routing, fragmentation |
-| 2 Data Link + 1 Physical | **Network Access (Link)** | framing, MAC addressing, and putting bits on the medium |
-
-   Key differences
-
-| Point | OSI | TCP/IP |
-|---|---|---|
-| Layers | 7 | 4 |
-| Developed by | ISO, 1984 | DARPA, standardised in RFC 1122 |
-| Approach | model first, then protocols | protocols first, then the model |
-| Layer boundaries | strict | flexible |
-| Use today | teaching, design and fault-finding vocabulary | the model the real internet runs on |
-
-   Points to note
-   - The TCP/IP Application layer alone does the work of three OSI layers, which is why "layer 7" in practice often means "anything above TCP".
-   - Some books draw TCP/IP with 5 layers by splitting Network Access back into Data Link and Physical. Either version is accepted if the mapping is consistent.
-
-22. **Write the full form of the protocols: NAT, DHCP, MAC, TCP-IP, HTTPS** *[National Skills Development Authority – NSDA Post: Assistant Programmer; Date: 10 March, 2024 Exam Taker: NSDA; Total:100 GK:60, T:40 [bitbox it book 379]]*
-
-   Answer:
-
-   | Abbreviation | Full form | What it does |
-   |---|---|---|
-   | **NAT** | **Network Address Translation** | Rewrites private IP addresses into a public one at the router, so many hosts share one public address |
-   | **DHCP** | **Dynamic Host Configuration Protocol** | Hands out IP address, mask, gateway and DNS automatically. UDP ports 67/68 |
-   | **MAC** | **Media Access Control** | The 48-bit hardware address burned into every network card; also the lower sublayer of the Data Link layer |
-   | **TCP/IP** | **Transmission Control Protocol / Internet Protocol** | The four-layer protocol suite the whole internet runs on |
-   | **HTTPS** | **HyperText Transfer Protocol Secure** | HTTP carried inside a TLS-encrypted session. TCP port 443 |
-
-   A little more on each
-   ```
-      NAT    :  192.168.1.10 -+                     one public
-                192.168.1.11 -+--> NAT router -->   address
-                192.168.1.12 -+                     203.112.45.67
-
-                This is what kept IPv4 from running out.
-
-      DHCP   :  the DORA exchange -
-                Discover -> Offer -> Request -> Acknowledge
-
-      MAC    :  00:1A:2B:3C:4D:5E
-                first 24 bits = manufacturer (OUI)
-                last  24 bits = serial number
-
-      TCP/IP :  Application - Transport - Internet - Network Access
-
-      HTTPS  :  HTTP + TLS on port 443 , against plain HTTP on 80
-   ```
-
-   Other abbreviations that appear with these
-
-   | Short | Full form |
-   |---|---|
-   | DNS | Domain Name System |
-   | ARP | Address Resolution Protocol |
-   | ICMP | Internet Control Message Protocol |
-   | SMTP | Simple Mail Transfer Protocol |
-   | FTP | File Transfer Protocol |
-   | SSH | Secure Shell |
-   | VPN | Virtual Private Network |
-   | VLAN | Virtual Local Area Network |
-
-   Points to note
-   - **MAC has two meanings in networking** — the hardware address, and the Media Access Control *sublayer* of layer 2 (the half that decides who may transmit). Both expand to the same words.
-   - **TCP/IP is a suite, not a single protocol.** It is named after its two most important members, TCP and IP, but it also includes UDP, ICMP, ARP and the whole application layer.
-
 ## Routing Protocols & Route Configuration (22)
-
 
 ### Routing Protocols & Route Configuration (21)
 
-1. **A BGP router receives multiple routes to the same destination network from different neighboring autonomous systems. The available routes are given in the following table, containing Path, LOCAL_PREF, AS_PATH, ORIGIN, and MED values. Using the standard BGP best-path selection rules, analyze the attributes in the given order and determine which path will be selected as the best route, showing the comparison and justification for each step.** [BSCCPL AME 21-08-2026 (BUET)]
+#### Previous Year Questions (21)
+
+1. **OSPF & Dijkstra Algorithm: What is Link-State Advertisement (LSA) used for in OSPF? How does Dijkstra's shortest path algorithm work in OSPF routing?** *[Combined Bank Assistant Network Engineer 16-10-2026]*
+
+    Answer: Open Shortest Path First (OSPF) is an Interior Gateway Protocol (IGP) based on the link-state routing algorithm.
+
+    - What Link-State Advertisement (LSA) is Used For:
+      - LSAs are data packets generated by OSPF routers to advertise the state and cost of their local interfaces, neighboring links, and reachable network prefixes.
+      - LSAs are reliably flooded throughout an OSPF area.
+      - All routers in the same area collect these LSAs to construct an identical Link-State Database (LSDB), which acts as a complete topological map of the network.
+      - Types of LSAs include Type 1 (Router LSA), Type 2 (Network LSA), Type 3 (Summary LSA), and Type 5 (AS-External LSA).
+
+    - How Dijkstra's Algorithm Works in OSPF:
+      - Step 1 (Graph Representation): The router treats the LSDB as a directed weighted graph where routers are nodes and links are edges with assigned costs (Cost = Reference Bandwidth / Interface Bandwidth).
+      - Step 2 (Root Placement): The executing router places itself as the root node of the Shortest Path First (SPF) tree.
+      - Step 3 (Iterative Path Computation):
+        - Maintains two sets: visited nodes with permanent shortest distances, and unvisited candidate neighbor nodes.
+        - Examines unvisited neighbors of the current node, computes cumulative path cost from the root, and updates tentative costs.
+        - Selects the unvisited node with the smallest cumulative cost and marks it as permanent.
+        - Repeats until all network destinations are included in the tree.
+      - Step 4 (Routing Table Insertion): The resulting SPF tree determines the loop-free shortest path and next-hop IP interface for each destination subnet, installing them into the IP routing table.
+
+2. **Border Gateway Protocol (BGP): List 5 steps/attributes used by BGP for best path selection, ordered from highest to lowest priority.** *[Combined Bank Assistant Network Engineer 16-10-2026]*
+
+    Answer: When a BGP router receives multiple routes to the same destination prefix, it evaluates path attributes sequentially and selects the best path using the following criteria (ordered highest to lowest priority):
+
+    - 1. Highest Weight (Cisco proprietary):
+      Evaluated first. A locally configured attribute on the router; highest weight wins (default 0, 32768 for locally originated routes). It is local to the router and not advertised to peers.
+    - 2. Highest LOCAL_PREF (Local Preference):
+      Standard BGP attribute advertised across internal BGP (iBGP) peers within the same Autonomous System (AS). Highest LOCAL_PREF wins (default 100).
+    - 3. Locally Originated Routes:
+      Prefers the path that was originated locally on the router via `network` or `aggregate` command over routes learned from other BGP peers.
+    - 4. Shortest AS_PATH:
+      Prefers the path traversing the fewest Autonomous System numbers in the AS_PATH attribute (shortest AS path length).
+    - 5. Lowest Origin Code:
+      Prefers the route with the lowest origin type: IGP (Internal) is preferred over EGP (Exterior), which is preferred over INCOMPLETE (redistributed routes).
+    - Subsequent tie-breakers (if still tied): Lowest MED (Multi-Exit Discriminator) -> eBGP over iBGP -> Lowest IGP metric to BGP next hop -> Lowest BGP Router ID.
+
+3. **A BGP router receives multiple routes to the same destination network from different neighboring autonomous systems. The available routes are given in the following table, containing Path, LOCAL_PREF, AS_PATH, ORIGIN, and MED values. Using the standard BGP best-path selection rules, analyze the attributes in the given order and determine which path will be selected as the best route, showing the comparison and justification for each step.** [BSCCPL AME 21-08-2026 (BUET)]
 
 | Path | LOCAL_PREF | AS_PATH | ORIGIN | MED |
 |---|---|---|---|---|
@@ -11232,7 +11332,99 @@ Justification summary
    - By default BGP compares MED only between paths received from the `same` neighbouring AS. Here the three surviving paths come from AS 65001, AS 65030 and AS 65050 — three different neighbours — so on a real router the MED comparison would be skipped unless `bgp always-compare-med` is configured, and the decision would fall through to step 8 (lowest IGP metric to the next hop) or step 9 (lowest router ID).
    - The question asks for the standard rules applied in the given order, so `Path 3` is the intended answer.
 
-2. **Static route Configuration: Configure R0 to reach PC1 you can assume any Vendor, Cisco, Huawei, juniper** *[Islami Bank PLC Senior Officer (Network/System) 14.03.2025 compact it 1331 (ET: BUET)]*
+4. **A core router receives a packet with destination IP address 192.168.20.45. The router's forwarding table contains the following overlapping routes: 192.168.0.0/16, 192.168.16.0/20, 192.168.20.0/22, 192.168.20.32/27. Identify the exact routing interface the router will use to forward this packet.** *[RAKUB Assistant Network Engineer 05-06-2026]*
+
+    Answer: Under standard IP forwarding, routers resolve overlapping routes using the Longest Prefix Match (LPM) rule, selecting the matching route with the most specific (longest) subnet mask.
+
+    - Address Analysis of Destination IP (192.168.20.45):
+      - Route 1: `192.168.0.0/16`
+        Matches address range: 192.168.0.0 to 192.168.255.255. Match length = 16 bits.
+      - Route 2: `192.168.16.0/20`
+        Block size = 2^(32-20) = 4096 (16 in 3rd octet).
+        Matches address range: 192.168.16.0 to 192.168.31.255. Match length = 20 bits.
+      - Route 3: `192.168.20.0/22`
+        Block size = 2^(32-22) = 1024 (4 in 3rd octet).
+        Matches address range: 192.168.20.0 to 192.168.23.255. Match length = 22 bits.
+      - Route 4: `192.168.20.32/27`
+        4th octet block size = 2^(32-27) = 32.
+        Subnet range: 192.168.20.32 to 192.168.20.63.
+        Since 45 falls between 32 and 63, this route matches! Match length = 27 bits.
+
+    - Decision:
+      All four routes encompass destination IP 192.168.20.45. Applying the Longest Prefix Match rule:
+      27 bits > 22 bits > 20 bits > 16 bits.
+
+    - Conclusion:
+      The router will forward the packet using the interface associated with the route `192.168.20.32/27`.
+
+5. **BGP is __________ protocol.** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1451 (ET: N/A)]*
+
+Answer: BGP is a `path vector` routing protocol, and it is the `exterior gateway protocol (EGP)` of the internet.
+
+   Key facts
+   - Full form: Border Gateway Protocol. Current version is BGP-4 (RFC 4271).
+   - Type: path vector — it advertises the complete AS_PATH, the list of autonomous systems a route has traversed, rather than a simple distance.
+   - Use: routing `between` autonomous systems. It is what ties the whole internet together.
+   - Transport: runs over `TCP port 179`, which gives it reliable delivery, so it needs no flooding mechanism of its own.
+   - Administrative distance: 20 for eBGP, 200 for iBGP.
+   - Metric: none in the usual sense. BGP chooses paths by `policy`, using attributes such as WEIGHT, LOCAL_PREF, AS_PATH length, ORIGIN and MED.
+
+   Two forms
+   - eBGP — between routers in different autonomous systems.
+   - iBGP — between routers inside the same autonomous system, to carry external routes across it.
+
+   Why the AS_PATH matters
+   - Besides choosing the shortest path in AS terms, the AS_PATH prevents loops: a router rejects any advertisement that already contains its own AS number.
+
+   - BGP is described as slow to converge and complex, but that is the price of carrying more than a million internet routes and of allowing each operator to express its own commercial routing policy.
+
+6. **Which of the following is a pair of routing protocol?** *[BCC Assistant Network Engineer 18.10.2025 compact it 1441 (ET: BCC)]*
+   * **(A) TCP and IP**
+   * **(B) HTTP and FTP**
+   * **(C) RIP and OSPF**
+   * **(D) ARP and RARP**
+
+   Answer: The correct option is `(C) RIP and OSPF`.
+
+   - RIP (Routing Information Protocol) — a distance-vector interior gateway protocol using hop count as its metric, with a maximum of 15 hops. Based on the Bellman-Ford algorithm.
+   - OSPF (Open Shortest Path First) — a link-state interior gateway protocol using cost (based on bandwidth) as its metric. Based on Dijkstra's algorithm.
+   - Both build and maintain the IP routing table, which is precisely what makes them routing protocols.
+
+Why the others are wrong
+
+| Option | What they actually are |
+|---|---|
+| (A) TCP and IP | TCP is a transport protocol, IP is a routed (not routing) protocol |
+| (B) HTTP and FTP | Application-layer protocols for web and file transfer |
+| (C) `RIP and OSPF` | `Both are routing protocols — correct` |
+| (D) ARP and RARP | Address resolution protocols, mapping between IP and MAC |
+
+   - Other routing protocols worth knowing: EIGRP (Cisco advanced distance vector), IS-IS (link state) and BGP (path vector, used between autonomous systems).
+   - Important distinction: a routed protocol (IP) carries user data; a routing protocol (RIP, OSPF, BGP) carries the information routers use to build their tables.
+
+7. **What is OSPF? Briefly Explain.** *[DESCO Sub-Assistant Engineer 20.06.2025 compact it 1358 (ET: BUET)]*
+
+Answer: OSPF (Open Shortest Path First) is a link-state, classless interior gateway protocol used to find the best path inside one autonomous system. It is an open standard (RFC 2328), so it works between vendors.
+
+   How it works
+   - Step 1 — Neighbour discovery. Each router sends Hello packets to multicast 224.0.0.5 every 10 seconds on a broadcast link, and forms adjacencies with routers that agree on area, timers and authentication.
+   - Step 2 — Link-state advertisement. Each router describes its own links and their costs in an LSA and floods it to every router in the area.
+   - Step 3 — Link-state database. Every router in an area ends up with an identical LSDB, which is a complete map of the area's topology.
+   - Step 4 — SPF calculation. Each router runs `Dijkstra's shortest path first algorithm` on that map, placing itself at the root, and computes the lowest-cost path to every network.
+   - Step 5 — Routing table. The best paths are installed. Only incremental updates are flooded afterwards, plus a full refresh every 30 minutes.
+
+   Key characteristics
+   - Metric: `cost` = reference bandwidth ÷ interface bandwidth (lower is better). Runs directly over IP (protocol 89, no TCP/UDP). Administrative distance 110.
+   - Classless (carries subnet mask, supports VLSM/CIDR); converges fast since changes are flooded immediately; supports equal-cost multipath and MD5 authentication.
+
+   Areas: large networks are divided into areas to limit LSA flooding/SPF cost. Area 0 is the backbone; every other area connects to it via an ABR; an ASBR connects OSPF to an external domain.
+   - Three tables per router: neighbour, topology (LSDB), routing. DR/BDR are elected on broadcast networks to avoid full mesh adjacency (DR at multicast 224.0.0.6).
+
+   Advantages and drawbacks
+   - Advantages: fast convergence, no hop-count limit, efficient use of bandwidth, hierarchical and scalable, vendor neutral.
+   - Drawbacks: more CPU and memory than RIP, more complex to design and configure, and requires careful area planning.
+
+8. **Static route Configuration: Configure R0 to reach PC1 you can assume any Vendor, Cisco, Huawei, juniper** *[Islami Bank PLC Senior Officer (Network/System) 14.03.2025 compact it 1331 (ET: BUET)]*
 
 Answer: A static route is configured manually and tells the router exactly which next hop to use for a given destination network.
 
@@ -11297,74 +11489,7 @@ Answer: A static route is configured manually and tells the router exactly which
    ```
    - Points to remember: a static route needs a matching return route on the far side; the administrative distance of a static route is 1, so it beats any dynamic protocol; and on a broadcast link a next-hop IP address is preferred to an exit interface, because an exit interface alone forces proxy ARP.
 
-3. **What is OSPF? Briefly Explain.** *[DESCO Sub-Assistant Engineer 20.06.2025 compact it 1358 (ET: BUET)]*
-
-Answer: OSPF (Open Shortest Path First) is a link-state, classless interior gateway protocol used to find the best path inside one autonomous system. It is an open standard (RFC 2328), so it works between vendors.
-
-   How it works
-   - Step 1 — Neighbour discovery. Each router sends Hello packets to multicast 224.0.0.5 every 10 seconds on a broadcast link, and forms adjacencies with routers that agree on area, timers and authentication.
-   - Step 2 — Link-state advertisement. Each router describes its own links and their costs in an LSA and floods it to every router in the area.
-   - Step 3 — Link-state database. Every router in an area ends up with an identical LSDB, which is a complete map of the area's topology.
-   - Step 4 — SPF calculation. Each router runs `Dijkstra's shortest path first algorithm` on that map, placing itself at the root, and computes the lowest-cost path to every network.
-   - Step 5 — Routing table. The best paths are installed. Only incremental updates are flooded afterwards, plus a full refresh every 30 minutes.
-
-   Key characteristics
-   - Metric: `cost` = reference bandwidth ÷ interface bandwidth (lower is better). Runs directly over IP (protocol 89, no TCP/UDP). Administrative distance 110.
-   - Classless (carries subnet mask, supports VLSM/CIDR); converges fast since changes are flooded immediately; supports equal-cost multipath and MD5 authentication.
-
-   Areas: large networks are divided into areas to limit LSA flooding/SPF cost. Area 0 is the backbone; every other area connects to it via an ABR; an ASBR connects OSPF to an external domain.
-   - Three tables per router: neighbour, topology (LSDB), routing. DR/BDR are elected on broadcast networks to avoid full mesh adjacency (DR at multicast 224.0.0.6).
-
-   Advantages and drawbacks
-   - Advantages: fast convergence, no hop-count limit, efficient use of bandwidth, hierarchical and scalable, vendor neutral.
-   - Drawbacks: more CPU and memory than RIP, more complex to design and configure, and requires careful area planning.
-
-4. **Which of the following is a pair of routing protocol?** *[BCC Assistant Network Engineer 18.10.2025 compact it 1441 (ET: BCC)]*
-   * **(A) TCP and IP**
-   * **(B) HTTP and FTP**
-   * **(C) RIP and OSPF**
-   * **(D) ARP and RARP**
-
-   Answer: The correct option is `(C) RIP and OSPF`.
-
-   - RIP (Routing Information Protocol) — a distance-vector interior gateway protocol using hop count as its metric, with a maximum of 15 hops. Based on the Bellman-Ford algorithm.
-   - OSPF (Open Shortest Path First) — a link-state interior gateway protocol using cost (based on bandwidth) as its metric. Based on Dijkstra's algorithm.
-   - Both build and maintain the IP routing table, which is precisely what makes them routing protocols.
-
-Why the others are wrong
-
-| Option | What they actually are |
-|---|---|
-| (A) TCP and IP | TCP is a transport protocol, IP is a routed (not routing) protocol |
-| (B) HTTP and FTP | Application-layer protocols for web and file transfer |
-| (C) `RIP and OSPF` | `Both are routing protocols — correct` |
-| (D) ARP and RARP | Address resolution protocols, mapping between IP and MAC |
-
-   - Other routing protocols worth knowing: EIGRP (Cisco advanced distance vector), IS-IS (link state) and BGP (path vector, used between autonomous systems).
-   - Important distinction: a routed protocol (IP) carries user data; a routing protocol (RIP, OSPF, BGP) carries the information routers use to build their tables.
-
-5. **BGP is __________ protocol.** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1451 (ET: N/A)]*
-
-Answer: BGP is a `path vector` routing protocol, and it is the `exterior gateway protocol (EGP)` of the internet.
-
-   Key facts
-   - Full form: Border Gateway Protocol. Current version is BGP-4 (RFC 4271).
-   - Type: path vector — it advertises the complete AS_PATH, the list of autonomous systems a route has traversed, rather than a simple distance.
-   - Use: routing `between` autonomous systems. It is what ties the whole internet together.
-   - Transport: runs over `TCP port 179`, which gives it reliable delivery, so it needs no flooding mechanism of its own.
-   - Administrative distance: 20 for eBGP, 200 for iBGP.
-   - Metric: none in the usual sense. BGP chooses paths by `policy`, using attributes such as WEIGHT, LOCAL_PREF, AS_PATH length, ORIGIN and MED.
-
-   Two forms
-   - eBGP — between routers in different autonomous systems.
-   - iBGP — between routers inside the same autonomous system, to carry external routes across it.
-
-   Why the AS_PATH matters
-   - Besides choosing the shortest path in AS terms, the AS_PATH prevents loops: a router rejects any advertisement that already contains its own AS number.
-
-   - BGP is described as slow to converge and complex, but that is the price of carrying more than a million internet routes and of allowing each operator to express its own commercial routing policy.
-
-6. **BGP stands for __________?** *[BARI Assistant Maintenance Engineer 10.05.2024 compact it 1461 (ET: N/A)]*
+9. **BGP stands for __________?** *[BARI Assistant Maintenance Engineer 10.05.2024 compact it 1461 (ET: N/A)]*
 
    Answer: **BGP** stands for **Border Gateway Protocol**.
 
@@ -11416,7 +11541,7 @@ Answer: BGP is a `path vector` routing protocol, and it is the `exterior gateway
    - BGP runs over **TCP port 179**, which is unusual for a routing protocol — most use their own IP protocol number or UDP. TCP gives it reliable, ordered delivery of very large routing tables.
    - A BGP misconfiguration can take large parts of the internet offline. The 2008 **YouTube/Pakistan Telecom** incident and several later outages were BGP route leaks.
 
-7. **Which routing protocol use Dijkstra Algorithm?** *[BARI Assistant Maintenance Engineer 10.05.2024 compact it 1461 (ET: N/A)]*
+10. **Which routing protocol use Dijkstra Algorithm?** *[BARI Assistant Maintenance Engineer 10.05.2024 compact it 1461 (ET: N/A)]*
 
 Answer: `OSPF` (Open Shortest Path First) uses Dijkstra's algorithm, and so does `IS-IS`. Both are link-state protocols.
 
@@ -11439,7 +11564,7 @@ Algorithms used by the other protocols
 
    - Note the pattern: link-state protocols need the whole topology, which is exactly what Dijkstra requires. Distance-vector protocols know only what their neighbours tell them, which is why they use Bellman-Ford instead.
 
-8. **What is Routing? Explain different types of Routing? Why using benefit of an Adhoce routing? Which routing algorithm is used in shortest path algorithm?** *[Sonali & Janata Bank Officer (IT) 14.10.2023 compact it 525 (ET: MIST)]*
+11. **What is Routing? Explain different types of Routing? Why using benefit of an Adhoce routing? Which routing algorithm is used in shortest path algorithm?** *[Sonali & Janata Bank Officer (IT) 14.10.2023 compact it 525 (ET: MIST)]*
 
 Answer:
 
@@ -11475,7 +11600,7 @@ Answer:
 
    *Routing is deciding **which way to go**; forwarding is the act of moving one packet out of the chosen interface. Static routing is set by hand, dynamic routing is learnt from neighbours by a protocol such as RIP, OSPF or BGP. (Diagram: GeeksforGeeks, "What is Routing?".)*
 
-9. **(b) Distinguish between routing and forwarding. What are the advantages of net specific routing over host specific routing?** *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 compact it 490 (ET: N/A)]*
+12. **(b) Distinguish between routing and forwarding. What are the advantages of net specific routing over host specific routing?** *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 compact it 490 (ET: N/A)]*
 
 Answer:
 
@@ -11507,7 +11632,7 @@ Answer:
 
    - Host-specific routing is still used, sparingly, for special cases: a /32 route for a critical server, policy routing for one host, or troubleshooting. It is checked first, because the longest prefix always wins.
 
-10. **Consider the following routing table at an IP router:** *[BAPEX Assistant General Manager (ICT) 20.01.2023 compact it 461 (ET: BUET)]*
+13. **Consider the following routing table at an IP router:** *[BAPEX Assistant General Manager (ICT) 20.01.2023 compact it 461 (ET: BUET)]*
 
 | Network | Subnet mask | Outgoing Interface |
 |---|---|---|
@@ -11558,7 +11683,7 @@ Step 2 — match each address
 
    - Rule to remember for a /23: the block always starts on an even third octet and covers that octet and the next one.
 
-11. **Define distance Vector and Link state routing protocols.** *[BPSC (Ministry of Home Affairs) Assistant Engineer 17.05.2022 compact it 635 (ET: N/A)]*
+14. **Define distance Vector and Link state routing protocols.** *[BPSC (Ministry of Home Affairs) Assistant Engineer 17.05.2022 compact it 635 (ET: N/A)]*
 
 Answer:
 
@@ -11592,7 +11717,7 @@ Answer:
 | Resources | Low CPU and memory | High CPU and memory |
 | Scale | Small networks | Large networks |
 
-12. **What are static and dynamic routing? Given their relative advantages.** *[BPSC (Ministry of Home Affairs) Assistant Engineer 17.05.2022 compact it 635 (ET: N/A)]*
+15. **What are static and dynamic routing? Given their relative advantages.** *[BPSC (Ministry of Home Affairs) Assistant Engineer 17.05.2022 compact it 635 (ET: N/A)]*
 
 Answer:
 
@@ -11631,7 +11756,7 @@ Answer:
    - Dynamic — medium and large networks, any network with redundant paths, and anywhere fast automatic recovery is needed.
    - Most real networks use both: dynamic routing internally, and a static default route pointing at the ISP.
 
-13. **What is Routing? Write down the difference between static routing and dynamic routing.** *[RAKUB Network System Engineer (PO) 10.10.2021 compact it 837-838 (ET: N/A)]*
+16. **What is Routing? Write down the difference between static routing and dynamic routing.** *[RAKUB Network System Engineer (PO) 10.10.2021 compact it 837-838 (ET: N/A)]*
 
 Answer:
 
@@ -11663,7 +11788,7 @@ Static routing vs dynamic routing
 
    *Static routing costs no bandwidth and no CPU but must be edited by hand after every change; dynamic routing adapts automatically but spends bandwidth on update messages. (Diagram: GeeksforGeeks, "What is Routing?".)*
 
-14. **Name of the Algorithm RIP, OSPF and EIGRP routing protocol.** *[RAKUB Network System Engineer (PO) 10.10.2021 compact it 838 (ET: N/A)]*
+17. **Name of the Algorithm RIP, OSPF and EIGRP routing protocol.** *[RAKUB Network System Engineer (PO) 10.10.2021 compact it 838 (ET: N/A)]*
 
 Answer: The algorithm used by each protocol.
 
@@ -11680,7 +11805,7 @@ Answer: The algorithm used by each protocol.
 
    - Also worth knowing: IS-IS uses Dijkstra like OSPF, and BGP uses no shortest-path algorithm at all — it selects by policy attributes.
 
-15. **What is Autonomous system? What is the difference between Link state routing protocol and Distance vector routing protocol?** *[RAKUB Network System Engineer (PO) 10.10.2021 compact it 838-839 (ET: N/A)]*
+18. **What is Autonomous system? What is the difference between Link state routing protocol and Distance vector routing protocol?** *[RAKUB Network System Engineer (PO) 10.10.2021 compact it 838-839 (ET: N/A)]*
 
 Answer:
 
@@ -11711,7 +11836,7 @@ Link state vs distance vector
 
    - EIGRP sits between the two: it is a distance-vector protocol at heart, but its DUAL algorithm and topology table give it link-state-like convergence speed.
 
-16. **Cost calculation of EIGRP formula.** *[RAKUB Network System Engineer (PO) 10.10.2021 compact it 839 (ET: N/A)]*
+19. **Cost calculation of EIGRP formula.** *[RAKUB Network System Engineer (PO) 10.10.2021 compact it 839 (ET: N/A)]*
 
 Answer: EIGRP uses a composite metric built from up to five components, weighted by the K values.
 
@@ -11754,7 +11879,7 @@ Answer: EIGRP uses a composite metric built from up to five components, weighted
    - The K values must match on both routers or the neighbour adjacency will not form.
    - Administrative distance: 90 for internal EIGRP, 170 for external.
 
-17. **Given a totology of distance vector routing. Find the table of each node for the 1^{\text{st}} route.** *[JGTDSL Assistant Engineer (CSE) 08.10.2021 compact it 859-860 (ET: N/A)]*
+20. **Given a totology of distance vector routing. Find the table of each node for the 1^{\text{st}} route.** *[JGTDSL Assistant Engineer (CSE) 08.10.2021 compact it 859-860 (ET: N/A)]*
 
 Answer: The topology figure was not printed with the question, so the distance-vector procedure is given with a worked example that can be adapted to any topology.
 
@@ -11815,7 +11940,7 @@ Initial tables (round 0 — direct links only)
 
    Key points: each node knows only distances/next hops, never the full topology ("routing by rumour"); convergence is slow and count-to-infinity can occur on link failure (countered by split horizon, poison reverse, hold-down timers); RIP uses hop count, max 15 (16 = unreachable). <!-- verify -->
 
-18. **What is difference between link state routing and distance vector routing?** *[Sonali Bank Ltd. Officer IT 2021 compact it 909 (ET: N/A)]*
+21. **What is difference between link state routing and distance vector routing?** *[Sonali Bank Ltd. Officer IT 2021 compact it 909 (ET: N/A)]*
 
 Answer:
 
@@ -11848,69 +11973,9 @@ Answer:
 
    *Distance-vector routers know only what their neighbours tell them (RIP, hop count); link-state routers build a full map of the area and run Dijkstra on it (OSPF, cost). (Diagram: GeeksforGeeks, "What is Routing?".)*
 
-
-19. **OSPF & Dijkstra Algorithm: What is Link-State Advertisement (LSA) used for in OSPF? How does Dijkstra's shortest path algorithm work in OSPF routing?** *[Combined Bank Assistant Network Engineer 16-10-2026]*
-
-    Answer: Open Shortest Path First (OSPF) is an Interior Gateway Protocol (IGP) based on the link-state routing algorithm.
-
-    - What Link-State Advertisement (LSA) is Used For:
-      - LSAs are data packets generated by OSPF routers to advertise the state and cost of their local interfaces, neighboring links, and reachable network prefixes.
-      - LSAs are reliably flooded throughout an OSPF area.
-      - All routers in the same area collect these LSAs to construct an identical Link-State Database (LSDB), which acts as a complete topological map of the network.
-      - Types of LSAs include Type 1 (Router LSA), Type 2 (Network LSA), Type 3 (Summary LSA), and Type 5 (AS-External LSA).
-
-    - How Dijkstra's Algorithm Works in OSPF:
-      - Step 1 (Graph Representation): The router treats the LSDB as a directed weighted graph where routers are nodes and links are edges with assigned costs (Cost = Reference Bandwidth / Interface Bandwidth).
-      - Step 2 (Root Placement): The executing router places itself as the root node of the Shortest Path First (SPF) tree.
-      - Step 3 (Iterative Path Computation):
-        - Maintains two sets: visited nodes with permanent shortest distances, and unvisited candidate neighbor nodes.
-        - Examines unvisited neighbors of the current node, computes cumulative path cost from the root, and updates tentative costs.
-        - Selects the unvisited node with the smallest cumulative cost and marks it as permanent.
-        - Repeats until all network destinations are included in the tree.
-      - Step 4 (Routing Table Insertion): The resulting SPF tree determines the loop-free shortest path and next-hop IP interface for each destination subnet, installing them into the IP routing table.
-
-20. **Border Gateway Protocol (BGP): List 5 steps/attributes used by BGP for best path selection, ordered from highest to lowest priority.** *[Combined Bank Assistant Network Engineer 16-10-2026]*
-
-    Answer: When a BGP router receives multiple routes to the same destination prefix, it evaluates path attributes sequentially and selects the best path using the following criteria (ordered highest to lowest priority):
-
-    - 1. Highest Weight (Cisco proprietary):
-      Evaluated first. A locally configured attribute on the router; highest weight wins (default 0, 32768 for locally originated routes). It is local to the router and not advertised to peers.
-    - 2. Highest LOCAL_PREF (Local Preference):
-      Standard BGP attribute advertised across internal BGP (iBGP) peers within the same Autonomous System (AS). Highest LOCAL_PREF wins (default 100).
-    - 3. Locally Originated Routes:
-      Prefers the path that was originated locally on the router via `network` or `aggregate` command over routes learned from other BGP peers.
-    - 4. Shortest AS_PATH:
-      Prefers the path traversing the fewest Autonomous System numbers in the AS_PATH attribute (shortest AS path length).
-    - 5. Lowest Origin Code:
-      Prefers the route with the lowest origin type: IGP (Internal) is preferred over EGP (Exterior), which is preferred over INCOMPLETE (redistributed routes).
-    - Subsequent tie-breakers (if still tied): Lowest MED (Multi-Exit Discriminator) -> eBGP over iBGP -> Lowest IGP metric to BGP next hop -> Lowest BGP Router ID.
-
-21. **A core router receives a packet with destination IP address 192.168.20.45. The router's forwarding table contains the following overlapping routes: 192.168.0.0/16, 192.168.16.0/20, 192.168.20.0/22, 192.168.20.32/27. Identify the exact routing interface the router will use to forward this packet.** *[RAKUB Assistant Network Engineer 05-06-2026]*
-
-    Answer: Under standard IP forwarding, routers resolve overlapping routes using the Longest Prefix Match (LPM) rule, selecting the matching route with the most specific (longest) subnet mask.
-
-    - Address Analysis of Destination IP (192.168.20.45):
-      - Route 1: `192.168.0.0/16`
-        Matches address range: 192.168.0.0 to 192.168.255.255. Match length = 16 bits.
-      - Route 2: `192.168.16.0/20`
-        Block size = 2^(32-20) = 4096 (16 in 3rd octet).
-        Matches address range: 192.168.16.0 to 192.168.31.255. Match length = 20 bits.
-      - Route 3: `192.168.20.0/22`
-        Block size = 2^(32-22) = 1024 (4 in 3rd octet).
-        Matches address range: 192.168.20.0 to 192.168.23.255. Match length = 22 bits.
-      - Route 4: `192.168.20.32/27`
-        4th octet block size = 2^(32-27) = 32.
-        Subnet range: 192.168.20.32 to 192.168.20.63.
-        Since 45 falls between 32 and 63, this route matches! Match length = 27 bits.
-
-    - Decision:
-      All four routes encompass destination IP 192.168.20.45. Applying the Longest Prefix Match rule:
-      27 bits > 22 bits > 20 bits > 16 bits.
-
-    - Conclusion:
-      The router will forward the packet using the interface associated with the route `192.168.20.32/27`.
-
 ### Off-topic Math Problem (1)
+
+#### Previous Year Questions (1)
 
 1. **The trip from Dhata to Rajshahi takes 4\frac{1}{2} hours when travelling at a constant speed of 70 miles per hour. How long, in hours, does the trip take when travelling at a constant speed of 60 miles per hour.** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 357]]*
 
@@ -11947,10 +12012,59 @@ Answer: (This is an arithmetic question that appears inside the networks paper.)
 
 ## Physical Layer & Transmission Media (Cables & Wiring) (21)
 
-
 ### Physical Layer & Transmission Media (15)
 
-1. **Straight through connection vs Crossover connection.** *[National Legal Aid Services Organization Assistant Maintenance Engineer 18.10.2025 compact it 1448 (ET: N/A)]*
+#### Previous Year Questions (15)
+
+1. **IEEE __________ Standard used Ethernet LAN?** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1451 (ET: N/A)]*
+
+Answer: Ethernet LAN uses the `IEEE 802.3` standard.
+
+   - IEEE 802.3 defines both the physical layer and the MAC sub-layer of wired Ethernet, including frame format, addressing and the CSMA/CD access method used on shared media.
+
+The IEEE 802 family
+
+| Standard | Technology |
+|---|---|
+| 802.1 | Bridging, VLANs (802.1Q), Spanning Tree |
+| 802.2 | LLC (Logical Link Control) |
+| `802.3` | `Ethernet` (CSMA/CD) |
+| 802.4 | Token Bus (obsolete) |
+| 802.5 | Token Ring (obsolete) |
+| 802.11 | Wireless LAN (Wi-Fi) |
+| 802.15.1 | Bluetooth |
+| 802.15.4 | Zigbee, low-rate WPAN |
+| 802.16 | WiMAX |
+| 802.3af / 802.3at | Power over Ethernet |
+
+   Common 802.3 variants
+   - 10BASE-T (10 Mbps), 100BASE-TX (Fast Ethernet), 1000BASE-T (Gigabit), 10GBASE-T (10 Gigabit), and the fibre versions 1000BASE-SX and 1000BASE-LX.
+   - The naming reads as: speed, BASE for baseband signalling, and then the medium or reach — T for twisted pair, F or S/L for fibre.
+
+2. **What is the connector name copper cable in LAN?** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1452 (ET: N/A)]*
+
+Answer: The connector used with copper cable in a LAN is the `RJ45` connector.
+
+   - Full form: Registered Jack 45. It is an 8-position, 8-contact (8P8C) modular plug used to terminate UTP and STP twisted-pair cable.
+   - It carries four pairs — eight wires — wired to either the T568A or the T568B colour standard.
+   - It is used with Cat5e, Cat6, Cat6a and Cat7 cables for 10BASE-T through 10GBASE-T Ethernet.
+   - Tools: a crimping tool to attach it, and a cable tester to verify continuity and pair order.
+
+Other connectors worth knowing
+
+| Connector | Used with |
+|---|---|
+| `RJ45` | UTP/STP Ethernet — 8 pins |
+| RJ11 | Telephone line and DSL — 4 or 6 pins, physically smaller |
+| BNC | Thin coaxial cable, 10BASE2 |
+| AUI / Vampire tap | Thick coaxial cable, 10BASE5 |
+| F-type | Cable TV and cable modem coaxial |
+| SC, LC, ST, MTRJ | Optical fibre |
+| GBIC / SFP / SFP+ | Transceiver modules in switches |
+
+   - Note that RJ45 and RJ11 look similar but are not interchangeable — RJ11 is narrower and will damage an RJ45 port's contacts if forced in.
+
+3. **Straight through connection vs Crossover connection.** *[National Legal Aid Services Organization Assistant Maintenance Engineer 18.10.2025 compact it 1448 (ET: N/A)]*
 
 Answer: The difference is in how the two ends of the cable are wired.
 
@@ -11986,7 +12100,7 @@ Answer: The difference is in how the two ends of the cable are wired.
 
    - Modern relevance: almost every device made since about 2005 supports `Auto-MDI/MDIX`, which detects the wiring and adjusts automatically. In practice a straight-through cable now works everywhere, and crossover cables survive mainly on legacy equipment and in exam questions.
 
-2. **Which transmission medium is used in LAN? Write their maximum length and capacity (bps).** *[DPDC Assistant Engineer (CSE) 17.10.2025 compact it 1452 (ET: N/A)]*
+4. **Which transmission medium is used in LAN? Write their maximum length and capacity (bps).** *[DPDC Assistant Engineer (CSE) 17.10.2025 compact it 1452 (ET: N/A)]*
 
 Answer: The transmission media used in a LAN, with their limits.
 
@@ -12009,54 +12123,6 @@ Answer: The transmission media used in a LAN, with their limits.
    Why 100 m is the limit for UTP
    - The standard allows 90 m of solid horizontal cable plus 5 m of stranded patch cable at each end. Beyond that, attenuation weakens the signal and propagation delay breaks the collision-detection timing of the original Ethernet design.
    - A repeater, switch or media converter is used to go further.
-
-3. **IEEE __________ Standard used Ethernet LAN?** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1451 (ET: N/A)]*
-
-Answer: Ethernet LAN uses the `IEEE 802.3` standard.
-
-   - IEEE 802.3 defines both the physical layer and the MAC sub-layer of wired Ethernet, including frame format, addressing and the CSMA/CD access method used on shared media.
-
-The IEEE 802 family
-
-| Standard | Technology |
-|---|---|
-| 802.1 | Bridging, VLANs (802.1Q), Spanning Tree |
-| 802.2 | LLC (Logical Link Control) |
-| `802.3` | `Ethernet` (CSMA/CD) |
-| 802.4 | Token Bus (obsolete) |
-| 802.5 | Token Ring (obsolete) |
-| 802.11 | Wireless LAN (Wi-Fi) |
-| 802.15.1 | Bluetooth |
-| 802.15.4 | Zigbee, low-rate WPAN |
-| 802.16 | WiMAX |
-| 802.3af / 802.3at | Power over Ethernet |
-
-   Common 802.3 variants
-   - 10BASE-T (10 Mbps), 100BASE-TX (Fast Ethernet), 1000BASE-T (Gigabit), 10GBASE-T (10 Gigabit), and the fibre versions 1000BASE-SX and 1000BASE-LX.
-   - The naming reads as: speed, BASE for baseband signalling, and then the medium or reach — T for twisted pair, F or S/L for fibre.
-
-4. **What is the connector name copper cable in LAN?** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1452 (ET: N/A)]*
-
-Answer: The connector used with copper cable in a LAN is the `RJ45` connector.
-
-   - Full form: Registered Jack 45. It is an 8-position, 8-contact (8P8C) modular plug used to terminate UTP and STP twisted-pair cable.
-   - It carries four pairs — eight wires — wired to either the T568A or the T568B colour standard.
-   - It is used with Cat5e, Cat6, Cat6a and Cat7 cables for 10BASE-T through 10GBASE-T Ethernet.
-   - Tools: a crimping tool to attach it, and a cable tester to verify continuity and pair order.
-
-Other connectors worth knowing
-
-| Connector | Used with |
-|---|---|
-| `RJ45` | UTP/STP Ethernet — 8 pins |
-| RJ11 | Telephone line and DSL — 4 or 6 pins, physically smaller |
-| BNC | Thin coaxial cable, 10BASE2 |
-| AUI / Vampire tap | Thick coaxial cable, 10BASE5 |
-| F-type | Cable TV and cable modem coaxial |
-| SC, LC, ST, MTRJ | Optical fibre |
-| GBIC / SFP / SFP+ | Transceiver modules in switches |
-
-   - Note that RJ45 and RJ11 look similar but are not interchangeable — RJ11 is narrower and will damage an RJ45 port's contacts if forced in.
 
 5. **What are the different types of transmission media used for data communication? Explain their advantages and disadvantages.** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 326 (ET: BIBM)]*
 
@@ -12102,7 +12168,46 @@ Choosing between them
 
    *The first split is guided versus unguided: guided media carry the signal along a physical conductor, unguided media send it through open space. (Diagram: GeeksforGeeks, "Types of Transmission Media".)*
 
-6. **Difference between Guided and Unguided media. Difference between STP and UTP. Why using benefit UTP instead of STP?** *[Sonali & Janata Bank Officer (IT) 14.10.2023 compact it 523 (ET: MIST)]*
+6. **What is the main benefit of broadband transmission system compared to baseband? What is the attenuation of transmission media? Distinguish between twisted pair, co-axial cable and fiber optics in tabular form.** *[Rupali Bank Ltd. Assistant Network Engineer 04.11.2023 compact it 530 (ET: MIST)]*
+
+Answer:
+
+(a) Main benefit of broadband over baseband
+
+| Point | Baseband | Broadband |
+|---|---|---|
+| Signal | The digital signal is placed directly on the medium | Signals are modulated onto different carrier frequencies |
+| Channels | One channel uses the whole medium | Many channels share the medium by FDM |
+| Direction | Usually bidirectional (half duplex) | Usually unidirectional per channel |
+| Distance | Shorter; needs repeaters | Longer; uses amplifiers |
+| Example | Ethernet (10BASE-T) | Cable TV, ADSL, cable internet |
+
+   - Main benefit: broadband carries `multiple simultaneous signals over one medium` by dividing it into frequency channels — one coax can carry dozens of TV channels plus internet data at once, and reaches further since amplifiers handle analogue signals over long distances.
+
+   (b) Attenuation of transmission media
+   - Attenuation is the loss of signal strength through a medium (absorption + resistance), measured as `Attenuation (dB) = 10 log10(P2/P1)` (negative = loss). It increases with distance and frequency, hence cable length limits.
+   - Remedies: amplifiers (analogue) and repeaters (digital — regenerate a clean signal rather than amplifying noise too).
+   - Typical values: UTP Cat5e/6 — high (100m limit); coaxial — lower (185-500m runs); fibre — extremely low (~0.2 dB/km at 1550nm), so it spans tens of km without regeneration.
+
+(c) Twisted pair vs coaxial vs fibre optic
+
+| Point | Twisted pair | Coaxial cable | Optical fibre |
+|---|---|---|---|
+| Signal carried | Electrical | Electrical | Light |
+| Bandwidth | Up to about 10 Gbps | Up to about 1 Gbps typical | Terabits with WDM |
+| Distance | 100 m | 185 m (thin), 500 m (thick) | 300 m to 80 km and beyond |
+| Attenuation | High | Medium | Very low |
+| EMI immunity | Poor (UTP), better (STP) | Good, thanks to the shield | Complete immunity |
+| Crosstalk | Present | Very low | None |
+| Security | Easy to tap | Can be tapped | Very hard to tap undetected |
+| Cost | Lowest | Medium | Highest (cable and equipment) |
+| Installation | Easy | Moderate | Skilled work; splicing needs a fusion splicer |
+| Flexibility | Very flexible | Stiff | Fragile, minimum bend radius |
+| Weight | Light | Heavy | Very light |
+| Connector | RJ45 | BNC, F-type | SC, LC, ST |
+| Typical use | Desk connections in a LAN | Cable TV, HFC broadband | Backbone, WAN, submarine cables |
+
+7. **Difference between Guided and Unguided media. Difference between STP and UTP. Why using benefit UTP instead of STP?** *[Sonali & Janata Bank Officer (IT) 14.10.2023 compact it 523 (ET: MIST)]*
 
 Answer:
 
@@ -12143,45 +12248,6 @@ Answer:
    ![A classification chart of transmission media showing guided media (twisted pair, coaxial, fibre) on one branch and unguided media (radio, microwave, infrared) on the other](images/transmission-media-types.webp)
 
    *STP is simply UTP with a metal shield around the pairs, which buys resistance to interference at the cost of money, weight and stiffness. (Diagram: GeeksforGeeks, "Types of Transmission Media".)*
-
-7. **What is the main benefit of broadband transmission system compared to baseband? What is the attenuation of transmission media? Distinguish between twisted pair, co-axial cable and fiber optics in tabular form.** *[Rupali Bank Ltd. Assistant Network Engineer 04.11.2023 compact it 530 (ET: MIST)]*
-
-Answer:
-
-(a) Main benefit of broadband over baseband
-
-| Point | Baseband | Broadband |
-|---|---|---|
-| Signal | The digital signal is placed directly on the medium | Signals are modulated onto different carrier frequencies |
-| Channels | One channel uses the whole medium | Many channels share the medium by FDM |
-| Direction | Usually bidirectional (half duplex) | Usually unidirectional per channel |
-| Distance | Shorter; needs repeaters | Longer; uses amplifiers |
-| Example | Ethernet (10BASE-T) | Cable TV, ADSL, cable internet |
-
-   - Main benefit: broadband carries `multiple simultaneous signals over one medium` by dividing it into frequency channels — one coax can carry dozens of TV channels plus internet data at once, and reaches further since amplifiers handle analogue signals over long distances.
-
-   (b) Attenuation of transmission media
-   - Attenuation is the loss of signal strength through a medium (absorption + resistance), measured as `Attenuation (dB) = 10 log10(P2/P1)` (negative = loss). It increases with distance and frequency, hence cable length limits.
-   - Remedies: amplifiers (analogue) and repeaters (digital — regenerate a clean signal rather than amplifying noise too).
-   - Typical values: UTP Cat5e/6 — high (100m limit); coaxial — lower (185-500m runs); fibre — extremely low (~0.2 dB/km at 1550nm), so it spans tens of km without regeneration.
-
-(c) Twisted pair vs coaxial vs fibre optic
-
-| Point | Twisted pair | Coaxial cable | Optical fibre |
-|---|---|---|---|
-| Signal carried | Electrical | Electrical | Light |
-| Bandwidth | Up to about 10 Gbps | Up to about 1 Gbps typical | Terabits with WDM |
-| Distance | 100 m | 185 m (thin), 500 m (thick) | 300 m to 80 km and beyond |
-| Attenuation | High | Medium | Very low |
-| EMI immunity | Poor (UTP), better (STP) | Good, thanks to the shield | Complete immunity |
-| Crosstalk | Present | Very low | None |
-| Security | Easy to tap | Can be tapped | Very hard to tap undetected |
-| Cost | Lowest | Medium | Highest (cable and equipment) |
-| Installation | Easy | Moderate | Skilled work; splicing needs a fusion splicer |
-| Flexibility | Very flexible | Stiff | Fragile, minimum bend radius |
-| Weight | Light | Heavy | Very light |
-| Connector | RJ45 | BNC, F-type | SC, LC, ST |
-| Typical use | Desk connections in a LAN | Cable TV, HFC broadband | Backbone, WAN, submarine cables |
 
 8. **Why we used straight-through and cross cable with example?** *[Ministry of Land Assistant Maintenance Engineer 2023 compact it 595 (ET: N/A)]*
 
@@ -12305,7 +12371,61 @@ Standard limits
    - Redesign the cabling so that each horizontal run stays within 100 m by placing an intermediate distribution frame.
    - For a link that must be long and cheap, consider a wireless bridge instead.
 
-11. **(ii) ব্যাখ্যা করুন: (a) 10Base5 (b) 10BaseF** *[BPSC Assistant Programmer (Ministry of Commerce) 2021 compact it 789 (ET: N/A)]*
+11. **Explain 10baseT.** *[RAKUB Network System Engineer (PO) 10.10.2021 compact it 839 (ET: N/A)]*
+
+Answer: 10BASE-T is the IEEE 802.3i Ethernet standard that runs at 10 Mbps over twisted-pair cable. It is the version that made Ethernet universal.
+
+   Reading the name
+   - `10` = 10 Mbps data rate.
+   - `BASE` = baseband signalling; the digital signal uses the entire medium with no carrier modulation.
+   - `T` = twisted pair as the medium.
+
+   Specifications
+   - Medium: Category 3 or better UTP, using two of the four pairs — one for transmit (pins 1 and 2) and one for receive (pins 3 and 6).
+   - Connector: RJ45.
+   - Maximum segment length: `100 m` from the station to the hub or switch.
+   - Topology: physical `star` — every station has its own cable to a central hub or switch. Logically it behaved as a bus when hubs were used.
+   - Encoding: Manchester, which is self-clocking, so no separate clock line is needed. This costs bandwidth: 10 Mbps of data needs 20 Mbaud of signalling.
+   - Access method: CSMA/CD on a hub; not needed on a full-duplex switched link.
+   - Rules: the 5-4-3 rule for repeaters, and a minimum frame size of 64 bytes so that collisions are always detected in time.
+
+   Why it replaced coaxial Ethernet
+   - Star topology means one broken cable affects only one station, whereas a break in a 10BASE2 or 10BASE5 bus killed the whole segment.
+   - Cheap, thin, flexible cable that is easy to install and terminate.
+   - Easy to add or move a station — just patch a new port.
+   - Central management and easy fault isolation; a link light shows immediately whether a station is connected.
+   - It made structured cabling possible, which is why every modern building is wired this way.
+
+   The family that followed
+   - 100BASE-TX (Fast Ethernet, Cat5, 100 Mbps), 1000BASE-T (Gigabit, Cat5e, uses all four pairs), 10GBASE-T (Cat6a). All keep the 100 m limit and the RJ45 connector.
+
+12. **Which media transfer data with higher bandwidth? Advantages of this media.** *[RAKUB Network System Engineer (PO) 10.10.2021 compact it 843 (ET: N/A)]*
+
+Answer: `Optical fibre` transfers data with the highest bandwidth of any transmission medium.
+
+   Capacity
+   - A single fibre carries terabits per second when wavelength division multiplexing is used: DWDM puts 40 to 160 separate wavelengths on one strand, each carrying 100 Gbps or more.
+   - Individual links: 10, 40, 100 and 400 Gbps Ethernet are all standard, and submarine cables carry hundreds of terabits per fibre pair.
+   - Copper, by comparison, tops out at about 10–40 Gbps over 30–100 m.
+
+   Advantages of optical fibre
+
+   - Enormous bandwidth — the usable optical spectrum is vastly wider than anything copper can support, and WDM multiplies it further.
+   - Very low attenuation, about 0.2 dB per kilometre at 1550 nm, so signals travel 80 km or more without regeneration. Copper needs a repeater every 100 m.
+   - Complete immunity to electromagnetic and radio interference, because it carries light rather than current. It can be run beside power cables, motors and radio transmitters with no effect.
+   - No crosstalk between fibres in the same cable.
+   - High security: tapping a fibre requires physically bending or breaking it, which is detectable, so eavesdropping is very difficult.
+   - Light and thin — a fibre cable of the same capacity weighs a fraction of copper, so ducts hold far more capacity.
+   - No electrical hazard: no sparks, no short circuits, no ground loops and no lightning-induced surges. It is safe in explosive atmospheres and between buildings at different ground potentials.
+   - Not corroded by moisture the way copper conductors are.
+   - Long service life and excellent future-proofing — the same installed fibre supports higher speeds simply by changing the transceivers at each end.
+
+   Disadvantages, for balance
+   - Higher cost of cable, transceivers and test equipment; fragile with a minimum bend radius; splicing and termination need trained technicians and a fusion splicer; and it cannot deliver power the way PoE does over copper.
+
+   - Uses: internet backbones, submarine cables, metro and campus backbones, data centre interconnects, FTTH broadband, and CCTV or industrial links in electrically noisy places.
+
+13. **(ii) ব্যাখ্যা করুন: (a) 10Base5 (b) 10BaseF** *[BPSC Assistant Programmer (Ministry of Commerce) 2021 compact it 789 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) The naming convention reads as `<speed> BASE <medium or segment length>`.
 
@@ -12337,60 +12457,6 @@ Comparison
 | EMI immunity | Moderate | Complete |
 | Installation | Very difficult | Skilled, needs splicing |
 | Status | Obsolete | Superseded by 100BASE-FX and gigabit fibre |
-
-12. **Explain 10baseT.** *[RAKUB Network System Engineer (PO) 10.10.2021 compact it 839 (ET: N/A)]*
-
-Answer: 10BASE-T is the IEEE 802.3i Ethernet standard that runs at 10 Mbps over twisted-pair cable. It is the version that made Ethernet universal.
-
-   Reading the name
-   - `10` = 10 Mbps data rate.
-   - `BASE` = baseband signalling; the digital signal uses the entire medium with no carrier modulation.
-   - `T` = twisted pair as the medium.
-
-   Specifications
-   - Medium: Category 3 or better UTP, using two of the four pairs — one for transmit (pins 1 and 2) and one for receive (pins 3 and 6).
-   - Connector: RJ45.
-   - Maximum segment length: `100 m` from the station to the hub or switch.
-   - Topology: physical `star` — every station has its own cable to a central hub or switch. Logically it behaved as a bus when hubs were used.
-   - Encoding: Manchester, which is self-clocking, so no separate clock line is needed. This costs bandwidth: 10 Mbps of data needs 20 Mbaud of signalling.
-   - Access method: CSMA/CD on a hub; not needed on a full-duplex switched link.
-   - Rules: the 5-4-3 rule for repeaters, and a minimum frame size of 64 bytes so that collisions are always detected in time.
-
-   Why it replaced coaxial Ethernet
-   - Star topology means one broken cable affects only one station, whereas a break in a 10BASE2 or 10BASE5 bus killed the whole segment.
-   - Cheap, thin, flexible cable that is easy to install and terminate.
-   - Easy to add or move a station — just patch a new port.
-   - Central management and easy fault isolation; a link light shows immediately whether a station is connected.
-   - It made structured cabling possible, which is why every modern building is wired this way.
-
-   The family that followed
-   - 100BASE-TX (Fast Ethernet, Cat5, 100 Mbps), 1000BASE-T (Gigabit, Cat5e, uses all four pairs), 10GBASE-T (Cat6a). All keep the 100 m limit and the RJ45 connector.
-
-13. **Which media transfer data with higher bandwidth? Advantages of this media.** *[RAKUB Network System Engineer (PO) 10.10.2021 compact it 843 (ET: N/A)]*
-
-Answer: `Optical fibre` transfers data with the highest bandwidth of any transmission medium.
-
-   Capacity
-   - A single fibre carries terabits per second when wavelength division multiplexing is used: DWDM puts 40 to 160 separate wavelengths on one strand, each carrying 100 Gbps or more.
-   - Individual links: 10, 40, 100 and 400 Gbps Ethernet are all standard, and submarine cables carry hundreds of terabits per fibre pair.
-   - Copper, by comparison, tops out at about 10–40 Gbps over 30–100 m.
-
-   Advantages of optical fibre
-
-   - Enormous bandwidth — the usable optical spectrum is vastly wider than anything copper can support, and WDM multiplies it further.
-   - Very low attenuation, about 0.2 dB per kilometre at 1550 nm, so signals travel 80 km or more without regeneration. Copper needs a repeater every 100 m.
-   - Complete immunity to electromagnetic and radio interference, because it carries light rather than current. It can be run beside power cables, motors and radio transmitters with no effect.
-   - No crosstalk between fibres in the same cable.
-   - High security: tapping a fibre requires physically bending or breaking it, which is detectable, so eavesdropping is very difficult.
-   - Light and thin — a fibre cable of the same capacity weighs a fraction of copper, so ducts hold far more capacity.
-   - No electrical hazard: no sparks, no short circuits, no ground loops and no lightning-induced surges. It is safe in explosive atmospheres and between buildings at different ground potentials.
-   - Not corroded by moisture the way copper conductors are.
-   - Long service life and excellent future-proofing — the same installed fibre supports higher speeds simply by changing the transceivers at each end.
-
-   Disadvantages, for balance
-   - Higher cost of cable, transceivers and test equipment; fragile with a minimum bend radius; splicing and termination need trained technicians and a fusion splicer; and it cannot deliver power the way PoE does over copper.
-
-   - Uses: internet backbones, submarine cables, metro and campus backbones, data centre interconnects, FTTH broadband, and CCTV or industrial links in electrically noisy places.
 
 14. **(a) What are the problems that transmission lines suffer from? Briefly describe any one of them.** *[BPSC Assistant Maintenance Engineer (ICT) 2020 compact it 1026-1027 (ET: N/A)]*
 
@@ -12437,20 +12503,9 @@ Comparison
 
 ### Off-topic / Misplaced (6)
 
-1. **(c) Explain the rule of BIOS (Basic Input Output System) in the boot process of a PC. Describe the steps involved in booting a computer from power on to loading the operating system.** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 66]]*
+#### Previous Year Questions (6)
 
-Answer:
-   The BIOS (Basic Input/Output System) is firmware stored in non-volatile ROM/Flash memory on the motherboard that initializes, tests system hardware, and loads the operating system bootloader during computer startup.
-
-   Booting Steps (Cold Boot Process):
-   - 1. Power Supply & CPU Reset: Power-on sends electricity to the motherboard. The Power Supply Unit (PSU) asserts the `Power Good` signal, and the CPU initializes its registers and executes the reset vector pointing to the BIOS entry point.
-   - 2. POST (Power-On Self-Test): BIOS executes POST to test core hardware components including CPU registers, RAM integrity, DMA controllers, system timers, display adapters, and keyboard. Beep codes signal any hardware errors.
-   - 3. Hardware Initialization: Initializes chipset configurations, system buses, and Plug-and-Play (PnP) expansion cards.
-   - 4. Boot Device Selection: BIOS consults CMOS/NVRAM configuration settings to determine the boot device order (e.g., NVMe SSD, SATA HDD, USB drive).
-   - 5. Loading the Bootloader: BIOS reads the first sector (Master Boot Record - MBR / sector 0) of the selected boot drive into RAM at memory address `0x7C00` and executes it.
-   - 6. OS Kernel Initialization: The bootloader (e.g., GRUB or Windows Boot Manager) loads the OS kernel and essential device drivers into RAM, transferring execution control to the Operating System.
-
-2. **Consider the following C Program. (05)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 310]]*
+1. **Consider the following C Program. (05)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 310]]*
 ```c
 #include <stdio.h>
 
@@ -12499,129 +12554,20 @@ Answer: (This is a C programming question that appears inside the networks paper
    - `n -= n1` means `n = n - n1`.
    - Never write something like `m = m++ + ++m;` in real code — using and changing the same variable twice in one expression is **undefined behaviour** in C, and different compilers give different answers.
 
-3. **b) After compiling and executing the following code what will be the output?** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 340]]*
-Output: The recursive function is: F(n) = F(n-1)+F(n-2); with F(0)=0, F(1)=1
-
-Answer: (This is a recursion question that appears inside the networks paper.)
-
-   What the recurrence is
-   - $F(n) = F(n-1) + F(n-2)$ with $F(0) = 0$ and $F(1) = 1$ is the definition of the **Fibonacci sequence**: each term is the sum of the two before it.
-   - The two given values $F(0)$ and $F(1)$ are the **base cases**. Without them the recursion would never stop.
-
-   Working out the terms
-   $$F(0) = 0$$
-   $$F(1) = 1$$
-   $$F(2) = F(1) + F(0) = 1 + 0 = 1$$
-   $$F(3) = F(2) + F(1) = 1 + 1 = 2$$
-   $$F(4) = F(3) + F(2) = 2 + 1 = 3$$
-   $$F(5) = F(4) + F(3) = 3 + 2 = 5$$
-   $$F(6) = F(5) + F(4) = 5 + 3 = 8$$
-   $$F(7) = F(6) + F(5) = 8 + 5 = 13$$
-
-| n | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| F(n) | 0 | 1 | 1 | 2 | 3 | 5 | 8 | 13 | 21 | 34 | 55 |
-
-   **Output sequence: 0, 1, 1, 2, 3, 5, 8, 13, 21, 34, …**
-
-   The code behind it
-   ```c
-   int fib(int n) {
-       if (n == 0) return 0;      /* base case */
-       if (n == 1) return 1;      /* base case */
-       return fib(n - 1) + fib(n - 2);
-   }
-   ```
-
-   Call tree for F(4) — notice the repeated work
-   ```
-                F(4)
-             /        \
-          F(3)         F(2)
-         /    \       /    \
-      F(2)   F(1)  F(1)   F(0)
-     /    \
-   F(1)  F(0)
-   ```
-   - F(2) is computed twice and F(1) three times. That repetition is why the plain recursive version costs about **O(2^n)** time.
-
-   Points to note
-   - An **iterative** loop, or recursion with **memoisation**, gives the same answer in **O(n)** time and is what should be written in real code.
-   - Watch the indexing. With F(0) = 0, the 10th term F(10) is 55. Some books start at F(1) = 1, F(2) = 1, which shifts every answer by one — always state which convention you used.
-
-4. **What is the output of the following program? Also explain the output.** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 352-353]]*
-```cpp
-#include <iostream>
-using namespace std;
-
-void counter(int n) {
-    if (n > 0) {
-        cout << n << " ";
-        counter(n - 1);
-        cout << n << " ";
-    }
-}
-
-int main() {
-    int number = 5;
-    counter(number);
-    return 0;
-}
-```
+2. **(c) Explain the rule of BIOS (Basic Input Output System) in the boot process of a PC. Describe the steps involved in booting a computer from power on to loading the operating system.** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 66]]*
 
 Answer:
-   Output:
-   ```
-   5 4 3 2 1 1 2 3 4 5 
-   ```
+   The BIOS (Basic Input/Output System) is firmware stored in non-volatile ROM/Flash memory on the motherboard that initializes, tests system hardware, and loads the operating system bootloader during computer startup.
 
-   Explanation:
-   - Phase 1 (Forward Recursion / Call phase): The function prints `n` before making the recursive call `counter(n - 1)`. For $n = 5, 4, 3, 2, 1$, it prints `5 4 3 2 1 `.
-   - Base Case: At $n = 0$, condition $(n > 0)$ is false, so recursion halts.
-   - Phase 2 (Unwinding / Return phase): As the call stack unwinds in Last-In-First-Out (LIFO) order, the second print statement `cout << n << " ";` executes for $n = 1, 2, 3, 4, 5$, printing `1 2 3 4 5 `.
-   - Combined complete output is `5 4 3 2 1 1 2 3 4 5 `.
+   Booting Steps (Cold Boot Process):
+   - 1. Power Supply & CPU Reset: Power-on sends electricity to the motherboard. The Power Supply Unit (PSU) asserts the `Power Good` signal, and the CPU initializes its registers and executes the reset vector pointing to the BIOS entry point.
+   - 2. POST (Power-On Self-Test): BIOS executes POST to test core hardware components including CPU registers, RAM integrity, DMA controllers, system timers, display adapters, and keyboard. Beep codes signal any hardware errors.
+   - 3. Hardware Initialization: Initializes chipset configurations, system buses, and Plug-and-Play (PnP) expansion cards.
+   - 4. Boot Device Selection: BIOS consults CMOS/NVRAM configuration settings to determine the boot device order (e.g., NVMe SSD, SATA HDD, USB drive).
+   - 5. Loading the Bootloader: BIOS reads the first sector (Master Boot Record - MBR / sector 0) of the selected boot drive into RAM at memory address `0x7C00` and executes it.
+   - 6. OS Kernel Initialization: The bootloader (e.g., GRUB or Windows Boot Manager) loads the OS kernel and essential device drivers into RAM, transferring execution control to the Operating System.
 
-5. **Solve the following problem:** *[BR-Powergen Post: Assistant Engineer Date: 29 March, 2024 Exam Taker: BUET Marks: GK:60; Written: 5*8=40 [bitbox it book 387]]*
-What is the output of V_o, and I_D
-
-Answer: (This is an electronics question that appears inside the networks paper. **The circuit diagram is missing from the question text**, so the standard single-diode series circuit is solved below, with the method stated so it can be applied to whatever circuit was printed on the paper.)
-
-   The standard circuit: a source $V_{in}$, a series resistor $R$, and a diode
-   ```
-        R
-   Vin --/\/\/--+---->|----+
-                |   diode  |
-               Vo         GND
-   ```
-
-   Step 1 — check whether the diode is forward biased
-   - A diode conducts only when the anode is more positive than the cathode by its cut-in voltage.
-   - **Silicon diode:** $V_D = 0.7$ V. **Germanium diode:** $V_D = 0.3$ V.
-   - If $V_{in} < V_D$ the diode is OFF: $I_D = 0$ and the whole source voltage appears across the diode.
-
-   Step 2 — apply KVL around the loop (diode ON)
-   $$V_{in} = I_D R + V_D$$
-   $$\boxed{\;I_D = \frac{V_{in} - V_D}{R}\;}$$
-
-   Step 3 — find the output voltage
-   - If $V_o$ is measured **across the diode**: $V_o = V_D = 0.7$ V (silicon).
-   - If $V_o$ is measured **across the resistor**: $V_o = V_{in} - V_D = V_{in} - 0.7$ V.
-
-   Worked example — $V_{in} = 10$ V, $R = 1\ \text{k}\Omega$, silicon diode
-   ```
-   10 V > 0.7 V, so the diode is forward biased and conducts.
-   I_D = (10 - 0.7) / 1000 = 9.3 / 1000 = 9.3 mA
-   V across the diode     = 0.7 V
-   V across the resistor  = 10 - 0.7 = 9.3 V
-   Check: 0.7 + 9.3 = 10 V  ✓  (KVL satisfied)
-   ```
-
-   Points to note
-   - Always say which element $V_o$ is measured across — the two answers are very different.
-   - For a **reverse-biased** diode, treat it as an open circuit: $I_D \approx 0$ (only a tiny leakage current) and $V_o = 0$ across the resistor.
-   - This "constant voltage drop" model (0.7 V for silicon) is the one expected in exams. The ideal-diode model uses 0 V, and the full Shockley equation is only needed for precise analysis.
-
-6. **Write a program for sum of digits of a number. Without using library function other than basic input output.** *[Financial Reporting Council Bangladesh Post: Junior IT Manager; Date: 10 May, 2024 Exam taker: FRCB; Marks: Non:60 Tech:40 [compact it 402]]*
+3. **Write a program for sum of digits of a number. Without using library function other than basic input output.** *[Financial Reporting Council Bangladesh Post: Junior IT Manager; Date: 10 May, 2024 Exam taker: FRCB; Marks: Non:60 Tech:40 [compact it 402]]*
 
 Answer: (This is a C programming question that appears inside the networks paper.)
 
@@ -12687,7 +12633,131 @@ Answer: (This is a C programming question that appears inside the networks paper
    - The `temp == 0` case must be handled, otherwise the `while` loop never runs and the answer for input 0 is still correct here only because `sum` was initialised to 0.
    - A recursive version is also accepted: `int ds(long long n){ return n == 0 ? 0 : n % 10 + ds(n / 10); }`.
 
+4. **Solve the following problem:** *[BR-Powergen Post: Assistant Engineer Date: 29 March, 2024 Exam Taker: BUET Marks: GK:60; Written: 5*8=40 [bitbox it book 387]]*
+What is the output of V_o, and I_D
+
+Answer: (This is an electronics question that appears inside the networks paper. **The circuit diagram is missing from the question text**, so the standard single-diode series circuit is solved below, with the method stated so it can be applied to whatever circuit was printed on the paper.)
+
+   The standard circuit: a source $V_{in}$, a series resistor $R$, and a diode
+   ```
+        R
+   Vin --/\/\/--+---->|----+
+                |   diode  |
+               Vo         GND
+   ```
+
+   Step 1 — check whether the diode is forward biased
+   - A diode conducts only when the anode is more positive than the cathode by its cut-in voltage.
+   - **Silicon diode:** $V_D = 0.7$ V. **Germanium diode:** $V_D = 0.3$ V.
+   - If $V_{in} < V_D$ the diode is OFF: $I_D = 0$ and the whole source voltage appears across the diode.
+
+   Step 2 — apply KVL around the loop (diode ON)
+   $$V_{in} = I_D R + V_D$$
+   $$\boxed{\;I_D = \frac{V_{in} - V_D}{R}\;}$$
+
+   Step 3 — find the output voltage
+   - If $V_o$ is measured **across the diode**: $V_o = V_D = 0.7$ V (silicon).
+   - If $V_o$ is measured **across the resistor**: $V_o = V_{in} - V_D = V_{in} - 0.7$ V.
+
+   Worked example — $V_{in} = 10$ V, $R = 1\ \text{k}\Omega$, silicon diode
+   ```
+   10 V > 0.7 V, so the diode is forward biased and conducts.
+   I_D = (10 - 0.7) / 1000 = 9.3 / 1000 = 9.3 mA
+   V across the diode     = 0.7 V
+   V across the resistor  = 10 - 0.7 = 9.3 V
+   Check: 0.7 + 9.3 = 10 V  ✓  (KVL satisfied)
+   ```
+
+   Points to note
+   - Always say which element $V_o$ is measured across — the two answers are very different.
+   - For a **reverse-biased** diode, treat it as an open circuit: $I_D \approx 0$ (only a tiny leakage current) and $V_o = 0$ across the resistor.
+   - This "constant voltage drop" model (0.7 V for silicon) is the one expected in exams. The ideal-diode model uses 0 V, and the full Shockley equation is only needed for precise analysis.
+
+5. **What is the output of the following program? Also explain the output.** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 352-353]]*
+```cpp
+#include <iostream>
+using namespace std;
+
+void counter(int n) {
+    if (n > 0) {
+        cout << n << " ";
+        counter(n - 1);
+        cout << n << " ";
+    }
+}
+
+int main() {
+    int number = 5;
+    counter(number);
+    return 0;
+}
+```
+
+Answer:
+   Output:
+   ```
+   5 4 3 2 1 1 2 3 4 5 
+   ```
+
+   Explanation:
+   - Phase 1 (Forward Recursion / Call phase): The function prints `n` before making the recursive call `counter(n - 1)`. For $n = 5, 4, 3, 2, 1$, it prints `5 4 3 2 1 `.
+   - Base Case: At $n = 0$, condition $(n > 0)$ is false, so recursion halts.
+   - Phase 2 (Unwinding / Return phase): As the call stack unwinds in Last-In-First-Out (LIFO) order, the second print statement `cout << n << " ";` executes for $n = 1, 2, 3, 4, 5$, printing `1 2 3 4 5 `.
+   - Combined complete output is `5 4 3 2 1 1 2 3 4 5 `.
+
+6. **b) After compiling and executing the following code what will be the output?** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 340]]*
+Output: The recursive function is: F(n) = F(n-1)+F(n-2); with F(0)=0, F(1)=1
+
+Answer: (This is a recursion question that appears inside the networks paper.)
+
+   What the recurrence is
+   - $F(n) = F(n-1) + F(n-2)$ with $F(0) = 0$ and $F(1) = 1$ is the definition of the **Fibonacci sequence**: each term is the sum of the two before it.
+   - The two given values $F(0)$ and $F(1)$ are the **base cases**. Without them the recursion would never stop.
+
+   Working out the terms
+   $$F(0) = 0$$
+   $$F(1) = 1$$
+   $$F(2) = F(1) + F(0) = 1 + 0 = 1$$
+   $$F(3) = F(2) + F(1) = 1 + 1 = 2$$
+   $$F(4) = F(3) + F(2) = 2 + 1 = 3$$
+   $$F(5) = F(4) + F(3) = 3 + 2 = 5$$
+   $$F(6) = F(5) + F(4) = 5 + 3 = 8$$
+   $$F(7) = F(6) + F(5) = 8 + 5 = 13$$
+
+| n | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| F(n) | 0 | 1 | 1 | 2 | 3 | 5 | 8 | 13 | 21 | 34 | 55 |
+
+   **Output sequence: 0, 1, 1, 2, 3, 5, 8, 13, 21, 34, …**
+
+   The code behind it
+   ```c
+   int fib(int n) {
+       if (n == 0) return 0;      /* base case */
+       if (n == 1) return 1;      /* base case */
+       return fib(n - 1) + fib(n - 2);
+   }
+   ```
+
+   Call tree for F(4) — notice the repeated work
+   ```
+                F(4)
+             /        \
+          F(3)         F(2)
+         /    \       /    \
+      F(2)   F(1)  F(1)   F(0)
+     /    \
+   F(1)  F(0)
+   ```
+   - F(2) is computed twice and F(1) three times. That repetition is why the plain recursive version costs about **O(2^n)** time.
+
+   Points to note
+   - An **iterative** loop, or recursion with **memoisation**, gives the same answer in **O(n)** time and is what should be written in real code.
+   - Watch the indexing. With F(0) = 0, the 10th term F(10) is 55. Some books start at F(1) = 1, F(2) = 1, which shifts every answer by one — always state which convention you used.
+
 ## Wireless Networks & IoT (mmWave) (19)
+
+### Previous Year Questions (19)
 
 1. **Describe Wi-Fi, Bluetooth, and WiMAX.** *[NPCBL Sub Assistant Engineer: Cyber Security Analyst Date: 11 July 2026 (ET: N/A)]*
 
@@ -12761,7 +12831,58 @@ Answer:
    - Fixed WiMAX (802.16d) — line of sight, 10–66 GHz, fixed rooftop antenna.
    - Mobile WiMAX (802.16e) — non line of sight, 2–11 GHz, supports handover while moving.
 
-5. **Briefly describe the basis structure at a mobile cellular system with a proper figure.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 compact it 676 (ET: N/A)]*
+5. **(a) Write down the features of 4G wireless networks.** *[BPSC (Ministry of Home Affairs) Senior Computer Operator (ICT) 13.09.2022 compact it 695 (ET: N/A)]*
+
+Answer: 4G is the fourth generation of mobile networks, defined against the ITU's **IMT-Advanced** targets and delivered in practice by **LTE** and **LTE-Advanced**.
+
+   Main features
+
+   - **Fully packet-switched, all-IP network.** There is no separate circuit-switched part at all. Even a voice call is carried as IP packets, which is what **VoLTE** (Voice over LTE) means. In 2G and 3G, voice used a circuit-switched path and data used a separate packet path.
+   - **High data rate.** The IMT-Advanced target is about **100 Mbps for a moving user** and up to **1 Gbps for a stationary user**. Plain LTE reaches roughly 300 Mbps down and 75 Mbps up; LTE-Advanced is what actually reaches 1 Gbps.
+   - **OFDMA on the downlink and SC-FDMA on the uplink.** OFDMA splits the band into many narrow sub-carriers and hands groups of them to different users, which resists fading. SC-FDMA is used upward because it has a lower peak-to-average power ratio, so the handset battery lasts longer.
+   - **MIMO antennas.** Several antennas at each end send parallel data streams in the same band, multiplying throughput without extra spectrum. LTE supports up to 4×4, LTE-Advanced up to 8×8.
+   - **Flexible channel bandwidth** — 1.4, 3, 5, 10, 15 and 20 MHz — so an operator can deploy 4G in whatever spectrum it owns. **Carrier aggregation** in LTE-Advanced joins several of these carriers to act as one wide pipe.
+   - **Low latency**, roughly **10–50 ms**, against 100–500 ms on 3G. This is what makes video calling, cloud gaming and real-time apps usable.
+   - **Flat, simplified architecture.** Only two main nodes — the eNodeB and the EPC core — sit between the handset and the internet, instead of the long chain used in 3G. Fewer hops means less delay and lower cost.
+   - **Seamless handover and global roaming**, with backward compatibility so a call falls back to 3G or 2G where 4G is not available.
+   - **Better spectral efficiency** (more bits per hertz) and **stronger security**, with mutual authentication between handset and network and stronger encryption than 3G.
+
+   Quick comparison
+
+| | 3G | 4G / LTE |
+|---|---|---|
+| Switching | circuit + packet | all-IP packet |
+| Peak rate | up to ~42 Mbps | 100 Mbps mobile, up to 1 Gbps fixed |
+| Latency | 100–500 ms | 10–50 ms |
+| Access | CDMA / WCDMA | OFDMA down, SC-FDMA up |
+| Voice | circuit-switched | VoLTE over IP |
+
+   Points to note
+   - LTE Release 8 did not fully meet the IMT-Advanced target, which is why it is sometimes called 3.9G; **LTE-Advanced (Release 10)** is the release that does.
+   - Compared with 5G, 4G lacks mmWave bands, network slicing and the ~1 ms ultra-low latency used for industrial control.
+
+6. **How can you define IoT? What are the basic components of IoT?** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 compact it 680 (ET: N/A)]*
+
+Answer:
+
+   Definition
+   - IoT is a system of interconnected physical devices fitted with sensors, software and network connectivity, which collect data and exchange it over the internet with little or no human involvement.
+
+   Basic components
+   - Sensors and actuators — sensors read the physical world (temperature, motion, humidity); actuators act on it (open a valve, switch a motor).
+   - Device or thing — the embedded board with a microcontroller that runs the sensor and holds the device identity.
+   - Connectivity — the network that carries the data: Wi-Fi, Bluetooth, Zigbee, LoRa, NB-IoT or 5G.
+   - Gateway — collects data from many local devices, does protocol translation and basic filtering, and forwards it to the cloud.
+   - Cloud / data storage and processing — stores the incoming data, runs analytics and machine learning on it.
+   - User interface — a mobile app or dashboard where the user sees the data and sends control commands.
+   - Security layer — device authentication, encryption and firmware update, which must run across all the layers above.
+
+   The components in place
+   ![An IoT architecture showing the sensor and device layer, the connectivity and gateway layer, the data processing layer and the application layer](images/iot-architecture.webp)
+
+   *The basic components map straight onto those layers — sensors and actuators, connectivity, a gateway, cloud processing, analytics, and the user application. (Diagram: GeeksforGeeks, "IoT Architecture".)*
+
+7. **Briefly describe the basis structure at a mobile cellular system with a proper figure.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 compact it 676 (ET: N/A)]*
 
 Answer:
 
@@ -12809,57 +12930,6 @@ Answer:
    - HLR (Home Location Register) — permanent database of all subscribers of that operator. VLR (Visitor Location Register) — temporary record of subscribers currently in the area.
    - AUC and EIR are added for authentication and for blocking stolen handsets.
 
-6. **How can you define IoT? What are the basic components of IoT?** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 compact it 680 (ET: N/A)]*
-
-Answer:
-
-   Definition
-   - IoT is a system of interconnected physical devices fitted with sensors, software and network connectivity, which collect data and exchange it over the internet with little or no human involvement.
-
-   Basic components
-   - Sensors and actuators — sensors read the physical world (temperature, motion, humidity); actuators act on it (open a valve, switch a motor).
-   - Device or thing — the embedded board with a microcontroller that runs the sensor and holds the device identity.
-   - Connectivity — the network that carries the data: Wi-Fi, Bluetooth, Zigbee, LoRa, NB-IoT or 5G.
-   - Gateway — collects data from many local devices, does protocol translation and basic filtering, and forwards it to the cloud.
-   - Cloud / data storage and processing — stores the incoming data, runs analytics and machine learning on it.
-   - User interface — a mobile app or dashboard where the user sees the data and sends control commands.
-   - Security layer — device authentication, encryption and firmware update, which must run across all the layers above.
-
-   The components in place
-   ![An IoT architecture showing the sensor and device layer, the connectivity and gateway layer, the data processing layer and the application layer](images/iot-architecture.webp)
-
-   *The basic components map straight onto those layers — sensors and actuators, connectivity, a gateway, cloud processing, analytics, and the user application. (Diagram: GeeksforGeeks, "IoT Architecture".)*
-
-7. **(a) Write down the features of 4G wireless networks.** *[BPSC (Ministry of Home Affairs) Senior Computer Operator (ICT) 13.09.2022 compact it 695 (ET: N/A)]*
-
-Answer: 4G is the fourth generation of mobile networks, defined against the ITU's **IMT-Advanced** targets and delivered in practice by **LTE** and **LTE-Advanced**.
-
-   Main features
-
-   - **Fully packet-switched, all-IP network.** There is no separate circuit-switched part at all. Even a voice call is carried as IP packets, which is what **VoLTE** (Voice over LTE) means. In 2G and 3G, voice used a circuit-switched path and data used a separate packet path.
-   - **High data rate.** The IMT-Advanced target is about **100 Mbps for a moving user** and up to **1 Gbps for a stationary user**. Plain LTE reaches roughly 300 Mbps down and 75 Mbps up; LTE-Advanced is what actually reaches 1 Gbps.
-   - **OFDMA on the downlink and SC-FDMA on the uplink.** OFDMA splits the band into many narrow sub-carriers and hands groups of them to different users, which resists fading. SC-FDMA is used upward because it has a lower peak-to-average power ratio, so the handset battery lasts longer.
-   - **MIMO antennas.** Several antennas at each end send parallel data streams in the same band, multiplying throughput without extra spectrum. LTE supports up to 4×4, LTE-Advanced up to 8×8.
-   - **Flexible channel bandwidth** — 1.4, 3, 5, 10, 15 and 20 MHz — so an operator can deploy 4G in whatever spectrum it owns. **Carrier aggregation** in LTE-Advanced joins several of these carriers to act as one wide pipe.
-   - **Low latency**, roughly **10–50 ms**, against 100–500 ms on 3G. This is what makes video calling, cloud gaming and real-time apps usable.
-   - **Flat, simplified architecture.** Only two main nodes — the eNodeB and the EPC core — sit between the handset and the internet, instead of the long chain used in 3G. Fewer hops means less delay and lower cost.
-   - **Seamless handover and global roaming**, with backward compatibility so a call falls back to 3G or 2G where 4G is not available.
-   - **Better spectral efficiency** (more bits per hertz) and **stronger security**, with mutual authentication between handset and network and stronger encryption than 3G.
-
-   Quick comparison
-
-| | 3G | 4G / LTE |
-|---|---|---|
-| Switching | circuit + packet | all-IP packet |
-| Peak rate | up to ~42 Mbps | 100 Mbps mobile, up to 1 Gbps fixed |
-| Latency | 100–500 ms | 10–50 ms |
-| Access | CDMA / WCDMA | OFDMA down, SC-FDMA up |
-| Voice | circuit-switched | VoLTE over IP |
-
-   Points to note
-   - LTE Release 8 did not fully meet the IMT-Advanced target, which is why it is sometimes called 3.9G; **LTE-Advanced (Release 10)** is the release that does.
-   - Compared with 5G, 4G lacks mmWave bands, network slicing and the ~1 ms ultra-low latency used for industrial control.
-
 8. **5G প্রথম কত সালে ও কোথায় চালু হয়?** *[BWMRI Assistant Maintenance Engineer 2022 compact it 736 (ET: N/A)]*
 
    Answer: ৫জি প্রথম বাণিজ্যিকভাবে চালু হয় **২০১৯ সালে**, এবং প্রথম দেশ **দক্ষিণ কোরিয়া**।
@@ -12902,76 +12972,23 @@ Answer: 4G is the fourth generation of mobile networks, defined against the ITU'
    - বাংলাদেশে ৫জি-র পরীক্ষামূলক উদ্বোধন হয় **১২ ডিসেম্বর ২০২১**, টেলিটকের মাধ্যমে কয়েকটি নির্দিষ্ট এলাকায়।
    - **mmWave** (২৪ GHz-এর উপরে) ৫জি-কে বিপুল গতি দেয়, কিন্তু এর পাল্লা খুব কম এবং দেয়াল ভেদ করতে পারে না — তাই অনেক বেশি small cell বসাতে হয়।
 
-9. **(ক) Wi-Fi Network সম্পর্কে সংক্ষিপ্ত বিবরণ দিন। Wi-Fi Sensor Network এবং Ad Hoc Network এর মধ্যে পার্থক্য লিখুন।** *[BPSC Assistant Programmer (ICT Ministry) 2021 compact it 769 (ET: N/A)]*
+9. **(c) Difference between broadband Wi-Fi and Wi-Max communication technology.** *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 compact it 896 (ET: N/A)]*
 
 Answer:
 
-   Wi-Fi network
-   - Wi-Fi is a wireless LAN technology based on IEEE 802.11 that connects devices to a network using radio waves instead of cables.
-   - Devices join through an access point, which bridges the wireless side to the wired LAN. This arrangement is called infrastructure mode; the group of devices under one access point is a BSS, and several linked BSSs form an ESS.
-   - It uses the 2.4 GHz, 5 GHz and 6 GHz unlicensed bands and CSMA/CA for medium access, since a radio cannot detect collisions while transmitting.
-   - Security is provided by WPA2 or WPA3. Typical indoor range is 30–100 m.
-
-   Difference
-
-| Point | Wireless sensor network | Ad hoc network |
+| Point | Broadband Wi-Fi | WiMAX |
 |---|---|---|
-| Purpose | Sense the environment and report data to a sink | General peer-to-peer data communication |
-| Nodes | Many small, cheap sensor nodes, often hundreds | Fewer, general-purpose devices such as laptops and phones |
-| Power | Battery only, energy saving is the first design goal | Usually rechargeable, power is less critical |
-| Traffic pattern | Mostly many-to-one, towards the base station or sink | Any-to-any between peers |
-| Data rate | Very low | Moderate to high |
-| Topology | Usually fixed after deployment | Changes constantly as nodes move |
-| Example | Soil moisture monitoring in a field | Laptops sharing files directly with no router |
+| Standard | IEEE 802.11 | IEEE 802.16 |
+| Network scope | LAN — home, office, hotspot | MAN — city-wide last-mile broadband |
+| Range | about 30–100 m indoors | up to about 50 km from the base station |
+| Spectrum | Unlicensed 2.4 / 5 / 6 GHz | Mostly licensed 2–11 GHz and 10–66 GHz |
+| Access method | CSMA/CA — contention based, no guarantee | Scheduled and connection oriented, bandwidth granted by the base station |
+| Quality of service | Best effort, degrades as users are added | Built-in QoS classes per connection |
+| Line of sight | Non line of sight only, short distance | Both line of sight and non line of sight modes |
+| Mobility | Limited, roaming between access points | Mobile WiMAX (802.16e) supports handover at vehicle speed |
+| Typical use | Wireless internet inside a building | ISP delivering broadband to homes where cable is not available |
 
-   Wi-Fi in infrastructure mode
-   ![A Wi-Fi basic service set in infrastructure mode: several wireless stations associated with one access point, which connects them onward to the wired network](images/wifi-infrastructure-bss.png)
-
-   *এটিই **infrastructure mode** — সব স্টেশন অ্যাক্সেস পয়েন্টের মাধ্যমে কথা বলে। **Ad hoc** মোডে কোনো অ্যাক্সেস পয়েন্ট থাকে না, ডিভাইসগুলো সরাসরি একে অপরের সঙ্গে যুক্ত হয়। (Diagram: GeeksforGeeks, "Wireless LAN (WLAN)".)*
-
-10. **Call Drop কী? এর কারণ গুলো উল্লেখ করুন।** *[BTRC Sub-Assistant Director (Technical) 2021 compact it 810 (ET: IBA)]*
-
-Answer:
-
-    Definition
-    - A call drop is when an already connected call is disconnected by the network before either user ends it. The Call Drop Rate (CDR) is the percentage of established calls that end this way, and regulators such as BTRC set a maximum allowed limit.
-
-    Causes
-    - Weak signal or poor coverage — the user moves into a coverage hole, a basement or a lift, and the received signal falls below the minimum usable level.
-    - Handover failure — the mobile crosses into a new cell but the handover does not complete in time, so the old link is released before the new one is ready.
-    - Network congestion — no free traffic channel in the target cell during busy hours, so the handover request is rejected.
-    - Interference — co-channel and adjacent-channel interference, or poor frequency planning, raises the noise floor and the call becomes unusable.
-    - Equipment and transmission faults — BTS hardware failure, power cut at the tower, or a broken backhaul link.
-    - Antenna and planning problems — wrong tilt, wrong azimuth, overshooting cells, or too few sites for the subscriber load.
-    - Handset side issues — low battery, faulty antenna, SIM problem, or very high speed of the user such as in a fast train.
-    - Environmental causes — heavy rain fading, tall buildings and hills blocking the path, or dense foliage.
-
-11. **LTE কী? এর এডভান্সড প্রযুক্তির নাম লিখুন।** *[BTRC Sub-Assistant Director (Technical) 2021 compact it 811 (ET: IBA)]*
-
-Answer: (Answered in English, as required for IT topics.)
-
-   What LTE is
-   - **LTE** stands for **Long Term Evolution**. It is the 3GPP standard for high-speed wireless broadband, marketed as **4G**.
-   - "Long Term Evolution" describes its purpose: it is the planned next step beyond the older GSM and UMTS/3G families, not a completely unrelated system.
-   - It is an **all-IP, fully packet-switched** network. There is no circuit-switched core at all, so voice is carried as IP packets — that is **VoLTE**.
-   - Radio access uses **OFDMA on the downlink** and **SC-FDMA on the uplink** (SC-FDMA is easier on the handset battery because of its lower peak-to-average power ratio), together with **MIMO** antennas.
-   - Channel bandwidth is flexible: 1.4, 3, 5, 10, 15 or 20 MHz.
-   - Architecture: the radio network is **E-UTRAN** (its base station is the **eNodeB**) and the core is the **EPC**, the Evolved Packet Core. The design is deliberately flat — few nodes, so low latency.
-   - Typical performance: about 300 Mbps down and 75 Mbps up, with 10–50 ms latency.
-
-   Names of the advanced technology
-
-| Name | 3GPP release | What it added |
-|---|---|---|
-| **LTE-Advanced** | Release 10 (and 11, 12) | **Carrier aggregation** (joining several carriers into one wide pipe), higher-order **MIMO up to 8×8**, **relay nodes**, and **CoMP** (coordinated multipoint, where neighbouring cells cooperate instead of interfering). This is the release that actually meets the ITU **IMT-Advanced** 1 Gbps target. |
-| **LTE-Advanced Pro** | Release 13 onward | Also called **4.5G**. Adds **LAA** (licensed assisted access, using unlicensed 5 GHz spectrum), massive carrier aggregation, and **NB-IoT** and **LTE-M** for low-power machine-to-machine devices. |
-
-   Points to note
-   - Plain LTE (Release 8) did not meet the full IMT-Advanced target, so it is sometimes called **3.9G**; LTE-Advanced is the true 4G.
-   - LTE is a **radio** standard; VoLTE is the service that runs voice over it through the IMS core.
-   - The successor is **5G NR** (New Radio), which adds mmWave bands, network slicing and about 1 ms latency.
-
-12. **Wi-Fi, Bluetooth, Wi-Max, Cellure network এইগুলোকে দূরত্বের ক্রমানুসারে ছোট থেকে বড় এর দিক অনুসারে লিখ?** *[PGCB Sub-Assistant Engineer (CSE) 30.09.2021 compact it 867 (ET: BUET)]*
+10. **Wi-Fi, Bluetooth, Wi-Max, Cellure network এইগুলোকে দূরত্বের ক্রমানুসারে ছোট থেকে বড় এর দিক অনুসারে লিখ?** *[PGCB Sub-Assistant Engineer (CSE) 30.09.2021 compact it 867 (ET: BUET)]*
 
    Answer: ছোট থেকে বড় পাল্লার ক্রমে:
 
@@ -13008,21 +13025,74 @@ Answer: (Answered in English, as required for IT topics.)
    - **নেটওয়ার্কের ধরনের ক্রম আর পাল্লার ক্রম একই** — PAN → LAN → MAN → WAN। এটি মনে রাখলে এই ধরনের যেকোনো প্রশ্নের উত্তর সাজানো সহজ হয়ে যায়।
    - **WiMAX** একসময় 4G-র প্রতিদ্বন্দ্বী ছিল এবং বাংলাদেশেও ব্যবহৃত হয়েছিল, কিন্তু **LTE**-র কাছে বাজারে হেরে যায়। পাল্লার হিসেবে এটি এখনো MAN শ্রেণিরই।
 
-13. **(c) Difference between broadband Wi-Fi and Wi-Max communication technology.** *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 compact it 896 (ET: N/A)]*
+11. **(ক) Wi-Fi Network সম্পর্কে সংক্ষিপ্ত বিবরণ দিন। Wi-Fi Sensor Network এবং Ad Hoc Network এর মধ্যে পার্থক্য লিখুন।** *[BPSC Assistant Programmer (ICT Ministry) 2021 compact it 769 (ET: N/A)]*
 
 Answer:
 
-| Point | Broadband Wi-Fi | WiMAX |
+   Wi-Fi network
+   - Wi-Fi is a wireless LAN technology based on IEEE 802.11 that connects devices to a network using radio waves instead of cables.
+   - Devices join through an access point, which bridges the wireless side to the wired LAN. This arrangement is called infrastructure mode; the group of devices under one access point is a BSS, and several linked BSSs form an ESS.
+   - It uses the 2.4 GHz, 5 GHz and 6 GHz unlicensed bands and CSMA/CA for medium access, since a radio cannot detect collisions while transmitting.
+   - Security is provided by WPA2 or WPA3. Typical indoor range is 30–100 m.
+
+   Difference
+
+| Point | Wireless sensor network | Ad hoc network |
 |---|---|---|
-| Standard | IEEE 802.11 | IEEE 802.16 |
-| Network scope | LAN — home, office, hotspot | MAN — city-wide last-mile broadband |
-| Range | about 30–100 m indoors | up to about 50 km from the base station |
-| Spectrum | Unlicensed 2.4 / 5 / 6 GHz | Mostly licensed 2–11 GHz and 10–66 GHz |
-| Access method | CSMA/CA — contention based, no guarantee | Scheduled and connection oriented, bandwidth granted by the base station |
-| Quality of service | Best effort, degrades as users are added | Built-in QoS classes per connection |
-| Line of sight | Non line of sight only, short distance | Both line of sight and non line of sight modes |
-| Mobility | Limited, roaming between access points | Mobile WiMAX (802.16e) supports handover at vehicle speed |
-| Typical use | Wireless internet inside a building | ISP delivering broadband to homes where cable is not available |
+| Purpose | Sense the environment and report data to a sink | General peer-to-peer data communication |
+| Nodes | Many small, cheap sensor nodes, often hundreds | Fewer, general-purpose devices such as laptops and phones |
+| Power | Battery only, energy saving is the first design goal | Usually rechargeable, power is less critical |
+| Traffic pattern | Mostly many-to-one, towards the base station or sink | Any-to-any between peers |
+| Data rate | Very low | Moderate to high |
+| Topology | Usually fixed after deployment | Changes constantly as nodes move |
+| Example | Soil moisture monitoring in a field | Laptops sharing files directly with no router |
+
+   Wi-Fi in infrastructure mode
+   ![A Wi-Fi basic service set in infrastructure mode: several wireless stations associated with one access point, which connects them onward to the wired network](images/wifi-infrastructure-bss.png)
+
+   *এটিই **infrastructure mode** — সব স্টেশন অ্যাক্সেস পয়েন্টের মাধ্যমে কথা বলে। **Ad hoc** মোডে কোনো অ্যাক্সেস পয়েন্ট থাকে না, ডিভাইসগুলো সরাসরি একে অপরের সঙ্গে যুক্ত হয়। (Diagram: GeeksforGeeks, "Wireless LAN (WLAN)".)*
+
+12. **Call Drop কী? এর কারণ গুলো উল্লেখ করুন।** *[BTRC Sub-Assistant Director (Technical) 2021 compact it 810 (ET: IBA)]*
+
+Answer:
+
+    Definition
+    - A call drop is when an already connected call is disconnected by the network before either user ends it. The Call Drop Rate (CDR) is the percentage of established calls that end this way, and regulators such as BTRC set a maximum allowed limit.
+
+    Causes
+    - Weak signal or poor coverage — the user moves into a coverage hole, a basement or a lift, and the received signal falls below the minimum usable level.
+    - Handover failure — the mobile crosses into a new cell but the handover does not complete in time, so the old link is released before the new one is ready.
+    - Network congestion — no free traffic channel in the target cell during busy hours, so the handover request is rejected.
+    - Interference — co-channel and adjacent-channel interference, or poor frequency planning, raises the noise floor and the call becomes unusable.
+    - Equipment and transmission faults — BTS hardware failure, power cut at the tower, or a broken backhaul link.
+    - Antenna and planning problems — wrong tilt, wrong azimuth, overshooting cells, or too few sites for the subscriber load.
+    - Handset side issues — low battery, faulty antenna, SIM problem, or very high speed of the user such as in a fast train.
+    - Environmental causes — heavy rain fading, tall buildings and hills blocking the path, or dense foliage.
+
+13. **LTE কী? এর এডভান্সড প্রযুক্তির নাম লিখুন।** *[BTRC Sub-Assistant Director (Technical) 2021 compact it 811 (ET: IBA)]*
+
+Answer: (Answered in English, as required for IT topics.)
+
+   What LTE is
+   - **LTE** stands for **Long Term Evolution**. It is the 3GPP standard for high-speed wireless broadband, marketed as **4G**.
+   - "Long Term Evolution" describes its purpose: it is the planned next step beyond the older GSM and UMTS/3G families, not a completely unrelated system.
+   - It is an **all-IP, fully packet-switched** network. There is no circuit-switched core at all, so voice is carried as IP packets — that is **VoLTE**.
+   - Radio access uses **OFDMA on the downlink** and **SC-FDMA on the uplink** (SC-FDMA is easier on the handset battery because of its lower peak-to-average power ratio), together with **MIMO** antennas.
+   - Channel bandwidth is flexible: 1.4, 3, 5, 10, 15 or 20 MHz.
+   - Architecture: the radio network is **E-UTRAN** (its base station is the **eNodeB**) and the core is the **EPC**, the Evolved Packet Core. The design is deliberately flat — few nodes, so low latency.
+   - Typical performance: about 300 Mbps down and 75 Mbps up, with 10–50 ms latency.
+
+   Names of the advanced technology
+
+| Name | 3GPP release | What it added |
+|---|---|---|
+| **LTE-Advanced** | Release 10 (and 11, 12) | **Carrier aggregation** (joining several carriers into one wide pipe), higher-order **MIMO up to 8×8**, **relay nodes**, and **CoMP** (coordinated multipoint, where neighbouring cells cooperate instead of interfering). This is the release that actually meets the ITU **IMT-Advanced** 1 Gbps target. |
+| **LTE-Advanced Pro** | Release 13 onward | Also called **4.5G**. Adds **LAA** (licensed assisted access, using unlicensed 5 GHz spectrum), massive carrier aggregation, and **NB-IoT** and **LTE-M** for low-power machine-to-machine devices. |
+
+   Points to note
+   - Plain LTE (Release 8) did not meet the full IMT-Advanced target, so it is sometimes called **3.9G**; LTE-Advanced is the true 4G.
+   - LTE is a **radio** standard; VoLTE is the service that runs voice over it through the IMS core.
+   - The successor is **5G NR** (New Radio), which adds mmWave bands, network slicing and about 1 ms latency.
 
 14. **What is wireless network system? Why CSMA/CA used instead of CSMA/CD?** *[BOF Assistant Engineer (EEE/ME/CSE) 2021 compact it 922-923 (ET: N/A)]*
 
@@ -13212,8 +13282,9 @@ Answer:
 
 ## Multiplexing & Bandwidth (19)
 
-
 ### Multiplexing & Bandwidth Calculations (18)
+
+#### Previous Year Questions (18)
 
 1. **Five channels, each with a 100-kHz bandwidth, are to be multiplexed together. What is the minimum bandwidth of the link if there is a need for a guard band of 10 kHz between the channels to prevent interference?** [SO IT 25-07-2026]
 
@@ -13371,49 +13442,7 @@ Answer: (Answered in English, as required for IT topics.)
    - This is the standard FDM question and the arithmetic never changes — only the numbers. Learn the formula and the `n − 1` rule together.
    - **WDM** (Wavelength Division Multiplexing) in optical fibre is FDM applied to light: each channel gets its own wavelength instead of its own frequency band.
 
-4. **Differentiate among TDM, FDM and WDM. How does working process in TDM?** *[Combined Bank Senior Officer (IT) 13.10.2023 compact it 511 (ET: MIST)]*
-
-Answer:
-
-Comparison of TDM, FDM and WDM
-
-| Point | FDM | TDM | WDM |
-|---|---|---|---|
-| Full form | Frequency Division Multiplexing | Time Division Multiplexing | Wavelength Division Multiplexing |
-| Divides | The frequency band | Time into slots | The optical spectrum into wavelengths |
-| Signal type | Analogue | Digital (mainly) | Optical |
-| Medium | Copper, radio | Copper, fibre, radio | Optical fibre only |
-| Sharing | All channels transmit at the same time on different frequencies | All channels use the whole bandwidth, but at different times | All channels transmit at the same time on different colours of light |
-| Guard needed | Guard band (frequency) | Guard time | Guard wavelength |
-| Efficiency | Lower; guard bands waste spectrum | Higher | Very high — terabits per fibre |
-| Interference | Crosstalk between adjacent bands | Slot synchronisation errors | Very low |
-| Example | Radio and TV broadcast, cable TV, ADSL | T1/E1 carriers, GSM, SONET | DWDM and CWDM on long-haul fibre |
-
-   - WDM is conceptually FDM applied to light: different wavelengths are simply different frequencies. CWDM uses widely spaced channels; DWDM packs 40–160 channels into one fibre.
-
-   How TDM works
-   - Step 1 — each input source is sampled or buffered in turn.
-   - Step 2 — the multiplexer allocates a fixed time slot to each source, in a repeating round-robin order.
-   - Step 3 — one pass through all sources forms a `frame`. A framing bit is added so the receiver can find the slot boundaries.
-   - Step 4 — the frames are sent one after another over the shared link at a rate equal to the sum of all the input rates.
-   - Step 5 — the demultiplexer stays synchronised using the framing bits and delivers each slot's data to the correct output.
-
-   ```
-   Input A: a1 a2 a3
-   Input B: b1 b2 b3        --> output: | a1 b1 c1 | a2 b2 c2 | a3 b3 c3 |
-   Input C: c1 c2 c3                      frame 1     frame 2    frame 3
-   ```
-
-   Two kinds of TDM
-   - Synchronous TDM — every source gets a slot in every frame, whether or not it has data. Simple, but empty slots waste bandwidth.
-   - Statistical (asynchronous) TDM — slots are given only to sources that actually have data, so an address must be carried with each slot. Far more efficient with bursty traffic.
-
-   The mux and demux pair
-   ![Several input lines feeding a multiplexer that sends their combined traffic over a single link to a demultiplexer, which separates it back into the original lines](images/multiplexing-mux-demux.png)
-
-   *In TDM the multiplexer visits each input in a fixed rotation and takes one slot of data from it, so a channel with nothing to send still burns its slot — that is the weakness synchronous TDM has and statistical TDM fixes. (Diagram: GeeksforGeeks, "Multiplexing in Computer Networks".)*
-
-5. **Describe the different types of Multiplexing.** *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 compact it 554 (ET: BIBM)]*
+4. **Describe the different types of Multiplexing.** *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 compact it 554 (ET: BIBM)]*
 
 Answer: Multiplexing is the technique of sending several signals over one shared communication link, so that an expensive medium is used efficiently. The device at the sending end is the MUX and at the receiving end the DEMUX.
 
@@ -13460,7 +13489,7 @@ Answer: Multiplexing is the technique of sending several signals over one shared
 
    *One link, many conversations. **FDM** gives each channel its own slice of frequency and they all run at once; **TDM** gives each channel its own slice of time and they take turns; **WDM** is FDM done with wavelengths of light on a fibre. (Diagram: GeeksforGeeks, "Multiplexing in Computer Networks".)*
 
-6. **What technique allows simultaneous transmission of multiple signals across a single data link?** *[BCC Assistant Programmer 11.11.2023 compact it 548 (ET: N/A)]*
+5. **What technique allows simultaneous transmission of multiple signals across a single data link?** *[BCC Assistant Programmer 11.11.2023 compact it 548 (ET: N/A)]*
 
 Answer: The technique is `multiplexing`.
 
@@ -13474,6 +13503,48 @@ Answer: The technique is `multiplexing`.
    - OFDM — many overlapping orthogonal subcarriers; used in Wi-Fi, LTE and 5G.
 
    - Purpose: the transmission medium is expensive, so sharing one link among many users maximises its use and cuts cost per user.
+
+6. **Differentiate among TDM, FDM and WDM. How does working process in TDM?** *[Combined Bank Senior Officer (IT) 13.10.2023 compact it 511 (ET: MIST)]*
+
+Answer:
+
+Comparison of TDM, FDM and WDM
+
+| Point | FDM | TDM | WDM |
+|---|---|---|---|
+| Full form | Frequency Division Multiplexing | Time Division Multiplexing | Wavelength Division Multiplexing |
+| Divides | The frequency band | Time into slots | The optical spectrum into wavelengths |
+| Signal type | Analogue | Digital (mainly) | Optical |
+| Medium | Copper, radio | Copper, fibre, radio | Optical fibre only |
+| Sharing | All channels transmit at the same time on different frequencies | All channels use the whole bandwidth, but at different times | All channels transmit at the same time on different colours of light |
+| Guard needed | Guard band (frequency) | Guard time | Guard wavelength |
+| Efficiency | Lower; guard bands waste spectrum | Higher | Very high — terabits per fibre |
+| Interference | Crosstalk between adjacent bands | Slot synchronisation errors | Very low |
+| Example | Radio and TV broadcast, cable TV, ADSL | T1/E1 carriers, GSM, SONET | DWDM and CWDM on long-haul fibre |
+
+   - WDM is conceptually FDM applied to light: different wavelengths are simply different frequencies. CWDM uses widely spaced channels; DWDM packs 40–160 channels into one fibre.
+
+   How TDM works
+   - Step 1 — each input source is sampled or buffered in turn.
+   - Step 2 — the multiplexer allocates a fixed time slot to each source, in a repeating round-robin order.
+   - Step 3 — one pass through all sources forms a `frame`. A framing bit is added so the receiver can find the slot boundaries.
+   - Step 4 — the frames are sent one after another over the shared link at a rate equal to the sum of all the input rates.
+   - Step 5 — the demultiplexer stays synchronised using the framing bits and delivers each slot's data to the correct output.
+
+   ```
+   Input A: a1 a2 a3
+   Input B: b1 b2 b3        --> output: | a1 b1 c1 | a2 b2 c2 | a3 b3 c3 |
+   Input C: c1 c2 c3                      frame 1     frame 2    frame 3
+   ```
+
+   Two kinds of TDM
+   - Synchronous TDM — every source gets a slot in every frame, whether or not it has data. Simple, but empty slots waste bandwidth.
+   - Statistical (asynchronous) TDM — slots are given only to sources that actually have data, so an address must be carried with each slot. Far more efficient with bursty traffic.
+
+   The mux and demux pair
+   ![Several input lines feeding a multiplexer that sends their combined traffic over a single link to a demultiplexer, which separates it back into the original lines](images/multiplexing-mux-demux.png)
+
+   *In TDM the multiplexer visits each input in a fixed rotation and takes one slot of data from it, so a channel with nothing to send still burns its slot — that is the weakness synchronous TDM has and statistical TDM fixes. (Diagram: GeeksforGeeks, "Multiplexing in Computer Networks".)*
 
 7. **(খ) FDM এবং TDM এর পার্থক্য লিখুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 compact it 615 (ET: N/A)]*
 
@@ -13503,7 +13574,45 @@ Answer: (Answered in English, as required for IT topics.)
     each user owns a band     each user owns a slot
    ```
 
-8. **Show that the data rate of T-1 carrier is 1.544 Mbps.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 compact it 675 (ET: N/A)]*
+8. **Assume a TDMA based communication system having 8 transmission receiver pairs. Each source is sampled at 8KHz. That generates 16bits per sample if two synchronization bits are added to each frame calculate the data rate of TDMA line.** *[BDCCL Assistant Engineer (Network) 2022 compact it 742 (ET: N/A)], [Water Supply and Sewerage Authority (WASA); Assistant Programmer 25.11.2022 compact it 763 (ET: N/A)], [BTCL Assistant Manager (Technical) 2021 compact it 765 (ET: BUET)]*
+
+Answer:
+
+   Given
+   - Number of transmitter–receiver pairs (sources) = 8
+   - Sampling rate of each source = 8 kHz = 8000 samples per second
+   - Bits per sample = 16
+   - Synchronisation bits per frame = 2
+
+   Step 1 — bits contributed by the sources in one frame
+   - Each source puts one sample (16 bits) into each frame.
+   ```
+   8 × 16 = 128 bits
+   ```
+
+   Step 2 — total frame size
+   ```
+   Frame = 128 + 2 sync bits = 130 bits
+   ```
+
+   Step 3 — frame rate
+   - Every source must be sampled 8000 times per second, and each frame carries one sample from each source.
+   ```
+   Frame rate = 8000 frames per second
+   ```
+
+   Step 4 — data rate of the TDMA line
+   ```
+   Data rate = frame size × frame rate
+             = 130 × 8000
+             = 1,040,000 bps
+             = 1.04 Mbps
+   ```
+
+   - Answer: `1.04 Mbps`.
+   - Check: each source alone runs at 16 × 8000 = 128 kbps; eight sources give 1.024 Mbps, and the 2 sync bits add 16 kbps, totalling 1.04 Mbps.
+
+9. **Show that the data rate of T-1 carrier is 1.544 Mbps.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 compact it 675 (ET: N/A)]*
 
 Answer: The T-1 carrier multiplexes 24 voice channels using synchronous TDM.
 
@@ -13536,7 +13645,7 @@ Answer: The T-1 carrier multiplexes 24 voice channels using synchronous TDM.
    - Hence the T-1 rate is `1.544 Mbps`, of which 1.536 Mbps (24 × 64 kbps) is payload and 8 kbps is framing overhead.
    - The European E-1 carrier uses 32 slots instead: 32 × 8 × 8000 = 2.048 Mbps.
 
-9. **Suppose you are appointed as an Assistant Engineer in a Government organization. The number of telephone connections required for the organization is 1000. The per year increment of telephone connection is 100. Considering the life time of telephone equipment is to be 15 years, design a T-carrier based TDM system for the organization.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 compact it 675 (ET: N/A)]*
+10. **Suppose you are appointed as an Assistant Engineer in a Government organization. The number of telephone connections required for the organization is 1000. The per year increment of telephone connection is 100. Considering the life time of telephone equipment is to be 15 years, design a T-carrier based TDM system for the organization.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 compact it 675 (ET: N/A)]*
 
 Answer:
 
@@ -13582,7 +13691,7 @@ Step 2 — capacity of the T-carrier hierarchy
    - Growth is not perfectly linear, so provisioning to the 15-year figure from day one is the safe engineering choice; alternatively add one T-3 roughly every four years.
    - A modern equivalent design would use SDH/SONET (STM-1 = 63 E-1 = 1890 channels) or, more likely today, VoIP over an IP network, where 2500 concurrent calls at about 100 kbps each need roughly 250 Mbps — comfortably within a 1 Gbps link.
 
-10. **Compare between TDM and TDMA techniques.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 compact it 676 (ET: N/A)]*
+11. **Compare between TDM and TDMA techniques.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 compact it 676 (ET: N/A)]*
 
 Answer:
 
@@ -13604,45 +13713,77 @@ Answer:
    - TDMA is a `multiple-access` technique: the users are physically separate and must be told when to transmit, which is why it needs signalling, power control and timing advance.
    - In GSM, both appear together: TDMA divides each 200 kHz carrier into 8 time slots, and FDMA divides the band into carriers.
 
-11. **Assume a TDMA based communication system having 8 transmission receiver pairs. Each source is sampled at 8KHz. That generates 16bits per sample if two synchronization bits are added to each frame calculate the data rate of TDMA line.** *[BDCCL Assistant Engineer (Network) 2022 compact it 742 (ET: N/A)], [Water Supply and Sewerage Authority (WASA); Assistant Programmer 25.11.2022 compact it 763 (ET: N/A)], [BTCL Assistant Manager (Technical) 2021 compact it 765 (ET: BUET)]*
+12. **(a) Distinguish between Frequency Division Multiplexing (FDM) and Time Division Multiplexing (TDM).** *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 compact it 888 (ET: N/A)]*
 
 Answer:
 
-   Given
-   - Number of transmitter–receiver pairs (sources) = 8
-   - Sampling rate of each source = 8 kHz = 8000 samples per second
-   - Bits per sample = 16
-   - Synchronisation bits per frame = 2
+| Point | Frequency Division Multiplexing (FDM) | Time Division Multiplexing (TDM) |
+|---|---|---|
+| Resource divided | The frequency band | Time |
+| How it shares | Each channel gets a permanent sub-band and transmits continuously | Each channel gets the whole bandwidth, but only in its own time slot |
+| Signal type | Analogue | Digital (mainly) |
+| Simultaneity | All channels transmit at the same time | Only one channel transmits at any instant |
+| Separator | Guard band, measured in hertz | Guard time, measured in seconds |
+| Synchronisation | Not critical | Critical — framing bits keep the receiver aligned |
+| Bandwidth use | Fixed share per user, wasted if the user is idle | Slot wasted if the source is idle (synchronous TDM); statistical TDM avoids this |
+| Efficiency | Lower, because guard bands consume spectrum | Higher |
+| Hardware | Needs modulators, filters and oscillators per channel | Needs accurate timing and buffering |
+| Interference | Crosstalk between adjacent bands | Slot overlap if timing drifts |
+| Example | Radio, TV, cable TV, ADSL | T1/E1, SONET, GSM, ISDN |
 
-   Step 1 — bits contributed by the sources in one frame
-   - Each source puts one sample (16 bits) into each frame.
    ```
-   8 × 16 = 128 bits
+   FDM                              TDM
+   f ^                              f ^
+   f3| CCCCCCCCCCCCCC                 | A B C A B C A B C
+   f2| BBBBBBBBBBBBBB                 |
+   f1| AAAAAAAAAAAAAA                 |
+     +--------------> t               +----------------> t
+   each user owns a frequency      each user owns a time slot
+   ```
+   - One-line summary: FDM shares the spectrum permanently, TDM shares the clock in turns. WDM is FDM applied to light, and OFDM is FDM with orthogonal subcarriers that need no guard band.
+
+   FDM against TDM
+   ![A multiplexer and demultiplexer joined by a single shared link, carrying traffic from several input channels](images/multiplexing-mux-demux.png)
+
+   *FDM divides the **bandwidth**, TDM divides the **time**. FDM suits analogue signals, TDM suits digital ones. (Diagram: GeeksforGeeks, "Multiplexing in Computer Networks".)*
+
+13. **What is Multiplexing? Write about Time division Multiplexing.** *[SPCBL Assistant Maintenance Engineer 20.11.2021 compact it 870 (ET: N/A)]*
+
+Answer:
+
+   What is multiplexing
+   - Multiplexing is sending several independent signals over a single shared communication link, so that an expensive medium is used efficiently.
+   - The device that combines the signals is the multiplexer (MUX); the one that separates them at the far end is the demultiplexer (DEMUX).
+   - Main types: FDM (by frequency), TDM (by time), WDM (by wavelength on fibre), CDM (by code) and OFDM (orthogonal subcarriers).
+   - Purpose: one costly link — a fibre, a leased line, a radio channel — serves many users, which cuts cost per user dramatically.
+
+   Time Division Multiplexing
+   - The link's time is divided into small slots. Each source is given a slot in a repeating cycle, and during its slot it has the entire bandwidth of the link.
+   - One complete cycle through all the sources is a `frame`. A framing bit is added so the receiver can find the slot boundaries and stay synchronised.
+   - The output rate equals the sum of all the input rates, plus overhead.
+
+   ```
+   Input A: a1 a2 a3
+   Input B: b1 b2 b3   ---> | a1 b1 c1 | a2 b2 c2 | a3 b3 c3 |
+   Input C: c1 c2 c3          frame 1     frame 2     frame 3
    ```
 
-   Step 2 — total frame size
-   ```
-   Frame = 128 + 2 sync bits = 130 bits
-   ```
+   Two forms
+   - Synchronous TDM — every source has a reserved slot in every frame, whether or not it has data. Simple and predictable, but empty slots waste bandwidth.
+   - Statistical (asynchronous) TDM — slots are given only to sources with data ready, so each slot must carry an address. Much more efficient with bursty traffic, at the cost of extra overhead and variable delay.
 
-   Step 3 — frame rate
-   - Every source must be sampled 8000 times per second, and each frame carries one sample from each source.
-   ```
-   Frame rate = 8000 frames per second
-   ```
+   Related concepts
+   - Bit interleaving takes one bit per source per frame; character (byte) interleaving takes one byte.
+   - Pulse stuffing equalises sources of slightly different rates by adding dummy bits.
 
-   Step 4 — data rate of the TDMA line
-   ```
-   Data rate = frame size × frame rate
-             = 130 × 8000
-             = 1,040,000 bps
-             = 1.04 Mbps
-   ```
+   - Example: a T-1 line carries 24 voice channels of 64 kbps each. Frame = 24 × 8 + 1 = 193 bits, sent 8000 times a second, giving 1.544 Mbps.
 
-   - Answer: `1.04 Mbps`.
-   - Check: each source alone runs at 16 × 8000 = 128 kbps; eight sources give 1.024 Mbps, and the 2 sync bits add 16 kbps, totalling 1.04 Mbps.
+   Multiplexing in one picture
+   ![A multiplexer merging multiple channels onto one line and a demultiplexer recovering them at the receiving end](images/multiplexing-mux-demux.png)
 
-12. **Two channels, one with a bit rate of 190kbps and another with a bit rate 180 kbps are to be multiplexed using pulse stuffing TDM with no synchronization bits. Answer the following questions: (a) What is the size of a frame in bits? (b) What is the frame rate? (c) What is the duration of a frame? (d) What is the date rate?** *[RAKUB Maintenance Engineer (PO) 05.10.2021 compact it 857 (ET: N/A)]*
+   *Time Division Multiplexing slices the link into repeating time slots and gives each source one slot per frame. (Diagram: GeeksforGeeks, "Multiplexing in Computer Networks".)*
+
+14. **Two channels, one with a bit rate of 190kbps and another with a bit rate 180 kbps are to be multiplexed using pulse stuffing TDM with no synchronization bits. Answer the following questions: (a) What is the size of a frame in bits? (b) What is the frame rate? (c) What is the duration of a frame? (d) What is the date rate?** *[RAKUB Maintenance Engineer (PO) 05.10.2021 compact it 857 (ET: N/A)]*
 
 Answer: In pulse-stuffing TDM, extra dummy bits are added to the slower channel so that both channels run at the same rate as the fastest one.
 
@@ -13682,76 +13823,6 @@ Answer: In pulse-stuffing TDM, extra dummy bits are added to the slower channel 
 | Link data rate | 380 kbps |
 
    - Of the 380 kbps, 10 kbps is stuffing overhead (the difference between 190 and 180 kbps on channel 2), which is the cost of making the rates match.
-
-13. **What is Multiplexing? Write about Time division Multiplexing.** *[SPCBL Assistant Maintenance Engineer 20.11.2021 compact it 870 (ET: N/A)]*
-
-Answer:
-
-   What is multiplexing
-   - Multiplexing is sending several independent signals over a single shared communication link, so that an expensive medium is used efficiently.
-   - The device that combines the signals is the multiplexer (MUX); the one that separates them at the far end is the demultiplexer (DEMUX).
-   - Main types: FDM (by frequency), TDM (by time), WDM (by wavelength on fibre), CDM (by code) and OFDM (orthogonal subcarriers).
-   - Purpose: one costly link — a fibre, a leased line, a radio channel — serves many users, which cuts cost per user dramatically.
-
-   Time Division Multiplexing
-   - The link's time is divided into small slots. Each source is given a slot in a repeating cycle, and during its slot it has the entire bandwidth of the link.
-   - One complete cycle through all the sources is a `frame`. A framing bit is added so the receiver can find the slot boundaries and stay synchronised.
-   - The output rate equals the sum of all the input rates, plus overhead.
-
-   ```
-   Input A: a1 a2 a3
-   Input B: b1 b2 b3   ---> | a1 b1 c1 | a2 b2 c2 | a3 b3 c3 |
-   Input C: c1 c2 c3          frame 1     frame 2     frame 3
-   ```
-
-   Two forms
-   - Synchronous TDM — every source has a reserved slot in every frame, whether or not it has data. Simple and predictable, but empty slots waste bandwidth.
-   - Statistical (asynchronous) TDM — slots are given only to sources with data ready, so each slot must carry an address. Much more efficient with bursty traffic, at the cost of extra overhead and variable delay.
-
-   Related concepts
-   - Bit interleaving takes one bit per source per frame; character (byte) interleaving takes one byte.
-   - Pulse stuffing equalises sources of slightly different rates by adding dummy bits.
-
-   - Example: a T-1 line carries 24 voice channels of 64 kbps each. Frame = 24 × 8 + 1 = 193 bits, sent 8000 times a second, giving 1.544 Mbps.
-
-   Multiplexing in one picture
-   ![A multiplexer merging multiple channels onto one line and a demultiplexer recovering them at the receiving end](images/multiplexing-mux-demux.png)
-
-   *Time Division Multiplexing slices the link into repeating time slots and gives each source one slot per frame. (Diagram: GeeksforGeeks, "Multiplexing in Computer Networks".)*
-
-14. **(a) Distinguish between Frequency Division Multiplexing (FDM) and Time Division Multiplexing (TDM).** *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 compact it 888 (ET: N/A)]*
-
-Answer:
-
-| Point | Frequency Division Multiplexing (FDM) | Time Division Multiplexing (TDM) |
-|---|---|---|
-| Resource divided | The frequency band | Time |
-| How it shares | Each channel gets a permanent sub-band and transmits continuously | Each channel gets the whole bandwidth, but only in its own time slot |
-| Signal type | Analogue | Digital (mainly) |
-| Simultaneity | All channels transmit at the same time | Only one channel transmits at any instant |
-| Separator | Guard band, measured in hertz | Guard time, measured in seconds |
-| Synchronisation | Not critical | Critical — framing bits keep the receiver aligned |
-| Bandwidth use | Fixed share per user, wasted if the user is idle | Slot wasted if the source is idle (synchronous TDM); statistical TDM avoids this |
-| Efficiency | Lower, because guard bands consume spectrum | Higher |
-| Hardware | Needs modulators, filters and oscillators per channel | Needs accurate timing and buffering |
-| Interference | Crosstalk between adjacent bands | Slot overlap if timing drifts |
-| Example | Radio, TV, cable TV, ADSL | T1/E1, SONET, GSM, ISDN |
-
-   ```
-   FDM                              TDM
-   f ^                              f ^
-   f3| CCCCCCCCCCCCCC                 | A B C A B C A B C
-   f2| BBBBBBBBBBBBBB                 |
-   f1| AAAAAAAAAAAAAA                 |
-     +--------------> t               +----------------> t
-   each user owns a frequency      each user owns a time slot
-   ```
-   - One-line summary: FDM shares the spectrum permanently, TDM shares the clock in turns. WDM is FDM applied to light, and OFDM is FDM with orthogonal subcarriers that need no guard band.
-
-   FDM against TDM
-   ![A multiplexer and demultiplexer joined by a single shared link, carrying traffic from several input channels](images/multiplexing-mux-demux.png)
-
-   *FDM divides the **bandwidth**, TDM divides the **time**. FDM suits analogue signals, TDM suits digital ones. (Diagram: GeeksforGeeks, "Multiplexing in Computer Networks".)*
 
 15. **TDM math: rate= 1.536 Mbps, message size= 960000, Slot=32, end to end circuit Switch time=800ms, calculate transfer time.** *[Sonali Bank Ltd. Officer IT 2021 compact it 910 (ET: N/A)]*
 
@@ -13909,6 +13980,8 @@ Answer: The figure was not printed with the question. The standard version of th
 
 ### Off-topic Math Problem (1)
 
+#### Previous Year Questions (1)
+
 1. **What are the propagation time and the transmission time for a 2.5-Kbyte message and if the bandwidth of the network is 1Gbps? Assume that the distance between the sender and the receiver is 12,000 km and that light travels at 2.4*10^8 m/s.** *[ICB Asset Management Company Ltd Assistant Programmer; Date: 01 January 2024 Exam taker: FBS, DU; Marks: Non:50 Tech:50 [bitbox it book 317]]*
 
 Answer:
@@ -13932,10 +14005,23 @@ Answer:
 
 ## Network Address Translation (NAT) (18)
 
-
 ### NAT & PAT (14)
 
-1. **Network Address Translation (NAT) maps internal networks to the public internet.**
+#### Previous Year Questions (14)
+
+1. **What is Port Address Translation (PAT) and how does it work?** *[Combined Bank Assistant Network Engineer 16-10-2026]*
+
+    Answer: Port Address Translation (PAT), also known as NAT Overload, is an extension of Network Address Translation that maps multiple private IP addresses to a single public IP address by assigning unique Layer 4 source port numbers to each session.
+
+    - How PAT Works:
+      - Step 1 (Outbound Request): When internal client PC1 (192.168.1.10:5000) sends a packet to an internet server, the router intercepts the packet.
+      - Step 2 (Translation & Table Entry): The router replaces the private IP and source port with its own public IP and an assigned unique external port (e.g., 203.0.113.1:60001), saving this mapping into its NAT translation table.
+      - Step 3 (Inbound Response): When the web server replies to 203.0.113.1:60001, the router inspects the destination port, looks up port 60001 in its NAT table, translates it back to 192.168.1.10:5000, and forwards the packet to PC1.
+    - Benefits:
+      - Conserves scarce IPv4 public addresses (thousands of internal devices can share a single public IP).
+      - Provides an inherent security barrier because incoming unsolicited traffic cannot reach internal private IPs without an active state table entry.
+
+2. **Network Address Translation (NAT) maps internal networks to the public internet.**
    * (a) Explain the historical IP addressing limitation that made NAT a necessity globally.
    * (b) Explain the step-by-step logical translation process that occurs at a branch router when an internal employee (IP 192.168.1.5) sends a web request to an external server, and how the router correctly handles the returning response packet. *[Combined Bank Officer (IT) 09.05.2026 debug it (ET: N/A)]*
 
@@ -14001,7 +14087,7 @@ Answer:
 
    - The port number is the key: hundreds of internal hosts share one public address because each conversation gets a different source port, and that port identifies the return path. This form of NAT is called `PAT` or NAT overload.
 
-2. **Connection between Public IP to Private IP is called __________.** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1451 (ET: N/A)]*
+3. **Connection between Public IP to Private IP is called __________.** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1451 (ET: N/A)]*
 
 Answer: The mapping between a public IP address and a private IP address is called `NAT — Network Address Translation`.
 
@@ -14019,7 +14105,49 @@ Types
    - The specific variant that lets many hosts share a single public address is `PAT (Port Address Translation)`, also called NAT overload. It is what every home router does.
    - Related term: `port forwarding` is static NAT applied to a single port, used to expose an internal service to the internet.
 
-3. **What is NAT? Explain with topological diagram.** *[Sylhet Gas Field Limited (SGFL) Assistant Engineer (IT) 2023 compact it 589 (ET: BUET)]*
+4. **Explain NAT? Differenc between IPv4 and IPv6.** *[RAKUB Assistant Network System Engineer 03.11.2023 compact it 549 (ET: BIBM)]*
+
+Answer:
+
+   (a) NAT
+   - Network Address Translation rewrites the IP addresses in packet headers as they cross a router, so that hosts with private RFC 1918 addresses can reach the public internet.
+   - Outbound, the router replaces the private source address (and, with PAT, the source port) with its own public address and records the mapping in a translation table. Inbound, it uses that table to restore the original private address.
+   - It exists because IPv4 has only 4.3 billion addresses and they ran out; NAT lets hundreds of hosts share one.
+
+Types
+
+| Type | Mapping | Use |
+|---|---|---|
+| Static NAT | One to one, permanent | A server reachable from the internet |
+| Dynamic NAT | Many to a pool | Shared public address block |
+| PAT / overload | Many to one, by port number | Home and office routers |
+
+   - Advantages: conserves addresses, hides internal topology, allows internal renumbering freely.
+   - Drawbacks: breaks end-to-end connectivity, complicates VoIP, peer-to-peer and IPsec, needs ALGs for FTP and SIP, and adds state and CPU load to the router.
+
+(b) IPv4 vs IPv6
+
+| Point | IPv4 | IPv6 |
+|---|---|---|
+| Address size | 32 bits | 128 bits |
+| Address space | ≈ 4.3 billion | ≈ 3.4 × 10^38 |
+| Notation | 192.168.1.1 | 2001:db8::1 |
+| Header | 20–60 bytes, 13 fields | 40 bytes fixed, 8 fields |
+| Checksum | Present | Removed |
+| Fragmentation | Sender or any router | Source only |
+| Configuration | Manual or DHCP | SLAAC or DHCPv6 |
+| Broadcast | Yes | None — multicast replaces it |
+| Address types | Unicast, multicast, broadcast | Unicast, multicast, anycast |
+| Address resolution | ARP | Neighbour Discovery (ICMPv6) |
+| IPsec | Optional | Built in |
+| `NAT` | `Essential` | `Not needed` |
+| QoS | ToS field | Traffic Class + Flow Label |
+| Loopback | 127.0.0.1 | ::1 |
+| Typical LAN prefix | /24 | /64 |
+
+   - The connection between the two answers: NAT exists only because IPv4 addresses are scarce. IPv6 removes the scarcity, so NAT becomes unnecessary and true end-to-end connectivity is restored.
+
+5. **What is NAT? Explain with topological diagram.** *[Sylhet Gas Field Limited (SGFL) Assistant Engineer (IT) 2023 compact it 589 (ET: BUET)]*
 
 Answer:
 
@@ -14078,49 +14206,7 @@ Types of NAT
 
    *Everything on the left of the router is private and invisible from the internet; everything on the right sees only the router's single public address. The translation table is what lets the replies find their way back. (Diagram: GeeksforGeeks, "Network Address Translation (NAT)".)*
 
-4. **Explain NAT? Differenc between IPv4 and IPv6.** *[RAKUB Assistant Network System Engineer 03.11.2023 compact it 549 (ET: BIBM)]*
-
-Answer:
-
-   (a) NAT
-   - Network Address Translation rewrites the IP addresses in packet headers as they cross a router, so that hosts with private RFC 1918 addresses can reach the public internet.
-   - Outbound, the router replaces the private source address (and, with PAT, the source port) with its own public address and records the mapping in a translation table. Inbound, it uses that table to restore the original private address.
-   - It exists because IPv4 has only 4.3 billion addresses and they ran out; NAT lets hundreds of hosts share one.
-
-Types
-
-| Type | Mapping | Use |
-|---|---|---|
-| Static NAT | One to one, permanent | A server reachable from the internet |
-| Dynamic NAT | Many to a pool | Shared public address block |
-| PAT / overload | Many to one, by port number | Home and office routers |
-
-   - Advantages: conserves addresses, hides internal topology, allows internal renumbering freely.
-   - Drawbacks: breaks end-to-end connectivity, complicates VoIP, peer-to-peer and IPsec, needs ALGs for FTP and SIP, and adds state and CPU load to the router.
-
-(b) IPv4 vs IPv6
-
-| Point | IPv4 | IPv6 |
-|---|---|---|
-| Address size | 32 bits | 128 bits |
-| Address space | ≈ 4.3 billion | ≈ 3.4 × 10^38 |
-| Notation | 192.168.1.1 | 2001:db8::1 |
-| Header | 20–60 bytes, 13 fields | 40 bytes fixed, 8 fields |
-| Checksum | Present | Removed |
-| Fragmentation | Sender or any router | Source only |
-| Configuration | Manual or DHCP | SLAAC or DHCPv6 |
-| Broadcast | Yes | None — multicast replaces it |
-| Address types | Unicast, multicast, broadcast | Unicast, multicast, anycast |
-| Address resolution | ARP | Neighbour Discovery (ICMPv6) |
-| IPsec | Optional | Built in |
-| `NAT` | `Essential` | `Not needed` |
-| QoS | ToS field | Traffic Class + Flow Label |
-| Loopback | 127.0.0.1 | ::1 |
-| Typical LAN prefix | /24 | /64 |
-
-   - The connection between the two answers: NAT exists only because IPv4 addresses are scarce. IPv6 removes the scarcity, so NAT becomes unnecessary and true end-to-end connectivity is restored.
-
-5. **What is NAT? Write down the list of private IP address.** *[Telephone Shilpa Sangstha Ltd. (TSS) Assistant Programmer 2022 compact it 717 (ET: N/A)]*
+6. **What is NAT? Write down the list of private IP address.** *[Telephone Shilpa Sangstha Ltd. (TSS) Assistant Programmer 2022 compact it 717 (ET: N/A)]*
 
 Answer:
 
@@ -14142,7 +14228,7 @@ List of private IP addresses (RFC 1918)
    - Related reserved ranges that are also non-routable: `169.254.0.0/16` (APIPA link-local, self-assigned when DHCP fails), `127.0.0.0/8` (loopback) and `100.64.0.0/10` (carrier-grade NAT space).
    - Common mistake to avoid: only 172.16 through 172.31 is private. 172.15.x.x and 172.32.x.x are public.
 
-6. **Briefly explain Network Address Translation (NAT).** *[IDRA Assistant Network Administrator 2022 compact it 727 (ET: N/A)]*
+7. **Briefly explain Network Address Translation (NAT).** *[IDRA Assistant Network Administrator 2022 compact it 727 (ET: N/A)]*
 
 Answer: Network Address Translation is the technique by which a router rewrites the IP addresses in a packet's header as it crosses the boundary between a private network and the internet.
 
@@ -14168,7 +14254,106 @@ Types
 
    - IPv6 removes the need for NAT entirely, since addresses are no longer scarce.
 
-7. **(i) Network Address Translation (NAT) ছবি সহ ব্যাখ্যা করুন।** *[BPSC Assistant Programmer (Ministry of Commerce) 2021 compact it 787 (ET: N/A)]*
+8. **Why do we need NAT? Draw a topology diagram to explain NAT.** *[RAKUB Network System Engineer (PO) 10.10.2021 compact it 841 (ET: N/A)]*
+
+Answer:
+
+   Why we need NAT
+   - `IPv4 addresses ran out.` The 32-bit space gives about 4.3 billion addresses, and classful allocation wasted most of them. IANA exhausted its pool in February 2011, while the number of connected devices kept multiplying.
+   - `Private addresses cannot be routed on the internet.` RFC 1918 ranges are reusable by everyone precisely because internet routers discard them, so they must be translated before leaving the organisation.
+   - `Cost.` Public addresses are leased from an ISP; NAT lets one address serve hundreds of hosts.
+   - `Security and privacy.` The internal addressing and topology are hidden, and unsolicited inbound packets have no translation entry, so they are dropped.
+   - `Administrative flexibility.` Internal renumbering, changing ISP, or merging two networks using the same private range are all handled without touching internal hosts.
+
+   Topology diagram
+   ```
+      INSIDE (private)                                OUTSIDE (public)
+
+     +---------------+
+     | PC1           |
+     | 192.168.1.10  |\
+     +---------------+ \
+                        \   +------------------------------+
+     +---------------+    \  |        NAT ROUTER            |
+     | PC2           |-----+-| inside  192.168.1.1 (e0)     |
+     | 192.168.1.11  |    /  | outside 203.0.113.5 (s0)     |======> INTERNET
+     +---------------+   /   |                              |
+                        /    |  translation table maps      |
+     +---------------+  /    |  private:port <-> public:port |
+     | PC3           | /     +------------------------------+
+     | 192.168.1.12  |/
+     +---------------+
+   ```
+
+   Packet flow
+   ```
+   Outbound
+     PC1 sends   : src 192.168.1.10:51000  dst 93.184.216.34:80
+     Router sends: src 203.0.113.5:62001   dst 93.184.216.34:80
+
+   Inbound
+     Server sends: src 93.184.216.34:80    dst 203.0.113.5:62001
+     Router sends: src 93.184.216.34:80    dst 192.168.1.10:51000
+   ```
+
+Translation table
+
+| Inside local | Inside global | Outside global |
+|---|---|---|
+| 192.168.1.10:51000 | 203.0.113.5:62001 | 93.184.216.34:80 |
+| 192.168.1.11:49500 | 203.0.113.5:62002 | 142.250.190.78:443 |
+| 192.168.1.12:52310 | 203.0.113.5:62003 | 8.8.8.8:53 |
+
+   - The unique source port is what makes many-to-one sharing possible; the router uses it to identify which internal host a reply belongs to.
+
+9. **What is PAT? How does a network PAT work?** *[RAKUB Network System Engineer (PO) 10.10.2021 compact it 841 (ET: N/A)]*
+
+Answer:
+
+   What is PAT
+   - PAT (Port Address Translation), also called `NAT overload`, is the form of NAT in which `many private IP addresses share a single public IP address`, distinguished by using a different source port number for each conversation.
+   - It is the variant used by virtually every home and small office router, and it is the reason one public address from an ISP can serve an entire building.
+
+   How PAT works, step by step
+
+   - Step 1 — an internal host sends a packet:
+   ```
+   src 192.168.1.10 : 51000    dst 93.184.216.34 : 80
+   ```
+   - Step 2 — the router receives it on the inside interface and sees a private source address.
+   - Step 3 — it replaces the source with its own public address and a `unique source port` from its pool (1024-65535):
+   ```
+   src 203.0.113.5 : 62001     dst 93.184.216.34 : 80
+   ```
+   - Step 4 — records the mapping (keyed by that port), recalculates checksums, forwards.
+   - Step 5 — reply arrives at 203.0.113.5:62001; router looks up port 62001 and rewrites the destination back to 192.168.1.10:51000.
+   - Step 6 — entry removed on connection close or idle timeout.
+
+Translation table
+
+| Inside local | Inside global | Outside global |
+|---|---|---|
+| 192.168.1.10:51000 | 203.0.113.5:`62001` | 93.184.216.34:80 |
+| 192.168.1.11:51000 | 203.0.113.5:`62002` | 93.184.216.34:80 |
+| 192.168.1.12:44120 | 203.0.113.5:`62003` | 142.250.190.78:443 |
+
+   - Note rows 1 and 2: both hosts happened to choose the same source port 51000, but the router allocated different global ports, so the replies are never confused. This port allocation is the whole trick.
+
+NAT vs PAT
+
+| Point | NAT (static or dynamic) | PAT (overload) |
+|---|---|---|
+| Mapping | One to one, or many to a pool | Many to one |
+| Uses port numbers | No | Yes — this is the key difference |
+| Public addresses needed | One per concurrent host | Just one |
+| Address saving | Limited | Very large |
+| Cost | Higher | Lowest |
+| Typical use | Servers, address pools | Home and office internet access |
+
+   - Capacity: ~64,000 ports available, so one public address can support thousands of simultaneous connections in practice.
+   - Limitation: an internal host can't be reached from outside unless a `port forwarding` rule (static PAT) is configured.
+
+10. **(i) Network Address Translation (NAT) ছবি সহ ব্যাখ্যা করুন।** *[BPSC Assistant Programmer (Ministry of Commerce) 2021 compact it 787 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.)
 
@@ -14228,7 +14413,7 @@ Translation table
 
    *ভেতরের প্রাইভেট ঠিকানা বাইরে যাওয়ার সময় রাউটারের পাবলিক ঠিকানায় বদলে যায়, আর ফেরার পথে অনুবাদ টেবিল দেখে আবার সঠিক কম্পিউটারে পৌঁছে দেওয়া হয়। (Diagram: GeeksforGeeks, "Network Address Translation (NAT)".)*
 
-8. **(b) What is NAT? Mention its advantages.** *[BPSC Workshop Maintenance Engineer (CSE) 2021 compact it 794 (ET: N/A)]*
+11. **(b) What is NAT? Mention its advantages.** *[BPSC Workshop Maintenance Engineer (CSE) 2021 compact it 794 (ET: N/A)]*
 
 Answer:
 
@@ -14253,7 +14438,7 @@ Answer:
    Disadvantages, for completeness
    - Breaks end-to-end connectivity, complicating peer-to-peer, VoIP and gaming; interferes with IPsec; needs ALGs for FTP and SIP; adds CPU load and state to the router; and makes it hard to attribute external traffic to a specific internal host.
 
-9. **(a) Why do we need NAT? What are its advantages? Draw a topology diagram to explain NAT.** *[BPSC Sub-Assistant Engineer (Ministry of Agriculture) 2021 compact it 799 (ET: N/A)]*
+12. **(a) Why do we need NAT? What are its advantages? Draw a topology diagram to explain NAT.** *[BPSC Sub-Assistant Engineer (Ministry of Agriculture) 2021 compact it 799 (ET: N/A)]*
 
 Answer:
 
@@ -14306,106 +14491,7 @@ Translation table
 
    *NAT exists because IPv4 ran out of addresses: one public address can serve a whole office. The side effect — hiding the internal hosts — is also a modest security benefit. (Diagram: GeeksforGeeks, "Network Address Translation (NAT)".)*
 
-10. **Why do we need NAT? Draw a topology diagram to explain NAT.** *[RAKUB Network System Engineer (PO) 10.10.2021 compact it 841 (ET: N/A)]*
-
-Answer:
-
-   Why we need NAT
-   - `IPv4 addresses ran out.` The 32-bit space gives about 4.3 billion addresses, and classful allocation wasted most of them. IANA exhausted its pool in February 2011, while the number of connected devices kept multiplying.
-   - `Private addresses cannot be routed on the internet.` RFC 1918 ranges are reusable by everyone precisely because internet routers discard them, so they must be translated before leaving the organisation.
-   - `Cost.` Public addresses are leased from an ISP; NAT lets one address serve hundreds of hosts.
-   - `Security and privacy.` The internal addressing and topology are hidden, and unsolicited inbound packets have no translation entry, so they are dropped.
-   - `Administrative flexibility.` Internal renumbering, changing ISP, or merging two networks using the same private range are all handled without touching internal hosts.
-
-   Topology diagram
-   ```
-      INSIDE (private)                                OUTSIDE (public)
-
-     +---------------+
-     | PC1           |
-     | 192.168.1.10  |\
-     +---------------+ \
-                        \   +------------------------------+
-     +---------------+    \  |        NAT ROUTER            |
-     | PC2           |-----+-| inside  192.168.1.1 (e0)     |
-     | 192.168.1.11  |    /  | outside 203.0.113.5 (s0)     |======> INTERNET
-     +---------------+   /   |                              |
-                        /    |  translation table maps      |
-     +---------------+  /    |  private:port <-> public:port |
-     | PC3           | /     +------------------------------+
-     | 192.168.1.12  |/
-     +---------------+
-   ```
-
-   Packet flow
-   ```
-   Outbound
-     PC1 sends   : src 192.168.1.10:51000  dst 93.184.216.34:80
-     Router sends: src 203.0.113.5:62001   dst 93.184.216.34:80
-
-   Inbound
-     Server sends: src 93.184.216.34:80    dst 203.0.113.5:62001
-     Router sends: src 93.184.216.34:80    dst 192.168.1.10:51000
-   ```
-
-Translation table
-
-| Inside local | Inside global | Outside global |
-|---|---|---|
-| 192.168.1.10:51000 | 203.0.113.5:62001 | 93.184.216.34:80 |
-| 192.168.1.11:49500 | 203.0.113.5:62002 | 142.250.190.78:443 |
-| 192.168.1.12:52310 | 203.0.113.5:62003 | 8.8.8.8:53 |
-
-   - The unique source port is what makes many-to-one sharing possible; the router uses it to identify which internal host a reply belongs to.
-
-11. **What is PAT? How does a network PAT work?** *[RAKUB Network System Engineer (PO) 10.10.2021 compact it 841 (ET: N/A)]*
-
-Answer:
-
-   What is PAT
-   - PAT (Port Address Translation), also called `NAT overload`, is the form of NAT in which `many private IP addresses share a single public IP address`, distinguished by using a different source port number for each conversation.
-   - It is the variant used by virtually every home and small office router, and it is the reason one public address from an ISP can serve an entire building.
-
-   How PAT works, step by step
-
-   - Step 1 — an internal host sends a packet:
-   ```
-   src 192.168.1.10 : 51000    dst 93.184.216.34 : 80
-   ```
-   - Step 2 — the router receives it on the inside interface and sees a private source address.
-   - Step 3 — it replaces the source with its own public address and a `unique source port` from its pool (1024-65535):
-   ```
-   src 203.0.113.5 : 62001     dst 93.184.216.34 : 80
-   ```
-   - Step 4 — records the mapping (keyed by that port), recalculates checksums, forwards.
-   - Step 5 — reply arrives at 203.0.113.5:62001; router looks up port 62001 and rewrites the destination back to 192.168.1.10:51000.
-   - Step 6 — entry removed on connection close or idle timeout.
-
-Translation table
-
-| Inside local | Inside global | Outside global |
-|---|---|---|
-| 192.168.1.10:51000 | 203.0.113.5:`62001` | 93.184.216.34:80 |
-| 192.168.1.11:51000 | 203.0.113.5:`62002` | 93.184.216.34:80 |
-| 192.168.1.12:44120 | 203.0.113.5:`62003` | 142.250.190.78:443 |
-
-   - Note rows 1 and 2: both hosts happened to choose the same source port 51000, but the router allocated different global ports, so the replies are never confused. This port allocation is the whole trick.
-
-NAT vs PAT
-
-| Point | NAT (static or dynamic) | PAT (overload) |
-|---|---|---|
-| Mapping | One to one, or many to a pool | Many to one |
-| Uses port numbers | No | Yes — this is the key difference |
-| Public addresses needed | One per concurrent host | Just one |
-| Address saving | Limited | Very large |
-| Cost | Higher | Lowest |
-| Typical use | Servers, address pools | Home and office internet access |
-
-   - Capacity: ~64,000 ports available, so one public address can support thousands of simultaneous connections in practice.
-   - Limitation: an internal host can't be reached from outside unless a `port forwarding` rule (static PAT) is configured.
-
-12. **What is NAT?** *[BREB Assistant Hardware & Network Engineer 2019 compact it 1124 (ET: BREB)]*
+13. **What is NAT?** *[BREB Assistant Hardware & Network Engineer 2019 compact it 1124 (ET: BREB)]*
 
 Answer: NAT (Network Address Translation) is the process by which a router rewrites the IP addresses in a packet's header as it passes between a private network and the public internet.
 
@@ -14432,7 +14518,7 @@ Types
 
    - IPv6, with 3.4 × 10^38 addresses, removes the need for NAT altogether.
 
-13. **Show the translation process of a NAT Box.** *[Agrani Bank Ltd. Officer (ICT) 2017 compact it 1224 (ET: N/A)]*
+14. **Show the translation process of a NAT Box.** *[Agrani Bank Ltd. Officer (ICT) 2017 compact it 1224 (ET: N/A)]*
 
 Answer: The NAT box (router) sits between the private network and the internet and rewrites addresses in both directions, using a translation table to keep track.
 
@@ -14488,83 +14574,11 @@ Translation table structure
 
    *Trace one packet across the box in each direction and the whole idea becomes obvious: out goes private→public, back comes public→private, with the table as the memory in between. (Diagram: GeeksforGeeks, "Network Address Translation (NAT)".)*
 
-
-14. **What is Port Address Translation (PAT) and how does it work?** *[Combined Bank Assistant Network Engineer 16-10-2026]*
-
-    Answer: Port Address Translation (PAT), also known as NAT Overload, is an extension of Network Address Translation that maps multiple private IP addresses to a single public IP address by assigning unique Layer 4 source port numbers to each session.
-
-    - How PAT Works:
-      - Step 1 (Outbound Request): When internal client PC1 (192.168.1.10:5000) sends a packet to an internet server, the router intercepts the packet.
-      - Step 2 (Translation & Table Entry): The router replaces the private IP and source port with its own public IP and an assigned unique external port (e.g., 203.0.113.1:60001), saving this mapping into its NAT translation table.
-      - Step 3 (Inbound Response): When the web server replies to 203.0.113.1:60001, the router inspects the destination port, looks up port 60001 in its NAT table, translates it back to 192.168.1.10:5000, and forwards the packet to PC1.
-    - Benefits:
-      - Conserves scarce IPv4 public addresses (thousands of internal devices can share a single public IP).
-      - Provides an inherent security barrier because incoming unsolicited traffic cannot reach internal private IPs without an active state table entry.
-
 ### Off-topic (English/GK/math) (4)
 
-1. **Read the following passage and answer the questions that follow:** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 329-330]]*
-“The acquisition of knowledge is one of the most essential things of life. Man is not only a being, he is a being with mind, conscience and intelligence. These faculties of his mind can be made to grow and develop only with patience and knowledge. Where the universe is concerned, knowledge means knowing man, nature and the universe and their relationship. Man is born ignorant of the knowledge of the world. But he can attain it through learning and education. If man is capable of it in the future, he must attain the truth from man himself. Will he use his power cleverly? Philosophy should make it known that the truth can be revealed only when the tyranny of prejudice and blind traditions is broken away. And if philosophy can help us feel the value of true things, then it can bring light into a world of darkness.” Questions: (2 \times 5 = 10) (a) Why is the acquisition of knowledge essential? (b) How can knowledge grow? (c) Who is the being with mind, conscience and intelligence? (d) Where does the future danger to man come from? (e) How can philosophy bring light into a world of darkness?
+#### Previous Year Questions (4)
 
-Answer:
-   - (a) The acquisition of knowledge is essential because it develops and enriches the human mind, conscience, and intelligence, enabling man to understand nature, the universe, and fundamental human relationships.
-   - (b) Knowledge grows and develops through patient learning, education, and continuous inquiry.
-   - (c) Man (the human being) is the unique being endowed with mind, conscience, and intelligence.
-   - (d) The future danger comes from whether man will use his acquired power and knowledge cleverly or fall victim to blind traditions and misuse of power.
-   - (e) Philosophy brings light into a world of darkness by breaking away the tyranny of prejudices and blind traditions, revealing truth, and illuminating the value of true things.
-
-2. **জাতীয় ক্রীড়া পরিষদ (National Sports Council) কী? এর দায়িত্ব কী?** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 330]]*
-
-Answer: (এটি সাধারণ জ্ঞানের প্রশ্ন, নেটওয়ার্কিং-এর ফাইলে ভুল করে এসেছে।)
-
-   জাতীয় ক্রীড়া পরিষদ (National Sports Council — NSC) কী
-   - জাতীয় ক্রীড়া পরিষদ হলো **যুব ও ক্রীড়া মন্ত্রণালয়ের** অধীনস্থ বাংলাদেশের ক্রীড়াক্ষেত্রের **সর্বোচ্চ নিয়ন্ত্রণকারী, সমন্বয়কারী ও নির্বাহী সংবিধিবদ্ধ (statutory) সরকারি সংস্থা**।
-   - স্বাধীনতার পর ১৯৭২ সালে গঠিত **বাংলাদেশ ক্রীড়া নিয়ন্ত্রণ বোর্ড (Bangladesh Sports Control Board)**-কে **১৯৭৪ সালে** আইনের মাধ্যমে জাতীয় ক্রীড়া পরিষদে রূপান্তর করা হয়।
-   - বর্তমান আইনি ভিত্তি **জাতীয় ক্রীড়া পরিষদ আইন, ২০১৮** (পরবর্তীতে সংশোধিত)। পরিষদের সভাপতি থাকেন যুব ও ক্রীড়া বিষয়ক মন্ত্রী/উপদেষ্টা।
-   - দেশের প্রায় ৪০-এর বেশি ক্রীড়া ফেডারেশন ও অ্যাসোসিয়েশন এর অধীনে কাজ করে।
-
-   প্রধান দায়িত্ব ও কার্যাবলি
-
-| # | দায়িত্ব | ব্যাখ্যা |
-|---|---|---|
-| ১ | ফেডারেশন নিয়ন্ত্রণ | দেশের সব ক্রীড়া ফেডারেশন, অ্যাসোসিয়েশন ও ক্রীড়া সংস্থার কার্যক্রম নিয়ন্ত্রণ, তাদের স্বীকৃতি প্রদান এবং বার্ষিক বাজেট বরাদ্দ |
-| ২ | অবকাঠামো | বিভাগ ও জেলা পর্যায়ের স্টেডিয়াম, জিমনেসিয়াম, সুইমিংপুল ও ক্রীড়া কমপ্লেক্স নির্মাণ, সংস্কার ও রক্ষণাবেক্ষণ |
-| ৩ | খেলোয়াড় তৈরি | তৃণমূল থেকে জাতীয় পর্যায় পর্যন্ত প্রতিভা অন্বেষণ, বাছাই ও নিয়মিত প্রশিক্ষণ কার্যক্রম পরিচালনা |
-| ৪ | আন্তর্জাতিক অংশগ্রহণ | অলিম্পিক, এশিয়ান গেমস, এসএ গেমস প্রভৃতিতে অংশগ্রহণকারী জাতীয় দলের লজিস্টিক ও আর্থিক সহায়তা নিশ্চিত করা |
-| ৫ | নীতি ও সমন্বয় | জাতীয় ক্রীড়ানীতি বাস্তবায়ন, ফেডারেশনগুলোর মধ্যে সমন্বয়, বিরোধ নিষ্পত্তি এবং প্রয়োজনে অ্যাডহক কমিটি গঠন |
-
-   মনে রাখার মতো
-   - সংক্ষিপ্ত সংজ্ঞা: **যুব ও ক্রীড়া মন্ত্রণালয়ের অধীনে দেশের ক্রীড়াঙ্গনের শীর্ষ নিয়ন্ত্রক সংস্থা, প্রতিষ্ঠা ১৯৭৪।**
-   - জাতীয় ক্রীড়া পরিষদ (NSC) আর **বাংলাদেশ অলিম্পিক অ্যাসোসিয়েশন (BOA)** এক নয় — NSC সরকারি সংস্থা, BOA আন্তর্জাতিক অলিম্পিক কমিটির অধীন বেসরকারি সংগঠন।
-   - সদর দপ্তর ঢাকায়, বঙ্গবন্ধু জাতীয় স্টেডিয়াম চত্বরে।
-
-3. **NATO কী? এর সদস্য রাষ্ট্রসমূহের মধ্যে বর্তমান বিশ্ব প্রেক্ষাপটে কী ধরনের বিভক্তি লক্ষ্য করা যায়?** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 330]]*
-
-Answer: (এটি আন্তর্জাতিক বিষয়াবলির প্রশ্ন, নেটওয়ার্কিং-এর ফাইলে ভুল করে এসেছে।)
-
-   ন্যাটো (NATO — North Atlantic Treaty Organization) কী
-   - এটি উত্তর আমেরিকা ও ইউরোপের দেশগুলোর একটি **যৌথ রাজনৈতিক ও সামরিক প্রতিরক্ষা জোট**।
-   - প্রতিষ্ঠা: **৪ এপ্রিল ১৯৪৯**, ওয়াশিংটন চুক্তির (North Atlantic Treaty) মাধ্যমে। সদর দপ্তর: **ব্রাসেলস, বেলজিয়াম**।
-   - প্রতিষ্ঠার মূল উদ্দেশ্য ছিল শীতল যুদ্ধের সময় সোভিয়েত সম্প্রসারণ ঠেকানো।
-   - **সদস্য সংখ্যা ৩২** (২০২৬ সাল পর্যন্ত)। সর্বশেষ দুই সদস্য — **ফিনল্যান্ড (২০২৩)** ও **সুইডেন (৭ মার্চ ২০২৪)**।
-   - মূল ভিত্তি **অনুচ্ছেদ ৫ (Article 5)** — এক সদস্যের উপর আক্রমণ মানে সব সদস্যের উপর আক্রমণ। এটি ইতিহাসে মাত্র **একবার** প্রয়োগ হয়েছে, ২০০১ সালের ১১ সেপ্টেম্বর যুক্তরাষ্ট্রে হামলার পর।
-
-   বর্তমান বিশ্ব প্রেক্ষাপটে সদস্য রাষ্ট্রসমূহের মধ্যে বিভক্তি
-
-| # | বিভক্তির ক্ষেত্র | বিবরণ |
-|---|---|---|
-| ১ | **প্রতিরক্ষা ব্যয় বণ্টন** | জিডিপির ন্যূনতম ২% প্রতিরক্ষায় ব্যয়ের লক্ষ্যমাত্রা অনেক ইউরোপীয় সদস্য পূরণ করে না। যুক্তরাষ্ট্র দীর্ঘদিন ধরে অভিযোগ করে আসছে যে জোটের ব্যয়ভার অসমভাবে তার উপরেই পড়ছে। |
-| ২ | **ইউক্রেন যুদ্ধের কৌশল** | পোল্যান্ড ও বাল্টিক রাষ্ট্রগুলো (রাশিয়ার সীমান্তবর্তী) দূরপাল্লার ভারী অস্ত্র সরবরাহ ও কঠোর অবস্থানের পক্ষে; জার্মানি, ফ্রান্সসহ কিছু পশ্চিম ইউরোপীয় দেশ যুদ্ধ ছড়িয়ে পড়ার আশঙ্কায় অনেক বেশি সতর্ক। |
-| ৩ | **রাশিয়ার সঙ্গে জ্বালানি ও দ্বিপাক্ষিক সম্পর্ক** | হাঙ্গেরি ও তুরস্ক রাশিয়ার সঙ্গে স্বতন্ত্র সম্পর্ক বজায় রেখেছে; নতুন সদস্য অন্তর্ভুক্তি অনুমোদনে এরা দীর্ঘ সময় বিলম্ব করেছে, যা জোটের সর্বসম্মত সিদ্ধান্ত গ্রহণকে কঠিন করে তোলে। |
-| ৪ | **কৌশলগত স্বায়ত্তশাসন বনাম যুক্তরাষ্ট্রনির্ভরতা** | ফ্রান্সের নেতৃত্বে একটি অংশ চায় ইউরোপের নিজস্ব প্রতিরক্ষা সক্ষমতা; পূর্ব ইউরোপের দেশগুলো মনে করে যুক্তরাষ্ট্রের নিরাপত্তা নিশ্চয়তার কোনো বিকল্প নেই। |
-| ৫ | **অগ্রাধিকারের ভিন্নতা** | উত্তর ও পূর্বের সদস্যদের প্রধান উদ্বেগ রাশিয়া; দক্ষিণের সদস্যদের (ইতালি, স্পেন, গ্রিস) উদ্বেগ ভূমধ্যসাগরীয় অভিবাসন ও সন্ত্রাসবাদ। ফলে সম্পদ বণ্টন নিয়ে মতভেদ থাকে। |
-
-   মনে রাখার মতো
-   - ন্যাটোর সব সিদ্ধান্ত **সর্বসম্মতিক্রমে (consensus)** হয় — একটি সদস্য আপত্তি জানালেই সিদ্ধান্ত আটকে যায়। এ কারণেই উপরের বিভক্তিগুলো বাস্তবে এত প্রভাব ফেলে।
-   - বিপরীত জোট ছিল **ওয়ারশ প্যাক্ট (১৯৫৫–১৯৯১)**।
-   - বাংলাদেশ ন্যাটোর সদস্য নয়; বাংলাদেশ **জোটনিরপেক্ষ আন্দোলনের (NAM)** সদস্য।
-
-4. **Prove that n^2 < 2^n, for all natural number n \ge 5.** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 398]]*
+1. **Prove that n^2 < 2^n, for all natural number n \ge 5.** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 398]]*
 
 Answer:
    We prove the inequality $n^2 < 2^n$ for all natural numbers $n \ge 5$ by Mathematical Induction.
@@ -14592,7 +14606,70 @@ Answer:
    Conclusion:
    - By the Principle of Mathematical Induction, $n^2 < 2^n$ is true for all natural numbers $n \ge 5$.
 
+2. **Read the following passage and answer the questions that follow:** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 329-330]]*
+“The acquisition of knowledge is one of the most essential things of life. Man is not only a being, he is a being with mind, conscience and intelligence. These faculties of his mind can be made to grow and develop only with patience and knowledge. Where the universe is concerned, knowledge means knowing man, nature and the universe and their relationship. Man is born ignorant of the knowledge of the world. But he can attain it through learning and education. If man is capable of it in the future, he must attain the truth from man himself. Will he use his power cleverly? Philosophy should make it known that the truth can be revealed only when the tyranny of prejudice and blind traditions is broken away. And if philosophy can help us feel the value of true things, then it can bring light into a world of darkness.” Questions: (2 \times 5 = 10) (a) Why is the acquisition of knowledge essential? (b) How can knowledge grow? (c) Who is the being with mind, conscience and intelligence? (d) Where does the future danger to man come from? (e) How can philosophy bring light into a world of darkness?
+
+Answer:
+   - (a) The acquisition of knowledge is essential because it develops and enriches the human mind, conscience, and intelligence, enabling man to understand nature, the universe, and fundamental human relationships.
+   - (b) Knowledge grows and develops through patient learning, education, and continuous inquiry.
+   - (c) Man (the human being) is the unique being endowed with mind, conscience, and intelligence.
+   - (d) The future danger comes from whether man will use his acquired power and knowledge cleverly or fall victim to blind traditions and misuse of power.
+   - (e) Philosophy brings light into a world of darkness by breaking away the tyranny of prejudices and blind traditions, revealing truth, and illuminating the value of true things.
+
+3. **জাতীয় ক্রীড়া পরিষদ (National Sports Council) কী? এর দায়িত্ব কী?** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 330]]*
+
+Answer: (এটি সাধারণ জ্ঞানের প্রশ্ন, নেটওয়ার্কিং-এর ফাইলে ভুল করে এসেছে।)
+
+   জাতীয় ক্রীড়া পরিষদ (National Sports Council — NSC) কী
+   - জাতীয় ক্রীড়া পরিষদ হলো **যুব ও ক্রীড়া মন্ত্রণালয়ের** অধীনস্থ বাংলাদেশের ক্রীড়াক্ষেত্রের **সর্বোচ্চ নিয়ন্ত্রণকারী, সমন্বয়কারী ও নির্বাহী সংবিধিবদ্ধ (statutory) সরকারি সংস্থা**।
+   - স্বাধীনতার পর ১৯৭২ সালে গঠিত **বাংলাদেশ ক্রীড়া নিয়ন্ত্রণ বোর্ড (Bangladesh Sports Control Board)**-কে **১৯৭৪ সালে** আইনের মাধ্যমে জাতীয় ক্রীড়া পরিষদে রূপান্তর করা হয়।
+   - বর্তমান আইনি ভিত্তি **জাতীয় ক্রীড়া পরিষদ আইন, ২০১৮** (পরবর্তীতে সংশোধিত)। পরিষদের সভাপতি থাকেন যুব ও ক্রীড়া বিষয়ক মন্ত্রী/উপদেষ্টা।
+   - দেশের প্রায় ৪০-এর বেশি ক্রীড়া ফেডারেশন ও অ্যাসোসিয়েশন এর অধীনে কাজ করে।
+
+   প্রধান দায়িত্ব ও কার্যাবলি
+
+| # | দায়িত্ব | ব্যাখ্যা |
+|---|---|---|
+| ১ | ফেডারেশন নিয়ন্ত্রণ | দেশের সব ক্রীড়া ফেডারেশন, অ্যাসোসিয়েশন ও ক্রীড়া সংস্থার কার্যক্রম নিয়ন্ত্রণ, তাদের স্বীকৃতি প্রদান এবং বার্ষিক বাজেট বরাদ্দ |
+| ২ | অবকাঠামো | বিভাগ ও জেলা পর্যায়ের স্টেডিয়াম, জিমনেসিয়াম, সুইমিংপুল ও ক্রীড়া কমপ্লেক্স নির্মাণ, সংস্কার ও রক্ষণাবেক্ষণ |
+| ৩ | খেলোয়াড় তৈরি | তৃণমূল থেকে জাতীয় পর্যায় পর্যন্ত প্রতিভা অন্বেষণ, বাছাই ও নিয়মিত প্রশিক্ষণ কার্যক্রম পরিচালনা |
+| ৪ | আন্তর্জাতিক অংশগ্রহণ | অলিম্পিক, এশিয়ান গেমস, এসএ গেমস প্রভৃতিতে অংশগ্রহণকারী জাতীয় দলের লজিস্টিক ও আর্থিক সহায়তা নিশ্চিত করা |
+| ৫ | নীতি ও সমন্বয় | জাতীয় ক্রীড়ানীতি বাস্তবায়ন, ফেডারেশনগুলোর মধ্যে সমন্বয়, বিরোধ নিষ্পত্তি এবং প্রয়োজনে অ্যাডহক কমিটি গঠন |
+
+   মনে রাখার মতো
+   - সংক্ষিপ্ত সংজ্ঞা: **যুব ও ক্রীড়া মন্ত্রণালয়ের অধীনে দেশের ক্রীড়াঙ্গনের শীর্ষ নিয়ন্ত্রক সংস্থা, প্রতিষ্ঠা ১৯৭৪।**
+   - জাতীয় ক্রীড়া পরিষদ (NSC) আর **বাংলাদেশ অলিম্পিক অ্যাসোসিয়েশন (BOA)** এক নয় — NSC সরকারি সংস্থা, BOA আন্তর্জাতিক অলিম্পিক কমিটির অধীন বেসরকারি সংগঠন।
+   - সদর দপ্তর ঢাকায়, বঙ্গবন্ধু জাতীয় স্টেডিয়াম চত্বরে।
+
+4. **NATO কী? এর সদস্য রাষ্ট্রসমূহের মধ্যে বর্তমান বিশ্ব প্রেক্ষাপটে কী ধরনের বিভক্তি লক্ষ্য করা যায়?** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 330]]*
+
+Answer: (এটি আন্তর্জাতিক বিষয়াবলির প্রশ্ন, নেটওয়ার্কিং-এর ফাইলে ভুল করে এসেছে।)
+
+   ন্যাটো (NATO — North Atlantic Treaty Organization) কী
+   - এটি উত্তর আমেরিকা ও ইউরোপের দেশগুলোর একটি **যৌথ রাজনৈতিক ও সামরিক প্রতিরক্ষা জোট**।
+   - প্রতিষ্ঠা: **৪ এপ্রিল ১৯৪৯**, ওয়াশিংটন চুক্তির (North Atlantic Treaty) মাধ্যমে। সদর দপ্তর: **ব্রাসেলস, বেলজিয়াম**।
+   - প্রতিষ্ঠার মূল উদ্দেশ্য ছিল শীতল যুদ্ধের সময় সোভিয়েত সম্প্রসারণ ঠেকানো।
+   - **সদস্য সংখ্যা ৩২** (২০২৬ সাল পর্যন্ত)। সর্বশেষ দুই সদস্য — **ফিনল্যান্ড (২০২৩)** ও **সুইডেন (৭ মার্চ ২০২৪)**।
+   - মূল ভিত্তি **অনুচ্ছেদ ৫ (Article 5)** — এক সদস্যের উপর আক্রমণ মানে সব সদস্যের উপর আক্রমণ। এটি ইতিহাসে মাত্র **একবার** প্রয়োগ হয়েছে, ২০০১ সালের ১১ সেপ্টেম্বর যুক্তরাষ্ট্রে হামলার পর।
+
+   বর্তমান বিশ্ব প্রেক্ষাপটে সদস্য রাষ্ট্রসমূহের মধ্যে বিভক্তি
+
+| # | বিভক্তির ক্ষেত্র | বিবরণ |
+|---|---|---|
+| ১ | **প্রতিরক্ষা ব্যয় বণ্টন** | জিডিপির ন্যূনতম ২% প্রতিরক্ষায় ব্যয়ের লক্ষ্যমাত্রা অনেক ইউরোপীয় সদস্য পূরণ করে না। যুক্তরাষ্ট্র দীর্ঘদিন ধরে অভিযোগ করে আসছে যে জোটের ব্যয়ভার অসমভাবে তার উপরেই পড়ছে। |
+| ২ | **ইউক্রেন যুদ্ধের কৌশল** | পোল্যান্ড ও বাল্টিক রাষ্ট্রগুলো (রাশিয়ার সীমান্তবর্তী) দূরপাল্লার ভারী অস্ত্র সরবরাহ ও কঠোর অবস্থানের পক্ষে; জার্মানি, ফ্রান্সসহ কিছু পশ্চিম ইউরোপীয় দেশ যুদ্ধ ছড়িয়ে পড়ার আশঙ্কায় অনেক বেশি সতর্ক। |
+| ৩ | **রাশিয়ার সঙ্গে জ্বালানি ও দ্বিপাক্ষিক সম্পর্ক** | হাঙ্গেরি ও তুরস্ক রাশিয়ার সঙ্গে স্বতন্ত্র সম্পর্ক বজায় রেখেছে; নতুন সদস্য অন্তর্ভুক্তি অনুমোদনে এরা দীর্ঘ সময় বিলম্ব করেছে, যা জোটের সর্বসম্মত সিদ্ধান্ত গ্রহণকে কঠিন করে তোলে। |
+| ৪ | **কৌশলগত স্বায়ত্তশাসন বনাম যুক্তরাষ্ট্রনির্ভরতা** | ফ্রান্সের নেতৃত্বে একটি অংশ চায় ইউরোপের নিজস্ব প্রতিরক্ষা সক্ষমতা; পূর্ব ইউরোপের দেশগুলো মনে করে যুক্তরাষ্ট্রের নিরাপত্তা নিশ্চয়তার কোনো বিকল্প নেই। |
+| ৫ | **অগ্রাধিকারের ভিন্নতা** | উত্তর ও পূর্বের সদস্যদের প্রধান উদ্বেগ রাশিয়া; দক্ষিণের সদস্যদের (ইতালি, স্পেন, গ্রিস) উদ্বেগ ভূমধ্যসাগরীয় অভিবাসন ও সন্ত্রাসবাদ। ফলে সম্পদ বণ্টন নিয়ে মতভেদ থাকে। |
+
+   মনে রাখার মতো
+   - ন্যাটোর সব সিদ্ধান্ত **সর্বসম্মতিক্রমে (consensus)** হয় — একটি সদস্য আপত্তি জানালেই সিদ্ধান্ত আটকে যায়। এ কারণেই উপরের বিভক্তিগুলো বাস্তবে এত প্রভাব ফেলে।
+   - বিপরীত জোট ছিল **ওয়ারশ প্যাক্ট (১৯৫৫–১৯৯১)**।
+   - বাংলাদেশ ন্যাটোর সদস্য নয়; বাংলাদেশ **জোটনিরপেক্ষ আন্দোলনের (NAM)** সদস্য।
+
 ## Communication System & Transmission Modes (17)
+
+### Previous Year Questions (17)
 
 1. What is a communication system? Describe the different types of transmission modes with examples. *[Combined Bank Officer (IT) 09.05.2026 debug it (ET: N/A)]*
 
@@ -14655,7 +14732,22 @@ Answer:
 | Speed | Slower because of the extra control | Faster, very low overhead |
 | Use | Web, email, file transfer, bank transaction | Video streaming, VoIP, online games, DNS |
 
-3. **(b) Name and define five components of Data communication system with necessary diagram.** *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 compact it 487 (ET: N/A)]*
+3. **What is the difference between Synchronous and Asynchronous transmission?** *[CAAB Assistant Maintenance Engineer (AME) 2022 compact it 723 (ET: N/A)], [RAKUB Assistant Network System Engineer 03.11.2023 compact it 550 (ET: BIBM)]*
+
+Answer:
+
+| Point | Asynchronous transmission | Synchronous transmission |
+|---|---|---|
+| Unit sent | One character or byte at a time | A continuous block or frame of many bytes |
+| Framing | Each character carries a start bit and one or two stop bits | The block is framed by sync characters or a flag, no per-character bits |
+| Clock | No common clock, the receiver resynchronises on each start bit | Sender and receiver share a common clock, or the clock is recovered from the data |
+| Gap between units | Gaps are allowed and may be of any length | No gaps, the stream is continuous |
+| Overhead | High, about 2–3 extra bits for every 5–8 data bits | Low, a few bytes for a whole block |
+| Speed and efficiency | Slower, less efficient | Faster, much more efficient for bulk data |
+| Cost | Cheap and simple | More complex hardware |
+| Example | Keyboard input, RS-232 serial port | Ethernet frames, SONET/SDH, disk and memory transfers |
+
+4. **(b) Name and define five components of Data communication system with necessary diagram.** *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 compact it 487 (ET: N/A)]*
 
 Answer:
 
@@ -14692,7 +14784,7 @@ Answer:
 
    *Remember all five, because the protocol is the one candidates forget: without an agreed set of rules the other four are useless. (Diagram: GeeksforGeeks, "Components of Data Communication System".)*
 
-4. **(a) Differentiate between half-duplex and full duplex transmission.** *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 compact it 489 (ET: N/A)]*
+5. **(a) Differentiate between half-duplex and full duplex transmission.** *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 compact it 489 (ET: N/A)]*
 
 Answer:
 
@@ -14708,7 +14800,7 @@ Answer:
 
    - Short version: half duplex is a one-lane bridge where cars take turns; full duplex is a two-lane road where both directions move together.
 
-5. **(গ) উদাহরণসহ Simplex, half-duplex এবং duplex কমিউনিকেশন সিস্টেমের পার্থক্য লিখুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 compact it 628 (ET: N/A)]*
+6. **(গ) উদাহরণসহ Simplex, half-duplex এবং duplex কমিউনিকেশন সিস্টেমের পার্থক্য লিখুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 compact it 628 (ET: N/A)]*
 
 Answer:
 
@@ -14727,80 +14819,72 @@ Answer:
 
    *সিমপ্লেক্স — কেবল একদিকে (টিভি সম্প্রচার); হাফ-ডুপ্লেক্স — দুদিকে, তবে পালা করে (ওয়াকিটকি); ফুল-ডুপ্লেক্স — একই সঙ্গে দুদিকে (টেলিফোন)। (Diagram: GeeksforGeeks, "Transmission Modes in Computer Networks".)*
 
-6. **What is the difference between Synchronous and Asynchronous transmission?** *[CAAB Assistant Maintenance Engineer (AME) 2022 compact it 723 (ET: N/A)], [RAKUB Assistant Network System Engineer 03.11.2023 compact it 550 (ET: BIBM)]*
+7. **(ক) Data Communication System এর পাঁচটি প্রধান Component এর চিত্রসহকারে বর্ণনা দিন।** *[BPSC Sub-Assistant Maintenance Engineer 13.10.2022 compact it 704 (ET: N/A)]*
 
 Answer:
-
-| Point | Asynchronous transmission | Synchronous transmission |
-|---|---|---|
-| Unit sent | One character or byte at a time | A continuous block or frame of many bytes |
-| Framing | Each character carries a start bit and one or two stop bits | The block is framed by sync characters or a flag, no per-character bits |
-| Clock | No common clock, the receiver resynchronises on each start bit | Sender and receiver share a common clock, or the clock is recovered from the data |
-| Gap between units | Gaps are allowed and may be of any length | No gaps, the stream is continuous |
-| Overhead | High, about 2–3 extra bits for every 5–8 data bits | Low, a few bytes for a whole block |
-| Speed and efficiency | Slower, less efficient | Faster, much more efficient for bulk data |
-| Cost | Cheap and simple | More complex hardware |
-| Example | Keyboard input, RS-232 serial port | Ethernet frames, SONET/SDH, disk and memory transfers |
-
-7. **Briefly mention the main रणनीति impairments in telecommunication channel. Considering these impairments explain which communication is better between analog and digital communication systems?** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 compact it 674 (ET: N/A)]*
-
-Answer:
-
-   Main transmission impairments
-
-   Attenuation
-   - Loss of signal strength as the signal travels through the medium, because energy is absorbed by the medium and converted to heat. It is measured in decibels.
-   - Remedy: amplifiers for analog, repeaters for digital.
-
-   Distortion
-   - Change in the shape of the signal. A composite signal has many frequency components and each travels at a slightly different speed, so they arrive with different delays and the received waveform no longer matches the sent one.
-   - This spreads the pulses and causes intersymbol interference. Remedy: equalisation and limiting the bandwidth.
-
-   Noise
-   - Unwanted energy added to the signal. Types are thermal noise from random electron motion, induced noise from motors and appliances, crosstalk from a neighbouring wire, and impulse noise from lightning or power spikes.
-   - Measured as signal-to-noise ratio (SNR). Remedy: shielding, twisting, better SNR and error-correcting codes.
-
-   Which is better — digital
-
-   - An amplifier boosts the analog signal and the accumulated noise together. After several hops the noise is amplified so many times that the signal becomes unusable, and the damage is permanent.
-   - A digital repeater does not amplify; it decides whether the incoming voltage is a 0 or a 1 and generates a brand new clean pulse. So noise picked up on one hop is removed and does not accumulate.
-   - Digital also allows error detection and correction with CRC and Hamming code, encryption, compression and multiplexing, none of which is easy in analog.
-   - Conclusion: because of attenuation, distortion and noise, digital communication is better for long distance and for reliable data, which is why the whole telecom network has moved to digital.
-
-8. **Describe the data communication system with necessary diagram.** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 compact it 679 (ET: N/A)]*
-
-Answer:
-
-   A data communication system is an arrangement of hardware and software that exchanges data between two devices through a transmission medium. Its effectiveness is judged by four things — delivery to the correct destination, accuracy, timeliness, and low jitter.
 
 ```
-      +-------------+     +-------------+     +------------------+
-      |   SOURCE    |---->| TRANSMITTER |---->| TRANSMISSION     |
-      | (computer)  |     | (modem/NIC) |     | MEDIUM           |
-      +-------------+     +-------------+     | (cable / radio)  |
-                                              +------------------+
-                                                       |
-                                                       v
-      +-------------+     +-------------+     +------------------+
-      | DESTINATION |<----|  RECEIVER   |<----|                  |
-      | (computer)  |     | (modem/NIC) |     |                  |
-      +-------------+     +-------------+     +------------------+
+      +----------+      Message      +----------------------+
+      |  SENDER  |------------------>| Transmission medium  |
+      +----------+                   +----------------------+
+            ^                                   |
+            |                                   |  Message
+            |                                   v
+            |                            +------------+
+            |                            |  RECEIVER  |
+            |                            +------------+
+            |                                   ^
+            |                                   |
+            +---- PROTOCOL : rules followed ----+
+                      by BOTH sides
 
-      The transmitter converts the data into signals the medium
-      can carry; the receiver converts them back.
+      The protocol is not a device - it is the agreement that
+      makes the exchange meaningful. Two machines on the same
+      wire with different protocols cannot communicate at all.
 ```
 
-   - Source — produces the data to be sent.
-   - Transmitter — converts the data into a signal that suits the medium, for example a modem turning bits into an analog signal.
-   - Transmission medium — the physical path, guided (twisted pair, coaxial, fibre) or unguided (radio, microwave, satellite).
-   - Receiver — converts the received signal back into data.
-   - Destination — takes the data and uses it.
-   - The five components in the standard five-part answer are message, sender, receiver, medium and protocol; the block model above shows how they are connected in practice.
+    - Message — the information itself. It may be text, numbers, pictures, audio or video.
+    - Sender — the device that creates the message and puts it on the medium.
+    - Receiver — the device that takes the message off the medium and uses it.
+    - Transmission medium — the physical channel between them. Guided media are twisted pair, coaxial cable and optical fibre; unguided media are radio wave, microwave and infrared.
+    - Protocol — the common set of rules. It fixes the syntax (format of the data), the semantics (meaning of each field) and the timing (when and how fast to send). Two devices connected by a wire still cannot communicate if they do not follow the same protocol.
 
-   The system drawn out
-   ![A data communication system showing the message travelling from sender to receiver across a transmission medium, governed by a protocol understood by both ends](images/data-communication-components.png)
+   পাঁচটি উপাদান
+   ![The five components of a data communication system: message, sender, receiver, transmission medium and protocol](images/data-communication-components.png)
 
-   *Message, sender, receiver, medium, protocol — five parts, and the diagram is worth as many marks as the description. (Diagram: GeeksforGeeks, "Components of Data Communication System".)*
+   *বার্তা, প্রেরক, প্রাপক, মাধ্যম ও প্রোটোকল — এই পাঁচটির একটি বাদ গেলেই যোগাযোগ সম্ভব নয়। (Diagram: GeeksforGeeks, "Components of Data Communication System".)*
+
+8. **(খ) Data Communication কত প্রকার? উদাহরণসহ সংক্ষিপ্ত বর্ণনা দিন।** *[BPSC Sub-Assistant Maintenance Engineer 13.10.2022 compact it 704 (ET: N/A)]*
+
+Answer: (Answered in English, as required for IT topics.) Data communication is classified in **two** different ways, and the exam usually wants both.
+
+   A. By the **direction** of data flow — three types
+
+| Type | Direction | Picture | Example |
+|---|---|---|---|
+| **Simplex** | one way only | `A ----> B` | keyboard to CPU, monitor, radio and TV broadcast |
+| **Half duplex** | both ways, but one at a time | `A <---> B` (take turns) | walkie-talkie, old coaxial Ethernet with a hub |
+| **Full duplex** | both ways at the same time | `A <===> B` (two channels) | telephone call, modern switched Ethernet |
+
+   - **Simplex** — the receiver can never reply, not even to acknowledge. The whole capacity of the link is used in the one direction. Cheapest and simplest.
+   - **Half duplex** — both ends can send, but they must take turns on one shared channel. Capacity is shared, and turn-taking adds delay. A collision rule such as CSMA/CD is needed.
+   - **Full duplex** — separate channels (or the bandwidth split in two), so both ends talk at once. Fastest, but needs more hardware and more bandwidth.
+
+   B. By the **way bits are placed on the line** — two types
+
+| Type | How | Speed | Distance | Cost | Example |
+|---|---|---|---|---|---|
+| **Serial** | one bit at a time on a single line | slower per line, but can be clocked very fast | good for long distance | cheap (one wire pair) | USB, Ethernet, RS-232 |
+| **Parallel** | several bits at once on parallel lines | fast | short distance only | costly (n wires) | old printer port, internal system bus |
+
+   - **Serial** is further split into:
+     - **Asynchronous** — each character is sent on its own with a start bit and a stop bit; no shared clock. Simple and cheap, but the extra bits are overhead. Example: RS-232 keyboard input.
+     - **Synchronous** — a continuous block of bits is sent with the sender and receiver locked to the same clock. No start/stop overhead, so it is much faster. Example: Ethernet, SONET.
+   - **Parallel** is fast over a few centimetres but suffers from **skew** (bits of the same group arriving at slightly different times) and crosstalk over distance, which is why long links are all serial today.
+
+   Points to note
+   - "Data communication কত প্রকার" has two valid answers depending on the basis: **3** by direction, **2** by bit placement. Write both bases and you cannot lose marks.
+   - Simplex is not the same as half duplex — in simplex the receiver has no transmitter at all.
 
 9. **Write down the Data Communication elements.** *[BARI Assistant Maintenance Engineer 26.08.2022 compact it 702 (ET: N/A)]*
 
@@ -14856,72 +14940,65 @@ Answer:
    - Some books list only **three** elements — sender, receiver and medium — treating the message and protocol as given. The **five-element** list is the standard exam answer; mention the three-element version in one line if you wish.
    - The medium is the only **physical** element; the protocol is the only purely **logical** one.
 
-10. **(ক) Data Communication System এর পাঁচটি প্রধান Component এর চিত্রসহকারে বর্ণনা দিন।** *[BPSC Sub-Assistant Maintenance Engineer 13.10.2022 compact it 704 (ET: N/A)]*
+10. **Describe the data communication system with necessary diagram.** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 compact it 679 (ET: N/A)]*
 
 Answer:
 
+   A data communication system is an arrangement of hardware and software that exchanges data between two devices through a transmission medium. Its effectiveness is judged by four things — delivery to the correct destination, accuracy, timeliness, and low jitter.
+
 ```
-      +----------+      Message      +----------------------+
-      |  SENDER  |------------------>| Transmission medium  |
-      +----------+                   +----------------------+
-            ^                                   |
-            |                                   |  Message
-            |                                   v
-            |                            +------------+
-            |                            |  RECEIVER  |
-            |                            +------------+
-            |                                   ^
-            |                                   |
-            +---- PROTOCOL : rules followed ----+
-                      by BOTH sides
+      +-------------+     +-------------+     +------------------+
+      |   SOURCE    |---->| TRANSMITTER |---->| TRANSMISSION     |
+      | (computer)  |     | (modem/NIC) |     | MEDIUM           |
+      +-------------+     +-------------+     | (cable / radio)  |
+                                              +------------------+
+                                                       |
+                                                       v
+      +-------------+     +-------------+     +------------------+
+      | DESTINATION |<----|  RECEIVER   |<----|                  |
+      | (computer)  |     | (modem/NIC) |     |                  |
+      +-------------+     +-------------+     +------------------+
 
-      The protocol is not a device - it is the agreement that
-      makes the exchange meaningful. Two machines on the same
-      wire with different protocols cannot communicate at all.
+      The transmitter converts the data into signals the medium
+      can carry; the receiver converts them back.
 ```
 
-    - Message — the information itself. It may be text, numbers, pictures, audio or video.
-    - Sender — the device that creates the message and puts it on the medium.
-    - Receiver — the device that takes the message off the medium and uses it.
-    - Transmission medium — the physical channel between them. Guided media are twisted pair, coaxial cable and optical fibre; unguided media are radio wave, microwave and infrared.
-    - Protocol — the common set of rules. It fixes the syntax (format of the data), the semantics (meaning of each field) and the timing (when and how fast to send). Two devices connected by a wire still cannot communicate if they do not follow the same protocol.
+   - Source — produces the data to be sent.
+   - Transmitter — converts the data into a signal that suits the medium, for example a modem turning bits into an analog signal.
+   - Transmission medium — the physical path, guided (twisted pair, coaxial, fibre) or unguided (radio, microwave, satellite).
+   - Receiver — converts the received signal back into data.
+   - Destination — takes the data and uses it.
+   - The five components in the standard five-part answer are message, sender, receiver, medium and protocol; the block model above shows how they are connected in practice.
 
-   পাঁচটি উপাদান
-   ![The five components of a data communication system: message, sender, receiver, transmission medium and protocol](images/data-communication-components.png)
+   The system drawn out
+   ![A data communication system showing the message travelling from sender to receiver across a transmission medium, governed by a protocol understood by both ends](images/data-communication-components.png)
 
-   *বার্তা, প্রেরক, প্রাপক, মাধ্যম ও প্রোটোকল — এই পাঁচটির একটি বাদ গেলেই যোগাযোগ সম্ভব নয়। (Diagram: GeeksforGeeks, "Components of Data Communication System".)*
+   *Message, sender, receiver, medium, protocol — five parts, and the diagram is worth as many marks as the description. (Diagram: GeeksforGeeks, "Components of Data Communication System".)*
 
-11. **(খ) Data Communication কত প্রকার? উদাহরণসহ সংক্ষিপ্ত বর্ণনা দিন।** *[BPSC Sub-Assistant Maintenance Engineer 13.10.2022 compact it 704 (ET: N/A)]*
+11. **Briefly mention the main रणनीति impairments in telecommunication channel. Considering these impairments explain which communication is better between analog and digital communication systems?** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 compact it 674 (ET: N/A)]*
 
-Answer: (Answered in English, as required for IT topics.) Data communication is classified in **two** different ways, and the exam usually wants both.
+Answer:
 
-   A. By the **direction** of data flow — three types
+   Main transmission impairments
 
-| Type | Direction | Picture | Example |
-|---|---|---|---|
-| **Simplex** | one way only | `A ----> B` | keyboard to CPU, monitor, radio and TV broadcast |
-| **Half duplex** | both ways, but one at a time | `A <---> B` (take turns) | walkie-talkie, old coaxial Ethernet with a hub |
-| **Full duplex** | both ways at the same time | `A <===> B` (two channels) | telephone call, modern switched Ethernet |
+   Attenuation
+   - Loss of signal strength as the signal travels through the medium, because energy is absorbed by the medium and converted to heat. It is measured in decibels.
+   - Remedy: amplifiers for analog, repeaters for digital.
 
-   - **Simplex** — the receiver can never reply, not even to acknowledge. The whole capacity of the link is used in the one direction. Cheapest and simplest.
-   - **Half duplex** — both ends can send, but they must take turns on one shared channel. Capacity is shared, and turn-taking adds delay. A collision rule such as CSMA/CD is needed.
-   - **Full duplex** — separate channels (or the bandwidth split in two), so both ends talk at once. Fastest, but needs more hardware and more bandwidth.
+   Distortion
+   - Change in the shape of the signal. A composite signal has many frequency components and each travels at a slightly different speed, so they arrive with different delays and the received waveform no longer matches the sent one.
+   - This spreads the pulses and causes intersymbol interference. Remedy: equalisation and limiting the bandwidth.
 
-   B. By the **way bits are placed on the line** — two types
+   Noise
+   - Unwanted energy added to the signal. Types are thermal noise from random electron motion, induced noise from motors and appliances, crosstalk from a neighbouring wire, and impulse noise from lightning or power spikes.
+   - Measured as signal-to-noise ratio (SNR). Remedy: shielding, twisting, better SNR and error-correcting codes.
 
-| Type | How | Speed | Distance | Cost | Example |
-|---|---|---|---|---|---|
-| **Serial** | one bit at a time on a single line | slower per line, but can be clocked very fast | good for long distance | cheap (one wire pair) | USB, Ethernet, RS-232 |
-| **Parallel** | several bits at once on parallel lines | fast | short distance only | costly (n wires) | old printer port, internal system bus |
+   Which is better — digital
 
-   - **Serial** is further split into:
-     - **Asynchronous** — each character is sent on its own with a start bit and a stop bit; no shared clock. Simple and cheap, but the extra bits are overhead. Example: RS-232 keyboard input.
-     - **Synchronous** — a continuous block of bits is sent with the sender and receiver locked to the same clock. No start/stop overhead, so it is much faster. Example: Ethernet, SONET.
-   - **Parallel** is fast over a few centimetres but suffers from **skew** (bits of the same group arriving at slightly different times) and crosstalk over distance, which is why long links are all serial today.
-
-   Points to note
-   - "Data communication কত প্রকার" has two valid answers depending on the basis: **3** by direction, **2** by bit placement. Write both bases and you cannot lose marks.
-   - Simplex is not the same as half duplex — in simplex the receiver has no transmitter at all.
+   - An amplifier boosts the analog signal and the accumulated noise together. After several hops the noise is amplified so many times that the signal becomes unusable, and the damage is permanent.
+   - A digital repeater does not amplify; it decides whether the incoming voltage is a 0 or a 1 and generates a brand new clean pulse. So noise picked up on one hop is removed and does not accumulate.
+   - Digital also allows error detection and correction with CRC and Hamming code, encryption, compression and multiplexing, none of which is easy in analog.
+   - Conclusion: because of attenuation, distortion and noise, digital communication is better for long distance and for reliable data, which is why the whole telecom network has moved to digital.
 
 12. **Define full duplex with an example.** *[CAAB Assistant Programmer (AP) 2022 compact it 726 (ET: N/A)]*
 
@@ -15147,6 +15224,8 @@ Answer:
 
 ## Data Rate & Channel Capacity (Nyquist, Shannon) (16)
 
+### Previous Year Questions (16)
+
 1. **Nyquist math: See in Data Communication & Networking Chapter** *[Bangladesh Livestock Research Institute Assistant Maintenance Engineer 20.05.2023 compact it 499 (ET: N/A)]*
 
    Answer: *(The question points to the Nyquist material in the Data Communication & Networking chapter rather than setting a specific sum. The two formulas that carry Nyquist's name, and the Shannon formula they are always compared with, are set out below with worked examples.)*
@@ -15345,7 +15424,72 @@ Answer:
    - Analogy: bandwidth is the number of lanes in a road; throughput is how many cars actually get through in an hour.
    - Goodput is a related term — it is throughput counting only useful application data, after removing headers and retransmissions.
 
-5. **The power of signal is 10\text{mW} and the power of the noise is 1\mu\text{W}; What are the values of \text{SNR} and \text{SNR}_{\text{dB}}?** *[MGMCL Assistant Manager (ICT) 20.05.2022 compact it 651 (ET: BUET)]*
+5. **(গ) নিম্নে উল্লিখিত ডাটা ট্রান্সফার রেট গুলিকে bit/sec এর পরিণত করুন 50Mb/S; 10KB/S; 20MB/S; 10Kb/S.** *[BPSC Sub-Assistant Maintenance Engineer 13.10.2022 compact it 704 (ET: N/A)]*
+
+   Answer:
+
+   **The rule to remember**
+   ```
+      small  b  =  BIT        capital  B  =  BYTE
+      1 byte = 8 bits
+
+      For data RATES the prefixes are DECIMAL :
+         K = 10^3 = 1,000          M = 10^6 = 1,000,000
+   ```
+
+   **The four conversions**
+   ```
+      1.  50 Mb/s  =  50 x 10^6 bits/s
+                   =  50,000,000 bit/sec
+
+      2.  10 KB/s  =  10 x 10^3 bytes/s  x  8 bits/byte
+                   =  10,000 x 8
+                   =  80,000 bit/sec
+
+      3.  20 MB/s  =  20 x 10^6 bytes/s  x  8 bits/byte
+                   =  20,000,000 x 8
+                   =  160,000,000 bit/sec
+
+      4.  10 Kb/s  =  10 x 10^3 bits/s
+                   =  10,000 bit/sec
+   ```
+
+   | Given rate | Unit | Multiply by 8? | **Answer (bit/sec)** |
+   |---|---|---|---|
+   | 50 Mb/s | mega**bit** | No | **50,000,000** |
+   | 10 KB/s | kilo**byte** | **Yes** | **80,000** |
+   | 20 MB/s | mega**byte** | **Yes** | **160,000,000** |
+   | 10 Kb/s | kilo**bit** | No | **10,000** |
+
+   **Why the capital letter matters so much**
+   ```
+      10 KB/s  and  10 Kb/s  differ by a factor of EIGHT.
+
+      This is why an internet connection sold as "8 Mbps"
+      downloads a file at only about 1 MB per second -
+      the provider quotes BITS, the download manager shows
+      BYTES.
+
+         8 Mb/s  /  8  =  1 MB/s
+   ```
+
+   **Decimal versus binary prefixes**
+   ```
+      For data RATES   :  K = 10^3 , M = 10^6     (decimal)
+      For data STORAGE :  K = 2^10 = 1024 ,
+                          M = 2^20 = 1,048,576    (binary)
+
+      So 1 Mbps = exactly 1,000,000 bits per second,
+      but 1 MB of RAM = 1,048,576 bytes.
+
+      The strict names for the binary ones are KiB and MiB.
+   ```
+
+   Points to note
+   - **Write the unit out before converting.** "Mb" and "MB" look almost identical on an exam paper, and the whole answer turns on which one it is.
+   - Network equipment, link speeds and internet plans are always quoted in **bits per second**; file sizes and download progress are always in **bytes**.
+
+6. **The power of signal is 10\text{mW} and the power of the noise is 1\mu\text{W}; What are the values of \text{SNR} and \text{SNR}_{\text{dB}}?** *[MGMCL Assistant Manager (ICT) 20.05.2022 compact it 651 (ET: BUET)]*
 
    Answer: **SNR = 10,000** and **SNR(dB) = 40 dB**
 
@@ -15419,7 +15563,7 @@ Answer:
    - **Shannon's capacity formula needs the plain ratio, not the dB value.** Here `C = B log₂(1 + 10,000)`. Feeding 40 into the formula instead of 10,000 is the classic mistake.
    - For a **power** ratio the factor is 10; for a **voltage or amplitude** ratio it is 20, because power is proportional to the square of voltage.
 
-6. **We need to send 265\text{ kbps} over a noiseless channel with a bandwidth of 20\text{kHz}. How many signal levels do we need?** *[MGMCL Assistant Manager (ICT) 20.05.2022 compact it 652 (ET: BUET)]*
+7. **We need to send 265\text{ kbps} over a noiseless channel with a bandwidth of 20\text{kHz}. How many signal levels do we need?** *[MGMCL Assistant Manager (ICT) 20.05.2022 compact it 652 (ET: BUET)]*
 
 Answer:
 
@@ -15454,7 +15598,7 @@ Answer:
    - With L = 64: C = 2 × 20,000 × log2(64) = 40,000 × 6 = 240 kbps, which is less than needed.
    - So we use 128 signal levels.
 
-7. **A telephone line normally has a bandwidth of 3000\text{ Hz} (300\text{ to } 3300\text{ Hz}) assigned foe data communications. The signal-to-noise ratio is usually 3162. Calculate the capacity for this channel?** *[RPGCL Assistant Manager (ICT) 2022 compact it 656 (ET: BUET)]*
+8. **A telephone line normally has a bandwidth of 3000\text{ Hz} (300\text{ to } 3300\text{ Hz}) assigned foe data communications. The signal-to-noise ratio is usually 3162. Calculate the capacity for this channel?** *[RPGCL Assistant Manager (ICT) 2022 compact it 656 (ET: BUET)]*
 
    Answer: **C ≈ 34,881 bps ≈ 35 kbps**
 
@@ -15532,7 +15676,7 @@ Answer:
    - **The SNR must be the plain ratio, not decibels.** If a question gives dB, convert first with `SNR = 10^(dB/10)`.
    - There is no `2` in Shannon's formula and no `SNR` in Nyquist's. Mixing the two formulas up is the commonest error in this topic.
 
-8. **Consider that a signal is transmitted over a channel of bandwidth 200kHz and the total path loss in the channel is found to be 60dB. The noise power per hertz at the receiver is- 100 dBm. Determine the required transmit power to achieve data rate of 40kb/s.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 compact it 675 (ET: N/A)]*
+9. **Consider that a signal is transmitted over a channel of bandwidth 200kHz and the total path loss in the channel is found to be 60dB. The noise power per hertz at the receiver is- 100 dBm. Determine the required transmit power to achieve data rate of 40kb/s.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 compact it 675 (ET: N/A)]*
 
 Answer:
 
@@ -15586,71 +15730,6 @@ Answer:
    ```
 
    Required transmit power ≈ 4.73 dBm ≈ 2.97 mW (about 3 mW)
-
-9. **(গ) নিম্নে উল্লিখিত ডাটা ট্রান্সফার রেট গুলিকে bit/sec এর পরিণত করুন 50Mb/S; 10KB/S; 20MB/S; 10Kb/S.** *[BPSC Sub-Assistant Maintenance Engineer 13.10.2022 compact it 704 (ET: N/A)]*
-
-   Answer:
-
-   **The rule to remember**
-   ```
-      small  b  =  BIT        capital  B  =  BYTE
-      1 byte = 8 bits
-
-      For data RATES the prefixes are DECIMAL :
-         K = 10^3 = 1,000          M = 10^6 = 1,000,000
-   ```
-
-   **The four conversions**
-   ```
-      1.  50 Mb/s  =  50 x 10^6 bits/s
-                   =  50,000,000 bit/sec
-
-      2.  10 KB/s  =  10 x 10^3 bytes/s  x  8 bits/byte
-                   =  10,000 x 8
-                   =  80,000 bit/sec
-
-      3.  20 MB/s  =  20 x 10^6 bytes/s  x  8 bits/byte
-                   =  20,000,000 x 8
-                   =  160,000,000 bit/sec
-
-      4.  10 Kb/s  =  10 x 10^3 bits/s
-                   =  10,000 bit/sec
-   ```
-
-   | Given rate | Unit | Multiply by 8? | **Answer (bit/sec)** |
-   |---|---|---|---|
-   | 50 Mb/s | mega**bit** | No | **50,000,000** |
-   | 10 KB/s | kilo**byte** | **Yes** | **80,000** |
-   | 20 MB/s | mega**byte** | **Yes** | **160,000,000** |
-   | 10 Kb/s | kilo**bit** | No | **10,000** |
-
-   **Why the capital letter matters so much**
-   ```
-      10 KB/s  and  10 Kb/s  differ by a factor of EIGHT.
-
-      This is why an internet connection sold as "8 Mbps"
-      downloads a file at only about 1 MB per second -
-      the provider quotes BITS, the download manager shows
-      BYTES.
-
-         8 Mb/s  /  8  =  1 MB/s
-   ```
-
-   **Decimal versus binary prefixes**
-   ```
-      For data RATES   :  K = 10^3 , M = 10^6     (decimal)
-      For data STORAGE :  K = 2^10 = 1024 ,
-                          M = 2^20 = 1,048,576    (binary)
-
-      So 1 Mbps = exactly 1,000,000 bits per second,
-      but 1 MB of RAM = 1,048,576 bytes.
-
-      The strict names for the binary ones are KiB and MiB.
-   ```
-
-   Points to note
-   - **Write the unit out before converting.** "Mb" and "MB" look almost identical on an exam paper, and the whole answer turns on which one it is.
-   - Network equipment, link speeds and internet plans are always quoted in **bits per second**; file sizes and download progress are always in **bytes**.
 
 10. **What is the channel capacity for a teleprinter channel with a 300 Hz bandwidth and a signal-to-noise ratio of 3 dB?** *[Microcredit Regulatory Authority (MRA) Assistant Maintenance Engineer 2022 compact it 719 (ET: N/A)]*
 
@@ -16118,7 +16197,63 @@ Answer:
 
 ## Error Detection & Data Communication (CRC, Throughput) (15)
 
-1. (a) CMY color model এর উপাদানগুলো লিখুন (CMY color model এর কাজ কী?)
+### Previous Year Questions (15)
+
+1. **Networking Related Math: (just figure is given)** *[BUET Msc 03.10.2026 compact it 1465 (ET: BUET)]*
+
+    Answer: *(Only a figure was printed with this question, and it could not be recovered. The three kinds of "figure-based" networking sums that appear in these papers are worked below.)*
+
+    **Type 1 — a link diagram: find the delay**
+    ```
+       A figure showing  Host A --- Router --- Host B
+       with a bandwidth and a distance on each hop.
+
+       Transmission time = message size / bandwidth   (per hop)
+       Propagation time  = distance / (2 x 10^8 m/s)  (per hop)
+       Total = sum over all hops
+               (a store-and-forward router retransmits the
+                whole packet, so each hop costs a full
+                transmission time)
+
+       Example : 1000-bit packet, two 1 Mbps hops, 1000 km total
+
+          Transmission per hop = 1000 / 10^6 = 1 ms
+          Two hops             = 2 ms
+          Propagation          = 10^6 / (2x10^8) = 5 ms
+          Total                = 7 ms
+    ```
+
+    **Type 2 — a network diagram: subnet the address block**
+    ```
+       A figure showing several LANs with host counts, and one
+       address block to divide between them.
+
+       Method (VLSM) :
+          1. Sort the LANs by size, LARGEST FIRST.
+          2. For each, find the smallest 2^n >= hosts + 2.
+          3. Allocate it at the next free boundary.
+
+       Example : 192.168.1.0/24 for LANs of 50, 25 and 10 hosts
+
+          50 -> needs 64  -> /26  -> 192.168.1.0   - .63
+          25 -> needs 32  -> /27  -> 192.168.1.64  - .95
+          10 -> needs 16  -> /28  -> 192.168.1.96  - .111
+    ```
+
+    **Type 3 — a routing-table or topology figure**
+    ```
+       A figure of routers with link costs; find the shortest
+       path (Dijkstra) and write the routing table.
+
+       Method : from the source, repeatedly take the nearest
+       unvisited node and relax its neighbours' distances.
+    ```
+
+    Points to note
+    - When a figure is missing, the examiner is still testing one of these three methods. **State the method, show it on a representative example, and the working earns the marks.**
+    - In every delay question, keep **transmission** (size ÷ bandwidth) and **propagation** (distance ÷ speed) strictly apart. They are the two halves of the answer and are easily confused.
+
+2. (a) CMY color model এর উপাদানগুলো লিখুন (CMY color model এর কাজ কী?)
    (b) CRC এর কাজ কী? (IIB CRC-16 এর ক্ষেত্র এবং প্রশ্নগুলো আলোচনা করুন)
    (c) Data communication এর ক্ষেত্রে bandwidth এবং throughput এর মধ্যে পার্থক্য লিখুন। *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1464 (ET: N/A)]*
 
@@ -16146,7 +16281,73 @@ Answer:
 | Relation | The upper limit | Always less than or equal to bandwidth |
 | Example | A 100 Mbps link | The same link delivering 60 Mbps in busy hours |
 
-2. **Data communication mathematical problems.** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1368 (ET: BUET)]*
+3. **10Mbps bandwidth, average packet length 1500 bytes what is maximum packet arrival rate support without causing congestion.** *[Bangladesh Satellite Company Limited Assistant Engineer (CSE) 23.08.2025 compact it 1430 (ET: BUET)]*
+
+   Answer: **Maximum packet arrival rate ≈ 833 packets per second**
+
+   Given
+   ```
+      Bandwidth            = 10 Mbps = 10,000,000 bits per second
+      Average packet length = 1500 bytes
+   ```
+
+   **Step 1 — packet length in bits**
+   ```
+      1500 bytes  x  8 bits/byte  =  12,000 bits per packet
+   ```
+
+   **Step 2 — how many such packets the link can carry per second**
+   ```
+      arrival rate  =  bandwidth / bits per packet
+
+                    =  10,000,000 / 12,000
+
+                    =  833.33
+
+                    ~=  833 packets per second
+   ```
+
+   | Quantity | Value |
+   |---|---|
+   | Bandwidth | 10,000,000 bps |
+   | Packet size | 12,000 bits |
+   | **Maximum arrival rate** | **≈ 833 packets/second** |
+   | Time to send one packet | 1.2 ms |
+
+   **Why this is the congestion threshold**
+   ```
+      If packets arrive FASTER than 833 per second, the link
+      cannot carry them all. The excess queues in the router's
+      buffer.
+
+      arrival rate  <  833  ->  queue stays short, no congestion
+      arrival rate  =  833  ->  the link is SATURATED; the queue
+                                grows without limit
+      arrival rate  >  833  ->  the buffer fills, packets are
+                                DROPPED - congestion
+   ```
+
+   **Why real links are planned well below this**
+   ```
+      Utilisation  rho  =  arrival rate / service rate
+
+      Queuing theory gives the average waiting time as
+
+         W  =  1 / (mu - lambda)
+
+      As lambda approaches mu, the denominator approaches zero
+      and the delay EXPLODES. At 95% utilisation the queuing
+      delay is about 20 times what it is at 50%.
+
+      This is why networks are engineered for 50-70%
+      utilisation, not 99%.
+   ```
+
+   Points to note
+   - 1500 bytes is the standard **Ethernet MTU**, which is why it appears in so many questions of this type.
+   - The real figure would be slightly lower, because each packet also carries Ethernet framing overhead (preamble, headers, inter-frame gap) that the question ignores.
+
+4. **Data communication mathematical problems.** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1368 (ET: BUET)]*
 
    Answer: *(The specific problems were not printed with the question. The formulas that these papers draw on, with a worked example of each, are given below.)*
 
@@ -16212,7 +16413,7 @@ Answer:
    - Almost every data-communication sum reduces to one of these six. Identify which quantity is asked for, write the matching formula, then substitute — most marks are lost to unit slips, not to the formula.
    - **Convert dB to a ratio before using Shannon**, and keep **bits and bytes** strictly apart.
 
-3. **Question on data communication transmission and signal related math.** *[DPDC Junior Assistant Manager (JAM) 27.06.2025 compact it 1441 (ET: BUET)]*
+5. **Question on data communication transmission and signal related math.** *[DPDC Junior Assistant Manager (JAM) 27.06.2025 compact it 1441 (ET: BUET)]*
 
    Answer: *(The question was not printed in full. The transmission- and signal-related formulas these papers use, with a worked example of each, are given below.)*
 
@@ -16281,73 +16482,7 @@ Answer:
    - **Write the units beside every number.** Most marks in these sums are lost converting MB to bits or ms to seconds, not in the formula itself.
    - Transmission time depends on the **message size and bandwidth**; propagation time depends on the **distance** only. A short message over a long link is dominated by propagation, a long message over a short link by transmission.
 
-4. **10Mbps bandwidth, average packet length 1500 bytes what is maximum packet arrival rate support without causing congestion.** *[Bangladesh Satellite Company Limited Assistant Engineer (CSE) 23.08.2025 compact it 1430 (ET: BUET)]*
-
-   Answer: **Maximum packet arrival rate ≈ 833 packets per second**
-
-   Given
-   ```
-      Bandwidth            = 10 Mbps = 10,000,000 bits per second
-      Average packet length = 1500 bytes
-   ```
-
-   **Step 1 — packet length in bits**
-   ```
-      1500 bytes  x  8 bits/byte  =  12,000 bits per packet
-   ```
-
-   **Step 2 — how many such packets the link can carry per second**
-   ```
-      arrival rate  =  bandwidth / bits per packet
-
-                    =  10,000,000 / 12,000
-
-                    =  833.33
-
-                    ~=  833 packets per second
-   ```
-
-   | Quantity | Value |
-   |---|---|
-   | Bandwidth | 10,000,000 bps |
-   | Packet size | 12,000 bits |
-   | **Maximum arrival rate** | **≈ 833 packets/second** |
-   | Time to send one packet | 1.2 ms |
-
-   **Why this is the congestion threshold**
-   ```
-      If packets arrive FASTER than 833 per second, the link
-      cannot carry them all. The excess queues in the router's
-      buffer.
-
-      arrival rate  <  833  ->  queue stays short, no congestion
-      arrival rate  =  833  ->  the link is SATURATED; the queue
-                                grows without limit
-      arrival rate  >  833  ->  the buffer fills, packets are
-                                DROPPED - congestion
-   ```
-
-   **Why real links are planned well below this**
-   ```
-      Utilisation  rho  =  arrival rate / service rate
-
-      Queuing theory gives the average waiting time as
-
-         W  =  1 / (mu - lambda)
-
-      As lambda approaches mu, the denominator approaches zero
-      and the delay EXPLODES. At 95% utilisation the queuing
-      delay is about 20 times what it is at 50%.
-
-      This is why networks are engineered for 50-70%
-      utilisation, not 99%.
-   ```
-
-   Points to note
-   - 1500 bytes is the standard **Ethernet MTU**, which is why it appears in so many questions of this type.
-   - The real figure would be slightly lower, because each packet also carries Ethernet framing overhead (preamble, headers, inter-frame gap) that the question ignores.
-
-5. **What is Total Latency for a 3-kbyte message (an e-mail) if the bandwidth of the network is 1Gbps? Assume that the distance between the sender and the receiver is 300\text{ km} and that light travels at 2 \times 10^8\text{ m/s}. Round Trip Time 50ms Queuing Time 5ms?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it 1320 (ET: DU)]*
+6. **What is Total Latency for a 3-kbyte message (an e-mail) if the bandwidth of the network is 1Gbps? Assume that the distance between the sender and the receiver is 300\text{ km} and that light travels at 2 \times 10^8\text{ m/s}. Round Trip Time 50ms Queuing Time 5ms?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it 1320 (ET: DU)]*
 
 Answer:
 
@@ -16394,7 +16529,7 @@ Answer:
    - The transmission time is tiny compared with the propagation and queuing time. This is typical of a high-bandwidth link: the delay comes from distance and queues, not from the size of the message.
    - Reading with the round trip time: if the 50 ms RTT is meant to replace the one-way propagation term — for example when a handshake must complete before the message is sent — then total latency = 50 + 0.024 + 5 = 55.024 ms. State which reading you use, because the question supplies both the distance and the RTT. <!-- verify -->
 
-6. **Differentiate the following terms in tabular form:** *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 compact it 300 (ET: BIBM)]*
+7. **Differentiate the following terms in tabular form:** *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 compact it 300 (ET: BIBM)]*
    * **A. CSMA/CD and CSMA/CA.**
    * **B. Optical Communication and Satellite Communication.**
    * **C. Parity bit check, CRC and Checksum.**
@@ -16438,7 +16573,7 @@ Answer:
 | Cost | Cheapest | Cheap, software friendly | Higher, but done in hardware |
 | Correction | No | No | No |
 
-7. **Two math from data communication.** *[BRiCM Assistant Maintenance Engineer 24.02.2024 compact it 405 (ET: N/A)]*
+8. **Two math from data communication.** *[BRiCM Assistant Maintenance Engineer 24.02.2024 compact it 405 (ET: N/A)]*
 
    Answer: *(The two problems were not printed with the question. The two types that appear most often in this paper, with full worked examples, are given below.)*
 
@@ -16496,7 +16631,7 @@ Answer:
    - Identify first **which quantity is being asked for**, then write the matching formula before substituting anything. Most lost marks come from unit conversion — MB to bits, kHz to Hz, ms to seconds — not from the formula.
    - **Convert any dB value to a plain ratio before using Shannon's formula.**
 
-8. **(গ) Data communication-এর সাপেক্ষে bandwidth এবং troughput এর সংজ্ঞা লিখুন।** *[প্রাসঙ্গিক টেকনিক্যাল, বিষয় কোড: ১০৫, মান: ৮০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
+9. **(গ) Data communication-এর সাপেক্ষে bandwidth এবং troughput এর সংজ্ঞা লিখুন।** *[প্রাসঙ্গিক টেকনিক্যাল, বিষয় কোড: ১০৫, মান: ৮০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
 
 Answer:
 
@@ -16512,121 +16647,7 @@ Answer:
 
    - Example: a link is sold as 100 Mbps (bandwidth) but a file download shows 60 Mbps (throughput). The remaining 40 Mbps is lost to headers, retransmission and sharing with other users.
 
-9. **CRC is a redundancy error technique used to determine the error. Suppose the original data is 11100 and divisor is 1001.** *[Combined Bank Assistant Programmer 09.06.2023 compact it 493 (ET: N/A)]*
-
-Answer:
-
-   Given
-   ```
-   Data    = 11100
-   Divisor = 1001   (L = 4 bits)
-   ```
-
-   Step 1 — append (L − 1) = 3 zeros to the data
-   ```
-   Extended data = 11100 000
-   ```
-
-   Step 2 — divide 11100000 by 1001 using XOR (modulo-2) division
-   ```
-           1 1 1 1 1
-        ┌──────────────
-   1001 │ 1 1 1 0 0 0 0 0
-          1 0 0 1
-          ───────
-          0 1 1 1 0
-            1 0 0 1
-            ───────
-            0 1 1 1 0
-              1 0 0 1
-              ───────
-              0 1 1 1 0
-                1 0 0 1
-                ───────
-                0 1 1 1 0
-                  1 0 0 1
-                  ───────
-                  0 1 1 1        ← remainder (last 3 bits) = 111
-   ```
-
-   Step 3 — the remainder is the CRC
-   ```
-   CRC = 111
-   ```
-
-   Step 4 — frame to transmit
-   ```
-   Transmitted frame = data + CRC = 11100 + 111 = 11100111
-   ```
-
-   Step 5 — check at the receiver
-   ```
-   Divide 11100111 by 1001:
-
-   1110 ⊕ 1001 = 0111   → bring 0 → 1110
-   1110 ⊕ 1001 = 0111   → bring 1 → 1111
-   1111 ⊕ 1001 = 0110   → bring 1 → 1101
-   1101 ⊕ 1001 = 0100   → bring 1 → 1001
-   1001 ⊕ 1001 = 0000
-
-   Remainder = 000 → no error, frame accepted
-   ```
-
-   CRC = 111 and the transmitted message is 11100111
-
-   How CRC works
-   ![A CRC calculation: the sender appends zeros to the data, divides by the generator polynomial using modulo-2 division, and sends the remainder as the CRC; the receiver divides the whole received frame by the same generator and expects a zero remainder](images/crc-working.webp)
-
-   *The whole method is one long binary division. The sender keeps the remainder and sends it along; the receiver repeats the division and a non-zero remainder means the frame was corrupted. (Diagram: GeeksforGeeks, "Modulo 2 Binary Division (XOR or CRC Division)".)*
-
-10. **A telephone line normally has a bandwidth of 3000 Hz (300 to 3300 Hz) assigned for data communication. The SNR is usually 3162. What will be the capacity for this channel?** *[Combined Bank Assistant Programmer 09.06.2023 compact it 497 (ET: N/A)]*
-
-Answer:
-
-   Reading the question
-   - The line is **noisy** (an SNR is given), so the **Shannon capacity** formula applies, not Nyquist. Nyquist is only for a perfectly noiseless channel and needs the number of signal levels, which is not given here.
-
-   Given
-   ```
-   Bandwidth  B   = 3300 - 300 = 3000 Hz
-   SNR            = 3162   (a plain power ratio, not decibels)
-   ```
-
-   Step 1 — the formula
-   $$C = B \times \log_2(1 + \text{SNR})$$
-   - C is the **theoretical maximum** data rate of the channel in bits per second.
-
-   Step 2 — substitute
-   ```
-   C = 3000 x log2(1 + 3162)
-     = 3000 x log2(3163)
-   ```
-
-   Step 3 — evaluate the logarithm
-   ```
-   log2(3163) = log10(3163) / log10(2)
-              = 3.5001 / 0.3010
-              = 11.627
-   ```
-
-   Step 4 — multiply
-   ```
-   C = 3000 x 11.627 = 34,881 bps
-   ```
-
-   **Answer: C ≈ 34,881 bps ≈ 34.88 kbps (about 35 kbps).**
-   - Books that round log₂(3163) to 11.62 report 34,860 bps. Both are accepted; show the working.
-
-   Why this number matters in real life
-   - This is a hard ceiling. **No modulation scheme, however clever, can push more than ~34.9 kbps through this line.** It is exactly why dial-up telephone modems stopped at 33.6 kbps and could go no further.
-   - (The later 56 kbps modems were not breaking Shannon's limit — they used a partly digital path on the downstream side, where the analogue 3000 Hz bottleneck does not apply.)
-
-   Points to note
-   - SNR here is a **ratio**. If the question gives decibels instead, convert first: $\text{SNR} = 10^{\text{SNR}_{dB}/10}$.
-   - Shannon's limit tells you the **maximum rate**, not how to achieve it, and it says nothing about the number of signal levels.
-   - If a question gives both a Nyquist and a Shannon result, the **smaller** of the two is the practical limit.
-
-11. **Which technique is used for binary division check in network?** *[BCC Assistant Programmer 11.11.2023 compact it 548 (ET: N/A)]*
+10. **Which technique is used for binary division check in network?** *[BCC Assistant Programmer 11.11.2023 compact it 548 (ET: N/A)]*
 
    Answer: The technique is **CRC — Cyclic Redundancy Check**.
 
@@ -16714,7 +16735,121 @@ Answer:
 
    *The answer is **CRC — Cyclic Redundancy Check**, and the binary division it uses is modulo-2, which is simply XOR with no carries. (Diagram: GeeksforGeeks, "Modulo 2 Binary Division (XOR or CRC Division)".)*
 
-12. **Explain parity method for error detection. Write down the bit strings of “Delta” using ASCII.** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 (ET: BIBM)]*
+11. **CRC is a redundancy error technique used to determine the error. Suppose the original data is 11100 and divisor is 1001.** *[Combined Bank Assistant Programmer 09.06.2023 compact it 493 (ET: N/A)]*
+
+Answer:
+
+   Given
+   ```
+   Data    = 11100
+   Divisor = 1001   (L = 4 bits)
+   ```
+
+   Step 1 — append (L − 1) = 3 zeros to the data
+   ```
+   Extended data = 11100 000
+   ```
+
+   Step 2 — divide 11100000 by 1001 using XOR (modulo-2) division
+   ```
+           1 1 1 1 1
+        ┌──────────────
+   1001 │ 1 1 1 0 0 0 0 0
+          1 0 0 1
+          ───────
+          0 1 1 1 0
+            1 0 0 1
+            ───────
+            0 1 1 1 0
+              1 0 0 1
+              ───────
+              0 1 1 1 0
+                1 0 0 1
+                ───────
+                0 1 1 1 0
+                  1 0 0 1
+                  ───────
+                  0 1 1 1        ← remainder (last 3 bits) = 111
+   ```
+
+   Step 3 — the remainder is the CRC
+   ```
+   CRC = 111
+   ```
+
+   Step 4 — frame to transmit
+   ```
+   Transmitted frame = data + CRC = 11100 + 111 = 11100111
+   ```
+
+   Step 5 — check at the receiver
+   ```
+   Divide 11100111 by 1001:
+
+   1110 ⊕ 1001 = 0111   → bring 0 → 1110
+   1110 ⊕ 1001 = 0111   → bring 1 → 1111
+   1111 ⊕ 1001 = 0110   → bring 1 → 1101
+   1101 ⊕ 1001 = 0100   → bring 1 → 1001
+   1001 ⊕ 1001 = 0000
+
+   Remainder = 000 → no error, frame accepted
+   ```
+
+   CRC = 111 and the transmitted message is 11100111
+
+   How CRC works
+   ![A CRC calculation: the sender appends zeros to the data, divides by the generator polynomial using modulo-2 division, and sends the remainder as the CRC; the receiver divides the whole received frame by the same generator and expects a zero remainder](images/crc-working.webp)
+
+   *The whole method is one long binary division. The sender keeps the remainder and sends it along; the receiver repeats the division and a non-zero remainder means the frame was corrupted. (Diagram: GeeksforGeeks, "Modulo 2 Binary Division (XOR or CRC Division)".)*
+
+12. **A telephone line normally has a bandwidth of 3000 Hz (300 to 3300 Hz) assigned for data communication. The SNR is usually 3162. What will be the capacity for this channel?** *[Combined Bank Assistant Programmer 09.06.2023 compact it 497 (ET: N/A)]*
+
+Answer:
+
+   Reading the question
+   - The line is **noisy** (an SNR is given), so the **Shannon capacity** formula applies, not Nyquist. Nyquist is only for a perfectly noiseless channel and needs the number of signal levels, which is not given here.
+
+   Given
+   ```
+   Bandwidth  B   = 3300 - 300 = 3000 Hz
+   SNR            = 3162   (a plain power ratio, not decibels)
+   ```
+
+   Step 1 — the formula
+   $$C = B \times \log_2(1 + \text{SNR})$$
+   - C is the **theoretical maximum** data rate of the channel in bits per second.
+
+   Step 2 — substitute
+   ```
+   C = 3000 x log2(1 + 3162)
+     = 3000 x log2(3163)
+   ```
+
+   Step 3 — evaluate the logarithm
+   ```
+   log2(3163) = log10(3163) / log10(2)
+              = 3.5001 / 0.3010
+              = 11.627
+   ```
+
+   Step 4 — multiply
+   ```
+   C = 3000 x 11.627 = 34,881 bps
+   ```
+
+   **Answer: C ≈ 34,881 bps ≈ 34.88 kbps (about 35 kbps).**
+   - Books that round log₂(3163) to 11.62 report 34,860 bps. Both are accepted; show the working.
+
+   Why this number matters in real life
+   - This is a hard ceiling. **No modulation scheme, however clever, can push more than ~34.9 kbps through this line.** It is exactly why dial-up telephone modems stopped at 33.6 kbps and could go no further.
+   - (The later 56 kbps modems were not breaking Shannon's limit — they used a partly digital path on the downstream side, where the analogue 3000 Hz bottleneck does not apply.)
+
+   Points to note
+   - SNR here is a **ratio**. If the question gives decibels instead, convert first: $\text{SNR} = 10^{\text{SNR}_{dB}/10}$.
+   - Shannon's limit tells you the **maximum rate**, not how to achieve it, and it says nothing about the number of signal levels.
+   - If a question gives both a Nyquist and a Shannon result, the **smaller** of the two is the practical limit.
+
+13. **Explain parity method for error detection. Write down the bit strings of “Delta” using ASCII.** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 (ET: BIBM)]*
 
 Answer:
 
@@ -16743,7 +16878,7 @@ Char  Decimal   7-bit ASCII   Number of 1s   Even parity bit   Transmitted 8 bit
 
     - Without the parity bit the plain 7-bit ASCII strings are 1000100, 1100101, 1101100, 1110100 and 1100001.
 
-13. **An end system sends 50 packets per second using the User Datagram Protocol (UDP) over a full duplex 100 Mbps ethernet LAN connection. Each packet consists 1500B of ethernet frame payload data. What is the throughput, when measured at the UDP layer?** *[Microcredit Regulatory Authority (MRA) Assistant Maintenance Engineer 2022 compact it 718 (ET: N/A)]*
+14. **An end system sends 50 packets per second using the User Datagram Protocol (UDP) over a full duplex 100 Mbps ethernet LAN connection. Each packet consists 1500B of ethernet frame payload data. What is the throughput, when measured at the UDP layer?** *[Microcredit Regulatory Authority (MRA) Assistant Maintenance Engineer 2022 compact it 718 (ET: N/A)]*
 
 Answer:
 
@@ -16779,7 +16914,7 @@ Answer:
     - The 100 Mbps link is barely used; the application is only sending about 0.59 Mbps.
     - If the question counts the whole UDP datagram including its 8-byte header, the figure becomes 50 × 1480 × 8 = 592,000 bps = 592 kbps. The usual convention is to count only the payload delivered to the application, so 588.8 kbps is the expected answer.
 
-14. **The message 11001001 is to be transmitted using the CRC polynomial x^3+1 to protect it from the errors. Now find out the message that should be transmitted.** *[BAUST Assistant Programmer 2021 compact it 917-918 (ET: N/A)]*
+15. **The message 11001001 is to be transmitted using the CRC polynomial x^3+1 to protect it from the errors. Now find out the message that should be transmitted.** *[BAUST Assistant Programmer 2021 compact it 917-918 (ET: N/A)]*
 
 Answer:
 
@@ -16827,63 +16962,44 @@ Answer:
 
    *With generator x³+1 the divisor is `1001`, so three zeros are appended to the message before dividing and the three-bit remainder is what gets transmitted. (Diagram: GeeksforGeeks, "Modulo 2 Binary Division (XOR or CRC Division)".)*
 
-15. **Networking Related Math: (just figure is given)** *[BUET Msc 03.10.2026 compact it 1465 (ET: BUET)]*
-
-    Answer: *(Only a figure was printed with this question, and it could not be recovered. The three kinds of "figure-based" networking sums that appear in these papers are worked below.)*
-
-    **Type 1 — a link diagram: find the delay**
-    ```
-       A figure showing  Host A --- Router --- Host B
-       with a bandwidth and a distance on each hop.
-
-       Transmission time = message size / bandwidth   (per hop)
-       Propagation time  = distance / (2 x 10^8 m/s)  (per hop)
-       Total = sum over all hops
-               (a store-and-forward router retransmits the
-                whole packet, so each hop costs a full
-                transmission time)
-
-       Example : 1000-bit packet, two 1 Mbps hops, 1000 km total
-
-          Transmission per hop = 1000 / 10^6 = 1 ms
-          Two hops             = 2 ms
-          Propagation          = 10^6 / (2x10^8) = 5 ms
-          Total                = 7 ms
-    ```
-
-    **Type 2 — a network diagram: subnet the address block**
-    ```
-       A figure showing several LANs with host counts, and one
-       address block to divide between them.
-
-       Method (VLSM) :
-          1. Sort the LANs by size, LARGEST FIRST.
-          2. For each, find the smallest 2^n >= hosts + 2.
-          3. Allocate it at the next free boundary.
-
-       Example : 192.168.1.0/24 for LANs of 50, 25 and 10 hosts
-
-          50 -> needs 64  -> /26  -> 192.168.1.0   - .63
-          25 -> needs 32  -> /27  -> 192.168.1.64  - .95
-          10 -> needs 16  -> /28  -> 192.168.1.96  - .111
-    ```
-
-    **Type 3 — a routing-table or topology figure**
-    ```
-       A figure of routers with link costs; find the shortest
-       path (Dijkstra) and write the routing table.
-
-       Method : from the source, repeatedly take the nearest
-       unvisited node and relax its neighbours' distances.
-    ```
-
-    Points to note
-    - When a figure is missing, the examiner is still testing one of these three methods. **State the method, show it on a representative example, and the working earns the marks.**
-    - In every delay question, keep **transmission** (size ÷ bandwidth) and **propagation** (distance ÷ speed) strictly apart. They are the two halves of the answer and are easily confused.
-
 ## Network Topologies (15)
 
-1. **What is Star vs Mesh Topology?** *[National Legal Aid Services Organization Assistant Maintenance Engineer 18.10.2025 compact it 1449 (ET: N/A)]*
+### Previous Year Questions (15)
+
+1. **What is network topology? Define and describe different types of network topology.** *[Combined Bank Assistant Network Engineer 16-10-2026]*
+
+    Answer: Network topology is the schematic layout and arrangement of network nodes and connecting communication links in a computer network.
+
+    - Types of Network Topologies:
+      - Star Topology: All nodes are individually connected to a central hub or switch. If a cable fails, only that single node is disconnected. Easy to troubleshoot, but if the central switch fails, the entire network goes down.
+      - Bus Topology: All devices share a single common transmission backbone cable terminated at both ends. Simple and cost-effective for small networks, but cable break stops all communication and collisions increase with nodes.
+      - Ring Topology: Each device is connected to exactly two neighboring devices, forming a circular unidirectional/bidirectional loop (Token Ring). Predictable performance without collisions, but a single link failure can break the whole ring.
+      - Mesh Topology: Every device connects via dedicated point-to-point links to other devices (Full mesh: `n*(n-1)/2` links; Partial mesh). Offers highest redundancy, fault tolerance, and security, but requires expensive cabling.
+      - Tree (Hierarchical) Topology: Combines multiple star topologies connected to a central bus backbone in a parent-child hierarchy. Scalable and easy to manage hierarchically.
+      - Hybrid Topology: Combination of two or more distinct topologies (e.g., Star-Bus or Star-Ring) used in enterprise networks.
+
+   The common topologies
+   ![A bus topology with all nodes attached to a single backbone cable](images/topology-bus-gfg.webp)
+
+   *Bus: one backbone, terminators at both ends, cheap but fragile. (Diagram: GeeksforGeeks, "Types of Network Topology".)*
+
+   ![A ring topology with nodes joined in a closed circular path](images/topology-ring-gfg.webp)
+
+   *Ring: data circulates in one direction; a token often controls who may transmit. (Diagram: GeeksforGeeks, "Types of Network Topology".)*
+
+   ![A star topology with all nodes cabled to one central hub](images/topology-star-gfg.webp)
+
+   *Star: the most common layout in real offices today. (Diagram: GeeksforGeeks, "Types of Network Topology".)*
+
+   ![A mesh topology with a direct link between every pair of nodes](images/topology-mesh-gfg.webp)
+
+   *Mesh: maximum reliability at maximum cost — used for backbones, not for desks. (Diagram: GeeksforGeeks, "Types of Network Topology".)*
+
+   ![A tree topology in which star-connected groups hang from a shared backbone](images/topology-tree-gfg.webp)
+
+   *Tree: a hierarchy of stars, which is how most campus networks are actually built. (Diagram: GeeksforGeeks, "Types of Network Topology".)*
+
+2. **What is Star vs Mesh Topology?** *[National Legal Aid Services Organization Assistant Maintenance Engineer 18.10.2025 compact it 1449 (ET: N/A)]*
 
 Answer:
 
@@ -16913,7 +17029,7 @@ Answer:
 
    *In a full mesh, every device is wired to every other device. It survives any single cable failure, but n devices need n(n−1)/2 links, so the cost grows very fast. (Diagram: GeeksforGeeks, "Types of Network Topology".)*
 
-2. **(b) Define network topology and classify it.** *[Cadet College (Combined) Lecturer ICT 11.05.2025 compact it 1446 (ET: N/A)]*
+3. **(b) Define network topology and classify it.** *[Cadet College (Combined) Lecturer ICT 11.05.2025 compact it 1446 (ET: N/A)]*
 
 Answer:
 
@@ -16953,7 +17069,7 @@ Answer:
    - Tree — several star segments joined to a common backbone, in a hierarchy.
    - Hybrid — a mixture of two or more of the above, which is what most real networks are.
 
-3. **Write 4 topology name?** *[BARI Assistant Maintenance Engineer 10.05.2024 compact it 1461 (ET: N/A)]*
+4. **Write 4 topology name?** *[BARI Assistant Maintenance Engineer 10.05.2024 compact it 1461 (ET: N/A)]*
 
    Answer: The four main network topologies are **Bus, Ring, Star and Mesh**.
 
@@ -16971,7 +17087,6 @@ Answer:
       [T]--+--+--+--+--[T]            (A)---(B)
            |  |  |  |                  |      |
            A  B  C  D                 (D)---(C)
-
 
       STAR                         MESH (full)
 
@@ -17000,7 +17115,7 @@ Answer:
    - **Physical** topology is how the cables run; **logical** topology is how the data actually flows. Early Ethernet with hubs was physically a **star** but logically a **bus**.
    - For a full mesh of **n** nodes: **`n(n−1)/2` cables** and `n − 1` ports on every device.
 
-4. **What is Network Topology? Distinguish between Bus, Ring, Tree and Star topology. Discuss how the Bus topology works.** *[Rupali Bank Ltd. Assistant Network Engineer 04.11.2023 compact it 530 (ET: MIST)]*
+5. **What is Network Topology? Distinguish between Bus, Ring, Tree and Star topology. Discuss how the Bus topology works.** *[Rupali Bank Ltd. Assistant Network Engineer 04.11.2023 compact it 530 (ET: MIST)]*
 
 Answer:
 
@@ -17042,24 +17157,6 @@ Answer:
 
    *Tree — stars joined to a backbone, giving a hierarchy that scales well across floors and buildings. (Diagram: GeeksforGeeks, "Types of Network Topology".)*
 
-5. **What is Personal Area Network? What is needed component and explain?** *[Mongla Port Authority Assistant Programmer 2023 compact it 572 (ET: N/A)]*
-
-Answer:
-
-   Personal Area Network (PAN)
-   - A very small network built around one person, covering about 10 metres, that connects the devices a single user carries or keeps on a desk.
-   - It may be wired (USB, FireWire) or wireless — WPAN using Bluetooth, Zigbee, NFC or infrared.
-   - Example: a phone connected to a smartwatch, a wireless headset and a car audio system at the same time.
-
-   Components needed
-   - End devices — the phone, laptop, smartwatch, headset, printer or sensor that will take part.
-   - Wireless adapter or transceiver in each device — the Bluetooth, Zigbee, NFC or infrared radio chip that sends and receives.
-   - A master or coordinator device — usually the phone or laptop. In Bluetooth the master plus up to seven active slaves form a piconet.
-   - Communication protocol — Bluetooth (IEEE 802.15.1), Zigbee (802.15.4), NFC or IrDA, which defines pairing, addressing and data format.
-   - Cables or connectors when the PAN is wired, such as USB.
-   - Security mechanism — pairing with a PIN, authentication and encryption, since the signal is in the open air.
-   - Optionally a gateway, when the PAN must reach the internet through a phone or router.
-
 6. **What is Topology in data communication? What are differences between Bus, Ring, Tree and Star topology? Purpose of IEEE 802.11 committee.** *[Combined Bank Senior Officer (IT) 13.10.2023 compact it 512 (ET: MIST)]*
 
 Answer:
@@ -17086,7 +17183,25 @@ Answer:
    - It makes equipment from different vendors interoperable, which is what the Wi-Fi brand certifies.
    - It has produced the family 802.11a, b, g, n (Wi-Fi 4), ac (Wi-Fi 5), ax (Wi-Fi 6) and be (Wi-Fi 7), and the security amendment 802.11i that gave WPA2.
 
-7. **(খ) একটি নেটওয়ার্কে n সংখ্যক ডিভাইসের জন্যে Bus, Mesh এবং Star টপোলজিতে তারের লিংকগুলোর সংখ্যা কত?** *[17th NTRCA Lecturer (ICT) (ICT): 2023 compact it 628 (ET: N/A)]*
+7. **What is Personal Area Network? What is needed component and explain?** *[Mongla Port Authority Assistant Programmer 2023 compact it 572 (ET: N/A)]*
+
+Answer:
+
+   Personal Area Network (PAN)
+   - A very small network built around one person, covering about 10 metres, that connects the devices a single user carries or keeps on a desk.
+   - It may be wired (USB, FireWire) or wireless — WPAN using Bluetooth, Zigbee, NFC or infrared.
+   - Example: a phone connected to a smartwatch, a wireless headset and a car audio system at the same time.
+
+   Components needed
+   - End devices — the phone, laptop, smartwatch, headset, printer or sensor that will take part.
+   - Wireless adapter or transceiver in each device — the Bluetooth, Zigbee, NFC or infrared radio chip that sends and receives.
+   - A master or coordinator device — usually the phone or laptop. In Bluetooth the master plus up to seven active slaves form a piconet.
+   - Communication protocol — Bluetooth (IEEE 802.15.1), Zigbee (802.15.4), NFC or IrDA, which defines pairing, addressing and data format.
+   - Cables or connectors when the PAN is wired, such as USB.
+   - Security mechanism — pairing with a PIN, authentication and encryption, since the signal is in the open air.
+   - Optionally a gateway, when the PAN must reach the internet through a phone or router.
+
+8. **(খ) একটি নেটওয়ার্কে n সংখ্যক ডিভাইসের জন্যে Bus, Mesh এবং Star টপোলজিতে তারের লিংকগুলোর সংখ্যা কত?** *[17th NTRCA Lecturer (ICT) (ICT): 2023 compact it 628 (ET: N/A)]*
 
 Answer:
 
@@ -17112,40 +17227,6 @@ Answer:
    ```
 
    - This is why mesh is used only where reliability matters more than cost: the link count grows with the square of n.
-
-8. **What is network topology? Write the name all different topology used in computer networking with example, diagram and their activities.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 compact it 673 (ET: N/A)]*
-
-Answer:
-
-   Network topology is the arrangement of nodes and links in a network — how the devices are physically or logically connected.
-
-```
- BUS                           RING
- ---+----+----+----+---         A --- B
-    |    |    |    |            |     |
-    A    B    C    D            D --- C
-
- STAR                          MESH
-      A                          A-----B
-      |                          |\   /|
- B -- SW -- C                    | \ / |
-      |                          | / \ |
-      D                          D-----C
-
- TREE
-        Root switch
-        /         \
-   Switch1      Switch2
-    /   \        /   \
-   A     B      C     D
-```
-
-   - Bus — one backbone cable with terminators at both ends. The signal reaches every node and only the addressed node keeps it. Uses CSMA/CD. Example: old 10Base2 Ethernet.
-   - Ring — a closed loop; data moves node to node in one direction and a token decides who may send. Example: Token Ring, FDDI.
-   - Star — every node has its own cable to a central switch, which forwards each frame only to the destination port. Example: every modern office LAN.
-   - Mesh — every node has a dedicated link to every other node, so there are many alternative paths. Example: ISP backbone routers, wireless mesh.
-   - Tree — star segments connected in a hierarchy to a common backbone, with a root switch at the top. Example: a campus network with a core switch and floor switches.
-   - Hybrid — a mixture, for example a star-bus or star-ring. Example: a large enterprise network.
 
 9. **Write down the types of topology.** *[BARI Assistant Maintenance Engineer 26.08.2022 compact it 702 (ET: N/A)]*
 
@@ -17208,7 +17289,41 @@ Answer:
    - **Star is the standard today** because one failed cable affects only one device and troubleshooting is simple.
    - Full mesh needs **`n(n−1)/2`** cables, which grows very fast — 10 nodes need 45 links. That is why full mesh is used only for backbones and critical links.
 
-10. **Write down the Disadvantages of Bus topology.** *[DMLC Assistant Teacher (ICT) 2021 compact it 825 (ET: N/A)]*
+10. **What is network topology? Write the name all different topology used in computer networking with example, diagram and their activities.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 compact it 673 (ET: N/A)]*
+
+Answer:
+
+   Network topology is the arrangement of nodes and links in a network — how the devices are physically or logically connected.
+
+```
+ BUS                           RING
+ ---+----+----+----+---         A --- B
+    |    |    |    |            |     |
+    A    B    C    D            D --- C
+
+ STAR                          MESH
+      A                          A-----B
+      |                          |\   /|
+ B -- SW -- C                    | \ / |
+      |                          | / \ |
+      D                          D-----C
+
+ TREE
+        Root switch
+        /         \
+   Switch1      Switch2
+    /   \        /   \
+   A     B      C     D
+```
+
+   - Bus — one backbone cable with terminators at both ends. The signal reaches every node and only the addressed node keeps it. Uses CSMA/CD. Example: old 10Base2 Ethernet.
+   - Ring — a closed loop; data moves node to node in one direction and a token decides who may send. Example: Token Ring, FDDI.
+   - Star — every node has its own cable to a central switch, which forwards each frame only to the destination port. Example: every modern office LAN.
+   - Mesh — every node has a dedicated link to every other node, so there are many alternative paths. Example: ISP backbone routers, wireless mesh.
+   - Tree — star segments connected in a hierarchy to a common backbone, with a root switch at the top. Example: a campus network with a core switch and floor switches.
+   - Hybrid — a mixture, for example a star-bus or star-ring. Example: a large enterprise network.
+
+11. **Write down the Disadvantages of Bus topology.** *[DMLC Assistant Teacher (ICT) 2021 compact it 825 (ET: N/A)]*
 
 Answer: In a bus topology every device is tapped onto one shared backbone cable, with a terminator at each end. That single shared cable is the source of almost every disadvantage below.
 
@@ -17238,7 +17353,7 @@ Answer: In a bus topology every device is tapped onto one shared backbone cable,
    - The one-line answer examiners look for: **the shared backbone is a single point of failure, and the shared bandwidth causes collisions.**
    - A modern star with a **switch** fixes both problems: each node has its own cable, and the switch gives each port its own collision-free full-duplex link.
 
-11. **(b) Define network topologies with features.** *[National University Assistant Programmer 2020 compact it 977 (ET: DU)]*
+12. **(b) Define network topologies with features.** *[National University Assistant Programmer 2020 compact it 977 (ET: DU)]*
 
 Answer:
 
@@ -17262,7 +17377,7 @@ Answer:
     Hybrid
     - A combination of two or more topologies. Flexible and reliable, but complex to design and costly.
 
-12. **(d) List some various types of Topologies. What are the factors to choose a topology?** *[BPSC Assistant Maintenance Engineer (ICT) 2020 compact it 1030 (ET: N/A)]*
+13. **(d) List some various types of Topologies. What are the factors to choose a topology?** *[BPSC Assistant Maintenance Engineer (ICT) 2020 compact it 1030 (ET: N/A)]*
 
 Answer:
 
@@ -17281,7 +17396,7 @@ Answer:
     - Cabling and hardware available, and the type of medium to be used.
     - Future expansion plan and budget for it.
 
-13. **(খ) Bus and Ring টপোলজির মধ্যে কোনটি ভালো এবং কেন?** *[16th NTRCA Lecturer (ICT) (CSE): 2019 compact it 1067 (ET: N/A)]*
+14. **(খ) Bus and Ring টপোলজির মধ্যে কোনটি ভালো এবং কেন?** *[16th NTRCA Lecturer (ICT) (CSE): 2019 compact it 1067 (ET: N/A)]*
 
 Answer:
 
@@ -17302,7 +17417,7 @@ Answer:
 
     - In practice both are obsolete. Modern networks use star, because a switch gives collision-free full-duplex links plus the easy fault isolation that neither bus nor ring offers.
 
-14. **Draw Different type of Network topologies and mention their features.** *[Sonali & Janata Bank Senior Officer (IT/ICT) 2018 compact it 1166 (ET: N/A)]*
+15. **Draw Different type of Network topologies and mention their features.** *[Sonali & Janata Bank Senior Officer (IT/ICT) 2018 compact it 1166 (ET: N/A)]*
 
 Answer:
 
@@ -17340,43 +17455,27 @@ Answer:
 | Tree | Hierarchy of star segments on a backbone | Scales well for large campuses | Whole branch fails if the parent fails |
 | Hybrid | Mixture of two or more topologies | Flexible, reliable, fits real buildings | Complex design and higher cost |
 
-
-15. **What is network topology? Define and describe different types of network topology.** *[Combined Bank Assistant Network Engineer 16-10-2026]*
-
-    Answer: Network topology is the schematic layout and arrangement of network nodes and connecting communication links in a computer network.
-
-    - Types of Network Topologies:
-      - Star Topology: All nodes are individually connected to a central hub or switch. If a cable fails, only that single node is disconnected. Easy to troubleshoot, but if the central switch fails, the entire network goes down.
-      - Bus Topology: All devices share a single common transmission backbone cable terminated at both ends. Simple and cost-effective for small networks, but cable break stops all communication and collisions increase with nodes.
-      - Ring Topology: Each device is connected to exactly two neighboring devices, forming a circular unidirectional/bidirectional loop (Token Ring). Predictable performance without collisions, but a single link failure can break the whole ring.
-      - Mesh Topology: Every device connects via dedicated point-to-point links to other devices (Full mesh: `n*(n-1)/2` links; Partial mesh). Offers highest redundancy, fault tolerance, and security, but requires expensive cabling.
-      - Tree (Hierarchical) Topology: Combines multiple star topologies connected to a central bus backbone in a parent-child hierarchy. Scalable and easy to manage hierarchically.
-      - Hybrid Topology: Combination of two or more distinct topologies (e.g., Star-Bus or Star-Ring) used in enterprise networks.
-
-   The common topologies
-   ![A bus topology with all nodes attached to a single backbone cable](images/topology-bus-gfg.webp)
-
-   *Bus: one backbone, terminators at both ends, cheap but fragile. (Diagram: GeeksforGeeks, "Types of Network Topology".)*
-
-   ![A ring topology with nodes joined in a closed circular path](images/topology-ring-gfg.webp)
-
-   *Ring: data circulates in one direction; a token often controls who may transmit. (Diagram: GeeksforGeeks, "Types of Network Topology".)*
-
-   ![A star topology with all nodes cabled to one central hub](images/topology-star-gfg.webp)
-
-   *Star: the most common layout in real offices today. (Diagram: GeeksforGeeks, "Types of Network Topology".)*
-
-   ![A mesh topology with a direct link between every pair of nodes](images/topology-mesh-gfg.webp)
-
-   *Mesh: maximum reliability at maximum cost — used for backbones, not for desks. (Diagram: GeeksforGeeks, "Types of Network Topology".)*
-
-   ![A tree topology in which star-connected groups hang from a shared backbone](images/topology-tree-gfg.webp)
-
-   *Tree: a hierarchy of stars, which is how most campus networks are actually built. (Diagram: GeeksforGeeks, "Types of Network Topology".)*
-
 ## IPv6 Addressing (15)
 
-1. 4B:30:10:21:2A:1B, 4C:20:1B:2E:08:E7 Identify which of the given IPv6 addresses represent Unicast and Multicast communication, and determine whether any of them represents a Broadcast address. Explain your answer based on the IPv6 addressing rules. [BSCCPL AME 21-08-2026 (BUET)]
+### Previous Year Questions (15)
+
+1. **IPv4 vs IPv6: List 3 major differences between IPv4 and IPv6. What is used as a substitute for ARP in IPv6?** *[Combined Bank Assistant Network Engineer 16-10-2026]*
+
+    Answer: In IPv6, the Neighbor Discovery Protocol (NDP) is used as a substitute for ARP.
+
+    - 3 Major Differences Between IPv4 and IPv6:
+      | Parameter | IPv4 | IPv6 |
+      |---|---|---|
+      | Address Size & Space | 32-bit address (~4.3 billion addresses), represented in dotted decimal (e.g., `192.168.1.1`) | 128-bit address (~3.4 x 10^38 addresses), represented in hexadecimal with colons (e.g., `2001:db8::1`) |
+      | Header & Processing | Variable length header (20–60 bytes) with checksum; routers perform packet fragmentation | Fixed length header (40 bytes) with no checksum; fragmentation done only by source host, speeding router transit |
+      | Address Resolution | Uses broadcast-based Address Resolution Protocol (ARP) to map IP to MAC | Uses multicast-based Neighbor Discovery Protocol (NDP) using ICMPv6 Neighbor Solicitation / Advertisement |
+
+    - Substitute for ARP in IPv6 (NDP):
+      - IPv6 eliminates broadcast entirely. Instead, NDP operates via ICMPv6 using:
+        - Neighbor Solicitation (NS - ICMPv6 type 135): Multicast to the solicited-node multicast address.
+        - Neighbor Advertisement (NA - ICMPv6 type 136): Unicast response with the link-layer MAC address.
+
+2. 4B:30:10:21:2A:1B, 4C:20:1B:2E:08:E7 Identify which of the given IPv6 addresses represent Unicast and Multicast communication, and determine whether any of them represents a Broadcast address. Explain your answer based on the IPv6 addressing rules. [BSCCPL AME 21-08-2026 (BUET)]
 
 Answer:
 
@@ -17404,7 +17503,7 @@ Answer:
 
    Conclusion: both given addresses are unicast, neither is multicast, and neither is broadcast because IPv6 has no broadcast address. <!-- verify -->
 
-2. A host is connected to an IPv6 network and needs to configure its own IPv6 address automatically using Stateless Address Autoconfiguration (SLAAC). Arrange the steps in the correct order and explain the purpose of each step. [BSCCPL AME 21-08-2026 (BUET)]
+3. A host is connected to an IPv6 network and needs to configure its own IPv6 address automatically using Stateless Address Autoconfiguration (SLAAC). Arrange the steps in the correct order and explain the purpose of each step. [BSCCPL AME 21-08-2026 (BUET)]
 
 Answer:
 
@@ -17466,7 +17565,7 @@ Answer:
    - Step 6 — Duplicate Address Detection on the new global address, for the same reason as step 2.
    - Step 7 — The address becomes valid and the host installs the router's link-local address as its default gateway. If the O flag was set, the host also asks a DHCPv6 server for the DNS server address, since basic SLAAC does not supply DNS information.
 
-3. **(a) What are the differences between IPv4 and IPv6, and why is IPv6 considered more secure?** *[NPCBL Sub Assistant Engineer: Cyber Security Analyst Date: 11 July 2026 (ET: N/A)]*
+4. **(a) What are the differences between IPv4 and IPv6, and why is IPv6 considered more secure?** *[NPCBL Sub Assistant Engineer: Cyber Security Analyst Date: 11 July 2026 (ET: N/A)]*
 
 Answer:
 
@@ -17491,25 +17590,18 @@ Answer:
    - No NAT, so end-to-end integrity checks and IPsec work without being broken by address rewriting.
    - Caution to state: IPv6 is not automatically safe. IPsec is available but often not enabled, and the flat public addressing removes the accidental hiding that NAT gave. A firewall is still essential.
 
-4. **How many bits in IPv4 and IPv6 address? Why NAT is not required in IPv6?** *[PGCB Assistant Engineer (CSE) 17.05.2024 compact it 398 (ET: BUET)]*
+5. **IPv6 headers enable faster processing and resulting throughput across intermediates transit routers than the legacy IPv4. Explain the key reasons.** *[RAKUB Assistant Network Engineer 05-06-2026]*
 
-Answer:
+    Answer: IPv6 headers enable faster processing and higher throughput on intermediate transit routers because the header architecture was redesigned to eliminate router-level bottlenecks present in IPv4.
 
-   Address size
-   ```
-   IPv4 = 32 bits  → 2^32  ≈ 4.3 × 10^9 addresses
-   IPv6 = 128 bits → 2^128 ≈ 3.4 × 10^38 addresses
-   ```
+    - Key Reasons for Faster Processing:
+      - Fixed 40-Byte Header Size: IPv4 has a variable header length (20–60 bytes due to options) requiring routers to process the IHL (Internet Header Length) field. IPv6 has a fixed 40-byte base header, allowing hardware ASICs and pipelined CPUs to parse headers at line rate.
+      - Elimination of Header Checksum: In IPv4, routers must recalculate and verify the header checksum at every hop because the TTL field decrements. IPv6 completely removed the header checksum (relying on Layer 2 and Layer 4 checksums), saving CPU cycles on intermediate routers.
+      - No Router-Level Fragmentation: In IPv4, routers fragment packets that exceed an outgoing interface's MTU. In IPv6, intermediate transit routers never perform fragmentation; if a packet exceeds MTU, the router drops it and sends an ICMPv6 "Packet Too Big" message to the source host, which performs Path MTU Discovery (PMTUD).
+      - Daisy-Chained Extension Headers: Specialized options in IPv6 are placed into separate Extension Headers chained via the "Next Header" field. Intermediate routers only inspect hop-by-hop extension headers, skipping all end-to-end options (e.g., routing, fragmentation, ESP).
+      - Optimized Routing Table Lookups: Hierarchical address allocation in IPv6 facilitates efficient route summarization, keeping routing tables smaller and lookup times faster.
 
-   Why NAT is not required in IPv6
-   - NAT was invented only to solve the IPv4 address shortage. It lets many private hosts share one public IPv4 address.
-   - IPv6 has 128-bit addresses, which is enough to give a globally unique public address to every device on earth many times over. There is no shortage to work around.
-   - A normal home or office is given a /64 or /56 prefix, so every device gets its own global address directly.
-   - With no NAT the connection is truly end to end, which restores peer-to-peer applications, VoIP, online gaming and IPsec, all of which NAT breaks by rewriting addresses and ports.
-   - It also removes the NAT state table, which was a bottleneck and a single point of failure in the router.
-   - Note: removing NAT removes the accidental hiding it provided, so a stateful firewall must be used for protection instead.
-
-5. **(ক) IP Address কী? IPv4 এবং IPv6 এর মধ্যে চারটি প্রধান পার্থক্য লিখুন।** *[18th NTRCA - College Lecturer (ICT) 13.07.2024 compact it 415 (ET: N/A)]*
+6. **(ক) IP Address কী? IPv4 এবং IPv6 এর মধ্যে চারটি প্রধান পার্থক্য লিখুন।** *[18th NTRCA - College Lecturer (ICT) 13.07.2024 compact it 415 (ET: N/A)]*
 
 Answer:
 
@@ -17528,7 +17620,25 @@ Answer:
 | Address types | Unicast, multicast, broadcast | Unicast, multicast, anycast — no broadcast |
 | Configuration and NAT | DHCP or manual; NAT needed | SLAAC auto-configuration; NAT not needed |
 
-6. **(a) Differentiate between IPV4 and IPV6.** *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 compact it 896 (ET: N/A)], [BREB Assistant General Manager (IT) 2021 compact it 934 (ET: N/A)], [WZPGCL Assistant Engineer (CSE) 27.05.2023 compact it 501 (ET: N/A)], [BMA Signal Assistant Engineer (Computer) 2021 compact it 932 (ET: BUET)]*
+7. **How many bits in IPv4 and IPv6 address? Why NAT is not required in IPv6?** *[PGCB Assistant Engineer (CSE) 17.05.2024 compact it 398 (ET: BUET)]*
+
+Answer:
+
+   Address size
+   ```
+   IPv4 = 32 bits  → 2^32  ≈ 4.3 × 10^9 addresses
+   IPv6 = 128 bits → 2^128 ≈ 3.4 × 10^38 addresses
+   ```
+
+   Why NAT is not required in IPv6
+   - NAT was invented only to solve the IPv4 address shortage. It lets many private hosts share one public IPv4 address.
+   - IPv6 has 128-bit addresses, which is enough to give a globally unique public address to every device on earth many times over. There is no shortage to work around.
+   - A normal home or office is given a /64 or /56 prefix, so every device gets its own global address directly.
+   - With no NAT the connection is truly end to end, which restores peer-to-peer applications, VoIP, online gaming and IPsec, all of which NAT breaks by rewriting addresses and ports.
+   - It also removes the NAT state table, which was a bottleneck and a single point of failure in the router.
+   - Note: removing NAT removes the accidental hiding it provided, so a stateful firewall must be used for protection instead.
+
+8. **(a) Differentiate between IPV4 and IPV6.** *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 compact it 896 (ET: N/A)], [BREB Assistant General Manager (IT) 2021 compact it 934 (ET: N/A)], [WZPGCL Assistant Engineer (CSE) 27.05.2023 compact it 501 (ET: N/A)], [BMA Signal Assistant Engineer (Computer) 2021 compact it 932 (ET: BUET)]*
 
 Answer:
 
@@ -17548,7 +17658,7 @@ Answer:
 | NAT | Required | Not required |
 | QoS | Type of Service | Traffic Class and Flow Label |
 
-7. **IPv4 and IPv6 how many bits and Why is NAT not needed in IPv6?** *[RPGCL Assistant Manager (ICT) 2022 compact it 652 (ET: BUET)]*
+9. **IPv4 and IPv6 how many bits and Why is NAT not needed in IPv6?** *[RPGCL Assistant Manager (ICT) 2022 compact it 652 (ET: BUET)]*
 
 Answer:
 
@@ -17566,7 +17676,55 @@ Answer:
    - The router no longer has to keep a large translation table, so it is simpler and faster.
    - Security must now come from a stateful firewall rather than from the side effect of NAT.
 
-8. **IPv6 address কত বিটের?** *[BPSC Computer Operator 2021 compact it 781 (ET: N/A)]*
+10. **What is the difference between stateful DHCPv6 and stateless DHCPv6?** *[RAKUB Network System Engineer (PO) 10.10.2021 compact it 840-841 (ET: N/A)]*
+
+Answer:
+
+| Point | Stateful DHCPv6 | Stateless DHCPv6 |
+|---|---|---|
+| Who gives the address | The DHCPv6 server assigns the full IPv6 address | The host builds its own address by SLAAC from the RA prefix |
+| What the server supplies | Address, prefix, DNS, domain name, other options | Only extra options such as DNS server and domain name |
+| Server keeps a record | Yes — it stores which address went to which client, so it holds state | No — it keeps no address binding |
+| RA flag used | M flag = 1 (managed) | O flag = 1, A flag = 1 (other configuration) |
+| Similar to | IPv4 DHCP | SLAAC plus a small information service |
+| Control over addressing | Full control, easy to audit and log | Less control, host chooses its own interface ID |
+| When to use | Enterprises that must track which device holds which address | Simple networks that only need DNS information |
+
+   - Both exist because plain SLAAC gives an address but cannot give the DNS server address, which almost every host needs.
+
+11. **What is DHCPv6?** *[RAKUB Network System Engineer (PO) 10.10.2021 compact it 841 (ET: N/A)]*
+
+Answer:
+
+    - DHCPv6 is the Dynamic Host Configuration Protocol for IPv6. It is the IPv6 version of DHCP, used to give hosts their address and other network settings automatically.
+    - It works over UDP; the client uses port 546 and the server uses port 547. The client sends to the multicast address FF02::1:2, which reaches all DHCPv6 servers and relay agents on the link.
+    - Message exchange is SOLICIT → ADVERTISE → REQUEST → REPLY, which matches DORA in IPv4 DHCP.
+    - Two modes: stateful, where the server assigns the address and remembers it, and stateless, where the host makes its own address by SLAAC and asks DHCPv6 only for DNS and domain information.
+    - It also supports prefix delegation (DHCPv6-PD), where an ISP hands a whole prefix such as a /56 to a customer router, which then splits it into /64 subnets.
+    - It identifies clients by a DUID rather than by MAC address, so the identity survives a change of network card.
+
+12. **Explain IPv6 link local address and multicast address.** *[RAKUB Network System Engineer (PO) 10.10.2021 compact it 843 (ET: N/A)]*
+
+Answer:
+
+    Link-local address
+    - Range FE80::/10, in practice always FE80::/64. Every IPv6 interface configures one automatically as soon as it comes up, even if no router exists.
+    - It is valid only on that one link. A router never forwards a packet with a link-local source or destination, so the same FE80:: address can be reused on every link.
+    - Formed as FE80:: plus a 64-bit interface identifier, taken from the MAC address by EUI-64 or generated randomly.
+    - Used for Neighbor Discovery, Router Solicitation and Advertisement, DHCPv6 exchange, and as the next-hop address in routing tables. OSPFv3 and other routing protocols peer over link-local addresses.
+
+    Multicast address
+    - Range FF00::/8 — any address starting with FF is multicast. It delivers one packet to a group of interested nodes, and it replaces broadcast, which IPv6 does not have.
+    - Format: FF, then 4 flag bits, then 4 scope bits, then the 112-bit group ID. The scope decides how far it travels — 1 is interface-local, 2 is link-local, 5 is site-local, E is global.
+    - Well known groups:
+      FF02::1 — all nodes on the link
+      FF02::2 — all routers on the link
+      FF02::5 and FF02::6 — OSPFv3 routers
+      FF02::1:2 — all DHCPv6 servers and relay agents
+      FF02::1:FFxx:xxxx — solicited-node multicast, used by Neighbor Discovery in place of ARP
+    - Because only the members of the group process the packet, IPv6 wastes far less CPU and bandwidth than IPv4 broadcast.
+
+13. **IPv6 address কত বিটের?** *[BPSC Computer Operator 2021 compact it 781 (ET: N/A)]*
 
    Answer: একটি IPv6 ঠিকানা **১২৮ বিট** দীর্ঘ।
 
@@ -17620,55 +17778,7 @@ Answer:
    - ১২৮ বিট মানে প্রায় **৩৪০ আনডেসিলিয়ন** ঠিকানা — পৃথিবীর প্রতিটি মানুষের জন্য ১০²⁸টিরও বেশি। তাই IPv6-এ ঠিকানা ফুরানোর আশঙ্কা নেই।
    - কয়েকটি বিশেষ ঠিকানা: **`::1`** = loopback (IPv4-এর 127.0.0.1), **`::`** = unspecified (0.0.0.0), **`FE80::/10`** = link-local।
 
-9. **What is the difference between stateful DHCPv6 and stateless DHCPv6?** *[RAKUB Network System Engineer (PO) 10.10.2021 compact it 840-841 (ET: N/A)]*
-
-Answer:
-
-| Point | Stateful DHCPv6 | Stateless DHCPv6 |
-|---|---|---|
-| Who gives the address | The DHCPv6 server assigns the full IPv6 address | The host builds its own address by SLAAC from the RA prefix |
-| What the server supplies | Address, prefix, DNS, domain name, other options | Only extra options such as DNS server and domain name |
-| Server keeps a record | Yes — it stores which address went to which client, so it holds state | No — it keeps no address binding |
-| RA flag used | M flag = 1 (managed) | O flag = 1, A flag = 1 (other configuration) |
-| Similar to | IPv4 DHCP | SLAAC plus a small information service |
-| Control over addressing | Full control, easy to audit and log | Less control, host chooses its own interface ID |
-| When to use | Enterprises that must track which device holds which address | Simple networks that only need DNS information |
-
-   - Both exist because plain SLAAC gives an address but cannot give the DNS server address, which almost every host needs.
-
-10. **What is DHCPv6?** *[RAKUB Network System Engineer (PO) 10.10.2021 compact it 841 (ET: N/A)]*
-
-Answer:
-
-    - DHCPv6 is the Dynamic Host Configuration Protocol for IPv6. It is the IPv6 version of DHCP, used to give hosts their address and other network settings automatically.
-    - It works over UDP; the client uses port 546 and the server uses port 547. The client sends to the multicast address FF02::1:2, which reaches all DHCPv6 servers and relay agents on the link.
-    - Message exchange is SOLICIT → ADVERTISE → REQUEST → REPLY, which matches DORA in IPv4 DHCP.
-    - Two modes: stateful, where the server assigns the address and remembers it, and stateless, where the host makes its own address by SLAAC and asks DHCPv6 only for DNS and domain information.
-    - It also supports prefix delegation (DHCPv6-PD), where an ISP hands a whole prefix such as a /56 to a customer router, which then splits it into /64 subnets.
-    - It identifies clients by a DUID rather than by MAC address, so the identity survives a change of network card.
-
-11. **Explain IPv6 link local address and multicast address.** *[RAKUB Network System Engineer (PO) 10.10.2021 compact it 843 (ET: N/A)]*
-
-Answer:
-
-    Link-local address
-    - Range FE80::/10, in practice always FE80::/64. Every IPv6 interface configures one automatically as soon as it comes up, even if no router exists.
-    - It is valid only on that one link. A router never forwards a packet with a link-local source or destination, so the same FE80:: address can be reused on every link.
-    - Formed as FE80:: plus a 64-bit interface identifier, taken from the MAC address by EUI-64 or generated randomly.
-    - Used for Neighbor Discovery, Router Solicitation and Advertisement, DHCPv6 exchange, and as the next-hop address in routing tables. OSPFv3 and other routing protocols peer over link-local addresses.
-
-    Multicast address
-    - Range FF00::/8 — any address starting with FF is multicast. It delivers one packet to a group of interested nodes, and it replaces broadcast, which IPv6 does not have.
-    - Format: FF, then 4 flag bits, then 4 scope bits, then the 112-bit group ID. The scope decides how far it travels — 1 is interface-local, 2 is link-local, 5 is site-local, E is global.
-    - Well known groups:
-      FF02::1 — all nodes on the link
-      FF02::2 — all routers on the link
-      FF02::5 and FF02::6 — OSPFv3 routers
-      FF02::1:2 — all DHCPv6 servers and relay agents
-      FF02::1:FFxx:xxxx — solicited-node multicast, used by Neighbor Discovery in place of ARP
-    - Because only the members of the group process the packet, IPv6 wastes far less CPU and bandwidth than IPv4 broadcast.
-
-12. **Write down the difference between IPv4 and IPv6.** *[BREB Assistant Junior Engineer (IT) 2019 compact it 1122-1123 (ET: BREB)]*
+14. **Write down the difference between IPv4 and IPv6.** *[BREB Assistant Junior Engineer (IT) 2019 compact it 1122-1123 (ET: BREB)]*
 
 Answer:
 
@@ -17690,7 +17800,7 @@ Answer:
 | NAT | Commonly required | Not required |
 | Minimum MTU | 576 bytes | 1280 bytes |
 
-13. **How many bits for IPv6? Write an example IPv6?** *[WZPDCL Assistant Engineer (CSE) 2019 compact it 1150 (ET: KUET)]*
+15. **How many bits for IPv6? Write an example IPv6?** *[WZPDCL Assistant Engineer (CSE) 2019 compact it 1150 (ET: KUET)]*
 
 Answer:
 
@@ -17729,36 +17839,34 @@ Answer:
    - Hexadecimal digits are case-insensitive: `FE80::1` and `fe80::1` are the same address.
    - Count carefully — 8 groups × 4 hex digits × 4 bits = 128 bits. A common exam mistake is answering 64 or 256.
 
-14. **IPv4 vs IPv6: List 3 major differences between IPv4 and IPv6. What is used as a substitute for ARP in IPv6?** *[Combined Bank Assistant Network Engineer 16-10-2026]*
-
-    Answer: In IPv6, the Neighbor Discovery Protocol (NDP) is used as a substitute for ARP.
-
-    - 3 Major Differences Between IPv4 and IPv6:
-      | Parameter | IPv4 | IPv6 |
-      |---|---|---|
-      | Address Size & Space | 32-bit address (~4.3 billion addresses), represented in dotted decimal (e.g., `192.168.1.1`) | 128-bit address (~3.4 x 10^38 addresses), represented in hexadecimal with colons (e.g., `2001:db8::1`) |
-      | Header & Processing | Variable length header (20–60 bytes) with checksum; routers perform packet fragmentation | Fixed length header (40 bytes) with no checksum; fragmentation done only by source host, speeding router transit |
-      | Address Resolution | Uses broadcast-based Address Resolution Protocol (ARP) to map IP to MAC | Uses multicast-based Neighbor Discovery Protocol (NDP) using ICMPv6 Neighbor Solicitation / Advertisement |
-
-    - Substitute for ARP in IPv6 (NDP):
-      - IPv6 eliminates broadcast entirely. Instead, NDP operates via ICMPv6 using:
-        - Neighbor Solicitation (NS - ICMPv6 type 135): Multicast to the solicited-node multicast address.
-        - Neighbor Advertisement (NA - ICMPv6 type 136): Unicast response with the link-layer MAC address.
-
-15. **IPv6 headers enable faster processing and resulting throughput across intermediates transit routers than the legacy IPv4. Explain the key reasons.** *[RAKUB Assistant Network Engineer 05-06-2026]*
-
-    Answer: IPv6 headers enable faster processing and higher throughput on intermediate transit routers because the header architecture was redesigned to eliminate router-level bottlenecks present in IPv4.
-
-    - Key Reasons for Faster Processing:
-      - Fixed 40-Byte Header Size: IPv4 has a variable header length (20–60 bytes due to options) requiring routers to process the IHL (Internet Header Length) field. IPv6 has a fixed 40-byte base header, allowing hardware ASICs and pipelined CPUs to parse headers at line rate.
-      - Elimination of Header Checksum: In IPv4, routers must recalculate and verify the header checksum at every hop because the TTL field decrements. IPv6 completely removed the header checksum (relying on Layer 2 and Layer 4 checksums), saving CPU cycles on intermediate routers.
-      - No Router-Level Fragmentation: In IPv4, routers fragment packets that exceed an outgoing interface's MTU. In IPv6, intermediate transit routers never perform fragmentation; if a packet exceeds MTU, the router drops it and sends an ICMPv6 "Packet Too Big" message to the source host, which performs Path MTU Discovery (PMTUD).
-      - Daisy-Chained Extension Headers: Specialized options in IPv6 are placed into separate Extension Headers chained via the "Next Header" field. Intermediate routers only inspect hop-by-hop extension headers, skipping all end-to-end options (e.g., routing, fragmentation, ESP).
-      - Optimized Routing Table Lookups: Hierarchical address allocation in IPv6 facilitates efficient route summarization, keeping routing tables smaller and lookup times faster.
-
 ## Flow Control & Data Link Layer (Stop-and-Wait) (15)
 
-1. A single-mode optical fiber communication link connects two locations 250\text{ km} apart using WDM technology with 50 channels, where each channel provides a bit rate of 10\text{ Gbps}. The refractive index of the fiber is 1.5, and data is transmitted using the Stop-and-Wait protocol. A 1\text{ GB} file is divided into suitable data frames, and after successfully receiving each frame, the receiver sends a 54-byte acknowledgment (ACK) back to the sender. Assuming no processing or queuing delay, determine the total time required to completely transfer the 1\text{ GB} file, including data transmission time, propagation delay, ACK transmission time, and the Stop-and-Wait waiting time. [BSCCPL AME 21-08-2026 (BUET)]
+### Previous Year Questions (15)
+
+1. **Spanning Tree Protocol (STP): Why is Spanning Tree Protocol used? Why do loops occur in switches, and how does STP work to prevent loops?** *[Combined Bank Assistant Network Engineer 16-10-2026]*
+
+    Answer: Spanning Tree Protocol (STP, IEEE 802.1D) is a Layer 2 network protocol used to prevent switching loops and broadcast storms in redundant Ethernet networks.
+
+    - Why Loops Occur in Switches:
+      - Redundant physical links between switches are deployed to avoid single points of failure.
+      - When an unknown unicast or broadcast frame (e.g., ARP request) enters a switch, the switch floods it out of all ports.
+      - Because Ethernet frames lack a TTL (Time-to-Live) field, looped frames circulate indefinitely between switches.
+      - Consequences: Broadcast storms that saturate link bandwidth, MAC address table flapping (thrashing), and duplicate frame deliveries that crash host network stacks.
+
+    - How STP Works to Prevent Loops:
+      - Root Bridge Election: Switches exchange Bridge Protocol Data Units (BPDUs). The switch with the lowest Bridge ID (Priority + MAC address) is elected Root Bridge.
+      - Port Role Determination:
+        - Root Port (RP): One port on each non-root switch with the lowest root path cost to the root bridge.
+        - Designated Port (DP): The port with the lowest path cost on each segment (forwards traffic). All ports on the Root Bridge are DPs.
+        - Non-Designated / Blocking Port (BP): Redundant ports placed into blocking mode to break the loop.
+      - Topology Pruning: Logically blocks redundant paths while keeping them in standby. If an active link fails, STP recalculates and unblocks the standby port automatically.
+
+   Why STP is needed
+   ![A switched network in which a root bridge has been elected and one port on the redundant path has been placed in the blocking state, breaking the physical loop while keeping it available as a backup](images/stp-root-bridge.jpg)
+
+   *A loop in a switched LAN causes a broadcast storm, because frames have no TTL at Layer 2. STP elects a root bridge and blocks just enough ports to leave a single active path — and unblocks them if a link fails. (Diagram: GeeksforGeeks, "Spanning Tree Protocol".)*
+
+2. A single-mode optical fiber communication link connects two locations 250\text{ km} apart using WDM technology with 50 channels, where each channel provides a bit rate of 10\text{ Gbps}. The refractive index of the fiber is 1.5, and data is transmitted using the Stop-and-Wait protocol. A 1\text{ GB} file is divided into suitable data frames, and after successfully receiving each frame, the receiver sends a 54-byte acknowledgment (ACK) back to the sender. Assuming no processing or queuing delay, determine the total time required to completely transfer the 1\text{ GB} file, including data transmission time, propagation delay, ACK transmission time, and the Stop-and-Wait waiting time. [BSCCPL AME 21-08-2026 (BUET)]
 
 Answer:
 
@@ -17831,7 +17939,58 @@ Answer:
    - This is the real lesson of the problem. A 500 Gbps link is reduced to about 4.8 Mbps because Stop-and-Wait allows only one frame in flight while the sender waits 2500 µs for the acknowledgement. A sliding-window protocol with a large window is essential on a long fast link.
    - Assumptions to state in the exam: the frame size is taken as 1500 bytes because the question says "suitable data frames" without giving a value, and 1 GB is taken as 10^9 bytes. If 1 GB = 2^30 bytes is used, N = 715,828 and the total becomes about 1789.6 s. <!-- verify -->
 
-2. **Using an explanation of the difference between flow-control and congestion control, discuss the impact of a stable end-to-end latency.** *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 compact it 424 (ET: BIBM)]*
+3. **Excessive broadcast traffic in LAN. What is the cause and solution?** *[RAKUB Assistant Network Engineer 05-06-2026]*
+
+    Answer: Excessive broadcast traffic in a LAN (often escalating into a broadcast storm) occurs when broadcast frames consume excessive bandwidth and switch CPU cycles, degrading network performance.
+
+    - Causes of Excessive Broadcast Traffic:
+      - Switching Loops: Redundant physical switch links without Spanning Tree Protocol (STP enabled) or STP misconfiguration cause Layer 2 frames to circulate and multiply endlessly.
+      - Oversized Broadcast Domains: A single flat network (e.g., large /16 or /20 subnet) with hundreds of hosts generating ARP requests, DHCP discovers, and NetBIOS broadcasts.
+      - Faulty Hardware or Malfunctioning NIC: A failing network card or jabbering port that floods the network with continuous broadcast packets.
+      - Malware / Worm Infections: Infected endpoint devices actively scanning the local subnet via ARP and UDP broadcasts to propagate.
+      - IP/MAC Spoofing Attacks: Malicious hosts generating DoS floods via broadcast amplification.
+
+    - Solutions:
+      - Enable Spanning Tree Protocol (STP / RSTP / MSTP): Enforce STP with BPDU Guard and Root Guard to automatically block redundant paths and eliminate switching loops.
+      - Network Segmentation via VLANs: Subdivide the flat LAN into smaller VLANs (e.g. max 150–250 hosts per subnet/VLAN) to confine broadcasts to small Layer 2 domains.
+      - Broadcast Storm Control: Configure storm control thresholds on switch access ports to drop broadcast traffic exceeding a defined percentage (e.g. `storm-control broadcast level 10.0`).
+      - Port Security & DAI: Implement Dynamic ARP Inspection (DAI) and DHCP Snooping to filter rogue ARP and DHCP broadcasts.
+      - Identify and Quarantine Faulty Hosts: Monitor switch port counters (`show interfaces`) for abnormal broadcast rates and isolate defective or infected machines.
+
+4. **A satellite link has a one-way propagation delay of 250 ms and a transmission rate 1 Mbps. Frame size 1000 bytes, calculate utilization efficiency if stop-and-wait protocol is used what is the minimum window size required to achieve 100% efficiency.** *[RAKUB Assistant Network Engineer 05-06-2026]*
+
+    Answer: Given:
+    - One-way propagation delay (Tp) = 250 ms = 0.250 s
+    - Transmission rate (Bandwidth, B) = 1 Mbps = 10^6 bps
+    - Frame size (L) = 1000 bytes = 1000 * 8 = 8000 bits
+
+    - Step 1: Calculate Transmission Delay (Tt)
+      Tt = L / B = 8000 bits / 10^6 bps = 0.008 s = 8 ms
+
+    - Step 2: Calculate Propagation Parameter (a)
+      a = Tp / Tt = 250 ms / 8 ms = 31.25
+
+    - Step 3: Calculate Stop-and-Wait Utilization Efficiency (eta)
+      Assuming negligible ACK transmission time and processing delay:
+      Total cycle time = Tt + 2 * Tp = 8 ms + 2 * (250 ms) = 508 ms
+      eta = Tt / (Tt + 2 * Tp) = 1 / (1 + 2a)
+      eta = 8 / 508 = 0.015748 = 1.575%
+
+    - Step 4: Calculate Minimum Window Size (W) for 100% Efficiency
+      To achieve 100% efficiency (eta = 1.0) using sliding window protocol:
+      W >= 1 + 2a = 1 + 2 * (31.25) = 1 + 62.5 = 63.5
+      W = ceil(Total Cycle Time / Tt) = ceil(508 / 8) = 64 frames
+
+    - Result:
+      - Stop-and-Wait Efficiency = 1.575%
+      - Minimum window size for 100% efficiency = 64 frames.
+
+   Why the delay matters
+   ![A diagram of the bandwidth-delay product: the link visualised as a pipe whose capacity in bits equals the data rate multiplied by the round-trip propagation delay](images/bandwidth-delay-product.png)
+
+   *Think of the link as a pipe. Bandwidth is how wide it is, propagation delay is how long it is, and their product is how many bits it holds. A satellite hop is a very long pipe, so stop-and-wait leaves it almost empty. (Diagram: GeeksforGeeks, "Bandwidth-Delay Product".)*
+
+5. **Using an explanation of the difference between flow-control and congestion control, discuss the impact of a stable end-to-end latency.** *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 compact it 424 (ET: BIBM)]*
 
 Answer:
 
@@ -17861,7 +18020,7 @@ Answer:
 
    *Flow control protects the **receiver** from being overrun; congestion control protects the **network** from being overloaded. Stop-and-wait is flow control at its simplest — one frame outstanding at a time, which is safe but wastes the link on a long path. (Diagram: GeeksforGeeks, "Stop and Wait ARQ".)*
 
-3. **(খ) Congestion কী? Network-এ কীভাবে Congestion নিয়ন্ত্রণ করা যায়? আলোচনা করুন।** *[18th NTRCA - College Lecturer (ICT) 13.07.2024 compact it 415 (ET: N/A)]*
+6. **(খ) Congestion কী? Network-এ কীভাবে Congestion নিয়ন্ত্রণ করা যায়? আলোচনা করুন।** *[18th NTRCA - College Lecturer (ICT) 13.07.2024 compact it 415 (ET: N/A)]*
 
 Answer:
 
@@ -17892,7 +18051,7 @@ Answer:
 
    *লিকি বাকেট অ্যালগরিদম বার্স্টি ট্রাফিককে একটি স্থির হারে বের করে দেয়; বালতি ভরে গেলে বাড়তি প্যাকেট ফেলে দেওয়া হয়। (Diagram: GeeksforGeeks, "Leaky Bucket Algorithm".)*
 
-4. **Unit of data link layer?** *[BCC Assistant Programmer 11.11.2023 compact it 547 (ET: N/A)]*
+7. **Unit of data link layer?** *[BCC Assistant Programmer 11.11.2023 compact it 547 (ET: N/A)]*
 
    Answer: The unit — the **PDU** (Protocol Data Unit) — of the Data Link layer is the **FRAME**.
 
@@ -17943,7 +18102,28 @@ Answer:
    - Memory hook, bottom up: **Bit → Frame → Packet → Segment**, and plain "Data" for layers 5–7.
    - Say **segment for TCP** and **datagram for UDP**. Calling a transport-layer unit a "packet" is the usual lost mark.
 
-5. **(ক) নেটওয়ার্কে ডাটা প্যাকেটে trailer কোথায় এবং কেন ব্যবহার করা হয়? উদাহরণ দিন।** *[BPSC Sub-Assistant Engineer (Ministry of Food) 2021 compact it 775 (ET: N/A)]*
+8. **How STP works? Explain congestion control algorithm.** *[RAKUB Network System Engineer (PO) 10.10.2021 compact it 842-843 (ET: N/A)]*
+
+Answer:
+
+   How STP works
+   - STP (Spanning Tree Protocol, IEEE 802.1D) removes loops from a switched network. Loops are dangerous at layer 2 because a frame has no TTL, so a broadcast would circulate for ever and cause a broadcast storm.
+   - Step 1 — elect the root bridge. All switches exchange BPDUs. The switch with the lowest bridge ID (priority followed by MAC address) becomes the root.
+   - Step 2 — each non-root switch picks one root port, the port with the lowest path cost towards the root.
+   - Step 3 — on every segment, one designated port is chosen, again by lowest cost to the root.
+   - Step 4 — every remaining port is put into blocking state, which breaks the loop while keeping the link ready as a backup.
+   - Port states are blocking, listening, learning, forwarding and disabled. Convergence takes about 30–50 seconds in classic STP, which is why RSTP (802.1w) is used today, converging in a few seconds.
+   - If an active link fails, a blocked port is reactivated automatically, so STP gives loop prevention and redundancy together.
+
+   Congestion control algorithm in TCP
+   - Slow start — cwnd starts at 1 MSS and doubles every RTT, so growth is exponential until it reaches the slow-start threshold (ssthresh).
+   - Congestion avoidance — beyond ssthresh, cwnd grows by only 1 MSS per RTT, which is additive increase.
+   - On a timeout — the network is badly congested, so ssthresh is set to half the current window and cwnd drops back to 1 MSS, restarting slow start.
+   - Fast retransmit — three duplicate ACKs indicate one lost segment, so it is resent immediately without waiting for the timer.
+   - Fast recovery — after fast retransmit, cwnd is halved instead of reset to 1, so the connection keeps running. This combination is called AIMD, additive increase multiplicative decrease.
+   - Supporting mechanisms at the router: RED drops a few packets early to warn senders, and ECN marks packets instead of dropping them.
+
+9. **(ক) নেটওয়ার্কে ডাটা প্যাকেটে trailer কোথায় এবং কেন ব্যবহার করা হয়? উদাহরণ দিন।** *[BPSC Sub-Assistant Engineer (Ministry of Food) 2021 compact it 775 (ET: N/A)]*
 
 Answer:
 
@@ -17967,28 +18147,7 @@ Answer:
    - HDLC and PPP — a 2-byte or 4-byte FCS, followed by the closing flag 01111110.
    - Note that only the data link layer adds a trailer. The IP header and the TCP header are headers only, with no trailer.
 
-6. **How STP works? Explain congestion control algorithm.** *[RAKUB Network System Engineer (PO) 10.10.2021 compact it 842-843 (ET: N/A)]*
-
-Answer:
-
-   How STP works
-   - STP (Spanning Tree Protocol, IEEE 802.1D) removes loops from a switched network. Loops are dangerous at layer 2 because a frame has no TTL, so a broadcast would circulate for ever and cause a broadcast storm.
-   - Step 1 — elect the root bridge. All switches exchange BPDUs. The switch with the lowest bridge ID (priority followed by MAC address) becomes the root.
-   - Step 2 — each non-root switch picks one root port, the port with the lowest path cost towards the root.
-   - Step 3 — on every segment, one designated port is chosen, again by lowest cost to the root.
-   - Step 4 — every remaining port is put into blocking state, which breaks the loop while keeping the link ready as a backup.
-   - Port states are blocking, listening, learning, forwarding and disabled. Convergence takes about 30–50 seconds in classic STP, which is why RSTP (802.1w) is used today, converging in a few seconds.
-   - If an active link fails, a blocked port is reactivated automatically, so STP gives loop prevention and redundancy together.
-
-   Congestion control algorithm in TCP
-   - Slow start — cwnd starts at 1 MSS and doubles every RTT, so growth is exponential until it reaches the slow-start threshold (ssthresh).
-   - Congestion avoidance — beyond ssthresh, cwnd grows by only 1 MSS per RTT, which is additive increase.
-   - On a timeout — the network is badly congested, so ssthresh is set to half the current window and cwnd drops back to 1 MSS, restarting slow start.
-   - Fast retransmit — three duplicate ACKs indicate one lost segment, so it is resent immediately without waiting for the timer.
-   - Fast recovery — after fast retransmit, cwnd is halved instead of reset to 1, so the connection keeps running. This combination is called AIMD, additive increase multiplicative decrease.
-   - Supporting mechanisms at the router: RED drops a few packets early to warn senders, and ECN marks packets instead of dropping them.
-
-7. **Host A is sending data to Host B over a full duplex link. A and B are using the sliding window protocol for flow control. The send and receive window size are 5 packets each. Data packets (sent only from A to B) are all 1000 bytes long and transmission time for such a packet is 50\mu\text{s}. Acknowledgement packets (sent only from B to A) are very small and require negligible transmission time. The propagation delay over the link is 200\mu\text{s}. What is the maximum achievable throughput in this communication?** *[BAUST Assistant Programmer 2021 compact it 918 (ET: N/A)]*
+10. **Host A is sending data to Host B over a full duplex link. A and B are using the sliding window protocol for flow control. The send and receive window size are 5 packets each. Data packets (sent only from A to B) are all 1000 bytes long and transmission time for such a packet is 50\mu\text{s}. Acknowledgement packets (sent only from B to A) are very small and require negligible transmission time. The propagation delay over the link is 200\mu\text{s}. What is the maximum achievable throughput in this communication?** *[BAUST Assistant Programmer 2021 compact it 918 (ET: N/A)]*
 
 Answer:
 
@@ -18044,7 +18203,7 @@ Answer:
 
    *Stop-and-wait keeps exactly one frame in flight; a sliding window keeps a whole window of them, which is what fills a long, fast link. The useful measure is the **bandwidth-delay product** — how many bits the link can hold at once. (Diagram: GeeksforGeeks, "Stop and Wait ARQ".)*
 
-8. **What is the piggybacking and MAC Address?** *[BOF Assistant Engineer (EEE/ME/CSE) 2021 compact it 921 (ET: N/A)]*
+11. **What is the piggybacking and MAC Address?** *[BOF Assistant Engineer (EEE/ME/CSE) 2021 compact it 921 (ET: N/A)]*
 
 Answer:
 
@@ -18061,7 +18220,7 @@ Answer:
    - It works at the data link layer and is used only within one LAN. A router rewrites the source and destination MAC at every hop, while the IP addresses stay unchanged.
    - FF:FF:FF:FF:FF:FF is the broadcast MAC address. ARP is the protocol that finds the MAC address matching a known IP address.
 
-9. **(i) Congestion Control কী? কী কী ভাবে Congestion Control করা যায়?** *[BPSC Assistant Network Engineer 2020 compact it 950 (ET: N/A)]*
+12. **(i) Congestion Control কী? কী কী ভাবে Congestion Control করা যায়?** *[BPSC Assistant Network Engineer 2020 compact it 950 (ET: N/A)]*
 
 Answer:
 
@@ -18091,7 +18250,7 @@ Answer:
 
    *কনজেশন নিয়ন্ত্রণের দুটি পরিচিত অ্যালগরিদম — **লিকি বাকেট** (সব সময় স্থির হার) ও **টোকেন বাকেট** (জমানো টোকেন থাকলে বার্স্ট অনুমোদিত)। (Diagram: GeeksforGeeks, "Leaky Bucket Algorithm".)*
 
-10. **Two OSI layers which known as “flow Control” which are those? Write them and explain.** *[Bangladesh Bank Assistant Programmer 2019 compact it 1156 (ET: DU)]*
+13. **Two OSI layers which known as “flow Control” which are those? Write them and explain.** *[Bangladesh Bank Assistant Programmer 2019 compact it 1156 (ET: DU)]*
 
 Answer:
 
@@ -18111,7 +18270,7 @@ Answer:
 
     - Short way to remember it: layer 2 flow control is between neighbours, layer 4 flow control is between the two ends of the conversation.
 
-11. **What is piggybacking in Networking? Difference among Hub, Switch and Router.** *[BCC-4TDC Assistant Programmer 2019 compact it 1161 (ET: BCC)]*
+14. **What is piggybacking in Networking? Difference among Hub, Switch and Router.** *[BCC-4TDC Assistant Programmer 2019 compact it 1161 (ET: BCC)]*
 
 Answer:
 
@@ -18135,7 +18294,7 @@ Answer:
 | Extra features | None | VLAN, STP, port security, QoS | NAT, DHCP, ACL, firewall, fragmentation |
 | Status | Obsolete | Standard in every LAN | Needed for internet access |
 
-12. **Explain IEEE 802.3 frame format.** *[Multiple Ministry Assistant Programmer 2017 compact it 1233 (ET: N/A)]*
+15. **Explain IEEE 802.3 frame format.** *[Multiple Ministry Assistant Programmer 2017 compact it 1233 (ET: N/A)]*
 
 Answer:
 
@@ -18160,82 +18319,9 @@ Answer:
 
     - Frame size: minimum 64 bytes, maximum 1518 bytes, not counting the preamble and SFD. A jumbo frame extends the data field up to 9000 bytes but is outside the standard.
 
-
-13. **Spanning Tree Protocol (STP): Why is Spanning Tree Protocol used? Why do loops occur in switches, and how does STP work to prevent loops?** *[Combined Bank Assistant Network Engineer 16-10-2026]*
-
-    Answer: Spanning Tree Protocol (STP, IEEE 802.1D) is a Layer 2 network protocol used to prevent switching loops and broadcast storms in redundant Ethernet networks.
-
-    - Why Loops Occur in Switches:
-      - Redundant physical links between switches are deployed to avoid single points of failure.
-      - When an unknown unicast or broadcast frame (e.g., ARP request) enters a switch, the switch floods it out of all ports.
-      - Because Ethernet frames lack a TTL (Time-to-Live) field, looped frames circulate indefinitely between switches.
-      - Consequences: Broadcast storms that saturate link bandwidth, MAC address table flapping (thrashing), and duplicate frame deliveries that crash host network stacks.
-
-    - How STP Works to Prevent Loops:
-      - Root Bridge Election: Switches exchange Bridge Protocol Data Units (BPDUs). The switch with the lowest Bridge ID (Priority + MAC address) is elected Root Bridge.
-      - Port Role Determination:
-        - Root Port (RP): One port on each non-root switch with the lowest root path cost to the root bridge.
-        - Designated Port (DP): The port with the lowest path cost on each segment (forwards traffic). All ports on the Root Bridge are DPs.
-        - Non-Designated / Blocking Port (BP): Redundant ports placed into blocking mode to break the loop.
-      - Topology Pruning: Logically blocks redundant paths while keeping them in standby. If an active link fails, STP recalculates and unblocks the standby port automatically.
-
-   Why STP is needed
-   ![A switched network in which a root bridge has been elected and one port on the redundant path has been placed in the blocking state, breaking the physical loop while keeping it available as a backup](images/stp-root-bridge.jpg)
-
-   *A loop in a switched LAN causes a broadcast storm, because frames have no TTL at Layer 2. STP elects a root bridge and blocks just enough ports to leave a single active path — and unblocks them if a link fails. (Diagram: GeeksforGeeks, "Spanning Tree Protocol".)*
-
-14. **Excessive broadcast traffic in LAN. What is the cause and solution?** *[RAKUB Assistant Network Engineer 05-06-2026]*
-
-    Answer: Excessive broadcast traffic in a LAN (often escalating into a broadcast storm) occurs when broadcast frames consume excessive bandwidth and switch CPU cycles, degrading network performance.
-
-    - Causes of Excessive Broadcast Traffic:
-      - Switching Loops: Redundant physical switch links without Spanning Tree Protocol (STP enabled) or STP misconfiguration cause Layer 2 frames to circulate and multiply endlessly.
-      - Oversized Broadcast Domains: A single flat network (e.g., large /16 or /20 subnet) with hundreds of hosts generating ARP requests, DHCP discovers, and NetBIOS broadcasts.
-      - Faulty Hardware or Malfunctioning NIC: A failing network card or jabbering port that floods the network with continuous broadcast packets.
-      - Malware / Worm Infections: Infected endpoint devices actively scanning the local subnet via ARP and UDP broadcasts to propagate.
-      - IP/MAC Spoofing Attacks: Malicious hosts generating DoS floods via broadcast amplification.
-
-    - Solutions:
-      - Enable Spanning Tree Protocol (STP / RSTP / MSTP): Enforce STP with BPDU Guard and Root Guard to automatically block redundant paths and eliminate switching loops.
-      - Network Segmentation via VLANs: Subdivide the flat LAN into smaller VLANs (e.g. max 150–250 hosts per subnet/VLAN) to confine broadcasts to small Layer 2 domains.
-      - Broadcast Storm Control: Configure storm control thresholds on switch access ports to drop broadcast traffic exceeding a defined percentage (e.g. `storm-control broadcast level 10.0`).
-      - Port Security & DAI: Implement Dynamic ARP Inspection (DAI) and DHCP Snooping to filter rogue ARP and DHCP broadcasts.
-      - Identify and Quarantine Faulty Hosts: Monitor switch port counters (`show interfaces`) for abnormal broadcast rates and isolate defective or infected machines.
-
-15. **A satellite link has a one-way propagation delay of 250 ms and a transmission rate 1 Mbps. Frame size 1000 bytes, calculate utilization efficiency if stop-and-wait protocol is used what is the minimum window size required to achieve 100% efficiency.** *[RAKUB Assistant Network Engineer 05-06-2026]*
-
-    Answer: Given:
-    - One-way propagation delay (Tp) = 250 ms = 0.250 s
-    - Transmission rate (Bandwidth, B) = 1 Mbps = 10^6 bps
-    - Frame size (L) = 1000 bytes = 1000 * 8 = 8000 bits
-
-    - Step 1: Calculate Transmission Delay (Tt)
-      Tt = L / B = 8000 bits / 10^6 bps = 0.008 s = 8 ms
-
-    - Step 2: Calculate Propagation Parameter (a)
-      a = Tp / Tt = 250 ms / 8 ms = 31.25
-
-    - Step 3: Calculate Stop-and-Wait Utilization Efficiency (eta)
-      Assuming negligible ACK transmission time and processing delay:
-      Total cycle time = Tt + 2 * Tp = 8 ms + 2 * (250 ms) = 508 ms
-      eta = Tt / (Tt + 2 * Tp) = 1 / (1 + 2a)
-      eta = 8 / 508 = 0.015748 = 1.575%
-
-    - Step 4: Calculate Minimum Window Size (W) for 100% Efficiency
-      To achieve 100% efficiency (eta = 1.0) using sliding window protocol:
-      W >= 1 + 2a = 1 + 2 * (31.25) = 1 + 62.5 = 63.5
-      W = ceil(Total Cycle Time / Tt) = ceil(508 / 8) = 64 frames
-
-    - Result:
-      - Stop-and-Wait Efficiency = 1.575%
-      - Minimum window size for 100% efficiency = 64 frames.
-
-   Why the delay matters
-   ![A diagram of the bandwidth-delay product: the link visualised as a pipe whose capacity in bits equals the data rate multiplied by the round-trip propagation delay](images/bandwidth-delay-product.png)
-
-   *Think of the link as a pipe. Bandwidth is how wide it is, propagation delay is how long it is, and their product is how many bits it holds. A satellite hop is a very long pipe, so stop-and-wait leaves it almost empty. (Diagram: GeeksforGeeks, "Bandwidth-Delay Product".)*
-
 ## Physical Layer & Optical Fiber (Attenuation & Power Budget) (13)
+
+### Previous Year Questions (13)
 
 1. **A fiber optic network is designed using single-mode fiber with an attenuation of 0.35 dB/km. The network includes a splitter with a 14 dB loss as specified in the datasheet. Additionally, there are two mechanical splices (each with 0.1 dB loss) and two connectors (each with 0.75 dB loss). Given the following parameters:**
    * **Transmitter Power: 5 dBm**
@@ -18388,7 +18474,25 @@ Answer:
 
    *Light entering the core at less than the critical angle is reflected back in rather than escaping, so it zig-zags the whole length of the fibre instead of leaking away. (Diagram: GeeksforGeeks, "Optical Fiber Cable".)*
 
-6. **Define the attenuation and dispersion in an optical fiber. Draw the block diagram of a long-haul optical fiber communication system.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 compact it 675 (ET: N/A)]*
+6. **Define the principle of data transmission through the fiber optic cable.** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 compact it 676 (ET: N/A)]*
+
+Answer:
+
+   - Data is carried as pulses of light instead of electrical voltage. The principle that keeps the light inside the fiber is total internal reflection.
+   - The core has a higher refractive index than the cladding. Light striking the core-cladding boundary at an angle greater than the critical angle is reflected entirely back into the core, so it is guided down the fiber.
+   ```
+   n1 > n2      and      θc = sin⁻¹ (n2 / n1)
+   ```
+   - Data encoding is normally on-off keying: light present means binary 1, light absent means binary 0. The laser switches billions of times per second.
+   - Transmission steps: electrical data → laser or LED converts it to light → light travels by total internal reflection → optical amplifiers restore power on long routes → photodiode converts the light back to an electrical signal → the receiver circuit regenerates the bits.
+   - Many wavelengths can be sent down the same fiber at the same time using WDM, which multiplies the capacity without laying more cable.
+
+   How the light is guided
+   ![The core and cladding of an optical fibre, with a light ray undergoing repeated total internal reflection at the boundary between them](images/optical-fiber-structure.png)
+
+   *Single-mode fibre has a very narrow core and carries one ray path, which is why it goes furthest; multimode fibre has a wide core, many paths, and therefore modal dispersion. (Diagram: GeeksforGeeks, "Optical Fiber Cable".)*
+
+7. **Define the attenuation and dispersion in an optical fiber. Draw the block diagram of a long-haul optical fiber communication system.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 compact it 675 (ET: N/A)]*
 
 Answer:
 
@@ -18453,24 +18557,6 @@ Answer:
 ```
 
    - The driver converts the electrical data into a current that switches the laser. The optical amplifier boosts the light directly without converting it back to electricity, which is why EDFAs made long submarine links possible.
-
-7. **Define the principle of data transmission through the fiber optic cable.** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 compact it 676 (ET: N/A)]*
-
-Answer:
-
-   - Data is carried as pulses of light instead of electrical voltage. The principle that keeps the light inside the fiber is total internal reflection.
-   - The core has a higher refractive index than the cladding. Light striking the core-cladding boundary at an angle greater than the critical angle is reflected entirely back into the core, so it is guided down the fiber.
-   ```
-   n1 > n2      and      θc = sin⁻¹ (n2 / n1)
-   ```
-   - Data encoding is normally on-off keying: light present means binary 1, light absent means binary 0. The laser switches billions of times per second.
-   - Transmission steps: electrical data → laser or LED converts it to light → light travels by total internal reflection → optical amplifiers restore power on long routes → photodiode converts the light back to an electrical signal → the receiver circuit regenerates the bits.
-   - Many wavelengths can be sent down the same fiber at the same time using WDM, which multiplies the capacity without laying more cable.
-
-   How the light is guided
-   ![The core and cladding of an optical fibre, with a light ray undergoing repeated total internal reflection at the boundary between them](images/optical-fiber-structure.png)
-
-   *Single-mode fibre has a very narrow core and carries one ray path, which is why it goes furthest; multimode fibre has a wide core, many paths, and therefore modal dispersion. (Diagram: GeeksforGeeks, "Optical Fiber Cable".)*
 
 8. **How can you do fix the signal attenuation problems?** *[BOF Assistant Programmer 2022 compact it 734 (ET: MIST)]*
 
@@ -18697,7 +18783,58 @@ Answer:
 
 ## Network Services (DHCP, NAT) (11)
 
-1. **What is the DHCP in computer networking?** *[BRiCM Assistant Maintenance Engineer 24.02.2024 compact it 405 (ET: N/A)]*
+### Previous Year Questions (11)
+
+1. **NAT Stands for __________?** *[BARI Assistant Maintenance Engineer 10.05.2024 compact it 1461 (ET: N/A)]*
+
+   Answer: **NAT** stands for **Network Address Translation**.
+
+   What it does
+   ```
+      A router rewrites the IP addresses in packet headers as
+      they pass through, so that many devices on a private
+      network can share one public address.
+
+      Inside (private)        NAT router        Outside (public)
+
+      192.168.1.10:5001  --+                 +--> 203.112.45.67:40001
+      192.168.1.11:5002  --+--> translate ---+--> 203.112.45.67:40002
+      192.168.1.12:5003  --+                 +--> 203.112.45.67:40003
+
+      A TRANSLATION TABLE lets the router send each reply back
+      to the right internal host.
+   ```
+
+   **The three kinds of NAT**
+
+   | Type | How it works | Where used |
+   |---|---|---|
+   | **Static NAT** | One private address permanently mapped to one public address | Publishing an internal server |
+   | **Dynamic NAT** | Private addresses take public ones from a pool, as needed | Medium organisations |
+   | **PAT / NAT overload** | **Many** private addresses share **one** public address, distinguished by **port number** | **Almost every home and office router** |
+
+   Why it matters
+   ```
+      IPv4 has only 4.3 billion addresses for far more devices.
+
+      NAT lets every organisation reuse the SAME private
+      ranges (RFC 1918) and share a handful of public ones.
+
+      Without NAT, IPv4 would have been exhausted in the 1990s.
+   ```
+
+   | Advantages | Disadvantages |
+   |---|---|
+   | Saves public IPv4 addresses | Breaks true end-to-end connectivity |
+   | Hides the internal topology | Complicates VoIP, peer-to-peer and gaming |
+   | Adds a basic security barrier | Adds state to the router (a scaling limit) |
+   | Lets the ISP be changed without renumbering | Makes troubleshooting harder |
+
+   Points to note
+   - NAT is usually paired with the **RFC 1918** private ranges — 10.x, 172.16–31.x and 192.168.x. The two together are what kept IPv4 alive.
+   - **IPv6 has no NAT and does not need it**: there are enough addresses for every device to have a globally unique one.
+
+2. **What is the DHCP in computer networking?** *[BRiCM Assistant Maintenance Engineer 24.02.2024 compact it 405 (ET: N/A)]*
 
 Answer: **DHCP** stands for **Dynamic Host Configuration Protocol**. It is an application-layer protocol that gives a host its complete IP configuration **automatically** the moment it joins a network, so nothing has to be typed by hand.
 
@@ -18748,7 +18885,7 @@ Answer: **DHCP** stands for **Dynamic Host Configuration Protocol**. It is an ap
    - If a machine shows a **169.254.x.x** address, DHCP failed and the machine gave itself an APIPA address.
    - DHCP is the modern replacement for **RARP** and **BOOTP**.
 
-2. **What is the NAT in Computer networking?** *[BRiCM Assistant Maintenance Engineer 24.02.2024 compact it 405 (ET: N/A)]*
+3. **What is the NAT in Computer networking?** *[BRiCM Assistant Maintenance Engineer 24.02.2024 compact it 405 (ET: N/A)]*
 
 Answer:
 
@@ -18762,55 +18899,6 @@ Answer:
    - PAT (Port Address Translation), also called NAT overload — many private addresses share one public address, and the different sessions are separated by the source port number. This is what every home router does.
 
    - Advantages: saves public addresses and hides the internal network. Disadvantages: breaks true end-to-end connectivity, complicates VoIP, gaming and IPsec, and adds processing delay. IPv6 does not need NAT at all.
-
-3. **NAT Stands for __________?** *[BARI Assistant Maintenance Engineer 10.05.2024 compact it 1461 (ET: N/A)]*
-
-   Answer: **NAT** stands for **Network Address Translation**.
-
-   What it does
-   ```
-      A router rewrites the IP addresses in packet headers as
-      they pass through, so that many devices on a private
-      network can share one public address.
-
-      Inside (private)        NAT router        Outside (public)
-
-      192.168.1.10:5001  --+                 +--> 203.112.45.67:40001
-      192.168.1.11:5002  --+--> translate ---+--> 203.112.45.67:40002
-      192.168.1.12:5003  --+                 +--> 203.112.45.67:40003
-
-      A TRANSLATION TABLE lets the router send each reply back
-      to the right internal host.
-   ```
-
-   **The three kinds of NAT**
-
-   | Type | How it works | Where used |
-   |---|---|---|
-   | **Static NAT** | One private address permanently mapped to one public address | Publishing an internal server |
-   | **Dynamic NAT** | Private addresses take public ones from a pool, as needed | Medium organisations |
-   | **PAT / NAT overload** | **Many** private addresses share **one** public address, distinguished by **port number** | **Almost every home and office router** |
-
-   Why it matters
-   ```
-      IPv4 has only 4.3 billion addresses for far more devices.
-
-      NAT lets every organisation reuse the SAME private
-      ranges (RFC 1918) and share a handful of public ones.
-
-      Without NAT, IPv4 would have been exhausted in the 1990s.
-   ```
-
-   | Advantages | Disadvantages |
-   |---|---|
-   | Saves public IPv4 addresses | Breaks true end-to-end connectivity |
-   | Hides the internal topology | Complicates VoIP, peer-to-peer and gaming |
-   | Adds a basic security barrier | Adds state to the router (a scaling limit) |
-   | Lets the ISP be changed without renumbering | Makes troubleshooting harder |
-
-   Points to note
-   - NAT is usually paired with the **RFC 1918** private ranges — 10.x, 172.16–31.x and 192.168.x. The two together are what kept IPv4 alive.
-   - **IPv6 has no NAT and does not need it**: there are enough addresses for every device to have a globally unique one.
 
 4. **Which two services are required to enable a computer to receive dynamic IP address and access internet using domain names?** *[BPSC (Ministry of Home Affairs) Assistant Engineer 17.05.2022 compact it 634 (ET: N/A)]*
 
@@ -18890,7 +18978,18 @@ Answer:
    - It gives central control. Changing the DNS server or gateway for the whole network means editing one setting on the server, not visiting every PC.
    - Reserved or static mappings can still be made by MAC address for printers and servers that need a fixed address.
 
-6. **(b) Explain the message flow between a DHCP server and client. Show necessary timing diagram.** *[BPSC Sub-Assistant Engineer (Ministry of Agriculture) 2021 compact it 799 (ET: N/A)]*
+6. **What is APIPA?** *[RAKUB Network System Engineer (PO) 10.10.2021 compact it 840 (ET: N/A)]*
+
+Answer:
+
+   - APIPA stands for Automatic Private IP Addressing. It is the fallback used by a host when it asks for a DHCP address and no DHCP server answers.
+   - The host then gives itself an address from the range 169.254.0.1 to 169.254.255.254, with subnet mask 255.255.0.0 (169.254.0.0/16).
+   - Before using it, the host sends an ARP request to check that no other device on the link already holds that address. If there is a clash it picks another one.
+   - It sets no default gateway and no DNS server, so the host can talk only to other devices on the same link. There is no internet access.
+   - The host keeps trying to reach a DHCP server in the background, usually every five minutes, and switches to a proper address as soon as one replies.
+   - Practical use: it lets two PCs connected by a single cable communicate with no server. Seeing a 169.254.x.x address in ipconfig is the classic sign that the DHCP server or the link to it has failed.
+
+7. **(b) Explain the message flow between a DHCP server and client. Show necessary timing diagram.** *[BPSC Sub-Assistant Engineer (Ministry of Agriculture) 2021 compact it 799 (ET: N/A)]*
 
 Answer:
 
@@ -18947,17 +19046,6 @@ Answer:
    ![Step four of DHCP: the chosen server sends a DHCP ACK confirming the lease, after which the client may use the address](images/dhcp-4-ack.webp)
 
    ***A — Acknowledge.** Only after the ACK may the client use the address, and the lease timer starts running. (Diagram: GeeksforGeeks, "Dynamic Host Configuration Protocol (DHCP)".)*
-
-7. **What is APIPA?** *[RAKUB Network System Engineer (PO) 10.10.2021 compact it 840 (ET: N/A)]*
-
-Answer:
-
-   - APIPA stands for Automatic Private IP Addressing. It is the fallback used by a host when it asks for a DHCP address and no DHCP server answers.
-   - The host then gives itself an address from the range 169.254.0.1 to 169.254.255.254, with subnet mask 255.255.0.0 (169.254.0.0/16).
-   - Before using it, the host sends an ARP request to check that no other device on the link already holds that address. If there is a clash it picks another one.
-   - It sets no default gateway and no DNS server, so the host can talk only to other devices on the same link. There is no internet access.
-   - The host keeps trying to reach a DHCP server in the background, usually every five minutes, and switches to a proper address as soon as one replies.
-   - Practical use: it lets two PCs connected by a single cable communicate with no server. Seeing a 169.254.x.x address in ipconfig is the classic sign that the DHCP server or the link to it has failed.
 
 8. **What do you mean by DHCP server? Explain the benefits of using dedicated DHCP server. Briefly describe the main benefits of using IPv6 protocol.** *[BPSC Assistant Programmer (Ministry of Health) 2021 compact it 914 (ET: N/A)]*
 
@@ -19089,7 +19177,52 @@ Answer:
 
 ## Digital Modulation & Signal Processing (BPSK, QPSK) (11)
 
-1. **Draw Bit Error Rate vs Signal to Noise Ratio curve of QPSK and BPSK.** *[NWPGCL Assistant Manager (ICT) 12.01.2024 compact it 293 (ET: BUET)]*
+### Previous Year Questions (11)
+
+1. **A net link utilizes 16QAM. If the underlying signal system operates at bound rate 2400 Baud. Calculate exact Corresponding data in bps.** *[RAKUB Assistant Network Engineer 05-06-2026]*
+
+Answer:
+
+   The idea being tested — baud rate is not bit rate
+   - **Baud rate (symbol rate)** = how many signal changes, or *symbols*, are sent per second.
+   - **Bit rate** = how many *bits* are sent per second.
+   - They are equal only when each symbol carries exactly one bit. The moment a modulation scheme packs several bits into one symbol, the bit rate becomes a multiple of the baud rate.
+   $$\text{Bit rate} = \text{Baud rate} \times \log_2 M$$
+   where **M** is the number of distinct symbol states the scheme uses.
+
+   Given
+   ```
+   Modulation : 16-QAM  ->  M = 16 distinct states
+   Baud rate  : S = 2400 baud (symbols per second)
+   ```
+
+   Step 1 — bits carried by one symbol
+   $$n = \log_2 M = \log_2 16 = 4 \text{ bits per symbol}$$
+   - Check: 4 bits give $2^4 = 16$ different patterns, which is exactly the 16 states available. ✓
+
+   Step 2 — data rate
+   $$R = S \times n = 2400 \times 4 = \mathbf{9600 \text{ bps}}$$
+
+   **Answer: 9600 bps (9.6 kbps).**
+
+   Why 16-QAM gives 4 bits per symbol
+   - QAM varies both the **amplitude** and the **phase** of the carrier. 16-QAM uses 16 distinct amplitude–phase combinations arranged in a 4 × 4 grid (the *constellation*), and each point stands for one 4-bit pattern (0000 to 1111).
+
+   The same baud rate under other schemes
+
+| Scheme | M | Bits per symbol | Bit rate at 2400 baud |
+|---|---|---|---|
+| BPSK / ASK / FSK (2 levels) | 2 | 1 | 2,400 bps |
+| QPSK / 4-QAM | 4 | 2 | 4,800 bps |
+| 8-PSK | 8 | 3 | 7,200 bps |
+| **16-QAM** | **16** | **4** | **9,600 bps** |
+| 64-QAM | 64 | 6 | 14,400 bps |
+
+   Points to note
+   - Bit rate ≥ baud rate always. Writing 2400 bps as the answer is the classic mistake — that would be true only for a 2-state scheme.
+   - Packing more bits per symbol needs a **better signal-to-noise ratio**, because the constellation points sit closer together and noise can push one into its neighbour. That is why 64-QAM is used on clean links and QPSK on noisy ones.
+
+2. **Draw Bit Error Rate vs Signal to Noise Ratio curve of QPSK and BPSK.** *[NWPGCL Assistant Manager (ICT) 12.01.2024 compact it 293 (ET: BUET)]*
 
 Answer:
 
@@ -19127,7 +19260,7 @@ Answer:
    - Caution: if the x axis is the symbol SNR (Es/N0) instead of Eb/N0, then QPSK needs 3 dB more than BPSK for the same BER, because each QPSK symbol carries two bits.
    - Higher schemes such as 8-PSK and 16-QAM sit to the right of these curves — they need more SNR for the same BER, which is the price of packing more bits into a symbol.
 
-2. **What is baseband and passband frequency?** *[Bangladesh Livestock Research Institute Assistant Maintenance Engineer 20.05.2023 compact it 499 (ET: N/A)]*
+3. **What is baseband and passband frequency?** *[Bangladesh Livestock Research Institute Assistant Maintenance Engineer 20.05.2023 compact it 499 (ET: N/A)]*
 
 Answer:
 
@@ -19149,7 +19282,7 @@ Answer:
 | Signals on the medium | One at a time | Many at once, on different carriers |
 | Example | Ethernet on UTP, digital data on a cable | FM radio, Wi-Fi, cable TV, mobile |
 
-3. **অথবা, (ক) Low-pass Channel এবং Band-pass Channel এর মধ্যে উদাহরণসহ পার্থক্য লিখুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 compact it 628 (ET: N/A)]*
+4. **অথবা, (ক) Low-pass Channel এবং Band-pass Channel এর মধ্যে উদাহরণসহ পার্থক্য লিখুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 compact it 628 (ET: N/A)]*
 
 Answer:
 
@@ -19165,7 +19298,7 @@ Answer:
    - Why modulation becomes compulsory on a band-pass channel: a digital baseband signal has energy at and near 0 Hz, and a band-pass channel blocks that region. Modulation shifts the whole spectrum up into the band the channel actually passes.
    - Classic example to quote: a telephone line is a band-pass channel from 300 Hz to 3300 Hz. A computer's digital signal cannot go on it directly, so a modem modulates it onto a carrier inside that band, and the modem at the far end demodulates it back.
 
-4. **What is modulation? Why is it necessary?** *[BPSC (Ministry of Home Affairs) Assistant Engineer 17.05.2022 compact it 637 (ET: N/A)]*
+5. **What is modulation? Why is it necessary?** *[BPSC (Ministry of Home Affairs) Assistant Engineer 17.05.2022 compact it 637 (ET: N/A)]*
 
 Answer:
 
@@ -19182,7 +19315,7 @@ Answer:
    - Higher data rate in the same bandwidth. Multilevel schemes such as QAM pack several bits into one symbol.
    - Regulatory allocation. Spectrum is licensed in bands, and modulation places each service in its allotted band.
 
-5. **Amplitude Modulation related problem. (Approximate)** *[NPCBL Executive Trainee (IT) 2022 compact it 644 (ET: BUET)]*
+6. **Amplitude Modulation related problem. (Approximate)** *[NPCBL Executive Trainee (IT) 2022 compact it 644 (ET: BUET)]*
 
    Answer: *(The exact problem was not printed. The amplitude-modulation formulas these papers use, with a worked example of each, are given below.)*
 
@@ -19260,7 +19393,7 @@ Answer:
    - The modulation index is the quantity nearly every AM question turns on. Learn **both** forms — `Am/Ac` from amplitudes, and `(Amax−Amin)/(Amax+Amin)` from a waveform.
    - **Over-modulation (μ > 1) is the classic exam trap**: it distorts the envelope so badly that the message cannot be recovered, which is why transmitters are limited to μ ≤ 1.
 
-6. **Compare between (i) AM and ASK and (ii) FM and FSK considering modulation scheme, bandwith requirement, noise tolerance and circuit complexity.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 compact it 675 (ET: N/A)]*
+7. **Compare between (i) AM and ASK and (ii) FM and FSK considering modulation scheme, bandwith requirement, noise tolerance and circuit complexity.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 compact it 675 (ET: N/A)]*
 
 Answer:
 
@@ -19288,7 +19421,7 @@ Answer:
 
    - The common thread: AM and ASK are cheap but weak against noise, because the information sits in the amplitude, and that is exactly what noise attacks. FM and FSK spend more bandwidth and more circuitry to put the information in the frequency, which noise leaves alone.
 
-7. **What are the advantages of PSK and explain why coherent detection is necessary for demodulating the PSK signal?** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 compact it 675 (ET: N/A)]*
+8. **What are the advantages of PSK and explain why coherent detection is necessary for demodulating the PSK signal?** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 compact it 675 (ET: N/A)]*
 
 Answer:
 
@@ -19308,7 +19441,7 @@ Answer:
    - Cost of this: the receiver is more complex, and it suffers from phase ambiguity — the recovered carrier may lock 180° out of phase, inverting every bit.
    - The practical fix is DPSK (Differential PSK), where the data is encoded in the change of phase from one symbol to the next. The previous symbol becomes the reference, so no absolute carrier recovery is needed. The price is about 1–3 dB worse BER and errors that come in pairs.
 
-8. **Draw the constellation diagram of QPSK, 8-PSK and 32-QAM. Why these multilevel signals prefereed and what are the challenges for multilevel modulation?** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 compact it 675 (ET: N/A)]*
+9. **Draw the constellation diagram of QPSK, 8-PSK and 32-QAM. Why these multilevel signals prefereed and what are the challenges for multilevel modulation?** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 compact it 675 (ET: N/A)]*
 
 Answer:
 
@@ -19325,7 +19458,6 @@ Answer:
      *    |    *                                     I
    all points on one circle             all 8 points on one circle,
    phases 45,135,225,315                phases 45 apart
-
 
  32-QAM  (32 points, 5 bits/symbol) — a 6x6 square with the 4 corners removed
                     Q
@@ -19356,7 +19488,7 @@ Answer:
    - Needs strong forward error correction and equalisation to work at a usable BER.
    - Practical result: high-order QAM works only at short range with a clean signal, which is why a device close to the router sees 256-QAM and one far away falls back to QPSK.
 
-9. **a) What is QAM? Explain it.** *[BPSC Assistant Maintenance Engineer (ICT) 2020 compact it 1030 (ET: N/A)]*
+10. **a) What is QAM? Explain it.** *[BPSC Assistant Maintenance Engineer (ICT) 2020 compact it 1030 (ET: N/A)]*
 
 Answer:
 
@@ -19375,7 +19507,7 @@ Answer:
    - Disadvantage: as the order rises the points crowd together and the scheme needs a high SNR and a linear amplifier.
    - Used in Wi-Fi, LTE and 5G, digital TV (DVB), cable modems (DOCSIS) and ADSL.
 
-10. **b) Draw diagram for 16 QAM having? (i) 3 amplitudes, 12 phases (ii) 4 amplitudes, 8 phases** *[BPSC Assistant Maintenance Engineer (ICT) 2020 compact it 1030-1031 (ET: N/A)]*
+11. **b) Draw diagram for 16 QAM having? (i) 3 amplitudes, 12 phases (ii) 4 amplitudes, 8 phases** *[BPSC Assistant Maintenance Engineer (ICT) 2020 compact it 1030-1031 (ET: N/A)]*
 
 Answer:
 
@@ -19428,51 +19560,9 @@ Answer:
     - The second form spreads the points more evenly on the circle, which can help on a channel with phase noise, but it is harder to build.
     - In both cases 16 symbols means log2(16) = 4 bits per symbol, so with a baud rate of 1000 the bit rate is 4000 bps.
 
-
-11. **A net link utilizes 16QAM. If the underlying signal system operates at bound rate 2400 Baud. Calculate exact Corresponding data in bps.** *[RAKUB Assistant Network Engineer 05-06-2026]*
-
-Answer:
-
-   The idea being tested — baud rate is not bit rate
-   - **Baud rate (symbol rate)** = how many signal changes, or *symbols*, are sent per second.
-   - **Bit rate** = how many *bits* are sent per second.
-   - They are equal only when each symbol carries exactly one bit. The moment a modulation scheme packs several bits into one symbol, the bit rate becomes a multiple of the baud rate.
-   $$\text{Bit rate} = \text{Baud rate} \times \log_2 M$$
-   where **M** is the number of distinct symbol states the scheme uses.
-
-   Given
-   ```
-   Modulation : 16-QAM  ->  M = 16 distinct states
-   Baud rate  : S = 2400 baud (symbols per second)
-   ```
-
-   Step 1 — bits carried by one symbol
-   $$n = \log_2 M = \log_2 16 = 4 \text{ bits per symbol}$$
-   - Check: 4 bits give $2^4 = 16$ different patterns, which is exactly the 16 states available. ✓
-
-   Step 2 — data rate
-   $$R = S \times n = 2400 \times 4 = \mathbf{9600 \text{ bps}}$$
-
-   **Answer: 9600 bps (9.6 kbps).**
-
-   Why 16-QAM gives 4 bits per symbol
-   - QAM varies both the **amplitude** and the **phase** of the carrier. 16-QAM uses 16 distinct amplitude–phase combinations arranged in a 4 × 4 grid (the *constellation*), and each point stands for one 4-bit pattern (0000 to 1111).
-
-   The same baud rate under other schemes
-
-| Scheme | M | Bits per symbol | Bit rate at 2400 baud |
-|---|---|---|---|
-| BPSK / ASK / FSK (2 levels) | 2 | 1 | 2,400 bps |
-| QPSK / 4-QAM | 4 | 2 | 4,800 bps |
-| 8-PSK | 8 | 3 | 7,200 bps |
-| **16-QAM** | **16** | **4** | **9,600 bps** |
-| 64-QAM | 64 | 6 | 14,400 bps |
-
-   Points to note
-   - Bit rate ≥ baud rate always. Writing 2400 bps as the answer is the classic mistake — that would be true only for a 2-state scheme.
-   - Packing more bits per symbol needs a **better signal-to-noise ratio**, because the constellation points sit closer together and noise can push one into its neighbour. That is why 64-QAM is used on clean links and QPSK on noisy ones.
-
 ## Email Architecture & Protocols (SMTP, POP3, IMAP) (10)
+
+### Previous Year Questions (10)
 
 1. **Sinthia wants to send an email to her friend (Afsana). He sends the email through application and transport layer.** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it 1323 (ET: DU)]*
    * (a) Mention the protocol of application layer and transport layer.
@@ -19544,41 +19634,7 @@ Answer:
 
    *SMTP pushes mail **out and across**; POP3 and IMAP pull it **down** to the reader. That is why an email needs two different protocols to complete its journey. (Diagram: GeeksforGeeks, "Simple Mail Transfer Protocol (SMTP)".)*
 
-2. **Difference between: (i) SMTP and SNMP (ii) HTTP and HTTPs** *[RAKUB Assistant Network System Engineer 03.11.2023 compact it 550 (ET: BIBM)]*
-
-Answer:
-
-   (i) SMTP vs SNMP
-
-| Point | SMTP | SNMP |
-|---|---|---|
-| Full form | Simple Mail Transfer Protocol | Simple Network Management Protocol |
-| Purpose | Sends email between clients and mail servers | Monitors and manages network devices |
-| Transport and port | TCP, port 25 (also 587 and 465) | UDP, port 161 for queries and 162 for traps |
-| Parties involved | Mail client and mail servers | Manager (NMS) and agents on routers, switches, servers |
-| What it carries | The email message itself | Device statistics such as CPU, interface traffic, errors, and alerts |
-| Operations | HELO, MAIL FROM, RCPT TO, DATA, QUIT | GET, GETNEXT, SET, TRAP, INFORM |
-| Reliability | Reliable, since TCP is used | Best effort, since UDP is used, so monitoring never adds load |
-
-   (ii) HTTP vs HTTPS
-
-| Point | HTTP | HTTPS |
-|---|---|---|
-| Full form | HyperText Transfer Protocol | HTTP Secure |
-| Port | 80 | 443 |
-| Encryption | None, data travels in plain text | Encrypted with SSL/TLS |
-| Security | Anyone on the path can read or alter the data | Gives confidentiality, integrity and server authentication |
-| Certificate | Not needed | Needs an SSL/TLS certificate from a CA |
-| Browser display | Marked "Not secure" | Padlock icon |
-| Speed | Slightly faster, no handshake | A small handshake cost, now negligible with TLS 1.3 and HTTP/2 |
-| Use | Obsolete for real sites | Required for login, payment, and in practice for every site today |
-
-   A request and its response
-   ![An HTTP exchange in which the browser sends a request message with a method, a URL and headers, and the server returns a response message with a status code, headers and the page body](images/http-request-response.webp)
-
-   *HTTP is request–response and stateless. **HTTPS is the same protocol wrapped in TLS**, so the request and response are encrypted in transit and the server's certificate proves who it is. (Diagram: GeeksforGeeks, "HTTP Full Form".)*
-
-3. **Which protocol is used for email received?** *[BCC Assistant Programmer 11.11.2023 compact it 548 (ET: N/A)]*
+2. **Which protocol is used for email received?** *[BCC Assistant Programmer 11.11.2023 compact it 548 (ET: N/A)]*
 
    Answer: Email is **received** using **POP3** or **IMAP**.
 
@@ -19629,6 +19685,40 @@ Answer:
    - The one-line rule: **SMTP sends, POP3 and IMAP receive.** This is the single most examined point in email questions.
    - SMTP is a **push** protocol and cannot be used to fetch mail — which is exactly why a separate retrieval protocol had to exist at all.
 
+3. **Difference between: (i) SMTP and SNMP (ii) HTTP and HTTPs** *[RAKUB Assistant Network System Engineer 03.11.2023 compact it 550 (ET: BIBM)]*
+
+Answer:
+
+   (i) SMTP vs SNMP
+
+| Point | SMTP | SNMP |
+|---|---|---|
+| Full form | Simple Mail Transfer Protocol | Simple Network Management Protocol |
+| Purpose | Sends email between clients and mail servers | Monitors and manages network devices |
+| Transport and port | TCP, port 25 (also 587 and 465) | UDP, port 161 for queries and 162 for traps |
+| Parties involved | Mail client and mail servers | Manager (NMS) and agents on routers, switches, servers |
+| What it carries | The email message itself | Device statistics such as CPU, interface traffic, errors, and alerts |
+| Operations | HELO, MAIL FROM, RCPT TO, DATA, QUIT | GET, GETNEXT, SET, TRAP, INFORM |
+| Reliability | Reliable, since TCP is used | Best effort, since UDP is used, so monitoring never adds load |
+
+   (ii) HTTP vs HTTPS
+
+| Point | HTTP | HTTPS |
+|---|---|---|
+| Full form | HyperText Transfer Protocol | HTTP Secure |
+| Port | 80 | 443 |
+| Encryption | None, data travels in plain text | Encrypted with SSL/TLS |
+| Security | Anyone on the path can read or alter the data | Gives confidentiality, integrity and server authentication |
+| Certificate | Not needed | Needs an SSL/TLS certificate from a CA |
+| Browser display | Marked "Not secure" | Padlock icon |
+| Speed | Slightly faster, no handshake | A small handshake cost, now negligible with TLS 1.3 and HTTP/2 |
+| Use | Obsolete for real sites | Required for login, payment, and in practice for every site today |
+
+   A request and its response
+   ![An HTTP exchange in which the browser sends a request message with a method, a URL and headers, and the server returns a response message with a status code, headers and the page body](images/http-request-response.webp)
+
+   *HTTP is request–response and stateless. **HTTPS is the same protocol wrapped in TLS**, so the request and response are encrypted in transit and the server's certificate proves who it is. (Diagram: GeeksforGeeks, "HTTP Full Form".)*
+
 4. **(a) Distinguish the purpose of SMTP and IMAP in email communication.** *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 compact it 688 (ET: N/A)]*
 
 Answer:
@@ -19646,21 +19736,52 @@ Answer:
 
    - Working relation: SMTP carries the message all the way into the recipient's mailbox; IMAP is used only for the final step when the recipient opens the mailbox and reads it. The two are complementary, not alternatives.
 
-5. **Email এর ক্ষেত্রে CC এবং BCC এর অর্থ কি বুঝায়?** *[BPSC Computer Operator 2021 compact it 780 (ET: N/A)]*
+5. **E-mail পাঠানো এবং রিসিভ করার জন্য একটি করে প্রোটোকলের নাম লিখ?** *[PGCB Sub-Assistant Engineer (CSE) 30.09.2021 compact it 866 (ET: BUET)]*
 
-Answer:
+   Answer:
 
-   - CC stands for Carbon Copy. A copy of the mail is sent to these addresses, and every recipient can see who was put in the CC field. It is used to keep someone informed when the mail is not directly addressed to them.
-   - BCC stands for Blind Carbon Copy. A copy is also sent to these addresses, but nobody else can see them. Recipients in the To and CC fields do not know that a BCC recipient exists, and BCC recipients cannot see each other.
+   | কাজ | প্রোটোকল | পূর্ণরূপ | পোর্ট |
+   |---|---|---|---|
+   | **পাঠানো** | **SMTP** | Simple Mail Transfer Protocol | TCP **25** (নিরাপদে 587) |
+   | **গ্রহণ করা** | **POP3** | Post Office Protocol version 3 | TCP **110** (নিরাপদে 995) |
+   | গ্রহণ করা (বিকল্প) | IMAP | Internet Message Access Protocol | TCP 143 (নিরাপদে 993) |
 
-| Field | Who sees the address | Typical use |
-|---|---|---|
-| To | Everyone | The main recipient, the person expected to act |
-| CC | Everyone | People who need to know but are not expected to act |
-| BCC | Only the sender | Privacy, or sending a notice to a large list |
+   সম্পূর্ণ পথটি
+   ```
+      প্রেরকের ক্লায়েন্ট  ---SMTP(25)--->  প্রেরকের মেইল সার্ভার
+                                                  |
+                                                SMTP
+                                                  v
+                                        প্রাপকের মেইল সার্ভার
+                                                  |
+                                        POP3(110) বা IMAP(143)
+                                                  v
+                                        প্রাপকের ক্লায়েন্ট
 
-   - The names come from the carbon paper once placed between sheets in a typewriter to make a duplicate copy.
-   - Practical rule: use BCC when mailing a large list, so that no recipient's address is exposed to the others.
+      SMTP মেইল "ঠেলে দেয়" (push)।
+      POP3 ও IMAP মেইল "টেনে আনে" (pull)।
+   ```
+
+   **POP3 বনাম IMAP**
+
+   | বিষয় | POP3 | IMAP |
+   |---|---|---|
+   | মেইল কোথায় থাকে | **যন্ত্রে** নামিয়ে আনে | **সার্ভারে** থেকে যায় |
+   | একাধিক যন্ত্র | অসুবিধাজনক | **সব যন্ত্রে sync হয়** |
+   | সার্ভারে জায়গা | কম লাগে | বেশি লাগে |
+   | অফলাইনে | পুরোপুরি কাজ করে | আংশিক |
+   | সার্ভারে ফোল্ডার | নেই | **আছে** |
+
+   ```
+      POP3 : ফোনে মেইল পড়লে ল্যাপটপে আর দেখা যাবে না।
+      IMAP : ফোনে পড়লে ল্যাপটপেও "পড়া হয়েছে" দেখাবে।
+
+      এ কারণেই আজকের সব মেইল সেবায় IMAP-ই ডিফল্ট।
+   ```
+
+   Points to note
+   - এক লাইনে মনে রাখুন — **SMTP পাঠায়, POP3/IMAP গ্রহণ করে**। পরীক্ষায় সবচেয়ে বেশি জিজ্ঞাসিত বিষয় এটিই।
+   - SMTP একটি **push** প্রোটোকল, তাই এটি দিয়ে মেইল নামানো যায় না — এ কারণেই আলাদা retrieval প্রোটোকল দরকার হয়েছিল।
 
 6. **Which of the following is correct email formate? (a) compact@webmail.com (b) compact@webmail@com (c) compact.webmail.com (d) None** *[BCC Assistant Programmer 12.02.2021 compact it 812 (ET: BUET)]*
 
@@ -19715,52 +19836,21 @@ Answer:
    - The `@` sign was chosen by **Ray Tomlinson in 1971** for the first network email, because it was the one character on the keyboard that could not appear in a user's name — it reads naturally as "user **at** host".
    - The **domain part is case-insensitive**; the local part technically is not, though in practice almost every provider treats it as insensitive too.
 
-7. **E-mail পাঠানো এবং রিসিভ করার জন্য একটি করে প্রোটোকলের নাম লিখ?** *[PGCB Sub-Assistant Engineer (CSE) 30.09.2021 compact it 866 (ET: BUET)]*
+7. **Email এর ক্ষেত্রে CC এবং BCC এর অর্থ কি বুঝায়?** *[BPSC Computer Operator 2021 compact it 780 (ET: N/A)]*
 
-   Answer:
+Answer:
 
-   | কাজ | প্রোটোকল | পূর্ণরূপ | পোর্ট |
-   |---|---|---|---|
-   | **পাঠানো** | **SMTP** | Simple Mail Transfer Protocol | TCP **25** (নিরাপদে 587) |
-   | **গ্রহণ করা** | **POP3** | Post Office Protocol version 3 | TCP **110** (নিরাপদে 995) |
-   | গ্রহণ করা (বিকল্প) | IMAP | Internet Message Access Protocol | TCP 143 (নিরাপদে 993) |
+   - CC stands for Carbon Copy. A copy of the mail is sent to these addresses, and every recipient can see who was put in the CC field. It is used to keep someone informed when the mail is not directly addressed to them.
+   - BCC stands for Blind Carbon Copy. A copy is also sent to these addresses, but nobody else can see them. Recipients in the To and CC fields do not know that a BCC recipient exists, and BCC recipients cannot see each other.
 
-   সম্পূর্ণ পথটি
-   ```
-      প্রেরকের ক্লায়েন্ট  ---SMTP(25)--->  প্রেরকের মেইল সার্ভার
-                                                  |
-                                                SMTP
-                                                  v
-                                        প্রাপকের মেইল সার্ভার
-                                                  |
-                                        POP3(110) বা IMAP(143)
-                                                  v
-                                        প্রাপকের ক্লায়েন্ট
+| Field | Who sees the address | Typical use |
+|---|---|---|
+| To | Everyone | The main recipient, the person expected to act |
+| CC | Everyone | People who need to know but are not expected to act |
+| BCC | Only the sender | Privacy, or sending a notice to a large list |
 
-      SMTP মেইল "ঠেলে দেয়" (push)।
-      POP3 ও IMAP মেইল "টেনে আনে" (pull)।
-   ```
-
-   **POP3 বনাম IMAP**
-
-   | বিষয় | POP3 | IMAP |
-   |---|---|---|
-   | মেইল কোথায় থাকে | **যন্ত্রে** নামিয়ে আনে | **সার্ভারে** থেকে যায় |
-   | একাধিক যন্ত্র | অসুবিধাজনক | **সব যন্ত্রে sync হয়** |
-   | সার্ভারে জায়গা | কম লাগে | বেশি লাগে |
-   | অফলাইনে | পুরোপুরি কাজ করে | আংশিক |
-   | সার্ভারে ফোল্ডার | নেই | **আছে** |
-
-   ```
-      POP3 : ফোনে মেইল পড়লে ল্যাপটপে আর দেখা যাবে না।
-      IMAP : ফোনে পড়লে ল্যাপটপেও "পড়া হয়েছে" দেখাবে।
-
-      এ কারণেই আজকের সব মেইল সেবায় IMAP-ই ডিফল্ট।
-   ```
-
-   Points to note
-   - এক লাইনে মনে রাখুন — **SMTP পাঠায়, POP3/IMAP গ্রহণ করে**। পরীক্ষায় সবচেয়ে বেশি জিজ্ঞাসিত বিষয় এটিই।
-   - SMTP একটি **push** প্রোটোকল, তাই এটি দিয়ে মেইল নামানো যায় না — এ কারণেই আলাদা retrieval প্রোটোকল দরকার হয়েছিল।
+   - The names come from the carbon paper once placed between sheets in a typewriter to make a duplicate copy.
+   - Practical rule: use BCC when mailing a large list, so that no recipient's address is exposed to the others.
 
 8. **Which protocol provides e-mail facility amount different hosts?** *[BSEC Assistant Director (MIS) 2021 compact it 937 (ET: IBA)]*
 
@@ -19901,6 +19991,8 @@ Answer:
 
 ## Application Layer & Well-Known Port Numbers (6)
 
+### Previous Year Questions (6)
+
 1. Full Form and Port Number – SSH, FTP, SMTP, DNS, IMAP. *[BEPRC Assistant Programmer 08.08.2026 (ET: N/A)]*
 
 Answer:
@@ -19917,7 +20009,6 @@ Answer:
    - FTP is unusual in using two ports: 21 carries the commands and 20 carries the file data in active mode.
 
 2. **What is the port number used by DNS?** *[BBA Assistant Programmer 12.07.2025 compact it 1432 (ET: BUET)], [BCC Assistant Programmer 18.10.2025 compact it 1442 (ET: BCC)], [BARI Assistant Maintenance Engineer 15.11.2025 compact it 1451 (ET: N/A)]*
-
 
    Answer: **DNS uses port 53.**
 
@@ -19972,7 +20063,6 @@ Answer:
    - Newer encrypted variants use different ports: **DoT** (DNS over TLS) on **853**, and **DoH** (DNS over HTTPS) on **443**.
 
 3. **HTTPS এর পোর্ট নাম্বার কত?** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1451 (ET: N/A)]*
-
 
    Answer: **HTTPS uses TCP port 443.**
 
@@ -20124,6 +20214,8 @@ Answer:
    - Test the path step by step: ping the host, then telnet www.example.com 1223 or use nmap to see whether the port is open, then check the server logs.
 
 ## Pulse Code Modulation (PCM) & Signal Processing (6)
+
+### Previous Year Questions (6)
 
 1. **A PCM system have step resolution of 2V. Sinusoidal signal amplitude 10V. SNR=? And total number of bits=?** *[DPDC Assistant Engineer (CSE) 17.10.2025 compact it 1453 (ET: N/A)], [BTCL Assistant Manager (Technical) 2021 compact it 765 (ET: BUET)]*
 
@@ -20457,6 +20549,8 @@ Answer:
 
 ## Switching Techniques (Circuit vs Packet Switching) (5)
 
+### Previous Year Questions (5)
+
 1. **Why is packet switching more suitable for internet communication?** *[NPCBL Sub Assistant Engineer: Cyber Security Analyst Date: 11 July 2026 (ET: N/A)]*
 
 Answer:
@@ -20594,6 +20688,8 @@ Answer:
 
 ## WAN Technologies (SONET/SDH, ATM, WDM) (5)
 
+### Previous Year Questions (5)
+
 1. **White short notes on: (i) SONET/SDH; (ii) IP telephony; (iii) WDM technology; (iv) ATM network** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 compact it 675 (ET: N/A)]*
 
 Answer:
@@ -20624,7 +20720,26 @@ Answer:
    - Offers real QoS classes (CBR, VBR, ABR, UBR).
    - Widely used in 1990s-2000s carrier backbones/ADSL, now replaced by IP-over-MPLS/Carrier Ethernet, mainly because the 5-byte header on a 48-byte payload wastes ~10% bandwidth.
 
-2. **(c) Explain IPTV and VOIP.** *[BPSC Workshop Maintenance Engineer (CSE) 2021 compact it 794 (ET: N/A)]*
+2. **Write down the difference between IPoE and PPPoE.** *[RAKUB Network System Engineer (PO) 10.10.2021 compact it 839-840 (ET: N/A)]*
+
+Answer:
+
+| Point | PPPoE | IPoE |
+|---|---|---|
+| Full form | Point-to-Point Protocol over Ethernet | IP over Ethernet |
+| Encapsulation | PPP frames carried inside Ethernet frames | IP packets carried directly in Ethernet frames |
+| Session | Connection oriented — a session is set up with the BNG first | Connectionless, no session set-up |
+| Authentication | Username and password per subscriber, using PAP or CHAP | No credentials; the subscriber is identified by MAC address, VLAN, option 82 or the physical port |
+| Address assignment | Given by IPCP during PPP negotiation | Given by DHCP or DHCPv6 |
+| Overhead | 8 extra bytes, so the usable MTU drops to 1492 | No extra header, full 1500-byte MTU |
+| Connection time | Slower, because of the discovery and negotiation phases | Faster, the link is up as soon as DHCP replies |
+| Accounting | Easy and accurate per user session | Harder, has to be based on IP or MAC |
+| Multicast and IPTV | Poor — multicast has to be replicated per session | Native multicast, so it suits IPTV |
+| Typical use | Traditional DSL broadband | Modern fiber (GPON), IPTV and high-speed residential networks |
+
+   - Trade-off in one line: PPPoE gives the ISP strong per-user control and easy billing at the cost of overhead and complexity; IPoE is simpler, faster and better for IPTV, but the ISP must identify subscribers by the network itself.
+
+3. **(c) Explain IPTV and VOIP.** *[BPSC Workshop Maintenance Engineer (CSE) 2021 compact it 794 (ET: N/A)]*
 
 Answer:
 
@@ -20642,7 +20757,7 @@ Answer:
    - Advantages: far lower cost, one network for voice and data, easy scaling, and features such as call forwarding, conferencing, voicemail to email and video.
    - Drawbacks: quality depends on the network, so delay above about 150 ms, jitter or packet loss makes the call bad; it also needs power and internet to work.
 
-3. **Write the full form of the given technologies CX, IGW and IIG. Write feature of there technologies.** *[BTRC Assistant Director (Technical) 2021 compact it 806 (ET: IBA)]*
+4. **Write the full form of the given technologies CX, IGW and IIG. Write feature of there technologies.** *[BTRC Assistant Director (Technical) 2021 compact it 806 (ET: IBA)]*
 
 Answer:
 
@@ -20670,7 +20785,7 @@ Answer:
 
    - Summary of the chain: subscriber → ANS operator → ICX (domestic voice) or IIG (internet data) → IGW (international voice) → foreign network.
 
-4. **TSCM এর কাজ কী? VoIP পরিচালনায় কী কী সরঞ্জামের প্রয়োজন হয়?** *[BTRC Sub-Assistant Director (Technical) 2021 compact it 810 (ET: IBA)]*
+5. **TSCM এর কাজ কী? VoIP পরিচালনায় কী কী সরঞ্জামের প্রয়োজন হয়?** *[BTRC Sub-Assistant Director (Technical) 2021 compact it 810 (ET: IBA)]*
 
 Answer:
 
@@ -20691,26 +20806,9 @@ Answer:
    - UPS or backup power, because unlike a classic telephone line a VoIP phone dies when the power goes.
    - Headsets, and a codec such as G.711, G.729 or Opus running on the endpoints.
 
-5. **Write down the difference between IPoE and PPPoE.** *[RAKUB Network System Engineer (PO) 10.10.2021 compact it 839-840 (ET: N/A)]*
-
-Answer:
-
-| Point | PPPoE | IPoE |
-|---|---|---|
-| Full form | Point-to-Point Protocol over Ethernet | IP over Ethernet |
-| Encapsulation | PPP frames carried inside Ethernet frames | IP packets carried directly in Ethernet frames |
-| Session | Connection oriented — a session is set up with the BNG first | Connectionless, no session set-up |
-| Authentication | Username and password per subscriber, using PAP or CHAP | No credentials; the subscriber is identified by MAC address, VLAN, option 82 or the physical port |
-| Address assignment | Given by IPCP during PPP negotiation | Given by DHCP or DHCPv6 |
-| Overhead | 8 extra bytes, so the usable MTU drops to 1492 | No extra header, full 1500-byte MTU |
-| Connection time | Slower, because of the discovery and negotiation phases | Faster, the link is up as soon as DHCP replies |
-| Accounting | Easy and accurate per user session | Harder, has to be based on IP or MAC |
-| Multicast and IPTV | Poor — multicast has to be replicated per session | Native multicast, so it suits IPTV |
-| Typical use | Traditional DSL broadband | Modern fiber (GPON), IPTV and high-speed residential networks |
-
-   - Trade-off in one line: PPPoE gives the ISP strong per-user control and easy billing at the cost of overhead and complexity; IPoE is simpler, faster and better for IPTV, but the ISP must identify subscribers by the network itself.
-
 ## Network Layer (Packet Fragmentation & Tunneling) (4)
+
+### Previous Year Questions (4)
 
 1. **(a) How do you define packet fragmentation? Explain briefly the transparent and non-transparent fragmentation with necessary diagram.** *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 compact it 481 (ET: N/A)]*
 
@@ -20948,6 +21046,8 @@ Answer:
 
 ## Satellite Communication (4)
 
+### Previous Year Questions (4)
+
 1. **(b) Difference between active and passive satellites.** *[BPSC (Ministry of Home Affairs) Senior Computer Operator (ICT) 13.09.2022 compact it 695 (ET: N/A)]*
 
 Answer:
@@ -21043,6 +21143,8 @@ Answer:
    *Three geostationary satellites spaced 120° apart give near-global coverage, leaving only the extreme polar regions uncovered — which is why polar-orbit constellations exist. (Diagram: GeeksforGeeks, "Satellite Communication".)*
 
 ## Analog Modulation & Radio Receivers (3)
+
+### Previous Year Questions (3)
 
 1. **With appropriate figures, distinguish between homodyne and heterodyne detection processes. Draw the block diagram of a super heterodyne AM receiver.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 compact it 675 (ET: N/A)]*
 
@@ -21196,6 +21298,8 @@ Answer:
 
 ## Spread Spectrum & Multiple Access (CDMA, FHSS, DSSS) (3)
 
+### Previous Year Questions (3)
+
 1. **What are the limitaions of CDMA?** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 compact it 675 (ET: N/A)]*
 
 Answer:
@@ -21254,6 +21358,8 @@ Answer:
    *CDMA is DSSS used for multiple access: every user gets a different, mutually orthogonal code, so all of them can transmit on the same frequency at the same time and each receiver recovers only its own. (Diagram: GeeksforGeeks, "Spread Spectrum".)*
 
 ## Line Coding & Digital Encoding (2)
+
+### Previous Year Questions (2)
 
 1. **Assume we want to transmit the following binary string: 01001110. Show the resulting signal on the one using the following line coding techniques: (i) NRZ-L (ii) Manchester NRZ (iii) Unipolar RZ (binary string: 11011000100)** *[BPSC (Ministry of Home Affairs) Assistant Engineer 17.05.2022 compact it 638 (ET: N/A)]*
 
@@ -21339,6 +21445,8 @@ Answer:
 
 ## Address Resolution (ARP & RARP) (2)
 
+### Previous Year Questions (2)
+
 1. **(a) Discuss the main role of Address Resolution Protocol (ARP) in the network layer of TCP/IP protocol suite.** *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 compact it 490 (ET: N/A)]*
 
 Answer:
@@ -21419,6 +21527,8 @@ Answer:
 
 ## VLANs & Subnetting Comparison (2)
 
+### Previous Year Questions (2)
+
 1. A large organization wants to isolate different departments and user groups within the same physical network to improve security, reduce broadcast traffic, and manage network resources efficiently. The network administrator is considering either subnetting or VLANs to achieve this isolation. Compare subnetting and VLANs in this scenario and determine which technique is more appropriate for logical network isolation, explaining how the selected technique improves security and traffic management. [BSCCPL AME 21-08-2026 (BUET)]
 
 Answer:
@@ -21472,6 +21582,8 @@ Answer:
    *A VLAN splits one physical switch into several logical switches. Broadcast traffic stays inside its own VLAN, and traffic between VLANs must pass through a router or a Layer-3 switch. (Diagram: GeeksforGeeks, "Virtual LAN (VLAN)".)*
 
 ## High Availability & Redundancy Protocols (VRRP, HSRP) (1)
+
+### Previous Year Questions (1)
 
 1. **State the network protocol of VRRP?** *[DESCO Sub-Assistant Engineer 20.06.2025 compact it 1359 (ET: BUET)]*
 

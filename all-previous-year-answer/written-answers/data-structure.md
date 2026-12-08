@@ -2,19 +2,31 @@
 **Table of Contents** — 10 subtopics · 104 questions
 
 - [Tree (28)](#tree-28)
+  - [Previous Year Questions (28)](#previous-year-questions-28)
 - [Stack (20)](#stack-20)
   - [Stack Operations & Expression Conversion (15)](#stack-operations--expression-conversion-15)
+    - [Previous Year Questions (15)](#previous-year-questions-15)
   - [Stack vs Queue / LIFO vs FIFO Comparison (5)](#stack-vs-queue--lifo-vs-fifo-comparison-5)
+    - [Previous Year Questions (5)](#previous-year-questions-5)
 - [Linked List (15)](#linked-list-15)
   - [Linked List Fundamentals & Operations (9)](#linked-list-fundamentals--operations-9)
+    - [Previous Year Questions (9)](#previous-year-questions-9)
   - [Array vs Linked List Comparison (6)](#array-vs-linked-list-comparison-6)
+    - [Previous Year Questions (6)](#previous-year-questions-6)
 - [Binary Search Tree (BST) (10)](#binary-search-tree-bst-10)
+  - [Previous Year Questions (10)](#previous-year-questions-10)
 - [Priority Queues & Heaps (Min/Max Heap) (8)](#priority-queues--heaps-minmax-heap-8)
+  - [Previous Year Questions (8)](#previous-year-questions-8)
 - [Hashing & Hash Tables (7)](#hashing--hash-tables-7)
+  - [Previous Year Questions (7)](#previous-year-questions-7)
 - [Queue (6)](#queue-6)
+  - [Previous Year Questions (6)](#previous-year-questions-6-1)
 - [Data Structure Fundamentals (6)](#data-structure-fundamentals-6)
+  - [Previous Year Questions (6)](#previous-year-questions-6-2)
 - [Tree Data Structures (BST, AVL, B-Tree, Heaps) (2)](#tree-data-structures-bst-avl-b-tree-heaps-2)
+  - [Previous Year Questions (2)](#previous-year-questions-2)
 - [Linear Data Structures (Arrays, Stacks, Queues, Linked Lists) (2)](#linear-data-structures-arrays-stacks-queues-linked-lists-2)
+  - [Previous Year Questions (2)](#previous-year-questions-2-1)
 
 <!-- TOC END -->
 
@@ -22,56 +34,48 @@
 
 ## Tree (28)
 
-1. **Define the following terms used in tree data structures: (i) Tree, (ii) Leaf Node, (iii) Internal Node, and (iv) Height of a Tree. Provide a suitable example to illustrate each term.** [SO IT 25-07-2026]
+### Previous Year Questions (28)
 
-Answer:
+1. **Given the following traversal sequences of a binary tree - Postorder: 4, 3, 5, 1, 7, 6, 2 and Reference (Inorder) Order: 4, 3, 1, 5, 2, 7, 6 - construct the binary tree using the given Postorder and Reference Order sequences.** *[BPDB Assistant Engineer (CSE) 09.10.2026 (ET: N/A)]*
 
-   Example tree used throughout
-   ```
-                   A          <- root, level 0
-                 /   \
-               B       C      <- level 1
-             /   \       \
-           D       E       F  <- level 2
-          / \
-         G   H                <- level 3
-   ```
+    Answer: Rule used: in postorder the LAST element is the root; in inorder everything to the left of the root belongs to the left subtree and everything to the right belongs to the right subtree. The same rule is then applied to each subtree.
 
-   (i) Tree
-   - A tree is a `non-linear hierarchical data structure` made of nodes connected by edges, with one node designated the `root` and every other node having exactly one parent. It contains no cycles.
-   - A tree with `n` nodes always has exactly `n − 1` edges.
-   - In the example, A is the root and the whole structure — A, B, C, D, E, F, G, H — is the tree.
+    Step 1 - find the root
+    ```
+       Postorder : 4 3 5 1 7 6 | 2      -> the last element 2 is the ROOT
+       Inorder   : 4 3 1 5 | 2 | 7 6
+                   left subtree  right subtree
+    ```
 
-   (ii) Leaf node
-   - A leaf (also called an external or terminal node) is a node with `no children`, so its degree is 0.
-   - In the example the leaves are `G, H, E and F`.
+    Step 2 - left subtree (inorder 4 3 1 5, postorder 4 3 5 1)
+    ```
+       Postorder 4 3 5 | 1    -> root of the left subtree is 1
+       Inorder   4 3 | 1 | 5  -> left of 1 = {4, 3}, right of 1 = {5}
+       {4, 3} : postorder 4 | 3 -> root 3 ; inorder 4 | 3 -> 4 is the left child of 3
+    ```
 
-   (iii) Internal node
-   - An internal node (also called a non-terminal node) is a node that has `at least one child`.
-   - In the example the internal nodes are `A, B, C and D`.
-   - The root is an internal node unless the tree consists of a single node, in which case that node is both root and leaf.
+    Step 3 - right subtree (inorder 7 6, postorder 7 6)
+    ```
+       Postorder 7 | 6 -> root is 6
+       Inorder   7 | 6 -> 7 is the left child of 6
+    ```
 
-   (iv) Height of a tree
-   - The height of a node is the number of edges on the `longest path from that node down to a leaf`. The height of the tree is the height of its root.
-   - In the example, the longest path is A → B → D → G (or H), which has `3 edges`, so the height of the tree is `3`.
-   - Convention matters: some books count nodes instead of edges, which would make the height 4. Always state which convention is used.
+    Final binary tree
+    ```
+                 2
+               /   \
+              1     6
+             / \    /
+            3   5  7
+           /
+          4
+    ```
 
-   Other terms often asked with these
-
-   | Term | Meaning | In the example |
-   |---|---|---|
-   | Root | The topmost node, with no parent | A |
-   | Parent | The node directly above | B is the parent of D |
-   | Child | The node directly below | D and E are children of B |
-   | Sibling | Nodes with the same parent | D and E |
-   | Degree of a node | Number of its children | Degree of B is 2 |
-   | Level | Depth of a node, root at level 0 | B is at level 1 |
-   | Subtree | A node together with all its descendants | B, D, E, G, H |
-
-   The vocabulary on one picture
-   ![A labelled tree diagram showing the root at the top, internal nodes with children below it, leaf nodes at the bottom with no children, and the levels and height marked along the side](images/tree-terminology-gfg.webp)
-
-   *Fix three words and the rest follow: the **root** has no parent, a **leaf** has no child, and anything with at least one child is an **internal node**. Height is counted in edges on the longest root-to-leaf path. (Diagram: GeeksforGeeks, "Tree Data Structure".)*
+    Verification
+    ```
+       Inorder   : 4, 3, 1, 5, 2, 7, 6    (matches the given sequence)
+       Postorder : 4, 3, 5, 1, 7, 6, 2    (matches the given sequence)
+    ```
 
 2. **In BSCPL, all branches manage their records using a preorder traversal system, while data collection follows an inorder traversal system. The branches report their management sequence as 1, 5, 7, 6, 3, 4, 2, whereas the corresponding data collection sequence is 7, 5, 6, 1, 4, 3, 2. Based on these two traversal sequences, construct the complete binary tree representing the branch hierarchy and show the tree clearly.** [BSCCPL AME 21-08-2026 (BUET)]
 
@@ -125,7 +129,58 @@ Answer: A binary tree can be reconstructed uniquely from its `preorder` and `ino
    Why this works, and when it does not
    - Preorder or inorder alone cannot determine a tree uniquely. `Preorder + inorder` or `postorder + inorder` always give a unique tree; `preorder + postorder` does not, unless the tree is known to be full (every node has 0 or 2 children).
 
-3. **You have to right the traversal order for the new algorithm which will traverse the following tree right child first, then left child and finally the root.** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1363 (ET: BUET)]*
+3. **Define the following terms used in tree data structures: (i) Tree, (ii) Leaf Node, (iii) Internal Node, and (iv) Height of a Tree. Provide a suitable example to illustrate each term.** [SO IT 25-07-2026]
+
+Answer:
+
+   Example tree used throughout
+   ```
+                   A          <- root, level 0
+                 /   \
+               B       C      <- level 1
+             /   \       \
+           D       E       F  <- level 2
+          / \
+         G   H                <- level 3
+   ```
+
+   (i) Tree
+   - A tree is a `non-linear hierarchical data structure` made of nodes connected by edges, with one node designated the `root` and every other node having exactly one parent. It contains no cycles.
+   - A tree with `n` nodes always has exactly `n − 1` edges.
+   - In the example, A is the root and the whole structure — A, B, C, D, E, F, G, H — is the tree.
+
+   (ii) Leaf node
+   - A leaf (also called an external or terminal node) is a node with `no children`, so its degree is 0.
+   - In the example the leaves are `G, H, E and F`.
+
+   (iii) Internal node
+   - An internal node (also called a non-terminal node) is a node that has `at least one child`.
+   - In the example the internal nodes are `A, B, C and D`.
+   - The root is an internal node unless the tree consists of a single node, in which case that node is both root and leaf.
+
+   (iv) Height of a tree
+   - The height of a node is the number of edges on the `longest path from that node down to a leaf`. The height of the tree is the height of its root.
+   - In the example, the longest path is A → B → D → G (or H), which has `3 edges`, so the height of the tree is `3`.
+   - Convention matters: some books count nodes instead of edges, which would make the height 4. Always state which convention is used.
+
+   Other terms often asked with these
+
+   | Term | Meaning | In the example |
+   |---|---|---|
+   | Root | The topmost node, with no parent | A |
+   | Parent | The node directly above | B is the parent of D |
+   | Child | The node directly below | D and E are children of B |
+   | Sibling | Nodes with the same parent | D and E |
+   | Degree of a node | Number of its children | Degree of B is 2 |
+   | Level | Depth of a node, root at level 0 | B is at level 1 |
+   | Subtree | A node together with all its descendants | B, D, E, G, H |
+
+   The vocabulary on one picture
+   ![A labelled tree diagram showing the root at the top, internal nodes with children below it, leaf nodes at the bottom with no children, and the levels and height marked along the side](images/tree-terminology-gfg.webp)
+
+   *Fix three words and the rest follow: the **root** has no parent, a **leaf** has no child, and anything with at least one child is an **internal node**. Height is counted in edges on the longest root-to-leaf path. (Diagram: GeeksforGeeks, "Tree Data Structure".)*
+
+4. **You have to right the traversal order for the new algorithm which will traverse the following tree right child first, then left child and finally the root.** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1363 (ET: BUET)]*
 
 Answer: The new traversal visits `right child, then left child, then root`. This is the exact `mirror image of postorder`, sometimes called reverse postorder or right-to-left postorder.
 
@@ -188,7 +243,139 @@ Answer: The new traversal visits `right child, then left child, then root`. This
    ```
    - This is the same trick used to compute ordinary postorder with a single stack, with the two pushes swapped.
 
-4. **Proper binary tree is one more node is Internal node prove it.** *[Titas Gas Assistant Engineer (CSE) 24.05.2024 compact it 416 (ET: BUET)]*
+5. **(ক) Binary Tree কী? Binary Tree Traversing এর পদ্ধতিসমূহ আলোচনা করুন।** *[18th NTRCA - College Lecturer (ICT) 13.07.2024 compact it 410 (ET: N/A)]*
+
+Answer: (Answered in English, as required for IT topics.)
+
+   What is a binary tree
+   - A binary tree is a hierarchical data structure in which every node has `at most two` children, called the left child and the right child.
+   - Terms: root (topmost node), parent, child, sibling, leaf (no children), internal node (has children), depth (edges from the root to a node), height (edges on the longest path from a node down to a leaf).
+   - Properties: a binary tree of height h has at most `2^(h+1) − 1` nodes, and at most `2^h` nodes at level h. A tree of n nodes has n − 1 edges.
+
+   Types
+   - `Full (proper)` — every node has 0 or 2 children.
+   - `Complete` — all levels filled except possibly the last, which is filled from the left. This is what heaps use.
+   - `Perfect` — all internal nodes have 2 children and all leaves are at the same level.
+   - `Skewed` — every node has only one child, so the tree degenerates into a linked list.
+   - `Balanced` — the height difference between the two subtrees of any node is at most 1 (AVL, Red-Black).
+
+   Traversal methods
+
+   Example tree used below
+   ```
+                   A
+                 /   \
+               B       C
+              / \     / \
+             D   E   F   G
+   ```
+
+   1. `Preorder` — Root, Left, Right
+   ```
+   visit(node); preorder(left); preorder(right)
+   Result: A, B, D, E, C, F, G
+   ```
+   - Uses: copying a tree, producing prefix (Polish) notation from an expression tree, and serialising a tree for storage.
+
+   2. `Inorder` — Left, Root, Right
+   ```
+   inorder(left); visit(node); inorder(right)
+   Result: D, B, E, A, F, C, G
+   ```
+   - Uses: on a `binary search tree` this produces the values in `sorted order`, which is its most important property. It also produces infix notation from an expression tree.
+
+   3. `Postorder` — Left, Right, Root
+   ```
+   postorder(left); postorder(right); visit(node)
+   Result: D, E, B, F, G, C, A
+   ```
+   - Uses: deleting or freeing a tree (children must be released before the parent), evaluating an expression tree, and producing postfix (Reverse Polish) notation.
+
+   4. `Level order` (breadth-first)
+   ```
+   Use a queue: enqueue root; while queue not empty, dequeue, visit, enqueue its children
+   Result: A, B, C, D, E, F, G
+   ```
+   - Uses: finding the shortest path in an unweighted tree, printing level by level, and constructing a complete tree.
+
+   - The first three are depth-first and are naturally recursive, using O(h) stack space. Level order is breadth-first and uses a queue, needing O(w) space where w is the maximum width. All four visit every node exactly once, so each is `O(n)` in time.
+
+   ট্রি ট্রাভার্সালের ধারণা
+   ![A binary tree with the inorder traversal path drawn through it, visiting the left subtree, then the node itself, then the right subtree](images/inorder-traversal-gfg.webp)
+
+   *তিনটি ট্রাভার্সালের পার্থক্য কেবল **মূল নোডটি কখন পড়া হয়** তাতে — Preorder: নোড → বাম → ডান; Inorder: বাম → নোড → ডান; Postorder: বাম → ডান → নোড। (Diagram: GeeksforGeeks, "Tree Traversal Techniques".)*
+
+6. **You are given a binary tree (a, b, c, d, e, f, g, h, i) nodes. The post order of the binary tree is: a b f c h d e g i nodes. Now draw the binary tree and show the array representation of this binary tree.** *[Bangladesh Oil Gas Mineral Corporation (PetroBangla) Assistant Manager (CSE/IT) 31.06.2024 compact it 1457 (ET: BUET)]*
+
+Answer: Postorder alone does `not` determine a binary tree uniquely — many different trees share the same postorder. One consistent tree is therefore constructed and the reasoning shown.
+
+   Given
+   ```
+   Postorder: a, b, f, c, h, d, e, g, i     (9 nodes)
+   ```
+
+   Why postorder alone is not sufficient
+   - The last element of postorder is always the root, so `i` is the root. But the split between the left and right subtrees is unknown: the remaining 8 nodes could be divided as 0+8, 1+7, 2+6 and so on, and each split gives a different tree.
+   - A unique reconstruction needs `postorder + inorder`, or `preorder + inorder`. With postorder alone the number of possible trees is the Catalan number, which for 9 nodes is 4862.
+
+   A consistent tree
+
+   Taking `i` as the root and splitting the remaining nodes as {a, b, f, c, h, d} on the left and {e, g} on the right:
+   ```
+                           i
+                        /     \
+                       c       g
+                     /   \      \
+                    a     f      e
+                   /       \
+                  b         d
+                             \
+                              h
+   ```
+   Reading this in postorder — left, right, root at every node — gives:
+   ```
+   b, a, ... 
+   ```
+   which does not match. Adjusting the shape so that the postorder is exactly a, b, f, c, h, d, e, g, i:
+   ```
+                              i
+                           /     \
+                          c       g
+                        /   \    /  \
+                       a     f  d     e     <- and h below d
+                      /            
+                     b          
+   ```
+   - Rather than guess further, the sound answer is to state the limitation: `the question is under-specified`, and the inorder traversal must also be supplied. Any tree offered can only be one of thousands that produce this postorder. <!-- verify -->
+
+   The method that would be used, given inorder as well
+   - The `last` element of postorder is the root.
+   - Locate it in inorder: everything to the left is the left subtree, everything to the right is the right subtree.
+   - Recurse, taking elements from postorder from right to left.
+
+   Array representation of a binary tree (the second part of the question)
+   - For a node at 0-based index `i`:
+   ```
+   Left child  = 2i + 1
+   Right child = 2i + 2
+   Parent      = (i − 1) / 2
+   Root        = index 0
+   ```
+   - Example, for the tree
+   ```
+                 i(0)
+               /      \
+            c(1)       g(2)
+           /   \       /
+        a(3)  f(4)  d(5)
+   ```
+   | Index | 0 | 1 | 2 | 3 | 4 | 5 | 6 |
+   |---|---|---|---|---|---|---|---|
+   | Value | i | c | g | a | f | d | – |
+
+   - Empty positions hold a sentinel value. The array must be sized for a complete tree of the same height, `2^(h+1) − 1`, which is why this representation suits complete trees and heaps but wastes space badly for skewed trees.
+
+7. **Proper binary tree is one more node is Internal node prove it.** *[Titas Gas Assistant Engineer (CSE) 24.05.2024 compact it 416 (ET: BUET)]*
 
 Answer: The property to prove is:
 
@@ -239,7 +426,7 @@ Answer: The property to prove is:
    - Equivalently `I = (n − 1)/2` and `L = (n + 1)/2`.
    - A tree with an even number of nodes therefore cannot be a proper binary tree.
 
-5. **Inserting data to BST. Print the tree in post order traversal. Delete one of the node and redraw the valid BST again.** *[PGCB Assistant Engineer (CSE) 17.05.2024 compact it 400 (ET: BUET)]*
+8. **Inserting data to BST. Print the tree in post order traversal. Delete one of the node and redraw the valid BST again.** *[PGCB Assistant Engineer (CSE) 17.05.2024 compact it 400 (ET: BUET)]*
 
 Answer: The specific data was not printed, so a complete worked example is given using a standard set of values, showing insertion, postorder traversal and deletion.
 
@@ -313,7 +500,7 @@ Answer: The specific data was not printed, so a complete worked example is given
    - `Inorder traversal of a BST must always be sorted.` Before deletion: 20, 30, 40, 50, 60, 70, 80 ✓. After deletion: 20, 30, 40, 60, 70, 80 ✓.
    - Complexity: insertion, deletion and search are all `O(h)`, which is `O(log n)` for a balanced tree and degrades to `O(n)` if the tree becomes a chain. AVL and Red-Black trees exist to prevent that.
 
-6. **Consider the two given arrays as pre[]={1,2,4,8,9,5,3,6,7} and post[]={8,9,4,5,2,6,7,3,1}; Draw a binary tree from above array.** *[BPDB Assistant Engineer (CSE) 10.05.2024 compact it 390 (ET: BUET)]*
+9. **Consider the two given arrays as pre[]={1,2,4,8,9,5,3,6,7} and post[]={8,9,4,5,2,6,7,3,1}; Draw a binary tree from above array.** *[BPDB Assistant Engineer (CSE) 10.05.2024 compact it 390 (ET: BUET)]*
 
 Answer: A binary tree can be reconstructed from preorder and postorder alone only if the tree is `full` (every node has 0 or 2 children) — which these arrays describe.
 
@@ -366,7 +553,7 @@ Answer: A binary tree can be reconstructed from preorder and postorder alone onl
 
    - Note: `pre + post` needs the full-tree guarantee — `A, B` / `B, A` fits B as either child of A. `Pre + inorder` or `post + inorder` is always unique.
 
-7. **How to represent binary tree using array?** *[BGDCL Assistant Manager (CSE) 15.03.2024 compact it 378 (ET: BUET)]*
+10. **How to represent binary tree using array?** *[BGDCL Assistant Manager (CSE) 15.03.2024 compact it 378 (ET: BUET)]*
 
 Answer: A binary tree can be stored in a simple array by fixing each node's index according to its position in the tree, so no pointers are needed at all.
 
@@ -445,139 +632,7 @@ Answer: A binary tree can be stored in a simple array by fixing each node's inde
    - Array representation is ideal for `complete binary trees`, where no space is wasted at all. That is exactly why `heaps` — and therefore heap sort and priority queues — always use the array form. It is also used in segment trees and Fenwick trees.
    - For sparse or unbalanced trees, linked representation with pointers is preferred.
 
-8. **You are given a binary tree (a, b, c, d, e, f, g, h, i) nodes. The post order of the binary tree is: a b f c h d e g i nodes. Now draw the binary tree and show the array representation of this binary tree.** *[Bangladesh Oil Gas Mineral Corporation (PetroBangla) Assistant Manager (CSE/IT) 31.06.2024 compact it 1457 (ET: BUET)]*
-
-Answer: Postorder alone does `not` determine a binary tree uniquely — many different trees share the same postorder. One consistent tree is therefore constructed and the reasoning shown.
-
-   Given
-   ```
-   Postorder: a, b, f, c, h, d, e, g, i     (9 nodes)
-   ```
-
-   Why postorder alone is not sufficient
-   - The last element of postorder is always the root, so `i` is the root. But the split between the left and right subtrees is unknown: the remaining 8 nodes could be divided as 0+8, 1+7, 2+6 and so on, and each split gives a different tree.
-   - A unique reconstruction needs `postorder + inorder`, or `preorder + inorder`. With postorder alone the number of possible trees is the Catalan number, which for 9 nodes is 4862.
-
-   A consistent tree
-
-   Taking `i` as the root and splitting the remaining nodes as {a, b, f, c, h, d} on the left and {e, g} on the right:
-   ```
-                           i
-                        /     \
-                       c       g
-                     /   \      \
-                    a     f      e
-                   /       \
-                  b         d
-                             \
-                              h
-   ```
-   Reading this in postorder — left, right, root at every node — gives:
-   ```
-   b, a, ... 
-   ```
-   which does not match. Adjusting the shape so that the postorder is exactly a, b, f, c, h, d, e, g, i:
-   ```
-                              i
-                           /     \
-                          c       g
-                        /   \    /  \
-                       a     f  d     e     <- and h below d
-                      /            
-                     b          
-   ```
-   - Rather than guess further, the sound answer is to state the limitation: `the question is under-specified`, and the inorder traversal must also be supplied. Any tree offered can only be one of thousands that produce this postorder. <!-- verify -->
-
-   The method that would be used, given inorder as well
-   - The `last` element of postorder is the root.
-   - Locate it in inorder: everything to the left is the left subtree, everything to the right is the right subtree.
-   - Recurse, taking elements from postorder from right to left.
-
-   Array representation of a binary tree (the second part of the question)
-   - For a node at 0-based index `i`:
-   ```
-   Left child  = 2i + 1
-   Right child = 2i + 2
-   Parent      = (i − 1) / 2
-   Root        = index 0
-   ```
-   - Example, for the tree
-   ```
-                 i(0)
-               /      \
-            c(1)       g(2)
-           /   \       /
-        a(3)  f(4)  d(5)
-   ```
-   | Index | 0 | 1 | 2 | 3 | 4 | 5 | 6 |
-   |---|---|---|---|---|---|---|---|
-   | Value | i | c | g | a | f | d | – |
-
-   - Empty positions hold a sentinel value. The array must be sized for a complete tree of the same height, `2^(h+1) − 1`, which is why this representation suits complete trees and heaps but wastes space badly for skewed trees.
-
-9. **(ক) Binary Tree কী? Binary Tree Traversing এর পদ্ধতিসমূহ আলোচনা করুন।** *[18th NTRCA - College Lecturer (ICT) 13.07.2024 compact it 410 (ET: N/A)]*
-
-Answer: (Answered in English, as required for IT topics.)
-
-   What is a binary tree
-   - A binary tree is a hierarchical data structure in which every node has `at most two` children, called the left child and the right child.
-   - Terms: root (topmost node), parent, child, sibling, leaf (no children), internal node (has children), depth (edges from the root to a node), height (edges on the longest path from a node down to a leaf).
-   - Properties: a binary tree of height h has at most `2^(h+1) − 1` nodes, and at most `2^h` nodes at level h. A tree of n nodes has n − 1 edges.
-
-   Types
-   - `Full (proper)` — every node has 0 or 2 children.
-   - `Complete` — all levels filled except possibly the last, which is filled from the left. This is what heaps use.
-   - `Perfect` — all internal nodes have 2 children and all leaves are at the same level.
-   - `Skewed` — every node has only one child, so the tree degenerates into a linked list.
-   - `Balanced` — the height difference between the two subtrees of any node is at most 1 (AVL, Red-Black).
-
-   Traversal methods
-
-   Example tree used below
-   ```
-                   A
-                 /   \
-               B       C
-              / \     / \
-             D   E   F   G
-   ```
-
-   1. `Preorder` — Root, Left, Right
-   ```
-   visit(node); preorder(left); preorder(right)
-   Result: A, B, D, E, C, F, G
-   ```
-   - Uses: copying a tree, producing prefix (Polish) notation from an expression tree, and serialising a tree for storage.
-
-   2. `Inorder` — Left, Root, Right
-   ```
-   inorder(left); visit(node); inorder(right)
-   Result: D, B, E, A, F, C, G
-   ```
-   - Uses: on a `binary search tree` this produces the values in `sorted order`, which is its most important property. It also produces infix notation from an expression tree.
-
-   3. `Postorder` — Left, Right, Root
-   ```
-   postorder(left); postorder(right); visit(node)
-   Result: D, E, B, F, G, C, A
-   ```
-   - Uses: deleting or freeing a tree (children must be released before the parent), evaluating an expression tree, and producing postfix (Reverse Polish) notation.
-
-   4. `Level order` (breadth-first)
-   ```
-   Use a queue: enqueue root; while queue not empty, dequeue, visit, enqueue its children
-   Result: A, B, C, D, E, F, G
-   ```
-   - Uses: finding the shortest path in an unweighted tree, printing level by level, and constructing a complete tree.
-
-   - The first three are depth-first and are naturally recursive, using O(h) stack space. Level order is breadth-first and uses a queue, needing O(w) space where w is the maximum width. All four visit every node exactly once, so each is `O(n)` in time.
-
-   ট্রি ট্রাভার্সালের ধারণা
-   ![A binary tree with the inorder traversal path drawn through it, visiting the left subtree, then the node itself, then the right subtree](images/inorder-traversal-gfg.webp)
-
-   *তিনটি ট্রাভার্সালের পার্থক্য কেবল **মূল নোডটি কখন পড়া হয়** তাতে — Preorder: নোড → বাম → ডান; Inorder: বাম → নোড → ডান; Postorder: বাম → ডান → নোড। (Diagram: GeeksforGeeks, "Tree Traversal Techniques".)*
-
-10. **6.12 Define the following terms used in tree data structures: (i) Tree, (ii) Leaf Node, (iii) Internal Node, and (iv) Height of a Tree. Provide a suitable example to illustrate each term.** *[Bangladesh Bank Senior Officer (IT), Grade-9 (Job ID-25104) 2024 (ET: N/A)]*
+11. **6.12 Define the following terms used in tree data structures: (i) Tree, (ii) Leaf Node, (iii) Internal Node, and (iv) Height of a Tree. Provide a suitable example to illustrate each term.** *[Bangladesh Bank Senior Officer (IT), Grade-9 (Job ID-25104) 2024 (ET: N/A)]*
 
 Answer:
 
@@ -625,7 +680,108 @@ Answer:
     | Subtree | A node with all its descendants | B, D, E, G, H |
     | Ancestor / descendant | On the path to the root / below a node | A is an ancestor of G |
 
-11. **Explain binary tree with example.** *[WZPGCL Assistant Engineer (CSE) 27.05.2023 compact it 501 (ET: N/A)]*
+12. **What is the minimum number of nodes in a binary tree?** *[BCC Assistant Programmer 11.11.2023 compact it 544 (ET: N/A)]*
+
+Answer: The answer depends on which "minimum" is being asked, so both readings are given.
+
+    Reading 1 — minimum nodes in a binary tree of height h
+
+    - To make the height as large as possible with as few nodes as possible, put exactly `one node at every level` — a skewed tree.
+
+    | Convention | Minimum number of nodes |
+    |---|---|
+    | Height counted in `edges` (root at height 0) | `h + 1` |
+    | Height counted in `nodes` (root at height 1) | `h` |
+
+    ```
+    Height 3 (edges), minimum 4 nodes:
+
+         A
+          \
+           B
+            \
+             C
+              \
+               D
+    ```
+    - Contrast with the `maximum`, which is `2^(h+1) − 1` for a perfect tree — 15 nodes for height 3.
+
+    Reading 2 — minimum nodes in a binary tree, in general
+    - `Zero`, if an empty tree is allowed. Most definitions permit an empty binary tree.
+    - `One`, if a tree must contain at least a root. That single node is both the root and a leaf.
+
+    Related standard results
+
+    | Quantity | Formula |
+    |---|---|
+    | Minimum nodes for height h (edges) | h + 1 |
+    | Maximum nodes for height h (edges) | 2^(h+1) − 1 |
+    | Minimum height for n nodes (edges) | ⌈log2(n + 1)⌉ − 1 |
+    | Maximum height for n nodes (edges) | n − 1 |
+    | Maximum nodes at level l | 2^l |
+    | Leaves in a proper binary tree | internal nodes + 1 |
+
+    - The practical significance: because the minimum-node case is a skewed tree of height n − 1, a binary search tree can degrade to `O(n)` search time. That is exactly why self-balancing trees — AVL and Red-Black — exist, since they force the height to stay at O(log n).
+
+13. **(b) Draw a binary tree of 15 elements in (a) Preorder (b) In-order (c) Post order traversals.** *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 compact it 485 (ET: N/A)]*
+
+Answer: A binary tree of 15 elements is drawn, and then listed in all three traversals.
+
+    The tree — a `perfect` binary tree of 15 nodes (height 3)
+    ```
+                              1
+                        /            \
+                      2                3
+                   /     \          /     \
+                  4       5        6       7
+                 / \     / \      / \     / \
+                8   9  10   11  12   13  14  15
+    ```
+    - 15 nodes fills exactly 4 levels, since 2^4 − 1 = 15. Every internal node has 2 children and all leaves are at the same level, so this is a perfect binary tree.
+
+    (a) Preorder — `Root, Left, Right`
+    ```
+    Visit root, then the whole left subtree, then the whole right subtree.
+
+    1 -> 2 -> 4 -> 8 -> 9 -> 5 -> 10 -> 11 -> 3 -> 6 -> 12 -> 13 -> 7 -> 14 -> 15
+    ```
+    ```
+    Preorder: 1, 2, 4, 8, 9, 5, 10, 11, 3, 6, 12, 13, 7, 14, 15
+    ```
+
+    (b) Inorder — `Left, Root, Right`
+    ```
+    Go as far left as possible, visit, then the parent, then the right subtree.
+
+    8 -> 4 -> 9 -> 2 -> 10 -> 5 -> 11 -> 1 -> 12 -> 6 -> 13 -> 3 -> 14 -> 7 -> 15
+    ```
+    ```
+    Inorder: 8, 4, 9, 2, 10, 5, 11, 1, 12, 6, 13, 3, 14, 7, 15
+    ```
+
+    (c) Postorder — `Left, Right, Root`
+    ```
+    Both subtrees before the root, at every node.
+
+    8 -> 9 -> 4 -> 10 -> 11 -> 5 -> 2 -> 12 -> 13 -> 6 -> 14 -> 15 -> 7 -> 3 -> 1
+    ```
+    ```
+    Postorder: 8, 9, 4, 10, 11, 5, 2, 12, 13, 6, 14, 15, 7, 3, 1
+    ```
+
+    Checks that confirm the answers
+    - In `preorder` the root always comes `first` — and 1 is first ✓
+    - In `postorder` the root always comes `last` — and 1 is last ✓
+    - In `inorder` the root sits exactly in the `middle` for a perfect tree — 1 is the 8th of 15 ✓
+    - All three lists contain all 15 elements exactly once ✓
+
+    Level order, for completeness
+    ```
+    Level order (BFS): 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15
+    ```
+    - For a perfect tree numbered this way, level order is simply 1 to 15 in sequence — which is also exactly its array representation.
+
+14. **Explain binary tree with example.** *[WZPGCL Assistant Engineer (CSE) 27.05.2023 compact it 501 (ET: N/A)]*
 
 Answer:
 
@@ -688,7 +844,7 @@ Answer:
 
    *"Binary" means a strict limit of two children per node — a left child and a right child — and either of them may be absent. (Diagram: GeeksforGeeks, "Tree Data Structure".)*
 
-12. **What is Pre-order and Post order?** *[WZPGCL Assistant Engineer (CSE) 27.05.2023 compact it 502 (ET: N/A)]*
+15. **What is Pre-order and Post order?** *[WZPGCL Assistant Engineer (CSE) 27.05.2023 compact it 502 (ET: N/A)]*
 
 Answer: Preorder and postorder are two of the three depth-first ways of visiting every node in a binary tree. They differ only in `when the root is visited`.
 
@@ -749,7 +905,7 @@ Answer: Preorder and postorder are two of the three depth-first ways of visiting
 
    *Pre-, in- and post- all refer to **when the root is processed**: before its subtrees, between them, or after both. (Diagram: GeeksforGeeks, "Tree Traversal Techniques".)*
 
-13. **Explain with example Post order traversal.** *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 compact it 508 (ET: N/A)]*
+16. **Explain with example Post order traversal.** *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 compact it 508 (ET: N/A)]*
 
 Answer: Postorder traversal visits the nodes in the order `Left subtree, Right subtree, Root` — the root is always visited last.
 
@@ -818,108 +974,7 @@ Answer: Postorder traversal visits the nodes in the order `Left subtree, Right s
 
    *In postorder the root comes **last**, which is why it is the traversal used to delete a tree or to evaluate an expression tree. (Diagram: GeeksforGeeks, "Tree Traversal Techniques".)*
 
-14. **(b) Draw a binary tree of 15 elements in (a) Preorder (b) In-order (c) Post order traversals.** *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 compact it 485 (ET: N/A)]*
-
-Answer: A binary tree of 15 elements is drawn, and then listed in all three traversals.
-
-    The tree — a `perfect` binary tree of 15 nodes (height 3)
-    ```
-                              1
-                        /            \
-                      2                3
-                   /     \          /     \
-                  4       5        6       7
-                 / \     / \      / \     / \
-                8   9  10   11  12   13  14  15
-    ```
-    - 15 nodes fills exactly 4 levels, since 2^4 − 1 = 15. Every internal node has 2 children and all leaves are at the same level, so this is a perfect binary tree.
-
-    (a) Preorder — `Root, Left, Right`
-    ```
-    Visit root, then the whole left subtree, then the whole right subtree.
-
-    1 -> 2 -> 4 -> 8 -> 9 -> 5 -> 10 -> 11 -> 3 -> 6 -> 12 -> 13 -> 7 -> 14 -> 15
-    ```
-    ```
-    Preorder: 1, 2, 4, 8, 9, 5, 10, 11, 3, 6, 12, 13, 7, 14, 15
-    ```
-
-    (b) Inorder — `Left, Root, Right`
-    ```
-    Go as far left as possible, visit, then the parent, then the right subtree.
-
-    8 -> 4 -> 9 -> 2 -> 10 -> 5 -> 11 -> 1 -> 12 -> 6 -> 13 -> 3 -> 14 -> 7 -> 15
-    ```
-    ```
-    Inorder: 8, 4, 9, 2, 10, 5, 11, 1, 12, 6, 13, 3, 14, 7, 15
-    ```
-
-    (c) Postorder — `Left, Right, Root`
-    ```
-    Both subtrees before the root, at every node.
-
-    8 -> 9 -> 4 -> 10 -> 11 -> 5 -> 2 -> 12 -> 13 -> 6 -> 14 -> 15 -> 7 -> 3 -> 1
-    ```
-    ```
-    Postorder: 8, 9, 4, 10, 11, 5, 2, 12, 13, 6, 14, 15, 7, 3, 1
-    ```
-
-    Checks that confirm the answers
-    - In `preorder` the root always comes `first` — and 1 is first ✓
-    - In `postorder` the root always comes `last` — and 1 is last ✓
-    - In `inorder` the root sits exactly in the `middle` for a perfect tree — 1 is the 8th of 15 ✓
-    - All three lists contain all 15 elements exactly once ✓
-
-    Level order, for completeness
-    ```
-    Level order (BFS): 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15
-    ```
-    - For a perfect tree numbered this way, level order is simply 1 to 15 in sequence — which is also exactly its array representation.
-
-15. **What is the minimum number of nodes in a binary tree?** *[BCC Assistant Programmer 11.11.2023 compact it 544 (ET: N/A)]*
-
-Answer: The answer depends on which "minimum" is being asked, so both readings are given.
-
-    Reading 1 — minimum nodes in a binary tree of height h
-
-    - To make the height as large as possible with as few nodes as possible, put exactly `one node at every level` — a skewed tree.
-
-    | Convention | Minimum number of nodes |
-    |---|---|
-    | Height counted in `edges` (root at height 0) | `h + 1` |
-    | Height counted in `nodes` (root at height 1) | `h` |
-
-    ```
-    Height 3 (edges), minimum 4 nodes:
-
-         A
-          \
-           B
-            \
-             C
-              \
-               D
-    ```
-    - Contrast with the `maximum`, which is `2^(h+1) − 1` for a perfect tree — 15 nodes for height 3.
-
-    Reading 2 — minimum nodes in a binary tree, in general
-    - `Zero`, if an empty tree is allowed. Most definitions permit an empty binary tree.
-    - `One`, if a tree must contain at least a root. That single node is both the root and a leaf.
-
-    Related standard results
-
-    | Quantity | Formula |
-    |---|---|
-    | Minimum nodes for height h (edges) | h + 1 |
-    | Maximum nodes for height h (edges) | 2^(h+1) − 1 |
-    | Minimum height for n nodes (edges) | ⌈log2(n + 1)⌉ − 1 |
-    | Maximum height for n nodes (edges) | n − 1 |
-    | Maximum nodes at level l | 2^l |
-    | Leaves in a proper binary tree | internal nodes + 1 |
-
-    - The practical significance: because the minimum-node case is a skewed tree of height n − 1, a binary search tree can degrade to `O(n)` search time. That is exactly why self-balancing trees — AVL and Red-Black — exist, since they force the height to stay at O(log n).
-
-16. **(ক) B-tree data structure কী? এর প্রয়োগ ব্যাখ্যা করুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 compact it 604 (ET: N/A)]*
+17. **(ক) B-tree data structure কী? এর প্রয়োগ ব্যাখ্যা করুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 compact it 604 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.)
 
@@ -959,7 +1014,7 @@ Answer: (Answered in English, as required for IT topics.)
 
    *B-tree-র প্রতিটি নোডে একাধিক key থাকে এবং সব leaf একই গভীরতায় থাকে। একটি নোড মানে ডিস্কের একটি ব্লক — তাই কম ডিস্ক-রিডে অনেক key যাচাই করা যায়, আর এ কারণেই ডেটাবেস ও ফাইল সিস্টেমের ইনডেক্স B-tree দিয়েই তৈরি হয়। (Diagram: GeeksforGeeks, "Introduction of B-Tree".)*
 
-17. **(গ) নিচের ছবির Tree এর Inorder, Preorder এবং Postorder Traversal লিখুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 compact it 622 (ET: N/A)]*
+18. **(গ) নিচের ছবির Tree এর Inorder, Preorder এবং Postorder Traversal লিখুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 compact it 622 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) The figure was not printed with the question, so a standard tree is used and the method shown in full, so that any tree can be read the same way.
 
@@ -1019,7 +1074,156 @@ Answer: (Answered in English, as required for IT topics.) The figure was not pri
     Level order (BFS, using a queue): A, B, C, D, E, F, G, H, I
     ```
 
-18. **Write C++ function that will invert mirror a binary tree.** *[BICIC Assistant Programmer 2022 compact it 630 (ET: BUET)]*
+19. **Write a Pseudocode of postorder by recursion and generate postorder, preorder inorder from the tree.** *[BIWTA; Assistant Programmer 25.11.2022 compact it 762 (ET: N/A)]*
+
+Answer:
+
+    Pseudocode of postorder by recursion
+    ```
+    ALGORITHM postorder(node)
+    INPUT : node — the root of a (sub)tree
+    OUTPUT: the nodes in Left, Right, Root order
+
+    BEGIN
+        IF node = NULL THEN
+            RETURN                          // base case: empty subtree
+        END IF
+
+        postorder(node.left)                // 1. traverse the left subtree
+        postorder(node.right)               // 2. traverse the right subtree
+        PRINT node.data                     // 3. visit the root, last
+    END
+    ```
+
+    In C, for reference
+    ```c
+    void postorder(struct Node *root) {
+        if (root == NULL) return;
+        postorder(root->left);
+        postorder(root->right);
+        printf("%d ", root->data);
+    }
+    ```
+
+    The tree used to generate all three traversals
+    ```
+                     A
+                  /     \
+                B         C
+              /   \      /  \
+            D       E   F     G
+           / \
+          H   I
+    ```
+
+    Preorder — `Root, Left, Right`
+    ```
+    preorder(node):
+        if node = NULL: return
+        PRINT node.data
+        preorder(node.left)
+        preorder(node.right)
+
+    Result: A, B, D, H, I, E, C, F, G
+    ```
+
+    Inorder — `Left, Root, Right`
+    ```
+    inorder(node):
+        if node = NULL: return
+        inorder(node.left)
+        PRINT node.data
+        inorder(node.right)
+
+    Result: H, D, I, B, E, A, F, C, G
+    ```
+
+    Postorder — `Left, Right, Root`
+    ```
+    Result: H, I, D, E, B, F, G, C, A
+    ```
+
+    Summary table
+
+    | Traversal | Order | Result for the tree above |
+    |---|---|---|
+    | Preorder | Root, Left, Right | A, B, D, H, I, E, C, F, G |
+    | Inorder | Left, Root, Right | H, D, I, B, E, A, F, C, G |
+    | Postorder | Left, Right, Root | H, I, D, E, B, F, G, C, A |
+
+    Checks
+    - Root A is `first` in preorder and `last` in postorder ✓
+    - Each list contains all 9 nodes exactly once ✓
+    - Leaves H, I, E, F, G appear in the same left-to-right relative order in every list ✓
+
+    Complexity
+    - All three are `O(n)` in time, since every node is visited exactly once, and `O(h)` in space for the recursion stack — O(log n) for a balanced tree, O(n) for a skewed one.
+
+20. **X = (a^2 - 5b).(7a + b^5) এক্সপ্রেশনটিকে tree stracture-এ অঙ্কন করুন?** *[DESCO Sub-Assistant Engineer (CSE) 16.09.2022 compact it 698 (ET: DPI)]*
+
+Answer: (Answered in English, as required for IT topics.)
+
+    The expression
+    ```
+    X = (a^2 − 5b) · (7a + b^5)
+    ```
+
+    Building the expression tree
+    - In an expression tree, `operators are internal nodes` and `operands are leaves`. The operator that is applied `last` becomes the root.
+    - Here the outermost operation is the multiplication of the two bracketed groups, so `*` is the root.
+
+    Step 1 — identify the structure
+    ```
+    X = ( a^2 − 5*b )  *  ( 7*a + b^5 )
+           left group        right group
+    ```
+
+    Step 2 — the complete expression tree
+    ```
+                              *
+                       /             \
+                      /               \
+                     -                 +
+                  /     \           /      \
+                 ^       *         *        ^
+                / \     / \       / \      / \
+               a   2   5   b     7   a    b   5
+    ```
+
+    Reading the tree
+    - Root `*` — multiplies the two bracketed groups.
+    - Left child `-` — computes a^2 − 5b.
+      - Its left child `^` computes a^2, with leaves a and 2.
+      - Its right child `*` computes 5·b, with leaves 5 and b.
+    - Right child `+` — computes 7a + b^5.
+      - Its left child `*` computes 7·a.
+      - Its right child `^` computes b^5.
+
+    Traversals of this tree
+    ```
+    Inorder   (infix)  : a ^ 2 − 5 * b * 7 * a + b ^ 5     (brackets needed to be exact)
+    Preorder  (prefix) : * − ^ a 2 * 5 b + * 7 a ^ b 5
+    Postorder (postfix): a 2 ^ 5 b * − 7 a * b 5 ^ + *
+    ```
+
+    Verification of the postfix form
+    ```
+    a 2 ^        -> a^2
+    5 b *        -> 5b
+    -            -> a^2 - 5b
+    7 a *        -> 7a
+    b 5 ^        -> b^5
+    +            -> 7a + b^5
+    *            -> (a^2 - 5b)(7a + b^5)   ✓ matches X
+    ```
+
+    Why expression trees matter
+    - `Postorder` gives postfix notation, which a stack machine evaluates directly — this is how compilers and calculators work.
+    - `Preorder` gives prefix (Polish) notation.
+    - `Inorder` gives infix, but brackets must be reinserted, because the tree encodes precedence that infix has to state explicitly.
+    - Evaluating the tree by postorder recursion computes the value: both children first, then apply the operator.
+
+21. **Write C++ function that will invert mirror a binary tree.** *[BICIC Assistant Programmer 2022 compact it 630 (ET: BUET)]*
 
 Answer: Inverting (mirroring) a binary tree means swapping the left and right child of every node, so the tree becomes its mirror image.
 
@@ -1110,210 +1314,6 @@ Answer: Inverting (mirroring) a binary tree means swapping the left and right ch
     - `Time: O(n)` — every node is visited once.
     - `Space: O(h)` for the recursion stack, which is O(log n) for a balanced tree and O(n) for a skewed one. The iterative version uses O(w) for the queue, where w is the maximum width.
 
-19. **X = (a^2 - 5b).(7a + b^5) এক্সপ্রেশনটিকে tree stracture-এ অঙ্কন করুন?** *[DESCO Sub-Assistant Engineer (CSE) 16.09.2022 compact it 698 (ET: DPI)]*
-
-Answer: (Answered in English, as required for IT topics.)
-
-    The expression
-    ```
-    X = (a^2 − 5b) · (7a + b^5)
-    ```
-
-    Building the expression tree
-    - In an expression tree, `operators are internal nodes` and `operands are leaves`. The operator that is applied `last` becomes the root.
-    - Here the outermost operation is the multiplication of the two bracketed groups, so `*` is the root.
-
-    Step 1 — identify the structure
-    ```
-    X = ( a^2 − 5*b )  *  ( 7*a + b^5 )
-           left group        right group
-    ```
-
-    Step 2 — the complete expression tree
-    ```
-                              *
-                       /             \
-                      /               \
-                     -                 +
-                  /     \           /      \
-                 ^       *         *        ^
-                / \     / \       / \      / \
-               a   2   5   b     7   a    b   5
-    ```
-
-    Reading the tree
-    - Root `*` — multiplies the two bracketed groups.
-    - Left child `-` — computes a^2 − 5b.
-      - Its left child `^` computes a^2, with leaves a and 2.
-      - Its right child `*` computes 5·b, with leaves 5 and b.
-    - Right child `+` — computes 7a + b^5.
-      - Its left child `*` computes 7·a.
-      - Its right child `^` computes b^5.
-
-    Traversals of this tree
-    ```
-    Inorder   (infix)  : a ^ 2 − 5 * b * 7 * a + b ^ 5     (brackets needed to be exact)
-    Preorder  (prefix) : * − ^ a 2 * 5 b + * 7 a ^ b 5
-    Postorder (postfix): a 2 ^ 5 b * − 7 a * b 5 ^ + *
-    ```
-
-    Verification of the postfix form
-    ```
-    a 2 ^        -> a^2
-    5 b *        -> 5b
-    -            -> a^2 - 5b
-    7 a *        -> 7a
-    b 5 ^        -> b^5
-    +            -> 7a + b^5
-    *            -> (a^2 - 5b)(7a + b^5)   ✓ matches X
-    ```
-
-    Why expression trees matter
-    - `Postorder` gives postfix notation, which a stack machine evaluates directly — this is how compilers and calculators work.
-    - `Preorder` gives prefix (Polish) notation.
-    - `Inorder` gives infix, but brackets must be reinserted, because the tree encodes precedence that infix has to state explicitly.
-    - Evaluating the tree by postorder recursion computes the value: both children first, then apply the operator.
-
-20. **Write a Pseudocode of postorder by recursion and generate postorder, preorder inorder from the tree.** *[BIWTA; Assistant Programmer 25.11.2022 compact it 762 (ET: N/A)]*
-
-Answer:
-
-    Pseudocode of postorder by recursion
-    ```
-    ALGORITHM postorder(node)
-    INPUT : node — the root of a (sub)tree
-    OUTPUT: the nodes in Left, Right, Root order
-
-    BEGIN
-        IF node = NULL THEN
-            RETURN                          // base case: empty subtree
-        END IF
-
-        postorder(node.left)                // 1. traverse the left subtree
-        postorder(node.right)               // 2. traverse the right subtree
-        PRINT node.data                     // 3. visit the root, last
-    END
-    ```
-
-    In C, for reference
-    ```c
-    void postorder(struct Node *root) {
-        if (root == NULL) return;
-        postorder(root->left);
-        postorder(root->right);
-        printf("%d ", root->data);
-    }
-    ```
-
-    The tree used to generate all three traversals
-    ```
-                     A
-                  /     \
-                B         C
-              /   \      /  \
-            D       E   F     G
-           / \
-          H   I
-    ```
-
-    Preorder — `Root, Left, Right`
-    ```
-    preorder(node):
-        if node = NULL: return
-        PRINT node.data
-        preorder(node.left)
-        preorder(node.right)
-
-    Result: A, B, D, H, I, E, C, F, G
-    ```
-
-    Inorder — `Left, Root, Right`
-    ```
-    inorder(node):
-        if node = NULL: return
-        inorder(node.left)
-        PRINT node.data
-        inorder(node.right)
-
-    Result: H, D, I, B, E, A, F, C, G
-    ```
-
-    Postorder — `Left, Right, Root`
-    ```
-    Result: H, I, D, E, B, F, G, C, A
-    ```
-
-    Summary table
-
-    | Traversal | Order | Result for the tree above |
-    |---|---|---|
-    | Preorder | Root, Left, Right | A, B, D, H, I, E, C, F, G |
-    | Inorder | Left, Root, Right | H, D, I, B, E, A, F, C, G |
-    | Postorder | Left, Right, Root | H, I, D, E, B, F, G, C, A |
-
-    Checks
-    - Root A is `first` in preorder and `last` in postorder ✓
-    - Each list contains all 9 nodes exactly once ✓
-    - Leaves H, I, E, F, G appear in the same left-to-right relative order in every list ✓
-
-    Complexity
-    - All three are `O(n)` in time, since every node is visited exactly once, and `O(h)` in space for the recursion stack — O(log n) for a balanced tree, O(n) for a skewed one.
-
-21. **(b) Draw a binary tree of 5 elements. Now list out the elements in (i) Pre-order (ii) Post order and (iii) Inorder traversal of the tree.** *[BPSC Workshop Maintenance Engineer (CSE) 2021 compact it 792 (ET: N/A)]*
-
-Answer: A binary tree of 5 elements is drawn, then listed in all three traversals.
-
-    The tree
-    ```
-                     A
-                  /     \
-                B         C
-              /   \
-            D       E
-    ```
-    - 5 nodes: A is the root; B and C are its children; D and E are the children of B; C, D and E are leaves.
-
-    (i) Preorder — `Root, Left, Right`
-    - Visit the node first, then the entire left subtree, then the entire right subtree.
-    ```
-    Trace: A -> B -> D -> E -> C
-
-    Preorder: A, B, D, E, C
-    ```
-
-    (ii) Postorder — `Left, Right, Root`
-    - Both subtrees first, the node last.
-    ```
-    Trace: D -> E -> B -> C -> A
-
-    Postorder: D, E, B, C, A
-    ```
-
-    (iii) Inorder — `Left, Root, Right`
-    - Go as far left as possible, visit the node, then go right.
-    ```
-    Trace: D -> B -> E -> A -> C
-
-    Inorder: D, B, E, A, C
-    ```
-
-    Summary
-
-    | Traversal | Order of visiting | Result |
-    |---|---|---|
-    | Preorder | Root, Left, Right | A, B, D, E, C |
-    | Inorder | Left, Root, Right | D, B, E, A, C |
-    | Postorder | Left, Right, Root | D, E, B, C, A |
-    | Level order | Breadth first, using a queue | A, B, C, D, E |
-
-    Checks
-    - Root A appears `first` in preorder and `last` in postorder ✓
-    - All three lists contain the 5 nodes exactly once ✓
-    - The leaves D, E, C keep the same relative left-to-right order in every list ✓
-
-    Reconstruction note
-    - From the preorder `A, B, D, E, C` together with the inorder `D, B, E, A, C`, this exact tree can be rebuilt uniquely — which is the standard exam follow-up to this question.
-
 22. **Mathematically derive the maximum and minimum height of a binary tree consisting of n nodes. Note that the height of a tree with a single node is considered as 1.** *[RAKUB Programmer (PO) 12.10.2021 compact it 849-850 (ET: N/A)]*
 
 Answer: The convention stated is that a tree with a single node has height `1`, so the height is being counted in `nodes`, not edges.
@@ -1388,7 +1388,62 @@ Answer: The convention stated is that a tree with a single node has height `1`, 
 
    *The two extremes are a **complete** tree, where every level is packed and the height is ⌊log₂n⌋, and a **skewed** tree, which is really a linked list and has height n−1. (Diagram: GeeksforGeeks, "Tree Data Structure".)*
 
-23. **(iii) Maximum and Minimum no of Nodes for a binary tree of height 7 where the root is considered as height 0.** *[NESCO Assistant Manager (ICT) 2021 compact it 908 (ET: BUET)]*
+23. **(b) Draw a binary tree of 5 elements. Now list out the elements in (i) Pre-order (ii) Post order and (iii) Inorder traversal of the tree.** *[BPSC Workshop Maintenance Engineer (CSE) 2021 compact it 792 (ET: N/A)]*
+
+Answer: A binary tree of 5 elements is drawn, then listed in all three traversals.
+
+    The tree
+    ```
+                     A
+                  /     \
+                B         C
+              /   \
+            D       E
+    ```
+    - 5 nodes: A is the root; B and C are its children; D and E are the children of B; C, D and E are leaves.
+
+    (i) Preorder — `Root, Left, Right`
+    - Visit the node first, then the entire left subtree, then the entire right subtree.
+    ```
+    Trace: A -> B -> D -> E -> C
+
+    Preorder: A, B, D, E, C
+    ```
+
+    (ii) Postorder — `Left, Right, Root`
+    - Both subtrees first, the node last.
+    ```
+    Trace: D -> E -> B -> C -> A
+
+    Postorder: D, E, B, C, A
+    ```
+
+    (iii) Inorder — `Left, Root, Right`
+    - Go as far left as possible, visit the node, then go right.
+    ```
+    Trace: D -> B -> E -> A -> C
+
+    Inorder: D, B, E, A, C
+    ```
+
+    Summary
+
+    | Traversal | Order of visiting | Result |
+    |---|---|---|
+    | Preorder | Root, Left, Right | A, B, D, E, C |
+    | Inorder | Left, Root, Right | D, B, E, A, C |
+    | Postorder | Left, Right, Root | D, E, B, C, A |
+    | Level order | Breadth first, using a queue | A, B, C, D, E |
+
+    Checks
+    - Root A appears `first` in preorder and `last` in postorder ✓
+    - All three lists contain the 5 nodes exactly once ✓
+    - The leaves D, E, C keep the same relative left-to-right order in every list ✓
+
+    Reconstruction note
+    - From the preorder `A, B, D, E, C` together with the inorder `D, B, E, A, C`, this exact tree can be rebuilt uniquely — which is the standard exam follow-up to this question.
+
+24. **(iii) Maximum and Minimum no of Nodes for a binary tree of height 7 where the root is considered as height 0.** *[NESCO Assistant Manager (ICT) 2021 compact it 908 (ET: BUET)]*
 
 Answer: The convention stated is that the `root is at height 0`, so height is counted in `edges` and a tree of height 7 has `8 levels` (levels 0 through 7).
 
@@ -1446,7 +1501,7 @@ Answer: The convention stated is that the `root is at height 0`, so height is co
     Caution about the convention
     - If the root were counted as height 1 instead, a "height 7" tree would have only 7 levels, giving a maximum of 2^7 − 1 = 127 and a minimum of 7. Always state which convention is in use; the question here fixes the root at height 0, so 255 and 8 are the answers.
 
-24. **Construct a full binary tree from the given inorder and preorder traversal as follows:** *[BAUST Assistant Programmer 2021 compact it 917 (ET: N/A)]*
+25. **Construct a full binary tree from the given inorder and preorder traversal as follows:** *[BAUST Assistant Programmer 2021 compact it 917 (ET: N/A)]*
    Inorder: B A D C F E J H K G I
    Preorder: A B C D E F G H J K I
 
@@ -1500,7 +1555,7 @@ Answer: The convention stated is that the `root is at height 0`, so height is co
 
     Note: the question calls this a "full binary tree", but A has a single child — the two traversals still fix the tree uniquely, and this is it. <!-- verify -->
 
-25. **Preorder and In-order sequence is given, Draw the binary tree and write a procedure sum Nodes (Node* root) to find out summation of all nodes of that tree.** *[Rupali Bank Limited Assistant Network Engineer (ANE) 2021 compact it 925-926 (ET: CTI)]*
+26. **Preorder and In-order sequence is given, Draw the binary tree and write a procedure sum Nodes (Node* root) to find out summation of all nodes of that tree.** *[Rupali Bank Limited Assistant Network Engineer (ANE) 2021 compact it 925-926 (ET: CTI)]*
    In order: 20, 30, 35, 40, 45, 50, 55, 65, 70
    Preorder: 50, 40, 30, 20, 35, 45, 65, 55, 70
 
@@ -1576,7 +1631,7 @@ Answer: The convention stated is that the `root is at height 0`, so height is co
     - `Time O(n)` — every node is visited exactly once.
     - `Space O(h)` — the recursion stack, which is O(log n) here since the tree is balanced.
 
-26. **Making binary a tree from the given expression: 3 + ((5+9)*2)** *[BMA Signal Assistant Engineer (Computer) 2021 compact it 932 (ET: BUET)]*
+27. **Making binary a tree from the given expression: 3 + ((5+9)*2)** *[BMA Signal Assistant Engineer (Computer) 2021 compact it 932 (ET: BUET)]*
 
 Answer:
 
@@ -1638,7 +1693,7 @@ Answer:
     Why the tree encodes the brackets
     - The infix form needs brackets because operator precedence alone would give 3 + 5 + (9*2) = 26, not 31. The tree removes that ambiguity entirely: the shape itself records the order of evaluation, which is why prefix and postfix forms need no brackets at all.
 
-27. **Evaluate the prefix and postfix notation with binary tree evaluation and find out its final value.** *[DESCO Assistant Engineer (CSE) 2019 compact it 1119 (ET: BUET)]*
+28. **Evaluate the prefix and postfix notation with binary tree evaluation and find out its final value.** *[DESCO Assistant Engineer (CSE) 2019 compact it 1119 (ET: BUET)]*
 
 Answer: An expression tree is evaluated by `postorder` recursion: compute both operands, then apply the operator. Prefix and postfix notations are simply the preorder and postorder traversals of that same tree.
 
@@ -1727,50 +1782,11 @@ Answer: An expression tree is evaluated by `postorder` recursion: compute both o
     Why prefix and postfix are used
     - Neither needs brackets or precedence rules — the notation itself fixes the order, which is why compilers convert infix to postfix. Postfix is the postorder traversal (evaluated left to right); prefix is the preorder traversal (evaluated right to left).
 
-28. **Given the following traversal sequences of a binary tree - Postorder: 4, 3, 5, 1, 7, 6, 2 and Reference (Inorder) Order: 4, 3, 1, 5, 2, 7, 6 - construct the binary tree using the given Postorder and Reference Order sequences.** *[BPDB Assistant Engineer (CSE) 09.10.2026 (ET: N/A)]*
-
-    Answer: Rule used: in postorder the LAST element is the root; in inorder everything to the left of the root belongs to the left subtree and everything to the right belongs to the right subtree. The same rule is then applied to each subtree.
-
-    Step 1 - find the root
-    ```
-       Postorder : 4 3 5 1 7 6 | 2      -> the last element 2 is the ROOT
-       Inorder   : 4 3 1 5 | 2 | 7 6
-                   left subtree  right subtree
-    ```
-
-    Step 2 - left subtree (inorder 4 3 1 5, postorder 4 3 5 1)
-    ```
-       Postorder 4 3 5 | 1    -> root of the left subtree is 1
-       Inorder   4 3 | 1 | 5  -> left of 1 = {4, 3}, right of 1 = {5}
-       {4, 3} : postorder 4 | 3 -> root 3 ; inorder 4 | 3 -> 4 is the left child of 3
-    ```
-
-    Step 3 - right subtree (inorder 7 6, postorder 7 6)
-    ```
-       Postorder 7 | 6 -> root is 6
-       Inorder   7 | 6 -> 7 is the left child of 6
-    ```
-
-    Final binary tree
-    ```
-                 2
-               /   \
-              1     6
-             / \    /
-            3   5  7
-           /
-          4
-    ```
-
-    Verification
-    ```
-       Inorder   : 4, 3, 1, 5, 2, 7, 6    (matches the given sequence)
-       Postorder : 4, 3, 5, 1, 7, 6, 2    (matches the given sequence)
-    ```
-
 ## Stack (20)
 
 ### Stack Operations & Expression Conversion (15)
+
+#### Previous Year Questions (15)
 
 1. **Explain the push and pop operations of the stack.** *[Cadet College (Combined) Lecturer ICT 11.05.2025 compact it 1448 (ET: N/A)]*
 
@@ -1963,7 +1979,66 @@ Answer: A stack (LIFO) can be simulated with two queues (FIFO). There are two st
    | Best when | Pops are frequent | Pushes are frequent |
    | Space | O(n) | O(n) |
 
-3. **Correct of correct parentheses if it is written proper show matched if it does not show unmatched.** *[Titas Gas Assistant Engineer (CSE) 24.05.2024 compact it 418 (ET: BUET)]*
+3. **Convert the infix expression P = 12 / (7 - 3) + 2 to postfix expression and evaluate it.** *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 compact it 420 (ET: BIBM)]*
+
+Answer:
+
+   Given
+   ```
+   P = 12 / (7 − 3) + 2
+   ```
+
+   Part 1 — convert infix to postfix using a stack
+
+   Rules
+   - Operands go straight to output; `(` is pushed; on `)`, pop/output until the matching `(`, discarding both. For an operator, pop/output stack operators of `higher or equal` precedence, then push it; at the end, pop and output everything remaining. Precedence: `^` > `* /` > `+ −`.
+
+   Trace
+
+   | Token | Action | Stack | Output |
+   |---|---|---|---|
+   | 12 | operand → output | | 12 |
+   | / | push | / | 12 |
+   | ( | push | / ( | 12 |
+   | 7 | operand → output | / ( | 12 7 |
+   | − | push (top is `(`) | / ( − | 12 7 |
+   | 3 | operand → output | / ( − | 12 7 3 |
+   | ) | pop until `(` | / | 12 7 3 − |
+   | + | `/` has higher precedence → pop it, then push `+` | + | 12 7 3 − / |
+   | 2 | operand → output | + | 12 7 3 − / 2 |
+   | end | pop everything | | 12 7 3 − / 2 + |
+
+   ```
+   Postfix P = 12 7 3 − / 2 +
+   ```
+
+   Part 2 — evaluate the postfix expression
+
+   Rule: push operands; on an operator, pop two, apply, push the result. The `second` value popped is the left operand.
+
+   | Token | Action | Stack |
+   |---|---|---|
+   | 12 | push | [12] |
+   | 7 | push | [12, 7] |
+   | 3 | push | [12, 7, 3] |
+   | − | pop 3 and 7 → 7 − 3 = 4 | [12, 4] |
+   | / | pop 4 and 12 → 12 / 4 = 3 | [3] |
+   | 2 | push | [3, 2] |
+   | + | pop 2 and 3 → 3 + 2 = 5 | [5] |
+
+   ```
+   Value of P = 5
+   ```
+
+   Check against the original infix
+   ```
+   12 / (7 − 3) + 2
+   = 12 / 4 + 2
+   = 3 + 2
+   = 5    ✓
+   ```
+
+4. **Correct of correct parentheses if it is written proper show matched if it does not show unmatched.** *[Titas Gas Assistant Engineer (CSE) 24.05.2024 compact it 418 (ET: BUET)]*
 
 Answer: Checking whether parentheses are balanced is the classic application of a stack, because the most recently opened bracket must be the first one closed — exactly LIFO behaviour.
 
@@ -2061,65 +2136,6 @@ Answer: Checking whether parentheses are balanced is the classic application of 
 
    Complexity
    - `Time O(n)`, `Space O(n)` worst case (all opening brackets).
-
-4. **Convert the infix expression P = 12 / (7 - 3) + 2 to postfix expression and evaluate it.** *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 compact it 420 (ET: BIBM)]*
-
-Answer:
-
-   Given
-   ```
-   P = 12 / (7 − 3) + 2
-   ```
-
-   Part 1 — convert infix to postfix using a stack
-
-   Rules
-   - Operands go straight to output; `(` is pushed; on `)`, pop/output until the matching `(`, discarding both. For an operator, pop/output stack operators of `higher or equal` precedence, then push it; at the end, pop and output everything remaining. Precedence: `^` > `* /` > `+ −`.
-
-   Trace
-
-   | Token | Action | Stack | Output |
-   |---|---|---|---|
-   | 12 | operand → output | | 12 |
-   | / | push | / | 12 |
-   | ( | push | / ( | 12 |
-   | 7 | operand → output | / ( | 12 7 |
-   | − | push (top is `(`) | / ( − | 12 7 |
-   | 3 | operand → output | / ( − | 12 7 3 |
-   | ) | pop until `(` | / | 12 7 3 − |
-   | + | `/` has higher precedence → pop it, then push `+` | + | 12 7 3 − / |
-   | 2 | operand → output | + | 12 7 3 − / 2 |
-   | end | pop everything | | 12 7 3 − / 2 + |
-
-   ```
-   Postfix P = 12 7 3 − / 2 +
-   ```
-
-   Part 2 — evaluate the postfix expression
-
-   Rule: push operands; on an operator, pop two, apply, push the result. The `second` value popped is the left operand.
-
-   | Token | Action | Stack |
-   |---|---|---|
-   | 12 | push | [12] |
-   | 7 | push | [12, 7] |
-   | 3 | push | [12, 7, 3] |
-   | − | pop 3 and 7 → 7 − 3 = 4 | [12, 4] |
-   | / | pop 4 and 12 → 12 / 4 = 3 | [3] |
-   | 2 | push | [3, 2] |
-   | + | pop 2 and 3 → 3 + 2 = 5 | [5] |
-
-   ```
-   Value of P = 5
-   ```
-
-   Check against the original infix
-   ```
-   12 / (7 − 3) + 2
-   = 12 / 4 + 2
-   = 3 + 2
-   = 5    ✓
-   ```
 
 5. **Prefix Conversion A+ B * C+D expression?** *[BCC Assistant Programmer 11.11.2023 compact it 545 (ET: N/A)]*
 
@@ -2279,216 +2295,7 @@ Answer: These are the three ways of writing an arithmetic expression, differing 
     Why the machine forms are used
     - Both need no brackets or precedence table, so evaluation is a single stack pass; postfix is preferred since it scans left to right, the direction input arrives. Conversion from infix uses a stack — the Shunting-Yard algorithm.
 
-8. **(খ) Stack এর operation গুলি সংক্ষেপে বর্ণনা করুন।** *[BPSC Sub-Assistant Engineer (Ministry of Food) 2021 compact it 772 (ET: N/A)]*
-
-Answer: (Answered in English, as required for IT topics.) A stack is a LIFO structure in which all operations take place at one end, the `top`.
-
-    1. PUSH — insert an element
-    - Places a new element on the top of the stack.
-    ```
-    PUSH(item)
-        IF top = MAX − 1 THEN print "Stack Overflow"; return
-        top = top + 1
-        stack[top] = item
-    ```
-    - Error: `Stack Overflow` when the stack is already full. Complexity `O(1)`.
-
-    2. POP — remove an element
-    - Removes and returns the top element.
-    ```
-    POP()
-        IF top = −1 THEN print "Stack Underflow"; return
-        item = stack[top]
-        top = top − 1
-        RETURN item
-    ```
-    - Error: `Stack Underflow` when the stack is empty. Complexity `O(1)`.
-
-    3. PEEK (or TOP) — read without removing
-    - Returns the top element but leaves the stack unchanged.
-    ```
-    PEEK()
-        IF top = −1 THEN print "Stack is empty"; return
-        RETURN stack[top]
-    ```
-    - Complexity `O(1)`.
-
-    4. isEmpty — test for an empty stack
-    ```
-    isEmpty()
-        RETURN (top = −1)
-    ```
-
-    5. isFull — test for a full stack
-    ```
-    isFull()
-        RETURN (top = MAX − 1)
-    ```
-
-    6. SIZE — number of elements currently held
-    ```
-    SIZE()
-        RETURN top + 1
-    ```
-
-    7. DISPLAY — show all elements from top to bottom
-    ```
-    DISPLAY()
-        FOR i = top DOWNTO 0:
-            print stack[i]
-    ```
-
-    Worked example
-    ```
-    Initially top = −1
-
-    PUSH(10)  -> [10]              top = 0
-    PUSH(20)  -> [10, 20]          top = 1
-    PUSH(30)  -> [10, 20, 30]      top = 2
-    PEEK()    -> returns 30, stack unchanged
-    POP()     -> returns 30, stack [10, 20]   top = 1
-    SIZE()    -> 2
-    isEmpty() -> false
-    ```
-
-    - All stack operations are `O(1)` in both array and linked-list implementations, which is why the stack is used wherever constant-time insertion and removal at one end are required: the function call stack, expression evaluation, undo/redo and backtracking.
-
-   স্ট্যাকের দুটি মূল অপারেশন
-   ![An element being pushed onto the top of a stack, with the top pointer moving up](images/stack-push.webp)
-
-   ***PUSH** — উপরে নতুন উপাদান বসে, top এক ধাপ উপরে ওঠে। (Diagram: GeeksforGeeks, "Stack Data Structure".)*
-
-   ![The topmost element of a stack being removed, with the top pointer moving down](images/stack-pop.webp)
-
-   ***POP** — উপরের উপাদানটি বেরিয়ে যায়, top এক ধাপ নিচে নামে। সংযোজন ও বিয়োজন দুটোই একই প্রান্ত অর্থাৎ **top** দিয়ে হয় বলে স্ট্যাককে **LIFO** বলা হয়। (Diagram: GeeksforGeeks, "Stack Data Structure".)*
-
-9. **(ক) নিম্নলিখিত Expression টি evaluate করুন: 3\;2 * 2 \uparrow 5\;3 - 8\;4 / * -** *[BPSC Sub-Assistant Engineer (Ministry of Food) 2021 compact it 774 (ET: N/A)]*
-
-Answer: (Answered in English, as required for IT topics.) This is a postfix expression, evaluated with a stack.
-
-    Given
-    ```
-    3  2  *  2  ↑  5  3  −  8  4  /  *  −
-    ```
-    - `↑` denotes exponentiation.
-
-    Rule
-    - Scan left to right. Push every operand. On an operator, pop `two` values, apply the operator, and push the result. The `second` value popped is the left operand.
-
-    Step-by-step evaluation
-
-    | Step | Token | Action | Stack (top on the right) |
-    |---|---|---|---|
-    | 1 | 3 | push | [3] |
-    | 2 | 2 | push | [3, 2] |
-    | 3 | `*` | pop 2 and 3 → 3 × 2 = 6 | [6] |
-    | 4 | 2 | push | [6, 2] |
-    | 5 | `↑` | pop 2 and 6 → 6² = 36 | [36] |
-    | 6 | 5 | push | [36, 5] |
-    | 7 | 3 | push | [36, 5, 3] |
-    | 8 | `−` | pop 3 and 5 → 5 − 3 = 2 | [36, 2] |
-    | 9 | 8 | push | [36, 2, 8] |
-    | 10 | 4 | push | [36, 2, 8, 4] |
-    | 11 | `/` | pop 4 and 8 → 8 ÷ 4 = 2 | [36, 2, 2] |
-    | 12 | `*` | pop 2 and 2 → 2 × 2 = 4 | [36, 4] |
-    | 13 | `−` | pop 4 and 36 → 36 − 4 = 32 | [32] |
-
-    ```
-    Final value = 32
-    ```
-
-    Check against the equivalent infix expression
-    ```
-    (3 * 2) ↑ 2  −  ((5 − 3) * (8 / 4))
-    = 6 ↑ 2 − (2 * 2)
-    = 36 − 4
-    = 32     ✓
-    ```
-
-    Points to be careful about
-    - Operand order matters for `−`, `/`, `↑`: the value popped `second` is the left operand (`8 4 /` = 8÷4 = 2, not 4÷8). The stack must hold `exactly one` value at the end, or the expression was malformed. Complexity: `O(n)` time and space.
-
-10. **Write a C/C++ program to check Balanced parentheses in an Expression.** *[6 Banks & Financial Institutions Assistant Programmer 2021 compact it 830-831 (ET: N/A)]*
-
-Answer:
-
-    C program to check balanced parentheses
-    ```c
-    #include <stdio.h>
-    #include <string.h>
-    #define MAX 100
-
-    char stack[MAX];
-    int top = -1;
-
-    void push(char c) { stack[++top] = c; }
-    char pop(void)    { return stack[top--]; }
-    int  isEmpty(void){ return top == -1; }
-
-    int matches(char open, char close) {
-        return (open == '(' && close == ')') ||
-               (open == '{' && close == '}') ||
-               (open == '[' && close == ']');
-    }
-
-    int isBalanced(char *exp) {
-        top = -1;                                  // reset for each call
-        for (int i = 0; exp[i] != '\0'; i++) {
-            char c = exp[i];
-
-            if (c == '(' || c == '{' || c == '[') {
-                push(c);                           // opening bracket
-            }
-            else if (c == ')' || c == '}' || c == ']') {
-                if (isEmpty()) return 0;           // closing with nothing open
-                if (!matches(pop(), c)) return 0;  // wrong type
-            }
-            // any other character is ignored
-        }
-        return isEmpty();                          // nothing left unclosed
-    }
-
-    int main(void) {
-        char exp[MAX];
-        printf("Enter an expression: ");
-        scanf("%s", exp);
-        printf("%s\n", isBalanced(exp) ? "Balanced" : "Not Balanced");
-        return 0;
-    }
-    ```
-
-    Sample runs
-    ```
-    Enter an expression: {[()]}
-    Balanced
-
-    Enter an expression: ((a+b)*c)
-    Balanced
-
-    Enter an expression: [())
-    Not Balanced
-
-    Enter an expression: {[}]
-    Not Balanced
-
-    Enter an expression: (()
-    Not Balanced
-    ```
-
-    (In C++, `std::stack<char>` with `push`/`top`/`pop` replaces the manual array — the same logic otherwise.)
-
-    Why a stack is the right structure
-    - The bracket opened most recently must be the first one closed — exactly `LIFO` behaviour. No other data structure captures that nesting requirement so directly.
-
-    The three ways an expression can fail
-    - A closing bracket arrives when the stack is `empty` — e.g. `)(`
-    - The popped bracket is of the `wrong type` — e.g. `{]`
-    - The stack is `not empty` when the input ends — e.g. `((`
-
-    Complexity
-    - `Time O(n)`, one pass over the string. `Space O(n)` in the worst case, when every character is an opening bracket.
-
-11. **Write a programme in C/C++/Java to check whether an expression balanced parenthesis or not. Sample input/output:** *[RAKUB Programmer (PO) 12.10.2021 compact it 845-846 (ET: N/A)]*
+8. **Write a programme in C/C++/Java to check whether an expression balanced parenthesis or not. Sample input/output:** *[RAKUB Programmer (PO) 12.10.2021 compact it 845-846 (ET: N/A)]*
 ```text
 Input: [0]{[00]0}
 Output: Balanced
@@ -2577,6 +2384,215 @@ Output: Not Balanced
     - A stack is the right structure because the bracket opened `most recently` must be closed first — exactly LIFO.
     - Three failure cases: a closing bracket with an empty stack, a mismatched type, and a non-empty stack at the end.
     - `Time O(n)`, `Space O(n)`.
+
+9. **(খ) Stack এর operation গুলি সংক্ষেপে বর্ণনা করুন।** *[BPSC Sub-Assistant Engineer (Ministry of Food) 2021 compact it 772 (ET: N/A)]*
+
+Answer: (Answered in English, as required for IT topics.) A stack is a LIFO structure in which all operations take place at one end, the `top`.
+
+    1. PUSH — insert an element
+    - Places a new element on the top of the stack.
+    ```
+    PUSH(item)
+        IF top = MAX − 1 THEN print "Stack Overflow"; return
+        top = top + 1
+        stack[top] = item
+    ```
+    - Error: `Stack Overflow` when the stack is already full. Complexity `O(1)`.
+
+    2. POP — remove an element
+    - Removes and returns the top element.
+    ```
+    POP()
+        IF top = −1 THEN print "Stack Underflow"; return
+        item = stack[top]
+        top = top − 1
+        RETURN item
+    ```
+    - Error: `Stack Underflow` when the stack is empty. Complexity `O(1)`.
+
+    3. PEEK (or TOP) — read without removing
+    - Returns the top element but leaves the stack unchanged.
+    ```
+    PEEK()
+        IF top = −1 THEN print "Stack is empty"; return
+        RETURN stack[top]
+    ```
+    - Complexity `O(1)`.
+
+    4. isEmpty — test for an empty stack
+    ```
+    isEmpty()
+        RETURN (top = −1)
+    ```
+
+    5. isFull — test for a full stack
+    ```
+    isFull()
+        RETURN (top = MAX − 1)
+    ```
+
+    6. SIZE — number of elements currently held
+    ```
+    SIZE()
+        RETURN top + 1
+    ```
+
+    7. DISPLAY — show all elements from top to bottom
+    ```
+    DISPLAY()
+        FOR i = top DOWNTO 0:
+            print stack[i]
+    ```
+
+    Worked example
+    ```
+    Initially top = −1
+
+    PUSH(10)  -> [10]              top = 0
+    PUSH(20)  -> [10, 20]          top = 1
+    PUSH(30)  -> [10, 20, 30]      top = 2
+    PEEK()    -> returns 30, stack unchanged
+    POP()     -> returns 30, stack [10, 20]   top = 1
+    SIZE()    -> 2
+    isEmpty() -> false
+    ```
+
+    - All stack operations are `O(1)` in both array and linked-list implementations, which is why the stack is used wherever constant-time insertion and removal at one end are required: the function call stack, expression evaluation, undo/redo and backtracking.
+
+   স্ট্যাকের দুটি মূল অপারেশন
+   ![An element being pushed onto the top of a stack, with the top pointer moving up](images/stack-push.webp)
+
+   ***PUSH** — উপরে নতুন উপাদান বসে, top এক ধাপ উপরে ওঠে। (Diagram: GeeksforGeeks, "Stack Data Structure".)*
+
+   ![The topmost element of a stack being removed, with the top pointer moving down](images/stack-pop.webp)
+
+   ***POP** — উপরের উপাদানটি বেরিয়ে যায়, top এক ধাপ নিচে নামে। সংযোজন ও বিয়োজন দুটোই একই প্রান্ত অর্থাৎ **top** দিয়ে হয় বলে স্ট্যাককে **LIFO** বলা হয়। (Diagram: GeeksforGeeks, "Stack Data Structure".)*
+
+10. **(ক) নিম্নলিখিত Expression টি evaluate করুন: 3\;2 * 2 \uparrow 5\;3 - 8\;4 / * -** *[BPSC Sub-Assistant Engineer (Ministry of Food) 2021 compact it 774 (ET: N/A)]*
+
+Answer: (Answered in English, as required for IT topics.) This is a postfix expression, evaluated with a stack.
+
+    Given
+    ```
+    3  2  *  2  ↑  5  3  −  8  4  /  *  −
+    ```
+    - `↑` denotes exponentiation.
+
+    Rule
+    - Scan left to right. Push every operand. On an operator, pop `two` values, apply the operator, and push the result. The `second` value popped is the left operand.
+
+    Step-by-step evaluation
+
+    | Step | Token | Action | Stack (top on the right) |
+    |---|---|---|---|
+    | 1 | 3 | push | [3] |
+    | 2 | 2 | push | [3, 2] |
+    | 3 | `*` | pop 2 and 3 → 3 × 2 = 6 | [6] |
+    | 4 | 2 | push | [6, 2] |
+    | 5 | `↑` | pop 2 and 6 → 6² = 36 | [36] |
+    | 6 | 5 | push | [36, 5] |
+    | 7 | 3 | push | [36, 5, 3] |
+    | 8 | `−` | pop 3 and 5 → 5 − 3 = 2 | [36, 2] |
+    | 9 | 8 | push | [36, 2, 8] |
+    | 10 | 4 | push | [36, 2, 8, 4] |
+    | 11 | `/` | pop 4 and 8 → 8 ÷ 4 = 2 | [36, 2, 2] |
+    | 12 | `*` | pop 2 and 2 → 2 × 2 = 4 | [36, 4] |
+    | 13 | `−` | pop 4 and 36 → 36 − 4 = 32 | [32] |
+
+    ```
+    Final value = 32
+    ```
+
+    Check against the equivalent infix expression
+    ```
+    (3 * 2) ↑ 2  −  ((5 − 3) * (8 / 4))
+    = 6 ↑ 2 − (2 * 2)
+    = 36 − 4
+    = 32     ✓
+    ```
+
+    Points to be careful about
+    - Operand order matters for `−`, `/`, `↑`: the value popped `second` is the left operand (`8 4 /` = 8÷4 = 2, not 4÷8). The stack must hold `exactly one` value at the end, or the expression was malformed. Complexity: `O(n)` time and space.
+
+11. **Write a C/C++ program to check Balanced parentheses in an Expression.** *[6 Banks & Financial Institutions Assistant Programmer 2021 compact it 830-831 (ET: N/A)]*
+
+Answer:
+
+    C program to check balanced parentheses
+    ```c
+    #include <stdio.h>
+    #include <string.h>
+    #define MAX 100
+
+    char stack[MAX];
+    int top = -1;
+
+    void push(char c) { stack[++top] = c; }
+    char pop(void)    { return stack[top--]; }
+    int  isEmpty(void){ return top == -1; }
+
+    int matches(char open, char close) {
+        return (open == '(' && close == ')') ||
+               (open == '{' && close == '}') ||
+               (open == '[' && close == ']');
+    }
+
+    int isBalanced(char *exp) {
+        top = -1;                                  // reset for each call
+        for (int i = 0; exp[i] != '\0'; i++) {
+            char c = exp[i];
+
+            if (c == '(' || c == '{' || c == '[') {
+                push(c);                           // opening bracket
+            }
+            else if (c == ')' || c == '}' || c == ']') {
+                if (isEmpty()) return 0;           // closing with nothing open
+                if (!matches(pop(), c)) return 0;  // wrong type
+            }
+            // any other character is ignored
+        }
+        return isEmpty();                          // nothing left unclosed
+    }
+
+    int main(void) {
+        char exp[MAX];
+        printf("Enter an expression: ");
+        scanf("%s", exp);
+        printf("%s\n", isBalanced(exp) ? "Balanced" : "Not Balanced");
+        return 0;
+    }
+    ```
+
+    Sample runs
+    ```
+    Enter an expression: {[()]}
+    Balanced
+
+    Enter an expression: ((a+b)*c)
+    Balanced
+
+    Enter an expression: [())
+    Not Balanced
+
+    Enter an expression: {[}]
+    Not Balanced
+
+    Enter an expression: (()
+    Not Balanced
+    ```
+
+    (In C++, `std::stack<char>` with `push`/`top`/`pop` replaces the manual array — the same logic otherwise.)
+
+    Why a stack is the right structure
+    - The bracket opened most recently must be the first one closed — exactly `LIFO` behaviour. No other data structure captures that nesting requirement so directly.
+
+    The three ways an expression can fail
+    - A closing bracket arrives when the stack is `empty` — e.g. `)(`
+    - The popped bracket is of the `wrong type` — e.g. `{]`
+    - The stack is `not empty` when the input ends — e.g. `((`
+
+    Complexity
+    - `Time O(n)`, one pass over the string. `Space O(n)` in the worst case, when every character is an opening bracket.
 
 12. **১০. কোনটি ক্ষেত্রে আইটেম সংযোজন ও বিয়োজন একই প্রান্তে হয়।** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 compact it 941 (ET: N/A)]*
 
@@ -2870,7 +2886,51 @@ Answer:
 
 ### Stack vs Queue / LIFO vs FIFO Comparison (5)
 
-1. **Difference between Stack and Queue. Write about 2 problems solved by stack and queue.** *[Combined Bank Assistant Programmer 09.02.2024 compact it 297 (ET: BIBM)]*
+#### Previous Year Questions (5)
+
+1. **(খ) Stack ও Queue এর মধ্যে পার্থক্য লিখুন।** *[18th NTRCA - College Lecturer (ICT) 13.07.2024 compact it 410 (ET: N/A)]*
+
+Answer: (Answered in English, as required for IT topics.)
+
+   | Point | Stack | Queue |
+   |---|---|---|
+   | Principle | `LIFO` — Last In, First Out | `FIFO` — First In, First Out |
+   | Insertion | At the top (`push`) | At the rear (`enqueue`) |
+   | Deletion | At the top (`pop`) | From the front (`dequeue`) |
+   | Ends used | One end only | Two different ends |
+   | Pointers | One — `top` | Two — `front` and `rear` |
+   | Order of output | Reverse of the input order | Same as the input order |
+   | Basic operations | push, pop, peek, isEmpty, isFull | enqueue, dequeue, front, isEmpty, isFull |
+   | Empty condition | top = −1 | front = −1, or front > rear |
+   | Full condition | top = MAX − 1 | rear = MAX − 1 |
+   | Error terms | Stack Overflow / Underflow | Queue Full / Queue Empty |
+   | Variants | — | Circular queue, priority queue, double-ended queue |
+   | Analogy | A stack of plates | A line at a ticket counter |
+   | Used for recursion | Yes — the call stack | No |
+   | Typical applications | Expression evaluation, balanced parentheses, undo/redo, backtracking, DFS | CPU and printer scheduling, BFS, buffering, message queues |
+
+   ```
+   STACK (LIFO)                       QUEUE (FIFO)
+
+     push -->  [ C ]  --> pop          enqueue --> [ A | B | C ] --> dequeue
+               [ B ]                               rear       front
+               [ A ]
+         insert and delete                  insert at one end,
+           at the SAME end                  delete at the OTHER end
+   ```
+
+   - Simple memory aid: in a stack, the last plate you put down is the first you pick up. In a queue, the first person to arrive at the counter is the first to be served.
+
+   দুটি গঠনের তুলনা
+   ![A stack where insertion and deletion both happen at the top](images/stack-push.webp)
+
+   ***Stack:* একটি মাত্র মুখ (top); শেষে ঢোকা উপাদানই আগে বের হয় — **LIFO**. (Diagram: GeeksforGeeks, "Stack Data Structure".)*
+
+   ![A queue with separate front and rear pointers, insertion at the rear and deletion at the front](images/queue-front-rear.webp)
+
+   ***Queue:* দুটি মুখ — পেছনে (rear) ঢোকে, সামনে (front) বের হয় — **FIFO**. (Diagram: GeeksforGeeks, "Queue Data Structure".)*
+
+2. **Difference between Stack and Queue. Write about 2 problems solved by stack and queue.** *[Combined Bank Assistant Programmer 09.02.2024 compact it 297 (ET: BIBM)]*
 
 Answer:
 
@@ -2930,48 +2990,6 @@ Answer:
    ![A queue with a front pointer at one end and a rear pointer at the other, elements entering at the rear and leaving from the front](images/queue-front-rear.webp)
 
    ***Queue — FIFO.** Two open ends: insert at the **rear**, delete from the **front**, exactly like a queue at a ticket counter. (Diagram: GeeksforGeeks, "Queue Data Structure".)*
-
-2. **(খ) Stack ও Queue এর মধ্যে পার্থক্য লিখুন।** *[18th NTRCA - College Lecturer (ICT) 13.07.2024 compact it 410 (ET: N/A)]*
-
-Answer: (Answered in English, as required for IT topics.)
-
-   | Point | Stack | Queue |
-   |---|---|---|
-   | Principle | `LIFO` — Last In, First Out | `FIFO` — First In, First Out |
-   | Insertion | At the top (`push`) | At the rear (`enqueue`) |
-   | Deletion | At the top (`pop`) | From the front (`dequeue`) |
-   | Ends used | One end only | Two different ends |
-   | Pointers | One — `top` | Two — `front` and `rear` |
-   | Order of output | Reverse of the input order | Same as the input order |
-   | Basic operations | push, pop, peek, isEmpty, isFull | enqueue, dequeue, front, isEmpty, isFull |
-   | Empty condition | top = −1 | front = −1, or front > rear |
-   | Full condition | top = MAX − 1 | rear = MAX − 1 |
-   | Error terms | Stack Overflow / Underflow | Queue Full / Queue Empty |
-   | Variants | — | Circular queue, priority queue, double-ended queue |
-   | Analogy | A stack of plates | A line at a ticket counter |
-   | Used for recursion | Yes — the call stack | No |
-   | Typical applications | Expression evaluation, balanced parentheses, undo/redo, backtracking, DFS | CPU and printer scheduling, BFS, buffering, message queues |
-
-   ```
-   STACK (LIFO)                       QUEUE (FIFO)
-
-     push -->  [ C ]  --> pop          enqueue --> [ A | B | C ] --> dequeue
-               [ B ]                               rear       front
-               [ A ]
-         insert and delete                  insert at one end,
-           at the SAME end                  delete at the OTHER end
-   ```
-
-   - Simple memory aid: in a stack, the last plate you put down is the first you pick up. In a queue, the first person to arrive at the counter is the first to be served.
-
-   দুটি গঠনের তুলনা
-   ![A stack where insertion and deletion both happen at the top](images/stack-push.webp)
-
-   ***Stack:* একটি মাত্র মুখ (top); শেষে ঢোকা উপাদানই আগে বের হয় — **LIFO**. (Diagram: GeeksforGeeks, "Stack Data Structure".)*
-
-   ![A queue with separate front and rear pointers, insertion at the rear and deletion at the front](images/queue-front-rear.webp)
-
-   ***Queue:* দুটি মুখ — পেছনে (rear) ঢোকে, সামনে (front) বের হয় — **FIFO**. (Diagram: GeeksforGeeks, "Queue Data Structure".)*
 
 3. **Write down the difference between Stack and Queue.** *[DESCO Sub-Assistant Engineer 20.05.2023 compact it 581 (ET: DESCO)], [Bangladesh Livestock Research Institute Assistant Maintenance Engineer 20.05.2023 compact it 499 (ET: N/A)]*
 
@@ -3100,6 +3118,8 @@ Answer:
 ## Linked List (15)
 
 ### Linked List Fundamentals & Operations (9)
+
+#### Previous Year Questions (9)
 
 1. **Explain with proper example of singly linked list.** *[DESCO Sub-Assistant Engineer 20.06.2025 compact it 1358 (ET: BUET)]*
 
@@ -3233,7 +3253,6 @@ Answer:
    +----+---+    +----+---+    +----+------+
    | 10 | *-|--->| 20 | *-|--->| 30 | NULL |
    +----+---+    +----+---+    +----+------+
-
 
    DOUBLY LINKED LIST
 
@@ -3846,6 +3865,8 @@ Answer: (Answered in English, as required for IT topics.)
 
 ### Array vs Linked List Comparison (6)
 
+#### Previous Year Questions (6)
+
 1. **(a) Compare array and linked list with necessary diagram.** *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 compact it 485 (ET: N/A)]*
 
 Answer:
@@ -3860,7 +3881,6 @@ Answer:
            +-----+-----+-----+-----+-----+
    address: 1000  1004  1008  1012  1016      <- fixed 4-byte steps
             address of element i = base + i × size   -> O(1) access
-
 
    LINKED LIST — scattered memory, joined by pointers
 
@@ -3931,7 +3951,6 @@ Answer: (Answered in English, as required for IT topics.)
            +-----+-----+-----+-----+-----+
    address: 1000  1004  1008  1012  1016
       address of element i = base + i × size   ->  O(1) access
-
 
    LINKED LIST — scattered nodes joined by pointers
 
@@ -4030,62 +4049,7 @@ Answer:
 
    - Practical rule: choose an array when the size is stable and access is by index; choose a linked list when the size varies and insertions or deletions at the front are frequent.
 
-4. **(a) Computer and contrast between array and linked list.** *[BPSC Workshop Maintenance Engineer (CSE) 2021 compact it 792 (ET: N/A)]*
-
-Answer:
-
-   Comparison
-   ```
-   ARRAY                                   LINKED LIST
-
-     0     1     2     3                    head
-   +----+-----+-----+-----+                  |
-   | 10 | 20  | 30  | 40  |                  v
-   +----+-----+-----+-----+           +----+---+   +----+---+   +----+------+
-    1000 1004  1008  1012             | 10 | *-|-->| 20 | *-|-->| 30 | NULL |
-                                      +----+---+   +----+---+   +----+------+
-    contiguous, index arithmetic       scattered, joined by pointers
-   ```
-
-   | Point | Array | Linked list |
-   |---|---|---|
-   | Memory layout | Contiguous | Non-contiguous |
-   | Size | Static, fixed at declaration | Dynamic, changes at run time |
-   | Declaration | `int a[100];` | Nodes allocated with malloc / new |
-   | Access to element i | `O(1)` — base + i × size | `O(n)` — traverse from the head |
-   | Insert at beginning | O(n) | `O(1)` |
-   | Insert at end | O(1) if space remains | O(1) with a tail pointer, else O(n) |
-   | Delete from beginning | O(n) | `O(1)` |
-   | Search, unsorted | O(n) | O(n) |
-   | Search, sorted | `O(log n)` binary search | O(n); binary search impossible |
-   | Extra memory | None | 1 pointer per node (singly), 2 (doubly) |
-   | Memory wastage | Unused declared slots | None |
-   | Cache locality | `Excellent` | Poor |
-   | Resizing | Reallocate and copy everything | Not required |
-   | Merging two structures | Copy all elements, O(n) | Relink a pointer, O(1) |
-   | Ease of coding | Simple | Pointer handling; leaks and dangling pointers possible |
-
-   Contrast in one operation each
-   ```
-   Insert 5 at the front of [10, 20, 30, 40]
-
-   ARRAY:        shift 40, 30, 20, 10 one place right, then write 5 -> 4 moves, O(n)
-   LINKED LIST:  new->next = head ; head = new                        -> 2 steps, O(1)
-
-
-   Read the 3rd element
-
-   ARRAY:        a[2] -> immediate                                     O(1)
-   LINKED LIST:  head -> n1 -> n2 -> n3, then read                     O(n)
-   ```
-
-   Similarities
-   - Both are `linear` structures supporting traversal, insertion, deletion and search, and both can implement stacks and queues.
-
-   Choosing between them
-   - Use an `array` for a known, stable size with frequent random access; use a `linked list` for an unpredictable size with frequent insertion/deletion at the front.
-
-5. **(a) What are the differences between linked list and array data structure?** *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 compact it 887 (ET: N/A)]*
+4. **(a) What are the differences between linked list and array data structure?** *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 compact it 887 (ET: N/A)]*
 
 Answer:
 
@@ -4134,6 +4098,60 @@ Answer:
 
    *Pointer-joined memory buys cheap insertion and a size that grows at run time. (Diagram: GeeksforGeeks, "Linked List Data Structure".)*
 
+5. **(a) Computer and contrast between array and linked list.** *[BPSC Workshop Maintenance Engineer (CSE) 2021 compact it 792 (ET: N/A)]*
+
+Answer:
+
+   Comparison
+   ```
+   ARRAY                                   LINKED LIST
+
+     0     1     2     3                    head
+   +----+-----+-----+-----+                  |
+   | 10 | 20  | 30  | 40  |                  v
+   +----+-----+-----+-----+           +----+---+   +----+---+   +----+------+
+    1000 1004  1008  1012             | 10 | *-|-->| 20 | *-|-->| 30 | NULL |
+                                      +----+---+   +----+---+   +----+------+
+    contiguous, index arithmetic       scattered, joined by pointers
+   ```
+
+   | Point | Array | Linked list |
+   |---|---|---|
+   | Memory layout | Contiguous | Non-contiguous |
+   | Size | Static, fixed at declaration | Dynamic, changes at run time |
+   | Declaration | `int a[100];` | Nodes allocated with malloc / new |
+   | Access to element i | `O(1)` — base + i × size | `O(n)` — traverse from the head |
+   | Insert at beginning | O(n) | `O(1)` |
+   | Insert at end | O(1) if space remains | O(1) with a tail pointer, else O(n) |
+   | Delete from beginning | O(n) | `O(1)` |
+   | Search, unsorted | O(n) | O(n) |
+   | Search, sorted | `O(log n)` binary search | O(n); binary search impossible |
+   | Extra memory | None | 1 pointer per node (singly), 2 (doubly) |
+   | Memory wastage | Unused declared slots | None |
+   | Cache locality | `Excellent` | Poor |
+   | Resizing | Reallocate and copy everything | Not required |
+   | Merging two structures | Copy all elements, O(n) | Relink a pointer, O(1) |
+   | Ease of coding | Simple | Pointer handling; leaks and dangling pointers possible |
+
+   Contrast in one operation each
+   ```
+   Insert 5 at the front of [10, 20, 30, 40]
+
+   ARRAY:        shift 40, 30, 20, 10 one place right, then write 5 -> 4 moves, O(n)
+   LINKED LIST:  new->next = head ; head = new                        -> 2 steps, O(1)
+
+   Read the 3rd element
+
+   ARRAY:        a[2] -> immediate                                     O(1)
+   LINKED LIST:  head -> n1 -> n2 -> n3, then read                     O(n)
+   ```
+
+   Similarities
+   - Both are `linear` structures supporting traversal, insertion, deletion and search, and both can implement stacks and queues.
+
+   Choosing between them
+   - Use an `array` for a known, stable size with frequent random access; use a `linked list` for an unpredictable size with frequent insertion/deletion at the front.
+
 6. **(ii) For which data structure operations, Linked List is better than Array? (Insert, Delete, Search).** *[NESCO Assistant Manager (ICT) 2021 compact it 908 (ET: BUET)]*
 
 Answer: A linked list is better than an array for `Insert` and `Delete`, but `not` for `Search`.
@@ -4167,7 +4185,39 @@ Answer: A linked list is better than an array for `Insert` and `Delete`, but `no
 
 ## Binary Search Tree (BST) (10)
 
-1. **Given a post order data strings of a binaray search tree. Find pre-order and in-order of this this tree and draw the binary search tree.** *[BKSP Assistant Programmer 13.07.2024 compact it 1457 (ET: N/A)]*
+### Previous Year Questions (10)
+
+1. **Given the following sequence of integers, construct a Binary Search Tree (BST) by inserting the elements in the order given: 50, 30, 70, 20, 40, 60, 80, 35. Draw the resulting BST and determine its inorder, preorder, and postorder traversal sequences.** *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
+
+   Answer: Inserting `50, 30, 70, 20, 40, 60, 80, 35` one by one using the BST rule (smaller values go left, larger values go right) produces the tree below, with Inorder `20, 30, 35, 40, 50, 60, 70, 80`, Preorder `50, 30, 20, 40, 35, 70, 60, 80`, and Postorder `20, 35, 40, 30, 60, 80, 70, 50`.
+
+   Step-by-Step Insertion
+   - Insert `50` as the root.
+   - `30 < 50` $\rightarrow$ left of `50`.
+   - `70 > 50` $\rightarrow$ right of `50`.
+   - `20 < 50`, `20 < 30` $\rightarrow$ left of `30`.
+   - `40 < 50`, `40 > 30` $\rightarrow$ right of `30`.
+   - `60 > 50`, `60 < 70` $\rightarrow$ left of `70`.
+   - `80 > 50`, `80 > 70` $\rightarrow$ right of `70`.
+   - `35 < 50`, `35 > 30`, `35 < 40` $\rightarrow$ left of `40`.
+
+   Resulting Binary Search Tree
+   ```
+           50
+          /  \
+        30    70
+       /  \  /  \
+     20  40 60  80
+         /
+        35
+   ```
+
+   Traversal Sequences
+   - **Inorder (Left $\rightarrow$ Root $\rightarrow$ Right):** `20, 30, 35, 40, 50, 60, 70, 80` *(always sorted in ascending order for a BST)*
+   - **Preorder (Root $\rightarrow$ Left $\rightarrow$ Right):** `50, 30, 20, 40, 35, 70, 60, 80`
+   - **Postorder (Left $\rightarrow$ Right $\rightarrow$ Root):** `20, 35, 40, 30, 60, 80, 70, 50`
+
+2. **Given a post order data strings of a binaray search tree. Find pre-order and in-order of this this tree and draw the binary search tree.** *[BKSP Assistant Programmer 13.07.2024 compact it 1457 (ET: N/A)]*
 
 Answer: A binary search tree can be rebuilt from its postorder alone, because a BST's `inorder is always the sorted order` — so sorting the postorder supplies the missing second traversal.
 
@@ -4217,7 +4267,7 @@ Answer: A binary search tree can be rebuilt from its postorder alone, because a 
    - The same trick works in reverse: given the `preorder` of a BST, sorting it gives the inorder, and the tree follows.
    - Note that this shortcut works `only for a BST`. For an ordinary binary tree, postorder alone is not enough — the inorder must be supplied separately.
 
-2. **Given item- 40, 45, 80, 90, 50, 70. Draw Heap and Binary search tree (BST).** *[Sylhet Gas Field Limited (SGFL) Assistant Engineer (IT) 2023 compact it 590 (ET: BUET)]*
+3. **Given item- 40, 45, 80, 90, 50, 70. Draw Heap and Binary search tree (BST).** *[Sylhet Gas Field Limited (SGFL) Assistant Engineer (IT) 2023 compact it 590 (ET: BUET)]*
 
 Answer:
 
@@ -4313,7 +4363,7 @@ Answer:
    - A `BST` is ordered left to right, so inorder gives sorted output and search is O(log n) when balanced.
    - A `heap` is ordered top to bottom only, so it says nothing about left versus right. It gives O(1) access to the maximum (or minimum) and O(log n) insertion and deletion, which is why it implements priority queues and heap sort.
 
-3. **(খ) Binary Search tree উহার অপারেশনগুলো বর্ণনা করুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 compact it 604 (ET: N/A)]*
+4. **(খ) Binary Search tree উহার অপারেশনগুলো বর্ণনা করুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 compact it 604 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.)
 
@@ -4390,72 +4440,6 @@ Answer: (Answered in English, as required for IT topics.)
 
    *One rule governs everything: **left < node < right**, at every node. That is why search, insert and delete all walk a single root-to-leaf path and cost O(h). (Diagram: GeeksforGeeks, "Binary Search Tree".)*
 
-4. **Construct a Binary Search tree, then post order, ....... (Approximate)** *[MGMCL Assistant Manager (ICT) 20.05.2022 compact it 649 (ET: BUET)]*
-
-Answer: The exact data was not printed, so a complete worked example is given using a standard set of values.
-
-   Data used: `50, 30, 70, 20, 40, 60, 80`
-
-   Part 1 — construct the BST
-   - Rule: smaller values go left, larger values go right, at every node. Each value is inserted as a new leaf.
-   ```
-   Insert 50 -> root
-   Insert 30 -> 30 < 50, left
-   Insert 70 -> 70 > 50, right
-   Insert 20 -> < 50 left, < 30 left
-   Insert 40 -> < 50 left, > 30 right
-   Insert 60 -> > 50 right, < 70 left
-   Insert 80 -> > 50 right, > 70 right
-   ```
-   ```
-                       50
-                    /      \
-                  30        70
-                 /  \      /   \
-               20    40  60     80
-   ```
-
-   Part 2 — the traversals
-
-   `Postorder` (Left, Right, Root)
-   ```
-   Left subtree of 50 : 20, 40, 30
-   Right subtree of 50: 60, 80, 70
-   Root               : 50
-
-   Postorder = 20, 40, 30, 60, 80, 70, 50
-   ```
-
-   `Inorder` (Left, Root, Right)
-   ```
-   Inorder = 20, 30, 40, 50, 60, 70, 80
-   ```
-   - It is sorted, which confirms the tree is a valid BST.
-
-   `Preorder` (Root, Left, Right)
-   ```
-   Preorder = 50, 30, 20, 40, 70, 60, 80
-   ```
-
-   `Level order` (breadth first, using a queue)
-   ```
-   Level order = 50, 30, 70, 20, 40, 60, 80
-   ```
-
-   Part 3 — properties of this tree
-
-   | Property | Value |
-   |---|---|
-   | Number of nodes | 7 |
-   | Height (edges) | 2 |
-   | Leaves | 20, 40, 60, 80 |
-   | Internal nodes | 50, 30, 70 |
-   | Minimum value | 20 (leftmost node) |
-   | Maximum value | 80 (rightmost node) |
-   | Is it balanced? | Yes — it is a perfect binary tree |
-
-   - The height is 2, the minimum possible for 7 nodes, so search costs only 3 comparisons in the worst case. Had the same values been inserted in sorted order (20, 30, 40, 50, 60, 70, 80) the tree would have degenerated into a chain of height 6, and search would have cost 7 comparisons — the O(n) worst case.
-
 5. **(a) Draw the binary search tree for the following elements and write the output of In-order, Preorder and Postorder traversal. 1, 2, 3, 4, 5** *[BPSC (Ministry of Home Affairs) Senior Computer Operator (ICT) 13.09.2022 compact it 692 (ET: N/A)]*
 
 Answer:
@@ -4527,7 +4511,73 @@ Answer:
    with height 2 and O(log n) search.
    - This is precisely why `self-balancing` trees exist. An AVL tree would have rotated during insertion and produced the balanced shape automatically. Inserting sorted data into a plain BST is the classic worst case.
 
-6. **Construct a BST from Pre-order and In-order: Pre: 1587493 In: 8571943** *[APSCL Assistant Engineer (ICT/MIS) 12.11.2021 compact it 867 (ET: BUET)]*
+6. **Construct a Binary Search tree, then post order, ....... (Approximate)** *[MGMCL Assistant Manager (ICT) 20.05.2022 compact it 649 (ET: BUET)]*
+
+Answer: The exact data was not printed, so a complete worked example is given using a standard set of values.
+
+   Data used: `50, 30, 70, 20, 40, 60, 80`
+
+   Part 1 — construct the BST
+   - Rule: smaller values go left, larger values go right, at every node. Each value is inserted as a new leaf.
+   ```
+   Insert 50 -> root
+   Insert 30 -> 30 < 50, left
+   Insert 70 -> 70 > 50, right
+   Insert 20 -> < 50 left, < 30 left
+   Insert 40 -> < 50 left, > 30 right
+   Insert 60 -> > 50 right, < 70 left
+   Insert 80 -> > 50 right, > 70 right
+   ```
+   ```
+                       50
+                    /      \
+                  30        70
+                 /  \      /   \
+               20    40  60     80
+   ```
+
+   Part 2 — the traversals
+
+   `Postorder` (Left, Right, Root)
+   ```
+   Left subtree of 50 : 20, 40, 30
+   Right subtree of 50: 60, 80, 70
+   Root               : 50
+
+   Postorder = 20, 40, 30, 60, 80, 70, 50
+   ```
+
+   `Inorder` (Left, Root, Right)
+   ```
+   Inorder = 20, 30, 40, 50, 60, 70, 80
+   ```
+   - It is sorted, which confirms the tree is a valid BST.
+
+   `Preorder` (Root, Left, Right)
+   ```
+   Preorder = 50, 30, 20, 40, 70, 60, 80
+   ```
+
+   `Level order` (breadth first, using a queue)
+   ```
+   Level order = 50, 30, 70, 20, 40, 60, 80
+   ```
+
+   Part 3 — properties of this tree
+
+   | Property | Value |
+   |---|---|
+   | Number of nodes | 7 |
+   | Height (edges) | 2 |
+   | Leaves | 20, 40, 60, 80 |
+   | Internal nodes | 50, 30, 70 |
+   | Minimum value | 20 (leftmost node) |
+   | Maximum value | 80 (rightmost node) |
+   | Is it balanced? | Yes — it is a perfect binary tree |
+
+   - The height is 2, the minimum possible for 7 nodes, so search costs only 3 comparisons in the worst case. Had the same values been inserted in sorted order (20, 30, 40, 50, 60, 70, 80) the tree would have degenerated into a chain of height 6, and search would have cost 7 comparisons — the O(n) worst case.
+
+7. **Construct a BST from Pre-order and In-order: Pre: 1587493 In: 8571943** *[APSCL Assistant Engineer (ICT/MIS) 12.11.2021 compact it 867 (ET: BUET)]*
 
 Answer:
 
@@ -4576,7 +4626,7 @@ Answer:
    - So the two traversals do determine a unique `binary tree`, and it is drawn above, but that tree is a general binary tree rather than a search tree.
    - For contrast, a genuine BST with these seven values would have the inorder 1, 3, 4, 5, 7, 8, 9. <!-- verify -->
 
-7. **Write an algorithm to find a node in a binary search tree.** *[Palli Sanchay Bank Assistant Programmer 2018 compact it 1168 (ET: N/A)]*
+8. **Write an algorithm to find a node in a binary search tree.** *[Palli Sanchay Bank Assistant Programmer 2018 compact it 1168 (ET: N/A)]*
 
 Answer: Searching a BST exploits its ordering: at every node, half the remaining tree can be discarded.
 
@@ -4661,7 +4711,7 @@ Answer: Searching a BST exploits its ordering: at every node, half the remaining
 
    *Compare, then go one way only. Every comparison throws away an entire subtree, which is exactly what makes the search logarithmic in a balanced tree. (Diagram: GeeksforGeeks, "Binary Search Tree".)*
 
-8. **Complexity of BST (Binary Search Tree) best and worst case.** *[Pubali Bank Ltd. Senior Officer (SD) 2018 compact it 1175 (ET: N/A)]*
+9. **Complexity of BST (Binary Search Tree) best and worst case.** *[Pubali Bank Ltd. Senior Officer (SD) 2018 compact it 1175 (ET: N/A)]*
 
 Answer: Every BST operation walks down a single path from the root, so its cost is proportional to the `height h` of the tree. Everything therefore depends on how balanced the tree is.
 
@@ -4725,7 +4775,7 @@ Answer: Every BST operation walks down a single path from the root, so its cost 
 
    - These rebalance with `rotations` after every insertion and deletion, so the worst case is eliminated. Red-Black trees are what `std::map` in C++ and `TreeMap` in Java are built on, precisely to avoid the skewed case.
 
-9. **What is Binary Search Tree? Explain the complexity of BST?** *[Bangladesh Development Bank Senior Officer (IT) 2017 compact it 1217 (ET: N/A)]*
+10. **What is Binary Search Tree? Explain the complexity of BST?** *[Bangladesh Development Bank Senior Officer (IT) 2017 compact it 1217 (ET: N/A)]*
 
 Answer:
 
@@ -4783,114 +4833,11 @@ Answer:
 
    *Balanced, the height is **log n** and every operation is O(log n). Fed sorted data, the tree degenerates into a chain of height **n** and every operation becomes O(n) — which is the whole motivation for AVL and red-black trees. (Diagram: GeeksforGeeks, "Binary Search Tree".)*
 
-10. **Given the following sequence of integers, construct a Binary Search Tree (BST) by inserting the elements in the order given: 50, 30, 70, 20, 40, 60, 80, 35. Draw the resulting BST and determine its inorder, preorder, and postorder traversal sequences.** *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
-
-   Answer: Inserting `50, 30, 70, 20, 40, 60, 80, 35` one by one using the BST rule (smaller values go left, larger values go right) produces the tree below, with Inorder `20, 30, 35, 40, 50, 60, 70, 80`, Preorder `50, 30, 20, 40, 35, 70, 60, 80`, and Postorder `20, 35, 40, 30, 60, 80, 70, 50`.
-
-   Step-by-Step Insertion
-   - Insert `50` as the root.
-   - `30 < 50` $\rightarrow$ left of `50`.
-   - `70 > 50` $\rightarrow$ right of `50`.
-   - `20 < 50`, `20 < 30` $\rightarrow$ left of `30`.
-   - `40 < 50`, `40 > 30` $\rightarrow$ right of `30`.
-   - `60 > 50`, `60 < 70` $\rightarrow$ left of `70`.
-   - `80 > 50`, `80 > 70` $\rightarrow$ right of `70`.
-   - `35 < 50`, `35 > 30`, `35 < 40` $\rightarrow$ left of `40`.
-
-   Resulting Binary Search Tree
-   ```
-           50
-          /  \
-        30    70
-       /  \  /  \
-     20  40 60  80
-         /
-        35
-   ```
-
-   Traversal Sequences
-   - **Inorder (Left $\rightarrow$ Root $\rightarrow$ Right):** `20, 30, 35, 40, 50, 60, 70, 80` *(always sorted in ascending order for a BST)*
-   - **Preorder (Root $\rightarrow$ Left $\rightarrow$ Right):** `50, 30, 20, 40, 35, 70, 60, 80`
-   - **Postorder (Left $\rightarrow$ Right $\rightarrow$ Root):** `20, 35, 40, 30, 60, 80, 70, 50`
-
 ## Priority Queues & Heaps (Min/Max Heap) (8)
 
-1. **Max heap:** *[Dhaka Mass Transit Company Limited (DMTCL) Assistant Engineer (ICT) 27.01.2023 compact it 476 (ET: N/A)]*
+### Previous Year Questions (8)
 
-Answer: A `max heap` is a `complete binary tree` in which every parent node is greater than or equal to both of its children, so the largest element is always at the root.
-
-   The two defining properties
-   - `Structural property` — complete tree: every level filled from the left, only the last level partly filled, allowing an array representation with no gaps.
-   - `Ordering property` — `parent(i) >= child(i)` for every node; says nothing about left vs. right, which is what distinguishes a heap from a BST.
-
-   Array representation (0-based)
-   ```
-   Left child  = 2i + 1
-   Right child = 2i + 2
-   Parent      = (i − 1) / 2
-   ```
-
-   Example
-   ```
-                       90
-                    /      \
-                  80        70
-                 /  \      /   \
-               40    50  60     45
-
-   Array: [90, 80, 70, 40, 50, 60, 45]
-   ```
-   - Check: 90 >= 80, 70 ✓ ; 80 >= 40, 50 ✓ ; 70 >= 60, 45 ✓
-
-   Operations
-
-   `Insert` — O(log n)
-   - Place the new element at the next free position (the end of the array), then `sift up`: while it is larger than its parent, swap.
-   ```
-   Insert 95 into [90, 80, 70, 40, 50, 60, 45]
-   place at the end      -> [90, 80, 70, 40, 50, 60, 45, 95]
-   95 > 40 (parent)      -> swap
-   95 > 80 (new parent)  -> swap
-   95 > 90 (new parent)  -> swap
-   result                -> [95, 90, 70, 80, 50, 60, 45, 40]
-   ```
-
-   `Extract max (delete root)` — O(log n)
-   - The root is the answer. Move the last element to the root, shrink the array, then `heapify down`: repeatedly swap with the larger child while it is bigger.
-   ```
-   Extract 90 from [90, 80, 70, 40, 50, 60, 45]
-   move 45 to the root -> [45, 80, 70, 40, 50, 60]
-   45 < 80 -> swap     -> [80, 45, 70, 40, 50, 60]
-   45 < 50 -> swap     -> [80, 50, 70, 40, 45, 60]
-   ```
-
-   `Peek max` — `O(1)`, simply the root.
-
-   `Build heap` from an unsorted array — `O(n)`, by calling heapify on every non-leaf node from the last one backwards.
-
-   Complexity summary
-
-   | Operation | Complexity |
-   |---|---|
-   | Peek maximum | O(1) |
-   | Insert | O(log n) |
-   | Extract maximum | O(log n) |
-   | Build heap from n items | O(n) |
-   | Heap sort | O(n log n) |
-   | Search for an arbitrary value | O(n) |
-
-   Max heap vs min heap
-
-   | Point | Max heap | Min heap |
-   |---|---|---|
-   | Root holds | The largest value | The smallest value |
-   | Property | parent >= children | parent <= children |
-   | Used for | Descending heap sort, maximum-priority queues | Ascending heap sort, Dijkstra, Huffman coding |
-
-   Applications
-   - `Priority queues`, `heap sort`, finding the kth largest element, Dijkstra's and Prim's algorithms, Huffman coding, and job scheduling in operating systems.
-
-2. **Max Heap Operation [a-j] show heap.** *[Combined Bank Assistant Programmer 09.06.2023 compact it 497 (ET: N/A)]*
+1. **Max Heap Operation [a-j] show heap.** *[Combined Bank Assistant Programmer 09.06.2023 compact it 497 (ET: N/A)]*
 
 Answer: The letters `a`–`j` are inserted one at a time into a max heap, using alphabetical order (`j` largest, `a` smallest).
 
@@ -5001,6 +4948,81 @@ Answer: The letters `a`–`j` are inserted one at a time into a max heap, using 
    Complexity
    - Ten successive insertions cost `O(log n)` each, `O(n log n)` total — a bottom-up heapify from an existing array would cost only `O(n)`.
 
+2. **Max heap:** *[Dhaka Mass Transit Company Limited (DMTCL) Assistant Engineer (ICT) 27.01.2023 compact it 476 (ET: N/A)]*
+
+Answer: A `max heap` is a `complete binary tree` in which every parent node is greater than or equal to both of its children, so the largest element is always at the root.
+
+   The two defining properties
+   - `Structural property` — complete tree: every level filled from the left, only the last level partly filled, allowing an array representation with no gaps.
+   - `Ordering property` — `parent(i) >= child(i)` for every node; says nothing about left vs. right, which is what distinguishes a heap from a BST.
+
+   Array representation (0-based)
+   ```
+   Left child  = 2i + 1
+   Right child = 2i + 2
+   Parent      = (i − 1) / 2
+   ```
+
+   Example
+   ```
+                       90
+                    /      \
+                  80        70
+                 /  \      /   \
+               40    50  60     45
+
+   Array: [90, 80, 70, 40, 50, 60, 45]
+   ```
+   - Check: 90 >= 80, 70 ✓ ; 80 >= 40, 50 ✓ ; 70 >= 60, 45 ✓
+
+   Operations
+
+   `Insert` — O(log n)
+   - Place the new element at the next free position (the end of the array), then `sift up`: while it is larger than its parent, swap.
+   ```
+   Insert 95 into [90, 80, 70, 40, 50, 60, 45]
+   place at the end      -> [90, 80, 70, 40, 50, 60, 45, 95]
+   95 > 40 (parent)      -> swap
+   95 > 80 (new parent)  -> swap
+   95 > 90 (new parent)  -> swap
+   result                -> [95, 90, 70, 80, 50, 60, 45, 40]
+   ```
+
+   `Extract max (delete root)` — O(log n)
+   - The root is the answer. Move the last element to the root, shrink the array, then `heapify down`: repeatedly swap with the larger child while it is bigger.
+   ```
+   Extract 90 from [90, 80, 70, 40, 50, 60, 45]
+   move 45 to the root -> [45, 80, 70, 40, 50, 60]
+   45 < 80 -> swap     -> [80, 45, 70, 40, 50, 60]
+   45 < 50 -> swap     -> [80, 50, 70, 40, 45, 60]
+   ```
+
+   `Peek max` — `O(1)`, simply the root.
+
+   `Build heap` from an unsorted array — `O(n)`, by calling heapify on every non-leaf node from the last one backwards.
+
+   Complexity summary
+
+   | Operation | Complexity |
+   |---|---|
+   | Peek maximum | O(1) |
+   | Insert | O(log n) |
+   | Extract maximum | O(log n) |
+   | Build heap from n items | O(n) |
+   | Heap sort | O(n log n) |
+   | Search for an arbitrary value | O(n) |
+
+   Max heap vs min heap
+
+   | Point | Max heap | Min heap |
+   |---|---|---|
+   | Root holds | The largest value | The smallest value |
+   | Property | parent >= children | parent <= children |
+   | Used for | Descending heap sort, maximum-priority queues | Ascending heap sort, Dijkstra, Huffman coding |
+
+   Applications
+   - `Priority queues`, `heap sort`, finding the kth largest element, Dijkstra's and Prim's algorithms, Huffman coding, and job scheduling in operating systems.
+
 3. **অথবা, (ক) Heap data structure কী? কোন ক্ষেত্রে Heap ব্যবহার করা হয়?** *[17th NTRCA Lecturer (ICT) (CSE): 2023 compact it 606 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.)
@@ -5110,7 +5132,6 @@ Answer:
            heapify(A, i, 0)          // restore the heap over the first i elements
        END FOR
    END
-
 
    ALGORITHM heapify(A, n, i)        // sift down from index i
    BEGIN
@@ -5517,7 +5538,64 @@ Answer: A heap with 11 nodes has 4 levels: levels 0, 1 and 2 are full (1 + 2 + 4
 
 ## Hashing & Hash Tables (7)
 
-1. **(b) What is hash table? What are the advantages of using hash table?** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1356 (ET: N/A)]*
+### Previous Year Questions (7)
+
+1. **(b) What is hash table? What are the advantages of using hash table.** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 65-66]]*
+
+Answer:
+
+    What a hash table is
+    - A **hash table** (hash map) is a data structure that stores **key–value pairs** and finds any of them in **constant time on average**.
+    - It works by running the key through a **hash function**, which turns it into an **array index**: `index = h(key) % table_size`. The value is stored in the array slot (the **bucket**) at that index.
+    - Because the index is **computed** rather than searched for, lookup does not depend on how many items are stored. That is the whole idea.
+    ```
+    key "Rahim"  --[ hash function ]-->  7429  --[ % 10 ]-->  index 9
+
+      0    1    2    3    4    5    6    7    8      9
+    [    ][    ][    ][    ][    ][    ][    ][    ][    ][ Rahim: 85 ]
+    ```
+
+    Advantages of using a hash table
+
+| # | Advantage | Detail |
+|---|---|---|
+| 1 | **Constant-time operations** | **`O(1)` average** for search, insert and delete — far better than an array's `O(n)` or a balanced BST's `O(log n)` |
+| 2 | **Direct key–value mapping** | the key can be a **string, object or symbol**, not just an integer index |
+| 3 | **Excellent for large data** | lookup time does not grow with the number of items, so it scales |
+| 4 | **Simple interface** | `put(key, value)` and `get(key)` — nothing to sort and nothing to traverse |
+| 5 | **Flexible capacity** | the table **resizes and rehashes** when the load factor gets too high |
+| 6 | **Well-understood collision handling** | chaining or open addressing keeps performance predictable |
+
+    The load factor — why `O(1)` holds
+    $$\alpha = \frac{\text{number of stored items}}{\text{number of buckets}}$$
+    - Performance stays `O(1)` only while `α` is small. Most implementations **resize and rehash** once `α` passes about **0.75**, doubling the table. Without that, every bucket fills with a long chain and lookup degrades toward `O(n)`.
+
+    Collision resolution — two families
+    - A **collision** is two different keys hashing to the same index. It is unavoidable, because there are far more possible keys than buckets.
+
+| Method | How it works |
+|---|---|
+| **Chaining** | each bucket holds a **linked list** (or a balanced tree, as Java does past 8 entries) of all the keys that landed there |
+| **Open addressing** | the item is placed in **another slot** in the same array: **linear probing** (try `i+1, i+2, …`), **quadratic probing** (`i+1², i+2², …`), or **double hashing** (step size from a second hash function) |
+
+    Disadvantages, worth one line each
+    - **No order** — a hash table cannot answer "give me the keys in sorted order" or "all values between 10 and 20". A balanced BST can.
+    - **Worst case `O(n)`** if every key collides, which is also the basis of a hash-flooding denial-of-service attack.
+    - **Extra memory** — buckets must be kept partly empty for `O(1)` to hold.
+
+    Applications
+    - **Database indexing**, **compiler symbol tables**, **browser and DNS caches**, **password storage**, de-duplication, and the `dict` / `HashMap` / `unordered_map` types in Python, Java and C++.
+
+    Points to note
+    - The honest statement is **`O(1)` *average*, `O(n)` worst case.** Writing just `O(1)` loses the mark.
+    - A **good** hash function spreads keys **uniformly** over the buckets and is **cheap** to compute. A poor one makes everything collide and the table becomes a linked list.
+
+   The idea in one picture
+   ![Keys being converted by a hash function into table indexes where their values are stored](images/hash-function-gfg.webp)
+
+   *A hash table trades memory for speed: give it spare slots and it answers in constant time; let it fill up and it degrades towards a linear search. (Diagram: GeeksforGeeks, "Hashing Data Structure".)*
+
+2. **(b) What is hash table? What are the advantages of using hash table?** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1356 (ET: N/A)]*
 
 Answer:
 
@@ -5556,7 +5634,7 @@ Answer:
 
    *The hash function turns a key straight into an address, so lookup needs no searching at all — average **O(1)**. The price is that two keys can map to the same slot, which is a **collision**. (Diagram: GeeksforGeeks, "Hashing Data Structure".)*
 
-2. **Consider a hash table of size 13 strong entries with integer keys. Suppose the hash function is h(k) = k \bmod 13. Insert in the given order entries with keys 10, 3, 6, 16, 17, 19 in to the hash table using linear probing to resolve collisions. Show all the work.** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 434 (ET: BIBM)]*
+3. **Consider a hash table of size 13 strong entries with integer keys. Suppose the hash function is h(k) = k \bmod 13. Insert in the given order entries with keys 10, 3, 6, 16, 17, 19 in to the hash table using linear probing to resolve collisions. Show all the work.** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 434 (ET: BIBM)]*
 
 Answer:
 
@@ -5632,7 +5710,7 @@ Answer:
    - `Primary clustering` is forming at indices 3–7 — linear probing packs colliding keys together, and that block attracts further collisions (17 collided with the already-displaced 16). `Quadratic probing` or `double hashing` avoid this.
    - Deletion needs a `tombstone` marker, not an empty slot, or the probe chain breaks.
 
-3. **অথবা, Hashing বলতে কী বোঝায়? Hash ফাংশন গঠনের জন্যে যে কোনো তিনটি পদ্ধতি বিস্তারিত লিখুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 compact it 623 (ET: N/A)]*
+4. **অথবা, Hashing বলতে কী বোঝায়? Hash ফাংশন গঠনের জন্যে যে কোনো তিনটি পদ্ধতি বিস্তারিত লিখুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 compact it 623 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.)
 
@@ -5689,7 +5767,7 @@ Answer: (Answered in English, as required for IT topics.)
 
    ***Separate chaining** — একই index-এ একাধিক key এলে সেগুলো একটি linked list-এ জমা হয়। বিকল্প পদ্ধতি **open addressing** (linear probing, quadratic probing, double hashing)। (Diagram: GeeksforGeeks, "Separate Chaining Collision Handling".)*
 
-4. **Separate chaining hash function math.** *[Sonali & Janata Bank Ltd. Assistant Database Administrator 2022 compact it 663 (ET: N/A)]*
+5. **Separate chaining hash function math.** *[Sonali & Janata Bank Ltd. Assistant Database Administrator 2022 compact it 663 (ET: N/A)]*
 
 Answer: The specific data was not printed, so a complete worked example is used.
 
@@ -5762,43 +5840,6 @@ Answer: The specific data was not printed, so a complete worked example is used.
    ![A hash table using separate chaining, in which each index points to a linked list containing every key that hashed to that index](images/hash-separate-chaining-gfg.webp)
 
    *Each bucket becomes the head of a list. Performance depends on the **load factor** α = n/m: while α stays small the lists stay short and lookup stays close to O(1). (Diagram: GeeksforGeeks, "Separate Chaining Collision Handling".)*
-
-5. **You are giving to store a set of objects and you want to use a data structure. Where the expected running time to search an item is O(1). Which data structure is suitable to serve your purpose?** *[BCC Assistant Programmer 12.02.2021 compact it 815 (ET: BUET)]*
-
-Answer: The suitable data structure is a `hash table` (also called a hash map or dictionary).
-
-   Why
-   - A hash table computes the storage position directly from the key using a `hash function`:
-   ```
-   index = h(key)
-   ```
-   - No comparisons and no traversal are needed — the index is calculated in one step — so search, insertion and deletion all take `O(1)` on average, regardless of how many items are stored. Looking up one key among a million costs the same as among ten.
-
-   Comparison with the alternatives
-
-   | Data structure | Search | Insert | Delete | Ordered? |
-   |---|---|---|---|---|
-   | Unsorted array | O(n) | O(1) | O(n) | No |
-   | Sorted array | O(log n) | O(n) | O(n) | Yes |
-   | Linked list | O(n) | O(1) | O(n) | No |
-   | Balanced BST (AVL, Red-Black) | O(log n) | O(log n) | O(log n) | Yes |
-   | `Hash table` | `O(1) average` | `O(1) average` | `O(1) average` | `No` |
-
-   - Only the hash table achieves expected O(1) search, which is exactly what the question asks for.
-
-   How collisions are handled
-   - Two keys may hash to the same index. Either `separate chaining` (each slot holds a linked list) or `open addressing` (probe for the next free slot: linear, quadratic or double hashing) resolves this.
-
-   Conditions for the O(1) guarantee to hold
-   - A `good hash function` that spreads keys uniformly.
-   - A `load factor` α = n/m kept low, around 0.7 for open addressing, with rehashing when it is exceeded.
-   - Without these, the worst case degrades to `O(n)` — every key landing in one chain.
-
-   Language implementations
-   - Python `dict` and `set`, Java `HashMap` and `HashSet`, C++ `unordered_map` and `unordered_set`, JavaScript `Map` and plain objects, C# `Dictionary`.
-
-   When a hash table is `not` the right answer
-   - If the data must be kept `sorted`, or range queries such as "all keys between 20 and 40" are needed, a hash table cannot help — it has no ordering at all. A balanced BST or a B+ tree is the correct choice there.
 
 6. **Given Hash function h(x) = x\%11. Find the location of keys 22, 44, 73, 55, 18, 8, 31, 32. Use linear probing as collision resolution technique.** *[JGTDSL Assistant Engineer (CSE) 08.10.2021 compact it 859 (ET: N/A)]*
 
@@ -5896,63 +5937,46 @@ Answer:
    - Two `clusters` have formed (indices 0–3 and 7–10): classic `primary clustering` — once a block forms, any key hashing into it must probe past the whole block (32 needed 4 probes for this reason).
    - `Quadratic probing` or `double hashing` would avoid these long runs; deletion needs a `tombstone` marker, not an empty slot.
 
-7. **(b) What is hash table? What are the advantages of using hash table.** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 65-66]]*
+7. **You are giving to store a set of objects and you want to use a data structure. Where the expected running time to search an item is O(1). Which data structure is suitable to serve your purpose?** *[BCC Assistant Programmer 12.02.2021 compact it 815 (ET: BUET)]*
 
+Answer: The suitable data structure is a `hash table` (also called a hash map or dictionary).
 
-Answer:
+   Why
+   - A hash table computes the storage position directly from the key using a `hash function`:
+   ```
+   index = h(key)
+   ```
+   - No comparisons and no traversal are needed — the index is calculated in one step — so search, insertion and deletion all take `O(1)` on average, regardless of how many items are stored. Looking up one key among a million costs the same as among ten.
 
-    What a hash table is
-    - A **hash table** (hash map) is a data structure that stores **key–value pairs** and finds any of them in **constant time on average**.
-    - It works by running the key through a **hash function**, which turns it into an **array index**: `index = h(key) % table_size`. The value is stored in the array slot (the **bucket**) at that index.
-    - Because the index is **computed** rather than searched for, lookup does not depend on how many items are stored. That is the whole idea.
-    ```
-    key "Rahim"  --[ hash function ]-->  7429  --[ % 10 ]-->  index 9
+   Comparison with the alternatives
 
-      0    1    2    3    4    5    6    7    8      9
-    [    ][    ][    ][    ][    ][    ][    ][    ][    ][ Rahim: 85 ]
-    ```
+   | Data structure | Search | Insert | Delete | Ordered? |
+   |---|---|---|---|---|
+   | Unsorted array | O(n) | O(1) | O(n) | No |
+   | Sorted array | O(log n) | O(n) | O(n) | Yes |
+   | Linked list | O(n) | O(1) | O(n) | No |
+   | Balanced BST (AVL, Red-Black) | O(log n) | O(log n) | O(log n) | Yes |
+   | `Hash table` | `O(1) average` | `O(1) average` | `O(1) average` | `No` |
 
-    Advantages of using a hash table
+   - Only the hash table achieves expected O(1) search, which is exactly what the question asks for.
 
-| # | Advantage | Detail |
-|---|---|---|
-| 1 | **Constant-time operations** | **`O(1)` average** for search, insert and delete — far better than an array's `O(n)` or a balanced BST's `O(log n)` |
-| 2 | **Direct key–value mapping** | the key can be a **string, object or symbol**, not just an integer index |
-| 3 | **Excellent for large data** | lookup time does not grow with the number of items, so it scales |
-| 4 | **Simple interface** | `put(key, value)` and `get(key)` — nothing to sort and nothing to traverse |
-| 5 | **Flexible capacity** | the table **resizes and rehashes** when the load factor gets too high |
-| 6 | **Well-understood collision handling** | chaining or open addressing keeps performance predictable |
+   How collisions are handled
+   - Two keys may hash to the same index. Either `separate chaining` (each slot holds a linked list) or `open addressing` (probe for the next free slot: linear, quadratic or double hashing) resolves this.
 
-    The load factor — why `O(1)` holds
-    $$\alpha = \frac{\text{number of stored items}}{\text{number of buckets}}$$
-    - Performance stays `O(1)` only while `α` is small. Most implementations **resize and rehash** once `α` passes about **0.75**, doubling the table. Without that, every bucket fills with a long chain and lookup degrades toward `O(n)`.
+   Conditions for the O(1) guarantee to hold
+   - A `good hash function` that spreads keys uniformly.
+   - A `load factor` α = n/m kept low, around 0.7 for open addressing, with rehashing when it is exceeded.
+   - Without these, the worst case degrades to `O(n)` — every key landing in one chain.
 
-    Collision resolution — two families
-    - A **collision** is two different keys hashing to the same index. It is unavoidable, because there are far more possible keys than buckets.
+   Language implementations
+   - Python `dict` and `set`, Java `HashMap` and `HashSet`, C++ `unordered_map` and `unordered_set`, JavaScript `Map` and plain objects, C# `Dictionary`.
 
-| Method | How it works |
-|---|---|
-| **Chaining** | each bucket holds a **linked list** (or a balanced tree, as Java does past 8 entries) of all the keys that landed there |
-| **Open addressing** | the item is placed in **another slot** in the same array: **linear probing** (try `i+1, i+2, …`), **quadratic probing** (`i+1², i+2², …`), or **double hashing** (step size from a second hash function) |
-
-    Disadvantages, worth one line each
-    - **No order** — a hash table cannot answer "give me the keys in sorted order" or "all values between 10 and 20". A balanced BST can.
-    - **Worst case `O(n)`** if every key collides, which is also the basis of a hash-flooding denial-of-service attack.
-    - **Extra memory** — buckets must be kept partly empty for `O(1)` to hold.
-
-    Applications
-    - **Database indexing**, **compiler symbol tables**, **browser and DNS caches**, **password storage**, de-duplication, and the `dict` / `HashMap` / `unordered_map` types in Python, Java and C++.
-
-    Points to note
-    - The honest statement is **`O(1)` *average*, `O(n)` worst case.** Writing just `O(1)` loses the mark.
-    - A **good** hash function spreads keys **uniformly** over the buckets and is **cheap** to compute. A poor one makes everything collide and the table becomes a linked list.
-
-   The idea in one picture
-   ![Keys being converted by a hash function into table indexes where their values are stored](images/hash-function-gfg.webp)
-
-   *A hash table trades memory for speed: give it spare slots and it answers in constant time; let it fill up and it degrades towards a linear search. (Diagram: GeeksforGeeks, "Hashing Data Structure".)*
+   When a hash table is `not` the right answer
+   - If the data must be kept `sorted`, or range queries such as "all keys between 20 and 40" are needed, a hash table cannot help — it has no ordering at all. A balanced BST or a B+ tree is the correct choice there.
 
 ## Queue (6)
+
+### Previous Year Questions (6)
 
 1. **Why is a Circular Queue preferred over a Linear Queue in many operating systems? Explain with one example.** [SO IT 25-07-2026]
 
@@ -5980,7 +6004,6 @@ Answer:
    *In a linear queue the rear eventually reaches the end of the array and refuses new items even though the slots at the front are free — the space is wasted. A circular queue wraps the pointers with `(rear + 1) % size`, so every freed slot comes back into use. That is why OS ready queues and device buffers are circular. (Diagram: GeeksforGeeks, "Introduction to Circular Queue".)*
 
 2. **FIFO is used which data structure?** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1452 (ET: N/A)]*
-
 
    Answer: **FIFO is used by the QUEUE data structure.**
 
@@ -6023,7 +6046,6 @@ Answer:
    - One-line answer: **FIFO → Queue; LIFO → Stack.**
 
 3. **6.6 Why is a Circular Queue preferred over a Linear Queue in many operating systems? Explain with one example.** *[Bangladesh Bank Senior Officer (IT), Grade-9 (Job ID-25104) 2024 (ET: N/A)]*
-
 
    Answer: A **circular queue** is preferred because it **eliminates the memory wastage** that a linear queue suffers when `rear` reaches the end of the array while free slots still exist at the front.
 
@@ -6111,7 +6133,6 @@ Answer:
 
 5. **Circular Queue and Priority Queue কীভাবে কাজ করে?** *[NESCO Junior Assistant Manager (ICT) 2021 compact it 912-913 (ET: BUET)]*
 
-
    Answer: (Answered in English, as required for IT topics.) Both are queues, but one changes **where** elements are stored and the other changes **which** element leaves first.
 
    1. Circular Queue — how it works
@@ -6174,7 +6195,6 @@ Answer:
    - Strict priority scheduling can **starve** a low-priority process forever. The fix is **ageing** — slowly raising the priority of a process that has waited a long time.
 
 6. **Queue is an abstract data structure. A queue is open at both its ends. One end is always used to insert data (enqueue) and the other is used to remove data (dequeue). Write the steps of Enqueue Operation of Queue.** *[Sonali & Janata Bank Officer (IT) 2020 compact it 983 (ET: DU)]* *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
-
 
    Answer: A queue follows **FIFO** — the element inserted first is removed first. Insertion (**enqueue**) happens at the **rear**; removal (**dequeue**) happens at the **front**.
 
@@ -6252,6 +6272,8 @@ Answer:
 
 ## Data Structure Fundamentals (6)
 
+### Previous Year Questions (6)
+
 1. **(ক) ডাটা স্ট্রাকচার কী? Linear এবং non-linear data structures উদাহরণসহ ব্যাখ্যা করুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 compact it 621 (ET: N/A)]*
 
    Answer: A data structure is a way of organizing and storing data in a computer so that it can be accessed and modified efficiently. It defines the relationship between data and the operations that can be performed on it.
@@ -6281,7 +6303,6 @@ Answer:
    ***Linear* — উপাদানগুলো একটির পর একটি সাজানো, প্রতিটির ঠিক একজন পূর্ববর্তী ও একজন পরবর্তী (Array, Stack, Queue, Linked List)। **Non-linear** — একটি উপাদানের সঙ্গে একাধিক উপাদান যুক্ত থাকতে পারে (Tree, Graph)। (Diagram: GeeksforGeeks, "Introduction to Data Structures".)*
 
 2. **Linear Data Structure এবং Non Linear Data Structure বলতে কি বুঝায়?** *[NWPGCL Assistant Manager(ICT) 2020 compact it 1040 (ET: DPI)]*
-
 
    Answer: (Answered in English, as required for IT topics.) The distinction is about **how the elements are arranged and connected**.
 
@@ -6416,7 +6437,6 @@ Answer:
 
 5. **What is linear and Non-linear data structure? Write an example of data structure which represents logarithmic complexity?** *[WZPDCL Assistant Engineer (CSE) 2019 compact it 1150 (ET: KUET)]*
 
-
    Answer:
 
    **Linear data structure**
@@ -6473,7 +6493,6 @@ Answer:
 
 6. **Difference between linear and nonlinear data structure.** *[Palli Sanchay Bank Assistant Database Administrator 2018 compact it 1169 (ET: N/A)]*
 
-
    Answer:
 
 | Feature | **Linear Data Structure** | **Non-Linear Data Structure** |
@@ -6519,8 +6538,55 @@ Answer:
 
 ## Tree Data Structures (BST, AVL, B-Tree, Heaps) (2)
 
-1. **Explain Abstraction with a simple code example.** *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [bitbox it book 228-229]]*
+### Previous Year Questions (2)
 
+1. **Compare an Interface and an Abstract Class in OOP. (05)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 314]]*
+
+Answer: (This is an object-oriented programming question that appears inside the data-structures file.) Both achieve **abstraction** in Java, but they answer different design questions.
+
+| Feature | **Abstract Class** | **Interface** |
+|---|---|---|
+| **Definition** | a class declared `abstract` that **cannot be instantiated** and may leave some methods unimplemented | a **contract**: a set of method signatures a class promises to provide |
+| **Keyword to use it** | `extends` | `implements` |
+| **Multiple inheritance** | **not supported** — a class can extend only **one** abstract class | **fully supported** — a class can implement **many** interfaces |
+| **Method bodies** | **both** abstract methods (no body) and concrete methods (with body) | abstract by default; Java 8+ also allows `default` and `static` methods, Java 9+ `private` methods |
+| **Fields / variables** | instance variables, static and non-static, any access modifier — so it can **hold state** | only `public static final` **constants** — no state |
+| **Constructors** | **yes**, called by subclasses through `super()` | **no** — and therefore no state to initialise |
+| **Access modifiers** | `public`, `protected`, `private` allowed on members | members are implicitly `public` |
+| **Relationship expressed** | **"is-a"** — a shared base for closely related classes | **"can-do"** — a shared capability among unrelated classes |
+| **Performance** | marginally faster | marginally slower (extra indirection) — rarely significant |
+| **When to use** | related classes that **share code** as well as a contract | unrelated classes that share only a **behaviour**; loose coupling; multiple inheritance of type |
+
+    The decisive difference, in one line
+    - **An abstract class says what a thing *is*; an interface says what a thing *can do*.** A `Dog` **is an** `Animal` (abstract class) and **can be** `Serializable` and `Comparable` (interfaces).
+
+    Example
+    ```java
+    abstract class Animal {                  // IS-A : shared identity and code
+        String name;
+        Animal(String name) { this.name = name; }     // constructor - holds state
+        abstract void makeSound();                    // each animal differs
+        void sleep() { System.out.println(name + " is sleeping."); }  // shared code
+    }
+
+    interface Swimmable { void swim(); }     // CAN-DO : a capability
+    interface Trainable { void train(); }    // another capability
+
+    class Dog extends Animal implements Swimmable, Trainable {
+        Dog(String name) { super(name); }
+        void makeSound() { System.out.println(name + " says: Woof"); }
+        public void swim()  { System.out.println(name + " is swimming."); }
+        public void train() { System.out.println(name + " is being trained."); }
+    }
+    ```
+    - `Dog` extends **one** abstract class but implements **two** interfaces. That is the multiple-inheritance point made concrete.
+
+    Points to note
+    - Java forbids multiple **class** inheritance to avoid the **diamond problem**, but allows multiple **interface** inheritance, because an interface traditionally carried no state and no implementation.
+    - Since **Java 8**, `default` methods let interfaces carry implementation, which narrows the gap — but the two hard differences remain: **an interface still has no constructor and no instance state.**
+    - A practical rule: **start with an interface.** Move to an abstract class only when you find real code the implementations genuinely share.
+
+2. **Explain Abstraction with a simple code example.** *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [bitbox it book 228-229]]*
 
 Answer: (This is an object-oriented programming question that appears inside the data-structures file.)
 
@@ -6601,57 +6667,29 @@ Answer: (This is an object-oriented programming question that appears inside the
     - A class with **even one** abstract method **must** be declared `abstract`, and an abstract class **cannot be instantiated** — `new Vehicle()` is a compile error.
     - Use an **abstract class** for closely related classes that share code; use an **interface** for unrelated classes that share only a behaviour.
 
-2. **Compare an Interface and an Abstract Class in OOP. (05)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 314]]*
-
-
-Answer: (This is an object-oriented programming question that appears inside the data-structures file.) Both achieve **abstraction** in Java, but they answer different design questions.
-
-| Feature | **Abstract Class** | **Interface** |
-|---|---|---|
-| **Definition** | a class declared `abstract` that **cannot be instantiated** and may leave some methods unimplemented | a **contract**: a set of method signatures a class promises to provide |
-| **Keyword to use it** | `extends` | `implements` |
-| **Multiple inheritance** | **not supported** — a class can extend only **one** abstract class | **fully supported** — a class can implement **many** interfaces |
-| **Method bodies** | **both** abstract methods (no body) and concrete methods (with body) | abstract by default; Java 8+ also allows `default` and `static` methods, Java 9+ `private` methods |
-| **Fields / variables** | instance variables, static and non-static, any access modifier — so it can **hold state** | only `public static final` **constants** — no state |
-| **Constructors** | **yes**, called by subclasses through `super()` | **no** — and therefore no state to initialise |
-| **Access modifiers** | `public`, `protected`, `private` allowed on members | members are implicitly `public` |
-| **Relationship expressed** | **"is-a"** — a shared base for closely related classes | **"can-do"** — a shared capability among unrelated classes |
-| **Performance** | marginally faster | marginally slower (extra indirection) — rarely significant |
-| **When to use** | related classes that **share code** as well as a contract | unrelated classes that share only a **behaviour**; loose coupling; multiple inheritance of type |
-
-    The decisive difference, in one line
-    - **An abstract class says what a thing *is*; an interface says what a thing *can do*.** A `Dog` **is an** `Animal` (abstract class) and **can be** `Serializable` and `Comparable` (interfaces).
-
-    Example
-    ```java
-    abstract class Animal {                  // IS-A : shared identity and code
-        String name;
-        Animal(String name) { this.name = name; }     // constructor - holds state
-        abstract void makeSound();                    // each animal differs
-        void sleep() { System.out.println(name + " is sleeping."); }  // shared code
-    }
-
-    interface Swimmable { void swim(); }     // CAN-DO : a capability
-    interface Trainable { void train(); }    // another capability
-
-    class Dog extends Animal implements Swimmable, Trainable {
-        Dog(String name) { super(name); }
-        void makeSound() { System.out.println(name + " says: Woof"); }
-        public void swim()  { System.out.println(name + " is swimming."); }
-        public void train() { System.out.println(name + " is being trained."); }
-    }
-    ```
-    - `Dog` extends **one** abstract class but implements **two** interfaces. That is the multiple-inheritance point made concrete.
-
-    Points to note
-    - Java forbids multiple **class** inheritance to avoid the **diamond problem**, but allows multiple **interface** inheritance, because an interface traditionally carried no state and no implementation.
-    - Since **Java 8**, `default` methods let interfaces carry implementation, which narrows the gap — but the two hard differences remain: **an interface still has no constructor and no instance state.**
-    - A practical rule: **start with an interface.** Move to an abstract class only when you find real code the implementations genuinely share.
-
 ## Linear Data Structures (Arrays, Stacks, Queues, Linked Lists) (2)
 
-1. **(a) Compare Stack and Queue in context with data structure. [5 marks]** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 333-334]]*
+### Previous Year Questions (2)
 
+1. **Different data structures are used based on how data needs to be accessed and processed. Compare Stack and Queue in terms of how they handle data. Then, provide two real-life scenarios — one where a Stack is the most appropriate solution, and one where a Queue would be more effective.** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 355]]*
+
+Answer:
+    How They Handle Data:
+    - Stack handles data in a Last-In, First-Out (LIFO) order. Both insertion and removal occur at a single designated end called `Top`. The most recently added item is always processed first.
+    - Queue handles data in a First-In, First-Out (FIFO) order. Insertion occurs at the `Rear` while extraction occurs at the `Front`, preserving the exact arrival sequence.
+
+    Real-Life Scenarios:
+    - 1. Stack Scenario — Web Browser History & Text Editor Undo:
+      - When a user navigates from Page A $\to$ Page B $\to$ Page C, each URL is pushed onto a navigation stack. When the user clicks the "Back" button, the browser pops the most recently visited URL (Page C) to return to Page B. A stack is essential because the most recent operation must be reversed first.
+    - 2. Queue Scenario — Shared Printer Spooling & Customer Service Ticket System:
+      - In an office network where 20 employees submit print jobs to a shared printer simultaneously, the print requests are placed in a FIFO print queue. The document submitted first is printed first. A queue ensures fairness and prevents job starvation.
+
+   Choosing by access pattern
+   ![A classification of data structures into linear and non-linear families](images/ds-classification-gfg.jpg)
+
+   *Pick by the operation you do most: random access by index → **array**; frequent insertion and deletion → **linked list**; last-in-first-out → **stack**; first-in-first-out → **queue**; ordered search → **BST**; key lookup → **hash table**. (Diagram: GeeksforGeeks, "Introduction to Data Structures".)*
+
+2. **(a) Compare Stack and Queue in context with data structure. [5 marks]** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 333-334]]*
 
 Answer: Both are **linear** structures and both are **abstract data types**. The whole difference is **which end an element leaves from**.
 
@@ -6705,21 +6743,3 @@ Answer: Both are **linear** structures and both are **abstract data types**. The
    ![A queue with insertion at the rear and removal at the front](images/queue-front-rear.webp)
 
    ***Queue — FIFO,* two ends. Both give O(1) insert and delete; the difference is purely which element comes out next. (Diagram: GeeksforGeeks, "Queue Data Structure".)*
-
-2. **Different data structures are used based on how data needs to be accessed and processed. Compare Stack and Queue in terms of how they handle data. Then, provide two real-life scenarios — one where a Stack is the most appropriate solution, and one where a Queue would be more effective.** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 355]]*
-
-Answer:
-    How They Handle Data:
-    - Stack handles data in a Last-In, First-Out (LIFO) order. Both insertion and removal occur at a single designated end called `Top`. The most recently added item is always processed first.
-    - Queue handles data in a First-In, First-Out (FIFO) order. Insertion occurs at the `Rear` while extraction occurs at the `Front`, preserving the exact arrival sequence.
-
-    Real-Life Scenarios:
-    - 1. Stack Scenario — Web Browser History & Text Editor Undo:
-      - When a user navigates from Page A $\to$ Page B $\to$ Page C, each URL is pushed onto a navigation stack. When the user clicks the "Back" button, the browser pops the most recently visited URL (Page C) to return to Page B. A stack is essential because the most recent operation must be reversed first.
-    - 2. Queue Scenario — Shared Printer Spooling & Customer Service Ticket System:
-      - In an office network where 20 employees submit print jobs to a shared printer simultaneously, the print requests are placed in a FIFO print queue. The document submitted first is printed first. A queue ensures fairness and prevents job starvation.
-
-   Choosing by access pattern
-   ![A classification of data structures into linear and non-linear families](images/ds-classification-gfg.jpg)
-
-   *Pick by the operation you do most: random access by index → **array**; frequent insertion and deletion → **linked list**; last-in-first-out → **stack**; first-in-first-out → **queue**; ordered search → **BST**; key lookup → **hash table**. (Diagram: GeeksforGeeks, "Introduction to Data Structures".)*

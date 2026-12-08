@@ -1,17 +1,24 @@
 <!-- TOC START -->
 **Table of Contents** — 9 subtopics · 42 questions
 
-| # | Subtopic | Questions |
-|---|---|---|
-| 1 | [Cloud Service Models](#cloud-service-models-14) | 14 |
-| 2 | [Virtualization & Containers (VM vs Container)](#virtualization--containers-vm-vs-container-9) | 9 |
-| 3 | [Cloud Storage & Fundamentals](#cloud-storage--fundamentals-7) | 7 |
-| 4 | [Cluster, Grid & Distributed Computing](#cluster-grid--distributed-computing-4) | 4 |
-| 5 | [Scalability (Horizontal & Vertical Scaling)](#scalability-horizontal--vertical-scaling-3) | 3 |
-| 6 | [Edge Computing & Fog Computing](#edge-computing--fog-computing-2) | 2 |
-| 7 | [Virtualization & Resource Allocation](#virtualization--resource-allocation-1) | 1 |
-| 8 | [High Availability & System Redundancy](#high-availability--system-redundancy-1) | 1 |
-| 9 | [Cloud Security & Compliance](#cloud-security--compliance-1) | 1 |
+- [Cloud Service Models (14)](#cloud-service-models-14)
+  - [Previous Year Questions (14)](#previous-year-questions-14)
+- [Virtualization & Containers (VM vs Container) (9)](#virtualization--containers-vm-vs-container-9)
+  - [Previous Year Questions (9)](#previous-year-questions-9)
+- [Cloud Storage & Fundamentals (7)](#cloud-storage--fundamentals-7)
+  - [Previous Year Questions (7)](#previous-year-questions-7)
+- [Cluster, Grid & Distributed Computing (4)](#cluster-grid--distributed-computing-4)
+  - [Previous Year Questions (4)](#previous-year-questions-4)
+- [Scalability (Horizontal & Vertical Scaling) (3)](#scalability-horizontal--vertical-scaling-3)
+  - [Previous Year Questions (3)](#previous-year-questions-3)
+- [Edge Computing & Fog Computing (2)](#edge-computing--fog-computing-2)
+  - [Previous Year Questions (2)](#previous-year-questions-2)
+- [Virtualization & Resource Allocation (1)](#virtualization--resource-allocation-1)
+  - [Previous Year Questions (1)](#previous-year-questions-1)
+- [High Availability & System Redundancy (1)](#high-availability--system-redundancy-1)
+  - [Previous Year Questions (1)](#previous-year-questions-1-1)
+- [Cloud Security & Compliance (1)](#cloud-security--compliance-1)
+  - [Previous Year Questions (1)](#previous-year-questions-1-2)
 
 <!-- TOC END -->
 
@@ -19,7 +26,27 @@
 
 ## Cloud Service Models (14)
 
-1. **A startup company wants to launch a new web application. They do not want to manage any underlying hardware, operating systems, or even the runtime environment; they only want to focus on writing and deploying their code. Based on your understanding of Cloud Service Models, which model (IaaS, PaaS, or SaaS) is most appropriate for them? Provide two real-world examples of platforms that provide this specific type of service.** [SO IT 25-07-2026]
+### Previous Year Questions (14)
+
+1. **Define Cloud Computing. Explain its major service models and discuss their applications and potential uses in the banking sector.** *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
+
+   Answer: `Cloud computing` means delivering computing resources—such as servers, storage, databases, networking, and software—over the internet on a pay-as-you-go basis, instead of buying and maintaining physical hardware in-house.
+
+   ![Pyramid showing SaaS on top for end users, PaaS in the middle for developers, and IaaS at the base for IT admins](images/cloud-service-models-gfg.webp)
+
+   *The three main cloud service models: IaaS, PaaS, and SaaS. (Diagram: GeeksforGeeks, "Cloud Service Models".)*
+
+   Three Major Service Models
+   - **1. IaaS (Infrastructure as a Service):** Rents virtual servers, storage, and networks over the internet (e.g., AWS EC2, Azure VMs). The bank manages the OS, databases, and apps, while the provider manages physical hardware.
+   - **2. PaaS (Platform as a Service):** Provides a ready-to-use platform for developers to build, test, and deploy apps without managing servers or OS updates (e.g., Azure App Service, Google App Engine).
+   - **3. SaaS (Software as a Service):** Delivers complete, ready-to-use software over a web browser on a subscription basis (e.g., Microsoft 365, Salesforce).
+
+   Applications in the Banking Sector
+   - **Core Banking & Disaster Recovery (IaaS):** Banks can scale servers up during salary days or Eid rushes and keep encrypted off-site backups for fast disaster recovery.
+   - **Rapid FinTech & Mobile App Development (PaaS):** Development teams can build and update mobile banking apps, payment APIs, and fraud-detection tools faster.
+   - **Collaboration, CRM & Compliance (SaaS):** Branch staff use cloud email, CRM, and HR tools securely from anywhere while reducing local IT maintenance costs.
+
+2. **A startup company wants to launch a new web application. They do not want to manage any underlying hardware, operating systems, or even the runtime environment; they only want to focus on writing and deploying their code. Based on your understanding of Cloud Service Models, which model (IaaS, PaaS, or SaaS) is most appropriate for them? Provide two real-world examples of platforms that provide this specific type of service.** [SO IT 25-07-2026]
 
 Answer: PaaS (Platform as a Service) is the right model.
 
@@ -41,7 +68,7 @@ Answer: PaaS (Platform as a Service) is the right model.
 
    - Trade-off to note: PaaS reduces customisation of the underlying infrastructure and creates some vendor lock-in, which is usually an acceptable price for a small startup.
 
-2. **What is cloud computing? Mention its service models.** *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*
+3. **What is cloud computing? Mention its service models.** *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*
 
 Answer: Cloud computing is the delivery of computing services — servers, storage, databases, networking, software and analytics — over the internet, on a pay-as-you-go basis, instead of owning and running physical hardware.
 
@@ -63,7 +90,7 @@ Answer: Cloud computing is the delivery of computing services — servers, stora
 
    *Read the stack upward and watch responsibility shift from you to the provider. **IaaS** — they give you the virtual machines, you install everything above. **PaaS** — they also run the OS and runtime, you supply only code and data. **SaaS** — they run everything, you just log in and use it. (Diagram: GeeksforGeeks, "Cloud Service Models".)*
 
-3. **What is SaaS and multi-tenant architecture? How are they related? What are the advantages and disadvantages of multi-tenancy? For a multi-vendor e-commerce application, you can choose a database architecture where you can put all the vendors in a single database or each vendor in a separate database. Which architecture will you follow and why?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 328 (ET: BIBM)]*
+4. **What is SaaS and multi-tenant architecture? How are they related? What are the advantages and disadvantages of multi-tenancy? For a multi-vendor e-commerce application, you can choose a database architecture where you can put all the vendors in a single database or each vendor in a separate database. Which architecture will you follow and why?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 328 (ET: BIBM)]*
 
 Answer:
 
@@ -99,7 +126,7 @@ Answer:
    - The isolation risk is handled by enforcing `vendor_id` filtering at the data-access layer plus database row-level security, so a forgotten filter cannot expose data.
    - Exception: a very large enterprise vendor with strict regulatory needs can be moved to its own database.
 
-4. **6.11 A startup company wants to launch a new web application. They do not want to manage any underlying hardware, operating systems, or even the runtime environment; they only want to focus on writing and deploying their code. Based on your understanding of Cloud Service Models, which model (IaaS, PaaS, or SaaS) is most appropriate for them? Provide two real-world examples of platforms that provide this specific type of service.** *[Bangladesh Bank Senior Officer (IT), Grade-9 (Job ID-25104) 2024 (ET: N/A)]*
+5. **6.11 A startup company wants to launch a new web application. They do not want to manage any underlying hardware, operating systems, or even the runtime environment; they only want to focus on writing and deploying their code. Based on your understanding of Cloud Service Models, which model (IaaS, PaaS, or SaaS) is most appropriate for them? Provide two real-world examples of platforms that provide this specific type of service.** *[Bangladesh Bank Senior Officer (IT), Grade-9 (Job ID-25104) 2024 (ET: N/A)]*
 
 Answer: PaaS (Platform as a Service) is the appropriate model.
 
@@ -123,38 +150,6 @@ Answer: PaaS (Platform as a Service) is the appropriate model.
    - Also in this category: Microsoft Azure App Service, Heroku, Red Hat OpenShift.
 
    - Extra benefit for a startup: PaaS scales automatically as traffic grows, so no capacity planning is needed in the early months.
-
-5. **Describe SaaS, IaaS and PaaS.** *[Dhaka Mass Transit Company Limited (DMTCL) Assistant Engineer (ICT) 27.01.2023 compact it 476 (ET: N/A)]*
-
-Answer: These are the three cloud service models, each abstracting away a different amount of the technology stack.
-
-   IaaS — Infrastructure as a Service
-   - Provides virtualised computing resources over the internet: virtual machines, storage, networks and load balancers.
-   - The provider runs the physical data centre; the customer installs and manages the OS, runtime, applications and data.
-   - Most control, most responsibility. Examples: AWS EC2, Azure Virtual Machines, Google Compute Engine, DigitalOcean Droplets.
-
-   PaaS — Platform as a Service
-   - Provides a ready environment for building, testing and deploying applications.
-   - The provider manages the OS, runtime, middleware and scaling; the customer manages only the application code and data.
-   - Examples: Google App Engine, AWS Elastic Beanstalk, Azure App Service, Heroku.
-
-   SaaS — Software as a Service
-   - Delivers complete, ready-to-use software over a browser. Nothing is installed locally.
-   - The provider manages everything — application, data storage, infrastructure, security and updates.
-   - Least control, least responsibility. Examples: Gmail, Google Docs, Salesforce, Microsoft 365, Zoom, Dropbox.
-
-   | Layer | IaaS | PaaS | SaaS |
-   |---|---|---|---|
-   | Application | Customer | Customer | Provider |
-   | Data | Customer | Customer | Provider |
-   | Runtime, middleware | Customer | Provider | Provider |
-   | Operating system | Customer | Provider | Provider |
-   | Virtualisation, servers, storage, network | Provider | Provider | Provider |
-
-   What each model hands over
-   ![IaaS, PaaS and SaaS shown as three layers with the provider-managed and customer-managed portions of the stack marked for each](images/cloud-service-models-gfg.webp)
-
-   *A one-line example each: **IaaS** — AWS EC2, Azure VMs; **PaaS** — Google App Engine, Heroku; **SaaS** — Gmail, Google Docs, Salesforce. (Diagram: GeeksforGeeks, "Cloud Service Models".)*
 
 6. **Explain IaaS, PaaS, and SaaS with respect to cloud computing.** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 (ET: BIBM)]*
 
@@ -188,7 +183,39 @@ Answer: The three models differ in how much of the stack the cloud provider take
 
    *A useful analogy: IaaS is renting an empty flat, PaaS is a furnished flat, SaaS is a hotel room. The further up you go, the less you control and the less you have to maintain. (Diagram: GeeksforGeeks, "Cloud Service Models".)*
 
-7. **What do you mean by multi-tenancy in the cloud? Why is it beneficial for cloud service providers?** *[BDCCL Assistant Manager (Cloud) 14.10.2022 compact it 749 (ET: N/A)]*
+7. **Describe SaaS, IaaS and PaaS.** *[Dhaka Mass Transit Company Limited (DMTCL) Assistant Engineer (ICT) 27.01.2023 compact it 476 (ET: N/A)]*
+
+Answer: These are the three cloud service models, each abstracting away a different amount of the technology stack.
+
+   IaaS — Infrastructure as a Service
+   - Provides virtualised computing resources over the internet: virtual machines, storage, networks and load balancers.
+   - The provider runs the physical data centre; the customer installs and manages the OS, runtime, applications and data.
+   - Most control, most responsibility. Examples: AWS EC2, Azure Virtual Machines, Google Compute Engine, DigitalOcean Droplets.
+
+   PaaS — Platform as a Service
+   - Provides a ready environment for building, testing and deploying applications.
+   - The provider manages the OS, runtime, middleware and scaling; the customer manages only the application code and data.
+   - Examples: Google App Engine, AWS Elastic Beanstalk, Azure App Service, Heroku.
+
+   SaaS — Software as a Service
+   - Delivers complete, ready-to-use software over a browser. Nothing is installed locally.
+   - The provider manages everything — application, data storage, infrastructure, security and updates.
+   - Least control, least responsibility. Examples: Gmail, Google Docs, Salesforce, Microsoft 365, Zoom, Dropbox.
+
+   | Layer | IaaS | PaaS | SaaS |
+   |---|---|---|---|
+   | Application | Customer | Customer | Provider |
+   | Data | Customer | Customer | Provider |
+   | Runtime, middleware | Customer | Provider | Provider |
+   | Operating system | Customer | Provider | Provider |
+   | Virtualisation, servers, storage, network | Provider | Provider | Provider |
+
+   What each model hands over
+   ![IaaS, PaaS and SaaS shown as three layers with the provider-managed and customer-managed portions of the stack marked for each](images/cloud-service-models-gfg.webp)
+
+   *A one-line example each: **IaaS** — AWS EC2, Azure VMs; **PaaS** — Google App Engine, Heroku; **SaaS** — Gmail, Google Docs, Salesforce. (Diagram: GeeksforGeeks, "Cloud Service Models".)*
+
+8. **What do you mean by multi-tenancy in the cloud? Why is it beneficial for cloud service providers?** *[BDCCL Assistant Manager (Cloud) 14.10.2022 compact it 749 (ET: N/A)]*
 
 Answer: Multi-tenancy means a single instance of an application and its supporting infrastructure serves multiple customers, called tenants, at the same time. Each tenant's data and configuration are kept logically separate, so no tenant can see another's data even though the underlying resources are shared.
 
@@ -212,49 +239,7 @@ Answer: Multi-tenancy means a single instance of an application and its supporti
 
    - Multi-tenancy is what makes the low subscription prices of SaaS possible at all.
 
-8. **(ক) Cloud Computing এর সার্ভিসগুলো লিখুন।** *[BPSC Assistant Programmer (ICT Ministry) 2021 compact it 770 (ET: N/A)]*
-
-Answer: Cloud computing offers three main service models.
-
-   - IaaS (Infrastructure as a Service) — virtual machines, storage, networking and load balancers rented on demand. Examples: AWS EC2, Azure VMs, Google Compute Engine.
-   - PaaS (Platform as a Service) — a development and deployment platform including the OS, runtime and middleware. Examples: Google App Engine, AWS Elastic Beanstalk, Heroku.
-   - SaaS (Software as a Service) — ready-made applications delivered over the browser. Examples: Gmail, Google Docs, Salesforce, Microsoft 365.
-
-   Other "as a Service" models now in common use
-   - FaaS (Function as a Service) / serverless — run individual functions without managing servers. Examples: AWS Lambda, Azure Functions.
-   - DaaS (Database as a Service) — managed databases such as Amazon RDS.
-   - STaaS (Storage as a Service) — Dropbox, Google Drive, Amazon S3.
-   - DRaaS (Disaster Recovery as a Service) and SECaaS (Security as a Service).
-
-   Deployment models
-   - Public cloud, private cloud, hybrid cloud and community cloud.
-
-   ক্লাউডের তিনটি সেবা স্তর
-   ![The three cloud service models IaaS, PaaS and SaaS drawn as layers with the components each one covers](images/cloud-service-models-gfg.webp)
-
-   ***IaaS** — অবকাঠামো ভাড়া (সার্ভার, স্টোরেজ, নেটওয়ার্ক)। **PaaS** — অবকাঠামোর সঙ্গে অপারেটিং সিস্টেম ও রানটাইমও প্রদানকারীর, ব্যবহারকারী কেবল কোড লেখেন। **SaaS** — সম্পূর্ণ তৈরি সফটওয়্যার, ব্যবহারকারী কেবল ব্যবহার করেন। (Diagram: GeeksforGeeks, "Cloud Service Models".)*
-
-9. **Software as a Service is SaaS, Platform as a Service is PaaS and Infrastructure as a Service is IaaS. Those are three types of Cloud services. In the following table, there are some Cloud services. Write the category of those:** *[BITAC Assistant Maintenance Engineer (ICT) 2021 compact it 819-820 (ET: BUET)]*
-   Search engine for a web server
-   Google Docs
-   Microsoft Azure
-   Drop box
-   Amazon Web Services (AWS)
-
-   Answer:
-
-   | Cloud service | Category | Reason |
-   |---|---|---|
-   | Search engine for a web server | SaaS | A finished application used through a browser; the user manages nothing |
-   | Google Docs | SaaS | Ready-made document software delivered over the web, no installation |
-   | Microsoft Azure | IaaS (also offers PaaS and SaaS) | Primarily rents virtual machines, storage and networking |
-   | Dropbox | SaaS | A complete file storage and sharing application; often called STaaS, a SaaS sub-type |
-   | Amazon Web Services (AWS) | IaaS (also offers PaaS and SaaS) | Core offering EC2 and S3 rents raw compute and storage |
-
-   - Note that Azure and AWS are full platforms spanning all three models — Azure VMs and AWS EC2 are IaaS, Azure App Service and Elastic Beanstalk are PaaS, and Microsoft 365 is SaaS. In an exam answer they are classified by their primary offering, which is IaaS.
-
-10. **(c) What are the three types of services provided by the cloud?** *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 compact it 888 (ET: N/A)]*
-
+9. **(c) What are the three types of services provided by the cloud?** *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 compact it 888 (ET: N/A)]*
 
 Answer: The cloud provides **three** service models. They differ in **how much the provider manages and how much you manage** — the higher the model, the less you control and the less you have to look after.
 
@@ -305,8 +290,48 @@ Answer: The cloud provides **three** service models. They differ in **how much t
 
    *Three and only three in the classic model: **IaaS, PaaS, SaaS**. Newer labels such as FaaS (serverless) and DBaaS are specialisations of PaaS. (Diagram: GeeksforGeeks, "Cloud Service Models".)*
 
-11. **Write the three basic function of cloud services?** *[BOF Assistant Engineer (EEE/ME/CSE) 2021 compact it 922 (ET: N/A)]*
+10. **(ক) Cloud Computing এর সার্ভিসগুলো লিখুন।** *[BPSC Assistant Programmer (ICT Ministry) 2021 compact it 770 (ET: N/A)]*
 
+Answer: Cloud computing offers three main service models.
+
+   - IaaS (Infrastructure as a Service) — virtual machines, storage, networking and load balancers rented on demand. Examples: AWS EC2, Azure VMs, Google Compute Engine.
+   - PaaS (Platform as a Service) — a development and deployment platform including the OS, runtime and middleware. Examples: Google App Engine, AWS Elastic Beanstalk, Heroku.
+   - SaaS (Software as a Service) — ready-made applications delivered over the browser. Examples: Gmail, Google Docs, Salesforce, Microsoft 365.
+
+   Other "as a Service" models now in common use
+   - FaaS (Function as a Service) / serverless — run individual functions without managing servers. Examples: AWS Lambda, Azure Functions.
+   - DaaS (Database as a Service) — managed databases such as Amazon RDS.
+   - STaaS (Storage as a Service) — Dropbox, Google Drive, Amazon S3.
+   - DRaaS (Disaster Recovery as a Service) and SECaaS (Security as a Service).
+
+   Deployment models
+   - Public cloud, private cloud, hybrid cloud and community cloud.
+
+   ক্লাউডের তিনটি সেবা স্তর
+   ![The three cloud service models IaaS, PaaS and SaaS drawn as layers with the components each one covers](images/cloud-service-models-gfg.webp)
+
+   ***IaaS** — অবকাঠামো ভাড়া (সার্ভার, স্টোরেজ, নেটওয়ার্ক)। **PaaS** — অবকাঠামোর সঙ্গে অপারেটিং সিস্টেম ও রানটাইমও প্রদানকারীর, ব্যবহারকারী কেবল কোড লেখেন। **SaaS** — সম্পূর্ণ তৈরি সফটওয়্যার, ব্যবহারকারী কেবল ব্যবহার করেন। (Diagram: GeeksforGeeks, "Cloud Service Models".)*
+
+11. **Software as a Service is SaaS, Platform as a Service is PaaS and Infrastructure as a Service is IaaS. Those are three types of Cloud services. In the following table, there are some Cloud services. Write the category of those:** *[BITAC Assistant Maintenance Engineer (ICT) 2021 compact it 819-820 (ET: BUET)]*
+   Search engine for a web server
+   Google Docs
+   Microsoft Azure
+   Drop box
+   Amazon Web Services (AWS)
+
+   Answer:
+
+   | Cloud service | Category | Reason |
+   |---|---|---|
+   | Search engine for a web server | SaaS | A finished application used through a browser; the user manages nothing |
+   | Google Docs | SaaS | Ready-made document software delivered over the web, no installation |
+   | Microsoft Azure | IaaS (also offers PaaS and SaaS) | Primarily rents virtual machines, storage and networking |
+   | Dropbox | SaaS | A complete file storage and sharing application; often called STaaS, a SaaS sub-type |
+   | Amazon Web Services (AWS) | IaaS (also offers PaaS and SaaS) | Core offering EC2 and S3 rents raw compute and storage |
+
+   - Note that Azure and AWS are full platforms spanning all three models — Azure VMs and AWS EC2 are IaaS, Azure App Service and Elastic Beanstalk are PaaS, and Microsoft 365 is SaaS. In an exam answer they are classified by their primary offering, which is IaaS.
+
+12. **Write the three basic function of cloud services?** *[BOF Assistant Engineer (EEE/ME/CSE) 2021 compact it 922 (ET: N/A)]*
 
 Answer: Every cloud service, however it is packaged, delivers one of **three basic functions** — **compute, storage and networking**. Everything else is built on top of these three.
 
@@ -345,7 +370,7 @@ Answer: Every cloud service, however it is packaged, delivers one of **three bas
     - A useful one-line answer: **compute runs it, storage keeps it, networking delivers it.**
     - All three are **metered and elastic** — you pay for what you use and can scale each one independently. That independence is the real advantage over a physical server, where CPU, disk and bandwidth are fixed together in one box.
 
-12. **ক্লাউড কম্পিউটিং এর সুবিধা ও অসুবিধা লিখুন।** *[BREB Junior Assistant Manager (ICT) 2021 compact it 949 (ET: N/A)]*
+13. **ক্লাউড কম্পিউটিং এর সুবিধা ও অসুবিধা লিখুন।** *[BREB Junior Assistant Manager (ICT) 2021 compact it 949 (ET: N/A)]*
 
 Answer:
 
@@ -367,7 +392,7 @@ Answer:
     - Long-term cost — for a steady, predictable workload, owning servers can eventually be cheaper than renting.
     - Compliance issues — data may be stored in another country, which some regulations forbid.
 
-13. **What is cloud computing? Mention five advantages threat of cloud computing. Describe IaaS, PaaS and SaaS.** *[Combined 3 Banks Assistant Programmer 2018 compact it 1196 (ET: N/A)]*
+14. **What is cloud computing? Mention five advantages threat of cloud computing. Describe IaaS, PaaS and SaaS.** *[Combined 3 Banks Assistant Programmer 2018 compact it 1196 (ET: N/A)]*
 
 Answer:
 
@@ -403,27 +428,29 @@ Answer:
 
    *Architecturally a cloud has a **front end** (the client's browser or app), a **back end** (the provider's servers, storage, databases and management layer) and the **network** between them. (Diagram: GeeksforGeeks, "Architecture of Cloud Computing".)*
 
-14. **Define Cloud Computing. Explain its major service models and discuss their applications and potential uses in the banking sector.** *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
-
-   Answer: `Cloud computing` means delivering computing resources—such as servers, storage, databases, networking, and software—over the internet on a pay-as-you-go basis, instead of buying and maintaining physical hardware in-house.
-
-   ![Pyramid showing SaaS on top for end users, PaaS in the middle for developers, and IaaS at the base for IT admins](images/cloud-service-models-gfg.webp)
-
-   *The three main cloud service models: IaaS, PaaS, and SaaS. (Diagram: GeeksforGeeks, "Cloud Service Models".)*
-
-   Three Major Service Models
-   - **1. IaaS (Infrastructure as a Service):** Rents virtual servers, storage, and networks over the internet (e.g., AWS EC2, Azure VMs). The bank manages the OS, databases, and apps, while the provider manages physical hardware.
-   - **2. PaaS (Platform as a Service):** Provides a ready-to-use platform for developers to build, test, and deploy apps without managing servers or OS updates (e.g., Azure App Service, Google App Engine).
-   - **3. SaaS (Software as a Service):** Delivers complete, ready-to-use software over a web browser on a subscription basis (e.g., Microsoft 365, Salesforce).
-
-   Applications in the Banking Sector
-   - **Core Banking & Disaster Recovery (IaaS):** Banks can scale servers up during salary days or Eid rushes and keep encrypted off-site backups for fast disaster recovery.
-   - **Rapid FinTech & Mobile App Development (PaaS):** Development teams can build and update mobile banking apps, payment APIs, and fraud-detection tools faster.
-   - **Collaboration, CRM & Compliance (SaaS):** Branch staff use cloud email, CRM, and HR tools securely from anywhere while reducing local IT maintenance costs.
-
 ## Virtualization & Containers (VM vs Container) (9)
 
-1. **VM vs Container in Submarine Cable Network: [BSCCPL AME 21-08-2026 (BUET)] A national submarine cable landing station provides international connectivity to several organizations. The organization wants to deploy DNS, Web, Database, Monitoring, and Network Management services on a shared physical server. The network administrator is considering two approaches:**
+### Previous Year Questions (9)
+
+1. **Define Virtualization. Describe the working principles of Type 1 and Type 2 Hypervisors with examples.** *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
+
+   Answer: `Virtualization` is a technology that uses software to divide one physical computer (CPU, RAM, storage, network) into multiple isolated `Virtual Machines (VMs)`. Each VM acts like a complete, independent computer with its own operating system. The software layer that creates and manages these VMs is called a `hypervisor` (or Virtual Machine Monitor).
+
+   ![Comparison diagram of Type 1 bare-metal hypervisor directly on hardware versus Type 2 hosted hypervisor on a host OS](images/hypervisor-types-gfg.webp)
+
+   *Type 1 (Bare-Metal) vs Type 2 (Hosted) hypervisor architecture. (Diagram: GeeksforGeeks, "Hypervisor".)*
+
+   Type 1 Hypervisor (Bare-Metal)
+   - **Working Principle:** Installed **directly on the physical hardware** (`Hardware -> Hypervisor -> VMs`) without needing a host OS underneath. Because it talks directly to CPU and RAM, there is almost no extra overhead.
+   - **Strengths:** Very high speed, strong security isolation, and high reliability—ideal for bank data centers and cloud servers.
+   - **Examples:** VMware ESXi, Microsoft Hyper-V, KVM, Citrix XenServer.
+
+   Type 2 Hypervisor (Hosted)
+   - **Working Principle:** Installed as a normal program **on top of an existing operating system** (`Hardware -> Host OS -> Hypervisor -> VMs`). When a VM needs hardware resources, the request passes through the host OS first.
+   - **Strengths & Limits:** Easy to install and great for developers testing software on a laptop, but slower and less secure than Type 1 because it depends on the host OS.
+   - **Examples:** Oracle VirtualBox, VMware Workstation, Parallels Desktop.
+
+2. **VM vs Container in Submarine Cable Network: [BSCCPL AME 21-08-2026 (BUET)] A national submarine cable landing station provides international connectivity to several organizations. The organization wants to deploy DNS, Web, Database, Monitoring, and Network Management services on a shared physical server. The network administrator is considering two approaches:**
 Approach A: Deploy each service in a separate Virtual Machine.
 Approach B: Deploy each service in a separate Container.
 A submarine cable connects Bangladesh to an international data center. At the cable landing station, a server hosts 4 VMs, while another server runs 4 containers. Which one and why? [BSCCPL AME 21-08-2026 (BUET)]
@@ -453,36 +480,6 @@ A submarine cable connects Bangladesh to an international data center. At the ca
    When containers would win instead
    - If all five services belonged to ONE organization needing frequent redeployment on limited hardware, containers would win on efficiency.
    - Practical middle path used in real data centres: run containers INSIDE VMs — each organization keeps its VM boundary, with its services containerised inside for easy deployment.
-
-2. **What is Virtualization? Write down the benefits of Virtualization. Write down the top 5 virtual platform software.** *[Sonali & Janata Bank Officer (IT) 14.10.2023 compact it 529 (ET: MIST)]*
-
-Answer: Virtualization is the technology that creates a software-based (virtual) version of a physical resource — a server, storage device, network or operating system — so that one physical machine can run several isolated virtual machines at the same time. A software layer called the hypervisor sits between the hardware and the virtual machines and shares the CPU, memory and disk among them.
-
-   ![Virtual machines versus containers: each virtual machine carries a full guest operating system on top of the hypervisor, while containers share the host operating system kernel and package only the application and its libraries](images/vm-vs-container.png)
-
-   *The whole difference is the row of guest operating systems. Removing it is why a container starts in milliseconds and measures in megabytes, where a VM takes minutes and gigabytes — and also why containers give weaker isolation. (Diagram: GeeksforGeeks, "Containerization using Docker".)*
-
-   Benefits of virtualization
-   - Server consolidation — one physical server replaces many under-used ones, cutting hardware cost, rack space and power consumption.
-   - Better resource utilisation — a typical physical server runs at 10-15% utilisation; virtualization can push it to 70-80%.
-   - Isolation — each VM is separate, so a crash or compromise in one does not affect the others.
-   - Fast provisioning — a new server takes minutes from a template instead of weeks of procurement.
-   - Easy backup and disaster recovery — a whole VM is a file, so it can be snapshotted, cloned and restored quickly.
-   - Live migration — a running VM can be moved to another host with no downtime, which allows maintenance without service interruption.
-   - Testing and development — multiple OS versions can be tested on one machine, and snapshots allow instant rollback.
-   - Foundation of cloud computing — IaaS is virtualization offered as a service.
-
-   Top 5 virtualization platforms
-   - VMware vSphere / ESXi — the enterprise market leader, a Type 1 bare-metal hypervisor.
-   - Microsoft Hyper-V — Type 1 hypervisor built into Windows Server.
-   - KVM (Kernel-based Virtual Machine) — open source, built into the Linux kernel; the basis of most public clouds.
-   - Oracle VirtualBox — free Type 2 hypervisor, popular for desktops and testing.
-   - Citrix Hypervisor (XenServer) — Type 1, based on the Xen project.
-
-   What virtualisation actually does
-   ![A hypervisor running directly on the physical server hardware, with several guest virtual machines each holding its own operating system and applications above it](images/virtualization-bare-metal.png)
-
-   *Virtualisation inserts a **hypervisor** between the hardware and the operating systems, so one physical machine can present itself as many independent virtual ones. Benefits: far better hardware utilisation, isolation between workloads, snapshots and fast recovery, easy migration, and lower power and space costs. (Diagram: GeeksforGeeks, "Virtualization in Cloud Computing".)*
 
 3. **What is Server Virtualization? Explain with example of its.** *[RAKUB Assistant Network System Engineer 03.11.2023 compact it 551 (ET: BIBM)]*
 
@@ -525,7 +522,37 @@ Answer: Server virtualization is the process of dividing one physical server int
 
    *Server virtualisation splits one physical server into several virtual servers. A single machine with 32 cores and 128 GB of RAM can run a web server, a database server and a test environment side by side, each believing it owns the machine — instead of three separate boxes each running at 10 % load. (Diagram: GeeksforGeeks, "Virtualization in Cloud Computing".)*
 
-4. **How virtualization help physical server.** *[Pubali Bank Limited Hardware Engineer 18.03.2023 compact it 566 (ET: N/A)]*
+4. **What is Virtualization? Write down the benefits of Virtualization. Write down the top 5 virtual platform software.** *[Sonali & Janata Bank Officer (IT) 14.10.2023 compact it 529 (ET: MIST)]*
+
+Answer: Virtualization is the technology that creates a software-based (virtual) version of a physical resource — a server, storage device, network or operating system — so that one physical machine can run several isolated virtual machines at the same time. A software layer called the hypervisor sits between the hardware and the virtual machines and shares the CPU, memory and disk among them.
+
+   ![Virtual machines versus containers: each virtual machine carries a full guest operating system on top of the hypervisor, while containers share the host operating system kernel and package only the application and its libraries](images/vm-vs-container.png)
+
+   *The whole difference is the row of guest operating systems. Removing it is why a container starts in milliseconds and measures in megabytes, where a VM takes minutes and gigabytes — and also why containers give weaker isolation. (Diagram: GeeksforGeeks, "Containerization using Docker".)*
+
+   Benefits of virtualization
+   - Server consolidation — one physical server replaces many under-used ones, cutting hardware cost, rack space and power consumption.
+   - Better resource utilisation — a typical physical server runs at 10-15% utilisation; virtualization can push it to 70-80%.
+   - Isolation — each VM is separate, so a crash or compromise in one does not affect the others.
+   - Fast provisioning — a new server takes minutes from a template instead of weeks of procurement.
+   - Easy backup and disaster recovery — a whole VM is a file, so it can be snapshotted, cloned and restored quickly.
+   - Live migration — a running VM can be moved to another host with no downtime, which allows maintenance without service interruption.
+   - Testing and development — multiple OS versions can be tested on one machine, and snapshots allow instant rollback.
+   - Foundation of cloud computing — IaaS is virtualization offered as a service.
+
+   Top 5 virtualization platforms
+   - VMware vSphere / ESXi — the enterprise market leader, a Type 1 bare-metal hypervisor.
+   - Microsoft Hyper-V — Type 1 hypervisor built into Windows Server.
+   - KVM (Kernel-based Virtual Machine) — open source, built into the Linux kernel; the basis of most public clouds.
+   - Oracle VirtualBox — free Type 2 hypervisor, popular for desktops and testing.
+   - Citrix Hypervisor (XenServer) — Type 1, based on the Xen project.
+
+   What virtualisation actually does
+   ![A hypervisor running directly on the physical server hardware, with several guest virtual machines each holding its own operating system and applications above it](images/virtualization-bare-metal.png)
+
+   *Virtualisation inserts a **hypervisor** between the hardware and the operating systems, so one physical machine can present itself as many independent virtual ones. Benefits: far better hardware utilisation, isolation between workloads, snapshots and fast recovery, easy migration, and lower power and space costs. (Diagram: GeeksforGeeks, "Virtualization in Cloud Computing".)*
+
+5. **How virtualization help physical server.** *[Pubali Bank Limited Hardware Engineer 18.03.2023 compact it 566 (ET: N/A)]*
 
 Answer: Virtualization helps a physical server mainly by turning wasted capacity into useful work.
 
@@ -545,7 +572,7 @@ Answer: Virtualization helps a physical server mainly by turning wasted capacity
 
    *Most physical servers sit idle most of the time. Virtualisation pools that wasted capacity: **consolidation** cuts the number of boxes, **isolation** means one crashed VM cannot touch another, and **live migration** lets a VM move to another host with no downtime for maintenance. (Diagram: GeeksforGeeks, "Virtualization in Cloud Computing".)*
 
-5. **Define a virtual machine with a neat diagram, explain the working of VM. What are the benefits of a VM?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 442 (ET: BIBM)]*
+6. **Define a virtual machine with a neat diagram, explain the working of VM. What are the benefits of a VM?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 442 (ET: BIBM)]*
 
 Answer: A virtual machine (VM) is a software emulation of a complete physical computer. It has its own virtual CPU, memory, disk and network interface, and runs its own operating system, called the guest OS, completely isolated from other VMs on the same hardware.
 
@@ -591,7 +618,7 @@ Answer: A virtual machine (VM) is a software emulation of a complete physical co
 
    *The hypervisor intercepts privileged instructions from each guest and schedules the real CPU, memory and devices among them. Each VM sees virtual hardware and never knows it is sharing. (Diagram: GeeksforGeeks, "Virtualization in Cloud Computing".)*
 
-6. **What is docker? An application running on windows server shifted in linux server. What problem will occur? Can Docker solve it?** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 compact it 1036 (ET: BUET)]*
+7. **What is docker? An application running on windows server shifted in linux server. What problem will occur? Can Docker solve it?** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 compact it 1036 (ET: BUET)]*
 
 Answer:
 
@@ -625,8 +652,7 @@ Answer:
 
    *Note the limit this implies: a container shares the host **kernel**, so a Windows application cannot simply be dropped into a container on a Linux host — it needs a Windows kernel, which means a VM or a Windows host. (Diagram: GeeksforGeeks, "Containerization using Docker".)*
 
-7. **What is type 2 hypervisors in virtual machine?** *[Probashi Kallyan Bank Programmer 2019 compact it 1157 (ET: AUST)]*
-
+8. **What is type 2 hypervisors in virtual machine?** *[Probashi Kallyan Bank Programmer 2019 compact it 1157 (ET: AUST)]*
 
 Answer: A **Type 2 hypervisor**, also called a **hosted hypervisor**, is virtualisation software installed as an **ordinary application on top of an existing host operating system**, rather than directly on the hardware.
 
@@ -680,7 +706,7 @@ Answer: A **Type 2 hypervisor**, also called a **hosted hypervisor**, is virtual
 
    ***Type 2** — a **hosted** hypervisor: it runs as an ordinary application on top of an existing operating system (VirtualBox, VMware Workstation). Easy to install and ideal for a laptop or a test bench, but slower, because every guest instruction passes through the host OS as well. **Type 1** sits directly on the hardware with no host OS (ESXi, Hyper-V, Xen) and is what data centres use. (Diagram: GeeksforGeeks, "Hypervisor".)*
 
-8. **Explain Type 1 and Type 2 hypervisors in virtual machine operating system with figure.** *[Agrani Bank Ltd. Senior Officer (IT) 2017 compact it 1220 (ET: N/A)]*
+9. **Explain Type 1 and Type 2 hypervisors in virtual machine operating system with figure.** *[Agrani Bank Ltd. Senior Officer (IT) 2017 compact it 1220 (ET: N/A)]*
 
 Answer: A hypervisor, or Virtual Machine Monitor, is the software that creates and runs virtual machines. There are two types, distinguished by where the hypervisor sits.
 
@@ -746,27 +772,90 @@ Answer: A hypervisor, or Virtual Machine Monitor, is the software that creates a
    | Installation | Complex, needs dedicated hardware | Simple, like any application |
    | Typical use | Production servers, cloud | Personal computers, labs |
 
-9. **Define Virtualization. Describe the working principles of Type 1 and Type 2 Hypervisors with examples.** *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
-
-   Answer: `Virtualization` is a technology that uses software to divide one physical computer (CPU, RAM, storage, network) into multiple isolated `Virtual Machines (VMs)`. Each VM acts like a complete, independent computer with its own operating system. The software layer that creates and manages these VMs is called a `hypervisor` (or Virtual Machine Monitor).
-
-   ![Comparison diagram of Type 1 bare-metal hypervisor directly on hardware versus Type 2 hosted hypervisor on a host OS](images/hypervisor-types-gfg.webp)
-
-   *Type 1 (Bare-Metal) vs Type 2 (Hosted) hypervisor architecture. (Diagram: GeeksforGeeks, "Hypervisor".)*
-
-   Type 1 Hypervisor (Bare-Metal)
-   - **Working Principle:** Installed **directly on the physical hardware** (`Hardware -> Hypervisor -> VMs`) without needing a host OS underneath. Because it talks directly to CPU and RAM, there is almost no extra overhead.
-   - **Strengths:** Very high speed, strong security isolation, and high reliability—ideal for bank data centers and cloud servers.
-   - **Examples:** VMware ESXi, Microsoft Hyper-V, KVM, Citrix XenServer.
-
-   Type 2 Hypervisor (Hosted)
-   - **Working Principle:** Installed as a normal program **on top of an existing operating system** (`Hardware -> Host OS -> Hypervisor -> VMs`). When a VM needs hardware resources, the request passes through the host OS first.
-   - **Strengths & Limits:** Easy to install and great for developers testing software on a laptop, but slower and less secure than Type 1 because it depends on the host OS.
-   - **Examples:** Oracle VirtualBox, VMware Workstation, Parallels Desktop.
-
 ## Cloud Storage & Fundamentals (7)
 
-1. **What is cloud computing? Why is it used? State the difference between cloud storage and traditional storage.** *[Combined Bank Officer (IT) 09.05.2026 debug it (ET: N/A)]*
+### Previous Year Questions (7)
+
+1. **A server processes 2 million requests per day, with each request generating 1 KB of data. An additional 20% storage overhead is required for metadata and indexing. If the system maintains 3 copies of the data for redundancy, calculate the total storage capacity required to store the data for 30 days.** *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
+
+   Answer: The total storage capacity required for 30 days is **216 GB** (using decimal units, $1\text{ GB} = 10^6\text{ KB}$; or about **206 GiB** in binary units).
+
+   ![Diagram of a cloud storage system showing client applications storing data across redundant cloud storage servers over the internet](images/cloud-storage-gfg.webp)
+
+   *Redundant cloud storage systems keep multiple copies of user data across servers. (Diagram: GeeksforGeeks, "Cloud Storage".)*
+
+   Step-by-Step Calculation
+   - **Step 1 — Daily raw data:**
+     - Requests per day $= 2,000,000$
+     - Data per request $= 1\text{ KB}$
+     - $\text{Daily raw data} = 2,000,000 \times 1\text{ KB} = 2,000,000\text{ KB} = 2\text{ GB}$ *(since $10^6\text{ KB} = 1\text{ GB}$)*
+   - **Step 2 — Raw data for 30 days:**
+     - $\text{30-day raw data} = 2\text{ GB/day} \times 30\text{ days} = 60\text{ GB}$
+   - **Step 3 — Add 20% metadata and indexing overhead:**
+     - $\text{Data with overhead} = 60\text{ GB} + (0.20 \times 60\text{ GB}) = 60 \times 1.20 = 72\text{ GB}$
+   - **Step 4 — Multiply by 3 for redundancy (3 copies):**
+     - $\text{Total storage required} = 72\text{ GB} \times 3 = \mathbf{216\text{ GB}}$
+
+   Points to note
+   - In binary storage units ($1\text{ GiB} = 1024^2\text{ KB}$), $216,000,000\text{ KB} \div 1,048,576 \approx 205.99\text{ GiB}$ ($pprox 206\text{ GiB}$). Writing `216 GB` with the decimal conversion shown is standard in system design exams.
+
+2. **Explain cloud computing and evaluate its advantages and disadvantages.** *[NPCBL Sub Assistant Engineer: Cyber Security Analyst Date: 11 July 2026 (ET: N/A)]*
+
+Answer: Cloud computing means using computing resources — servers, storage, databases, networking and software — over the internet, provided on demand and paid for by usage, rather than owning the physical infrastructure.
+
+   Advantages
+   - Cost efficiency — capital expenditure on hardware becomes an operating expense; pay only for what is used.
+   - Scalability and elasticity — resources expand during a peak and shrink afterwards, within minutes.
+   - Global accessibility — reachable from anywhere, on any device with a connection.
+   - Automatic maintenance — patching, upgrades and hardware replacement are the provider's responsibility.
+   - Reliability and disaster recovery — data is replicated across regions, and major providers offer 99.9%+ availability SLAs.
+   - Speed to market — a full environment is ready in minutes rather than after weeks of procurement.
+   - Collaboration — teams work on shared data simultaneously from different locations.
+
+   Disadvantages
+   - Internet dependency — no connectivity means no access, a serious constraint where the network is unreliable.
+   - Security and privacy risk — sensitive data resides on third-party infrastructure, exposed to breaches and insider threats.
+   - Limited control — the customer cannot touch the hardware and, in SaaS, cannot even choose the software version.
+   - Vendor lock-in — proprietary services make migrating to another provider expensive and technically hard.
+   - Downtime risk — a provider outage affects every customer at once.
+   - Compliance and data sovereignty — data may be stored abroad, which some regulations prohibit.
+   - Long-term cost — for a steady, predictable workload, owning hardware can eventually be cheaper.
+
+   - Overall evaluation: the cloud is clearly advantageous for variable, growing or geographically distributed workloads. For stable, highly regulated workloads with predictable capacity, a private or hybrid model is usually the better fit.
+
+   The architecture behind the benefits
+   ![Cloud computing architecture with front end, back end and the connecting network](images/cloud-architecture-gfg.png)
+
+   *Advantages: no capital cost, elastic capacity, access from anywhere, managed backup and disaster recovery, automatic updates. Disadvantages: needs constant connectivity, raises data-sovereignty and privacy questions, creates vendor lock-in, and gives you less control over the underlying hardware. (Diagram: GeeksforGeeks, "Architecture of Cloud Computing".)*
+
+3. **What is Cloud Computing? What are its characteristics? Briefly describe the types of cloud computing.** *[Senior Officer IT (Job ID: 10225) Date: 22-05-2026 (ET: N/A)]*
+
+Answer: Cloud computing delivers computing resources — compute, storage, networking, databases and software — as an on-demand service over the internet, billed by usage.
+
+   Five essential characteristics (the NIST definition)
+   - On-demand self-service — a user provisions resources without contacting a person.
+   - Broad network access — available over the network from any standard device.
+   - Resource pooling — the provider's resources serve many customers, assigned and reassigned dynamically.
+   - Rapid elasticity — capacity scales out and back in quickly, appearing unlimited to the customer.
+   - Measured service — usage is metered, so billing matches consumption exactly.
+
+   Types by SERVICE MODEL
+   - IaaS — rents virtual machines, storage and networks. Examples: AWS EC2, Azure VMs.
+   - PaaS — provides a ready platform for developing and deploying applications. Examples: Google App Engine, Heroku.
+   - SaaS — delivers finished software over the browser. Examples: Gmail, Salesforce.
+
+   Types by DEPLOYMENT MODEL
+   - Public cloud — owned by a provider and shared by many customers. Cheapest and most elastic. Examples: AWS, Azure, GCP.
+   - Private cloud — dedicated to one organization, on-premises or hosted. Most control and security, highest cost.
+   - Hybrid cloud — combines public and private, keeping sensitive data private while bursting to public capacity when demand rises.
+   - Community cloud — shared by several organizations with common requirements, such as a group of banks or government agencies.
+
+   What a cloud is made of
+   ![Cloud computing architecture showing the client-side front end, the provider-side back end with its servers, storage and management services, and the internet connecting the two](images/cloud-architecture-gfg.png)
+
+   *Five essential characteristics define a cloud: **on-demand self-service**, **broad network access**, **resource pooling**, **rapid elasticity** and **measured service**. Four deployment types: **public**, **private**, **hybrid** and **community**. (Diagram: GeeksforGeeks, "Architecture of Cloud Computing".)*
+
+4. **What is cloud computing? Why is it used? State the difference between cloud storage and traditional storage.** *[Combined Bank Officer (IT) 09.05.2026 debug it (ET: N/A)]*
 
 Answer: Cloud computing is the delivery of computing services — servers, storage, databases, networking and software — over the internet on a pay-as-you-go basis, instead of owning and maintaining physical hardware.
 
@@ -799,63 +888,7 @@ Answer: Cloud computing is the delivery of computing services — servers, stora
 
    ***Cloud computing** is the whole service — compute, storage, network, platform, software — delivered on demand over the internet. **Cloud storage** is just one part of it: data kept on the provider's disks and reached over the network. Every cloud storage service is cloud computing; most cloud computing is more than storage. (Diagram: GeeksforGeeks, "Architecture of Cloud Computing".)*
 
-2. **What is Cloud Computing? What are its characteristics? Briefly describe the types of cloud computing.** *[Senior Officer IT (Job ID: 10225) Date: 22-05-2026 (ET: N/A)]*
-
-Answer: Cloud computing delivers computing resources — compute, storage, networking, databases and software — as an on-demand service over the internet, billed by usage.
-
-   Five essential characteristics (the NIST definition)
-   - On-demand self-service — a user provisions resources without contacting a person.
-   - Broad network access — available over the network from any standard device.
-   - Resource pooling — the provider's resources serve many customers, assigned and reassigned dynamically.
-   - Rapid elasticity — capacity scales out and back in quickly, appearing unlimited to the customer.
-   - Measured service — usage is metered, so billing matches consumption exactly.
-
-   Types by SERVICE MODEL
-   - IaaS — rents virtual machines, storage and networks. Examples: AWS EC2, Azure VMs.
-   - PaaS — provides a ready platform for developing and deploying applications. Examples: Google App Engine, Heroku.
-   - SaaS — delivers finished software over the browser. Examples: Gmail, Salesforce.
-
-   Types by DEPLOYMENT MODEL
-   - Public cloud — owned by a provider and shared by many customers. Cheapest and most elastic. Examples: AWS, Azure, GCP.
-   - Private cloud — dedicated to one organization, on-premises or hosted. Most control and security, highest cost.
-   - Hybrid cloud — combines public and private, keeping sensitive data private while bursting to public capacity when demand rises.
-   - Community cloud — shared by several organizations with common requirements, such as a group of banks or government agencies.
-
-   What a cloud is made of
-   ![Cloud computing architecture showing the client-side front end, the provider-side back end with its servers, storage and management services, and the internet connecting the two](images/cloud-architecture-gfg.png)
-
-   *Five essential characteristics define a cloud: **on-demand self-service**, **broad network access**, **resource pooling**, **rapid elasticity** and **measured service**. Four deployment types: **public**, **private**, **hybrid** and **community**. (Diagram: GeeksforGeeks, "Architecture of Cloud Computing".)*
-
-3. **Explain cloud computing and evaluate its advantages and disadvantages.** *[NPCBL Sub Assistant Engineer: Cyber Security Analyst Date: 11 July 2026 (ET: N/A)]*
-
-Answer: Cloud computing means using computing resources — servers, storage, databases, networking and software — over the internet, provided on demand and paid for by usage, rather than owning the physical infrastructure.
-
-   Advantages
-   - Cost efficiency — capital expenditure on hardware becomes an operating expense; pay only for what is used.
-   - Scalability and elasticity — resources expand during a peak and shrink afterwards, within minutes.
-   - Global accessibility — reachable from anywhere, on any device with a connection.
-   - Automatic maintenance — patching, upgrades and hardware replacement are the provider's responsibility.
-   - Reliability and disaster recovery — data is replicated across regions, and major providers offer 99.9%+ availability SLAs.
-   - Speed to market — a full environment is ready in minutes rather than after weeks of procurement.
-   - Collaboration — teams work on shared data simultaneously from different locations.
-
-   Disadvantages
-   - Internet dependency — no connectivity means no access, a serious constraint where the network is unreliable.
-   - Security and privacy risk — sensitive data resides on third-party infrastructure, exposed to breaches and insider threats.
-   - Limited control — the customer cannot touch the hardware and, in SaaS, cannot even choose the software version.
-   - Vendor lock-in — proprietary services make migrating to another provider expensive and technically hard.
-   - Downtime risk — a provider outage affects every customer at once.
-   - Compliance and data sovereignty — data may be stored abroad, which some regulations prohibit.
-   - Long-term cost — for a steady, predictable workload, owning hardware can eventually be cheaper.
-
-   - Overall evaluation: the cloud is clearly advantageous for variable, growing or geographically distributed workloads. For stable, highly regulated workloads with predictable capacity, a private or hybrid model is usually the better fit.
-
-   The architecture behind the benefits
-   ![Cloud computing architecture with front end, back end and the connecting network](images/cloud-architecture-gfg.png)
-
-   *Advantages: no capital cost, elastic capacity, access from anywhere, managed backup and disaster recovery, automatic updates. Disadvantages: needs constant connectivity, raises data-sovereignty and privacy questions, creates vendor lock-in, and gives you less control over the underlying hardware. (Diagram: GeeksforGeeks, "Architecture of Cloud Computing".)*
-
-4. **(খ) Cloud computing কী? উহার বৈশিষ্ট্য ও সুবিধা বর্ণনা করুন ।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 compact it 616 (ET: N/A)]*
+5. **(খ) Cloud computing কী? উহার বৈশিষ্ট্য ও সুবিধা বর্ণনা করুন ।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 compact it 616 (ET: N/A)]*
 
 Answer: Cloud computing is the on-demand delivery of computing services — servers, storage, databases, networking, software and analytics — over the internet, charged according to usage.
 
@@ -881,30 +914,6 @@ Answer: Cloud computing is the on-demand delivery of computing services — serv
    ![The front end and back end of a cloud computing system joined by the network](images/cloud-architecture-gfg.png)
 
    *বৈশিষ্ট্য — চাহিদামতো সেবা, যেকোনো জায়গা থেকে প্রবেশাধিকার, সম্পদের সম্মিলিত ব্যবহার, দ্রুত সম্প্রসারণ-সংকোচন এবং ব্যবহার অনুযায়ী বিল। সুবিধা — প্রাথমিক বিনিয়োগ লাগে না, রক্ষণাবেক্ষণের ঝামেলা নেই, স্বয়ংক্রিয় ব্যাকআপ, এবং যেকোনো সময় ক্ষমতা বাড়ানো যায়। (Diagram: GeeksforGeeks, "Architecture of Cloud Computing".)*
-
-5. **What is Cloud Computing? Write its adventages and Disadventages?** *[NPCBL Junior Assistant Manager (ICT) 2022 compact it 642 (ET: BUET)]*
-
-Answer: Cloud computing is the delivery of IT resources — computing power, storage, databases and software — over the internet, on demand and billed by usage, instead of owning physical servers.
-
-   Advantages
-   - Low upfront cost, since no hardware has to be purchased.
-   - Elastic scaling — capacity follows demand within minutes.
-   - Accessible from anywhere with an internet connection.
-   - Automatic updates and maintenance by the provider.
-   - Strong disaster recovery through multi-region replication.
-   - Rapid deployment of new services and environments.
-   - Easy collaboration on shared data across locations.
-
-   Disadvantages
-   - Requires a reliable internet connection at all times.
-   - Data security and privacy depend on the provider.
-   - Limited control over the infrastructure and software versions.
-   - Vendor lock-in makes switching providers costly.
-   - A provider outage takes down all its customers together.
-   - Ongoing subscription cost can exceed the cost of owning hardware over many years.
-   - Legal and compliance risk when data is stored in another country.
-
-   - Practical guidance: use the cloud for variable or fast-growing workloads, and keep highly sensitive or strictly regulated data in a private or hybrid arrangement.
 
 6. **Describe the cloud base database briefly.** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 compact it 677 (ET: N/A)]*
 
@@ -932,30 +941,33 @@ Answer: A cloud database is a database that runs on cloud infrastructure and is 
    - Vendor lock-in, especially with proprietary engines such as DynamoDB or BigQuery.
    - Ongoing cost grows with data volume and query traffic.
 
-7. **A server processes 2 million requests per day, with each request generating 1 KB of data. An additional 20% storage overhead is required for metadata and indexing. If the system maintains 3 copies of the data for redundancy, calculate the total storage capacity required to store the data for 30 days.** *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
+7. **What is Cloud Computing? Write its adventages and Disadventages?** *[NPCBL Junior Assistant Manager (ICT) 2022 compact it 642 (ET: BUET)]*
 
-   Answer: The total storage capacity required for 30 days is **216 GB** (using decimal units, $1\text{ GB} = 10^6\text{ KB}$; or about **206 GiB** in binary units).
+Answer: Cloud computing is the delivery of IT resources — computing power, storage, databases and software — over the internet, on demand and billed by usage, instead of owning physical servers.
 
-   ![Diagram of a cloud storage system showing client applications storing data across redundant cloud storage servers over the internet](images/cloud-storage-gfg.webp)
+   Advantages
+   - Low upfront cost, since no hardware has to be purchased.
+   - Elastic scaling — capacity follows demand within minutes.
+   - Accessible from anywhere with an internet connection.
+   - Automatic updates and maintenance by the provider.
+   - Strong disaster recovery through multi-region replication.
+   - Rapid deployment of new services and environments.
+   - Easy collaboration on shared data across locations.
 
-   *Redundant cloud storage systems keep multiple copies of user data across servers. (Diagram: GeeksforGeeks, "Cloud Storage".)*
+   Disadvantages
+   - Requires a reliable internet connection at all times.
+   - Data security and privacy depend on the provider.
+   - Limited control over the infrastructure and software versions.
+   - Vendor lock-in makes switching providers costly.
+   - A provider outage takes down all its customers together.
+   - Ongoing subscription cost can exceed the cost of owning hardware over many years.
+   - Legal and compliance risk when data is stored in another country.
 
-   Step-by-Step Calculation
-   - **Step 1 — Daily raw data:**
-     - Requests per day $= 2,000,000$
-     - Data per request $= 1\text{ KB}$
-     - $\text{Daily raw data} = 2,000,000 \times 1\text{ KB} = 2,000,000\text{ KB} = 2\text{ GB}$ *(since $10^6\text{ KB} = 1\text{ GB}$)*
-   - **Step 2 — Raw data for 30 days:**
-     - $\text{30-day raw data} = 2\text{ GB/day} \times 30\text{ days} = 60\text{ GB}$
-   - **Step 3 — Add 20% metadata and indexing overhead:**
-     - $\text{Data with overhead} = 60\text{ GB} + (0.20 \times 60\text{ GB}) = 60 \times 1.20 = 72\text{ GB}$
-   - **Step 4 — Multiply by 3 for redundancy (3 copies):**
-     - $\text{Total storage required} = 72\text{ GB} \times 3 = \mathbf{216\text{ GB}}$
-
-   Points to note
-   - In binary storage units ($1\text{ GiB} = 1024^2\text{ KB}$), $216,000,000\text{ KB} \div 1,048,576 \approx 205.99\text{ GiB}$ ($pprox 206\text{ GiB}$). Writing `216 GB` with the decimal conversion shown is standard in system design exams.
+   - Practical guidance: use the cloud for variable or fast-growing workloads, and keep highly sensitive or strictly regulated data in a private or hybrid arrangement.
 
 ## Cluster, Grid & Distributed Computing (4)
+
+### Previous Year Questions (4)
 
 1. **(ক) উদাহরণসহ distributed এবং centralized computing -এর সংজ্ঞা লিখুন।** *[প্রাসঙ্গিক টেকনিক্যাল, বিষয় কোড: ১০৫, মান: ৮০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
 
@@ -1107,7 +1119,62 @@ Answer: Distributed processing means dividing a computing task among several com
 
 ## Scalability (Horizontal & Vertical Scaling) (3)
 
-1. **Server rack digram to draw horizontal and vertical scalling.** *[RPGCL Assistant Manager (ICT) 2022 compact it 655 (ET: BUET)]*
+### Previous Year Questions (3)
+
+1. **Suppose ICB's server traffic increases from 10,000 to 50,000 hits, but ICB does not migrate to the cloud. Discuss the possible consequences from both the business and technical perspectives.** *[ICB Securities Trading Company Limited Assistant Programmer 27.06.2026 debug it (ET: N/A)]*
+
+    Answer: On-premises servers are sized for a fixed capacity, so a 5x jump in traffic with no cloud elasticity to fall back on hits both the business and the technical side hard.
+
+    Business perspective
+    - Investors could face slow order placement or failed trades during peak trading hours, which means lost trading opportunities, unhappy clients and reputational damage for ICB.
+    - Buying and setting up new on-premises servers takes weeks to months of procurement, unlike cloud servers that scale in minutes — so ICB loses business while it waits.
+    - Downtime during high-traffic periods can also invite regulatory scrutiny, since ICB deals directly with securities trading.
+
+    Technical perspective
+    - Fixed hardware gets overloaded — CPU, RAM and network bandwidth run out, causing high latency, timeouts and possible server crashes.
+    - No auto-scaling exists on-premises, so the system cannot add capacity on its own the way a cloud platform does.
+    - The database layer also feels the load — more concurrent connections and queries can exhaust the connection pool and slow down every request.
+    - A sudden, large traffic spike is also harder to tell apart from a DDoS attack without cloud-based traffic filtering, adding a security risk on top of the performance problem.
+
+   How extra traffic is absorbed
+   ![Incoming requests distributed by a load balancer across a pool of servers that can be grown or shrunk as traffic changes](images/load-balancer-gfg.webp)
+
+   ***Horizontal scaling (scale out)** adds more machines behind a load balancer — effectively unlimited, and a failed node simply drops out of the pool. **Vertical scaling (scale up)** makes one machine bigger — simpler, but bounded by the largest machine available and still a single point of failure. For a jump from 10,000 to 50,000 hits, horizontal scaling with auto-scaling is the standard answer. (Diagram: GeeksforGeeks, "Load Balancing".)*
+
+2. **Difference between elasticity and scalability of resources in the cloud.** *[BDCCL Assistant Manager (Cloud) 14.10.2022 compact it 749 (ET: N/A)]*
+
+Answer: Both describe growth of capacity, but scalability is about long-term CAPABILITY while elasticity is about short-term AUTOMATIC adjustment.
+
+   Scalability
+   - The ability of a system to handle a growing workload by adding resources.
+   - Usually planned and often manual, responding to predicted long-term growth.
+   - Two forms: vertical (a bigger machine) and horizontal (more machines).
+   - Example: a bank expects 50% more customers next year, so it plans to add servers over the coming months.
+
+   Elasticity
+   - The ability to automatically add and REMOVE resources in real time as demand rises and falls.
+   - Fully automatic, driven by monitoring rules such as "if CPU exceeds 70% for 5 minutes, add an instance".
+   - Includes shrinking back, which pure scalability does not.
+   - Example: an e-commerce site automatically runs 20 servers during an Eid sale and drops back to 4 servers the next week.
+
+   | Point | Scalability | Elasticity |
+   |---|---|---|
+   | Definition | Capability to grow with demand | Automatic real-time expansion and contraction |
+   | Direction | Mainly one way — grow | Both ways — grow and shrink |
+   | Timing | Planned, long term | Immediate, short term |
+   | Trigger | Human decision or capacity planning | Automated monitoring rules |
+   | Cost effect | Capacity is retained and paid for | Pay only for what is running at that moment |
+   | Applies to | Both on-premises and cloud | Essentially a cloud property |
+
+   - Relationship: elasticity requires scalability. A system must be scalable before it can be made elastic, but a scalable system is not automatically elastic.
+   - AWS Auto Scaling Groups, Azure Virtual Machine Scale Sets and Kubernetes Horizontal Pod Autoscaler are elasticity mechanisms.
+
+   Scaling and elasticity
+   ![A load balancer spreading incoming requests across several identical backend servers, so more servers can be added to carry more traffic](images/load-balancer-gfg.webp)
+
+   ***Scalability** is the **capability** of growing — adding servers (horizontal) or a bigger server (vertical) when demand rises. **Elasticity** is doing that **automatically and in both directions**, so capacity follows demand minute by minute and shrinks again afterwards. Scalability is the ability; elasticity is the automation of it. (Diagram: GeeksforGeeks, "Load Balancing".)*
+
+3. **Server rack digram to draw horizontal and vertical scalling.** *[RPGCL Assistant Manager (ICT) 2022 compact it 655 (ET: BUET)]*
 
 Answer: Vertical scaling makes ONE server bigger; horizontal scaling adds MORE servers.
 
@@ -1151,60 +1218,9 @@ Answer: Vertical scaling makes ONE server bigger; horizontal scaling adds MORE s
 
    - Cloud platforms favour horizontal scaling because it is elastic — instances are added automatically during a traffic peak and removed afterwards.
 
-2. **Difference between elasticity and scalability of resources in the cloud.** *[BDCCL Assistant Manager (Cloud) 14.10.2022 compact it 749 (ET: N/A)]*
-
-Answer: Both describe growth of capacity, but scalability is about long-term CAPABILITY while elasticity is about short-term AUTOMATIC adjustment.
-
-   Scalability
-   - The ability of a system to handle a growing workload by adding resources.
-   - Usually planned and often manual, responding to predicted long-term growth.
-   - Two forms: vertical (a bigger machine) and horizontal (more machines).
-   - Example: a bank expects 50% more customers next year, so it plans to add servers over the coming months.
-
-   Elasticity
-   - The ability to automatically add and REMOVE resources in real time as demand rises and falls.
-   - Fully automatic, driven by monitoring rules such as "if CPU exceeds 70% for 5 minutes, add an instance".
-   - Includes shrinking back, which pure scalability does not.
-   - Example: an e-commerce site automatically runs 20 servers during an Eid sale and drops back to 4 servers the next week.
-
-   | Point | Scalability | Elasticity |
-   |---|---|---|
-   | Definition | Capability to grow with demand | Automatic real-time expansion and contraction |
-   | Direction | Mainly one way — grow | Both ways — grow and shrink |
-   | Timing | Planned, long term | Immediate, short term |
-   | Trigger | Human decision or capacity planning | Automated monitoring rules |
-   | Cost effect | Capacity is retained and paid for | Pay only for what is running at that moment |
-   | Applies to | Both on-premises and cloud | Essentially a cloud property |
-
-   - Relationship: elasticity requires scalability. A system must be scalable before it can be made elastic, but a scalable system is not automatically elastic.
-   - AWS Auto Scaling Groups, Azure Virtual Machine Scale Sets and Kubernetes Horizontal Pod Autoscaler are elasticity mechanisms.
-
-   Scaling and elasticity
-   ![A load balancer spreading incoming requests across several identical backend servers, so more servers can be added to carry more traffic](images/load-balancer-gfg.webp)
-
-   ***Scalability** is the **capability** of growing — adding servers (horizontal) or a bigger server (vertical) when demand rises. **Elasticity** is doing that **automatically and in both directions**, so capacity follows demand minute by minute and shrinks again afterwards. Scalability is the ability; elasticity is the automation of it. (Diagram: GeeksforGeeks, "Load Balancing".)*
-
-3. **Suppose ICB's server traffic increases from 10,000 to 50,000 hits, but ICB does not migrate to the cloud. Discuss the possible consequences from both the business and technical perspectives.** *[ICB Securities Trading Company Limited Assistant Programmer 27.06.2026 debug it (ET: N/A)]*
-
-    Answer: On-premises servers are sized for a fixed capacity, so a 5x jump in traffic with no cloud elasticity to fall back on hits both the business and the technical side hard.
-
-    Business perspective
-    - Investors could face slow order placement or failed trades during peak trading hours, which means lost trading opportunities, unhappy clients and reputational damage for ICB.
-    - Buying and setting up new on-premises servers takes weeks to months of procurement, unlike cloud servers that scale in minutes — so ICB loses business while it waits.
-    - Downtime during high-traffic periods can also invite regulatory scrutiny, since ICB deals directly with securities trading.
-
-    Technical perspective
-    - Fixed hardware gets overloaded — CPU, RAM and network bandwidth run out, causing high latency, timeouts and possible server crashes.
-    - No auto-scaling exists on-premises, so the system cannot add capacity on its own the way a cloud platform does.
-    - The database layer also feels the load — more concurrent connections and queries can exhaust the connection pool and slow down every request.
-    - A sudden, large traffic spike is also harder to tell apart from a DDoS attack without cloud-based traffic filtering, adding a security risk on top of the performance problem.
-
-   How extra traffic is absorbed
-   ![Incoming requests distributed by a load balancer across a pool of servers that can be grown or shrunk as traffic changes](images/load-balancer-gfg.webp)
-
-   ***Horizontal scaling (scale out)** adds more machines behind a load balancer — effectively unlimited, and a failed node simply drops out of the pool. **Vertical scaling (scale up)** makes one machine bigger — simpler, but bounded by the largest machine available and still a single point of failure. For a jump from 10,000 to 50,000 hits, horizontal scaling with auto-scaling is the standard answer. (Diagram: GeeksforGeeks, "Load Balancing".)*
-
 ## Edge Computing & Fog Computing (2)
+
+### Previous Year Questions (2)
 
 1. **What is the need of edge server?** *[Bangladesh Oil Gas Mineral Corporation (PetroBangla) Assistant Manager (CSE/IT) 31.06.2024 compact it 1455 (ET: BUET)]*
 
@@ -1224,7 +1240,6 @@ Answer: An edge server is a computing node placed close to where the data is pro
             ^                                              |
             +------------ every response -----------------+
             high latency, huge bandwidth use, fails if the link drops
-
 
                         WITH an edge server
    IoT devices / sensors <----> EDGE SERVER  (at the site)
@@ -1270,6 +1285,8 @@ Answer: Edge computing is a distributed model in which data is processed near th
 
 ## Virtualization & Resource Allocation (1)
 
+### Previous Year Questions (1)
+
 1. **A physical server has 32 CPU cores, 96\text{ GB} RAM, and 4\text{ TB} storage. Each virtual machine (VM) requires 4 CPU cores, 16\text{ GB} RAM, and 500\text{ GB} storage. Calculate the maximum number of VMs that can be hosted on the server without overcommitting resources. Identify which hardware resource limits the number of VMs.** *[Officer (IT) 31 Jul 2026 bscs 02 (ET: N/A)]*
 
 Answer:
@@ -1308,6 +1325,8 @@ Answer:
    - Note that RAM is the one resource hypervisors overcommit most cautiously, because unlike CPU time it cannot be time-shared without heavy swapping.
 
 ## High Availability & System Redundancy (1)
+
+### Previous Year Questions (1)
 
 1. **High-Availability Design: [BSCCPL AME 21-08-2026 (BUET)] A submarine cable operator wants to ensure that a DNS service remains available even if one physical server fails. where VM/container technology helps and where network redundancy is required.**
 
@@ -1368,6 +1387,8 @@ Answer: High availability means the service keeps running even when a component 
    *High availability is built from three ideas: **redundancy** (no component without a twin), **failure detection** (health checks), and **automatic failover** (traffic rerouted before users notice). The load balancer provides all three for the server tier; equivalents exist for links, power and sites. (Diagram: GeeksforGeeks, "Load Balancing".)*
 
 ## Cloud Security & Compliance (1)
+
+### Previous Year Questions (1)
 
 1. **How do assessment and audit reports help detect vulnerabilities and ensure compliance to cloud security posture?** *[Bangladesh Satellite Company Limited Assistant Engineer (CSE) 23.08.2025 compact it 1431 (ET: BUET)]*
 

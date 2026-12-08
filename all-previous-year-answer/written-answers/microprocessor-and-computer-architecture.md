@@ -3,25 +3,45 @@
 
 - [Microprocessor Architecture & Functions (38)](#microprocessor-architecture--functions-38)
   - [Microprocessor vs Microcontroller (6)](#microprocessor-vs-microcontroller-6)
+    - [Previous Year Questions (6)](#previous-year-questions-6)
   - [Registers & Flag Register (6)](#registers--flag-register-6)
+    - [Previous Year Questions (6)](#previous-year-questions-6-1)
   - [CPU, ALU & Control Unit (5)](#cpu-alu--control-unit-5)
+    - [Previous Year Questions (5)](#previous-year-questions-5)
   - [Microprocessor Definition & Functions (4)](#microprocessor-definition--functions-4)
+    - [Previous Year Questions (4)](#previous-year-questions-4)
   - [Bus Architecture (System/Data/USB) (4)](#bus-architecture-systemdatausb-4)
+    - [Previous Year Questions (4)](#previous-year-questions-4-1)
   - [Bit-Width & Speed Comparisons (4)](#bit-width--speed-comparisons-4)
+    - [Previous Year Questions (4)](#previous-year-questions-4-2)
   - [GPU (3)](#gpu-3)
+    - [Previous Year Questions (3)](#previous-year-questions-3)
   - [I/O & Peripheral Interfacing (DMA, PPI, SPI) (3)](#io--peripheral-interfacing-dma-ppi-spi-3)
+    - [Previous Year Questions (3)](#previous-year-questions-3-1)
   - [8086/8088 Architecture (2)](#80868088-architecture-2)
+    - [Previous Year Questions (2)](#previous-year-questions-2)
   - [Cache Memory (1)](#cache-memory-1)
+    - [Previous Year Questions (1)](#previous-year-questions-1)
 - [Memory Hierarchy & Storage (27)](#memory-hierarchy--storage-27)
+  - [Previous Year Questions (27)](#previous-year-questions-27)
 - [RAID Architecture & Storage (16)](#raid-architecture--storage-16)
+  - [Previous Year Questions (16)](#previous-year-questions-16)
 - [Cache Memory (15)](#cache-memory-15)
+  - [Previous Year Questions (15)](#previous-year-questions-15)
 - [Secondary Storage (HDD vs SSD) (10)](#secondary-storage-hdd-vs-ssd-10)
+  - [Previous Year Questions (10)](#previous-year-questions-10)
 - [Instruction Pipelining & Hazards (9)](#instruction-pipelining--hazards-9)
+  - [Previous Year Questions (9)](#previous-year-questions-9)
 - [Assembly Language & Addressing Modes (8)](#assembly-language--addressing-modes-8)
+  - [Previous Year Questions (8)](#previous-year-questions-8)
 - [CPU Performance & Instruction Cycle (8)](#cpu-performance--instruction-cycle-8)
+  - [Previous Year Questions (8)](#previous-year-questions-8-1)
 - [Multi-Core & Multi-Threading (5)](#multi-core--multi-threading-5)
+  - [Previous Year Questions (5)](#previous-year-questions-5-1)
 - [RISC vs CISC Architecture (4)](#risc-vs-cisc-architecture-4)
+  - [Previous Year Questions (4)](#previous-year-questions-4-3)
 - [8085 Microprocessor & Edge Computing (3)](#8085-microprocessor--edge-computing-3)
+  - [Previous Year Questions (3)](#previous-year-questions-3-2)
 
 <!-- TOC END -->
 
@@ -29,10 +49,50 @@
 
 ## Microprocessor Architecture & Functions (38)
 
-
 ### Microprocessor vs Microcontroller (6)
 
-1. **What exactly is a microcontroller? What distinguishes a microprocessor from a microcontroller? Mention the differences between RISC and CISC microprocessors.** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 323 (ET: BIBM)]*
+#### Previous Year Questions (6)
+
+1. **Differentiate between a microprocessor and a microcontroller.** *[BUET Msc 03.10.2026 compact it 1465 (ET: BUET)]*
+
+   Answer: Both contain a CPU, but a **microprocessor is only the CPU**, while a **microcontroller is a whole small computer on one chip**.
+
+   ```
+   MICROPROCESSOR                       MICROCONTROLLER
+   +--------------+                     +----------------------------------+
+   |     CPU      |                     |  CPU   RAM   ROM/Flash           |
+   +--------------+                     |  Timers  I/O ports  ADC          |
+      |   |   |                         |  Serial port  Interrupt ctrl     |
+      v   v   v                         +----------------------------------+
+    RAM ROM I/O   <- all EXTERNAL chips      everything on ONE chip
+   ```
+
+| Point | **Microprocessor** | **Microcontroller** |
+|---|---|---|
+| **Definition** | the **CPU on a single chip** | **CPU + RAM + ROM + I/O + timers** on a single chip |
+| Also called | the "brain" of a computer | a "computer on a chip", or an embedded controller |
+| **Memory and I/O** | **external** chips are required | **built in** |
+| Purpose | **general purpose** — runs any program | **a specific, fixed task** |
+| **Architecture** | usually **Von Neumann** (one bus, shared code and data memory) | usually **Harvard** (separate code and data buses, so fetch and execute overlap) |
+| **Speed** | high — GHz range | lower — typically MHz |
+| **Cost** | higher, and the external chips add more | **lower** — one chip is the whole system |
+| **Power** | higher | **very low**; usually has sleep modes |
+| Instruction set | large and complex (CISC) | small and simple, often RISC |
+| Bit width | 32 or 64 bit | 8, 16 or 32 bit |
+| Operating system | normally runs one (Windows, Linux) | usually **bare metal** or a small RTOS |
+| Board size | large — needs a motherboard | tiny — often the whole product |
+| **Example** | Intel Core i7, AMD Ryzen — in a **laptop** | 8051, AVR, PIC, ARM Cortex-M, ESP32 — in a **washing machine**, a microwave, a car's engine controller |
+
+   The difference that explains all the others
+   - A microprocessor is built for **maximum performance on unknown future work**, so it is fast, expensive, power-hungry and needs outside memory.
+   - A microcontroller is built for **one known job, cheaply and reliably**, so it trades speed for **integration, low cost and low power**.
+
+   Points to note
+   - The Harvard architecture is not a detail: separate instruction and data buses let a microcontroller **fetch the next instruction while executing the current one**, which is why an 8-bit controller at 16 MHz can still meet real-time deadlines.
+   - A **Raspberry Pi** uses a microprocessor and boots Linux; an **Arduino** uses a microcontroller and runs one program forever. That pair is the clearest everyday illustration.
+   - Modern **SoCs** (System on Chip) blur the line — a phone chip has a powerful CPU *plus* GPU, memory controller and radios on one die.
+
+2. **What exactly is a microcontroller? What distinguishes a microprocessor from a microcontroller? Mention the differences between RISC and CISC microprocessors.** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 323 (ET: BIBM)]*
 
 Answer: What a microcontroller is
    - A `microcontroller (MCU)` is a complete small computer on a single chip. It contains a CPU, `RAM`, `ROM/Flash`, `I/O ports`, `timers`, `ADC` and serial interfaces, all in one package.
@@ -89,7 +149,7 @@ Answer: What a microcontroller is
 
    *A **microprocessor** is only the CPU: memory, timers and I/O are separate chips on a board around it, which makes the system powerful and expandable. A **microcontroller** puts CPU, RAM, ROM, timers, I/O ports and ADC on **one** chip — less powerful, but cheap, small and low-power, which is why it runs washing machines and not desktops. (Diagram: GeeksforGeeks, "Basic Computer Components".)*
 
-2. **(ক) Microprocessor এবং Microcontroller এর মাঝে দুইটি পার্থক্য লিখুন।** *[প্রাসঙ্গিক টেকনিক্যাল, বিষয় কোড: ১০৫, মান: ৮০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
+3. **(ক) Microprocessor এবং Microcontroller এর মাঝে দুইটি পার্থক্য লিখুন।** *[প্রাসঙ্গিক টেকনিক্যাল, বিষয় কোড: ১০৫, মান: ৮০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
 
 Answer: (Answered in English, as required for IT topics.) A `microprocessor` contains only the CPU — the ALU, control unit and registers. A `microcontroller` contains the CPU `plus` memory, I/O ports and timers, all on one chip.
 
@@ -137,7 +197,7 @@ Answer: (Answered in English, as required for IT topics.) A `microprocessor` con
 
    - The simplest way to say it in an exam: a `microprocessor is the brain and needs a body built around it`; a `microcontroller is brain plus body already on one chip`.
 
-3. **Difference between Microprocessor and Microcontroller.** *[SPCBL Assistant Maintenance Engineer 20.11.2021 compact it 870 (ET: N/A)]*
+4. **Difference between Microprocessor and Microcontroller.** *[SPCBL Assistant Maintenance Engineer 20.11.2021 compact it 870 (ET: N/A)]*
 
 Answer: A `microprocessor` contains only the CPU — the ALU, control unit and registers. A `microcontroller` contains the CPU together with memory, I/O ports and timers on the same chip.
 
@@ -188,7 +248,7 @@ Answer: A `microprocessor` contains only the CPU — the ALU, control unit and r
 
    *Microprocessor = **CPU alone** (a computer on a board); microcontroller = **a whole computer on a chip**. (Diagram: GeeksforGeeks, "Basic Computer Components".)*
 
-4. **Microcontroller এবং Microprocessor এর মধ্যে Hardware Related পার্থক্য গুলো লিখুন।** *[NWPGCL Assistant Manager(ICT) 2020 compact it 1041 (ET: DPI)]*
+5. **Microcontroller এবং Microprocessor এর মধ্যে Hardware Related পার্থক্য গুলো লিখুন।** *[NWPGCL Assistant Manager(ICT) 2020 compact it 1041 (ET: DPI)]*
 
 Answer: (Answered in English, as required for IT topics.) The hardware differences all follow from one fact: a `microprocessor` is only a CPU, while a `microcontroller` has the CPU plus memory, I/O and timers on the same chip.
 
@@ -265,7 +325,7 @@ Answer: (Answered in English, as required for IT topics.) The hardware differenc
 
     - One line for the exam: the microprocessor is `a CPU that needs a system built around it`, and the microcontroller is `a whole system already on one chip`.
 
-5. **Difference between microprocessor and micro-controller.** *[Multiple Ministry Assistant Programmer 2017 compact it 1233 (ET: N/A)]*
+6. **Difference between microprocessor and micro-controller.** *[Multiple Ministry Assistant Programmer 2017 compact it 1233 (ET: N/A)]*
 
 Answer: A `microprocessor` contains only the CPU — the ALU, control unit and registers. A `microcontroller` contains the CPU together with memory, I/O ports and timers on the same chip.
 
@@ -311,47 +371,9 @@ Answer: A `microprocessor` contains only the CPU — the ALU, control unit and r
 
     - The clearest one-line statement: a `microprocessor is the brain alone and needs a body built around it`; a `microcontroller is brain plus body already on a single chip`.
 
-6. **Differentiate between a microprocessor and a microcontroller.** *[BUET Msc 03.10.2026 compact it 1465 (ET: BUET)]*
-
-
-   Answer: Both contain a CPU, but a **microprocessor is only the CPU**, while a **microcontroller is a whole small computer on one chip**.
-
-   ```
-   MICROPROCESSOR                       MICROCONTROLLER
-   +--------------+                     +----------------------------------+
-   |     CPU      |                     |  CPU   RAM   ROM/Flash           |
-   +--------------+                     |  Timers  I/O ports  ADC          |
-      |   |   |                         |  Serial port  Interrupt ctrl     |
-      v   v   v                         +----------------------------------+
-    RAM ROM I/O   <- all EXTERNAL chips      everything on ONE chip
-   ```
-
-| Point | **Microprocessor** | **Microcontroller** |
-|---|---|---|
-| **Definition** | the **CPU on a single chip** | **CPU + RAM + ROM + I/O + timers** on a single chip |
-| Also called | the "brain" of a computer | a "computer on a chip", or an embedded controller |
-| **Memory and I/O** | **external** chips are required | **built in** |
-| Purpose | **general purpose** — runs any program | **a specific, fixed task** |
-| **Architecture** | usually **Von Neumann** (one bus, shared code and data memory) | usually **Harvard** (separate code and data buses, so fetch and execute overlap) |
-| **Speed** | high — GHz range | lower — typically MHz |
-| **Cost** | higher, and the external chips add more | **lower** — one chip is the whole system |
-| **Power** | higher | **very low**; usually has sleep modes |
-| Instruction set | large and complex (CISC) | small and simple, often RISC |
-| Bit width | 32 or 64 bit | 8, 16 or 32 bit |
-| Operating system | normally runs one (Windows, Linux) | usually **bare metal** or a small RTOS |
-| Board size | large — needs a motherboard | tiny — often the whole product |
-| **Example** | Intel Core i7, AMD Ryzen — in a **laptop** | 8051, AVR, PIC, ARM Cortex-M, ESP32 — in a **washing machine**, a microwave, a car's engine controller |
-
-   The difference that explains all the others
-   - A microprocessor is built for **maximum performance on unknown future work**, so it is fast, expensive, power-hungry and needs outside memory.
-   - A microcontroller is built for **one known job, cheaply and reliably**, so it trades speed for **integration, low cost and low power**.
-
-   Points to note
-   - The Harvard architecture is not a detail: separate instruction and data buses let a microcontroller **fetch the next instruction while executing the current one**, which is why an 8-bit controller at 16 MHz can still meet real-time deadlines.
-   - A **Raspberry Pi** uses a microprocessor and boots Linux; an **Arduino** uses a microcontroller and runs one program forever. That pair is the clearest everyday illustration.
-   - Modern **SoCs** (System on Chip) blur the line — a phone chip has a powerful CPU *plus* GPU, memory controller and radios on one die.
-
 ### Registers & Flag Register (6)
+
+#### Previous Year Questions (6)
 
 1. **Flag Register কী? Intel 8086 Microprocessor-এর Control Flag গুলোর কাজ লিখুন।** *[DESCO Sub-Assistant Engineer (CSE) 16.09.2022 compact it 697 (ET: DPI)]*
 
@@ -678,6 +700,8 @@ Answer: The question describes `two separate operations`, so the flags must be r
     - These flags are what conditional jumps test — `JZ` (jump if zero), `JNZ`, `JPE` (jump if parity even), `JPO`, `JC`, `JNC` — which is how loops and `if` statements are built in machine code.
 
 ### CPU, ALU & Control Unit (5)
+
+#### Previous Year Questions (5)
 
 1. **ALU কী? এর কার্যপদ্ধতি চিত্রসহ বর্ণনা করুন।** *[18th NTRCA Assistant Teacher (ICT) 12.07.2024 compact it 405 (ET: N/A)]*
 
@@ -1097,6 +1121,8 @@ Answer: The `central processing unit (CPU)` executes the instructions of a progr
 
 ### Microprocessor Definition & Functions (4)
 
+#### Previous Year Questions (4)
+
 1. **ছোট প্রসেসরের (Microprocessor) কাজ এক নজরে এবং কী কী?** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1464 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) A `microprocessor` is a single integrated circuit that contains the entire central processing unit of a computer — the ALU, the control unit and the registers. It fetches instructions from memory, decodes them and executes them.
@@ -1192,30 +1218,7 @@ Answer: A `microprocessor` is a single integrated circuit that contains the comp
 
     - It is `general purpose`: it runs an operating system and any program loaded into it, which is why RAM, ROM and I/O chips must be added around it. A `microcontroller`, by contrast, has all of those already on the same chip and runs one fixed embedded program.
 
-3. **Microprocessor কি? এর আবিষ্কারে তথ্য ও যোগাযোগ প্রযুক্তিতে কি ধরনের অগ্রগতি সাধিত হয়েছে ব্যাখ্যা করুন।** *[DMLC Assistant Teacher (ICT) 2021 compact it 827 (ET: N/A)]*
-
-Answer: (Answered in English, as required for IT topics.) What a microprocessor is
-    - A `microprocessor` is a single integrated circuit containing the complete CPU — ALU, control unit and registers — that fetches, decodes and executes instructions.
-    - The first was the `Intel 4004` (1971): a 4-bit chip with 2,300 transistors at 740 kHz; a modern processor has tens of billions of transistors at several GHz.
-    ```
-       ALU           : arithmetic and logic operations
-       Control unit  : decodes instructions, generates timing signals
-       Registers     : PC, IR, accumulator, flags, general purpose
-    ```
-
-    Advances it brought to ICT
-    - Miniaturisation and the PC: putting the whole CPU on one chip moved computing from room-sized institutional machines to every desk and home.
-    - Falling cost, rising power: Moore's law (transistors doubling roughly every 2 years) made computing cheap enough for ordinary people — the single biggest driver of ICT's spread.
-    - Telecom and the Internet: routers, switches, modems and digital exchanges are all microprocessor-based, making packet switching and the Internet practical.
-    - Mobile and embedded computing: a smartphone is a microprocessor with a radio (mobile banking, bKash/Nagad, video calling); microcontrollers now run washing machines, cars, medical devices and industrial plants — most processors made today go into embedded systems, not PCs.
-    - Automation, new services and AI: PLCs, CNC and robots raised manufacturing productivity; e-governance, online banking, e-commerce and telemedicine emerged; in Bangladesh this underpins Digital Bangladesh (NID, e-passport, mobile financial services); modern processors/GPUs also made machine learning and big data practical.
-
-    Cost of the advance
-    - New risks: cybercrime, privacy loss, the digital divide, e-waste, and dependence on foreign chip supply chains.
-
-    - Summary: the microprocessor turned computing from a rare institutional resource into a cheap component usable anywhere — the PC, the Internet, mobile phones, embedded automation and AI all followed from that one change.
-
-4. **What is Microprocessor? Explain basic component of Microprocessor.** *[SPCBL Assistant Maintenance Engineer 20.11.2021 compact it 868-869 (ET: N/A)]*
+3. **What is Microprocessor? Explain basic component of Microprocessor.** *[SPCBL Assistant Maintenance Engineer 20.11.2021 compact it 868-869 (ET: N/A)]*
 
 Answer: A `microprocessor` is a single integrated circuit containing the complete central processing unit of a computer — the arithmetic logic unit, the control unit and the registers. It fetches instructions from memory, decodes them and executes them, and it is often called the brain of the computer.
 
@@ -1307,7 +1310,32 @@ Answer: A `microprocessor` is a single integrated circuit containing the complet
 
    *A microprocessor is the whole CPU on one chip: **ALU + control unit + registers**, talking to the outside world through the **address bus** (where), the **data bus** (what) and the **control bus** (read or write). (Diagram: GeeksforGeeks, "Von Neumann Architecture".)*
 
+4. **Microprocessor কি? এর আবিষ্কারে তথ্য ও যোগাযোগ প্রযুক্তিতে কি ধরনের অগ্রগতি সাধিত হয়েছে ব্যাখ্যা করুন।** *[DMLC Assistant Teacher (ICT) 2021 compact it 827 (ET: N/A)]*
+
+Answer: (Answered in English, as required for IT topics.) What a microprocessor is
+    - A `microprocessor` is a single integrated circuit containing the complete CPU — ALU, control unit and registers — that fetches, decodes and executes instructions.
+    - The first was the `Intel 4004` (1971): a 4-bit chip with 2,300 transistors at 740 kHz; a modern processor has tens of billions of transistors at several GHz.
+    ```
+       ALU           : arithmetic and logic operations
+       Control unit  : decodes instructions, generates timing signals
+       Registers     : PC, IR, accumulator, flags, general purpose
+    ```
+
+    Advances it brought to ICT
+    - Miniaturisation and the PC: putting the whole CPU on one chip moved computing from room-sized institutional machines to every desk and home.
+    - Falling cost, rising power: Moore's law (transistors doubling roughly every 2 years) made computing cheap enough for ordinary people — the single biggest driver of ICT's spread.
+    - Telecom and the Internet: routers, switches, modems and digital exchanges are all microprocessor-based, making packet switching and the Internet practical.
+    - Mobile and embedded computing: a smartphone is a microprocessor with a radio (mobile banking, bKash/Nagad, video calling); microcontrollers now run washing machines, cars, medical devices and industrial plants — most processors made today go into embedded systems, not PCs.
+    - Automation, new services and AI: PLCs, CNC and robots raised manufacturing productivity; e-governance, online banking, e-commerce and telemedicine emerged; in Bangladesh this underpins Digital Bangladesh (NID, e-passport, mobile financial services); modern processors/GPUs also made machine learning and big data practical.
+
+    Cost of the advance
+    - New risks: cybercrime, privacy loss, the digital divide, e-waste, and dependence on foreign chip supply chains.
+
+    - Summary: the microprocessor turned computing from a rare institutional resource into a cheap component usable anywhere — the PC, the Internet, mobile phones, embedded automation and AI all followed from that one change.
+
 ### Bus Architecture (System/Data/USB) (4)
+
+#### Previous Year Questions (4)
 
 1. **Maximum three word complete this below section:** *[Bangladesh Submarine Cables PLC (BSCPLC) Assistant Manager (Engineering) 13.12.2024 compact it 431 (ET: BUET)]*
 
@@ -1642,7 +1670,53 @@ Answer: `USB` (Universal Serial Bus) is a serial interface standard for connecti
 
 ### Bit-Width & Speed Comparisons (4)
 
-1. **Discuss the factors that affect the Speed of a CPU.** *[Rupali Bank Ltd. Assistant Network Engineer 04.11.2023 compact it 541 (ET: MIST)]*
+#### Previous Year Questions (4)
+
+1. **What is a 32-bit microprocessor? Explain its key characteristics.** *[BUET Msc 03.10.2026 compact it 1465 (ET: BUET)]*
+
+   Answer: A **32-bit microprocessor** is one whose **ALU, registers and data bus are 32 bits wide**, so it processes **32 bits of data in a single operation**. The **Intel 80386** (1985) was the first 32-bit x86 processor.
+
+   What "32-bit" actually refers to
+   - **Register and ALU width** — 32 bits of data handled per operation. This is the defining meaning.
+   - **Data bus width** — 32 bits moved to or from memory at a time.
+   - **Address bus width** — 32 bits of address, which fixes the memory limit.
+
+   Key characteristics
+
+| Characteristic | Detail |
+|---|---|
+| **Word size** | **32 bits** (4 bytes) per operation |
+| **Registers** | 32-bit general-purpose registers (`EAX`, `EBX`, `ECX`, `EDX` …) |
+| **Data bus** | 32 bits |
+| **Address bus** | 32 bits |
+| **Addressable memory** | **2³² = 4,294,967,296 bytes = 4 GB** |
+| **Integer range** | signed −2,147,483,648 … +2,147,483,647; unsigned 0 … 4,294,967,295 |
+| **Protected mode** | 32-bit protected mode with **segmentation and paging**, hardware memory protection and **multitasking** |
+| **Virtual memory** | paging maps a 32-bit virtual address onto a 32-bit physical address |
+| **Operating modes (80386)** | Real mode (20-bit, 1 MB, 8086-compatible, the mode at power-on), Protected mode, Virtual 8086 mode, System Management mode |
+| **Backward compatibility** | runs 16-bit 8086/80286 code unchanged |
+| **Later additions** | the 80486 added **on-chip cache**, **instruction pipelining** and a built-in **math coprocessor (FPU)** |
+
+   Why the 4 GB limit matters
+   ```
+   2^32 bytes = 4,294,967,296 bytes = 4 GB
+
+   This is a HARD ceiling: a 32-bit address simply cannot name
+   a byte beyond 4 GB. It is why 32-bit Windows cannot use 8 GB
+   of RAM however much is installed, and why the industry moved
+   to 64-bit, where 2^64 = about 16 exabytes.
+   ```
+
+   Examples
+   - **Intel 80386** (the first), **80486**, early **Pentium** — note that the Pentium kept a **32-bit address bus** but widened the **data bus to 64 bits**, so it is still called a 32-bit processor. The classification follows the **register and address** width, not the data bus.
+   - ARM Cortex-A7 / Cortex-M4 are 32-bit; most microcontrollers today are 32-bit.
+
+   Points to note
+   - "32-bit" describes the **register and address width**, not the number of pins or the data-bus width. Getting this distinction right is what the question is testing.
+   - A 32-bit processor is **faster than a 16-bit one** for large numbers, because a 32-bit addition takes one instruction instead of several.
+   - **PAE** (Physical Address Extension) let some 32-bit chips address more than 4 GB of *physical* memory, but a single process was still limited to a 4 GB virtual address space.
+
+2. **Discuss the factors that affect the Speed of a CPU.** *[Rupali Bank Ltd. Assistant Network Engineer 04.11.2023 compact it 541 (ET: MIST)]*
 
 Answer: The `speed` of a CPU is how much work it completes per second — clock frequency alone doesn't decide it; several factors act together: `Real performance = clock speed x IPC x number of cores`.
 
@@ -1660,7 +1734,7 @@ Answer: The `speed` of a CPU is how much work it completes per second — clock 
 
    - Summary: `Speed = clock x IPC x cores`, all bounded by how fast cache/memory can feed the processor.
 
-2. **Difference between 32 bit Microprocessor and 64 bit Microprocessor with example. What is the meaning of 2.40GHz Microprocessor? Differentiate among Core Intel i3, i5 and i7 processor. Why do you prefer SSD instead of HD?** *[Combined Bank Senior Officer (IT) 13.10.2023 compact it 508 (ET: MIST)]*
+3. **Difference between 32 bit Microprocessor and 64 bit Microprocessor with example. What is the meaning of 2.40GHz Microprocessor? Differentiate among Core Intel i3, i5 and i7 processor. Why do you prefer SSD instead of HD?** *[Combined Bank Senior Officer (IT) 13.10.2023 compact it 508 (ET: MIST)]*
 
 Answer: 32-bit versus 64-bit microprocessor
    - The number refers to the width of the `registers and the data path` — how many bits the CPU handles in one operation — and to the size of the address it can form.
@@ -1714,7 +1788,7 @@ Answer: 32-bit versus 64-bit microprocessor
 
    - The case for keeping a hard disk: `cost per gigabyte` is still far lower, and capacities are larger, so the usual arrangement is an `SSD for the operating system and applications` and an `HDD for bulk storage and backups`.
 
-3. **8-bit microprocessor and 16-bit microprocessor write the data and address widths?** *[PGCB Assistant Engineer (CSE) 30.09.2021 compact it 864 (ET: BUET)]*
+4. **8-bit microprocessor and 16-bit microprocessor write the data and address widths?** *[PGCB Assistant Engineer (CSE) 30.09.2021 compact it 864 (ET: BUET)]*
 
 Answer: The `data bus width` is how many bits the processor transfers at once. The `address bus width` decides how much memory it can address.
     ```
@@ -1765,52 +1839,9 @@ Answer: The `data bus width` is how many bits the processor transfers at once. T
 
     - The point to state clearly: the `data bus` decides how much information moves per transfer, and therefore the speed; the `address bus` decides how much memory the processor can reach, and therefore the capacity. The two are independent — the 8085 has an 8-bit data bus but a 16-bit address bus.
 
-4. **What is a 32-bit microprocessor? Explain its key characteristics.** *[BUET Msc 03.10.2026 compact it 1465 (ET: BUET)]*
-
-
-   Answer: A **32-bit microprocessor** is one whose **ALU, registers and data bus are 32 bits wide**, so it processes **32 bits of data in a single operation**. The **Intel 80386** (1985) was the first 32-bit x86 processor.
-
-   What "32-bit" actually refers to
-   - **Register and ALU width** — 32 bits of data handled per operation. This is the defining meaning.
-   - **Data bus width** — 32 bits moved to or from memory at a time.
-   - **Address bus width** — 32 bits of address, which fixes the memory limit.
-
-   Key characteristics
-
-| Characteristic | Detail |
-|---|---|
-| **Word size** | **32 bits** (4 bytes) per operation |
-| **Registers** | 32-bit general-purpose registers (`EAX`, `EBX`, `ECX`, `EDX` …) |
-| **Data bus** | 32 bits |
-| **Address bus** | 32 bits |
-| **Addressable memory** | **2³² = 4,294,967,296 bytes = 4 GB** |
-| **Integer range** | signed −2,147,483,648 … +2,147,483,647; unsigned 0 … 4,294,967,295 |
-| **Protected mode** | 32-bit protected mode with **segmentation and paging**, hardware memory protection and **multitasking** |
-| **Virtual memory** | paging maps a 32-bit virtual address onto a 32-bit physical address |
-| **Operating modes (80386)** | Real mode (20-bit, 1 MB, 8086-compatible, the mode at power-on), Protected mode, Virtual 8086 mode, System Management mode |
-| **Backward compatibility** | runs 16-bit 8086/80286 code unchanged |
-| **Later additions** | the 80486 added **on-chip cache**, **instruction pipelining** and a built-in **math coprocessor (FPU)** |
-
-   Why the 4 GB limit matters
-   ```
-   2^32 bytes = 4,294,967,296 bytes = 4 GB
-
-   This is a HARD ceiling: a 32-bit address simply cannot name
-   a byte beyond 4 GB. It is why 32-bit Windows cannot use 8 GB
-   of RAM however much is installed, and why the industry moved
-   to 64-bit, where 2^64 = about 16 exabytes.
-   ```
-
-   Examples
-   - **Intel 80386** (the first), **80486**, early **Pentium** — note that the Pentium kept a **32-bit address bus** but widened the **data bus to 64 bits**, so it is still called a 32-bit processor. The classification follows the **register and address** width, not the data bus.
-   - ARM Cortex-A7 / Cortex-M4 are 32-bit; most microcontrollers today are 32-bit.
-
-   Points to note
-   - "32-bit" describes the **register and address width**, not the number of pins or the data-bus width. Getting this distinction right is what the question is testing.
-   - A 32-bit processor is **faster than a 16-bit one** for large numbers, because a 32-bit addition takes one instruction instead of several.
-   - **PAE** (Physical Address Extension) let some 32-bit chips address more than 4 GB of *physical* memory, but a single process was still limited to a 4 GB virtual address space.
-
 ### GPU (3)
+
+#### Previous Year Questions (3)
 
 1. **b) Compare and contrast between CPU and GPU.** *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 compact it 1342 (ET: N/A)]*
 
@@ -1945,6 +1976,8 @@ Answer: A `GPU (Graphics Processing Unit)` is a specialised processor with thous
    *The GPU renders graphics by computing millions of pixels in parallel — and the same parallelism serves video encoding, scientific simulation, cryptocurrency mining and AI training. (Diagram: GeeksforGeeks, "Difference between CPU and GPU".)*
 
 ### I/O & Peripheral Interfacing (DMA, PPI, SPI) (3)
+
+#### Previous Year Questions (3)
 
 1. **Explain the necessary steps to communicate through a programmable peripheral interfacing device (8255 Microprocessor).** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 compact it 672 (ET: N/A)]*
 
@@ -2170,6 +2203,8 @@ Answer: What SPI is
 
 ### 8086/8088 Architecture (2)
 
+#### Previous Year Questions (2)
+
 1. **8086 microprocessor সম্বলিত একটি ডায়াগ্রাম বা ফিগার হতে ২টি পার্ট এর নাম উল্লেখ কর?** *[BTCL Junior Assistant Manager 2022 compact it 640 (ET: BUET)]*
 
 Answer: (Answered in English, as required for IT topics.) The 8086 architecture is divided into `two independent units`. Naming these two parts is what the question asks for.
@@ -2294,6 +2329,8 @@ Answer: Differences between the 8086 and 8088
 
 ### Cache Memory (1)
 
+#### Previous Year Questions (1)
+
 1. **(d) What is cache memory? Explain the concepts of cache memory.** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 73-74]]*
 (i) Cache hit and (ii) Cache miss.
 
@@ -2321,7 +2358,30 @@ Answer:
 
 ## Memory Hierarchy & Storage (27)
 
-1. **Compare RAM, ROM, cache memory, and secondary storage in terms of speed and usage.** *[Combined Bank Officer (IT) 09.05.2026 debug it (ET: N/A)]*
+### Previous Year Questions (27)
+
+1. **The CPU is fast, but the RAM is slow, causing the CPU to wait for memory access and resulting in slow response time.** *[ICB Securities Trading Company Limited Assistant Programmer 27.06.2026 debug it (ET: N/A)]*
+   * **a.** To improve response time, should the CPU or RAM be upgraded? Explain.
+   * **b.** If the RAM speed is doubled, will the memory latency be reduced by half? Explain.
+
+    Answer:
+
+    a) Upgrade RAM, not the CPU:
+    - The slow part here is memory access, not instruction execution, so this is a memory bottleneck (the CPU-memory speed gap).
+    - Making the CPU faster does not help — a faster CPU just reaches the next memory request sooner and ends up waiting even longer for the same slow RAM.
+    - Upgrading RAM (higher clock speed, lower latency, more bandwidth) or adding a larger/faster cache directly cuts the wait time, so it gives the real improvement in response time.
+
+    b) No, latency does not simply become half:
+    - RAM latency has more than one part — the memory chip's own access time, the memory controller/bus delay, and fixed overheads like row activation and command timing.
+    - Doubling the clock speed only shrinks the clock-cycle-dependent part; the fixed, non-frequency-dependent delays stay the same.
+    - So doubling RAM speed improves latency, but by less than half in practice — the exact gain depends on how much of the total delay was actually clock-speed dependent.
+
+   Why the gap is bridged with cache
+   ![A memory hierarchy in which a small fast cache sits between the fast CPU and the much slower main memory](images/memory-hierarchy-gfg.webp)
+
+   *The processor-memory speed gap is the central problem of computer architecture. The answer is a **small, fast cache** holding the data most recently and most frequently used — which works only because real programs obey the **principle of locality**. (Diagram: GeeksforGeeks, "Memory Hierarchy Design".)*
+
+2. **Compare RAM, ROM, cache memory, and secondary storage in terms of speed and usage.** *[Combined Bank Officer (IT) 09.05.2026 debug it (ET: N/A)]*
 
 Answer: The four form a `memory hierarchy`: as you move away from the CPU, storage gets larger and cheaper but much slower.
    ```
@@ -2360,7 +2420,7 @@ Answer: The four form a `memory hierarchy`: as you move away from the CPU, stora
 
    *One rule governs the whole pyramid: as you go **down**, memory gets **bigger and cheaper but slower**. Registers are measured in bytes and picoseconds, secondary storage in terabytes and milliseconds. Every level exists only to hide the slowness of the level below it. (Diagram: GeeksforGeeks, "Memory Hierarchy Design".)*
 
-2. **Difference between SRAM & DRAM also write Differences Cache Memory vs Flash Memory.** *[BUET Assistant Programmer 21.06.2025 compact it 1434 (ET: BUET)]*
+3. **Difference between SRAM & DRAM also write Differences Cache Memory vs Flash Memory.** *[BUET Assistant Programmer 21.06.2025 compact it 1434 (ET: BUET)]*
 
 Answer: SRAM versus DRAM
    - `SRAM`: each cell is a 6-transistor flip-flop, holds its value with no refresh needed as long as powered; fast but large/expensive per bit — used for cache and CPU registers.
@@ -2390,72 +2450,7 @@ Answer: SRAM versus DRAM
 
    - Where each sits in the hierarchy: registers -> cache (SRAM) -> main memory (DRAM) -> SSD (flash) -> hard disk — speed falls and capacity rises at each step, exactly what the hierarchy is designed to do.
 
-3. **DRAM stands for __________?** *[BARI Assistant Maintenance Engineer 10.05.2024 compact it 1461 (ET: N/A)]*
-
-Answer: `DRAM` stands for `Dynamic Random Access Memory`.
-
-   - "Dynamic" because each cell stores its bit as `charge on a tiny capacitor`, and that charge leaks away. The memory controller must therefore `refresh` every row thousands of times a second by reading it and writing it back. Without refreshing, the data is lost in a few milliseconds.
-   - "Random Access" because any location can be reached directly in the same time, without reading through what comes before it.
-   ```
-      One DRAM cell = 1 transistor + 1 capacitor
-   ```
-   - Because a cell is so small, DRAM packs enormous capacity onto a chip at very low cost per bit. That is why it is used for `main memory` — the RAM sticks in a computer.
-   - It is `volatile`: everything is lost when power is switched off.
-
-   Types
-   ```
-      SDRAM  : synchronous, clocked with the system bus
-      DDR    : Double Data Rate - transfers on both clock edges
-      DDR2, DDR3, DDR4, DDR5 : successive generations, each faster and
-                               lower in voltage
-   ```
-
-   Compared with SRAM
-   ```
-      SRAM : 6 transistors per cell, no refresh, very fast, expensive
-             -> used for CACHE
-
-      DRAM : 1 transistor + 1 capacitor, needs refresh, slower, cheap
-             -> used for MAIN MEMORY
-   ```
-
-4. **What is stand for EEPROM?** *[BARI Assistant Maintenance Engineer 10.05.2024 compact it 1462 (ET: N/A)]*
-
-Answer: `EEPROM` stands for `Electrically Erasable Programmable Read Only Memory`.
-
-   - It is a `non-volatile` memory that keeps its contents with no power, but can be `erased and rewritten electrically`, byte by byte, while it stays in the circuit.
-   - The bit is stored as charge trapped on a `floating gate` inside a transistor.
-
-   How it improved on earlier ROMs
-   ```
-      ROM    : contents fixed by the manufacturer; can never be changed
-      PROM   : Programmable ROM - the user can write it ONCE, then never again
-      EPROM  : Erasable PROM - erased by ULTRAVIOLET light through a quartz
-               window; the chip must be removed from the board, and the WHOLE
-               chip is erased at once (about 20 minutes)
-      EEPROM : erased ELECTRICALLY, BYTE by BYTE, without removing the chip
-      Flash  : a fast EEPROM that erases in BLOCKS rather than bytes,
-               which makes it much cheaper and denser
-   ```
-
-   Characteristics
-   ```
-      Non-volatile           : keeps data without power
-      Byte-level erase       : any single byte can be rewritten
-      In-circuit programmable: no need to remove the chip
-      Endurance              : about 10,000 to 1,000,000 write cycles per cell
-      Data retention         : 10 years or more
-      Write speed            : slow (milliseconds) compared with reading
-      Capacity               : small - bytes to a few hundred kilobytes
-   ```
-
-   Uses
-   - Storing `configuration and calibration data` that must survive a power cut but may change occasionally — BIOS settings, a device's serial number, a meter's reading, a car ECU's tuning values.
-   - Inside microcontrollers, as a small area for saving settings between power cycles.
-
-   - `Flash memory` is the descendant that took over the bulk market: it gives up byte-level erasing in exchange for far higher density and lower cost, which is why SSDs, pen drives and memory cards all use flash rather than plain EEPROM.
-
-5. **কম্পিউটার স্মৃতি বলতে কী বোঝায়? কম্পিউটারের স্মৃতির শ্রেণিবিভাগ আলোচনা করুন।** *[18th NTRCA Assistant Teacher (ICT) 12.07.2024 compact it 405 (ET: N/A)]*
+4. **কম্পিউটার স্মৃতি বলতে কী বোঝায়? কম্পিউটারের স্মৃতির শ্রেণিবিভাগ আলোচনা করুন।** *[18th NTRCA Assistant Teacher (ICT) 12.07.2024 compact it 405 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) Computer memory
    - `Memory` is the part of a computer that `stores` data, instructions and results so that they can be used by the processor. Without it a computer could hold nothing, not even the program it is running.
@@ -2540,73 +2535,72 @@ Answer: (Answered in English, as required for IT topics.) Computer memory
 
    *কম্পিউটারের স্মৃতির দুটি বড় ভাগ — **প্রাইমারি** (RAM, ROM, cache; CPU সরাসরি পড়তে পারে) ও **সেকেন্ডারি** (HDD, SSD, optical, flash; স্থায়ী কিন্তু ধীর)। উপরের দিকে গেলে গতি ও দাম বাড়ে, ধারণক্ষমতা কমে। (Diagram: GeeksforGeeks, "Memory Hierarchy Design".)*
 
-6. **Write down the difference between RAM and ROM.** *[DESCO Sub-Assistant Engineer 20.05.2023 compact it 581 (ET: DESCO)], [DMLC Assistant Teacher (ICT) 2021 compact it 826 (ET: N/A)]*
+5. **DRAM stands for __________?** *[BARI Assistant Maintenance Engineer 10.05.2024 compact it 1461 (ET: N/A)]*
 
-Answer: `RAM` is the computer's working memory — fast, read/write and volatile. `ROM` holds permanent firmware — non-volatile and normally read only.
+Answer: `DRAM` stands for `Dynamic Random Access Memory`.
 
-   RAM (Random Access Memory)
-   - Holds the operating system, the running programs and the data they are working on.
-   - `Volatile`: everything is lost when the power goes off.
-   - Both `read and write` at full speed.
-   - Types: `SRAM` (flip-flop cell, no refresh, fast, used for cache) and `DRAM` (capacitor cell, needs refresh, cheap, used for main memory).
-
-   ROM (Read Only Memory)
-   - Holds the firmware the machine needs at power-on: the BIOS/UEFI, the bootstrap loader, and the fixed program of an embedded device.
-   - `Non-volatile`: contents survive a power cut.
-   - Written by the manufacturer, or rewritten only slowly and with a special procedure.
-   - Types: `MROM`, `PROM`, `EPROM`, `EEPROM`, `Flash`.
-
-   Difference
-
-   | Point | RAM | ROM |
-   |---|---|---|
-   | Full form | Random Access Memory | Read Only Memory |
-   | Volatility | Volatile — data lost at power-off | Non-volatile — data retained |
-   | Read / write | Both, freely | Read normally; writing is slow or impossible |
-   | Speed | Very fast | Slower to write, comparable to read |
-   | Capacity | Large (4-64 GB) | Small (KB to a few MB) |
-   | Cost per byte | Higher | Lower |
-   | Contents | Programs and data currently in use | Firmware, BIOS, bootstrap loader |
-   | Modified by the user | Yes, constantly | No, or rarely |
-   | Types | SRAM, DRAM | MROM, PROM, EPROM, EEPROM, Flash |
-   | Power consumption | Higher (DRAM needs refresh) | Lower |
-   | Used for | Temporary working storage | Permanent instructions |
-
-   - How they work together at start-up: the CPU can execute nothing without instructions, and RAM is empty at power-on. So the processor begins by fetching from `ROM`, which runs the BIOS, tests the hardware, and loads the operating system from disk into `RAM`. From that point the machine runs out of RAM.
-
-7. **Differentiate among CPU register, Cache memory, Main memory and Secondary memory.** *[Combined Bank Senior Officer (IT) 13.10.2023 compact it 510 (ET: MIST)]*
-
-Answer: These four are successive levels of the `memory hierarchy`. Moving away from the CPU, storage becomes larger and cheaper but much slower.
+   - "Dynamic" because each cell stores its bit as `charge on a tiny capacitor`, and that charge leaks away. The memory controller must therefore `refresh` every row thousands of times a second by reading it and writing it back. Without refreshing, the data is lost in a few milliseconds.
+   - "Random Access" because any location can be reached directly in the same time, without reading through what comes before it.
    ```
-      CPU Register  ->  Cache  ->  Main memory  ->  Secondary memory
-      fastest                                         slowest
-      smallest                                        largest
-      costliest per byte                              cheapest per byte
+      One DRAM cell = 1 transistor + 1 capacitor
+   ```
+   - Because a cell is so small, DRAM packs enormous capacity onto a chip at very low cost per bit. That is why it is used for `main memory` — the RAM sticks in a computer.
+   - It is `volatile`: everything is lost when power is switched off.
+
+   Types
+   ```
+      SDRAM  : synchronous, clocked with the system bus
+      DDR    : Double Data Rate - transfers on both clock edges
+      DDR2, DDR3, DDR4, DDR5 : successive generations, each faster and
+                               lower in voltage
    ```
 
-   - CPU register: storage inside the CPU for current operands/addresses; ~1 cycle access; a few dozen 32/64-bit registers; managed by the compiler/ISA (PC, IR, accumulator, AX, flags).
-   - Cache: small, very fast SRAM on/beside the CPU (L1~4cyc, L2~12, L3~40); hardware-managed; hides main-memory latency.
-   - Main memory (RAM): working memory holding the OS and running programs; ~50-100ns (~200 cycles); 4-64GB; DRAM, volatile, OS-managed via virtual memory; the CPU addresses it directly, so a program must be loaded here to run.
-   - Secondary memory: permanent bulk storage (HDD/SSD/optical/pen drive); tens of µs (SSD) to ms (HDD) — thousands to millions of times slower than RAM; TB capacity, cheapest per byte, non-volatile; the CPU can't execute from it directly, managed by the file system.
+   Compared with SRAM
+   ```
+      SRAM : 6 transistors per cell, no refresh, very fast, expensive
+             -> used for CACHE
 
-   | Point | CPU register | Cache | Main memory | Secondary memory |
-   |---|---|---|---|---|
-   | Access time | ~1 cycle | 4-40 cycles | ~200 cycles | 10^4 to 10^7 cycles |
-   | Capacity | Bytes | KB to MB | GB | TB |
-   | Technology | Flip-flops | SRAM | DRAM | Magnetic or NAND flash |
-   | Cost per byte | Highest | Very high | Moderate | Lowest |
-   | Volatile | Yes | Yes | Yes | No |
-   | Managed by | Compiler/ISA | Hardware | Operating system | File system |
-   | CPU can execute from it | Yes | Yes | Yes | No |
+      DRAM : 1 transistor + 1 capacitor, needs refresh, slower, cheap
+             -> used for MAIN MEMORY
+   ```
 
-   - Why the hierarchy works: the `principle of locality` — a program reuses the same instructions/data (temporal) and accesses neighbouring addresses (spatial), so a small fast level satisfies most requests and the slow levels are reached only occasionally.
+6. **What is stand for EEPROM?** *[BARI Assistant Maintenance Engineer 10.05.2024 compact it 1462 (ET: N/A)]*
 
-   Where each one sits
-   ![A memory hierarchy pyramid with CPU registers at the top, followed by cache, main memory and secondary storage, annotated with relative speed, cost and capacity](images/memory-hierarchy-gfg.webp)
+Answer: `EEPROM` stands for `Electrically Erasable Programmable Read Only Memory`.
 
-   *Order by access time: **register (< 1 ns) → cache (1–10 ns) → main memory (~100 ns) → secondary storage (ms)**. Each step down is roughly an order of magnitude slower and an order of magnitude cheaper per bit. (Diagram: GeeksforGeeks, "Memory Hierarchy Design".)*
+   - It is a `non-volatile` memory that keeps its contents with no power, but can be `erased and rewritten electrically`, byte by byte, while it stays in the circuit.
+   - The bit is stored as charge trapped on a `floating gate` inside a transistor.
 
-8. **What do you mean by memory organization? Write the different between SRAM and DRAM.** *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 compact it 558 (ET: BIBM)]*
+   How it improved on earlier ROMs
+   ```
+      ROM    : contents fixed by the manufacturer; can never be changed
+      PROM   : Programmable ROM - the user can write it ONCE, then never again
+      EPROM  : Erasable PROM - erased by ULTRAVIOLET light through a quartz
+               window; the chip must be removed from the board, and the WHOLE
+               chip is erased at once (about 20 minutes)
+      EEPROM : erased ELECTRICALLY, BYTE by BYTE, without removing the chip
+      Flash  : a fast EEPROM that erases in BLOCKS rather than bytes,
+               which makes it much cheaper and denser
+   ```
+
+   Characteristics
+   ```
+      Non-volatile           : keeps data without power
+      Byte-level erase       : any single byte can be rewritten
+      In-circuit programmable: no need to remove the chip
+      Endurance              : about 10,000 to 1,000,000 write cycles per cell
+      Data retention         : 10 years or more
+      Write speed            : slow (milliseconds) compared with reading
+      Capacity               : small - bytes to a few hundred kilobytes
+   ```
+
+   Uses
+   - Storing `configuration and calibration data` that must survive a power cut but may change occasionally — BIOS settings, a device's serial number, a meter's reading, a car ECU's tuning values.
+   - Inside microcontrollers, as a small area for saving settings between power cycles.
+
+   - `Flash memory` is the descendant that took over the bulk market: it gives up byte-level erasing in exchange for far higher density and lower cost, which is why SSDs, pen drives and memory cards all use flash rather than plain EEPROM.
+
+7. **What do you mean by memory organization? Write the different between SRAM and DRAM.** *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 compact it 558 (ET: BIBM)]*
 
 Answer: Memory organization
    - `Memory organization` is how the memory of a computer is `structured, addressed and connected` to the processor so that data can be stored and retrieved efficiently.
@@ -2646,7 +2640,7 @@ Answer: Memory organization
 
    - Both are volatile. The trade is simple: `SRAM buys speed with area, DRAM buys capacity with refresh overhead` — so a computer uses a little SRAM as cache in front of a lot of DRAM.
 
-9. **What is dual channel RAM? Difference between single In-Line and Dual In-Line Memory Module.** *[BITAC Assistant Programmer 27.10.2023 compact it 559 (ET: BUTEX)]*
+8. **What is dual channel RAM? Difference between single In-Line and Dual In-Line Memory Module.** *[BITAC Assistant Programmer 27.10.2023 compact it 559 (ET: BUTEX)]*
 
 Answer: Dual channel RAM
    - `Dual channel` is a memory configuration where the memory controller uses `two independent 64-bit paths` to RAM simultaneously instead of one, doubling theoretical bandwidth (128 bits/transfer).
@@ -2674,7 +2668,123 @@ Answer: Dual channel RAM
 
    - The laptop version of a DIMM is the `SO-DIMM`. Note: `dual channel` (a motherboard/CPU feature, how many paths exist) and `dual in-line` (a module's physical wiring) are unrelated despite the similar names.
 
-10. **What is the difference between Dynamic RAM and Static RAM?** *[NPCBL Junior Assistant Manager (ICT) 2022 compact it 642 (ET: BUET)]*
+9. **Differentiate among CPU register, Cache memory, Main memory and Secondary memory.** *[Combined Bank Senior Officer (IT) 13.10.2023 compact it 510 (ET: MIST)]*
+
+Answer: These four are successive levels of the `memory hierarchy`. Moving away from the CPU, storage becomes larger and cheaper but much slower.
+   ```
+      CPU Register  ->  Cache  ->  Main memory  ->  Secondary memory
+      fastest                                         slowest
+      smallest                                        largest
+      costliest per byte                              cheapest per byte
+   ```
+
+   - CPU register: storage inside the CPU for current operands/addresses; ~1 cycle access; a few dozen 32/64-bit registers; managed by the compiler/ISA (PC, IR, accumulator, AX, flags).
+   - Cache: small, very fast SRAM on/beside the CPU (L1~4cyc, L2~12, L3~40); hardware-managed; hides main-memory latency.
+   - Main memory (RAM): working memory holding the OS and running programs; ~50-100ns (~200 cycles); 4-64GB; DRAM, volatile, OS-managed via virtual memory; the CPU addresses it directly, so a program must be loaded here to run.
+   - Secondary memory: permanent bulk storage (HDD/SSD/optical/pen drive); tens of µs (SSD) to ms (HDD) — thousands to millions of times slower than RAM; TB capacity, cheapest per byte, non-volatile; the CPU can't execute from it directly, managed by the file system.
+
+   | Point | CPU register | Cache | Main memory | Secondary memory |
+   |---|---|---|---|---|
+   | Access time | ~1 cycle | 4-40 cycles | ~200 cycles | 10^4 to 10^7 cycles |
+   | Capacity | Bytes | KB to MB | GB | TB |
+   | Technology | Flip-flops | SRAM | DRAM | Magnetic or NAND flash |
+   | Cost per byte | Highest | Very high | Moderate | Lowest |
+   | Volatile | Yes | Yes | Yes | No |
+   | Managed by | Compiler/ISA | Hardware | Operating system | File system |
+   | CPU can execute from it | Yes | Yes | Yes | No |
+
+   - Why the hierarchy works: the `principle of locality` — a program reuses the same instructions/data (temporal) and accesses neighbouring addresses (spatial), so a small fast level satisfies most requests and the slow levels are reached only occasionally.
+
+   Where each one sits
+   ![A memory hierarchy pyramid with CPU registers at the top, followed by cache, main memory and secondary storage, annotated with relative speed, cost and capacity](images/memory-hierarchy-gfg.webp)
+
+   *Order by access time: **register (< 1 ns) → cache (1–10 ns) → main memory (~100 ns) → secondary storage (ms)**. Each step down is roughly an order of magnitude slower and an order of magnitude cheaper per bit. (Diagram: GeeksforGeeks, "Memory Hierarchy Design".)*
+
+10. **Write down the difference between RAM and ROM.** *[DESCO Sub-Assistant Engineer 20.05.2023 compact it 581 (ET: DESCO)], [DMLC Assistant Teacher (ICT) 2021 compact it 826 (ET: N/A)]*
+
+Answer: `RAM` is the computer's working memory — fast, read/write and volatile. `ROM` holds permanent firmware — non-volatile and normally read only.
+
+   RAM (Random Access Memory)
+   - Holds the operating system, the running programs and the data they are working on.
+   - `Volatile`: everything is lost when the power goes off.
+   - Both `read and write` at full speed.
+   - Types: `SRAM` (flip-flop cell, no refresh, fast, used for cache) and `DRAM` (capacitor cell, needs refresh, cheap, used for main memory).
+
+   ROM (Read Only Memory)
+   - Holds the firmware the machine needs at power-on: the BIOS/UEFI, the bootstrap loader, and the fixed program of an embedded device.
+   - `Non-volatile`: contents survive a power cut.
+   - Written by the manufacturer, or rewritten only slowly and with a special procedure.
+   - Types: `MROM`, `PROM`, `EPROM`, `EEPROM`, `Flash`.
+
+   Difference
+
+   | Point | RAM | ROM |
+   |---|---|---|
+   | Full form | Random Access Memory | Read Only Memory |
+   | Volatility | Volatile — data lost at power-off | Non-volatile — data retained |
+   | Read / write | Both, freely | Read normally; writing is slow or impossible |
+   | Speed | Very fast | Slower to write, comparable to read |
+   | Capacity | Large (4-64 GB) | Small (KB to a few MB) |
+   | Cost per byte | Higher | Lower |
+   | Contents | Programs and data currently in use | Firmware, BIOS, bootstrap loader |
+   | Modified by the user | Yes, constantly | No, or rarely |
+   | Types | SRAM, DRAM | MROM, PROM, EPROM, EEPROM, Flash |
+   | Power consumption | Higher (DRAM needs refresh) | Lower |
+   | Used for | Temporary working storage | Permanent instructions |
+
+   - How they work together at start-up: the CPU can execute nothing without instructions, and RAM is empty at power-on. So the processor begins by fetching from `ROM`, which runs the BIOS, tests the hardware, and loads the operating system from disk into `RAM`. From that point the machine runs out of RAM.
+
+11. **(গ) Primary Memory and Secondary Memory এর উদাহরণসহ তুলনামূলক আলোচনা করুন।** *[BPSC Sub-Assistant Maintenance Engineer 13.10.2022 compact it 705 (ET: N/A)]*
+
+Answer: (Answered in English, as required for IT topics.) Primary memory
+    - The memory the CPU can `address directly`. A program must be loaded here before it can run.
+    - Fast, expensive per byte, and small in capacity.
+    - Two kinds:
+    ```
+       RAM : volatile, read/write, holds the OS and running programs
+             SRAM (cache) and DRAM (main memory)
+
+       ROM : non-volatile, holds firmware - BIOS, bootstrap loader
+             MROM, PROM, EPROM, EEPROM, Flash
+    ```
+    - Examples: DDR4 RAM modules, cache memory, the BIOS chip.
+
+    Secondary memory
+    - Permanent bulk storage that the CPU `cannot address directly`. Data must first be copied into primary memory.
+    - Slow, cheap per byte, and very large in capacity. Non-volatile.
+    ```
+       Magnetic      : hard disk, magnetic tape, floppy disk
+       Optical       : CD, DVD, Blu-ray
+       Semiconductor : SSD, pen drive, SD card
+    ```
+    - Examples: a 1 TB hard disk, a 512 GB SSD, a 32 GB pen drive.
+
+    Comparison
+
+    | Point | Primary memory | Secondary memory |
+    |---|---|---|
+    | CPU access | Direct | Not direct — must go through primary |
+    | Speed | Very fast (ns) | Slow (microseconds to milliseconds) |
+    | Capacity | Small (GB) | Large (TB) |
+    | Cost per byte | High | Very low |
+    | Volatility | RAM volatile, ROM non-volatile | Always non-volatile |
+    | Purpose | Hold programs and data in use now | Store everything permanently |
+    | Data retention | Only while powered (RAM) | Retained for years |
+    | Technology | Semiconductor | Magnetic, optical, flash |
+    | Portability | Fixed inside the machine | Often removable |
+    | Also called | Main memory, internal memory | Auxiliary memory, external storage |
+    | Examples | RAM, ROM, cache | HDD, SSD, DVD, pen drive |
+
+    How they work together
+    ```
+       1. A program file sits on the hard disk (secondary).
+       2. The user runs it; the OS COPIES it into RAM (primary).
+       3. The CPU executes it from RAM.
+       4. Results are written back to the disk to be kept permanently.
+    ```
+    - The reason for the split is economic: fast memory is expensive, so a computer uses a small amount of it for the work in hand and a large amount of cheap slow storage for everything else.
+
+12. **What is the difference between Dynamic RAM and Static RAM?** *[NPCBL Junior Assistant Manager (ICT) 2022 compact it 642 (ET: BUET)]*
 
 Answer: Both are volatile read/write memories. The difference is the `cell design`, and everything else follows from it.
 
@@ -2725,7 +2835,7 @@ Answer: Both are volatile read/write memories. The difference is the `cell desig
     - The trade-off in one line: `SRAM buys speed by spending area; DRAM buys capacity by accepting refresh overhead`.
     - That is exactly why a computer uses both — a few megabytes of SRAM as cache sitting in front of many gigabytes of DRAM. The cache hides the DRAM's latency, and the DRAM supplies the capacity the cache cannot.
 
-11. **Give classification of memory. Differentiate between RAM and ROM.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 compact it 664 (ET: N/A)]*
+13. **Give classification of memory. Differentiate between RAM and ROM.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 compact it 664 (ET: N/A)]*
 
 Answer: Classification of memory
 
@@ -2798,57 +2908,7 @@ Answer: Classification of memory
 
    ***RAM** is volatile and read-write — it loses everything at power-off. **ROM** is non-volatile and read-mostly — it keeps the firmware that starts the machine. (Diagram: GeeksforGeeks, "Memory Hierarchy Design".)*
 
-12. **(গ) Primary Memory and Secondary Memory এর উদাহরণসহ তুলনামূলক আলোচনা করুন।** *[BPSC Sub-Assistant Maintenance Engineer 13.10.2022 compact it 705 (ET: N/A)]*
-
-Answer: (Answered in English, as required for IT topics.) Primary memory
-    - The memory the CPU can `address directly`. A program must be loaded here before it can run.
-    - Fast, expensive per byte, and small in capacity.
-    - Two kinds:
-    ```
-       RAM : volatile, read/write, holds the OS and running programs
-             SRAM (cache) and DRAM (main memory)
-
-       ROM : non-volatile, holds firmware - BIOS, bootstrap loader
-             MROM, PROM, EPROM, EEPROM, Flash
-    ```
-    - Examples: DDR4 RAM modules, cache memory, the BIOS chip.
-
-    Secondary memory
-    - Permanent bulk storage that the CPU `cannot address directly`. Data must first be copied into primary memory.
-    - Slow, cheap per byte, and very large in capacity. Non-volatile.
-    ```
-       Magnetic      : hard disk, magnetic tape, floppy disk
-       Optical       : CD, DVD, Blu-ray
-       Semiconductor : SSD, pen drive, SD card
-    ```
-    - Examples: a 1 TB hard disk, a 512 GB SSD, a 32 GB pen drive.
-
-    Comparison
-
-    | Point | Primary memory | Secondary memory |
-    |---|---|---|
-    | CPU access | Direct | Not direct — must go through primary |
-    | Speed | Very fast (ns) | Slow (microseconds to milliseconds) |
-    | Capacity | Small (GB) | Large (TB) |
-    | Cost per byte | High | Very low |
-    | Volatility | RAM volatile, ROM non-volatile | Always non-volatile |
-    | Purpose | Hold programs and data in use now | Store everything permanently |
-    | Data retention | Only while powered (RAM) | Retained for years |
-    | Technology | Semiconductor | Magnetic, optical, flash |
-    | Portability | Fixed inside the machine | Often removable |
-    | Also called | Main memory, internal memory | Auxiliary memory, external storage |
-    | Examples | RAM, ROM, cache | HDD, SSD, DVD, pen drive |
-
-    How they work together
-    ```
-       1. A program file sits on the hard disk (secondary).
-       2. The user runs it; the OS COPIES it into RAM (primary).
-       3. The CPU executes it from RAM.
-       4. Results are written back to the disk to be kept permanently.
-    ```
-    - The reason for the split is economic: fast memory is expensive, so a computer uses a small amount of it for the work in hand and a large amount of cheap slow storage for everything else.
-
-13. **Write down the difference between SRAM and DRAM.** *[Microcredit Regulatory Authority (MRA) Assistant Maintenance Engineer 2022 compact it 718 (ET: N/A)]*
+14. **Write down the difference between SRAM and DRAM.** *[Microcredit Regulatory Authority (MRA) Assistant Maintenance Engineer 2022 compact it 718 (ET: N/A)]*
 
 Answer: Both are volatile read/write memories, and every difference follows from the `cell design`.
 
@@ -2882,39 +2942,6 @@ Answer: Both are volatile read/write memories, and every difference follows from
 
     - The trade-off in one line: `SRAM buys speed by spending silicon area; DRAM buys capacity by accepting the cost of refreshing`.
     - Both are used together in every computer — a few megabytes of SRAM cache in front of many gigabytes of DRAM. The cache hides the DRAM's latency; the DRAM supplies the capacity.
-
-14. **(ক) Data transfer rate এর ভিত্তিতে নিম্নোক্ত memory/storage device গুলোকে বেশী থেকে কম ক্রমানুসারে সাজান। (i) Flash drive (ii) SSD (iii) Cache memory (iv) DVD (v) RAM (vi) Magnetic HD** *[BPSC Assistant Programmer (ICT Ministry) 2021 compact it 767 (ET: N/A)]*
-
-Answer: (Answered in English, as required for IT topics.) Arranged from the `highest` data transfer rate to the `lowest`:
-    ```
-       1. Cache memory      (iii)
-       2. RAM               (v)
-       3. SSD               (ii)
-       4. Magnetic HD       (vi)
-       5. Flash drive       (i)
-       6. DVD               (iv)
-    ```
-
-    Typical transfer rates
-
-    | Rank | Device | Typical transfer rate | Technology |
-    |---|---|---|---|
-    | 1 | Cache memory | 100 GB/s to 1 TB/s | SRAM, on the CPU die |
-    | 2 | RAM | 20-50 GB/s (DDR4/DDR5) | DRAM, on the memory bus |
-    | 3 | SSD | 500 MB/s (SATA) to 7 GB/s (NVMe) | NAND flash, PCIe or SATA |
-    | 4 | Magnetic hard disk | 100-200 MB/s | Rotating magnetic platter |
-    | 5 | Flash drive (pen drive) | 20-400 MB/s (USB 2.0 to 3.x) | NAND flash over USB |
-    | 6 | DVD | 1.3-22 MB/s (1x to 16x) | Optical, laser reading a disc |
-
-    Why the order comes out this way
-    - `Cache` is SRAM built onto the processor die itself, only millimetres from the ALU, with an extremely wide internal bus. Nothing else is close.
-    - `RAM` is DRAM on the motherboard, reached over a dedicated 64-bit (or 128-bit dual-channel) memory bus at gigahertz rates.
-    - `SSD` has no moving parts, so there is no seek time, but it is reached over PCIe or SATA, which is far narrower and slower than the memory bus.
-    - `Magnetic HD` must physically move a head and wait for the platter to rotate under it. Sequential transfer is respectable, but random access costs milliseconds.
-    - `Flash drive` uses the same kind of NAND flash as an SSD, but with a cheap controller, fewer parallel chips and the USB bus as a bottleneck. A USB 2.0 drive is limited to about 40 MB/s.
-    - `DVD` is slowest of all: a laser reads a spinning plastic disc, and even 16x speed is only about 22 MB/s.
-
-    - Two related points worth stating. First, `random access` widens the gap far more than sequential transfer does — an SSD is roughly 100 times faster than a hard disk at random reads but only 3-5 times faster sequentially. Second, this order is exactly the `memory hierarchy`: speed falls and capacity rises as you move away from the CPU.
 
 15. **Which of the following is non volatile memory? (a) SRAM (b) DRAM (c) ROM (d) HDD** *[BCC Assistant Programmer 12.02.2021 compact it 812 (ET: BUET)]*
 
@@ -2956,7 +2983,40 @@ Answer: The non-volatile options are `(c) ROM` and `(d) HDD`.
 
     - Why it matters at start-up: RAM is empty when the machine is switched on, so the CPU must begin executing from `non-volatile` ROM. The BIOS there tests the hardware and loads the operating system from the disk into RAM.
 
-16. **(b) Here are given 4 types of different memory. Which memory is the faster? Write in sequence order in the following figure: Register, Hard disk, Cache, RAM.** *[BITAC Assistant Maintenance Engineer (ICT) 2021 compact it 821 (ET: BUET)]*
+16. **(ক) Data transfer rate এর ভিত্তিতে নিম্নোক্ত memory/storage device গুলোকে বেশী থেকে কম ক্রমানুসারে সাজান। (i) Flash drive (ii) SSD (iii) Cache memory (iv) DVD (v) RAM (vi) Magnetic HD** *[BPSC Assistant Programmer (ICT Ministry) 2021 compact it 767 (ET: N/A)]*
+
+Answer: (Answered in English, as required for IT topics.) Arranged from the `highest` data transfer rate to the `lowest`:
+    ```
+       1. Cache memory      (iii)
+       2. RAM               (v)
+       3. SSD               (ii)
+       4. Magnetic HD       (vi)
+       5. Flash drive       (i)
+       6. DVD               (iv)
+    ```
+
+    Typical transfer rates
+
+    | Rank | Device | Typical transfer rate | Technology |
+    |---|---|---|---|
+    | 1 | Cache memory | 100 GB/s to 1 TB/s | SRAM, on the CPU die |
+    | 2 | RAM | 20-50 GB/s (DDR4/DDR5) | DRAM, on the memory bus |
+    | 3 | SSD | 500 MB/s (SATA) to 7 GB/s (NVMe) | NAND flash, PCIe or SATA |
+    | 4 | Magnetic hard disk | 100-200 MB/s | Rotating magnetic platter |
+    | 5 | Flash drive (pen drive) | 20-400 MB/s (USB 2.0 to 3.x) | NAND flash over USB |
+    | 6 | DVD | 1.3-22 MB/s (1x to 16x) | Optical, laser reading a disc |
+
+    Why the order comes out this way
+    - `Cache` is SRAM built onto the processor die itself, only millimetres from the ALU, with an extremely wide internal bus. Nothing else is close.
+    - `RAM` is DRAM on the motherboard, reached over a dedicated 64-bit (or 128-bit dual-channel) memory bus at gigahertz rates.
+    - `SSD` has no moving parts, so there is no seek time, but it is reached over PCIe or SATA, which is far narrower and slower than the memory bus.
+    - `Magnetic HD` must physically move a head and wait for the platter to rotate under it. Sequential transfer is respectable, but random access costs milliseconds.
+    - `Flash drive` uses the same kind of NAND flash as an SSD, but with a cheap controller, fewer parallel chips and the USB bus as a bottleneck. A USB 2.0 drive is limited to about 40 MB/s.
+    - `DVD` is slowest of all: a laser reads a spinning plastic disc, and even 16x speed is only about 22 MB/s.
+
+    - Two related points worth stating. First, `random access` widens the gap far more than sequential transfer does — an SSD is roughly 100 times faster than a hard disk at random reads but only 3-5 times faster sequentially. Second, this order is exactly the `memory hierarchy`: speed falls and capacity rises as you move away from the CPU.
+
+17. **(b) Here are given 4 types of different memory. Which memory is the faster? Write in sequence order in the following figure: Register, Hard disk, Cache, RAM.** *[BITAC Assistant Maintenance Engineer (ICT) 2021 compact it 821 (ET: BUET)]*
 
 Answer: In order from `fastest` to `slowest`:
     ```
@@ -3004,7 +3064,7 @@ Answer: In order from `fastest` to `slowest`:
 
     - Why the hierarchy works at all: the `principle of locality`. A program reuses the same instructions and data repeatedly (`temporal locality`) and reads neighbouring addresses (`spatial locality`), so a small fast level satisfies most requests and the slow levels are reached only occasionally.
 
-17. **RAM and ROM difference লিখ?** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 944 (ET: N/A)]*
+18. **RAM and ROM difference লিখ?** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 944 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) `RAM` is the computer's working memory — fast, read/write and volatile. `ROM` holds permanent firmware — non-volatile and normally read only.
 
@@ -3038,7 +3098,7 @@ Answer: (Answered in English, as required for IT topics.) `RAM` is the computer'
 
     - How they cooperate at start-up: RAM is empty at power-on, so the CPU begins fetching from `ROM`. The BIOS there tests the hardware and loads the operating system from disk into `RAM`, after which the machine runs out of RAM.
 
-18. **(a) Write the difference between: (i) RAM and ROM (ii) Open source software and Proproetary software.** *[BPSC Assistant Maintenance Engineer (ICT) 2020 compact it 1023-1024 (ET: N/A)]*
+19. **(a) Write the difference between: (i) RAM and ROM (ii) Open source software and Proproetary software.** *[BPSC Assistant Maintenance Engineer (ICT) 2020 compact it 1023-1024 (ET: N/A)]*
 
 Answer: (i) RAM and ROM
 
@@ -3080,7 +3140,7 @@ Answer: (i) RAM and ROM
 
     - Practical trade: open source gives `control and low cost` but requires in-house skill; proprietary gives `support and accountability` but costs money and creates dependence on the vendor. Many organisations, including government offices, mix the two — Linux servers running proprietary application software.
 
-19. **(b) Outline the functions performed by memory. List some factors upon which memory can be classified.** *[BPSC Assistant Maintenance Engineer (ICT) 2020 compact it 1024 (ET: N/A)]*
+20. **(b) Outline the functions performed by memory. List some factors upon which memory can be classified.** *[BPSC Assistant Maintenance Engineer (ICT) 2020 compact it 1024 (ET: N/A)]*
 
 Answer: Functions performed by memory
     - `Store the program` currently being executed, so the CPU can fetch its instructions.
@@ -3147,7 +3207,7 @@ Answer: Functions performed by memory
 
     - The classification matters because it explains the `hierarchy`: fast memory is expensive and small, slow memory is cheap and large, so a computer uses a little of each and relies on the `principle of locality` to make the arrangement work.
 
-20. **(c) Given below the list of some memory devices. Identify which are semi-conductor, optical and magnetic memory. CD, RAM, Floppy Disk, Hard Disk, ROM, DVD.** *[BPSC Assistant Maintenance Engineer (ICT) 2020 compact it 1024 (ET: N/A)]*
+21. **(c) Given below the list of some memory devices. Identify which are semi-conductor, optical and magnetic memory. CD, RAM, Floppy Disk, Hard Disk, ROM, DVD.** *[BPSC Assistant Maintenance Engineer (ICT) 2020 compact it 1024 (ET: N/A)]*
 
 Answer: The six devices classified by the technology that stores the data.
 
@@ -3201,7 +3261,7 @@ Answer: The six devices classified by the technology that stores the data.
 
     - The trend to note: semiconductor storage has been steadily replacing both of the others. `SSDs` (semiconductor) have displaced hard disks in laptops, and `pen drives` and cloud storage have displaced CDs and DVDs entirely.
 
-21. **How Maximum size of memory (RAM) is needed that can be addressed by 32-bit system.** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 compact it 1031 (ET: BUET)]*
+22. **How Maximum size of memory (RAM) is needed that can be addressed by 32-bit system.** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 compact it 1031 (ET: BUET)]*
 
 Answer: The amount of memory a processor can address is set by the width of its `address bus`.
     ```
@@ -3255,7 +3315,7 @@ Answer: The amount of memory a processor can address is set by the width of its 
 
     - The distinction to state clearly: the `data bus` decides how many bits move per transfer and therefore the speed; the `address bus` decides how much memory can be reached and therefore the capacity. The two are independent.
 
-22. **What is access time and transfer time?** *[Bangladesh Television Assistant Programmer 2019 compact it 1066 (ET: N/A)]*
+23. **What is access time and transfer time?** *[Bangladesh Television Assistant Programmer 2019 compact it 1066 (ET: N/A)]*
 
 Answer: Both describe how long a memory or storage operation takes, but they measure different parts of it.
 
@@ -3316,7 +3376,7 @@ Answer: Both describe how long a memory or storage operation takes, but they mea
 
     - Why the distinction matters in practice: for `many small random reads` — which is what an operating system does most — `access time` decides performance, and this is exactly where an SSD beats a hard disk by a factor of about a hundred. For `one large sequential read` the transfer rate matters more, and there the gap narrows to three or four times.
 
-23. **(ক) Memory address register and Memory buffer register কী? Primary memory and Secondary memory-এর মধ্যে পার্থক্য লিখুন।** *[16th NTRCA Lecturer (ICT) (CSE): 2019 compact it 1069-1070 (ET: N/A)]*
+24. **(ক) Memory address register and Memory buffer register কী? Primary memory and Secondary memory-এর মধ্যে পার্থক্য লিখুন।** *[16th NTRCA Lecturer (ICT) (CSE): 2019 compact it 1069-1070 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) Memory Address Register (MAR)
     - Holds the `address` of the memory location the processor is about to read/write; its contents go directly on the `address bus` (a 32-bit MAR addresses 2^32 = 4 GB), and it is `unidirectional` — the CPU only writes into it.
@@ -3377,7 +3437,7 @@ Answer: (Answered in English, as required for IT topics.) Memory Address Registe
     | Portability | Fixed | Often removable |
     | Examples | RAM, ROM, cache | HDD, SSD, DVD, pen drive |
 
-24. **(b) Difference between SRAM and DRAM.** *[BPSC Assistant Programmer (CSE) 2019 compact it 1134-1136 (ET: N/A)]*
+25. **(b) Difference between SRAM and DRAM.** *[BPSC Assistant Programmer (CSE) 2019 compact it 1134-1136 (ET: N/A)]*
 
 Answer: Both are volatile read/write memories; every difference follows from the `cell design`.
 
@@ -3412,7 +3472,7 @@ Answer: Both are volatile read/write memories; every difference follows from the
     - The trade in one line: `SRAM buys speed by spending silicon area; DRAM buys capacity by accepting refresh overhead`.
     - Both appear in every computer — a few megabytes of SRAM cache in front of many gigabytes of DRAM. The cache hides the DRAM's latency while the DRAM supplies the capacity.
 
-25. **Write the Memory faster access time memory in top and lowest access time memory is below from the following memory: [Cache Memory, Register Memory, Main Memory, Magnetic Tapes and Magnetic Disks.]** *[NWPGCL Assistant Engineer (CSE) 2019 compact it 1153 (ET: RUET)]*
+26. **Write the Memory faster access time memory in top and lowest access time memory is below from the following memory: [Cache Memory, Register Memory, Main Memory, Magnetic Tapes and Magnetic Disks.]** *[NWPGCL Assistant Engineer (CSE) 2019 compact it 1153 (ET: RUET)]*
 
 Answer: In order from `fastest access time` at the top to `slowest` at the bottom:
     ```
@@ -3468,7 +3528,7 @@ Answer: In order from `fastest access time` at the top to `slowest` at the botto
 
    *Register → L1 cache → L2 cache → L3 cache → main memory (RAM) → SSD → HDD → magnetic tape. (Diagram: GeeksforGeeks, "Memory Hierarchy Design".)*
 
-26. **Difference between ROM and RAM.** *[ICT Ministry Assistant Programmer 2017 compact it 1240-1241 (ET: N/A)]*
+27. **Difference between ROM and RAM.** *[ICT Ministry Assistant Programmer 2017 compact it 1240-1241 (ET: N/A)]*
 
 Answer: `ROM` holds permanent firmware — non-volatile and normally read only. `RAM` is the working memory — fast, read/write and volatile.
 
@@ -3502,30 +3562,40 @@ Answer: `ROM` holds permanent firmware — non-volatile and normally read only. 
 
     - How they cooperate at start-up: RAM is empty when the power comes on, so the CPU begins fetching instructions from `ROM`. The BIOS there tests the hardware and loads the operating system from disk into `RAM`, and from that moment the machine runs out of RAM.
 
-27. **The CPU is fast, but the RAM is slow, causing the CPU to wait for memory access and resulting in slow response time.** *[ICB Securities Trading Company Limited Assistant Programmer 27.06.2026 debug it (ET: N/A)]*
-   * **a.** To improve response time, should the CPU or RAM be upgraded? Explain.
-   * **b.** If the RAM speed is doubled, will the memory latency be reduced by half? Explain.
-
-    Answer:
-
-    a) Upgrade RAM, not the CPU:
-    - The slow part here is memory access, not instruction execution, so this is a memory bottleneck (the CPU-memory speed gap).
-    - Making the CPU faster does not help — a faster CPU just reaches the next memory request sooner and ends up waiting even longer for the same slow RAM.
-    - Upgrading RAM (higher clock speed, lower latency, more bandwidth) or adding a larger/faster cache directly cuts the wait time, so it gives the real improvement in response time.
-
-    b) No, latency does not simply become half:
-    - RAM latency has more than one part — the memory chip's own access time, the memory controller/bus delay, and fixed overheads like row activation and command timing.
-    - Doubling the clock speed only shrinks the clock-cycle-dependent part; the fixed, non-frequency-dependent delays stay the same.
-    - So doubling RAM speed improves latency, but by less than half in practice — the exact gain depends on how much of the total delay was actually clock-speed dependent.
-
-   Why the gap is bridged with cache
-   ![A memory hierarchy in which a small fast cache sits between the fast CPU and the much slower main memory](images/memory-hierarchy-gfg.webp)
-
-   *The processor-memory speed gap is the central problem of computer architecture. The answer is a **small, fast cache** holding the data most recently and most frequently used — which works only because real programs obey the **principle of locality**. (Diagram: GeeksforGeeks, "Memory Hierarchy Design".)*
-
 ## RAID Architecture & Storage (16)
 
-1. **Which RAID level is best and why?** *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 compact it 319 (ET: N/A)], [BEPRC Assistant Programmer 08.08.2026 (ET: N/A)]*
+### Previous Year Questions (16)
+
+1. **Define RAID. Explain RAID 0, RAID 1, RAID 5, and RAID 10, highlighting their working principles, advantages, and disadvantages.** *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
+
+   Answer: `RAID (Redundant Array of Independent Disks)` is a storage technique that combines multiple physical hard drives or SSDs into a single logical drive. It is used to boost read/write speed, protect against disk failure (fault tolerance), or both.
+
+   ![RAID 0 data striping across two disks without redundancy](images/raid-0-gfg.png)
+
+   *RAID 0 stripes data blocks across disks for speed. (Diagram: GeeksforGeeks, "RAID Levels".)*
+
+   RAID Levels Explained
+   - **RAID 0 (Striping):** Splits data into blocks and writes them evenly across 2 or more disks with no backup copy.
+     - *Advantages:* Fastest read/write speed; 100% of total disk space is usable.
+     - *Disadvantages:* Zero fault tolerance—if even one disk fails, all data is lost.
+   - **RAID 1 (Mirroring):** Writes an exact copy of every file onto 2 or more disks at the same time.
+     - *Advantages:* Very high reliability (survives a disk failure); fast read speed; simple recovery.
+     - *Disadvantages:* Only 50% of total storage is usable; slower writes because data is written twice.
+   - **RAID 5 (Striping with Distributed Parity):** Stripes data and `parity` (error-checking math data) across at least 3 disks.
+     - *Advantages:* Good balance of speed, storage efficiency ($(N-1)$ disks usable), and 1-disk fault tolerance.
+     - *Disadvantages:* Slower writes due to parity calculation; rebuilding a failed disk takes time; fails if 2 disks die together.
+   - **RAID 10 (RAID 1+0 — Striping over Mirrors):** Combines RAID 1 mirrored pairs and stripes data across them (needs at least 4 disks).
+     - *Advantages:* Very fast read/write performance, high fault tolerance, and fast rebuilds.
+     - *Disadvantages:* Expensive because 50% of total disk space is used for mirroring.
+
+   | Level | Min Disks | Usable Capacity | Fault Tolerance | Best For |
+   |---|---|---|---|---|
+   | RAID 0 | 2 | 100% | None | Temporary/high-speed cache |
+   | RAID 1 | 2 | 50% | 1 disk per pair | OS drives, small critical DBs |
+   | RAID 5 | 3 | $(N-1)/N$ | 1 disk | File servers, balanced workloads |
+   | RAID 10 | 4 | 50% | Multiple (1 per pair) | High-traffic banking databases |
+
+2. **Which RAID level is best and why?** *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 compact it 319 (ET: N/A)], [BEPRC Assistant Programmer 08.08.2026 (ET: N/A)]*
 
 Answer: There is `no single best RAID level` — it depends on whether performance, capacity or safety matters most. For general-purpose server use, `RAID 10` is usually called best, and `RAID 5` the best value.
 
@@ -3553,7 +3623,7 @@ Answer: There is `no single best RAID level` — it depends on whether performan
    - In practice: max speed/disposable data -> RAID 0; two disks, need safety -> RAID 1; capacity with tolerable slow writes -> RAID 5; large disks/long rebuilds -> RAID 6; database/write-heavy, budget OK -> RAID 10 (usual answer).
    - Key caveat: `RAID is not a backup` — it protects only against disk failure, not deletion, ransomware, corruption, fire or theft, since all of those get written to every disk at once. A separate off-site backup is still required.
 
-2. **Striping with parity is done in which level of RAID.** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1452 (ET: N/A)]*
+3. **Striping with parity is done in which level of RAID.** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1452 (ET: N/A)]*
 
 Answer: Striping with parity is done in `RAID 5`.
 
@@ -3606,7 +3676,29 @@ Answer: Striping with parity is done in `RAID 5`.
 
    *Striping **with** parity is **RAID 5** (one parity block per stripe, rotated) and **RAID 6** (two). RAID 3 and 4 also use parity but keep it on one dedicated disk, which becomes a bottleneck. (Diagram: GeeksforGeeks, "RAID (Redundant Arrays of Independent Disks)".)*
 
-3. **Concept of RAID, Relevance in Database, Uses in Database, is it possible?** *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 compact it 319 (ET: N/A)]*
+4. **How to solve drive failure in RAID?** *[Bangladesh Oil Gas Mineral Corporation (PetroBangla) Assistant Manager (CSE/IT) 31.06.2024 compact it 1454 (ET: BUET)]*
+
+Answer: How a drive failure is handled depends on the RAID level and whether the array is `degraded` or has already lost data.
+
+   1. Detect — the controller alerts (amber LED, monitoring software) and reports the array `degraded`. RAID 1/5/6/10 keep running in degraded mode (no protection left); RAID 0 has no redundancy, so failure means immediate total loss.
+   2. Act fast — a degraded array has no fault tolerance; a second failure in RAID 1/5 destroys everything.
+   3. Verify the backup exists before touching anything, in case the rebuild goes wrong.
+   4. Replace the drive — hot-swap if supported (pull and insert while running), else cold-swap (shut down first). Must be same/larger capacity and the verified correct bay — pulling the wrong drive from a degraded RAID 5 destroys the array instantly.
+   5. Rebuild:
+   ```
+      RAID 1/10 : new disk COPIED from its mirror -- fast, stresses one drive
+      RAID 5    : all survivors read in full, missing blocks recomputed by
+                  XOR -- slow, stresses every drive
+      RAID 6    : same, but can still survive one more failure meanwhile
+   ```
+   - With a `hot spare`, the rebuild starts automatically the instant failure is detected — the single most valuable configuration choice. Rebuild can take hours to over a day, during which the array stays vulnerable.
+   6. Verify — confirm the controller reports `Optimal`, run a consistency check, verify the file system, replace the consumed hot spare.
+
+   If redundancy is already exhausted (RAID 0 any failure, RAID 1/5 second failure, RAID 6 third failure) — total loss; restore from backup, or use an expensive, non-guaranteed data-recovery service.
+
+   Preventing it: configure a hot spare, monitor SMART and replace drives showing reallocated sectors early, prefer RAID 6 over RAID 5 for large-drive arrays, avoid buying all disks from one batch, and keep off-site backups regardless.
+
+5. **Concept of RAID, Relevance in Database, Uses in Database, is it possible?** *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 compact it 319 (ET: N/A)]*
 
 Answer: Concept of RAID
    - `RAID` stands for `Redundant Array of Independent Disks`. It combines several physical disks into `one logical drive`, so that the operating system sees a single volume.
@@ -3659,29 +3751,38 @@ Answer: Concept of RAID
 
    - The essential caveat: `RAID is not a backup`. It protects only against `disk failure`. A dropped table, a ransomware attack, a corrupted page, a fire or a theft is written faithfully to every disk in the array at the same instant. A database still needs full backups, log backups and an off-site copy.
 
-4. **How to solve drive failure in RAID?** *[Bangladesh Oil Gas Mineral Corporation (PetroBangla) Assistant Manager (CSE/IT) 31.06.2024 compact it 1454 (ET: BUET)]*
+6. **What is RAID technology? Why it's important Server in data center?** *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 compact it 555 (ET: BIBM)]*
 
-Answer: How a drive failure is handled depends on the RAID level and whether the array is `degraded` or has already lost data.
-
-   1. Detect — the controller alerts (amber LED, monitoring software) and reports the array `degraded`. RAID 1/5/6/10 keep running in degraded mode (no protection left); RAID 0 has no redundancy, so failure means immediate total loss.
-   2. Act fast — a degraded array has no fault tolerance; a second failure in RAID 1/5 destroys everything.
-   3. Verify the backup exists before touching anything, in case the rebuild goes wrong.
-   4. Replace the drive — hot-swap if supported (pull and insert while running), else cold-swap (shut down first). Must be same/larger capacity and the verified correct bay — pulling the wrong drive from a degraded RAID 5 destroys the array instantly.
-   5. Rebuild:
+Answer: What RAID technology is
+   - `RAID` combines several physical disks into one logical drive using three techniques:
    ```
-      RAID 1/10 : new disk COPIED from its mirror -- fast, stresses one drive
-      RAID 5    : all survivors read in full, missing blocks recomputed by
-                  XOR -- slow, stresses every drive
-      RAID 6    : same, but can still survive one more failure meanwhile
+      Striping  : data split across disks, accessed in parallel -> speed
+      Mirroring : same data on two disks -> redundancy
+      Parity    : XOR checksum that rebuilds a lost block
    ```
-   - With a `hot spare`, the rebuild starts automatically the instant failure is detected — the single most valuable configuration choice. Rebuild can take hours to over a day, during which the array stays vulnerable.
-   6. Verify — confirm the controller reports `Optimal`, run a consistency check, verify the file system, replace the consumed hot spare.
+   - Common levels: RAID 0 (striping only), RAID 1 (mirroring), RAID 5 (distributed parity), RAID 6 (double parity), RAID 10 (mirrored+striped) — implemented in hardware (dedicated controller) or software (OS-managed, cheaper but uses host CPU).
 
-   If redundancy is already exhausted (RAID 0 any failure, RAID 1/5 second failure, RAID 6 third failure) — total loss; restore from backup, or use an expensive, non-guaranteed data-recovery service.
+   Why it matters in a data centre
+   - High availability — disks are the most failure-prone component; RAID keeps the server running in degraded mode through a failure, and a hot spare starts the rebuild automatically.
+   - No downtime for replacement — hot-swapping lets a failed drive be replaced live; a "five nines" SLA (99.999%, ~5 min/year outage) is impossible without disk-level redundancy.
+   - Performance under load — striping spreads thousands of concurrent requests across spindles, so throughput scales with disk count.
+   - Large logical volumes — databases, VM images and archives outgrow any single drive.
+   - Compliance — banks/government systems (e.g. Bangladesh Bank's ICT Security Guideline) mandate redundant storage.
+   - Protects the transaction log — losing it breaks the durability guarantee of ACID.
+   - Foundation for virtualisation/cloud — one host runs dozens of VMs; a bare disk failure would take them all down at once.
 
-   Preventing it: configure a hot spare, monitor SMART and replace drives showing reallocated sectors early, prefer RAID 6 over RAID 5 for large-drive arrays, avoid buying all disks from one batch, and keep off-site backups regardless.
+   Which level a data centre uses
+   ```
+      Database/OLTP servers      -> RAID 10  (fast writes, fast rebuild)
+      File and web servers       -> RAID 5   (capacity with safety)
+      Large archives, big drives -> RAID 6   (survives a 2nd failure mid-rebuild)
+      Boot volumes               -> RAID 1
+      Scratch/cache              -> RAID 0   (data disposable)
+   ```
 
-5. **Explain the purpose of RAID.** *[Pubali Bank Limited Hardware Engineer 18.03.2023 compact it 564 (ET: N/A)]*
+   - Caveat that must accompany any RAID answer: `RAID is not a backup` — it protects against disk failure alone. Deletion, ransomware, corruption, fire and theft hit every disk in the array simultaneously, so off-site backups remain essential.
+
+7. **Explain the purpose of RAID.** *[Pubali Bank Limited Hardware Engineer 18.03.2023 compact it 564 (ET: N/A)]*
 
 Answer: `RAID` (Redundant Array of Independent Disks) combines several physical disks into one logical drive, to improve `performance`, `fault tolerance` and `capacity` beyond a single disk.
 
@@ -3702,7 +3803,7 @@ Answer: `RAID` (Redundant Array of Independent Disks) combines several physical 
    - Used in database/file/mail servers, virtualisation hosts, NAS/SAN, video editing, every data centre.
    - Caveat: `RAID is not a backup` — it protects only against disk failure; accidental deletion, ransomware, corruption, fire and theft are written faithfully to every disk at once, so a separate off-site backup is still required.
 
-6. **What do you mean by RAID? Write the difference types of RAID level.** *[Ministry of Land Assistant Maintenance Engineer 2023 compact it 595 (ET: N/A)]*
+8. **What do you mean by RAID? Write the difference types of RAID level.** *[Ministry of Land Assistant Maintenance Engineer 2023 compact it 595 (ET: N/A)]*
 
 Answer: What RAID is
    - `RAID` stands for `Redundant Array of Independent Disks`. Several physical disks are combined into `one logical drive`, which the operating system sees as a single volume.
@@ -3796,86 +3897,6 @@ Answer: What RAID is
    ![Striping with parity spread across every disk in RAID 5](images/raid-5-gfg.png)
 
    ***Level 5** — striping plus distributed parity; **Level 6** adds a second parity block and survives two failures; **Level 10** mirrors striped sets for both speed and safety. (Diagram: GeeksforGeeks, "RAID (Redundant Arrays of Independent Disks)".)*
-
-7. **What is RAID technology? Why it's important Server in data center?** *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 compact it 555 (ET: BIBM)]*
-
-Answer: What RAID technology is
-   - `RAID` combines several physical disks into one logical drive using three techniques:
-   ```
-      Striping  : data split across disks, accessed in parallel -> speed
-      Mirroring : same data on two disks -> redundancy
-      Parity    : XOR checksum that rebuilds a lost block
-   ```
-   - Common levels: RAID 0 (striping only), RAID 1 (mirroring), RAID 5 (distributed parity), RAID 6 (double parity), RAID 10 (mirrored+striped) — implemented in hardware (dedicated controller) or software (OS-managed, cheaper but uses host CPU).
-
-   Why it matters in a data centre
-   - High availability — disks are the most failure-prone component; RAID keeps the server running in degraded mode through a failure, and a hot spare starts the rebuild automatically.
-   - No downtime for replacement — hot-swapping lets a failed drive be replaced live; a "five nines" SLA (99.999%, ~5 min/year outage) is impossible without disk-level redundancy.
-   - Performance under load — striping spreads thousands of concurrent requests across spindles, so throughput scales with disk count.
-   - Large logical volumes — databases, VM images and archives outgrow any single drive.
-   - Compliance — banks/government systems (e.g. Bangladesh Bank's ICT Security Guideline) mandate redundant storage.
-   - Protects the transaction log — losing it breaks the durability guarantee of ACID.
-   - Foundation for virtualisation/cloud — one host runs dozens of VMs; a bare disk failure would take them all down at once.
-
-   Which level a data centre uses
-   ```
-      Database/OLTP servers      -> RAID 10  (fast writes, fast rebuild)
-      File and web servers       -> RAID 5   (capacity with safety)
-      Large archives, big drives -> RAID 6   (survives a 2nd failure mid-rebuild)
-      Boot volumes               -> RAID 1
-      Scratch/cache              -> RAID 0   (data disposable)
-   ```
-
-   - Caveat that must accompany any RAID answer: `RAID is not a backup` — it protects against disk failure alone. Deletion, ransomware, corruption, fire and theft hit every disk in the array simultaneously, so off-site backups remain essential.
-
-8. **(a) Compare RAID 1 and RAID 5 levels. Which one you prefer? Why?** *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 compact it 691 (ET: N/A)]*
-
-Answer: Comparison of RAID 1 and RAID 5
-
-   `RAID 1 — mirroring`
-   ```
-      Disk 1   Disk 2
-      ------   ------
-        A        A
-        B        B
-        C        C
-   ```
-   - Every block written identically to both disks; min 2 disks, 50% usable, survives one failure per mirror; rebuild is a straight copy — fast, low risk.
-
-   `RAID 5 — striping with distributed parity`
-   ```
-      Disk 1   Disk 2   Disk 3   Disk 4
-      ------   ------   ------   ------
-        A1       A2       A3       Ap
-        B1       B2       Bp       B4
-        C1       Cp       C3       C4
-        Dp       D2       D3       D4
-   ```
-   - Data striped, parity block per stripe rotates across disks; min 3 disks, (n-1)/n usable (75-80%); parity `Ap = A1 XOR A2 XOR A3`, recovered by XOR-ing survivors.
-
-   | Point | RAID 1 | RAID 5 |
-   |---|---|---|
-   | Minimum disks | 2 | 3 |
-   | Usable capacity | 50% | (n-1)/n — 75% or more |
-   | Fault tolerance | 1 disk per mirror | 1 disk |
-   | Write performance | Normal — 2 ops | Slow — 4 ops (write penalty) |
-   | Rebuild speed/risk | Fast copy, low risk | Slow, all disks stressed for hours |
-   | Cost per usable GB | High | Lower |
-   | Best for | OS drives, transaction logs | File servers, archives, read-heavy work |
-
-   Which is preferred
-   - Write-heavy systems (database, transaction log, mail server) -> `RAID 1` (or RAID 10): RAID 5's 4-op write penalty is too slow, its rebuilds are long and stress every disk (risking a 2nd failure), and it has a "write hole" without a battery-backed cache.
-   - Read-heavy, capacity-first systems (file server, archive, media library) -> `RAID 5`: 75-80% usable capacity vs RAID 1's 50%, with equally good reads.
-   - Practical rule: RAID 1 for OS/database log, RAID 5 (or RAID 6 on large drives) for bulk data; RAID 10 combines both strengths and is the standard for production databases where budget allows.
-
-   RAID 1 against RAID 5
-   ![Mirrored pairs of disks storing identical data in RAID 1](images/raid-1-gfg.png)
-
-   ***RAID 1* — simple, fast writes, instant rebuild, but half the capacity is spent on the mirror. (Diagram: GeeksforGeeks, "RAID (Redundant Arrays of Independent Disks)".)*
-
-   ![Striped data with rotating parity blocks in RAID 5](images/raid-5-gfg.png)
-
-   ***RAID 5* — far better capacity efficiency and good read speed, but every write has to update parity (the "write penalty") and a rebuild is slow and risky on large disks. Choose RAID 1 for small, write-heavy volumes such as a database log; RAID 5 for large, read-heavy storage. (Diagram: GeeksforGeeks, "RAID (Redundant Arrays of Independent Disks)".)*
 
 9. **What is RAID?** *[BKSP Assistant Programmer 03.12.2022 compact it 730 (ET: N/A)]*
 
@@ -4019,38 +4040,54 @@ Answer: What RAID is
 
    ***RAID 5:* safety by parity, at the cost of only one disk — the practical compromise. RAID 1 wins on write speed and rebuild simplicity, RAID 5 on usable capacity. (Diagram: GeeksforGeeks, "RAID (Redundant Arrays of Independent Disks)".)*
 
-11. **What is RAID technology? Describe about the advantages of RAID technology.** *[BITAC Assistant Maintenance Engineer (ICT) 2021 compact it 820 (ET: BUET)]*
+11. **(a) Compare RAID 1 and RAID 5 levels. Which one you prefer? Why?** *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 compact it 691 (ET: N/A)]*
 
-Answer: What RAID technology is
-    - `RAID` combines several physical disks into one logical drive, seen by the OS as a single volume, using three techniques:
-    ```
-       Striping  : data split across disks, read/written in parallel -> speed
-       Mirroring : same data on two disks -> redundancy
-       Parity    : XOR checksum from which a lost block is recomputed
-    ```
-    - Levels: RAID 0 (striping), RAID 1 (mirroring), RAID 5 (distributed parity), RAID 6 (double parity), RAID 10 (mirrored+striped) — hardware (dedicated controller) or software (OS-managed).
+Answer: Comparison of RAID 1 and RAID 5
 
-    Advantages
-    - Fault tolerance (main advantage): RAID 1/10 keep a full copy, RAID 5 recomputes from parity, RAID 6 survives two failures.
-    - High availability: keeps running in degraded mode; hot-swap replaces a drive live, and a hot spare rebuilds automatically.
-    - Better performance: striping lets disks work in parallel, so throughput scales with drive count; a mirrored pair serves two reads at once.
-    - Larger logical capacity, exceeding any single disk.
-    - Lower downtime cost: converts a service-stopping event into routine maintenance.
-    - Data integrity: parity/mirroring detect (RAID 6 corrects) silent corruption.
-    - Scalability: RAID 5 can grow one disk at a time.
-    - Flexibility: the level is chosen to match the workload's speed/capacity/safety needs.
-    - Cost-effective and transparent: ordinary drives give server-duplication-level reliability, with no application changes needed.
+   `RAID 1 — mirroring`
+   ```
+      Disk 1   Disk 2
+      ------   ------
+        A        A
+        B        B
+        C        C
+   ```
+   - Every block written identically to both disks; min 2 disks, 50% usable, survives one failure per mirror; rebuild is a straight copy — fast, low risk.
 
-    Disadvantages, for balance
-    ```
-       Extra disks cost money/capacity (50% lost in RAID 1/10)
-       RAID 5/6 impose a write penalty
-       Rebuilds are slow and risky on large drives
-       A hardware controller is itself a single point of failure
-       Added configuration/monitoring complexity
-    ```
+   `RAID 5 — striping with distributed parity`
+   ```
+      Disk 1   Disk 2   Disk 3   Disk 4
+      ------   ------   ------   ------
+        A1       A2       A3       Ap
+        B1       B2       Bp       B4
+        C1       Cp       C3       C4
+        Dp       D2       D3       D4
+   ```
+   - Data striped, parity block per stripe rotates across disks; min 3 disks, (n-1)/n usable (75-80%); parity `Ap = A1 XOR A2 XOR A3`, recovered by XOR-ing survivors.
 
-    - Caveat: `RAID is not a backup` — it protects only against disk failure. Deletion, ransomware, corruption, fire or theft hits every disk at once, so off-site backups remain essential.
+   | Point | RAID 1 | RAID 5 |
+   |---|---|---|
+   | Minimum disks | 2 | 3 |
+   | Usable capacity | 50% | (n-1)/n — 75% or more |
+   | Fault tolerance | 1 disk per mirror | 1 disk |
+   | Write performance | Normal — 2 ops | Slow — 4 ops (write penalty) |
+   | Rebuild speed/risk | Fast copy, low risk | Slow, all disks stressed for hours |
+   | Cost per usable GB | High | Lower |
+   | Best for | OS drives, transaction logs | File servers, archives, read-heavy work |
+
+   Which is preferred
+   - Write-heavy systems (database, transaction log, mail server) -> `RAID 1` (or RAID 10): RAID 5's 4-op write penalty is too slow, its rebuilds are long and stress every disk (risking a 2nd failure), and it has a "write hole" without a battery-backed cache.
+   - Read-heavy, capacity-first systems (file server, archive, media library) -> `RAID 5`: 75-80% usable capacity vs RAID 1's 50%, with equally good reads.
+   - Practical rule: RAID 1 for OS/database log, RAID 5 (or RAID 6 on large drives) for bulk data; RAID 10 combines both strengths and is the standard for production databases where budget allows.
+
+   RAID 1 against RAID 5
+   ![Mirrored pairs of disks storing identical data in RAID 1](images/raid-1-gfg.png)
+
+   ***RAID 1* — simple, fast writes, instant rebuild, but half the capacity is spent on the mirror. (Diagram: GeeksforGeeks, "RAID (Redundant Arrays of Independent Disks)".)*
+
+   ![Striped data with rotating parity blocks in RAID 5](images/raid-5-gfg.png)
+
+   ***RAID 5* — far better capacity efficiency and good read speed, but every write has to update parity (the "write penalty") and a rebuild is slow and risky on large disks. Choose RAID 1 for small, write-heavy volumes such as a database log; RAID 5 for large, read-heavy storage. (Diagram: GeeksforGeeks, "RAID (Redundant Arrays of Independent Disks)".)*
 
 12. **Why necessary to use RAID? If you choose a RAID level for an organization with huge data process. Justify your answer?** *[RAKUB Maintenance Engineer (PO) 05.10.2021 compact it 854 (ET: N/A)]*
 
@@ -4093,7 +4130,40 @@ Answer: Why RAID is necessary
 
     - Standing caveat: `RAID is not a backup` — it handles disk failure alone. Deletion, ransomware, corruption, fire and theft reach every disk at once, so off-site and immutable backups are still required.
 
-13. **Your office need some storage device. Highest capacity 500GB. Two system backup of 30GB. Using RAID 1, Explain how many storage devices will need?** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 compact it 1032 (ET: BUET)]*
+13. **What is RAID technology? Describe about the advantages of RAID technology.** *[BITAC Assistant Maintenance Engineer (ICT) 2021 compact it 820 (ET: BUET)]*
+
+Answer: What RAID technology is
+    - `RAID` combines several physical disks into one logical drive, seen by the OS as a single volume, using three techniques:
+    ```
+       Striping  : data split across disks, read/written in parallel -> speed
+       Mirroring : same data on two disks -> redundancy
+       Parity    : XOR checksum from which a lost block is recomputed
+    ```
+    - Levels: RAID 0 (striping), RAID 1 (mirroring), RAID 5 (distributed parity), RAID 6 (double parity), RAID 10 (mirrored+striped) — hardware (dedicated controller) or software (OS-managed).
+
+    Advantages
+    - Fault tolerance (main advantage): RAID 1/10 keep a full copy, RAID 5 recomputes from parity, RAID 6 survives two failures.
+    - High availability: keeps running in degraded mode; hot-swap replaces a drive live, and a hot spare rebuilds automatically.
+    - Better performance: striping lets disks work in parallel, so throughput scales with drive count; a mirrored pair serves two reads at once.
+    - Larger logical capacity, exceeding any single disk.
+    - Lower downtime cost: converts a service-stopping event into routine maintenance.
+    - Data integrity: parity/mirroring detect (RAID 6 corrects) silent corruption.
+    - Scalability: RAID 5 can grow one disk at a time.
+    - Flexibility: the level is chosen to match the workload's speed/capacity/safety needs.
+    - Cost-effective and transparent: ordinary drives give server-duplication-level reliability, with no application changes needed.
+
+    Disadvantages, for balance
+    ```
+       Extra disks cost money/capacity (50% lost in RAID 1/10)
+       RAID 5/6 impose a write penalty
+       Rebuilds are slow and risky on large drives
+       A hardware controller is itself a single point of failure
+       Added configuration/monitoring complexity
+    ```
+
+    - Caveat: `RAID is not a backup` — it protects only against disk failure. Deletion, ransomware, corruption, fire or theft hits every disk at once, so off-site backups remain essential.
+
+14. **Your office need some storage device. Highest capacity 500GB. Two system backup of 30GB. Using RAID 1, Explain how many storage devices will need?** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 compact it 1032 (ET: BUET)]*
 
 Answer: In `RAID 1` every block is written to two disks, so the `usable capacity is half` the raw capacity.
     ```
@@ -4161,7 +4231,7 @@ Answer: In `RAID 1` every block is written to two disks, so the `usable capacity
     - The drives should be of the same model and capacity, but ideally not all from the same production batch, since drives from one batch tend to fail at similar times.
     - And the standing caveat: `RAID 1 is not a backup`. It protects against disk failure only. The two system backups should also be copied to separate `off-site` media, because a fire, a theft or a ransomware attack would destroy both mirrored disks together.
 
-14. **What is RAID level? Write down of RAID level 0, level 1 and level 5?** *[Dutch Bangla Bank Assistant Network/Hardware Engineer 2019 compact it 1159 (ET: BUET)]*
+15. **What is RAID level? Write down of RAID level 0, level 1 and level 5?** *[Dutch Bangla Bank Assistant Network/Hardware Engineer 2019 compact it 1159 (ET: BUET)]*
 
 Answer: What a RAID level is
     - A `RAID level` is a defined way of arranging data across an array's disks — each is a different trade-off between performance, capacity and fault tolerance, built from `striping` (speed), `mirroring` (redundancy) and `parity` (cheaper redundancy).
@@ -4220,7 +4290,7 @@ Answer: What a RAID level is
 
    ***RAID 5 — striping with distributed parity.** Needs at least 3 disks, survives **one** failure, and loses only one disk's worth of capacity to parity. The usual choice for servers. (Diagram: GeeksforGeeks, "RAID (Redundant Arrays of Independent Disks)".)*
 
-15. **Describe RAID level.** *[Dutch Bangla Bank Ltd. Probationary Officer (Software) 2018 compact it 1199 (ET: N/A)]*
+16. **Describe RAID level.** *[Dutch Bangla Bank Ltd. Probationary Officer (Software) 2018 compact it 1199 (ET: N/A)]*
 
 Answer: A `RAID level` defines how data is arranged across the disks of an array. Each level is a different trade-off between `performance`, `capacity` and `fault tolerance`, built from three techniques: `striping`, `mirroring` and `parity`.
 
@@ -4295,38 +4365,37 @@ Answer: A `RAID level` defines how data is arranged across the disks of an array
 
     - Remember the caveat: `RAID is not a backup`. It survives disk failure alone; deletion, corruption, ransomware and fire reach every disk at once.
 
-16. **Define RAID. Explain RAID 0, RAID 1, RAID 5, and RAID 10, highlighting their working principles, advantages, and disadvantages.** *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
-
-   Answer: `RAID (Redundant Array of Independent Disks)` is a storage technique that combines multiple physical hard drives or SSDs into a single logical drive. It is used to boost read/write speed, protect against disk failure (fault tolerance), or both.
-
-   ![RAID 0 data striping across two disks without redundancy](images/raid-0-gfg.png)
-
-   *RAID 0 stripes data blocks across disks for speed. (Diagram: GeeksforGeeks, "RAID Levels".)*
-
-   RAID Levels Explained
-   - **RAID 0 (Striping):** Splits data into blocks and writes them evenly across 2 or more disks with no backup copy.
-     - *Advantages:* Fastest read/write speed; 100% of total disk space is usable.
-     - *Disadvantages:* Zero fault tolerance—if even one disk fails, all data is lost.
-   - **RAID 1 (Mirroring):** Writes an exact copy of every file onto 2 or more disks at the same time.
-     - *Advantages:* Very high reliability (survives a disk failure); fast read speed; simple recovery.
-     - *Disadvantages:* Only 50% of total storage is usable; slower writes because data is written twice.
-   - **RAID 5 (Striping with Distributed Parity):** Stripes data and `parity` (error-checking math data) across at least 3 disks.
-     - *Advantages:* Good balance of speed, storage efficiency ($(N-1)$ disks usable), and 1-disk fault tolerance.
-     - *Disadvantages:* Slower writes due to parity calculation; rebuilding a failed disk takes time; fails if 2 disks die together.
-   - **RAID 10 (RAID 1+0 — Striping over Mirrors):** Combines RAID 1 mirrored pairs and stripes data across them (needs at least 4 disks).
-     - *Advantages:* Very fast read/write performance, high fault tolerance, and fast rebuilds.
-     - *Disadvantages:* Expensive because 50% of total disk space is used for mirroring.
-
-   | Level | Min Disks | Usable Capacity | Fault Tolerance | Best For |
-   |---|---|---|---|---|
-   | RAID 0 | 2 | 100% | None | Temporary/high-speed cache |
-   | RAID 1 | 2 | 50% | 1 disk per pair | OS drives, small critical DBs |
-   | RAID 5 | 3 | $(N-1)/N$ | 1 disk | File servers, balanced workloads |
-   | RAID 10 | 4 | 50% | Multiple (1 per pair) | High-traffic banking databases |
-
 ## Cache Memory (15)
 
-1. **Explain the difference between a "Compulsory Miss" (Cold Miss) and a "Capacity Miss" in cache memory.** [SO IT 25-07-2026]
+### Previous Year Questions (15)
+
+1. **A processor has a cache hit ratio of 90%, a cache access time of 5 ns, and a main-memory access time of 80 ns. Calculate the average memory access time, assuming a cache miss requires an additional main-memory access after the cache lookup.** *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
+
+   Answer: The **Average Memory Access Time (AMAT)** is **13 ns**.
+
+   ![Diagram of CPU checking cache memory first and accessing main memory on a cache miss](images/cache-memory-gfg.webp)
+
+   *Hierarchical cache lookup before main memory access. (Diagram: GeeksforGeeks, "Cache Memory in Computer Organization".)*
+
+   Given Data
+   - Cache Hit Ratio ($H$) $= 90\% = 0.90$
+   - Cache Miss Ratio ($1 - H$) $= 1 - 0.90 = 0.10$
+   - Cache Access Time ($T_c$) $= 5\text{ ns}$
+   - Main Memory Access Time ($T_m$) $= 80\text{ ns}$
+
+   Formula (Hierarchical Access)
+   Because the CPU checks the cache first and only goes to main memory after a miss, a miss takes $T_c + T_m$:
+   $$\text{AMAT} = (H \times T_c) + (1 - H) \times (T_c + T_m)$$
+
+   Step-by-Step Calculation
+   - Time spent on cache hits $= 0.90 \times 5 = 4.5\text{ ns}$
+   - Time spent on cache misses $= 0.10 \times (5 + 80) = 0.10 \times 85 = 8.5\text{ ns}$
+   - $\text{AMAT} = 4.5 + 8.5 = \mathbf{13\text{ ns}}$
+
+   Points to note
+   - Read the wording carefully: "requires an additional main-memory access *after* the cache lookup" confirms hierarchical access ($T_c + T_m$ on miss), not simultaneous access.
+
+2. **Explain the difference between a "Compulsory Miss" (Cold Miss) and a "Capacity Miss" in cache memory.** [SO IT 25-07-2026]
 
 Answer: Cache misses fall into three kinds, the `three C's`: compulsory, capacity and conflict.
 
@@ -4358,7 +4427,7 @@ Answer: Cache misses fall into three kinds, the `three C's`: compulsory, capacit
 
    - Exam tip: simulate on an infinite fully-associative cache — remaining misses are compulsory; shrink to real size (still fully associative) — extra misses are capacity; apply real associativity — the rest are conflict.
 
-2. **(d) What is cache memory? Explain the concepts of (i) Cache hit and (ii) Cache miss.** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1352 (ET: N/A)]*
+3. **(d) What is cache memory? Explain the concepts of (i) Cache hit and (ii) Cache miss.** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1352 (ET: N/A)]*
 
 Answer: What cache memory is
    - `Cache memory` is a small, very fast memory placed between the CPU and main memory. It holds copies of the instructions and data that have been used most recently, so the CPU usually finds what it needs without waiting for RAM.
@@ -4423,7 +4492,7 @@ Answer: What cache memory is
 
    *A **hit** means the word was already in the cache and is returned in a few nanoseconds. A **miss** means it was not, so the block must be fetched from main memory and installed — costing roughly ten times as long. The **hit ratio** is what decides effective memory speed. (Diagram: GeeksforGeeks, "Cache Memory in Computer Organization".)*
 
-3. **Write advantage and disadvantage of direct mapping and associative mapping between cache memory and main memory.** *[BCIC Assistant Programmer 14.02.2025 compact it 1330 (ET: BUET)]*
+4. **Write advantage and disadvantage of direct mapping and associative mapping between cache memory and main memory.** *[BCIC Assistant Programmer 14.02.2025 compact it 1330 (ET: BUET)]*
 
 Answer: The `mapping function` decides where a block of main memory may be placed in the cache — the three schemes are direct, associative and set-associative.
 
@@ -4461,7 +4530,7 @@ Answer: The `mapping function` decides where a block of main memory may be place
 
    - Practical compromise: `set-associative mapping`, used in almost every real processor — the cache is divided into sets of `k` lines (index picks the set, block goes anywhere within it); k=4 or 8 captures nearly all of full associativity's hit-ratio benefit at a fraction of the hardware cost.
 
-4. **How many total bits are required for a direct mapped cache with 16KB of data and 4-word blocks? Assuming a 32 bit address?** *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 compact it 421 (ET: BIBM)]*
+5. **How many total bits are required for a direct mapped cache with 16KB of data and 4-word blocks? Assuming a 32 bit address?** *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 compact it 421 (ET: BIBM)]*
 
 Answer: Given
    ```
@@ -4538,7 +4607,7 @@ Answer: Given
 
    - Points worth noting: a `larger block size` reduces the number of lines and therefore the tag overhead, but it also increases the miss penalty and can waste bandwidth on data that is never used. If the cache were `set associative`, the index would be narrower (it selects a set rather than a line) and the tag correspondingly wider.
 
-5. **6.3 Explain the difference between a "Compulsory Miss" (Cold Miss) and a "Capacity Miss" in cache memory.** *[Bangladesh Bank Senior Officer (IT), Grade-9 (Job ID-25104) 2024 (ET: N/A)]*
+6. **6.3 Explain the difference between a "Compulsory Miss" (Cold Miss) and a "Capacity Miss" in cache memory.** *[Bangladesh Bank Senior Officer (IT), Grade-9 (Job ID-25104) 2024 (ET: N/A)]*
 
 Answer: Cache misses fall into the `three C's`: compulsory, capacity and conflict — the first two are asked here.
 
@@ -4570,7 +4639,7 @@ Answer: Cache misses fall into the `three C's`: compulsory, capacity and conflic
 
    - How to separate them experimentally: simulate on an infinite fully-associative cache — remaining misses are compulsory; shrink to real size (still fully associative) — extras are capacity; apply real associativity — the rest are conflict.
 
-6. **Write Concept of cache memory in computer. How its change performance of computer?** *[BITAC Assistant Programmer 27.10.2023 compact it 559 (ET: BUTEX)]*
+7. **Write Concept of cache memory in computer. How its change performance of computer?** *[BITAC Assistant Programmer 27.10.2023 compact it 559 (ET: BUTEX)]*
 
 Answer: Concept of cache memory
    - `Cache memory` is a small, very fast memory placed between the CPU and main memory, holding copies of the instructions and data that have been used most recently.
@@ -4645,7 +4714,7 @@ Answer: Concept of cache memory
 
    *Average access time = H × Tc + (1 − H) × Tm. With a 90 % hit ratio, a 10 ns cache and a 100 ns memory, the effective time is 0.9 × 10 + 0.1 × 100 = **19 ns** — nearly five times faster than RAM alone, from a cache a thousand times smaller. (Diagram: GeeksforGeeks, "Cache Memory in Computer Organization".)*
 
-7. **Suppose we have a 16 KB of data in a direct mapped cache with 4 word blocks. Determine the size of the tag, index and offset fields if we are using a 32-bit architecture.** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 439 (ET: BIBM)]*
+8. **Suppose we have a 16 KB of data in a direct mapped cache with 4 word blocks. Determine the size of the tag, index and offset fields if we are using a 32-bit architecture.** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 439 (ET: BIBM)]*
 
 Answer: Given
    ```
@@ -4728,7 +4797,7 @@ Answer: Given
 
    - Points worth noting: only `one comparator` is needed in a direct-mapped cache, which is why it is the fastest and cheapest arrangement. If the cache were `4-way set associative`, the number of sets would be 1024/4 = 256, so the index would shrink to `8 bits` and the tag would grow to `20 bits`.
 
-8. **What is the use of cache memory?** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 compact it 676 (ET: N/A)]*
+9. **What is the use of cache memory?** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 compact it 676 (ET: N/A)]*
 
 Answer: `Cache memory` is a small, very fast memory between the CPU and main memory, holding copies of the instructions and data most recently used.
 
@@ -4779,36 +4848,6 @@ Answer: `Cache memory` is a small, very fast memory between the CPU and main mem
    ![Cache memory positioned between the processor and main memory to shorten average access time](images/cache-memory-gfg.webp)
 
    *Cache exists to exploit **locality of reference** — programs reuse the same data (temporal locality) and use neighbouring data (spatial locality), so a small recent-and-nearby copy satisfies most requests. (Diagram: GeeksforGeeks, "Cache Memory in Computer Organization".)*
-
-9. **Some of the factors determine the performance of a computer system. Cache memory is one of them. Why cache memory is one of the factors to determine the performance of a computer system?** *[BTRC Assistant Director (Technical) 2021 compact it 807 (ET: IBA)]*
-
-Answer: Cache memory determines a large part of a computer's performance because the CPU spends most of its time `waiting for memory`, and the cache is what stops that wait.
-
-   The memory wall
-   ```
-      CPU cycle       :  ~0.3 ns   (3 GHz)
-      L1 cache access :  ~1-2 ns
-      Main memory     :  ~50-100 ns  (~200 CPU cycles)
-   ```
-   - Without a cache, a 3 GHz processor would run at DRAM speed — the `memory wall` — a gap that widens every year since CPU speed improves faster than DRAM latency.
-
-   Its effect is measured directly
-   ```
-      Average access time = hit time + (miss rate x miss penalty)
-
-      Hit ratio 99% : 5 + 1  =  6 ns
-      Hit ratio 95% : 5 + 5  = 10 ns
-      Hit ratio 90% : 5 + 10 = 15 ns
-      No cache      :          105 ns
-   ```
-   - A five-point change in hit ratio changes performance by over 50%; no other single parameter has that leverage. It also keeps the pipeline fed — a miss on instruction fetch stalls the whole pipeline for hundreds of cycles — and it enters the CPI formula directly: `Effective CPI = base CPI + (mem accesses/instr x miss rate x miss penalty)`, so a base CPI of 1.0 can become 3.0 with a modest miss rate.
-
-   Other benefits
-   - Frees the memory bus (hits never reach it, which matters most when cores share one controller) and saves power (an on-die SRAM read costs far less energy than driving the external bus).
-   - Its design parameters are themselves performance decisions: larger size cuts capacity misses but costs speed; larger blocks exploit spatial locality but raise miss penalty; higher associativity cuts conflict misses but slows each access; LRU gives the best hit ratio; write-back cuts bus traffic.
-
-   - Practical evidence: two processors with identical clock and core count can differ 20-30% in real work purely from cache size/organisation — cache-aware code (loop blocking, row-major traversal) often runs several times faster than the same algorithm without regard to locality.
-   - Summary: the cache doesn't make the CPU or RAM faster — it decides how often the CPU touches the ~200x-slower level at all, so the hit ratio effectively sets the machine's real speed.
 
 10. **Assume that for a certain processor, a read request takes 50 nanoseconds on a cache miss and 5 nanoseconds on a cache hit. Suppose while running a program, it was observed that 80% of the processor's read requests result in a cache hit. The average read access time in nanoseconds is ______.** *[PGCB Assistant Engineer (CSE) 30.09.2021 compact it 864 (ET: BUET)]*
 
@@ -4865,7 +4904,37 @@ Answer: The average access time is the weighted mean of the hit time and the mis
     ```
     - An 80 per cent hit ratio is poor by modern standards; real caches reach 95-99 per cent, which is why the arrangement is so effective in practice.
 
-11. **Cache memory কী কাজে ব্যবহৃত হয়? Compiler and Interpreater -এর মধ্যে পার্থক্য লিখুন।** *[41th BCS 2021 compact it 880-881 (ET: N/A)]*
+11. **Some of the factors determine the performance of a computer system. Cache memory is one of them. Why cache memory is one of the factors to determine the performance of a computer system?** *[BTRC Assistant Director (Technical) 2021 compact it 807 (ET: IBA)]*
+
+Answer: Cache memory determines a large part of a computer's performance because the CPU spends most of its time `waiting for memory`, and the cache is what stops that wait.
+
+   The memory wall
+   ```
+      CPU cycle       :  ~0.3 ns   (3 GHz)
+      L1 cache access :  ~1-2 ns
+      Main memory     :  ~50-100 ns  (~200 CPU cycles)
+   ```
+   - Without a cache, a 3 GHz processor would run at DRAM speed — the `memory wall` — a gap that widens every year since CPU speed improves faster than DRAM latency.
+
+   Its effect is measured directly
+   ```
+      Average access time = hit time + (miss rate x miss penalty)
+
+      Hit ratio 99% : 5 + 1  =  6 ns
+      Hit ratio 95% : 5 + 5  = 10 ns
+      Hit ratio 90% : 5 + 10 = 15 ns
+      No cache      :          105 ns
+   ```
+   - A five-point change in hit ratio changes performance by over 50%; no other single parameter has that leverage. It also keeps the pipeline fed — a miss on instruction fetch stalls the whole pipeline for hundreds of cycles — and it enters the CPI formula directly: `Effective CPI = base CPI + (mem accesses/instr x miss rate x miss penalty)`, so a base CPI of 1.0 can become 3.0 with a modest miss rate.
+
+   Other benefits
+   - Frees the memory bus (hits never reach it, which matters most when cores share one controller) and saves power (an on-die SRAM read costs far less energy than driving the external bus).
+   - Its design parameters are themselves performance decisions: larger size cuts capacity misses but costs speed; larger blocks exploit spatial locality but raise miss penalty; higher associativity cuts conflict misses but slows each access; LRU gives the best hit ratio; write-back cuts bus traffic.
+
+   - Practical evidence: two processors with identical clock and core count can differ 20-30% in real work purely from cache size/organisation — cache-aware code (loop blocking, row-major traversal) often runs several times faster than the same algorithm without regard to locality.
+   - Summary: the cache doesn't make the CPU or RAM faster — it decides how often the CPU touches the ~200x-slower level at all, so the hit ratio effectively sets the machine's real speed.
+
+12. **Cache memory কী কাজে ব্যবহৃত হয়? Compiler and Interpreater -এর মধ্যে পার্থক্য লিখুন।** *[41th BCS 2021 compact it 880-881 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) Uses of cache memory
     - `Cache memory` is a small, very fast SRAM between the CPU and main memory, holding the instructions and data most recently used.
@@ -4908,7 +4977,7 @@ Answer: (Answered in English, as required for IT topics.) Uses of cache memory
 
     - Many modern languages use `both`. Java compiles to `bytecode`, which the JVM then interprets, and a `JIT (Just-In-Time)` compiler translates the hot parts to native machine code while the program runs — combining the interpreter's portability with the compiler's speed. Python does the same, compiling to `.pyc` bytecode before interpreting it.
 
-12. **(ii) Cache Memory কী? Computer এর main memory-এর সাথে এর পার্থক্য কী?** *[BPSC Assistant Network Engineer 2020 compact it 951-952 (ET: N/A)], [BPSC Assistant Maintenance Engineer (CSE) 2020 compact it 1019 (ET: N/A)]*
+13. **(ii) Cache Memory কী? Computer এর main memory-এর সাথে এর পার্থক্য কী?** *[BPSC Assistant Network Engineer 2020 compact it 951-952 (ET: N/A)], [BPSC Assistant Maintenance Engineer (CSE) 2020 compact it 1019 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) What cache memory is
     - `Cache memory` is a small, very fast memory placed between the CPU and main memory, holding copies of the instructions and data that have been used most recently.
@@ -4965,7 +5034,7 @@ Answer: (Answered in English, as required for IT topics.) What cache memory is
 
    *Cache আকারে ছোট (KB–MB) কিন্তু অনেক দ্রুত এবং দামি; Main memory বড় (GB) কিন্তু ধীর ও সস্তা। Cache-এ থাকে কেবল সম্প্রতি ও ঘন ঘন ব্যবহৃত অংশের **অনুলিপি** — মূল তথ্য থাকে RAM-এ। (Diagram: GeeksforGeeks, "Cache Memory in Computer Organization".)*
 
-13. **If main memory access time is 100ns, cache access time is 50 ns, cache hit rate is 90% then what is the average time to read from memory?** *[Bangladesh Bank Assistant Maintenance Engineer 2017 compact it 1228 (ET: N/A)]*
+14. **If main memory access time is 100ns, cache access time is 50 ns, cache hit rate is 90% then what is the average time to read from memory?** *[Bangladesh Bank Assistant Maintenance Engineer 2017 compact it 1228 (ET: N/A)]*
 
 Answer: The average access time is the weighted mean of the time taken on a hit and on a miss.
 
@@ -5035,7 +5104,7 @@ Answer: The average access time is the weighted mean of the time taken on a hit 
     ```
     - As the hit ratio approaches 1, the average approaches the cache's own access time. That is the whole aim of cache design.
 
-14. **Explain how cache memory is used to increase the processing speed of computer.** *[Multiple Ministry Assistant Programmer 2017 compact it 1230-1231 (ET: N/A)]*
+15. **Explain how cache memory is used to increase the processing speed of computer.** *[Multiple Ministry Assistant Programmer 2017 compact it 1230-1231 (ET: N/A)]*
 
 Answer: The cache increases processing speed by making sure the CPU almost never has to wait for main memory.
 
@@ -5117,33 +5186,9 @@ Answer: The cache increases processing speed by making sure the CPU almost never
 
    *Without cache the CPU would idle for most of every memory access. With it, the great majority of accesses are hits and the processor keeps working. (Diagram: GeeksforGeeks, "Cache Memory in Computer Organization".)*
 
-15. **A processor has a cache hit ratio of 90%, a cache access time of 5 ns, and a main-memory access time of 80 ns. Calculate the average memory access time, assuming a cache miss requires an additional main-memory access after the cache lookup.** *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
-
-   Answer: The **Average Memory Access Time (AMAT)** is **13 ns**.
-
-   ![Diagram of CPU checking cache memory first and accessing main memory on a cache miss](images/cache-memory-gfg.webp)
-
-   *Hierarchical cache lookup before main memory access. (Diagram: GeeksforGeeks, "Cache Memory in Computer Organization".)*
-
-   Given Data
-   - Cache Hit Ratio ($H$) $= 90\% = 0.90$
-   - Cache Miss Ratio ($1 - H$) $= 1 - 0.90 = 0.10$
-   - Cache Access Time ($T_c$) $= 5\text{ ns}$
-   - Main Memory Access Time ($T_m$) $= 80\text{ ns}$
-
-   Formula (Hierarchical Access)
-   Because the CPU checks the cache first and only goes to main memory after a miss, a miss takes $T_c + T_m$:
-   $$\text{AMAT} = (H \times T_c) + (1 - H) \times (T_c + T_m)$$
-
-   Step-by-Step Calculation
-   - Time spent on cache hits $= 0.90 \times 5 = 4.5\text{ ns}$
-   - Time spent on cache misses $= 0.10 \times (5 + 80) = 0.10 \times 85 = 8.5\text{ ns}$
-   - $\text{AMAT} = 4.5 + 8.5 = \mathbf{13\text{ ns}}$
-
-   Points to note
-   - Read the wording carefully: "requires an additional main-memory access *after* the cache lookup" confirms hierarchical access ($T_c + T_m$ on miss), not simultaneous access.
-
 ## Secondary Storage (HDD vs SSD) (10)
+
+### Previous Year Questions (10)
 
 1. **Storage technology selection directly impacts banking operations. Server A will host the Core Banking Database. Server B will host 10 years of immutable archive data. Compare Hard Disk Drives (HDD) and Solid State Drives (SSD).** *[Combined Bank Officer (IT) 09.05.2026 debug it (ET: N/A)]*
 
@@ -5294,51 +5339,7 @@ Answer: Two characteristics of an SSD
 
    - The one-line version for an exam: an SSD is `non-volatile flash storage with no moving parts, giving microsecond access times and very high random IOPS`.
 
-4. **How can you define SSD?** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 compact it 676 (ET: N/A)]*
-
-Answer: An `SSD (Solid State Drive)` is a storage device that stores data in `NAND flash memory` chips instead of on spinning magnetic platters. It has `no moving parts`, which is where the name "solid state" comes from.
-
-   How it stores a bit
-   - Each cell is a `floating-gate transistor`. The floating gate is surrounded by insulating oxide, so charge placed on it stays there with no power at all — that is what makes the drive non-volatile.
-   ```
-      Charge trapped on the floating gate  ->  bit = 0
-      No charge                            ->  bit = 1
-   ```
-   - Writing forces electrons onto the gate by `tunnelling`; erasing pulls them off, and erasing works only on a whole `block`, never on a single cell.
-
-   Main components
-   ```
-      NAND flash chips : the storage itself
-      Controller       : runs the flash translation layer, wear levelling,
-                         garbage collection and error correction
-      DRAM cache       : holds the mapping table and buffers writes
-      Interface        : SATA, or PCIe / NVMe for high performance
-   ```
-
-   Key characteristics
-   ```
-      No moving parts   : no seek time, no rotational delay
-      Access latency    : 20-100 microseconds (HDD: 5-10 milliseconds)
-      Random IOPS       : 100,000 to 1,000,000 (HDD: about 150)
-      Sequential speed  : 500 MB/s SATA to 7,000 MB/s NVMe
-      Power             : 2-5 W (HDD: 6-10 W)
-      Shock resistance  : excellent
-      Noise and heat    : minimal
-      Cost per TB       : 3 to 6 times an HDD
-      Endurance         : each cell survives a limited number of write cycles
-   ```
-
-   Cell types
-   ```
-      SLC : 1 bit per cell - fastest, longest life, most expensive
-      MLC : 2 bits per cell
-      TLC : 3 bits per cell - the common consumer choice
-      QLC : 4 bits per cell - cheapest, slowest, lowest endurance
-   ```
-
-   - Where it is used: operating system and application drives, database servers, laptops, and anywhere random access dominates. `HDDs` remain the choice for bulk archives, where cost per terabyte matters more than speed.
-
-5. **(খ) Solid State Drives (SSD) এর কার্যপ্রণালী ও ব্যবহার লিখুন।** *[BPSC Sub-Assistant Maintenance Engineer 13.10.2022 compact it 704 (ET: N/A)]*
+4. **(খ) Solid State Drives (SSD) এর কার্যপ্রণালী ও ব্যবহার লিখুন।** *[BPSC Sub-Assistant Maintenance Engineer 13.10.2022 compact it 704 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) Working principle of an SSD
 
@@ -5412,7 +5413,88 @@ Answer: (Answered in English, as required for IT topics.) Working principle of a
 
    - Where an HDD is still preferred: `bulk archives and backups`, because cost per terabyte is three to six times lower and magnetic media retains data for decades without power, whereas an unpowered SSD gradually loses charge.
 
-6. **In a solid state drive data is sarved to a pool of NAND flash. NAND itself is made up of what are called floating gate transmission. How does floating gate transmission store 0 and 1?** *[BTRC Assistant Director (Technical) 2021 compact it 808-809 (ET: IBA)]*
+5. **How can you define SSD?** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 compact it 676 (ET: N/A)]*
+
+Answer: An `SSD (Solid State Drive)` is a storage device that stores data in `NAND flash memory` chips instead of on spinning magnetic platters. It has `no moving parts`, which is where the name "solid state" comes from.
+
+   How it stores a bit
+   - Each cell is a `floating-gate transistor`. The floating gate is surrounded by insulating oxide, so charge placed on it stays there with no power at all — that is what makes the drive non-volatile.
+   ```
+      Charge trapped on the floating gate  ->  bit = 0
+      No charge                            ->  bit = 1
+   ```
+   - Writing forces electrons onto the gate by `tunnelling`; erasing pulls them off, and erasing works only on a whole `block`, never on a single cell.
+
+   Main components
+   ```
+      NAND flash chips : the storage itself
+      Controller       : runs the flash translation layer, wear levelling,
+                         garbage collection and error correction
+      DRAM cache       : holds the mapping table and buffers writes
+      Interface        : SATA, or PCIe / NVMe for high performance
+   ```
+
+   Key characteristics
+   ```
+      No moving parts   : no seek time, no rotational delay
+      Access latency    : 20-100 microseconds (HDD: 5-10 milliseconds)
+      Random IOPS       : 100,000 to 1,000,000 (HDD: about 150)
+      Sequential speed  : 500 MB/s SATA to 7,000 MB/s NVMe
+      Power             : 2-5 W (HDD: 6-10 W)
+      Shock resistance  : excellent
+      Noise and heat    : minimal
+      Cost per TB       : 3 to 6 times an HDD
+      Endurance         : each cell survives a limited number of write cycles
+   ```
+
+   Cell types
+   ```
+      SLC : 1 bit per cell - fastest, longest life, most expensive
+      MLC : 2 bits per cell
+      TLC : 3 bits per cell - the common consumer choice
+      QLC : 4 bits per cell - cheapest, slowest, lowest endurance
+   ```
+
+   - Where it is used: operating system and application drives, database servers, laptops, and anywhere random access dominates. `HDDs` remain the choice for bulk archives, where cost per terabyte matters more than speed.
+
+6. **Which of the following is the unit of Hard Disk Drive? (a) Megaharz (b) Kiloharz (c) Gigabyte (d) None** *[BCC Assistant Programmer 12.02.2021 compact it 812 (ET: BUET)]*
+
+Answer: The answer is `(c) Gigabyte`.
+
+   - The `gigabyte (GB)` is a unit of `storage capacity`, which is what a hard disk drive is measured in. Capacity is the amount of data the disk can hold.
+   ```
+      1 KB = 1024 bytes
+      1 MB = 1024 KB
+      1 GB = 1024 MB
+      1 TB = 1024 GB
+   ```
+   - Modern hard disks are sold in sizes from 500 GB up to 24 TB.
+
+   Why the other options are wrong
+   ```
+      (a) Megahertz : a unit of FREQUENCY, one million cycles per second.
+          It measures clock speed - the CPU, the bus, the RAM - not capacity.
+
+      (b) Kilohertz  : also a unit of frequency, one thousand cycles per second.
+          Used for audio and low-frequency signals.
+
+      (d) None       : incorrect, since (c) is right.
+   ```
+
+   Units actually used to describe a hard disk
+   ```
+      Capacity        : gigabytes (GB), terabytes (TB)
+      Rotational speed: revolutions per minute (RPM) - 5400, 7200, 10000, 15000
+      Transfer rate   : megabytes per second (MB/s)
+      Seek time       : milliseconds (ms)
+      Cache buffer    : megabytes (MB)
+      Interface speed : gigabits per second (Gbps) for SATA
+   ```
+   - Note that `RPM` and `Gbps` do appear in a disk's specification, but they describe its speed, not its size. The question asks for the unit of the drive itself, which is capacity.
+
+   - One practical point worth knowing: manufacturers advertise capacity in `decimal` units where 1 GB = 1,000,000,000 bytes, while an operating system reports `binary` units where 1 GiB = 1,073,741,824 bytes. That is why a "1 TB" disk shows as about 931 GB in Windows — nothing is missing, the two are simply counting differently.
+
+7. **In a solid state drive data is sarved to a pool of NAND flash. NAND itself is made up of what are called floating gate transmission. How does floating gate transmission store 0 and 1?** *[BTRC Assistant Director (Technical) 2021 compact it 808-809 (ET: IBA)]*
 
 Answer: A `floating-gate transistor` is the storage cell of NAND flash. It is an ordinary MOSFET with a second, completely insulated gate placed between the control gate and the channel.
 
@@ -5484,43 +5566,6 @@ Answer: A `floating-gate transistor` is the storage cell of NAND flash. It is an
       SLC : ~100,000 cycles     MLC : ~10,000
       TLC : ~3,000              QLC : ~1,000
    ```
-
-7. **Which of the following is the unit of Hard Disk Drive? (a) Megaharz (b) Kiloharz (c) Gigabyte (d) None** *[BCC Assistant Programmer 12.02.2021 compact it 812 (ET: BUET)]*
-
-Answer: The answer is `(c) Gigabyte`.
-
-   - The `gigabyte (GB)` is a unit of `storage capacity`, which is what a hard disk drive is measured in. Capacity is the amount of data the disk can hold.
-   ```
-      1 KB = 1024 bytes
-      1 MB = 1024 KB
-      1 GB = 1024 MB
-      1 TB = 1024 GB
-   ```
-   - Modern hard disks are sold in sizes from 500 GB up to 24 TB.
-
-   Why the other options are wrong
-   ```
-      (a) Megahertz : a unit of FREQUENCY, one million cycles per second.
-          It measures clock speed - the CPU, the bus, the RAM - not capacity.
-
-      (b) Kilohertz  : also a unit of frequency, one thousand cycles per second.
-          Used for audio and low-frequency signals.
-
-      (d) None       : incorrect, since (c) is right.
-   ```
-
-   Units actually used to describe a hard disk
-   ```
-      Capacity        : gigabytes (GB), terabytes (TB)
-      Rotational speed: revolutions per minute (RPM) - 5400, 7200, 10000, 15000
-      Transfer rate   : megabytes per second (MB/s)
-      Seek time       : milliseconds (ms)
-      Cache buffer    : megabytes (MB)
-      Interface speed : gigabits per second (Gbps) for SATA
-   ```
-   - Note that `RPM` and `Gbps` do appear in a disk's specification, but they describe its speed, not its size. The question asks for the unit of the drive itself, which is capacity.
-
-   - One practical point worth knowing: manufacturers advertise capacity in `decimal` units where 1 GB = 1,000,000,000 bytes, while an operating system reports `binary` units where 1 GiB = 1,073,741,824 bytes. That is why a "1 TB" disk shows as about 931 GB in Windows — nothing is missing, the two are simply counting differently.
 
 8. **Consider a magnetic disk consisting of 16 heads and 400 cylinders. This disk has four 100-cylinder zones with the cylinders in different zones containing 160, 200, 240. and 280 sectors, respectively. Assume that each sector contains 512 bytes, average seek time between adjacent cylinders is 1 msec, and the disk rotates at 7200 RPM. Calculate the (a) disk capacity (b) maximum data transfer rate.** *[BPSC Assistant Programmer (Ministry of Health) 2021 compact it 915 (ET: N/A)]*
 
@@ -5794,6 +5839,8 @@ Answer: (Answered in English, as required for IT topics.) An `optical disc` — 
     - Advantages: cheap to duplicate, removable, immune to magnetic fields, and long-lived if stored properly. Disadvantages: slow (1-22 MB/s), small capacity by modern standards, and easily damaged by scratches — which is why optical media has largely been replaced by pen drives and cloud storage.
 
 ## Instruction Pipelining & Hazards (9)
+
+### Previous Year Questions (9)
 
 1. **Why do modern processor designs favor a multi-stage pipelined approach over a single-cycle implementation?** [SO IT 25-07-2026]
 
@@ -6538,6 +6585,8 @@ Answer: What pipelining is
 
 ## Assembly Language & Addressing Modes (8)
 
+### Previous Year Questions (8)
+
 1. **(a) চয়ন করুন: (i) Propagation delay; (ii) Transmission delay;**
    (b) SIMD instruction এর সংক্ষিপ্ত বর্ণনা লিখুন: MOV AX, A334H এবং MOV AX, [A334H] *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1464 (ET: N/A)]*
 
@@ -7203,7 +7252,74 @@ Answer: LDS — Load pointer using DS
 
 ## CPU Performance & Instruction Cycle (8)
 
-1. **There was a CPU cycle math** *[PGCB Assistant Engineer (CSE) 17.05.2024 compact it 400 (ET: BUET)]*
+### Previous Year Questions (8)
+
+1. **A processor operates at a clock frequency of 500 MHz. The instruction mix for a benchmark program is given below. (i) Calculate the total CPU execution time. (ii) Calculate the processor performance in Million Instructions Per Second (MIPS).** *[BPDB Assistant Engineer (CSE) 09.10.2026 (ET: N/A)]*
+
+   | Instruction Class | Instruction Count | Clock Cycles Per Instruction |
+   |---|---|---|
+   | A | 400 | 1 |
+   | B | 300 | 3 |
+   | C | 200 | 2 |
+   | D | 100 | 3 |
+
+   Answer: Use the CPU performance equation.
+   ```
+      Total clock cycles = SUM (Instruction count x CPI)
+      CPU time = Total clock cycles / Clock rate
+      MIPS     = Instruction count / (CPU time x 10^6)
+   ```
+
+   Step 1 - total clock cycles
+
+   | Class | Count | CPI | Cycles |
+   |---|---|---|---|
+   | A | 400 | 1 | 400 |
+   | B | 300 | 3 | 900 |
+   | C | 200 | 2 | 400 |
+   | D | 100 | 3 | 300 |
+   | Total | 1000 | - | 2000 |
+
+   Step 2 - (i) CPU execution time
+   ```
+      Clock rate   = 500 MHz = 500 x 10^6 Hz
+      Clock period = 1 / (500 x 10^6) = 2 ns
+      CPU time = 2000 cycles x 2 ns = 4000 ns
+               = 4 x 10^-6 s = 4 microseconds
+   ```
+
+   Step 3 - (ii) MIPS rating
+   ```
+      Average CPI = 2000 / 1000 = 2
+      MIPS = Instruction count / (CPU time x 10^6)
+           = 1000 / (4 x 10^-6 x 10^6)
+           = 1000 / 4 = 250 MIPS
+
+      Check : MIPS = Clock rate / (CPI x 10^6)
+                   = (500 x 10^6) / (2 x 10^6) = 250 MIPS
+   ```
+   - CPU execution time = 4 microseconds and the processor performance = 250 MIPS.
+
+2. **Define Amdahl's law. How does it mathematically dictate the absolute maximum performance speedup a system can achieve when adding more cpu cores.** *[RAKUB Assistant Network Engineer 05-06-2026]*
+
+   Answer: Amdahl's Law states that the overall performance speedup of a system gained from using multiple processors is strictly limited by the sequential fraction of the program that cannot be parallelized.
+
+   - Formula:
+     Speedup = 1 / ( (1 - P) + (P / N) )
+     Where:
+     P = Proportion of the program that can be executed in parallel (0 <= P <= 1).
+     (1 - P) = Serial portion of the program that must run sequentially.
+     N = Number of processor cores added.
+
+   - Maximum Theoretical Speedup (As N -> infinity):
+     When the number of cores N becomes arbitrarily large (N -> infinity), the parallel term (P / N) approaches zero:
+     Speedup_max = lim (N -> inf) [ 1 / ( (1 - P) + (P / N) ) ] = 1 / (1 - P)
+
+   - Key Implications:
+     - The serial part (1 - P) forms an absolute bottleneck. If 10% of a program is serial (1 - P = 0.10), the maximum speedup can never exceed 1 / 0.10 = 10x, regardless of whether 100 or 10,000 cores are added.
+     - Adding more cores yields diminishing returns as the serial execution time begins to dominate total runtime.
+
+3. **There was a CPU cycle math** *[PGCB Assistant Engineer (CSE) 17.05.2024 compact it 400 (ET: BUET)]*
 
 Answer: The question is `incomplete` — only "There was a CPU cycle math" was recorded, so the figures are unknown. The complete set of CPU performance formulas and worked examples is given below.
 
@@ -7319,7 +7435,7 @@ Answer: The question is `incomplete` — only "There was a CPU cycle math" was r
 
    - The three terms of the performance equation are influenced by different things, and a good answer says so: `instruction count` depends on the compiler and the instruction set, `CPI` on the microarchitecture and the memory system, and `clock cycle time` on the circuit technology. Improving any one improves performance, and a real design must attend to all three.
 
-2. **(খ) Clock cycle কী? একটি মাইক্রো-প্রসেসরের speed 3.5 GHz বলতে কী বোঝায়?** *[প্রাসঙ্গিক টেকনিক্যাল, বিষয় কোড: ১০৫, মান: ৮০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
+4. **(খ) Clock cycle কী? একটি মাইক্রো-প্রসেসরের speed 3.5 GHz বলতে কী বোঝায়?** *[প্রাসঙ্গিক টেকনিক্যাল, বিষয় কোড: ১০৫, মান: ৮০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
 
 Answer: (Answered in English, as required for IT topics.) Clock cycle
    - A `clock cycle` is one complete oscillation of the processor's clock signal — one tick of the square wave that synchronises everything inside the CPU.
@@ -7372,7 +7488,7 @@ Answer: (Answered in English, as required for IT topics.) Clock cycle
 
    - Summary: `3.5 GHz` states how fast the processor's internal metronome ticks. It sets the upper limit on how quickly work can be done, but the actual speed also depends on `IPC`, the number of cores, the cache and the memory system.
 
-3. **A program (or a program task) takes 1 billion instructions to execute on a processor running at 2 GHz. Suppose also that 50% of the instructions execute in 3 clock cycles, 30% execute in 4 clock cycles, and 20% execute in 5 clock cycles. What is the execution time for the program or task?** *[RAKUB Programmer (PO) 12.10.2021 compact it 847 (ET: N/A)]*
+5. **A program (or a program task) takes 1 billion instructions to execute on a processor running at 2 GHz. Suppose also that 50% of the instructions execute in 3 clock cycles, 30% execute in 4 clock cycles, and 20% execute in 5 clock cycles. What is the execution time for the program or task?** *[RAKUB Programmer (PO) 12.10.2021 compact it 847 (ET: N/A)]*
 
 Answer: The standard CPU performance equation is
    ```
@@ -7460,7 +7576,7 @@ Answer: The standard CPU performance equation is
 
    - Point worth stating: the three terms of the performance equation are influenced by different things. `Instruction count` depends on the compiler and the ISA, `CPI` on the microarchitecture and the memory system, and `clock cycle time` on the circuit technology. Improving any one of them improves performance, and a real design must attend to all three.
 
-4. **Operating system math: clock frequency 700MHz.** *[RAKUB Programmer (PO) 12.10.2021 compact it 852 (ET: N/A)]*
+6. **Operating system math: clock frequency 700MHz.** *[RAKUB Programmer (PO) 12.10.2021 compact it 852 (ET: N/A)]*
 
 Answer: The question is `incomplete` — only "clock frequency 700 MHz" was recorded, so the rest of the data is unknown. The calculations that a 700 MHz figure is used for are worked below.
 
@@ -7559,7 +7675,7 @@ Answer: The question is `incomplete` — only "clock frequency 700 MHz" was reco
 
    - One point worth stating: `700 MHz sounds slow by modern standards, but MHz alone means little`. A 700 MHz ARM Cortex-A processor in an embedded system may outperform an older 2 GHz chip on the same task, because it completes more instructions per cycle. Real performance is `frequency x IPC x cores`.
 
-5. **Computer A has 3.2GHz processing speed and it has 2.0 clock speeds in a program and at the same program Computer B has 2.4 GHz processing speed with 1.2 clock speed. Which computer will run faster and how much faster?** *[DESCO Assistant Engineer (CSE) 2019 compact it 1118-1119 (ET: BUET)]*
+7. **Computer A has 3.2GHz processing speed and it has 2.0 clock speeds in a program and at the same program Computer B has 2.4 GHz processing speed with 1.2 clock speed. Which computer will run faster and how much faster?** *[DESCO Assistant Engineer (CSE) 2019 compact it 1118-1119 (ET: BUET)]*
 
 Answer: Speed is judged by the `time taken per instruction`, not by clock frequency alone. The performance equation is
    ```
@@ -7620,7 +7736,7 @@ Answer: Speed is judged by the `time taken per instruction`, not by clock freque
 
    - The lesson this question teaches: `clock speed alone does not decide performance`. Computer A has a 33 per cent higher clock but is 25 per cent slower, because its CPI is worse. Real speed is `frequency divided by CPI`, and modern architectures compete mainly on lowering CPI — better pipelines, branch prediction, superscalar issue and larger caches — rather than on raising the clock, which stopped improving significantly after about 2005.
 
-6. **Write down factor of microprocessor speed?** *[BREB Assistant Hardware & Network Engineer 2019 compact it 1124-1125 (ET: BREB)]*
+8. **Write down factor of microprocessor speed?** *[BREB Assistant Hardware & Network Engineer 2019 compact it 1124-1125 (ET: BREB)]*
 
 Answer: Microprocessor speed depends on several factors together, not clock frequency alone: `Performance = Clock frequency x IPC x Number of cores`.
 
@@ -7638,73 +7754,9 @@ Answer: Microprocessor speed depends on several factors together, not clock freq
 
    - Summary: `Speed = clock x IPC x cores`, all bounded by how fast the cache/memory can feed the processor.
 
-7. **A processor operates at a clock frequency of 500 MHz. The instruction mix for a benchmark program is given below. (i) Calculate the total CPU execution time. (ii) Calculate the processor performance in Million Instructions Per Second (MIPS).** *[BPDB Assistant Engineer (CSE) 09.10.2026 (ET: N/A)]*
-
-   | Instruction Class | Instruction Count | Clock Cycles Per Instruction |
-   |---|---|---|
-   | A | 400 | 1 |
-   | B | 300 | 3 |
-   | C | 200 | 2 |
-   | D | 100 | 3 |
-
-   Answer: Use the CPU performance equation.
-   ```
-      Total clock cycles = SUM (Instruction count x CPI)
-      CPU time = Total clock cycles / Clock rate
-      MIPS     = Instruction count / (CPU time x 10^6)
-   ```
-
-   Step 1 - total clock cycles
-
-   | Class | Count | CPI | Cycles |
-   |---|---|---|---|
-   | A | 400 | 1 | 400 |
-   | B | 300 | 3 | 900 |
-   | C | 200 | 2 | 400 |
-   | D | 100 | 3 | 300 |
-   | Total | 1000 | - | 2000 |
-
-   Step 2 - (i) CPU execution time
-   ```
-      Clock rate   = 500 MHz = 500 x 10^6 Hz
-      Clock period = 1 / (500 x 10^6) = 2 ns
-      CPU time = 2000 cycles x 2 ns = 4000 ns
-               = 4 x 10^-6 s = 4 microseconds
-   ```
-
-   Step 3 - (ii) MIPS rating
-   ```
-      Average CPI = 2000 / 1000 = 2
-      MIPS = Instruction count / (CPU time x 10^6)
-           = 1000 / (4 x 10^-6 x 10^6)
-           = 1000 / 4 = 250 MIPS
-
-      Check : MIPS = Clock rate / (CPI x 10^6)
-                   = (500 x 10^6) / (2 x 10^6) = 250 MIPS
-   ```
-   - CPU execution time = 4 microseconds and the processor performance = 250 MIPS.
-
-
-8. **Define Amdahl's law. How does it mathematically dictate the absolute maximum performance speedup a system can achieve when adding more cpu cores.** *[RAKUB Assistant Network Engineer 05-06-2026]*
-
-   Answer: Amdahl's Law states that the overall performance speedup of a system gained from using multiple processors is strictly limited by the sequential fraction of the program that cannot be parallelized.
-
-   - Formula:
-     Speedup = 1 / ( (1 - P) + (P / N) )
-     Where:
-     P = Proportion of the program that can be executed in parallel (0 <= P <= 1).
-     (1 - P) = Serial portion of the program that must run sequentially.
-     N = Number of processor cores added.
-
-   - Maximum Theoretical Speedup (As N -> infinity):
-     When the number of cores N becomes arbitrarily large (N -> infinity), the parallel term (P / N) approaches zero:
-     Speedup_max = lim (N -> inf) [ 1 / ( (1 - P) + (P / N) ) ] = 1 / (1 - P)
-
-   - Key Implications:
-     - The serial part (1 - P) forms an absolute bottleneck. If 10% of a program is serial (1 - P = 0.10), the maximum speedup can never exceed 1 / 0.10 = 10x, regardless of whether 100 or 10,000 cores are added.
-     - Adding more cores yields diminishing returns as the serial execution time begins to dominate total runtime.
-
 ## Multi-Core & Multi-Threading (5)
+
+### Previous Year Questions (5)
 
 1. **Core vs thread in networking?** *[National Legal Aid Services Organization Assistant Maintenance Engineer 18.10.2025 compact it 1450 (ET: N/A)]*
 
@@ -7935,6 +7987,8 @@ Answer: (Answered in English, as required for IT topics.) An Intel `Core i7` pro
 
 ## RISC vs CISC Architecture (4)
 
+### Previous Year Questions (4)
+
 1. **RISC stand for __________? Write two characteristics of it's?** *[BARI Assistant Maintenance Engineer 10.05.2024 compact it 1462 (ET: N/A)]*
 
 Answer: `RISC` stands for `Reduced Instruction Set Computer`.
@@ -8117,6 +8171,8 @@ Answer: `CISC` and `RISC` are the two design philosophies for a processor's inst
    *Modern reality blurs the line: x86 chips are CISC on the outside but translate instructions into RISC-like micro-operations internally. (Diagram: GeeksforGeeks, "Computer Organization | RISC and CISC".)*
 
 ## 8085 Microprocessor & Edge Computing (3)
+
+### Previous Year Questions (3)
 
 1. **(a) Edge Computing এর ধারণা সংক্ষেপে ব্যাখ্যা করুন।**
    (b) 8085 মাইক্রোপ্রসেসর কী? রেজিস্টারের ইফেক্টিভ মেমোরি অ্যাড্রেসিং কার্যকারিতা ব্যাখ্যা করুন। *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1464 (ET: N/A)]*

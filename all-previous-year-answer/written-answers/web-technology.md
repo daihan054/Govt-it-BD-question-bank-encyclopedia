@@ -3,14 +3,23 @@
 
 - [HTML & Web Fundamentals (32)](#html--web-fundamentals-32)
   - [HTML & Web Fundamentals (30)](#html--web-fundamentals-30)
+    - [Previous Year Questions (30)](#previous-year-questions-30)
   - [Web Services (SOAP vs REST) (1)](#web-services-soap-vs-rest-1)
+    - [Previous Year Questions (1)](#previous-year-questions-1)
   - [General English Translation (1)](#general-english-translation-1)
+    - [Previous Year Questions (1)](#previous-year-questions-1-1)
 - [JavaScript & jQuery (DOM & Validation) (16)](#javascript--jquery-dom--validation-16)
+  - [Previous Year Questions (16)](#previous-year-questions-16)
 - [HTTP Protocol (11)](#http-protocol-11)
+  - [Previous Year Questions (11)](#previous-year-questions-11)
 - [Web Services & APIs (SOAP vs REST) (8)](#web-services--apis-soap-vs-rest-8)
+  - [Previous Year Questions (8)](#previous-year-questions-8)
 - [Full Stack & Backend Web Development (8)](#full-stack--backend-web-development-8)
+  - [Previous Year Questions (8)](#previous-year-questions-8-1)
 - [CSS & Styling (Inline, Internal, External) (4)](#css--styling-inline-internal-external-4)
+  - [Previous Year Questions (4)](#previous-year-questions-4)
 - [Web Security & Browser Same-Origin Policy (Iframe) (2)](#web-security--browser-same-origin-policy-iframe-2)
+  - [Previous Year Questions (2)](#previous-year-questions-2)
 
 <!-- TOC END -->
 
@@ -19,6 +28,8 @@
 ## HTML & Web Fundamentals (32)
 
 ### HTML & Web Fundamentals (30)
+
+#### Previous Year Questions (30)
 
 1. **What is HTML Image tag?** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1451 (ET: N/A)]*
 
@@ -2804,6 +2815,8 @@ Answer: The minimum HTML tags used in a web page
 
 ### Web Services (SOAP vs REST) (1)
 
+#### Previous Year Questions (1)
+
 1. **What are SOAP and RESTful APIs? Discuss the differences between them in terms of architecture, format, and usage.** *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [bitbox it book 223]]*
 
 Answer:
@@ -2829,6 +2842,8 @@ Answer:
 
 ### General English Translation (1)
 
+#### Previous Year Questions (1)
+
 1. **Translation [Bangla to English]** *[compact it 522]*
 Capacity development in banking is crucial as the industry faces evolving challenges and opportunities in a rapidly changing landscape. It encompasses enhancing the knowledge, skills, and capabilities of banking professionals to effectively navigate complex financial environments. This includes training in areas such as financial literacy, risk management, regulatory compliance, and technological proficiency. As banks integrate advanced technologies, and digital banking solutions, there is a growing need for specialized expertise to harness these tools for operational efficiency and customer service enhancement. Capacity development initiatives also focus on leadership development, fostering strategic thinking and decision-making abilities among senior executives to steer banks through economic uncertainties and competitive pressures.
 
@@ -2837,6 +2852,8 @@ Answer:
     ব্যাংকিং খাতে সক্ষমতা উন্নয়ন অত্যন্ত গুরুত্বপূর্ণ, কারণ দ্রুত পরিবর্তনশীল প্রেক্ষাপটে এ শিল্প প্রতিনিয়ত নতুন নতুন চ্যালেঞ্জ ও সম্ভাবনার মুখোমুখি হচ্ছে। জটিল আর্থিক পরিবেশকে কার্যকরভাবে পরিচালনার লক্ষ্যে ব্যাংকিং পেশাজীবীদের জ্ঞান, দক্ষতা ও সামর্থ্য বৃদ্ধি করাই এর মূল লক্ষ্য। এর অন্তর্ভুক্ত রয়েছে আর্থিক সাক্ষরতা, ঝুঁকি ব্যবস্থাপনা, আইনি ও নীতিগত বাধ্যবাধকতা পরিপালন এবং প্রযুক্তিগত দক্ষতার মতো ক্ষেত্রসমূহে প্রশিক্ষণ প্রদান। ব্যাংকসমূহ যখন উন্নত প্রযুক্তি ও ডিজিটাল ব্যাংকিং সলিউশন সমন্বিত করছে, তখন পরিচালনগত দক্ষতা বৃদ্ধি এবং গ্রাহকসেবার মানোন্নয়নে এসব প্রযুক্তি ব্যবহারের জন্য বিশেষায়িত দক্ষতার প্রয়োজনীয়তা ক্রমাগত বাড়ছে। সক্ষমতা উন্নয়নমূলক উদ্যোগসমূহ নেতৃত্ব বিকাশের ওপরও গুরুত্বারোপ করে, যা অর্থনৈতিক অনিশ্চয়তা ও প্রতিযোগিতামূলক চাপের মধ্য দিয়ে ব্যাংকগুলোকে পরিচালিত করতে ঊর্ধ্বতন নির্বাহীদের কৌশলগত চিন্তাভাবনা ও সিদ্ধান্ত গ্রহণের সক্ষমতা বৃদ্ধি করে।
 
 ## JavaScript & jQuery (DOM & Validation) (16)
+
+### Previous Year Questions (16)
 
 1. **Jquery for email validation** *[DPDC Assistant Engineer (CSE) 17.10.2025 compact it 1453 (ET: N/A)]*
 
@@ -3157,7 +3174,231 @@ Answer: The `<script>` tag is used to write JavaScript in HTML.
    ```
    - The practice worth stating: keep JavaScript in an `external file` rather than inline. The browser then `caches` it, one file serves every page, the HTML stays readable, and behaviour is separated from structure — the same argument that puts CSS in its own file.
 
-4. **Write Javascript function to validate a customer number where the customer number in 3 uppercase letter and district code followed by 8 digits.** *[BICIC Assistant Programmer 2022 compact it 630 (ET: BUET)]*
+4. **Explain hoisting in JavaScript?** *[BIWTA; Assistant Programmer 25.11.2022 compact it 761 (ET: N/A)]*
+
+Answer: What hoisting is
+   - `Hoisting` is JavaScript's behaviour of moving `declarations` to the top of their scope before the code runs. The `declaration` is hoisted; the `assignment` is not.
+   ```javascript
+      console.log(x);      // undefined  - NOT an error
+      var x = 5;
+      console.log(x);      // 5
+   ```
+   ```
+      The engine treats it as :
+
+           var x;               // declaration HOISTED to the top
+           console.log(x);      // undefined - declared but not yet
+                                // assigned
+           x = 5;               // the assignment stays where it was
+           console.log(x);      // 5
+   ```
+   - Why it happens: JavaScript runs in `two phases`. In the `compilation` phase it scans the scope and registers every declaration; in the `execution` phase it runs the statements. So a variable exists before the line that declares it is reached.
+
+   `var` — hoisted and initialised to `undefined`
+   ```javascript
+      function test() {
+          console.log(a);      // undefined
+          var a = 10;
+          console.log(a);      // 10
+      }
+   ```
+
+   `let` and `const` — hoisted, but NOT initialised
+   ```javascript
+      console.log(b);      // ReferenceError : Cannot access 'b'
+                           // before initialization
+      let b = 5;
+   ```
+   ```
+      let and const ARE hoisted, but they are placed in the
+      TEMPORAL DEAD ZONE (TDZ) - the region from the start of the
+      scope to the line of the declaration. Touching the variable
+      inside the TDZ throws a ReferenceError.
+
+      THIS IS THE POINT MOST OFTEN GOT WRONG. People say "let is
+      not hoisted". It IS hoisted ; it is simply not INITIALISED,
+      which is why the error is "cannot access before
+      initialization" rather than "b is not defined".
+   ```
+
+   Function declarations — hoisted completely
+   ```javascript
+      greet();                     // "Hello" - it WORKS
+
+      function greet() {
+          console.log("Hello");
+      }
+   ```
+   - A `function declaration` is hoisted with its whole body, so it can be called before it appears in the file.
+
+   Function expressions — NOT hoisted
+   ```javascript
+      greet();                     // TypeError : greet is not a
+                                   // function
+      var greet = function () {
+          console.log("Hello");
+      };
+   ```
+   ```
+      Here only  var greet  is hoisted, as undefined. Calling
+      undefined() gives a TypeError - a DIFFERENT error from the
+      ReferenceError above, and the distinction is often examined.
+
+      An ARROW FUNCTION behaves the same way :
+           greet();                 // ReferenceError (with let)
+           let greet = () => {};
+   ```
+
+   Summary
+   ```
+      +---------------------+-----------+------------------------+
+      | Declaration         | Hoisted ? | Value before the line  |
+      +---------------------+-----------+------------------------+
+      | var                 | YES       | undefined              |
+      | let                 | yes       | TDZ -> ReferenceError  |
+      | const               | yes       | TDZ -> ReferenceError  |
+      | function declaration| YES       | the whole function     |
+      | function expression | as var    | undefined -> TypeError |
+      | class               | yes       | TDZ -> ReferenceError  |
+      +---------------------+-----------+------------------------+
+   ```
+
+   A classic trap
+   ```javascript
+      var x = 1;
+      function f() {
+          console.log(x);      // undefined , NOT 1
+          var x = 2;
+      }
+      f();
+   ```
+   ```
+      The inner  var x  is hoisted to the top of f(), so it SHADOWS
+      the outer x for the whole function. At the console.log the
+      local x exists but has not been assigned, so it is undefined.
+   ```
+   - The practical conclusion: use `let` and `const` rather than `var`. Their `temporal dead zone` turns a silent `undefined` into a loud `ReferenceError`, so a variable used before its declaration becomes an error the developer sees instead of a bug the user finds. Declaring variables at the top of the scope makes hoisting irrelevant, which is the real remedy.
+
+5. **Display element by id in JavaScript?** *[BIWTA; Assistant Programmer 25.11.2022 compact it 762 (ET: N/A)]*
+
+Answer: An element is fetched by its `id` with `document.getElementById()`, and its content is displayed or changed through `innerHTML` or `textContent`.
+   ```html
+   <!DOCTYPE html>
+   <html>
+   <head><meta charset="UTF-8"><title>getElementById</title></head>
+   <body>
+
+       <p id="demo">Original text</p>
+       <button onclick="show()">Show</button>
+
+   <script>
+       function show() {
+           // 1. GET the element by its id
+           var el = document.getElementById("demo");
+
+           // 2. READ its content
+           console.log(el.innerHTML);        // "Original text"
+
+           // 3. CHANGE its content
+           el.innerHTML = "Text changed by JavaScript";
+       }
+   </script>
+
+   </body>
+   </html>
+   ```
+
+   Reading and writing content
+   ```javascript
+      var el = document.getElementById("demo");
+
+      el.innerHTML   = "<b>Bold text</b>";   // HTML is PARSED
+      el.textContent = "<b>Bold text</b>";   // shown as plain TEXT
+      el.innerText   = "Visible text only";  // ignores hidden text
+
+      // for a form field, use .value , NOT .innerHTML
+      var name = document.getElementById("nameBox").value;
+   ```
+   ```
+      innerHTML vs textContent - the point that matters
+
+      innerHTML    parses the string as HTML. If the string came
+           from a USER, this creates an XSS vulnerability :
+                el.innerHTML = userInput;   // DANGEROUS
+           A user could submit <img src=x onerror="...">.
+
+      textContent  inserts the string as plain text. Tags are
+           displayed, not executed. ALWAYS use textContent for
+           untrusted data.
+   ```
+
+   Changing an attribute and the style
+   ```javascript
+      var img = document.getElementById("pic");
+
+      img.src = "new.jpg";                   // a direct property
+      img.setAttribute("alt", "New image");  // any attribute
+      img.getAttribute("src");               // read it back
+
+      img.style.border  = "2px solid red";   // one style
+      img.classList.add("highlight");        // better - use a class
+   ```
+
+   The other ways to select elements
+   ```javascript
+      document.getElementById("demo")            // ONE element ,
+                                                 // or null
+      document.getElementsByClassName("card")    // a LIVE
+                                                 // HTMLCollection
+      document.getElementsByTagName("p")         // a live collection
+      document.querySelector(".card")            // the FIRST match ,
+                                                 // any CSS selector
+      document.querySelectorAll(".card")         // a STATIC NodeList
+                                                 // of all matches
+   ```
+   ```
+      getElementById is the FASTEST, because an id is unique and the
+      browser keeps an index of ids.
+
+      querySelector is the most FLEXIBLE - it accepts any CSS
+      selector :
+           document.querySelector("#main .card > p:first-child")
+   ```
+
+   The two mistakes that account for most failures
+   ```
+      1. THE SCRIPT RUNS BEFORE THE ELEMENT EXISTS
+
+           <head>
+               <script>
+                   document.getElementById("demo").innerHTML = "Hi";
+                   // TypeError : Cannot set property of null
+               </script>
+           </head>
+           <body><p id="demo"></p></body>
+
+         The <p> has not been parsed yet, so getElementById returns
+         NULL.
+
+         THE FIX - any one of :
+           put the <script> at the END of <body>
+           use  <script src="app.js" defer></script>
+           wrap the code in
+                document.addEventListener("DOMContentLoaded",
+                    function () { ... });
+
+      2. USING innerHTML ON A FORM FIELD
+           An <input> has no inner HTML. Its content is in .value :
+                document.getElementById("box").value
+   ```
+   - One further note: `id` must be `unique` in a document. If two elements share an id the HTML is invalid, and `getElementById` returns only the first — a bug that is very hard to see, because nothing reports an error.
+
+   Finding a node in the tree
+   ![The DOM tree built from an HTML document, with Document at the top and element nodes branching below it](images/dom-tree-gfg.webp)
+
+   *`document.getElementById("id")` jumps straight to one node; `getElementsByClassName`, `getElementsByTagName` and `querySelectorAll` return collections. (Diagram: GeeksforGeeks, "DOM (Document Object Model)".)*
+
+6. **Write Javascript function to validate a customer number where the customer number in 3 uppercase letter and district code followed by 8 digits.** *[BICIC Assistant Programmer 2022 compact it 630 (ET: BUET)]*
 
 Answer: The customer number is `3 uppercase letters` — the district code — followed by `8 digits`, giving a total length of 11 characters.
    ```javascript
@@ -3288,7 +3529,7 @@ Answer: The customer number is `3 uppercase letters` — the district code — f
    - Two useful touches in the form: `text-transform:uppercase` in CSS displays the input in capitals, and `input.value.toUpperCase()` actually converts it — the CSS alone changes only the appearance, so the value sent would still be lower case. And `maxlength="11"` stops over-typing before validation is even needed.
    - If the letters must be one of a fixed list of district codes, the pattern is extended: `/^(DHA|CTG|SYL|KHU|RAJ|BAR|RAN|MYM)\d{8}$/`. And as always, the same check must be repeated on the `server` — client-side validation is for the user's convenience, not for security.
 
-5. **Write HTML and Javascript code of following box.** *[EGCB Assistant Engineer (CSE) 2022 compact it 716 (ET: BUET)]*
+7. **Write HTML and Javascript code of following box.** *[EGCB Assistant Engineer (CSE) 2022 compact it 716 (ET: BUET)]*
 
 Answer: The question is `incomplete` — the figure of the box was not captured with it, so the exact layout cannot be reproduced. The two forms such a question normally asks for are given below, and either can be adapted to whatever box the figure shows.
 
@@ -3427,230 +3668,6 @@ Answer: The question is `incomplete` — the figure of the box was not captured 
    ```
    - The mistake this example is designed to show: `input.value is always a string`. Without `Number()` or `parseInt()`, `"2" + "3"` produces `"23"` rather than `5`. Subtraction, multiplication and division convert automatically; only `+` does not, because `+` also means string concatenation.
    - If the figure showed a `modal` dialogue rather than a plain box, the same HTML is used inside a fixed-position overlay `<div>`, shown and hidden by setting `style.display` — or, in modern HTML, with the `<dialog>` element and its `showModal()` method.
-
-6. **Explain hoisting in JavaScript?** *[BIWTA; Assistant Programmer 25.11.2022 compact it 761 (ET: N/A)]*
-
-Answer: What hoisting is
-   - `Hoisting` is JavaScript's behaviour of moving `declarations` to the top of their scope before the code runs. The `declaration` is hoisted; the `assignment` is not.
-   ```javascript
-      console.log(x);      // undefined  - NOT an error
-      var x = 5;
-      console.log(x);      // 5
-   ```
-   ```
-      The engine treats it as :
-
-           var x;               // declaration HOISTED to the top
-           console.log(x);      // undefined - declared but not yet
-                                // assigned
-           x = 5;               // the assignment stays where it was
-           console.log(x);      // 5
-   ```
-   - Why it happens: JavaScript runs in `two phases`. In the `compilation` phase it scans the scope and registers every declaration; in the `execution` phase it runs the statements. So a variable exists before the line that declares it is reached.
-
-   `var` — hoisted and initialised to `undefined`
-   ```javascript
-      function test() {
-          console.log(a);      // undefined
-          var a = 10;
-          console.log(a);      // 10
-      }
-   ```
-
-   `let` and `const` — hoisted, but NOT initialised
-   ```javascript
-      console.log(b);      // ReferenceError : Cannot access 'b'
-                           // before initialization
-      let b = 5;
-   ```
-   ```
-      let and const ARE hoisted, but they are placed in the
-      TEMPORAL DEAD ZONE (TDZ) - the region from the start of the
-      scope to the line of the declaration. Touching the variable
-      inside the TDZ throws a ReferenceError.
-
-      THIS IS THE POINT MOST OFTEN GOT WRONG. People say "let is
-      not hoisted". It IS hoisted ; it is simply not INITIALISED,
-      which is why the error is "cannot access before
-      initialization" rather than "b is not defined".
-   ```
-
-   Function declarations — hoisted completely
-   ```javascript
-      greet();                     // "Hello" - it WORKS
-
-      function greet() {
-          console.log("Hello");
-      }
-   ```
-   - A `function declaration` is hoisted with its whole body, so it can be called before it appears in the file.
-
-   Function expressions — NOT hoisted
-   ```javascript
-      greet();                     // TypeError : greet is not a
-                                   // function
-      var greet = function () {
-          console.log("Hello");
-      };
-   ```
-   ```
-      Here only  var greet  is hoisted, as undefined. Calling
-      undefined() gives a TypeError - a DIFFERENT error from the
-      ReferenceError above, and the distinction is often examined.
-
-      An ARROW FUNCTION behaves the same way :
-           greet();                 // ReferenceError (with let)
-           let greet = () => {};
-   ```
-
-   Summary
-   ```
-      +---------------------+-----------+------------------------+
-      | Declaration         | Hoisted ? | Value before the line  |
-      +---------------------+-----------+------------------------+
-      | var                 | YES       | undefined              |
-      | let                 | yes       | TDZ -> ReferenceError  |
-      | const               | yes       | TDZ -> ReferenceError  |
-      | function declaration| YES       | the whole function     |
-      | function expression | as var    | undefined -> TypeError |
-      | class               | yes       | TDZ -> ReferenceError  |
-      +---------------------+-----------+------------------------+
-   ```
-
-   A classic trap
-   ```javascript
-      var x = 1;
-      function f() {
-          console.log(x);      // undefined , NOT 1
-          var x = 2;
-      }
-      f();
-   ```
-   ```
-      The inner  var x  is hoisted to the top of f(), so it SHADOWS
-      the outer x for the whole function. At the console.log the
-      local x exists but has not been assigned, so it is undefined.
-   ```
-   - The practical conclusion: use `let` and `const` rather than `var`. Their `temporal dead zone` turns a silent `undefined` into a loud `ReferenceError`, so a variable used before its declaration becomes an error the developer sees instead of a bug the user finds. Declaring variables at the top of the scope makes hoisting irrelevant, which is the real remedy.
-
-7. **Display element by id in JavaScript?** *[BIWTA; Assistant Programmer 25.11.2022 compact it 762 (ET: N/A)]*
-
-Answer: An element is fetched by its `id` with `document.getElementById()`, and its content is displayed or changed through `innerHTML` or `textContent`.
-   ```html
-   <!DOCTYPE html>
-   <html>
-   <head><meta charset="UTF-8"><title>getElementById</title></head>
-   <body>
-
-       <p id="demo">Original text</p>
-       <button onclick="show()">Show</button>
-
-   <script>
-       function show() {
-           // 1. GET the element by its id
-           var el = document.getElementById("demo");
-
-           // 2. READ its content
-           console.log(el.innerHTML);        // "Original text"
-
-           // 3. CHANGE its content
-           el.innerHTML = "Text changed by JavaScript";
-       }
-   </script>
-
-   </body>
-   </html>
-   ```
-
-   Reading and writing content
-   ```javascript
-      var el = document.getElementById("demo");
-
-      el.innerHTML   = "<b>Bold text</b>";   // HTML is PARSED
-      el.textContent = "<b>Bold text</b>";   // shown as plain TEXT
-      el.innerText   = "Visible text only";  // ignores hidden text
-
-      // for a form field, use .value , NOT .innerHTML
-      var name = document.getElementById("nameBox").value;
-   ```
-   ```
-      innerHTML vs textContent - the point that matters
-
-      innerHTML    parses the string as HTML. If the string came
-           from a USER, this creates an XSS vulnerability :
-                el.innerHTML = userInput;   // DANGEROUS
-           A user could submit <img src=x onerror="...">.
-
-      textContent  inserts the string as plain text. Tags are
-           displayed, not executed. ALWAYS use textContent for
-           untrusted data.
-   ```
-
-   Changing an attribute and the style
-   ```javascript
-      var img = document.getElementById("pic");
-
-      img.src = "new.jpg";                   // a direct property
-      img.setAttribute("alt", "New image");  // any attribute
-      img.getAttribute("src");               // read it back
-
-      img.style.border  = "2px solid red";   // one style
-      img.classList.add("highlight");        // better - use a class
-   ```
-
-   The other ways to select elements
-   ```javascript
-      document.getElementById("demo")            // ONE element ,
-                                                 // or null
-      document.getElementsByClassName("card")    // a LIVE
-                                                 // HTMLCollection
-      document.getElementsByTagName("p")         // a live collection
-      document.querySelector(".card")            // the FIRST match ,
-                                                 // any CSS selector
-      document.querySelectorAll(".card")         // a STATIC NodeList
-                                                 // of all matches
-   ```
-   ```
-      getElementById is the FASTEST, because an id is unique and the
-      browser keeps an index of ids.
-
-      querySelector is the most FLEXIBLE - it accepts any CSS
-      selector :
-           document.querySelector("#main .card > p:first-child")
-   ```
-
-   The two mistakes that account for most failures
-   ```
-      1. THE SCRIPT RUNS BEFORE THE ELEMENT EXISTS
-
-           <head>
-               <script>
-                   document.getElementById("demo").innerHTML = "Hi";
-                   // TypeError : Cannot set property of null
-               </script>
-           </head>
-           <body><p id="demo"></p></body>
-
-         The <p> has not been parsed yet, so getElementById returns
-         NULL.
-
-         THE FIX - any one of :
-           put the <script> at the END of <body>
-           use  <script src="app.js" defer></script>
-           wrap the code in
-                document.addEventListener("DOMContentLoaded",
-                    function () { ... });
-
-      2. USING innerHTML ON A FORM FIELD
-           An <input> has no inner HTML. Its content is in .value :
-                document.getElementById("box").value
-   ```
-   - One further note: `id` must be `unique` in a document. If two elements share an id the HTML is invalid, and `getElementById` returns only the first — a bug that is very hard to see, because nothing reports an error.
-
-   Finding a node in the tree
-   ![The DOM tree built from an HTML document, with Document at the top and element nodes branching below it](images/dom-tree-gfg.webp)
-
-   *`document.getElementById("id")` jumps straight to one node; `getElementsByClassName`, `getElementsByTagName` and `querySelectorAll` return collections. (Diagram: GeeksforGeeks, "DOM (Document Object Model)".)*
 
 8. **if-else ব্যবহার করে Javascript দিয়ে নিচের কোডটি সম্পন্ন কর, যেন Output ডান পাশের মত আসে।** *[PGCB Sub-Assistant Engineer (CSE) 30.09.2021 compact it 865 (ET: BUET)]*
 ```html
@@ -4804,85 +4821,38 @@ Answer: What AJAX is
 
 ## HTTP Protocol (11)
 
-1. **What do the following specific HTTP status codes mean? Write down the exact standard text phrase for each: (a) 200 (b) 403 (c) 503** [SO IT 25-07-2026]
+### Previous Year Questions (11)
 
-Answer: The three status codes, with their exact standard reason phrases.
-   ```
-      (a) 200  ->  OK
-      (b) 403  ->  Forbidden
-      (c) 503  ->  Service Unavailable
-   ```
+1. **What is the difference between HTTP and HTTPS? Explain the HTTP request-response cycle and common HTTP methods.** *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
 
-   What each one means
+   Answer: `HTTP (HyperText Transfer Protocol)` is the protocol web browsers and servers use to exchange web pages and data in plain text. `HTTPS (HTTP Secure)` is the encrypted version of HTTP that uses `SSL/TLS` to protect data in transit.
 
-   (a) `200 OK`
-   - The request `succeeded`. This is the normal response for a successful `GET`, `POST` or `HEAD`. For a `GET` the requested resource is in the body of the response.
-   ```
-      Class 2xx = SUCCESS.
-      Other members : 201 Created , 202 Accepted , 204 No Content
-   ```
+   HTTP vs HTTPS
 
-   (b) `403 Forbidden`
-   - The server `understood` the request and `refuses to fulfil it`. The client is `identified` but does `not have permission`. Repeating the request will not help, and authenticating again will not help either.
-   ```
-      Causes : file or directory permissions are wrong ; directory
-           listing is disabled ; the user's role does not allow the
-           action ; access blocked by IP.
+   | Feature | HTTP | HTTPS |
+   |---|---|---|
+   | Security | Unencrypted (plain text) | Encrypted using SSL/TLS |
+   | Default Port | Port `80` | Port `443` |
+   | Certificate | Not required | Requires an SSL/TLS certificate |
+   | Safety | Vulnerable to eavesdropping | Protects passwords and bank data |
 
-      403 vs 401 - the distinction that is examined :
+   ![Flow diagram of an HTTP request sent from a client browser to a web server and the HTTP response returned back](images/http-request-response.webp)
 
-           401 Unauthorized  "I do not know WHO you are."
-                Authentication is MISSING or INVALID. Log in and
-                try again. The server sends a WWW-Authenticate
-                header.
+   *The HTTP client-server request-response flow. (Diagram: GeeksforGeeks, "HTTP Request-Response Cycle".)*
 
-           403 Forbidden     "I know who you are, and you are NOT
-                ALLOWED." Authentication succeeded ; AUTHORISATION
-                failed. Logging in again changes nothing.
+   The HTTP Request-Response Cycle
+   - **1. DNS Lookup:** You type a URL in the browser. The browser asks a `DNS` server to turn the domain name into an IP address.
+   - **2. Connection Setup:** The browser opens a `TCP` connection with the server (and completes a `TLS handshake` if using HTTPS).
+   - **3. HTTP Request:** The browser sends a request containing a method (`GET`, `POST`, etc.), target path, headers (like `Host` and cookies), and an optional body.
+   - **4. Server Processing & Response:** The server processes the request and sends back a status code (such as `200 OK` or `404 Not Found`), response headers, and the body (HTML, JSON, or an image).
+   - **5. Rendering:** The browser displays the page to the user.
 
-      Class 4xx = CLIENT ERROR - the fault is at the client's end.
-   ```
-
-   (c) `503 Service Unavailable`
-   - The server is `temporarily unable` to handle the request — it is overloaded, or it is down for maintenance. The condition is `temporary`, and the server may send a `Retry-After` header saying when to try again.
-   ```
-      Causes : the server is overloaded ; scheduled maintenance ;
-           the application pool has stopped ; a backend service is
-           unreachable.
-
-      503 vs 500 :
-           500 Internal Server Error  the code CRASHED - a bug, an
-                unhandled exception. The problem is in the
-                application.
-           503 Service Unavailable    the server is UP but cannot
-                serve right now. Nothing is broken ; it is
-                temporarily unavailable.
-
-      Class 5xx = SERVER ERROR - the fault is at the server's end.
-   ```
-
-   The five classes of status code
-   ```
-      1xx  INFORMATIONAL   the request was received, processing
-           100 Continue , 101 Switching Protocols
-
-      2xx  SUCCESS
-           200 OK , 201 Created , 204 No Content
-
-      3xx  REDIRECTION     further action is needed
-           301 Moved Permanently , 302 Found ,
-           304 Not Modified
-
-      4xx  CLIENT ERROR
-           400 Bad Request , 401 Unauthorized , 403 Forbidden ,
-           404 Not Found , 405 Method Not Allowed ,
-           429 Too Many Requests
-
-      5xx  SERVER ERROR
-           500 Internal Server Error , 502 Bad Gateway ,
-           503 Service Unavailable , 504 Gateway Timeout
-   ```
-   - The first digit is what carries the meaning, and it is worth remembering as a rule: `2 = it worked`, `3 = look elsewhere`, `4 = your mistake`, `5 = our mistake`.
+   Common HTTP Methods
+   - **GET:** Fetches data from the server without changing anything (read-only).
+   - **POST:** Sends new data to the server to create a resource or submit a form.
+   - **PUT:** Replaces an entire existing resource with updated data.
+   - **PATCH:** Updates only specific fields of an existing resource.
+   - **DELETE:** Removes a resource from the server.
 
 2. **Describe any two key differences between the HTTP GET and HTTP POST methods used for communication between a web browser and a web server.** *[Officer (IT) 31 Jul 2026 bscs 02 (ET: N/A)]*
 
@@ -4986,7 +4956,87 @@ Answer: Two key differences between `GET` and `POST`.
 
    ***GET** puts the data in the URL's query string — visible, bookmarkable, length-limited, and therefore wrong for passwords. **POST** puts it in the request body — not visible in the URL, no practical length limit, and not cached or re-sent by a simple refresh. (Diagram: GeeksforGeeks, "HTTP Full Form".)*
 
-3. **6.7 What do the following specific HTTP status codes mean? Write down the exact standard text phrase for each: (a) 200 (b) 403 (c) 503** *[Bangladesh Bank Senior Officer (IT), Grade-9 (Job ID-25104) 2024 (ET: N/A)]*
+3. **What do the following specific HTTP status codes mean? Write down the exact standard text phrase for each: (a) 200 (b) 403 (c) 503** [SO IT 25-07-2026]
+
+Answer: The three status codes, with their exact standard reason phrases.
+   ```
+      (a) 200  ->  OK
+      (b) 403  ->  Forbidden
+      (c) 503  ->  Service Unavailable
+   ```
+
+   What each one means
+
+   (a) `200 OK`
+   - The request `succeeded`. This is the normal response for a successful `GET`, `POST` or `HEAD`. For a `GET` the requested resource is in the body of the response.
+   ```
+      Class 2xx = SUCCESS.
+      Other members : 201 Created , 202 Accepted , 204 No Content
+   ```
+
+   (b) `403 Forbidden`
+   - The server `understood` the request and `refuses to fulfil it`. The client is `identified` but does `not have permission`. Repeating the request will not help, and authenticating again will not help either.
+   ```
+      Causes : file or directory permissions are wrong ; directory
+           listing is disabled ; the user's role does not allow the
+           action ; access blocked by IP.
+
+      403 vs 401 - the distinction that is examined :
+
+           401 Unauthorized  "I do not know WHO you are."
+                Authentication is MISSING or INVALID. Log in and
+                try again. The server sends a WWW-Authenticate
+                header.
+
+           403 Forbidden     "I know who you are, and you are NOT
+                ALLOWED." Authentication succeeded ; AUTHORISATION
+                failed. Logging in again changes nothing.
+
+      Class 4xx = CLIENT ERROR - the fault is at the client's end.
+   ```
+
+   (c) `503 Service Unavailable`
+   - The server is `temporarily unable` to handle the request — it is overloaded, or it is down for maintenance. The condition is `temporary`, and the server may send a `Retry-After` header saying when to try again.
+   ```
+      Causes : the server is overloaded ; scheduled maintenance ;
+           the application pool has stopped ; a backend service is
+           unreachable.
+
+      503 vs 500 :
+           500 Internal Server Error  the code CRASHED - a bug, an
+                unhandled exception. The problem is in the
+                application.
+           503 Service Unavailable    the server is UP but cannot
+                serve right now. Nothing is broken ; it is
+                temporarily unavailable.
+
+      Class 5xx = SERVER ERROR - the fault is at the server's end.
+   ```
+
+   The five classes of status code
+   ```
+      1xx  INFORMATIONAL   the request was received, processing
+           100 Continue , 101 Switching Protocols
+
+      2xx  SUCCESS
+           200 OK , 201 Created , 204 No Content
+
+      3xx  REDIRECTION     further action is needed
+           301 Moved Permanently , 302 Found ,
+           304 Not Modified
+
+      4xx  CLIENT ERROR
+           400 Bad Request , 401 Unauthorized , 403 Forbidden ,
+           404 Not Found , 405 Method Not Allowed ,
+           429 Too Many Requests
+
+      5xx  SERVER ERROR
+           500 Internal Server Error , 502 Bad Gateway ,
+           503 Service Unavailable , 504 Gateway Timeout
+   ```
+   - The first digit is what carries the meaning, and it is worth remembering as a rule: `2 = it worked`, `3 = look elsewhere`, `4 = your mistake`, `5 = our mistake`.
+
+4. **6.7 What do the following specific HTTP status codes mean? Write down the exact standard text phrase for each: (a) 200 (b) 403 (c) 503** *[Bangladesh Bank Senior Officer (IT), Grade-9 (Job ID-25104) 2024 (ET: N/A)]*
 
 Answer: The three codes with their exact standard reason phrases.
    ```
@@ -5055,7 +5105,7 @@ Answer: The three codes with their exact standard reason phrases.
    - The first digit carries the meaning, and the rule is worth remembering directly: `2 = it worked`, `3 = look elsewhere`, `4 = your mistake`, `5 = our mistake`.
    - One practical note: `403` is sometimes returned deliberately in place of `404` so that an attacker cannot tell whether a resource exists. Conversely, some sites return `404` where `403` would be correct, for the same reason — hiding the existence of a resource is itself a security measure.
 
-4. **(ক) ফর্ম জমা দেয়ার পদ্ধতি GET এবং POST এর মধ্যে পার্থক্য কী, কখন কোন পদ্ধতি ব্যবহার করতে হয় উদাহরণসহ ব্যাখ্যা করুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 compact it 623 (ET: N/A)]*
+5. **(ক) ফর্ম জমা দেয়ার পদ্ধতি GET এবং POST এর মধ্যে পার্থক্য কী, কখন কোন পদ্ধতি ব্যবহার করতে হয় উদাহরণসহ ব্যাখ্যা করুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 compact it 623 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) Difference between the GET and POST form submission methods
 
@@ -5168,230 +5218,7 @@ Answer: (Answered in English, as required for IT topics.) Difference between the
 
    ***GET** — ডেটা URL-এর সঙ্গে যায় (`?name=value`), তাই ঠিকানায় দেখা যায় ও বুকমার্ক করা যায়; অনুসন্ধান বা পেজ আনার জন্য। **POST** — ডেটা request body-তে যায়, URL-এ দেখা যায় না; লগইন, ফাইল আপলোড বা ডেটা পরিবর্তনের জন্য। (Diagram: GeeksforGeeks, "HTTP Full Form".)*
 
-5. **What is cookie? What is its purpose?** *[BPSC (Ministry of Home Affairs) Assistant Engineer 17.05.2022 compact it 637 (ET: N/A)]*
-
-Answer: What a cookie is
-   - A `cookie` is a small piece of data — a name and a value, usually under `4 KB` — that a web server sends to the browser, and that the browser then `stores and sends back with every subsequent request` to that site.
-   ```
-      HOW IT WORKS
-
-      1. The server sends it in a response header :
-           Set-Cookie: sessionId=abc123; Path=/; HttpOnly; Secure
-
-      2. The browser STORES it.
-
-      3. On every later request to that site the browser sends it
-         back AUTOMATICALLY :
-           Cookie: sessionId=abc123
-
-      The programmer does nothing at step 3 - the browser attaches
-      it by itself. That automatic behaviour is the whole point of
-      a cookie, and it is also the reason CSRF attacks are
-      possible.
-   ```
-
-   Its purpose
-   ```
-      1. SESSION MANAGEMENT - the main purpose
-           HTTP is STATELESS : each request is independent and the
-           server remembers nothing. A cookie carrying a SESSION ID
-           is what lets the server recognise the same user across
-           requests - so a login persists from page to page.
-           Without cookies, a user would be logged out on every
-           click.
-
-      2. PERSONALISATION
-           Language , theme , currency , font size , "last viewed"
-           items - remembered between visits.
-
-      3. TRACKING AND ANALYTICS
-           Counting visitors, measuring how long they stay, and
-           which pages they read. THIRD-PARTY cookies follow a user
-           across different sites for advertising - which is why
-           consent banners exist and why browsers now block them.
-
-      4. SHOPPING CART
-           Keeping items in the cart for a visitor who has not
-           logged in.
-
-      5. "REMEMBER ME"
-           A long-lived cookie so the user need not log in again.
-   ```
-
-   Types of cookie
-   ```
-      BY LIFETIME
-        SESSION cookie     no Expires attribute. Deleted when the
-             browser closes. Used for the login session.
-        PERSISTENT cookie  has Expires or Max-Age. Survives a
-             restart. Used for preferences and "remember me".
-
-      BY ORIGIN
-        FIRST-PARTY   set by the site being visited.
-        THIRD-PARTY   set by another domain whose content the page
-             includes - an advertiser. Now blocked by default in
-             most browsers.
-   ```
-
-   The security attributes — the part that matters
-   ```
-      Set-Cookie: sessionId=abc123; HttpOnly; Secure;
-                  SameSite=Strict; Path=/; Max-Age=3600
-
-      HttpOnly     JAVASCRIPT CANNOT READ IT. This is what limits
-           the damage of an XSS flaw - a stolen script cannot read
-           document.cookie and take the session.
-
-      Secure       sent ONLY over HTTPS, never over plain HTTP.
-
-      SameSite     Strict | Lax | None. Controls whether the cookie
-           is sent on a request coming from ANOTHER SITE, which is
-           the main defence against CSRF.
-
-      Path , Domain   limit which URLs and hosts receive it.
-      Max-Age / Expires   when it should be deleted.
-   ```
-
-   Reading and writing a cookie
-   ```javascript
-      // JavaScript
-      document.cookie = "theme=dark; max-age=86400; path=/";
-      console.log(document.cookie);   // all readable cookies
-   ```
-   ```php
-      // PHP
-      setcookie("theme", "dark", time() + 86400, "/");
-      echo $_COOKIE["theme"];
-   ```
-
-   The limits and cautions
-   ```
-      SIZE      about 4 KB per cookie , and roughly 20 to 50
-           cookies per domain
-      OVERHEAD  every cookie is sent with EVERY request to that
-           domain, including requests for images and stylesheets -
-           so large cookies slow the site down
-      NOT SECURE STORAGE  a cookie is stored in plain text on the
-           user's machine and can be read and edited by the user.
-           NEVER store a password, a card number or an amount in a
-           cookie, and never trust its value without verifying it
-           on the server
-      PRIVACY   the user may delete or block cookies at any time,
-           so the application must cope with their absence
-   ```
-   - The distinction from `Web Storage`: `localStorage` and `sessionStorage` hold far more (5–10 MB) and are `never sent to the server`. That makes them better for client-side preferences, but useless for session authentication — only a `cookie` is transmitted automatically, and only a cookie can be marked `HttpOnly`, which is exactly why sessions still use cookies.
-
-6. **What is the difference between http and https?** *[MGMCL Assistant Manager (ICT) 20.05.2022 compact it 648 (ET: BUET)], [BPSC Workshop Maintenance Engineer (CSE) 2021 compact it 796 (ET: N/A)]*
-
-Answer: Difference between HTTP and HTTPS
-
-   | Point | HTTP | HTTPS |
-   |---|---|---|
-   | Full form | `HyperText Transfer Protocol` | `HTTP Secure` |
-   | Encryption | `None` — plain text | `Encrypted` with TLS |
-   | Default port | `80` | `443` |
-   | URL prefix | `http://` | `https://` |
-   | Certificate | Not needed | `SSL/TLS certificate` required |
-   | Browser indication | "Not secure" warning | `Padlock` icon |
-   | Data interception | Readable by anyone on the path | `Unreadable` |
-   | Server identity | `Not verified` | `Verified` by a Certificate Authority |
-   | Speed | Marginally faster | Slightly slower — negligible with HTTP/2 |
-   | Search ranking | Penalised | `Preferred` by Google |
-   | Required for | — | Payments, logins, HTTP/2, service workers |
-
-   What HTTPS adds
-   ```
-      HTTPS is HTTP running inside a TLS tunnel. It provides three
-      things :
-
-      1. CONFIDENTIALITY - ENCRYPTION
-           Nobody between the browser and the server can read the
-           traffic. Over plain HTTP, anyone on the same Wi-Fi, the
-           ISP, or an attacker at any router can read passwords,
-           card numbers and cookies in plain text.
-
-      2. INTEGRITY
-           The data cannot be MODIFIED in transit without
-           detection. Over HTTP an intermediary can inject
-           advertisements, or alter a downloaded file.
-
-      3. AUTHENTICATION
-           The CERTIFICATE proves the server really is the site it
-           claims to be, because a Certificate Authority has
-           verified it. This is what prevents a fake bank site
-           from impersonating the real one.
-   ```
-
-   How the TLS handshake works
-   ```
-   The TLS handshake that turns HTTP into HTTPS
-
-   Browser                                               Server
-      |                                                     |
-      |--- 1. ClientHello ----------------------------------|
-      |      TLS versions + cipher suites I support         |
-      |                                                     |
-      |<-- 2. ServerHello + CERTIFICATE --------------------|
-      |      chosen cipher + the server's public key,       |
-      |      signed by a trusted CA                         |
-      |                                                     |
-      | 3. verify the certificate                           |
-      |    - signed by a CA I trust?                        |
-      |    - not expired? not revoked?                      |
-      |    - does the name match the site I asked for?      |
-      |                                                     |
-      |--- 4. key exchange --------------------------------->|
-      |      both sides now derive the SAME session key      |
-      |                                                     |
-      |<== 5. encrypted application data (AES) ============>|
-      |      URL, headers, cookies, form data, response      |
-
-   An eavesdropper still sees : the IP address, the server name (SNI),
-                                the timing and the volume of traffic.
-   An eavesdropper CANNOT see : the URL path, headers, cookies, passwords,
-                                form data or the response body.
-   ```
-   ```
-      1. The browser asks for a secure connection and lists the
-         TLS versions and ciphers it supports.
-      2. The server replies with its CERTIFICATE, which contains
-         its PUBLIC KEY.
-      3. The browser VERIFIES the certificate - is it signed by a
-         trusted CA, is it for this domain, has it expired ?
-      4. A SESSION KEY is agreed, protected by the server's public
-         key.
-      5. Everything after that is encrypted with the SYMMETRIC
-         session key, which is far faster than public-key
-         encryption.
-
-      So HTTPS uses ASYMMETRIC encryption to agree a key, and then
-      SYMMETRIC encryption for the data. This is the point most
-      often asked.
-   ```
-
-   What HTTPS does and does not protect
-   ```
-      ENCRYPTED
-           the URL PATH and query string
-           the request and response BODIES
-           all HEADERS, including cookies
-
-      NOT HIDDEN
-           the DOMAIN NAME - visible through DNS and SNI, so an
-                observer knows you visited bank.com, but not which
-                page
-           the IP ADDRESS
-           the SIZE and TIMING of the traffic
-   ```
-   - Two points that are widely misunderstood. First, `HTTPS does not mean the site is trustworthy` — it means the connection is private and the domain is verified. A phishing site can obtain a free certificate and show a padlock, so the padlock proves `who you are talking to`, not `that they are honest`. Second, `HTTPS is now effectively mandatory`: browsers mark HTTP pages "Not secure", `HTTP/2`, geolocation and service workers refuse to work without it, and free certificates from `Let's Encrypt` remove the old cost objection entirely.
-   - The related mechanism worth naming: `HSTS` (HTTP Strict Transport Security), a response header that tells the browser to use HTTPS for that domain in future and refuse to fall back — closing the window in which a first plain-HTTP request could be intercepted.
-
-   The same protocol, one layer added
-   ![The HTTP request-response cycle between a browser and a web server](images/http-request-response.webp)
-
-   *HTTPS **is** HTTP — with TLS underneath it. The request and response are encrypted, the server's certificate proves its identity, and the default port moves from **80** to **443**. (Diagram: GeeksforGeeks, "HTTP Full Form".)*
-
-7. **(গ) URL কী? একটি URL ক্লিক করার পর Web Page Show করার পূর্ব পর্যন্ত যে কয়টি Step হয় সেগুলির নাম লিখুন।** *[BPSC Sub-Assistant Maintenance Engineer 13.10.2022 compact it 705 (ET: N/A)]*
+6. **(গ) URL কী? একটি URL ক্লিক করার পর Web Page Show করার পূর্ব পর্যন্ত যে কয়টি Step হয় সেগুলির নাম লিখুন।** *[BPSC Sub-Assistant Maintenance Engineer 13.10.2022 compact it 705 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) What a URL is
    - `URL` stands for `Uniform Resource Locator`. It is the complete address saying `where a resource is and how to fetch it`.
@@ -5530,7 +5357,230 @@ Answer: (Answered in English, as required for IT topics.) What a URL is
 
    ***Steps 2–4 — connect, request, render.** TCP handshake (plus TLS for HTTPS), then the HTTP request, then the response — and the browser parses the HTML into a DOM tree, fetches the CSS, JS and images, and paints the page. (Diagram: GeeksforGeeks, "HTTP Full Form".)*
 
-8. **(c) Explain the difference between Stateless and Stateful protocols. Which type of protocol http is?** *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 compact it 885-886 (ET: N/A)]*
+7. **What is the difference between http and https?** *[MGMCL Assistant Manager (ICT) 20.05.2022 compact it 648 (ET: BUET)], [BPSC Workshop Maintenance Engineer (CSE) 2021 compact it 796 (ET: N/A)]*
+
+Answer: Difference between HTTP and HTTPS
+
+   | Point | HTTP | HTTPS |
+   |---|---|---|
+   | Full form | `HyperText Transfer Protocol` | `HTTP Secure` |
+   | Encryption | `None` — plain text | `Encrypted` with TLS |
+   | Default port | `80` | `443` |
+   | URL prefix | `http://` | `https://` |
+   | Certificate | Not needed | `SSL/TLS certificate` required |
+   | Browser indication | "Not secure" warning | `Padlock` icon |
+   | Data interception | Readable by anyone on the path | `Unreadable` |
+   | Server identity | `Not verified` | `Verified` by a Certificate Authority |
+   | Speed | Marginally faster | Slightly slower — negligible with HTTP/2 |
+   | Search ranking | Penalised | `Preferred` by Google |
+   | Required for | — | Payments, logins, HTTP/2, service workers |
+
+   What HTTPS adds
+   ```
+      HTTPS is HTTP running inside a TLS tunnel. It provides three
+      things :
+
+      1. CONFIDENTIALITY - ENCRYPTION
+           Nobody between the browser and the server can read the
+           traffic. Over plain HTTP, anyone on the same Wi-Fi, the
+           ISP, or an attacker at any router can read passwords,
+           card numbers and cookies in plain text.
+
+      2. INTEGRITY
+           The data cannot be MODIFIED in transit without
+           detection. Over HTTP an intermediary can inject
+           advertisements, or alter a downloaded file.
+
+      3. AUTHENTICATION
+           The CERTIFICATE proves the server really is the site it
+           claims to be, because a Certificate Authority has
+           verified it. This is what prevents a fake bank site
+           from impersonating the real one.
+   ```
+
+   How the TLS handshake works
+   ```
+   The TLS handshake that turns HTTP into HTTPS
+
+   Browser                                               Server
+      |                                                     |
+      |--- 1. ClientHello ----------------------------------|
+      |      TLS versions + cipher suites I support         |
+      |                                                     |
+      |<-- 2. ServerHello + CERTIFICATE --------------------|
+      |      chosen cipher + the server's public key,       |
+      |      signed by a trusted CA                         |
+      |                                                     |
+      | 3. verify the certificate                           |
+      |    - signed by a CA I trust?                        |
+      |    - not expired? not revoked?                      |
+      |    - does the name match the site I asked for?      |
+      |                                                     |
+      |--- 4. key exchange --------------------------------->|
+      |      both sides now derive the SAME session key      |
+      |                                                     |
+      |<== 5. encrypted application data (AES) ============>|
+      |      URL, headers, cookies, form data, response      |
+
+   An eavesdropper still sees : the IP address, the server name (SNI),
+                                the timing and the volume of traffic.
+   An eavesdropper CANNOT see : the URL path, headers, cookies, passwords,
+                                form data or the response body.
+   ```
+   ```
+      1. The browser asks for a secure connection and lists the
+         TLS versions and ciphers it supports.
+      2. The server replies with its CERTIFICATE, which contains
+         its PUBLIC KEY.
+      3. The browser VERIFIES the certificate - is it signed by a
+         trusted CA, is it for this domain, has it expired ?
+      4. A SESSION KEY is agreed, protected by the server's public
+         key.
+      5. Everything after that is encrypted with the SYMMETRIC
+         session key, which is far faster than public-key
+         encryption.
+
+      So HTTPS uses ASYMMETRIC encryption to agree a key, and then
+      SYMMETRIC encryption for the data. This is the point most
+      often asked.
+   ```
+
+   What HTTPS does and does not protect
+   ```
+      ENCRYPTED
+           the URL PATH and query string
+           the request and response BODIES
+           all HEADERS, including cookies
+
+      NOT HIDDEN
+           the DOMAIN NAME - visible through DNS and SNI, so an
+                observer knows you visited bank.com, but not which
+                page
+           the IP ADDRESS
+           the SIZE and TIMING of the traffic
+   ```
+   - Two points that are widely misunderstood. First, `HTTPS does not mean the site is trustworthy` — it means the connection is private and the domain is verified. A phishing site can obtain a free certificate and show a padlock, so the padlock proves `who you are talking to`, not `that they are honest`. Second, `HTTPS is now effectively mandatory`: browsers mark HTTP pages "Not secure", `HTTP/2`, geolocation and service workers refuse to work without it, and free certificates from `Let's Encrypt` remove the old cost objection entirely.
+   - The related mechanism worth naming: `HSTS` (HTTP Strict Transport Security), a response header that tells the browser to use HTTPS for that domain in future and refuse to fall back — closing the window in which a first plain-HTTP request could be intercepted.
+
+   The same protocol, one layer added
+   ![The HTTP request-response cycle between a browser and a web server](images/http-request-response.webp)
+
+   *HTTPS **is** HTTP — with TLS underneath it. The request and response are encrypted, the server's certificate proves its identity, and the default port moves from **80** to **443**. (Diagram: GeeksforGeeks, "HTTP Full Form".)*
+
+8. **What is cookie? What is its purpose?** *[BPSC (Ministry of Home Affairs) Assistant Engineer 17.05.2022 compact it 637 (ET: N/A)]*
+
+Answer: What a cookie is
+   - A `cookie` is a small piece of data — a name and a value, usually under `4 KB` — that a web server sends to the browser, and that the browser then `stores and sends back with every subsequent request` to that site.
+   ```
+      HOW IT WORKS
+
+      1. The server sends it in a response header :
+           Set-Cookie: sessionId=abc123; Path=/; HttpOnly; Secure
+
+      2. The browser STORES it.
+
+      3. On every later request to that site the browser sends it
+         back AUTOMATICALLY :
+           Cookie: sessionId=abc123
+
+      The programmer does nothing at step 3 - the browser attaches
+      it by itself. That automatic behaviour is the whole point of
+      a cookie, and it is also the reason CSRF attacks are
+      possible.
+   ```
+
+   Its purpose
+   ```
+      1. SESSION MANAGEMENT - the main purpose
+           HTTP is STATELESS : each request is independent and the
+           server remembers nothing. A cookie carrying a SESSION ID
+           is what lets the server recognise the same user across
+           requests - so a login persists from page to page.
+           Without cookies, a user would be logged out on every
+           click.
+
+      2. PERSONALISATION
+           Language , theme , currency , font size , "last viewed"
+           items - remembered between visits.
+
+      3. TRACKING AND ANALYTICS
+           Counting visitors, measuring how long they stay, and
+           which pages they read. THIRD-PARTY cookies follow a user
+           across different sites for advertising - which is why
+           consent banners exist and why browsers now block them.
+
+      4. SHOPPING CART
+           Keeping items in the cart for a visitor who has not
+           logged in.
+
+      5. "REMEMBER ME"
+           A long-lived cookie so the user need not log in again.
+   ```
+
+   Types of cookie
+   ```
+      BY LIFETIME
+        SESSION cookie     no Expires attribute. Deleted when the
+             browser closes. Used for the login session.
+        PERSISTENT cookie  has Expires or Max-Age. Survives a
+             restart. Used for preferences and "remember me".
+
+      BY ORIGIN
+        FIRST-PARTY   set by the site being visited.
+        THIRD-PARTY   set by another domain whose content the page
+             includes - an advertiser. Now blocked by default in
+             most browsers.
+   ```
+
+   The security attributes — the part that matters
+   ```
+      Set-Cookie: sessionId=abc123; HttpOnly; Secure;
+                  SameSite=Strict; Path=/; Max-Age=3600
+
+      HttpOnly     JAVASCRIPT CANNOT READ IT. This is what limits
+           the damage of an XSS flaw - a stolen script cannot read
+           document.cookie and take the session.
+
+      Secure       sent ONLY over HTTPS, never over plain HTTP.
+
+      SameSite     Strict | Lax | None. Controls whether the cookie
+           is sent on a request coming from ANOTHER SITE, which is
+           the main defence against CSRF.
+
+      Path , Domain   limit which URLs and hosts receive it.
+      Max-Age / Expires   when it should be deleted.
+   ```
+
+   Reading and writing a cookie
+   ```javascript
+      // JavaScript
+      document.cookie = "theme=dark; max-age=86400; path=/";
+      console.log(document.cookie);   // all readable cookies
+   ```
+   ```php
+      // PHP
+      setcookie("theme", "dark", time() + 86400, "/");
+      echo $_COOKIE["theme"];
+   ```
+
+   The limits and cautions
+   ```
+      SIZE      about 4 KB per cookie , and roughly 20 to 50
+           cookies per domain
+      OVERHEAD  every cookie is sent with EVERY request to that
+           domain, including requests for images and stylesheets -
+           so large cookies slow the site down
+      NOT SECURE STORAGE  a cookie is stored in plain text on the
+           user's machine and can be read and edited by the user.
+           NEVER store a password, a card number or an amount in a
+           cookie, and never trust its value without verifying it
+           on the server
+      PRIVACY   the user may delete or block cookies at any time,
+           so the application must cope with their absence
+   ```
+   - The distinction from `Web Storage`: `localStorage` and `sessionStorage` hold far more (5–10 MB) and are `never sent to the server`. That makes them better for client-side preferences, but useless for session authentication — only a `cookie` is transmitted automatically, and only a cookie can be marked `HttpOnly`, which is exactly why sessions still use cookies.
+
+9. **(c) Explain the difference between Stateless and Stateful protocols. Which type of protocol http is?** *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 compact it 885-886 (ET: N/A)]*
 
 Answer: Stateless and stateful protocols
 
@@ -5628,7 +5678,7 @@ Answer: Stateless and stateful protocols
 
    *HTTP keeps no memory between requests — every request must carry everything the server needs. Cookies, sessions and tokens exist precisely to bolt state onto a stateless protocol. (Diagram: GeeksforGeeks, "HTTP Full Form".)*
 
-9. **What is the difference between http session and http cookies?** *[NESCO Junior Assistant Manager (ICT) 2021 compact it 911 (ET: BUET)]*
+10. **What is the difference between http session and http cookies?** *[NESCO Junior Assistant Manager (ICT) 2021 compact it 911 (ET: BUET)]*
 
 Answer: Difference between an HTTP session and HTTP cookies
 
@@ -5746,7 +5796,7 @@ Answer: Difference between an HTTP session and HTTP cookies
    - Two security attributes the session cookie must carry: `HttpOnly`, so JavaScript cannot read it — this is what limits the damage of an XSS flaw — and `Secure`, so it is sent only over HTTPS. Adding `SameSite=Strict` is the main defence against `CSRF`.
    - The scalability problem worth naming: because the session lives on `one` server, a load balancer must send that user's requests back to the same machine (`sticky sessions`), or the sessions must be held in shared storage such as `Redis`. The alternative modern approach is a `JWT` — a signed token the client holds, which carries the identity itself, so the server keeps no session at all.
 
-10. **It is a small price of data stored on a user's computer by the web browser while browsing a website. What we are talking about?** *[Sadharan Bima Corporation Programmer/ Assistant Programmer/Assistant Maintenance Engineer 2020 compact it 1002 (ET: DU)], [BSEC Assistant Director (MIS) 2021 compact it 938 (ET: IBA)]*
+11. **It is a small price of data stored on a user's computer by the web browser while browsing a website. What we are talking about?** *[Sadharan Bima Corporation Programmer/ Assistant Programmer/Assistant Maintenance Engineer 2020 compact it 1002 (ET: DU)], [BSEC Assistant Director (MIS) 2021 compact it 938 (ET: IBA)]*
 
 Answer: The answer is a `cookie` — more precisely an `HTTP cookie`, also called a web cookie or browser cookie.
     ```
@@ -5829,40 +5879,84 @@ Answer: The answer is a `cookie` — more precisely an `HTTP cookie`, also calle
     ```
     - If the question's wording — "stored on a user's computer by the web browser while browsing a website" — is matched term by term: `stored on the user's computer` and `by the browser` rule out a session, which lives on the server; `small piece of data` rules out the cache, which holds whole files. The answer is a `cookie`.
 
-11. **What is the difference between HTTP and HTTPS? Explain the HTTP request-response cycle and common HTTP methods.** *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
-
-   Answer: `HTTP (HyperText Transfer Protocol)` is the protocol web browsers and servers use to exchange web pages and data in plain text. `HTTPS (HTTP Secure)` is the encrypted version of HTTP that uses `SSL/TLS` to protect data in transit.
-
-   HTTP vs HTTPS
-
-   | Feature | HTTP | HTTPS |
-   |---|---|---|
-   | Security | Unencrypted (plain text) | Encrypted using SSL/TLS |
-   | Default Port | Port `80` | Port `443` |
-   | Certificate | Not required | Requires an SSL/TLS certificate |
-   | Safety | Vulnerable to eavesdropping | Protects passwords and bank data |
-
-   ![Flow diagram of an HTTP request sent from a client browser to a web server and the HTTP response returned back](images/http-request-response.webp)
-
-   *The HTTP client-server request-response flow. (Diagram: GeeksforGeeks, "HTTP Request-Response Cycle".)*
-
-   The HTTP Request-Response Cycle
-   - **1. DNS Lookup:** You type a URL in the browser. The browser asks a `DNS` server to turn the domain name into an IP address.
-   - **2. Connection Setup:** The browser opens a `TCP` connection with the server (and completes a `TLS handshake` if using HTTPS).
-   - **3. HTTP Request:** The browser sends a request containing a method (`GET`, `POST`, etc.), target path, headers (like `Host` and cookies), and an optional body.
-   - **4. Server Processing & Response:** The server processes the request and sends back a status code (such as `200 OK` or `404 Not Found`), response headers, and the body (HTML, JSON, or an image).
-   - **5. Rendering:** The browser displays the page to the user.
-
-   Common HTTP Methods
-   - **GET:** Fetches data from the server without changing anything (read-only).
-   - **POST:** Sends new data to the server to create a resource or submit a form.
-   - **PUT:** Replaces an entire existing resource with updated data.
-   - **PATCH:** Updates only specific fields of an existing resource.
-   - **DELETE:** Removes a resource from the server.
-
 ## Web Services & APIs (SOAP vs REST) (8)
 
-1. **What are SOAP and RESTful APIs in web services? State one main difference between SOAP and REST in terms of how they exchange data.** *[Combined Bank Senior Officer (IT) 17.10.2025 compact it 1426 (ET: E-Zone)]*
+### Previous Year Questions (8)
+
+1. **What is API?** *[BCC Assistant Programmer 18.10.2025 compact it 1442 (ET: BCC)]*
+
+Answer: What an API is
+   - `API` stands for `Application Programming Interface`. It is a defined set of rules through which `one piece of software communicates with another` — stating what requests may be made, in what format, and what will be returned, while `hiding how the work is done`.
+   ```
+      An API is a CONTRACT. The caller needs to know only WHAT to
+      send and WHAT comes back, never HOW it is produced. The
+      provider may rewrite the internals completely, and as long as
+      the contract holds, nothing breaks.
+   ```
+
+   The analogy
+   ```
+      You (client)  ->  the WAITER (API)  ->  the KITCHEN (server)
+
+      You order from the MENU in the expected form. You never enter
+      the kitchen. Change the chef or the recipe - the menu still
+      works.
+   ```
+
+   Example
+   ```
+      REQUEST
+           GET https://api.weather.com/v1/current?city=Dhaka
+           Authorization: Bearer <api-key>
+
+      RESPONSE
+           { "city": "Dhaka", "temperature": 32, "humidity": 78 }
+
+      The application shows 32 degrees, knowing nothing about how
+      the figure was obtained.
+   ```
+
+   Types
+   ```
+      WEB API      over HTTP , between systems : REST , SOAP ,
+                   GraphQL
+      LIBRARY API  the functions a library exposes : printf() ,
+                   ArrayList
+      OS API       system calls : open() , read() , Win32
+      DATABASE API JDBC , ODBC
+      HARDWARE API a device driver interface
+   ```
+
+   Why APIs are used
+   ```
+      REUSE          use a service someone else built
+      ABSTRACTION    the internals may change without breaking the
+           caller
+      INTEGRATION    systems in different languages, written by
+           different companies, work together
+      SECURITY       only what the API exposes is reachable ; the
+           database is never touched directly
+      PARALLEL WORK  front-end and back-end teams agree the
+           interface first, then work at the same time
+   ```
+
+   Everyday examples
+   ```
+      Google Maps API      a map inside another application
+      bKash / SSLCOMMERZ   taking a payment without handling card
+           data
+      NID verification     a bank checking an applicant's NID
+      SMS gateway          sending an OTP
+      Facebook Login       signing in without storing a password
+   ```
+   - The security point worth stating: an API endpoint is a `public URL`. Anyone can call it directly with `curl`, without your application, so `authentication` (an API key or `OAuth 2.0`), `authorisation`, `input validation` and `rate limiting` all have to be enforced on the `server`.
+
+   What an API does
+   ![A client application sending an HTTP request to a REST API endpoint on a server, which returns the requested data as JSON](images/rest-api-gfg.webp)
+
+   *An **API** is a contract between two pieces of software: "send me a request in this shape and I will send back a response in that shape." The caller never sees the database or the code behind it — only the agreed interface. (Diagram: GeeksforGeeks, "REST API Introduction".)*
+
+2. **What are SOAP and RESTful APIs in web services? State one main difference between SOAP and REST in terms of how they exchange data.** *[Combined Bank Senior Officer (IT) 17.10.2025 compact it 1426 (ET: E-Zone)]*
 
 Answer: What SOAP is
    - `SOAP (Simple Object Access Protocol)` is a `protocol` for exchanging structured messages between applications. Every message is an `XML envelope` with a strictly defined format, and the service is described by a `WSDL` file.
@@ -5939,79 +6033,6 @@ Answer: What SOAP is
            microservices , cloud services
    ```
    - The reason banks still run SOAP: `WS-Security` signs and encrypts the `message` rather than the connection, so it stays protected as it passes through intermediaries, and `WS-AtomicTransaction` gives a distributed two-phase commit. REST has no equivalent of either, and for a funds transfer crossing several systems those guarantees are what matter.
-
-2. **What is API?** *[BCC Assistant Programmer 18.10.2025 compact it 1442 (ET: BCC)]*
-
-Answer: What an API is
-   - `API` stands for `Application Programming Interface`. It is a defined set of rules through which `one piece of software communicates with another` — stating what requests may be made, in what format, and what will be returned, while `hiding how the work is done`.
-   ```
-      An API is a CONTRACT. The caller needs to know only WHAT to
-      send and WHAT comes back, never HOW it is produced. The
-      provider may rewrite the internals completely, and as long as
-      the contract holds, nothing breaks.
-   ```
-
-   The analogy
-   ```
-      You (client)  ->  the WAITER (API)  ->  the KITCHEN (server)
-
-      You order from the MENU in the expected form. You never enter
-      the kitchen. Change the chef or the recipe - the menu still
-      works.
-   ```
-
-   Example
-   ```
-      REQUEST
-           GET https://api.weather.com/v1/current?city=Dhaka
-           Authorization: Bearer <api-key>
-
-      RESPONSE
-           { "city": "Dhaka", "temperature": 32, "humidity": 78 }
-
-      The application shows 32 degrees, knowing nothing about how
-      the figure was obtained.
-   ```
-
-   Types
-   ```
-      WEB API      over HTTP , between systems : REST , SOAP ,
-                   GraphQL
-      LIBRARY API  the functions a library exposes : printf() ,
-                   ArrayList
-      OS API       system calls : open() , read() , Win32
-      DATABASE API JDBC , ODBC
-      HARDWARE API a device driver interface
-   ```
-
-   Why APIs are used
-   ```
-      REUSE          use a service someone else built
-      ABSTRACTION    the internals may change without breaking the
-           caller
-      INTEGRATION    systems in different languages, written by
-           different companies, work together
-      SECURITY       only what the API exposes is reachable ; the
-           database is never touched directly
-      PARALLEL WORK  front-end and back-end teams agree the
-           interface first, then work at the same time
-   ```
-
-   Everyday examples
-   ```
-      Google Maps API      a map inside another application
-      bKash / SSLCOMMERZ   taking a payment without handling card
-           data
-      NID verification     a bank checking an applicant's NID
-      SMS gateway          sending an OTP
-      Facebook Login       signing in without storing a password
-   ```
-   - The security point worth stating: an API endpoint is a `public URL`. Anyone can call it directly with `curl`, without your application, so `authentication` (an API key or `OAuth 2.0`), `authorisation`, `input validation` and `rate limiting` all have to be enforced on the `server`.
-
-   What an API does
-   ![A client application sending an HTTP request to a REST API endpoint on a server, which returns the requested data as JSON](images/rest-api-gfg.webp)
-
-   *An **API** is a contract between two pieces of software: "send me a request in this shape and I will send back a response in that shape." The caller never sees the database or the code behind it — only the agreed interface. (Diagram: GeeksforGeeks, "REST API Introduction".)*
 
 3. **What is an API?** *[BBA Assistant Programmer 12.07.2025 compact it 1432 (ET: BUET)]*
 
@@ -6562,7 +6583,36 @@ Answer: What SOAP is
 
 ## Full Stack & Backend Web Development (8)
 
-1. **Write appropriate program client and database using any language and a login page using ID and password. [Approximate Web page login code]** *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 compact it 320 (ET: N/A)]*
+### Previous Year Questions (8)
+
+1. **A web application has 120,000 users, of whom 20% are active during peak hours. Each active user generates 5 requests per minute. Each application server handles 800 requests per second, and each request generates 2 database queries. Each database server can process 1,000 queries per second. Calculate the minimum number of application and database servers required.** *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
+
+   Answer: The system needs a minimum of **3 application servers** and **4 database servers** to handle peak traffic.
+
+   Step 1 — Find the number of active users during peak hours
+   - Total users $= 120,000$
+   - Active users $= 20\% \text{ of } 120,000 = 0.20 \times 120,000 = 24,000\text{ users}$
+
+   Step 2 — Find total requests per second (RPS)
+   - Each active user sends $5\text{ requests/minute} = \frac{5}{60}\text{ requests/second}$.
+   - Total RPS $= 24,000 \times \frac{5}{60} = 24,000 \times \frac{1}{12} = 2,000\text{ requests/second}$.
+
+   Step 3 — Calculate minimum application servers
+   - Each application server handles $800\text{ requests/second}$.
+   - $\text{App servers needed} = \frac{2,000}{800} = 2.5$.
+   - Since we cannot use half a server, round up: $\lceil 2.5 \rceil = \mathbf{3\text{ application servers}}$.
+
+   Step 4 — Find total database queries per second (QPS) and database servers
+   - Each request makes $2$ database queries.
+   - Total QPS $= 2,000 \times 2 = 4,000\text{ queries/second}$.
+   - Each database server handles $1,000\text{ queries/second}$.
+   - $\text{DB servers needed} = \frac{4,000}{1,000} = \mathbf{4\text{ database servers}}$.
+
+   Points to note
+   - Always convert minutes to seconds before dividing by server capacity (`requests/sec`).
+   - Always round server counts **up** (`ceiling`)—rounding down would overload the servers at peak time.
+
+2. **Write appropriate program client and database using any language and a login page using ID and password. [Approximate Web page login code]** *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 compact it 320 (ET: N/A)]*
 
 Answer: A login page with a client side, a server side and a database. `PHP` and `MySQL` are used, and the same structure applies in any language.
 
@@ -6793,7 +6843,7 @@ Answer: A login page with a client side, a server side and a database. `PHP` and
    ```
    - The complete flow: `login.html` → POST → `login.php` verifies against the database → creates a `session` → redirects to `dashboard.php`, which checks the session on every request. The `POST-redirect-GET` pattern in step 3 is what stops the browser re-submitting the login when the user presses refresh.
 
-2. **(খ) Client-side scripting এর তুলনায় Server-side scripting এর সুবিধাগুলো কী কী?** *[Software Assistant Programmer 13.10.2022 compact it 709 (ET: N/A)]*
+3. **(খ) Client-side scripting এর তুলনায় Server-side scripting এর সুবিধাগুলো কী কী?** *[Software Assistant Programmer 13.10.2022 compact it 709 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) The distinction
    ```
@@ -6893,7 +6943,80 @@ Answer: (Answered in English, as required for IT topics.) The distinction
 
    *Client-side scripting runs in the **browser** — instant feedback, no round trip, but fully visible and alterable by the user. Server-side scripting runs on the **server** — the source stays hidden, it can reach the database, and it is the only place security decisions may be made. (Diagram: GeeksforGeeks, "Three-Tier Architecture".)*
 
-3. **(খ) PHP কি? Web Development এ Java Script এর প্রয়োজনীয়তা সম্পর্কে বিবরণ দিন।** *[BPSC Assistant Programmer (ICT Ministry) 2021 compact it 771 (ET: N/A)]*
+4. **Apache কোন ধরনের Server এক কথায় লিখ?** *[PGCB Sub-Assistant Engineer (CSE) 30.09.2021 compact it 866 (ET: BUET)]*
+
+Answer: `Apache` is a `web server`.
+   ```
+      Its full name is the APACHE HTTP SERVER, often written as
+      "Apache httpd".
+   ```
+
+   What that means
+   ```
+      A WEB SERVER receives an HTTP request and returns an HTTP
+      response - a web page, an image, a stylesheet, or the output
+      of a script.
+
+           browser --HTTP request--> APACHE --HTTP response-->
+                                         |
+                                         +--> passes .php files to
+                                              the PHP interpreter
+   ```
+
+   Key facts
+   ```
+      TYPE          Web server (HTTP server)
+      DEVELOPED BY  the Apache Software Foundation
+      RELEASED      1995
+      LICENCE       Open source and free - Apache License 2.0
+      PLATFORM      Cross-platform : Linux , Windows , macOS
+      DEFAULT PORT  80 for HTTP , 443 for HTTPS
+      ARCHITECTURE  PROCESS or THREAD based - one worker per
+                    connection
+      CONFIGURATION httpd.conf , and per-directory .htaccess files
+      MODULES       mod_rewrite for URL rewriting , mod_ssl for
+                    HTTPS , mod_php , mod_security
+      PART OF       the LAMP stack :
+                    Linux + APACHE + MySQL + PHP
+   ```
+   - It was for many years the most widely used web server in the world, and it remains one of the two dominant ones.
+
+   Apache compared with Nginx — the usual follow-up
+   ```
+      +----------------+--------------------+--------------------+
+      | Point          | APACHE             | NGINX              |
+      +----------------+--------------------+--------------------+
+      | Architecture   | process / thread   | EVENT-DRIVEN ,     |
+      |                | per connection     | asynchronous       |
+      | Static files   | slower             | FASTER             |
+      | Many concurrent| more memory per    | handles thousands  |
+      |   connections  | connection         | efficiently        |
+      | .htaccess      | SUPPORTED - per-   | not supported      |
+      |                | directory config   |                    |
+      | Dynamic content| built-in modules   | passes to PHP-FPM  |
+      | Configuration  | more flexible      | simpler, central   |
+      | Common role    | application server | REVERSE PROXY and  |
+      |                |                    | load balancer      |
+      +----------------+--------------------+--------------------+
+
+      They are frequently used TOGETHER : Nginx in front as a
+      reverse proxy serving static files, with Apache behind it
+      handling the application.
+   ```
+
+   Other server types, so the answer is not confused
+   ```
+      WEB SERVER          Apache , Nginx , IIS , LiteSpeed
+      APPLICATION SERVER  Tomcat , JBoss , WebLogic , WebSphere
+      DATABASE SERVER     MySQL , PostgreSQL , Oracle
+      MAIL SERVER         Postfix , Sendmail , Exchange
+      FILE SERVER         Samba , NFS
+      DNS SERVER          BIND
+      PROXY SERVER        Squid , HAProxy
+   ```
+   - The distinction worth adding in one line: a `web server` serves HTTP content and hands dynamic requests to an interpreter; an `application server` such as Tomcat runs the application code itself and provides services like transactions and connection pooling. Apache is the former — though with `mod_php` loaded it performs part of the latter's job, which is why the two terms are often blurred in practice.
+
+5. **(খ) PHP কি? Web Development এ Java Script এর প্রয়োজনীয়তা সম্পর্কে বিবরণ দিন।** *[BPSC Assistant Programmer (ICT Ministry) 2021 compact it 771 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) What PHP is
    - `PHP` stands for `PHP: Hypertext Preprocessor` — a recursive acronym; the original name was Personal Home Page. It is a `server-side scripting language` designed for web development. The code runs on the `server`, and only its `output` — plain HTML — is sent to the browser.
@@ -7001,7 +7124,7 @@ Answer: (Answered in English, as required for IT topics.) What PHP is
    ```
    - The division: `PHP is authoritative, JavaScript is advisory`. Every decision that matters — who is logged in, what price is charged, what may be deleted — is made in PHP, because the user can disable JavaScript. JavaScript makes the application `responsive`, not `correct`.
 
-4. **(b) What are the resources you need to access a web enabled application?** *[BPSC Workshop Maintenance Engineer (CSE) 2021 compact it 796 (ET: N/A)]*
+6. **(b) What are the resources you need to access a web enabled application?** *[BPSC Workshop Maintenance Engineer (CSE) 2021 compact it 796 (ET: N/A)]*
 
 Answer: The resources needed to access a web-enabled application, grouped by layer.
 
@@ -7122,80 +7245,7 @@ Answer: The resources needed to access a web-enabled application, grouped by lay
 
    *Resources in layers: a **client** (browser), a **network** connection, a **web server**, an **application runtime** (PHP, Node, Java), a **database**, plus a domain name, DNS and hosting to make it reachable. (Diagram: GeeksforGeeks, "Three-Tier Architecture".)*
 
-5. **Apache কোন ধরনের Server এক কথায় লিখ?** *[PGCB Sub-Assistant Engineer (CSE) 30.09.2021 compact it 866 (ET: BUET)]*
-
-Answer: `Apache` is a `web server`.
-   ```
-      Its full name is the APACHE HTTP SERVER, often written as
-      "Apache httpd".
-   ```
-
-   What that means
-   ```
-      A WEB SERVER receives an HTTP request and returns an HTTP
-      response - a web page, an image, a stylesheet, or the output
-      of a script.
-
-           browser --HTTP request--> APACHE --HTTP response-->
-                                         |
-                                         +--> passes .php files to
-                                              the PHP interpreter
-   ```
-
-   Key facts
-   ```
-      TYPE          Web server (HTTP server)
-      DEVELOPED BY  the Apache Software Foundation
-      RELEASED      1995
-      LICENCE       Open source and free - Apache License 2.0
-      PLATFORM      Cross-platform : Linux , Windows , macOS
-      DEFAULT PORT  80 for HTTP , 443 for HTTPS
-      ARCHITECTURE  PROCESS or THREAD based - one worker per
-                    connection
-      CONFIGURATION httpd.conf , and per-directory .htaccess files
-      MODULES       mod_rewrite for URL rewriting , mod_ssl for
-                    HTTPS , mod_php , mod_security
-      PART OF       the LAMP stack :
-                    Linux + APACHE + MySQL + PHP
-   ```
-   - It was for many years the most widely used web server in the world, and it remains one of the two dominant ones.
-
-   Apache compared with Nginx — the usual follow-up
-   ```
-      +----------------+--------------------+--------------------+
-      | Point          | APACHE             | NGINX              |
-      +----------------+--------------------+--------------------+
-      | Architecture   | process / thread   | EVENT-DRIVEN ,     |
-      |                | per connection     | asynchronous       |
-      | Static files   | slower             | FASTER             |
-      | Many concurrent| more memory per    | handles thousands  |
-      |   connections  | connection         | efficiently        |
-      | .htaccess      | SUPPORTED - per-   | not supported      |
-      |                | directory config   |                    |
-      | Dynamic content| built-in modules   | passes to PHP-FPM  |
-      | Configuration  | more flexible      | simpler, central   |
-      | Common role    | application server | REVERSE PROXY and  |
-      |                |                    | load balancer      |
-      +----------------+--------------------+--------------------+
-
-      They are frequently used TOGETHER : Nginx in front as a
-      reverse proxy serving static files, with Apache behind it
-      handling the application.
-   ```
-
-   Other server types, so the answer is not confused
-   ```
-      WEB SERVER          Apache , Nginx , IIS , LiteSpeed
-      APPLICATION SERVER  Tomcat , JBoss , WebLogic , WebSphere
-      DATABASE SERVER     MySQL , PostgreSQL , Oracle
-      MAIL SERVER         Postfix , Sendmail , Exchange
-      FILE SERVER         Samba , NFS
-      DNS SERVER          BIND
-      PROXY SERVER        Squid , HAProxy
-   ```
-   - The distinction worth adding in one line: a `web server` serves HTTP content and hands dynamic requests to an interpreter; an `application server` such as Tomcat runs the application code itself and provides services like transactions and connection pooling. Apache is the former — though with `mod_php` loaded it performs part of the latter's job, which is why the two terms are often blurred in practice.
-
-6. **Discuss the necessary of using application framework in web application development.** *[Bangladesh Bank Assistant Maintenance Engineer 2019 compact it 1053 (ET: BUET)]*
+7. **Discuss the necessary of using application framework in web application development.** *[Bangladesh Bank Assistant Maintenance Engineer 2019 compact it 1053 (ET: BUET)]*
 
 Answer: What an application framework is
    - An `application framework` is a ready-made skeleton for an application. It provides the routing, request handling, database layer, templating and security, so the developer writes only the parts specific to the application.
@@ -7312,7 +7362,7 @@ Answer: What an application framework is
 
    *A framework hands you the structure — usually **MVC** — plus routing, templating, database access, session handling, validation and protection against common attacks. Without one, every project rewrites the same plumbing and gets the security details wrong in a new way each time. (Diagram: GeeksforGeeks, "MVC Framework Introduction".)*
 
-7. **(b) Draw three tier architecture of web technology.** *[BPSC Assistant Programmer (ICT) 2019 compact it 1142 (ET: N/A)]*
+8. **(b) Draw three tier architecture of web technology.** *[BPSC Assistant Programmer (ICT) 2019 compact it 1142 (ET: N/A)]*
 
 Answer: Three-tier architecture of web technology
    ```
@@ -7454,34 +7504,9 @@ Answer: Three-tier architecture of web technology
 
    *Three separate layers, each replaceable without touching the others: **presentation** (what the user sees), **application** (the rules and processing), **data** (storage and retrieval). The browser never talks to the database directly, which is both a security boundary and a scaling boundary. (Diagram: GeeksforGeeks, "Three-Tier Architecture".)*
 
-8. **A web application has 120,000 users, of whom 20% are active during peak hours. Each active user generates 5 requests per minute. Each application server handles 800 requests per second, and each request generates 2 database queries. Each database server can process 1,000 queries per second. Calculate the minimum number of application and database servers required.** *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
-
-   Answer: The system needs a minimum of **3 application servers** and **4 database servers** to handle peak traffic.
-
-   Step 1 — Find the number of active users during peak hours
-   - Total users $= 120,000$
-   - Active users $= 20\% \text{ of } 120,000 = 0.20 \times 120,000 = 24,000\text{ users}$
-
-   Step 2 — Find total requests per second (RPS)
-   - Each active user sends $5\text{ requests/minute} = \frac{5}{60}\text{ requests/second}$.
-   - Total RPS $= 24,000 \times \frac{5}{60} = 24,000 \times \frac{1}{12} = 2,000\text{ requests/second}$.
-
-   Step 3 — Calculate minimum application servers
-   - Each application server handles $800\text{ requests/second}$.
-   - $\text{App servers needed} = \frac{2,000}{800} = 2.5$.
-   - Since we cannot use half a server, round up: $\lceil 2.5 \rceil = \mathbf{3\text{ application servers}}$.
-
-   Step 4 — Find total database queries per second (QPS) and database servers
-   - Each request makes $2$ database queries.
-   - Total QPS $= 2,000 \times 2 = 4,000\text{ queries/second}$.
-   - Each database server handles $1,000\text{ queries/second}$.
-   - $\text{DB servers needed} = \frac{4,000}{1,000} = \mathbf{4\text{ database servers}}$.
-
-   Points to note
-   - Always convert minutes to seconds before dividing by server capacity (`requests/sec`).
-   - Always round server counts **up** (`ceiling`)—rounding down would overload the servers at peak time.
-
 ## CSS & Styling (Inline, Internal, External) (4)
+
+### Previous Year Questions (4)
 
 1. **(ক) CSS কী? CSS এর প্রকারভেদসমূহ উদাহরণসহ আলোচনা করুন।** *[18th NTRCA - College Lecturer (ICT) 13.07.2024 compact it 411 (ET: N/A)]*
 
@@ -7926,6 +7951,8 @@ Answer: (Answered in English, as required for IT topics.) What CSS is
    *CSS প্রয়োগের তিনটি উপায় — **Inline** (ট্যাগের ভেতরে `style=""`), **Internal** (`<head>`-এ `<style>`), **External** (আলাদা `.css` ফাইল, `<link>` দিয়ে যুক্ত)। অগ্রাধিকার: Inline > Internal > External। (Diagram: GeeksforGeeks, "CSS Box Model".)*
 
 ## Web Security & Browser Same-Origin Policy (Iframe) (2)
+
+### Previous Year Questions (2)
 
 1. **A & B two frames in a browser loaded from different origins. Why is it a reasonable security policy to allow A to navigate B to another origin base only on whether the display area of A contains dis-pare of B and A has the control over area.** *[Combined Bank Assistant Programmer 09.06.2023 compact it 494 (ET: N/A)]*
 

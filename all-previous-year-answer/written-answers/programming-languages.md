@@ -2,13 +2,20 @@
 **Table of Contents** — 2 subtopics · 13 questions
 
 - [Core Programming Languages (7)](#core-programming-languages-7)
-  - [Programming Exercise (Leap Year) (1)](#programming-exercise-leap-year-1)
-  - [AI Search Algorithms (1)](#ai-search-algorithms-1)
   - [Sustainable Development Goals (SDG) (2)](#sustainable-development-goals-sdg-2)
+    - [Previous Year Questions (2)](#previous-year-questions-2)
+  - [Programming Exercise (Leap Year) (1)](#programming-exercise-leap-year-1)
+    - [Previous Year Questions (1)](#previous-year-questions-1)
+  - [AI Search Algorithms (1)](#ai-search-algorithms-1)
+    - [Previous Year Questions (1)](#previous-year-questions-1-1)
   - [RSA Algorithm & Cryptography (1)](#rsa-algorithm--cryptography-1)
+    - [Previous Year Questions (1)](#previous-year-questions-1-2)
   - [English Grammar Correction (1)](#english-grammar-correction-1)
+    - [Previous Year Questions (1)](#previous-year-questions-1-3)
   - [OS Page Replacement (LRU) (1)](#os-page-replacement-lru-1)
+    - [Previous Year Questions (1)](#previous-year-questions-1-4)
 - [Visual Basic & .NET (6)](#visual-basic--net-6)
+  - [Previous Year Questions (6)](#previous-year-questions-6)
 
 <!-- TOC END -->
 
@@ -16,10 +23,114 @@
 
 ## Core Programming Languages (7)
 
+### Sustainable Development Goals (SDG) (2)
+
+#### Previous Year Questions (2)
+
+1. **Number of SDGs (Sustainable Development Goals)?** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 238]]*
+
+   Answer: (This is a general-knowledge question that appears inside the programming-languages paper.)
+
+   **There are 17 Sustainable Development Goals (SDGs).**
+
+   The key figures
+
+| Item | Value |
+|---|---|
+| **Goals** | **17** |
+| **Targets** | **169** |
+| Indicators | about **231** unique indicators |
+| Adopted | **25 September 2015**, at the UN Summit in New York |
+| Adopted by | all **193** UN member states |
+| Document | *"Transforming our World: the 2030 Agenda for Sustainable Development"* |
+| Period | **2016 – 2030** |
+| Predecessor | the **Millennium Development Goals (MDGs)**, 8 goals, 2000–2015 |
+
+   The 17 goals
+
+| # | Goal |
+|---|---|
+| 1 | No Poverty |
+| 2 | Zero Hunger |
+| 3 | Good Health and Well-being |
+| 4 | Quality Education |
+| 5 | Gender Equality |
+| 6 | Clean Water and Sanitation |
+| 7 | Affordable and Clean Energy |
+| 8 | Decent Work and Economic Growth |
+| 9 | Industry, Innovation and Infrastructure |
+| 10 | Reduced Inequalities |
+| 11 | Sustainable Cities and Communities |
+| 12 | Responsible Consumption and Production |
+| 13 | Climate Action |
+| 14 | Life Below Water |
+| 15 | Life on Land |
+| 16 | Peace, Justice and Strong Institutions |
+| 17 | **Partnerships for the Goals** |
+
+   Points to note
+   - The three numbers most often asked together: **17 goals, 169 targets, 2030 deadline.**
+   - The goals cover the **three dimensions** of sustainable development together — **economic, social and environmental** — and the UN states they are "integrated and indivisible", meaning progress on one should not come at the cost of another.
+   - The guiding principle of the 2030 Agenda is **"Leave no one behind."**
+   - **Goal 17** is different in kind from the rest: it is about the **means** — finance, technology, capacity building and global partnership — needed to reach the other 16.
+
+2. **SDG বা “Sustainable Development Goal” কী?** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 331]]*
+
+   Answer: (এটি সাধারণ জ্ঞানের প্রশ্ন, প্রোগ্রামিং ল্যাঙ্গুয়েজের ফাইলে ভুল করে এসেছে।)
+
+   **SDG (Sustainable Development Goal) কী**
+   - **টেকসই উন্নয়ন অভীষ্ট (SDG)** হলো জাতিসংঘ কর্তৃক গৃহীত **১৭টি বৈশ্বিক লক্ষ্যমাত্রার** একটি সমন্বিত কাঠামো, যার উদ্দেশ্য **২০৩০ সালের মধ্যে** দারিদ্র্য দূর করা, বৈষম্য কমানো, এবং পৃথিবীকে জলবায়ু পরিবর্তন থেকে রক্ষা করা।
+   - **"টেকসই উন্নয়ন" (Sustainable Development)** বলতে বোঝায় — *এমন উন্নয়ন যা ভবিষ্যৎ প্রজন্মের চাহিদা পূরণের সক্ষমতা নষ্ট না করে বর্তমান প্রজন্মের চাহিদা পূরণ করে* (ব্রান্টল্যান্ড কমিশন, ১৯৮৭)।
+
+   মূল তথ্য
+
+| বিষয় | তথ্য |
+|---|---|
+| **মোট অভীষ্ট (Goals)** | **১৭টি** |
+| **লক্ষ্যমাত্রা (Targets)** | **১৬৯টি** |
+| সূচক (Indicators) | প্রায় **২৩১টি** |
+| গৃহীত হয় | **২৫ সেপ্টেম্বর ২০১৫**, নিউ ইয়র্কে জাতিসংঘ সম্মেলনে |
+| গ্রহণকারী | জাতিসংঘের **১৯৩টি** সদস্য রাষ্ট্র |
+| দলিলের নাম | *"Transforming our World: the 2030 Agenda for Sustainable Development"* |
+| মেয়াদ | **২০১৬ – ২০৩০** |
+| পূর্বসূরি | **MDG (সহস্রাব্দ উন্নয়ন লক্ষ্যমাত্রা)** — ৮টি লক্ষ্য, ২০০০–২০১৫ |
+
+   ১৭টি অভীষ্ট
+
+| # | অভীষ্ট |
+|---|---|
+| ১ | দারিদ্র্যের অবসান |
+| ২ | ক্ষুধামুক্তি |
+| ৩ | সুস্বাস্থ্য ও কল্যাণ |
+| ৪ | মানসম্মত শিক্ষা |
+| ৫ | লিঙ্গ সমতা |
+| ৬ | নিরাপদ পানি ও স্যানিটেশন |
+| ৭ | সাশ্রয়ী ও পরিচ্ছন্ন জ্বালানি |
+| ৮ | শোভন কাজ ও অর্থনৈতিক প্রবৃদ্ধি |
+| ৯ | শিল্প, উদ্ভাবন ও অবকাঠামো |
+| ১০ | অসমতার হ্রাস |
+| ১১ | টেকসই নগর ও জনপদ |
+| ১২ | পরিমিত ভোগ ও উৎপাদন |
+| ১৩ | জলবায়ু বিষয়ক পদক্ষেপ |
+| ১৪ | জলজ জীবন |
+| ১৫ | স্থলজ জীবন |
+| ১৬ | শান্তি, ন্যায়বিচার ও কার্যকর প্রতিষ্ঠান |
+| ১৭ | অভীষ্ট অর্জনে অংশীদারিত্ব |
+
+   তিনটি মাত্রা
+   - SDG একসঙ্গে **অর্থনৈতিক, সামাজিক ও পরিবেশগত** — এই তিন মাত্রাকে ধারণ করে, এবং জাতিসংঘের ভাষায় এগুলো "integrated and indivisible", অর্থাৎ একটির অগ্রগতি অন্যটির ক্ষতি করে হওয়া উচিত নয়।
+   - মূলমন্ত্র: **"Leave No One Behind"** — কাউকে পিছনে ফেলে নয়।
+
+   মনে রাখার মতো
+   - পরীক্ষায় সবচেয়ে বেশি জিজ্ঞাসিত তিনটি সংখ্যা: **১৭টি অভীষ্ট, ১৬৯টি লক্ষ্যমাত্রা, ২০৩০ সাল**।
+   - **১৭ নম্বর অভীষ্ট** বাকিগুলোর থেকে ভিন্ন প্রকৃতির — এটি অন্য ১৬টি অর্জনের **উপায়** (অর্থায়ন, প্রযুক্তি, সক্ষমতা ও বৈশ্বিক অংশীদারিত্ব) নিয়ে।
+   - বাংলাদেশে SDG বাস্তবায়ন সমন্বয়ের দায়িত্ব **প্রধানমন্ত্রীর কার্যালয়ের SDG বিষয়ক মুখ্য সমন্বয়কের** এবং **পরিকল্পনা কমিশনের**।
+
 ### Programming Exercise (Leap Year) (1)
 
-1. **Write a C/JAVA program to determine if a given year is a leap year or not.** *[Dhaka Power Distribution Company (DPDC) Post: Junior Assistant Manager Exam Taker: BUET Date: 27.06.2025 [bitbox it book 81]]*
+#### Previous Year Questions (1)
 
+1. **Write a C/JAVA program to determine if a given year is a leap year or not.** *[Dhaka Power Distribution Company (DPDC) Post: Junior Assistant Manager Exam Taker: BUET Date: 27.06.2025 [bitbox it book 81]]*
 
    Answer:
 
@@ -104,8 +215,9 @@
 
 ### AI Search Algorithms (1)
 
-1. **Write down the difference between informed and uninformed search algorithm.** *[Dhaka Power Distribution Company (DPDC) Post: Junior Assistant Manager Exam Taker: BUET Date: 27.06.2025 [bitbox it book 82]]*
+#### Previous Year Questions (1)
 
+1. **Write down the difference between informed and uninformed search algorithm.** *[Dhaka Power Distribution Company (DPDC) Post: Junior Assistant Manager Exam Taker: BUET Date: 27.06.2025 [bitbox it book 82]]*
 
    Answer:
 
@@ -146,113 +258,11 @@
    - A heuristic is only useful if it is **cheap to compute**. A perfect but expensive heuristic can be slower overall than no heuristic at all.
    - **Greedy best-first** uses `h(n)` alone and is fast but **not optimal**; **A\*** uses `g(n) + h(n)` and is optimal with an admissible heuristic. That is the pair examiners most often ask to be separated.
 
-### Sustainable Development Goals (SDG) (2)
-
-1. **Number of SDGs (Sustainable Development Goals)?** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 238]]*
-
-
-   Answer: (This is a general-knowledge question that appears inside the programming-languages paper.)
-
-   **There are 17 Sustainable Development Goals (SDGs).**
-
-   The key figures
-
-| Item | Value |
-|---|---|
-| **Goals** | **17** |
-| **Targets** | **169** |
-| Indicators | about **231** unique indicators |
-| Adopted | **25 September 2015**, at the UN Summit in New York |
-| Adopted by | all **193** UN member states |
-| Document | *"Transforming our World: the 2030 Agenda for Sustainable Development"* |
-| Period | **2016 – 2030** |
-| Predecessor | the **Millennium Development Goals (MDGs)**, 8 goals, 2000–2015 |
-
-   The 17 goals
-
-| # | Goal |
-|---|---|
-| 1 | No Poverty |
-| 2 | Zero Hunger |
-| 3 | Good Health and Well-being |
-| 4 | Quality Education |
-| 5 | Gender Equality |
-| 6 | Clean Water and Sanitation |
-| 7 | Affordable and Clean Energy |
-| 8 | Decent Work and Economic Growth |
-| 9 | Industry, Innovation and Infrastructure |
-| 10 | Reduced Inequalities |
-| 11 | Sustainable Cities and Communities |
-| 12 | Responsible Consumption and Production |
-| 13 | Climate Action |
-| 14 | Life Below Water |
-| 15 | Life on Land |
-| 16 | Peace, Justice and Strong Institutions |
-| 17 | **Partnerships for the Goals** |
-
-   Points to note
-   - The three numbers most often asked together: **17 goals, 169 targets, 2030 deadline.**
-   - The goals cover the **three dimensions** of sustainable development together — **economic, social and environmental** — and the UN states they are "integrated and indivisible", meaning progress on one should not come at the cost of another.
-   - The guiding principle of the 2030 Agenda is **"Leave no one behind."**
-   - **Goal 17** is different in kind from the rest: it is about the **means** — finance, technology, capacity building and global partnership — needed to reach the other 16.
-
-2. **SDG বা “Sustainable Development Goal” কী?** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 331]]*
-
-
-   Answer: (এটি সাধারণ জ্ঞানের প্রশ্ন, প্রোগ্রামিং ল্যাঙ্গুয়েজের ফাইলে ভুল করে এসেছে।)
-
-   **SDG (Sustainable Development Goal) কী**
-   - **টেকসই উন্নয়ন অভীষ্ট (SDG)** হলো জাতিসংঘ কর্তৃক গৃহীত **১৭টি বৈশ্বিক লক্ষ্যমাত্রার** একটি সমন্বিত কাঠামো, যার উদ্দেশ্য **২০৩০ সালের মধ্যে** দারিদ্র্য দূর করা, বৈষম্য কমানো, এবং পৃথিবীকে জলবায়ু পরিবর্তন থেকে রক্ষা করা।
-   - **"টেকসই উন্নয়ন" (Sustainable Development)** বলতে বোঝায় — *এমন উন্নয়ন যা ভবিষ্যৎ প্রজন্মের চাহিদা পূরণের সক্ষমতা নষ্ট না করে বর্তমান প্রজন্মের চাহিদা পূরণ করে* (ব্রান্টল্যান্ড কমিশন, ১৯৮৭)।
-
-   মূল তথ্য
-
-| বিষয় | তথ্য |
-|---|---|
-| **মোট অভীষ্ট (Goals)** | **১৭টি** |
-| **লক্ষ্যমাত্রা (Targets)** | **১৬৯টি** |
-| সূচক (Indicators) | প্রায় **২৩১টি** |
-| গৃহীত হয় | **২৫ সেপ্টেম্বর ২০১৫**, নিউ ইয়র্কে জাতিসংঘ সম্মেলনে |
-| গ্রহণকারী | জাতিসংঘের **১৯৩টি** সদস্য রাষ্ট্র |
-| দলিলের নাম | *"Transforming our World: the 2030 Agenda for Sustainable Development"* |
-| মেয়াদ | **২০১৬ – ২০৩০** |
-| পূর্বসূরি | **MDG (সহস্রাব্দ উন্নয়ন লক্ষ্যমাত্রা)** — ৮টি লক্ষ্য, ২০০০–২০১৫ |
-
-   ১৭টি অভীষ্ট
-
-| # | অভীষ্ট |
-|---|---|
-| ১ | দারিদ্র্যের অবসান |
-| ২ | ক্ষুধামুক্তি |
-| ৩ | সুস্বাস্থ্য ও কল্যাণ |
-| ৪ | মানসম্মত শিক্ষা |
-| ৫ | লিঙ্গ সমতা |
-| ৬ | নিরাপদ পানি ও স্যানিটেশন |
-| ৭ | সাশ্রয়ী ও পরিচ্ছন্ন জ্বালানি |
-| ৮ | শোভন কাজ ও অর্থনৈতিক প্রবৃদ্ধি |
-| ৯ | শিল্প, উদ্ভাবন ও অবকাঠামো |
-| ১০ | অসমতার হ্রাস |
-| ১১ | টেকসই নগর ও জনপদ |
-| ১২ | পরিমিত ভোগ ও উৎপাদন |
-| ১৩ | জলবায়ু বিষয়ক পদক্ষেপ |
-| ১৪ | জলজ জীবন |
-| ১৫ | স্থলজ জীবন |
-| ১৬ | শান্তি, ন্যায়বিচার ও কার্যকর প্রতিষ্ঠান |
-| ১৭ | অভীষ্ট অর্জনে অংশীদারিত্ব |
-
-   তিনটি মাত্রা
-   - SDG একসঙ্গে **অর্থনৈতিক, সামাজিক ও পরিবেশগত** — এই তিন মাত্রাকে ধারণ করে, এবং জাতিসংঘের ভাষায় এগুলো "integrated and indivisible", অর্থাৎ একটির অগ্রগতি অন্যটির ক্ষতি করে হওয়া উচিত নয়।
-   - মূলমন্ত্র: **"Leave No One Behind"** — কাউকে পিছনে ফেলে নয়।
-
-   মনে রাখার মতো
-   - পরীক্ষায় সবচেয়ে বেশি জিজ্ঞাসিত তিনটি সংখ্যা: **১৭টি অভীষ্ট, ১৬৯টি লক্ষ্যমাত্রা, ২০৩০ সাল**।
-   - **১৭ নম্বর অভীষ্ট** বাকিগুলোর থেকে ভিন্ন প্রকৃতির — এটি অন্য ১৬টি অর্জনের **উপায়** (অর্থায়ন, প্রযুক্তি, সক্ষমতা ও বৈশ্বিক অংশীদারিত্ব) নিয়ে।
-   - বাংলাদেশে SDG বাস্তবায়ন সমন্বয়ের দায়িত্ব **প্রধানমন্ত্রীর কার্যালয়ের SDG বিষয়ক মুখ্য সমন্বয়কের** এবং **পরিকল্পনা কমিশনের**।
-
 ### RSA Algorithm & Cryptography (1)
 
-1. **Write the RSA Algorithm used for public key cryptography.** *[ICB Asset Management Company Ltd Assistant Programmer; Date: 01 January 2024 Exam taker: FBS, DU; Marks: Non:50 Tech:50 [bitbox it book 318-319]]*
+#### Previous Year Questions (1)
 
+1. **Write the RSA Algorithm used for public key cryptography.** *[ICB Asset Management Company Ltd Assistant Programmer; Date: 01 January 2024 Exam taker: FBS, DU; Marks: Non:50 Tech:50 [bitbox it book 318-319]]*
 
    Answer: **RSA** (Rivest–Shamir–Adleman, 1977) is the best-known **asymmetric** (public-key) algorithm. Its security rests on one fact: **multiplying two large primes is easy, but factoring the product back into those primes is computationally infeasible.**
 
@@ -322,6 +332,8 @@
 
 ### English Grammar Correction (1)
 
+#### Previous Year Questions (1)
+
 1. **Change the following sentences as directed:** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 330]]*
 (a) He is capable to do the work. (Correct the sentence) (b) It is high time he leave the place. (Use the right form of verb) (c) Honesty is the best policy. (Transform the sentence into comparative degree) (d) Man is never content with long life. (e) The player (wear) Jersey No-10 is Messy. (Use the right form of verb) (f) I had been there. (Complete the sentence) (g) John, Tom and his friends were going to the playground. (Correct the sentence) (h) Four years - long time to complete the course. (Fill in the gap) (i) He is not loyal to me. (Correct the sentence) (j) He has said to me, “When will you come?” (Change the narration)
 
@@ -338,6 +350,8 @@ Answer:
     - (j) Indirect narration: He has asked me when I would come (or would go).
 
 ### OS Page Replacement (LRU) (1)
+
+#### Previous Year Questions (1)
 
 1. **Consider the page reference of LRU Page Replacement Algorithm string in 7, 0, 1, 2, 0, 3, 0, 4, 2, 3, 0, 3, 2, 3. Assume number for frame 4. Find number of page faults.** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 397]]*
 
@@ -366,6 +380,8 @@ Answer:
     - Total Hits = 8
 
 ## Visual Basic & .NET (6)
+
+### Previous Year Questions (6)
 
 1. **What is .NET framework? Write down the different component of .NET Framework.** *[Combined 5 Banks Assistant Maintenance Engineer 2019 compact it 1056 (ET: AUST)]*, *[Probashi Kallyan Bank Programmer 2019 compact it 1158 (ET: AUST)]*
 

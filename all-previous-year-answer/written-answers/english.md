@@ -1,16 +1,22 @@
 <!-- TOC START -->
 **Table of Contents** — 8 subtopics · 119 questions
 
-| # | Subtopic | Questions |
-|---|---|---|
-| 1 | [Focus Writing](#focus-writing-41) | 41 |
-| 2 | [English Grammar](#english-grammar-30) | 30 |
-| 3 | [Translation](#translation-20) | 20 |
-| 4 | [Idioms & Phrases](#idioms--phrases-9) | 9 |
-| 5 | [English Vocabulary & Antonyms](#english-vocabulary--antonyms-7) | 7 |
-| 6 | [Letter & Application Writing](#letter--application-writing-6) | 6 |
-| 7 | [Reading Comprehension](#reading-comprehension-5) | 5 |
-| 8 | [English Literature & Authors](#english-literature--authors-1) | 1 |
+- [Focus Writing (41)](#focus-writing-41)
+  - [Previous Year Questions (41)](#previous-year-questions-41)
+- [English Grammar (30)](#english-grammar-30)
+  - [Previous Year Questions (30)](#previous-year-questions-30)
+- [Translation (20)](#translation-20)
+  - [Previous Year Questions (20)](#previous-year-questions-20)
+- [Idioms & Phrases (9)](#idioms--phrases-9)
+  - [Previous Year Questions (9)](#previous-year-questions-9)
+- [English Vocabulary & Antonyms (7)](#english-vocabulary--antonyms-7)
+  - [Previous Year Questions (7)](#previous-year-questions-7)
+- [Letter & Application Writing (6)](#letter--application-writing-6)
+  - [Previous Year Questions (6)](#previous-year-questions-6)
+- [Reading Comprehension (5)](#reading-comprehension-5)
+  - [Previous Year Questions (5)](#previous-year-questions-5)
+- [English Literature & Authors (1)](#english-literature--authors-1)
+  - [Previous Year Questions (1)](#previous-year-questions-1)
 
 <!-- TOC END -->
 
@@ -18,7 +24,39 @@
 
 ## Focus Writing (41)
 
-1. **Focus Writing in English: "The Role of Sustainable Banking in Achieving the UN Sustainable Development Goals (SDGs) in Bangladesh."** *[Officer (IT) 31 Jul 2026 bscs 01 (ET: N/A)]*
+### Previous Year Questions (41)
+
+1. **Write an essay on: Impacts of Cashless Society** *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
+
+   Answer:
+
+   **Impacts of Cashless Society**
+
+   A cashless society is an economy where financial transactions are carried out digitally—using mobile banking, debit and credit cards, QR codes, and online transfers—instead of physical banknotes and coins. With the rapid growth of smartphones, internet banking, and services like bKash, Nagad, and Bangla QR, Bangladesh and the rest of the world are moving steadily toward cashless payments.
+
+   This shift brings major benefits to both citizens and the economy. First, digital payments are fast and convenient; people can pay utility bills, buy groceries, and transfer money in seconds from home. Second, a cashless system improves transparency. Because every digital transaction leaves a clear electronic record, it helps reduce corruption, tax evasion, and money laundering. Third, banks and governments save huge sums of money that would otherwise be spent printing, transporting, and securing paper currency.
+
+   However, moving away from cash also creates serious challenges. Cybersecurity risks—such as phishing, account hacking, and digital fraud—can hurt users if strong security measures are missing. Moreover, people in rural areas, elderly citizens, and those without smartphones or reliable internet may feel excluded from the financial system. Technical outages or server downtime can also temporarily halt everyday trade.
+
+   To build a safe and inclusive cashless society, strong cybersecurity, low transaction fees, reliable internet access, and widespread financial literacy are essential. When handled carefully, a cashless economy makes financial services faster, cleaner, and more accessible for everyone.
+
+2. **Write an essay on: Job prospects in the age of Artificial Intelligence** *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
+
+   Answer:
+
+   **Job Prospects in the Age of Artificial Intelligence**
+
+   Artificial Intelligence (AI) is changing how the world works faster than any technology before it. From banking and healthcare to software development and customer service, AI tools can now write text, analyze huge datasets, and automate routine tasks. This rapid shift has raised an important question: will AI destroy jobs, or will it create new opportunities?
+
+   The honest answer is that AI is doing both—it is replacing repetitive tasks while creating high demand for new kinds of work. Jobs that rely purely on routine data entry, basic customer queries, or simple manual reporting are shrinking. However, AI is also generating millions of roles that did not exist a decade ago, such as Machine Learning Engineers, Data Scientists, AI Ethics Specialists, Prompt Engineers, and Cloud Security Architects. In sectors like banking and IT, organizations need skilled professionals who can build, audit, and safely integrate AI tools into daily operations.
+
+   At the same time, AI acts as a productivity multiplier for existing workers. A software developer using AI coding assistants can build and test applications faster. A doctor using AI diagnostics can spot diseases earlier. Rather than replacing humans completely, AI often replaces *tasks*—freeing people to focus on critical thinking, creativity, leadership, and human empathy, which machines cannot replicate.
+
+   To succeed in this new era, continuous learning and reskilling are essential. Job seekers must pair strong core skills—such as problem-solving, communication, and domain knowledge—with practical AI literacy. Governments and universities also play a vital role by updating curricula and offering technical training.
+
+   In conclusion, the age of Artificial Intelligence does not mean the end of human employment. Those who adapt, learn to work alongside AI, and focus on uniquely human strengths will find stronger and more rewarding career prospects than ever before.
+
+3. **Focus Writing in English: "The Role of Sustainable Banking in Achieving the UN Sustainable Development Goals (SDGs) in Bangladesh."** *[Officer (IT) 31 Jul 2026 bscs 01 (ET: N/A)]*
 
    Answer: Sustainable Banking and the SDGs in Bangladesh
 
@@ -58,7 +96,7 @@
 
    ★ Green finance today, a sustainable Bangladesh tomorrow.
 
-2. **Write an essay on “Digital Citizenship on Social Media” using the following hints:** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1463 (ET: N/A)], [ENGLISH, Subject Code: 102, Marks: 40 - Passport Office Assistant Programmer 2024 (ET: N/A)]*
+4. **Write an essay on “Digital Citizenship on Social Media” using the following hints:** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1463 (ET: N/A)], [ENGLISH, Subject Code: 102, Marks: 40 - Passport Office Assistant Programmer 2024 (ET: N/A)]*
 *[Introduction- Concept of Digital citizenship- Benefits of social media- Challenges and risks- Online ethics and responsible behavior- Combating fake news and misinformation- Role of digital literacy and awareness- Conclusion]*
 
    Answer: Digital Citizenship on Social Media
@@ -93,8 +131,7 @@
    Conclusion  
    Good digital citizens make social media safe and useful for everyone. Responsible behaviour online builds a peaceful and informed society.
 
-3. **(e) Write a short paragraph arguing for or against the statement "AI will eventually replace human workers in most professions."** *[NPCBL Sub Assistant Engineer: Cyber Security Analyst Date: 11 July 2026 (ET: N/A)]*
-
+5. **(e) Write a short paragraph arguing for or against the statement "AI will eventually replace human workers in most professions."** *[NPCBL Sub Assistant Engineer: Cyber Security Analyst Date: 11 July 2026 (ET: N/A)]*
 
    Answer: **AI will not replace human workers entirely — but it will replace many tasks, and that is a serious enough change to prepare for.**
 
@@ -118,45 +155,125 @@
 
    AI will not make human workers unnecessary. It will make **unprepared** workers unnecessary. The question for policy is not whether to allow AI, but how quickly a country can retrain its workforce to work alongside it.
 
-4. **Paragraph on: Three Zero theory** *[BREB Assistant Programmer (AP) 21.02.2025 compact it 1336 (ET: N/A)]*
+6. **Discuss the effects of transitioning to a renewable energy-based economy on the economy and the environment. Also discuss the challenges of this transition.** *[ICB Securities Trading Company Limited Assistant Programmer 27.06.2026 debug it (ET: N/A)]*
 
+    Answer: **The Effects of Transitioning to a Renewable-Energy-Based Economy**
 
-   Answer: **The Three Zero Theory**
+    **Introduction**
 
-   **Introduction**
+    A renewable-energy transition means shifting the basis of an economy from coal, oil and gas to solar, wind, hydro, biomass and geothermal power. It is the largest industrial change since the Industrial Revolution itself, and it affects far more than electricity: it reshapes employment, trade, geopolitics and public health. The effects are substantial on both sides, and an honest discussion must set them out together.
 
-   The **Three Zero theory** is a vision of a new economic order put forward by Nobel laureate **Professor Muhammad Yunus**, the founder of Grameen Bank and the pioneer of microcredit. He set it out in his 2017 book ***A World of Three Zeros***. The theory argues that the present economic system, built purely on profit maximisation, inevitably produces poverty, unemployment and environmental destruction — and that a redesigned system can reduce all three to zero.
+    **Environmental effects**
 
-   **The three zeros**
+   **Positive**
 
-| Zero | What it means | How it is to be achieved |
-|---|---|---|
-| **Zero poverty** | no human being living in poverty; wealth not concentrated in a few hands | financial inclusion, microcredit, social business, access to capital for the poor |
-| **Zero unemployment** | nobody forced to be a job-seeker | treating every person as an **entrepreneur** rather than a job-seeker, and funding them |
-| **Zero net carbon emission** | human activity adding no net carbon to the atmosphere | renewable energy, circular economy, green technology, sustainable consumption |
+- **Lower greenhouse-gas emissions**, which is the central purpose — slowing warming, sea-level rise and extreme weather.
+- **Cleaner air.** Burning coal and oil produces particulates, sulphur and nitrogen oxides that cause respiratory and heart disease; air pollution is among the largest environmental causes of premature death worldwide, and this benefit is immediate and local.
+- **Less water use.** Thermal plants consume enormous quantities of cooling water; solar and wind use almost none.
+- **No fuel extraction damage** — no mining subsidence, no oil spills, no gas flaring.
 
-   **The idea behind it — social business**
+   **Negative, and honestly stated**
 
-   The engine of the theory is the **social business**: a company created to solve a human problem, not to earn a personal profit. It must cover its own costs and be financially self-sustaining, but all profit is reinvested in the business itself. Investors get back only the money they put in; the real return is the social problem solved. *Grameen Danone*, set up to fight child malnutrition, is the best-known example.
+- **Land use.** Solar parks and wind farms require large areas, which competes with agriculture — a serious constraint in a country as densely populated as Bangladesh.
+- **Mining for materials.** Lithium, cobalt, nickel and rare earths are needed for batteries and turbines, and their extraction causes real environmental and social harm.
+- **Waste.** Solar panels and batteries have a limited life, and recycling systems are not yet mature.
+- **Ecological effects** of large hydro projects on rivers and fisheries, and of wind turbines on birds.
+- **Intermittency**, which requires storage or backup — and the backup is often still gas.
 
-   **Why Yunus argues the present system fails**
+    **Economic effects**
 
-   He contends that conventional economics describes human beings as **one-dimensional, purely selfish profit-seekers**, which is a false picture. People are also generous and want to solve problems. A system that ignores the selfless half of human nature cannot help producing extreme inequality, mass joblessness and a damaged planet.
+   **Positive**
 
-   **Relevance to Bangladesh and the world**
+- **Falling cost.** Solar and wind are now the cheapest sources of new electricity in most of the world, so the transition increasingly saves money rather than costing it.
+- **Energy security.** Domestic renewable generation reduces exposure to imported fuel and to global price shocks — a direct benefit for Bangladesh, which imports a large share of its energy.
+- **Foreign-currency saving** on fuel imports.
+- **Job creation.** Renewable energy is more labour-intensive per unit of capacity than fossil generation, with employment in manufacture, installation, operation and maintenance.
+- **New industries** in equipment manufacture, storage, grid technology and green finance.
+- **Health savings**, since reduced air pollution lowers the national healthcare burden.
+- **Trade advantage.** Export markets increasingly impose carbon requirements; green factories are becoming a condition of access rather than a bonus.
 
-   The three zeros map directly onto the **UN Sustainable Development Goals** — SDG 1 (no poverty), SDG 8 (decent work and economic growth) and SDG 13 (climate action). Bangladesh is itself the laboratory of the idea: Grameen Bank, microcredit, village phone ladies and solar home systems all grew out of this thinking. Professor Yunus received the **Nobel Peace Prize in 2006** for Grameen Bank's work, and later served as **Chief Adviser of the interim government of Bangladesh (2024–2026)**.
+   **Negative**
 
-   **Criticism**
+- **High upfront capital cost**, even where lifetime cost is lower — a particular burden for a developing economy.
+- **Stranded assets.** Existing coal and gas plants may have to be retired before the end of their economic life.
+- **Job losses** in fossil-fuel industries, concentrated in specific regions and communities.
+- **Grid investment.** Variable generation requires storage, smart grids and transmission upgrades.
+- **Import dependence shifts** rather than disappearing — from fuel to equipment and critical minerals.
+- **Possible short-term tariff increases** during the investment phase.
 
-   The theory is not beyond question. Critics argue that microcredit sometimes traps borrowers in debt, that social business cannot replace the scale of state welfare, and that zero carbon requires global political agreement far beyond any single enterprise.
+    **The idea of a "just transition"**
 
-   **Conclusion**
+    The costs and benefits do not fall on the same people. A coal worker who loses a job does not automatically obtain a solar job in the same district. A just transition means **retraining, relocation support and social protection** for affected workers and regions, financed deliberately rather than left to chance.
 
-   The Three Zero theory is best understood not as a finished blueprint but as a **direction of travel** — a reminder that poverty, unemployment and carbon emission are not natural laws but the results of a system human beings designed and can redesign.
+    **The Bangladesh position**
 
-5. **Write an essay on "Corruption in the ICT Sector in Bangladesh" using the hints given below: [Hints: Introduction- Types of corruption- Causes of corruption- Effects of corruption-Remedies- Conclusion]** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1357 (ET: N/A)]*
+    Land scarcity limits large solar parks, which makes **rooftop solar, solar irrigation pumps and floating solar** particularly appropriate here. Bangladesh's experience with **solar home systems** in off-grid areas is among the largest such programmes in the world. Several planned coal plants have been cancelled, and green factory certification has become a competitive strength in garment exports. The constraints are finance, land and grid capacity — and the honest answer is that a developing country cannot fund this transition alone without the climate finance that has been promised internationally.
 
+    **Conclusion**
+
+    The renewable transition is no longer mainly an environmental argument; economics has largely settled the direction. What remains contested is **speed and fairness** — how fast a country can move without destabilising its power supply, and how the burden is shared between those who caused the problem and those who must now adapt.
+
+    ★ The cheapest energy of the future is already cheaper than the energy of the past; the hard part is getting there fairly.
+
+7. **Discuss the opportunities, employment prospects, and side effects of social media.** *[ICB Securities Trading Company Limited Assistant Programmer 27.06.2026 debug it (ET: N/A)]*
+
+    Answer: **Social Media — Opportunities, Employment Prospects and Side Effects**
+
+    **Introduction**
+
+    Social media refers to online platforms on which users create and share content and build networks — Facebook, YouTube, Instagram, TikTok, LinkedIn, X and WhatsApp among them. In Bangladesh, where internet subscriptions reached roughly **136 million by mid-2026** and the great majority are mobile, social media is for most users effectively synonymous with the internet itself. It has become simultaneously a marketplace, a newspaper, a classroom and a public square — with the strengths and the dangers of each.
+
+    **Opportunities**
+
+- **Communication and connection** across distance at almost no cost, which matters enormously in a country with millions of migrant workers abroad.
+- **Information and awareness.** Health advice, weather warnings, public-service announcements and disaster information reach people faster than any broadcast schedule.
+- **Learning.** Free tutorials, skill courses, language learning and professional communities.
+- **A voice for ordinary citizens.** Corruption exposed, injustices documented, consumer complaints answered because they became public.
+- **Business reach.** A small producer can reach a national market without a shop, a distributor or an advertising budget.
+- **Disaster response.** Rescue coordination, missing-person tracing and relief fundraising after floods and cyclones.
+- **Culture and identity.** Bangla-language content, music, literature and art reaching audiences worldwide.
+
+    **Employment prospects**
+
+| Role | What it involves |
+|---|---|
+| **Digital marketer / social media manager** | running pages, campaigns and paid advertising for businesses |
+| **Content creator** | YouTube, TikTok and Facebook video, with advertising and sponsorship income |
+| **F-commerce entrepreneur** | selling directly through a Facebook page — a very low-cost way to start a business |
+| **Graphic designer, video editor, copywriter** | the production work behind every page and campaign |
+| **Community manager, customer support** | handling enquiries and complaints on social channels |
+| **Data and analytics specialist** | measuring reach, conversion and audience behaviour |
+| **Influencer marketing** | brand partnerships and endorsements |
+| **Freelancing** | selling all of the above services to overseas clients and earning foreign currency |
+
+    **F-commerce deserves particular mention in the Bangladesh context.** Tens of thousands of small businesses — a strikingly large proportion of them run by women from home — operate entirely through Facebook pages. For many, it is the first economic activity they have been able to undertake independently.
+
+    **Side effects**
+
+- **Misinformation and rumour**, which in Bangladesh have repeatedly triggered communal violence and mob killings.
+- **Addiction and lost time**, with measurable effects on study and productivity.
+- **Mental health harm** — anxiety, depression and low self-esteem driven by constant comparison, documented most strongly among adolescents.
+- **Cyber bullying and harassment**, which fall disproportionately on women and drive them out of online spaces.
+- **Privacy loss and data exploitation**, as detailed behavioural profiles are collected and sold.
+- **Cyber crime** — fraud, blackmail, fake accounts, image manipulation and now deepfakes.
+- **Polarisation**, as algorithms reward outrage and enclose users in echo chambers.
+- **Physical health effects** — poor sleep, sedentary behaviour and eye strain.
+- **Erosion of face-to-face relationships** within families.
+
+    **Finding the balance**
+
+- **For the individual:** set time limits, verify before sharing, guard privacy settings, and curate the feed deliberately.
+- **For parents and schools:** supervision, and **digital literacy taught as a subject**, not left to chance.
+- **For platforms:** algorithmic transparency, faster action on harassment and coordinated manipulation, and clear labelling of AI-generated content.
+- **For the state:** proportionate law aimed at manipulation and incitement rather than at criticism, plus investment in media literacy.
+
+    **Conclusion**
+
+    Social media is neither a blessing nor a curse in itself; it is an amplifier. It magnifies enterprise and opportunity for those who use it deliberately, and magnifies rumour, addiction and harm for those who are used by it. The decisive variable is not the technology but the literacy of the person holding the phone.
+
+    ★ Social media rewards the user with a purpose and punishes the one without.
+
+8. **Write an essay on "Corruption in the ICT Sector in Bangladesh" using the hints given below: [Hints: Introduction- Types of corruption- Causes of corruption- Effects of corruption-Remedies- Conclusion]** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1357 (ET: N/A)]*
 
    Answer: **Corruption in the ICT Sector in Bangladesh**
 
@@ -194,9 +311,8 @@
 
    Digitisation reduces corruption at the counter, but it does not abolish it; it moves it upstream into contracts and code. Bangladesh's digital promise will only be realised if the same transparency we demand of government services is applied to the ICT projects that build them.
 
-6. **Write an essay on 'The Internet' using the hints given below:** *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 compact it 1348 (ET: N/A)]*
+9. **Write an essay on 'The Internet' using the hints given below:** *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 compact it 1348 (ET: N/A)]*
    *[Hints: What internet is- Great Communication tool-Various uses-Storehouse of information-Impact of the internet on our daily life- Social impact- Changing life- Uses and abuses- Conclusion.]*
-
 
    Answer: **The Internet**
 
@@ -231,8 +347,43 @@
 
    The internet is a tool, and like every tool its value depends on the hand that holds it. The task before us is to widen access, teach **digital literacy and online safety**, and build the legal and technical protections that let a society enjoy the network's benefits without surrendering to its dangers.
 
-7. **Write short note on:** "The role of AI and machine language mitigate challenges of cyber attack on banking system" 100 to 150 Words. *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it 1324 (ET: DU)]*
+10. **Paragraph on: Three Zero theory** *[BREB Assistant Programmer (AP) 21.02.2025 compact it 1336 (ET: N/A)]*
 
+   Answer: **The Three Zero Theory**
+
+   **Introduction**
+
+   The **Three Zero theory** is a vision of a new economic order put forward by Nobel laureate **Professor Muhammad Yunus**, the founder of Grameen Bank and the pioneer of microcredit. He set it out in his 2017 book ***A World of Three Zeros***. The theory argues that the present economic system, built purely on profit maximisation, inevitably produces poverty, unemployment and environmental destruction — and that a redesigned system can reduce all three to zero.
+
+   **The three zeros**
+
+| Zero | What it means | How it is to be achieved |
+|---|---|---|
+| **Zero poverty** | no human being living in poverty; wealth not concentrated in a few hands | financial inclusion, microcredit, social business, access to capital for the poor |
+| **Zero unemployment** | nobody forced to be a job-seeker | treating every person as an **entrepreneur** rather than a job-seeker, and funding them |
+| **Zero net carbon emission** | human activity adding no net carbon to the atmosphere | renewable energy, circular economy, green technology, sustainable consumption |
+
+   **The idea behind it — social business**
+
+   The engine of the theory is the **social business**: a company created to solve a human problem, not to earn a personal profit. It must cover its own costs and be financially self-sustaining, but all profit is reinvested in the business itself. Investors get back only the money they put in; the real return is the social problem solved. *Grameen Danone*, set up to fight child malnutrition, is the best-known example.
+
+   **Why Yunus argues the present system fails**
+
+   He contends that conventional economics describes human beings as **one-dimensional, purely selfish profit-seekers**, which is a false picture. People are also generous and want to solve problems. A system that ignores the selfless half of human nature cannot help producing extreme inequality, mass joblessness and a damaged planet.
+
+   **Relevance to Bangladesh and the world**
+
+   The three zeros map directly onto the **UN Sustainable Development Goals** — SDG 1 (no poverty), SDG 8 (decent work and economic growth) and SDG 13 (climate action). Bangladesh is itself the laboratory of the idea: Grameen Bank, microcredit, village phone ladies and solar home systems all grew out of this thinking. Professor Yunus received the **Nobel Peace Prize in 2006** for Grameen Bank's work, and later served as **Chief Adviser of the interim government of Bangladesh (2024–2026)**.
+
+   **Criticism**
+
+   The theory is not beyond question. Critics argue that microcredit sometimes traps borrowers in debt, that social business cannot replace the scale of state welfare, and that zero carbon requires global political agreement far beyond any single enterprise.
+
+   **Conclusion**
+
+   The Three Zero theory is best understood not as a finished blueprint but as a **direction of travel** — a reminder that poverty, unemployment and carbon emission are not natural laws but the results of a system human beings designed and can redesign.
+
+11. **Write short note on:** "The role of AI and machine language mitigate challenges of cyber attack on banking system" 100 to 150 Words. *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it 1324 (ET: DU)]*
 
    Answer: **The Role of AI and Machine Learning in Mitigating Cyber Attacks on the Banking Sector**
 
@@ -268,8 +419,63 @@
 
    AI and machine learning have become essential to banking security, but they work as a **force multiplier for trained people**, not a replacement for them. The strongest defence remains a layered one: good technology, sound process, regular audit and an aware customer.
 
-8. **Roadside tree plantation in reducing noise pollution.** *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 compact it 312 (ET: N/A)]*
+12. **Focus Writing in English** *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 compact it 431 (ET: BIBM)]*
 
+    Answer: *The question paper gives no topic for the focus writing. A full sample answer on a likely topic for this post is given below.*
+
+    **Digital Transformation in Bangladesh's Banking Sector**
+
+    **Introduction**
+
+    Digital transformation means far more than putting a bank's services online. It means redesigning how a bank works — its processes, its products and its relationship with the customer — around data and software rather than around paper and the branch counter. Over the past decade Bangladesh's banking sector has moved through exactly this change, driven partly by regulation from Bangladesh Bank and partly by the competition of fintech.
+
+    **Present situation**
+
+- **Core Banking Systems (CBS)** now link every branch of a bank in real time, so a customer's account is no longer tied to the branch where it was opened.
+- **Digital channels** — internet banking, mobile apps, ATMs, POS terminals and card services — provide round-the-clock access.
+- **National payment infrastructure** built by Bangladesh Bank: **BACPS** for cheque clearing, **BEFTN** for batch transfers, **RTGS** for high-value real-time settlement, **NPSB** for interbank card and online transactions, and **Bangla QR** for merchant payments.
+- **Mobile financial services (MFS)** and **agent banking** have brought tens of millions of previously unbanked people — especially rural women and garment workers — into the formal financial system.
+- **Digital banks** have been licensed to operate without any physical branch at all.
+
+    **Importance**
+
+- **Cost and speed.** An electronic transaction costs a fraction of a branch transaction and settles in seconds rather than days.
+- **Financial inclusion.** A mobile wallet reaches a village where no branch would ever be profitable.
+- **Transparency.** Every digital transaction leaves a record, which makes fraud, tax evasion and money laundering easier to detect.
+- **Remittance.** Digital channels have pulled remittance away from informal *hundi* routes into the formal economy.
+- **New services.** Data makes possible nano-loans, instant credit scoring and insurance products that paper banking could never offer.
+
+    **Challenges**
+
+- **Cyber security.** The 2016 theft of **USD 81 million** from Bangladesh Bank's account at the Federal Reserve Bank of New York remains the sector's defining warning.
+- **Low digital literacy**, especially among rural and elderly customers, which makes OTP fraud and social-engineering scams widespread.
+- **Legacy systems** that do not connect easily to modern platforms.
+- **Shortage of skilled IT and security staff**, and high turnover among those who are trained.
+- **Interoperability gaps** between banks, MFS providers and fintech companies.
+
+    **Way forward**
+
+    Invest in cyber security and twenty-four-hour security operations centres; run continuous customer-awareness campaigns on OTP and phishing; train bank staff rather than only buying software; keep regulation flexible enough for fintech to grow but firm on consumer protection; enforce the interoperability that **Binimoy** and Bangla QR were built for; and complete the data-protection framework that digital finance requires.
+
+    **Conclusion**
+
+    Digital banking is the foundation on which a cashless, inclusive economy will be built. The technology is largely in place; what will decide the outcome is security, trust and the financial literacy of ordinary customers.
+
+    ★ Smart banking today, a cashless Bangladesh tomorrow.
+
+13. **Write an essay on 'Modern Technology and Its Effect on Student Academic Achievements' within 150 (+/- 10% ) words.** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 322 (ET: BIBM)]*
+
+   Answer: Modern technology has changed how students learn. Online platforms, video lectures, digital libraries and learning apps give students quick access to good study material beyond the classroom. Interactive simulations help them understand hard topics, and cloud tools make group work and assignment submission easy. Teachers can also track progress through apps and give quick feedback, and online quizzes show students their weak areas. Technology allows students in remote areas to learn from good teachers through platforms like Muktopaath. But it has a bad side too. Social media, games and videos distract students, reduce their attention and waste study time. Copying from the internet and depending too much on AI tools can also weaken original thinking. Parents should therefore guide children on screen time. So technology improves academic results only when students use it with discipline, digital literacy and guidance from teachers.
+
+   (Word count: about 141)
+
+14. **Focus in English: “Impacts of air pollution on human health” within 150 (+-10%) word.** *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 compact it 312 (ET: BIBM)]*
+
+    Answer: Air pollution is a major health risk in Bangladesh, and Dhaka often ranks among the most polluted cities in the world during winter. Harmful particles like PM2.5 and PM10, along with gases such as carbon monoxide and sulfur dioxide, enter the body through breathing. They cause asthma, bronchitis and other lung diseases, and long-term exposure raises the risk of lung cancer. Fine particles can enter the blood and lead to heart attacks and strokes. Children, the elderly and pregnant women suffer the most, and polluted air can slow lung growth in children. It also causes eye irritation, skin problems and a weaker immune system. Brick kilns, construction dust, old vehicles and open waste burning are the main sources. To protect health, we must control factory and vehicle smoke, stop open burning of waste, and plant more trees.
+
+    (Word count: about 137)
+
+15. **Roadside tree plantation in reducing noise pollution.** *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 compact it 312 (ET: N/A)]*
 
    Answer: **Roadside Tree Plantation in Reducing Noise Pollution**
 
@@ -315,14 +521,7 @@
 
    Roadside plantation is a low-cost, multi-benefit measure that should be built into every road design rather than added afterwards. Combined with a ban on hydraulic horns, designated silent zones and sound-insulating building standards, it can make our cities measurably quieter and considerably more humane.
 
-9. **Write an essay on 'Modern Technology and Its Effect on Student Academic Achievements' within 150 (+/- 10% ) words.** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 322 (ET: BIBM)]*
-
-   Answer: Modern technology has changed how students learn. Online platforms, video lectures, digital libraries and learning apps give students quick access to good study material beyond the classroom. Interactive simulations help them understand hard topics, and cloud tools make group work and assignment submission easy. Teachers can also track progress through apps and give quick feedback, and online quizzes show students their weak areas. Technology allows students in remote areas to learn from good teachers through platforms like Muktopaath. But it has a bad side too. Social media, games and videos distract students, reduce their attention and waste study time. Copying from the internet and depending too much on AI tools can also weaken original thinking. Parents should therefore guide children on screen time. So technology improves academic results only when students use it with discipline, digital literacy and guidance from teachers.
-
-   (Word count: about 141)
-
-10. **Write a short composition "The Role of computer on education system in Bangladesh".** *[Combined Bank Assistant Programmer 09.02.2024 compact it 299 (ET: BIBM)]*
-
+16. **Write a short composition "The Role of computer on education system in Bangladesh".** *[Combined Bank Assistant Programmer 09.02.2024 compact it 299 (ET: BIBM)]*
 
     Answer: **The Role of the Computer in the Education System of Bangladesh**
 
@@ -368,59 +567,7 @@
 
     ★ Technology in the classroom is worth only as much as the teacher trained to use it.
 
-11. **Focus in English: “Impacts of air pollution on human health” within 150 (+-10%) word.** *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 compact it 312 (ET: BIBM)]*
-
-    Answer: Air pollution is a major health risk in Bangladesh, and Dhaka often ranks among the most polluted cities in the world during winter. Harmful particles like PM2.5 and PM10, along with gases such as carbon monoxide and sulfur dioxide, enter the body through breathing. They cause asthma, bronchitis and other lung diseases, and long-term exposure raises the risk of lung cancer. Fine particles can enter the blood and lead to heart attacks and strokes. Children, the elderly and pregnant women suffer the most, and polluted air can slow lung growth in children. It also causes eye irritation, skin problems and a weaker immune system. Brick kilns, construction dust, old vehicles and open waste burning are the main sources. To protect health, we must control factory and vehicle smoke, stop open burning of waste, and plant more trees.
-
-    (Word count: about 137)
-
-12. **Focus Writing in English** *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 compact it 431 (ET: BIBM)]*
-
-
-    Answer: *The question paper gives no topic for the focus writing. A full sample answer on a likely topic for this post is given below.*
-
-    **Digital Transformation in Bangladesh's Banking Sector**
-
-    **Introduction**
-
-    Digital transformation means far more than putting a bank's services online. It means redesigning how a bank works — its processes, its products and its relationship with the customer — around data and software rather than around paper and the branch counter. Over the past decade Bangladesh's banking sector has moved through exactly this change, driven partly by regulation from Bangladesh Bank and partly by the competition of fintech.
-
-    **Present situation**
-
-- **Core Banking Systems (CBS)** now link every branch of a bank in real time, so a customer's account is no longer tied to the branch where it was opened.
-- **Digital channels** — internet banking, mobile apps, ATMs, POS terminals and card services — provide round-the-clock access.
-- **National payment infrastructure** built by Bangladesh Bank: **BACPS** for cheque clearing, **BEFTN** for batch transfers, **RTGS** for high-value real-time settlement, **NPSB** for interbank card and online transactions, and **Bangla QR** for merchant payments.
-- **Mobile financial services (MFS)** and **agent banking** have brought tens of millions of previously unbanked people — especially rural women and garment workers — into the formal financial system.
-- **Digital banks** have been licensed to operate without any physical branch at all.
-
-    **Importance**
-
-- **Cost and speed.** An electronic transaction costs a fraction of a branch transaction and settles in seconds rather than days.
-- **Financial inclusion.** A mobile wallet reaches a village where no branch would ever be profitable.
-- **Transparency.** Every digital transaction leaves a record, which makes fraud, tax evasion and money laundering easier to detect.
-- **Remittance.** Digital channels have pulled remittance away from informal *hundi* routes into the formal economy.
-- **New services.** Data makes possible nano-loans, instant credit scoring and insurance products that paper banking could never offer.
-
-    **Challenges**
-
-- **Cyber security.** The 2016 theft of **USD 81 million** from Bangladesh Bank's account at the Federal Reserve Bank of New York remains the sector's defining warning.
-- **Low digital literacy**, especially among rural and elderly customers, which makes OTP fraud and social-engineering scams widespread.
-- **Legacy systems** that do not connect easily to modern platforms.
-- **Shortage of skilled IT and security staff**, and high turnover among those who are trained.
-- **Interoperability gaps** between banks, MFS providers and fintech companies.
-
-    **Way forward**
-
-    Invest in cyber security and twenty-four-hour security operations centres; run continuous customer-awareness campaigns on OTP and phishing; train bank staff rather than only buying software; keep regulation flexible enough for fintech to grow but firm on consumer protection; enforce the interoperability that **Binimoy** and Bangla QR were built for; and complete the data-protection framework that digital finance requires.
-
-    **Conclusion**
-
-    Digital banking is the foundation on which a cashless, inclusive economy will be built. The technology is largely in place; what will decide the outcome is security, trust and the financial literacy of ordinary customers.
-
-    ★ Smart banking today, a cashless Bangladesh tomorrow.
-
-13. **Focus Writing in English: The Importance of Digital Literacy in Expanding Cashless Transactions in Bangladesh: Discuss how digital skills influence financial inclusion, the adoption of digital payment systems, and the challenges of building a cashless economy.** *[Bangladesh Bank Senior Officer (IT), Grade-9 (Job ID-25104) 2024 (ET: N/A)]*
-
+17. **Focus Writing in English: The Importance of Digital Literacy in Expanding Cashless Transactions in Bangladesh: Discuss how digital skills influence financial inclusion, the adoption of digital payment systems, and the challenges of building a cashless economy.** *[Bangladesh Bank Senior Officer (IT), Grade-9 (Job ID-25104) 2024 (ET: N/A)]*
 
     Answer: **The Importance of Digital Literacy in Expanding Cashless Transactions in Bangladesh**
 
@@ -471,8 +618,46 @@
 
     ★ Build the network, but teach the people — a cashless economy is made of confident users.
 
-14. **The role of ICT in education sector** *[Sonali & Janata Bank Officer (IT) 14.10.2023 compact it 529 (ET: MIST)]*
+18. **Focus writing in English: Metro Rail Equal Opportunity** *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 compact it 559 (ET: BIBM)]*
 
+    Answer: **Metro Rail and Equal Opportunity**
+
+    **Introduction**
+
+    The Dhaka Metro Rail is the capital's first mass rapid transit system. **MRT Line-6** opened its first section, Uttara North to Agargaon, on **28 December 2022**, was extended to **Motijheel on 4 November 2023**, and the short further extension to **Kamalapur** is nearing completion. The line now carries well over **four lakh passengers on an ordinary working day**. Beyond the engineering achievement, its deeper significance is social: for the first time, a fast, dignified, weather-proof journey across Dhaka is available to everyone at the same price.
+
+    **How the metro creates equal opportunity**
+
+- **Equality of time.** On the road, the rich buy speed with a private car while everyone else sits in the same jam for hours. On the metro, the office assistant and the managing director reach Motijheel from Uttara in the same thirty-odd minutes. Time, the scarcest resource in a congested city, is distributed equally.
+- **Access for women.** Reserved coaches, lighting, CCTV coverage and crowd-free platforms have made commuting markedly safer. For many working women and female students, safe transport is the precondition of participation in work and education at all.
+- **Accessibility for persons with disabilities and the elderly.** Lifts, escalators, tactile guide paths, ramps and level boarding give independent mobility to people for whom a crowded bus was simply impossible.
+- **Wider job and education markets.** A worker living in Uttara can now realistically take a job in Motijheel. Cheap reliable transport widens the area within which a person can look for work or study — which is, in economic terms, exactly what opportunity means.
+- **Predictability.** A fixed timetable allows planning, which matters most to those whose wages are docked for lateness.
+
+    **The limits that remain**
+
+- **Cost.** The fare is competitive against a ride-share but higher than a bus, which keeps the poorest commuters out. Student and low-income concessions remain a live public demand.
+- **Geographical reach.** One line serves one corridor. Until Lines 1 and 5 are built, the benefit is confined to a narrow slice of the city.
+- **The last mile.** A metro journey still begins and ends with a rickshaw or a walk along a broken footpath, and that stretch is neither safe nor accessible for everyone.
+- **Integration.** Without a common ticket across metro, bus and future lines, the system serves individual journeys rather than the city's whole transport network.
+
+    **Way forward**
+
+    Complete **MRT Lines 1 and 5** and the Kamalapur extension; introduce **concessionary fares** for students, the elderly and persons with disabilities; build genuine **last-mile connectivity** — footpaths, feeder buses, cycle and rickshaw stands; adopt an **integrated smart card** across all public transport; and keep accessibility features maintained rather than merely installed.
+
+    **Conclusion**
+
+    A metro system is usually counted in kilometres and passengers. Its real value is measured differently — in how many people it gives an equal chance to reach work, school, hospital and opportunity. By that measure Dhaka's metro has made a genuine beginning, and extending it is a matter of social justice as much as of transport planning.
+
+    ★ Public transport is the most practical form of equality a city can build.
+
+19. **Write an essay on 'Women's Empowerment and Gender Equality in Bangladesh' within 200 (+/- 10%) words.** *[Rupali Bank Ltd. Assistant Network Engineer 04.11.2023 compact it 530 (ET: MIST)]*
+
+    Answer: Women's empowerment and gender equality are essential for the progress of Bangladesh, which has done well in this area in the last few decades. Girls' enrolment in primary and secondary school has increased because of stipends and free education for girls. Women now work in large numbers in the ready-made garment (RMG) sector, which gives them income and independence. Microfinance and SME loans have helped rural women to start small businesses. Women also hold reserved seats in parliament and local government, and they work in the civil service, police and armed forces. The country has had women at the highest level of government for many years. Laws such as the Child Marriage Restraint Act, 2017 aim to protect girls, but they need stronger enforcement. Digital skills and freelancing now open new doors for women at home. Health indicators like maternal mortality have improved as well. But child marriage, violence against women, unequal pay and conservative attitudes still hold many women back. To solve this, the country must enforce laws strictly, make workplaces safe and give women digital and technical skills. When women move forward equally, the whole nation moves forward.
+
+    (Word count: about 190)
+
+20. **The role of ICT in education sector** *[Sonali & Janata Bank Officer (IT) 14.10.2023 compact it 529 (ET: MIST)]*
 
     Answer: **The Role of ICT in the Education Sector**
 
@@ -518,14 +703,7 @@ for the state: data-driven planning, transparent administration
 
     ★ ICT does not replace the teacher; it multiplies a good teacher's reach.
 
-15. **Write an essay on 'Women's Empowerment and Gender Equality in Bangladesh' within 200 (+/- 10%) words.** *[Rupali Bank Ltd. Assistant Network Engineer 04.11.2023 compact it 530 (ET: MIST)]*
-
-    Answer: Women's empowerment and gender equality are essential for the progress of Bangladesh, which has done well in this area in the last few decades. Girls' enrolment in primary and secondary school has increased because of stipends and free education for girls. Women now work in large numbers in the ready-made garment (RMG) sector, which gives them income and independence. Microfinance and SME loans have helped rural women to start small businesses. Women also hold reserved seats in parliament and local government, and they work in the civil service, police and armed forces. The country has had women at the highest level of government for many years. Laws such as the Child Marriage Restraint Act, 2017 aim to protect girls, but they need stronger enforcement. Digital skills and freelancing now open new doors for women at home. Health indicators like maternal mortality have improved as well. But child marriage, violence against women, unequal pay and conservative attitudes still hold many women back. To solve this, the country must enforce laws strictly, make workplaces safe and give women digital and technical skills. When women move forward equally, the whole nation moves forward.
-
-    (Word count: about 190)
-
-16. **Essay on "Digital Financial Literacy"** *[Combined Bank Assistant Programmer 09.06.2023 compact it 497 (ET: N/A)]*
-
+21. **Essay on "Digital Financial Literacy"** *[Combined Bank Assistant Programmer 09.06.2023 compact it 497 (ET: N/A)]*
 
     Answer: **Digital Financial Literacy**
 
@@ -573,42 +751,7 @@ for the state: data-driven planning, transparent administration
 
     ★ The safest security system in digital finance is an informed customer.
 
-17. **Focus writing in English: Metro Rail Equal Opportunity** *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 compact it 559 (ET: BIBM)]*
-
-
-    Answer: **Metro Rail and Equal Opportunity**
-
-    **Introduction**
-
-    The Dhaka Metro Rail is the capital's first mass rapid transit system. **MRT Line-6** opened its first section, Uttara North to Agargaon, on **28 December 2022**, was extended to **Motijheel on 4 November 2023**, and the short further extension to **Kamalapur** is nearing completion. The line now carries well over **four lakh passengers on an ordinary working day**. Beyond the engineering achievement, its deeper significance is social: for the first time, a fast, dignified, weather-proof journey across Dhaka is available to everyone at the same price.
-
-    **How the metro creates equal opportunity**
-
-- **Equality of time.** On the road, the rich buy speed with a private car while everyone else sits in the same jam for hours. On the metro, the office assistant and the managing director reach Motijheel from Uttara in the same thirty-odd minutes. Time, the scarcest resource in a congested city, is distributed equally.
-- **Access for women.** Reserved coaches, lighting, CCTV coverage and crowd-free platforms have made commuting markedly safer. For many working women and female students, safe transport is the precondition of participation in work and education at all.
-- **Accessibility for persons with disabilities and the elderly.** Lifts, escalators, tactile guide paths, ramps and level boarding give independent mobility to people for whom a crowded bus was simply impossible.
-- **Wider job and education markets.** A worker living in Uttara can now realistically take a job in Motijheel. Cheap reliable transport widens the area within which a person can look for work or study — which is, in economic terms, exactly what opportunity means.
-- **Predictability.** A fixed timetable allows planning, which matters most to those whose wages are docked for lateness.
-
-    **The limits that remain**
-
-- **Cost.** The fare is competitive against a ride-share but higher than a bus, which keeps the poorest commuters out. Student and low-income concessions remain a live public demand.
-- **Geographical reach.** One line serves one corridor. Until Lines 1 and 5 are built, the benefit is confined to a narrow slice of the city.
-- **The last mile.** A metro journey still begins and ends with a rickshaw or a walk along a broken footpath, and that stretch is neither safe nor accessible for everyone.
-- **Integration.** Without a common ticket across metro, bus and future lines, the system serves individual journeys rather than the city's whole transport network.
-
-    **Way forward**
-
-    Complete **MRT Lines 1 and 5** and the Kamalapur extension; introduce **concessionary fares** for students, the elderly and persons with disabilities; build genuine **last-mile connectivity** — footpaths, feeder buses, cycle and rickshaw stands; adopt an **integrated smart card** across all public transport; and keep accessibility features maintained rather than merely installed.
-
-    **Conclusion**
-
-    A metro system is usually counted in kilometres and passengers. Its real value is measured differently — in how many people it gives an equal chance to reach work, school, hospital and opportunity. By that measure Dhaka's metro has made a genuine beginning, and extending it is a matter of social justice as much as of transport planning.
-
-    ★ Public transport is the most practical form of equality a city can build.
-
-18. **Write a composition: E-commerce in Bangladesh** *[BREB Assistant Programmer 18.02.2023 (ET: N/A)]*
-
+22. **Write a composition: E-commerce in Bangladesh** *[BREB Assistant Programmer 18.02.2023 (ET: N/A)]*
 
     Answer: **E-commerce in Bangladesh**
 
@@ -655,8 +798,7 @@ for the state: data-driven planning, transparent administration
 
     ★ In e-commerce, trust is the real product; everything else is delivery.
 
-19. **Growing use to technology in the Financial Service Industry.** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 439 (ET: BIBM)]*
-
+23. **Growing use to technology in the Financial Service Industry.** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 439 (ET: BIBM)]*
 
     Answer: **The Growing Use of Technology in the Financial Service Industry**
 
@@ -708,8 +850,45 @@ for the state: data-driven planning, transparent administration
 
     ★ In finance, technology wins customers, but only security keeps them.
 
-20. **Focus English (Harm of durg)** *[Sonali & Janata Bank Ltd. Assistant Database Administrator 2022 compact it 663 (ET: N/A)]*
+24. **Write an essay on safe Environment/ [Hints : Introduction – relation between life and environment – actions taken by the government to protect environment – individual actions to ensure safe environment – conclusion]** *[Software Assistant Programmer 13.10.2022 compact it 711 (ET: N/A)]*
 
+    Answer: **A Safe Environment**
+
+    **Introduction**
+
+    Environment means everything that surrounds us — air, water, soil, climate, plants and animals — and the relationship between them and human life. A safe environment is one in which these elements remain balanced enough to support healthy life. The relationship is not optional: we breathe the air we pollute, drink the water we contaminate and eat the crops grown in the soil we poison. Protecting the environment is therefore not charity towards nature but self-preservation.
+
+    **The relation between life and environment**
+
+    Every human need is drawn from the environment. Oxygen comes from plants; fresh water from rivers, rain and groundwater; food from soil and sea; medicine from plants; and the stable climate that makes agriculture possible from the balance of the atmosphere. Damage to any one of these reaches us directly — a polluted river means disease, a degraded soil means a failed harvest, a warming atmosphere means flood and salinity.
+
+    **The main threats**
+
+| Threat | Cause | Effect |
+|---|---|---|
+| **Air pollution** | vehicle emission, brick kilns, construction dust, industry | respiratory and heart disease; Dhaka regularly ranks among the world's most polluted cities |
+| **Water pollution** | untreated industrial effluent, sewage, agro-chemicals | the Buriganga and other rivers biologically dead; waterborne disease |
+| **Deforestation** | illegal felling, encroachment, unplanned building | soil erosion, loss of habitat, higher temperature |
+| **Plastic and solid waste** | single-use plastic, poor waste management | blocked drains, urban flooding, microplastics in the food chain |
+| **Noise pollution** | hydraulic horns, construction, loudspeakers | hearing loss, hypertension, stress |
+| **Climate change** | global greenhouse-gas emission | sea-level rise, cyclones, salinity, river erosion, climate migration |
+
+    **Actions to be taken**
+
+- **At the individual level.** Plant and protect trees; refuse single-use plastic; separate waste; save electricity and water; walk, cycle or use public transport; and raise others' awareness.
+- **At the community level.** Clean-up drives, tree plantation campaigns, protection of local ponds and canals, and resistance to illegal filling of water bodies.
+- **At the industrial level.** Mandatory and *functioning* effluent treatment plants, cleaner production, energy efficiency and corporate accountability for discharge.
+- **At the state level.** Enforce the **Bangladesh Environment Conservation Act, 1995** and the brick-kiln and noise rules; expand renewable energy; invest in waste management and sewage treatment; strengthen the Department of Environment; and make environmental impact assessment genuine rather than formal.
+- **Internationally.** Press, as a highly climate-vulnerable country, for climate finance, adaptation support and loss-and-damage compensation.
+- **In education.** Teach environmental awareness from primary level, because habits formed early last longest.
+
+    **Conclusion**
+
+    A safe environment is the foundation on which health, food, livelihood and security all rest; everything else a society builds stands on top of it. The cost of protection is always smaller than the cost of repair, and some damage cannot be repaired at all. The task belongs to government, industry and citizen alike — and it cannot be postponed to a later generation, because the damage will not wait.
+
+    ★ We do not inherit the earth from our ancestors; we borrow it from our children.
+
+25. **Focus English (Harm of durg)** *[Sonali & Janata Bank Ltd. Assistant Database Administrator 2022 compact it 663 (ET: N/A)]*
 
     Answer: **The Harmful Effects of Drug Addiction**
 
@@ -751,8 +930,7 @@ for the state: data-driven planning, transparent administration
 
     ★ Say no to drugs — a nation's youth is its only irreplaceable resource.
 
-21. **Write an essay on any one of the following using the hints given below: a) Technical Education. [Hints: Introduction — What technical education is — importance — Role of the government — Conclusion.] b) Environment Pollution. [Hints: Introduction — What environment polluton is — Sources of pollution — Effects on environment — impacts of human health — How to prevent the pollution — Conclusion.]** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 compact it 668 (ET: N/A)]*
-
+26. **Write an essay on any one of the following using the hints given below: a) Technical Education. [Hints: Introduction — What technical education is — importance — Role of the government — Conclusion.] b) Environment Pollution. [Hints: Introduction — What environment polluton is — Sources of pollution — Effects on environment — impacts of human health — How to prevent the pollution — Conclusion.]** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 compact it 668 (ET: N/A)]*
 
     Answer: **Technical Education**
 
@@ -792,47 +970,7 @@ for the state: data-driven planning, transparent administration
 
     ★ A degree tells what you studied; a skill shows what you can do.
 
-22. **Write an essay on safe Environment/ [Hints : Introduction – relation between life and environment – actions taken by the government to protect environment – individual actions to ensure safe environment – conclusion]** *[Software Assistant Programmer 13.10.2022 compact it 711 (ET: N/A)]*
-
-
-    Answer: **A Safe Environment**
-
-    **Introduction**
-
-    Environment means everything that surrounds us — air, water, soil, climate, plants and animals — and the relationship between them and human life. A safe environment is one in which these elements remain balanced enough to support healthy life. The relationship is not optional: we breathe the air we pollute, drink the water we contaminate and eat the crops grown in the soil we poison. Protecting the environment is therefore not charity towards nature but self-preservation.
-
-    **The relation between life and environment**
-
-    Every human need is drawn from the environment. Oxygen comes from plants; fresh water from rivers, rain and groundwater; food from soil and sea; medicine from plants; and the stable climate that makes agriculture possible from the balance of the atmosphere. Damage to any one of these reaches us directly — a polluted river means disease, a degraded soil means a failed harvest, a warming atmosphere means flood and salinity.
-
-    **The main threats**
-
-| Threat | Cause | Effect |
-|---|---|---|
-| **Air pollution** | vehicle emission, brick kilns, construction dust, industry | respiratory and heart disease; Dhaka regularly ranks among the world's most polluted cities |
-| **Water pollution** | untreated industrial effluent, sewage, agro-chemicals | the Buriganga and other rivers biologically dead; waterborne disease |
-| **Deforestation** | illegal felling, encroachment, unplanned building | soil erosion, loss of habitat, higher temperature |
-| **Plastic and solid waste** | single-use plastic, poor waste management | blocked drains, urban flooding, microplastics in the food chain |
-| **Noise pollution** | hydraulic horns, construction, loudspeakers | hearing loss, hypertension, stress |
-| **Climate change** | global greenhouse-gas emission | sea-level rise, cyclones, salinity, river erosion, climate migration |
-
-    **Actions to be taken**
-
-- **At the individual level.** Plant and protect trees; refuse single-use plastic; separate waste; save electricity and water; walk, cycle or use public transport; and raise others' awareness.
-- **At the community level.** Clean-up drives, tree plantation campaigns, protection of local ponds and canals, and resistance to illegal filling of water bodies.
-- **At the industrial level.** Mandatory and *functioning* effluent treatment plants, cleaner production, energy efficiency and corporate accountability for discharge.
-- **At the state level.** Enforce the **Bangladesh Environment Conservation Act, 1995** and the brick-kiln and noise rules; expand renewable energy; invest in waste management and sewage treatment; strengthen the Department of Environment; and make environmental impact assessment genuine rather than formal.
-- **Internationally.** Press, as a highly climate-vulnerable country, for climate finance, adaptation support and loss-and-damage compensation.
-- **In education.** Teach environmental awareness from primary level, because habits formed early last longest.
-
-    **Conclusion**
-
-    A safe environment is the foundation on which health, food, livelihood and security all rest; everything else a society builds stands on top of it. The cost of protection is always smaller than the cost of repair, and some damage cannot be repaired at all. The task belongs to government, industry and citizen alike — and it cannot be postponed to a later generation, because the damage will not wait.
-
-    ★ We do not inherit the earth from our ancestors; we borrow it from our children.
-
-23. **Write brief paragraph on “Patience is the mother of success.”** *[BOF Assistant Programmer 2022 compact it 735 (ET: MIST)]*
-
+27. **Write brief paragraph on “Patience is the mother of success.”** *[BOF Assistant Programmer 2022 compact it 735 (ET: MIST)]*
 
     Answer: **Patience is the Mother of Success**
 
@@ -867,140 +1005,53 @@ for the state: data-driven planning, transparent administration
 
     ★ Work gives you the road; patience gets you to the end of it.
 
-24. **Write an eassy on the “Role of Telecommunications in supporting economic and business activities during three Covid-19 pandemic situations.”** *[BTRC Sub-Assistant Director (Technical) 2021 compact it 811 (ET: IBA)]*
+28. **Write a Composition in English: “Social Media Platform” are now the greatest threat to Democracy.** *[BGDCL (Bakhrabad Gas) Assistant Engineer (CSE) 19.11.2021 compact it 875 (ET: BUET)]*
 
-
-    Answer: **The Role of Telecommunications in Supporting Economic and Business Activity during a Crisis**
-
-    **Introduction**
-
-    A crisis — a pandemic, a cyclone, a flood or a period of civil disruption — breaks the physical links on which an economy normally runs. Offices close, roads are cut, markets shut and people cannot meet. In those conditions telecommunications becomes the **substitute for proximity**: the one network that allows work, trade, payment and government to continue when movement stops. The COVID-19 period demonstrated this beyond argument.
-
-    **How telecommunications keeps the economy running**
-
-| Function | What it makes possible |
-|---|---|
-| **Remote work** | video conferencing, cloud documents, VPN access to office systems |
-| **Trade and sales** | e-commerce, online ordering, delivery coordination |
-| **Payments** | mobile financial services, internet banking, card and QR payment |
-| **Supply chain** | tracking, coordination between factory, port, transporter and buyer |
-| **Education** | online classes, keeping an entire generation from losing a year |
-| **Health** | telemedicine, test results, hotline services, vaccination registration |
-| **Government** | online services, relief distribution, stipend and allowance transfer |
-| **Emergency response** | early warning, rescue coordination, helplines |
-| **Social cohesion** | contact with family, reduction of isolation and panic |
-
-    **The Bangladesh experience**
-
-    During the lockdowns of 2020 and 2021, garment exporters negotiated and shipped orders over video and email while factories ran at reduced capacity; the **mobile financial services** network paid wages and distributed government support to workers who could not reach a bank; **telemedicine hotlines** handled enormous call volumes; and online classes, however imperfect, kept schools in contact with their students. Internet traffic rose sharply, and so did mobile data usage, as the network absorbed functions that physical spaces could no longer perform. In cyclones such as Amphan and Mocha, mass SMS early warning and mobile-coordinated evacuation saved lives on a scale that would have been impossible a generation earlier.
-
-    **Why resilience of the network matters**
-
-    If telecommunications is the substitute for everything else, then its own failure is catastrophic. That makes **network resilience** a matter of national economic security: redundant submarine cable landings, backup power at towers, geographically separated data centres, and protection against both physical damage and cyber attack. A shutdown of connectivity during a crisis multiplies the crisis.
-
-    **Weaknesses exposed**
-
-    The same period exposed real limits — **unequal access**, as rural students and small traders without devices or data were simply cut out; **bandwidth and quality** problems under sudden load; **electricity dependence** in a country with frequent outages; a sharp rise in **cyber fraud** targeting newly digital users; and the **cost of data** for low-income households.
-
-    **Way forward**
-
-    Treat connectivity as **critical national infrastructure**; expand affordable rural broadband and reduce the cost of data; build redundancy into cable, power and data-centre systems; strengthen cyber security and national incident response; maintain universal-service funding for underserved areas; and raise digital literacy so that access translates into use.
-
-    **Conclusion**
-
-    In normal times telecommunications makes an economy more efficient. In a crisis it is what keeps the economy alive at all. Any country serious about resilience must therefore protect its networks with the same seriousness it gives to its ports, its power plants and its food supply.
-
-    ★ When roads close, the network becomes the economy's last open road.
-
-25. **English Focus: Bhasan Char- A Safe Home for Rohingya Refugees.** *[6 Banks & Financial Institutions Assistant Programmer 2021 compact it 837 (ET: N/A)]*
-
-
-    Answer: **Bhasan Char — A Safe Home for Rohingya Refugees?**
-
-    **Background**
-
-    Since the military crackdown in Myanmar's Rakhine State in **August 2017**, Bangladesh has sheltered over a million forcibly displaced Rohingya, concentrated in the camps of **Ukhiya and Teknaf in Cox's Bazar**. Kutupalong became the largest refugee settlement in the world. The camps are extremely congested, built on cleared hill slopes, and highly vulnerable to landslide, fire and cyclone.
-
-    To relieve that pressure the government developed **Bhasan Char**, a silt island in the Meghna estuary off Noakhali, under the **Ashrayan-3 project**. Relocation began in **December 2020**, and the island was designed to accommodate about **100,000 people**.
-
-    **What has been built**
-
-- A **nine-foot-high, twelve-kilometre embankment** designed to withstand tidal surge, with an internal drainage and flood-protection system.
-- **120 cluster villages** of one-storey housing, with **1,440 cyclone shelters** doubling as community buildings.
-- Fresh-water supply, solar and generator power, sanitation, a hospital and health centres.
-- Schools, learning centres, mosques, a police post, playgrounds and markets.
-- Livelihood facilities — tailoring, handicraft, poultry, fishery and vegetable cultivation.
-- A **2021 memorandum of understanding** between the Government of Bangladesh and **UNHCR** established a joint framework for protection, registration and humanitarian assistance on the island.
-
-    **The case in favour**
-
-    Compared with the Cox's Bazar camps, Bhasan Char offers **purpose-built, cyclone-resistant housing** instead of bamboo-and-tarpaulin shelters on unstable slopes; **far lower population density**; **cleaner water and sanitation**; organised schooling and health care; and opportunities for skill training and small-scale livelihood. It also eases the severe environmental and social pressure on the host communities of Ukhiya and Teknaf, where forest has been cleared and local wages and prices disrupted.
-
-    **The criticism**
-
-    International rights organisations have raised persistent objections: the island's **remoteness** — it lies several hours by sea from the mainland — and its vulnerability in a region of frequent cyclones; **restrictions on freedom of movement**, with refugees unable to travel on and off the island at will; **limited livelihood options** in practice; **separation of families** between the island and the mainland camps; and questions about emergency evacuation in a severe storm. Some organisations have called for the facility to be closed altogether.
-
-    **The reality on the ground**
-
-    Take-up has fallen well short of the design figure. By **mid-2026 roughly 34,000 refugees were registered on Bhasan Char**, against a planned capacity of about 100,000, and a significant number of those relocated have subsequently left and returned to Cox's Bazar. That gap is itself the clearest evidence that infrastructure alone does not make a place a home.
-
-    **The way forward**
-
-    Guarantee **freedom of movement** between the island and the mainland; expand real income-earning opportunities rather than only training; ensure **family unity** in relocation decisions; make relocation genuinely **voluntary and informed**; maintain continuous UN and NGO presence; and sustain funding, which has declined sharply as international attention has moved elsewhere.
-
-    **Conclusion**
-
-    Bhasan Char is a substantial humanitarian investment by a developing country carrying a burden it did not create, and in physical terms it is safer and better built than the Cox's Bazar camps. But it is **shelter, not solution**. The only durable answer remains the **safe, voluntary and dignified repatriation** of the Rohingya to Myanmar with citizenship and security — and that requires sustained international pressure that has so far not materialised.
-
-    ★ Bangladesh has provided shelter; the world still owes the Rohingya a home.
-
-26. **Composition: English** *[RAKUB Network System Engineer (PO) 10.10.2021 compact it 844 (ET: N/A)]*
-
-
-    Answer: *The question paper gives no topic for the composition. A full sample answer on a likely topic for this post is given below.*
-
-    **Cyber Security Challenges in Modern Financial Infrastructure**
+    Answer: **"Social Media Platforms Are Now the Greatest Threat to Democracy" — A Discussion**
 
     **Introduction**
 
-    Banks, mobile wallets, payment switches and stock exchanges now operate continuously and online. That is what makes them efficient — and what makes them the most attractive targets in any economy. A financial institution holds two things criminals want: money and identity data. Cyber security is therefore no longer an IT department's concern but a question of financial stability.
+    Social media began with a democratic promise: anyone could publish, organise and be heard without the permission of a newspaper owner or a state broadcaster. Two decades later the same platforms stand accused of corroding the democracies they were supposed to open up. The statement is a strong one, and it deserves to be examined from both sides.
 
-    **The main threats**
+    **The case that social media threatens democracy**
 
-| Threat | How it works |
-|---|---|
-| **Phishing and social engineering** | tricking a customer or employee into revealing a password or OTP |
-| **Ransomware** | encrypting a bank's data and demanding payment to release it |
-| **DDoS attacks** | flooding servers so that online services become unavailable |
-| **Advanced persistent threats (APT)** | skilled intruders remaining hidden inside a network for months |
-| **Insider threat** | careless or dishonest staff with legitimate access |
-| **ATM and card fraud** | skimming, cloning, jackpotting |
-| **Supply-chain attack** | compromising a vendor's software to reach its banking clients |
-| **AI-assisted fraud** | deepfake voice calls and convincingly written phishing messages |
+- **Misinformation travels faster than truth.** A rumour requires no verification and reaches millions before a correction is published. In Bangladesh, false posts have repeatedly triggered communal violence and mob attacks.
+- **Algorithms reward outrage.** Platforms optimise for engagement, and anger engages better than nuance. The business model therefore has a structural bias towards division.
+- **Echo chambers and filter bubbles.** Users are shown what they already agree with, which hardens opinion and destroys the shared factual ground that debate requires.
+- **Organised manipulation.** Bot networks, paid troll farms, fake accounts and micro-targeted political advertising can distort an election campaign without most voters noticing.
+- **Deepfakes.** AI-generated audio and video can now fabricate a politician's words convincingly enough to change an outcome before the forgery is exposed.
+- **Harassment silences people.** Coordinated abuse drives women, minorities and journalists out of public debate — a loss to democracy even though no law is broken.
+- **Private power over public speech.** A handful of unelected companies decide what billions of people may say, with little transparency and no democratic accountability.
+- **Surveillance and data.** Detailed profiles of citizens are a standing temptation for both commercial and political manipulation.
 
-    **The defining case**
+    **The case against the statement**
 
-    In **February 2016**, attackers used fraudulent **SWIFT** messages to transfer money out of **Bangladesh Bank's account at the Federal Reserve Bank of New York**. About **USD 81 million** reached accounts in the Philippines, and a far larger amount was attempted; a spelling error in one instruction stopped the rest. The episode showed that an attack need not break cryptography — it can simply abuse legitimate credentials and exploit weak internal controls and slow detection.
+- **Social media also empowers democracy.** It has exposed corruption, documented abuse of power, and allowed movements to organise where traditional media were silent or controlled.
+- **It breaks state monopolies on information** and gives ordinary citizens a channel that no editor controls.
+- **The platform is a mirror, not only a cause.** Polarisation, inequality and distrust of institutions existed before social media; the technology amplifies them rather than inventing them.
+- **"The greatest threat" is an overstatement.** Authoritarian capture of courts and election commissions, electoral fraud, political violence and economic inequality arguably endanger democracy more directly.
+- **The harm is a design choice, not a law of nature.** Engagement-maximising algorithms can be changed; platforms are not inherently destructive.
 
-    **Why financial systems are hard to defend**
+    **A balanced judgement**
 
-    They are **interconnected**, so one weak institution endangers others; they depend on **legacy systems** that cannot easily be patched; they must stay **available around the clock**, which limits maintenance windows; they rely on **third-party vendors and cloud providers**; and their weakest point is usually the **customer**, who can be persuaded to hand over the key.
+    Social media is best described as a **threat multiplier** rather than the single greatest threat. It does not create authoritarianism, but it lowers the cost of spreading falsehood and raises the reward for division, and that makes every other weakness of a democracy more dangerous.
 
-    **Defence measures**
+    **What can be done**
 
-- **Technical:** multi-factor authentication, end-to-end encryption, network segmentation, firewalls and intrusion prevention, timely patching, and AI-based anomaly detection.
-- **Operational:** a twenty-four-hour **Security Operations Centre**, regular penetration testing and audit, a tested **incident response plan**, and offline, tested backups.
-- **Human:** continuous staff training, strict access control on the principle of least privilege, and sustained customer awareness — *no bank ever asks for your PIN or OTP*.
-- **Regulatory:** Bangladesh Bank's ICT security guidelines, the national **CIRT**, mandatory incident reporting, and cross-border cooperation, since attackers and stolen funds rarely stay in one jurisdiction.
+- **Media and digital literacy** taught in schools — the strongest long-term defence is a sceptical reader.
+- **Algorithmic transparency** and independent audit of recommendation systems.
+- **Clear labelling of political advertising** and of AI-generated content.
+- **Fast, independent fact-checking** in Bangla as well as English.
+- **Proportionate regulation** that targets coordinated manipulation, not ordinary criticism — because laws written against "rumour" are easily turned against dissent.
+- **Platform accountability** for the harms their design choices produce.
 
     **Conclusion**
 
-    Cyber security is not a product that can be purchased once; it is a discipline that must be practised daily. In finance the asset ultimately being protected is not data or even money — it is **trust**, and trust is the one thing that cannot be restored by a backup.
+    The problem is not that people can speak; it is that falsehood is now cheaper to spread than truth is to verify. The answer is not to silence the platforms but to make societies harder to deceive — through education, transparency and accountable regulation.
 
-    ★ Secure systems build trusted finance.
+    ★ A democracy is only as strong as the quality of what its citizens believe.
 
-27. **Write a composition: Edge Computing** *[RAKUB Programmer (PO) 12.10.2021 compact it 854 (ET: N/A)]*
-
+29. **Write a composition: Edge Computing** *[RAKUB Programmer (PO) 12.10.2021 compact it 854 (ET: N/A)]*
 
     Answer: **Edge Computing**
 
@@ -1051,8 +1102,51 @@ for the state: data-driven planning, transparent administration
 
     ★ The cloud thinks deeply; the edge thinks quickly — modern systems need both.
 
-28. **Write a composition: “Block chain technology”** *[RAKUB Maintenance Engineer (PO) 05.10.2021 compact it 858 (ET: N/A)]*
+30. **Composition: English** *[RAKUB Network System Engineer (PO) 10.10.2021 compact it 844 (ET: N/A)]*
 
+    Answer: *The question paper gives no topic for the composition. A full sample answer on a likely topic for this post is given below.*
+
+    **Cyber Security Challenges in Modern Financial Infrastructure**
+
+    **Introduction**
+
+    Banks, mobile wallets, payment switches and stock exchanges now operate continuously and online. That is what makes them efficient — and what makes them the most attractive targets in any economy. A financial institution holds two things criminals want: money and identity data. Cyber security is therefore no longer an IT department's concern but a question of financial stability.
+
+    **The main threats**
+
+| Threat | How it works |
+|---|---|
+| **Phishing and social engineering** | tricking a customer or employee into revealing a password or OTP |
+| **Ransomware** | encrypting a bank's data and demanding payment to release it |
+| **DDoS attacks** | flooding servers so that online services become unavailable |
+| **Advanced persistent threats (APT)** | skilled intruders remaining hidden inside a network for months |
+| **Insider threat** | careless or dishonest staff with legitimate access |
+| **ATM and card fraud** | skimming, cloning, jackpotting |
+| **Supply-chain attack** | compromising a vendor's software to reach its banking clients |
+| **AI-assisted fraud** | deepfake voice calls and convincingly written phishing messages |
+
+    **The defining case**
+
+    In **February 2016**, attackers used fraudulent **SWIFT** messages to transfer money out of **Bangladesh Bank's account at the Federal Reserve Bank of New York**. About **USD 81 million** reached accounts in the Philippines, and a far larger amount was attempted; a spelling error in one instruction stopped the rest. The episode showed that an attack need not break cryptography — it can simply abuse legitimate credentials and exploit weak internal controls and slow detection.
+
+    **Why financial systems are hard to defend**
+
+    They are **interconnected**, so one weak institution endangers others; they depend on **legacy systems** that cannot easily be patched; they must stay **available around the clock**, which limits maintenance windows; they rely on **third-party vendors and cloud providers**; and their weakest point is usually the **customer**, who can be persuaded to hand over the key.
+
+    **Defence measures**
+
+- **Technical:** multi-factor authentication, end-to-end encryption, network segmentation, firewalls and intrusion prevention, timely patching, and AI-based anomaly detection.
+- **Operational:** a twenty-four-hour **Security Operations Centre**, regular penetration testing and audit, a tested **incident response plan**, and offline, tested backups.
+- **Human:** continuous staff training, strict access control on the principle of least privilege, and sustained customer awareness — *no bank ever asks for your PIN or OTP*.
+- **Regulatory:** Bangladesh Bank's ICT security guidelines, the national **CIRT**, mandatory incident reporting, and cross-border cooperation, since attackers and stolen funds rarely stay in one jurisdiction.
+
+    **Conclusion**
+
+    Cyber security is not a product that can be purchased once; it is a discipline that must be practised daily. In finance the asset ultimately being protected is not data or even money — it is **trust**, and trust is the one thing that cannot be restored by a backup.
+
+    ★ Secure systems build trusted finance.
+
+31. **Write a composition: “Block chain technology”** *[RAKUB Maintenance Engineer (PO) 05.10.2021 compact it 858 (ET: N/A)]*
 
     Answer: **Blockchain Technology**
 
@@ -1116,55 +1210,92 @@ visible immediately.
 
     ★ Blockchain replaces trust in an institution with trust in a mechanism.
 
-29. **Write a Composition in English: “Social Media Platform” are now the greatest threat to Democracy.** *[BGDCL (Bakhrabad Gas) Assistant Engineer (CSE) 19.11.2021 compact it 875 (ET: BUET)]*
+32. **Write an eassy on the “Role of Telecommunications in supporting economic and business activities during three Covid-19 pandemic situations.”** *[BTRC Sub-Assistant Director (Technical) 2021 compact it 811 (ET: IBA)]*
 
-
-    Answer: **"Social Media Platforms Are Now the Greatest Threat to Democracy" — A Discussion**
+    Answer: **The Role of Telecommunications in Supporting Economic and Business Activity during a Crisis**
 
     **Introduction**
 
-    Social media began with a democratic promise: anyone could publish, organise and be heard without the permission of a newspaper owner or a state broadcaster. Two decades later the same platforms stand accused of corroding the democracies they were supposed to open up. The statement is a strong one, and it deserves to be examined from both sides.
+    A crisis — a pandemic, a cyclone, a flood or a period of civil disruption — breaks the physical links on which an economy normally runs. Offices close, roads are cut, markets shut and people cannot meet. In those conditions telecommunications becomes the **substitute for proximity**: the one network that allows work, trade, payment and government to continue when movement stops. The COVID-19 period demonstrated this beyond argument.
 
-    **The case that social media threatens democracy**
+    **How telecommunications keeps the economy running**
 
-- **Misinformation travels faster than truth.** A rumour requires no verification and reaches millions before a correction is published. In Bangladesh, false posts have repeatedly triggered communal violence and mob attacks.
-- **Algorithms reward outrage.** Platforms optimise for engagement, and anger engages better than nuance. The business model therefore has a structural bias towards division.
-- **Echo chambers and filter bubbles.** Users are shown what they already agree with, which hardens opinion and destroys the shared factual ground that debate requires.
-- **Organised manipulation.** Bot networks, paid troll farms, fake accounts and micro-targeted political advertising can distort an election campaign without most voters noticing.
-- **Deepfakes.** AI-generated audio and video can now fabricate a politician's words convincingly enough to change an outcome before the forgery is exposed.
-- **Harassment silences people.** Coordinated abuse drives women, minorities and journalists out of public debate — a loss to democracy even though no law is broken.
-- **Private power over public speech.** A handful of unelected companies decide what billions of people may say, with little transparency and no democratic accountability.
-- **Surveillance and data.** Detailed profiles of citizens are a standing temptation for both commercial and political manipulation.
+| Function | What it makes possible |
+|---|---|
+| **Remote work** | video conferencing, cloud documents, VPN access to office systems |
+| **Trade and sales** | e-commerce, online ordering, delivery coordination |
+| **Payments** | mobile financial services, internet banking, card and QR payment |
+| **Supply chain** | tracking, coordination between factory, port, transporter and buyer |
+| **Education** | online classes, keeping an entire generation from losing a year |
+| **Health** | telemedicine, test results, hotline services, vaccination registration |
+| **Government** | online services, relief distribution, stipend and allowance transfer |
+| **Emergency response** | early warning, rescue coordination, helplines |
+| **Social cohesion** | contact with family, reduction of isolation and panic |
 
-    **The case against the statement**
+    **The Bangladesh experience**
 
-- **Social media also empowers democracy.** It has exposed corruption, documented abuse of power, and allowed movements to organise where traditional media were silent or controlled.
-- **It breaks state monopolies on information** and gives ordinary citizens a channel that no editor controls.
-- **The platform is a mirror, not only a cause.** Polarisation, inequality and distrust of institutions existed before social media; the technology amplifies them rather than inventing them.
-- **"The greatest threat" is an overstatement.** Authoritarian capture of courts and election commissions, electoral fraud, political violence and economic inequality arguably endanger democracy more directly.
-- **The harm is a design choice, not a law of nature.** Engagement-maximising algorithms can be changed; platforms are not inherently destructive.
+    During the lockdowns of 2020 and 2021, garment exporters negotiated and shipped orders over video and email while factories ran at reduced capacity; the **mobile financial services** network paid wages and distributed government support to workers who could not reach a bank; **telemedicine hotlines** handled enormous call volumes; and online classes, however imperfect, kept schools in contact with their students. Internet traffic rose sharply, and so did mobile data usage, as the network absorbed functions that physical spaces could no longer perform. In cyclones such as Amphan and Mocha, mass SMS early warning and mobile-coordinated evacuation saved lives on a scale that would have been impossible a generation earlier.
 
-    **A balanced judgement**
+    **Why resilience of the network matters**
 
-    Social media is best described as a **threat multiplier** rather than the single greatest threat. It does not create authoritarianism, but it lowers the cost of spreading falsehood and raises the reward for division, and that makes every other weakness of a democracy more dangerous.
+    If telecommunications is the substitute for everything else, then its own failure is catastrophic. That makes **network resilience** a matter of national economic security: redundant submarine cable landings, backup power at towers, geographically separated data centres, and protection against both physical damage and cyber attack. A shutdown of connectivity during a crisis multiplies the crisis.
 
-    **What can be done**
+    **Weaknesses exposed**
 
-- **Media and digital literacy** taught in schools — the strongest long-term defence is a sceptical reader.
-- **Algorithmic transparency** and independent audit of recommendation systems.
-- **Clear labelling of political advertising** and of AI-generated content.
-- **Fast, independent fact-checking** in Bangla as well as English.
-- **Proportionate regulation** that targets coordinated manipulation, not ordinary criticism — because laws written against "rumour" are easily turned against dissent.
-- **Platform accountability** for the harms their design choices produce.
+    The same period exposed real limits — **unequal access**, as rural students and small traders without devices or data were simply cut out; **bandwidth and quality** problems under sudden load; **electricity dependence** in a country with frequent outages; a sharp rise in **cyber fraud** targeting newly digital users; and the **cost of data** for low-income households.
+
+    **Way forward**
+
+    Treat connectivity as **critical national infrastructure**; expand affordable rural broadband and reduce the cost of data; build redundancy into cable, power and data-centre systems; strengthen cyber security and national incident response; maintain universal-service funding for underserved areas; and raise digital literacy so that access translates into use.
 
     **Conclusion**
 
-    The problem is not that people can speak; it is that falsehood is now cheaper to spread than truth is to verify. The answer is not to silence the platforms but to make societies harder to deceive — through education, transparency and accountable regulation.
+    In normal times telecommunications makes an economy more efficient. In a crisis it is what keeps the economy alive at all. Any country serious about resilience must therefore protect its networks with the same seriousness it gives to its ports, its power plants and its food supply.
 
-    ★ A democracy is only as strong as the quality of what its citizens believe.
+    ★ When roads close, the network becomes the economy's last open road.
 
-30. **English focus: Telecommunication in Developing Economic sector.** *[Sonali Bank Ltd. Officer IT 2021 compact it 910 (ET: N/A)]*
+33. **English Focus: Bhasan Char- A Safe Home for Rohingya Refugees.** *[6 Banks & Financial Institutions Assistant Programmer 2021 compact it 837 (ET: N/A)]*
 
+    Answer: **Bhasan Char — A Safe Home for Rohingya Refugees?**
+
+    **Background**
+
+    Since the military crackdown in Myanmar's Rakhine State in **August 2017**, Bangladesh has sheltered over a million forcibly displaced Rohingya, concentrated in the camps of **Ukhiya and Teknaf in Cox's Bazar**. Kutupalong became the largest refugee settlement in the world. The camps are extremely congested, built on cleared hill slopes, and highly vulnerable to landslide, fire and cyclone.
+
+    To relieve that pressure the government developed **Bhasan Char**, a silt island in the Meghna estuary off Noakhali, under the **Ashrayan-3 project**. Relocation began in **December 2020**, and the island was designed to accommodate about **100,000 people**.
+
+    **What has been built**
+
+- A **nine-foot-high, twelve-kilometre embankment** designed to withstand tidal surge, with an internal drainage and flood-protection system.
+- **120 cluster villages** of one-storey housing, with **1,440 cyclone shelters** doubling as community buildings.
+- Fresh-water supply, solar and generator power, sanitation, a hospital and health centres.
+- Schools, learning centres, mosques, a police post, playgrounds and markets.
+- Livelihood facilities — tailoring, handicraft, poultry, fishery and vegetable cultivation.
+- A **2021 memorandum of understanding** between the Government of Bangladesh and **UNHCR** established a joint framework for protection, registration and humanitarian assistance on the island.
+
+    **The case in favour**
+
+    Compared with the Cox's Bazar camps, Bhasan Char offers **purpose-built, cyclone-resistant housing** instead of bamboo-and-tarpaulin shelters on unstable slopes; **far lower population density**; **cleaner water and sanitation**; organised schooling and health care; and opportunities for skill training and small-scale livelihood. It also eases the severe environmental and social pressure on the host communities of Ukhiya and Teknaf, where forest has been cleared and local wages and prices disrupted.
+
+    **The criticism**
+
+    International rights organisations have raised persistent objections: the island's **remoteness** — it lies several hours by sea from the mainland — and its vulnerability in a region of frequent cyclones; **restrictions on freedom of movement**, with refugees unable to travel on and off the island at will; **limited livelihood options** in practice; **separation of families** between the island and the mainland camps; and questions about emergency evacuation in a severe storm. Some organisations have called for the facility to be closed altogether.
+
+    **The reality on the ground**
+
+    Take-up has fallen well short of the design figure. By **mid-2026 roughly 34,000 refugees were registered on Bhasan Char**, against a planned capacity of about 100,000, and a significant number of those relocated have subsequently left and returned to Cox's Bazar. That gap is itself the clearest evidence that infrastructure alone does not make a place a home.
+
+    **The way forward**
+
+    Guarantee **freedom of movement** between the island and the mainland; expand real income-earning opportunities rather than only training; ensure **family unity** in relocation decisions; make relocation genuinely **voluntary and informed**; maintain continuous UN and NGO presence; and sustain funding, which has declined sharply as international attention has moved elsewhere.
+
+    **Conclusion**
+
+    Bhasan Char is a substantial humanitarian investment by a developing country carrying a burden it did not create, and in physical terms it is safer and better built than the Cox's Bazar camps. But it is **shelter, not solution**. The only durable answer remains the **safe, voluntary and dignified repatriation** of the Rohingya to Myanmar with citizenship and security — and that requires sustained international pressure that has so far not materialised.
+
+    ★ Bangladesh has provided shelter; the world still owes the Rohingya a home.
+
+34. **English focus: Telecommunication in Developing Economic sector.** *[Sonali Bank Ltd. Officer IT 2021 compact it 910 (ET: N/A)]*
 
     Answer: **Telecommunications in Developing the Economic Sector**
 
@@ -1204,8 +1335,7 @@ visible immediately.
 
     ★ Roads carry goods; networks carry opportunity.
 
-31. **Write a short note on “Digital Bangladesh”** *[BOF Assistant Engineer (EEE/ME/CSE) 2021 compact it 923 (ET: N/A)]*
-
+35. **Write a short note on “Digital Bangladesh”** *[BOF Assistant Engineer (EEE/ME/CSE) 2021 compact it 923 (ET: N/A)]*
 
     Answer: **Digital Bangladesh**
 
@@ -1249,8 +1379,7 @@ visible immediately.
 
     ★ Technology becomes development only when it reaches the last citizen.
 
-32. **English: Confront the Rumors of Social Media.** *[Rupali Bank Limited Assistant Network Engineer (ANE) 2021 compact it 930 (ET: CTI)]*
-
+36. **English: Confront the Rumors of Social Media.** *[Rupali Bank Limited Assistant Network Engineer (ANE) 2021 compact it 930 (ET: CTI)]*
 
     Answer: **Confronting Rumours on Social Media**
 
@@ -1302,8 +1431,7 @@ visible immediately.
 
     ★ Verify before you amplify — one unchecked share can cost a life.
 
-33. **Some people may think that long-term imprisonment is helpful in reducing crime, and some people think that there are other options to reduce crime. Discuss both vies and your opinion with an example?** *[BSEC Assistant Director (MIS) 2021 compact it 938 (ET: IBA)]*
-
+37. **Some people may think that long-term imprisonment is helpful in reducing crime, and some people think that there are other options to reduce crime. Discuss both vies and your opinion with an example?** *[BSEC Assistant Director (MIS) 2021 compact it 938 (ET: IBA)]*
 
     Answer: **Long-term Imprisonment versus Other Approaches to Reducing Crime — Both Views and My Opinion**
 
@@ -1345,8 +1473,7 @@ visible immediately.
 
     ★ Punish the dangerous, reform the redeemable, and remove the causes of both.
 
-34. **Write an Essay: Climate change Impact in Bangladesh.** *[Janata Bank Assistant System Administrator 2021 compact it 940 (ET: N/A)]*
-
+38. **Write an Essay: Climate change Impact in Bangladesh.** *[Janata Bank Assistant System Administrator 2021 compact it 940 (ET: N/A)]*
 
     Answer: **The Impact of Climate Change on Bangladesh**
 
@@ -1389,8 +1516,7 @@ visible immediately.
 
     ★ Bangladesh contributes least to climate change and pays most for it — that is the definition of climate injustice.
 
-35. **Write a paragraph on “Post-corona Green Recovery Plans and Progress in Bangladesh” in English.** *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
-
+39. **Write a paragraph on “Post-corona Green Recovery Plans and Progress in Bangladesh” in English.** *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
 
     Answer: **Post-Corona Green Recovery Plans and Progress in Bangladesh**
 
@@ -1429,8 +1555,7 @@ visible immediately.
 
     ★ Recovery is not only returning to normal; it is choosing a better normal.
 
-36. **Write a paragraph on “Importance of Information Technology” in the economic development of Bangladesh.** *[Combined Bank Senior Officer (IT/ICT) 2019 compact it 1116 (ET: DU)]*
-
+40. **Write a paragraph on “Importance of Information Technology” in the economic development of Bangladesh.** *[Combined Bank Senior Officer (IT/ICT) 2019 compact it 1116 (ET: DU)]*
 
     Answer: **The Importance of Information Technology in the Economic Development of Bangladesh**
 
@@ -1473,8 +1598,7 @@ visible immediately.
 
     ★ Bangladesh's greatest natural resource is its young people; IT is how that resource reaches the world.
 
-37. **Focus Writing: Impact of ICT in Banking.** *[Combined Bank (HBFC and BKB) Assistant Programmer 2018 compact it 1165 (ET: N/A)]*
-
+41. **Focus Writing: Impact of ICT in Banking.** *[Combined Bank (HBFC and BKB) Assistant Programmer 2018 compact it 1165 (ET: N/A)]*
 
     Answer: **The Impact of ICT on Banking**
 
@@ -1522,159 +1646,35 @@ visible immediately.
 
     ★ Technology brought banking to the village; only security will keep it there.
 
-38. **Discuss the effects of transitioning to a renewable energy-based economy on the economy and the environment. Also discuss the challenges of this transition.** *[ICB Securities Trading Company Limited Assistant Programmer 27.06.2026 debug it (ET: N/A)]*
-
-
-    Answer: **The Effects of Transitioning to a Renewable-Energy-Based Economy**
-
-    **Introduction**
-
-    A renewable-energy transition means shifting the basis of an economy from coal, oil and gas to solar, wind, hydro, biomass and geothermal power. It is the largest industrial change since the Industrial Revolution itself, and it affects far more than electricity: it reshapes employment, trade, geopolitics and public health. The effects are substantial on both sides, and an honest discussion must set them out together.
-
-    **Environmental effects**
-
-   **Positive**
-
-- **Lower greenhouse-gas emissions**, which is the central purpose — slowing warming, sea-level rise and extreme weather.
-- **Cleaner air.** Burning coal and oil produces particulates, sulphur and nitrogen oxides that cause respiratory and heart disease; air pollution is among the largest environmental causes of premature death worldwide, and this benefit is immediate and local.
-- **Less water use.** Thermal plants consume enormous quantities of cooling water; solar and wind use almost none.
-- **No fuel extraction damage** — no mining subsidence, no oil spills, no gas flaring.
-
-   **Negative, and honestly stated**
-
-- **Land use.** Solar parks and wind farms require large areas, which competes with agriculture — a serious constraint in a country as densely populated as Bangladesh.
-- **Mining for materials.** Lithium, cobalt, nickel and rare earths are needed for batteries and turbines, and their extraction causes real environmental and social harm.
-- **Waste.** Solar panels and batteries have a limited life, and recycling systems are not yet mature.
-- **Ecological effects** of large hydro projects on rivers and fisheries, and of wind turbines on birds.
-- **Intermittency**, which requires storage or backup — and the backup is often still gas.
-
-    **Economic effects**
-
-   **Positive**
-
-- **Falling cost.** Solar and wind are now the cheapest sources of new electricity in most of the world, so the transition increasingly saves money rather than costing it.
-- **Energy security.** Domestic renewable generation reduces exposure to imported fuel and to global price shocks — a direct benefit for Bangladesh, which imports a large share of its energy.
-- **Foreign-currency saving** on fuel imports.
-- **Job creation.** Renewable energy is more labour-intensive per unit of capacity than fossil generation, with employment in manufacture, installation, operation and maintenance.
-- **New industries** in equipment manufacture, storage, grid technology and green finance.
-- **Health savings**, since reduced air pollution lowers the national healthcare burden.
-- **Trade advantage.** Export markets increasingly impose carbon requirements; green factories are becoming a condition of access rather than a bonus.
-
-   **Negative**
-
-- **High upfront capital cost**, even where lifetime cost is lower — a particular burden for a developing economy.
-- **Stranded assets.** Existing coal and gas plants may have to be retired before the end of their economic life.
-- **Job losses** in fossil-fuel industries, concentrated in specific regions and communities.
-- **Grid investment.** Variable generation requires storage, smart grids and transmission upgrades.
-- **Import dependence shifts** rather than disappearing — from fuel to equipment and critical minerals.
-- **Possible short-term tariff increases** during the investment phase.
-
-    **The idea of a "just transition"**
-
-    The costs and benefits do not fall on the same people. A coal worker who loses a job does not automatically obtain a solar job in the same district. A just transition means **retraining, relocation support and social protection** for affected workers and regions, financed deliberately rather than left to chance.
-
-    **The Bangladesh position**
-
-    Land scarcity limits large solar parks, which makes **rooftop solar, solar irrigation pumps and floating solar** particularly appropriate here. Bangladesh's experience with **solar home systems** in off-grid areas is among the largest such programmes in the world. Several planned coal plants have been cancelled, and green factory certification has become a competitive strength in garment exports. The constraints are finance, land and grid capacity — and the honest answer is that a developing country cannot fund this transition alone without the climate finance that has been promised internationally.
-
-    **Conclusion**
-
-    The renewable transition is no longer mainly an environmental argument; economics has largely settled the direction. What remains contested is **speed and fairness** — how fast a country can move without destabilising its power supply, and how the burden is shared between those who caused the problem and those who must now adapt.
-
-    ★ The cheapest energy of the future is already cheaper than the energy of the past; the hard part is getting there fairly.
-
-39. **Discuss the opportunities, employment prospects, and side effects of social media.** *[ICB Securities Trading Company Limited Assistant Programmer 27.06.2026 debug it (ET: N/A)]*
-
-
-    Answer: **Social Media — Opportunities, Employment Prospects and Side Effects**
-
-    **Introduction**
-
-    Social media refers to online platforms on which users create and share content and build networks — Facebook, YouTube, Instagram, TikTok, LinkedIn, X and WhatsApp among them. In Bangladesh, where internet subscriptions reached roughly **136 million by mid-2026** and the great majority are mobile, social media is for most users effectively synonymous with the internet itself. It has become simultaneously a marketplace, a newspaper, a classroom and a public square — with the strengths and the dangers of each.
-
-    **Opportunities**
-
-- **Communication and connection** across distance at almost no cost, which matters enormously in a country with millions of migrant workers abroad.
-- **Information and awareness.** Health advice, weather warnings, public-service announcements and disaster information reach people faster than any broadcast schedule.
-- **Learning.** Free tutorials, skill courses, language learning and professional communities.
-- **A voice for ordinary citizens.** Corruption exposed, injustices documented, consumer complaints answered because they became public.
-- **Business reach.** A small producer can reach a national market without a shop, a distributor or an advertising budget.
-- **Disaster response.** Rescue coordination, missing-person tracing and relief fundraising after floods and cyclones.
-- **Culture and identity.** Bangla-language content, music, literature and art reaching audiences worldwide.
-
-    **Employment prospects**
-
-| Role | What it involves |
-|---|---|
-| **Digital marketer / social media manager** | running pages, campaigns and paid advertising for businesses |
-| **Content creator** | YouTube, TikTok and Facebook video, with advertising and sponsorship income |
-| **F-commerce entrepreneur** | selling directly through a Facebook page — a very low-cost way to start a business |
-| **Graphic designer, video editor, copywriter** | the production work behind every page and campaign |
-| **Community manager, customer support** | handling enquiries and complaints on social channels |
-| **Data and analytics specialist** | measuring reach, conversion and audience behaviour |
-| **Influencer marketing** | brand partnerships and endorsements |
-| **Freelancing** | selling all of the above services to overseas clients and earning foreign currency |
-
-    **F-commerce deserves particular mention in the Bangladesh context.** Tens of thousands of small businesses — a strikingly large proportion of them run by women from home — operate entirely through Facebook pages. For many, it is the first economic activity they have been able to undertake independently.
-
-    **Side effects**
-
-- **Misinformation and rumour**, which in Bangladesh have repeatedly triggered communal violence and mob killings.
-- **Addiction and lost time**, with measurable effects on study and productivity.
-- **Mental health harm** — anxiety, depression and low self-esteem driven by constant comparison, documented most strongly among adolescents.
-- **Cyber bullying and harassment**, which fall disproportionately on women and drive them out of online spaces.
-- **Privacy loss and data exploitation**, as detailed behavioural profiles are collected and sold.
-- **Cyber crime** — fraud, blackmail, fake accounts, image manipulation and now deepfakes.
-- **Polarisation**, as algorithms reward outrage and enclose users in echo chambers.
-- **Physical health effects** — poor sleep, sedentary behaviour and eye strain.
-- **Erosion of face-to-face relationships** within families.
-
-    **Finding the balance**
-
-- **For the individual:** set time limits, verify before sharing, guard privacy settings, and curate the feed deliberately.
-- **For parents and schools:** supervision, and **digital literacy taught as a subject**, not left to chance.
-- **For platforms:** algorithmic transparency, faster action on harassment and coordinated manipulation, and clear labelling of AI-generated content.
-- **For the state:** proportionate law aimed at manipulation and incitement rather than at criticism, plus investment in media literacy.
-
-    **Conclusion**
-
-    Social media is neither a blessing nor a curse in itself; it is an amplifier. It magnifies enterprise and opportunity for those who use it deliberately, and magnifies rumour, addiction and harm for those who are used by it. The decisive variable is not the technology but the literacy of the person holding the phone.
-
-    ★ Social media rewards the user with a purpose and punishes the one without.
-
-40. **Write an essay on: Job prospects in the age of Artificial Intelligence** *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
-
-   Answer:
-
-   **Job Prospects in the Age of Artificial Intelligence**
-
-   Artificial Intelligence (AI) is changing how the world works faster than any technology before it. From banking and healthcare to software development and customer service, AI tools can now write text, analyze huge datasets, and automate routine tasks. This rapid shift has raised an important question: will AI destroy jobs, or will it create new opportunities?
-
-   The honest answer is that AI is doing both—it is replacing repetitive tasks while creating high demand for new kinds of work. Jobs that rely purely on routine data entry, basic customer queries, or simple manual reporting are shrinking. However, AI is also generating millions of roles that did not exist a decade ago, such as Machine Learning Engineers, Data Scientists, AI Ethics Specialists, Prompt Engineers, and Cloud Security Architects. In sectors like banking and IT, organizations need skilled professionals who can build, audit, and safely integrate AI tools into daily operations.
-
-   At the same time, AI acts as a productivity multiplier for existing workers. A software developer using AI coding assistants can build and test applications faster. A doctor using AI diagnostics can spot diseases earlier. Rather than replacing humans completely, AI often replaces *tasks*—freeing people to focus on critical thinking, creativity, leadership, and human empathy, which machines cannot replicate.
-
-   To succeed in this new era, continuous learning and reskilling are essential. Job seekers must pair strong core skills—such as problem-solving, communication, and domain knowledge—with practical AI literacy. Governments and universities also play a vital role by updating curricula and offering technical training.
-
-   In conclusion, the age of Artificial Intelligence does not mean the end of human employment. Those who adapt, learn to work alongside AI, and focus on uniquely human strengths will find stronger and more rewarding career prospects than ever before.
-
-41. **Write an essay on: Impacts of Cashless Society** *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
-
-   Answer:
-
-   **Impacts of Cashless Society**
-
-   A cashless society is an economy where financial transactions are carried out digitally—using mobile banking, debit and credit cards, QR codes, and online transfers—instead of physical banknotes and coins. With the rapid growth of smartphones, internet banking, and services like bKash, Nagad, and Bangla QR, Bangladesh and the rest of the world are moving steadily toward cashless payments.
-
-   This shift brings major benefits to both citizens and the economy. First, digital payments are fast and convenient; people can pay utility bills, buy groceries, and transfer money in seconds from home. Second, a cashless system improves transparency. Because every digital transaction leaves a clear electronic record, it helps reduce corruption, tax evasion, and money laundering. Third, banks and governments save huge sums of money that would otherwise be spent printing, transporting, and securing paper currency.
-
-   However, moving away from cash also creates serious challenges. Cybersecurity risks—such as phishing, account hacking, and digital fraud—can hurt users if strong security measures are missing. Moreover, people in rural areas, elderly citizens, and those without smartphones or reliable internet may feel excluded from the financial system. Technical outages or server downtime can also temporarily halt everyday trade.
-
-   To build a safe and inclusive cashless society, strong cybersecurity, low transaction fees, reliable internet access, and widespread financial literacy are essential. When handled carefully, a cashless economy makes financial services faster, cleaner, and more accessible for everyone.
-
 ## English Grammar (30)
 
-1. **Answer the following questions.** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1463 (ET: N/A)], [ENGLISH, Subject Code: 102, Marks: 40 - Passport Office Assistant Programmer 2024 (ET: N/A)]*
+### Previous Year Questions (30)
+
+1. **Write only the correct answers:** *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
+   a) Choose the correct option: By the time we arrived, the film _________ (started / had started / has started)
+   b) Fill in the blank with the correct preposition: She is good _________ solving problems.
+   c) Correct the error: Neither the teacher nor the students was present
+   d) Write the noun form of "decide"
+   e) Choose the correct option: I wish I _________ taller. (am / were / will be)
+   f) Choose the correct option: Hardly _________ the station when the train left. (I had reached / had I reached / I reached)
+   g) Change to passive voice: Someone has stolen my bicycle.
+   h) Change to indirect speech: She said to me, "Will you help me tomorrow?"
+   i) Choose the word closest in meaning to "meticulous" (careless / extremely careful / quick / angry)
+   j) Combine into one sentence using "despite": It was raining heavily. They continued the match.
+
+   Answer:
+   - **a)** `had started` *(Past perfect is used for an action completed before another past action: "By the time we arrived...")*
+   - **b)** `at` *("good at" is used for skills and abilities)*
+   - **c)** `Neither the teacher nor the students were present.` *(With "neither...nor", the verb agrees with the nearer subject "students")*
+   - **d)** `decision`
+   - **e)** `were` *(Subjunctive mood is used after "I wish" for unreal present situations)*
+   - **f)** `had I reached` *(Inversion is required when "Hardly" starts a sentence)*
+   - **g)** `My bicycle has been stolen.` *(Omit the vague agent "someone" in passive voice)*
+   - **h)** `She asked me if I would help her the next day.` *(Or "whether I would help her the following day")*
+   - **i)** `extremely careful`
+   - **j)** `Despite the heavy rain, they continued the match.` *(Or "Despite raining heavily, they continued the match.")*
+
+2. **Answer the following questions.** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1463 (ET: N/A)], [ENGLISH, Subject Code: 102, Marks: 40 - Passport Office Assistant Programmer 2024 (ET: N/A)]*
 (a) Rangu Mia saw Alta Begum and Bedena Begum (discuss) _____ a funny thing. [Use the right form of verb in bracket]
 (b) It was long gap since they (meet) _____ each other. [Use the right form of verb in bracket]
 (c) He uttered something in his speech and it was disappointing. (Make it complex)
@@ -1685,7 +1685,6 @@ visible immediately.
 (h) Make a meaningful sentence with “By leaps and bounds”
 (i) The man disturbed me and said “I am sorry _____ disturbing you”. (Use a preposition)
 (j) The baby is crying. (Make it passive)
-
 
    Answer:
 
@@ -1733,10 +1732,9 @@ positive    : Why do you not like train journey as much as bus journey?
 - Other common **intransitive verbs with no passive:** sleep, die, arrive, happen, come, go, rise, laugh.
 - In a transformation question, **change only what the instruction asks for.** Keep the tense, the meaning and the rest of the wording intact.
 
-2. **(d) Correct the sentence:** *[NPCBL Sub Assistant Engineer: Cyber Security Analyst Date: 11 July 2026 (ET: N/A)]*
+3. **(d) Correct the sentence:** *[NPCBL Sub Assistant Engineer: Cyber Security Analyst Date: 11 July 2026 (ET: N/A)]*
 i. "He doesn't know anything about computers."
 ii. The data were collected and it were analyzed carefully.
-
 
    Answer:
 
@@ -1777,8 +1775,7 @@ curriculum -> curricula bacterium -> bacteria      thesis -> theses
 - **Always check whether a sentence is already correct.** Many "correct the sentence" questions include one that needs no change.
 - Keep **one subject–verb–pronoun agreement** running through the whole sentence; the error here was the switch halfway.
 
-3. **Fill in the blank: The scientist looked _______ the microscope.** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1368 (ET: BUET)]*
-
+4. **Fill in the blank: The scientist looked _______ the microscope.** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1368 (ET: BUET)]*
 
    Answer: **through** — *The scientist looked **through** the microscope.*
 
@@ -1811,7 +1808,7 @@ look through a microscope / telescope / window / keyhole
 - *Look into* would mean the scientist was **investigating** the microscope itself, not using it. The context — a scientist at work — makes *through* the only sensible choice.
 - A useful memory line: *You look **at** a thing, look **for** a lost thing, look **after** a person, look **into** a problem, and look **through** a lens.*
 
-4. **Rewrite the following sentences using the instruction given in the brackets:** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1358 (ET: N/A)]*
+5. **Rewrite the following sentences using the instruction given in the brackets:** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1358 (ET: N/A)]*
  * (a) She explained the matter. [Correct the sentence]
  * (b) Between the mostly popular drinks are coffee and tea. [Correct the sentence]
  * (c) I like (cook). [Use the right form of the verb]
@@ -1822,7 +1819,6 @@ look through a microscope / telescope / window / keyhole
  * (h) It is said that she is a spy. [Make it active]
  * (i) He said to me, "Please wait here till I return". [Turn it into indirect speech]
  * (ii) She did not listen to me. [Rewrite by using the idiom "turn a deaf ear"]
-
 
    Answer:
 
@@ -1878,7 +1874,7 @@ passive : I was made TO DO the work by him.
 - **Between vs among** is a favourite examination point: *between* for two, *among* for more than two.
 - In indirect speech, remember the **three changes**: reporting verb, pronouns/time-place words, and tense back-shift.
 
-5. **Rewrite the following sentences and use the idiom as directed:** *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 compact it 1348 (ET: N/A)]*
+6. **Rewrite the following sentences and use the idiom as directed:** *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 compact it 1348 (ET: N/A)]*
  * (a) The cost of all these articles have risen. [Correct the sentence]
  * (b) The film is definitely worth to see. [Correct the sentence]
  * (c) Light alternates-darkness. [Fill in the blank with an appropriate preposition] *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 compact it 1349 (ET: N/A)]*
@@ -1889,7 +1885,6 @@ passive : I was made TO DO the work by him.
  * (h) Our goal has been achieved. [Make it active] *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 compact it 1349 (ET: N/A)]*
  * (i) Amzad said to me, "I shall be grateful if you help me." [Turn into indirect speech] *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 compact it 1349 (ET: N/A)]*
  * (j) Make a sentence with the idiom: 'in respect of' *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 compact it 1349 (ET: N/A)]*
-
 
    Answer:
 
@@ -1945,8 +1940,7 @@ I have been knowing him for a long time. wrong (stative verb)
 - **Subject–verb agreement** is the single most tested grammar point here. Always find the **head noun** of the subject and ignore everything in between.
 - **Prepositions after verbs must be memorised as pairs:** *based on, alternate with, endowed with, devoted to, proficient in, deprived of, famous for*.
 
-6. **what is the verb of habit?** *[PGCB Assistant Engineer (CSE) 17.05.2024 compact it 401 (ET: BUET)]*
-
+7. **what is the verb of habit?** *[PGCB Assistant Engineer (CSE) 17.05.2024 compact it 401 (ET: BUET)]*
 
    Answer: The verb form of **habit** is **habituate**.
 
@@ -1982,8 +1976,7 @@ habitat    -> inhabit    -> inhabitant   (a place where something lives)
 
 - **A related exam point:** *habituate* describes forming a habit, while **"a creature of habit"** describes a person who likes routine.
 
-7. **Correct the sentence : He joined army** *[PGCB Assistant Engineer (CSE) 17.05.2024 compact it 402 (ET: BUET)]*
-
+8. **Correct the sentence : He joined army** *[PGCB Assistant Engineer (CSE) 17.05.2024 compact it 402 (ET: BUET)]*
 
    Answer: **He joined the army.**
 
@@ -2021,8 +2014,7 @@ incorrect : He joined army.
 
 - **Common mistake:** assuming that because *army* is a general word, it needs no article. The test is not generality — it is whether the thing is **unique in context**, and a country has only one army.
 
-8. **Write sentence with meaning from the following phrase and idioms: Break the ice, A pain in the neck, Fit as a fiddle, Burn bridges, So far so good** *[Sheikh Kamal IT Training & Incubation Center Assistant Programmer/Instructor 04.08.2023 compact it 599 (ET: N/A)]*
-
+9. **Write sentence with meaning from the following phrase and idioms: Break the ice, A pain in the neck, Fit as a fiddle, Burn bridges, So far so good** *[Sheikh Kamal IT Training & Incubation Center Assistant Programmer/Instructor 04.08.2023 compact it 599 (ET: N/A)]*
 
    Answer: Each idiom with its meaning and a sentence.
 
@@ -2078,8 +2070,7 @@ We have completed the first sprint of development; so far, so good.
 - **Punctuation note:** it is usually written *so far, so good* with a comma, and it works as a complete answer on its own.
 - **Exam tip:** write the **meaning first**, then a sentence in which the context makes that meaning obvious. A sentence that merely contains the words earns no marks.
 
-9. **Change right sentence compund, intrrogative, exclamatory** *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 compact it 508 (ET: N/A)]*
-
+10. **Change right sentence compund, intrrogative, exclamatory** *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 compact it 508 (ET: N/A)]*
 
    Answer: Examples of each sentence type, with the rule for forming it.
 
@@ -2134,8 +2125,7 @@ What + a/an + adjective + noun + subject + verb ! ->  What a cold day it is!
 
 - **Points to note:** in transformation, the **meaning must not change** — only the form. And the final punctuation mark must change with the form: **? for interrogative, ! for exclamatory.**
 
-10. **Preposition: 2** *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 compact it 508 (ET: N/A)]*
-
+11. **Preposition: 2** *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 compact it 508 (ET: N/A)]*
 
    Answer: Two sentences using prepositions after adjectives.
 
@@ -2170,8 +2160,7 @@ superior TO, inferior TO, senior TO, junior TO   - never "than"
 
 - **Points to note:** when a question simply says "Preposition: 2", write **full sentences** showing the preposition in use, and choose pairs you are certain about. Memorise these pairs as **single units** — *proficient-in*, *devoted-to* — rather than as two separate words.
 
-11. **Sentence correction: 2** *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 compact it 508 (ET: N/A)]*
-
+12. **Sentence correction: 2** *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 compact it 508 (ET: N/A)]*
 
    Answer: Two corrected sentences with the rule for each.
 
@@ -2220,8 +2209,57 @@ correct   : He gave me a piece of advice.
 
 - **Points to note:** the two rules here — **subject–verb agreement** and **countable vs uncountable** — between them account for a large share of the "correct the sentence" marks in these papers.
 
-12. **English Transformation of Sentence (Voice change, Simple to complex, Superlative to comparative etc)** *[NSDA Assistant Programmer Date: 04-03-2022 compact it 658 (ET: N/A)]*
+13. **Correct the following sentence: (a) He is very popular among the villagers. (b) My father was died in 1995 (c) Give me a hot cup of tea. (d) Rifat will visit us recently. (e) My best friend had left this town last Sunday.** *[Software Assistant Programmer 13.10.2022 compact it 712 (ET: N/A)]*
 
+   Answer:
+
+| Part | Corrected sentence |
+|---|---|
+| (a) | He is very popular **with** the villagers. |
+| (b) | My father **died** in 1995. |
+| (c) | Give me **a cup of hot tea**. |
+| (d) | Rifat will visit us **soon**. *(or: Rifat **visited** us recently.)* |
+| (e) | My best friend **left** this town last Sunday. |
+
+   **The rule behind each correction**
+
+   **(a) popular with, not among.** The fixed collocation for being liked by people is *popular **with***. (*Popular among* is occasionally used for a group considered as a whole, but *with* is the standard and safest answer.) Note also *angry **with** a person*, *pleased **with***, *familiar **with***.
+
+   **(b) died, not was died.** *Die* is an **intransitive** verb, so it has no passive form. *Was died* is impossible.
+
+```
+My father died in 1995.             correct
+My father was died in 1995.         WRONG
+My father is dead.                  correct - "dead" is an adjective
+My father has been dead since 1995. correct
+```
+
+   Other verbs that never take a passive: *happen, occur, arrive, come, go, sleep, rise, appear*.
+
+   **(c) a cup of hot tea.** The adjective must sit next to the noun it actually describes. **The tea is hot, not the cup** — so *hot* belongs before *tea*. This error is called a **misplaced modifier**.
+
+```
+Give me a hot cup of tea.    the CUP is hot - wrong meaning
+Give me a cup of hot tea.    the TEA is hot - correct
+```
+
+   Compare the classic pair: *a glass of cold water*, not *a cold glass of water*.
+
+   **(d) Tense and adverb must agree.** **Recently** refers to the **near past**, so it cannot go with the future *will visit*. Two consistent repairs exist — change the adverb (*will visit us **soon***) or change the tense (*Rifat **visited** us recently*).
+
+   **(e) left, not had left.** The **past perfect is used only when there are two past actions** and one must be shown as earlier. Here there is a single past event with a definite time marker (*last Sunday*), so the **past simple** is correct.
+
+```
+with a definite past time  ->  past simple
+   My friend left this town last Sunday.
+with an earlier past action ->  past perfect
+   My friend had left this town before I arrived.
+```
+
+- **Points to note:** three of these five errors are **tense-and-time-word mismatches**. Always check that the adverb of time (*yesterday, recently, soon, last Sunday, since, already*) agrees with the tense.
+- The others are a **wrong preposition** and a **misplaced adjective** — the two other error types these papers test most.
+
+14. **English Transformation of Sentence (Voice change, Simple to complex, Superlative to comparative etc)** *[NSDA Assistant Programmer Date: 04-03-2022 compact it 658 (ET: N/A)]*
 
    Answer: One worked example of each transformation.
 
@@ -2278,8 +2316,7 @@ Positive    : No other city in Bangladesh is as big as Dhaka.
 - **Points to note:** the commonest error in degree transformation is forgetting **"other"**. *Iron is more useful than any metal* would wrongly include iron itself in the comparison.
 - In every transformation the **meaning must stay exactly the same**; only the structure changes.
 
-13. **Right forms of verb.** *[NSDA Assistant Maintenance Engineer Date: 04-03-2022 compact it 659 (ET: N/A)]*
-
+15. **Right forms of verb.** *[NSDA Assistant Maintenance Engineer Date: 04-03-2022 compact it 659 (ET: N/A)]*
 
    Answer:
 
@@ -2322,8 +2359,7 @@ Not only the players but also the coach WAS praised.
 - **Points to note:** compare the proximity rule with **"both … and"**, which always takes a **plural** verb — *Both the teacher and the students **are** present.*
 - Verb-form questions almost always hinge on a **signal word**: *before/after* → perfect tense; *if* → conditional; *since/for* → present perfect; *yesterday/ago* → past simple.
 
-14. **Use the correct form of verbs within brackets: (a) Medha walks fast lest she (be) late. (b) Why you (not attend) the meeting yesterday? (c) You had better (to speak) the truth. (d) The poor (to be) born to suffer. (e) The rose (call) the queen of all flowers.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 compact it 669 (ET: N/A)]*
-
+16. **Use the correct form of verbs within brackets: (a) Medha walks fast lest she (be) late. (b) Why you (not attend) the meeting yesterday? (c) You had better (to speak) the truth. (d) The poor (to be) born to suffer. (e) The rose (call) the queen of all flowers.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 compact it 669 (ET: N/A)]*
 
    Answer:
 
@@ -2377,59 +2413,7 @@ The blind, the deaf, the young, the old, the educated - all plural.
 - **Points to note:** three of these five answers depend on spotting a **trigger word** — *lest*, *had better*, *the + adjective*. Learning the trigger is more useful than learning the sentence.
 - **Translation trap:** in Bangla *lest* is often rendered with a negative ("পাছে ... না হয়"), which is exactly why candidates wrongly insert *not* in English.
 
-15. **Correct the following sentence: (a) He is very popular among the villagers. (b) My father was died in 1995 (c) Give me a hot cup of tea. (d) Rifat will visit us recently. (e) My best friend had left this town last Sunday.** *[Software Assistant Programmer 13.10.2022 compact it 712 (ET: N/A)]*
-
-
-   Answer:
-
-| Part | Corrected sentence |
-|---|---|
-| (a) | He is very popular **with** the villagers. |
-| (b) | My father **died** in 1995. |
-| (c) | Give me **a cup of hot tea**. |
-| (d) | Rifat will visit us **soon**. *(or: Rifat **visited** us recently.)* |
-| (e) | My best friend **left** this town last Sunday. |
-
-   **The rule behind each correction**
-
-   **(a) popular with, not among.** The fixed collocation for being liked by people is *popular **with***. (*Popular among* is occasionally used for a group considered as a whole, but *with* is the standard and safest answer.) Note also *angry **with** a person*, *pleased **with***, *familiar **with***.
-
-   **(b) died, not was died.** *Die* is an **intransitive** verb, so it has no passive form. *Was died* is impossible.
-
-```
-My father died in 1995.             correct
-My father was died in 1995.         WRONG
-My father is dead.                  correct - "dead" is an adjective
-My father has been dead since 1995. correct
-```
-
-   Other verbs that never take a passive: *happen, occur, arrive, come, go, sleep, rise, appear*.
-
-   **(c) a cup of hot tea.** The adjective must sit next to the noun it actually describes. **The tea is hot, not the cup** — so *hot* belongs before *tea*. This error is called a **misplaced modifier**.
-
-```
-Give me a hot cup of tea.    the CUP is hot - wrong meaning
-Give me a cup of hot tea.    the TEA is hot - correct
-```
-
-   Compare the classic pair: *a glass of cold water*, not *a cold glass of water*.
-
-   **(d) Tense and adverb must agree.** **Recently** refers to the **near past**, so it cannot go with the future *will visit*. Two consistent repairs exist — change the adverb (*will visit us **soon***) or change the tense (*Rifat **visited** us recently*).
-
-   **(e) left, not had left.** The **past perfect is used only when there are two past actions** and one must be shown as earlier. Here there is a single past event with a definite time marker (*last Sunday*), so the **past simple** is correct.
-
-```
-with a definite past time  ->  past simple
-   My friend left this town last Sunday.
-with an earlier past action ->  past perfect
-   My friend had left this town before I arrived.
-```
-
-- **Points to note:** three of these five errors are **tense-and-time-word mismatches**. Always check that the adverb of time (*yesterday, recently, soon, last Sunday, since, already*) agrees with the tense.
-- The others are a **wrong preposition** and a **misplaced adjective** — the two other error types these papers test most.
-
-16. **Fill in the gap with appropriate preposition: A Citizen enjoys a lot of rights in times of peace. But sometimes he has to give (a) _____ some of his rights and privileges voluntarily in order (b) _____ keep the independence of his country secure. When his country is (c) _____ war his only duty is to switch (d) _____ all his efforts to the defense of his country.** *[BOF Assistant Programmer 2022 compact it 735 (ET: MIST)]*
-
+17. **Fill in the gap with appropriate preposition: A Citizen enjoys a lot of rights in times of peace. But sometimes he has to give (a) _____ some of his rights and privileges voluntarily in order (b) _____ keep the independence of his country secure. When his country is (c) _____ war his only duty is to switch (d) _____ all his efforts to the defense of his country.** *[BOF Assistant Programmer 2022 compact it 735 (ET: MIST)]*
 
    Answer:
 
@@ -2465,8 +2449,7 @@ at war   at peace   at rest   at work   at play   at home   at sea
 - **A gap-filling passage is about collocation, not meaning alone.** Read the whole sentence first, decide which **fixed phrase** is being tested, then fill the gap.
 - **Phrasal verbs with *give* and *switch*** are among the most tested in these papers. Learn them in sets, with one example each, rather than one at a time.
 
-17. **I had a talk with him. Write the name of 'parts of speech' of the underlined word.** *[BWMRI Assistant Maintenance Engineer 2022 compact it 736 (ET: N/A)]*
-
+18. **I had a talk with him. Write the name of 'parts of speech' of the underlined word.** *[BWMRI Assistant Maintenance Engineer 2022 compact it 736 (ET: N/A)]*
 
    Answer: In *"I had a **talk** with him"*, the word **talk** is a **noun**.
 
@@ -2506,8 +2489,7 @@ It was a TALK show.             -> adjective (describes "show")
 - **The pattern to remember:** *have/take/give + a + noun* is extremely common in English — *have a talk, take a walk, have a look, give a push, take a rest, have a swim*. In every one of these the second word is a **noun**, not a verb.
 - **The eight parts of speech:** noun, pronoun, verb, adjective, adverb, preposition, conjunction, interjection.
 
-18. **Fill in the blanks with appropriate phrase; “He refused to attend the meeting _____ his illness.** *[BWMRI Assistant Maintenance Engineer 2022 compact it 736 (ET: N/A)]*
-
+19. **Fill in the blanks with appropriate phrase; “He refused to attend the meeting _____ his illness.** *[BWMRI Assistant Maintenance Engineer 2022 compact it 736 (ET: N/A)]*
 
    Answer: **because of** — *He refused to attend the meeting **because of** his illness.*
    (Equally correct: *on account of*, *owing to*, *due to*.)
@@ -2539,8 +2521,7 @@ because of  + NOUN             ->  He refused because of his illness.
 
 - **Points to note:** check what **follows the gap**. Noun → use *because of / owing to / on account of*. Subject + verb → use *because / since / as*.
 
-19. **Fill in the blank: I count _____ your help.** *[BWMRI Assistant Maintenance Engineer 2022 compact it 736 (ET: N/A)]*
-
+20. **Fill in the blank: I count _____ your help.** *[BWMRI Assistant Maintenance Engineer 2022 compact it 736 (ET: N/A)]*
 
    Answer: **on** — *I count **on** your help.* (*Count upon* is also correct and slightly more formal.)
 
@@ -2576,8 +2557,7 @@ bank ON                reckon ON              trust IN
 - **Common mistake:** writing *count **in** your help* or *depend **of***. The preposition for all the "rely" verbs is **on**, never *in* or *of*.
 - *Count* in its plain sense means to say numbers in order or to total something up; the meaning "rely" exists **only** with *on/upon*.
 
-20. **Write the passive voice of “Did you do the sum?”** *[BWMRI Assistant Maintenance Engineer 2022 compact it 736 (ET: N/A)]*
-
+21. **Write the passive voice of “Did you do the sum?”** *[BWMRI Assistant Maintenance Engineer 2022 compact it 736 (ET: N/A)]*
 
    Answer: **Was the sum done by you?**
 
@@ -2618,8 +2598,7 @@ Passive : Was   the sum   done   by you ?
 - **Common mistake:** keeping the auxiliary *did* — *"Did the sum done by you?"* is wrong. In the passive, *did* disappears and its tense is carried by **was/were**.
 - With a *wh*-question, the *wh*-word stays at the front: *Why was the sum done by you?*
 
-21. **Filling the gaps with appropriate word: a) I started _____ Chattogram. b) She has no ability _____ painting. c) Every member of my _____ family d) They as well as he _____ wrong. e) Time and tide _____ for none.** *[BOF Assistant Engineer (EEE/ME/CSE) 2021 compact it 923 (ET: N/A)]*
-
+22. **Filling the gaps with appropriate word: a) I started _____ Chattogram. b) She has no ability _____ painting. c) Every member of my _____ family d) They as well as he _____ wrong. e) Time and tide _____ for none.** *[BOF Assistant Engineer (EEE/ME/CSE) 2021 compact it 923 (ET: N/A)]*
 
    Answer:
 
@@ -2665,8 +2644,7 @@ They AND he ARE wrong.                 ("and" really joins -> plural)
 
 - **Points to note:** (d) is one of the most frequently tested agreement rules in these papers. Remember — **"and" makes a compound subject; "as well as" does not.**
 
-22. **২. Which one is collective noun? (a) Boy (b) Wood (c) Herd (d) Infancy** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 compact it 942 (ET: N/A)]*
-
+23. **২. Which one is collective noun? (a) Boy (b) Wood (c) Herd (d) Infancy** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 compact it 942 (ET: N/A)]*
 
    Answer: **(c) Herd** is the collective noun.
 
@@ -2712,8 +2690,7 @@ a LIBRARY of books      a CHOIR of singers       a CLASS of students
 
 - **A grammar point worth adding:** a collective noun takes a **singular** verb when the group acts as one body (*The jury **has** reached a verdict*), and a **plural** verb when the members act individually (*The jury **are** divided in their opinion*).
 
-23. **৫. Fill in the Gap: (a) I am sorry _____ the mistake. (b) _____ his being innocent of the crime, the judge sentenced him to one year imprison.** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 compact it 943 (ET: N/A)]*
-
+24. **৫. Fill in the Gap: (a) I am sorry _____ the mistake. (b) _____ his being innocent of the crime, the judge sentenced him to one year imprison.** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 compact it 943 (ET: N/A)]*
 
    Answer:
 
@@ -2757,8 +2734,7 @@ correct : Despite his illness / In spite of his illness / Although he was ill
 - **Note on the sentence itself:** the printed wording *"one year imprison"* should read *"one year's imprisonment"* — *imprison* is a verb, and the noun is *imprisonment*.
 - **Points to note:** the test in every such gap is **what follows it** — a noun or -ing form needs a preposition; a subject + verb needs a conjunction.
 
-24. **৬. Fill in the Gap with appropriate articles: (a) Football is (a) _____ popular game in our country. (b) Money cannot buy (a) _____ happiness.** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 compact it 943 (ET: N/A)]*
-
+25. **৬. Fill in the Gap with appropriate articles: (a) Football is (a) _____ popular game in our country. (b) Money cannot buy (a) _____ happiness.** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 compact it 943 (ET: N/A)]*
 
    Answer:
 
@@ -2804,8 +2780,7 @@ THE water in this well is not safe to drink.
 
 - **Common mistake:** putting *the* before abstract nouns such as *honesty, beauty, happiness, education* when they are meant generally. **A general abstract noun takes no article.**
 
-25. **২. How did you do it? (Change the Voice)** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 945 (ET: N/A)]*
-
+26. **২. How did you do it? (Change the Voice)** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 945 (ET: N/A)]*
 
    Answer: **How was it done by you?**
 
@@ -2842,8 +2817,7 @@ Passive : How    was      it     done   by you ?
 - **Common mistake:** writing *"How did it done by you?"* The auxiliary *did* disappears in the passive; its tense is carried by **was/were**.
 - Note that *How* is an adverb here asking about manner, so it simply stays where it is — only the verb structure changes.
 
-26. **৪. Which sentence is correct?** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 945 (ET: N/A)]*
-
+27. **৪. Which sentence is correct?** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 945 (ET: N/A)]*
 
    Answer: *The question paper does not list the options, so the particular sentences being compared cannot be reproduced. Below is the model answer with the rule it tests, plus the sentence-correction rules that this kind of question draws on most often.*
 
@@ -2888,8 +2862,7 @@ Step 4 : pick the only option with no error at all
 
 - **Points to note:** more than half of all "which sentence is correct" questions in these papers turn on **subject–verb agreement**. Master that one rule and most of the marks follow.
 
-27. **৭. I saw _____ one eyed man.** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 945 (ET: N/A)]*
-
+28. **৭. I saw _____ one eyed man.** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 945 (ET: N/A)]*
 
    Answer: **a** — *I saw **a** one-eyed man.*
 
@@ -2925,8 +2898,7 @@ an honest officer   BUT   a horse
 - **A spelling point in the same sentence:** when two words act together as an adjective before a noun, they are **hyphenated** — *a one-eyed man*, *a ten-year-old boy*, *a well-known writer*.
 - **Common mistake:** choosing *an* by looking at the first letter. Say the word aloud first; the **first sound** decides the article.
 
-28. **৮. What's the time _____ your watch?** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 945 (ET: N/A)]*
-
+29. **৮. What's the time _____ your watch?** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 945 (ET: N/A)]*
 
    Answer: **by** — *What's the time **by** your watch?*
 
@@ -2968,8 +2940,7 @@ BY an instrument         : by my watch
 - **Common mistake:** writing *"in your watch"* or *"on your watch"*. The idiomatic answer is **by**.
 - Note the related idiom **"on my watch"**, which means "during the time I was in charge" — a completely different meaning.
 
-29. **১০. Since we grow the locally, we need not to _____ it.** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 945 (ET: N/A)]*
-
+30. **১০. Since we grow the locally, we need not to _____ it.** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 945 (ET: N/A)]*
 
    Answer: **import** — *Since we grow it locally, we need not **import** it.*
 
@@ -3012,35 +2983,12 @@ wrong    : He need not to go.     /   He does not need go.
 - **Related trade vocabulary worth knowing:** *trade deficit* (imports exceed exports), *trade surplus* (the reverse), *balance of trade*, *tariff*, *quota*, *duty-free*, *self-sufficient*.
 - The sentence also makes an economics point: a country that is **self-sufficient** in a product does not need to import it and can save foreign currency.
 
-30. **Write only the correct answers:** *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
-   a) Choose the correct option: By the time we arrived, the film _________ (started / had started / has started)
-   b) Fill in the blank with the correct preposition: She is good _________ solving problems.
-   c) Correct the error: Neither the teacher nor the students was present
-   d) Write the noun form of "decide"
-   e) Choose the correct option: I wish I _________ taller. (am / were / will be)
-   f) Choose the correct option: Hardly _________ the station when the train left. (I had reached / had I reached / I reached)
-   g) Change to passive voice: Someone has stolen my bicycle.
-   h) Change to indirect speech: She said to me, "Will you help me tomorrow?"
-   i) Choose the word closest in meaning to "meticulous" (careless / extremely careful / quick / angry)
-   j) Combine into one sentence using "despite": It was raining heavily. They continued the match.
-
-   Answer:
-   - **a)** `had started` *(Past perfect is used for an action completed before another past action: "By the time we arrived...")*
-   - **b)** `at` *("good at" is used for skills and abilities)*
-   - **c)** `Neither the teacher nor the students were present.` *(With "neither...nor", the verb agrees with the nearer subject "students")*
-   - **d)** `decision`
-   - **e)** `were` *(Subjunctive mood is used after "I wish" for unreal present situations)*
-   - **f)** `had I reached` *(Inversion is required when "Hardly" starts a sentence)*
-   - **g)** `My bicycle has been stolen.` *(Omit the vague agent "someone" in passive voice)*
-   - **h)** `She asked me if I would help her the next day.` *(Or "whether I would help her the following day")*
-   - **i)** `extremely careful`
-   - **j)** `Despite the heavy rain, they continued the match.` *(Or "Despite raining heavily, they continued the match.")*
-
 ## Translation (20)
+
+### Previous Year Questions (20)
 
 1. **Translate the following passage into English:**
 "এক কুখ্যাত চোর একটি আঙুর ক্ষেতের পাশ দিয়ে যাচ্ছিল। উঁচুতে ঝুলানো আঙুর দেখে সে তা খাওয়ার চেষ্টা করল, কিন্তু বারবার চেষ্টা করেও ব্যর্থ হলো। অবশেষে সে হতাশ হয়ে চলে গেল। যাওয়ার সময় বলল, আঙুরগুলো আসলেও টক।" *[Officer (IT) 31 Jul 2026 bscs 01 (ET: N/A)]*
-
 
     Answer: **A notorious thief was passing by a vineyard. Seeing the grapes hanging high up, he tried to eat them, but failed despite repeated attempts. At last he went away in disappointment, saying as he left that the grapes were really sour.**
 
@@ -3072,758 +3020,7 @@ wrong    : He need not to go.     /   He does not need go.
 
 - **Points to note:** translate the **sense**, not the words. Keeping the Bangla word order (*"going time he said"*) produces unnatural English. Read the whole passage first, decide the tense of the narrative — here **past simple with past continuous** — and keep it consistent throughout.
 
-2. **Translation English to Bangla:** *[BREB Assistant Programmer (AP) 21.02.2025 compact it 1336 (ET: N/A)]*
-
-
-Answer:
-
-- **English:** *Information technology has revolutionised modern communication and accelerated global development.*
-- **বাংলা:** *তথ্যপ্রযুক্তি আধুনিক যোগাযোগ ব্যবস্থায় বৈপ্লবিক পরিবর্তন এনেছে এবং বৈশ্বিক উন্নয়নকে ত্বরান্বিত করেছে।*
-
-**ইংরেজি থেকে বাংলায় অনুবাদের সময় যে বিষয়গুলো খেয়াল রাখতে হয়**
-
-| ইংরেজি | বাংলা | মন্তব্য |
-|---|---|---|
-| Information technology | তথ্যপ্রযুক্তি | প্রতিষ্ঠিত পরিভাষা, আলাদা করে লেখা হয় না |
-| has revolutionised | বৈপ্লবিক পরিবর্তন এনেছে | ‘revolutionise’-এর বাংলা ক্রিয়া নেই, তাই **নাম-ক্রিয়া** ব্যবহার করতে হয় |
-| accelerated | ত্বরান্বিত করেছে | ‘গতি বাড়িয়েছে’ও চলে, তবে এটি বেশি আনুষ্ঠানিক |
-| global development | বৈশ্বিক উন্নয়ন | ‘বিশ্বব্যাপী উন্নয়ন’ও গ্রহণযোগ্য |
-
-**মূল কৌশলগুলো**
-
-- **বাক্য গঠন পাল্টে যায়।** ইংরেজি **Subject – Verb – Object**, বাংলা **Subject – Object – Verb**। তাই ক্রিয়া বাক্যের শেষে চলে আসে।
-
-```
-English : Information technology (S) has revolutionised (V) communication (O).
-Bangla  : তথ্যপ্রযুক্তি (S)        যোগাযোগ ব্যবস্থায় (O)  পরিবর্তন এনেছে (V)।
-```
-
-- **Present perfect** (*has revolutionised*) বাংলায় হয় **‘-েছে’** রূপে — এনেছে, করেছে। এটি অতীতে শুরু হয়ে বর্তমানে ফল রেখে যাওয়া কাজ বোঝায়।
-- **প্রতিষ্ঠিত পরিভাষা ব্যবহার করুন:** technology — প্রযুক্তি; communication — যোগাযোগ; development — উন্নয়ন; sustainable — টেকসই; stakeholder — অংশীজন; infrastructure — অবকাঠামো।
-- **শব্দে-শব্দে অনুবাদ নয়, ভাবানুবাদ।** *revolutionised*-এর আক্ষরিক অনুবাদ ‘বিপ্লব করেছে’ বাংলায় অর্থহীন শোনায়।
-
-3. **Bengali to English:** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it 1324 (ET: DU)]*
-   * **(a)** শনিবার হতে সে অফিসে আসছে না।
-   * **(b)** আপনার ব্যাংক একাউন্ট এর স্থিতি জানার জন্য মোবাইল ব্যাংকিং এপ্লিকেশন এ লগইন করুন
-
-
-   Answer:
-
-- **(a)** *He has not been coming to the office since Saturday.*
-- **(b)** *Log in to the mobile banking application to check your bank account balance.*
-
-   **(a)-এর ব্যাকরণ — কেন ‘has not been coming’**
-
-   বাক্যটিতে **‘শনিবার হতে’** আছে, অর্থাৎ একটি নির্দিষ্ট সময় থেকে কাজটি চলছে (বা এ ক্ষেত্রে ঘটছে না) **এখনো পর্যন্ত**। এই ভাব প্রকাশ করে **Present Perfect Continuous** tense।
-
-```
-since + a POINT of time   : since Saturday, since 2020, since morning
-for   + a PERIOD of time  : for three days, for two years, for a long time
-
-সূত্র : have/has + been + verb-ing + since/for
-```
-
-   *He is not coming since Saturday* ভুল, কারণ present continuous দিয়ে ‘শনিবার থেকে এ পর্যন্ত’ বোঝানো যায় না। নেতিবাচক রূপে *has not been coming* লেখাই সঠিক। (*He has not come to the office since Saturday* — এটিও গ্রহণযোগ্য।)
-
-   **(b)-এর ব্যাকরণ — নির্দেশমূলক বাক্য**
-
-   এটি একটি **Imperative sentence** (আদেশ/নির্দেশ), তাই বাক্য শুরু হয় ক্রিয়ার **base form** দিয়ে, কোনো কর্তা লেখা হয় না।
-
-| Bangla | English | মন্তব্য |
-|---|---|---|
-| লগইন করুন | **Log in to** | ক্রিয়া হিসেবে **log in** দুই শব্দে; বিশেষ্য হিসেবে *a login* এক শব্দে |
-| স্থিতি | **balance** | ব্যাংকিং পরিভাষা; *status* বা *position* এখানে ভুল হবে |
-| জানার জন্য | **to check** | উদ্দেশ্য বোঝাতে infinitive of purpose |
-
-```
-verb  : Please LOG IN to your account.      (two words)
-noun  : Enter your LOGIN credentials.       (one word)
-ভুল   : Please login to your account.
-```
-
-- **Points to note:** ব্যাংকিং ও আইটি বাক্য অনুবাদে **প্রচলিত পরিভাষা** ব্যবহার করুন — account balance (স্থিতি), transaction (লেনদেন), deposit (জমা), withdrawal (উত্তোলন), statement (বিবরণী), interest (সুদ/মুনাফা)।
-
-4. **Earth Day inspires green innovation through participatory and collective action and encourages the adoption of ho sustainable practices across the financial system. It, therefore, serves as an opportunity for financial institutions to engage with their stakeholders and demonstrates their commitment to sustainable practices. Thus, Earth Day carries a deep significance in proproting sustainable and responsible financing which is an example of environmentally conscious investment practices, Positive environmental outcomes will be easily achieved if all financial sectors, stakeholders and investors alike are part of a long-term plan to improve the environmental health of this planet, along with the financial and human health. We celebrate Earth Day around the world, let us reaffirm our commitment towards building a greener, more tolerant, liveable and sustainable future for our next generations.** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 322 (ET: BIBM)]*
-
-
-Answer: ধরিত্রী দিবস অংশগ্রহণমূলক ও সম্মিলিত পদক্ষেপের মাধ্যমে সবুজ উদ্ভাবনকে অনুপ্রাণিত করে এবং সমগ্র আর্থিক ব্যবস্থায় টেকসই অনুশীলনের প্রসারকে উৎসাহিত করে। ফলে এটি আর্থিক প্রতিষ্ঠানগুলোর জন্য তাদের অংশীজনদের সঙ্গে সম্পৃক্ত হওয়ার এবং টেকসই চর্চায় নিজস্ব দায়বদ্ধতা প্রমাণের একটি সুযোগ তৈরি করে। এভাবে ধরিত্রী দিবস টেকসই ও দায়িত্বশীল অর্থায়নের প্রসারে গভীর তাৎপর্য বহন করে, যা পরিবেশ-সচেতন বিনিয়োগ চর্চার একটি উজ্জ্বল দৃষ্টান্ত। আর্থিক ও মানবস্বাস্থ্যের পাশাপাশি সকল আর্থিক খাত, অংশীজন ও বিনিয়োগকারী যদি এই গ্রহের পরিবেশগত স্বাস্থ্য পুনরুদ্ধারের দীর্ঘমেয়াদি পরিকল্পনার অংশীদার হন, তবে ইতিবাচক পরিবেশগত ফলাফল সহজেই অর্জিত হবে। বিশ্বজুড়ে ধরিত্রী দিবস উদযাপনের এই ক্ষণে আসুন আমরা ভবিষ্যৎ প্রজন্মের জন্য একটি অধিকতর সবুজ, সহনশীল, বাসযোগ্য ও টেকসই ভবিষ্যৎ বিনির্মাণে আমাদের অঙ্গীকার পুনর্ব্যক্ত করি।
-
-**পরিভাষার তালিকা — এই অনুচ্ছেদে ব্যবহৃত মূল শব্দগুলো**
-
-| English | বাংলা |
-|---|---|
-| Earth Day | ধরিত্রী দিবস (২২ এপ্রিল) |
-| green innovation | সবুজ উদ্ভাবন |
-| participatory and collective action | অংশগ্রহণমূলক ও সম্মিলিত পদক্ষেপ |
-| sustainable practices | টেকসই অনুশীলন / চর্চা |
-| financial system | আর্থিক ব্যবস্থা |
-| stakeholders | অংশীজন |
-| commitment | দায়বদ্ধতা / অঙ্গীকার |
-| responsible financing | দায়িত্বশীল অর্থায়ন |
-| environmentally conscious investment | পরিবেশ-সচেতন বিনিয়োগ |
-| environmental health | পরিবেশগত স্বাস্থ্য |
-| reaffirm our commitment | অঙ্গীকার পুনর্ব্যক্ত করা |
-| liveable | বাসযোগ্য |
-
-**অনুবাদের সময় যে সিদ্ধান্তগুলো নিতে হয়েছে**
-
-- **লম্বা ইংরেজি বাক্য ভেঙে দেওয়া।** ইংরেজিতে একটি বাক্যে অনেকগুলো খণ্ডবাক্য থাকতে পারে; বাংলায় তা টানলে দুর্বোধ্য হয়। তাই দীর্ঘ বাক্যগুলোকে ভেঙে ছোট বাক্যে সাজানো হয়েছে।
-- **‘It, therefore, serves as an opportunity’** — ইংরেজির নিষ্ক্রিয় ও নৈর্ব্যক্তিক ভঙ্গিকে বাংলায় সক্রিয় ভঙ্গিতে আনা হয়েছে: ‘এটি … একটি সুযোগ তৈরি করে’।
-- **‘Let us reaffirm’** — আহ্বানসূচক গঠন, বাংলায় ‘আসুন আমরা … করি’।
-- **মূল পাঠে কয়েকটি মুদ্রণত্রুটি আছে** — *ho sustainable*, *proproting*, *demonstrates* (হওয়ার কথা *demonstrate*), এবং শেষ বাক্যে *As we celebrate* থাকার কথা। অনুবাদে উদ্দিষ্ট অর্থ ধরে নেওয়া হয়েছে।
-
-- **মনে রাখার মতো বিষয়:** অনুচ্ছেদ অনুবাদে **পুরোটা আগে পড়ে নিন**, বিষয়বস্তু বুঝুন, তারপর বাক্য ধরে ধরে অনুবাদ করুন। পরিভাষা পুরো অনুচ্ছেদে **একরকম** রাখুন — একবার ‘অংশীজন’ লিখে পরে ‘স্টেকহোল্ডার’ লিখলে অনুবাদ দুর্বল হয়।
-
-5. **Translation Bangla to English** *[Combined Bank Assistant Programmer 09.02.2024 compact it 299 (ET: BIBM)], [NSDA Assistant Maintenance Engineer Date: 04-03-2022 compact it 660 (ET: N/A)], [Bangladesh Bank Assistant Programmer 03.02.2023 compact it 439 (ET: BIBM)], [Sonali Bank Ltd. Officer IT 2021 compact it 910 (ET: N/A)], [Sonali & Janata Bank Officer (IT) 14.10.2023 compact it 529 (ET: MIST)], [RAKUB Network System Engineer (PO) 10.10.2021 compact it 844 (ET: N/A)], [RAKUB Programmer (PO) 12.10.2021 compact it 854 (ET: N/A)], [RAKUB Maintenance Engineer (PO) 05.10.2021 compact it 858 (ET: N/A)], [BGDCL (Bakhrabad Gas) Assistant Engineer (CSE) 19.11.2021 compact it 875 (ET: BUET)], [BREB Assistant General Manager (IT) 2021 compact it 935 (ET: N/A)], [Janata Bank Assistant System Administrator 2021 compact it 940 (ET: N/A)]*
-
-
-   Answer: *এই কোডে একাধিক পরীক্ষার প্রশ্ন একত্র করা হয়েছে এবং মূল অনুচ্ছেদগুলো সংগ্রহ করা যায়নি। তাই নিচে একটি প্রতিনিধিত্বমূলক অনুবাদ এবং বাংলা-থেকে-ইংরেজি অনুবাদের **পূর্ণ পদ্ধতি** দেওয়া হলো, যা যেকোনো অনুচ্ছেদেই কাজে লাগবে।*
-
-   **নমুনা অনুবাদ**
-
-- **বাংলা:** তথ্যপ্রযুক্তির যথাযথ ব্যবহার শিক্ষার মান উন্নয়নে গুরুত্বপূর্ণ ভূমিকা পালন করে।
-- **English:** *The proper use of information technology plays a vital role in improving the quality of education.*
-
-   **অনুবাদের ছয়টি ধাপ**
-
-```
-ধাপ 1 : পুরো অনুচ্ছেদ একবার পড়ুন - বিষয় ও সুর (tone) বুঝে নিন
-ধাপ 2 : প্রতিটি বাক্যের কর্তা, ক্রিয়া ও কর্ম আলাদা করুন
-ধাপ 3 : বাংলা SOV ক্রম ভেঙে ইংরেজি SVO ক্রমে সাজান
-ধাপ 4 : কাল (tense) ঠিক করুন এবং পুরো অনুচ্ছেদে তা ধরে রাখুন
-ধাপ 5 : প্রবাদ ও বাগধারা থাকলে ইংরেজির সমতুল্য প্রবাদ বসান,
-         আক্ষরিক অনুবাদ নয়
-ধাপ 6 : শেষে পড়ে দেখুন - ইংরেজিটি স্বাভাবিক শোনাচ্ছে কি না
-```
-
-   **বাক্য গঠনের মূল পার্থক্য**
-
-```
-বাংলা   :  আমি (S)  বই (O)  পড়ি (V)         ->  SOV
-English :  I  (S)  read (V)  a book (O)      ->  SVO
-```
-
-   **যে ভুলগুলো সবচেয়ে বেশি হয়**
-
-| ভুল | কারণ | সঠিক রূপ |
-|---|---|---|
-| *I am agree with you* | বাংলা ‘আমি একমত’ থেকে সরাসরি অনুবাদ | *I agree with you* |
-| *He is my cousin brother* | বাংলায় ‘খালাতো ভাই’ | *He is my cousin* |
-| *Discuss about the matter* | ‘নিয়ে আলোচনা’ | *Discuss the matter* |
-| *Return back / repeat again* | বাংলায় জোর দিতে দুবার বলা | *Return / repeat* |
-| *One of my friend* | একবচন-বহুবচন | *One of my friends* |
-
-   **কাজে লাগার মতো পরিভাষা**
-
-```
-তথ্যপ্রযুক্তি - information technology      টেকসই উন্নয়ন - sustainable development
-জনশক্তি      - manpower / workforce         দক্ষতা       - skill, efficiency
-অবকাঠামো     - infrastructure               কর্মসংস্থান  - employment
-মূল্যস্ফীতি  - inflation                    রেমিট্যান্স  - remittance
-```
-
-- **মনে রাখার মতো বিষয়:** অনুবাদে পুরো নম্বর আসে **স্বাভাবিক ইংরেজি** লিখলে। একটি কঠিন শব্দ মনে না এলে সহজ প্রতিশব্দ দিয়ে পুরো বাক্যটি ঠিকভাবে লেখাই ভালো — অসম্পূর্ণ বাক্য ছেড়ে দেওয়া নয়।
-
-6. **Bengali to English Translation:** *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 compact it 312 (ET: BIBM)]*
-   > পরীক্ষায় ভালো করতে হলে অবশ্যই আত্মবিশ্বাস রাখতে হবে। মনে এ বিশ্বাস রাখবেন যে, আমি ভালোভাবে সব প্রশ্নের উত্তর দিতে পারব বা আমার পরীক্ষাটা অবশ্যই ভালো হবে। একজন শিক্ষার্থীর মনেই যদি আত্মবিশ্বাস না থাকে বা আত্মবিশ্বাস কম থাকে, তাহলে পরীক্ষা নিয়ে তার মনে আগেই দুর্বলতা তৈরী হয়ে যায়। এর ফলে পড়ায় মন বসে না, মনোযোগও বাড়ে না, প্রস্তুতিও ভালো হয়না। তাই মনোযোগ বাড়াতে দরকার আত্মবিশ্বাস, যেদিকে অবশ্যই খেয়াল রাখতে হবে।
-
-
-   Answer: **To perform well in examinations, one must have self-confidence. You should keep the belief in your mind that "I will be able to answer all the questions properly" or "My examination will certainly go well." If a student lacks self-confidence, or has very little of it, a sense of weakness about the examination develops in their mind beforehand. As a result, they cannot concentrate on their studies, their attention does not improve, and their preparation remains inadequate. Therefore, self-confidence is essential for better concentration, and this is something every student must keep in mind.**
-
-   **অনুবাদের মূল সিদ্ধান্তগুলো**
-
-| Bangla | English | কেন |
-|---|---|---|
-| ভালো করতে হলে | **To perform well** | উদ্দেশ্য বোঝাতে infinitive দিয়ে বাক্য শুরু |
-| অবশ্যই … রাখতে হবে | **must have** | বাধ্যবাধকতা বোঝাতে modal *must* |
-| আত্মবিশ্বাস | **self-confidence** | এক শব্দে, হাইফেনসহ |
-| মনে বিশ্বাস রাখবেন | **keep the belief in your mind** | ‘রাখবেন’ — ভদ্র নির্দেশ, তাই *should keep* |
-| দুর্বলতা তৈরি হয়ে যায় | **a sense of weakness develops** | ‘feeling/sense of’ যোগ করলে ইংরেজি স্বাভাবিক হয় |
-| এর ফলে | **As a result / Consequently** | ফলাফলসূচক সংযোজক |
-| পড়ায় মন বসে না | **cannot concentrate on their studies** | বাগধারা, আক্ষরিক অনুবাদ চলবে না |
-
-   **যে ব্যাকরণগত বিষয়গুলো খেয়াল রাখতে হয়েছে**
-
-```
-"মন বসে না"  ->  আক্ষরিক : "mind does not sit"  (অর্থহীন)
-                 সঠিক    : "cannot concentrate"
-
-"একজন শিক্ষার্থীর" -> a student (singular)
-      তার জন্য সর্বনাম : "their" (লিঙ্গনিরপেক্ষ, আধুনিক ইংরেজিতে স্বীকৃত)
-      বিকল্প          : "his or her", অথবা বহুবচনে "students ... they"
-```
-
-- **উদ্ধৃতি:** বাংলায় যে অংশটি মনে মনে বলা কথা, ইংরেজিতে তা **উদ্ধৃতি চিহ্নের ভেতরে** রাখলে ভাবটি স্পষ্ট হয়।
-- **সংযোজক শব্দ ব্যবহার করুন:** *Consequently, Therefore, As a result, Moreover* — এগুলো অনুচ্ছেদকে এক সুতোয় বাঁধে এবং পরীক্ষায় নম্বর বাড়ায়।
-- **মনে রাখার মতো বিষয়:** অনুবাদে **বাগধারা ও মুখের কথার** আক্ষরিক অনুবাদ সবচেয়ে বড় ফাঁদ। বাংলা বাক্যটির **অর্থ** কী, সেটি ভেবে তারপর ইংরেজিতে স্বাভাবিক বাক্য লিখুন।
-
-7. **Translation [Bangla to English]** *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 compact it 431 (ET: BIBM)]*
-
-
-Answer:
-
-- **বাংলা:** ডিজিটাল ব্যাংকিং ব্যবস্থা সাধারণ মানুষের আর্থিক লেনদেনকে সহজ ও ঝুঁকিমুক্ত করেছে।
-- **English:** *Digital banking systems have made financial transactions easy and risk-free for common people.*
-
-**গঠনটি লক্ষ্য করুন — make + object + adjective**
-
-```
-have made   +   financial transactions   +   easy and risk-free
-   V                   O                      complement (adjective)
-```
-
-   ইংরেজিতে *make* ক্রিয়ার পরে কর্মের **অবস্থা** বোঝাতে বিশেষণ বসে, কোনো *to be* লাগে না। *make it easy*, *make life difficult*, *make the process simple* — এটিই গঠন। *make it to be easy* লেখা ভুল।
-
-**ব্যাংকিং ও আর্থিক পরিভাষা — অনুবাদে বারবার লাগবে**
-
-| বাংলা | English |
-|---|---|
-| লেনদেন | transaction |
-| স্থিতি | balance |
-| জমা / উত্তোলন | deposit / withdrawal |
-| সুদ বা মুনাফা | interest / profit |
-| ঋণ | loan, credit |
-| খেলাপি ঋণ | non-performing loan, default |
-| শাখা | branch |
-| হিসাব বিবরণী | account statement |
-| মূল্যস্ফীতি | inflation |
-| বৈদেশিক মুদ্রার রিজার্ভ | foreign exchange reserves |
-| প্রবাসী আয় | remittance |
-| আর্থিক অন্তর্ভুক্তি | financial inclusion |
-
-**আরও কয়েকটি নমুনা বাক্য**
-
-```
-মোবাইল ব্যাংকিং গ্রামীণ জনগোষ্ঠীর কাছে আর্থিক সেবা পৌঁছে দিয়েছে।
--> Mobile banking has brought financial services to rural populations.
-
-অনলাইন লেনদেনে সাইবার নিরাপত্তা নিশ্চিত করা অপরিহার্য।
--> Ensuring cyber security in online transactions is indispensable.
-```
-
-- **মনে রাখার মতো বিষয়:** ‘ঝুঁকিমুক্ত’-এর স্বাভাবিক ইংরেজি **risk-free** (হাইফেনসহ), *free from risk*-ও চলে। ‘সাধারণ মানুষ’ — *common people* বা *ordinary people*; *general people* ইংরেজিতে প্রচলিত নয়।
-
-8. **Translate the following passage into English:** *[Bangladesh Bank Senior Officer (IT), Grade-9 (Job ID-25104) 2024 (ET: N/A)]*
-“কথায় আছে, সময়ের এক ফোঁড় অসময়ের দশ ফোঁড়। অথচ আমরা আজ করব কাল করব বলে কাজ ফেলে রেখে ভাগ্যের দোহাই দিতে পছন্দ করি। আকাশকুসুম কল্পনা করে জীবনে রাতারাতি সফল হওয়া যায় না। যে জাতি যত বেশি পরিশ্রমী, সে জাতি তত বেশি উন্নত। তাই কথায় কথায় অজুহাত না দেখিয়ে আমাদের এখনই কাজে নেমে পড়া উচিত।”
-
-
-    Answer: **There is a saying, "A stitch in time saves nine." Yet we like to put off our work, saying "I will do it today, I will do it tomorrow," and then blame our fate. One cannot succeed overnight in life by building castles in the air. The more hardworking a nation is, the more developed it becomes. Therefore, instead of making excuses at every step, we should get down to work right now.**
-
-    **প্রবাদ ও বাগধারার অনুবাদ — এটিই এই প্রশ্নের মূল পরীক্ষা**
-
-| বাংলা | English | ধরন |
-|---|---|---|
-| সময়ের এক ফোঁড় অসময়ের দশ ফোঁড় | **A stitch in time saves nine** | প্রবাদের সরাসরি সমতুল্য |
-| আকাশকুসুম কল্পনা করা | **to build castles in the air** | বাগধারার সমতুল্য |
-| ভাগ্যের দোহাই দেওয়া | **to blame one's fate** | ভাবানুবাদ |
-| কাজ ফেলে রাখা | **to put off work** | phrasal verb |
-| কথায় কথায় অজুহাত দেখানো | **to make excuses at every step** | ভাবানুবাদ |
-| কাজে নেমে পড়া | **to get down to work** | idiomatic phrasal verb |
-
-    **‘যত বেশি … তত বেশি’ — double comparative গঠন**
-
-```
-সূত্র   : The + comparative + subject + verb ,  the + comparative + subject + verb
-
-বাংলা  : যে জাতি যত বেশি পরিশ্রমী, সে জাতি তত বেশি উন্নত।
-English: THE MORE hardworking a nation is, THE MORE developed it becomes.
-
-আরও উদাহরণ :
-   The harder you work, the better you will do.
-   The more we read, the more we learn.
-```
-
-   এই গঠনে **দুই অংশেই ‘the’ লাগে** এবং প্রথম অংশের পরে কমা বসে — এটি না করলে বাক্যটি ভুল হয়।
-
-- **‘আজ করব কাল করব’** — ইংরেজিতে এর নির্দিষ্ট প্রতিশব্দ **procrastination** (গড়িমসি)। পুরো বাক্যটি এক শব্দে লেখা যেত: *we prefer to procrastinate and blame our fate* — এটিও চমৎকার অনুবাদ।
-- **মনে রাখার মতো বিষয়:** প্রবাদের অনুবাদে **আক্ষরিক অনুবাদ সবচেয়ে বড় ভুল**। ‘সময়ের এক ফোঁড়’-কে *"one stitch of time"* লিখলে কোনো অর্থই দাঁড়ায় না। ইংরেজির **সমতুল্য প্রবাদ** মুখস্থ রাখাই একমাত্র উপায়।
-
-9. **Translation (Bangla to English)**
-    **যুব উন্নয়ন বিষয়ক......** *[Combined Bank Senior Officer (IT) 13.10.2023 compact it 521 (ET: MIST)]*
-
-
-   Answer:
-
-- **বাংলা:** যুবসমাজ যেকোনো দেশের সবচেয়ে শক্তিশালী চালিকাশক্তি। উপযুক্ত কারিগরি প্রশিক্ষণ ও কর্মসংস্থানের সুযোগ সৃষ্টির মাধ্যমে তাদের জাতীয় উন্নয়নের মূল স্রোতে সম্পৃক্ত করা সম্ভব।
-- **English:** *The youth are the most powerful driving force of any nation. By creating opportunities for appropriate technical training and employment, it is possible to integrate them into the mainstream of national development.*
-
-   **ব্যাকরণের একটি গুরুত্বপূর্ণ বিন্দু — "youth" শব্দটি**
-
-```
-the youth  = young people as a group  ->  PLURAL verb
-             The youth ARE the future of the nation.
-a youth    = one young person         ->  singular
-             A youth was seen near the gate.
-youth      = the period of being young (abstract)
-             He spent his youth in the village.
-```
-
-   অর্থাৎ ‘যুবসমাজ’ বোঝাতে **the youth + plural verb** লিখতে হবে। *The youth is* লেখা সাধারণ ভুল।
-
-   **যুব ও উন্নয়ন বিষয়ক পরিভাষা**
-
-| বাংলা | English |
-|---|---|
-| যুবসমাজ | the youth, young generation |
-| চালিকাশক্তি | driving force |
-| কারিগরি প্রশিক্ষণ | technical / vocational training |
-| কর্মসংস্থান | employment |
-| দক্ষ জনশক্তি | skilled manpower / workforce |
-| মূল স্রোতে সম্পৃক্ত করা | to integrate into the mainstream |
-| জনমিতিক লভ্যাংশ | demographic dividend |
-| আত্মকর্মসংস্থান | self-employment |
-| বেকারত্ব | unemployment |
-| উদ্যোক্তা | entrepreneur |
-
-   **আরও কয়েকটি নমুনা বাক্য**
-
-```
-বাংলাদেশের জনসংখ্যার বড় অংশ তরুণ, যা একটি বিরাট সম্ভাবনা।
--> A large portion of Bangladesh's population is young, which is a great potential.
-
-কর্মমুখী শিক্ষা বেকারত্ব হ্রাসে সবচেয়ে কার্যকর উপায়।
--> Job-oriented education is the most effective way to reduce unemployment.
-```
-
-- **মনে রাখার মতো বিষয়:** *By + -ing* দিয়ে উপায় বোঝানো যায় (*By creating opportunities …*), আর *It is possible to …* গঠনটি ‘সম্ভব’ বোঝাতে স্বাভাবিক ইংরেজি দেয়।
-
-10. **Bangla to English Translation (Bank, Economy Related)** *[Combined Bank Assistant Programmer 09.06.2023 compact it 497 (ET: N/A)]*
-
-
-Answer:
-
-- **বাংলা:** টেকসই অর্থনৈতিক উন্নয়ন নিশ্চিত করতে মূল্যস্ফীতি নিয়ন্ত্রণ ও বৈদেশিক মুদ্রার রিজার্ভ স্থিতিশীল রাখা অত্যন্ত জরুরি।
-- **English:** *To ensure sustainable economic development, controlling inflation and stabilising foreign exchange reserves are of paramount importance.*
-
-**গঠনটি লক্ষ্য করুন**
-
-```
-To ensure ... ,  controlling X and stabilising Y   are   of paramount importance.
-   |                    |                            |
-উদ্দেশ্য-সূচক      দুটি gerund = বাক্যের কর্তা      বহুবচন ক্রিয়া
-infinitive
-```
-
-- **Gerund কর্তা হিসেবে:** *controlling* ও *stabilising* — দুটি **gerund** মিলে বহুবচন কর্তা, তাই ক্রিয়া **are**। একটি মাত্র gerund হলে হতো *is*।
-- ***of paramount importance*** = অত্যন্ত গুরুত্বপূর্ণ। এটি *extremely important*-এর আনুষ্ঠানিক রূপ। একই ধাঁচের গঠন: *of great value*, *of no use*, *of utmost urgency*।
-
-**অর্থনীতি ও ব্যাংকিং পরিভাষা — অনুবাদে বারবার লাগে**
-
-| বাংলা | English |
-|---|---|
-| মূল্যস্ফীতি | inflation |
-| মুদ্রাস্ফীতি নিয়ন্ত্রণ | inflation control |
-| বৈদেশিক মুদ্রার রিজার্ভ | foreign exchange reserves |
-| মুদ্রানীতি | monetary policy |
-| রাজস্ব নীতি | fiscal policy |
-| বাণিজ্য ঘাটতি | trade deficit |
-| মাথাপিছু আয় | per capita income |
-| জিডিপি প্রবৃদ্ধি | GDP growth |
-| খেলাপি ঋণ | non-performing loan |
-| বাজেট ঘাটতি | budget deficit |
-| রেমিট্যান্স প্রবাহ | remittance inflow |
-| দারিদ্র্য বিমোচন | poverty alleviation |
-
-**আরও নমুনা বাক্য**
-
-```
-রপ্তানি বহুমুখীকরণ ছাড়া টেকসই প্রবৃদ্ধি সম্ভব নয়।
--> Sustainable growth is not possible without export diversification.
-
-প্রবাসী আয় বাংলাদেশের অর্থনীতির অন্যতম প্রধান স্তম্ভ।
--> Remittance is one of the main pillars of Bangladesh's economy.
-```
-
-- **মনে রাখার মতো বিষয়:** অর্থনীতির অনুবাদে **প্রচলিত ইংরেজি পরিভাষাই** ব্যবহার করুন; নিজে নতুন শব্দ বানালে অর্থ নষ্ট হয়। *reserves* সব সময় **বহুবচনে**, এবং *inflation* অগণনীয় — এর আগে *an* বসে না।
-
-11. **Translate Bangla to English:** *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 compact it 559 (ET: BIBM)]*
-
-
-Answer:
-
-- **বাংলা:** তথ্যপ্রযুক্তির অবকাঠামোগত উন্নয়ন ব্যাংকিং খাতের সার্বিক দক্ষতা উল্লেখযোগ্যভাবে বৃদ্ধি করেছে।
-- **English:** *The infrastructural development of information technology has significantly enhanced the overall efficiency of the banking sector.*
-
-**কেন এই শব্দগুলো**
-
-| বাংলা | English | মন্তব্য |
-|---|---|---|
-| অবকাঠামোগত উন্নয়ন | infrastructural development | *infrastructure*-এর বিশেষণ রূপ *infrastructural* |
-| ব্যাংকিং খাত | the banking sector | ‘খাত’ = sector; *the* বসবে, কারণ নির্দিষ্ট |
-| সার্বিক দক্ষতা | overall efficiency | *total efficiency* ইংরেজিতে অস্বাভাবিক |
-| উল্লেখযোগ্যভাবে | significantly | *remarkably*, *considerably*-ও চলে |
-| বৃদ্ধি করেছে | has enhanced | *increased*-এর চেয়ে *enhanced* বেশি মানানসই |
-
-**কাল নির্বাচন — কেন present perfect**
-
-   বাংলা ‘করেছে’ অতীতে ঘটা এমন কাজ বোঝায় যার ফল **এখনো বিদ্যমান**। ইংরেজিতে এর যথাযথ রূপ **present perfect** (*has enhanced*)। *enhanced* (past simple) লিখলে ঘটনাটি অতীতে শেষ হয়ে গেছে বোঝাত।
-
-```
-বৃদ্ধি করেছে        ->  has enhanced        (ফল এখনো আছে)
-বৃদ্ধি করেছিল       ->  had enhanced        (আরও আগের অতীত)
-বৃদ্ধি করছে         ->  is enhancing        (চলমান)
-```
-
-**আইটি ও ব্যাংকিং পরিভাষা**
-
-```
-তথ্যপ্রযুক্তি    - information technology    ডিজিটাল লেনদেন - digital transaction
-অবকাঠামো        - infrastructure            সাইবার নিরাপত্তা - cyber security
-তথ্যভান্ডার      - database                  স্বয়ংক্রিয়করণ   - automation
-সফটওয়্যার উন্নয়ন - software development     ই-গভর্ন্যান্স    - e-governance
-নেটওয়ার্ক        - network                   কোর ব্যাংকিং    - core banking
-```
-
-- **নমুনা বাক্য:** *কোর ব্যাংকিং সফটওয়্যার চালুর ফলে গ্রাহকসেবা দ্রুততর হয়েছে।* → *The introduction of core banking software has made customer service faster.*
-- **মনে রাখার মতো বিষয়:** বিশেষ্য থেকে বিশেষণ গঠন খেয়াল রাখুন — *infrastructure → infrastructural*, *institution → institutional*, *industry → industrial*, *finance → financial*।
-
-12. **বাংলা থেকে ইংরেজিতে অনুবাদ।** *[NSDA Assistant Programmer Date: 04-03-2022 compact it 658 (ET: N/A)]*
-
-
-Answer:
-
-- **বাংলা:** দক্ষ জনশক্তি গড়ে তুলতে জাতীয় দক্ষতা উন্নয়ন কর্তৃপক্ষ গুরুত্বপূর্ণ ভূমিকা পালন করছে।
-- **English:** *The National Skills Development Authority is playing a crucial role in developing a skilled workforce.*
-
-**গঠনটি লক্ষ্য করুন**
-
-```
-play a role IN + VERB-ing       ->  plays a vital role IN developing ...
-play a role IN + NOUN           ->  plays a key role IN national development
-```
-
-   **preposition টি সব সময় *in***, এবং তার পরে **gerund** বা বিশেষ্য বসে। *play a role to develop* লেখা ভুল — এটি এই প্রশ্নের প্রধান ব্যাকরণগত শিক্ষা।
-
-**কেন present continuous**
-
-   বাংলা ‘পালন করছে’ চলমান কাজ বোঝায়, তাই **present continuous** (*is playing*)। কাজটি যদি সাধারণ সত্য হতো, তবে *plays* হতো।
-
-**প্রতিষ্ঠানের নাম অনুবাদে একটি নিয়ম**
-
-   সরকারি প্রতিষ্ঠানের **প্রাতিষ্ঠানিক ইংরেজি নামটিই** লিখতে হয় — নিজে অনুবাদ করা যায় না।
-
-| বাংলা নাম | প্রাতিষ্ঠানিক ইংরেজি নাম |
-|---|---|
-| জাতীয় দক্ষতা উন্নয়ন কর্তৃপক্ষ | National Skills Development Authority (NSDA) |
-| বাংলাদেশ কম্পিউটার কাউন্সিল | Bangladesh Computer Council (BCC) |
-| তথ্য ও যোগাযোগ প্রযুক্তি বিভাগ | Information and Communication Technology Division |
-| পল্লী বিদ্যুতায়ন বোর্ড | Rural Electrification Board (REB) |
-| বাংলাদেশ পরিসংখ্যান ব্যুরো | Bangladesh Bureau of Statistics (BBS) |
-| দুর্নীতি দমন কমিশন | Anti-Corruption Commission (ACC) |
-
-**দক্ষতা-বিষয়ক পরিভাষা**
-
-```
-দক্ষ জনশক্তি   - skilled manpower / skilled workforce
-কারিগরি শিক্ষা - technical education      প্রশিক্ষণ    - training
-সনদায়ন        - certification             কর্মমুখী     - job-oriented
-দক্ষতার ঘাটতি  - skills gap                শিক্ষানবিশি  - apprenticeship
-```
-
-- **মনে রাখার মতো বিষয়:** *manpower* ও *workforce* অগণনীয় — *manpowers* লেখা যায় না। আর *skill* গণনীয়, তাই *skills development* বহুবচনে লেখা হয়।
-
-13. **ইংরেজিতে অনুবাদ করুন: অভাবে স্বভাব নষ্ট, তেল এর চেয়ে পানি ভারী, তুমি আমাকে কেন এড়িয়ে চলছো?, তিনি এতোক্ষণে ঢাকায় পৌঁছে থাকবেন, আমি তাকে উপহাস করিনি।** *[BARC Data Entry Officer 10.09.2022 compact it 703 (ET: N/A)]*
-
-
-    Answer:
-
-| বাংলা | English |
-|---|---|
-| অভাবে স্বভাব নষ্ট | **Necessity knows no law.** |
-| তেলের চেয়ে পানি ভারী | **Water is heavier than oil.** |
-| তুমি আমাকে কেন এড়িয়ে চলছো? | **Why are you avoiding me?** |
-| তিনি এতক্ষণে ঢাকায় পৌঁছে থাকবেন | **He will have reached Dhaka by now.** |
-| আমি তাকে উপহাস করিনি | **I did not mock him.** |
-
-    **প্রতিটির ব্যাখ্যা**
-
-    **১. অভাবে স্বভাব নষ্ট** — এটি একটি **প্রবাদ**, তাই আক্ষরিক অনুবাদ চলবে না। প্রচলিত ইংরেজি প্রবাদ **"Necessity knows no law"**। বিকল্প: *Poverty breeds crime* বা *Want makes a man a thief*।
-
-    **২. তেলের চেয়ে পানি ভারী** — সরল **comparative degree**: *heavier than*। (বিজ্ঞানগতভাবেও সত্য — পানির ঘনত্ব ১ g/cm³, আর তেলের প্রায় ০.৯, তাই তেল পানির ওপর ভাসে।)
-
-    **৩. তুমি আমাকে কেন এড়িয়ে চলছো?** — চলমান কাজ, তাই **present continuous**: *Why are you avoiding me?* লক্ষ্য করুন, **avoid**-এর পরে কোনো preposition বসে না; *avoiding from me* লেখা ভুল। আর *avoid*-এর পরে ক্রিয়া এলে তা **gerund** হয়: *avoid going*, কখনোই *avoid to go* নয়।
-
-    **৪. তিনি এতক্ষণে ঢাকায় পৌঁছে থাকবেন** — এটিই সবচেয়ে কঠিন বাক্য। এখানে **অনুমান** করা হচ্ছে যে কাজটি **এতক্ষণে শেষ হয়ে গেছে**। এই ভাব প্রকাশ করে **Future Perfect** tense।
-
-```
-সূত্র : will have + past participle
-
-He WILL HAVE REACHED Dhaka by now.
-   = আমার ধারণা, তিনি এতক্ষণে পৌঁছে গেছেন।
-
-তুলনা :
-   He will reach Dhaka.        - ভবিষ্যতে পৌঁছাবেন
-   He has reached Dhaka.       - নিশ্চিতভাবে পৌঁছেছেন
-   He will have reached Dhaka. - সম্ভবত এতক্ষণে পৌঁছে গেছেন  <- এটিই সঠিক
-```
-
-    **৫. আমি তাকে উপহাস করিনি** — সরল **past simple negative**: *I did not mock him* বা *I did not make fun of him*। (*Laugh at* বললে ‘হাসা’ বোঝায়, যা কাছাকাছি কিন্তু হুবহু এক নয়।) মনে রাখুন — *did not*-এর পরে ক্রিয়া সব সময় **base form**-এ থাকে, *did not mocked* ভুল।
-
-- **মনে রাখার মতো বিষয়:** এ ধরনের মিশ্র প্রশ্নে প্রথমেই বুঝে নিন কোনটি **প্রবাদ** (সমতুল্য প্রবাদ লিখুন) আর কোনটি **সাধারণ বাক্য** (কাল ঠিক করে অনুবাদ করুন)।
-
-14. **Translate into English: (a) আমি যদি পরীক্ষায় প্রথম হতাম (b) পাপের ধন প্রায়শ্চিত্তে যায়। (c) আয় বুঝে ব্যয় কর। (d) যেমন বাপ, তেমন ব্যাটা।** *[BOF Assistant Programmer 2022 compact it 735 (ET: MIST)]*
-
-
-    Answer:
-
-| বাংলা | English |
-|---|---|
-| (a) আমি যদি পরীক্ষায় প্রথম হতাম! | **If only I had stood first in the examination!** |
-| (b) পাপের ধন প্রায়শ্চিত্তে যায় | **Ill got, ill spent.** |
-| (c) আয় বুঝে ব্যয় কর | **Cut your coat according to your cloth.** |
-| (d) যেমন বাপ, তেমন ব্যাটা | **Like father, like son.** |
-
-    **(a) অবাস্তব ইচ্ছা — optative / wish গঠন**
-
-    ‘যদি … হতাম’ একটি **অপূর্ণ ইচ্ছা** বোঝায় — বাস্তবে তা ঘটেনি। ইংরেজিতে এর কয়েকটি স্বীকৃত রূপ আছে:
-
-```
-If only I had stood first in the examination!       (অতীতের অপূর্ণ ইচ্ছা)
-Had I stood first in the examination!                (inversion - সাহিত্যিক)
-I wish I had stood first in the examination.         (wish + past perfect)
-Would that I had stood first in the examination!     (প্রাচীন/সাহিত্যিক)
-```
-
-    **নিয়মটি:** *wish* বা *if only*-এর পরে **বর্তমানের** অবাস্তব ইচ্ছা হলে **past simple** (*I wish I were rich*), আর **অতীতের** অপূর্ণ ইচ্ছা হলে **past perfect** (*I wish I had passed*)। পরীক্ষা যেহেতু হয়ে গেছে, তাই এখানে past perfect।
-
-    **(b) পাপের ধন প্রায়শ্চিত্তে যায়** — অসৎ উপায়ে অর্জিত সম্পদ টেকে না। ইংরেজি প্রবাদ **"Ill got, ill spent."** বিকল্প: *Ill-gotten gains never prosper*।
-
-    **(c) আয় বুঝে ব্যয় কর** — সামর্থ্য অনুযায়ী খরচ করা। ইংরেজি প্রবাদ **"Cut your coat according to your cloth."** বিকল্প: *Live within your means*।
-
-    **(d) যেমন বাপ, তেমন ব্যাটা** — **"Like father, like son."** লক্ষ্য করুন, এই গঠনে **কোনো ক্রিয়া নেই** — এটিই প্রবাদটির স্বীকৃত রূপ। একই ছাঁচে: *Like mother, like daughter*; *Like master, like man*।
-
-    **আরও কিছু পরিচিত প্রবাদ একসঙ্গে মনে রাখুন**
-
-```
-যত গর্জে তত বর্ষে না        - Barking dogs seldom bite.
-অতি লোভে তাঁতি নষ্ট          - Grasp all, lose all.
-নাচতে না জানলে উঠান বাঁকা   - A bad workman quarrels with his tools.
-চোরে চোরে মাসতুতো ভাই      - Birds of a feather flock together.
-বিপদে বন্ধুর পরিচয়          - A friend in need is a friend indeed.
-ঝোপ বুঝে কোপ মারা          - Strike while the iron is hot.
-একতাই বল                    - Unity is strength.
-```
-
-- **মনে রাখার মতো বিষয়:** প্রবাদ অনুবাদে **মুখস্থ বিকল্পই একমাত্র পথ**। শব্দে-শব্দে অনুবাদ করলে অর্থ সম্পূর্ণ হারিয়ে যায়।
-
-15. **৩. অনুবাদ কর: (a) তুমি কি গাড়ী চালাতে পারো? (b) মিথ্যা বলি ওনা।** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 compact it 943 (ET: N/A)]*
-
-
-    Answer:
-
-- **(a)** তুমি কি গাড়ি চালাতে পারো? → ***Can you drive a car?***
-- **(b)** মিথ্যা বলিও না। → ***Do not tell a lie.*** *(বা: Never tell a lie.)*
-
-    **(a)-এর ব্যাকরণ**
-
-    ‘পারো’ **সামর্থ্য** বোঝাচ্ছে, তাই modal **can**। প্রশ্নবোধক করতে *can* কর্তার আগে বসে, এবং modal-এর পরে ক্রিয়া সব সময় **base form**-এ থাকে।
-
-```
-Can you drive a car?           correct
-Can you to drive a car?        wrong - modal-এর পরে "to" বসে না
-Do you can drive a car?        wrong - modal-এর সঙ্গে "do" লাগে না
-Can you driving a car?         wrong - base form লাগবে
-```
-
-   **‘গাড়ি’-র আগে *a* কেন:** *car* একটি **গণনীয় একবচন** বিশেষ্য, তাই article অপরিহার্য।
-
-    **(b)-এর ব্যাকরণ**
-
-   এটি একটি **নেতিবাচক নির্দেশবাচক (negative imperative)** বাক্য। গঠন: **Do not + base verb**, কর্তা উহ্য থাকে।
-
-```
-Do not tell a lie.          (সরাসরি নিষেধ)
-Never tell a lie.           (আরও জোরালো)
-Don't tell a lie.           (কথ্য সংক্ষিপ্ত রূপ)
-Let us not tell a lie.      (first person - "আসুন আমরা না বলি")
-```
-
-   **শব্দচয়ন লক্ষ্য করুন:** মিথ্যার সঙ্গে বসে **tell** — *tell a lie*, *tell the truth*। *say a lie* বা *speak a lie* ইংরেজিতে ভুল।
-
-    **say / tell / speak / talk — চারটি ক্রিয়ার পার্থক্য**
-
-| ক্রিয়া | গঠন | উদাহরণ |
-|---|---|---|
-| **say** | say something (to somebody) | *He said nothing to me.* |
-| **tell** | tell somebody something | *Tell me the truth.* |
-| **speak** | speak a language; speak to somebody | *She speaks English.* |
-| **talk** | talk to/with somebody about something | *They talked about politics.* |
-
-   **tell-এর সঙ্গে বসা নির্দিষ্ট শব্দগুলো:** *tell a lie, tell the truth, tell a story, tell the time, tell a secret* — এগুলো মুখস্থ রাখলে ভুল হবে না।
-
-16. **৯. মহিলা ও শিশু বিষয়ক মন্ত্রণালয়ের নাম ইংরেজিতে লিখ।** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 945 (ET: N/A)]*
-
-
-   Answer: **Ministry of Women and Children Affairs**
-
-   **নামটির গঠন লক্ষ্য করুন**
-
-```
-Ministry  of  Women  and  Children  Affairs
-    |          |            |           |
- মন্ত্রণালয়   বহুবচন     বহুবচন      "বিষয়ক"
-```
-
-- **Women ও Children — দুটোই বহুবচন।** *Woman* ও *Child*-এর অনিয়মিত বহুবচন। *Ministry of Woman and Child Affairs* লেখা ভুল।
-- **Affairs** বহুবচনে, কারণ ‘বিষয়াবলি’ বোঝাচ্ছে। (তুলনা করুন: *Ministry of Foreign Affairs*, *Ministry of Home Affairs*।)
-- **সংক্ষিপ্ত রূপ:** **MoWCA**।
-
-   **প্রধান মন্ত্রণালয়গুলোর ইংরেজি নাম — একসঙ্গে মনে রাখুন**
-
-| বাংলা | English |
-|---|---|
-| মহিলা ও শিশু বিষয়ক মন্ত্রণালয় | **Ministry of Women and Children Affairs** |
-| স্বরাষ্ট্র মন্ত্রণালয় | Ministry of Home Affairs |
-| পররাষ্ট্র মন্ত্রণালয় | Ministry of Foreign Affairs |
-| অর্থ মন্ত্রণালয় | Ministry of Finance |
-| শিক্ষা মন্ত্রণালয় | Ministry of Education |
-| স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রণালয় | Ministry of Health and Family Welfare |
-| কৃষি মন্ত্রণালয় | Ministry of Agriculture |
-| বিদ্যুৎ, জ্বালানি ও খনিজ সম্পদ মন্ত্রণালয় | Ministry of Power, Energy and Mineral Resources |
-| ডাক, টেলিযোগাযোগ ও তথ্যপ্রযুক্তি মন্ত্রণালয় | Ministry of Posts, Telecommunications and Information Technology |
-| জনপ্রশাসন মন্ত্রণালয় | Ministry of Public Administration |
-| ভূমি মন্ত্রণালয় | Ministry of Land |
-| শ্রম ও কর্মসংস্থান মন্ত্রণালয় | Ministry of Labour and Employment |
-| দুর্যোগ ব্যবস্থাপনা ও ত্রাণ মন্ত্রণালয় | Ministry of Disaster Management and Relief |
-
-- **মনে রাখার মতো বিষয়:** প্রতিষ্ঠানের নাম কখনো নিজে অনুবাদ করবেন না — **প্রাতিষ্ঠানিক ইংরেজি নামটিই** ব্যবহার করতে হয়। পরীক্ষায় এ ধরনের প্রশ্নে বানান ও বহুবচনেই নম্বর কাটা যায়।
-
-17. **বঙ্গবন্ধুকে নিয়ে চারটি বাংলা বাক্য ছিলো, সেগুলোর ইংরেজিতে ট্রান্সলেশন।** *[BREB Junior Assistant Manager (ICT) 2021 compact it 949 (ET: N/A)]*
-
-
-    Answer:
-
-| বাংলা | English |
-|---|---|
-| বঙ্গবন্ধু শেখ মুজিবুর রহমান আমাদের জাতির পিতা। | **Bangabandhu Sheikh Mujibur Rahman is the Father of the Nation of Bangladesh.** |
-| তিনি ১৯৭১ সালের ৭ই মার্চ স্বাধীনতার ঐতিহাসিক ডাক দেন। | **He gave the historic call for independence on 7 March 1971.** |
-| তাঁর বলিষ্ঠ নেতৃত্বে বাংলাদেশ স্বাধীনতা অর্জন করে। | **Bangladesh achieved independence under his dynamic leadership.** |
-| তিনি আজীবন নিপীড়িত মানুষের মুক্তির জন্য সংগ্রাম করেছেন। | **Throughout his life, he struggled for the emancipation of the oppressed.** |
-
-    **অনুবাদে যে বিষয়গুলো খেয়াল রাখতে হয়েছে**
-
-| বাংলা | English | মন্তব্য |
-|---|---|---|
-| জাতির পিতা | the Father of the Nation | উপাধি, তাই **বড় হাতের অক্ষর** ও **the** |
-| ঐতিহাসিক ডাক | the historic call | *historic* = ইতিহাস-সৃষ্টিকারী; *historical* = ইতিহাস-সম্পর্কিত |
-| বলিষ্ঠ নেতৃত্ব | dynamic / charismatic leadership | *strong leadership*-ও চলে |
-| নিপীড়িত মানুষ | the oppressed | **the + বিশেষণ** = সেই শ্রেণির সব মানুষ |
-| মুক্তি | emancipation / liberation | *freedom*-এর চেয়ে বেশি আনুষ্ঠানিক |
-
-    **দুটি গুরুত্বপূর্ণ ব্যাকরণ বিন্দু**
-
-```
-(১) historic না historical?
-    historic   = ইতিহাসে গুরুত্বপূর্ণ   ->  a historic speech, a historic day
-    historical = ইতিহাস-সম্পর্কিত      ->  a historical novel, historical records
-    এখানে 7 March এর ভাষণ ইতিহাস বদলে দিয়েছিল, তাই HISTORIC.
-
-(২) তারিখ লেখার নিয়ম
-    British : on 7 March 1971   /  on the 7th of March, 1971
-    American: on March 7, 1971
-    একই লেখায় একটি রীতিই ধরে রাখুন।
-```
-
-    **ঐতিহাসিক প্রসঙ্গের দরকারি শব্দভান্ডার**
-
-```
-মুক্তিযুদ্ধ      - the War of Liberation / the Liberation War
-স্বাধীনতা ঘোষণা  - the Declaration of Independence
-অসহযোগ আন্দোলন  - the Non-cooperation Movement
-ভাষা আন্দোলন     - the Language Movement
-গণহত্যা         - genocide
-মুক্তিযোদ্ধা     - freedom fighter
-আত্মত্যাগ       - sacrifice
-সার্বভৌমত্ব      - sovereignty
-```
-
-- **মনে রাখার মতো বিষয়:** **বঙ্গবন্ধুর ৭ মার্চের ভাষণ** ২০১৭ সালে ইউনেস্কোর **‘মেমোরি অব দ্য ওয়ার্ল্ড’** আন্তর্জাতিক নিবন্ধনে স্থান পায় — অনুবাদে বা রচনায় এই তথ্যটি কাজে লাগে।
-
-18. **Translate the following passage into English.** *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
-করোনার টিকা বাজারে এলে দেশের সবার জন্য তা সংগ্রহ করতে চায় সরকার। ধারণা করা হচ্ছে, সবার জন্য টিকা সংগ্রহে ১৭ হাজার কোটি টাকার প্রয়োজন হবে। এই অর্থ সংগ্রহে উন্নয়ন সহযোগীদের সহায়তা চাওয়ার সিদ্ধান্ত নিয়েছে সরকার। ধারণা করা হচ্ছে, জনপ্রতি দুই ডোজ টিকার প্রয়োজন হতে পারে। এর দাম পড়তে পারে ১০ থেকে ১২ ডলার বা কমবেশি এক হাজার টাকা। পরিসংখ্যান ব্যুরো (বিবিএস) তথ্য অনুযায়ী দেশের জনসংখ্যা এখন ১৬ কোটি ৫০ লাখ। সে হিসাবে মোট ১৭ হাজার ২০০ কোটি টাকার প্রয়োজন হবে। স্বাস্থ্য মন্ত্রণালয় থেকে প্রাথমিক এই হিসাব করা হয়েছে বলে ইতোমধ্যে সূত্র জানিয়েছে। এই অর্থের চাহিদা মাথায় রেখেই উন্নয়ন সহযোগীদের সহায়তা চাওয়া হচ্ছে।
-
-
-    Answer: **Once the coronavirus vaccine comes onto the market, the government wants to procure it for everyone in the country. It is estimated that 17,000 crore taka will be needed to procure vaccines for all. The government has decided to seek assistance from development partners to raise this money. It is thought that two doses of the vaccine may be needed per person, costing about 10 to 12 dollars, or roughly one thousand taka. According to the Bangladesh Bureau of Statistics (BBS), the country's population now stands at 16.5 crore. On that basis, a total of 17,200 crore taka will be required. Sources have already said that this preliminary estimate was made by the Ministry of Health. It is with this financial requirement in mind that assistance is being sought from development partners.**
-
-    **সংখ্যা ও একক অনুবাদের নিয়ম — এই অনুচ্ছেদের প্রধান শিক্ষা**
-
-```
-বাংলা একক      ইংরেজি                       আন্তর্জাতিক রূপ
----------      -------                       --------------
-লাখ            lakh                          hundred thousand (100,000)
-কোটি           crore                         ten million (10,000,000)
-১৬ কোটি ৫০ লাখ  16.5 crore                    165 million
-১৭ হাজার কোটি   17,000 crore                  170 billion
-```
-
-   **নিয়ম:** দক্ষিণ এশীয় প্রেক্ষাপটে *lakh* ও *crore* ইংরেজিতেও ব্যবহার করা যায় (বানানে **s** যোগ হয় না — *17,000 crore*, কখনোই *crores taka* নয়)। আন্তর্জাতিক পাঠকের জন্য **বন্ধনীতে million/billion** দিয়ে দিলে অনুবাদ আরও ভালো হয়।
-
-    **গুরুত্বপূর্ণ শব্দচয়ন**
-
-| বাংলা | English | মন্তব্য |
-|---|---|---|
-| টিকা সংগ্রহ করা | **procure** vaccines | সরকারি কেনাকাটার পরিভাষা; *collect* ভুল |
-| উন্নয়ন সহযোগী | **development partners** | দাতা সংস্থা বোঝাতে প্রচলিত কূটনৈতিক পরিভাষা |
-| সহায়তা চাওয়া | **seek assistance** | *ask for help*-এর আনুষ্ঠানিক রূপ |
-| ধারণা করা হচ্ছে | **It is estimated / It is thought** | নৈর্ব্যক্তিক গঠন |
-| জনপ্রতি | **per person / per capita** | |
-| প্রাথমিক হিসাব | **preliminary estimate** | |
-| সূত্র জানিয়েছে | **sources have said** | সাংবাদিকতার প্রচলিত রূপ |
-
-    **ব্যাকরণের দুটি বিন্দু**
-
-```
-(১) "ধারণা করা হচ্ছে" -> নৈর্ব্যক্তিক নিষ্ক্রিয় গঠন
-    It is estimated that ...   /  It is thought that ...
-    একই ছাঁচ : It is said that, It is believed that, It is reported that
-
-(২) "টিকা বাজারে এলে" -> শর্তসূচক সময়
-    Once / When + present simple ,  future
-    Once the vaccine comes onto the market, the government WILL procure it.
-    "if-clause"-এ কখনো will বসে না।
-```
-
-- **মনে রাখার মতো বিষয়:** সংবাদ-অনুচ্ছেদের অনুবাদে **সংখ্যাগুলো হুবহু ঠিক রাখা** সবচেয়ে জরুরি — একটি শূন্য এদিক-ওদিক হলে পুরো অর্থ বদলে যায়। অনুবাদ শেষে সংখ্যাগুলো মিলিয়ে নিন।
-
-19. **Translate into English: "আমি কাজটি অবশ্যই করায় নিব।"** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 238]]*
-
-
-Answer: **"I will definitely get the work done."** *(বিকল্প: "I will certainly have the work done." / "I must get the work done.")*
-
-**মূল ব্যাকরণ — Causative গঠন**
-
-   বাংলা বাক্যটির অর্থ হলো, কাজটি বক্তা নিজে করবেন না, বরং **অন্যকে দিয়ে করিয়ে নেবেন**। ইংরেজিতে এই ভাব প্রকাশ করে **causative verb**।
-
-```
-সূত্র : get / have  +  OBJECT  +  PAST PARTICIPLE
-
-I will get the work done.          কাজটি করিয়ে নেব
-I will have the work done.         (একই অর্থ, একটু বেশি আনুষ্ঠানিক)
-I will do the work.                নিজে করব   <- ভিন্ন অর্থ
-```
-
-   অর্থাৎ **past participle** (*done*) ব্যবহারই এই গঠনের প্রাণ। *I will get the work to do* লেখা ভুল।
-
-**Causative-এর তিনটি রূপ একসঙ্গে মনে রাখুন**
-
-| গঠন | অর্থ | উদাহরণ |
-|---|---|---|
-| **have/get + object + past participle** | কাজটি করিয়ে নেওয়া | *I had my hair cut.* |
-| **make + person + base verb** | বাধ্য করা | *He made me do the work.* |
-| **get + person + to + verb** | রাজি করানো | *She got him to sign the paper.* |
-| **let + person + base verb** | অনুমতি দেওয়া | *Let him go.* |
-
-```
-I cut my hair.            - নিজে নিজের চুল কেটেছি
-I had my hair cut.        - নাপিত দিয়ে কাটিয়েছি   <- causative
-I got my car repaired.    - মিস্ত্রি দিয়ে সারিয়েছি
-I got the letter typed.   - কাউকে দিয়ে টাইপ করিয়েছি
-```
-
-- ***definitely* কোথায় বসবে:** সহায়ক ক্রিয়া ও মূল ক্রিয়ার মাঝে — *I **will definitely** get …*। বাক্যের শুরুতে বা শেষেও বসতে পারে, তবে মাঝখানেই সবচেয়ে স্বাভাবিক।
-- **মনে রাখার মতো বিষয়:** বাংলায় ‘করিয়ে নেওয়া’, ‘কাটিয়ে আনা’, ‘বানিয়ে নেওয়া’ ধরনের সব ক্রিয়াই ইংরেজিতে **causative** গঠনে যায়। এটি অনুবাদের প্রশ্নে বারবার আসে।
-
-20. **a. Translate the passage on 21st February from Bengali to English.** *[ICB Securities Trading Company Limited Assistant Programmer 27.06.2026 debug it (ET: N/A)]*
+2. **a. Translate the passage on 21st February from Bengali to English.** *[ICB Securities Trading Company Limited Assistant Programmer 27.06.2026 debug it (ET: N/A)]*
 
     Answer: *মূল বাংলা অনুচ্ছেদটি প্রশ্নপত্রের সঙ্গে সংগ্রহ করা যায়নি। তাই নিচে ২১শে ফেব্রুয়ারি নিয়ে একটি **প্রতিনিধিত্বমূলক অনুচ্ছেদ** এবং তার ইংরেজি অনুবাদ দেওয়া হলো, সঙ্গে এই বিষয়ে অনুবাদের সময় যে শব্দ ও গঠনগুলো লাগে সেগুলোর তালিকা।*
 
@@ -3876,10 +3073,744 @@ I got the letter typed.   - কাউকে দিয়ে টাইপ কর�
 
 - **মনে রাখার মতো বিষয়:** এ ধরনের অনুচ্ছেদে **নাম, তারিখ ও সংখ্যা** হুবহু ঠিক রাখতে হয়; বাকিটুকু ভাবানুবাদ। শহীদদের নাম ইংরেজিতে লেখার সময় প্রচলিত বানানই ব্যবহার করুন — Salam, Barkat, Rafiq, Jabbar, Shafiur।
 
+3. **Translate into English: "আমি কাজটি অবশ্যই করায় নিব।"** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 238]]*
+
+Answer: **"I will definitely get the work done."** *(বিকল্প: "I will certainly have the work done." / "I must get the work done.")*
+
+**মূল ব্যাকরণ — Causative গঠন**
+
+   বাংলা বাক্যটির অর্থ হলো, কাজটি বক্তা নিজে করবেন না, বরং **অন্যকে দিয়ে করিয়ে নেবেন**। ইংরেজিতে এই ভাব প্রকাশ করে **causative verb**।
+
+```
+সূত্র : get / have  +  OBJECT  +  PAST PARTICIPLE
+
+I will get the work done.          কাজটি করিয়ে নেব
+I will have the work done.         (একই অর্থ, একটু বেশি আনুষ্ঠানিক)
+I will do the work.                নিজে করব   <- ভিন্ন অর্থ
+```
+
+   অর্থাৎ **past participle** (*done*) ব্যবহারই এই গঠনের প্রাণ। *I will get the work to do* লেখা ভুল।
+
+**Causative-এর তিনটি রূপ একসঙ্গে মনে রাখুন**
+
+| গঠন | অর্থ | উদাহরণ |
+|---|---|---|
+| **have/get + object + past participle** | কাজটি করিয়ে নেওয়া | *I had my hair cut.* |
+| **make + person + base verb** | বাধ্য করা | *He made me do the work.* |
+| **get + person + to + verb** | রাজি করানো | *She got him to sign the paper.* |
+| **let + person + base verb** | অনুমতি দেওয়া | *Let him go.* |
+
+```
+I cut my hair.            - নিজে নিজের চুল কেটেছি
+I had my hair cut.        - নাপিত দিয়ে কাটিয়েছি   <- causative
+I got my car repaired.    - মিস্ত্রি দিয়ে সারিয়েছি
+I got the letter typed.   - কাউকে দিয়ে টাইপ করিয়েছি
+```
+
+- ***definitely* কোথায় বসবে:** সহায়ক ক্রিয়া ও মূল ক্রিয়ার মাঝে — *I **will definitely** get …*। বাক্যের শুরুতে বা শেষেও বসতে পারে, তবে মাঝখানেই সবচেয়ে স্বাভাবিক।
+- **মনে রাখার মতো বিষয়:** বাংলায় ‘করিয়ে নেওয়া’, ‘কাটিয়ে আনা’, ‘বানিয়ে নেওয়া’ ধরনের সব ক্রিয়াই ইংরেজিতে **causative** গঠনে যায়। এটি অনুবাদের প্রশ্নে বারবার আসে।
+
+4. **Translation English to Bangla:** *[BREB Assistant Programmer (AP) 21.02.2025 compact it 1336 (ET: N/A)]*
+
+Answer:
+
+- **English:** *Information technology has revolutionised modern communication and accelerated global development.*
+- **বাংলা:** *তথ্যপ্রযুক্তি আধুনিক যোগাযোগ ব্যবস্থায় বৈপ্লবিক পরিবর্তন এনেছে এবং বৈশ্বিক উন্নয়নকে ত্বরান্বিত করেছে।*
+
+**ইংরেজি থেকে বাংলায় অনুবাদের সময় যে বিষয়গুলো খেয়াল রাখতে হয়**
+
+| ইংরেজি | বাংলা | মন্তব্য |
+|---|---|---|
+| Information technology | তথ্যপ্রযুক্তি | প্রতিষ্ঠিত পরিভাষা, আলাদা করে লেখা হয় না |
+| has revolutionised | বৈপ্লবিক পরিবর্তন এনেছে | ‘revolutionise’-এর বাংলা ক্রিয়া নেই, তাই **নাম-ক্রিয়া** ব্যবহার করতে হয় |
+| accelerated | ত্বরান্বিত করেছে | ‘গতি বাড়িয়েছে’ও চলে, তবে এটি বেশি আনুষ্ঠানিক |
+| global development | বৈশ্বিক উন্নয়ন | ‘বিশ্বব্যাপী উন্নয়ন’ও গ্রহণযোগ্য |
+
+**মূল কৌশলগুলো**
+
+- **বাক্য গঠন পাল্টে যায়।** ইংরেজি **Subject – Verb – Object**, বাংলা **Subject – Object – Verb**। তাই ক্রিয়া বাক্যের শেষে চলে আসে।
+
+```
+English : Information technology (S) has revolutionised (V) communication (O).
+Bangla  : তথ্যপ্রযুক্তি (S)        যোগাযোগ ব্যবস্থায় (O)  পরিবর্তন এনেছে (V)।
+```
+
+- **Present perfect** (*has revolutionised*) বাংলায় হয় **‘-েছে’** রূপে — এনেছে, করেছে। এটি অতীতে শুরু হয়ে বর্তমানে ফল রেখে যাওয়া কাজ বোঝায়।
+- **প্রতিষ্ঠিত পরিভাষা ব্যবহার করুন:** technology — প্রযুক্তি; communication — যোগাযোগ; development — উন্নয়ন; sustainable — টেকসই; stakeholder — অংশীজন; infrastructure — অবকাঠামো।
+- **শব্দে-শব্দে অনুবাদ নয়, ভাবানুবাদ।** *revolutionised*-এর আক্ষরিক অনুবাদ ‘বিপ্লব করেছে’ বাংলায় অর্থহীন শোনায়।
+
+5. **Bengali to English:** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it 1324 (ET: DU)]*
+   * **(a)** শনিবার হতে সে অফিসে আসছে না।
+   * **(b)** আপনার ব্যাংক একাউন্ট এর স্থিতি জানার জন্য মোবাইল ব্যাংকিং এপ্লিকেশন এ লগইন করুন
+
+   Answer:
+
+- **(a)** *He has not been coming to the office since Saturday.*
+- **(b)** *Log in to the mobile banking application to check your bank account balance.*
+
+   **(a)-এর ব্যাকরণ — কেন ‘has not been coming’**
+
+   বাক্যটিতে **‘শনিবার হতে’** আছে, অর্থাৎ একটি নির্দিষ্ট সময় থেকে কাজটি চলছে (বা এ ক্ষেত্রে ঘটছে না) **এখনো পর্যন্ত**। এই ভাব প্রকাশ করে **Present Perfect Continuous** tense।
+
+```
+since + a POINT of time   : since Saturday, since 2020, since morning
+for   + a PERIOD of time  : for three days, for two years, for a long time
+
+সূত্র : have/has + been + verb-ing + since/for
+```
+
+   *He is not coming since Saturday* ভুল, কারণ present continuous দিয়ে ‘শনিবার থেকে এ পর্যন্ত’ বোঝানো যায় না। নেতিবাচক রূপে *has not been coming* লেখাই সঠিক। (*He has not come to the office since Saturday* — এটিও গ্রহণযোগ্য।)
+
+   **(b)-এর ব্যাকরণ — নির্দেশমূলক বাক্য**
+
+   এটি একটি **Imperative sentence** (আদেশ/নির্দেশ), তাই বাক্য শুরু হয় ক্রিয়ার **base form** দিয়ে, কোনো কর্তা লেখা হয় না।
+
+| Bangla | English | মন্তব্য |
+|---|---|---|
+| লগইন করুন | **Log in to** | ক্রিয়া হিসেবে **log in** দুই শব্দে; বিশেষ্য হিসেবে *a login* এক শব্দে |
+| স্থিতি | **balance** | ব্যাংকিং পরিভাষা; *status* বা *position* এখানে ভুল হবে |
+| জানার জন্য | **to check** | উদ্দেশ্য বোঝাতে infinitive of purpose |
+
+```
+verb  : Please LOG IN to your account.      (two words)
+noun  : Enter your LOGIN credentials.       (one word)
+ভুল   : Please login to your account.
+```
+
+- **Points to note:** ব্যাংকিং ও আইটি বাক্য অনুবাদে **প্রচলিত পরিভাষা** ব্যবহার করুন — account balance (স্থিতি), transaction (লেনদেন), deposit (জমা), withdrawal (উত্তোলন), statement (বিবরণী), interest (সুদ/মুনাফা)।
+
+6. **Translation [Bangla to English]** *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 compact it 431 (ET: BIBM)]*
+
+Answer:
+
+- **বাংলা:** ডিজিটাল ব্যাংকিং ব্যবস্থা সাধারণ মানুষের আর্থিক লেনদেনকে সহজ ও ঝুঁকিমুক্ত করেছে।
+- **English:** *Digital banking systems have made financial transactions easy and risk-free for common people.*
+
+**গঠনটি লক্ষ্য করুন — make + object + adjective**
+
+```
+have made   +   financial transactions   +   easy and risk-free
+   V                   O                      complement (adjective)
+```
+
+   ইংরেজিতে *make* ক্রিয়ার পরে কর্মের **অবস্থা** বোঝাতে বিশেষণ বসে, কোনো *to be* লাগে না। *make it easy*, *make life difficult*, *make the process simple* — এটিই গঠন। *make it to be easy* লেখা ভুল।
+
+**ব্যাংকিং ও আর্থিক পরিভাষা — অনুবাদে বারবার লাগবে**
+
+| বাংলা | English |
+|---|---|
+| লেনদেন | transaction |
+| স্থিতি | balance |
+| জমা / উত্তোলন | deposit / withdrawal |
+| সুদ বা মুনাফা | interest / profit |
+| ঋণ | loan, credit |
+| খেলাপি ঋণ | non-performing loan, default |
+| শাখা | branch |
+| হিসাব বিবরণী | account statement |
+| মূল্যস্ফীতি | inflation |
+| বৈদেশিক মুদ্রার রিজার্ভ | foreign exchange reserves |
+| প্রবাসী আয় | remittance |
+| আর্থিক অন্তর্ভুক্তি | financial inclusion |
+
+**আরও কয়েকটি নমুনা বাক্য**
+
+```
+মোবাইল ব্যাংকিং গ্রামীণ জনগোষ্ঠীর কাছে আর্থিক সেবা পৌঁছে দিয়েছে।
+-> Mobile banking has brought financial services to rural populations.
+
+অনলাইন লেনদেনে সাইবার নিরাপত্তা নিশ্চিত করা অপরিহার্য।
+-> Ensuring cyber security in online transactions is indispensable.
+```
+
+- **মনে রাখার মতো বিষয়:** ‘ঝুঁকিমুক্ত’-এর স্বাভাবিক ইংরেজি **risk-free** (হাইফেনসহ), *free from risk*-ও চলে। ‘সাধারণ মানুষ’ — *common people* বা *ordinary people*; *general people* ইংরেজিতে প্রচলিত নয়।
+
+7. **Earth Day inspires green innovation through participatory and collective action and encourages the adoption of ho sustainable practices across the financial system. It, therefore, serves as an opportunity for financial institutions to engage with their stakeholders and demonstrates their commitment to sustainable practices. Thus, Earth Day carries a deep significance in proproting sustainable and responsible financing which is an example of environmentally conscious investment practices, Positive environmental outcomes will be easily achieved if all financial sectors, stakeholders and investors alike are part of a long-term plan to improve the environmental health of this planet, along with the financial and human health. We celebrate Earth Day around the world, let us reaffirm our commitment towards building a greener, more tolerant, liveable and sustainable future for our next generations.** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 322 (ET: BIBM)]*
+
+Answer: ধরিত্রী দিবস অংশগ্রহণমূলক ও সম্মিলিত পদক্ষেপের মাধ্যমে সবুজ উদ্ভাবনকে অনুপ্রাণিত করে এবং সমগ্র আর্থিক ব্যবস্থায় টেকসই অনুশীলনের প্রসারকে উৎসাহিত করে। ফলে এটি আর্থিক প্রতিষ্ঠানগুলোর জন্য তাদের অংশীজনদের সঙ্গে সম্পৃক্ত হওয়ার এবং টেকসই চর্চায় নিজস্ব দায়বদ্ধতা প্রমাণের একটি সুযোগ তৈরি করে। এভাবে ধরিত্রী দিবস টেকসই ও দায়িত্বশীল অর্থায়নের প্রসারে গভীর তাৎপর্য বহন করে, যা পরিবেশ-সচেতন বিনিয়োগ চর্চার একটি উজ্জ্বল দৃষ্টান্ত। আর্থিক ও মানবস্বাস্থ্যের পাশাপাশি সকল আর্থিক খাত, অংশীজন ও বিনিয়োগকারী যদি এই গ্রহের পরিবেশগত স্বাস্থ্য পুনরুদ্ধারের দীর্ঘমেয়াদি পরিকল্পনার অংশীদার হন, তবে ইতিবাচক পরিবেশগত ফলাফল সহজেই অর্জিত হবে। বিশ্বজুড়ে ধরিত্রী দিবস উদযাপনের এই ক্ষণে আসুন আমরা ভবিষ্যৎ প্রজন্মের জন্য একটি অধিকতর সবুজ, সহনশীল, বাসযোগ্য ও টেকসই ভবিষ্যৎ বিনির্মাণে আমাদের অঙ্গীকার পুনর্ব্যক্ত করি।
+
+**পরিভাষার তালিকা — এই অনুচ্ছেদে ব্যবহৃত মূল শব্দগুলো**
+
+| English | বাংলা |
+|---|---|
+| Earth Day | ধরিত্রী দিবস (২২ এপ্রিল) |
+| green innovation | সবুজ উদ্ভাবন |
+| participatory and collective action | অংশগ্রহণমূলক ও সম্মিলিত পদক্ষেপ |
+| sustainable practices | টেকসই অনুশীলন / চর্চা |
+| financial system | আর্থিক ব্যবস্থা |
+| stakeholders | অংশীজন |
+| commitment | দায়বদ্ধতা / অঙ্গীকার |
+| responsible financing | দায়িত্বশীল অর্থায়ন |
+| environmentally conscious investment | পরিবেশ-সচেতন বিনিয়োগ |
+| environmental health | পরিবেশগত স্বাস্থ্য |
+| reaffirm our commitment | অঙ্গীকার পুনর্ব্যক্ত করা |
+| liveable | বাসযোগ্য |
+
+**অনুবাদের সময় যে সিদ্ধান্তগুলো নিতে হয়েছে**
+
+- **লম্বা ইংরেজি বাক্য ভেঙে দেওয়া।** ইংরেজিতে একটি বাক্যে অনেকগুলো খণ্ডবাক্য থাকতে পারে; বাংলায় তা টানলে দুর্বোধ্য হয়। তাই দীর্ঘ বাক্যগুলোকে ভেঙে ছোট বাক্যে সাজানো হয়েছে।
+- **‘It, therefore, serves as an opportunity’** — ইংরেজির নিষ্ক্রিয় ও নৈর্ব্যক্তিক ভঙ্গিকে বাংলায় সক্রিয় ভঙ্গিতে আনা হয়েছে: ‘এটি … একটি সুযোগ তৈরি করে’।
+- **‘Let us reaffirm’** — আহ্বানসূচক গঠন, বাংলায় ‘আসুন আমরা … করি’।
+- **মূল পাঠে কয়েকটি মুদ্রণত্রুটি আছে** — *ho sustainable*, *proproting*, *demonstrates* (হওয়ার কথা *demonstrate*), এবং শেষ বাক্যে *As we celebrate* থাকার কথা। অনুবাদে উদ্দিষ্ট অর্থ ধরে নেওয়া হয়েছে।
+
+- **মনে রাখার মতো বিষয়:** অনুচ্ছেদ অনুবাদে **পুরোটা আগে পড়ে নিন**, বিষয়বস্তু বুঝুন, তারপর বাক্য ধরে ধরে অনুবাদ করুন। পরিভাষা পুরো অনুচ্ছেদে **একরকম** রাখুন — একবার ‘অংশীজন’ লিখে পরে ‘স্টেকহোল্ডার’ লিখলে অনুবাদ দুর্বল হয়।
+
+8. **Bengali to English Translation:** *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 compact it 312 (ET: BIBM)]*
+   > পরীক্ষায় ভালো করতে হলে অবশ্যই আত্মবিশ্বাস রাখতে হবে। মনে এ বিশ্বাস রাখবেন যে, আমি ভালোভাবে সব প্রশ্নের উত্তর দিতে পারব বা আমার পরীক্ষাটা অবশ্যই ভালো হবে। একজন শিক্ষার্থীর মনেই যদি আত্মবিশ্বাস না থাকে বা আত্মবিশ্বাস কম থাকে, তাহলে পরীক্ষা নিয়ে তার মনে আগেই দুর্বলতা তৈরী হয়ে যায়। এর ফলে পড়ায় মন বসে না, মনোযোগও বাড়ে না, প্রস্তুতিও ভালো হয়না। তাই মনোযোগ বাড়াতে দরকার আত্মবিশ্বাস, যেদিকে অবশ্যই খেয়াল রাখতে হবে।
+
+   Answer: **To perform well in examinations, one must have self-confidence. You should keep the belief in your mind that "I will be able to answer all the questions properly" or "My examination will certainly go well." If a student lacks self-confidence, or has very little of it, a sense of weakness about the examination develops in their mind beforehand. As a result, they cannot concentrate on their studies, their attention does not improve, and their preparation remains inadequate. Therefore, self-confidence is essential for better concentration, and this is something every student must keep in mind.**
+
+   **অনুবাদের মূল সিদ্ধান্তগুলো**
+
+| Bangla | English | কেন |
+|---|---|---|
+| ভালো করতে হলে | **To perform well** | উদ্দেশ্য বোঝাতে infinitive দিয়ে বাক্য শুরু |
+| অবশ্যই … রাখতে হবে | **must have** | বাধ্যবাধকতা বোঝাতে modal *must* |
+| আত্মবিশ্বাস | **self-confidence** | এক শব্দে, হাইফেনসহ |
+| মনে বিশ্বাস রাখবেন | **keep the belief in your mind** | ‘রাখবেন’ — ভদ্র নির্দেশ, তাই *should keep* |
+| দুর্বলতা তৈরি হয়ে যায় | **a sense of weakness develops** | ‘feeling/sense of’ যোগ করলে ইংরেজি স্বাভাবিক হয় |
+| এর ফলে | **As a result / Consequently** | ফলাফলসূচক সংযোজক |
+| পড়ায় মন বসে না | **cannot concentrate on their studies** | বাগধারা, আক্ষরিক অনুবাদ চলবে না |
+
+   **যে ব্যাকরণগত বিষয়গুলো খেয়াল রাখতে হয়েছে**
+
+```
+"মন বসে না"  ->  আক্ষরিক : "mind does not sit"  (অর্থহীন)
+                 সঠিক    : "cannot concentrate"
+
+"একজন শিক্ষার্থীর" -> a student (singular)
+      তার জন্য সর্বনাম : "their" (লিঙ্গনিরপেক্ষ, আধুনিক ইংরেজিতে স্বীকৃত)
+      বিকল্প          : "his or her", অথবা বহুবচনে "students ... they"
+```
+
+- **উদ্ধৃতি:** বাংলায় যে অংশটি মনে মনে বলা কথা, ইংরেজিতে তা **উদ্ধৃতি চিহ্নের ভেতরে** রাখলে ভাবটি স্পষ্ট হয়।
+- **সংযোজক শব্দ ব্যবহার করুন:** *Consequently, Therefore, As a result, Moreover* — এগুলো অনুচ্ছেদকে এক সুতোয় বাঁধে এবং পরীক্ষায় নম্বর বাড়ায়।
+- **মনে রাখার মতো বিষয়:** অনুবাদে **বাগধারা ও মুখের কথার** আক্ষরিক অনুবাদ সবচেয়ে বড় ফাঁদ। বাংলা বাক্যটির **অর্থ** কী, সেটি ভেবে তারপর ইংরেজিতে স্বাভাবিক বাক্য লিখুন।
+
+9. **Translation Bangla to English** *[Combined Bank Assistant Programmer 09.02.2024 compact it 299 (ET: BIBM)], [NSDA Assistant Maintenance Engineer Date: 04-03-2022 compact it 660 (ET: N/A)], [Bangladesh Bank Assistant Programmer 03.02.2023 compact it 439 (ET: BIBM)], [Sonali Bank Ltd. Officer IT 2021 compact it 910 (ET: N/A)], [Sonali & Janata Bank Officer (IT) 14.10.2023 compact it 529 (ET: MIST)], [RAKUB Network System Engineer (PO) 10.10.2021 compact it 844 (ET: N/A)], [RAKUB Programmer (PO) 12.10.2021 compact it 854 (ET: N/A)], [RAKUB Maintenance Engineer (PO) 05.10.2021 compact it 858 (ET: N/A)], [BGDCL (Bakhrabad Gas) Assistant Engineer (CSE) 19.11.2021 compact it 875 (ET: BUET)], [BREB Assistant General Manager (IT) 2021 compact it 935 (ET: N/A)], [Janata Bank Assistant System Administrator 2021 compact it 940 (ET: N/A)]*
+
+   Answer: *এই কোডে একাধিক পরীক্ষার প্রশ্ন একত্র করা হয়েছে এবং মূল অনুচ্ছেদগুলো সংগ্রহ করা যায়নি। তাই নিচে একটি প্রতিনিধিত্বমূলক অনুবাদ এবং বাংলা-থেকে-ইংরেজি অনুবাদের **পূর্ণ পদ্ধতি** দেওয়া হলো, যা যেকোনো অনুচ্ছেদেই কাজে লাগবে।*
+
+   **নমুনা অনুবাদ**
+
+- **বাংলা:** তথ্যপ্রযুক্তির যথাযথ ব্যবহার শিক্ষার মান উন্নয়নে গুরুত্বপূর্ণ ভূমিকা পালন করে।
+- **English:** *The proper use of information technology plays a vital role in improving the quality of education.*
+
+   **অনুবাদের ছয়টি ধাপ**
+
+```
+ধাপ 1 : পুরো অনুচ্ছেদ একবার পড়ুন - বিষয় ও সুর (tone) বুঝে নিন
+ধাপ 2 : প্রতিটি বাক্যের কর্তা, ক্রিয়া ও কর্ম আলাদা করুন
+ধাপ 3 : বাংলা SOV ক্রম ভেঙে ইংরেজি SVO ক্রমে সাজান
+ধাপ 4 : কাল (tense) ঠিক করুন এবং পুরো অনুচ্ছেদে তা ধরে রাখুন
+ধাপ 5 : প্রবাদ ও বাগধারা থাকলে ইংরেজির সমতুল্য প্রবাদ বসান,
+         আক্ষরিক অনুবাদ নয়
+ধাপ 6 : শেষে পড়ে দেখুন - ইংরেজিটি স্বাভাবিক শোনাচ্ছে কি না
+```
+
+   **বাক্য গঠনের মূল পার্থক্য**
+
+```
+বাংলা   :  আমি (S)  বই (O)  পড়ি (V)         ->  SOV
+English :  I  (S)  read (V)  a book (O)      ->  SVO
+```
+
+   **যে ভুলগুলো সবচেয়ে বেশি হয়**
+
+| ভুল | কারণ | সঠিক রূপ |
+|---|---|---|
+| *I am agree with you* | বাংলা ‘আমি একমত’ থেকে সরাসরি অনুবাদ | *I agree with you* |
+| *He is my cousin brother* | বাংলায় ‘খালাতো ভাই’ | *He is my cousin* |
+| *Discuss about the matter* | ‘নিয়ে আলোচনা’ | *Discuss the matter* |
+| *Return back / repeat again* | বাংলায় জোর দিতে দুবার বলা | *Return / repeat* |
+| *One of my friend* | একবচন-বহুবচন | *One of my friends* |
+
+   **কাজে লাগার মতো পরিভাষা**
+
+```
+তথ্যপ্রযুক্তি - information technology      টেকসই উন্নয়ন - sustainable development
+জনশক্তি      - manpower / workforce         দক্ষতা       - skill, efficiency
+অবকাঠামো     - infrastructure               কর্মসংস্থান  - employment
+মূল্যস্ফীতি  - inflation                    রেমিট্যান্স  - remittance
+```
+
+- **মনে রাখার মতো বিষয়:** অনুবাদে পুরো নম্বর আসে **স্বাভাবিক ইংরেজি** লিখলে। একটি কঠিন শব্দ মনে না এলে সহজ প্রতিশব্দ দিয়ে পুরো বাক্যটি ঠিকভাবে লেখাই ভালো — অসম্পূর্ণ বাক্য ছেড়ে দেওয়া নয়।
+
+10. **Translate the following passage into English:** *[Bangladesh Bank Senior Officer (IT), Grade-9 (Job ID-25104) 2024 (ET: N/A)]*
+“কথায় আছে, সময়ের এক ফোঁড় অসময়ের দশ ফোঁড়। অথচ আমরা আজ করব কাল করব বলে কাজ ফেলে রেখে ভাগ্যের দোহাই দিতে পছন্দ করি। আকাশকুসুম কল্পনা করে জীবনে রাতারাতি সফল হওয়া যায় না। যে জাতি যত বেশি পরিশ্রমী, সে জাতি তত বেশি উন্নত। তাই কথায় কথায় অজুহাত না দেখিয়ে আমাদের এখনই কাজে নেমে পড়া উচিত।”
+
+    Answer: **There is a saying, "A stitch in time saves nine." Yet we like to put off our work, saying "I will do it today, I will do it tomorrow," and then blame our fate. One cannot succeed overnight in life by building castles in the air. The more hardworking a nation is, the more developed it becomes. Therefore, instead of making excuses at every step, we should get down to work right now.**
+
+    **প্রবাদ ও বাগধারার অনুবাদ — এটিই এই প্রশ্নের মূল পরীক্ষা**
+
+| বাংলা | English | ধরন |
+|---|---|---|
+| সময়ের এক ফোঁড় অসময়ের দশ ফোঁড় | **A stitch in time saves nine** | প্রবাদের সরাসরি সমতুল্য |
+| আকাশকুসুম কল্পনা করা | **to build castles in the air** | বাগধারার সমতুল্য |
+| ভাগ্যের দোহাই দেওয়া | **to blame one's fate** | ভাবানুবাদ |
+| কাজ ফেলে রাখা | **to put off work** | phrasal verb |
+| কথায় কথায় অজুহাত দেখানো | **to make excuses at every step** | ভাবানুবাদ |
+| কাজে নেমে পড়া | **to get down to work** | idiomatic phrasal verb |
+
+    **‘যত বেশি … তত বেশি’ — double comparative গঠন**
+
+```
+সূত্র   : The + comparative + subject + verb ,  the + comparative + subject + verb
+
+বাংলা  : যে জাতি যত বেশি পরিশ্রমী, সে জাতি তত বেশি উন্নত।
+English: THE MORE hardworking a nation is, THE MORE developed it becomes.
+
+আরও উদাহরণ :
+   The harder you work, the better you will do.
+   The more we read, the more we learn.
+```
+
+   এই গঠনে **দুই অংশেই ‘the’ লাগে** এবং প্রথম অংশের পরে কমা বসে — এটি না করলে বাক্যটি ভুল হয়।
+
+- **‘আজ করব কাল করব’** — ইংরেজিতে এর নির্দিষ্ট প্রতিশব্দ **procrastination** (গড়িমসি)। পুরো বাক্যটি এক শব্দে লেখা যেত: *we prefer to procrastinate and blame our fate* — এটিও চমৎকার অনুবাদ।
+- **মনে রাখার মতো বিষয়:** প্রবাদের অনুবাদে **আক্ষরিক অনুবাদ সবচেয়ে বড় ভুল**। ‘সময়ের এক ফোঁড়’-কে *"one stitch of time"* লিখলে কোনো অর্থই দাঁড়ায় না। ইংরেজির **সমতুল্য প্রবাদ** মুখস্থ রাখাই একমাত্র উপায়।
+
+11. **Translate Bangla to English:** *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 compact it 559 (ET: BIBM)]*
+
+Answer:
+
+- **বাংলা:** তথ্যপ্রযুক্তির অবকাঠামোগত উন্নয়ন ব্যাংকিং খাতের সার্বিক দক্ষতা উল্লেখযোগ্যভাবে বৃদ্ধি করেছে।
+- **English:** *The infrastructural development of information technology has significantly enhanced the overall efficiency of the banking sector.*
+
+**কেন এই শব্দগুলো**
+
+| বাংলা | English | মন্তব্য |
+|---|---|---|
+| অবকাঠামোগত উন্নয়ন | infrastructural development | *infrastructure*-এর বিশেষণ রূপ *infrastructural* |
+| ব্যাংকিং খাত | the banking sector | ‘খাত’ = sector; *the* বসবে, কারণ নির্দিষ্ট |
+| সার্বিক দক্ষতা | overall efficiency | *total efficiency* ইংরেজিতে অস্বাভাবিক |
+| উল্লেখযোগ্যভাবে | significantly | *remarkably*, *considerably*-ও চলে |
+| বৃদ্ধি করেছে | has enhanced | *increased*-এর চেয়ে *enhanced* বেশি মানানসই |
+
+**কাল নির্বাচন — কেন present perfect**
+
+   বাংলা ‘করেছে’ অতীতে ঘটা এমন কাজ বোঝায় যার ফল **এখনো বিদ্যমান**। ইংরেজিতে এর যথাযথ রূপ **present perfect** (*has enhanced*)। *enhanced* (past simple) লিখলে ঘটনাটি অতীতে শেষ হয়ে গেছে বোঝাত।
+
+```
+বৃদ্ধি করেছে        ->  has enhanced        (ফল এখনো আছে)
+বৃদ্ধি করেছিল       ->  had enhanced        (আরও আগের অতীত)
+বৃদ্ধি করছে         ->  is enhancing        (চলমান)
+```
+
+**আইটি ও ব্যাংকিং পরিভাষা**
+
+```
+তথ্যপ্রযুক্তি    - information technology    ডিজিটাল লেনদেন - digital transaction
+অবকাঠামো        - infrastructure            সাইবার নিরাপত্তা - cyber security
+তথ্যভান্ডার      - database                  স্বয়ংক্রিয়করণ   - automation
+সফটওয়্যার উন্নয়ন - software development     ই-গভর্ন্যান্স    - e-governance
+নেটওয়ার্ক        - network                   কোর ব্যাংকিং    - core banking
+```
+
+- **নমুনা বাক্য:** *কোর ব্যাংকিং সফটওয়্যার চালুর ফলে গ্রাহকসেবা দ্রুততর হয়েছে।* → *The introduction of core banking software has made customer service faster.*
+- **মনে রাখার মতো বিষয়:** বিশেষ্য থেকে বিশেষণ গঠন খেয়াল রাখুন — *infrastructure → infrastructural*, *institution → institutional*, *industry → industrial*, *finance → financial*।
+
+12. **Translation (Bangla to English)**
+    **যুব উন্নয়ন বিষয়ক......** *[Combined Bank Senior Officer (IT) 13.10.2023 compact it 521 (ET: MIST)]*
+
+   Answer:
+
+- **বাংলা:** যুবসমাজ যেকোনো দেশের সবচেয়ে শক্তিশালী চালিকাশক্তি। উপযুক্ত কারিগরি প্রশিক্ষণ ও কর্মসংস্থানের সুযোগ সৃষ্টির মাধ্যমে তাদের জাতীয় উন্নয়নের মূল স্রোতে সম্পৃক্ত করা সম্ভব।
+- **English:** *The youth are the most powerful driving force of any nation. By creating opportunities for appropriate technical training and employment, it is possible to integrate them into the mainstream of national development.*
+
+   **ব্যাকরণের একটি গুরুত্বপূর্ণ বিন্দু — "youth" শব্দটি**
+
+```
+the youth  = young people as a group  ->  PLURAL verb
+             The youth ARE the future of the nation.
+a youth    = one young person         ->  singular
+             A youth was seen near the gate.
+youth      = the period of being young (abstract)
+             He spent his youth in the village.
+```
+
+   অর্থাৎ ‘যুবসমাজ’ বোঝাতে **the youth + plural verb** লিখতে হবে। *The youth is* লেখা সাধারণ ভুল।
+
+   **যুব ও উন্নয়ন বিষয়ক পরিভাষা**
+
+| বাংলা | English |
+|---|---|
+| যুবসমাজ | the youth, young generation |
+| চালিকাশক্তি | driving force |
+| কারিগরি প্রশিক্ষণ | technical / vocational training |
+| কর্মসংস্থান | employment |
+| দক্ষ জনশক্তি | skilled manpower / workforce |
+| মূল স্রোতে সম্পৃক্ত করা | to integrate into the mainstream |
+| জনমিতিক লভ্যাংশ | demographic dividend |
+| আত্মকর্মসংস্থান | self-employment |
+| বেকারত্ব | unemployment |
+| উদ্যোক্তা | entrepreneur |
+
+   **আরও কয়েকটি নমুনা বাক্য**
+
+```
+বাংলাদেশের জনসংখ্যার বড় অংশ তরুণ, যা একটি বিরাট সম্ভাবনা।
+-> A large portion of Bangladesh's population is young, which is a great potential.
+
+কর্মমুখী শিক্ষা বেকারত্ব হ্রাসে সবচেয়ে কার্যকর উপায়।
+-> Job-oriented education is the most effective way to reduce unemployment.
+```
+
+- **মনে রাখার মতো বিষয়:** *By + -ing* দিয়ে উপায় বোঝানো যায় (*By creating opportunities …*), আর *It is possible to …* গঠনটি ‘সম্ভব’ বোঝাতে স্বাভাবিক ইংরেজি দেয়।
+
+13. **Bangla to English Translation (Bank, Economy Related)** *[Combined Bank Assistant Programmer 09.06.2023 compact it 497 (ET: N/A)]*
+
+Answer:
+
+- **বাংলা:** টেকসই অর্থনৈতিক উন্নয়ন নিশ্চিত করতে মূল্যস্ফীতি নিয়ন্ত্রণ ও বৈদেশিক মুদ্রার রিজার্ভ স্থিতিশীল রাখা অত্যন্ত জরুরি।
+- **English:** *To ensure sustainable economic development, controlling inflation and stabilising foreign exchange reserves are of paramount importance.*
+
+**গঠনটি লক্ষ্য করুন**
+
+```
+To ensure ... ,  controlling X and stabilising Y   are   of paramount importance.
+   |                    |                            |
+উদ্দেশ্য-সূচক      দুটি gerund = বাক্যের কর্তা      বহুবচন ক্রিয়া
+infinitive
+```
+
+- **Gerund কর্তা হিসেবে:** *controlling* ও *stabilising* — দুটি **gerund** মিলে বহুবচন কর্তা, তাই ক্রিয়া **are**। একটি মাত্র gerund হলে হতো *is*।
+- ***of paramount importance*** = অত্যন্ত গুরুত্বপূর্ণ। এটি *extremely important*-এর আনুষ্ঠানিক রূপ। একই ধাঁচের গঠন: *of great value*, *of no use*, *of utmost urgency*।
+
+**অর্থনীতি ও ব্যাংকিং পরিভাষা — অনুবাদে বারবার লাগে**
+
+| বাংলা | English |
+|---|---|
+| মূল্যস্ফীতি | inflation |
+| মুদ্রাস্ফীতি নিয়ন্ত্রণ | inflation control |
+| বৈদেশিক মুদ্রার রিজার্ভ | foreign exchange reserves |
+| মুদ্রানীতি | monetary policy |
+| রাজস্ব নীতি | fiscal policy |
+| বাণিজ্য ঘাটতি | trade deficit |
+| মাথাপিছু আয় | per capita income |
+| জিডিপি প্রবৃদ্ধি | GDP growth |
+| খেলাপি ঋণ | non-performing loan |
+| বাজেট ঘাটতি | budget deficit |
+| রেমিট্যান্স প্রবাহ | remittance inflow |
+| দারিদ্র্য বিমোচন | poverty alleviation |
+
+**আরও নমুনা বাক্য**
+
+```
+রপ্তানি বহুমুখীকরণ ছাড়া টেকসই প্রবৃদ্ধি সম্ভব নয়।
+-> Sustainable growth is not possible without export diversification.
+
+প্রবাসী আয় বাংলাদেশের অর্থনীতির অন্যতম প্রধান স্তম্ভ।
+-> Remittance is one of the main pillars of Bangladesh's economy.
+```
+
+- **মনে রাখার মতো বিষয়:** অর্থনীতির অনুবাদে **প্রচলিত ইংরেজি পরিভাষাই** ব্যবহার করুন; নিজে নতুন শব্দ বানালে অর্থ নষ্ট হয়। *reserves* সব সময় **বহুবচনে**, এবং *inflation* অগণনীয় — এর আগে *an* বসে না।
+
+14. **ইংরেজিতে অনুবাদ করুন: অভাবে স্বভাব নষ্ট, তেল এর চেয়ে পানি ভারী, তুমি আমাকে কেন এড়িয়ে চলছো?, তিনি এতোক্ষণে ঢাকায় পৌঁছে থাকবেন, আমি তাকে উপহাস করিনি।** *[BARC Data Entry Officer 10.09.2022 compact it 703 (ET: N/A)]*
+
+    Answer:
+
+| বাংলা | English |
+|---|---|
+| অভাবে স্বভাব নষ্ট | **Necessity knows no law.** |
+| তেলের চেয়ে পানি ভারী | **Water is heavier than oil.** |
+| তুমি আমাকে কেন এড়িয়ে চলছো? | **Why are you avoiding me?** |
+| তিনি এতক্ষণে ঢাকায় পৌঁছে থাকবেন | **He will have reached Dhaka by now.** |
+| আমি তাকে উপহাস করিনি | **I did not mock him.** |
+
+    **প্রতিটির ব্যাখ্যা**
+
+    **১. অভাবে স্বভাব নষ্ট** — এটি একটি **প্রবাদ**, তাই আক্ষরিক অনুবাদ চলবে না। প্রচলিত ইংরেজি প্রবাদ **"Necessity knows no law"**। বিকল্প: *Poverty breeds crime* বা *Want makes a man a thief*।
+
+    **২. তেলের চেয়ে পানি ভারী** — সরল **comparative degree**: *heavier than*। (বিজ্ঞানগতভাবেও সত্য — পানির ঘনত্ব ১ g/cm³, আর তেলের প্রায় ০.৯, তাই তেল পানির ওপর ভাসে।)
+
+    **৩. তুমি আমাকে কেন এড়িয়ে চলছো?** — চলমান কাজ, তাই **present continuous**: *Why are you avoiding me?* লক্ষ্য করুন, **avoid**-এর পরে কোনো preposition বসে না; *avoiding from me* লেখা ভুল। আর *avoid*-এর পরে ক্রিয়া এলে তা **gerund** হয়: *avoid going*, কখনোই *avoid to go* নয়।
+
+    **৪. তিনি এতক্ষণে ঢাকায় পৌঁছে থাকবেন** — এটিই সবচেয়ে কঠিন বাক্য। এখানে **অনুমান** করা হচ্ছে যে কাজটি **এতক্ষণে শেষ হয়ে গেছে**। এই ভাব প্রকাশ করে **Future Perfect** tense।
+
+```
+সূত্র : will have + past participle
+
+He WILL HAVE REACHED Dhaka by now.
+   = আমার ধারণা, তিনি এতক্ষণে পৌঁছে গেছেন।
+
+তুলনা :
+   He will reach Dhaka.        - ভবিষ্যতে পৌঁছাবেন
+   He has reached Dhaka.       - নিশ্চিতভাবে পৌঁছেছেন
+   He will have reached Dhaka. - সম্ভবত এতক্ষণে পৌঁছে গেছেন  <- এটিই সঠিক
+```
+
+    **৫. আমি তাকে উপহাস করিনি** — সরল **past simple negative**: *I did not mock him* বা *I did not make fun of him*। (*Laugh at* বললে ‘হাসা’ বোঝায়, যা কাছাকাছি কিন্তু হুবহু এক নয়।) মনে রাখুন — *did not*-এর পরে ক্রিয়া সব সময় **base form**-এ থাকে, *did not mocked* ভুল।
+
+- **মনে রাখার মতো বিষয়:** এ ধরনের মিশ্র প্রশ্নে প্রথমেই বুঝে নিন কোনটি **প্রবাদ** (সমতুল্য প্রবাদ লিখুন) আর কোনটি **সাধারণ বাক্য** (কাল ঠিক করে অনুবাদ করুন)।
+
+15. **বাংলা থেকে ইংরেজিতে অনুবাদ।** *[NSDA Assistant Programmer Date: 04-03-2022 compact it 658 (ET: N/A)]*
+
+Answer:
+
+- **বাংলা:** দক্ষ জনশক্তি গড়ে তুলতে জাতীয় দক্ষতা উন্নয়ন কর্তৃপক্ষ গুরুত্বপূর্ণ ভূমিকা পালন করছে।
+- **English:** *The National Skills Development Authority is playing a crucial role in developing a skilled workforce.*
+
+**গঠনটি লক্ষ্য করুন**
+
+```
+play a role IN + VERB-ing       ->  plays a vital role IN developing ...
+play a role IN + NOUN           ->  plays a key role IN national development
+```
+
+   **preposition টি সব সময় *in***, এবং তার পরে **gerund** বা বিশেষ্য বসে। *play a role to develop* লেখা ভুল — এটি এই প্রশ্নের প্রধান ব্যাকরণগত শিক্ষা।
+
+**কেন present continuous**
+
+   বাংলা ‘পালন করছে’ চলমান কাজ বোঝায়, তাই **present continuous** (*is playing*)। কাজটি যদি সাধারণ সত্য হতো, তবে *plays* হতো।
+
+**প্রতিষ্ঠানের নাম অনুবাদে একটি নিয়ম**
+
+   সরকারি প্রতিষ্ঠানের **প্রাতিষ্ঠানিক ইংরেজি নামটিই** লিখতে হয় — নিজে অনুবাদ করা যায় না।
+
+| বাংলা নাম | প্রাতিষ্ঠানিক ইংরেজি নাম |
+|---|---|
+| জাতীয় দক্ষতা উন্নয়ন কর্তৃপক্ষ | National Skills Development Authority (NSDA) |
+| বাংলাদেশ কম্পিউটার কাউন্সিল | Bangladesh Computer Council (BCC) |
+| তথ্য ও যোগাযোগ প্রযুক্তি বিভাগ | Information and Communication Technology Division |
+| পল্লী বিদ্যুতায়ন বোর্ড | Rural Electrification Board (REB) |
+| বাংলাদেশ পরিসংখ্যান ব্যুরো | Bangladesh Bureau of Statistics (BBS) |
+| দুর্নীতি দমন কমিশন | Anti-Corruption Commission (ACC) |
+
+**দক্ষতা-বিষয়ক পরিভাষা**
+
+```
+দক্ষ জনশক্তি   - skilled manpower / skilled workforce
+কারিগরি শিক্ষা - technical education      প্রশিক্ষণ    - training
+সনদায়ন        - certification             কর্মমুখী     - job-oriented
+দক্ষতার ঘাটতি  - skills gap                শিক্ষানবিশি  - apprenticeship
+```
+
+- **মনে রাখার মতো বিষয়:** *manpower* ও *workforce* অগণনীয় — *manpowers* লেখা যায় না। আর *skill* গণনীয়, তাই *skills development* বহুবচনে লেখা হয়।
+
+16. **Translate into English: (a) আমি যদি পরীক্ষায় প্রথম হতাম (b) পাপের ধন প্রায়শ্চিত্তে যায়। (c) আয় বুঝে ব্যয় কর। (d) যেমন বাপ, তেমন ব্যাটা।** *[BOF Assistant Programmer 2022 compact it 735 (ET: MIST)]*
+
+    Answer:
+
+| বাংলা | English |
+|---|---|
+| (a) আমি যদি পরীক্ষায় প্রথম হতাম! | **If only I had stood first in the examination!** |
+| (b) পাপের ধন প্রায়শ্চিত্তে যায় | **Ill got, ill spent.** |
+| (c) আয় বুঝে ব্যয় কর | **Cut your coat according to your cloth.** |
+| (d) যেমন বাপ, তেমন ব্যাটা | **Like father, like son.** |
+
+    **(a) অবাস্তব ইচ্ছা — optative / wish গঠন**
+
+    ‘যদি … হতাম’ একটি **অপূর্ণ ইচ্ছা** বোঝায় — বাস্তবে তা ঘটেনি। ইংরেজিতে এর কয়েকটি স্বীকৃত রূপ আছে:
+
+```
+If only I had stood first in the examination!       (অতীতের অপূর্ণ ইচ্ছা)
+Had I stood first in the examination!                (inversion - সাহিত্যিক)
+I wish I had stood first in the examination.         (wish + past perfect)
+Would that I had stood first in the examination!     (প্রাচীন/সাহিত্যিক)
+```
+
+    **নিয়মটি:** *wish* বা *if only*-এর পরে **বর্তমানের** অবাস্তব ইচ্ছা হলে **past simple** (*I wish I were rich*), আর **অতীতের** অপূর্ণ ইচ্ছা হলে **past perfect** (*I wish I had passed*)। পরীক্ষা যেহেতু হয়ে গেছে, তাই এখানে past perfect।
+
+    **(b) পাপের ধন প্রায়শ্চিত্তে যায়** — অসৎ উপায়ে অর্জিত সম্পদ টেকে না। ইংরেজি প্রবাদ **"Ill got, ill spent."** বিকল্প: *Ill-gotten gains never prosper*।
+
+    **(c) আয় বুঝে ব্যয় কর** — সামর্থ্য অনুযায়ী খরচ করা। ইংরেজি প্রবাদ **"Cut your coat according to your cloth."** বিকল্প: *Live within your means*।
+
+    **(d) যেমন বাপ, তেমন ব্যাটা** — **"Like father, like son."** লক্ষ্য করুন, এই গঠনে **কোনো ক্রিয়া নেই** — এটিই প্রবাদটির স্বীকৃত রূপ। একই ছাঁচে: *Like mother, like daughter*; *Like master, like man*।
+
+    **আরও কিছু পরিচিত প্রবাদ একসঙ্গে মনে রাখুন**
+
+```
+যত গর্জে তত বর্ষে না        - Barking dogs seldom bite.
+অতি লোভে তাঁতি নষ্ট          - Grasp all, lose all.
+নাচতে না জানলে উঠান বাঁকা   - A bad workman quarrels with his tools.
+চোরে চোরে মাসতুতো ভাই      - Birds of a feather flock together.
+বিপদে বন্ধুর পরিচয়          - A friend in need is a friend indeed.
+ঝোপ বুঝে কোপ মারা          - Strike while the iron is hot.
+একতাই বল                    - Unity is strength.
+```
+
+- **মনে রাখার মতো বিষয়:** প্রবাদ অনুবাদে **মুখস্থ বিকল্পই একমাত্র পথ**। শব্দে-শব্দে অনুবাদ করলে অর্থ সম্পূর্ণ হারিয়ে যায়।
+
+17. **৩. অনুবাদ কর: (a) তুমি কি গাড়ী চালাতে পারো? (b) মিথ্যা বলি ওনা।** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 compact it 943 (ET: N/A)]*
+
+    Answer:
+
+- **(a)** তুমি কি গাড়ি চালাতে পারো? → ***Can you drive a car?***
+- **(b)** মিথ্যা বলিও না। → ***Do not tell a lie.*** *(বা: Never tell a lie.)*
+
+    **(a)-এর ব্যাকরণ**
+
+    ‘পারো’ **সামর্থ্য** বোঝাচ্ছে, তাই modal **can**। প্রশ্নবোধক করতে *can* কর্তার আগে বসে, এবং modal-এর পরে ক্রিয়া সব সময় **base form**-এ থাকে।
+
+```
+Can you drive a car?           correct
+Can you to drive a car?        wrong - modal-এর পরে "to" বসে না
+Do you can drive a car?        wrong - modal-এর সঙ্গে "do" লাগে না
+Can you driving a car?         wrong - base form লাগবে
+```
+
+   **‘গাড়ি’-র আগে *a* কেন:** *car* একটি **গণনীয় একবচন** বিশেষ্য, তাই article অপরিহার্য।
+
+    **(b)-এর ব্যাকরণ**
+
+   এটি একটি **নেতিবাচক নির্দেশবাচক (negative imperative)** বাক্য। গঠন: **Do not + base verb**, কর্তা উহ্য থাকে।
+
+```
+Do not tell a lie.          (সরাসরি নিষেধ)
+Never tell a lie.           (আরও জোরালো)
+Don't tell a lie.           (কথ্য সংক্ষিপ্ত রূপ)
+Let us not tell a lie.      (first person - "আসুন আমরা না বলি")
+```
+
+   **শব্দচয়ন লক্ষ্য করুন:** মিথ্যার সঙ্গে বসে **tell** — *tell a lie*, *tell the truth*। *say a lie* বা *speak a lie* ইংরেজিতে ভুল।
+
+    **say / tell / speak / talk — চারটি ক্রিয়ার পার্থক্য**
+
+| ক্রিয়া | গঠন | উদাহরণ |
+|---|---|---|
+| **say** | say something (to somebody) | *He said nothing to me.* |
+| **tell** | tell somebody something | *Tell me the truth.* |
+| **speak** | speak a language; speak to somebody | *She speaks English.* |
+| **talk** | talk to/with somebody about something | *They talked about politics.* |
+
+   **tell-এর সঙ্গে বসা নির্দিষ্ট শব্দগুলো:** *tell a lie, tell the truth, tell a story, tell the time, tell a secret* — এগুলো মুখস্থ রাখলে ভুল হবে না।
+
+18. **৯. মহিলা ও শিশু বিষয়ক মন্ত্রণালয়ের নাম ইংরেজিতে লিখ।** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 945 (ET: N/A)]*
+
+   Answer: **Ministry of Women and Children Affairs**
+
+   **নামটির গঠন লক্ষ্য করুন**
+
+```
+Ministry  of  Women  and  Children  Affairs
+    |          |            |           |
+ মন্ত্রণালয়   বহুবচন     বহুবচন      "বিষয়ক"
+```
+
+- **Women ও Children — দুটোই বহুবচন।** *Woman* ও *Child*-এর অনিয়মিত বহুবচন। *Ministry of Woman and Child Affairs* লেখা ভুল।
+- **Affairs** বহুবচনে, কারণ ‘বিষয়াবলি’ বোঝাচ্ছে। (তুলনা করুন: *Ministry of Foreign Affairs*, *Ministry of Home Affairs*।)
+- **সংক্ষিপ্ত রূপ:** **MoWCA**।
+
+   **প্রধান মন্ত্রণালয়গুলোর ইংরেজি নাম — একসঙ্গে মনে রাখুন**
+
+| বাংলা | English |
+|---|---|
+| মহিলা ও শিশু বিষয়ক মন্ত্রণালয় | **Ministry of Women and Children Affairs** |
+| স্বরাষ্ট্র মন্ত্রণালয় | Ministry of Home Affairs |
+| পররাষ্ট্র মন্ত্রণালয় | Ministry of Foreign Affairs |
+| অর্থ মন্ত্রণালয় | Ministry of Finance |
+| শিক্ষা মন্ত্রণালয় | Ministry of Education |
+| স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রণালয় | Ministry of Health and Family Welfare |
+| কৃষি মন্ত্রণালয় | Ministry of Agriculture |
+| বিদ্যুৎ, জ্বালানি ও খনিজ সম্পদ মন্ত্রণালয় | Ministry of Power, Energy and Mineral Resources |
+| ডাক, টেলিযোগাযোগ ও তথ্যপ্রযুক্তি মন্ত্রণালয় | Ministry of Posts, Telecommunications and Information Technology |
+| জনপ্রশাসন মন্ত্রণালয় | Ministry of Public Administration |
+| ভূমি মন্ত্রণালয় | Ministry of Land |
+| শ্রম ও কর্মসংস্থান মন্ত্রণালয় | Ministry of Labour and Employment |
+| দুর্যোগ ব্যবস্থাপনা ও ত্রাণ মন্ত্রণালয় | Ministry of Disaster Management and Relief |
+
+- **মনে রাখার মতো বিষয়:** প্রতিষ্ঠানের নাম কখনো নিজে অনুবাদ করবেন না — **প্রাতিষ্ঠানিক ইংরেজি নামটিই** ব্যবহার করতে হয়। পরীক্ষায় এ ধরনের প্রশ্নে বানান ও বহুবচনেই নম্বর কাটা যায়।
+
+19. **বঙ্গবন্ধুকে নিয়ে চারটি বাংলা বাক্য ছিলো, সেগুলোর ইংরেজিতে ট্রান্সলেশন।** *[BREB Junior Assistant Manager (ICT) 2021 compact it 949 (ET: N/A)]*
+
+    Answer:
+
+| বাংলা | English |
+|---|---|
+| বঙ্গবন্ধু শেখ মুজিবুর রহমান আমাদের জাতির পিতা। | **Bangabandhu Sheikh Mujibur Rahman is the Father of the Nation of Bangladesh.** |
+| তিনি ১৯৭১ সালের ৭ই মার্চ স্বাধীনতার ঐতিহাসিক ডাক দেন। | **He gave the historic call for independence on 7 March 1971.** |
+| তাঁর বলিষ্ঠ নেতৃত্বে বাংলাদেশ স্বাধীনতা অর্জন করে। | **Bangladesh achieved independence under his dynamic leadership.** |
+| তিনি আজীবন নিপীড়িত মানুষের মুক্তির জন্য সংগ্রাম করেছেন। | **Throughout his life, he struggled for the emancipation of the oppressed.** |
+
+    **অনুবাদে যে বিষয়গুলো খেয়াল রাখতে হয়েছে**
+
+| বাংলা | English | মন্তব্য |
+|---|---|---|
+| জাতির পিতা | the Father of the Nation | উপাধি, তাই **বড় হাতের অক্ষর** ও **the** |
+| ঐতিহাসিক ডাক | the historic call | *historic* = ইতিহাস-সৃষ্টিকারী; *historical* = ইতিহাস-সম্পর্কিত |
+| বলিষ্ঠ নেতৃত্ব | dynamic / charismatic leadership | *strong leadership*-ও চলে |
+| নিপীড়িত মানুষ | the oppressed | **the + বিশেষণ** = সেই শ্রেণির সব মানুষ |
+| মুক্তি | emancipation / liberation | *freedom*-এর চেয়ে বেশি আনুষ্ঠানিক |
+
+    **দুটি গুরুত্বপূর্ণ ব্যাকরণ বিন্দু**
+
+```
+(১) historic না historical?
+    historic   = ইতিহাসে গুরুত্বপূর্ণ   ->  a historic speech, a historic day
+    historical = ইতিহাস-সম্পর্কিত      ->  a historical novel, historical records
+    এখানে 7 March এর ভাষণ ইতিহাস বদলে দিয়েছিল, তাই HISTORIC.
+
+(২) তারিখ লেখার নিয়ম
+    British : on 7 March 1971   /  on the 7th of March, 1971
+    American: on March 7, 1971
+    একই লেখায় একটি রীতিই ধরে রাখুন।
+```
+
+    **ঐতিহাসিক প্রসঙ্গের দরকারি শব্দভান্ডার**
+
+```
+মুক্তিযুদ্ধ      - the War of Liberation / the Liberation War
+স্বাধীনতা ঘোষণা  - the Declaration of Independence
+অসহযোগ আন্দোলন  - the Non-cooperation Movement
+ভাষা আন্দোলন     - the Language Movement
+গণহত্যা         - genocide
+মুক্তিযোদ্ধা     - freedom fighter
+আত্মত্যাগ       - sacrifice
+সার্বভৌমত্ব      - sovereignty
+```
+
+- **মনে রাখার মতো বিষয়:** **বঙ্গবন্ধুর ৭ মার্চের ভাষণ** ২০১৭ সালে ইউনেস্কোর **‘মেমোরি অব দ্য ওয়ার্ল্ড’** আন্তর্জাতিক নিবন্ধনে স্থান পায় — অনুবাদে বা রচনায় এই তথ্যটি কাজে লাগে।
+
+20. **Translate the following passage into English.** *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
+করোনার টিকা বাজারে এলে দেশের সবার জন্য তা সংগ্রহ করতে চায় সরকার। ধারণা করা হচ্ছে, সবার জন্য টিকা সংগ্রহে ১৭ হাজার কোটি টাকার প্রয়োজন হবে। এই অর্থ সংগ্রহে উন্নয়ন সহযোগীদের সহায়তা চাওয়ার সিদ্ধান্ত নিয়েছে সরকার। ধারণা করা হচ্ছে, জনপ্রতি দুই ডোজ টিকার প্রয়োজন হতে পারে। এর দাম পড়তে পারে ১০ থেকে ১২ ডলার বা কমবেশি এক হাজার টাকা। পরিসংখ্যান ব্যুরো (বিবিএস) তথ্য অনুযায়ী দেশের জনসংখ্যা এখন ১৬ কোটি ৫০ লাখ। সে হিসাবে মোট ১৭ হাজার ২০০ কোটি টাকার প্রয়োজন হবে। স্বাস্থ্য মন্ত্রণালয় থেকে প্রাথমিক এই হিসাব করা হয়েছে বলে ইতোমধ্যে সূত্র জানিয়েছে। এই অর্থের চাহিদা মাথায় রেখেই উন্নয়ন সহযোগীদের সহায়তা চাওয়া হচ্ছে।
+
+    Answer: **Once the coronavirus vaccine comes onto the market, the government wants to procure it for everyone in the country. It is estimated that 17,000 crore taka will be needed to procure vaccines for all. The government has decided to seek assistance from development partners to raise this money. It is thought that two doses of the vaccine may be needed per person, costing about 10 to 12 dollars, or roughly one thousand taka. According to the Bangladesh Bureau of Statistics (BBS), the country's population now stands at 16.5 crore. On that basis, a total of 17,200 crore taka will be required. Sources have already said that this preliminary estimate was made by the Ministry of Health. It is with this financial requirement in mind that assistance is being sought from development partners.**
+
+    **সংখ্যা ও একক অনুবাদের নিয়ম — এই অনুচ্ছেদের প্রধান শিক্ষা**
+
+```
+বাংলা একক      ইংরেজি                       আন্তর্জাতিক রূপ
+---------      -------                       --------------
+লাখ            lakh                          hundred thousand (100,000)
+কোটি           crore                         ten million (10,000,000)
+১৬ কোটি ৫০ লাখ  16.5 crore                    165 million
+১৭ হাজার কোটি   17,000 crore                  170 billion
+```
+
+   **নিয়ম:** দক্ষিণ এশীয় প্রেক্ষাপটে *lakh* ও *crore* ইংরেজিতেও ব্যবহার করা যায় (বানানে **s** যোগ হয় না — *17,000 crore*, কখনোই *crores taka* নয়)। আন্তর্জাতিক পাঠকের জন্য **বন্ধনীতে million/billion** দিয়ে দিলে অনুবাদ আরও ভালো হয়।
+
+    **গুরুত্বপূর্ণ শব্দচয়ন**
+
+| বাংলা | English | মন্তব্য |
+|---|---|---|
+| টিকা সংগ্রহ করা | **procure** vaccines | সরকারি কেনাকাটার পরিভাষা; *collect* ভুল |
+| উন্নয়ন সহযোগী | **development partners** | দাতা সংস্থা বোঝাতে প্রচলিত কূটনৈতিক পরিভাষা |
+| সহায়তা চাওয়া | **seek assistance** | *ask for help*-এর আনুষ্ঠানিক রূপ |
+| ধারণা করা হচ্ছে | **It is estimated / It is thought** | নৈর্ব্যক্তিক গঠন |
+| জনপ্রতি | **per person / per capita** | |
+| প্রাথমিক হিসাব | **preliminary estimate** | |
+| সূত্র জানিয়েছে | **sources have said** | সাংবাদিকতার প্রচলিত রূপ |
+
+    **ব্যাকরণের দুটি বিন্দু**
+
+```
+(১) "ধারণা করা হচ্ছে" -> নৈর্ব্যক্তিক নিষ্ক্রিয় গঠন
+    It is estimated that ...   /  It is thought that ...
+    একই ছাঁচ : It is said that, It is believed that, It is reported that
+
+(২) "টিকা বাজারে এলে" -> শর্তসূচক সময়
+    Once / When + present simple ,  future
+    Once the vaccine comes onto the market, the government WILL procure it.
+    "if-clause"-এ কখনো will বসে না।
+```
+
+- **মনে রাখার মতো বিষয়:** সংবাদ-অনুচ্ছেদের অনুবাদে **সংখ্যাগুলো হুবহু ঠিক রাখা** সবচেয়ে জরুরি — একটি শূন্য এদিক-ওদিক হলে পুরো অর্থ বদলে যায়। অনুবাদ শেষে সংখ্যাগুলো মিলিয়ে নিন।
+
 ## Idioms & Phrases (9)
 
-1. **What is the meaning of “see eye to eye”?** *[BCC Assistant Programmer 11.11.2023 compact it 548 (ET: N/A)]*
+### Previous Year Questions (9)
 
+1. **What is the meaning of “see eye to eye”?** *[BCC Assistant Programmer 11.11.2023 compact it 548 (ET: N/A)]*
 
 Answer: **"See eye to eye" means to agree completely with someone** — to share exactly the same opinion or point of view.
 
@@ -3900,8 +3831,127 @@ The committee members did not see eye to eye, so no decision was taken.
 - **Opposite idioms:** *at loggerheads*, *at odds with*, *poles apart*.
 - **Common mistake:** writing *"see eye on eye"* or *"see eyes to eyes"*. The correct form is always singular — **eye to eye**.
 
-2. **Make sentences with the following (any five): (a) keep pace with (b) make up one's mind (c) put up with (d) take after (e) well off (f) on the sly (g) in case of.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 compact it 669 (ET: N/A)]*
+2. **Make sentences with the following: (a) Play fast and loose. (b) A piece of cake. (c) Beat around the bush. (d) Back against the wall. (e) Eat like a horse.** *[Software Assistant Programmer 13.10.2022 compact it 712 (ET: N/A)]*
 
+Answer: Sentences with each idiom, meaning first.
+
+| Idiom | Meaning (বাংলা) |
+|---|---|
+| Play fast and loose | ছলনা করা, দায়িত্বজ্ঞানহীন আচরণ করা |
+| A piece of cake | খুব সহজ কাজ |
+| Beat around the bush | ঘুরিয়ে-ফিরিয়ে কথা বলা |
+| Back against the wall | চরম সংকটে পড়া |
+| Eat like a horse | প্রচুর খাওয়া |
+
+**(a) Play fast and loose** — to behave irresponsibly or deceitfully; to treat something or someone carelessly.
+
+```
+Do not play fast and loose with the feelings of others.
+The company played fast and loose with safety regulations.
+```
+
+   It is normally followed by **"with"**. The phrase comes from an old fairground cheating game of the same name.
+
+**(b) A piece of cake** — something very easy to do.
+
+```
+Solving this basic coding problem was a piece of cake for him.
+After months of practice, the exam was a piece of cake.
+```
+
+   **Similar:** *as easy as ABC*, *child's play*, *a walk in the park*. **Opposite:** *a hard nut to crack*, *an uphill task*.
+
+**(c) Beat around the bush** — to avoid the main point and talk about unimportant things instead.
+
+```
+Stop beating around the bush and come straight to the point.
+He beat around the bush for ten minutes before admitting his mistake.
+```
+
+   *Origin:* hunters would beat the bushes to drive birds out, rather than going straight for the catch. The British form is *beat **about** the bush*.
+
+**(d) Back against the wall** — in a desperate situation with no way out.
+
+```
+With rising debts, the company had its back against the wall.
+Our team had its back against the wall after losing three matches.
+```
+
+   It usually appears as *have one's back against (or to) the wall*. The image is of a fighter cornered with nowhere left to retreat.
+
+**(e) Eat like a horse** — to eat a very large amount of food.
+
+```
+After the heavy workout, he ate like a horse.
+He is thin, but he eats like a horse.
+```
+
+   **Opposite:** *eat like a bird* (eat very little).
+
+**Points to note**
+
+- **Idioms cannot be taken literally.** *A piece of cake* has nothing to do with cake — translating word by word gives nonsense.
+- **Do not change the words.** It is *a piece of cake*, never "a slice of cake"; *beat around the bush*, never "hit around the bush".
+- Write a sentence that makes the meaning **visible from the context** — that is what earns full marks.
+
+3. **অর্থসহ বাক্য রচনা করুন: A Black Sheep, Crocodile tears, Straw Vote, Bed of roses, Hard and fast.** *[BARC Data Entry Officer 10.09.2022 compact it 703 (ET: N/A)]*
+
+Answer: অর্থসহ বাক্য রচনা —
+
+| Idiom | অর্থ |
+|---|---|
+| A black sheep | কুলাঙ্গার, পরিবারের কলঙ্ক |
+| Crocodile tears | মায়াকান্না, ভণ্ড শোক |
+| Straw vote | অনানুষ্ঠানিক জনমত যাচাই |
+| Bed of roses | ফুলশয্যা, আরামের জীবন |
+| Hard and fast | বাঁধাধরা, কঠোর নিয়ম |
+
+**A black sheep** — পরিবার বা দলের সেই একজন, যার আচরণ বাকি সবার থেকে আলাদা ও লজ্জাজনক।
+
+```
+He is the black sheep of his family because of his dishonest activities.
+Every village has a black sheep or two.
+```
+
+   *উৎপত্তি:* সাদা ভেড়ার পালে কালো ভেড়া চোখে পড়ে যায়, আর তার পশম রং করা যায় না বলে দামও কম — সেখান থেকেই ‘আলাদা ও অবাঞ্ছিত’ অর্থটি এসেছে।
+
+**Crocodile tears** — মিথ্যা বা লোক-দেখানো কান্না; ভেতরে দুঃখ নেই।
+
+```
+She shed crocodile tears over her rival's failure.
+The minister's crocodile tears did not convince the flood victims.
+```
+
+   *উৎপত্তি:* পুরোনো বিশ্বাস ছিল, কুমির শিকার খাওয়ার সময় কাঁদে। **লক্ষ্য করুন — এর সঙ্গে সব সময় ‘shed’ ক্রিয়াটি বসে**, ‘cry’ নয়।
+
+**Straw vote (straw poll)** — ভোটের আগে অনানুষ্ঠানিকভাবে জনমতের আভাস নেওয়া।
+
+```
+The news agency conducted a straw vote before the general election.
+A straw poll among the students showed strong support for the proposal.
+```
+
+   *উৎপত্তি:* বাতাসের দিক বোঝার জন্য খড় উড়িয়ে দেখা হতো — ঠিক তেমনি এটি জনমতের ‘হাওয়া’ বোঝার উপায়।
+
+**Bed of roses** — সহজ, আরামদায়ক ও ঝামেলাহীন অবস্থা।
+
+```
+Life is not a bed of roses; it is full of struggles.
+Marriage is not always a bed of roses.
+```
+
+   **ব্যবহারের ধরন:** বাক্যটি প্রায় সব সময় **নেতিবাচক** আকারে আসে — *is not a bed of roses*।
+
+**Hard and fast** — কঠোর, অনমনীয়, পরিবর্তন করা যায় না এমন নিয়ম।
+
+```
+There is no hard and fast rule in learning art.
+The office has hard and fast rules about punctuality.
+```
+
+   *উৎপত্তি:* জাহাজ ডাঙায় শক্ত করে আটকে গেলে নাবিকেরা বলতেন *hard and fast* — অর্থাৎ নড়ানো যাবে না। এটি সাধারণত **rule** শব্দের আগে বসে।
+
+4. **Make sentences with the following (any five): (a) keep pace with (b) make up one's mind (c) put up with (d) take after (e) well off (f) on the sly (g) in case of.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 compact it 669 (ET: N/A)]*
 
 Answer: Sentences with each phrase, with the Bangla meaning given first.
 
@@ -3971,130 +4021,7 @@ In case of rain, the match will be postponed.
 - **"In case of" vs "in case":** *in case of fire* (noun follows) but *take an umbrella in case it rains* (clause follows).
 - **"Put up with" cannot be split** — say *put up with him*, never *put him up with*.
 
-3. **অর্থসহ বাক্য রচনা করুন: A Black Sheep, Crocodile tears, Straw Vote, Bed of roses, Hard and fast.** *[BARC Data Entry Officer 10.09.2022 compact it 703 (ET: N/A)]*
-
-
-Answer: অর্থসহ বাক্য রচনা —
-
-| Idiom | অর্থ |
-|---|---|
-| A black sheep | কুলাঙ্গার, পরিবারের কলঙ্ক |
-| Crocodile tears | মায়াকান্না, ভণ্ড শোক |
-| Straw vote | অনানুষ্ঠানিক জনমত যাচাই |
-| Bed of roses | ফুলশয্যা, আরামের জীবন |
-| Hard and fast | বাঁধাধরা, কঠোর নিয়ম |
-
-**A black sheep** — পরিবার বা দলের সেই একজন, যার আচরণ বাকি সবার থেকে আলাদা ও লজ্জাজনক।
-
-```
-He is the black sheep of his family because of his dishonest activities.
-Every village has a black sheep or two.
-```
-
-   *উৎপত্তি:* সাদা ভেড়ার পালে কালো ভেড়া চোখে পড়ে যায়, আর তার পশম রং করা যায় না বলে দামও কম — সেখান থেকেই ‘আলাদা ও অবাঞ্ছিত’ অর্থটি এসেছে।
-
-**Crocodile tears** — মিথ্যা বা লোক-দেখানো কান্না; ভেতরে দুঃখ নেই।
-
-```
-She shed crocodile tears over her rival's failure.
-The minister's crocodile tears did not convince the flood victims.
-```
-
-   *উৎপত্তি:* পুরোনো বিশ্বাস ছিল, কুমির শিকার খাওয়ার সময় কাঁদে। **লক্ষ্য করুন — এর সঙ্গে সব সময় ‘shed’ ক্রিয়াটি বসে**, ‘cry’ নয়।
-
-**Straw vote (straw poll)** — ভোটের আগে অনানুষ্ঠানিকভাবে জনমতের আভাস নেওয়া।
-
-```
-The news agency conducted a straw vote before the general election.
-A straw poll among the students showed strong support for the proposal.
-```
-
-   *উৎপত্তি:* বাতাসের দিক বোঝার জন্য খড় উড়িয়ে দেখা হতো — ঠিক তেমনি এটি জনমতের ‘হাওয়া’ বোঝার উপায়।
-
-**Bed of roses** — সহজ, আরামদায়ক ও ঝামেলাহীন অবস্থা।
-
-```
-Life is not a bed of roses; it is full of struggles.
-Marriage is not always a bed of roses.
-```
-
-   **ব্যবহারের ধরন:** বাক্যটি প্রায় সব সময় **নেতিবাচক** আকারে আসে — *is not a bed of roses*।
-
-**Hard and fast** — কঠোর, অনমনীয়, পরিবর্তন করা যায় না এমন নিয়ম।
-
-```
-There is no hard and fast rule in learning art.
-The office has hard and fast rules about punctuality.
-```
-
-   *উৎপত্তি:* জাহাজ ডাঙায় শক্ত করে আটকে গেলে নাবিকেরা বলতেন *hard and fast* — অর্থাৎ নড়ানো যাবে না। এটি সাধারণত **rule** শব্দের আগে বসে।
-
-4. **Make sentences with the following: (a) Play fast and loose. (b) A piece of cake. (c) Beat around the bush. (d) Back against the wall. (e) Eat like a horse.** *[Software Assistant Programmer 13.10.2022 compact it 712 (ET: N/A)]*
-
-
-Answer: Sentences with each idiom, meaning first.
-
-| Idiom | Meaning (বাংলা) |
-|---|---|
-| Play fast and loose | ছলনা করা, দায়িত্বজ্ঞানহীন আচরণ করা |
-| A piece of cake | খুব সহজ কাজ |
-| Beat around the bush | ঘুরিয়ে-ফিরিয়ে কথা বলা |
-| Back against the wall | চরম সংকটে পড়া |
-| Eat like a horse | প্রচুর খাওয়া |
-
-**(a) Play fast and loose** — to behave irresponsibly or deceitfully; to treat something or someone carelessly.
-
-```
-Do not play fast and loose with the feelings of others.
-The company played fast and loose with safety regulations.
-```
-
-   It is normally followed by **"with"**. The phrase comes from an old fairground cheating game of the same name.
-
-**(b) A piece of cake** — something very easy to do.
-
-```
-Solving this basic coding problem was a piece of cake for him.
-After months of practice, the exam was a piece of cake.
-```
-
-   **Similar:** *as easy as ABC*, *child's play*, *a walk in the park*. **Opposite:** *a hard nut to crack*, *an uphill task*.
-
-**(c) Beat around the bush** — to avoid the main point and talk about unimportant things instead.
-
-```
-Stop beating around the bush and come straight to the point.
-He beat around the bush for ten minutes before admitting his mistake.
-```
-
-   *Origin:* hunters would beat the bushes to drive birds out, rather than going straight for the catch. The British form is *beat **about** the bush*.
-
-**(d) Back against the wall** — in a desperate situation with no way out.
-
-```
-With rising debts, the company had its back against the wall.
-Our team had its back against the wall after losing three matches.
-```
-
-   It usually appears as *have one's back against (or to) the wall*. The image is of a fighter cornered with nowhere left to retreat.
-
-**(e) Eat like a horse** — to eat a very large amount of food.
-
-```
-After the heavy workout, he ate like a horse.
-He is thin, but he eats like a horse.
-```
-
-   **Opposite:** *eat like a bird* (eat very little).
-
-**Points to note**
-
-- **Idioms cannot be taken literally.** *A piece of cake* has nothing to do with cake — translating word by word gives nonsense.
-- **Do not change the words.** It is *a piece of cake*, never "a slice of cake"; *beat around the bush*, never "hit around the bush".
-- Write a sentence that makes the meaning **visible from the context** — that is what earns full marks.
-
 5. **Make sentence: (a) A dark horse (b) Ever and anon.** *[BOF Assistant Programmer 2022 compact it 735 (ET: MIST)]*
-
 
 Answer:
 
@@ -4125,7 +4052,6 @@ Ever and anon the silence was broken by the cry of a night bird.
 - **Ever and anon**-এ ক্রিয়ার কাল সাধারণত **past** বা বর্ণনামূলক হয়; বাক্যের শুরুতে বসালে সাহিত্যিক ভাব ফুটে ওঠে।
 
 6. **“Run with the hare and hunt with the hounds: - কথাটির বাংলা প্রবাদ কী?** *[BWMRI Assistant Maintenance Engineer 2022 compact it 736 (ET: N/A)]*
-
 
 Answer: এর বাংলা প্রবাদ — **‘দুই নৌকায় পা দেওয়া’**; অথবা **‘সাপের মুখে চুমা, ব্যাঙের মুখে লাথি’**।
 
@@ -4161,7 +4087,6 @@ The leader tried to run with the hare and hunt with the hounds,
 
 7. **What is the meaning of the phrase “Carry the day”?** *[BWMRI Assistant Maintenance Engineer 2022 compact it 736 (ET: N/A)]*
 
-
 Answer: **"Carry the day" means to win, to be victorious, or to gain the decisive advantage** in a contest, argument, battle or vote (জয়লাভ করা / বিজয়ী হওয়া)।
 
 **Example sentences**
@@ -4191,7 +4116,6 @@ In the end, honesty carried the day.
 - **Common mistake:** confusing it with **"save the day."** *Carry the day* = you won; *save the day* = you prevented a disaster.
 
 8. **৪. অর্থসহ বাক্য রচনা কর: (a) Blue Blood (b) Baker's dozen** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 compact it 943 (ET: N/A)]*
-
 
 Answer:
 
@@ -4228,7 +4152,6 @@ She bought a baker's dozen of cakes for the children's party.
 
 9. **৬. Phrases and Idioms : Eleventh Hours.** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 945 (ET: N/A)]*
 
-
 Answer:
 
 - **Meaning:** **"At the eleventh hour" means at the very last moment**, just before it becomes too late (শেষ মুহূর্তে)।
@@ -4250,8 +4173,9 @@ An eleventh-hour decision saved the company from closing.
 
 ## English Vocabulary & Antonyms (7)
 
-1. **What is the Opposite word of Transparent?** *[PGCB Assistant Engineer (CSE) 17.05.2024 compact it 402 (ET: BUET)]*
+### Previous Year Questions (7)
 
+1. **What is the Opposite word of Transparent?** *[PGCB Assistant Engineer (CSE) 17.05.2024 compact it 402 (ET: BUET)]*
 
 Answer: The opposite of **transparent** is **opaque**.
 
@@ -4285,7 +4209,6 @@ His motives were far from transparent.
 
 2. **Antonym of “fantasy”:** *[BCC Assistant Programmer 11.11.2023 compact it 547 (ET: N/A)]*
 
-
 Answer: The antonym of **fantasy** is **reality** (also acceptable: **fact**, **truth**, **actuality**).
 
 **What the words mean**
@@ -4307,7 +4230,6 @@ After years of hard work, her fantasy of owning a house became a reality.
 - **Common mistake:** choosing *nightmare* as the antonym. A nightmare is also imaginary, just unpleasant — so it is a **kind** of fantasy, not its opposite. The real contrast is imagined versus real.
 
 3. **When the writer uses the word “prosperous” to describe the voyage, what does he mean?** *[BWMRI Assistant Maintenance Engineer 2022 compact it 736 (ET: N/A)]*
-
 
 Answer: When the writer calls the voyage **"prosperous"**, he means it was **successful and favourable** — the ship had good weather and fair winds, nothing went wrong, and the journey ended well.
 
@@ -4331,7 +4253,6 @@ older sense    : a prosperous voyage, a prosperous wind, a prosperous outcome
 - Many English words work like this — compare *fair* (just / light-coloured / a market), *present* (gift / here / to show), or *mean* (unkind / average / to signify).
 
 4. **What 2 synonyms of the word “Accordingly”?** *[BWMRI Assistant Maintenance Engineer 2022 compact it 736 (ET: N/A)]*
-
 
 Answer: Two synonyms of **accordingly** are **consequently** and **therefore**. (Also acceptable: *hence*, *thus*, *so*, *correspondingly*.)
 
@@ -4361,7 +4282,6 @@ incorrect : The data was incomplete, accordingly the report was delayed.
 - **Formal register:** *accordingly*, *consequently* and *hence* belong to formal and academic writing; *so* is the everyday equivalent.
 
 5. **১. নিচের কোনটি লেফটেনেন্ট এর সঠিক Spelling? (a) Lieutenant (b) Leptenant (c) Lieutenand (d) Lieftenant** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 compact it 942 (ET: N/A)]*
-
 
 Answer: **(a) Lieutenant** — this is the correct spelling.
 
@@ -4400,7 +4320,6 @@ Commodore, Brigadier, Marshal (one L in British usage)
 
 6. **১. What is the synonym of Certainly?** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 945 (ET: N/A)]*
 
-
 Answer: A synonym of **certainly** is **definitely**. (Also acceptable: *surely*, *undoubtedly*, *assuredly*, *of course*, *without doubt*.)
 
 **What the word does**
@@ -4435,7 +4354,6 @@ certainly not            ->     0%
 - **Common mistake:** confusing *certainly* with *surely*. In British English, **surely** often expresses **surprise or a hope to be confirmed** — *Surely you are not leaving already?* — while **certainly** states plain confidence. They are close, but not always interchangeable.
 
 7. **৫. Spelling Correction: Tsunami, Commission, Laughping, hetarogineous.** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 945 (ET: N/A)]*
-
 
 Answer:
 
@@ -4474,8 +4392,9 @@ remember      : it is -geneous, NOT -genious (that is "genius")
 
 ## Letter & Application Writing (6)
 
-1. **Write a letter to the editor of a Newspaper drawing public attention against the ‘Wide spread of corruption’ in every sphere of life.** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1463 (ET: N/A)], [ENGLISH, Subject Code: 102, Marks: 40 - Passport Office Assistant Programmer 2024 (ET: N/A)]*
+### Previous Year Questions (6)
 
+1. **Write a letter to the editor of a Newspaper drawing public attention against the ‘Wide spread of corruption’ in every sphere of life.** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1463 (ET: N/A)], [ENGLISH, Subject Code: 102, Marks: 40 - Passport Office Assistant Programmer 2024 (ET: N/A)]*
 
 Answer:
 
@@ -4520,7 +4439,6 @@ Answer:
 
 2. **Imagine that you have purchased a laptop from a local showroom a week back. The warranty period is on and the laptop is not functioning well. Write a letter of complaint to the manager of the showroom about it. Your letter should contain information about the problem and what you want.** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1357 (ET: N/A)]*
 
-
 Answer:
 
    10 June 2025
@@ -4562,7 +4480,6 @@ Answer:
 - **Always say what you want to happen.** A complaint that does not ask for a specific remedy is incomplete.
 
 3. **Write a letter to the officer-in-charge of your police station to provide regular police patrol in your locality to prevent crimes.** *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 compact it 1348 (ET: N/A)]*
-
 
 Answer:
 
@@ -4606,7 +4523,6 @@ Answer:
 
 4. **Write a Letter to your younger brother about Importance of professional vocational training.** *[Combined Bank Assistant Programmer 09.02.2024 compact it 299 (ET: BIBM)]*
 
-
 Answer:
 
    15 March 2024
@@ -4636,8 +4552,48 @@ Answer:
 - **Informal closings:** *Your loving brother*, *Yours affectionately*, *With love*. Never use *Yours faithfully* in a family letter.
 - Giving **concrete institution names and course types** makes the advice convincing; vague encouragement does not.
 
-5. **(a) Write a letter to your friend condoling the death of his/her mother. Or, (b) Write an application to the Upazila Nirbahi Officer for taking steps to repair damaged road in your locality.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 compact it 668 (ET: N/A)]*
+5. **Write an application to the Mayor of Dhaka south City Corporation (DSCC) to take measures against illegal chemical storages in your locality.** *[Software Assistant Programmer 13.10.2022 compact it 711 (ET: N/A)]*
 
+Answer:
+
+   20 October 2022
+   The Honourable Mayor
+   Dhaka South City Corporation (DSCC)
+   Nagar Bhaban, Fulbaria, Dhaka-1000
+
+   **Subject: Application for the immediate removal of illegal chemical warehouses from Chawkbazar.**
+
+   Sir,
+
+   We, the inhabitants of Ward No. 30 under Chawkbazar of Dhaka South City Corporation, respectfully submit this application regarding the grave danger posed by the illegal chemical warehouses operating in our densely populated residential area.
+
+   Despite the tragic fires our city has already witnessed, a large number of residential buildings in our neighbourhood continue to store highly flammable and hazardous chemicals on their ground floors and in their basements. These godowns hold drums of hydrogen peroxide, acids, industrial alcohol, plastic granules and perfume compounds, stacked without any ventilation, fire-resistant separation or emergency exit. Most of them have no fire-safety clearance, no trained staff and no fire-fighting equipment. The lanes outside are so narrow that a fire engine cannot enter, and there is no adequate water source nearby.
+
+   Our area is one of the most densely populated in the city. Hundreds of families, including young children and elderly people, live directly above these stores. A single accident would, within minutes, turn the entire neighbourhood into a death trap, as past disasters have already shown.
+
+   We therefore earnestly request your kind authority to:
+
+- conduct an **immediate inspection drive** across Ward No. 30 with the Fire Service and the Department of Explosives;
+- **seal and remove** all unauthorised chemical godowns from residential buildings;
+- **relocate** the chemical traders to the designated chemical palli or an industrial zone, with the necessary support so that their livelihoods are protected;
+- ensure **regular monitoring** so that the warehouses do not return once the drive ends.
+
+   We, the residents, shall extend our full cooperation to the City Corporation in this matter.
+
+   We earnestly hope that you will take urgent action to safeguard thousands of innocent lives.
+
+   Yours faithfully,
+   **Asaduzzaman Khan**
+   On behalf of the residents of Ward No. 30, Chawkbazar, Dhaka
+
+   **Points to note**
+
+- **A strong application balances urgency with fairness.** Asking for relocation *with support for the traders* shows a practical solution rather than a one-sided demand, and examiners reward that.
+- **Give technical detail** — what is stored, why it is dangerous, why rescue would fail. This turns a general complaint into a convincing case.
+- **Correct form of address:** *The Honourable Mayor*, salutation *Sir,*, closing *Yours faithfully*. The full official name and address of the office should be written out.
+- **Structure to follow in any official application:** who is writing → what the problem is → what harm it causes → what action is requested → an offer of cooperation → polite close.
+
+6. **(a) Write a letter to your friend condoling the death of his/her mother. Or, (b) Write an application to the Upazila Nirbahi Officer for taking steps to repair damaged road in your locality.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 compact it 668 (ET: N/A)]*
 
 Answer:
 
@@ -4689,49 +4645,9 @@ Answer:
 - **An application to an official must be factual.** State the problem, its consequences, and the exact action requested. *Upazila Nirbahi Officer* (UNO) is the correct designation and should not be translated.
 - Note the different closings: **"Your loving friend"** for the personal letter, **"Yours faithfully"** for the official one.
 
-6. **Write an application to the Mayor of Dhaka south City Corporation (DSCC) to take measures against illegal chemical storages in your locality.** *[Software Assistant Programmer 13.10.2022 compact it 711 (ET: N/A)]*
-
-
-Answer:
-
-   20 October 2022
-   The Honourable Mayor
-   Dhaka South City Corporation (DSCC)
-   Nagar Bhaban, Fulbaria, Dhaka-1000
-
-   **Subject: Application for the immediate removal of illegal chemical warehouses from Chawkbazar.**
-
-   Sir,
-
-   We, the inhabitants of Ward No. 30 under Chawkbazar of Dhaka South City Corporation, respectfully submit this application regarding the grave danger posed by the illegal chemical warehouses operating in our densely populated residential area.
-
-   Despite the tragic fires our city has already witnessed, a large number of residential buildings in our neighbourhood continue to store highly flammable and hazardous chemicals on their ground floors and in their basements. These godowns hold drums of hydrogen peroxide, acids, industrial alcohol, plastic granules and perfume compounds, stacked without any ventilation, fire-resistant separation or emergency exit. Most of them have no fire-safety clearance, no trained staff and no fire-fighting equipment. The lanes outside are so narrow that a fire engine cannot enter, and there is no adequate water source nearby.
-
-   Our area is one of the most densely populated in the city. Hundreds of families, including young children and elderly people, live directly above these stores. A single accident would, within minutes, turn the entire neighbourhood into a death trap, as past disasters have already shown.
-
-   We therefore earnestly request your kind authority to:
-
-- conduct an **immediate inspection drive** across Ward No. 30 with the Fire Service and the Department of Explosives;
-- **seal and remove** all unauthorised chemical godowns from residential buildings;
-- **relocate** the chemical traders to the designated chemical palli or an industrial zone, with the necessary support so that their livelihoods are protected;
-- ensure **regular monitoring** so that the warehouses do not return once the drive ends.
-
-   We, the residents, shall extend our full cooperation to the City Corporation in this matter.
-
-   We earnestly hope that you will take urgent action to safeguard thousands of innocent lives.
-
-   Yours faithfully,
-   **Asaduzzaman Khan**
-   On behalf of the residents of Ward No. 30, Chawkbazar, Dhaka
-
-   **Points to note**
-
-- **A strong application balances urgency with fairness.** Asking for relocation *with support for the traders* shows a practical solution rather than a one-sided demand, and examiners reward that.
-- **Give technical detail** — what is stored, why it is dangerous, why rescue would fail. This turns a general complaint into a convincing case.
-- **Correct form of address:** *The Honourable Mayor*, salutation *Sir,*, closing *Yours faithfully*. The full official name and address of the office should be written out.
-- **Structure to follow in any official application:** who is writing → what the problem is → what harm it causes → what action is requested → an offer of cooperation → polite close.
-
 ## Reading Comprehension (5)
+
+### Previous Year Questions (5)
 
 1. **Read the passage and answer the questions that follow:** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1463 (ET: N/A)], [ENGLISH, Subject Code: 102, Marks: 40 - Passport Office Assistant Programmer 2024 (ET: N/A)]*
 Various kinds of nuclear weapons have been produced in the past few years by many countries. There is a new and terrible development in the history of man. Very few events can be more frightful than nuclear war. In a nuclear war, most of the world’s population will be exterminated. The few living creatures that survive will be exposed to radiation or to electrical rays harmful to life. It has been said by scientists that many new diseases will be caused by radiation. There will also be an acute shortage of food. Most of the areas on which nuclear bombs have been dropped have been ruined. Therefore, the survivors of a nuclear war will be sick, hungry and homeless. It might be better, perhaps, to be killed in a nuclear war than to survive it. It would be better still for men to learn to live in peace with one another. If this can be achieved, there will be no nuclear wars.
@@ -4781,8 +4697,36 @@ Various kinds of nuclear weapons have been produced in the past few years by man
    - (d) Global warming causes sea levels to rise; it has already risen by 10 to 20 cm over the last century.
    - (e) The passage conveys an urgent warning that excessive carbon dioxide emissions and global warming threaten biodiversity and marine ecosystems, demanding immediate environmental action.
 
-4. **Read the following passage and then answer the questions given below: War is the worst of all evils of human civilisation. It is an ancient institution which has existed for at least six thousand years. It was always wicked and usually foolish, but in the past, human race managed to live with it. Modern ingenuity has changed this drastically. Either man will abolish war or war will abolish man. In the present, it is nuclear weapons that cause the gravest danger, but bacteriological or chemical weapons may, before long, offer an even greater threat. If we succeed at any cost in abolishing nuclear weapons, our work will not be done completely. It will never be completed until we have succeeded in abolishing war for ever. To do this, we need to persuade mankind to look upon international disputes in a new intellectual and mutual way, not as contest of force or power, in which the victory goes to the side which is the most skillful in massacre, but by arbitration in accordance with agreed principles of law. It is not easy to change age-old mental habits, but this is what must be attempted. It is the destructive war that must be checked for the existence of life on earth. Questions: a) Why should we avoid war? b) Why is war more dangerous at present? c) What should we do to abolish war forever? d) How should all international problems be solved? e) Why should we check the destructive war at any cost?** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 compact it 668 (ET: N/A)]*
+4. **Read the following passage crefully and answer the questions below in your words : “To be good is noble, but to teach others how to be good is nobler - and no trouble” said a well known writer. This may explain why in this world there is more of preaching than of practice. We do not mean the preaching which are get in church, but that which is given freely and without stint, on buses, in the streets and even in the homes of our land. Where is the parent who does not discover himself telling his child to do just what he himself does regularly? How many people are there who are certain that they have never made anything but financial mistakes? The man who never swam a stroke feels perfectly competent to tell another how to swim. The man who can not find his way to modest livelihood pretends to know just how to save the nation from all economic ills. It is no trouble to preach. But it is a considerable trouble to carry out what we preach. This is so the man who is striving to climb the loftiest heights know just how difficult is the way. Questions: (a) What does the quoted expression mean? (b) Why is practicing more difficult than preaching? (c) What does the writer mean by preaching? (d) What do the parents tell their children to do? (e) How does the honest preacher preach to himself?** *[Software Assistant Programmer 13.10.2022 compact it 711 (ET: N/A)]*
 
+Answer:
+
+- **(a) What does the quoted expression mean?**
+   The quotation — *"To be good is noble, but to teach others how to be good is nobler — and no trouble"* — is **ironic**. Taken at face value it praises the teacher of virtue above the practiser of it; but the final phrase, **"and no trouble"**, gives away the writer's real meaning. Being good costs real effort, self-denial and struggle. Telling others to be good costs nothing at all. The apparent praise is therefore a quiet criticism of people who advise rather than act.
+
+- **(b) Why is practising more difficult than preaching?**
+   Because **practising demands real discipline, sacrifice and the courage to face practical difficulty**, while preaching needs only words. The writer makes this concrete at the end: the man who is actually "striving to climb the loftiest heights" knows just how difficult the way is, precisely because he is climbing it. The one who merely talks about the climb never meets a single obstacle.
+
+- **(c) What does the writer mean by preaching?**
+   Not sermons delivered in church, as the writer explicitly says, but **the unsolicited moral advice that people hand out freely in ordinary life** — "on buses, in the streets and even in the homes of our land". It is advice offered on subjects the speaker has not mastered: the man who cannot swim a stroke explaining how to swim, and the man who cannot earn a modest living explaining how to save the nation from its economic ills.
+
+- **(d) What do the parents tell their children to do?**
+   Parents regularly **tell their children not to do exactly the things that they themselves do habitually**. The writer asks, "Where is the parent who does not discover himself telling his child to do just what he himself does regularly?" — implying that almost every parent is guilty of this contradiction between word and conduct.
+
+- **(e) How does the honest preacher preach to himself?**
+   An honest preacher **applies his advice to himself first**. Instead of lecturing others, he examines his own conduct, tries to live up to the standard he recommends, and learns through that effort how hard it really is. Having made the attempt himself, he speaks with humility rather than with easy confidence — and only such a person has earned the right to advise anyone else.
+
+**The central idea of the passage**
+
+   The passage attacks the gap between **word and deed**. Advice is cheap and plentiful; practice is costly and rare. The writer's test of sincerity is simple: *has the adviser done the thing he recommends?* The proverb that sums it up is **"Practise what you preach."**
+
+**Points to note**
+
+- **Recognise irony.** The opening quotation means the opposite of what it appears to say. Missing the irony leads to a completely wrong answer in (a).
+- **Use the passage's own evidence** — the swimmer, the parent, the would-be economist — but express the point in your own words.
+- **A note on the printed text:** the passage as reproduced contains several typing errors (*"which are get in church"* for *"which we get in church"*, *"crefully"* for *"carefully"*). The intended meaning has been followed here.
+
+5. **Read the following passage and then answer the questions given below: War is the worst of all evils of human civilisation. It is an ancient institution which has existed for at least six thousand years. It was always wicked and usually foolish, but in the past, human race managed to live with it. Modern ingenuity has changed this drastically. Either man will abolish war or war will abolish man. In the present, it is nuclear weapons that cause the gravest danger, but bacteriological or chemical weapons may, before long, offer an even greater threat. If we succeed at any cost in abolishing nuclear weapons, our work will not be done completely. It will never be completed until we have succeeded in abolishing war for ever. To do this, we need to persuade mankind to look upon international disputes in a new intellectual and mutual way, not as contest of force or power, in which the victory goes to the side which is the most skillful in massacre, but by arbitration in accordance with agreed principles of law. It is not easy to change age-old mental habits, but this is what must be attempted. It is the destructive war that must be checked for the existence of life on earth. Questions: a) Why should we avoid war? b) Why is war more dangerous at present? c) What should we do to abolish war forever? d) How should all international problems be solved? e) Why should we check the destructive war at any cost?** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 compact it 668 (ET: N/A)]*
 
 Answer:
 
@@ -4815,40 +4759,11 @@ Step 5 : never add information that is not in the passage
 - **Keep every answer inside the passage.** A comprehension test measures reading, not general knowledge. Adding facts about Hiroshima or the United Nations earns no marks here.
 - **A note on the passage:** this argument is characteristic of the philosopher **Bertrand Russell**, who campaigned against nuclear weapons after the Second World War and co-signed the Russell–Einstein Manifesto of 1955.
 
-5. **Read the following passage crefully and answer the questions below in your words : “To be good is noble, but to teach others how to be good is nobler - and no trouble” said a well known writer. This may explain why in this world there is more of preaching than of practice. We do not mean the preaching which are get in church, but that which is given freely and without stint, on buses, in the streets and even in the homes of our land. Where is the parent who does not discover himself telling his child to do just what he himself does regularly? How many people are there who are certain that they have never made anything but financial mistakes? The man who never swam a stroke feels perfectly competent to tell another how to swim. The man who can not find his way to modest livelihood pretends to know just how to save the nation from all economic ills. It is no trouble to preach. But it is a considerable trouble to carry out what we preach. This is so the man who is striving to climb the loftiest heights know just how difficult is the way. Questions: (a) What does the quoted expression mean? (b) Why is practicing more difficult than preaching? (c) What does the writer mean by preaching? (d) What do the parents tell their children to do? (e) How does the honest preacher preach to himself?** *[Software Assistant Programmer 13.10.2022 compact it 711 (ET: N/A)]*
-
-
-Answer:
-
-- **(a) What does the quoted expression mean?**
-   The quotation — *"To be good is noble, but to teach others how to be good is nobler — and no trouble"* — is **ironic**. Taken at face value it praises the teacher of virtue above the practiser of it; but the final phrase, **"and no trouble"**, gives away the writer's real meaning. Being good costs real effort, self-denial and struggle. Telling others to be good costs nothing at all. The apparent praise is therefore a quiet criticism of people who advise rather than act.
-
-- **(b) Why is practising more difficult than preaching?**
-   Because **practising demands real discipline, sacrifice and the courage to face practical difficulty**, while preaching needs only words. The writer makes this concrete at the end: the man who is actually "striving to climb the loftiest heights" knows just how difficult the way is, precisely because he is climbing it. The one who merely talks about the climb never meets a single obstacle.
-
-- **(c) What does the writer mean by preaching?**
-   Not sermons delivered in church, as the writer explicitly says, but **the unsolicited moral advice that people hand out freely in ordinary life** — "on buses, in the streets and even in the homes of our land". It is advice offered on subjects the speaker has not mastered: the man who cannot swim a stroke explaining how to swim, and the man who cannot earn a modest living explaining how to save the nation from its economic ills.
-
-- **(d) What do the parents tell their children to do?**
-   Parents regularly **tell their children not to do exactly the things that they themselves do habitually**. The writer asks, "Where is the parent who does not discover himself telling his child to do just what he himself does regularly?" — implying that almost every parent is guilty of this contradiction between word and conduct.
-
-- **(e) How does the honest preacher preach to himself?**
-   An honest preacher **applies his advice to himself first**. Instead of lecturing others, he examines his own conduct, tries to live up to the standard he recommends, and learns through that effort how hard it really is. Having made the attempt himself, he speaks with humility rather than with easy confidence — and only such a person has earned the right to advise anyone else.
-
-**The central idea of the passage**
-
-   The passage attacks the gap between **word and deed**. Advice is cheap and plentiful; practice is costly and rare. The writer's test of sincerity is simple: *has the adviser done the thing he recommends?* The proverb that sums it up is **"Practise what you preach."**
-
-**Points to note**
-
-- **Recognise irony.** The opening quotation means the opposite of what it appears to say. Missing the irony leads to a completely wrong answer in (a).
-- **Use the passage's own evidence** — the swimmer, the parent, the would-be economist — but express the point in your own words.
-- **A note on the printed text:** the passage as reproduced contains several typing errors (*"which are get in church"* for *"which we get in church"*, *"crefully"* for *"carefully"*). The intended meaning has been followed here.
-
 ## English Literature & Authors (1)
 
-1. **Who is the writer of “Gulliver's Travels”?** *[BWMRI Assistant Maintenance Engineer 2022 compact it 736 (ET: N/A)]*
+### Previous Year Questions (1)
 
+1. **Who is the writer of “Gulliver's Travels”?** *[BWMRI Assistant Maintenance Engineer 2022 compact it 736 (ET: N/A)]*
 
 Answer: **Jonathan Swift** (1667–1745), the Anglo-Irish writer and satirist, wrote *Gulliver's Travels*.
 

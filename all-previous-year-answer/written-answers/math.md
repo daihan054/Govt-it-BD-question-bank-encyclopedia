@@ -3,35 +3,60 @@
 
 - [Arithmetic & Algebra Problems (20)](#arithmetic--algebra-problems-20)
   - [Word Problems (Linear Equations, Ages, Population, Loans) (9)](#word-problems-linear-equations-ages-population-loans-9)
+    - [Previous Year Questions (9)](#previous-year-questions-9)
   - [Algebraic Identities (x + 1/x family) (5)](#algebraic-identities-x--1x-family-5)
+    - [Previous Year Questions (5)](#previous-year-questions-5)
   - [Surds & Logarithms (3)](#surds--logarithms-3)
+    - [Previous Year Questions (3)](#previous-year-questions-3)
   - [Number Series & Sequences (2)](#number-series--sequences-2)
+    - [Previous Year Questions (2)](#previous-year-questions-2)
   - [Magic Square (1)](#magic-square-1)
+    - [Previous Year Questions (1)](#previous-year-questions-1)
 - [Set Theory & Discrete Math (14)](#set-theory--discrete-math-14)
   - [Set Theory (8)](#set-theory-8)
+    - [Previous Year Questions (8)](#previous-year-questions-8)
   - [Propositional & Predicate Logic (6)](#propositional--predicate-logic-6)
+    - [Previous Year Questions (6)](#previous-year-questions-6)
 - [Percentage, Profit & Loss, Simple & Compound Interest (12)](#percentage-profit--loss-simple--compound-interest-12)
+  - [Previous Year Questions (12)](#previous-year-questions-12)
 - [Basic Arithmetic & Average (11)](#basic-arithmetic--average-11)
-  - [Averages (4)](#averages-4)
   - [Number Theory (GCD, LCM, Primes, Divisibility) (6)](#number-theory-gcd-lcm-primes-divisibility-6)
+    - [Previous Year Questions (6)](#previous-year-questions-6-1)
+  - [Averages (4)](#averages-4)
+    - [Previous Year Questions (4)](#previous-year-questions-4)
   - [Number Series (1)](#number-series-1)
+    - [Previous Year Questions (1)](#previous-year-questions-1-1)
 - [Geometry & Coordinate Geometry (10)](#geometry--coordinate-geometry-10)
+  - [Previous Year Questions (10)](#previous-year-questions-10)
 - [Permutations & Combinations (6)](#permutations--combinations-6)
+  - [Previous Year Questions (6)](#previous-year-questions-6-2)
 - [Probability & Statistics (6)](#probability--statistics-6)
   - [Probability (5)](#probability-5)
+    - [Previous Year Questions (5)](#previous-year-questions-5-1)
   - [Statistics (Mean, Median, Mode) (1)](#statistics-mean-median-mode-1)
-- [Propositional Logic & Logical Equivalence (5)](#propositional-logic--logical-equivalence-5)
+    - [Previous Year Questions (1)](#previous-year-questions-1-2)
 - [Ratio, Proportion & Mixtures (6)](#ratio-proportion--mixtures-6)
   - [Ratio, Proportion & Mixtures (4)](#ratio-proportion--mixtures-4)
+    - [Previous Year Questions (4)](#previous-year-questions-4-1)
   - [Time & Work (2)](#time--work-2)
+    - [Previous Year Questions (2)](#previous-year-questions-2-1)
+- [Propositional Logic & Logical Equivalence (5)](#propositional-logic--logical-equivalence-5)
+  - [Previous Year Questions (5)](#previous-year-questions-5-2)
 - [Speed, Time, Distance & Boats (5)](#speed-time-distance--boats-5)
+  - [Previous Year Questions (5)](#previous-year-questions-5-3)
 - [Discrete Mathematics & Recurrence Relations (3)](#discrete-mathematics--recurrence-relations-3)
-  - [Recurrence Relations (1)](#recurrence-relations-1)
   - [Mathematical Induction (2)](#mathematical-induction-2)
+    - [Previous Year Questions (2)](#previous-year-questions-2-2)
+  - [Recurrence Relations (1)](#recurrence-relations-1)
+    - [Previous Year Questions (1)](#previous-year-questions-1-3)
 - [Analytical Ability & Logical Reasoning (3)](#analytical-ability--logical-reasoning-3)
+  - [Previous Year Questions (3)](#previous-year-questions-3-1)
 - [Calculus & Integration (2)](#calculus--integration-2)
+  - [Previous Year Questions (2)](#previous-year-questions-2-3)
 - [Comprehensive Math Problems (2)](#comprehensive-math-problems-2)
+  - [Previous Year Questions (2)](#previous-year-questions-2-4)
 - [Numerical Methods & Root Finding (2)](#numerical-methods--root-finding-2)
+  - [Previous Year Questions (2)](#previous-year-questions-2-5)
 
 <!-- TOC END -->
 
@@ -41,256 +66,42 @@
 
 ### Word Problems (Linear Equations, Ages, Population, Loans) (9)
 
-1. **২০ মিটার দৈর্ঘ্যের একটি মেঝেতে কার্পেট বিছাতে ৭৫০০ টাকা খরচ হয়। যদি প্রস্থ ৪ মিটার কম হতো, তাহলে ৬০০০ টাকা খরচ হতো। মেঝাটির প্রস্থ কত?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1368 (ET: BUET)]*
-
-
-Answer: মেঝের প্রস্থ **২০ মিটার**।
-
-**মূল ভাবনা:** কার্পেটের খরচ সরাসরি **ক্ষেত্রফলের সমানুপাতিক** (একই কার্পেট, একই দর)। তাই খরচের অনুপাত = ক্ষেত্রফলের অনুপাত। দৈর্ঘ্য দুই ক্ষেত্রেই ২০ মিটার, তাই অনুপাতে ২০ কেটে যায় — কাজটা সহজ হয়ে যায়।
-
-**ধাপে ধাপে সমাধান**
-
-   ধরি, প্রস্থ $= w$ মিটার।
-
-```
-আসল মেঝে      : 20 x w       বর্গমিটার  ->  খরচ 7500 টাকা
-কল্পিত মেঝে   : 20 x (w - 4) বর্গমিটার  ->  খরচ 6000 টাকা
-```
-
-   সমানুপাত লিখি:
-   $$\frac{20(w-4)}{20w} = \frac{6000}{7500}$$
-
-   ডান পাশ সরল করি: $\dfrac{6000}{7500} = \dfrac{4}{5}$। আর বাম পাশে ২০ কেটে যায়:
-   $$\frac{w-4}{w} = \frac{4}{5}$$
-
-   আড়াআড়ি গুণ করে:
-   $$5(w-4) = 4w \implies 5w - 20 = 4w \implies \mathbf{w = 20}$$
-
-**যাচাই:**
-
-```
-আসল ক্ষেত্রফল  = 20 x 20 = 400 বর্গমিটার  ->  7500 / 400 = 18.75 টাকা/বর্গমিটার
-কল্পিত ক্ষেত্রফল = 20 x 16 = 320 বর্গমিটার  ->  320 x 18.75 = 6000 টাকা
-```
-
-**মনে রাখার মতো বিষয়**
-
-- **আরেকটি সহজ পথ:** খরচ কমেছে $7500 - 6000 = 1500$ টাকা, আর ক্ষেত্রফল কমেছে $20 \times 4 = 80$ বর্গমিটার। তাই দর $= 1500 \div 80 = 18.75$ টাকা/বর্গমিটার। মোট ক্ষেত্রফল $= 7500 \div 18.75 = 400$ বর্গমিটার, সুতরাং প্রস্থ $= 400 \div 20 = 20$ মিটার।
-- **সাধারণ ভুল:** $\frac{w}{w-4} = \frac{6000}{7500}$ লিখে ফেলা, অর্থাৎ অনুপাতের দিক উল্টে দেওয়া। **ছোট ক্ষেত্রফলের সঙ্গে ছোট খরচ** — এই মিল রেখে লিখলে ভুল হবে না।
-
-2. **৮০ লক্ষ জনসংখ্যার একটি দেশে প্রতি হাজারে ৩০ জন মানুষ জন্মগ্রহণ করে। ৩ বছর পর দেশটির মোট জনসংখ্যা কত হবে?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1368 (ET: BUET)]*
-
-
-Answer: ৩ বছর পর জনসংখ্যা হবে প্রায় **৮৭,৪১,৮১৬ জন**।
-
-**ধাপ ১ — বৃদ্ধির হারকে শতাংশে আনুন**
-
-   “প্রতি হাজারে ৩০ জন” মানে:
-   $$r = \frac{30}{1000} = 0.03 = 3\%$$
-
-**ধাপ ২ — কোন সূত্র লাগবে?**
-
-   জনসংখ্যা বাড়ে **চক্রবৃদ্ধির মতো** — প্রতি বছরের বৃদ্ধি হিসাব হয় সেই বছরের শুরুর জনসংখ্যার ওপর, শুরুর জনসংখ্যার ওপর নয়। তাই:
-   $$A = P(1 + r)^n$$
-
-**ধাপ ৩ — মান বসান**
-
-   $$A = 80{,}00{,}000 \times (1.03)^3 = 80{,}00{,}000 \times 1.092727 = \mathbf{87{,}41{,}816}$$
-
-**বছরভিত্তিক হিসাব — কেন ফলটি এমন হলো:**
-
-```
-শুরু    : 80,00,000
-1ম বছর  : 80,00,000 + 3% = 80,00,000 + 2,40,000 = 82,40,000
-2য় বছর  : 82,40,000 + 3% = 82,40,000 + 2,47,200 = 84,87,200
-3য় বছর  : 84,87,200 + 3% = 84,87,200 + 2,54,616 = 87,41,816
-```
-
-**মনে রাখার মতো বিষয়**
-
-- **সরল হারে হিসাব করলে** পাওয়া যেত $80{,}00{,}000 \times 1.09 = 87{,}20{,}000$ — অর্থাৎ প্রায় ২১,৮১৬ জন কম। পার্থক্যটুকুই ‘বৃদ্ধির ওপর বৃদ্ধি’।
-- $(1.03)^3 = 1.092727$ — এটি মনে রাখলে এ ধরনের প্রশ্ন দ্রুত হয়।
-- **জনসংখ্যা কমার ক্ষেত্রে** সূত্র হবে $A = P(1 - r)^n$।
-- বাস্তবে জনসংখ্যা বৃদ্ধির হার = **জন্মহার − মৃত্যুহার ± অভিবাসন**। প্রশ্নে শুধু জন্মহার দেওয়া আছে বলে সেটিকেই নিট বৃদ্ধির হার ধরা হয়েছে।
-
-3. **A man could buy a certain number of notebooks for Rs.300. If each notebook cost is Rs.5 more, he could have bought 10 notebooks less for the same amount. Find the price of each notebook?** *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 compact it 559 (ET: BIBM)]*
-
-
-Answer: Each notebook costs **Rs. 10**.
-
-**Step 1 — name the unknown and write both situations**
-
-   Let the original price of one notebook be Rs. $x$.
-
-```
-Original : price = x,      number bought = 300 / x
-New      : price = x + 5,  number bought = 300 / (x + 5)
-The new count is 10 LESS than the old count.
-```
-
-**Step 2 — form the equation**
-
-   $$\frac{300}{x} - \frac{300}{x+5} = 10$$
-
-**Step 3 — clear the fractions**
-
-   $$300\left(\frac{(x+5) - x}{x(x+5)}\right) = 10$$
-   $$\frac{300 \times 5}{x^2 + 5x} = 10 \implies \frac{1500}{x^2+5x} = 10$$
-   $$1500 = 10(x^2 + 5x) \implies x^2 + 5x - 150 = 0$$
-
-**Step 4 — solve the quadratic**
-
-   Find two numbers whose product is $-150$ and whose sum is $+5$: they are $+15$ and $-10$.
-   $$x^2 + 15x - 10x - 150 = 0$$
-   $$x(x+15) - 10(x+15) = 0 \implies (x+15)(x-10) = 0$$
-   $$x = -15 \quad \text{or} \quad x = 10$$
-
-   A price cannot be negative, so **$x = 10$**.
-
-**Check:**
-
-```
-At Rs. 10 each : 300 / 10 = 30 notebooks
-At Rs. 15 each : 300 / 15 = 20 notebooks
-Difference     : 30 - 20 = 10 notebooks fewer   <- matches the question
-```
-
-**Points to note**
-
-- The structure *"same total money, higher unit price, fewer items"* always produces an equation of the form $\dfrac{T}{x} - \dfrac{T}{x+d} = k$. Recognising it saves time.
-- **Which way round?** Price went **up**, so the number bought went **down**. Writing $\frac{300}{x+5} - \frac{300}{x} = 10$ gives a negative result — the classic error here.
-- Always **reject the negative root** in money, age, length and count problems, and say why.
-
-4. **Students of a class are made to stand in rows. If students are extra in each row, then there would be 2 rows less. If four students are less in each row, then there would be 4 more rows. What is the number of students in the class?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 439 (ET: BIBM)]*
-
-
-Answer: The class has **96 students**.
-
-*Note on the question: the printed text omits the number in "If students are extra in each row". From the matching second condition and the standard version of this problem, it is **4 extra students per row**. The solution below uses 4, and the final answer satisfies both stated conditions exactly.*
-
-**Step 1 — name the unknowns**
-
-   Let each row hold $x$ students and let there be $y$ rows. Then the class size is $N = xy$, and **$N$ stays the same in every arrangement**.
-
-**Step 2 — condition 1: 4 more per row gives 2 fewer rows**
-
-   $$(x+4)(y-2) = xy$$
-   $$xy - 2x + 4y - 8 = xy$$
-   $$-2x + 4y = 8 \implies -x + 2y = 4 \qquad \text{... (1)}$$
-
-**Step 3 — condition 2: 4 fewer per row gives 4 more rows**
-
-   $$(x-4)(y+4) = xy$$
-   $$xy + 4x - 4y - 16 = xy$$
-   $$4x - 4y = 16 \implies x - y = 4 \qquad \text{... (2)}$$
-
-**Step 4 — solve the two equations**
-
-   Add (1) and (2); the $x$ terms cancel:
-   $$(-x + 2y) + (x - y) = 4 + 4 \implies y = 8$$
-
-   Put $y = 8$ into (2):
-   $$x - 8 = 4 \implies x = 12$$
-
-**Step 5 — find the class size**
-
-   $$N = xy = 12 \times 8 = \mathbf{96}$$
-
-**Check both conditions:**
-
-```
-Original : 12 students per row x 8 rows  = 96
-Case 1   : 16 students per row x 6 rows  = 96   (4 more per row, 2 fewer rows)
-Case 2   :  8 students per row x 12 rows = 96   (4 fewer per row, 4 more rows)
-```
-
-**Points to note**
-
-- The whole trick is that **the product $xy$ never changes** — only the arrangement does. Write every case as a product equal to $N$.
-- The $xy$ term cancels on both sides every time, which is what turns a messy quadratic-looking problem into two **linear** equations.
-- **Common mistake:** mixing up which factor increases and which decreases. More students in each row means **fewer** rows are needed.
-
-5. **পিতার বর্তমান বয়স পুত্রের বয়সের ৩ গুণ। ৫ বছর আগে পিতার বয়স পুত্রের বয়সের ৪ গুণ ছিল। পিতা ও পুত্রের বর্তমান বয়স কত?** *[BWMRI Assistant Maintenance Engineer 2022 compact it 736 (ET: N/A)]*
-
-
-Answer: পিতার বর্তমান বয়স **৪৫ বছর**, পুত্রের বর্তমান বয়স **১৫ বছর**।
-
-**মূল কৌশল:** বয়সের অঙ্কে সব সময় **বর্তমান বয়সকে** অক্ষর ধরুন, তারপর অতীত বা ভবিষ্যতে যেতে ওই অক্ষর থেকে **একই সংখ্যা** বিয়োগ বা যোগ করুন — দুজনের বয়স সমান হারেই বদলায়।
-
-**ধাপে ধাপে সমাধান**
-
-   ধরি, পুত্রের বর্তমান বয়স $= x$ বছর।
-   তাহলে পিতার বর্তমান বয়স $= 3x$ বছর।
-
-```
-                  বর্তমান      5 বছর আগে
-পুত্র              x            x - 5
-পিতা              3x           3x - 5
-শর্ত : 5 বছর আগে পিতার বয়স = পুত্রের বয়সের 4 গুণ
-```
-
-   শর্ত থেকে সমীকরণ:
-   $$3x - 5 = 4(x - 5)$$
-   $$3x - 5 = 4x - 20$$
-   $$20 - 5 = 4x - 3x$$
-   $$x = 15$$
-
-   সুতরাং পুত্রের বয়স **১৫ বছর** এবং পিতার বয়স $3 \times 15 = $ **৪৫ বছর**।
-
-**যাচাই:**
-
-```
-বর্তমান     : পিতা 45, পুত্র 15  ->  45 = 3 x 15
-5 বছর আগে   : পিতা 40, পুত্র 10  ->  40 = 4 x 10
-দুটি শর্তই মিলে গেছে
-```
-
-**মনে রাখার মতো বিষয়**
-
-- **সবচেয়ে বড় ফাঁদ:** অতীতে যেতে গিয়ে শুধু একজনের বয়স থেকে ৫ বিয়োগ করা। **দুজনের** বয়স থেকেই বিয়োগ করতে হবে।
-- বয়সের **পার্থক্য কখনো বদলায় না** — এখানে সব সময় $45 - 15 = 30$ বছর। এটি ব্যবহার করেও দ্রুত সমাধান করা যায়: ৫ বছর আগে পিতার বয়স পুত্রের ৪ গুণ, অর্থাৎ পার্থক্য ছিল পুত্রের বয়সের ৩ গুণ। তাই $3 \times (\text{তখনকার পুত্র}) = 30 \implies$ তখন পুত্র ১০, এখন ১৫।
-- **অনুপাত কিন্তু বদলায়** — আগে ছিল ৪:১, এখন ৩:১। অনুপাতকে স্থির ধরে নেওয়া চলবে না।
-
-6. **দুইটি সংখ্যার যোগফল ১১২০ এবং বিয়োগফল বড় সংখ্যাটির ২/৩ অংশ। সংখ্যা দুইটি কত?** *[BWMRI Assistant Maintenance Engineer 2022 compact it 736 (ET: N/A)]*
-
-
-Answer: সংখ্যা দুইটি **৮৪০** এবং **২৮০**।
-
-**ধাপে ধাপে সমাধান**
-
-   ধরি, বড় সংখ্যা $= x$ এবং ছোট সংখ্যা $= y$।
-
-   প্রথম শর্ত:
-   $$x + y = 1120 \qquad \text{... (1)}$$
-
-   দ্বিতীয় শর্ত — বিয়োগফল বড় সংখ্যার $\frac{2}{3}$ অংশ:
-   $$x - y = \frac{2}{3}x$$
-
-   এখান থেকে $y$ বের করি:
-   $$y = x - \frac{2}{3}x = \frac{1}{3}x \implies x = 3y$$
-
-   (1)-এ $x = 3y$ বসিয়ে:
-   $$3y + y = 1120 \implies 4y = 1120 \implies y = 280$$
-   $$x = 3 \times 280 = \mathbf{840}$$
-
-**যাচাই:**
-
-```
-যোগফল   : 840 + 280 = 1120
-বিয়োগফল : 840 - 280 = 560
-বড় সংখ্যার 2/3 অংশ : (2/3) x 840 = 560   <- মিলে গেছে
-```
-
-**আরও সহজ পথ — অনুপাতে ভাবুন**
-
-   $x = 3y$ মানে সংখ্যা দুটির অনুপাত **৩ : ১**, অর্থাৎ মোট ৪ ভাগ। তাই এক ভাগ $= 1120 \div 4 = 280$, এবং তিন ভাগ $= 840$।
-
-**মনে রাখার মতো বিষয়**
-
-- **‘কার $\frac{2}{3}$ অংশ’ সেটি খেয়াল করুন** — এখানে বড় সংখ্যার, ছোট সংখ্যার নয়, আর যোগফলেরও নয়। অংশটি ভুল সংখ্যার ওপর ধরলেই উত্তর বদলে যায়।
-- সমষ্টি ও অন্তর জানা থাকলে সরাসরি: বড় সংখ্যা $= \dfrac{\text{সমষ্টি} + \text{অন্তর}}{2} = \dfrac{1120+560}{2} = 840$, ছোট সংখ্যা $= \dfrac{1120-560}{2} = 280$।
-
-7. **একজন ৪% ও ৬% সুদে দুটি ঋণ নিয়েছে। মোট ঋণ এবং মোট সুদের মান দেওয়া আছে। ৪% ও ৬% হারে নেওয়া ঋণের পরিমাণ কত ছিল? [সম্পূর্ণ প্রশ্ন সংগ্রহ করা সম্ভব হয়নি]** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 239]]*
+#### Previous Year Questions (9)
+
+1. **The product of two consecutive positive odd numbers is 143. Find the numbers.** *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
+
+   Answer: The two consecutive positive odd numbers are **11 and 13**.
+
+   Step-by-Step Solution
+   - Let the smaller positive odd number be $x$.
+   - Then the next consecutive odd number is $x + 2$.
+   - According to the question:
+     $$x(x + 2) = 143$$
+     $$x^2 + 2x - 143 = 0$$
+   - Factoring the quadratic equation (since $13 \times 11 = 143$ and $13 - 11 = 2$):
+     $$(x + 13)(x - 11) = 0$$
+   - This gives $x = 11$ or $x = -13$.
+   - Since the numbers must be **positive**, $x = 11$, and $x + 2 = 13$.
+   - Check: $11 \times 13 = 143$.
+
+2. **In a class, if 4 students sit on each bench, then 3 benches remain empty. But if 3 students sit on each bench, then 6 students have to stand. What is the total number of students in the class?** *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
+
+   Answer: The total number of students in the class is **60**.
+
+   Step-by-Step Solution
+   - Let the total number of benches in the class be $b$, and the total number of students be $s$.
+   - **Condition 1:** If $4$ students sit per bench, $3$ benches are empty, so $(b - 3)$ benches are used:
+     $$s = 4(b - 3) = 4b - 12$$
+   - **Condition 2:** If $3$ students sit per bench, all $b$ benches are full and $6$ students stand:
+     $$s = 3b + 6$$
+   - Equating both expressions for $s$:
+     $$4b - 12 = 3b + 6$$
+     $$4b - 3b = 6 + 12 \implies b = 18\text{ benches}$$
+   - Substitute $b = 18$ into Condition 2:
+     $$s = 3(18) + 6 = 54 + 6 = \mathbf{60\text{ students}}$$
+   - Check with Condition 1: $4(18 - 3) = 4 \times 15 = 60$.
+
+3. **একজন ৪% ও ৬% সুদে দুটি ঋণ নিয়েছে। মোট ঋণ এবং মোট সুদের মান দেওয়া আছে। ৪% ও ৬% হারে নেওয়া ঋণের পরিমাণ কত ছিল? [সম্পূর্ণ প্রশ্ন সংগ্রহ করা সম্ভব হয়নি]** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 239]]*
 
 Answer: *প্রশ্নটির সংখ্যাগুলো (মোট ঋণ ও মোট সুদ) মূল প্রশ্নপত্রে দেওয়া থাকলেও এখানে সংগ্রহ করা যায়নি। তাই নিচে এই ধরনের প্রশ্নের **সাধারণ সমাধান পদ্ধতি** এবং একটি **প্রতিনিধিত্বমূলক উদাহরণ** দেওয়া হলো — পরীক্ষার হলে যে সংখ্যাই আসুক, ধাপগুলো হুবহু একই থাকবে।*
 
@@ -340,43 +151,270 @@ Answer: *প্রশ্নটির সংখ্যাগুলো (মোট �
 - **সময় এক বছর না হলে** প্রতিটি সুদকে তার নিজের সময় দিয়ে গুণ করতে ভুলবেন না।
 - **Alligation** পদ্ধতিতে গড় হার মাঝে বসিয়ে দুই পাশের পার্থক্য নিলে অনুপাত সঙ্গে সঙ্গে পাওয়া যায় — নৈর্ব্যক্তিক প্রশ্নে এটি সবচেয়ে দ্রুত।
 
-8. **The product of two consecutive positive odd numbers is 143. Find the numbers.** *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
+4. **২০ মিটার দৈর্ঘ্যের একটি মেঝেতে কার্পেট বিছাতে ৭৫০০ টাকা খরচ হয়। যদি প্রস্থ ৪ মিটার কম হতো, তাহলে ৬০০০ টাকা খরচ হতো। মেঝাটির প্রস্থ কত?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1368 (ET: BUET)]*
 
-   Answer: The two consecutive positive odd numbers are **11 and 13**.
+Answer: মেঝের প্রস্থ **২০ মিটার**।
 
-   Step-by-Step Solution
-   - Let the smaller positive odd number be $x$.
-   - Then the next consecutive odd number is $x + 2$.
-   - According to the question:
-     $$x(x + 2) = 143$$
-     $$x^2 + 2x - 143 = 0$$
-   - Factoring the quadratic equation (since $13 \times 11 = 143$ and $13 - 11 = 2$):
-     $$(x + 13)(x - 11) = 0$$
-   - This gives $x = 11$ or $x = -13$.
-   - Since the numbers must be **positive**, $x = 11$, and $x + 2 = 13$.
-   - Check: $11 \times 13 = 143$.
+**মূল ভাবনা:** কার্পেটের খরচ সরাসরি **ক্ষেত্রফলের সমানুপাতিক** (একই কার্পেট, একই দর)। তাই খরচের অনুপাত = ক্ষেত্রফলের অনুপাত। দৈর্ঘ্য দুই ক্ষেত্রেই ২০ মিটার, তাই অনুপাতে ২০ কেটে যায় — কাজটা সহজ হয়ে যায়।
 
-9. **In a class, if 4 students sit on each bench, then 3 benches remain empty. But if 3 students sit on each bench, then 6 students have to stand. What is the total number of students in the class?** *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
+**ধাপে ধাপে সমাধান**
 
-   Answer: The total number of students in the class is **60**.
+   ধরি, প্রস্থ $= w$ মিটার।
 
-   Step-by-Step Solution
-   - Let the total number of benches in the class be $b$, and the total number of students be $s$.
-   - **Condition 1:** If $4$ students sit per bench, $3$ benches are empty, so $(b - 3)$ benches are used:
-     $$s = 4(b - 3) = 4b - 12$$
-   - **Condition 2:** If $3$ students sit per bench, all $b$ benches are full and $6$ students stand:
-     $$s = 3b + 6$$
-   - Equating both expressions for $s$:
-     $$4b - 12 = 3b + 6$$
-     $$4b - 3b = 6 + 12 \implies b = 18\text{ benches}$$
-   - Substitute $b = 18$ into Condition 2:
-     $$s = 3(18) + 6 = 54 + 6 = \mathbf{60\text{ students}}$$
-   - Check with Condition 1: $4(18 - 3) = 4 \times 15 = 60$.
+```
+আসল মেঝে      : 20 x w       বর্গমিটার  ->  খরচ 7500 টাকা
+কল্পিত মেঝে   : 20 x (w - 4) বর্গমিটার  ->  খরচ 6000 টাকা
+```
+
+   সমানুপাত লিখি:
+   $$\frac{20(w-4)}{20w} = \frac{6000}{7500}$$
+
+   ডান পাশ সরল করি: $\dfrac{6000}{7500} = \dfrac{4}{5}$। আর বাম পাশে ২০ কেটে যায়:
+   $$\frac{w-4}{w} = \frac{4}{5}$$
+
+   আড়াআড়ি গুণ করে:
+   $$5(w-4) = 4w \implies 5w - 20 = 4w \implies \mathbf{w = 20}$$
+
+**যাচাই:**
+
+```
+আসল ক্ষেত্রফল  = 20 x 20 = 400 বর্গমিটার  ->  7500 / 400 = 18.75 টাকা/বর্গমিটার
+কল্পিত ক্ষেত্রফল = 20 x 16 = 320 বর্গমিটার  ->  320 x 18.75 = 6000 টাকা
+```
+
+**মনে রাখার মতো বিষয়**
+
+- **আরেকটি সহজ পথ:** খরচ কমেছে $7500 - 6000 = 1500$ টাকা, আর ক্ষেত্রফল কমেছে $20 \times 4 = 80$ বর্গমিটার। তাই দর $= 1500 \div 80 = 18.75$ টাকা/বর্গমিটার। মোট ক্ষেত্রফল $= 7500 \div 18.75 = 400$ বর্গমিটার, সুতরাং প্রস্থ $= 400 \div 20 = 20$ মিটার।
+- **সাধারণ ভুল:** $\frac{w}{w-4} = \frac{6000}{7500}$ লিখে ফেলা, অর্থাৎ অনুপাতের দিক উল্টে দেওয়া। **ছোট ক্ষেত্রফলের সঙ্গে ছোট খরচ** — এই মিল রেখে লিখলে ভুল হবে না।
+
+5. **৮০ লক্ষ জনসংখ্যার একটি দেশে প্রতি হাজারে ৩০ জন মানুষ জন্মগ্রহণ করে। ৩ বছর পর দেশটির মোট জনসংখ্যা কত হবে?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1368 (ET: BUET)]*
+
+Answer: ৩ বছর পর জনসংখ্যা হবে প্রায় **৮৭,৪১,৮১৬ জন**।
+
+**ধাপ ১ — বৃদ্ধির হারকে শতাংশে আনুন**
+
+   “প্রতি হাজারে ৩০ জন” মানে:
+   $$r = \frac{30}{1000} = 0.03 = 3\%$$
+
+**ধাপ ২ — কোন সূত্র লাগবে?**
+
+   জনসংখ্যা বাড়ে **চক্রবৃদ্ধির মতো** — প্রতি বছরের বৃদ্ধি হিসাব হয় সেই বছরের শুরুর জনসংখ্যার ওপর, শুরুর জনসংখ্যার ওপর নয়। তাই:
+   $$A = P(1 + r)^n$$
+
+**ধাপ ৩ — মান বসান**
+
+   $$A = 80{,}00{,}000 \times (1.03)^3 = 80{,}00{,}000 \times 1.092727 = \mathbf{87{,}41{,}816}$$
+
+**বছরভিত্তিক হিসাব — কেন ফলটি এমন হলো:**
+
+```
+শুরু    : 80,00,000
+1ম বছর  : 80,00,000 + 3% = 80,00,000 + 2,40,000 = 82,40,000
+2য় বছর  : 82,40,000 + 3% = 82,40,000 + 2,47,200 = 84,87,200
+3য় বছর  : 84,87,200 + 3% = 84,87,200 + 2,54,616 = 87,41,816
+```
+
+**মনে রাখার মতো বিষয়**
+
+- **সরল হারে হিসাব করলে** পাওয়া যেত $80{,}00{,}000 \times 1.09 = 87{,}20{,}000$ — অর্থাৎ প্রায় ২১,৮১৬ জন কম। পার্থক্যটুকুই ‘বৃদ্ধির ওপর বৃদ্ধি’।
+- $(1.03)^3 = 1.092727$ — এটি মনে রাখলে এ ধরনের প্রশ্ন দ্রুত হয়।
+- **জনসংখ্যা কমার ক্ষেত্রে** সূত্র হবে $A = P(1 - r)^n$।
+- বাস্তবে জনসংখ্যা বৃদ্ধির হার = **জন্মহার − মৃত্যুহার ± অভিবাসন**। প্রশ্নে শুধু জন্মহার দেওয়া আছে বলে সেটিকেই নিট বৃদ্ধির হার ধরা হয়েছে।
+
+6. **A man could buy a certain number of notebooks for Rs.300. If each notebook cost is Rs.5 more, he could have bought 10 notebooks less for the same amount. Find the price of each notebook?** *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 compact it 559 (ET: BIBM)]*
+
+Answer: Each notebook costs **Rs. 10**.
+
+**Step 1 — name the unknown and write both situations**
+
+   Let the original price of one notebook be Rs. $x$.
+
+```
+Original : price = x,      number bought = 300 / x
+New      : price = x + 5,  number bought = 300 / (x + 5)
+The new count is 10 LESS than the old count.
+```
+
+**Step 2 — form the equation**
+
+   $$\frac{300}{x} - \frac{300}{x+5} = 10$$
+
+**Step 3 — clear the fractions**
+
+   $$300\left(\frac{(x+5) - x}{x(x+5)}\right) = 10$$
+   $$\frac{300 \times 5}{x^2 + 5x} = 10 \implies \frac{1500}{x^2+5x} = 10$$
+   $$1500 = 10(x^2 + 5x) \implies x^2 + 5x - 150 = 0$$
+
+**Step 4 — solve the quadratic**
+
+   Find two numbers whose product is $-150$ and whose sum is $+5$: they are $+15$ and $-10$.
+   $$x^2 + 15x - 10x - 150 = 0$$
+   $$x(x+15) - 10(x+15) = 0 \implies (x+15)(x-10) = 0$$
+   $$x = -15 \quad \text{or} \quad x = 10$$
+
+   A price cannot be negative, so **$x = 10$**.
+
+**Check:**
+
+```
+At Rs. 10 each : 300 / 10 = 30 notebooks
+At Rs. 15 each : 300 / 15 = 20 notebooks
+Difference     : 30 - 20 = 10 notebooks fewer   <- matches the question
+```
+
+**Points to note**
+
+- The structure *"same total money, higher unit price, fewer items"* always produces an equation of the form $\dfrac{T}{x} - \dfrac{T}{x+d} = k$. Recognising it saves time.
+- **Which way round?** Price went **up**, so the number bought went **down**. Writing $\frac{300}{x+5} - \frac{300}{x} = 10$ gives a negative result — the classic error here.
+- Always **reject the negative root** in money, age, length and count problems, and say why.
+
+7. **Students of a class are made to stand in rows. If students are extra in each row, then there would be 2 rows less. If four students are less in each row, then there would be 4 more rows. What is the number of students in the class?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 439 (ET: BIBM)]*
+
+Answer: The class has **96 students**.
+
+*Note on the question: the printed text omits the number in "If students are extra in each row". From the matching second condition and the standard version of this problem, it is **4 extra students per row**. The solution below uses 4, and the final answer satisfies both stated conditions exactly.*
+
+**Step 1 — name the unknowns**
+
+   Let each row hold $x$ students and let there be $y$ rows. Then the class size is $N = xy$, and **$N$ stays the same in every arrangement**.
+
+**Step 2 — condition 1: 4 more per row gives 2 fewer rows**
+
+   $$(x+4)(y-2) = xy$$
+   $$xy - 2x + 4y - 8 = xy$$
+   $$-2x + 4y = 8 \implies -x + 2y = 4 \qquad \text{... (1)}$$
+
+**Step 3 — condition 2: 4 fewer per row gives 4 more rows**
+
+   $$(x-4)(y+4) = xy$$
+   $$xy + 4x - 4y - 16 = xy$$
+   $$4x - 4y = 16 \implies x - y = 4 \qquad \text{... (2)}$$
+
+**Step 4 — solve the two equations**
+
+   Add (1) and (2); the $x$ terms cancel:
+   $$(-x + 2y) + (x - y) = 4 + 4 \implies y = 8$$
+
+   Put $y = 8$ into (2):
+   $$x - 8 = 4 \implies x = 12$$
+
+**Step 5 — find the class size**
+
+   $$N = xy = 12 \times 8 = \mathbf{96}$$
+
+**Check both conditions:**
+
+```
+Original : 12 students per row x 8 rows  = 96
+Case 1   : 16 students per row x 6 rows  = 96   (4 more per row, 2 fewer rows)
+Case 2   :  8 students per row x 12 rows = 96   (4 fewer per row, 4 more rows)
+```
+
+**Points to note**
+
+- The whole trick is that **the product $xy$ never changes** — only the arrangement does. Write every case as a product equal to $N$.
+- The $xy$ term cancels on both sides every time, which is what turns a messy quadratic-looking problem into two **linear** equations.
+- **Common mistake:** mixing up which factor increases and which decreases. More students in each row means **fewer** rows are needed.
+
+8. **পিতার বর্তমান বয়স পুত্রের বয়সের ৩ গুণ। ৫ বছর আগে পিতার বয়স পুত্রের বয়সের ৪ গুণ ছিল। পিতা ও পুত্রের বর্তমান বয়স কত?** *[BWMRI Assistant Maintenance Engineer 2022 compact it 736 (ET: N/A)]*
+
+Answer: পিতার বর্তমান বয়স **৪৫ বছর**, পুত্রের বর্তমান বয়স **১৫ বছর**।
+
+**মূল কৌশল:** বয়সের অঙ্কে সব সময় **বর্তমান বয়সকে** অক্ষর ধরুন, তারপর অতীত বা ভবিষ্যতে যেতে ওই অক্ষর থেকে **একই সংখ্যা** বিয়োগ বা যোগ করুন — দুজনের বয়স সমান হারেই বদলায়।
+
+**ধাপে ধাপে সমাধান**
+
+   ধরি, পুত্রের বর্তমান বয়স $= x$ বছর।
+   তাহলে পিতার বর্তমান বয়স $= 3x$ বছর।
+
+```
+                  বর্তমান      5 বছর আগে
+পুত্র              x            x - 5
+পিতা              3x           3x - 5
+শর্ত : 5 বছর আগে পিতার বয়স = পুত্রের বয়সের 4 গুণ
+```
+
+   শর্ত থেকে সমীকরণ:
+   $$3x - 5 = 4(x - 5)$$
+   $$3x - 5 = 4x - 20$$
+   $$20 - 5 = 4x - 3x$$
+   $$x = 15$$
+
+   সুতরাং পুত্রের বয়স **১৫ বছর** এবং পিতার বয়স $3 \times 15 = $ **৪৫ বছর**।
+
+**যাচাই:**
+
+```
+বর্তমান     : পিতা 45, পুত্র 15  ->  45 = 3 x 15
+5 বছর আগে   : পিতা 40, পুত্র 10  ->  40 = 4 x 10
+দুটি শর্তই মিলে গেছে
+```
+
+**মনে রাখার মতো বিষয়**
+
+- **সবচেয়ে বড় ফাঁদ:** অতীতে যেতে গিয়ে শুধু একজনের বয়স থেকে ৫ বিয়োগ করা। **দুজনের** বয়স থেকেই বিয়োগ করতে হবে।
+- বয়সের **পার্থক্য কখনো বদলায় না** — এখানে সব সময় $45 - 15 = 30$ বছর। এটি ব্যবহার করেও দ্রুত সমাধান করা যায়: ৫ বছর আগে পিতার বয়স পুত্রের ৪ গুণ, অর্থাৎ পার্থক্য ছিল পুত্রের বয়সের ৩ গুণ। তাই $3 \times (\text{তখনকার পুত্র}) = 30 \implies$ তখন পুত্র ১০, এখন ১৫।
+- **অনুপাত কিন্তু বদলায়** — আগে ছিল ৪:১, এখন ৩:১। অনুপাতকে স্থির ধরে নেওয়া চলবে না।
+
+9. **দুইটি সংখ্যার যোগফল ১১২০ এবং বিয়োগফল বড় সংখ্যাটির ২/৩ অংশ। সংখ্যা দুইটি কত?** *[BWMRI Assistant Maintenance Engineer 2022 compact it 736 (ET: N/A)]*
+
+Answer: সংখ্যা দুইটি **৮৪০** এবং **২৮০**।
+
+**ধাপে ধাপে সমাধান**
+
+   ধরি, বড় সংখ্যা $= x$ এবং ছোট সংখ্যা $= y$।
+
+   প্রথম শর্ত:
+   $$x + y = 1120 \qquad \text{... (1)}$$
+
+   দ্বিতীয় শর্ত — বিয়োগফল বড় সংখ্যার $\frac{2}{3}$ অংশ:
+   $$x - y = \frac{2}{3}x$$
+
+   এখান থেকে $y$ বের করি:
+   $$y = x - \frac{2}{3}x = \frac{1}{3}x \implies x = 3y$$
+
+   (1)-এ $x = 3y$ বসিয়ে:
+   $$3y + y = 1120 \implies 4y = 1120 \implies y = 280$$
+   $$x = 3 \times 280 = \mathbf{840}$$
+
+**যাচাই:**
+
+```
+যোগফল   : 840 + 280 = 1120
+বিয়োগফল : 840 - 280 = 560
+বড় সংখ্যার 2/3 অংশ : (2/3) x 840 = 560   <- মিলে গেছে
+```
+
+**আরও সহজ পথ — অনুপাতে ভাবুন**
+
+   $x = 3y$ মানে সংখ্যা দুটির অনুপাত **৩ : ১**, অর্থাৎ মোট ৪ ভাগ। তাই এক ভাগ $= 1120 \div 4 = 280$, এবং তিন ভাগ $= 840$।
+
+**মনে রাখার মতো বিষয়**
+
+- **‘কার $\frac{2}{3}$ অংশ’ সেটি খেয়াল করুন** — এখানে বড় সংখ্যার, ছোট সংখ্যার নয়, আর যোগফলেরও নয়। অংশটি ভুল সংখ্যার ওপর ধরলেই উত্তর বদলে যায়।
+- সমষ্টি ও অন্তর জানা থাকলে সরাসরি: বড় সংখ্যা $= \dfrac{\text{সমষ্টি} + \text{অন্তর}}{2} = \dfrac{1120+560}{2} = 840$, ছোট সংখ্যা $= \dfrac{1120-560}{2} = 280$।
 
 ### Algebraic Identities (x + 1/x family) (5)
 
-1. **If x is an Integer and x + \frac{1}{x} = \frac{17}{4}, then value of x - \frac{1}{x} = ?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 439 (ET: BIBM)]*
+#### Previous Year Questions (5)
 
+1. **If $a + b + c = 6$ and $a^2 + b^2 + c^2 = 14$, find the value of $(a - b)^2 + (b - c)^2 + (c - a)^2$.** *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
+
+   Answer: The value of $(a - b)^2 + (b - c)^2 + (c - a)^2$ is **6**.
+
+   Step-by-Step Solution
+   - **Step 1 — Find $2(ab + bc + ca)$:**
+     - Using the identity $(a + b + c)^2 = a^2 + b^2 + c^2 + 2(ab + bc + ca)$:
+       $$6^2 = 14 + 2(ab + bc + ca)$$
+       $$36 - 14 = 2(ab + bc + ca) \implies 2(ab + bc + ca) = 22$$
+   - **Step 2 — Expand the target expression:**
+     - $(a - b)^2 + (b - c)^2 + (c - a)^2$
+     - $= (a^2 - 2ab + b^2) + (b^2 - 2bc + c^2) + (c^2 - 2ca + a^2)$
+     - $= 2(a^2 + b^2 + c^2) - 2(ab + bc + ca)$
+   - **Step 3 — Substitute the values:**
+     - $= 2(14) - 22 = 28 - 22 = \mathbf{6}$.
+
+2. **If x is an Integer and x + \frac{1}{x} = \frac{17}{4}, then value of x - \frac{1}{x} = ?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 439 (ET: BIBM)]*
 
 Answer: $x - \dfrac{1}{x} = \mathbf{\dfrac{15}{4}}$ (that is, 3.75).
 
@@ -409,8 +447,7 @@ Answer: $x - \dfrac{1}{x} = \mathbf{\dfrac{15}{4}}$ (that is, 3.75).
 - **The identity family worth memorising:**
   $$x^2 + \frac{1}{x^2} = \left(x+\frac1x\right)^2 - 2, \qquad x^3 + \frac{1}{x^3} = \left(x+\frac1x\right)^3 - 3\left(x+\frac1x\right)$$
 
-2. **x + y = 7 এবং xy = 10 হলে এর মান কত?** *[BWMRI Assistant Maintenance Engineer 2022 compact it 736 (ET: N/A)]*
-
+3. **x + y = 7 এবং xy = 10 হলে এর মান কত?** *[BWMRI Assistant Maintenance Engineer 2022 compact it 736 (ET: N/A)]*
 
 Answer: প্রশ্নে কোন রাশিটির মান চাওয়া হয়েছে তা মুদ্রণে বাদ পড়েছে। $x + y = 7$ ও $xy = 10$ থেকে যে রাশিগুলো সাধারণত চাওয়া হয়, তার সবগুলোই নিচে বের করা হলো।
 
@@ -456,8 +493,7 @@ x + y = 7, xy = 10  ->  সমীকরণ : t^2 - 7t + 10 = 0
 - $x - y$ সব সময় **± দুটি মান** দেয়, কারণ বর্গমূলের দুটি চিহ্ন থাকে। প্রশ্নে কোন সংখ্যা বড় তা বলা না থাকলে দুটিই লিখুন।
 - **সতর্কতা:** $x^3 + y^3$-এর সূত্রে $3xy(x+y)$ অংশটি **বিয়োগ** হয় এবং $x^3 - y^3$-এর সূত্রে $3xy(x-y)$ অংশটি **যোগ** হয় — চিহ্ন উল্টে ফেলাই এখানকার প্রধান ভুল।
 
-3. **২. x + \frac{1}{x} = 4 হলে, x^2 + \frac{1}{x^2} এর মান কত?** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 compact it 943 (ET: N/A)]*
-
+4. **২. x + \frac{1}{x} = 4 হলে, x^2 + \frac{1}{x^2} এর মান কত?** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 compact it 943 (ET: N/A)]*
 
 Answer: $x^2 + \dfrac{1}{x^2} = \mathbf{14}$।
 
@@ -496,8 +532,7 @@ x^2     = 13.928203
 - **সাধারণ ভুল:** $4^2 = 16$ লিখেই থেমে যাওয়া, অর্থাৎ ২ বিয়োগ করতে ভুলে যাওয়া।
 - **লক্ষণীয়:** বাস্তব $x$-এর জন্য $x + \frac1x$ এর মান কখনোই $-2$ থেকে $2$-এর মাঝে হতে পারে না।
 
-4. **২. x + \frac{1}{x} = \sqrt{3} হলে x^3 + \frac{1}{x^3} এর মান কত?** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 946 (ET: N/A)]*
-
+5. **২. x + \frac{1}{x} = \sqrt{3} হলে x^3 + \frac{1}{x^3} এর মান কত?** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 946 (ET: N/A)]*
 
 Answer: $x^3 + \dfrac{1}{x^3} = \mathbf{0}$।
 
@@ -528,26 +563,11 @@ Answer: $x^3 + \dfrac{1}{x^3} = \mathbf{0}$।
 - একইভাবে $x + \dfrac1x = 1$ হলে $x^3 + \dfrac1{x^3} = 1 - 3 = -2$, আর $x + \dfrac1x = 2$ হলে $x^3 + \dfrac1{x^3} = 8 - 6 = 2$।
 - **সাধারণ ভুল:** $(\sqrt3)^3$-কে $9$ বা $3$ লিখে ফেলা। সঠিক মান $3\sqrt3 \approx 5.196$।
 
-5. **If $a + b + c = 6$ and $a^2 + b^2 + c^2 = 14$, find the value of $(a - b)^2 + (b - c)^2 + (c - a)^2$.** *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
-
-   Answer: The value of $(a - b)^2 + (b - c)^2 + (c - a)^2$ is **6**.
-
-   Step-by-Step Solution
-   - **Step 1 — Find $2(ab + bc + ca)$:**
-     - Using the identity $(a + b + c)^2 = a^2 + b^2 + c^2 + 2(ab + bc + ca)$:
-       $$6^2 = 14 + 2(ab + bc + ca)$$
-       $$36 - 14 = 2(ab + bc + ca) \implies 2(ab + bc + ca) = 22$$
-   - **Step 2 — Expand the target expression:**
-     - $(a - b)^2 + (b - c)^2 + (c - a)^2$
-     - $= (a^2 - 2ab + b^2) + (b^2 - 2bc + c^2) + (c^2 - 2ca + a^2)$
-     - $= 2(a^2 + b^2 + c^2) - 2(ab + bc + ca)$
-   - **Step 3 — Substitute the values:**
-     - $= 2(14) - 22 = 28 - 22 = \mathbf{6}$.
-
 ### Surds & Logarithms (3)
 
-1. **\frac{4(\sqrt{6}+\sqrt{2})}{\sqrt{6}-\sqrt{2}} - \frac{2+\sqrt{3}}{2-\sqrt{3}} = ?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 447 (ET: BIBM)]*
+#### Previous Year Questions (3)
 
+1. **\frac{4(\sqrt{6}+\sqrt{2})}{\sqrt{6}-\sqrt{2}} - \frac{2+\sqrt{3}}{2-\sqrt{3}} = ?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 447 (ET: BIBM)]*
 
 Answer: The value is **1**.
 
@@ -589,7 +609,6 @@ Difference  : 14.928203 - 13.928203 = 1.000000
 
 2. **\log_3 \frac{1}{81} এর মান কত?** *[BWMRI Assistant Maintenance Engineer 2022 compact it 736 (ET: N/A)]*
 
-
 Answer: $\log_3 \dfrac{1}{81} = \mathbf{-4}$।
 
 **লগারিদম আসলে কী জিজ্ঞাসা করছে:** $\log_a b = c$ মানে **$a^c = b$**। অর্থাৎ প্রশ্নটি হলো — *“৩-কে কত ঘাতে উন্নীত করলে $\frac{1}{81}$ পাওয়া যাবে?”*
@@ -619,7 +638,6 @@ Answer: $\log_3 \dfrac{1}{81} = \mathbf{-4}$।
 - **লগ কখনো শূন্য বা ঋণাত্মক সংখ্যার হয় না** — $\log_3(-81)$ বাস্তব সংখ্যায় অসংজ্ঞায়িত।
 
 3. **M^0 + \sqrt[3]{8} + \text{Logs}_5{125} + (0100)^2 + 5** *[BREB Junior Assistant Manager (ICT) 2021 compact it 949 (ET: N/A)]*
-
 
 Answer: প্রশ্নটিতে $(0100)^2$ পদটি **দ্ব্যর্থবোধক** — এটিকে বাইনারি সংখ্যা ধরলে এক উত্তর, সাধারণ দশমিক সংখ্যা ধরলে আরেক উত্তর। দুটিই নিচে দেখানো হলো।
 
@@ -659,8 +677,9 @@ log_5 125  : 5^? = 125  ->  5^3 = 125  ->  উত্তর 3
 
 ### Number Series & Sequences (2)
 
-1. **প্রথম ক সংখ্যক বিজোড় স্বাভাবিক সংখ্যার সমষ্টি কত?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1368 (ET: BUET)]*
+#### Previous Year Questions (2)
 
+1. **প্রথম ক সংখ্যক বিজোড় স্বাভাবিক সংখ্যার সমষ্টি কত?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1368 (ET: BUET)]*
 
 Answer: প্রথম **ক** সংখ্যক বিজোড় স্বাভাবিক সংখ্যার সমষ্টি $= \mathbf{ক^2}$ (ইংরেজি অক্ষরে লিখলে $n^2$)।
 
@@ -702,7 +721,6 @@ n = 1     n = 2       n = 3
 - **সাধারণ ভুল:** ‘প্রথম $n$টি বিজোড় সংখ্যা’ আর ‘১ থেকে $n$ পর্যন্ত বিজোড় সংখ্যা’ গুলিয়ে ফেলা। ১ থেকে ৯ পর্যন্ত বিজোড় সংখ্যা ৫টি, সমষ্টি ২৫ — এখানে $n = 5$, $n = 9$ নয়।
 
 2. **9+7+5+.......ধারাটির যোগফল -১৪৪ হলে, n = কত?** *[BARC Data Entry Officer 10.09.2022 compact it 703 (ET: N/A)]*
-
 
 Answer: $n = \mathbf{18}$।
 
@@ -746,8 +764,9 @@ S_18 = (18/2) x (প্রথম পদ + শেষ পদ) = 9 x (9 + (-25)) = 
 
 ### Magic Square (1)
 
-1. **তিন ক্রমের ম্যাজিক সংখ্যা কোনটি?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1368 (ET: BUET)]*
+#### Previous Year Questions (1)
 
+1. **তিন ক্রমের ম্যাজিক সংখ্যা কোনটি?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1368 (ET: BUET)]*
 
 Answer: তিন ক্রমের (3 × 3) ম্যাজিক সংখ্যা **১৫**।
 
@@ -793,8 +812,28 @@ Answer: তিন ক্রমের (3 × 3) ম্যাজিক সংখ্
 
 ### Set Theory (8)
 
-1. **Given, n(A) = 20, n(B) = 30 and n(A \cup B) = 40 what is n(A \cap B)?** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1452 (ET: N/A)]*
+#### Previous Year Questions (8)
 
+1. **A class consists of 120 students, of whom 70 take Physics, 55 take Mathematics, and 15 take neither subject. Find the number of students taking both subjects and the probability that a randomly selected student takes exactly one subject.** *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
+
+   Answer: **20 students** take both subjects, and the probability that a randomly selected student takes exactly one subject is **$\frac{17}{24}$** (or $\approx 0.7083$).
+
+   Step-by-Step Solution
+   - **Step 1 — Students taking at least one subject:**
+     - Total students $= 120$, and $15$ take neither.
+     - $n(P \cup M) = 120 - 15 = 105$.
+   - **Step 2 — Students taking both subjects:**
+     - Using $n(P \cup M) = n(P) + n(M) - n(P \cap M)$:
+       $$105 = 70 + 55 - n(P \cap M)$$
+       $$n(P \cap M) = 125 - 105 = \mathbf{20\text{ students}}$$
+   - **Step 3 — Students taking exactly one subject:**
+     - Physics only $= 70 - 20 = 50$
+     - Mathematics only $= 55 - 20 = 35$
+     - $\text{Exactly one subject} = 50 + 35 = 85$ *(or $105 - 20 = 85$)*.
+   - **Step 4 — Probability:**
+     - $P(\text{exactly one subject}) = \frac{85}{120} = \mathbf{\frac{17}{24}}$.
+
+2. **Given, n(A) = 20, n(B) = 30 and n(A \cup B) = 40 what is n(A \cap B)?** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1452 (ET: N/A)]*
 
 Answer: $n(A \cap B) = \mathbf{10}$.
 
@@ -831,42 +870,7 @@ Answer: $n(A \cap B) = \mathbf{10}$.
 - **Sanity limits:** the intersection can never exceed the smaller set, so $n(A \cap B) \le 20$ here, and the union can never exceed $n(A) + n(B) = 50$. Our answer sits comfortably inside both limits.
 - **For three sets:** $n(A \cup B \cup C) = n(A) + n(B) + n(C) - n(A\cap B) - n(B \cap C) - n(C \cap A) + n(A \cap B \cap C)$.
 
-2. **Math: Set related (72%, 40% and both 30%)** *[Combined Bank Assistant Programmer 09.02.2024 compact it 299 (ET: BIBM)]*
-
-
-Answer: **18%** belong to neither group.
-
-**Reading the question:** 72% are in group A, 40% are in group B, and 30% are in **both**. The usual exam wording is *"72% passed in Maths, 40% passed in English, 30% passed in both — what percent failed in both?"*
-
-**Step 1 — find how many are in at least one group**
-
-   $$n(A \cup B) = n(A) + n(B) - n(A \cap B) = 72\% + 40\% - 30\% = 82\%$$
-
-   *Why:* $72 + 40 = 112\%$ is more than the whole group, because the 30% who are in both were counted twice. Removing one copy gives 82%.
-
-**Step 2 — the rest are in neither**
-
-   $$\text{Neither} = 100\% - 82\% = \mathbf{18\%}$$
-
-**The full breakdown**
-
-```
-only A (A but not B)  : 72 - 30 = 42%
-only B (B but not A)  : 40 - 30 = 10%
-both A and B          :          30%
-neither               :          18%
-                        -------------
-total                 :         100%
-```
-
-**Points to note**
-
-- The quantity asked for is $n(\overline{A \cup B}) = \text{Total} - n(A \cup B)$ — in set language, the **complement of the union**. By **De Morgan's law** that is the same as $n(\bar A \cap \bar B)$, "not in A *and* not in B."
-- **Common mistake:** computing $100 - 72 - 40 + 30$ in the wrong order, or treating 30% as "only both" when it already includes everyone in both.
-- If the numbers are given as actual counts rather than percentages, the method is identical.
-
 3. **Find the sets X and Y if X \cup Y = \{1, 2, 3, 5, 6, 8, 9, 10\}, X \cap Y = \{1, 5\} and Y - X = \{2, 6, 9, 10\}.** *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 compact it 419 (ET: BIBM)]*
-
 
 Answer: $X = \{1, 3, 5, 8\}$ and $Y = \{1, 2, 5, 6, 9, 10\}$.
 
@@ -908,7 +912,6 @@ Y - X = {1,2,5,6,9,10} minus {1,3,5,8} = {2,6,9,10}        matches
 - Elements are never repeated inside a set, and order does not matter: $\{1,3,5,8\}$ and $\{8,5,3,1\}$ are the same set.
 
 4. **১ থেকে ১০০ পর্যন্ত কয়টি সংখ্যা রয়েছে যা ৩ ও ৪ দ্বারা বিভাজ্য নয়?** *[BTCL - Junior Assistant Manager ( Technical) 05.04.2024 compact it 382 (ET: BUET)]*
-
 
 Answer: **৫০টি** সংখ্যা ৩ বা ৪ কোনোটি দ্বারাই বিভাজ্য নয়।
 
@@ -953,8 +956,40 @@ Answer: **৫০টি** সংখ্যা ৩ বা ৪ কোনোটি �
 - $\lfloor \; \rfloor$ চিহ্নটি **নিচের দিকে পূর্ণসংখ্যা** বোঝায়: $\frac{100}{3} = 33.33 \to 33$।
 - **সাধারণ ভুল:** $n(A \cap B)$ বিয়োগ করতে ভুলে গিয়ে $33 + 25 = 58$ ধরা।
 
-5. **(ক) Set, Power set এবং Proper set কী? Membership table এর মাধ্যমে প্রমাণ করুন যে, A \cup (B \cap C) = (\bar{C} \cup \bar{B}) \cap \bar{A}. এখানে A, B, C এগুলো Sets.** *[BPSC Sub-Assistant Engineer (Ministry of Food) 2021 compact it 779 (ET: N/A)]*
+5. **Math: Set related (72%, 40% and both 30%)** *[Combined Bank Assistant Programmer 09.02.2024 compact it 299 (ET: BIBM)]*
 
+Answer: **18%** belong to neither group.
+
+**Reading the question:** 72% are in group A, 40% are in group B, and 30% are in **both**. The usual exam wording is *"72% passed in Maths, 40% passed in English, 30% passed in both — what percent failed in both?"*
+
+**Step 1 — find how many are in at least one group**
+
+   $$n(A \cup B) = n(A) + n(B) - n(A \cap B) = 72\% + 40\% - 30\% = 82\%$$
+
+   *Why:* $72 + 40 = 112\%$ is more than the whole group, because the 30% who are in both were counted twice. Removing one copy gives 82%.
+
+**Step 2 — the rest are in neither**
+
+   $$\text{Neither} = 100\% - 82\% = \mathbf{18\%}$$
+
+**The full breakdown**
+
+```
+only A (A but not B)  : 72 - 30 = 42%
+only B (B but not A)  : 40 - 30 = 10%
+both A and B          :          30%
+neither               :          18%
+                        -------------
+total                 :         100%
+```
+
+**Points to note**
+
+- The quantity asked for is $n(\overline{A \cup B}) = \text{Total} - n(A \cup B)$ — in set language, the **complement of the union**. By **De Morgan's law** that is the same as $n(\bar A \cap \bar B)$, "not in A *and* not in B."
+- **Common mistake:** computing $100 - 72 - 40 + 30$ in the wrong order, or treating 30% as "only both" when it already includes everyone in both.
+- If the numbers are given as actual counts rather than percentages, the method is identical.
+
+6. **(ক) Set, Power set এবং Proper set কী? Membership table এর মাধ্যমে প্রমাণ করুন যে, A \cup (B \cap C) = (\bar{C} \cup \bar{B}) \cap \bar{A}. এখানে A, B, C এগুলো Sets.** *[BPSC Sub-Assistant Engineer (Ministry of Food) 2021 compact it 779 (ET: N/A)]*
 
 Answer:
 
@@ -1003,8 +1038,7 @@ A = {1,2,3} ->  2^3 = 8 টি উপসেট
 - দুটি কলাম **সব সারিতে** এক হলেই কেবল সেট দুটি সমান; একটিও সারি না মিললে সমান নয়।
 - $n$ উপাদানের তিনটি সেট নিয়ে কাজ করলে মেম্বারশিপ টেবিলে সব সময় $2^3 = 8$টি সারি হবে।
 
-6. **(খ) যদি A-B = \{1, 5, 7, 8\}, B-A = \{2, 10\} এবং A \cap B = \{3, 6, 9\} হয়, তবে A, B Set এর মান কত?** *[BPSC Sub-Assistant Engineer (Ministry of Food) 2021 compact it 779 (ET: N/A)]*
-
+7. **(খ) যদি A-B = \{1, 5, 7, 8\}, B-A = \{2, 10\} এবং A \cap B = \{3, 6, 9\} হয়, তবে A, B Set এর মান কত?** *[BPSC Sub-Assistant Engineer (Ministry of Food) 2021 compact it 779 (ET: N/A)]*
 
 Answer: $A = \{1, 3, 5, 6, 7, 8, 9\}$ এবং $B = \{2, 3, 6, 9, 10\}$।
 
@@ -1042,8 +1076,7 @@ A n B : দুই সেটের সাধারণ উপাদান {3,6,9} 
 - $A - B$ এবং $B - A$ **কখনো এক নয়** — বিয়োগের ক্ষেত্রে ক্রম গুরুত্বপূর্ণ। এদের একত্রে বলে **সিমেট্রিক ডিফারেন্স**, $A \triangle B = \{1,2,5,7,8,10\}$।
 - উপাদান গুনে মিলিয়ে নিন: $|A| = 7$, $|B| = 5$, $|A \cap B| = 3$, তাই $|A \cup B| = 7 + 5 - 3 = 9$।
 
-7. **(a) Out of ten families, six families have dogs, four have cats and two have neither cats nor dogs. Find the number of families that have both cats and dogs?** *[BPSC Sub-Assistant Engineer (Ministry of Agriculture) 2021 compact it 806 (ET: N/A)]*
-
+8. **(a) Out of ten families, six families have dogs, four have cats and two have neither cats nor dogs. Find the number of families that have both cats and dogs?** *[BPSC Sub-Assistant Engineer (Ministry of Agriculture) 2021 compact it 806 (ET: N/A)]*
 
 Answer: **2 families** have both cats and dogs.
 
@@ -1079,29 +1112,52 @@ total families                         : 10
 - Why an overlap must exist here: $6 + 4 = 10$ pet-owning slots must fit into only 8 pet-owning families, so at least 2 families are counted twice.
 - **The general template for this question type:** $\text{Total} = \text{only A} + \text{only B} + \text{both} + \text{neither}$.
 
-8. **A class consists of 120 students, of whom 70 take Physics, 55 take Mathematics, and 15 take neither subject. Find the number of students taking both subjects and the probability that a randomly selected student takes exactly one subject.** *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
-
-   Answer: **20 students** take both subjects, and the probability that a randomly selected student takes exactly one subject is **$\frac{17}{24}$** (or $\approx 0.7083$).
-
-   Step-by-Step Solution
-   - **Step 1 — Students taking at least one subject:**
-     - Total students $= 120$, and $15$ take neither.
-     - $n(P \cup M) = 120 - 15 = 105$.
-   - **Step 2 — Students taking both subjects:**
-     - Using $n(P \cup M) = n(P) + n(M) - n(P \cap M)$:
-       $$105 = 70 + 55 - n(P \cap M)$$
-       $$n(P \cap M) = 125 - 105 = \mathbf{20\text{ students}}$$
-   - **Step 3 — Students taking exactly one subject:**
-     - Physics only $= 70 - 20 = 50$
-     - Mathematics only $= 55 - 20 = 35$
-     - $\text{Exactly one subject} = 50 + 35 = 85$ *(or $105 - 20 = 85$)*.
-   - **Step 4 — Probability:**
-     - $P(\text{exactly one subject}) = \frac{85}{120} = \mathbf{\frac{17}{24}}$.
-
 ### Propositional & Predicate Logic (6)
 
-1. **Express the following statement as a logical expression, “If someone is female and is a parent, then this person is someone's mother”.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 compact it 664 (ET: N/A)]*
+#### Previous Year Questions (6)
 
+1. **(ক) p \land (\neg p \lor q) - logical expression টির জন্য Truth table প্রস্তুত করুন। যেখানে p, q- Boolean variable.** *[BPSC Sub-Assistant Maintenance Engineer 13.10.2022 compact it 706 (ET: N/A)]*
+
+Answer: সত্যক সারণি ও সরলীকরণ দুটোই দেখাচ্ছে যে $p \land (\neg p \lor q) \equiv p \land q$।
+
+**সত্যক সারণি (Truth Table)**
+
+| $p$ | $q$ | $\neg p$ | $\neg p \lor q$ | $p \land (\neg p \lor q)$ |
+|:---:|:---:|:---:|:---:|:---:|
+| T | T | F | T | **T** |
+| T | F | F | F | **F** |
+| F | T | T | T | **F** |
+| F | F | T | T | **F** |
+
+**সারণিটি কীভাবে বানানো হলো — ধাপে ধাপে**
+
+```
+ধাপ 1 : দুটি চলকের জন্য 2^2 = 4 টি সারি (TT, TF, FT, FF)
+ধাপ 2 : ~p কলাম - p এর উল্টো মান
+ধাপ 3 : ~p v q কলাম - OR, দুটির অন্তত একটি T হলেই T
+ধাপ 4 : p ^ (~p v q) কলাম - AND, দুটোই T হলে তবেই T
+```
+
+   **ব্যবহৃত নিয়মগুলো:** $\neg$ (NOT) মান উল্টে দেয়; $\lor$ (OR) শুধু **দুটোই F হলে** F; $\land$ (AND) শুধু **দুটোই T হলে** T।
+
+**বীজগাণিতিক প্রমাণ (সরলীকরণ)**
+
+   $$p \land (\neg p \lor q)$$
+   $$\equiv (p \land \neg p) \lor (p \land q) \qquad \text{[বণ্টন সূত্র / Distributive Law]}$$
+   $$\equiv F \lor (p \land q) \qquad\qquad\ \ \text{[}p \land \neg p \text{ সব সময় মিথ্যা — Negation Law]}$$
+   $$\equiv p \land q \qquad\qquad\qquad\quad\ \ \text{[}F \lor X \equiv X \text{ — Identity Law]}$$
+
+   এটিকে বলা হয় **Absorption-জাতীয় সরলীকরণ**।
+
+**মিলিয়ে দেখুন:** সারণির শেষ কলামে কেবল প্রথম সারিতেই (যেখানে $p$ ও $q$ দুটোই T) **T** এসেছে — ঠিক $p \land q$-এর মতোই।
+
+**মনে রাখার মতো বিষয়**
+
+- এটি **টটোলজিও নয়, কনট্রাডিকশনও নয়** — কখনো সত্য, কখনো মিথ্যা। এমন রাশিকে বলে **কনটিনজেন্সি (contingency)**।
+- $n$ সংখ্যক চলক থাকলে সত্যক সারণিতে সব সময় $2^n$ সারি হবে।
+- **সাধারণ ভুল:** $\neg$ কেবল $p$-এর ওপর কাজ করছে, গোটা $(p \lor q)$-এর ওপর নয় — বন্ধনী খেয়াল না করলেই ভুল হয়।
+
+2. **Express the following statement as a logical expression, “If someone is female and is a parent, then this person is someone's mother”.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 compact it 664 (ET: N/A)]*
 
 Answer:
 
@@ -1147,50 +1203,46 @@ Answer:
 
    *The inclusion–exclusion formula `n(A ∪ B) = n(A) + n(B) − n(A ∩ B)` is just this picture. Adding n(A) and n(B) counts the overlap **twice**, so one copy of n(A ∩ B) must be subtracted back out. Every two-set word problem in this chapter is the same equation with different numbers. (Diagram: GeeksforGeeks, "Set Operations".)*
 
-2. **(ক) p \land (\neg p \lor q) - logical expression টির জন্য Truth table প্রস্তুত করুন। যেখানে p, q- Boolean variable.** *[BPSC Sub-Assistant Maintenance Engineer 13.10.2022 compact it 706 (ET: N/A)]*
+3. **(c) Using truth table finds which of the following implications are equivalent to p \to (p \lor \neg(p \land q)) is a contradiction.** *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 compact it 890 (ET: N/A)]*
 
+Answer: রাশিটি **কনট্রাডিকশন নয় — এটি একটি টটোলজি (Tautology)**, কারণ সব সম্ভাব্য সত্যমানের জন্যই এর মান **T**।
 
-Answer: সত্যক সারণি ও সরলীকরণ দুটোই দেখাচ্ছে যে $p \land (\neg p \lor q) \equiv p \land q$।
+**সত্যক সারণি**
 
-**সত্যক সারণি (Truth Table)**
+| $p$ | $q$ | $p \land q$ | $\neg(p \land q)$ | $p \lor \neg(p \land q)$ | $p \to \big(p \lor \neg(p \land q)\big)$ |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| T | T | T | F | T | **T** |
+| T | F | F | T | T | **T** |
+| F | T | F | T | T | **T** |
+| F | F | F | T | T | **T** |
 
-| $p$ | $q$ | $\neg p$ | $\neg p \lor q$ | $p \land (\neg p \lor q)$ |
-|:---:|:---:|:---:|:---:|:---:|
-| T | T | F | T | **T** |
-| T | F | F | F | **F** |
-| F | T | T | T | **F** |
-| F | F | T | T | **F** |
-
-**সারণিটি কীভাবে বানানো হলো — ধাপে ধাপে**
+**ধাপে ধাপে কেন**
 
 ```
-ধাপ 1 : দুটি চলকের জন্য 2^2 = 4 টি সারি (TT, TF, FT, FF)
-ধাপ 2 : ~p কলাম - p এর উল্টো মান
-ধাপ 3 : ~p v q কলাম - OR, দুটির অন্তত একটি T হলেই T
-ধাপ 4 : p ^ (~p v q) কলাম - AND, দুটোই T হলে তবেই T
+ধাপ 1 : p ^ q      - দুটোই T হলে তবেই T
+ধাপ 2 : ~(p ^ q)   - উপরের উল্টো
+ধাপ 3 : p v ~(p^q) - OR; লক্ষ্য করুন এই কলামে সব সারিতেই T
+ধাপ 4 : p -> (...) - পূর্বপদ যাই হোক, পরপদ সব সময় T, তাই ফলও সব সময় T
 ```
 
-   **ব্যবহৃত নিয়মগুলো:** $\neg$ (NOT) মান উল্টে দেয়; $\lor$ (OR) শুধু **দুটোই F হলে** F; $\land$ (AND) শুধু **দুটোই T হলে** T।
+**যুক্তি দিয়ে সরলীকরণ**
 
-**বীজগাণিতিক প্রমাণ (সরলীকরণ)**
+   $$p \lor \neg(p \land q) \equiv p \lor (\neg p \lor \neg q) \qquad \text{[ডি মরগান]}$$
+   $$\equiv (p \lor \neg p) \lor \neg q \equiv T \lor \neg q \equiv T \qquad \text{[Negation + Domination Law]}$$
 
-   $$p \land (\neg p \lor q)$$
-   $$\equiv (p \land \neg p) \lor (p \land q) \qquad \text{[বণ্টন সূত্র / Distributive Law]}$$
-   $$\equiv F \lor (p \land q) \qquad\qquad\ \ \text{[}p \land \neg p \text{ সব সময় মিথ্যা — Negation Law]}$$
-   $$\equiv p \land q \qquad\qquad\qquad\quad\ \ \text{[}F \lor X \equiv X \text{ — Identity Law]}$$
+   অর্থাৎ পরপদটিই একটি টটোলজি। আর $X \to T$ সব সময় **T**। সুতরাং পুরো রাশিটি টটোলজি।
 
-   এটিকে বলা হয় **Absorption-জাতীয় সরলীকরণ**।
+**প্রশ্নের শব্দচয়ন প্রসঙ্গে একটি কথা**
 
-**মিলিয়ে দেখুন:** সারণির শেষ কলামে কেবল প্রথম সারিতেই (যেখানে $p$ ও $q$ দুটোই T) **T** এসেছে — ঠিক $p \land q$-এর মতোই।
+   প্রশ্নে লেখা আছে *“…is a contradiction”*, কিন্তু সারণি স্পষ্ট দেখাচ্ছে এটি **টটোলজি**। সম্ভবত প্রশ্নপত্রে মুদ্রণজনিত ভুল রয়েছে, অথবা ‘কনট্রাডিকশন কি না যাচাই করুন’ বোঝানো হয়েছিল। **সঠিক উত্তর: এটি টটোলজি, কনট্রাডিকশন নয়** — এবং সারণিই তার প্রমাণ।
 
 **মনে রাখার মতো বিষয়**
 
-- এটি **টটোলজিও নয়, কনট্রাডিকশনও নয়** — কখনো সত্য, কখনো মিথ্যা। এমন রাশিকে বলে **কনটিনজেন্সি (contingency)**।
-- $n$ সংখ্যক চলক থাকলে সত্যক সারণিতে সব সময় $2^n$ সারি হবে।
-- **সাধারণ ভুল:** $\neg$ কেবল $p$-এর ওপর কাজ করছে, গোটা $(p \lor q)$-এর ওপর নয় — বন্ধনী খেয়াল না করলেই ভুল হয়।
+- **কনট্রাডিকশন** মানে সব সারিতে **F**; সবচেয়ে সরল উদাহরণ $p \land \neg p$।
+- দরকারি সূত্র: $p \lor \neg p \equiv T$ (Excluded Middle), $p \land \neg p \equiv F$, $T \lor X \equiv T$ (Domination), $F \land X \equiv F$।
+- পরপদ (consequent) টটোলজি হলে **গোটা ইমপ্লিকেশনই** টটোলজি — এটি দ্রুত শনাক্ত করার সবচেয়ে কাজের কৌশল।
 
-3. **(খ) দেখাও যে, (p \land q) \rightarrow (p \lor q) is a tautology.** *[BPSC Sub-Assistant Engineer (Ministry of Food) 2021 compact it 774 (ET: N/A)]*
-
+4. **(খ) দেখাও যে, (p \land q) \rightarrow (p \lor q) is a tautology.** *[BPSC Sub-Assistant Engineer (Ministry of Food) 2021 compact it 774 (ET: N/A)]*
 
 Answer: সত্যক সারণির শেষ কলামে সব সারিতেই **T** আসায় $(p \land q) \rightarrow (p \lor q)$ একটি **টটোলজি (Tautology)**।
 
@@ -1231,48 +1283,7 @@ F -> F = T   <- পূর্বপদ মিথ্যা হলে গোটা 
 - $p \land q$ সব সময় $p \lor q$-কে ‘ইমপ্লাই’ করে, উল্টোটা নয়। $(p \lor q) \to (p \land q)$ টটোলজি **নয়** (যেমন $p = T$, $q = F$ হলে মিথ্যা)।
 - $X \to Y \equiv \neg X \lor Y$ — এই রূপান্তর দিয়েও প্রমাণ করা যায়: $\neg(p \land q) \lor (p \lor q) \equiv (\neg p \lor \neg q) \lor (p \lor q) \equiv (\neg p \lor p) \lor (\neg q \lor q) \equiv T \lor T \equiv T$।
 
-4. **(c) Using truth table finds which of the following implications are equivalent to p \to (p \lor \neg(p \land q)) is a contradiction.** *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 compact it 890 (ET: N/A)]*
-
-
-Answer: রাশিটি **কনট্রাডিকশন নয় — এটি একটি টটোলজি (Tautology)**, কারণ সব সম্ভাব্য সত্যমানের জন্যই এর মান **T**।
-
-**সত্যক সারণি**
-
-| $p$ | $q$ | $p \land q$ | $\neg(p \land q)$ | $p \lor \neg(p \land q)$ | $p \to \big(p \lor \neg(p \land q)\big)$ |
-|:---:|:---:|:---:|:---:|:---:|:---:|
-| T | T | T | F | T | **T** |
-| T | F | F | T | T | **T** |
-| F | T | F | T | T | **T** |
-| F | F | F | T | T | **T** |
-
-**ধাপে ধাপে কেন**
-
-```
-ধাপ 1 : p ^ q      - দুটোই T হলে তবেই T
-ধাপ 2 : ~(p ^ q)   - উপরের উল্টো
-ধাপ 3 : p v ~(p^q) - OR; লক্ষ্য করুন এই কলামে সব সারিতেই T
-ধাপ 4 : p -> (...) - পূর্বপদ যাই হোক, পরপদ সব সময় T, তাই ফলও সব সময় T
-```
-
-**যুক্তি দিয়ে সরলীকরণ**
-
-   $$p \lor \neg(p \land q) \equiv p \lor (\neg p \lor \neg q) \qquad \text{[ডি মরগান]}$$
-   $$\equiv (p \lor \neg p) \lor \neg q \equiv T \lor \neg q \equiv T \qquad \text{[Negation + Domination Law]}$$
-
-   অর্থাৎ পরপদটিই একটি টটোলজি। আর $X \to T$ সব সময় **T**। সুতরাং পুরো রাশিটি টটোলজি।
-
-**প্রশ্নের শব্দচয়ন প্রসঙ্গে একটি কথা**
-
-   প্রশ্নে লেখা আছে *“…is a contradiction”*, কিন্তু সারণি স্পষ্ট দেখাচ্ছে এটি **টটোলজি**। সম্ভবত প্রশ্নপত্রে মুদ্রণজনিত ভুল রয়েছে, অথবা ‘কনট্রাডিকশন কি না যাচাই করুন’ বোঝানো হয়েছিল। **সঠিক উত্তর: এটি টটোলজি, কনট্রাডিকশন নয়** — এবং সারণিই তার প্রমাণ।
-
-**মনে রাখার মতো বিষয়**
-
-- **কনট্রাডিকশন** মানে সব সারিতে **F**; সবচেয়ে সরল উদাহরণ $p \land \neg p$।
-- দরকারি সূত্র: $p \lor \neg p \equiv T$ (Excluded Middle), $p \land \neg p \equiv F$, $T \lor X \equiv T$ (Domination), $F \land X \equiv F$।
-- পরপদ (consequent) টটোলজি হলে **গোটা ইমপ্লিকেশনই** টটোলজি — এটি দ্রুত শনাক্ত করার সবচেয়ে কাজের কৌশল।
-
 5. **(ii) Propositional logic ও Predicate Logic উদাহরণসহ বর্ণনা করুন।** *[BPSC Assistant Network Engineer 2020 compact it 952-953 (ET: N/A)]*
-
 
 Answer:
 
@@ -1324,7 +1335,6 @@ Answer:
 
 6. **Propositional Logic and Predicate Logic উদাহরণসহ বুঝিয়ে লিখুন?** *[BPSC Assistant Maintenance Engineer (CSE) 2020 compact it 1020 (ET: N/A)]*
 
-
 Answer: Both are branches of mathematical logic, but one works with **whole statements** and the other looks **inside** them.
 
 **Propositional Logic**
@@ -1365,8 +1375,9 @@ Answer: Both are branches of mathematical logic, but one works with **whole stat
 
 ## Percentage, Profit & Loss, Simple & Compound Interest (12)
 
-1. **Math: Interest realated** *[Combined Bank Assistant Programmer 09.02.2024 compact it 299 (ET: BIBM)]*
+### Previous Year Questions (12)
 
+1. **Math: Interest realated** *[Combined Bank Assistant Programmer 09.02.2024 compact it 299 (ET: BIBM)]*
 
 Answer: The question only says *"interest related"*, so here are the two interest formulas every exam uses, worked on one common example — **Principal P = Tk. 10,000, rate r = 10% per year, time t = 3 years**.
 
@@ -1406,77 +1417,7 @@ Year 3 : 12,100 + 10% of 12,100 = 12,100 + 1,210 = 13,310
 - **Rule of 72** — money roughly doubles under compound interest in $72 \div r$ years. At 10%, about 7.2 years.
 - **Common mistake:** putting $r$ as a decimal *and* dividing by 100. Use either $r = 10$ with $\div 100$, or $r = 0.10$ without — never both.
 
-2. **১০০ টাকার ২৫টি করে লেবু ক্রয় করে ১০০ টাকায় ২০টি করে লেবু বিক্রি করলে শতকরা কত লাভ হবে?** *[Ministry of Land Assistant Maintenance Engineer 2023 compact it 597 (ET: N/A)]*
-
-
-Answer: **২৫% লাভ।**
-
-**যে কৌশলে এই ধরনের প্রশ্ন সবচেয়ে সহজ হয়:** একই টাকার অঙ্ক (এখানে ১০০ টাকা) দুই জায়গায় দেওয়া আছে, তাই **১টি লেবুর দাম** বের করে ফেলাই সবচেয়ে সরল পথ।
-
-**ধাপে ধাপে সমাধান**
-
-   ১টি লেবুর ক্রয়মূল্য:
-   $$CP = \frac{100}{25} = 4 \text{ টাকা}$$
-
-   ১টি লেবুর বিক্রয়মূল্য:
-   $$SP = \frac{100}{20} = 5 \text{ টাকা}$$
-
-   লাভ $= SP - CP = 5 - 4 = 1$ টাকা
-
-   শতকরা লাভ (লাভ সব সময় **ক্রয়মূল্যের** ওপর হিসাব হয়):
-   $$\text{লাভ}\% = \frac{\text{লাভ}}{CP} \times 100\% = \frac{1}{4} \times 100\% = \mathbf{25\%}$$
-
-**যাচাই:** ১০০ টাকায় ২৫টি লেবু কিনে সবগুলো ৫ টাকা করে বিক্রি করলে পাওয়া যায় $25 \times 5 = 125$ টাকা। খরচ ১০০, আয় ১২৫, লাভ ২৫ টাকা — অর্থাৎ **২৫%**।
-
-**আরেকটি দ্রুত পথ (সূত্র):** একই টাকায় কেনা ও বিক্রির সংখ্যা জানা থাকলে —
-   $$\text{লাভ}\% = \frac{\text{ক্রয়সংখ্যা} - \text{বিক্রয়সংখ্যা}}{\text{বিক্রয়সংখ্যা}} \times 100\% = \frac{25 - 20}{20} \times 100\% = 25\%$$
-
-**মনে রাখার মতো বিষয়**
-
-- **লাভ/ক্ষতি সব সময় ক্রয়মূল্যের ওপর** হিসাব করতে হয়, বিক্রয়মূল্যের ওপর নয়। ভুলটা এখানেই সবচেয়ে বেশি হয় — $\frac{1}{5} \times 100 = 20\%$ লিখে ফেলা।
-- **উল্টো ক্ষেত্রে:** ১০০ টাকায় ২০টি কিনে ১০০ টাকায় ২৫টি বিক্রি করলে ক্ষতি হতো $\frac{25-20}{25} \times 100\% = 20\%$ — লক্ষ্য করুন, ২৫% লাভ আর ২০% ক্ষতি এক নয়।
-
-3. **জনাব রহিম তার সম্পদের ২৫% স্ত্রীকে, ৪৫% ছেলেকে এবং অবশিষ্ট ৭২০০০ টাকা মেয়েকে দিলেন। তার সম্পদের মোট মূল কত?** *[Ministry of Land Assistant Maintenance Engineer 2023 compact it 597 (ET: N/A)]*
-
-
-Answer: মোট সম্পত্তির মূল্য **২,৪০,০০০ টাকা**।
-
-**মূল ভাবনাটি:** মোট সম্পত্তিকে **১০০%** ধরে নিলে টাকার অঙ্ক ও শতাংশ মিলিয়ে ফেলা সহজ হয়ে যায়। মেয়ে যে টাকাটা পেল, সেটিই হলো **অবশিষ্ট শতাংশের** টাকার মান।
-
-**ধাপে ধাপে সমাধান**
-
-   স্ত্রী ও ছেলে একসঙ্গে পেলেন:
-   $$25\% + 45\% = 70\%$$
-
-   অতএব মেয়ের অংশ (অবশিষ্ট):
-   $$100\% - 70\% = 30\%$$
-
-   শর্তমতে এই ৩০% অংশের মান **৭২,০০০ টাকা**। তাহলে ১% এর মান:
-   $$1\% = \frac{72000}{30} = 2400 \text{ টাকা}$$
-
-   সুতরাং মোট সম্পত্তি (১০০%):
-   $$100 \times 2400 = \mathbf{2{,}40{,}000} \text{ টাকা}$$
-
-   একসঙ্গে লিখলে:
-   $$\text{মোট} = \frac{72000 \times 100}{30} = 2{,}40{,}000 \text{ টাকা}$$
-
-**যাচাই:** ২,৪০,০০০ টাকার —
-
-```
-স্ত্রী : 25% = 60,000 টাকা
-ছেলে  : 45% = 1,08,000 টাকা
-মেয়ে  : 30% = 72,000 টাকা   <- প্রশ্নের শর্তের সঙ্গে মিলে গেছে
-মোট   : 60,000 + 1,08,000 + 72,000 = 2,40,000 টাকা
-```
-
-**মনে রাখার মতো বিষয়**
-
-- এই ধরনের সব প্রশ্নের একটিই কাঠামো: **যে টাকাটা দেওয়া আছে, সেটি কোন শতাংশের সমান — আগে সেটি বের করুন।**
-- সাধারণ সূত্র: $\text{মোট} = \dfrac{\text{প্রদত্ত টাকা} \times 100}{\text{অবশিষ্ট শতাংশ}}$
-- **সতর্কতা:** ৭২,০০০-কে সরাসরি ৭০% বা ১০০% ধরে ফেলা — এটিই সবচেয়ে সাধারণ ভুল।
-
-4. **A scored 30% marks and failed by 15 marks. B scored 40% marks and obtained 35 marks more than those required to pass. The pass percentage is?** *[BARC Programmer 04.08.2023 compact it 598 (ET: N/A)]*
-
+2. **A scored 30% marks and failed by 15 marks. B scored 40% marks and obtained 35 marks more than those required to pass. The pass percentage is?** *[BARC Programmer 04.08.2023 compact it 598 (ET: N/A)]*
 
 Answer: The pass percentage is **33%**.
 
@@ -1517,43 +1458,7 @@ Answer: The pass percentage is **33%**.
   The two students' scores differ by $50$ marks and by $10\%$ of the total, so $10\%$ of the total **is** 50.
 - **Common mistake:** writing $P = 0.30T - 15$ for the failing student. If you failed, you are **below** the pass mark, so the shortfall must be **added** to reach it.
 
-5. **A basketball team has won 15 games and lost 9. If these games represent 16\frac{2}{3}\% of the games to be played, then how many more games must the team win to average 75% for the season?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 439 (ET: BIBM)]*
-
-
-Answer: The team must win **93 more games**.
-
-**Step 1 — how many games have been played?**
-
-   $$15 \text{ won} + 9 \text{ lost} = 24 \text{ games played}$$
-
-**Step 2 — turn the mixed percentage into a simple fraction**
-
-   $$16\tfrac{2}{3}\% = \frac{50}{3}\% = \frac{50}{3} \times \frac{1}{100} = \frac{1}{6}$$
-
-   So those 24 games are **one-sixth** of the whole season.
-
-**Step 3 — find the full season length**
-
-   $$\text{Total games} = 24 \div \frac{1}{6} = 24 \times 6 = 144 \text{ games}$$
-
-**Step 4 — how many wins are needed for a 75% season?**
-
-   $$\text{Required wins} = 75\% \text{ of } 144 = \frac{3}{4} \times 144 = 108 \text{ wins}$$
-
-**Step 5 — subtract the wins already in hand**
-
-   $$108 - 15 = \mathbf{93} \text{ more wins}$$
-
-**Check:** if the team wins 93 of the remaining $144 - 24 = 120$ games, its season record is $15 + 93 = 108$ wins out of 144, and $\frac{108}{144} = 0.75 = 75\%$. Note that 93 of the remaining 120 is achievable, so the answer is realistic.
-
-**Points to note**
-
-- **Why "24 games" and not "15 wins" is the 16⅔%:** the percentage is of **games played**, which includes both wins and losses. Using 15 here is the most common error.
-- Useful fraction equivalents to memorise: $12\tfrac12\% = \tfrac18$, $16\tfrac23\% = \tfrac16$, $20\% = \tfrac15$, $25\% = \tfrac14$, $33\tfrac13\% = \tfrac13$, $37\tfrac12\% = \tfrac38$, $66\tfrac23\% = \tfrac23$.
-- **Careful with "more":** the question asks for **additional** wins, so the 15 already won must be subtracted. Answering 108 is the trap.
-
-6. **A father has divided his property between his two sons A and B. A invests the amount at a compound profit of 8\% p.a. B invests the amount of 10\% p.a. simple profit. At the end of 2 years, the profit received by B is Taka 1336 more than the interest received by A. Find A's share in the fathers property of Taka 25000.** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 446 (ET: BIBM)]*
-
+3. **A father has divided his property between his two sons A and B. A invests the amount at a compound profit of 8\% p.a. B invests the amount of 10\% p.a. simple profit. At the end of 2 years, the profit received by B is Taka 1336 more than the interest received by A. Find A's share in the fathers property of Taka 25000.** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 446 (ET: BIBM)]*
 
 Answer: A's share is **Taka 10,000** (so B's share is Taka 15,000).
 
@@ -1598,8 +1503,7 @@ Difference = 3,000 - 1,664 = Tk. 1,336   matches the question
 - **Common mistake:** forgetting the "$-x$" and writing $I_A = 1.1664x$. That gives A's *amount*, not A's *interest*, and the equation collapses.
 - Notice the design of the numbers: $0.3664x = 3664$ gives a clean $x = 10{,}000$. If your arithmetic does not land on a round number here, re-check $(1.08)^2$.
 
-7. **The percentage profit earned by selling an artical for Tk. 1920 is equal to the percentage loss incurred by selling the same artical for Tk. 1280. At what price should the artical be sold to make 25\% profit?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 447 (ET: BIBM)]*
-
+4. **The percentage profit earned by selling an artical for Tk. 1920 is equal to the percentage loss incurred by selling the same artical for Tk. 1280. At what price should the artical be sold to make 25\% profit?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 447 (ET: BIBM)]*
 
 Answer: The article should be sold for **Tk. 2,000**.
 
@@ -1637,8 +1541,108 @@ Selling at 2000 : profit = 2000 - 1600 = 400  ->  400/1600 = 25% profit
 - To go backwards from a selling price to the cost price, **divide** — do not subtract the percentage. $CP = \dfrac{SP \times 100}{100 + \text{profit}\%}$.
 - **Common mistake:** averaging the two *percentages* instead of the two *prices*.
 
-8. **আগে যে টাকায় ৭ লিটার সয়াবিন তেল পাওয়া যেত, এখন সে টাকায় ৫ লিটার সয়াবিন তেল পাওয়া যায়। সয়াবিন তেলের দাম শতকরা কত ভাগ বৃদ্ধি পেল?** *[BWMRI Assistant Maintenance Engineer 2022 compact it 736 (ET: N/A)]*
+5. **A basketball team has won 15 games and lost 9. If these games represent 16\frac{2}{3}\% of the games to be played, then how many more games must the team win to average 75% for the season?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 439 (ET: BIBM)]*
 
+Answer: The team must win **93 more games**.
+
+**Step 1 — how many games have been played?**
+
+   $$15 \text{ won} + 9 \text{ lost} = 24 \text{ games played}$$
+
+**Step 2 — turn the mixed percentage into a simple fraction**
+
+   $$16\tfrac{2}{3}\% = \frac{50}{3}\% = \frac{50}{3} \times \frac{1}{100} = \frac{1}{6}$$
+
+   So those 24 games are **one-sixth** of the whole season.
+
+**Step 3 — find the full season length**
+
+   $$\text{Total games} = 24 \div \frac{1}{6} = 24 \times 6 = 144 \text{ games}$$
+
+**Step 4 — how many wins are needed for a 75% season?**
+
+   $$\text{Required wins} = 75\% \text{ of } 144 = \frac{3}{4} \times 144 = 108 \text{ wins}$$
+
+**Step 5 — subtract the wins already in hand**
+
+   $$108 - 15 = \mathbf{93} \text{ more wins}$$
+
+**Check:** if the team wins 93 of the remaining $144 - 24 = 120$ games, its season record is $15 + 93 = 108$ wins out of 144, and $\frac{108}{144} = 0.75 = 75\%$. Note that 93 of the remaining 120 is achievable, so the answer is realistic.
+
+**Points to note**
+
+- **Why "24 games" and not "15 wins" is the 16⅔%:** the percentage is of **games played**, which includes both wins and losses. Using 15 here is the most common error.
+- Useful fraction equivalents to memorise: $12\tfrac12\% = \tfrac18$, $16\tfrac23\% = \tfrac16$, $20\% = \tfrac15$, $25\% = \tfrac14$, $33\tfrac13\% = \tfrac13$, $37\tfrac12\% = \tfrac38$, $66\tfrac23\% = \tfrac23$.
+- **Careful with "more":** the question asks for **additional** wins, so the 15 already won must be subtracted. Answering 108 is the trap.
+
+6. **১০০ টাকার ২৫টি করে লেবু ক্রয় করে ১০০ টাকায় ২০টি করে লেবু বিক্রি করলে শতকরা কত লাভ হবে?** *[Ministry of Land Assistant Maintenance Engineer 2023 compact it 597 (ET: N/A)]*
+
+Answer: **২৫% লাভ।**
+
+**যে কৌশলে এই ধরনের প্রশ্ন সবচেয়ে সহজ হয়:** একই টাকার অঙ্ক (এখানে ১০০ টাকা) দুই জায়গায় দেওয়া আছে, তাই **১টি লেবুর দাম** বের করে ফেলাই সবচেয়ে সরল পথ।
+
+**ধাপে ধাপে সমাধান**
+
+   ১টি লেবুর ক্রয়মূল্য:
+   $$CP = \frac{100}{25} = 4 \text{ টাকা}$$
+
+   ১টি লেবুর বিক্রয়মূল্য:
+   $$SP = \frac{100}{20} = 5 \text{ টাকা}$$
+
+   লাভ $= SP - CP = 5 - 4 = 1$ টাকা
+
+   শতকরা লাভ (লাভ সব সময় **ক্রয়মূল্যের** ওপর হিসাব হয়):
+   $$\text{লাভ}\% = \frac{\text{লাভ}}{CP} \times 100\% = \frac{1}{4} \times 100\% = \mathbf{25\%}$$
+
+**যাচাই:** ১০০ টাকায় ২৫টি লেবু কিনে সবগুলো ৫ টাকা করে বিক্রি করলে পাওয়া যায় $25 \times 5 = 125$ টাকা। খরচ ১০০, আয় ১২৫, লাভ ২৫ টাকা — অর্থাৎ **২৫%**।
+
+**আরেকটি দ্রুত পথ (সূত্র):** একই টাকায় কেনা ও বিক্রির সংখ্যা জানা থাকলে —
+   $$\text{লাভ}\% = \frac{\text{ক্রয়সংখ্যা} - \text{বিক্রয়সংখ্যা}}{\text{বিক্রয়সংখ্যা}} \times 100\% = \frac{25 - 20}{20} \times 100\% = 25\%$$
+
+**মনে রাখার মতো বিষয়**
+
+- **লাভ/ক্ষতি সব সময় ক্রয়মূল্যের ওপর** হিসাব করতে হয়, বিক্রয়মূল্যের ওপর নয়। ভুলটা এখানেই সবচেয়ে বেশি হয় — $\frac{1}{5} \times 100 = 20\%$ লিখে ফেলা।
+- **উল্টো ক্ষেত্রে:** ১০০ টাকায় ২০টি কিনে ১০০ টাকায় ২৫টি বিক্রি করলে ক্ষতি হতো $\frac{25-20}{25} \times 100\% = 20\%$ — লক্ষ্য করুন, ২৫% লাভ আর ২০% ক্ষতি এক নয়।
+
+7. **জনাব রহিম তার সম্পদের ২৫% স্ত্রীকে, ৪৫% ছেলেকে এবং অবশিষ্ট ৭২০০০ টাকা মেয়েকে দিলেন। তার সম্পদের মোট মূল কত?** *[Ministry of Land Assistant Maintenance Engineer 2023 compact it 597 (ET: N/A)]*
+
+Answer: মোট সম্পত্তির মূল্য **২,৪০,০০০ টাকা**।
+
+**মূল ভাবনাটি:** মোট সম্পত্তিকে **১০০%** ধরে নিলে টাকার অঙ্ক ও শতাংশ মিলিয়ে ফেলা সহজ হয়ে যায়। মেয়ে যে টাকাটা পেল, সেটিই হলো **অবশিষ্ট শতাংশের** টাকার মান।
+
+**ধাপে ধাপে সমাধান**
+
+   স্ত্রী ও ছেলে একসঙ্গে পেলেন:
+   $$25\% + 45\% = 70\%$$
+
+   অতএব মেয়ের অংশ (অবশিষ্ট):
+   $$100\% - 70\% = 30\%$$
+
+   শর্তমতে এই ৩০% অংশের মান **৭২,০০০ টাকা**। তাহলে ১% এর মান:
+   $$1\% = \frac{72000}{30} = 2400 \text{ টাকা}$$
+
+   সুতরাং মোট সম্পত্তি (১০০%):
+   $$100 \times 2400 = \mathbf{2{,}40{,}000} \text{ টাকা}$$
+
+   একসঙ্গে লিখলে:
+   $$\text{মোট} = \frac{72000 \times 100}{30} = 2{,}40{,}000 \text{ টাকা}$$
+
+**যাচাই:** ২,৪০,০০০ টাকার —
+
+```
+স্ত্রী : 25% = 60,000 টাকা
+ছেলে  : 45% = 1,08,000 টাকা
+মেয়ে  : 30% = 72,000 টাকা   <- প্রশ্নের শর্তের সঙ্গে মিলে গেছে
+মোট   : 60,000 + 1,08,000 + 72,000 = 2,40,000 টাকা
+```
+
+**মনে রাখার মতো বিষয়**
+
+- এই ধরনের সব প্রশ্নের একটিই কাঠামো: **যে টাকাটা দেওয়া আছে, সেটি কোন শতাংশের সমান — আগে সেটি বের করুন।**
+- সাধারণ সূত্র: $\text{মোট} = \dfrac{\text{প্রদত্ত টাকা} \times 100}{\text{অবশিষ্ট শতাংশ}}$
+- **সতর্কতা:** ৭২,০০০-কে সরাসরি ৭০% বা ১০০% ধরে ফেলা — এটিই সবচেয়ে সাধারণ ভুল।
+
+8. **আগে যে টাকায় ৭ লিটার সয়াবিন তেল পাওয়া যেত, এখন সে টাকায় ৫ লিটার সয়াবিন তেল পাওয়া যায়। সয়াবিন তেলের দাম শতকরা কত ভাগ বৃদ্ধি পেল?** *[BWMRI Assistant Maintenance Engineer 2022 compact it 736 (ET: N/A)]*
 
 Answer: তেলের দাম **৪০%** বৃদ্ধি পেয়েছে।
 
@@ -1678,7 +1682,6 @@ Answer: তেলের দাম **৪০%** বৃদ্ধি পেয়ে
 
 9. **০.০২৫ এর শতকরা ১ অংশ কত?** *[BWMRI Assistant Maintenance Engineer 2022 compact it 736 (ET: N/A)]*
 
-
 Answer: **০.০০০২৫** (অর্থাৎ $2.5 \times 10^{-4}$)।
 
 **প্রশ্নটি আসলে কী চাইছে:** "ক-এর শতকরা খ অংশ" মানে $\dfrac{খ}{100} \times ক$। এখানে ‘শতকরা ১ অংশ’ মানে সংখ্যাটির **১ শতাংশ**, অর্থাৎ সংখ্যাটিকে ১০০ দিয়ে ভাগ করা।
@@ -1710,7 +1713,6 @@ Answer: **০.০০০২৫** (অর্থাৎ $2.5 \times 10^{-4}$)।
 
 10. **৩. চিনির মূল্য ২০% বৃদ্ধির পাওয়ার পর চিনির ব্যবহার শতকরা কত কমালে মোট খরচের কোনো পরিবর্তন হবে না।** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 compact it 943 (ET: N/A)]*
 
-
 Answer: চিনির ব্যবহার **১৬⅔% (প্রায় ১৬.৬৭%)** কমাতে হবে।
 
 **মূল ভাবনা:** মোট খরচ = **দাম × পরিমাণ**। দাম বাড়লেও মোট খরচ একই রাখতে হলে পরিমাণকে ঠিক ততটাই কমাতে হবে, যাতে গুণফল অপরিবর্তিত থাকে।
@@ -1739,7 +1741,6 @@ Answer: চিনির ব্যবহার **১৬⅔% (প্রায় �
 - কাজে লাগে এমন মান: ২৫% বাড়লে হ্রাস ২০%, ৫০% বাড়লে হ্রাস ৩৩⅓%, ১০০% বাড়লে হ্রাস ৫০%।
 
 11. **৪. একই হার সুদে ৩০০ টাকার ৪ বছরের সুদ এবং ৫০০ টাকার ৫ বছরের সুদ একতে ১৪৮ টাকা হলে, শতকনা বার্ষিক সুদের হার কত?** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 946 (ET: N/A)]*
-
 
 Answer: বার্ষিক সুদের হার **৪%**।
 
@@ -1777,7 +1778,6 @@ Answer: বার্ষিক সুদের হার **৪%**।
 
 12. **মিঃ কবির সাহেব তার স্ত্রীকে ৫৮%, ছেলেকে ১২% সম্পত্তি দান করেন। দান করার পর তার কাছে অবশিষ্ট সম্পত্তির পরিমাণ ৭২,০০০ টাকা। তার মোট সম্পত্তির পরিমান কত?** *[BREB Junior Assistant Manager (ICT) 2021 compact it 949 (ET: N/A)]*
 
-
 Answer: মোট সম্পত্তির পরিমাণ **২,৪০,০০০ টাকা**।
 
 **ধাপে ধাপে সমাধান**
@@ -1814,149 +1814,36 @@ Answer: মোট সম্পত্তির পরিমাণ **২,৪০,�
 
 ## Basic Arithmetic & Average (11)
 
-### Averages (4)
-
-1. **What is the Average of 1 to 49 numbers?** *[BARI Assistant Maintenance Engineer 10.05.2024 compact it 1462 (ET: N/A)]*
-
-
-Answer: The average is **25**.
-
-**Why there is a shortcut:** the numbers 1, 2, 3, …, 49 are **evenly spaced** (they form an arithmetic progression). For any evenly spaced list, the average equals the **middle term**, and it also equals $\dfrac{\text{first} + \text{last}}{2}$.
-
-**Method 1 — the standard formula**
-
-   For the first $n$ natural numbers:
-   $$\text{Average} = \frac{n + 1}{2} = \frac{49 + 1}{2} = \frac{50}{2} = \mathbf{25}$$
-
-**Method 2 — from the sum (shows why the formula works)**
-
-   $$\text{Sum} = \frac{n(n+1)}{2} = \frac{49 \times 50}{2} = 1225$$
-   $$\text{Average} = \frac{\text{Sum}}{\text{Count}} = \frac{1225}{49} = \mathbf{25}$$
-
-**Method 3 — middle term**
-
-   There are 49 numbers, so the middle one is the 25th term, which is **25** itself. Every number below it is balanced by one equally far above it (24 pairs with 26, 1 pairs with 49, and so on).
-
-**Points to note**
-
-- **Average of first $n$ natural numbers** $= \dfrac{n+1}{2}$. For $1$ to $100$ it is $50.5$.
-- **Average of first $n$ odd numbers** $= n$. **Average of first $n$ even numbers** $= n + 1$.
-- For **any** evenly spaced series: $\text{Average} = \dfrac{\text{first term} + \text{last term}}{2}$. For 1 to 49 that is $\frac{1+49}{2} = 25$.
-- **Common mistake:** using $\frac{n}{2} = 24.5$. The formula needs $n+1$, not $n$.
-
-2. **If the average of seven consecutive even numbers is 62, then the one-fourth of twice of total of first and sixth number is?** *[BCC Assistant Programmer 11.11.2023 compact it 548 (ET: N/A)]*
-
-
-Answer: **61**.
-
-**Step 1 — use the symmetry of consecutive even numbers**
-
-   Let the seven consecutive even numbers be
-   $$x-6,\; x-4,\; x-2,\; x,\; x+2,\; x+4,\; x+6$$
-
-   When you add them, every $-$ cancels its matching $+$, leaving $7x$. So the average is exactly the **middle (4th) number**:
-   $$\text{Average} = \frac{7x}{7} = x = 62$$
-
-**Step 2 — write out the seven numbers**
-
-```
-position :  1    2    3    4    5    6    7
-number   : 56   58   60   62   64   66   68
-                         ^ middle = average = 62
-```
-
-**Step 3 — pick out what the question asks for**
-
-   First number $= 56$, sixth number $= 66$, so their total is
-   $$56 + 66 = 122$$
-
-**Step 4 — "one-fourth of twice of" the total**
-
-   $$\frac{1}{4} \times (2 \times 122) = \frac{244}{4} = \mathbf{61}$$
-
-**Check:** $\frac14 \times 2 = \frac12$, so the whole operation is simply **half of 122**, which is 61.
-
-**Points to note**
-
-- For an **odd count** of evenly spaced numbers, the average is always the middle term — that is what makes this question quick.
-- **Read the wording in order:** *one-fourth of* (twice of (the total)). Doing the quarter first and then doubling gives the same answer here, but with different numbers it would not.
-- **Common mistake:** taking the sixth number as 68 by counting the seven numbers wrongly, or treating 62 as the first number instead of the middle one.
-
-3. **৩. একজনন ক্রিকেটারের 10 ইনিংসে রানের গড় 44.5. 11 তম ইনিংসে কত রান করে আউট হলে, সব ইনিংস মিলিয়ে তার রানের গড় 50 হবে?** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 946 (ET: N/A)]*
-
-
-Answer: ১১তম ইনিংসে তাঁকে **১০৫ রান** করতে হবে।
-
-**মূল ভাবনা:** গড় নিয়ে প্রায় সব প্রশ্নের চাবি একটিই — **গড় × সংখ্যা = মোট**। তাই আগে ও পরের দুটি ‘মোট’ বের করে বিয়োগ করলেই নতুন সংখ্যাটি পাওয়া যায়।
-
-**ধাপে ধাপে সমাধান**
-
-   ১০ ইনিংসে মোট রান:
-   $$10 \times 44.5 = 445 \text{ রান}$$
-
-   ১১ ইনিংস শেষে গড় ৫০ হতে হলে মোট রান দরকার:
-   $$11 \times 50 = 550 \text{ রান}$$
-
-   সুতরাং ১১তম ইনিংসে করতে হবে:
-   $$550 - 445 = \mathbf{105} \text{ রান}$$
-
-**যাচাই:**
-
-```
-মোট রান = 445 + 105 = 550
-ইনিংস সংখ্যা = 11
-গড় = 550 / 11 = 50   <- শর্ত পূরণ হয়েছে
-```
-
-**আরেকভাবে ভাবুন (গড় বৃদ্ধির কৌশল):**
-
-   গড় ৪৪.৫ থেকে ৫০-এ উঠেছে, অর্থাৎ বেড়েছে ৫.৫। আগের **১০টি** ইনিংসের গড় ৫.৫ করে তুলতে বাড়তি দরকার $10 \times 5.5 = 55$ রান। তার সঙ্গে নতুন ইনিংসটিকে নিজেই নতুন গড় ৫০ ছুঁতে হবে। সুতরাং মোট $55 + 50 = \mathbf{105}$ রান।
-
-**মনে রাখার মতো বিষয়**
-
-- মূল সূত্র তিনটি: $\text{মোট} = \text{গড} \times \text{সংখ্যা}$, $\text{গড} = \dfrac{\text{মোট}}{\text{সংখ্যা}}$, $\text{সংখ্যা} = \dfrac{\text{মোট}}{\text{গড}}$।
-- **সাধারণ ভুল:** $50 - 44.5 = 5.5$ কে সরাসরি উত্তর ধরে ফেলা, অথবা ১১-এর বদলে ১০ দিয়ে গুণ করা।
-- ক্রিকেটে ‘ব্যাটিং গড়’ হিসাব হয় **আউট হওয়া ইনিংস** দিয়ে ভাগ করে; প্রশ্নে ‘আউট হলে’ বলা হয়েছে বলেই এখানে ১১ দিয়ে ভাগ করা যাচ্ছে।
-
-4. **৫. দুইটি সংখ্যার গড় xy. একটি সংখ্যা x হলে অপর সংখ্যাটি কি?** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 946 (ET: N/A)]*
-
-
-Answer: অপর সংখ্যাটি $\mathbf{2xy - x}$, যাকে $\mathbf{x(2y - 1)}$ আকারেও লেখা যায়।
-
-**ধাপে ধাপে সমাধান**
-
-   দুইটি সংখ্যার গড় $= xy$ দেওয়া আছে।
-
-   গড়ের সংজ্ঞা থেকে:
-   $$\frac{\text{প্রথম সংখ্যা} + \text{দ্বিতীয় সংখ্যা}}{2} = xy$$
-
-   উভয় পাশে ২ দিয়ে গুণ করে সমষ্টি পাই:
-   $$\text{সমষ্টি} = 2xy$$
-
-   একটি সংখ্যা $x$ দেওয়া আছে, তাই অপরটি:
-   $$\text{অপর সংখ্যা} = 2xy - x = \mathbf{x(2y - 1)}$$
-
-**যাচাই — সংখ্যা বসিয়ে দেখুন (ধরি $x = 3$, $y = 4$):**
-
-```
-গড় = xy = 3 x 4 = 12
-সমষ্টি = 2 x 12 = 24
-একটি সংখ্যা = x = 3
-অপর সংখ্যা = 24 - 3 = 21
-সূত্র দিয়ে  : x(2y - 1) = 3 x (8 - 1) = 3 x 7 = 21   <- মিলে গেছে
-আবার গড় মিলিয়ে দেখি : (3 + 21)/2 = 24/2 = 12 = xy
-```
-
-**মনে রাখার মতো বিষয়**
-
-- **প্রথম ধাপেই গড়কে সমষ্টিতে বদলে নিন** — বীজগাণিতিক গড়ের প্রায় সব প্রশ্নে এটিই মূল কৌশল।
-- **সাধারণ ভুল:** $xy$-কে $x \times y$ না ধরে ‘দুই অঙ্কের সংখ্যা’ ধরে ফেলা। বীজগণিতে পাশাপাশি লেখা দুটি অক্ষর সব সময় **গুণ** বোঝায়।
-- আরেকটি ভুল হলো ২ দিয়ে গুণ করতে ভুলে গিয়ে $xy - x$ লিখে ফেলা।
-
 ### Number Theory (GCD, LCM, Primes, Divisibility) (6)
 
-1. **দুইটি সংখ্যার গ.সা.গু. ১১ এবং ল.সা.গু. ৭৭০০। একটি সংখ্যা ২৭৫ হলে অপর সংখ্যাটি কত?** *[Ministry of Land Assistant Maintenance Engineer 2023 compact it 597 (ET: N/A)]*
+#### Previous Year Questions (6)
 
+1. **What is the largest two-digit natural number (a part of the number system, which includes all positive integers from 1 to infinity)?** *[BCC Assistant Programmer 11.11.2023 compact it 547 (ET: N/A)]*
+
+Answer: **99**.
+
+**Why:** a **two-digit number** is any whole number that needs exactly two digits to write — that is, every number from **10 to 99**. The largest member of that range is **99**.
+
+```
+smallest two-digit number : 10
+largest  two-digit number : 99
+how many two-digit numbers: 99 - 10 + 1 = 90
+```
+
+**Points to note — the same idea for other digit counts**
+
+| Digits | Smallest | Largest | How many |
+|---|---|---|---|
+| 1 | 1 | 9 | 9 |
+| 2 | **10** | **99** | 90 |
+| 3 | 100 | 999 | 900 |
+| 4 | 1000 | 9999 | 9000 |
+
+- **The pattern:** the largest $n$-digit number is always $10^n - 1$. For $n = 2$: $10^2 - 1 = 100 - 1 = 99$.
+- **Natural numbers** are the counting numbers $1, 2, 3, \dots$ — as the question itself notes, they start at 1 and go on without end. **Whole numbers** are the same set with **0** added.
+- **Common mistake:** answering 100, which is a **three**-digit number.
+
+2. **দুইটি সংখ্যার গ.সা.গু. ১১ এবং ল.সা.গু. ৭৭০০। একটি সংখ্যা ২৭৫ হলে অপর সংখ্যাটি কত?** *[Ministry of Land Assistant Maintenance Engineer 2023 compact it 597 (ET: N/A)]*
 
 Answer: অপর সংখ্যাটি **৩০৮**।
 
@@ -1987,34 +1874,7 @@ Answer: অপর সংখ্যাটি **৩০৮**।
 - **গ.সা.গু. সব সময় ল.সা.গু.-কে ভাগ করে** এবং গ.সা.গু. ≤ ছোট সংখ্যাটি ≤ বড় সংখ্যাটি ≤ ল.সা.গু.। উত্তর মেলানোর দ্রুত পরীক্ষা এটি।
 - ইংরেজি নাম: গ.সা.গু. = **HCF/GCD**, ল.সা.গু. = **LCM**।
 
-2. **What is the largest two-digit natural number (a part of the number system, which includes all positive integers from 1 to infinity)?** *[BCC Assistant Programmer 11.11.2023 compact it 547 (ET: N/A)]*
-
-
-Answer: **99**.
-
-**Why:** a **two-digit number** is any whole number that needs exactly two digits to write — that is, every number from **10 to 99**. The largest member of that range is **99**.
-
-```
-smallest two-digit number : 10
-largest  two-digit number : 99
-how many two-digit numbers: 99 - 10 + 1 = 90
-```
-
-**Points to note — the same idea for other digit counts**
-
-| Digits | Smallest | Largest | How many |
-|---|---|---|---|
-| 1 | 1 | 9 | 9 |
-| 2 | **10** | **99** | 90 |
-| 3 | 100 | 999 | 900 |
-| 4 | 1000 | 9999 | 9000 |
-
-- **The pattern:** the largest $n$-digit number is always $10^n - 1$. For $n = 2$: $10^2 - 1 = 100 - 1 = 99$.
-- **Natural numbers** are the counting numbers $1, 2, 3, \dots$ — as the question itself notes, they start at 1 and go on without end. **Whole numbers** are the same set with **0** added.
-- **Common mistake:** answering 100, which is a **three**-digit number.
-
 3. **কোন ক্ষুদ্রতম সংখ্যাকে ৩, ৫ এবং ৬ দ্বারা ভাগ করলে ভাগশেষ ১ হবে?** *[BWMRI Assistant Maintenance Engineer 2022 compact it 736 (ET: N/A)]*
-
 
 Answer: ক্ষুদ্রতম সংখ্যাটি **৩১**।
 
@@ -2055,7 +1915,6 @@ Answer: ক্ষুদ্রতম সংখ্যাটি **৩১**।
 
 4. **১. তিন অংকের বৃহত্তম সংখ্যা ও ক্ষুদ্রতম সংখ্যার পার্থক্য কত?** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 compact it 943 (ET: N/A)]*
 
-
 Answer: পার্থক্য **৮৯৯**।
 
 **ধাপে ধাপে সমাধান**
@@ -2083,7 +1942,6 @@ Answer: পার্থক্য **৮৯৯**।
 - **মনে রাখুন:** তিন অঙ্কের সংখ্যা মোট $999 - 100 + 1 = 900$টি — *পার্থক্য* ৮৯৯, কিন্তু *সংখ্যার পরিমাণ* ৯০০। দুটি গুলিয়ে ফেলা চলবে না।
 
 5. **৪. দুইটি সংখ্যার গ. সা. গু ও ল. সা. গু যথাক্রমে ১২ ও ১৫। সংখ্যা দুইটির গুনফল কত?** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 compact it 943 (ET: N/A)]*
-
 
 Answer: সূত্র প্রয়োগে গুণফল $= 12 \times 15 = \mathbf{180}$ — পরীক্ষায় এটিই প্রত্যাশিত উত্তর।
 
@@ -2123,7 +1981,6 @@ Answer: সূত্র প্রয়োগে গুণফল $= 12 \times 15
 
 6. **১. ১ থেকে ৩০ পর্যন্ত মৌলিক সংখ্যা কয়টি ও কি কি?** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 946 (ET: N/A)]*
 
-
 Answer: ১ থেকে ৩০ পর্যন্ত মৌলিক সংখ্যা **১০টি** — **২, ৩, ৫, ৭, ১১, ১৩, ১৭, ১৯, ২৩, ২৯**।
 
 **মৌলিক সংখ্যা কী:** যে স্বাভাবিক সংখ্যার গুণনীয়ক **ঠিক দুটি** — ১ এবং সংখ্যাটি নিজে — তাকে **মৌলিক সংখ্যা (Prime Number)** বলে।
@@ -2151,10 +2008,148 @@ Answer: ১ থেকে ৩০ পর্যন্ত মৌলিক সংখ�
 - গুরুত্বপূর্ণ গণনাগুলো মুখস্থ রাখুন: ১–১০ এ **৪টি**, ১–২০ এ **৮টি**, ১–৩০ এ **১০টি**, ১–৫০ এ **১৫টি**, ১–১০০ এ **২৫টি** মৌলিক সংখ্যা।
 - **সহ-মৌলিক (co-prime)** মানে আলাদা বিষয় — দুটি সংখ্যার গ.সা.গু. ১ হলে তারা সহ-মৌলিক, যেমন ৮ ও ৯ (যদিও কোনোটিই মৌলিক নয়)।
 
+### Averages (4)
+
+#### Previous Year Questions (4)
+
+1. **What is the Average of 1 to 49 numbers?** *[BARI Assistant Maintenance Engineer 10.05.2024 compact it 1462 (ET: N/A)]*
+
+Answer: The average is **25**.
+
+**Why there is a shortcut:** the numbers 1, 2, 3, …, 49 are **evenly spaced** (they form an arithmetic progression). For any evenly spaced list, the average equals the **middle term**, and it also equals $\dfrac{\text{first} + \text{last}}{2}$.
+
+**Method 1 — the standard formula**
+
+   For the first $n$ natural numbers:
+   $$\text{Average} = \frac{n + 1}{2} = \frac{49 + 1}{2} = \frac{50}{2} = \mathbf{25}$$
+
+**Method 2 — from the sum (shows why the formula works)**
+
+   $$\text{Sum} = \frac{n(n+1)}{2} = \frac{49 \times 50}{2} = 1225$$
+   $$\text{Average} = \frac{\text{Sum}}{\text{Count}} = \frac{1225}{49} = \mathbf{25}$$
+
+**Method 3 — middle term**
+
+   There are 49 numbers, so the middle one is the 25th term, which is **25** itself. Every number below it is balanced by one equally far above it (24 pairs with 26, 1 pairs with 49, and so on).
+
+**Points to note**
+
+- **Average of first $n$ natural numbers** $= \dfrac{n+1}{2}$. For $1$ to $100$ it is $50.5$.
+- **Average of first $n$ odd numbers** $= n$. **Average of first $n$ even numbers** $= n + 1$.
+- For **any** evenly spaced series: $\text{Average} = \dfrac{\text{first term} + \text{last term}}{2}$. For 1 to 49 that is $\frac{1+49}{2} = 25$.
+- **Common mistake:** using $\frac{n}{2} = 24.5$. The formula needs $n+1$, not $n$.
+
+2. **If the average of seven consecutive even numbers is 62, then the one-fourth of twice of total of first and sixth number is?** *[BCC Assistant Programmer 11.11.2023 compact it 548 (ET: N/A)]*
+
+Answer: **61**.
+
+**Step 1 — use the symmetry of consecutive even numbers**
+
+   Let the seven consecutive even numbers be
+   $$x-6,\; x-4,\; x-2,\; x,\; x+2,\; x+4,\; x+6$$
+
+   When you add them, every $-$ cancels its matching $+$, leaving $7x$. So the average is exactly the **middle (4th) number**:
+   $$\text{Average} = \frac{7x}{7} = x = 62$$
+
+**Step 2 — write out the seven numbers**
+
+```
+position :  1    2    3    4    5    6    7
+number   : 56   58   60   62   64   66   68
+                         ^ middle = average = 62
+```
+
+**Step 3 — pick out what the question asks for**
+
+   First number $= 56$, sixth number $= 66$, so their total is
+   $$56 + 66 = 122$$
+
+**Step 4 — "one-fourth of twice of" the total**
+
+   $$\frac{1}{4} \times (2 \times 122) = \frac{244}{4} = \mathbf{61}$$
+
+**Check:** $\frac14 \times 2 = \frac12$, so the whole operation is simply **half of 122**, which is 61.
+
+**Points to note**
+
+- For an **odd count** of evenly spaced numbers, the average is always the middle term — that is what makes this question quick.
+- **Read the wording in order:** *one-fourth of* (twice of (the total)). Doing the quarter first and then doubling gives the same answer here, but with different numbers it would not.
+- **Common mistake:** taking the sixth number as 68 by counting the seven numbers wrongly, or treating 62 as the first number instead of the middle one.
+
+3. **৩. একজনন ক্রিকেটারের 10 ইনিংসে রানের গড় 44.5. 11 তম ইনিংসে কত রান করে আউট হলে, সব ইনিংস মিলিয়ে তার রানের গড় 50 হবে?** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 946 (ET: N/A)]*
+
+Answer: ১১তম ইনিংসে তাঁকে **১০৫ রান** করতে হবে।
+
+**মূল ভাবনা:** গড় নিয়ে প্রায় সব প্রশ্নের চাবি একটিই — **গড় × সংখ্যা = মোট**। তাই আগে ও পরের দুটি ‘মোট’ বের করে বিয়োগ করলেই নতুন সংখ্যাটি পাওয়া যায়।
+
+**ধাপে ধাপে সমাধান**
+
+   ১০ ইনিংসে মোট রান:
+   $$10 \times 44.5 = 445 \text{ রান}$$
+
+   ১১ ইনিংস শেষে গড় ৫০ হতে হলে মোট রান দরকার:
+   $$11 \times 50 = 550 \text{ রান}$$
+
+   সুতরাং ১১তম ইনিংসে করতে হবে:
+   $$550 - 445 = \mathbf{105} \text{ রান}$$
+
+**যাচাই:**
+
+```
+মোট রান = 445 + 105 = 550
+ইনিংস সংখ্যা = 11
+গড় = 550 / 11 = 50   <- শর্ত পূরণ হয়েছে
+```
+
+**আরেকভাবে ভাবুন (গড় বৃদ্ধির কৌশল):**
+
+   গড় ৪৪.৫ থেকে ৫০-এ উঠেছে, অর্থাৎ বেড়েছে ৫.৫। আগের **১০টি** ইনিংসের গড় ৫.৫ করে তুলতে বাড়তি দরকার $10 \times 5.5 = 55$ রান। তার সঙ্গে নতুন ইনিংসটিকে নিজেই নতুন গড় ৫০ ছুঁতে হবে। সুতরাং মোট $55 + 50 = \mathbf{105}$ রান।
+
+**মনে রাখার মতো বিষয়**
+
+- মূল সূত্র তিনটি: $\text{মোট} = \text{গড} \times \text{সংখ্যা}$, $\text{গড} = \dfrac{\text{মোট}}{\text{সংখ্যা}}$, $\text{সংখ্যা} = \dfrac{\text{মোট}}{\text{গড}}$।
+- **সাধারণ ভুল:** $50 - 44.5 = 5.5$ কে সরাসরি উত্তর ধরে ফেলা, অথবা ১১-এর বদলে ১০ দিয়ে গুণ করা।
+- ক্রিকেটে ‘ব্যাটিং গড়’ হিসাব হয় **আউট হওয়া ইনিংস** দিয়ে ভাগ করে; প্রশ্নে ‘আউট হলে’ বলা হয়েছে বলেই এখানে ১১ দিয়ে ভাগ করা যাচ্ছে।
+
+4. **৫. দুইটি সংখ্যার গড় xy. একটি সংখ্যা x হলে অপর সংখ্যাটি কি?** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 946 (ET: N/A)]*
+
+Answer: অপর সংখ্যাটি $\mathbf{2xy - x}$, যাকে $\mathbf{x(2y - 1)}$ আকারেও লেখা যায়।
+
+**ধাপে ধাপে সমাধান**
+
+   দুইটি সংখ্যার গড় $= xy$ দেওয়া আছে।
+
+   গড়ের সংজ্ঞা থেকে:
+   $$\frac{\text{প্রথম সংখ্যা} + \text{দ্বিতীয় সংখ্যা}}{2} = xy$$
+
+   উভয় পাশে ২ দিয়ে গুণ করে সমষ্টি পাই:
+   $$\text{সমষ্টি} = 2xy$$
+
+   একটি সংখ্যা $x$ দেওয়া আছে, তাই অপরটি:
+   $$\text{অপর সংখ্যা} = 2xy - x = \mathbf{x(2y - 1)}$$
+
+**যাচাই — সংখ্যা বসিয়ে দেখুন (ধরি $x = 3$, $y = 4$):**
+
+```
+গড় = xy = 3 x 4 = 12
+সমষ্টি = 2 x 12 = 24
+একটি সংখ্যা = x = 3
+অপর সংখ্যা = 24 - 3 = 21
+সূত্র দিয়ে  : x(2y - 1) = 3 x (8 - 1) = 3 x 7 = 21   <- মিলে গেছে
+আবার গড় মিলিয়ে দেখি : (3 + 21)/2 = 24/2 = 12 = xy
+```
+
+**মনে রাখার মতো বিষয়**
+
+- **প্রথম ধাপেই গড়কে সমষ্টিতে বদলে নিন** — বীজগাণিতিক গড়ের প্রায় সব প্রশ্নে এটিই মূল কৌশল।
+- **সাধারণ ভুল:** $xy$-কে $x \times y$ না ধরে ‘দুই অঙ্কের সংখ্যা’ ধরে ফেলা। বীজগণিতে পাশাপাশি লেখা দুটি অক্ষর সব সময় **গুণ** বোঝায়।
+- আরেকটি ভুল হলো ২ দিয়ে গুণ করতে ভুলে গিয়ে $xy - x$ লিখে ফেলা।
+
 ### Number Series (1)
 
-1. **৯৯ + ৯৮ + ৯৭ + ------+৪০ = কত?** *[BWMRI Assistant Maintenance Engineer 2022 compact it 736 (ET: N/A)]*
+#### Previous Year Questions (1)
 
+1. **৯৯ + ৯৮ + ৯৭ + ------+৪০ = কত?** *[BWMRI Assistant Maintenance Engineer 2022 compact it 736 (ET: N/A)]*
 
 Answer: যোগফল **৪১৭০**।
 
@@ -2188,8 +2183,9 @@ Answer: যোগফল **৪১৭০**।
 
 ## Geometry & Coordinate Geometry (10)
 
-1. **একটি বৃত্তের সমীকরণ দেয়া ছিল এবং একটি বিন্দুতে স্পর্শক এর সমীকরণ চাওয়া হয়েছিল** *[PGCB Assistant Engineer (CSE) 17.05.2024 compact it 402 (ET: BUET)]*
+### Previous Year Questions (10)
 
+1. **একটি বৃত্তের সমীকরণ দেয়া ছিল এবং একটি বিন্দুতে স্পর্শক এর সমীকরণ চাওয়া হয়েছিল** *[PGCB Assistant Engineer (CSE) 17.05.2024 compact it 402 (ET: BUET)]*
 
 Answer: *মূল প্রশ্নপত্রের নির্দিষ্ট বৃত্তের সমীকরণ ও বিন্দুটি এখানে সংগ্রহ করা যায়নি। তাই নিচে স্পর্শক নির্ণয়ের **পূর্ণ পদ্ধতি** ও **কার্যকর উদাহরণ** দেওয়া হলো — যে সমীকরণই আসুক, ধাপগুলো একই থাকবে।*
 
@@ -2241,8 +2237,51 @@ P বিন্দু দিয়ে যাওয়া সরলরেখা : 
 - **স্পর্শকের শর্ত:** সরলরেখা $y = mx + c$ বৃত্ত $x^2+y^2=r^2$-কে স্পর্শ করবে যদি $c^2 = r^2(1+m^2)$ হয়।
 - **সতর্কতা:** বিন্দুটি বৃত্তের ওপরে না থাকলে এই সূত্র চলবে না — তখন বাইরের বিন্দু থেকে **দুটি** স্পর্শক আঁকা যায় এবং ভিন্ন পদ্ধতি লাগে।
 
-2. **Math : Geometry** *[Combined Bank Assistant Programmer 09.02.2024 compact it 299 (ET: BIBM)]*
+2. **In the figure, ABCD is a rectangle. The area of quadrilateral EBFD is one-half the area of the rectangle ABCD. Which one of the following is the value of AD?** *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 compact it 312 (ET: BIBM)]*
 
+Answer: *এই প্রশ্নের সঙ্গে একটি চিত্র ছিল, যেখানে $E$ ও $F$ বিন্দু দুটির অবস্থান এবং কয়েকটি বাহুর দৈর্ঘ্য দেওয়া ছিল। চিত্রটি সংগ্রহ করা যায়নি, তাই নির্দিষ্ট সংখ্যামান বের করা সম্ভব নয়। নিচে এই ধরনের প্রশ্নের **মূল নীতি** ও একটি **পূর্ণ কার্যকর উদাহরণ** দেওয়া হলো।*
+
+**মূল নীতি**
+
+   আয়ত $ABCD$-এর ভেতরে $E$ ও $F$ বিন্দু থাকলে, চতুর্ভুজ $EBFD$-এর বাইরের অবশিষ্ট অংশ হলো দুটি ত্রিভুজ $\triangle ADE$ ও $\triangle BCF$।
+
+```
+   A ------E------- B
+   |       \       |
+   |        \      |          EBFD = আয়ত - (ত্রিভুজ ADE + ত্রিভুজ BCF)
+   |         \     |
+   D -------F----- C
+```
+
+   শর্ত অনুযায়ী $EBFD$-এর ক্ষেত্রফল আয়তের **অর্ধেক**, অর্থাৎ বাকি দুটি ত্রিভুজ মিলেও ঠিক **অর্ধেক**:
+   $$\text{ক্ষেত্রফল}(\triangle ADE) + \text{ক্ষেত্রফল}(\triangle BCF) = \frac{1}{2} \times AB \times AD$$
+
+   ধরি $AB = x$ (দৈর্ঘ্য) ও $AD = y$ (প্রস্থ)। দুটি ত্রিভুজেরই উচ্চতা $y$:
+   $$\frac{1}{2}y \cdot AE + \frac{1}{2}y \cdot CF = \frac{1}{2}xy$$
+   $$y(AE + CF) = xy \implies \mathbf{AE + CF = x = AB}$$
+
+   **এটিই মূল সিদ্ধান্ত:** $EBFD$ ঠিক অর্ধেক হবে **যদি এবং কেবল যদি** দুটি ত্রিভুজের ভূমির যোগফল আয়তের দৈর্ঘ্যের সমান হয়। এই শর্ত থেকেই চিত্রে দেওয়া সংখ্যা বসিয়ে অজানা বাহুটি বের করা হয়।
+
+**কার্যকর উদাহরণ**
+
+```
+ধরা যাক  : AB = 10, AE = 6, CF = 4, এবং ত্রিভুজ ADE এর ক্ষেত্রফল 15
+যাচাই     : AE + CF = 6 + 4 = 10 = AB   ->  শর্ত পূরণ, EBFD অর্ধেক
+AD নির্ণয় : ক্ষেত্রফল(ADE) = (1/2) x AE x AD
+            15 = (1/2) x 6 x AD
+            AD = 30 / 6 = 5
+মিলিয়ে দেখা : আয়তের ক্ষেত্রফল = 10 x 5 = 50
+             ত্রিভুজ ADE = 15, ত্রিভুজ BCF = (1/2) x 4 x 5 = 10
+             EBFD = 50 - 15 - 10 = 25 = আয়তের অর্ধেক
+```
+
+**মনে রাখার মতো বিষয়**
+
+- **সাধারণ সূত্র:** $AD = \dfrac{2 \times \text{ক্ষেত্রফল}(\triangle ADE)}{AE}$ — চিত্র থেকে যেকোনো দুটি মান পেলেই তৃতীয়টি বেরিয়ে আসে।
+- **কৌশল:** ভেতরের চতুর্ভুজ সরাসরি হিসাব না করে **বাইরের টুকরোগুলো বিয়োগ** করাই সব সময় সহজ।
+- আয়তের **একই ভূমির ওপর দাঁড়ানো** ত্রিভুজের উচ্চতা সব সময় আয়তের প্রস্থের সমান — এই পর্যবেক্ষণই হিসাব সহজ করে দেয়।
+
+3. **Math : Geometry** *[Combined Bank Assistant Programmer 09.02.2024 compact it 299 (ET: BIBM)]*
 
 Answer: *প্রশ্নে কেবল “Math: Geometry” লেখা আছে, নির্দিষ্ট সমস্যাটি সংগ্রহ করা যায়নি। তাই ব্যাংক ও সরকারি পরীক্ষায় জ্যামিতি থেকে যে সূত্রগুলো বারবার আসে, সেগুলো কাজে লাগার উদাহরণসহ নিচে গুছিয়ে দেওয়া হলো।*
 
@@ -2294,53 +2333,7 @@ Answer: *প্রশ্নে কেবল “Math: Geometry” লেখা �
 - **শতকরা পরিবর্তন:** বাহু $r\%$ বাড়লে ক্ষেত্রফল বাড়ে $\left(2r + \frac{r^2}{100}\right)\%$ এবং আয়তন বাড়ে প্রায় তিন গুণ হারে।
 - **জটিল আকৃতি:** আকৃতিটিকে **চেনা অংশে ভেঙে** (ত্রিভুজ + আয়ত + অর্ধবৃত্ত) আলাদা ক্ষেত্রফল যোগ বা বিয়োগ করুন।
 
-3. **In the figure, ABCD is a rectangle. The area of quadrilateral EBFD is one-half the area of the rectangle ABCD. Which one of the following is the value of AD?** *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 compact it 312 (ET: BIBM)]*
-
-
-Answer: *এই প্রশ্নের সঙ্গে একটি চিত্র ছিল, যেখানে $E$ ও $F$ বিন্দু দুটির অবস্থান এবং কয়েকটি বাহুর দৈর্ঘ্য দেওয়া ছিল। চিত্রটি সংগ্রহ করা যায়নি, তাই নির্দিষ্ট সংখ্যামান বের করা সম্ভব নয়। নিচে এই ধরনের প্রশ্নের **মূল নীতি** ও একটি **পূর্ণ কার্যকর উদাহরণ** দেওয়া হলো।*
-
-**মূল নীতি**
-
-   আয়ত $ABCD$-এর ভেতরে $E$ ও $F$ বিন্দু থাকলে, চতুর্ভুজ $EBFD$-এর বাইরের অবশিষ্ট অংশ হলো দুটি ত্রিভুজ $\triangle ADE$ ও $\triangle BCF$।
-
-```
-   A ------E------- B
-   |       \       |
-   |        \      |          EBFD = আয়ত - (ত্রিভুজ ADE + ত্রিভুজ BCF)
-   |         \     |
-   D -------F----- C
-```
-
-   শর্ত অনুযায়ী $EBFD$-এর ক্ষেত্রফল আয়তের **অর্ধেক**, অর্থাৎ বাকি দুটি ত্রিভুজ মিলেও ঠিক **অর্ধেক**:
-   $$\text{ক্ষেত্রফল}(\triangle ADE) + \text{ক্ষেত্রফল}(\triangle BCF) = \frac{1}{2} \times AB \times AD$$
-
-   ধরি $AB = x$ (দৈর্ঘ্য) ও $AD = y$ (প্রস্থ)। দুটি ত্রিভুজেরই উচ্চতা $y$:
-   $$\frac{1}{2}y \cdot AE + \frac{1}{2}y \cdot CF = \frac{1}{2}xy$$
-   $$y(AE + CF) = xy \implies \mathbf{AE + CF = x = AB}$$
-
-   **এটিই মূল সিদ্ধান্ত:** $EBFD$ ঠিক অর্ধেক হবে **যদি এবং কেবল যদি** দুটি ত্রিভুজের ভূমির যোগফল আয়তের দৈর্ঘ্যের সমান হয়। এই শর্ত থেকেই চিত্রে দেওয়া সংখ্যা বসিয়ে অজানা বাহুটি বের করা হয়।
-
-**কার্যকর উদাহরণ**
-
-```
-ধরা যাক  : AB = 10, AE = 6, CF = 4, এবং ত্রিভুজ ADE এর ক্ষেত্রফল 15
-যাচাই     : AE + CF = 6 + 4 = 10 = AB   ->  শর্ত পূরণ, EBFD অর্ধেক
-AD নির্ণয় : ক্ষেত্রফল(ADE) = (1/2) x AE x AD
-            15 = (1/2) x 6 x AD
-            AD = 30 / 6 = 5
-মিলিয়ে দেখা : আয়তের ক্ষেত্রফল = 10 x 5 = 50
-             ত্রিভুজ ADE = 15, ত্রিভুজ BCF = (1/2) x 4 x 5 = 10
-             EBFD = 50 - 15 - 10 = 25 = আয়তের অর্ধেক
-```
-
-**মনে রাখার মতো বিষয়**
-
-- **সাধারণ সূত্র:** $AD = \dfrac{2 \times \text{ক্ষেত্রফল}(\triangle ADE)}{AE}$ — চিত্র থেকে যেকোনো দুটি মান পেলেই তৃতীয়টি বেরিয়ে আসে।
-- **কৌশল:** ভেতরের চতুর্ভুজ সরাসরি হিসাব না করে **বাইরের টুকরোগুলো বিয়োগ** করাই সব সময় সহজ।
-- আয়তের **একই ভূমির ওপর দাঁড়ানো** ত্রিভুজের উচ্চতা সব সময় আয়তের প্রস্থের সমান — এই পর্যবেক্ষণই হিসাব সহজ করে দেয়।
-
 4. **Two sides of a plot 32m and 24m and the angle between them a perfect right angle. The other two sides measure 25m each and the other three angles are not right angles. What is the area of the plot?** *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 compact it 559 (ET: BIBM)]*
-
 
 Answer: The area of the plot is **684 m²**.
 
@@ -2395,8 +2388,47 @@ Area = sqrt( 45 x (45-25) x (45-25) x (45-40) )
 - **3-4-5 in disguise:** $32 = 8 \times 4$ and $24 = 8 \times 3$, so the hypotenuse is $8 \times 5 = 40$. Likewise $15$–$20$–$25$ is $5 \times (3,4,5)$. Spotting these triples saves all the squaring.
 - **Common mistake:** trying to use the formula for a trapezium or parallelogram. The shape is an irregular quadrilateral — splitting it is the only safe route.
 
-5. **In the given figure, PQT is a right triangle then what is the area of square QRST.** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 439 (ET: BIBM)]*
+5. **AD is the longest side of the triangle ABD shown in the figure, what is the length of longest side of \Delta\text{ABC}?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 447 (ET: BIBM)]*
 
+Answer: *এই প্রশ্নের সঙ্গেও একটি চিত্র ছিল, যেখানে $\triangle ABD$ ও $\triangle ABC$-এর কোণ বা বাহুর মান দেওয়া ছিল। চিত্রটি সংগ্রহ করা যায়নি, তাই নির্দিষ্ট সংখ্যা দেওয়া সম্ভব নয়। নিচে এই ধরনের প্রশ্নের সমাধানের **নিয়ম ও ধাপ** দেওয়া হলো।*
+
+**যে উপপাদ্যটি পুরো প্রশ্নের ভিত্তি**
+
+   **ত্রিভুজের বৃহত্তম বাহু সব সময় বৃহত্তম কোণের বিপরীতে থাকে**, এবং ক্ষুদ্রতম বাহু থাকে ক্ষুদ্রতম কোণের বিপরীতে। সাইন সূত্র থেকেই এটি আসে:
+   $$\frac{a}{\sin A} = \frac{b}{\sin B} = \frac{c}{\sin C}$$
+   $0^\circ$ থেকে $180^\circ$-এর মধ্যে কোণ যত বড়, তার সাইনের সঙ্গে বাহুও তত বড়।
+
+**ধাপে ধাপে পদ্ধতি**
+
+```
+ধাপ 1 : দেওয়া তথ্য কাজে লাগান -
+        AD বৃহত্তম  ->  AD এর বিপরীত কোণ, অর্থাৎ কোণ ABD, ত্রিভুজ ABD এর বৃহত্তম কোণ
+ধাপ 2 : ত্রিভুজ ABC এর তিনটি কোণ বের করুন (কোণের সমষ্টি 180 ডিগ্রি,
+        এবং সরলরেখায় পাশাপাশি কোণের সমষ্টি 180 ডিগ্রি - এই দুটি দিয়েই
+        চিত্রের বাকি কোণগুলো পাওয়া যায়)
+ধাপ 3 : যে কোণটি বৃহত্তম, তার বিপরীত বাহুটিই ত্রিভুজ ABC এর বৃহত্তম বাহু
+ধাপ 4 : দৈর্ঘ্য চাইলে সাইন সূত্র -  a = (c x sin A) / sin C
+```
+
+**কার্যকর উদাহরণ**
+
+```
+ধরা যাক ত্রিভুজ ABC এ : কোণ A = 50, কোণ B = 85, কোণ C = 45  (যোগফল 180)
+বৃহত্তম কোণ = B = 85 ডিগ্রি
+তার বিপরীত বাহু = AC   ->  AC ই বৃহত্তম বাহু
+
+দৈর্ঘ্য বের করতে, ধরি BC = 10 একক :
+   AC / sin B = BC / sin A
+   AC = 10 x sin 85 / sin 50 = 10 x 0.9962 / 0.7660 = 13.0 একক
+```
+
+**মনে রাখার মতো বিষয়**
+
+- **ত্রিভুজ অসমতা:** যেকোনো দুই বাহুর সমষ্টি তৃতীয় বাহুর চেয়ে বড় — উত্তর যাচাইয়ের দ্রুত পরীক্ষা।
+- **সমকোণী ত্রিভুজে অতিভুজই সব সময় বৃহত্তম বাহু**, কারণ $90^\circ$ই সেখানে বৃহত্তম কোণ।
+- **সাধারণ ভুল:** চিত্রে যে বাহুটি দেখতে লম্বা মনে হয় সেটিকেই উত্তর ধরে নেওয়া। চিত্র সব সময় মাপমতো আঁকা থাকে না — **কোণ দেখে সিদ্ধান্ত নিন।**
+
+6. **In the given figure, PQT is a right triangle then what is the area of square QRST.** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 439 (ET: BIBM)]*
 
 Answer: *এই প্রশ্নের সঙ্গে একটি চিত্র ছিল, যেখানে $PQ$ ও $PT$-এর (অথবা অন্য কোনো বাহুর) দৈর্ঘ্য দেওয়া ছিল। চিত্রটি সংগ্রহ করা যায়নি, তাই নির্দিষ্ট সংখ্যামান দেওয়া সম্ভব নয়। নিচে **সাধারণ সমাধান** ও একটি **কার্যকর উদাহরণ** দেওয়া হলো।*
 
@@ -2440,49 +2472,7 @@ QT^2 = PQ^2 + PT^2 = 9 + 16 = 25
 - **কোথায় সমকোণ, সেটি চিত্র থেকে নিশ্চিত হোন** — অতিভুজ ভুল ধরলে যোগের বদলে বিয়োগ হয়ে যাবে।
 - পিথাগোরাসের উপপাদ্যের জ্যামিতিক অর্থই হলো: *অতিভুজের ওপর আঁকা বর্গের ক্ষেত্রফল = অপর দুই বাহুর ওপর আঁকা বর্গ দুটির ক্ষেত্রফলের সমষ্টি।* এই প্রশ্নটি ঠিক সেই ধারণারই প্রয়োগ।
 
-6. **AD is the longest side of the triangle ABD shown in the figure, what is the length of longest side of \Delta\text{ABC}?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 447 (ET: BIBM)]*
-
-
-Answer: *এই প্রশ্নের সঙ্গেও একটি চিত্র ছিল, যেখানে $\triangle ABD$ ও $\triangle ABC$-এর কোণ বা বাহুর মান দেওয়া ছিল। চিত্রটি সংগ্রহ করা যায়নি, তাই নির্দিষ্ট সংখ্যা দেওয়া সম্ভব নয়। নিচে এই ধরনের প্রশ্নের সমাধানের **নিয়ম ও ধাপ** দেওয়া হলো।*
-
-**যে উপপাদ্যটি পুরো প্রশ্নের ভিত্তি**
-
-   **ত্রিভুজের বৃহত্তম বাহু সব সময় বৃহত্তম কোণের বিপরীতে থাকে**, এবং ক্ষুদ্রতম বাহু থাকে ক্ষুদ্রতম কোণের বিপরীতে। সাইন সূত্র থেকেই এটি আসে:
-   $$\frac{a}{\sin A} = \frac{b}{\sin B} = \frac{c}{\sin C}$$
-   $0^\circ$ থেকে $180^\circ$-এর মধ্যে কোণ যত বড়, তার সাইনের সঙ্গে বাহুও তত বড়।
-
-**ধাপে ধাপে পদ্ধতি**
-
-```
-ধাপ 1 : দেওয়া তথ্য কাজে লাগান -
-        AD বৃহত্তম  ->  AD এর বিপরীত কোণ, অর্থাৎ কোণ ABD, ত্রিভুজ ABD এর বৃহত্তম কোণ
-ধাপ 2 : ত্রিভুজ ABC এর তিনটি কোণ বের করুন (কোণের সমষ্টি 180 ডিগ্রি,
-        এবং সরলরেখায় পাশাপাশি কোণের সমষ্টি 180 ডিগ্রি - এই দুটি দিয়েই
-        চিত্রের বাকি কোণগুলো পাওয়া যায়)
-ধাপ 3 : যে কোণটি বৃহত্তম, তার বিপরীত বাহুটিই ত্রিভুজ ABC এর বৃহত্তম বাহু
-ধাপ 4 : দৈর্ঘ্য চাইলে সাইন সূত্র -  a = (c x sin A) / sin C
-```
-
-**কার্যকর উদাহরণ**
-
-```
-ধরা যাক ত্রিভুজ ABC এ : কোণ A = 50, কোণ B = 85, কোণ C = 45  (যোগফল 180)
-বৃহত্তম কোণ = B = 85 ডিগ্রি
-তার বিপরীত বাহু = AC   ->  AC ই বৃহত্তম বাহু
-
-দৈর্ঘ্য বের করতে, ধরি BC = 10 একক :
-   AC / sin B = BC / sin A
-   AC = 10 x sin 85 / sin 50 = 10 x 0.9962 / 0.7660 = 13.0 একক
-```
-
-**মনে রাখার মতো বিষয়**
-
-- **ত্রিভুজ অসমতা:** যেকোনো দুই বাহুর সমষ্টি তৃতীয় বাহুর চেয়ে বড় — উত্তর যাচাইয়ের দ্রুত পরীক্ষা।
-- **সমকোণী ত্রিভুজে অতিভুজই সব সময় বৃহত্তম বাহু**, কারণ $90^\circ$ই সেখানে বৃহত্তম কোণ।
-- **সাধারণ ভুল:** চিত্রে যে বাহুটি দেখতে লম্বা মনে হয় সেটিকেই উত্তর ধরে নেওয়া। চিত্র সব সময় মাপমতো আঁকা থাকে না — **কোণ দেখে সিদ্ধান্ত নিন।**
-
 7. **একটি সমদ্বিবাহু সমকোণী ত্রিভুজের অতিভুজ ১২ সেমি হলে, ত্রিভুজটির ক্ষেত্রফল কত বর্গ সেমি?** *[BARC Data Entry Officer 10.09.2022 compact it 703 (ET: N/A)]*
-
 
 Answer: ক্ষেত্রফল **৩৬ বর্গ সেমি**।
 
@@ -2529,7 +2519,6 @@ a^2 = 72
 
 8. **বৃত্তস্থ চতুর্ভুজের একটি কোণ ৮০° হলে তার বিপরীত কোণের মান কত?** *[BWMRI Assistant Maintenance Engineer 2022 compact it 736 (ET: N/A)]*
 
-
 Answer: বিপরীত কোণের মান **১০০°**।
 
 **যে উপপাদ্যটি ব্যবহৃত হয়েছে**
@@ -2565,7 +2554,6 @@ Answer: বিপরীত কোণের মান **১০০°**।
 - **আয়ত ও বর্গ সব সময় বৃত্তস্থ** (সব কোণ $90^\circ$, বিপরীত জোড়ার সমষ্টি $180^\circ$); কিন্তু সাধারণ সামান্তরিক বৃত্তস্থ নয়।
 
 9. **কোন বর্গক্ষেত্রের ক্ষেত্রফল ১০০ বর্গমিটার। এর বাহুর দৈর্ঘ্য ১০% বৃদ্ধি পেলে এর ক্ষেত্রফলের শতকরা বৃদ্ধির হার কত?** *[BOF Assistant Engineer (EEE/ME/CSE) 2021 compact it 923 (ET: N/A)]*
-
 
 Answer: ক্ষেত্রফল **২১%** বৃদ্ধি পাবে।
 
@@ -2608,8 +2596,6 @@ Answer: ক্ষেত্রফল **২১%** বৃদ্ধি পাবে�
 - **বাহু কমলে:** $r$-এর জায়গায় $-r$ বসান। ১০% কমলে ক্ষেত্রফল কমে $20 - 1 = 19\%$ — লক্ষ্য করুন, বাড়া ও কমার হার সমান নয়।
 
 10. **৫. সমকোণী ত্রিভুজের সমকোণ সংলগ্ন দুই বাহুর মান ৩ এবং ৪ হলে। ইহার অতিভুজ এর মান কত?** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 compact it 943 (ET: N/A)]*
-
-
 
 Answer: অতিভুজের মান **৫**।
 
@@ -2655,8 +2641,9 @@ Answer: অতিভুজের মান **৫**।
 
 ## Permutations & Combinations (6)
 
-1. **CARBON word permutations that vowel must occupy odd positions?** *[BCIC Assistant Programmer 14.02.2025 compact it 1329 (ET: BUET)]*
+### Previous Year Questions (6)
 
+1. **CARBON word permutations that vowel must occupy odd positions?** *[BCIC Assistant Programmer 14.02.2025 compact it 1329 (ET: BUET)]*
 
 Answer: **144** arrangements.
 
@@ -2696,7 +2683,6 @@ odd ones   : 1     3     5       (3 positions available)
 - Total arrangements with no restriction would be $6! = 720$, so the restriction cuts it to exactly one-fifth.
 
 2. **PROBLEMS শব্দটির P ও S কে প্রথমে এবং শেষে যথাক্রমে রেখে কতগুলো শব্দ গঠন করা যায়?** *[PGCB Assistant Engineer (CSE) 17.05.2024 compact it 402 (ET: BUET)]*
-
 
 Answer: **৭২০টি** শব্দ গঠন করা যায়।
 
@@ -2740,7 +2726,6 @@ P R O B L E M S  ->  মোট 8টি বর্ণ, সবগুলোই ভ�
 
 3. **In how many ways you can distribute 3 identical green shirt and 3 identical red shirt among 6 individual persons.** *[PGCB Assistant Engineer (CSE) 17.05.2024 compact it 402 (ET: BUET)]*
 
-
 Answer: **20 ways**.
 
 **Step 1 — understand what makes arrangements different**
@@ -2768,7 +2753,6 @@ formula     : C(4,2) = 4! / (2! x 2!) = 6    <- matches
 - **Symmetry check:** $\binom{6}{3} = \binom{6}{3}$ — choosing who gets green is the same as choosing who gets red, and both give 20.
 
 4. **Suppose we have 6 hospital and 4 police station. Need to select a 4 stations for interrupted power supply. How many ways can we select where at least one hospital on the uninterrupted power supply list?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 454 (ET: BUET)]*
-
 
 Answer: **209 ways**.
 
@@ -2808,7 +2792,6 @@ exactly 4 hospitals: C(6,4) x C(4,0) = 15 x 1  =  15
 - Handy values: $\binom{n}{0} = \binom{n}{n} = 1$, $\binom{n}{1} = n$, and $\binom{n}{r} = \binom{n}{n-r}$.
 
 5. **Reliability, Permutation related math. (প্রশ্ন সংগ্রহ করা সম্ভব হয়নি)** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 compact it 1038 (ET: BUET)]*
-
 
 Answer: *প্রশ্নটির মূল পাঠ সংগ্রহ করা যায়নি — কেবল জানা যায় এটি **রিলায়েবিলিটি ও বিন্যাস** সংক্রান্ত। তাই এই দুটি বিষয়ের প্রয়োজনীয় সূত্র ও কার্যকর উদাহরণ নিচে দেওয়া হলো।*
 
@@ -2850,7 +2833,6 @@ Answer: *প্রশ্নটির মূল পাঠ সংগ্রহ ক�
 
 6. **If 10 people meet each other and each shakes hands only once with each of the others, how many handshakes will there be?** *[Pubali Bank Ltd. Senior Officer (SD) 2018 compact it 1173 (ET: N/A)]*
 
-
 Answer: **45 handshakes**.
 
 **Step 1 — see what a handshake really is**
@@ -2890,161 +2872,9 @@ formula            : 4 x 3 / 2 = 6     <- matches
 
 ### Probability (5)
 
-1. **(b)** In Bangladesh Bank, there are 6 Assistant Directors (ADs) and 4 Deputy Directors (DDs). Each AD brings a bag, while only half of the DDs bring a bag. If a bag is selected at random from all the bags, what is the probability that the chosen bag belongs to a Deputy Director (DD)? *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it 1324 (ET: DU)]*
+#### Previous Year Questions (5)
 
-
-Answer: $P(\text{DD bag}) = \dfrac{1}{4} = \mathbf{0.25}$, i.e. **25%**.
-
-**The key reading of the question:** we are picking a **bag at random**, not a person. So the sample space is **bags**, not officers. Every bag is equally likely to be chosen.
-
-**Step 1 — count the bags**
-
-```
-Assistant Directors : 6 ADs, each brings 1 bag       ->  6 bags
-Deputy Directors    : 4 DDs, only half bring a bag   ->  4 x (1/2) = 2 bags
-                                                        ------------
-total bags                                               8 bags
-```
-
-**Step 2 — apply the basic probability formula**
-
-   $$P(E) = \frac{\text{number of favourable outcomes}}{\text{total number of outcomes}}$$
-   $$P(\text{DD bag}) = \frac{2}{8} = \frac{1}{4} = 0.25 = \mathbf{25\%}$$
-
-**Points to note**
-
-- **The trap:** answering $\frac{4}{10} = 0.4$ by counting **people** instead of bags. Only 2 of the 4 DDs actually contributed a bag, so DDs are under-represented among bags compared with their share of the officers.
-- The complementary probability is $P(\text{AD bag}) = \frac{6}{8} = 0.75$, and the two add to 1 — a quick sanity check.
-- Every probability must satisfy $0 \le P \le 1$. If an answer falls outside that range, something has gone wrong.
-
-2. **If you throw two unbiased dice (each with six sides) together, what is the probability that the sum of two upward faces will be 7? Explain your answer.** *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 compact it 421 (ET: BIBM)]*
-
-
-Answer: $P(\text{sum} = 7) = \dfrac{6}{36} = \mathbf{\dfrac{1}{6}} \approx 0.167$, i.e. about **16.7%**.
-
-**Step 1 — the sample space**
-
-   Each die has 6 faces and the two dice are independent, so
-   $$n(S) = 6 \times 6 = 36 \text{ equally likely outcomes}$$
-
-**Step 2 — list the favourable outcomes**
-
-   Pairs $(\text{first die}, \text{second die})$ adding to 7:
-   $$E = \{(1,6), (2,5), (3,4), (4,3), (5,2), (6,1)\} \implies n(E) = 6$$
-
-   Note that $(1,6)$ and $(6,1)$ are **different outcomes** — the dice are distinguishable, so both are counted.
-
-**Step 3 — divide**
-
-   $$P = \frac{n(E)}{n(S)} = \frac{6}{36} = \frac{1}{6}$$
-
-**Why 7 is special — the full distribution of sums**
-
-```
-sum   :  2   3   4   5   6   7   8   9  10  11  12
-ways  :  1   2   3   4   5   6   5   4   3   2   1      (total 36)
-prob  : 1/36 2/36 ... 6/36 ...              1/36
-
-                            *
-                        *   *   *
-                    *   *   *   *   *
-                *   *   *   *   *   *   *
-            *   *   *   *   *   *   *   *   *
-        *   *   *   *   *   *   *   *   *   *   *
-        2   3   4   5   6   7   8   9  10  11  12
-```
-
-   **7 has the most ways of happening**, which is why it is the most likely total with two dice — and why 7 matters so much in dice games.
-
-**Points to note**
-
-- **Common mistake:** treating $(1,6)$ and $(6,1)$ as one outcome. That would give 21 outcomes instead of 36 — and then the outcomes are **not equally likely**, so the simple ratio formula no longer applies.
-- **A neat way to see the answer instantly:** whatever the first die shows, there is **exactly one** face on the second die that completes a 7. So $P = \frac{1}{6}$ regardless of the first roll.
-- "Unbiased" (or fair) means each face has probability $\frac16$.
-
-3. **10-bits number taken randomly, find the probability that all the bits are 1.** *[Bangladesh Bank Assistant Programmer 2019 compact it 1155 (ET: DU)]*
-
-
-Answer: $P = \left(\dfrac{1}{2}\right)^{10} = \dfrac{1}{1024} \approx \mathbf{0.000977}$, i.e. about **0.098%**.
-
-**Step 1 — count all possible 10-bit numbers**
-
-   Each bit is independently either 0 or 1, so
-   $$n(S) = 2^{10} = 1024$$
-
-**Step 2 — count the favourable outcomes**
-
-   Only one pattern has all bits equal to 1:
-   $$1111111111 \implies n(E) = 1$$
-
-**Step 3 — divide**
-
-   $$P = \frac{1}{1024} \approx 0.000977$$
-
-**The same answer by the multiplication rule for independent events**
-
-```
-P(bit 1 is 1) = 1/2
-P(bit 2 is 1) = 1/2
-...
-P(all 10 bits are 1) = (1/2)^10 = 1/1024
-```
-
-   Both routes agree because the bits are independent and each pattern is equally likely.
-
-**Points to note**
-
-- **Memorise the powers of two:** $2^8 = 256$, $2^{10} = 1024$, $2^{16} = 65{,}536$, $2^{32} = 4{,}294{,}967{,}296$.
-- **A useful variation:** the probability of getting **exactly** $k$ ones out of 10 bits is $\dfrac{\binom{10}{k}}{1024}$. For $k = 5$ that is $\frac{252}{1024} \approx 0.246$ — far more likely than all ones, because many more patterns qualify.
-- This is the same calculation as "ten fair coins all land heads."
-
-4. **Server X handles 60% of the traffic and has a 2% failure rate. Server Y handles 40% of the traffic and has a 5% failure rate.** *[ICB Securities Trading Company Limited Assistant Programmer 27.06.2026 debug it (ET: N/A)]*
-a. Find the probability of total failure. b. Find the probability that a failed request belongs to Server Y.
-
-
-Answer: **(a) 0.032 (3.2%)** and **(b) 0.625 (62.5%)**.
-
-**Given**
-
-| | Share of traffic | Failure rate |
-|---|---|---|
-| Server **X** | $P(X) = 0.60$ | $P(F \mid X) = 0.02$ |
-| Server **Y** | $P(Y) = 0.40$ | $P(F \mid Y) = 0.05$ |
-
-**(a) The overall probability of failure — Law of Total Probability**
-
-   A request can fail along two separate routes, so add the two routes:
-   $$P(F) = P(X)\,P(F\mid X) + P(Y)\,P(F\mid Y)$$
-   $$= (0.60)(0.02) + (0.40)(0.05)$$
-   $$= 0.012 + 0.020 = \mathbf{0.032} \quad (3.2\%)$$
-
-**Easy check with 1,000 requests**
-
-```
-Server X : 600 requests, 2% fail  ->  12 failures
-Server Y : 400 requests, 5% fail  ->  20 failures
-                                      -----------
-total failures                        32 out of 1000  =  3.2%
-```
-
-**(b) Given that a request failed, which server was it — Bayes' Theorem**
-
-   $$P(Y \mid F) = \frac{P(Y)\,P(F \mid Y)}{P(F)} = \frac{0.020}{0.032} = \mathbf{0.625} \quad (62.5\%)$$
-
-   From the table of 1,000 requests: of the **32** failures, **20** came from Y, and $\frac{20}{32} = 0.625$ — the same answer, with no formula needed.
-
-**What the answer means**
-
-   Server Y carries only **40%** of the traffic, yet it is responsible for **62.5%** of the failures — because its failure rate is more than twice X's. This reversal is exactly what Bayes' theorem is for: it turns $P(\text{failure} \mid \text{server})$ into $P(\text{server} \mid \text{failure})$.
-
-**Points to note**
-
-- $P(X \mid F) = \frac{0.012}{0.032} = 0.375$, and $0.625 + 0.375 = 1$ — the two posterior probabilities must add to 1.
-- **Never confuse $P(F \mid Y)$ with $P(Y \mid F)$.** Here they are 0.05 and 0.625 — wildly different numbers. Mixing them up is called the *prosecutor's fallacy*.
-- **General Bayes formula:** $P(A\mid B) = \dfrac{P(B\mid A)\,P(A)}{P(B)}$.
-
-5. **In a survey of 500 people, 180 are smokers, 90 have lung cancer, and 54 are both smokers and diagnosed with lung cancer. Determine the probability that a randomly selected smoker has lung cancer. Determine the probability, P(Lung Cancer | Smoker).** *[BUET Msc 03.10.2026 compact it 1465 (ET: BUET)]*
-
+1. **In a survey of 500 people, 180 are smokers, 90 have lung cancer, and 54 are both smokers and diagnosed with lung cancer. Determine the probability that a randomly selected smoker has lung cancer. Determine the probability, P(Lung Cancer | Smoker).** *[BUET Msc 03.10.2026 compact it 1465 (ET: BUET)]*
 
 Answer: $P(\text{Lung Cancer} \mid \text{Smoker}) = \mathbf{0.3}$, that is **30%**.
 
@@ -3095,10 +2925,160 @@ P(L) overall  = 90 / 500  = 0.18
 - **Independence test:** $L$ and $S$ would be independent only if $P(L \cap S) = P(L) \times P(S) = 0.18 \times 0.36 = 0.0648$. The actual value is $0.108$, which is higher — so there is a positive association.
 - This is **association from survey data**, not proof of causation on its own.
 
+2. **Server X handles 60% of the traffic and has a 2% failure rate. Server Y handles 40% of the traffic and has a 5% failure rate.** *[ICB Securities Trading Company Limited Assistant Programmer 27.06.2026 debug it (ET: N/A)]*
+a. Find the probability of total failure. b. Find the probability that a failed request belongs to Server Y.
+
+Answer: **(a) 0.032 (3.2%)** and **(b) 0.625 (62.5%)**.
+
+**Given**
+
+| | Share of traffic | Failure rate |
+|---|---|---|
+| Server **X** | $P(X) = 0.60$ | $P(F \mid X) = 0.02$ |
+| Server **Y** | $P(Y) = 0.40$ | $P(F \mid Y) = 0.05$ |
+
+**(a) The overall probability of failure — Law of Total Probability**
+
+   A request can fail along two separate routes, so add the two routes:
+   $$P(F) = P(X)\,P(F\mid X) + P(Y)\,P(F\mid Y)$$
+   $$= (0.60)(0.02) + (0.40)(0.05)$$
+   $$= 0.012 + 0.020 = \mathbf{0.032} \quad (3.2\%)$$
+
+**Easy check with 1,000 requests**
+
+```
+Server X : 600 requests, 2% fail  ->  12 failures
+Server Y : 400 requests, 5% fail  ->  20 failures
+                                      -----------
+total failures                        32 out of 1000  =  3.2%
+```
+
+**(b) Given that a request failed, which server was it — Bayes' Theorem**
+
+   $$P(Y \mid F) = \frac{P(Y)\,P(F \mid Y)}{P(F)} = \frac{0.020}{0.032} = \mathbf{0.625} \quad (62.5\%)$$
+
+   From the table of 1,000 requests: of the **32** failures, **20** came from Y, and $\frac{20}{32} = 0.625$ — the same answer, with no formula needed.
+
+**What the answer means**
+
+   Server Y carries only **40%** of the traffic, yet it is responsible for **62.5%** of the failures — because its failure rate is more than twice X's. This reversal is exactly what Bayes' theorem is for: it turns $P(\text{failure} \mid \text{server})$ into $P(\text{server} \mid \text{failure})$.
+
+**Points to note**
+
+- $P(X \mid F) = \frac{0.012}{0.032} = 0.375$, and $0.625 + 0.375 = 1$ — the two posterior probabilities must add to 1.
+- **Never confuse $P(F \mid Y)$ with $P(Y \mid F)$.** Here they are 0.05 and 0.625 — wildly different numbers. Mixing them up is called the *prosecutor's fallacy*.
+- **General Bayes formula:** $P(A\mid B) = \dfrac{P(B\mid A)\,P(A)}{P(B)}$.
+
+3. **(b)** In Bangladesh Bank, there are 6 Assistant Directors (ADs) and 4 Deputy Directors (DDs). Each AD brings a bag, while only half of the DDs bring a bag. If a bag is selected at random from all the bags, what is the probability that the chosen bag belongs to a Deputy Director (DD)? *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it 1324 (ET: DU)]*
+
+Answer: $P(\text{DD bag}) = \dfrac{1}{4} = \mathbf{0.25}$, i.e. **25%**.
+
+**The key reading of the question:** we are picking a **bag at random**, not a person. So the sample space is **bags**, not officers. Every bag is equally likely to be chosen.
+
+**Step 1 — count the bags**
+
+```
+Assistant Directors : 6 ADs, each brings 1 bag       ->  6 bags
+Deputy Directors    : 4 DDs, only half bring a bag   ->  4 x (1/2) = 2 bags
+                                                        ------------
+total bags                                               8 bags
+```
+
+**Step 2 — apply the basic probability formula**
+
+   $$P(E) = \frac{\text{number of favourable outcomes}}{\text{total number of outcomes}}$$
+   $$P(\text{DD bag}) = \frac{2}{8} = \frac{1}{4} = 0.25 = \mathbf{25\%}$$
+
+**Points to note**
+
+- **The trap:** answering $\frac{4}{10} = 0.4$ by counting **people** instead of bags. Only 2 of the 4 DDs actually contributed a bag, so DDs are under-represented among bags compared with their share of the officers.
+- The complementary probability is $P(\text{AD bag}) = \frac{6}{8} = 0.75$, and the two add to 1 — a quick sanity check.
+- Every probability must satisfy $0 \le P \le 1$. If an answer falls outside that range, something has gone wrong.
+
+4. **If you throw two unbiased dice (each with six sides) together, what is the probability that the sum of two upward faces will be 7? Explain your answer.** *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 compact it 421 (ET: BIBM)]*
+
+Answer: $P(\text{sum} = 7) = \dfrac{6}{36} = \mathbf{\dfrac{1}{6}} \approx 0.167$, i.e. about **16.7%**.
+
+**Step 1 — the sample space**
+
+   Each die has 6 faces and the two dice are independent, so
+   $$n(S) = 6 \times 6 = 36 \text{ equally likely outcomes}$$
+
+**Step 2 — list the favourable outcomes**
+
+   Pairs $(\text{first die}, \text{second die})$ adding to 7:
+   $$E = \{(1,6), (2,5), (3,4), (4,3), (5,2), (6,1)\} \implies n(E) = 6$$
+
+   Note that $(1,6)$ and $(6,1)$ are **different outcomes** — the dice are distinguishable, so both are counted.
+
+**Step 3 — divide**
+
+   $$P = \frac{n(E)}{n(S)} = \frac{6}{36} = \frac{1}{6}$$
+
+**Why 7 is special — the full distribution of sums**
+
+```
+sum   :  2   3   4   5   6   7   8   9  10  11  12
+ways  :  1   2   3   4   5   6   5   4   3   2   1      (total 36)
+prob  : 1/36 2/36 ... 6/36 ...              1/36
+
+                            *
+                        *   *   *
+                    *   *   *   *   *
+                *   *   *   *   *   *   *
+            *   *   *   *   *   *   *   *   *
+        *   *   *   *   *   *   *   *   *   *   *
+        2   3   4   5   6   7   8   9  10  11  12
+```
+
+   **7 has the most ways of happening**, which is why it is the most likely total with two dice — and why 7 matters so much in dice games.
+
+**Points to note**
+
+- **Common mistake:** treating $(1,6)$ and $(6,1)$ as one outcome. That would give 21 outcomes instead of 36 — and then the outcomes are **not equally likely**, so the simple ratio formula no longer applies.
+- **A neat way to see the answer instantly:** whatever the first die shows, there is **exactly one** face on the second die that completes a 7. So $P = \frac{1}{6}$ regardless of the first roll.
+- "Unbiased" (or fair) means each face has probability $\frac16$.
+
+5. **10-bits number taken randomly, find the probability that all the bits are 1.** *[Bangladesh Bank Assistant Programmer 2019 compact it 1155 (ET: DU)]*
+
+Answer: $P = \left(\dfrac{1}{2}\right)^{10} = \dfrac{1}{1024} \approx \mathbf{0.000977}$, i.e. about **0.098%**.
+
+**Step 1 — count all possible 10-bit numbers**
+
+   Each bit is independently either 0 or 1, so
+   $$n(S) = 2^{10} = 1024$$
+
+**Step 2 — count the favourable outcomes**
+
+   Only one pattern has all bits equal to 1:
+   $$1111111111 \implies n(E) = 1$$
+
+**Step 3 — divide**
+
+   $$P = \frac{1}{1024} \approx 0.000977$$
+
+**The same answer by the multiplication rule for independent events**
+
+```
+P(bit 1 is 1) = 1/2
+P(bit 2 is 1) = 1/2
+...
+P(all 10 bits are 1) = (1/2)^10 = 1/1024
+```
+
+   Both routes agree because the bits are independent and each pattern is equally likely.
+
+**Points to note**
+
+- **Memorise the powers of two:** $2^8 = 256$, $2^{10} = 1024$, $2^{16} = 65{,}536$, $2^{32} = 4{,}294{,}967{,}296$.
+- **A useful variation:** the probability of getting **exactly** $k$ ones out of 10 bits is $\dfrac{\binom{10}{k}}{1024}$. For $k = 5$ that is $\frac{252}{1024} \approx 0.246$ — far more likely than all ones, because many more patterns qualify.
+- This is the same calculation as "ten fair coins all land heads."
+
 ### Statistics (Mean, Median, Mode) (1)
 
-1. **(b) Find out the mean, median, mode from the following sequence: 24, 24, 23, 25, 28, 30, 22, 12.** *[Bangladesh Submarine Cables PLC (BSCPLC) Assistant Manager (Engineering) 13.12.2024 compact it 433 (ET: BUET)]*
+#### Previous Year Questions (1)
 
+1. **(b) Find out the mean, median, mode from the following sequence: 24, 24, 23, 25, 28, 30, 22, 12.** *[Bangladesh Submarine Cables PLC (BSCPLC) Assistant Manager (Engineering) 13.12.2024 compact it 433 (ET: BUET)]*
 
 Answer: **Mean = 23.5, Median = 24, Mode = 24.**
 
@@ -3147,175 +3127,219 @@ frequency :  1   1   1   2   1   1   1
 - A data set can have **no mode** (all values distinct), **one mode**, or **several modes** (bimodal, multimodal).
 - **Empirical relation** for a moderately skewed distribution: $\text{Mode} \approx 3\,\text{Median} - 2\,\text{Mean}$. Here $3(24) - 2(23.5) = 72 - 47 = 25$ — close to the actual mode of 24, as expected from an approximation on a tiny sample.
 
-## Propositional Logic & Logical Equivalence (5)
+## Ratio, Proportion & Mixtures (6)
 
-1. **(খ) দেখান যে, p ↔ q এবং (p ∧ q) ∨ (¬p ∧ ¬q) logically equivalent.** *[প্রাসঙ্গিক টেকনিক্যাল, বিষয় কোড: ১০৫, মান: ৮০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
+### Ratio, Proportion & Mixtures (4)
 
+#### Previous Year Questions (4)
 
-Answer: সত্যক সারণির দুটি কলাম প্রতিটি সারিতে একই মান দেওয়ায় $p \leftrightarrow q \equiv (p \land q) \lor (\neg p \land \neg q)$ — অর্থাৎ এরা **লজিক্যালি ইকুইভ্যালেন্ট**।
+1. **The amount of money held by A, B, and C satisfy A:B = 3:4 and B:C = 5:6. If A gives Tk 5,000 to B, the ratio of their amount becomes 1:2. Find the total amount of money originally held by all three.** *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
 
-**বাইকন্ডিশনালের অর্থ কী**
+   Answer: The total amount of money originally held by A, B, and C is **Tk 88,500**.
 
-   $p \leftrightarrow q$ পড়া হয় *“p যদি এবং কেবল যদি q”*। এটি **সত্য হয় কেবল তখনই যখন $p$ ও $q$-এর সত্যমান এক** — হয় দুটোই সত্য, নয় দুটোই মিথ্যা।
+   Step-by-Step Solution
+   - **Step 1 — Combine the ratios:**
+     - $A : B = 3 : 4 = (3 \times 5) : (4 \times 5) = 15 : 20$
+     - $B : C = 5 : 6 = (5 \times 4) : (6 \times 4) = 20 : 24$
+     - So, $A : B : C = 15 : 20 : 24$.
+   - **Step 2 — Set up the equation:**
+     - Let the original amounts be $A = 15x$, $B = 20x$, and $C = 24x$.
+     - After A gives Tk $5,000$ to B, A has $(15x - 5000)$ and B has $(20x + 5000)$.
+     - Given that their new ratio is $1 : 2$:
+       $$\frac{15x - 5000}{20x + 5000} = \frac{1}{2}$$
+       $$2(15x - 5000) = 20x + 5000$$
+       $$30x - 10000 = 20x + 5000$$
+       $$10x = 15000 \implies x = 1500$$
+   - **Step 3 — Find the original total:**
+     - $\text{Total} = 15x + 20x + 24x = 59x = 59 \times 1500 = \mathbf{\text{Tk } 88,500}$.
 
-   ডান পাশের রাশিটিও ঠিক এই দুটি অবস্থাকেই বর্ণনা করছে: $(p \land q)$ মানে ‘দুটোই সত্য’, আর $(\neg p \land \neg q)$ মানে ‘দুটোই মিথ্যা’। তাই সমতুল্যতা স্বাভাবিক।
+2. **In the group of boys and girls, 4 of girls and 13 of boys are 12 years younger. If the members are girls from total members then what would be the strongest group between 12 years younger or more?** *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 compact it 312 (ET: BIBM)]*
 
-**সত্যক সারণি**
+Answer: *প্রশ্নটির ইংরেজি পাঠ মূল প্রশ্নপত্রেই ভেঙেচুরে ছাপা হয়েছে — “If the members are girls from total members” অংশে কত ভাগ মেয়ে তা বলা নেই, এবং মোট সদস্যসংখ্যাও দেওয়া নেই। তাই নির্দিষ্ট সংখ্যামান বের করা সম্ভব নয়। যতটুকু তথ্য আছে তা থেকে যা বলা যায়, নিচে তা গুছিয়ে দেওয়া হলো।*
 
-| $p$ | $q$ | $p \leftrightarrow q$ | $p \land q$ | $\neg p$ | $\neg q$ | $\neg p \land \neg q$ | $(p \land q) \lor (\neg p \land \neg q)$ |
-|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| T | T | **T** | T | F | F | F | **T** |
-| T | F | **F** | F | F | T | F | **F** |
-| F | T | **F** | F | T | F | F | **F** |
-| F | F | **T** | F | T | T | T | **T** |
+**যা নিশ্চিতভাবে জানা যাচ্ছে**
 
-   তৃতীয় ও শেষ কলাম **চারটি সারিতেই হুবহু এক** (T, F, F, T) — সুতরাং দুটি রাশি লজিক্যালি ইকুইভ্যালেন্ট। (দেখানো হলো)
+```
+12 বছরের কম বয়সী  :  4 জন মেয়ে + 13 জন ছেলে = 17 জন
+12 বছর বা তার বেশি :  N - 17 জন    (N = মোট সদস্য)
+```
 
-**বীজগাণিতিক প্রমাণ (সারণি ছাড়া)**
+**তুলনার সিদ্ধান্ত**
 
-   $$p \leftrightarrow q \equiv (p \to q) \land (q \to p)$$
-   $$\equiv (\neg p \lor q) \land (\neg q \lor p) \qquad [X \to Y \equiv \neg X \lor Y]$$
-   $$\equiv (\neg p \land \neg q) \lor (\neg p \land p) \lor (q \land \neg q) \lor (q \land p) \qquad [\text{বণ্টন}]$$
-   $$\equiv (\neg p \land \neg q) \lor F \lor F \lor (p \land q)$$
-   $$\equiv (p \land q) \lor (\neg p \land \neg q) \qquad \text{(প্রমাণিত)}$$
+| শর্ত | কোন দল বড় |
+|---|---|
+| $N > 34$ | **১২ বছরের বেশি** বয়সীরা |
+| $N = 34$ | দুই দলই সমান (১৭ ও ১৭) |
+| $N < 34$ | **১২ বছরের কম** বয়সীরা (১৭ জন) |
+
+   *কেন ৩৪ গুরুত্বপূর্ণ:* দুই দল সমান হবে যখন $N - 17 = 17$, অর্থাৎ $N = 34$। এই সংখ্যাটিই ভাগরেখা (break-even point)।
+
+**উদাহরণ**
+
+```
+N = 50 হলে : 12 বছরের কম = 17, বেশি = 33  ->  'বেশি' দলটি বড়
+N = 25 হলে : 12 বছরের কম = 17, বেশি =  8  ->  'কম' দলটি বড়
+```
 
 **মনে রাখার মতো বিষয়**
 
-- **‘লজিক্যালি ইকুইভ্যালেন্ট’ মানে** দুটি রাশি **সব সারিতে** এক মান দেয়, অর্থাৎ $p \leftrightarrow q$ রাশিটি নিজেই একটি টটোলজি। একটিমাত্র সারি না মিললেও সমতুল্য নয়।
-- বাইকন্ডিশনালের অন্য দুটি রূপ: $(p \to q) \land (q \to p)$ এবং $\neg(p \oplus q)$ — অর্থাৎ **XOR-এর বিপরীত** (XNOR)।
-- **সতর্কতা:** $p \leftrightarrow q$ **নয়** $(p \land q) \lor (\neg p \lor \neg q)$ — দ্বিতীয় অংশে $\land$-এর বদলে $\lor$ বসালে পুরোটা টটোলজি হয়ে যাবে।
+- এ ধরনের প্রশ্নে সব সময় **ভাগরেখা (break-even) বের করে** তিনটি ক্ষেত্রে ভাগ করে উত্তর লিখুন — তথ্য অসম্পূর্ণ থাকলেও এটিই সবচেয়ে সম্পূর্ণ উত্তর।
+- পরীক্ষায় প্রশ্ন অস্পষ্ট বা অসম্পূর্ণ মনে হলে **নিজের ধরে নেওয়া শর্তটি স্পষ্ট করে লিখে** সমাধান দিন — পরীক্ষক সেটিই দেখতে চান।
 
-2. **(d) Simplify the following expression: $\neg(\neg q \land (\neg p \lor q)) \lor \neg p$.** *[BPSC Assistant Programmer (CSE) 2019 compact it 1132-1134 (ET: N/A)]*
+3. **In the three jars, milk and water are mixed with the ratio 1:2, 2:3, and 3:4. If all are mixed into one jar, what will be the ratio of milk and water?** *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 compact it 312 (ET: BIBM)]*
 
+Answer: The final ratio of milk to water is **122 : 193**.
 
-Answer: The expression simplifies to **T** — it is a **tautology**.
+**The method:** choose a common jar size that divides neatly by every ratio total, convert each jar into actual quantities, then add.
 
-**Step 1 — remove the outer negation with De Morgan's law**
+**Step 1 — pick a convenient jar size**
 
-   $$\neg\big(\neg q \land (\neg p \lor q)\big) \equiv \neg(\neg q) \lor \neg(\neg p \lor q)$$
+```
+ratio totals : 1+2 = 3,  2+3 = 5,  3+4 = 7
+LCM(3, 5, 7) = 105       <- take each jar as 105 units
+```
 
-   *Rule used:* $\neg(X \land Y) \equiv \neg X \lor \neg Y$.
+   Choosing the LCM keeps every quantity a whole number, which avoids fractions completely.
 
-   Now simplify each piece: $\neg(\neg q) \equiv q$ (double negation), and $\neg(\neg p \lor q) \equiv p \land \neg q$ (De Morgan again).
+**Step 2 — split each jar**
 
-   $$\equiv q \lor (p \land \neg q)$$
+| Jar | Ratio | Milk | Water |
+|---|---|---|---|
+| 1 | 1 : 2 | $\frac{1}{3} \times 105 = 35$ | $\frac{2}{3} \times 105 = 70$ |
+| 2 | 2 : 3 | $\frac{2}{5} \times 105 = 42$ | $\frac{3}{5} \times 105 = 63$ |
+| 3 | 3 : 4 | $\frac{3}{7} \times 105 = 45$ | $\frac{4}{7} \times 105 = 60$ |
+| **Total** | | **122** | **193** |
 
-**Step 2 — distribute**
+**Step 3 — the combined ratio**
 
-   $$q \lor (p \land \neg q) \equiv (q \lor p) \land (q \lor \neg q) \qquad [\text{Distributive law}]$$
-   $$\equiv (p \lor q) \land T \qquad [q \lor \neg q \equiv T]$$
-   $$\equiv p \lor q \qquad [\text{Identity law}]$$
+   $$\text{Milk} : \text{Water} = 122 : 193$$
 
-**Step 3 — bring back the outer $\lor \neg p$**
+   Check whether it reduces: $122 = 2 \times 61$ and $193$ is a prime number, so they share no common factor. The ratio is already in **lowest terms**.
 
-   $$(p \lor q) \lor \neg p \equiv (p \lor \neg p) \lor q \qquad [\text{Commutative + Associative}]$$
-   $$\equiv T \lor q \equiv \mathbf{T} \qquad [\text{Negation + Domination law}]$$
-
-**Verification by truth table**
-
-| $p$ | $q$ | $\neg q$ | $\neg p \lor q$ | $\neg q \land (\neg p \lor q)$ | $\neg(\dots)$ | $\neg p$ | **Final** |
-|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| T | T | F | T | F | T | F | **T** |
-| T | F | T | F | F | T | F | **T** |
-| F | T | F | T | F | T | T | **T** |
-| F | F | T | T | T | F | T | **T** |
-
-   Every row gives **T**, confirming the algebra.
+**Check:** $122 + 193 = 315 = 3 \times 105$ — the total liquid equals three full jars, as it must.
 
 **Points to note**
 
-- **The laws used, in order:** De Morgan → Double Negation → Distributive → Negation ($q \lor \neg q \equiv T$) → Identity ($X \land T \equiv X$) → Domination ($T \lor X \equiv T$).
-- **A shortcut worth spotting:** the whole expression has the shape $X \lor \neg p$. In the one row where $\neg p$ is false ($p = T$), you only need to check $X$ — and $X$ turns out to be true there. That alone proves the tautology.
-- **Common mistake:** applying De Morgan to only one part of the bracket, or forgetting that $\neg(\neg p \lor q)$ becomes $p \land \neg q$ — **both** the sign and the connective must flip.
+- **The crucial assumption:** the three jars are of **equal capacity**. The question does not say so explicitly, but it is the standard reading. If the jars had different sizes, the answer would change completely.
+- **Never average the ratios.** Adding $\frac13 + \frac25 + \frac37$ and dividing by 3 only works when the jars are equal — and even then you must convert back to a ratio carefully. Converting to actual quantities first is safer and always works.
+- Milk is roughly $\frac{122}{315} \approx 38.7\%$ of the mixture.
+- **Where the LCM trick helps most:** any "mix several ratios" problem. Pick the LCM of the ratio totals and all fractions disappear.
 
-3. **What is tautology? Write an example of a tautology.** *[WZPDCL Assistant Engineer (CSE) 2019 compact it 1150 (ET: KUET)]*
+4. **Math : Gold purity** *[Combined Bank Assistant Programmer 09.02.2024 compact it 299 (ET: BIBM)]*
 
+Answer: *প্রশ্নে কেবল “Math: Gold purity” লেখা আছে; নির্দিষ্ট সমস্যাটি সংগ্রহ করা যায়নি। তাই সোনার বিশুদ্ধতা ও মিশ্রণ সংক্রান্ত যে হিসাবগুলো ব্যাংক পরীক্ষায় আসে, সেগুলো উদাহরণসহ নিচে দেওয়া হলো।*
 
-Answer: A **tautology** is a compound proposition that is **true for every possible combination of truth values** of its variables. Its truth does not depend on the facts of the world — it is guaranteed by its logical form alone.
+**ক্যারেট (Karat) কী**
 
-**Example — the Law of Excluded Middle: $p \lor \neg p$**
+   সোনার বিশুদ্ধতা মাপা হয় **ক্যারেটে**, যেখানে **২৪ ক্যারেট = ১০০% খাঁটি সোনা**। অর্থাৎ ক্যারেট মানে **২৪ ভাগের কত ভাগ সোনা**।
 
-| $p$ | $\neg p$ | $p \lor \neg p$ |
-|:---:|:---:|:---:|
-| T | F | **T** |
-| F | T | **T** |
+   $$\text{বিশুদ্ধতা (\%)} = \frac{\text{ক্যারেট}}{24} \times 100\%$$
 
-   Whatever $p$ is, either $p$ is true or its negation is — so the disjunction can never fail. In plain words: *"It is raining or it is not raining"* is true no matter the weather.
-
-**The three categories — know all of them together**
-
-| Type | Final column | Example |
+| ক্যারেট | সোনার পরিমাণ | সোনা : খাদ |
 |---|---|---|
-| **Tautology** | **T** in every row | $p \lor \neg p$ |
-| **Contradiction** | **F** in every row | $p \land \neg p$ |
-| **Contingency** | a mix of T and F | $p \land q$ |
+| **24K** | $\frac{24}{24} = 100\%$ | বিশুদ্ধ |
+| **22K** | $\frac{22}{24} = 91.67\%$ | $11 : 1$ |
+| **21K** | $\frac{21}{24} = 87.5\%$ | $7 : 1$ |
+| **18K** | $\frac{18}{24} = 75\%$ | $3 : 1$ |
+| **14K** | $\frac{14}{24} = 58.33\%$ | $7 : 5$ |
 
-**More tautologies worth memorising**
+**মিশ্রণের নিয়ম — অ্যালিগেশন (Rule of Alligation)**
 
-```
-p -> p                                  (identity)
-(p ^ q) -> p                            (simplification)
-p -> (p v q)                            (addition)
-[(p -> q) ^ p] -> q                     (modus ponens)
-[(p -> q) ^ ~q] -> ~p                   (modus tollens)
-[(p -> q) ^ (q -> r)] -> (p -> r)       (hypothetical syllogism)
-```
-
-**Points to note**
-
-- **Why tautologies matter:** every valid rule of inference is a tautology, so they are the backbone of mathematical proof. In computing they also matter practically — if part of a circuit's logic is a tautology, that part can be replaced by a constant 1 and removed, which is how Boolean simplification shrinks hardware.
-- **$X$ is a tautology if and only if $\neg X$ is a contradiction.** The two ideas are mirror images.
-- **Two expressions are logically equivalent** exactly when $X \leftrightarrow Y$ is a tautology.
-- **How to test:** build a truth table of $2^n$ rows, or simplify algebraically until it reduces to $T$.
-
-4. **What is tautology? A statement like $[(A \rightarrow B) \land A] \rightarrow A$ was given and said to prove it is a tautology by using truth table.** *[Bangladesh Bank Assistant Programmer 2016 compact it 1264 (ET: N/A)]*
-
-
-Answer: A **tautology** is a propositional formula that evaluates to **True under every possible truth assignment**. The given statement $[(A \to B) \land A] \to A$ is a tautology, as the truth table proves.
-
-**Truth table**
-
-| $A$ | $B$ | $A \to B$ | $(A \to B) \land A$ | $[(A \to B) \land A] \to A$ |
-|:---:|:---:|:---:|:---:|:---:|
-| T | T | T | T | **T** |
-| T | F | F | F | **T** |
-| F | T | T | F | **T** |
-| F | F | T | F | **T** |
-
-   The final column is **T** in all four rows, so the statement is a **tautology**. (Proved)
-
-**How each column was built**
+   $K_1$ ও $K_2$ ক্যারেটের দুই ধরনের সোনা মিশিয়ে $K_m$ ক্যারেট পেতে হলে ওজনের অনুপাত:
+   $$\frac{W_1}{W_2} = \frac{K_2 - K_m}{K_m - K_1}$$
 
 ```
-A -> B                : false only when A = T and B = F
-(A -> B) ^ A          : AND - true only when both parts are true
-[(A->B) ^ A] -> A     : implication - false only if the left side is T and A is F
+   K1 (নিচু)                    K2 (উঁচু)
+        \                        /
+            \      Km       /
+        (K2 - Km)  :  (Km - K1)
 ```
 
-**Why it is a tautology without any table**
+**উদাহরণ ১ — ১৮K ও ২৪K মিশিয়ে ২২K**
 
-   Look at the shape: $(X \land A) \to A$. Whenever the left-hand side $X \land A$ is true, $A$ must itself be true — it is one of the two conjuncts. So the case "left true, right false" can never arise, and an implication is false **only** in that case. Hence the formula is always true.
+```
+W1 : W2 = (24 - 22) : (22 - 18) = 2 : 4 = 1 : 2
+অর্থাৎ 1 ভাগ 18K সোনার সঙ্গে 2 ভাগ 24K সোনা মেশাতে হবে।
 
-**An important warning about this question**
+যাচাই (3 গ্রাম মিশ্রণ : 1 গ্রাম 18K + 2 গ্রাম 24K) :
+   খাঁটি সোনা = 1 x (18/24) + 2 x (24/24) = 0.75 + 2 = 2.75 গ্রাম
+   বিশুদ্ধতা  = 2.75 / 3 = 0.9167 = 91.67% = 22K
+```
 
-   The statement $[(A \to B) \land A] \to A$ is a tautology, but it is a **trivial** one. The famous rule of inference, **Modus Ponens**, is
-   $$[(A \to B) \land A] \to \mathbf{B}$$
-   with $B$ on the right, not $A$. Many question papers print this exercise with $A$ by mistake. **Both versions are tautologies**, but only the $B$ version is a useful inference rule. Its table:
+**উদাহরণ ২ — ২২K সোনার গয়নায় খাদের পরিমাণ**
 
-| $A$ | $B$ | $A \to B$ | $(A \to B) \land A$ | $[(A \to B) \land A] \to B$ |
-|:---:|:---:|:---:|:---:|:---:|
-| T | T | T | T | **T** |
-| T | F | F | F | **T** |
-| F | T | T | F | **T** |
-| F | F | T | F | **T** |
+```
+40 গ্রাম 22K গয়নায় -
+   খাঁটি সোনা = 40 x 22/24 = 36.67 গ্রাম
+   খাদ (alloy) = 40 - 36.67 = 3.33 গ্রাম
+```
 
-**Points to note**
+**মনে রাখার মতো বিষয়**
 
-- **$2^n$ rows** for $n$ variables — two variables means four rows, and the rows should be written in a fixed order (TT, TF, FT, FF) so nothing is missed.
-- **Implication is false in exactly one case:** True $\to$ False. Memorising that single fact makes most of these tables quick.
+- **‘ক্যারেট’ (Karat/K) সোনার বিশুদ্ধতা**, আর **‘ক্যারাট’ (Carat/ct) হীরার ওজন** (১ ক্যারাট = ২০০ মিলিগ্রাম) — শব্দ দুটি গুলিয়ে ফেলা চলবে না।
+- **গয়নায় ২৪K ব্যবহার হয় না**, কারণ খাঁটি সোনা অত্যন্ত নরম; শক্ত করতে তামা-রুপা মেশানো হয়।
+- অ্যালিগেশন কেবল সোনায় নয় — দুধ-পানি, দুই দামের চাল, দুই হারের সুদ — সব মিশ্রণেই একই নিয়মে খাটে।
 
-5. **Given a propositional logic expression, determine whether it is a tautology, contradiction, or contingency. Show the result using a truth table.** *[ICB Securities Trading Company Limited Assistant Programmer 27.06.2026 debug it (ET: N/A)]*
+### Time & Work (2)
 
+#### Previous Year Questions (2)
+
+1. **Pipe A can fill a tank in 10 hours and pipe B in 15 hours. Pipe C can empty the full tank in 12 hours. If all three are opened together, how long will it take to fill the tank?** *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
+
+   Answer: It will take **12 hours** to fill the tank if all three pipes are opened together.
+
+   Step-by-Step Solution
+   - Part of the tank filled by Pipe A in $1$ hour $= \frac{1}{10}$
+   - Part of the tank filled by Pipe B in $1$ hour $= \frac{1}{15}$
+   - Part of the tank emptied by Pipe C in $1$ hour $= \frac{1}{12}$
+
+   When all three pipes are open together, the net part filled in $1$ hour is:
+   $$\frac{1}{10} + \frac{1}{15} - \frac{1}{12} = \frac{6 + 4 - 5}{60} = \frac{5}{60} = \frac{1}{12}$$
+
+   Since $\frac{1}{12}$ of the tank fills in $1$ hour, the full tank will be filled in **12 hours**.
+
+2. **১২ জন লোক একটি কাজ ৯ দিনে করতে পারে। একই হারে কাজ করলে ১৮ জনে কাজটি কত দিনে করতে পারবে?** *[BWMRI Assistant Maintenance Engineer 2022 compact it 736 (ET: N/A)]*
+
+Answer: ১৮ জন লোক কাজটি **৬ দিনে** শেষ করতে পারবে।
+
+**মূল ধারণা — ব্যস্তানুপাত (inverse proportion)**
+
+   লোক বাড়লে সময় কমে। কিন্তু কাজের **মোট পরিমাণ** বদলায় না। কাজকে মাপা হয় **‘লোক-দিন’ (man-days)** এককে:
+   $$\text{মোট কাজ} = \text{লোকসংখ্যা} \times \text{দিন}$$
+
+**ধাপে ধাপে সমাধান**
+
+```
+মোট কাজ = 12 জন x 9 দিন = 108 লোক-দিন
+
+একই কাজ 18 জনে করলে :
+   18 x D = 108
+   D = 108 / 18 = 6 দিন
+```
+
+   সূত্র আকারে:
+   $$M_1 D_1 = M_2 D_2 \implies 12 \times 9 = 18 \times D_2 \implies D_2 = \mathbf{6} \text{ দিন}$$
+
+**অনুপাত দিয়েও দেখা যায়**
+
+```
+লোক বেড়েছে  : 12 -> 18, অর্থাৎ 3/2 গুণ
+সময় কমবে    : 9 x (2/3) = 6 দিন
+```
+
+   লক্ষ্য করুন — লোকের অনুপাত ছিল $12 : 18 = 2 : 3$, আর সময়ের অনুপাত হলো তার **উল্টো** $3 : 2$, অর্থাৎ $9 : 6$।
+
+**মনে রাখার মতো বিষয়**
+
+- **বিস্তৃত সূত্র:** $\dfrac{M_1 D_1 H_1}{W_1} = \dfrac{M_2 D_2 H_2}{W_2}$ — যেখানে $H$ দৈনিক কর্মঘণ্টা ও $W$ কাজের পরিমাণ। প্রশ্নে ঘণ্টা বা কাজের পরিমাণ বদলালে এই রূপটি লাগবে।
+- **সাধারণ ভুল:** সমানুপাতে ভেবে $\frac{18 \times 9}{12} = 13.5$ দিন লিখে ফেলা। লোক বাড়লে সময় **কমবে**, বাড়বে না — উত্তর লেখার আগে এটুকু যাচাই করে নিন।
+- **একক কাজের পদ্ধতি:** ১ জনের ১ দিনের কাজ $= \frac{1}{108}$ অংশ; ১৮ জনের ১ দিনের কাজ $= \frac{18}{108} = \frac16$ অংশ; তাই পুরো কাজ শেষ হতে ৬ দিন।
+
+## Propositional Logic & Logical Equivalence (5)
+
+### Previous Year Questions (5)
+
+1. **Given a propositional logic expression, determine whether it is a tautology, contradiction, or contingency. Show the result using a truth table.** *[ICB Securities Trading Company Limited Assistant Programmer 27.06.2026 debug it (ET: N/A)]*
 
 Answer: Build the truth table for the whole expression, then read the **final column**:
 
@@ -3372,218 +3396,188 @@ Classify  (p -> q) ^ (p ^ ~q)
 - **A single row decides a lot:** finding one **F** rules out a tautology; finding one **T** rules out a contradiction. If you find both, it is a contingency and you can stop.
 - **Mirror rule:** $X$ is a contradiction exactly when $\neg X$ is a tautology.
 
-## Ratio, Proportion & Mixtures (6)
+2. **(খ) দেখান যে, p ↔ q এবং (p ∧ q) ∨ (¬p ∧ ¬q) logically equivalent.** *[প্রাসঙ্গিক টেকনিক্যাল, বিষয় কোড: ১০৫, মান: ৮০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
 
-### Ratio, Proportion & Mixtures (4)
+Answer: সত্যক সারণির দুটি কলাম প্রতিটি সারিতে একই মান দেওয়ায় $p \leftrightarrow q \equiv (p \land q) \lor (\neg p \land \neg q)$ — অর্থাৎ এরা **লজিক্যালি ইকুইভ্যালেন্ট**।
 
-1. **Math : Gold purity** *[Combined Bank Assistant Programmer 09.02.2024 compact it 299 (ET: BIBM)]*
+**বাইকন্ডিশনালের অর্থ কী**
 
+   $p \leftrightarrow q$ পড়া হয় *“p যদি এবং কেবল যদি q”*। এটি **সত্য হয় কেবল তখনই যখন $p$ ও $q$-এর সত্যমান এক** — হয় দুটোই সত্য, নয় দুটোই মিথ্যা।
 
-Answer: *প্রশ্নে কেবল “Math: Gold purity” লেখা আছে; নির্দিষ্ট সমস্যাটি সংগ্রহ করা যায়নি। তাই সোনার বিশুদ্ধতা ও মিশ্রণ সংক্রান্ত যে হিসাবগুলো ব্যাংক পরীক্ষায় আসে, সেগুলো উদাহরণসহ নিচে দেওয়া হলো।*
+   ডান পাশের রাশিটিও ঠিক এই দুটি অবস্থাকেই বর্ণনা করছে: $(p \land q)$ মানে ‘দুটোই সত্য’, আর $(\neg p \land \neg q)$ মানে ‘দুটোই মিথ্যা’। তাই সমতুল্যতা স্বাভাবিক।
 
-**ক্যারেট (Karat) কী**
+**সত্যক সারণি**
 
-   সোনার বিশুদ্ধতা মাপা হয় **ক্যারেটে**, যেখানে **২৪ ক্যারেট = ১০০% খাঁটি সোনা**। অর্থাৎ ক্যারেট মানে **২৪ ভাগের কত ভাগ সোনা**।
+| $p$ | $q$ | $p \leftrightarrow q$ | $p \land q$ | $\neg p$ | $\neg q$ | $\neg p \land \neg q$ | $(p \land q) \lor (\neg p \land \neg q)$ |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| T | T | **T** | T | F | F | F | **T** |
+| T | F | **F** | F | F | T | F | **F** |
+| F | T | **F** | F | T | F | F | **F** |
+| F | F | **T** | F | T | T | T | **T** |
 
-   $$\text{বিশুদ্ধতা (\%)} = \frac{\text{ক্যারেট}}{24} \times 100\%$$
+   তৃতীয় ও শেষ কলাম **চারটি সারিতেই হুবহু এক** (T, F, F, T) — সুতরাং দুটি রাশি লজিক্যালি ইকুইভ্যালেন্ট। (দেখানো হলো)
 
-| ক্যারেট | সোনার পরিমাণ | সোনা : খাদ |
-|---|---|---|
-| **24K** | $\frac{24}{24} = 100\%$ | বিশুদ্ধ |
-| **22K** | $\frac{22}{24} = 91.67\%$ | $11 : 1$ |
-| **21K** | $\frac{21}{24} = 87.5\%$ | $7 : 1$ |
-| **18K** | $\frac{18}{24} = 75\%$ | $3 : 1$ |
-| **14K** | $\frac{14}{24} = 58.33\%$ | $7 : 5$ |
+**বীজগাণিতিক প্রমাণ (সারণি ছাড়া)**
 
-**মিশ্রণের নিয়ম — অ্যালিগেশন (Rule of Alligation)**
-
-   $K_1$ ও $K_2$ ক্যারেটের দুই ধরনের সোনা মিশিয়ে $K_m$ ক্যারেট পেতে হলে ওজনের অনুপাত:
-   $$\frac{W_1}{W_2} = \frac{K_2 - K_m}{K_m - K_1}$$
-
-```
-   K1 (নিচু)                    K2 (উঁচু)
-        \                        /
-            \      Km       /
-        (K2 - Km)  :  (Km - K1)
-```
-
-**উদাহরণ ১ — ১৮K ও ২৪K মিশিয়ে ২২K**
-
-```
-W1 : W2 = (24 - 22) : (22 - 18) = 2 : 4 = 1 : 2
-অর্থাৎ 1 ভাগ 18K সোনার সঙ্গে 2 ভাগ 24K সোনা মেশাতে হবে।
-
-যাচাই (3 গ্রাম মিশ্রণ : 1 গ্রাম 18K + 2 গ্রাম 24K) :
-   খাঁটি সোনা = 1 x (18/24) + 2 x (24/24) = 0.75 + 2 = 2.75 গ্রাম
-   বিশুদ্ধতা  = 2.75 / 3 = 0.9167 = 91.67% = 22K
-```
-
-**উদাহরণ ২ — ২২K সোনার গয়নায় খাদের পরিমাণ**
-
-```
-40 গ্রাম 22K গয়নায় -
-   খাঁটি সোনা = 40 x 22/24 = 36.67 গ্রাম
-   খাদ (alloy) = 40 - 36.67 = 3.33 গ্রাম
-```
+   $$p \leftrightarrow q \equiv (p \to q) \land (q \to p)$$
+   $$\equiv (\neg p \lor q) \land (\neg q \lor p) \qquad [X \to Y \equiv \neg X \lor Y]$$
+   $$\equiv (\neg p \land \neg q) \lor (\neg p \land p) \lor (q \land \neg q) \lor (q \land p) \qquad [\text{বণ্টন}]$$
+   $$\equiv (\neg p \land \neg q) \lor F \lor F \lor (p \land q)$$
+   $$\equiv (p \land q) \lor (\neg p \land \neg q) \qquad \text{(প্রমাণিত)}$$
 
 **মনে রাখার মতো বিষয়**
 
-- **‘ক্যারেট’ (Karat/K) সোনার বিশুদ্ধতা**, আর **‘ক্যারাট’ (Carat/ct) হীরার ওজন** (১ ক্যারাট = ২০০ মিলিগ্রাম) — শব্দ দুটি গুলিয়ে ফেলা চলবে না।
-- **গয়নায় ২৪K ব্যবহার হয় না**, কারণ খাঁটি সোনা অত্যন্ত নরম; শক্ত করতে তামা-রুপা মেশানো হয়।
-- অ্যালিগেশন কেবল সোনায় নয় — দুধ-পানি, দুই দামের চাল, দুই হারের সুদ — সব মিশ্রণেই একই নিয়মে খাটে।
+- **‘লজিক্যালি ইকুইভ্যালেন্ট’ মানে** দুটি রাশি **সব সারিতে** এক মান দেয়, অর্থাৎ $p \leftrightarrow q$ রাশিটি নিজেই একটি টটোলজি। একটিমাত্র সারি না মিললেও সমতুল্য নয়।
+- বাইকন্ডিশনালের অন্য দুটি রূপ: $(p \to q) \land (q \to p)$ এবং $\neg(p \oplus q)$ — অর্থাৎ **XOR-এর বিপরীত** (XNOR)।
+- **সতর্কতা:** $p \leftrightarrow q$ **নয়** $(p \land q) \lor (\neg p \lor \neg q)$ — দ্বিতীয় অংশে $\land$-এর বদলে $\lor$ বসালে পুরোটা টটোলজি হয়ে যাবে।
 
-2. **In the group of boys and girls, 4 of girls and 13 of boys are 12 years younger. If the members are girls from total members then what would be the strongest group between 12 years younger or more?** *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 compact it 312 (ET: BIBM)]*
+3. **(d) Simplify the following expression: $\neg(\neg q \land (\neg p \lor q)) \lor \neg p$.** *[BPSC Assistant Programmer (CSE) 2019 compact it 1132-1134 (ET: N/A)]*
 
+Answer: The expression simplifies to **T** — it is a **tautology**.
 
-Answer: *প্রশ্নটির ইংরেজি পাঠ মূল প্রশ্নপত্রেই ভেঙেচুরে ছাপা হয়েছে — “If the members are girls from total members” অংশে কত ভাগ মেয়ে তা বলা নেই, এবং মোট সদস্যসংখ্যাও দেওয়া নেই। তাই নির্দিষ্ট সংখ্যামান বের করা সম্ভব নয়। যতটুকু তথ্য আছে তা থেকে যা বলা যায়, নিচে তা গুছিয়ে দেওয়া হলো।*
+**Step 1 — remove the outer negation with De Morgan's law**
 
-**যা নিশ্চিতভাবে জানা যাচ্ছে**
+   $$\neg\big(\neg q \land (\neg p \lor q)\big) \equiv \neg(\neg q) \lor \neg(\neg p \lor q)$$
 
-```
-12 বছরের কম বয়সী  :  4 জন মেয়ে + 13 জন ছেলে = 17 জন
-12 বছর বা তার বেশি :  N - 17 জন    (N = মোট সদস্য)
-```
+   *Rule used:* $\neg(X \land Y) \equiv \neg X \lor \neg Y$.
 
-**তুলনার সিদ্ধান্ত**
+   Now simplify each piece: $\neg(\neg q) \equiv q$ (double negation), and $\neg(\neg p \lor q) \equiv p \land \neg q$ (De Morgan again).
 
-| শর্ত | কোন দল বড় |
-|---|---|
-| $N > 34$ | **১২ বছরের বেশি** বয়সীরা |
-| $N = 34$ | দুই দলই সমান (১৭ ও ১৭) |
-| $N < 34$ | **১২ বছরের কম** বয়সীরা (১৭ জন) |
+   $$\equiv q \lor (p \land \neg q)$$
 
-   *কেন ৩৪ গুরুত্বপূর্ণ:* দুই দল সমান হবে যখন $N - 17 = 17$, অর্থাৎ $N = 34$। এই সংখ্যাটিই ভাগরেখা (break-even point)।
+**Step 2 — distribute**
 
-**উদাহরণ**
+   $$q \lor (p \land \neg q) \equiv (q \lor p) \land (q \lor \neg q) \qquad [\text{Distributive law}]$$
+   $$\equiv (p \lor q) \land T \qquad [q \lor \neg q \equiv T]$$
+   $$\equiv p \lor q \qquad [\text{Identity law}]$$
 
-```
-N = 50 হলে : 12 বছরের কম = 17, বেশি = 33  ->  'বেশি' দলটি বড়
-N = 25 হলে : 12 বছরের কম = 17, বেশি =  8  ->  'কম' দলটি বড়
-```
+**Step 3 — bring back the outer $\lor \neg p$**
 
-**মনে রাখার মতো বিষয়**
+   $$(p \lor q) \lor \neg p \equiv (p \lor \neg p) \lor q \qquad [\text{Commutative + Associative}]$$
+   $$\equiv T \lor q \equiv \mathbf{T} \qquad [\text{Negation + Domination law}]$$
 
-- এ ধরনের প্রশ্নে সব সময় **ভাগরেখা (break-even) বের করে** তিনটি ক্ষেত্রে ভাগ করে উত্তর লিখুন — তথ্য অসম্পূর্ণ থাকলেও এটিই সবচেয়ে সম্পূর্ণ উত্তর।
-- পরীক্ষায় প্রশ্ন অস্পষ্ট বা অসম্পূর্ণ মনে হলে **নিজের ধরে নেওয়া শর্তটি স্পষ্ট করে লিখে** সমাধান দিন — পরীক্ষক সেটিই দেখতে চান।
+**Verification by truth table**
 
-3. **In the three jars, milk and water are mixed with the ratio 1:2, 2:3, and 3:4. If all are mixed into one jar, what will be the ratio of milk and water?** *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 compact it 312 (ET: BIBM)]*
+| $p$ | $q$ | $\neg q$ | $\neg p \lor q$ | $\neg q \land (\neg p \lor q)$ | $\neg(\dots)$ | $\neg p$ | **Final** |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| T | T | F | T | F | T | F | **T** |
+| T | F | T | F | F | T | F | **T** |
+| F | T | F | T | F | T | T | **T** |
+| F | F | T | T | T | F | T | **T** |
 
-
-Answer: The final ratio of milk to water is **122 : 193**.
-
-**The method:** choose a common jar size that divides neatly by every ratio total, convert each jar into actual quantities, then add.
-
-**Step 1 — pick a convenient jar size**
-
-```
-ratio totals : 1+2 = 3,  2+3 = 5,  3+4 = 7
-LCM(3, 5, 7) = 105       <- take each jar as 105 units
-```
-
-   Choosing the LCM keeps every quantity a whole number, which avoids fractions completely.
-
-**Step 2 — split each jar**
-
-| Jar | Ratio | Milk | Water |
-|---|---|---|---|
-| 1 | 1 : 2 | $\frac{1}{3} \times 105 = 35$ | $\frac{2}{3} \times 105 = 70$ |
-| 2 | 2 : 3 | $\frac{2}{5} \times 105 = 42$ | $\frac{3}{5} \times 105 = 63$ |
-| 3 | 3 : 4 | $\frac{3}{7} \times 105 = 45$ | $\frac{4}{7} \times 105 = 60$ |
-| **Total** | | **122** | **193** |
-
-**Step 3 — the combined ratio**
-
-   $$\text{Milk} : \text{Water} = 122 : 193$$
-
-   Check whether it reduces: $122 = 2 \times 61$ and $193$ is a prime number, so they share no common factor. The ratio is already in **lowest terms**.
-
-**Check:** $122 + 193 = 315 = 3 \times 105$ — the total liquid equals three full jars, as it must.
+   Every row gives **T**, confirming the algebra.
 
 **Points to note**
 
-- **The crucial assumption:** the three jars are of **equal capacity**. The question does not say so explicitly, but it is the standard reading. If the jars had different sizes, the answer would change completely.
-- **Never average the ratios.** Adding $\frac13 + \frac25 + \frac37$ and dividing by 3 only works when the jars are equal — and even then you must convert back to a ratio carefully. Converting to actual quantities first is safer and always works.
-- Milk is roughly $\frac{122}{315} \approx 38.7\%$ of the mixture.
-- **Where the LCM trick helps most:** any "mix several ratios" problem. Pick the LCM of the ratio totals and all fractions disappear.
+- **The laws used, in order:** De Morgan → Double Negation → Distributive → Negation ($q \lor \neg q \equiv T$) → Identity ($X \land T \equiv X$) → Domination ($T \lor X \equiv T$).
+- **A shortcut worth spotting:** the whole expression has the shape $X \lor \neg p$. In the one row where $\neg p$ is false ($p = T$), you only need to check $X$ — and $X$ turns out to be true there. That alone proves the tautology.
+- **Common mistake:** applying De Morgan to only one part of the bracket, or forgetting that $\neg(\neg p \lor q)$ becomes $p \land \neg q$ — **both** the sign and the connective must flip.
 
-4. **The amount of money held by A, B, and C satisfy A:B = 3:4 and B:C = 5:6. If A gives Tk 5,000 to B, the ratio of their amount becomes 1:2. Find the total amount of money originally held by all three.** *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
+4. **What is tautology? Write an example of a tautology.** *[WZPDCL Assistant Engineer (CSE) 2019 compact it 1150 (ET: KUET)]*
 
-   Answer: The total amount of money originally held by A, B, and C is **Tk 88,500**.
+Answer: A **tautology** is a compound proposition that is **true for every possible combination of truth values** of its variables. Its truth does not depend on the facts of the world — it is guaranteed by its logical form alone.
 
-   Step-by-Step Solution
-   - **Step 1 — Combine the ratios:**
-     - $A : B = 3 : 4 = (3 \times 5) : (4 \times 5) = 15 : 20$
-     - $B : C = 5 : 6 = (5 \times 4) : (6 \times 4) = 20 : 24$
-     - So, $A : B : C = 15 : 20 : 24$.
-   - **Step 2 — Set up the equation:**
-     - Let the original amounts be $A = 15x$, $B = 20x$, and $C = 24x$.
-     - After A gives Tk $5,000$ to B, A has $(15x - 5000)$ and B has $(20x + 5000)$.
-     - Given that their new ratio is $1 : 2$:
-       $$\frac{15x - 5000}{20x + 5000} = \frac{1}{2}$$
-       $$2(15x - 5000) = 20x + 5000$$
-       $$30x - 10000 = 20x + 5000$$
-       $$10x = 15000 \implies x = 1500$$
-   - **Step 3 — Find the original total:**
-     - $\text{Total} = 15x + 20x + 24x = 59x = 59 \times 1500 = \mathbf{\text{Tk } 88,500}$.
+**Example — the Law of Excluded Middle: $p \lor \neg p$**
 
-### Time & Work (2)
+| $p$ | $\neg p$ | $p \lor \neg p$ |
+|:---:|:---:|:---:|
+| T | F | **T** |
+| F | T | **T** |
 
-1. **১২ জন লোক একটি কাজ ৯ দিনে করতে পারে। একই হারে কাজ করলে ১৮ জনে কাজটি কত দিনে করতে পারবে?** *[BWMRI Assistant Maintenance Engineer 2022 compact it 736 (ET: N/A)]*
+   Whatever $p$ is, either $p$ is true or its negation is — so the disjunction can never fail. In plain words: *"It is raining or it is not raining"* is true no matter the weather.
 
+**The three categories — know all of them together**
 
-Answer: ১৮ জন লোক কাজটি **৬ দিনে** শেষ করতে পারবে।
+| Type | Final column | Example |
+|---|---|---|
+| **Tautology** | **T** in every row | $p \lor \neg p$ |
+| **Contradiction** | **F** in every row | $p \land \neg p$ |
+| **Contingency** | a mix of T and F | $p \land q$ |
 
-**মূল ধারণা — ব্যস্তানুপাত (inverse proportion)**
-
-   লোক বাড়লে সময় কমে। কিন্তু কাজের **মোট পরিমাণ** বদলায় না। কাজকে মাপা হয় **‘লোক-দিন’ (man-days)** এককে:
-   $$\text{মোট কাজ} = \text{লোকসংখ্যা} \times \text{দিন}$$
-
-**ধাপে ধাপে সমাধান**
+**More tautologies worth memorising**
 
 ```
-মোট কাজ = 12 জন x 9 দিন = 108 লোক-দিন
-
-একই কাজ 18 জনে করলে :
-   18 x D = 108
-   D = 108 / 18 = 6 দিন
+p -> p                                  (identity)
+(p ^ q) -> p                            (simplification)
+p -> (p v q)                            (addition)
+[(p -> q) ^ p] -> q                     (modus ponens)
+[(p -> q) ^ ~q] -> ~p                   (modus tollens)
+[(p -> q) ^ (q -> r)] -> (p -> r)       (hypothetical syllogism)
 ```
 
-   সূত্র আকারে:
-   $$M_1 D_1 = M_2 D_2 \implies 12 \times 9 = 18 \times D_2 \implies D_2 = \mathbf{6} \text{ দিন}$$
+**Points to note**
 
-**অনুপাত দিয়েও দেখা যায়**
+- **Why tautologies matter:** every valid rule of inference is a tautology, so they are the backbone of mathematical proof. In computing they also matter practically — if part of a circuit's logic is a tautology, that part can be replaced by a constant 1 and removed, which is how Boolean simplification shrinks hardware.
+- **$X$ is a tautology if and only if $\neg X$ is a contradiction.** The two ideas are mirror images.
+- **Two expressions are logically equivalent** exactly when $X \leftrightarrow Y$ is a tautology.
+- **How to test:** build a truth table of $2^n$ rows, or simplify algebraically until it reduces to $T$.
+
+5. **What is tautology? A statement like $[(A \rightarrow B) \land A] \rightarrow A$ was given and said to prove it is a tautology by using truth table.** *[Bangladesh Bank Assistant Programmer 2016 compact it 1264 (ET: N/A)]*
+
+Answer: A **tautology** is a propositional formula that evaluates to **True under every possible truth assignment**. The given statement $[(A \to B) \land A] \to A$ is a tautology, as the truth table proves.
+
+**Truth table**
+
+| $A$ | $B$ | $A \to B$ | $(A \to B) \land A$ | $[(A \to B) \land A] \to A$ |
+|:---:|:---:|:---:|:---:|:---:|
+| T | T | T | T | **T** |
+| T | F | F | F | **T** |
+| F | T | T | F | **T** |
+| F | F | T | F | **T** |
+
+   The final column is **T** in all four rows, so the statement is a **tautology**. (Proved)
+
+**How each column was built**
 
 ```
-লোক বেড়েছে  : 12 -> 18, অর্থাৎ 3/2 গুণ
-সময় কমবে    : 9 x (2/3) = 6 দিন
+A -> B                : false only when A = T and B = F
+(A -> B) ^ A          : AND - true only when both parts are true
+[(A->B) ^ A] -> A     : implication - false only if the left side is T and A is F
 ```
 
-   লক্ষ্য করুন — লোকের অনুপাত ছিল $12 : 18 = 2 : 3$, আর সময়ের অনুপাত হলো তার **উল্টো** $3 : 2$, অর্থাৎ $9 : 6$।
+**Why it is a tautology without any table**
 
-**মনে রাখার মতো বিষয়**
+   Look at the shape: $(X \land A) \to A$. Whenever the left-hand side $X \land A$ is true, $A$ must itself be true — it is one of the two conjuncts. So the case "left true, right false" can never arise, and an implication is false **only** in that case. Hence the formula is always true.
 
-- **বিস্তৃত সূত্র:** $\dfrac{M_1 D_1 H_1}{W_1} = \dfrac{M_2 D_2 H_2}{W_2}$ — যেখানে $H$ দৈনিক কর্মঘণ্টা ও $W$ কাজের পরিমাণ। প্রশ্নে ঘণ্টা বা কাজের পরিমাণ বদলালে এই রূপটি লাগবে।
-- **সাধারণ ভুল:** সমানুপাতে ভেবে $\frac{18 \times 9}{12} = 13.5$ দিন লিখে ফেলা। লোক বাড়লে সময় **কমবে**, বাড়বে না — উত্তর লেখার আগে এটুকু যাচাই করে নিন।
-- **একক কাজের পদ্ধতি:** ১ জনের ১ দিনের কাজ $= \frac{1}{108}$ অংশ; ১৮ জনের ১ দিনের কাজ $= \frac{18}{108} = \frac16$ অংশ; তাই পুরো কাজ শেষ হতে ৬ দিন।
+**An important warning about this question**
 
-2. **Pipe A can fill a tank in 10 hours and pipe B in 15 hours. Pipe C can empty the full tank in 12 hours. If all three are opened together, how long will it take to fill the tank?** *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
+   The statement $[(A \to B) \land A] \to A$ is a tautology, but it is a **trivial** one. The famous rule of inference, **Modus Ponens**, is
+   $$[(A \to B) \land A] \to \mathbf{B}$$
+   with $B$ on the right, not $A$. Many question papers print this exercise with $A$ by mistake. **Both versions are tautologies**, but only the $B$ version is a useful inference rule. Its table:
 
-   Answer: It will take **12 hours** to fill the tank if all three pipes are opened together.
+| $A$ | $B$ | $A \to B$ | $(A \to B) \land A$ | $[(A \to B) \land A] \to B$ |
+|:---:|:---:|:---:|:---:|:---:|
+| T | T | T | T | **T** |
+| T | F | F | F | **T** |
+| F | T | T | F | **T** |
+| F | F | T | F | **T** |
 
-   Step-by-Step Solution
-   - Part of the tank filled by Pipe A in $1$ hour $= \frac{1}{10}$
-   - Part of the tank filled by Pipe B in $1$ hour $= \frac{1}{15}$
-   - Part of the tank emptied by Pipe C in $1$ hour $= \frac{1}{12}$
+**Points to note**
 
-   When all three pipes are open together, the net part filled in $1$ hour is:
-   $$\frac{1}{10} + \frac{1}{15} - \frac{1}{12} = \frac{6 + 4 - 5}{60} = \frac{5}{60} = \frac{1}{12}$$
-
-   Since $\frac{1}{12}$ of the tank fills in $1$ hour, the full tank will be filled in **12 hours**.
+- **$2^n$ rows** for $n$ variables — two variables means four rows, and the rows should be written in a fixed order (TT, TF, FT, FF) so nothing is missed.
+- **Implication is false in exactly one case:** True $\to$ False. Memorising that single fact makes most of these tables quick.
 
 ## Speed, Time, Distance & Boats (5)
 
-1. **A boat travels 15 km upstream and 22 km downstream in 5 hr. find out the speed of the stream.** *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 compact it 312 (ET: BIBM)]*
+### Previous Year Questions (5)
 
+1. **A car A starts travelling from a certain point at 8:00 AM with a speed of 60 km/h. Another car B starts from the same point in the same direction at 9:30 AM with a speed of 80 km/h. At what time will car B catch up with car A?** *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
+
+   Answer: Car B will catch up with Car A at **2:00 PM**.
+
+   Step-by-Step Solution
+   - **Step 1 — Find the head start of Car A:**
+     - Car A starts at `8:00 AM` and Car B starts at `9:30 AM`, so Car A travels alone for $1\text{ hour } 30\text{ minutes} = 1.5\text{ hours}$.
+     - $\text{Distance covered by Car A} = 60\text{ km/h} \times 1.5\text{ h} = 90\text{ km}$.
+   - **Step 2 — Find the relative speed:**
+     - Since both cars move in the same direction, Car B closes the gap at:
+       $$\text{Relative speed} = 80 - 60 = 20\text{ km/h}$$
+   - **Step 3 — Find the time for Car B to catch up:**
+     - $\text{Time} = \frac{\text{Gap}}{\text{Relative speed}} = \frac{90}{20} = 4.5\text{ hours} = 4\text{ hours } 30\text{ minutes}$.
+   - **Step 4 — Add to Car B's start time:**
+     - $9:30\text{ AM} + 4\text{ hours } 30\text{ minutes} = \mathbf{2:00\text{ PM}}$.
+
+2. **A boat travels 15 km upstream and 22 km downstream in 5 hr. find out the speed of the stream.** *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 compact it 312 (ET: BIBM)]*
 
 Answer: The speed of the stream is **3 km/h** (and the boat's speed in still water is 8 km/h).
 
@@ -3633,43 +3627,7 @@ total time = 5 hours                    correct
 - **The boat must be faster than the stream** ($u > v$), otherwise it can never move upstream. Any solution with $u \le v$ must be rejected.
 - The same formulas apply to an aeroplane with a tailwind or headwind.
 
-2. **A boat covers 143 km upstream in 13 hours and the same distance downstream in 11 hours. What is the speed (in km/hr) of the boat in still (without stream) water?** *[BARC Programmer 04.08.2023 compact it 597 (ET: N/A)]*
-
-
-Answer: The speed of the boat in still water is **12 km/h**.
-
-**Step 1 — find the two journey speeds**
-
-   $$\text{Upstream speed} = \frac{143}{13} = 11 \text{ km/h}$$
-   $$\text{Downstream speed} = \frac{143}{11} = 13 \text{ km/h}$$
-
-   *Note the pleasing design of the numbers:* $143 = 11 \times 13$, so both divisions come out whole.
-
-**Step 2 — use the averaging formula**
-
-   $$u = \frac{\text{downstream} + \text{upstream}}{2} = \frac{13 + 11}{2} = \mathbf{12} \text{ km/h}$$
-
-**Why the average works**
-
-```
-downstream = u + v = 13
-upstream   = u - v = 11
-adding     : 2u = 24  ->  u = 12   (the stream cancels out)
-subtracting:  2v =  2  ->  v =  1   (the boat cancels out)
-```
-
-**Check:** with $u = 12$ and $v = 1$ — downstream $13$ km/h covers 143 km in 11 h; upstream $11$ km/h covers 143 km in 13 h. Both match the question.
-
-**Points to note**
-
-- **The two formulas to memorise:**
-  $$\text{Boat speed } u = \frac{D + U}{2}, \qquad \text{Stream speed } v = \frac{D - U}{2}$$
-- **A shortcut when the distance is the same both ways:** speeds are inversely proportional to the times. Here the times are $13 : 11$, so the speeds are $11 : 13$ — you can read off the ratio without dividing at all.
-- **Common mistake:** averaging the **times** instead of the **speeds**. Speed is not linear in time, so that gives the wrong answer.
-- The **average speed for the whole round trip** is not 12 either; it is the harmonic mean $\frac{2 \times 13 \times 11}{13 + 11} = \frac{286}{24} \approx 11.92$ km/h.
-
 3. **An aeroplane started 30 minutes later than the scheduled time from a place 1500 km away from its destination. To reach the destination at the scheduled time the pilot had to increase the speed by 250 km/h. What was the speed of the aeroplane per hour during the journey?** *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 compact it 559 (ET: BIBM)]*
-
 
 Answer: The speed during the journey was **1000 km/h** (the usual scheduled speed being 750 km/h).
 
@@ -3717,8 +3675,41 @@ time saved = 2.0 - 1.5 = 0.5 hour = 30 minutes     correct
 - **Watch the units:** 30 minutes must become $\frac12$ hour, since the distance is in km and the speed in km/h.
 - **Which time is larger?** The slower (usual) speed takes longer, so it must come first in the subtraction. Reversing the order gives a negative result.
 
-4. **নৌকার গতিবেগ ঘন্টায় ১৫কিমি ও স্রোতের গতিবেগ ঘন্টায় ৫কিমি। ৩০কিমি গিয়ে ফিরে আসতে মোট সময় কত?** *[BOF Assistant Engineer (EEE/ME/CSE) 2021 compact it 923 (ET: N/A)]*
+4. **A boat covers 143 km upstream in 13 hours and the same distance downstream in 11 hours. What is the speed (in km/hr) of the boat in still (without stream) water?** *[BARC Programmer 04.08.2023 compact it 597 (ET: N/A)]*
 
+Answer: The speed of the boat in still water is **12 km/h**.
+
+**Step 1 — find the two journey speeds**
+
+   $$\text{Upstream speed} = \frac{143}{13} = 11 \text{ km/h}$$
+   $$\text{Downstream speed} = \frac{143}{11} = 13 \text{ km/h}$$
+
+   *Note the pleasing design of the numbers:* $143 = 11 \times 13$, so both divisions come out whole.
+
+**Step 2 — use the averaging formula**
+
+   $$u = \frac{\text{downstream} + \text{upstream}}{2} = \frac{13 + 11}{2} = \mathbf{12} \text{ km/h}$$
+
+**Why the average works**
+
+```
+downstream = u + v = 13
+upstream   = u - v = 11
+adding     : 2u = 24  ->  u = 12   (the stream cancels out)
+subtracting:  2v =  2  ->  v =  1   (the boat cancels out)
+```
+
+**Check:** with $u = 12$ and $v = 1$ — downstream $13$ km/h covers 143 km in 11 h; upstream $11$ km/h covers 143 km in 13 h. Both match the question.
+
+**Points to note**
+
+- **The two formulas to memorise:**
+  $$\text{Boat speed } u = \frac{D + U}{2}, \qquad \text{Stream speed } v = \frac{D - U}{2}$$
+- **A shortcut when the distance is the same both ways:** speeds are inversely proportional to the times. Here the times are $13 : 11$, so the speeds are $11 : 13$ — you can read off the ratio without dividing at all.
+- **Common mistake:** averaging the **times** instead of the **speeds**. Speed is not linear in time, so that gives the wrong answer.
+- The **average speed for the whole round trip** is not 12 either; it is the harmonic mean $\frac{2 \times 13 \times 11}{13 + 11} = \frac{286}{24} \approx 11.92$ km/h.
+
+5. **নৌকার গতিবেগ ঘন্টায় ১৫কিমি ও স্রোতের গতিবেগ ঘন্টায় ৫কিমি। ৩০কিমি গিয়ে ফিরে আসতে মোট সময় কত?** *[BOF Assistant Engineer (EEE/ME/CSE) 2021 compact it 923 (ET: N/A)]*
 
 Answer: মোট সময় লাগবে **৪.৫ ঘণ্টা** (৪ ঘণ্টা ৩০ মিনিট)।
 
@@ -3757,85 +3748,13 @@ Answer: মোট সময় লাগবে **৪.৫ ঘণ্টা** (৪ 
 - **সাধারণ ভুল:** দুই গতিবেগের সরল গড় (১৫) নিয়ে $\frac{60}{15} = 4$ ঘণ্টা লিখে ফেলা।
 - **নৌকা স্রোতের চেয়ে ধীর হলে** ($u \le v$) প্রতিকূলে এগোনোই সম্ভব নয় — উত্তরে এটি যাচাই করে নিন।
 
-5. **A car A starts travelling from a certain point at 8:00 AM with a speed of 60 km/h. Another car B starts from the same point in the same direction at 9:30 AM with a speed of 80 km/h. At what time will car B catch up with car A?** *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
-
-   Answer: Car B will catch up with Car A at **2:00 PM**.
-
-   Step-by-Step Solution
-   - **Step 1 — Find the head start of Car A:**
-     - Car A starts at `8:00 AM` and Car B starts at `9:30 AM`, so Car A travels alone for $1\text{ hour } 30\text{ minutes} = 1.5\text{ hours}$.
-     - $\text{Distance covered by Car A} = 60\text{ km/h} \times 1.5\text{ h} = 90\text{ km}$.
-   - **Step 2 — Find the relative speed:**
-     - Since both cars move in the same direction, Car B closes the gap at:
-       $$\text{Relative speed} = 80 - 60 = 20\text{ km/h}$$
-   - **Step 3 — Find the time for Car B to catch up:**
-     - $\text{Time} = \frac{\text{Gap}}{\text{Relative speed}} = \frac{90}{20} = 4.5\text{ hours} = 4\text{ hours } 30\text{ minutes}$.
-   - **Step 4 — Add to Car B's start time:**
-     - $9:30\text{ AM} + 4\text{ hours } 30\text{ minutes} = \mathbf{2:00\text{ PM}}$.
-
 ## Discrete Mathematics & Recurrence Relations (3)
-
-### Recurrence Relations (1)
-
-1. **Find a recurrence relation and give initial conditions for the number of bit strings of length n that do not have two consecutive 0s.** *[Sylhet Gas Field Limited (SGFL) Assistant Engineer (IT) 2023 compact it 592 (ET: BUET)]*
-
-
-Answer:
-
-   $$a_n = a_{n-1} + a_{n-2} \quad \text{for } n \ge 3, \qquad a_1 = 2, \quad a_2 = 3$$
-
-**Setting up — what are we counting?**
-
-   Let $a_n$ = the number of bit strings of length $n$ containing **no two consecutive 0s**.
-
-**Building the recurrence — split by the last bit**
-
-   Every valid string of length $n$ ends in either 1 or 0, and these two cases never overlap, so we can simply add them.
-
-```
-Case 1 - the string ends in 1 :
-    1  can follow anything legal, so the first n-1 bits may be
-    ANY valid string of length n-1.
-    [ any valid string of length n-1 ] 1     ->  a(n-1) strings
-
-Case 2 - the string ends in 0 :
-    the bit before it MUST be 1, or we would have "00".
-    So the string ends in "10", and the first n-2 bits may be
-    ANY valid string of length n-2.
-    [ any valid string of length n-2 ] 1 0   ->  a(n-2) strings
-
-total : a(n) = a(n-1) + a(n-2)
-```
-
-**Initial conditions — count the small cases by hand**
-
-```
-n = 1 : 0, 1                      ->  a1 = 2   (both are valid)
-n = 2 : 00, 01, 10, 11            ->  "00" is invalid, so a2 = 3
-```
-
-**Checking the recurrence works**
-
-```
-a3 = a2 + a1 = 3 + 2 = 5
-list : 010, 011, 101, 110, 111          <- exactly 5, correct
-       (invalid ones such as 000, 001, 100 are excluded)
-
-a4 = a3 + a2 = 5 + 3 = 8
-a5 = a4 + a3 = 8 + 5 = 13
-```
-
-**Points to note**
-
-- **This is the Fibonacci sequence**, shifted along: $a_n = F_{n+2}$ where $F = 1, 1, 2, 3, 5, 8, 13, \dots$. The values $2, 3, 5, 8, 13$ make that plain.
-- **Why the initial conditions must be given:** the recurrence alone does not pin down the sequence. Two starting values are needed because each term depends on the previous **two**.
-- **The method generalises.** For "no three consecutive 0s" the same reasoning gives $a_n = a_{n-1} + a_{n-2} + a_{n-3}$ (the Tribonacci recurrence), by splitting on endings 1, 10 and 100.
-- **The standard technique:** classify by the **last symbol**, make the cases mutually exclusive and collectively exhaustive, then add.
 
 ### Mathematical Induction (2)
 
-1. **(b) Using mathematical induction, show that 3^n-1 is multiple of 2 for n>=1.** *[BPSC Sub-Assistant Engineer (Ministry of Agriculture) 2021 compact it 806 (ET: N/A)]*
+#### Previous Year Questions (2)
 
+1. **(b) Using mathematical induction, show that 3^n-1 is multiple of 2 for n>=1.** *[BPSC Sub-Assistant Engineer (Ministry of Agriculture) 2021 compact it 806 (ET: N/A)]*
 
 Answer: Proved below by mathematical induction.
 
@@ -3883,7 +3802,6 @@ n :  1    2    3    4     5
 - **The same pattern works for** "$a^n - 1$ is a multiple of $a - 1$", which is the general form of this result.
 
 2. **Proved that $1+2+3+4+\dots\dots\dots\dots+n = \frac{n(n+1)}{2}$** *[DESCO Sub-Assistant Engineer (CSE) 2019 compact it 1121 (ET: BUET)]*
-
 
 Answer: Proved below by mathematical induction.
 
@@ -3941,10 +3859,69 @@ S       = n(n+1)/2
 - **The crucial move in the inductive step** is taking $(k+1)$ as a common factor. Expanding everything instead also works but is messier.
 - **Related formulas worth memorising:** $\sum n^2 = \dfrac{n(n+1)(2n+1)}{6}$ and $\sum n^3 = \left[\dfrac{n(n+1)}{2}\right]^2$ — note that the sum of cubes is the square of the sum of the first $n$ numbers.
 
+### Recurrence Relations (1)
+
+#### Previous Year Questions (1)
+
+1. **Find a recurrence relation and give initial conditions for the number of bit strings of length n that do not have two consecutive 0s.** *[Sylhet Gas Field Limited (SGFL) Assistant Engineer (IT) 2023 compact it 592 (ET: BUET)]*
+
+Answer:
+
+   $$a_n = a_{n-1} + a_{n-2} \quad \text{for } n \ge 3, \qquad a_1 = 2, \quad a_2 = 3$$
+
+**Setting up — what are we counting?**
+
+   Let $a_n$ = the number of bit strings of length $n$ containing **no two consecutive 0s**.
+
+**Building the recurrence — split by the last bit**
+
+   Every valid string of length $n$ ends in either 1 or 0, and these two cases never overlap, so we can simply add them.
+
+```
+Case 1 - the string ends in 1 :
+    1  can follow anything legal, so the first n-1 bits may be
+    ANY valid string of length n-1.
+    [ any valid string of length n-1 ] 1     ->  a(n-1) strings
+
+Case 2 - the string ends in 0 :
+    the bit before it MUST be 1, or we would have "00".
+    So the string ends in "10", and the first n-2 bits may be
+    ANY valid string of length n-2.
+    [ any valid string of length n-2 ] 1 0   ->  a(n-2) strings
+
+total : a(n) = a(n-1) + a(n-2)
+```
+
+**Initial conditions — count the small cases by hand**
+
+```
+n = 1 : 0, 1                      ->  a1 = 2   (both are valid)
+n = 2 : 00, 01, 10, 11            ->  "00" is invalid, so a2 = 3
+```
+
+**Checking the recurrence works**
+
+```
+a3 = a2 + a1 = 3 + 2 = 5
+list : 010, 011, 101, 110, 111          <- exactly 5, correct
+       (invalid ones such as 000, 001, 100 are excluded)
+
+a4 = a3 + a2 = 5 + 3 = 8
+a5 = a4 + a3 = 8 + 5 = 13
+```
+
+**Points to note**
+
+- **This is the Fibonacci sequence**, shifted along: $a_n = F_{n+2}$ where $F = 1, 1, 2, 3, 5, 8, 13, \dots$. The values $2, 3, 5, 8, 13$ make that plain.
+- **Why the initial conditions must be given:** the recurrence alone does not pin down the sequence. Two starting values are needed because each term depends on the previous **two**.
+- **The method generalises.** For "no three consecutive 0s" the same reasoning gives $a_n = a_{n-1} + a_{n-2} + a_{n-3}$ (the Tribonacci recurrence), by splitting on endings 1, 10 and 100.
+- **The standard technique:** classify by the **last symbol**, make the cases mutually exclusive and collectively exhaustive, then add.
+
 ## Analytical Ability & Logical Reasoning (3)
 
-1. **A, B, C, D, E, F, G are sitting in a circular arrangement. Each of them wears caps of either red, blue, or green color. Conditions are (i) D sits two seats right of A. A is wearing green cap (ii) C sits two seats left of B. C is wearing blue cap (iii) E sits in between F and G. E is wearing red cap (iv) No two person sitting next to each other can have same color cap Find the cap color of everyone.** *[PGCB Assistant Engineer (CSE) 17.05.2024 compact it 402 (ET: BUET)]*
+### Previous Year Questions (3)
 
+1. **A, B, C, D, E, F, G are sitting in a circular arrangement. Each of them wears caps of either red, blue, or green color. Conditions are (i) D sits two seats right of A. A is wearing green cap (ii) C sits two seats left of B. C is wearing blue cap (iii) E sits in between F and G. E is wearing red cap (iv) No two person sitting next to each other can have same color cap Find the cap color of everyone.** *[PGCB Assistant Engineer (CSE) 17.05.2024 compact it 402 (ET: BUET)]*
 
 Answer: One consistent solution is **A – Green, B – Blue, C – Blue, D – Red, E – Red, F – Green, G – Blue.**
 
@@ -4016,7 +3993,6 @@ G-A  : Blue  - Green   different   (closes the circle)
 
 2. **Explain knight knave problem.** *[Teletalk Assistant Manager (IT) 2023 compact it 465 (ET: N/A)]*
 
-
 Answer: The **Knights and Knaves** puzzle is a classic family of logic problems invented by the logician **Raymond Smullyan**. Everyone on the island belongs to one of two types:
 
 - **Knight** — always tells the **truth**. Every statement a knight makes is true.
@@ -4077,7 +4053,6 @@ If A is a knave  : the statement is false, so A is not a knave  CONTRADICTION
 
 3. **Suppose You've [1-9] ordering number, put the appropriate number below this figure such as each side have 17 up.** *[Pubali Bank Ltd. Senior Officer (SD) 2018 compact it 1174 (ET: N/A)]*
 
-
 Answer: Place **1, 2, 3 at the three corners** and the remaining numbers along the sides as shown — every side then adds to **17**.
 
 **Step 1 — why the corners must be 1, 2 and 3**
@@ -4134,8 +4109,9 @@ therefore  corner1 + corner2 + corner3 = 6
 
 ## Calculus & Integration (2)
 
-1. **(a)** $\int_0^2 (2x^2+3x)dx$ *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it 1324 (ET: DU)]*
+### Previous Year Questions (2)
 
+1. **(a)** $\int_0^2 (2x^2+3x)dx$ *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it 1324 (ET: DU)]*
 
 Answer: $\displaystyle\int_0^2 (2x^2 + 3x)\,dx = \mathbf{\dfrac{34}{3}} = 11\dfrac{1}{3} \approx 11.33$.
 
@@ -4175,7 +4151,6 @@ integral of 3x   from 0 to 2 : [3x^2 / 2]  = 12/2 = 6.000
 - **Common mistake:** writing $\int 2x^2 dx = \frac{2x^3}{2}$ instead of $\frac{2x^3}{3}$. The division is by the **new** power.
 
 2. **Solve the problem: \int e^x \cos x\,dx** *[BREB Assistant General Manager (IT) 2021 compact it 935 (ET: N/A)]*
-
 
 Answer: $\displaystyle\int e^x \cos x\,dx = \mathbf{\dfrac{e^x}{2}(\sin x + \cos x) + C}$.
 
@@ -4223,8 +4198,9 @@ d/dx [ (e^x / 2)(sin x + cos x) ]
 
 ## Comprehensive Math Problems (2)
 
-1. **৫ টা ম্যাথ সংক্রান্ত প্রশ্নাবলি।** *[BRiCM Assistant Maintenance Engineer 24.02.2024 compact it 405 (ET: N/A)]*
+### Previous Year Questions (2)
 
+1. **৫ টা ম্যাথ সংক্রান্ত প্রশ্নাবলি।** *[BRiCM Assistant Maintenance Engineer 24.02.2024 compact it 405 (ET: N/A)]*
 
 Answer: *প্রশ্নপত্রে কেবল লেখা আছে “৫টা ম্যাথ সংক্রান্ত প্রশ্নাবলি” — আলাদা প্রশ্নগুলো সংগ্রহ করা যায়নি। তাই এই পরীক্ষায় যে পাঁচটি ক্ষেত্র থেকে প্রশ্ন আসে, সেগুলোর মূল সূত্র ও একটি করে **কার্যকর উদাহরণ** নিচে দেওয়া হলো।*
 
@@ -4283,7 +4259,6 @@ Answer: *প্রশ্নপত্রে কেবল লেখা আছে �
 - শেষে **‘উত্তর:’** লিখে ফলটি আলাদা করে দিন, এবং সময় থাকলে সংখ্যাটি প্রশ্নের শর্তে বসিয়ে যাচাই করে নিন।
 
 2. **Math: 3 \times 5 = 15 Marks** *[BSEC Assistant Director (MIS) 2021 compact it 938 (ET: IBA)]*
-
 
 Answer: *প্রশ্নপত্রে কেবল “Math: 3 × 5 = 15 Marks” লেখা আছে — তিনটি আলাদা সমস্যার পাঠ সংগ্রহ করা যায়নি। এই ধরনের ১৫ নম্বরের গণিত অংশে যে তিনটি বিষয় সবচেয়ে বেশি আসে, সেগুলো পূর্ণ সমাধানসহ নিচে দেওয়া হলো।*
 
@@ -4344,8 +4319,9 @@ Answer: *প্রশ্নপত্রে কেবল “Math: 3 × 5 = 15 Mar
 
 ## Numerical Methods & Root Finding (2)
 
-1. **Determine the root of the given equation x^2 - 3 = 0 for x \in [1, 2]** *[BIWTA Assistant Engineer (CSE) 24.02.2023 compact it 458 (ET: BUET)]*
+### Previous Year Questions (2)
 
+1. **Determine the root of the given equation x^2 - 3 = 0 for x \in [1, 2]** *[BIWTA Assistant Engineer (CSE) 24.02.2023 compact it 458 (ET: BUET)]*
 
 Answer: The root is $x \approx \mathbf{1.732}$, that is $\sqrt{3}$.
 
@@ -4399,7 +4375,6 @@ x3 = (3.000319 + 3)/3.464286 = 1.7320508   <- correct to 7 decimal places
 - This iteration $x_{n+1} = \frac{x_n^2 + a}{2x_n}$ is the classical **Babylonian method** for computing square roots.
 
 2. **(ক) কোন একটি সমীকরণের মূল নির্ণয়ের জন্য নিউমেরিক্যাল এনালাইসিসে ব্যবহৃত বিভিন্ন পদ্ধতির নাম লিখুন এবং বাইসেকশান পদ্ধতি ব্যবহার করে সমীকরণটির মূল নির্ণয়ের পদ্ধতি ব্যাখ্যা করুন।** *[16th NTRCA Lecturer (ICT) (CSE): 2019 compact it 1073 (ET: N/A)]*
-
 
 Answer:
 

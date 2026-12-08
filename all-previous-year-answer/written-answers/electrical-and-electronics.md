@@ -3,18 +3,31 @@
 
 - [Electrical Circuits & Protection Devices (14)](#electrical-circuits--protection-devices-14)
   - [Circuit Analysis & Theorems (R, I, Norton calculations) (5)](#circuit-analysis--theorems-r-i-norton-calculations-5)
+    - [Previous Year Questions (5)](#previous-year-questions-5)
   - [AC-DC Conversion & Transformers (3)](#ac-dc-conversion--transformers-3)
+    - [Previous Year Questions (3)](#previous-year-questions-3)
   - [Power Systems & Frequency (3)](#power-systems--frequency-3)
+    - [Previous Year Questions (3)](#previous-year-questions-3-1)
   - [Protection Devices (Fuse, MCB, Relay, Breaker) (2)](#protection-devices-fuse-mcb-relay-breaker-2)
+    - [Previous Year Questions (2)](#previous-year-questions-2)
   - [Component Comparison (Battery vs Capacitor) (1)](#component-comparison-battery-vs-capacitor-1)
+    - [Previous Year Questions (1)](#previous-year-questions-1)
 - [Transistors (BJT & FET) (9)](#transistors-bjt--fet-9)
+  - [Previous Year Questions (9)](#previous-year-questions-9)
 - [Semiconductor Devices & Diodes (5)](#semiconductor-devices--diodes-5)
+  - [Previous Year Questions (5)](#previous-year-questions-5-1)
 - [Digital-to-Analog & Analog-to-Digital Converters (DAC/ADC) (4)](#digital-to-analog--analog-to-digital-converters-dacadc-4)
+  - [Previous Year Questions (4)](#previous-year-questions-4)
 - [AC Circuits & Power Analysis (2)](#ac-circuits--power-analysis-2)
+  - [Previous Year Questions (2)](#previous-year-questions-2-1)
 - [Operational Amplifiers (Op-Amp) (2)](#operational-amplifiers-op-amp-2)
+  - [Previous Year Questions (2)](#previous-year-questions-2-2)
 - [Sensor Circuits & Automated Control Systems (2)](#sensor-circuits--automated-control-systems-2)
+  - [Previous Year Questions (2)](#previous-year-questions-2-3)
 - [Circuit Theorems (Thevenin, Norton, Superposition) (2)](#circuit-theorems-thevenin-norton-superposition-2)
+  - [Previous Year Questions (2)](#previous-year-questions-2-4)
 - [Electrical Machines (Motors & Alternators) (1)](#electrical-machines-motors--alternators-1)
+  - [Previous Year Questions (1)](#previous-year-questions-1-1)
 
 <!-- TOC END -->
 
@@ -24,7 +37,52 @@
 
 ### Circuit Analysis & Theorems (R, I, Norton calculations) (5)
 
-1. **Find the Norton equivalent circuit for a DC power supply that has a 30 V terminal voltage when delivering 400mA and a 28V terminal voltage. When delivering 600mA.** *[Dhaka WASA Assistant Maintenance Engineer (Network) 04.07.2025 compact it 1436 (ET: BUET)]*
+#### Previous Year Questions (5)
+
+1. **Consider the given multi-loop DC resistive circuit containing a 15 V source and six resistors.** *[BPDB Assistant Engineer (CSE) 09.10.2026 (ET: N/A)]*
+(i) Calculate the branch current I5. (ii) If the branch current I5 is measured to be 7 A, calculate the corresponding source current I0.
+
+   ```
+         6 Ohm         2 Ohm         2 Ohm
+   +----/\/\/\----+---/\/\/\----+---/\/\/\----+
+   |              |             |             |
+ (15 V) ^ I0   [3 Ohm]       [6 Ohm]       [4 Ohm]  v I5
+   |              |             |             |
+   +--------------+-------------+-------------+--- GND
+   ```
+
+   Answer (i): This is a ladder network, so the quickest exam method is the assumed-current (ladder) method: assume I5 = 1 A, work backwards to the source, then scale the answer for the real 15 V source.
+
+   Step 1 - assume I5 = 1 A in the 4 Ohm branch
+   ```
+      V across 4 Ohm          = 1 A x 4 Ohm = 4 V
+      V across the last 2 Ohm = 1 A x 2 Ohm = 2 V
+      Node voltage at 6 Ohm   = 4 + 2 = 6 V
+      Current in 6 Ohm        = 6 V / 6 Ohm = 1 A
+      Current in middle 2 Ohm = 1 + 1 = 2 A
+      V across middle 2 Ohm   = 2 A x 2 Ohm = 4 V
+      Node voltage at 3 Ohm   = 6 + 4 = 10 V
+      Current in 3 Ohm        = 10 V / 3 Ohm = 3.33 A
+      Source current I0       = 2 + 3.33 = 5.33 A      (= 16/3 A)
+      V across the 6 Ohm      = 5.33 A x 6 Ohm = 32 V
+      Source needed           = 32 + 10 = 42 V
+   ```
+
+   Step 2 - scale down for the actual 15 V source
+   ```
+      Scaling factor k = 15 / 42 = 0.357
+      I5 = 1 A x 0.357    = 0.357 A   (about 357 mA)
+      I0 = 5.33 A x 0.357 = 1.90 A
+   ```
+
+   Answer (ii): The network is linear, so every branch current is proportional to the source current. From Step 1 the ratio is fixed:
+   ```
+      I0 / I5 = 5.33 / 1 = 16 / 3
+      I0 = (16 / 3) x I5 = (16 / 3) x 7 A = 37.33 A
+   ```
+   So a branch current of I5 = 7 A needs a source current of I0 = 37.33 A (which would require a source of about 294 V).
+
+2. **Find the Norton equivalent circuit for a DC power supply that has a 30 V terminal voltage when delivering 400mA and a 28V terminal voltage. When delivering 600mA.** *[Dhaka WASA Assistant Maintenance Engineer (Network) 04.07.2025 compact it 1436 (ET: BUET)]*
 
 Answer: A real DC supply behaves as an ideal source with an internal resistance. Its terminal voltage falls as the load current rises.
    ```
@@ -100,7 +158,7 @@ Answer: A real DC supply behaves as an ideal source with an internal resistance.
 
    - The relationship to remember: `Vth = IN x RN`, and the two equivalents can always be converted into each other by that one equation. Here 34 = 3.4 x 10, which confirms the working.
 
-2. **Find R and I from a circuit.** *[Petrobangla Assistant Manager (IT) 16.09.2022 compact it 714 (ET: BUET)]*
+3. **Find R and I from a circuit.** *[Petrobangla Assistant Manager (IT) 16.09.2022 compact it 714 (ET: BUET)]*
 
 Answer: The question is `incomplete` — the circuit diagram is not present. The method for finding an unknown resistance and current, with a worked example, is given below.
    ```
@@ -141,7 +199,7 @@ Answer: The question is `incomplete` — the circuit diagram is not present. The
    ```
    - General procedure: label nodes, reduce series/parallel groups, apply KCL/KVL, solve, then verify. For a harder network use the voltage/current divider, mesh, node, Thevenin, Norton or superposition methods.
 
-3. **Find the Value of I.** *[BMA Signal Assistant Engineer (Computer) 2021 compact it 933 (ET: BUET)]*
+4. **Find the Value of I.** *[BMA Signal Assistant Engineer (Computer) 2021 compact it 933 (ET: BUET)]*
 
 Answer: The question is `incomplete` — the circuit diagram is not present. The methods for finding an unknown current are given below with one worked example.
 
@@ -189,7 +247,7 @@ Answer: The question is `incomplete` — the circuit diagram is not present. The
 
    - Always finish by verifying: KCL at every node, KVL round every loop, and power delivered = power dissipated.
 
-4. **নিচের সার্কিটের মোট রেজিস্ট্যান্স বের করে, I_3 এর কারেন্ট বের কর।** *[BREB Junior Assistant Manager (ICT) 2021 compact it 949 (ET: N/A)]*
+5. **নিচের সার্কিটের মোট রেজিস্ট্যান্স বের করে, I_3 এর কারেন্ট বের কর।** *[BREB Junior Assistant Manager (ICT) 2021 compact it 949 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) The question is `incomplete` — the circuit diagram is not present. The method for finding the total resistance and a branch current is set out below with a worked example.
     ```
@@ -251,50 +309,9 @@ Answer: (Answered in English, as required for IT topics.) The question is `incom
 
     - General procedure for any such network: redraw and mark every node, reduce the innermost series and parallel groups first working outward to a single resistance, find the total current from Ohm's law, then expand back outward using the voltage divider for series sections and the current divider for parallel ones — and verify with KCL, KVL and the power balance.
 
-5. **Consider the given multi-loop DC resistive circuit containing a 15 V source and six resistors.** *[BPDB Assistant Engineer (CSE) 09.10.2026 (ET: N/A)]*
-(i) Calculate the branch current I5. (ii) If the branch current I5 is measured to be 7 A, calculate the corresponding source current I0.
-
-   ```
-         6 Ohm         2 Ohm         2 Ohm
-   +----/\/\/\----+---/\/\/\----+---/\/\/\----+
-   |              |             |             |
- (15 V) ^ I0   [3 Ohm]       [6 Ohm]       [4 Ohm]  v I5
-   |              |             |             |
-   +--------------+-------------+-------------+--- GND
-   ```
-
-   Answer (i): This is a ladder network, so the quickest exam method is the assumed-current (ladder) method: assume I5 = 1 A, work backwards to the source, then scale the answer for the real 15 V source.
-
-   Step 1 - assume I5 = 1 A in the 4 Ohm branch
-   ```
-      V across 4 Ohm          = 1 A x 4 Ohm = 4 V
-      V across the last 2 Ohm = 1 A x 2 Ohm = 2 V
-      Node voltage at 6 Ohm   = 4 + 2 = 6 V
-      Current in 6 Ohm        = 6 V / 6 Ohm = 1 A
-      Current in middle 2 Ohm = 1 + 1 = 2 A
-      V across middle 2 Ohm   = 2 A x 2 Ohm = 4 V
-      Node voltage at 3 Ohm   = 6 + 4 = 10 V
-      Current in 3 Ohm        = 10 V / 3 Ohm = 3.33 A
-      Source current I0       = 2 + 3.33 = 5.33 A      (= 16/3 A)
-      V across the 6 Ohm      = 5.33 A x 6 Ohm = 32 V
-      Source needed           = 32 + 10 = 42 V
-   ```
-
-   Step 2 - scale down for the actual 15 V source
-   ```
-      Scaling factor k = 15 / 42 = 0.357
-      I5 = 1 A x 0.357    = 0.357 A   (about 357 mA)
-      I0 = 5.33 A x 0.357 = 1.90 A
-   ```
-
-   Answer (ii): The network is linear, so every branch current is proportional to the source current. From Step 1 the ratio is fixed:
-   ```
-      I0 / I5 = 5.33 / 1 = 16 / 3
-      I0 = (16 / 3) x I5 = (16 / 3) x 7 A = 37.33 A
-   ```
-   So a branch current of I5 = 7 A needs a source current of I0 = 37.33 A (which would require a source of about 294 V).
-
 ### AC-DC Conversion & Transformers (3)
+
+#### Previous Year Questions (3)
 
 1. **Which Transformer is used in computer?** *[BRiCM Assistant Maintenance Engineer 24.02.2024 compact it 404 (ET: N/A)]*
 
@@ -438,6 +455,8 @@ Answer: AC is converted to DC by `rectification`. A complete supply has four sta
 
 ### Power Systems & Frequency (3)
 
+#### Previous Year Questions (3)
+
 1. **Audio Frequency ও Radio Frequency এর মধ্যেকার পার্থক্য লিখুন। ১০ ওহমের ১০টি ট্রানজিস্টর কোন সিরিজে সংযুক্ত হলে তাতে রেজিস্ট্যান্স কত হবে?** *[BTRC Sub-Assistant Director (Technical) 2021 compact it 810 (ET: IBA)]*
 
 Answer: (Answered in English, as required for IT topics.) Part 1 — Audio frequency versus Radio frequency
@@ -551,6 +570,8 @@ Answer: The question is `incomplete` — only "EEE related 3 math question" was 
 
 ### Protection Devices (Fuse, MCB, Relay, Breaker) (2)
 
+#### Previous Year Questions (2)
+
 1. **Differentiate between a Fuse and a Miniature Circuit Breaker (MCB). Which one is more suitable for modern office electrical installations and why?** *[Officer (IT) 31 Jul 2026 bscs 02 (ET: N/A)]*
 
 Answer: Both protect a circuit from `overcurrent`, but differ in how they act and whether they survive the event.
@@ -609,6 +630,8 @@ Answer: All three are protection or control devices, but each does a different j
 
 ### Component Comparison (Battery vs Capacitor) (1)
 
+#### Previous Year Questions (1)
+
 1. **What is the difference between battery and capacitor?** *[Bangladesh Bank Assistant Maintenance Engineer 2017 compact it 1226 (ET: N/A)]*
 
 **Which types of transformer is used in computer?** *[BRiCM Assistant Maintenance Engineer; Date: 24 Feburary, 2025 Exam Taker: BRiCM; Exam Type: Written [bitbox it book 41]]*
@@ -642,6 +665,8 @@ Answer: Both store electrical energy, but in different ways — a `battery` stor
     - A `supercapacitor` sits between the two: energy density well above an ordinary capacitor but still below a battery, with the capacitor's fast charging and near-unlimited cycle life — used for regenerative braking and short-term backup, where a battery would wear out too quickly.
 
 ## Transistors (BJT & FET) (9)
+
+### Previous Year Questions (9)
 
 1. **What does BJT stand for?** *[National Legal Aid Services Organization Assistant Maintenance Engineer 18.10.2025 compact it 1450 (ET: N/A)]*
 
@@ -1059,7 +1084,39 @@ Answer: (Answered in English, as required for IT topics.) For a transistor, Kirc
 
 ## Semiconductor Devices & Diodes (5)
 
-1. **Explain the working principle of a PN junction diode. Draw its symbol and describe the difference between forward bias and reverse bias.** *[Officer (IT) 31 Jul 2026 bscs 02 (ET: N/A)]*
+### Previous Year Questions (5)
+
+1. **Consider a circuit consisting of a 12 V DC source, a 330 Ohm resistor, and two parallel-connected diodes, as shown in the circuit diagram.** *[BPDB Assistant Engineer (CSE) 09.10.2026 (ET: N/A)]*
+(i) If the current through the diode branch is I0 = 20 mA, calculate the output voltage V0. (ii) Explain why two diodes are connected in parallel in this circuit.
+
+   ```
+       R = 330 Ohm     I0 = 20 mA
+                         ----->
+   +----/\/\/\-------+---------+---------o
+   |                 |         |
+ (12 V)             D1        D2        V0
+   |                 |         |
+   +-----------------+---------+---------o
+   ```
+
+   Answer (i): The source, the resistor and the parallel diode branch form one series loop, so apply KVL around that loop.
+   ```
+      E  = I0 x R + V0
+      V0 = E - I0 x R
+         = 12 V - (20 x 10^-3 A x 330 Ohm)
+         = 12 V - 6.6 V
+      V0 = 5.4 V
+   ```
+   The drop across the resistor is 6.6 V, so 5.4 V appears across the parallel diode branch as the output voltage.  <!-- verify -->
+
+   Answer (ii): Why two diodes are put in parallel
+   - Current sharing: the branch current splits between the two paths, so each diode carries only about 10 mA and stays well inside its maximum forward current rating.
+   - Higher current capacity: two ordinary diodes can pass more current than one of them alone, which is cheaper than buying a single high-power diode.
+   - Less heating: the power loss (V x I) is shared, so each diode runs cooler and lasts longer.
+   - Redundancy: if one diode fails open, the other keeps conducting and the circuit still works.
+   - Practical point: the two diodes must be matched (same type, same batch), otherwise the one with the lower forward voltage takes most of the current, heats up, and the imbalance grows.
+
+2. **Explain the working principle of a PN junction diode. Draw its symbol and describe the difference between forward bias and reverse bias.** *[Officer (IT) 31 Jul 2026 bscs 02 (ET: N/A)]*
 
 Answer: A `PN junction diode` is formed by joining a `P-type` semiconductor (rich in holes) to an `N-type` semiconductor (rich in free electrons) on the same crystal. It conducts current in `one direction only`.
 
@@ -1116,7 +1173,7 @@ Answer: A `PN junction diode` is formed by joining a `P-type` semiconductor (ric
 
    *Where p-type and n-type silicon meet, electrons and holes recombine and leave a **depletion region** with a built-in potential barrier (≈ 0.7 V for silicon, 0.3 V for germanium). **Forward bias** — p side to positive — shrinks that barrier and current flows. **Reverse bias** widens it and only a tiny leakage current passes. That one-way behaviour is the whole of the diode. (Diagram: GeeksforGeeks, "P-N Junction Diode".)*
 
-2. **Determine the current passing through a 10\text{ k}\Omega resistor. Assume a forward voltage drop of 0.75\text{ V} across the diode.** *[Dhaka WASA Assistant Maintenance Engineer (Network) 04.07.2025 compact it 1439 (ET: BUET)]*
+3. **Determine the current passing through a 10\text{ k}\Omega resistor. Assume a forward voltage drop of 0.75\text{ V} across the diode.** *[Dhaka WASA Assistant Maintenance Engineer (Network) 04.07.2025 compact it 1439 (ET: BUET)]*
 
 Answer: A diode in series with a resistor forms a simple series circuit. The diode drops a fixed forward voltage, and the rest of the supply appears across the resistor.
 
@@ -1181,7 +1238,7 @@ Answer: A diode in series with a resistor forms a simple series circuit. The dio
    - If the diode were `reverse biased`, it would block, and the current would be only the reverse leakage — a few nanoamperes, effectively zero.
    - The supply must exceed the forward drop for any current to flow at all. With `Vs = 0.5 V` the diode never turns on and `I = 0`. <!-- verify -->
 
-3. **What is Diode and Inductor?** *[Bangladesh Livestock Research Institute Assistant Maintenance Engineer 20.05.2023 compact it 498 (ET: N/A)]*
+4. **What is Diode and Inductor?** *[Bangladesh Livestock Research Institute Assistant Maintenance Engineer 20.05.2023 compact it 498 (ET: N/A)]*
 
 Answer: `Diode` — a two-terminal semiconductor device that lets current flow in `one direction only`, formed by joining a P-type and an N-type semiconductor (a `PN junction`).
    ```
@@ -1220,7 +1277,7 @@ Answer: `Diode` — a two-terminal semiconductor device that lets current flow i
 
    *A **diode** is a two-terminal semiconductor device that conducts in one direction only. An **inductor** is a passive coil that stores energy in a magnetic field and opposes any **change** in current — the two are unrelated except that both appear in the same power supply. (Diagram: GeeksforGeeks, "P-N Junction Diode".)*
 
-4. **How does LED differ from Laser Diod? What are the function of Diode?** *[BTRC Assistant Director (Technical) 2021 compact it 808 (ET: IBA)]*
+5. **How does LED differ from Laser Diod? What are the function of Diode?** *[BTRC Assistant Director (Technical) 2021 compact it 808 (ET: IBA)]*
 
 Answer: Both an `LED` and a `laser diode` are forward-biased PN junctions that emit light when electrons and holes recombine, but they differ in `how` the light is produced.
 
@@ -1248,37 +1305,9 @@ Answer: Both an `LED` and a `laser diode` are forward-biased PN junctions that e
 
    *An **LED** is a forward-biased junction in which recombination releases photons — light that is incoherent and spreads out. A **laser diode** adds an optical cavity so the light is **coherent, monochromatic and tightly focused**, which is what makes it usable in fibre optics and optical drives. The diode's own functions: rectification, clipping, clamping, voltage regulation (Zener) and switching. (Diagram: GeeksforGeeks, "P-N Junction Diode".)*
 
-5. **Consider a circuit consisting of a 12 V DC source, a 330 Ohm resistor, and two parallel-connected diodes, as shown in the circuit diagram.** *[BPDB Assistant Engineer (CSE) 09.10.2026 (ET: N/A)]*
-(i) If the current through the diode branch is I0 = 20 mA, calculate the output voltage V0. (ii) Explain why two diodes are connected in parallel in this circuit.
-
-   ```
-       R = 330 Ohm     I0 = 20 mA
-                         ----->
-   +----/\/\/\-------+---------+---------o
-   |                 |         |
- (12 V)             D1        D2        V0
-   |                 |         |
-   +-----------------+---------+---------o
-   ```
-
-   Answer (i): The source, the resistor and the parallel diode branch form one series loop, so apply KVL around that loop.
-   ```
-      E  = I0 x R + V0
-      V0 = E - I0 x R
-         = 12 V - (20 x 10^-3 A x 330 Ohm)
-         = 12 V - 6.6 V
-      V0 = 5.4 V
-   ```
-   The drop across the resistor is 6.6 V, so 5.4 V appears across the parallel diode branch as the output voltage.  <!-- verify -->
-
-   Answer (ii): Why two diodes are put in parallel
-   - Current sharing: the branch current splits between the two paths, so each diode carries only about 10 mA and stays well inside its maximum forward current rating.
-   - Higher current capacity: two ordinary diodes can pass more current than one of them alone, which is cheaper than buying a single high-power diode.
-   - Less heating: the power loss (V x I) is shared, so each diode runs cooler and lasts longer.
-   - Redundancy: if one diode fails open, the other keeps conducting and the circuit still works.
-   - Practical point: the two diodes must be matched (same type, same batch), otherwise the one with the lower forward voltage takes most of the current, heats up, and the imbalance grows.
-
 ## Digital-to-Analog & Analog-to-Digital Converters (DAC/ADC) (4)
+
+### Previous Year Questions (4)
 
 1. **You are required to convert a 12-bit digital number to an analogue voltage over the voltage range of 0 to 3.3V with a Digital-to-Analogue Converter (DAC). What is the resolution of the analogue output?** *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 compact it 419 (ET: BIBM)]*
 
@@ -1578,6 +1607,8 @@ Answer: (Answered in English, as required for IT topics.) An `A/D converter` tur
 
 ## AC Circuits & Power Analysis (2)
 
+### Previous Year Questions (2)
+
 1. **A two-element series circuit has an average power of 940\text{W} and a power factor of 0.707 (leading). Determine the circuit elements if the applied voltage is V = 99\cos(600t + 30^\circ)\text{V}.** *[Dhaka WASA Assistant Maintenance Engineer (Network) 04.07.2025 compact it 1439 (ET: BUET)]*
 
 Answer: A `leading` power factor means the current leads the voltage, so the circuit is `resistive-capacitive` — a resistor in series with a capacitor.
@@ -1657,6 +1688,8 @@ Answer: (Answered in English, as required for IT topics.) RLC circuit
    *বৈদ্যুতিক সার্কিটে ট্রানজিস্টরের দুটি প্রধান ভূমিকা — **সুইচ** (cut-off ও saturation অঞ্চলে কাজ করে, যা সব ডিজিটাল সার্কিটের ভিত্তি) এবং **অ্যামপ্লিফায়ার** (active অঞ্চলে কাজ করে, ছোট সংকেতকে বড় করে)। **RLC সার্কিট** হলো রোধ, আবেশক ও ধারক নিয়ে গঠিত বর্তনী, যা একটি নির্দিষ্ট কম্পাঙ্কে **অনুনাদ (resonance)** দেখায় — তাই একে টিউনিং ও ফিল্টারে ব্যবহার করা হয়। (Diagram: GeeksforGeeks, "Bipolar Junction Transistor".)*
 
 ## Operational Amplifiers (Op-Amp) (2)
+
+### Previous Year Questions (2)
 
 1. **Assuming Ideal Op Amps, Find The Voltage Gain V_o/V_i of the following circuit.** *[BTCL Assistant Manager (Technical) 2021 compact it 764 (ET: BUET)]*
 
@@ -1780,6 +1813,8 @@ Answer: (Answered in English, as required for IT topics.) Main characteristics o
    *আদর্শ Op-Amp-এর প্রধান বৈশিষ্ট্য — অসীম **ওপেন-লুপ গেইন**, অসীম **ইনপুট ইম্পিডেন্স**, শূন্য **আউটপুট ইম্পিডেন্স**, অসীম **ব্যান্ডউইথ** এবং শূন্য **অফসেট ভোল্টেজ**। আর **AC থেকে DC** পেতে চারটি ধাপ লাগে — ট্রান্সফরমার (ভোল্টেজ কমানো) → রেক্টিফায়ার (একমুখী করা) → ফিল্টার (ঢেউ মসৃণ করা) → রেগুলেটর (স্থির রাখা)। (Diagram: GeeksforGeeks, "Full Wave Rectifier".)*
 
 ## Sensor Circuits & Automated Control Systems (2)
+
+### Previous Year Questions (2)
 
 1. **Design and implement an automated street light control system. The system should ensure that the street lights remain off during the presence of sunlight and automatically turn on in the absence of sunlight (i.e., during nighttime or low ambient light conditions).** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1365 (ET: BUET)]*
 
@@ -1938,6 +1973,8 @@ Answer: A gas sensor sends the microcontroller either an `analogue voltage` or a
    - Best practice: use `both` — wire `DO` to an interrupt so the microcontroller reacts instantly, and read `AO` to log concentration and distinguish a small leak from a dangerous one. MQ sensors need a `warm-up` (20 s to a few minutes), are `not gas-selective`, and drift with temperature/humidity — a real installation calibrates them or uses an industrial `4-20 mA` transmitter instead of a hobby module.
 
 ## Circuit Theorems (Thevenin, Norton, Superposition) (2)
+
+### Previous Year Questions (2)
 
 1. **Find current across 2 \Omega resistor using Thevenin Theorem:** *[Titas Gas Assistant Engineer (CSE) 24.05.2024 compact it 417 (ET: BUET)]*
 
@@ -2177,6 +2214,8 @@ Answer: The question is `incomplete` — the circuit diagram is not present. Nor
    - Both theorems apply only to `linear` networks, and both replace the network only `as seen from the two chosen terminals` — the internal currents and voltages of the original circuit are not reproduced by the equivalent.
 
 ## Electrical Machines (Motors & Alternators) (1)
+
+### Previous Year Questions (1)
 
 1. **A 3phase 12 pole alternator running at 500 rpm supplying power to an 8 pole induction motor. If ship is 3% what is the full load speed of the motor?** *[Bangladesh Bank Assistant Maintenance Engineer 2019 compact it 1054 (ET: BUET)]*
 

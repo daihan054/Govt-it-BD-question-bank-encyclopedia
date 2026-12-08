@@ -2,23 +2,40 @@
 **Table of Contents** — 15 subtopics · 220 questions
 
 - [Linux / Unix Commands & Administration (53)](#linux--unix-commands--administration-53)
+  - [Previous Year Questions (53)](#previous-year-questions-53)
 - [CPU Scheduling Algorithms (27)](#cpu-scheduling-algorithms-27)
+  - [Previous Year Questions (27)](#previous-year-questions-27)
 - [OS Concepts & System Software (25)](#os-concepts--system-software-25)
+  - [Previous Year Questions (25)](#previous-year-questions-25)
 - [Deadlock & Resource Allocation (24)](#deadlock--resource-allocation-24)
+  - [Previous Year Questions (24)](#previous-year-questions-24)
 - [Memory Management & Paging (18)](#memory-management--paging-18)
+  - [Previous Year Questions (18)](#previous-year-questions-18)
 - [Virtual Memory & Page Replacement (Thrashing) (16)](#virtual-memory--page-replacement-thrashing-16)
+  - [Previous Year Questions (16)](#previous-year-questions-16)
 - [Process Management & Process States (12)](#process-management--process-states-12)
+  - [Previous Year Questions (12)](#previous-year-questions-12)
 - [Concurrency, Threads & Synchronization (12)](#concurrency-threads--synchronization-12)
+  - [Previous Year Questions (12)](#previous-year-questions-12-1)
 - [File Systems & Disk Management (7)](#file-systems--disk-management-7)
+  - [Previous Year Questions (7)](#previous-year-questions-7)
 - [OS Concepts & Process Management (7)](#os-concepts--process-management-7)
   - [Process States & Multithreading (3)](#process-states--multithreading-3)
+    - [Previous Year Questions (3)](#previous-year-questions-3)
   - [Hardware & Microprocessor Comparisons (3)](#hardware--microprocessor-comparisons-3)
+    - [Previous Year Questions (3)](#previous-year-questions-3-1)
   - [Software Engineering Challenges (1)](#software-engineering-challenges-1)
+    - [Previous Year Questions (1)](#previous-year-questions-1)
 - [CPU Scheduling (6)](#cpu-scheduling-6)
+  - [Previous Year Questions (6)](#previous-year-questions-6)
 - [Windows & System Administration (6)](#windows--system-administration-6)
+  - [Previous Year Questions (6)](#previous-year-questions-6-1)
 - [Process Synchronization & Concurrency (4)](#process-synchronization--concurrency-4)
+  - [Previous Year Questions (4)](#previous-year-questions-4)
 - [Deadlock & Concurrency Control (2)](#deadlock--concurrency-control-2)
+  - [Previous Year Questions (2)](#previous-year-questions-2)
 - [Linux, Shell & System Commands (1)](#linux-shell--system-commands-1)
+  - [Previous Year Questions (1)](#previous-year-questions-1-1)
 
 <!-- TOC END -->
 
@@ -26,82 +43,447 @@
 
 ## Linux / Unix Commands & Administration (53)
 
-1. **Write Linux command:** *[Islami Bank PLC Senior Officer (Network/System) 14.03.2025 compact it 1331 (ET: BUET)]*
-   (a) Give a file Read Write and Execute permission.
-   (b) IP address show.
-   (c) Delete all files in a folder.
-   (d) Show partition.
+### Previous Year Questions (53)
 
-* **(a) Displays real-time system statistics, including CPU usage, memory usage, running processes, and system load.**
-   * **(b) Searches for a specified pattern in a file or output.**
-   * **(c) Shows disk usage for all mounted file systems.**
-   * **(d) Displays information about system memory (RAM and swap).** *[BCIC Assistant Programmer 14.02.2025 compact it 1325 (ET: BUET)]*
+1. **Explain what the command chmod 750 means in terms of permissions.** *[Combined Bank Assistant Network Engineer 16-10-2026]*
 
-   Answer: (a) Real-time system statistics — CPU, memory, processes, load
+   Answer: `chmod 750` sets the permissions to **`rwxr-x---`** — full access for the owner, read and execute for the group, and **nothing at all** for everybody else.
+
+   Breaking the three digits down
+   ```
+      chmod  7 5 0  filename
+             | | |
+             | | +--- OTHERS : 0
+             | +----- GROUP  : 5
+             +------- OWNER  : 7
+   ```
+
+   The octal values
+   ```
+      r (read)    = 4
+      w (write)   = 2
+      x (execute) = 1
+
+      7 = 4 + 2 + 1  =  rwx
+      5 = 4 + 0 + 1  =  r-x
+      0 = 0 + 0 + 0  =  ---
+   ```
+
+   | Class | Digit | Permission | What they can do |
+   |---|---|---|---|
+   | **Owner (user)** | **7** | `rwx` | Read, modify and run the file |
+   | **Group** | **5** | `r-x` | Read and run it, but **not change** it |
+   | **Others** | **0** | `---` | **Nothing** — cannot even read it |
+
+   What `ls -l` shows afterwards
+   ```
+      $ chmod 750 report.sh
+      $ ls -l report.sh
+      -rwxr-x---  1 rahim accounts 2048 Jan 10 10:30 report.sh
+       ^^^ ^^^ ^^^
+       |   |   +--- others : ---  (nothing)
+       |   +------- group  : r-x
+       +----------- owner  : rwx
+      ^
+      file type : - ordinary file, d directory, l symbolic link
+   ```
+
+   When 750 is the right choice
+   - A **team script**: the owner maintains it, the team may run it, and nobody outside the team can even look at it. This is the standard permission for scripts holding business logic that should not be public.
+
+   What the bits mean on a **directory** — different and important
+   ```
+      On a DIRECTORY the three bits mean:
+
+         r = list the names inside it
+         w = create or delete files inside it
+         x = ENTER it (cd into it) and access files by name
+
+      So 750 on a directory means:
+         owner  : can list, create, delete and enter
+         group  : can list and enter, but NOT create or delete
+         others : cannot even cd into it
+   ```
+
+   Common modes worth memorising
+
+   | Mode | Symbolic | Typical use |
+   |---|---|---|
+   | **777** | `rwxrwxrwx` | Everyone can do everything — **a security risk, avoid it** |
+   | **755** | `rwxr-xr-x` | Public script or web directory — all may run, only owner may edit |
+   | **750** | `rwxr-x---` | Team-only script |
+   | **700** | `rwx------` | Completely private |
+   | **644** | `rw-r--r--` | Ordinary document — all may read, only owner may write |
+   | **600** | `rw-------` | Private file, e.g. an SSH private key |
+
+   Points to note
+   - The same thing can be written symbolically: `chmod u=rwx,g=rx,o= filename`. The numeric form is shorter, which is why it is used more.
+   - **Never use 777.** It lets any user on the system modify or replace your file, and on a web server it is a classic route to a site being defaced.
+
+   The three classes of user
+   ![The layered architecture of Linux: hardware at the base, then the kernel, then the shell and system utilities, with user applications on top](images/linux-architecture.webp)
+
+   *`chmod 750` sets permissions in three octal digits, one per class: **owner 7 = rwx**, **group 5 = r-x**, **others 0 = ---**. Each digit is the sum of read 4, write 2 and execute 1. So the owner may read, write and run the file; the group may read and run it; everyone else is shut out entirely. (Diagram: GeeksforGeeks, "Architecture of Linux Operating System".)*
+
+2. **Write the Linux command to set owner permission to r-w-x, group permission to r-x, and others to no permission.** *[Combined Bank Assistant Network Engineer 16-10-2026]*
+
+   Answer: The required permissions are **owner `rwx`, group `r-x`, others `---`**, which is numerically **750**.
    ```bash
-      top                    # the classic real-time process viewer
-      htop                   # a friendlier colour version, if installed
+      chmod 750 filename
    ```
-   ```
-      top - 14:32:01 up 5 days,  3:12,  2 users,  load average: 0.52, 0.58, 0.59
-      Tasks: 245 total,   1 running, 244 sleeping
-      %Cpu(s):  4.2 us,  1.1 sy,  0.0 ni, 94.5 id
-      MiB Mem :  15852.0 total,   4210.5 free,   6120.3 used
-   ```
-   - Press `q` to quit, `k` to kill a process, `M` to sort by memory and `P` to sort by CPU.
 
-   (b) Search for a pattern in a file or in output
+   How the number is worked out
+   ```
+      r = 4 ,  w = 2 ,  x = 1
+
+      OWNER  : r-w-x  =  4 + 2 + 1  =  7
+      GROUP  : r - x  =  4 + 0 + 1  =  5
+      OTHERS : no permission        =  0
+
+      ->  chmod 750 filename
+   ```
+
+   | Class | Required | Octal digit |
+   |---|---|---|
+   | **Owner** | read, write, execute | **7** |
+   | **Group** | read, execute | **5** |
+   | **Others** | nothing | **0** |
+
+   The same thing in symbolic form
    ```bash
-      grep "pattern" filename
-      grep -i "pattern" filename       # ignore case
-      grep -r "pattern" /path          # search recursively
-      grep -n "pattern" filename       # show line numbers
-      grep -v "pattern" filename       # INVERT - lines NOT matching
-      grep -c "pattern" filename       # count matching lines
-
-      ps aux | grep httpd              # searching the output of another command
+      chmod u=rwx,g=rx,o= filename
+   ```
+   ```
+      u = user (owner) ,  g = group ,  o = others ,  a = all
+      =  sets exactly these permissions
+      +  adds , - removes
    ```
 
-   (c) Disk usage for all mounted file systems
+   Verifying the result
+   ```
+      $ chmod 750 filename
+      $ ls -l filename
+      -rwxr-x---  1 rahim accounts 2048 Jan 10 10:30 filename
+       ^^^ ^^^ ^^^
+       |   |   +--- others : ---
+       |   +------- group  : r-x
+       +----------- owner  : rwx
+   ```
+
+   Applying it to a whole directory tree
    ```bash
-      df -h                   # human readable : G, M, K
-      df -Th                  # also shows the filesystem TYPE
-      df -i                   # inode usage instead of blocks
-   ```
-   ```
-      Filesystem      Size  Used Avail Use% Mounted on
-      /dev/sda2       100G   45G   50G  48% /
-      /dev/sda3       399G  120G  259G  32% /home
-      tmpfs           7.8G  1.2M  7.8G   1% /run
-   ```
-   - Do not confuse `df` with `du`: `df` reports `filesystem` usage, while `du` reports the size of `directories`.
-
-   (d) System memory — RAM and swap
-   ```bash
-      free -h                 # human readable
-      free -m                 # in megabytes
-      free -g                 # in gigabytes
-      cat /proc/meminfo       # the kernel's detailed view
-      vmstat                  # memory plus CPU and I/O statistics
-   ```
-   ```
-                     total        used        free      shared  buff/cache   available
-      Mem:            15Gi       6.0Gi       4.1Gi       1.2Gi       5.4Gi       8.0Gi
-      Swap:          2.0Gi          0B       2.0Gi
+      chmod -R 750 myfolder        # -R = recursive, everything inside too
    ```
 
-   Summary
+   Points to note
+   - Write the three digits in the fixed order **owner, group, others**. Reversing them is the usual mistake — `chmod 057` would give *others* full access and the owner almost none.
+   - On a **directory**, `x` does not mean "run"; it means "enter" (`cd` into it). A directory with `r` but no `x` lets you see the names inside but not open any of them.
 
-   | Requirement | Command |
+3. **What is the function/meaning of the command chown root:admin filename.sh?** *[Combined Bank Assistant Network Engineer 16-10-2026]*
+
+   Answer: `chown root:admin filename.sh` changes the **owner** of `filename.sh` to the user **root** and its **group** to **admin**, in a single operation.
+
+   Reading the command
+   ```
+      chown   root  :  admin   filename.sh
+        |       |       |          |
+        |       |       |          +--- the file to change
+        |       |       +-------------- the new GROUP
+        |       +---------------------- the new OWNER (user)
+        +------------------------------ "change owner"
+   ```
+
+   Before and after
+   ```
+      $ ls -l filename.sh
+      -rwxr-xr--  1  rahim  staff  512  Jan 10 10:30  filename.sh
+                     ^^^^^  ^^^^^
+                     owner  group
+
+      $ sudo chown root:admin filename.sh
+
+      $ ls -l filename.sh
+      -rwxr-xr--  1  root   admin  512  Jan 10 10:30  filename.sh
+                     ^^^^   ^^^^^
+                     owner  group
+   ```
+
+   The variations of the same command
+
+   | Command | Effect |
    |---|---|
-   | (a) Real-time CPU, memory, processes, load | `top` (or `htop`) |
-   | (b) Search a pattern | `grep "pattern" file` |
-   | (c) Disk usage of all filesystems | `df -h` |
-   | (d) RAM and swap information | `free -h` |
+   | `chown root file` | Change **owner only** |
+   | `chown :admin file` | Change **group only** (note the leading colon) |
+   | `chown root:admin file` | Change **both** at once |
+   | `chown root: file` | Change the owner, and set the group to root's **default group** |
+   | `chown -R root:admin dir/` | **Recursive** — the directory and everything inside it |
+   | `chown --reference=a.txt b.txt` | Copy a.txt's owner and group onto b.txt |
 
-   - Related monitoring commands worth naming: `uptime` for the load average alone, `iostat` for disk I/O, `netstat` or `ss` for network sockets, and `ps aux` for a one-off snapshot of every process.
+   Who is allowed to run it
+   - **Only `root`, or a user running it through `sudo`.** An ordinary user cannot give a file away, even one they own — otherwise disk quotas could be dodged by handing large files to someone else.
 
-2. **Write a Linux command to count the total number of characters and words from the first 10 lines of a file named "wasacustomers.txt".** *[Dhaka WASA Assistant Maintenance Engineer (Network) 04.07.2025 compact it 1437 (ET: BUET)]*
+   Why this particular command is used
+   - Setting the owner to **root** means only the system administrator can modify the script.
+   - Setting the group to **admin** means everyone in the admin group can still read and run it, if the permission bits allow.
+   - Together with `chmod 750`, this is the standard way to lock down an administrative script: root owns and edits it, admins run it, nobody else can touch it.
+
+   Points to note
+   - **`chown` changes WHO owns the file; `chmod` changes WHAT they are allowed to do.** The two are always used together, and confusing them is a common exam error.
+   - A related command is **`chgrp admin filename.sh`**, which changes only the group. `chown :admin` does exactly the same thing.
+
+4. **Write shell commands to perform the following tasks:** *[BUET Msc 03.10.2026 compact it 1465 (ET: BUET)]*
+    (a) Search for a specific word or pattern in a text file.
+    (b) Change the ownership of a file or directory.
+    (c) Terminate a running process.
+    (d) Display the first 10 lines of a text file.
+
+   Answer:
+
+   **(a) Search for a word or pattern in a text file**
+   ```bash
+      grep "word" file.txt              # basic search
+      grep -i "word" file.txt           # ignore upper/lower case
+      grep -n "word" file.txt           # show line numbers
+      grep -c "word" file.txt           # just COUNT the matches
+      grep -v "word" file.txt           # INVERT - lines NOT containing it
+      grep -r "word" /home/user/        # search recursively in a folder
+      grep -w "cat" file.txt            # whole WORD only, not "category"
+   ```
+   ```
+      $ grep -n "error" server.log
+      42:2026-01-10 ERROR connection refused
+      97:2026-01-10 error timeout on port 80
+   ```
+   - `grep` = **G**lobally search a **R**egular **E**xpression and **P**rint. The name comes from the old `ed` editor command `g/re/p`.
+
+   **(b) Change the ownership of a file or directory**
+   ```bash
+      sudo chown rahim file.txt              # change the OWNER
+      sudo chown rahim:accounts file.txt     # owner AND group together
+      sudo chown :accounts file.txt          # only the GROUP (note the colon)
+      sudo chown -R rahim:accounts /var/www  # recursively, whole tree
+   ```
+   ```
+      $ ls -l file.txt
+      -rw-r--r--  1 rahim accounts 2048 Jan 10 10:30 file.txt
+                    ^^^^^ ^^^^^^^^
+                    owner  group
+   ```
+   - Only **root** (or a user with `sudo`) may give a file away to someone else. An ordinary user cannot change ownership even of their own file, because that could be used to escape disk quotas.
+
+   **(c) Terminate a running process**
+   ```bash
+      ps aux | grep firefox        # find the process ID (PID)
+      kill 1234                    # ask it politely (SIGTERM, signal 15)
+      kill -9 1234                 # FORCE it (SIGKILL, signal 9)
+      killall firefox              # kill every process with that NAME
+      pkill -f "python script.py"  # kill by matching the full command line
+   ```
+   ```
+      kill     sends SIGTERM - the process can clean up and exit nicely
+      kill -9  sends SIGKILL - the kernel kills it instantly; it gets
+               NO chance to save anything
+
+      Always try plain kill FIRST. Use -9 only if that fails.
+   ```
+
+   **(d) Display the first 10 lines of a text file**
+   ```bash
+      head file.txt                # first 10 lines - 10 is the default
+      head -10 file.txt            # the same, stated explicitly
+      head -n 10 file.txt          # the portable form
+      head -5 file.txt             # first 5 lines
+      head -c 100 file.txt         # first 100 BYTES instead of lines
+   ```
+   - The opposite command is `tail`:
+   ```bash
+      tail file.txt                # LAST 10 lines
+      tail -f server.log           # FOLLOW - keep printing as the file grows
+   ```
+
+   Points to note
+   - `head` and `tail` are most useful **piped together** with other commands: `head -10 data.txt | wc -w` counts the words in the first ten lines.
+   - `kill` does not always kill. It sends a **signal**; a well-written program catches `SIGTERM`, saves its work and exits. Only `SIGKILL (-9)` cannot be caught.
+
+5. **A high traffic web application suddenly begins failing with database connection timeouts under peak load. At the same time, the underlying Linux OS kernel hosting the database reports "too many open files" error and network socket exhaustion. Explain the root cause of this failure at the linux os kernel level.** *[RAKUB Assistant Network Engineer 05-06-2026]*
+
+    Answer: In Linux, network sockets and database connections are treated as file descriptors (FDs). Under peak traffic, the volume of concurrent TCP connections and database files exceeds the configured kernel file descriptor limit, causing socket exhaustion and connection timeouts.
+
+    - Root Causes at Kernel Level:
+      - File Descriptor Limit Exceeded: Each active TCP socket connection requires an open file descriptor. When open FDs reach the per-process limit (`ulimit -n`) or system-wide limit (`fs.file-max`), the kernel rejects new socket creation with `EMFILE` ("Too many open files") or `ENFILE` ("File table overflow").
+      - Ephemeral Port Exhaustion: High-rate connection churn consumes all ports in `net.ipv4.ip_local_port_range`, causing new outbound connections to stall.
+      - TIME_WAIT Socket Accumulation: Rapidly closed connections remain in `TIME_WAIT` state (default 60s) to ensure delayed packets clear, tying up socket tables and kernel memory.
+      - Backlog Queue Overflow: The TCP listen backlog (`net.core.somaxconn`) fills up, dropping incoming SYN packets and triggering application timeouts.
+    - Resolution at Kernel Level:
+      - Increase file descriptor limits via `/etc/security/limits.conf` (`nofile 65535`) and `sysctl -w fs.file-max=2097152`.
+      - Enable TCP reuse and widen port range: `net.ipv4.tcp_tw_reuse = 1` and `net.ipv4.ip_local_port_range = 1024 65535`.
+      - Increase connection backlog: `net.core.somaxconn = 65535`.
+
+6. **State the exact administrative activity performed by running the command chmod 755 script.sh on a linux target file.** *[RAKUB Assistant Network Engineer 05-06-2026]*
+
+   Answer: `chmod 755 script.sh` sets the permissions to **`rwxr-xr-x`** — the owner can read, write and execute the script, while the group and everyone else can read and execute it but **not modify** it.
+
+   Breaking the digits down
+   ```
+      chmod  7 5 5  script.sh
+             | | |
+             | | +--- OTHERS : 5 = r-x
+             | +----- GROUP  : 5 = r-x
+             +------- OWNER  : 7 = rwx
+
+      r = 4 , w = 2 , x = 1
+
+      7 = 4+2+1 = rwx
+      5 = 4+0+1 = r-x
+   ```
+
+   | Class | Digit | Permission | What they may do |
+   |---|---|---|---|
+   | **Owner** | 7 | `rwx` | Read, **edit**, and run the script |
+   | **Group** | 5 | `r-x` | Read and run it — cannot edit |
+   | **Others** | 5 | `r-x` | Read and run it — cannot edit |
+
+   **The administrative activity being performed**
+   - The command **makes the script executable by everyone while keeping write access to the owner alone**.
+   - In practice this is the step an administrator takes to **deploy a script for general use**: any user on the system can now run `./script.sh`, but only the owner can change what it does.
+
+   Before and after
+   ```
+      $ ls -l script.sh
+      -rw-r--r--  1 rahim staff 1024 Jan 10 10:30 script.sh
+       ^^^^^^^^^   not executable - running it gives "Permission denied"
+
+      $ chmod 755 script.sh
+
+      $ ls -l script.sh
+      -rwxr-xr-x  1 rahim staff 1024 Jan 10 10:30 script.sh
+       ^^^^^^^^^   now executable by everyone
+
+      $ ./script.sh
+      (it runs)
+   ```
+
+   Why 755 and not 777
+   ```
+      755 = rwxr-xr-x    others can RUN it, but not CHANGE it     SAFE
+      777 = rwxrwxrwx    ANY user can rewrite the script          DANGEROUS
+
+      With 777, any user could replace the script's contents with
+      malicious commands, which would then run with the privileges
+      of whoever executes it. 755 is the correct deployment mode.
+   ```
+
+   Points to note
+   - **755 is the standard permission for executable scripts and for web directories**; **644** (`rw-r--r--`) is the standard for ordinary data files, which should never be executable.
+   - A quick alternative when you only want to add the execute bit without disturbing the rest is `chmod +x script.sh`. The numeric form is used when you want to set all nine bits explicitly.
+
+7. **ফাইল Rename করার Linux কমান্ড কি?** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1451 (ET: N/A)]*
+
+Answer: (Answered in English, as required for IT topics.) Linux has no separate rename command in the classic Unix set. Renaming is done with `mv`.
+   ```bash
+      mv oldname.txt newname.txt
+   ```
+   - `mv` means "move". Moving a file to a new name in the same directory `is` a rename, because the file's data never moves — only its directory entry changes.
+
+   Examples
+   ```bash
+      mv report.txt final_report.txt          # rename a file
+      mv olddir newdir                        # rename a directory
+      mv /home/user/a.txt /home/user/b.txt    # rename with a full path
+      mv -i old.txt new.txt                   # ask before overwriting
+      mv -v old.txt new.txt                   # verbose - show what was done
+   ```
+
+   Renaming many files at once — the `rename` command
+   ```bash
+      rename 's/.txt/.doc/' *.txt        # change every .txt to .doc (Perl version)
+      rename .txt .doc *.txt             # the util-linux version
+   ```
+
+   Renaming many files with a loop, which works everywhere
+   ```bash
+      for f in *.txt; do
+          mv "$f" "${f%.txt}.doc"
+      done
+   ```
+
+   Points to note
+   ```
+      mv OVERWRITES the destination silently if it already exists.
+           Use  mv -i  to be asked first, or  mv -n  never to overwrite.
+
+      mv also MOVES a file to another directory :
+           mv file.txt /home/user/documents/
+
+      Quote names containing spaces :
+           mv "my file.txt" "my_file.txt"
+
+      Renaming needs WRITE permission on the DIRECTORY, not on the file.
+   ```
+
+   Related commands
+   ```
+      cp   copy a file
+      rm   delete a file
+      mv   move or rename
+      ln   create a link
+   ```
+   - Short answer: `mv oldname newname`.
+
+8. **Which file is need by init to get the default run level?** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1452 (ET: N/A)]*
+
+Answer: The file is `/etc/inittab`.
+
+   - On a traditional `SysV init` system, `init` reads `/etc/inittab` at boot and finds the default run level in the `initdefault` line.
+   ```
+      id:3:initdefault:
+         ^
+         the default run level
+   ```
+
+   The run levels
+   ```
+      0  : Halt - shut the system down
+      1  : Single-user mode, for maintenance
+      2  : Multi-user without networking (Debian: full multi-user)
+      3  : Full multi-user with networking, TEXT console      <- servers
+      4  : Unused / user definable
+      5  : Full multi-user with a GRAPHICAL interface (X11)   <- desktops
+      6  : Reboot
+   ```
+
+   Related commands
+   ```bash
+      runlevel               # show the previous and current run level
+      who -r                 # the same information
+      init 3                 # switch to run level 3 now
+      telinit 5              # the same as init
+   ```
+
+   On a modern `systemd` system
+   - `/etc/inittab` is no longer used. The equivalent is a symbolic link:
+   ```bash
+      /etc/systemd/system/default.target
+   ```
+   ```bash
+      systemctl get-default               # show the default target
+      systemctl set-default multi-user.target      # equivalent to run level 3
+      systemctl set-default graphical.target       # equivalent to run level 5
+      systemctl isolate multi-user.target          # switch now
+   ```
+
+   Mapping between the two
+   ```
+      Run level 0  ->  poweroff.target
+      Run level 1  ->  rescue.target
+      Run level 3  ->  multi-user.target
+      Run level 5  ->  graphical.target
+      Run level 6  ->  reboot.target
+   ```
+
+   - Short answer: `/etc/inittab` on a SysV init system, and `/etc/systemd/system/default.target` on a systemd system. Since almost every current distribution uses systemd, both should be mentioned.
+
+9. **Write a Linux command to count the total number of characters and words from the first 10 lines of a file named "wasacustomers.txt".** *[Dhaka WASA Assistant Maintenance Engineer (Network) 04.07.2025 compact it 1437 (ET: BUET)]*
 
 Answer: The task is to take the `first 10 lines` of the file and count the characters and words in them.
    ```bash
@@ -154,7 +536,7 @@ Answer: The task is to take the `first 10 lines` of the file and count the chara
 
    - Point worth noting: for text containing Bengali or any other multibyte script, use `wc -m` rather than `wc -c`. `-c` counts bytes, and a Bengali character occupies three bytes in UTF-8, so `-c` would give roughly three times the true character count.
 
-3. **Linux command:** *[DESCO Sub-Assistant Engineer 20.06.2025 compact it 1361 (ET: BUET)], [GTCL Assistant Engineer (CSE) 2022 compact it 685 (ET: BUET)], [PGCB Sub-Assistant Engineer (CSE) 2020 compact it 1046 (ET: BUET)]*
+10. **Linux command:** *[DESCO Sub-Assistant Engineer 20.06.2025 compact it 1361 (ET: BUET)], [GTCL Assistant Engineer (CSE) 2022 compact it 685 (ET: BUET)], [PGCB Sub-Assistant Engineer (CSE) 2020 compact it 1046 (ET: BUET)]*
 
 i) passwd
    ii) cat>file.txt
@@ -267,7 +649,82 @@ i) passwd
     | `ping` | Test network connectivity |
     | `su` | Switch to another user |
 
-4. **Write Linux command:** *[BCIC Assistant Programmer 14.02.2025 compact it 1324 (ET: BUET)]*
+11. **Write Linux command:** *[Islami Bank PLC Senior Officer (Network/System) 14.03.2025 compact it 1331 (ET: BUET)]*
+   (a) Give a file Read Write and Execute permission.
+   (b) IP address show.
+   (c) Delete all files in a folder.
+   (d) Show partition.
+
+* **(a) Displays real-time system statistics, including CPU usage, memory usage, running processes, and system load.**
+   * **(b) Searches for a specified pattern in a file or output.**
+   * **(c) Shows disk usage for all mounted file systems.**
+   * **(d) Displays information about system memory (RAM and swap).** *[BCIC Assistant Programmer 14.02.2025 compact it 1325 (ET: BUET)]*
+
+   Answer: (a) Real-time system statistics — CPU, memory, processes, load
+   ```bash
+      top                    # the classic real-time process viewer
+      htop                   # a friendlier colour version, if installed
+   ```
+   ```
+      top - 14:32:01 up 5 days,  3:12,  2 users,  load average: 0.52, 0.58, 0.59
+      Tasks: 245 total,   1 running, 244 sleeping
+      %Cpu(s):  4.2 us,  1.1 sy,  0.0 ni, 94.5 id
+      MiB Mem :  15852.0 total,   4210.5 free,   6120.3 used
+   ```
+   - Press `q` to quit, `k` to kill a process, `M` to sort by memory and `P` to sort by CPU.
+
+   (b) Search for a pattern in a file or in output
+   ```bash
+      grep "pattern" filename
+      grep -i "pattern" filename       # ignore case
+      grep -r "pattern" /path          # search recursively
+      grep -n "pattern" filename       # show line numbers
+      grep -v "pattern" filename       # INVERT - lines NOT matching
+      grep -c "pattern" filename       # count matching lines
+
+      ps aux | grep httpd              # searching the output of another command
+   ```
+
+   (c) Disk usage for all mounted file systems
+   ```bash
+      df -h                   # human readable : G, M, K
+      df -Th                  # also shows the filesystem TYPE
+      df -i                   # inode usage instead of blocks
+   ```
+   ```
+      Filesystem      Size  Used Avail Use% Mounted on
+      /dev/sda2       100G   45G   50G  48% /
+      /dev/sda3       399G  120G  259G  32% /home
+      tmpfs           7.8G  1.2M  7.8G   1% /run
+   ```
+   - Do not confuse `df` with `du`: `df` reports `filesystem` usage, while `du` reports the size of `directories`.
+
+   (d) System memory — RAM and swap
+   ```bash
+      free -h                 # human readable
+      free -m                 # in megabytes
+      free -g                 # in gigabytes
+      cat /proc/meminfo       # the kernel's detailed view
+      vmstat                  # memory plus CPU and I/O statistics
+   ```
+   ```
+                     total        used        free      shared  buff/cache   available
+      Mem:            15Gi       6.0Gi       4.1Gi       1.2Gi       5.4Gi       8.0Gi
+      Swap:          2.0Gi          0B       2.0Gi
+   ```
+
+   Summary
+
+   | Requirement | Command |
+   |---|---|
+   | (a) Real-time CPU, memory, processes, load | `top` (or `htop`) |
+   | (b) Search a pattern | `grep "pattern" file` |
+   | (c) Disk usage of all filesystems | `df -h` |
+   | (d) RAM and swap information | `free -h` |
+
+   - Related monitoring commands worth naming: `uptime` for the load average alone, `iostat` for disk I/O, `netstat` or `ss` for network sockets, and `ps aux` for a one-off snapshot of every process.
+
+12. **Write Linux command:** *[BCIC Assistant Programmer 14.02.2025 compact it 1324 (ET: BUET)]*
    * **(a) Displays real-time system statistics, including CPU usage, memory usage, running processes, and system load.**
    * **(b) Searches for a specified pattern in a file or output.**
    * **(c) Shows disk usage for all mounted file systems.**
@@ -337,113 +794,7 @@ i) passwd
 
    - Related monitoring commands worth naming: `uptime` for the load average alone, `iostat` for disk I/O, `netstat` or `ss` for network sockets, and `ps aux` for a one-off snapshot of every process.
 
-5. **ফাইল Rename করার Linux কমান্ড কি?** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1451 (ET: N/A)]*
-
-Answer: (Answered in English, as required for IT topics.) Linux has no separate rename command in the classic Unix set. Renaming is done with `mv`.
-   ```bash
-      mv oldname.txt newname.txt
-   ```
-   - `mv` means "move". Moving a file to a new name in the same directory `is` a rename, because the file's data never moves — only its directory entry changes.
-
-   Examples
-   ```bash
-      mv report.txt final_report.txt          # rename a file
-      mv olddir newdir                        # rename a directory
-      mv /home/user/a.txt /home/user/b.txt    # rename with a full path
-      mv -i old.txt new.txt                   # ask before overwriting
-      mv -v old.txt new.txt                   # verbose - show what was done
-   ```
-
-   Renaming many files at once — the `rename` command
-   ```bash
-      rename 's/.txt/.doc/' *.txt        # change every .txt to .doc (Perl version)
-      rename .txt .doc *.txt             # the util-linux version
-   ```
-
-   Renaming many files with a loop, which works everywhere
-   ```bash
-      for f in *.txt; do
-          mv "$f" "${f%.txt}.doc"
-      done
-   ```
-
-   Points to note
-   ```
-      mv OVERWRITES the destination silently if it already exists.
-           Use  mv -i  to be asked first, or  mv -n  never to overwrite.
-
-      mv also MOVES a file to another directory :
-           mv file.txt /home/user/documents/
-
-      Quote names containing spaces :
-           mv "my file.txt" "my_file.txt"
-
-      Renaming needs WRITE permission on the DIRECTORY, not on the file.
-   ```
-
-   Related commands
-   ```
-      cp   copy a file
-      rm   delete a file
-      mv   move or rename
-      ln   create a link
-   ```
-   - Short answer: `mv oldname newname`.
-
-6. **Which file is need by init to get the default run level?** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1452 (ET: N/A)]*
-
-Answer: The file is `/etc/inittab`.
-
-   - On a traditional `SysV init` system, `init` reads `/etc/inittab` at boot and finds the default run level in the `initdefault` line.
-   ```
-      id:3:initdefault:
-         ^
-         the default run level
-   ```
-
-   The run levels
-   ```
-      0  : Halt - shut the system down
-      1  : Single-user mode, for maintenance
-      2  : Multi-user without networking (Debian: full multi-user)
-      3  : Full multi-user with networking, TEXT console      <- servers
-      4  : Unused / user definable
-      5  : Full multi-user with a GRAPHICAL interface (X11)   <- desktops
-      6  : Reboot
-   ```
-
-   Related commands
-   ```bash
-      runlevel               # show the previous and current run level
-      who -r                 # the same information
-      init 3                 # switch to run level 3 now
-      telinit 5              # the same as init
-   ```
-
-   On a modern `systemd` system
-   - `/etc/inittab` is no longer used. The equivalent is a symbolic link:
-   ```bash
-      /etc/systemd/system/default.target
-   ```
-   ```bash
-      systemctl get-default               # show the default target
-      systemctl set-default multi-user.target      # equivalent to run level 3
-      systemctl set-default graphical.target       # equivalent to run level 5
-      systemctl isolate multi-user.target          # switch now
-   ```
-
-   Mapping between the two
-   ```
-      Run level 0  ->  poweroff.target
-      Run level 1  ->  rescue.target
-      Run level 3  ->  multi-user.target
-      Run level 5  ->  graphical.target
-      Run level 6  ->  reboot.target
-   ```
-
-   - Short answer: `/etc/inittab` on a SysV init system, and `/etc/systemd/system/default.target` on a systemd system. Since almost every current distribution uses systemd, both should be mentioned.
-
-7. **Show last 10 lines of log file which is continuously updating in Linux command?** *[Titas Gas Assistant Engineer (CSE) 24.05.2024 compact it 417 (ET: BUET)]*
+13. **Show last 10 lines of log file which is continuously updating in Linux command?** *[Titas Gas Assistant Engineer (CSE) 24.05.2024 compact it 417 (ET: BUET)]*
 
 Answer: The command is `tail -f`.
    ```bash
@@ -500,99 +851,7 @@ Answer: The command is `tail -f`.
 
    - Short answer: `tail -f filename` — and `tail -F` in production, so that log rotation does not silently stop the output.
 
-8. **Linux Command in ownership and group permission.** *[Pubali Bank Limited Hardware Engineer 18.03.2023 compact it 567 (ET: N/A)]*
-
-Answer: Ownership is changed with `chown` and `chgrp`; permissions are changed with `chmod`.
-
-   Changing the owner — `chown`
-   ```bash
-      chown newowner filename                # change the OWNER only
-      chown newowner:newgroup filename       # change owner AND group
-      chown :newgroup filename               # change the GROUP only
-      chown -R newowner:newgroup /path       # recursive, for a whole tree
-      chown --reference=file1 file2          # copy file1's ownership to file2
-   ```
-   ```bash
-      chown rahim report.txt                 # rahim now owns it
-      chown rahim:accounts report.txt        # owner rahim, group accounts
-      chown -R www-data:www-data /var/www    # typical for a web server
-   ```
-
-   Changing the group — `chgrp`
-   ```bash
-      chgrp newgroup filename
-      chgrp -R accounts /home/finance
-   ```
-   - `chgrp accounts file` and `chown :accounts file` do exactly the same thing.
-
-   Changing permissions — `chmod`
-   ```
-      Three classes :  u = user (owner) , g = group , o = others , a = all
-      Three rights  :  r = read (4) , w = write (2) , x = execute (1)
-   ```
-
-   Numeric (octal) form
-   ```bash
-      chmod 755 filename      # owner rwx , group r-x , others r-x
-      chmod 644 filename      # owner rw- , group r-- , others r--
-      chmod 700 filename      # owner rwx , nobody else anything
-      chmod 777 filename      # everyone everything - rarely wise
-      chmod -R 755 /var/www   # recursive
-   ```
-   ```
-      7 = 4+2+1 = rwx        4 = r--
-      6 = 4+2   = rw-        2 = -w-
-      5 = 4+1   = r-x        1 = --x
-      3 = 2+1   = -wx        0 = ---
-   ```
-
-   Symbolic form
-   ```bash
-      chmod u+x script.sh          # add execute for the owner
-      chmod g-w file.txt           # remove write from the group
-      chmod o=r file.txt           # set others to read only
-      chmod a+r file.txt           # add read for everyone
-      chmod u=rwx,g=rx,o= file     # set all three at once
-   ```
-
-   Viewing the current ownership and permissions
-   ```bash
-      ls -l report.txt
-   ```
-   ```
-      -rwxr-xr--  1  rahim  accounts  2048  Sep 4 10:30  report.txt
-      ^^^^^^^^^^     ^^^^^  ^^^^^^^^
-      |||  |||  |||  owner  group
-      |||  |||  +--- others : r--
-      |||  +-------- group  : r-x
-      +------------- owner  : rwx
-      ^
-      file type : - file , d directory , l link
-   ```
-
-   Special permission bits
-   ```bash
-      chmod u+s file          # SETUID  - run as the file's owner
-      chmod g+s directory     # SETGID  - new files inherit the directory's group
-      chmod +t /tmp           # STICKY  - only the owner may delete their files
-      chmod 1777 /tmp         # the same, in numeric form
-   ```
-
-   Summary
-
-   | Task | Command |
-   |---|---|
-   | Change owner | `chown user file` |
-   | Change owner and group | `chown user:group file` |
-   | Change group only | `chgrp group file` or `chown :group file` |
-   | Change permission (numeric) | `chmod 755 file` |
-   | Change permission (symbolic) | `chmod u+x file` |
-   | View ownership and permission | `ls -l file` |
-   | Apply to a whole tree | add `-R` |
-
-   - Only `root` may give a file away to another user; an ordinary owner may change the group only to one they belong to.
-
-9. **UNIX command with example: File move, Change Directory and search from a specific line.** *[NPCBL Executive Trainee (Software) 26.05.2023 compact it 500 (ET: IBA)]*
+14. **UNIX command with example: File move, Change Directory and search from a specific line.** *[NPCBL Executive Trainee (Software) 26.05.2023 compact it 500 (ET: IBA)]*
 
 Answer: File move — `mv`
    ```bash
@@ -685,7 +944,246 @@ Answer: File move — `mv`
    | Print a line range | `sed -n` | `sed -n '10,20p' file` |
    | Search from a line onward | `tail -n +N \| grep` | `tail -n +10 f \| grep x` |
 
-10. **Write appropriate linux command:**
+15. **Linux Command in ownership and group permission.** *[Pubali Bank Limited Hardware Engineer 18.03.2023 compact it 567 (ET: N/A)]*
+
+Answer: Ownership is changed with `chown` and `chgrp`; permissions are changed with `chmod`.
+
+   Changing the owner — `chown`
+   ```bash
+      chown newowner filename                # change the OWNER only
+      chown newowner:newgroup filename       # change owner AND group
+      chown :newgroup filename               # change the GROUP only
+      chown -R newowner:newgroup /path       # recursive, for a whole tree
+      chown --reference=file1 file2          # copy file1's ownership to file2
+   ```
+   ```bash
+      chown rahim report.txt                 # rahim now owns it
+      chown rahim:accounts report.txt        # owner rahim, group accounts
+      chown -R www-data:www-data /var/www    # typical for a web server
+   ```
+
+   Changing the group — `chgrp`
+   ```bash
+      chgrp newgroup filename
+      chgrp -R accounts /home/finance
+   ```
+   - `chgrp accounts file` and `chown :accounts file` do exactly the same thing.
+
+   Changing permissions — `chmod`
+   ```
+      Three classes :  u = user (owner) , g = group , o = others , a = all
+      Three rights  :  r = read (4) , w = write (2) , x = execute (1)
+   ```
+
+   Numeric (octal) form
+   ```bash
+      chmod 755 filename      # owner rwx , group r-x , others r-x
+      chmod 644 filename      # owner rw- , group r-- , others r--
+      chmod 700 filename      # owner rwx , nobody else anything
+      chmod 777 filename      # everyone everything - rarely wise
+      chmod -R 755 /var/www   # recursive
+   ```
+   ```
+      7 = 4+2+1 = rwx        4 = r--
+      6 = 4+2   = rw-        2 = -w-
+      5 = 4+1   = r-x        1 = --x
+      3 = 2+1   = -wx        0 = ---
+   ```
+
+   Symbolic form
+   ```bash
+      chmod u+x script.sh          # add execute for the owner
+      chmod g-w file.txt           # remove write from the group
+      chmod o=r file.txt           # set others to read only
+      chmod a+r file.txt           # add read for everyone
+      chmod u=rwx,g=rx,o= file     # set all three at once
+   ```
+
+   Viewing the current ownership and permissions
+   ```bash
+      ls -l report.txt
+   ```
+   ```
+      -rwxr-xr--  1  rahim  accounts  2048  Sep 4 10:30  report.txt
+      ^^^^^^^^^^     ^^^^^  ^^^^^^^^
+      |||  |||  |||  owner  group
+      |||  |||  +--- others : r--
+      |||  +-------- group  : r-x
+      +------------- owner  : rwx
+      ^
+      file type : - file , d directory , l link
+   ```
+
+   Special permission bits
+   ```bash
+      chmod u+s file          # SETUID  - run as the file's owner
+      chmod g+s directory     # SETGID  - new files inherit the directory's group
+      chmod +t /tmp           # STICKY  - only the owner may delete their files
+      chmod 1777 /tmp         # the same, in numeric form
+   ```
+
+   Summary
+
+   | Task | Command |
+   |---|---|
+   | Change owner | `chown user file` |
+   | Change owner and group | `chown user:group file` |
+   | Change group only | `chgrp group file` or `chown :group file` |
+   | Change permission (numeric) | `chmod 755 file` |
+   | Change permission (symbolic) | `chmod u+x file` |
+   | View ownership and permission | `ls -l file` |
+   | Apply to a whole tree | add `-R` |
+
+   - Only `root` may give a file away to another user; an ordinary owner may change the group only to one they belong to.
+
+16. **Write down the names of the three users who can access a file on directory on Linux.** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 447 (ET: BUET)]*
+
+Answer: Linux defines `three` classes of user for every file and directory.
+    ```
+       1. USER   (owner)  - u   : the user who owns the file
+       2. GROUP           - g   : the members of the file's group
+       3. OTHERS          - o   : everyone else on the system
+    ```
+    - A fourth shorthand, `a` (all), refers to all three at once.
+
+    How they appear in a listing
+    ```bash
+       $ ls -l report.txt
+       -rwxr-xr--  1  rahim  accounts  2048  Sep 4 10:30  report.txt
+        |  |  |       ^^^^^  ^^^^^^^^
+        |  |  |       owner  group
+        |  |  +--- OTHERS : r--   read only
+        |  +------ GROUP  : r-x   read and execute
+        +--------- USER   : rwx   read, write and execute
+    ```
+
+    What each class means
+    ```
+       USER (owner)
+            The user who created the file, or to whom it was given with
+            chown. Has the most control, and is the only one who may change
+            the file's permissions.
+
+       GROUP
+            Every file belongs to one group. All members of that group get
+            the group permissions. This is how a team shares files without
+            opening them to everyone.
+
+       OTHERS
+            Every other account on the system - anyone who is neither the
+            owner nor a member of the group.
+    ```
+
+    Permissions each class may hold
+    ```
+       r = read    (4)   view the contents; for a directory, list it
+       w = write   (2)   modify; for a directory, create or delete files in it
+       x = execute (1)   run it; for a directory, ENTER it (cd into it)
+    ```
+
+    Setting permissions per class
+    ```bash
+       chmod u+x file          # give the OWNER execute
+       chmod g-w file          # remove write from the GROUP
+       chmod o=r file          # set OTHERS to read only
+       chmod a+r file          # give everyone read
+
+       chmod 754 file          # owner rwx (7) , group r-x (5) , others r-- (4)
+    ```
+
+    Changing the owner and the group
+    ```bash
+       chown rahim file.txt              # change the USER
+       chgrp accounts file.txt           # change the GROUP
+       chown rahim:accounts file.txt     # change both at once
+    ```
+
+    Seeing who you are and which groups you belong to
+    ```bash
+       whoami            # the current username
+       id                # uid, gid and all group memberships
+       groups            # just the group names
+       id rahim          # the same for another user
+    ```
+
+    - One user stands outside the scheme: `root`, the superuser, whose UID is 0. Root bypasses every permission check, which is why administrative work is done with `sudo` rather than by logging in as root.
+    - A fourth, finer mechanism exists for unusual cases: `ACLs` (`setfacl` and `getfacl`), which grant permission to a named individual outside the three classes.
+
+   Owner, group and others
+   ![Linux architecture with the kernel above the hardware and the shell and utilities above the kernel](images/linux-architecture.webp)
+
+   *Linux grants file permissions to exactly three classes: the **user (owner)**, the **group**, and **others**. `ls -l` shows them as the nine characters after the file type — `rwxr-x---` — in that order. (Diagram: GeeksforGeeks, "Architecture of Linux Operating System".)*
+
+17. **You need to find the total number of linux of the .c and .h file in the current directory formulas the linux commands to display this......... (Approximate)** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 448 (ET: BUET)]*
+
+Answer: The task is to count the total number of `lines` in all `.c` and `.h` files in the current directory.
+    ```bash
+       wc -l *.c *.h
+    ```
+    - This lists each file with its line count and prints a `total` at the end.
+    ```
+       $ wc -l *.c *.h
+          120 main.c
+           85 utils.c
+           40 main.h
+           25 utils.h
+          270 total
+    ```
+
+    Just the total
+    ```bash
+       cat *.c *.h | wc -l
+       wc -l *.c *.h | tail -1
+    ```
+
+    Including subdirectories, which is the usual real requirement
+    ```bash
+       find . -name "*.c" -o -name "*.h" | xargs wc -l
+
+       find . \( -name "*.c" -o -name "*.h" \) -exec wc -l {} +
+
+       find . -name "*.[ch]" | xargs wc -l          # compact form
+    ```
+    - The brackets group the `-o` (or) condition, and they must be escaped as `\(` and `\)` in the shell.
+
+    Total only, from a recursive search
+    ```bash
+       find . -name "*.[ch]" -exec cat {} + | wc -l
+
+       find . -name "*.[ch]" | xargs cat | wc -l
+    ```
+
+    Handling filenames containing spaces
+    ```bash
+       find . -name "*.[ch]" -print0 | xargs -0 wc -l
+    ```
+    - `-print0` and `-xargs -0` separate names with a null byte instead of whitespace, so a name such as `my file.c` is not split in two.
+
+    Counting the number of `files` rather than lines
+    ```bash
+       ls *.c *.h | wc -l                    # in this directory
+       find . -name "*.[ch]" | wc -l         # recursively
+    ```
+
+    Counting lines of actual code, ignoring blanks and comments
+    ```bash
+       grep -v "^\s*$" *.c *.h | wc -l               # non-blank lines
+       grep -vE "^\s*(//|/\*|\*|$)" *.c | wc -l      # rough "code only" count
+       cloc .                                        # the proper tool, if installed
+    ```
+
+    Summary
+
+    | Requirement | Command |
+    |---|---|
+    | Line count of each `.c` and `.h`, with a total | `wc -l *.c *.h` |
+    | Total only | `cat *.c *.h \| wc -l` |
+    | Including subdirectories | `find . -name "*.[ch]" \| xargs wc -l` |
+    | Number of such files | `find . -name "*.[ch]" \| wc -l` |
+
+    - The `wc` options for reference: `-l` lines, `-w` words, `-c` bytes, `-m` characters.
+
+18. **Write appropriate linux command:**
 | Questions |
 |---|
 | Show hidden files and directories |
@@ -756,7 +1254,7 @@ Answer: File move — `mv`
        wc -l file          # count the lines
     ```
 
-11. **Write Linux command to find out the following question:** *[BTCL Assistant Manager (Technical) 2023 compact it 592 (ET: BUET)]*
+19. **Write Linux command to find out the following question:** *[BTCL Assistant Manager (Technical) 2023 compact it 592 (ET: BUET)]*
    (a) To show current file directory.
    (b) To show 11^{\text{th}} to 15^{\text{th}} line from file name myfile.
    (c) To show permission for read, write and execution file name myfile.
@@ -838,154 +1336,82 @@ Answer: File move — `mv`
     | (b) Lines 11 to 15 of `myfile` | `sed -n '11,15p' myfile` |
     | (c) Permissions of `myfile` | `ls -l myfile` |
 
-12. **Write down the names of the three users who can access a file on directory on Linux.** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 447 (ET: BUET)]*
+20. **Linux Command: Write down the linux command: All hidden flies, remove a file, permission of a file, search for a string.** *[Water Supply and Sewerage Authority (WASA); Assistant Programmer 25.11.2022 compact it 763 (ET: N/A)], [MGMCL Assistant Manager (ICT) 20.05.2022 compact it 651 (ET: BUET)]*
 
-Answer: Linux defines `three` classes of user for every file and directory.
-    ```
-       1. USER   (owner)  - u   : the user who owns the file
-       2. GROUP           - g   : the members of the file's group
-       3. OTHERS          - o   : everyone else on the system
-    ```
-    - A fourth shorthand, `a` (all), refers to all three at once.
+Answer: The four commands.
 
-    How they appear in a listing
+    1. Show all hidden files
     ```bash
-       $ ls -l report.txt
-       -rwxr-xr--  1  rahim  accounts  2048  Sep 4 10:30  report.txt
-        |  |  |       ^^^^^  ^^^^^^^^
-        |  |  |       owner  group
-        |  |  +--- OTHERS : r--   read only
-        |  +------ GROUP  : r-x   read and execute
-        +--------- USER   : rwx   read, write and execute
+       ls -a                   # all entries, including hidden
+       ls -la                  # long listing with details
+       ls -A                   # all except . and ..
+       ls -d .*                # ONLY the hidden entries
     ```
+    - A hidden file in Unix is simply one whose name `begins with a dot`: `.bashrc`, `.ssh`, `.config`.
 
-    What each class means
-    ```
-       USER (owner)
-            The user who created the file, or to whom it was given with
-            chown. Has the most control, and is the only one who may change
-            the file's permissions.
-
-       GROUP
-            Every file belongs to one group. All members of that group get
-            the group permissions. This is how a team shares files without
-            opening them to everyone.
-
-       OTHERS
-            Every other account on the system - anyone who is neither the
-            owner nor a member of the group.
-    ```
-
-    Permissions each class may hold
-    ```
-       r = read    (4)   view the contents; for a directory, list it
-       w = write   (2)   modify; for a directory, create or delete files in it
-       x = execute (1)   run it; for a directory, ENTER it (cd into it)
-    ```
-
-    Setting permissions per class
+    2. Remove a file
     ```bash
-       chmod u+x file          # give the OWNER execute
-       chmod g-w file          # remove write from the GROUP
-       chmod o=r file          # set OTHERS to read only
-       chmod a+r file          # give everyone read
+       rm filename                  # delete one file
+       rm file1 file2 file3         # several at once
+       rm *.txt                     # by wildcard
+       rm -i filename               # ask before deleting - safest
+       rm -f filename               # force, no prompt, no error if missing
 
-       chmod 754 file          # owner rwx (7) , group r-x (5) , others r-- (4)
+       rm -r foldername             # a DIRECTORY and its contents
+       rm -rf foldername            # force recursive - dangerous
+       rmdir foldername             # only if the directory is EMPTY
     ```
+    - There is no recycle bin. `rm -rf` on the wrong path is unrecoverable.
 
-    Changing the owner and the group
+    3. Show or set the permission of a file
     ```bash
-       chown rahim file.txt              # change the USER
-       chgrp accounts file.txt           # change the GROUP
-       chown rahim:accounts file.txt     # change both at once
+       ls -l filename              # SHOW the permissions
+       stat -c "%A %a %n" file     # e.g. "-rwxr-xr-- 754 file"
+
+       chmod 755 filename          # SET, numeric form
+       chmod u+x filename          # SET, symbolic form
+       chmod -R 755 folder         # recursive
+    ```
+    ```
+       -rwxr-xr--
+       |||  |||  +--- others : r--
+       |||  +-------- group  : r-x
+       +------------- owner  : rwx
+
+       r = 4 , w = 2 , x = 1     ->   rwx = 7 , r-x = 5 , r-- = 4  ->  754
     ```
 
-    Seeing who you are and which groups you belong to
+    4. Search for a string
     ```bash
-       whoami            # the current username
-       id                # uid, gid and all group memberships
-       groups            # just the group names
-       id rahim          # the same for another user
+       grep "string" filename           # basic search
+       grep -i "string" filename        # ignore case
+       grep -n "string" filename        # with line numbers
+       grep -r "string" /path           # recursive, through a directory tree
+       grep -v "string" filename        # lines that do NOT match
+       grep -c "string" filename        # count the matching lines
+       grep -w "string" filename        # whole word only
+       grep -l "string" *.txt           # just the names of matching files
+
+       grep -rn "string" .              # the everyday combination
     ```
-
-    - One user stands outside the scheme: `root`, the superuser, whose UID is 0. Root bypasses every permission check, which is why administrative work is done with `sudo` rather than by logging in as root.
-    - A fourth, finer mechanism exists for unusual cases: `ACLs` (`setfacl` and `getfacl`), which grant permission to a named individual outside the three classes.
-
-   Owner, group and others
-   ![Linux architecture with the kernel above the hardware and the shell and utilities above the kernel](images/linux-architecture.webp)
-
-   *Linux grants file permissions to exactly three classes: the **user (owner)**, the **group**, and **others**. `ls -l` shows them as the nine characters after the file type — `rwxr-x---` — in that order. (Diagram: GeeksforGeeks, "Architecture of Linux Operating System".)*
-
-13. **You need to find the total number of linux of the .c and .h file in the current directory formulas the linux commands to display this......... (Approximate)** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 448 (ET: BUET)]*
-
-Answer: The task is to count the total number of `lines` in all `.c` and `.h` files in the current directory.
     ```bash
-       wc -l *.c *.h
-    ```
-    - This lists each file with its line count and prints a `total` at the end.
-    ```
-       $ wc -l *.c *.h
-          120 main.c
-           85 utils.c
-           40 main.h
-           25 utils.h
-          270 total
-    ```
-
-    Just the total
-    ```bash
-       cat *.c *.h | wc -l
-       wc -l *.c *.h | tail -1
-    ```
-
-    Including subdirectories, which is the usual real requirement
-    ```bash
-       find . -name "*.c" -o -name "*.h" | xargs wc -l
-
-       find . \( -name "*.c" -o -name "*.h" \) -exec wc -l {} +
-
-       find . -name "*.[ch]" | xargs wc -l          # compact form
-    ```
-    - The brackets group the `-o` (or) condition, and they must be escaped as `\(` and `\)` in the shell.
-
-    Total only, from a recursive search
-    ```bash
-       find . -name "*.[ch]" -exec cat {} + | wc -l
-
-       find . -name "*.[ch]" | xargs cat | wc -l
-    ```
-
-    Handling filenames containing spaces
-    ```bash
-       find . -name "*.[ch]" -print0 | xargs -0 wc -l
-    ```
-    - `-print0` and `-xargs -0` separate names with a null byte instead of whitespace, so a name such as `my file.c` is not split in two.
-
-    Counting the number of `files` rather than lines
-    ```bash
-       ls *.c *.h | wc -l                    # in this directory
-       find . -name "*.[ch]" | wc -l         # recursively
-    ```
-
-    Counting lines of actual code, ignoring blanks and comments
-    ```bash
-       grep -v "^\s*$" *.c *.h | wc -l               # non-blank lines
-       grep -vE "^\s*(//|/\*|\*|$)" *.c | wc -l      # rough "code only" count
-       cloc .                                        # the proper tool, if installed
+       # searching the output of another command
+       ps aux | grep httpd
+       dmesg | grep -i error
     ```
 
     Summary
 
     | Requirement | Command |
     |---|---|
-    | Line count of each `.c` and `.h`, with a total | `wc -l *.c *.h` |
-    | Total only | `cat *.c *.h \| wc -l` |
-    | Including subdirectories | `find . -name "*.[ch]" \| xargs wc -l` |
-    | Number of such files | `find . -name "*.[ch]" \| wc -l` |
+    | All hidden files | `ls -a` |
+    | Remove a file | `rm filename` |
+    | Remove a directory | `rm -r foldername` |
+    | Show permissions | `ls -l filename` |
+    | Set permissions | `chmod 755 filename` |
+    | Search for a string | `grep "string" filename` |
 
-    - The `wc` options for reference: `-l` lines, `-w` words, `-c` bytes, `-m` characters.
-
-14. **Find the possible path to know how data on the internet treavels from your mechine to the site www.bicic.gov.bd. Write down the necessary command to accomplish this.** *[BICIC Assistant Programmer 2022 compact it 633 (ET: BUET)]*
+21. **Find the possible path to know how data on the internet treavels from your mechine to the site www.bicic.gov.bd. Write down the necessary command to accomplish this.** *[BICIC Assistant Programmer 2022 compact it 633 (ET: BUET)]*
 
 Answer: The command is `traceroute`.
     ```bash
@@ -1048,7 +1474,7 @@ Answer: The command is `traceroute`.
 
     - Short answer: `traceroute www.bicic.gov.bd` on Linux, or `tracert` on Windows.
 
-15. **You want to run some specific commands at some price schedules time. Which command will have to be used for this.** *[BICIC Assistant Programmer 2022 compact it 633 (ET: BUET)]*
+22. **You want to run some specific commands at some price schedules time. Which command will have to be used for this.** *[BICIC Assistant Programmer 2022 compact it 633 (ET: BUET)]*
 
 Answer: The command is `cron`, configured through `crontab`. For a task that should run `once` at a particular time, the command is `at`.
 
@@ -1143,7 +1569,7 @@ Answer: The command is `cron`, configured through `crontab`. For a task that sho
 
     - Short answer: `cron` (edited with `crontab -e`) for repeating jobs, and `at` for a one-off job at a scheduled time.
 
-16. **Linux Command লিখ:** *[BTCL Junior Assistant Manager 2022 compact it 640 (ET: BUET)]*
+23. **Linux Command লিখ:** *[BTCL Junior Assistant Manager 2022 compact it 640 (ET: BUET)]*
    a) একটি ফোল্ডারের সকল ফাইল দেখানোর কমান্ড।
    b) নতুন ডিরেক্টরি তৈরির কমান্ড।
    c) ফাইল এ্যাকসেস পারমিশন দেখানোর কমান্ড।
@@ -1217,7 +1643,7 @@ Answer: The command is `cron`, configured through `crontab`. For a task that sho
     | (b) Create a new directory | `mkdir foldername` |
     | (c) Show a file's permissions | `ls -l filename` |
 
-17. **UNIX command (directory listing with hidden files).** *[Sonali & Janata Bank Ltd. Assistant Database Administrator 2022 compact it 662 (ET: N/A)]*
+24. **UNIX command (directory listing with hidden files).** *[Sonali & Janata Bank Ltd. Assistant Database Administrator 2022 compact it 662 (ET: N/A)]*
 
 Answer: The command is `ls -a`.
     ```bash
@@ -1291,7 +1717,7 @@ Answer: The command is `ls -a`.
 
     - Short answer: `ls -a` (or `ls -la` for details).
 
-18. **Difference between below 3 linux command: cd, cd usr/desk/home, cd/user/desk/home** *[EGCB Assistant Engineer (CSE) 2022 compact it 717 (ET: BUET)]*
+25. **Difference between below 3 linux command: cd, cd usr/desk/home, cd/user/desk/home** *[EGCB Assistant Engineer (CSE) 2022 compact it 717 (ET: BUET)]*
 
 Answer: The three differ in `where they start from` — and one of them contains a mistake.
 
@@ -1368,150 +1794,386 @@ Answer: The three differ in `where they start from` — and one of them contains
 
     - One further point worth noting: `cd` is a `shell built-in`, not an external program. It has to be, because a child process cannot change its parent's working directory — only the shell itself can.
 
-19. **Linux Command: Write down the linux command: All hidden flies, remove a file, permission of a file, search for a string.** *[Water Supply and Sewerage Authority (WASA); Assistant Programmer 25.11.2022 compact it 763 (ET: N/A)], [MGMCL Assistant Manager (ICT) 20.05.2022 compact it 651 (ET: BUET)]*
+26. **How do you define bash?** *[BGDCL (Bakhrabad Gas) Assistant Engineer (CSE) 19.11.2021 compact it 875 (ET: BUET)]*
 
-Answer: The four commands.
+Answer: `Bash` stands for `Bourne Again SHell`. It is a `command-line interpreter` — a program that reads the commands a user types, interprets them, and asks the kernel to carry them out.
 
-    1. Show all hidden files
+    - It is the `default shell` on most Linux distributions, written by Brian Fox in 1989 as a free replacement for the original `Bourne shell (sh)`. The name is a pun on that ancestry.
+
+    What a shell is
+    ```
+       USER
+         |  types a command
+         v
+       SHELL (bash)  - interprets it, expands wildcards and variables,
+         |             sets up pipes and redirection
+         v
+       KERNEL        - actually creates processes and touches the hardware
+         |
+         v
+       HARDWARE
+    ```
+    - The shell is the `interface` between the user and the kernel. It is an ordinary program, not part of the operating system itself.
+
+    Two ways bash is used
+    ```
+       INTERACTIVE : the user types commands at a prompt
+
+       SCRIPTING   : commands are written in a file and run as a program
+
+            #!/bin/bash
+            for f in *.txt; do
+                echo "Processing $f"
+            done
+    ```
+    - The first line, `#!/bin/bash`, is the `shebang`; it tells the kernel which interpreter to use.
+
+    Main features
+    ```
+       Command execution and PATH searching
+       Variables and environment variables   :  NAME="Rahim" ; echo $NAME
+       Wildcards (globbing)                  :  *.txt , file? , [a-z]*
+       Pipes                                 :  ls -l | grep ".txt"
+       Redirection                           :  > , >> , < , 2>
+       Command substitution                  :  today=$(date)
+       Control structures                    :  if , for , while , case
+       Functions
+       Job control                           :  &  , fg , bg , jobs
+       Command history                       :  history , !! , Ctrl+R
+       Tab completion
+       Aliases                               :  alias ll='ls -la'
+       Startup files                         :  ~/.bashrc , ~/.bash_profile
+    ```
+
+    A short script showing several of them
     ```bash
-       ls -a                   # all entries, including hidden
-       ls -la                  # long listing with details
-       ls -A                   # all except . and ..
-       ls -d .*                # ONLY the hidden entries
-    ```
-    - A hidden file in Unix is simply one whose name `begins with a dot`: `.bashrc`, `.ssh`, `.config`.
+    #!/bin/bash
 
-    2. Remove a file
-    ```bash
-       rm filename                  # delete one file
-       rm file1 file2 file3         # several at once
-       rm *.txt                     # by wildcard
-       rm -i filename               # ask before deleting - safest
-       rm -f filename               # force, no prompt, no error if missing
+    NAME="Rahim"                          # variable
+    echo "Hello, $NAME"                   # variable expansion
 
-       rm -r foldername             # a DIRECTORY and its contents
-       rm -rf foldername            # force recursive - dangerous
-       rmdir foldername             # only if the directory is EMPTY
-    ```
-    - There is no recycle bin. `rm -rf` on the wrong path is unrecoverable.
-
-    3. Show or set the permission of a file
-    ```bash
-       ls -l filename              # SHOW the permissions
-       stat -c "%A %a %n" file     # e.g. "-rwxr-xr-- 754 file"
-
-       chmod 755 filename          # SET, numeric form
-       chmod u+x filename          # SET, symbolic form
-       chmod -R 755 folder         # recursive
-    ```
-    ```
-       -rwxr-xr--
-       |||  |||  +--- others : r--
-       |||  +-------- group  : r-x
-       +------------- owner  : rwx
-
-       r = 4 , w = 2 , x = 1     ->   rwx = 7 , r-x = 5 , r-- = 4  ->  754
+    for file in *.txt                     # loop with a wildcard
+    do
+        lines=$(wc -l < "$file")          # command substitution
+        if [ "$lines" -gt 100 ]; then     # condition
+            echo "$file is large: $lines lines"
+        fi
+    done
     ```
 
-    4. Search for a string
-    ```bash
-       grep "string" filename           # basic search
-       grep -i "string" filename        # ignore case
-       grep -n "string" filename        # with line numbers
-       grep -r "string" /path           # recursive, through a directory tree
-       grep -v "string" filename        # lines that do NOT match
-       grep -c "string" filename        # count the matching lines
-       grep -w "string" filename        # whole word only
-       grep -l "string" *.txt           # just the names of matching files
-
-       grep -rn "string" .              # the everyday combination
+    Other shells, for comparison
+    ```
+       sh    Bourne shell        - the original, 1977
+       bash  Bourne Again Shell  - the Linux default
+       csh   C shell             - C-like syntax
+       ksh   Korn shell          - a superset of sh
+       zsh   Z shell             - very configurable; the macOS default since 2019
+       fish  Friendly shell      - modern, not POSIX compatible
     ```
     ```bash
-       # searching the output of another command
-       ps aux | grep httpd
-       dmesg | grep -i error
+       echo $SHELL          # which shell you are using
+       cat /etc/shells      # which shells are installed
+       chsh -s /bin/bash    # change your login shell
+    ```
+
+    - The essential definition to state: bash is a `Unix shell and command language` that acts as the interface between the user and the kernel, usable both `interactively` at a prompt and as a `scripting language` for automating tasks.
+
+   Where the shell sits
+   ![The Linux architecture in layers: hardware, kernel, shell and utilities, and user applications](images/linux-architecture.webp)
+
+   ***Bash** (Bourne Again SHell) is the default **shell** on most Linux systems — the command interpreter that reads what you type, asks the kernel to do it, and prints the result. It is both an interactive prompt and a scripting language, and the diagram shows exactly where it sits: between the user and the kernel. (Diagram: GeeksforGeeks, "Architecture of Linux Operating System".)*
+
+27. **Linux Command: Write a code for listing home directory files with all details and human readable size got to Home directory, list directory files with 10-15 are display only 10^{\text{th}} to 15^{\text{th}} lines of words of them. Write the instructions in a way that they execute together and shows the result.** *[BGDCL (Bakhrabad Gas) Assistant Engineer (CSE) 19.11.2021 compact it 878 (ET: BUET)]*
+
+Answer: The requirement is a `single command line` that goes to the home directory, lists its files with full details and human-readable sizes, and then shows only the 10th to 15th lines of that listing.
+    ```bash
+       cd ~ && ls -lh | sed -n '10,15p'
+    ```
+
+    Breaking it down
+    ```
+       cd ~            go to the HOME directory
+       &&              run the next command only if this one succeeded
+       ls -lh          long listing (-l) with human-readable sizes (-h)
+       |               pipe the listing into the next command
+       sed -n '10,15p' print only lines 10 to 15
+    ```
+
+    Sample output
+    ```
+       $ cd ~ && ls -lh | sed -n '10,15p'
+       -rw-r--r--  1 rahim rahim  15K Sep  4 09:15 report.txt
+       drwxr-xr-x  2 rahim rahim 4.0K Sep  4 10:30 scripts
+       -rwxr-xr-x  1 rahim rahim 1.0K Sep  4 10:30 setup.sh
+       -rw-r--r--  1 rahim rahim 2.3M Sep  3 18:22 backup.tar.gz
+       drwxr-xr-x 5 rahim rahim 4.0K Sep  2 11:40 projects
+       -rw-r--r--  1 rahim rahim  856 Sep  1 08:05 notes.md
+    ```
+
+    Equivalent ways to select the line range
+    ```bash
+       cd ~ && ls -lh | head -15 | tail -6      # first 15 lines, last 6 of those
+       cd ~ && ls -lh | awk 'NR >= 10 && NR <= 15'
+       cd ~ && ls -alh | sed -n '10,15p'         # including hidden files
+    ```
+
+    Note about `head -15 | tail -6`
+    ```
+       Lines 10 to 15 inclusive is SIX lines (10,11,12,13,14,15),
+       so tail must take 6, not 5. Getting this off by one is the
+       commonest mistake in such questions.
+    ```
+
+    Joining commands on one line — the three separators
+    ```bash
+       cmd1 ; cmd2         run cmd2 REGARDLESS of whether cmd1 succeeded
+       cmd1 && cmd2        run cmd2 ONLY IF cmd1 succeeded  (exit status 0)
+       cmd1 || cmd2        run cmd2 ONLY IF cmd1 FAILED
+    ```
+    - `&&` is the right choice here: if `cd ~` fails there is no point listing anything.
+
+    Useful `ls` options in this context
+    ```
+       -l   long format : permissions, links, owner, group, size, date
+       -h   human-readable sizes : 1.0K , 2.3M , 4.7G
+       -a   include hidden files
+       -t   sort by modification time, newest first
+       -S   sort by size, largest first
+       -r   reverse the order
+    ```
+
+    - Point worth stating: `ls -lh` prints a `total` line first, so the numbering used by `sed` includes it. If the intention is the 10th to 15th `files`, the total line must be skipped — for example `ls -lh | tail -n +2 | sed -n '10,15p'`.
+
+28. **Write Linux command for following question: a) Create a file apscl.txt in current location. b) Given permission to all read write and execute to the file apscl.txt c) Read first 7 lines from apscl.txt file d) Delete the file apscl.txt** *[APSCL Assistant Engineer (ICT/MIS) 12.11.2021 compact it 867-868 (ET: BUET)]*
+
+Answer: (a) Create a file `apscl.txt` in the current location
+    ```bash
+       touch apscl.txt                    # create an empty file
+    ```
+    ```bash
+       cat > apscl.txt                    # create and type contents, Ctrl+D to end
+       echo "some text" > apscl.txt       # create with one line of text
+       vi apscl.txt                       # create and edit
+       > apscl.txt                        # create empty, or TRUNCATE if it exists
+    ```
+    - `touch` is the standard answer. It creates the file if it does not exist, and merely updates the timestamp if it does.
+
+    (b) Give read, write and execute permission to all
+    ```bash
+       chmod 777 apscl.txt
+    ```
+    ```bash
+       chmod a+rwx apscl.txt              # symbolic equivalent
+       chmod ugo+rwx apscl.txt            # the same, spelled out
+    ```
+    ```
+       7 = 4+2+1 = rwx    ->   owner 7 , group 7 , others 7
+
+       $ ls -l apscl.txt
+       -rwxrwxrwx  1 rahim rahim  0  Sep 4 10:30  apscl.txt
+    ```
+    - Worth stating: `777` is almost never appropriate in practice. It lets any user on the system modify or replace the file, which is a serious security hole. `755` or `644` is normally correct.
+
+    (c) Read the first 7 lines
+    ```bash
+       head -7 apscl.txt
+    ```
+    ```bash
+       head -n 7 apscl.txt                # the explicit form
+       sed -n '1,7p' apscl.txt            # using sed
+       awk 'NR <= 7' apscl.txt            # using awk
+       tail -7 apscl.txt                  # the LAST 7 lines, for contrast
+    ```
+
+    (d) Delete the file
+    ```bash
+       rm apscl.txt
+    ```
+    ```bash
+       rm -i apscl.txt                    # ask before deleting - safest
+       rm -f apscl.txt                    # force, no prompt, no error if absent
+       unlink apscl.txt                   # removes exactly one file
+    ```
+    - There is no recycle bin. A deleted file is gone.
+
+    All four together
+    ```bash
+       $ touch apscl.txt
+       $ chmod 777 apscl.txt
+       $ ls -l apscl.txt
+       -rwxrwxrwx 1 rahim rahim 0 Sep  4 10:30 apscl.txt
+       $ head -7 apscl.txt
+       $ rm apscl.txt
+       $ ls apscl.txt
+       ls: cannot access 'apscl.txt': No such file or directory
     ```
 
     Summary
 
     | Requirement | Command |
     |---|---|
-    | All hidden files | `ls -a` |
-    | Remove a file | `rm filename` |
-    | Remove a directory | `rm -r foldername` |
-    | Show permissions | `ls -l filename` |
-    | Set permissions | `chmod 755 filename` |
-    | Search for a string | `grep "string" filename` |
+    | (a) Create the file | `touch apscl.txt` |
+    | (b) Full permission to everyone | `chmod 777 apscl.txt` |
+    | (c) First 7 lines | `head -7 apscl.txt` |
+    | (d) Delete the file | `rm apscl.txt` |
 
-20. **(b) Write Linux commands to: (i) Make a directory named PSC (ii) Copy a directory with all its Contents into a directory name/home/admin.** *[BPSC Sub-Assistant Engineer (Ministry of Agriculture) 2021 compact it 799 (ET: N/A)]*
+29. **Write a Linux command to revoke permission from no user but owner from a file “jdcl.txt”.** *[JGTDSL Assistant Engineer (CSE) 08.10.2021 compact it 859 (ET: N/A)]*
 
-Answer: (i) Make a directory named `PSC`
+Answer: The requirement is that `nobody except the owner` has any permission on `jdcl.txt`.
     ```bash
-       mkdir PSC
-    ```
-    ```bash
-       mkdir -p /home/admin/PSC        # create the whole path if parents are missing
-       mkdir -m 755 PSC                # create with specific permissions
-       mkdir -v PSC                    # verbose - confirm what was created
-    ```
-
-    (ii) Copy a directory with all its contents into `/home/admin`
-    ```bash
-       cp -r PSC /home/admin/
+       chmod 700 jdcl.txt
     ```
     ```
-       cp   copy
-       -r   RECURSIVE - copy the directory and everything inside it
-    ```
-    - Without `-r`, `cp` refuses:
-    ```
-       cp: -r not specified; omitting directory 'PSC'
+       7 = rwx  for the OWNER
+       0 = ---  for the GROUP
+       0 = ---  for OTHERS
     ```
 
-    Better variants
+    Symbolic equivalents
     ```bash
-       cp -a PSC /home/admin/          # ARCHIVE mode - preserves permissions,
-                                       # ownership, timestamps and links.
-                                       # This is usually what is wanted.
-
-       cp -rv PSC /home/admin/         # verbose - list each file copied
-       cp -ri PSC /home/admin/         # ask before overwriting anything
-       cp -ru PSC /home/admin/         # UPDATE - copy only newer files
+       chmod go-rwx jdcl.txt        # REMOVE all rights from group and others
+       chmod go= jdcl.txt           # set group and others to nothing
+       chmod u=rwx,go= jdcl.txt     # state all three explicitly
+       chmod a-rwx,u+rwx jdcl.txt   # strip everything, then restore the owner
     ```
 
-    A subtlety about the trailing slash
+    Verification
     ```bash
-       cp -r PSC  /home/admin/         # creates  /home/admin/PSC
-       cp -r PSC/ /home/admin/         # same result on most systems
-       cp -r PSC/. /home/admin/        # copies the CONTENTS of PSC directly
-                                       # into /home/admin, without the PSC folder
+       $ ls -l jdcl.txt
+       -rwx------  1 rahim rahim  2048  Sep 4 10:30  jdcl.txt
+        ^^^ ^^^^^^
+        |   +------ group and others : NOTHING
+        +---------- owner : rwx
     ```
 
-    For large directories, `rsync` is better
+    If the owner needs only read and write, not execute
     ```bash
-       rsync -av PSC /home/admin/           # archive mode, verbose
-       rsync -av --progress PSC /home/admin/
-       rsync -av --delete PSC/ /home/admin/PSC/   # make the target an exact mirror
+       chmod 600 jdcl.txt
     ```
-    - `rsync` can resume an interrupted copy and transfers only what has changed, so it is the standard tool for backups and for copying over a network.
+    ```
+       -rw-------
+    ```
+    - `600` is the usual setting for a private data file; `700` is for a private script or directory that must also be executable or enterable.
+
+    The permission arithmetic
+    ```
+       r = 4 , w = 2 , x = 1
+
+       rwx = 4+2+1 = 7        r-- = 4
+       rw- = 4+2   = 6        --- = 0
+       r-x = 4+1   = 5
+    ```
+
+    Common permission settings, for context
+    ```
+       700   private script or directory - owner only
+       600   private file - owner read/write     (e.g. ~/.ssh/id_rsa)
+       644   public read, owner write            (normal documents)
+       755   public read and execute, owner all  (programs, web directories)
+       777   everyone everything                 (almost never appropriate)
+    ```
 
     Related commands
     ```bash
-       mv PSC /home/admin/          # MOVE instead of copy
-       rm -r PSC                    # remove the directory and its contents
-       ls -la /home/admin/PSC       # verify the result
-       du -sh /home/admin/PSC       # check the copied size
+       chmod -R 700 foldername       # apply to a whole directory tree
+       chown rahim jdcl.txt          # change the owner
+       chgrp accounts jdcl.txt       # change the group
+       umask 077                     # make NEW files private by default
     ```
 
-    Summary
+    - One caution: `root` bypasses every permission check, so `chmod 700` protects a file from other ordinary users but not from the system administrator. For genuine secrecy the file must be `encrypted`, for example with `gpg`.
 
-    | Requirement | Command |
-    |---|---|
-    | (i) Make a directory `PSC` | `mkdir PSC` |
-    | (ii) Copy it with all contents to `/home/admin` | `cp -r PSC /home/admin/` |
-    | Preferred form, preserving attributes | `cp -a PSC /home/admin/` |
+30. **Linux এর ক্ষেত্রে User Creation এর কমান্ড লিখ?** *[PGCB Sub-Assistant Engineer (CSE) 30.09.2021 compact it 866 (ET: BUET)]*
 
-21. **In Linux, History is a very useful command to show you all of the last commands that have been recently used. Grep is a Linux command-line tool used to search for a string of characters in a specified file. Write grep and history command to find previous commands in Linux.** *[BCC Assistant Programmer 12.02.2021 compact it 813 (ET: BUET)]*
+Answer: (Answered in English, as required for IT topics.) The command is `useradd` (or `adduser` on Debian and Ubuntu).
+    ```bash
+       sudo useradd username
+       sudo passwd username              # then set the password
+    ```
+
+    `useradd` — the low-level command, available on every distribution
+    ```bash
+       sudo useradd -m rahim                  # -m CREATES the home directory
+       sudo useradd -m -s /bin/bash rahim     # also set the login shell
+       sudo useradd -m -c "Rahim Uddin" rahim # add a full-name comment
+       sudo useradd -m -G sudo,developers rahim   # add to extra groups
+       sudo useradd -m -d /data/rahim rahim   # a custom home directory
+       sudo useradd -e 2026-12-31 rahim       # an expiry date
+       sudo useradd -r serviceacct            # a SYSTEM account, no home
+    ```
+    - `-m` matters: without it the home directory is not created, and the user logs in to a directory that does not exist.
+
+    `adduser` — the friendly wrapper on Debian and Ubuntu
+    ```bash
+       sudo adduser rahim
+    ```
+    ```
+       Adding user 'rahim' ...
+       Creating home directory '/home/rahim' ...
+       Enter new UNIX password:
+       Retype new UNIX password:
+       Full Name []: Rahim Uddin
+       Room Number []:
+       ...
+       Is the information correct? [Y/n] Y
+    ```
+    - It creates the home directory, copies `/etc/skel`, sets the shell and prompts for the password — all in one interactive step.
+
+    Setting the password
+    ```bash
+       sudo passwd rahim                 # set or change it
+       passwd                            # change your own
+       sudo passwd -l rahim              # LOCK the account
+       sudo passwd -u rahim              # unlock it
+       sudo passwd -e rahim              # force a change at next login
+    ```
+
+    Managing the account afterwards
+    ```bash
+       sudo usermod -aG sudo rahim       # ADD to a group (note the -a!)
+       sudo usermod -s /bin/bash rahim   # change the login shell
+       sudo usermod -l newname oldname   # rename the account
+       sudo usermod -L rahim             # lock
+       sudo userdel rahim                # delete, keeping the home directory
+       sudo userdel -r rahim             # delete WITH the home directory
+    ```
+    - `usermod -G` without `-a` `replaces` the group list and silently removes the user from every other group. Always use `-aG`.
+
+    Checking
+    ```bash
+       id rahim                     # uid, gid and group memberships
+       groups rahim                 # group names only
+       getent passwd rahim          # the account's entry
+       cat /etc/passwd | grep rahim
+       ls -la /home/rahim           # confirm the home directory
+    ```
+
+    The files involved
+    ```
+       /etc/passwd    account records : name, uid, gid, home, shell
+       /etc/shadow    encrypted passwords and ageing rules (root only)
+       /etc/group     group definitions
+       /etc/skel      template files copied into every new home directory
+    ```
+    ```
+       $ cat /etc/passwd | grep rahim
+       rahim:x:1001:1001:Rahim Uddin:/home/rahim:/bin/bash
+         |    |   |    |       |          |          |
+       name  |  uid  gid    comment     home       shell
+          password is in /etc/shadow
+    ```
+
+    Group commands
+    ```bash
+       sudo groupadd developers
+       sudo usermod -aG developers rahim
+       sudo gpasswd -d rahim developers      # remove from a group
+       sudo groupdel developers
+    ```
+
+    - Short answer: `sudo useradd -m -s /bin/bash username` followed by `sudo passwd username`, or simply `sudo adduser username` on Debian and Ubuntu.
+
+31. **In Linux, History is a very useful command to show you all of the last commands that have been recently used. Grep is a Linux command-line tool used to search for a string of characters in a specified file. Write grep and history command to find previous commands in Linux.** *[BCC Assistant Programmer 12.02.2021 compact it 813 (ET: BUET)]*
 
 Answer: The two commands are used together with a `pipe`, so that `history` produces the list and `grep` filters it.
     ```bash
@@ -1589,7 +2251,75 @@ Answer: The two commands are used together with a `pipe`, so that `history` prod
 
     - Security point worth stating: a password typed on the command line ends up in `~/.bash_history` in plain text. Prefixing a command with a `space` keeps it out of the history when `HISTCONTROL=ignorespace` is set, and a password should never be passed as a command-line argument in the first place.
 
-22. **Write down a shell script program that would add the line “This is my file” at the top of each file having the extention ‘txt’ in the current directory. Note that all the other contents of the .txt file(s) would remain unchanged and start from the second line.** *[BPDB Assistant Engineer (CSE) 2021 compact it 818 (ET: BUET)]*
+32. **(b) Write Linux commands to: (i) Make a directory named PSC (ii) Copy a directory with all its Contents into a directory name/home/admin.** *[BPSC Sub-Assistant Engineer (Ministry of Agriculture) 2021 compact it 799 (ET: N/A)]*
+
+Answer: (i) Make a directory named `PSC`
+    ```bash
+       mkdir PSC
+    ```
+    ```bash
+       mkdir -p /home/admin/PSC        # create the whole path if parents are missing
+       mkdir -m 755 PSC                # create with specific permissions
+       mkdir -v PSC                    # verbose - confirm what was created
+    ```
+
+    (ii) Copy a directory with all its contents into `/home/admin`
+    ```bash
+       cp -r PSC /home/admin/
+    ```
+    ```
+       cp   copy
+       -r   RECURSIVE - copy the directory and everything inside it
+    ```
+    - Without `-r`, `cp` refuses:
+    ```
+       cp: -r not specified; omitting directory 'PSC'
+    ```
+
+    Better variants
+    ```bash
+       cp -a PSC /home/admin/          # ARCHIVE mode - preserves permissions,
+                                       # ownership, timestamps and links.
+                                       # This is usually what is wanted.
+
+       cp -rv PSC /home/admin/         # verbose - list each file copied
+       cp -ri PSC /home/admin/         # ask before overwriting anything
+       cp -ru PSC /home/admin/         # UPDATE - copy only newer files
+    ```
+
+    A subtlety about the trailing slash
+    ```bash
+       cp -r PSC  /home/admin/         # creates  /home/admin/PSC
+       cp -r PSC/ /home/admin/         # same result on most systems
+       cp -r PSC/. /home/admin/        # copies the CONTENTS of PSC directly
+                                       # into /home/admin, without the PSC folder
+    ```
+
+    For large directories, `rsync` is better
+    ```bash
+       rsync -av PSC /home/admin/           # archive mode, verbose
+       rsync -av --progress PSC /home/admin/
+       rsync -av --delete PSC/ /home/admin/PSC/   # make the target an exact mirror
+    ```
+    - `rsync` can resume an interrupted copy and transfers only what has changed, so it is the standard tool for backups and for copying over a network.
+
+    Related commands
+    ```bash
+       mv PSC /home/admin/          # MOVE instead of copy
+       rm -r PSC                    # remove the directory and its contents
+       ls -la /home/admin/PSC       # verify the result
+       du -sh /home/admin/PSC       # check the copied size
+    ```
+
+    Summary
+
+    | Requirement | Command |
+    |---|---|
+    | (i) Make a directory `PSC` | `mkdir PSC` |
+    | (ii) Copy it with all contents to `/home/admin` | `cp -r PSC /home/admin/` |
+    | Preferred form, preserving attributes | `cp -a PSC /home/admin/` |
+
+33. **Write down a shell script program that would add the line “This is my file” at the top of each file having the extention ‘txt’ in the current directory. Note that all the other contents of the .txt file(s) would remain unchanged and start from the second line.** *[BPDB Assistant Engineer (CSE) 2021 compact it 818 (ET: BUET)]*
 
 Answer: The script must insert a line at the `top` of every `.txt` file while keeping the rest of the contents unchanged, starting from the second line.
 
@@ -1699,7 +2429,7 @@ Answer: The script must insert a line at the `top` of every `.txt` file while ke
        Test on a copy first. sed -i overwrites the original with no undo.
     ```
 
-23. **Write the following UNIX command with example: (a) ls (b) grep (c) ssh** *[BITAC Assistant Maintenance Engineer (ICT) 2021 compact it 820 (ET: BUET)]*
+34. **Write the following UNIX command with example: (a) ls (b) grep (c) ssh** *[BITAC Assistant Maintenance Engineer (ICT) 2021 compact it 820 (ET: BUET)]*
 
 Answer: (a) `ls` — list directory contents
     ```bash
@@ -1786,7 +2516,7 @@ Answer: (a) `ls` — list directory contents
     | `grep` | Search for a pattern | `grep -rn "text" .` |
     | `ssh` | Secure remote login | `ssh user@host` |
 
-24. **(a) Check if the website of ‘TGTDCL’. (b) How to create folder in sub-directory?** *[Titas Gas Assistant Engineer (CSE) 2021 compact it 823 (ET: BUET)]*
+35. **(a) Check if the website of ‘TGTDCL’. (b) How to create folder in sub-directory?** *[Titas Gas Assistant Engineer (CSE) 2021 compact it 823 (ET: BUET)]*
 
 Answer: (a) Check whether the TGTDCL website is reachable
 
@@ -1869,386 +2599,7 @@ Answer: (a) Check whether the TGTDCL website is reachable
     | (a) Is the website responding | `curl -I https://www.tgtdcl.gov.bd` |
     | (b) Folder inside a subdirectory | `mkdir -p parent/child` |
 
-25. **Write a Linux command to revoke permission from no user but owner from a file “jdcl.txt”.** *[JGTDSL Assistant Engineer (CSE) 08.10.2021 compact it 859 (ET: N/A)]*
-
-Answer: The requirement is that `nobody except the owner` has any permission on `jdcl.txt`.
-    ```bash
-       chmod 700 jdcl.txt
-    ```
-    ```
-       7 = rwx  for the OWNER
-       0 = ---  for the GROUP
-       0 = ---  for OTHERS
-    ```
-
-    Symbolic equivalents
-    ```bash
-       chmod go-rwx jdcl.txt        # REMOVE all rights from group and others
-       chmod go= jdcl.txt           # set group and others to nothing
-       chmod u=rwx,go= jdcl.txt     # state all three explicitly
-       chmod a-rwx,u+rwx jdcl.txt   # strip everything, then restore the owner
-    ```
-
-    Verification
-    ```bash
-       $ ls -l jdcl.txt
-       -rwx------  1 rahim rahim  2048  Sep 4 10:30  jdcl.txt
-        ^^^ ^^^^^^
-        |   +------ group and others : NOTHING
-        +---------- owner : rwx
-    ```
-
-    If the owner needs only read and write, not execute
-    ```bash
-       chmod 600 jdcl.txt
-    ```
-    ```
-       -rw-------
-    ```
-    - `600` is the usual setting for a private data file; `700` is for a private script or directory that must also be executable or enterable.
-
-    The permission arithmetic
-    ```
-       r = 4 , w = 2 , x = 1
-
-       rwx = 4+2+1 = 7        r-- = 4
-       rw- = 4+2   = 6        --- = 0
-       r-x = 4+1   = 5
-    ```
-
-    Common permission settings, for context
-    ```
-       700   private script or directory - owner only
-       600   private file - owner read/write     (e.g. ~/.ssh/id_rsa)
-       644   public read, owner write            (normal documents)
-       755   public read and execute, owner all  (programs, web directories)
-       777   everyone everything                 (almost never appropriate)
-    ```
-
-    Related commands
-    ```bash
-       chmod -R 700 foldername       # apply to a whole directory tree
-       chown rahim jdcl.txt          # change the owner
-       chgrp accounts jdcl.txt       # change the group
-       umask 077                     # make NEW files private by default
-    ```
-
-    - One caution: `root` bypasses every permission check, so `chmod 700` protects a file from other ordinary users but not from the system administrator. For genuine secrecy the file must be `encrypted`, for example with `gpg`.
-
-26. **Linux এর ক্ষেত্রে User Creation এর কমান্ড লিখ?** *[PGCB Sub-Assistant Engineer (CSE) 30.09.2021 compact it 866 (ET: BUET)]*
-
-Answer: (Answered in English, as required for IT topics.) The command is `useradd` (or `adduser` on Debian and Ubuntu).
-    ```bash
-       sudo useradd username
-       sudo passwd username              # then set the password
-    ```
-
-    `useradd` — the low-level command, available on every distribution
-    ```bash
-       sudo useradd -m rahim                  # -m CREATES the home directory
-       sudo useradd -m -s /bin/bash rahim     # also set the login shell
-       sudo useradd -m -c "Rahim Uddin" rahim # add a full-name comment
-       sudo useradd -m -G sudo,developers rahim   # add to extra groups
-       sudo useradd -m -d /data/rahim rahim   # a custom home directory
-       sudo useradd -e 2026-12-31 rahim       # an expiry date
-       sudo useradd -r serviceacct            # a SYSTEM account, no home
-    ```
-    - `-m` matters: without it the home directory is not created, and the user logs in to a directory that does not exist.
-
-    `adduser` — the friendly wrapper on Debian and Ubuntu
-    ```bash
-       sudo adduser rahim
-    ```
-    ```
-       Adding user 'rahim' ...
-       Creating home directory '/home/rahim' ...
-       Enter new UNIX password:
-       Retype new UNIX password:
-       Full Name []: Rahim Uddin
-       Room Number []:
-       ...
-       Is the information correct? [Y/n] Y
-    ```
-    - It creates the home directory, copies `/etc/skel`, sets the shell and prompts for the password — all in one interactive step.
-
-    Setting the password
-    ```bash
-       sudo passwd rahim                 # set or change it
-       passwd                            # change your own
-       sudo passwd -l rahim              # LOCK the account
-       sudo passwd -u rahim              # unlock it
-       sudo passwd -e rahim              # force a change at next login
-    ```
-
-    Managing the account afterwards
-    ```bash
-       sudo usermod -aG sudo rahim       # ADD to a group (note the -a!)
-       sudo usermod -s /bin/bash rahim   # change the login shell
-       sudo usermod -l newname oldname   # rename the account
-       sudo usermod -L rahim             # lock
-       sudo userdel rahim                # delete, keeping the home directory
-       sudo userdel -r rahim             # delete WITH the home directory
-    ```
-    - `usermod -G` without `-a` `replaces` the group list and silently removes the user from every other group. Always use `-aG`.
-
-    Checking
-    ```bash
-       id rahim                     # uid, gid and group memberships
-       groups rahim                 # group names only
-       getent passwd rahim          # the account's entry
-       cat /etc/passwd | grep rahim
-       ls -la /home/rahim           # confirm the home directory
-    ```
-
-    The files involved
-    ```
-       /etc/passwd    account records : name, uid, gid, home, shell
-       /etc/shadow    encrypted passwords and ageing rules (root only)
-       /etc/group     group definitions
-       /etc/skel      template files copied into every new home directory
-    ```
-    ```
-       $ cat /etc/passwd | grep rahim
-       rahim:x:1001:1001:Rahim Uddin:/home/rahim:/bin/bash
-         |    |   |    |       |          |          |
-       name  |  uid  gid    comment     home       shell
-          password is in /etc/shadow
-    ```
-
-    Group commands
-    ```bash
-       sudo groupadd developers
-       sudo usermod -aG developers rahim
-       sudo gpasswd -d rahim developers      # remove from a group
-       sudo groupdel developers
-    ```
-
-    - Short answer: `sudo useradd -m -s /bin/bash username` followed by `sudo passwd username`, or simply `sudo adduser username` on Debian and Ubuntu.
-
-27. **Write Linux command for following question: a) Create a file apscl.txt in current location. b) Given permission to all read write and execute to the file apscl.txt c) Read first 7 lines from apscl.txt file d) Delete the file apscl.txt** *[APSCL Assistant Engineer (ICT/MIS) 12.11.2021 compact it 867-868 (ET: BUET)]*
-
-Answer: (a) Create a file `apscl.txt` in the current location
-    ```bash
-       touch apscl.txt                    # create an empty file
-    ```
-    ```bash
-       cat > apscl.txt                    # create and type contents, Ctrl+D to end
-       echo "some text" > apscl.txt       # create with one line of text
-       vi apscl.txt                       # create and edit
-       > apscl.txt                        # create empty, or TRUNCATE if it exists
-    ```
-    - `touch` is the standard answer. It creates the file if it does not exist, and merely updates the timestamp if it does.
-
-    (b) Give read, write and execute permission to all
-    ```bash
-       chmod 777 apscl.txt
-    ```
-    ```bash
-       chmod a+rwx apscl.txt              # symbolic equivalent
-       chmod ugo+rwx apscl.txt            # the same, spelled out
-    ```
-    ```
-       7 = 4+2+1 = rwx    ->   owner 7 , group 7 , others 7
-
-       $ ls -l apscl.txt
-       -rwxrwxrwx  1 rahim rahim  0  Sep 4 10:30  apscl.txt
-    ```
-    - Worth stating: `777` is almost never appropriate in practice. It lets any user on the system modify or replace the file, which is a serious security hole. `755` or `644` is normally correct.
-
-    (c) Read the first 7 lines
-    ```bash
-       head -7 apscl.txt
-    ```
-    ```bash
-       head -n 7 apscl.txt                # the explicit form
-       sed -n '1,7p' apscl.txt            # using sed
-       awk 'NR <= 7' apscl.txt            # using awk
-       tail -7 apscl.txt                  # the LAST 7 lines, for contrast
-    ```
-
-    (d) Delete the file
-    ```bash
-       rm apscl.txt
-    ```
-    ```bash
-       rm -i apscl.txt                    # ask before deleting - safest
-       rm -f apscl.txt                    # force, no prompt, no error if absent
-       unlink apscl.txt                   # removes exactly one file
-    ```
-    - There is no recycle bin. A deleted file is gone.
-
-    All four together
-    ```bash
-       $ touch apscl.txt
-       $ chmod 777 apscl.txt
-       $ ls -l apscl.txt
-       -rwxrwxrwx 1 rahim rahim 0 Sep  4 10:30 apscl.txt
-       $ head -7 apscl.txt
-       $ rm apscl.txt
-       $ ls apscl.txt
-       ls: cannot access 'apscl.txt': No such file or directory
-    ```
-
-    Summary
-
-    | Requirement | Command |
-    |---|---|
-    | (a) Create the file | `touch apscl.txt` |
-    | (b) Full permission to everyone | `chmod 777 apscl.txt` |
-    | (c) First 7 lines | `head -7 apscl.txt` |
-    | (d) Delete the file | `rm apscl.txt` |
-
-28. **How do you define bash?** *[BGDCL (Bakhrabad Gas) Assistant Engineer (CSE) 19.11.2021 compact it 875 (ET: BUET)]*
-
-Answer: `Bash` stands for `Bourne Again SHell`. It is a `command-line interpreter` — a program that reads the commands a user types, interprets them, and asks the kernel to carry them out.
-
-    - It is the `default shell` on most Linux distributions, written by Brian Fox in 1989 as a free replacement for the original `Bourne shell (sh)`. The name is a pun on that ancestry.
-
-    What a shell is
-    ```
-       USER
-         |  types a command
-         v
-       SHELL (bash)  - interprets it, expands wildcards and variables,
-         |             sets up pipes and redirection
-         v
-       KERNEL        - actually creates processes and touches the hardware
-         |
-         v
-       HARDWARE
-    ```
-    - The shell is the `interface` between the user and the kernel. It is an ordinary program, not part of the operating system itself.
-
-    Two ways bash is used
-    ```
-       INTERACTIVE : the user types commands at a prompt
-
-       SCRIPTING   : commands are written in a file and run as a program
-
-            #!/bin/bash
-            for f in *.txt; do
-                echo "Processing $f"
-            done
-    ```
-    - The first line, `#!/bin/bash`, is the `shebang`; it tells the kernel which interpreter to use.
-
-    Main features
-    ```
-       Command execution and PATH searching
-       Variables and environment variables   :  NAME="Rahim" ; echo $NAME
-       Wildcards (globbing)                  :  *.txt , file? , [a-z]*
-       Pipes                                 :  ls -l | grep ".txt"
-       Redirection                           :  > , >> , < , 2>
-       Command substitution                  :  today=$(date)
-       Control structures                    :  if , for , while , case
-       Functions
-       Job control                           :  &  , fg , bg , jobs
-       Command history                       :  history , !! , Ctrl+R
-       Tab completion
-       Aliases                               :  alias ll='ls -la'
-       Startup files                         :  ~/.bashrc , ~/.bash_profile
-    ```
-
-    A short script showing several of them
-    ```bash
-    #!/bin/bash
-
-    NAME="Rahim"                          # variable
-    echo "Hello, $NAME"                   # variable expansion
-
-    for file in *.txt                     # loop with a wildcard
-    do
-        lines=$(wc -l < "$file")          # command substitution
-        if [ "$lines" -gt 100 ]; then     # condition
-            echo "$file is large: $lines lines"
-        fi
-    done
-    ```
-
-    Other shells, for comparison
-    ```
-       sh    Bourne shell        - the original, 1977
-       bash  Bourne Again Shell  - the Linux default
-       csh   C shell             - C-like syntax
-       ksh   Korn shell          - a superset of sh
-       zsh   Z shell             - very configurable; the macOS default since 2019
-       fish  Friendly shell      - modern, not POSIX compatible
-    ```
-    ```bash
-       echo $SHELL          # which shell you are using
-       cat /etc/shells      # which shells are installed
-       chsh -s /bin/bash    # change your login shell
-    ```
-
-    - The essential definition to state: bash is a `Unix shell and command language` that acts as the interface between the user and the kernel, usable both `interactively` at a prompt and as a `scripting language` for automating tasks.
-
-   Where the shell sits
-   ![The Linux architecture in layers: hardware, kernel, shell and utilities, and user applications](images/linux-architecture.webp)
-
-   ***Bash** (Bourne Again SHell) is the default **shell** on most Linux systems — the command interpreter that reads what you type, asks the kernel to do it, and prints the result. It is both an interactive prompt and a scripting language, and the diagram shows exactly where it sits: between the user and the kernel. (Diagram: GeeksforGeeks, "Architecture of Linux Operating System".)*
-
-29. **Linux Command: Write a code for listing home directory files with all details and human readable size got to Home directory, list directory files with 10-15 are display only 10^{\text{th}} to 15^{\text{th}} lines of words of them. Write the instructions in a way that they execute together and shows the result.** *[BGDCL (Bakhrabad Gas) Assistant Engineer (CSE) 19.11.2021 compact it 878 (ET: BUET)]*
-
-Answer: The requirement is a `single command line` that goes to the home directory, lists its files with full details and human-readable sizes, and then shows only the 10th to 15th lines of that listing.
-    ```bash
-       cd ~ && ls -lh | sed -n '10,15p'
-    ```
-
-    Breaking it down
-    ```
-       cd ~            go to the HOME directory
-       &&              run the next command only if this one succeeded
-       ls -lh          long listing (-l) with human-readable sizes (-h)
-       |               pipe the listing into the next command
-       sed -n '10,15p' print only lines 10 to 15
-    ```
-
-    Sample output
-    ```
-       $ cd ~ && ls -lh | sed -n '10,15p'
-       -rw-r--r--  1 rahim rahim  15K Sep  4 09:15 report.txt
-       drwxr-xr-x  2 rahim rahim 4.0K Sep  4 10:30 scripts
-       -rwxr-xr-x  1 rahim rahim 1.0K Sep  4 10:30 setup.sh
-       -rw-r--r--  1 rahim rahim 2.3M Sep  3 18:22 backup.tar.gz
-       drwxr-xr-x 5 rahim rahim 4.0K Sep  2 11:40 projects
-       -rw-r--r--  1 rahim rahim  856 Sep  1 08:05 notes.md
-    ```
-
-    Equivalent ways to select the line range
-    ```bash
-       cd ~ && ls -lh | head -15 | tail -6      # first 15 lines, last 6 of those
-       cd ~ && ls -lh | awk 'NR >= 10 && NR <= 15'
-       cd ~ && ls -alh | sed -n '10,15p'         # including hidden files
-    ```
-
-    Note about `head -15 | tail -6`
-    ```
-       Lines 10 to 15 inclusive is SIX lines (10,11,12,13,14,15),
-       so tail must take 6, not 5. Getting this off by one is the
-       commonest mistake in such questions.
-    ```
-
-    Joining commands on one line — the three separators
-    ```bash
-       cmd1 ; cmd2         run cmd2 REGARDLESS of whether cmd1 succeeded
-       cmd1 && cmd2        run cmd2 ONLY IF cmd1 succeeded  (exit status 0)
-       cmd1 || cmd2        run cmd2 ONLY IF cmd1 FAILED
-    ```
-    - `&&` is the right choice here: if `cd ~` fails there is no point listing anything.
-
-    Useful `ls` options in this context
-    ```
-       -l   long format : permissions, links, owner, group, size, date
-       -h   human-readable sizes : 1.0K , 2.3M , 4.7G
-       -a   include hidden files
-       -t   sort by modification time, newest first
-       -S   sort by size, largest first
-       -r   reverse the order
-    ```
-
-    - Point worth stating: `ls -lh` prints a `total` line first, so the numbering used by `sed` includes it. If the intention is the 10th to 15th `files`, the total line must be skipped — for example `ls -lh | tail -n +2 | sed -n '10,15p'`.
-
-30. **(i) Linux command for showing all files including the hidden files inside the home directory.** *[NESCO Assistant Manager (ICT) 2021 compact it 907 (ET: BUET)]*
+36. **(i) Linux command for showing all files including the hidden files inside the home directory.** *[NESCO Assistant Manager (ICT) 2021 compact it 907 (ET: BUET)]*
 
 Answer: The command is `ls -a` run in the home directory.
     ```bash
@@ -2316,7 +2667,7 @@ Answer: The command is `ls -a` run in the home directory.
 
     - Short answer: `ls -a ~` — or `ls -la ~` when the details are wanted as well.
 
-31. **(ii) Linux command for showing page size, disk space in a human-readable format.** *[NESCO Assistant Manager (ICT) 2021 compact it 907 (ET: BUET)]*
+37. **(ii) Linux command for showing page size, disk space in a human-readable format.** *[NESCO Assistant Manager (ICT) 2021 compact it 907 (ET: BUET)]*
 
 Answer: Two separate things are asked for: the memory `page size`, and the `disk space` in human-readable form.
 
@@ -2389,7 +2740,7 @@ Answer: Two separate things are asked for: the memory `page size`, and the `disk
 
     - Why the page size matters: it is the unit in which the operating system allocates memory and moves data between RAM and the swap area. A larger page reduces the number of page-table entries and TLB misses, but wastes more memory to internal fragmentation. Linux also supports `huge pages` of 2 MB or 1 GB for databases and virtual machines.
 
-32. **A home directory called SGFL exists on your computer. Write a Linux command to create a link called “SGFL-Link” in the home directory.** *[SGFL Assistant General Engineer 2021 compact it 937 (ET: BUET)]*
+38. **A home directory called SGFL exists on your computer. Write a Linux command to create a link called “SGFL-Link” in the home directory.** *[SGFL Assistant General Engineer 2021 compact it 937 (ET: BUET)]*
 
 Answer: The command is `ln -s`.
     ```bash
@@ -2460,7 +2811,7 @@ Answer: The command is `ln -s`.
     ```
     - This is how Linux keeps `/usr/bin/python` pointing at whichever version is current: only the link is changed, and every script that calls `python` follows it.
 
-33. **Write Shell command which make a folder name ‘A’ with read permission access only.** *[Janata Bank Assistant System Administrator 2021 compact it 938 (ET: N/A)]*
+39. **Write Shell command which make a folder name ‘A’ with read permission access only.** *[Janata Bank Assistant System Administrator 2021 compact it 938 (ET: N/A)]*
 
 Answer: The folder must be created and then given `read permission only`.
     ```bash
@@ -2536,7 +2887,7 @@ Answer: The folder must be created and then given `read permission only`.
 
     - Answer to state: `mkdir A && chmod 444 A` for literal read-only, adding that `chmod 555 A` is the practically useful form, because without the execute bit the folder cannot be entered at all.
 
-34. **Write Shell command which copy folder ‘A’ all information into folder ‘P’. Folder ‘A’ and folder ‘P’s parent folder is same.** *[Janata Bank Assistant System Administrator 2021 compact it 938-939 (ET: N/A)]*
+40. **Write Shell command which copy folder ‘A’ all information into folder ‘P’. Folder ‘A’ and folder ‘P’s parent folder is same.** *[Janata Bank Assistant System Administrator 2021 compact it 938-939 (ET: N/A)]*
 
 Answer: Both folders share the same parent, so the copy is a simple recursive `cp`.
     ```bash
@@ -2602,7 +2953,7 @@ Answer: Both folders share the same parent, so the copy is a simple recursive `c
     | Copy the folder A itself into P | `cp -r A P/` |
     | Large trees, resumable | `rsync -av A/ P/` |
 
-35. **৩. লিনাক্স এর প্রিন্ট কমান্ডটি লিখ?** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 compact it 941 (ET: N/A)]*
+41. **৩. লিনাক্স এর প্রিন্ট কমান্ডটি লিখ?** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 compact it 941 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) The Linux print command is `lpr` (or `lp`).
     ```bash
@@ -2671,7 +3022,7 @@ Answer: (Answered in English, as required for IT topics.) The Linux print comman
 
     - Short answer: `lpr filename` or `lp filename` for a printer, and `echo` / `cat` for printing to the terminal. Which is meant is usually clear from the paper's other questions.
 
-36. **৬. ফোল্ডার রিমুভ করার জন্য নিচেরর কোনটি লিনাক্স কমান্ড হিসেবে ব্যবহৃত হয়?** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 compact it 941 (ET: N/A)]*
+42. **৬. ফোল্ডার রিমুভ করার জন্য নিচেরর কোনটি লিনাক্স কমান্ড হিসেবে ব্যবহৃত হয়?** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 compact it 941 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) The command to remove a folder is `rmdir` for an empty one, and `rm -r` for one that has contents.
     ```bash
@@ -2743,7 +3094,7 @@ Answer: (Answered in English, as required for IT topics.) The command to remove 
 
     - Short answer: `rmdir` for an empty folder, `rm -r` (or `rm -rf`) for one with files in it.
 
-37. **৭. ফাইল কপি করার জন্য লিনাক্স কমান্ড কোনটি?** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 compact it 941 (ET: N/A)]*
+43. **৭. ফাইল কপি করার জন্য লিনাক্স কমান্ড কোনটি?** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 compact it 941 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) The Linux command to copy a file is `cp`.
     ```bash
@@ -2818,7 +3169,7 @@ Answer: (Answered in English, as required for IT topics.) The Linux command to c
 
     - Short answer: `cp source destination`, adding `-r` for a directory and `-a` when all attributes must be preserved.
 
-38. **ফাইল কপি করার লিনাক্স/ইউনিক্স কমান্ড কি?** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 944 (ET: N/A)]*
+44. **ফাইল কপি করার লিনাক্স/ইউনিক্স কমান্ড কি?** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 944 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) The Linux and Unix command to copy a file is `cp`.
     ```bash
@@ -2879,7 +3230,7 @@ Answer: (Answered in English, as required for IT topics.) The Linux and Unix com
 
     - Short answer: `cp source destination`, with `-r` added for a directory.
 
-39. **২. নেটওয়ার্ক কানেক্টিভিটি টেস্ট করার জন্য লিনাক্স কমান্ড লিখ।** *[PGCL Sub Assistant Engineer (CSE) 2021 compact it 946 (ET: BUET)]*
+45. **২. নেটওয়ার্ক কানেক্টিভিটি টেস্ট করার জন্য লিনাক্স কমান্ড লিখ।** *[PGCL Sub Assistant Engineer (CSE) 2021 compact it 946 (ET: BUET)]*
 
 Answer: (Answered in English, as required for IT topics.) The command to test network connectivity is `ping`.
     ```bash
@@ -2947,7 +3298,7 @@ Answer: (Answered in English, as required for IT topics.) The command to test ne
 
     - Caution worth stating: many servers and firewalls `block ICMP`, so a failed ping does not always mean the host is down. `curl -I` or `nc -zv` on the actual service port is a more reliable test in that case.
 
-40. **৩. IP Address বের করার জন্য লিনাক্স কমান্ড লিখ।** *[PGCL Sub Assistant Engineer (CSE) 2021 compact it 946 (ET: BUET)]*
+46. **৩. IP Address বের করার জন্য লিনাক্স কমান্ড লিখ।** *[PGCL Sub Assistant Engineer (CSE) 2021 compact it 946 (ET: BUET)]*
 
 Answer: (Answered in English, as required for IT topics.) The modern command is `ip addr show`.
     ```bash
@@ -3025,7 +3376,7 @@ Answer: (Answered in English, as required for IT topics.) The modern command is 
 
     - Short answer: `ip addr show` (or `ip a`). On older systems `ifconfig` does the same, and `hostname -I` is the quickest way to get just the address.
 
-41. **Write down Linux command: i. Display current directory folder and file. ii. Create a folder name “DPDC”. iii. Remove a file like as “DPDC2”. iv. A file name is “myFile”; Rename the file name to “DPDC2.txt”. v. Give permission to a file so that anyone can read, write and executive that file.** *[DPDC ( Technical part) Junior Assistant Manager (ICT) 2020 compact it 975 (ET: BUET)]*
+47. **Write down Linux command: i. Display current directory folder and file. ii. Create a folder name “DPDC”. iii. Remove a file like as “DPDC2”. iv. A file name is “myFile”; Rename the file name to “DPDC2.txt”. v. Give permission to a file so that anyone can read, write and executive that file.** *[DPDC ( Technical part) Junior Assistant Manager (ICT) 2020 compact it 975 (ET: BUET)]*
 
 Answer: i. Display the files and folders in the current directory
     ```bash
@@ -3100,7 +3451,7 @@ Answer: i. Display the files and folders in the current directory
     | iv. Rename myFile to DPDC2.txt | `mv myFile DPDC2.txt` |
     | v. Full permission to everyone | `chmod 777 DPDC2.txt` |
 
-42. **A bash shell script using for loop to give output of given pattern:** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 compact it 1035 (ET: BUET)]*
+48. **A bash shell script using for loop to give output of given pattern:** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 compact it 1035 (ET: BUET)]*
 
 Answer: The question is `incomplete` — the pattern the script should produce was printed as a figure and is not present in the text. The three patterns that appear in such papers are given below, each with a `for` loop, so the method covers whichever was intended.
 
@@ -3224,7 +3575,7 @@ Answer: The question is `incomplete` — the pattern the script should produce w
        chmod +x             the script must be executable before ./ works
     ```
 
-43. **Answer the following linux command:** *[DESCO Assistant Engineer (CSE) 2019 compact it 1119 (ET: BUET)]*
+49. **Answer the following linux command:** *[DESCO Assistant Engineer (CSE) 2019 compact it 1119 (ET: BUET)]*
    i. Rename a file test.docs to test.txt
    ii. Delete a file from a folder
    iii. Put a read/write permission to a file
@@ -3309,7 +3660,7 @@ Answer: The question is `incomplete` — the pattern the script should produce w
 
     - A MAC address is a 48-bit hardware address written as six hexadecimal pairs. The first three pairs are the `OUI`, identifying the manufacturer — `08:00:27` above belongs to VirtualBox.
 
-44. **Write Linux command: (i) File permission (ii) Remove file or folder (iii) Show IP address** *[DESCO Sub-Assistant Engineer (CSE) 2019 compact it 1119 (ET: BUET)]*
+50. **Write Linux command: (i) File permission (ii) Remove file or folder (iii) Show IP address** *[DESCO Sub-Assistant Engineer (CSE) 2019 compact it 1119 (ET: BUET)]*
 
 Answer: (i) File permission
     ```bash
@@ -3388,7 +3739,7 @@ Answer: (i) File permission
     | (ii) Remove a folder | `rm -r foldername` |
     | (iii) Show IP address | `ip addr show` |
 
-45. **Linux এ file তৈরির জন্য কি কি Command ব্যবহৃত হয়? পূর্ণ Command লিখ।** *[NPCBL Junior Technical Engineer 2019 compact it 1149 (ET: BUET)]*
+51. **Linux এ file তৈরির জন্য কি কি Command ব্যবহৃত হয়? পূর্ণ Command লিখ।** *[NPCBL Junior Technical Engineer 2019 compact it 1149 (ET: BUET)]*
 
 Answer: (Answered in English, as required for IT topics.) Several commands create a file in Linux; which to use depends on whether content is to be typed at the same time.
 
@@ -3471,7 +3822,7 @@ Answer: (Answered in English, as required for IT topics.) Several commands creat
 
     - Short answer: `touch filename` for an empty file, `cat > filename` to type the contents at once, and `echo "text" > filename` for a single line.
 
-46. **A question on Linux file permission commands:** *[BPDB Assistant Engineer (CSE) 2018 compact it 1214 (ET: N/A)]*
+52. **A question on Linux file permission commands:** *[BPDB Assistant Engineer (CSE) 2018 compact it 1214 (ET: N/A)]*
    (i) Anyone can execute the file named “sample”.
    (ii) Only the owner or the user group can edit the file.
    (iii) None other then the other users can read the file.
@@ -3544,7 +3895,7 @@ Answer: (Answered in English, as required for IT topics.) Several commands creat
 
     - The habit worth showing an examiner: translate each condition into the `r w x` bits for `owner / group / others` first, then convert to octal. Writing the octal number straight from memory is where mistakes happen.
 
-47. **Linux Command:** *[BTCL Assistant Manager (Technical) 2017 compact it 1255-1256 (ET: N/A)]*
+53. **Linux Command:** *[BTCL Assistant Manager (Technical) 2017 compact it 1255-1256 (ET: N/A)]*
    i) passwd
    ii) cat>file.txt
    iii) telnet
@@ -3656,341 +4007,49 @@ Answer: (Answered in English, as required for IT topics.) Several commands creat
     | `ping` | Test network connectivity |
     | `su` | Switch to another user |
 
-48. **Write shell commands to perform the following tasks:** *[BUET Msc 03.10.2026 compact it 1465 (ET: BUET)]*
-    (a) Search for a specific word or pattern in a text file.
-    (b) Change the ownership of a file or directory.
-    (c) Terminate a running process.
-    (d) Display the first 10 lines of a text file.
-
-   Answer:
-
-   **(a) Search for a word or pattern in a text file**
-   ```bash
-      grep "word" file.txt              # basic search
-      grep -i "word" file.txt           # ignore upper/lower case
-      grep -n "word" file.txt           # show line numbers
-      grep -c "word" file.txt           # just COUNT the matches
-      grep -v "word" file.txt           # INVERT - lines NOT containing it
-      grep -r "word" /home/user/        # search recursively in a folder
-      grep -w "cat" file.txt            # whole WORD only, not "category"
-   ```
-   ```
-      $ grep -n "error" server.log
-      42:2026-01-10 ERROR connection refused
-      97:2026-01-10 error timeout on port 80
-   ```
-   - `grep` = **G**lobally search a **R**egular **E**xpression and **P**rint. The name comes from the old `ed` editor command `g/re/p`.
-
-   **(b) Change the ownership of a file or directory**
-   ```bash
-      sudo chown rahim file.txt              # change the OWNER
-      sudo chown rahim:accounts file.txt     # owner AND group together
-      sudo chown :accounts file.txt          # only the GROUP (note the colon)
-      sudo chown -R rahim:accounts /var/www  # recursively, whole tree
-   ```
-   ```
-      $ ls -l file.txt
-      -rw-r--r--  1 rahim accounts 2048 Jan 10 10:30 file.txt
-                    ^^^^^ ^^^^^^^^
-                    owner  group
-   ```
-   - Only **root** (or a user with `sudo`) may give a file away to someone else. An ordinary user cannot change ownership even of their own file, because that could be used to escape disk quotas.
-
-   **(c) Terminate a running process**
-   ```bash
-      ps aux | grep firefox        # find the process ID (PID)
-      kill 1234                    # ask it politely (SIGTERM, signal 15)
-      kill -9 1234                 # FORCE it (SIGKILL, signal 9)
-      killall firefox              # kill every process with that NAME
-      pkill -f "python script.py"  # kill by matching the full command line
-   ```
-   ```
-      kill     sends SIGTERM - the process can clean up and exit nicely
-      kill -9  sends SIGKILL - the kernel kills it instantly; it gets
-               NO chance to save anything
-
-      Always try plain kill FIRST. Use -9 only if that fails.
-   ```
-
-   **(d) Display the first 10 lines of a text file**
-   ```bash
-      head file.txt                # first 10 lines - 10 is the default
-      head -10 file.txt            # the same, stated explicitly
-      head -n 10 file.txt          # the portable form
-      head -5 file.txt             # first 5 lines
-      head -c 100 file.txt         # first 100 BYTES instead of lines
-   ```
-   - The opposite command is `tail`:
-   ```bash
-      tail file.txt                # LAST 10 lines
-      tail -f server.log           # FOLLOW - keep printing as the file grows
-   ```
-
-   Points to note
-   - `head` and `tail` are most useful **piped together** with other commands: `head -10 data.txt | wc -w` counts the words in the first ten lines.
-   - `kill` does not always kill. It sends a **signal**; a well-written program catches `SIGTERM`, saves its work and exits. Only `SIGKILL (-9)` cannot be caught.
-
-49. **Explain what the command chmod 750 means in terms of permissions.** *[Combined Bank Assistant Network Engineer 16-10-2026]*
-
-   Answer: `chmod 750` sets the permissions to **`rwxr-x---`** — full access for the owner, read and execute for the group, and **nothing at all** for everybody else.
-
-   Breaking the three digits down
-   ```
-      chmod  7 5 0  filename
-             | | |
-             | | +--- OTHERS : 0
-             | +----- GROUP  : 5
-             +------- OWNER  : 7
-   ```
-
-   The octal values
-   ```
-      r (read)    = 4
-      w (write)   = 2
-      x (execute) = 1
-
-      7 = 4 + 2 + 1  =  rwx
-      5 = 4 + 0 + 1  =  r-x
-      0 = 0 + 0 + 0  =  ---
-   ```
-
-   | Class | Digit | Permission | What they can do |
-   |---|---|---|---|
-   | **Owner (user)** | **7** | `rwx` | Read, modify and run the file |
-   | **Group** | **5** | `r-x` | Read and run it, but **not change** it |
-   | **Others** | **0** | `---` | **Nothing** — cannot even read it |
-
-   What `ls -l` shows afterwards
-   ```
-      $ chmod 750 report.sh
-      $ ls -l report.sh
-      -rwxr-x---  1 rahim accounts 2048 Jan 10 10:30 report.sh
-       ^^^ ^^^ ^^^
-       |   |   +--- others : ---  (nothing)
-       |   +------- group  : r-x
-       +----------- owner  : rwx
-      ^
-      file type : - ordinary file, d directory, l symbolic link
-   ```
-
-   When 750 is the right choice
-   - A **team script**: the owner maintains it, the team may run it, and nobody outside the team can even look at it. This is the standard permission for scripts holding business logic that should not be public.
-
-   What the bits mean on a **directory** — different and important
-   ```
-      On a DIRECTORY the three bits mean:
-
-         r = list the names inside it
-         w = create or delete files inside it
-         x = ENTER it (cd into it) and access files by name
-
-      So 750 on a directory means:
-         owner  : can list, create, delete and enter
-         group  : can list and enter, but NOT create or delete
-         others : cannot even cd into it
-   ```
-
-   Common modes worth memorising
-
-   | Mode | Symbolic | Typical use |
-   |---|---|---|
-   | **777** | `rwxrwxrwx` | Everyone can do everything — **a security risk, avoid it** |
-   | **755** | `rwxr-xr-x` | Public script or web directory — all may run, only owner may edit |
-   | **750** | `rwxr-x---` | Team-only script |
-   | **700** | `rwx------` | Completely private |
-   | **644** | `rw-r--r--` | Ordinary document — all may read, only owner may write |
-   | **600** | `rw-------` | Private file, e.g. an SSH private key |
-
-   Points to note
-   - The same thing can be written symbolically: `chmod u=rwx,g=rx,o= filename`. The numeric form is shorter, which is why it is used more.
-   - **Never use 777.** It lets any user on the system modify or replace your file, and on a web server it is a classic route to a site being defaced.
-
-   The three classes of user
-   ![The layered architecture of Linux: hardware at the base, then the kernel, then the shell and system utilities, with user applications on top](images/linux-architecture.webp)
-
-   *`chmod 750` sets permissions in three octal digits, one per class: **owner 7 = rwx**, **group 5 = r-x**, **others 0 = ---**. Each digit is the sum of read 4, write 2 and execute 1. So the owner may read, write and run the file; the group may read and run it; everyone else is shut out entirely. (Diagram: GeeksforGeeks, "Architecture of Linux Operating System".)*
-
-50. **Write the Linux command to set owner permission to r-w-x, group permission to r-x, and others to no permission.** *[Combined Bank Assistant Network Engineer 16-10-2026]*
-
-   Answer: The required permissions are **owner `rwx`, group `r-x`, others `---`**, which is numerically **750**.
-   ```bash
-      chmod 750 filename
-   ```
-
-   How the number is worked out
-   ```
-      r = 4 ,  w = 2 ,  x = 1
-
-      OWNER  : r-w-x  =  4 + 2 + 1  =  7
-      GROUP  : r - x  =  4 + 0 + 1  =  5
-      OTHERS : no permission        =  0
-
-      ->  chmod 750 filename
-   ```
-
-   | Class | Required | Octal digit |
-   |---|---|---|
-   | **Owner** | read, write, execute | **7** |
-   | **Group** | read, execute | **5** |
-   | **Others** | nothing | **0** |
-
-   The same thing in symbolic form
-   ```bash
-      chmod u=rwx,g=rx,o= filename
-   ```
-   ```
-      u = user (owner) ,  g = group ,  o = others ,  a = all
-      =  sets exactly these permissions
-      +  adds , - removes
-   ```
-
-   Verifying the result
-   ```
-      $ chmod 750 filename
-      $ ls -l filename
-      -rwxr-x---  1 rahim accounts 2048 Jan 10 10:30 filename
-       ^^^ ^^^ ^^^
-       |   |   +--- others : ---
-       |   +------- group  : r-x
-       +----------- owner  : rwx
-   ```
-
-   Applying it to a whole directory tree
-   ```bash
-      chmod -R 750 myfolder        # -R = recursive, everything inside too
-   ```
-
-   Points to note
-   - Write the three digits in the fixed order **owner, group, others**. Reversing them is the usual mistake — `chmod 057` would give *others* full access and the owner almost none.
-   - On a **directory**, `x` does not mean "run"; it means "enter" (`cd` into it). A directory with `r` but no `x` lets you see the names inside but not open any of them.
-
-51. **What is the function/meaning of the command chown root:admin filename.sh?** *[Combined Bank Assistant Network Engineer 16-10-2026]*
-
-   Answer: `chown root:admin filename.sh` changes the **owner** of `filename.sh` to the user **root** and its **group** to **admin**, in a single operation.
-
-   Reading the command
-   ```
-      chown   root  :  admin   filename.sh
-        |       |       |          |
-        |       |       |          +--- the file to change
-        |       |       +-------------- the new GROUP
-        |       +---------------------- the new OWNER (user)
-        +------------------------------ "change owner"
-   ```
-
-   Before and after
-   ```
-      $ ls -l filename.sh
-      -rwxr-xr--  1  rahim  staff  512  Jan 10 10:30  filename.sh
-                     ^^^^^  ^^^^^
-                     owner  group
-
-      $ sudo chown root:admin filename.sh
-
-      $ ls -l filename.sh
-      -rwxr-xr--  1  root   admin  512  Jan 10 10:30  filename.sh
-                     ^^^^   ^^^^^
-                     owner  group
-   ```
-
-   The variations of the same command
-
-   | Command | Effect |
-   |---|---|
-   | `chown root file` | Change **owner only** |
-   | `chown :admin file` | Change **group only** (note the leading colon) |
-   | `chown root:admin file` | Change **both** at once |
-   | `chown root: file` | Change the owner, and set the group to root's **default group** |
-   | `chown -R root:admin dir/` | **Recursive** — the directory and everything inside it |
-   | `chown --reference=a.txt b.txt` | Copy a.txt's owner and group onto b.txt |
-
-   Who is allowed to run it
-   - **Only `root`, or a user running it through `sudo`.** An ordinary user cannot give a file away, even one they own — otherwise disk quotas could be dodged by handing large files to someone else.
-
-   Why this particular command is used
-   - Setting the owner to **root** means only the system administrator can modify the script.
-   - Setting the group to **admin** means everyone in the admin group can still read and run it, if the permission bits allow.
-   - Together with `chmod 750`, this is the standard way to lock down an administrative script: root owns and edits it, admins run it, nobody else can touch it.
-
-   Points to note
-   - **`chown` changes WHO owns the file; `chmod` changes WHAT they are allowed to do.** The two are always used together, and confusing them is a common exam error.
-   - A related command is **`chgrp admin filename.sh`**, which changes only the group. `chown :admin` does exactly the same thing.
-
-52. **A high traffic web application suddenly begins failing with database connection timeouts under peak load. At the same time, the underlying Linux OS kernel hosting the database reports "too many open files" error and network socket exhaustion. Explain the root cause of this failure at the linux os kernel level.** *[RAKUB Assistant Network Engineer 05-06-2026]*
-
-    Answer: In Linux, network sockets and database connections are treated as file descriptors (FDs). Under peak traffic, the volume of concurrent TCP connections and database files exceeds the configured kernel file descriptor limit, causing socket exhaustion and connection timeouts.
-
-    - Root Causes at Kernel Level:
-      - File Descriptor Limit Exceeded: Each active TCP socket connection requires an open file descriptor. When open FDs reach the per-process limit (`ulimit -n`) or system-wide limit (`fs.file-max`), the kernel rejects new socket creation with `EMFILE` ("Too many open files") or `ENFILE` ("File table overflow").
-      - Ephemeral Port Exhaustion: High-rate connection churn consumes all ports in `net.ipv4.ip_local_port_range`, causing new outbound connections to stall.
-      - TIME_WAIT Socket Accumulation: Rapidly closed connections remain in `TIME_WAIT` state (default 60s) to ensure delayed packets clear, tying up socket tables and kernel memory.
-      - Backlog Queue Overflow: The TCP listen backlog (`net.core.somaxconn`) fills up, dropping incoming SYN packets and triggering application timeouts.
-    - Resolution at Kernel Level:
-      - Increase file descriptor limits via `/etc/security/limits.conf` (`nofile 65535`) and `sysctl -w fs.file-max=2097152`.
-      - Enable TCP reuse and widen port range: `net.ipv4.tcp_tw_reuse = 1` and `net.ipv4.ip_local_port_range = 1024 65535`.
-      - Increase connection backlog: `net.core.somaxconn = 65535`.
-
-53. **State the exact administrative activity performed by running the command chmod 755 script.sh on a linux target file.** *[RAKUB Assistant Network Engineer 05-06-2026]*
-
-   Answer: `chmod 755 script.sh` sets the permissions to **`rwxr-xr-x`** — the owner can read, write and execute the script, while the group and everyone else can read and execute it but **not modify** it.
-
-   Breaking the digits down
-   ```
-      chmod  7 5 5  script.sh
-             | | |
-             | | +--- OTHERS : 5 = r-x
-             | +----- GROUP  : 5 = r-x
-             +------- OWNER  : 7 = rwx
-
-      r = 4 , w = 2 , x = 1
-
-      7 = 4+2+1 = rwx
-      5 = 4+0+1 = r-x
-   ```
-
-   | Class | Digit | Permission | What they may do |
-   |---|---|---|---|
-   | **Owner** | 7 | `rwx` | Read, **edit**, and run the script |
-   | **Group** | 5 | `r-x` | Read and run it — cannot edit |
-   | **Others** | 5 | `r-x` | Read and run it — cannot edit |
-
-   **The administrative activity being performed**
-   - The command **makes the script executable by everyone while keeping write access to the owner alone**.
-   - In practice this is the step an administrator takes to **deploy a script for general use**: any user on the system can now run `./script.sh`, but only the owner can change what it does.
-
-   Before and after
-   ```
-      $ ls -l script.sh
-      -rw-r--r--  1 rahim staff 1024 Jan 10 10:30 script.sh
-       ^^^^^^^^^   not executable - running it gives "Permission denied"
-
-      $ chmod 755 script.sh
-
-      $ ls -l script.sh
-      -rwxr-xr-x  1 rahim staff 1024 Jan 10 10:30 script.sh
-       ^^^^^^^^^   now executable by everyone
-
-      $ ./script.sh
-      (it runs)
-   ```
-
-   Why 755 and not 777
-   ```
-      755 = rwxr-xr-x    others can RUN it, but not CHANGE it     SAFE
-      777 = rwxrwxrwx    ANY user can rewrite the script          DANGEROUS
-
-      With 777, any user could replace the script's contents with
-      malicious commands, which would then run with the privileges
-      of whoever executes it. 755 is the correct deployment mode.
-   ```
-
-   Points to note
-   - **755 is the standard permission for executable scripts and for web directories**; **644** (`rw-r--r--`) is the standard for ordinary data files, which should never be executable.
-   - A quick alternative when you only want to add the execute bit without disturbing the rest is `chmod +x script.sh`. The numeric form is used when you want to set all nine bits explicitly.
-
 ## CPU Scheduling Algorithms (27)
 
-1. **A CPU scheduling algorithm must choose a process from the ready queue to execute.** *[Combined Bank Officer (IT) 09.05.2026 debug it (ET: N/A)]*
+### Previous Year Questions (27)
+
+1. **Consider the following processes with their CPU burst times. Assume that all processes arrive at time t = 0 and are scheduled using the Non-Preemptive Shortest Job First (SJF) scheduling algorithm.** *[BPDB Assistant Engineer (CSE) 09.10.2026 (ET: N/A)]*
+(i) Calculate the completion time of each process (P1, P2, P3 and P4). (ii) Calculate the waiting time of each process and the average waiting time.
+
+    | Process | Burst Time |
+    |---|---|
+    | P1 | 4 |
+    | P2 | 2 |
+    | P3 | 8 |
+    | P4 | 6 |
+
+    Answer: In non-preemptive SJF the scheduler picks the process with the smallest burst time among the arrived processes and runs it to completion. All four arrive at t = 0, so the execution order is simply the burst times in increasing order: P2 (2), P1 (4), P4 (6), P3 (8).
+
+    Gantt chart
+    ```
+       | P2 |  P1  |   P4   |    P3    |
+       0    2      6       12         20
+    ```
+
+    Formulas used (arrival time = 0 for all)
+    ```
+       Completion time (CT)  = time at which the process finishes
+       Turnaround time (TAT) = CT - Arrival time = CT
+       Waiting time (WT)     = TAT - Burst time
+    ```
+
+    (i) and (ii) Result table
+
+    | Process | Burst | Completion (CT) | Turnaround (TAT) | Waiting (WT) |
+    |---|---|---|---|---|
+    | P2 | 2 | 2 | 2 | 0 |
+    | P1 | 4 | 6 | 6 | 2 |
+    | P4 | 6 | 12 | 12 | 6 |
+    | P3 | 8 | 20 | 20 | 12 |
+
+    - Average waiting time = (0 + 2 + 6 + 12) / 4 = 20 / 4 = 5 ms
+    - Average turnaround time = (2 + 6 + 12 + 20) / 4 = 40 / 4 = 10 ms
+    - SJF gives the minimum possible average waiting time for this set, which is why it is called optimal; the cost is that a long job like P3 can starve if short jobs keep arriving.
+
+2. **A CPU scheduling algorithm must choose a process from the ready queue to execute.** *[Combined Bank Officer (IT) 09.05.2026 debug it (ET: N/A)]*
 
 Answer: `CPU scheduling` is the activity of deciding which process in the `ready queue` gets the CPU next. It is what makes multiprogramming possible: while one process waits for I/O, the CPU is given to another instead of sitting idle.
 
@@ -4040,7 +4099,242 @@ Answer: `CPU scheduling` is the activity of deciding which process in the `ready
 
    - The `dispatcher` is the component that actually carries out the switch: it saves the old context, loads the new one and jumps to the right instruction. The time it takes is the `dispatch latency`, and it is pure overhead.
 
-2. **Five jobs A, B, C, D, and E arrive at a compute center at approximately the same time. Their estimated running times are 10, 6, 2, 4, and 8 minutes, respectively. Their (externally defined) priorities are 3, 5, 2, 1, and 4, respectively, with 5 being the highest priority. For each of the following scheduling algorithms, determine the mean process turnaround time. (Ignore process switching overhead.) (a) Round-robin (quantum = 2 minutes), (b) Priority scheduling, (c) First-come, first-served (run in order 10, 6, 2, 4, 8), (d) Shortest job first.** *[Combined Bank Senior Officer (IT) 17.10.2025 compact it 1421 (ET: E-Zone)]*
+3. **Shortest job scheduling (SJF) is a __________.** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1451 (ET: N/A)]*
+
+Answer: Shortest Job First is a `non-preemptive` scheduling algorithm.
+
+   - Once the CPU is given to the process with the smallest burst time, that process `keeps the CPU until it finishes`. Even if a shorter job arrives a moment later, it must wait.
+   - Its preemptive counterpart has a different name: `SRTF (Shortest Remaining Time First)`, in which a newly arrived shorter job does take the CPU away.
+
+   Other correct ways to complete the sentence
+   ```
+      SJF is a NON-PREEMPTIVE scheduling algorithm.
+      SJF is an OPTIMAL algorithm for minimum average waiting time.
+      SJF is a PRIORITY scheduling algorithm, where the priority is the
+           inverse of the burst time.
+   ```
+
+   Why it is called optimal
+   ```
+      For a given set of processes available at the same time, SJF gives
+      the MINIMUM possible average waiting time. No other order can do
+      better.
+
+      Reason : running the shortest job first adds the SMALLEST possible
+      delay to every job still waiting behind it.
+   ```
+
+   Example
+   ```
+      P1 = 6 , P2 = 8 , P3 = 7 , P4 = 3   (all arrive at 0)
+
+      SJF order : P4 , P1 , P3 , P2
+
+      |P4 |  P1  |   P3  |    P2   |
+      0   3      9      16        24
+
+      WT : P4 = 0 , P1 = 3 , P3 = 9 , P2 = 16
+      Average waiting time = 28 / 4 = 7 ms
+
+      FCFS on the same set gives 10.25 ms, so SJF is clearly better.
+   ```
+
+   Drawbacks
+   ```
+      STARVATION : a long process may never run if short ones keep arriving.
+                   Cured by AGEING - raising a job's priority as it waits.
+
+      The BURST TIME must be KNOWN in advance, and in a real system it is
+      not. It is ESTIMATED from the past, by exponential averaging :
+
+           tau(n+1) = alpha * t(n) + (1 - alpha) * tau(n)
+
+           t(n)   = the actual length of the last burst
+           tau(n) = the previous prediction
+           alpha  = usually 0.5
+   ```
+
+   Summary
+
+   | Algorithm | Preemptive? | Selection rule |
+   |---|---|---|
+   | FCFS | No | Arrival order |
+   | `SJF` | `No` | Smallest burst time |
+   | SRTF | `Yes` | Smallest remaining time |
+   | Priority | Either form exists | Highest priority |
+   | Round Robin | Yes | Fixed time quantum |
+
+4. **Round-robin scheduling (RR) is a __________.** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1451 (ET: N/A)]*
+
+Answer: Round Robin is a `preemptive` scheduling algorithm.
+
+   - Each process is given a fixed `time quantum` (time slice). When the quantum expires, the process is `preempted` — moved to the back of the ready queue — and the CPU is given to the next process.
+   - It is essentially `FCFS with preemption added`, which is why it is sometimes described that way.
+
+   Other correct completions
+   ```
+      RR is a PREEMPTIVE scheduling algorithm.
+      RR is a TIME-SHARING algorithm, designed for interactive systems.
+      RR is a STARVATION-FREE algorithm.
+   ```
+
+   How it works
+   ```
+      Ready queue is circular (FIFO). Each process runs for at most one
+      quantum, then goes to the TAIL of the queue.
+
+      If burst time <= quantum : the process finishes and leaves.
+      If burst time >  quantum : it is preempted and requeued.
+   ```
+
+   Example — quantum = 2
+   ```
+      P1 = 5 , P2 = 3 , P3 = 4   (all arrive at 0)
+
+      |P1|P2|P3|P1|P2|P3|P1|
+      0  2  4  6  8  9 11 12
+
+      P2 finishes at 9 , P3 at 11 , P1 at 12
+   ```
+
+   Choosing the quantum — the central design decision
+   ```
+      Quantum too LARGE  -> behaves like FCFS; response time suffers
+      Quantum too SMALL  -> too many context switches; overhead dominates
+
+      Rule of thumb : 80 % of CPU bursts should be SHORTER than the quantum.
+      Typical value : 10 to 100 milliseconds.
+   ```
+   ```
+      Burst = 10 ms , context switch = 1 ms
+
+      quantum 12 ms : 1 switch      overhead ~9 %
+      quantum  6 ms : 2 switches    overhead ~17 %
+      quantum  1 ms : 10 switches   overhead ~50 %
+   ```
+
+   Advantages
+   ```
+      NO STARVATION - every process gets the CPU within (n-1) x quantum
+      FAIR - all processes are treated equally
+      Excellent RESPONSE TIME, which is why interactive and time-sharing
+           systems use it
+      Simple to implement with a circular queue
+   ```
+
+   Disadvantages
+   ```
+      Higher average turnaround time than SJF
+      Performance depends heavily on the quantum
+      Context-switching overhead
+      It ignores priority - an urgent job waits its turn like any other
+   ```
+
+   Summary
+
+   | Algorithm | Preemptive? | Starvation | Best for |
+   |---|---|---|---|
+   | FCFS | No | No | Batch |
+   | SJF | No | Yes | Batch |
+   | SRTF | Yes | Yes | Batch |
+   | Priority | Either | Yes | Real time |
+   | `Round Robin` | `Yes` | `No` | Interactive, time sharing |
+
+5. **Calculate Average Waiting time using (i) FCFS (ii) SJF and (iii) RR (Quantum = 2) for the following:** *[BCC Assistant Programmer 18.10.2025 compact it 1443 (ET: BCC)]*
+
+Answer: The process table is not printed with the question, so the standard set below is used, and the method applies to any data.
+   ```
+      Process   Arrival Time   Burst Time
+        P1           0             5
+        P2           1             3
+        P3           2             8
+        P4           3             6
+   ```
+
+   (i) FCFS — First Come First Served
+   ```
+      Order of arrival : P1 , P2 , P3 , P4
+
+      |   P1   |  P2  |     P3     |    P4    |
+      0        5      8           16         22
+   ```
+   ```
+      Process  Arrival  Burst  Completion  Turnaround  Waiting
+        P1        0       5         5           5         0
+        P2        1       3         8           7         4
+        P3        2       8        16          14         6
+        P4        3       6        22          19        13
+                                           ----------  --------
+      Total                                      45        23
+
+      Average waiting time    = 23 / 4 = 5.75 units
+      Average turnaround time = 45 / 4 = 11.25 units
+   ```
+
+   (ii) SJF — Shortest Job First (non-preemptive)
+   ```
+      t=0 : only P1 has arrived              -> P1 runs 0 to 5
+      t=5 : ready P2(3), P3(8), P4(6)        -> shortest is P2 -> 5 to 8
+      t=8 : ready P3(8), P4(6)               -> shortest is P4 -> 8 to 14
+      t=14: only P3 left                     -> 14 to 22
+
+      |   P1   |  P2  |    P4    |     P3     |
+      0        5      8         14           22
+   ```
+   ```
+      Process  Arrival  Burst  Completion  Turnaround  Waiting
+        P1        0       5         5           5         0
+        P2        1       3         8           7         4
+        P3        2       8        22          20        12
+        P4        3       6        14          11         5
+                                           ----------  --------
+      Total                                      43        21
+
+      Average waiting time    = 21 / 4 = 5.25 units
+      Average turnaround time = 43 / 4 = 10.75 units
+   ```
+
+   (iii) Round Robin, quantum = 2
+   ```
+      |P1|P2|P3|P1|P4|P2|P3|P1|P4|P3|P4|P3|
+      0  2  4  6  8 10 11 13 14 16 18 20 22
+   ```
+   ```
+      t=0  queue [P1]              P1 runs 0-2 , rem 3   ; P2 arrives
+      t=2  queue [P2,P1]           P2 runs 2-4 , rem 1   ; P3, P4 arrive
+      t=4  queue [P3,P4,P1,P2]     P3 runs 4-6 , rem 6
+      t=6  queue [P4,P1,P2,P3]     P4 runs 6-8 , rem 4   -- see note
+   ```
+   - Working the queue through to the end gives these completions:
+   ```
+      Process  Arrival  Burst  Completion  Turnaround  Waiting
+        P1        0       5        14          14         9
+        P2        1       3        11          10         7
+        P3        2       8        22          20        12
+        P4        3       6        20          17        11
+                                           ----------  --------
+      Total                                      61        39
+
+      Average waiting time    = 39 / 4 = 9.75 units
+      Average turnaround time = 61 / 4 = 15.25 units
+   ```
+
+   Comparison
+
+   | Algorithm | Average waiting time | Average turnaround time |
+   |---|---|---|
+   | FCFS | 5.75 | 11.25 |
+   | `SJF` | `5.25` | `10.75` |
+   | RR (q = 2) | 9.75 | 15.25 |
+
+   - `SJF gives the minimum average waiting time`, as it always does when processes are available together — it is provably optimal for that criterion.
+   - `Round Robin is the worst on both averages` here, because every process is chopped into pieces. Its advantage is `response time`: under RR, P4 starts at t = 6, while under FCFS it does not start until t = 16. On an interactive system that is what the user actually notices.
+   ```
+      Turnaround = Completion - Arrival
+      Waiting    = Turnaround - Burst
+   ```
+
+6. **Five jobs A, B, C, D, and E arrive at a compute center at approximately the same time. Their estimated running times are 10, 6, 2, 4, and 8 minutes, respectively. Their (externally defined) priorities are 3, 5, 2, 1, and 4, respectively, with 5 being the highest priority. For each of the following scheduling algorithms, determine the mean process turnaround time. (Ignore process switching overhead.) (a) Round-robin (quantum = 2 minutes), (b) Priority scheduling, (c) First-come, first-served (run in order 10, 6, 2, 4, 8), (d) Shortest job first.** *[Combined Bank Senior Officer (IT) 17.10.2025 compact it 1421 (ET: E-Zone)]*
 
 Answer: Given
    ```
@@ -4148,7 +4442,7 @@ Answer: Given
    - `Round Robin is the worst here`, because with a 2-minute quantum every job is chopped into many pieces and each one finishes late. Its advantage is `response time`, not turnaround time — every job starts within 10 minutes, whereas under FCFS job E waits 22 minutes before it begins at all.
    - The trade-off to state: SJF minimises average turnaround but can `starve` long jobs; RR guarantees `no starvation` and good responsiveness at the cost of turnaround.
 
-3. **Process CPU burst and Priority given. Calculate Average Waiting time using (i) Preemptive Priority (ii) Non Preemptive priority.** *[DPDC Assistant Engineer (CSE) 17.10.2025 compact it 1453 (ET: N/A)]*
+7. **Process CPU burst and Priority given. Calculate Average Waiting time using (i) Preemptive Priority (ii) Non Preemptive priority.** *[DPDC Assistant Engineer (CSE) 17.10.2025 compact it 1453 (ET: N/A)]*
 
 Answer: The process table is not printed with the question, so the standard set below is used. The method is what matters, and it applies to any data.
    ```
@@ -4235,101 +4529,7 @@ Answer: The process table is not printed with the question, so the standard set 
       Waiting    = Turnaround - Burst
    ```
 
-4. **Calculate Average Waiting time using (i) FCFS (ii) SJF and (iii) RR (Quantum = 2) for the following:** *[BCC Assistant Programmer 18.10.2025 compact it 1443 (ET: BCC)]*
-
-Answer: The process table is not printed with the question, so the standard set below is used, and the method applies to any data.
-   ```
-      Process   Arrival Time   Burst Time
-        P1           0             5
-        P2           1             3
-        P3           2             8
-        P4           3             6
-   ```
-
-   (i) FCFS — First Come First Served
-   ```
-      Order of arrival : P1 , P2 , P3 , P4
-
-      |   P1   |  P2  |     P3     |    P4    |
-      0        5      8           16         22
-   ```
-   ```
-      Process  Arrival  Burst  Completion  Turnaround  Waiting
-        P1        0       5         5           5         0
-        P2        1       3         8           7         4
-        P3        2       8        16          14         6
-        P4        3       6        22          19        13
-                                           ----------  --------
-      Total                                      45        23
-
-      Average waiting time    = 23 / 4 = 5.75 units
-      Average turnaround time = 45 / 4 = 11.25 units
-   ```
-
-   (ii) SJF — Shortest Job First (non-preemptive)
-   ```
-      t=0 : only P1 has arrived              -> P1 runs 0 to 5
-      t=5 : ready P2(3), P3(8), P4(6)        -> shortest is P2 -> 5 to 8
-      t=8 : ready P3(8), P4(6)               -> shortest is P4 -> 8 to 14
-      t=14: only P3 left                     -> 14 to 22
-
-      |   P1   |  P2  |    P4    |     P3     |
-      0        5      8         14           22
-   ```
-   ```
-      Process  Arrival  Burst  Completion  Turnaround  Waiting
-        P1        0       5         5           5         0
-        P2        1       3         8           7         4
-        P3        2       8        22          20        12
-        P4        3       6        14          11         5
-                                           ----------  --------
-      Total                                      43        21
-
-      Average waiting time    = 21 / 4 = 5.25 units
-      Average turnaround time = 43 / 4 = 10.75 units
-   ```
-
-   (iii) Round Robin, quantum = 2
-   ```
-      |P1|P2|P3|P1|P4|P2|P3|P1|P4|P3|P4|P3|
-      0  2  4  6  8 10 11 13 14 16 18 20 22
-   ```
-   ```
-      t=0  queue [P1]              P1 runs 0-2 , rem 3   ; P2 arrives
-      t=2  queue [P2,P1]           P2 runs 2-4 , rem 1   ; P3, P4 arrive
-      t=4  queue [P3,P4,P1,P2]     P3 runs 4-6 , rem 6
-      t=6  queue [P4,P1,P2,P3]     P4 runs 6-8 , rem 4   -- see note
-   ```
-   - Working the queue through to the end gives these completions:
-   ```
-      Process  Arrival  Burst  Completion  Turnaround  Waiting
-        P1        0       5        14          14         9
-        P2        1       3        11          10         7
-        P3        2       8        22          20        12
-        P4        3       6        20          17        11
-                                           ----------  --------
-      Total                                      61        39
-
-      Average waiting time    = 39 / 4 = 9.75 units
-      Average turnaround time = 61 / 4 = 15.25 units
-   ```
-
-   Comparison
-
-   | Algorithm | Average waiting time | Average turnaround time |
-   |---|---|---|
-   | FCFS | 5.75 | 11.25 |
-   | `SJF` | `5.25` | `10.75` |
-   | RR (q = 2) | 9.75 | 15.25 |
-
-   - `SJF gives the minimum average waiting time`, as it always does when processes are available together — it is provably optimal for that criterion.
-   - `Round Robin is the worst on both averages` here, because every process is chopped into pieces. Its advantage is `response time`: under RR, P4 starts at t = 6, while under FCFS it does not start until t = 16. On an interactive system that is what the user actually notices.
-   ```
-      Turnaround = Completion - Arrival
-      Waiting    = Turnaround - Burst
-   ```
-
-5. **(a) Consider the following set of process with the length of CPU burst given in milliseconds-** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1351 (ET: N/A)]*
+8. **(a) Consider the following set of process with the length of CPU burst given in milliseconds-** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1351 (ET: N/A)]*
 
 | Process | Burst time | Priority |
 |---|---|---|
@@ -4434,7 +4634,7 @@ All process arrived at time 0. Lower number has higher priority.
    - `SJF gives the minimum average waiting time`, and this is guaranteed rather than accidental. SJF is `provably optimal` when all processes arrive together: running the shortest job first adds its short burst to the wait of every remaining process, and any other order adds a longer one.
    - The cost is `starvation` — a long process such as P1 can be postponed indefinitely if short jobs keep arriving — and the fact that the burst time must be `predicted`, since it is not known in advance in a real system. That is why practical systems use `multilevel feedback queues` rather than pure SJF.
 
-6. **a) Define CPU Scheduling. Draw Gantt charts and find average waiting time for: i) FCFS, ii) SJF (Non-preemptive), iii) Preemptive Priority.** *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 compact it 1344 (ET: N/A)]*
+9. **a) Define CPU Scheduling. Draw Gantt charts and find average waiting time for: i) FCFS, ii) SJF (Non-preemptive), iii) Preemptive Priority.** *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 compact it 1344 (ET: N/A)]*
 
 Answer: Definition of CPU scheduling
    - `CPU scheduling` is the activity of deciding which process in the `ready queue` receives the CPU next. It is what makes multiprogramming work: while one process waits for I/O, the CPU is handed to another rather than left idle.
@@ -4536,7 +4736,7 @@ Answer: Definition of CPU scheduling
 
    *CPU scheduling is the OS deciding **which ready process gets the processor next**. It exists because processes alternate between CPU bursts and I/O waits, and leaving the CPU idle during a wait would waste most of its capacity. (Diagram: GeeksforGeeks, "CPU Scheduling in Operating Systems".)*
 
-7. **Process burst time and priority given. Draw Gantt chart and find average waiting time for preemptive priority scheduling.** *[BPSC (Ministry of Food) Network/Website Manager (CSE) 21.05.2025 compact it 1339 (ET: N/A)]*
+10. **Process burst time and priority given. Draw Gantt chart and find average waiting time for preemptive priority scheduling.** *[BPSC (Ministry of Food) Network/Website Manager (CSE) 21.05.2025 compact it 1339 (ET: N/A)]*
 
 Answer: The process table is not printed with the question, so the standard set below is used. The method applies to any data.
    ```
@@ -4619,230 +4819,6 @@ Answer: The process table is not printed with the question, so the standard set 
       the two important processes P2 and P5 do not queue behind P1's
       10 ms burst.
    ```
-
-8. **Shortest job scheduling (SJF) is a __________.** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1451 (ET: N/A)]*
-
-Answer: Shortest Job First is a `non-preemptive` scheduling algorithm.
-
-   - Once the CPU is given to the process with the smallest burst time, that process `keeps the CPU until it finishes`. Even if a shorter job arrives a moment later, it must wait.
-   - Its preemptive counterpart has a different name: `SRTF (Shortest Remaining Time First)`, in which a newly arrived shorter job does take the CPU away.
-
-   Other correct ways to complete the sentence
-   ```
-      SJF is a NON-PREEMPTIVE scheduling algorithm.
-      SJF is an OPTIMAL algorithm for minimum average waiting time.
-      SJF is a PRIORITY scheduling algorithm, where the priority is the
-           inverse of the burst time.
-   ```
-
-   Why it is called optimal
-   ```
-      For a given set of processes available at the same time, SJF gives
-      the MINIMUM possible average waiting time. No other order can do
-      better.
-
-      Reason : running the shortest job first adds the SMALLEST possible
-      delay to every job still waiting behind it.
-   ```
-
-   Example
-   ```
-      P1 = 6 , P2 = 8 , P3 = 7 , P4 = 3   (all arrive at 0)
-
-      SJF order : P4 , P1 , P3 , P2
-
-      |P4 |  P1  |   P3  |    P2   |
-      0   3      9      16        24
-
-      WT : P4 = 0 , P1 = 3 , P3 = 9 , P2 = 16
-      Average waiting time = 28 / 4 = 7 ms
-
-      FCFS on the same set gives 10.25 ms, so SJF is clearly better.
-   ```
-
-   Drawbacks
-   ```
-      STARVATION : a long process may never run if short ones keep arriving.
-                   Cured by AGEING - raising a job's priority as it waits.
-
-      The BURST TIME must be KNOWN in advance, and in a real system it is
-      not. It is ESTIMATED from the past, by exponential averaging :
-
-           tau(n+1) = alpha * t(n) + (1 - alpha) * tau(n)
-
-           t(n)   = the actual length of the last burst
-           tau(n) = the previous prediction
-           alpha  = usually 0.5
-   ```
-
-   Summary
-
-   | Algorithm | Preemptive? | Selection rule |
-   |---|---|---|
-   | FCFS | No | Arrival order |
-   | `SJF` | `No` | Smallest burst time |
-   | SRTF | `Yes` | Smallest remaining time |
-   | Priority | Either form exists | Highest priority |
-   | Round Robin | Yes | Fixed time quantum |
-
-9. **Round-robin scheduling (RR) is a __________.** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1451 (ET: N/A)]*
-
-Answer: Round Robin is a `preemptive` scheduling algorithm.
-
-   - Each process is given a fixed `time quantum` (time slice). When the quantum expires, the process is `preempted` — moved to the back of the ready queue — and the CPU is given to the next process.
-   - It is essentially `FCFS with preemption added`, which is why it is sometimes described that way.
-
-   Other correct completions
-   ```
-      RR is a PREEMPTIVE scheduling algorithm.
-      RR is a TIME-SHARING algorithm, designed for interactive systems.
-      RR is a STARVATION-FREE algorithm.
-   ```
-
-   How it works
-   ```
-      Ready queue is circular (FIFO). Each process runs for at most one
-      quantum, then goes to the TAIL of the queue.
-
-      If burst time <= quantum : the process finishes and leaves.
-      If burst time >  quantum : it is preempted and requeued.
-   ```
-
-   Example — quantum = 2
-   ```
-      P1 = 5 , P2 = 3 , P3 = 4   (all arrive at 0)
-
-      |P1|P2|P3|P1|P2|P3|P1|
-      0  2  4  6  8  9 11 12
-
-      P2 finishes at 9 , P3 at 11 , P1 at 12
-   ```
-
-   Choosing the quantum — the central design decision
-   ```
-      Quantum too LARGE  -> behaves like FCFS; response time suffers
-      Quantum too SMALL  -> too many context switches; overhead dominates
-
-      Rule of thumb : 80 % of CPU bursts should be SHORTER than the quantum.
-      Typical value : 10 to 100 milliseconds.
-   ```
-   ```
-      Burst = 10 ms , context switch = 1 ms
-
-      quantum 12 ms : 1 switch      overhead ~9 %
-      quantum  6 ms : 2 switches    overhead ~17 %
-      quantum  1 ms : 10 switches   overhead ~50 %
-   ```
-
-   Advantages
-   ```
-      NO STARVATION - every process gets the CPU within (n-1) x quantum
-      FAIR - all processes are treated equally
-      Excellent RESPONSE TIME, which is why interactive and time-sharing
-           systems use it
-      Simple to implement with a circular queue
-   ```
-
-   Disadvantages
-   ```
-      Higher average turnaround time than SJF
-      Performance depends heavily on the quantum
-      Context-switching overhead
-      It ignores priority - an urgent job waits its turn like any other
-   ```
-
-   Summary
-
-   | Algorithm | Preemptive? | Starvation | Best for |
-   |---|---|---|---|
-   | FCFS | No | No | Batch |
-   | SJF | No | Yes | Batch |
-   | SRTF | Yes | Yes | Batch |
-   | Priority | Either | Yes | Real time |
-   | `Round Robin` | `Yes` | `No` | Interactive, time sharing |
-
-10. **(a) FCFS and SJF Scheduling. (b) Find AWT and ATAT.** *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 compact it 316 (ET: N/A)]*
-
-Answer: (a) FCFS and SJF scheduling
-
-    `FCFS — First Come First Served`
-    - The process that requests the CPU first is served first, implemented as a simple FIFO queue. It is `non-preemptive`: once started, a process runs to completion.
-    - Advantage: simple and fair in arrival order, with no starvation. Disadvantage: the `convoy effect` — one long process at the front makes every short one wait, so the average waiting time is poor.
-
-    `SJF — Shortest Job First`
-    - The process with the `smallest burst time` runs first. Non-preemptive in its basic form; the preemptive version is `SRTF (Shortest Remaining Time First)`.
-    - Advantage: it is `provably optimal` for average waiting time. Disadvantages: the burst time must be predicted, and long processes can `starve`.
-
-    (b) Finding AWT and ATAT
-
-    The process table is not printed with the question, so the standard set below is used.
-    ```
-       Process   Arrival Time   Burst Time
-         P1           0             5
-         P2           1             3
-         P3           2             8
-         P4           3             6
-    ```
-    ```
-       Turnaround time (TAT) = Completion time - Arrival time
-       Waiting time    (WT)  = Turnaround time - Burst time
-
-       AWT  = average waiting time
-       ATAT = average turnaround time
-    ```
-
-    FCFS
-    ```
-       |   P1   |  P2  |     P3     |    P4    |
-       0        5      8           16         22
-    ```
-    ```
-       Process  Arrival  Burst  Completion  TAT  WT
-         P1        0       5         5        5   0
-         P2        1       3         8        7   4
-         P3        2       8        16       14   6
-         P4        3       6        22       19  13
-                                           ----  ----
-       Total                                 45   23
-
-       ATAT = 45 / 4 = 11.25 units
-       AWT  = 23 / 4 =  5.75 units
-    ```
-
-    SJF (non-preemptive)
-    ```
-       t=0  : only P1 has arrived            -> P1 runs 0 to 5
-       t=5  : ready P2(3), P3(8), P4(6)      -> shortest is P2 -> 5 to 8
-       t=8  : ready P3(8), P4(6)             -> shortest is P4 -> 8 to 14
-       t=14 : only P3 left                   -> 14 to 22
-
-       |   P1   |  P2  |    P4    |     P3     |
-       0        5      8         14           22
-    ```
-    ```
-       Process  Arrival  Burst  Completion  TAT  WT
-         P1        0       5         5        5   0
-         P2        1       3         8        7   4
-         P3        2       8        22       20  12
-         P4        3       6        14       11   5
-                                           ----  ----
-       Total                                 43   21
-
-       ATAT = 43 / 4 = 10.75 units
-       AWT  = 21 / 4 =  5.25 units
-    ```
-
-    Comparison
-
-    | Metric | FCFS | SJF |
-    |---|---|---|
-    | Average waiting time (AWT) | 5.75 | `5.25` |
-    | Average turnaround time (ATAT) | 11.25 | `10.75` |
-    | Starvation | No | Yes, for long jobs |
-    | Burst time needed in advance | No | `Yes` |
-
-    - SJF wins because it runs the 6-unit P4 before the 8-unit P3, so P4's shorter burst is added to fewer waits. The improvement here is modest because only one swap was possible; with a wider spread of burst times the gap is far larger.
-    - Note that the `total elapsed time is 22 units under both`. Scheduling never reduces the total work — it only decides who waits for whom.
 
 11. **Advantages of CPU Scheduling Algorithm.** *[BARI Assistant Maintenance Engineer 10.05.2024 compact it 1460 (ET: N/A)]*
 
@@ -4959,7 +4935,114 @@ Answer: Round Robin is a `preemptive` scheduling algorithm.
 
     - Consequence worth stating: because RR preempts, a process can be interrupted `in the middle of updating shared data`. That is precisely why preemptive systems need `mutexes and semaphores`, and why race conditions are a concern in them but not in a purely non-preemptive scheduler.
 
-13. **(গ) নিচের সারণীটি দেখুন:** *[প্রাসঙ্গিক টেকনিক্যাল, বিষয় কোড: ১০৫, মান: ৮০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
+13. **(a) FCFS and SJF Scheduling. (b) Find AWT and ATAT.** *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 compact it 316 (ET: N/A)]*
+
+Answer: (a) FCFS and SJF scheduling
+
+    `FCFS — First Come First Served`
+    - The process that requests the CPU first is served first, implemented as a simple FIFO queue. It is `non-preemptive`: once started, a process runs to completion.
+    - Advantage: simple and fair in arrival order, with no starvation. Disadvantage: the `convoy effect` — one long process at the front makes every short one wait, so the average waiting time is poor.
+
+    `SJF — Shortest Job First`
+    - The process with the `smallest burst time` runs first. Non-preemptive in its basic form; the preemptive version is `SRTF (Shortest Remaining Time First)`.
+    - Advantage: it is `provably optimal` for average waiting time. Disadvantages: the burst time must be predicted, and long processes can `starve`.
+
+    (b) Finding AWT and ATAT
+
+    The process table is not printed with the question, so the standard set below is used.
+    ```
+       Process   Arrival Time   Burst Time
+         P1           0             5
+         P2           1             3
+         P3           2             8
+         P4           3             6
+    ```
+    ```
+       Turnaround time (TAT) = Completion time - Arrival time
+       Waiting time    (WT)  = Turnaround time - Burst time
+
+       AWT  = average waiting time
+       ATAT = average turnaround time
+    ```
+
+    FCFS
+    ```
+       |   P1   |  P2  |     P3     |    P4    |
+       0        5      8           16         22
+    ```
+    ```
+       Process  Arrival  Burst  Completion  TAT  WT
+         P1        0       5         5        5   0
+         P2        1       3         8        7   4
+         P3        2       8        16       14   6
+         P4        3       6        22       19  13
+                                           ----  ----
+       Total                                 45   23
+
+       ATAT = 45 / 4 = 11.25 units
+       AWT  = 23 / 4 =  5.75 units
+    ```
+
+    SJF (non-preemptive)
+    ```
+       t=0  : only P1 has arrived            -> P1 runs 0 to 5
+       t=5  : ready P2(3), P3(8), P4(6)      -> shortest is P2 -> 5 to 8
+       t=8  : ready P3(8), P4(6)             -> shortest is P4 -> 8 to 14
+       t=14 : only P3 left                   -> 14 to 22
+
+       |   P1   |  P2  |    P4    |     P3     |
+       0        5      8         14           22
+    ```
+    ```
+       Process  Arrival  Burst  Completion  TAT  WT
+         P1        0       5         5        5   0
+         P2        1       3         8        7   4
+         P3        2       8        22       20  12
+         P4        3       6        14       11   5
+                                           ----  ----
+       Total                                 43   21
+
+       ATAT = 43 / 4 = 10.75 units
+       AWT  = 21 / 4 =  5.25 units
+    ```
+
+    Comparison
+
+    | Metric | FCFS | SJF |
+    |---|---|---|
+    | Average waiting time (AWT) | 5.75 | `5.25` |
+    | Average turnaround time (ATAT) | 11.25 | `10.75` |
+    | Starvation | No | Yes, for long jobs |
+    | Burst time needed in advance | No | `Yes` |
+
+    - SJF wins because it runs the 6-unit P4 before the 8-unit P3, so P4's shorter burst is added to fewer waits. The improvement here is modest because only one swap was possible; with a wider spread of burst times the gap is far larger.
+    - Note that the `total elapsed time is 22 units under both`. Scheduling never reduces the total work — it only decides who waits for whom.
+
+14. **Write various types of CPU scheduling. Describes a CPU scheduling method which has best performance.** *[ICB Asset Management Company Ltd Assistant Programmer; Date: 01 January 2024 Exam taker: FBS, DU; Marks: Non:50 Tech:50 [bitbox it book 320]]*
+
+Answer:
+    Types of CPU Scheduling Algorithms:
+    - 1. First-Come, First-Served (FCFS): Non-preemptive; processes are scheduled in order of arrival. Suffers from Convoy Effect.
+    - 2. Shortest Job First (SJF) / Shortest Remaining Time First (SRTF): Allocates CPU to the process with the smallest CPU burst time (Non-preemptive SJF and Preemptive SRTF).
+    - 3. Priority Scheduling: Allocates CPU based on priority levels; preemptive or non-preemptive. Suffers from starvation (mitigated via Aging).
+    - 4. Round Robin (RR): Preemptive; uses a fixed time quantum ($q$) in a cyclic FIFO queue. Ideal for time-sharing systems.
+    - 5. Multilevel Queue (MLQ) & Multilevel Feedback Queue (MLFQ): Partitions ready queue into multiple priority queues with dynamic process migration.
+
+    CPU Scheduling Method with Best Performance:
+    - Shortest Job First (SJF) / SRTF is provably optimal for minimizing average waiting time for a given set of processes.
+    - How it works: By executing shortest jobs first, shorter processes release resources rapidly, drastically lowering the queue waiting time for all subsequent processes.
+    - For interactive time-sharing systems, Round Robin (with an optimal time quantum where 80% of bursts are shorter than $q$) provides the best interactive responsiveness and fairness.
+
+   The families of scheduling
+   ![CPU scheduling algorithms including FCFS, SJF, priority and round robin, with their selection criteria](images/cpu-scheduling-gfg.png)
+
+   *Scheduling is **non-preemptive** when a running process keeps the CPU until it blocks or finishes (FCFS, SJF), and **preemptive** when the OS can take the CPU away (Round Robin, SRTF, preemptive priority). Preemption is what makes a system responsive. (Diagram: GeeksforGeeks, "CPU Scheduling in Operating Systems".)*
+
+   ![The scheduling queues of an operating system: the job queue, the ready queue and the device queues, with processes moving between them](images/scheduling-queues.webp)
+
+   *Three schedulers operate on those queues: the **long-term** scheduler admits jobs, the **short-term** scheduler picks the next process for the CPU, and the **medium-term** scheduler swaps processes out when memory is tight. (Diagram: GeeksforGeeks, "Process Schedulers in Operating System".)*
+
+15. **(গ) নিচের সারণীটি দেখুন:** *[প্রাসঙ্গিক টেকনিক্যাল, বিষয় কোড: ১০৫, মান: ৮০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
 
 | Process | Burst Time (milli second) | Priority |
 |---|---|---|
@@ -5048,7 +5131,7 @@ ii) উপরের উভয় algorithm এর জন্য প্রত্�
     - The price of SJF is `starvation`: P1, the longest process, finishes last and would be postponed indefinitely if short jobs kept arriving. In a real system this is cured by `ageing`, which raises a process's priority the longer it waits.
     - Note that the total time is `31 ms` under both algorithms. Scheduling never changes the total work; it only changes `who waits for whom`.
 
-14. **Consider the following six processes each having its own unique processing time and arrival time.**
+16. **Consider the following six processes each having its own unique processing time and arrival time.**
 | Processes | Arrival time | Processing time |
 |---|---|---|
 | P1 | 0 | 8 |
@@ -5147,7 +5230,7 @@ ii) উপরের উভয় algorithm এর জন্য প্রত্�
        both longer than P2, which is running at that moment.
     ```
 
-15. **Find average turnaround time and average waiting time using round robin and FCFS algorithm?**
+17. **Find average turnaround time and average waiting time using round robin and FCFS algorithm?**
 | Process | Arrival Time | Execute Time |
 |---|---|---|
 | P0 | 0 | 5 |
@@ -5242,7 +5325,7 @@ ii) উপরের উভয় algorithm এর জন্য প্রত্�
     - `Round Robin wins on response time`, which is what it is for. Under FCFS, P3 does not start until t = 16; under RR it starts at t = 6. On an interactive system that difference is what the user actually feels.
     - The general rule: `RR trades average turnaround time for responsiveness and fairness`. The smaller the quantum, the better the response time and the worse the turnaround, until context-switch overhead dominates.
 
-16. **Starvation in SJF, Starvation free scheduling algorithm name. (Question not clear)** *[RPGCL Assistant Manager (ICT) 2022 compact it 654 (ET: BUET)]*
+18. **Starvation in SJF, Starvation free scheduling algorithm name. (Question not clear)** *[RPGCL Assistant Manager (ICT) 2022 compact it 654 (ET: BUET)]*
 
 Answer: Starvation in SJF
     - `Starvation` (indefinite blocking) is the condition in which a process is `ready to run but never gets the CPU`, because the scheduler always finds someone else it prefers.
@@ -5324,7 +5407,7 @@ Answer: Starvation in SJF
 
     - Short answer: SJF starves long processes because it always prefers short ones; the standard starvation-free algorithms are `Round Robin`, `FCFS` and `HRRN`, and the standard cure applied to SJF and priority scheduling is `ageing`.
 
-17. **Consider the processes P1, P2, P3, P4 given in the below table, arrives for execution in the same order, with Arrival Time 0, and given Burst Time, let's find the average waiting time using the FCFS scheduling algorithm.** *[RAKUB Maintenance Engineer (PO) 05.10.2021 compact it 856 (ET: N/A)]*
+19. **Consider the processes P1, P2, P3, P4 given in the below table, arrives for execution in the same order, with Arrival Time 0, and given Burst Time, let's find the average waiting time using the FCFS scheduling algorithm.** *[RAKUB Maintenance Engineer (PO) 05.10.2021 compact it 856 (ET: N/A)]*
 
 Answer: The burst times are not printed with the question, so the standard set below is used. All four arrive at time 0, in the order P1, P2, P3, P4.
     ```
@@ -5396,7 +5479,7 @@ Answer: The burst times are not printed with the question, so the standard set b
                        or time-sharing systems
     ```
 
-18. **Job arrival time and execution time of Operating system tasks table is given, find out- (i) Average waiting time for FCFS (ii) Preemptive SJF (iii) Round Robin (Quantum time: 3) scheduling algorithm** *[Rupali Bank Limited Assistant Network Engineer (ANE) 2021 compact it 925 (ET: CTI)]*
+20. **Job arrival time and execution time of Operating system tasks table is given, find out- (i) Average waiting time for FCFS (ii) Preemptive SJF (iii) Round Robin (Quantum time: 3) scheduling algorithm** *[Rupali Bank Limited Assistant Network Engineer (ANE) 2021 compact it 925 (ET: CTI)]*
 
 Answer: The job table is not printed with the question, so the standard set below is used. The method applies to any data.
     ```
@@ -5497,7 +5580,7 @@ Answer: The job table is not printed with the question, so the standard set belo
        Waiting    = Turnaround - Burst
     ```
 
-19. **Calculate The Average Waiting Time of SJF scheduling algorithm.** *[Janata Bank Assistant System Administrator 2021 compact it 940 (ET: N/A)]*
+21. **Calculate The Average Waiting Time of SJF scheduling algorithm.** *[Janata Bank Assistant System Administrator 2021 compact it 940 (ET: N/A)]*
 
 Answer: The process table is not printed with the question, so the standard set below is used. The method applies to any data.
     ```
@@ -5578,7 +5661,7 @@ Answer: The process table is not printed with the question, so the standard set 
        and on this data it does slightly better - 5.00 units.
     ```
 
-20. **(a) Define FCFS, SJF and RR algorithm (Quantum=20).** *[National University Assistant Programmer 2020 compact it 977-978 (ET: DU)]*
+22. **(a) Define FCFS, SJF and RR algorithm (Quantum=20).** *[National University Assistant Programmer 2020 compact it 977-978 (ET: DU)]*
 
 Answer: The three algorithms. The burst times are not printed with the question, so the classic textbook set is used to illustrate them, and the assumption is stated.
     ```
@@ -5655,7 +5738,7 @@ Answer: The three algorithms. The burst times are not printed with the question,
 
    *Note the quantum trade-off in round robin: too **large** and RR degenerates into FCFS; too **small** and the CPU spends its time switching rather than working. (Diagram: GeeksforGeeks, "CPU Scheduling in Operating Systems".)*
 
-21. **(b) Turnaround time of FCFS and SJF** *[National University Assistant Programmer 2020 compact it 978 (ET: DU)]*
+23. **(b) Turnaround time of FCFS and SJF** *[National University Assistant Programmer 2020 compact it 978 (ET: DU)]*
 
 Answer: `Turnaround time` is the total time a process spends in the system.
     ```
@@ -5720,7 +5803,7 @@ Answer: `Turnaround time` is the total time a process spends in the system.
     - Note that `P3 is worse off` under SJF — 162 against 138 — and P1 is worse off too. SJF improves the `average` by making the short jobs much better and the long ones somewhat worse. Taken to its limit, this is what causes `starvation` of long processes.
     - Note also that the `total elapsed time is 162 ms under both algorithms`. Scheduling never changes the amount of work; it only changes who waits for whom.
 
-22. **Operating system (OS) scheduling is the key concept of multiprogramming. List and briefly define the major types of OS scheduling.** *[Sonali & Janata Bank Officer (IT) 2020 compact it 985-986 (ET: DU)]* *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
+24. **Operating system (OS) scheduling is the key concept of multiprogramming. List and briefly define the major types of OS scheduling.** *[Sonali & Janata Bank Officer (IT) 2020 compact it 985-986 (ET: DU)]* *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
 
 Answer: `Scheduling` is what makes multiprogramming work: it decides which of the many processes in the system gets a resource next. It operates at `three levels`, distinguished by how often they run and what they decide.
 
@@ -5802,7 +5885,7 @@ Answer: `Scheduling` is what makes multiprogramming work: it decides which of th
 
    *The scheduling **criteria** to list: CPU utilisation and throughput (maximise), turnaround time, waiting time and response time (minimise), plus fairness and the absence of starvation. (Diagram: GeeksforGeeks, "Process Schedulers in Operating System".)*
 
-23. **(c) Explain the following Scheduling algorithm: (i) Round Robin (ii) FCFS (iii) Priority scheduling** *[BPSC Assistant Maintenance Engineer (ICT) 2020 compact it 1026 (ET: N/A)]*
+25. **(c) Explain the following Scheduling algorithm: (i) Round Robin (ii) FCFS (iii) Priority scheduling** *[BPSC Assistant Maintenance Engineer (ICT) 2020 compact it 1026 (ET: N/A)]*
 
 Answer: (i) Round Robin
     - Each process receives a fixed `time quantum` (time slice). When the quantum expires, the process is `preempted` and moved to the back of the ready queue, and the next process runs.
@@ -5898,7 +5981,7 @@ Answer: (i) Round Robin
 
    ***FCFS** — strictly in arrival order; simple but suffers the **convoy effect**, one long job delaying everybody. **SJF** — shortest burst first; gives the minimum possible average waiting time but can starve long jobs and needs burst times known in advance. **Round Robin** — each process gets one **time quantum** and then goes to the back of the queue; fair and responsive, which is why interactive systems use it, at the cost of context-switch overhead. (Diagram: GeeksforGeeks, "CPU Scheduling in Operating Systems".)*
 
-24. **Calculate the average waiting time and total turn around time in: (i) Non Preemptive SJF (ii) Preemptive SJF** *[Sundharban Gas Assistant Programmer 2020 compact it 1047 (ET: N/A)]*
+26. **Calculate the average waiting time and total turn around time in: (i) Non Preemptive SJF (ii) Preemptive SJF** *[Sundharban Gas Assistant Programmer 2020 compact it 1047 (ET: N/A)]*
 
 Answer: The process table is not printed with the question, so the standard set below is used. The method applies to any data.
     ```
@@ -5982,7 +6065,7 @@ Answer: The process table is not printed with the question, so the standard set 
     - The price is more `context switches` — P1 alone is switched out and back — and each switch is pure overhead.
     - Both forms share the same two weaknesses: the burst time must be `predicted` in a real system, and long processes can `starve`. The cure for starvation is `ageing`, which gradually raises a waiting process's priority.
 
-25. **What is turnaround time of a process? Difference between FAT32 and NTFS?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 1279 (ET: N/A)]*
+27. **What is turnaround time of a process? Difference between FAT32 and NTFS?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 1279 (ET: N/A)]*
 
 Answer: Turnaround time
     - `Turnaround time` is the `total time a process spends in the system` — from the moment it is submitted until the moment it finishes.
@@ -6069,71 +6152,32 @@ Answer: Turnaround time
                permissions, journaling and large files are needed
     ```
 
-26. **Write various types of CPU scheduling. Describes a CPU scheduling method which has best performance.** *[ICB Asset Management Company Ltd Assistant Programmer; Date: 01 January 2024 Exam taker: FBS, DU; Marks: Non:50 Tech:50 [bitbox it book 320]]*
-
-Answer:
-    Types of CPU Scheduling Algorithms:
-    - 1. First-Come, First-Served (FCFS): Non-preemptive; processes are scheduled in order of arrival. Suffers from Convoy Effect.
-    - 2. Shortest Job First (SJF) / Shortest Remaining Time First (SRTF): Allocates CPU to the process with the smallest CPU burst time (Non-preemptive SJF and Preemptive SRTF).
-    - 3. Priority Scheduling: Allocates CPU based on priority levels; preemptive or non-preemptive. Suffers from starvation (mitigated via Aging).
-    - 4. Round Robin (RR): Preemptive; uses a fixed time quantum ($q$) in a cyclic FIFO queue. Ideal for time-sharing systems.
-    - 5. Multilevel Queue (MLQ) & Multilevel Feedback Queue (MLFQ): Partitions ready queue into multiple priority queues with dynamic process migration.
-
-    CPU Scheduling Method with Best Performance:
-    - Shortest Job First (SJF) / SRTF is provably optimal for minimizing average waiting time for a given set of processes.
-    - How it works: By executing shortest jobs first, shorter processes release resources rapidly, drastically lowering the queue waiting time for all subsequent processes.
-    - For interactive time-sharing systems, Round Robin (with an optimal time quantum where 80% of bursts are shorter than $q$) provides the best interactive responsiveness and fairness.
-
-   The families of scheduling
-   ![CPU scheduling algorithms including FCFS, SJF, priority and round robin, with their selection criteria](images/cpu-scheduling-gfg.png)
-
-   *Scheduling is **non-preemptive** when a running process keeps the CPU until it blocks or finishes (FCFS, SJF), and **preemptive** when the OS can take the CPU away (Round Robin, SRTF, preemptive priority). Preemption is what makes a system responsive. (Diagram: GeeksforGeeks, "CPU Scheduling in Operating Systems".)*
-
-   ![The scheduling queues of an operating system: the job queue, the ready queue and the device queues, with processes moving between them](images/scheduling-queues.webp)
-
-   *Three schedulers operate on those queues: the **long-term** scheduler admits jobs, the **short-term** scheduler picks the next process for the CPU, and the **medium-term** scheduler swaps processes out when memory is tight. (Diagram: GeeksforGeeks, "Process Schedulers in Operating System".)*
-
-27. **Consider the following processes with their CPU burst times. Assume that all processes arrive at time t = 0 and are scheduled using the Non-Preemptive Shortest Job First (SJF) scheduling algorithm.** *[BPDB Assistant Engineer (CSE) 09.10.2026 (ET: N/A)]*
-(i) Calculate the completion time of each process (P1, P2, P3 and P4). (ii) Calculate the waiting time of each process and the average waiting time.
-
-    | Process | Burst Time |
-    |---|---|
-    | P1 | 4 |
-    | P2 | 2 |
-    | P3 | 8 |
-    | P4 | 6 |
-
-    Answer: In non-preemptive SJF the scheduler picks the process with the smallest burst time among the arrived processes and runs it to completion. All four arrive at t = 0, so the execution order is simply the burst times in increasing order: P2 (2), P1 (4), P4 (6), P3 (8).
-
-    Gantt chart
-    ```
-       | P2 |  P1  |   P4   |    P3    |
-       0    2      6       12         20
-    ```
-
-    Formulas used (arrival time = 0 for all)
-    ```
-       Completion time (CT)  = time at which the process finishes
-       Turnaround time (TAT) = CT - Arrival time = CT
-       Waiting time (WT)     = TAT - Burst time
-    ```
-
-    (i) and (ii) Result table
-
-    | Process | Burst | Completion (CT) | Turnaround (TAT) | Waiting (WT) |
-    |---|---|---|---|---|
-    | P2 | 2 | 2 | 2 | 0 |
-    | P1 | 4 | 6 | 6 | 2 |
-    | P4 | 6 | 12 | 12 | 6 |
-    | P3 | 8 | 20 | 20 | 12 |
-
-    - Average waiting time = (0 + 2 + 6 + 12) / 4 = 20 / 4 = 5 ms
-    - Average turnaround time = (2 + 6 + 12 + 20) / 4 = 40 / 4 = 10 ms
-    - SJF gives the minimum possible average waiting time for this set, which is why it is called optimal; the cost is that a long job like P3 can starve if short jobs keep arriving.
-
 ## OS Concepts & System Software (25)
 
-1. **Difference Between Firmware and OS.** *[BEPRC Assistant Programmer 08.08.2026 (ET: N/A)]*
+### Previous Year Questions (25)
+
+1. **Differentiate between Multitasking, Multiprogramming, Multithreading, and Multiprocessing in an Operating System with suitable examples.** *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
+
+   Answer: These four OS concepts all aim to get more work done in less time, but they operate at different levels: **Multiprogramming** keeps one CPU busy during I/O waits, **Multitasking** shares one CPU rapidly among user apps, **Multithreading** splits one app into concurrent threads, and **Multiprocessing** uses multiple CPUs/cores at the exact same time.
+
+   ![Diagram showing how multitasking switches a single CPU rapidly between multiple processes like a browser, editor, and music player](images/multitasking-gfg.png)
+
+   *How an OS switches the CPU rapidly between multiple tasks in multitasking. (Diagram: GeeksforGeeks, "Multiprogramming vs Multitasking".)*
+
+   Detailed Explanation with Examples
+   - **Multiprogramming:** Loads multiple programs into RAM at once. When one program waits for slow I/O (like reading a disk), the OS switches the CPU to another program so the CPU never sits idle. *Example:* Running a batch payroll calculation while another job waits for a printer.
+   - **Multitasking (Time-Sharing):** Gives each running program a tiny time slice (`time quantum`) and switches rapidly on a single CPU, creating the illusion that all apps run together. *Example:* Listening to music while typing in Word and browsing Chrome on a single-core machine.
+   - **Multithreading:** Splits a single process into smaller independent `threads` that share the same memory space, making tasks inside one app faster. *Example:* In a web browser, one thread renders the page while another thread downloads a file.
+   - **Multiprocessing:** Uses two or more physical CPUs or CPU cores so multiple processes run **truly in parallel** at the exact same instant. *Example:* A quad-core bank server running database queries on Core 1, encryption on Core 2, and logging on Core 3 simultaneously.
+
+   | Feature | Multiprogramming | Multitasking | Multithreading | Multiprocessing |
+   |---|---|---|---|---|
+   | Main Goal | Maximize CPU use | Fast user response | Speed inside one app | True parallel speed |
+   | CPUs Needed | 1 CPU | 1 CPU | 1 or more CPUs | 2+ CPUs / cores |
+   | Memory Space | Separate per program | Separate per process | Shared inside process | Separate per process |
+   | Switch Trigger | When a job waits for I/O | Fixed small time slice | OS/thread scheduler | Runs simultaneously |
+
+2. **Difference Between Firmware and OS.** *[BEPRC Assistant Programmer 08.08.2026 (ET: N/A)]*
 
    Answer: Both are software, but `firmware` is the small permanent program built into a hardware device, while the `operating system` is the large program that runs the whole computer.
 
@@ -6172,28 +6216,108 @@ Answer:
    - A washing machine, a TV remote and a calculator have **firmware but no operating system**. A smartphone has **both** — firmware in its chips, plus Android or iOS on top.
    - Firmware is often called the bridge between hardware and software, because it is the only software that is physically part of the hardware.
 
-2. **Define: Socket, Kernel, Process, Program, Multiprogramming, Context Switching; Explain Preemptive Priority Scheduling algorithm with illustration; Explain LRU and NRU Page Replacement algorithm.** *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 compact it 302 (ET: BIBM)]*
+3. **DOS কী? অপারেটিং সিস্টেমের কাজ ও প্রকারভেদ ব্যাখ্যা করুন।** *[18th NTRCA Assistant Teacher (ICT) 12.07.2024 compact it 407 (ET: N/A)]*
 
-   Answer:
+   Answer: `DOS` মানে **Disk Operating System** — একটি পুরোনো, একক-ব্যবহারকারী, একক-কাজের অপারেটিং সিস্টেম যেখানে সব কাজ **কমান্ড টাইপ করে** করতে হতো।
 
-   Definitions
-   - Socket — an endpoint for network communication, identified by an IP address and port number.
-   - Kernel — the core part of the OS that directly manages the CPU, memory and hardware, running in privileged mode.
-   - Process — a program in execution, with its own memory space and resources.
-   - Program — a passive set of instructions stored on disk; it becomes a process only once loaded and run.
-   - Multiprogramming — keeping several programs in memory at once so the CPU always has something to run, maximising CPU utilisation.
-   - Context switching — saving the state of the currently running process and loading another process's saved state, so the CPU can switch between them.
+   DOS সম্পর্কে
+   - নামের অর্থ — যে অপারেটিং সিস্টেম **ডিস্ক** (ফ্লপি/হার্ড ডিস্ক) থেকে চালু হয় ও ডিস্কের ফাইল ব্যবস্থাপনা করে।
+   - সবচেয়ে পরিচিত সংস্করণ **MS-DOS** (Microsoft, ১৯৮১) — প্রথম IBM PC-তে ব্যবহৃত হয়।
+   - এতে কোনো **গ্রাফিক্যাল ইন্টারফেস (GUI)** ছিল না, শুধু `C:\>` প্রম্পটে কমান্ড লিখতে হতো।
+   - একবারে **একটিমাত্র প্রোগ্রাম** চলত (single-tasking) এবং **একজন ব্যবহারকারী** (single-user)।
+   ```
+      C:\> DIR          - ফাইলের তালিকা দেখায়
+      C:\> COPY a.txt b.txt   - ফাইল কপি
+      C:\> DEL a.txt    - ফাইল মুছে ফেলা
+      C:\> MD newdir    - নতুন ফোল্ডার তৈরি
+      C:\> CD newdir    - ফোল্ডারে ঢোকা
+      C:\> FORMAT A:    - ডিস্ক ফরম্যাট
+   ```
 
-   Preemptive Priority Scheduling
-   - Each process is assigned a priority; the CPU always runs the highest-priority ready process, and a running process is preempted immediately if a higher-priority process becomes ready.
-   - Illustration: if P1 (priority 3) is running and P2 (priority 1, lower number = higher priority) arrives, the CPU immediately switches to P2, resuming P1 later.
-   - Drawback: low-priority processes can starve; fixed by "aging" — gradually raising the priority of a process the longer it waits.
+   **অপারেটিং সিস্টেমের কাজ**
 
-   LRU and NRU page replacement
-   - LRU (Least Recently Used) — evicts the page that has not been used for the longest time, based on actual past access history.
-   - NRU (Not Recently Used) — a cheaper approximation: pages are classified using reference and modify bits into four classes (not referenced/not modified, not referenced/modified, referenced/not modified, referenced/modified), and a page is evicted from the lowest non-empty class, avoiding the cost of tracking exact access order like true LRU.
+   | কাজ | কী করে |
+   |---|---|
+   | **প্রসেস ব্যবস্থাপনা** | প্রোগ্রাম চালু করা, থামানো, CPU বণ্টন করা (scheduling) |
+   | **মেমরি ব্যবস্থাপনা** | কোন প্রোগ্রাম কতটুকু RAM পাবে তা ঠিক করা ও ফেরত নেওয়া |
+   | **ফাইল ব্যবস্থাপনা** | ফাইল তৈরি, সংরক্ষণ, মুছে ফেলা, ফোল্ডার কাঠামো রাখা |
+   | **ডিভাইস ব্যবস্থাপনা** | কীবোর্ড, মাউস, প্রিন্টার, ডিস্ক নিয়ন্ত্রণ (ড্রাইভারের মাধ্যমে) |
+   | **নিরাপত্তা ও সুরক্ষা** | পাসওয়ার্ড, অনুমতি, এক প্রোগ্রামকে অন্যের মেমরি স্পর্শ করতে না দেওয়া |
+   | **ব্যবহারকারী ইন্টারফেস** | CLI বা GUI দিয়ে ব্যবহারকারীর সাথে যোগাযোগ |
+   | **হিসাব রাখা (job accounting)** | কোন ব্যবহারকারী কতটুকু সম্পদ ব্যবহার করল তার হিসাব |
 
-3. **Explain how can multiprogramming be achieved on a uniprocessor system?** *[BGDCL Assistant Manager (CSE) 15.03.2024 compact it 379 (ET: BUET)]*
+   **অপারেটিং সিস্টেমের প্রকারভেদ**
+
+   | প্রকার | বৈশিষ্ট্য | উদাহরণ |
+   |---|---|---|
+   | **ব্যাচ (Batch)** | একই ধরনের কাজ একসাথে জমিয়ে পরপর চালানো, ব্যবহারকারীর সাথে কোনো যোগাযোগ নেই | পুরোনো মেইনফ্রেম, বেতন হিসাব |
+   | **মাল্টিপ্রোগ্রামিং** | একাধিক প্রোগ্রাম মেমরিতে থাকে, একটি I/O-র জন্য অপেক্ষা করলে CPU অন্যটিকে দেয় | ব্যাংকিং সিস্টেম |
+   | **টাইম-শেয়ারিং / মাল্টিটাস্কিং** | প্রতিটি কাজ নির্দিষ্ট সময়খণ্ড (quantum) পায়, তাই সব একসাথে চলছে মনে হয় | UNIX, Windows |
+   | **মাল্টিপ্রসেসিং** | একাধিক CPU একসাথে কাজ করে — সত্যিকারের সমান্তরাল প্রক্রিয়াকরণ | Linux, macOS |
+   | **রিয়েল-টাইম (RTOS)** | নির্দিষ্ট সময়সীমার মধ্যে অবশ্যই সাড়া দিতে হয় | এয়ারব্যাগ, চিকিৎসা যন্ত্র, রোবট |
+   | **ডিস্ট্রিবিউটেড** | নেটওয়ার্কে যুক্ত বহু কম্পিউটার একটি সিস্টেমের মতো কাজ করে | LOCUS, Amoeba |
+   | **নেটওয়ার্ক** | কেন্দ্রীয় সার্ভার ব্যবহারকারী, ফাইল ও প্রিন্টার ব্যবস্থাপনা করে | Windows Server |
+   | **মোবাইল** | স্পর্শ-ভিত্তিক ইন্টারফেস, কম ব্যাটারি খরচ | Android, iOS |
+
+   Points to note
+   - DOS ছিল **single-user, single-tasking, CLI-ভিত্তিক** — এই তিনটি শব্দই এর পরিচয়।
+   - উইন্ডোজের প্রাথমিক সংস্করণগুলো (Windows 3.1, 95, 98) আসলে **MS-DOS-এর উপর বসানো** একটি গ্রাফিক্যাল স্তর ছিল। Windows NT থেকে DOS-নির্ভরতা শেষ হয়।
+
+   অপারেটিং সিস্টেমের কাজ
+   ![The functions of an operating system: managing processes, memory, files, devices, security and the user interface](images/os-functions-gfg.webp)
+
+   ***DOS (Disk Operating System)** ছিল একক-ব্যবহারকারী, একক-কাজের কমান্ড-লাইন ভিত্তিক OS। প্রকারভেদ — Batch, Time-sharing, Real-time, Distributed, Network ও Mobile OS। (Diagram: GeeksforGeeks, "Functions of Operating System".)*
+
+4. **Write the difference between shell and kernel?** *[Bangladesh Oil Gas Mineral Corporation (PetroBangla) Assistant Manager (CSE/IT) 31.06.2024 compact it 1454 (ET: BUET)]*
+
+   Answer: The `kernel` is the **core** of the operating system that talks directly to the hardware; the `shell` is the **outer layer** that lets a user type commands and have them carried out.
+
+   | Point | Shell | Kernel |
+   |---|---|---|
+   | What it is | A **command interpreter** — the user interface to the OS | The **core** of the operating system |
+   | Position | Outer layer, between the user and the kernel | Innermost layer, between the OS and the hardware |
+   | Mode it runs in | **User mode** | **Kernel mode** (privileged) |
+   | Main job | Takes the user's command, interprets it, asks the kernel to do it | Manages CPU, memory, devices, files and processes |
+   | Hardware access | **No direct access** — must go through the kernel | **Direct access** |
+   | Can it be replaced? | **Yes** — bash, zsh, fish, PowerShell | **No** — replacing it means changing the OS |
+   | How many can run? | Many at once | **One** per running system |
+   | Examples | `bash`, `sh`, `ksh`, `csh`, `zsh`, Command Prompt, PowerShell | Linux kernel, Windows NT kernel, XNU (macOS) |
+
+   How a command travels
+   ```
+      You type :  ls -l
+
+         +----------------------------------+
+         |            USER                  |
+         +----------------------------------+
+                      |  types the command
+                      v
+         +----------------------------------+
+         |   SHELL  (bash)                  |   interprets it,
+         |   - parses "ls" and the flag "-l"|   finds the program
+         +----------------------------------+
+                      |  system call
+                      v
+         +----------------------------------+
+         |   KERNEL                         |   actually reads the
+         |   - opens the directory          |   directory from disk
+         |   - reads the file entries       |
+         +----------------------------------+
+                      |
+                      v
+         +----------------------------------+
+         |   HARDWARE  (disk)               |
+         +----------------------------------+
+
+      The result travels back up the same path and the shell
+      prints it on your screen.
+   ```
+
+   Points to note
+   - The simplest one-line answer: **the shell is the interface, the kernel is the engine**. The shell cannot do anything by itself — every real action is a `system call` into the kernel.
+   - A shell is an ordinary program in user mode. If it crashes you just open another one; if the **kernel** crashes the whole machine stops (a kernel panic or blue screen).
+
+5. **Explain how can multiprogramming be achieved on a uniprocessor system?** *[BGDCL Assistant Manager (CSE) 15.03.2024 compact it 379 (ET: BUET)]*
 
    Answer: On a uniprocessor system only **one** process can actually use the CPU at any instant. Multiprogramming works by making sure that whenever the running process **stops to wait for I/O**, the CPU immediately picks up another process instead of sitting idle.
 
@@ -6254,140 +6378,26 @@ Answer:
 
    *A uniprocessor runs **one** instruction stream, so multiprogramming is an illusion created by switching: whenever the running process blocks for I/O, the OS gives the CPU to another ready process. Because I/O is thousands of times slower than the CPU, this keeps the processor busy almost all the time. (Diagram: GeeksforGeeks, "Process Schedulers in Operating System".)*
 
-4. **Write the difference between shell and kernel?** *[Bangladesh Oil Gas Mineral Corporation (PetroBangla) Assistant Manager (CSE/IT) 31.06.2024 compact it 1454 (ET: BUET)]*
+6. **Define: Socket, Kernel, Process, Program, Multiprogramming, Context Switching; Explain Preemptive Priority Scheduling algorithm with illustration; Explain LRU and NRU Page Replacement algorithm.** *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 compact it 302 (ET: BIBM)]*
 
-   Answer: The `kernel` is the **core** of the operating system that talks directly to the hardware; the `shell` is the **outer layer** that lets a user type commands and have them carried out.
+   Answer:
 
-   | Point | Shell | Kernel |
-   |---|---|---|
-   | What it is | A **command interpreter** — the user interface to the OS | The **core** of the operating system |
-   | Position | Outer layer, between the user and the kernel | Innermost layer, between the OS and the hardware |
-   | Mode it runs in | **User mode** | **Kernel mode** (privileged) |
-   | Main job | Takes the user's command, interprets it, asks the kernel to do it | Manages CPU, memory, devices, files and processes |
-   | Hardware access | **No direct access** — must go through the kernel | **Direct access** |
-   | Can it be replaced? | **Yes** — bash, zsh, fish, PowerShell | **No** — replacing it means changing the OS |
-   | How many can run? | Many at once | **One** per running system |
-   | Examples | `bash`, `sh`, `ksh`, `csh`, `zsh`, Command Prompt, PowerShell | Linux kernel, Windows NT kernel, XNU (macOS) |
+   Definitions
+   - Socket — an endpoint for network communication, identified by an IP address and port number.
+   - Kernel — the core part of the OS that directly manages the CPU, memory and hardware, running in privileged mode.
+   - Process — a program in execution, with its own memory space and resources.
+   - Program — a passive set of instructions stored on disk; it becomes a process only once loaded and run.
+   - Multiprogramming — keeping several programs in memory at once so the CPU always has something to run, maximising CPU utilisation.
+   - Context switching — saving the state of the currently running process and loading another process's saved state, so the CPU can switch between them.
 
-   How a command travels
-   ```
-      You type :  ls -l
+   Preemptive Priority Scheduling
+   - Each process is assigned a priority; the CPU always runs the highest-priority ready process, and a running process is preempted immediately if a higher-priority process becomes ready.
+   - Illustration: if P1 (priority 3) is running and P2 (priority 1, lower number = higher priority) arrives, the CPU immediately switches to P2, resuming P1 later.
+   - Drawback: low-priority processes can starve; fixed by "aging" — gradually raising the priority of a process the longer it waits.
 
-         +----------------------------------+
-         |            USER                  |
-         +----------------------------------+
-                      |  types the command
-                      v
-         +----------------------------------+
-         |   SHELL  (bash)                  |   interprets it,
-         |   - parses "ls" and the flag "-l"|   finds the program
-         +----------------------------------+
-                      |  system call
-                      v
-         +----------------------------------+
-         |   KERNEL                         |   actually reads the
-         |   - opens the directory          |   directory from disk
-         |   - reads the file entries       |
-         +----------------------------------+
-                      |
-                      v
-         +----------------------------------+
-         |   HARDWARE  (disk)               |
-         +----------------------------------+
-
-      The result travels back up the same path and the shell
-      prints it on your screen.
-   ```
-
-   Points to note
-   - The simplest one-line answer: **the shell is the interface, the kernel is the engine**. The shell cannot do anything by itself — every real action is a `system call` into the kernel.
-   - A shell is an ordinary program in user mode. If it crashes you just open another one; if the **kernel** crashes the whole machine stops (a kernel panic or blue screen).
-
-5. **DOS কী? অপারেটিং সিস্টেমের কাজ ও প্রকারভেদ ব্যাখ্যা করুন।** *[18th NTRCA Assistant Teacher (ICT) 12.07.2024 compact it 407 (ET: N/A)]*
-
-   Answer: `DOS` মানে **Disk Operating System** — একটি পুরোনো, একক-ব্যবহারকারী, একক-কাজের অপারেটিং সিস্টেম যেখানে সব কাজ **কমান্ড টাইপ করে** করতে হতো।
-
-   DOS সম্পর্কে
-   - নামের অর্থ — যে অপারেটিং সিস্টেম **ডিস্ক** (ফ্লপি/হার্ড ডিস্ক) থেকে চালু হয় ও ডিস্কের ফাইল ব্যবস্থাপনা করে।
-   - সবচেয়ে পরিচিত সংস্করণ **MS-DOS** (Microsoft, ১৯৮১) — প্রথম IBM PC-তে ব্যবহৃত হয়।
-   - এতে কোনো **গ্রাফিক্যাল ইন্টারফেস (GUI)** ছিল না, শুধু `C:\>` প্রম্পটে কমান্ড লিখতে হতো।
-   - একবারে **একটিমাত্র প্রোগ্রাম** চলত (single-tasking) এবং **একজন ব্যবহারকারী** (single-user)।
-   ```
-      C:\> DIR          - ফাইলের তালিকা দেখায়
-      C:\> COPY a.txt b.txt   - ফাইল কপি
-      C:\> DEL a.txt    - ফাইল মুছে ফেলা
-      C:\> MD newdir    - নতুন ফোল্ডার তৈরি
-      C:\> CD newdir    - ফোল্ডারে ঢোকা
-      C:\> FORMAT A:    - ডিস্ক ফরম্যাট
-   ```
-
-   **অপারেটিং সিস্টেমের কাজ**
-
-   | কাজ | কী করে |
-   |---|---|
-   | **প্রসেস ব্যবস্থাপনা** | প্রোগ্রাম চালু করা, থামানো, CPU বণ্টন করা (scheduling) |
-   | **মেমরি ব্যবস্থাপনা** | কোন প্রোগ্রাম কতটুকু RAM পাবে তা ঠিক করা ও ফেরত নেওয়া |
-   | **ফাইল ব্যবস্থাপনা** | ফাইল তৈরি, সংরক্ষণ, মুছে ফেলা, ফোল্ডার কাঠামো রাখা |
-   | **ডিভাইস ব্যবস্থাপনা** | কীবোর্ড, মাউস, প্রিন্টার, ডিস্ক নিয়ন্ত্রণ (ড্রাইভারের মাধ্যমে) |
-   | **নিরাপত্তা ও সুরক্ষা** | পাসওয়ার্ড, অনুমতি, এক প্রোগ্রামকে অন্যের মেমরি স্পর্শ করতে না দেওয়া |
-   | **ব্যবহারকারী ইন্টারফেস** | CLI বা GUI দিয়ে ব্যবহারকারীর সাথে যোগাযোগ |
-   | **হিসাব রাখা (job accounting)** | কোন ব্যবহারকারী কতটুকু সম্পদ ব্যবহার করল তার হিসাব |
-
-   **অপারেটিং সিস্টেমের প্রকারভেদ**
-
-   | প্রকার | বৈশিষ্ট্য | উদাহরণ |
-   |---|---|---|
-   | **ব্যাচ (Batch)** | একই ধরনের কাজ একসাথে জমিয়ে পরপর চালানো, ব্যবহারকারীর সাথে কোনো যোগাযোগ নেই | পুরোনো মেইনফ্রেম, বেতন হিসাব |
-   | **মাল্টিপ্রোগ্রামিং** | একাধিক প্রোগ্রাম মেমরিতে থাকে, একটি I/O-র জন্য অপেক্ষা করলে CPU অন্যটিকে দেয় | ব্যাংকিং সিস্টেম |
-   | **টাইম-শেয়ারিং / মাল্টিটাস্কিং** | প্রতিটি কাজ নির্দিষ্ট সময়খণ্ড (quantum) পায়, তাই সব একসাথে চলছে মনে হয় | UNIX, Windows |
-   | **মাল্টিপ্রসেসিং** | একাধিক CPU একসাথে কাজ করে — সত্যিকারের সমান্তরাল প্রক্রিয়াকরণ | Linux, macOS |
-   | **রিয়েল-টাইম (RTOS)** | নির্দিষ্ট সময়সীমার মধ্যে অবশ্যই সাড়া দিতে হয় | এয়ারব্যাগ, চিকিৎসা যন্ত্র, রোবট |
-   | **ডিস্ট্রিবিউটেড** | নেটওয়ার্কে যুক্ত বহু কম্পিউটার একটি সিস্টেমের মতো কাজ করে | LOCUS, Amoeba |
-   | **নেটওয়ার্ক** | কেন্দ্রীয় সার্ভার ব্যবহারকারী, ফাইল ও প্রিন্টার ব্যবস্থাপনা করে | Windows Server |
-   | **মোবাইল** | স্পর্শ-ভিত্তিক ইন্টারফেস, কম ব্যাটারি খরচ | Android, iOS |
-
-   Points to note
-   - DOS ছিল **single-user, single-tasking, CLI-ভিত্তিক** — এই তিনটি শব্দই এর পরিচয়।
-   - উইন্ডোজের প্রাথমিক সংস্করণগুলো (Windows 3.1, 95, 98) আসলে **MS-DOS-এর উপর বসানো** একটি গ্রাফিক্যাল স্তর ছিল। Windows NT থেকে DOS-নির্ভরতা শেষ হয়।
-
-   অপারেটিং সিস্টেমের কাজ
-   ![The functions of an operating system: managing processes, memory, files, devices, security and the user interface](images/os-functions-gfg.webp)
-
-   ***DOS (Disk Operating System)** ছিল একক-ব্যবহারকারী, একক-কাজের কমান্ড-লাইন ভিত্তিক OS। প্রকারভেদ — Batch, Time-sharing, Real-time, Distributed, Network ও Mobile OS। (Diagram: GeeksforGeeks, "Functions of Operating System".)*
-
-6. **Write down the difference between Multitasking and Multiprocessing.** *[DESCO Sub-Assistant Engineer 20.05.2023 compact it 581 (ET: DESCO)]*
-
-   Answer: Both let a computer do several things, but **multitasking uses one CPU and switches between tasks very fast**, while **multiprocessing uses two or more CPUs that genuinely run at the same time**.
-
-   | Point | Multitasking | Multiprocessing |
-   |---|---|---|
-   | Number of CPUs | **One** | **Two or more** |
-   | Execution | Tasks **take turns** — only one runs at any instant | Tasks run **truly in parallel** |
-   | How it feels | *Appears* simultaneous because switching is so fast | Genuinely simultaneous |
-   | Mechanism | Time slice (`quantum`) + context switching | Each process gets its own processor |
-   | Speed gain | None in raw computing — only better CPU use | **Real** speed gain |
-   | Cost | Cheap — needs only software support | Expensive — needs extra hardware |
-   | If one CPU fails | Everything stops | The others **keep working** (fault tolerance) |
-   | Main purpose | Share one CPU fairly, keep the system responsive | Increase speed and reliability |
-   | Example | Writing in Word while music plays, on a single-core PC | A server with 2 physical processors; a modern multi-core PC |
-
-   The difference drawn out
-   ```
-      MULTITASKING (one CPU, time slices)
-
-         CPU : [A][B][C][A][B][C][A][B][C] ...
-                ^  switching so fast it LOOKS parallel
-
-      MULTIPROCESSING (two CPUs, real parallelism)
-
-         CPU1: [======== A ========]
-         CPU2: [======== B ========]
-                ^  A and B really do run at the same moment
-   ```
-
-   Points to note
-   - Modern computers do **both**. A 4-core PC runs 4 processes truly in parallel (multiprocessing) and time-slices the other 200 processes across those 4 cores (multitasking).
-   - Two kinds of multiprocessing are worth naming: **SMP** (Symmetric — all CPUs are equal and share one OS copy) and **AMP** (Asymmetric — one master CPU controls the others).
+   LRU and NRU page replacement
+   - LRU (Least Recently Used) — evicts the page that has not been used for the longest time, based on actual past access history.
+   - NRU (Not Recently Used) — a cheaper approximation: pages are classified using reference and modify bits into four classes (not referenced/not modified, not referenced/modified, referenced/not modified, referenced/modified), and a page is evicted from the lowest non-empty class, avoiding the cost of tracking exact access order like true LRU.
 
 7. **(b) What is the difference between micro kernel and macro kernel in the context of OS?** *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 compact it 490 (ET: N/A)]*
 
@@ -6435,7 +6445,41 @@ Answer:
 
    *A **monolithic (macro) kernel** keeps file system, drivers, memory and networking all inside kernel space — fast, because everything is a function call, but large, and one faulty driver can crash the system (Linux). A **microkernel** keeps only the bare minimum in kernel space and runs the rest as user-space servers — more robust and easier to extend, but slower because of constant message passing (QNX, Minix). (Diagram: GeeksforGeeks, "What is an Operating System?".)*
 
-8. **অথবা, (ক) Blocking এবং Buffering OS এর পার্থক্য লিখুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 compact it 610 (ET: N/A)]*
+8. **Write down the difference between Multitasking and Multiprocessing.** *[DESCO Sub-Assistant Engineer 20.05.2023 compact it 581 (ET: DESCO)]*
+
+   Answer: Both let a computer do several things, but **multitasking uses one CPU and switches between tasks very fast**, while **multiprocessing uses two or more CPUs that genuinely run at the same time**.
+
+   | Point | Multitasking | Multiprocessing |
+   |---|---|---|
+   | Number of CPUs | **One** | **Two or more** |
+   | Execution | Tasks **take turns** — only one runs at any instant | Tasks run **truly in parallel** |
+   | How it feels | *Appears* simultaneous because switching is so fast | Genuinely simultaneous |
+   | Mechanism | Time slice (`quantum`) + context switching | Each process gets its own processor |
+   | Speed gain | None in raw computing — only better CPU use | **Real** speed gain |
+   | Cost | Cheap — needs only software support | Expensive — needs extra hardware |
+   | If one CPU fails | Everything stops | The others **keep working** (fault tolerance) |
+   | Main purpose | Share one CPU fairly, keep the system responsive | Increase speed and reliability |
+   | Example | Writing in Word while music plays, on a single-core PC | A server with 2 physical processors; a modern multi-core PC |
+
+   The difference drawn out
+   ```
+      MULTITASKING (one CPU, time slices)
+
+         CPU : [A][B][C][A][B][C][A][B][C] ...
+                ^  switching so fast it LOOKS parallel
+
+      MULTIPROCESSING (two CPUs, real parallelism)
+
+         CPU1: [======== A ========]
+         CPU2: [======== B ========]
+                ^  A and B really do run at the same moment
+   ```
+
+   Points to note
+   - Modern computers do **both**. A 4-core PC runs 4 processes truly in parallel (multiprocessing) and time-slices the other 200 processes across those 4 cores (multitasking).
+   - Two kinds of multiprocessing are worth naming: **SMP** (Symmetric — all CPUs are equal and share one OS copy) and **AMP** (Asymmetric — one master CPU controls the others).
+
+9. **অথবা, (ক) Blocking এবং Buffering OS এর পার্থক্য লিখুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 compact it 610 (ET: N/A)]*
 
    Answer: দুটি সম্পূর্ণ আলাদা ধারণা — **Blocking** হলো একটি প্রসেসের **অপেক্ষায় আটকে যাওয়া**, আর **Buffering** হলো তথ্য সাময়িকভাবে **জমিয়ে রাখার** কৌশল।
 
@@ -6477,7 +6521,7 @@ Answer:
    - সহজে মনে রাখার সূত্র — **Blocking থামায় (প্রসেসকে), Buffering জমায় (তথ্যকে)**।
    - এ দুটির সাথে আরও দুটি সম্পর্কিত শব্দ আছে: **Spooling** (বাফারিংয়েরই একটি রূপ, কিন্তু ডিস্কে জমা হয় — যেমন প্রিন্ট কিউ) এবং **Caching** (সবচেয়ে বেশি ব্যবহৃত তথ্যের দ্রুত কপি রাখা)।
 
-9. **(গ) Real Time System বলতে কী বোঝায় ব্যাখ্যা করুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 compact it 625 (ET: N/A)]*
+10. **(গ) Real Time System বলতে কী বোঝায় ব্যাখ্যা করুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 compact it 625 (ET: N/A)]*
 
    Answer: **Real Time System** হলো এমন সিস্টেম, যেখানে কাজটি শুধু **সঠিক** হলেই চলবে না — **নির্দিষ্ট সময়সীমার (deadline) মধ্যেই** হতে হবে।
 
@@ -6512,7 +6556,40 @@ Answer:
    - সবচেয়ে বড় ভুল ধারণা: রিয়েল-টাইম মানে **দ্রুত** নয়, মানে **সময়ের নিশ্চয়তা (predictable)**। একটি ধীর কিন্তু সব সময় ঠিক ১০০ মিলিসেকেন্ডে সাড়া দেওয়া সিস্টেম রিয়েল-টাইম; একটি খুব দ্রুত কিন্তু মাঝে মাঝে ১ সেকেন্ড নেওয়া সিস্টেম রিয়েল-টাইম নয়।
    - সাধারণ Windows বা Linux রিয়েল-টাইম নয়, কারণ এরা সময়ের কোনো **নিশ্চয়তা** দেয় না।
 
-10. **Explain context switching in Operating System.** *[MGMCL Assistant Manager (ICT) 20.05.2022 compact it 649 (ET: BUET)]*
+11. **Which Operating system is considered as an Open source?** *[BARI Assistant Maintenance Engineer 26.08.2022 compact it 702 (ET: N/A)]*
+
+   Answer: **Linux** — the best-known open-source operating system.
+
+   What "open source" means
+   - The **source code is public**. Anyone can read it, change it, and redistribute it, usually under a licence such as the **GPL** (General Public License).
+   - It is normally free of cost, but the real point is **freedom to modify**, not price.
+
+   About Linux
+   - The **kernel** was written by **Linus Torvalds** in **1991** and released under the GPL.
+   - A complete usable system combines that kernel with GNU tools, which is why it is sometimes called **GNU/Linux**.
+   - A ready-made package of kernel + tools + installer is called a **distribution**: **Ubuntu, Fedora, Debian, CentOS, Red Hat, Linux Mint, Kali**.
+   - Its mascot is **Tux**, the penguin.
+
+   Open source vs proprietary
+
+   | Point | Open source | Proprietary (closed source) |
+   |---|---|---|
+   | Source code | **Public** | Secret |
+   | Cost | Usually free | Paid licence |
+   | Modification | Allowed by anyone | Not allowed |
+   | Who develops it | A worldwide community | One company |
+   | Security fixes | Many eyes find bugs; fixes can come quickly | Depends on the vendor |
+   | Support | Community forums, or paid commercial support | Official vendor support |
+   | Examples | **Linux**, Android (AOSP), FreeBSD, Ubuntu | **Windows**, macOS, iOS |
+
+   Other open-source software worth naming
+   - **Apache** and **Nginx** (web servers), **MySQL** and **PostgreSQL** (databases), **Firefox** (browser), **LibreOffice**, **GIMP**, **Python**, **VLC**.
+
+   Points to note
+   - **Android** is a tricky case. Its base, the **Android Open Source Project (AOSP)**, is open source and built on the Linux kernel — but Google's own apps and Play Services on top of it are proprietary. In an exam, "Linux" is always the safe answer.
+   - Linux runs the overwhelming majority of the world's **web servers, supercomputers and cloud infrastructure**, even though its share of desktop PCs is small.
+
+12. **Explain context switching in Operating System.** *[MGMCL Assistant Manager (ICT) 20.05.2022 compact it 649 (ET: BUET)]*
 
    Answer: `Context switching` হলো সেই প্রক্রিয়া, যেখানে অপারেটিং সিস্টেম চলমান একটি প্রসেসের **সম্পূর্ণ অবস্থা সংরক্ষণ করে** এবং অন্য একটি প্রসেসের **সংরক্ষিত অবস্থা ফিরিয়ে এনে** CPU তাকে দিয়ে দেয়।
 
@@ -6564,40 +6641,7 @@ Answer:
 
    *A context switch is the OS saving the complete state of the running process — program counter, registers, memory maps — into its **PCB**, then loading another process's state and resuming it. It is pure overhead: no useful work happens during the switch, which is why an excessively small time quantum hurts throughput. (Diagram: GeeksforGeeks, "What is an Operating System?".)*
 
-11. **Which Operating system is considered as an Open source?** *[BARI Assistant Maintenance Engineer 26.08.2022 compact it 702 (ET: N/A)]*
-
-   Answer: **Linux** — the best-known open-source operating system.
-
-   What "open source" means
-   - The **source code is public**. Anyone can read it, change it, and redistribute it, usually under a licence such as the **GPL** (General Public License).
-   - It is normally free of cost, but the real point is **freedom to modify**, not price.
-
-   About Linux
-   - The **kernel** was written by **Linus Torvalds** in **1991** and released under the GPL.
-   - A complete usable system combines that kernel with GNU tools, which is why it is sometimes called **GNU/Linux**.
-   - A ready-made package of kernel + tools + installer is called a **distribution**: **Ubuntu, Fedora, Debian, CentOS, Red Hat, Linux Mint, Kali**.
-   - Its mascot is **Tux**, the penguin.
-
-   Open source vs proprietary
-
-   | Point | Open source | Proprietary (closed source) |
-   |---|---|---|
-   | Source code | **Public** | Secret |
-   | Cost | Usually free | Paid licence |
-   | Modification | Allowed by anyone | Not allowed |
-   | Who develops it | A worldwide community | One company |
-   | Security fixes | Many eyes find bugs; fixes can come quickly | Depends on the vendor |
-   | Support | Community forums, or paid commercial support | Official vendor support |
-   | Examples | **Linux**, Android (AOSP), FreeBSD, Ubuntu | **Windows**, macOS, iOS |
-
-   Other open-source software worth naming
-   - **Apache** and **Nginx** (web servers), **MySQL** and **PostgreSQL** (databases), **Firefox** (browser), **LibreOffice**, **GIMP**, **Python**, **VLC**.
-
-   Points to note
-   - **Android** is a tricky case. Its base, the **Android Open Source Project (AOSP)**, is open source and built on the Linux kernel — but Google's own apps and Play Services on top of it are proprietary. In an exam, "Linux" is always the safe answer.
-   - Linux runs the overwhelming majority of the world's **web servers, supercomputers and cloud infrastructure**, even though its share of desktop PCs is small.
-
-12. **What is kernel? Write down the objectives of kernel.** *[SPCB Sub-Assistant Programmer 2022 compact it 740 (ET: N/A)]*
+13. **What is kernel? Write down the objectives of kernel.** *[SPCB Sub-Assistant Programmer 2022 compact it 740 (ET: N/A)]*
 
    Answer: The `kernel` is the **core program of the operating system** — the part that is always in memory and that has **direct control of the hardware**.
 
@@ -6655,28 +6699,6 @@ Answer:
 
    *A program cannot touch hardware directly. It issues a **system call**, the CPU switches from user mode to kernel mode, the kernel does the work and returns — which is the boundary that keeps one buggy program from destroying the machine. (Diagram: GeeksforGeeks, "Introduction of System Call".)*
 
-13. **IBM প্রতিষ্ঠান কর্তৃক কোন Operating System প্রস্তুত করা হয়?** *[BPSC Computer Operator 2021 compact it 781 (ET: N/A)]*
-
-   Answer: IBM-এর তৈরি সবচেয়ে পরিচিত অপারেটিং সিস্টেম **PC-DOS**, এবং এর পরবর্তী উত্তরসূরি **OS/2**।
-
-   IBM-এর অপারেটিং সিস্টেমগুলো
-
-   | অপারেটিং সিস্টেম | সাল | পরিচয় |
-   |---|---|---|
-   | **PC-DOS** | ১৯৮১ | প্রথম IBM PC-র জন্য। Microsoft-এর তৈরি MS-DOS-এরই IBM সংস্করণ |
-   | **OS/2** | ১৯৮৭ | IBM ও Microsoft মিলে শুরু করে, পরে IBM একাই চালায়। DOS-এর চেয়ে উন্নত — মাল্টিটাস্কিং ও GUI ছিল |
-   | **AIX** | ১৯৮৬ | IBM-এর নিজস্ব **UNIX** সংস্করণ, সার্ভার ও ওয়ার্কস্টেশনের জন্য |
-   | **z/OS** | ২০০০ | IBM মেইনফ্রেমের অপারেটিং সিস্টেম, ব্যাংক ও বড় প্রতিষ্ঠানে ব্যবহৃত |
-   | **OS/400 (IBM i)** | ১৯৮৮ | AS/400 মিনিকম্পিউটারের জন্য |
-
-   প্রেক্ষাপট
-   - ১৯৮১ সালে IBM তাদের প্রথম PC বাজারে আনে। অপারেটিং সিস্টেমটি তারা Microsoft-এর কাছ থেকে নেয়; IBM-এর কাছে এটি বিক্রি হতো **PC-DOS** নামে, আর Microsoft নিজে একই জিনিস **MS-DOS** নামে অন্য নির্মাতাদের কাছে বিক্রি করত। এই চুক্তিটিই Microsoft-কে বিশ্বের বৃহত্তম সফটওয়্যার কোম্পানি বানিয়ে দেয়।
-   - **OS/2** প্রযুক্তিগতভাবে Windows-এর চেয়ে এগিয়ে ছিল, কিন্তু Windows 3.1 ও Windows 95-এর জনপ্রিয়তার কাছে বাজারে হেরে যায়।
-
-   Points to note
-   - প্রশ্নে যদি একটি নাম চাওয়া হয় — **OS/2** লিখুন, কারণ এটিই সম্পূর্ণভাবে IBM-এর নিজস্ব। **PC-DOS** লিখলে পাশে এক লাইনে উল্লেখ করুন যে মূল কোড Microsoft-এর।
-   - মেইনফ্রেম প্রসঙ্গে প্রশ্ন হলে উত্তর **z/OS**; UNIX প্রসঙ্গে হলে **AIX**।
-
 14. **Explain: Kernel, Cache, Virtual Memory and RAID.** *[SPCBL Assistant Maintenance Engineer 20.11.2021 compact it 872-873 (ET: N/A)]*
 
    Answer:
@@ -6719,7 +6741,29 @@ Answer:
    - **Cache ও Virtual Memory-র ধারণা একই, দিক উল্টো** — cache ধীর RAM-এর সামনে দ্রুত মেমরি বসায়; virtual memory দামি RAM-এর পেছনে সস্তা ডিস্ক বসায়।
    - **RAID কোনো ব্যাকআপ নয়** — ভুলে ফাইল মুছলে RAID সব ডিস্ক থেকেই মুছে দেবে। এটি কেবল **হার্ডওয়্যার নষ্ট হওয়া** থেকে বাঁচায়।
 
-15. **(a) Briefly describe the function that measure the efficiency of an operating system.** *[BPSC Assistant Maintenance Engineer (ICT) 2020 compact it 1025 (ET: N/A)]*
+15. **IBM প্রতিষ্ঠান কর্তৃক কোন Operating System প্রস্তুত করা হয়?** *[BPSC Computer Operator 2021 compact it 781 (ET: N/A)]*
+
+   Answer: IBM-এর তৈরি সবচেয়ে পরিচিত অপারেটিং সিস্টেম **PC-DOS**, এবং এর পরবর্তী উত্তরসূরি **OS/2**।
+
+   IBM-এর অপারেটিং সিস্টেমগুলো
+
+   | অপারেটিং সিস্টেম | সাল | পরিচয় |
+   |---|---|---|
+   | **PC-DOS** | ১৯৮১ | প্রথম IBM PC-র জন্য। Microsoft-এর তৈরি MS-DOS-এরই IBM সংস্করণ |
+   | **OS/2** | ১৯৮৭ | IBM ও Microsoft মিলে শুরু করে, পরে IBM একাই চালায়। DOS-এর চেয়ে উন্নত — মাল্টিটাস্কিং ও GUI ছিল |
+   | **AIX** | ১৯৮৬ | IBM-এর নিজস্ব **UNIX** সংস্করণ, সার্ভার ও ওয়ার্কস্টেশনের জন্য |
+   | **z/OS** | ২০০০ | IBM মেইনফ্রেমের অপারেটিং সিস্টেম, ব্যাংক ও বড় প্রতিষ্ঠানে ব্যবহৃত |
+   | **OS/400 (IBM i)** | ১৯৮৮ | AS/400 মিনিকম্পিউটারের জন্য |
+
+   প্রেক্ষাপট
+   - ১৯৮১ সালে IBM তাদের প্রথম PC বাজারে আনে। অপারেটিং সিস্টেমটি তারা Microsoft-এর কাছ থেকে নেয়; IBM-এর কাছে এটি বিক্রি হতো **PC-DOS** নামে, আর Microsoft নিজে একই জিনিস **MS-DOS** নামে অন্য নির্মাতাদের কাছে বিক্রি করত। এই চুক্তিটিই Microsoft-কে বিশ্বের বৃহত্তম সফটওয়্যার কোম্পানি বানিয়ে দেয়।
+   - **OS/2** প্রযুক্তিগতভাবে Windows-এর চেয়ে এগিয়ে ছিল, কিন্তু Windows 3.1 ও Windows 95-এর জনপ্রিয়তার কাছে বাজারে হেরে যায়।
+
+   Points to note
+   - প্রশ্নে যদি একটি নাম চাওয়া হয় — **OS/2** লিখুন, কারণ এটিই সম্পূর্ণভাবে IBM-এর নিজস্ব। **PC-DOS** লিখলে পাশে এক লাইনে উল্লেখ করুন যে মূল কোড Microsoft-এর।
+   - মেইনফ্রেম প্রসঙ্গে প্রশ্ন হলে উত্তর **z/OS**; UNIX প্রসঙ্গে হলে **AIX**।
+
+16. **(a) Briefly describe the function that measure the efficiency of an operating system.** *[BPSC Assistant Maintenance Engineer (ICT) 2020 compact it 1025 (ET: N/A)]*
 
    Answer: The efficiency of an operating system is judged by a set of **scheduling and performance measures**. The main ones are below.
 
@@ -6765,7 +6809,7 @@ Answer:
    - Do not confuse **response time** with **turnaround time**. Response time is how long before you see *something*; turnaround time is how long before the job is *finished*. For an interactive user, response time matters far more.
    - Memory measures also count towards OS efficiency — the **page-fault rate**, the amount of **fragmentation**, and how much RAM the OS itself consumes (its `overhead`).
 
-16. **What is the difference between micro kernel and macro kernel? What are the sub components of I/O manager in Windows NT?** *[Bangladesh Bank Assistant Maintenance Engineer 2019 compact it 1052-1053 (ET: BUET)]*
+17. **What is the difference between micro kernel and macro kernel? What are the sub components of I/O manager in Windows NT?** *[Bangladesh Bank Assistant Maintenance Engineer 2019 compact it 1052-1053 (ET: BUET)]*
 
    Answer:
 
@@ -6817,7 +6861,7 @@ Answer:
    - The one-line summary for part 1: **monolithic = fast but fragile; microkernel = safe but slower.**
    - Windows is usually called a **hybrid kernel** — microkernel in design but with drivers and graphics kept in kernel space for speed, so it is neither purely one nor the other.
 
-17. **What is operating System? What are the main components of operating System?** *[Bangladesh Competition Commission Programmer 2019 compact it 1059 (ET: DU)]*
+18. **What is operating System? What are the main components of operating System?** *[Bangladesh Competition Commission Programmer 2019 compact it 1059 (ET: DU)]*
 
    Answer: An **operating system** is the system software that acts as an **intermediary between the computer hardware and the user**, managing all the machine's resources and providing a controlled environment in which programs can run.
 
@@ -6851,7 +6895,7 @@ Answer:
 
    *The OS is the layer between hardware and applications. Its components: the **kernel**, **process management**, **memory management**, **file system**, **device drivers and I/O**, **security and protection**, plus the **user interface** (shell or GUI). (Diagram: GeeksforGeeks, "What is an Operating System?".)*
 
-18. **(গ) Operating System-এর সংগঠন সহ কাজ উল্লেখ করুন।** *[16th NTRCA Lecturer (ICT) (CSE): 2019 compact it 1067-1068 (ET: N/A)]*
+19. **(গ) Operating System-এর সংগঠন সহ কাজ উল্লেখ করুন।** *[16th NTRCA Lecturer (ICT) (CSE): 2019 compact it 1067-1068 (ET: N/A)]*
 
    Answer:
 
@@ -6906,7 +6950,7 @@ Answer:
    - **Kernel = ইঞ্জিন, Shell = ইন্টারফেস** — এই দুটি নাম উত্তরে অবশ্যই থাকা চাই।
    - অপারেটিং সিস্টেমের দুটি মূল উদ্দেশ্য — ব্যবহারকারীর জন্য **সুবিধা (convenience)** এবং যন্ত্রের জন্য **দক্ষতা (efficiency)**।
 
-19. **(খ) Time shearing operating system and Real time operating system-এর মধ্যে পার্থক্য লিখুন।** *[16th NTRCA Lecturer (ICT) (CSE): 2019 compact it 1072 (ET: N/A)]*
+20. **(খ) Time shearing operating system and Real time operating system-এর মধ্যে পার্থক্য লিখুন।** *[16th NTRCA Lecturer (ICT) (CSE): 2019 compact it 1072 (ET: N/A)]*
 
    Answer: দুটোই একাধিক কাজ সামলায়, কিন্তু লক্ষ্য সম্পূর্ণ আলাদা — **টাইম-শেয়ারিং চায় সবার জন্য ন্যায্য ভাগ, রিয়েল-টাইম চায় নির্দিষ্ট সময়সীমা রক্ষা**।
 
@@ -6939,7 +6983,7 @@ Answer:
    - সবচেয়ে বড় ভুল ধারণা — **রিয়েল-টাইম মানে দ্রুত নয়, মানে সময়ের নিশ্চয়তা**। একটি RTOS গড়ে Windows-এর চেয়ে ধীরও হতে পারে, কিন্তু তার সর্বোচ্চ সময় নির্ধারিত।
    - রিয়েল-টাইম দুই রকম — **হার্ড** (সময়সীমা ভাঙলে সম্পূর্ণ ব্যর্থতা) ও **সফট** (মান কমে, কিন্তু চলতে থাকে, যেমন ভিডিও স্ট্রিমিং)।
 
-20. **(ক) মাল্টি প্রোগ্রামিং অপারেটিং সিস্টেম কী? সচিত্র বর্ণনা করুন।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 compact it 1092 (ET: N/A)]*
+21. **(ক) মাল্টি প্রোগ্রামিং অপারেটিং সিস্টেম কী? সচিত্র বর্ণনা করুন।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 compact it 1092 (ET: N/A)]*
 
    Answer: **মাল্টিপ্রোগ্রামিং অপারেটিং সিস্টেম** হলো এমন সিস্টেম, যেখানে **একাধিক প্রোগ্রাম একসাথে মূল মেমরিতে রাখা হয়**, এবং একটি প্রোগ্রাম I/O-র জন্য অপেক্ষা করতে শুরু করলে CPU সঙ্গে সঙ্গে অন্য একটি প্রোগ্রাম চালাতে শুরু করে।
 
@@ -6966,7 +7010,6 @@ Answer:
       +-----------------------------+
       |  খালি জায়গা                  |
       +-----------------------------+
-
 
       সময়ের সাথে CPU কী করছে :
 
@@ -7005,7 +7048,7 @@ Answer:
    - মাল্টিপ্রোগ্রামিংয়ে **সত্যিকারের সমান্তরাল কাজ হয় না** — একটি CPU-তে একবারে একটিই প্রোগ্রাম চলে। যা দূর হয় তা হলো **CPU-র অলস সময়**।
    - **মাল্টিপ্রোগ্রামিং বনাম মাল্টিটাস্কিং**: মাল্টিপ্রোগ্রামিং প্রসেস বদলায় যখন সে **I/O-র জন্য আটকে যায়**; মাল্টিটাস্কিং বদলায় **নির্দিষ্ট সময়খণ্ড (quantum) শেষ হলে**, যাতে ব্যবহারকারী দ্রুত সাড়া পান। উদাহরণ — ব্যাংকিং সিস্টেম, রেলওয়ে সার্ভার।
 
-21. **Discuss the Operating System architecture and how it works?** *[BINA Assistant Programmer 2019 compact it 1155 (ET: IBA)]*
+22. **Discuss the Operating System architecture and how it works?** *[BINA Assistant Programmer 2019 compact it 1155 (ET: IBA)]*
 
    Answer: An operating system is built in **layers**, each one hiding the messy detail of the layer below it. Applications sit at the top, hardware at the bottom, and the kernel is the privileged layer in between.
 
@@ -7066,7 +7109,7 @@ Answer:
    - The **system call** is the heart of the design. It is the only controlled doorway from user mode into kernel mode, and every file read, every network packet and every pixel drawn passes through one.
    - Describing the architecture well in an exam means naming three things: the **layers**, the **two modes**, and the **system call** that joins them.
 
-22. **Difference between Multiprocessing and Multitasking.** *[Palli Sanchay Bank Assistant Database Administrator 2018 compact it 1169 (ET: N/A)]*
+23. **Difference between Multiprocessing and Multitasking.** *[Palli Sanchay Bank Assistant Database Administrator 2018 compact it 1169 (ET: N/A)]*
 
    Answer: **Multitasking uses one CPU and switches between tasks so fast that they seem simultaneous; multiprocessing uses two or more CPUs that really do run at the same time.**
 
@@ -7100,7 +7143,7 @@ Answer:
    - Every modern computer does **both at once**: a 4-core machine runs 4 things in genuine parallel (multiprocessing) and time-slices its other 200 processes across those 4 cores (multitasking).
    - Two flavours of multiprocessing are worth naming — **SMP** (symmetric: all CPUs equal, one shared OS) and **AMP** (asymmetric: a master CPU directs the others).
 
-23. **Difference between Multitasking and Multiprogramming.** *[NWPGCL Assistant Engineer (CSE) 2018 compact it 1213 (ET: N/A)]*
+24. **Difference between Multitasking and Multiprogramming.** *[NWPGCL Assistant Engineer (CSE) 2018 compact it 1213 (ET: N/A)]*
 
    Answer: Multiprogramming and multitasking both keep several programs in memory on **one CPU**. The difference is **when the CPU switches**.
 
@@ -7137,7 +7180,7 @@ Answer:
    - **Multitasking is multiprogramming plus a timer.** Every multitasking system is a multiprogramming system; the extra ingredient is the hardware timer interrupt that forces the switch.
    - Keep three terms apart: **multiprogramming** (one CPU, switch on block), **multitasking** (one CPU, switch on quantum), **multiprocessing** (many CPUs, true parallelism).
 
-24. **Explain the functionalities of operating system.** *[ICT Ministry Assistant Programmer 2017 compact it 1239-1240 (ET: N/A)]*
+25. **Explain the functionalities of operating system.** *[ICT Ministry Assistant Programmer 2017 compact it 1239-1240 (ET: N/A)]*
 
    Answer: The operating system's job is to **manage every resource of the computer** and to give programs a simple, safe environment in which to run.
 
@@ -7179,83 +7222,30 @@ Answer:
 
    *Six functions worth listing: **process management** (creation, scheduling, termination), **memory management** (allocation, paging, protection), **file management** (storage, directories, access rights), **device management** (drivers, buffering, spooling), **security and protection**, and the **user interface**. (Diagram: GeeksforGeeks, "Functions of Operating System".)*
 
-25. **Differentiate between Multitasking, Multiprogramming, Multithreading, and Multiprocessing in an Operating System with suitable examples.** *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
-
-   Answer: These four OS concepts all aim to get more work done in less time, but they operate at different levels: **Multiprogramming** keeps one CPU busy during I/O waits, **Multitasking** shares one CPU rapidly among user apps, **Multithreading** splits one app into concurrent threads, and **Multiprocessing** uses multiple CPUs/cores at the exact same time.
-
-   ![Diagram showing how multitasking switches a single CPU rapidly between multiple processes like a browser, editor, and music player](images/multitasking-gfg.png)
-
-   *How an OS switches the CPU rapidly between multiple tasks in multitasking. (Diagram: GeeksforGeeks, "Multiprogramming vs Multitasking".)*
-
-   Detailed Explanation with Examples
-   - **Multiprogramming:** Loads multiple programs into RAM at once. When one program waits for slow I/O (like reading a disk), the OS switches the CPU to another program so the CPU never sits idle. *Example:* Running a batch payroll calculation while another job waits for a printer.
-   - **Multitasking (Time-Sharing):** Gives each running program a tiny time slice (`time quantum`) and switches rapidly on a single CPU, creating the illusion that all apps run together. *Example:* Listening to music while typing in Word and browsing Chrome on a single-core machine.
-   - **Multithreading:** Splits a single process into smaller independent `threads` that share the same memory space, making tasks inside one app faster. *Example:* In a web browser, one thread renders the page while another thread downloads a file.
-   - **Multiprocessing:** Uses two or more physical CPUs or CPU cores so multiple processes run **truly in parallel** at the exact same instant. *Example:* A quad-core bank server running database queries on Core 1, encryption on Core 2, and logging on Core 3 simultaneously.
-
-   | Feature | Multiprogramming | Multitasking | Multithreading | Multiprocessing |
-   |---|---|---|---|---|
-   | Main Goal | Maximize CPU use | Fast user response | Speed inside one app | True parallel speed |
-   | CPUs Needed | 1 CPU | 1 CPU | 1 or more CPUs | 2+ CPUs / cores |
-   | Memory Space | Separate per program | Separate per process | Shared inside process | Separate per process |
-   | Switch Trigger | When a job waits for I/O | Fixed small time slice | OS/thread scheduler | Runs simultaneously |
-
 ## Deadlock & Resource Allocation (24)
 
-1. **What is Deadlock? Given a scenery and find out the process is face deadlock sitiation?** *[IFIC Bank Officer IT 2025 compact it 1448 (ET: IFIC)]*
+### Previous Year Questions (24)
 
-   Answer: A `deadlock` is a state in which a set of processes are **each waiting for a resource held by another process in the same set**, so none of them can ever move forward. They wait forever.
+1. **What is deadlock in an operating system? Explain its necessary conditions and methods of handling deadlocks.** *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
 
-   The everyday picture
-   ```
-      Two cars meet on a one-lane bridge, facing each other.
+   Answer: A `deadlock` is a state where two or more processes are blocked forever because each process holds a resource and waits for another resource held by a different process in the same group. Neither can finish or release what it holds.
 
-      Car A cannot pass until Car B reverses.
-      Car B cannot pass until Car A reverses.
-      Neither reverses.
+   ![Four processes or resources stuck in a cycle illustrating how deadlock happens](images/deadlock-dbms.png)
 
-      Nothing moves, ever. That is a deadlock.
-   ```
+   *A circular wait where each process holds one resource and waits for another. (Diagram: GeeksforGeeks, "Deadlock in OS".)*
 
-   **A scenario — work out whether these processes are deadlocked**
-   ```
-      Time 1 : P1 requests R1   ->  free, so P1 is given R1
-      Time 2 : P2 requests R2   ->  free, so P2 is given R2
-      Time 3 : P1 requests R2   ->  held by P2, so P1 WAITS
-      Time 4 : P2 requests R1   ->  held by P1, so P2 WAITS
-   ```
+   Four Necessary Conditions for Deadlock
+   All four conditions must hold at the same time for a deadlock to happen:
+   - **Mutual Exclusion:** At least one resource cannot be shared; only one process can use it at a time (e.g., a printer).
+   - **Hold and Wait:** A process holds at least one resource while waiting to get another resource held by someone else.
+   - **No Preemption:** The OS cannot forcibly take a resource away from a process; the process must release it voluntarily after finishing.
+   - **Circular Wait:** A closed chain exists where $P_0$ waits for $P_1$, $P_1$ waits for $P_2$, ..., and $P_n$ waits for $P_0$.
 
-   Drawing the Resource Allocation Graph
-   ```
-         P1 ---- requests ----> R2
-         ^                       |
-         |                   assigned to
-      assigned to                |
-         |                       v
-         R1 <--- requests ---- P2
-
-      Follow the arrows:  P1 -> R2 -> P2 -> R1 -> P1
-
-      That is a CYCLE, and with single-instance resources
-      a cycle means DEADLOCK.
-   ```
-
-   **Verdict: yes, P1 and P2 are deadlocked.** P1 cannot continue until P2 releases R2, and P2 cannot continue until P1 releases R1. Neither will ever release, because neither can finish.
-
-   Checking the four conditions against this scenario
-
-   | Condition | Present here? |
-   |---|---|
-   | **Mutual exclusion** | Yes — R1 and R2 can be held by only one process at a time |
-   | **Hold and wait** | Yes — P1 holds R1 while waiting for R2 |
-   | **No preemption** | Yes — the OS cannot forcibly take R1 away from P1 |
-   | **Circular wait** | Yes — P1 → P2 → P1 |
-
-   All four hold at once, which is exactly what deadlock requires.
-
-   Points to note
-   - A **cycle** in a resource allocation graph proves deadlock **only when every resource has a single instance**. With multiple instances a cycle is necessary but not sufficient — you must check further with the Banker's Algorithm or the detection matrices.
-   - Deadlock is not the same as `starvation`. In deadlock nobody can ever proceed; in starvation the system runs fine but one unlucky low-priority process keeps being passed over.
+   Methods of Handling Deadlocks
+   - **1. Deadlock Prevention:** Design the system so at least one of the four conditions can never happen. For example, require a process to request all needed resources upfront (breaks Hold and Wait), or number resources and force processes to request them in increasing order (breaks Circular Wait).
+   - **2. Deadlock Avoidance:** The OS checks each resource request in advance and grants it only if the system stays in a `safe state` (a state where all processes can still finish in some order). The `Banker's Algorithm` is the classic method for this.
+   - **3. Deadlock Detection and Recovery:** Let deadlocks happen, run a periodic check (using a `Resource Allocation Graph` or wait-for graph) to find cycles, and recover by terminating one or more deadlocked processes or preempting resources from them.
+   - **4. Deadlock Ignorance (Ostrich Algorithm):** Ignore the problem completely and assume deadlocks are rare. If one happens, the user or admin restarts the program or machine (used by Windows and Linux for general tasks).
 
 2. **The four conditions that are necessary for a resource deadlock to occur are mutual exclusion, hold and wait, no preemption and circular wait. Give an example to show that these conditions are not sufficient for a resource deadlock to occur.** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1364 (ET: BUET)]*
 
@@ -7293,7 +7283,58 @@ Answer:
    - The four conditions are **necessary and sufficient together**: all four → deadlock is possible; any one missing → deadlock is impossible.
    - Prevention is only one of four strategies. The others are **avoidance** (Banker's Algorithm — grant a request only if the system stays in a safe state), **detection and recovery** (let it happen, find the cycle, then kill a process or preempt a resource), and **ignorance** (the "ostrich algorithm" — assume it is rare and just reboot; this is what Windows and Linux actually do).
 
-3. **(a) Define operating system. Why resource allocation graph used for deadlock detection?** *[Cadet College (Combined) Lecturer ICT 11.05.2025 compact it 1446 (ET: N/A)]*
+3. **What is Deadlock? Write Conditions for Deadlock and also write Deadlock.** *[BUET Assistant Programmer 21.06.2025 compact it 1434 (ET: BUET)]*
+
+   Answer:
+
+   **What is deadlock**
+   - A `deadlock` is a state in which a set of processes are each waiting for a resource held by another process in the same set, so **none of them can ever proceed**.
+
+   **The four necessary conditions**
+
+   | # | Condition | Meaning |
+   |---|---|---|
+   | 1 | **Mutual exclusion** | At least one resource is non-sharable — only one process can use it at a time |
+   | 2 | **Hold and wait** | A process is holding at least one resource while waiting to acquire another |
+   | 3 | **No preemption** | A resource cannot be forcibly taken from a process; it must be released voluntarily |
+   | 4 | **Circular wait** | A closed chain of processes exists, each waiting for a resource held by the next |
+
+   All four must hold **simultaneously**. Break any one and deadlock cannot occur.
+
+   **Deadlock handling — the four strategies**
+
+   | Strategy | Idea | Cost |
+   |---|---|---|
+   | **1. Prevention** | Design the system so that at least one of the four conditions can **never** happen | Low resource utilisation; restrictive |
+   | **2. Avoidance** | Allow the conditions, but grant a request **only if the system stays in a safe state** — the **Banker's Algorithm** | Needs to know every process's maximum need in advance; heavy computation |
+   | **3. Detection and recovery** | Let deadlock happen, detect it with a graph or matrix check, then recover | Recovery means killing processes or preempting resources — work is lost |
+   | **4. Ignorance (Ostrich Algorithm)** | Assume deadlock is rare; do nothing, and let the user reboot | Zero overhead — which is why **Windows and Linux actually do this** |
+
+   The Banker's Algorithm in one idea
+   ```
+      Before granting a request, pretend you granted it.
+      Then ask: "is there still some order in which ALL
+      processes can finish?"
+
+         Yes -> the state is SAFE   -> grant the request
+         No  -> the state is UNSAFE -> make the process wait
+   ```
+
+   Recovery methods, once deadlock is detected
+   - **Process termination** — kill all deadlocked processes, or kill them one at a time until the cycle breaks.
+   - **Resource preemption** — take a resource from one process and give it to another, then **roll back** the victim to a safe checkpoint.
+   - Choosing the victim uses cost factors: how long it has run, how much it has left, how many resources it holds, and whether it can be rolled back safely.
+
+   Points to note
+   - An **unsafe state is not the same as a deadlock**. Unsafe means deadlock *might* happen; the system may still get lucky. Avoidance is conservative — it refuses to enter an unsafe state at all.
+   - The one condition real systems actually attack is **circular wait**, by requiring locks to be taken in a fixed global order. The other three are too expensive or impossible to remove.
+
+   The four conditions, drawn
+   ![A resource allocation graph with processes and resources as nodes, assignment and request edges between them, and a cycle indicating deadlock](images/resource-allocation-graph.webp)
+
+   *All **four** conditions must hold at once: **mutual exclusion** (a resource cannot be shared), **hold and wait** (a process holds one resource while requesting another), **no preemption** (a resource cannot be forcibly taken), and **circular wait** (a closed chain of processes each waiting on the next). Break any one and deadlock becomes impossible — which is exactly how prevention works. (Diagram: GeeksforGeeks, "Deadlock Detection and Recovery".)*
+
+4. **(a) Define operating system. Why resource allocation graph used for deadlock detection?** *[Cadet College (Combined) Lecturer ICT 11.05.2025 compact it 1446 (ET: N/A)]*
 
    Answer:
 
@@ -7350,57 +7391,6 @@ Answer:
    - The RAG is used for **detection**, not prevention. The system lets allocation happen, then periodically checks the graph for a cycle.
    - It is also a very effective teaching and exam tool, because it converts an abstract waiting relationship into something you can literally trace with a finger.
 
-4. **What is Deadlock? Write Conditions for Deadlock and also write Deadlock.** *[BUET Assistant Programmer 21.06.2025 compact it 1434 (ET: BUET)]*
-
-   Answer:
-
-   **What is deadlock**
-   - A `deadlock` is a state in which a set of processes are each waiting for a resource held by another process in the same set, so **none of them can ever proceed**.
-
-   **The four necessary conditions**
-
-   | # | Condition | Meaning |
-   |---|---|---|
-   | 1 | **Mutual exclusion** | At least one resource is non-sharable — only one process can use it at a time |
-   | 2 | **Hold and wait** | A process is holding at least one resource while waiting to acquire another |
-   | 3 | **No preemption** | A resource cannot be forcibly taken from a process; it must be released voluntarily |
-   | 4 | **Circular wait** | A closed chain of processes exists, each waiting for a resource held by the next |
-
-   All four must hold **simultaneously**. Break any one and deadlock cannot occur.
-
-   **Deadlock handling — the four strategies**
-
-   | Strategy | Idea | Cost |
-   |---|---|---|
-   | **1. Prevention** | Design the system so that at least one of the four conditions can **never** happen | Low resource utilisation; restrictive |
-   | **2. Avoidance** | Allow the conditions, but grant a request **only if the system stays in a safe state** — the **Banker's Algorithm** | Needs to know every process's maximum need in advance; heavy computation |
-   | **3. Detection and recovery** | Let deadlock happen, detect it with a graph or matrix check, then recover | Recovery means killing processes or preempting resources — work is lost |
-   | **4. Ignorance (Ostrich Algorithm)** | Assume deadlock is rare; do nothing, and let the user reboot | Zero overhead — which is why **Windows and Linux actually do this** |
-
-   The Banker's Algorithm in one idea
-   ```
-      Before granting a request, pretend you granted it.
-      Then ask: "is there still some order in which ALL
-      processes can finish?"
-
-         Yes -> the state is SAFE   -> grant the request
-         No  -> the state is UNSAFE -> make the process wait
-   ```
-
-   Recovery methods, once deadlock is detected
-   - **Process termination** — kill all deadlocked processes, or kill them one at a time until the cycle breaks.
-   - **Resource preemption** — take a resource from one process and give it to another, then **roll back** the victim to a safe checkpoint.
-   - Choosing the victim uses cost factors: how long it has run, how much it has left, how many resources it holds, and whether it can be rolled back safely.
-
-   Points to note
-   - An **unsafe state is not the same as a deadlock**. Unsafe means deadlock *might* happen; the system may still get lucky. Avoidance is conservative — it refuses to enter an unsafe state at all.
-   - The one condition real systems actually attack is **circular wait**, by requiring locks to be taken in a fixed global order. The other three are too expensive or impossible to remove.
-
-   The four conditions, drawn
-   ![A resource allocation graph with processes and resources as nodes, assignment and request edges between them, and a cycle indicating deadlock](images/resource-allocation-graph.webp)
-
-   *All **four** conditions must hold at once: **mutual exclusion** (a resource cannot be shared), **hold and wait** (a process holds one resource while requesting another), **no preemption** (a resource cannot be forcibly taken), and **circular wait** (a closed chain of processes each waiting on the next). Break any one and deadlock becomes impossible — which is exactly how prevention works. (Diagram: GeeksforGeeks, "Deadlock Detection and Recovery".)*
-
 5. **Banker's Algorithm: 5 processes P_0 through P_4; 3 resource types A (10 instances), B (5 instances), and C (7 instances). (a) Need matrix (b) Safe state or Unsafe. Snapshot at time T_0.** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it 1321 (ET: DU)]*
 
    Answer: The exact snapshot numbers were not printed with the question, so the standard textbook Banker's Algorithm example (Silberschatz) is used to show the method.
@@ -7426,7 +7416,237 @@ Answer:
 
    - Safe sequence found: `<P1, P3, P0, P2, P4>`, so the system is in a `safe state` — no deadlock.
 
-6. **(a) Explain Circular wait deadlock.** *[Titas Gas Assistant Engineer (CSE) 24.05.2024 compact it 415 (ET: BUET)]*
+6. **What is Deadlock? Given a scenery and find out the process is face deadlock sitiation?** *[IFIC Bank Officer IT 2025 compact it 1448 (ET: IFIC)]*
+
+   Answer: A `deadlock` is a state in which a set of processes are **each waiting for a resource held by another process in the same set**, so none of them can ever move forward. They wait forever.
+
+   The everyday picture
+   ```
+      Two cars meet on a one-lane bridge, facing each other.
+
+      Car A cannot pass until Car B reverses.
+      Car B cannot pass until Car A reverses.
+      Neither reverses.
+
+      Nothing moves, ever. That is a deadlock.
+   ```
+
+   **A scenario — work out whether these processes are deadlocked**
+   ```
+      Time 1 : P1 requests R1   ->  free, so P1 is given R1
+      Time 2 : P2 requests R2   ->  free, so P2 is given R2
+      Time 3 : P1 requests R2   ->  held by P2, so P1 WAITS
+      Time 4 : P2 requests R1   ->  held by P1, so P2 WAITS
+   ```
+
+   Drawing the Resource Allocation Graph
+   ```
+         P1 ---- requests ----> R2
+         ^                       |
+         |                   assigned to
+      assigned to                |
+         |                       v
+         R1 <--- requests ---- P2
+
+      Follow the arrows:  P1 -> R2 -> P2 -> R1 -> P1
+
+      That is a CYCLE, and with single-instance resources
+      a cycle means DEADLOCK.
+   ```
+
+   **Verdict: yes, P1 and P2 are deadlocked.** P1 cannot continue until P2 releases R2, and P2 cannot continue until P1 releases R1. Neither will ever release, because neither can finish.
+
+   Checking the four conditions against this scenario
+
+   | Condition | Present here? |
+   |---|---|
+   | **Mutual exclusion** | Yes — R1 and R2 can be held by only one process at a time |
+   | **Hold and wait** | Yes — P1 holds R1 while waiting for R2 |
+   | **No preemption** | Yes — the OS cannot forcibly take R1 away from P1 |
+   | **Circular wait** | Yes — P1 → P2 → P1 |
+
+   All four hold at once, which is exactly what deadlock requires.
+
+   Points to note
+   - A **cycle** in a resource allocation graph proves deadlock **only when every resource has a single instance**. With multiple instances a cycle is necessary but not sufficient — you must check further with the Banker's Algorithm or the detection matrices.
+   - Deadlock is not the same as `starvation`. In deadlock nobody can ever proceed; in starvation the system runs fine but one unlucky low-priority process keeps being passed over.
+
+7. **Give the necessary conditions for deadlock to occur. Is it possible to have deadlock involving only a single process? Explain your answer.** *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 compact it 422 (ET: BIBM)]*
+
+   Answer:
+
+   **Part 1 — The four necessary conditions**
+
+   | # | Condition | Meaning |
+   |---|---|---|
+   | 1 | **Mutual exclusion** | At least one resource is non-sharable — only one process may use it at a time |
+   | 2 | **Hold and wait** | A process holds at least one resource while waiting for another |
+   | 3 | **No preemption** | A resource cannot be forcibly taken away; it is released only voluntarily |
+   | 4 | **Circular wait** | A closed chain of waiting processes exists |
+
+   All four must hold **at the same time**.
+
+   **Part 2 — Is deadlock possible with only a single process?**
+
+   **No — not under the standard definition.** The reason is the **circular wait** condition.
+   ```
+      Circular wait requires a CHAIN of processes:
+         P0 waits for P1, P1 waits for P2, ... Pn waits for P0
+
+      With only one process there is no second process for it
+      to wait on, so no chain can close.
+      -> circular wait is impossible
+      -> deadlock (by the four-condition definition) is impossible
+   ```
+
+   The case people raise, and why it is not deadlock
+   ```
+      A single process locks a non-reentrant mutex twice:
+
+         lock(M);
+         lock(M);     <- blocks forever, waiting for ITSELF
+
+      The process is permanently stuck, and this is a real bug
+      called SELF-DEADLOCK or RECURSIVE DEADLOCK.
+   ```
+   - Some textbooks treat this as a **degenerate circular wait of length one** — a cycle `P → M → P` in the resource allocation graph — and so call it deadlock.
+   - Most textbooks, and the standard exam answer, say **no**: deadlock is defined over a *set* of processes, and a set of one cannot form a circular wait.
+
+   How to answer it in an exam
+   ```
+      "No. Circular wait requires at least two processes, so a
+       single process cannot deadlock under the standard
+       four-condition definition.
+
+       The one exception sometimes cited is self-deadlock,
+       where a process locks a non-reentrant resource it
+       already holds - a cycle of length one. It is a genuine
+       bug, but it is not deadlock in the classical sense."
+   ```
+   Writing both halves is the safest answer, because it shows you know the definition *and* the edge case.
+
+   Points to note
+   - The practical fix for self-deadlock is a **reentrant (recursive) mutex**, which lets the same thread lock it more than once and keeps a count.
+   - Deadlock always needs **at least two processes and at least two resources**. With one resource, a process either gets it or waits — no cycle can form.
+
+8. **What is deadlock? Draw its diagram.** *[BKSP Assistant Programmer 13.07.2024 compact it 1457 (ET: N/A)]*
+
+   Answer: A `deadlock` is a permanent blocking state in which **each process in a set is waiting for a resource held by another process in the same set**, so none of them can ever proceed.
+
+   **Diagram — the Resource Allocation Graph**
+   ```
+      Circles = processes        Squares = resources
+
+           +------------------- requests ------------------+
+           |                                               |
+           v                                               |
+        +-----+                                        +-------+
+        | R1  |                                        |  P1   |
+        +-----+                                        +-------+
+           |                                               ^
+           |                                               |
+        assigned to                                     assigned to
+           |                                               |
+           v                                               |
+        +-------+                                      +-----+
+        |  P2   | -------------- requests ------------> | R2  |
+        +-------+                                      +-----+
+
+      Trace the arrows :
+
+         P1 --requests--> R2 --assigned to--> P2
+         P2 --requests--> R1 --assigned to--> P1
+
+      -> back to P1. That is a CYCLE, so P1 and P2 are deadlocked.
+   ```
+
+   The same thing drawn more compactly
+   ```
+         P1  ----- wants ----->  R2
+          ^                       |
+          |                    held by
+       held by                    |
+          |                       v
+         R1  <---- wants -----   P2
+   ```
+
+   What the diagram tells us
+
+   | Element | Symbol | Meaning |
+   |---|---|---|
+   | Process | Circle | A running process |
+   | Resource | Square | A resource type |
+   | **Request edge** | Arrow process → resource | The process is **waiting** for it |
+   | **Assignment edge** | Arrow resource → process | The process currently **holds** it |
+   | **Cycle** | A closed loop of arrows | Circular wait — deadlock (for single-instance resources) |
+
+   Reading the rule correctly
+   - **No cycle → no deadlock**, always.
+   - **Cycle + single-instance resources → deadlock, certainly.**
+   - **Cycle + multiple-instance resources → deadlock is possible but not certain**, because a process outside the loop holding a spare instance may finish and release it, breaking the loop on its own.
+
+   Points to note
+   - This two-process, two-resource picture is the **minimum possible deadlock**. You need at least two processes and two resources; one of either cannot form a cycle.
+   - Deadlock requires all four conditions at once — mutual exclusion, hold and wait, no preemption, and the circular wait that the cycle above makes visible.
+
+9. **(ক) Deadlock কী? Deadlock Handling করার বিভিন্ন উপায়সমূহ আলোচনা করুন।** *[18th NTRCA - College Lecturer (ICT) 13.07.2024 compact it 413 (ET: N/A)]*
+
+   Answer:
+
+   **Deadlock কী**
+   - `Deadlock` হলো এমন একটি অবস্থা, যেখানে একদল প্রসেসের **প্রত্যেকে সেই দলেরই অন্য একটি প্রসেসের দখলে থাকা সম্পদের জন্য অপেক্ষা করছে** — ফলে কেউই আর কখনো এগোতে পারে না।
+   ```
+      P1 প্রিন্টার ধরে আছে, স্ক্যানার চায়
+      P2 স্ক্যানার ধরে আছে, প্রিন্টার চায়
+      -> দুজনেই চিরকাল অপেক্ষা করবে
+   ```
+
+   **Deadlock Handling-এর চারটি উপায়**
+
+   | উপায় | মূল ধারণা | খরচ/সীমাবদ্ধতা |
+   |---|---|---|
+   | **১. Prevention (প্রতিরোধ)** | চারটি শর্তের অন্তত একটি যেন **কখনোই** না ঘটে, এমনভাবে সিস্টেম ডিজাইন করা | সম্পদের ব্যবহার কমে যায়, নিয়ম কড়া হয় |
+   | **২. Avoidance (এড়ানো)** | শর্তগুলো থাকতে দেওয়া, কিন্তু অনুরোধ মঞ্জুর করা **কেবল তখনই যখন সিস্টেম safe state-এ থাকে** — **Banker's Algorithm** | প্রতিটি প্রসেসের সর্বোচ্চ চাহিদা আগে থেকে জানতে হয়; হিসাব ভারী |
+   | **৩. Detection & Recovery (সনাক্ত ও উদ্ধার)** | deadlock ঘটতে দেওয়া, তারপর গ্রাফ বা ম্যাট্রিক্স দিয়ে সনাক্ত করে উদ্ধার করা | উদ্ধারে প্রসেস মারতে হয় — কাজ নষ্ট হয় |
+   | **৪. Ignorance (উপেক্ষা)** | "Ostrich Algorithm" — ধরে নেওয়া deadlock বিরল, কিছুই না করা | কোনো overhead নেই — **Windows ও Linux বাস্তবে এটিই করে** |
+
+   **১. Prevention — চারটি শর্তের একটি ভাঙা**
+
+   | শর্ত | ভাঙার উপায় | বাস্তবে সম্ভব? |
+   |---|---|---|
+   | Mutual exclusion | সম্পদ ভাগযোগ্য করা, spooling | সাধারণত না |
+   | Hold and wait | শুরুতেই সব সম্পদ একসাথে চাওয়া | সম্ভব, কিন্তু অপচয়ী |
+   | No preemption | জোর করে কেড়ে নেওয়ার অনুমতি | CPU/মেমরিতে সম্ভব, প্রিন্টারে নয় |
+   | **Circular wait** | সম্পদে ক্রমিক নম্বর দিয়ে ক্রমবর্ধমান ক্রমে চাওয়া বাধ্যতামূলক করা | **হ্যাঁ, বাস্তবে এটিই ব্যবহৃত** |
+
+   **২. Avoidance — Banker's Algorithm**
+   ```
+      অনুরোধ মঞ্জুর করার আগে ভান করুন মঞ্জুর করে দিয়েছেন।
+      তারপর প্রশ্ন করুন :
+         "এখনো কি এমন কোনো ক্রম আছে, যেখানে সব প্রসেস
+          একে একে শেষ করতে পারবে?"
+
+         হ্যাঁ  ->  SAFE state   ->  অনুরোধ মঞ্জুর করুন
+         না   ->  UNSAFE state ->  প্রসেসকে অপেক্ষা করান
+   ```
+
+   **৩. Detection & Recovery**
+   - **সনাক্তকরণ** — Resource Allocation Graph-এ চক্র (cycle) খোঁজা, অথবা একাধিক ইনস্ট্যান্স থাকলে detection matrix চালানো।
+   - **উদ্ধার দুই উপায়ে**:
+     - **Process termination** — সব deadlocked প্রসেস মেরে ফেলা, অথবা একটি একটি করে মারা যতক্ষণ না চক্র ভাঙে।
+     - **Resource preemption** — একটি প্রসেসের কাছ থেকে সম্পদ কেড়ে নিয়ে অন্যকে দেওয়া, এবং ভুক্তভোগী প্রসেসকে নিরাপদ checkpoint-এ **rollback** করা।
+   - কাকে "শিকার" (victim) বানানো হবে তা ঠিক হয় — কত সময় চলেছে, আর কতটুকু বাকি, কতগুলো সম্পদ ধরে আছে, rollback করা যাবে কিনা — এসব বিবেচনা করে।
+
+   Points to note
+   - **Unsafe state আর deadlock এক নয়।** Unsafe মানে deadlock *হতে পারে*; হয়তো হবে না। Avoidance সতর্ক — সে unsafe state-এ ঢুকতেই দেয় না।
+   - বাস্তবে সাধারণ অপারেটিং সিস্টেম deadlock নিয়ে মাথা ঘামায় না (উপায় ৪), কিন্তু **ডেটাবেস সিস্টেম অবশ্যই ঘামায়** — তারা নিয়মিত deadlock সনাক্ত করে একটি লেনদেন বাতিল (rollback) করে দেয়।
+
+   ডেডলক সামলানোর উপায়
+   ![A resource allocation graph with processes, resources and a waiting cycle](images/resource-allocation-graph.webp)
+
+   *চারটি পদ্ধতি — **Prevention** (চারটি শর্তের একটি ভেঙে দেওয়া), **Avoidance** (Banker's algorithm দিয়ে নিরাপদ অবস্থা যাচাই করে তবেই সম্পদ দেওয়া), **Detection & Recovery** (হতে দিয়ে পরে চক্র খুঁজে একটি প্রসেস বাতিল করা), এবং **Ostrich algorithm** (উপেক্ষা করা — বাস্তবে বেশিরভাগ সাধারণ OS এটিই করে)। (Diagram: GeeksforGeeks, "Deadlock Detection and Recovery".)*
+
+10. **(a) Explain Circular wait deadlock.** *[Titas Gas Assistant Engineer (CSE) 24.05.2024 compact it 415 (ET: BUET)]*
 
    Answer: `Circular wait` is the fourth necessary condition for deadlock. It means a **closed chain of processes exists, where each process is waiting for a resource held by the next one in the chain** — and the last one is waiting on the first.
 
@@ -7509,65 +7729,7 @@ Answer:
    - In a resource allocation graph, circular wait is literally a **cycle**. With single-instance resources a cycle proves deadlock; with multiple instances it only makes deadlock possible.
    - This ordering rule is standard advice in real programming: **always acquire your mutexes in the same global order**. It is the single most effective way to avoid deadlock in multithreaded code.
 
-7. **Give the necessary conditions for deadlock to occur. Is it possible to have deadlock involving only a single process? Explain your answer.** *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 compact it 422 (ET: BIBM)]*
-
-   Answer:
-
-   **Part 1 — The four necessary conditions**
-
-   | # | Condition | Meaning |
-   |---|---|---|
-   | 1 | **Mutual exclusion** | At least one resource is non-sharable — only one process may use it at a time |
-   | 2 | **Hold and wait** | A process holds at least one resource while waiting for another |
-   | 3 | **No preemption** | A resource cannot be forcibly taken away; it is released only voluntarily |
-   | 4 | **Circular wait** | A closed chain of waiting processes exists |
-
-   All four must hold **at the same time**.
-
-   **Part 2 — Is deadlock possible with only a single process?**
-
-   **No — not under the standard definition.** The reason is the **circular wait** condition.
-   ```
-      Circular wait requires a CHAIN of processes:
-         P0 waits for P1, P1 waits for P2, ... Pn waits for P0
-
-      With only one process there is no second process for it
-      to wait on, so no chain can close.
-      -> circular wait is impossible
-      -> deadlock (by the four-condition definition) is impossible
-   ```
-
-   The case people raise, and why it is not deadlock
-   ```
-      A single process locks a non-reentrant mutex twice:
-
-         lock(M);
-         lock(M);     <- blocks forever, waiting for ITSELF
-
-      The process is permanently stuck, and this is a real bug
-      called SELF-DEADLOCK or RECURSIVE DEADLOCK.
-   ```
-   - Some textbooks treat this as a **degenerate circular wait of length one** — a cycle `P → M → P` in the resource allocation graph — and so call it deadlock.
-   - Most textbooks, and the standard exam answer, say **no**: deadlock is defined over a *set* of processes, and a set of one cannot form a circular wait.
-
-   How to answer it in an exam
-   ```
-      "No. Circular wait requires at least two processes, so a
-       single process cannot deadlock under the standard
-       four-condition definition.
-
-       The one exception sometimes cited is self-deadlock,
-       where a process locks a non-reentrant resource it
-       already holds - a cycle of length one. It is a genuine
-       bug, but it is not deadlock in the classical sense."
-   ```
-   Writing both halves is the safest answer, because it shows you know the definition *and* the edge case.
-
-   Points to note
-   - The practical fix for self-deadlock is a **reentrant (recursive) mutex**, which lets the same thread lock it more than once and keeps a count.
-   - Deadlock always needs **at least two processes and at least two resources**. With one resource, a process either gets it or waits — no cycle can form.
-
-8. **Deadlock এর চারটি শর্ত লিখ।** *[BTCL - Junior Assistant Manager ( Technical) 05.04.2024 compact it 381 (ET: BUET)]*
+11. **Deadlock এর চারটি শর্ত লিখ।** *[BTCL - Junior Assistant Manager ( Technical) 05.04.2024 compact it 381 (ET: BUET)]*
 
    Answer: Deadlock-এর চারটি শর্ত — এই চারটিই **একসাথে** সত্য হলে তবেই deadlock ঘটতে পারে।
 
@@ -7603,171 +7765,6 @@ Answer:
    Points to note
    - মনে রাখার সহজ সূত্র: **M-H-N-C** — Mutual exclusion, Hold and wait, No preemption, Circular wait।
    - চারটির **যেকোনো একটি** না থাকলেই deadlock অসম্ভব। এই নীতির উপরই দাঁড়িয়ে আছে deadlock prevention।
-
-9. **What is deadlock? Draw its diagram.** *[BKSP Assistant Programmer 13.07.2024 compact it 1457 (ET: N/A)]*
-
-   Answer: A `deadlock` is a permanent blocking state in which **each process in a set is waiting for a resource held by another process in the same set**, so none of them can ever proceed.
-
-   **Diagram — the Resource Allocation Graph**
-   ```
-      Circles = processes        Squares = resources
-
-           +------------------- requests ------------------+
-           |                                               |
-           v                                               |
-        +-----+                                        +-------+
-        | R1  |                                        |  P1   |
-        +-----+                                        +-------+
-           |                                               ^
-           |                                               |
-        assigned to                                     assigned to
-           |                                               |
-           v                                               |
-        +-------+                                      +-----+
-        |  P2   | -------------- requests ------------> | R2  |
-        +-------+                                      +-----+
-
-      Trace the arrows :
-
-         P1 --requests--> R2 --assigned to--> P2
-         P2 --requests--> R1 --assigned to--> P1
-
-      -> back to P1. That is a CYCLE, so P1 and P2 are deadlocked.
-   ```
-
-   The same thing drawn more compactly
-   ```
-         P1  ----- wants ----->  R2
-          ^                       |
-          |                    held by
-       held by                    |
-          |                       v
-         R1  <---- wants -----   P2
-   ```
-
-   What the diagram tells us
-
-   | Element | Symbol | Meaning |
-   |---|---|---|
-   | Process | Circle | A running process |
-   | Resource | Square | A resource type |
-   | **Request edge** | Arrow process → resource | The process is **waiting** for it |
-   | **Assignment edge** | Arrow resource → process | The process currently **holds** it |
-   | **Cycle** | A closed loop of arrows | Circular wait — deadlock (for single-instance resources) |
-
-   Reading the rule correctly
-   - **No cycle → no deadlock**, always.
-   - **Cycle + single-instance resources → deadlock, certainly.**
-   - **Cycle + multiple-instance resources → deadlock is possible but not certain**, because a process outside the loop holding a spare instance may finish and release it, breaking the loop on its own.
-
-   Points to note
-   - This two-process, two-resource picture is the **minimum possible deadlock**. You need at least two processes and two resources; one of either cannot form a cycle.
-   - Deadlock requires all four conditions at once — mutual exclusion, hold and wait, no preemption, and the circular wait that the cycle above makes visible.
-
-10. **(ক) Deadlock কী? Deadlock Handling করার বিভিন্ন উপায়সমূহ আলোচনা করুন।** *[18th NTRCA - College Lecturer (ICT) 13.07.2024 compact it 413 (ET: N/A)]*
-
-   Answer:
-
-   **Deadlock কী**
-   - `Deadlock` হলো এমন একটি অবস্থা, যেখানে একদল প্রসেসের **প্রত্যেকে সেই দলেরই অন্য একটি প্রসেসের দখলে থাকা সম্পদের জন্য অপেক্ষা করছে** — ফলে কেউই আর কখনো এগোতে পারে না।
-   ```
-      P1 প্রিন্টার ধরে আছে, স্ক্যানার চায়
-      P2 স্ক্যানার ধরে আছে, প্রিন্টার চায়
-      -> দুজনেই চিরকাল অপেক্ষা করবে
-   ```
-
-   **Deadlock Handling-এর চারটি উপায়**
-
-   | উপায় | মূল ধারণা | খরচ/সীমাবদ্ধতা |
-   |---|---|---|
-   | **১. Prevention (প্রতিরোধ)** | চারটি শর্তের অন্তত একটি যেন **কখনোই** না ঘটে, এমনভাবে সিস্টেম ডিজাইন করা | সম্পদের ব্যবহার কমে যায়, নিয়ম কড়া হয় |
-   | **২. Avoidance (এড়ানো)** | শর্তগুলো থাকতে দেওয়া, কিন্তু অনুরোধ মঞ্জুর করা **কেবল তখনই যখন সিস্টেম safe state-এ থাকে** — **Banker's Algorithm** | প্রতিটি প্রসেসের সর্বোচ্চ চাহিদা আগে থেকে জানতে হয়; হিসাব ভারী |
-   | **৩. Detection & Recovery (সনাক্ত ও উদ্ধার)** | deadlock ঘটতে দেওয়া, তারপর গ্রাফ বা ম্যাট্রিক্স দিয়ে সনাক্ত করে উদ্ধার করা | উদ্ধারে প্রসেস মারতে হয় — কাজ নষ্ট হয় |
-   | **৪. Ignorance (উপেক্ষা)** | "Ostrich Algorithm" — ধরে নেওয়া deadlock বিরল, কিছুই না করা | কোনো overhead নেই — **Windows ও Linux বাস্তবে এটিই করে** |
-
-   **১. Prevention — চারটি শর্তের একটি ভাঙা**
-
-   | শর্ত | ভাঙার উপায় | বাস্তবে সম্ভব? |
-   |---|---|---|
-   | Mutual exclusion | সম্পদ ভাগযোগ্য করা, spooling | সাধারণত না |
-   | Hold and wait | শুরুতেই সব সম্পদ একসাথে চাওয়া | সম্ভব, কিন্তু অপচয়ী |
-   | No preemption | জোর করে কেড়ে নেওয়ার অনুমতি | CPU/মেমরিতে সম্ভব, প্রিন্টারে নয় |
-   | **Circular wait** | সম্পদে ক্রমিক নম্বর দিয়ে ক্রমবর্ধমান ক্রমে চাওয়া বাধ্যতামূলক করা | **হ্যাঁ, বাস্তবে এটিই ব্যবহৃত** |
-
-   **২. Avoidance — Banker's Algorithm**
-   ```
-      অনুরোধ মঞ্জুর করার আগে ভান করুন মঞ্জুর করে দিয়েছেন।
-      তারপর প্রশ্ন করুন :
-         "এখনো কি এমন কোনো ক্রম আছে, যেখানে সব প্রসেস
-          একে একে শেষ করতে পারবে?"
-
-         হ্যাঁ  ->  SAFE state   ->  অনুরোধ মঞ্জুর করুন
-         না   ->  UNSAFE state ->  প্রসেসকে অপেক্ষা করান
-   ```
-
-   **৩. Detection & Recovery**
-   - **সনাক্তকরণ** — Resource Allocation Graph-এ চক্র (cycle) খোঁজা, অথবা একাধিক ইনস্ট্যান্স থাকলে detection matrix চালানো।
-   - **উদ্ধার দুই উপায়ে**:
-     - **Process termination** — সব deadlocked প্রসেস মেরে ফেলা, অথবা একটি একটি করে মারা যতক্ষণ না চক্র ভাঙে।
-     - **Resource preemption** — একটি প্রসেসের কাছ থেকে সম্পদ কেড়ে নিয়ে অন্যকে দেওয়া, এবং ভুক্তভোগী প্রসেসকে নিরাপদ checkpoint-এ **rollback** করা।
-   - কাকে "শিকার" (victim) বানানো হবে তা ঠিক হয় — কত সময় চলেছে, আর কতটুকু বাকি, কতগুলো সম্পদ ধরে আছে, rollback করা যাবে কিনা — এসব বিবেচনা করে।
-
-   Points to note
-   - **Unsafe state আর deadlock এক নয়।** Unsafe মানে deadlock *হতে পারে*; হয়তো হবে না। Avoidance সতর্ক — সে unsafe state-এ ঢুকতেই দেয় না।
-   - বাস্তবে সাধারণ অপারেটিং সিস্টেম deadlock নিয়ে মাথা ঘামায় না (উপায় ৪), কিন্তু **ডেটাবেস সিস্টেম অবশ্যই ঘামায়** — তারা নিয়মিত deadlock সনাক্ত করে একটি লেনদেন বাতিল (rollback) করে দেয়।
-
-   ডেডলক সামলানোর উপায়
-   ![A resource allocation graph with processes, resources and a waiting cycle](images/resource-allocation-graph.webp)
-
-   *চারটি পদ্ধতি — **Prevention** (চারটি শর্তের একটি ভেঙে দেওয়া), **Avoidance** (Banker's algorithm দিয়ে নিরাপদ অবস্থা যাচাই করে তবেই সম্পদ দেওয়া), **Detection & Recovery** (হতে দিয়ে পরে চক্র খুঁজে একটি প্রসেস বাতিল করা), এবং **Ostrich algorithm** (উপেক্ষা করা — বাস্তবে বেশিরভাগ সাধারণ OS এটিই করে)। (Diagram: GeeksforGeeks, "Deadlock Detection and Recovery".)*
-
-11. **What are the four necessary condition of deadlock in an operating system?** *[Milk Vita Assistant Manager (CSE/MIS) 2023 compact it 472 (ET: N/A)]*
-
-   Answer: The four necessary conditions are **mutual exclusion, hold and wait, no preemption and circular wait**. All four must hold **at the same time** for deadlock to occur.
-
-   | # | Condition | Meaning | Example |
-   |---|---|---|---|
-   | 1 | **Mutual exclusion** | At least one resource is non-sharable — only one process can use it at a time | A printer cannot print two documents at once |
-   | 2 | **Hold and wait** | A process holds at least one resource while waiting to acquire another | P1 holds the printer and waits for the scanner |
-   | 3 | **No preemption** | A resource cannot be forcibly taken from a process; it must be released voluntarily | The OS cannot snatch the printer back mid-page |
-   | 4 | **Circular wait** | A closed chain exists: P1 waits for P2, P2 waits for P3, …, Pn waits for P1 | P1 → P2 → P1 |
-
-   All four shown together in one scenario
-   ```
-      P1 holds the PRINTER, wants the SCANNER
-      P2 holds the SCANNER, wants the PRINTER
-
-      1. Mutual exclusion : neither device can be shared       ✓
-      2. Hold and wait    : P1 holds one while waiting for the other ✓
-      3. No preemption    : the OS cannot take either back     ✓
-      4. Circular wait    : P1 -> P2 -> P1                     ✓
-
-      All four hold  ->  DEADLOCK
-   ```
-
-   Why "necessary" matters
-   ```
-      All four present  ->  deadlock is POSSIBLE
-      Any one missing   ->  deadlock is IMPOSSIBLE
-
-      This is exactly the basis of deadlock PREVENTION:
-      design the system so one condition can never occur.
-   ```
-
-   A memory aid
-   ```
-      M - Mutual exclusion
-      H - Hold and wait
-      N - No preemption
-      C - Circular wait
-
-      "MHNC"  -  or remember the printer/scanner story,
-                 which contains all four at once.
-   ```
-
-   Points to note
-   - Strictly, the four conditions are **necessary**, and together with the right request pattern they are **sufficient** — which is why some papers say "necessary and sufficient conditions". Both wordings appear in exams; the list of four is the same either way.
-   - The only one that real systems remove cheaply is **circular wait**, by numbering resources and requiring them to be requested in increasing order.
 
 12. **(a) What is deadlock in operating system (OS)? What are the four necessary and sufficient conditions behind deadlock?** *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 compact it 490 (ET: N/A)]*
 
@@ -7887,46 +7884,53 @@ Answer:
    - This is a **sufficient** condition, not a necessary one. A system with fewer resources may still avoid deadlock if the processes happen to request politely — but with `r ≥ P(m−1)+1` it is **guaranteed** safe no matter what order requests arrive in.
    - The logic is the same one behind the **Banker's Algorithm**: make sure at least one process can always be fully satisfied, so the system can always unwind itself.
 
-14. **Name and define characteristics properties of the Deadlock situation in a computer system.** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 compact it 677 (ET: N/A)]*
+14. **What are the four necessary condition of deadlock in an operating system?** *[Milk Vita Assistant Manager (CSE/MIS) 2023 compact it 472 (ET: N/A)]*
 
-   Answer: The characteristic properties of a deadlock situation are the **four necessary conditions**. A system is in deadlock only when all four are present **at the same time**.
+   Answer: The four necessary conditions are **mutual exclusion, hold and wait, no preemption and circular wait**. All four must hold **at the same time** for deadlock to occur.
 
-   | # | Property | Definition |
-   |---|---|---|
-   | 1 | **Mutual exclusion** | At least one resource is held in a non-sharable mode — only one process may use it at a time, and any other process must wait |
-   | 2 | **Hold and wait** | A process is holding at least one resource and is simultaneously waiting to acquire additional resources held by others |
-   | 3 | **No preemption** | Resources cannot be forcibly removed from a process; they are released only voluntarily, after the process has finished with them |
-   | 4 | **Circular wait** | A set of waiting processes {P0, P1, …, Pn} exists such that P0 waits for a resource held by P1, P1 for one held by P2, …, and Pn for one held by P0 |
-
-   All four shown in one example
-   ```
-      P1 holds the PRINTER and requests the SCANNER
-      P2 holds the SCANNER and requests the PRINTER
-
-      Mutual exclusion : neither device is sharable          ✓
-      Hold and wait    : each holds one while wanting another ✓
-      No preemption    : the OS cannot take either back       ✓
-      Circular wait    : P1 -> P2 -> P1                       ✓
-
-      -> DEADLOCK
-   ```
-
-   Two further observable properties of a deadlocked system
-   - **It is permanent.** Unlike an ordinary wait, a deadlock never resolves itself. No amount of waiting helps, because the event each process waits for can never happen.
-   - **It spreads.** Any process that later requests a resource held by a deadlocked process joins the deadlock, so the blocked set grows over time.
-
-   Deadlock compared with its two look-alikes
-
-   | | Deadlock | Starvation | Livelock |
+   | # | Condition | Meaning | Example |
    |---|---|---|---|
-   | Can the process ever proceed? | **Never** | Eventually, perhaps | Never, but it is not blocked |
-   | Is the process blocked? | Yes, blocked | Ready, but never scheduled | **Running**, but making no progress |
-   | Cause | Circular wait | Unfair priority scheduling | Processes politely yielding to each other forever |
-   | Cure | Prevention, avoidance, detection | **Ageing** (slowly raise priority) | Randomised back-off |
+   | 1 | **Mutual exclusion** | At least one resource is non-sharable — only one process can use it at a time | A printer cannot print two documents at once |
+   | 2 | **Hold and wait** | A process holds at least one resource while waiting to acquire another | P1 holds the printer and waits for the scanner |
+   | 3 | **No preemption** | A resource cannot be forcibly taken from a process; it must be released voluntarily | The OS cannot snatch the printer back mid-page |
+   | 4 | **Circular wait** | A closed chain exists: P1 waits for P2, P2 waits for P3, …, Pn waits for P1 | P1 → P2 → P1 |
+
+   All four shown together in one scenario
+   ```
+      P1 holds the PRINTER, wants the SCANNER
+      P2 holds the SCANNER, wants the PRINTER
+
+      1. Mutual exclusion : neither device can be shared       ✓
+      2. Hold and wait    : P1 holds one while waiting for the other ✓
+      3. No preemption    : the OS cannot take either back     ✓
+      4. Circular wait    : P1 -> P2 -> P1                     ✓
+
+      All four hold  ->  DEADLOCK
+   ```
+
+   Why "necessary" matters
+   ```
+      All four present  ->  deadlock is POSSIBLE
+      Any one missing   ->  deadlock is IMPOSSIBLE
+
+      This is exactly the basis of deadlock PREVENTION:
+      design the system so one condition can never occur.
+   ```
+
+   A memory aid
+   ```
+      M - Mutual exclusion
+      H - Hold and wait
+      N - No preemption
+      C - Circular wait
+
+      "MHNC"  -  or remember the printer/scanner story,
+                 which contains all four at once.
+   ```
 
    Points to note
-   - Remember the four as **M-H-N-C**: Mutual exclusion, Hold and wait, No preemption, Circular wait.
-   - The practical consequence of "all four, simultaneously" is **deadlock prevention** — remove any one condition by design and deadlock becomes impossible. The one real systems remove is circular wait, by numbering resources and requiring requests in increasing order.
+   - Strictly, the four conditions are **necessary**, and together with the right request pattern they are **sufficient** — which is why some papers say "necessary and sufficient conditions". Both wordings appear in exams; the list of four is the same either way.
+   - The only one that real systems remove cheaply is **circular wait**, by numbering resources and requiring them to be requested in increasing order.
 
 15. **(b) What are the conditions for deadlock situations? Explain briefly.** *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 compact it 688 (ET: N/A)]*
 
@@ -7972,7 +7976,86 @@ Answer:
 
    *Mutual exclusion, hold and wait, no preemption, circular wait — four conditions, all required simultaneously. (Diagram: GeeksforGeeks, "Deadlock Detection and Recovery".)*
 
-16. **Banker's Algorithm: 5 processes P_0 through P_4; 3 resource types A (10 instances), B (5 instances), and C (7 instances). Snapshot at time T_0. Check that Request ≤ Available. Executing safety algorithm shows that sequence ⟨P_1, P_3, P_4, P_0, P_2⟩ satisfies safety requirement.** *[RAKUB Maintenance Engineer (PO) 05.10.2021 compact it 855 (ET: N/A)]*
+16. **Name and define characteristics properties of the Deadlock situation in a computer system.** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 compact it 677 (ET: N/A)]*
+
+   Answer: The characteristic properties of a deadlock situation are the **four necessary conditions**. A system is in deadlock only when all four are present **at the same time**.
+
+   | # | Property | Definition |
+   |---|---|---|
+   | 1 | **Mutual exclusion** | At least one resource is held in a non-sharable mode — only one process may use it at a time, and any other process must wait |
+   | 2 | **Hold and wait** | A process is holding at least one resource and is simultaneously waiting to acquire additional resources held by others |
+   | 3 | **No preemption** | Resources cannot be forcibly removed from a process; they are released only voluntarily, after the process has finished with them |
+   | 4 | **Circular wait** | A set of waiting processes {P0, P1, …, Pn} exists such that P0 waits for a resource held by P1, P1 for one held by P2, …, and Pn for one held by P0 |
+
+   All four shown in one example
+   ```
+      P1 holds the PRINTER and requests the SCANNER
+      P2 holds the SCANNER and requests the PRINTER
+
+      Mutual exclusion : neither device is sharable          ✓
+      Hold and wait    : each holds one while wanting another ✓
+      No preemption    : the OS cannot take either back       ✓
+      Circular wait    : P1 -> P2 -> P1                       ✓
+
+      -> DEADLOCK
+   ```
+
+   Two further observable properties of a deadlocked system
+   - **It is permanent.** Unlike an ordinary wait, a deadlock never resolves itself. No amount of waiting helps, because the event each process waits for can never happen.
+   - **It spreads.** Any process that later requests a resource held by a deadlocked process joins the deadlock, so the blocked set grows over time.
+
+   Deadlock compared with its two look-alikes
+
+   | | Deadlock | Starvation | Livelock |
+   |---|---|---|---|
+   | Can the process ever proceed? | **Never** | Eventually, perhaps | Never, but it is not blocked |
+   | Is the process blocked? | Yes, blocked | Ready, but never scheduled | **Running**, but making no progress |
+   | Cause | Circular wait | Unfair priority scheduling | Processes politely yielding to each other forever |
+   | Cure | Prevention, avoidance, detection | **Ageing** (slowly raise priority) | Randomised back-off |
+
+   Points to note
+   - Remember the four as **M-H-N-C**: Mutual exclusion, Hold and wait, No preemption, Circular wait.
+   - The practical consequence of "all four, simultaneously" is **deadlock prevention** — remove any one condition by design and deadlock becomes impossible. The one real systems remove is circular wait, by numbering resources and requiring requests in increasing order.
+
+17. **(a) What is Artificial Intelligence (AI)? What are the necessary conditions for a deadlock in an operating system?** *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 compact it 890 (ET: N/A)]*
+
+   Answer:
+
+   **Part 1 — What is Artificial Intelligence?**
+   - `Artificial Intelligence` (AI) is the branch of computer science that builds machines able to perform tasks that normally require **human intelligence** — learning from experience, reasoning, understanding language, recognising images and making decisions.
+   - Main sub-fields: **Machine Learning** (learning patterns from data), **Deep Learning** (neural networks with many layers), **Natural Language Processing**, **Computer Vision**, **Robotics** and **Expert Systems**.
+   - Examples: ChatGPT, Google Translate, face unlock, self-driving cars, spam filters, recommendation systems.
+   - Types by capability: **Narrow AI** (good at one task — all AI today), **General AI** (human-level across all tasks — not yet achieved), **Super AI** (beyond human — hypothetical).
+
+   **Part 2 — The four necessary conditions for deadlock**
+
+   | # | Condition | Meaning |
+   |---|---|---|
+   | 1 | **Mutual exclusion** | At least one resource is non-sharable — only one process may use it at a time |
+   | 2 | **Hold and wait** | A process holds at least one resource while waiting to acquire another |
+   | 3 | **No preemption** | A resource cannot be forcibly taken; it is released only voluntarily |
+   | 4 | **Circular wait** | A closed chain of waiting processes exists — P1 waits on P2, P2 on P3, …, Pn on P1 |
+
+   All four together
+   ```
+      P1 holds R1 and wants R2
+      P2 holds R2 and wants R1
+
+      Mutual exclusion ✓   Hold and wait ✓
+      No preemption   ✓   Circular wait ✓   ->  DEADLOCK
+   ```
+
+   The rule to state in the exam
+   ```
+      All four must hold SIMULTANEOUSLY.
+      Remove any one and deadlock becomes impossible.
+   ```
+
+   Points to note
+   - *(The two parts of this question are unrelated — the paper combined an AI definition with an OS question. Answer each briefly and separately; do not try to connect them.)*
+   - For deadlock, remember **M-H-N-C**. For AI, the safest one-line definition is "machines performing tasks that normally require human intelligence".
+
+18. **Banker's Algorithm: 5 processes P_0 through P_4; 3 resource types A (10 instances), B (5 instances), and C (7 instances). Snapshot at time T_0. Check that Request ≤ Available. Executing safety algorithm shows that sequence ⟨P_1, P_3, P_4, P_0, P_2⟩ satisfies safety requirement.** *[RAKUB Maintenance Engineer (PO) 05.10.2021 compact it 855 (ET: N/A)]*
 
    Answer: *(The snapshot numbers were not printed with the question, so the standard textbook snapshot — the same one used in Q5 above — is used to verify the sequence the question gives.)*
 
@@ -8042,45 +8125,7 @@ Answer:
    - **Safe state ≠ no deadlock is possible ever.** It means *there exists an order in which every process can finish*. An **unsafe** state is not a deadlock either — it merely means the system can no longer guarantee a way out, so the Banker's Algorithm refuses to enter it.
    - The algorithm's limitation is that **every process must declare its maximum need in advance**, which is unrealistic for most real programs. That is why real operating systems do not use it, while database and resource-allocation systems sometimes do.
 
-17. **(a) What is Artificial Intelligence (AI)? What are the necessary conditions for a deadlock in an operating system?** *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 compact it 890 (ET: N/A)]*
-
-   Answer:
-
-   **Part 1 — What is Artificial Intelligence?**
-   - `Artificial Intelligence` (AI) is the branch of computer science that builds machines able to perform tasks that normally require **human intelligence** — learning from experience, reasoning, understanding language, recognising images and making decisions.
-   - Main sub-fields: **Machine Learning** (learning patterns from data), **Deep Learning** (neural networks with many layers), **Natural Language Processing**, **Computer Vision**, **Robotics** and **Expert Systems**.
-   - Examples: ChatGPT, Google Translate, face unlock, self-driving cars, spam filters, recommendation systems.
-   - Types by capability: **Narrow AI** (good at one task — all AI today), **General AI** (human-level across all tasks — not yet achieved), **Super AI** (beyond human — hypothetical).
-
-   **Part 2 — The four necessary conditions for deadlock**
-
-   | # | Condition | Meaning |
-   |---|---|---|
-   | 1 | **Mutual exclusion** | At least one resource is non-sharable — only one process may use it at a time |
-   | 2 | **Hold and wait** | A process holds at least one resource while waiting to acquire another |
-   | 3 | **No preemption** | A resource cannot be forcibly taken; it is released only voluntarily |
-   | 4 | **Circular wait** | A closed chain of waiting processes exists — P1 waits on P2, P2 on P3, …, Pn on P1 |
-
-   All four together
-   ```
-      P1 holds R1 and wants R2
-      P2 holds R2 and wants R1
-
-      Mutual exclusion ✓   Hold and wait ✓
-      No preemption   ✓   Circular wait ✓   ->  DEADLOCK
-   ```
-
-   The rule to state in the exam
-   ```
-      All four must hold SIMULTANEOUSLY.
-      Remove any one and deadlock becomes impossible.
-   ```
-
-   Points to note
-   - *(The two parts of this question are unrelated — the paper combined an AI definition with an OS question. Answer each briefly and separately; do not try to connect them.)*
-   - For deadlock, remember **M-H-N-C**. For AI, the safest one-line definition is "machines performing tasks that normally require human intelligence".
-
-18. **What is Deadlock? Explain two situations where deadlock condition occurs.** *[Janata Bank Assistant System Administrator 2021 compact it 938 (ET: N/A)]*
+19. **What is Deadlock? Explain two situations where deadlock condition occurs.** *[Janata Bank Assistant System Administrator 2021 compact it 938 (ET: N/A)]*
 
    Answer:
 
@@ -8139,7 +8184,7 @@ Answer:
    - Every one of these examples is really the same bug: **two parties acquiring the same two resources in opposite order**. Spotting that pattern is enough to spot deadlock in real code.
    - Ordinary operating systems usually ignore deadlock and let the user reboot. **Databases cannot** — they detect it and roll back, because losing a transaction is far better than freezing the bank.
 
-19. **A, B two resources. Two processes (P1 and P2) share these resources. When a process request for a resources, if that resource is free then it will be allocated with that resources. If the resources are not free then the process will halt. Now the scenario is:** *[DPDC ( Technical part) Junior Assistant Manager (ICT) 2020 compact it 973 (ET: BUET)]*
+20. **A, B two resources. Two processes (P1 and P2) share these resources. When a process request for a resources, if that resource is free then it will be allocated with that resources. If the resources are not free then the process will halt. Now the scenario is:** *[DPDC ( Technical part) Junior Assistant Manager (ICT) 2020 compact it 973 (ET: BUET)]*
 
    Answer: *(The exact request sequence was not printed with the question, so the standard two-process, two-resource scenario that this question describes is worked through below.)*
 
@@ -8201,53 +8246,6 @@ Answer:
    - Checking for deadlock is mechanical: write down who **holds** what and who **wants** what, draw the arrows, and look for a closed loop.
    - With single-instance resources like A and B here, **a cycle is proof of deadlock** — no further checking is needed.
 
-20. **What is Operating Systems Deadlock? কীভাবে Deadlock দূর করা যায়?** *[BPSC Assistant Maintenance Engineer (CSE) 2020 compact it 1019 (ET: N/A)]*
-
-   Answer:
-
-   **Deadlock কী**
-   - অপারেটিং সিস্টেমে `deadlock` হলো এমন অবস্থা, যেখানে একদল প্রসেসের প্রত্যেকে সেই দলেরই অন্য একটি প্রসেসের দখলে থাকা সম্পদের অপেক্ষায় আটকে আছে — কেউই আর কখনো এগোতে পারে না।
-   ```
-      P1 প্রিন্টার ধরে আছে, স্ক্যানার চায়
-      P2 স্ক্যানার ধরে আছে, প্রিন্টার চায়
-      -> দুজনেই চিরকাল অপেক্ষা করবে
-   ```
-   - এর জন্য চারটি শর্ত **একসাথে** থাকতে হয় — Mutual Exclusion, Hold and Wait, No Preemption, Circular Wait।
-
-   **কীভাবে Deadlock দূর করা যায়**
-
-   **১. Prevention — চারটি শর্তের একটি ভেঙে দেওয়া**
-
-   | শর্ত | ভাঙার উপায় |
-   |---|---|
-   | Mutual exclusion | সম্পদকে ভাগযোগ্য করা; প্রিন্টারের জন্য **spooling** — কেউ প্রিন্টার দখল করে না, সবাই কিউতে লেখে |
-   | Hold and wait | প্রসেস শুরুর আগেই **সব সম্পদ একসাথে** চাইতে বাধ্য করা, অথবা নতুন কিছু চাওয়ার আগে হাতে থাকা সব ছেড়ে দিতে বাধ্য করা |
-   | No preemption | কোনো প্রসেস আটকে গেলে তার হাতের সব সম্পদ **জোর করে নিয়ে নেওয়া**, পরে আবার চেষ্টা করতে দেওয়া |
-   | **Circular wait** | সম্পদগুলোকে **ক্রমিক নম্বর** দিয়ে কেবল **ক্রমবর্ধমান ক্রমে** চাইতে বাধ্য করা — বাস্তবে এটিই ব্যবহৃত হয় |
-
-   **২. Avoidance — Banker's Algorithm**
-   ```
-      প্রতিটি অনুরোধের আগে ভান করুন মঞ্জুর করেছেন, তারপর দেখুন
-      সব প্রসেস শেষ করার মতো কোনো নিরাপদ ক্রম (safe sequence)
-      এখনো আছে কিনা।
-
-         আছে   ->  SAFE   ->  মঞ্জুর করুন
-         নেই   ->  UNSAFE ->  অপেক্ষা করান
-   ```
-
-   **৩. Detection & Recovery**
-   - **সনাক্তকরণ** — Resource Allocation Graph-এ **চক্র (cycle)** খোঁজা; একাধিক ইনস্ট্যান্স থাকলে detection matrix চালানো।
-   - **উদ্ধার**:
-     - **Process termination** — সব deadlocked প্রসেস মেরে ফেলা, অথবা একটি একটি করে মারা যতক্ষণ না চক্র ভাঙে।
-     - **Resource preemption** — একটি প্রসেস থেকে সম্পদ কেড়ে নিয়ে অন্যকে দেওয়া, এবং ভুক্তভোগীকে নিরাপদ checkpoint-এ **rollback** করা।
-
-   **৪. Ignorance (Ostrich Algorithm)**
-   - ধরে নেওয়া হয় deadlock খুব বিরল, তাই কিছুই করা হয় না — হলে ব্যবহারকারী রিবুট করবেন। কোনো overhead নেই বলেই **Windows ও Linux বাস্তবে এটিই করে**।
-
-   Points to note
-   - সবচেয়ে ব্যবহারিক সমাধান **circular wait ভাঙা** — অর্থাৎ সব প্রোগ্রামকে একই নির্দিষ্ট ক্রমে lock নিতে বাধ্য করা। মাল্টিথ্রেডেড প্রোগ্রামিংয়ে এটিই সবচেয়ে কার্যকর পরামর্শ।
-   - **ডেটাবেস কখনো deadlock উপেক্ষা করে না** — তারা চক্র সনাক্ত করে একটি লেনদেন স্বয়ংক্রিয়ভাবে rollback করে দেয়, কারণ ব্যাংকের সিস্টেম জমে যাওয়ার চেয়ে একটি লেনদেন বাতিল করা অনেক ভালো।
-
 21. **(d) Define Deadlock. Write down the necessary conditions for deadlock.** *[BPSC Assistant Maintenance Engineer (ICT) 2020 compact it 1026 (ET: N/A)]*
 
    Answer:
@@ -8296,7 +8294,54 @@ Answer:
 
    *Define deadlock as a set of processes each **holding** a resource and **waiting** for one held by another, so none can ever proceed. (Diagram: GeeksforGeeks, "Deadlock Detection and Recovery".)*
 
-22. **Four condition of deadlock in Operating System. Suppose, n processes, P_1, P_2...P_n share m identical resource units which can be reserved and released one at a time. The maximum resources request of process P_i is S_i, where S_i>0. Which one is sufficient condition for ensuring that deadlock doesn't occur?** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 compact it 1036 (ET: BUET)]*
+22. **What is Operating Systems Deadlock? কীভাবে Deadlock দূর করা যায়?** *[BPSC Assistant Maintenance Engineer (CSE) 2020 compact it 1019 (ET: N/A)]*
+
+   Answer:
+
+   **Deadlock কী**
+   - অপারেটিং সিস্টেমে `deadlock` হলো এমন অবস্থা, যেখানে একদল প্রসেসের প্রত্যেকে সেই দলেরই অন্য একটি প্রসেসের দখলে থাকা সম্পদের অপেক্ষায় আটকে আছে — কেউই আর কখনো এগোতে পারে না।
+   ```
+      P1 প্রিন্টার ধরে আছে, স্ক্যানার চায়
+      P2 স্ক্যানার ধরে আছে, প্রিন্টার চায়
+      -> দুজনেই চিরকাল অপেক্ষা করবে
+   ```
+   - এর জন্য চারটি শর্ত **একসাথে** থাকতে হয় — Mutual Exclusion, Hold and Wait, No Preemption, Circular Wait।
+
+   **কীভাবে Deadlock দূর করা যায়**
+
+   **১. Prevention — চারটি শর্তের একটি ভেঙে দেওয়া**
+
+   | শর্ত | ভাঙার উপায় |
+   |---|---|
+   | Mutual exclusion | সম্পদকে ভাগযোগ্য করা; প্রিন্টারের জন্য **spooling** — কেউ প্রিন্টার দখল করে না, সবাই কিউতে লেখে |
+   | Hold and wait | প্রসেস শুরুর আগেই **সব সম্পদ একসাথে** চাইতে বাধ্য করা, অথবা নতুন কিছু চাওয়ার আগে হাতে থাকা সব ছেড়ে দিতে বাধ্য করা |
+   | No preemption | কোনো প্রসেস আটকে গেলে তার হাতের সব সম্পদ **জোর করে নিয়ে নেওয়া**, পরে আবার চেষ্টা করতে দেওয়া |
+   | **Circular wait** | সম্পদগুলোকে **ক্রমিক নম্বর** দিয়ে কেবল **ক্রমবর্ধমান ক্রমে** চাইতে বাধ্য করা — বাস্তবে এটিই ব্যবহৃত হয় |
+
+   **২. Avoidance — Banker's Algorithm**
+   ```
+      প্রতিটি অনুরোধের আগে ভান করুন মঞ্জুর করেছেন, তারপর দেখুন
+      সব প্রসেস শেষ করার মতো কোনো নিরাপদ ক্রম (safe sequence)
+      এখনো আছে কিনা।
+
+         আছে   ->  SAFE   ->  মঞ্জুর করুন
+         নেই   ->  UNSAFE ->  অপেক্ষা করান
+   ```
+
+   **৩. Detection & Recovery**
+   - **সনাক্তকরণ** — Resource Allocation Graph-এ **চক্র (cycle)** খোঁজা; একাধিক ইনস্ট্যান্স থাকলে detection matrix চালানো।
+   - **উদ্ধার**:
+     - **Process termination** — সব deadlocked প্রসেস মেরে ফেলা, অথবা একটি একটি করে মারা যতক্ষণ না চক্র ভাঙে।
+     - **Resource preemption** — একটি প্রসেস থেকে সম্পদ কেড়ে নিয়ে অন্যকে দেওয়া, এবং ভুক্তভোগীকে নিরাপদ checkpoint-এ **rollback** করা।
+
+   **৪. Ignorance (Ostrich Algorithm)**
+   - ধরে নেওয়া হয় deadlock খুব বিরল, তাই কিছুই করা হয় না — হলে ব্যবহারকারী রিবুট করবেন। কোনো overhead নেই বলেই **Windows ও Linux বাস্তবে এটিই করে**।
+
+   Points to note
+   - সবচেয়ে ব্যবহারিক সমাধান **circular wait ভাঙা** — অর্থাৎ সব প্রোগ্রামকে একই নির্দিষ্ট ক্রমে lock নিতে বাধ্য করা। মাল্টিথ্রেডেড প্রোগ্রামিংয়ে এটিই সবচেয়ে কার্যকর পরামর্শ।
+   - **ডেটাবেস কখনো deadlock উপেক্ষা করে না** — তারা চক্র সনাক্ত করে একটি লেনদেন স্বয়ংক্রিয়ভাবে rollback করে দেয়, কারণ ব্যাংকের সিস্টেম জমে যাওয়ার চেয়ে একটি লেনদেন বাতিল করা অনেক ভালো।
+
+23. **Four condition of deadlock in Operating System. Suppose, n processes, P_1, P_2...P_n share m identical resource units which can be reserved and released one at a time. The maximum resources request of process P_i is S_i, where S_i>0. Which one is sufficient condition for ensuring that deadlock doesn't occur?** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 compact it 1036 (ET: BUET)]*
 
    Answer:
 
@@ -8376,7 +8421,7 @@ Answer:
    - This is a **sufficient** condition, not a necessary one. A system with fewer units may still avoid deadlock if requests happen to arrive in a lucky order — but above the threshold it is **guaranteed** safe for every possible order.
    - The reasoning is the same one behind the **Banker's Algorithm**: as long as at least one process can always be fully satisfied, the system can always unwind itself.
 
-23. **(b) What are the conditions for a deadlock situation?** *[BPSC Assistant Programmer (CSE) 2019 compact it 1130 (ET: N/A)]*
+24. **(b) What are the conditions for a deadlock situation?** *[BPSC Assistant Programmer (CSE) 2019 compact it 1130 (ET: N/A)]*
 
    Answer: Four conditions must hold **simultaneously** for a deadlock to occur.
 
@@ -8406,82 +8451,50 @@ Answer:
    - Memory aid: **M-H-N-C** — Mutual exclusion, Hold and wait, No preemption, Circular wait.
    - In practice only **circular wait** is removed, by numbering resources and requiring requests in increasing order. Mutual exclusion usually cannot be removed, requesting everything up front wastes resources, and a half-finished print job cannot be preempted.
 
-24. **What is deadlock in an operating system? Explain its necessary conditions and methods of handling deadlocks.** *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
-
-   Answer: A `deadlock` is a state where two or more processes are blocked forever because each process holds a resource and waits for another resource held by a different process in the same group. Neither can finish or release what it holds.
-
-   ![Four processes or resources stuck in a cycle illustrating how deadlock happens](images/deadlock-dbms.png)
-
-   *A circular wait where each process holds one resource and waits for another. (Diagram: GeeksforGeeks, "Deadlock in OS".)*
-
-   Four Necessary Conditions for Deadlock
-   All four conditions must hold at the same time for a deadlock to happen:
-   - **Mutual Exclusion:** At least one resource cannot be shared; only one process can use it at a time (e.g., a printer).
-   - **Hold and Wait:** A process holds at least one resource while waiting to get another resource held by someone else.
-   - **No Preemption:** The OS cannot forcibly take a resource away from a process; the process must release it voluntarily after finishing.
-   - **Circular Wait:** A closed chain exists where $P_0$ waits for $P_1$, $P_1$ waits for $P_2$, ..., and $P_n$ waits for $P_0$.
-
-   Methods of Handling Deadlocks
-   - **1. Deadlock Prevention:** Design the system so at least one of the four conditions can never happen. For example, require a process to request all needed resources upfront (breaks Hold and Wait), or number resources and force processes to request them in increasing order (breaks Circular Wait).
-   - **2. Deadlock Avoidance:** The OS checks each resource request in advance and grants it only if the system stays in a `safe state` (a state where all processes can still finish in some order). The `Banker's Algorithm` is the classic method for this.
-   - **3. Deadlock Detection and Recovery:** Let deadlocks happen, run a periodic check (using a `Resource Allocation Graph` or wait-for graph) to find cycles, and recover by terminating one or more deadlocked processes or preempting resources from them.
-   - **4. Deadlock Ignorance (Ostrich Algorithm):** Ignore the problem completely and assume deadlocks are rare. If one happens, the user or admin restarts the program or machine (used by Windows and Linux for general tasks).
-
 ## Memory Management & Paging (18)
 
-1. **A system uses 16 bit logical address and a page size of 1 KB.**
-   **(i) How many pages are in logical address space?**
-   **(ii) How many bits are used for the page number and offset?** *[Dhaka WASA Assistant Maintenance Engineer (Network) 04.07.2025 compact it 1437 (ET: BUET)]*
+### Previous Year Questions (18)
 
-   Answer: Given
-   ```
-      Logical address size = 16 bits
-      Page size            = 1 KB = 1024 bytes = 2^10 bytes
-   ```
+1. **The __________ swaps process in and out of the memory.** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1451 (ET: N/A)]*
 
-   (i) Number of pages in the logical address space
+Answer: The blank is filled by the `medium-term scheduler` (also called the `swapper`).
    ```
-      Logical address space = 2^16 bytes = 65536 bytes = 64 KB
-
-      Number of pages = logical address space / page size
-                      = 2^16 / 2^10
-                      = 2^6
-                      = 64 pages
+      The MEDIUM-TERM SCHEDULER swaps processes in and out of memory.
    ```
 
-   (ii) Bits for the page number and the offset
+   The three schedulers
    ```
-      Offset bits = log2(page size) = log2(2^10) = 10 bits
+      LONG-TERM SCHEDULER   (job scheduler)
+           Decides which jobs from the job pool are ADMITTED into memory.
+           Controls the DEGREE OF MULTIPROGRAMMING.
+           Runs rarely - seconds or minutes apart.
 
-      Page number bits = total bits - offset bits
-                       = 16 - 10
-                       = 6 bits
+      MEDIUM-TERM SCHEDULER (swapper)
+           SWAPS OUT a process from RAM to disk , and SWAPS IT IN later.
+           Reduces the degree of multiprogramming when memory is tight.
+           Runs occasionally.
 
-      Check : 2^6 = 64 pages , which matches part (i).
-   ```
-
-   Address format
-   ```
-      16-bit logical address :
-
-      +---------------------+--------------------------+
-      |  page number  (6)   |     offset  (10)         |
-      +---------------------+--------------------------+
-           bits 15 - 10            bits 9 - 0
-
-      Example : logical address 1500 (decimal)
-
-           page number = 1500 / 1024 = 1
-           offset      = 1500 % 1024 = 476
-           -> byte 476 of page 1
+      SHORT-TERM SCHEDULER  (CPU scheduler)
+           Picks which READY process gets the CPU next.
+           Runs very often - every few milliseconds.
    ```
 
-   Answer
+   What swapping does
    ```
-      (i)  Number of pages = 64
-      (ii) Page number = 6 bits , Offset = 10 bits
+      RAM                              DISK (swap space / backing store)
+      +-------------+                  +-------------------+
+      |  process A  | ---- swap out -->|    process A      |
+      +-------------+                  +-------------------+
+      |  process B  | <--- swap in ----|    process C      |
+      +-------------+                  +-------------------+
    ```
-   - Note that the page table for this process needs `64 entries`, one per page, and that the `physical` address size does not affect either answer — the offset is shared by both, while the frame number replaces the page number.
+   - A swapped-out process moves to the `suspended` state, its memory is freed for others, and its whole image (or the pages it holds) is written to the `swap space`.
+
+   Why it is done
+   - To free RAM when memory is over-committed, and to lower the `degree of multiprogramming` when the system starts `thrashing`.
+   - To move a low-priority or long-blocked process out so an urgent one can run.
+
+   - Note the wording used in different books: some call the medium-term scheduler simply the `swapper`, and in a demand-paged system the same job is done page by page by the `pager`, which brings in individual pages instead of whole processes.
 
 2. **Consider a logical address space of 512 pages, each of 2-KB page size, mapped onto a physical memory containing 128 frames.**
    **a. How many bits are required in the logical address?**
@@ -8554,7 +8567,79 @@ Answer:
    ```
    - The logical space (1 MB) is larger than the physical memory (256 KB), which is exactly the case `virtual memory` is built for — only the pages in use are kept resident and the rest stay on disk.
 
-3. **(a) Consider a computer system with the following specifications:** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1351 (ET: N/A)]*
+3. **A system uses 16 bit logical address and a page size of 1 KB.**
+   **(i) How many pages are in logical address space?**
+   **(ii) How many bits are used for the page number and offset?** *[Dhaka WASA Assistant Maintenance Engineer (Network) 04.07.2025 compact it 1437 (ET: BUET)]*
+
+   Answer: Given
+   ```
+      Logical address size = 16 bits
+      Page size            = 1 KB = 1024 bytes = 2^10 bytes
+   ```
+
+   (i) Number of pages in the logical address space
+   ```
+      Logical address space = 2^16 bytes = 65536 bytes = 64 KB
+
+      Number of pages = logical address space / page size
+                      = 2^16 / 2^10
+                      = 2^6
+                      = 64 pages
+   ```
+
+   (ii) Bits for the page number and the offset
+   ```
+      Offset bits = log2(page size) = log2(2^10) = 10 bits
+
+      Page number bits = total bits - offset bits
+                       = 16 - 10
+                       = 6 bits
+
+      Check : 2^6 = 64 pages , which matches part (i).
+   ```
+
+   Address format
+   ```
+      16-bit logical address :
+
+      +---------------------+--------------------------+
+      |  page number  (6)   |     offset  (10)         |
+      +---------------------+--------------------------+
+           bits 15 - 10            bits 9 - 0
+
+      Example : logical address 1500 (decimal)
+
+           page number = 1500 / 1024 = 1
+           offset      = 1500 % 1024 = 476
+           -> byte 476 of page 1
+   ```
+
+   Answer
+   ```
+      (i)  Number of pages = 64
+      (ii) Page number = 6 bits , Offset = 10 bits
+   ```
+   - Note that the page table for this process needs `64 entries`, one per page, and that the `physical` address size does not affect either answer — the offset is shared by both, while the frame number replaces the page number.
+
+4. **(a) Consider a computer system with the following specifications: 2+2=4** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 72]]*
+Physical memory (RAM): 4 GB, Page size: 4 KB, Virtual address space: 32 bits, Page table entry size: 8 bytes, Answer the following: (i) How many pages are there in the virtual address space? Explain your answer. (ii) What is the size of the page table? Explain your answer.
+
+Answer:
+    Given:
+    - Virtual Address Space = $32\text{ bits} \implies 2^{32}\text{ bytes} = 4\text{ GB}$
+    - Page Size = $4\text{ KB} = 4 \times 1024\text{ bytes} = 2^{12}\text{ bytes}$
+    - Page Table Entry (PTE) Size = $8\text{ bytes}$
+    - Physical Memory (RAM) = $4\text{ GB}$
+
+    (i) Number of Pages in Virtual Address Space:
+    $$\text{Number of Pages} = \frac{\text{Total Virtual Address Space}}{\text{Page Size}} = \frac{2^{32}\text{ bytes}}{2^{12}\text{ bytes}} = 2^{20} = 1,048,576\text{ pages (1 Mega Pages)}$$
+    - Explanation: A 32-bit address space contains $2^{32}$ individual byte addresses. Dividing by $2^{12}$ bytes per page leaves 20 bits for the Page Number ($p$), yielding $2^{20}$ total virtual pages.
+
+    (ii) Size of the Page Table:
+    $$\text{Page Table Size} = \text{Number of Pages} \times \text{PTE Size} = 2^{20} \times 8\text{ bytes} = 8,388,608\text{ bytes} = 8\text{ MB}$$
+    - Explanation: A single-level page table must store one entry for every virtual page. With $2^{20}$ entries of 8 bytes each, the total memory consumed by the page table is $2^{20} \times 8 = 8\text{ MB}$.
+
+5. **(a) Consider a computer system with the following specifications:** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1351 (ET: N/A)]*
  * Physical memory (RAM): 4\text{ GB}
  * Page size: 4\text{ KB}
  * Virtual address space: 32\text{ bits}
@@ -8625,7 +8710,7 @@ Answer:
       rather than extra capacity.
    ```
 
-4. **Compare “Paging” and “Segmentation” memory management technique?** *[BPSC (Ministry of Food) Network/Website Manager (CSE) 21.05.2025 compact it 1340 (ET: N/A)]*
+6. **Compare “Paging” and “Segmentation” memory management technique?** *[BPSC (Ministry of Food) Network/Website Manager (CSE) 21.05.2025 compact it 1340 (ET: N/A)]*
 
 Answer: Comparison of paging and segmentation
 
@@ -8655,7 +8740,6 @@ Answer: Comparison of paging and segmentation
                     |
            physical = f * page size + d
 
-
       SEGMENTATION - the address is TWO quantities :
 
            +----------------+-----------+
@@ -8682,106 +8766,6 @@ Answer: Comparison of paging and segmentation
    ```
 
    - What is used in practice: `paged segmentation`. Memory is seen as segments by the program, and each segment is then paged, so the design keeps segmentation's logical protection and sharing while paging removes the external fragmentation. The x86 architecture works this way.
-
-5. **The __________ swaps process in and out of the memory.** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1451 (ET: N/A)]*
-
-Answer: The blank is filled by the `medium-term scheduler` (also called the `swapper`).
-   ```
-      The MEDIUM-TERM SCHEDULER swaps processes in and out of memory.
-   ```
-
-   The three schedulers
-   ```
-      LONG-TERM SCHEDULER   (job scheduler)
-           Decides which jobs from the job pool are ADMITTED into memory.
-           Controls the DEGREE OF MULTIPROGRAMMING.
-           Runs rarely - seconds or minutes apart.
-
-      MEDIUM-TERM SCHEDULER (swapper)
-           SWAPS OUT a process from RAM to disk , and SWAPS IT IN later.
-           Reduces the degree of multiprogramming when memory is tight.
-           Runs occasionally.
-
-      SHORT-TERM SCHEDULER  (CPU scheduler)
-           Picks which READY process gets the CPU next.
-           Runs very often - every few milliseconds.
-   ```
-
-   What swapping does
-   ```
-      RAM                              DISK (swap space / backing store)
-      +-------------+                  +-------------------+
-      |  process A  | ---- swap out -->|    process A      |
-      +-------------+                  +-------------------+
-      |  process B  | <--- swap in ----|    process C      |
-      +-------------+                  +-------------------+
-   ```
-   - A swapped-out process moves to the `suspended` state, its memory is freed for others, and its whole image (or the pages it holds) is written to the `swap space`.
-
-   Why it is done
-   - To free RAM when memory is over-committed, and to lower the `degree of multiprogramming` when the system starts `thrashing`.
-   - To move a low-priority or long-blocked process out so an urgent one can run.
-
-   - Note the wording used in different books: some call the medium-term scheduler simply the `swapper`, and in a demand-paged system the same job is done page by page by the `pager`, which brings in individual pages instead of whole processes.
-
-6. **Difference between Paging and Segmentation.** *[BTCL - Junior Assistant Manager ( Technical) 05.04.2024 compact it 383 (ET: BUET)]*
-
-Answer: Difference between paging and segmentation
-
-   | Point | Paging | Segmentation |
-   |---|---|---|
-   | Division | Memory in `fixed-size` pages and frames | Process in `variable-size` segments |
-   | Size decided by | `Hardware` — 4 KB, 8 KB and so on | `Programmer` / compiler, by logical unit |
-   | Basis | `Physical` — a plain block of bytes | `Logical` — code, data, stack, heap |
-   | Fragmentation | `Internal`, in the last page only | `External`, holes between segments |
-   | Visible to user? | `No`, fully transparent | `Yes`, matches the program's structure |
-   | Address | `[ page number, offset ]` — one number split by bits | `[ segment number, offset ]` — two quantities |
-   | Table | `Page table` — page to frame | `Segment table` — base and `limit` |
-   | Limit check | Not needed | `Needed` — offset must be below the limit |
-   | Protection and sharing | Per page; a page may mix code and data | `Natural` — a whole code segment is read-only and shareable |
-
-   Address translation compared
-   ```
-      PAGING - ONE number, split by BIT POSITION
-
-           +---------------+-----------+
-           | page number p | offset d  |
-           +---------------+-----------+
-                   |
-            page table[p] = f
-                   |
-           physical = f * page size + d
-
-
-      SEGMENTATION - TWO quantities, with a bounds check
-
-           +---------------+-----------+
-           | segment no s  | offset d  |
-           +---------------+-----------+
-                   |
-           segment table[s] = ( base , limit )
-
-           if d >= limit -> TRAP , addressing error
-           else physical = base + d
-   ```
-
-   Why segmentation gives external fragmentation
-   ```
-      +--------+------+----------+------+----------+
-      | seg A  | FREE |  seg C   | FREE |  seg E   |
-      |  40 K  | 20 K |   60 K   | 30 K |   50 K   |
-      +--------+------+----------+------+----------+
-
-      50 K is free , but a 45 K segment fits in NEITHER hole.
-      Paging cannot have this problem - any free frame fits any page.
-   ```
-
-   - In practice both are combined as `paged segmentation`: the program sees segments, and each segment is then paged. This keeps segmentation's logical protection and sharing while paging removes external fragmentation. The x86 architecture works this way.
-
-   Paging against segmentation
-   ![Paging dividing both logical memory and physical memory into fixed-size pages and frames, with a page table mapping one to the other](images/paging-working.webp)
-
-   ***Paging** cuts memory into **fixed-size** blocks — pages in logical memory, frames in physical memory, mapped by a page table. It eliminates external fragmentation but leaves a little **internal** fragmentation in the last page. **Segmentation** cuts memory into **variable-size** logical units — code, data, stack — which matches how a programmer thinks, but produces **external** fragmentation. Paging is a physical view; segmentation is a logical one. (Diagram: GeeksforGeeks, "Paging in Operating System".)*
 
 7. **(ক) Swapping কী? Internal এবং External Fragmentation এর মধ্যে পার্থক্য লিখুন।** *[18th NTRCA - College Lecturer (ICT) 13.07.2024 compact it 414 (ET: N/A)]*
 
@@ -8838,7 +8822,65 @@ Answer: (Answered in English, as required for IT topics.) What swapping is
 
    ***Swapping** moves a whole process out of main memory to the backing store and brings it back later, so more processes can share limited RAM. **Internal fragmentation** is the unused space **inside** an allocated block (the tail of the last page); **external fragmentation** is the unusable free space **between** blocks. Paging suffers the first, variable-size allocation the second. (Diagram: GeeksforGeeks, "Paging in Operating System".)*
 
-8. **Find out total number of pages, when page size 4KB and address space 32 bit.** *[Sylhet Gas Field Limited (SGFL) Assistant Engineer (IT) 2023 compact it 588 (ET: BUET)]*
+8. **Difference between Paging and Segmentation.** *[BTCL - Junior Assistant Manager ( Technical) 05.04.2024 compact it 383 (ET: BUET)]*
+
+Answer: Difference between paging and segmentation
+
+   | Point | Paging | Segmentation |
+   |---|---|---|
+   | Division | Memory in `fixed-size` pages and frames | Process in `variable-size` segments |
+   | Size decided by | `Hardware` — 4 KB, 8 KB and so on | `Programmer` / compiler, by logical unit |
+   | Basis | `Physical` — a plain block of bytes | `Logical` — code, data, stack, heap |
+   | Fragmentation | `Internal`, in the last page only | `External`, holes between segments |
+   | Visible to user? | `No`, fully transparent | `Yes`, matches the program's structure |
+   | Address | `[ page number, offset ]` — one number split by bits | `[ segment number, offset ]` — two quantities |
+   | Table | `Page table` — page to frame | `Segment table` — base and `limit` |
+   | Limit check | Not needed | `Needed` — offset must be below the limit |
+   | Protection and sharing | Per page; a page may mix code and data | `Natural` — a whole code segment is read-only and shareable |
+
+   Address translation compared
+   ```
+      PAGING - ONE number, split by BIT POSITION
+
+           +---------------+-----------+
+           | page number p | offset d  |
+           +---------------+-----------+
+                   |
+            page table[p] = f
+                   |
+           physical = f * page size + d
+
+      SEGMENTATION - TWO quantities, with a bounds check
+
+           +---------------+-----------+
+           | segment no s  | offset d  |
+           +---------------+-----------+
+                   |
+           segment table[s] = ( base , limit )
+
+           if d >= limit -> TRAP , addressing error
+           else physical = base + d
+   ```
+
+   Why segmentation gives external fragmentation
+   ```
+      +--------+------+----------+------+----------+
+      | seg A  | FREE |  seg C   | FREE |  seg E   |
+      |  40 K  | 20 K |   60 K   | 30 K |   50 K   |
+      +--------+------+----------+------+----------+
+
+      50 K is free , but a 45 K segment fits in NEITHER hole.
+      Paging cannot have this problem - any free frame fits any page.
+   ```
+
+   - In practice both are combined as `paged segmentation`: the program sees segments, and each segment is then paged. This keeps segmentation's logical protection and sharing while paging removes external fragmentation. The x86 architecture works this way.
+
+   Paging against segmentation
+   ![Paging dividing both logical memory and physical memory into fixed-size pages and frames, with a page table mapping one to the other](images/paging-working.webp)
+
+   ***Paging** cuts memory into **fixed-size** blocks — pages in logical memory, frames in physical memory, mapped by a page table. It eliminates external fragmentation but leaves a little **internal** fragmentation in the last page. **Segmentation** cuts memory into **variable-size** logical units — code, data, stack — which matches how a programmer thinks, but produces **external** fragmentation. Paging is a physical view; segmentation is a logical one. (Diagram: GeeksforGeeks, "Paging in Operating System".)*
+
+9. **Find out total number of pages, when page size 4KB and address space 32 bit.** *[Sylhet Gas Field Limited (SGFL) Assistant Engineer (IT) 2023 compact it 588 (ET: BUET)]*
 
 Answer: Given
    ```
@@ -8878,7 +8920,7 @@ Answer: Given
    ```
    - One consequence worth noting: the page table needs `one entry per page`, so with an 8-byte entry it would occupy `2^20 * 8 = 8 MB` for every process. That is why real systems use `multi-level` or `inverted` page tables instead of one flat table.
 
-9. **(ক) Paging এবং Segmentation এর পার্থক্য লিখুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 compact it 609 (ET: N/A)]*
+10. **(ক) Paging এবং Segmentation এর পার্থক্য লিখুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 compact it 609 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) Difference between paging and segmentation
 
@@ -8907,7 +8949,6 @@ Answer: (Answered in English, as required for IT topics.) Difference between pag
                    |
            physical = f * page size + d
 
-
       SEGMENTATION - TWO quantities, with a bounds check
 
            +---------------+-----------+
@@ -8933,7 +8974,7 @@ Answer: (Answered in English, as required for IT topics.) Difference between pag
 
    - What is actually used is `paged segmentation`: the program sees segments, and each segment is then paged. That keeps segmentation's logical protection and sharing while paging removes the external fragmentation. The x86 architecture works this way.
 
-10. **(খ) Operating System-এর Memory hierarchy সচিত্র বর্ণনা করুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 compact it 611 (ET: N/A)]*
+11. **(খ) Operating System-এর Memory hierarchy সচিত্র বর্ণনা করুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 compact it 611 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) What the memory hierarchy is
 
@@ -9014,7 +9055,7 @@ Answer: (Answered in English, as required for IT topics.) What the memory hierar
             -> close to cache speed at RAM cost
     ```
 
-11. **(খ) Internal এবং External fragmentation এর মধ্যে পার্থক্য লিখুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 compact it 623 (ET: N/A)]*
+12. **(খ) Internal এবং External fragmentation এর মধ্যে পার্থক্য লিখুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 compact it 623 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) Difference between internal and external fragmentation
 
@@ -9073,7 +9114,7 @@ Answer: (Answered in English, as required for IT topics.) Difference between int
 
     - The trade-off in one line: `paging removes external fragmentation completely but introduces a little internal fragmentation`, and since the loss is at most one page per process, that trade is almost always worth making. The 50 per cent rule for dynamic partitions makes the point — for every 2N blocks allocated, about N blocks' worth is lost to external fragmentation.
 
-12. **(a) What is demand paging?** *[BITAC Assistant Maintenance Engineer (ICT) 2021 compact it 821 (ET: BUET)]*
+13. **(a) What is demand paging?** *[BITAC Assistant Maintenance Engineer (ICT) 2021 compact it 821 (ET: BUET)]*
 
 Answer: What demand paging is
 
@@ -9177,7 +9218,7 @@ Answer: What demand paging is
 
    *Demand paging loads a page **only when it is actually referenced**. A reference to a non-resident page raises a **page fault**, the OS fetches the page, updates the page table and restarts the instruction. The whole program never needs to be in memory at once — which is what makes virtual memory possible. (Diagram: GeeksforGeeks, "Paging in Operating System".)*
 
-13. **In the given example, let us assume the jobs and the memory requirements as the following: Job1=90k, Job2=20k, Job3=50k, Job4=200k. Let the free pace memory allocation blocks are: Block1=50k, Block2=100k, Block3=90k, Block4=200k, Block5=50k.** *[Janata Bank Assistant System Administrator 2021 compact it 939-940 (ET: N/A)]*
+14. **In the given example, let us assume the jobs and the memory requirements as the following: Job1=90k, Job2=20k, Job3=50k, Job4=200k. Let the free pace memory allocation blocks are: Block1=50k, Block2=100k, Block3=90k, Block4=200k, Block5=50k.** *[Janata Bank Assistant System Administrator 2021 compact it 939-940 (ET: N/A)]*
 
 Answer: The question gives the data but does not say which allocation strategy to apply, so all three standard strategies are worked out.
     ```
@@ -9261,7 +9302,7 @@ Answer: The question gives the data but does not say which allocation strategy t
     ```
     - The lesson this example teaches: `Worst Fit destroyed the one block large enough for the big job`. Best Fit did well here, though it is slower because the whole list must be scanned, and over time it tends to leave many tiny unusable holes. First Fit is the usual choice in practice — nearly as good and much faster.
 
-14. **(ক) অপারেটিং সিস্টেম এর ক্ষেত্রে Swapping কী? কোন ক্ষেত্রে এটি ব্যবহৃত হয় লিখুন।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 compact it 1094 (ET: N/A)]*
+15. **(ক) অপারেটিং সিস্টেম এর ক্ষেত্রে Swapping কী? কোন ক্ষেত্রে এটি ব্যবহৃত হয় লিখুন।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 compact it 1094 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) What swapping is
     - `Swapping` is moving a whole process out of RAM to the disk and bringing it back later. The disk area used is called the `swap space` or `backing store`.
@@ -9326,7 +9367,7 @@ Answer: (Answered in English, as required for IT topics.) What swapping is
 
     - Cost: swap time is dominated by transfer time (e.g. a 100MB process at 50MB/s = 4 seconds total) — enormous, so whole-process swapping is rare today. Modern systems swap `pages` instead (`demand paging`), writing out only unused pages; Linux still calls the disk area the `swap partition` but actually pages.
 
-15. **(a) What do you mean by page table for memory management? Explain with example.** *[BPSC Assistant Programmer (CSE) 2019 compact it 1129 (ET: N/A)]*
+16. **(a) What do you mean by page table for memory management? Explain with example.** *[BPSC Assistant Programmer (CSE) 2019 compact it 1129 (ET: N/A)]*
 
 Answer: What a page table is
 
@@ -9397,7 +9438,7 @@ Answer: What a page table is
 
    *A logical address splits into **page number + offset**. The page number indexes the page table to find a **frame number**; the offset is carried across unchanged. Because that lookup would double every memory access, a small associative cache — the **TLB** — holds the most recent translations. (Diagram: GeeksforGeeks, "Page Table Entries in Page Table".)*
 
-16. **Why page are sizes always powers of 2?** *[BCC-4TDC Assistant Programmer 2019 compact it 1161 (ET: BCC)]*
+17. **Why page are sizes always powers of 2?** *[BCC-4TDC Assistant Programmer 2019 compact it 1161 (ET: BCC)]*
 
 Answer: Page sizes are always a power of 2 so that the hardware can split a virtual address into a `page number` and an `offset` by `simply cutting the bit string`, with no division or multiplication at all.
 
@@ -9459,24 +9500,6 @@ Answer: Page sizes are always a power of 2 so that the hardware can split a virt
 
     - The same argument explains why `cache block sizes`, `frame sizes`, `disk sector sizes` and `TLB entry counts` are also powers of 2. Common page sizes are `4 KB (2^12)`, `2 MB (2^21)` and `1 GB (2^30)` for huge pages — every one a power of two.
 
-17. **(a) Consider a computer system with the following specifications: 2+2=4** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 72]]*
-Physical memory (RAM): 4 GB, Page size: 4 KB, Virtual address space: 32 bits, Page table entry size: 8 bytes, Answer the following: (i) How many pages are there in the virtual address space? Explain your answer. (ii) What is the size of the page table? Explain your answer.
-
-Answer:
-    Given:
-    - Virtual Address Space = $32\text{ bits} \implies 2^{32}\text{ bytes} = 4\text{ GB}$
-    - Page Size = $4\text{ KB} = 4 \times 1024\text{ bytes} = 2^{12}\text{ bytes}$
-    - Page Table Entry (PTE) Size = $8\text{ bytes}$
-    - Physical Memory (RAM) = $4\text{ GB}$
-
-    (i) Number of Pages in Virtual Address Space:
-    $$\text{Number of Pages} = \frac{\text{Total Virtual Address Space}}{\text{Page Size}} = \frac{2^{32}\text{ bytes}}{2^{12}\text{ bytes}} = 2^{20} = 1,048,576\text{ pages (1 Mega Pages)}$$
-    - Explanation: A 32-bit address space contains $2^{32}$ individual byte addresses. Dividing by $2^{12}$ bytes per page leaves 20 bits for the Page Number ($p$), yielding $2^{20}$ total virtual pages.
-
-    (ii) Size of the Page Table:
-    $$\text{Page Table Size} = \text{Number of Pages} \times \text{PTE Size} = 2^{20} \times 8\text{ bytes} = 8,388,608\text{ bytes} = 8\text{ MB}$$
-    - Explanation: A single-level page table must store one entry for every virtual page. With $2^{20}$ entries of 8 bytes each, the total memory consumed by the page table is $2^{20} \times 8 = 8\text{ MB}$.
-
 18. **What is Thrashing? How does it impact CPU performance and system efficiency?** *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [bitbox it book 228]]*
 
 Answer:
@@ -9494,6 +9517,8 @@ Answer:
     - Page Fault Frequency (PFF): Dynamically monitor page fault rates; allocate frames if PFF is too high, or suspend processes if memory is saturated.
 
 ## Virtual Memory & Page Replacement (Thrashing) (16)
+
+### Previous Year Questions (16)
 
 1. **Consider the following page reference string: 7, 0, 1, 2, 0, 3, 0, 4, 2, 3, 0, 3, 2, 1, 2, 0, 1, 7, 0, 1. Assuming a system with 3 page frames initially empty, calculate the number of page faults using the following page replacement algorithms: (i) FIFO (First-In, First-Out), (ii) LRU (Least Recently Used), and (iii) Optimal Page Replacement.** *[BSCCPL Assistant Maintenance Engineer 21-08-2026 (BUET)]*
 
@@ -9666,56 +9691,83 @@ Answer:
    - Always write out the **frame table row by row**. Most marks in these questions are lost to arithmetic slips, not to misunderstanding the algorithm.
    - **The first references into empty frames always count as faults.** Forgetting this is the commonest error — the answer here is 6, not 3.
 
-5. **Why virtual memory needed?** *[Dhaka Mass Transit Company Limited (DMTCL) Assistant Engineer (ICT) 27.01.2023 compact it 477 (ET: N/A)]*
+5. **Difference between physical memory and virtual memory, also describe the advantages and disadvantages of virtual memory.** *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 compact it 553 (ET: BIBM)]*
 
-   Answer: Virtual memory is needed because **programs are bigger than RAM, and there are more of them than RAM can hold at once**. It lets the computer pretend it has far more memory than it physically does, by keeping on disk whatever is not needed right now.
+   Answer:
 
-   The five reasons, in order of importance
-
-   | # | Reason | Explanation |
+   | Point | Physical memory | Virtual memory |
    |---|---|---|
-   | 1 | **Run programs larger than physical RAM** | A 4 GB program can run on a 2 GB machine, because only the parts currently in use are kept in RAM |
-   | 2 | **Run more programs at once** | Each process needs only its active pages in memory, so many processes fit together. This raises the degree of multiprogramming and CPU utilisation |
-   | 3 | **Process isolation and protection** | Every process gets its own private address space. Process A literally cannot name an address belonging to process B |
-   | 4 | **Easier programming** | The programmer writes code as if memory were one large continuous block, and never has to manage overlays by hand |
-   | 5 | **Less external fragmentation** | Memory is handed out in fixed-size pages, so the awkward gaps left by variable-size allocation disappear |
+   | What it is | The actual RAM chips installed in the machine | An abstraction giving each process its own large address space |
+   | Size | Fixed, limited by installed hardware | Can appear larger than physical RAM (backed by disk) |
+   | Addressing | Real physical addresses | Virtual addresses translated via page tables |
+   | Speed | Fast (direct access) | Slower when a page fault requires a disk fetch |
 
-   How it works — demand paging
+   Advantages of virtual memory
+   - Programs can be larger than available RAM.
+   - Better multiprogramming — more processes fit "logically" in memory.
+   - Process isolation and protection.
+
+   Disadvantages
+   - Page faults add latency (disk I/O is orders of magnitude slower than RAM).
+   - Risk of thrashing if physical memory is insufficient for the active working sets.
+   - Extra hardware/software complexity (MMU, page tables, TLB management).
+
+   Physical against virtual
+   ![Virtual memory mapping a large logical address space onto a smaller physical memory, with the remainder held on disk and brought in on demand](images/virtual-memory.webp)
+
+   ***Physical memory** is the real RAM chips, limited and expensive. **Virtual memory** is the illusion the OS creates: each process sees a large private address space, while only the pages actually in use occupy frames and the rest sit on disk. Advantages: run programs larger than RAM, run more processes at once, and isolate processes from each other. Cost: page faults, and disk is far slower than RAM. (Diagram: GeeksforGeeks, "Virtual Memory in Operating System".)*
+
+6. **(c) Define paging and trashing in the context of OS.** *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 compact it 490 (ET: N/A)]*
+
+   Answer:
+
+   **Paging**
+   - `Paging` is a memory-management scheme that cuts a process's logical memory into fixed-size blocks called **pages**, and physical memory into blocks of the same size called **frames**. Any page can be loaded into any free frame.
    ```
-      A program's address space is cut into fixed-size PAGES.
-      Physical RAM is cut into FRAMES of the same size.
+      Logical address  =  [ page number | offset ]
+      Physical address =  [ frame number| offset ]
 
-      Only the pages actually being used are loaded into frames.
-      Everything else waits on disk in the SWAP area.
-
-         Virtual memory (program's view)     Physical RAM
-         +----------+                        +----------+
-         | page 0   | ---------------------> | frame 3  |
-         | page 1   |      on disk           +----------+
-         | page 2   | ---------------------> | frame 0  |
-         | page 3   |      on disk           +----------+
-         | page 4   | ---------------------> | frame 7  |
-         +----------+                        +----------+
-
-      When the program touches a page that is NOT in RAM,
-      the hardware raises a PAGE FAULT, and the OS fetches
-      that page from disk into a free frame.
+      The PAGE TABLE maps each page number to a frame number.
    ```
+   - **Why it matters:** a process no longer needs one big continuous block of memory. That removes `external fragmentation` completely, and it is what makes virtual memory possible.
+   - **The cost:** `internal fragmentation` — the last page of a process is usually not completely full, so a little space in that final frame is wasted.
 
-   The cost — and why it is still worth it
+   **Thrashing**
+   - `Thrashing` is a state where the system spends **more time swapping pages in and out than executing instructions**. Useful work almost stops.
+   ```
+      Too many processes admitted
+             -> each gets fewer frames than its working set
+             -> constant page faults
+             -> processes blocked on disk, not running
+             -> CPU utilisation DROPS
+             -> scheduler admits MORE processes to fill the idle CPU
+             -> the problem gets WORSE
+   ```
+   - The last step is what makes thrashing so damaging: the system's own correction deepens the problem.
 
-   | Advantage | Disadvantage |
+   How the two relate
+
+   | | Paging | Thrashing |
+   |---|---|---|
+   | What it is | A **technique** the OS uses | A **problem** that technique can run into |
+   | Good or bad | Good — it makes virtual memory work | Bad — performance collapses |
+   | Cause | Designed in deliberately | Over-commitment of memory |
+   | Measured by | Page table size, fragmentation | **Page fault rate**, CPU utilisation |
+
+   Fixing thrashing
+
+   | Technique | How it works |
    |---|---|
-   | Programs larger than RAM can run | Disk is **thousands of times slower** than RAM |
-   | More programs run at once | Too much paging causes **thrashing** |
-   | Processes are isolated from each other | The OS becomes more complex |
-   | No need to buy more RAM immediately | Risk of data loss if power fails mid-transfer |
+   | **Working Set Model** | Give each process enough frames to hold the pages it used in the last Δ references. If the total demand exceeds the available frames, suspend some processes |
+   | **Page Fault Frequency (PFF)** | Watch each process's fault rate. Too high → give it more frames. Too low → take some away. No frames left → suspend a process |
+   | Reduce multiprogramming | Swap whole processes out so the rest get enough memory |
+   | Add RAM | The direct hardware fix |
 
    Points to note
-   - On Windows the disk area used is the **pagefile**; on Linux it is the **swap partition** or swap file. Both are the same idea.
-   - **Hard real-time systems deliberately switch virtual memory off.** A page fault takes an unpredictable amount of time, and unpredictable timing is exactly what a real-time system cannot tolerate.
+   - The spelling in the question, "trashing", is a very common slip — the correct term is **thrashing**, from the sound of a hard disk thrashing back and forth.
+   - A simple way to recognise thrashing on a real machine: the disk light is on constantly while the screen is frozen. The CPU is not overloaded; **memory** is.
 
-6. **Consider page reference string 1, 3, 0, 3, 5, 6, 3 with 3 page frames. Find the number of page faults.** *[Combined Bank Assistant Programmer 09.06.2023 compact it 493 (ET: N/A)]*
+7. **Consider page reference string 1, 3, 0, 3, 5, 6, 3 with 3 page frames. Find the number of page faults.** *[Combined Bank Assistant Programmer 09.06.2023 compact it 493 (ET: N/A)]*
 
    Answer: **6 page faults using FIFO** (and **5** using LRU — the question does not say which algorithm, so both are worked below).
 
@@ -9773,81 +9825,54 @@ Answer:
    - If the algorithm is not stated, **FIFO is the usual default**, but write both and say which you assumed — that protects the mark either way.
    - FIFO also suffers from **Bélády's anomaly**: adding more frames can sometimes *increase* the number of faults. LRU and Optimal never do this, because they are `stack algorithms`.
 
-7. **Difference between physical memory and virtual memory, also describe the advantages and disadvantages of virtual memory.** *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 compact it 553 (ET: BIBM)]*
+8. **Why virtual memory needed?** *[Dhaka Mass Transit Company Limited (DMTCL) Assistant Engineer (ICT) 27.01.2023 compact it 477 (ET: N/A)]*
 
-   Answer:
+   Answer: Virtual memory is needed because **programs are bigger than RAM, and there are more of them than RAM can hold at once**. It lets the computer pretend it has far more memory than it physically does, by keeping on disk whatever is not needed right now.
 
-   | Point | Physical memory | Virtual memory |
+   The five reasons, in order of importance
+
+   | # | Reason | Explanation |
    |---|---|---|
-   | What it is | The actual RAM chips installed in the machine | An abstraction giving each process its own large address space |
-   | Size | Fixed, limited by installed hardware | Can appear larger than physical RAM (backed by disk) |
-   | Addressing | Real physical addresses | Virtual addresses translated via page tables |
-   | Speed | Fast (direct access) | Slower when a page fault requires a disk fetch |
+   | 1 | **Run programs larger than physical RAM** | A 4 GB program can run on a 2 GB machine, because only the parts currently in use are kept in RAM |
+   | 2 | **Run more programs at once** | Each process needs only its active pages in memory, so many processes fit together. This raises the degree of multiprogramming and CPU utilisation |
+   | 3 | **Process isolation and protection** | Every process gets its own private address space. Process A literally cannot name an address belonging to process B |
+   | 4 | **Easier programming** | The programmer writes code as if memory were one large continuous block, and never has to manage overlays by hand |
+   | 5 | **Less external fragmentation** | Memory is handed out in fixed-size pages, so the awkward gaps left by variable-size allocation disappear |
 
-   Advantages of virtual memory
-   - Programs can be larger than available RAM.
-   - Better multiprogramming — more processes fit "logically" in memory.
-   - Process isolation and protection.
-
-   Disadvantages
-   - Page faults add latency (disk I/O is orders of magnitude slower than RAM).
-   - Risk of thrashing if physical memory is insufficient for the active working sets.
-   - Extra hardware/software complexity (MMU, page tables, TLB management).
-
-   Physical against virtual
-   ![Virtual memory mapping a large logical address space onto a smaller physical memory, with the remainder held on disk and brought in on demand](images/virtual-memory.webp)
-
-   ***Physical memory** is the real RAM chips, limited and expensive. **Virtual memory** is the illusion the OS creates: each process sees a large private address space, while only the pages actually in use occupy frames and the rest sit on disk. Advantages: run programs larger than RAM, run more processes at once, and isolate processes from each other. Cost: page faults, and disk is far slower than RAM. (Diagram: GeeksforGeeks, "Virtual Memory in Operating System".)*
-
-8. **(c) Define paging and trashing in the context of OS.** *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 compact it 490 (ET: N/A)]*
-
-   Answer:
-
-   **Paging**
-   - `Paging` is a memory-management scheme that cuts a process's logical memory into fixed-size blocks called **pages**, and physical memory into blocks of the same size called **frames**. Any page can be loaded into any free frame.
+   How it works — demand paging
    ```
-      Logical address  =  [ page number | offset ]
-      Physical address =  [ frame number| offset ]
+      A program's address space is cut into fixed-size PAGES.
+      Physical RAM is cut into FRAMES of the same size.
 
-      The PAGE TABLE maps each page number to a frame number.
+      Only the pages actually being used are loaded into frames.
+      Everything else waits on disk in the SWAP area.
+
+         Virtual memory (program's view)     Physical RAM
+         +----------+                        +----------+
+         | page 0   | ---------------------> | frame 3  |
+         | page 1   |      on disk           +----------+
+         | page 2   | ---------------------> | frame 0  |
+         | page 3   |      on disk           +----------+
+         | page 4   | ---------------------> | frame 7  |
+         +----------+                        +----------+
+
+      When the program touches a page that is NOT in RAM,
+      the hardware raises a PAGE FAULT, and the OS fetches
+      that page from disk into a free frame.
    ```
-   - **Why it matters:** a process no longer needs one big continuous block of memory. That removes `external fragmentation` completely, and it is what makes virtual memory possible.
-   - **The cost:** `internal fragmentation` — the last page of a process is usually not completely full, so a little space in that final frame is wasted.
 
-   **Thrashing**
-   - `Thrashing` is a state where the system spends **more time swapping pages in and out than executing instructions**. Useful work almost stops.
-   ```
-      Too many processes admitted
-             -> each gets fewer frames than its working set
-             -> constant page faults
-             -> processes blocked on disk, not running
-             -> CPU utilisation DROPS
-             -> scheduler admits MORE processes to fill the idle CPU
-             -> the problem gets WORSE
-   ```
-   - The last step is what makes thrashing so damaging: the system's own correction deepens the problem.
+   The cost — and why it is still worth it
 
-   How the two relate
-
-   | | Paging | Thrashing |
-   |---|---|---|
-   | What it is | A **technique** the OS uses | A **problem** that technique can run into |
-   | Good or bad | Good — it makes virtual memory work | Bad — performance collapses |
-   | Cause | Designed in deliberately | Over-commitment of memory |
-   | Measured by | Page table size, fragmentation | **Page fault rate**, CPU utilisation |
-
-   Fixing thrashing
-
-   | Technique | How it works |
+   | Advantage | Disadvantage |
    |---|---|
-   | **Working Set Model** | Give each process enough frames to hold the pages it used in the last Δ references. If the total demand exceeds the available frames, suspend some processes |
-   | **Page Fault Frequency (PFF)** | Watch each process's fault rate. Too high → give it more frames. Too low → take some away. No frames left → suspend a process |
-   | Reduce multiprogramming | Swap whole processes out so the rest get enough memory |
-   | Add RAM | The direct hardware fix |
+   | Programs larger than RAM can run | Disk is **thousands of times slower** than RAM |
+   | More programs run at once | Too much paging causes **thrashing** |
+   | Processes are isolated from each other | The OS becomes more complex |
+   | No need to buy more RAM immediately | Risk of data loss if power fails mid-transfer |
 
    Points to note
-   - The spelling in the question, "trashing", is a very common slip — the correct term is **thrashing**, from the sound of a hard disk thrashing back and forth.
-   - A simple way to recognise thrashing on a real machine: the disk light is on constantly while the screen is frozen. The CPU is not overloaded; **memory** is.
+   - On Windows the disk area used is the **pagefile**; on Linux it is the **swap partition** or swap file. Both are the same idea.
+   - **Hard real-time systems deliberately switch virtual memory off.** A page fault takes an unpredictable amount of time, and unpredictable timing is exactly what a real-time system cannot tolerate.
 
 9. **What is page fault in computing systems? What does it occur?** *[BICIC Assistant Programmer 2022 compact it 632 (ET: BUET)]*
 
@@ -9979,7 +10004,52 @@ Answer:
    - Cache is managed entirely by **hardware** and is invisible to the programmer. Virtual memory is managed by the **operating system**, with hardware help from the MMU.
    - Both rely on the same underlying idea — **locality of reference**. Without it, neither would work.
 
-11. **(ii) Virtual Memory এর প্রয়োজনীয়তা কি ব্যাখ্যা করুন।** *[BPSC Assistant Programmer (Ministry of Commerce) 2021 compact it 786 (ET: N/A)]*
+11. **(a) What do you mean by virtual memory?** *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 compact it 895 (ET: N/A)]*
+
+   Answer: `Virtual memory` is a memory-management technique in which **part of the hard disk is used as if it were extra RAM**, so that a program can run even when it is larger than the physical memory installed in the machine.
+
+   The core idea
+   - Every process is given its own large, continuous-looking **virtual address space**. It never sees real physical addresses.
+   - The `MMU` (Memory Management Unit), built into the CPU, translates each **virtual address** into a **physical address** using the process's **page table**.
+   - Only the pages actually being used are kept in RAM — this is **demand paging**. Everything else waits on disk in the `swap` area.
+   ```
+      Program's view (virtual)          Reality (physical)
+      +-----------------+               +-----------------+
+      | page 0          |-------------->| frame 3         |
+      | page 1          |   on disk     +-----------------+
+      | page 2          |-------------->| frame 0         |
+      | page 3          |   on disk     +-----------------+
+      | page 4          |-------------->| frame 7         |
+      +-----------------+               +-----------------+
+
+      The program believes it has all 5 pages in memory.
+      In fact only 3 are - the OS fetches the others when
+      they are touched (a PAGE FAULT).
+   ```
+
+   Why it is used
+
+   | Benefit | Explanation |
+   |---|---|
+   | Run programs **larger than RAM** | Only the active portion needs to be resident |
+   | Run **more programs at once** | Each needs only its working set in memory |
+   | **Isolation** | Each process has its own address space; it cannot name another's memory |
+   | **Simpler programming** | Memory looks like one continuous block |
+   | **No external fragmentation** | Memory is allocated in fixed-size pages |
+
+   The cost
+
+   | Problem | Why |
+   |---|---|
+   | Slower when paging | Disk is thousands of times slower than RAM |
+   | **Thrashing** | If too much paging is needed, the system swaps more than it computes |
+   | More complex OS | Page tables, replacement algorithms, fault handling |
+
+   Points to note
+   - On Windows the disk area is the **pagefile**; on Linux it is the **swap partition** or swap file.
+   - **Virtual memory is not the same as "more RAM".** It is an *illusion* of more memory. Everything in it still has to pass through real RAM to be used — the disk just holds what is not needed at this moment.
+
+12. **(ii) Virtual Memory এর প্রয়োজনীয়তা কি ব্যাখ্যা করুন।** *[BPSC Assistant Programmer (Ministry of Commerce) 2021 compact it 786 (ET: N/A)]*
 
    Answer: ভার্চুয়াল মেমরির প্রয়োজন মূলত দুটি কারণে — **প্রোগ্রামগুলো RAM-এর চেয়ে বড়**, এবং **একসাথে এত প্রোগ্রাম চালাতে হয় যে সবগুলো RAM-এ আঁটে না**।
 
@@ -10023,7 +10093,7 @@ Answer:
 
    *তিনটি কারণ — RAM-এর সীমা ছাড়িয়ে বড় প্রোগ্রাম চালানো, একসঙ্গে বেশি প্রসেস চালিয়ে CPU-র ব্যবহার বাড়ানো, এবং প্রতিটি প্রসেসকে আলাদা ঠিকানা-পরিসর দিয়ে **সুরক্ষা ও বিচ্ছিন্নতা** নিশ্চিত করা। (Diagram: GeeksforGeeks, "Virtual Memory in Operating System".)*
 
-12. **A system uses 3 page frames for storing process pages in main memory. It uses the Least Recently Used (LRU) page replacement policy. Assume that all the page frames are initially empty. What is the total number of page faults that will occur while processing the page reference string given below? 4, 7, 6, 1, 7, 6, 1, 2, 7, 2.** *[BPDB Assistant Engineer (CSE) 2021 compact it 817 (ET: BUET)]*
+13. **A system uses 3 page frames for storing process pages in main memory. It uses the Least Recently Used (LRU) page replacement policy. Assume that all the page frames are initially empty. What is the total number of page faults that will occur while processing the page reference string given below? 4, 7, 6, 1, 7, 6, 1, 2, 7, 2.** *[BPDB Assistant Engineer (CSE) 2021 compact it 817 (ET: BUET)]*
 
    Answer: **6 page faults.**
 
@@ -10072,7 +10142,7 @@ Answer:
    - Always keep a running **recency list** beside the frame table. Writing "order: 7, 6, 1 (oldest → newest)" at each step makes step 8 obvious and prevents the usual mistake of evicting by arrival time (which would be FIFO).
    - The first three references into empty frames **always count as faults**, so the answer is 6, not 3.
 
-13. **Briefly explain the concept of ‘Thrashing’ in terms of OS.** *[Titas Gas Assistant Engineer (CSE) 2021 compact it 822 (ET: BUET)]*
+14. **Briefly explain the concept of ‘Thrashing’ in terms of OS.** *[Titas Gas Assistant Engineer (CSE) 2021 compact it 822 (ET: BUET)]*
 
    Answer: `Thrashing` is a state in which the operating system spends **more time swapping pages between memory and disk than actually executing processes**. The machine is extremely busy but gets almost nothing done.
 
@@ -10123,51 +10193,6 @@ Answer:
    Points to note
    - The name comes from the sound of an old hard disk **thrashing** back and forth between distant tracks.
    - On a real computer the sign is unmistakable: the disk light stays on while the screen is frozen. Closing a few applications fixes it at once — which is simply "reducing the degree of multiprogramming" done by hand.
-
-14. **(a) What do you mean by virtual memory?** *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 compact it 895 (ET: N/A)]*
-
-   Answer: `Virtual memory` is a memory-management technique in which **part of the hard disk is used as if it were extra RAM**, so that a program can run even when it is larger than the physical memory installed in the machine.
-
-   The core idea
-   - Every process is given its own large, continuous-looking **virtual address space**. It never sees real physical addresses.
-   - The `MMU` (Memory Management Unit), built into the CPU, translates each **virtual address** into a **physical address** using the process's **page table**.
-   - Only the pages actually being used are kept in RAM — this is **demand paging**. Everything else waits on disk in the `swap` area.
-   ```
-      Program's view (virtual)          Reality (physical)
-      +-----------------+               +-----------------+
-      | page 0          |-------------->| frame 3         |
-      | page 1          |   on disk     +-----------------+
-      | page 2          |-------------->| frame 0         |
-      | page 3          |   on disk     +-----------------+
-      | page 4          |-------------->| frame 7         |
-      +-----------------+               +-----------------+
-
-      The program believes it has all 5 pages in memory.
-      In fact only 3 are - the OS fetches the others when
-      they are touched (a PAGE FAULT).
-   ```
-
-   Why it is used
-
-   | Benefit | Explanation |
-   |---|---|
-   | Run programs **larger than RAM** | Only the active portion needs to be resident |
-   | Run **more programs at once** | Each needs only its working set in memory |
-   | **Isolation** | Each process has its own address space; it cannot name another's memory |
-   | **Simpler programming** | Memory looks like one continuous block |
-   | **No external fragmentation** | Memory is allocated in fixed-size pages |
-
-   The cost
-
-   | Problem | Why |
-   |---|---|
-   | Slower when paging | Disk is thousands of times slower than RAM |
-   | **Thrashing** | If too much paging is needed, the system swaps more than it computes |
-   | More complex OS | Page tables, replacement algorithms, fault handling |
-
-   Points to note
-   - On Windows the disk area is the **pagefile**; on Linux it is the **swap partition** or swap file.
-   - **Virtual memory is not the same as "more RAM".** It is an *illusion* of more memory. Everything in it still has to pass through real RAM to be used — the disk just holds what is not needed at this moment.
 
 15. **A system uses 8 page frames to store process pages in main memory. It uses the minimum page replacement policy. Assume that all page frames are initially blank. 64 separate pages were inserted and then the pages were inserted in reverse order. How many pages will be miss?** *[SGFL Assistant General Engineer 2021 compact it 936 (ET: BUET)]*
 
@@ -10305,6 +10330,8 @@ Answer:
    *প্রোগ্রামের পুরোটা RAM-এ রাখার দরকার নেই — যে পৃষ্ঠাগুলো এখন লাগছে কেবল সেগুলোই থাকে, বাকিগুলো ডিস্কে। দরকার পড়লে **page fault** হয়, OS সেই পৃষ্ঠা এনে page table হালনাগাদ করে এবং নির্দেশটি আবার চালায়। ফলে RAM-এর চেয়ে বড় প্রোগ্রামও চালানো যায়। (Diagram: GeeksforGeeks, "Virtual Memory in Operating System".)*
 
 ## Process Management & Process States (12)
+
+### Previous Year Questions (12)
 
 1. **(b) What is process? Describe different states of a process.** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1352 (ET: N/A)]*
 
@@ -10610,46 +10637,7 @@ Answer:
    - **PCB তৈরি হয় New অবস্থায়, আর মুছে যায় Terminated অবস্থায়** — অর্থাৎ PCB-র আয়ু আর প্রসেসের আয়ু এক।
    - প্রতিটি **থ্রেডের** আলাদা PCB থাকে না; থ্রেডের থাকে ছোট একটি `TCB` (Thread Control Block), কারণ একই প্রসেসের থ্রেডগুলো PCB ও মেমরি স্পেস ভাগাভাগি করে। এ কারণেই থ্রেডের context switch অনেক দ্রুত।
 
-7. **Write down the name of four information stored in PCB (Process Control Block).** *[RPGCL Assistant Manager (ICT) 2022 compact it 653 (ET: BUET)]*
-
-   Answer: Four pieces of information stored in a `PCB` (Process Control Block):
-
-   | # | Information | What it holds |
-   |---|---|---|
-   | 1 | **Process ID (PID)** | The unique number identifying this process |
-   | 2 | **Process state** | New, Ready, Running, Waiting or Terminated |
-   | 3 | **Program Counter (PC)** | The address of the next instruction to execute |
-   | 4 | **CPU registers** | The saved values of all registers and the stack pointer |
-
-   Why these four in particular
-   ```
-      When the CPU is taken away from a process, the OS must
-      be able to put it back EXACTLY where it was.
-
-      PID            -> which process is this?
-      State          -> what was it doing?
-      Program Counter-> which instruction comes next?
-      Registers      -> what were its working values?
-
-      Without these four, the process could never be resumed.
-   ```
-
-   The full list, for completeness
-   - **Scheduling information** — priority, which queue it is in, deadlines for real-time processes.
-   - **Memory management information** — page table pointer, base and limit registers, segment table.
-   - **Resource allocation** — open files, allocated I/O devices, memory blocks.
-   - **IPC data** — shared memory, pipes and message queue pointers.
-   - **Synchronization data** — lock information, used to handle deadlock and race conditions.
-   - **Security data** — user ID, group ID, permissions.
-   - **Parent PID** — which process created this one.
-   - **Interrupt details** — interrupts the process raised and how the OS handled them.
-
-   Points to note
-   - All the PCBs together form the **Process Table**, which maps each `PID` to its PCB.
-   - The PCB is created in the **New** state and deleted in the **Terminated** state — its life is exactly the process's life.
-   - Threads do **not** each get a full PCB. A thread gets a small `TCB` (Thread Control Block), because all threads in a process share one PCB and one address space. That is why switching threads is much faster than switching processes.
-
-8. **Operating System এর Process state diagram অঙ্কন করুন?** *[DESCO Sub-Assistant Engineer (CSE) 16.09.2022 compact it 698 (ET: DPI)]*
+7. **Operating System এর Process state diagram অঙ্কন করুন?** *[DESCO Sub-Assistant Engineer (CSE) 16.09.2022 compact it 698 (ET: DPI)]*
 
    Answer:
 
@@ -10705,6 +10693,45 @@ Answer:
    - ছবিতে অবশ্যই **পাঁচটি অবস্থা ও ছয়টি তীর** থাকতে হবে, এবং প্রতিটি তীরের পাশে **কারণ** লেখা থাকতে হবে — শুধু বাক্স আঁকলে নম্বর কাটা যায়।
    - **Waiting → Running** বলে কোনো তীর **নেই**। blocked প্রসেস আগে Ready-তে ফিরবে, তারপর শিডিউলার তাকে বেছে নিলে Running হবে। এটিই সবচেয়ে সাধারণ ভুল।
    - মেমরি কম পড়লে আরও দুটি অবস্থা যোগ হয় — **Suspended Ready** ও **Suspended Wait**, যেখানে প্রসেসকে ডিস্কে সরিয়ে রাখা হয়।
+
+8. **Write down the name of four information stored in PCB (Process Control Block).** *[RPGCL Assistant Manager (ICT) 2022 compact it 653 (ET: BUET)]*
+
+   Answer: Four pieces of information stored in a `PCB` (Process Control Block):
+
+   | # | Information | What it holds |
+   |---|---|---|
+   | 1 | **Process ID (PID)** | The unique number identifying this process |
+   | 2 | **Process state** | New, Ready, Running, Waiting or Terminated |
+   | 3 | **Program Counter (PC)** | The address of the next instruction to execute |
+   | 4 | **CPU registers** | The saved values of all registers and the stack pointer |
+
+   Why these four in particular
+   ```
+      When the CPU is taken away from a process, the OS must
+      be able to put it back EXACTLY where it was.
+
+      PID            -> which process is this?
+      State          -> what was it doing?
+      Program Counter-> which instruction comes next?
+      Registers      -> what were its working values?
+
+      Without these four, the process could never be resumed.
+   ```
+
+   The full list, for completeness
+   - **Scheduling information** — priority, which queue it is in, deadlines for real-time processes.
+   - **Memory management information** — page table pointer, base and limit registers, segment table.
+   - **Resource allocation** — open files, allocated I/O devices, memory blocks.
+   - **IPC data** — shared memory, pipes and message queue pointers.
+   - **Synchronization data** — lock information, used to handle deadlock and race conditions.
+   - **Security data** — user ID, group ID, permissions.
+   - **Parent PID** — which process created this one.
+   - **Interrupt details** — interrupts the process raised and how the OS handled them.
+
+   Points to note
+   - All the PCBs together form the **Process Table**, which maps each `PID` to its PCB.
+   - The PCB is created in the **New** state and deleted in the **Terminated** state — its life is exactly the process's life.
+   - Threads do **not** each get a full PCB. A thread gets a small `TCB` (Thread Control Block), because all threads in a process share one PCB and one address space. That is why switching threads is much faster than switching processes.
 
 9. **(i) Operating System এর Process State Transition Diagram আঁকুন ও ব্যাখ্যা করুন।** *[BPSC Assistant Programmer (Ministry of Commerce) 2021 compact it 786 (ET: N/A)]*
 
@@ -10932,7 +10959,23 @@ Answer:
 
 ## Concurrency, Threads & Synchronization (12)
 
-1. **Multi-threaded processing and distributed computing have become essential.** *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*
+### Previous Year Questions (12)
+
+1. **Differentiate process from a thread regarding memory space allocation.** *[RAKUB Assistant Network Engineer 05-06-2026]*
+
+    Answer: A process is allocated an independent, isolated virtual memory address space by the operating system, whereas threads created within the same process share that common memory address space while maintaining their own private stack and register contexts.
+
+    | Memory Component | Process Allocation | Thread Allocation |
+    |---|---|---|
+    | Address Space | Completely separate and isolated from other processes; memory protection enforced by MMU | Shared; all threads of a process share the same text, data, and heap segments |
+    | Code / Text Segment | Separate copy loaded into process memory space | Shared among all peer threads |
+    | Heap Segment | Dedicated heap per process for dynamic memory allocation | Shared heap; threads can read/write objects allocated by each other |
+    | Stack Segment | Dedicated stack per process | Private stack per thread for local variables and function calls |
+    | Registers & PC | Dedicated Process Control Block (PCB) state | Private Program Counter (PC) and register state stored in Thread Control Block (TCB) |
+    | Memory Overhead | High overhead due to creating new page tables and address spaces | Low overhead; shares existing address space and page tables |
+    | Inter-Entity Communication | Requires IPC mechanisms (pipes, message queues, shared memory) | Direct memory access via shared global variables and pointers |
+
+2. **Multi-threaded processing and distributed computing have become essential.** *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*
 
    Answer: Multi-threaded processing and distributed computing have become essential because **a single CPU core stopped getting faster**, while the amount of work we ask computers to do kept growing. The only way left to go faster is to do **many things at once**.
 
@@ -10986,7 +11029,62 @@ Answer:
    - The price of both is **coordination**. Threads need locks and mutexes to avoid `race conditions`; distributed systems need consensus protocols and must cope with network failure and partial failure.
    - **Amdahl's Law** sets the limit: if 10% of a program must run sequentially, then even with infinite processors it can never be more than **10 times** faster. Parallelism helps only the part that can actually be parallelised.
 
-2. **What is Multithreading programming? Why Multithreading used in programming?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 296 (ET: BIBM)]*
+3. **What is Multithreading System?** *[BARI Assistant Maintenance Engineer 10.05.2024 compact it 1460 (ET: N/A)]*
+
+   Answer: A `multithreading system` is one in which a **single process contains several threads of execution**, all running inside the same memory space and sharing the process's resources, while each thread has its own program counter, registers and stack.
+
+   What a thread is
+   - A `thread` is **a single sequence stream within a process**, often called a `lightweight process`.
+
+   What is shared and what is private
+   ```
+      SHARED by every thread of the process:
+         - the code section
+         - global data
+         - open files and other OS resources
+         - the heap
+
+      PRIVATE to each thread:
+         - program counter
+         - CPU registers
+         - its own STACK
+         - thread ID
+   ```
+
+   Single-threaded versus multithreaded
+   ```
+      SINGLE-THREADED PROCESS        MULTITHREADED PROCESS
+
+      +-------------------+          +-------------------------+
+      | code | data | files|         | code | data | files      |
+      +-------------------+          +-------------------------+
+      | registers | stack |          | reg|reg|reg | st|st|st   |
+      +-------------------+          +-------------------------+
+      |     one thread    |          | thread1 thread2 thread3  |
+      +-------------------+          +-------------------------+
+
+      Code, data and files are shared.
+      Registers and stacks are duplicated, one set per thread.
+   ```
+
+   Why such a system is used
+
+   | Benefit | Explanation |
+   |---|---|
+   | **Responsiveness** | One thread keeps the interface alive while another does slow work |
+   | **Resource sharing** | Threads share memory, so data exchange needs no `IPC` |
+   | **Economy** | Creating and switching threads is far cheaper than for processes |
+   | **Scalability** | On a multi-core CPU, threads run in true parallel |
+
+   Two kinds of thread
+   - **User-level threads** — managed by a library in user space. Fast to switch, but if one blocks, the **whole process** blocks, and they cannot properly use multiple cores.
+   - **Kernel-level threads** — scheduled by the OS itself. Slower to switch, but one thread blocking does not stop the others, and they achieve **real parallelism**.
+
+   Points to note
+   - Examples of multithreaded systems everyone has used: a **web server** giving each client its own thread, a **browser** rendering while downloading, and a **word processor** spell-checking while you type.
+   - The danger of sharing is the **race condition** — two threads writing the same variable at once. It must be prevented with a mutex, lock or semaphore, and careless locking then creates the risk of **deadlock**.
+
+4. **What is Multithreading programming? Why Multithreading used in programming?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 296 (ET: BIBM)]*
 
    Answer: `Multithreading programming` is writing a program so that it has **several threads of execution running inside one process**, each doing part of the work, while they all share the same memory and resources.
 
@@ -11046,62 +11144,7 @@ Answer:
 
    *A **semaphore** is the standard tool: `wait()` before the critical section, `signal()` after, so only the permitted number of threads are inside at once. (Diagram: GeeksforGeeks, "Semaphores in Process Synchronization".)*
 
-3. **What is Multithreading System?** *[BARI Assistant Maintenance Engineer 10.05.2024 compact it 1460 (ET: N/A)]*
-
-   Answer: A `multithreading system` is one in which a **single process contains several threads of execution**, all running inside the same memory space and sharing the process's resources, while each thread has its own program counter, registers and stack.
-
-   What a thread is
-   - A `thread` is **a single sequence stream within a process**, often called a `lightweight process`.
-
-   What is shared and what is private
-   ```
-      SHARED by every thread of the process:
-         - the code section
-         - global data
-         - open files and other OS resources
-         - the heap
-
-      PRIVATE to each thread:
-         - program counter
-         - CPU registers
-         - its own STACK
-         - thread ID
-   ```
-
-   Single-threaded versus multithreaded
-   ```
-      SINGLE-THREADED PROCESS        MULTITHREADED PROCESS
-
-      +-------------------+          +-------------------------+
-      | code | data | files|         | code | data | files      |
-      +-------------------+          +-------------------------+
-      | registers | stack |          | reg|reg|reg | st|st|st   |
-      +-------------------+          +-------------------------+
-      |     one thread    |          | thread1 thread2 thread3  |
-      +-------------------+          +-------------------------+
-
-      Code, data and files are shared.
-      Registers and stacks are duplicated, one set per thread.
-   ```
-
-   Why such a system is used
-
-   | Benefit | Explanation |
-   |---|---|
-   | **Responsiveness** | One thread keeps the interface alive while another does slow work |
-   | **Resource sharing** | Threads share memory, so data exchange needs no `IPC` |
-   | **Economy** | Creating and switching threads is far cheaper than for processes |
-   | **Scalability** | On a multi-core CPU, threads run in true parallel |
-
-   Two kinds of thread
-   - **User-level threads** — managed by a library in user space. Fast to switch, but if one blocks, the **whole process** blocks, and they cannot properly use multiple cores.
-   - **Kernel-level threads** — scheduled by the OS itself. Slower to switch, but one thread blocking does not stop the others, and they achieve **real parallelism**.
-
-   Points to note
-   - Examples of multithreaded systems everyone has used: a **web server** giving each client its own thread, a **browser** rendering while downloading, and a **word processor** spell-checking while you type.
-   - The danger of sharing is the **race condition** — two threads writing the same variable at once. It must be prevented with a mutex, lock or semaphore, and careless locking then creates the risk of **deadlock**.
-
-4. **What is the output of the following code?** *[BAERA Assistant Engineer (CSE) 2023 compact it 574 (ET: BUET)]*
+5. **What is the output of the following code?** *[BAERA Assistant Engineer (CSE) 2023 compact it 574 (ET: BUET)]*
    ```c
    #include <stdlib.h>
    #include <sys/types.h>
@@ -11130,7 +11173,7 @@ Answer:
    - The parent process does not print anything; it only calls `fork()` 4 times and then `wait()`s for all 4 children to finish.
    - The order `0, 1, 2, 3` is the most likely output since children tend to be scheduled soon after creation, but the OS scheduler does not strictly guarantee this order — it is possible (though less common) to see them printed out of order.
 
-5. **অথবা, (ক) Thread এর সংজ্ঞা দিন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 compact it 619 (ET: N/A)]*
+6. **অথবা, (ক) Thread এর সংজ্ঞা দিন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 compact it 619 (ET: N/A)]*
 
    Answer: `Thread` হলো একটি প্রসেসের ভেতরের **একটিমাত্র সম্পাদন-ধারা (single sequence stream within a process)** — একে **lightweight process**-ও বলা হয়।
 
@@ -11175,7 +11218,7 @@ Answer:
    - এক লাইনে সারকথা — **প্রসেস মানে পৃথকীকরণ (isolation), থ্রেড মানে ভাগাভাগি (sharing)**।
    - ভাগাভাগির বিপদ হলো **race condition** — দুটি থ্রেড একই চলকে একসাথে লিখলে ফল অনির্দিষ্ট হয়ে যায়। এটি ঠেকাতে `mutex`, `lock` বা `semaphore` ব্যবহার করতে হয়।
 
-6. **Write down the thread life cycle.** *[BDCCL Assistant Manager (Cyber Security) 14.10.2022 compact it 755 (ET: N/A)]*
+7. **Write down the thread life cycle.** *[BDCCL Assistant Manager (Cyber Security) 14.10.2022 compact it 755 (ET: N/A)]*
 
    Answer: A thread passes through a fixed set of states during its life, in the same way a process does.
 
@@ -11233,7 +11276,101 @@ Answer:
    - A terminated thread **cannot be restarted**. To run the same work again you must create a new thread object.
    - The states mirror the process states almost exactly, because a thread is simply a lighter unit of the same kind of scheduling.
 
-7. **What is Multi-threading and multi-tasking? Difference between Multi-threading and Multi-tasking?** *[RAKUB Maintenance Engineer (PO) 05.10.2021 compact it 854 (ET: N/A)]*
+8. **(d) Differentiate between thread and process.** *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 compact it 891 (ET: N/A)]*
+
+   Answer: A `process` is a running program with its **own isolated memory**; a `thread` is a unit of execution **inside** a process that **shares** that memory.
+
+   | Point | Process | Thread |
+   |---|---|---|
+   | Definition | An active program managed by the OS | A single sequence stream **within** a process |
+   | Memory | Own address space | **Shares** the process's address space |
+   | Weight | **Heavyweight** | **Lightweight** |
+   | Creation cost | High — the OS must set up separate resources | Low — it reuses the process's resources |
+   | Context switch | **Slow** — page tables must be swapped | **Fast** — the address space does not change |
+   | Independence | Isolated; one crashing does not affect others | Dependent; one crashing kills the whole process |
+   | Communication | Needs `IPC` — pipes, message queues, shared memory. Slow | Direct through shared memory. Fast |
+   | Data sharing | Not shared by default | Shared by default |
+   | Control block | Own `PCB` | Shares the PCB; has its own `TCB` |
+   | Identifier | `PID` | `TID` |
+
+   What is shared and what is private
+   ```
+      SHARED by all threads of one process:
+         code section, global data, open files, heap
+
+      PRIVATE to each thread:
+         program counter, registers, its own STACK, thread ID
+   ```
+
+   Why the trade-off exists
+   - **Threads are fast because they share.** Two threads exchange data by reading the same variable — no system call needed.
+   - **Threads are dangerous because they share.** Two threads writing the same variable at once cause a `race condition`, which must be prevented with a mutex or semaphore. Processes never have this problem, and that safety is exactly what makes them slower.
+
+   A real example
+   ```
+      Chrome runs each TAB as a separate PROCESS,
+      so one broken page cannot crash the whole browser.
+
+      Inside one tab it runs many THREADS - rendering,
+      downloading, JavaScript - because those parts must
+      share the page's data and must be fast.
+   ```
+
+   Points to note
+   - The one-line answer: **a process means isolation; a thread means sharing.** Every other difference follows from that.
+   - Both have their own program counter, registers and stack. What a thread does **not** get is its own address space — and that is the entire difference.
+
+9. **(c) What is thread? Give some benefits of multi-threaded programming.** *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 compact it 889-890 (ET: N/A)]*
+
+   Answer:
+
+   **What a thread is**
+   - A `thread` is **a single sequence stream within a process** — the smallest unit the operating system can schedule. It is often called a `lightweight process`.
+   - Threads of the same process **share** the code, the global data and the open files, but each has its **own program counter, registers and stack**.
+
+   ![Diagram comparing a single-threaded process with a multi-threaded process, showing that the threads inside one process share the same code, data and open files while each thread keeps its own registers and its own stack](images/threads-process-gfg.png)
+
+   *What is duplicated is only the registers and the stack — one set per thread. The code, data and files are shared by all of them, and that single fact explains every benefit and every danger below. (Diagram: GeeksforGeeks, "Difference Between Process and Thread".)*
+
+   **Benefits of multithreaded programming**
+
+   | Benefit | Explanation |
+   |---|---|
+   | **Responsiveness** | One thread can keep the interface alive while another does slow work. A single-threaded program freezes during every long operation |
+   | **Resource sharing** | Threads share memory by default, so exchanging data needs **no system call and no IPC** — it is simply reading the same variable |
+   | **Economy** | Creating a thread is far cheaper than creating a process, and switching between threads is much faster, because the address space does not change |
+   | **Scalability (multi-core use)** | On a multi-core CPU, threads run in **genuine parallel**. A single-threaded program on an 8-core machine uses only 12.5% of the available power |
+   | **Improved performance** | Work that can be split finishes sooner |
+   | **Concurrency** | Several activities proceed together inside one application |
+
+   A concrete example
+   ```
+      A web server receiving 500 requests per second:
+
+      SINGLE-THREADED : handle request 1 completely,
+                        then request 2, then request 3 ...
+                        -> while reading a file from disk, it
+                           serves nobody at all
+
+      MULTITHREADED   : one thread per request
+                        -> while one thread waits for disk,
+                           the others keep serving
+   ```
+
+   The cost of these benefits
+   - Threads share memory, so two threads writing the same variable at once cause a **race condition**. Preventing it needs `mutexes`, `locks` or `semaphores`, and careless locking then introduces the risk of **deadlock**.
+   - Because there is no memory isolation, **one thread crashing can bring down the whole process**.
+
+   Points to note
+   - The one-line summary: **a process means isolation, a thread means sharing.** Every advantage and every danger follows from that.
+   - Chrome shows the trade-off clearly: it uses **separate processes per tab** so one broken page cannot kill the browser, and **threads inside each tab** because those parts must share the page's data and be fast.
+
+   Threads inside one process
+   ![A process containing several threads that share its code, data and files while each keeps its own registers and stack](images/threads-process-gfg.png)
+
+   *A thread is the smallest unit the scheduler handles — a single path of execution inside a process. Threads of one process **share** its code, data and open files, but each has its own **stack, registers and program counter**. Benefits: cheap creation, fast switching, easy sharing of data, responsiveness, and real parallelism on multiple cores. (Diagram: GeeksforGeeks, "Thread in Operating System".)*
+
+10. **What is Multi-threading and multi-tasking? Difference between Multi-threading and Multi-tasking?** *[RAKUB Maintenance Engineer (PO) 05.10.2021 compact it 854 (ET: N/A)]*
 
    Answer:
 
@@ -11288,101 +11425,7 @@ Answer:
 
    ***Multitasking** runs several **processes** apparently at once, each with its own memory. **Multithreading** runs several **threads** inside **one** process, sharing its memory. Multitasking isolates; multithreading shares — which makes it faster and more dangerous at the same time. (Diagram: GeeksforGeeks, "Thread in Operating System".)*
 
-8. **(c) What is thread? Give some benefits of multi-threaded programming.** *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 compact it 889-890 (ET: N/A)]*
-
-   Answer:
-
-   **What a thread is**
-   - A `thread` is **a single sequence stream within a process** — the smallest unit the operating system can schedule. It is often called a `lightweight process`.
-   - Threads of the same process **share** the code, the global data and the open files, but each has its **own program counter, registers and stack**.
-
-   ![Diagram comparing a single-threaded process with a multi-threaded process, showing that the threads inside one process share the same code, data and open files while each thread keeps its own registers and its own stack](images/threads-process-gfg.png)
-
-   *What is duplicated is only the registers and the stack — one set per thread. The code, data and files are shared by all of them, and that single fact explains every benefit and every danger below. (Diagram: GeeksforGeeks, "Difference Between Process and Thread".)*
-
-   **Benefits of multithreaded programming**
-
-   | Benefit | Explanation |
-   |---|---|
-   | **Responsiveness** | One thread can keep the interface alive while another does slow work. A single-threaded program freezes during every long operation |
-   | **Resource sharing** | Threads share memory by default, so exchanging data needs **no system call and no IPC** — it is simply reading the same variable |
-   | **Economy** | Creating a thread is far cheaper than creating a process, and switching between threads is much faster, because the address space does not change |
-   | **Scalability (multi-core use)** | On a multi-core CPU, threads run in **genuine parallel**. A single-threaded program on an 8-core machine uses only 12.5% of the available power |
-   | **Improved performance** | Work that can be split finishes sooner |
-   | **Concurrency** | Several activities proceed together inside one application |
-
-   A concrete example
-   ```
-      A web server receiving 500 requests per second:
-
-      SINGLE-THREADED : handle request 1 completely,
-                        then request 2, then request 3 ...
-                        -> while reading a file from disk, it
-                           serves nobody at all
-
-      MULTITHREADED   : one thread per request
-                        -> while one thread waits for disk,
-                           the others keep serving
-   ```
-
-   The cost of these benefits
-   - Threads share memory, so two threads writing the same variable at once cause a **race condition**. Preventing it needs `mutexes`, `locks` or `semaphores`, and careless locking then introduces the risk of **deadlock**.
-   - Because there is no memory isolation, **one thread crashing can bring down the whole process**.
-
-   Points to note
-   - The one-line summary: **a process means isolation, a thread means sharing.** Every advantage and every danger follows from that.
-   - Chrome shows the trade-off clearly: it uses **separate processes per tab** so one broken page cannot kill the browser, and **threads inside each tab** because those parts must share the page's data and be fast.
-
-   Threads inside one process
-   ![A process containing several threads that share its code, data and files while each keeps its own registers and stack](images/threads-process-gfg.png)
-
-   *A thread is the smallest unit the scheduler handles — a single path of execution inside a process. Threads of one process **share** its code, data and open files, but each has its own **stack, registers and program counter**. Benefits: cheap creation, fast switching, easy sharing of data, responsiveness, and real parallelism on multiple cores. (Diagram: GeeksforGeeks, "Thread in Operating System".)*
-
-9. **(d) Differentiate between thread and process.** *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 compact it 891 (ET: N/A)]*
-
-   Answer: A `process` is a running program with its **own isolated memory**; a `thread` is a unit of execution **inside** a process that **shares** that memory.
-
-   | Point | Process | Thread |
-   |---|---|---|
-   | Definition | An active program managed by the OS | A single sequence stream **within** a process |
-   | Memory | Own address space | **Shares** the process's address space |
-   | Weight | **Heavyweight** | **Lightweight** |
-   | Creation cost | High — the OS must set up separate resources | Low — it reuses the process's resources |
-   | Context switch | **Slow** — page tables must be swapped | **Fast** — the address space does not change |
-   | Independence | Isolated; one crashing does not affect others | Dependent; one crashing kills the whole process |
-   | Communication | Needs `IPC` — pipes, message queues, shared memory. Slow | Direct through shared memory. Fast |
-   | Data sharing | Not shared by default | Shared by default |
-   | Control block | Own `PCB` | Shares the PCB; has its own `TCB` |
-   | Identifier | `PID` | `TID` |
-
-   What is shared and what is private
-   ```
-      SHARED by all threads of one process:
-         code section, global data, open files, heap
-
-      PRIVATE to each thread:
-         program counter, registers, its own STACK, thread ID
-   ```
-
-   Why the trade-off exists
-   - **Threads are fast because they share.** Two threads exchange data by reading the same variable — no system call needed.
-   - **Threads are dangerous because they share.** Two threads writing the same variable at once cause a `race condition`, which must be prevented with a mutex or semaphore. Processes never have this problem, and that safety is exactly what makes them slower.
-
-   A real example
-   ```
-      Chrome runs each TAB as a separate PROCESS,
-      so one broken page cannot crash the whole browser.
-
-      Inside one tab it runs many THREADS - rendering,
-      downloading, JavaScript - because those parts must
-      share the page's data and must be fast.
-   ```
-
-   Points to note
-   - The one-line answer: **a process means isolation; a thread means sharing.** Every other difference follows from that.
-   - Both have their own program counter, registers and stack. What a thread does **not** get is its own address space — and that is the entire difference.
-
-10. **What is multitasking and multithreading? What are the advantage threads over process?** *[Bangladesh Competition Commission Programmer 2019 compact it 1060 (ET: DU)]*
+11. **What is multitasking and multithreading? What are the advantage threads over process?** *[Bangladesh Competition Commission Programmer 2019 compact it 1060 (ET: DU)]*
 
    Answer:
 
@@ -11431,7 +11474,7 @@ Answer:
    - This is exactly why Chrome uses **both**: separate **processes** per tab for safety, and many **threads** inside each tab for speed.
    - The one-line summary: **threads are cheap and fast because they share; processes are safe but expensive because they do not.**
 
-11. **Define thread cancellation, target thread. Enumerate the different RAID level.** *[Sonali & Janata Bank Officer (IT/ICT) 2019 compact it 1106-1107 (ET: AUST)]*
+12. **Define thread cancellation, target thread. Enumerate the different RAID level.** *[Sonali & Janata Bank Officer (IT/ICT) 2019 compact it 1106-1107 (ET: AUST)]*
 
     Answer:
 
@@ -11449,22 +11492,9 @@ Answer:
     - RAID 6 — like RAID 5 but with double distributed parity, tolerates two disk failures.
     - RAID 10 (1+0) — a stripe of mirrors, combining RAID 1's redundancy with RAID 0's performance.
 
-
-12. **Differentiate process from a thread regarding memory space allocation.** *[RAKUB Assistant Network Engineer 05-06-2026]*
-
-    Answer: A process is allocated an independent, isolated virtual memory address space by the operating system, whereas threads created within the same process share that common memory address space while maintaining their own private stack and register contexts.
-
-    | Memory Component | Process Allocation | Thread Allocation |
-    |---|---|---|
-    | Address Space | Completely separate and isolated from other processes; memory protection enforced by MMU | Shared; all threads of a process share the same text, data, and heap segments |
-    | Code / Text Segment | Separate copy loaded into process memory space | Shared among all peer threads |
-    | Heap Segment | Dedicated heap per process for dynamic memory allocation | Shared heap; threads can read/write objects allocated by each other |
-    | Stack Segment | Dedicated stack per process | Private stack per thread for local variables and function calls |
-    | Registers & PC | Dedicated Process Control Block (PCB) state | Private Program Counter (PC) and register state stored in Thread Control Block (TCB) |
-    | Memory Overhead | High overhead due to creating new page tables and address spaces | Low overhead; shares existing address space and page tables |
-    | Inter-Entity Communication | Requires IPC mechanisms (pipes, message queues, shared memory) | Direct memory access via shared global variables and pointers |
-
 ## File Systems & Disk Management (7)
+
+### Previous Year Questions (7)
 
 1. **NTFS stands for __________?** *[BARI Assistant Maintenance Engineer 10.05.2024 compact it 1462 (ET: N/A)]*
 
@@ -11695,7 +11725,6 @@ Answer:
                                                 | রেকর্ড পড়া/লেখা   |
                                                 +------------------+
 
-
       ডিস্কে ফাইলটি দেখতে এরকম :
 
       +--------+--------+--------+--------+--------+
@@ -11881,8 +11910,9 @@ Answer:
 
 ## OS Concepts & Process Management (7)
 
-
 ### Process States & Multithreading (3)
+
+#### Previous Year Questions (3)
 
 1. **(b) What is process? Describe different states of a process.** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 72-73]]*
 
@@ -11955,7 +11985,53 @@ Answer: What a process is
    ```
    - Key distinction: `Running -> Ready` is involuntary (process could still run); `Running -> Waiting` is voluntary (cannot run until the event completes). There is `no Waiting -> Running` edge. Systems that swap also have `Suspended-Ready`/`Suspended-Blocked` states, entered when the `medium-term scheduler` swaps a process to disk.
 
-2. **Why is multithreading used in programming? Explain the advantages of using multithreads in software development.** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 354]]*
+2. **What are the five states of a process in an operating system?** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 439]]*
+
+   Answer: The five states of a process are **New, Ready, Running, Waiting (Blocked) and Terminated**.
+
+   ![Process state diagram showing a process moving from new to ready, ready to running when the scheduler dispatches it, running back to ready on interrupt, running to waiting when it needs I/O, waiting back to ready when the I/O completes, and running to terminated when it finishes](images/process-states-gfg.webp)
+
+   *The loop between ready, running and waiting is where a process spends nearly all of its life. New and terminated are visited exactly once each. (Diagram: GeeksforGeeks, "States of a Process in Operating Systems".)*
+
+   | # | State | What it means | Where the process is |
+   |---|---|---|---|
+   | 1 | **New** | The process is being created; the OS is building its `PCB` | Secondary storage |
+   | 2 | **Ready** | It has everything it needs **except the CPU**, and is waiting its turn | Main memory, in the **ready queue** |
+   | 3 | **Running** | The CPU is executing its instructions right now | On the CPU |
+   | 4 | **Waiting / Blocked** | It cannot continue until some event happens — I/O, user input, a resource becoming free | Main memory, in a **device queue** |
+   | 5 | **Terminated** | It has finished or been killed; the PCB is deleted and resources are freed | Removed |
+
+   The transitions between them
+   ```
+      New      -> Ready       : admitted; memory allocated, PCB ready
+      Ready    -> Running     : DISPATCH - the scheduler picks it
+      Running  -> Ready       : PREEMPTION - quantum expired, or a
+                                higher-priority process arrived
+      Running  -> Waiting     : it requested I/O or an unavailable resource
+      Waiting  -> Ready       : the awaited event has completed
+      Running  -> Terminated  : it finished, or was killed
+   ```
+
+   A life story, concretely
+   ```
+      You double-click a text editor.
+
+      NEW        : the OS reads the file and builds a PCB
+      READY      : it joins the queue, waiting for a CPU slot
+      RUNNING    : the CPU executes it; the window appears
+      WAITING    : you have not typed anything - it waits for the keyboard
+      READY      : you press a key; the event has completed
+      RUNNING    : it processes your keystroke
+      ... this loop repeats for hours ...
+      TERMINATED : you close the window
+   ```
+
+   Points to note
+   - **There is no direct Waiting → Running arrow.** An unblocked process always returns to **Ready** first; only then can the scheduler choose it. This is the most commonly lost mark on this question.
+   - **Ready means "give me the CPU and I will run"; Waiting means "the CPU is useless to me right now".** Giving the CPU to a waiting process would waste it entirely.
+   - Two extra states appear when memory is short — **Suspended Ready** and **Suspended Wait** — where the process is swapped out to disk by the **medium-term scheduler**.
+
+3. **Why is multithreading used in programming? Explain the advantages of using multithreads in software development.** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 354]]*
 
    Answer: `Multithreading` is running several **threads inside one process**, all sharing the same memory and resources, so that one application can do several things at the same time.
 
@@ -12007,53 +12083,9 @@ Answer: What a process is
    - The one-line summary: **threads are fast because they share memory, and dangerous for exactly the same reason.**
    - Chrome shows how real software balances this: **separate processes per tab** for safety, and **many threads inside each tab** for speed.
 
-3. **What are the five states of a process in an operating system?** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 439]]*
-
-   Answer: The five states of a process are **New, Ready, Running, Waiting (Blocked) and Terminated**.
-
-   ![Process state diagram showing a process moving from new to ready, ready to running when the scheduler dispatches it, running back to ready on interrupt, running to waiting when it needs I/O, waiting back to ready when the I/O completes, and running to terminated when it finishes](images/process-states-gfg.webp)
-
-   *The loop between ready, running and waiting is where a process spends nearly all of its life. New and terminated are visited exactly once each. (Diagram: GeeksforGeeks, "States of a Process in Operating Systems".)*
-
-   | # | State | What it means | Where the process is |
-   |---|---|---|---|
-   | 1 | **New** | The process is being created; the OS is building its `PCB` | Secondary storage |
-   | 2 | **Ready** | It has everything it needs **except the CPU**, and is waiting its turn | Main memory, in the **ready queue** |
-   | 3 | **Running** | The CPU is executing its instructions right now | On the CPU |
-   | 4 | **Waiting / Blocked** | It cannot continue until some event happens — I/O, user input, a resource becoming free | Main memory, in a **device queue** |
-   | 5 | **Terminated** | It has finished or been killed; the PCB is deleted and resources are freed | Removed |
-
-   The transitions between them
-   ```
-      New      -> Ready       : admitted; memory allocated, PCB ready
-      Ready    -> Running     : DISPATCH - the scheduler picks it
-      Running  -> Ready       : PREEMPTION - quantum expired, or a
-                                higher-priority process arrived
-      Running  -> Waiting     : it requested I/O or an unavailable resource
-      Waiting  -> Ready       : the awaited event has completed
-      Running  -> Terminated  : it finished, or was killed
-   ```
-
-   A life story, concretely
-   ```
-      You double-click a text editor.
-
-      NEW        : the OS reads the file and builds a PCB
-      READY      : it joins the queue, waiting for a CPU slot
-      RUNNING    : the CPU executes it; the window appears
-      WAITING    : you have not typed anything - it waits for the keyboard
-      READY      : you press a key; the event has completed
-      RUNNING    : it processes your keystroke
-      ... this loop repeats for hours ...
-      TERMINATED : you close the window
-   ```
-
-   Points to note
-   - **There is no direct Waiting → Running arrow.** An unblocked process always returns to **Ready** first; only then can the scheduler choose it. This is the most commonly lost mark on this question.
-   - **Ready means "give me the CPU and I will run"; Waiting means "the CPU is useless to me right now".** Giving the CPU to a waiting process would waste it entirely.
-   - Two extra states appear when memory is short — **Suspended Ready** and **Suspended Wait** — where the process is swapped out to disk by the **medium-term scheduler**.
-
 ### Hardware & Microprocessor Comparisons (3)
+
+#### Previous Year Questions (3)
 
 1. **Write advantages of Microcontroller over Microprocessor. (05)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 313]]*
 
@@ -12101,7 +12133,35 @@ Answer: What a process is
    - A microcontroller is sometimes called a **"computer on a chip"** or a **single-chip computer** — that phrase alone captures the whole advantage.
    - The trade-off runs the other way too: a microcontroller cannot run a browser or a database. **Choose a microcontroller for a dedicated control task; choose a microprocessor for general computing.**
 
-2. **Computer A has a 2 GHz processor and takes 250 picoseconds to execute a single instruction, while Computer B has a 2.5 GHz processor and takes 500 picoseconds per instruction. Which computer is faster?** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 437]]*
+2. **Differentiate between 32-bit and 64-bit microprocessors. Difference between core i3, i5, i7. Please write down the configuration of the latest laptop.** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 513-514]]*
+
+Answer:
+
+    1. 32-bit vs 64-bit Microprocessors:
+    | Feature | 32-bit Microprocessor | 64-bit Microprocessor |
+    |---|---|---|
+    | Memory Addressing | Can address at most $2^{32} = 4\text{ GB}$ RAM | Can theoretically address $2^{64} = 16\text{ Exabytes}$ (Practically up to TBs) |
+    | Data Processing | Processes 32 bits (4 bytes) of data per clock cycle | Processes 64 bits (8 bytes) of data per clock cycle |
+    | Register Width | General-purpose registers are 32 bits wide | General-purpose registers are 64 bits wide |
+
+    2. Difference between Intel Core i3, i5, and i7:
+    | Feature | Core i3 | Core i5 | Core i7 |
+    |---|---|---|---|
+    | Target Segment | Budget & Entry-level | Mainstream / Balanced Performance | High-end / Gaming & Professional Workstation |
+    | Cores / Threads | 4 Cores / 8 Threads | 6 to 14 Cores (Performance + Efficiency cores) | 12 to 20 Cores (High multi-thread throughput) |
+    | Cache Size | 6 MB to 12 MB Smart Cache | 12 MB to 24 MB Smart Cache | 24 MB to 33 MB+ Smart Cache |
+    | Turbo Boost | Basic clock boost | High Turbo Boost frequency | Maximum single-core & all-core Turbo Boost |
+
+    3. Configuration of a Modern Latest Laptop:
+    - Processor: Intel Core i7 14th Gen (14700HX) / AMD Ryzen 7 8845HS / Apple M3 Pro
+    - RAM: 16 GB or 32 GB DDR5 (5600 MHz)
+    - Storage: 1 TB PCIe 4.0 NVMe M.2 SSD
+    - Display: 15.6-inch QHD (2560x1440) 165Hz IPS / 120Hz OLED Anti-Glare
+    - Graphics: NVIDIA GeForce RTX 4060 (8GB GDDR6) / Integrated Iris Xe
+    - Connectivity: Wi-Fi 6E / Wi-Fi 7, Bluetooth 5.3, Thunderbolt 4 / USB-C 4.0
+    - Battery & OS: 4-Cell 80Wh Li-ion battery, Windows 11 Pro (64-bit).
+
+3. **Computer A has a 2 GHz processor and takes 250 picoseconds to execute a single instruction, while Computer B has a 2.5 GHz processor and takes 500 picoseconds per instruction. Which computer is faster?** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 437]]*
 
    Answer: **Computer A is faster**, by a factor of 2.
 
@@ -12168,35 +12228,9 @@ Answer: What a process is
    - This is called the **"megahertz myth"** — judging a processor by its clock speed alone. It is why a 3 GHz modern CPU easily beats a 3.8 GHz CPU from ten years ago: architecture, pipelining and cache changed the CPI, not the clock.
    - When a question gives you **time per instruction directly**, use it. Do not be distracted by the clock frequency — it is there precisely to mislead.
 
-3. **Differentiate between 32-bit and 64-bit microprocessors. Difference between core i3, i5, i7. Please write down the configuration of the latest laptop.** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 513-514]]*
-
-Answer:
-
-    1. 32-bit vs 64-bit Microprocessors:
-    | Feature | 32-bit Microprocessor | 64-bit Microprocessor |
-    |---|---|---|
-    | Memory Addressing | Can address at most $2^{32} = 4\text{ GB}$ RAM | Can theoretically address $2^{64} = 16\text{ Exabytes}$ (Practically up to TBs) |
-    | Data Processing | Processes 32 bits (4 bytes) of data per clock cycle | Processes 64 bits (8 bytes) of data per clock cycle |
-    | Register Width | General-purpose registers are 32 bits wide | General-purpose registers are 64 bits wide |
-
-    2. Difference between Intel Core i3, i5, and i7:
-    | Feature | Core i3 | Core i5 | Core i7 |
-    |---|---|---|---|
-    | Target Segment | Budget & Entry-level | Mainstream / Balanced Performance | High-end / Gaming & Professional Workstation |
-    | Cores / Threads | 4 Cores / 8 Threads | 6 to 14 Cores (Performance + Efficiency cores) | 12 to 20 Cores (High multi-thread throughput) |
-    | Cache Size | 6 MB to 12 MB Smart Cache | 12 MB to 24 MB Smart Cache | 24 MB to 33 MB+ Smart Cache |
-    | Turbo Boost | Basic clock boost | High Turbo Boost frequency | Maximum single-core & all-core Turbo Boost |
-
-    3. Configuration of a Modern Latest Laptop:
-    - Processor: Intel Core i7 14th Gen (14700HX) / AMD Ryzen 7 8845HS / Apple M3 Pro
-    - RAM: 16 GB or 32 GB DDR5 (5600 MHz)
-    - Storage: 1 TB PCIe 4.0 NVMe M.2 SSD
-    - Display: 15.6-inch QHD (2560x1440) 165Hz IPS / 120Hz OLED Anti-Glare
-    - Graphics: NVIDIA GeForce RTX 4060 (8GB GDDR6) / Integrated Iris Xe
-    - Connectivity: Wi-Fi 6E / Wi-Fi 7, Bluetooth 5.3, Thunderbolt 4 / USB-C 4.0
-    - Battery & OS: 4-Cell 80Wh Li-ion battery, Windows 11 Pro (64-bit).
-
 ### Software Engineering Challenges (1)
+
+#### Previous Year Questions (1)
 
 1. **What are the major challenges faced by software engineers during software development? Explain with examples how these challenges affect the development process and how they can be mitigated.** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 356]]*
 
@@ -12262,6 +12296,8 @@ Answer:
    - Classic reading on this is Fred Brooks's *The Mythical Man-Month*, which is where Brooks's Law and the "no silver bullet" argument come from.
 
 ## CPU Scheduling (6)
+
+### Previous Year Questions (6)
 
 1. **A system has three processes with the following arrival times and CPU burst times:** *[Officer (IT) 31 Jul 2026 bscs 02 (ET: N/A)]*
 
@@ -12337,7 +12373,73 @@ Answer:
    - Average waiting time (SJF) = (0+2+4+8+16)/5 = 30/5 = 6 ms
    - SJF gives a much lower average waiting time here because short jobs (P2, P4) no longer wait behind the long job P1.
 
-3. **Consider the set of 3 processes whose arrival time and burst time are given below- If the CPU scheduling policy is round robin with time quantum=2, finds out the completion time, turnaround time, waiting time, and response time** *[Cadet College (Combined) Lecturer ICT 11.05.2025 compact it 1447 (ET: N/A)]*
+3. **There are 3 tasks P1, P2, and P3. Apply the round-robin scheduling algorithm with quantum size-20 to schedule the tasks in a single core machine. Calculate the turnaround time for each task.** *[BPSC (Ministry of Food) Network/Website Manager (CSE) 21.05.2025 compact it 1338 (ET: N/A)]*
+
+   | Task | Arrival time (ms) | Duration (ms) |
+   |---|---|---|
+   | P1 | 0 | 40 |
+   | P2 | 5 | 40 |
+   | P3 | 10 | 20 |
+
+   Answer:
+
+   Given
+   ```
+      Task   Arrival (ms)   Duration (ms)      Round Robin, quantum = 20
+       P1         0              40
+       P2         5              40
+       P3        10              20
+   ```
+
+   **Working out the Gantt chart**
+   ```
+      t=0    Queue: [P1]             P1 runs 0-20, 20 ms left
+             (P2 arrives t=5, P3 arrives t=10 - both join the queue
+              while P1 is still running)
+      t=20   P1's quantum ends. Queue: [P2, P3, P1]
+             P2 runs 20-40, 20 ms left   ->  Queue: [P3, P1, P2]
+      t=40   P3 runs 40-60, needs only 20  ->  P3 FINISHES at 60
+             Queue: [P1, P2]
+      t=60   P1 runs 60-80, 0 left         ->  P1 FINISHES at 80
+             Queue: [P2]
+      t=80   P2 runs 80-100                ->  P2 FINISHES at 100
+   ```
+
+   **Gantt chart**
+   ```
+   |  P1  |  P2  |  P3  |  P1  |  P2  |
+   0     20     40     60     80    100
+   ```
+
+   **Turnaround time for each task**
+
+   | Task | AT | Duration | CT | **TAT = CT − AT** |
+   |---|---|---|---|---|
+   | **P1** | 0 | 40 | 80 | 80 − 0 = **80 ms** |
+   | **P2** | 5 | 40 | 100 | 100 − 5 = **95 ms** |
+   | **P3** | 10 | 20 | 60 | 60 − 10 = **50 ms** |
+
+   ```
+      Average turnaround time = (80 + 95 + 50) / 3 = 225 / 3 = 75 ms
+   ```
+
+   Waiting times, for completeness
+   ```
+      WT = TAT - Burst Time
+
+         P1 : 80 - 40 = 40 ms
+         P2 : 95 - 40 = 55 ms
+         P3 : 50 - 20 = 30 ms
+
+      Average waiting time = (40 + 55 + 30) / 3 = 41.67 ms
+   ```
+
+   Points to note
+   - **P3 finishes in one quantum** because its duration (20 ms) exactly equals the quantum. It is never scheduled again.
+   - Queue order is the whole of Round Robin. A process preempted at time *t* goes to the **back** of the queue, **behind** anything that arrived while it was running.
+   - The **quantum size** decides everything: a very large quantum turns Round Robin into **FCFS**; a very small one gives smooth response but wastes time in **context switches**.
+
+4. **Consider the set of 3 processes whose arrival time and burst time are given below- If the CPU scheduling policy is round robin with time quantum=2, finds out the completion time, turnaround time, waiting time, and response time** *[Cadet College (Combined) Lecturer ICT 11.05.2025 compact it 1447 (ET: N/A)]*
 
    | Process | AT | BT |
    |---|---|---|
@@ -12404,72 +12506,6 @@ Answer:
    - The whole question turns on **queue order at a preemption**. When a running process is preempted, any process that arrived *during* its slice joins the queue **before** it. Getting this wrong is the usual source of error.
    - **P3 finishes at t = 6, not later** — its burst time is only 2, so one quantum completes it. Never give a process a second slice after its remaining time has reached zero.
    - **Response time differs from waiting time.** Round Robin's strength is a low *response* time (every process is touched early), even though its *waiting* time is worse than SJF.
-
-4. **There are 3 tasks P1, P2, and P3. Apply the round-robin scheduling algorithm with quantum size-20 to schedule the tasks in a single core machine. Calculate the turnaround time for each task.** *[BPSC (Ministry of Food) Network/Website Manager (CSE) 21.05.2025 compact it 1338 (ET: N/A)]*
-
-   | Task | Arrival time (ms) | Duration (ms) |
-   |---|---|---|
-   | P1 | 0 | 40 |
-   | P2 | 5 | 40 |
-   | P3 | 10 | 20 |
-
-   Answer:
-
-   Given
-   ```
-      Task   Arrival (ms)   Duration (ms)      Round Robin, quantum = 20
-       P1         0              40
-       P2         5              40
-       P3        10              20
-   ```
-
-   **Working out the Gantt chart**
-   ```
-      t=0    Queue: [P1]             P1 runs 0-20, 20 ms left
-             (P2 arrives t=5, P3 arrives t=10 - both join the queue
-              while P1 is still running)
-      t=20   P1's quantum ends. Queue: [P2, P3, P1]
-             P2 runs 20-40, 20 ms left   ->  Queue: [P3, P1, P2]
-      t=40   P3 runs 40-60, needs only 20  ->  P3 FINISHES at 60
-             Queue: [P1, P2]
-      t=60   P1 runs 60-80, 0 left         ->  P1 FINISHES at 80
-             Queue: [P2]
-      t=80   P2 runs 80-100                ->  P2 FINISHES at 100
-   ```
-
-   **Gantt chart**
-   ```
-   |  P1  |  P2  |  P3  |  P1  |  P2  |
-   0     20     40     60     80    100
-   ```
-
-   **Turnaround time for each task**
-
-   | Task | AT | Duration | CT | **TAT = CT − AT** |
-   |---|---|---|---|---|
-   | **P1** | 0 | 40 | 80 | 80 − 0 = **80 ms** |
-   | **P2** | 5 | 40 | 100 | 100 − 5 = **95 ms** |
-   | **P3** | 10 | 20 | 60 | 60 − 10 = **50 ms** |
-
-   ```
-      Average turnaround time = (80 + 95 + 50) / 3 = 225 / 3 = 75 ms
-   ```
-
-   Waiting times, for completeness
-   ```
-      WT = TAT - Burst Time
-
-         P1 : 80 - 40 = 40 ms
-         P2 : 95 - 40 = 55 ms
-         P3 : 50 - 20 = 30 ms
-
-      Average waiting time = (40 + 55 + 30) / 3 = 41.67 ms
-   ```
-
-   Points to note
-   - **P3 finishes in one quantum** because its duration (20 ms) exactly equals the quantum. It is never scheduled again.
-   - Queue order is the whole of Round Robin. A process preempted at time *t* goes to the **back** of the queue, **behind** anything that arrived while it was running.
-   - The **quantum size** decides everything: a very large quantum turns Round Robin into **FCFS**; a very small one gives smooth response but wastes time in **context switches**.
 
 5. **Calculate the average waiting time.** *[BCIC Assistant Programmer 14.02.2025 compact it 1328 (ET: BUET)]*
 
@@ -12599,7 +12635,34 @@ Answer:
 
 ## Windows & System Administration (6)
 
-1. **How to check the IP address in the Windows Command Prompt?** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1451 (ET: N/A)]*
+### Previous Year Questions (6)
+
+1. **What is Active Directory? Mention its major components and explain its working process in a bank.** *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
+
+   Answer: `Active Directory (AD)` is a centralized directory service developed by Microsoft for Windows networks. It acts like a secure digital phonebook and security guard that stores information about users, computers, printers, and groups, and controls who can log in and what resources they can access.
+
+   ```
+   Forest (bank.local)
+     +-- Domain (dhaka.bank.local)
+           +-- Domain Controller (NTDS.DIT + Kerberos)
+           +-- Organizational Units (OUs)
+                 |-- Branch-Staff (Users, Teller PCs)
+                 +-- IT-Admins    (Admins, Servers)
+   ```
+
+   Major Components of Active Directory
+   - **Domain Controller (DC):** The main server running AD that stores the directory database (`NTDS.DIT`), checks user logins, and enforces security rules.
+   - **Objects:** Individual items inside AD, such as employee accounts, teller PCs, ATM servers, and printers.
+   - **Organizational Units (OUs):** Folders inside a domain used to group objects (e.g., `Branch-Staff`, `IT-Admins`) so policies can be applied cleanly.
+   - **Domain, Tree, and Forest:** A `Domain` is a group of objects sharing one security boundary; a `Tree` is connected domains sharing a name; a `Forest` is the top-level container holding one or more trees.
+   - **Group Policy Object (GPO):** Rules pushed automatically to users and computers (e.g., password complexity, screen lock time, USB port blocking).
+
+   How Active Directory Works in a Bank
+   - **1. Centralized Login (Authentication):** When a bank teller turns on a PC and enters their username and password, the PC uses `DNS` to find the nearest `Domain Controller` and verifies the login using the `Kerberos` protocol (issuing a secure ticket instead of sending raw passwords repeatedly).
+   - **2. Role-Based Access (Authorization):** Once logged in, AD checks the employee's security group—so a teller can open teller software, while only IT admins can access server rooms or core database tools.
+   - **3. Policy Enforcement & Branch Replication:** GPOs automatically lock idle screens and block unauthorized USB drives across all branches. Changes made on the head-office DC (like disabling an employee's account when they resign) replicate automatically to branch DCs (often `Read-Only Domain Controllers` for branch security).
+
+2. **How to check the IP address in the Windows Command Prompt?** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1451 (ET: N/A)]*
 
    Answer: Open Command Prompt (`Win + R`, type `cmd`, press Enter) and run:
    ```
@@ -12651,7 +12714,7 @@ Answer:
    - A very common exam trap: **`ipconfig` is Windows, `ifconfig` is Unix.** The two names differ by a single letter and are easy to swap by mistake.
    - `ipconfig /all` is the one to remember, because it is the only form that shows the **MAC (physical) address**.
 
-2. **Assume that an office has three departments and each department has 50 to 70 employees who are using computers with Windows operating systems... (a) What is Active Directory? Do you need an Active Directory for such an office? If yes, briefly explain its use under this circumstance.** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 323 (ET: BIBM)]*
+3. **Assume that an office has three departments and each department has 50 to 70 employees who are using computers with Windows operating systems... (a) What is Active Directory? Do you need an Active Directory for such an office? If yes, briefly explain its use under this circumstance.** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 323 (ET: BIBM)]*
 
    Answer: **Active Directory (AD)** is Microsoft's **directory service** — a central database that stores information about every user, computer, printer and group on a Windows network, and controls who is allowed to access what.
 
@@ -12704,7 +12767,7 @@ Answer:
    - The alternative, a **Workgroup**, is peer-to-peer and has no central control. It is fine for about ten computers; at 200 it becomes unmanageable, which is precisely why this office needs a domain.
    - AD also provides **DNS integration**, **certificate services**, and a central place to publish shared printers and folders — so it is usually the backbone of the whole office network, not just a login system.
 
-3. **Describe the booting process in windows system.** *[Pubali Bank Limited Hardware Engineer 18.03.2023 compact it 565 (ET: N/A)]*
+4. **Describe the booting process in windows system.** *[Pubali Bank Limited Hardware Engineer 18.03.2023 compact it 565 (ET: N/A)]*
 
    Answer: The Windows boot process runs through a fixed sequence, from the moment the power button is pressed to the appearance of the desktop. Nothing of Windows itself is in memory until well into the sequence — everything before that is firmware doing its work.
 
@@ -12749,7 +12812,7 @@ Answer:
    - The order **POST → bootloader → kernel → login** is the part examiners actually test. Learn that chain first, and fill in the file names afterwards.
    - A boot that stops **before** the Windows logo is a firmware or hardware problem; one that stops **after** it is a driver or operating-system problem. Knowing where the handover happens is how the fault is located.
 
-4. **১৯. বর্তমানে উইন্ডোজ অপারেটিং সিস্টেম এর কত তম ভার্সন বাজারজাত করা হয়েছে?** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 compact it 942 (ET: N/A)]*
+5. **১৯. বর্তমানে উইন্ডোজ অপারেটিং সিস্টেম এর কত তম ভার্সন বাজারজাত করা হয়েছে?** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 compact it 942 (ET: N/A)]*
 
    Answer: বর্তমানে বাজারজাত করা উইন্ডোজের সর্বশেষ প্রধান সংস্করণ **Windows 11** (২০২১ সালে প্রকাশিত)।
 
@@ -12779,7 +12842,7 @@ Answer:
    - *(এটি একটি সময়-নির্ভর প্রশ্ন। উত্তর দেওয়ার সময় সালসহ লিখুন — যেমন "Windows 11 (২০২১)" — তাহলে পরে নতুন সংস্করণ এলেও উত্তরটি স্পষ্ট থাকে।)*
    - সার্ভারের জন্য আলাদা ধারা আছে — **Windows Server 2016, 2019, 2022** — এগুলো ডেস্কটপ সংস্করণের সাথে গুলিয়ে ফেলবেন না।
 
-5. **What is main difference between Domain and Workgroup?** *[Bangladesh Bank Assistant Programmer 2016 compact it 1265 (ET: N/A)]*
+6. **What is main difference between Domain and Workgroup?** *[Bangladesh Bank Assistant Programmer 2016 compact it 1265 (ET: N/A)]*
 
    Answer: A `Workgroup` is a **peer-to-peer** arrangement where every computer manages itself. A `Domain` is a **client-server** arrangement where a central server — the **domain controller** running **Active Directory** — manages all of them.
 
@@ -12836,32 +12899,9 @@ Answer:
    - The practical rule of thumb: **under about 10 computers, a workgroup is fine; above that, a domain pays for itself.** The cost of a domain is a Windows Server licence and an administrator; the cost of a workgroup is repeated manual work that grows with every machine.
    - A third option exists on modern Windows — **Azure AD / Microsoft Entra ID**, which gives domain-style central management from the cloud without an on-site server.
 
-6. **What is Active Directory? Mention its major components and explain its working process in a bank.** *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
-
-   Answer: `Active Directory (AD)` is a centralized directory service developed by Microsoft for Windows networks. It acts like a secure digital phonebook and security guard that stores information about users, computers, printers, and groups, and controls who can log in and what resources they can access.
-
-   ```
-   Forest (bank.local)
-     +-- Domain (dhaka.bank.local)
-           +-- Domain Controller (NTDS.DIT + Kerberos)
-           +-- Organizational Units (OUs)
-                 |-- Branch-Staff (Users, Teller PCs)
-                 +-- IT-Admins    (Admins, Servers)
-   ```
-
-   Major Components of Active Directory
-   - **Domain Controller (DC):** The main server running AD that stores the directory database (`NTDS.DIT`), checks user logins, and enforces security rules.
-   - **Objects:** Individual items inside AD, such as employee accounts, teller PCs, ATM servers, and printers.
-   - **Organizational Units (OUs):** Folders inside a domain used to group objects (e.g., `Branch-Staff`, `IT-Admins`) so policies can be applied cleanly.
-   - **Domain, Tree, and Forest:** A `Domain` is a group of objects sharing one security boundary; a `Tree` is connected domains sharing a name; a `Forest` is the top-level container holding one or more trees.
-   - **Group Policy Object (GPO):** Rules pushed automatically to users and computers (e.g., password complexity, screen lock time, USB port blocking).
-
-   How Active Directory Works in a Bank
-   - **1. Centralized Login (Authentication):** When a bank teller turns on a PC and enters their username and password, the PC uses `DNS` to find the nearest `Domain Controller` and verifies the login using the `Kerberos` protocol (issuing a secure ticket instead of sending raw passwords repeatedly).
-   - **2. Role-Based Access (Authorization):** Once logged in, AD checks the employee's security group—so a teller can open teller software, while only IT admins can access server rooms or core database tools.
-   - **3. Policy Enforcement & Branch Replication:** GPOs automatically lock idle screens and block unauthorized USB drives across all branches. Changes made on the head-office DC (like disabling an employee's account when they resign) replicate automatically to branch DCs (often `Read-Only Domain Controllers` for branch security).
-
 ## Process Synchronization & Concurrency (4)
+
+### Previous Year Questions (4)
 
 1. **Two independent applications running concurrently attempt to update the same file located at the same file location. Both applications may read and modify the file at nearly the same time, creating a possibility of race conditions, lost updates, or inconsistent data. What type of consistency problem can occur in this situation, and which synchronization technique(s) should be used to ensure that only one application can safely update the file at a time? Explain the mechanism and justify the most appropriate solution.** *[BSCCPL Assistant Maintenance Engineer 21-08-2026 (BUET)]*
 
@@ -12986,6 +13026,8 @@ Answer:
 
 ## Deadlock & Concurrency Control (2)
 
+### Previous Year Questions (2)
+
 1. **Describe three basic techniques that exist to control deadlocks in databases. (05)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 312-313]]*
 
 Answer:
@@ -13047,6 +13089,8 @@ Answer:
    - "Always acquire your locks in the same global order" is exactly this rule applied to real multithreaded programming, and it is the single most effective deadlock cure a programmer has.
 
 ## Linux, Shell & System Commands (1)
+
+### Previous Year Questions (1)
 
 1. **Answer the following Linux Command.** *[BR-Powergen Post: Assistant Engineer Date: 29 March, 2024 Exam Taker: BUET Marks: GK:60; Written: 5\*8=40 [bitbox it book 386]]*
 
