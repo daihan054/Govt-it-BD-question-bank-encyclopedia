@@ -1,19 +1,23 @@
 # Written Question Count (Last 16 Years)
 
-Category and subcategory wise question count from every written paper in the [written/](../) folder.
-Sorted by count, highest first. Total **3499** questions.
+Category and subcategory wise count of **previous-year questions only** from the [`written-answers/`](../) folder. Book practice questions are excluded.
+Sorted by count, highest first. Total **3540** previous-year questions.
+
+> Counted per CLAUDE.md RULE 1c: a question is previous-year unless every part of its `*[source]*` tag starts with `nipu bhai mcq` or `Coaching Exam`. Of 3540 question lines in the folder, **3540** are previous-year and **0** are book practice questions.
+>
+> **88** questions carry no source tag yet and are counted as previous-year, because nothing marks them as practice. Tag them when you touch them.
 
 ## IT questions
 
-Total: **2922** questions.
+Total: **2953** questions.
 
 | Category | Subcategory | Questions |
 |---|---|---|
-| **Computer Networks** | **— all subcategories —** | **565** |
-| | Subnetting & IP Addressing | 124 |
-| | OSI & TCP/IP Reference Model | 58 |
+| **Computer Networks** | **— all subcategories —** | **568** |
+| | Subnetting & IP Addressing | 125 |
+| | OSI & TCP/IP Reference Model | 59 |
 | | Networking Fundamentals & Terminology | 32 |
-| | Application Layer Protocols & Troubleshooting (DNS, DHCP, HTTPS) | 25 |
+| | Application Layer Protocols & Troubleshooting (DNS, DHCP, HTTPS) | 26 |
 | | Networking Devices | 24 |
 | | Transport Layer (TCP & UDP) | 22 |
 | | Routing Protocols & Route Configuration | 22 |
@@ -43,18 +47,18 @@ Total: **2922** questions.
 | | Address Resolution (ARP & RARP) | 2 |
 | | VLANs & Subnetting Comparison | 2 |
 | | High Availability & Redundancy Protocols (VRRP, HSRP) | 1 |
-| **Database** | **— all subcategories —** | **312** |
+| **Database** | **— all subcategories —** | **315** |
 | | SQL Queries | 99 |
 | | Keys in DBMS | 34 |
 | | DBMS Architecture & Features | 26 |
 | | ER Diagram & Database Design | 26 |
 | | Normalization & Database Design | 23 |
 | | SQL Commands (DDL, DML, DCL, TCL) | 19 |
-| | Transaction Management & ACID Properties | 15 |
+| | Transaction Management & ACID Properties | 17 |
 | | Relational Data Model & ER Relationships | 14 |
 | | Indexing & Query Optimization (B-Tree, B+ Tree) | 10 |
 | | Data Warehousing, Data Mining & Business Intelligence | 9 |
-| | Database Backup & Disaster Recovery | 8 |
+| | Database Backup & Disaster Recovery | 9 |
 | | PL/SQL & Database Triggers | 7 |
 | | SQL Joins & Operations | 7 |
 | | Distributed & Parallel Databases | 5 |
@@ -75,11 +79,11 @@ Total: **2922** questions.
 | | File Handling | 4 |
 | | Pointers | 4 |
 | | Command Line Arguments & Basic Programs | 1 |
-| **Operating System** | **— all subcategories —** | **217** |
+| **Operating System** | **— all subcategories —** | **220** |
 | | Linux / Unix Commands & Administration | 53 |
 | | CPU Scheduling Algorithms | 27 |
-| | OS Concepts & System Software | 24 |
-| | Deadlock & Resource Allocation | 23 |
+| | OS Concepts & System Software | 25 |
+| | Deadlock & Resource Allocation | 24 |
 | | Memory Management & Paging | 18 |
 | | Virtual Memory & Page Replacement (Thrashing) | 16 |
 | | Process Management & Process States | 12 |
@@ -87,14 +91,14 @@ Total: **2922** questions.
 | | File Systems & Disk Management | 7 |
 | | OS Concepts & Process Management | 7 |
 | | CPU Scheduling | 6 |
-| | Windows & System Administration | 5 |
+| | Windows & System Administration | 6 |
 | | Process Synchronization & Concurrency | 4 |
 | | Deadlock & Concurrency Control | 2 |
 | | Linux, Shell & System Commands | 1 |
-| **Computer Fundamentals** | **— all subcategories —** | **208** |
+| **Computer Fundamentals** | **— all subcategories —** | **209** |
 | | Computer Fundamentals & Acronyms | 114 |
+| | Hardware Components & BIOS (CMOS Battery) | 25 |
 | | ICT in Society & Governance | 24 |
-| | Hardware Components & BIOS (CMOS Battery) | 24 |
 | | Software Types & Classification | 17 |
 | | Data Center Infrastructure & Power Management | 10 |
 | | Blockchain & Emerging Technologies | 8 |
@@ -102,22 +106,38 @@ Total: **2922** questions.
 | | Quantum Computing & Emerging Technologies | 3 |
 | | Digital Banking & Financial Inclusion | 2 |
 | | User Interfaces (CLI vs GUI) | 1 |
-| **Computer & Network Security** | **— all subcategories —** | **205** |
+| **Computer Network Security** | **— all subcategories —** | **209** |
 | | Social Engineering & Cyber Attacks | 35 |
 | | Cryptography | 31 |
-| | Firewalls & Network Defense | 21 |
+| | Firewalls & Network Defense | 22 |
 | | Malware & Security Threats | 21 |
-| | Web Security Vulnerabilities | 20 |
-| | Authentication & Access Control | 16 |
+| | Web Security Vulnerabilities | 21 |
+| | Authentication & Access Control | 17 |
 | | Cryptography & Network Security | 14 |
 | | Security Protocols (SSL/TLS, HTTPS) | 12 |
 | | Cyber Crime & Security | 10 |
 | | Security Principles (CIA Triad) | 9 |
-| | VPN & Tunneling Protocols (IPsec, SSL VPN) | 6 |
+| | VPN & Tunneling Protocols (IPsec, SSL VPN) | 7 |
 | | Critical Information Infrastructure (CII) & Cyber Governance | 3 |
 | | Cryptography & Network Security Scenarios | 3 |
 | | Email & Messaging Security (Spam, Phishing) | 3 |
 | | Buffer Overflow & Software Vulnerabilities | 1 |
+| **Software Engineering** | **— all subcategories —** | **159** |
+| | SDLC Phases & Models | 48 |
+| | Software Testing & Evaluation | 42 |
+| | UML Diagrams (Class, Use Case, Sequence) | 14 |
+| | Software Architecture & Design Patterns (MVC) | 13 |
+| | Software Requirements Engineering | 10 |
+| | Software Project Management & Organization | 10 |
+| | Software Design Principles (Coupling & Cohesion) | 5 |
+| | Software Cost Estimation & Build vs Buy Decisions | 4 |
+| | IT Governance, Audit & Risk Management | 4 |
+| | Data Flow Diagrams (DFD) | 2 |
+| | Code Smells & Refactoring | 2 |
+| | Open Source Software & Licensing | 2 |
+| | CI/CD & DevOps Methodologies | 1 |
+| | UI/UX Design | 1 |
+| | Software Design, Architecture & Patterns | 1 |
 | **Digital Logic Design (DLD)** | **— all subcategories —** | **158** |
 | | Logic Gates & Universal Gates | 34 |
 | | Number Systems & Base Conversions | 26 |
@@ -129,22 +149,6 @@ Total: **2922** questions.
 | | 2's Complement & Binary Arithmetic | 4 |
 | | Number Systems & Codes | 3 |
 | | Finite State Machines (FSM) | 1 |
-| **Software Engineering** | **— all subcategories —** | **158** |
-| | SDLC Phases & Models | 48 |
-| | Software Testing & Evaluation | 42 |
-| | UML Diagrams (Class, Use Case, Sequence) | 14 |
-| | Software Architecture & Design Patterns (MVC) | 13 |
-| | Software Requirements Engineering | 10 |
-| | Software Project Management & Organization | 9 |
-| | Software Design Principles (Coupling & Cohesion) | 5 |
-| | Software Cost Estimation & Build vs Buy Decisions | 4 |
-| | IT Governance, Audit & Risk Management | 4 |
-| | Data Flow Diagrams (DFD) | 2 |
-| | Code Smells & Refactoring | 2 |
-| | Open Source Software & Licensing | 2 |
-| | CI/CD & DevOps Methodologies | 1 |
-| | UI/UX Design | 1 |
-| | Software Design, Architecture & Patterns | 1 |
 | **Algorithm** | **— all subcategories —** | **146** |
 | | Sorting Algorithms & Complexity | 40 |
 | | Graph Traversal Algorithms (BFS & DFS) | 17 |
@@ -161,11 +165,11 @@ Total: **2922** questions.
 | | Heap & Priority Queue | 2 |
 | | Huffman Coding & Data Compression | 1 |
 | | NP-Completeness & Complexity Reduction | 1 |
-| **Microprocessor & Computer Architecture** | **— all subcategories —** | **141** |
+| **Microprocessor & Computer Architecture** | **— all subcategories —** | **143** |
 | | Microprocessor Architecture & Functions | 38 |
 | | Memory Hierarchy & Storage | 27 |
-| | RAID Architecture & Storage | 15 |
-| | Cache Memory | 14 |
+| | RAID Architecture & Storage | 16 |
+| | Cache Memory | 15 |
 | | Secondary Storage (HDD vs SSD) | 10 |
 | | Instruction Pipelining & Hazards | 9 |
 | | Assembly Language & Addressing Modes | 8 |
@@ -173,10 +177,10 @@ Total: **2922** questions.
 | | Multi-Core & Multi-Threading | 5 |
 | | RISC vs CISC Architecture | 4 |
 | | 8085 Microprocessor & Edge Computing | 3 |
-| **Object Oriented Programming (OOP)** | **— all subcategories —** | **131** |
+| **Object-Oriented Programming (OOP)** | **— all subcategories —** | **132** |
 | | OOP Concepts (Inheritance & Polymorphism) | 56 |
 | | Java Programming & Methods | 19 |
-| | Class Design & Object-Oriented Modeling | 11 |
+| | Class Design & Object-Oriented Modeling | 12 |
 | | OOP Concepts (Inheritance, Polymorphism, Encapsulation) | 11 |
 | | Output Tracing & Recursion | 10 |
 | | Constructors & Destructors | 8 |
@@ -184,38 +188,48 @@ Total: **2922** questions.
 | | Exception Handling | 4 |
 | | C++ OOP Concepts & Friend Functions | 3 |
 | | Interfaces & Abstract Classes | 2 |
-| **Data Structure** | **— all subcategories —** | **103** |
+| **Data Structure** | **— all subcategories —** | **104** |
 | | Tree | 28 |
 | | Stack | 20 |
 | | Linked List | 15 |
-| | Binary Search Tree (BST) | 9 |
+| | Binary Search Tree (BST) | 10 |
 | | Priority Queues & Heaps (Min/Max Heap) | 8 |
 | | Hashing & Hash Tables | 7 |
 | | Queue | 6 |
 | | Data Structure Fundamentals | 6 |
 | | Tree Data Structures (BST, AVL, B-Tree, Heaps) | 2 |
 | | Linear Data Structures (Arrays, Stacks, Queues, Linked Lists) | 2 |
-| **Web Technology** | **— all subcategories —** | **79** |
+| **Web Technology** | **— all subcategories —** | **81** |
 | | HTML & Web Fundamentals | 32 |
 | | JavaScript & jQuery (DOM & Validation) | 16 |
-| | HTTP Protocol | 10 |
+| | HTTP Protocol | 11 |
 | | Web Services & APIs (SOAP vs REST) | 8 |
-| | Full Stack & Backend Web Development | 7 |
+| | Full Stack & Backend Web Development | 8 |
 | | CSS & Styling (Inline, Internal, External) | 4 |
 | | Web Security & Browser Same-Origin Policy (Iframe) | 2 |
-| **AI & Machine Learning** | **— all subcategories —** | **70** |
+| **AI & Machine Learning** | **— all subcategories —** | **75** |
 | | Artificial Intelligence & Machine Learning | 23 |
-| | Artificial Intelligence & Expert Systems | 8 |
+| | Artificial Intelligence & Expert Systems | 9 |
+| | Generative AI & Explainable AI (XAI) | 9 |
 | | Deep Learning & Neural Networks (ANN, CNN, RNN) | 8 |
 | | Machine Learning Paradigms (Supervised vs Unsupervised) | 6 |
 | | Model Evaluation & Datasets | 6 |
-| | Generative AI & Explainable AI (XAI) | 5 |
 | | Supervised Learning (Decision Trees) | 4 |
 | | Advanced Machine Learning & Deep Learning (RL, DL, Federated Learning) | 3 |
 | | Overfitting, Underfitting & Model Generalization | 3 |
 | | Search Algorithms (Informed vs Uninformed Search) | 2 |
 | | Association Rule Learning (Market Basket Analysis) | 1 |
 | | Clustering & Unsupervised Learning (K-Means, Hierarchical) | 1 |
+| **Cloud Computing** | **— all subcategories —** | **42** |
+| | Cloud Service Models | 14 |
+| | Virtualization & Containers (VM vs Container) | 9 |
+| | Cloud Storage & Fundamentals | 7 |
+| | Cluster, Grid & Distributed Computing | 4 |
+| | Scalability (Horizontal & Vertical Scaling) | 3 |
+| | Edge Computing & Fog Computing | 2 |
+| | Virtualization & Resource Allocation | 1 |
+| | High Availability & System Redundancy | 1 |
+| | Cloud Security & Compliance | 1 |
 | **Electrical & Electronics** | **— all subcategories —** | **41** |
 | | Electrical Circuits & Protection Devices | 14 |
 | | Transistors (BJT & FET) | 9 |
@@ -226,23 +240,13 @@ Total: **2922** questions.
 | | Sensor Circuits & Automated Control Systems | 2 |
 | | Circuit Theorems (Thevenin, Norton, Superposition) | 2 |
 | | Electrical Machines (Motors & Alternators) | 1 |
-| **Cloud Computing** | **— all subcategories —** | **39** |
-| | Cloud Service Models | 13 |
-| | Virtualization & Containers (VM vs Container) | 8 |
-| | Cloud Storage & Fundamentals | 6 |
-| | Cluster, Grid & Distributed Computing | 4 |
-| | Scalability (Horizontal & Vertical Scaling) | 3 |
-| | Edge Computing & Fog Computing | 2 |
-| | Virtualization & Resource Allocation | 1 |
-| | High Availability & System Redundancy | 1 |
-| | Cloud Security & Compliance | 1 |
-| **Compiler & Theory of Computation** | **— all subcategories —** | **25** |
+| **Compiler & Theory of Computation** | **— all subcategories —** | **27** |
+| | Compiler vs Interpreter | 8 |
 | | Regular Expressions & Finite Automata | 7 |
-| | Compiler vs Interpreter | 7 |
 | | Grammar & Ambiguity | 5 |
 | | Lexical Analysis & Compiler Phases | 5 |
 | | Linker & Loader | 1 |
-| | Compiler Design & Theory of Computation | 0 |
+| | Compiler Design & Theory of Computation | 1 |
 | **Programming Languages** | **— all subcategories —** | **13** |
 | | Core Programming Languages | 7 |
 | | Visual Basic & .NET | 6 |
@@ -257,7 +261,7 @@ Total: **2922** questions.
 
 ## General Questions
 
-Total: **577** questions.
+Total: **587** questions.
 
 | Category | Subcategory | Questions |
 |---|---|---|
@@ -273,26 +277,26 @@ Total: **577** questions.
 | | পত্র লিখন | 7 |
 | | সারমর্ম / সারাংশ | 6 |
 | | এক কথায় প্রকাশ (One Word Substitution) | 5 |
-| **English** | **— all subcategories —** | **116** |
-| | Focus Writing | 39 |
-| | English Grammar | 29 |
+| **English** | **— all subcategories —** | **119** |
+| | Focus Writing | 41 |
+| | English Grammar | 30 |
 | | Translation | 20 |
 | | Idioms & Phrases | 9 |
 | | English Vocabulary & Antonyms | 7 |
 | | Letter & Application Writing | 6 |
 | | Reading Comprehension | 5 |
 | | English Literature & Authors | 1 |
-| **Math** | **— all subcategories —** | **100** |
-| | Arithmetic & Algebra Problems | 17 |
-| | Set Theory & Discrete Math | 13 |
+| **Math** | **— all subcategories —** | **107** |
+| | Arithmetic & Algebra Problems | 20 |
+| | Set Theory & Discrete Math | 14 |
 | | Percentage, Profit & Loss, Simple & Compound Interest | 12 |
 | | Basic Arithmetic & Average | 11 |
 | | Geometry & Coordinate Geometry | 10 |
 | | Permutations & Combinations | 6 |
 | | Probability & Statistics | 6 |
+| | Ratio, Proportion & Mixtures | 6 |
 | | Propositional Logic & Logical Equivalence | 5 |
-| | Ratio, Proportion & Mixtures | 4 |
-| | Speed, Time, Distance & Boats | 4 |
+| | Speed, Time, Distance & Boats | 5 |
 | | Discrete Mathematics & Recurrence Relations | 3 |
 | | Analytical Ability & Logical Reasoning | 3 |
 | | Calculus & Integration | 2 |
