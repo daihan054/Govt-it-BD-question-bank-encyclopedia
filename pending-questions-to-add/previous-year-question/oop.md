@@ -1,13 +1,13 @@
 <!-- TOC START -->
-**Table of Contents** — 6 subtopics · 25 questions
+**Table of Contents** — 6 subtopics · 28 questions
 
 MCQ **previous-year questions** for **Object Oriented Programming**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
 - [Inheritance (10)](#inheritance-10)
-- [Polymorphism & Overloading (6)](#polymorphism--overloading-6)
-- [Constructors & Destructors (5)](#constructors--destructors-5)
+- [Polymorphism & Overloading (7)](#polymorphism--overloading-7)
+- [Constructors & Destructors (6)](#constructors--destructors-6)
 - [Encapsulation & Access Modifiers (2)](#encapsulation--access-modifiers-2)
-- [OOP Concepts & Principles (1)](#oop-concepts--principles-1)
+- [OOP Concepts & Principles (2)](#oop-concepts--principles-2)
 - [Abstract Classes (1)](#abstract-classes-1)
 
 <!-- TOC END -->
@@ -15,6 +15,7 @@ MCQ **previous-year questions** for **Object Oriented Programming**, transcribed
 ---
 
 ## Inheritance (10)
+
 
 
 1. **Which of following is shared structure of a set of similar objects** *[nipu bhai mcq 744]*  
@@ -120,7 +121,8 @@ MCQ **previous-year questions** for **Object Oriented Programming**, transcribed
    answer: b — Method overriding  
    explanation: Method Overriding is an OOP concept in which a subclass (child class) provides its own implementation of a method that is already defined in its superclass (parent class). \*\*Example:\*\* ```java class Animal { void sound() { System.out.println("Animal makes sound"); } } class Dog extends Animal { @Override void sound() { System.out.println("Dog barks"); } } ``` Here: - Animal is the superclass. - Dog is the subclass. - Both classes have a method named sound(). - The Dog class overrides the inherited sound() method. Overloading: Same method name but different parameters.
 
-## Polymorphism & Overloading (6)
+## Polymorphism & Overloading (7)
+
 
 
 
@@ -178,7 +180,17 @@ MCQ **previous-year questions** for **Object Oriented Programming**, transcribed
    answer: c — Polymorphism  
    explanation: Polymorphism allows the same interface or method call to exhibit different behaviors depending on the actual object. It is a key concept in Object-Oriented Programming (OOP).
 
-## Constructors & Destructors (5)
+7. **Defining multiple methods within the same class containing identical names but different parameter structures is a validation of:** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 806]*  
+   (a) Method Overriding  
+   (b) Dynamic Binding / Polymorphism  
+   (c) Method Overloading  
+   (d) Encapsulation Hiding
+
+   answer: c — Method Overloading  
+   explanation: a Method Overriding → Child class, parent class-এর একই method-কে নতুনভাবে define করে। (b) Dynamic Binding / Polymorphism → Runtime-এ কোন overridden method চলবে তা নির্ধারিত হয়। (c) Method Overloading → একই class-এ একই নামের method, কিন্তু different parameters রাখা হয়। (d) Encapsulation Hiding → Data/method-কে access restriction দিয়ে বাইরের সরাসরি access থেকে hide করে।
+
+## Constructors & Destructors (6)
+
 
 
 1. **Which of the following is not related to OOPS?** *[nipu bhai mcq 744]*  
@@ -226,7 +238,17 @@ MCQ **previous-year questions** for **Object Oriented Programming**, transcribed
    answer: b — It is called when an object is destroyed  
    explanation: A destructor is used for cleanup when an object is destroyed.
 
+6. **The client in socket programming must know which information?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 792]*  
+   (a) IP address of Server  
+   (b) Port number  
+   (c) Both IP address of Server & Port number  
+   (d) Only its own IP address
+
+   answer: c — Both IP address of Server & Port number  
+   explanation: The client in socket programming must know IP address of Server as it has to use that IP address in order to initialize the socket class constructor. That is how the client requests a connection to the server.
+
 ## Encapsulation & Access Modifiers (2)
+
 
 
 1. **Suppose B is derived from A. A has a private member x.** *[nipu bhai mcq 747]*  
@@ -249,7 +271,8 @@ MCQ **previous-year questions** for **Object Oriented Programming**, transcribed
    answer: a — Abstraction hides implementation details; encapsulation controls access to data  
    explanation: Abstraction → WHAT to expose Encapsulation → HOW to protect/bundle data Example: You use an ATM without knowing its internal implementation (abstraction), while your account data is protected inside the system (encapsulation).
 
-## OOP Concepts & Principles (1)
+## OOP Concepts & Principles (2)
+
 
 
 1. **Which of the following is not a database model** *[nipu bhai mcq 737]*  
@@ -261,7 +284,17 @@ MCQ **previous-year questions** for **Object Oriented Programming**, transcribed
    answer: d — None  
    explanation: 35. A relational database contains a relation EMPLOYEE(Emp_ID, Name, Dept, Salary) having 500 tuples and 4 attributes. Consider the following statements: 1. The cardinality of the relation is 500.
 
+2. **Object-Oriented Programming (OOP) is based on:** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 806]*  
+   (a) Functions only  
+   (b) Objects and Classes  
+   (c) Variables only  
+   (d) Database Tables
+
+   answer: b — Objects and Classes  
+   explanation: Object-oriented programming is built on objects and the classes that define them, together with the four pillars — encapsulation, inheritance, polymorphism and abstraction. Functions alone describe procedural programming.
+
 ## Abstract Classes (1)
+
 
 
 1. **Which of following does not have a body** *[nipu bhai mcq 744]*  

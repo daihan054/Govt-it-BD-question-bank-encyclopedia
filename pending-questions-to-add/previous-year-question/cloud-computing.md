@@ -1,16 +1,17 @@
 <!-- TOC START -->
-**Table of Contents** — 2 subtopics · 4 questions
+**Table of Contents** — 2 subtopics · 6 questions
 
 MCQ **previous-year questions** for **Cloud Computing**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
-- [Containers & Virtualization (2)](#containers--virtualization-2)
-- [Cloud Service Models (2)](#cloud-service-models-2)
+- [Containers & Virtualization (3)](#containers--virtualization-3)
+- [Cloud Service Models (3)](#cloud-service-models-3)
 
 <!-- TOC END -->
 
 ---
 
-## Containers & Virtualization (2)
+## Containers & Virtualization (3)
+
 
 
 1. **Which of the following is a container?** *[nipu bhai mcq 753]*  
@@ -31,7 +32,17 @@ MCQ **previous-year questions** for **Cloud Computing**, transcribed from the Ni
    answer: b — Virtual machine manager  
    explanation: A \*\*hypervisor\*\* is a type of software, firmware, or hardware that creates and runs virtual machines (VMs). It allows a single host computer to share its resources (like CPU, memory, and storage) to support multiple isolated guest operating systems at the same time. A hypervisor (also known as a \*\*Virtual Machine Monitor\*\* or VMM) is a specialized software layer that allows multiple independent operating systems to run simultaneously on a single piece of physical hardware. \*\*Types of Hypervisors:\*\* Type 1 (Bare-metal): Runs directly on physical hardware. Example: VMware ESXi, Microsoft Hyper-V. Type 2 (Hosted): Runs on top of a host operating system. Example: Oracle VirtualBox, VMware Workstation.
 
-## Cloud Service Models (2)
+3. **Which of the following tools is primarily used for version control?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 808]*  
+   (a) Docker  
+   (b) Git  
+   (c) Jenkins  
+   (d) Eclipse
+
+   answer: b — Git  
+   explanation: a Docker → Application-কে containerize ও run করতে ব্যবহৃত হয়। (b) Git → Source code-এর version control ও change tracking করতে ব্যবহৃত হয়। (c) Jenkins → CI/CD automation এবং build/deployment-এর জন্য ব্যবহৃত হয়। (d) Eclipse → IDE, মূলত programming/code development-এর জন্য ব্যবহৃত হয়।
+
+## Cloud Service Models (3)
+
 
 1. **Renting virtual machines, storage, OS and applications yourself is: and networks while managing the OS and applications yourself is:** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 774]*  
    (a) SaaS  
@@ -50,3 +61,12 @@ MCQ **previous-year questions** for **Cloud Computing**, transcribed from the Ni
 
    answer: c — laaS  
    explanation: Infrastructure as a Service (IaaS) provides virtual machines, storage, and networking resources on demand over the internet. SaaS (Software as a Service) delivers fully functional end-user software applications over the web (like email or office suites).
+
+3. **Which cloud service model provides virtual machines, storage, and networking resources to users?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 803]*  
+   (a) Software as a Service (SaaS)  
+   (b) Platform as a Service (PaaS)  
+   (c) Infrastructure as a Service (IaaS)  
+   (d) Database as a Service (DBaaS)
+
+   answer: c — Infrastructure as a Service (IaaS)  
+   explanation: a SaaS – সম্পূর্ণ Software/Application ব্যবহার করার সুবিধা দেয়, যেমন: Gmail। (b) PaaS – Application develop ও deploy করার জন্য platform/environment দেয়। (c) IaaS – Virtual Machines, Storage ও Networking resources প্রদান করে। (d) DBaaS – Cloud-based Database service প্রদান করে।

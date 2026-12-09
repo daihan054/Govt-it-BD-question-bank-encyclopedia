@@ -1,11 +1,11 @@
 <!-- TOC START -->
-**Table of Contents** — 11 subtopics · 74 questions
+**Table of Contents** — 11 subtopics · 76 questions
 
 MCQ **previous-year questions** for **Database**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
 - [SQL Commands & Queries (19)](#sql-commands--queries-19)
-- [Transaction Management & ACID (12)](#transaction-management--acid-12)
-- [DBMS Concepts & Architecture (10)](#dbms-concepts--architecture-10)
+- [Transaction Management & ACID (13)](#transaction-management--acid-13)
+- [DBMS Concepts & Architecture (11)](#dbms-concepts--architecture-11)
 - [Relational Model & Terminology (8)](#relational-model--terminology-8)
 - [Keys in DBMS (8)](#keys-in-dbms-8)
 - [Normalization (8)](#normalization-8)
@@ -20,6 +20,7 @@ MCQ **previous-year questions** for **Database**, transcribed from the Nipu bhai
 ---
 
 ## SQL Commands & Queries (19)
+
 
 
 
@@ -209,7 +210,8 @@ MCQ **previous-year questions** for **Database**, transcribed from the Nipu bhai
    answer: d — INNER JOIN  
    explanation: INER JOIN = Matching rows only. LEFT JOIN = All left rows. RIGHT JOIN = All right rows. FULL JOIN = All rows from both tables.
 
-## Transaction Management & ACID (12)
+## Transaction Management & ACID (13)
+
 
 
 
@@ -327,7 +329,17 @@ MCQ **previous-year questions** for **Database**, transcribed from the Nipu bhai
    answer: c — Atomicity  
    explanation: Atomicity ensures that a database transaction is completed entirely or not at all. If any part of the transaction fails, all changes are rolled back.
 
-## DBMS Concepts & Architecture (10)
+13. **UX stands for:** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 807]*  
+   (a) User Execution  
+   (b) User Experience  
+   (c) Universal Extension  
+   (d) Unified Exchange
+
+   answer: b — User Experience  
+   explanation: It refers to the \*\*overall experience a user has when interacting with a website, mobile app, software, or system.\*\* Example: Consider a banking app: ▪ Easy to log in → Good UX ▪ Simple navigation → Good UX ▪ Fast response → Good UX ▪ Easy-to-understand error messages → Good UX ▪ Easy transaction process → Good UX
+
+## DBMS Concepts & Architecture (11)
+
 
 
 
@@ -423,7 +435,17 @@ MCQ **previous-year questions** for **Database**, transcribed from the Nipu bhai
    answer: b — Pharming  
    explanation: Pharming or DNS cache poisioning → A cyberattack that redirects a user's web traffic from a legitimate website to a fake, fraudulent website. Phishing is a type of Social Engineering Attack in which an attacker tricks people into revealing sensitive information, such as passwords, banking details, or login credentials, by using fake emails, SMS messages, or malicious links.
 
+11. **Blockchain is best described as:** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 809]*  
+   (a) A centralized database controlled by one organization  
+   (b) A distributed and tamper-resistant digital ledger  
+   (c) A computer virus  
+   (d) A web browser technology
+
+   answer: b — A distributed and tamper-resistant digital ledger  
+   explanation: Blockchain is best described as a distributed and tamper-resistant digital ledger.
+
 ## Relational Model & Terminology (8)
+
 
 
 
@@ -518,6 +540,7 @@ MCQ **previous-year questions** for **Database**, transcribed from the Nipu bhai
 
 
 
+
 1. **কোনটি দিয়ে Database Table এ uniqueness নিশ্চিত করা হয়?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 483]*  
    (a) Primary Key  
    (b) Foreign Key  
@@ -591,6 +614,7 @@ MCQ **previous-year questions** for **Database**, transcribed from the Nipu bhai
    explanation: A Foreign Key is a column (or group of columns) in one table that refers to the primary key of another table. Example: Student table: Student_ID (Primary Key) Marks table: Student_ID (Foreign Key)
 
 ## Normalization (8)
+
 
 
 
@@ -670,6 +694,7 @@ MCQ **previous-year questions** for **Database**, transcribed from the Nipu bhai
 
 
 
+
 1. **Cartesian product in relational algebra is** *[nipu bhai mcq 737]*  
    (a) a Unary operator.  
    (b) a Binary operator.  
@@ -701,6 +726,7 @@ MCQ **previous-year questions** for **Database**, transcribed from the Nipu bhai
 
 
 
+
 1. **The conceptual view represents only a particular user's portion of the database.** *[nipu bhai mcq 736]*  
    Which of the following statements are correct? [nipu bhai mcq 736]
 
@@ -723,6 +749,7 @@ MCQ **previous-year questions** for **Database**, transcribed from the Nipu bhai
 
 ## Concurrency Control & Locking (2)
 
+
 1. **In database transaction scheduling, a schedule is conflict-serializable if and only if its precedence graph is:** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 779]*  
    (a) Complete  
    (b) Connected  
@@ -742,6 +769,7 @@ MCQ **previous-year questions** for **Database**, transcribed from the Nipu bhai
    explanation: The Two-Phase Locking (2PL) Protocol consists of two phases: i. Growing Phase: A transaction can acquire locks but cannot release any locks. ii. Shrinking Phase: A transaction can release locks but cannot acquire any new locks.
 
 ## Indexing & Query Optimization (1)
+
 
 
 
@@ -768,6 +796,7 @@ MCQ **previous-year questions** for **Database**, transcribed from the Nipu bhai
    explanation: Sequential Search takes O(N) time complexity for doing the search operation. For branch and bound search Dynamic programming principle can be used to discard redundant partial paths. In Exponential Search, we repeatedly double the index until either i is greater than or equal to the length of the array or the value at index i is greater than or equal to the target value x. Binary Search takes O(LogN) time complexity for doing the search operation. So, option (B) is correct.
 
 ## ER Diagram & Data Modeling (1)
+
 
 
 

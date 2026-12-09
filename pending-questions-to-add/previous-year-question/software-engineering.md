@@ -1,11 +1,11 @@
 <!-- TOC START -->
-**Table of Contents** — 4 subtopics · 20 questions
+**Table of Contents** — 4 subtopics · 21 questions
 
 MCQ **previous-year questions** for **Software Engineering**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
 - [Software Testing (11)](#software-testing-11)
 - [SDLC Models (4)](#sdlc-models-4)
-- [Software Design & Metrics (3)](#software-design--metrics-3)
+- [Software Design & Metrics (4)](#software-design--metrics-4)
 - [Software Quality & Reliability (2)](#software-quality--reliability-2)
 
 <!-- TOC END -->
@@ -13,6 +13,7 @@ MCQ **previous-year questions** for **Software Engineering**, transcribed from t
 ---
 
 ## Software Testing (11)
+
 
 
 1. **Maintenance, conversion, training and business position are examples. Select one answer** *[nipu bhai mcq 755]*  
@@ -117,6 +118,7 @@ MCQ **previous-year questions** for **Software Engineering**, transcribed from t
 ## SDLC Models (4)
 
 
+
 1. **A business can prosper in rapidly changing markets while offering its customers individualized solutions to their needs through** *[nipu bhai mcq 755]*  
    (a) strategic business use of internet technologies  
    (b) virtual company  
@@ -153,7 +155,8 @@ MCQ **previous-year questions** for **Software Engineering**, transcribed from t
    answer: b — Agile  
    explanation: Agile development model emphasizes short iterations, continuous improvement, collaboration, and frequent feedback from customers or stakeholders. At the end of each iteration, a working product increment is reviewed by stakeholders, allowing the team to gather frequent feedback and adapt quickly to changing requirements.
 
-## Software Design & Metrics (3)
+## Software Design & Metrics (4)
+
 
 
 
@@ -184,7 +187,17 @@ MCQ **previous-year questions** for **Software Engineering**, transcribed from t
    answer: c — Singleton  
    explanation: The Singleton pattern ensures that a class has only one instance. It provides a global access point to that instance. Example: A logging system or configuration manager.
 
+4. **Which UML diagram is primarily used to represent the interactions between users and a software system?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 809]*  
+   (a) Class Diagram  
+   (b) Sequence Diagram  
+   (c) Use Case Diagram  
+   (d) Activity Diagram
+
+   answer: c — Use Case Diagram  
+   explanation: A \*\*use case diagram\*\* is the primary Unified Modeling Language (UML) diagram used to represent the interactions between users and a software system.
+
 ## Software Quality & Reliability (2)
+
 
 
 1. **______ is not a software quality model.** *[nipu bhai mcq 755]*  

@@ -1,10 +1,10 @@
 <!-- TOC START -->
-**Table of Contents** — 6 subtopics · 11 questions
+**Table of Contents** — 6 subtopics · 12 questions
 
 MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
 - [Memory Hierarchy (3)](#memory-hierarchy-3)
-- [Intel 8085 & 8086 Microprocessors (2)](#intel-8085--8086-microprocessors-2)
+- [Intel 8085 & 8086 Microprocessors (3)](#intel-8085--8086-microprocessors-3)
 - [Interrupts & I/O (2)](#interrupts--io-2)
 - [RAID & Storage Architecture (2)](#raid--storage-architecture-2)
 - [Secondary Storage (HDD & Disk Organization) (1)](#secondary-storage-hdd--disk-organization-1)
@@ -15,6 +15,7 @@ MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, 
 ---
 
 ## Memory Hierarchy (3)
+
 
 
 
@@ -47,7 +48,8 @@ MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, 
    answer: c — Fully associative map  
    explanation: In Fully Associative Mapping, any block of main memory can be placed in any available cache line. There are three main cache mapping techniques: i. Direct Mapping: Each memory block maps to only one specific cache line. ii. Fully Associative Mapping: A memory block can be placed in any cache line. iii. Set-Associative Mapping: A memory block can be placed in any cache line within a specific set.
 
-## Intel 8085 & 8086 Microprocessors (2)
+## Intel 8085 & 8086 Microprocessors (3)
+
 
 
 
@@ -70,7 +72,17 @@ MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, 
    answer: d — 5  
    explanation: The 8085 has five hardware interrupt pins: TRAP, RST 7.5, RST 6.5, RST 5.5 and INTR. (Its software interrupts, RST 0 to RST 7, are separate from these.)
 
+3. **The 8086 microprocessor is a:** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 808]*  
+   (a) 4-bit processor  
+   (b) 8-bit processor  
+   (c) 16-bit processor  
+   (d) 32-bit processor
+
+   answer: c — 16-bit processor  
+   explanation: The 8086 microprocessor developed by Intel is a 16-bit microprocessor. ▪ It has a 16-bit ALU (Arithmetic Logic Unit) ▪ It can process 16 bits of data at a time ▪ It has a 20-bit address bus ▪ It can address up to 1 MB (2²⁰ bytes) of memory.
+
 ## Interrupts & I/O (2)
+
 
 
 
@@ -94,6 +106,7 @@ MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, 
 
 ## RAID & Storage Architecture (2)
 
+
 1. **Which RAID level uses mirroring?** *[nipu bhai mcq 765]*  
    (a) RAID 0  
    (b) RAID 1  
@@ -116,6 +129,7 @@ MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, 
 
 
 
+
 1. **Which of the following is major part of time taken when accessing data on the disk?** *[Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 583]*  
    (a) Settle time  
    (b) Rotational delay  
@@ -126,6 +140,7 @@ MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, 
    explanation: Seek time - moving the head to the right cylinder - is the largest part of a disk access, which is why disk scheduling algorithms try to shorten it.
 
 ## Addressing Modes & Instruction Formats (1)
+
 
 
 1. **Which of the following is not a form of memory ?** *[nipu bhai mcq 750]*  

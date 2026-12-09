@@ -1,18 +1,19 @@
 <!-- TOC START -->
-**Table of Contents** — 4 subtopics · 92 questions
+**Table of Contents** — 4 subtopics · 132 questions
 
 MCQ **previous-year questions** for **Computer Fundamental**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
-- [Computer Fundamentals & Generations (82)](#computer-fundamentals--generations-82)
-- [ICT & Emerging Technology (4)](#ict--emerging-technology-4)
-- [Number Systems & Data Representation (4)](#number-systems--data-representation-4)
-- [Hardware Components & Peripherals (2)](#hardware-components--peripherals-2)
+- [Computer Fundamentals & Generations (115)](#computer-fundamentals--generations-115)
+- [Hardware Components & Peripherals (7)](#hardware-components--peripherals-7)
+- [ICT & Emerging Technology (5)](#ict--emerging-technology-5)
+- [Number Systems & Data Representation (5)](#number-systems--data-representation-5)
 
 <!-- TOC END -->
 
 ---
 
-## Computer Fundamentals & Generations (82)
+## Computer Fundamentals & Generations (115)
+
 
 
 
@@ -603,7 +604,7 @@ MCQ **previous-year questions** for **Computer Fundamental**, transcribed from t
    answer: b — total_marks  
    explanation: total_marks: Valid – underscores are allowed in C variable names. 2 value: Invalid – variable names cannot start with a digit or contain spaces. float: Invalid – float is a reserved keyword in C. total-marks: Invalid – hyphens (-) are not allowed in variable names.
 
-63. **If log x = 2 and log y = 3 then log (x²y) is:** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 779]*  
+63. **If log x = 2 and log y = 3 then log (x²y) is:** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 779], [Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 797]*  
    (a) 7  
    (b) 8  
    (c) 10  
@@ -648,7 +649,7 @@ MCQ **previous-year questions** for **Computer Fundamental**, transcribed from t
    answer: a — 10 days  
    explanation: Three men finish the job in 40 days, so one man does 1/120 of it per day; five boys finish it in 40 days, so one boy does 1/200 per day. Six men and ten boys together do 6/120 + 10/200 = 1/20 + 1/20 = 1/10 per day, so they need 10 days.
 
-68. **A father is three times as old as his son. After 12 years, he will be twice as old as his son. What is the son's present age?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 780]*  
+68. **A father is three times as old as his son. After 12 years, he will be twice as old as his son. What is the son's present age?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 780], [Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 796]*  
    (a) 10 years  
    (b) 12 years  
    (c) 14 years  
@@ -783,7 +784,374 @@ MCQ **previous-year questions** for **Computer Fundamental**, transcribed from t
    answer: b — Shielding  
    explanation: Shielding is a technique that uses a conductive barrier (like a braided mesh or foil wrapper) around the internal wires of a cable. This barrier absorbs or reflects external electromagnetic interference (EMI) and radio frequency interference (RFI), protecting the electrical signals inside from being distorted.
 
-## ICT & Emerging Technology (4)
+83. **Which REST constraint requires each request to contain the information needed to process it?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 791]*  
+   (a) Layered system  
+   (b) Statelessness  
+   (c) Code on demand  
+   (d) Uniform interface
+
+   answer: b — Statelessness  
+   explanation: \*\*Statelessness\*\* requires each client request to contain all the information necessary for the server to process it. The server does not rely on stored client session state from previous requests.
+
+84. **Which status code indicates that a request has been accept processing?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 791]*  
+   (a) 200  
+   (b) 201  
+   (c) 202  
+   (d) 409
+
+   answer: c — 202  
+   explanation: 202 (Accepted): Indicates that the server has successfully received and \*\*accepted the request for processing,\*\* but the actual processing is not yet complete. This is commonly used for long-running asynchronous or background tasks. 200 (OK): Indicates that the request completed successfully and the expected payload has been returned. 201 (Created): Indicates that the request succeeded and resulted in the creation of a new resource. 409 (Conflict): Indicates a client error showing that the request cannot be completed due to a conflict with the current state of the target resource.
+
+85. **What does API stand for?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 791]*  
+   (a) Application Process Interface  
+   (b) Application Programming Interface  
+   (c) Advanced Programming Integration  
+   (d) Automated Program Integration
+
+   answer: b — Application Programming Interface  
+   explanation: An API (Application Programming Interface) allows different software applications to communicate and exchange data with each other using defined rules and protocols.
+
+86. **Communication between processors using a common system bus and common memory takes place in ______** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 792]*  
+   (a) loosely coupled system  
+   (b) tightly coupled system  
+   (c) tightly and loosely coupled system  
+   (d) none of the mentioned
+
+   answer: b — tightly coupled system  
+   explanation: In tightly coupled systems, the two processors may communicate using a common system bus or common memory.
+
+87. **For which value of k does the x² - 5x + k =0 have two square roots?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 796]*  
+   (a) 3  
+   (b) 6  
+   (c) 9  
+   (d) 12
+
+   answer: a, b  
+   explanation: For two equal roots the discriminant must be zero: 25 − 4k = 0, which gives k = 6.25. NOTE: the question as printed says “two square roots” and none of the options equals 6.25, while the book marks both (a) and (b) — the question and its options are corrupted and need to be corrected from the original paper.
+
+88. **The sum of the interior angles of a pentagon is:** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 796]*  
+   (a) 360  
+   (b) 540  
+   (c) 720  
+   (d) 900
+
+   answer: b — 540  
+   explanation: The interior angles of an n-sided polygon add up to (n − 2) × 180°. For a pentagon that is (5 − 2) × 180 = 540°.
+
+89. **What is the sum of 1 + 3 + 5 ….. + 21?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 796]*  
+   (a) 81  
+   (b) 100  
+   (c) 110  
+   (d) 121
+
+   answer: d — 121  
+   explanation: The sum of the first n odd numbers is n². Here 1, 3, 5 … 21 are the first 11 odd numbers, so the sum is 11² = 121.
+
+90. **In a class of 40 candidates, 25 passed English and 22 passed Mathematics. If 5 failed both subjects, how many passed both subjects?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 796]*  
+   (a) 7  
+   (b) 10  
+   (c) 12  
+   (d) 15
+
+   answer: c — 12  
+   explanation: If 5 failed both, then 40 − 5 = 35 passed at least one subject. By inclusion–exclusion the number who passed both is 25 + 22 − 35 = 12.
+
+91. **Find the missing number: 5, 11, 23, 47, ….. ?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 796]*  
+   (a) 91  
+   (b) 93  
+   (c) 95  
+   (d) 97
+
+   answer: c — 95  
+   explanation: Each term is the previous one doubled plus one: 5×2+1 = 11, 11×2+1 = 23, 23×2+1 = 47, so the next is 47×2+1 = 95.
+
+92. **If a + b = 10 and a² + b² = 58 what is the value of (a - b)² ?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 797]*  
+   (a) 12  
+   (b) 16  
+   (c) 21  
+   (d) 42
+
+   answer: b — 16  
+   explanation: (a − b)² = 2(a² + b²) − (a + b)² = 2 × 58 − 10² = 116 − 100 = 16.
+
+93. **If the difference between the squares of two natural numbers is 15. What is the sum of the squares of the two numbers?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 797]*  
+   (a) 113  
+   (b) 116  
+   (c) 225  
+   (d) 240
+
+   answer: a — 113  
+   explanation: a² − b² = (a + b)(a − b) = 15, and for natural numbers the useful split is 15 × 1, giving a + b = 15 and a − b = 1, so a = 8 and b = 7. Then a² + b² = 64 + 49 = 113.
+
+94. **Usain Bolt is from which country?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 797]*  
+   (a) Bahamas  
+   (b) Jamaica  
+   (c) Grenada  
+   (d) Barbados
+
+   answer: b — Jamaica  
+   explanation: Usain Bolt, the world record holder in the 100 m and 200 m, is from Jamaica.
+
+95. **Which famous concept was proposed by Satoshi Nakamoto?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 797]*  
+   (a) Bitcoin  
+   (b) Lite Coin  
+   (c) Doge Coin  
+   (d) Polkadot
+
+   answer: a — Bitcoin  
+   explanation: Satoshi Nakamoto is the name used by the author of the 2008 white paper that proposed Bitcoin, the first decentralised cryptocurrency built on a blockchain.
+
+96. **In which year was the Tk 1000 bank note introduced in Bangladesh?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 797]*  
+   (a) 2006  
+   (b) 2007  
+   (c) 2008  
+   (d) 2009
+
+   answer: c — 2008  
+   explanation: Bangladesh introduced the Tk 1000 bank note in 2008; it is still the highest denomination note in circulation.
+
+97. **Ety Khatun is a Bangladeshi sportsperson associated with which sports?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 797]*  
+   (a) Archery  
+   (b) Athletics  
+   (c) Shooting  
+   (d) Boxing
+
+   answer: a — Archery  
+   explanation: Ety Khatun is a Bangladeshi archer, known from the national archery team.
+
+98. **Which district of Bangladesh is Char Jongli located in?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 797]*  
+   (a) Patuakhali  
+   (b) Bhola  
+   (c) Barguna  
+   (d) Noakhali
+
+   answer: b — Bhola  
+   explanation: Char Jongli is a river island (char) in Bhola district, in the Meghna estuary.
+
+99. **Which numbered General Election was held in Bangladesh in 2026?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 797]*  
+   (a) 11ᵗʰ  
+   (b) 12ᵗʰ  
+   (c) 13ᵗʰ  
+   (d) 14ᵗʰ
+
+   answer: c — 13ᵗʰ  
+   explanation: The general election held in Bangladesh in 2026 was the 13th parliamentary general election.
+
+100. **Which is the first private commercial bank established in Bangladesh?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 798]*  
+   (a) National Bank Limited  
+   (b) The City Bank Limited  
+   (c) Islami Bank Bangladesh Limited  
+   (d) AB Bank Limited
+
+   answer: d — AB Bank Limited  
+   explanation: AB Bank Limited, founded in 1982 as Arab Bangladesh Bank, was the first private commercial bank in Bangladesh.
+
+101. **What is the official fiscal year (financial year) of Bangladesh?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 798]*  
+   (a) January to December  
+   (b) April to March  
+   (c) July to June  
+   (d) October to September
+
+   answer: c — July to June  
+   explanation: Bangladesh's fiscal year runs from 1 July to 30 June, so the national budget is presented in June each year.
+
+102. **Which vitamin is naturally produced in the human body when exposed to sunlight?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 798]*  
+   (a) Vitamin A  
+   (b) Vitamin B  
+   (c) Vitamin C  
+   (d) Vitamin D
+
+   answer: d — Vitamin D  
+   explanation: Vitamin D is made in the skin when it is exposed to the ultraviolet rays in sunlight, which is why it is called the sunshine vitamin. The others must come from food.
+
+103. **Which institution acts as the "Clearing House" for all scheduled banks in Bangladesh?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 798]*  
+   (a) Sonali Bank  
+   (b) Ministry of Finance  
+   (c) Bangladesh Bank  
+   (d) Agrani Bank
+
+   answer: c — Bangladesh Bank  
+   explanation: Bangladesh Bank, the central bank, runs the clearing house through which the cheques and payments of all scheduled banks are settled.
+
+104. **What is the capital city of Australia?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 798]*  
+   (a) Sydney  
+   (b) Melbourne  
+   (c) Canberra  
+   (d) Perth
+
+   answer: c — Canberra  
+   explanation: Canberra is the capital of Australia. Sydney and Melbourne are larger cities, which is why they are often mistaken for the capital.
+
+105. **Which is the only coral island in Bangladesh?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 798]*  
+   (a) Maheshkhali  
+   (b) Saint Martin's  
+   (c) Kutubdia  
+   (d) Nijhum Dwip
+
+   answer: b — Saint Martin's  
+   explanation: Saint Martin's Island, off Cox's Bazar, is Bangladesh's only coral island.
+
+106. **যা দমন করা কষ্টকর, তাকে এক কথায় কী বলে?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 799]*  
+   (a) দুর্দমনীয়  
+   (b) দুর্লভ  
+   (c) দুর্গম  
+   (d) দুর্বিনীত
+
+   answer: a — দুর্দমনীয়  
+   explanation: যা দমন করা কষ্টকর — তাকে এক কথায় বলা হয় 'দুর্দমনীয়'। 'দুর্লভ' মানে যা সহজে পাওয়া যায় না, 'দুর্গম' মানে যেখানে যাওয়া কষ্টকর।
+
+107. **What is 20% of 30% of 500?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 799]*  
+   (a) 20  
+   (b) 30  
+   (c) 40  
+   (d) 50
+
+   answer: b — 30  
+   explanation: First, calculate 30% of 500: 30% × 500 = (30 ÷ 100) × 500 = 150 Now, calculate 20% of 150: 20% × 150 = (20 ÷ 100) × 150 = 30 Therefore, 20% of 30% of 500 = 30 \*\*Shortcut Method:\*\* 20% × 30% × 500 = (20 ÷ 100) × (30 ÷ 100) × 500 = 30
+
+108. **If x + y = 5 and x – y = 3, what is the value of xy?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 799]*  
+   (a) 4  
+   (b) 3  
+   (c) 15  
+   (d) 16
+
+   answer: a — 4  
+   explanation: 4xy = (x + y)² – (x – y)² = 5² – 3² = 25 – 9 = 16 xy = 4
+
+109. **What is the sum of the interior angles of a hexagon?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 800]*  
+   (a) 360°  
+   (b) 540°  
+   (c) 720°  
+   (d) 900°
+
+   answer: c — 720°  
+   explanation: For a hexagon, the number of sides is n = 6. Sum of interior angles = (n-2) \\* 180° = (6-2) \\* 180° = 4 \\* 180° = 720°
+
+110. **If $2^{(x+3)}$ = 32, what is the value of x?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 800]*  
+   (a) 2  
+   (b) 3  
+   (c) 4  
+   (d) 5
+
+   answer: a — 2  
+   explanation: Given, $2^{(x+3)}$ = 32 $2^{(x+3)}$ = 25 x + 3 = 5 x = 2
+
+111. **Which of the following is the largest?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 801]*  
+   (a) 1/2  
+   (b) 2/3  
+   (c) 3/4  
+   (d) 4/5
+
+   answer: d — 4/5  
+   explanation: Compare the fractions by their decimal values: 1/2 = 0.5, 2/3 ≈ 0.667, 3/4 = 0.75 and 4/5 = 0.8. So 4/5 is the largest.
+
+112. **A bank manager wants to send a security circular via email to 50 branch managers without revealing the email addresses of the recipients to each other. Which email field should the manager use to input the email addresses?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 801]*  
+   (a) To  
+   (b) CC (Carbon Copy)  
+   (c) BCC  
+   (d) Subject
+
+   answer: c — BCC  
+   explanation: a To – মূল recipient-দের email address দেওয়া হয়; অন্যরা address দেখতে পারে। (b) CC (Carbon Copy) – যাদের copy পাঠানো হচ্ছে তাদের address অন্য recipients-রা দেখতে পারে। (c) BCC (Blind Carbon Copy) – recipients-দের email address একে অপরের কাছ থেকে গোপন রাখে। (d) Subject – Email-এর বিষয়/শিরোনাম লেখার জন্য ব্যবহৃত হয়।
+
+113. **Which loop is guaranteed to execute at least once?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 803]*  
+   (a) for  
+   (b) while  
+   (c) do...while  
+   (d) None of the above
+
+   answer: c — do...while  
+   explanation: A do...while loop executes the loop body before checking the condition. Therefore, the body executes at least once. ```c do { // executes at least once } while (condition); ```
+
+114. **An object is an instance of a:** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 806]*  
+   (a) Method  
+   (b) Variable  
+   (c) Class  
+   (d) Package
+
+   answer: c — Class  
+   explanation: a Method → Class-এর ভিতরের function/behavior; object method-এর instance নয়। (b) Variable → Data/value store করে; object variable-এর instance নয়। (c) Class → Class হলো blueprint, আর object হলো সেই class-এর instance. (d) Package → Related classes, interfaces ইত্যাদি organize/group করে।
+
+115. **Which design principle helps you make an important object standout on the screen by making it much darker or a completely different color than the background?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 809]*  
+   (a) Balance  
+   (b) Alignment  
+   (c) Rhythm  
+   (d) Contrast
+
+   answer: d — Contrast  
+   explanation: a Balance – Design-এর বিভিন্ন element-এর মধ্যে ভারসাম্য তৈরি করে। (b) Alignment – Text, image, button ইত্যাদিকে সুশৃঙ্খলভাবে সারিবদ্ধ করে। (c) Rhythm – Element-এর পুনরাবৃত্তির মাধ্যমে visual flow/ছন্দ তৈরি করে। (d) Contrast – colour, brightness, size ইত্যাদির পার্থক্য ব্যবহার করে গুরুত্বপূর্ণ object-কে আলাদা ও চোখে পড়ার মতো করে।
+
+## Hardware Components & Peripherals (7)
+
+
+
+
+
+1. **Main Memory কোনটি?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 482]*  
+   (a) RAM  
+   (b) ROM  
+   (c) HDD  
+   (d) Floppy
+
+   answer: a — RAM  
+   explanation: RAM is the main memory - the CPU reads and writes program data there directly while a program runs. ROM holds firmware, and a hard disk and a floppy are secondary storage.
+
+2. **Which type of memory is generally the fastest among the following?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 789]*  
+   (a) Hard disk  
+   (b) RAM  
+   (c) L3 cache  
+   (d) CPU registers
+
+   answer: d — CPU registers  
+   explanation: \*\*CPU registers\*\* are the fastest because they are built directly inside the CPU core, allowing the processor to access data almost instantaneously. The complete speed hierarchy from fastest to slowest is exactly as follows: Registers \> L1 Cache \> L2 Cache \> L3 Cache \> RAM (Main Memory) \> Secondary Storage.
+
+3. **Which type of printer is most commonly used at bank cash counters to print multi-part deposit slips or carbon-copy receipts?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 801]*  
+   (a) Laser Printer  
+   (b) Inkjet Printer  
+   (c) Dot Matrix Printer  
+   (d) Thermal Printer
+
+   answer: c — Dot Matrix Printer  
+   explanation: a Laser Printer – দ্রুত ও high-quality document print করে, কিন্তু carbon-copy/multi-part slip-এর জন্য উপযুক্ত নয়। (b) Inkjet Printer – Ink দিয়ে সাধারণত ছবি – document print করে; multi-part slip-এর জন্য নয়। (c) Dot Matrix Printer – Impact printing করে এবং একসঙ্গে multiple-copy/carbon-copy forms print করতে পারে। (d) Thermal Printer – তাপ ব্যবহার করে receipt print করে; সাধারণত carbon-copy তৈরি করতে পারে না।
+
+4. **Which storage device generally provides the fastest data access?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 804]*  
+   (a) DVD  
+   (b) HDD  
+   (c) SSD  
+   (d) USB Flash Drive
+
+   answer: c — SSD  
+   explanation: a DVD → Optical disc; data access তুলনামূলকভাবে অনেক ধীর। (b) HDD → Magnetic disk; SSD-এর চেয়ে ধীর, তবে সাধারণত বেশি storage দেয়। (c)SSD → Flash memory-based; খুব দ্রুত data access ও read/write speed। (d)USB Flash Drive → Portable flash storage; speed সাধারণত SSD-এর চেয়ে কম।
+
+5. **Which printer technology produces high-quality prints using toner?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 807]*  
+   (a) Inkjet Printer  
+   (b) Dot Matrix Printer  
+   (c) Laser Printer  
+   (d) Thermal Printer
+
+   answer: c — Laser Printer  
+   explanation: a Inkjet Printer → Liquid ink ব্যবহার করে print করে; color/photo printing-এ ভালো। b) Dot Matrix Printer → Print head ও pins দিয়ে ink ribbon-এ আঘাত করে print করে। (c) Laser Printer → Toner powder ব্যবহার করে দ্রুত ও high-quality print করে। (d) Thermal Printer → Heat ব্যবহার করে বিশেষ thermal paper-এ print করে।
+
+6. **Which interface is primarily used to connect an internal HDD or SSD to the motherboard?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 807]*  
+   (a) USB  
+   (b) HDMI  
+   (c) SATA  
+   (d) VGA
+
+   answer: c — SATA  
+   explanation: a USB → External devices (pendrive, external HDD, keyboard ইত্যাদি) connect করতে ব্যবহৃত হয়। (b) HDMI → Audio + Video signal monitor/TV-তে পাঠাতে ব্যবহৃত হয়। (c) SATA → Internal HDD/SSD-কে motherboard-এর সাথে connect করতে ব্যবহৃত হয়। (d) VGA → পুরোনো ধরনের analog video signal monitor-এ পাঠায়।
+
+7. **Which of the following devices is NOT a computer peripheral?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 807]*  
+   (a) Keyboard  
+   (b) Mouse  
+   (c) CPU  
+   (d) Printer
+
+   answer: c — CPU  
+   explanation: (a) Keyboard – কম্পিউটারে input দেওয়ার জন্য ব্যবহৃত peripheral device. (b) Mouse – কম্পিউটারে input দেওয়ার জন্য ব্যবহৃত peripheral device. (c) CPU – কম্পিউটারের মূল processing unit; এটি peripheral device নয়। (d) Printer – কম্পিউটার থেকে output নেওয়ার জন্য ব্যবহৃত peripheral device.
+
+## ICT & Emerging Technology (5)
+
 
 
 
@@ -824,7 +1192,17 @@ MCQ **previous-year questions** for **Computer Fundamental**, transcribed from t
    answer: b — User Training Program  
    explanation: A user training program is an administrative control: it works through policy and people rather than hardware or code. Security guards are a physical control, and smart cards and encryption are technical controls.
 
-## Number Systems & Data Representation (4)
+5. **What is the full form of QR Code?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 797]*  
+   (a) Quick Response Code  
+   (b) Quick Read Code  
+   (c) Quality Response Code  
+   (d) Quick Record Code
+
+   answer: a — Quick Response Code  
+   explanation: ## Combined bank — Officer (IT) — 27/07/2026 (Total Marks: 100)
+
+## Number Systems & Data Representation (5)
+
 
 
 
@@ -866,25 +1244,11 @@ MCQ **previous-year questions** for **Computer Fundamental**, transcribed from t
    answer: a — write  
    explanation: The dirty bit (d) is set before a write operation to the page is carried out.
 
-## Hardware Components & Peripherals (2)
+5. **An analog speech signal has a maximum frequency component of 3.4 kHz. If the signal is sampled at 8 kHz and quantized using 8 bits per ample, what is the resulting PCM bit rate?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 795]*  
+   (a) 27.2 kbps  
+   (b) 56.0 kbps  
+   (c) 64.0 kbps  
+   (d) 128.0 kbps
 
-
-
-
-1. **Main Memory কোনটি?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 482]*  
-   (a) RAM  
-   (b) ROM  
-   (c) HDD  
-   (d) Floppy
-
-   answer: a — RAM  
-   explanation: RAM is the main memory - the CPU reads and writes program data there directly while a program runs. ROM holds firmware, and a hard disk and a floppy are secondary storage.
-
-2. **Which type of memory is generally the fastest among the following?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 789]*  
-   (a) Hard disk  
-   (b) RAM  
-   (c) L3 cache  
-   (d) CPU registers
-
-   answer: d — CPU registers  
-   explanation: \*\*CPU registers\*\* are the fastest because they are built directly inside the CPU core, allowing the processor to access data almost instantaneously. The complete speed hierarchy from fastest to slowest is exactly as follows: Registers \> L1 Cache \> L2 Cache \> L3 Cache \> RAM (Main Memory) \> Secondary Storage.
+   answer: c — 64.0 kbps  
+   explanation: Given- Maximum frequency = 3.4 kHz Sampling rate = 8 kHz = 8000 samples/s Quantization = 8 bits/sample So, PCM Bit Rate = Sampling Rate × Bits per Sample = 8000 × 8 = 64000 bits/s = 64 kbps

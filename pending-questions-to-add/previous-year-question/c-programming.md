@@ -1,17 +1,18 @@
 <!-- TOC START -->
-**Table of Contents** — 3 subtopics · 14 questions
+**Table of Contents** — 3 subtopics · 18 questions
 
 MCQ **previous-year questions** for **C Programming**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
-- [Storage Classes & Scope (10)](#storage-classes--scope-10)
-- [Pointers & Memory Allocation (3)](#pointers--memory-allocation-3)
-- [Data Types & Variables (1)](#data-types--variables-1)
+- [Storage Classes & Scope (12)](#storage-classes--scope-12)
+- [Pointers & Memory Allocation (4)](#pointers--memory-allocation-4)
+- [Data Types & Variables (2)](#data-types--variables-2)
 
 <!-- TOC END -->
 
 ---
 
-## Storage Classes & Scope (10)
+## Storage Classes & Scope (12)
+
 
 
 
@@ -106,7 +107,26 @@ MCQ **previous-year questions** for **C Programming**, transcribed from the Nipu
    answer: b — CPU register  
    explanation: CPU registers are the fastest because they are built directly inside the CPU core, allowing the processor to access data almost instantaneously. The complete speed hierarchy from fastest to slowest is exactly as follows: Registers > L1 Cache > L2 Cache > L3 Cache > RAM (Main Memory) > Secondary Storage (Hard disk/SSD).
 
-## Pointers & Memory Allocation (3)
+11. **Which type of memory is commonly used to store firmware such as the BIOS?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 808]*  
+   (a) RAM  
+   (b) Cache  
+   (c) ROM  
+   (d) Register
+
+   answer: c — ROM  
+   explanation: (a) RAM → Temporary data/program running অবস্থায় store করে; power off হলে data হারায়। (b) Cache → CPU-এর frequently used data/instructions দ্রুত access করার জন্য রাখে। (c) ROM → Firmware যেমন BIOS traditionally store করার জন্য ব্যবহৃত হয়। (d) Register → CPU-এর ভিতরে খুব অল্প পরিমাণে temporary data/instruction store করে।
+
+12. **Which of the following memories is the fastest?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 808]*  
+   (a) Hard Disk  
+   (b) RAM  
+   (c) Register  
+   (d) Cache
+
+   answer: c — Register  
+   explanation: a Hard Disk – স্থায়ীভাবে Data/Files সংরক্ষণ করে; সবচেয়ে ধীর। (b) RAM – বর্তমানে চলমান Program ও Data সাময়িকভাবে রাখে। (c) Register – CPU-এর ভিতরে থাকে এবং সবচেয়ে দ্রুতগতির Memory। (d) Cache – CPU-এর কাছাকাছি থাকা দ্রুতগতির Memory; Register-এর চেয়ে ধীর।
+
+## Pointers & Memory Allocation (4)
+
 
 
 
@@ -137,7 +157,17 @@ MCQ **previous-year questions** for **C Programming**, transcribed from the Nipu
    answer: d — free()  
    explanation: free(): Releases dynamically allocated memory. malloc(): Allocates a block of memory dynamically. calloc(): Allocates memory for multiple elements and initializes it to zero. realloc(): Changes the size of a previously allocated memory block.
 
-## Data Types & Variables (1)
+4. **Which Java keyword is used to allocate memory and create a new object?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 807]*  
+   (a) class  
+   (b) new  
+   (c) delete  
+   (d) malloc
+
+   answer: b — new  
+   explanation: a class → একটি class declare/define করতে ব্যবহৃত হয়। (b) new → নতুন object তৈরি করে এবং memory allocate করে। (c) delete → Java-তে object delete করার জন্য delete keyword নেই। (d) malloc → C/C++-এ dynamic memory allocation-এর জন্য ব্যবহৃত হয়; Java-তে নয়।
+
+## Data Types & Variables (2)
+
 
 1. **Which one of the following policies was formulated by the European Union?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 781]*  
    (a) The New Deal  
@@ -147,3 +177,12 @@ MCQ **previous-year questions** for **C Programming**, transcribed from the Nipu
 
    answer: d — The Green Deal  
    explanation: The European Green Deal is the EU's policy package for cutting net greenhouse gas emissions to zero by 2050. The New Deal was American, the Marshall Plan was American aid to Europe, and the Belt and Road Initiative is China's.
+
+2. **Which keyword is used to include classes from another package?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 806]*  
+   (a) include  
+   (b) import  
+   (c) using  
+   (d) package
+
+   answer: b — import  
+   explanation: a include → C/C++-এ header file include করতে ব্যবহৃত হয়; Java-তে নয়। (b) import → অন্য package-এর class/interface ব্যবহার করার জন্য আনা হয়। (c) using → C#-এ namespace বা C++-এ namespace ব্যবহারে দেখা যায়; Java-তে নয়। (d) package → কোনো class কোন package-এর অন্তর্ভুক্ত তা declare করে।

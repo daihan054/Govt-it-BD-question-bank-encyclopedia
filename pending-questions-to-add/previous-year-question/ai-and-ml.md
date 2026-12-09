@@ -1,5 +1,5 @@
 <!-- TOC START -->
-**Table of Contents** — 5 subtopics · 9 questions
+**Table of Contents** — 7 subtopics · 11 questions
 
 MCQ **previous-year questions** for **AI & Machine Learning**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
@@ -8,12 +8,15 @@ MCQ **previous-year questions** for **AI & Machine Learning**, transcribed from 
 - [Search & Problem Solving (1)](#search--problem-solving-1)
 - [AI Fundamentals & Languages (1)](#ai-fundamentals--languages-1)
 - [NLP, Vision & Robotics (1)](#nlp-vision--robotics-1)
+- [Intelligent Agents & Environments (1)](#intelligent-agents--environments-1)
+- [Expert Systems & Knowledge Representation (1)](#expert-systems--knowledge-representation-1)
 
 <!-- TOC END -->
 
 ---
 
 ## Neural Networks & Deep Learning (3)
+
 
 
 
@@ -45,6 +48,7 @@ MCQ **previous-year questions** for **AI & Machine Learning**, transcribed from 
    explanation: Fuzzy logic handles vague or ambiguous information by allowing degrees of truth between 0 and 1, instead of a plain yes or no, so it can reason approximately — as in “the water is fairly hot”.
 
 ## Machine Learning Concepts (3)
+
 
 
 
@@ -80,6 +84,7 @@ MCQ **previous-year questions** for **AI & Machine Learning**, transcribed from 
 
 
 
+
 1. **Hill climbing search is a?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 483]*  
    (a) Local Maxima  
    (b) Infinite loop  
@@ -90,6 +95,7 @@ MCQ **previous-year questions** for **AI & Machine Learning**, transcribed from 
    explanation: Hill climbing keeps moving to a better neighbouring state and stops when no neighbour is better, so it can settle on a local maximum rather than the global one.
 
 ## AI Fundamentals & Languages (1)
+
 
 
 
@@ -104,6 +110,7 @@ MCQ **previous-year questions** for **AI & Machine Learning**, transcribed from 
 
 ## NLP, Vision & Robotics (1)
 
+
 1. **In the Model Context Protocol, resources, and prompts to an AI the component that exposes tools, application is the:** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 775]*  
    (a) MCP server  
    (b) Vector database  
@@ -112,3 +119,25 @@ MCQ **previous-year questions** for **AI & Machine Learning**, transcribed from 
 
    answer: a — MCP server  
    explanation: In the Model Context Protocol (MCP), the MCP Server exposes tools, resources, and prompts to an AI application (MCP Client).
+
+## Intelligent Agents & Environments (1)
+
+1. **Which of the following is a type of artificial intelligence agent?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 795]*  
+   (a) Learning AI Agent  
+   (b) Simple Reflex AI Agent  
+   (c) Goal-Based AI Agent  
+   (d) All of the above
+
+   answer: d — All of the above  
+   explanation: All listed are valid AI agent types. AI agents are categorized based on how they perceive and act: ▪ \*\*Simple\*\* Reflex Agent acts based on current perception. ▪ Goal-Based Agent acts to achieve specific goals. ▪ Learning Agent improves performance through experience.
+
+## Expert Systems & Knowledge Representation (1)
+
+1. **What is the form of Fuzzy logic?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 796]*  
+   (a) Two-valued logic  
+   (b) Crisp set logic  
+   (c) Many-valued logic  
+   (d) Binary set logic
+
+   answer: c — Many-valued logic  
+   explanation: Fuzzy logic is a form of many-valued logic where truth values can be any real number between 0 and 1 (inclusive), allowing it to handle partial truths and degrees of membership rather than strict true/false conditions.

@@ -1,21 +1,24 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 22 questions
+**Table of Contents** — 9 subtopics · 30 questions
 
 MCQ **previous-year questions** for **Digital Logic Design**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
-- [Combinational Circuits (MUX, Decoder) (7)](#combinational-circuits-mux-decoder-7)
-- [Logic Gates & Universal Gates (6)](#logic-gates--universal-gates-6)
-- [Counters & Shift Registers (4)](#counters--shift-registers-4)
+- [Combinational Circuits (MUX, Decoder) (8)](#combinational-circuits-mux-decoder-8)
+- [Logic Gates & Universal Gates (7)](#logic-gates--universal-gates-7)
+- [Counters & Shift Registers (6)](#counters--shift-registers-6)
 - [Logic Families & Digital ICs (2)](#logic-families--digital-ics-2)
-- [Number Systems & Binary Arithmetic (1)](#number-systems--binary-arithmetic-1)
+- [Number Systems & Binary Arithmetic (2)](#number-systems--binary-arithmetic-2)
+- [Adders & Arithmetic Circuits (2)](#adders--arithmetic-circuits-2)
 - [Digital Logic & Number Systems (1)](#digital-logic--number-systems-1)
-- [Adders & Arithmetic Circuits (1)](#adders--arithmetic-circuits-1)
+- [Boolean Algebra & Simplification (1)](#boolean-algebra--simplification-1)
+- [Sequential Circuits (Flip-Flops) (1)](#sequential-circuits-flip-flops-1)
 
 <!-- TOC END -->
 
 ---
 
-## Combinational Circuits (MUX, Decoder) (7)
+## Combinational Circuits (MUX, Decoder) (8)
+
 
 
 
@@ -82,7 +85,17 @@ MCQ **previous-year questions** for **Digital Logic Design**, transcribed from t
    answer: b — Register  
    explanation: Registers are the small, very fast storage locations used inside both the ALU and the control unit to hold operands, results, addresses and status information while an instruction is being carried out.
 
-## Logic Gates & Universal Gates (6)
+8. **Which sequential circuit stores one bit of information?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 805]*  
+   (a) Encoder  
+   (b) Multiplexer  
+   (c) Flip-Flop  
+   (d) Decoder
+
+   answer: c — Flip-Flop  
+   explanation: a Encoder – একাধিক input-কে binary code-এ রূপান্তর করে। (b) Multiplexer (MUX) – একাধিক input থেকে একটি input নির্বাচন করে output দেয়। (c) Flip-Flop – একটি bit (0 বা 1) information store করতে পারে। (d) Decoder – Binary input-কে একাধিক output-এর নির্দিষ্ট লাইনে decode করে।
+
+## Logic Gates & Universal Gates (7)
+
 
 
 1. **In which of the following gates, the output is 1, if and only if at least one input is 1?** *[nipu bhai mcq 748]*  
@@ -139,7 +152,17 @@ MCQ **previous-year questions** for **Digital Logic Design**, transcribed from t
    answer: c — High if all of its inputs are low  
    explanation: A NOR gate is an OR followed by an inverter, so its output is high only when every input is low. If any input is high, the output is low.
 
-## Counters & Shift Registers (4)
+7. **Which of the following pairs of logic gates are widely classified as "Universal Gates" because they can replace any other logic gate?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 805]*  
+   (a) AND and OR  
+   (b) NAND and NOR  
+   (c) XOR and XNOR  
+   (d) NOT and NAND
+
+   answer: b — NAND and NOR  
+   explanation: A universal gate is a logic gate that can implement any Boolean function without needing to use any other gate type. By combining multiple NAND or NOR gates in specific arrangements, you can perfectly replicate the behaviors of all three basic logic gates: AND, OR, and NOT. ▪ NAND represents an inverted AND gate (NOT + AND). ▪ NOR represents an inverted OR gate (NOT + OR).
+
+## Counters & Shift Registers (6)
+
 
 
 
@@ -179,7 +202,26 @@ MCQ **previous-year questions** for **Digital Logic Design**, transcribed from t
    answer: c — PC  
    explanation: PC = Program Counter এটি পরবর্তী instruction-এর address ধারণ করে। ▪ PC → Next instruction address ▪ IR → Current instruction ▪ MAR → Memory address
 
+5. **Which Wireless LAN (WLAN) security standard introduced Counter Mode CBC-MAC Protocol (CCMP) with AES encryption?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 794]*  
+   (a) WEP  
+   (b) WPA  
+   (c) WPA2  
+   (d) WPS
+
+   answer: c — WPA2  
+   explanation: WEP: Uses RC4 encryption. WPA: Primarily uses TKIP with RC4. WPA2: Uses AES-CCMP. WPA3: Uses newer security mechanisms, including SAE for personal networks.
+
+6. **During which specific CPU operational phase does the Program Counter (PC) copy its contents over to the Memory Address Register (MAR)?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 808]*  
+   (a) Execution Cycle  
+   (b) Fetch Cycle  
+   (c) Decode Cycle  
+   (d) Reset Sequence
+
+   answer: b — Fetch Cycle  
+   explanation: a Execution Cycle → Decoded instruction অনুযায়ী actual operation সম্পন্ন হয়। (b) Fetch Cycle → PC-এর address MAR-এ copy হয়, তারপর সেই address থেকে instruction memory থেকে fetch করা হয়। (c) Decode Cycle → CPU fetched instruction-এর meaning/operation decode করে। (d) Reset Sequence → CPU reset হলে initial state-এ ফিরে যায় এবং execution শুরু করার জন্য প্রস্তুত হয়।
+
 ## Logic Families & Digital ICs (2)
+
 
 
 1. **Which of the following statements is wrong ?** *[nipu bhai mcq 748]*  
@@ -200,7 +242,8 @@ MCQ **previous-year questions** for **Digital Logic Design**, transcribed from t
    answer: b — C MOS ICs  
    explanation: CMOS ICs draw almost no current when they are not switching, so their power dissipation is extremely low, and they pack densely, which keeps the cost per gate low. TTL and especially ECL consume far more power.
 
-## Number Systems & Binary Arithmetic (1)
+## Number Systems & Binary Arithmetic (2)
+
 
 
 
@@ -213,7 +256,39 @@ MCQ **previous-year questions** for **Digital Logic Design**, transcribed from t
    answer: c — -128  
    explanation: In 8-bit two's complement the leading 1 marks a negative number, and 10000000 is the most negative value the format can hold, which is -128.
 
+2. **An Encoder converts:** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 806]*  
+   (a) Binary to Decimal  
+   (b) Multiple input lines into a coded output  
+   (c) Analog to Digital  
+   (d) Serial to Parallel
+
+   answer: b — Multiple input lines into a coded output  
+   explanation: a Binary to Decimal – Binary সংখ্যাকে Decimal-এ রূপান্তর করে; Encoder-এর কাজ নয়। (b) Multiple input lines into a coded output – একাধিক Input-এর মধ্যে সক্রিয় Input-কে Binary/Coded Output-এ রূপান্তর করে। (c) Analog to Digital – Analog signal-কে Digital signal-এ রূপান্তর করে; এটি ADC-এর কাজ। (d) Serial to Parallel – Serial data-কে Parallel data-তে রূপান্তর করে; এটি Serial-to-Parallel converter-এর কাজ।
+
+## Adders & Arithmetic Circuits (2)
+
+
+
+1. **Adders** *[nipu bhai mcq 750]*  
+   (a) adds 2 bits  
+   (b) is called so because a full adder involves two half-adders  
+   (c) needs two input and generates two output  
+   (d) All
+
+   answer: d — All  
+   explanation: All the statements fit adders: a half adder adds two bits, a full adder adds three bits (including the carry in) and produces two outputs, sum and carry. Hence “all” is the keyed answer.
+
+2. **A Full Adder has:** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 805]*  
+   (a) One input and one output  
+   (b) Two inputs only  
+   (c) Three inputs and two outputs  
+   (d) Four inputs
+
+   answer: c — Three inputs and two outputs  
+   explanation: A Full Adder takes three binary inputs: ▪ A (first bit) ▪ B (second bit) ▪ C-IN (carry input) and it produces two outputs: ▪ Sum (S) ▪ Carry Out (C-OUT)
+
 ## Digital Logic & Number Systems (1)
+
 
 
 1. **A combinational circuit is one in which the output depends on the** *[nipu bhai mcq 749]*  
@@ -225,14 +300,24 @@ MCQ **previous-year questions** for **Digital Logic Design**, transcribed from t
    answer: a — input combination at the time  
    explanation: In a combinational circuit the output at any moment is decided entirely by the input combination present at that moment — there is no memory of earlier inputs or outputs. Circuits that remember are sequential.
 
-## Adders & Arithmetic Circuits (1)
+## Boolean Algebra & Simplification (1)
 
+1. **In digital logic, what is the simplified output expression Y for a circuit defined by Y = AB + AB’ + A’B?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 793]*  
+   (a) A + B  
+   (b) AB  
+   (c) A’ + B  
+   (d) A xor B
 
-1. **Adders** *[nipu bhai mcq 750]*  
-   (a) adds 2 bits  
-   (b) is called so because a full adder involves two half-adders  
-   (c) needs two input and generates two output  
-   (d) All
+   answer: a — A + B  
+   explanation: Group the terms: AB + AB' = A(B + B') = A. That leaves Y = A + A'B, and A + A'B = A + B (absorption). So the circuit simplifies to a plain OR gate.
 
-   answer: d — All  
-   explanation: All the statements fit adders: a half adder adds two bits, a full adder adds three bits (including the carry in) and produces two outputs, sum and carry. Hence “all” is the keyed answer.
+## Sequential Circuits (Flip-Flops) (1)
+
+1. **In a JK flip-flop, if J = 0, K = 1 and the current state is Q = 1, what will be the next output after one clock pulse?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 795]*  
+   (a) Q will remain 1; Q' will remain 0  
+   (b) Q will toggle to 0; Q' will toggle to 1  
+   (c) Q will be reset to 0; Q' will be set to 1  
+   (d) The output will be undefined
+
+   answer: c — Q will be reset to 0; Q' will be set to 1  
+   explanation: The given problem states that J = 0, K = 1, and the current state is Q = 1. Referring to the JK flip-flop’s functional table: For J = 0 and K = 1, the flip-flop performs a Reset operation. Reset operation sets the output Q to 0 and the complementary output Q’ to 1. Thus, the next output after one clock pulse will be: Q = 0; Q’ = 1 Therefore, the correct option is: Q will be reset to 0; Q’ will be set to 1.

@@ -1,5 +1,5 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 49 questions
+**Table of Contents** — 7 subtopics · 50 questions
 
 MCQ **previous-year questions** for **Operating System**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
@@ -9,13 +9,14 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
 - [Linux/UNIX Commands & Administration (4)](#linuxunix-commands--administration-4)
 - [Process Synchronization (3)](#process-synchronization-3)
 - [File Systems & Disk Management (3)](#file-systems--disk-management-3)
-- [OS Concepts & Multiprogramming (2)](#os-concepts--multiprogramming-2)
+- [OS Concepts & Multiprogramming (3)](#os-concepts--multiprogramming-3)
 
 <!-- TOC END -->
 
 ---
 
 ## Process Management & Scheduling (15)
+
 
 
 
@@ -168,6 +169,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
 
 
 
+
 1. **________ uses disk space as an extension of RAM.** *[49th Special BCS nipu bhai mcq 569], [49th Special BCS nipu bhai mcq 582]*  
    (a) Caching  
    (b) Virtual memory  
@@ -312,6 +314,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
 
 
 
+
 1. **A system has 6 identical resources and N processes competing for them. Each process can request at most 2 resources. Which one of the following values of N could lead to a deadlock?** *[Combined Bank Officer (IT) 2024 nipu bhai mcq 583]*  
    (a) 1  
    (b) 2  
@@ -389,6 +392,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
 
 
 
+
 1. **Which command in Linux is used to change the permissions of a file?** *[Officer (IT) 2026 nipu bhai mcq 582]*  
    (a) chown  
    (b) chmod  
@@ -430,6 +434,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
 
 
 
+
 1. **If a process is executing in its critical section, then no other processes can be executing in their critical section. What is the condition called?** *[Officer (IT) 2026 nipu bhai mcq 564], [Officer (IT) 2026 nipu bhai mcq 581]*  
    (a) mutual exclusion  
    (b) race condition  
@@ -458,6 +463,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    explanation: A critical section is the part of a program where shared resources are accessed, which is why only one process may be inside it at a time.
 
 ## File Systems & Disk Management (3)
+
 
 
 
@@ -492,7 +498,8 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: c — Tree  
    explanation: A Tree is the most suitable data structure for representing a hierarchical file system because it organizes data in a parent-child relationship. For example, a file system contains: ▪ Root directory: The top-level directory. ▪ Directories (folders): Can contain subdirectories and files. ▪ Files: Stored inside directories.
 
-## OS Concepts & Multiprogramming (2)
+## OS Concepts & Multiprogramming (3)
+
 
 
 
@@ -514,3 +521,12 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
 
    answer: c — log file  
    explanation: When a process fails, the OS writes the error details to a log file, so the failure can be examined afterwards.
+
+3. **Which utility command on a Windows operating system displays the current NetBIOS over TCP/IP statistics and table?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 794]*  
+   (a) netsh  
+   (b) nbtstat  
+   (c) pathping  
+   (d) route print
+
+   answer: b — nbtstat  
+   explanation: The nbtstat command displays NetBIOS over TCP/IP (NetBT) statistics and NetBIOS name tables on Windows. ▪ netsh — Configures and displays network settings. ▪ nbtstat — Displays NetBIOS statistics and name tables. ▪ pathping — Analyzes network latency and packet loss along a route. ▪ route print — Displays the IP routing table.

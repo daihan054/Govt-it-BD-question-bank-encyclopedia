@@ -1,13 +1,13 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 25 questions
+**Table of Contents** — 7 subtopics · 31 questions
 
 MCQ **previous-year questions** for **Computer Network Security**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
 - [Cryptography (9)](#cryptography-9)
-- [Security Principles (CIA Triad) (6)](#security-principles-cia-triad-6)
-- [Malware & Security Threats (4)](#malware--security-threats-4)
+- [Security Principles (CIA Triad) (8)](#security-principles-cia-triad-8)
+- [Malware & Security Threats (5)](#malware--security-threats-5)
+- [Security Devices & Firewalls (5)](#security-devices--firewalls-5)
 - [Security Protocols (2)](#security-protocols-2)
-- [Security Devices & Firewalls (2)](#security-devices--firewalls-2)
 - [Cyber Ethics & Cyber Law (1)](#cyber-ethics--cyber-law-1)
 - [Cyber Attacks & Threats (1)](#cyber-attacks--threats-1)
 
@@ -16,6 +16,7 @@ MCQ **previous-year questions** for **Computer Network Security**, transcribed f
 ---
 
 ## Cryptography (9)
+
 
 
 
@@ -28,7 +29,7 @@ MCQ **previous-year questions** for **Computer Network Security**, transcribed f
    answer: a — Asymmetric key system uses only the private key  
    explanation: An asymmetric system always works with a key pair: the public key encrypts and the private key decrypts (or the reverse for signatures). Saying it uses only the private key is therefore false.
 
-2. **What is the primary function of Network Address Translation (NAT)?** *[Officer (IT) 2026 nipu bhai mcq 480]*  
+2. **What is the primary function of Network Address Translation (NAT)?** *[Officer (IT) 2026 nipu bhai mcq 480], [Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 810]*  
    (a) Encrypt network traffic  
    (b) Convert private IP addresses into public IP addresses  
    (c) Assign MAC addresses  
@@ -113,7 +114,8 @@ MCQ **previous-year questions** for **Computer Network Security**, transcribed f
    answer: c — SHA-256  
    explanation: SHA-256 (Secure Hash Algorithm 256-bit) → is a cryptographic hash function that converts any input into a unique, fixed-size 256-bit (32-byte) string, primarily used for data integrity. AES (Advanced Encryption Standard) → is a symmetric encryption algorithm. RSA (Rivest-Shamir-Adleman) → is an asymmetric public-key encryption and digital signature algorithm. Diffie-Hellman → a key exchange protocol, not a hash function.
 
-## Security Principles (CIA Triad) (6)
+## Security Principles (CIA Triad) (8)
+
 
 
 
@@ -126,7 +128,7 @@ MCQ **previous-year questions** for **Computer Network Security**, transcribed f
    answer: a — A security process that requires two different methods of verification  
    explanation: 2FA adds an extra defense layer by requiring two independent factors: knowledge (password), possession (phone/token), or inherence (biometrics).
 
-2. **Which of the following best describes the CIA Triad in information security?** *[Officer (IT) 2026 nipu bhai mcq 526]*  
+2. **Which of the following best describes the CIA Triad in information security?** *[Officer (IT) 2026 nipu bhai mcq 526], [Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 809]*  
    (a) Confidentiality, Integrity, Availability  
    (b) Confidentiality, Internet, Authentication  
    (c) Communication, Integrity, Access  
@@ -171,7 +173,26 @@ MCQ **previous-year questions** for **Computer Network Security**, transcribed f
    answer: b — Load balancing  
    explanation: Load balancing distributes incoming requests across multiple servers to improve performance, reliability, and availability. Suppose a website runs on three servers. Instead of sending all requests to one server, the load balancer distributes them among available servers.
 
-## Malware & Security Threats (4)
+7. **Which authorization framework is most commonly used in the hidden layers of decentralized networks?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 803]*  
+   (a) Sigmoid  
+   (b) Tech  
+   (c) ReLU  
+   (d) Softmax
+
+   answer: c — ReLU  
+   explanation: a Sigmoid – Activation function; সাধারণত binary output/probability-এর ক্ষেত্রে ব্যবহৃত হয়। (b) Tech – প্রচলিত কোনো standard activation function নয়। (c) Relu – Rectified Linear Unit; Neural Network-এর hidden layers-এ বহুল ব্যবহৃত activation function। (d) Softmax – সাধারণত multi-class classification-এর output layer-এ ব্যবহৃত হয়।
+
+8. **Which of the following is an example of "something you are" in authentication?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 809]*  
+   (a) Password  
+   (b) Smart Card  
+   (c) Fingerprint  
+   (d) PIN
+
+   answer: c — Fingerprint  
+   explanation: c \*\*Something you are:\*\* This refers to unique physical or biological characteristics (biometrics). A \*\*fingerprint\*\* is an inherent physical trait unique to you, making it a perfect example of this factor. Other examples include facial recognition, iris scans, and voice patterns. \*\*(a) Password: "something you know"\*\* \*\*(b) Smart Card: "something you have"\*\* \*\*(d) PIN: "something you know"\*\*
+
+## Malware & Security Threats (5)
+
 
 
 
@@ -211,29 +232,17 @@ MCQ **previous-year questions** for **Computer Network Security**, transcribed f
    answer: b — Verify that the software is from a trusted source.  
    explanation: Before installing anything on a bank computer, confirm it comes from a trusted, verified source - that is what keeps trojaned installers out. Disabling the firewall or antivirus only widens the hole.
 
-## Security Protocols (2)
+5. **Which phase of Incident Response removes malware from infected systems?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 809]*  
+   (a) Preparation  
+   (b) Containment  
+   (c) Eradication  
+   (d) Recovery
 
+   answer: c — Eradication  
+   explanation: The \*\*Eradication\*\* phase of incident response removes malware and other threats from infected systems.
 
+## Security Devices & Firewalls (5)
 
-1. **Which of the following statements is false for SSL?** *[Senior Officer (IT) 2021 nipu bhai mcq 479]*  
-   (a) Secure Sockets Layer (SSL) is a security protocol that provides privacy, authentication, and integrity to Internet communications  
-   (b) SSL evolved into Transport Layer Security (TLS)  
-   (c) SSL's final version was SSL 4.0  
-   (d) None of the above statements is false
-
-   answer: c — SSL's final version was SSL 4.0  
-   explanation: SSL never reached a version 4.0 - it stopped at SSL 3.0 and was then replaced by TLS. The other statements about what SSL provides and how it became TLS are correct.
-
-2. **Which of the items listed below is the least strong security protocol?** *[Combined Bank Officer (IT) 2024 nipu bhai mcq 482]*  
-   (a) SFTP  
-   (b) SMTP  
-   (c) SSL  
-   (d) HTTPS
-
-   answer: b — SMTP  
-   explanation: SMTP as originally defined sends mail in clear text with no encryption or authentication, so it is the weakest of the four. SFTP, SSL and HTTPS all encrypt what they carry.
-
-## Security Devices & Firewalls (2)
 
 
 
@@ -255,7 +264,58 @@ MCQ **previous-year questions** for **Computer Network Security**, transcribed f
    answer: c — Aircrack-ng  
    explanation: Aircrack-ng is a suite of tools used to assess Wi-Fi network security. It can analyze wireless traffic and test the security of supported Wi-Fi encryption mechanisms. | Tool | Primary purpose | |---|---| | Wireshark | Capturing and analyzing network packets | | Nessus | Vulnerability scanning | | Aircrack-ng | Wireless network security testing and Wi-Fi key auditing | | Snort | Network Intrusion Detection and Prevention (IDS/IPS) |
 
+3. **Firewall examines each ______ that are entering or leaving the internal network.** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 792]*  
+   (a) emails users  
+   (b) updates  
+   (c) connections  
+   (d) data packets
+
+   answer: d — data packets  
+   explanation: Firewalls examines each data packets that are entering or leaving the internal network which ultimately prevents unauthorized access.
+
+4. **Which network security component is designed to passively monitor traffic and alert administrators to suspicious patterns without dropping packets inline?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 792]*  
+   (a) Stateful Firewall  
+   (b) Intrusion Prevention System (IPS)  
+   (c) Proxy Server  
+   (d) Intrusion Detection System (IDS)
+
+   answer: d — Intrusion Detection System (IDS)  
+   explanation: An \*\*Intrusion Detection System (IDS)\*\* is designed to passively monitor network traffic and alert administrators to suspicious patterns without dropping packets inline.
+
+5. **What is the main purpose of Network Address Translation (NAT) in modern networking?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 794]*  
+   (a) Encrypting data packets in transit  
+   (b) Conserving public IPv4 addresses by mapping private IPs to public IPs  
+   (c) Automatically assigning IP addresses to end devices  
+   (d) Translating domain names into IP addresses
+
+   answer: b — Conserving public IPv4 addresses by mapping private IPs to public IPs  
+   explanation: Network Address Translation (NAT) translates private IP addresses into public IP addresses, allowing multiple devices on a private network to share a public IPv4 address.
+
+## Security Protocols (2)
+
+
+
+
+1. **Which of the following statements is false for SSL?** *[Senior Officer (IT) 2021 nipu bhai mcq 479]*  
+   (a) Secure Sockets Layer (SSL) is a security protocol that provides privacy, authentication, and integrity to Internet communications  
+   (b) SSL evolved into Transport Layer Security (TLS)  
+   (c) SSL's final version was SSL 4.0  
+   (d) None of the above statements is false
+
+   answer: c — SSL's final version was SSL 4.0  
+   explanation: SSL never reached a version 4.0 - it stopped at SSL 3.0 and was then replaced by TLS. The other statements about what SSL provides and how it became TLS are correct.
+
+2. **Which of the items listed below is the least strong security protocol?** *[Combined Bank Officer (IT) 2024 nipu bhai mcq 482]*  
+   (a) SFTP  
+   (b) SMTP  
+   (c) SSL  
+   (d) HTTPS
+
+   answer: b — SMTP  
+   explanation: SMTP as originally defined sends mail in clear text with no encryption or authentication, so it is the weakest of the four. SFTP, SSL and HTTPS all encrypt what they carry.
+
 ## Cyber Ethics & Cyber Law (1)
+
 
 
 
@@ -269,6 +329,7 @@ MCQ **previous-year questions** for **Computer Network Security**, transcribed f
    explanation: Cyber ethics studies right and wrong conduct in the digital world. Cyber law is the legislation, cyber safety is personal protection and cyber security is the technical defence.
 
 ## Cyber Attacks & Threats (1)
+
 
 1. **Which attack tricks a browser into sending an authenticated request?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 786]*  
    (a) XSS  

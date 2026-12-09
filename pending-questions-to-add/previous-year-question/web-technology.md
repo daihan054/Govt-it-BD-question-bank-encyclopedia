@@ -1,17 +1,19 @@
 <!-- TOC START -->
-**Table of Contents** — 3 subtopics · 11 questions
+**Table of Contents** — 4 subtopics · 17 questions
 
 MCQ **previous-year questions** for **Web Technology**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
-- [HTML, XML & Web Fundamentals (7)](#html-xml--web-fundamentals-7)
+- [HTML, XML & Web Fundamentals (11)](#html-xml--web-fundamentals-11)
+- [Web Servers & CMS (3)](#web-servers--cms-3)
 - [HTTP & Status Codes (2)](#http--status-codes-2)
-- [Web Servers & CMS (2)](#web-servers--cms-2)
+- [CSS & Styling (1)](#css--styling-1)
 
 <!-- TOC END -->
 
 ---
 
-## HTML, XML & Web Fundamentals (7)
+## HTML, XML & Web Fundamentals (11)
+
 
 
 1. **HTML stands for?** *[nipu bhai mcq 752]*  
@@ -77,7 +79,74 @@ MCQ **previous-year questions** for **Web Technology**, transcribed from the Nip
    answer: b — Document Object Model  
    explanation: DOM stands for Document Object Model: the browser's tree-shaped representation of a page, in which every element is an object that scripts can read and change, so the page updates without reloading.
 
+8. **What does a WebSocket connection support?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 791]*  
+   (a) One-way file storage  
+   (b) Persistent two-way communication  
+   (c) Static HTML only  
+   (d) IP address allocation
+
+   answer: b — Persistent two-way communication  
+   explanation: \*\*WebSocket\*\* enables persistent, full-duplex communication between a client and a server over a single connection, allowing both sides to send and receive data in real time.
+
+9. **What does the acronym "HTTP" stand for in computing and networking?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 798]*  
+   (a) Hyper Text Transfer Protocol  
+   (b) High Transfer Text Protocol  
+   (c) Hyperlink Transfer Technology Protocol  
+   (d) Hyper Text Transmission Process
+
+   answer: a — Hyper Text Transfer Protocol  
+   explanation: HTTP stands for Hyper Text Transfer Protocol — the application-layer protocol a browser uses to request web pages from a server.
+
+10. **Which markup language is primarily used to create the structure of a web page?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 807]*  
+   (a) CSS  
+   (b) JavaScript  
+   (c) HTML  
+   (d) PHP
+
+   answer: c — HTML  
+   explanation: a CSS – Web page-এর design, color, font ও layout নিয়ন্ত্রণ করে। (b) JavaScript – Web page-এ interactivity ও dynamic behavior যোগ করে। (c) HTML – Web page-এর structure বা কাঠামো তৈরি করে। (d) PHP – মূলত server-side scripting ও dynamic web application তৈরিতে ব্যবহৃত হয়।
+
+11. **Which HTML tag is used to create a hyperlink (link) to another web page?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 807]*  
+   (a) \<img>  
+   (b) \<a>  
+   (c) \<link>  
+   (d) \<href>
+
+   answer: b — \<a>  
+   explanation: a \<img> – Web page-এ image বা ছবি দেখাতে ব্যবহৃত হয়। (b) \<a> – Hyperlink তৈরি করতে ব্যবহৃত হয়। (c) \<link> – External resource, যেমন CSS file, HTML-এর সাথে যুক্ত করতে ব্যবহৃত হয়। (d) \<href> – এটি কোনো HTML tag নয়; যৎবত হলো attribute, যা link-এর URL নির্ধারণ করে।
+
+## Web Servers & CMS (3)
+
+
+1. **Which protocol resolves domain names to IP addresses?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 772]*  
+   (a) DHCP  
+   (b) DNS  
+   (c) ARP  
+   (d) NAT
+
+   answer: b — DNS  
+   explanation: DNS (Domain Name System) translates human-readable domain names into IP addresses. When you enter a website name in your browser, DNS helps find the corresponding IP address so your device can communicate with the web server.
+
+2. **Which server commonly serves web pages and acts as a reverse proxy?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 790]*  
+   (a) MySQL  
+   (b) Nginx  
+   (c) DHCP  
+   (d) Redis
+
+   answer: b — Nginx  
+   explanation: \*\*Nginx\*\* is widely used to serve static web content and standard web pages and act as a reverse proxy, forwarding client requests to backend servers.
+
+3. **An engineer needs to configure an access list (ACL) to block standard web traffic (HTTP) targeting a specific web server host at 172.16.1.50. Which statement represents a valid extended ACL rule syntax?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 795]*  
+   (a) access-list 10 deny host 172.16.1.50 eq 80  
+   (b) access-list 101 deny tep any host 172.16.1.50 eq 80  
+   (c) access-list 101 block http host 172.16.1.50  
+   (d) access-list 10 deny tcp host 172.16.1.50 any port 80
+
+   answer: b — access-list 101 deny tep any host 172.16.1.50 eq 80  
+   explanation: The valid extended ACL rule is: \*\*access-list 101 deny tcp any host 172.16.1.50 eq 80\*\* 101 — Extended ACL number. deny — Blocks matching traffic tcp — Specifies TCP traffic any — Matches traffic from any source. host 172.16.1.50 — Specifies the destination web server. eq 80 — Matches destination port 80 (HTTP).
+
 ## HTTP & Status Codes (2)
+
 
 
 1. **Match List-I with List-II** *[nipu bhai mcq 759]*  
@@ -111,22 +180,13 @@ MCQ **previous-year questions** for **Web Technology**, transcribed from the Nip
    answer: b — 201  
    explanation: 201: Created status code indicates that a POST request was successful and a new resource was created on the server. 200 OK: The request was successful. 301 Moved Permanently: The requested resource has permanently moved to another URL. 401 Unauthorized: Authentication is required or the provided credentials are invalid.
 
-## Web Servers & CMS (2)
+## CSS & Styling (1)
 
-1. **Which protocol resolves domain names to IP addresses?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 772]*  
-   (a) DHCP  
-   (b) DNS  
-   (c) ARP  
-   (d) NAT
+1. **Which technology supports remote procedure calls with strongly service contracts?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 791]*  
+   (a) CSS  
+   (b) gRPC  
+   (c) SMTP  
+   (d) FTP
 
-   answer: b — DNS  
-   explanation: DNS (Domain Name System) translates human-readable domain names into IP addresses. When you enter a website name in your browser, DNS helps find the corresponding IP address so your device can communicate with the web server.
-
-2. **Which server commonly serves web pages and acts as a reverse proxy?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 790]*  
-   (a) MySQL  
-   (b) Nginx  
-   (c) DHCP  
-   (d) Redis
-
-   answer: b — Nginx  
-   explanation: \*\*Nginx\*\* is widely used to serve static web content and standard web pages and act as a reverse proxy, forwarding client requests to backend servers.
+   answer: b — gRPC  
+   explanation: \*\*gRPC\*\* is a high-performance Remote Procedure Call (RPC) framework that uses strongly defined service contracts, typically specified with Protocol Buffers (Protobuf), to enable efficient communication between services.

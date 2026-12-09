@@ -1,19 +1,19 @@
 <!-- TOC START -->
-**Table of Contents** — 14 subtopics · 106 questions
+**Table of Contents** — 14 subtopics · 125 questions
 
 MCQ **previous-year questions** for **Computer Networks**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
-- [Application Layer Protocols (24)](#application-layer-protocols-24)
-- [OSI & TCP-IP Model (23)](#osi--tcp-ip-model-23)
-- [Network Devices & Configuration (16)](#network-devices--configuration-16)
-- [Subnetting & IP Addressing (13)](#subnetting--ip-addressing-13)
-- [Network Types & Topology (6)](#network-types--topology-6)
-- [Networking Fundamentals & Terminology (4)](#networking-fundamentals--terminology-4)
-- [Multiplexing & Data Rate (4)](#multiplexing--data-rate-4)
+- [Application Layer Protocols (26)](#application-layer-protocols-26)
+- [OSI & TCP-IP Model (26)](#osi--tcp-ip-model-26)
+- [Network Devices & Configuration (19)](#network-devices--configuration-19)
+- [Subnetting & IP Addressing (18)](#subnetting--ip-addressing-18)
+- [Network Types & Topology (7)](#network-types--topology-7)
+- [Multiplexing & Data Rate (6)](#multiplexing--data-rate-6)
+- [Networking Fundamentals & Terminology (5)](#networking-fundamentals--terminology-5)
+- [Routing Protocols (5)](#routing-protocols-5)
 - [Physical Layer & Transmission Media (4)](#physical-layer--transmission-media-4)
-- [Routing Protocols (4)](#routing-protocols-4)
 - [LAN Technologies & Media Access (3)](#lan-technologies--media-access-3)
-- [IPv6 Addressing (2)](#ipv6-addressing-2)
+- [IPv6 Addressing (3)](#ipv6-addressing-3)
 - [Switching Techniques (1)](#switching-techniques-1)
 - [Wireless & Mobile Communication (1)](#wireless--mobile-communication-1)
 - [Error Detection & Correction (1)](#error-detection--correction-1)
@@ -22,7 +22,8 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
 
 ---
 
-## Application Layer Protocols (24)
+## Application Layer Protocols (26)
+
 
 
 
@@ -36,7 +37,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    answer: c — DNS  
    explanation: DNS (Domain Name System) turns a domain name such as example.com into the IP address of the machine serving it. HTTP carries web pages, SMTP sends mail and Telnet opens a remote terminal session, so none of them does name-to-IP mapping.
 
-2. **A bank employee uses Microsoft Outlook to receive emails. Which protocol downloads emails to the local computer and usually removes them from the mail server?** *[Officer (IT) 2026 nipu bhai mcq 451], [Officer (IT) 2026 nipu bhai mcq 480]*  
+2. **A bank employee uses Microsoft Outlook to receive emails. Which protocol downloads emails to the local computer and usually removes them from the mail server?** *[Officer (IT) 2026 nipu bhai mcq 451], [Officer (IT) 2026 nipu bhai mcq 480], [Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 801]*  
    (a) SMTP  
    (b) IMAP  
    (c) POP3  
@@ -243,7 +244,26 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    answer: b — Only HTTP (TCP port 80) traffic involving host 192.168.1.100 on interface eth0, with IP resolution disabled  
    explanation: ▪ -i eth0: Captures packets on the eth0 network interface. ▪ -n: Disables address and port name resolution, displaying numeric values. ▪ tcp port 80: Matches TCP packets with source or destination port 80. ▪ host 192.168.1.100: Matches packets to or from the specified host. Therefore, the command captures TCP port 80 traffic involving 192.168.1.100 on interface eth0, without resolving IP addresses to hostnames.
 
-## OSI & TCP-IP Model (23)
+25. **What is the standard port number used by Secure Shell (SSH) for encrypted remote access?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 794]*  
+   (a) Port 20  
+   (b) Port 22  
+   (c) Port 25  
+   (d) Port 443
+
+   answer: b — Port 22  
+   explanation: SSH uses TCP port 22 for encrypted remote login and file transfer. Port 20 is FTP data, 25 is SMTP and 443 is HTTPS.
+
+26. **What is the full form of DHCP?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 797]*  
+   (a) Dynamic Host Configuration Protocol  
+   (b) Digital Host Configuration Protocol  
+   (c) Dynamic Hardware Communication Protocol  
+   (d) Data Host Communication Process
+
+   answer: a — Dynamic Host Configuration Protocol  
+   explanation: DHCP stands for Dynamic Host Configuration Protocol. It hands out IP addresses, subnet masks, gateways and DNS servers to hosts automatically, so nothing has to be typed in by hand.
+
+## OSI & TCP-IP Model (26)
+
 
 
 
@@ -455,7 +475,35 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    answer: c — Network error reporting and diagnostic messaging  
    explanation: ICMP (Internet Control Message Protocol) used for network diagnostics and error reporting (such as ping) at the Network Layer.
 
-## Network Devices & Configuration (16)
+24. **Which command-line tool provides active socket connections, listening ports, and routing tables on Linux/Windows hosts?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 792]*  
+   (a) dig  
+   (b) ipconfig  
+   (c) netstat  
+   (d) arp
+
+   answer: c — netstat  
+   explanation: | Command | Primary Function | Layer (OSI) | Primary OS | |---|---|---|---| | dig | Queries Domain Name System (DNS) servers for records | Application | Linux / macOS | | ipconfig | Displays and manages local TCP/IP configurations | Network | Windows | | netstat | Displays active connections, listening ports, and routing tables | Transport / Network | Windows / Linux / macOS | | arp | Displays and modifies the local IP-to-MAC address mappings | Data Link | Windows / Linux / macOS |
+
+25. **An administrator executes a packet capture using Wireshark and notices TCP flags set to SYN followed by SYN-ACK, but the client repeatedly sends RST instead of ACK. What condition does this pattern most strongly indicate?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 793]*  
+   (a) Normal 3-way TCP handshake completion  
+   (b) Port scanning or host discovery activity  
+   (c) DNS cache poisoning attack  
+   (d) Maximum Transmission Unit (MTU) path discovery
+
+   answer: b — Port scanning or host discovery activity  
+   explanation: In a TCP handshake, the client normally responds to the server’s SYN-ACK with an ACK. If the client instead sends an RST (Reset), it indicates that the connection is being rejected or aborted. This behavior can occur during port scanning or host discovery, where probes elicit responses but connections are not completed. However, an RST alone does not prove scanning; other client or application conditions can cause it too.
+
+26. **Which layer of the TCP/IP model corresponds to the combined Data Link and Physical layers of the OSI model?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 794]*  
+   (a) Internet Layer  
+   (b) Network Access Layer  
+   (c) Transport Layer  
+   (d) Application Layer
+
+   answer: b — Network Access Layer  
+   explanation: The TCP/IP model's Network Access (link) layer does the work of both the OSI Data Link and Physical layers — framing, MAC addressing and the actual transmission of bits.
+
+## Network Devices & Configuration (19)
+
 
 
 
@@ -478,7 +526,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    answer: b — Router  
    explanation: Hub → A hub forwards all incoming traffic to all ports, so it sends broadcast traffic to every connected device. Switch → Sends traffic only to the specific destination port (unicast), but can forward broadcasts within a LAN. Router → Does not forward broadcasts between networks. RJ45 → Connector, not a network device.
 
-3. **Which command is used to find the MAC (Physical) address of a computer in Windows?** *[Officer (IT) 2026 nipu bhai mcq 480]*  
+3. **Which command is used to find the MAC (Physical) address of a computer in Windows?** *[Officer (IT) 2026 nipu bhai mcq 480], [Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 804]*  
    (a) ping  
    (b) tracert  
    (c) ipconfig /all  
@@ -621,7 +669,35 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    answer: b — PoE switch  
    explanation: A Power over Ethernet (PoE) switch sends both electrical power and network data simultaneously through a single Ethernet cable to powered devices like IP cameras, VoIP phones, and wireless access points.
 
-## Subnetting & IP Addressing (13)
+17. **Which switching technology breaks loops in Ethernet networks at Layer 2?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 792]*  
+   (a) Border Gateway Protocol (BGP)  
+   (b) Spanning Tree Protocol (STP)  
+   (c) Open Shortest Path Find (OSPF)  
+   (d) Virtual Local Area Network (VLAN)
+
+   answer: b — Spanning Tree Protocol (STP)  
+   explanation: \*\*STP\*\* prevents Layer 2 loops in Ethernet networks by blocking redundant paths while keeping backup paths available. This helps prevent broadcast storms and duplicate frames.
+
+18. **Which Windows keyboard shortcut is used to switch between display modes (Duplicate, Extend, or Second screen only) when connecting a laptop to a projector?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 804]*  
+   (a) Windows + P  
+   (b) Windows + D  
+   (c) Windows + L  
+   (d) Windows + R
+
+   answer: a — Windows + P  
+   explanation: a Win + P → Project/Display mode পরিবর্তন করে (Duplicate, Extend, Second screen only) (b) Win + D → Desktop দেখায়/লুকায় (সব window minimize/restore) (c) Win + L → Computer Lock করে (d) Win + R → Run dialog box খুলে
+
+19. **Which network device connects multiple computers within a Local Area Network?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 804]*  
+   (a) Modem  
+   (b) Switch  
+   (c) Scanner  
+   (d) Printer
+
+   answer: b — Switch  
+   explanation: a Modem → Internet connection-এর জন্য digital ↔ analog signal conversion করে। (b) Switch → GKB LAN-এর একাধিক computer/device-কে সংযুক্ত করে। (c) Scanner → Paper/document-এর image বা text digital form-এ convert করে। (d) Printer → Digital document-এর hard copy তৈরি করে।
+
+## Subnetting & IP Addressing (18)
+
 
 
 
@@ -743,7 +819,53 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    answer: b — /etc/hosts  
    explanation: /etc/hosts → file stores static mappings between IP addresses and hostnames on a Linux system. The system checks this file before querying any external DNS server. /etc/resolv.conf → Lists the IP addresses of the DNS servers your system uses to look up external domains. /etc/network/interfaces — Configures network interfaces on systems that use this file. /etc/nsswitch.conf — Defines the order in which the system checks sources for information, such as hostname resolution.
 
-## Network Types & Topology (6)
+14. **What is the default subnet mask for a Class B IPv4 network?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 792]*  
+   (a) 255.0.0.0  
+   (b) 255.255.0.0  
+   (c) 255.255.255.0  
+   (d) 255.255.255.240
+
+   answer: b — 255.255.0.0  
+   explanation: The default subnet masks and CIDR notations for IPv4 network classes are: Class A: 255.0.0.0 (/8) Class B: 255.255.0.0 (/16) Class C: 255.255.255.0 (/24)
+
+15. **What is the maximum number of unable host addresses in in IPv4 subnet with a mask of /27?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 792]*  
+   (a) 14  
+   (b) 30  
+   (c) 32  
+   (d) 62
+
+   answer: b — 30  
+   explanation: A /27 mask leaves 5 host bits, so the subnet holds 2⁵ = 32 addresses. One is the network address and one is the broadcast address, so 32 − 2 = 30 addresses are usable by hosts.
+
+16. **You need to subnet the 10.1.0.0/16 network into small subnets that can support at least 5 host interfaces per point-to-point link or small segment with minimal wasted IP addresses. Which subnet mask offers the maximum efficiency?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 793]*  
+   (a) /28  
+   (b) /29  
+   (c) /30  
+   (d) /31
+
+   answer: b — /29  
+   explanation: Prefix length = 32 – 3 = 29 Therefore, the subnet mask is 255.255.255.248 (/29).
+
+17. **A network administrator splits the network 172.16.0.0/24 into subnets of /28 how many total subnets are created, and how many usable host?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 795]*  
+   (a) Total subnets: 16, Usable hosts per subnet: 14  
+   (b) Total subnets: 32, Usable hosts per subnet: 30  
+   (c) Total subnets: 8, Usable hosts per subnet: 6  
+   (d) Total subnets: 64, Usable hosts per subnet: 62
+
+   answer: a — Total subnets: 16, Usable hosts per subnet: 14  
+   explanation: Number of subnets = $2^{\text{new prefix}-\text{original prefix}} = 2^{28-24} = 2^4 = 16$ Host bits: 32 – 28 = 4 Total addresses per subnet: $2^4 = 16$
+
+18. **Which technique allows subnets of different sizes within the same network?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 810]*  
+   (a) NAT  
+   (b) VLSM  
+   (c) VLAN  
+   (d) STP
+
+   answer: b — VLSM  
+   explanation: \*\*Variable Length Subnet Mask (VLSM)\*\* allows subnets of different sizes within the same network.
+
+## Network Types & Topology (7)
+
 
 
 
@@ -802,48 +924,17 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    answer: c — Star Topology  
    explanation: Star Topology connects all nodes to a central device (such as a switch or hub), where a single cable failure affects only that node in the other hand all nodes share a single central backbone cable in bus topology. If that main cable breaks, the entire network fails.
 
-## Networking Fundamentals & Terminology (4)
+7. **A man walking at a speed of 5 km/hr crosses a bridge in 15 minutes. What is the length of the bridge?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 800]*  
+   (a) 1000 meters  
+   (b) 1250 meters  
+   (c) 1500 meters  
+   (d) 1750 meters
 
+   answer: b — 1250 meters  
+   explanation: 1hr = 60min In 60 min, a man can cross = 5000m (5km) In 15 min, a man can cross = $\frac{5000 \times 15}{60}$ m = 1250m
 
+## Multiplexing & Data Rate (6)
 
-
-1. **In a network, the response and transit time is used to assess —** *[Combined Bank Officer (IT) 2024 nipu bhai mcq 482]*  
-   (a) Reliability  
-   (b) Longevity  
-   (c) Performance  
-   (d) Security
-
-   answer: c — Performance  
-   explanation: Response time and transit time are measures of how quickly the network does its work, so they assess performance. Reliability is about failure and recovery, and security is about protecting the data.
-
-2. **Congestion control occur in which layer** *[BPSC Assistant Network Engineer 2019 nipu bhai mcq 485]*  
-   (a) Physical  
-   (b) data link  
-   (c) Network  
-   (d) Transport
-
-   answer: d — Transport  
-   explanation: Congestion control is handled at the transport layer, where TCP watches for loss and shrinks its sending window. The network layer only forwards packets.
-
-3. **What are computer crimes conducted using the Internet called?** *[Senior Officer (IT) 2026 nipu bhai mcq 526]*  
-   (a) Cyber Crimes  
-   (b) Computer Hardware Crimes  
-   (c) Software Errors  
-   (d) Network Maintenance
-
-   answer: a — Cyber Crimes  
-   explanation: Crimes committed over the internet are called cyber crimes - fraud, hacking, identity theft and the rest.
-
-4. **For a memory system, the cycle time is** *[nipu bhai mcq 750]*  
-   (a) Same as the access time  
-   (b) Longer than the access time  
-   (c) Shorter than the access time  
-   (d) multiple of the access time
-
-   answer: b — Longer than the access time  
-   explanation: For Memory Access Cycle time=Latency time + Transfer Time Latency time is overhead of finding the right memory location and preparing to access it Transfer Time = Time required to transfer the data. Hence cycle time is longer than access time .
-
-## Multiplexing & Data Rate (4)
 
 
 
@@ -884,48 +975,77 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    answer: c — Half-duplex  
    explanation: | Mode | Communication | |---|---| | Simplex | One direction only | | Half-duplex | Both directions, one at a time | | Full-duplex | Both directions simultaneously | Example of half-duplex: Walkie-talkie.
 
-## Physical Layer & Transmission Media (4)
+5. **If a channel has a bandwidth of 3 MHz and a Signal-to-Noise Ratio (SNR) of 31 (or approximately 15 dB), what is the theoretical maximum channel capacity according to Shannon's Capacity Theorem?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 793]*  
+   (a) 3 Mbps  
+   (b) 12 Mbps  
+   (c) 15 Mbps  
+   (d) 30 Mbps
+
+   answer: c — 15 Mbps  
+   explanation: Given, Bandwidth, B = 3MHz = $3 \times 10^6$ Hz Signal-to-Noise Ratio, SNR = 31 Substitute the values into the formula: $C = B \log_2(1 + SNR)$ $C = 3 \times 10^6 \log_2(1 + 31)$ $C = 3 \times 10^6 \log_2(32)$ Since, $\log_2(32) = 5$, $C = 3 \times 10^6 \times 5$ $C = 15 \times 10^6$ bps = 15 Mbps
+
+6. **Which video compression standard is widely used in modern surveillance systems?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 810]*  
+   (a) MPEG-1  
+   (b) BMP  
+   (c) TIFF  
+   (d) H.265 (HEVC)
+
+   answer: d — H.265 (HEVC)  
+   explanation: Modern surveillance systems rely on efficient video compression to store and transmit high-quality footage while minimizing bandwidth and storage use. ▪ \*\*H.265 (HEVC)\*\* – High Efficiency Video Coding – is the \*\*most widely used\*\* standard today. It offers about \*\*50% better compression\*\* than H.264 while maintaining similar visual quality. ▪ \*\*MPEG-1\*\* is outdated, and \*\*BMP\*\* and \*\*TIFF\*\* are image formats, not video compression standards.
+
+## Networking Fundamentals & Terminology (5)
 
 
 
 
-1. **Which cable is commonly used for analog CCTV cameras?** *[Officer (IT) 2026 nipu bhai mcq 480]*  
-   (a) Coaxial Cable  
-   (b) Fiber Optic Cable  
-   (c) HDMI Cable  
-   (d) SATA Cable
 
-   answer: a — Coaxial Cable  
-   explanation: Analog CCTV cameras are wired with coaxial cable, which carries the video signal well over long runs. Fiber is used for high-speed data links, HDMI for short display cables and SATA for internal drives.
+1. **In a network, the response and transit time is used to assess —** *[Combined Bank Officer (IT) 2024 nipu bhai mcq 482]*  
+   (a) Reliability  
+   (b) Longevity  
+   (c) Performance  
+   (d) Security
 
-2. **Which of the following is a guided transmission medium?** *[49th BCS nipu bhai mcq 481]*  
-   (a) Radiowave  
-   (b) Microwave  
-   (c) Coaxial Cable  
-   (d) Infrared
+   answer: c — Performance  
+   explanation: Response time and transit time are measures of how quickly the network does its work, so they assess performance. Reliability is about failure and recovery, and security is about protecting the data.
 
-   answer: c — Coaxial Cable  
-   explanation: Transmission media are of two types: Guided (wired) – signal travels through a physical path Types: i. Twisted pair(frequency 0 to 3.5 khz), ii. Coaxial and iii. Optical fiber cable Unguided (wireless) – signal travels through air Types: i. Radio wave: Unidirectional transmission. example: Radio, TV (frequency 1 khz to 1 Ghz)), ii. Microwave: Omnidirectional transmission example: Cellular network(Frequency 1 Ghz to 100 Ghz), iii. Infrared: Speedy and data transmitted between shorter distance.(Frequency 100 ghz-300 ghz) Therefore, Coaxial Cable is guided.
+2. **Congestion control occur in which layer** *[BPSC Assistant Network Engineer 2019 nipu bhai mcq 485]*  
+   (a) Physical  
+   (b) data link  
+   (c) Network  
+   (d) Transport
 
-3. **A company wants to connect desktop computers to an Ethernet switch using inexpensive twisted-pair cables without shielding. Which cable is most appropriate?** *[nipu bhai mcq 757]*  
-   (a) STP  
-   (b) UTP  
-   (c) Coaxial cable only  
-   (d) Fiber only
+   answer: d — Transport  
+   explanation: Congestion control is handled at the transport layer, where TCP watches for loss and shrinks its sending window. The network layer only forwards packets.
 
-   answer: b — UTP  
-   explanation: UTP = Unshielded Twisted Pair; It is widely used in Ethernet LANs. UTP → Unshielded Twisted Pair STP → Shielded Twisted Pair The twisting helps reduce electromagnetic interference and crosstalk.
+3. **What are computer crimes conducted using the Internet called?** *[Senior Officer (IT) 2026 nipu bhai mcq 526]*  
+   (a) Cyber Crimes  
+   (b) Computer Hardware Crimes  
+   (c) Software Errors  
+   (d) Network Maintenance
 
-4. **What is the minimum segment length for a 1000BASE-T Ethernet connection using standard Category 6 (Cat6) twisted-pair copper cable?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 784]*  
-   (a) 50 meters  
-   (b) 100 meters  
-   (c) 185 meters  
-   (d) 500 meters
+   answer: a — Cyber Crimes  
+   explanation: Crimes committed over the internet are called cyber crimes - fraud, hacking, identity theft and the rest.
 
-   answer: b — 100 meters  
-   explanation: In 10/100/1000BASE-T applications, the maximum cable distance of a Cat 6 cable is 100 meters or 328 feet.
+4. **For a memory system, the cycle time is** *[nipu bhai mcq 750]*  
+   (a) Same as the access time  
+   (b) Longer than the access time  
+   (c) Shorter than the access time  
+   (d) multiple of the access time
 
-## Routing Protocols (4)
+   answer: b — Longer than the access time  
+   explanation: For Memory Access Cycle time=Latency time + Transfer Time Latency time is overhead of finding the right memory location and preparing to access it Transfer Time = Time required to transfer the data. Hence cycle time is longer than access time .
+
+5. **What is a key characteristic of microservices?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 791]*  
+   (a) Single executable for all functions  
+   (b) Independent deployment  
+   (c) One shared process  
+   (d) No network communication
+
+   answer: b — Independent deployment  
+   explanation: \*\*Microservices\*\* are small, loosely coupled services that can be developed, deployed, and scaled independently of one another. Each service typically handles a specific business function.
+
+## Routing Protocols (5)
+
 
 
 
@@ -966,7 +1086,59 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    answer: b — OSPF  
    explanation: OSPF (Open Shortest Path First) is a link-state protocol that finds the shortest path using the Dijkstra algorithm.
 
+5. **The outcome of Dijkstra’s calculation is used to populate the ______** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 791]*  
+   (a) Topology table  
+   (b) Routing table  
+   (c) Neighbor table  
+   (d) Adjacency table
+
+   answer: b — Routing table  
+   explanation: The outcome of Djikstra’s calculation is the main source of entries in the routing table as it is the algorithm that is used to find the shortest path in OSPF. The calculations are done after receiving every new LSU.
+
+## Physical Layer & Transmission Media (4)
+
+
+
+
+
+1. **Which cable is commonly used for analog CCTV cameras?** *[Officer (IT) 2026 nipu bhai mcq 480], [Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 810]*  
+   (a) Coaxial Cable  
+   (b) Fiber Optic Cable  
+   (c) HDMI Cable  
+   (d) SATA Cable
+
+   answer: a — Coaxial Cable  
+   explanation: Analog CCTV cameras are wired with coaxial cable, which carries the video signal well over long runs. Fiber is used for high-speed data links, HDMI for short display cables and SATA for internal drives.
+
+2. **Which of the following is a guided transmission medium?** *[49th BCS nipu bhai mcq 481]*  
+   (a) Radiowave  
+   (b) Microwave  
+   (c) Coaxial Cable  
+   (d) Infrared
+
+   answer: c — Coaxial Cable  
+   explanation: Transmission media are of two types: Guided (wired) – signal travels through a physical path Types: i. Twisted pair(frequency 0 to 3.5 khz), ii. Coaxial and iii. Optical fiber cable Unguided (wireless) – signal travels through air Types: i. Radio wave: Unidirectional transmission. example: Radio, TV (frequency 1 khz to 1 Ghz)), ii. Microwave: Omnidirectional transmission example: Cellular network(Frequency 1 Ghz to 100 Ghz), iii. Infrared: Speedy and data transmitted between shorter distance.(Frequency 100 ghz-300 ghz) Therefore, Coaxial Cable is guided.
+
+3. **A company wants to connect desktop computers to an Ethernet switch using inexpensive twisted-pair cables without shielding. Which cable is most appropriate?** *[nipu bhai mcq 757]*  
+   (a) STP  
+   (b) UTP  
+   (c) Coaxial cable only  
+   (d) Fiber only
+
+   answer: b — UTP  
+   explanation: UTP = Unshielded Twisted Pair; It is widely used in Ethernet LANs. UTP → Unshielded Twisted Pair STP → Shielded Twisted Pair The twisting helps reduce electromagnetic interference and crosstalk.
+
+4. **What is the minimum segment length for a 1000BASE-T Ethernet connection using standard Category 6 (Cat6) twisted-pair copper cable?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 784]*  
+   (a) 50 meters  
+   (b) 100 meters  
+   (c) 185 meters  
+   (d) 500 meters
+
+   answer: b — 100 meters  
+   explanation: In 10/100/1000BASE-T applications, the maximum cable distance of a Cat 6 cable is 100 meters or 328 feet.
+
 ## LAN Technologies & Media Access (3)
+
 
 
 1. **Consider the following network:** *[nipu bhai mcq 758]*  
@@ -1008,7 +1180,8 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    answer: b — Reduce interference and crosstalk  
    explanation: Twisting Ethernet cable pairs helps reduce electromagnetic interference (EMI) and crosstalk between adjacent wire pairs, improving signal quality and reliable data transmission.
 
-## IPv6 Addressing (2)
+## IPv6 Addressing (3)
+
 
 
 
@@ -1031,7 +1204,17 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    answer: b — 128 bits  
    explanation: An IPv6 address is 128 bits long, written as eight groups of four hexadecimal digits. IPv4 uses 32 bits.
 
+3. **Which IPv6 address type is equivalent to the IPv4 private addresses defined in RFC 1918?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 794]*  
+   (a) Global Unicast (2000::/3)  
+   (b) Unique Local (FC00::/7)  
+   (c) Link-Local (FE80::/10)  
+   (d) Multicast (FF00::/8)
+
+   answer: b — Unique Local (FC00::/7)  
+   explanation: IPv6 \*\*Unique Local Addresses (ULAs)\*\* are equivalent to IPv4 private addresses defined in RFC 1918, such as 192.168.1.0/24 and 10.0.0.0/8. ▪ Global Unicast (2000::/3): Globally routable IPv6 addresses. ▪ Unique Local (FC00::/7): Intended for private use within organizations. ▪ Link-Local (FE80::/10): Used for communication on the local network link. ▪ Multicast (FF00::/8): Used to send packets to groups of interfaces.
+
 ## Switching Techniques (1)
+
 
 
 
@@ -1050,6 +1233,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
 
 
 
+
 1. **The type of internet connection might be compared to regular telephone call, in a term of its duration:** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 486]*  
    (a) Baseband  
    (b) Broadband  
@@ -1060,6 +1244,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    explanation: A dial-up connection is like an ordinary telephone call: you connect for the length of the session and hang up afterwards, and the line is busy while you are on it. Baseband and broadband describe signalling, not duration.
 
 ## Error Detection & Correction (1)
+
 
 
 1. **A sender uses CRC for error detection. Which statement is correct?** *[nipu bhai mcq 758]*  

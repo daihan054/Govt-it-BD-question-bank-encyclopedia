@@ -1,20 +1,21 @@
 <!-- TOC START -->
-**Table of Contents** — 6 subtopics · 33 questions
+**Table of Contents** — 6 subtopics · 35 questions
 
 MCQ **previous-year questions** for **Data Structure**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
-- [Tree & Binary Search Tree (8)](#tree--binary-search-tree-8)
+- [Tree & Binary Search Tree (9)](#tree--binary-search-tree-9)
 - [Stack & Queue (8)](#stack--queue-8)
 - [Graphs & Graph Theory (8)](#graphs--graph-theory-8)
 - [Priority Queue & Heap (4)](#priority-queue--heap-4)
-- [Linked List (3)](#linked-list-3)
+- [Linked List (4)](#linked-list-4)
 - [Data Structure Basics (2)](#data-structure-basics-2)
 
 <!-- TOC END -->
 
 ---
 
-## Tree & Binary Search Tree (8)
+## Tree & Binary Search Tree (9)
+
 
 
 
@@ -98,7 +99,17 @@ MCQ **previous-year questions** for **Data Structure**, transcribed from the Nip
    answer: b — Decision tree  
    explanation: Decision tree → A supervised learning algorithm widely used for both classification and regression tasks. It splits data into tree-like branches based on feature conditions to assign predefined class labels. K-means→ An unsupervised learning algorithm used for clustering data into groups based on similarity, not for classifying data into predefined labels. PCA (Principal Component Analysis) → An unsupervised technique used for dimensionality reduction and feature extraction. Apriori → An unsupervised learning algorithm used for association rule mining to find frequent itemsets in transactional datasets.
 
+9. **Which traversal of a Binary Search Tree (BST) visits the nodes in ascending order?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 802]*  
+   (a) Preorder Traversal  
+   (b) Preorder Inorder  
+   (c) Level-order Traversal  
+   (d) Inorder Traversal
+
+   answer: d — Inorder Traversal  
+   explanation: A Binary Search Tree (BST)- তে প্রতিটি node-এর ক্ষেত্রে: Left subtree \< Root \< Right subtree Inorder traversal- এর sequence হলো: Left → Root → Right তাই BST-তে Inorder Traversal করলে nodes ascending (sorted) order-এ পাওয়া যায়। \*\*Example:\*\* ``` 50 / \ 30 70 / \ / \ 20 40 60 80 ``` \*\*Inorder:\*\* 20 → 30 → 40 → 50 → 60 → 70 → 80 - এটি ascending order। Shortcut- | BST Traversal | Pattern | Result | |---|---|---| | Preorder | Root → Left → Right | Sorted নয় | | Inorder | Left → Root → Right | Ascending order | | Postorder | Left → Right → Root | Sorted নয় | | Level-order | Level by level | Sorted নয় |
+
 ## Stack & Queue (8)
+
 
 
 
@@ -179,6 +190,7 @@ MCQ **previous-year questions** for **Data Structure**, transcribed from the Nip
 
 
 
+
 1. **In the ....... traversal we process all of a vertex’s descendants before we move to an adjacent vertex.** *[nipu bhai mcq 732]*  
    (a) Depth Limited  
    (b) With First  
@@ -255,6 +267,7 @@ MCQ **previous-year questions** for **Data Structure**, transcribed from the Nip
 
 
 
+
 1. **Which of the following is not true about comparison-based sorting algorithms?** *[nipu bhai mcq 734]*  
    (a) The minimum possible time complexity of a comparison-based sorting algorithm is O(n(log(n)) for a random input array  
    (b) Any comparison based sorting algorithm can be made stable by using position as a criteria when two elements are compared  
@@ -291,7 +304,8 @@ MCQ **previous-year questions** for **Data Structure**, transcribed from the Nip
    answer: a — Heap  
    explanation: The binary heap (or simply heap) is the most suitable and widely used data structure for implementing a priority queue efficiently.
 
-## Linked List (3)
+## Linked List (4)
+
 
 
 
@@ -322,7 +336,17 @@ MCQ **previous-year questions** for **Data Structure**, transcribed from the Nip
    answer: c — You may or may not have the ‘next’ pointer point to null in a circular linked list  
    explanation: The ‘next’ pointer points to null only when the list is empty, otherwise it points to the head of the list. Every node in circular linked list can be a starting point(head).
 
+4. **What is the term commonly used for inserting a new node at the beginning of a singly linked list?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 803]*  
+   (a) O(1)  
+   (b) O(log n)  
+   (c) O(n)  
+   (d) O(n²)
+
+   answer: a — O(1)  
+   explanation: It is also called head insertion. newNode ⇒ next = head; head = newNode; It takes constant time O(1), because we don’t need to travel through the list.
+
 ## Data Structure Basics (2)
+
 
 
 
