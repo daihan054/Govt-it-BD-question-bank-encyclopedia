@@ -227,7 +227,7 @@ A question counts as previous-year unless **every** part of its tag starts with 
 
 A question with **no tag at all** is counted as previous-year, because nothing marks it as practice. Report how many there are in the header so they get tagged. Keep that note accurate; if it reaches zero, drop it.
 
-Current counts, after the 2,164 practice questions were moved to `practice mcq questions/`:
+Current counts, re-derived with the RULE 1c prefix test:
 
 | Folder | Question lines | Previous-year | Practice | Untagged |
 |---|---|---|---|---|
@@ -235,7 +235,7 @@ Current counts, after the 2,164 practice questions were moved to `practice mcq q
 | `all-previous-year-answer/mcq-answers/` | 3,613 | **3,613** | 0 | 15 |
 | `all-previous-year-question/written/` | 3,540 | **3,540** | 0 | 101 |
 | `all-previous-year-answer/written-answers/` | 3,540 | **3,540** | 0 | 88 |
-| `practice mcq questions/` (per file) | 2,164 | 0 | 2,164 | 0 |
+| `practice mcq questions/` (per file) | 2,268 | 0 | 2,268 | 0 |
 
 So for these four folders the report's total now **equals** the sum of the `## Subtopic (N)` headings. Keep running the RULE 1c prefix test anyway — it is what catches a practice question that was filed in the wrong folder.
 
@@ -300,7 +300,7 @@ So this is a **prefix test, not a substring test**. `"nipu bhai mcq" in part` is
 
 **Match the tag with a non-greedy regex**: `\*\[(.+?)\]\*`. `\*\[([^\]]+)\]\*` silently misses every merged tag, because in `*[A], [B]*` the first `]` is followed by `,` and not `*` — that one mistake misclassified 616 questions.
 
-Current split of the 5,777 MCQ questions, now that the two kinds live in different folders:
+Current split of the 5,881 MCQ questions, now that the two kinds live in different folders:
 
 | Class | Questions | Lives in |
 |---|---|---|
@@ -308,13 +308,14 @@ Current split of the 5,777 MCQ questions, now that the two kinds live in differe
 | previous-year, from the book | 280 | `all-previous-year-question/mcq/` |
 | no tag yet — tag it when you touch it, counted as previous-year | 15 | `all-previous-year-question/mcq/` |
 | **previous-year total** | **3,613** | **`all-previous-year-question/mcq/`** |
-| book practice only | 2,124 | `practice mcq questions/` |
-| coaching centre model test only | 40 | `practice mcq questions/` |
-| **practice total** | **2,164** | **`practice mcq questions/`** |
+| book practice only | 2,103 | `practice mcq questions/` |
+| coaching centre model test only | 106 | `practice mcq questions/` |
+| both a book tag and a coaching-centre tag | 59 | `practice mcq questions/` |
+| **practice total** | **2,268** | **`practice mcq questions/`** |
 
 Three consequences that are easy to get wrong:
 
-- **`Suggestion/` statistics and all four count reports must exclude the non-exam questions.** They are ~37% of the MCQ questions and came from no exam, so counting them inflates topic frequency and makes a suggestion sheet lie. See **Regenerating the count report** under RULE 1.
+- **`Suggestion/` statistics and all four count reports must exclude the non-exam questions.** They are ~39% of the MCQ questions and came from no exam, so counting them inflates topic frequency and makes a suggestion sheet lie. See **Regenerating the count report** under RULE 1.
 - **The folder is now a consequence of the tag, not a substitute for it.** Classify with the tag, then file the question: a previous-year question goes to `all-previous-year-question/mcq/` + `all-previous-year-answer/mcq-answers/`, a practice question to `practice mcq questions/` (both files — question-only and with-answer). Never classify by which folder a question happens to sit in; that is how a mis-filed question survives.
 - **Dedupe still has to look across both folders.** 79 questions are already merged, and some of those merges proved that a book question and a bank past-paper question were the same question. Now that they sit apart, a new question must be checked against `all-previous-year-question/mcq/` *and* `practice mcq questions/`. When a practice question turns out to be a real past paper, it moves into the bank with both tags, exactly as the 280 book-sourced past papers did.
 
@@ -404,8 +405,8 @@ The book printed these with the post missing, garbled or ambiguous, so they were
 
 ```
 practice mcq questions/
-  question/<topic>.md    2,164 questions in 19 topic files — question + options only
-  answer/<topic>.md      2,164 questions in 19 topic files — + answer + explanation
+  question/<topic>.md    2,268 questions in 19 topic files — question + options only
+  answer/<topic>.md      2,268 questions in 19 topic files — + answer + explanation
 ```
 
 **One file per topic, not one big file**, and the file names are the bank's own topic names — `database.md`, `dld.md`, `oop.md` … — so `practice mcq questions/question/database.md` is the practice counterpart of `all-previous-year-question/mcq/database.md`. A topic file exists only if that topic actually has practice questions, which is why there are 19 and not 24.
