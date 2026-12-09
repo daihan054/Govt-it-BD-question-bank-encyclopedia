@@ -1,17 +1,18 @@
 <!-- TOC START -->
-**Table of Contents** — 3 subtopics · 8 questions
+**Table of Contents** — 3 subtopics · 12 questions
 
 MCQ **previous-year questions** for **Computer Fundamental**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
-- [Computer Fundamentals & Generations (5)](#computer-fundamentals--generations-5)
-- [ICT & Emerging Technology (2)](#ict--emerging-technology-2)
+- [Computer Fundamentals & Generations (6)](#computer-fundamentals--generations-6)
+- [ICT & Emerging Technology (5)](#ict--emerging-technology-5)
 - [Hardware Components & Peripherals (1)](#hardware-components--peripherals-1)
 
 <!-- TOC END -->
 
 ---
 
-## Computer Fundamentals & Generations (5)
+## Computer Fundamentals & Generations (6)
+
 
 1. **Address block 192.168.16.0/20 contains ________ IP addresses.** *[49th BCS nipu bhai mcq 482]*  
    (a) 1024  
@@ -58,7 +59,17 @@ MCQ **previous-year questions** for **Computer Fundamental**, transcribed from t
    answer: d — 4  
    explanation: The TCP/IP protocol suite has four layers: network access (link), internet, transport and application. The OSI model is the one with seven.
 
-## ICT & Emerging Technology (2)
+6. **What of the following is a useful technique of Password security?** *[Senior Officer (IT) 2026 nipu bhai mcq 526]*  
+   (a) Storing passwords in a text file  
+   (b) Encryption  
+   (c) Salted Hash  
+   (d) Plain text storage
+
+   answer: c — Salted Hash  
+   explanation: A salted hash is the sound way to keep passwords: the hash cannot be reversed and the per-user salt defeats rainbow tables. Plain text or a text file stores them readable, and plain encryption can be undone with the key.
+
+## ICT & Emerging Technology (5)
+
 
 1. **How many layers are there in the software part of networking framework?** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 485]*  
    (a) Three  
@@ -78,7 +89,35 @@ MCQ **previous-year questions** for **Computer Fundamental**, transcribed from t
    answer: d — both inside and authentic outsides  
    explanation: An extranet opens part of an organisation's private network to chosen outsiders - suppliers or partners - while insiders keep full access. So both insiders and authorised outsiders can use it.
 
+3. **Which of the following is not antivirus software?** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 510]*  
+   (a) Win-pro  
+   (b) AVG  
+   (c) MeAfee  
+   (d) Symantec
+
+   answer: a — Win-pro  
+   explanation: Win-pro is not an antivirus product. AVG, McAfee and Symantec are all well-known antivirus vendors.
+
+4. **Which of the following is not antivirus software?** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 525]*  
+   (a) Win-pro  
+   (b) AVG  
+   (c) MeAfee  
+   (d) Symantec
+
+   answer: a — Win-pro  
+   explanation: Win-pro is not an antivirus product, while AVG, McAfee and Symantec are.
+
+5. **Which of the following is an Administrative Control?** *[Officer (IT) 2026 nipu bhai mcq 526]*  
+   (a) Security Guards  
+   (b) User Training Program  
+   (c) Smart Cards  
+   (d) Encryption
+
+   answer: b — User Training Program  
+   explanation: A user training program is an administrative control: it works through policy and people rather than hardware or code. Security guards are a physical control, and smart cards and encryption are technical controls.
+
 ## Hardware Components & Peripherals (1)
+
 
 1. **Main Memory কোনটি?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 482]*  
    (a) RAM  

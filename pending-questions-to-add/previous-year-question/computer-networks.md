@@ -1,5 +1,5 @@
 <!-- TOC START -->
-**Table of Contents** — 11 subtopics · 82 questions
+**Table of Contents** — 11 subtopics · 83 questions
 
 MCQ **previous-year questions** for **Computer Networks**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
@@ -9,9 +9,9 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
 - [Network Devices & Configuration (11)](#network-devices--configuration-11)
 - [Routing Protocols (3)](#routing-protocols-3)
 - [Network Types & Topology (3)](#network-types--topology-3)
+- [Networking Fundamentals & Terminology (3)](#networking-fundamentals--terminology-3)
 - [Switching Techniques (2)](#switching-techniques-2)
 - [Physical Layer & Transmission Media (2)](#physical-layer--transmission-media-2)
-- [Networking Fundamentals & Terminology (2)](#networking-fundamentals--terminology-2)
 - [IPv6 Addressing (2)](#ipv6-addressing-2)
 - [Wireless & Mobile Communication (1)](#wireless--mobile-communication-1)
 
@@ -20,6 +20,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
 ---
 
 ## Application Layer Protocols (26)
+
 
 
 
@@ -261,6 +262,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
 
 
 
+
 1. **Which of the following pairs is an example of transport layer protocols of the OSI model?** *[BPSC Assistant Maintenance Engineer 2022 nipu bhai mcq 445]*  
    (a) IP, ICMP  
    (b) ARP, IP  
@@ -418,6 +420,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
 
 
 
+
 1. **What is the primary function of Network Address Translation (NAT)?** *[Officer (IT) 2026 nipu bhai mcq 465]*  
    (a) Encrypt network traffic  
    (b) Convert private IP addresses into public IP addresses  
@@ -539,6 +542,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
 
 
 
+
 1. **Which network device connects multiple computers within a Local Area Network (LAN)?** *[Officer (IT) 2026 nipu bhai mcq 441]*  
    (a) Modem  
    (b) Switch  
@@ -641,6 +645,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
 ## Routing Protocols (3)
 
 
+
 1. **Which routing protocol uses hop count as a metric?** *[Senior Officer (IT) 2026 nipu bhai mcq 467]*  
    (a) OSPF  
    (b) RIP  
@@ -671,6 +676,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
 ## Network Types & Topology (3)
 
 
+
 1. **Which one is false with respect to a VLAN?** *[49th BCS nipu bhai mcq 482]*  
    (a) Provides a logical separation on Layer 2  
    (b) Improves security  
@@ -698,7 +704,39 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    answer: c — WAN  
    explanation: A WAN spans a country or continent and reaches regional service providers, so it covers distances well over 100 miles. A LAN covers a building, a MAN a city and a WLAN a wireless local area.
 
+## Networking Fundamentals & Terminology (3)
+
+
+
+1. **In a network, the response and transit time is used to assess —** *[Combined Bank Officer (IT) 2024 nipu bhai mcq 482]*  
+   (a) Reliability  
+   (b) Longevity  
+   (c) Performance  
+   (d) Security
+
+   answer: c — Performance  
+   explanation: Response time and transit time are measures of how quickly the network does its work, so they assess performance. Reliability is about failure and recovery, and security is about protecting the data.
+
+2. **Congestion control occur in which layer** *[BPSC Assistant Network Engineer 2019 nipu bhai mcq 485]*  
+   (a) Physical  
+   (b) data link  
+   (c) Network  
+   (d) Transport
+
+   answer: d — Transport  
+   explanation: Congestion control is handled at the transport layer, where TCP watches for loss and shrinks its sending window. The network layer only forwards packets.
+
+3. **What are computer crimes conducted using the Internet called?** *[Senior Officer (IT) 2026 nipu bhai mcq 526]*  
+   (a) Cyber Crimes  
+   (b) Computer Hardware Crimes  
+   (c) Software Errors  
+   (d) Network Maintenance
+
+   answer: a — Cyber Crimes  
+   explanation: Crimes committed over the internet are called cyber crimes - fraud, hacking, identity theft and the rest.
+
 ## Switching Techniques (2)
+
 
 
 1. **Which switching technique is used by the Internet?** *[Officer (IT) 2026 nipu bhai mcq 466]*  
@@ -722,6 +760,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
 ## Physical Layer & Transmission Media (2)
 
 
+
 1. **Which cable is commonly used for analog CCTV cameras?** *[Officer (IT) 2026 nipu bhai mcq 480]*  
    (a) Coaxial Cable  
    (b) Fiber Optic Cable  
@@ -740,28 +779,8 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    answer: c — Coaxial Cable  
    explanation: Transmission media are of two types: Guided (wired) – signal travels through a physical path Types: i. Twisted pair(frequency 0 to 3.5 khz), ii. Coaxial and iii. Optical fiber cable Unguided (wireless) – signal travels through air Types: i. Radio wave: Unidirectional transmission. example: Radio, TV (frequency 1 khz to 1 Ghz)), ii. Microwave: Omnidirectional transmission example: Cellular network(Frequency 1 Ghz to 100 Ghz), iii. Infrared: Speedy and data transmitted between shorter distance.(Frequency 100 ghz-300 ghz) Therefore, Coaxial Cable is guided.
 
-## Networking Fundamentals & Terminology (2)
-
-
-1. **In a network, the response and transit time is used to assess —** *[Combined Bank Officer (IT) 2024 nipu bhai mcq 482]*  
-   (a) Reliability  
-   (b) Longevity  
-   (c) Performance  
-   (d) Security
-
-   answer: c — Performance  
-   explanation: Response time and transit time are measures of how quickly the network does its work, so they assess performance. Reliability is about failure and recovery, and security is about protecting the data.
-
-2. **Congestion control occur in which layer** *[BPSC Assistant Network Engineer 2019 nipu bhai mcq 485]*  
-   (a) Physical  
-   (b) data link  
-   (c) Network  
-   (d) Transport
-
-   answer: d — Transport  
-   explanation: Congestion control is handled at the transport layer, where TCP watches for loss and shrinks its sending window. The network layer only forwards packets.
-
 ## IPv6 Addressing (2)
+
 
 
 1. **একটি IPV6 address এর দৈর্ঘ্য কত?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 483]*  
@@ -783,6 +802,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    explanation: An IPv6 address is 128 bits long, written as eight groups of four hexadecimal digits. IPv4 uses 32 bits.
 
 ## Wireless & Mobile Communication (1)
+
 
 1. **The type of internet connection might be compared to regular telephone call, in a term of its duration:** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 486]*  
    (a) Baseband  

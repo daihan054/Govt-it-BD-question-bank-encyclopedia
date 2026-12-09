@@ -1,15 +1,19 @@
 <!-- TOC START -->
-**Table of Contents** — 1 subtopics · 2 questions
+**Table of Contents** — 4 subtopics · 6 questions
 
 MCQ **practice questions** for **Web Technology**, transcribed from the Nipu bhai book - with answers and explanations. These came from no real exam, so under RULE 1c they belong in `practice mcq questions/` once reviewed and are never counted in the previous-year count reports.
 
-- [HTML, XML & Web Fundamentals (2)](#html-xml--web-fundamentals-2)
+- [HTML, XML & Web Fundamentals (3)](#html-xml--web-fundamentals-3)
+- [Web Application Security (1)](#web-application-security-1)
+- [HTTP & Status Codes (1)](#http--status-codes-1)
+- [Web Servers & CMS (1)](#web-servers--cms-1)
 
 <!-- TOC END -->
 
 ---
 
-## HTML, XML & Web Fundamentals (2)
+## HTML, XML & Web Fundamentals (3)
+
 
 
 1. **DNS is used to locate the:** *[nipu bhai mcq 472]*  
@@ -29,3 +33,45 @@ MCQ **practice questions** for **Web Technology**, transcribed from the Nipu bha
 
    answer: a — base 64 encoding  
    explanation: Base64 is used commonly in a number of applications including email via MIME, and storing complex data in XML. Problem with sending normal binary data to a network is that bits can be misinterpreted by underlying protocols, produce incorrect data at receiving node and that is why we use this code.
+
+3. **______ is a code injecting method used for attacking the database of a system website.** *[nipu bhai mcq 510]*  
+   (a) HTML injection  
+   (b) SQL Injection  
+   (c) Malicious code injection  
+   (d) XML Injection
+
+   answer: b — SQL Injection  
+   explanation: SQLi (Structured Query Language Injection) is a popular attack where SQL code is targeted or injected for breaking the web application having SQL vulnerabilities. This allows the attacker to run malicious code and take access to the database of that server.
+
+## Web Application Security (1)
+
+1. **This attack can be deployed by injection a malicious code in a website's comment section. What is "this" attack referred to here?** *[nipu bhai mcq 512]*  
+   (a) SQL injection  
+   (b) HTML Injection  
+   (c) Cross Site Scripting (XSS)  
+   (d) Cross Site Request Forgery (XSRF)
+
+   answer: c — Cross Site Scripting (XSS)  
+   explanation: XSS attack can be infused by putting the malicious code (which gets automatically run) in any comment section or feedback section of any webpage (usually a blogging page). This can hamper the reputation of a site and the attacker may place any private data or personal credentials.
+
+## HTTP & Status Codes (1)
+
+1. **Compromising a user's session for exploiting the user's data and do malicious activities or misuse user's credentials is called ______** *[nipu bhai mcq 513]*  
+   (a) Session Hijacking  
+   (b) Session Fixation  
+   (c) Cookie stuffing  
+   (d) Session Spying
+
+   answer: a — Session Hijacking  
+   explanation: Session hijacking is an attack where a user session is taken over by an attacker. A session starts when you log into a service, for example your banking application, and ends when you log out. The attack relies on the attacker's knowledge of your session cookie, so it is also called cookie hijacking or cookie side-jacking. Although any computer session could be hijacked, session hijacking most commonly applies to browser sessions and web applications.
+
+## Web Servers & CMS (1)
+
+1. **An attacker scans large numbers of websites looking for a common vulnerable CMS plugin rather than selecting one particular organization. This is best described as:** *[nipu bhai mcq 514]*  
+   (a) Targeted attack  
+   (b) Non-targeted website attack  
+   (c) Insider attack  
+   (d) Physical attack
+
+   answer: b — Non-targeted website attack  
+   explanation: Scanning many sites for one common vulnerable plugin, with no particular victim in mind, is a non-targeted website attack. A targeted attack picks the organisation first and then looks for a way in.

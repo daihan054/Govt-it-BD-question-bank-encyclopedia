@@ -1,17 +1,18 @@
 <!-- TOC START -->
-**Table of Contents** — 3 subtopics · 27 questions
+**Table of Contents** — 3 subtopics · 49 questions
 
 MCQ **practice questions** for **Computer Fundamental**, transcribed from the Nipu bhai book - with answers and explanations. These came from no real exam, so under RULE 1c they belong in `practice mcq questions/` once reviewed and are never counted in the previous-year count reports.
 
-- [Computer Fundamentals & Generations (22)](#computer-fundamentals--generations-22)
-- [Number Systems & Data Representation (3)](#number-systems--data-representation-3)
-- [Hardware Components & Peripherals (2)](#hardware-components--peripherals-2)
+- [Computer Fundamentals & Generations (35)](#computer-fundamentals--generations-35)
+- [Number Systems & Data Representation (11)](#number-systems--data-representation-11)
+- [Hardware Components & Peripherals (3)](#hardware-components--peripherals-3)
 
 <!-- TOC END -->
 
 ---
 
-## Computer Fundamentals & Generations (22)
+## Computer Fundamentals & Generations (35)
+
 
 
 1. **Which of the following is not a class A host address?** *[nipu bhai mcq 466]*  
@@ -217,7 +218,130 @@ MCQ **practice questions** for **Computer Fundamental**, transcribed from the Ni
    answer: a — DEFCON  
    explanation: DEFCON is one of the most popular and largest hacker's as well as a security consultant's conference that takes place every year in Las Vegas, Nevada, where government agents, security professionals, black and white hat hackers from all over the world attend that conference.
 
-## Number Systems & Data Representation (3)
+23. **From the options below, which of them is not a threat to information security?** *[nipu bhai mcq 516]*  
+   (a) Disaster  
+   (b) Eavesdropping  
+   (c) Information leakage  
+   (d) Regular data backup
+
+   answer: d — Regular data backup  
+   explanation: Disaster, eavesdropping and information leakage come under information security threats whereas not changing the default password of any system, hardware or any software comes under the category of vulnerabilities that the user may pose to its system.
+
+24. **The original readable message is called:** *[nipu bhai mcq 520]*  
+   (a) Ciphertext  
+   (b) Digest  
+   (c) Plaintext  
+   (d) Keyspace
+
+   answer: c — Plaintext  
+   explanation: Plaintext is the original readable information.
+
+25. **Which of the following do not comes under the three pillars of digital privacy?** *[nipu bhai mcq 527]*  
+   (a) Information privacy  
+   (b) Individual privacy  
+   (c) Communication privacy  
+   (d) Family privacy
+
+   answer: d — Family privacy  
+   explanation: Digital Privacy encompasses 3 sub-pillars; information privacy, individual privacy, and communication privacy. Family privacy is not a part of its 3-pillars.
+
+26. **______ framework made cracking of vulnerabilities easy like point and click.** *[nipu bhai mcq 527]*  
+   (a) .Net  
+   (b) Metasploit  
+   (c) Zeus  
+   (d) Ettercap
+
+   answer: b — Metasploit  
+   explanation: In the year 2003, the Metasploit framework was released which made finding and cracking of vulnerabilities easy and is used by both white as well as black hat hackers.
+
+27. **What is a trial-and-error method used to decode encrypted data through exhaustive effort rather than employing intellectual strategies?** *[nipu bhai mcq 528]*  
+   (a) Chaffing and winnowing  
+   (b) Cryptanalysis  
+   (c) Serendipity  
+   (d) Brute-force cracking
+
+   answer: d — Brute-force cracking  
+   explanation: Brute-force attacks try all possible keys or passwords until the correct one is found. Cryptanalysis involves analytical methods rather than exhaustive search.
+
+28. **What is the inclusion of a secret message in otherwise unencrypted text or images called?** *[nipu bhai mcq 528]*  
+   (a) Masquerade  
+   (b) Steganography  
+   (c) Spoof  
+   (d) Eye-in-hand system
+
+   answer: b — Steganography  
+   explanation: Steganography hides information within files (images, audio, text) without obvious detection. Other options (masquerade, spoof, eye-in-hand system) refer to different security concepts.
+
+29. **Which of the following was commonly used in cryptography during World War II?** *[nipu bhai mcq 528]*  
+   (a) Tunneling  
+   (b) Personalization  
+   (c) Van Eck phreaking  
+   (d) One-time pad
+
+   answer: d — One-time pad  
+   explanation: The one-time pad saw heavy use in World War II cryptography; with a truly random key as long as the message and used once, it cannot be broken.
+
+30. **The message in SHA-512 is padded so that it's length is** *[nipu bhai mcq 529]*  
+   (a) 832 mod 1024  
+   (b) 768 mod 1024  
+   (c) 960 mod 1024  
+   (d) 896 mod 1024
+
+   answer: d — 896 mod 1024  
+   explanation: SHA-512 pads the message so that length modulo 1024 = 896, leaving 128 bits at the end for the message length.
+
+31. **What is the maximum length of the message (in bits) that can be taken by SHA-512?** *[nipu bhai mcq 529]*  
+   (a) 2^128  
+   (b) 2^256  
+   (c) 2^64  
+   (d) 2^192
+
+   answer: a — 2^128  
+   explanation: SHA-512 accepts a message of up to 2^128 - 1 bits, so the stated limit is 2^128 bits.
+
+32. **Which attack requires the least effort/computations?** *[nipu bhai mcq 530]*  
+   (a) Pre-image  
+   (b) Second Pre-image  
+   (c) Collision  
+   (d) All required the same
+
+   answer: c — Collision  
+   explanation: A collision attack needs only two inputs that hash alike, and the birthday bound puts that at about 2^(m/2) tries - far less work than pre-image or second pre-image, which need about 2^m.
+
+33. **Certificate extensions fall into 3 categories. Which one of the following is not a Certificate extensions category?** *[nipu bhai mcq 530]*  
+   (a) Subject and Issuer attributes  
+   (b) Key and Policy information  
+   (c) Certification path constraints  
+   (d) All of the above
+
+   answer: d — All of the above  
+   explanation: The three categories are subject and issuer attributes, key and policy information, and certification path constraints, so 'All of the above' is the option that is not itself a category.
+
+34. **Which systems use a timestamp?** *[nipu bhai mcq 531]*  
+   i) Public-Key Certificates
+   ii) Public announcements
+   iii) Publicly available directories
+   iv) Public-Key authority
+
+   (a) i) and ii)  
+   (b) iii) and iv)  
+   (c) i) and iv)  
+   (d) iv) only
+
+   answer: c — i) and iv)  
+   explanation: Public-key certificates carry a validity period and public-key authority replies carry a timestamp, so both use timestamps to stop an old key being replayed. Announcements and open directories do not.
+
+35. **Hackers who sometimes violate laws but do not have malicious intent are called:** *[nipu bhai mcq 534]*  
+   (a) White hat  
+   (b) Black hat  
+   (c) Grey hat  
+   (d) Script kiddie
+
+   answer: c — Grey hat  
+   explanation: Grey hat hackers may probe systems without permission but report vulnerabilities instead of exploiting them. White hats and blue hats operate ethically. Grey hats operate in a legal gray area. Black hats and script kiddies are illegal actors. Red hats focus on offense against malicious hackers. Hacktivists aim for social or political impact rather than personal gain.
+
+## Number Systems & Data Representation (11)
+
 
 
 1. **The ________ rate defines the number of data elements sent in 1s; the ________ rate is the number of signal elements sent in 1s** *[nipu bhai mcq 479]*  
@@ -247,7 +371,80 @@ MCQ **practice questions** for **Computer Fundamental**, transcribed from the Ni
    answer: b — bit  
    explanation: The data rate is also called the bit rate, because it counts bits per second.
 
-## Hardware Components & Peripherals (2)
+4. **In the SHA-512 processing of a single 1024- bit block, the round constants are obtained** *[nipu bhai mcq 529]*  
+   (a) by taking the first 64 bits of the fractional parts of the cube roots of the first 80 prime numbers  
+   (b) by taking the first 64 bits of the fractional parts of the cube roots of the first 64 prime numbers  
+   (c) by taking the first 64 bits of the fractional parts of the square roots of the first 80 prime numbers  
+   (d) by taking the first 64 bits of the non-fractional parts of the first 80 prime numbers
+
+   answer: a — by taking the first 64 bits of the fractional parts of the cube roots of the first 80 prime numbers  
+   explanation: SHA-512 uses 64-bit round constants derived from cube roots of the first 80 prime numbers to ensure randomness and diffusion.
+
+5. **What is the size of W (in bits) in the SHA-512 processing of a single 1024- bit block?** *[nipu bhai mcq 529]*  
+   (a) 64  
+   (b) 128  
+   (c) 512  
+   (d) 256
+
+   answer: a — 64  
+   explanation: In SHA-512 the message schedule words W are 64 bits each, matching the algorithm's 64-bit word size; a 1024-bit block gives 16 such words to start with.
+
+6. **In SHA-512, the message is divided into blocks of size __bits for the hash computation.** *[nipu bhai mcq 529]*  
+   (a) 1024  
+   (b) 512  
+   (c) 256  
+   (d) 1248
+
+   answer: a — 1024  
+   explanation: SHA-512 processes messages in 1024-bit blocks.
+
+7. **For an m bit hash value, if we pick data blocks at random we can expect to find two data blocks with the same hash value within ___attempts.** *[nipu bhai mcq 530]*  
+   (a) 2^m  
+   (b) 2^(m-1)  
+   (c) 2^(m/2)  
+   (d) 2^m - 1
+
+   answer: c — 2^(m/2)  
+   explanation: By the birthday paradox, random data blocks start colliding after roughly 2^(m/2) attempts for an m-bit hash, which is why a 128-bit hash gives only 64 bits of collision resistance.
+
+8. **For an m-bit value, the adversary would have to try ___values to generate a given hash value h.** *[nipu bhai mcq 530]*  
+   (a) 2^m  
+   (b) 2^(m-1)  
+   (c) 2^(m/2)  
+   (d) 2^m - 1
+
+   answer: b — 2^(m-1)  
+   explanation: To hit one given hash value h the adversary must search the input space, which takes on the order of 2^(m-1) tries on average for an m-bit hash - half the space.
+
+9. **What is the effectiveness of an n-bit hash value?** *[nipu bhai mcq 530]*  
+   (a) 2^n  
+   (b) 2^-n  
+   (c) 2^(2n)  
+   (d) 2^-2n
+
+   answer: b — 2^-n  
+   explanation: The effectiveness of an n-bit hash value is 2^-n: that is the chance a random guess produces the required digest.
+
+10. **What is the effectiveness of a 128 bit hash value?** *[nipu bhai mcq 530]*  
+   (a) 2^-64  
+   (b) 2^64  
+   (c) 2^-112  
+   (d) 2^-128
+
+   answer: c — 2^-112  
+   explanation: The book keys this to 2^-112. Note the inconsistency with the previous item, which gives the effectiveness of an n-bit hash as 2^-n and would make it 2^-128 here - worth re-checking before the question is merged.
+
+11. **The big-endian format is one in which** *[nipu bhai mcq 531]*  
+   (a) the least significant byte is stored in the low-address byte position  
+   (b) the least significant byte is stored in the high-address byte position  
+   (c) the most significant byte is stored in the high-address byte position  
+   (d) the most significant byte is stored in the low-address byte position
+
+   answer: d — the most significant byte is stored in the low-address byte position  
+   explanation: Big-endian stores the most significant byte first, at the lowest memory address; little-endian puts the least significant byte there.
+
+## Hardware Components & Peripherals (3)
+
 
 
 1. **Auto dialing allow** *[nipu bhai mcq 475]*  
@@ -267,3 +464,12 @@ MCQ **practice questions** for **Computer Fundamental**, transcribed from the Ni
 
    answer: c — Simplex  
    explanation: In simplex transmission, data flows in single direction which in this case refers to the data flowing from the keyboard to the computer. Another example would be of the mouse where the data flows from the mouse to the computer only.
+
+3. **Which method of hacking will record all your keystrokes?** *[nipu bhai mcq 513]*  
+   (a) Keyhijacking  
+   (b) Keyjacking  
+   (c) Keylogging  
+   (d) Keyboard monitoring
+
+   answer: c — Keylogging  
+   explanation: Keylogging is the method or procedure of recording all the key strokes/keyboard button pressed by the user of that system.

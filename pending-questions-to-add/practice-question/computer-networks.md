@@ -1,19 +1,19 @@
 <!-- TOC START -->
-**Table of Contents** — 16 subtopics · 176 questions
+**Table of Contents** — 16 subtopics · 185 questions
 
 MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu bhai book - with answers and explanations. These came from no real exam, so under RULE 1c they belong in `practice mcq questions/` once reviewed and are never counted in the previous-year count reports.
 
-- [OSI & TCP-IP Model (36)](#osi--tcp-ip-model-36)
+- [OSI & TCP-IP Model (37)](#osi--tcp-ip-model-37)
+- [Network Devices & Configuration (21)](#network-devices--configuration-21)
 - [LAN Technologies & Media Access (20)](#lan-technologies--media-access-20)
-- [Network Devices & Configuration (20)](#network-devices--configuration-20)
-- [Networking Fundamentals & Terminology (15)](#networking-fundamentals--terminology-15)
+- [Networking Fundamentals & Terminology (19)](#networking-fundamentals--terminology-19)
 - [Application Layer Protocols (14)](#application-layer-protocols-14)
 - [Multiplexing & Data Rate (12)](#multiplexing--data-rate-12)
 - [Data Link Layer & Flow Control (9)](#data-link-layer--flow-control-9)
 - [Routing Protocols (9)](#routing-protocols-9)
-- [Network Types & Topology (7)](#network-types--topology-7)
-- [Wireless & Mobile Communication (7)](#wireless--mobile-communication-7)
-- [Subnetting & IP Addressing (6)](#subnetting--ip-addressing-6)
+- [Network Types & Topology (8)](#network-types--topology-8)
+- [Wireless & Mobile Communication (8)](#wireless--mobile-communication-8)
+- [Subnetting & IP Addressing (7)](#subnetting--ip-addressing-7)
 - [Switching Techniques (6)](#switching-techniques-6)
 - [Data Transmission & Modes (5)](#data-transmission--modes-5)
 - [Error Detection & Correction (5)](#error-detection--correction-5)
@@ -24,7 +24,8 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
 
 ---
 
-## OSI & TCP-IP Model (36)
+## OSI & TCP-IP Model (37)
+
 
 
 
@@ -373,191 +374,17 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    answer: b — 10001  
    explanation: The sequence number given to first byte of a segment, with respect to its order among the previous segments, is the sequence number of that segment.
 
-## LAN Technologies & Media Access (20)
+37. **In the ______ layer of OSI model, packet filtering firewalls are implemented.** *[nipu bhai mcq 523]*  
+   (a) Application layer  
+   (b) Session layer  
+   (c) Presentation layer  
+   (d) Network layer
 
+   answer: d — Network layer  
+   explanation: In the network layer, which is the third layer of the OSI (Open Systems Interconnection) model, packet filtering firewalls are implemented.
 
+## Network Devices & Configuration (21)
 
-1. **Which one of the following is not a class of LAN** *[nipu bhai mcq 442]*  
-   (a) Broadband  
-   (b) CSMA/CD  
-   (c) Token bus  
-   (d) Token ring
-
-   answer: a — Broadband  
-   explanation: Broadband is not used in LAN. CSMA/CD, Token Bus (this is a logical LAN topology), and Token Ring are all access methods or protocols used in Local Area Networks (LANs) to manage how devices share the communication medium. Broadband, on the other hand, refers to a type of transmission or network connection, typically used in Wide Area Networks (WANs) and internet access specifically tied to LAN communication protocols.
-
-2. **Local area networks can transmit** *[nipu bhai mcq 454]*  
-   (a) Faster than telecommunications over public telephone lines.  
-   (b) Slower than telecommunications over public telephone lines.  
-   (c) Using twisted-pair wiring or coaxial cables.  
-   (d) Both (a) and (c)
-
-   answer: d — Both (a) and (c)  
-   explanation: Local area network can transmit faster than telecommunications over public telephone lines because they uses twisted pair wiring or coaxial cable, which has faster data transmission rate.
-
-3. **FDDI is** *[nipu bhai mcq 454]*  
-   (a) Ring network  
-   (b) Star network  
-   (c) Mesh network  
-   (d) Bus based network
-
-   answer: a — Ring network  
-   explanation: Fiber Distributed Data Interface (FDDI) is a local area network. It supports data rates of 100 Mbps and provides a high speed alternative to Ethernet and Token Ring. It is a ring network.
-
-4. **What is the default maximum packet size for 16 MB Token Ring Network?** *[nipu bhai mcq 455]*  
-   (a) 576 bytes  
-   (b) 1101 bytes  
-   (c) 2202 bytes  
-   (d) 4352 bytes
-
-   answer: d — 4352 bytes  
-   explanation: 16 MB token ring has min packet size is 576 B, maximum and default packet size is 4352B.
-
-5. **PURE ALOHA** *[nipu bhai mcq 456]*  
-   (a) Does not require global time synchronization  
-   (b) Does require global time synchronization  
-   (c) Both (a) and (b)  
-   (d) None of these
-
-   answer: a — Does not require global time synchronization  
-   explanation: Pure ALOHA does not require global time synchronization. If the frames are destroyed when collision occurs, the sender just waits a random amount of time and sends it again. The waiting time must be random or the same frames will collide over and over, in lock step.
-
-6. **Slotted ALOHA** *[nipu bhai mcq 456]*  
-   (a) Divide time into discrete intervals  
-   (b) Require global time synchronization  
-   (c) Both (a) and (b)  
-   (d) None of these
-
-   answer: a — Divide time into discrete intervals  
-   explanation: Slotted ALOHA divide time into discrete intervals, each interval corresponding to one frame.
-
-7. **CSMA/CD** *[nipu bhai mcq 456]*  
-   (a) Is an important protocol  
-   (b) Is IEEE 802.3 (ethernet)  
-   (c) Both (a) and (b)  
-   (d) None of these
-
-   answer: c — Both (a) and (b)  
-   explanation: Carrier-sense multiple access with collision. detection (CSMA/CA) is a media control method used in ethernet technology for LAN. It uses a carrier-sending scheme in which a transmitting station detects collision by sensing. transmission from other stations while transmitting a frame.
-
-8. **In the carrier sense network if the prevailing condition is a 'channel busy, then if the technique used is** *[nipu bhai mcq 456]*  
-   (a) Non-persistent then it results in randomized wait and sense.  
-   (b) 1-persistent then the channel is continually sensed.  
-   (c) p-persistent then randomized retransmission is done,  
-   (d) Both (a) and (b)
-
-   answer: d — Both (a) and (b)  
-   explanation: 1-persistent: When the transmitting node is ready to transmit it senses the transmission medium for idle or busy. If idle, then it transmits immediately. Non-persistent: When the transmitting node is ready to transmit data, it senses the transmission medium for idle or busy. If idle, then it transmits immediately. If busy, then it waits for a random period of time before repeating the whole cycle again. P-persistent: When the transmitting node is ready to transmit data, it senses the transmission medium for idle or busy. If idle, then it transmits a frame with probability 'p'. If busy, then it senses the transmission medium continuously until it becomes idle, the transmits with probability 'p'.
-
-9. **In some types of networks, a special packet called the token is used to guarantee access to the network media which of the following network can't use this method?** *[nipu bhai mcq 458]*  
-   (a) ARCnet  
-   (b) FDDI  
-   (c) ATM  
-   (d) Token Ring
-
-   answer: c — ATM  
-   explanation: Asynchronous transfer mode (ATM) is a tele-communication concept for carriage of a compute range of user traffic, including voice, data and video signals. It was designed for a network that must handle both traditionals high-throughput data traffic and real-time, low-latency context such as voice and video.
-
-10. **In the Ethernet network, what method is used to access the media?** *[nipu bhai mcq 458]*  
-   (a) Demand priority  
-   (b) CSMA/CD  
-   (c) Polling  
-   (d) CSMA/CA
-
-   answer: b — CSMA/CD  
-   explanation: CSMA/CD is used on ethernet to access the media.
-
-11. **Consider's be the average number of new frames generated per frame time. If s > 1, then (nearly)** *[nipu bhai mcq 458]*  
-   (a) Frame not at all collide  
-   (b) Every frame will suffer collision  
-   (c) Maximum utilization of channel  
-   (d) No change in throughput
-
-   answer: b — Every frame will suffer collision  
-   explanation: S > 1, the user is generating frames at a higher rate than the channel can handle and nearly every frame will suffer collisions.
-
-12. **A 2 Km long broadcast LAN has 10^7 bps bandwidth and uses CSMA/CD. The signal travels along the wire at 2 × 10^8 m/s. What is the minimum packet size that can be used on this network?** *[nipu bhai mcq 459]*  
-   (a) 50 bytes  
-   (b) 100 bytes  
-   (c) 200 bytes  
-   (d) None of these
-
-   answer: d — None of these  
-   explanation: In CSMA/CD the minimum frame size = 2 × Z × Data rate (Bandwidth) ∵ Z = d / v = Distance / Velocity d = 2 Km = 2 × 10^3 m v = 2 × 10^8 m/sec Z = d / v = (2 × 10^3 m) / (2 × 10^8 m/sec) = 10^-5 sec Data rate = 10^7 bps Minimum packet size = 2 \* 10^-5 \* 10^7 = 2 \* 10^2 = 200 bits = 200 / 8 = 25 bytes
-
-13. **A and B are the only two stations on an Ethernet. Each has a steady queue of frames to send. Both A and B attempt to transmit a frame, collide, and A wins the first back off race. At the end of this successful transmission by A, both A and B at tempt to transmit and collide. The probability that A wins the second back off race is—** *[nipu bhai mcq 459]*  
-   (a) 0.5  
-   (b) 0.625  
-   (c) 0.75  
-   (d) 1.0
-
-   answer: b — 0.625  
-   explanation: When both station A and B transmit and collied: Probability of A win 1 back off race = 1/4 = 0.25 When again A and B transmit and collied Probability of A win 2nd backoff race = 5/8 = 0.625
-
-14. **Which of the following statements is TRUE about CSMA/CD** *[nipu bhai mcq 460]*  
-   (a) IEEE 802.11 wireless LAN runs CSMA/CD protocol  
-   (b) Ethernet is not based on CSMA/CD protocol  
-   (c) CSMA/CD is not suitable for a high propagation delay network like satellite network  
-   (d) There is no contention in a CSMA/CD network
-
-   answer: c — CSMA/CD is not suitable for a high propagation delay network like satellite network  
-   explanation: IEEE 802.11 wireless LAN run CSMA/CA instead of CSMA/CD, while ethernet uses CSMA/CD. - In CSMA/CD network more one station can transmit data at a same time, hance contention possible. - CSMA/CD is not used for network which has high propagation delay since, efficiency will be very less when collision is happen.
-
-15. **Which of the following is not a field in the Ethernet message packet?** *[nipu bhai mcq 465]*  
-   (a) Type  
-   (b) Data  
-   (c) Pin-code  
-   (d) Address
-
-   answer: c — Pin-code  
-   explanation: Pincode is not related to ethernet message packet.
-
-16. **Contention is** *[nipu bhai mcq 469]*  
-   (a) One or more conductors that serve as a common connection for a related group of devices.  
-   (b) A continuous frequency capable of being modulated or impressed with a second signal.  
-   (c) The condition when two or more stations attempt to use the same channel at the same time.  
-   (d) A collection of interconnected functional units that provides a data communications service among stations attached to the network.
-
-   answer: c — The condition when two or more stations attempt to use the same channel at the same time.  
-   explanation: Contention is the situation when two or more stations attempts to use the same channel at same time which will increase chances of collision
-
-17. **Which of the following has the smallest default maximum Physical Receive Packet size?** *[nipu bhai mcq 470]*  
-   (a) ARCnet  
-   (b) Ethernet  
-   (c) Token Ring [4 Mbps]  
-   (d) Token Ring [16 Mbps]
-
-   answer: b — Ethernet  
-   explanation: | | Min | Default maximum | |---|---|---| | Ethernet | 576 | 1500 | | Token ring (4 Mbps) | 576 | 2002 | | Token ring [16 Mbps] | 576 | 4352 |
-
-18. **Which of the following statement is/are false about CSMA/CD protocol.** *[nipu bhai mcq 478]*  
-   (a) To detect collision in CSMD/CD transmission time should be greater than or equal to twice of propagation delay (Tx>2Tp).  
-   (b) Ethernet is not based on CSMA/CD.  
-   (c) There is no contention in CSMA/CD Network.  
-   (d) There is contention in CSMA/CD Network.
-
-   answer: b, c  
-   explanation: Ethernet is built on CSMA/CD and a CSMA/CD network does have contention - stations compete for the shared medium - so (b) and (c) are the false statements. The Tx >= 2Tp condition in (a) is the real requirement for detecting a collision.
-
-19. **Which of the following are Gigabit Ethernets?** *[nipu bhai mcq 488]*  
-   (a) 1000 BASE-LX  
-   (b) 1000 BASE-CX  
-   (c) 1000 BASE-SX  
-   (d) All of the mentioned
-
-   answer: d — All of the mentioned  
-   explanation: In computer networking, Gigabit Ethernet (GbE or 1 GigE) is a term describing various technologies for transmitting Ethernet frames at a rate of a gigabit per second (1,000,000,000 bits per second), as defined by the IEEE 802.3-2008 standard. It came into use beginning in 1999, gradually supplanting Fast Ethernet in wired local networks, as a result of being considerably faster.
-
-20. **Which command is used to configure telnet for remote access?** *[nipu bhai mcq 493]*  
-   (a) enable  
-   (b) login  
-   (c) line vty 0 4  
-   (d) interface fastEthernet 0/1
-
-   answer: c — line vty 0 4  
-   explanation: "line vty 0 4" is used to configure telnet for remote access, "0 4" specifies the number of simultaneous users in this case 5. "login" command is used to specify when the password is to be asked, "enable" is used to access privileged mode and "interface fastEthernet 0/1" is used to access the interface for ethernet port 0/1.
-
-## Network Devices & Configuration (20)
 
 
 
@@ -741,7 +568,202 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    answer: d — when autonomous system is transit AS  
    explanation: Border gateway protocol is more useful when the AS is transit because BGP is capable of inter-domain routing. So, it can handle the data traffic well when the ASs are transit.
 
-## Networking Fundamentals & Terminology (15)
+21. **Packet filtering firewalls are deployed on ______** *[nipu bhai mcq 523]*  
+   (a) routers  
+   (b) switches  
+   (c) hubs  
+   (d) repeaters
+
+   answer: a — routers  
+   explanation: Packet filtering firewalls are deployed on routers that help in connecting internal network worldwide via the internet.
+
+## LAN Technologies & Media Access (20)
+
+
+
+
+1. **Which one of the following is not a class of LAN** *[nipu bhai mcq 442]*  
+   (a) Broadband  
+   (b) CSMA/CD  
+   (c) Token bus  
+   (d) Token ring
+
+   answer: a — Broadband  
+   explanation: Broadband is not used in LAN. CSMA/CD, Token Bus (this is a logical LAN topology), and Token Ring are all access methods or protocols used in Local Area Networks (LANs) to manage how devices share the communication medium. Broadband, on the other hand, refers to a type of transmission or network connection, typically used in Wide Area Networks (WANs) and internet access specifically tied to LAN communication protocols.
+
+2. **Local area networks can transmit** *[nipu bhai mcq 454]*  
+   (a) Faster than telecommunications over public telephone lines.  
+   (b) Slower than telecommunications over public telephone lines.  
+   (c) Using twisted-pair wiring or coaxial cables.  
+   (d) Both (a) and (c)
+
+   answer: d — Both (a) and (c)  
+   explanation: Local area network can transmit faster than telecommunications over public telephone lines because they uses twisted pair wiring or coaxial cable, which has faster data transmission rate.
+
+3. **FDDI is** *[nipu bhai mcq 454]*  
+   (a) Ring network  
+   (b) Star network  
+   (c) Mesh network  
+   (d) Bus based network
+
+   answer: a — Ring network  
+   explanation: Fiber Distributed Data Interface (FDDI) is a local area network. It supports data rates of 100 Mbps and provides a high speed alternative to Ethernet and Token Ring. It is a ring network.
+
+4. **What is the default maximum packet size for 16 MB Token Ring Network?** *[nipu bhai mcq 455]*  
+   (a) 576 bytes  
+   (b) 1101 bytes  
+   (c) 2202 bytes  
+   (d) 4352 bytes
+
+   answer: d — 4352 bytes  
+   explanation: 16 MB token ring has min packet size is 576 B, maximum and default packet size is 4352B.
+
+5. **PURE ALOHA** *[nipu bhai mcq 456]*  
+   (a) Does not require global time synchronization  
+   (b) Does require global time synchronization  
+   (c) Both (a) and (b)  
+   (d) None of these
+
+   answer: a — Does not require global time synchronization  
+   explanation: Pure ALOHA does not require global time synchronization. If the frames are destroyed when collision occurs, the sender just waits a random amount of time and sends it again. The waiting time must be random or the same frames will collide over and over, in lock step.
+
+6. **Slotted ALOHA** *[nipu bhai mcq 456]*  
+   (a) Divide time into discrete intervals  
+   (b) Require global time synchronization  
+   (c) Both (a) and (b)  
+   (d) None of these
+
+   answer: a — Divide time into discrete intervals  
+   explanation: Slotted ALOHA divide time into discrete intervals, each interval corresponding to one frame.
+
+7. **CSMA/CD** *[nipu bhai mcq 456]*  
+   (a) Is an important protocol  
+   (b) Is IEEE 802.3 (ethernet)  
+   (c) Both (a) and (b)  
+   (d) None of these
+
+   answer: c — Both (a) and (b)  
+   explanation: Carrier-sense multiple access with collision. detection (CSMA/CA) is a media control method used in ethernet technology for LAN. It uses a carrier-sending scheme in which a transmitting station detects collision by sensing. transmission from other stations while transmitting a frame.
+
+8. **In the carrier sense network if the prevailing condition is a 'channel busy, then if the technique used is** *[nipu bhai mcq 456]*  
+   (a) Non-persistent then it results in randomized wait and sense.  
+   (b) 1-persistent then the channel is continually sensed.  
+   (c) p-persistent then randomized retransmission is done,  
+   (d) Both (a) and (b)
+
+   answer: d — Both (a) and (b)  
+   explanation: 1-persistent: When the transmitting node is ready to transmit it senses the transmission medium for idle or busy. If idle, then it transmits immediately. Non-persistent: When the transmitting node is ready to transmit data, it senses the transmission medium for idle or busy. If idle, then it transmits immediately. If busy, then it waits for a random period of time before repeating the whole cycle again. P-persistent: When the transmitting node is ready to transmit data, it senses the transmission medium for idle or busy. If idle, then it transmits a frame with probability 'p'. If busy, then it senses the transmission medium continuously until it becomes idle, the transmits with probability 'p'.
+
+9. **In some types of networks, a special packet called the token is used to guarantee access to the network media which of the following network can't use this method?** *[nipu bhai mcq 458]*  
+   (a) ARCnet  
+   (b) FDDI  
+   (c) ATM  
+   (d) Token Ring
+
+   answer: c — ATM  
+   explanation: Asynchronous transfer mode (ATM) is a tele-communication concept for carriage of a compute range of user traffic, including voice, data and video signals. It was designed for a network that must handle both traditionals high-throughput data traffic and real-time, low-latency context such as voice and video.
+
+10. **In the Ethernet network, what method is used to access the media?** *[nipu bhai mcq 458]*  
+   (a) Demand priority  
+   (b) CSMA/CD  
+   (c) Polling  
+   (d) CSMA/CA
+
+   answer: b — CSMA/CD  
+   explanation: CSMA/CD is used on ethernet to access the media.
+
+11. **Consider's be the average number of new frames generated per frame time. If s > 1, then (nearly)** *[nipu bhai mcq 458]*  
+   (a) Frame not at all collide  
+   (b) Every frame will suffer collision  
+   (c) Maximum utilization of channel  
+   (d) No change in throughput
+
+   answer: b — Every frame will suffer collision  
+   explanation: S > 1, the user is generating frames at a higher rate than the channel can handle and nearly every frame will suffer collisions.
+
+12. **A 2 Km long broadcast LAN has 10^7 bps bandwidth and uses CSMA/CD. The signal travels along the wire at 2 × 10^8 m/s. What is the minimum packet size that can be used on this network?** *[nipu bhai mcq 459]*  
+   (a) 50 bytes  
+   (b) 100 bytes  
+   (c) 200 bytes  
+   (d) None of these
+
+   answer: d — None of these  
+   explanation: In CSMA/CD the minimum frame size = 2 × Z × Data rate (Bandwidth) ∵ Z = d / v = Distance / Velocity d = 2 Km = 2 × 10^3 m v = 2 × 10^8 m/sec Z = d / v = (2 × 10^3 m) / (2 × 10^8 m/sec) = 10^-5 sec Data rate = 10^7 bps Minimum packet size = 2 \* 10^-5 \* 10^7 = 2 \* 10^2 = 200 bits = 200 / 8 = 25 bytes
+
+13. **A and B are the only two stations on an Ethernet. Each has a steady queue of frames to send. Both A and B attempt to transmit a frame, collide, and A wins the first back off race. At the end of this successful transmission by A, both A and B at tempt to transmit and collide. The probability that A wins the second back off race is—** *[nipu bhai mcq 459]*  
+   (a) 0.5  
+   (b) 0.625  
+   (c) 0.75  
+   (d) 1.0
+
+   answer: b — 0.625  
+   explanation: When both station A and B transmit and collied: Probability of A win 1 back off race = 1/4 = 0.25 When again A and B transmit and collied Probability of A win 2nd backoff race = 5/8 = 0.625
+
+14. **Which of the following statements is TRUE about CSMA/CD** *[nipu bhai mcq 460]*  
+   (a) IEEE 802.11 wireless LAN runs CSMA/CD protocol  
+   (b) Ethernet is not based on CSMA/CD protocol  
+   (c) CSMA/CD is not suitable for a high propagation delay network like satellite network  
+   (d) There is no contention in a CSMA/CD network
+
+   answer: c — CSMA/CD is not suitable for a high propagation delay network like satellite network  
+   explanation: IEEE 802.11 wireless LAN run CSMA/CA instead of CSMA/CD, while ethernet uses CSMA/CD. - In CSMA/CD network more one station can transmit data at a same time, hance contention possible. - CSMA/CD is not used for network which has high propagation delay since, efficiency will be very less when collision is happen.
+
+15. **Which of the following is not a field in the Ethernet message packet?** *[nipu bhai mcq 465]*  
+   (a) Type  
+   (b) Data  
+   (c) Pin-code  
+   (d) Address
+
+   answer: c — Pin-code  
+   explanation: Pincode is not related to ethernet message packet.
+
+16. **Contention is** *[nipu bhai mcq 469]*  
+   (a) One or more conductors that serve as a common connection for a related group of devices.  
+   (b) A continuous frequency capable of being modulated or impressed with a second signal.  
+   (c) The condition when two or more stations attempt to use the same channel at the same time.  
+   (d) A collection of interconnected functional units that provides a data communications service among stations attached to the network.
+
+   answer: c — The condition when two or more stations attempt to use the same channel at the same time.  
+   explanation: Contention is the situation when two or more stations attempts to use the same channel at same time which will increase chances of collision
+
+17. **Which of the following has the smallest default maximum Physical Receive Packet size?** *[nipu bhai mcq 470]*  
+   (a) ARCnet  
+   (b) Ethernet  
+   (c) Token Ring [4 Mbps]  
+   (d) Token Ring [16 Mbps]
+
+   answer: b — Ethernet  
+   explanation: | | Min | Default maximum | |---|---|---| | Ethernet | 576 | 1500 | | Token ring (4 Mbps) | 576 | 2002 | | Token ring [16 Mbps] | 576 | 4352 |
+
+18. **Which of the following statement is/are false about CSMA/CD protocol.** *[nipu bhai mcq 478]*  
+   (a) To detect collision in CSMD/CD transmission time should be greater than or equal to twice of propagation delay (Tx>2Tp).  
+   (b) Ethernet is not based on CSMA/CD.  
+   (c) There is no contention in CSMA/CD Network.  
+   (d) There is contention in CSMA/CD Network.
+
+   answer: b, c  
+   explanation: Ethernet is built on CSMA/CD and a CSMA/CD network does have contention - stations compete for the shared medium - so (b) and (c) are the false statements. The Tx >= 2Tp condition in (a) is the real requirement for detecting a collision.
+
+19. **Which of the following are Gigabit Ethernets?** *[nipu bhai mcq 488]*  
+   (a) 1000 BASE-LX  
+   (b) 1000 BASE-CX  
+   (c) 1000 BASE-SX  
+   (d) All of the mentioned
+
+   answer: d — All of the mentioned  
+   explanation: In computer networking, Gigabit Ethernet (GbE or 1 GigE) is a term describing various technologies for transmitting Ethernet frames at a rate of a gigabit per second (1,000,000,000 bits per second), as defined by the IEEE 802.3-2008 standard. It came into use beginning in 1999, gradually supplanting Fast Ethernet in wired local networks, as a result of being considerably faster.
+
+20. **Which command is used to configure telnet for remote access?** *[nipu bhai mcq 493]*  
+   (a) enable  
+   (b) login  
+   (c) line vty 0 4  
+   (d) interface fastEthernet 0/1
+
+   answer: c — line vty 0 4  
+   explanation: "line vty 0 4" is used to configure telnet for remote access, "0 4" specifies the number of simultaneous users in this case 5. "login" command is used to specify when the password is to be asked, "enable" is used to access privileged mode and "interface fastEthernet 0/1" is used to access the interface for ethernet port 0/1.
+
+## Networking Fundamentals & Terminology (19)
+
 
 
 
@@ -880,7 +902,44 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    answer: c — Script Kiddies  
    explanation: Script Kiddies are new to hacking and at the same time do not have many interests in developing coding skills or find bugs of their own in systems; rather they prefer downloading of available tools (developed by elite hackers) and use them to break any system or network. They just try to gain attention of their friend circles.
 
+16. **Transit time and response time measure the ______ of a network** *[nipu bhai mcq 515]*  
+   (a) Performance  
+   (b) Reliability  
+   (c) Security  
+   (d) Longevity
+
+   answer: a — Performance  
+   explanation: Transit time and response time say how fast the network does its work, so they measure performance. Reliability concerns failure, and security concerns protection.
+
+17. **Network failure is primarily a ______ issue.** *[nipu bhai mcq 515]*  
+   (a) Performance  
+   (b) Reliability  
+   (c) Security  
+   (d) Longevity
+
+   answer: b — Reliability  
+   explanation: A network going down is a reliability problem: reliability is measured by how often it fails, how long it takes to recover and how robust it is against disaster.
+
+18. **______ is a network reliability issue.** *[nipu bhai mcq 515]*  
+   (a) The number of users  
+   (b) The type of transmission medium  
+   (c) The frequency of failure  
+   (d) Unauthorized access
+
+   answer: c — The frequency of failure  
+   explanation: How often the network fails is a reliability measure. The number of users and the medium affect performance, and unauthorized access is a security issue.
+
+19. **Which of the following deals with network intrusion detection and real-time traffic analysis?** *[nipu bhai mcq 533]*  
+   (a) John the Ripper  
+   (b) L0phtCrack  
+   (c) Snort  
+   (d) Nessus
+
+   answer: c — Snort  
+   explanation: Snort is a network intrusion detecting application that deals with real-time traffic analysis. As the rules are set and kept updated, they help in matching patterns against known patterns and protect your network.
+
 ## Application Layer Protocols (14)
+
 
 
 
@@ -1014,6 +1073,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
 
 
 
+
 1. **FDM devices can operate** *[nipu bhai mcq 455]*  
    (a) On multipoint analog data channels  
    (b) More efficiently than dumb TDMS  
@@ -1126,6 +1186,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
 
 
 
+
 1. **Which of the following tasks is not done by data link layer?** *[nipu bhai mcq 453]*  
    (a) framing  
    (b) error control  
@@ -1211,6 +1272,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
 
 
 
+
 1. **Adaptive or dynamic directory used in packet routing changes** *[nipu bhai mcq 457]*  
    (a) Within each user session  
    (b) With each user session  
@@ -1292,7 +1354,8 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    answer: c — Less routing loops  
    explanation: Link state routing causes less loops when compared to distance vector routing. It is because, complete topology information will be there at each router and this information prevents misunderstandings which leads to loops.
 
-## Network Types & Topology (7)
+## Network Types & Topology (8)
+
 
 
 1. **A network that requires human intervention to route signals is called a** *[nipu bhai mcq 475]*  
@@ -1358,7 +1421,17 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    answer: a — File server  
    explanation: A file server allows LAN users to share computer programs and data. It uses the File Transfer Protocol to provide this feature on ports 20 and 21. The file server works as a medium for the transfer.
 
-## Wireless & Mobile Communication (7)
+8. **Computer viruses are ______** *[nipu bhai mcq 510]*  
+   (a) Man Made  
+   (b) Naturally Occur  
+   (c) Machine Made  
+   (d) All of these
+
+   answer: a — Man Made  
+   explanation: Computer viruses are man made: somebody writes the code deliberately. Nothing about them arises on its own.
+
+## Wireless & Mobile Communication (8)
+
 
 
 1. **What frequency range is used for microwave communications, satellite and radar?** *[nipu bhai mcq 476]*  
@@ -1424,7 +1497,17 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    answer: c — 3G digital systems  
    explanation: CDMA (Code Division Multiple Access) allows multiple users to share the same frequency band simultaneously using unique codes. It was widely used in 3G systems like IS-95 and later evolved in 3G/4G networks.
 
-## Subnetting & IP Addressing (6)
+8. **Which of the below-mentioned tool is used for Wi-Fi hacking?** *[nipu bhai mcq 533]*  
+   (a) Wireshark  
+   (b) Nessus  
+   (c) Aircrack-ng  
+   (d) Snort
+
+   answer: c — Aircrack-ng  
+   explanation: Aircrack-ng is the toolkit used to attack Wi-Fi, capturing frames and cracking WEP and WPA keys. Wireshark only captures traffic, while Nessus scans for vulnerabilities and Snort is an intrusion detection system.
+
+## Subnetting & IP Addressing (7)
+
 
 
 1. **IP address can be used to specify a broadcast and map to hardware broadcast if available. By conversion broadcast address has hosted all bits** *[nipu bhai mcq 466]*  
@@ -1481,7 +1564,17 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    answer: a — domain name system  
    explanation: Domain name system is the way the internet domain names are stored and translated to IP addresses. The domain names systems matches the name of website to ip addresses of the website.
 
+7. **Which of the following do Cyber attackers commonly target for fetching IP addresses of a target or victim user?** *[nipu bhai mcq 532]*  
+   (a) ip tracker  
+   (b) emails  
+   (c) websites  
+   (d) web pages
+
+   answer: c — websites  
+   explanation: Enumeration by cyber-attackers is also feasible via websites since attackers target websites in order to obtain the victim's or target user's IP address.
+
 ## Switching Techniques (6)
+
 
 
 
@@ -1543,6 +1636,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
 
 
 
+
 1. **Which of the following isn't a type of transmission mode?** *[nipu bhai mcq 442]*  
    (a) physical  
    (b) simplex  
@@ -1589,6 +1683,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    explanation: Start and stop bits used in serial communication to achieve synchronization. These are not a part of data.
 
 ## Error Detection & Correction (5)
+
 
 
 
@@ -1641,6 +1736,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
 
 
 
+
 1. **Manchester code is a** *[nipu bhai mcq 456]*  
    (a) Non-return to zero code  
    (b) Polar code  
@@ -1669,6 +1765,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    explanation: The frequency range of coaxial cable = 10^6 Hz to 10^8 Hz
 
 ## Network Topologies (2)
+
 
 
 

@@ -1,9 +1,9 @@
 <!-- TOC START -->
-**Table of Contents** — 3 subtopics · 6 questions
+**Table of Contents** — 3 subtopics · 8 questions
 
 MCQ **practice questions** for **Digital Logic Design**, transcribed from the Nipu bhai book - with answers and explanations. These came from no real exam, so under RULE 1c they belong in `practice mcq questions/` once reviewed and are never counted in the previous-year count reports.
 
-- [Logic Gates & Universal Gates (4)](#logic-gates--universal-gates-4)
+- [Logic Gates & Universal Gates (6)](#logic-gates--universal-gates-6)
 - [Counters & Shift Registers (1)](#counters--shift-registers-1)
 - [Logic Families & Digital ICs (1)](#logic-families--digital-ics-1)
 
@@ -11,7 +11,8 @@ MCQ **practice questions** for **Digital Logic Design**, transcribed from the Ni
 
 ---
 
-## Logic Gates & Universal Gates (4)
+## Logic Gates & Universal Gates (6)
+
 
 1. **Packets of the same session may be routed through different paths in** *[nipu bhai mcq 467]*  
    (a) TCP, but not UDP  
@@ -49,7 +50,26 @@ MCQ **practice questions** for **Digital Logic Design**, transcribed from the Ni
    answer: b — differential Manchester  
    explanation: Differential Manchester always has a transition in the middle of the bit for synchronization, but the bit value is decided by whether there is also a transition at the start of the bit.
 
+5. **On comparing AES with DES, which of the following functions from DES does not have an equivalent AES function?** *[nipu bhai mcq 529]*  
+   (a) f function  
+   (b) permutation p  
+   (c) swapping of halves  
+   (d) XOR of subkey with function f
+
+   answer: c — swapping of halves  
+   explanation: DES splits data into left and right halves and swaps them in each round. AES does not perform half swapping; it uses substitution, shift rows, mix columns, and add round keys.
+
+6. **What is a one-way password file?** *[nipu bhai mcq 530]*  
+   (a) A scheme in which the password is jumbled and stored  
+   (b) A scheme in which the password is XOR with a key and stored  
+   (c) A scheme in which the hash of the password is stored  
+   (d) A scheme in which the password is passed through a PRF, which is then stored
+
+   answer: c — A scheme in which the hash of the password is stored  
+   explanation: In a one-way password file the system stores only the hash of the password. At login it hashes what was typed and compares the hashes, so the file never holds a recoverable password. (Note: this question and the 'effectiveness of a 128 bit hash value' item keyed to 2^-112 sit oddly beside the 2^-n rule above, so that key is worth re-checking before merging.)
+
 ## Counters & Shift Registers (1)
+
 
 1. **How many digits of the network user Address are known as the DNIC (Data Network Identification Code)?** *[nipu bhai mcq 468]*  
    (a) First three  
@@ -61,6 +81,7 @@ MCQ **practice questions** for **Digital Logic Design**, transcribed from the Ni
    explanation: As per the format, the first 4 digits of the international data number, the three digits that may represent the counter code one 1-digit network code i.e. the network digit.
 
 ## Logic Families & Digital ICs (1)
+
 
 1. **During normal IP packet forwarding by routers which of the following packet fields are updated** *[nipu bhai mcq 468]*  
    (a) IP header source address  
