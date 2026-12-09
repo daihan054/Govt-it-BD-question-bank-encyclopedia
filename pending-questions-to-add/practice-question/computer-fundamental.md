@@ -1,18 +1,19 @@
 <!-- TOC START -->
-**Table of Contents** — 4 subtopics · 108 questions
+**Table of Contents** — 4 subtopics · 166 questions
 
 MCQ **practice questions** for **Computer Fundamental**, transcribed from the Nipu bhai book - with answers and explanations. These came from no real exam, so under RULE 1c they belong in `practice mcq questions/` once reviewed and are never counted in the previous-year count reports.
 
-- [Computer Fundamentals & Generations (90)](#computer-fundamentals--generations-90)
-- [Number Systems & Data Representation (13)](#number-systems--data-representation-13)
-- [Hardware Components & Peripherals (3)](#hardware-components--peripherals-3)
-- [Acronyms & Abbreviations (2)](#acronyms--abbreviations-2)
+- [Computer Fundamentals & Generations (129)](#computer-fundamentals--generations-129)
+- [Number Systems & Data Representation (18)](#number-systems--data-representation-18)
+- [Hardware Components & Peripherals (15)](#hardware-components--peripherals-15)
+- [Acronyms & Abbreviations (4)](#acronyms--abbreviations-4)
 
 <!-- TOC END -->
 
 ---
 
-## Computer Fundamentals & Generations (90)
+## Computer Fundamentals & Generations (129)
+
 
 
 
@@ -894,7 +895,361 @@ MCQ **practice questions** for **Computer Fundamental**, transcribed from the Ni
    answer: a — 60  
    explanation: You have 5 digits (1-5), and need to form 3-digit numbers without repetition: - First digit: 5 choices - Second digit: 4 choices - Third digit: 3 choices 5×4×3=60
 
-## Number Systems & Data Representation (13)
+91. **Super computers are mainly useful for** *[nipu bhai mcq 712]*  
+   (a) Mathematical intensive scientific applications  
+   (b) Data-retrieval operations  
+   (c) Input-output intensive processing  
+   (d) All of the above
+
+   answer: a — Mathematical intensive scientific applications  
+   explanation: A supercomputer is a computer with a high level of performance compared to a general-purpose computer. Performance of a supercomputer is measured in floating-point operations per second (FLOPS) instead of million instructions per second (MIPS).
+
+92. **A digital computer did not score over, an analog computer in terms of** *[nipu bhai mcq 712]*  
+   (a) speed  
+   (b) accuracy  
+   (c) reliability  
+   (d) cost
+
+   answer: b — accuracy  
+   explanation: The basic difference between analog and digital computers is the type of data they process. Digital computer process data which is binary, i.e. in the form of 0 and 1. Analog computers operate on mathematical variables in the form of physical quantities that are continuously varying.
+
+93. **In analog computer** *[nipu bhai mcq 712]*  
+   (a) input is first converted to digital form  
+   (b) input is never converted to digital form  
+   (c) output is displayed in digital form  
+   (d) all of them
+
+   answer: a — input is first converted to digital form  
+   explanation: An analog computer works directly on continuously changing physical quantities such as voltage, pressure or temperature, and its output is also continuous, usually shown on a dial or a graph. NOTE: the book keys option (a), but an analog machine does not convert its input to digital form at all — by that definition option (b) is the correct statement, so this answer key should be reviewed.
+
+94. **Which of the following is the first generation of computer?** *[nipu bhai mcq 712]*  
+   (a) EDSAC  
+   (b) IBM-1401  
+   (c) CDC-1604  
+   (d) ICL-2900
+
+   answer: a — EDSAC  
+   explanation: The Electronic Delay Storage Automatic Calculator (EDSAC), developed at Britain’s Cambridge University, ran its first programs in 1949. It became the first stored-program computer in regular use, heralding the transition from test to tool.
+
+95. **Chief component of first generation computer was** *[nipu bhai mcq 712]*  
+   (a) transistors  
+   (b) vacuum tubes and valves  
+   (c) integrated circuits  
+   (d) none of them
+
+   answer: b — vacuum tubes and valves  
+   explanation: The computers of first generation used vacuum tubes as the basic components for memory and circuitry for CPU (Central Processing Unit).
+
+96. **Modern Computer are very reliable but they are not** *[nipu bhai mcq 713]*  
+   (a) fast  
+   (b) powerful  
+   (c) infallible  
+   (d) cheap
+
+   answer: c — infallible  
+   explanation: Modern Computers are very reliable but they are not Infallible. A computer is a device that can be instructed to carry out sequences of arithmetic or logical operations automatically via computer programming. Modern computers have the ability to follow generalized sets of operations, called programs. These programs enable computers to perform an extremely wide range of tasks.
+
+97. **Which of the following required large computer memory?** *[nipu bhai mcq 713]*  
+   (a) imaging  
+   (b) graphics  
+   (c) voice  
+   (d) all of them
+
+   answer: d — all of them  
+   explanation: Images, graphics and voice are all stored as large streams of samples or pixels rather than as a few characters, so each of them eats far more memory than plain text. All three therefore need a large computer memory.
+
+98. **Super Computer was invented by** *[nipu bhai mcq 714]*  
+   (a) J.H. Van Tassel  
+   (b) J.C Perrier  
+   (c) W.L. Judson  
+   (d) A.J. Garnering
+
+   answer: a — J.H. Van Tassel  
+   explanation: The book credits J. H. Van Tassel with the invention of the supercomputer. (In common computing history Seymour Cray is called the father of supercomputing, so remember this one as the book's keyed answer.)
+
+99. **Second Generations computers were developed during** *[nipu bhai mcq 714]*  
+   (a) 1949 to 1955  
+   (b) 1956 to 1965  
+   (c) 1965 to 1970  
+   (d) 1970 to 1990
+
+   answer: c — 1965 to 1970  
+   explanation: The period of second generation was from 1959-1965. In this generation, transistors were used that were cheaper, consumed less power, more compact in size, more reliable and faster than the first generation machines made of vacuum tubes.
+
+100. **The special files of DOS are** *[nipu bhai mcq 715]*  
+   (a) COM  
+   (b) EXE  
+   (c) BATCH  
+   (d) all of them
+
+   answer: d — all of them  
+   explanation: In MS-DOS the special “executable” file types are .COM, .EXE and .BAT (batch) files — the command interpreter can run all three directly, so all of them count as DOS's special files.
+
+101. **One computer that is not considered a portable computer is** *[nipu bhai mcq 715]*  
+   (a) minicomputer  
+   (b) a laptop computer  
+   (c) both a and b  
+   (d) none of them
+
+   answer: a — minicomputer  
+   explanation: One computer that is not considered a portable is Minicomputer. In the sense that they can be moved relatively easily, yes, but most times when people are thinking of portable computers they're thinking of a machine that can run on battery power with its own monitor in tow. A mini oc has neither of those crucial features.
+
+102. **Most important advantages of an IC is its** *[nipu bhai mcq 717], [nipu bhai mcq 718]*  
+   (a) easy replacement in case of circuit failure  
+   (b) extremely high reliability  
+   (c) reduced cost  
+   (d) low powers consumption
+
+   answer: b — extremely high reliability  
+   explanation: Because every component inside an integrated circuit is formed on one piece of silicon with no soldered joints or loose wires to fail, an IC is far more reliable than the same circuit built from separate parts. NOTE: the same question appears again later in the book keyed to “reduced cost”, so the two keys disagree — reliability is the answer usually accepted.
+
+103. **The act of retrieving existing data from memory is called** *[nipu bhai mcq 717]*  
+   (a) read-out  
+   (b) read from  
+   (c) read  
+   (d) all of them
+
+   answer: d — all of them  
+   explanation: Fetching data that is already stored in memory is called reading, and all three wordings — read, read from, read-out — are used for the same operation, so all of them are correct.
+
+104. **All modern computer operate on** *[nipu bhai mcq 717]*  
+   (a) information  
+   (b) floppies  
+   (c) data  
+   (d) word
+
+   answer: c — data  
+   explanation: Every modern computer takes in raw facts and figures — data — processes them and produces information as the result. So the machine operates on data; information is what comes out of the processing.
+
+105. **The first electronic computer in the world was** *[nipu bhai mcq 718]*  
+   (a) UNIVAC  
+   (b) EDVAC  
+   (c) ENIAC  
+   (d) all of them
+
+   answer: c — ENIAC  
+   explanation: ENIAC (Electronic Numerical Integrator and Computer, 1946) is counted as the world's first general-purpose electronic computer. EDVAC and UNIVAC came after it.
+
+106. **Binary circuit elements have** *[nipu bhai mcq 718]*  
+   (a) one stable state  
+   (b) two stable state  
+   (c) three stable state  
+   (d) none of them
+
+   answer: b — two stable state  
+   explanation: A binary element is one that rests in either of exactly two stable states — on/off, high/low, 1/0. That is why a flip-flop can store one bit, and it is the reason computers use the binary number system.
+
+107. **Which statement is valid about computer program?** *[nipu bhai mcq 718]*  
+   (a) it is understood by a computer  
+   (b) it is understood by programmer  
+   (c) it is understood user  
+   (d) all of them
+
+   answer: d — all of them  
+   explanation: A program is written in a language the programmer can read, translated into instructions the computer can execute, and run for the benefit of the user — so in its own way each of the three statements holds, which is why the book keys “all of them”.
+
+108. **An error in computer data is called** *[nipu bhai mcq 719]*  
+   (a) chip  
+   (b) bug  
+   (c) CPU  
+   (d) storage
+
+   answer: b — bug  
+   explanation: A mistake or fault in a program or in its data is called a bug, and removing it is called debugging. The name goes back to an actual insect found inside an early electromechanical computer.
+
+109. **An online backing storage system capable of storing larger quantities of data of** *[nipu bhai mcq 719]*  
+   (a) CPU  
+   (b) memory  
+   (c) mass storage  
+   (d) secondary storage
+
+   answer: c — mass storage  
+   explanation: Mass storage is the term for an online storage system — tape libraries, disk arrays, optical jukeboxes — that keeps very large quantities of data available to the computer at a low cost per byte.
+
+110. **A C variable cannot start with** *[nipu bhai mcq 719], [nipu bhai mcq 720]*  
+   (a) An alphabet  
+   (b) A number  
+   (c) A special symbol other than underscore  
+   (d) both (b) and (c)
+
+   answer: d — both (b) and (c)  
+   explanation: A C identifier must begin with a letter or an underscore. So it cannot start with a digit, and it cannot start with any special symbol other than the underscore — both (b) and (c) are forbidden.
+
+111. **Which of the following is allowed in a C Arithmetic instruction** *[nipu bhai mcq 719]*  
+   (a) []  
+   (b) {}  
+   (c) ()  
+   (d) None of the above
+
+   answer: c — ()  
+   explanation: C uses only ordinary parentheses ( ) to group parts of an arithmetic expression. Square brackets belong to arrays and braces mark a block of statements, so neither can be used for grouping in an arithmetic instruction.
+
+112. **Which is the right way to declare constant in C?** *[nipu bhai mcq 719]*  
+   (a) int constant var =10;  
+   (b) int const var = 10;  
+   (c) const int var = 10;  
+   (d) B & C Both
+
+   answer: d — B & C Both  
+   explanation: The const qualifier may be written before or after the type, so both `int const var = 10;` and `const int var = 10;` are valid and mean the same thing. `int constant var = 10;` is wrong because `constant` is not a C keyword.
+
+113. **Which one of the following sentences is true ?** *[nipu bhai mcq 719]*  
+   (a) The body of a while loop is executed at least once.  
+   (b) The body of a do … while loop is executed at least once.  
+   (c) The body of a do … while loop is executed zero or more times.  
+   (d) A for loop can never be used in place of a while loop.
+
+   answer: b — The body of a do … while loop is executed at least once.  
+   explanation: A do … while loop tests its condition after running the body, so the body always runs at least once. A while loop tests first, so its body may run zero times.
+
+114. **The statement print f (“%d”, 10 ?0 ?5 : 1 : 12); will print?** *[nipu bhai mcq 719]*  
+   (a) 10  
+   (b) 0  
+   (c) 12  
+   (d) 1
+
+   answer: d — 1  
+   explanation: The conditional operator is right-associative, so `10 ? 0 ? 5 : 1 : 12` groups as `10 ? (0 ? 5 : 1) : 12`. Since 10 is non-zero the first condition is true, so the inner expression is evaluated; there 0 is false, so the result is 1.
+
+115. **Standard ANSI C recognizes ______ number of keywords?** *[nipu bhai mcq 720]*  
+   (a) 30  
+   (b) 32  
+   (c) 24  
+   (d) 36
+
+   answer: b — 32  
+   explanation: Standard ANSI C (C89/C90) defines 32 reserved keywords, such as int, for, while, return and struct. Later standards added a few more, but 32 is the number asked for in exams.
+
+116. **Which one of the following is not a valid identifier?** *[nipu bhai mcq 720]*  
+   (a) \_examveda  
+   (b) 1examveda  
+   (c) exam\_veda  
+   (d) examveda1
+
+   answer: b — 1examveda  
+   explanation: `1examveda` is invalid because an identifier may not begin with a digit. The other three begin with an underscore or a letter and contain only letters, digits and underscores, so they are legal.
+
+117. **Which of the following is not a correct variable type?** *[nipu bhai mcq 720]*  
+   (a) float  
+   (b) real  
+   (c) int  
+   (d) double
+
+   answer: b — real  
+   explanation: C has float, int and double, but there is no type called `real`. (Pascal uses `real`; in C you use float or double for real numbers.)
+
+118. **What is the difference between a declaration and a definition of a variable?** *[nipu bhai mcq 720]*  
+   (a) Both can occur multiple times, but a declaration must occur first.  
+   (b) A definition occurs once, but a declaration may occur many times.  
+   (c) Both can occur multiple times, but a definition must occur first.  
+   (d) A declaration occurs once, but a definition may occur many times.
+
+   answer: d — A declaration occurs once, but a definition may occur many times.  
+   explanation: A declaration only tells the compiler the name and type of a variable, so it may appear in many files or many times; a definition actually sets aside storage for it, so it must appear exactly once. NOTE: that is option (b); the book keys option (d), which states it the other way round, so this answer key should be reviewed.
+
+119. **Which of the following shows the correct hierarchy of arithmetic operations in C** *[nipu bhai mcq 720]*  
+   (a) / + \\* –  
+   (b) \\* – / +  
+   (c) + – / \\*  
+   (d) \\* / + –
+
+   answer: d — \\* / + –  
+   explanation: In C, multiplication and division are evaluated first (they have the same, higher precedence and run left to right), and addition and subtraction come after them. So the order is \* / then + −.
+
+120. **Bitwise operators can operate upon?** *[nipu bhai mcq 721]*  
+   (a) double and chars  
+   (b) floats and doubles  
+   (c) int and floats  
+   (d) ints and chars
+
+   answer: d — ints and chars  
+   explanation: Bitwise operators work on the individual bits of an integer value, so their operands must be integral types — int (and its short/long/unsigned variants) and char. They cannot be applied to float or double.
+
+121. **What is function?** *[nipu bhai mcq 721]*  
+   (a) Function is a block of statements that perform some specific task.  
+   (b) Function is the fundamental modular unit. A function is usually designed to perform a specific task.  
+   (c) Function is a block of code that performs a specific task. It has a name and it is reusable  
+   (d) All the above
+
+   answer: d — All the above  
+   explanation: A function is a named, reusable block of code written to perform one specific task, and it is the basic modular unit of a C program. All three statements describe it, so the answer is all of the above.
+
+122. **The Default Parameter Passing Mechanism is called as** *[nipu bhai mcq 721]*  
+   (a) Call by Value  
+   (b) Call by Reference  
+   (c) Call by Address  
+   (d) Call by Name
+
+   answer: a — Call by Value  
+   explanation: C passes arguments by value by default: the function receives a copy of each argument, so changing the parameter inside the function does not change the caller's variable. To change the original you must pass its address (pass a pointer).
+
+123. **int testarray[3][2][2] = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12};** *[nipu bhai mcq 722]*  
+   What value does testarray[2][1][0] in the sample code above contain? [nipu bhai mcq 722]
+
+   (a) 11  
+   (b) 7  
+   (c) 5  
+   (d) 9
+
+   answer: a — 11  
+   explanation: The initializer fills the array in row-major order, so testarray[i][j][k] holds the value at position i×4 + j×2 + k (counting from 0). For [2][1][0] that is 2×4 + 1×2 + 0 = 10, so it holds the eleventh value, 11.
+
+124. **What is the output of this program?** *[nipu bhai mcq 725]*  
+   (a) program will not compile  
+   (b) 10  
+   (c) god only knows  
+   (d) address of I
+
+   answer: b — 10  
+   explanation: The keyed answer is (b) 10. NOTE: the book printed this question without the program listing it refers to, so as printed the question cannot be worked out — the code must be restored before this question is used.
+
+125. **Prototype of a function means ______** *[nipu bhai mcq 725]*  
+   (a) Name of Function  
+   (b) Output of Function  
+   (c) Declaration of Function  
+   (d) Input of a Function
+
+   answer: c — Declaration of Function  
+   explanation: A prototype is the declaration of a function: it states the function's name, its return type and the types of its parameters, so the compiler can check every call even before the function's body appears.
+
+126. **Which of the following best describes the useful criterion for comparing the efficiency of algorithms?** *[nipu bhai mcq 726]*  
+   (a) Time  
+   (b) Memory  
+   (c) Both of the above  
+   (d) None of the above
+
+   answer: c — Both of the above  
+   explanation: Efficiency is judged on two resources: the time an algorithm takes and the memory (space) it needs. A fast algorithm that needs huge memory may be useless, so both criteria matter.
+
+127. **Which of the following case does not exist in complexity theory?** *[nipu bhai mcq 726]*  
+   (a) Best case  
+   (b) Worst case  
+   (c) Average case  
+   (d) Null case
+
+   answer: d — Null case  
+   explanation: Complexity theory describes an algorithm's running time in the best case, the worst case and the average case. There is no such thing as a “null case”.
+
+128. **Which of the following does NOT belong to the family of notations?** *[nipu bhai mcq 726]*  
+   (a) Big (O)  
+   (b) Big (Ω)  
+   (c) Big (θ)  
+   (d) Big (⋈)
+
+   answer: d — Big (⋈)  
+   explanation: The asymptotic notation family is Big-O (upper bound), Big-Omega (lower bound) and Big-Theta (tight bound), along with small-o and small-omega. “Big ⋈” is not a notation at all.
+
+129. **Which of the following covers the ‘worst’ case scenario?** *[nipu bhai mcq 726]*  
+   (a) Big (O)  
+   (b) Big (Ω)  
+   (c) Big (θ)  
+   (d) All of the above
+
+   answer: d — All of the above  
+   explanation: One can use any of the notations to represent the worst-case scenario.
+
+## Number Systems & Data Representation (18)
+
 
 
 
@@ -1025,7 +1380,53 @@ MCQ **practice questions** for **Computer Fundamental**, transcribed from the Ni
    answer: c — 256 K words  
    explanation: Here segment number is occupying 5 bits out of total of 23 bits, the remaining bits = 23 – 5 = -18 bits. The size of largest segment is hence = 2^18 words which equal to 256K words
 
-## Hardware Components & Peripherals (3)
+14. **Which of the following code used in present day computing was developed by IBM Corporation?** *[nipu bhai mcq 714]*  
+   (a) ASCII  
+   (b) Hollerith Code  
+   (c) Baudot Code  
+   (d) EBCDIC Code
+
+   answer: d — EBCDIC Code  
+   explanation: Extended binary coded decimal interchange code (EBCDIC) is an 8-bit binary code for numeric and alphanumeric characters. It was developed and used by IBM. It is a coding representation in which symbols, letters and numbers are presented in binary language.
+
+15. **The accuracy of the floating-point number representable in two 16-bit words of a computer is approximately** *[nipu bhai mcq 716]*  
+   (a) 16 digits  
+   (b) 6 digits  
+   (c) 9 digits  
+   (d) all of them
+
+   answer: a — 16 digits  
+   explanation: The accuracy of the floating-point numbers representable in two 16-bit words of a computer is approximately 16 digits. Floating Point Numbers, Scientific Notation: has a single digit to the left of the decimal point. Computer arithmetic that supports such numbers is called Floating Point. A Single-Precision floating-point number occupies 32-bits, so there is a compromise between the size of the mantissa and the size of the exponent.
+
+16. **Which of the following is the unit to express the memory of a computer?** *[nipu bhai mcq 716]*  
+   (a) complier  
+   (b) bus  
+   (c) byte  
+   (d) clone
+
+   answer: c — byte  
+   explanation: Memory size is counted in bytes (and in its multiples — kilobyte, megabyte, gigabyte). A compiler is a program, a bus is a set of wires that carry data, and a clone is a copy of a machine, so none of them is a unit of memory.
+
+17. **EBCDIC stands for** *[nipu bhai mcq 717]*  
+   (a) Extended Binary Coded Decimal Interchange Code  
+   (b) Extended Bit Code Decimal Interchange Code  
+   (c) Extended Bit Case Decimal Interchange Code  
+   (d) Extended Binary Case Decimal Interchange Code
+
+   answer: a — Extended Binary Coded Decimal Interchange Code  
+   explanation: EBCDIC stands for Extended Binary Coded Decimal Interchange Code. It is the 8-bit character code IBM developed for its mainframes, an alternative to ASCII.
+
+18. **Which statement is valid?** *[nipu bhai mcq 718]*  
+   (a) 1 KB = 1024 bytes  
+   (b) 1 MB = 2048 bytes  
+   (c) 1 MB = 1000 kilobytes  
+   (d) 1 KB = 1000 bytes
+
+   answer: a — 1 KB = 1024 bytes  
+   explanation: Memory sizes are counted in powers of two, so 1 KB = 2¹⁰ = 1024 bytes, 1 MB = 1024 KB and 1 GB = 1024 MB. That makes only option (a) valid.
+
+## Hardware Components & Peripherals (15)
+
 
 
 
@@ -1061,7 +1462,116 @@ MCQ **practice questions** for **Computer Fundamental**, transcribed from the Ni
    answer: c — Keylogging  
    explanation: Keylogging is the method or procedure of recording all the key strokes/keyboard button pressed by the user of that system.
 
-## Acronyms & Abbreviations (2)
+4. **Human beings are referred to as Homosapinens, which device is called Silicon Sapiens?** *[nipu bhai mcq 711]*  
+   (a) monitor  
+   (b) hardware  
+   (c) robot  
+   (d) computer
+
+   answer: d — computer  
+   explanation: The computer is nicknamed “Silicon Sapiens” because, like a thinking human being, it takes in information, processes it and produces a result — but its “brain” is built from silicon chips instead of living cells.
+
+5. **The memory which is programmed at the time it is manufactured** *[nipu bhai mcq 712]*  
+   (a) POM  
+   (b) RAM  
+   (c) PROM  
+   (d) EPROM
+
+   answer: c — PROM  
+   explanation: The difference between a PROM and a ROM (read-only memory) is that a PROM is manufactured as blank memory, whereas a ROM is programmed during the manufacturing process. To write data onto a PROM chip, you need a special device called a PROM programmer or PROM burner.
+
+6. **CD-ROM stands for** *[nipu bhai mcq 714]*  
+   (a) Compactable Read Only Memory  
+   (b) Compact Data Read Only Memory  
+   (c) Compactable Disk Read Only Memory  
+   (d) Compact Disk Read Only Memory
+
+   answer: d — Compact Disk Read Only Memory  
+   explanation: Short for Compact Disc Read-Only Memory, a CD-ROM is an optical disc that contains audio or software data whose memory is read-only. A CD-ROM Drive or optical drive is the device used to read them.
+
+7. **Personal computers use a number of chips mounted on a main circuit board. What is the common name for such boards?** *[nipu bhai mcq 715]*  
+   (a) daughter board  
+   (b) motherboard  
+   (c) father board  
+   (d) breadboard
+
+   answer: b — motherboard  
+   explanation: The motherboard is a printed circuit board and foundation of a computer that is the biggest board in a computer chassis. It allocates power and allows communication to and between the CPU, RAM, and all other computer hardware components.
+
+8. **Which of the devices can be used to directly image printed text?** *[nipu bhai mcq 715]*  
+   (a) OCR  
+   (b) OMR  
+   (c) MICR  
+   (d) all of them
+
+   answer: a — OCR  
+   explanation: Optical character recognition or optical character reader is the electronic or mechanical conversion of images of typed, handwritten or printed text into machine-encoded text, whether from a scanned document, a photo of a document, a scene-photo or from subtitle text superimposed on an image.
+
+9. **The output quality of a printer is measured my** *[nipu bhai mcq 716]*  
+   (a) dot per inch  
+   (b) dot per s. inch  
+   (c) dots printed per unit time  
+   (d) all of them
+
+   answer: b — dot per s. inch  
+   explanation: Print quality is expressed as the number of dots the printer can place in a given area — the more dots, the sharper the output. The book keys “dots per square inch”; the standard industry term for the same idea is dots per inch (dpi), so treat option (a) and (b) as the same concept worded differently.
+
+10. **A dumb terminal has** *[nipu bhai mcq 716]*  
+   (a) an embedded microcomputer  
+   (b) extensive memory  
+   (c) independent processing  
+   (d) a keyboard and screen
+
+   answer: d — a keyboard and screen  
+   explanation: A dumb terminal is simply an output device that accepts data from the CPU. In contrast, a smart terminal is a monitor that has its own processor for special features, such as bold and blinking characters.
+
+11. **Plotter accuracy is measured in terms of repeatable and** *[nipu bhai mcq 717]*  
+   (a) buffer size  
+   (b) resolution  
+   (c) vertical dimensions  
+   (d) intelligence
+
+   answer: c — vertical dimensions  
+   explanation: Plotter accuracy is measured in terms of repeatability and resolution. Resolution the smallest increment the system can display or measure. A system can have a high resolution with poor repeatability and accuracy. Resolution is a primary concern in applications regarding speed control or surface finish.
+
+12. **Regarding a VDU, which statement is more correct?** *[nipu bhai mcq 717]*  
+   (a) it is an output device  
+   (b) it is an input device  
+   (c) it is a peripheral device  
+   (d) it is hardware item
+
+   answer: c — it is a peripheral device  
+   explanation: A VDU (Visual Display Unit, the monitor) sits outside the CPU and is attached to it, so calling it a peripheral device is the most complete description. It is also hardware and an output device, but “peripheral” is the statement that is correct in every sense.
+
+13. **Two kinds of main memory are** *[nipu bhai mcq 718]*  
+   (a) primary and secondary  
+   (b) random and sequential  
+   (c) ROM and RAM  
+   (d) all of them
+
+   answer: c — ROM and RAM  
+   explanation: Main memory is made of two kinds of chip: ROM, which keeps its contents permanently and can only be read, and RAM, which holds the programs and data in use and loses them when the power goes off.
+
+14. **The latest PC keyboards use a circuit that senses the movement by the change in its capacitance** *[nipu bhai mcq 718]*  
+   (a) capacitance keyboard  
+   (b) mechanical keyboard  
+   (c) qwerty keyboard  
+   (d) dvorak keyboard
+
+   answer: a — capacitance keyboard  
+   explanation: Modern PC keyboards mostly use capacitance keyboards: pressing a key moves a plate and changes the capacitance of the circuit under it, and that change is sensed as a keystroke. There are no metal contacts to wear out, so these keyboards last longer than mechanical ones.
+
+15. **Offline device is** *[nipu bhai mcq 718]*  
+   (a) a device which is not connected to CPU  
+   (b) a device which is connected to CPU  
+   (c) a direct access storage device  
+   (d) an I/O device
+
+   answer: a — a device which is not connected to CPU  
+   explanation: An offline device is one that is not connected to (or not under the control of) the CPU, so data cannot move between it and the processor until it is brought online.
+
+## Acronyms & Abbreviations (4)
+
 
 
 
@@ -1083,3 +1593,21 @@ MCQ **practice questions** for **Computer Fundamental**, transcribed from the Ni
 
    answer: c — Iteration  
    explanation: In a regular expression the star is the Kleene closure operator: a\* means “repeat a zero or more times”, so it stands for iteration. Concatenation is written by placing two expressions side by side (ab), and selection (choice) is written with | or +, not with \*.
+
+3. **A term associated with the comparison of processing speeds of different computer system is** *[nipu bhai mcq 714]*  
+   (a) EFTS  
+   (b) MPG  
+   (c) MIPS  
+   (d) CFPS
+
+   answer: c — MIPS  
+   explanation: MIPS Stands for "Million Instructions Per Second." It is a method of measuring the raw speed of a computer's processor
+
+4. **MSI stands for** *[nipu bhai mcq 716]*  
+   (a) Medium Scale Integrated Circuits  
+   (b) Medium System Integrated Circuits  
+   (c) Medium Scale Intelligent Circuit  
+   (d) Medium System Intelligent Circuit
+
+   answer: b — Medium System Integrated Circuits  
+   explanation: Medium-scale integration is the process of embedding hundreds of transistors in one integrated circuit or microchip.

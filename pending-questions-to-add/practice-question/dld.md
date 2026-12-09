@@ -1,10 +1,10 @@
 <!-- TOC START -->
-**Table of Contents** — 4 subtopics · 19 questions
+**Table of Contents** — 4 subtopics · 21 questions
 
 MCQ **practice questions** for **Digital Logic Design**, transcribed from the Nipu bhai book - with answers and explanations. These came from no real exam, so under RULE 1c they belong in `practice mcq questions/` once reviewed and are never counted in the previous-year count reports.
 
 - [Logic Gates & Universal Gates (12)](#logic-gates--universal-gates-12)
-- [Counters & Shift Registers (4)](#counters--shift-registers-4)
+- [Counters & Shift Registers (6)](#counters--shift-registers-6)
 - [Boolean Algebra & Simplification (2)](#boolean-algebra--simplification-2)
 - [Logic Families & Digital ICs (1)](#logic-families--digital-ics-1)
 
@@ -13,6 +13,7 @@ MCQ **practice questions** for **Digital Logic Design**, transcribed from the Ni
 ---
 
 ## Logic Gates & Universal Gates (12)
+
 
 
 
@@ -142,7 +143,8 @@ MCQ **practice questions** for **Digital Logic Design**, transcribed from the Ni
    answer: d — Transitive and symmetric  
    explanation: The empty relation on any set is always transitive and symmetric but not reflexive.
 
-## Counters & Shift Registers (4)
+## Counters & Shift Registers (6)
+
 
 
 
@@ -185,7 +187,26 @@ MCQ **practice questions** for **Digital Logic Design**, transcribed from the Ni
    answer: a — An instance of a program in execution  
    explanation: A process is a program that is currently being executed by the CPU. It includes: Program code (instructions) Current activity (program counter, registers) Memory space (stack, heap, data segment) Not to be confused with a program on disk, which is just a set of instructions waiting to be executed. Thread: A smaller unit of execution within a process, not the same as a process. Virus: Malicious software, unrelated to the definition of a process.
 
+5. **Registers, which are partially visible to users and used to hold conditional, are known as** *[nipu bhai mcq 713]*  
+   (a) PC  
+   (b) memory address register  
+   (c) general purpose register  
+   (d) flags
+
+   answer: c — general purpose register  
+   explanation: Registers, which are partially visible to users and used to hold conditional, are known as General purpose register. General Purpose Registers, For example, when a program is interrupted its state, ie: the value of the registers such as the program counter, instruction register or memory address register - may be saved into the general purpose registers, ready for recall when the program is ready to start again.
+
+6. **Which of the following registers is loaded with the contents of the memory location pointed by the PC?** *[nipu bhai mcq 719]*  
+   (a) memory address registers  
+   (b) memory data registers  
+   (c) instruction register  
+   (d) program counter
+
+   answer: c — instruction register  
+   explanation: The program counter holds the address of the next instruction, and during the fetch cycle the word at that address is brought from memory and placed in the instruction register, where the control unit decodes it.
+
 ## Boolean Algebra & Simplification (2)
+
 
 
 1. **The binary operation is defined as follows:** *[nipu bhai mcq 653]*  
@@ -215,6 +236,7 @@ MCQ **practice questions** for **Digital Logic Design**, transcribed from the Ni
    explanation: Output of and is 1 when both other inputs are one.
 
 ## Logic Families & Digital ICs (1)
+
 
 
 

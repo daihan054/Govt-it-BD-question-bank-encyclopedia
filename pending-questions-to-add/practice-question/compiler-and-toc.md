@@ -1,9 +1,9 @@
 <!-- TOC START -->
-**Table of Contents** — 3 subtopics · 72 questions
+**Table of Contents** — 3 subtopics · 79 questions
 
 MCQ **practice questions** for **Compiler & Theory of Computation**, transcribed from the Nipu bhai book - with answers and explanations. These came from no real exam, so under RULE 1c they belong in `practice mcq questions/` once reviewed and are never counted in the previous-year count reports.
 
-- [Compiler Design (49)](#compiler-design-49)
+- [Compiler Design (56)](#compiler-design-56)
 - [Automata & Formal Languages (18)](#automata--formal-languages-18)
 - [General (5)](#general-5)
 
@@ -11,7 +11,8 @@ MCQ **practice questions** for **Compiler & Theory of Computation**, transcribed
 
 ---
 
-## Compiler Design (49)
+## Compiler Design (56)
+
 
 1. **Lexical analysis is also known as:** *[nipu bhai mcq 610], [nipu bhai mcq 624]*  
    (a) Parsing  
@@ -469,7 +470,83 @@ MCQ **practice questions** for **Compiler & Theory of Computation**, transcribed
    answer: b — Top-down parsing  
    explanation: Top-down parsing starts at the start symbol (the root of the parse tree) and expands productions downward until it reaches the terminals at the leaves — recursive descent and LL(1) parsing work this way. Bottom-up methods such as shift-reduce and operator-precedence parsing do the opposite: they begin with the input tokens at the leaves and reduce upward to the root.
 
+50. **A computer program that converts an entire program into machine language is called a/an** *[nipu bhai mcq 716]*  
+   (a) inte[unclear]eter  
+   (b) simulator  
+   (c) compiler  
+   (d) commander
+
+   answer: c — compiler  
+   explanation: A Compiler is a computer program that translates code written in a high level language to a lower level language, object/machine code.
+
+51. **A computer program that translates one program instructions at a time into machine language is called a/an** *[nipu bhai mcq 717]*  
+   (a) interpreter  
+   (b) CPU  
+   (c) compiler  
+   (d) simulator
+
+   answer: a — interpreter  
+   explanation: An interpreter translates and executes the source program one statement at a time, so an error stops it at that line. A compiler is different: it translates the whole program into machine code first and only then runs it.
+
+52. **C programs are converted into machine language with the help of ______.** *[nipu bhai mcq 719]*  
+   (a) An Editor  
+   (b) A compiler  
+   (c) An operating system  
+   (d) None of the above
+
+   answer: b — A compiler  
+   explanation: The following are the phases through which our program passes before being transformed into an executable form: ▪ Preprocessor ▪ Compiler ▪ Assembler ▪ Linker
+
+53. **Find the output of the following program. void main() { int i=01289; printf("%d", i); }** *[nipu bhai mcq 720]*  
+   (a) 0289  
+   (b) Syntax error  
+   (c) 713  
+   (d) 0713
+
+   answer: b — Syntax error  
+   explanation: The prefix 0 in an integer value indicates octal value. In octal value use of 8 and 9 is not allowed and hence the error.
+
+54. **What is C Tokens?** *[nipu bhai mcq 721]*  
+   (a) The smallest individual units of c program  
+   (b) The basic element recognized by the compiler  
+   (c) The largest individual units of program  
+   (d) a & b Both
+
+   answer: d — a & b Both  
+   explanation: Tokens are the smallest individual units of a C program — keywords, identifiers, constants, strings, operators and punctuation — and they are exactly the elements the compiler recognises while scanning the source. Both descriptions say the same thing, so the answer is both.
+
+55. **What will happen if in a C program you assign a value to an array element whose subscript exceeds the size of array?** *[nipu bhai mcq 722]*  
+   (a) The element will be set to 0.  
+   (b) The compiler would report an error.  
+   (c) The program may crash if some important data gets overwritten.  
+   (d) The array size would appropriately grow.
+
+   answer: c — The program may crash if some important data gets overwritten.  
+   explanation: If the index of the array size is exceeded, the program will crash. Hence "option c" is the correct answer. But the modern compilers will take care of this kind of errors. \*\*Example:\*\* Run the below program, it will crash in Windows (TurboC Compiler)
+
+56. **What is the output?** *[nipu bhai mcq 724]*  
+   ```c
+   void main()
+   {
+   int a=10,b=20;
+   char x=1,y=0;
+   if(a,b,x,y)
+   {
+   printf(“EXAM”);
+   }
+   }
+   ```
+
+   (a) XAM is printed  
+   (b) exam is printed  
+   (c) Compiler Error  
+   (d) Nothing is printed
+
+   answer: d — Nothing is printed  
+   explanation: main() ```c main() { struct { int i; }xyz; (\*xyz)->i=10; printf(“%d”,xyz.i); } ```
+
 ## Automata & Formal Languages (18)
+
 
 1. **A lexical analyzer uses which of the following techniques to recognize tokens?** *[nipu bhai mcq 610], [nipu bhai mcq 624]*  
    (a) Context-free grammar  
@@ -640,6 +717,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation**, transcribed
    explanation: It gives any number of a's.
 
 ## General (5)
+
 
 1. **Identify one of the following which need not be part of operating system?** *[nipu bhai mcq 551]*  
    (a) CPU scheduling  

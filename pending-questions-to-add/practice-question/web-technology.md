@@ -1,9 +1,9 @@
 <!-- TOC START -->
-**Table of Contents** — 6 subtopics · 9 questions
+**Table of Contents** — 6 subtopics · 10 questions
 
 MCQ **practice questions** for **Web Technology**, transcribed from the Nipu bhai book - with answers and explanations. These came from no real exam, so under RULE 1c they belong in `practice mcq questions/` once reviewed and are never counted in the previous-year count reports.
 
-- [HTML, XML & Web Fundamentals (3)](#html-xml--web-fundamentals-3)
+- [HTML, XML & Web Fundamentals (4)](#html-xml--web-fundamentals-4)
 - [CSS & Styling (2)](#css--styling-2)
 - [Web Application Security (1)](#web-application-security-1)
 - [HTTP & Status Codes (1)](#http--status-codes-1)
@@ -14,7 +14,8 @@ MCQ **practice questions** for **Web Technology**, transcribed from the Nipu bha
 
 ---
 
-## HTML, XML & Web Fundamentals (3)
+## HTML, XML & Web Fundamentals (4)
+
 
 
 
@@ -48,7 +49,28 @@ MCQ **practice questions** for **Web Technology**, transcribed from the Nipu bha
    answer: b — SQL Injection  
    explanation: SQLi (Structured Query Language Injection) is a popular attack where SQL code is targeted or injected for breaking the web application having SQL vulnerabilities. This allows the attacker to run malicious code and take access to the database of that server.
 
+4. **What is the output of the following code?** *[nipu bhai mcq 722]*  
+   ```c
+   #include <stdio.h>
+   int main() {
+   int a[10] = {10, 11, 12, 13, 14, 15, 16, 17, 18, 19};
+   int *b = a + 4;
+   int *c = &(a[4]);
+   printf("%d %d %d", *b, *c, b == c);
+   return 0;
+   }
+   ```
+
+   (a) 14 14 1  
+   (b) 14 14 0  
+   (c) 4 4 1  
+   (d) Compilation error
+
+   answer: a — 14 14 1  
+   explanation: \*\*Solution :\*\* \*\*Array a[10]\*\* | Index | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | |---|---|---|---|---|---|---|---|---|---|---| | Value | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | | Address | 1000 | 1004 | 1008 | 1012 | 1016 | 1020 | 1024 | 1028 | 1032 | 1036 | | Pointer b | | Pointer c | |---|---|---| | Stores Address: 1016<br>Points to: a[4]<br>Reason: b = a + 4 | Both b and c hold the same address (1016) and point to a[4]. | Stores Address: 1016<br>Points to: a[4]<br>Reason: c = &(a[4]) | \*\*Note:\*\* a + 4 and &a[4] both represent the address of a[4], not the value 4. Here, a + 4 means address of a[4] So, b = a + 4 means b points to a[4] . Also, c = &(a[4]) directly means c points to a[4]. So both b and c point to the same array element. Now, a[4] = 14 Therefore, \\*b = 14 and \\*c = 14 Since both pointers store the same address, b == c is true. In C, true is printed as 11. ∴ Output : 14 14 1
+
 ## CSS & Styling (2)
+
 
 
 
@@ -75,6 +97,7 @@ MCQ **practice questions** for **Web Technology**, transcribed from the Nipu bha
 
 
 
+
 1. **This attack can be deployed by injection a malicious code in a website's comment section. What is "this" attack referred to here?** *[nipu bhai mcq 512]*  
    (a) SQL injection  
    (b) HTML Injection  
@@ -85,6 +108,7 @@ MCQ **practice questions** for **Web Technology**, transcribed from the Nipu bha
    explanation: XSS attack can be infused by putting the malicious code (which gets automatically run) in any comment section or feedback section of any webpage (usually a blogging page). This can hamper the reputation of a site and the attacker may place any private data or personal credentials.
 
 ## HTTP & Status Codes (1)
+
 
 
 
@@ -103,6 +127,7 @@ MCQ **practice questions** for **Web Technology**, transcribed from the Nipu bha
 
 
 
+
 1. **An attacker scans large numbers of websites looking for a common vulnerable CMS plugin rather than selecting one particular organization. This is best described as:** *[nipu bhai mcq 514]*  
    (a) Targeted attack  
    (b) Non-targeted website attack  
@@ -113,6 +138,7 @@ MCQ **practice questions** for **Web Technology**, transcribed from the Nipu bha
    explanation: Scanning many sites for one common vulnerable plugin, with no particular victim in mind, is a non-targeted website attack. A targeted attack picks the organisation first and then looks for a way in.
 
 ## PHP & Server-Side (1)
+
 
 1. **____ is the common language for AI.** *[nipu bhai mcq 690]*  
    (a) Lisp  

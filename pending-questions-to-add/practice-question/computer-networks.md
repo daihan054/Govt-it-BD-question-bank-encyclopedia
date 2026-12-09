@@ -1,11 +1,11 @@
 <!-- TOC START -->
-**Table of Contents** — 16 subtopics · 191 questions
+**Table of Contents** — 16 subtopics · 193 questions
 
 MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu bhai book - with answers and explanations. These came from no real exam, so under RULE 1c they belong in `practice mcq questions/` once reviewed and are never counted in the previous-year count reports.
 
 - [OSI & TCP-IP Model (37)](#osi--tcp-ip-model-37)
-- [Network Devices & Configuration (24)](#network-devices--configuration-24)
-- [Networking Fundamentals & Terminology (24)](#networking-fundamentals--terminology-24)
+- [Network Devices & Configuration (25)](#network-devices--configuration-25)
+- [Networking Fundamentals & Terminology (25)](#networking-fundamentals--terminology-25)
 - [LAN Technologies & Media Access (20)](#lan-technologies--media-access-20)
 - [Application Layer Protocols (14)](#application-layer-protocols-14)
 - [Multiplexing & Data Rate (12)](#multiplexing--data-rate-12)
@@ -25,6 +25,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
 ---
 
 ## OSI & TCP-IP Model (37)
+
 
 1. **Match List-I with List-II and select the correct answer using the codes given below the lists:** *[nipu bhai mcq 446]*  
    | List-I | List-II |
@@ -380,7 +381,8 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    answer: d — Network layer  
    explanation: In the network layer, which is the third layer of the OSI (Open Systems Interconnection) model, packet filtering firewalls are implemented.
 
-## Network Devices & Configuration (24)
+## Network Devices & Configuration (25)
+
 
 1. **A bridge can—** *[nipu bhai mcq 443]*  
    (a) Filter a frame  
@@ -598,7 +600,32 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    answer: d — All of the above  
    explanation: Context switching can occur after I/O operations or when a CPU burst ends, as the OS may choose to switch processes based on scheduling needs.
 
-## Networking Fundamentals & Terminology (24)
+25. **What will be the output of the following program ?** *[nipu bhai mcq 721]*  
+   ```c
+   #include
+   void main()
+   { int a = 2;
+   switch(a)
+   { case 1:
+   printf(“goodbye”); break;
+   case 2:
+   continue;
+   case 3:
+   printf(“bye”);
+   }
+   }
+   ```
+
+   (a) error  
+   (b) goodbye  
+   (c) bye  
+   (d) byegoodbye
+
+   answer: a — error  
+   explanation: `continue` may only be used inside a loop. Here it appears inside a switch with no surrounding loop, so the program does not compile — the answer is an error. (Inside a switch you end a case with `break`, not `continue`.)
+
+## Networking Fundamentals & Terminology (25)
+
 
 1. **What is a computer network?** *[nipu bhai mcq 440]*  
    (a) A device used to display information on a computer screen  
@@ -816,7 +843,17 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    answer: b — Introduce non-linearity  
    explanation: ReLU introduces non-linearity so the network can model complex patterns.
 
+25. **What is meant by a dedicated computer?** *[nipu bhai mcq 715]*  
+   (a) which is used by one person only  
+   (b) which is assigned one and only task  
+   (c) which uses one kind of software  
+   (d) which is meant for application software
+
+   answer: b — which is assigned one and only task  
+   explanation: Dedicated computer is which is assigned one and only one task. A dedicated server is a single computer in a network reserved for serving the needs of the network. For example, some networks require that one computer be set aside to manage communications between all the other computers. A dedicated server could also be a computer that manages printer resources.
+
 ## LAN Technologies & Media Access (20)
+
 
 1. **Which one of the following is not a class of LAN** *[nipu bhai mcq 442]*  
    (a) Broadband  
@@ -1000,6 +1037,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
 
 ## Application Layer Protocols (14)
 
+
 1. **Which of the following protocol is used for transferring electronic mail messages from one machine to another?** *[nipu bhai mcq 448]*  
    (a) FTP  
    (b) SNMP  
@@ -1128,6 +1166,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
 
 ## Multiplexing & Data Rate (12)
 
+
 1. **FDM devices can operate** *[nipu bhai mcq 455]*  
    (a) On multipoint analog data channels  
    (b) More efficiently than dumb TDMS  
@@ -1238,6 +1277,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
 
 ## Data Link Layer & Flow Control (9)
 
+
 1. **Which of the following tasks is not done by data link layer?** *[nipu bhai mcq 453]*  
    (a) framing  
    (b) error control  
@@ -1321,6 +1361,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
 
 ## Routing Protocols (8)
 
+
 1. **Adaptive or dynamic directory used in packet routing changes** *[nipu bhai mcq 457]*  
    (a) Within each user session  
    (b) With each user session  
@@ -1394,6 +1435,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    explanation: Link state routing causes less loops when compared to distance vector routing. It is because, complete topology information will be there at each router and this information prevents misunderstandings which leads to loops.
 
 ## Network Types & Topology (8)
+
 
 1. **A network that requires human intervention to route signals is called a** *[nipu bhai mcq 475]*  
    (a) Bus network  
@@ -1469,6 +1511,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
 
 ## Wireless & Mobile Communication (8)
 
+
 1. **What frequency range is used for microwave communications, satellite and radar?** *[nipu bhai mcq 476]*  
    (a) Low Frequency: 30 kHz to 300 kHz  
    (b) Medium Frequency: 300 kHz to 3 MHz  
@@ -1543,6 +1586,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
 
 ## Subnetting & IP Addressing (7)
 
+
 1. **IP address can be used to specify a broadcast and map to hardware broadcast if available. By conversion broadcast address has hosted all bits** *[nipu bhai mcq 466]*  
    (a) 0  
    (b) 1  
@@ -1608,6 +1652,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
 
 ## Error Detection & Correction (6)
 
+
 1. **In CRC if the data unit is 100111001 and the divisor is 1011 then what is dividend at the receiver?** *[nipu bhai mcq 452]*  
    (a) 100111001101  
    (b) 100111001011  
@@ -1664,6 +1709,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
 
 ## Switching Techniques (5)
 
+
 1. **Communication via circuit switching involves three phases which are:** *[nipu bhai mcq 454]*  
    (a) Circuit establishment, data transfer, circuit disconnect.  
    (b) Circuit establishment, data compression, circuit disconnect.  
@@ -1710,6 +1756,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    explanation: Circuit switching has 3 phase: connection establishment, Data transfer and tear down, while packet switching has only one phase data transfer based on routing, Circuit switching has less variation in packets than packet switching. Circuit switching send packet in order, while packet switching send out of order, so reordering needs in packet switching. In packet switching no resource reservation needed while circuit switching has resource reservation socket switching leads to better utilization of resources i.e. bandwidth. In circuit switching no packet processing needed at intermediate path routers while in packet switching needed. So, packet switching requires more packet processing time than circuit switching. Packet Switching: Packet switching is a digital network transmission method that breaks data into small packets, which are then transmitted individually over the network. Each packet contains the necessary information for the network to route it to the destination. Packet switching results in less variation in delay than circuit switching. - This statement is false. In packet switching, the delay can vary depending on the network congestion, routing algorithms, and the processing time for each packet. The delay can also be affected by factors like packet loss and retransmissions in case of network errors. In circuit switching, the dedicated path ensures a constant delay throughout the communication.
 
 ## Data Transmission & Modes (5)
+
 
 1. **Which of the following isn't a type of transmission mode?** *[nipu bhai mcq 442]*  
    (a) physical  
@@ -1758,6 +1805,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
 
 ## Physical Layer & Transmission Media (3)
 
+
 1. **Manchester code is a** *[nipu bhai mcq 456]*  
    (a) Non-return to zero code  
    (b) Polar code  
@@ -1786,6 +1834,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    explanation: The frequency range of coaxial cable = 10^6 Hz to 10^8 Hz
 
 ## Network Topologies (1)
+
 
 1. **The topology with highest reliability is** *[nipu bhai mcq 441]*  
    (a) Bus topology  

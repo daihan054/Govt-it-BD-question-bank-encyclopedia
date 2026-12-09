@@ -1,10 +1,10 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 144 questions
+**Table of Contents** — 7 subtopics · 146 questions
 
 MCQ **practice questions** for **Operating System**, transcribed from the Nipu bhai book - with answers and explanations. These came from no real exam, so under RULE 1c they belong in `practice mcq questions/` once reviewed and are never counted in the previous-year count reports.
 
 - [Virtual Memory & Paging (40)](#virtual-memory--paging-40)
-- [OS Concepts & Multiprogramming (29)](#os-concepts--multiprogramming-29)
+- [OS Concepts & Multiprogramming (31)](#os-concepts--multiprogramming-31)
 - [Process Management & Scheduling (28)](#process-management--scheduling-28)
 - [Deadlock (23)](#deadlock-23)
 - [File Systems & Disk Management (11)](#file-systems--disk-management-11)
@@ -16,6 +16,7 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
 ---
 
 ## Virtual Memory & Paging (40)
+
 
 1. **Establishing a virtual "connection" is functionally equivalent to** *[nipu bhai mcq 471]*  
    (a) Placing a telephone call prior to a conversation  
@@ -408,7 +409,8 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
    answer: b — Unsupervised learning  
    explanation: Unsupervised learning finds patterns or clusters in data without predefined labels.
 
-## OS Concepts & Multiprogramming (29)
+## OS Concepts & Multiprogramming (31)
+
 
 1. **What is the full form of OSI?** *[nipu bhai mcq 487]*  
    (a) optical service implementation  
@@ -675,7 +677,26 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
    answer: b — A system software  
    explanation: Translator is a system software. Generally, it comes with the operating system.
 
+30. **The processes of starting or restarting a computer system by loading instructions from a secondary storage device into the completer memory is called** *[nipu bhai mcq 714]*  
+   (a) duping  
+   (b) booting  
+   (c) padding  
+   (d) all of them
+
+   answer: b — booting  
+   explanation: Booting is a startup sequence that starts the operating system of a computer when it is turned on. A boot sequence is the initial set of operations that the computer performs when it is switched on. Every computer has a boot sequence. The average computer doesn’t understand the boot sequence but is important to know for customizing and troubleshooting your computer.
+
+31. **In the third Generation of computers** *[nipu bhai mcq 717]*  
+   (a) distributed data processing first became popular  
+   (b) an operating system was first developed  
+   (c) high level procedural language were first used  
+   (d) online real time systems first become popular
+
+   answer: d — online real time systems first become popular  
+   explanation: The third generation (1964 onwards, built with integrated circuits) was fast enough to answer a user while they waited, so online real-time systems became popular in this period. Operating systems and high level languages had already appeared in the second generation, and distributed processing came later.
+
 ## Process Management & Scheduling (28)
+
 
 1. **Round robin scheduling falls under the category of ___** *[nipu bhai mcq 552]*  
    (a) Non-preemptive scheduling  
@@ -991,6 +1012,7 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
 
 ## Deadlock (23)
 
+
 1. **Banker's Algorithm is used for:** *[nipu bhai mcq 563]*  
    (a) Deadlock prevention  
    (b) Deadlock detection  
@@ -1208,6 +1230,7 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
 
 ## File Systems & Disk Management (11)
 
+
 1. **Which cryptography approach is most often used by today's internet businesses and users?** *[nipu bhai mcq 527]*  
    (a) Public key infrastructure  
    (b) Output feedback  
@@ -1309,6 +1332,7 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
 
 ## Process Synchronization (7)
 
+
 1. **----is a high level abstraction over semaphore.** *[nipu bhai mcq 560]*  
    (a) Shared memory  
    (b) Message passing  
@@ -1382,6 +1406,7 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
    explanation: A semaphore is a synchronization tool used in operating systems to control access to shared resources by multiple processes or threads. Key points: It helps avoid race conditions and ensures mutual exclusion. Typically implemented as an integer variable with two atomic operations: Wait (P) – decrements the semaphore, may block the process. Signal (V) – increments the semaphore, may wake a waiting process.
 
 ## Linux/UNIX Commands & Administration (6)
+
 
 1. **Which of the following is not a network operating system?** *[nipu bhai mcq 544]*  
    (a) Mac OS X  

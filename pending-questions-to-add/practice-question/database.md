@@ -1,10 +1,11 @@
 <!-- TOC START -->
-**Table of Contents** — 3 subtopics · 24 questions
+**Table of Contents** — 4 subtopics · 29 questions
 
 MCQ **practice questions** for **Database**, transcribed from the Nipu bhai book - with answers and explanations. These came from no real exam, so under RULE 1c they belong in `practice mcq questions/` once reviewed and are never counted in the previous-year count reports.
 
 - [DBMS Concepts & Architecture (16)](#dbms-concepts--architecture-16)
-- [SQL Commands & Queries (6)](#sql-commands--queries-6)
+- [SQL Commands & Queries (7)](#sql-commands--queries-7)
+- [Indexing & Query Optimization (4)](#indexing--query-optimization-4)
 - [Normalization (2)](#normalization-2)
 
 <!-- TOC END -->
@@ -12,6 +13,7 @@ MCQ **practice questions** for **Database**, transcribed from the Nipu bhai book
 ---
 
 ## DBMS Concepts & Architecture (16)
+
 
 
 
@@ -183,7 +185,8 @@ MCQ **practice questions** for **Database**, transcribed from the Nipu bhai book
    answer: a — Database Management System  
    explanation: DBMS is a traditional software system for managing dat(a) Digital assistants, NLP, and computer vision are direct applications of AI.
 
-## SQL Commands & Queries (6)
+## SQL Commands & Queries (7)
+
 
 
 
@@ -251,7 +254,55 @@ MCQ **practice questions** for **Database**, transcribed from the Nipu bhai book
    answer: c — 15 bits  
    explanation: To specify a particular segment, 5 bits are required (since 2^5 = 32). Having selected a segment, to select a particular byte one needs 10 bits (since 2^10 1K byte). So, totally 5 + 10 = 15 bits are needed.
 
+7. **Pushing an element into stack already having five elements and stack size of 5, then stack becomes** *[nipu bhai mcq 729]*  
+   (a) Overflow  
+   (b) Crash  
+   (c) Underflow  
+   (d) User flow
+
+   answer: a — Overflow  
+   explanation: The stack is filled with 5 elements and pushing one more element causes a stack overflow. This results in overwriting memory, code and loss of unsaved work on the computer.
+
+## Indexing & Query Optimization (4)
+
+1. **Which in-place procedure deletes the element at index k from a 1D array of length n (shifting remaining)?** *[nipu bhai mcq 722]*  
+   (a) Swap A[k] with A[n−1], then reduce length by 1  
+   (b) For i from k to n−2, set A[i] = A[i+1]  
+   (c) Mark A[k] as null  
+   (d) Reverse subarray [k..n−1]
+
+   answer: b — For i from k to n−2, set A[i] = A[i+1]  
+   explanation: Shifts all elements after index k one position left to fill the gap, effectively deleting the element at k in-place.
+
+2. **When does the Array Index Out Of Bounds Exception occur?** *[nipu bhai mcq 728]*  
+   (a) Compile-time  
+   (b) Run-time  
+   (c) Not an error  
+   (d) Not an exception at all
+
+   answer: b — Run-time  
+   explanation: array index out of bounds exception is a run-time exception and the compilation is error-free.
+
+3. **What are the advantages of arrays?** *[nipu bhai mcq 728]*  
+   (a) Objects of mixed data types can be stored  
+   (b) Elements in an array cannot be sorted  
+   (c) Index of first element of an array is 1  
+   (d) Easier to store elements of same data type
+
+   answer: d — Easier to store elements of same data type  
+   explanation: Arrays stores elements of same data type and present in continuous memory locations. Arrays are of fixed size. If we insert elements less than the allocated size, unoccupied positions can’t be used again. Wastage will occur in memory.
+
+4. **The data structure required for Breadth First Traversal on a graph is?** *[nipu bhai mcq 730]*  
+   (a) Stack  
+   (b) Array  
+   (c) Queue  
+   (d) Tree
+
+   answer: c — Queue  
+   explanation: In Breadth First Search Traversal, BFS, starting vertex is first taken and adjacent vertices which are unvisited are also taken. Again, the first vertex which was added as an unvisited adjacent vertex list will be considered to add further unvisited vertices of the graph. To get first unvisited vertex we need to follows First In First Out principle. Queue uses FIFO principle. 147. \*\*Consider the following statements:\*\* i. First-in-first out types of computations are efficiently supported by STACKS. ii. Implementing LISTS on linked lists is more efficient than implementing LISTS on an array for almost all the basic LIST operations. iii. Implementing QUEUES on a circular array is more efficient than implementing QUEUES on a linear array with two indices. iv. Last-in-first-out type of computations are efficiently supported by QUEUES. Which of the following is correct? [nipu bhai mcq 730] a) (ii) is true b) (i) and (ii) are true c) (iii) is true d) (ii) and (iv) are true Ans: c \*\*The correct statement is: iii.\*\* Implementing QUEUES on a circular array is more efficient than implementing QUEUES on a linear array with two indices. i. STACKS are used to implement Last-in-First-Out (LIFO) operations, not First-in-First-out (FIFO) operations. Therefore, statement i is incorrect. ii. Implementing LISTS on a linked list is more efficient for some operations, such as adding or removing elements in the middle of the list, but it is less efficient for other operations, such as accessing elements by index. Therefore, the statement is incorrect. iii. Implementing QUEUES on a circular array is more efficient than implementing QUEUES on a linear array with two indices. This is because with a circular array, the front and rear indices wrap around when they reach the end of the array, making it more efficient to enqueue and dequeue elements. Therefore, the statement is correct. iv. QUEUES are used to implement First-in-First-out (FIFO) operations, not Last-in-First-out (LIFO) operations. Therefore, statement iv is incorrect. Hence Option (C) is the correct answer.
+
 ## Normalization (2)
+
 
 
 

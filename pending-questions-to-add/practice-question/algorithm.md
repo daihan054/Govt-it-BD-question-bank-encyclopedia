@@ -1,15 +1,112 @@
 <!-- TOC START -->
-**Table of Contents** — 1 subtopics · 5 questions
+**Table of Contents** — 2 subtopics · 15 questions
 
 MCQ **practice questions** for **Algorithm**, transcribed from the Nipu bhai book - with answers and explanations. These came from no real exam, so under RULE 1c they belong in `practice mcq questions/` once reviewed and are never counted in the previous-year count reports.
 
-- [Algorithm Fundamentals & Definition (5)](#algorithm-fundamentals--definition-5)
+- [Complexity & Analysis (9)](#complexity--analysis-9)
+- [Algorithm Fundamentals & Definition (6)](#algorithm-fundamentals--definition-6)
 
 <!-- TOC END -->
 
 ---
 
-## Algorithm Fundamentals & Definition (5)
+## Complexity & Analysis (9)
+
+1. **How is time complexity measured?** *[nipu bhai mcq 726]*  
+   (a) By counting the number of statements in an algorithm  
+   (b) By counting the number of primitive operations performed by the algorithm on a given input size  
+   (c) By counting the size of data input to the algorithm  
+   (d) None of the above
+
+   answer: b — By counting the number of primitive operations performed by the algorithm on a given input size  
+   explanation: Time complexity is measured by counting the primitive operations — comparisons, assignments, arithmetic steps — that the algorithm performs for an input of size n, not by counting the lines of code. That count is then expressed in Big-O form.
+
+2. **What is the Big O time complexity of the following?** *[nipu bhai mcq 726]*  
+   ```c
+   for(var i=0;i<n;i++)
+   for(var j=0;j<m;j++)
+   ```
+
+   (a) O(n)  
+   (b) O(m)  
+   (c) O(nm)  
+   (d) O(n+m)
+
+   answer: c — O(nm)  
+   explanation: The outer loop runs n times and, for each of those, the inner loop runs m times, so the body is reached n × m times. Nested loops multiply, which gives O(nm); loops placed one after another would add, giving O(n + m).
+
+3. **Algorithm A and B have a worst-case running time of O(n)O(n)O(n) and O(logn)O(log n)O(logn), respectively. Therefore, algorithm B always runs faster than the algorithm A.** *[nipu bhai mcq 726]*  
+   (a) True  
+   (b) False
+
+   answer: b — False  
+   explanation: First, this is a worst-case characterization. In the best case, algorithm A might run faster than B. Secondly, due to the leading multiplicative constants that are omitted in the asymptotic analysis might mean that algorithm A runs faster than B for small input sizes
+
+4. **What is the time complexity of following code:** *[nipu bhai mcq 727]*  
+   ```c
+   int i, j, k = 0;
+   for (i = n / 2; i<= n; i++) {
+   for (j = 2; j <= n; j = j * 2) {
+   k = k + n / 2;
+   }
+   }
+   ```
+
+   (a) O(n)  
+   (b) O(nLogn)  
+   (c) O(n^2)  
+   (d) O(n^2Logn)
+
+   answer: b — O(nLogn)  
+   explanation: If you notice, j keeps doubling till it is less than or equal to n. Number of times, we can double a number till it is less than n would be log(n). Let’s take the examples here. for n = 16, j = 2, 4, 8, 16 for n = 32, j = 2, 4, 8, 16, 32 So, j would run for O(log n) steps. i runs for n/2 steps. So, total steps = O(n/ 2 \\* log (n)) = O(n\\*logn)
+
+5. **The complexity of linear search algorithm is ______** *[nipu bhai mcq 727]*  
+   (a) O(n)  
+   (b) O(log n)  
+   (c) O(n²)  
+   (d) O(n log n)
+
+   answer: a — O(n)  
+   explanation: The worst case complexity of linear search is O(n).
+
+6. **Which is used to measure the Time complexity of an algorithm Big O notation?** *[nipu bhai mcq 727]*  
+   (a) describes limiting behaviour of the function  
+   (b) characterises a function based on growth of function  
+   (c) upper bound on growth rate of the function  
+   (d) all of the mentioned
+
+   answer: d — all of the mentioned  
+   explanation: Big O notation describes limiting behaviour, and also gives upper bound on growth rate of a function.
+
+7. **If for an algorithm time complexity is given by O(n) then the complexity of it is** *[nipu bhai mcq 727]*  
+   (a) constant  
+   (b) linear  
+   (c) exponential  
+   (d) none of the mentioned
+
+   answer: b — linear  
+   explanation: The growth rate of that function will be linear.
+
+8. **If for an algorithm time complexity is given by O((³⁄₂)ⁿ) then complexity will be** *[nipu bhai mcq 727]*  
+   (a) constant  
+   (b) quardratic  
+   (c) exponential  
+   (d) none of the mentioned
+
+   answer: c — exponential  
+   explanation: The growth rate of that function will be exponential therefore complexity will be exponential.
+
+9. **The time complexity of binary search is given by ______** *[nipu bhai mcq 728]*  
+   (a) constant  
+   (b) quardratic  
+   (c) exponential  
+   (d) none of the mentioned
+
+   answer: d — none of the mentioned  
+   explanation: It is O(log₂n), therefore complexity will be logarithmic.
+
+## Algorithm Fundamentals & Definition (6)
+
 
 
 
@@ -57,3 +154,12 @@ MCQ **practice questions** for **Algorithm**, transcribed from the Nipu bhai boo
 
    answer: a — Q-Learning  
    explanation: Q-Learning is a reinforcement learning algorithm that learns optimal actions in a given state.
+
+6. **The space factor when determining the efficiency of algorithm is measured by** *[nipu bhai mcq 728]*  
+   (a) Counting the maximum memory needed by the algorithm  
+   (b) Counting the minimum memory needed by the algorithm  
+   (c) Counting the average memory needed by the algorithm  
+   (d) Counting the maximum disk space needed by the algorithm
+
+   answer: a — Counting the maximum memory needed by the algorithm  
+   explanation: Space efficiency is judged by the maximum amount of memory the algorithm needs at any moment while it runs — the peak requirement — because that is what the machine must actually provide.
