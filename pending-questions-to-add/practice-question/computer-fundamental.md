@@ -1,17 +1,18 @@
 <!-- TOC START -->
-**Table of Contents** — 3 subtopics · 18 questions
+**Table of Contents** — 3 subtopics · 27 questions
 
 MCQ **practice questions** for **Computer Fundamental**, transcribed from the Nipu bhai book - with answers and explanations. These came from no real exam, so under RULE 1c they belong in `practice mcq questions/` once reviewed and are never counted in the previous-year count reports.
 
-- [Computer Fundamentals & Generations (14)](#computer-fundamentals--generations-14)
+- [Computer Fundamentals & Generations (22)](#computer-fundamentals--generations-22)
 - [Number Systems & Data Representation (3)](#number-systems--data-representation-3)
-- [Hardware Components & Peripherals (1)](#hardware-components--peripherals-1)
+- [Hardware Components & Peripherals (2)](#hardware-components--peripherals-2)
 
 <!-- TOC END -->
 
 ---
 
-## Computer Fundamentals & Generations (14)
+## Computer Fundamentals & Generations (22)
+
 
 1. **Which of the following is not a class A host address?** *[nipu bhai mcq 466]*  
    (a) 128.4.5.6  
@@ -144,7 +145,80 @@ MCQ **practice questions** for **Computer Fundamental**, transcribed from the Ni
    answer: c — unipolar  
    explanation: In a unipolar scheme every signal level sits on one side of the time axis, either all above zero or all below it. Polar and bipolar schemes use levels on both sides.
 
+15. **Which protocol is a signaling communication protocol used for controlling multimedia communication sessions?** *[nipu bhai mcq 490]*  
+   (a) session initiation protocol  
+   (b) session modelling protocol  
+   (c) session maintenance protocol  
+   (d) resource reservation protocol
+
+   answer: a — session initiation protocol  
+   explanation: SIP is a signaling protocol in which its function includes initiating, maintaining and terminating real time sessions. SIP is used for signaling and controlling multimedia sessions
+
+16. **Which connection is necessary for a computer to join the internet?** *[nipu bhai mcq 490]*  
+   (a) internet society  
+   (b) internet service provider  
+   (c) different computer  
+   (d) internet architecture board
+
+   answer: b — internet service provider  
+   explanation: The ISPs (Internet Service Providers) are the main agents through which every computer is connected to the internet. They are licensed to allot public IP addresses to its customers in order to connect them to the internet.
+
+17. **Application layer offers ________ service.** *[nipu bhai mcq 490]*  
+   (a) End to end  
+   (b) Process to process  
+   (c) Both End to end and Process to process  
+   (d) None of the mentioned
+
+   answer: a — End to end  
+   explanation: End to End service is provided in the application layer. Whereas process to process service is provided at the transport layer.
+
+18. **Pick the odd one out.** *[nipu bhai mcq 491]*  
+   (a) File transfer  
+   (b) File download  
+   (c) E-mail  
+   (d) Interactive games
+
+   answer: d — Interactive games  
+   explanation: File transfer, File download and Email are services provided by the application layer and there are message and data oriented.
+
+19. **Application layer protocol defines ________** *[nipu bhai mcq 491]*  
+   (a) types of messages exchanged  
+   (b) message format, syntax and semantics  
+   (c) rules for when and how processes send and respond to messages  
+   (d) all of the mentioned
+
+   answer: d — all of the mentioned  
+   explanation: Application layer deals with the user interface, what message is to be sent or the message format, syntax and semantics. A user has access to application layer for sending and receiving messages.
+
+20. **In which year the term hacking was coined?** *[nipu bhai mcq 505]*  
+   (a) 1965-67  
+   (b) 1955-60  
+   (c) 1970-80  
+   (d) 1980-82
+
+   answer: b — 1955-60  
+   explanation: The book dates the coining of 'hacking' to the late 1950s, 1955-60, when it was used at MIT for clever technical tinkering long before it carried any sense of breaking into systems.
+
+21. **From where the term 'hacker' first came to existence?** *[nipu bhai mcq 505]*  
+   (a) MIT  
+   (b) Stanford University  
+   (c) California  
+   (d) Bell's Lab
+
+   answer: a — MIT  
+   explanation: The word 'hacker' first came into use at MIT, where students of the Tech Model Railroad Club and the early computer labs called an ingenious piece of work a hack.
+
+22. **What is the name of the first hacker's conference?** *[nipu bhai mcq 505]*  
+   (a) DEFCON  
+   (b) OSCON  
+   (c) DEVCON  
+   (d) SECCON
+
+   answer: a — DEFCON  
+   explanation: DEFCON is one of the most popular and largest hacker's as well as a security consultant's conference that takes place every year in Las Vegas, Nevada, where government agents, security professionals, black and white hat hackers from all over the world attend that conference.
+
 ## Number Systems & Data Representation (3)
+
 
 1. **The ________ rate defines the number of data elements sent in 1s; the ________ rate is the number of signal elements sent in 1s** *[nipu bhai mcq 479]*  
    (a) data; signal  
@@ -173,7 +247,8 @@ MCQ **practice questions** for **Computer Fundamental**, transcribed from the Ni
    answer: b — bit  
    explanation: The data rate is also called the bit rate, because it counts bits per second.
 
-## Hardware Components & Peripherals (1)
+## Hardware Components & Peripherals (2)
+
 
 1. **Auto dialing allow** *[nipu bhai mcq 475]*  
    (a) You to dial a phone numbers by typing them on the keyboard.  
@@ -183,3 +258,12 @@ MCQ **practice questions** for **Computer Fundamental**, transcribed from the Ni
 
    answer: d — None of these  
    explanation: Automatic dialer is an electric device or software that automatically dials telephone numbers. Once the call has been answered, the auto dialer either plays a recorded message or connect the call to a live person.
+
+2. **What type of transmission is involved in communication between a computer and a keyboard?** *[nipu bhai mcq 492]*  
+   (a) Half-duplex  
+   (b) Full-duplex  
+   (c) Simplex  
+   (d) Automatic
+
+   answer: c — Simplex  
+   explanation: In simplex transmission, data flows in single direction which in this case refers to the data flowing from the keyboard to the computer. Another example would be of the mouse where the data flows from the mouse to the computer only.

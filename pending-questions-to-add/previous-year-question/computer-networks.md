@@ -1,24 +1,26 @@
 <!-- TOC START -->
-**Table of Contents** — 10 subtopics · 73 questions
+**Table of Contents** — 11 subtopics · 82 questions
 
 MCQ **previous-year questions** for **Computer Networks**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
-- [Application Layer Protocols (24)](#application-layer-protocols-24)
-- [OSI & TCP-IP Model (14)](#osi--tcp-ip-model-14)
+- [Application Layer Protocols (26)](#application-layer-protocols-26)
+- [OSI & TCP-IP Model (17)](#osi--tcp-ip-model-17)
+- [Subnetting & IP Addressing (13)](#subnetting--ip-addressing-13)
 - [Network Devices & Configuration (11)](#network-devices--configuration-11)
-- [Subnetting & IP Addressing (11)](#subnetting--ip-addressing-11)
 - [Routing Protocols (3)](#routing-protocols-3)
 - [Network Types & Topology (3)](#network-types--topology-3)
 - [Switching Techniques (2)](#switching-techniques-2)
 - [Physical Layer & Transmission Media (2)](#physical-layer--transmission-media-2)
 - [Networking Fundamentals & Terminology (2)](#networking-fundamentals--terminology-2)
-- [IPv6 Addressing (1)](#ipv6-addressing-1)
+- [IPv6 Addressing (2)](#ipv6-addressing-2)
+- [Wireless & Mobile Communication (1)](#wireless--mobile-communication-1)
 
 <!-- TOC END -->
 
 ---
 
-## Application Layer Protocols (24)
+## Application Layer Protocols (26)
+
 
 
 1. **Domain Name থেকে IP-mapping করতে কোনটি কাজ করে?** *[BPSC Assistant Network Engineer 2019 nipu bhai mcq 449]*  
@@ -237,7 +239,26 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    answer: d — DNS  
    explanation: DNS uses both: UDP port 53 for normal queries and TCP port 53 for zone transfers and oversized replies. SMTP, Telnet and FTP use TCP only.
 
-## OSI & TCP-IP Model (14)
+25. **Which of the following protocols uses both TCP and UDP ports?** *[Sonali Bank Ltd. Assistant Programmer 2016 nipu bhai mcq 486]*  
+   (a) SMTP  
+   (b) telnet  
+   (c) FTP  
+   (d) DNS
+
+   answer: d — DNS  
+   explanation: DNS uses UDP port 53 for ordinary queries and TCP port 53 for zone transfers and replies too big for one datagram, so it uses both. SMTP, Telnet and FTP use TCP only.
+
+26. **In an email address "aebbb@bbb.ccc", the portion "aebbb" indicates?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 486]*  
+   (a) Domain name  
+   (b) TCP/IP Layer name  
+   (c) Domain type  
+   (d) Protocol name
+
+   answer: a — Domain name  
+   explanation: The book's key marks 'domain name' here. Note what the parts actually are: in aebbb@bbb.ccc the piece before the @ is the mailbox or user name and bbb.ccc after the @ is the domain name, so this key is worth re-checking before the question is merged.
+
+## OSI & TCP-IP Model (17)
+
 
 
 1. **Which of the following pairs is an example of transport layer protocols of the OSI model?** *[BPSC Assistant Maintenance Engineer 2022 nipu bhai mcq 445]*  
@@ -366,109 +387,35 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    answer: d — UDP  
    explanation: UDP sends datagrams with no handshake, no acknowledgement and no protection, so data goes out over an unprotected, best-effort path. TCP adds reliability on top.
 
-## Network Devices & Configuration (11)
+15. **Email is a protocol of the following layer?** *[Sonali Bank Ltd. Assistant Engineer 2016 nipu bhai mcq 486]*  
+   (a) Physical Layer  
+   (b) Data Link Layer  
+   (c) Application Layer  
+   (d) TCP layer
 
+   answer: c — Application Layer  
+   explanation: E-mail protocols - SMTP, POP3 and IMAP - are application layer protocols, the layer the user's mail program itself speaks.
 
-1. **Which network device connects multiple computers within a Local Area Network (LAN)?** *[Officer (IT) 2026 nipu bhai mcq 441]*  
-   (a) Modem  
-   (b) Switch  
-   (c) Scanner  
-   (d) Printer
+16. **In TCP/IP model which one is not a valid layer?** *[Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 486]*  
+   (a) Application Layer  
+   (b) Internet Layer  
+   (c) Transport Layer  
+   (d) Physical Layer
 
-   answer: b — Switch  
-   explanation: A switch joins many computers inside one LAN and forwards each frame only to the port where the destination MAC address sits. A modem connects the network to the ISP line, while a scanner and a printer are end devices, not connecting devices.
+   answer: b — Internet Layer  
+   explanation: The book counts Internet Layer as the odd one out here, reading the stack as Physical, Data Link, Network, Transport and Application. Note that in the usual four-layer TCP/IP model the layers are Network Access, Internet, Transport and Application - there it is Physical Layer that is not a TCP/IP layer name.
 
-2. **কোন device টি Broadcast traffic আটকাতে পারে?** *[BPSC Assistant Network Engineer 2019 nipu bhai mcq 448]*  
-   (a) Hub  
-   (b) Router  
-   (c) Switch  
-   (d) RJ45
+17. **Which one is a layer 3 (Network Layer) protocol?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 486]*  
+   (a) UDP  
+   (b) DNS  
+   (c) TCP  
+   (d) IP
 
-   answer: b — Router  
-   explanation: Hub → A hub forwards all incoming traffic to all ports, so it sends broadcast traffic to every connected device. Switch → Sends traffic only to the specific destination port (unicast), but can forward broadcasts within a LAN. Router → Does not forward broadcasts between networks. RJ45 → Connector, not a network device.
+   answer: d — IP  
+   explanation: IP is the layer 3 (network layer) protocol - it carries the source and destination addresses used for routing. TCP and UDP are layer 4, and DNS is an application protocol.
 
-3. **Which command is used to find the MAC (Physical) address of a computer in Windows?** *[Officer (IT) 2026 nipu bhai mcq 480]*  
-   (a) ping  
-   (b) tracert  
-   (c) ipconfig /all  
-   (d) nslookup
+## Subnetting & IP Addressing (13)
 
-   answer: c — ipconfig /all  
-   explanation: ipconfig /all lists every interface with its physical (MAC) address along with the IP address, mask, gateway and DNS servers. ping tests reachability, tracert shows the route and nslookup queries DNS.
-
-4. **Which network device connects multiple computers within a Local Area Network (LAN)?** *[Officer (IT) 2026 nipu bhai mcq 480]*  
-   (a) Modem  
-   (b) Switch  
-   (c) Scanner  
-   (d) Printer
-
-   answer: b — Switch  
-   explanation: A switch joins many computers inside one LAN and forwards each frame only to the port of the destination MAC address. A modem connects to the ISP line, and a scanner and a printer are end devices.
-
-5. **Which command is used to test connectivity between devices?** *[Senior Officer (IT) 2026 nipu bhai mcq 481]*  
-   (a) ipconfig  
-   (b) ping  
-   (c) tracert  
-   (d) nslookup
-
-   answer: b — ping  
-   explanation: ping sends ICMP echo requests and waits for replies, which is the simplest way to check whether another device is reachable. ipconfig shows local settings, tracert lists the hops and nslookup queries DNS.
-
-6. **Which is a Layer 2 Device?** *[Senior Officer (IT) 2026 nipu bhai mcq 481]*  
-   (a) Router  
-   (b) Switch  
-   (c) Gateway  
-   (d) Repeater
-
-   answer: b — Switch  
-   explanation: A switch is a layer 2 (data link) device - it forwards frames by MAC address. A router and a gateway work at layer 3 and above, and a repeater works at layer 1.
-
-7. **Router processes packets at 1 Gbps; if 10 packets (1200 bytes each) arrive at once, queuing delay for the 10th packet (in µs) is:** *[49th BCS nipu bhai mcq 482]*  
-   (a) 96  
-   (b) 86.4  
-   (c) 115.2  
-   (d) 120
-
-   answer: b — 86.4  
-   explanation: Each 1200-byte packet is 9,600 bits, which at 1 Gbps takes 9.6 microseconds. The 10th packet must wait for the 9 ahead of it: 9 x 9.6 = 86.4 microseconds.
-
-8. **Operates at the network layer and is used to connect different networks?** *[49th BCS nipu bhai mcq 482]*  
-   (a) Hub  
-   (b) Switch  
-   (c) Router  
-   (d) Repeater
-
-   answer: c — Router  
-   explanation: A router works at the network layer and joins different networks, forwarding packets by IP address. A hub and a repeater work at the physical layer and a switch at the data link layer.
-
-9. **A path for carrying signals between a source and a destination is known as -** *[Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 484]*  
-   (a) Router  
-   (b) Channel  
-   (c) Link  
-   (d) Block
-
-   answer: b — Channel  
-   explanation: A channel is the path that carries the signal from source to destination. A link is the physical connection, a router forwards packets and a block is a unit of data.
-
-10. **Any hardware or software which is used to connect two devices by enabling them to communicate is classified as** *[Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 484]*  
-   (a) analogue modem  
-   (b) digital modem  
-   (c) analogue interface  
-   (d) interface
-
-   answer: d — interface  
-   explanation: An interface is any hardware or software that sits between two devices and lets them communicate. A modem is one particular kind of interface, not the general term.
-
-11. **A path for carrying signals between a source and a destination is known as** *[Probashi Kallyan Bank Assistant Programmer 2019 nipu bhai mcq 484]*  
-   (a) Router  
-   (b) Channel  
-   (c) Link  
-   (d) Block
-
-   answer: b — Channel  
-   explanation: A channel is the path along which the signal travels from source to destination; a link is the physical medium, a router forwards packets and a block is a unit of data.
-
-## Subnetting & IP Addressing (11)
 
 
 1. **What is the primary function of Network Address Translation (NAT)?** *[Officer (IT) 2026 nipu bhai mcq 465]*  
@@ -570,7 +517,129 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    answer: a — longer address  
    explanation: A longer address is not an advantage in itself; it is simply what IPv6 has, and it makes headers bigger. The real gains are traffic classification with the flow label, a far larger supply of real addresses and jumbo payload support.
 
+12. **Which of the following TCP/IP addresses constitute the loopback address?** *[ICB Assistant Programmer 2017 nipu bhai mcq 486]*  
+   (a) 1.1.1.1  
+   (b) 255.255.255.255  
+   (c) 127.0.0.0  
+   (d) 127.0.0.1
+
+   answer: d — 127.0.0.1  
+   explanation: 127.0.0.1 is the loopback address a host uses to talk to itself; pinging it tests the local TCP/IP stack without touching the network. 127.0.0.0 is the network id of that block, not a usable address.
+
+13. **Which of the following TCP/IP addresses constitute the loopback address?** *[Sonali Bank Ltd. Assistant Programmer 2016 nipu bhai mcq 486]*  
+   (a) 1.1.1.1  
+   (b) 255.255.255.0  
+   (c) 127.0.0.0  
+   (d) 127.0.0.1
+
+   answer: d — 127.0.0.1  
+   explanation: 127.0.0.1 is the loopback address, which sends traffic straight back to the same host. 127.0.0.0 is only the network id of the reserved 127.0.0.0/8 block.
+
+## Network Devices & Configuration (11)
+
+
+
+1. **Which network device connects multiple computers within a Local Area Network (LAN)?** *[Officer (IT) 2026 nipu bhai mcq 441]*  
+   (a) Modem  
+   (b) Switch  
+   (c) Scanner  
+   (d) Printer
+
+   answer: b — Switch  
+   explanation: A switch joins many computers inside one LAN and forwards each frame only to the port where the destination MAC address sits. A modem connects the network to the ISP line, while a scanner and a printer are end devices, not connecting devices.
+
+2. **কোন device টি Broadcast traffic আটকাতে পারে?** *[BPSC Assistant Network Engineer 2019 nipu bhai mcq 448]*  
+   (a) Hub  
+   (b) Router  
+   (c) Switch  
+   (d) RJ45
+
+   answer: b — Router  
+   explanation: Hub → A hub forwards all incoming traffic to all ports, so it sends broadcast traffic to every connected device. Switch → Sends traffic only to the specific destination port (unicast), but can forward broadcasts within a LAN. Router → Does not forward broadcasts between networks. RJ45 → Connector, not a network device.
+
+3. **Which command is used to find the MAC (Physical) address of a computer in Windows?** *[Officer (IT) 2026 nipu bhai mcq 480]*  
+   (a) ping  
+   (b) tracert  
+   (c) ipconfig /all  
+   (d) nslookup
+
+   answer: c — ipconfig /all  
+   explanation: ipconfig /all lists every interface with its physical (MAC) address along with the IP address, mask, gateway and DNS servers. ping tests reachability, tracert shows the route and nslookup queries DNS.
+
+4. **Which network device connects multiple computers within a Local Area Network (LAN)?** *[Officer (IT) 2026 nipu bhai mcq 480]*  
+   (a) Modem  
+   (b) Switch  
+   (c) Scanner  
+   (d) Printer
+
+   answer: b — Switch  
+   explanation: A switch joins many computers inside one LAN and forwards each frame only to the port of the destination MAC address. A modem connects to the ISP line, and a scanner and a printer are end devices.
+
+5. **Which command is used to test connectivity between devices?** *[Senior Officer (IT) 2026 nipu bhai mcq 481]*  
+   (a) ipconfig  
+   (b) ping  
+   (c) tracert  
+   (d) nslookup
+
+   answer: b — ping  
+   explanation: ping sends ICMP echo requests and waits for replies, which is the simplest way to check whether another device is reachable. ipconfig shows local settings, tracert lists the hops and nslookup queries DNS.
+
+6. **Which is a Layer 2 Device?** *[Senior Officer (IT) 2026 nipu bhai mcq 481]*  
+   (a) Router  
+   (b) Switch  
+   (c) Gateway  
+   (d) Repeater
+
+   answer: b — Switch  
+   explanation: A switch is a layer 2 (data link) device - it forwards frames by MAC address. A router and a gateway work at layer 3 and above, and a repeater works at layer 1.
+
+7. **Router processes packets at 1 Gbps; if 10 packets (1200 bytes each) arrive at once, queuing delay for the 10th packet (in µs) is:** *[49th BCS nipu bhai mcq 482]*  
+   (a) 96  
+   (b) 86.4  
+   (c) 115.2  
+   (d) 120
+
+   answer: b — 86.4  
+   explanation: Each 1200-byte packet is 9,600 bits, which at 1 Gbps takes 9.6 microseconds. The 10th packet must wait for the 9 ahead of it: 9 x 9.6 = 86.4 microseconds.
+
+8. **Operates at the network layer and is used to connect different networks?** *[49th BCS nipu bhai mcq 482]*  
+   (a) Hub  
+   (b) Switch  
+   (c) Router  
+   (d) Repeater
+
+   answer: c — Router  
+   explanation: A router works at the network layer and joins different networks, forwarding packets by IP address. A hub and a repeater work at the physical layer and a switch at the data link layer.
+
+9. **A path for carrying signals between a source and a destination is known as -** *[Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 484]*  
+   (a) Router  
+   (b) Channel  
+   (c) Link  
+   (d) Block
+
+   answer: b — Channel  
+   explanation: A channel is the path that carries the signal from source to destination. A link is the physical connection, a router forwards packets and a block is a unit of data.
+
+10. **Any hardware or software which is used to connect two devices by enabling them to communicate is classified as** *[Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 484]*  
+   (a) analogue modem  
+   (b) digital modem  
+   (c) analogue interface  
+   (d) interface
+
+   answer: d — interface  
+   explanation: An interface is any hardware or software that sits between two devices and lets them communicate. A modem is one particular kind of interface, not the general term.
+
+11. **A path for carrying signals between a source and a destination is known as** *[Probashi Kallyan Bank Assistant Programmer 2019 nipu bhai mcq 484]*  
+   (a) Router  
+   (b) Channel  
+   (c) Link  
+   (d) Block
+
+   answer: b — Channel  
+   explanation: A channel is the path along which the signal travels from source to destination; a link is the physical medium, a router forwards packets and a block is a unit of data.
+
 ## Routing Protocols (3)
+
 
 1. **Which routing protocol uses hop count as a metric?** *[Senior Officer (IT) 2026 nipu bhai mcq 467]*  
    (a) OSPF  
@@ -601,6 +670,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
 
 ## Network Types & Topology (3)
 
+
 1. **Which one is false with respect to a VLAN?** *[49th BCS nipu bhai mcq 482]*  
    (a) Provides a logical separation on Layer 2  
    (b) Improves security  
@@ -630,6 +700,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
 
 ## Switching Techniques (2)
 
+
 1. **Which switching technique is used by the Internet?** *[Officer (IT) 2026 nipu bhai mcq 466]*  
    (a) Circuit Switching  
    (b) Packet Switching  
@@ -649,6 +720,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    explanation: The internet uses packet switching: the data is split into packets that are routed independently and reassembled at the far end. Circuit switching would hold a dedicated path for the whole session.
 
 ## Physical Layer & Transmission Media (2)
+
 
 1. **Which cable is commonly used for analog CCTV cameras?** *[Officer (IT) 2026 nipu bhai mcq 480]*  
    (a) Coaxial Cable  
@@ -670,6 +742,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
 
 ## Networking Fundamentals & Terminology (2)
 
+
 1. **In a network, the response and transit time is used to assess —** *[Combined Bank Officer (IT) 2024 nipu bhai mcq 482]*  
    (a) Reliability  
    (b) Longevity  
@@ -688,7 +761,8 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    answer: d — Transport  
    explanation: Congestion control is handled at the transport layer, where TCP watches for loss and shrinks its sending window. The network layer only forwards packets.
 
-## IPv6 Addressing (1)
+## IPv6 Addressing (2)
+
 
 1. **একটি IPV6 address এর দৈর্ঘ্য কত?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 483]*  
    (a) 32 bits  
@@ -698,3 +772,23 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
 
    answer: b — 128 bits  
    explanation: An IPv6 address is 128 bits long, written as eight groups of four hexadecimal digits. IPv4 addresses are 32 bits.
+
+2. **How long is an IPv6 address?** *[BPSC Assistant Maintenance Engineer 2022 nipu bhai mcq 486]*  
+   (a) 32 bits  
+   (b) 128 bits  
+   (c) 64 bits  
+   (d) 132 bits
+
+   answer: b — 128 bits  
+   explanation: An IPv6 address is 128 bits long, written as eight groups of four hexadecimal digits. IPv4 uses 32 bits.
+
+## Wireless & Mobile Communication (1)
+
+1. **The type of internet connection might be compared to regular telephone call, in a term of its duration:** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 486]*  
+   (a) Baseband  
+   (b) Broadband  
+   (c) Dial up  
+   (d) Satellite
+
+   answer: c — Dial up  
+   explanation: A dial-up connection is like an ordinary telephone call: you connect for the length of the session and hang up afterwards, and the line is busy while you are on it. Baseband and broadband describe signalling, not duration.
