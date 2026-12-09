@@ -17,6 +17,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture**, trans
 
 
 
+
 1. **When an interrupt occurs, an operating system** *[nipu bhai mcq 553]*  
    (a) Ignores the interrupt  
    (b) Always changes the stage of the interrupted process after processing the interrupt  
@@ -101,6 +102,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture**, trans
 ## Memory Hierarchy (2)
 
 
+
 1. **Dirty bit is used to show the** *[nipu bhai mcq 571]*  
    (a) Page with corrupted data  
    (b) Wrong page in the memory  
@@ -120,6 +122,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture**, trans
    explanation: In memory hierarchy moving to hard disk from the register size increases and access time I increases.
 
 ## Secondary Storage (HDD & Disk Organization) (2)
+
 
 
 1. **Disk requests come to a disk driver for cylinders 98, 183, 37, 122, 14, 124, 65, 67 in that order at a time when the disk drive is reading from cylinder 53. The total seek time, if the disk arm scheduling algorithm is shortest seek time first, is** *[nipu bhai mcq 579]*  
@@ -143,6 +146,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture**, trans
 ## Addressing Modes & Instruction Formats (1)
 
 
+
 1. **The minimum number of page frames that must be allocated to a running process in a virtual memory environment is determined by ____________** *[nipu bhai mcq 586]*  
    (a) the instruction set architecture  
    (b) page size  
@@ -154,7 +158,8 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture**, trans
 
 ## Assembly Language & Machine Code (1)
 
-1. **Which of the following are language processors?** *[nipu bhai mcq 612]*  
+
+1. **Which of the following are language processors?** *[nipu bhai mcq 612], [nipu bhai mcq 625]*  
    (a) Assembler  
    (b) compilers  
    (c) Interpreters  

@@ -17,6 +17,7 @@ MCQ **practice questions** for **Database**, transcribed from the Nipu bhai book
 
 
 
+
 1. **Which of the following maintains the Domain Name System?** *[nipu bhai mcq 488]*  
    (a) a single server  
    (b) a single computer  
@@ -162,7 +163,7 @@ MCQ **practice questions** for **Database**, transcribed from the Nipu bhai book
    answer: b — Phishing email  
    explanation: Social engineering manipulates people to divulge confidential information. Phishing emails trick users into giving passwords or sensitive data.
 
-15. **Which table is a permanent data bases that has an entry for each terminal symbol?** *[nipu bhai mcq 613]*  
+15. **Which table is a permanent data bases that has an entry for each terminal symbol?** *[nipu bhai mcq 613], [nipu bhai mcq 626]*  
    (a) Terminal table  
    (b) Literal table  
    (c) Identifier table  
@@ -172,6 +173,7 @@ MCQ **practice questions** for **Database**, transcribed from the Nipu bhai book
    explanation: Terminal table is permanent database that has an entry for each terminal symbol.
 
 ## SQL Commands & Queries (6)
+
 
 
 
@@ -237,6 +239,7 @@ MCQ **practice questions** for **Database**, transcribed from the Nipu bhai book
    explanation: To specify a particular segment, 5 bits are required (since 2^5 = 32). Having selected a segment, to select a particular byte one needs 10 bits (since 2^10 1K byte). So, totally 5 + 10 = 15 bits are needed.
 
 ## Normalization (1)
+
 
 
 

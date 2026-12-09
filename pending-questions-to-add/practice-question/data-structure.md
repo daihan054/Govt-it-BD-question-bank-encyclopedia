@@ -16,6 +16,7 @@ MCQ **practice questions** for **Data Structure**, transcribed from the Nipu bha
 
 
 
+
 1. **Suppose that a process is in 'BLOCKED' state waiting for some I/O service. When the service is completed, it goes to the** *[nipu bhai mcq 545]*  
    (a) RUNNING state  
    (b) READY state  
@@ -73,6 +74,7 @@ MCQ **practice questions** for **Data Structure**, transcribed from the Nipu bha
 ## Tree & Binary Search Tree (3)
 
 
+
 1. **Which of the following is a hierarchical file organization?** *[nipu bhai mcq 590]*  
    (a) Single-level directory  
    (b) Two-level directory  
@@ -82,7 +84,7 @@ MCQ **practice questions** for **Data Structure**, transcribed from the Nipu bha
    answer: c — Tree-structured directory  
    explanation: A tree-structured directory allows directories and subdirectories in a hierarchical manner, making file management easier.
 
-2. **Which of the following symbols table implementation is based on the property of locality of reference?** *[nipu bhai mcq 617]*  
+2. **Which of the following symbols table implementation is based on the property of locality of reference?** *[nipu bhai mcq 617], [nipu bhai mcq 628]*  
    (a) Hash table  
    (b) Search tree  
    (c) Self-organizing list  
@@ -91,7 +93,7 @@ MCQ **practice questions** for **Data Structure**, transcribed from the Nipu bha
    answer: c — Self-organizing list  
    explanation: A self-organizing list is a list that reorders its element based on some self-organizing heuristic to improve average access time. It takes nearly constant time for element access in the best case.
 
-3. **Consider a syntax directed translation scheme. If the value of an attribute of a node is a function of the attributes of its children, then the attribute is called a** *[nipu bhai mcq 622]*  
+3. **Consider a syntax directed translation scheme. If the value of an attribute of a node is a function of the attributes of its children, then the attribute is called a** *[nipu bhai mcq 622], [nipu bhai mcq 632]*  
    (a) Canonical attribute  
    (b) Synthesized attribute  
    (c) Inherited attribute  
@@ -101,6 +103,7 @@ MCQ **practice questions** for **Data Structure**, transcribed from the Nipu bha
    explanation: A synthesized attribute is an attribute of the non- terminal on the left-hand-side of a production. These attributes represent information that is being passed yp by the parse tree.
 
 ## Hashing & Hash Tables (1)
+
 
 
 
@@ -115,6 +118,7 @@ MCQ **practice questions** for **Data Structure**, transcribed from the Nipu bha
    explanation: Encryption transforms plaintext into ciphertext.
 
 ## Graphs & Graph Theory (1)
+
 
 
 1. **The resource allocation graph is not applicable to a resource allocation system ________** *[nipu bhai mcq 589]*  

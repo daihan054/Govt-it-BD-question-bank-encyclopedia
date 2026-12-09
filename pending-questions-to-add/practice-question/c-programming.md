@@ -15,6 +15,7 @@ MCQ **practice questions** for **C Programming**, transcribed from the Nipu bhai
 
 
 
+
 1. **On which chip is the BIOS program permanently stored?** *[nipu bhai mcq 543]*  
    (a) RAM  
    (b) ROM  
@@ -35,6 +36,7 @@ MCQ **practice questions** for **C Programming**, transcribed from the Nipu bhai
 
 ## Pointers & Memory Allocation (2)
 
+
 1. **The number of tokens in the following C statement** *[nipu bhai mcq 618]*  
    printf("%d, &i = %x", i,&i);
 
@@ -46,7 +48,7 @@ MCQ **practice questions** for **C Programming**, transcribed from the Nipu bhai
    answer: c — 10  
    explanation: Number of tokens in C statement is 10 Printf("%d, & /=%x i, & i)
 
-2. **The number of tokens in the following C statement** *[nipu bhai mcq 619]*  
+2. **The number of tokens in the following C statement** *[nipu bhai mcq 619], [nipu bhai mcq 629], [nipu bhai mcq 630]*  
    printf("i = %d, &i= %x", i, &i); is
 
    (a) 3  
@@ -59,7 +61,8 @@ MCQ **practice questions** for **C Programming**, transcribed from the Nipu bhai
 
 ## Control Statements & Loops (1)
 
-1. **How many tokens are contained in the following FORRTAN statement:** *[nipu bhai mcq 615]*  
+
+1. **How many tokens are contained in the following FORRTAN statement:** *[nipu bhai mcq 615], [nipu bhai mcq 627]*  
    IF(NUMB EQ MAX) GOTO 500
 
    (a) 8  

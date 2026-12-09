@@ -22,6 +22,7 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
 
 
 
+
 1. **Establishing a virtual "connection" is functionally equivalent to** *[nipu bhai mcq 471]*  
    (a) Placing a telephone call prior to a conversation  
    (b) Connecting a virtual memory  
@@ -426,6 +427,7 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
 
 
 
+
 1. **Round robin scheduling falls under the category of ___** *[nipu bhai mcq 552]*  
    (a) Non-preemptive scheduling  
    (b) Preemptive scheduling  
@@ -762,6 +764,7 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
 
 
 
+
 1. **What is the full form of OSI?** *[nipu bhai mcq 487]*  
    (a) optical service implementation  
    (b) open service Internet  
@@ -1018,7 +1021,7 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
    answer: d — Web browser  
    explanation: A web browser is a user application, not a resource managed by the OS. OS resources include CPU, memory, I/O devices, and network bandwidth.
 
-29. **The translator is best described as** *[nipu bhai mcq 611]*  
+29. **The translator is best described as** *[nipu bhai mcq 611], [nipu bhai mcq 625]*  
    (a) Application software  
    (b) A system software  
    (c) A hardware component  
@@ -1028,6 +1031,7 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
    explanation: Translator is a system software. Generally, it comes with the operating system.
 
 ## Deadlock (23)
+
 
 
 
@@ -1251,6 +1255,7 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
 
 
 
+
 1. **Which cryptography approach is most often used by today's internet businesses and users?** *[nipu bhai mcq 527]*  
    (a) Public key infrastructure  
    (b) Output feedback  
@@ -1350,7 +1355,7 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
    answer: c — File metadata  
    explanation: Metadata stores information about a file, such as creation date, modification date, permissions, and size.
 
-12. **The disadvantage of "compile and go" loading schemes** *[nipu bhai mcq 613]*  
+12. **The disadvantage of "compile and go" loading schemes** *[nipu bhai mcq 613], [nipu bhai mcq 626]*  
    (a) A portion of memory is wasted because the core occupied by the assembler is unavailable to the object program  
    (b) It is necessary to retranslate the user's program deck every time it is run.  
    (c) It is difficult to handle multiple segments, especially if the source programs are in different language and to produce orderly modular programs  
@@ -1360,6 +1365,7 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
    explanation: Compile and go systems is a programming language processor in which the compilation, assembly or link steps are not separated from program execution. The intermediate forms the program are generally kept in primary memory and not saved to the file system.
 
 ## Process Synchronization (7)
+
 
 
 
@@ -1436,6 +1442,7 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
    explanation: A semaphore is a synchronization tool used in operating systems to control access to shared resources by multiple processes or threads. Key points: It helps avoid race conditions and ensures mutual exclusion. Typically implemented as an integer variable with two atomic operations: Wait (P) – decrements the semaphore, may block the process. Signal (V) – increments the semaphore, may wake a waiting process.
 
 ## Linux/UNIX Commands & Administration (6)
+
 
 
 
