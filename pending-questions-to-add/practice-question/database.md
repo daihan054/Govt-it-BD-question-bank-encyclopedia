@@ -1,10 +1,10 @@
 <!-- TOC START -->
-**Table of Contents** — 3 subtopics · 19 questions
+**Table of Contents** — 3 subtopics · 20 questions
 
 MCQ **practice questions** for **Database**, transcribed from the Nipu bhai book - with answers and explanations. These came from no real exam, so under RULE 1c they belong in `practice mcq questions/` once reviewed and are never counted in the previous-year count reports.
 
 - [DBMS Concepts & Architecture (14)](#dbms-concepts--architecture-14)
-- [SQL Commands & Queries (4)](#sql-commands--queries-4)
+- [SQL Commands & Queries (5)](#sql-commands--queries-5)
 - [Normalization (1)](#normalization-1)
 
 <!-- TOC END -->
@@ -12,6 +12,7 @@ MCQ **practice questions** for **Database**, transcribed from the Nipu bhai book
 ---
 
 ## DBMS Concepts & Architecture (14)
+
 
 
 1. **Which of the following maintains the Domain Name System?** *[nipu bhai mcq 488]*  
@@ -159,7 +160,8 @@ MCQ **practice questions** for **Database**, transcribed from the Nipu bhai book
    answer: b — Phishing email  
    explanation: Social engineering manipulates people to divulge confidential information. Phishing emails trick users into giving passwords or sensitive data.
 
-## SQL Commands & Queries (4)
+## SQL Commands & Queries (5)
+
 
 
 
@@ -203,7 +205,17 @@ MCQ **practice questions** for **Database**, transcribed from the Nipu bhai book
    answer: c — Data tampering  
    explanation: The term data tampering is used when integrity is compromised in any security model and checking its integrity later becomes costlier. Example: let suppose you sent $50 to an authorised person and in between a Man in the Middle (MiTM) attack takes place and the value has tampered to $500. This is how integrity is compromised.
 
+5. **If a system contains n processors and n processes then what will be maximum and minimum processes in running state respectively.** *[nipu bhai mcq 554]*  
+   (a) n, n  
+   (b) n, 0  
+   (c) n², 0  
+   (d) n², n²
+
+   answer: b — n, 0  
+   explanation: When system contains 'n' processor and 'n' processes, then maximum number of processes in running state can be 'n' with each processor containing maximum of one process in the running state. The minimum number is zero with no processor having a process in running state.
+
 ## Normalization (1)
+
 
 1. **Cryptography primarily deals with:** *[nipu bhai mcq 520]*  
    (a) Data compression  

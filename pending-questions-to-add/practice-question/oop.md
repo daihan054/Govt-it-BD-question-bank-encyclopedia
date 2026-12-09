@@ -1,8 +1,9 @@
 <!-- TOC START -->
-**Table of Contents** — 2 subtopics · 2 questions
+**Table of Contents** — 3 subtopics · 4 questions
 
 MCQ **practice questions** for **Object Oriented Programming**, transcribed from the Nipu bhai book - with answers and explanations. These came from no real exam, so under RULE 1c they belong in `practice mcq questions/` once reviewed and are never counted in the previous-year count reports.
 
+- [Abstract Classes (2)](#abstract-classes-2)
 - [Encapsulation & Access Modifiers (1)](#encapsulation--access-modifiers-1)
 - [Constructors & Destructors (1)](#constructors--destructors-1)
 
@@ -10,7 +11,28 @@ MCQ **practice questions** for **Object Oriented Programming**, transcribed from
 
 ---
 
+## Abstract Classes (2)
+
+1. **Consider three CPU-intensive processes which required 10, 20 and 30 time units and arrives at times 0, 2 and 6 respectively. How many context switches are needed if the operating system implements a shortest remaining time first scheduling algorithm? Do not count the context switch at time 0 and at the end.** *[nipu bhai mcq 558]*  
+   (a) 1  
+   (b) 2  
+   (c) 3  
+   (d) 4
+
+   answer: b — 2  
+   explanation: Process will be executed as: P1 = 0 – 10 P2 = 10 - 30 P3 = 30 - 60 Context Switching is switching CPU from one process to another. So, 1 context switch is required to switch from P1 to P2. 2nd context switch is required to switch from P2 to P3. So, total number of context switch required are = 2
+
+2. **An operating system implements a policy that requires a process to release all resources before making a request for another resource.** *[nipu bhai mcq 566]*  
+   (a) Both starvation and deadlock can occur  
+   (b) Starvation can occur but deadlock cannot occur  
+   (c) Starvation cannot occur but deadlock can occur  
+   (d) Neither starvation nor deadlock can occur
+
+   answer: d — Neither starvation nor deadlock can occur  
+   explanation: The given operating system follows deadlock prevention policy which also ensures neither starvation nor deadlock can occur.
+
 ## Encapsulation & Access Modifiers (1)
+
 
 1. **Which of the following networks extends a private network across public networks?** *[nipu bhai mcq 488]*  
    (a) virtual private network  
@@ -22,6 +44,7 @@ MCQ **practice questions** for **Object Oriented Programming**, transcribed from
    explanation: A virtual private network extends a private network across a public network, and enables users to send and receive data across shared or public networks as if their computing devices were directly connected to the private network. VPN provides enhanced security and online anonymity to users on the internet. It is also used to unblock websites which are unavailable in certain regions.
 
 ## Constructors & Destructors (1)
+
 
 1. **The client in socket programming must know which information?** *[nipu bhai mcq 493]*  
    (a) IP address of Server  

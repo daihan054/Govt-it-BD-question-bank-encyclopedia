@@ -1,17 +1,18 @@
 <!-- TOC START -->
-**Table of Contents** — 3 subtopics · 8 questions
+**Table of Contents** — 3 subtopics · 11 questions
 
 MCQ **practice questions** for **Digital Logic Design**, transcribed from the Nipu bhai book - with answers and explanations. These came from no real exam, so under RULE 1c they belong in `practice mcq questions/` once reviewed and are never counted in the previous-year count reports.
 
-- [Logic Gates & Universal Gates (6)](#logic-gates--universal-gates-6)
-- [Counters & Shift Registers (1)](#counters--shift-registers-1)
+- [Logic Gates & Universal Gates (8)](#logic-gates--universal-gates-8)
+- [Counters & Shift Registers (2)](#counters--shift-registers-2)
 - [Logic Families & Digital ICs (1)](#logic-families--digital-ics-1)
 
 <!-- TOC END -->
 
 ---
 
-## Logic Gates & Universal Gates (6)
+## Logic Gates & Universal Gates (8)
+
 
 
 1. **Packets of the same session may be routed through different paths in** *[nipu bhai mcq 467]*  
@@ -68,7 +69,30 @@ MCQ **practice questions** for **Digital Logic Design**, transcribed from the Ni
    answer: c — A scheme in which the hash of the password is stored  
    explanation: In a one-way password file the system stores only the hash of the password. At login it hashes what was typed and compares the hashes, so the file never holds a recoverable password. (Note: this question and the 'effectiveness of a 128 bit hash value' item keyed to 2^-112 sit oddly beside the 2^-n rule above, so that key is worth re-checking before merging.)
 
-## Counters & Shift Registers (1)
+7. **Which of the following is hardware generated signal?** *[nipu bhai mcq 552]*  
+   (a) Interrupt  
+   (b) Trap  
+   (c) Both a) and b)  
+   (d) Neither a) nor b)
+
+   answer: a — Interrupt  
+   explanation: Interrupt are hardware generated whereas as trap are software generated signal.
+
+8. **Referring to below system state diagram how many resources are available?** *[nipu bhai mcq 564]*  
+   ![Resource allocation graph](images/os-p564-q74-resource-allocation-graph.jpg)
+   1. One instance of resource R1.
+   2. Two instance of resource R2.
+
+   (a) Only 1  
+   (b) Only 2  
+   (c) Both 1 and 2  
+   (d) Neither 1 nor 2
+
+   answer: b — Only 2  
+   explanation: From the given Resource Allocation Graph we can observe that there are 2 instance of R2 and a single instance R1 process P1 holding resource R2 and requesting for resource R2. Process P2 is requesting for resource R1 and Resource R2. Hence at the given time both the instances of resource R2 are available.
+
+## Counters & Shift Registers (2)
+
 
 
 1. **How many digits of the network user Address are known as the DNIC (Data Network Identification Code)?** *[nipu bhai mcq 468]*  
@@ -80,7 +104,17 @@ MCQ **practice questions** for **Digital Logic Design**, transcribed from the Ni
    answer: b — First four  
    explanation: As per the format, the first 4 digits of the international data number, the three digits that may represent the counter code one 1-digit network code i.e. the network digit.
 
+2. **Program counter specifies the address of** *[nipu bhai mcq 554]*  
+   (a) The current instruction to execute  
+   (b) The previous instruction to execute  
+   (c) The next instruction to execute  
+   (d) The last instruction to execute
+
+   answer: c — The next instruction to execute  
+   explanation: The program counter holds the address of the next instruction to be executed; it is advanced as each instruction is fetched.
+
 ## Logic Families & Digital ICs (1)
+
 
 
 1. **During normal IP packet forwarding by routers which of the following packet fields are updated** *[nipu bhai mcq 468]*  

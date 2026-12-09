@@ -1,10 +1,10 @@
 <!-- TOC START -->
-**Table of Contents** — 16 subtopics · 185 questions
+**Table of Contents** — 16 subtopics · 186 questions
 
 MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu bhai book - with answers and explanations. These came from no real exam, so under RULE 1c they belong in `practice mcq questions/` once reviewed and are never counted in the previous-year count reports.
 
 - [OSI & TCP-IP Model (37)](#osi--tcp-ip-model-37)
-- [Network Devices & Configuration (21)](#network-devices--configuration-21)
+- [Network Devices & Configuration (22)](#network-devices--configuration-22)
 - [LAN Technologies & Media Access (20)](#lan-technologies--media-access-20)
 - [Networking Fundamentals & Terminology (19)](#networking-fundamentals--terminology-19)
 - [Application Layer Protocols (14)](#application-layer-protocols-14)
@@ -25,6 +25,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
 ---
 
 ## OSI & TCP-IP Model (37)
+
 
 
 
@@ -383,7 +384,8 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    answer: d — Network layer  
    explanation: In the network layer, which is the third layer of the OSI (Open Systems Interconnection) model, packet filtering firewalls are implemented.
 
-## Network Devices & Configuration (21)
+## Network Devices & Configuration (22)
+
 
 
 
@@ -577,7 +579,17 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    answer: a — routers  
    explanation: Packet filtering firewalls are deployed on routers that help in connecting internal network worldwide via the internet.
 
+22. **Concurrent processes are processes that** *[nipu bhai mcq 545]*  
+   (a) Do not overlap in time  
+   (b) Overlap in time  
+   (c) Are executed by a processor at the same time  
+   (d) None of the above
+
+   answer: b — Overlap in time  
+   explanation: Concurrent processes are processes that share the CPU and memory. They do overlap in time while execution. At a time CPU entertain only one process but it can switch to other without completing it as a whole.
+
 ## LAN Technologies & Media Access (20)
+
 
 
 
@@ -767,6 +779,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
 
 
 
+
 1. **What is a computer network?** *[nipu bhai mcq 440]*  
    (a) A device used to display information on a computer screen  
    (b) A collection of interconnected computers and devices that can communicate and share resources  
@@ -943,6 +956,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
 
 
 
+
 1. **Which of the following protocol is used for transferring electronic mail messages from one machine to another?** *[nipu bhai mcq 448]*  
    (a) FTP  
    (b) SNMP  
@@ -1074,6 +1088,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
 
 
 
+
 1. **FDM devices can operate** *[nipu bhai mcq 455]*  
    (a) On multipoint analog data channels  
    (b) More efficiently than dumb TDMS  
@@ -1187,6 +1202,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
 
 
 
+
 1. **Which of the following tasks is not done by data link layer?** *[nipu bhai mcq 453]*  
    (a) framing  
    (b) error control  
@@ -1269,6 +1285,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    explanation: In sliding window protocol (stop and wait): Average number of transmission of single packet = (1 / (1 – P)) (where P = probability of packet error) So for 100 packets = 100 × (1 / (1 – 0.2)) = 100 × (1 / 0.8) = 125
 
 ## Routing Protocols (9)
+
 
 
 
@@ -1358,6 +1375,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
 
 
 
+
 1. **A network that requires human intervention to route signals is called a** *[nipu bhai mcq 475]*  
    (a) Bus network  
    (b) Ring network  
@@ -1431,6 +1449,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    explanation: Computer viruses are man made: somebody writes the code deliberately. Nothing about them arises on its own.
 
 ## Wireless & Mobile Communication (8)
+
 
 
 
@@ -1510,6 +1529,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
 
 
 
+
 1. **IP address can be used to specify a broadcast and map to hardware broadcast if available. By conversion broadcast address has hosted all bits** *[nipu bhai mcq 466]*  
    (a) 0  
    (b) 1  
@@ -1578,6 +1598,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
 
 
 
+
 1. **Communication via circuit switching involves three phases which are:** *[nipu bhai mcq 454]*  
    (a) Circuit establishment, data transfer, circuit disconnect.  
    (b) Circuit establishment, data compression, circuit disconnect.  
@@ -1637,6 +1658,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
 
 
 
+
 1. **Which of the following isn't a type of transmission mode?** *[nipu bhai mcq 442]*  
    (a) physical  
    (b) simplex  
@@ -1683,6 +1705,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    explanation: Start and stop bits used in serial communication to achieve synchronization. These are not a part of data.
 
 ## Error Detection & Correction (5)
+
 
 
 
@@ -1737,6 +1760,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
 
 
 
+
 1. **Manchester code is a** *[nipu bhai mcq 456]*  
    (a) Non-return to zero code  
    (b) Polar code  
@@ -1765,6 +1789,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    explanation: The frequency range of coaxial cable = 10^6 Hz to 10^8 Hz
 
 ## Network Topologies (2)
+
 
 
 

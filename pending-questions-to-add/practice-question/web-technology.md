@@ -1,5 +1,5 @@
 <!-- TOC START -->
-**Table of Contents** — 4 subtopics · 6 questions
+**Table of Contents** — 5 subtopics · 7 questions
 
 MCQ **practice questions** for **Web Technology**, transcribed from the Nipu bhai book - with answers and explanations. These came from no real exam, so under RULE 1c they belong in `practice mcq questions/` once reviewed and are never counted in the previous-year count reports.
 
@@ -7,12 +7,14 @@ MCQ **practice questions** for **Web Technology**, transcribed from the Nipu bha
 - [Web Application Security (1)](#web-application-security-1)
 - [HTTP & Status Codes (1)](#http--status-codes-1)
 - [Web Servers & CMS (1)](#web-servers--cms-1)
+- [CSS & Styling (1)](#css--styling-1)
 
 <!-- TOC END -->
 
 ---
 
 ## HTML, XML & Web Fundamentals (3)
+
 
 
 
@@ -45,6 +47,7 @@ MCQ **practice questions** for **Web Technology**, transcribed from the Nipu bha
 
 ## Web Application Security (1)
 
+
 1. **This attack can be deployed by injection a malicious code in a website's comment section. What is "this" attack referred to here?** *[nipu bhai mcq 512]*  
    (a) SQL injection  
    (b) HTML Injection  
@@ -55,6 +58,7 @@ MCQ **practice questions** for **Web Technology**, transcribed from the Nipu bha
    explanation: XSS attack can be infused by putting the malicious code (which gets automatically run) in any comment section or feedback section of any webpage (usually a blogging page). This can hamper the reputation of a site and the attacker may place any private data or personal credentials.
 
 ## HTTP & Status Codes (1)
+
 
 1. **Compromising a user's session for exploiting the user's data and do malicious activities or misuse user's credentials is called ______** *[nipu bhai mcq 513]*  
    (a) Session Hijacking  
@@ -67,6 +71,7 @@ MCQ **practice questions** for **Web Technology**, transcribed from the Nipu bha
 
 ## Web Servers & CMS (1)
 
+
 1. **An attacker scans large numbers of websites looking for a common vulnerable CMS plugin rather than selecting one particular organization. This is best described as:** *[nipu bhai mcq 514]*  
    (a) Targeted attack  
    (b) Non-targeted website attack  
@@ -75,3 +80,14 @@ MCQ **practice questions** for **Web Technology**, transcribed from the Nipu bha
 
    answer: b — Non-targeted website attack  
    explanation: Scanning many sites for one common vulnerable plugin, with no particular victim in mind, is a non-targeted website attack. A targeted attack picks the organisation first and then looks for a way in.
+
+## CSS & Styling (1)
+
+1. **What is a bootstrap program?** *[nipu bhai mcq 544]*  
+   (a) It is the first code that is executed when the computer system is started  
+   (b) It is the program that helps in restarting the system  
+   (c) It is just a simple program like we have other programs in a system  
+   (d) None
+
+   answer: a — It is the first code that is executed when the computer system is started  
+   explanation: It is the first code that is executed when the computer system is started; it is stored in computer hardware.

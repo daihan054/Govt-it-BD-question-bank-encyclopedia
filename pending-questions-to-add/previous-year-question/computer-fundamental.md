@@ -1,9 +1,9 @@
 <!-- TOC START -->
-**Table of Contents** — 3 subtopics · 12 questions
+**Table of Contents** — 3 subtopics · 13 questions
 
 MCQ **previous-year questions** for **Computer Fundamental**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
-- [Computer Fundamentals & Generations (6)](#computer-fundamentals--generations-6)
+- [Computer Fundamentals & Generations (7)](#computer-fundamentals--generations-7)
 - [ICT & Emerging Technology (5)](#ict--emerging-technology-5)
 - [Hardware Components & Peripherals (1)](#hardware-components--peripherals-1)
 
@@ -11,7 +11,8 @@ MCQ **previous-year questions** for **Computer Fundamental**, transcribed from t
 
 ---
 
-## Computer Fundamentals & Generations (6)
+## Computer Fundamentals & Generations (7)
+
 
 
 1. **Address block 192.168.16.0/20 contains ________ IP addresses.** *[49th BCS nipu bhai mcq 482]*  
@@ -68,7 +69,17 @@ MCQ **previous-year questions** for **Computer Fundamental**, transcribed from t
    answer: c — Salted Hash  
    explanation: A salted hash is the sound way to keep passwords: the hash cannot be reversed and the per-user salt defeats rainbow tables. Plain text or a text file stores them readable, and plain encryption can be undone with the key.
 
+7. **Direct Memory Access allows:** *[49th Special BCS nipu bhai mcq 570]*  
+   (a) CPU to execute instructions while I/O transfers data directly to memory  
+   (b) Only CPU controlled data transfer  
+   (c) memory to execute instructions independently  
+   (d) Reducing cache hi Sequential
+
+   answer: a — CPU to execute instructions while I/O transfers data directly to memory  
+   explanation: DMA lets a controller move data between a device and memory on its own, so the CPU is free to execute instructions instead of copying every word itself.
+
 ## ICT & Emerging Technology (5)
+
 
 
 1. **How many layers are there in the software part of networking framework?** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 485]*  
@@ -117,6 +128,7 @@ MCQ **previous-year questions** for **Computer Fundamental**, transcribed from t
    explanation: A user training program is an administrative control: it works through policy and people rather than hardware or code. Security guards are a physical control, and smart cards and encryption are technical controls.
 
 ## Hardware Components & Peripherals (1)
+
 
 
 1. **Main Memory কোনটি?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 482]*  

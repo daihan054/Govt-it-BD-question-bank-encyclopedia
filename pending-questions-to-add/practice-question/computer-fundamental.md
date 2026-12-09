@@ -1,9 +1,9 @@
 <!-- TOC START -->
-**Table of Contents** — 3 subtopics · 49 questions
+**Table of Contents** — 3 subtopics · 57 questions
 
 MCQ **practice questions** for **Computer Fundamental**, transcribed from the Nipu bhai book - with answers and explanations. These came from no real exam, so under RULE 1c they belong in `practice mcq questions/` once reviewed and are never counted in the previous-year count reports.
 
-- [Computer Fundamentals & Generations (35)](#computer-fundamentals--generations-35)
+- [Computer Fundamentals & Generations (43)](#computer-fundamentals--generations-43)
 - [Number Systems & Data Representation (11)](#number-systems--data-representation-11)
 - [Hardware Components & Peripherals (3)](#hardware-components--peripherals-3)
 
@@ -11,7 +11,8 @@ MCQ **practice questions** for **Computer Fundamental**, transcribed from the Ni
 
 ---
 
-## Computer Fundamentals & Generations (35)
+## Computer Fundamentals & Generations (43)
+
 
 
 
@@ -340,7 +341,90 @@ MCQ **practice questions** for **Computer Fundamental**, transcribed from the Ni
    answer: c — Grey hat  
    explanation: Grey hat hackers may probe systems without permission but report vulnerabilities instead of exploiting them. White hats and blue hats operate ethically. Grey hats operate in a legal gray area. Black hats and script kiddies are illegal actors. Red hats focus on offense against malicious hackers. Hacktivists aim for social or political impact rather than personal gain.
 
+36. **Which of the following are real-time systems?** *[nipu bhai mcq 544]*  
+   1. An on-line railway reservation system
+   2. A process control system
+   3. Aircraft control system
+   4. Payroll processing system
+
+   (a) 1 and 2  
+   (b) 3 and 4  
+   (c) 2 and 3  
+   (d) 1, 2, 3 and 4
+
+   answer: c — 2 and 3  
+   explanation: Real-time systems are very fast and quick respondent systems. Response time of such systems is very low, to the tune of 10 ms or 100 ms or even less. On-line railway reservation system → Needs quick response but not strict real-time (slight delay is acceptable). Process control system → Real-time (e.g., controlling chemical plants, factories). Aircraft control system → Real-time (must respond instantly for safety). Payroll processing system → Not real-time (can be done at the end of the month, delays are acceptable).
+
+37. **Which of the following operations need not to be privileged?** *[nipu bhai mcq 551]*  
+   (a) Read the clock  
+   (b) Access IO device  
+   (c) Clear the memory  
+   (d) None of these
+
+   answer: a — Read the clock  
+   explanation: Read the clock is non-privileged instruction.
+
+38. **Which of the following applications are well suited for batch processing?** *[nipu bhai mcq 553]*  
+   1. Process control
+   2. Video game control
+   3. Preparing pay bills of employees
+   4. Preparing mailing addresses
+
+   (a) 2 and 3 only  
+   (b) 3 and 4 only  
+   (c) 1, 2 and 4 only  
+   (d) All of the above
+
+   answer: b — 3 and 4 only  
+   explanation: Payroll (3) and mailing addresses (4) are offline, repetitive, large-volume jobs → perfect for batch processing. Process control (1) and video game control (2) need immediate, interactive/real-time responses → not batch-suited.
+
+39. **A system with multiple CPU's is called** *[nipu bhai mcq 553]*  
+   (a) Time sharing system  
+   (b) Desktop system  
+   (c) Client-server system  
+   (d) Parallel system
+
+   answer: d — Parallel system  
+   explanation: A machine with several CPUs working together is a parallel (multiprocessor) system. Time sharing, desktop and client-server describe how a system is used, not how many processors it has.
+
+40. **____ Address is an actual location in main memory whereas ____ address is a reference to a memory location.** *[nipu bhai mcq 554]*  
+   (a) Absolute address and physical address  
+   (b) Physical address and virtual address  
+   (c) Virtual address and logical address  
+   (d) None
+
+   answer: b — Physical address and virtual address  
+   explanation: Physical address is an actual location in main memory whereas virtual address is a reference to a memory location. Virtual address is also known as a logical address.
+
+41. **What is turn around time (rounding to the nearest hundredth) for process 'B'?** *[nipu bhai mcq 557]*  
+   (a) 7  
+   (b) 11  
+   (c) 15  
+   (d) None of the above
+
+   answer: b — 11  
+   explanation: Turn around time for process 'B' = Completion time – Arrival time = 12.0001 – 1.0001 = 11
+
+42. **What is the average turn around time (rounding to the nearest hundredth)** *[nipu bhai mcq 557]*  
+   (a) 9  
+   (b) 9.50  
+   (c) 10.5  
+   (d) None of the above
+
+   answer: a — 9  
+   explanation: Average turn around time = Turn Around time of each process/ Number of process = 36/4 = 9
+
+43. **Mutual exclusion problem occurs** *[nipu bhai mcq 561]*  
+   (a) Between two disjoint processes that do not interact.  
+   (b) Among processes that share resources.  
+   (c) Among processes that do not use the same resource.  
+   (d) None of the above
+
+   answer: b — Among processes that share resources.  
+   explanation: Whenever process shared the common data and resources, there is a chance of violating the consistency among the data. This problem which is related to the global data is known as mutual exclusion.
+
 ## Number Systems & Data Representation (11)
+
 
 
 
@@ -444,6 +528,7 @@ MCQ **practice questions** for **Computer Fundamental**, transcribed from the Ni
    explanation: Big-endian stores the most significant byte first, at the lowest memory address; little-endian puts the least significant byte there.
 
 ## Hardware Components & Peripherals (3)
+
 
 
 
