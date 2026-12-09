@@ -1,5 +1,5 @@
 <!-- TOC START -->
-**Table of Contents** — 12 subtopics · 67 questions
+**Table of Contents** — 12 subtopics · 68 questions
 
 MCQ **previous-year questions** for **Computer Networks**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
@@ -7,8 +7,8 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
 - [OSI & TCP-IP Model (17)](#osi--tcp-ip-model-17)
 - [Subnetting & IP Addressing (9)](#subnetting--ip-addressing-9)
 - [Network Devices & Configuration (9)](#network-devices--configuration-9)
+- [Networking Fundamentals & Terminology (4)](#networking-fundamentals--terminology-4)
 - [Network Types & Topology (3)](#network-types--topology-3)
-- [Networking Fundamentals & Terminology (3)](#networking-fundamentals--terminology-3)
 - [Routing Protocols (2)](#routing-protocols-2)
 - [Physical Layer & Transmission Media (2)](#physical-layer--transmission-media-2)
 - [IPv6 Addressing (2)](#ipv6-addressing-2)
@@ -21,6 +21,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
 ---
 
 ## Application Layer Protocols (17)
+
 
 1. **Domain Name থেকে IP-mapping করতে কোনটি কাজ করে?** *[BPSC Assistant Network Engineer 2019 nipu bhai mcq 449], [BPSC Assistant Network Engineer 2019 nipu bhai mcq 482]*  
    (a) HTTP  
@@ -177,6 +178,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
 
 ## OSI & TCP-IP Model (17)
 
+
 1. **Which of the following pairs is an example of transport layer protocols of the OSI model?** *[BPSC Assistant Maintenance Engineer 2022 nipu bhai mcq 445]*  
    (a) IP, ICMP  
    (b) ARP, IP  
@@ -332,6 +334,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
 
 ## Subnetting & IP Addressing (9)
 
+
 1. **What is the primary function of Network Address Translation (NAT)?** *[Officer (IT) 2026 nipu bhai mcq 465]*  
    (a) Encrypt network traffic  
    (b) Convert private IP addresses into public IP addresses  
@@ -415,6 +418,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
 
 ## Network Devices & Configuration (9)
 
+
 1. **Which network device connects multiple computers within a Local Area Network (LAN)?** *[Officer (IT) 2026 nipu bhai mcq 441], [Officer (IT) 2026 nipu bhai mcq 480]*  
    (a) Modem  
    (b) Switch  
@@ -496,36 +500,8 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    answer: d — interface  
    explanation: An interface is any hardware or software that sits between two devices and lets them communicate. A modem is one particular kind of interface, not the general term.
 
-## Network Types & Topology (3)
+## Networking Fundamentals & Terminology (4)
 
-1. **Which one is false with respect to a VLAN?** *[49th BCS nipu bhai mcq 482]*  
-   (a) Provides a logical separation on Layer 2  
-   (b) Improves security  
-   (c) VLAN tag can distinguish traffic  
-   (d) Increases network management complexity
-
-   answer: d — Increases network management complexity  
-   explanation: A VLAN actually simplifies management - one physical switch serves several logical networks, so moves and changes are done in software. Saying it increases management cost is therefore the false statement.
-
-2. **How many pairs of stations can simultaneously communicate on Ethernet LAN?** *[Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 483]*  
-   (a) 1  
-   (b) 2  
-   (c) 3  
-   (d) Multiple
-
-   answer: a — 1  
-   explanation: only 1 pair of stations can communicate on Ethernet LAN. LAN is defined as local area network. It is used for short distances.
-
-3. **What type of network provides access to the regional service providers and typically span distances greater than 100 miles?** *[Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 484]*  
-   (a) LAN  
-   (b) MAN  
-   (c) WAN  
-   (d) WLAN
-
-   answer: c — WAN  
-   explanation: A WAN spans a country or continent and reaches regional service providers, so it covers distances well over 100 miles. A LAN covers a building, a MAN a city and a WLAN a wireless local area.
-
-## Networking Fundamentals & Terminology (3)
 
 1. **In a network, the response and transit time is used to assess —** *[Combined Bank Officer (IT) 2024 nipu bhai mcq 482]*  
    (a) Reliability  
@@ -554,7 +530,47 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    answer: a — Cyber Crimes  
    explanation: Crimes committed over the internet are called cyber crimes - fraud, hacking, identity theft and the rest.
 
+4. **For a memory system, the cycle time is** *[nipu bhai mcq 750]*  
+   (a) Same as the access time  
+   (b) Longer than the access time  
+   (c) Shorter than the access time  
+   (d) multiple of the access time
+
+   answer: b — Longer than the access time  
+   explanation: For Memory Access Cycle time=Latency time + Transfer Time Latency time is overhead of finding the right memory location and preparing to access it Transfer Time = Time required to transfer the data. Hence cycle time is longer than access time .
+
+## Network Types & Topology (3)
+
+
+1. **Which one is false with respect to a VLAN?** *[49th BCS nipu bhai mcq 482]*  
+   (a) Provides a logical separation on Layer 2  
+   (b) Improves security  
+   (c) VLAN tag can distinguish traffic  
+   (d) Increases network management complexity
+
+   answer: d — Increases network management complexity  
+   explanation: A VLAN actually simplifies management - one physical switch serves several logical networks, so moves and changes are done in software. Saying it increases management cost is therefore the false statement.
+
+2. **How many pairs of stations can simultaneously communicate on Ethernet LAN?** *[Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 483]*  
+   (a) 1  
+   (b) 2  
+   (c) 3  
+   (d) Multiple
+
+   answer: a — 1  
+   explanation: only 1 pair of stations can communicate on Ethernet LAN. LAN is defined as local area network. It is used for short distances.
+
+3. **What type of network provides access to the regional service providers and typically span distances greater than 100 miles?** *[Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 484]*  
+   (a) LAN  
+   (b) MAN  
+   (c) WAN  
+   (d) WLAN
+
+   answer: c — WAN  
+   explanation: A WAN spans a country or continent and reaches regional service providers, so it covers distances well over 100 miles. A LAN covers a building, a MAN a city and a WLAN a wireless local area.
+
 ## Routing Protocols (2)
+
 
 1. **Which routing protocol uses hop count as a metric?** *[Senior Officer (IT) 2026 nipu bhai mcq 467], [Senior Officer (IT) 2026 nipu bhai mcq 481]*  
    (a) OSPF  
@@ -576,6 +592,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
 
 ## Physical Layer & Transmission Media (2)
 
+
 1. **Which cable is commonly used for analog CCTV cameras?** *[Officer (IT) 2026 nipu bhai mcq 480]*  
    (a) Coaxial Cable  
    (b) Fiber Optic Cable  
@@ -595,6 +612,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    explanation: Transmission media are of two types: Guided (wired) – signal travels through a physical path Types: i. Twisted pair(frequency 0 to 3.5 khz), ii. Coaxial and iii. Optical fiber cable Unguided (wireless) – signal travels through air Types: i. Radio wave: Unidirectional transmission. example: Radio, TV (frequency 1 khz to 1 Ghz)), ii. Microwave: Omnidirectional transmission example: Cellular network(Frequency 1 Ghz to 100 Ghz), iii. Infrared: Speedy and data transmitted between shorter distance.(Frequency 100 ghz-300 ghz) Therefore, Coaxial Cable is guided.
 
 ## IPv6 Addressing (2)
+
 
 1. **একটি IPV6 address এর দৈর্ঘ্য কত?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 483]*  
    (a) 32 bits  
@@ -616,6 +634,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
 
 ## Switching Techniques (1)
 
+
 1. **Which switching technique is used by the Internet?** *[Officer (IT) 2026 nipu bhai mcq 466], [Officer (IT) 2026 nipu bhai mcq 480]*  
    (a) Circuit Switching  
    (b) Packet Switching  
@@ -627,6 +646,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
 
 ## Wireless & Mobile Communication (1)
 
+
 1. **The type of internet connection might be compared to regular telephone call, in a term of its duration:** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 486]*  
    (a) Baseband  
    (b) Broadband  
@@ -637,6 +657,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    explanation: A dial-up connection is like an ordinary telephone call: you connect for the length of the session and hang up afterwards, and the line is busy while you are on it. Baseband and broadband describe signalling, not duration.
 
 ## Multiplexing & Data Rate (1)
+
 
 1. **Which of the following is an appropriate description of throughput in a computer system?** *[Senior Officer (IT) 2025 nipu bhai mcq 582]*  
    (a) The time required to complete one process.  

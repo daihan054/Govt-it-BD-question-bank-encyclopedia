@@ -1,5 +1,5 @@
 <!-- TOC START -->
-**Table of Contents** — 6 subtopics · 25 questions
+**Table of Contents** — 7 subtopics · 27 questions
 
 MCQ **previous-year questions** for **Operating System**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
@@ -8,6 +8,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
 - [Process Synchronization (3)](#process-synchronization-3)
 - [Linux/UNIX Commands & Administration (3)](#linuxunix-commands--administration-3)
 - [OS Concepts & Multiprogramming (2)](#os-concepts--multiprogramming-2)
+- [File Systems & Disk Management (2)](#file-systems--disk-management-2)
 - [Deadlock (1)](#deadlock-1)
 
 <!-- TOC END -->
@@ -15,6 +16,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
 ---
 
 ## Process Management & Scheduling (9)
+
 
 1. **------ is a non-preemptive algorithm.** *[49th Special BCS nipu bhai mcq 551], [49th Special BCS nipu bhai mcq 582]*  
    (a) FCFS  
@@ -99,6 +101,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
 
 ## Virtual Memory & Paging (7)
 
+
 1. **________ uses disk space as an extension of RAM.** *[49th Special BCS nipu bhai mcq 569], [49th Special BCS nipu bhai mcq 582]*  
    (a) Caching  
    (b) Virtual memory  
@@ -164,6 +167,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
 
 ## Process Synchronization (3)
 
+
 1. **If a process is executing in its critical section, then no other processes can be executing in their critical section. What is the condition called?** *[Officer (IT) 2026 nipu bhai mcq 564], [Officer (IT) 2026 nipu bhai mcq 581]*  
    (a) mutual exclusion  
    (b) race condition  
@@ -192,6 +196,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    explanation: A critical section is the part of a program where shared resources are accessed, which is why only one process may be inside it at a time.
 
 ## Linux/UNIX Commands & Administration (3)
+
 
 1. **Which command in Linux is used to change the permissions of a file?** *[Officer (IT) 2026 nipu bhai mcq 582]*  
    (a) chown  
@@ -222,6 +227,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
 
 ## OS Concepts & Multiprogramming (2)
 
+
 1. **Which of the following is the most secure practice for protecting a computer system?** *[Officer (IT) 2026 nipu bhai mcq 526]*  
    (a) Share passwords with colleagues.  
    (b) Disable antivirus software.  
@@ -240,7 +246,32 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: c — log file  
    explanation: When a process fails, the OS writes the error details to a log file, so the failure can be examined afterwards.
 
+## File Systems & Disk Management (2)
+
+1. **Merge Sort follows the divide-and-conquer strategy.** *[nipu bhai mcq 736]*  
+   Which of the following is correct? [nipu bhai mcq 736]
+
+   (a) 1, 2 and 4 only  
+   (b) 1, 2, 4 and 5 only  
+   (c) 2, 3 and 5 only  
+   (d) 1, 2, 3, 4 and 5
+
+   answer: b — 1, 2, 4 and 5 only  
+   explanation: 1 → True: Binary Search works on sorted data. 2 → True: Each step approximately halves the search space. 3 → False: Insertion Sort on an already sorted array takes O(n). 4 → True: Counting Sort has O(n + k) complexity and is useful when k is not excessively large. 5 → True: Merge Sort divides the problem into smaller subproblems and combines their solutions. 25. \*\*Consider the following statements:\*\* 1. A file system may be preferable to a DBMS when only a single user needs to access relatively simple data.
+
+2. **Complex relationships among data are generally easier to manage using a DBMS than a conventional file system.** *[nipu bhai mcq 736]*  
+   Which of the following is correct? [nipu bhai mcq 736]
+
+   (a) 1 and 2 only  
+   (b) 2 and 3 only  
+   (c) 1, 2 and 4 only  
+   (d) 1, 2, 3 and 4
+
+   answer: d — 1, 2, 3 and 4  
+   explanation: 1 → True: For simple, single-user applications, a file system may be sufficient. 2 → True: DBMSs provide concurrency control and are designed for multiple users. 3 → True: A data dictionary stores metadata such as attribute names, data types, sizes, constraints, etc. 4 → True: DBMSs are designed to represent and manage complex relationships between data. 26. \*\*Consider the following statements about the three-schema architecture of a database:\*\* 1. The conceptual schema describes the overall logical structure of the entire database.
+
 ## Deadlock (1)
+
 
 1. **A system has 6 identical resources and N processes competing for them. Each process can request at most 2 resources. Which one of the following values of N could lead to a deadlock?** *[Combined Bank Officer (IT) 2024 nipu bhai mcq 583]*  
    (a) 1  

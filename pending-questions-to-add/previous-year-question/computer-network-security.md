@@ -1,9 +1,9 @@
 <!-- TOC START -->
-**Table of Contents** — 6 subtopics · 17 questions
+**Table of Contents** — 6 subtopics · 18 questions
 
 MCQ **previous-year questions** for **Computer Network Security**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
-- [Cryptography (6)](#cryptography-6)
+- [Cryptography (7)](#cryptography-7)
 - [Malware & Security Threats (4)](#malware--security-threats-4)
 - [Security Principles (CIA Triad) (3)](#security-principles-cia-triad-3)
 - [Security Protocols (2)](#security-protocols-2)
@@ -14,7 +14,8 @@ MCQ **previous-year questions** for **Computer Network Security**, transcribed f
 
 ---
 
-## Cryptography (6)
+## Cryptography (7)
+
 
 1. **Which one of the following is false for cryptography?** *[Senior Officer (IT) 2021 nipu bhai mcq 478]*  
    (a) Asymmetric key system uses only the private key  
@@ -70,7 +71,30 @@ MCQ **previous-year questions** for **Computer Network Security**, transcribed f
    answer: a — Direct text data  
    explanation: The book keys this to 'Direct text data'. Note that Linux actually stores a salted hash of the password in /etc/shadow, which matches option (b), so this key is worth re-checking before the question is merged.
 
+7. **A hash table of length 10 uses open addressing with hash function h(k)=k mod 10, and linear probing. After inserting 6 values into an empty hash table, the table is as shown below.** *[nipu bhai mcq 733]*  
+   | 0 | |
+   |---|---|
+   | 1 | |
+   | 2 | 42 |
+   | 3 | 23 |
+   | 4 | 34 |
+   | 5 | 52 |
+   | 6 | 46 |
+   | 7 | 33 |
+   | 8 | |
+   | 9 | |
+   Which one of the following choices gives a possible order in which the key values could have been inserted in the table?
+
+   (a) 46, 42, 34, 52, 23, 33  
+   (b) 34, 42, 23, 52, 33, 46  
+   (c) 46, 34, 42, 23, 52, 33  
+   (d) 42, 46, 33, 23, 34, 52
+
+   answer: c — 46, 34, 42, 23, 52, 33  
+   explanation: Explanation Here linear probing is used with the hash function h(k)=k mod 10. Let's analyze all the options carefully: | Key | A | B | C | D | |---|---|---|---|---| | 0 | | | | | | 1 | | | | | | 2 | 42 | 42 | 42 | 42 | | 3 | 52 | 23 | 23 | 33 | | 4 | 34 | 34 | 34 | 23 | | 5 | 23 | 52 | 52 | 34 | | 6 | 46 | 33 | 46 | 46 | | 7 | 33 | 46 | 33 | 52 | | 8 | | | | | | 9 | | | | | After analyzing all the options (c) is the correct possible order in which the key values could have been inserted in the table (a) doesn’t create the hash table as the element 52 appears before 23 in this sequence. (b) doesn't create the hash table as the element 33 appears before 46 in this sequence. (c) create the hash table as the element 42, 23 and 34 appear before 52 and 33, and 46 appears before 33. (d) doesn't create the hash table as element 33 appears before 23 in this sequence.
+
 ## Malware & Security Threats (4)
+
 
 1. **Which of the following is not a malware?** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 509], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 525]*  
    (a) Virus  
@@ -110,6 +134,7 @@ MCQ **previous-year questions** for **Computer Network Security**, transcribed f
 
 ## Security Principles (CIA Triad) (3)
 
+
 1. **What is Two-Factor Authentication?** *[Senior Officer (IT) 2026 nipu bhai mcq 517], [Senior Officer (IT) 2026 nipu bhai mcq 526]*  
    (a) A security process that requires two different methods of verification  
    (b) A method of creating two user accounts  
@@ -139,6 +164,7 @@ MCQ **previous-year questions** for **Computer Network Security**, transcribed f
 
 ## Security Protocols (2)
 
+
 1. **Which of the following statements is false for SSL?** *[Senior Officer (IT) 2021 nipu bhai mcq 479]*  
    (a) Secure Sockets Layer (SSL) is a security protocol that provides privacy, authentication, and integrity to Internet communications  
    (b) SSL evolved into Transport Layer Security (TLS)  
@@ -159,6 +185,7 @@ MCQ **previous-year questions** for **Computer Network Security**, transcribed f
 
 ## Cyber Ethics & Cyber Law (1)
 
+
 1. **Which of the following describes investigating moral conduct concerning the digital media landscape?** *[Combined Bank Officer (IT) 2024 nipu bhai mcq 525]*  
    (a) Cyber law  
    (b) Cyber safety  
@@ -169,6 +196,7 @@ MCQ **previous-year questions** for **Computer Network Security**, transcribed f
    explanation: Cyber ethics studies right and wrong conduct in the digital world. Cyber law is the legislation, cyber safety is personal protection and cyber security is the technical defence.
 
 ## Security Devices & Firewalls (1)
+
 
 1. **What is Firewall?** *[Senior Officer (IT) 2026 nipu bhai mcq 526]*  
    (a) A device used for printing documents  

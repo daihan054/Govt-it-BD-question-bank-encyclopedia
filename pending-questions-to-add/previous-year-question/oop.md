@@ -1,15 +1,108 @@
 <!-- TOC START -->
-**Table of Contents** — 1 subtopics · 1 questions
+**Table of Contents** — 6 subtopics · 22 questions
 
 MCQ **previous-year questions** for **Object Oriented Programming**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
-- [Polymorphism & Overloading (1)](#polymorphism--overloading-1)
+- [Inheritance (8)](#inheritance-8)
+- [Polymorphism & Overloading (5)](#polymorphism--overloading-5)
+- [Constructors & Destructors (5)](#constructors--destructors-5)
+- [Encapsulation & Access Modifiers (2)](#encapsulation--access-modifiers-2)
+- [OOP Concepts & Principles (1)](#oop-concepts--principles-1)
+- [Abstract Classes (1)](#abstract-classes-1)
 
 <!-- TOC END -->
 
 ---
 
-## Polymorphism & Overloading (1)
+## Inheritance (8)
+
+1. **Which of following is shared structure of a set of similar objects** *[nipu bhai mcq 744]*  
+   (a)   
+   (b) A Class  
+   (c) Inheritance  
+   (d) None of Above
+
+   answer: b — A Class  
+   explanation: A class is the shared structure, or blueprint, of a set of similar objects: it defines the data members and the methods that every object of that kind will have. Each object is one instance built from it.
+
+2. **A private member of a class is visible to** *[nipu bhai mcq 744]*  
+   (a) every where  
+   (b) in sub class  
+   (c) members to same package  
+   (d) only members of same class
+
+   answer: d — only members of same class  
+   explanation: A private member is visible only inside the class in which it is declared — not to subclasses, not to other classes in the same package, and not from outside. Access from elsewhere has to go through public methods.
+
+3. **We cannot create instance of** *[nipu bhai mcq 744]*  
+   (a) Anonymous class  
+   (b) Nested class  
+   (c) Parent class  
+   (d) Abstract class
+
+   answer: d — Abstract class  
+   explanation: You cannot create an object of an abstract class, because it is incomplete — it may contain methods with no body. You must first derive a concrete subclass that supplies the missing implementations.
+
+4. **Consider:** *[nipu bhai mcq 744], [nipu bhai mcq 745], [nipu bhai mcq 747]*  
+   ```cpp
+   class A {
+   private:
+   int x;
+   };
+   ```
+   Who can directly access x?
+
+   (a) Any class  
+   (b) Derived classes  
+   (c) Any object of class A  
+   (d) Member functions/friends with permitted access of class A
+
+   answer: d — Member functions/friends with permitted access of class A  
+   explanation: A private member is accessible directly from within its class (and permitted friends). It is not directly accessible from derived classes or outside code.
+
+5. **Which Feature of OOP encourages the code reusability?** *[nipu bhai mcq 745]*  
+   (a) Polymorphism  
+   (b) Inheritance  
+   (c) Abstraction  
+   (d) Encapsulation
+
+   answer: b — Inheritance  
+   explanation: Inheritance is the feature that encourages reuse: a derived class automatically gets the data and the methods of its base class, so the same code serves many classes instead of being written again.
+
+6. **Which language doesn't support single level inheritance?** *[nipu bhai mcq 745]*  
+   (a) C language  
+   (b) Java  
+   (c) Kotlin  
+   (d) C++
+
+   answer: a — C language  
+   explanation: C is not an object-oriented language — it has no classes, so it supports no form of inheritance at all. Java, Kotlin and C++ all support single level inheritance.
+
+7. **Which of the following is not a type of inheritance?** *[nipu bhai mcq 747]*  
+   (a) Multiple  
+   (b) Multilevel  
+   (c) Distributive  
+   (d) Hierarchical
+
+   answer: c — Distributive  
+   explanation: The recognised kinds of inheritance are single, multiple, multilevel, hierarchical and hybrid. “Distributive” inheritance does not exist.
+
+8. **Which inheritance type is used in the class given below?** *[nipu bhai mcq 747]*  
+   ```cpp
+   class A : public X, public Y
+   {}
+   ```
+
+   (a) Multilevel inheritance  
+   (b) Multiple inheritance  
+   (c) Hybrid inheritance  
+   (d) Hierarchical Inheritance
+
+   answer: b — Multiple inheritance  
+   explanation: The class in the listing derives from more than one base class at the same time, which is multiple inheritance. Multilevel would be a chain (A → B → C), and hierarchical would be several classes deriving from one base.
+
+## Polymorphism & Overloading (5)
+
 
 1. **Which protocol can cause overload on a managed device?** *[ICB Assistant Programmer 2017 nipu bhai mcq 486]*  
    (a) Netflow  
@@ -19,3 +112,130 @@ MCQ **previous-year questions** for **Object Oriented Programming**, transcribed
 
    answer: d — SNMP  
    explanation: SNMP can overload a managed device: every poll makes the agent gather and send statistics, so a short polling interval across many objects eats the device's CPU. NetFlow, WCCP and IP SLA are lighter in this respect.
+
+2. **Which of the following is not the member of class?** *[nipu bhai mcq 745]*  
+   (a) Static function  
+   (b) Friend function  
+   (c) Const function  
+   (d) Virtual function
+
+   answer: a — Static function  
+   explanation: A friend function is not a member of the class; it is an outside function that the class merely grants access to its private parts. Static, const and virtual functions are all member functions.
+
+3. **Which OOP feature allows the same interface/method call to behave differently for different objects?** *[nipu bhai mcq 746]*  
+   (a) Encapsulation  
+   (b) Inheritance  
+   (c) Polymorphism  
+   (d) Constructor
+
+   answer: c — Polymorphism  
+   explanation: One interface ↓ Multiple behaviors ↓ Polymorphism For example, draw() may behave differently for Circle, Rectangle, and Triangle.
+
+4. **Which of the following concepts means waiting until runtime to determine which function to call?** *[nipu bhai mcq 747]*  
+   (a) Data hiding  
+   (b) Dynamic casting  
+   (c) Dynamic binding  
+   (d) Dynamic loading
+
+   answer: c — Dynamic binding  
+   explanation: Dynamic binding (late binding) means the decision about which function body to run is postponed to run time and made from the actual type of the object — in C++ this is what virtual functions give you.
+
+5. **Which of the following is a mechanism of static polymorphism?** *[nipu bhai mcq 747]*  
+   (a) Operator overloading  
+   (b) Function overloading  
+   (c) Templates  
+   (d) All of the above
+
+   answer: d — All of the above  
+   explanation: Static (compile-time) polymorphism is resolved by the compiler, and operator overloading, function overloading and templates are all resolved at compile time, so all of them are mechanisms of static polymorphism. Virtual functions, by contrast, give dynamic polymorphism.
+
+## Constructors & Destructors (5)
+
+1. **Which of the following is not related to OOPS?** *[nipu bhai mcq 744]*  
+   (a) Class and Object  
+   (b) Constructor and Destructor  
+   (c) Structure and Union  
+   (d) Inheritance and Polymorphism
+
+   answer: c — Structure and Union  
+   explanation: Structure and union come from C and are plain data groupings with no inheritance, no methods and no access control, so they are not OOP concepts. Classes and objects, constructors and destructors, inheritance and polymorphism all are.
+
+2. **Which of the following is correct for copy constructor?** *[nipu bhai mcq 745]*  
+   (a) The argument object is passed by reference  
+   (b) It can be defined with zero arguments  
+   (c) Used when an object is passed by value to a function  
+   (d) Used when a function returns an object
+
+   answer: b — It can be defined with zero arguments  
+   explanation: A copy constructor builds a new object as a copy of an existing one, so it takes the other object as a reference parameter: `Point(const Point &p)`. It is called when an object is passed or returned by value as well. NOTE: the book keys “it can be defined with zero arguments”, which is wrong — a zero-argument constructor is the default constructor, not a copy constructor.
+
+3. **Which statement about a constructor is TRUE?** *[nipu bhai mcq 746]*  
+   (a) It is used to initialize an object  
+   (b) It must always return an integer  
+   (c) It is inherited exactly like normal methods  
+   (d) It must be declared static
+
+   answer: a — It is used to initialize an object  
+   explanation: A constructor is invoked when an object is created and is primarily used for object initialization.
+
+4. **Which of the following is not a type of constructor?** *[nipu bhai mcq 746]*  
+   (a) Copy constructor  
+   (b) Friend constructor  
+   (c) Default constructor  
+   (d) Parameterized constructor
+
+   answer: b — Friend constructor  
+   explanation: There is no such thing as a friend constructor. The real kinds are the default (no-argument) constructor, the parameterized constructor and the copy constructor.
+
+5. **Which statement is TRUE about a destructor in C++?** *[nipu bhai mcq 748]*  
+   (a) It initializes an object  
+   (b) It is called when an object is destroyed  
+   (c) It must return int  
+   (d) It can have multiple parameters
+
+   answer: b — It is called when an object is destroyed  
+   explanation: A destructor is used for cleanup when an object is destroyed.
+
+## Encapsulation & Access Modifiers (2)
+
+1. **Suppose B is derived from A. A has a private member x.** *[nipu bhai mcq 747]*  
+   Can B directly access x? [nipu bhai mcq 747]
+
+   (a) Yes, always  
+   (b) No  
+   (c) Yes, if B is in the same package  
+   (d) Yes, if x is static
+
+   answer: b — No  
+   explanation: Private members are not directly accessible by derived classes. This is a common exam trap: private → NOT directly accessible in child protected → directly accessible in child public → accessible according to visibility rules
+
+2. **Which statement best distinguishes abstraction from encapsulation?** *[nipu bhai mcq 747]*  
+   (a) Abstraction hides implementation details; encapsulation controls access to data  
+   (b) Abstraction means inheritance; encapsulation means polymorphism  
+   (c) Both are exactly the same  
+   (d) Encapsulation hides only methods
+
+   answer: a — Abstraction hides implementation details; encapsulation controls access to data  
+   explanation: Abstraction → WHAT to expose Encapsulation → HOW to protect/bundle data Example: You use an ATM without knowing its internal implementation (abstraction), while your account data is protected inside the system (encapsulation).
+
+## OOP Concepts & Principles (1)
+
+1. **Which of the following is not a database model** *[nipu bhai mcq 737]*  
+   (a) Network Database Model  
+   (b) Relational Database Model  
+   (c) Object Oriented Database Model  
+   (d) None
+
+   answer: d — None  
+   explanation: 35. A relational database contains a relation EMPLOYEE(Emp_ID, Name, Dept, Salary) having 500 tuples and 4 attributes. Consider the following statements: 1. The cardinality of the relation is 500.
+
+## Abstract Classes (1)
+
+1. **Which of following does not have a body** *[nipu bhai mcq 744]*  
+   (a) An Interface  
+   (b) A Class  
+   (c) An Abstract Method  
+   (d) none of above
+
+   answer: c — An Abstract Method  
+   explanation: An abstract method is declared with a signature but no body — the body must be supplied by a subclass that overrides it. A class always has a body, and an interface is a container rather than a single method.
