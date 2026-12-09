@@ -1,5 +1,5 @@
 <!-- TOC START -->
-**Table of Contents** — 5 subtopics · 14 questions
+**Table of Contents** — 6 subtopics · 15 questions
 
 MCQ **practice questions** for **Microprocessor & Computer Architecture**, transcribed from the Nipu bhai book - with answers and explanations. These came from no real exam, so under RULE 1c they belong in `practice mcq questions/` once reviewed and are never counted in the previous-year count reports.
 
@@ -8,12 +8,14 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture**, trans
 - [Secondary Storage (HDD & Disk Organization) (2)](#secondary-storage-hdd--disk-organization-2)
 - [Addressing Modes & Instruction Formats (1)](#addressing-modes--instruction-formats-1)
 - [Assembly Language & Machine Code (1)](#assembly-language--machine-code-1)
+- [CPU & Registers (1)](#cpu--registers-1)
 
 <!-- TOC END -->
 
 ---
 
 ## Interrupts & I/O (8)
+
 
 
 
@@ -103,6 +105,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture**, trans
 
 
 
+
 1. **Dirty bit is used to show the** *[nipu bhai mcq 571]*  
    (a) Page with corrupted data  
    (b) Wrong page in the memory  
@@ -122,6 +125,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture**, trans
    explanation: In memory hierarchy moving to hard disk from the register size increases and access time I increases.
 
 ## Secondary Storage (HDD & Disk Organization) (2)
+
 
 
 
@@ -147,6 +151,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture**, trans
 
 
 
+
 1. **The minimum number of page frames that must be allocated to a running process in a virtual memory environment is determined by ____________** *[nipu bhai mcq 586]*  
    (a) the instruction set architecture  
    (b) page size  
@@ -159,6 +164,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture**, trans
 ## Assembly Language & Machine Code (1)
 
 
+
 1. **Which of the following are language processors?** *[nipu bhai mcq 612], [nipu bhai mcq 625]*  
    (a) Assembler  
    (b) compilers  
@@ -167,3 +173,14 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture**, trans
 
    answer: a — Assembler  
    explanation: Assembler is a language processor to process assembly language.
+
+## CPU & Registers (1)
+
+1. **Which one of the following is TRUE for any smole connected undirected graph with more mar 2 vertices** *[nipu bhai mcq 658]*  
+   (a) No two vertices have the same degree  
+   (b) At least two vertices have the same degree  
+   (c) At least three vertices have the same degree  
+   (d) All vertices have the same degree
+
+   answer: b — At least two vertices have the same degree  
+   explanation: In a connected simple graph on n > 2 vertices every degree lies between 1 and n − 1 (no vertex can be isolated, since the graph is connected). That gives n vertices but only n − 1 possible degree values, so by the pigeonhole principle at least two vertices must share the same degree.

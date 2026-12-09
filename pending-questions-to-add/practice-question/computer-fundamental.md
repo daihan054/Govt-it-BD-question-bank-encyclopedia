@@ -1,9 +1,9 @@
 <!-- TOC START -->
-**Table of Contents** — 4 subtopics · 86 questions
+**Table of Contents** — 4 subtopics · 108 questions
 
 MCQ **practice questions** for **Computer Fundamental**, transcribed from the Nipu bhai book - with answers and explanations. These came from no real exam, so under RULE 1c they belong in `practice mcq questions/` once reviewed and are never counted in the previous-year count reports.
 
-- [Computer Fundamentals & Generations (68)](#computer-fundamentals--generations-68)
+- [Computer Fundamentals & Generations (90)](#computer-fundamentals--generations-90)
 - [Number Systems & Data Representation (13)](#number-systems--data-representation-13)
 - [Hardware Components & Peripherals (3)](#hardware-components--peripherals-3)
 - [Acronyms & Abbreviations (2)](#acronyms--abbreviations-2)
@@ -12,7 +12,8 @@ MCQ **practice questions** for **Computer Fundamental**, transcribed from the Ni
 
 ---
 
-## Computer Fundamentals & Generations (68)
+## Computer Fundamentals & Generations (90)
+
 
 
 
@@ -682,7 +683,219 @@ MCQ **practice questions** for **Computer Fundamental**, transcribed from the Ni
    answer: d — 4096  
    explanation: 3 – 2\*4 $ 2 $ 3 = (((3 – 2)\*4) $ 2) $ 3 = ((14) $ 2) $ 3 = (4 $ 2) $ 3 = 16³ =4096
 
+69. **Which of the following is/are tautology:** *[nipu bhai mcq 650]*  
+   (a) (a ∨ b) → (b ∧ c)  
+   (b) (a ∧ b) → (b ∨ c)  
+   (c) (a ∨ b) → (b → c)  
+   (d) (a → b) → (b → c)
+
+   answer: b — (a ∧ b) → (b ∨ c)  
+   explanation: (a) (a ∨ b) → (b ∧ c) = (a + b)′ + bc = a′ b′ + bc Therefore, ((a ∨ b) → (b ∧ c)) is contingency and not tautology. (b) (a ∧ b) → (b ∨ c) = ab → b + c = (ab)′ + b + c = a′ + b′ + b + c = a′ + 1 + c = 1 So ((a ∧ b) → (b ∨ c)) is tautology. (c) (a ∨ b) → (b → c) = (a + b) → (b′ + c) = (a + b)′ + b′ + c = a′ b′ + b′ + c = b′ + c So ((a ∨ b) → (b → c)) is contingency but not tautology. (d) (a → b) → (b → c) = (a′ + b) → (b′ + c) = (a′ + b)′ + b′ + c = ab′ + b′ + c = b′ + c Therefore, ((a → b) → (b → c)) is contingency but not tautology.
+
+70. **Let a. b. c. d be propositions. Assume that the equivalence a ↔ (b∨ ¬ b) and b ↔ c hold. Then the truth-value of the formula (a ∧ b) → (a ∧ c) ∨ d is always** *[nipu bhai mcq 651]*  
+   (a) True  
+   (b) Faise  
+   (c) Same as the truth-value of b  
+   (d) Same as the truth-value of d
+
+   answer: a — True  
+   explanation: a ↔ (b ∨ ¬b) a ↔ True So a is true, i.e. a = 1 - b ↔ c holds. So b = c Now the given expression is (a ∧ b) → ((a ∧ c) ∨ d) ≡ (a . b) → ((a . c) + d) Putting a = 1 in above expression we get 1.b → ((1 . c) + d) ≡ b → c + d ≡ b′ + c + d Now putting b = c in above expression we get ≡ c′ + c + d ≡ 1 + d ≡ 1 So the expression is always true.
+
+71. **The following propositional statement is (P → (Q ∨ R)) ((P ∧ Q) → R)** *[nipu bhai mcq 651]*  
+   (a) Satisfiable but not valid  
+   (b) Valid  
+   (c) A contradiction  
+   (d) None of the above
+
+   answer: a — Satisfiable but not valid  
+   explanation: (P → (Q ∨ R)) → ((P ∧ Q) → R) ≡ (P → Q + R) → (PQ → R) ≡ [P + Q + R] → [(PQ)′ + R] ≡ [P′ + Q + R] → [P′ + Q′ + R] ≡ (P′ + Q + R)′ + P′ + Q′ + R ≡ P Q′ R′ + P′ + Q′ + R ≡ Q′ + Q′ P R′ + P′ + R ≡ Q′ + P′ +R (by absorption law) Which is a contingency (i.e. satisfiable but not valid).
+
+72. **Consider the following well-formed formulae:** *[nipu bhai mcq 653]*  
+   I. ∀x (P(x))
+   II. ¬∃x (P(x))
+   III. ¬∃x(¬P(x))
+   IV. ∃x(¬P(x))
+   Which of the above are equivalent?
+
+   (a) I and III  
+   (b) I and IV  
+   (c) II and III  
+   (d) II and IV
+
+   answer: b — I and IV  
+   explanation: I ¬ ∀xP(x) = ∃x ¬ P(x) and IV ∃x ¬ P(x) Clearly, choices I and IV are equivalent. II ¬∃xP(x) = ∀x ¬ P(x) and III ¬∃x[¬P(x)] = ∀xP(x) Clearly II and III are not equivalent to each other or to I and IV.
+
+73. **Which one of the following is NOT logically equivalent to ¬∃x(∀y(α) ∀z(β))** *[nipu bhai mcq 654]*  
+   (a) ∀x(∃z(¬β) → ∀y(α))  
+   (b) ∀x(∃z(β) → ∃y(¬α))  
+   (c) ∀x(∀y(α) → ∀z(¬β))  
+   (d) ∀x(∃y(¬α) → ∃z(¬β))
+
+   answer: a — ∀x(∃z(¬β) → ∀y(α))  
+   explanation: Let, ∀y(α) = P, ∀z(β) = Q Then, ∃y(¬α) = ¬P and ∃z(β) = ¬ Q Given, ¬∃x(∀y(α) ∧ ∀z(β)) = ¬∃x (P ∧ Q) = ¬∀x(¬P∨¬Q) = ∀x(P → ¬Q) (a) ∀x(∃z(β) → ∀y(α)) = ∀x(¬Q → P) (b) ∀x(∀z(β) ∃y(¬α)) = ∀x(Q→ ¬P) = ∀x(P → ¬Q) (c) ∀x(∀y(α) → ∃z(¬β)) = ∀x(P → ¬ Q) (d) ∀x(∃y(¬α) ∨ ∃z(¬β)) = ∀x(¬P∨¬Q) = ∀x(P → ¬ Q) ∴ Only (a) is not logically equivalent to ∀x(P → ¬Q)
+
+74. **The CORRECT formula for the sentence, "not all rainy days are cold" is** *[nipu bhai mcq 654]*  
+   (a) ∃d(Rainy (d)∧~Cold (d))  
+   (b) ∀d(~Rainy (d)→Cold (d))  
+   (c) ∃d(~Rainy (d)→ Cold (d))  
+   (d) ∃d(Rainy (d)∧ Cold (d))
+
+   answer: d — ∃d(Rainy (d)∧ Cold (d))  
+   explanation: Not (all rainy days are cold): ~ (∀d (Rainy (d) → Cold (d))) ≡ ~ (∀d (~Rainy (d) ∨ Cold (d))) = ∃d (Rainy (d)∧ ~ Cold (d)) Alternate Method: Not all rainy days are cold is same as some rainy days are not cold which is same as ∃d (Rainy (d) ∧ ~ Cold (d))
+
+75. **Which one of the following is Not equivalent to p ↔ q?** *[nipu bhai mcq 654]*  
+   (a) (¬p ∨ q) ∧ (p∨ ¬q)  
+   (b) (¬p ∨ q) ∧ (p → q)  
+   (c) (¬p ∧ q) ∨ (p∧ ¬q)  
+   (d) (¬p ∧ ¬q) ∨ (p ∧ q)
+
+   answer: c — (¬p ∧ q) ∨ (p∧ ¬q)  
+   explanation: Here, option (a) and (b) can be reduced to (p ← q) ∧ (q ← p) and hence = p ↔ q Option (d) is p′q′ + pq = p ↔ q. Option (c) is p′q + pq′ = p ⊕ q which is not equivalent to p ↔ q.
+
+76. **Consider the first-order logic sentence F: ∀x(∃y R(x, y)). Assuming non-empty logical domains, which of the sentences below are implied by F?** *[nipu bhai mcq 655]*  
+   I. ∃y(∃x R(x, y))
+   II. ∃y(∀x R(x, y))
+   III. ∀y(∃x R(x, y))
+   IV. ¬∃x(∀y ¬R(x, y))
+
+   (a) IV only  
+   (b) I and IV only  
+   (c) II only  
+   (d) II and III only
+
+   answer: b — I and IV only  
+   explanation: I. ∀x∃y R(x,y) → ∃y (∃x R(x,y)) is true, since ∃y (∃x R(x,y)) = ∃x (∃y R(x, y)) II. ∀x∃y R(x,y) → ∃y (∀x R(x,y)) is false Since ∃y when it is outside is stronger then when it is inside. III. ∀x∃y R(x,y) → ∀y∃x R(x, y) is false Since R(x, y) may not be symmetric in x and y. IV. ∀x∃y R(x,y) → ¬(∃x∀y ¬R(x,y)) is true Since ¬(∀y¬ R(x,y)) ≡ ∀x∃y R(x,y) So, IV will reduce to ∀x∃y R(x,y) → ∀x∃y R(x,y) which is trivially true. So correct answer is I and IV only which is option (b).
+
+77. **Let p, q and r be propositions and the expression (p → q) → r be a contradiction. Then, the expression (r → p) → g is** *[nipu bhai mcq 655]*  
+   (a) A tautology  
+   (b) A contradiction  
+   (c) Always TRUE when p is FALSE  
+   (d) Always TRUE when a is TRUE
+
+   answer: d — Always TRUE when a is TRUE  
+   explanation: (p → q) → r = 0 i.e., (p′ + q)′ + r = 0 i.e... pq′ + r = 0 This is possible only if pq′ = 0 and r = 0 Now, pq′ = 0 iff p = 0 or q′ = 0 So, final solution is r = 0 and (p = 0 or q′ = 0) Now let us see (r→ p) → q ≡ ('r + p)′ + q ≡ rp′ + q But we have previously shown that r = 0 So, rp′ = 0 So, (r → p) → q = rp′ + q ≡ 0 + q ≡ q So, truth value of (r → p) → q is same as that of q. So, it is true whenever q is true. So option (d) is correct. Note: Since we have shown that (p = 0 (or) q′ = 0) is true, Option (c) is false because when p is false i.e.. when p = 0, q is free to be 0 or 1.
+
+78. **Let S be an infinite set and S₁, S₂, ..... Sₙ be sets such that S₁ ∪ S₂ ∪ ..... ∪Sₙ = S. Then** *[nipu bhai mcq 656]*  
+   (a) At least one of the sets S₁ is a finite set.  
+   (b) Not more than one of the sets S₁ can be finite.  
+   (c) At least one of sets S₁ is infinite.  
+   (d) Not more than one the sets S₁ is an infinite set.
+
+   answer: c — At least one of sets S₁ is infinite.  
+   explanation: S = S₁ ∪ S₂ ∪ S₃ ∪... ∪ Sₙ For S to be infinite set, atleast one of sets S must be infinite, since if all Sᵢ were finite, then S will also be finite.
+
+79. **Let A be a finite set of size n. The number of elements in the power set of A × A is** *[nipu bhai mcq 656]*  
+   (a) 2^(2^n)  
+   (b) 2^(n²)  
+   (c) 2n  
+   (d) 2ⁿ
+
+   answer: b — 2^(n²)  
+   explanation: Number of elements in A × A = n² ∴ Number of elements in the power set of A × A = 2^(n²)
+
+80. **The number of elements in the power set P(S) of the set S {(ϕ), 1, (2, 3)} is:** *[nipu bhai mcq 656]*  
+   (a) 2  
+   (b) 4  
+   (c) 8  
+   (d) None of these
+
+   answer: c — 8  
+   explanation: If a set has n elements then its powers set has 2ⁿ elements. Given set S = {(ϕ), 1, (2, 3)} Number of elements in S = 3 ∴ The number of elements in powerset (S) = 2³ = 8
+
+81. **Suppose X and Yare sets and |X| and |Y| are their respective cardinalities. It is given that there are exactly 97 functions from X to Y. From this one can conclude that** *[nipu bhai mcq 656]*  
+   (a) |X| = 1, |Y| = 97  
+   (b) |X| = 97, |Y| = 1  
+   (c) |X| = 97, |Y| = 97  
+   (d) None of the above
+
+   answer: a — |X| = 1, |Y| = 97  
+   explanation: X and Y are sets. The cardinalities of X and Y are |X| and |Y} respectively. The number of functions from X to Y = (|Y})^|X| Given that number of functions from X to Y = 97 ∴ 97 = (|Y|)^|X| So above implies that |X| = 1 and Y| = 97
+
+82. **Suppose A is a finite set with n elements. The number of elements in the Largest equivalence relation of A is** *[nipu bhai mcq 657]*  
+   (a) n  
+   (b) n²  
+   (c) 1  
+   (d) n + 1
+
+   answer: b — n²  
+   explanation: A is a finite set with n elements. The largest equivalence relation of A is the cross-product AXA and the number of elements in the cross product A × A is n².
+
+83. **The number of functions from an m element set to an n element set is** *[nipu bhai mcq 657]*  
+   (a) m + n  
+   (b) mⁿ  
+   (c) nᵐ  
+   (d) m \* n
+
+   answer: c — nᵐ  
+   explanation: The number of functions from an melement set to an n element set is nᵐ.
+
+84. **The number of binary relations on a set with n elements is** *[nipu bhai mcq 657]*  
+   (a) n²  
+   (b) 2n  
+   (c) 2^(2^n)  
+   (d) None of these
+
+   answer: c — 2^(2^n)  
+   explanation: The maximum number of elements in a binary relation on a set A with n elements Number of elements in A × A = n². Each element has two choices, either to appear on a binary relation or doesn't appear on a binary relation. Number of binary relations = 2^(n²)
+
+85. **Which of the following is a prime number?** *[nipu bhai mcq 659]*  
+   (a) 4  
+   (b) 6  
+   (c) 9  
+   (d) 7
+
+   answer: d — 7  
+   explanation: A prime number is a number greater than 1 that has exactly two positive divisors: 1 and itself. 7 is divisible only by 1 and 7.
+
+86. **Which of the following is the representation of a number in base-2 (binary)?** *[nipu bhai mcq 660]*  
+   (a) 1011  
+   (b) 347  
+   (c) 89A  
+   (d) 912
+
+   answer: a — 1011  
+   explanation: Binary numbers only use 0 and 1. So, 1011 is a valid binary number.
+
+87. **What is Euler's Totient Function φ(9)?** *[nipu bhai mcq 660]*  
+   (φ(n) = count of numbers < n that are relatively prime to n)
+
+   (a) 3  
+   (b) 6  
+   (c) 4  
+   (d) 5
+
+   answer: b — 6  
+   explanation: The numbers less than 9 and coprime to 9: 1, 2, 4, 5, 7, 8 → total 6 numbers. So, φ(9) = 6.
+
+88. **If a task can be done in m ways and another independent task can be done in n ways, how many total ways can both tasks be done?** *[nipu bhai mcq 660]*  
+   (a) m + n  
+   (b) m × n  
+   (c) m – n  
+   (d) m ÷ n
+
+   answer: b — m × n  
+   explanation: This is the Multiplication Principle of counting. If Task 1 has m choices and Task 2 has n, total combinations = m × n.
+
+89. **How many 3-letter words (no meaning needed) can be formed from the letters A, B, C if repetition is allowed?** *[nipu bhai mcq 660]*  
+   (a) 6  
+   (b) 9  
+   (c) 27  
+   (d) 3
+
+   answer: c — 27  
+   explanation: Each of the 3 positions can be filled by A, B, or C. So, total = 3 × 3 × 3 = 27
+
+90. **How many 3-digit numbers can be formed using digits 1 to 5 without repetition?** *[nipu bhai mcq 660]*  
+   (a) 60  
+   (b) 125  
+   (c) 20  
+   (d) 10
+
+   answer: a — 60  
+   explanation: You have 5 digits (1-5), and need to form 3-digit numbers without repetition: - First digit: 5 choices - Second digit: 4 choices - Third digit: 3 choices 5×4×3=60
+
 ## Number Systems & Data Representation (13)
+
 
 
 
@@ -820,6 +1033,7 @@ MCQ **practice questions** for **Computer Fundamental**, transcribed from the Ni
 
 
 
+
 1. **Auto dialing allow** *[nipu bhai mcq 475]*  
    (a) You to dial a phone numbers by typing them on the keyboard.  
    (b) A personal computer to answer incoming calls without human assistance.  
@@ -848,6 +1062,7 @@ MCQ **practice questions** for **Computer Fundamental**, transcribed from the Ni
    explanation: Keylogging is the method or procedure of recording all the key strokes/keyboard button pressed by the user of that system.
 
 ## Acronyms & Abbreviations (2)
+
 
 
 

@@ -1,17 +1,18 @@
 <!-- TOC START -->
-**Table of Contents** — 3 subtopics · 22 questions
+**Table of Contents** — 3 subtopics · 23 questions
 
 MCQ **practice questions** for **Database**, transcribed from the Nipu bhai book - with answers and explanations. These came from no real exam, so under RULE 1c they belong in `practice mcq questions/` once reviewed and are never counted in the previous-year count reports.
 
 - [DBMS Concepts & Architecture (15)](#dbms-concepts--architecture-15)
 - [SQL Commands & Queries (6)](#sql-commands--queries-6)
-- [Normalization (1)](#normalization-1)
+- [Normalization (2)](#normalization-2)
 
 <!-- TOC END -->
 
 ---
 
 ## DBMS Concepts & Architecture (15)
+
 
 
 
@@ -180,6 +181,7 @@ MCQ **practice questions** for **Database**, transcribed from the Nipu bhai book
 
 
 
+
 1. **In a sliding window ARQ scheme, the transmitter's window size is N and the receiver's window size is M. The minimum number of distinct sequence numbers required to ensure correct operation of the ARQ scheme is** *[nipu bhai mcq 466]*  
    (a) min (M, N)  
    (b) max (M, N)  
@@ -238,7 +240,8 @@ MCQ **practice questions** for **Database**, transcribed from the Nipu bhai book
    answer: c — 15 bits  
    explanation: To specify a particular segment, 5 bits are required (since 2^5 = 32). Having selected a segment, to select a particular byte one needs 10 bits (since 2^10 1K byte). So, totally 5 + 10 = 15 bits are needed.
 
-## Normalization (1)
+## Normalization (2)
+
 
 
 
@@ -252,3 +255,12 @@ MCQ **practice questions** for **Database**, transcribed from the Nipu bhai book
 
    answer: b — Secure communication  
    explanation: Cryptography is concerned with protecting information and secure communication.
+
+2. **Which of the following is TRUE about formulae in Conjunctive Normal Form?** *[nipu bhai mcq 652]*  
+   (a) For any formula, there is a truth assignment for which at least half the clauses evaluate to true.  
+   (b) For any formula, there is a truth assignment for a which all the clauses evaluate to true.  
+   (c) There is a formula such that for each truth assignment at most one-fourth of the clauses evaluate to true.  
+   (d) None of the above
+
+   answer: a — For any formula, there is a truth assignment for which at least half the clauses evaluate to true.  
+   explanation: In conjunction normal form, for any particular assignment of truth values, all except one clause, will always evaluate to true. So, the proportion of clauses which evaluate to true to the total number of clauses is equal to = (2ⁿ – 1)/2ⁿ. Now putting n = 1, 2, we get ≥ 1/2, 3/4, 7/8 .... All of these proportions are ≥ 1/2 and so choice (a) at least half of the clauses evaluate to true, is the correct answer.

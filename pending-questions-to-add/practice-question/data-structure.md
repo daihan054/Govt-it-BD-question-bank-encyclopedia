@@ -1,18 +1,19 @@
 <!-- TOC START -->
-**Table of Contents** — 4 subtopics · 11 questions
+**Table of Contents** — 4 subtopics · 15 questions
 
 MCQ **practice questions** for **Data Structure**, transcribed from the Nipu bhai book - with answers and explanations. These came from no real exam, so under RULE 1c they belong in `practice mcq questions/` once reviewed and are never counted in the previous-year count reports.
 
 - [Stack & Queue (6)](#stack--queue-6)
-- [Tree & Binary Search Tree (3)](#tree--binary-search-tree-3)
+- [Tree & Binary Search Tree (4)](#tree--binary-search-tree-4)
+- [Graphs & Graph Theory (4)](#graphs--graph-theory-4)
 - [Hashing & Hash Tables (1)](#hashing--hash-tables-1)
-- [Graphs & Graph Theory (1)](#graphs--graph-theory-1)
 
 <!-- TOC END -->
 
 ---
 
 ## Stack & Queue (6)
+
 
 
 
@@ -71,7 +72,8 @@ MCQ **practice questions** for **Data Structure**, transcribed from the Nipu bha
    answer: b — Automatic buffering  
    explanation: Bounded capacity and Unbounded capacity queues are referred to as Automatic buffering. Buffer capacity of the Bounded capacity queue is finite length and buffer capacity of the Unbounded queue is infinite.
 
-## Tree & Binary Search Tree (3)
+## Tree & Binary Search Tree (4)
+
 
 
 
@@ -102,7 +104,63 @@ MCQ **practice questions** for **Data Structure**, transcribed from the Nipu bha
    answer: a — Canonical attribute  
    explanation: A synthesized attribute is an attribute of the non- terminal on the left-hand-side of a production. These attributes represent information that is being passed yp by the parse tree.
 
+4. **In a binary tree with n nodes, every node has an odd number of descendants. Every node is considered to be its own descendant. What is the number of nodes in the tree that have exactly one child?** *[nipu bhai mcq 658]*  
+   (a) 0  
+   (b) 1  
+   (c) (n – 1)/2  
+   (d) n – 1
+
+   answer: a — 0  
+   explanation: Suppose some node had exactly one child. Its descendant count would be 1 (itself) plus the descendant count of that one child, and the child's count is odd, so the node's count would be even — which breaks the given condition that every node has an odd number of descendants. Hence no such node can exist and the answer is 0.
+
+## Graphs & Graph Theory (4)
+
+
+
+
+1. **The resource allocation graph is not applicable to a resource allocation system ________** *[nipu bhai mcq 589]*  
+   (a) with multiple instances of each resource type  
+   (b) with a single instance of each resource type  
+   (c) single & multiple instances of each resource type  
+   (d) none of the mentioned
+
+   answer: a — with multiple instances of each resource type  
+   explanation: A resource allocation graph detects deadlock reliably only with a single instance of each resource type; with multiple instances a cycle no longer proves deadlock, so the graph does not apply.
+
+2. **A non-planar graph with minimum number of vertices has** *[nipu bhai mcq 658]*  
+   (a) 9 edges, 6 vertices  
+   (b) 6 edges, 4 vertices  
+   (c) 10 edges, 5 vertices  
+   (d) 9 edges, 5 vertices
+
+   answer: c — 10 edges, 5 vertices  
+   explanation: The smallest non-planar graph is K5, the complete graph on 5 vertices, which has 5 × 4 / 2 = 10 edges. By Kuratowski's theorem every non-planar graph contains a K5 or a K3,3; K3,3 needs 6 vertices, so K5 with its 5 vertices and 10 edges is the minimum.
+
+3. **Maximum number of edges in a n-node undirected graph without self loops is** *[nipu bhai mcq 658]*  
+   (a) n²  
+   (b) n(n – 1)/2  
+   (c) n – 1  
+   (d) (n + 1)(n)/2
+
+   answer: b — n(n – 1)/2  
+   explanation: In a simple undirected graph with no self loops, every pair of distinct vertices can carry at most one edge, so the maximum number of edges is the number of pairs you can pick from n vertices: C(n, 2) = n(n − 1)/2. That maximum is reached by the complete graph Kn.
+
+4. **The degree sequence of a simple graph is the sequence of the degrees of the nodes in the graph in decreasing order. Which of the following sequences can not be the degree sequence of any graph?** *[nipu bhai mcq 658]*  
+   I. 7.6.5.4.4.3.2.1
+   II. 6.6.6.6.3.3.2.2
+   III. 7, 6, 6, 4, 4, 3, 2, 2
+   IV 8.7.7.6, 4.2.1.1
+
+   (a) I and II  
+   (b) III and IV  
+   (c) IV only  
+   (d) II and IV
+
+   answer: d — II and IV  
+   explanation: Sequence IV (8, 7, 7, 6, 4, 2, 1, 1) is impossible because it lists 8 vertices while claiming a vertex of degree 8 — in a simple graph on 8 vertices no degree can exceed 7. Sequence II (6, 6, 6, 6, 3, 3, 2, 2) also fails: each of the four degree-6 vertices can use at most 3 edges inside that group of four, so each still needs 3 edges going to the other four vertices, demanding 12 edge-ends there, while those four vertices offer only 3 + 3 + 2 + 2 = 10. Sequences I and III are both realisable, so the answer is II and IV.
+
 ## Hashing & Hash Tables (1)
+
 
 
 
@@ -116,16 +174,3 @@ MCQ **practice questions** for **Data Structure**, transcribed from the Nipu bha
 
    answer: b — Encryption  
    explanation: Encryption transforms plaintext into ciphertext.
-
-## Graphs & Graph Theory (1)
-
-
-
-1. **The resource allocation graph is not applicable to a resource allocation system ________** *[nipu bhai mcq 589]*  
-   (a) with multiple instances of each resource type  
-   (b) with a single instance of each resource type  
-   (c) single & multiple instances of each resource type  
-   (d) none of the mentioned
-
-   answer: a — with multiple instances of each resource type  
-   explanation: A resource allocation graph detects deadlock reliably only with a single instance of each resource type; with multiple instances a cycle no longer proves deadlock, so the graph does not apply.

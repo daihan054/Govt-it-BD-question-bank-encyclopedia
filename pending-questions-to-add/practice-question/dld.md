@@ -1,17 +1,19 @@
 <!-- TOC START -->
-**Table of Contents** — 3 subtopics · 14 questions
+**Table of Contents** — 4 subtopics · 18 questions
 
 MCQ **practice questions** for **Digital Logic Design**, transcribed from the Nipu bhai book - with answers and explanations. These came from no real exam, so under RULE 1c they belong in `practice mcq questions/` once reviewed and are never counted in the previous-year count reports.
 
-- [Logic Gates & Universal Gates (9)](#logic-gates--universal-gates-9)
+- [Logic Gates & Universal Gates (12)](#logic-gates--universal-gates-12)
 - [Counters & Shift Registers (4)](#counters--shift-registers-4)
 - [Logic Families & Digital ICs (1)](#logic-families--digital-ics-1)
+- [Boolean Algebra & Simplification (1)](#boolean-algebra--simplification-1)
 
 <!-- TOC END -->
 
 ---
 
-## Logic Gates & Universal Gates (9)
+## Logic Gates & Universal Gates (12)
+
 
 
 
@@ -104,7 +106,43 @@ MCQ **practice questions** for **Digital Logic Design**, transcribed from the Ni
    answer: b — II only  
    explanation: Timestamp ordering gives both conflict serializability and freedom from deadlock, because conflicts are resolved by aborting rather than waiting. Plain 2-phase locking is serializable but can deadlock.
 
+10. **If the proposition ¬p ⇒ q is true, then the truth value of the proposition ¬ p ∨ (p ⇒ q), where ¬ is negation, '∨' is inclusive or and '⇒' is implication, is** *[nipu bhai mcq 650]*  
+   (a) True  
+   (b) Multiple valued  
+   (c) False  
+   (d) Cannot be determined
+
+   answer: d — Cannot be determined  
+   explanation: | p | q | ¬p → q | |---|---|---| | 0 | 0 | 0 | | 0 | 1 | 1 | | 1 | 0 | 1 | | 1 | 1 | 1 | Now since ¬p → q is given true, we reduce the truth table as follows: | p | q | ¬p → q | |---|---|---| | 0 | 1 | 1 | | 1 | 0 | 1 | | 1 | 1 | 1 | In the reduced truth table we need to find the truth value of ¬p ∨ (p → q) = p′ + (p → q) ≡ p′ + p + q = p′ + q The truth value of p′ + q in the reduced truth table is given below: | p | q | p′ + q | |---|---|---| | 0 | 1 | 1 | | 1 | 0 | 0 | | 1 | 1 | 1 | Since in the reduced truth table also, the given expression is sometimes true and sometimes false, therefore the truth value of proposition ¬p ∨ (p → q) can not be determined.
+
+11. **A logical binary relation, is defined as follows:** *[nipu bhai mcq 652]*  
+   | A | B | A ⊕ B |
+   |---|---|---|
+   | True | True | True |
+   | True | False | True |
+   | False | True | False |
+   | False | False | True |
+   Let be the unary negation (NOT) operator, with higher precedence, than . Which one of the following is equivalent to A ∧ B?
+
+   (a) (~A ⊙ B)  
+   (b) ~ (A ⊙ ~ B)  
+   (c) ~(~A ⊙ ~ B)  
+   (d) ~ (~A ⊙ B)
+
+   answer: d — ~ (~A ⊙ B)  
+   explanation: By using min terms we can define A ⊙ B = AB + AB′ + A′B′ = A + A′B′ = (A + A′) . (A + B′) = A + B′ (a) ~A ⊙ B = A′ ⊙ B = A′ + B′ (b) ~(A ⊙ ~B) = (A ⊙ B′)′ = (A′ + (B′)′)′ =(A + B)′ = A′B′ (c) ~(~A ⊙ ~B) = (A′ ⊙ B′)′ = (A′ + (B′)′)′ = (A′ + B)′ = AB′ (d) ~(~A ⊙ B) = (A′ ⊙ B)′ = (A′ + B′)′ = A . B = A ∧ B ∴ Only, choice (d) = A ∧ B [Note: This problem can also be done by constructing truth table for each choice and comparing with truth table for A ∧ B]
+
+12. **The binary relation S = f(empty set) on set A = {1, 2, 3} is** *[nipu bhai mcq 657]*  
+   (a) Neither reflexive nor symmetric  
+   (b) Symmetric and reflexive  
+   (c) Transitive and reflexive  
+   (d) Transitive and symmetric
+
+   answer: d — Transitive and symmetric  
+   explanation: The empty relation on any set is always transitive and symmetric but not reflexive.
+
 ## Counters & Shift Registers (4)
+
 
 
 
@@ -150,6 +188,7 @@ MCQ **practice questions** for **Digital Logic Design**, transcribed from the Ni
 
 
 
+
 1. **During normal IP packet forwarding by routers which of the following packet fields are updated** *[nipu bhai mcq 468]*  
    (a) IP header source address  
    (b) IP header destination address  
@@ -158,3 +197,22 @@ MCQ **practice questions** for **Digital Logic Design**, transcribed from the Ni
 
    answer: c — IP header TTL  
    explanation: During forwarding of an IP packet by routers, the packet fields namely IP header source address and IP header destination address remains same whereas check own and TTL are updated.
+
+## Boolean Algebra & Simplification (1)
+
+1. **The binary operation is defined as follows:** *[nipu bhai mcq 653]*  
+   | P | Q | P → B |
+   |---|---|---|
+   | True | True | True |
+   | True | False | True |
+   | False | True | False |
+   | False | False | True |
+   Which one of the following is equivalent to P ∨ Q?
+
+   (a) ¬ Q → ¬P  
+   (b) P → ¬Q  
+   (c) ¬ P → Q  
+   (d) ¬ P → ¬ Q
+
+   answer: b — P → ¬Q  
+   explanation: The given table can be converted into boolean. function by adding minterms corresponding to true rows. | P | Q | P → Q | |---|---|---| | T | T | T | | T | F | T | | F | T | F | | F | F | T | Since there is only one false in the above truth table, we can represent the function P → Q more efficientely, in conjunctive normal form. Translates P → Q = P + Q′ (the max-term corresponding to the third row, where the function is false). Now, we can easily translate the choices into boolean algebra as follows: Choice (a) ¬ Q → ¬P = Q′ → P′ = Q′ + P Choice (b) P → ¬Q = P → Q′ = P + Q Choice (c) ¬P → Q = P′ → Q = P′ + Q′ Choice (d) ¬P → ¬Q = P′ → Q′ = P′ + Q As we can clearly see only choice (b) P → ¬ Q is equivalent to P + Q.
