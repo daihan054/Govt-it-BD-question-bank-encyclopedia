@@ -1,13 +1,13 @@
 <!-- TOC START -->
-**Table of Contents** — 8 subtopics · 106 questions
+**Table of Contents** — 8 subtopics · 105 questions
 
 MCQ **practice questions** for **Computer Network Security**, transcribed from the Nipu bhai book - with answers and explanations. These came from no real exam, so under RULE 1c they belong in `practice mcq questions/` once reviewed and are never counted in the previous-year count reports.
 
-- [Cryptography (40)](#cryptography-40)
+- [Cryptography (39)](#cryptography-39)
 - [Cyber Attacks & Threats (24)](#cyber-attacks--threats-24)
-- [Security Principles (CIA Triad) (21)](#security-principles-cia-triad-21)
+- [Security Principles (CIA Triad) (22)](#security-principles-cia-triad-22)
 - [Security Devices & Firewalls (8)](#security-devices--firewalls-8)
-- [Malware & Security Threats (8)](#malware--security-threats-8)
+- [Malware & Security Threats (7)](#malware--security-threats-7)
 - [Security Protocols (3)](#security-protocols-3)
 - [Web Security Vulnerabilities (1)](#web-security-vulnerabilities-1)
 - [Cyber Ethics & Cyber Law (1)](#cyber-ethics--cyber-law-1)
@@ -16,10 +16,7 @@ MCQ **practice questions** for **Computer Network Security**, transcribed from t
 
 ---
 
-## Cryptography (40)
-
-
-
+## Cryptography (39)
 
 1. **The private key in public key encryption is used for** *[nipu bhai mcq 473]*  
    (a) Encryption  
@@ -30,7 +27,7 @@ MCQ **practice questions** for **Computer Network Security**, transcribed from t
    answer: c — Decryption  
    explanation: The encryption algorithm and public key are publicly announced. The decryption, algorithm and private key are kept secret.
 
-2. **A sender is employing public key cryptography to send a secret message to a receiver. Which one of the following statements is TRUE?** *[nipu bhai mcq 473]*  
+2. **A sender is employing public key cryptography to send a secret message to a receiver. Which one of the following statements is TRUE?** *[nipu bhai mcq 473], [nipu bhai mcq 531]*  
    (a) Sender encrypts using receiver's public key  
    (b) Sender encrypts using his own public key  
    (c) Receiver decrypts using sender's public key  
@@ -341,16 +338,7 @@ MCQ **practice questions** for **Computer Network Security**, transcribed from t
    answer: a — Public-Key Certificates  
    explanation: Public-key certificates are the most secure form of distribution: a trusted certificate authority signs the binding of name to key, so anyone can verify it offline without trusting the channel.
 
-36. **A sender is employing public key cryptography to send a secret message to a receiver. Which one of the following statements is TRUE?** *[nipu bhai mcq 531]*  
-   (a) Sender encrypts using receiver's public key  
-   (b) Sender encrypts using his own public key  
-   (c) Receiver decrypts using sender's public key  
-   (d) Receiver decrypts using his own private key
-
-   answer: a, d  
-   explanation: With public key cryptography the sender encrypts using the receiver's public key and the receiver decrypts with its own private key, so only the receiver can read it. Both of those statements are true.
-
-37. **Symmetric encryption is also known as** *[nipu bhai mcq 531]*  
+36. **Symmetric encryption is also known as** *[nipu bhai mcq 531]*  
    (a) Public key encryption  
    (b) Asymmetric encryption  
    (c) Conventional encryption  
@@ -359,7 +347,7 @@ MCQ **practice questions** for **Computer Network Security**, transcribed from t
    answer: c — Conventional encryption  
    explanation: Symmetric encryption uses the same key for encryption and decryption. Also called conventional encryption.
 
-38. **Which cryptographic method is commonly used to ensure data integrity?** *[nipu bhai mcq 532]*  
+37. **Which cryptographic method is commonly used to ensure data integrity?** *[nipu bhai mcq 532]*  
    (a) Symmetric encryption  
    (b) Public key encryption  
    (c) Hashing  
@@ -368,7 +356,7 @@ MCQ **practice questions** for **Computer Network Security**, transcribed from t
    answer: c — Hashing  
    explanation: Hash functions create a unique digest of the data. Any alteration changes the digest, helping verify integrity.
 
-39. **A firewall primarily protects a system by:** *[nipu bhai mcq 532]*  
+38. **A firewall primarily protects a system by:** *[nipu bhai mcq 532]*  
    (a) Encrypting data stored on the hard drive  
    (b) Filtering incoming and outgoing network traffic  
    (c) Scanning emails for phishing content  
@@ -377,7 +365,7 @@ MCQ **practice questions** for **Computer Network Security**, transcribed from t
    answer: b — Filtering incoming and outgoing network traffic  
    explanation: Firewalls monitor and control network traffic based on security rules. They do not encrypt storage, scan emails, or detect hardware malfunctions.
 
-40. **Which of the following is not a cybercrime?** *[nipu bhai mcq 533]*  
+39. **Which of the following is not a cybercrime?** *[nipu bhai mcq 533]*  
    (a) Denial of Service  
    (b) Man in the Middle  
    (c) Malware  
@@ -387,8 +375,6 @@ MCQ **practice questions** for **Computer Network Security**, transcribed from t
    explanation: Denial of Service, Man in the Middle, and Malware exploit the system causing a threat to security, hence they are considered as cybercrime. AES (Advanced Encryption Standard provides security by encrypting the data.
 
 ## Cyber Attacks & Threats (24)
-
-
 
 1. **Which of the following is used in an attempt to render a computer resource unavailable to its intended users?** *[nipu bhai mcq 490]*  
    (a) botnet process  
@@ -612,9 +598,7 @@ MCQ **practice questions** for **Computer Network Security**, transcribed from t
    answer: d — phishing  
    explanation: Physical data leakage can be done intentionally by criminal-minded people who can fetch data from dumpster diving, shoulder surfing, data mentioned in printed papers or taken out of photocopiers.
 
-## Security Principles (CIA Triad) (21)
-
-
+## Security Principles (CIA Triad) (22)
 
 1. **Installing an Uninterruptible Power Supply (UPS) in a bank server room primarily protects which security objective?** *[nipu bhai mcq 507]*  
    (a) Confidentiality  
@@ -805,9 +789,16 @@ MCQ **practice questions** for **Computer Network Security**, transcribed from t
    answer: d — 2-step verification  
    explanation: With 2-Step Verification (which is also known as 2-factor authentication), users can add an extra layer of security to your account. After login, it asks for your existing phone number to send an OTP for layer-2 verification.
 
+22. **The recognition system in AI is of how many types?** *[nipu bhai mcq 691]*  
+   (a) 3  
+   (b) 1  
+   (c) 5  
+   (d) 4
+
+   answer: a — 3  
+   explanation: The three recognition systems in AI include content-based image retrieval, biometric identification, and handwriting recognition.
+
 ## Security Devices & Firewalls (8)
-
-
 
 1. **Which of the following devices forwards packets between networks by processing the routing information included in the packet?** *[nipu bhai mcq 488]*  
    (a) firewall  
@@ -881,11 +872,9 @@ MCQ **practice questions** for **Computer Network Security**, transcribed from t
    answer: a — Pharming  
    explanation: Pharming is a strategy and approach used by cybercriminals to create phony web pages and sites in order to mislead users into giving over personal information such as login IDs and passwords.
 
-## Malware & Security Threats (8)
+## Malware & Security Threats (7)
 
-
-
-1. **The full form of Malware is ________** *[nipu bhai mcq 506]*  
+1. **The full form of Malware is ________** *[nipu bhai mcq 506], [nipu bhai mcq 525]*  
    (a) Malfunctioned Software  
    (b) Multipurpose Software  
    (c) Malicious Software  
@@ -930,16 +919,7 @@ MCQ **practice questions** for **Computer Network Security**, transcribed from t
    answer: d — Spyware  
    explanation: Spyware is professional malicious spying software that is hard to detect by anti-malware or antivirus programs because they are programmed in such a skillful way. These types of software keep on collecting personal information, surfing habits, surfing history as well as credit card details.
 
-6. **The full form of Malware is ______** *[nipu bhai mcq 525]*  
-   (a) Malfunctioned Software  
-   (b) Multipurpose Software  
-   (c) Malicious Software  
-   (d) Malfunctioning of Security
-
-   answer: c — Malicious Software  
-   explanation: Malware is short for Malicious Software - any program written to damage, disrupt or steal.
-
-7. **Which of the following is not an example of a computer as weapon cyber-crime?** *[nipu bhai mcq 533]*  
+6. **Which of the following is not an example of a computer as weapon cyber-crime?** *[nipu bhai mcq 533]*  
    (a) Credit card fraudulent  
    (b) Spying someone using keylogger  
    (c) IPR Violation  
@@ -948,7 +928,7 @@ MCQ **practice questions** for **Computer Network Security**, transcribed from t
    answer: b — Spying someone using keylogger  
    explanation: DDoS (Distributed Denial of Service), IPR violation, pornography are mass attacks done using a computer. Spying someone using keylogger is an example of peer-to-peer attack.
 
-8. **A computer is running very slowly. The most likely cause is:** *[nipu bhai mcq 588]*  
+7. **A computer is running very slowly. The most likely cause is:** *[nipu bhai mcq 588]*  
    (a) Too many browser tabs open  
    (b) Insufficient RAM  
    (c) Outdated graphics drivers  
@@ -958,8 +938,6 @@ MCQ **practice questions** for **Computer Network Security**, transcribed from t
    explanation: Reason behind the slowness of computer: - ✓ Insufficient RAM - ✓ Too Many Programs Running at Startup - ✓ Fragmented or Full Hard Drive - ✓ Malware or Viruses - ✓ Outdated or Corrupted Drivers - ✓ Excessive Browser Tabs or Extensions - ✓ Background Processes - ✓ Hard Drive Type
 
 ## Security Protocols (3)
-
-
 
 1. **Which of the following computer network is built on the top of another network?** *[nipu bhai mcq 487]*  
    (a) overlay network  
@@ -997,7 +975,6 @@ MCQ **practice questions** for **Computer Network Security**, transcribed from t
 
 ## Web Security Vulnerabilities (1)
 
-
 1. **XSS is abbreviated as ______** *[nipu bhai mcq 510]*  
    (a) Extreme Secure Scripting  
    (b) Cross Site Security  
@@ -1008,7 +985,6 @@ MCQ **practice questions** for **Computer Network Security**, transcribed from t
    explanation: Cross Site Scripting is another popular web application attack type that can hamper the reputation of any site.
 
 ## Cyber Ethics & Cyber Law (1)
-
 
 1. **They are nefarious hackers, and their main motive is to gain financial profit by doing cyber crimes. Who are "they" referred to here?** *[nipu bhai mcq 533]*  
    (a) White Hat Hackers  

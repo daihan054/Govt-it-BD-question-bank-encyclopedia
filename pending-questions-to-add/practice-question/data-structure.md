@@ -1,10 +1,10 @@
 <!-- TOC START -->
-**Table of Contents** — 4 subtopics · 15 questions
+**Table of Contents** — 4 subtopics · 18 questions
 
 MCQ **practice questions** for **Data Structure**, transcribed from the Nipu bhai book - with answers and explanations. These came from no real exam, so under RULE 1c they belong in `practice mcq questions/` once reviewed and are never counted in the previous-year count reports.
 
+- [Tree & Binary Search Tree (7)](#tree--binary-search-tree-7)
 - [Stack & Queue (6)](#stack--queue-6)
-- [Tree & Binary Search Tree (4)](#tree--binary-search-tree-4)
 - [Graphs & Graph Theory (4)](#graphs--graph-theory-4)
 - [Hashing & Hash Tables (1)](#hashing--hash-tables-1)
 
@@ -12,7 +12,77 @@ MCQ **practice questions** for **Data Structure**, transcribed from the Nipu bha
 
 ---
 
+## Tree & Binary Search Tree (7)
+
+
+
+
+
+1. **Which of the following is a hierarchical file organization?** *[nipu bhai mcq 590]*  
+   (a) Single-level directory  
+   (b) Two-level directory  
+   (c) Tree-structured directory  
+   (d) None of the above
+
+   answer: c — Tree-structured directory  
+   explanation: A tree-structured directory allows directories and subdirectories in a hierarchical manner, making file management easier.
+
+2. **Which of the following symbols table implementation is based on the property of locality of reference?** *[nipu bhai mcq 617], [nipu bhai mcq 628]*  
+   (a) Hash table  
+   (b) Search tree  
+   (c) Self-organizing list  
+   (d) Linear list
+
+   answer: c — Self-organizing list  
+   explanation: A self-organizing list is a list that reorders its element based on some self-organizing heuristic to improve average access time. It takes nearly constant time for element access in the best case.
+
+3. **Consider a syntax directed translation scheme. If the value of an attribute of a node is a function of the attributes of its children, then the attribute is called a** *[nipu bhai mcq 622], [nipu bhai mcq 632]*  
+   (a) Canonical attribute  
+   (b) Synthesized attribute  
+   (c) Inherited attribute  
+   (d) None of the above
+
+   answer: a — Canonical attribute  
+   explanation: A synthesized attribute is an attribute of the non- terminal on the left-hand-side of a production. These attributes represent information that is being passed yp by the parse tree.
+
+4. **In a binary tree with n nodes, every node has an odd number of descendants. Every node is considered to be its own descendant. What is the number of nodes in the tree that have exactly one child?** *[nipu bhai mcq 658]*  
+   (a) 0  
+   (b) 1  
+   (c) (n – 1)/2  
+   (d) n – 1
+
+   answer: a — 0  
+   explanation: Suppose some node had exactly one child. Its descendant count would be 1 (itself) plus the descendant count of that one child, and the child's count is odd, so the node's count would be even — which breaks the given condition that every node has an odd number of descendants. Hence no such node can exist and the answer is 0.
+
+5. **Which algorithm is commonly used for image classification in supervised learning?** *[nipu bhai mcq 693]*  
+   (a) Linear regression  
+   (b) Decision tree  
+   (c) k-Nearest Neighbors (k-NN)  
+   (d) All of the above
+
+   answer: d — All of the above  
+   explanation: Linear regression (for regression tasks), decision trees, and k-NN can all be applied in image classification depending on feature representation.
+
+6. **Which deep learning model is most suitable for sequential data like text or speech?** *[nipu bhai mcq 694]*  
+   (a) CNN  
+   (b) RNN  
+   (c) Decision Tree  
+   (d) Random Forest
+
+   answer: b — RNN  
+   explanation: RNNs are designed to handle sequential data, maintaining memory of previous inputs.
+
+7. **Which of the following is a generative AI application?** *[nipu bhai mcq 694]*  
+   (a) ChatGPT  
+   (b) Random Forest  
+   (c) k-Means Clustering  
+   (d) Decision Tree
+
+   answer: a — ChatGPT  
+   explanation: Generative AI creates new content and ChatGPT generates human-like text.
+
 ## Stack & Queue (6)
+
 
 
 
@@ -72,48 +142,8 @@ MCQ **practice questions** for **Data Structure**, transcribed from the Nipu bha
    answer: b — Automatic buffering  
    explanation: Bounded capacity and Unbounded capacity queues are referred to as Automatic buffering. Buffer capacity of the Bounded capacity queue is finite length and buffer capacity of the Unbounded queue is infinite.
 
-## Tree & Binary Search Tree (4)
-
-
-
-
-1. **Which of the following is a hierarchical file organization?** *[nipu bhai mcq 590]*  
-   (a) Single-level directory  
-   (b) Two-level directory  
-   (c) Tree-structured directory  
-   (d) None of the above
-
-   answer: c — Tree-structured directory  
-   explanation: A tree-structured directory allows directories and subdirectories in a hierarchical manner, making file management easier.
-
-2. **Which of the following symbols table implementation is based on the property of locality of reference?** *[nipu bhai mcq 617], [nipu bhai mcq 628]*  
-   (a) Hash table  
-   (b) Search tree  
-   (c) Self-organizing list  
-   (d) Linear list
-
-   answer: c — Self-organizing list  
-   explanation: A self-organizing list is a list that reorders its element based on some self-organizing heuristic to improve average access time. It takes nearly constant time for element access in the best case.
-
-3. **Consider a syntax directed translation scheme. If the value of an attribute of a node is a function of the attributes of its children, then the attribute is called a** *[nipu bhai mcq 622], [nipu bhai mcq 632]*  
-   (a) Canonical attribute  
-   (b) Synthesized attribute  
-   (c) Inherited attribute  
-   (d) None of the above
-
-   answer: a — Canonical attribute  
-   explanation: A synthesized attribute is an attribute of the non- terminal on the left-hand-side of a production. These attributes represent information that is being passed yp by the parse tree.
-
-4. **In a binary tree with n nodes, every node has an odd number of descendants. Every node is considered to be its own descendant. What is the number of nodes in the tree that have exactly one child?** *[nipu bhai mcq 658]*  
-   (a) 0  
-   (b) 1  
-   (c) (n – 1)/2  
-   (d) n – 1
-
-   answer: a — 0  
-   explanation: Suppose some node had exactly one child. Its descendant count would be 1 (itself) plus the descendant count of that one child, and the child's count is odd, so the node's count would be even — which breaks the given condition that every node has an odd number of descendants. Hence no such node can exist and the answer is 0.
-
 ## Graphs & Graph Theory (4)
+
 
 
 
@@ -160,6 +190,7 @@ MCQ **practice questions** for **Data Structure**, transcribed from the Nipu bha
    explanation: Sequence IV (8, 7, 7, 6, 4, 2, 1, 1) is impossible because it lists 8 vertices while claiming a vertex of degree 8 — in a simple graph on 8 vertices no degree can exceed 7. Sequence II (6, 6, 6, 6, 3, 3, 2, 2) also fails: each of the four degree-6 vertices can use at most 3 edges inside that group of four, so each still needs 3 edges going to the other four vertices, demanding 12 edge-ends there, while those four vertices offer only 3 + 3 + 2 + 2 = 10. Sequences I and III are both realisable, so the answer is II and IV.
 
 ## Hashing & Hash Tables (1)
+
 
 
 

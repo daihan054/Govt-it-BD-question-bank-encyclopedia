@@ -1,15 +1,19 @@
 <!-- TOC START -->
-**Table of Contents** — 1 subtopics · 1 questions
+**Table of Contents** — 4 subtopics · 4 questions
 
 MCQ **previous-year questions** for **AI & Machine Learning**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
 - [Search & Problem Solving (1)](#search--problem-solving-1)
+- [Neural Networks & Deep Learning (1)](#neural-networks--deep-learning-1)
+- [AI Fundamentals & Languages (1)](#ai-fundamentals--languages-1)
+- [Machine Learning Concepts (1)](#machine-learning-concepts-1)
 
 <!-- TOC END -->
 
 ---
 
 ## Search & Problem Solving (1)
+
 
 1. **Hill climbing search is a?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 483]*  
    (a) Local Maxima  
@@ -19,3 +23,36 @@ MCQ **previous-year questions** for **AI & Machine Learning**, transcribed from 
 
    answer: a — Local Maxima  
    explanation: Hill climbing keeps moving to a better neighbouring state and stops when no neighbour is better, so it can settle on a local maximum rather than the global one.
+
+## Neural Networks & Deep Learning (1)
+
+1. **What is the Purpose of a Neural Network in AI?** *[Senior Officer (IT) 2026 nipu bhai mcq 688]*  
+   (a) To store files permanently in a computer  
+   (b) To enable machines to learn patterns and make decisions from data  
+   (c) To increase the speed of computer hardware  
+   (d) To create computer networks only
+
+   answer: b — To enable machines to learn patterns and make decisions from data  
+   explanation: A neural network is the part of an AI system that learns. It is built from layers of simple units whose connection weights are adjusted during training, so the network picks up patterns in the data and can then classify, predict or decide on new inputs. It has nothing to do with storing files, speeding up hardware, or wiring computers together — a “computer network” and a “neural network” are different things despite the similar name.
+
+## AI Fundamentals & Languages (1)
+
+1. **What is AI Development?** *[Senior Officer (IT) 2026 nipu bhai mcq 688]*  
+   (a) The process of creating systems that can perform tasks requiring human intelligence  
+   (b) The process of repairing computer hardware  
+   (c) The process of designing only computer networks  
+   (d) The process of increasing internet speed
+
+   answer: a — The process of creating systems that can perform tasks requiring human intelligence  
+   explanation: AI development means building systems that carry out tasks which normally need human intelligence — understanding language, recognising images, reasoning, planning and learning from experience. The work involves collecting data, choosing and training a model, then testing and deploying it. Repairing hardware, designing networks or improving internet speed are ordinary IT jobs, not AI development.
+
+## Machine Learning Concepts (1)
+
+1. **In machine learning, supervised learning means:** *[49th Special BCS nipu bhai mcq 688]*  
+   (a) Training with unlabeled data  
+   (b) No training is required  
+   (c) Training with labeled data  
+   (d) Only reinforcement signals are used
+
+   answer: c — Training with labeled data  
+   explanation: Training with labeled data In supervised learning, the model is trained using labeled data, where both input and correct output are provided. Unlabeled data → Unsupervised learning No training → Incorrect Reinforcement signals → Reinforcement learning

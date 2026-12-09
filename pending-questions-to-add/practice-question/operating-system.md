@@ -1,13 +1,13 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 147 questions
+**Table of Contents** — 7 subtopics · 144 questions
 
 MCQ **practice questions** for **Operating System**, transcribed from the Nipu bhai book - with answers and explanations. These came from no real exam, so under RULE 1c they belong in `practice mcq questions/` once reviewed and are never counted in the previous-year count reports.
 
-- [Virtual Memory & Paging (41)](#virtual-memory--paging-41)
-- [Process Management & Scheduling (29)](#process-management--scheduling-29)
+- [Virtual Memory & Paging (40)](#virtual-memory--paging-40)
 - [OS Concepts & Multiprogramming (29)](#os-concepts--multiprogramming-29)
+- [Process Management & Scheduling (28)](#process-management--scheduling-28)
 - [Deadlock (23)](#deadlock-23)
-- [File Systems & Disk Management (12)](#file-systems--disk-management-12)
+- [File Systems & Disk Management (11)](#file-systems--disk-management-11)
 - [Process Synchronization (7)](#process-synchronization-7)
 - [Linux/UNIX Commands & Administration (6)](#linuxunix-commands--administration-6)
 
@@ -15,13 +15,7 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
 
 ---
 
-## Virtual Memory & Paging (41)
-
-
-
-
-
-
+## Virtual Memory & Paging (40)
 
 1. **Establishing a virtual "connection" is functionally equivalent to** *[nipu bhai mcq 471]*  
    (a) Placing a telephone call prior to a conversation  
@@ -97,7 +91,7 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
    answer: c — An illusion of an extremely large memory  
    explanation: Virtual memory does not exists physically in the memory system, it just gives an illusion of an extremely large memory.
 
-8. **Page fault occurs when** *[nipu bhai mcq 570]*  
+8. **Page fault occurs when** *[nipu bhai mcq 570], [nipu bhai mcq 585]*  
    (a) The page is corrupted by application software  
    (b) The page is in main memory  
    (c) The page is not in main memory  
@@ -106,7 +100,7 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
    answer: c — The page is not in main memory  
    explanation: Page fault occurs when required page that is to be needed is not found in the main memory. When the page is found in the main memory it is called page hit, otherwise miss.
 
-9. **Which of the following page replacement algorithms suffers from Belady's Anomaly?** *[nipu bhai mcq 570]*  
+9. **Which of the following page replacement algorithms suffers from Belady's Anomaly?** *[nipu bhai mcq 570], [nipu bhai mcq 571]*  
    (a) Optimal replacement  
    (b) LRU  
    (c) FIFO  
@@ -124,16 +118,7 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
    answer: a — FIFO  
    explanation: It is due to Belady's Anomaly in which more frames may sometimes lead to more page fault.
 
-11. **Which of the following page replacement algorithms suffers from Belady's anomaly?** *[nipu bhai mcq 571]*  
-   (a) Shortest job first  
-   (b) Round robin  
-   (c) First-come-first-serve  
-   (d) Elevator
-
-   answer: c — First-come-first-serve  
-   explanation: There are two types of page replacement algorithm mainly stack based and non-stack based. It is observed that algorithms which follows the latter one suffers from Belady's anomaly. FIFO suffers from Belady's anomaly.
-
-12. **Overlay is** *[nipu bhai mcq 571]*  
+11. **Overlay is** *[nipu bhai mcq 571]*  
    (a) A part of an operating system  
    (b) A specific memory location  
    (c) A single contiguous memory that was used in the olden days for running large programsby swapping  
@@ -142,7 +127,7 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
    answer: c — A single contiguous memory that was used in the olden days for running large programsby swapping  
    explanation: Overlay means "the process of transfers a block of program code or other data into internal memory, replacing what is already stored". Overlaying is a programming method that allows programs to be large than the computer's main memory.
 
-13. **Fragmentation is** *[nipu bhai mcq 571]*  
+12. **Fragmentation is** *[nipu bhai mcq 571]*  
    (a) Dividing the secondary memory into equalsized fragments  
    (b) Dividing the main memory into equal-sizefragments  
    (c) Fragments of memory words used in a page  
@@ -151,7 +136,7 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
    answer: b — Dividing the main memory into equal-sizefragments  
    explanation: Fragmentation is basically dividing main memory into fragments [smaller size parts] usually of the same size. It is of two types: (i) External fragmentation (ii) Internal fragmentation.
 
-14. **In partitioned memory allocation scheme, the** *[nipu bhai mcq 572]*  
+13. **In partitioned memory allocation scheme, the** *[nipu bhai mcq 572]*  
    (a) Best fit algorithm is always better than the first fit algorithm.  
    (b) First fit algorithm is always better than the best fit algorithm.  
    (c) Superiority of the first fit and best-fit algorithms depend on the sequence of memory requests.  
@@ -160,7 +145,7 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
    answer: c — Superiority of the first fit and best-fit algorithms depend on the sequence of memory requests.  
    explanation: Superiority of the first fit and best-fit algorithms depend on the sequence of memory requests and not on the algorithm itself.
 
-15. **In a paged segmented scheme of memory management, the segment table itself must have a page table because** *[nipu bhai mcq 572]*  
+14. **In a paged segmented scheme of memory management, the segment table itself must have a page table because** *[nipu bhai mcq 572]*  
    (a) The segment table is often too large to fit inone page  
    (b) Each segment is spread over a number of pages  
    (c) Segment tables point to page tables and notto the physical location of the segment  
@@ -169,7 +154,7 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
    answer: b — Each segment is spread over a number of pages  
    explanation: Each segment is often spread over a number of pages. Therefore, the segment table itself must have a page table.
 
-16. **Locality of reference implies that the page reference being made by a process** *[nipu bhai mcq 573]*  
+15. **Locality of reference implies that the page reference being made by a process** *[nipu bhai mcq 573]*  
    (a) Will always be to the page used in the previous page reference.  
    (b) Is likely to be one of the pages used in the last few page references.  
    (c) Will always be one of the pages existing in memory.  
@@ -178,7 +163,7 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
    answer: b — Is likely to be one of the pages used in the last few page references.  
    explanation: Locality of reference is based on the fact that page that is referenced is likely to be referra again in the near future.
 
-17. **Dirty bit for a page in a page table** *[nipu bhai mcq 573]*  
+16. **Dirty bit for a page in a page table** *[nipu bhai mcq 573]*  
    (a) Helps avoid unnecessary writes on a pagingdevice  
    (b) Helps maintain LRU information  
    (c) Allows only read on a page  
@@ -187,7 +172,7 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
    answer: a — Helps avoid unnecessary writes on a pagingdevice  
    explanation: Dirty bit for a page in a page table helps inging the information about the page that it has been modified or not, hence avoids unnecessary on paging device.
 
-18. **Suppose that a certain computer will paged virtual memory has 4 KB pages, a 32-bit byte- addressable virtual address space and, 30 bit byte-addressable physical address space. The system manages an inverted page table. Where each entry includes the page number plus 12 overhead bits. How big is the basic inverted page table including page number and overhead bits?** *[nipu bhai mcq 573]*  
+17. **Suppose that a certain computer will paged virtual memory has 4 KB pages, a 32-bit byte- addressable virtual address space and, 30 bit byte-addressable physical address space. The system manages an inverted page table. Where each entry includes the page number plus 12 overhead bits. How big is the basic inverted page table including page number and overhead bits?** *[nipu bhai mcq 573]*  
    (a) 2^10 B  
    (b) 2^20 B  
    (c) 2^30 B  
@@ -196,7 +181,7 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
    answer: b — 2^20 B  
    explanation: Virtual address space 2^32 Bytes Physical address spaces = 2^30 Bytes Page size = 4 KB = 2^12 Bytes No. of frames in physical memory = 2^30 / 2^12 = 2^18 No. of Bits in each page table entry Page table size = No. of frames × (20 + 12) bits = 2^18 × 32 bits = 2^18 × 32/8 bytes = 2^18 × 2^2 bytes = 2^20 Bytes
 
-19. **Which of the following statements is true?** *[nipu bhai mcq 574]*  
+18. **Which of the following statements is true?** *[nipu bhai mcq 574]*  
    (a) Segmentation is faster then paging  
    (b) Paging is faster then segmentation.  
    (c) Paging and segmentation both having equal speed  
@@ -205,7 +190,7 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
    answer: b — Paging is faster then segmentation.  
    explanation: Segmentation is associated with virtual memory and paging is associated with physical memory. Hence paging is faster than segmentation.
 
-20. **Consider a paging system with 16 MB of physical memory, 256 pages of logical address space and a page size of 1 KB.** *[nipu bhai mcq 574]*  
+19. **Consider a paging system with 16 MB of physical memory, 256 pages of logical address space and a page size of 1 KB.** *[nipu bhai mcq 574]*  
    How many bits are in logical address space
 
    (a) 8 bits  
@@ -216,7 +201,7 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
    answer: c — 18 bits  
    explanation: Physical memory size = 16 MB = 2^24 Bytes Page size = 1 KB = 2^10 Bytes Virtual address space= 256 Pages = 256 × 1 KB = 2^18 Bytes Number of bits to identify each address in logical address space of 2^18 Bytes = 18 bits.
 
-21. **A page frame needed how many memory space?** *[nipu bhai mcq 575]*  
+20. **A page frame needed how many memory space?** *[nipu bhai mcq 575]*  
    (a) 1 KB  
    (b) 2 KB  
    (c) 16 KB  
@@ -225,7 +210,7 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
    answer: a — 1 KB  
    explanation: No. of bits to identify each frame in physical memory are equal to the no. of bits to identify each page in logical memory, because page size is equal to frame size.
 
-22. **In a simple paging system with 2^24 bytes of physical memory, 256 pages of logical address space, and a page size of 2^10 bytes, how many bits are in logical address.** *[nipu bhai mcq 575]*  
+21. **In a simple paging system with 2^24 bytes of physical memory, 256 pages of logical address space, and a page size of 2^10 bytes, how many bits are in logical address.** *[nipu bhai mcq 575]*  
    (a) 4  
    (b) 14  
    (c) 10  
@@ -234,7 +219,7 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
    answer: d — 18  
    explanation: Physical memory size = 2^24 bytes Page size = 2^10 bytes Logical address space = 256 pages = 256 × 2^10 = 2^18 No. of bits required = 18 bits
 
-23. **Assume a machine with 64 MB physical memory and 32 bits virtual address space. If the page size is 4 KB, what is the approximate size of the page table?** *[nipu bhai mcq 575]*  
+22. **Assume a machine with 64 MB physical memory and 32 bits virtual address space. If the page size is 4 KB, what is the approximate size of the page table?** *[nipu bhai mcq 575]*  
    (a) 16 MB  
    (b) 1 MB  
    (c) 24 MB  
@@ -243,7 +228,7 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
    answer: d — 2 MB  
    explanation: Physical memory size = 2^26 bytes Virtual memory size = 2^32 bytes Page size = 2^12 bytes Number of pages in virtual memer = 2^32 / 2^12 = 2^20 pages Number of pages in main memory = 2^26 / 2^12 = 2^14 frame Page table size = No of page in virtual memory × Number of bits used to identifie frame = 2^20 × 14 bit = 2^20 × 14/8 bytes = 2MB
 
-24. **On a system using simple segmentation, following is the segment table:** *[nipu bhai mcq 576]*  
+23. **On a system using simple segmentation, following is the segment table:** *[nipu bhai mcq 576]*  
    | Segment | Base | Length |
    |---|---|---|
    | 0 | 330 | 124 |
@@ -260,7 +245,7 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
    answer: a — 720  
    explanation: The physical address for the logical address 3. 222 represents that 222th location byte of segment 3. = 222 + base address of segment 3 = 222 + 498 = 720
 
-25. **Consider virtual address space of 32 bits and page size is of 4 KB. Consider RAM of 128 KB. Then what will be ratio of page table and inverted page table size if each entry in both is of 4 B?** *[nipu bhai mcq 576]*  
+24. **Consider virtual address space of 32 bits and page size is of 4 KB. Consider RAM of 128 KB. Then what will be ratio of page table and inverted page table size if each entry in both is of 4 B?** *[nipu bhai mcq 576]*  
    (a) 2^15:1  
    (b) 2^20:1  
    (c) 2^10:1  
@@ -269,7 +254,7 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
    answer: a — 2^15:1  
    explanation: Page table size = Number of pages in logical Address space x each entry size = 2^26/2^12 × 4 = 2^20 × 4 Inverted page table size = Number of frames in main memory x each entry size = 2^17/2^12 × 4 = 2^5 × 4 Ratio = (2^20 × 4)/(2^5 × 4) = 2^15 : 1
 
-26. **On s system using paging and segmentation, the virtual address space consists of up to 8 segments where each segment can be upto 2^29 bytes long. The hard ware pages each segment into 256 bytes pages. How many bits in the virtual address specify the page number?** *[nipu bhai mcq 576]*  
+25. **On s system using paging and segmentation, the virtual address space consists of up to 8 segments where each segment can be upto 2^29 bytes long. The hard ware pages each segment into 256 bytes pages. How many bits in the virtual address specify the page number?** *[nipu bhai mcq 576]*  
    (a) 32  
    (b) 3  
    (c) 8  
@@ -278,7 +263,7 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
    answer: d — 21  
    explanation: Bits in virtual address = 2^29 bytes / 256 bytes = 2^29 / 2^8 = 2^21 ⇒ 21 bits
 
-27. **Match List-I with List-II select the correct answer using the codes given below the lists:** *[nipu bhai mcq 577]*  
+26. **Match List-I with List-II select the correct answer using the codes given below the lists:** *[nipu bhai mcq 577], [nipu bhai mcq 555]*  
    | List-I | List-II |
    |---|---|
    | A. Next fit | 1. The memory is divided into a number of small size memory and required number of memories are allocated to the needed segment. |
@@ -297,7 +282,7 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
    answer: d — 3 1 4 2  
    explanation: Next fit resumes the search from where it stopped last time (3), the buddy system splits memory into small fixed-size blocks and hands out as many as the segment needs (1), best fit is faster when holes are kept sorted by size (4), and first fit is faster when they are sorted by address (2). So A-3, B-1, C-4, D-2.
 
-28. **Thrashing** *[nipu bhai mcq 579]*  
+27. **Thrashing** *[nipu bhai mcq 579]*  
    (a) Reduces page I/O  
    (b) Decreases the degree of multiprogramming  
    (c) Implies excessive page I/O  
@@ -306,7 +291,7 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
    answer: c — Implies excessive page I/O  
    explanation: When to increase multi-programming, a lot of processes are brought into memory. Then, what happens is, no process gets enough memory space and processor needs to keep bringing new pages into the memory to satisfy the requests. (A lot of page faults occurs). This process of excessive page replacements is called thrashing, which in turn reduces the overall performance.
 
-29. **On a system the average process size be 128 KB and each page entry requires 8 bytes then what will be the optimal page size.** *[nipu bhai mcq 579]*  
+28. **On a system the average process size be 128 KB and each page entry requires 8 bytes then what will be the optimal page size.** *[nipu bhai mcq 579]*  
    (a) 1024 bytes  
    (b) 1448 bytes  
    (c) 512 bytes  
@@ -315,7 +300,7 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
    answer: b — 1448 bytes  
    explanation: Optimal page size = √(2.s.e) where, s = process size, e = page entry size So, optimal page size = √(2 × 128 × 2^16 × 8) = √(1 × 2^10 × 2^11) = 2^10 √2. = 144. KB 1448 bytes
 
-30. **The cylinder skew problem is concern with which of the following** *[nipu bhai mcq 579]*  
+29. **The cylinder skew problem is concern with which of the following** *[nipu bhai mcq 579]*  
    (a) Semaphore  
    (b) Thrashing  
    (c) Interleaving  
@@ -324,16 +309,7 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
    answer: c — Interleaving  
    explanation: The offset distance from the start of the last track of the previous cylinder so that the head has time to seek from cylinder to cylinder and be at the start of the first track of the new cylinder. It is actually concerned with interleaving.
 
-31. **Page fault occurs when:** *[nipu bhai mcq 585]*  
-   (a) Page is found in memory  
-   (b) Page is not in memory  
-   (c) Page is deleted  
-   (d) Memory is full
-
-   answer: b — Page is not in memory  
-   explanation: A page fault happens when a process tries to access a page that is not currently in memory, triggering a page swap.
-
-32. **Thrashing is caused by:** *[nipu bhai mcq 586]*  
+30. **Thrashing is caused by:** *[nipu bhai mcq 586]*  
    (a) Too many processes  
    (b) Low CPU usage  
    (c) Excessive paging  
@@ -342,7 +318,7 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
    answer: c — Excessive paging  
    explanation: Thrashing occurs when the system spends more time swapping pages in and out of memory than executing processes, typically due to over-allocation of resources.
 
-33. **Paging eliminates:** *[nipu bhai mcq 586]*  
+31. **Paging eliminates:** *[nipu bhai mcq 586]*  
    (a) Internal fragmentation  
    (b) External fragmentation  
    (c) Both  
@@ -351,7 +327,7 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
    answer: b — External fragmentation  
    explanation: Paging eliminates external fragmentation but does not address internal fragmentation, which occurs when there is wasted space within allocated memory blocks.
 
-34. **Segmentation allows:** *[nipu bhai mcq 587]*  
+32. **Segmentation allows:** *[nipu bhai mcq 587]*  
    (a) Variable-size memory allocation  
    (b) Fixed-size allocation  
    (c) Equal division  
@@ -360,7 +336,7 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
    answer: a — Variable-size memory allocation  
    explanation: Segmentation divides memory into variable-sized segments based on logical divisions, such as code, data, and stack.
 
-35. **Optimal page replacement needs:** *[nipu bhai mcq 587]*  
+33. **Optimal page replacement needs:** *[nipu bhai mcq 587]*  
    (a) Future knowledge  
    (b) Past reference  
    (c) Stack  
@@ -369,7 +345,7 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
    answer: a — Future knowledge  
    explanation: The Optimal page replacement algorithm requires knowledge of future page references to minimize page faults.
 
-36. **Which of the following is an advantage of using virtual memory?** *[nipu bhai mcq 587]*  
+34. **Which of the following is an advantage of using virtual memory?** *[nipu bhai mcq 587]*  
    (a) Faster process execution  
    (b) Greater program size than physical memory  
    (c) Avoids fragmentation  
@@ -378,7 +354,7 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
    answer: b — Greater program size than physical memory  
    explanation: Virtual memory allows programs to exceed the size of physical memory by using disk space, providing the illusion of a larger memory space.
 
-37. **Which page replacement algorithm suffers from Belady's anomaly?** *[nipu bhai mcq 587]*  
+35. **Which page replacement algorithm suffers from Belady's anomaly?** *[nipu bhai mcq 587]*  
    (a) FIFO  
    (b) LRU  
    (c) Optimal  
@@ -387,7 +363,7 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
    answer: a — FIFO  
    explanation: FIFO (First-In-First-Out) can suffer from Belady's anomaly, where increasing the number of page frames can unexpectedly result in more page faults.
 
-38. **Which of the following is NOT a page replacement algorithm?** *[nipu bhai mcq 587]*  
+36. **Which of the following is NOT a page replacement algorithm?** *[nipu bhai mcq 587]*  
    (a) FIFO  
    (b) LRU  
    (c) Clock  
@@ -396,7 +372,7 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
    answer: d — Round Robin  
    explanation: Round Robin is a CPU scheduling algorithm, not a page replacement algorithm. FIFO, LRU, and Clock are all page replacement strategies.
 
-39. **Which of the following is NOT a form of memory management?** *[nipu bhai mcq 588]*  
+37. **Which of the following is NOT a form of memory management?** *[nipu bhai mcq 588]*  
    (a) Segmentation  
    (b) Paging  
    (c) Swapping  
@@ -405,7 +381,7 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
    answer: d — Preemption  
    explanation: Preemption is related to CPU scheduling, not memory management. Segmentation, paging, and swapping are methods for managing memory.
 
-40. **Which of the following are valid memory management techniques?** *[nipu bhai mcq 588]*  
+38. **Which of the following are valid memory management techniques?** *[nipu bhai mcq 588]*  
    (a) Contiguous memory allocation  
    (b) Paging  
    (c) Segmentation  
@@ -414,7 +390,7 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
    answer: d — All of the above  
    explanation: Contiguous memory allocation, paging, and segmentation are all valid memory management techniques used to efficiently utilize available memory.
 
-41. **What is a medium-term scheduler?** *[nipu bhai mcq 589]*  
+39. **What is a medium-term scheduler?** *[nipu bhai mcq 589]*  
    (a) It selects which process has to be brought into the ready queue  
    (b) It selects which process has to be executed next and allocates CPU  
    (c) It selects which process to remove from memory by swapping  
@@ -423,347 +399,16 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
    answer: c — It selects which process to remove from memory by swapping  
    explanation: A medium-term scheduler selects which process to remove from memory by swapping. The medium-term scheduler swapped out the process and later swapped in. Swapping helps to free up memory.
 
-## Process Management & Scheduling (29)
-
-
-
-
-1. **Round robin scheduling falls under the category of ___** *[nipu bhai mcq 552]*  
-   (a) Non-preemptive scheduling  
-   (b) Preemptive scheduling  
-   (c) All of the mentioned  
-   (d) None of the mentioned
-
-   answer: b — Preemptive scheduling  
-   explanation: Round Robin is preemptive: when the time quantum expires the running process is pushed back to the ready queue whether or not it has finished.
-
-2. **Consider the 3 processes, P1, P2 and P3 shown in the table.** *[nipu bhai mcq 552]*  
-   | Process | Arrival time | Time Unit |
-   |---|---|---|
-   | P1 | 0 | 5 |
-   | P2 | 1 | 7 |
-   | P3 | 3 | 4 |
-   The completion order of the 3 processes under the policies FCFS and RR2 (round robin scheduling with CPU quantum of 2 time units) are
-
-   (a) FCFS: P1, P2, P3 / RR2: P1, P2, P3  
-   (b) FCFS: P1, P3, P2 / RR2: P1, P3, P2  
-   (c) FCFS: P1, P2, P3 / RR2: P1, P3, P2  
-   (d) FCFS: P1, P3, P2 / RR2: P1, P2, P3
-
-   answer: c — FCFS: P1, P2, P3 / RR2: P1, P3, P2  
-   explanation: FCFS (First-Come, First-Served) Timeline: P1 (0–5) → P2 (5–12) → P3 (12–16) Completion order: P1, P2, P3 RR with quantum = 2 (RR2) Slices: P1: 0–2 (rem 3), P2: 2–4 (rem 5), P1: 4–6 (rem 1), P3: 6–8 (rem 2), P2: 8–10 (rem 3), P1: 10–11 (finishes), P3: 11–13 (finishes), P2: 13–15 (rem 1), 15–16 (finishes) Completion order: P1, P3, P2
-
-3. **What is PCB (Process control block)?** *[nipu bhai mcq 554]*  
-   (a) A PCB just contains the information of terminated processes  
-   (b) A PCB just contains information about new processes  
-   (c) A PCB contains the information of processes that are in waiting for the state  
-   (d) A PCB contains information about the process, i.e. registers
-
-   answer: d — A PCB contains information about the process, i.e. registers  
-   explanation: A PCB contains information about the process, i.e. registers
-
-4. **Process Control Block (PCB) of all running process reside in which of the following?** *[nipu bhai mcq 554]*  
-   (a) RAM  
-   (b) Hard disk  
-   (c) Cache  
-   (d) None of these
-
-   answer: a — RAM  
-   explanation: PCB, containing all important information about the process always reside in RAM or main memory
-
-5. **Match List-I with List-II select the correct answer using the codes given below the lists:** *[nipu bhai mcq 555]*  
-   | List-I | List-II |
-   |---|---|
-   | A. Run→ ready | 1. Not possible |
-   | B. Run→blocked | 2. When a process terminates itself |
-   | C. Blocked→run | 3. When a process time quantum expires |
-   | D. Run →terminated | 4. When a process issues an input/output request |
-   | | A | B | C | D |
-   |---|---|---|---|---|
-   | (a) | 1 | 4 | 3 | 2 |
-   | (b) | 2 | 1 | 3 | 4 |
-   | (c) | 3 | 4 | 1 | 2 |
-   | (d) | 1 | 4 | 3 | 2 |
-
-
-   answer: c  
-   explanation: When a process issues an input/output request then it goes from running state to blocked state. When a process terminates itself it goes from running state to terminate state. A process cannot go to running state after completing its I/O, it most go to ready state.
-
-6. **Starvation can be avoided by which of the following statements:** *[nipu bhai mcq 555]*  
-   1. By using shortest job first resource allocation policy.
-   2. By using first-come, first serve resource allocation policy.
-
-   (a) 1 only  
-   (b) 2 only  
-   (c) 1 and 2 only  
-   (d) None of the above
-
-   answer: b — 2 only  
-   explanation: Starvation can be avoided either by using round- robin policy or FCFS policy, By using SJF starvation is not avoided. Because there may be case that shortest jobs keeps on coming and causing starvation for a large job.
-
-7. **Suppose a system contains n processes and system uses the round robin algorithm for CPU scheduling then which data structure is best suited ready queue of the processes.** *[nipu bhai mcq 555]*  
-   (a) Stack  
-   (b) Queue  
-   (c) Circular queue  
-   (d) Tree
-
-   answer: c — Circular queue  
-   explanation: In round robin policy each process has allotted fix time quantum, after its time quantum is over it goes to tail of the ready queue if not completed. Hence it act as a circular queue implementation.
-
-8. **If a system contains CPU bound processes then which of the following scheduling algorithm produces maximum efficiency of the CPU.** *[nipu bhai mcq 555]*  
-   (a) FIFO  
-   (b) Round robin  
-   (c) SJF  
-   (d) Priority
-
-   answer: c — SJF  
-   explanation: Throughput is directly proportional to number of processes completed in a given amount of time. Since, SJF will schedule are short jobs first, means more number of jobs will be completed in the given time, will give the maximum throughput.
-
-9. **The time interval between the time of submission of a process to the time of completion of at process is known as which of the following?** *[nipu bhai mcq 555]*  
-   (a) Waiting time  
-   (b) Response time  
-   (c) Turn around time  
-   (d) None of these
-
-   answer: c — Turn around time  
-   explanation: Turnaround time is the time interval between the first submission of process to the completion of process.
-
-10. **The jobs are assumed to have arrived at time 0 and in the order p, q, r, s, t. Calculate the departure time for job p if scheduling is round- robin with time slice of 1.** *[nipu bhai mcq 556]*  
-   | Job ID | CPU Burst Time |
-   |---|---|
-   | p | 4 |
-   | q | 1 |
-   | r | 8 |
-   | s | 1 |
-   | t | 2 |
-
-   (a) 16  
-   (b) 10  
-   (c) 11  
-   (d) 12
-
-   answer: c — 11  
-   explanation: Round Robin Policy: Gantt Chart ![RR Gantt chart](images/os-p556-q49-rr-gantt-chart.jpg)
-
-11. **Below process arrive in the order P1, P2, P3 and are served in FCFS order. The average turn around and average waiting time is______ time is______** *[nipu bhai mcq 556]*  
-   | Process | CPU Burst time | Arrival Time |
-   |---|---|---|
-   | P1 | 5 | 0 |
-   | P2 | 3 | 1 |
-   | P3 | 4 | 2 |
-   | P4 | 1 | 3 |
-
-   (a) 4.5 millisec, 6.25 millisec  
-   (b) 3.5 millisec, 4.75 millisec  
-   (c) 8 millisec, 4.75 millisec  
-   (d) 4.75 millisec, 8 millisec
-
-   answer: c — 8 millisec, 4.75 millisec  
-   explanation: ![FCFS Gantt chart](images/os-p556-q50-fcfs-gantt-chart.jpg) | Process | CPU Burst Time (C.B.T) | Arrival Time (A.T) | Completion Time (C.T) | T.A.T = C.T – A.T | Waiting Time = T.A.T – C.B.T | |---|---|---|---|---|---| | P1 | 5 | 0 | 5 | 5-0=5 | 5-5=0 | | P2 | 3 | 1 | 8 | 8-1=7 | 7-3=4 | | P3 | 4 | 2 | 12 | 12-2=10 | 10-4=6 | | P4 | 1 | 3 | 13 | 13-3=10 | 10-1=9 | ∴ Average waiting time = (0+4+6+9)/4 = 19/4 = 4.75ms ∴ Average turnaround time = (5+7+10+10)/4 = 32/4 = 8ms
-
-12. **Consider the following performance table for FCFS scheduling For this batch of processes, the throughout with be------** *[nipu bhai mcq 557]*  
-   | Position in batch | Job arrival time (AI) | Job completion time (Ci) |
-   |---|---|---|
-   | 1 | 3 | 8 |
-   | 2 | 8 | 10 |
-   | 3 | 10 | 16 |
-   | 4 | 12 | 18 |
-   | 5 | 15 | 29 |
-
-   (a) 0.184  
-   (b) 0.192  
-   (c) 0.269  
-   (d) 0.238
-
-   answer: b — 0.192  
-   explanation: The following shows the details of four processes under preemptive priority scheduling algorithm. A large priority number indicates higher priority. | Process | Arrival time | Burst time | Priority | |---|---|---|---| | A | 0.0000 | 4 | 3 | | B | 1.0001 | 3 | 4 | | C | 2.0001 | 3 | 6 | | D | 3.0001 | 5 | 5 | The first job arrives at time 3 and the last job completes at time 29 Throughput = Number of completed jobs / Total time = 5/(29 – 3) = 5/26 = 0.192
-
-13. **Consider we have four processes P1, P2, P3 and P4 and consider the following table. Consider the a < b < c < d where a, b, c and d is the execution time of P1, P2, P3 and P4 respectively** *[nipu bhai mcq 557]*  
-   | Process | Execution time |
-   |---|---|
-   | P1 | a |
-   | P2 | b |
-   | P3 | c |
-   | P4 | d |
-   What is the average turn around time when shortest job first CPU scheduling algorithm is used?
-
-   (a) (3a + 4b+c+d)/4  
-   (b) (4a+3b+2c+ d)/4  
-   (c) (a+2b+3c+4d)/4  
-   (d) None of these
-
-   answer: b — (4a+3b+2c+ d)/4  
-   explanation: Given execution time (a < b < c < d) arrive at zero time and then by SJF scheduling ![SJF Gantt chart](images/os-p558-q54-sjf-gantt-chart.jpg) Turn around time (a – 0) + (a + b – 0) + (a + b + c – 0) + (a + b + c + d – 0) / 4 = (4a + 3b + 2c + d) / 4
-
-14. **Which of the following Statement is TRUE for Shortest-Job-First Scheduling** *[nipu bhai mcq 558]*  
-   1. The SJF algorithm is a special case of the general priority-scheduling algorithm
-   2. It can be implemented at the level of short-term CPU scheduling
-   3. A non-preemptive SJF algorithm will allow the currently running process to finish its CPU burst
-   4. A preemptive SJF algorithm will preempt the currently executing process
-
-   (a) 1, 2, 4  
-   (b) 1, 2, 3  
-   (c) 1, 3, 4  
-   (d) 1, 2, 3, 4
-
-   answer: d — 1, 2, 3, 4  
-   explanation: All four statements hold: SJF is the special case of priority scheduling where the priority is the inverse of the burst length, it is used for short-term CPU scheduling, its non-preemptive form lets the running process finish its burst, and its preemptive form is Shortest Remaining Time First.
-
-15. **Match List-I and List-II and select correct answer using codes given below:** *[nipu bhai mcq 558]*  
-   | List-I | List-II |
-   |---|---|
-   | A. Fork | 1. Inter process communication |
-   | B. Context switch | 2. Process creation |
-   | C. Degree of multiprogramming | 3. Dispatcher |
-   | D. Message passing | 4. Long term scheduler |
-   | | A | B | C | D |
-   |---|---|---|---|---|
-   | a) | 2 | 1 | 4 | 3 |
-   | b) | 1 | 4 | 3 | 2 |
-   | c) | 1 | 4 | 2 | 3 |
-   | d) | 2 | 3 | 4 | 1 |
-
-
-   answer: d  
-   explanation: - Fork system call is used to create child processes - Context switch is done by dispatcher - Long term scheduler controls degree of multi-programming - Message passing is a method of IPC for co-operating processes to communicate
-
-16. **A thread** *[nipu bhai mcq 560]*  
-   (a) is a light weight process where the context switching is low  
-   (b) is light weight process where the context a switching is high  
-   (c) is used to speed up paging  
-   (d) None of the above
-
-   answer: b — is light weight process where the context a switching is high  
-   explanation: A thread is a lightweight process: threads of the same process share code, data and open files, so switching between them saves far less and costs far less than a full process context switch.
-
-17. **Banker's Algorithm works only if:** *[nipu bhai mcq 563]*  
-   (a) Resources are unlimited  
-   (b) Maximum resource need is known  
-   (c) CPU scheduling is preemptive  
-   (d) Paging is used
-
-   answer: b — Maximum resource need is known  
-   explanation: The Banker's Algorithm needs each process to declare in advance the maximum resources it may ever need; without that it cannot tell whether a state is safe.
-
-18. **Which scheduling algorithm may lead to starvation?** *[nipu bhai mcq 584]*  
-   (a) FCFS  
-   (b) SJF  
-   (c) Round Robin  
-   (d) Multilevel Queue
-
-   answer: b — SJF  
-   explanation: The Shortest Job First (SJF) algorithm can cause starvation because shorter processes may continually arrive and execute before longer ones, preventing the longer ones from getting CPU time.
-
-19. **The primary difference between a process and a thread is:** *[nipu bhai mcq 584]*  
-   (a) A thread is a part of a process  
-   (b) A process is less resource-intensive  
-   (c) Threads do not share resources  
-   (d) All of the above
-
-   answer: a — A thread is a part of a process  
-   explanation: - ✓ Process: An independent program in execution with its own memory space and resources. - ✓ Thread: The smallest unit of execution within a process. - ✓ Shares the process's memory and resources (unlike option c, which is incorrect). - ✓ Multiple threads in a process allow concurrent execution without creating separate processes.
-
-20. **Best for time-sharing systems:** *[nipu bhai mcq 585]*  
-   (a) FCFS  
-   (b) SJF  
-   (c) Round Robin  
-   (d) Priority
-
-   answer: c — Round Robin  
-   explanation: Round Robin is the most suitable for time-sharing systems because it allocates each process a fixed time slice (quantum), ensuring that all processes are treated fairly in a time-sharing environment.
-
-21. **Not a CPU scheduling algorithm:** *[nipu bhai mcq 585]*  
-   (a) FCFS  
-   (b) SJF  
-   (c) LIFO  
-   (d) Round Robin
-
-   answer: c — LIFO  
-   explanation: LIFO (Last In First Out) is not a CPU scheduling algorithm. It is generally used in data structures like stacks but not for managing CPU tasks.
-
-22. **Starvation-free algorithm:** *[nipu bhai mcq 585]*  
-   (a) SJF  
-   (b) FCFS  
-   (c) Priority  
-   (d) Multilevel
-
-   answer: b — FCFS  
-   explanation: First-Come, First-Served (FCFS) guarantees that no process will starve, as processes are executed in the order they arrive.
-
-23. **Dispatcher is responsible for:** *[nipu bhai mcq 585]*  
-   (a) CPU allocation  
-   (b) Disk scheduling  
-   (c) Memory allocation  
-   (d) Process creation
-
-   answer: a — CPU allocation  
-   explanation: The dispatcher is responsible for switching processes in and out of the CPU, thus allocating CPU time.
-
-24. **FCFS disk scheduling leads to:** *[nipu bhai mcq 587]*  
-   (a) Fast access  
-   (b) Starvation  
-   (c) Long wait times  
-   (d) Best throughput
-
-   answer: c — Long wait times  
-   explanation: First-Come, First-Served (FCFS) scheduling can lead to long wait times because it processes requests in the order they arrive without considering their proximity.
-
-25. **Which of the following is a major disadvantage of the round-robin scheduling algorithm?** *[nipu bhai mcq 587]*  
-   (a) Process starvation  
-   (b) High CPU utilization  
-   (c) High turnaround time for processes  
-   (d) None of the above
-
-   answer: c — High turnaround time for processes  
-   explanation: Round Robin can cause high turnaround times if time slices (quanta) are too long or if many processes are waiting in the queue, as each process gets a fixed time.
-
-26. **Which of the following scheduling algorithms is used in real-time systems?** *[nipu bhai mcq 588]*  
-   (a) Round Robin  
-   (b) Priority Scheduling  
-   (c) FCFS  
-   (d) SJF
-
-   answer: b — Priority Scheduling  
-   explanation: Priority Scheduling is often used in real-time systems, where processes are assigned priorities, and the process with the highest priority is executed first.
-
-27. **Which of the following is a feature of the "multilevel queue scheduling" algorithm?** *[nipu bhai mcq 588]*  
-   (a) All processes are given equal priority  
-   (b) Processes are divided into multiple queues based on priority  
-   (c) Every process is executed in a round-robin fashion  
-   (d) Processes are scheduled based on their CPU burst time
-
-   answer: b — Processes are divided into multiple queues based on priority  
-   explanation: In a multilevel queue scheduling algorithm, processes are classified into multiple queues based on their priority or type, with each queue having its own scheduling algorithm.
-
-28. **Which of the following are real-time systems?** *[nipu bhai mcq 590]*  
-   1. An on-line railway reservation system
-   2. A process control system
-   3. Aircraft control system
-   4. Payroll processing system
-
-   (a) 1 and 2  
-   (b) 3 and 4  
-   (c) 2 and 3  
-   (d) 1, 2, 3 and 4
-
-   answer: c — 2 and 3  
-   explanation: Real-time system are very fast and quick respondents systems. Response time of such systems is very low, to the tune of 10 ms or 100 ms or even less. - Such systems are used where real-life scenario are being implemented like missile system, aircraft system extra. - In process control system, the time quantum in reality is very less (to give a feel of multiprocessing so real time system is needed.
-
-29. **Which is NOT a valid process state?** *[nipu bhai mcq 590]*  
-   (a) New  
-   (b) Ready  
-   (c) Suspended  
-   (d) Compiling
-
-   answer: d — Compiling  
-   explanation: The common process states in an operating system include "New", "Ready", "Running", "Waiting", and "Terminated" (Exit). "Compiling" refers to an activity, not a state.
+40. **Customer segmentation without labeled data is an example of:** *[nipu bhai mcq 693]*  
+   (a) Supervised learning  
+   (b) Unsupervised learning  
+   (c) Reinforcement learning  
+   (d) Transfer learning
+
+   answer: b — Unsupervised learning  
+   explanation: Unsupervised learning finds patterns or clusters in data without predefined labels.
 
 ## OS Concepts & Multiprogramming (29)
-
-
-
-
-
 
 1. **What is the full form of OSI?** *[nipu bhai mcq 487]*  
    (a) optical service implementation  
@@ -1030,10 +675,321 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
    answer: b — A system software  
    explanation: Translator is a system software. Generally, it comes with the operating system.
 
+## Process Management & Scheduling (28)
+
+1. **Round robin scheduling falls under the category of ___** *[nipu bhai mcq 552]*  
+   (a) Non-preemptive scheduling  
+   (b) Preemptive scheduling  
+   (c) All of the mentioned  
+   (d) None of the mentioned
+
+   answer: b — Preemptive scheduling  
+   explanation: Round Robin is preemptive: when the time quantum expires the running process is pushed back to the ready queue whether or not it has finished.
+
+2. **Consider the 3 processes, P1, P2 and P3 shown in the table.** *[nipu bhai mcq 552]*  
+   | Process | Arrival time | Time Unit |
+   |---|---|---|
+   | P1 | 0 | 5 |
+   | P2 | 1 | 7 |
+   | P3 | 3 | 4 |
+   The completion order of the 3 processes under the policies FCFS and RR2 (round robin scheduling with CPU quantum of 2 time units) are
+
+   (a) FCFS: P1, P2, P3 / RR2: P1, P2, P3  
+   (b) FCFS: P1, P3, P2 / RR2: P1, P3, P2  
+   (c) FCFS: P1, P2, P3 / RR2: P1, P3, P2  
+   (d) FCFS: P1, P3, P2 / RR2: P1, P2, P3
+
+   answer: c — FCFS: P1, P2, P3 / RR2: P1, P3, P2  
+   explanation: FCFS (First-Come, First-Served) Timeline: P1 (0–5) → P2 (5–12) → P3 (12–16) Completion order: P1, P2, P3 RR with quantum = 2 (RR2) Slices: P1: 0–2 (rem 3), P2: 2–4 (rem 5), P1: 4–6 (rem 1), P3: 6–8 (rem 2), P2: 8–10 (rem 3), P1: 10–11 (finishes), P3: 11–13 (finishes), P2: 13–15 (rem 1), 15–16 (finishes) Completion order: P1, P3, P2
+
+3. **What is PCB (Process control block)?** *[nipu bhai mcq 554]*  
+   (a) A PCB just contains the information of terminated processes  
+   (b) A PCB just contains information about new processes  
+   (c) A PCB contains the information of processes that are in waiting for the state  
+   (d) A PCB contains information about the process, i.e. registers
+
+   answer: d — A PCB contains information about the process, i.e. registers  
+   explanation: A PCB contains information about the process, i.e. registers
+
+4. **Process Control Block (PCB) of all running process reside in which of the following?** *[nipu bhai mcq 554]*  
+   (a) RAM  
+   (b) Hard disk  
+   (c) Cache  
+   (d) None of these
+
+   answer: a — RAM  
+   explanation: PCB, containing all important information about the process always reside in RAM or main memory
+
+5. **Starvation can be avoided by which of the following statements:** *[nipu bhai mcq 555]*  
+   1. By using shortest job first resource allocation policy.
+   2. By using first-come, first serve resource allocation policy.
+
+   (a) 1 only  
+   (b) 2 only  
+   (c) 1 and 2 only  
+   (d) None of the above
+
+   answer: b — 2 only  
+   explanation: Starvation can be avoided either by using round- robin policy or FCFS policy, By using SJF starvation is not avoided. Because there may be case that shortest jobs keeps on coming and causing starvation for a large job.
+
+6. **Suppose a system contains n processes and system uses the round robin algorithm for CPU scheduling then which data structure is best suited ready queue of the processes.** *[nipu bhai mcq 555]*  
+   (a) Stack  
+   (b) Queue  
+   (c) Circular queue  
+   (d) Tree
+
+   answer: c — Circular queue  
+   explanation: In round robin policy each process has allotted fix time quantum, after its time quantum is over it goes to tail of the ready queue if not completed. Hence it act as a circular queue implementation.
+
+7. **If a system contains CPU bound processes then which of the following scheduling algorithm produces maximum efficiency of the CPU.** *[nipu bhai mcq 555]*  
+   (a) FIFO  
+   (b) Round robin  
+   (c) SJF  
+   (d) Priority
+
+   answer: c — SJF  
+   explanation: Throughput is directly proportional to number of processes completed in a given amount of time. Since, SJF will schedule are short jobs first, means more number of jobs will be completed in the given time, will give the maximum throughput.
+
+8. **The time interval between the time of submission of a process to the time of completion of at process is known as which of the following?** *[nipu bhai mcq 555]*  
+   (a) Waiting time  
+   (b) Response time  
+   (c) Turn around time  
+   (d) None of these
+
+   answer: c — Turn around time  
+   explanation: Turnaround time is the time interval between the first submission of process to the completion of process.
+
+9. **The jobs are assumed to have arrived at time 0 and in the order p, q, r, s, t. Calculate the departure time for job p if scheduling is round- robin with time slice of 1.** *[nipu bhai mcq 556]*  
+   | Job ID | CPU Burst Time |
+   |---|---|
+   | p | 4 |
+   | q | 1 |
+   | r | 8 |
+   | s | 1 |
+   | t | 2 |
+
+   (a) 16  
+   (b) 10  
+   (c) 11  
+   (d) 12
+
+   answer: c — 11  
+   explanation: Round Robin Policy: Gantt Chart ![RR Gantt chart](images/os-p556-q49-rr-gantt-chart.jpg)
+
+10. **Below process arrive in the order P1, P2, P3 and are served in FCFS order. The average turn around and average waiting time is______ time is______** *[nipu bhai mcq 556]*  
+   | Process | CPU Burst time | Arrival Time |
+   |---|---|---|
+   | P1 | 5 | 0 |
+   | P2 | 3 | 1 |
+   | P3 | 4 | 2 |
+   | P4 | 1 | 3 |
+
+   (a) 4.5 millisec, 6.25 millisec  
+   (b) 3.5 millisec, 4.75 millisec  
+   (c) 8 millisec, 4.75 millisec  
+   (d) 4.75 millisec, 8 millisec
+
+   answer: c — 8 millisec, 4.75 millisec  
+   explanation: ![FCFS Gantt chart](images/os-p556-q50-fcfs-gantt-chart.jpg) | Process | CPU Burst Time (C.B.T) | Arrival Time (A.T) | Completion Time (C.T) | T.A.T = C.T – A.T | Waiting Time = T.A.T – C.B.T | |---|---|---|---|---|---| | P1 | 5 | 0 | 5 | 5-0=5 | 5-5=0 | | P2 | 3 | 1 | 8 | 8-1=7 | 7-3=4 | | P3 | 4 | 2 | 12 | 12-2=10 | 10-4=6 | | P4 | 1 | 3 | 13 | 13-3=10 | 10-1=9 | ∴ Average waiting time = (0+4+6+9)/4 = 19/4 = 4.75ms ∴ Average turnaround time = (5+7+10+10)/4 = 32/4 = 8ms
+
+11. **Consider the following performance table for FCFS scheduling For this batch of processes, the throughout with be------** *[nipu bhai mcq 557]*  
+   | Position in batch | Job arrival time (AI) | Job completion time (Ci) |
+   |---|---|---|
+   | 1 | 3 | 8 |
+   | 2 | 8 | 10 |
+   | 3 | 10 | 16 |
+   | 4 | 12 | 18 |
+   | 5 | 15 | 29 |
+
+   (a) 0.184  
+   (b) 0.192  
+   (c) 0.269  
+   (d) 0.238
+
+   answer: b — 0.192  
+   explanation: The following shows the details of four processes under preemptive priority scheduling algorithm. A large priority number indicates higher priority. | Process | Arrival time | Burst time | Priority | |---|---|---|---| | A | 0.0000 | 4 | 3 | | B | 1.0001 | 3 | 4 | | C | 2.0001 | 3 | 6 | | D | 3.0001 | 5 | 5 | The first job arrives at time 3 and the last job completes at time 29 Throughput = Number of completed jobs / Total time = 5/(29 – 3) = 5/26 = 0.192
+
+12. **Consider we have four processes P1, P2, P3 and P4 and consider the following table. Consider the a < b < c < d where a, b, c and d is the execution time of P1, P2, P3 and P4 respectively** *[nipu bhai mcq 557]*  
+   | Process | Execution time |
+   |---|---|
+   | P1 | a |
+   | P2 | b |
+   | P3 | c |
+   | P4 | d |
+   What is the average turn around time when shortest job first CPU scheduling algorithm is used?
+
+   (a) (3a + 4b+c+d)/4  
+   (b) (4a+3b+2c+ d)/4  
+   (c) (a+2b+3c+4d)/4  
+   (d) None of these
+
+   answer: b — (4a+3b+2c+ d)/4  
+   explanation: Given execution time (a < b < c < d) arrive at zero time and then by SJF scheduling ![SJF Gantt chart](images/os-p558-q54-sjf-gantt-chart.jpg) Turn around time (a – 0) + (a + b – 0) + (a + b + c – 0) + (a + b + c + d – 0) / 4 = (4a + 3b + 2c + d) / 4
+
+13. **Which of the following Statement is TRUE for Shortest-Job-First Scheduling** *[nipu bhai mcq 558]*  
+   1. The SJF algorithm is a special case of the general priority-scheduling algorithm
+   2. It can be implemented at the level of short-term CPU scheduling
+   3. A non-preemptive SJF algorithm will allow the currently running process to finish its CPU burst
+   4. A preemptive SJF algorithm will preempt the currently executing process
+
+   (a) 1, 2, 4  
+   (b) 1, 2, 3  
+   (c) 1, 3, 4  
+   (d) 1, 2, 3, 4
+
+   answer: d — 1, 2, 3, 4  
+   explanation: All four statements hold: SJF is the special case of priority scheduling where the priority is the inverse of the burst length, it is used for short-term CPU scheduling, its non-preemptive form lets the running process finish its burst, and its preemptive form is Shortest Remaining Time First.
+
+14. **Match List-I and List-II and select correct answer using codes given below:** *[nipu bhai mcq 558]*  
+   | List-I | List-II |
+   |---|---|
+   | A. Fork | 1. Inter process communication |
+   | B. Context switch | 2. Process creation |
+   | C. Degree of multiprogramming | 3. Dispatcher |
+   | D. Message passing | 4. Long term scheduler |
+   | | A | B | C | D |
+   |---|---|---|---|---|
+   | a) | 2 | 1 | 4 | 3 |
+   | b) | 1 | 4 | 3 | 2 |
+   | c) | 1 | 4 | 2 | 3 |
+   | d) | 2 | 3 | 4 | 1 |
+
+
+   answer: d  
+   explanation: - Fork system call is used to create child processes - Context switch is done by dispatcher - Long term scheduler controls degree of multi-programming - Message passing is a method of IPC for co-operating processes to communicate
+
+15. **A thread** *[nipu bhai mcq 560]*  
+   (a) is a light weight process where the context switching is low  
+   (b) is light weight process where the context a switching is high  
+   (c) is used to speed up paging  
+   (d) None of the above
+
+   answer: b — is light weight process where the context a switching is high  
+   explanation: A thread is a lightweight process: threads of the same process share code, data and open files, so switching between them saves far less and costs far less than a full process context switch.
+
+16. **Banker's Algorithm works only if:** *[nipu bhai mcq 563]*  
+   (a) Resources are unlimited  
+   (b) Maximum resource need is known  
+   (c) CPU scheduling is preemptive  
+   (d) Paging is used
+
+   answer: b — Maximum resource need is known  
+   explanation: The Banker's Algorithm needs each process to declare in advance the maximum resources it may ever need; without that it cannot tell whether a state is safe.
+
+17. **Which scheduling algorithm may lead to starvation?** *[nipu bhai mcq 584]*  
+   (a) FCFS  
+   (b) SJF  
+   (c) Round Robin  
+   (d) Multilevel Queue
+
+   answer: b — SJF  
+   explanation: The Shortest Job First (SJF) algorithm can cause starvation because shorter processes may continually arrive and execute before longer ones, preventing the longer ones from getting CPU time.
+
+18. **The primary difference between a process and a thread is:** *[nipu bhai mcq 584]*  
+   (a) A thread is a part of a process  
+   (b) A process is less resource-intensive  
+   (c) Threads do not share resources  
+   (d) All of the above
+
+   answer: a — A thread is a part of a process  
+   explanation: - ✓ Process: An independent program in execution with its own memory space and resources. - ✓ Thread: The smallest unit of execution within a process. - ✓ Shares the process's memory and resources (unlike option c, which is incorrect). - ✓ Multiple threads in a process allow concurrent execution without creating separate processes.
+
+19. **Best for time-sharing systems:** *[nipu bhai mcq 585]*  
+   (a) FCFS  
+   (b) SJF  
+   (c) Round Robin  
+   (d) Priority
+
+   answer: c — Round Robin  
+   explanation: Round Robin is the most suitable for time-sharing systems because it allocates each process a fixed time slice (quantum), ensuring that all processes are treated fairly in a time-sharing environment.
+
+20. **Not a CPU scheduling algorithm:** *[nipu bhai mcq 585]*  
+   (a) FCFS  
+   (b) SJF  
+   (c) LIFO  
+   (d) Round Robin
+
+   answer: c — LIFO  
+   explanation: LIFO (Last In First Out) is not a CPU scheduling algorithm. It is generally used in data structures like stacks but not for managing CPU tasks.
+
+21. **Starvation-free algorithm:** *[nipu bhai mcq 585]*  
+   (a) SJF  
+   (b) FCFS  
+   (c) Priority  
+   (d) Multilevel
+
+   answer: b — FCFS  
+   explanation: First-Come, First-Served (FCFS) guarantees that no process will starve, as processes are executed in the order they arrive.
+
+22. **Dispatcher is responsible for:** *[nipu bhai mcq 585]*  
+   (a) CPU allocation  
+   (b) Disk scheduling  
+   (c) Memory allocation  
+   (d) Process creation
+
+   answer: a — CPU allocation  
+   explanation: The dispatcher is responsible for switching processes in and out of the CPU, thus allocating CPU time.
+
+23. **FCFS disk scheduling leads to:** *[nipu bhai mcq 587]*  
+   (a) Fast access  
+   (b) Starvation  
+   (c) Long wait times  
+   (d) Best throughput
+
+   answer: c — Long wait times  
+   explanation: First-Come, First-Served (FCFS) scheduling can lead to long wait times because it processes requests in the order they arrive without considering their proximity.
+
+24. **Which of the following is a major disadvantage of the round-robin scheduling algorithm?** *[nipu bhai mcq 587]*  
+   (a) Process starvation  
+   (b) High CPU utilization  
+   (c) High turnaround time for processes  
+   (d) None of the above
+
+   answer: c — High turnaround time for processes  
+   explanation: Round Robin can cause high turnaround times if time slices (quanta) are too long or if many processes are waiting in the queue, as each process gets a fixed time.
+
+25. **Which of the following scheduling algorithms is used in real-time systems?** *[nipu bhai mcq 588]*  
+   (a) Round Robin  
+   (b) Priority Scheduling  
+   (c) FCFS  
+   (d) SJF
+
+   answer: b — Priority Scheduling  
+   explanation: Priority Scheduling is often used in real-time systems, where processes are assigned priorities, and the process with the highest priority is executed first.
+
+26. **Which of the following is a feature of the "multilevel queue scheduling" algorithm?** *[nipu bhai mcq 588]*  
+   (a) All processes are given equal priority  
+   (b) Processes are divided into multiple queues based on priority  
+   (c) Every process is executed in a round-robin fashion  
+   (d) Processes are scheduled based on their CPU burst time
+
+   answer: b — Processes are divided into multiple queues based on priority  
+   explanation: In a multilevel queue scheduling algorithm, processes are classified into multiple queues based on their priority or type, with each queue having its own scheduling algorithm.
+
+27. **Which of the following are real-time systems?** *[nipu bhai mcq 590]*  
+   1. An on-line railway reservation system
+   2. A process control system
+   3. Aircraft control system
+   4. Payroll processing system
+
+   (a) 1 and 2  
+   (b) 3 and 4  
+   (c) 2 and 3  
+   (d) 1, 2, 3 and 4
+
+   answer: c — 2 and 3  
+   explanation: Real-time system are very fast and quick respondents systems. Response time of such systems is very low, to the tune of 10 ms or 100 ms or even less. - Such systems are used where real-life scenario are being implemented like missile system, aircraft system extra. - In process control system, the time quantum in reality is very less (to give a feel of multiprocessing so real time system is needed.
+
+28. **Which is NOT a valid process state?** *[nipu bhai mcq 590]*  
+   (a) New  
+   (b) Ready  
+   (c) Suspended  
+   (d) Compiling
+
+   answer: d — Compiling  
+   explanation: The common process states in an operating system include "New", "Ready", "Running", "Waiting", and "Terminated" (Exit). "Compiling" refers to an activity, not a state.
+
 ## Deadlock (23)
-
-
-
 
 1. **Banker's Algorithm is used for:** *[nipu bhai mcq 563]*  
    (a) Deadlock prevention  
@@ -1250,11 +1206,7 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
    answer: a — Banker's Algorithm  
    explanation: The Banker's Algorithm is a deadlock avoidance technique that ensures safe resource allocation.
 
-## File Systems & Disk Management (12)
-
-
-
-
+## File Systems & Disk Management (11)
 
 1. **Which cryptography approach is most often used by today's internet businesses and users?** *[nipu bhai mcq 527]*  
    (a) Public key infrastructure  
@@ -1292,16 +1244,7 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
    answer: c — Both (a) and (b)  
    explanation: Open(), read(), write() system calls are used to open a file, need a file and write a file respectively.
 
-5. **To create a file ____________** *[nipu bhai mcq 578]*  
-   (a) allocate the space in file system  
-   (b) make an entry for new file in directory  
-   (c) allocate the space in file system & make an entry for new file in directory  
-   (d) none of the mentioned
-
-   answer: c — allocate the space in file system & make an entry for new file in directory  
-   explanation: Creating a file takes both steps: space is allocated in the file system and an entry for the new file is made in the directory so it can be found by name.
-
-6. **The data block of a very large file in the Unix file system are allocated using** *[nipu bhai mcq 579]*  
+5. **The data block of a very large file in the Unix file system are allocated using** *[nipu bhai mcq 579]*  
    (a) Contiguous allocation  
    (b) Linked allocation  
    (c) Indexed allocation  
@@ -1310,7 +1253,7 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
    answer: d — An extension of indexed allocation  
    explanation: Data block of a very large file in the UNIX file system are allocated using an extersion of induced allocation.
 
-7. **What is the reference count field in the Inode?** *[nipu bhai mcq 580]*  
+6. **What is the reference count field in the Inode?** *[nipu bhai mcq 580]*  
    (a) It counts the number of processes currently executing in the inode.  
    (b) It counts the number of hard links presently pointing at a particular inode.  
    (c) It count the size of memory required by the inode.  
@@ -1319,7 +1262,7 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
    answer: b — It counts the number of hard links presently pointing at a particular inode.  
    explanation: The reference count in an inode counts the hard links pointing at that file. The file's data is freed only when the count falls to zero.
 
-8. **File system manages:** *[nipu bhai mcq 587]*  
+7. **File system manages:** *[nipu bhai mcq 587]*  
    (a) Memory  
    (b) I/O  
    (c) Files and directories  
@@ -1328,7 +1271,7 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
    answer: c — Files and directories  
    explanation: The file system handles file storage, organization, and access, providing users with file management capabilities.
 
-9. **Which is NOT a file allocation method?** *[nipu bhai mcq 587]*  
+8. **Which is NOT a file allocation method?** *[nipu bhai mcq 587]*  
    (a) Contiguous  
    (b) Linked  
    (c) Indexed  
@@ -1337,7 +1280,7 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
    answer: d — Graph  
    explanation: File allocation methods are Contiguous, Linked, and Indexed. "Graph" is not a valid method for file storage.
 
-10. **What is a file system?** *[nipu bhai mcq 589]*  
+9. **What is a file system?** *[nipu bhai mcq 589]*  
    (a) A method to store data in RAM  
    (b) A way to organize and store files on storage devices  
    (c) A program to execute files  
@@ -1346,7 +1289,7 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
    answer: b — A way to organize and store files on storage devices  
    explanation: A file system defines how data is stored, organized, and accessed on a storage device (HDD, SSD, USB). Examples include FAT32, NTFS, and ext4. | File System | Full Name | Max File Size | Max Volume Size | Features | Used In / Example OS | |---|---|---|---|---|---| | FAT32 | File Allocation Table 32 | 4 GB | 2 TB | Simple, widely supported, no journaling | Windows, USB drives, SD cards | | NTFS | New Technology File System | 16 TB+ | 256 TB+ | Journaling, security permissions, compression, encryption | Windows NT, 2000, XP, 10 | | ext2 | Second Extended File System | 2 TB+ | 32 TB+ | No journaling, simple, lightweight | Linux (older systems) | | ext3 | Third Extended File System | 2 TB+ | 32 TB+ | Journaling, backward compatible with ext2 | Linux | | ext4 | Fourth Extended File System | 16 TB+ | 1 EB | Journaling, extents, fast, large files support | Modern Linux systems |
 
-11. **Which file system attribute stores the file type, size, and timestamps?** *[nipu bhai mcq 590]*  
+10. **Which file system attribute stores the file type, size, and timestamps?** *[nipu bhai mcq 590]*  
    (a) File name  
    (b) File content  
    (c) File metadata  
@@ -1355,7 +1298,7 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
    answer: c — File metadata  
    explanation: Metadata stores information about a file, such as creation date, modification date, permissions, and size.
 
-12. **The disadvantage of "compile and go" loading schemes** *[nipu bhai mcq 613], [nipu bhai mcq 626]*  
+11. **The disadvantage of "compile and go" loading schemes** *[nipu bhai mcq 613], [nipu bhai mcq 626]*  
    (a) A portion of memory is wasted because the core occupied by the assembler is unavailable to the object program  
    (b) It is necessary to retranslate the user's program deck every time it is run.  
    (c) It is difficult to handle multiple segments, especially if the source programs are in different language and to produce orderly modular programs  
@@ -1365,9 +1308,6 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
    explanation: Compile and go systems is a programming language processor in which the compilation, assembly or link steps are not separated from program execution. The intermediate forms the program are generally kept in primary memory and not saved to the file system.
 
 ## Process Synchronization (7)
-
-
-
 
 1. **----is a high level abstraction over semaphore.** *[nipu bhai mcq 560]*  
    (a) Shared memory  
@@ -1442,9 +1382,6 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
    explanation: A semaphore is a synchronization tool used in operating systems to control access to shared resources by multiple processes or threads. Key points: It helps avoid race conditions and ensures mutual exclusion. Typically implemented as an integer variable with two atomic operations: Wait (P) – decrements the semaphore, may block the process. Signal (V) – increments the semaphore, may wake a waiting process.
 
 ## Linux/UNIX Commands & Administration (6)
-
-
-
 
 1. **Which of the following is not a network operating system?** *[nipu bhai mcq 544]*  
    (a) Mac OS X  

@@ -1,37 +1,30 @@
 <!-- TOC START -->
-**Table of Contents** — 16 subtopics · 193 questions
+**Table of Contents** — 16 subtopics · 191 questions
 
 MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu bhai book - with answers and explanations. These came from no real exam, so under RULE 1c they belong in `practice mcq questions/` once reviewed and are never counted in the previous-year count reports.
 
 - [OSI & TCP-IP Model (37)](#osi--tcp-ip-model-37)
-- [Network Devices & Configuration (25)](#network-devices--configuration-25)
-- [Networking Fundamentals & Terminology (22)](#networking-fundamentals--terminology-22)
+- [Network Devices & Configuration (24)](#network-devices--configuration-24)
+- [Networking Fundamentals & Terminology (24)](#networking-fundamentals--terminology-24)
 - [LAN Technologies & Media Access (20)](#lan-technologies--media-access-20)
 - [Application Layer Protocols (14)](#application-layer-protocols-14)
 - [Multiplexing & Data Rate (12)](#multiplexing--data-rate-12)
 - [Data Link Layer & Flow Control (9)](#data-link-layer--flow-control-9)
-- [Routing Protocols (9)](#routing-protocols-9)
+- [Routing Protocols (8)](#routing-protocols-8)
 - [Network Types & Topology (8)](#network-types--topology-8)
 - [Wireless & Mobile Communication (8)](#wireless--mobile-communication-8)
 - [Subnetting & IP Addressing (7)](#subnetting--ip-addressing-7)
-- [Switching Techniques (6)](#switching-techniques-6)
 - [Error Detection & Correction (6)](#error-detection--correction-6)
+- [Switching Techniques (5)](#switching-techniques-5)
 - [Data Transmission & Modes (5)](#data-transmission--modes-5)
 - [Physical Layer & Transmission Media (3)](#physical-layer--transmission-media-3)
-- [Network Topologies (2)](#network-topologies-2)
+- [Network Topologies (1)](#network-topologies-1)
 
 <!-- TOC END -->
 
 ---
 
 ## OSI & TCP-IP Model (37)
-
-
-
-
-
-
-
 
 1. **Match List-I with List-II and select the correct answer using the codes given below the lists:** *[nipu bhai mcq 446]*  
    | List-I | List-II |
@@ -198,7 +191,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    answer: a — Byte  
    explanation: TCP has responsibility to provide a reliability, end to end two-way data transmission in the form bytes.
 
-17. **Which one of the following statements is FALSE?** *[nipu bhai mcq 471]*  
+17. **Which one of the following statements is FALSE?** *[nipu bhai mcq 471], [nipu bhai mcq 467]*  
    (a) TCP guarantees a minimum communication rate  
    (b) TCP ensures in-order delivery  
    (c) TCP reacts to congestion by reducing sender window size  
@@ -387,14 +380,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    answer: d — Network layer  
    explanation: In the network layer, which is the third layer of the OSI (Open Systems Interconnection) model, packet filtering firewalls are implemented.
 
-## Network Devices & Configuration (25)
-
-
-
-
-
-
-
+## Network Devices & Configuration (24)
 
 1. **A bridge can—** *[nipu bhai mcq 443]*  
    (a) Filter a frame  
@@ -522,7 +508,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    answer: d — reload  
    explanation: "reload" command is used to reboot a switch. "exit" command is used to exit a interface, "shutdown" command is used to change the interface status of a port or VLAN to "DOWN", and "copy run start" is used to copy the running configuration over the start-up configuration.
 
-15. **Which of this is not a network edge device?** *[nipu bhai mcq 488]*  
+15. **Which of this is not a network edge device?** *[nipu bhai mcq 488], [nipu bhai mcq 441]*  
    (a) Switch  
    (b) PC  
    (c) Smartphones  
@@ -531,7 +517,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    answer: a — Switch  
    explanation: Network edge devices refer to host systems, which can host applications like web browser. A switch can't operate as a host, but as a central device which can be used to manage network communication.
 
-16. **Which network topology requires a central controller or hub?** *[nipu bhai mcq 489]*  
+16. **Which network topology requires a central controller or hub?** *[nipu bhai mcq 489], [nipu bhai mcq 441]*  
    (a) Ring  
    (b) Bus  
    (c) Star  
@@ -585,7 +571,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    answer: a — routers  
    explanation: Packet filtering firewalls are deployed on routers that help in connecting internal network worldwide via the internet.
 
-22. **Concurrent processes are processes that** *[nipu bhai mcq 545]*  
+22. **Concurrent processes are processes that** *[nipu bhai mcq 545], [nipu bhai mcq 590]*  
    (a) Do not overlap in time  
    (b) Overlap in time  
    (c) Are executed by a processor at the same time  
@@ -612,23 +598,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    answer: d — All of the above  
    explanation: Context switching can occur after I/O operations or when a CPU burst ends, as the OS may choose to switch processes based on scheduling needs.
 
-25. **Concurrent processes are processes that** *[nipu bhai mcq 590]*  
-   (a) Do not overlap in time  
-   (b) Overlap in time  
-   (c) Are executed by a processor at the same time  
-   (d) None of the above
-
-   answer: b — Overlap in time  
-   explanation: Concurrent processes are processes that share the CPU and memory. They do overlap in time while execution. At a time CPU entertain only one process but it can switch to other without completing it as a whole.
-
-## Networking Fundamentals & Terminology (22)
-
-
-
-
-
-
-
+## Networking Fundamentals & Terminology (24)
 
 1. **What is a computer network?** *[nipu bhai mcq 440]*  
    (a) A device used to display information on a computer screen  
@@ -684,16 +654,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    answer: c — Interconnection of wide area networks  
    explanation: The internet is a global network formed by connecting wide area networks (WANs), enabling worldwide communication and data sharing. Intranet: An Intranet is a private network that uses Internet technologies (like web browsers, servers, TCP/IP) but is restricted to an organization.
 
-7. **Which of this is not a network edge device?** *[nipu bhai mcq 441]*  
-   (a) PC  
-   (b) Smartphones  
-   (c) Servers  
-   (d) Switch
-
-   answer: d — Switch  
-   explanation: Network edge devices refer to host systems, which can host applications like web browser. A switch can't operate as a host, but as a central device which can be used to manage network communication.
-
-8. **A network which is constructed by using public wires to connect to a private network is called ________** *[nipu bhai mcq 442]*  
+7. **A network which is constructed by using public wires to connect to a private network is called ________** *[nipu bhai mcq 442]*  
    (a) Local Area Network  
    (b) Wide Area Network  
    (c) Personal Area Network  
@@ -702,7 +663,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    answer: d — Virtual Private Network  
    explanation: A VPN uses public wires (like the Internet) to create a secure connection to a private network. It ensures privacy, encryption, and secure access for remote users.
 
-9. **Protocols are** *[nipu bhai mcq 443]*  
+8. **Protocols are** *[nipu bhai mcq 443]*  
    (a) Agreements on how communication components and DTE's are to communicate.  
    (b) Logical communication channels used for transferring data.  
    (c) Physical communication channels used for transferring data.  
@@ -711,7 +672,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    answer: a — Agreements on how communication components and DTE's are to communicate.  
    explanation: Protocols is a set of rules. It is an agreement between the communicating parties on how communication should proceed. A protocol is a set of rules and conventions that define how devices communicate over a network. This includes: - How data is formatted - How data is transmitted and received - How errors are handled - How devices establish and terminate connections
 
-10. **The X.25 standard specifies a** *[nipu bhai mcq 471]*  
+9. **The X.25 standard specifies a** *[nipu bhai mcq 471]*  
    (a) Technique for dial access  
    (b) Technique for start-stop data  
    (c) Data bit rare  
@@ -720,7 +681,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    answer: d — DTE/DCE interface  
    explanation: X.25 is an interface between data terminal equipment (DTE) and data circuit-terminating equipment (DCE) for terminal operation in the packet mode on public data network.
 
-11. **When a collection of various computers appears as a single coherent system to its clients, what is this called?** *[nipu bhai mcq 487]*  
+10. **When a collection of various computers appears as a single coherent system to its clients, what is this called?** *[nipu bhai mcq 487]*  
    (a) mail system  
    (b) networking system  
    (c) computer network  
@@ -729,7 +690,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    answer: d — distributed system  
    explanation: A Computer network is defined as a collection of interconnected computers which uses a single technology for connection. A distributed system is also the same as computer network but the main difference is that the whole collection of computers appears to its users as a single coherent system. Example:- World wide web
 
-12. **What are nodes in a computer network?** *[nipu bhai mcq 487]*  
+11. **What are nodes in a computer network?** *[nipu bhai mcq 487]*  
    (a) the computer that routes the data  
    (b) the computer that terminates the data  
    (c) the computer that originates the data  
@@ -738,7 +699,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    answer: d — all of the mentioned  
    explanation: In a computer network, a node can be anything that is capable of sending data or receiving data or even routing the data to its destination. Routers, Computers and Smartphones are some examples of network nodes.
 
-13. **Which of the following is an application layer service?** *[nipu bhai mcq 491]*  
+12. **Which of the following is an application layer service?** *[nipu bhai mcq 491]*  
    (a) Network virtual terminal  
    (b) File transfer, access, and management  
    (c) Mail service  
@@ -747,7 +708,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    answer: d — All of the mentioned  
    explanation: The services provided by the application layer are network virtual terminal, file transfer, access and management, mail services, directory services, various file and data operations.
 
-14. **Who coined the term "cyberspace"?** *[nipu bhai mcq 506]*  
+13. **Who coined the term "cyberspace"?** *[nipu bhai mcq 506]*  
    (a) Andrew Tannenbaum  
    (b) Scott Fahlman  
    (c) William Gibson  
@@ -756,7 +717,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    answer: c — William Gibson  
    explanation: In the year 1982, an American–Canadian fiction pioneer cum writer, William Gibson explored the different streams of technologies and coined the term "cyberspace". The term defines interconnected technologies that help in sharing information, interact with digital devices, storage and digital entertainment, computer and network security and stuff related to information technology.
 
-15. **The amateur or newbie in the field of hacking who don't have many skills about coding and in-depth working of security and hacking tools are called ________** *[nipu bhai mcq 506]*  
+14. **The amateur or newbie in the field of hacking who don't have many skills about coding and in-depth working of security and hacking tools are called ________** *[nipu bhai mcq 506]*  
    (a) Sponsored Hackers  
    (b) Hactivists  
    (c) Script Kiddies  
@@ -765,7 +726,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    answer: c — Script Kiddies  
    explanation: Script Kiddies are new to hacking and at the same time do not have many interests in developing coding skills or find bugs of their own in systems; rather they prefer downloading of available tools (developed by elite hackers) and use them to break any system or network. They just try to gain attention of their friend circles.
 
-16. **Transit time and response time measure the ______ of a network** *[nipu bhai mcq 515]*  
+15. **Transit time and response time measure the ______ of a network** *[nipu bhai mcq 515]*  
    (a) Performance  
    (b) Reliability  
    (c) Security  
@@ -774,7 +735,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    answer: a — Performance  
    explanation: Transit time and response time say how fast the network does its work, so they measure performance. Reliability concerns failure, and security concerns protection.
 
-17. **Network failure is primarily a ______ issue.** *[nipu bhai mcq 515]*  
+16. **Network failure is primarily a ______ issue.** *[nipu bhai mcq 515]*  
    (a) Performance  
    (b) Reliability  
    (c) Security  
@@ -783,7 +744,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    answer: b — Reliability  
    explanation: A network going down is a reliability problem: reliability is measured by how often it fails, how long it takes to recover and how robust it is against disaster.
 
-18. **______ is a network reliability issue.** *[nipu bhai mcq 515]*  
+17. **______ is a network reliability issue.** *[nipu bhai mcq 515]*  
    (a) The number of users  
    (b) The type of transmission medium  
    (c) The frequency of failure  
@@ -792,7 +753,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    answer: c — The frequency of failure  
    explanation: How often the network fails is a reliability measure. The number of users and the medium affect performance, and unauthorized access is a security issue.
 
-19. **Which of the following deals with network intrusion detection and real-time traffic analysis?** *[nipu bhai mcq 533]*  
+18. **Which of the following deals with network intrusion detection and real-time traffic analysis?** *[nipu bhai mcq 533]*  
    (a) John the Ripper  
    (b) L0phtCrack  
    (c) Snort  
@@ -801,7 +762,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    answer: c — Snort  
    explanation: Snort is a network intrusion detecting application that deals with real-time traffic analysis. As the rules are set and kept updated, they help in matching patterns against known patterns and protect your network.
 
-20. **I/O-bound process spends more time in:** *[nipu bhai mcq 586]*  
+19. **I/O-bound process spends more time in:** *[nipu bhai mcq 586]*  
    (a) CPU  
    (b) I/O  
    (c) RAM  
@@ -810,7 +771,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    answer: b — I/O  
    explanation: I/O-bound processes frequently wait for I/O operations to complete, meaning they spend more time interacting with devices like disks or network interfaces.
 
-21. **Which of the following is a feature of a distributed system?** *[nipu bhai mcq 588]*  
+20. **Which of the following is a feature of a distributed system?** *[nipu bhai mcq 588]*  
    (a) Single control of all resources  
    (b) Processes share memory space  
    (c) Multiple independent systems coordinate together  
@@ -819,7 +780,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    answer: c — Multiple independent systems coordinate together  
    explanation: A distributed system involves multiple independent systems that coordinate their activities, share resources, and communicate over a network.
 
-22. **What is the advantage of caching in remote file access?** *[nipu bhai mcq 590]*  
+21. **What is the advantage of caching in remote file access?** *[nipu bhai mcq 590]*  
    (a) Reduced network traffic by retaining recently accessed disk blocks  
    (b) Faster network access  
    (c) Copies of data creates backup automatically  
@@ -828,14 +789,34 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    answer: a — Reduced network traffic by retaining recently accessed disk blocks  
    explanation: Caching in remote file access keeps recently read data on the client, so repeat reads are served locally and network traffic drops.
 
+22. **Which is considered the branch of Artificial Intelligence?** *[nipu bhai mcq 689]*  
+   (a) Cyber Forensics  
+   (b) Machine Learning  
+   (c) Network Design  
+   (d) Full-stack Developer
+
+   answer: b — Machine Learning  
+   explanation: Machine Learning is a core branch of AI that enables systems to learn from data and improve their performance without being explicitly programmed.It is widely used in prediction, classification, and pattern recognition.
+
+23. **Which of the following best describes a Convolutional Neural Network (CNN)?** *[nipu bhai mcq 694]*  
+   (a) Processes sequential data  
+   (b) Automatically extracts hierarchical features from grid-like data  
+   (c) Learns by trial and error using rewards  
+   (d) Performs clustering
+
+   answer: b — Automatically extracts hierarchical features from grid-like data  
+   explanation: CNNs are specialized for image/video data and automatically learn hierarchical patterns.
+
+24. **The activation function ReLU in CNN is used to:** *[nipu bhai mcq 694]*  
+   (a) Reduce input dimensions  
+   (b) Introduce non-linearity  
+   (c) Generate synthetic data  
+   (d) Perform clustering
+
+   answer: b — Introduce non-linearity  
+   explanation: ReLU introduces non-linearity so the network can model complex patterns.
+
 ## LAN Technologies & Media Access (20)
-
-
-
-
-
-
-
 
 1. **Which one of the following is not a class of LAN** *[nipu bhai mcq 442]*  
    (a) Broadband  
@@ -1019,13 +1000,6 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
 
 ## Application Layer Protocols (14)
 
-
-
-
-
-
-
-
 1. **Which of the following protocol is used for transferring electronic mail messages from one machine to another?** *[nipu bhai mcq 448]*  
    (a) FTP  
    (b) SNMP  
@@ -1080,7 +1054,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    answer: c — DNS query, TCP SYN, HTTP GET request  
    explanation: A freshly restarted host knows nothing, so it must first resolve the server name with a DNS query, then open the connection with a TCP SYN, and only then can it send the HTTP GET request.
 
-7. **Which of the following is/are true?** *[nipu bhai mcq 478]*  
+7. **Which of the following is/are true?** *[nipu bhai mcq 478], [nipu bhai mcq 467]*  
    (a) ARP Protocol is use to find MAC address corresponding to IP address of Host.  
    (b) The exist dedicated RARP server for Every host.  
    (c) DHCP Protocol use only one centralized DHCP Server  
@@ -1153,13 +1127,6 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    explanation: SNMP is a management protocol in which a few manager stations control a set of agents using the TCP/IP protocol suite. SNMP stands for Simple Network Management Protocol.
 
 ## Multiplexing & Data Rate (12)
-
-
-
-
-
-
-
 
 1. **FDM devices can operate** *[nipu bhai mcq 455]*  
    (a) On multipoint analog data channels  
@@ -1271,13 +1238,6 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
 
 ## Data Link Layer & Flow Control (9)
 
-
-
-
-
-
-
-
 1. **Which of the following tasks is not done by data link layer?** *[nipu bhai mcq 453]*  
    (a) framing  
    (b) error control  
@@ -1359,14 +1319,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    answer: b — 125  
    explanation: In sliding window protocol (stop and wait): Average number of transmission of single packet = (1 / (1 – P)) (where P = probability of packet error) So for 100 packets = 100 × (1 / (1 – 0.2)) = 100 × (1 / 0.8) = 125
 
-## Routing Protocols (9)
-
-
-
-
-
-
-
+## Routing Protocols (8)
 
 1. **Adaptive or dynamic directory used in packet routing changes** *[nipu bhai mcq 457]*  
    (a) Within each user session  
@@ -1377,16 +1330,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    answer: a — Within each user session  
    explanation: Dynamic directory used in packet routing changes within each user session.
 
-2. **Which of the following is/are true?** *[nipu bhai mcq 467]*  
-   (a) OSPF Protocol is use to implement distance vector routing algorithm.  
-   (b) RIP Protocol is use to implement distance vector routing algorithm.  
-   (c) OSPF Protocol is use to implement link state routing algorithm.  
-   (d) RIP protocol is use to implement Link State Routing algorithm.
-
-   answer: b, c  
-   explanation: RIP is a distance vector protocol and OSPF is a link state protocol, so (b) and (c) are the true pair. Statements (a) and (d) swap the two.
-
-3. **The main characteristic of routing algorithm is the following:** *[nipu bhai mcq 467]*  
+2. **The main characteristic of routing algorithm is the following:** *[nipu bhai mcq 467]*  
    (a) The algorithm should produce results in a stable manner in varying traffic conditions.  
    (b) The algorithm must be fair in selecting routes.  
    (c) The algorithm must be able to cope with changes in topology.  
@@ -1395,7 +1339,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    answer: d — All of these  
    explanation: Routing algorithm: (i) Produce results in a stable manner in varying traffic conditions. (ii) It is fair in selecting routes for communication. (iii) The changes in the topology are well adjusged (iv) Correctness and Simplicity: The algorithm must produce valid and loop-free routes
 
-4. **RIP is** *[nipu bhai mcq 468]*  
+3. **RIP is** *[nipu bhai mcq 468]*  
    (a) Protocol used for transmission of IP datagram across a serial line  
    (b) Resource information protocol  
    (c) Protocol used to exchange information between the routers  
@@ -1404,7 +1348,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    answer: c — Protocol used to exchange information between the routers  
    explanation: Routing Information Protocol (RIP) is a routing protocol based on the distance vector algorithm. In this each router periodically shares its knowledge about the entire network with its neighbors.
 
-5. **Count to infinity is a problem associated with** *[nipu bhai mcq 473]*  
+4. **Count to infinity is a problem associated with** *[nipu bhai mcq 473]*  
    (a) link state routing protocol  
    (b) distance vector routing protocol  
    (c) DNS while resolving host name  
@@ -1413,7 +1357,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    answer: b — distance vector routing protocol  
    explanation: In distance vector routing the count-to-infinity problem happens when a router is unable to reach an adjoining network. A second router hop away from the first router, thinks that the unreachable network is 2 hops away. Meanwhile, the first router then updates records to say it is 3 hops away from the unreachable network based on the fact it is hop from the second router, which says it is hops from the unreachable network. The routers continue incrementing their hop count until the maximum (15), "infinity" is reached
 
-6. **Which OSPF show command describes a list of OSPF adjacencies?** *[nipu bhai mcq 490]*  
+5. **Which OSPF show command describes a list of OSPF adjacencies?** *[nipu bhai mcq 490]*  
    (a) Show ip ospf interface  
    (b) Show ip ospf  
    (c) Show ip route  
@@ -1422,7 +1366,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    answer: d — Show ip ospf neighbor  
    explanation: The "Show ip ospf neighbor" command is the OSPF show command that can describe a list of OSPF adjacencies i.e. the list of adjacent nodes or neighbors. The router will only communicate with its neighbors directly.
 
-7. **The outcome of Dijkstra's calculation is used to populate the ________** *[nipu bhai mcq 493]*  
+6. **The outcome of Dijkstra's calculation is used to populate the ________** *[nipu bhai mcq 493]*  
    (a) Topology table  
    (b) Routing table  
    (c) Neighbor table  
@@ -1431,7 +1375,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    answer: b — Routing table  
    explanation: The outcome of Djikstra's calculation is the main source of entries in the routing table as it is the algorithm that is used to find the shortest path in OSPF. The calculations are done after receiving every new LSU.
 
-8. **Which protocol gives a full route table update every 30 seconds?** *[nipu bhai mcq 493]*  
+7. **Which protocol gives a full route table update every 30 seconds?** *[nipu bhai mcq 493]*  
    (a) IEGRP  
    (b) RIP  
    (c) ICMP  
@@ -1440,7 +1384,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    answer: b — RIP  
    explanation: RIP gives a full route table update every 30 seconds. The broadcasted routing table can be used by other routers to find the shortest path among the network devices.
 
-9. **Which of the following is an advantage of the link state routing?** *[nipu bhai mcq 494]*  
+8. **Which of the following is an advantage of the link state routing?** *[nipu bhai mcq 494]*  
    (a) Uses more memory  
    (b) Flood of advertisements  
    (c) Less routing loops  
@@ -1450,12 +1394,6 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    explanation: Link state routing causes less loops when compared to distance vector routing. It is because, complete topology information will be there at each router and this information prevents misunderstandings which leads to loops.
 
 ## Network Types & Topology (8)
-
-
-
-
-
-
 
 1. **A network that requires human intervention to route signals is called a** *[nipu bhai mcq 475]*  
    (a) Bus network  
@@ -1531,12 +1469,6 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
 
 ## Wireless & Mobile Communication (8)
 
-
-
-
-
-
-
 1. **What frequency range is used for microwave communications, satellite and radar?** *[nipu bhai mcq 476]*  
    (a) Low Frequency: 30 kHz to 300 kHz  
    (b) Medium Frequency: 300 kHz to 3 MHz  
@@ -1611,12 +1543,6 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
 
 ## Subnetting & IP Addressing (7)
 
-
-
-
-
-
-
 1. **IP address can be used to specify a broadcast and map to hardware broadcast if available. By conversion broadcast address has hosted all bits** *[nipu bhai mcq 466]*  
    (a) 0  
    (b) 1  
@@ -1680,77 +1606,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    answer: c — websites  
    explanation: Enumeration by cyber-attackers is also feasible via websites since attackers target websites in order to obtain the victim's or target user's IP address.
 
-## Switching Techniques (6)
-
-
-
-
-
-
-
-
-1. **Communication via circuit switching involves three phases which are:** *[nipu bhai mcq 454]*  
-   (a) Circuit establishment, data transfer, circuit disconnect.  
-   (b) Circuit establishment, data compression, circuit disconnect.  
-   (c) Data transfer, data compression, circuit disconnect.  
-   (d) Circuit establishment, data compression.
-
-   answer: a — Circuit establishment, data transfer, circuit disconnect.  
-   explanation: Circuit switching involves connection establishment data transfer and connection release as three phases in communication
-
-2. **A packet-switching network** *[nipu bhai mcq 465]*  
-   (a) Is free  
-   (b) Can reduce the cost of using an information utility  
-   (c) Allows communications channels to be shared among more than one user  
-   (d) Both (b) and (c)
-
-   answer: d — Both (b) and (c)  
-   explanation: Packet-switching network reduce cost using an information utility and allow communication channels to be shared among more than one user.
-
-3. **Which one of the following statements is FALSE?** *[nipu bhai mcq 467]*  
-   (a) Packet switching leads to better utilization of bandwidth resources than circuit switching  
-   (b) Packet switching results in less variation in delay than circuit switching  
-   (c) Packet switching requires more per-packet processing than circuit switching  
-   (d) Packet switching can lead to reordering unlike in circuit switching
-
-   answer: b — Packet switching results in less variation in delay than circuit switching  
-   explanation: Circuit switching has 3 phase: connection establishment, Data transfer and tear down, while packet switching has only one phase data transfer based on routing. - Circuit switching has less variation in packets than packet switching. - Circuit switching send packet in order, while packet switching send out of order, so reordering needs in packet switching. - In packet switching no resource reservation needed while circuit switching has resource reservation so packet switching leads to better utilization of resources i.e. bandwidth. - In circuit switching no packet processing needed at intermediate path routers while in packet switching needed. So, packet switching require more packet processing time than circuit switching.
-
-4. **What does each packet contain in a virtual circuit network?** *[nipu bhai mcq 489]*  
-   (a) only source address  
-   (b) only destination address  
-   (c) full source and destination address  
-   (d) a short VC number
-
-   answer: d — a short VC number  
-   explanation: A short VC number also called as VCID (virtual circuit identifier) is a type of identifier which is used to distinguish between several virtual circuits in a connection oriented circuit switched network. Each virtual circuit is used to transfer data over a larger packet switched network.
-
-5. **In a packet switching network, if the message size is 48 bytes and each packet contains a header of 3 bytes. If 24 packets are required to transmit the message, the packet size is ________** *[nipu bhai mcq 489]*  
-   (a) 2 bytes  
-   (b) 1 byte  
-   (c) 4 bytes  
-   (d) 5 bytes
-
-   answer: d — 5 bytes  
-   explanation: Each packet carries 3 bytes of header, so if 24 packets move a 48-byte message, each one carries 48/24 = 2 bytes of data. Packet size = 3 + 2 = 5 bytes.
-
-6. **Which of the following statements is False?** *[nipu bhai mcq 493]*  
-   (a) Packet switching leads to better utilization of bandwidth resources than circuit switching.  
-   (b) Packet switching results in less variation in the delay than circuit switching.  
-   (c) Packet switching sender and receiver can use any bit rate, format or framing method unlike circuit switching.  
-   (d) Packet switching can lead to reordering unlike circuit switching.
-
-   answer: b — Packet switching results in less variation in the delay than circuit switching.  
-   explanation: Circuit switching has 3 phase: connection establishment, Data transfer and tear down, while packet switching has only one phase data transfer based on routing, Circuit switching has less variation in packets than packet switching. Circuit switching send packet in order, while packet switching send out of order, so reordering needs in packet switching. In packet switching no resource reservation needed while circuit switching has resource reservation socket switching leads to better utilization of resources i.e. bandwidth. In circuit switching no packet processing needed at intermediate path routers while in packet switching needed. So, packet switching requires more packet processing time than circuit switching. Packet Switching: Packet switching is a digital network transmission method that breaks data into small packets, which are then transmitted individually over the network. Each packet contains the necessary information for the network to route it to the destination. Packet switching results in less variation in delay than circuit switching. - This statement is false. In packet switching, the delay can vary depending on the network congestion, routing algorithms, and the processing time for each packet. The delay can also be affected by factors like packet loss and retransmissions in case of network errors. In circuit switching, the dedicated path ensures a constant delay throughout the communication.
-
 ## Error Detection & Correction (6)
-
-
-
-
-
-
-
 
 1. **In CRC if the data unit is 100111001 and the divisor is 1011 then what is dividend at the receiver?** *[nipu bhai mcq 452]*  
    (a) 100111001101  
@@ -1806,14 +1662,54 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    answer: a — Syntactic errors  
    explanation: Minimum harming distance method is used to connects the syntactic errors.
 
+## Switching Techniques (5)
+
+1. **Communication via circuit switching involves three phases which are:** *[nipu bhai mcq 454]*  
+   (a) Circuit establishment, data transfer, circuit disconnect.  
+   (b) Circuit establishment, data compression, circuit disconnect.  
+   (c) Data transfer, data compression, circuit disconnect.  
+   (d) Circuit establishment, data compression.
+
+   answer: a — Circuit establishment, data transfer, circuit disconnect.  
+   explanation: Circuit switching involves connection establishment data transfer and connection release as three phases in communication
+
+2. **A packet-switching network** *[nipu bhai mcq 465]*  
+   (a) Is free  
+   (b) Can reduce the cost of using an information utility  
+   (c) Allows communications channels to be shared among more than one user  
+   (d) Both (b) and (c)
+
+   answer: d — Both (b) and (c)  
+   explanation: Packet-switching network reduce cost using an information utility and allow communication channels to be shared among more than one user.
+
+3. **What does each packet contain in a virtual circuit network?** *[nipu bhai mcq 489]*  
+   (a) only source address  
+   (b) only destination address  
+   (c) full source and destination address  
+   (d) a short VC number
+
+   answer: d — a short VC number  
+   explanation: A short VC number also called as VCID (virtual circuit identifier) is a type of identifier which is used to distinguish between several virtual circuits in a connection oriented circuit switched network. Each virtual circuit is used to transfer data over a larger packet switched network.
+
+4. **In a packet switching network, if the message size is 48 bytes and each packet contains a header of 3 bytes. If 24 packets are required to transmit the message, the packet size is ________** *[nipu bhai mcq 489]*  
+   (a) 2 bytes  
+   (b) 1 byte  
+   (c) 4 bytes  
+   (d) 5 bytes
+
+   answer: d — 5 bytes  
+   explanation: Each packet carries 3 bytes of header, so if 24 packets move a 48-byte message, each one carries 48/24 = 2 bytes of data. Packet size = 3 + 2 = 5 bytes.
+
+5. **Which of the following statements is False?** *[nipu bhai mcq 493]*  
+   (a) Packet switching leads to better utilization of bandwidth resources than circuit switching.  
+   (b) Packet switching results in less variation in the delay than circuit switching.  
+   (c) Packet switching sender and receiver can use any bit rate, format or framing method unlike circuit switching.  
+   (d) Packet switching can lead to reordering unlike circuit switching.
+
+   answer: b — Packet switching results in less variation in the delay than circuit switching.  
+   explanation: Circuit switching has 3 phase: connection establishment, Data transfer and tear down, while packet switching has only one phase data transfer based on routing, Circuit switching has less variation in packets than packet switching. Circuit switching send packet in order, while packet switching send out of order, so reordering needs in packet switching. In packet switching no resource reservation needed while circuit switching has resource reservation socket switching leads to better utilization of resources i.e. bandwidth. In circuit switching no packet processing needed at intermediate path routers while in packet switching needed. So, packet switching requires more packet processing time than circuit switching. Packet Switching: Packet switching is a digital network transmission method that breaks data into small packets, which are then transmitted individually over the network. Each packet contains the necessary information for the network to route it to the destination. Packet switching results in less variation in delay than circuit switching. - This statement is false. In packet switching, the delay can vary depending on the network congestion, routing algorithms, and the processing time for each packet. The delay can also be affected by factors like packet loss and retransmissions in case of network errors. In circuit switching, the dedicated path ensures a constant delay throughout the communication.
+
 ## Data Transmission & Modes (5)
-
-
-
-
-
-
-
 
 1. **Which of the following isn't a type of transmission mode?** *[nipu bhai mcq 442]*  
    (a) physical  
@@ -1862,13 +1758,6 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
 
 ## Physical Layer & Transmission Media (3)
 
-
-
-
-
-
-
-
 1. **Manchester code is a** *[nipu bhai mcq 456]*  
    (a) Non-return to zero code  
    (b) Polar code  
@@ -1896,14 +1785,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    answer: a — 10^6 to 10^8 Hz  
    explanation: The frequency range of coaxial cable = 10^6 Hz to 10^8 Hz
 
-## Network Topologies (2)
-
-
-
-
-
-
-
+## Network Topologies (1)
 
 1. **The topology with highest reliability is** *[nipu bhai mcq 441]*  
    (a) Bus topology  
@@ -1913,12 +1795,3 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
 
    answer: d — Mesh topology  
    explanation: In a Mesh Topology, every device has a dedicated point-to-point link to every other device, i.e. the link carries traffic between only the two devices it connects. For this reason the communication between two links is reliable.
-
-2. **Which network topology requires a central controller or hub?** *[nipu bhai mcq 441]*  
-   (a) Ring  
-   (b) Bus  
-   (c) Star  
-   (d) Mesh
-
-   answer: c — Star  
-   explanation: In star topology, no computer is connected to another computer directly but all the computers are connected to a central hub. Every message sent from a source computer goes through the hub and the hub then forwards the message only to the intended destination computer

@@ -1,9 +1,9 @@
 <!-- TOC START -->
-**Table of Contents** — 3 subtopics · 23 questions
+**Table of Contents** — 3 subtopics · 24 questions
 
 MCQ **practice questions** for **Database**, transcribed from the Nipu bhai book - with answers and explanations. These came from no real exam, so under RULE 1c they belong in `practice mcq questions/` once reviewed and are never counted in the previous-year count reports.
 
-- [DBMS Concepts & Architecture (15)](#dbms-concepts--architecture-15)
+- [DBMS Concepts & Architecture (16)](#dbms-concepts--architecture-16)
 - [SQL Commands & Queries (6)](#sql-commands--queries-6)
 - [Normalization (2)](#normalization-2)
 
@@ -11,7 +11,8 @@ MCQ **practice questions** for **Database**, transcribed from the Nipu bhai book
 
 ---
 
-## DBMS Concepts & Architecture (15)
+## DBMS Concepts & Architecture (16)
+
 
 
 
@@ -173,7 +174,17 @@ MCQ **practice questions** for **Database**, transcribed from the Nipu bhai book
    answer: a — Terminal table  
    explanation: Terminal table is permanent database that has an entry for each terminal symbol.
 
+16. **____ is not an application of AI.** *[nipu bhai mcq 690]*  
+   (a) Database Management System  
+   (b) Digital Assistants  
+   (c) Natural Language Processing  
+   (d) Computer Vision
+
+   answer: a — Database Management System  
+   explanation: DBMS is a traditional software system for managing dat(a) Digital assistants, NLP, and computer vision are direct applications of AI.
+
 ## SQL Commands & Queries (6)
+
 
 
 
@@ -241,6 +252,7 @@ MCQ **practice questions** for **Database**, transcribed from the Nipu bhai book
    explanation: To specify a particular segment, 5 bits are required (since 2^5 = 32). Having selected a segment, to select a particular byte one needs 10 bits (since 2^10 1K byte). So, totally 5 + 10 = 15 bits are needed.
 
 ## Normalization (2)
+
 
 
 

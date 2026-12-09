@@ -1,11 +1,11 @@
 <!-- TOC START -->
-**Table of Contents** — 6 subtopics · 33 questions
+**Table of Contents** — 6 subtopics · 25 questions
 
 MCQ **previous-year questions** for **Operating System**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
-- [Process Management & Scheduling (14)](#process-management--scheduling-14)
-- [Virtual Memory & Paging (9)](#virtual-memory--paging-9)
-- [Process Synchronization (4)](#process-synchronization-4)
+- [Process Management & Scheduling (9)](#process-management--scheduling-9)
+- [Virtual Memory & Paging (7)](#virtual-memory--paging-7)
+- [Process Synchronization (3)](#process-synchronization-3)
 - [Linux/UNIX Commands & Administration (3)](#linuxunix-commands--administration-3)
 - [OS Concepts & Multiprogramming (2)](#os-concepts--multiprogramming-2)
 - [Deadlock (1)](#deadlock-1)
@@ -14,10 +14,9 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
 
 ---
 
-## Process Management & Scheduling (14)
+## Process Management & Scheduling (9)
 
-
-1. **------ is a non-preemptive algorithm.** *[49th Special BCS nipu bhai mcq 551]*  
+1. **------ is a non-preemptive algorithm.** *[49th Special BCS nipu bhai mcq 551], [49th Special BCS nipu bhai mcq 582]*  
    (a) FCFS  
    (b) Round Robin  
    (c) Shortest Remaining Time  
@@ -26,7 +25,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: a — FCFS  
    explanation: FCFS is non-preemptive: once a process gets the CPU it keeps it until its burst is over. Round Robin preempts at the end of each quantum and Shortest Remaining Time preempts whenever a shorter job arrives.
 
-2. **Which scheduling algorithm gives minimum average waiting time** *[Officer (IT) 2026 nipu bhai mcq 551]*  
+2. **Which scheduling algorithm gives minimum average waiting time** *[Officer (IT) 2026 nipu bhai mcq 551], [Officer (IT) 2026 nipu bhai mcq 581]*  
    (a) FCFS  
    (b) Round Robin  
    (c) SJF  
@@ -35,7 +34,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: c — SJF  
    explanation: Shortest Job First gives the minimum average waiting time, because running the short jobs first keeps the queue behind them from piling up. FCFS suffers the convoy effect and Round Robin adds switching overhead.
 
-3. **Which one of these is NOT shared by the same process's threads?** *[Officer (IT) 2026 nipu bhai mcq 552]*  
+3. **Which one of these is NOT shared by the same process's threads?** *[Officer (IT) 2026 nipu bhai mcq 552], [Officer (IT) 2026 nipu bhai mcq 581]*  
    (a) Address Space  
    (b) Stack  
    (c) Message Queue  
@@ -62,7 +61,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: a — Old  
    explanation: 'Old' is not a process state. The real states recorded in the PCB are new, ready, running, waiting and terminated.
 
-6. **Spooling is generally used for:** *[49th Special BCS nipu bhai mcq 580]*  
+6. **Spooling is generally used for:** *[49th Special BCS nipu bhai mcq 580], [49th Special BCS nipu bhai mcq 582]*  
    (a) CPU scheduling  
    (b) deadlock detection  
    (c) printer management  
@@ -71,7 +70,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: c — printer management  
    explanation: Spooling holds jobs in a disk queue so a slow device can take them one at a time, which is exactly how printer management works.
 
-7. **A zombie process in Unix is:** *[49th Special BCS nipu bhai mcq 580]*  
+7. **A zombie process in Unix is:** *[49th Special BCS nipu bhai mcq 580], [49th Special BCS nipu bhai mcq 582]*  
    (a) a process whose parent has not acknowledged its exit status  
    (b) a process waiting for I/O  
    (c) a process stuck in deadlock  
@@ -80,25 +79,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: a — a process whose parent has not acknowledged its exit status  
    explanation: A zombie is a process that has finished but whose parent has not yet collected its exit status with wait(), so the entry stays in the process table holding only that status.
 
-8. **Which one of these is NOT shared by the same process's threads?** *[Officer (IT) 2026 nipu bhai mcq 581]*  
-   (a) Address Space  
-   (b) Stack  
-   (c) Message Queue  
-   (d) File Descriptor Table
-
-   answer: b — Stack  
-   explanation: Threads of the same process share address space, files, etc., but each thread has its own stack.
-
-9. **Which scheduling algorithm gives minimum average waiting time** *[Officer (IT) 2026 nipu bhai mcq 581]*  
-   (a) FCFS  
-   (b) Round Robin  
-   (c) SJF  
-   (d) Priority
-
-   answer: c — SJF  
-   explanation: Shortest Job First gives the minimum average waiting time, because finishing the short bursts first keeps everyone behind them waiting less.
-
-10. **A real-time OS performs pre-emptive priority scheduling for tasks A and B, with A having higher priority. Which of the following is the action that the OS takes?** *[Senior Officer (IT) 2025 nipu bhai mcq 581]*  
+8. **A real-time OS performs pre-emptive priority scheduling for tasks A and B, with A having higher priority. Which of the following is the action that the OS takes?** *[Senior Officer (IT) 2025 nipu bhai mcq 581]*  
    (a) When A is launched during B's execution, B is put into a ready state and A executes.  
    (b) When A is launched during B's execution, B is put into a waiting state and A executes  
    (c) When B is launched during A's execution, A is put into a ready state and B executes.  
@@ -107,34 +88,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: a — When A is launched during B's execution, B is put into a ready state and A executes.  
    explanation: With pre-emptive priority scheduling and A the higher priority, launching A while B is running pre-empts B at once and A runs to completion first.
 
-11. **________ is a non-preemptive algorithm.** *[49th Special BCS nipu bhai mcq 582]*  
-   (a) FCFS  
-   (b) Round Robin  
-   (c) Shortest Remaining Time  
-   (d) None of the above
-
-   answer: a — FCFS  
-   explanation: FCFS is non-preemptive - a process keeps the CPU until its burst ends. Round Robin and Shortest Remaining Time both pre-empt.
-
-12. **Spooling is generally used for:** *[49th Special BCS nipu bhai mcq 582]*  
-   (a) CPU scheduling  
-   (b) deadlock detection  
-   (c) printer management  
-   (d) memory allocation
-
-   answer: c — printer management  
-   explanation: Spooling queues jobs on disk so a slow device can consume them in turn, which is how printing is managed.
-
-13. **A zombie process in Unix is:** *[49th Special BCS nipu bhai mcq 582]*  
-   (a) a process whose parent has not acknowledged its exit status  
-   (b) a process waiting for I/O  
-   (c) a process stuck in deadlock  
-   (d) a process in an infinite loop
-
-   answer: a — a process whose parent has not acknowledged its exit status  
-   explanation: A zombie process has finished executing but its parent has not yet acknowledged it with wait(), so its exit status still occupies a process table slot.
-
-14. **In UNIX, processes that have finished execution but have not yet had their status collected are known as-** *[Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 583]*  
+9. **In UNIX, processes that have finished execution but have not yet had their status collected are known as-** *[Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 583]*  
    (a) Sleeping processes  
    (b) Stopped processes  
    (c) Zombie processes  
@@ -143,10 +97,9 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: c — Zombie processes  
    explanation: In UNIX a process that has finished but whose exit status has not been collected is a zombie process.
 
-## Virtual Memory & Paging (9)
+## Virtual Memory & Paging (7)
 
-
-1. **________ uses disk space as an extension of RAM.** *[49th Special BCS nipu bhai mcq 569]*  
+1. **________ uses disk space as an extension of RAM.** *[49th Special BCS nipu bhai mcq 569], [49th Special BCS nipu bhai mcq 582]*  
    (a) Caching  
    (b) Virtual memory  
    (c) Spooling  
@@ -155,7 +108,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: b — Virtual memory  
    explanation: Virtual memory uses disk space as an extension of RAM: pages not currently needed are kept in a swap area on disk, so a program larger than physical memory can still run.
 
-2. **A page fault occurs when:** *[49th Special BCS nipu bhai mcq 570]*  
+2. **A page fault occurs when:** *[49th Special BCS nipu bhai mcq 570], [49th Special BCS nipu bhai mcq 582]*  
    (a) deadlock happens  
    (b) segmentation starts  
    (c) page is found in memory  
@@ -200,25 +153,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: c — processes spend more time swapping pages than executing instructions  
    explanation: Thrashing happens when processes spend more time swapping pages in and out than doing useful work, because each has too few frames to hold its working set.
 
-7. **________ uses disk space as an extension of RAM.** *[49th Special BCS nipu bhai mcq 582]*  
-   (a) Caching  
-   (b) Virtual memory  
-   (c) Spooling  
-   (d) Buffer
-
-   answer: b — Virtual memory  
-   explanation: Virtual memory uses disk space as an extension of RAM, keeping pages that are not needed right now in a swap area.
-
-8. **A page fault occurs when:** *[49th Special BCS nipu bhai mcq 582]*  
-   (a) deadlock happens  
-   (b) segmentation starts  
-   (c) page is found in memory  
-   (d) page is not found in memory
-
-   answer: d — page is not found in memory  
-   explanation: A page fault occurs when the referenced page is not present in physical memory, so the OS must bring it in from disk.
-
-9. **An increase in a computer's RAM leads to a typical improvement in performance because:** *[Combined Bank Officer (IT) 2024 nipu bhai mcq 583]*  
+7. **An increase in a computer's RAM leads to a typical improvement in performance because:** *[Combined Bank Officer (IT) 2024 nipu bhai mcq 583]*  
    (a) Virtual memory increases  
    (b) Fewer segmentation faults occur  
    (c) A larger RAM is faster  
@@ -227,10 +162,9 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: d — Fewer page faults occur  
    explanation: More RAM means more page frames per process, so the working set fits and fewer page faults occur. RAM is not faster just because it is larger.
 
-## Process Synchronization (4)
+## Process Synchronization (3)
 
-
-1. **If a process is executing in its critical section, then no other processes can be executing in their critical section. What is the condition called?** *[Officer (IT) 2026 nipu bhai mcq 564]*  
+1. **If a process is executing in its critical section, then no other processes can be executing in their critical section. What is the condition called?** *[Officer (IT) 2026 nipu bhai mcq 564], [Officer (IT) 2026 nipu bhai mcq 581]*  
    (a) mutual exclusion  
    (b) race condition  
    (c) critical condition  
@@ -239,16 +173,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: a — mutual exclusion  
    explanation: Allowing only one process inside its critical section at a time is mutual exclusion. A race condition is the bug that appears when mutual exclusion is missing.
 
-2. **If a process is executing in its critical section, then no other processes can be executing in their critical section. What is the condition called?** *[Officer (IT) 2026 nipu bhai mcq 581]*  
-   (a) mutual exclusion  
-   (b) race condition  
-   (c) critical condition  
-   (d) synchronous condition
-
-   answer: a — mutual exclusion  
-   explanation: Allowing only one process inside its critical section at a time is mutual exclusion; a race condition is what happens when that guarantee is missing.
-
-3. **A counting semaphore was initialized to 10. Then 6 wait operations and 4 signal operations were completed on this semaphore. The resulting value of the semaphore is** *[Combined Bank Officer (IT) 2024 nipu bhai mcq 583]*  
+2. **A counting semaphore was initialized to 10. Then 6 wait operations and 4 signal operations were completed on this semaphore. The resulting value of the semaphore is** *[Combined Bank Officer (IT) 2024 nipu bhai mcq 583]*  
    (a) 0  
    (b) 10  
    (c) 8  
@@ -257,7 +182,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: c — 8  
    explanation: A counting semaphore starting at 10 after 6 waits and 4 signals holds 10 - 6 + 4 = 8.
 
-4. **A critical section is a program segment—** *[Combined Bank Officer (IT) 2024 nipu bhai mcq 583]*  
+3. **A critical section is a program segment—** *[Combined Bank Officer (IT) 2024 nipu bhai mcq 583]*  
    (a) which should run in a certain specified amount of time  
    (b) which avoids deadlocks  
    (c) where shared resources are accessed  
@@ -296,8 +221,6 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    explanation: The book's key here is LINUX; with the RTLinux and PREEMPT_RT patches Linux is widely used for real-time systems, while general-purpose Windows is not.
 
 ## OS Concepts & Multiprogramming (2)
-
-
 
 1. **Which of the following is the most secure practice for protecting a computer system?** *[Officer (IT) 2026 nipu bhai mcq 526]*  
    (a) Share passwords with colleagues.  

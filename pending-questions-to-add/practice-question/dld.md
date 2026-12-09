@@ -1,18 +1,19 @@
 <!-- TOC START -->
-**Table of Contents** — 4 subtopics · 18 questions
+**Table of Contents** — 4 subtopics · 19 questions
 
 MCQ **practice questions** for **Digital Logic Design**, transcribed from the Nipu bhai book - with answers and explanations. These came from no real exam, so under RULE 1c they belong in `practice mcq questions/` once reviewed and are never counted in the previous-year count reports.
 
 - [Logic Gates & Universal Gates (12)](#logic-gates--universal-gates-12)
 - [Counters & Shift Registers (4)](#counters--shift-registers-4)
+- [Boolean Algebra & Simplification (2)](#boolean-algebra--simplification-2)
 - [Logic Families & Digital ICs (1)](#logic-families--digital-ics-1)
-- [Boolean Algebra & Simplification (1)](#boolean-algebra--simplification-1)
 
 <!-- TOC END -->
 
 ---
 
 ## Logic Gates & Universal Gates (12)
+
 
 
 
@@ -147,6 +148,7 @@ MCQ **practice questions** for **Digital Logic Design**, transcribed from the Ni
 
 
 
+
 1. **How many digits of the network user Address are known as the DNIC (Data Network Identification Code)?** *[nipu bhai mcq 468]*  
    (a) First three  
    (b) First four  
@@ -183,22 +185,8 @@ MCQ **practice questions** for **Digital Logic Design**, transcribed from the Ni
    answer: a — An instance of a program in execution  
    explanation: A process is a program that is currently being executed by the CPU. It includes: Program code (instructions) Current activity (program counter, registers) Memory space (stack, heap, data segment) Not to be confused with a program on disk, which is just a set of instructions waiting to be executed. Thread: A smaller unit of execution within a process, not the same as a process. Virus: Malicious software, unrelated to the definition of a process.
 
-## Logic Families & Digital ICs (1)
+## Boolean Algebra & Simplification (2)
 
-
-
-
-
-1. **During normal IP packet forwarding by routers which of the following packet fields are updated** *[nipu bhai mcq 468]*  
-   (a) IP header source address  
-   (b) IP header destination address  
-   (c) IP header TTL  
-   (d) IP header check sum
-
-   answer: c — IP header TTL  
-   explanation: During forwarding of an IP packet by routers, the packet fields namely IP header source address and IP header destination address remains same whereas check own and TTL are updated.
-
-## Boolean Algebra & Simplification (1)
 
 1. **The binary operation is defined as follows:** *[nipu bhai mcq 653]*  
    | P | Q | P → B |
@@ -216,3 +204,28 @@ MCQ **practice questions** for **Digital Logic Design**, transcribed from the Ni
 
    answer: b — P → ¬Q  
    explanation: The given table can be converted into boolean. function by adding minterms corresponding to true rows. | P | Q | P → Q | |---|---|---| | T | T | T | | T | F | T | | F | T | F | | F | F | T | Since there is only one false in the above truth table, we can represent the function P → Q more efficientely, in conjunctive normal form. Translates P → Q = P + Q′ (the max-term corresponding to the third row, where the function is false). Now, we can easily translate the choices into boolean algebra as follows: Choice (a) ¬ Q → ¬P = Q′ → P′ = Q′ + P Choice (b) P → ¬Q = P → Q′ = P + Q Choice (c) ¬P → Q = P′ → Q = P′ + Q′ Choice (d) ¬P → ¬Q = P′ → Q′ = P′ + Q As we can clearly see only choice (b) P → ¬ Q is equivalent to P + Q.
+
+2. **Which of the following option is suitable, if A is “10110110”, B is”11100000” and C is”10100000”?** *[nipu bhai mcq 661]*  
+   (a) C=A or B  
+   (b) C=~A  
+   (c) C=~B  
+   (d) C=A and B
+
+   answer: d — C=A and B  
+   explanation: Output of and is 1 when both other inputs are one.
+
+## Logic Families & Digital ICs (1)
+
+
+
+
+
+
+1. **During normal IP packet forwarding by routers which of the following packet fields are updated** *[nipu bhai mcq 468]*  
+   (a) IP header source address  
+   (b) IP header destination address  
+   (c) IP header TTL  
+   (d) IP header check sum
+
+   answer: c — IP header TTL  
+   explanation: During forwarding of an IP packet by routers, the packet fields namely IP header source address and IP header destination address remains same whereas check own and TTL are updated.

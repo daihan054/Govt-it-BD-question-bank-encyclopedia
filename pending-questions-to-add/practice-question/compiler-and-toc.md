@@ -1,9 +1,9 @@
 <!-- TOC START -->
-**Table of Contents** — 3 subtopics · 73 questions
+**Table of Contents** — 3 subtopics · 72 questions
 
 MCQ **practice questions** for **Compiler & Theory of Computation**, transcribed from the Nipu bhai book - with answers and explanations. These came from no real exam, so under RULE 1c they belong in `practice mcq questions/` once reviewed and are never counted in the previous-year count reports.
 
-- [Compiler Design (50)](#compiler-design-50)
+- [Compiler Design (49)](#compiler-design-49)
 - [Automata & Formal Languages (18)](#automata--formal-languages-18)
 - [General (5)](#general-5)
 
@@ -11,8 +11,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation**, transcribed
 
 ---
 
-## Compiler Design (50)
-
+## Compiler Design (49)
 
 1. **Lexical analysis is also known as:** *[nipu bhai mcq 610], [nipu bhai mcq 624]*  
    (a) Parsing  
@@ -307,7 +306,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation**, transcribed
    answer: c — The lexical analyzer  
    explanation: Lexical analysis is a phase of compiler in which a sequence of characters get converted into a group of tokens. A program or function which performs lexical analysis is called a lexical analyzer. So lexical analyzer checks every character of the source text.
 
-33. **Type checking is normally done during** *[nipu bhai mcq 619]*  
+33. **Type checking is normally done during** *[nipu bhai mcq 619], [nipu bhai mcq 621], [nipu bhai mcq 630], [nipu bhai mcq 632]*  
    (a) Lexical analysis  
    (b) Syntax analysis  
    (c) Syntax directed translation  
@@ -383,16 +382,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation**, transcribed
    answer: c — Canonical LR parser is more powerful than LALR parser.  
    explanation: The canonical LR parser is the most powerful parser that can recognize more grammars than other parsers.
 
-41. **Type checking is normally done during** *[nipu bhai mcq 621], [nipu bhai mcq 630], [nipu bhai mcq 632]*  
-   (a) Lexical analysis  
-   (b) Syntax analysis  
-   (c) Syntax directed translation  
-   (d) Code optimization
-
-   answer: c — Syntax directed translation  
-   explanation: Type checking is done during semantic analysis or syntax directed translation.
-
-42. **Aparer with the valid prefix property is and ageous because** *[nipu bhai mcq 622], [nipu bhai mcq 632]*  
+41. **Aparer with the valid prefix property is and ageous because** *[nipu bhai mcq 622], [nipu bhai mcq 632]*  
    (a) It detects error as soon as possible  
    (b) It detects errors as and when they occur  
    (c) It limits the amount of erroneous output next to the next phase.  
@@ -401,7 +391,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation**, transcribed
    answer: c — It limits the amount of erroneous output next to the next phase.  
    explanation: A parser with valid prefix property limits the amount of erroneous output passed to the next phase.
 
-43. **A shift-reduce parser carnes out the actions specified within braces immediately after reducing, with the corresponding rule of the grammar.** *[nipu bhai mcq 622], [nipu bhai mcq 632]*  
+42. **A shift-reduce parser carnes out the actions specified within braces immediately after reducing, with the corresponding rule of the grammar.** *[nipu bhai mcq 622], [nipu bhai mcq 632]*  
    S → xxW{print "1"}
    S → print "2"]
    W → Sz[print "3"]
@@ -415,7 +405,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation**, transcribed
    answer: c — 23131  
    explanation: S → xx W{print "1"} S → y{print "2"] W→ Sz{print "3"]
 
-44. **Consider the following C fragment:** *[nipu bhai mcq 623], [nipu bhai mcq 633]*  
+43. **Consider the following C fragment:** *[nipu bhai mcq 623], [nipu bhai mcq 633]*  
    for (int x = 0; x<= n ;x++)
    Which type of error detected by the compiler or the above code?
 
@@ -427,7 +417,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation**, transcribed
    answer: b — Syntactic error  
    explanation: Although the statement (fro) (int x = 0; → syntax error (x < = n); x++) → logical error Has both syntax and logical error But, it will result in syntax error.
 
-45. **Recursive decent parsing belongs to the class of** *[nipu bhai mcq 623], [nipu bhai mcq 633]*  
+44. **Recursive decent parsing belongs to the class of** *[nipu bhai mcq 623], [nipu bhai mcq 633]*  
    (a) Predictive parsing  
    (b) Top-down parsing  
    (d) None of the above
@@ -435,7 +425,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation**, transcribed
    answer: b — Top-down parsing  
    explanation: ![Parsing types](images/compiler-p623-q81-parsing-types.jpg)
 
-46. **The bottom-up parsing method is also called** *[nipu bhai mcq 623], [nipu bhai mcq 633]*  
+45. **The bottom-up parsing method is also called** *[nipu bhai mcq 623], [nipu bhai mcq 633]*  
    (a) Recursive descent parsing  
    (b) Shiftreduce parsing  
    (c) Predictive parsing  
@@ -444,7 +434,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation**, transcribed
    answer: b — Shiftreduce parsing  
    explanation: The bottom up parsing method is also called shift reduce parsing.
 
-47. **The top-down parsing method is also called** *[nipu bhai mcq 623], [nipu bhai mcq 633]*  
+46. **The top-down parsing method is also called** *[nipu bhai mcq 623], [nipu bhai mcq 633]*  
    (a) Recursive descent parsing  
    (b) Shift reduce parsing  
    (c) Operator precedence parsing  
@@ -453,7 +443,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation**, transcribed
    answer: a — Recursive descent parsing  
    explanation: The top-down parsing method is also called as recursive descent parsing.
 
-48. **The parsing technique that avoids backtracking is** *[nipu bhai mcq 623], [nipu bhai mcq 633]*  
+47. **The parsing technique that avoids backtracking is** *[nipu bhai mcq 623], [nipu bhai mcq 633]*  
    (a) Top-down parsing  
    (c) Predictive parsing  
    (d) Recursive-descent parsing
@@ -461,7 +451,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation**, transcribed
    answer: a — Top-down parsing  
    explanation: The predictive parser i.e. LL(1) parser are avoid back tracking.
 
-49. **A ________ is a string of characters which form a syntactic unit.** *[nipu bhai mcq 633]*  
+48. **A ________ is a string of characters which form a syntactic unit.** *[nipu bhai mcq 633]*  
    (a) Lexeme  
    (b) Lex  
    (c) Lexeme & Lex  
@@ -470,7 +460,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation**, transcribed
    answer: a — Lexeme  
    explanation: A lexeme is the actual string of characters in the source program that forms one syntactic unit, for example the characters c-o-u-n-t or 3-1-4. The scanner reads a lexeme and reports it as a token (the token is the category, the lexeme is the concrete text). Lex is a tool used to generate scanners, not a piece of the source text.
 
-50. **Which parsing method constructs the parse tree from the root towards the leaves?** *[nipu bhai mcq 634]*  
+49. **Which parsing method constructs the parse tree from the root towards the leaves?** *[nipu bhai mcq 634]*  
    (a) Bottom-up parsing  
    (b) Top-down parsing  
    (c) Shift-reduce parsing  
@@ -480,7 +470,6 @@ MCQ **practice questions** for **Compiler & Theory of Computation**, transcribed
    explanation: Top-down parsing starts at the start symbol (the root of the parse tree) and expands productions downward until it reaches the terminals at the leaves — recursive descent and LL(1) parsing work this way. Bottom-up methods such as shift-reduce and operator-precedence parsing do the opposite: they begin with the input tokens at the leaves and reduce upward to the root.
 
 ## Automata & Formal Languages (18)
-
 
 1. **A lexical analyzer uses which of the following techniques to recognize tokens?** *[nipu bhai mcq 610], [nipu bhai mcq 624]*  
    (a) Context-free grammar  
@@ -651,9 +640,6 @@ MCQ **practice questions** for **Compiler & Theory of Computation**, transcribed
    explanation: It gives any number of a's.
 
 ## General (5)
-
-
-
 
 1. **Identify one of the following which need not be part of operating system?** *[nipu bhai mcq 551]*  
    (a) CPU scheduling  
