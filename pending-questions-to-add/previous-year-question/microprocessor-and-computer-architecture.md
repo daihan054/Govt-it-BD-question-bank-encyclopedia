@@ -1,21 +1,23 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 18 questions
+**Table of Contents** — 8 subtopics · 26 questions
 
 MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
-- [Memory Hierarchy (6)](#memory-hierarchy-6)
+- [Memory Hierarchy (7)](#memory-hierarchy-7)
 - [RAID & Storage Architecture (4)](#raid--storage-architecture-4)
-- [Intel 8085 & 8086 Microprocessors (3)](#intel-8085--8086-microprocessors-3)
-- [Interrupts & I/O (2)](#interrupts--io-2)
+- [Intel 8085 & 8086 Microprocessors (4)](#intel-8085--8086-microprocessors-4)
+- [Interrupts & I/O (4)](#interrupts--io-4)
+- [Addressing Modes & Instruction Formats (2)](#addressing-modes--instruction-formats-2)
+- [CPU & Registers (2)](#cpu--registers-2)
+- [Bus Architecture & Interfaces (2)](#bus-architecture--interfaces-2)
 - [Secondary Storage (HDD & Disk Organization) (1)](#secondary-storage-hdd--disk-organization-1)
-- [Addressing Modes & Instruction Formats (1)](#addressing-modes--instruction-formats-1)
-- [CPU & Registers (1)](#cpu--registers-1)
 
 <!-- TOC END -->
 
 ---
 
-## Memory Hierarchy (6)
+## Memory Hierarchy (7)
+
 
 
 
@@ -77,7 +79,17 @@ MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, 
    answer: a — 15  
    explanation: Cache hit rate = 80% Cache access = 5 ns Memory access = 50 ns Effective access time = (hit × cache time) + (miss × memory time) = (0.8×5) + (0.2×50) = 4 + 10 = 14 ≈ 15 ns
 
+7. **The Principle of Locality in memory systems helps to:** *[49th Special BCS (Computer Science) nipu bhai mcq 845]*  
+   (a) reduce CPU clock cycles  
+   (b) Improve cache performance  
+   (c) increase instruction length  
+   (d) Reduce I/O latency
+
+   answer: b — Improve cache performance  
+   explanation: Principle of Locality states that programs tend to access: Temporal locality → the same memory locations repeatedly in a short time. Spatial locality → memory locations near recently accessed locations. \*\*Impact:\*\* Caches exploit this principle to store frequently accessed data, improving cache hit rates and overall memory performance.
+
 ## RAID & Storage Architecture (4)
+
 
 
 
@@ -117,7 +129,8 @@ MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, 
    answer: a — A combination of RAID 0 and RAID 1 (Striping + Mirroring)  
    explanation: RAID 0: Stripped disk array without fault tolerance. RAID 1: Mirroring and Duplexing. RAID 10 (RAID 1+0): Combining Mirroring and Striping. RAID 5: Stripping with parity. RAID 6: Stripping with double parity.
 
-## Intel 8085 & 8086 Microprocessors (3)
+## Intel 8085 & 8086 Microprocessors (4)
+
 
 
 
@@ -151,7 +164,17 @@ MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, 
    answer: c — 16-bit processor  
    explanation: The 8086 microprocessor developed by Intel is a 16-bit microprocessor. ▪ It has a 16-bit ALU (Arithmetic Logic Unit) ▪ It can process 16 bits of data at a time ▪ It has a 20-bit address bus ▪ It can address up to 1 MB (2²⁰ bytes) of memory.
 
-## Interrupts & I/O (2)
+4. **Intel 8085 microprocessor is a ______ bit microprocessor.** *[49th Special BCS (Computer Science) nipu bhai mcq 840]*  
+   (a) 8  
+   (b) 16  
+   (c) 32  
+   (d) 64
+
+   answer: a — 8  
+   explanation: The Intel 8085 is an 8-bit microprocessor because: It processes 8 bits of data at a time. Its data bus width is 8 bits.
+
+## Interrupts & I/O (4)
+
 
 
 
@@ -175,22 +198,26 @@ MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, 
    answer: c — Interrupt request register  
    explanation: The interrupt request register holds the pending interrupt requests as they arrive. The mask register decides which of them are allowed through, and the service register records which one is currently being served.
 
-## Secondary Storage (HDD & Disk Organization) (1)
+3. **Direct Memory Access allows:** *[49th Special BCS (Computer Science) nipu bhai mcq 832]*  
+   (a) CPU to execute instructions while I/O transfers data directly to memory  
+   (b) Only CPU controlled data transfer  
+   (c) memory to execute instructions independently  
+   (d) Reducing cache hi Sequential
 
+   answer: a — CPU to execute instructions while I/O transfers data directly to memory  
+   explanation: DMA improves the efficiency of data transfers, as the CPU is not involved in the data transfer process. DMA is particularly useful for high-speed data transfer between memory and peripherals such as disk drives, graphics cards, and network cards.
 
+4. **Interrupt-driven I/O is preferred over polling because it:** *[49th Special BCS (Computer Science) nipu bhai mcq 840]*  
+   (a) reduces CPU idle time  
+   (b) is slower  
+   (c) uses more memory  
+   (d) requires fewer devices
 
+   answer: a — reduces CPU idle time  
+   explanation: In interrupt-driven I/O, the CPU continues doing other tasks and the device interrupts the CPU only when it needs attention. In polling, the CPU repeatedly checks the device status, which wastes CPU time.
 
+## Addressing Modes & Instruction Formats (2)
 
-1. **Which of the following is major part of time taken when accessing data on the disk?** *[Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 583]*  
-   (a) Settle time  
-   (b) Rotational delay  
-   (c) Waiting time  
-   (d) Seek time
-
-   answer: d — Seek time  
-   explanation: Seek time - moving the head to the right cylinder - is the largest part of a disk access, which is why disk scheduling algorithms try to shorten it.
-
-## Addressing Modes & Instruction Formats (1)
 
 
 
@@ -204,7 +231,17 @@ MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, 
    answer: c — Instruction opcode  
    explanation: An instruction opcode is just the bit pattern that says which operation to perform — it is data, not a storage device. The instruction cache and the instruction register are both forms of memory.
 
-## CPU & Registers (1)
+2. **Which one is not an addressing mode?** *[49th Special BCS (Computer Science) nipu bhai mcq 833]*  
+   (a) Immediate  
+   (b) Direct  
+   (c) Indirect  
+   (d) Sequential
+
+   answer: d — Sequential  
+   explanation: An Addressing Mode defines the rules or methods used to determine the effective address of an operand (data) within an instruction. ▪ (a) Immediate: The actual value or data is included directly within the instruction itself, so no memory access is required. (MOV A, 5) ▪ (b) Direct: The exact memory address of the operand is specified directly in the instruction. ▪ (c) Indirect: The instruction contains an address that points to another memory location, which finally holds the actual data (acts like a pointer). \*\*Why option (d) is correct:\*\* ▪ Sequential is not a valid addressing mode in computer systems. Sequential execution simply means executing program lines one after another in order, but it does not represent a technique to fetch or locate data operands.
+
+## CPU & Registers (2)
+
 
 1. **Which index is primarily used to measure the inflation rate in a country?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 816]*  
    (a) GDP  
@@ -214,3 +251,48 @@ MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, 
 
    answer: b — CPI  
    explanation: Inflation is measured with the Consumer Price Index (CPI), which tracks the price of a fixed basket of goods and services bought by households. GDP measures output, FDI foreign investment and HDI human development.
+
+2. **The register SP in a microprocessor:** *[49th Special BCS (Computer Science) nipu bhai mcq 843]*  
+   (a) points to the first instruction  
+   (b) Points to the top of the stack  
+   (c) holds the base address of the memory  
+   (d) Holds the I/O port address
+
+   answer: b — Points to the top of the stack  
+   explanation: SP (Stack Pointer) is a special register in a microprocessor. It stores the address of the top of the stack in memory. On a push, SP moves to the new top; on a pop, SP moves to the next item.
+
+## Bus Architecture & Interfaces (2)
+
+1. **Intel 8086 (16-bit) microprocessor has a —— bit address bus.** *[49th Special BCS (Computer Science) nipu bhai mcq 835]*  
+   (a) 8  
+   (b) 16  
+   (c) 20  
+   (d) 32
+
+   answer: c — 20  
+   explanation: Intel 8086 is a 16 bit microprocessor has a 20 bit address line, 16 bit external data bus. The address bus is used by the CPU to tell memory: "I want to access this particular memory location." The more address bits a processor has, the more memory locations it can identify. The Intel 8086 is a 16-bit processor, but its address bus is 20 bits. With 20 address bits, it can address: 220 = 1 MB of memory.
+
+2. **A 16-bit address bus can address a maximum of KB memory.** *[49th Special BCS (Computer Science) nipu bhai mcq 841]*  
+   (a) 16  
+   (b) 32  
+   (c) 64  
+   (d) 128
+
+   answer: c — 64  
+   explanation: A 16-bit address bus can generate 2¹⁶ = 65,536 unique addresses. If each address stores 1 byte, then: 65,536 bytes = 64 KB
+
+## Secondary Storage (HDD & Disk Organization) (1)
+
+
+
+
+
+
+1. **Which of the following is major part of time taken when accessing data on the disk?** *[Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 583]*  
+   (a) Settle time  
+   (b) Rotational delay  
+   (c) Waiting time  
+   (d) Seek time
+
+   answer: d — Seek time  
+   explanation: Seek time - moving the head to the right cylinder - is the largest part of a disk access, which is why disk scheduling algorithms try to shorten it.

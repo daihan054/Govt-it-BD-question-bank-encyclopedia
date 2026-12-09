@@ -1,17 +1,21 @@
 <!-- TOC START -->
-**Table of Contents** — 3 subtopics · 19 questions
+**Table of Contents** — 6 subtopics · 23 questions
 
 MCQ **previous-year questions** for **C Programming**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
 - [Storage Classes & Scope (12)](#storage-classes--scope-12)
 - [Pointers & Memory Allocation (4)](#pointers--memory-allocation-4)
-- [Data Types & Variables (3)](#data-types--variables-3)
+- [Data Types & Variables (4)](#data-types--variables-4)
+- [Control Statements & Loops (1)](#control-statements--loops-1)
+- [Programming Concepts (1)](#programming-concepts-1)
+- [Operators & Expressions (1)](#operators--expressions-1)
 
 <!-- TOC END -->
 
 ---
 
 ## Storage Classes & Scope (12)
+
 
 
 
@@ -132,6 +136,7 @@ MCQ **previous-year questions** for **C Programming**, transcribed from the Nipu
 
 
 
+
 1. **Which of the following statements is correct?** *[nipu bhai mcq 746]*  
    (a) Base class pointer cannot point to derived class.  
    (b) Derived class pointer cannot point to base class.  
@@ -168,7 +173,8 @@ MCQ **previous-year questions** for **C Programming**, transcribed from the Nipu
    answer: b — new  
    explanation: a class → একটি class declare/define করতে ব্যবহৃত হয়। (b) new → নতুন object তৈরি করে এবং memory allocate করে। (c) delete → Java-তে object delete করার জন্য delete keyword নেই। (d) malloc → C/C++-এ dynamic memory allocation-এর জন্য ব্যবহৃত হয়; Java-তে নয়।
 
-## Data Types & Variables (3)
+## Data Types & Variables (4)
+
 
 
 
@@ -205,3 +211,62 @@ MCQ **previous-year questions** for **C Programming**, transcribed from the Nipu
 
    answer: d — 05  
    explanation: printf returns the number of characters it printed, so printf("0") prints 0 and returns 1, which counts as true — therefore i = 5. The program's output is the 0 from inside the condition followed by the 5, that is 05.
+
+4. **What is the output of the following C code?** *[49th Special BCS (Computer Science) nipu bhai mcq 841]*  
+   ```c
+   int main(){
+   int arr[5] = {1,2,3,4,5};
+   int *p = (arr + 2); printf("%d", p[-1]); return 0;
+   }
+   ```
+
+   (a) 2  
+   (b) 3  
+   (c) undefined behaviour  
+   (d) Compilation error
+
+   answer: a — 2  
+   explanation: | 1 | 2 | 3 | 4 | 5 | |---|---|---|---|---| | 0 | 1 | 2 | 3 | 4 | int arr[5] = {1,2,3,4,5}; Elements are: arr[0] = 1, arr[1] = 2, arr[2] = 3, arr[3] = 4, arr[4] = 5 Now, int \\*p = (arr + 2); This means p points to arr[2], which is the value 3. Now the statement: p[-1] In C, p[i] is equivalent to \\*(p + i). So, p[-1] = \\*(p - 1) and (p - 1) points to arr[1] and arr[1] = 2 Therefore, Output: 2
+
+## Control Statements & Loops (1)
+
+1. **What does the 'continue' statement do inside a loop?** *[49th Special BCS (Computer Science) nipu bhai mcq 834]*  
+   (a) exits the loop entirely  
+   (b) terminates the program  
+   (c) re-execute the loop twice  
+   (d) skip the rest of the current iteration and move to the next
+
+   answer: d — skip the rest of the current iteration and move to the next  
+   explanation: Continue keyword is used to skip the rest of a loop and carry on from the top of the loop again. \*\*Example:\*\* ```c for(int i = 1; i <= 5; i + + ) { if(i == 3) continue; printf("%d ", i); } ``` Output: 1 2 4 5
+
+## Programming Concepts (1)
+
+1. **_______is used in C to write a single character to a file.** *[49th Special BCS (Computer Science) nipu bhai mcq 844]*  
+   (a) fputs()  
+   (b) fprintf()  
+   (c) fputc()  
+   (d) fwrite()
+
+   answer: c — fputc()  
+   explanation: fputc() in C is used to \*\*write a single character\*\* to a file. fputc('A', fp); // writes character 'A' to file pointed by fp | Function | Use | |---|---| | fputs() | Used to write string to a file | | fprintf() | Used to write formatted data to a file | | fputc() | Used to write a single character to a file | | fwrite() | Used to write binary/block data to a file |
+
+## Operators & Expressions (1)
+
+1. **Find the output of the following code snippet:** *[49th Special BCS (Computer Science) nipu bhai mcq 847]*  
+   ```c
+   #include<stdio.h>
+   #define MULTIPLY(a,b) a/b int main()
+   {
+   int x = 5, y = 2, result;
+   result = MULTIPLY(y + x, y + x); printf("%d", result);
+   return 0;
+   }
+   ```
+
+   (a) 1  
+   (b) 7  
+   (c) 9  
+   (d) Runtime error
+
+   answer: c — 9  
+   explanation: Here, Macro- #define MULTIPLY(a,b) a/b Macro Call- result = MULTIPLY(y + x, y + x); = y + x/y + x = 2 + 5/2 + 5 = 2 + 2 + 5 = 9. Macro parameters work as a placeholder, they're just text substitution, not real values being computed and passed. Basic syntax of macro parameters - #define NAME(param1, param2) some_expression_using_param1_and_param2 \*\*Example:\*\* #define SQUARE(x) x\\\*x Here, MULTIPLY(a,b) = MULTIPLY(y + x, y + x); # a substituted by y + x also b substituted by y + x So, MULTIPLY(y + x, y + x) = y + x/y + x = 2 + 5/2 + 5 = 2 + 2 + 5 = 9 ## 49ᵗʰ Special BCS-2025 — Information and Communication Technology (281) — Exam: 10.10.2025

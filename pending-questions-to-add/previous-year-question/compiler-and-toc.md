@@ -1,16 +1,17 @@
 <!-- TOC START -->
-**Table of Contents** — 2 subtopics · 6 questions
+**Table of Contents** — 2 subtopics · 8 questions
 
 MCQ **previous-year questions** for **Compiler & Theory of Computation**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
-- [Compiler Design (5)](#compiler-design-5)
-- [Automata & Formal Languages (1)](#automata--formal-languages-1)
+- [Compiler Design (6)](#compiler-design-6)
+- [Automata & Formal Languages (2)](#automata--formal-languages-2)
 
 <!-- TOC END -->
 
 ---
 
-## Compiler Design (5)
+## Compiler Design (6)
+
 
 
 
@@ -59,13 +60,23 @@ MCQ **previous-year questions** for **Compiler & Theory of Computation**, transc
    answer: a — Tokens and a parse tree  
    explanation: Lexical Analysis: Converts the source code into tokens (keywords, identifiers, operators, numbers, etc.). Syntax Analysis: Uses those tokens to check grammar rules and builds a parse tree representing the structure of the program. Lexical Analysis → Token → Syntax Analysis → Parse Tree
 
-## Automata & Formal Languages (1)
+6. **Which phase in the compiler design performs data type checking?** *[49th Special BCS (Computer Science) nipu bhai mcq 836]*  
+   (a) Lexical analysis  
+   (b) Syntax analysis  
+   (c) Semantic analysis  
+   (d) Code generation
+
+   answer: c — Semantic analysis  
+   explanation: Semantic Analysis: The compiler checks the code for semantic errors, ensuring that variables are declared before use, types are compatible, and other language specific rules are followed. \*\*Lexical Analysis:\*\* Breaks source code into tokens. Example: int a = 5; → tokens: int, a, =, 5. \*\*Syntax Analysis:\*\* Checks grammar structure of the program. \*\*Example:\*\* Ensures if (x \> 5) follows correct syntax. \*\*Semantic Analysis (Correct):\*\* Checks meaning and data types of variables. \*\*Example:\*\* Error if int a = "hello";. \*\*Code Generation:\*\* Converts program into machine/assembly code. \*\*Example:\*\* a = b + c → assembly instructions.
+
+## Automata & Formal Languages (2)
 
 
 
 
 
-1. **Pushdown Automata (PDA) is equivalent in power to:** *[49th Special BCS nipu bhai mcq 688]*  
+
+1. **Pushdown Automata (PDA) is equivalent in power to:** *[49th Special BCS nipu bhai mcq 688], [49th Special BCS (Computer Science) nipu bhai mcq 840]*  
    (a) Regular expressions  
    (b) Context-free grammars  
    (c) Context-sensitive grammars  
@@ -73,3 +84,12 @@ MCQ **previous-year questions** for **Compiler & Theory of Computation**, transc
 
    answer: b — Context-free grammars  
    explanation: PDA recognizes Context-Free Languages (CFL). Regular expressions are weaker than PDA. Turing machines are more powerful.
+
+2. **Which one is true for a DFA?** *[49th Special BCS (Computer Science) nipu bhai mcq 838]*  
+   (a) DFA can have ε-transitions  
+   (b) DFA accepts all context-free languages  
+   (c) DFA accepts regular languages  
+   (d) DFA can have multiple transitions for the same input from a state
+
+   answer: c — DFA accepts regular languages  
+   explanation: DFA (Deterministic Finite Automata) accepts regular languages. DFA cannot use empty string transitions and can be only one possible transition to a unique next state. DFA unable to accepts all context-free languages.

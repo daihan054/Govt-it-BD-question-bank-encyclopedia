@@ -1,12 +1,12 @@
 <!-- TOC START -->
-**Table of Contents** — 6 subtopics · 29 questions
+**Table of Contents** — 6 subtopics · 30 questions
 
 MCQ **previous-year questions** for **Object Oriented Programming**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
 - [Inheritance (10)](#inheritance-10)
 - [Polymorphism & Overloading (8)](#polymorphism--overloading-8)
 - [Constructors & Destructors (6)](#constructors--destructors-6)
-- [Encapsulation & Access Modifiers (2)](#encapsulation--access-modifiers-2)
+- [Encapsulation & Access Modifiers (3)](#encapsulation--access-modifiers-3)
 - [OOP Concepts & Principles (2)](#oop-concepts--principles-2)
 - [Abstract Classes (1)](#abstract-classes-1)
 
@@ -15,6 +15,7 @@ MCQ **previous-year questions** for **Object Oriented Programming**, transcribed
 ---
 
 ## Inheritance (10)
+
 
 
 
@@ -128,6 +129,7 @@ MCQ **previous-year questions** for **Object Oriented Programming**, transcribed
 
 
 
+
 1. **Which protocol can cause overload on a managed device?** *[ICB Assistant Programmer 2017 nipu bhai mcq 486]*  
    (a) Netflow  
    (b) WCCP  
@@ -205,6 +207,7 @@ MCQ **previous-year questions** for **Object Oriented Programming**, transcribed
 
 
 
+
 1. **Which of the following is not related to OOPS?** *[nipu bhai mcq 744]*  
    (a) Class and Object  
    (b) Constructor and Destructor  
@@ -259,7 +262,8 @@ MCQ **previous-year questions** for **Object Oriented Programming**, transcribed
    answer: c — Both IP address of Server & Port number  
    explanation: The client in socket programming must know IP address of Server as it has to use that IP address in order to initialize the socket class constructor. That is how the client requests a connection to the server.
 
-## Encapsulation & Access Modifiers (2)
+## Encapsulation & Access Modifiers (3)
+
 
 
 
@@ -284,7 +288,17 @@ MCQ **previous-year questions** for **Object Oriented Programming**, transcribed
    answer: a — Abstraction hides implementation details; encapsulation controls access to data  
    explanation: Abstraction → WHAT to expose Encapsulation → HOW to protect/bundle data Example: You use an ATM without knowing its internal implementation (abstraction), while your account data is protected inside the system (encapsulation).
 
+3. **In OOP, _____ is used to restrict access to certain details of an object.** *[49th Special BCS (Computer Science) nipu bhai mcq 839]*  
+   (a) Inheritance  
+   (b) Polymorphism  
+   (c) Abstraction  
+   (d) Encapsulation
+
+   answer: d — Encapsulation  
+   explanation: Encapsulation is a core Object-Oriented Programming (OOP) principle that bundles data (attributes) and the methods (functions) that operate on that data into a single unit, known as a class. It restricts direct access to an object's internal state to prevent unauthorized modification, using access modifiers (private, protected, public) and getter/setter methods to ensure data integrity \*\*Inheritance:\*\* Enables a class to derive properties from another class. Polymorphism: Allows objects to take many forms. \*\*Abstraction:\*\* Hides implementation details but shows essential features. Encapsulation (Correct): Restricts access to object’s data using access modifiers.
+
 ## OOP Concepts & Principles (2)
+
 
 
 
@@ -308,6 +322,7 @@ MCQ **previous-year questions** for **Object Oriented Programming**, transcribed
    explanation: Object-oriented programming is built on objects and the classes that define them, together with the four pillars — encapsulation, inheritance, polymorphism and abstraction. Functions alone describe procedural programming.
 
 ## Abstract Classes (1)
+
 
 
 

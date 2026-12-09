@@ -1,20 +1,21 @@
 <!-- TOC START -->
-**Table of Contents** — 6 subtopics · 37 questions
+**Table of Contents** — 6 subtopics · 51 questions
 
 MCQ **previous-year questions** for **Data Structure**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
-- [Tree & Binary Search Tree (10)](#tree--binary-search-tree-10)
-- [Stack & Queue (8)](#stack--queue-8)
-- [Graphs & Graph Theory (8)](#graphs--graph-theory-8)
+- [Tree & Binary Search Tree (14)](#tree--binary-search-tree-14)
+- [Stack & Queue (13)](#stack--queue-13)
+- [Graphs & Graph Theory (11)](#graphs--graph-theory-11)
 - [Priority Queue & Heap (5)](#priority-queue--heap-5)
 - [Linked List (4)](#linked-list-4)
-- [Data Structure Basics (2)](#data-structure-basics-2)
+- [Data Structure Basics (4)](#data-structure-basics-4)
 
 <!-- TOC END -->
 
 ---
 
-## Tree & Binary Search Tree (10)
+## Tree & Binary Search Tree (14)
+
 
 
 
@@ -118,7 +119,43 @@ MCQ **previous-year questions** for **Data Structure**, transcribed from the Nip
    answer: b — BFS  
    explanation: BFS (Breadth-First Search) is a fundamental \*\*traversal method\*\* used to systematically explore or visit all the nodes in a tree or graph level by level. When applied to a tree, it is also known as level-order traversal.
 
-## Stack & Queue (8)
+11. **Using —— order we can delete tree nodes in such a way that a child node is deleted before its parent.** *[49th Special BCS (Computer Science) nipu bhai mcq 833]*  
+   (a) Pre  
+   (b) Post  
+   (c) In  
+   (d) None
+
+   answer: b — Post  
+   explanation: Preorder : Root->Left->Right Inorder : Left → Root → Right Postorder : Left → Right → Root Post-order traversal (Left-Right-Root) is the ideal method for deleting tree nodes because it ensures all children are removed before their parent.
+
+12. **Alpha-Beta pruning can:** *[49th Special BCS (Computer Science) nipu bhai mcq 845]*  
+   (a) change the final minimax result  
+   (b) Only reduces the number of nodes evaluated  
+   (c) increase the depth of the tree
+
+   answer: b — Only reduces the number of nodes evaluated  
+   explanation: Alpha-Beta pruning is an optimization of the Minimax algorithm used in game trees. It eliminates branches that cannot affect the final decision, thus reducing the number of nodes evaluated. It does NOT change the final minimax result; the outcome remains the same as plain minimax. It does not increase depth or branching factor; it only improves efficiency.
+
+13. **Which one is true for a B + tree?** *[49th Special BCS (Computer Science) nipu bhai mcq 845]*  
+   (a) Internal nodes store only actual data  
+   (b) Leaf nodes store actual data  
+   (c) Does not maintain sorted data  
+   (d) Retrieval of data is slower
+
+   answer: b — Leaf nodes store actual data  
+   explanation: \*\*In a B + tree:\*\* Internal nodes store keys only to guide searches. Leaf nodes store the actual data records. Data in leaf nodes is sorted, which allows fast sequential access. Retrieval is generally fast due to balanced tree structure.
+
+14. **Which traversal will you perform to sort the elements of a binary search tree?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 848]*  
+   (a) Preorder  
+   (b) Postorder  
+   (c) Inorder  
+   (d) Level order
+
+   answer: c — Inorder  
+   explanation: Inorder traversal of a Binary Search Tree (BST) visits elements in ascending sorted order.
+
+## Stack & Queue (13)
+
 
 
 
@@ -197,7 +234,53 @@ MCQ **previous-year questions** for **Data Structure**, transcribed from the Nip
    answer: b — Queue  
    explanation: BFS → Queue DFS → Stack
 
-## Graphs & Graph Theory (8)
+9. **For BFS of a graph, we should use:** *[49th Special BCS (Computer Science) nipu bhai mcq 831]*  
+   (a) queue  
+   (b) stack  
+   (c) priority queue  
+   (d) stack
+
+   answer: a — queue  
+   explanation: BFS uses a queue (FIFO → First In, First Out). DFS uses stack(LIFO→Last In First Out). Priority queue: A priority queue is a specialized abstract data type that functions like a regular queue, but with a critical distinction: each element is associated with a priority value.
+
+10. **The space complexity of a recursive algorithm is mainly due to:** *[49th Special BCS (Computer Science) nipu bhai mcq 836]*  
+   (a) Input size  
+   (b) Output size  
+   (c) Variables inside loops  
+   (d) Function call stack
+
+   answer: d — Function call stack  
+   explanation: Space Complexity is the total amount of memory space required by an algorithm to run to completion. Whenever a recursive function calls itself, the computer must remember where it left off in the previous call. This "memory" is stored in a special data structure called the Function Call Stack, which tracks all active function executions.
+
+11. **To solve a problem using recursion we should use a:** *[49th Special BCS (Computer Science) nipu bhai mcq 841]*  
+   (a) Linked list  
+   (b) stack  
+   (c) queue  
+   (d) array
+
+   answer: b — stack  
+   explanation: Recursion works by calling functions within functions, and each function call needs to remember its state (local variables, return address, etc.). Each recursive function call is stored in a \*\*stack\*\*, called the \*\*call stack\*\*. A new function call → \*\*Push\*\* Function returns → \*\*Pop\*\*
+
+12. **Which data structure allows insertion at one end and deletion at the other end?** *[49th Special BCS (Computer Science) nipu bhai mcq 844]*  
+   (a) Stack  
+   (b) Tree  
+   (c) Queue  
+   (d) Graph
+
+   answer: c — Queue  
+   explanation: A Queue follows FIFO (First-In-First-Out) principle: Insertion → at the rear (one end) Deletion → from the front (other end)
+
+13. **In the breadth first search, which of the following should be used?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 848]*  
+   (a) Stack  
+   (b) Queue  
+   (c) Heap  
+   (d) Linked list
+
+   answer: b — Queue  
+   explanation: BFS uses a queue (FIFO) to visit nodes level by level.
+
+## Graphs & Graph Theory (11)
+
 
 
 
@@ -275,7 +358,35 @@ MCQ **previous-year questions** for **Data Structure**, transcribed from the Nip
    answer: b — Dijkstra  
    explanation: Dijkstra’s algorithm finds the shortest paths from a source vertex to all other vertices in a weighted graph with non-negative edge weights. It relies on a greedy approach that assumes adding an edge never decreases the path distance, which is why it strictly requires non-negative edge weights to guarantee correctness.
 
+9. **A complete graph of n vertices has edges.** *[49th Special BCS (Computer Science) nipu bhai mcq 842]*  
+   (a) n  
+   (b) n(n + 1)/2  
+   (c) n(n−1)/2  
+   (d) n²
+
+   answer: c — n(n−1)/2  
+   explanation: One node connect with all others nodes if node =10. Node 1 connects with other 9 node need 9. So total edge N(N-1)/2
+
+10. **The algorithm is used to find the shortest path in a positive weighted graph.** *[49th Special BCS (Computer Science) nipu bhai mcq 843]*  
+   (a) Prim’s  
+   (b) Kruskal’s  
+   (c) Dijkstra’s  
+   (d) DFS
+
+   answer: c — Dijkstra’s  
+   explanation: Dijkstra’s algorithm finds the shortest path from a source to all other vertices in a graph with positive edge weights. Prim’s and Kruskal’s → for minimum spanning tree, not shortest path. DFS → explores paths but doesn’t guarantee the shortest.
+
+11. **For a connected acyclic graph with v vertices and e edges we have:** *[49th Special BCS (Computer Science) nipu bhai mcq 846]*  
+   (a) v = e  
+   (b) v = e + 1  
+   (c) v = e + 2  
+   (d) v + 1 = e
+
+   answer: b — v = e + 1  
+   explanation: We Know, a connected acyclic graph number of edges e = v - 1 so, v=e + 1; Connected means → every vertex is reachable from every other vertex. Acyclic means → it has no cycle. We Know, a connected acyclic graph number of edges e = v - 1 so, vertices v = e + 1;
+
 ## Priority Queue & Heap (5)
+
 
 
 
@@ -332,6 +443,7 @@ MCQ **previous-year questions** for **Data Structure**, transcribed from the Nip
 
 
 
+
 1. **The concatenation of two list can performed in O(1) time. Which of the following variation of linked list can be used?** *[nipu bhai mcq 731]*  
    (a) Singly linked list  
    (b) Doubly linked list  
@@ -368,7 +480,8 @@ MCQ **previous-year questions** for **Data Structure**, transcribed from the Nip
    answer: a — O(1)  
    explanation: It is also called head insertion. newNode ⇒ next = head; head = newNode; It takes constant time O(1), because we don’t need to travel through the list.
 
-## Data Structure Basics (2)
+## Data Structure Basics (4)
+
 
 
 
@@ -393,3 +506,21 @@ MCQ **previous-year questions** for **Data Structure**, transcribed from the Nip
 
    answer: a — 10  
    explanation: Binary Search has time complexity O(logn) Given, n = 1024 so, log₂(1024) = 10
+
+3. **__________sort uses a divide and conquer approach.** *[49th Special BCS (Computer Science) nipu bhai mcq 842]*  
+   (a) Insertion  
+   (b) Quick  
+   (c) Bubble  
+   (d) Selection
+
+   answer: b — Quick  
+   explanation: Quick sort uses a divide and conquer approach: 1\. Divide: Pick a pivot and partition the array into elements less than and greater than the pivot. 2\. Conquer: Recursively sort the two partitions. 3\. Combine: Merge partitions (implicitly done as arrays are sorted in place).
+
+4. **Which one is correct to declare & initialize array in C?** *[49th Special BCS (Computer Science) nipu bhai mcq 842]*  
+   (a) int arr(5) = {1,2,3,4,5};  
+   (b) int arr[5] = {1,2,3,4,5};  
+   (c) int arr() = 1,2,3,4,5;  
+   (d) Array arr(5) = {1,2,3,4,5};
+
+   answer: b — int arr[5] = {1,2,3,4,5};  
+   explanation: In C an array is declared with square brackets and initialised with a brace-enclosed list: `int arr[5] = {1,2,3,4,5};`. Round brackets are for function calls, and the list must be inside braces.

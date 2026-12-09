@@ -1,5 +1,5 @@
 <!-- TOC START -->
-**Table of Contents** — 14 subtopics · 133 questions
+**Table of Contents** — 14 subtopics · 136 questions
 
 MCQ **previous-year questions** for **Computer Networks**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
@@ -7,9 +7,9 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
 - [OSI & TCP-IP Model (26)](#osi--tcp-ip-model-26)
 - [Network Devices & Configuration (22)](#network-devices--configuration-22)
 - [Subnetting & IP Addressing (18)](#subnetting--ip-addressing-18)
+- [Multiplexing & Data Rate (9)](#multiplexing--data-rate-9)
 - [Network Types & Topology (7)](#network-types--topology-7)
 - [Networking Fundamentals & Terminology (7)](#networking-fundamentals--terminology-7)
-- [Multiplexing & Data Rate (6)](#multiplexing--data-rate-6)
 - [Routing Protocols (5)](#routing-protocols-5)
 - [Physical Layer & Transmission Media (5)](#physical-layer--transmission-media-5)
 - [LAN Technologies & Media Access (3)](#lan-technologies--media-access-3)
@@ -23,6 +23,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
 ---
 
 ## Application Layer Protocols (28)
+
 
 
 
@@ -92,7 +93,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    answer: c — 443  
    explanation: HTTPS uses port 443. Port 21 is FTP control and port 80 is plain HTTP.
 
-8. **Which protocol is used to send an email over the Internet?** *[49th BCS nipu bhai mcq 482]*  
+8. **Which protocol is used to send an email over the Internet?** *[49th BCS nipu bhai mcq 482], [49th Special BCS (Computer Science) nipu bhai mcq 834]*  
    (a) FTP  
    (b) SMTP  
    (c) HTTP  
@@ -288,6 +289,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
 
 
 
+
 1. **Which of the following pairs is an example of transport layer protocols of the OSI model?** *[BPSC Assistant Maintenance Engineer 2022 nipu bhai mcq 445]*  
    (a) IP, ICMP  
    (b) ARP, IP  
@@ -324,7 +326,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    answer: c — Network Layer  
    explanation: Routing - choosing the path from one network to another - is the job of the network layer (layer 3), where routers read the IP address. The data link layer only moves a frame across one link.
 
-5. **________ Layer of the TCP/IP model is responsible for port binding.** *[49th BCS nipu bhai mcq 482]*  
+5. **________ Layer of the TCP/IP model is responsible for port binding.** *[49th BCS nipu bhai mcq 482], [49th Special BCS (Computer Science) nipu bhai mcq 836]*  
    (a) Application  
    (b) Internet  
    (c) Transport  
@@ -342,7 +344,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    answer: c — Session  
    explanation: The session layer sets up, manages and tears down the logical dialogue between two applications, including synchronization points. The transport layer handles end-to-end delivery instead.
 
-7. **UDP is a ________ protocol.** *[49th BCS nipu bhai mcq 482]*  
+7. **UDP is a ________ protocol.** *[49th BCS nipu bhai mcq 482], [49th Special BCS (Computer Science) nipu bhai mcq 843]*  
    (a) Connection-less  
    (b) Connection-oriented  
    (c) Application layer  
@@ -432,7 +434,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    answer: d — IP  
    explanation: IP is the layer 3 (network layer) protocol - it carries the source and destination addresses used for routing. TCP and UDP are layer 4, and DNS is an application protocol.
 
-17. **OSI model Data Link Layer’s primary function:** *[49th Special BCS nipu bhai mcq 688]*  
+17. **OSI model Data Link Layer’s primary function:** *[49th Special BCS nipu bhai mcq 688], [49th Special BCS (Computer Science) nipu bhai mcq 840]*  
    (a) Packet routing  
    (b) Error detection & correction  
    (c) End-to-end communication  
@@ -523,6 +525,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    explanation: The TCP/IP model's Network Access (link) layer does the work of both the OSI Data Link and Physical layers — framing, MAC addressing and the actual transmission of bits.
 
 ## Network Devices & Configuration (22)
+
 
 
 
@@ -751,6 +754,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
 
 
 
+
 1. **What is the primary function of Network Address Translation (NAT)?** *[Officer (IT) 2026 nipu bhai mcq 465]*  
    (a) Encrypt network traffic  
    (b) Convert private IP addresses into public IP addresses  
@@ -913,7 +917,97 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    answer: b — VLSM  
    explanation: \*\*Variable Length Subnet Mask (VLSM)\*\* allows subnets of different sizes within the same network.
 
+## Multiplexing & Data Rate (9)
+
+
+
+
+
+
+
+1. **Which of the following is an appropriate description of throughput in a computer system?** *[Senior Officer (IT) 2025 nipu bhai mcq 582]*  
+   (a) The time required to complete one process.  
+   (b) The number of processes completed in a unit of time.  
+   (c) The total CPU time spent per process.  
+   (d) The ratio of busy to idle CPU time.
+
+   answer: b — The number of processes completed in a unit of time.  
+   explanation: Throughput is the number of processes completed per unit of time. Time for one process is turnaround time, not throughput.
+
+2. **If link transmits 4000 frames per second and each slot has 8 bits, the transmission rate of circuit of this TDM is ______.** *[nipu bhai mcq 752]*  
+   (a) 64 Kbps  
+   (b) 32 Mbps  
+   (c) 32 Kbps  
+   (d) 64 Mbps
+
+   answer: c — 32 Kbps  
+   explanation: 15. Given the following statements : i) Frequency Division Multiplexing is a technique that can be applied when the bandwidth of a link is greater than combined bandwidth of signals to be transmitted. ii) Wavelength Division Multiplexing (WDM) is an analog multiplexing Technique to combine optical signals. iii) WDM is a Digital Multiplexing Technique. iv) TDM is a Digital Multiplexing Technique. [nipu bhai mcq 752] a) i, ii, iii, iv are true b) i, ii, iii, iv are false c) i, ii, iv true and iii false d) none Ans: c
+
+3. **A pure ALOHA Network transmits 200 bit frames using a shared channel with 200 Kbps bandwidth. If the system (all stations put together) produces 500 frames per second, then the throughput of the system is ______.** *[nipu bhai mcq 752]*  
+   (a) 0.384  
+   (b) 0.184  
+   (c) 0.286  
+   (d) 0.586
+
+   answer: b — 0.184  
+   explanation: A 200-bit frame on a 200 kbps channel takes 200/200000 = 1 ms, so with 500 frames per second the offered load is G = 500 × 0.001 = 0.5. For pure ALOHA the throughput is S = G × e^(−2G) = 0.5 × e^(−1) = 0.184.
+
+4. **Which mode is being used?** *[nipu bhai mcq 756]*  
+   (a) Simplex  
+   (b) Full-duplex  
+   (c) Half-duplex  
+   (d) Multiplex
+
+   answer: c — Half-duplex  
+   explanation: | Mode | Communication | |---|---| | Simplex | One direction only | | Half-duplex | Both directions, one at a time | | Full-duplex | Both directions simultaneously | Example of half-duplex: Walkie-talkie.
+
+5. **If a channel has a bandwidth of 3 MHz and a Signal-to-Noise Ratio (SNR) of 31 (or approximately 15 dB), what is the theoretical maximum channel capacity according to Shannon's Capacity Theorem?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 793]*  
+   (a) 3 Mbps  
+   (b) 12 Mbps  
+   (c) 15 Mbps  
+   (d) 30 Mbps
+
+   answer: c — 15 Mbps  
+   explanation: Given, Bandwidth, B = 3MHz = $3 \times 10^6$ Hz Signal-to-Noise Ratio, SNR = 31 Substitute the values into the formula: $C = B \log_2(1 + SNR)$ $C = 3 \times 10^6 \log_2(1 + 31)$ $C = 3 \times 10^6 \log_2(32)$ Since, $\log_2(32) = 5$, $C = 3 \times 10^6 \times 5$ $C = 15 \times 10^6$ bps = 15 Mbps
+
+6. **Which video compression standard is widely used in modern surveillance systems?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 810]*  
+   (a) MPEG-1  
+   (b) BMP  
+   (c) TIFF  
+   (d) H.265 (HEVC)
+
+   answer: d — H.265 (HEVC)  
+   explanation: Modern surveillance systems rely on efficient video compression to store and transmit high-quality footage while minimizing bandwidth and storage use. ▪ \*\*H.265 (HEVC)\*\* – High Efficiency Video Coding – is the \*\*most widely used\*\* standard today. It offers about \*\*50% better compression\*\* than H.264 while maintaining similar visual quality. ▪ \*\*MPEG-1\*\* is outdated, and \*\*BMP\*\* and \*\*TIFF\*\* are image formats, not video compression standards.
+
+7. **During a phone conversation, which mode of communication takes place?** *[49th Special BCS (Computer Science) nipu bhai mcq 834]*  
+   (a) Simplex  
+   (b) Full-duplex  
+   (c) Half-duplex  
+   (d) Multiplex
+
+   answer: b — Full-duplex  
+   explanation: Full-duplex is a bi-directional communication simultaneously. Sender can send data and receiver can receive data simultaneously in both direction. | Communication Mode | Direction of Data Transmission | Example | |---|---|---| | Simplex | Data flows in one direction only | Keyboard → Computer, Traditional monitor | | Half-duplex | Data flows in both directions but not at the same time | Walkie-talkie | | Full-duplex | Data flows in both directions at the same time | Telephone call | | Multiplex | Multiple signals share one communication channel | Cable TV |
+
+8. **____ combines multiple signals over a single medium by assigning different time slots.** *[49th Special BCS (Computer Science) nipu bhai mcq 838]*  
+   (a) FDM  
+   (b) TDM  
+   (c) WDM  
+   (d) SDM
+
+   answer: b — TDM  
+   explanation: Time-division multiplexing (TDM) combines multiple signals over a single medium by assigning different time slots. \*\*FDM :\*\* Signals use different frequencies.Example: Radio. \*\*TDM (Correct) :\*\* Signals use different time slots. Example: Telephone system. \*\*WDM :\*\* Signals use different light wavelengths. Example: Fiber optics. \*\*SDM :\*\* Signals use different physical paths. Example: Multiple cables.
+
+9. **Which one below is the most bandwidth efficient digital modulation?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 849]*  
+   (a) BPSK  
+   (b) QPSK  
+   (c) FSK  
+   (d) 16 QAM
+
+   answer: d — 16 QAM  
+   explanation: 16-QAM carries 4 bits per symbol, making it more bandwidth-efficient than BPSK, QPSK, and FSK.
+
 ## Network Types & Topology (7)
+
 
 
 
@@ -990,6 +1084,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
 
 
 
+
 1. **In a network, the response and transit time is used to assess —** *[Combined Bank Officer (IT) 2024 nipu bhai mcq 482]*  
    (a) Reliability  
    (b) Longevity  
@@ -1053,68 +1148,8 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    answer: a — Cyber Crimes  
    explanation: Crimes committed through the Internet — hacking, phishing, online fraud, identity theft — are called cyber crimes.
 
-## Multiplexing & Data Rate (6)
-
-
-
-
-
-
-1. **Which of the following is an appropriate description of throughput in a computer system?** *[Senior Officer (IT) 2025 nipu bhai mcq 582]*  
-   (a) The time required to complete one process.  
-   (b) The number of processes completed in a unit of time.  
-   (c) The total CPU time spent per process.  
-   (d) The ratio of busy to idle CPU time.
-
-   answer: b — The number of processes completed in a unit of time.  
-   explanation: Throughput is the number of processes completed per unit of time. Time for one process is turnaround time, not throughput.
-
-2. **If link transmits 4000 frames per second and each slot has 8 bits, the transmission rate of circuit of this TDM is ______.** *[nipu bhai mcq 752]*  
-   (a) 64 Kbps  
-   (b) 32 Mbps  
-   (c) 32 Kbps  
-   (d) 64 Mbps
-
-   answer: c — 32 Kbps  
-   explanation: 15. Given the following statements : i) Frequency Division Multiplexing is a technique that can be applied when the bandwidth of a link is greater than combined bandwidth of signals to be transmitted. ii) Wavelength Division Multiplexing (WDM) is an analog multiplexing Technique to combine optical signals. iii) WDM is a Digital Multiplexing Technique. iv) TDM is a Digital Multiplexing Technique. [nipu bhai mcq 752] a) i, ii, iii, iv are true b) i, ii, iii, iv are false c) i, ii, iv true and iii false d) none Ans: c
-
-3. **A pure ALOHA Network transmits 200 bit frames using a shared channel with 200 Kbps bandwidth. If the system (all stations put together) produces 500 frames per second, then the throughput of the system is ______.** *[nipu bhai mcq 752]*  
-   (a) 0.384  
-   (b) 0.184  
-   (c) 0.286  
-   (d) 0.586
-
-   answer: b — 0.184  
-   explanation: A 200-bit frame on a 200 kbps channel takes 200/200000 = 1 ms, so with 500 frames per second the offered load is G = 500 × 0.001 = 0.5. For pure ALOHA the throughput is S = G × e^(−2G) = 0.5 × e^(−1) = 0.184.
-
-4. **Which mode is being used?** *[nipu bhai mcq 756]*  
-   (a) Simplex  
-   (b) Full-duplex  
-   (c) Half-duplex  
-   (d) Multiplex
-
-   answer: c — Half-duplex  
-   explanation: | Mode | Communication | |---|---| | Simplex | One direction only | | Half-duplex | Both directions, one at a time | | Full-duplex | Both directions simultaneously | Example of half-duplex: Walkie-talkie.
-
-5. **If a channel has a bandwidth of 3 MHz and a Signal-to-Noise Ratio (SNR) of 31 (or approximately 15 dB), what is the theoretical maximum channel capacity according to Shannon's Capacity Theorem?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 793]*  
-   (a) 3 Mbps  
-   (b) 12 Mbps  
-   (c) 15 Mbps  
-   (d) 30 Mbps
-
-   answer: c — 15 Mbps  
-   explanation: Given, Bandwidth, B = 3MHz = $3 \times 10^6$ Hz Signal-to-Noise Ratio, SNR = 31 Substitute the values into the formula: $C = B \log_2(1 + SNR)$ $C = 3 \times 10^6 \log_2(1 + 31)$ $C = 3 \times 10^6 \log_2(32)$ Since, $\log_2(32) = 5$, $C = 3 \times 10^6 \times 5$ $C = 15 \times 10^6$ bps = 15 Mbps
-
-6. **Which video compression standard is widely used in modern surveillance systems?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 810]*  
-   (a) MPEG-1  
-   (b) BMP  
-   (c) TIFF  
-   (d) H.265 (HEVC)
-
-   answer: d — H.265 (HEVC)  
-   explanation: Modern surveillance systems rely on efficient video compression to store and transmit high-quality footage while minimizing bandwidth and storage use. ▪ \*\*H.265 (HEVC)\*\* – High Efficiency Video Coding – is the \*\*most widely used\*\* standard today. It offers about \*\*50% better compression\*\* than H.264 while maintaining similar visual quality. ▪ \*\*MPEG-1\*\* is outdated, and \*\*BMP\*\* and \*\*TIFF\*\* are image formats, not video compression standards.
-
 ## Routing Protocols (5)
+
 
 
 
@@ -1173,6 +1208,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
 
 
 
+
 1. **Which cable is commonly used for analog CCTV cameras?** *[Officer (IT) 2026 nipu bhai mcq 480], [Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 810]*  
    (a) Coaxial Cable  
    (b) Fiber Optic Cable  
@@ -1223,6 +1259,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
 
 
 
+
 1. **Consider the following network:** *[nipu bhai mcq 758]*  
    ```
    PC1
@@ -1269,6 +1306,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
 
 
 
+
 1. **একটি IPV6 address এর দৈর্ঘ্য কত?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 483]*  
    (a) 32 bits  
    (b) 128 bits  
@@ -1303,6 +1341,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
 
 
 
+
 1. **Which switching technique is used by the Internet?** *[Officer (IT) 2026 nipu bhai mcq 466], [Officer (IT) 2026 nipu bhai mcq 480]*  
    (a) Circuit Switching  
    (b) Packet Switching  
@@ -1319,6 +1358,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
 
 
 
+
 1. **The type of internet connection might be compared to regular telephone call, in a term of its duration:** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 486]*  
    (a) Baseband  
    (b) Broadband  
@@ -1329,6 +1369,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    explanation: A dial-up connection is like an ordinary telephone call: you connect for the length of the session and hang up afterwards, and the line is busy while you are on it. Baseband and broadband describe signalling, not duration.
 
 ## Error Detection & Correction (1)
+
 
 
 

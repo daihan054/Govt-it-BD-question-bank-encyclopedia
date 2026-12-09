@@ -1,10 +1,10 @@
 <!-- TOC START -->
-**Table of Contents** — 4 subtopics · 21 questions
+**Table of Contents** — 4 subtopics · 24 questions
 
 MCQ **previous-year questions** for **Software Engineering**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
-- [Software Testing (11)](#software-testing-11)
-- [SDLC Models (4)](#sdlc-models-4)
+- [Software Testing (12)](#software-testing-12)
+- [SDLC Models (6)](#sdlc-models-6)
 - [Software Design & Metrics (4)](#software-design--metrics-4)
 - [Software Quality & Reliability (2)](#software-quality--reliability-2)
 
@@ -12,7 +12,8 @@ MCQ **previous-year questions** for **Software Engineering**, transcribed from t
 
 ---
 
-## Software Testing (11)
+## Software Testing (12)
+
 
 
 
@@ -115,7 +116,17 @@ MCQ **previous-year questions** for **Software Engineering**, transcribed from t
    answer: b — Integration testing  
    explanation: Integration testing: This level specifically focuses on uncovering faults in the interactions and data flow between integrated modules or components. It ensures that independently developed units work together correctly as a cohesive group. Unit testing: Focuses on testing individual units, functions, or components of code in isolation, usually performed by developers. Stress testing: A type of non-functional performance testing designed to evaluate how the system behaves under extreme workloads or beyond its normal operational capacity. Acceptance testing: The final level of testing where the product is validated against business requirements to determine if it is ready for deployment or release to end-users.
 
-## SDLC Models (4)
+12. **__________testing is performed without knowledge of the internal implementation?** *[49th Special BCS (Computer Science) nipu bhai mcq 832]*  
+   (a) White box  
+   (b) Black box  
+   (c) Unit  
+   (d) Integration
+
+   answer: b — Black box  
+   explanation: White box: Requires full knowledge of the software's internal code, logic, and structure. Black box: Focuses solely on inputs and outputs without knowing the internal implementation. Unit: Validates the smallest individual parts of the application, such as functions or classes. Integration: Checks how different modules or units work together as a combined group.
+
+## SDLC Models (6)
+
 
 
 
@@ -155,7 +166,26 @@ MCQ **previous-year questions** for **Software Engineering**, transcribed from t
    answer: b — Agile  
    explanation: Agile development model emphasizes short iterations, continuous improvement, collaboration, and frequent feedback from customers or stakeholders. At the end of each iteration, a working product increment is reviewed by stakeholders, allowing the team to gather frequent feedback and adapt quickly to changing requirements.
 
+5. **In Agile, backlog refers to the list of:** *[49th Special BCS (Computer Science) nipu bhai mcq 831]*  
+   (a) completed tasks  
+   (b) pending bugs  
+   (c) features and tasks to be developed  
+   (d) rejected requirements
+
+   answer: c — features and tasks to be developed  
+   explanation: In Agile, the backlog is a prioritized list of features, tasks, improvements, and requirements that need to be developed in the project. It helps the team decide \*\*what to work on next\*\* during upcoming sprints.
+
+6. **In Agile, software is delivered:** *[49th Special BCS (Computer Science) nipu bhai mcq 834]*  
+   (a) at the end of the project  
+   (b) in small incremental iterations  
+   (c) after complete documentation  
+   (d) only when all features have been implemented
+
+   answer: b — in small incremental iterations  
+   explanation: Agile model is a continuous iteration of development and testing in the software development process.
+
 ## Software Design & Metrics (4)
+
 
 
 
@@ -197,6 +227,7 @@ MCQ **previous-year questions** for **Software Engineering**, transcribed from t
    explanation: A \*\*use case diagram\*\* is the primary Unified Modeling Language (UML) diagram used to represent the interactions between users and a software system.
 
 ## Software Quality & Reliability (2)
+
 
 
 

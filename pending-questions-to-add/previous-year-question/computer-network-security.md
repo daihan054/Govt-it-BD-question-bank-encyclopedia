@@ -1,13 +1,13 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 35 questions
+**Table of Contents** — 7 subtopics · 38 questions
 
 MCQ **previous-year questions** for **Computer Network Security**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
 - [Security Principles (CIA Triad) (10)](#security-principles-cia-triad-10)
 - [Cryptography (9)](#cryptography-9)
+- [Security Devices & Firewalls (8)](#security-devices--firewalls-8)
 - [Malware & Security Threats (6)](#malware--security-threats-6)
-- [Security Devices & Firewalls (6)](#security-devices--firewalls-6)
-- [Security Protocols (2)](#security-protocols-2)
+- [Security Protocols (3)](#security-protocols-3)
 - [Cyber Ethics & Cyber Law (1)](#cyber-ethics--cyber-law-1)
 - [Cyber Attacks & Threats (1)](#cyber-attacks--threats-1)
 
@@ -16,6 +16,7 @@ MCQ **previous-year questions** for **Computer Network Security**, transcribed f
 ---
 
 ## Security Principles (CIA Triad) (10)
+
 
 
 
@@ -117,6 +118,7 @@ MCQ **previous-year questions** for **Computer Network Security**, transcribed f
 
 
 
+
 1. **Which one of the following is false for cryptography?** *[Senior Officer (IT) 2021 nipu bhai mcq 478]*  
    (a) Asymmetric key system uses only the private key  
    (b) An asymmetric key system makes use of both the public key and the private key  
@@ -211,67 +213,8 @@ MCQ **previous-year questions** for **Computer Network Security**, transcribed f
    answer: c — SHA-256  
    explanation: SHA-256 (Secure Hash Algorithm 256-bit) → is a cryptographic hash function that converts any input into a unique, fixed-size 256-bit (32-byte) string, primarily used for data integrity. AES (Advanced Encryption Standard) → is a symmetric encryption algorithm. RSA (Rivest-Shamir-Adleman) → is an asymmetric public-key encryption and digital signature algorithm. Diffie-Hellman → a key exchange protocol, not a hash function.
 
-## Malware & Security Threats (6)
+## Security Devices & Firewalls (8)
 
-
-
-
-
-1. **Which of the following is not a malware?** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 509], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 525]*  
-   (a) Virus  
-   (b) Worm  
-   (c) Bug  
-   (d) Trojan
-
-   answer: c — Bug  
-   explanation: A bug is an accidental programming mistake, not software written to do harm, so it is not malware. A virus, a worm and a trojan are all written deliberately to damage or steal.
-
-2. **Elaboration of VIRUS is ------------** *[Sonali Bank Ltd. Senior Officer (IT/ICT) 2013 nipu bhai mcq 510], [Sonali Bank Ltd. Senior Officer (IT/ICT) 2013 nipu bhai mcq 525]*  
-   (a) Versatile Information Research Under Seize  
-   (b) Vital Information Resource Under Seize.  
-   (c) Volume of information Resource under Seize  
-   (d) Video Information Resource Under Seize
-
-   answer: b — Vital Information Resource Under Seize.  
-   explanation: VIRUS is read as Vital Information Resources Under Seize - a backronym that describes what a virus does to the data it reaches.
-
-3. **------- a means of regaining access to a compromised system by installing software or configuring existing software to enable remote access under attacker-defined conditions.** *[Combined Bank Assistant Programmer 2020 nipu bhai mcq 523], [Combined Bank Assistant Programmer 2020 nipu bhai mcq 525]*  
-   (a) Spyware  
-   (b) Ransomware  
-   (c) Cross-site Scripting  
-   (d) Backdoor
-
-   answer: d — Backdoor  
-   explanation: A backdoor is software, or a configuration of existing software, left behind so the attacker can get back into the compromised system remotely at will. Spyware watches, ransomware encrypts and XSS attacks a web page's visitors.
-
-4. **Which of the following is the best practice before installing new software on a bank computer?** *[Officer (IT) 2026 nipu bhai mcq 526]*  
-   (a) Disable the firewall permanently.  
-   (b) Verify that the software is from a trusted source.  
-   (c) Turn off the antivirus permanently.  
-   (d) Remove all existing software.
-
-   answer: b — Verify that the software is from a trusted source.  
-   explanation: Before installing anything on a bank computer, confirm it comes from a trusted, verified source - that is what keeps trojaned installers out. Disabling the firewall or antivirus only widens the hole.
-
-5. **Which phase of Incident Response removes malware from infected systems?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 809]*  
-   (a) Preparation  
-   (b) Containment  
-   (c) Eradication  
-   (d) Recovery
-
-   answer: c — Eradication  
-   explanation: The \*\*Eradication\*\* phase of incident response removes malware and other threats from infected systems.
-
-6. **What is a Bug?** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 822]*  
-   (a) A type of computer hardware  
-   (b) An error or defect in a software program  
-   (c) A computer virus only  
-   (d) A programming language
-
-   answer: b — An error or defect in a software program  
-   explanation: A software is an error in a computer program or system which can cause an incorrect and unexpected result. Through debugging bugs can be fixed.
-
-## Security Devices & Firewalls (6)
 
 
 
@@ -331,7 +274,87 @@ MCQ **previous-year questions** for **Computer Network Security**, transcribed f
    answer: b — To protect a network from unauthorized access  
    explanation: A firewall filters the traffic entering and leaving a network against a set of rules, so it blocks unauthorised access while letting legitimate traffic through. It is a security control, not a storage or speed device.
 
-## Security Protocols (2)
+7. **The address block 192.168.16.0/20 contains IP addresses.** *[49th Special BCS (Computer Science) nipu bhai mcq 832]*  
+   (a) 1024  
+   (b) 4096  
+   (c) 2048  
+   (d) 65536
+
+   answer: b — 4096  
+   explanation: Step 1: Understand /20 notation In CIDR notation, /20 means the first 20 bits are network bits. IPv4 addresses are 32 bits in total. Remaining bits for hosts = 32 − 20 = 12 bits. Step 2: Calculate number of IP addresses Number of IPs = $2^{\text{number of host bits}} = 2^{12}$ $2^{12}$ = 4096
+
+8. **The firewall works at the _____ layer of OSI model.** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 848]*  
+   (a) Network  
+   (b) Physical  
+   (c) Data link  
+   (d) Presentation
+
+   answer: a — Network  
+   explanation: A firewall monitors and controls network traffic, mainly based on IP addresses and packets. A traditional firewall primarily operates at the Network Layer (Layer 3) and Transport Layer (Layer 4) of the OSI model. • Layer 3 – Network: Filters based on IP address • Layer 4 – Transport: Filters based on TCP/UDP ports • Modern application-layer firewalls/WAFs can also work at Layer 7.
+
+## Malware & Security Threats (6)
+
+
+
+
+
+
+1. **Which of the following is not a malware?** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 509], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 525]*  
+   (a) Virus  
+   (b) Worm  
+   (c) Bug  
+   (d) Trojan
+
+   answer: c — Bug  
+   explanation: A bug is an accidental programming mistake, not software written to do harm, so it is not malware. A virus, a worm and a trojan are all written deliberately to damage or steal.
+
+2. **Elaboration of VIRUS is ------------** *[Sonali Bank Ltd. Senior Officer (IT/ICT) 2013 nipu bhai mcq 510], [Sonali Bank Ltd. Senior Officer (IT/ICT) 2013 nipu bhai mcq 525]*  
+   (a) Versatile Information Research Under Seize  
+   (b) Vital Information Resource Under Seize.  
+   (c) Volume of information Resource under Seize  
+   (d) Video Information Resource Under Seize
+
+   answer: b — Vital Information Resource Under Seize.  
+   explanation: VIRUS is read as Vital Information Resources Under Seize - a backronym that describes what a virus does to the data it reaches.
+
+3. **------- a means of regaining access to a compromised system by installing software or configuring existing software to enable remote access under attacker-defined conditions.** *[Combined Bank Assistant Programmer 2020 nipu bhai mcq 523], [Combined Bank Assistant Programmer 2020 nipu bhai mcq 525]*  
+   (a) Spyware  
+   (b) Ransomware  
+   (c) Cross-site Scripting  
+   (d) Backdoor
+
+   answer: d — Backdoor  
+   explanation: A backdoor is software, or a configuration of existing software, left behind so the attacker can get back into the compromised system remotely at will. Spyware watches, ransomware encrypts and XSS attacks a web page's visitors.
+
+4. **Which of the following is the best practice before installing new software on a bank computer?** *[Officer (IT) 2026 nipu bhai mcq 526]*  
+   (a) Disable the firewall permanently.  
+   (b) Verify that the software is from a trusted source.  
+   (c) Turn off the antivirus permanently.  
+   (d) Remove all existing software.
+
+   answer: b — Verify that the software is from a trusted source.  
+   explanation: Before installing anything on a bank computer, confirm it comes from a trusted, verified source - that is what keeps trojaned installers out. Disabling the firewall or antivirus only widens the hole.
+
+5. **Which phase of Incident Response removes malware from infected systems?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 809]*  
+   (a) Preparation  
+   (b) Containment  
+   (c) Eradication  
+   (d) Recovery
+
+   answer: c — Eradication  
+   explanation: The \*\*Eradication\*\* phase of incident response removes malware and other threats from infected systems.
+
+6. **What is a Bug?** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 822]*  
+   (a) A type of computer hardware  
+   (b) An error or defect in a software program  
+   (c) A computer virus only  
+   (d) A programming language
+
+   answer: b — An error or defect in a software program  
+   explanation: A software is an error in a computer program or system which can cause an incorrect and unexpected result. Through debugging bugs can be fixed.
+
+## Security Protocols (3)
+
 
 
 
@@ -355,7 +378,17 @@ MCQ **previous-year questions** for **Computer Network Security**, transcribed f
    answer: b — SMTP  
    explanation: SMTP as originally defined sends mail in clear text with no encryption or authentication, so it is the weakest of the four. SFTP, SSL and HTTPS all encrypt what they carry.
 
+3. **Which of the following protocols is used together with HTTP in HTTPS?** *[49th Special BCS (Computer Science) nipu bhai mcq 844]*  
+   (a) SHA  
+   (b) SSH  
+   (c) TLS  
+   (d) VPN
+
+   answer: c — TLS  
+   explanation: HTTPS (HyperText Transfer Protocol Secure) = HTTP + TLS TLS (Transport Layer Security) provides: Encryption → keeps data private Authentication → verifies server identity Data integrity → ensures data is not altered in transit SHA → a hashing algorithm, not a protocol SSH → secure shell for remote login VPN → creates a private network over the internet, not directly part of HTTPS
+
 ## Cyber Ethics & Cyber Law (1)
+
 
 
 
@@ -371,6 +404,7 @@ MCQ **previous-year questions** for **Computer Network Security**, transcribed f
    explanation: Cyber ethics studies right and wrong conduct in the digital world. Cyber law is the legislation, cyber safety is personal protection and cyber security is the technical defence.
 
 ## Cyber Attacks & Threats (1)
+
 
 
 

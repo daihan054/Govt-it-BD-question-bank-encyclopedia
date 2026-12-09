@@ -1,17 +1,69 @@
 <!-- TOC START -->
-**Table of Contents** — 3 subtopics · 8 questions
+**Table of Contents** — 5 subtopics · 13 questions
 
 MCQ **previous-year questions** for **Algorithm**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
+- [Dynamic Programming & Greedy (5)](#dynamic-programming--greedy-5)
 - [Complexity & Analysis (4)](#complexity--analysis-4)
 - [Sorting Algorithms (2)](#sorting-algorithms-2)
-- [Dynamic Programming & Greedy (2)](#dynamic-programming--greedy-2)
+- [Searching Algorithms (1)](#searching-algorithms-1)
+- [Algorithm Fundamentals & Definition (1)](#algorithm-fundamentals--definition-1)
 
 <!-- TOC END -->
 
 ---
 
+## Dynamic Programming & Greedy (5)
+
+
+
+
+1. **For coin denominations (1, 3, 4) and a target of 6, which statement is correct?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 770]*  
+   (a) The greedy method and the optimal solution both use 2 coins  
+   (b) The greedy method uses 3 coins, but the optimal solution uses 2 coins  
+   (c) The greedy method uses 2 coins, but the optimal solution uses 3 coins  
+   (d) The greedy method and the optimal solution both use 3 coins 24
+
+   answer: b — The greedy method uses 3 coins, but the optimal solution uses 2 coins  
+   explanation: Given, Coin denominations = 1, 3, 4 Target = 6 Step 1: Greedy Method Choose the largest coin first: 4 → Remaining = 2 1 → Remaining = 1 1 → Remaining = 0 Total = 3 coins (4 + 1 + 1) Step 2: Optimal Solution Choose: 3 + 3 = 63 + 3 = 6 Total = 2 coins So, correct option is (b) the greedy method uses 3 coins, but the optimal solution uses 2 coins. Greedy algorithms do not always produce the optimal solution.
+
+2. **Which algorithmic technique is commonly used to solve the 0/1 Knapsack problem optimally when the capacity is a manageable integer?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 777]*  
+   (a) Greedy selection by value-to-weight ratio  
+   (b) Dynamic programming  
+   (c) Depth-first search without pruning  
+   (d) Binary search
+
+   answer: b — Dynamic programming  
+   explanation: Dynamic Programming is commonly used to solve the 0/1 Knapsack problem optimally when the capacity is a manageable integer. Fractional Knapsack: Greedy Algorithm. Longest Common Subsequence (LCS): Dynamic Programming. Binary Search: Divide and Conquer.
+
+3. **In Huffman coding, the algorithm repeatedly picks two nodes and merges those. These two nodes are:** *[49th Special BCS (Computer Science) nipu bhai mcq 832]*  
+   (a) with the highest frequency  
+   (b) with the lowest frequency  
+   (c) one highest and one lowest frequency  
+   (d) picked arbitrarily
+
+   answer: b — with the lowest frequency  
+   explanation: Huffman coding is a method for the construction of minimum redundancy codes. It is an algorithm works with integer length codes.
+
+4. **Which of the following is not a characteristic of problems suited for Dynamic Programming (SP means sub problems)?** *[49th Special BCS (Computer Science) nipu bhai mcq 843]*  
+   (a) Overlapping SP  
+   (b) Optimal substructure  
+   (c) Independent SP  
+   (d) Repeated computation of SP
+
+   answer: c — Independent SP  
+   explanation: Dynamic Programming (DP) works best when: 1\. Overlapping Subproblems (SP): The same subproblems occur multiple times. 2\. Optimal Substructure: The optimal solution of the problem can be composed from optimal solutions of its subproblems. 3\. Repeated Computation of SP: DP avoids recalculating the same subproblem by storing results (memoization or tabulation). Independent SP → if subproblems are independent, divide-and-conquer is better, DP is not needed.
+
+5. **Greedy methods guarantee an optimal solution when:** *[49th Special BCS (Computer Science) nipu bhai mcq 846]*  
+   (a) Overlapping sub problems exist  
+   (b) problems have optimal substructure and greedy choice property  
+   (c) divide and conquer can be applied
+
+   answer: b — problems have optimal substructure and greedy choice property  
+   explanation: Greedy algorithms make the locally optimal choice at each step, hoping to reach a global optimum. For a greedy method to guarantee an optimal solution, the problem must have: Optimal substructure: The optimal solution can be constructed from optimal solutions of subproblems. Greedy choice property: A globally optimal solution can be arrived at by making a series of locally optimal choices.
+
 ## Complexity & Analysis (4)
+
 
 
 
@@ -62,6 +114,7 @@ MCQ **previous-year questions** for **Algorithm**, transcribed from the Nipu bha
 
 
 
+
 1. **Linked lists are not suitable to for the implementation of?** *[nipu bhai mcq 731]*  
    (a) Insertion sort  
    (b) Radix sort  
@@ -80,24 +133,24 @@ MCQ **previous-year questions** for **Algorithm**, transcribed from the Nipu bha
    answer: d — Quick Sort  
    explanation: Quick Sort, like Merge Sort, is a divide-and-conquer algorithm.
 
-## Dynamic Programming & Greedy (2)
+## Searching Algorithms (1)
 
+1. **The bisection method is used to:** *[49th Special BCS (Computer Science) nipu bhai mcq 835]*  
+   (a) Find the eigenvalue of a matrix  
+   (b) Solve a system of linear equation  
+   (c) find roots of non-linear equations  
+   (d) Perform numerical integration
 
+   answer: c — find roots of non-linear equations  
+   explanation: The Bisection Method is a first numerical method used to find the root of a non-linear equation f(x)=0. It also called Binary Search method.
 
-1. **For coin denominations (1, 3, 4) and a target of 6, which statement is correct?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 770]*  
-   (a) The greedy method and the optimal solution both use 2 coins  
-   (b) The greedy method uses 3 coins, but the optimal solution uses 2 coins  
-   (c) The greedy method uses 2 coins, but the optimal solution uses 3 coins  
-   (d) The greedy method and the optimal solution both use 3 coins 24
+## Algorithm Fundamentals & Definition (1)
 
-   answer: b — The greedy method uses 3 coins, but the optimal solution uses 2 coins  
-   explanation: Given, Coin denominations = 1, 3, 4 Target = 6 Step 1: Greedy Method Choose the largest coin first: 4 → Remaining = 2 1 → Remaining = 1 1 → Remaining = 0 Total = 3 coins (4 + 1 + 1) Step 2: Optimal Solution Choose: 3 + 3 = 63 + 3 = 6 Total = 2 coins So, correct option is (b) the greedy method uses 3 coins, but the optimal solution uses 2 coins. Greedy algorithms do not always produce the optimal solution.
+1. **The main drawback of hill climbing search is:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 849]*  
+   (a) high memory requirement  
+   (b) Can get stuck in local optima  
+   (c) expands all nodes  
+   (d) Requires heuristic functions
 
-2. **Which algorithmic technique is commonly used to solve the 0/1 Knapsack problem optimally when the capacity is a manageable integer?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 777]*  
-   (a) Greedy selection by value-to-weight ratio  
-   (b) Dynamic programming  
-   (c) Depth-first search without pruning  
-   (d) Binary search
-
-   answer: b — Dynamic programming  
-   explanation: Dynamic Programming is commonly used to solve the 0/1 Knapsack problem optimally when the capacity is a manageable integer. Fractional Knapsack: Greedy Algorithm. Longest Common Subsequence (LCS): Dynamic Programming. Binary Search: Divide and Conquer.
+   answer: b — Can get stuck in local optima  
+   explanation: Hill Climbing is a local search algorithm. It continuously moves toward a better neighboring state. \*\*Its main problem is that it can get stuck at:\*\* ▪ Local maximum → better than all neighbors, but not the global best. ▪ Local minimum → in minimization problems. ▪ Plateau → neighboring states have the same value. ▪ Ridge → the best direction may not be directly reachable through neighboring moves.

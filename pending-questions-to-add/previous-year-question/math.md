@@ -1,5 +1,5 @@
 <!-- TOC START -->
-**Table of Contents** — 9 subtopics · 25 questions
+**Table of Contents** — 10 subtopics · 26 questions
 
 MCQ **previous-year questions** for **Math**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
@@ -12,12 +12,14 @@ MCQ **previous-year questions** for **Math**, transcribed from the Nipu bhai boo
 - [Mathematical Logic (1)](#mathematical-logic-1)
 - [Basic Arithmetic (1)](#basic-arithmetic-1)
 - [Time & Work (1)](#time--work-1)
+- [Matrix & Determinant (1)](#matrix--determinant-1)
 
 <!-- TOC END -->
 
 ---
 
 ## Percentage, Profit & Loss (8)
+
 
 
 
@@ -101,6 +103,7 @@ MCQ **previous-year questions** for **Math**, transcribed from the Nipu bhai boo
 
 
 
+
 1. **In E-R diagram generalization is represented by** *[nipu bhai mcq 740]*  
    (a) Ellipse  
    (b) Dashed ellipse  
@@ -150,6 +153,7 @@ MCQ **previous-year questions** for **Math**, transcribed from the Nipu bhai boo
 
 
 
+
 1. **A trawler on the Meghna River covers 72 km downstream in 4 hours and 48 km upstream in 6 hours. What is its speed in still water?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 780]*  
    (a) 10 km/h  
    (b) 12 km/h  
@@ -182,6 +186,7 @@ MCQ **previous-year questions** for **Math**, transcribed from the Nipu bhai boo
 
 
 
+
 1. **Two unbiased coins are tossed. Probability of getting at least one Head?** *[nipu bhai mcq 764]*  
    (a) 1/4  
    (b) 1/2  
@@ -204,6 +209,7 @@ MCQ **previous-year questions** for **Math**, transcribed from the Nipu bhai boo
 
 
 
+
 1. **The ratio of milk to water in a mixture is 7:4. If 18 liters of water are added, the ratio becomes 7:10. The original quantity of milk was:** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 780]*  
    (a) 21 liters  
    (b) 28 liters  
@@ -223,6 +229,7 @@ MCQ **previous-year questions** for **Math**, transcribed from the Nipu bhai boo
    explanation: Let the men be 5x and the women 3x. After 12 women join, 5x : (3x + 12) = 5 : 4, so 20x = 15x + 60 and x = 12. Originally there were 5x + 3x = 8x = 96 employees.
 
 ## Average & Age Problems (2)
+
 
 
 1. **The average of six numbers is 30. The average of the first four numbers is 25, and the average of the last three numbers is 35. What is the fourth number?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 796]*  
@@ -251,6 +258,7 @@ MCQ **previous-year questions** for **Math**, transcribed from the Nipu bhai boo
 
 
 
+
 1. **Contrapositive of “If it rains, the home team wins” is:** *[49th Special BCS nipu bhai mcq 688]*  
    (a) If the home team wins, then it rains  
    (b) If the home team does not win, it does not rain  
@@ -261,6 +269,7 @@ MCQ **previous-year questions** for **Math**, transcribed from the Nipu bhai boo
    explanation: Original statement: If P then Q P = It rains Q = Home team wins Contrapositive: If not Q then not P If home team does not win → it does not rain
 
 ## Basic Arithmetic (1)
+
 
 
 1. **What is the Least Common Multiple (LCM) of 12, 15, and 20?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 800]*  
@@ -275,6 +284,7 @@ MCQ **previous-year questions** for **Math**, transcribed from the Nipu bhai boo
 ## Time & Work (1)
 
 
+
 1. **A pipe can fill a water tank in 20 minutes, and a second pipe can fill the tank in 30 minutes. If both pipes are opened together, how long will it take to fill the tank?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 801]*  
    (a) 10 minutes  
    (b) 12 minutes  
@@ -283,3 +293,14 @@ MCQ **previous-year questions** for **Math**, transcribed from the Nipu bhai boo
 
    answer: b — 12 minutes  
    explanation: In a minute, Pipe A fills 1/20 of the tank Pipe B fills 1/30 of the tank Together they can fill = 1/20+1/30 = 1/12 of the tank. So they fill 1/12 of the tank per minute, meaning the whole tank takes 12 minutes. Shortcut Method: Time together = (a\\*b)/(a+b) = (20\\*30)/(20+30) = 600/50 = 12 minutes
+
+## Matrix & Determinant (1)
+
+1. **Which of the following is a numerical method for eigenvalue problems?** *[49th Special BCS (Computer Science) nipu bhai mcq 846]*  
+   (a) Gauss elimination  
+   (b) Power method  
+   (c) Newton interpolation  
+   (d) Trapezoidal rule
+
+   answer: b — Power method  
+   explanation: Eigenvalue problems involve finding eigenvalues and eigenvectors of a matrix. The Power Method is a numerical iterative technique used to find the largest eigenvalue (in magnitude) of a matrix. \*\*Other options:\*\* Gauss elimination → solves systems of linear equations. Newton interpolation → finds polynomial approximations for a function. Trapezoidal rule → numerical integration method.

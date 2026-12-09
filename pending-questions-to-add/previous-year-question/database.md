@@ -1,18 +1,18 @@
 <!-- TOC START -->
-**Table of Contents** — 11 subtopics · 89 questions
+**Table of Contents** — 11 subtopics · 97 questions
 
 MCQ **previous-year questions** for **Database**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
 - [SQL Commands & Queries (25)](#sql-commands--queries-25)
-- [Transaction Management & ACID (16)](#transaction-management--acid-16)
-- [DBMS Concepts & Architecture (11)](#dbms-concepts--architecture-11)
-- [Keys in DBMS (10)](#keys-in-dbms-10)
-- [Normalization (9)](#normalization-9)
+- [Transaction Management & ACID (19)](#transaction-management--acid-19)
+- [DBMS Concepts & Architecture (12)](#dbms-concepts--architecture-12)
+- [Keys in DBMS (11)](#keys-in-dbms-11)
+- [Normalization (10)](#normalization-10)
 - [Relational Model & Terminology (8)](#relational-model--terminology-8)
+- [Indexing & Query Optimization (4)](#indexing--query-optimization-4)
 - [SQL Joins (3)](#sql-joins-3)
 - [PL/SQL & Triggers (2)](#plsql--triggers-2)
 - [Concurrency Control & Locking (2)](#concurrency-control--locking-2)
-- [Indexing & Query Optimization (2)](#indexing--query-optimization-2)
 - [ER Diagram & Data Modeling (1)](#er-diagram--data-modeling-1)
 
 <!-- TOC END -->
@@ -20,6 +20,7 @@ MCQ **previous-year questions** for **Database**, transcribed from the Nipu bhai
 ---
 
 ## SQL Commands & Queries (25)
+
 
 
 
@@ -265,7 +266,8 @@ MCQ **previous-year questions** for **Database**, transcribed from the Nipu bhai
    answer: c — Store passwords using salted hashing  
    explanation: The best method to protect passwords in a database is salted hashing using a slow, secure hashing algorithm. A salt is added to the hashing process to force their uniqueness, increase their complexity without increasing user requirements, and mitigate password attacks like hash tables.
 
-## Transaction Management & ACID (16)
+## Transaction Management & ACID (19)
+
 
 
 
@@ -421,7 +423,35 @@ MCQ **previous-year questions** for **Database**, transcribed from the Nipu bhai
    answer: a — Authenticity  
    explanation: ACID properties are used in database transactions to ensure reliability. They are: A – Atomicity (Translation will successfully complete or failure.) C – Consistency (database remains valid before and after transaction) I – Isolation (transactions do not interfere with each other) D – Durability (if one translation is commit then data permanently store in database .If system is crash or failure data will not loss.) Authenticity is not part of ACID.
 
-## DBMS Concepts & Architecture (11)
+17. **Which command can we use to save all transactions?** *[49th Special BCS (Computer Science) nipu bhai mcq 840]*  
+   (a) save point  
+   (b) commit  
+   (c) save  
+   (d) rollback
+
+   answer: b — commit  
+   explanation: In DBMS/SQL, the COMMIT command is used to permanently save all transactions made in the database. COMMIT: Saves all changes permanently. ROLLBACK: Cancels changes and restores previous state. SAVEPOINT: Creates a point to rollback to later.
+
+18. **"Either all of its operations are executed or none." – this refers to:** *[49th Special BCS (Computer Science) nipu bhai mcq 840]*  
+   (a) Consistency  
+   (b) Isolation  
+   (c) Atomicity  
+   (d) Durability
+
+   answer: c — Atomicity  
+   explanation: ACID properties are used in database transactions to ensure reliability. They are: A – Atomicity (transaction is all-or-nothing) C – Consistency (database remains valid before and after transaction) I – Isolation (transactions do not interfere with each other) D – Durability (committed data is permanently saved)
+
+19. **Cascadeless schedules prevent:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 849]*  
+   (a) deadlocks  
+   (b) aborts  
+   (c) reading uncommitted data  
+   (d) Long transactions
+
+   answer: c — reading uncommitted data  
+   explanation: In database systems, a cascadeless schedule ensures that a transaction can only read data that has already been committed by the transaction that modified it. Because transactions never read uncommitted data, the failure and rollback (abort) of one transaction will never force other transactions to roll back in a "cascading" chain reaction.
+
+## DBMS Concepts & Architecture (12)
+
 
 
 
@@ -528,7 +558,17 @@ MCQ **previous-year questions** for **Database**, transcribed from the Nipu bhai
    answer: b — A distributed and tamper-resistant digital ledger  
    explanation: Blockchain is best described as a distributed and tamper-resistant digital ledger.
 
-## Keys in DBMS (10)
+12. **Data —— is the ability to modify a schema definition in a level without affecting the next higher level.** *[49th Special BCS (Computer Science) nipu bhai mcq 838]*  
+   (a) binding  
+   (b) abstraction  
+   (c) mapping  
+   (d) independence
+
+   answer: d — independence  
+   explanation: Data independence is the ability to modify a schema definition in a level without affecting the next higher level. This DBMS concept ensures changes to physical storage or logical structure (such as adding/removing attributes) do not disrupt user applications or external views. \*\*Binding:\*\* Assigns values or types to variables. Abstraction: Hides unnecessary details. \*\*Mapping:\*\* Connects schemas at different levels. \*\*Independence (Correct):\*\* Modify schema without affecting higher levels.
+
+## Keys in DBMS (11)
+
 
 
 
@@ -627,7 +667,17 @@ MCQ **previous-year questions** for **Database**, transcribed from the Nipu bhai
    answer: b — Primary Key  
    explanation: A \*\*primary key\*\* is used to uniquely identify a record or row in a database table.
 
-## Normalization (9)
+11. **A primary key:** *[49th Special BCS (Computer Science) nipu bhai mcq 837]*  
+   (a) Can have NULL  
+   (b) Uniquely identifies each row  
+   (c) must be a foreign key  
+   (d) Can have duplicates
+
+   answer: b — Uniquely identifies each row  
+   explanation: A Primary Key is a specific column (or set of columns) in a database table that ensures every record is unique. By definition, it cannot contain NULL values, because you can't identify something that is "nothing" or unknown. It also cannot have duplicates; every entry in that column must be one-of-a-kind, like a Fingerprint or a National ID number.
+
+## Normalization (10)
+
 
 
 
@@ -714,7 +764,17 @@ MCQ **previous-year questions** for **Database**, transcribed from the Nipu bhai
    answer: b — Second Normal Form (2NF)  
    explanation: The \*\*Second Normal Form (2NF)\*\* is used to remove partial dependency. Every non-key attribute must depend on the whole primary key, not just a part of it.
 
+10. **_________reduces redundancy and improves integrity:** *[49th Special BCS (Computer Science) nipu bhai mcq 842]*  
+   (a) Indexing  
+   (b) Normalization  
+   (c) Denormalization  
+   (d) Partitioning
+
+   answer: b — Normalization  
+   explanation: Normalization is a database design process that reduces redundancy and improves data integrity by organizing data into well-structured tables. \*\*Other options:\*\* Indexing: Speeds up data retrieval. Denormalization: Adds redundancy for performance. Partitioning: Divides data for management/performance.
+
 ## Relational Model & Terminology (8)
+
 
 
 
@@ -804,7 +864,64 @@ MCQ **previous-year questions** for **Database**, transcribed from the Nipu bhai
    answer: d — domain.  
    explanation: The set of all permitted values for an attribute is its domain — for example the domain of a “grade” column might be {A, B, C, D, F}. An attribute is the column itself, a tuple is a row, and degree is the number of attributes.
 
+## Indexing & Query Optimization (4)
+
+
+
+
+
+
+1. **Match the following:** *[nipu bhai mcq 734]*  
+   | List - I | List - II |
+   |---|---|
+   | (a) Sequential Search | (i) Dynamic programming principle |
+   | (b)Branch - and - bound | (ii) repeatedly double index |
+   | (c) Exponential Search | (iii) O(LogN) |
+   | (d) Binary Search | (iv)O(N) |
+   | | (a) | (b) | (c) | (d) |
+   |---|---|---|---|---|
+   | (1) | (i) | (iv) | (iii) | (ii) |
+   | (2) | (iv) | (i) | (ii) | (iii) |
+   | (3) | (i) | (iv) | (ii) | (iii) |
+   | (4) | (iv) | (ii) | (i) | (iii) |
+
+   (a) (1)  
+   (b) (2)  
+   (c) (3)  
+   (d) (4)
+
+   answer: b — (2)  
+   explanation: Sequential Search takes O(N) time complexity for doing the search operation. For branch and bound search Dynamic programming principle can be used to discard redundant partial paths. In Exponential Search, we repeatedly double the index until either i is greater than or equal to the length of the array or the value at index i is greater than or equal to the target value x. Binary Search takes O(LogN) time complexity for doing the search operation. So, option (B) is correct.
+
+2. **The chromatic index of a bipartite graph with at least one edge is:** *[49th Special BCS (Computer Science) nipu bhai mcq 830]*  
+   (a) 1  
+   (b) 2  
+   (c) 3  
+   (d) 4
+
+   answer: b — 2  
+   explanation: \*\*Bipartite Graphs\*\* The chromatic number of a bipartite graph (with at least 1 edge) is 2. [Figure: bipartite graph diagram]
+
+3. **In an array-based implementation of a complete binary tree, what is the index of the left child of a node at index i (assuming zero-based indexing)?** *[49th Special BCS (Computer Science) nipu bhai mcq 835]*  
+   (a) 2i  
+   (b) 2i + 1  
+   (c) i + 1  
+   (d) i - 1
+
+   answer: b — 2i + 1  
+   explanation: In a complete binary tree stored in an array (zero-based indexing): If a node is at index i: Left child index = 2i + 1 Right child index = 2i + 2 Parent index = ceil (i - 1) / 2 In a complete binary tree, we must complete the current level entirely from left to right before moving down to a new level. Nodes in a complete binary tree can have 1 or 2 children, though the single child must always be a left child because while inserting data we can not insert data as right child of a parent if there is no left child of that parent, we must need to insert the left child first. A complete binary tree can be implemented very easily using array as a complete binary tree contains absolutely no gaps. Assuming a 0-indexed array for a complete binary tree, if a node is at index i, then its left child will be at 2i + 1 index and right child will be at 2i + 2 index.
+
+4. **What is the role of an index in a database?** *[49th Special BCS (Computer Science) nipu bhai mcq 837]*  
+   (a) To store large binary objects  
+   (b) To store data integrity constraints  
+   (c) To boost the speed of data retrieval operations  
+   (d) To group the related table together
+
+   answer: c — To boost the speed of data retrieval operations  
+   explanation: Indexing is a very useful technique that helps optimizing the search time in database queries. Indexing improves the query speed, optimized data sorting.
+
 ## SQL Joins (3)
+
 
 
 
@@ -843,6 +960,7 @@ MCQ **previous-year questions** for **Database**, transcribed from the Nipu bhai
 
 
 
+
 1. **The conceptual view represents only a particular user's portion of the database.** *[nipu bhai mcq 736]*  
    Which of the following statements are correct? [nipu bhai mcq 736]
 
@@ -867,6 +985,7 @@ MCQ **previous-year questions** for **Database**, transcribed from the Nipu bhai
 
 
 
+
 1. **In database transaction scheduling, a schedule is conflict-serializable if and only if its precedence graph is:** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 779]*  
    (a) Complete  
    (b) Connected  
@@ -885,44 +1004,8 @@ MCQ **previous-year questions** for **Database**, transcribed from the Nipu bhai
    answer: a — growing & shrinking phase  
    explanation: The Two-Phase Locking (2PL) Protocol consists of two phases: i. Growing Phase: A transaction can acquire locks but cannot release any locks. ii. Shrinking Phase: A transaction can release locks but cannot acquire any new locks.
 
-## Indexing & Query Optimization (2)
-
-
-
-
-
-1. **Match the following:** *[nipu bhai mcq 734]*  
-   | List - I | List - II |
-   |---|---|
-   | (a) Sequential Search | (i) Dynamic programming principle |
-   | (b)Branch - and - bound | (ii) repeatedly double index |
-   | (c) Exponential Search | (iii) O(LogN) |
-   | (d) Binary Search | (iv)O(N) |
-   | | (a) | (b) | (c) | (d) |
-   |---|---|---|---|---|
-   | (1) | (i) | (iv) | (iii) | (ii) |
-   | (2) | (iv) | (i) | (ii) | (iii) |
-   | (3) | (i) | (iv) | (ii) | (iii) |
-   | (4) | (iv) | (ii) | (i) | (iii) |
-
-   (a) (1)  
-   (b) (2)  
-   (c) (3)  
-   (d) (4)
-
-   answer: b — (2)  
-   explanation: Sequential Search takes O(N) time complexity for doing the search operation. For branch and bound search Dynamic programming principle can be used to discard redundant partial paths. In Exponential Search, we repeatedly double the index until either i is greater than or equal to the length of the array or the value at index i is greater than or equal to the target value x. Binary Search takes O(LogN) time complexity for doing the search operation. So, option (B) is correct.
-
-2. **The chromatic index of a bipartite graph with at least one edge is:** *[49th Special BCS (Computer Science) nipu bhai mcq 830]*  
-   (a) 1  
-   (b) 2  
-   (c) 3  
-   (d) 4
-
-   answer: b — 2  
-   explanation: \*\*Bipartite Graphs\*\* The chromatic number of a bipartite graph (with at least 1 edge) is 2. [Figure: bipartite graph diagram]
-
 ## ER Diagram & Data Modeling (1)
+
 
 
 

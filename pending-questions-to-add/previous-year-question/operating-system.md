@@ -1,28 +1,29 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 59 questions
+**Table of Contents** — 7 subtopics · 65 questions
 
 MCQ **previous-year questions** for **Operating System**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
-- [Process Management & Scheduling (17)](#process-management--scheduling-17)
-- [Virtual Memory & Paging (17)](#virtual-memory--paging-17)
-- [Deadlock (9)](#deadlock-9)
+- [Process Management & Scheduling (19)](#process-management--scheduling-19)
+- [Virtual Memory & Paging (19)](#virtual-memory--paging-19)
+- [Deadlock (10)](#deadlock-10)
+- [OS Concepts & Multiprogramming (5)](#os-concepts--multiprogramming-5)
 - [Linux/UNIX Commands & Administration (4)](#linuxunix-commands--administration-4)
 - [Process Synchronization (4)](#process-synchronization-4)
 - [File Systems & Disk Management (4)](#file-systems--disk-management-4)
-- [OS Concepts & Multiprogramming (4)](#os-concepts--multiprogramming-4)
 
 <!-- TOC END -->
 
 ---
 
-## Process Management & Scheduling (17)
+## Process Management & Scheduling (19)
 
 
 
 
 
 
-1. **------ is a non-preemptive algorithm.** *[49th Special BCS nipu bhai mcq 551], [49th Special BCS nipu bhai mcq 582]*  
+
+1. **------ is a non-preemptive algorithm.** *[49th Special BCS nipu bhai mcq 551], [49th Special BCS nipu bhai mcq 582], [49th Special BCS (Computer Science) nipu bhai mcq 837]*  
    (a) FCFS  
    (b) Round Robin  
    (c) Shortest Remaining Time  
@@ -67,7 +68,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: a — Old  
    explanation: 'Old' is not a process state. The real states recorded in the PCB are new, ready, running, waiting and terminated.
 
-6. **Spooling is generally used for:** *[49th Special BCS nipu bhai mcq 580], [49th Special BCS nipu bhai mcq 582]*  
+6. **Spooling is generally used for:** *[49th Special BCS nipu bhai mcq 580], [49th Special BCS nipu bhai mcq 582], [49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 848]*  
    (a) CPU scheduling  
    (b) deadlock detection  
    (c) printer management  
@@ -183,14 +184,33 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: c — Priority  
    explanation: Priority Scheduling and Shortest Job First (SJF) (including Shortest Remaining Time First) are the main CPU scheduling algorithms that may cause starvation.
 
-## Virtual Memory & Paging (17)
+18. **Hyper-threading:** *[49th Special BCS (Computer Science) nipu bhai mcq 831]*  
+   (a) creates multiple physical cores  
+   (b) Allows a single physical core to execute multiple threads simultaneously  
+   (c) reduces cache size  
+   (d) Only applied to GPU
+
+   answer: b — Allows a single physical core to execute multiple threads simultaneously  
+   explanation: Hyper-threading is a technology (introduced by Intel) that allows one physical CPU core to behave like two logical cores. The processor can run multiple threads at the same time. It improves CPU utilization because when one thread is waiting (e.g., memory access), another thread can use the core. \*\*Example\*\* If a CPU has: 4 physical cores, Hyper-threading enabled Then the operating system may see 8 logical processors (threads).
+
+19. **Assuming P1, P2, P3 have burst time (ms) 6, 8, 3 respectively, which statement is true about SJF?** *[49th Special BCS (Computer Science) nipu bhai mcq 833]*  
+   (a) Waiting time of P1 is 3 ms  
+   (b) Turnaround time of P3 is 9 ms  
+   (c) Waiting time of P2 is 6 ms  
+   (d) Turnaround time of P1 is 8 ms
+
+   answer: a — Waiting time of P1 is 3 ms  
+   explanation: | Process | Burst Time | Completion Time | TAT | Waiting Time | Response Time | |---|---|---|---|---|---| | P1 | 6 | 9 | 9 | 3 | 3 | | P2 | 8 | 17 | 17 | 9 | 9 | | P3 | 3 | 3 | 3 | 0 | 0 | In SJF, lowest burst time will count first. | P3 | P1 | P2 | |---|---|---| | 0 | 3 | 17 | Turn Around Time = Completion time - Arrival Time Waiting Time = Turn Around Time - Burst Time Response Time = The first time process CPU - Arrival Time Here, Completion Time and Turn Around Time are the same, because arrival time is not given. So, Waiting time of P1: 9 - 6 = 3.
+
+## Virtual Memory & Paging (19)
 
 
 
 
 
 
-1. **________ uses disk space as an extension of RAM.** *[49th Special BCS nipu bhai mcq 569], [49th Special BCS nipu bhai mcq 582]*  
+
+1. **________ uses disk space as an extension of RAM.** *[49th Special BCS nipu bhai mcq 569], [49th Special BCS nipu bhai mcq 582], [49th Special BCS (Computer Science) nipu bhai mcq 831]*  
    (a) Caching  
    (b) Virtual memory  
    (c) Spooling  
@@ -199,7 +219,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: b — Virtual memory  
    explanation: Virtual memory uses disk space as an extension of RAM: pages not currently needed are kept in a swap area on disk, so a program larger than physical memory can still run.
 
-2. **A page fault occurs when:** *[49th Special BCS nipu bhai mcq 570], [49th Special BCS nipu bhai mcq 582]*  
+2. **A page fault occurs when:** *[49th Special BCS nipu bhai mcq 570], [49th Special BCS nipu bhai mcq 582], [49th Special BCS (Computer Science) nipu bhai mcq 837]*  
    (a) deadlock happens  
    (b) segmentation starts  
    (c) page is found in memory  
@@ -356,7 +376,26 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: d — translate virtual address to physical address quickly  
    explanation: TLB stands for Translation Lookaside Buffer. It is a small, fast cache that stores recently used mappings of: Virtual address → Physical address \*\*Purpose:\*\* Speeds up address translation in Virtual Memory systems. Prevents the CPU from repeatedly accessing the slower page table.
 
-## Deadlock (9)
+18. **OSI —— Layer establishes, manages & terminates logical connections between applications.** *[49th Special BCS (Computer Science) nipu bhai mcq 837]*  
+   (a) Transport  
+   (b) Network  
+   (c) Session  
+   (d) Data link
+
+   answer: c — Session  
+   explanation: \*\*Transport Layer:\*\* Ensures reliable delivery of data (error checking, flow control, segmentation). \*\*Network Layer:\*\* Handles routing and addressing of packets. \*\*Data Link Layer:\*\* Deals with framing, physical addressing, and error detection at the link level. \*\*Session Layer:\*\* Specifically responsible for establishing, managing, and terminating logical connections (sessions) between applications. So the OSI Session Layer is the one that establishes, manages, and terminates logical connections between applications.
+
+19. **__________replaces the page that has not been used for the longest time:** *[49th Special BCS (Computer Science) nipu bhai mcq 846]*  
+   (a) MRU  
+   (b) LRU  
+   (c) FIFO  
+   (d) LIFO
+
+   answer: b — LRU  
+   explanation: LRU (Least Recently Used) is a page replacement algorithm used in operating systems for memory management. It replaces the page that has not been used for the longest period of time. The idea is based on temporal locality: pages used recently are likely to be used again soon. Therefore, the page that hasn't been used for the longest time is selected for replacement. MRU (Most Recently Used) → removes the most recently used page. FIFO (First In First Out) → removes the oldest loaded page. LIFO (Last In First Out) → removes the last loaded page.
+
+## Deadlock (10)
+
 
 
 
@@ -444,7 +483,70 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: b — Resource allocation  
    explanation: A deadlock avoidance algorithm dynamically examines the \*\*resource-allocation state\*\* to ensure that a circular wait condition can never exist.
 
+10. **Consider 3 processes (P1, P2, P3) and 2 resources (R1, R2). If P1 holds R1 & requests R2, P2 holds R2 & requests R1, what is the minimum number of additional resource units of R1 or R2 needed to avoid deadlock assuming no preemption?** *[49th Special BCS (Computer Science) nipu bhai mcq 843]*  
+   (a) 0 unit  
+   (b) 1 unit of R1 or 1 unit of R2  
+   (c) 2 units (1 of R1 & 1 of R2)  
+   (d) Not enough information
+
+   answer: b — 1 unit of R1 or 1 unit of R2  
+   explanation: P1 holds R1, requests R2 P2 holds R2, requests R1 This creates a circular wait, which is a deadlock. To avoid deadlock: Add just one more unit of either R1 or R2. Example: If 1 extra R1 is added, P2 can get R1 → finish → release resources → P1 can proceed. Similarly, if 1 extra R2 is added, P1 can get R2 → finish → release resources → P2 can proceed.
+
+## OS Concepts & Multiprogramming (5)
+
+
+
+
+
+
+
+1. **Which of the following is the most secure practice for protecting a computer system?** *[Officer (IT) 2026 nipu bhai mcq 526]*  
+   (a) Share passwords with colleagues.  
+   (b) Disable antivirus software.  
+   (c) Regularly update the operating system.  
+   (d) Use the same password for every account.
+
+   answer: c — Regularly update the operating system.  
+   explanation: Keeping the operating system updated closes the known holes attackers rely on, so it is the sound practice. Sharing passwords, disabling antivirus and reusing one password are all dangerous.
+
+2. **If a process fails, most operating system write the error information to a ----** *[Officer (IT) 2026 nipu bhai mcq 581]*  
+   (a) new file  
+   (b) another running file  
+   (c) log file  
+   (d) database
+
+   answer: c — log file  
+   explanation: When a process fails, the OS writes the error details to a log file, so the failure can be examined afterwards.
+
+3. **Which utility command on a Windows operating system displays the current NetBIOS over TCP/IP statistics and table?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 794]*  
+   (a) netsh  
+   (b) nbtstat  
+   (c) pathping  
+   (d) route print
+
+   answer: b — nbtstat  
+   explanation: The nbtstat command displays NetBIOS over TCP/IP (NetBT) statistics and NetBIOS name tables on Windows. ▪ netsh — Configures and displays network settings. ▪ nbtstat — Displays NetBIOS statistics and name tables. ▪ pathping — Analyzes network latency and packet loss along a route. ▪ route print — Displays the IP routing table.
+
+4. **A computer operator in an organization has accidentally deleted an important document. How can the document be recovered?** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 824]*  
+   (a) By formatting the hard disk  
+   (b) By restoring from the Recycle Bin or backup copy  
+   (c) By installing a new operating system  
+   (d) By deleting temporary files
+
+   answer: b — By restoring from the Recycle Bin or backup copy  
+   explanation: A file deleted by mistake in Windows normally goes to the Recycle Bin, so it can be restored from there (or from a backup). Formatting the disk or reinstalling the system would destroy the file instead of recovering it.
+
+5. **OS System Calls performs the following basic operations on files:** *[49th Special BCS (Computer Science) nipu bhai mcq 835]*  
+   (a) Read, Write, Delete  
+   (b) Write, Print, Reposition  
+   (c) Delete, Truncate, Sort data  
+   (d) Modify, update, sort data
+
+   answer: a — Read, Write, Delete  
+   explanation: OS system calls for file management enable user programs to interact with storage, performing essential operations via kernel mode. The basic operations include creating, deleting, opening, closing, reading, writing, and renaming files.
+
 ## Linux/UNIX Commands & Administration (4)
+
 
 
 
@@ -494,6 +596,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
 
 
 
+
 1. **If a process is executing in its critical section, then no other processes can be executing in their critical section. What is the condition called?** *[Officer (IT) 2026 nipu bhai mcq 564], [Officer (IT) 2026 nipu bhai mcq 581]*  
    (a) mutual exclusion  
    (b) race condition  
@@ -531,6 +634,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    explanation: The Critical Section Problem in operating systems has three required conditions: 1\. Mutual Exclusion – Only one process can enter the critical section at a time. 2\. Progress – If no process is in the critical section, selection of the next process cannot be postponed indefinitely. 3\. Bounded Waiting – A process will not wait forever to enter the critical section. Circular waiting is actually a deadlock condition, not a requirement of the critical section solution.
 
 ## File Systems & Disk Management (4)
+
 
 
 
@@ -575,46 +679,3 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
 
    answer: b — git init  
    explanation: git init is used to initialize a brand new, empty \*\*local Git repository\*\* directly within an existing project or directory on your local file system. It sets up the hidden .git folder required to track your project files locally.
-
-## OS Concepts & Multiprogramming (4)
-
-
-
-
-
-
-1. **Which of the following is the most secure practice for protecting a computer system?** *[Officer (IT) 2026 nipu bhai mcq 526]*  
-   (a) Share passwords with colleagues.  
-   (b) Disable antivirus software.  
-   (c) Regularly update the operating system.  
-   (d) Use the same password for every account.
-
-   answer: c — Regularly update the operating system.  
-   explanation: Keeping the operating system updated closes the known holes attackers rely on, so it is the sound practice. Sharing passwords, disabling antivirus and reusing one password are all dangerous.
-
-2. **If a process fails, most operating system write the error information to a ----** *[Officer (IT) 2026 nipu bhai mcq 581]*  
-   (a) new file  
-   (b) another running file  
-   (c) log file  
-   (d) database
-
-   answer: c — log file  
-   explanation: When a process fails, the OS writes the error details to a log file, so the failure can be examined afterwards.
-
-3. **Which utility command on a Windows operating system displays the current NetBIOS over TCP/IP statistics and table?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 794]*  
-   (a) netsh  
-   (b) nbtstat  
-   (c) pathping  
-   (d) route print
-
-   answer: b — nbtstat  
-   explanation: The nbtstat command displays NetBIOS over TCP/IP (NetBT) statistics and NetBIOS name tables on Windows. ▪ netsh — Configures and displays network settings. ▪ nbtstat — Displays NetBIOS statistics and name tables. ▪ pathping — Analyzes network latency and packet loss along a route. ▪ route print — Displays the IP routing table.
-
-4. **A computer operator in an organization has accidentally deleted an important document. How can the document be recovered?** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 824]*  
-   (a) By formatting the hard disk  
-   (b) By restoring from the Recycle Bin or backup copy  
-   (c) By installing a new operating system  
-   (d) By deleting temporary files
-
-   answer: b — By restoring from the Recycle Bin or backup copy  
-   explanation: A file deleted by mistake in Windows normally goes to the Recycle Bin, so it can be restored from there (or from a backup). Formatting the disk or reinstalling the system would destroy the file instead of recovering it.

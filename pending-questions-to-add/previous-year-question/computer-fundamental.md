@@ -1,11 +1,11 @@
 <!-- TOC START -->
-**Table of Contents** — 5 subtopics · 162 questions
+**Table of Contents** — 5 subtopics · 172 questions
 
 MCQ **previous-year questions** for **Computer Fundamental**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
-- [Computer Fundamentals & Generations (143)](#computer-fundamentals--generations-143)
+- [Computer Fundamentals & Generations (152)](#computer-fundamentals--generations-152)
 - [Hardware Components & Peripherals (8)](#hardware-components--peripherals-8)
-- [ICT & Emerging Technology (5)](#ict--emerging-technology-5)
+- [ICT & Emerging Technology (6)](#ict--emerging-technology-6)
 - [Number Systems & Data Representation (5)](#number-systems--data-representation-5)
 - [Acronyms & Abbreviations (1)](#acronyms--abbreviations-1)
 
@@ -13,7 +13,8 @@ MCQ **previous-year questions** for **Computer Fundamental**, transcribed from t
 
 ---
 
-## Computer Fundamentals & Generations (143)
+## Computer Fundamentals & Generations (152)
+
 
 
 
@@ -1335,7 +1336,89 @@ MCQ **previous-year questions** for **Computer Fundamental**, transcribed from t
    answer: d — Reflexive, symmetric and transitive  
    explanation: A relation R on a set B is called an equivalence relation if it satisfies three properties: 1\. Reflexive: For every element a∈B, aRa. 2\. Symmetric: If aRb then bRa. 3\. Transitive: If aRb and bRc, then aRc.
 
+144. **Which loop is an exit-controlled loop?** *[49th Special BCS (Computer Science) nipu bhai mcq 831]*  
+   (a) for loop  
+   (b) while loop  
+   (c) do while loop  
+   (d) None of the above
+
+   answer: c — do while loop  
+   explanation: for loop → Entry-controlled (condition checked before execution). while loop → Entry-controlled (condition checked before execution). do-while loop → Exit-controlled, because the loop body executes at least once before the condition is checked. In a do-while loop, the condition is evaluated after executing the body of the loop. This ensures the loop runs at least once regardless of the condition, making it an exit-controlled loop. Exit-controlled loop = condition checked at the end → executes at least once
+
+145. **Newton's backward interpolation formula is most effective when:** *[49th Special BCS (Computer Science) nipu bhai mcq 832]*  
+   (a) Interpolation point is near the beginning  
+   (b) Interpolation point is near the end  
+   (c) Data points are not equally spaced  
+   (d) Function is non-polynomial
+
+   answer: b — Interpolation point is near the end  
+   explanation: Newton's backward interpolation formula is highly effective for estimating function values near the end of a tabulated data set with equal intervals.
+
+146. **Which optimization technique is not used for eliminating redundant codes?** *[49th Special BCS (Computer Science) nipu bhai mcq 835]*  
+   (a) Dead code elimination  
+   (b) Partial redundancy elimination  
+   (c) Common subexpression elimination  
+   (d) Constant folding
+
+   answer: d — Constant folding  
+   explanation: The primary optimization techniques used for eliminating redundant codes are Common Sub-expression Elimination (CSE), Dead Code Elimination, and Peephole Optimization. These techniques identify and remove repeated calculations, unused code, or redundant memory operations to improve program efficiency.
+
+147. **Which one below is an iterative method?** *[49th Special BCS (Computer Science) nipu bhai mcq 837]*  
+   (a) Gauss elimination  
+   (b) Gauss-Seidel  
+   (c) Cramer’s rule  
+   (d) Matrix inversion
+
+   answer: b — Gauss-Seidel  
+   explanation: Based on common numerical analysis techniques, the Gauss-Seidel method is a well-known iterative method used to solve systems of linear equations.
+
+148. **Contrapositive of "If it rains, the home team wins."** *[49th Special BCS (Computer Science) nipu bhai mcq 839]*  
+   (a) If the home team wins, then it rains  
+   (b) If the home team does not win, it does not rain  
+   (c) If it does not rain then the home team does not win  
+   (d) The home team wins whenever it rains
+
+   answer: b — If the home team does not win, it does not rain  
+   explanation: The contrapositive holds the same truth value as the original statement. Original (P → Q): If it rains, the home team wins. Contrapositive (¬Q → ¬P): If the home team does not win, it does not rain.
+
+149. **The number of binary strings of length 5 is:** *[49th Special BCS (Computer Science) nipu bhai mcq 842]*  
+   (a) 10  
+   (b) 25  
+   (c) 32  
+   (d) 64
+
+   answer: c — 32  
+   explanation: Each position in a binary string can be either 0 or 1 → 2 choices. For a string of length 5, total possibilities = 2^5 =32.
+
+150. **What is the hexadecimal value of 1111011011₂?** *[49th Special BCS (Computer Science) nipu bhai mcq 844]*  
+   (a) 3BD  
+   (b) 3DB  
+   (c) 3CB  
+   (d) 3DA
+
+   answer: b — 3DB  
+   explanation: 0011 1101 1011 3 13(D) 11(B)
+
+151. **Adaptive maintenance is required when:** *[49th Special BCS (Computer Science) nipu bhai mcq 845]*  
+   (a) errors are found in software  
+   (b) user requirements are stable  
+   (c) documentation is missing  
+   (d) the environment such as OS, hardware changes
+
+   answer: d — the environment such as OS, hardware changes  
+   explanation: Adaptive maintenance is performed to keep software usable in a changed environment. Examples include updates due to: New operating systems Hardware upgrades New software dependencies
+
+152. **Which of the following will delete all records from the table with the table structure?** *[49th Special BCS (Computer Science) nipu bhai mcq 845]*  
+   (a) ALTER  
+   (b) DELETE  
+   (c) DROP  
+   (d) TRUNCATE
+
+   answer: c — DROP  
+   explanation: TRUNCATE removes all records from a table but keeps the table structure for future use. DELETE can remove records too, but it can have a WHERE clause and is slower because it logs individual row deletions. DROP deletes the entire table and its structure. ALTER is used to modify table structure, not delete records.
+
 ## Hardware Components & Peripherals (8)
+
 
 
 
@@ -1414,7 +1497,8 @@ MCQ **previous-year questions** for **Computer Fundamental**, transcribed from t
    answer: d — shelf life  
    explanation: Performance characteristics of a hard disk are factors that describe how fast or efficiently the disk performs operations. ▪ Data transfer time → Time required to transfer data between disk and computer. ▪ Response time → Time taken by the disk to respond to a request. ▪ Power consumption → Indicates energy efficiency and operational characteristics. ▪ Shelf life → Refers to how long a disk can remain stored without use. It is not a performance characteristic.
 
-## ICT & Emerging Technology (5)
+## ICT & Emerging Technology (6)
+
 
 
 
@@ -1466,7 +1550,17 @@ MCQ **previous-year questions** for **Computer Fundamental**, transcribed from t
    answer: a — Quick Response Code  
    explanation: ## Combined bank — Officer (IT) — 27/07/2026 (Total Marks: 100)
 
+6. **__________refers to information about data.** *[49th Special BCS (Computer Science) nipu bhai mcq 844]*  
+   (a) Hyper data  
+   (b) Tera data  
+   (c) Meta data  
+   (d) Big data
+
+   answer: c — Meta data  
+   explanation: Hyper data: Not standard; no common meaning. Tera data: Refers to very large data size. Meta data : Data that describes other data. Big data: Extremely large datasets for analysis. ▪ Metadata is data about data. ▪ It provides information such as: ▪ Format, size, creation date, author, and structure of data.
+
 ## Number Systems & Data Representation (5)
+
 
 
 
@@ -1520,6 +1614,7 @@ MCQ **previous-year questions** for **Computer Fundamental**, transcribed from t
    explanation: Given- Maximum frequency = 3.4 kHz Sampling rate = 8 kHz = 8000 samples/s Quantization = 8 bits/sample So, PCM Bit Rate = Sampling Rate × Bits per Sample = 8000 × 8 = 64000 bits/s = 64 kbps
 
 ## Acronyms & Abbreviations (1)
+
 
 1. **CBS full form** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 816]*  
    (a) Central Banking System  

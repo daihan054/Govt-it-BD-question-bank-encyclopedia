@@ -1,5 +1,5 @@
 <!-- TOC START -->
-**Table of Contents** — 5 subtopics · 19 questions
+**Table of Contents** — 6 subtopics · 20 questions
 
 MCQ **previous-year questions** for **Web Technology**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
@@ -8,12 +8,14 @@ MCQ **previous-year questions** for **Web Technology**, transcribed from the Nip
 - [HTTP & Status Codes (3)](#http--status-codes-3)
 - [CSS & Styling (1)](#css--styling-1)
 - [PHP & Server-Side (1)](#php--server-side-1)
+- [Scripting & JavaScript (1)](#scripting--javascript-1)
 
 <!-- TOC END -->
 
 ---
 
 ## HTML, XML & Web Fundamentals (11)
+
 
 
 
@@ -121,6 +123,7 @@ MCQ **previous-year questions** for **Web Technology**, transcribed from the Nip
 
 
 
+
 1. **Which protocol resolves domain names to IP addresses?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 772]*  
    (a) DHCP  
    (b) DNS  
@@ -149,6 +152,7 @@ MCQ **previous-year questions** for **Web Technology**, transcribed from the Nip
    explanation: The valid extended ACL rule is: \*\*access-list 101 deny tcp any host 172.16.1.50 eq 80\*\* 101 — Extended ACL number. deny — Blocks matching traffic tcp — Specifies TCP traffic any — Matches traffic from any source. host 172.16.1.50 — Specifies the destination web server. eq 80 — Matches destination port 80 (HTTP).
 
 ## HTTP & Status Codes (3)
+
 
 
 
@@ -196,6 +200,7 @@ MCQ **previous-year questions** for **Web Technology**, transcribed from the Nip
 ## CSS & Styling (1)
 
 
+
 1. **Which technology supports remote procedure calls with strongly service contracts?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 791]*  
    (a) CSS  
    (b) gRPC  
@@ -207,6 +212,7 @@ MCQ **previous-year questions** for **Web Technology**, transcribed from the Nip
 
 ## PHP & Server-Side (1)
 
+
 1. **What is the use of Client-side scripting?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 818]*  
    (a) PHP  
    (b) Java Servlet  
@@ -215,3 +221,14 @@ MCQ **previous-year questions** for **Web Technology**, transcribed from the Nip
 
    answer: c — JavaScript  
    explanation: \*\*Client-side scripting\*\* means the script runs \*\*on the user's web browser (client)\*\* rather than on the web server. \*\*JavaScript\*\* is the most common client-side scripting language.
+
+## Scripting & JavaScript (1)
+
+1. **Which one below is an example of a NoSQL database?** *[49th Special BCS (Computer Science) nipu bhai mcq 836]*  
+   (a) MySQL  
+   (b) MongoDB  
+   (c) Oracle  
+   (d) PostgreSQL
+
+   answer: b — MongoDB  
+   explanation: MongoDB is a NoSQL database, meaning it stores data in flexible, JSON-like documents rather than fixed tables with rows and columns. Options A, C, and D are all classic examples of Relational (RDBMS) databases that use structured tables and SQL queries.

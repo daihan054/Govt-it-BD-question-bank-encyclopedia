@@ -1,18 +1,19 @@
 <!-- TOC START -->
-**Table of Contents** — 4 subtopics · 6 questions
+**Table of Contents** — 4 subtopics · 8 questions
 
 MCQ **previous-year questions** for **Electrical And Electronics**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
-- [Semiconductor Devices & Diodes (2)](#semiconductor-devices--diodes-2)
+- [Semiconductor Devices & Diodes (3)](#semiconductor-devices--diodes-3)
 - [Transistors, Op-Amps & Amplifier Circuits (2)](#transistors-op-amps--amplifier-circuits-2)
+- [Circuits & Components (2)](#circuits--components-2)
 - [Power Systems & Generation (1)](#power-systems--generation-1)
-- [Circuits & Components (1)](#circuits--components-1)
 
 <!-- TOC END -->
 
 ---
 
-## Semiconductor Devices & Diodes (2)
+## Semiconductor Devices & Diodes (3)
+
 
 
 1. **Memory consisting of electronic circuits attached into silicon chip is known as** *[nipu bhai mcq 751]*  
@@ -33,7 +34,17 @@ MCQ **previous-year questions** for **Electrical And Electronics**, transcribed 
    answer: b — Silicon  
    explanation: Silicon is the dominant semiconductor material used in modern integrated circuits and electronic devices. Why silicon? ▪ Abundant ▪ Relatively inexpensive ▪ Good thermal stability ▪ Electrical properties can be controlled through doping ▪ Forms high-quality silicon dioxide (SiO₂), important in semiconductor fabrication
 
+3. **Working principle of a Tunnel Diode:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 848]*  
+   (a) Quantum mechanical tunneling  
+   (b) Zener breakdown  
+   (c) Avalanche breakdown  
+   (d) lonization tunneling
+
+   answer: a — Quantum mechanical tunneling  
+   explanation: A Tunnel Diode works based on the principle of quantum mechanical tunneling. It is a heavily doped p-n junction, which creates a very thin depletion region. Because the depletion layer is extremely thin, electrons can tunnel through the potential barrier even when they normally would not have enough energy to cross it.
+
 ## Transistors, Op-Amps & Amplifier Circuits (2)
+
 
 
 1. **A dynamic RAM consists of** *[nipu bhai mcq 751]*  
@@ -54,18 +65,8 @@ MCQ **previous-year questions** for **Electrical And Electronics**, transcribed 
    answer: c — Emitter, Base, Collector  
    explanation: A Bipolar Junction Transistor (BJT) has three terminals: ▪ Emitter: Supplies the charge carriers (electrons or holes). ▪ Base: Controls the flow of charge carriers. ▪ Collector: Collects the charge carriers.
 
-## Power Systems & Generation (1)
+## Circuits & Components (2)
 
-1. **Which device is used to protect an electrical circuit from excessive current?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 802]*  
-   (a) Circuit Breaker  
-   (b) Fuse  
-   (c) Transformer  
-   (d) Resistor
-
-   answer: a — Circuit Breaker  
-   explanation: a Circuit Breaker – অতিরিক্ত current হলে circuit স্বয়ংক্রিয়ভাবে বন্ধ করে; এটিও protection device. (b) Fuse – অতিরিক্ত current হলে fuse-এর wire গলে গিয়ে circuit বিচ্ছিন্ন করে, ফলে circuit রক্ষা পায়। (c) Transformer – AC voltage বাড়ায় বা কমায়; circuit protection-এর প্রধান কাজ নয়। (d) Resistor – Current-এর প্রবাহ নিয়ন্ত্রণ/সীমিত করে; protection device হিসেবে ব্যবহৃত হয় না।
-
-## Circuits & Components (1)
 
 1. **Which instrument is used to measure the insulation resistance of an electrical circuit?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 802]*  
    (a) Fault Tester  
@@ -75,3 +76,26 @@ MCQ **previous-year questions** for **Electrical And Electronics**, transcribed 
 
    answer: b — Megger  
    explanation: a Fault Tester – Electrical circuit-এর fault/ত্রুটি শনাক্ত করতে ব্যবহৃত হয়। (b) Megger – Electrical circuit-এর insulation resistance মাপতে ব্যবহৃত হয়। (c) Digital Multimeter – সাধারণত Voltage, Current ও Resistance মাপতে ব্যবহৃত হয়। (d) Wattmeter – Electrical Power (Watt) মাপতে ব্যবহৃত হয়।
+
+2. **The phase difference between voltage and current in a series RLC circuit with** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 849]*  
+   R = 100 Ω, XL = 300 Ω and XC = 100 Ω is: (49th Special BCS-2025 Information and Communication Technology (281) Exam: 10.10.2025) [nipu bhai mcq 849]
+
+   (a) 0°  
+   (b) 90°  
+   (c) 45°  
+   (d) 60°
+
+   answer: d — 60°  
+   explanation: For a series RLC circuit, the phase angle is: tan φ = (XL - XC) / R Given: R = 100 Ω XL = 300 Ω XC = 100 Ω So, tan φ = (300 - 100) / 100 = 200 / 100 = 2 Therefore, φ = tan⁻¹(2) ≈ 63.4°
+
+## Power Systems & Generation (1)
+
+
+1. **Which device is used to protect an electrical circuit from excessive current?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 802]*  
+   (a) Circuit Breaker  
+   (b) Fuse  
+   (c) Transformer  
+   (d) Resistor
+
+   answer: a — Circuit Breaker  
+   explanation: a Circuit Breaker – অতিরিক্ত current হলে circuit স্বয়ংক্রিয়ভাবে বন্ধ করে; এটিও protection device. (b) Fuse – অতিরিক্ত current হলে fuse-এর wire গলে গিয়ে circuit বিচ্ছিন্ন করে, ফলে circuit রক্ষা পায়। (c) Transformer – AC voltage বাড়ায় বা কমায়; circuit protection-এর প্রধান কাজ নয়। (d) Resistor – Current-এর প্রবাহ নিয়ন্ত্রণ/সীমিত করে; protection device হিসেবে ব্যবহৃত হয় না।
