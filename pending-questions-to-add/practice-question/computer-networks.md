@@ -1,12 +1,12 @@
 <!-- TOC START -->
-**Table of Contents** — 16 subtopics · 186 questions
+**Table of Contents** — 16 subtopics · 192 questions
 
 MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu bhai book - with answers and explanations. These came from no real exam, so under RULE 1c they belong in `practice mcq questions/` once reviewed and are never counted in the previous-year count reports.
 
 - [OSI & TCP-IP Model (37)](#osi--tcp-ip-model-37)
-- [Network Devices & Configuration (22)](#network-devices--configuration-22)
+- [Network Devices & Configuration (25)](#network-devices--configuration-25)
+- [Networking Fundamentals & Terminology (22)](#networking-fundamentals--terminology-22)
 - [LAN Technologies & Media Access (20)](#lan-technologies--media-access-20)
-- [Networking Fundamentals & Terminology (19)](#networking-fundamentals--terminology-19)
 - [Application Layer Protocols (14)](#application-layer-protocols-14)
 - [Multiplexing & Data Rate (12)](#multiplexing--data-rate-12)
 - [Data Link Layer & Flow Control (9)](#data-link-layer--flow-control-9)
@@ -25,6 +25,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
 ---
 
 ## OSI & TCP-IP Model (37)
+
 
 
 
@@ -384,7 +385,8 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    answer: d — Network layer  
    explanation: In the network layer, which is the third layer of the OSI (Open Systems Interconnection) model, packet filtering firewalls are implemented.
 
-## Network Devices & Configuration (22)
+## Network Devices & Configuration (25)
+
 
 
 
@@ -588,7 +590,240 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    answer: b — Overlap in time  
    explanation: Concurrent processes are processes that share the CPU and memory. They do overlap in time while execution. At a time CPU entertain only one process but it can switch to other without completing it as a whole.
 
+23. **Context switching involves:** *[nipu bhai mcq 585]*  
+   (a) Changing files  
+   (b) Kernel to user switch  
+   (c) Saving/restoring CPU state  
+   (d) Ending processes
+
+   answer: c — Saving/restoring CPU state  
+   explanation: Context switching occurs when the CPU switches from one process to another. The current state of the running process is saved, and the state of the new process is restored.
+
+24. **Which causes context switching?** *[nipu bhai mcq 586]*  
+   (a) File creation  
+   (b) I/O completion  
+   (c) CPU burst ends  
+   (d) All of the above
+
+   answer: d — All of the above  
+   explanation: Context switching can occur after I/O operations or when a CPU burst ends, as the OS may choose to switch processes based on scheduling needs.
+
+25. **Concurrent processes are processes that** *[nipu bhai mcq 590]*  
+   (a) Do not overlap in time  
+   (b) Overlap in time  
+   (c) Are executed by a processor at the same time  
+   (d) None of the above
+
+   answer: b — Overlap in time  
+   explanation: Concurrent processes are processes that share the CPU and memory. They do overlap in time while execution. At a time CPU entertain only one process but it can switch to other without completing it as a whole.
+
+## Networking Fundamentals & Terminology (22)
+
+
+
+
+
+
+1. **What is a computer network?** *[nipu bhai mcq 440]*  
+   (a) A device used to display information on a computer screen  
+   (b) A collection of interconnected computers and devices that can communicate and share resources  
+   (c) A type of software used to create documents and presentations  
+   (d) The physical casing that protects a computer's internal components
+
+   answer: b — A collection of interconnected computers and devices that can communicate and share resources  
+   explanation: A computer network is two or more computers and devices joined by links so they can exchange messages and share resources such as files, printers and one internet connection. A screen, office software and the casing of a computer are not networks.
+
+2. **________ is a communication system that spans through a large area.** *[nipu bhai mcq 440]*  
+   (a) Wide Area Networks (WAN)  
+   (b) Metropolitan Area Networks (MAN)  
+   (c) Local Area Networks (LAN)  
+   (d) Personal Area Network (PAN)
+
+   answer: a — Wide Area Networks (WAN)  
+   explanation: Internet communication is an example of WAN technology. Wide Area Network (WAN), as the name suggests is used for covering large areas in a network such as a state, country, etc. MANs are used to cover the network of the Metropolitan regions. LANs cover a limited area. PAN is used for individual network purposes.
+
+3. **Which type of network usually covers a city?** *[nipu bhai mcq 440]*  
+   (a) LAN  
+   (b) MAN  
+   (c) WAN  
+   (d) PAN
+
+   answer: b — MAN  
+   explanation: MAN (Metropolitan Area Network) covers a city or metropolitan area. - It is larger than a LAN but smaller than a WAN. - Example: City-wide cable TV network or ISP network within a city.
+
+4. **Which of the following is an example of a LAN?** *[nipu bhai mcq 440]*  
+   (a) Internet  
+   (b) College computer lab  
+   (c) City cable TV network  
+   (d) Mobile Bluetooth
+
+   answer: b — College computer lab  
+   explanation: LAN (Local Area Network) connects computers within a limited area like a building or campus. Internet → WAN (global network) City cable TV network → MAN (city-level network) Mobile Bluetooth → PAN (personal area network, very small range)
+
+5. **A local area network** *[nipu bhai mcq 440]*  
+   (a) That connects thirty personal computers can provide more computing power than a minicomputer.  
+   (b) Controls error detection and correction.  
+   (c) Constructs packets of data and sends them across the network.  
+   (d) None of these
+
+   answer: a — That connects thirty personal computers can provide more computing power than a minicomputer.  
+   explanation: A Local Area Network (LAN) that connect thirty personal computers can provide more computing power than a minicomputer. It is because LAN'S are designed to allow resources to be shared between personal computers or workstations A LAN connects devices within a limited area like a home, school, or office allowing them to share resources such as files, printers, and internet access. A LAN allows multiple PCs to share resources and potentially distribute computing tasks. Components of a LAN: Devices (Nodes), Switches, Routers, Cable/Wi-Fi, NIC's | LAN Feature | Details | |---|---| | Geographical Range | Small (typically within a single building or campus) | | Ownership | Usually privately owned | | Speed | High-speed (typically 100 Mbps to 10 Gbps) | | Transmission | Wired (Ethernet) or wireless (Wi-Fi) | | Topology | Star, Bus, Ring, or Mesh | | Devices connected | Computers, printers, servers, routers, switches, etc. | Controls error detection and correction: This is a function of the Data Link Layer in the OSI model, not specifically the LAN as a concept.
+
+6. **What is internet?** *[nipu bhai mcq 441]*  
+   (a) A network of interconnected local area networks  
+   (b) A collection of unrelated computers  
+   (c) Interconnection of wide area networks  
+   (d) A single network
+
+   answer: c — Interconnection of wide area networks  
+   explanation: The internet is a global network formed by connecting wide area networks (WANs), enabling worldwide communication and data sharing. Intranet: An Intranet is a private network that uses Internet technologies (like web browsers, servers, TCP/IP) but is restricted to an organization.
+
+7. **Which of this is not a network edge device?** *[nipu bhai mcq 441]*  
+   (a) PC  
+   (b) Smartphones  
+   (c) Servers  
+   (d) Switch
+
+   answer: d — Switch  
+   explanation: Network edge devices refer to host systems, which can host applications like web browser. A switch can't operate as a host, but as a central device which can be used to manage network communication.
+
+8. **A network which is constructed by using public wires to connect to a private network is called ________** *[nipu bhai mcq 442]*  
+   (a) Local Area Network  
+   (b) Wide Area Network  
+   (c) Personal Area Network  
+   (d) Virtual Private Network
+
+   answer: d — Virtual Private Network  
+   explanation: A VPN uses public wires (like the Internet) to create a secure connection to a private network. It ensures privacy, encryption, and secure access for remote users.
+
+9. **Protocols are** *[nipu bhai mcq 443]*  
+   (a) Agreements on how communication components and DTE's are to communicate.  
+   (b) Logical communication channels used for transferring data.  
+   (c) Physical communication channels used for transferring data.  
+   (d) None of the above
+
+   answer: a — Agreements on how communication components and DTE's are to communicate.  
+   explanation: Protocols is a set of rules. It is an agreement between the communicating parties on how communication should proceed. A protocol is a set of rules and conventions that define how devices communicate over a network. This includes: - How data is formatted - How data is transmitted and received - How errors are handled - How devices establish and terminate connections
+
+10. **The X.25 standard specifies a** *[nipu bhai mcq 471]*  
+   (a) Technique for dial access  
+   (b) Technique for start-stop data  
+   (c) Data bit rare  
+   (d) DTE/DCE interface
+
+   answer: d — DTE/DCE interface  
+   explanation: X.25 is an interface between data terminal equipment (DTE) and data circuit-terminating equipment (DCE) for terminal operation in the packet mode on public data network.
+
+11. **When a collection of various computers appears as a single coherent system to its clients, what is this called?** *[nipu bhai mcq 487]*  
+   (a) mail system  
+   (b) networking system  
+   (c) computer network  
+   (d) distributed system
+
+   answer: d — distributed system  
+   explanation: A Computer network is defined as a collection of interconnected computers which uses a single technology for connection. A distributed system is also the same as computer network but the main difference is that the whole collection of computers appears to its users as a single coherent system. Example:- World wide web
+
+12. **What are nodes in a computer network?** *[nipu bhai mcq 487]*  
+   (a) the computer that routes the data  
+   (b) the computer that terminates the data  
+   (c) the computer that originates the data  
+   (d) all of the mentioned
+
+   answer: d — all of the mentioned  
+   explanation: In a computer network, a node can be anything that is capable of sending data or receiving data or even routing the data to its destination. Routers, Computers and Smartphones are some examples of network nodes.
+
+13. **Which of the following is an application layer service?** *[nipu bhai mcq 491]*  
+   (a) Network virtual terminal  
+   (b) File transfer, access, and management  
+   (c) Mail service  
+   (d) All of the mentioned
+
+   answer: d — All of the mentioned  
+   explanation: The services provided by the application layer are network virtual terminal, file transfer, access and management, mail services, directory services, various file and data operations.
+
+14. **Who coined the term "cyberspace"?** *[nipu bhai mcq 506]*  
+   (a) Andrew Tannenbaum  
+   (b) Scott Fahlman  
+   (c) William Gibson  
+   (d) Richard Stallman
+
+   answer: c — William Gibson  
+   explanation: In the year 1982, an American–Canadian fiction pioneer cum writer, William Gibson explored the different streams of technologies and coined the term "cyberspace". The term defines interconnected technologies that help in sharing information, interact with digital devices, storage and digital entertainment, computer and network security and stuff related to information technology.
+
+15. **The amateur or newbie in the field of hacking who don't have many skills about coding and in-depth working of security and hacking tools are called ________** *[nipu bhai mcq 506]*  
+   (a) Sponsored Hackers  
+   (b) Hactivists  
+   (c) Script Kiddies  
+   (d) Whistle Blowers
+
+   answer: c — Script Kiddies  
+   explanation: Script Kiddies are new to hacking and at the same time do not have many interests in developing coding skills or find bugs of their own in systems; rather they prefer downloading of available tools (developed by elite hackers) and use them to break any system or network. They just try to gain attention of their friend circles.
+
+16. **Transit time and response time measure the ______ of a network** *[nipu bhai mcq 515]*  
+   (a) Performance  
+   (b) Reliability  
+   (c) Security  
+   (d) Longevity
+
+   answer: a — Performance  
+   explanation: Transit time and response time say how fast the network does its work, so they measure performance. Reliability concerns failure, and security concerns protection.
+
+17. **Network failure is primarily a ______ issue.** *[nipu bhai mcq 515]*  
+   (a) Performance  
+   (b) Reliability  
+   (c) Security  
+   (d) Longevity
+
+   answer: b — Reliability  
+   explanation: A network going down is a reliability problem: reliability is measured by how often it fails, how long it takes to recover and how robust it is against disaster.
+
+18. **______ is a network reliability issue.** *[nipu bhai mcq 515]*  
+   (a) The number of users  
+   (b) The type of transmission medium  
+   (c) The frequency of failure  
+   (d) Unauthorized access
+
+   answer: c — The frequency of failure  
+   explanation: How often the network fails is a reliability measure. The number of users and the medium affect performance, and unauthorized access is a security issue.
+
+19. **Which of the following deals with network intrusion detection and real-time traffic analysis?** *[nipu bhai mcq 533]*  
+   (a) John the Ripper  
+   (b) L0phtCrack  
+   (c) Snort  
+   (d) Nessus
+
+   answer: c — Snort  
+   explanation: Snort is a network intrusion detecting application that deals with real-time traffic analysis. As the rules are set and kept updated, they help in matching patterns against known patterns and protect your network.
+
+20. **I/O-bound process spends more time in:** *[nipu bhai mcq 586]*  
+   (a) CPU  
+   (b) I/O  
+   (c) RAM  
+   (d) Cache
+
+   answer: b — I/O  
+   explanation: I/O-bound processes frequently wait for I/O operations to complete, meaning they spend more time interacting with devices like disks or network interfaces.
+
+21. **Which of the following is a feature of a distributed system?** *[nipu bhai mcq 588]*  
+   (a) Single control of all resources  
+   (b) Processes share memory space  
+   (c) Multiple independent systems coordinate together  
+   (d) All of the above
+
+   answer: c — Multiple independent systems coordinate together  
+   explanation: A distributed system involves multiple independent systems that coordinate their activities, share resources, and communicate over a network.
+
+22. **What is the advantage of caching in remote file access?** *[nipu bhai mcq 590]*  
+   (a) Reduced network traffic by retaining recently accessed disk blocks  
+   (b) Faster network access  
+   (c) Copies of data creates backup automatically  
+   (d) None of the mentioned
+
+   answer: a — Reduced network traffic by retaining recently accessed disk blocks  
+   explanation: Caching in remote file access keeps recently read data on the client, so repeat reads are served locally and network traffic drops.
+
 ## LAN Technologies & Media Access (20)
+
 
 
 
@@ -774,184 +1009,8 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    answer: c — line vty 0 4  
    explanation: "line vty 0 4" is used to configure telnet for remote access, "0 4" specifies the number of simultaneous users in this case 5. "login" command is used to specify when the password is to be asked, "enable" is used to access privileged mode and "interface fastEthernet 0/1" is used to access the interface for ethernet port 0/1.
 
-## Networking Fundamentals & Terminology (19)
-
-
-
-
-
-1. **What is a computer network?** *[nipu bhai mcq 440]*  
-   (a) A device used to display information on a computer screen  
-   (b) A collection of interconnected computers and devices that can communicate and share resources  
-   (c) A type of software used to create documents and presentations  
-   (d) The physical casing that protects a computer's internal components
-
-   answer: b — A collection of interconnected computers and devices that can communicate and share resources  
-   explanation: A computer network is two or more computers and devices joined by links so they can exchange messages and share resources such as files, printers and one internet connection. A screen, office software and the casing of a computer are not networks.
-
-2. **________ is a communication system that spans through a large area.** *[nipu bhai mcq 440]*  
-   (a) Wide Area Networks (WAN)  
-   (b) Metropolitan Area Networks (MAN)  
-   (c) Local Area Networks (LAN)  
-   (d) Personal Area Network (PAN)
-
-   answer: a — Wide Area Networks (WAN)  
-   explanation: Internet communication is an example of WAN technology. Wide Area Network (WAN), as the name suggests is used for covering large areas in a network such as a state, country, etc. MANs are used to cover the network of the Metropolitan regions. LANs cover a limited area. PAN is used for individual network purposes.
-
-3. **Which type of network usually covers a city?** *[nipu bhai mcq 440]*  
-   (a) LAN  
-   (b) MAN  
-   (c) WAN  
-   (d) PAN
-
-   answer: b — MAN  
-   explanation: MAN (Metropolitan Area Network) covers a city or metropolitan area. - It is larger than a LAN but smaller than a WAN. - Example: City-wide cable TV network or ISP network within a city.
-
-4. **Which of the following is an example of a LAN?** *[nipu bhai mcq 440]*  
-   (a) Internet  
-   (b) College computer lab  
-   (c) City cable TV network  
-   (d) Mobile Bluetooth
-
-   answer: b — College computer lab  
-   explanation: LAN (Local Area Network) connects computers within a limited area like a building or campus. Internet → WAN (global network) City cable TV network → MAN (city-level network) Mobile Bluetooth → PAN (personal area network, very small range)
-
-5. **A local area network** *[nipu bhai mcq 440]*  
-   (a) That connects thirty personal computers can provide more computing power than a minicomputer.  
-   (b) Controls error detection and correction.  
-   (c) Constructs packets of data and sends them across the network.  
-   (d) None of these
-
-   answer: a — That connects thirty personal computers can provide more computing power than a minicomputer.  
-   explanation: A Local Area Network (LAN) that connect thirty personal computers can provide more computing power than a minicomputer. It is because LAN'S are designed to allow resources to be shared between personal computers or workstations A LAN connects devices within a limited area like a home, school, or office allowing them to share resources such as files, printers, and internet access. A LAN allows multiple PCs to share resources and potentially distribute computing tasks. Components of a LAN: Devices (Nodes), Switches, Routers, Cable/Wi-Fi, NIC's | LAN Feature | Details | |---|---| | Geographical Range | Small (typically within a single building or campus) | | Ownership | Usually privately owned | | Speed | High-speed (typically 100 Mbps to 10 Gbps) | | Transmission | Wired (Ethernet) or wireless (Wi-Fi) | | Topology | Star, Bus, Ring, or Mesh | | Devices connected | Computers, printers, servers, routers, switches, etc. | Controls error detection and correction: This is a function of the Data Link Layer in the OSI model, not specifically the LAN as a concept.
-
-6. **What is internet?** *[nipu bhai mcq 441]*  
-   (a) A network of interconnected local area networks  
-   (b) A collection of unrelated computers  
-   (c) Interconnection of wide area networks  
-   (d) A single network
-
-   answer: c — Interconnection of wide area networks  
-   explanation: The internet is a global network formed by connecting wide area networks (WANs), enabling worldwide communication and data sharing. Intranet: An Intranet is a private network that uses Internet technologies (like web browsers, servers, TCP/IP) but is restricted to an organization.
-
-7. **Which of this is not a network edge device?** *[nipu bhai mcq 441]*  
-   (a) PC  
-   (b) Smartphones  
-   (c) Servers  
-   (d) Switch
-
-   answer: d — Switch  
-   explanation: Network edge devices refer to host systems, which can host applications like web browser. A switch can't operate as a host, but as a central device which can be used to manage network communication.
-
-8. **A network which is constructed by using public wires to connect to a private network is called ________** *[nipu bhai mcq 442]*  
-   (a) Local Area Network  
-   (b) Wide Area Network  
-   (c) Personal Area Network  
-   (d) Virtual Private Network
-
-   answer: d — Virtual Private Network  
-   explanation: A VPN uses public wires (like the Internet) to create a secure connection to a private network. It ensures privacy, encryption, and secure access for remote users.
-
-9. **Protocols are** *[nipu bhai mcq 443]*  
-   (a) Agreements on how communication components and DTE's are to communicate.  
-   (b) Logical communication channels used for transferring data.  
-   (c) Physical communication channels used for transferring data.  
-   (d) None of the above
-
-   answer: a — Agreements on how communication components and DTE's are to communicate.  
-   explanation: Protocols is a set of rules. It is an agreement between the communicating parties on how communication should proceed. A protocol is a set of rules and conventions that define how devices communicate over a network. This includes: - How data is formatted - How data is transmitted and received - How errors are handled - How devices establish and terminate connections
-
-10. **The X.25 standard specifies a** *[nipu bhai mcq 471]*  
-   (a) Technique for dial access  
-   (b) Technique for start-stop data  
-   (c) Data bit rare  
-   (d) DTE/DCE interface
-
-   answer: d — DTE/DCE interface  
-   explanation: X.25 is an interface between data terminal equipment (DTE) and data circuit-terminating equipment (DCE) for terminal operation in the packet mode on public data network.
-
-11. **When a collection of various computers appears as a single coherent system to its clients, what is this called?** *[nipu bhai mcq 487]*  
-   (a) mail system  
-   (b) networking system  
-   (c) computer network  
-   (d) distributed system
-
-   answer: d — distributed system  
-   explanation: A Computer network is defined as a collection of interconnected computers which uses a single technology for connection. A distributed system is also the same as computer network but the main difference is that the whole collection of computers appears to its users as a single coherent system. Example:- World wide web
-
-12. **What are nodes in a computer network?** *[nipu bhai mcq 487]*  
-   (a) the computer that routes the data  
-   (b) the computer that terminates the data  
-   (c) the computer that originates the data  
-   (d) all of the mentioned
-
-   answer: d — all of the mentioned  
-   explanation: In a computer network, a node can be anything that is capable of sending data or receiving data or even routing the data to its destination. Routers, Computers and Smartphones are some examples of network nodes.
-
-13. **Which of the following is an application layer service?** *[nipu bhai mcq 491]*  
-   (a) Network virtual terminal  
-   (b) File transfer, access, and management  
-   (c) Mail service  
-   (d) All of the mentioned
-
-   answer: d — All of the mentioned  
-   explanation: The services provided by the application layer are network virtual terminal, file transfer, access and management, mail services, directory services, various file and data operations.
-
-14. **Who coined the term "cyberspace"?** *[nipu bhai mcq 506]*  
-   (a) Andrew Tannenbaum  
-   (b) Scott Fahlman  
-   (c) William Gibson  
-   (d) Richard Stallman
-
-   answer: c — William Gibson  
-   explanation: In the year 1982, an American–Canadian fiction pioneer cum writer, William Gibson explored the different streams of technologies and coined the term "cyberspace". The term defines interconnected technologies that help in sharing information, interact with digital devices, storage and digital entertainment, computer and network security and stuff related to information technology.
-
-15. **The amateur or newbie in the field of hacking who don't have many skills about coding and in-depth working of security and hacking tools are called ________** *[nipu bhai mcq 506]*  
-   (a) Sponsored Hackers  
-   (b) Hactivists  
-   (c) Script Kiddies  
-   (d) Whistle Blowers
-
-   answer: c — Script Kiddies  
-   explanation: Script Kiddies are new to hacking and at the same time do not have many interests in developing coding skills or find bugs of their own in systems; rather they prefer downloading of available tools (developed by elite hackers) and use them to break any system or network. They just try to gain attention of their friend circles.
-
-16. **Transit time and response time measure the ______ of a network** *[nipu bhai mcq 515]*  
-   (a) Performance  
-   (b) Reliability  
-   (c) Security  
-   (d) Longevity
-
-   answer: a — Performance  
-   explanation: Transit time and response time say how fast the network does its work, so they measure performance. Reliability concerns failure, and security concerns protection.
-
-17. **Network failure is primarily a ______ issue.** *[nipu bhai mcq 515]*  
-   (a) Performance  
-   (b) Reliability  
-   (c) Security  
-   (d) Longevity
-
-   answer: b — Reliability  
-   explanation: A network going down is a reliability problem: reliability is measured by how often it fails, how long it takes to recover and how robust it is against disaster.
-
-18. **______ is a network reliability issue.** *[nipu bhai mcq 515]*  
-   (a) The number of users  
-   (b) The type of transmission medium  
-   (c) The frequency of failure  
-   (d) Unauthorized access
-
-   answer: c — The frequency of failure  
-   explanation: How often the network fails is a reliability measure. The number of users and the medium affect performance, and unauthorized access is a security issue.
-
-19. **Which of the following deals with network intrusion detection and real-time traffic analysis?** *[nipu bhai mcq 533]*  
-   (a) John the Ripper  
-   (b) L0phtCrack  
-   (c) Snort  
-   (d) Nessus
-
-   answer: c — Snort  
-   explanation: Snort is a network intrusion detecting application that deals with real-time traffic analysis. As the rules are set and kept updated, they help in matching patterns against known patterns and protect your network.
-
 ## Application Layer Protocols (14)
+
 
 
 
@@ -1089,6 +1148,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
 
 
 
+
 1. **FDM devices can operate** *[nipu bhai mcq 455]*  
    (a) On multipoint analog data channels  
    (b) More efficiently than dumb TDMS  
@@ -1203,6 +1263,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
 
 
 
+
 1. **Which of the following tasks is not done by data link layer?** *[nipu bhai mcq 453]*  
    (a) framing  
    (b) error control  
@@ -1285,6 +1346,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    explanation: In sliding window protocol (stop and wait): Average number of transmission of single packet = (1 / (1 – P)) (where P = probability of packet error) So for 100 packets = 100 × (1 / (1 – 0.2)) = 100 × (1 / 0.8) = 125
 
 ## Routing Protocols (9)
+
 
 
 
@@ -1376,6 +1438,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
 
 
 
+
 1. **A network that requires human intervention to route signals is called a** *[nipu bhai mcq 475]*  
    (a) Bus network  
    (b) Ring network  
@@ -1449,6 +1512,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    explanation: Computer viruses are man made: somebody writes the code deliberately. Nothing about them arises on its own.
 
 ## Wireless & Mobile Communication (8)
+
 
 
 
@@ -1530,6 +1594,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
 
 
 
+
 1. **IP address can be used to specify a broadcast and map to hardware broadcast if available. By conversion broadcast address has hosted all bits** *[nipu bhai mcq 466]*  
    (a) 0  
    (b) 1  
@@ -1599,6 +1664,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
 
 
 
+
 1. **Communication via circuit switching involves three phases which are:** *[nipu bhai mcq 454]*  
    (a) Circuit establishment, data transfer, circuit disconnect.  
    (b) Circuit establishment, data compression, circuit disconnect.  
@@ -1659,6 +1725,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
 
 
 
+
 1. **Which of the following isn't a type of transmission mode?** *[nipu bhai mcq 442]*  
    (a) physical  
    (b) simplex  
@@ -1705,6 +1772,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    explanation: Start and stop bits used in serial communication to achieve synchronization. These are not a part of data.
 
 ## Error Detection & Correction (5)
+
 
 
 
@@ -1761,6 +1829,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
 
 
 
+
 1. **Manchester code is a** *[nipu bhai mcq 456]*  
    (a) Non-return to zero code  
    (b) Polar code  
@@ -1789,6 +1858,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    explanation: The frequency range of coaxial cable = 10^6 Hz to 10^8 Hz
 
 ## Network Topologies (2)
+
 
 
 

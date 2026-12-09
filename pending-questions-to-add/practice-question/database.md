@@ -1,10 +1,10 @@
 <!-- TOC START -->
-**Table of Contents** — 3 subtopics · 20 questions
+**Table of Contents** — 3 subtopics · 21 questions
 
 MCQ **practice questions** for **Database**, transcribed from the Nipu bhai book - with answers and explanations. These came from no real exam, so under RULE 1c they belong in `practice mcq questions/` once reviewed and are never counted in the previous-year count reports.
 
 - [DBMS Concepts & Architecture (14)](#dbms-concepts--architecture-14)
-- [SQL Commands & Queries (5)](#sql-commands--queries-5)
+- [SQL Commands & Queries (6)](#sql-commands--queries-6)
 - [Normalization (1)](#normalization-1)
 
 <!-- TOC END -->
@@ -12,6 +12,7 @@ MCQ **practice questions** for **Database**, transcribed from the Nipu bhai book
 ---
 
 ## DBMS Concepts & Architecture (14)
+
 
 
 
@@ -160,7 +161,8 @@ MCQ **practice questions** for **Database**, transcribed from the Nipu bhai book
    answer: b — Phishing email  
    explanation: Social engineering manipulates people to divulge confidential information. Phishing emails trick users into giving passwords or sensitive data.
 
-## SQL Commands & Queries (5)
+## SQL Commands & Queries (6)
+
 
 
 
@@ -214,7 +216,17 @@ MCQ **practice questions** for **Database**, transcribed from the Nipu bhai book
    answer: b — n, 0  
    explanation: When system contains 'n' processor and 'n' processes, then maximum number of processes in running state can be 'n' with each processor containing maximum of one process in the running state. The minimum number is zero with no processor having a process in running state.
 
+6. **If there are 32 segments, each of size 1 K bytes, then the logical address should have** *[nipu bhai mcq 572]*  
+   (a) 13 bits  
+   (b) 14 bits  
+   (c) 15 bits  
+   (d) 16 bits
+
+   answer: c — 15 bits  
+   explanation: To specify a particular segment, 5 bits are required (since 2^5 = 32). Having selected a segment, to select a particular byte one needs 10 bits (since 2^10 1K byte). So, totally 5 + 10 = 15 bits are needed.
+
 ## Normalization (1)
+
 
 
 1. **Cryptography primarily deals with:** *[nipu bhai mcq 520]*  

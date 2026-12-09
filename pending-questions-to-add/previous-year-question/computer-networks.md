@@ -1,5 +1,5 @@
 <!-- TOC START -->
-**Table of Contents** — 11 subtopics · 83 questions
+**Table of Contents** — 12 subtopics · 84 questions
 
 MCQ **previous-year questions** for **Computer Networks**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
@@ -14,12 +14,14 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
 - [Physical Layer & Transmission Media (2)](#physical-layer--transmission-media-2)
 - [IPv6 Addressing (2)](#ipv6-addressing-2)
 - [Wireless & Mobile Communication (1)](#wireless--mobile-communication-1)
+- [Multiplexing & Data Rate (1)](#multiplexing--data-rate-1)
 
 <!-- TOC END -->
 
 ---
 
 ## Application Layer Protocols (26)
+
 
 
 
@@ -263,6 +265,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
 
 
 
+
 1. **Which of the following pairs is an example of transport layer protocols of the OSI model?** *[BPSC Assistant Maintenance Engineer 2022 nipu bhai mcq 445]*  
    (a) IP, ICMP  
    (b) ARP, IP  
@@ -421,6 +424,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
 
 
 
+
 1. **What is the primary function of Network Address Translation (NAT)?** *[Officer (IT) 2026 nipu bhai mcq 465]*  
    (a) Encrypt network traffic  
    (b) Convert private IP addresses into public IP addresses  
@@ -543,6 +547,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
 
 
 
+
 1. **Which network device connects multiple computers within a Local Area Network (LAN)?** *[Officer (IT) 2026 nipu bhai mcq 441]*  
    (a) Modem  
    (b) Switch  
@@ -646,6 +651,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
 
 
 
+
 1. **Which routing protocol uses hop count as a metric?** *[Senior Officer (IT) 2026 nipu bhai mcq 467]*  
    (a) OSPF  
    (b) RIP  
@@ -674,6 +680,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    explanation: RIP uses hop count, the number of routers a packet must cross, and allows at most 15 hops. OSPF uses link cost, BGP uses path attributes and EIGRP uses a composite metric.
 
 ## Network Types & Topology (3)
+
 
 
 
@@ -708,6 +715,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
 
 
 
+
 1. **In a network, the response and transit time is used to assess —** *[Combined Bank Officer (IT) 2024 nipu bhai mcq 482]*  
    (a) Reliability  
    (b) Longevity  
@@ -739,6 +747,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
 
 
 
+
 1. **Which switching technique is used by the Internet?** *[Officer (IT) 2026 nipu bhai mcq 466]*  
    (a) Circuit Switching  
    (b) Packet Switching  
@@ -758,6 +767,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    explanation: The internet uses packet switching: the data is split into packets that are routed independently and reassembled at the far end. Circuit switching would hold a dedicated path for the whole session.
 
 ## Physical Layer & Transmission Media (2)
+
 
 
 
@@ -783,6 +793,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
 
 
 
+
 1. **একটি IPV6 address এর দৈর্ঘ্য কত?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 483]*  
    (a) 32 bits  
    (b) 128 bits  
@@ -804,6 +815,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
 ## Wireless & Mobile Communication (1)
 
 
+
 1. **The type of internet connection might be compared to regular telephone call, in a term of its duration:** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 486]*  
    (a) Baseband  
    (b) Broadband  
@@ -812,3 +824,14 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
 
    answer: c — Dial up  
    explanation: A dial-up connection is like an ordinary telephone call: you connect for the length of the session and hang up afterwards, and the line is busy while you are on it. Baseband and broadband describe signalling, not duration.
+
+## Multiplexing & Data Rate (1)
+
+1. **Which of the following is an appropriate description of throughput in a computer system?** *[Senior Officer (IT) 2025 nipu bhai mcq 582]*  
+   (a) The time required to complete one process.  
+   (b) The number of processes completed in a unit of time.  
+   (c) The total CPU time spent per process.  
+   (d) The ratio of busy to idle CPU time.
+
+   answer: b — The number of processes completed in a unit of time.  
+   explanation: Throughput is the number of processes completed per unit of time. Time for one process is turnaround time, not throughput.

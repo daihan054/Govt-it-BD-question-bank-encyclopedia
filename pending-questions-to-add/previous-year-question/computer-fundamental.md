@@ -1,9 +1,9 @@
 <!-- TOC START -->
-**Table of Contents** — 3 subtopics · 13 questions
+**Table of Contents** — 3 subtopics · 14 questions
 
 MCQ **previous-year questions** for **Computer Fundamental**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
-- [Computer Fundamentals & Generations (7)](#computer-fundamentals--generations-7)
+- [Computer Fundamentals & Generations (8)](#computer-fundamentals--generations-8)
 - [ICT & Emerging Technology (5)](#ict--emerging-technology-5)
 - [Hardware Components & Peripherals (1)](#hardware-components--peripherals-1)
 
@@ -11,7 +11,8 @@ MCQ **previous-year questions** for **Computer Fundamental**, transcribed from t
 
 ---
 
-## Computer Fundamentals & Generations (7)
+## Computer Fundamentals & Generations (8)
+
 
 
 
@@ -78,7 +79,17 @@ MCQ **previous-year questions** for **Computer Fundamental**, transcribed from t
    answer: a — CPU to execute instructions while I/O transfers data directly to memory  
    explanation: DMA lets a controller move data between a device and memory on its own, so the CPU is free to execute instructions instead of copying every word itself.
 
+8. **The maximum number of processes that can be in ready state in computer system with n CPU's is—** *[Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 583]*  
+   (a) n  
+   (b) n^2  
+   (c) 2n  
+   (d) indepent of n
+
+   answer: d — indepent of n  
+   explanation: The ready state is a queue in memory, and its length does not depend on how many CPUs there are - n CPUs only limit how many can be running at once, not how many can be ready.
+
 ## ICT & Emerging Technology (5)
+
 
 
 
@@ -128,6 +139,7 @@ MCQ **previous-year questions** for **Computer Fundamental**, transcribed from t
    explanation: A user training program is an administrative control: it works through policy and people rather than hardware or code. Security guards are a physical control, and smart cards and encryption are technical controls.
 
 ## Hardware Components & Peripherals (1)
+
 
 
 

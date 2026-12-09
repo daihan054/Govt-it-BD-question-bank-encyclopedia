@@ -1,5 +1,5 @@
 <!-- TOC START -->
-**Table of Contents** — 8 subtopics · 105 questions
+**Table of Contents** — 8 subtopics · 106 questions
 
 MCQ **practice questions** for **Computer Network Security**, transcribed from the Nipu bhai book - with answers and explanations. These came from no real exam, so under RULE 1c they belong in `practice mcq questions/` once reviewed and are never counted in the previous-year count reports.
 
@@ -7,7 +7,7 @@ MCQ **practice questions** for **Computer Network Security**, transcribed from t
 - [Cyber Attacks & Threats (24)](#cyber-attacks--threats-24)
 - [Security Principles (CIA Triad) (21)](#security-principles-cia-triad-21)
 - [Security Devices & Firewalls (8)](#security-devices--firewalls-8)
-- [Malware & Security Threats (7)](#malware--security-threats-7)
+- [Malware & Security Threats (8)](#malware--security-threats-8)
 - [Security Protocols (3)](#security-protocols-3)
 - [Web Security Vulnerabilities (1)](#web-security-vulnerabilities-1)
 - [Cyber Ethics & Cyber Law (1)](#cyber-ethics--cyber-law-1)
@@ -17,6 +17,7 @@ MCQ **practice questions** for **Computer Network Security**, transcribed from t
 ---
 
 ## Cryptography (40)
+
 
 
 
@@ -388,6 +389,7 @@ MCQ **practice questions** for **Computer Network Security**, transcribed from t
 ## Cyber Attacks & Threats (24)
 
 
+
 1. **Which of the following is used in an attempt to render a computer resource unavailable to its intended users?** *[nipu bhai mcq 490]*  
    (a) botnet process  
    (b) worms attack  
@@ -613,6 +615,7 @@ MCQ **practice questions** for **Computer Network Security**, transcribed from t
 ## Security Principles (CIA Triad) (21)
 
 
+
 1. **Installing an Uninterruptible Power Supply (UPS) in a bank server room primarily protects which security objective?** *[nipu bhai mcq 507]*  
    (a) Confidentiality  
    (b) Integrity  
@@ -805,6 +808,7 @@ MCQ **practice questions** for **Computer Network Security**, transcribed from t
 ## Security Devices & Firewalls (8)
 
 
+
 1. **Which of the following devices forwards packets between networks by processing the routing information included in the packet?** *[nipu bhai mcq 488]*  
    (a) firewall  
    (b) bridge  
@@ -877,7 +881,8 @@ MCQ **practice questions** for **Computer Network Security**, transcribed from t
    answer: a — Pharming  
    explanation: Pharming is a strategy and approach used by cybercriminals to create phony web pages and sites in order to mislead users into giving over personal information such as login IDs and passwords.
 
-## Malware & Security Threats (7)
+## Malware & Security Threats (8)
+
 
 
 1. **The full form of Malware is ________** *[nipu bhai mcq 506]*  
@@ -943,7 +948,17 @@ MCQ **practice questions** for **Computer Network Security**, transcribed from t
    answer: b — Spying someone using keylogger  
    explanation: DDoS (Distributed Denial of Service), IPR violation, pornography are mass attacks done using a computer. Spying someone using keylogger is an example of peer-to-peer attack.
 
+8. **A computer is running very slowly. The most likely cause is:** *[nipu bhai mcq 588]*  
+   (a) Too many browser tabs open  
+   (b) Insufficient RAM  
+   (c) Outdated graphics drivers  
+   (d) A disconnected printer
+
+   answer: b — Insufficient RAM  
+   explanation: Reason behind the slowness of computer: - ✓ Insufficient RAM - ✓ Too Many Programs Running at Startup - ✓ Fragmented or Full Hard Drive - ✓ Malware or Viruses - ✓ Outdated or Corrupted Drivers - ✓ Excessive Browser Tabs or Extensions - ✓ Background Processes - ✓ Hard Drive Type
+
 ## Security Protocols (3)
+
 
 
 1. **Which of the following computer network is built on the top of another network?** *[nipu bhai mcq 487]*  
@@ -982,6 +997,7 @@ MCQ **practice questions** for **Computer Network Security**, transcribed from t
 
 ## Web Security Vulnerabilities (1)
 
+
 1. **XSS is abbreviated as ______** *[nipu bhai mcq 510]*  
    (a) Extreme Secure Scripting  
    (b) Cross Site Security  
@@ -992,6 +1008,7 @@ MCQ **practice questions** for **Computer Network Security**, transcribed from t
    explanation: Cross Site Scripting is another popular web application attack type that can hamper the reputation of any site.
 
 ## Cyber Ethics & Cyber Law (1)
+
 
 1. **They are nefarious hackers, and their main motive is to gain financial profit by doing cyber crimes. Who are "they" referred to here?** *[nipu bhai mcq 533]*  
    (a) White Hat Hackers  

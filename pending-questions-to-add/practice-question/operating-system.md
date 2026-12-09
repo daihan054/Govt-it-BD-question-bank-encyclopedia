@@ -1,218 +1,428 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 69 questions
+**Table of Contents** — 7 subtopics · 145 questions
 
 MCQ **practice questions** for **Operating System**, transcribed from the Nipu bhai book - with answers and explanations. These came from no real exam, so under RULE 1c they belong in `practice mcq questions/` once reviewed and are never counted in the previous-year count reports.
 
-- [OS Concepts & Multiprogramming (21)](#os-concepts--multiprogramming-21)
-- [Process Management & Scheduling (17)](#process-management--scheduling-17)
-- [Deadlock (14)](#deadlock-14)
-- [Virtual Memory & Paging (9)](#virtual-memory--paging-9)
-- [Process Synchronization (4)](#process-synchronization-4)
-- [File Systems & Disk Management (2)](#file-systems--disk-management-2)
-- [Linux/UNIX Commands & Administration (2)](#linuxunix-commands--administration-2)
+- [Virtual Memory & Paging (41)](#virtual-memory--paging-41)
+- [Process Management & Scheduling (29)](#process-management--scheduling-29)
+- [OS Concepts & Multiprogramming (28)](#os-concepts--multiprogramming-28)
+- [Deadlock (23)](#deadlock-23)
+- [File Systems & Disk Management (11)](#file-systems--disk-management-11)
+- [Process Synchronization (7)](#process-synchronization-7)
+- [Linux/UNIX Commands & Administration (6)](#linuxunix-commands--administration-6)
 
 <!-- TOC END -->
 
 ---
 
-## OS Concepts & Multiprogramming (21)
+## Virtual Memory & Paging (41)
 
 
 
-1. **What is the full form of OSI?** *[nipu bhai mcq 487]*  
-   (a) optical service implementation  
-   (b) open service Internet  
-   (c) open system interconnection  
-   (d) operating system interface
 
-   answer: c — open system interconnection  
-   explanation: OSI is the abbreviation for Open System Interconnection. OSI model provides a structured plan on how applications communicate over a network, which also helps us to have a structured plan for troubleshooting. It is recognized by the ISO as the generalized model for computer network i.e. it can be modified to design any kind of computer network.
 
-2. **______ is software that is installed using an internet connection or they come by-default with operating systems.** *[nipu bhai mcq 517]*  
-   (a) Hardware Firewall  
-   (b) Software Firewall  
-   (c) Stateful Inspection Firewall  
-   (d) Microsoft Firewall
-
-   answer: b — Software Firewall  
-   explanation: Software firewalls are those kinds of firewalls that are installed in the system using internet connection as we install normal applications and update them. Some operating system vendors provide default firewalls with their operating systems.
-
-3. **What is an operating system?** *[nipu bhai mcq 542]*  
-   (a) interface between the hardware and application programs  
-   (b) collection of programs that manages hardware resources  
-   (c) system service provider to the application programs  
-   (d) all of the mentioned
-
-   answer: d — all of the mentioned  
-   explanation: An Operating System acts as an intermediary between user/user applications/application programs and hardware. It is a program that manages hardware resources. It provides services to application programs.
-
-4. **How many types of the operating system are there?** *[nipu bhai mcq 542]*  
-   (a) 3  
-   (b) 8  
-   (c) 7  
-   (d) 6
-
-   answer: c — 7  
-   explanation: Mainly there are 7 types of operating systems: Batch OS, Multitasking OS, Multiprocessing OS, Real-time OS, Distributed OS, Network OS, and mobile OS.
-
-5. **Which of the following is the feature of the operating system?** *[nipu bhai mcq 542]*  
-   (a) Error detection aids  
-   (b) Control over system performance  
-   (c) Job Accounting, Coordination between other software and users  
-   (d) All of the above
-
-   answer: d — All of the above  
-   explanation: Error detection aids, Control over system performance, Job accounting, Coordination between other software and users, Process management, Memory management, etc are some of the common features of the operating system.
-
-6. **The software that contains the core components of the operating system is called** *[nipu bhai mcq 543]*  
-   (a) Controller  
-   (b) Root  
-   (c) Kernel  
+1. **Establishing a virtual "connection" is functionally equivalent to** *[nipu bhai mcq 471]*  
+   (a) Placing a telephone call prior to a conversation  
+   (b) Connecting a virtual memory  
+   (c) Physically connecting a DTE and DCE  
    (d) None of the above
 
-   answer: c — Kernel  
-   explanation: Kernel contains the core component of OS like process management, network management, memory management etc.
+   answer: a — Placing a telephone call prior to a conversation  
+   explanation: Establishing a virtual "connection" is functionally equivalent to placing a telephone call prior to a conversation.
 
-7. **When a computer is switched on, where is the operating system loaded?** *[nipu bhai mcq 543]*  
-   (a) BIOS  
-   (b) ROM  
-   (c) POST  
-   (d) RAM
+2. **Consider the following statement regarding IP. Fragmentation.** *[nipu bhai mcq 477]*  
+   S1 : At the sender host fragmentation is not required.
+   S2 : In case of Ethernet the maximum data/payload after fragmentation is 1500 Bytes.
+   Which is/are correct option.
 
-   answer: d — RAM  
-   explanation: When a computer is switched on, the ROM leads the BIOS system and OS is loaded and put into the RAM, computer's main memory.
+   (a) S1 Correct  
+   (b) S2 Incorrect  
+   (c) S1 Incorrect  
+   (d) S2 Correct
 
-8. **The Operating System is responsible for** *[nipu bhai mcq 543]*  
-   (a) controlling peripheral devices such as monitor, printers, disk drives  
-   (b) providing an interface that allows users to choose programs to run/manipulate files  
-   (c) manage users' files on disk  
-   (d) All of the above
+   answer: a, b  
+   explanation: S1 is correct: the sending host usually sizes its datagram to the path MTU, so no fragmentation is needed there. S2 is incorrect because 1500 bytes is the Ethernet MTU for the whole payload, not a figure that applies after fragmentation. So the true options are 'S1 Correct' and 'S2 Incorrect'.
 
-   answer: d — All of the above  
-   explanation: Device management, file management, IO system management are amongst some of the responsibilities of OS
+3. **Which layer is responsible for process to process delivery in a general network model?** *[nipu bhai mcq 489]*  
+   (a) session layer  
+   (b) data link layer  
+   (c) transport layer  
+   (d) network layer
 
-9. **Which of the following operating system does not interact with the computer directly, in fact in this operating system each user prepares his job in an offline device and submits it to the computer?** *[nipu bhai mcq 543]*  
-   (a) Batch Operating system  
-   (b) Multitasking Operating System  
-   (c) Time-sharing Operating System  
-   (d) Distributed Operating System
+   answer: c — transport layer  
+   explanation: The role of Transport layer (Layer 4) is to establish a logical end to end connection between two systems in a network. The protocols used in Transport layer is TCP and UDP. The transport layer is responsible for segmentation of the data. It uses ports for the implementation of process-to-process delivery.
 
-   answer: a — Batch Operating system  
-   explanation: In a Batch Operating System, users do not interact with the computer directly. Instead, they prepare their jobs (programs + data) on punched cards or magnetic tapes (offline devices). These jobs are then submitted in batches to the computer operator, who runs them one after another without user interaction.
+4. **Which of the following is false for ECB mode of operation?** *[nipu bhai mcq 529]*  
+   i) The Plain text is broken into blocks of size 128 bytes
+   ii) Blocks can be swapped, repeated, replaced without recipient noticing
+   iii) Good for short data
+   iv) Encryption of each block is done separately using a randomly generated key for each block
 
-10. **____ Operating system is a technique that enables many people, located at various terminals, to use a particular computer system at the same time?** *[nipu bhai mcq 543]*  
-   (a) Batch Operating system  
-   (b) Multitasking Operating System  
-   (c) Time-sharing Operating System  
-   (d) Distributed Operating System
+   (a) i) only  
+   (b) ii) and iii)  
+   (c) i) and iv)  
+   (d) i) ii) and iv)
 
-   answer: c — Time-sharing Operating System  
-   explanation: Time-sharing Operating System is a technique that enables many people, located at various terminals, to use a particular computer system at the same time; it is shared among different users.
+   answer: c — i) and iv)  
+   explanation: i) False because the block size is not necessarily 128 bytes; standard AES blocks are 128 bits (16 bytes). iv) False because ECB uses the same key for all blocks, not a randomly generated key for each block. ii) True: ECB is vulnerable to block swapping or repetition. iii) True: Good for short data, not for large repetitive patterns.
 
-11. **Which of the following Operating systems use multiple central processors to serve multiple real-time applications and multiple users?** *[nipu bhai mcq 543]*  
-   (a) Batch Operating system  
-   (b) Multitasking Operating System  
-   (c) Time-sharing Operating System  
-   (d) Distributed Operating System
+5. **Which of the following is an example of a SPOOLED device?** *[nipu bhai mcq 545]*  
+   (a) The terminal used to enter the input data for a program being executed.  
+   (b) The secondary memory device in a virtual memory system.  
+   (c) A line printer used to print the output of a no. of Jobs.  
+   (d) One tries to divide a number by 0
 
-   answer: d — Distributed Operating System  
-   explanation: Distributed Operating systems use multiple central processors to serve multiple real-time applications and multiple users.
+   answer: c — A line printer used to print the output of a no. of Jobs.  
+   explanation: Spool means simultaneous peripheral operations on line, a printer is a spooling device.
 
-12. **____ is the heart of an operating system?** *[nipu bhai mcq 544]*  
-   (a) Software  
-   (b) Programs  
-   (c) CPU  
-   (d) Kernel
+6. **Example 1: Determine the page faults when FIFO is applied to the following string with 3 frames 2, 4, 3, 1, 5, 3, 2, 5, 3, 1, 4, 2** *[nipu bhai mcq 569]*  
+   ![FIFO page fault table](images/os-p569-q85-fifo-page-fault-table.jpg)
 
-   answer: d — Kernel  
-   explanation: The kernel is the central, fundamental part of an operating system. It's the core component that manages the most critical functions of the computer, acting as a bridge between the software and the hardware.
+   (a) 10  
+   (b) 12  
+   (c) 9  
+   (d) 7
 
-13. **In a multiprogramming environment** *[nipu bhai mcq 545]*  
-   (a) The processor executes more than process at a time one  
-   (b) The programs are developed by more then one person  
-   (c) More than one process resides in the memory  
-   (d) A single user can execute many programs at the same time
+   answer: a — 10  
+   explanation: So, 10 page faults.
 
-   answer: c — More than one process resides in the memory  
-   explanation: Multiprogramming environment means processor is executing multiple processes simultaneously by continuously switching between one-another. Therefore, multiple processes should reside in memory. However, processor can't executes more than one process at a time.
+7. **Virtual memory is** *[nipu bhai mcq 570]*  
+   (a) An extremely large main memory  
+   (b) An extremely large secondary memory  
+   (c) An illusion of an extremely large memory  
+   (d) A type of memory used in super computers
 
-14. **In a time-sharing operating system, when the time slot given to a process is completed, the process goes from the RUNNING state to the** *[nipu bhai mcq 545]*  
-   (a) BLOCKED state  
-   (b) READY state  
-   (c) SUSPENDED state  
-   (d) TERMINATED state
+   answer: c — An illusion of an extremely large memory  
+   explanation: Virtual memory does not exists physically in the memory system, it just gives an illusion of an extremely large memory.
 
-   answer: b — READY state  
-   explanation: i) In time-sharing OS, each process gets a time slice (quantum). ii) When that time slot is over, the process is not finished, but the CPU is taken away. iii) The process goes back to the READY state, waiting for its next turn on the CPU. If the process requested I/O would it go to the BLOCKED state, if it completed execution would it go to TERMINATED.
+8. **Page fault occurs when** *[nipu bhai mcq 570]*  
+   (a) The page is corrupted by application software  
+   (b) The page is in main memory  
+   (c) The page is not in main memory  
+   (d) The tries to divide a number by 0
 
-15. **Distributed systems should** *[nipu bhai mcq 553]*  
-   (a) Meet prescribed time constraints  
-   (b) Aim better resource sharing  
-   (c) Aim better system utilization  
-   (d) Aim low system overhead
+   answer: c — The page is not in main memory  
+   explanation: Page fault occurs when required page that is to be needed is not found in the main memory. When the page is found in the main memory it is called page hit, otherwise miss.
 
-   answer: b — Aim better resource sharing  
-   explanation: Distributed operating looks to its users like an ordinary centralized operating system but runs on multiple, independent Central Processing Units (CPUs). So, better resource sharing is must for successful operating of such operating systems.
+9. **Which of the following page replacement algorithms suffers from Belady's Anomaly?** *[nipu bhai mcq 570]*  
+   (a) Optimal replacement  
+   (b) LRU  
+   (c) FIFO  
+   (d) Both optimal replacement and FIFO
 
-16. **Which of the following is not a function of operating system?** *[nipu bhai mcq 553]*  
-   (a) Process management  
-   (b) Device management  
-   (c) Network management  
-   (d) Power management
+   answer: c — FIFO  
+   explanation: FIFO suffers Belady's Anomaly: giving it more frames can raise the number of page faults. LRU and optimal replacement are stack algorithms and never behave that way.
 
-   answer: c — Network management  
-   explanation: Network management is handled by network software and services, not by the core of the operating system. Process, device and power management are all OS functions.
+10. **The page replacement policy that sometimes leads to more page faults when the size of the memory is increased is** *[nipu bhai mcq 571]*  
+   (a) FIFO  
+   (b) LRU  
+   (c) No such policy exists  
+   (d) None of the above
 
-17. **When more than one processes are running concurrently on a system** *[nipu bhai mcq 553]*  
-   (a) Batched system  
-   (b) Real-time system  
-   (c) Multi programming system  
-   (d) Multiprocessing system
+   answer: a — FIFO  
+   explanation: It is due to Belady's Anomaly in which more frames may sometimes lead to more page fault.
 
-   answer: c — Multi programming system  
-   explanation: A multiprogramming system is an operating system concept that allows more than one process to reside in the main memory at the same time. The operating system's job scheduler switches between these processes, giving each one a turn to use the CPU. While it's not true simultaneous execution (unless the system has multiple CPUs), it creates the illusion of concurrency by keeping the CPU busy whenever one process is waiting for an I/O operation. This maximizes CPU utilization and overall system throughput.
+11. **Which of the following page replacement algorithms suffers from Belady's anomaly?** *[nipu bhai mcq 571]*  
+   (a) Shortest job first  
+   (b) Round robin  
+   (c) First-come-first-serve  
+   (d) Elevator
 
-18. **Consider the following statements:** *[nipu bhai mcq 554]*  
-   S1: The OS is designed to maximize the resource utilization.
-   S2: The control program manages the system programs.
-   Which of the above statements is/are true?
+   answer: c — First-come-first-serve  
+   explanation: There are two types of page replacement algorithm mainly stack based and non-stack based. It is observed that algorithms which follows the latter one suffers from Belady's anomaly. FIFO suffers from Belady's anomaly.
 
-   (a) S1 is true S2 is false  
-   (b) S2 is true and S1 is false  
-   (c) Both S1 and S2 are true.  
-   (d) Both S1 and S2 are false
+12. **Overlay is** *[nipu bhai mcq 571]*  
+   (a) A part of an operating system  
+   (b) A specific memory location  
+   (c) A single contiguous memory that was used in the olden days for running large programsby swapping  
+   (d) Overloading the system with many user fie
 
-   answer: a — S1 is true S2 is false  
-   explanation: Maximizing the resource utilization and throughput are primary objectives of an operating system by creating ant environment in which you can run other programs. Control program is a program that enhances operating system by creating ant environment in which you can run other programs. Control programs are also called operating environments.
+   answer: c — A single contiguous memory that was used in the olden days for running large programsby swapping  
+   explanation: Overlay means "the process of transfers a block of program code or other data into internal memory, replacing what is already stored". Overlaying is a programming method that allows programs to be large than the computer's main memory.
 
-19. **Critical region is** *[nipu bhai mcq 560]*  
-   (a) A part of the operating system which is not allowed to be accessed by any process.  
-   (b) A set of instructions that access common shared resource which exclude one another in time.  
-   (c) The portion of the main memory which can be accessed only by one process at a time.  
+13. **Fragmentation is** *[nipu bhai mcq 571]*  
+   (a) Dividing the secondary memory into equalsized fragments  
+   (b) Dividing the main memory into equal-sizefragments  
+   (c) Fragments of memory words used in a page  
+   (d) Fragments of memory words unused in a page
+
+   answer: b — Dividing the main memory into equal-sizefragments  
+   explanation: Fragmentation is basically dividing main memory into fragments [smaller size parts] usually of the same size. It is of two types: (i) External fragmentation (ii) Internal fragmentation.
+
+14. **In partitioned memory allocation scheme, the** *[nipu bhai mcq 572]*  
+   (a) Best fit algorithm is always better than the first fit algorithm.  
+   (b) First fit algorithm is always better than the best fit algorithm.  
+   (c) Superiority of the first fit and best-fit algorithms depend on the sequence of memory requests.  
    (d) None of these
 
-   answer: b — A set of instructions that access common shared resource which exclude one another in time.  
-   explanation: Critical region is a set of instructions that access common shared resource which exclude one another in time. Critical region is primarily centred on the usage of global shared resources (or variables) among the processes.
+   answer: c — Superiority of the first fit and best-fit algorithms depend on the sequence of memory requests.  
+   explanation: Superiority of the first fit and best-fit algorithms depend on the sequence of memory requests and not on the algorithm itself.
 
-20. **Kernel is** *[nipu bhai mcq 560]*  
-   (a) Considered as the critical part of the operating system.  
-   (b) The software which monitors the operating system.  
-   (c) The set of primitive functions upon which the rest of operating system functions are built up.  
-   (d) None of the above
+15. **In a paged segmented scheme of memory management, the segment table itself must have a page table because** *[nipu bhai mcq 572]*  
+   (a) The segment table is often too large to fit inone page  
+   (b) Each segment is spread over a number of pages  
+   (c) Segment tables point to page tables and notto the physical location of the segment  
+   (d) The processor's description base register points to a page table
 
-   answer: c — The set of primitive functions upon which the rest of operating system functions are built up.  
-   explanation: Kernel is the set of primitive functions upon which the rest of operating system functions are built up.
+   answer: b — Each segment is spread over a number of pages  
+   explanation: Each segment is often spread over a number of pages. Therefore, the segment table itself must have a page table.
 
-21. **Supervisor call** *[nipu bhai mcq 560]*  
-   (a) is a call made by the supervisor of the system.  
-   (b) is a call with control functions.  
-   (c) are privileged calls that are used to perform resource management functions, which are controlled by the operating system.  
-   (d) as a call made by someone working in root directory.
+16. **Locality of reference implies that the page reference being made by a process** *[nipu bhai mcq 573]*  
+   (a) Will always be to the page used in the previous page reference.  
+   (b) Is likely to be one of the pages used in the last few page references.  
+   (c) Will always be one of the pages existing in memory.  
+   (d) Will always leads to a page fault.
 
-   answer: c — are privileged calls that are used to perform resource management functions, which are controlled by the operating system.  
-   explanation: In computers, especially IBM mainframes, a supervisor call (SVC) is a processor instruction that directs the processor to pass control of the computer to the operating systems supervisor program.
+   answer: b — Is likely to be one of the pages used in the last few page references.  
+   explanation: Locality of reference is based on the fact that page that is referenced is likely to be referra again in the near future.
 
-## Process Management & Scheduling (17)
+17. **Dirty bit for a page in a page table** *[nipu bhai mcq 573]*  
+   (a) Helps avoid unnecessary writes on a pagingdevice  
+   (b) Helps maintain LRU information  
+   (c) Allows only read on a page  
+   (d) None of these
+
+   answer: a — Helps avoid unnecessary writes on a pagingdevice  
+   explanation: Dirty bit for a page in a page table helps inging the information about the page that it has been modified or not, hence avoids unnecessary on paging device.
+
+18. **Suppose that a certain computer will paged virtual memory has 4 KB pages, a 32-bit byte- addressable virtual address space and, 30 bit byte-addressable physical address space. The system manages an inverted page table. Where each entry includes the page number plus 12 overhead bits. How big is the basic inverted page table including page number and overhead bits?** *[nipu bhai mcq 573]*  
+   (a) 2^10 B  
+   (b) 2^20 B  
+   (c) 2^30 B  
+   (d) 2^32 B
+
+   answer: b — 2^20 B  
+   explanation: Virtual address space 2^32 Bytes Physical address spaces = 2^30 Bytes Page size = 4 KB = 2^12 Bytes No. of frames in physical memory = 2^30 / 2^12 = 2^18 No. of Bits in each page table entry Page table size = No. of frames × (20 + 12) bits = 2^18 × 32 bits = 2^18 × 32/8 bytes = 2^18 × 2^2 bytes = 2^20 Bytes
+
+19. **Which of the following statements is true?** *[nipu bhai mcq 574]*  
+   (a) Segmentation is faster then paging  
+   (b) Paging is faster then segmentation.  
+   (c) Paging and segmentation both having equal speed  
+   (d) None of these
+
+   answer: b — Paging is faster then segmentation.  
+   explanation: Segmentation is associated with virtual memory and paging is associated with physical memory. Hence paging is faster than segmentation.
+
+20. **Consider a paging system with 16 MB of physical memory, 256 pages of logical address space and a page size of 1 KB.** *[nipu bhai mcq 574]*  
+   How many bits are in logical address space
+
+   (a) 8 bits  
+   (b) 12 bits  
+   (c) 18 bits  
+   (d) 16 bits
+
+   answer: c — 18 bits  
+   explanation: Physical memory size = 16 MB = 2^24 Bytes Page size = 1 KB = 2^10 Bytes Virtual address space= 256 Pages = 256 × 1 KB = 2^18 Bytes Number of bits to identify each address in logical address space of 2^18 Bytes = 18 bits.
+
+21. **A page frame needed how many memory space?** *[nipu bhai mcq 575]*  
+   (a) 1 KB  
+   (b) 2 KB  
+   (c) 16 KB  
+   (d) 3 KB
+
+   answer: a — 1 KB  
+   explanation: No. of bits to identify each frame in physical memory are equal to the no. of bits to identify each page in logical memory, because page size is equal to frame size.
+
+22. **In a simple paging system with 2^24 bytes of physical memory, 256 pages of logical address space, and a page size of 2^10 bytes, how many bits are in logical address.** *[nipu bhai mcq 575]*  
+   (a) 4  
+   (b) 14  
+   (c) 10  
+   (d) 18
+
+   answer: d — 18  
+   explanation: Physical memory size = 2^24 bytes Page size = 2^10 bytes Logical address space = 256 pages = 256 × 2^10 = 2^18 No. of bits required = 18 bits
+
+23. **Assume a machine with 64 MB physical memory and 32 bits virtual address space. If the page size is 4 KB, what is the approximate size of the page table?** *[nipu bhai mcq 575]*  
+   (a) 16 MB  
+   (b) 1 MB  
+   (c) 24 MB  
+   (d) 2 MB
+
+   answer: d — 2 MB  
+   explanation: Physical memory size = 2^26 bytes Virtual memory size = 2^32 bytes Page size = 2^12 bytes Number of pages in virtual memer = 2^32 / 2^12 = 2^20 pages Number of pages in main memory = 2^26 / 2^12 = 2^14 frame Page table size = No of page in virtual memory × Number of bits used to identifie frame = 2^20 × 14 bit = 2^20 × 14/8 bytes = 2MB
+
+24. **On a system using simple segmentation, following is the segment table:** *[nipu bhai mcq 576]*  
+   | Segment | Base | Length |
+   |---|---|---|
+   | 0 | 330 | 124 |
+   | 1 | 876 | 211 |
+   | 2 | 111 | 99 |
+   | 3 | 498 | 302 |
+   Complete the physical address for the logical address 3.222
+
+   (a) 720  
+   (b) 498  
+   (c) 302  
+   (d) 800
+
+   answer: a — 720  
+   explanation: The physical address for the logical address 3. 222 represents that 222th location byte of segment 3. = 222 + base address of segment 3 = 222 + 498 = 720
+
+25. **Consider virtual address space of 32 bits and page size is of 4 KB. Consider RAM of 128 KB. Then what will be ratio of page table and inverted page table size if each entry in both is of 4 B?** *[nipu bhai mcq 576]*  
+   (a) 2^15:1  
+   (b) 2^20:1  
+   (c) 2^10:1  
+   (d) None of these
+
+   answer: a — 2^15:1  
+   explanation: Page table size = Number of pages in logical Address space x each entry size = 2^26/2^12 × 4 = 2^20 × 4 Inverted page table size = Number of frames in main memory x each entry size = 2^17/2^12 × 4 = 2^5 × 4 Ratio = (2^20 × 4)/(2^5 × 4) = 2^15 : 1
+
+26. **On s system using paging and segmentation, the virtual address space consists of up to 8 segments where each segment can be upto 2^29 bytes long. The hard ware pages each segment into 256 bytes pages. How many bits in the virtual address specify the page number?** *[nipu bhai mcq 576]*  
+   (a) 32  
+   (b) 3  
+   (c) 8  
+   (d) 21
+
+   answer: d — 21  
+   explanation: Bits in virtual address = 2^29 bytes / 256 bytes = 2^29 / 2^8 = 2^21 ⇒ 21 bits
+
+27. **Match List-I with List-II select the correct answer using the codes given below the lists:** *[nipu bhai mcq 577]*  
+   | List-I | List-II |
+   |---|---|
+   | A. Next fit | 1. The memory is divided into a number of small size memory and required number of memories are allocated to the needed segment. |
+   | B. Buddly system | 2. When process and holes are kept on a list sorted by address then, this algorithm is faster. |
+   | C. Best fit | 3. It chooses the hole from the list, from the place where it left off last time while searching hole. |
+   | D. First fit | 4. When process and holes are kept on a list sorted on size then this algorithm is faster. |
+   | | 5. We choose the hole into which needed segment will fit. |
+   | | A | B | C | D |
+   |---|---|---|---|---|
+   | (a) | 2 | 5 | 1 | 4 |
+   | (b) | 3 | 2 | 4 | 1 |
+   | (c) | 2 | 1 | 4 | 5 |
+   | (d) | 3 | 1 | 4 | 2 |
+
+
+   answer: d — 3 1 4 2  
+   explanation: Next fit resumes the search from where it stopped last time (3), the buddy system splits memory into small fixed-size blocks and hands out as many as the segment needs (1), best fit is faster when holes are kept sorted by size (4), and first fit is faster when they are sorted by address (2). So A-3, B-1, C-4, D-2.
+
+28. **Thrashing** *[nipu bhai mcq 579]*  
+   (a) Reduces page I/O  
+   (b) Decreases the degree of multiprogramming  
+   (c) Implies excessive page I/O  
+   (d) Improves the system performance
+
+   answer: c — Implies excessive page I/O  
+   explanation: When to increase multi-programming, a lot of processes are brought into memory. Then, what happens is, no process gets enough memory space and processor needs to keep bringing new pages into the memory to satisfy the requests. (A lot of page faults occurs). This process of excessive page replacements is called thrashing, which in turn reduces the overall performance.
+
+29. **On a system the average process size be 128 KB and each page entry requires 8 bytes then what will be the optimal page size.** *[nipu bhai mcq 579]*  
+   (a) 1024 bytes  
+   (b) 1448 bytes  
+   (c) 512 bytes  
+   (d) 2048 bytes
+
+   answer: b — 1448 bytes  
+   explanation: Optimal page size = √(2.s.e) where, s = process size, e = page entry size So, optimal page size = √(2 × 128 × 2^16 × 8) = √(1 × 2^10 × 2^11) = 2^10 √2. = 144. KB 1448 bytes
+
+30. **The cylinder skew problem is concern with which of the following** *[nipu bhai mcq 579]*  
+   (a) Semaphore  
+   (b) Thrashing  
+   (c) Interleaving  
+   (d) Deadlock
+
+   answer: c — Interleaving  
+   explanation: The offset distance from the start of the last track of the previous cylinder so that the head has time to seek from cylinder to cylinder and be at the start of the first track of the new cylinder. It is actually concerned with interleaving.
+
+31. **Page fault occurs when:** *[nipu bhai mcq 585]*  
+   (a) Page is found in memory  
+   (b) Page is not in memory  
+   (c) Page is deleted  
+   (d) Memory is full
+
+   answer: b — Page is not in memory  
+   explanation: A page fault happens when a process tries to access a page that is not currently in memory, triggering a page swap.
+
+32. **Thrashing is caused by:** *[nipu bhai mcq 586]*  
+   (a) Too many processes  
+   (b) Low CPU usage  
+   (c) Excessive paging  
+   (d) No deadlock
+
+   answer: c — Excessive paging  
+   explanation: Thrashing occurs when the system spends more time swapping pages in and out of memory than executing processes, typically due to over-allocation of resources.
+
+33. **Paging eliminates:** *[nipu bhai mcq 586]*  
+   (a) Internal fragmentation  
+   (b) External fragmentation  
+   (c) Both  
+   (d) Neither
+
+   answer: b — External fragmentation  
+   explanation: Paging eliminates external fragmentation but does not address internal fragmentation, which occurs when there is wasted space within allocated memory blocks.
+
+34. **Segmentation allows:** *[nipu bhai mcq 587]*  
+   (a) Variable-size memory allocation  
+   (b) Fixed-size allocation  
+   (c) Equal division  
+   (d) Paging
+
+   answer: a — Variable-size memory allocation  
+   explanation: Segmentation divides memory into variable-sized segments based on logical divisions, such as code, data, and stack.
+
+35. **Optimal page replacement needs:** *[nipu bhai mcq 587]*  
+   (a) Future knowledge  
+   (b) Past reference  
+   (c) Stack  
+   (d) None
+
+   answer: a — Future knowledge  
+   explanation: The Optimal page replacement algorithm requires knowledge of future page references to minimize page faults.
+
+36. **Which of the following is an advantage of using virtual memory?** *[nipu bhai mcq 587]*  
+   (a) Faster process execution  
+   (b) Greater program size than physical memory  
+   (c) Avoids fragmentation  
+   (d) Reduces CPU time
+
+   answer: b — Greater program size than physical memory  
+   explanation: Virtual memory allows programs to exceed the size of physical memory by using disk space, providing the illusion of a larger memory space.
+
+37. **Which page replacement algorithm suffers from Belady's anomaly?** *[nipu bhai mcq 587]*  
+   (a) FIFO  
+   (b) LRU  
+   (c) Optimal  
+   (d) LFU
+
+   answer: a — FIFO  
+   explanation: FIFO (First-In-First-Out) can suffer from Belady's anomaly, where increasing the number of page frames can unexpectedly result in more page faults.
+
+38. **Which of the following is NOT a page replacement algorithm?** *[nipu bhai mcq 587]*  
+   (a) FIFO  
+   (b) LRU  
+   (c) Clock  
+   (d) Round Robin
+
+   answer: d — Round Robin  
+   explanation: Round Robin is a CPU scheduling algorithm, not a page replacement algorithm. FIFO, LRU, and Clock are all page replacement strategies.
+
+39. **Which of the following is NOT a form of memory management?** *[nipu bhai mcq 588]*  
+   (a) Segmentation  
+   (b) Paging  
+   (c) Swapping  
+   (d) Preemption
+
+   answer: d — Preemption  
+   explanation: Preemption is related to CPU scheduling, not memory management. Segmentation, paging, and swapping are methods for managing memory.
+
+40. **Which of the following are valid memory management techniques?** *[nipu bhai mcq 588]*  
+   (a) Contiguous memory allocation  
+   (b) Paging  
+   (c) Segmentation  
+   (d) All of the above
+
+   answer: d — All of the above  
+   explanation: Contiguous memory allocation, paging, and segmentation are all valid memory management techniques used to efficiently utilize available memory.
+
+41. **What is a medium-term scheduler?** *[nipu bhai mcq 589]*  
+   (a) It selects which process has to be brought into the ready queue  
+   (b) It selects which process has to be executed next and allocates CPU  
+   (c) It selects which process to remove from memory by swapping  
+   (d) None of the mentioned
+
+   answer: c — It selects which process to remove from memory by swapping  
+   explanation: A medium-term scheduler selects which process to remove from memory by swapping. The medium-term scheduler swapped out the process and later swapped in. Swapping helps to free up memory.
+
+## Process Management & Scheduling (29)
+
 
 1. **Round robin scheduling falls under the category of ___** *[nipu bhai mcq 552]*  
    (a) Non-preemptive scheduling  
@@ -431,7 +641,382 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
    answer: b — Maximum resource need is known  
    explanation: The Banker's Algorithm needs each process to declare in advance the maximum resources it may ever need; without that it cannot tell whether a state is safe.
 
-## Deadlock (14)
+18. **Which scheduling algorithm may lead to starvation?** *[nipu bhai mcq 584]*  
+   (a) FCFS  
+   (b) SJF  
+   (c) Round Robin  
+   (d) Multilevel Queue
+
+   answer: b — SJF  
+   explanation: The Shortest Job First (SJF) algorithm can cause starvation because shorter processes may continually arrive and execute before longer ones, preventing the longer ones from getting CPU time.
+
+19. **The primary difference between a process and a thread is:** *[nipu bhai mcq 584]*  
+   (a) A thread is a part of a process  
+   (b) A process is less resource-intensive  
+   (c) Threads do not share resources  
+   (d) All of the above
+
+   answer: a — A thread is a part of a process  
+   explanation: - ✓ Process: An independent program in execution with its own memory space and resources. - ✓ Thread: The smallest unit of execution within a process. - ✓ Shares the process's memory and resources (unlike option c, which is incorrect). - ✓ Multiple threads in a process allow concurrent execution without creating separate processes.
+
+20. **Best for time-sharing systems:** *[nipu bhai mcq 585]*  
+   (a) FCFS  
+   (b) SJF  
+   (c) Round Robin  
+   (d) Priority
+
+   answer: c — Round Robin  
+   explanation: Round Robin is the most suitable for time-sharing systems because it allocates each process a fixed time slice (quantum), ensuring that all processes are treated fairly in a time-sharing environment.
+
+21. **Not a CPU scheduling algorithm:** *[nipu bhai mcq 585]*  
+   (a) FCFS  
+   (b) SJF  
+   (c) LIFO  
+   (d) Round Robin
+
+   answer: c — LIFO  
+   explanation: LIFO (Last In First Out) is not a CPU scheduling algorithm. It is generally used in data structures like stacks but not for managing CPU tasks.
+
+22. **Starvation-free algorithm:** *[nipu bhai mcq 585]*  
+   (a) SJF  
+   (b) FCFS  
+   (c) Priority  
+   (d) Multilevel
+
+   answer: b — FCFS  
+   explanation: First-Come, First-Served (FCFS) guarantees that no process will starve, as processes are executed in the order they arrive.
+
+23. **Dispatcher is responsible for:** *[nipu bhai mcq 585]*  
+   (a) CPU allocation  
+   (b) Disk scheduling  
+   (c) Memory allocation  
+   (d) Process creation
+
+   answer: a — CPU allocation  
+   explanation: The dispatcher is responsible for switching processes in and out of the CPU, thus allocating CPU time.
+
+24. **FCFS disk scheduling leads to:** *[nipu bhai mcq 587]*  
+   (a) Fast access  
+   (b) Starvation  
+   (c) Long wait times  
+   (d) Best throughput
+
+   answer: c — Long wait times  
+   explanation: First-Come, First-Served (FCFS) scheduling can lead to long wait times because it processes requests in the order they arrive without considering their proximity.
+
+25. **Which of the following is a major disadvantage of the round-robin scheduling algorithm?** *[nipu bhai mcq 587]*  
+   (a) Process starvation  
+   (b) High CPU utilization  
+   (c) High turnaround time for processes  
+   (d) None of the above
+
+   answer: c — High turnaround time for processes  
+   explanation: Round Robin can cause high turnaround times if time slices (quanta) are too long or if many processes are waiting in the queue, as each process gets a fixed time.
+
+26. **Which of the following scheduling algorithms is used in real-time systems?** *[nipu bhai mcq 588]*  
+   (a) Round Robin  
+   (b) Priority Scheduling  
+   (c) FCFS  
+   (d) SJF
+
+   answer: b — Priority Scheduling  
+   explanation: Priority Scheduling is often used in real-time systems, where processes are assigned priorities, and the process with the highest priority is executed first.
+
+27. **Which of the following is a feature of the "multilevel queue scheduling" algorithm?** *[nipu bhai mcq 588]*  
+   (a) All processes are given equal priority  
+   (b) Processes are divided into multiple queues based on priority  
+   (c) Every process is executed in a round-robin fashion  
+   (d) Processes are scheduled based on their CPU burst time
+
+   answer: b — Processes are divided into multiple queues based on priority  
+   explanation: In a multilevel queue scheduling algorithm, processes are classified into multiple queues based on their priority or type, with each queue having its own scheduling algorithm.
+
+28. **Which of the following are real-time systems?** *[nipu bhai mcq 590]*  
+   1. An on-line railway reservation system
+   2. A process control system
+   3. Aircraft control system
+   4. Payroll processing system
+
+   (a) 1 and 2  
+   (b) 3 and 4  
+   (c) 2 and 3  
+   (d) 1, 2, 3 and 4
+
+   answer: c — 2 and 3  
+   explanation: Real-time system are very fast and quick respondents systems. Response time of such systems is very low, to the tune of 10 ms or 100 ms or even less. - Such systems are used where real-life scenario are being implemented like missile system, aircraft system extra. - In process control system, the time quantum in reality is very less (to give a feel of multiprocessing so real time system is needed.
+
+29. **Which is NOT a valid process state?** *[nipu bhai mcq 590]*  
+   (a) New  
+   (b) Ready  
+   (c) Suspended  
+   (d) Compiling
+
+   answer: d — Compiling  
+   explanation: The common process states in an operating system include "New", "Ready", "Running", "Waiting", and "Terminated" (Exit). "Compiling" refers to an activity, not a state.
+
+## OS Concepts & Multiprogramming (28)
+
+
+
+
+1. **What is the full form of OSI?** *[nipu bhai mcq 487]*  
+   (a) optical service implementation  
+   (b) open service Internet  
+   (c) open system interconnection  
+   (d) operating system interface
+
+   answer: c — open system interconnection  
+   explanation: OSI is the abbreviation for Open System Interconnection. OSI model provides a structured plan on how applications communicate over a network, which also helps us to have a structured plan for troubleshooting. It is recognized by the ISO as the generalized model for computer network i.e. it can be modified to design any kind of computer network.
+
+2. **______ is software that is installed using an internet connection or they come by-default with operating systems.** *[nipu bhai mcq 517]*  
+   (a) Hardware Firewall  
+   (b) Software Firewall  
+   (c) Stateful Inspection Firewall  
+   (d) Microsoft Firewall
+
+   answer: b — Software Firewall  
+   explanation: Software firewalls are those kinds of firewalls that are installed in the system using internet connection as we install normal applications and update them. Some operating system vendors provide default firewalls with their operating systems.
+
+3. **What is an operating system?** *[nipu bhai mcq 542]*  
+   (a) interface between the hardware and application programs  
+   (b) collection of programs that manages hardware resources  
+   (c) system service provider to the application programs  
+   (d) all of the mentioned
+
+   answer: d — all of the mentioned  
+   explanation: An Operating System acts as an intermediary between user/user applications/application programs and hardware. It is a program that manages hardware resources. It provides services to application programs.
+
+4. **How many types of the operating system are there?** *[nipu bhai mcq 542]*  
+   (a) 3  
+   (b) 8  
+   (c) 7  
+   (d) 6
+
+   answer: c — 7  
+   explanation: Mainly there are 7 types of operating systems: Batch OS, Multitasking OS, Multiprocessing OS, Real-time OS, Distributed OS, Network OS, and mobile OS.
+
+5. **Which of the following is the feature of the operating system?** *[nipu bhai mcq 542]*  
+   (a) Error detection aids  
+   (b) Control over system performance  
+   (c) Job Accounting, Coordination between other software and users  
+   (d) All of the above
+
+   answer: d — All of the above  
+   explanation: Error detection aids, Control over system performance, Job accounting, Coordination between other software and users, Process management, Memory management, etc are some of the common features of the operating system.
+
+6. **The software that contains the core components of the operating system is called** *[nipu bhai mcq 543]*  
+   (a) Controller  
+   (b) Root  
+   (c) Kernel  
+   (d) None of the above
+
+   answer: c — Kernel  
+   explanation: Kernel contains the core component of OS like process management, network management, memory management etc.
+
+7. **When a computer is switched on, where is the operating system loaded?** *[nipu bhai mcq 543]*  
+   (a) BIOS  
+   (b) ROM  
+   (c) POST  
+   (d) RAM
+
+   answer: d — RAM  
+   explanation: When a computer is switched on, the ROM leads the BIOS system and OS is loaded and put into the RAM, computer's main memory.
+
+8. **The Operating System is responsible for** *[nipu bhai mcq 543]*  
+   (a) controlling peripheral devices such as monitor, printers, disk drives  
+   (b) providing an interface that allows users to choose programs to run/manipulate files  
+   (c) manage users' files on disk  
+   (d) All of the above
+
+   answer: d — All of the above  
+   explanation: Device management, file management, IO system management are amongst some of the responsibilities of OS
+
+9. **Which of the following operating system does not interact with the computer directly, in fact in this operating system each user prepares his job in an offline device and submits it to the computer?** *[nipu bhai mcq 543]*  
+   (a) Batch Operating system  
+   (b) Multitasking Operating System  
+   (c) Time-sharing Operating System  
+   (d) Distributed Operating System
+
+   answer: a — Batch Operating system  
+   explanation: In a Batch Operating System, users do not interact with the computer directly. Instead, they prepare their jobs (programs + data) on punched cards or magnetic tapes (offline devices). These jobs are then submitted in batches to the computer operator, who runs them one after another without user interaction.
+
+10. **____ Operating system is a technique that enables many people, located at various terminals, to use a particular computer system at the same time?** *[nipu bhai mcq 543]*  
+   (a) Batch Operating system  
+   (b) Multitasking Operating System  
+   (c) Time-sharing Operating System  
+   (d) Distributed Operating System
+
+   answer: c — Time-sharing Operating System  
+   explanation: Time-sharing Operating System is a technique that enables many people, located at various terminals, to use a particular computer system at the same time; it is shared among different users.
+
+11. **Which of the following Operating systems use multiple central processors to serve multiple real-time applications and multiple users?** *[nipu bhai mcq 543]*  
+   (a) Batch Operating system  
+   (b) Multitasking Operating System  
+   (c) Time-sharing Operating System  
+   (d) Distributed Operating System
+
+   answer: d — Distributed Operating System  
+   explanation: Distributed Operating systems use multiple central processors to serve multiple real-time applications and multiple users.
+
+12. **____ is the heart of an operating system?** *[nipu bhai mcq 544]*  
+   (a) Software  
+   (b) Programs  
+   (c) CPU  
+   (d) Kernel
+
+   answer: d — Kernel  
+   explanation: The kernel is the central, fundamental part of an operating system. It's the core component that manages the most critical functions of the computer, acting as a bridge between the software and the hardware.
+
+13. **In a multiprogramming environment** *[nipu bhai mcq 545]*  
+   (a) The processor executes more than process at a time one  
+   (b) The programs are developed by more then one person  
+   (c) More than one process resides in the memory  
+   (d) A single user can execute many programs at the same time
+
+   answer: c — More than one process resides in the memory  
+   explanation: Multiprogramming environment means processor is executing multiple processes simultaneously by continuously switching between one-another. Therefore, multiple processes should reside in memory. However, processor can't executes more than one process at a time.
+
+14. **In a time-sharing operating system, when the time slot given to a process is completed, the process goes from the RUNNING state to the** *[nipu bhai mcq 545]*  
+   (a) BLOCKED state  
+   (b) READY state  
+   (c) SUSPENDED state  
+   (d) TERMINATED state
+
+   answer: b — READY state  
+   explanation: i) In time-sharing OS, each process gets a time slice (quantum). ii) When that time slot is over, the process is not finished, but the CPU is taken away. iii) The process goes back to the READY state, waiting for its next turn on the CPU. If the process requested I/O would it go to the BLOCKED state, if it completed execution would it go to TERMINATED.
+
+15. **Distributed systems should** *[nipu bhai mcq 553]*  
+   (a) Meet prescribed time constraints  
+   (b) Aim better resource sharing  
+   (c) Aim better system utilization  
+   (d) Aim low system overhead
+
+   answer: b — Aim better resource sharing  
+   explanation: Distributed operating looks to its users like an ordinary centralized operating system but runs on multiple, independent Central Processing Units (CPUs). So, better resource sharing is must for successful operating of such operating systems.
+
+16. **Which of the following is not a function of operating system?** *[nipu bhai mcq 553]*  
+   (a) Process management  
+   (b) Device management  
+   (c) Network management  
+   (d) Power management
+
+   answer: c — Network management  
+   explanation: Network management is handled by network software and services, not by the core of the operating system. Process, device and power management are all OS functions.
+
+17. **When more than one processes are running concurrently on a system** *[nipu bhai mcq 553]*  
+   (a) Batched system  
+   (b) Real-time system  
+   (c) Multi programming system  
+   (d) Multiprocessing system
+
+   answer: c — Multi programming system  
+   explanation: A multiprogramming system is an operating system concept that allows more than one process to reside in the main memory at the same time. The operating system's job scheduler switches between these processes, giving each one a turn to use the CPU. While it's not true simultaneous execution (unless the system has multiple CPUs), it creates the illusion of concurrency by keeping the CPU busy whenever one process is waiting for an I/O operation. This maximizes CPU utilization and overall system throughput.
+
+18. **Consider the following statements:** *[nipu bhai mcq 554]*  
+   S1: The OS is designed to maximize the resource utilization.
+   S2: The control program manages the system programs.
+   Which of the above statements is/are true?
+
+   (a) S1 is true S2 is false  
+   (b) S2 is true and S1 is false  
+   (c) Both S1 and S2 are true.  
+   (d) Both S1 and S2 are false
+
+   answer: a — S1 is true S2 is false  
+   explanation: Maximizing the resource utilization and throughput are primary objectives of an operating system by creating ant environment in which you can run other programs. Control program is a program that enhances operating system by creating ant environment in which you can run other programs. Control programs are also called operating environments.
+
+19. **Critical region is** *[nipu bhai mcq 560]*  
+   (a) A part of the operating system which is not allowed to be accessed by any process.  
+   (b) A set of instructions that access common shared resource which exclude one another in time.  
+   (c) The portion of the main memory which can be accessed only by one process at a time.  
+   (d) None of these
+
+   answer: b — A set of instructions that access common shared resource which exclude one another in time.  
+   explanation: Critical region is a set of instructions that access common shared resource which exclude one another in time. Critical region is primarily centred on the usage of global shared resources (or variables) among the processes.
+
+20. **Kernel is** *[nipu bhai mcq 560]*  
+   (a) Considered as the critical part of the operating system.  
+   (b) The software which monitors the operating system.  
+   (c) The set of primitive functions upon which the rest of operating system functions are built up.  
+   (d) None of the above
+
+   answer: c — The set of primitive functions upon which the rest of operating system functions are built up.  
+   explanation: Kernel is the set of primitive functions upon which the rest of operating system functions are built up.
+
+21. **Supervisor call** *[nipu bhai mcq 560]*  
+   (a) is a call made by the supervisor of the system.  
+   (b) is a call with control functions.  
+   (c) are privileged calls that are used to perform resource management functions, which are controlled by the operating system.  
+   (d) as a call made by someone working in root directory.
+
+   answer: c — are privileged calls that are used to perform resource management functions, which are controlled by the operating system.  
+   explanation: In computers, especially IBM mainframes, a supervisor call (SVC) is a processor instruction that directs the processor to pass control of the computer to the operating systems supervisor program.
+
+22. **By using the specific system call, we can ____________** *[nipu bhai mcq 578]*  
+   (a) open the file  
+   (b) read the file  
+   (c) write into the file  
+   (d) all of the mentioned
+
+   answer: d — all of the mentioned  
+   explanation: System calls cover all of these - open, read and write are each a separate call into the kernel.
+
+23. **In a multiprocessing system, processes:** *[nipu bhai mcq 584]*  
+   (a) Are executed one at a time  
+   (b) Can share resources efficiently  
+   (c) Are executed in parallel  
+   (d) Must communicate using inter-process communication (IPC)
+
+   answer: c — Are executed in parallel  
+   explanation: A multiprocessing system has multiple CPUs or cores, allowing multiple processes to execute simultaneously. Key points: - ✓ Processes can indeed share resources (b), but the defining feature of multiprocessing is parallel execution. - ✓ Processes do not have to communicate using IPC unless needed (d). - ✓ They are not executed one at a time (a), unlike in a single-CPU system with multitasking.
+
+24. **Starvation occurs when:** *[nipu bhai mcq 585]*  
+   (a) Process runs forever  
+   (b) No CPU is assigned  
+   (c) Process waits indefinitely  
+   (d) CPU is overloaded
+
+   answer: c — Process waits indefinitely  
+   explanation: Starvation occurs when a process is perpetually denied resources or CPU time because other processes keep preempting it, typically due to a poor scheduling algorithm.
+
+25. **System with strict deadlines:** *[nipu bhai mcq 585]*  
+   (a) Batch  
+   (b) Time-sharing  
+   (c) Real-time  
+   (d) Multiprogramming
+
+   answer: c — Real-time  
+   explanation: Real-time systems must meet deadlines to function correctly, whereas time-sharing and batch systems do not have such strict constraints.
+
+26. **Which is true about the operating system kernel?** *[nipu bhai mcq 588]*  
+   (a) It runs in user mode  
+   (b) It is the central control program of the system  
+   (c) It does not interact with hardware  
+   (d) It executes only non-essential tasks
+
+   answer: b — It is the central control program of the system  
+   explanation: The kernel is the core of the OS, interacting with both hardware and software, providing essential services such as process management and hardware communication.
+
+27. **Which of the following best defines the term 'process' in the context of an operating system?** *[nipu bhai mcq 588]*  
+   (a) A program in execution  
+   (b) A program in memory  
+   (c) A request for system resources  
+   (d) An instance of the OS kernel
+
+   answer: a — A program in execution  
+   explanation: A process is a program in execution, including its current state, resources, and data. It is more than just a program in memory because it actively executes and interacts with the OS.
+
+28. **Which of the following is NOT a valid OS resource?** *[nipu bhai mcq 588]*  
+   (a) CPU time  
+   (b) Printer  
+   (c) Network bandwidth  
+   (d) Web browser
+
+   answer: d — Web browser  
+   explanation: A web browser is a user application, not a resource managed by the OS. OS resources include CPU, memory, I/O devices, and network bandwidth.
+
+## Deadlock (23)
+
 
 1. **Banker's Algorithm is used for:** *[nipu bhai mcq 563]*  
    (a) Deadlock prevention  
@@ -567,104 +1152,192 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
    answer: a — In deadlock prevention, the request y resulting resources is always granted if the state is safe.  
    explanation: Deadlock prevention scheme handles the deadlock by confirms that either of the four necessary condition for deadlock doesn't occur. Hence a resource request may not be granted even if the resulting state is safe.
 
-## Virtual Memory & Paging (9)
+15. **When all the low priority processes got blocked, while the high priority processes execute then this situation is termed as ____.** *[nipu bhai mcq 580]*  
+   (a) Deadlock  
+   (b) Starvation  
+   (c) Inversion  
+   (d) Aging
+
+   answer: b — Starvation  
+   explanation: When all the low priority processes got blocked, while the high priority processes execute then this situation is termed starvation.
+
+16. **Every starvation is a deadlock?** *[nipu bhai mcq 580]*  
+   (a) Strongly agree  
+   (b) Strongly disagree  
+   (c) Not necessary  
+   (d) Not possible
+
+   answer: c — Not necessary  
+   explanation: It is not necessary that every starvation is a deadlock.
+
+17. **Which of the following scenarios best demonstrates a deadlock?** *[nipu bhai mcq 586]*  
+   (a) Two or more processes are waiting indefinitely for an event that can only be caused by one of the waiting processes  
+   (b) A process waiting for a resource that's never released  
+   (c) A thread that is executing a non-terminating loop  
+   (d) All of the above
+
+   answer: a — Two or more processes are waiting indefinitely for an event that can only be caused by one of the waiting processes  
+   explanation: Deadlock occurs when two or more processes are stuck waiting for each other, and none of them can proceed. Example: Process A holds Resource 1 and waits for Resource 2, while Process B holds Resource 2 and waits for Resource 1 — neither can continue.
+
+18. **Deadlock occurs when:** *[nipu bhai mcq 586]*  
+   (a) Process waits forever  
+   (b) Resources are not shared  
+   (c) Processes hold and wait  
+   (d) All of the above
+
+   answer: d — All of the above  
+   explanation: Deadlock occurs when a set of processes is blocked, each holding a resource and waiting for another to release resources.
+
+19. **Not a deadlock condition:** *[nipu bhai mcq 586]*  
+   (a) Mutual exclusion  
+   (b) Hold and wait  
+   (c) Preemption  
+   (d) Circular wait
+
+   answer: c — Preemption  
+   explanation: Preemption involves forcibly taking resources from processes, preventing deadlock, which requires processes to hold resources indefinitely.
+
+20. **In which of the following cases is deadlock least likely to occur?** *[nipu bhai mcq 586]*  
+   (a) If the system has low memory  
+   (b) If the system is not using preemptive scheduling  
+   (c) If the system uses resource allocation graphs  
+   (d) If processes hold resources and wait for others
+
+   answer: c — If the system uses resource allocation graphs  
+   explanation: Resource allocation graphs are used to prevent deadlock by visually tracking the allocation of resources, making it easier to detect or avoid circular dependencies.
+
+21. **Acyclic graph is used in:** *[nipu bhai mcq 587]*  
+   (a) File structure  
+   (b) Deadlock  
+   (c) Directory structure  
+   (d) CPU scheduling
+
+   answer: b — Deadlock  
+   explanation: An acyclic graph is used to represent the state of resources in deadlock detection to avoid circular waiting.
+
+22. **Which of the following is NOT part of the deadlock prevention strategy?** *[nipu bhai mcq 588]*  
+   (a) Mutual exclusion  
+   (b) Hold and wait  
+   (c) No preemption  
+   (d) Circular wait
+
+   answer: d — Circular wait  
+   explanation: Deadlock prevention strategies work by eliminating one of the necessary conditions for deadlock. Circular wait is specifically the condition that deadlock prevention tries to avoid by imposing a strict ordering of resource allocation.
+
+23. **Deadlock prevention technique:** *[nipu bhai mcq 590]*  
+   (a) Banker's Algorithm  
+   (b) Round Robin  
+   (c) SJF  
+   (d) None
+
+   answer: a — Banker's Algorithm  
+   explanation: The Banker's Algorithm is a deadlock avoidance technique that ensures safe resource allocation.
+
+## File Systems & Disk Management (11)
 
 
 
+1. **Which cryptography approach is most often used by today's internet businesses and users?** *[nipu bhai mcq 527]*  
+   (a) Public key infrastructure  
+   (b) Output feedback  
+   (c) Encrypting File System  
+   (d) Single sign-on
 
-1. **Establishing a virtual "connection" is functionally equivalent to** *[nipu bhai mcq 471]*  
-   (a) Placing a telephone call prior to a conversation  
-   (b) Connecting a virtual memory  
-   (c) Physically connecting a DTE and DCE  
+   answer: a — Public key infrastructure  
+   explanation: PKI uses asymmetric cryptography (public and private keys) for secure communication, authentication, and digital signatures. Widely used for SSL/TLS, e-commerce, email encryption.
+
+2. **Time sharing provides** *[nipu bhai mcq 554]*  
+   (a) Disk management  
+   (b) File system management  
+   (c) Concurrent execution  
+   (d) All of the above
+
+   answer: c — Concurrent execution  
+   explanation: Time sharing lets several users' jobs run seemingly at once by switching the CPU between them quickly, which is concurrent execution. Disk and file management exist with or without time sharing.
+
+3. **------is a unique tag, usually a number , identifies the file within the file system.** *[nipu bhai mcq 577]*  
+   (a) File identifier  
+   (b) File name  
+   (c) File type  
+   (d) None of these
+
+   answer: a — File identifier  
+   explanation: File name and type can be same for two or more files but file identifier is always unique and so is used to identify a file.
+
+4. **To create a file** *[nipu bhai mcq 578]*  
+   (a) Allocate the space in file system  
+   (b) Make an entry for new file in directory  
+   (c) Both (a) and (b)  
+   (d) None of these
+
+   answer: c — Both (a) and (b)  
+   explanation: Open(), read(), write() system calls are used to open a file, need a file and write a file respectively.
+
+5. **To create a file ____________** *[nipu bhai mcq 578]*  
+   (a) allocate the space in file system  
+   (b) make an entry for new file in directory  
+   (c) allocate the space in file system & make an entry for new file in directory  
+   (d) none of the mentioned
+
+   answer: c — allocate the space in file system & make an entry for new file in directory  
+   explanation: Creating a file takes both steps: space is allocated in the file system and an entry for the new file is made in the directory so it can be found by name.
+
+6. **The data block of a very large file in the Unix file system are allocated using** *[nipu bhai mcq 579]*  
+   (a) Contiguous allocation  
+   (b) Linked allocation  
+   (c) Indexed allocation  
+   (d) An extension of indexed allocation
+
+   answer: d — An extension of indexed allocation  
+   explanation: Data block of a very large file in the UNIX file system are allocated using an extersion of induced allocation.
+
+7. **What is the reference count field in the Inode?** *[nipu bhai mcq 580]*  
+   (a) It counts the number of processes currently executing in the inode.  
+   (b) It counts the number of hard links presently pointing at a particular inode.  
+   (c) It count the size of memory required by the inode.  
    (d) None of the above
 
-   answer: a — Placing a telephone call prior to a conversation  
-   explanation: Establishing a virtual "connection" is functionally equivalent to placing a telephone call prior to a conversation.
+   answer: b — It counts the number of hard links presently pointing at a particular inode.  
+   explanation: The reference count in an inode counts the hard links pointing at that file. The file's data is freed only when the count falls to zero.
 
-2. **Consider the following statement regarding IP. Fragmentation.** *[nipu bhai mcq 477]*  
-   S1 : At the sender host fragmentation is not required.
-   S2 : In case of Ethernet the maximum data/payload after fragmentation is 1500 Bytes.
-   Which is/are correct option.
+8. **File system manages:** *[nipu bhai mcq 587]*  
+   (a) Memory  
+   (b) I/O  
+   (c) Files and directories  
+   (d) CPU
 
-   (a) S1 Correct  
-   (b) S2 Incorrect  
-   (c) S1 Incorrect  
-   (d) S2 Correct
+   answer: c — Files and directories  
+   explanation: The file system handles file storage, organization, and access, providing users with file management capabilities.
 
-   answer: a, b  
-   explanation: S1 is correct: the sending host usually sizes its datagram to the path MTU, so no fragmentation is needed there. S2 is incorrect because 1500 bytes is the Ethernet MTU for the whole payload, not a figure that applies after fragmentation. So the true options are 'S1 Correct' and 'S2 Incorrect'.
+9. **Which is NOT a file allocation method?** *[nipu bhai mcq 587]*  
+   (a) Contiguous  
+   (b) Linked  
+   (c) Indexed  
+   (d) Graph
 
-3. **Which layer is responsible for process to process delivery in a general network model?** *[nipu bhai mcq 489]*  
-   (a) session layer  
-   (b) data link layer  
-   (c) transport layer  
-   (d) network layer
+   answer: d — Graph  
+   explanation: File allocation methods are Contiguous, Linked, and Indexed. "Graph" is not a valid method for file storage.
 
-   answer: c — transport layer  
-   explanation: The role of Transport layer (Layer 4) is to establish a logical end to end connection between two systems in a network. The protocols used in Transport layer is TCP and UDP. The transport layer is responsible for segmentation of the data. It uses ports for the implementation of process-to-process delivery.
+10. **What is a file system?** *[nipu bhai mcq 589]*  
+   (a) A method to store data in RAM  
+   (b) A way to organize and store files on storage devices  
+   (c) A program to execute files  
+   (d) A type of CPU register
 
-4. **Which of the following is false for ECB mode of operation?** *[nipu bhai mcq 529]*  
-   i) The Plain text is broken into blocks of size 128 bytes
-   ii) Blocks can be swapped, repeated, replaced without recipient noticing
-   iii) Good for short data
-   iv) Encryption of each block is done separately using a randomly generated key for each block
+   answer: b — A way to organize and store files on storage devices  
+   explanation: A file system defines how data is stored, organized, and accessed on a storage device (HDD, SSD, USB). Examples include FAT32, NTFS, and ext4. | File System | Full Name | Max File Size | Max Volume Size | Features | Used In / Example OS | |---|---|---|---|---|---| | FAT32 | File Allocation Table 32 | 4 GB | 2 TB | Simple, widely supported, no journaling | Windows, USB drives, SD cards | | NTFS | New Technology File System | 16 TB+ | 256 TB+ | Journaling, security permissions, compression, encryption | Windows NT, 2000, XP, 10 | | ext2 | Second Extended File System | 2 TB+ | 32 TB+ | No journaling, simple, lightweight | Linux (older systems) | | ext3 | Third Extended File System | 2 TB+ | 32 TB+ | Journaling, backward compatible with ext2 | Linux | | ext4 | Fourth Extended File System | 16 TB+ | 1 EB | Journaling, extents, fast, large files support | Modern Linux systems |
 
-   (a) i) only  
-   (b) ii) and iii)  
-   (c) i) and iv)  
-   (d) i) ii) and iv)
+11. **Which file system attribute stores the file type, size, and timestamps?** *[nipu bhai mcq 590]*  
+   (a) File name  
+   (b) File content  
+   (c) File metadata  
+   (d) File handle
 
-   answer: c — i) and iv)  
-   explanation: i) False because the block size is not necessarily 128 bytes; standard AES blocks are 128 bits (16 bytes). iv) False because ECB uses the same key for all blocks, not a randomly generated key for each block. ii) True: ECB is vulnerable to block swapping or repetition. iii) True: Good for short data, not for large repetitive patterns.
+   answer: c — File metadata  
+   explanation: Metadata stores information about a file, such as creation date, modification date, permissions, and size.
 
-5. **Which of the following is an example of a SPOOLED device?** *[nipu bhai mcq 545]*  
-   (a) The terminal used to enter the input data for a program being executed.  
-   (b) The secondary memory device in a virtual memory system.  
-   (c) A line printer used to print the output of a no. of Jobs.  
-   (d) One tries to divide a number by 0
+## Process Synchronization (7)
 
-   answer: c — A line printer used to print the output of a no. of Jobs.  
-   explanation: Spool means simultaneous peripheral operations on line, a printer is a spooling device.
-
-6. **Example 1: Determine the page faults when FIFO is applied to the following string with 3 frames 2, 4, 3, 1, 5, 3, 2, 5, 3, 1, 4, 2** *[nipu bhai mcq 569]*  
-   ![FIFO page fault table](images/os-p569-q85-fifo-page-fault-table.jpg)
-
-   (a) 10  
-   (b) 12  
-   (c) 9  
-   (d) 7
-
-   answer: a — 10  
-   explanation: So, 10 page faults.
-
-7. **Virtual memory is** *[nipu bhai mcq 570]*  
-   (a) An extremely large main memory  
-   (b) An extremely large secondary memory  
-   (c) An illusion of an extremely large memory  
-   (d) A type of memory used in super computers
-
-   answer: c — An illusion of an extremely large memory  
-   explanation: Virtual memory does not exists physically in the memory system, it just gives an illusion of an extremely large memory.
-
-8. **Page fault occurs when** *[nipu bhai mcq 570]*  
-   (a) The page is corrupted by application software  
-   (b) The page is in main memory  
-   (c) The page is not in main memory  
-   (d) The tries to divide a number by 0
-
-   answer: c — The page is not in main memory  
-   explanation: Page fault occurs when required page that is to be needed is not found in the main memory. When the page is found in the main memory it is called page hit, otherwise miss.
-
-9. **Which of the following page replacement algorithms suffers from Belady's Anomaly?** *[nipu bhai mcq 570]*  
-   (a) Optimal replacement  
-   (b) LRU  
-   (c) FIFO  
-   (d) Both optimal replacement and FIFO
-
-   answer: c — FIFO  
-   explanation: FIFO suffers Belady's Anomaly: giving it more frames can raise the number of page faults. LRU and optimal replacement are stack algorithms and never behave that way.
-
-## Process Synchronization (4)
 
 1. **----is a high level abstraction over semaphore.** *[nipu bhai mcq 560]*  
    (a) Shared memory  
@@ -711,28 +1384,35 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
    answer: b — Mutual exclusion  
    explanation: Peterson's algorithm restricts process entry. It ensures that the concurrent processes will enter alternatively into critical section. So, also solving problem of mutual exclusion.
 
-## File Systems & Disk Management (2)
+5. **Semaphore is used for:** *[nipu bhai mcq 585]*  
+   (a) Memory management  
+   (b) Process synchronization  
+   (c) Paging  
+   (d) File handling
 
+   answer: b — Process synchronization  
+   explanation: Semaphores are used for process synchronization to avoid race conditions, ensuring that processes do not concurrently access shared resources.
 
-1. **Which cryptography approach is most often used by today's internet businesses and users?** *[nipu bhai mcq 527]*  
-   (a) Public key infrastructure  
-   (b) Output feedback  
-   (c) Encrypting File System  
-   (d) Single sign-on
+6. **Critical section is used to:** *[nipu bhai mcq 586]*  
+   (a) Access memory  
+   (b) Handle interrupts  
+   (c) Avoid race conditions  
+   (d) Increase speed
 
-   answer: a — Public key infrastructure  
-   explanation: PKI uses asymmetric cryptography (public and private keys) for secure communication, authentication, and digital signatures. Widely used for SSL/TLS, e-commerce, email encryption.
+   answer: c — Avoid race conditions  
+   explanation: The critical section problem arises when processes access shared resources. Proper synchronization is required to avoid data corruption.
 
-2. **Time sharing provides** *[nipu bhai mcq 554]*  
-   (a) Disk management  
-   (b) File system management  
-   (c) Concurrent execution  
-   (d) All of the above
+7. **In operating systems, a semaphore is:** *[nipu bhai mcq 588]*  
+   (a) A type of malware  
+   (b) A signal mechanism  
+   (c) A low-level programming language  
+   (d) An I/O device driver
 
-   answer: c — Concurrent execution  
-   explanation: Time sharing lets several users' jobs run seemingly at once by switching the CPU between them quickly, which is concurrent execution. Disk and file management exist with or without time sharing.
+   answer: b — A signal mechanism  
+   explanation: A semaphore is a synchronization tool used in operating systems to control access to shared resources by multiple processes or threads. Key points: It helps avoid race conditions and ensures mutual exclusion. Typically implemented as an integer variable with two atomic operations: Wait (P) – decrements the semaphore, may block the process. Signal (V) – increments the semaphore, may wake a waiting process.
 
-## Linux/UNIX Commands & Administration (2)
+## Linux/UNIX Commands & Administration (6)
+
 
 1. **Which of the following is not a network operating system?** *[nipu bhai mcq 544]*  
    (a) Mac OS X  
@@ -751,3 +1431,39 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
 
    answer: a — DOS  
    explanation: DOS → Single-user, single-task Unix → Multi-user, multitasking Linux → Multi-user, multitasking Windows → Single-user interface but multitasking (multi-user in some versions like Windows Server)
+
+3. **Which system call creates the new process in Linux?** *[nipu bhai mcq 580]*  
+   (a) Create  
+   (b) Fork  
+   (c) Exec  
+   (d) Vfork
+
+   answer: b — Fork  
+   explanation: In Linux, the Fork system call creates a new process.
+
+4. **Which of the following UNIX commands allows scheduling a program to be executed at specifies time?** *[nipu bhai mcq 583]*  
+   (a) nice  
+   (b) cron  
+   (c) date and time  
+   (d) schedule
+
+   answer: b — cron  
+   explanation: cron schedules a program to run at a specified time, reading the times from the crontab. nice changes priority instead.
+
+5. **Which one of the following is not a real time operating system?** *[nipu bhai mcq 583]*  
+   (a) VxWorks  
+   (b) Windows CE  
+   (c) RTLinux  
+   (d) Palm OS
+
+   answer: d — Palm OS  
+   explanation: Palm OS is a handheld general-purpose OS, not a real-time one. VxWorks, Windows CE and RTLinux are all real-time operating systems.
+
+6. **Which of the following is not a type of operating system?** *[nipu bhai mcq 584]*  
+   (a) Batch Operating System  
+   (b) Real-time Operating System  
+   (c) Sequential Operating System  
+   (d) Distributed Operating System
+
+   answer: c — Sequential Operating System  
+   explanation: | Type of OS | Description | Key Features | Example | |---|---|---|---| | Batch OS | Executes jobs in batches without user interaction | Job scheduling, no direct interaction | IBM OS/360 | | Time-Sharing / Multiuser OS | Allows multiple users to interact simultaneously | CPU time slicing, interactive | UNIX, Linux | | Real-Time OS (RTOS) | Provides immediate response to inputs | Hard/soft RTOS, predictable timing | VxWorks, QNX, RTLinux | | Distributed OS | Manages multiple computers as a single system | Resource sharing, reliability | Amoeba, Plan 9 | | Network OS (NOS) | Provides services over a network | File/printer sharing, user management | Novell NetWare, Windows Server | | Single-User / Single-Task OS | Supports one user and one task at a time | Simple, efficient | MS-DOS | | Multiuser / Multiprocessing OS | Multiple users run multiple programs concurrently | CPU scheduling, resource sharing | UNIX, Linux |

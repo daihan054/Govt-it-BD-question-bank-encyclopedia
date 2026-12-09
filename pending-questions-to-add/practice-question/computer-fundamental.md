@@ -1,17 +1,19 @@
 <!-- TOC START -->
-**Table of Contents** — 3 subtopics · 57 questions
+**Table of Contents** — 4 subtopics · 70 questions
 
 MCQ **practice questions** for **Computer Fundamental**, transcribed from the Nipu bhai book - with answers and explanations. These came from no real exam, so under RULE 1c they belong in `practice mcq questions/` once reviewed and are never counted in the previous-year count reports.
 
-- [Computer Fundamentals & Generations (43)](#computer-fundamentals--generations-43)
-- [Number Systems & Data Representation (11)](#number-systems--data-representation-11)
+- [Computer Fundamentals & Generations (53)](#computer-fundamentals--generations-53)
+- [Number Systems & Data Representation (13)](#number-systems--data-representation-13)
 - [Hardware Components & Peripherals (3)](#hardware-components--peripherals-3)
+- [Acronyms & Abbreviations (1)](#acronyms--abbreviations-1)
 
 <!-- TOC END -->
 
 ---
 
-## Computer Fundamentals & Generations (43)
+## Computer Fundamentals & Generations (53)
+
 
 
 
@@ -423,7 +425,106 @@ MCQ **practice questions** for **Computer Fundamental**, transcribed from the Ni
    answer: b — Among processes that share resources.  
    explanation: Whenever process shared the common data and resources, there is a chance of violating the consistency among the data. This problem which is related to the global data is known as mutual exclusion.
 
-## Number Systems & Data Representation (11)
+44. **The main function of shared memory is to** *[nipu bhai mcq 572]*  
+   (a) Use primary memory efficiently  
+   (b) Do intra process communication  
+   (c) Do inter process communication  
+   (d) None of these
+
+   answer: c — Do inter process communication  
+   explanation: Shared memory is that memory that can be simultaneously accessed by multiple programs with an intent to provide communication among them or to avoid redundant copies. Shared memory is a way of interchanging data between programs.
+
+45. **A computer system has 4 K word cache organized in a block-set-associative manner, with 4 blocks per set, 64 words per block. The number of bits in the SET and WORD fields of the main memory address format is** *[nipu bhai mcq 572]*  
+   (a) 15, 4  
+   (b) 6, 4  
+   (c) 7, 2  
+   (d) 4, 6
+
+   answer: d — 4, 6  
+   explanation: There are 64 words in a block. So the 4 K cache has (4 × 1024)/64 = 64 blocks. Since 1 set has 4 blocks, there are 16 sets. 16 sets needs 4 bits for representation. In a set there are 4 blocks, which needs 2 bits Each block has 64 words. So, the word field has 6 bits.
+
+46. **Which of the following binding methods generated identical logical and physical addresses?** *[nipu bhai mcq 574]*  
+   1. Compile time
+   2. Load time
+   3. Execution time
+
+   (a) 1 and 2 only  
+   (b) 1 and 3 only  
+   (c) 2 and 3 only  
+   (d) 3 only
+
+   answer: a — 1 and 2 only  
+   explanation: Execution time binding may result in different logical and physical addressing. But compile time as well as load-time binding both will generate identical logical and physical addresses
+
+47. **A system contains 16 MB of primary memory and fixed partitions, all of the size 65536 bytes What is the minimum number of bits needed in an entry in the process table to record all of the partitions.** *[nipu bhai mcq 574]*  
+   (a) 8 bits  
+   (b) 16 bits  
+   (c) 32 bits  
+   (d) 64 bits
+
+   answer: a — 8 bits  
+   explanation: Primary memory size = 16 MB = 2^24 Bytes Partition size = 65536 Bytes = 2^16 Bytes No of partitions = 2^24 Bytes / 2^16 Bytes = 2^8 Hence number of bits needed in an entry in the process table to depict a partitions 8 bits.
+
+48. **Which of the following features will characterize an OS as multi programmed OS?** *[nipu bhai mcq 580]*  
+   1. More than one program may be loaded into main memory at the same time.
+   2. If a program waits for certain event, another program is immediately scheduled.
+   3. If the execution of a program terminates, another program is immediately scheduled.
+
+   (a) Only  
+   (b) (1) and (2) only  
+   (c) (1) and (3) only  
+   (d) (1), (2) and (3) only
+
+   answer: d — (1), (2) and (3) only  
+   explanation: All three features mark a multiprogrammed OS: several programs sit in main memory together, another is scheduled the moment one waits for an event, and the memory a finished program held is released for the next one.
+
+49. **The two phase locking protocol consists of ____________** *[nipu bhai mcq 584]*  
+   (a) growing & shrinking phase  
+   (b) shrinking & creation phase  
+   (c) creation & growing phase  
+   (d) destruction & creation phase
+
+   answer: a — growing & shrinking phase  
+   explanation: Two-phase locking has a growing phase, in which a transaction only acquires locks, and a shrinking phase, in which it only releases them.
+
+50. **CPU-bound process spends more time in:** *[nipu bhai mcq 586]*  
+   (a) I/O  
+   (b) Memory  
+   (c) CPU  
+   (d) Disk
+
+   answer: c — CPU  
+   explanation: A CPU-bound process performs computations and thus requires more CPU time than I/O time.
+
+51. **Cloud computing primarily enables users to:** *[nipu bhai mcq 589]*  
+   (a) Store data locally on physical drives  
+   (b) Access computing resources over the internet  
+   (c) Use software without internet access  
+   (d) Increase data processing time
+
+   answer: b — Access computing resources over the internet  
+   explanation: Cloud computing provides on-demand access to computing resources such as: - ✓ Storage - ✓ Processing power - ✓ Software applications - ✓ Databases These resources are hosted on remote servers and accessed via the internet. Other options: - ✓ (a) Storing data locally → Opposite of cloud storage - ✓ (c) Using software without internet → Not cloud computing - ✓ (d) Increasing processing time → Cloud computing usually reduces processing time due to scalable resources
+
+52. **The bounded buffer problem is also known as ________** *[nipu bhai mcq 589]*  
+   (a) Readers–Writers problem  
+   (b) Dining–Philosophers problem  
+   (c) Producer–Consumer problem  
+   (d) None of the mentioned
+
+   answer: c — Producer–Consumer problem  
+   explanation: The bounded buffer problem is the producer-consumer problem: a producer fills a fixed-size buffer while a consumer empties it, and both must wait when it is full or empty.
+
+53. **Which of the following system calls does not return control to the calling point, on termination?** *[nipu bhai mcq 590]*  
+   (a) fork  
+   (b) exec  
+   (c) ioctl  
+   (d) longjmp
+
+   answer: b — exec  
+   explanation: exec replaces the current process image with a new program, so control never comes back to the point of the call. fork, ioctl and longjmp all return.
+
+## Number Systems & Data Representation (13)
+
 
 
 
@@ -527,7 +628,31 @@ MCQ **practice questions** for **Computer Fundamental**, transcribed from the Ni
    answer: d — the most significant byte is stored in the low-address byte position  
    explanation: Big-endian stores the most significant byte first, at the lowest memory address; little-endian puts the least significant byte there.
 
+12. **Consider an address of 16 bit, with 4 bit as segment number, then maximum possible segment size is** *[nipu bhai mcq 575]*  
+   (a) 16  
+   (b) 65536  
+   (c) 4096  
+   (d) 12
+
+   answer: c — 4096  
+   explanation: Since four bits are used as segment number out of 16 bits, a maximum of 12 bits can participate in the segment size, which is equal to 2^12 = 4096.
+
+13. **Consider the 23 bit logical address specified as** *[nipu bhai mcq 576]*  
+   | Segment | Page | Words |
+   |---|---|---|
+   | 5 bits | 9 bits | 9 bits- |
+   The size of the largest segment is
+
+   (a) 64 K words  
+   (b) 128 K words  
+   (c) 256 K words  
+   (d) 512K words
+
+   answer: c — 256 K words  
+   explanation: Here segment number is occupying 5 bits out of total of 23 bits, the remaining bits = 23 – 5 = -18 bits. The size of largest segment is hence = 2^18 words which equal to 256K words
+
 ## Hardware Components & Peripherals (3)
+
 
 
 
@@ -558,3 +683,14 @@ MCQ **practice questions** for **Computer Fundamental**, transcribed from the Ni
 
    answer: c — Keylogging  
    explanation: Keylogging is the method or procedure of recording all the key strokes/keyboard button pressed by the user of that system.
+
+## Acronyms & Abbreviations (1)
+
+1. **LRU stands for:** *[nipu bhai mcq 587]*  
+   (a) Least Recently Used  
+   (b) Least Repeated Use  
+   (c) Last Reused  
+   (d) Least Referenced Unit
+
+   answer: a — Least Recently Used  
+   explanation: LRU (Least Recently Used) replaces the page that has not been used for the longest period of time.

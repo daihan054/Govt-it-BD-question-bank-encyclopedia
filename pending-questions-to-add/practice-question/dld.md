@@ -1,17 +1,18 @@
 <!-- TOC START -->
-**Table of Contents** — 3 subtopics · 11 questions
+**Table of Contents** — 3 subtopics · 14 questions
 
 MCQ **practice questions** for **Digital Logic Design**, transcribed from the Nipu bhai book - with answers and explanations. These came from no real exam, so under RULE 1c they belong in `practice mcq questions/` once reviewed and are never counted in the previous-year count reports.
 
-- [Logic Gates & Universal Gates (8)](#logic-gates--universal-gates-8)
-- [Counters & Shift Registers (2)](#counters--shift-registers-2)
+- [Logic Gates & Universal Gates (9)](#logic-gates--universal-gates-9)
+- [Counters & Shift Registers (4)](#counters--shift-registers-4)
 - [Logic Families & Digital ICs (1)](#logic-families--digital-ics-1)
 
 <!-- TOC END -->
 
 ---
 
-## Logic Gates & Universal Gates (8)
+## Logic Gates & Universal Gates (9)
+
 
 
 
@@ -91,7 +92,20 @@ MCQ **practice questions** for **Digital Logic Design**, transcribed from the Ni
    answer: b — Only 2  
    explanation: From the given Resource Allocation Graph we can observe that there are 2 instance of R2 and a single instance R1 process P1 holding resource R2 and requesting for resource R2. Process P2 is requesting for resource R1 and Resource R2. Hence at the given time both the instances of resource R2 are available.
 
-## Counters & Shift Registers (2)
+9. **Which of the following concurrency control protocols ensure both conflict serializability and freedom from deadlock?** *[nipu bhai mcq 584]*  
+   I) 2-phase locking
+   II) Timestamp ordering
+
+   (a) I only  
+   (b) II only  
+   (c) Both I and II  
+   (d) Neither I nor II
+
+   answer: b — II only  
+   explanation: Timestamp ordering gives both conflict serializability and freedom from deadlock, because conflicts are resolved by aborting rather than waiting. Plain 2-phase locking is serializable but can deadlock.
+
+## Counters & Shift Registers (4)
+
 
 
 
@@ -113,7 +127,26 @@ MCQ **practice questions** for **Digital Logic Design**, transcribed from the Ni
    answer: c — The next instruction to execute  
    explanation: The program counter holds the address of the next instruction to be executed; it is advanced as each instruction is fetched.
 
+3. **PCB stands for:** *[nipu bhai mcq 584]*  
+   (a) Process Control Block  
+   (b) Program Control Block  
+   (c) Process Communication Block  
+   (d) Printed Circuit Board
+
+   answer: a — Process Control Block  
+   explanation: The Process Control Block (PCB) is a data structure that stores information about a process, including its state, program counter, CPU registers, and memory management information.
+
+4. **A process is:** *[nipu bhai mcq 584]*  
+   (a) An instance of a program in execution  
+   (b) A set of instructions stored on disk  
+   (c) The same as a thread  
+   (d) A type of computer virus
+
+   answer: a — An instance of a program in execution  
+   explanation: A process is a program that is currently being executed by the CPU. It includes: Program code (instructions) Current activity (program counter, registers) Memory space (stack, heap, data segment) Not to be confused with a program on disk, which is just a set of instructions waiting to be executed. Thread: A smaller unit of execution within a process, not the same as a process. Virus: Malicious software, unrelated to the definition of a process.
+
 ## Logic Families & Digital ICs (1)
+
 
 
 
