@@ -1,13 +1,13 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 145 questions
+**Table of Contents** — 7 subtopics · 147 questions
 
 MCQ **practice questions** for **Operating System**, transcribed from the Nipu bhai book - with answers and explanations. These came from no real exam, so under RULE 1c they belong in `practice mcq questions/` once reviewed and are never counted in the previous-year count reports.
 
 - [Virtual Memory & Paging (41)](#virtual-memory--paging-41)
 - [Process Management & Scheduling (29)](#process-management--scheduling-29)
-- [OS Concepts & Multiprogramming (28)](#os-concepts--multiprogramming-28)
+- [OS Concepts & Multiprogramming (29)](#os-concepts--multiprogramming-29)
 - [Deadlock (23)](#deadlock-23)
-- [File Systems & Disk Management (11)](#file-systems--disk-management-11)
+- [File Systems & Disk Management (12)](#file-systems--disk-management-12)
 - [Process Synchronization (7)](#process-synchronization-7)
 - [Linux/UNIX Commands & Administration (6)](#linuxunix-commands--administration-6)
 
@@ -16,6 +16,7 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
 ---
 
 ## Virtual Memory & Paging (41)
+
 
 
 
@@ -424,6 +425,7 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
 ## Process Management & Scheduling (29)
 
 
+
 1. **Round robin scheduling falls under the category of ___** *[nipu bhai mcq 552]*  
    (a) Non-preemptive scheduling  
    (b) Preemptive scheduling  
@@ -754,7 +756,8 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
    answer: d — Compiling  
    explanation: The common process states in an operating system include "New", "Ready", "Running", "Waiting", and "Terminated" (Exit). "Compiling" refers to an activity, not a state.
 
-## OS Concepts & Multiprogramming (28)
+## OS Concepts & Multiprogramming (29)
+
 
 
 
@@ -1015,7 +1018,17 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
    answer: d — Web browser  
    explanation: A web browser is a user application, not a resource managed by the OS. OS resources include CPU, memory, I/O devices, and network bandwidth.
 
+29. **The translator is best described as** *[nipu bhai mcq 611]*  
+   (a) Application software  
+   (b) A system software  
+   (c) A hardware component  
+   (d) All of the above
+
+   answer: b — A system software  
+   explanation: Translator is a system software. Generally, it comes with the operating system.
+
 ## Deadlock (23)
+
 
 
 1. **Banker's Algorithm is used for:** *[nipu bhai mcq 563]*  
@@ -1233,7 +1246,8 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
    answer: a — Banker's Algorithm  
    explanation: The Banker's Algorithm is a deadlock avoidance technique that ensures safe resource allocation.
 
-## File Systems & Disk Management (11)
+## File Systems & Disk Management (12)
+
 
 
 
@@ -1336,7 +1350,17 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
    answer: c — File metadata  
    explanation: Metadata stores information about a file, such as creation date, modification date, permissions, and size.
 
+12. **The disadvantage of "compile and go" loading schemes** *[nipu bhai mcq 613]*  
+   (a) A portion of memory is wasted because the core occupied by the assembler is unavailable to the object program  
+   (b) It is necessary to retranslate the user's program deck every time it is run.  
+   (c) It is difficult to handle multiple segments, especially if the source programs are in different language and to produce orderly modular programs  
+   (d) All of the above
+
+   answer: b — It is necessary to retranslate the user's program deck every time it is run.  
+   explanation: Compile and go systems is a programming language processor in which the compilation, assembly or link steps are not separated from program execution. The intermediate forms the program are generally kept in primary memory and not saved to the file system.
+
 ## Process Synchronization (7)
+
 
 
 1. **----is a high level abstraction over semaphore.** *[nipu bhai mcq 560]*  
@@ -1412,6 +1436,7 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
    explanation: A semaphore is a synchronization tool used in operating systems to control access to shared resources by multiple processes or threads. Key points: It helps avoid race conditions and ensures mutual exclusion. Typically implemented as an integer variable with two atomic operations: Wait (P) – decrements the semaphore, may block the process. Signal (V) – increments the semaphore, may wake a waiting process.
 
 ## Linux/UNIX Commands & Administration (6)
+
 
 
 1. **Which of the following is not a network operating system?** *[nipu bhai mcq 544]*  

@@ -1,18 +1,19 @@
 <!-- TOC START -->
-**Table of Contents** — 4 subtopics · 9 questions
+**Table of Contents** — 4 subtopics · 11 questions
 
 MCQ **practice questions** for **Data Structure**, transcribed from the Nipu bhai book - with answers and explanations. These came from no real exam, so under RULE 1c they belong in `practice mcq questions/` once reviewed and are never counted in the previous-year count reports.
 
 - [Stack & Queue (6)](#stack--queue-6)
+- [Tree & Binary Search Tree (3)](#tree--binary-search-tree-3)
 - [Hashing & Hash Tables (1)](#hashing--hash-tables-1)
 - [Graphs & Graph Theory (1)](#graphs--graph-theory-1)
-- [Tree & Binary Search Tree (1)](#tree--binary-search-tree-1)
 
 <!-- TOC END -->
 
 ---
 
 ## Stack & Queue (6)
+
 
 
 1. **Suppose that a process is in 'BLOCKED' state waiting for some I/O service. When the service is completed, it goes to the** *[nipu bhai mcq 545]*  
@@ -69,7 +70,38 @@ MCQ **practice questions** for **Data Structure**, transcribed from the Nipu bha
    answer: b — Automatic buffering  
    explanation: Bounded capacity and Unbounded capacity queues are referred to as Automatic buffering. Buffer capacity of the Bounded capacity queue is finite length and buffer capacity of the Unbounded queue is infinite.
 
+## Tree & Binary Search Tree (3)
+
+
+1. **Which of the following is a hierarchical file organization?** *[nipu bhai mcq 590]*  
+   (a) Single-level directory  
+   (b) Two-level directory  
+   (c) Tree-structured directory  
+   (d) None of the above
+
+   answer: c — Tree-structured directory  
+   explanation: A tree-structured directory allows directories and subdirectories in a hierarchical manner, making file management easier.
+
+2. **Which of the following symbols table implementation is based on the property of locality of reference?** *[nipu bhai mcq 617]*  
+   (a) Hash table  
+   (b) Search tree  
+   (c) Self-organizing list  
+   (d) Linear list
+
+   answer: c — Self-organizing list  
+   explanation: A self-organizing list is a list that reorders its element based on some self-organizing heuristic to improve average access time. It takes nearly constant time for element access in the best case.
+
+3. **Consider a syntax directed translation scheme. If the value of an attribute of a node is a function of the attributes of its children, then the attribute is called a** *[nipu bhai mcq 622]*  
+   (a) Canonical attribute  
+   (b) Synthesized attribute  
+   (c) Inherited attribute  
+   (d) None of the above
+
+   answer: a — Canonical attribute  
+   explanation: A synthesized attribute is an attribute of the non- terminal on the left-hand-side of a production. These attributes represent information that is being passed yp by the parse tree.
+
 ## Hashing & Hash Tables (1)
+
 
 
 
@@ -84,6 +116,7 @@ MCQ **practice questions** for **Data Structure**, transcribed from the Nipu bha
 
 ## Graphs & Graph Theory (1)
 
+
 1. **The resource allocation graph is not applicable to a resource allocation system ________** *[nipu bhai mcq 589]*  
    (a) with multiple instances of each resource type  
    (b) with a single instance of each resource type  
@@ -92,14 +125,3 @@ MCQ **practice questions** for **Data Structure**, transcribed from the Nipu bha
 
    answer: a — with multiple instances of each resource type  
    explanation: A resource allocation graph detects deadlock reliably only with a single instance of each resource type; with multiple instances a cycle no longer proves deadlock, so the graph does not apply.
-
-## Tree & Binary Search Tree (1)
-
-1. **Which of the following is a hierarchical file organization?** *[nipu bhai mcq 590]*  
-   (a) Single-level directory  
-   (b) Two-level directory  
-   (c) Tree-structured directory  
-   (d) None of the above
-
-   answer: c — Tree-structured directory  
-   explanation: A tree-structured directory allows directories and subdirectories in a hierarchical manner, making file management easier.

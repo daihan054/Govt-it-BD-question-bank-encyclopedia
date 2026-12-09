@@ -1,5 +1,5 @@
 <!-- TOC START -->
-**Table of Contents** — 16 subtopics · 192 questions
+**Table of Contents** — 16 subtopics · 193 questions
 
 MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu bhai book - with answers and explanations. These came from no real exam, so under RULE 1c they belong in `practice mcq questions/` once reviewed and are never counted in the previous-year count reports.
 
@@ -15,8 +15,8 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
 - [Wireless & Mobile Communication (8)](#wireless--mobile-communication-8)
 - [Subnetting & IP Addressing (7)](#subnetting--ip-addressing-7)
 - [Switching Techniques (6)](#switching-techniques-6)
+- [Error Detection & Correction (6)](#error-detection--correction-6)
 - [Data Transmission & Modes (5)](#data-transmission--modes-5)
-- [Error Detection & Correction (5)](#error-detection--correction-5)
 - [Physical Layer & Transmission Media (3)](#physical-layer--transmission-media-3)
 - [Network Topologies (2)](#network-topologies-2)
 
@@ -25,6 +25,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
 ---
 
 ## OSI & TCP-IP Model (37)
+
 
 
 
@@ -392,6 +393,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
 
 
 
+
 1. **A bridge can—** *[nipu bhai mcq 443]*  
    (a) Filter a frame  
    (b) Forward a frame  
@@ -624,6 +626,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
 
 
 
+
 1. **What is a computer network?** *[nipu bhai mcq 440]*  
    (a) A device used to display information on a computer screen  
    (b) A collection of interconnected computers and devices that can communicate and share resources  
@@ -829,6 +832,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
 
 
 
+
 1. **Which one of the following is not a class of LAN** *[nipu bhai mcq 442]*  
    (a) Broadband  
    (b) CSMA/CD  
@@ -1016,6 +1020,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
 
 
 
+
 1. **Which of the following protocol is used for transferring electronic mail messages from one machine to another?** *[nipu bhai mcq 448]*  
    (a) FTP  
    (b) SNMP  
@@ -1149,6 +1154,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
 
 
 
+
 1. **FDM devices can operate** *[nipu bhai mcq 455]*  
    (a) On multipoint analog data channels  
    (b) More efficiently than dumb TDMS  
@@ -1264,6 +1270,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
 
 
 
+
 1. **Which of the following tasks is not done by data link layer?** *[nipu bhai mcq 453]*  
    (a) framing  
    (b) error control  
@@ -1346,6 +1353,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    explanation: In sliding window protocol (stop and wait): Average number of transmission of single packet = (1 / (1 – P)) (where P = probability of packet error) So for 100 packets = 100 × (1 / (1 – 0.2)) = 100 × (1 / 0.8) = 125
 
 ## Routing Protocols (9)
+
 
 
 
@@ -1439,6 +1447,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
 
 
 
+
 1. **A network that requires human intervention to route signals is called a** *[nipu bhai mcq 475]*  
    (a) Bus network  
    (b) Ring network  
@@ -1512,6 +1521,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    explanation: Computer viruses are man made: somebody writes the code deliberately. Nothing about them arises on its own.
 
 ## Wireless & Mobile Communication (8)
+
 
 
 
@@ -1595,6 +1605,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
 
 
 
+
 1. **IP address can be used to specify a broadcast and map to hardware broadcast if available. By conversion broadcast address has hosted all bits** *[nipu bhai mcq 466]*  
    (a) 0  
    (b) 1  
@@ -1665,6 +1676,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
 
 
 
+
 1. **Communication via circuit switching involves three phases which are:** *[nipu bhai mcq 454]*  
    (a) Circuit establishment, data transfer, circuit disconnect.  
    (b) Circuit establishment, data compression, circuit disconnect.  
@@ -1719,59 +1731,8 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    answer: b — Packet switching results in less variation in the delay than circuit switching.  
    explanation: Circuit switching has 3 phase: connection establishment, Data transfer and tear down, while packet switching has only one phase data transfer based on routing, Circuit switching has less variation in packets than packet switching. Circuit switching send packet in order, while packet switching send out of order, so reordering needs in packet switching. In packet switching no resource reservation needed while circuit switching has resource reservation socket switching leads to better utilization of resources i.e. bandwidth. In circuit switching no packet processing needed at intermediate path routers while in packet switching needed. So, packet switching requires more packet processing time than circuit switching. Packet Switching: Packet switching is a digital network transmission method that breaks data into small packets, which are then transmitted individually over the network. Each packet contains the necessary information for the network to route it to the destination. Packet switching results in less variation in delay than circuit switching. - This statement is false. In packet switching, the delay can vary depending on the network congestion, routing algorithms, and the processing time for each packet. The delay can also be affected by factors like packet loss and retransmissions in case of network errors. In circuit switching, the dedicated path ensures a constant delay throughout the communication.
 
-## Data Transmission & Modes (5)
+## Error Detection & Correction (6)
 
-
-
-
-
-
-1. **Which of the following isn't a type of transmission mode?** *[nipu bhai mcq 442]*  
-   (a) physical  
-   (b) simplex  
-   (c) full duplex  
-   (d) half duplex
-
-   answer: a — physical  
-   explanation: There are three modes of transmission: simplex, half duplex and full duplex. Transmission modes tell the direction of signal flow between two devices. Transmission modes describe the direction of data flow between devices: - Simplex → One-way communication (e.g., keyboard → computer) - Half Duplex → Two-way, but only one direction at a time (e.g., walkie-talkie) - Full Duplex → Two-way simultaneous communication (e.g., telephone)
-
-2. **The method of communication in which transmission takes place in both directions, but only in one directions at a time is called** *[nipu bhai mcq 442]*  
-   (a) Simplex  
-   (b) Four wire circuit  
-   (c) Full duplex  
-   (d) Half duplex
-
-   answer: d — Half duplex  
-   explanation: In simplex mode, transmission takes place in one direction. In duplex mode, transmission take place simultaneously in both direction. In half-duplex transmission take place in both direction but not at the same time.
-
-3. **In a broad sense, a railway track is an example of** *[nipu bhai mcq 442]*  
-   (a) Simplex  
-   (b) Half-duplex  
-   (c) Full-duplex  
-   (d) All of these
-
-   answer: b — Half-duplex  
-   explanation: In half duplex mode the transmission is takes place in both direction, but only in one direction at a time. Hence, railway track is an example of this half- duplex mode.
-
-4. **What type of transmission is involved in communication between a computer and a keyboard?** *[nipu bhai mcq 442]*  
-   (a) Half-duplex  
-   (b) Full-duplex  
-   (c) Simplex  
-   (d) Automatic
-
-   answer: c — Simplex  
-   explanation: In simplex transmission, data flows in single direction which in this case refers to the data flowing from the keyboard to the computer. Another example would be of the mouse where the data flows from the mouse to the computer only.
-
-5. **Start bit tells the receiver that it about to receive a byte and stop bit is used to detect band rate or byte length mismatch** *[nipu bhai mcq 455]*  
-   (a) Error detection  
-   (b) Synchronization  
-   (c) Error correction  
-   (d) Slowing down the communication
-
-   answer: b — Synchronization  
-   explanation: Start and stop bits used in serial communication to achieve synchronization. These are not a part of data.
-
-## Error Detection & Correction (5)
 
 
 
@@ -1823,7 +1784,70 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    answer: a — Susceptible to eavesdropping  
    explanation: Analog signals can be intercepted easily using basic radio receivers. Digital systems provide encryption and error correction.
 
+6. **Minimum hamming distance method is used for connection of** *[nipu bhai mcq 614]*  
+   (a) Syntactic errors  
+   (b) Semantic errors  
+   (c) Algorithm errors  
+   (d) Transcription errors
+
+   answer: a — Syntactic errors  
+   explanation: Minimum harming distance method is used to connects the syntactic errors.
+
+## Data Transmission & Modes (5)
+
+
+
+
+
+
+
+1. **Which of the following isn't a type of transmission mode?** *[nipu bhai mcq 442]*  
+   (a) physical  
+   (b) simplex  
+   (c) full duplex  
+   (d) half duplex
+
+   answer: a — physical  
+   explanation: There are three modes of transmission: simplex, half duplex and full duplex. Transmission modes tell the direction of signal flow between two devices. Transmission modes describe the direction of data flow between devices: - Simplex → One-way communication (e.g., keyboard → computer) - Half Duplex → Two-way, but only one direction at a time (e.g., walkie-talkie) - Full Duplex → Two-way simultaneous communication (e.g., telephone)
+
+2. **The method of communication in which transmission takes place in both directions, but only in one directions at a time is called** *[nipu bhai mcq 442]*  
+   (a) Simplex  
+   (b) Four wire circuit  
+   (c) Full duplex  
+   (d) Half duplex
+
+   answer: d — Half duplex  
+   explanation: In simplex mode, transmission takes place in one direction. In duplex mode, transmission take place simultaneously in both direction. In half-duplex transmission take place in both direction but not at the same time.
+
+3. **In a broad sense, a railway track is an example of** *[nipu bhai mcq 442]*  
+   (a) Simplex  
+   (b) Half-duplex  
+   (c) Full-duplex  
+   (d) All of these
+
+   answer: b — Half-duplex  
+   explanation: In half duplex mode the transmission is takes place in both direction, but only in one direction at a time. Hence, railway track is an example of this half- duplex mode.
+
+4. **What type of transmission is involved in communication between a computer and a keyboard?** *[nipu bhai mcq 442]*  
+   (a) Half-duplex  
+   (b) Full-duplex  
+   (c) Simplex  
+   (d) Automatic
+
+   answer: c — Simplex  
+   explanation: In simplex transmission, data flows in single direction which in this case refers to the data flowing from the keyboard to the computer. Another example would be of the mouse where the data flows from the mouse to the computer only.
+
+5. **Start bit tells the receiver that it about to receive a byte and stop bit is used to detect band rate or byte length mismatch** *[nipu bhai mcq 455]*  
+   (a) Error detection  
+   (b) Synchronization  
+   (c) Error correction  
+   (d) Slowing down the communication
+
+   answer: b — Synchronization  
+   explanation: Start and stop bits used in serial communication to achieve synchronization. These are not a part of data.
+
 ## Physical Layer & Transmission Media (3)
+
 
 
 
@@ -1858,6 +1882,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    explanation: The frequency range of coaxial cable = 10^6 Hz to 10^8 Hz
 
 ## Network Topologies (2)
+
 
 
 

@@ -1,9 +1,9 @@
 <!-- TOC START -->
-**Table of Contents** — 4 subtopics · 70 questions
+**Table of Contents** — 4 subtopics · 85 questions
 
 MCQ **practice questions** for **Computer Fundamental**, transcribed from the Nipu bhai book - with answers and explanations. These came from no real exam, so under RULE 1c they belong in `practice mcq questions/` once reviewed and are never counted in the previous-year count reports.
 
-- [Computer Fundamentals & Generations (53)](#computer-fundamentals--generations-53)
+- [Computer Fundamentals & Generations (68)](#computer-fundamentals--generations-68)
 - [Number Systems & Data Representation (13)](#number-systems--data-representation-13)
 - [Hardware Components & Peripherals (3)](#hardware-components--peripherals-3)
 - [Acronyms & Abbreviations (1)](#acronyms--abbreviations-1)
@@ -12,7 +12,8 @@ MCQ **practice questions** for **Computer Fundamental**, transcribed from the Ni
 
 ---
 
-## Computer Fundamentals & Generations (53)
+## Computer Fundamentals & Generations (68)
+
 
 
 
@@ -523,7 +524,165 @@ MCQ **practice questions** for **Computer Fundamental**, transcribed from the Ni
    answer: b — exec  
    explanation: exec replaces the current process image with a new program, so control never comes back to the point of the call. fork, ioctl and longjmp all return.
 
+54. **Which of the following is the most general phase structured grammar?** *[nipu bhai mcq 614]*  
+   (a) Regular  
+   (b) Context free  
+   (c) Context sensitive  
+   (d) None of the above
+
+   answer: c — Context sensitive  
+   explanation: Type grammar can be represented as S → A where, S ∈ V⁺ A ∈ (V∪T)\* It is the most general phase structured grammar.
+
+55. **Which of the following grammars are not phase-structured?** *[nipu bhai mcq 614]*  
+   (a) Regular  
+   (b) Context free grammars  
+   (c) Context sensitive  
+   (d) None of the above
+
+   answer: d — None of the above  
+   explanation: Phase structure grammar has form such that every production of from d→ B, where d→ is non-empty set of terminals non-terminals and B is set of terminals/non-terminals with empty string. So, regular, CFL, CSL are phase structured grammars.
+
+56. **Which of the following class of statement usually produces no executable code when compiled?** *[nipu bhai mcq 615]*  
+   (a) Declaration statements  
+   (b) Assignment statements  
+   (c) Input and output statements  
+   (d) Structural statements
+
+   answer: d — Structural statements  
+   explanation: Structured statements usually produces no executable code when compiled.
+
+57. **A language L is defined by L = {xⁿyⁿ | n ≥ 1}** *[nipu bhai mcq 616]*  
+   Which of the following definitions generates the same language as L?
+
+   (a) E → xEy|xy  
+   (b) (xy) | (xxyy)  
+   (c) x⁺ y⁺  
+   (d) All of these
+
+   answer: a — E → xEy|xy  
+   explanation: L = {xⁿ yⁿ | n ≥ 1} Only option (a) correctly checks for the number of x equals to number of y with a minimum of r = y = 1.
+
+58. **A garbage is** *[nipu bhai mcq 617]*  
+   (a) Unallocated storage  
+   (b) Allocated storage with all access paths to it destroyed  
+   (c) Allocated storage  
+   (d) Uninitialized storage
+
+   answer: b — Allocated storage with all access paths to it destroyed  
+   explanation: A garbage is allocated storage with all access path to it destroyed i.e. memory which was previously assigned to is now not available for used.
+
+59. **If w is a string of terminals and A, B are the non-terminals, then which of the following are right-linear grammars?** *[nipu bhai mcq 617]*  
+   (a) A → Bw  
+   (b) A → Bw|w  
+   (c) A → wB|w  
+   (d) None of these
+
+   answer: c — A → wB|w  
+   explanation: A right linear grammar is of the type S → aA|a S ∈ V a ∈ T A ∈ V Hence, Sand A are single variables.
+
+60. **The grammar E → E + E** *[nipu bhai mcq 618]*  
+   E → E*E|a. is
+
+   (a) Ambiguous  
+   (b) Unambiguous  
+   (c) Depends on the given sentence  
+   (d) None of the above
+
+   answer: a — Ambiguous  
+   explanation: a \* a + a Since, two parse trees are possible. Hence, grammar is ambiguous.
+
+61. **In some programming languages, an identifier is permitted to be a letter followed by any number of further letters or digits. Given that** *[nipu bhai mcq 618]*  
+   D = {1, 2, 3, 4, 5, 6, 7, 8, 9, 0}
+   and, L = {a, A, b, B, c, C... z, Z}
+   Which of the following expressions below defines an identifier?
+
+   (a) (L∪D)\*  
+   (b) L(L ∪ D)\*  
+   (c) (L.D)\*  
+   (d) L.(L.D)\*
+
+   answer: b — L(L ∪ D)\*  
+   explanation: Since, the necessary condition for an identifier is that it must starts with letter. After that any number of letter and digits can Occur. Hence, the correct expression is ⇒ L(L ∪ D)\*
+
+62. **Consider the following statements:** *[nipu bhai mcq 618]*  
+   S₁ : The set of string described by a rule is called pattern associated with the token.
+   S₂ : A lexeme is a sequence of character in the source program that is matched by pattern for a token.
+   Which of the above statements is/are true?
+
+   (a) Both S, and S. are true  
+   (b) S, is true S, is false  
+   (c) S is true S, is false  
+   (d) Both S. and S. are false
+
+   answer: c — S is true S, is false  
+   explanation: The set of string described by a rule is called grammar. A lexeme is a sequence of character in the source program that is matched by pattern or a token.
+
+63. **Given the following expression grammar:** *[nipu bhai mcq 618]*  
+   E → E*F | F + E | F
+   F → F F | d
+   Which of the following is true?
+
+   (a) \*has higher precedence than +  
+   (b) – has higher precedence than\*  
+   (c) + and -have same precedence  
+   (d) + has higher precedence than\*
+
+   answer: b — – has higher precedence than\*  
+   explanation: E → E \* F|F + E|F F → F – F|id The operator at the bottom of the grammar reduction has the higher priority than the top level. Here, | | | |---|---| | id | Decreasing priority | | – | ↓ | | \*,+ | |
+
+64. **In some programming languages an identifier is permitted to be a letter followed by any number of letters or digits. If L and D denotes the sets of letters and digits respectively. Which of the following expression defines an identifier?** *[nipu bhai mcq 619]*  
+   (a) (L + D)+  
+   (b) L(L + D)\*  
+   (c) (L.D)\*  
+   (d) L(L.D)\*
+
+   answer: b — L(L + D)\*  
+   explanation: L: Set of letters D: Set of digits Identifier letter (letter or digit)\* Identifier L(L + D)\*
+
+65. **Which of the following grammar is LR(1)?** *[nipu bhai mcq 621]*  
+   (a) A → a Aa, A → bAb, A → a, A → a  
+   (b) A → a Aa, A → aAb, A → c  
+   (c) A → A + A, A → a  
+   (d) Both (a) and (b)
+
+   answer: d — Both (a) and (b)  
+   explanation: If we create LL(1) items, we will find out that (a) and (b) both are LR(1).
+
+66. **The value of k, in LR(K) cannot be** *[nipu bhai mcq 621]*  
+   (a) 0  
+   (b) 1  
+   (c) 2  
+   (d) None of these
+
+   answer: d — None of these  
+   explanation: The value of kin LR(K) represents the number of look ahead symbols needed for recognization of the language symbols generated by the given grammar. It can be 0, 1, 2 or more.
+
+67. **A grammar will be meaningless** *[nipu bhai mcq 621]*  
+   (a) If terminal set and non-terminal set are not disjoint.  
+   (b) If the left handside of a production has a single terminal.  
+   (c) If the left handside of a production has no non-terminal.  
+   (d) All of the above
+
+   answer: d — All of the above  
+   explanation: If terminal set and the non-terminal set both are disjoint, then there will no meaning of grammar because another could be produced out of that grammar.
+
+68. **Consider the following left-associative operators, in decreasing order of precedence:** *[nipu bhai mcq 622]*  
+   – subtraction (highest precedence)
+   * multiplication
+   $ exponentiation (lowest precedence)
+   What is the result of the following expression?
+   3 – 2 * 4 $ 2 $ 3
+
+   (a) – 61  
+   (b) 64  
+   (c) 512  
+   (d) 4096
+
+   answer: d — 4096  
+   explanation: 3 – 2\*4 $ 2 $ 3 = (((3 – 2)\*4) $ 2) $ 3 = ((14) $ 2) $ 3 = (4 $ 2) $ 3 = 16³ =4096
+
 ## Number Systems & Data Representation (13)
+
 
 
 
@@ -657,6 +816,7 @@ MCQ **practice questions** for **Computer Fundamental**, transcribed from the Ni
 
 
 
+
 1. **Auto dialing allow** *[nipu bhai mcq 475]*  
    (a) You to dial a phone numbers by typing them on the keyboard.  
    (b) A personal computer to answer incoming calls without human assistance.  
@@ -685,6 +845,7 @@ MCQ **practice questions** for **Computer Fundamental**, transcribed from the Ni
    explanation: Keylogging is the method or procedure of recording all the key strokes/keyboard button pressed by the user of that system.
 
 ## Acronyms & Abbreviations (1)
+
 
 1. **LRU stands for:** *[nipu bhai mcq 587]*  
    (a) Least Recently Used  

@@ -1,5 +1,5 @@
 <!-- TOC START -->
-**Table of Contents** — 4 subtopics · 13 questions
+**Table of Contents** — 5 subtopics · 14 questions
 
 MCQ **practice questions** for **Microprocessor & Computer Architecture**, transcribed from the Nipu bhai book - with answers and explanations. These came from no real exam, so under RULE 1c they belong in `practice mcq questions/` once reviewed and are never counted in the previous-year count reports.
 
@@ -7,12 +7,14 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture**, trans
 - [Memory Hierarchy (2)](#memory-hierarchy-2)
 - [Secondary Storage (HDD & Disk Organization) (2)](#secondary-storage-hdd--disk-organization-2)
 - [Addressing Modes & Instruction Formats (1)](#addressing-modes--instruction-formats-1)
+- [Assembly Language & Machine Code (1)](#assembly-language--machine-code-1)
 
 <!-- TOC END -->
 
 ---
 
 ## Interrupts & I/O (8)
+
 
 
 1. **When an interrupt occurs, an operating system** *[nipu bhai mcq 553]*  
@@ -98,6 +100,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture**, trans
 
 ## Memory Hierarchy (2)
 
+
 1. **Dirty bit is used to show the** *[nipu bhai mcq 571]*  
    (a) Page with corrupted data  
    (b) Wrong page in the memory  
@@ -117,6 +120,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture**, trans
    explanation: In memory hierarchy moving to hard disk from the register size increases and access time I increases.
 
 ## Secondary Storage (HDD & Disk Organization) (2)
+
 
 1. **Disk requests come to a disk driver for cylinders 98, 183, 37, 122, 14, 124, 65, 67 in that order at a time when the disk drive is reading from cylinder 53. The total seek time, if the disk arm scheduling algorithm is shortest seek time first, is** *[nipu bhai mcq 579]*  
    (a) 236  
@@ -138,6 +142,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture**, trans
 
 ## Addressing Modes & Instruction Formats (1)
 
+
 1. **The minimum number of page frames that must be allocated to a running process in a virtual memory environment is determined by ____________** *[nipu bhai mcq 586]*  
    (a) the instruction set architecture  
    (b) page size  
@@ -146,3 +151,14 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture**, trans
 
    answer: a — the instruction set architecture  
    explanation: The minimum number of frames a process needs is set by the instruction set architecture: a single instruction must be able to complete, so every page it and its operands can touch has to be resident at once.
+
+## Assembly Language & Machine Code (1)
+
+1. **Which of the following are language processors?** *[nipu bhai mcq 612]*  
+   (a) Assembler  
+   (b) compilers  
+   (c) Interpreters  
+   (d) All of these
+
+   answer: a — Assembler  
+   explanation: Assembler is a language processor to process assembly language.
