@@ -1,20 +1,21 @@
 <!-- TOC START -->
-**Table of Contents** — 6 subtopics · 20 questions
+**Table of Contents** — 6 subtopics · 26 questions
 
 MCQ **previous-year questions** for **Web Technology**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
-- [HTML, XML & Web Fundamentals (11)](#html-xml--web-fundamentals-11)
-- [Web Servers & CMS (3)](#web-servers--cms-3)
+- [HTML, XML & Web Fundamentals (14)](#html-xml--web-fundamentals-14)
+- [Web Servers & CMS (4)](#web-servers--cms-4)
 - [HTTP & Status Codes (3)](#http--status-codes-3)
-- [CSS & Styling (1)](#css--styling-1)
+- [CSS & Styling (2)](#css--styling-2)
+- [Scripting & JavaScript (2)](#scripting--javascript-2)
 - [PHP & Server-Side (1)](#php--server-side-1)
-- [Scripting & JavaScript (1)](#scripting--javascript-1)
 
 <!-- TOC END -->
 
 ---
 
-## HTML, XML & Web Fundamentals (11)
+## HTML, XML & Web Fundamentals (14)
+
 
 
 
@@ -119,7 +120,35 @@ MCQ **previous-year questions** for **Web Technology**, transcribed from the Nip
    answer: b — \<a>  
    explanation: a \<img> – Web page-এ image বা ছবি দেখাতে ব্যবহৃত হয়। (b) \<a> – Hyperlink তৈরি করতে ব্যবহৃত হয়। (c) \<link> – External resource, যেমন CSS file, HTML-এর সাথে যুক্ত করতে ব্যবহৃত হয়। (d) \<href> – এটি কোনো HTML tag নয়; যৎবত হলো attribute, যা link-এর URL নির্ধারণ করে।
 
-## Web Servers & CMS (3)
+12. **Which of the following tags is used to define an image in HTML?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 867]*  
+   (a) \<img>  
+   (b) \<image>  
+   (c) \<picture>  
+   (d) \<src>
+
+   answer: a — \<img>  
+   explanation: In HTML, the \<img> tag is used to display an image on a webpage. Tag - \<img src=”image.jpg”> Here, src - specifies the location or path of the image file.
+
+13. **Which language is used to manage databases?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 870]*  
+   (a) HTML  
+   (b) SQL  
+   (c) XML  
+   (d) JAVA
+
+   answer: b — SQL  
+   explanation: SQL(Structured Query Language) manages database.
+
+14. **Which is not a programming language?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 870]*  
+   (a) Python  
+   (b) Java  
+   (c) HTML  
+   (d) C + +
+
+   answer: c — HTML  
+   explanation: HTML is markup language, not programming language.
+
+## Web Servers & CMS (4)
+
 
 
 
@@ -151,7 +180,17 @@ MCQ **previous-year questions** for **Web Technology**, transcribed from the Nip
    answer: b — access-list 101 deny tep any host 172.16.1.50 eq 80  
    explanation: The valid extended ACL rule is: \*\*access-list 101 deny tcp any host 172.16.1.50 eq 80\*\* 101 — Extended ACL number. deny — Blocks matching traffic tcp — Specifies TCP traffic any — Matches traffic from any source. host 172.16.1.50 — Specifies the destination web server. eq 80 — Matches destination port 80 (HTTP).
 
+4. **What is the primary purpose of a "Demilitarized Zone" (DMZ)?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 865]*  
+   (a) To store the core database  
+   (b) To host public-facing services (Web, Email) separate from the Internal LAN  
+   (c) To connect the CEO's computer to the internet  
+   (d) To test viruses safely
+
+   answer: b — To host public-facing services (Web, Email) separate from the Internal LAN  
+   explanation: DMZ hosts public services separately. Suppose a company has a web server that must be accessible to everyone on the Internet. If that web server is directly inside the internal network and an attacker compromises it, the attacker may have an easier path toward the company's private systems. The DMZ provides an extra layer of separation between internet and internal network. Its main purpose is to put servers that need to be accessible from the Internet in a separate network.
+
 ## HTTP & Status Codes (3)
+
 
 
 
@@ -197,7 +236,8 @@ MCQ **previous-year questions** for **Web Technology**, transcribed from the Nip
    answer: b — Requested web page or resource is not found on the server  
    explanation: HTTP Status Code: 4xx - Client Error 400: Bad Request – Invalid syntax 401: Unauthorized – Authentication required 404: Not Found – Resource not available
 
-## CSS & Styling (1)
+## CSS & Styling (2)
+
 
 
 
@@ -210,7 +250,38 @@ MCQ **previous-year questions** for **Web Technology**, transcribed from the Nip
    answer: b — gRPC  
    explanation: \*\*gRPC\*\* is a high-performance Remote Procedure Call (RPC) framework that uses strongly defined service contracts, typically specified with Protocol Buffers (Protobuf), to enable efficient communication between services.
 
+2. **What does CSS stand for?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 867]*  
+   (a) Computer Style Sheets  
+   (b) Creative Style Sheets  
+   (c) Cascading Style Sheets  
+   (d) Colorful Style Sheets
+
+   answer: c — Cascading Style Sheets  
+   explanation: CSS (Cascading Style Sheet) is a style sheets language used to control the design and layout of HTML web pages. With CSS, we can control various visual aspects of a webpage, such as- color, font, spacing, layout, responsive design.
+
+## Scripting & JavaScript (2)
+
+
+1. **Which one below is an example of a NoSQL database?** *[49th Special BCS (Computer Science) nipu bhai mcq 836]*  
+   (a) MySQL  
+   (b) MongoDB  
+   (c) Oracle  
+   (d) PostgreSQL
+
+   answer: b — MongoDB  
+   explanation: MongoDB is a NoSQL database, meaning it stores data in flexible, JSON-like documents rather than fixed tables with rows and columns. Options A, C, and D are all classic examples of Relational (RDBMS) databases that use structured tables and SQL queries.
+
+2. **Bitmap indexes are particularly well-suited for:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 855]*  
+   (a) High-cardinality columns  
+   (b) Low-cardinality columns  
+   (c) large text fields  
+   (d) JSON
+
+   answer: b — Low-cardinality columns  
+   explanation: A bitmap index stores one bit vector per distinct value, so it is compact and fast only when the column has few distinct values (low cardinality) — gender, status, yes/no flags. High-cardinality columns are better served by a B-tree.
+
 ## PHP & Server-Side (1)
+
 
 
 1. **What is the use of Client-side scripting?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 818]*  
@@ -221,14 +292,3 @@ MCQ **previous-year questions** for **Web Technology**, transcribed from the Nip
 
    answer: c — JavaScript  
    explanation: \*\*Client-side scripting\*\* means the script runs \*\*on the user's web browser (client)\*\* rather than on the web server. \*\*JavaScript\*\* is the most common client-side scripting language.
-
-## Scripting & JavaScript (1)
-
-1. **Which one below is an example of a NoSQL database?** *[49th Special BCS (Computer Science) nipu bhai mcq 836]*  
-   (a) MySQL  
-   (b) MongoDB  
-   (c) Oracle  
-   (d) PostgreSQL
-
-   answer: b — MongoDB  
-   explanation: MongoDB is a NoSQL database, meaning it stores data in flexible, JSON-like documents rather than fixed tables with rows and columns. Options A, C, and D are all classic examples of Relational (RDBMS) databases that use structured tables and SQL queries.

@@ -1,12 +1,12 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 65 questions
+**Table of Contents** — 7 subtopics · 69 questions
 
 MCQ **previous-year questions** for **Operating System**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
 - [Process Management & Scheduling (19)](#process-management--scheduling-19)
 - [Virtual Memory & Paging (19)](#virtual-memory--paging-19)
-- [Deadlock (10)](#deadlock-10)
-- [OS Concepts & Multiprogramming (5)](#os-concepts--multiprogramming-5)
+- [Deadlock (12)](#deadlock-12)
+- [OS Concepts & Multiprogramming (7)](#os-concepts--multiprogramming-7)
 - [Linux/UNIX Commands & Administration (4)](#linuxunix-commands--administration-4)
 - [Process Synchronization (4)](#process-synchronization-4)
 - [File Systems & Disk Management (4)](#file-systems--disk-management-4)
@@ -23,6 +23,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
 
 
 
+
 1. **------ is a non-preemptive algorithm.** *[49th Special BCS nipu bhai mcq 551], [49th Special BCS nipu bhai mcq 582], [49th Special BCS (Computer Science) nipu bhai mcq 837]*  
    (a) FCFS  
    (b) Round Robin  
@@ -32,7 +33,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: a — FCFS  
    explanation: FCFS is non-preemptive: once a process gets the CPU it keeps it until its burst is over. Round Robin preempts at the end of each quantum and Shortest Remaining Time preempts whenever a shorter job arrives.
 
-2. **Which scheduling algorithm gives minimum average waiting time** *[Officer (IT) 2026 nipu bhai mcq 551], [Officer (IT) 2026 nipu bhai mcq 581]*  
+2. **Which scheduling algorithm gives minimum average waiting time** *[Officer (IT) 2026 nipu bhai mcq 551], [Officer (IT) 2026 nipu bhai mcq 581], [Officer (IT) 2026 Preliminary Exam nipu bhai mcq 869]*  
    (a) FCFS  
    (b) Round Robin  
    (c) SJF  
@@ -41,7 +42,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: c — SJF  
    explanation: Shortest Job First gives the minimum average waiting time, because running the short jobs first keeps the queue behind them from piling up. FCFS suffers the convoy effect and Round Robin adds switching overhead.
 
-3. **Which one of these is NOT shared by the same process's threads?** *[Officer (IT) 2026 nipu bhai mcq 552], [Officer (IT) 2026 nipu bhai mcq 581]*  
+3. **Which one of these is NOT shared by the same process's threads?** *[Officer (IT) 2026 nipu bhai mcq 552], [Officer (IT) 2026 nipu bhai mcq 581], [Officer (IT) 2026 Preliminary Exam nipu bhai mcq 869]*  
    (a) Address Space  
    (b) Stack  
    (c) Message Queue  
@@ -77,7 +78,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: c — printer management  
    explanation: Spooling holds jobs in a disk queue so a slow device can take them one at a time, which is exactly how printer management works.
 
-7. **A zombie process in Unix is:** *[49th Special BCS nipu bhai mcq 580], [49th Special BCS nipu bhai mcq 582]*  
+7. **A zombie process in Unix is:** *[49th Special BCS nipu bhai mcq 580], [49th Special BCS nipu bhai mcq 582], [49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 856]*  
    (a) a process whose parent has not acknowledged its exit status  
    (b) a process waiting for I/O  
    (c) a process stuck in deadlock  
@@ -210,6 +211,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
 
 
 
+
 1. **________ uses disk space as an extension of RAM.** *[49th Special BCS nipu bhai mcq 569], [49th Special BCS nipu bhai mcq 582], [49th Special BCS (Computer Science) nipu bhai mcq 831]*  
    (a) Caching  
    (b) Virtual memory  
@@ -255,7 +257,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: b — Paging activity so frequent that CPU utilization drops  
    explanation: Thrashing is paging so frequent that the CPU spends more time fetching pages than running instructions, so utilisation collapses while the disk stays busy.
 
-6. **Thrashing occurs when:** *[49th Special BCS nipu bhai mcq 582]*  
+6. **Thrashing occurs when:** *[49th Special BCS nipu bhai mcq 582], [49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 859]*  
    (a) too many processes wait for I/O  
    (b) CPU is under-utilized  
    (c) processes spend more time swapping pages than executing instructions  
@@ -394,7 +396,8 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: b — LRU  
    explanation: LRU (Least Recently Used) is a page replacement algorithm used in operating systems for memory management. It replaces the page that has not been used for the longest period of time. The idea is based on temporal locality: pages used recently are likely to be used again soon. Therefore, the page that hasn't been used for the longest time is selected for replacement. MRU (Most Recently Used) → removes the most recently used page. FIFO (First In First Out) → removes the oldest loaded page. LIFO (Last In First Out) → removes the last loaded page.
 
-## Deadlock (10)
+## Deadlock (12)
+
 
 
 
@@ -492,7 +495,26 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: b — 1 unit of R1 or 1 unit of R2  
    explanation: P1 holds R1, requests R2 P2 holds R2, requests R1 This creates a circular wait, which is a deadlock. To avoid deadlock: Add just one more unit of either R1 or R2. Example: If 1 extra R1 is added, P2 can get R1 → finish → release resources → P1 can proceed. Similarly, if 1 extra R2 is added, P1 can get R2 → finish → release resources → P2 can proceed.
 
-## OS Concepts & Multiprogramming (5)
+11. **_____ algorithm is the most prominent method to avoid deadlock.** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 856]*  
+   (a) Banker's  
+   (b) Elevator  
+   (c) Karin's  
+   (d) None of the above
+
+   answer: a — Banker's  
+   explanation: Banker's Algorithm is a \*\*deadlock avoidance algorithm\*\* used in Operating Systems. It checks whether granting a resource request will leave the system in a \*\*safe state\*\*. If the system remains safe, the resource is allocated; otherwise, the request is delayed.
+
+12. **A system has 4 processes and 3 resources. To avoid deadlock, the maximum number of processes that can be simultaneously executed is:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 858]*  
+   (a) 3  
+   (b) 2  
+   (c) 1  
+   (d) 4
+
+   answer: a — 3  
+   explanation: With 3 resource instances and each process needing 2 of them, running all 4 processes could leave every one holding one unit and waiting — a deadlock. Keeping it to 3 simultaneous processes guarantees at least one of them can get both units and finish, so the system stays safe.
+
+## OS Concepts & Multiprogramming (7)
+
 
 
 
@@ -545,6 +567,24 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: a — Read, Write, Delete  
    explanation: OS system calls for file management enable user programs to interact with storage, performing essential operations via kernel mode. The basic operations include creating, deleting, opening, closing, reading, writing, and renaming files.
 
+6. **If a process fails, most operating systems write the error information to a ----** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 867]*  
+   (a) new file  
+   (b) another running file  
+   (c) log file  
+   (d) database
+
+   answer: c — log file  
+   explanation: A log file is a file where an operating system or software records: ▪ Error information ▪ Warnings ▪ System events When a process fails or crashes, the operating system writes the error information into the log file.
+
+7. **Which data structure is generally used for implementing recursion?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 867]*  
+   (a) Stack  
+   (b) Queue  
+   (c) List  
+   (d) Array
+
+   answer: a — Stack  
+   explanation: Recursion is a programming technique in which a function calls itself repeatedly until a base condition is satisfied. In recursion, the stack is used to store information about each function call. When a function is called, the operating system stores the following information: ▪ Return address ▪ Local variables ▪ Parameters These items are pushed onto the stack so that after the function finishes execution, the program can return to the previous function call and continue its execution correctly.
+
 ## Linux/UNIX Commands & Administration (4)
 
 
@@ -553,7 +593,8 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
 
 
 
-1. **Which command in Linux is used to change the permissions of a file?** *[Officer (IT) 2026 nipu bhai mcq 582]*  
+
+1. **Which command in Linux is used to change the permissions of a file?** *[Officer (IT) 2026 nipu bhai mcq 582], [Officer (IT) 2026 Preliminary Exam nipu bhai mcq 863]*  
    (a) chown  
    (b) chmod  
    (c) chgrp  
@@ -597,7 +638,8 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
 
 
 
-1. **If a process is executing in its critical section, then no other processes can be executing in their critical section. What is the condition called?** *[Officer (IT) 2026 nipu bhai mcq 564], [Officer (IT) 2026 nipu bhai mcq 581]*  
+
+1. **If a process is executing in its critical section, then no other processes can be executing in their critical section. What is the condition called?** *[Officer (IT) 2026 nipu bhai mcq 564], [Officer (IT) 2026 nipu bhai mcq 581], [Officer (IT) 2026 Preliminary Exam nipu bhai mcq 869]*  
    (a) mutual exclusion  
    (b) race condition  
    (c) critical condition  
@@ -634,6 +676,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    explanation: The Critical Section Problem in operating systems has three required conditions: 1\. Mutual Exclusion – Only one process can enter the critical section at a time. 2\. Progress – If no process is in the critical section, selection of the next process cannot be postponed indefinitely. 3\. Bounded Waiting – A process will not wait forever to enter the critical section. Circular waiting is actually a deadlock condition, not a requirement of the critical section solution.
 
 ## File Systems & Disk Management (4)
+
 
 
 

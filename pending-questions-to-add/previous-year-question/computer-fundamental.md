@@ -1,19 +1,21 @@
 <!-- TOC START -->
-**Table of Contents** — 5 subtopics · 172 questions
+**Table of Contents** — 6 subtopics · 178 questions
 
 MCQ **previous-year questions** for **Computer Fundamental**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
-- [Computer Fundamentals & Generations (152)](#computer-fundamentals--generations-152)
-- [Hardware Components & Peripherals (8)](#hardware-components--peripherals-8)
+- [Computer Fundamentals & Generations (154)](#computer-fundamentals--generations-154)
+- [Hardware Components & Peripherals (11)](#hardware-components--peripherals-11)
 - [ICT & Emerging Technology (6)](#ict--emerging-technology-6)
 - [Number Systems & Data Representation (5)](#number-systems--data-representation-5)
 - [Acronyms & Abbreviations (1)](#acronyms--abbreviations-1)
+- [Operating & Booting Basics (1)](#operating--booting-basics-1)
 
 <!-- TOC END -->
 
 ---
 
-## Computer Fundamentals & Generations (152)
+## Computer Fundamentals & Generations (154)
+
 
 
 
@@ -1417,7 +1419,26 @@ MCQ **previous-year questions** for **Computer Fundamental**, transcribed from t
    answer: c — DROP  
    explanation: TRUNCATE removes all records from a table but keeps the table structure for future use. DELETE can remove records too, but it can have a WHERE clause and is slower because it logs individual row deletions. DROP deletes the entire table and its structure. ALTER is used to modify table structure, not delete records.
 
-## Hardware Components & Peripherals (8)
+153. **What is the result of the logic operation: (1 AND 0) OR (1 AND 1)?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 863]*  
+   (a) 0  
+   (b) 1  
+   (c) Null  
+   (d) -1
+
+   answer: b — 1  
+   explanation: (1 AND 0)=0; (1 AND1)=1 → 0 OR 1=1
+
+154. **What is the decimal value of the binary number 111?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 865]*  
+   (a) 3  
+   (b) 5  
+   (c) 7  
+   (d) 9
+
+   answer: c — 7  
+   explanation: $111_2 = 7_{10}$
+
+## Hardware Components & Peripherals (11)
+
 
 
 
@@ -1497,7 +1518,35 @@ MCQ **previous-year questions** for **Computer Fundamental**, transcribed from t
    answer: d — shelf life  
    explanation: Performance characteristics of a hard disk are factors that describe how fast or efficiently the disk performs operations. ▪ Data transfer time → Time required to transfer data between disk and computer. ▪ Response time → Time taken by the disk to respond to a request. ▪ Power consumption → Indicates energy efficiency and operational characteristics. ▪ Shelf life → Refers to how long a disk can remain stored without use. It is not a performance characteristic.
 
+9. **Which storage has fastest access speed?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 862]*  
+   (a) HDD  
+   (b) SSD  
+   (c) Cache  
+   (d) DVD
+
+   answer: c — Cache  
+   explanation: Cache is fastest memory. \*\*HDD:\*\* Magnetic disk storage, slower due to moving parts. \*\*SSD:\*\* Flash storage, faster than HDD. \*\*Cache : Fastest memory\*\*, located close to CPU. \*\*DVD:\*\* Optical storage, much slower than HDD/SSD.
+
+10. **Which component is often referred to as the "brain" of the computer?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 862]*  
+   (a) Hard Drive  
+   (b) Central Processing Unit (CPU)  
+   (c) RAM  
+   (d) Power Supply Unit
+
+   answer: b — Central Processing Unit (CPU)  
+   explanation: CPU is the brain of computer.
+
+11. **What is "Cloud Storage"?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 862]*  
+   (a) Storing data on your local hard drive  
+   (b) Storing data on the internet servers managed by a provider  
+   (c) Storing data on a CD-ROM  
+   (d) Printing data on paper
+
+   answer: b — Storing data on the internet servers managed by a provider  
+   explanation: Cloud storage = Internet-based storage. Cloud storage is a service that allows you to store personal or business data and_files on remote servers that are managed by a third party.
+
 ## ICT & Emerging Technology (6)
+
 
 
 
@@ -1532,7 +1581,7 @@ MCQ **previous-year questions** for **Computer Fundamental**, transcribed from t
    answer: a — Win-pro  
    explanation: Win-pro is not an antivirus product. AVG, McAfee and Symantec are all well-known antivirus vendors.
 
-4. **Which of the following is an Administrative Control?** *[Officer (IT) 2026 nipu bhai mcq 526]*  
+4. **Which of the following is an Administrative Control?** *[Officer (IT) 2026 nipu bhai mcq 526], [Officer (IT) 2026 Preliminary Exam nipu bhai mcq 864]*  
    (a) Security Guards  
    (b) User Training Program  
    (c) Smart Cards  
@@ -1560,6 +1609,7 @@ MCQ **previous-year questions** for **Computer Fundamental**, transcribed from t
    explanation: Hyper data: Not standard; no common meaning. Tera data: Refers to very large data size. Meta data : Data that describes other data. Big data: Extremely large datasets for analysis. ▪ Metadata is data about data. ▪ It provides information such as: ▪ Format, size, creation date, author, and structure of data.
 
 ## Number Systems & Data Representation (5)
+
 
 
 
@@ -1616,6 +1666,7 @@ MCQ **previous-year questions** for **Computer Fundamental**, transcribed from t
 ## Acronyms & Abbreviations (1)
 
 
+
 1. **CBS full form** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 816]*  
    (a) Central Banking System  
    (b) Core Banking Solution  
@@ -1624,3 +1675,14 @@ MCQ **previous-year questions** for **Computer Fundamental**, transcribed from t
 
    answer: b — Core Banking Solution  
    explanation: In banking CBS stands for Core Banking Solution — the central software that keeps all branches on one database, so a customer can be served from any branch.
+
+## Operating & Booting Basics (1)
+
+1. **What does "GUI" stand for in computing?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 862]*  
+   (a) Global User Interface  
+   (b) Graphical User Interface  
+   (c) General Utility Interface  
+   (d) Graphical Unit Interconnection
+
+   answer: b — Graphical User Interface  
+   explanation: GUI = Graphical User Interface.

@@ -1,23 +1,24 @@
 <!-- TOC START -->
-**Table of Contents** — 9 subtopics · 43 questions
+**Table of Contents** — 9 subtopics · 48 questions
 
 MCQ **previous-year questions** for **Digital Logic Design**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
-- [Logic Gates & Universal Gates (13)](#logic-gates--universal-gates-13)
+- [Logic Gates & Universal Gates (15)](#logic-gates--universal-gates-15)
+- [Counters & Shift Registers (9)](#counters--shift-registers-9)
 - [Combinational Circuits (MUX, Decoder) (8)](#combinational-circuits-mux-decoder-8)
-- [Counters & Shift Registers (7)](#counters--shift-registers-7)
 - [Sequential Circuits (Flip-Flops) (4)](#sequential-circuits-flip-flops-4)
 - [Number Systems & Binary Arithmetic (3)](#number-systems--binary-arithmetic-3)
 - [Boolean Algebra & Simplification (3)](#boolean-algebra--simplification-3)
+- [Adders & Arithmetic Circuits (3)](#adders--arithmetic-circuits-3)
 - [Logic Families & Digital ICs (2)](#logic-families--digital-ics-2)
-- [Adders & Arithmetic Circuits (2)](#adders--arithmetic-circuits-2)
 - [Digital Logic & Number Systems (1)](#digital-logic--number-systems-1)
 
 <!-- TOC END -->
 
 ---
 
-## Logic Gates & Universal Gates (13)
+## Logic Gates & Universal Gates (15)
+
 
 
 
@@ -140,7 +141,115 @@ MCQ **previous-year questions** for **Digital Logic Design**, transcribed from t
    answer: d — Subtraction & addition  
    explanation: In modulo-2 arithmetic, subtraction and addition give the same result because both are XOR.
 
+14. **____ gate is known as "Anticoincidence".** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 854]*  
+   (a) NOR  
+   (b) XNOR  
+   (c) XOR  
+   (d) OR
+
+   answer: c — XOR  
+   explanation: The XOR gate is called an anticoincidence gate because its output is 1 only when its inputs differ — that is, when they do not coincide. XNOR, which is 1 when the inputs match, is the coincidence gate.
+
+15. **What is a "Logic Gate" that outputs 1 only if the inputs are different (e.g., 1 and 0)?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 864]*  
+   (a) AND  
+   (b) OR  
+   (c) XOR  
+   (d) NAND
+
+   answer: c — XOR  
+   explanation: XOR outputs 1 if inputs differ. | A | B | X = A'B + AB' | |---|---|---| | 0 | 0 | 0 | | 0 | 1 | 1 | | 1 | 0 | 1 | | 1 | 1 | 0 |
+
+## Counters & Shift Registers (9)
+
+
+
+
+
+
+
+1. **Sequence Control Register আর কি নামে পরিচিত?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 482]*  
+   (a) Program Counter  
+   (b) Instruction Counter  
+   (c) Sequence Register  
+   (d) Controlling Register
+
+   answer: a — Program Counter  
+   explanation: The Sequence Control Register is another name for the Program Counter: it holds the address of the next instruction to be fetched.
+
+2. **The register used as a working area in CPU is** *[nipu bhai mcq 751]*  
+   (a) Program counter  
+   (b) Instruction register  
+   (c) Instruction decoder  
+   (d) Accumulator
+
+   answer: d — Accumulator  
+   explanation: The accumulator is the CPU's working register: one operand usually comes from it, and the result of the ALU operation is put back into it. The program counter and instruction register hold addresses and instructions instead.
+
+3. **The size of program counter (P C) is** *[nipu bhai mcq 751]*  
+   (a) 8 bits  
+   (b) 12 bits  
+   (c) 16 bits  
+   (d) 32 bits
+
+   answer: d — 32 bits  
+   explanation: The program counter has to hold a full memory address, so its width matches the machine's address bus — the book keys 32 bits here, for a 32-bit address space. NOTE: in the 8085, the processor used elsewhere in this chapter, the program counter is 16 bits wide, so check which machine a question means.
+
+4. **Which register contains the address of the next instruction?** *[nipu bhai mcq 764]*  
+   (a) IR  
+   (b) MAR  
+   (c) PC  
+   (d) Accumulator
+
+   answer: c — PC  
+   explanation: PC = Program Counter এটি পরবর্তী instruction-এর address ধারণ করে। ▪ PC → Next instruction address ▪ IR → Current instruction ▪ MAR → Memory address
+
+5. **Which Wireless LAN (WLAN) security standard introduced Counter Mode CBC-MAC Protocol (CCMP) with AES encryption?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 794]*  
+   (a) WEP  
+   (b) WPA  
+   (c) WPA2  
+   (d) WPS
+
+   answer: c — WPA2  
+   explanation: WEP: Uses RC4 encryption. WPA: Primarily uses TKIP with RC4. WPA2: Uses AES-CCMP. WPA3: Uses newer security mechanisms, including SAE for personal networks.
+
+6. **During which specific CPU operational phase does the Program Counter (PC) copy its contents over to the Memory Address Register (MAR)?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 808]*  
+   (a) Execution Cycle  
+   (b) Fetch Cycle  
+   (c) Decode Cycle  
+   (d) Reset Sequence
+
+   answer: b — Fetch Cycle  
+   explanation: a Execution Cycle → Decoded instruction অনুযায়ী actual operation সম্পন্ন হয়। (b) Fetch Cycle → PC-এর address MAR-এ copy হয়, তারপর সেই address থেকে instruction memory থেকে fetch করা হয়। (c) Decode Cycle → CPU fetched instruction-এর meaning/operation decode করে। (d) Reset Sequence → CPU reset হলে initial state-এ ফিরে যায় এবং execution শুরু করার জন্য প্রস্তুত হয়।
+
+7. **Which register in a CPU points to the next instruction to be executed?** *[49th Special BCS (Computer Science) nipu bhai mcq 835]*  
+   (a) Accumulator  
+   (b) Flags  
+   (c) SP  
+   (d) PC
+
+   answer: d — PC  
+   explanation: PC - Pointer Counter register in a CPU points to the next instruction to execution.
+
+8. **The number of states in a 4-bit BCD ripple counter is:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 854]*  
+   (a) 4  
+   (b) 10  
+   (c) 16  
+   (d) 5
+
+   answer: b — 10  
+   explanation: A BCD counter counts 0000 to 1001 and then resets, so it has 10 states even though four flip-flops could hold 16.
+
+9. **Process control block includes:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 857]*  
+   (a) Process ID  
+   (b) Process state  
+   (c) program counter  
+   (d) all of the above
+
+   answer: d — all of the above  
+   explanation: Process control block includes: \*\*Process ID (PID):\*\* A unique number to identify the specific process. \*\*Process State:\*\* The current phase, such as new, ready, running, waiting, or terminated. \*\*Program Counter:\*\* The address of the next instruction the process needs to run. \*\*CPU Registers:\*\* Saved data like accumulators and stack pointers used during execution. \*\*Scheduling Info:\*\* Process priority levels and pointers to scheduling queues. \*\*Memory Management:\*\* Details like page tables or memory limits. \*\*I/O Status:\*\* A list of open files and assigned input/output devices. \*\*Accounting Data:\*\* CPU time used and time limits.
+
 ## Combinational Circuits (MUX, Decoder) (8)
+
 
 
 
@@ -219,77 +328,8 @@ MCQ **previous-year questions** for **Digital Logic Design**, transcribed from t
    answer: c — Flip-Flop  
    explanation: a Encoder – একাধিক input-কে binary code-এ রূপান্তর করে। (b) Multiplexer (MUX) – একাধিক input থেকে একটি input নির্বাচন করে output দেয়। (c) Flip-Flop – একটি bit (0 বা 1) information store করতে পারে। (d) Decoder – Binary input-কে একাধিক output-এর নির্দিষ্ট লাইনে decode করে।
 
-## Counters & Shift Registers (7)
-
-
-
-
-
-
-1. **Sequence Control Register আর কি নামে পরিচিত?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 482]*  
-   (a) Program Counter  
-   (b) Instruction Counter  
-   (c) Sequence Register  
-   (d) Controlling Register
-
-   answer: a — Program Counter  
-   explanation: The Sequence Control Register is another name for the Program Counter: it holds the address of the next instruction to be fetched.
-
-2. **The register used as a working area in CPU is** *[nipu bhai mcq 751]*  
-   (a) Program counter  
-   (b) Instruction register  
-   (c) Instruction decoder  
-   (d) Accumulator
-
-   answer: d — Accumulator  
-   explanation: The accumulator is the CPU's working register: one operand usually comes from it, and the result of the ALU operation is put back into it. The program counter and instruction register hold addresses and instructions instead.
-
-3. **The size of program counter (P C) is** *[nipu bhai mcq 751]*  
-   (a) 8 bits  
-   (b) 12 bits  
-   (c) 16 bits  
-   (d) 32 bits
-
-   answer: d — 32 bits  
-   explanation: The program counter has to hold a full memory address, so its width matches the machine's address bus — the book keys 32 bits here, for a 32-bit address space. NOTE: in the 8085, the processor used elsewhere in this chapter, the program counter is 16 bits wide, so check which machine a question means.
-
-4. **Which register contains the address of the next instruction?** *[nipu bhai mcq 764]*  
-   (a) IR  
-   (b) MAR  
-   (c) PC  
-   (d) Accumulator
-
-   answer: c — PC  
-   explanation: PC = Program Counter এটি পরবর্তী instruction-এর address ধারণ করে। ▪ PC → Next instruction address ▪ IR → Current instruction ▪ MAR → Memory address
-
-5. **Which Wireless LAN (WLAN) security standard introduced Counter Mode CBC-MAC Protocol (CCMP) with AES encryption?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 794]*  
-   (a) WEP  
-   (b) WPA  
-   (c) WPA2  
-   (d) WPS
-
-   answer: c — WPA2  
-   explanation: WEP: Uses RC4 encryption. WPA: Primarily uses TKIP with RC4. WPA2: Uses AES-CCMP. WPA3: Uses newer security mechanisms, including SAE for personal networks.
-
-6. **During which specific CPU operational phase does the Program Counter (PC) copy its contents over to the Memory Address Register (MAR)?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 808]*  
-   (a) Execution Cycle  
-   (b) Fetch Cycle  
-   (c) Decode Cycle  
-   (d) Reset Sequence
-
-   answer: b — Fetch Cycle  
-   explanation: a Execution Cycle → Decoded instruction অনুযায়ী actual operation সম্পন্ন হয়। (b) Fetch Cycle → PC-এর address MAR-এ copy হয়, তারপর সেই address থেকে instruction memory থেকে fetch করা হয়। (c) Decode Cycle → CPU fetched instruction-এর meaning/operation decode করে। (d) Reset Sequence → CPU reset হলে initial state-এ ফিরে যায় এবং execution শুরু করার জন্য প্রস্তুত হয়।
-
-7. **Which register in a CPU points to the next instruction to be executed?** *[49th Special BCS (Computer Science) nipu bhai mcq 835]*  
-   (a) Accumulator  
-   (b) Flags  
-   (c) SP  
-   (d) PC
-
-   answer: d — PC  
-   explanation: PC - Pointer Counter register in a CPU points to the next instruction to execution.
-
 ## Sequential Circuits (Flip-Flops) (4)
+
 
 
 
@@ -336,6 +376,7 @@ MCQ **previous-year questions** for **Digital Logic Design**, transcribed from t
 
 
 
+
 1. **10000000 এর বাইনারী নম্বরটির 2's complement ফরম্যাটের মান কত (৮বিট) ?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 483]*  
    (a) 0  
    (b) 128  
@@ -364,6 +405,7 @@ MCQ **previous-year questions** for **Digital Logic Design**, transcribed from t
    explanation: To convert $(1E.53)_{16}$ to octal: Step 1: Convert hexadecimal to binary 1=0001,E=1110,5=0101,3=0011 So, $(1E.53)_{16}$ = $(0001\ 1110.0101\ 0011)_2$ Step 2: Group binary digits in sets of 3 From the decimal point: 0001 1110.0101 0011 Pad with zeros and group: 011 110.010 100 110 Step 3: Convert each group to octal 011=3,110=6,010=2,100=4,110=6 Therefore, $(1E.53)_{16}$ = $(36.246)_8$
 
 ## Boolean Algebra & Simplification (3)
+
 
 
 
@@ -396,31 +438,8 @@ MCQ **previous-year questions** for **Digital Logic Design**, transcribed from t
    answer: b — YX  
    explanation: Absorption Law: AND OR X(X + Y) = X X + XY = X F = Y(X + XY) = Y[X (1 + Y)] = Y[X(1)] Apply the Identity Law ((1 + Y = 1)) = YX
 
-## Logic Families & Digital ICs (2)
+## Adders & Arithmetic Circuits (3)
 
-
-
-
-
-1. **Which of the following statements is wrong ?** *[nipu bhai mcq 748]*  
-   (a) Propagation delay is the time required for a gate to change its state  
-   (b) Noise immunity is the amount of noise which can be applied to the input of a gate without causing the gate to change state  
-   (c) Fan-in of a gate is always equal to fan-out of the same gate  
-   (d) Operating speed is the maximum frequency at which digital data can be applied to a gate
-
-   answer: c — Fan-in of a gate is always equal to fan-out of the same gate  
-   explanation: Fan-in and fan-out are different things — fan-in is the number of inputs a gate accepts, fan-out is the number of gate inputs its output can drive — so saying they are always equal is wrong. The other three statements are correct definitions.
-
-2. **Extremely low power dissipation and low cost per gate can be achieved in:** *[nipu bhai mcq 750]*  
-   (a) MOS ICs  
-   (b) C MOS ICs  
-   (c) TTL ICs  
-   (d) ECL ICs
-
-   answer: b — C MOS ICs  
-   explanation: CMOS ICs draw almost no current when they are not switching, so their power dissipation is extremely low, and they pack densely, which keeps the cost per gate low. TTL and especially ECL consume far more power.
-
-## Adders & Arithmetic Circuits (2)
 
 
 
@@ -444,7 +463,42 @@ MCQ **previous-year questions** for **Digital Logic Design**, transcribed from t
    answer: c — Three inputs and two outputs  
    explanation: A Full Adder takes three binary inputs: ▪ A (first bit) ▪ B (second bit) ▪ C-IN (carry input) and it produces two outputs: ▪ Sum (S) ▪ Carry Out (C-OUT)
 
+3. **If x, y, z are inputs to a Full Adder, the logic expression of carry out is:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 856]*  
+   (a) x'y + x'z + yz  
+   (b) x + y + z  
+   (c) xy + xz + yz  
+   (d) xy' + xz' + yz
+
+   answer: c — xy + xz + yz  
+   explanation: In a full adder the carry out is 1 when at least two of the three inputs are 1, which is written as the majority function xy + xz + yz. The sum output is x ⊕ y ⊕ z.
+
+## Logic Families & Digital ICs (2)
+
+
+
+
+
+
+1. **Which of the following statements is wrong ?** *[nipu bhai mcq 748]*  
+   (a) Propagation delay is the time required for a gate to change its state  
+   (b) Noise immunity is the amount of noise which can be applied to the input of a gate without causing the gate to change state  
+   (c) Fan-in of a gate is always equal to fan-out of the same gate  
+   (d) Operating speed is the maximum frequency at which digital data can be applied to a gate
+
+   answer: c — Fan-in of a gate is always equal to fan-out of the same gate  
+   explanation: Fan-in and fan-out are different things — fan-in is the number of inputs a gate accepts, fan-out is the number of gate inputs its output can drive — so saying they are always equal is wrong. The other three statements are correct definitions.
+
+2. **Extremely low power dissipation and low cost per gate can be achieved in:** *[nipu bhai mcq 750]*  
+   (a) MOS ICs  
+   (b) C MOS ICs  
+   (c) TTL ICs  
+   (d) ECL ICs
+
+   answer: b — C MOS ICs  
+   explanation: CMOS ICs draw almost no current when they are not switching, so their power dissipation is extremely low, and they pack densely, which keeps the cost per gate low. TTL and especially ECL consume far more power.
+
 ## Digital Logic & Number Systems (1)
+
 
 
 

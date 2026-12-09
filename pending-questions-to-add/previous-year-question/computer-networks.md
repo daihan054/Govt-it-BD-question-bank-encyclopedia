@@ -1,28 +1,29 @@
 <!-- TOC START -->
-**Table of Contents** — 14 subtopics · 136 questions
+**Table of Contents** — 14 subtopics · 159 questions
 
 MCQ **previous-year questions** for **Computer Networks**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
-- [Application Layer Protocols (28)](#application-layer-protocols-28)
-- [OSI & TCP-IP Model (26)](#osi--tcp-ip-model-26)
-- [Network Devices & Configuration (22)](#network-devices--configuration-22)
-- [Subnetting & IP Addressing (18)](#subnetting--ip-addressing-18)
-- [Multiplexing & Data Rate (9)](#multiplexing--data-rate-9)
+- [Application Layer Protocols (36)](#application-layer-protocols-36)
+- [OSI & TCP-IP Model (27)](#osi--tcp-ip-model-27)
+- [Network Devices & Configuration (25)](#network-devices--configuration-25)
+- [Subnetting & IP Addressing (21)](#subnetting--ip-addressing-21)
+- [Multiplexing & Data Rate (13)](#multiplexing--data-rate-13)
 - [Network Types & Topology (7)](#network-types--topology-7)
 - [Networking Fundamentals & Terminology (7)](#networking-fundamentals--terminology-7)
 - [Routing Protocols (5)](#routing-protocols-5)
 - [Physical Layer & Transmission Media (5)](#physical-layer--transmission-media-5)
-- [LAN Technologies & Media Access (3)](#lan-technologies--media-access-3)
-- [IPv6 Addressing (3)](#ipv6-addressing-3)
+- [LAN Technologies & Media Access (4)](#lan-technologies--media-access-4)
+- [IPv6 Addressing (4)](#ipv6-addressing-4)
+- [Wireless & Mobile Communication (3)](#wireless--mobile-communication-3)
 - [Switching Techniques (1)](#switching-techniques-1)
-- [Wireless & Mobile Communication (1)](#wireless--mobile-communication-1)
 - [Error Detection & Correction (1)](#error-detection--correction-1)
 
 <!-- TOC END -->
 
 ---
 
-## Application Layer Protocols (28)
+## Application Layer Protocols (36)
+
 
 
 
@@ -282,7 +283,80 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    answer: c — Caching  
    explanation: Caching stores frequently accessed data (like web pages or addresses) temporarily so they can be retrieved faster later. In networking, DNS caching temporarily stores resolved domain-to-IP mappings on a local device, browser, or router. This speeds up future website loads by avoiding repeated lookups on the internet. \*\*Other options:\*\* Routing → Determines the path between source and destination. DNS Resolution → Converts a readable domain name (e.g., google.com) into an IP address. Caching → Stores previously resolved/accessed information for future use. ARP resolution – ARP(Address Resolution Protocol) Resolution is the process of finding the MAC (physical) address of a device from its IP address within a local network.
 
-## OSI & TCP-IP Model (26)
+29. **Which one below retrieves emails from a server?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 858]*  
+   (a) SMTP  
+   (b) SNMP  
+   (c) RIP  
+   (d) POP3
+
+   answer: d — POP3  
+   explanation: POP3 (Post Office Protocol version 3) is used to retrieve/download emails from a mail server to the user's email client. \*\*SMTP\*\* → Sends outgoing emails \*\*SNMP\*\* → Manages/monitors network devices \*\*RIP\*\* → Routing protocol \*\*POP3\*\* → Retrieves emails from a server
+
+30. **Which protocol is used for file transfer?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 861]*  
+   (a) SMTP  
+   (b) FTP  
+   (c) NMP  
+   (d) TELNET
+
+   answer: b — FTP  
+   explanation: SMTP – Simple Mail Transfer Protocol FTP – File Transfer Protocol SNMP – Simple Network Management Protocol TELNET – Telecommunication Network
+
+31. **Which protocol is primarily used for securely browsing the web?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 862]*  
+   (a) HTTP  
+   (b) FTP  
+   (c) HTTPS  
+   (d) SMTP
+
+   answer: c — HTTPS  
+   explanation: HTTPS is secure browsing protocol.
+
+32. **A user reports the internet is down. You can Ping 8.8.8.8 but cannot browse "www.google.com". What is the most likely issue?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 862]*  
+   (a) The ISP gateway is down  
+   (b) The DNS server is unreachable or misconfigured  
+   (c) The network cable is unplugged  
+   (d) The DHCP server is full
+
+   answer: b — The DNS server is unreachable or misconfigured  
+   explanation: The Internet connection itself is probably working, but the computer cannot resolve the domain name into an IP address. So it is a DNS issue. Can ping IP but not domain → DNS issue.
+
+33. **Which port must be open to allow sending emails from a client to a server?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 864]*  
+   (a) 25 or 587  
+   (b) 110  
+   (c) 143  
+   (d) 443
+
+   answer: a — 25 or 587  
+   explanation: 25 or 587 : Ports used for SMTP (sending emails). 110: Used for POP3 (receiving emails). 143: Used for IMAP (receiving emails). 443: Used for HTTPS (secure web traffic).
+
+34. **Which of the following service use TCP?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 866]*  
+   (a) DHCP  
+   (b) SMTP  
+   (c) CSMA  
+   (d) DNS
+
+   answer: b — SMTP  
+   explanation: DHCP : Uses UDP, not TCP. SMTP : Uses TCP for reliable email transmission. CSMA: Network access protocol, not a transport protocol. DNS: Primarily uses UDP, TCP only for large queries or zone transfers.
+
+35. **Which standard TCP port is assigned for contacting SSH servers?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 866]*  
+   (a) 21  
+   (b) 22  
+   (c) 23  
+   (d) 24
+
+   answer: b — 22  
+   explanation: 21: FTP (File Transfer Protocol) 22: SSH (Secure Shell) uses TCP port 22 23: Telnet (unsecured remote login) 24: Not standardly assigned for SSH
+
+36. **Port number for HTTP is:** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 870]*  
+   (a) 21  
+   (b) 25  
+   (c) 80  
+   (d) 443
+
+   answer: c — 80  
+   explanation: | Protocol | Port Number | |---|---| | HTTP | 80 | | FTP | 21 | | SSH | 22 | | Telnet | 23 | | SMTP | 25 | | HTTPS | 443 |
+
+## OSI & TCP-IP Model (27)
+
 
 
 
@@ -524,7 +598,17 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    answer: b — Network Access Layer  
    explanation: The TCP/IP model's Network Access (link) layer does the work of both the OSI Data Link and Physical layers — framing, MAC addressing and the actual transmission of bits.
 
-## Network Devices & Configuration (22)
+27. **Which layer is responsible for routing in OSI model?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 862]*  
+   (a) Network  
+   (b) Transport  
+   (c) Data Link  
+   (d) Session
+
+   answer: a — Network  
+   explanation: \*\*Network :\*\* The Network Layer ( layer 3 ) of the OSI model responsible for logical addressing, routing, and end-to-end packet delivery across interconnected networks. Transport: Ensures reliable data delivery between end systems. \*\*Data Link:\*\* Handles node-to-node data transfer and error detection. \*\*Session:\*\* Manages sessions/communication between applications.
+
+## Network Devices & Configuration (25)
+
 
 
 
@@ -747,7 +831,35 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    answer: b — 86.4  
    explanation: \*\*Given:\*\* Router speed = 1 Gbps = 10^9bits/sec Packet size = 1200 bytes 1 byte = 8 bits \*\*Packet size in bits:\*\* 1200 × 8 = 9600 bits Transmission time per packet: $9600/10^9 = 9.6 \times 10^{-6}$ s = 9.6µs For 10 packets arriving simultaneously, the 10th packet waits for 9 packets. 9 × 9.6 = 86.4 µs
 
-## Subnetting & IP Addressing (18)
+23. **Which command is used to display the IP configuration on a Windows host?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 863]*  
+   (a) ipconfig  
+   (b) route print  
+   (c) netstat  
+   (d) tracert
+
+   answer: a — ipconfig  
+   explanation: ipconfig shows Windows IP config. | | | |---|---| | ipconfig | Shows Windows IP configuration | | route print | Displays the routing table of the computer. | | netstat | Show network connection | | tracert | Shows the path packets take to reach a destination. |
+
+24. **Which command is used to view active connections and ports?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 865]*  
+   (a) netstat  
+   (b) ping  
+   (c) nslookup  
+   (d) ipconfig
+
+   answer: a — netstat  
+   explanation: netstat : Shows active network connections, listening ports, and statistics. ping: Tests connectivity to a host. nslookup: Queries DNS information for a domain. ipconfig: Shows IP configuration of the system.
+
+25. **An administrator is troubleshooting network connectivity and would like to view the path that packets are taking from workstation A to server 1. Which of the following command line tools is MOST appropriate to use?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 868]*  
+   (a) traceroute  
+   (b) dig  
+   (c) ping  
+   (d) route
+
+   answer: a — traceroute  
+   explanation: \*\*Traceroute\*\* (called tracert in Windows) is used to identify the path that network packets take to reach a destination. It shows the sequence of router or hops through which the packets travel from the souce to the destination. \*\*Bash:\*\* ```bash traceroute google.com ``` \*\*Output:\*\* ``` 1- 192.168.1.1 2- 10.10.0.1 3- 172.16.5.1 4- google.com ```
+
+## Subnetting & IP Addressing (21)
+
 
 
 
@@ -917,7 +1029,35 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    answer: b — VLSM  
    explanation: \*\*Variable Length Subnet Mask (VLSM)\*\* allows subnets of different sizes within the same network.
 
-## Multiplexing & Data Rate (9)
+19. **IPv4 address size is:** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 861]*  
+   (a) 16-bit  
+   (b) 32-bit  
+   (c) 64-bit  
+   (d) 128-bit
+
+   answer: b — 32-bit  
+   explanation: IPv4 = 32-bit address. IPv6 = 128 bits address
+
+20. **What is the correct binary representation of the IP address 192.168.1.1?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 864]*  
+   (a) 11000000.10101000.00000001.00000001  
+   (b) 10100000.10101000.00000001.00000001  
+   (c) 11000000.10001000.00000001.00000001  
+   (d) 11000000.10101000.00000011.00000001
+
+   answer: a — 11000000.10101000.00000001.00000001  
+   explanation: 192=11000000, 168=10101000, 1=00000001 | Decimal | 128 | 64 | 32 | 16 | 8 | 4 | 2 | 1 | |---|---|---|---|---|---|---|---|---| | 192 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | | 168 | 1 | 0 | 1 | 0 | 1 | 0 | 0 | 0 | | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
+
+21. **Which statement best describes a public IP address?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 869]*  
+   (a) Used only within a local network  
+   (b) Not routable on the Internet  
+   (c) Assigned only by local routers  
+   (d) Unique and globally routable on the Internet
+
+   answer: d — Unique and globally routable on the Internet  
+   explanation: Public IP = globally routable. A public IP address is an address used to identify a device/network on the Internet. It is like our home address. The public IP is globally routable, meaning Internet routers can use it to route traffic across the Internet.
+
+## Multiplexing & Data Rate (13)
+
 
 
 
@@ -1006,7 +1146,44 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    answer: d — 16 QAM  
    explanation: 16-QAM carries 4 bits per symbol, making it more bandwidth-efficient than BPSK, QPSK, and FSK.
 
+10. **The main disadvantage of TDM over FDM is:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 858]*  
+   (a) Higher BW requirement  
+   (b) Noise immunity  
+   (c) Complex Synchronization  
+   (d) Limited frequency usage
+
+   answer: c — Complex Synchronization  
+   explanation: TDM gives every channel the whole bandwidth for a short slot, so the transmitter and receiver must agree exactly on slot timing — synchronization is the hard part. FDM needs no such timing, since each channel keeps its own frequency band.
+
+11. **Channel capacity (in kbps) of band limited Gaussian Channel (SNR = 15 bandwidth = 16 kHz) is:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 858]*  
+   (a) 32  
+   (b) 64  
+   (c) 18  
+   (d) 128
+
+   answer: b — 64  
+   explanation: Shannon's formula gives C = B log₂(1 + SNR) = 16 kHz × log₂(1 + 15) = 16 × log₂ 16 = 16 × 4 = 64 kbps.
+
+12. **If the and modulating signal frequencies are 1 MHz and 10 kHz respectively, what is the required bandwidth for Amplitude modulated signal?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 860]*  
+   (a) 5 kHz  
+   (b) 10 kHz  
+   (c) 20 kHz  
+   (d) 2 MHz
+
+   answer: c — 20 kHz  
+   explanation: An amplitude-modulated signal occupies twice the highest modulating frequency, so bandwidth = 2 × 10 kHz = 20 kHz. The 1 MHz carrier frequency only fixes where that band sits.
+
+13. **What is the definition of "Throughput" in networking?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 864]*  
+   (a) The theoretical maximum speed of the medium  
+   (b) The actual amount of data successfully transferred over a period  
+   (c) The time it takes for a packet to travel to the destination  
+   (d) The number of errors on the line
+
+   answer: b — The actual amount of data successfully transferred over a period  
+   explanation: Throughput = How much data is actually transferred successfully in a certain amount of time. For example, suppose you download a file and: 10 MB of data takes 2 seconds. Then the throughput is 10MB/2sec = 5MB/s
+
 ## Network Types & Topology (7)
+
 
 
 
@@ -1085,6 +1262,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
 
 
 
+
 1. **In a network, the response and transit time is used to assess —** *[Combined Bank Officer (IT) 2024 nipu bhai mcq 482]*  
    (a) Reliability  
    (b) Longevity  
@@ -1156,6 +1334,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
 
 
 
+
 1. **Which routing protocol uses hop count as a metric?** *[Senior Officer (IT) 2026 nipu bhai mcq 467], [Senior Officer (IT) 2026 nipu bhai mcq 481], [Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 823]*  
    (a) OSPF  
    (b) RIP  
@@ -1209,6 +1388,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
 
 
 
+
 1. **Which cable is commonly used for analog CCTV cameras?** *[Officer (IT) 2026 nipu bhai mcq 480], [Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 810]*  
    (a) Coaxial Cable  
    (b) Fiber Optic Cable  
@@ -1254,7 +1434,8 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    answer: a — Single-mode Fiber Optic Cable  
    explanation: \*\*Single-mode Fiber Optic Cable\*\* has a very narrow center core that allows only a single ray or mode of light to pass through.
 
-## LAN Technologies & Media Access (3)
+## LAN Technologies & Media Access (4)
+
 
 
 
@@ -1299,7 +1480,17 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    answer: b — Reduce interference and crosstalk  
    explanation: Twisting Ethernet cable pairs helps reduce electromagnetic interference (EMI) and crosstalk between adjacent wire pairs, improving signal quality and reliable data transmission.
 
-## IPv6 Addressing (3)
+4. **Identify wrong one w.r.t. IEEE standards.** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 857]*  
+   (a) 802.5  
+   (b) 802.11  
+   (c) 802.16  
+   (d) 802.15.4
+
+   answer: a — 802.5  
+   explanation: 802.11 (WLAN), 802.16 (WiMAX) and 802.15.4 (low-rate wireless PAN) are all current IEEE standards. 802.5, the Token Ring standard, has been withdrawn and its working group disbanded, so it is the odd one out.
+
+## IPv6 Addressing (4)
+
 
 
 
@@ -1334,24 +1525,17 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    answer: b — Unique Local (FC00::/7)  
    explanation: IPv6 \*\*Unique Local Addresses (ULAs)\*\* are equivalent to IPv4 private addresses defined in RFC 1918, such as 192.168.1.0/24 and 10.0.0.0/8. ▪ Global Unicast (2000::/3): Globally routable IPv6 addresses. ▪ Unique Local (FC00::/7): Intended for private use within organizations. ▪ Link-Local (FE80::/10): Used for communication on the local network link. ▪ Multicast (FF00::/8): Used to send packets to groups of interfaces.
 
-## Switching Techniques (1)
+4. **The size of the IPV6 address is:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 860]*  
+   (a) 128 bits  
+   (b) 4 bits  
+   (c) 32 bits  
+   (d) None of the above
 
+   answer: a — 128 bits  
+   explanation: \*\*Key Features of IPv6:\*\* ▪ 128-bit address space ($2^{128}$ possible addresses). ▪ Written in hexadecimal, separated by colons (:). ▪ Consists of 8 groups, each representing 2 bytes (16 bits). ▪ Each hexadecimal digit equals 4 bits (1 nibble). ▪ Groups are separated by a colon (:).
 
+## Wireless & Mobile Communication (3)
 
-
-
-
-
-1. **Which switching technique is used by the Internet?** *[Officer (IT) 2026 nipu bhai mcq 466], [Officer (IT) 2026 nipu bhai mcq 480]*  
-   (a) Circuit Switching  
-   (b) Packet Switching  
-   (c) Message Switching  
-   (d) Bus Switching
-
-   answer: b — Packet Switching  
-   explanation: The internet uses packet switching: the message is cut into packets that travel independently and are reassembled at the destination. Circuit switching holds a dedicated path for the whole call, as the old telephone network did.
-
-## Wireless & Mobile Communication (1)
 
 
 
@@ -1368,7 +1552,44 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    answer: c — Dial up  
    explanation: A dial-up connection is like an ordinary telephone call: you connect for the length of the session and hang up afterwards, and the line is busy while you are on it. Baseband and broadband describe signalling, not duration.
 
+2. **____ is the modulation technique used in the GSM system.** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 856]*  
+   (a) MSK  
+   (b) FSK  
+   (c) ASK  
+   (d) GMSK
+
+   answer: d — GMSK  
+   explanation: GMSK is a type of continuous-phase frequency shift keying (CPFSK) that passes the signal through a Gaussian filter before modulation.
+
+3. **____ is the mostly used multiple access technique in WLAN. 41.** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 859]*  
+   (a) OFDMA  
+   (b) TDMA  
+   (c) CDMA  
+   (d) TDMA + CDMA
+
+   answer: a — OFDMA  
+   explanation: Modern WLAN (Wi-Fi 6 / IEEE 802.11ax) uses OFDMA, which splits the channel into resource units so several stations can be served in the same transmission. TDMA and CDMA belong to cellular systems.
+
+## Switching Techniques (1)
+
+
+
+
+
+
+
+
+1. **Which switching technique is used by the Internet?** *[Officer (IT) 2026 nipu bhai mcq 466], [Officer (IT) 2026 nipu bhai mcq 480]*  
+   (a) Circuit Switching  
+   (b) Packet Switching  
+   (c) Message Switching  
+   (d) Bus Switching
+
+   answer: b — Packet Switching  
+   explanation: The internet uses packet switching: the message is cut into packets that travel independently and are reassembled at the destination. Circuit switching holds a dedicated path for the whole call, as the old telephone network did.
+
 ## Error Detection & Correction (1)
+
 
 
 

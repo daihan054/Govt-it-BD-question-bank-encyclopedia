@@ -1,16 +1,17 @@
 <!-- TOC START -->
-**Table of Contents** — 2 subtopics · 8 questions
+**Table of Contents** — 2 subtopics · 9 questions
 
 MCQ **previous-year questions** for **Compiler & Theory of Computation**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
-- [Compiler Design (6)](#compiler-design-6)
+- [Compiler Design (7)](#compiler-design-7)
 - [Automata & Formal Languages (2)](#automata--formal-languages-2)
 
 <!-- TOC END -->
 
 ---
 
-## Compiler Design (6)
+## Compiler Design (7)
+
 
 
 
@@ -69,7 +70,17 @@ MCQ **previous-year questions** for **Compiler & Theory of Computation**, transc
    answer: c — Semantic analysis  
    explanation: Semantic Analysis: The compiler checks the code for semantic errors, ensuring that variables are declared before use, types are compatible, and other language specific rules are followed. \*\*Lexical Analysis:\*\* Breaks source code into tokens. Example: int a = 5; → tokens: int, a, =, 5. \*\*Syntax Analysis:\*\* Checks grammar structure of the program. \*\*Example:\*\* Ensures if (x \> 5) follows correct syntax. \*\*Semantic Analysis (Correct):\*\* Checks meaning and data types of variables. \*\*Example:\*\* Error if int a = "hello";. \*\*Code Generation:\*\* Converts program into machine/assembly code. \*\*Example:\*\* a = b + c → assembly instructions.
 
+7. **Context switching occurs in:** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 870]*  
+   (a) Compiler  
+   (b) Memory  
+   (c) CPU  
+   (d) I/O device
+
+   answer: c — CPU  
+   explanation: A context switch happens when the CPU switches from executing one process or thread to another. During this process, the CPU: 1. Saves the current process state (registers, program counter, etc.).
+
 ## Automata & Formal Languages (2)
+
 
 
 

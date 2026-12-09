@@ -1,21 +1,22 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 38 questions
+**Table of Contents** — 7 subtopics · 43 questions
 
 MCQ **previous-year questions** for **Computer Network Security**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
 - [Security Principles (CIA Triad) (10)](#security-principles-cia-triad-10)
 - [Cryptography (9)](#cryptography-9)
-- [Security Devices & Firewalls (8)](#security-devices--firewalls-8)
+- [Security Devices & Firewalls (9)](#security-devices--firewalls-9)
 - [Malware & Security Threats (6)](#malware--security-threats-6)
-- [Security Protocols (3)](#security-protocols-3)
+- [Security Protocols (4)](#security-protocols-4)
+- [Cyber Attacks & Threats (4)](#cyber-attacks--threats-4)
 - [Cyber Ethics & Cyber Law (1)](#cyber-ethics--cyber-law-1)
-- [Cyber Attacks & Threats (1)](#cyber-attacks--threats-1)
 
 <!-- TOC END -->
 
 ---
 
 ## Security Principles (CIA Triad) (10)
+
 
 
 
@@ -40,7 +41,7 @@ MCQ **previous-year questions** for **Computer Network Security**, transcribed f
    answer: a — Confidentiality, Integrity, Availability  
    explanation: The CIA Triad stands for Confidentiality, Integrity and Availability - the three goals every security control serves.
 
-3. **Which of the following is the most secure method for remote administration of a Linux server?** *[Officer (IT) 2026 nipu bhai mcq 582]*  
+3. **Which of the following is the most secure method for remote administration of a Linux server?** *[Officer (IT) 2026 nipu bhai mcq 582], [Officer (IT) 2026 Preliminary Exam nipu bhai mcq 865]*  
    (a) Telnet using root account  
    (b) SSH using password authentication  
    (c) SSH using key-based authentication  
@@ -119,6 +120,7 @@ MCQ **previous-year questions** for **Computer Network Security**, transcribed f
 
 
 
+
 1. **Which one of the following is false for cryptography?** *[Senior Officer (IT) 2021 nipu bhai mcq 478]*  
    (a) Asymmetric key system uses only the private key  
    (b) An asymmetric key system makes use of both the public key and the private key  
@@ -155,7 +157,7 @@ MCQ **previous-year questions** for **Computer Network Security**, transcribed f
    answer: c — Salted Hash  
    explanation: Salted hashing transforms passwords into cryptographically secure, non-reversible strings with random salt values to prevent rainbow table reverse lookups.
 
-5. **Which cryptographic algorithm is asymmetric?** *[49th Special BCS nipu bhai mcq 526]*  
+5. **Which cryptographic algorithm is asymmetric?** *[49th Special BCS nipu bhai mcq 526], [49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 857]*  
    (a) DES  
    (b) AES  
    (c) Triple DES  
@@ -213,7 +215,8 @@ MCQ **previous-year questions** for **Computer Network Security**, transcribed f
    answer: c — SHA-256  
    explanation: SHA-256 (Secure Hash Algorithm 256-bit) → is a cryptographic hash function that converts any input into a unique, fixed-size 256-bit (32-byte) string, primarily used for data integrity. AES (Advanced Encryption Standard) → is a symmetric encryption algorithm. RSA (Rivest-Shamir-Adleman) → is an asymmetric public-key encryption and digital signature algorithm. Diffie-Hellman → a key exchange protocol, not a hash function.
 
-## Security Devices & Firewalls (8)
+## Security Devices & Firewalls (9)
+
 
 
 
@@ -292,7 +295,17 @@ MCQ **previous-year questions** for **Computer Network Security**, transcribed f
    answer: a — Network  
    explanation: A firewall monitors and controls network traffic, mainly based on IP addresses and packets. A traditional firewall primarily operates at the Network Layer (Layer 3) and Transport Layer (Layer 4) of the OSI model. • Layer 3 – Network: Filters based on IP address • Layer 4 – Transport: Filters based on TCP/UDP ports • Modern application-layer firewalls/WAFs can also work at Layer 7.
 
+9. **Firewall is used to:** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 861]*  
+   (a) Store data  
+   (b) Monitor network traffic  
+   (c) Compile programs  
+   (d) Create backups
+
+   answer: b — Monitor network traffic  
+   explanation: A firewall is a security system that monitors and controls incoming and outgoing network traffic based on predefined security rules. It helps protect a network from unauthorized access and cyber attacks..
+
 ## Malware & Security Threats (6)
+
 
 
 
@@ -353,7 +366,8 @@ MCQ **previous-year questions** for **Computer Network Security**, transcribed f
    answer: b — An error or defect in a software program  
    explanation: A software is an error in a computer program or system which can cause an incorrect and unexpected result. Through debugging bugs can be fixed.
 
-## Security Protocols (3)
+## Security Protocols (4)
+
 
 
 
@@ -387,7 +401,59 @@ MCQ **previous-year questions** for **Computer Network Security**, transcribed f
    answer: c — TLS  
    explanation: HTTPS (HyperText Transfer Protocol Secure) = HTTP + TLS TLS (Transport Layer Security) provides: Encryption → keeps data private Authentication → verifies server identity Data integrity → ensures data is not altered in transit SHA → a hashing algorithm, not a protocol SSH → secure shell for remote login VPN → creates a private network over the internet, not directly part of HTTPS
 
+4. **HTTPS is more secure than HTTP because it uses:** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 861]*  
+   (a) IP  
+   (b) Encryption  
+   (c) Cookies  
+   (d) Proxy
+
+   answer: b — Encryption  
+   explanation: \*\*Encryption:\*\* HTTPS uses security protocols like Transport Layer Security (TLS) and Secure Sockets Layer (SSL)) to encrypt the communication. IP is used for addressing devices on a network. Cookies store user session data in the browser. Proxy acts as an intermediary server.
+
+## Cyber Attacks & Threats (4)
+
+
+
+
+
+1. **Which attack tricks a browser into sending an authenticated request?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 786]*  
+   (a) XSS  
+   (b) CSRF  
+   (c) DDoS  
+   (d) Brute force
+
+   answer: b — CSRF  
+   explanation: CSRF (Cross-Site Request Forgery) tricks a user's browser into sending an unwanted, authenticated request to a website where the user is already logged in.
+
+2. **Which attack floods a system with traffic?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 861]*  
+   (a) Phishing  
+   (b) DOS  
+   (c) Spoofing  
+   (d) Sniffing
+
+   answer: b — DOS  
+   explanation: A DoS attack overwhelms a server, network, or system by sending a huge amount of traffic or requests. Because of this excessive load, the system becomes slow, unresponsive, or completely unavailable to legitimate users. DOS: floods system with traffic Phishing: Trick users into revealing sensitive information like passwords. Spoofing: Pretending to be another device or user by faking identity (IP/email). Sniffing: Intercepting and monitoring network traffic to capture data.
+
+3. **Which of the following describes a "Phishing" attack?"** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 863]*  
+   (a) Scanning ports to find open services  
+   (b) Sending fraudulent emails to trick users into revealing credentials  
+   (c) Overloading a server with traffic  
+   (d) Intercepting Wi-Fi signals from a parking lot
+
+   answer: b — Sending fraudulent emails to trick users into revealing credentials  
+   explanation: Phishing = fake emails to steal credentials. Phishing is when an attacker pretends to be a trusted person or company and tries to trick you into giving sensitive information. For example, you receive an email: "Your bank account will be closed! Click here and verify your password." You click the link and enter your information and the attacker gets your information. That's phishing.
+
+4. **What describes a "Dictionary Attack"?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 865]*  
+   (a) Guessing passwords by trying every word in a pre-defined list  
+   (b) Trying every possible combination of characters (Brute Force)  
+   (c) Stealing the physical password notebook  
+   (d) Asking the user for their password
+
+   answer: a — Guessing passwords by trying every word in a pre-defined list  
+   explanation: Dictionary attack uses wordlist. A dictionary attack is when an attacker tries passwords from a list of common words/passwords. If one matches, they get access.
+
 ## Cyber Ethics & Cyber Law (1)
+
 
 
 
@@ -402,17 +468,3 @@ MCQ **previous-year questions** for **Computer Network Security**, transcribed f
 
    answer: c — Cyber ethics  
    explanation: Cyber ethics studies right and wrong conduct in the digital world. Cyber law is the legislation, cyber safety is personal protection and cyber security is the technical defence.
-
-## Cyber Attacks & Threats (1)
-
-
-
-
-1. **Which attack tricks a browser into sending an authenticated request?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 786]*  
-   (a) XSS  
-   (b) CSRF  
-   (c) DDoS  
-   (d) Brute force
-
-   answer: b — CSRF  
-   explanation: CSRF (Cross-Site Request Forgery) tricks a user's browser into sending an unwanted, authenticated request to a website where the user is already logged in.

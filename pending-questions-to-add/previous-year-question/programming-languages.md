@@ -1,16 +1,17 @@
 <!-- TOC START -->
-**Table of Contents** — 2 subtopics · 3 questions
+**Table of Contents** — 2 subtopics · 4 questions
 
 MCQ **previous-year questions** for **Programming Languages**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
-- [Language Classification & Translators (2)](#language-classification--translators-2)
+- [Language Classification & Translators (3)](#language-classification--translators-3)
 - [Python (1)](#python-1)
 
 <!-- TOC END -->
 
 ---
 
-## Language Classification & Translators (2)
+## Language Classification & Translators (3)
+
 
 
 1. **The President of the 81st Session of the United Nations General Assembly was from which country?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 797]*  
@@ -31,7 +32,17 @@ MCQ **previous-year questions** for **Programming Languages**, transcribed from 
    answer: a — Integrated Development Environment  
    explanation: IDE (Integrated Development Environment) is a software application that provides tools for programmers to write, edit, debug, and test code in a single environment. \*\*Examples of IDEs:\*\* Visual Studio Code, Eclipse, PyCharm, IntelliJ IDEA.
 
+3. **Source code translation and Program modularization are the activities of** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 869]*  
+   (a) Reverse engineering  
+   (b) Forward engineering  
+   (c) Reengineering  
+   (d) Testing
+
+   answer: b — Forward engineering  
+   explanation: Forward engineering = code development. Reverse engineering = understand the old system (extract design from code) Forward engineering = build a new system (go forward, from design to code) Reengineering = \*\*reverse engineering + forward engineering combined\*\* Í first understand the old system, then rebuild/restructure it into an improved version. Testing = Simply the process of running the program to finding bugs/issues
+
 ## Python (1)
+
 
 
 1. **Which keyword is used to define a function in Python?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 809]*  

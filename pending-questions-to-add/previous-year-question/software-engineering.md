@@ -1,18 +1,20 @@
 <!-- TOC START -->
-**Table of Contents** — 4 subtopics · 24 questions
+**Table of Contents** — 5 subtopics · 32 questions
 
 MCQ **previous-year questions** for **Software Engineering**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
-- [Software Testing (12)](#software-testing-12)
-- [SDLC Models (6)](#sdlc-models-6)
-- [Software Design & Metrics (4)](#software-design--metrics-4)
+- [Software Testing (14)](#software-testing-14)
+- [SDLC Models (9)](#sdlc-models-9)
+- [Software Design & Metrics (5)](#software-design--metrics-5)
 - [Software Quality & Reliability (2)](#software-quality--reliability-2)
+- [Cost Estimation & COCOMO (2)](#cost-estimation--cocomo-2)
 
 <!-- TOC END -->
 
 ---
 
-## Software Testing (12)
+## Software Testing (14)
+
 
 
 
@@ -125,7 +127,26 @@ MCQ **previous-year questions** for **Software Engineering**, transcribed from t
    answer: b — Black box  
    explanation: White box: Requires full knowledge of the software's internal code, logic, and structure. Black box: Focuses solely on inputs and outputs without knowing the internal implementation. Unit: Validates the smallest individual parts of the application, such as functions or classes. Integration: Checks how different modules or units work together as a combined group.
 
-## SDLC Models (6)
+13. **Which one is not a focus of white box testing method?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 853]*  
+   (a) Code coverage  
+   (b) Data flow and variable  
+   (c) User perspective  
+   (d) Code logic and flow
+
+   answer: c — User perspective  
+   explanation: (c) User perspective is not a focus of the white box testing method. \*\*Focus Areas of White Box Testing\*\* ▪ \*\*Code logic and flow:\*\* Checking how paths and loops run inside the program. ▪ \*\*Code coverage:\*\* Making sure every line or branch of code runs at least once. ▪ \*\*Data flow and variables:\*\* Tracking how data changes and moves through the code.
+
+14. **In software testing, which technique is called structural testing?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 854]*  
+   (a) Black box  
+   (b) Regression  
+   (c) System  
+   (d) White box
+
+   answer: d — White box  
+   explanation: White box testing is also explicitly known as \*\*structural testing\*\*, clear box testing, or glass box testing. It is called structural testing because it focuses on testing the internal structure, architecture, logic paths, code, and workflows of the software rather than just its external functionality.
+
+## SDLC Models (9)
+
 
 
 
@@ -184,7 +205,35 @@ MCQ **previous-year questions** for **Software Engineering**, transcribed from t
    answer: b — in small incremental iterations  
    explanation: Agile model is a continuous iteration of development and testing in the software development process.
 
-## Software Design & Metrics (4)
+7. **Key disadvantage of the sequential waterfall model is:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 857]*  
+   (a) Lack of documentation  
+   (b) Overlapping phases  
+   (c) Lack of client feedback  
+   (d) Too many prototypes
+
+   answer: c — Lack of client feedback  
+   explanation: \*\*Waterfall Model\*\* Waterfall model is a sequential software development model where development moves through fixed phases one after another, and each phase is completed before the next begins. \*\*Phases:\*\* Requirements → Design → Implementation → Testing → Deployment → Maintenance \*\*Applicable projects:\*\* Waterfall is best for projects with clear, fixed, and well-understood requirements, such as banking systems, government projects, payroll systems, and safety-critical systems. \*\*Disadvantage:\*\* Difficult and costly to make changes later, testing is late, risk is high if requirements are unclear, and customer feedback is limited.
+
+8. **Which model is known as linear sequential model?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 861]*  
+   (a) Agile  
+   (b) Spiral  
+   (c) Waterfall  
+   (d) V-Model
+
+   answer: c — Waterfall  
+   explanation: Waterfall = Linear Sequential Model. Each phase must be completed before moving to the next and returning to previous stages is difficult. Each phase (Requirements, Design, Coding, Testing, Deployment) must be 100% completed before the subsequent phase can begin. Agile = Iterative model. Spiral = Iterative development + risk analysis. V-Model = Verification + Validation Model.
+
+9. **Which of the following is a key principle of "Agile" project management?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 863]*  
+   (a) Detailed documentation is more important than working software  
+   (b) Following a plan is more important than responding to change  
+   (c) Iterative development and customer collaboration  
+   (d) Contract negotiation is the primary goal
+
+   answer: c — Iterative development and customer collaboration  
+   explanation: Agile = iterative + collaboration. Agile is a way of developing software where you: Build a small part → get feedback → improve it → build the next part → repeat. Instead of trying to build the entire project at once, you develop it in small steps. Agile = iterative + collaboration.
+
+## Software Design & Metrics (5)
+
 
 
 
@@ -226,7 +275,17 @@ MCQ **previous-year questions** for **Software Engineering**, transcribed from t
    answer: c — Use Case Diagram  
    explanation: A \*\*use case diagram\*\* is the primary Unified Modeling Language (UML) diagram used to represent the interactions between users and a software system.
 
+5. **Which principle is followed during user interface design?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 855]*  
+   (a) High coupling  
+   (b) User-centered design  
+   (c) sequential processing  
+   (d) Cost optimization
+
+   answer: b — User-centered design  
+   explanation: ▪ \*\*User-centered design:\*\* UI is designed based on the \*\*users' needs, preferences, and\*\* ease of use. ▪ \*\*High coupling\*\* is a software engineering term that describes highly dependent code modules, which is generally avoided. ▪ \*\*Sequential processing\*\* relates to how computer hardware or software processes tasks, not interface design. ▪ \*\*Cost optimization\*\* is a business or project management goal, not a specific UI design principle.
+
 ## Software Quality & Reliability (2)
+
 
 
 
@@ -248,3 +307,23 @@ MCQ **previous-year questions** for **Software Engineering**, transcribed from t
 
    answer: c — Annual change traffic  
    explanation: In Boehm's maintenance model ACT stands for Annual Change Traffic: the fraction of a system's instructions that are added or modified in a year. The maintenance effort is estimated by multiplying ACT by the original development effort.
+
+## Cost Estimation & COCOMO (2)
+
+1. **Which one is used for Software development project scheduling?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 853]*  
+   (a) Pie chart  
+   (b) Bar chart  
+   (c) Gantt chart  
+   (d) All of the above
+
+   answer: c — Gantt chart  
+   explanation: A Gantt chart shows each task as a horizontal bar on a calendar, so it displays the schedule, the durations and the overlaps of a software project at a glance.
+
+2. **There are 32 kilo lines of code of an organic software. The normal development time (in months) using COCOMO model:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 856]*  
+   (a) 6  
+   (b) 7  
+   (c) 14  
+   (d) 21
+
+   answer: c — 14  
+   explanation: For organic mode COCOMO gives effort E = 2.4 × (KLOC)^1.05 = 2.4 × 32^1.05 ≈ 91 person-months, and development time TDEV = 2.5 × E^0.38 = 2.5 × 91^0.38 ≈ 14 months.

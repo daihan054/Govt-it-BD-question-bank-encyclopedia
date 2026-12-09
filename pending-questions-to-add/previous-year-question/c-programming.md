@@ -1,11 +1,11 @@
 <!-- TOC START -->
-**Table of Contents** — 6 subtopics · 23 questions
+**Table of Contents** — 6 subtopics · 26 questions
 
 MCQ **previous-year questions** for **C Programming**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
-- [Storage Classes & Scope (12)](#storage-classes--scope-12)
+- [Storage Classes & Scope (14)](#storage-classes--scope-14)
+- [Data Types & Variables (5)](#data-types--variables-5)
 - [Pointers & Memory Allocation (4)](#pointers--memory-allocation-4)
-- [Data Types & Variables (4)](#data-types--variables-4)
 - [Control Statements & Loops (1)](#control-statements--loops-1)
 - [Programming Concepts (1)](#programming-concepts-1)
 - [Operators & Expressions (1)](#operators--expressions-1)
@@ -14,7 +14,8 @@ MCQ **previous-year questions** for **C Programming**, transcribed from the Nipu
 
 ---
 
-## Storage Classes & Scope (12)
+## Storage Classes & Scope (14)
+
 
 
 
@@ -130,50 +131,26 @@ MCQ **previous-year questions** for **C Programming**, transcribed from the Nipu
    answer: c — Register  
    explanation: a Hard Disk – স্থায়ীভাবে Data/Files সংরক্ষণ করে; সবচেয়ে ধীর। (b) RAM – বর্তমানে চলমান Program ও Data সাময়িকভাবে রাখে। (c) Register – CPU-এর ভিতরে থাকে এবং সবচেয়ে দ্রুতগতির Memory। (d) Cache – CPU-এর কাছাকাছি থাকা দ্রুতগতির Memory; Register-এর চেয়ে ধীর।
 
-## Pointers & Memory Allocation (4)
+13. **_____ acts as an active component in a circuit.** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 860]*  
+   (a) Register  
+   (b) Transistor  
+   (c) Inductor  
+   (d) Capacitor
 
+   answer: b — Transistor  
+   explanation: A transistor acts as an active component in a circuit because it can amplify signals and control current. ▪ Transistor → Active component ▪ Inductor → Passive component ▪ Capacitor → Passive component ▪ Register → Digital storage component ## Officer IT-2026 Preliminary Exam Marks:100
 
+14. **The memory that is allocated for any object is** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 866]*  
+   (a) Cache  
+   (b) HDD  
+   (c) ROM  
+   (d) RAM
 
+   answer: d — RAM  
+   explanation: Cache: Fast memory used by CPU, not for object storage. HDD: Permanent storage, not directly used for object allocation. ROM: Read-only memory, cannot be used for object storage. RAM: Volatile memory where objects are allocated during program execution.
 
+## Data Types & Variables (5)
 
-
-1. **Which of the following statements is correct?** *[nipu bhai mcq 746]*  
-   (a) Base class pointer cannot point to derived class.  
-   (b) Derived class pointer cannot point to base class.  
-   (c) Pointers to derived classes cannot be created.  
-   (d) Pointer to base class cannot be created.
-
-   answer: b — Derived class pointer cannot point to base class.  
-   explanation: A base class pointer may legally point to a derived class object, since every derived object “is a” base object. The reverse is not allowed: a derived class pointer cannot point to a base class object, because the base object lacks the derived part.
-
-2. **Which of the following is correct about class and structure?** *[nipu bhai mcq 746]*  
-   (a) class can have member functions while structure cannot.  
-   (b) class data members are public by default while that of structure are private.  
-   (c) Pointer to structure or classes cannot be declared.  
-   (d) class data members are private by default while that of structure are public by default.
-
-   answer: d — class data members are private by default while that of structure are public by default.  
-   explanation: The only real difference between a class and a struct in C++ is the default access: members of a class are private by default, while members of a struct are public by default. Both can have member functions and both can be pointed to.
-
-3. **Which C function releases dynamically allocated memory?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 776]*  
-   (a) malloc()  
-   (b) calloc()  
-   (c) realloc()  
-   (d) free()
-
-   answer: d — free()  
-   explanation: free(): Releases dynamically allocated memory. malloc(): Allocates a block of memory dynamically. calloc(): Allocates memory for multiple elements and initializes it to zero. realloc(): Changes the size of a previously allocated memory block.
-
-4. **Which Java keyword is used to allocate memory and create a new object?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 807]*  
-   (a) class  
-   (b) new  
-   (c) delete  
-   (d) malloc
-
-   answer: b — new  
-   explanation: a class → একটি class declare/define করতে ব্যবহৃত হয়। (b) new → নতুন object তৈরি করে এবং memory allocate করে। (c) delete → Java-তে object delete করার জন্য delete keyword নেই। (d) malloc → C/C++-এ dynamic memory allocation-এর জন্য ব্যবহৃত হয়; Java-তে নয়।
-
-## Data Types & Variables (4)
 
 
 
@@ -228,7 +205,61 @@ MCQ **previous-year questions** for **C Programming**, transcribed from the Nipu
    answer: a — 2  
    explanation: | 1 | 2 | 3 | 4 | 5 | |---|---|---|---|---| | 0 | 1 | 2 | 3 | 4 | int arr[5] = {1,2,3,4,5}; Elements are: arr[0] = 1, arr[1] = 2, arr[2] = 3, arr[3] = 4, arr[4] = 5 Now, int \\*p = (arr + 2); This means p points to arr[2], which is the value 3. Now the statement: p[-1] In C, p[i] is equivalent to \\*(p + i). So, p[-1] = \\*(p - 1) and (p - 1) points to arr[1] and arr[1] = 2 Therefore, Output: 2
 
+5. **Which one below declares a function pointer (f) pointing to a function taking an int and a float and returning a double?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 852]*  
+   (a) double \\*f (int, float)  
+   (b) double (\\*f) (int, float)  
+   (c) (\\*double) f (int, float)  
+   (d) double f\\* (int, float)
+
+   answer: b — double (\\*f) (int, float)  
+   explanation: ```c double (\*f)(int, float); ``` Break it down: - double → function returns a double - (\\*f) → f is a pointer - (int, float) → points to a function that takes \*\*int\*\* and \*\*float\*\* as parameters So: ```c double (\*f) (int, float) ``` \*\*Important difference:\*\* ```c double \*f(int, float); ``` This means \*\*f is a function returning a pointer to double\*\*, NOT a function pointer.
+
+## Pointers & Memory Allocation (4)
+
+
+
+
+
+
+
+1. **Which of the following statements is correct?** *[nipu bhai mcq 746]*  
+   (a) Base class pointer cannot point to derived class.  
+   (b) Derived class pointer cannot point to base class.  
+   (c) Pointers to derived classes cannot be created.  
+   (d) Pointer to base class cannot be created.
+
+   answer: b — Derived class pointer cannot point to base class.  
+   explanation: A base class pointer may legally point to a derived class object, since every derived object “is a” base object. The reverse is not allowed: a derived class pointer cannot point to a base class object, because the base object lacks the derived part.
+
+2. **Which of the following is correct about class and structure?** *[nipu bhai mcq 746]*  
+   (a) class can have member functions while structure cannot.  
+   (b) class data members are public by default while that of structure are private.  
+   (c) Pointer to structure or classes cannot be declared.  
+   (d) class data members are private by default while that of structure are public by default.
+
+   answer: d — class data members are private by default while that of structure are public by default.  
+   explanation: The only real difference between a class and a struct in C++ is the default access: members of a class are private by default, while members of a struct are public by default. Both can have member functions and both can be pointed to.
+
+3. **Which C function releases dynamically allocated memory?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 776]*  
+   (a) malloc()  
+   (b) calloc()  
+   (c) realloc()  
+   (d) free()
+
+   answer: d — free()  
+   explanation: free(): Releases dynamically allocated memory. malloc(): Allocates a block of memory dynamically. calloc(): Allocates memory for multiple elements and initializes it to zero. realloc(): Changes the size of a previously allocated memory block.
+
+4. **Which Java keyword is used to allocate memory and create a new object?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 807]*  
+   (a) class  
+   (b) new  
+   (c) delete  
+   (d) malloc
+
+   answer: b — new  
+   explanation: a class → একটি class declare/define করতে ব্যবহৃত হয়। (b) new → নতুন object তৈরি করে এবং memory allocate করে। (c) delete → Java-তে object delete করার জন্য delete keyword নেই। (d) malloc → C/C++-এ dynamic memory allocation-এর জন্য ব্যবহৃত হয়; Java-তে নয়।
+
 ## Control Statements & Loops (1)
+
 
 1. **What does the 'continue' statement do inside a loop?** *[49th Special BCS (Computer Science) nipu bhai mcq 834]*  
    (a) exits the loop entirely  
@@ -241,6 +272,7 @@ MCQ **previous-year questions** for **C Programming**, transcribed from the Nipu
 
 ## Programming Concepts (1)
 
+
 1. **_______is used in C to write a single character to a file.** *[49th Special BCS (Computer Science) nipu bhai mcq 844]*  
    (a) fputs()  
    (b) fprintf()  
@@ -251,6 +283,7 @@ MCQ **previous-year questions** for **C Programming**, transcribed from the Nipu
    explanation: fputc() in C is used to \*\*write a single character\*\* to a file. fputc('A', fp); // writes character 'A' to file pointed by fp | Function | Use | |---|---| | fputs() | Used to write string to a file | | fprintf() | Used to write formatted data to a file | | fputc() | Used to write a single character to a file | | fwrite() | Used to write binary/block data to a file |
 
 ## Operators & Expressions (1)
+
 
 1. **Find the output of the following code snippet:** *[49th Special BCS (Computer Science) nipu bhai mcq 847]*  
    ```c

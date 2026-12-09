@@ -1,20 +1,21 @@
 <!-- TOC START -->
-**Table of Contents** — 6 subtopics · 30 questions
+**Table of Contents** — 6 subtopics · 37 questions
 
 MCQ **previous-year questions** for **Object Oriented Programming**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
-- [Inheritance (10)](#inheritance-10)
-- [Polymorphism & Overloading (8)](#polymorphism--overloading-8)
+- [Inheritance (11)](#inheritance-11)
+- [Polymorphism & Overloading (11)](#polymorphism--overloading-11)
 - [Constructors & Destructors (6)](#constructors--destructors-6)
-- [Encapsulation & Access Modifiers (3)](#encapsulation--access-modifiers-3)
-- [OOP Concepts & Principles (2)](#oop-concepts--principles-2)
-- [Abstract Classes (1)](#abstract-classes-1)
+- [Encapsulation & Access Modifiers (4)](#encapsulation--access-modifiers-4)
+- [OOP Concepts & Principles (3)](#oop-concepts--principles-3)
+- [Abstract Classes (2)](#abstract-classes-2)
 
 <!-- TOC END -->
 
 ---
 
-## Inheritance (10)
+## Inheritance (11)
+
 
 
 
@@ -123,7 +124,17 @@ MCQ **previous-year questions** for **Object Oriented Programming**, transcribed
    answer: b — Method overriding  
    explanation: Method Overriding is an OOP concept in which a subclass (child class) provides its own implementation of a method that is already defined in its superclass (parent class). \*\*Example:\*\* ```java class Animal { void sound() { System.out.println("Animal makes sound"); } } class Dog extends Animal { @Override void sound() { System.out.println("Dog barks"); } } ``` Here: - Animal is the superclass. - Dog is the subclass. - Both classes have a method named sound(). - The Dog class overrides the inherited sound() method. Overloading: Same method name but different parameters.
 
-## Polymorphism & Overloading (8)
+11. **OOP stands for** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 861]*  
+   (a) Object Oriented Programming  
+   (b) Open office Protocol  
+   (c) Object Operating Program  
+   (d) Output Oriented Process
+
+   answer: a — Object Oriented Programming  
+   explanation: OOP = Object Oriented Programming. Four common features are: Encapsulation, Inheritance, Polymorphism and Abstraction.
+
+## Polymorphism & Overloading (11)
+
 
 
 
@@ -202,7 +213,35 @@ MCQ **previous-year questions** for **Object Oriented Programming**, transcribed
    answer: b — Operator overloading  
    explanation: Polymorphism in Object-Oriented Programming (OOP) means "one name, many forms." It allows functions or operators to behave differently depending on the context. There are two types of polymorphism: | Type | When it is resolved | Example | |---|---|---| | Compile-time polymorphism | During compilation | Function overloading, Operator overloading | | Run-time polymorphism | Duringprogram execution | Virtual functions, Function overriding, Dynamic binding | \*\*Compile-time Polymorphism\*\* It is determined by the compiler before the program runs. Examples: Function Overloading Operator Overloading \*\*Why other options are incorrect\*\* (a) Virtual function → Run-time polymorphism (b) Function overriding → Run-time polymorphism (c) Dynamic binding → Run-time polymorphism (d) These are resolved during program execution, not compilation.
 
+9. **In Java, which keyword prevents a method from being overridden?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 855]*  
+   (a) const  
+   (b) final  
+   (c) static  
+   (d) synchronized
+
+   answer: b — final  
+   explanation: \*\*final method:\*\* cannot be overridden by a subclass.Attempting to override it causes a compile-time error. \*\*final method can be overloaded:\*\* A final method can be overloaded because overloading uses different parameters. \*\*final constructor:\*\* A constructor cannot be declared final. ▪ final variable → can't reassign ▪ final method → Can inherited but can't override ▪ final class → can't extend
+
+10. **Which of the following offers a higher slope-overload and granular noise?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 859]*  
+   (a) DPCM  
+   (b) DM  
+   (c) APM  
+   (d) PCM
+
+   answer: b — DM  
+   explanation: Delta modulation sends only one bit per sample, so a fast-changing signal outruns the step size (slope overload) and a slowly changing one makes the output hunt around the true value (granular noise). PCM and DPCM, with more bits per sample, suffer far less.
+
+11. **Wrapping data and its related functionality into a single entity is known as** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 868]*  
+   (a) Abstraction  
+   (b) Encapsulation  
+   (c) Polymorphism  
+   (d) Modularity
+
+   answer: b — Encapsulation  
+   explanation: Abstraction: Hides implementation details, not wrapping data and functions. Encapsulation : Combines data and methods into a single unit (class/object). Polymorphism: Allows objects to take many forms, not wrapping. Modularity: Divides program into separate modules, not about wrapping data.
+
 ## Constructors & Destructors (6)
+
 
 
 
@@ -262,7 +301,8 @@ MCQ **previous-year questions** for **Object Oriented Programming**, transcribed
    answer: c — Both IP address of Server & Port number  
    explanation: The client in socket programming must know IP address of Server as it has to use that IP address in order to initialize the socket class constructor. That is how the client requests a connection to the server.
 
-## Encapsulation & Access Modifiers (3)
+## Encapsulation & Access Modifiers (4)
+
 
 
 
@@ -297,7 +337,17 @@ MCQ **previous-year questions** for **Object Oriented Programming**, transcribed
    answer: d — Encapsulation  
    explanation: Encapsulation is a core Object-Oriented Programming (OOP) principle that bundles data (attributes) and the methods (functions) that operate on that data into a single unit, known as a class. It restricts direct access to an object's internal state to prevent unauthorized modification, using access modifiers (private, protected, public) and getter/setter methods to ensure data integrity \*\*Inheritance:\*\* Enables a class to derive properties from another class. Polymorphism: Allows objects to take many forms. \*\*Abstraction:\*\* Hides implementation details but shows essential features. Encapsulation (Correct): Restricts access to object’s data using access modifiers.
 
-## OOP Concepts & Principles (2)
+4. **Which one corresponds to binding data and code together?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 851]*  
+   (a) Polymorphism  
+   (b) Abstraction  
+   (c) Encapsulation  
+   (d) Inheritance
+
+   answer: c — Encapsulation  
+   explanation: \*\*Encapsulation\*\* is the Object-Oriented Programming (OOP) mechanism of wrapping data (variables) and code (methods) together as a single unit (like within a class) and protecting them from outside interference. \*\*Encapsulation\*\* → Data + Code together \*\*Polymorphism\*\* → One interface, many forms \*\*Abstraction\*\* → Hiding unnecessary details \*\*Inheritance\*\* → Acquiring properties of another class
+
+## OOP Concepts & Principles (3)
+
 
 
 
@@ -321,7 +371,17 @@ MCQ **previous-year questions** for **Object Oriented Programming**, transcribed
    answer: b — Objects and Classes  
    explanation: Object-oriented programming is built on objects and the classes that define them, together with the four pillars — encapsulation, inheritance, polymorphism and abstraction. Functions alone describe procedural programming.
 
-## Abstract Classes (1)
+3. **The class in C + + contains:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 859]*  
+   (a) data only  
+   (b) function only  
+   (c) data and function both  
+   (d) None of the above
+
+   answer: c — data and function both  
+   explanation: In Object-Oriented Programming, a class serves as a blueprint for objects. It binds together data members (variables holding the state) and member functions (methods defining the behaviors) into a single unit.
+
+## Abstract Classes (2)
+
 
 
 
@@ -335,3 +395,12 @@ MCQ **previous-year questions** for **Object Oriented Programming**, transcribed
 
    answer: c — An Abstract Method  
    explanation: An abstract method is declared with a signature but no body — the body must be supplied by a subclass that overrides it. A class always has a body, and an interface is a container rather than a single method.
+
+2. **Which one describes a pure virtual function in C++ ?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 855]*  
+   (a) virtual void f() = 0;  
+   (b) virtual void f();  
+   (c) void f() = 0 ;  
+   (d) pure virtual f();
+
+   answer: a — virtual void f() = 0;  
+   explanation: A pure virtual function in C + + is declared using the virtual keyword and ends with = 0 (e.g., virtual void myFunction() = 0;). a class containing at least one pure virtual function becomes an abstract class, so you cannot create its objects directly. It is used to define an interface or contract that derived classes must implement, enabling runtime polymorphism.

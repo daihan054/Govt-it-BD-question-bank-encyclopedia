@@ -1,19 +1,21 @@
 <!-- TOC START -->
-**Table of Contents** — 5 subtopics · 13 questions
+**Table of Contents** — 6 subtopics · 19 questions
 
 MCQ **previous-year questions** for **Algorithm**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
-- [Dynamic Programming & Greedy (5)](#dynamic-programming--greedy-5)
+- [Dynamic Programming & Greedy (6)](#dynamic-programming--greedy-6)
 - [Complexity & Analysis (4)](#complexity--analysis-4)
-- [Sorting Algorithms (2)](#sorting-algorithms-2)
+- [Algorithm Fundamentals & Definition (4)](#algorithm-fundamentals--definition-4)
+- [Sorting Algorithms (3)](#sorting-algorithms-3)
 - [Searching Algorithms (1)](#searching-algorithms-1)
-- [Algorithm Fundamentals & Definition (1)](#algorithm-fundamentals--definition-1)
+- [Graph Algorithms (1)](#graph-algorithms-1)
 
 <!-- TOC END -->
 
 ---
 
-## Dynamic Programming & Greedy (5)
+## Dynamic Programming & Greedy (6)
+
 
 
 
@@ -62,7 +64,17 @@ MCQ **previous-year questions** for **Algorithm**, transcribed from the Nipu bha
    answer: b — problems have optimal substructure and greedy choice property  
    explanation: Greedy algorithms make the locally optimal choice at each step, hoping to reach a global optimum. For a greedy method to guarantee an optimal solution, the problem must have: Optimal substructure: The optimal solution can be constructed from optimal solutions of subproblems. Greedy choice property: A globally optimal solution can be arrived at by making a series of locally optimal choices.
 
+6. **Random search is algorithm.** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 859]*  
+   (a) a greedy  
+   (b) a local optimization  
+   (c) an optimal  
+   (d) a global optimization
+
+   answer: d — a global optimization  
+   explanation: Random search is a derivative-free numerical optimization technique that samples points randomly across the entire search space. Because it explores broadly rather than just checking immediate neighbors (like local search), it can potentially cross barriers and explore the whole domain, making it a global optimization method.
+
 ## Complexity & Analysis (4)
+
 
 
 
@@ -109,7 +121,47 @@ MCQ **previous-year questions** for **Algorithm**, transcribed from the Nipu bha
    answer: d — O(n log n)  
    explanation: \*\*Step 1: Outer loop\*\* Starts at i=1, doubles each time (i=i\\\*2). Runs until i ≤ n. So outer loop complexity = O(log n). \*\*Step 2: Inner loop\*\* Runs from j=1 to n. Number of iterations = n. So inner loop complexity = O(n). \*\*Step 3: Total complexity\*\* Outer loop (O(log n)) × Inner loop (O(n)) = O(n log n).
 
-## Sorting Algorithms (2)
+## Algorithm Fundamentals & Definition (4)
+
+
+1. **The main drawback of hill climbing search is:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 849]*  
+   (a) high memory requirement  
+   (b) Can get stuck in local optima  
+   (c) expands all nodes  
+   (d) Requires heuristic functions
+
+   answer: b — Can get stuck in local optima  
+   explanation: Hill Climbing is a local search algorithm. It continuously moves toward a better neighboring state. \*\*Its main problem is that it can get stuck at:\*\* ▪ Local maximum → better than all neighbors, but not the global best. ▪ Local minimum → in minimization problems. ▪ Plateau → neighboring states have the same value. ▪ Ridge → the best direction may not be directly reachable through neighboring moves.
+
+2. **____ algorithm requires policy.** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 852]*  
+   (a) Supervised learning  
+   (b) Fuzzy logic  
+   (c) Deep learning  
+   (d) Reinforcement learning
+
+   answer: d — Reinforcement learning  
+   explanation: \*\*Reinforcement Learning (RL)\*\* is a type of machine learning where an \*\*agent follows a policy\*\* to decide which action to take in a given state. Reinforcement Learning ↓ Agent → Policy → Action ↓ Reward/Penalty
+
+3. **____ algorithm is best for time-series date.** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 853]*  
+   (a) CNN  
+   (b) RNN  
+   (c) DNN  
+   (d) ANN
+
+   answer: b — RNN  
+   explanation: A recurrent neural network keeps a hidden state that carries information from one time step to the next, so it fits time-series and other sequential data. CNNs are built for grid data such as images.
+
+4. **Which one below is not an Al technique?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 859]*  
+   (a) Gradient descent  
+   (b) Genetic algorithm  
+   (c) Deep learning  
+   (d) Reinforcement learning
+
+   answer: a — Gradient descent  
+   explanation: The book keys gradient descent, treating it as a general optimization method from calculus rather than an AI technique in itself, while genetic algorithms, deep learning and reinforcement learning are AI techniques. (Gradient descent is of course the algorithm that trains most AI models, so this is the key's reasoning rather than a sharp line.)
+
+## Sorting Algorithms (3)
+
 
 
 
@@ -133,7 +185,17 @@ MCQ **previous-year questions** for **Algorithm**, transcribed from the Nipu bha
    answer: d — Quick Sort  
    explanation: Quick Sort, like Merge Sort, is a divide-and-conquer algorithm.
 
+3. **In the worst case, the number of comparisons in the Insertion sort algorithm is:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 856]*  
+   (a) n(n + 1)  
+   (b) n loge n  
+   (c) n(n - 1) / 2  
+   (d) n(n - 1) / 4
+
+   answer: c — n(n - 1) / 2  
+   explanation: In the worst case (a reverse-sorted array) insertion sort compares the i-th element with every element before it, giving 1 + 2 + … + (n−1) = n(n−1)/2 comparisons, that is O(n²).
+
 ## Searching Algorithms (1)
+
 
 1. **The bisection method is used to:** *[49th Special BCS (Computer Science) nipu bhai mcq 835]*  
    (a) Find the eigenvalue of a matrix  
@@ -144,13 +206,13 @@ MCQ **previous-year questions** for **Algorithm**, transcribed from the Nipu bha
    answer: c — find roots of non-linear equations  
    explanation: The Bisection Method is a first numerical method used to find the root of a non-linear equation f(x)=0. It also called Binary Search method.
 
-## Algorithm Fundamentals & Definition (1)
+## Graph Algorithms (1)
 
-1. **The main drawback of hill climbing search is:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 849]*  
-   (a) high memory requirement  
-   (b) Can get stuck in local optima  
-   (c) expands all nodes  
-   (d) Requires heuristic functions
+1. **A Hamiltonian Cycle must visit:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 854]*  
+   (a) all edges once  
+   (b) some vertices  
+   (c) only leaves  
+   (d) All vertices once
 
-   answer: b — Can get stuck in local optima  
-   explanation: Hill Climbing is a local search algorithm. It continuously moves toward a better neighboring state. \*\*Its main problem is that it can get stuck at:\*\* ▪ Local maximum → better than all neighbors, but not the global best. ▪ Local minimum → in minimization problems. ▪ Plateau → neighboring states have the same value. ▪ Ridge → the best direction may not be directly reachable through neighboring moves.
+   answer: d — All vertices once  
+   explanation: A Hamiltonian cycle passes through every vertex of the graph exactly once and returns to the start. The circuit that uses every edge exactly once is the Eulerian one.

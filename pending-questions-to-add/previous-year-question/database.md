@@ -1,17 +1,17 @@
 <!-- TOC START -->
-**Table of Contents** — 11 subtopics · 97 questions
+**Table of Contents** — 11 subtopics · 108 questions
 
 MCQ **previous-year questions** for **Database**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
-- [SQL Commands & Queries (25)](#sql-commands--queries-25)
-- [Transaction Management & ACID (19)](#transaction-management--acid-19)
-- [DBMS Concepts & Architecture (12)](#dbms-concepts--architecture-12)
-- [Keys in DBMS (11)](#keys-in-dbms-11)
+- [SQL Commands & Queries (29)](#sql-commands--queries-29)
+- [Transaction Management & ACID (21)](#transaction-management--acid-21)
+- [DBMS Concepts & Architecture (13)](#dbms-concepts--architecture-13)
+- [Keys in DBMS (13)](#keys-in-dbms-13)
 - [Normalization (10)](#normalization-10)
 - [Relational Model & Terminology (8)](#relational-model--terminology-8)
-- [Indexing & Query Optimization (4)](#indexing--query-optimization-4)
+- [Indexing & Query Optimization (5)](#indexing--query-optimization-5)
 - [SQL Joins (3)](#sql-joins-3)
-- [PL/SQL & Triggers (2)](#plsql--triggers-2)
+- [PL/SQL & Triggers (3)](#plsql--triggers-3)
 - [Concurrency Control & Locking (2)](#concurrency-control--locking-2)
 - [ER Diagram & Data Modeling (1)](#er-diagram--data-modeling-1)
 
@@ -19,7 +19,8 @@ MCQ **previous-year questions** for **Database**, transcribed from the Nipu bhai
 
 ---
 
-## SQL Commands & Queries (25)
+## SQL Commands & Queries (29)
+
 
 
 
@@ -266,7 +267,44 @@ MCQ **previous-year questions** for **Database**, transcribed from the Nipu bhai
    answer: c — Store passwords using salted hashing  
    explanation: The best method to protect passwords in a database is salted hashing using a slow, secure hashing algorithm. A salt is added to the hashing process to force their uniqueness, increase their complexity without increasing user requirements, and mitigate password attacks like hash tables.
 
-## Transaction Management & ACID (19)
+26. **Which one of the following is not a command/keyword in SQL?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 858]*  
+   (a) REMOVE  
+   (b) ORDER BY  
+   (c) SELECT  
+   (d) WHERE
+
+   answer: a — REMOVE  
+   explanation: \*\*REMOVE\*\* → Not an SQL command SQL uses \*\*DELETE\*\* to remove records, not \*\*REMOVE.\*\*
+
+27. **Which concept ensures that a sender cannot deny having sent a message?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 863]*  
+   (a) Confidentiality  
+   (b) Integrity  
+   (c) Non-repudiation  
+   (d) Availability
+
+   answer: c — Non-repudiation  
+   explanation: \*\*Confidentiality:\*\* Ensures data is accessible only to authorized users. Integrity: Ensures data is not altered during transmission. \*\*Non-repudiation (Correct):\*\* Ensures sender cannot deny sending the message. Availability: Ensures systems and data are accessible when needed.
+
+28. **After groups have been established, SQL applies predicates in the clause, allowing aggregate functions to be used.** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 867]*  
+   (a) Having  
+   (b) Where  
+   (c) With  
+   (d) Select
+
+   answer: a — Having  
+   explanation: In SQL, the HAVING clause is used to apply conditions to groups of data after the GROUP BY clause. It allows the use of aggregate functions such as SUM, COUNT, AVG, MAX and MIN to filter grouped results. See the following table find the department where average salary more then 45000. | Department | Salary | |---|---| | IT | 50000 | | IT | 60000 | | HR | 40000 | | HR | 45000 | \*\*SQL:\*\* ```sql SELECT Department, AVG(Salary) FROM Employee GROUP BY Department HAVING AVG(Salary) > 45000; ``` \*\*Result:\*\* IT
+
+29. **Which command is used to remove a table?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 870]*  
+   (a) DELETE  
+   (b) DROP  
+   (c) REMOVE  
+   (d) Truncate
+
+   answer: b — DROP  
+   explanation: DROP command is used to completely remove a table from the database. Truncate Removes all rows but keeps the table structure
+
+## Transaction Management & ACID (21)
+
 
 
 
@@ -450,7 +488,26 @@ MCQ **previous-year questions** for **Database**, transcribed from the Nipu bhai
    answer: c — reading uncommitted data  
    explanation: In database systems, a cascadeless schedule ensures that a transaction can only read data that has already been committed by the transaction that modified it. Because transactions never read uncommitted data, the failure and rollback (abort) of one transaction will never force other transactions to roll back in a "cascading" chain reaction.
 
-## DBMS Concepts & Architecture (12)
+20. **Write-ahead logging requires:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 853]*  
+   (a) Data first, log later  
+   (b) No redo phase  
+   (c) log record flushed before data page  
+   (d) None of the above
+
+   answer: c — log record flushed before data page  
+   explanation: Write-ahead logging requires the log record of a change to reach stable storage before the modified data page is written. That ordering is what lets the system redo or undo the change after a crash.
+
+21. **What does ACID stand for in database transactions?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 866]*  
+   (a) All Columns in Database  
+   (b) Atomicity, Consistency, Isolation, Durability  
+   (c) Automated Commit in Database  
+   (d) Association of Conditions in Data
+
+   answer: b — Atomicity, Consistency, Isolation, Durability  
+   explanation: ACID stands for Atomicity, Consistency, Isolation and Durability — the four guarantees a database transaction must satisfy.
+
+## DBMS Concepts & Architecture (13)
+
 
 
 
@@ -567,7 +624,17 @@ MCQ **previous-year questions** for **Database**, transcribed from the Nipu bhai
    answer: d — independence  
    explanation: Data independence is the ability to modify a schema definition in a level without affecting the next higher level. This DBMS concept ensures changes to physical storage or logical structure (such as adding/removing attributes) do not disrupt user applications or external views. \*\*Binding:\*\* Assigns values or types to variables. Abstraction: Hides unnecessary details. \*\*Mapping:\*\* Connects schemas at different levels. \*\*Independence (Correct):\*\* Modify schema without affecting higher levels.
 
-## Keys in DBMS (11)
+13. **Which of the following effectively mitigates "Social Engineering" attacks?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 864]*  
+   (a) Installing a stronger firewall  
+   (b) Regular security awareness training for employees  
+   (c) Increasing the complexity of database passwords  
+   (d) Upgrading the server RAM
+
+   answer: b — Regular security awareness training for employees  
+   explanation: Training mitigates social engineering. Social engineering meAns: Tricking people into giving information or doing something they shouldn't. The attacker attacks the person, not necessarily the computer. Regular security awareness training mitigates social engineering
+
+## Keys in DBMS (13)
+
 
 
 
@@ -676,7 +743,26 @@ MCQ **previous-year questions** for **Database**, transcribed from the Nipu bhai
    answer: b — Uniquely identifies each row  
    explanation: A Primary Key is a specific column (or set of columns) in a database table that ensures every record is unique. By definition, it cannot contain NULL values, because you can't identify something that is "nothing" or unknown. It also cannot have duplicates; every entry in that column must be one-of-a-kind, like a Fingerprint or a National ID number.
 
+12. **In a hospital, a patient file stores name, disease, date of admission, room number, bed number, as information. Which should be the primary key in this case?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 853]*  
+   (a) Name  
+   (b) Date of admission  
+   (c) Disease  
+   (d) None of the above
+
+   answer: d — None of the above  
+   explanation: A primary key must uniquely identify each patient record. Given attributes: ▪ Name → Two patients can have the same name ▪ Date of admission → Multiple patients can be admitted on the same date ▪ Disease → Many patients can have the same disease Therefore, none of these can reliably serve as a primary key.
+
+13. **Which key is known as the minimal super key?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 856]*  
+   (a) Primary key  
+   (b) Secondary key  
+   (c) Foreign key  
+   (d) Candidate key
+
+   answer: d — Candidate key  
+   explanation: A candidate key is a minimal super key — it identifies a row uniquely and no attribute can be removed from it without losing that property. The primary key is just the candidate key the designer chooses.
+
 ## Normalization (10)
+
 
 
 
@@ -780,6 +866,7 @@ MCQ **previous-year questions** for **Database**, transcribed from the Nipu bhai
 
 
 
+
 1. **Consider a relation STUDENT with the following structure:** *[nipu bhai mcq 737]*  
    | Roll_No | Name | Department | CGPA |
    |---|---|---|---|
@@ -864,7 +951,8 @@ MCQ **previous-year questions** for **Database**, transcribed from the Nipu bhai
    answer: d — domain.  
    explanation: The set of all permitted values for an attribute is its domain — for example the domain of a “grade” column might be {A, B, C, D, F}. An attribute is the column itself, a tuple is a row, and degree is the number of attributes.
 
-## Indexing & Query Optimization (4)
+## Indexing & Query Optimization (5)
+
 
 
 
@@ -920,7 +1008,17 @@ MCQ **previous-year questions** for **Database**, transcribed from the Nipu bhai
    answer: c — To boost the speed of data retrieval operations  
    explanation: Indexing is a very useful technique that helps optimizing the search time in database queries. Indexing improves the query speed, optimized data sorting.
 
+5. **What data structure is often results in a time-space tradeoff by using extra memory to speed up operations?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 865]*  
+   (a) Arrays  
+   (b) Hash tables  
+   (c) Stacks  
+   (d) Queues
+
+   answer: b — Hash tables  
+   explanation: Hash tables use extra memory for an underlying array and hash calculations to reduce search, insertion, and deletion times down to an average of O(1) constant time. \*\*Examples of other similar tradeoffs:\*\* ▪ B-Trees/Indexing Trees: Use extra memory pointers and node structures to speed up database and disk searches. ▪ Memoization: Store previously computed results in memory to avoid repeating expensive calculations.
+
 ## SQL Joins (3)
+
 
 
 
@@ -954,7 +1052,8 @@ MCQ **previous-year questions** for **Database**, transcribed from the Nipu bhai
    answer: d — Combination of projection and Cartesian product  
    explanation: A natural join is built from simpler operations: take the Cartesian product, keep only the rows where the common attributes are equal (selection), then remove the duplicate copy of those common columns (projection). The book's key points at the projection-plus-product wording; the selection step is part of it too.
 
-## PL/SQL & Triggers (2)
+## PL/SQL & Triggers (3)
+
 
 
 
@@ -981,7 +1080,17 @@ MCQ **previous-year questions** for **Database**, transcribed from the Nipu bhai
    answer: b — Password spraying  
    explanation: Password spraying tries a small number of commonly used passwords against a large number of different user accounts. Attackers use this method to stay below account lockout thresholds, which usually trigger after several failed attempts on a single account. Example: An attacker tries Welcome123 against 500 employee accounts instead of trying hundreds of passwords against one account.
 
+3. **In the Model-View-Controller (MVC) architecture used in web applications, which component is responsible for handling HTTP requests such as GET and POST?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 868]*  
+   (a) Model  
+   (b) View  
+   (c) Controller  
+   (d) Both Model and View
+
+   answer: c — Controller  
+   explanation: MVC (Model–View–Controller) is a software design pattern that divides a web application into three main components: | Component | Responsibility | |---|---| | Model | Handles data and database logic | | View | Manages the user interface (UI) | | Controller | Handles user requests and application flow | \*\*The Controller is responsible for:\*\* - Handling HTTP requests such as GET, POST, PUT, and DELETE - Processing user input - Calling the appropriate business logic - Managing communication between the Model and the View In simple terms, the Controller acts as an intermediary that receives user requests, interacts with the Model to process data, and then returns the result through the View.
+
 ## Concurrency Control & Locking (2)
+
 
 
 
@@ -1005,6 +1114,7 @@ MCQ **previous-year questions** for **Database**, transcribed from the Nipu bhai
    explanation: The Two-Phase Locking (2PL) Protocol consists of two phases: i. Growing Phase: A transaction can acquire locks but cannot release any locks. ii. Shrinking Phase: A transaction can release locks but cannot acquire any new locks.
 
 ## ER Diagram & Data Modeling (1)
+
 
 
 

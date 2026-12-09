@@ -1,16 +1,17 @@
 <!-- TOC START -->
-**Table of Contents** — 2 subtopics · 6 questions
+**Table of Contents** — 2 subtopics · 7 questions
 
 MCQ **previous-year questions** for **Cloud Computing**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
-- [Containers & Virtualization (3)](#containers--virtualization-3)
+- [Containers & Virtualization (4)](#containers--virtualization-4)
 - [Cloud Service Models (3)](#cloud-service-models-3)
 
 <!-- TOC END -->
 
 ---
 
-## Containers & Virtualization (3)
+## Containers & Virtualization (4)
+
 
 
 
@@ -41,7 +42,17 @@ MCQ **previous-year questions** for **Cloud Computing**, transcribed from the Ni
    answer: b — Git  
    explanation: a Docker → Application-কে containerize ও run করতে ব্যবহৃত হয়। (b) Git → Source code-এর version control ও change tracking করতে ব্যবহৃত হয়। (c) Jenkins → CI/CD automation এবং build/deployment-এর জন্য ব্যবহৃত হয়। (d) Eclipse → IDE, মূলত programming/code development-এর জন্য ব্যবহৃত হয়।
 
+4. **Which tool is used for version control?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 862]*  
+   (a) Git  
+   (b) Jenkins  
+   (c) Docker  
+   (d) Maven
+
+   answer: a — Git  
+   explanation: Git : Tool used to track changes in source code and manage versions. Jenkins: Used for continuous integration and automation. Docker: Used to create and run applications in containers. Maven: Used for project build and dependency management
+
 ## Cloud Service Models (3)
+
 
 
 1. **Renting virtual machines, storage, OS and applications yourself is: and networks while managing the OS and applications yourself is:** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 774]*  

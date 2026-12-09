@@ -1,20 +1,22 @@
 <!-- TOC START -->
-**Table of Contents** — 6 subtopics · 51 questions
+**Table of Contents** — 7 subtopics · 63 questions
 
 MCQ **previous-year questions** for **Data Structure**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
-- [Tree & Binary Search Tree (14)](#tree--binary-search-tree-14)
-- [Stack & Queue (13)](#stack--queue-13)
-- [Graphs & Graph Theory (11)](#graphs--graph-theory-11)
-- [Priority Queue & Heap (5)](#priority-queue--heap-5)
+- [Tree & Binary Search Tree (17)](#tree--binary-search-tree-17)
+- [Stack & Queue (14)](#stack--queue-14)
+- [Graphs & Graph Theory (14)](#graphs--graph-theory-14)
+- [Data Structure Basics (7)](#data-structure-basics-7)
+- [Priority Queue & Heap (6)](#priority-queue--heap-6)
 - [Linked List (4)](#linked-list-4)
-- [Data Structure Basics (4)](#data-structure-basics-4)
+- [Hashing & Hash Tables (1)](#hashing--hash-tables-1)
 
 <!-- TOC END -->
 
 ---
 
-## Tree & Binary Search Tree (14)
+## Tree & Binary Search Tree (17)
+
 
 
 
@@ -154,7 +156,35 @@ MCQ **previous-year questions** for **Data Structure**, transcribed from the Nip
    answer: c — Inorder  
    explanation: Inorder traversal of a Binary Search Tree (BST) visits elements in ascending sorted order.
 
-## Stack & Queue (13)
+15. **A tree with K leaves has at least** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 855]*  
+   (a) K  
+   (b) K – 1  
+   (c) K + 1  
+   (d) 2K
+
+   answer: c — K + 1  
+   explanation: Each leaf needs at least one internal vertex to attach to, so a tree with K leaves has at least K + 1 vertices in all (for K ≥ 2) — the K leaves plus one internal vertex joining them.
+
+16. **Which case a suffix tree is useful for?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 855]*  
+   (a) Fast string search  
+   (b) Minimum out  
+   (c) Sorting numbers  
+   (d) Graph coloring
+
+   answer: a — Fast string search  
+   explanation: A suffix tree stores every suffix of a string, so after it is built a pattern can be found in time proportional to the pattern's length. That makes it the structure for fast string searching and for substring problems.
+
+17. **_____ method is often used to prove lower bounds in sorting.** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 858]*  
+   (a) Recursion tree  
+   (b) Master theorem  
+   (c) Decision tree  
+   (d) Dynamic programming
+
+   answer: c — Decision tree  
+   explanation: The decision tree (comparison tree) model is used to prove the Ω(n log n) lower bound for comparison sorting: a tree with n! leaves must have height at least log₂(n!) ≈ n log₂ n.
+
+## Stack & Queue (14)
+
 
 
 
@@ -279,7 +309,17 @@ MCQ **previous-year questions** for **Data Structure**, transcribed from the Nip
    answer: b — Queue  
    explanation: BFS uses a queue (FIFO) to visit nodes level by level.
 
-## Graphs & Graph Theory (11)
+14. **The data structure required to check whether an expression contains a balanced parenthesis is?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 865]*  
+   (a) Stack  
+   (b) Queue  
+   (c) Tree  
+   (d) Array
+
+   answer: a — Stack  
+   explanation: Stack : Push opening brackets and pop on closing brackets to check balance. Queue: Follows FIFO, not suitable for matching pairs. Tree: Used for hierarchical data, not for parentheses checking. Array: Can store elements, but does not efficiently handle nested matching.
+
+## Graphs & Graph Theory (14)
+
 
 
 
@@ -385,7 +425,108 @@ MCQ **previous-year questions** for **Data Structure**, transcribed from the Nip
    answer: b — v = e + 1  
    explanation: We Know, a connected acyclic graph number of edges e = v - 1 so, v=e + 1; Connected means → every vertex is reachable from every other vertex. Acyclic means → it has no cycle. We Know, a connected acyclic graph number of edges e = v - 1 so, vertices v = e + 1;
 
-## Priority Queue & Heap (5)
+12. **The number of edges in a complete bipartite graph, $K_{mn}$ is:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 853]*  
+   (a) mn  
+   (b) m + n  
+   (c) $m^2 + n^2$  
+   (d) m! n!
+
+   answer: a — mn  
+   explanation: A complete bipartite graph Km,n K_{m,n} has two sets of vertices: ▪ First set → \*\*m vertices\*\* ▪ Second set → \*\*n vertices\*\* Every vertex in the first set is connected to \*\*every vertex in the second set.\*\* Therefore, Number of edges, $K_{mn}$ = mn
+
+13. **The characteristic polynomial of adjacency matrix is used to study:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 854]*  
+   (a) chromatic number directly  
+   (b) Graph spectra  
+   (c) connectivity only  
+   (d) planarity
+
+   answer: b — Graph spectra  
+   explanation: The characteristic polynomial of the adjacency matrix gives its eigenvalues, and the set of those eigenvalues is the graph spectrum — the subject of spectral graph theory.
+
+14. **A simple connected planar graph with V >= 3 vertices, E edges and F faces satisfies:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 854]*  
+   (a) E \<= 3V - 6  
+   (b) E >= 3V  
+   (c) V + E = F  
+   (d) F \<= V − 2
+
+   answer: a — E \<= 3V - 6  
+   explanation: For a simple connected planar graph with V ≥ 3, Euler's formula V − E + F = 2 together with the fact that every face is bounded by at least three edges gives E ≤ 3V − 6. That is why K5, with V = 5 and E = 10 > 9, cannot be planar.
+
+## Data Structure Basics (7)
+
+
+
+
+
+
+
+1. **Merge Sort is generally stable, while standard Quick Sort is generally not stable.** *[nipu bhai mcq 735]*  
+   Which of the following options is correct? [nipu bhai mcq 735]
+
+   (a) 1, 2 and 3 only  
+   (b) 1, 2, 3 and 5 only  
+   (c) 2, 3 and 4 only  
+   (d) 1, 2, 3, 4 and 5
+
+   answer: b — 1, 2, 3 and 5 only  
+   explanation: 1 → True: Merge Sort = O(n log n) worst case. 2 → True: Poor pivot selection can make Quick Sort O(n²). 3 → True: Already sorted input gives Insertion Sort O(n). 4 → False: Selection Sort is O(n²), not O(n log n). 5 → True: Merge Sort is stable; standard Quick Sort is generally unstable. 24. An array contains n elements. Consider the following statements: 1. Binary Search requires the array to be sorted. 2. The worst-case time complexity of Binary Search is O(log n).
+
+2. **Consider a sorted array containing 1024 elements. Approximately how many comparisons are required in the worst case for binary search?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 776]*  
+   (a) 10  
+   (b) 32  
+   (c) 512  
+   (d) 1024
+
+   answer: a — 10  
+   explanation: Binary Search has time complexity O(logn) Given, n = 1024 so, log₂(1024) = 10
+
+3. **__________sort uses a divide and conquer approach.** *[49th Special BCS (Computer Science) nipu bhai mcq 842]*  
+   (a) Insertion  
+   (b) Quick  
+   (c) Bubble  
+   (d) Selection
+
+   answer: b — Quick  
+   explanation: Quick sort uses a divide and conquer approach: 1\. Divide: Pick a pivot and partition the array into elements less than and greater than the pivot. 2\. Conquer: Recursively sort the two partitions. 3\. Combine: Merge partitions (implicitly done as arrays are sorted in place).
+
+4. **Which one is correct to declare & initialize array in C?** *[49th Special BCS (Computer Science) nipu bhai mcq 842]*  
+   (a) int arr(5) = {1,2,3,4,5};  
+   (b) int arr[5] = {1,2,3,4,5};  
+   (c) int arr() = 1,2,3,4,5;  
+   (d) Array arr(5) = {1,2,3,4,5};
+
+   answer: b — int arr[5] = {1,2,3,4,5};  
+   explanation: In C an array is declared with square brackets and initialised with a brace-enclosed list: `int arr[5] = {1,2,3,4,5};`. Round brackets are for function calls, and the list must be inside braces.
+
+5. **How will you declare an array (Arr) of four pointers to float?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 851]*  
+   (a) float Arr[4];  
+   (b) (float) Arr[4];  
+   (c) float \\*Arr[4];  
+   (d) Ptr (float) Arr[4];
+
+   answer: c — float \\*Arr[4];  
+   explanation: Due to operator precedence, array subscript brackets `[]` bind tighter than the pointer dereference operator `\*`. Therefore, `float \*Arr[4];` declares `Arr` as an array of 4 elements, where each element is a pointer to a `float`. ```c float \*Arr[4]; ``` This means: - Arr → an \*\*array\*\* - [4] → contains \*\*4 elements\*\* - \\* → each element is a \*\*pointer\*\* - float → each pointer points to a \*\*float\*\* So: Arr[0] → float pointer Arr[1] → float pointer Arr[2] → float pointer Arr[3] → float pointer \*\*Remember:\*\* ```c float Arr[4]; → Array of 4 floats float \*Arr[4]; → Array of 4 pointers to float float (\*Arr)[4]; → Pointer to an array of 4 floats ```
+
+6. **A programmable logic array is mainly used for:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 852]*  
+   (a) Custom sequential circuits  
+   (b) Memory  
+   (c) Custom combinational circuits  
+   (d) Fixed logic
+
+   answer: c — Custom combinational circuits  
+   explanation: A PLA consists of programmable AND gates followed by programmable OR gates. Because it lacks feedback paths or memory storage elements (like flip-flops), it is specifically designed to implement customized sum-of-products combinational logic functions. \*\*A PLA contains:\*\* ▪ Programmable AND array ▪ Programmable OR array
+
+7. **Which dynamic programming approach starts solving from the smallest sub problems?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 866]*  
+   (a) Greedy approach  
+   (b) Recursive approach  
+   (c) Top-down approach  
+   (d) Bottom-up approach
+
+   answer: d — Bottom-up approach  
+   explanation: Bottom-up starts from smallest subproblems. (a) Greedy makes the best choice at each step. (b) In DP recursion is commonly used for Top-down approach. (c) Top-down starts with the big problem and breaks it into smaller problems. (d) Bottom-up starts from the smallest/simple problems and gradually builds the answer to the bigger problem.
+
+## Priority Queue & Heap (6)
+
 
 
 
@@ -437,7 +578,17 @@ MCQ **previous-year questions** for **Data Structure**, transcribed from the Nip
    answer: c — Accessing an arbitrary element is an O(n) operation  
    explanation: Min-Heap property: In a min-Heap, the smallest element is always at the root (not anywhere in the heap). So (a) is incorrect. \*\*Heap vs. BST:\*\* A heap is a complete binary tree but not a binary search tree. In a BST, left \\< root \\< right, but heaps only enforce parent ≤ children. So (b) is incorrect. If we want to find a specific element, we may need to search the entire heap, which takes O(n) time. Largest element in min-Heap: The largest element is not at the root; it could be anywhere among the leaves. So (d) is incorrect.
 
+6. **Which sorting algorithm below is not comparison based?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 859]*  
+   (a) Merge sort  
+   (b) Heap sort  
+   (c) Counting sort  
+   (d) Quick sort
+
+   answer: c — Counting sort  
+   explanation: Counting Sort is not comparison-based. It sorts elements by counting the frequency of each value rather than comparing elements. \*\*Non-comparison sorting:\*\* Counting Sort, Radix Sort, Bucket Sort.
+
 ## Linked List (4)
+
 
 
 
@@ -480,47 +631,13 @@ MCQ **previous-year questions** for **Data Structure**, transcribed from the Nip
    answer: a — O(1)  
    explanation: It is also called head insertion. newNode ⇒ next = head; head = newNode; It takes constant time O(1), because we don’t need to travel through the list.
 
-## Data Structure Basics (4)
+## Hashing & Hash Tables (1)
 
+1. **The average search time for a hash table using separate chaining with a load factor α is:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 856]*  
+   (a) O (1 + α)  
+   (b) O (α2)  
+   (c) O (log α)  
+   (d) O (α)
 
-
-
-
-
-1. **Merge Sort is generally stable, while standard Quick Sort is generally not stable.** *[nipu bhai mcq 735]*  
-   Which of the following options is correct? [nipu bhai mcq 735]
-
-   (a) 1, 2 and 3 only  
-   (b) 1, 2, 3 and 5 only  
-   (c) 2, 3 and 4 only  
-   (d) 1, 2, 3, 4 and 5
-
-   answer: b — 1, 2, 3 and 5 only  
-   explanation: 1 → True: Merge Sort = O(n log n) worst case. 2 → True: Poor pivot selection can make Quick Sort O(n²). 3 → True: Already sorted input gives Insertion Sort O(n). 4 → False: Selection Sort is O(n²), not O(n log n). 5 → True: Merge Sort is stable; standard Quick Sort is generally unstable. 24. An array contains n elements. Consider the following statements: 1. Binary Search requires the array to be sorted. 2. The worst-case time complexity of Binary Search is O(log n).
-
-2. **Consider a sorted array containing 1024 elements. Approximately how many comparisons are required in the worst case for binary search?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 776]*  
-   (a) 10  
-   (b) 32  
-   (c) 512  
-   (d) 1024
-
-   answer: a — 10  
-   explanation: Binary Search has time complexity O(logn) Given, n = 1024 so, log₂(1024) = 10
-
-3. **__________sort uses a divide and conquer approach.** *[49th Special BCS (Computer Science) nipu bhai mcq 842]*  
-   (a) Insertion  
-   (b) Quick  
-   (c) Bubble  
-   (d) Selection
-
-   answer: b — Quick  
-   explanation: Quick sort uses a divide and conquer approach: 1\. Divide: Pick a pivot and partition the array into elements less than and greater than the pivot. 2\. Conquer: Recursively sort the two partitions. 3\. Combine: Merge partitions (implicitly done as arrays are sorted in place).
-
-4. **Which one is correct to declare & initialize array in C?** *[49th Special BCS (Computer Science) nipu bhai mcq 842]*  
-   (a) int arr(5) = {1,2,3,4,5};  
-   (b) int arr[5] = {1,2,3,4,5};  
-   (c) int arr() = 1,2,3,4,5;  
-   (d) Array arr(5) = {1,2,3,4,5};
-
-   answer: b — int arr[5] = {1,2,3,4,5};  
-   explanation: In C an array is declared with square brackets and initialised with a brace-enclosed list: `int arr[5] = {1,2,3,4,5};`. Round brackets are for function calls, and the list must be inside braces.
+   answer: a — O (1 + α)  
+   explanation: With separate chaining the expected chain length is the load factor α, so an average search costs one hash computation plus a walk of α entries — O(1 + α).
