@@ -1,27 +1,28 @@
 <!-- TOC START -->
-**Table of Contents** — 13 subtopics · 312 questions
+**Table of Contents** — 13 subtopics · 320 questions
 
 MCQ **practice questions** for **Database** — questions and options only. These came from no real exam, so they are kept out of `all-previous-year-question/mcq/` and are never counted in the previous-year count reports.
 
-- [SQL Commands & Queries (48)](#sql-commands--queries-48)
+- [SQL Commands & Queries (50)](#sql-commands--queries-50)
 - [DBMS Concepts & Architecture (43)](#dbms-concepts--architecture-43)
 - [Model Test: BB AD (ICT) Exam Two — Database Management (40)](#model-test-bb-ad-ict-exam-two--database-management-40)
-- [Normalization (36)](#normalization-36)
-- [Keys in DBMS (31)](#keys-in-dbms-31)
-- [Relational Model & Terminology (29)](#relational-model--terminology-29)
+- [Normalization (37)](#normalization-37)
+- [Keys in DBMS (33)](#keys-in-dbms-33)
+- [Relational Model & Terminology (30)](#relational-model--terminology-30)
+- [Concurrency Control & Locking (26)](#concurrency-control--locking-26)
 - [ER Diagram & Data Modeling (25)](#er-diagram--data-modeling-25)
-- [Concurrency Control & Locking (25)](#concurrency-control--locking-25)
 - [Transaction Management & ACID (12)](#transaction-management--acid-12)
 - [SQL Joins (8)](#sql-joins-8)
 - [PL/SQL & Triggers (7)](#plsql--triggers-7)
-- [Indexing & Query Optimization (5)](#indexing--query-optimization-5)
+- [Indexing & Query Optimization (6)](#indexing--query-optimization-6)
 - [Data Warehousing & Data Mining (3)](#data-warehousing--data-mining-3)
 
 <!-- TOC END -->
 
 ---
 
-## SQL Commands & Queries (48)
+## SQL Commands & Queries (50)
+
 
 1. **The database language that allows you to access or maintain data in a database** *[nipu bhai mcq 346]*  
    (a) DCL  
@@ -315,7 +316,20 @@ MCQ **practice questions** for **Database** — questions and options only. Thes
    (c) TRUNCATE  
    (d) ALTER
 
+49. **Table emp has rows (A,CSE), (B,CSE), (C,EEE), (D,ICT), (E,ICT), (F,ICT). How many rows does SELECT dept, COUNT(\*) FROM emp GROUP BY dept HAVING COUNT(\*) > 1; return?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) 6  
+   (b) 1  
+   (c) 2  
+   (d) 3
+
+50. **Which SQL clause is evaluated first when a query is executed?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) ORDER BY  
+   (b) FROM  
+   (c) SELECT  
+   (d) WHERE
+
 ## DBMS Concepts & Architecture (43)
+
 
 1. **What is the primary difference between a file system and a DBMS in terms of data organization?** *[nipu bhai mcq 324]*  
    (a) File systems primarily manage data in a hierarchical structure of files and directories, while DBMSs manage structured data with defined relationships.  
@@ -577,6 +591,7 @@ MCQ **practice questions** for **Database** — questions and options only. Thes
 
 ## Model Test: BB AD (ICT) Exam Two — Database Management (40)
 
+
 1. **What is the primary function of a Database Management System (DBMS)?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [nipu bhai mcq 368], [nipu bhai mcq clouditorg exam]*  
    (a) Managing software installation  
    (b) Data processing  
@@ -817,7 +832,8 @@ MCQ **practice questions** for **Database** — questions and options only. Thes
    (c) NUMERIC  
    (d) VARCHAR
 
-## Normalization (36)
+## Normalization (37)
+
 
 1. **Which normal form is considered adequate for relational database design?** *[nipu bhai mcq 340]*  
    (a) 2 NF  
@@ -1040,7 +1056,14 @@ MCQ **practice questions** for **Database** — questions and options only. Thes
    (c) Primary keys  
    (d) Multivalued attributes
 
-## Keys in DBMS (31)
+37. **R(A,B,C) has the FDs AB→C and C→B. The highest normal form of R is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) 3NF  
+   (b) 1NF  
+   (c) BCNF  
+   (d) 2NF
+
+## Keys in DBMS (33)
+
 
 1. **In airline reservation system, the entities are date, flight number, place of departure, destination, type of plane and seats available. The primary key is** *[nipu bhai mcq 330]*  
    (a) Flight number  
@@ -1242,7 +1265,20 @@ MCQ **practice questions** for **Database** — questions and options only. Thes
    (c) Primary key  
    (d) Foreign key
 
-## Relational Model & Terminology (29)
+32. **R(A,B,C,D) has the FDs AB→C, C→D and D→A. How many candidate keys does R have?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) 3  
+   (b) 4  
+   (c) 2  
+   (d) 1
+
+33. **R(A,B,C) has candidate keys A and BC. How many superkeys does R have?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) 6  
+   (b) 7  
+   (c) 5  
+   (d) 4
+
+## Relational Model & Terminology (30)
+
 
 1. **The set of permitted values for each attribute is called its** *[nipu bhai mcq 329]*  
    (a) Attribute set  
@@ -1422,171 +1458,14 @@ MCQ **practice questions** for **Database** — questions and options only. Thes
    (c) Column  
    (d) All of the above
 
-## ER Diagram & Data Modeling (25)
+30. **R has 12 tuples and 3 attributes; S has 5 tuples and 4 attributes. R × S (Cartesian product) has** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) 60 tuples and 7 attributes  
+   (b) 17 tuples and 7 attributes  
+   (c) 60 tuples and 12 attributes  
+   (d) 17 tuples and 12 attributes
 
-1. **A data model is a collection of conceptual tools for describing** *[nipu bhai mcq 329]*  
-   (a) Data and data relationships.  
-   (b) Data semantics and consistency constraints.  
-   (c) Data, data relationship, data semantics and consistency constraints.  
-   (d) None of the above
+## Concurrency Control & Locking (26)
 
-2. **Choose the incorrect statements: 1. In network model, data is represented by a collection of records, and relationship among data are represented by links. 2. In hierarchical model, data and relationships among data are represented by records and links respectively. 3. In hierarchical model, the records are organized as a collection of arbitrary graphs. 4. In network model, the records are organized as a collection of trees.** *[nipu bhai mcq 329]*  
-   (a) 1 and 3 only  
-   (b) 2 and 3 only  
-   (c) 3 and 4 only  
-   (d) All are correct
-
-3. **Choose the correct statement:** *[nipu bhai mcq 329]*  
-   (a) Network models are complicated by physical keys, but the relational model is faster because it uses logical keys.  
-   (b) Network models are complicated by logical keys, but the relational model is faster because it uses physical keys.  
-   (c) Network model are complicated by logical keys, but the relational model is slower because it uses physical keys.  
-   (d) Network model are complicated by physical keys, but the relational model is slower because it uses logical keys.
-
-4. **The data in the database at particular moment of time is called** *[nipu bhai mcq 335]*  
-   (a) Specialization  
-   (b) snapshot  
-   (c) intension  
-   (d) extension
-
-5. **E-R modeling technique is a** *[nipu bhai mcq 335]*  
-   (a) Top-down approach  
-   (b) Bottom-up approach  
-   (c) Left-right approach  
-   (d) Both top-down and bottom-up
-
-6. **In an E-R diagram ellipses represent** *[nipu bhai mcq 335]*  
-   (a) Entity sets  
-   (b) Relationship among entity sets  
-   (c) Attributes  
-   (d) Link between attributes and entity sets
-
-7. **Generally speaking, for a weak entity set to be meaningful it must be part of a** *[nipu bhai mcq 335]*  
-   (a) One-to-one relationship  
-   (b) One-to-many relationship  
-   (c) Many-to-many relationship  
-   (d) None of the above
-
-8. **Consider an entity set employee that records information about all the employees of a bank. We may have a relationship set works-for, that is modeled by ordered pair of employee entities. The employee set is then a ——.** *[nipu bhai mcq 336]*  
-   (a) Normal entity set  
-   (b) Recursive entity set  
-   (c) Multivalued entity set  
-   (d) None of the above
-
-9. **Which of the following statements is FALSE about weak entity set?** *[nipu bhai mcq 336]*  
-   (a) Weak entities can be deleted automatically when their strong entity is deleted.  
-   (b) Weak entity set avoids the data duplication and consequent possible inconsistencies caused by duplicating the key of the strong entity.  
-   (c) A weak entity set has no primary keys unless attributes of the strong entity set on which it depends are included  
-   (d) Tuples in a weak entity set are not partitioned according to their relationship with tuples in a strong entity set.
-
-10. **Consider the following Entity Relationship Diagram (ERD):** *[nipu bhai mcq 336]*  
-   ![ERD with entities PERSON (Name, NID) and EXAM (ExamID, ExamName) joined by the relationship QUALIFICATION (QualifiedDate), M to N](images/database-p336-q44-erd-person-qualification-exam.jpg)
-
-   Which of the following possible relations will not hold if the above ERD is mapped into a relation model?
-
-   (a) Person (NID, Name)  
-   (b) Qualification (NID. ExamID. QualifiedDate)  
-   (c) Exam (ExamID. NID. ExamName)  
-   (d) Exam (ExamID, ExamName)
-
-11. **The following diagram represents the dependent entity from an Entity Relationship diagram:** *[nipu bhai mcq 337]*  
-   ![ERD of the weak entity DEPENDENT with attributes Name, Gender, Birth Date, Address, Relationship and Age](images/database-p337-q45-erd-dependent-weak-entity.jpg)
-
-   Select the characteristics which are represented by the above diagram.
-
-   (a) BirthDate is a derived attribute  
-   (b) Gender is an atomic attribute  
-   (c) Address is a multivalued attribute  
-   (d) Name is a key attribute
-
-12. **The attribute AGE is calculated from DATE_OF_BIRTH. The attribute AGE is** *[nipu bhai mcq 337]*  
-   (a) Single valued  
-   (b) Multi valued  
-   (c) Composite  
-   (d) Derived
-
-13. **Consider the entities 'hotel room', and 'person' with a many to many relationship 'loading' as shown below:** *[nipu bhai mcq 337]*  
-   ![Hotel Room and Person connected through the Lodging relationship](images/database-p337-q47-erd-hotel-room-lodging-person.jpg)
-
-   If we wish to store information about the rent payment to be made by person(s) occupying different hotel rooms, then this information should appear as an attribute of
-
-   (a) Person  
-   (b) Hotel Room  
-   (c) Lodging  
-   (d) None of the above
-
-14. **Entity set TRANSACTION has the attributes transaction number, date, amount. Entity set ACCOUNT has the attributes account number, customer name, balance. Which is the discriminator of the weak entity?** *[nipu bhai mcq 342]*  
-   (a) Account number  
-   (b) Transaction number  
-   (c) (Account number, date)  
-   (d) Date
-
-15. **Which is the primary key of the weak entity?** *[nipu bhai mcq 342]*  
-   (a) Account number  
-   (b) (Account number, transaction number)  
-   (c) (Account number, date)  
-   (d) (Transaction number, date)
-
-16. **Which one is not true statement?** *[nipu bhai mcq 368]*  
-   (a) Attribute is a connection between entities  
-   (b) ER diagrams represent the E-R model in a database, making them easy to convert into relations  
-   (c) These diagrams serve the purpose of real-world modeling of objects which makes them intently useful.  
-   (d) All of the above
-
-17. **Which statement is true-** *[nipu bhai mcq 372]*  
-   (a) In an E-R diagram an entity set is represent by a Rectangle  
-   (b) In an E-R diagram an entity set is represent by a Ellipse  
-   (c) In an E-R diagram an entity set is represent by a Diamond box  
-   (d) In an E-R diagram an entity set is represent by a Circle
-
-18. **Which of the following correctly describes a weak entity?** *[nipu bhai mcq 374]*  
-   (a) An entity that has more than one key  
-   (b) An entity that does not have a primary key of its own  
-   (c) An entity that participates totally in all relationships  
-   (d) An entity with only one attribute
-
-19. **Total participation of an entity set in a relationship implies that:** *[nipu bhai mcq 374]*  
-   (a) Every entity must participate in at least one relationship instance  
-   (b) Some entities may not participate in any relationship  
-   (c) Participation is optional  
-   (d) Entity has multiple relationships
-
-20. **Which of the following is an example of a multivalued attribute?** *[nipu bhai mcq 374]*  
-   (a) Age  
-   (b) Date of birth  
-   (c) Phone numbers  
-   (d) Roll number
-
-21. **Which of the following is correct after mapping to relational model?** *[nipu bhai mcq 374]*  
-   (a) W will have its own primary key  
-   (b) W will include primary key of S as foreign key  
-   (c) W cannot have any key  
-   (d) W does not require a table
-
-22. **In an ER diagram, an entity is shown by a** *[nipu bhai mcq clouditorg exam]*  
-   (a) diamond  
-   (b) ellipse  
-   (c) triangle  
-   (d) rectangle
-
-23. **In an ER diagram, a relationship is shown by a** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
-   (a) rectangle  
-   (b) ellipse  
-   (c) diamond  
-   (d) circle
-
-24. **One-to-many relationship means** *[nipu bhai mcq clouditorg exam]*  
-   (a) One class may have many teachers  
-   (b) One teacher can have many classes  
-   (c) Many classes may have many teachers  
-   (d) Many teachers may have many classes
-
-25. **Grouping lower entities into one higher-level entity is** *[nipu bhai mcq clouditorg exam]*  
-   (a) Specialization  
-   (b) Generalization  
-   (c) Aggregation  
-   (d) None of the above
-
-## Concurrency Control & Locking (25)
 
 1. **The concept of locking can be used to solve the problem of** *[nipu bhai mcq 361]*  
    1. Lost update
@@ -1755,7 +1634,179 @@ MCQ **practice questions** for **Database** — questions and options only. Thes
    (c) Enforce lock ordering and use READ COMMITTED level  
    (d) Abort all long transactions
 
+26. **Schedule: r1(x) r2(x) w1(x) w2(x). Is it conflict serializable?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) No, the precedence graph has a cycle  
+   (b) Yes, equivalent to T2 then T1  
+   (c) Only if x is not shared  
+   (d) Yes, equivalent to T1 then T2
+
+## ER Diagram & Data Modeling (25)
+
+
+1. **A data model is a collection of conceptual tools for describing** *[nipu bhai mcq 329]*  
+   (a) Data and data relationships.  
+   (b) Data semantics and consistency constraints.  
+   (c) Data, data relationship, data semantics and consistency constraints.  
+   (d) None of the above
+
+2. **Choose the incorrect statements: 1. In network model, data is represented by a collection of records, and relationship among data are represented by links. 2. In hierarchical model, data and relationships among data are represented by records and links respectively. 3. In hierarchical model, the records are organized as a collection of arbitrary graphs. 4. In network model, the records are organized as a collection of trees.** *[nipu bhai mcq 329]*  
+   (a) 1 and 3 only  
+   (b) 2 and 3 only  
+   (c) 3 and 4 only  
+   (d) All are correct
+
+3. **Choose the correct statement:** *[nipu bhai mcq 329]*  
+   (a) Network models are complicated by physical keys, but the relational model is faster because it uses logical keys.  
+   (b) Network models are complicated by logical keys, but the relational model is faster because it uses physical keys.  
+   (c) Network model are complicated by logical keys, but the relational model is slower because it uses physical keys.  
+   (d) Network model are complicated by physical keys, but the relational model is slower because it uses logical keys.
+
+4. **The data in the database at particular moment of time is called** *[nipu bhai mcq 335]*  
+   (a) Specialization  
+   (b) snapshot  
+   (c) intension  
+   (d) extension
+
+5. **E-R modeling technique is a** *[nipu bhai mcq 335]*  
+   (a) Top-down approach  
+   (b) Bottom-up approach  
+   (c) Left-right approach  
+   (d) Both top-down and bottom-up
+
+6. **In an E-R diagram ellipses represent** *[nipu bhai mcq 335]*  
+   (a) Entity sets  
+   (b) Relationship among entity sets  
+   (c) Attributes  
+   (d) Link between attributes and entity sets
+
+7. **Generally speaking, for a weak entity set to be meaningful it must be part of a** *[nipu bhai mcq 335]*  
+   (a) One-to-one relationship  
+   (b) One-to-many relationship  
+   (c) Many-to-many relationship  
+   (d) None of the above
+
+8. **Consider an entity set employee that records information about all the employees of a bank. We may have a relationship set works-for, that is modeled by ordered pair of employee entities. The employee set is then a ——.** *[nipu bhai mcq 336]*  
+   (a) Normal entity set  
+   (b) Recursive entity set  
+   (c) Multivalued entity set  
+   (d) None of the above
+
+9. **Which of the following statements is FALSE about weak entity set?** *[nipu bhai mcq 336]*  
+   (a) Weak entities can be deleted automatically when their strong entity is deleted.  
+   (b) Weak entity set avoids the data duplication and consequent possible inconsistencies caused by duplicating the key of the strong entity.  
+   (c) A weak entity set has no primary keys unless attributes of the strong entity set on which it depends are included  
+   (d) Tuples in a weak entity set are not partitioned according to their relationship with tuples in a strong entity set.
+
+10. **Consider the following Entity Relationship Diagram (ERD):** *[nipu bhai mcq 336]*  
+   ![ERD with entities PERSON (Name, NID) and EXAM (ExamID, ExamName) joined by the relationship QUALIFICATION (QualifiedDate), M to N](images/database-p336-q44-erd-person-qualification-exam.jpg)
+
+   Which of the following possible relations will not hold if the above ERD is mapped into a relation model?
+
+   (a) Person (NID, Name)  
+   (b) Qualification (NID. ExamID. QualifiedDate)  
+   (c) Exam (ExamID. NID. ExamName)  
+   (d) Exam (ExamID, ExamName)
+
+11. **The following diagram represents the dependent entity from an Entity Relationship diagram:** *[nipu bhai mcq 337]*  
+   ![ERD of the weak entity DEPENDENT with attributes Name, Gender, Birth Date, Address, Relationship and Age](images/database-p337-q45-erd-dependent-weak-entity.jpg)
+
+   Select the characteristics which are represented by the above diagram.
+
+   (a) BirthDate is a derived attribute  
+   (b) Gender is an atomic attribute  
+   (c) Address is a multivalued attribute  
+   (d) Name is a key attribute
+
+12. **The attribute AGE is calculated from DATE_OF_BIRTH. The attribute AGE is** *[nipu bhai mcq 337]*  
+   (a) Single valued  
+   (b) Multi valued  
+   (c) Composite  
+   (d) Derived
+
+13. **Consider the entities 'hotel room', and 'person' with a many to many relationship 'loading' as shown below:** *[nipu bhai mcq 337]*  
+   ![Hotel Room and Person connected through the Lodging relationship](images/database-p337-q47-erd-hotel-room-lodging-person.jpg)
+
+   If we wish to store information about the rent payment to be made by person(s) occupying different hotel rooms, then this information should appear as an attribute of
+
+   (a) Person  
+   (b) Hotel Room  
+   (c) Lodging  
+   (d) None of the above
+
+14. **Entity set TRANSACTION has the attributes transaction number, date, amount. Entity set ACCOUNT has the attributes account number, customer name, balance. Which is the discriminator of the weak entity?** *[nipu bhai mcq 342]*  
+   (a) Account number  
+   (b) Transaction number  
+   (c) (Account number, date)  
+   (d) Date
+
+15. **Which is the primary key of the weak entity?** *[nipu bhai mcq 342]*  
+   (a) Account number  
+   (b) (Account number, transaction number)  
+   (c) (Account number, date)  
+   (d) (Transaction number, date)
+
+16. **Which one is not true statement?** *[nipu bhai mcq 368]*  
+   (a) Attribute is a connection between entities  
+   (b) ER diagrams represent the E-R model in a database, making them easy to convert into relations  
+   (c) These diagrams serve the purpose of real-world modeling of objects which makes them intently useful.  
+   (d) All of the above
+
+17. **Which statement is true-** *[nipu bhai mcq 372]*  
+   (a) In an E-R diagram an entity set is represent by a Rectangle  
+   (b) In an E-R diagram an entity set is represent by a Ellipse  
+   (c) In an E-R diagram an entity set is represent by a Diamond box  
+   (d) In an E-R diagram an entity set is represent by a Circle
+
+18. **Which of the following correctly describes a weak entity?** *[nipu bhai mcq 374]*  
+   (a) An entity that has more than one key  
+   (b) An entity that does not have a primary key of its own  
+   (c) An entity that participates totally in all relationships  
+   (d) An entity with only one attribute
+
+19. **Total participation of an entity set in a relationship implies that:** *[nipu bhai mcq 374]*  
+   (a) Every entity must participate in at least one relationship instance  
+   (b) Some entities may not participate in any relationship  
+   (c) Participation is optional  
+   (d) Entity has multiple relationships
+
+20. **Which of the following is an example of a multivalued attribute?** *[nipu bhai mcq 374]*  
+   (a) Age  
+   (b) Date of birth  
+   (c) Phone numbers  
+   (d) Roll number
+
+21. **Which of the following is correct after mapping to relational model?** *[nipu bhai mcq 374]*  
+   (a) W will have its own primary key  
+   (b) W will include primary key of S as foreign key  
+   (c) W cannot have any key  
+   (d) W does not require a table
+
+22. **In an ER diagram, an entity is shown by a** *[nipu bhai mcq clouditorg exam]*  
+   (a) diamond  
+   (b) ellipse  
+   (c) triangle  
+   (d) rectangle
+
+23. **In an ER diagram, a relationship is shown by a** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+   (a) rectangle  
+   (b) ellipse  
+   (c) diamond  
+   (d) circle
+
+24. **One-to-many relationship means** *[nipu bhai mcq clouditorg exam]*  
+   (a) One class may have many teachers  
+   (b) One teacher can have many classes  
+   (c) Many classes may have many teachers  
+   (d) Many teachers may have many classes
+
+25. **Grouping lower entities into one higher-level entity is** *[nipu bhai mcq clouditorg exam]*  
+   (a) Specialization  
+   (b) Generalization  
+   (c) Aggregation  
+   (d) None of the above
+
 ## Transaction Management & ACID (12)
+
 
 1. **TCL stands for:** *[nipu bhai mcq 346]*  
    (a) Transaction control language  
@@ -1831,6 +1882,7 @@ MCQ **practice questions** for **Database** — questions and options only. Thes
 
 ## SQL Joins (8)
 
+
 1. **How many join types in join condition:** *[nipu bhai mcq 352]*  
    (a) 2  
    (b) 3  
@@ -1881,6 +1933,7 @@ MCQ **practice questions** for **Database** — questions and options only. Thes
 
 ## PL/SQL & Triggers (7)
 
+
 1. **A trigger is** *[nipu bhai mcq 361]*  
    (a) A statement that enables to start any DBMS  
    (b) A statement that is executed by the user when debugging an application program.  
@@ -1923,7 +1976,8 @@ MCQ **practice questions** for **Database** — questions and options only. Thes
    (c) INSTEAD OF triggers cause their source DML operation to skip  
    (d) AFTER triggers cause their source DML operation to skip
 
-## Indexing & Query Optimization (5)
+## Indexing & Query Optimization (6)
+
 
 1. **An index in a database is used to:** *[nipu bhai mcq 370]*  
    (a) Decrease storage space  
@@ -1955,7 +2009,14 @@ MCQ **practice questions** for **Database** — questions and options only. Thes
    (c) Faster  
    (d) Stopped
 
+6. **Block size 2048 B, key 12 B, block pointer 8 B. The maximum order p of a B+ tree internal node is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) 204  
+   (b) 103  
+   (c) 102  
+   (d) 170
+
 ## Data Warehousing & Data Mining (3)
+
 
 1. **Data warehouse provides** *[nipu bhai mcq 374]*  
    (a) transaction responsiveness.  

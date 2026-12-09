@@ -1,11 +1,11 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 66 questions
+**Table of Contents** — 7 subtopics · 72 questions
 
 MCQ **practice questions** for **Computer Network Security** — questions and options only. These came from no real exam, so they are kept out of `all-previous-year-question/mcq/` and are never counted in the previous-year count reports.
 
-- [Cyber Attacks & Threats (34)](#cyber-attacks--threats-34)
-- [Security Principles (CIA Triad) (11)](#security-principles-cia-triad-11)
-- [Cryptography (9)](#cryptography-9)
+- [Cyber Attacks & Threats (36)](#cyber-attacks--threats-36)
+- [Security Principles (CIA Triad) (12)](#security-principles-cia-triad-12)
+- [Cryptography (12)](#cryptography-12)
 - [Malware & Security Threats (6)](#malware--security-threats-6)
 - [Security Protocols (4)](#security-protocols-4)
 - [Cyber Ethics & Cyber Law (1)](#cyber-ethics--cyber-law-1)
@@ -15,7 +15,8 @@ MCQ **practice questions** for **Computer Network Security** — questions and o
 
 ---
 
-## Cyber Attacks & Threats (34)
+## Cyber Attacks & Threats (36)
+
 
 1. **An attack that floods a server with traffic from many sources is** *[nipu bhai mcq clouditorg exam]*  
    (a) phishing  
@@ -221,7 +222,20 @@ MCQ **practice questions** for **Computer Network Security** — questions and o
    (c) Both only alert  
    (d) IDS blocks, IPS only alerts
 
-## Security Principles (CIA Triad) (11)
+35. **Which pair consists of two active attacks?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) Eavesdropping and replay  
+   (b) Man-in-the-middle and replay  
+   (c) Packet sniffing and MITM  
+   (d) Sniffing and eavesdropping
+
+36. **Which control stops a replay attack even when the message is encrypted?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) A nonce or timestamp  
+   (b) A longer key  
+   (c) A bigger firewall rule set  
+   (d) A proxy cache
+
+## Security Principles (CIA Triad) (12)
+
 
 1. **The CIA triad stands for** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) Control, Identity, Access  
@@ -289,7 +303,14 @@ MCQ **practice questions** for **Computer Network Security** — questions and o
    (c) Availability  
    (d) Confidentiality
 
-## Cryptography (9)
+12. **An attacker secretly changes the transaction amount while a message is in transit. This is an active attack that violates** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) Non-repudiation only  
+   (b) Confidentiality  
+   (c) Availability  
+   (d) Integrity
+
+## Cryptography (12)
+
 
 1. **Which one is a symmetric-key algorithm?** *[nipu bhai mcq clouditorg exam]*  
    (a) RSA  
@@ -345,7 +366,26 @@ MCQ **practice questions** for **Computer Network Security** — questions and o
    (c) Clearing the cookies  
    (d) Adding a random salt before hashing
 
+10. **A digital signature is created with the ____ and verified with the ____.** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) shared key, shared key  
+   (b) sender's private key, sender's public key  
+   (c) receiver's public key, receiver's private key  
+   (d) sender's public key, sender's private key
+
+11. **RSA with p = 5, q = 11, e = 3 (so d = 27). Encrypting m = 4 gives the ciphertext** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) 64  
+   (b) 9  
+   (c) 12  
+   (d) 27
+
+12. **Diffie-Hellman with p = 23, g = 5, Alice's secret a = 4 and Bob's secret b = 3. The shared secret key is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) 10  
+   (b) 18  
+   (c) 4  
+   (d) 5
+
 ## Malware & Security Threats (6)
+
 
 1. **Elaboration of VIRUS is ------------** *[nipu bhai mcq clouditorg exam]*  
    (a) Versatile Information Research Under Seize  
@@ -385,6 +425,7 @@ MCQ **practice questions** for **Computer Network Security** — questions and o
 
 ## Security Protocols (4)
 
+
 1. **A VPN creates** *[nipu bhai mcq clouditorg exam]*  
    (a) a faster fibre cable  
    (b) a secure encrypted tunnel over a public network  
@@ -411,6 +452,7 @@ MCQ **practice questions** for **Computer Network Security** — questions and o
 
 ## Cyber Ethics & Cyber Law (1)
 
+
 1. **What are computer crimes conducted using the Internet called?** *[nipu bhai mcq clouditorg exam]*  
    (a) Cyber Crimes  
    (b) Computer Hardware Crimes  
@@ -418,6 +460,7 @@ MCQ **practice questions** for **Computer Network Security** — questions and o
    (d) Network Maintenance
 
 ## Web Security Vulnerabilities (1)
+
 
 1. **If data is stored in a SQL database, which attack is possible to hack the data?** *[nipu bhai mcq clouditorg exam]*  
    (a) Phishing Attack  

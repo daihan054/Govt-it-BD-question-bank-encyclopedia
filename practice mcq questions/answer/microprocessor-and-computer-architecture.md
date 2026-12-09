@@ -1,12 +1,12 @@
 <!-- TOC START -->
-**Table of Contents** — 10 subtopics · 294 questions
+**Table of Contents** — 10 subtopics · 296 questions
 
 MCQ **practice questions** for **Microprocessor & Computer Architecture** — with answers and explanations. These came from no real exam, so they are kept out of `all-previous-year-question/mcq/` and are never counted in the previous-year count reports.
 
 - [CPU & Registers (78)](#cpu--registers-78)
-- [Memory Hierarchy (57)](#memory-hierarchy-57)
+- [Memory Hierarchy (58)](#memory-hierarchy-58)
 - [Intel 8085 & 8086 Microprocessors (37)](#intel-8085--8086-microprocessors-37)
-- [Pipelining & Hazards (33)](#pipelining--hazards-33)
+- [Pipelining & Hazards (34)](#pipelining--hazards-34)
 - [Addressing Modes & Instruction Formats (29)](#addressing-modes--instruction-formats-29)
 - [Assembly Language & Machine Code (18)](#assembly-language--machine-code-18)
 - [Control Unit & Microprogramming (18)](#control-unit--microprogramming-18)
@@ -19,6 +19,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 ---
 
 ## CPU & Registers (78)
+
 
 1. **The register which keeps track of the execution of a program and which contains the memory address of the instruction which is to be executed next is known as —** *[nipu bhai mcq 252]*  
    (a) Index-Register  
@@ -726,7 +727,8 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    answer: a — Distributed  
    explanation: The SCSI uses distributed arbitration to select the device to give the BUS control.
 
-## Memory Hierarchy (57)
+## Memory Hierarchy (58)
+
 
 1. **Non-volatility is an important advantage of** *[nipu bhai mcq 224]*  
    (a) CCD's  
@@ -1241,7 +1243,17 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    answer: b — Registers  
    explanation: Registers are the fastest and smallest memory.
 
+58. **A 64 KB direct-mapped cache with 32-byte blocks and 32-bit addresses has how many tag bits?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) 17  
+   (b) 16  
+   (c) 11  
+   (d) 15
+
+   answer: b — 16  
+   explanation: Offset 5 bits, index log₂(2048) = 11 bits, tag = 32 - 16 = 16 bits.
+
 ## Intel 8085 & 8086 Microprocessors (37)
+
 
 1. **Intel 8086 is a ___ bit processor.** *[nipu bhai mcq 274]*  
    (a) 8  
@@ -1576,7 +1588,8 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    answer: b — 6
    explanation: The 8086 has a 6-byte instruction queue. Fetch and execute run as two pipeline stages, which speeds up processing.
 
-## Pipelining & Hazards (33)
+## Pipelining & Hazards (34)
+
 
 1. **Pipelining improves CPU performance due to** *[nipu bhai mcq 260]*  
    (a) Reduced memory access time  
@@ -1875,7 +1888,17 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    answer: b — Data forwarding (bypassing)
    explanation: Forwarding passes results directly between pipeline stages.
 
+34. **A 4-stage pipeline executes 200 instructions with no stalls (non-pipelined: 4 cycles each). The speedup is approximately** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) 2.0  
+   (b) 4.00  
+   (c) 3.5  
+   (d) 3.94
+
+   answer: d — 3.94  
+   explanation: Non-pipelined: 800 cycles; pipelined: 4 + 199 = 203 cycles; 800/203 ≈ 3.94.
+
 ## Addressing Modes & Instruction Formats (29)
+
 
 1. **Which of the following instructions required 1-address space?** *[nipu bhai mcq 251]*  
    (a) 2050  
@@ -2186,6 +2209,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
 ## Assembly Language & Machine Code (18)
 
+
 1. **Which assembly instruction loads data from memory into a register in a typical microprocessor?** *[nipu bhai mcq 274]*  
    (a) MOV  
    (b) STORE  
@@ -2355,6 +2379,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    explanation: RISC uses a simple instruction set, fixed-length instructions, simple addressing modes and many registers. The other options describe CISC.
 
 ## Control Unit & Microprogramming (18)
+
 
 1. **Programming that actually controls the path of the data within the computer is called** *[nipu bhai mcq 256]*  
    (a) micro programming  
@@ -2531,6 +2556,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
 ## Interrupts & I/O (17)
 
+
 1. **In case of vectored interrupt, interrupt vector means** *[nipu bhai mcq 252]*  
    (a) The branch information from the source which interrupts the system  
    (b) An address that points to a location in memory where the beginning address of the I/O service routine is stored  
@@ -2705,6 +2731,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
 ## Secondary Storage (HDD & Disk Organization) (5)
 
+
 1. **In magnetic disks, data is organized on the platter in a concentric sets of rings called** *[nipu bhai mcq 224]*  
    (a) Sector  
    (b) Track  
@@ -2751,6 +2778,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    explanation: One head per surface, so 8 heads.
 
 ## RAID & Storage Architecture (2)
+
 
 1. **Which RAID level provides fault tolerance and striping without parity?** *[nipu bhai mcq 374]*  
    (a) RAID 0  

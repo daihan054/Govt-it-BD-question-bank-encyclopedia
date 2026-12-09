@@ -1,21 +1,22 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 274 questions
+**Table of Contents** — 7 subtopics · 283 questions
 
 MCQ **practice questions** for **Data Structure** — questions and options only. These came from no real exam, so they are kept out of `all-previous-year-question/mcq/` and are never counted in the previous-year count reports.
 
-- [Tree & Binary Search Tree (88)](#tree--binary-search-tree-88)
-- [Stack & Queue (61)](#stack--queue-61)
+- [Tree & Binary Search Tree (92)](#tree--binary-search-tree-92)
+- [Stack & Queue (64)](#stack--queue-64)
 - [Graphs & Graph Theory (32)](#graphs--graph-theory-32)
 - [Data Structure Basics (28)](#data-structure-basics-28)
-- [Hashing & Hash Tables (27)](#hashing--hash-tables-27)
+- [Hashing & Hash Tables (28)](#hashing--hash-tables-28)
 - [Linked List (22)](#linked-list-22)
-- [Priority Queue & Heap (16)](#priority-queue--heap-16)
+- [Priority Queue & Heap (17)](#priority-queue--heap-17)
 
 <!-- TOC END -->
 
 ---
 
-## Tree & Binary Search Tree (88)
+## Tree & Binary Search Tree (92)
+
 
 1. **Which of the following is not an advantage of trees?** *[nipu bhai mcq 111]*  
    (a) Hierarchical structure  
@@ -551,7 +552,32 @@ MCQ **practice questions** for **Data Structure** — questions and options only
    (c) 3  
    (d) 4
 
-## Stack & Queue (61)
+89. **Keys 50, 30, 70, 20, 40, 60, 80, 35 are inserted into an empty BST. Its preorder traversal is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) 50, 30, 20, 35, 40, 70, 60, 80  
+   (b) 20, 35, 40, 30, 60, 80, 70, 50  
+   (c) 50, 30, 20, 40, 35, 70, 60, 80  
+   (d) 50, 30, 70, 20, 40, 60, 80, 35
+
+90. **The minimum number of nodes in an AVL tree of height 4 (a single node has height 0) is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) 7  
+   (b) 20  
+   (c) 12  
+   (d) 16
+
+91. **A strictly binary tree (every node has 0 or 2 children) has 13 leaves. The total number of nodes is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) 13  
+   (b) 25  
+   (c) 26  
+   (d) 24
+
+92. **The preorder traversal of a BST is 7, 3, 1, 5, 9, 8. Its postorder traversal is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) 1, 5, 3, 9, 8, 7  
+   (b) 1, 5, 3, 8, 9, 7  
+   (c) 1, 3, 5, 7, 8, 9  
+   (d) 5, 1, 3, 8, 9, 7
+
+## Stack & Queue (64)
+
 
 1. **Consider the implementation of the stack using partially filled array. What goes wrong, if we try to store the top of the stack at location [0] and the bottom of the stack at the last position of the array:** *[nipu bhai mcq 106]*  
    (a) Both push and pop would require non-linear time  
@@ -931,7 +957,26 @@ MCQ **practice questions** for **Data Structure** — questions and options only
    (c) 27  
    (d) 17
 
+62. **The value of the postfix expression 9 3 / 4 2 \* + 6 - is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) 11  
+   (b) 14  
+   (c) 8  
+   (d) 5
+
+63. **The operations PUSH(4), PUSH(7), POP, PUSH(2), POP, PUSH(9), POP, POP are performed on an empty stack. The values popped, in order, are** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) 4, 7, 2, 9  
+   (b) 7, 9, 2, 4  
+   (c) 7, 2, 9, 4  
+   (d) 7, 2, 4, 9
+
+64. **A circular queue uses an array of size 6. The front is at index 4 and the rear (last element) is at index 1. How many elements does it hold?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) 3  
+   (b) 2  
+   (c) 4  
+   (d) 5
+
 ## Graphs & Graph Theory (32)
+
 
 1. **What is the maximum number of edges in a simple graph with 5 vertices?** *[nipu bhai mcq 121], [nipu bhai mcq clouditorg exam]*  
    (a) 5  
@@ -1129,6 +1174,7 @@ MCQ **practice questions** for **Data Structure** — questions and options only
 
 ## Data Structure Basics (28)
 
+
 1. **An array of similar data types which themselves are a collection of dissimilar data type are ----** *[nipu bhai mcq 125]*  
    (a) Stack  
    (b) Trees  
@@ -1323,7 +1369,8 @@ MCQ **practice questions** for **Data Structure** — questions and options only
    (c) Spatial locality  
    (d) Scheduling of Processes
 
-## Hashing & Hash Tables (27)
+## Hashing & Hash Tables (28)
+
 
 1. **Which of the following statement(s) is TRUE?** *[nipu bhai mcq 129]*  
    I. A hash function takes a message of arbitrary length and generates a fixed length code.
@@ -1501,7 +1548,14 @@ MCQ **practice questions** for **Data Structure** — questions and options only
    (c) Linked List  
    (d) Queue
 
+28. **A hash table of size 7 uses h(k) = k mod 7 with linear probing. After inserting 15, 22, 8, 29, 1 in this order, at which index is key 1 stored?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) 1  
+   (b) 6  
+   (c) 5  
+   (d) 4
+
 ## Linked List (22)
+
 
 1. **In the worst case, the number of comparisons needed to search singly linked list of length n for a given element is** *[nipu bhai mcq 104]*  
    (a) log₂n  
@@ -1699,7 +1753,8 @@ MCQ **practice questions** for **Data Structure** — questions and options only
    (c) O(log n)  
    (d) O(n log n)
 
-## Priority Queue & Heap (16)
+## Priority Queue & Heap (17)
+
 
 1. **What is the prototype of a priority queue?** *[nipu bhai mcq 111], [nipu bhai mcq clouditorg exam]*  
    (a) Time sharing system  
@@ -1796,3 +1851,9 @@ MCQ **practice questions** for **Data Structure** — questions and options only
    (b) O(log n)  
    (c) O(n)  
    (d) O(n log n)
+
+17. **Insert 1 into the min-heap array [2, 5, 8, 9, 6, 10]. The resulting array is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) [1, 5, 2, 9, 6, 10, 8]  
+   (b) [1, 2, 8, 9, 6, 10, 5]  
+   (c) [1, 5, 8, 9, 6, 10, 2]  
+   (d) [2, 5, 8, 9, 6, 10, 1]

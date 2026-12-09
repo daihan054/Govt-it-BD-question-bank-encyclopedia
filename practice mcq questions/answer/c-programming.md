@@ -1,15 +1,15 @@
 <!-- TOC START -->
-**Table of Contents** — 9 subtopics · 255 questions
+**Table of Contents** — 9 subtopics · 263 questions
 
 MCQ **practice questions** for **C Programming** — with answers and explanations. These came from no real exam, so they are kept out of `all-previous-year-question/mcq/` and are never counted in the previous-year count reports.
 
-- [Output Tracing (45)](#output-tracing-45)
+- [Output Tracing (46)](#output-tracing-46)
 - [Arrays & Functions (41)](#arrays--functions-41)
-- [Data Types & Variables (36)](#data-types--variables-36)
-- [Operators & Expressions (36)](#operators--expressions-36)
+- [Operators & Expressions (40)](#operators--expressions-40)
+- [Data Types & Variables (37)](#data-types--variables-37)
 - [Programming Concepts (31)](#programming-concepts-31)
-- [Pointers & Memory Allocation (29)](#pointers--memory-allocation-29)
-- [Control Statements & Loops (20)](#control-statements--loops-20)
+- [Pointers & Memory Allocation (30)](#pointers--memory-allocation-30)
+- [Control Statements & Loops (21)](#control-statements--loops-21)
 - [Storage Classes & Scope (12)](#storage-classes--scope-12)
 - [Recursion (5)](#recursion-5)
 
@@ -17,7 +17,8 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
 ---
 
-## Output Tracing (45)
+## Output Tracing (46)
+
 
 1. **The following program:** *[nipu bhai mcq 34]*  
    ```c
@@ -701,7 +702,20 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: d — 8  
    explanation: strlen counts the characters of "Computer" (8), without the null terminator.
 
+46. **What is the output of the following C code?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   ```c
+   int i; if (printf("ab") > 1) i = 7; else i = 2; printf("%d", i);
+   ```
+   (a) 2  
+   (b) ab2  
+   (c) ab7  
+   (d) 7
+
+   answer: c — ab7  
+   explanation: printf("ab") prints ab and returns 2. Since 2 > 1 is true, i = 7, so the output is ab7.
+
 ## Arrays & Functions (41)
+
 
 1. **Choose the false statements** *[nipu bhai mcq 52]*  
    (a) Array stores data of the same type  
@@ -1169,367 +1183,8 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: c — int
    explanation: main() typically returns int in standard C
 
-## Data Types & Variables (36)
+## Operators & Expressions (40)
 
-1. **Which of the following is true for variable names in C?** *[nipu bhai mcq 32]*  
-   (a) They can contain alphanumeric characters as well as special characters  
-   (b) It is not an error to declare a variable to be one of the keywords(like goto, static)  
-   (c) Variable names cannot start with a digit  
-   (d) Variable can be of any length
-
-   answer: c — Variable names cannot start with a digit
-   explanation: A variable name must start with a letter or underscore, never a digit; keywords and special characters are not allowed.
-
-2. **How many bits are absolutely necessary to store an ASCII character?** *[nipu bhai mcq 33]*  
-   (a) 7  
-   (b) 8  
-   (c) 16  
-   (d) 15
-
-   answer: a — 7
-   explanation: Standard ASCII has 128 codes, so 7 bits are enough.
-
-3. **If 7 bits are used to store a character, the percentage reduction of needed storage will be** *[nipu bhai mcq 33]*  
-   (a) 22.5  
-   (b) 2.5  
-   (c) 8  
-   (d) 12.5
-
-   answer: d — 12.5
-   explanation: Using 7 bits instead of 8 saves 1/8 = 12.5% of the storage.
-
-4. **Choose the correct comments: In a bit-field** *[nipu bhai mcq 33]*  
-   (a) A field can be un-named  
-   (b) A field can be of width 0  
-   (c) If a field is un-named, its width must not be zero  
-   (d) A field must have a name
-
-   answer: a, b — A field can be un-named; A field can be of width 0
-   explanation: A bit-field may be unnamed (used for padding), and an unnamed field of width 0 forces alignment to the next unit.
-
-5. **The declaration : int x: 4; means** *[nipu bhai mcq 33]*  
-   (a) x is a four digit integer  
-   (b) x cannot be greater than a four digit integer  
-   (c) x is four-bit integer  
-   (d) None of the above
-
-   answer: c — x is four-bit integer
-   explanation: In a structure, int x : 4; declares a bit-field x that is 4 bits wide.
-
-6. **Bit-fields will be accommodated in a word** *[nipu bhai mcq 33]*  
-   (a) From left to right  
-   (b) From right to left  
-   (c) In a way that depends on the implementation  
-   (d) None of the above
-
-   answer: c — In a way that depends on the implementation
-   explanation: The order in which bit-fields are placed in a word (left to right or right to left) is implementation-defined.
-
-7. **Choose the correct statements:** *[nipu bhai mcq 43]*  
-   (a) Casting refers to implicit type conversion  
-   (b) Coercion refers to implicit type conversion  
-   (c) Casting refers to explicit type conversion  
-   (d) Both (b) and (c)
-
-   answer: d — Both (b) and (c)
-   explanation: Constant expressions are folded at compile time, adjacent string literals are joined at compile time, and a normal array's size must be known when compiling.
-
-8. **Choose the correct statements:** *[nipu bhai mcq 66]*  
-   (a) Enum variables can be assigned new values.  
-   (b) Enum variables can be compared.  
-   (c) Use of enumeration enhances the logical clarity of a program, Although it does not increase the power of C.  
-   (d) All of the above
-
-   answer: d — All of the above
-   explanation: Enum variables behave like integers, so they can be assigned and compared; enums mainly make code clearer.
-
-9. **The declaration** *[nipu bhai mcq 66]*  
-   ```c
-   enum cities
-       { barisal, jessore, natore = 1, jeru)
-   ```
-   assign the value 1 to
-
-   (a) barisal  
-   (b) natore  
-   (c) barisal and natore  
-   (d) jessore and natore
-
-   answer: d — jessore and natore
-   explanation: barisal = 0, jessore = 1, natore is set to 1 and jeru = 2, so jessore and natore both have value 1.
-
-10. **Bit field** *[nipu bhai mcq 69]*  
-   (a) Is a field having many sub-fields  
-   (b) Is a structure declaring the sizes of the members in terms of bits  
-   (c) Is a member of a structure whose size is specified in terms of bits  
-   (d) None of the above
-
-   answer: c — Is a member of a structure whose size is specified in terms of bits
-   explanation: A bit-field is a structure member whose width is given in bits.
-
-11. **Which Format Specifier is used for typing double data type?** *[nipu bhai mcq 75]*  
-   (a) %f  
-   (b) %1f  
-   (c) %d  
-   (d) %s
-
-   answer: b — %1f
-   explanation: %lf (written %1f in the book) reads a double with scanf; printf accepts %f or %lf for double.
-
-12. **Which of the following are not keywords in C?** *[nipu bhai mcq 78]*  
-   (a) printf  
-   (b) main  
-   (c) IF  
-   (d) None of these
-
-   answer: a, b, c — printf; main; IF
-   explanation: printf and main are ordinary identifiers (a library function and the entry function), and IF is not a keyword because C is case-sensitive (the keyword is if).
-
-13. **If integer needs two bytes of storage, then maximum value of an unsigned integer is** *[nipu bhai mcq 79]*  
-   (a) $2^{16} - 1$  
-   (b) $2^{15} - 1$  
-   (c) $2^{16}$  
-   (d) $2^{15}$
-
-   answer: a — $2^{16} - 1$
-   explanation: 16 unsigned bits hold 0 to 2¹⁶ − 1 = 65535.
-
-14. **If integer needs two bytes of storage, then maximum value of a signed integer is** *[nipu bhai mcq 79]*  
-   (a) $2^{16} - 1$  
-   (b) $2^{15} - 1$  
-   (c) $2^{16}$  
-   (d) $2^{15}$
-
-   answer: b — $2^{15} - 1$
-   explanation: One bit is used for the sign, so a 16-bit signed int goes up to 2¹⁵ − 1 = 32767.
-
-15. **Choose the false statements:** *[nipu bhai mcq 80]*  
-   (a) An identifier may start with an underscore  
-   (b) An identifier any end with an underscore  
-   (c) If is a valid identifier  
-   (d) The number of significant characters in an identifier is implementation dependent
-
-   answer: None — all four statements are true
-   explanation: An identifier may start or end with _, "If" is valid because C is case-sensitive (only "if" is a keyword), and the number of significant characters is implementation-defined, so no statement is false.
-
-16. **int i = 5; is a statement in a C program. Which of the following are true?** *[nipu bhai mcq 80]*  
-   (a) During execution, value of i may change but not its address  
-   (b) During execution both the address and value may change  
-   (c) Repeated execution may result in different addresses for i  
-   (d) i may not have an associated address
-
-   answer: a, c — During execution, value of i may change but not its address; Repeated execution may result in different addresses for i
-   explanation: Within one run i keeps the same address while its value can change; running the program again may place i at a different address.
-
-17. **What is the sizeof(char) in a 32-bit C compiler?** *[nipu bhai mcq 87]*  
-   (a) 1 bit  
-   (b) 2 bits  
-   (c) 1 Byte  
-   (d) 2 Bytes
-
-   answer: c — 1 Byte
-   explanation: sizeof(char) is always 1 byte in C, whatever the compiler.
-
-18. **What will be the output of the following C code?** *[nipu bhai mcq 87]*  
-   ```c
-   #include <stdio.h>
-   int main()
-   {
-       signed char chr;
-       chr = 128;
-       printf("%d\n", chr);
-       return 0;
-   }
-   ```
-
-   (a) 128  
-   (b) -128  
-   (c) Depends on the compiler  
-   (d) None of the mentioned
-
-   answer: b — CloudIT.com
-   explanation: const on the return type is allowed (it is ignored for an int value), so the call prints CloudIT.com once.
-
-19. **On a typical 64-bit platform (char=1, int=4, double=8 bytes with natural alignment), what is the size of struct S { char a; double b; int c; }?** *[nipu bhai mcq clouditorg exam]*  
-   (a) 13 bytes  
-   (b) 20 bytes  
-   (c) 16 bytes  
-   (d) 24 bytes
-
-   answer: d — 24 bytes
-   explanation: a(1)+7 padding, b(8), c(4)+4 tail padding to a multiple of 8 = 24 bytes.
-
-20. **How many keywords are there in C?** *[nipu bhai mcq clouditorg exam]*  
-   (a) 32  
-   (b) 64  
-   (c) 28  
-   (d) 40
-
-   answer: a — 32
-   explanation: C has 32 reserved keywords.
-
-21. **What does the following declaration define?** *[nipu bhai mcq clouditorg exam]*  
-   ```c
-   typedef float ht[100];
-   ht men, women;
-   ```
-   (a) men and women as floating-point variables  
-   (b) ht, men and women as floating-point variables  
-   (c) men and women as 100-element floating-point arrays  
-   (d) None of the above
-
-   answer: c — men and women as 100-element floating-point arrays
-   explanation: typedef makes ht an alias for the type float[100], so men and women are each arrays of 100 floats.
-
-22. **Which of the following is an invalid character constant?** *[nipu bhai mcq clouditorg exam]*  
-   (a) 'a'  
-   (b) '\\'  
-   (c) '\n'  
-   (d) '/n'
-
-   answer: d — '/n'
-   explanation: Escape sequences start with a backslash, so '\n' and '\\' are valid. '/n' uses a forward slash, so it is two separate characters ('/' and 'n'), not a valid single character constant.
-
-23. **What is the output? (Assume a 4-byte int and an 8-byte double)** *[nipu bhai mcq clouditorg exam]*  
-   ```c
-   printf("%d ", sizeof(2.5));
-   printf("%d ", sizeof(2));
-   printf("%d", sizeof("A"));
-   ```
-   (a) 8 4 1  
-   (b) 4 4 1  
-   (c) 8 4 2  
-   (d) 4 4 2
-
-   answer: c — 8 4 2
-   explanation: 2.5 is a double (8 bytes), 2 is an int (4 bytes), and "A" is a char array holding 'A' plus the terminating '\0' (2 bytes).
-
-24. **By default, a real (floating-point) constant such as 3.14 in C is treated as** *[nipu bhai mcq clouditorg exam]*  
-   (a) float  
-   (b) double  
-   (c) long double  
-   (d) Depends on the memory model
-
-   answer: b — double
-   explanation: A floating constant without a suffix has type double. Use the f suffix for float and L for long double.
-
-25. **What is the result?** *[nipu bhai mcq clouditorg exam]*  
-   ```c
-   struct a {
-     int x = 5;
-     char name[] = "GATE";
-   };
-   struct a S;
-   printf("%d %s", S.x, S.name);
-   ```
-   (a) 5 GATE  
-   (b) 5 garbage value  
-   (c) Compiler error  
-   (d) Runtime error
-
-   answer: c — Compiler error
-   explanation: C does not allow initializers inside a structure declaration. Members get values only when a structure variable is initialized or assigned.
-
-26. **Which of the following is a valid token in C?** *[nipu bhai mcq clouditorg exam]*  
-   (a) printf  
-   (b) main()  
-   (c) int  
-   (d) +=
-
-   answer: d — +=
-   explanation: All options except possibly one are tokens; but += is a single token (operator). printf and int are keywords/identifiers, main() contains parentheses which are separate tokens. The safest and trickiest answer is += as a single multi-character operator token.
-
-27. **What is the size of 'int' on a typical 32-bit compiler?** *[nipu bhai mcq clouditorg exam]*  
-   (a) 2 bytes  
-   (b) 4 bytes  
-   (c) 8 bytes  
-   (d) Compiler dependent
-
-   answer: b — 4 bytes
-   explanation: On a typical 32-bit compiler (ILP32), int is 4 bytes. The standard does leave it compiler-dependent, but the question says typical (the source key said D).
-
-28. **Which is a valid string literal?** *[nipu bhai mcq clouditorg exam]*  
-   (a) 'Hello'  
-   (b) "Hello"  
-   (c) Hello  
-   (d) "H"
-
-   answer: b — "Hello"
-   explanation: String literals are enclosed in double quotes. '"Hello"' is just an example. Answer is B: "Hello".
-
-29. **Which of the following is a valid identifier?** *[nipu bhai mcq clouditorg exam]*  
-   (a) auto  
-   (b) register  
-   (c) _Auto  
-   (d) 2auto
-
-   answer: c — _Auto
-   explanation: _Auto is valid (underscore + letters). auto and register are keywords, cannot start with digit.
-
-30. **What is the type of 5.0?** *[nipu bhai mcq clouditorg exam]*  
-   (a) int  
-   (b) float  
-   (c) double  
-   (d) long double
-
-   answer: c — double
-   explanation: Floating-point literals without suffix are of type double in C.
-
-31. **Which of the following is not a valid escape sequence?** *[nipu bhai mcq clouditorg exam]*  
-   (a) \n  
-   (b) \t  
-   (c) \b  
-   (d) \s
-
-   answer: d — \s
-   explanation: \s is not a standard escape sequence in C.
-
-32. **Which of the following is a valid integer constant?** *[nipu bhai mcq clouditorg exam]*  
-   (a) 078  
-   (b) 0xFG  
-   (c) 123  
-   (d) 12.3
-
-   answer: c — 123
-   explanation: 078 invalid (octal digits 0-7 only), 0xFG invalid hex, 12.3 is float constant.
-
-33. **Which of the following is a valid C data type?** *[nipu bhai mcq clouditorg exam]*  
-   (a) integer  
-   (b) float  
-   (c) real  
-   (d) doublefloat
-
-   answer: b — float
-   explanation: float is a valid C data type
-
-34. **Which keyword is used to define a constant in C?** *[nipu bhai mcq clouditorg exam]*  
-   (a) final  
-   (b) const  
-   (c) define  
-   (d) constant
-
-   answer: b — const
-   explanation: const keyword is used to declare constants
-
-35. **Correct syntax?** *[nipu bhai mcq clouditorg exam]*  
-   (a) int variable_name;  
-   (b) int variable-name;  
-   (c) variable_name int;  
-   (d) int 2variablename;
-
-   answer: a — int variable_name;
-   explanation: Valid C identifier cannot contain hyphen and cannot start with digit.
-
-36. **Suppose a C program has the floating constant 2.5. What is the best way to treat it as a float data type?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
-   (a) 2.5d  
-   (b) float(2.5)  
-   (c) 2.5f  
-   (d) (double)2.5
-
-   answer: c — 2.5f  
-   explanation: The suffix f or F makes the constant a float literal.
-
-## Operators & Expressions (36)
 
 1. **a << 1 is equivalent to** *[nipu bhai mcq 34]*  
    (a) Multiplying a by 2  
@@ -1927,7 +1582,414 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: a — 9  
    explanation: The macro expands to 4+1\*4+1 = 4+4+1 = 9.
 
+37. **The statement printf("%d", 0 ? 5 : 3 ? 9 : 1); prints** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) 1  
+   (b) 3  
+   (c) 9  
+   (d) 5
+
+   answer: c — 9  
+   explanation: The ?: operator is right-associative: 0 ? 5 : (3 ? 9 : 1). 0 is false, then 3 is true, so the result is 9.
+
+38. **#define MUL(a,b) a\*b int x = 4; printf("%d", MUL(x+2, x+3)); What is printed?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) 42  
+   (b) 35  
+   (c) 30  
+   (d) 15
+
+   answer: d — 15  
+   explanation: The macro expands to x+2\*x+3 = 4 + 8 + 3 = 15.
+
+39. **What does printf("%d", x > y > z); print for x = 5, y = 3, z = 1?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) 0  
+   (b) 5  
+   (c) 3  
+   (d) 1
+
+   answer: a — 0  
+   explanation: x > y is 1 (true); then 1 > 1 is false, i.e. 0.
+
+40. **What is the output of printf("%d", 12 & 10 | 3);** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) 11  
+   (b) 15  
+   (c) 8  
+   (d) 3
+
+   answer: a — 11  
+   explanation: & has higher precedence than |: (12 & 10) = 8, and 8 | 3 = 11.
+
+## Data Types & Variables (37)
+
+
+1. **Which of the following is true for variable names in C?** *[nipu bhai mcq 32]*  
+   (a) They can contain alphanumeric characters as well as special characters  
+   (b) It is not an error to declare a variable to be one of the keywords(like goto, static)  
+   (c) Variable names cannot start with a digit  
+   (d) Variable can be of any length
+
+   answer: c — Variable names cannot start with a digit
+   explanation: A variable name must start with a letter or underscore, never a digit; keywords and special characters are not allowed.
+
+2. **How many bits are absolutely necessary to store an ASCII character?** *[nipu bhai mcq 33]*  
+   (a) 7  
+   (b) 8  
+   (c) 16  
+   (d) 15
+
+   answer: a — 7
+   explanation: Standard ASCII has 128 codes, so 7 bits are enough.
+
+3. **If 7 bits are used to store a character, the percentage reduction of needed storage will be** *[nipu bhai mcq 33]*  
+   (a) 22.5  
+   (b) 2.5  
+   (c) 8  
+   (d) 12.5
+
+   answer: d — 12.5
+   explanation: Using 7 bits instead of 8 saves 1/8 = 12.5% of the storage.
+
+4. **Choose the correct comments: In a bit-field** *[nipu bhai mcq 33]*  
+   (a) A field can be un-named  
+   (b) A field can be of width 0  
+   (c) If a field is un-named, its width must not be zero  
+   (d) A field must have a name
+
+   answer: a, b — A field can be un-named; A field can be of width 0
+   explanation: A bit-field may be unnamed (used for padding), and an unnamed field of width 0 forces alignment to the next unit.
+
+5. **The declaration : int x: 4; means** *[nipu bhai mcq 33]*  
+   (a) x is a four digit integer  
+   (b) x cannot be greater than a four digit integer  
+   (c) x is four-bit integer  
+   (d) None of the above
+
+   answer: c — x is four-bit integer
+   explanation: In a structure, int x : 4; declares a bit-field x that is 4 bits wide.
+
+6. **Bit-fields will be accommodated in a word** *[nipu bhai mcq 33]*  
+   (a) From left to right  
+   (b) From right to left  
+   (c) In a way that depends on the implementation  
+   (d) None of the above
+
+   answer: c — In a way that depends on the implementation
+   explanation: The order in which bit-fields are placed in a word (left to right or right to left) is implementation-defined.
+
+7. **Choose the correct statements:** *[nipu bhai mcq 43]*  
+   (a) Casting refers to implicit type conversion  
+   (b) Coercion refers to implicit type conversion  
+   (c) Casting refers to explicit type conversion  
+   (d) Both (b) and (c)
+
+   answer: d — Both (b) and (c)
+   explanation: Constant expressions are folded at compile time, adjacent string literals are joined at compile time, and a normal array's size must be known when compiling.
+
+8. **Choose the correct statements:** *[nipu bhai mcq 66]*  
+   (a) Enum variables can be assigned new values.  
+   (b) Enum variables can be compared.  
+   (c) Use of enumeration enhances the logical clarity of a program, Although it does not increase the power of C.  
+   (d) All of the above
+
+   answer: d — All of the above
+   explanation: Enum variables behave like integers, so they can be assigned and compared; enums mainly make code clearer.
+
+9. **The declaration** *[nipu bhai mcq 66]*  
+   ```c
+   enum cities
+       { barisal, jessore, natore = 1, jeru)
+   ```
+   assign the value 1 to
+
+   (a) barisal  
+   (b) natore  
+   (c) barisal and natore  
+   (d) jessore and natore
+
+   answer: d — jessore and natore
+   explanation: barisal = 0, jessore = 1, natore is set to 1 and jeru = 2, so jessore and natore both have value 1.
+
+10. **Bit field** *[nipu bhai mcq 69]*  
+   (a) Is a field having many sub-fields  
+   (b) Is a structure declaring the sizes of the members in terms of bits  
+   (c) Is a member of a structure whose size is specified in terms of bits  
+   (d) None of the above
+
+   answer: c — Is a member of a structure whose size is specified in terms of bits
+   explanation: A bit-field is a structure member whose width is given in bits.
+
+11. **Which Format Specifier is used for typing double data type?** *[nipu bhai mcq 75]*  
+   (a) %f  
+   (b) %1f  
+   (c) %d  
+   (d) %s
+
+   answer: b — %1f
+   explanation: %lf (written %1f in the book) reads a double with scanf; printf accepts %f or %lf for double.
+
+12. **Which of the following are not keywords in C?** *[nipu bhai mcq 78]*  
+   (a) printf  
+   (b) main  
+   (c) IF  
+   (d) None of these
+
+   answer: a, b, c — printf; main; IF
+   explanation: printf and main are ordinary identifiers (a library function and the entry function), and IF is not a keyword because C is case-sensitive (the keyword is if).
+
+13. **If integer needs two bytes of storage, then maximum value of an unsigned integer is** *[nipu bhai mcq 79]*  
+   (a) $2^{16} - 1$  
+   (b) $2^{15} - 1$  
+   (c) $2^{16}$  
+   (d) $2^{15}$
+
+   answer: a — $2^{16} - 1$
+   explanation: 16 unsigned bits hold 0 to 2¹⁶ − 1 = 65535.
+
+14. **If integer needs two bytes of storage, then maximum value of a signed integer is** *[nipu bhai mcq 79]*  
+   (a) $2^{16} - 1$  
+   (b) $2^{15} - 1$  
+   (c) $2^{16}$  
+   (d) $2^{15}$
+
+   answer: b — $2^{15} - 1$
+   explanation: One bit is used for the sign, so a 16-bit signed int goes up to 2¹⁵ − 1 = 32767.
+
+15. **Choose the false statements:** *[nipu bhai mcq 80]*  
+   (a) An identifier may start with an underscore  
+   (b) An identifier any end with an underscore  
+   (c) If is a valid identifier  
+   (d) The number of significant characters in an identifier is implementation dependent
+
+   answer: None — all four statements are true
+   explanation: An identifier may start or end with _, "If" is valid because C is case-sensitive (only "if" is a keyword), and the number of significant characters is implementation-defined, so no statement is false.
+
+16. **int i = 5; is a statement in a C program. Which of the following are true?** *[nipu bhai mcq 80]*  
+   (a) During execution, value of i may change but not its address  
+   (b) During execution both the address and value may change  
+   (c) Repeated execution may result in different addresses for i  
+   (d) i may not have an associated address
+
+   answer: a, c — During execution, value of i may change but not its address; Repeated execution may result in different addresses for i
+   explanation: Within one run i keeps the same address while its value can change; running the program again may place i at a different address.
+
+17. **What is the sizeof(char) in a 32-bit C compiler?** *[nipu bhai mcq 87]*  
+   (a) 1 bit  
+   (b) 2 bits  
+   (c) 1 Byte  
+   (d) 2 Bytes
+
+   answer: c — 1 Byte
+   explanation: sizeof(char) is always 1 byte in C, whatever the compiler.
+
+18. **What will be the output of the following C code?** *[nipu bhai mcq 87]*  
+   ```c
+   #include <stdio.h>
+   int main()
+   {
+       signed char chr;
+       chr = 128;
+       printf("%d\n", chr);
+       return 0;
+   }
+   ```
+
+   (a) 128  
+   (b) -128  
+   (c) Depends on the compiler  
+   (d) None of the mentioned
+
+   answer: b — CloudIT.com
+   explanation: const on the return type is allowed (it is ignored for an int value), so the call prints CloudIT.com once.
+
+19. **On a typical 64-bit platform (char=1, int=4, double=8 bytes with natural alignment), what is the size of struct S { char a; double b; int c; }?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 13 bytes  
+   (b) 20 bytes  
+   (c) 16 bytes  
+   (d) 24 bytes
+
+   answer: d — 24 bytes
+   explanation: a(1)+7 padding, b(8), c(4)+4 tail padding to a multiple of 8 = 24 bytes.
+
+20. **How many keywords are there in C?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 32  
+   (b) 64  
+   (c) 28  
+   (d) 40
+
+   answer: a — 32
+   explanation: C has 32 reserved keywords.
+
+21. **What does the following declaration define?** *[nipu bhai mcq clouditorg exam]*  
+   ```c
+   typedef float ht[100];
+   ht men, women;
+   ```
+   (a) men and women as floating-point variables  
+   (b) ht, men and women as floating-point variables  
+   (c) men and women as 100-element floating-point arrays  
+   (d) None of the above
+
+   answer: c — men and women as 100-element floating-point arrays
+   explanation: typedef makes ht an alias for the type float[100], so men and women are each arrays of 100 floats.
+
+22. **Which of the following is an invalid character constant?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 'a'  
+   (b) '\\'  
+   (c) '\n'  
+   (d) '/n'
+
+   answer: d — '/n'
+   explanation: Escape sequences start with a backslash, so '\n' and '\\' are valid. '/n' uses a forward slash, so it is two separate characters ('/' and 'n'), not a valid single character constant.
+
+23. **What is the output? (Assume a 4-byte int and an 8-byte double)** *[nipu bhai mcq clouditorg exam]*  
+   ```c
+   printf("%d ", sizeof(2.5));
+   printf("%d ", sizeof(2));
+   printf("%d", sizeof("A"));
+   ```
+   (a) 8 4 1  
+   (b) 4 4 1  
+   (c) 8 4 2  
+   (d) 4 4 2
+
+   answer: c — 8 4 2
+   explanation: 2.5 is a double (8 bytes), 2 is an int (4 bytes), and "A" is a char array holding 'A' plus the terminating '\0' (2 bytes).
+
+24. **By default, a real (floating-point) constant such as 3.14 in C is treated as** *[nipu bhai mcq clouditorg exam]*  
+   (a) float  
+   (b) double  
+   (c) long double  
+   (d) Depends on the memory model
+
+   answer: b — double
+   explanation: A floating constant without a suffix has type double. Use the f suffix for float and L for long double.
+
+25. **What is the result?** *[nipu bhai mcq clouditorg exam]*  
+   ```c
+   struct a {
+     int x = 5;
+     char name[] = "GATE";
+   };
+   struct a S;
+   printf("%d %s", S.x, S.name);
+   ```
+   (a) 5 GATE  
+   (b) 5 garbage value  
+   (c) Compiler error  
+   (d) Runtime error
+
+   answer: c — Compiler error
+   explanation: C does not allow initializers inside a structure declaration. Members get values only when a structure variable is initialized or assigned.
+
+26. **Which of the following is a valid token in C?** *[nipu bhai mcq clouditorg exam]*  
+   (a) printf  
+   (b) main()  
+   (c) int  
+   (d) +=
+
+   answer: d — +=
+   explanation: All options except possibly one are tokens; but += is a single token (operator). printf and int are keywords/identifiers, main() contains parentheses which are separate tokens. The safest and trickiest answer is += as a single multi-character operator token.
+
+27. **What is the size of 'int' on a typical 32-bit compiler?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 2 bytes  
+   (b) 4 bytes  
+   (c) 8 bytes  
+   (d) Compiler dependent
+
+   answer: b — 4 bytes
+   explanation: On a typical 32-bit compiler (ILP32), int is 4 bytes. The standard does leave it compiler-dependent, but the question says typical (the source key said D).
+
+28. **Which is a valid string literal?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 'Hello'  
+   (b) "Hello"  
+   (c) Hello  
+   (d) "H"
+
+   answer: b — "Hello"
+   explanation: String literals are enclosed in double quotes. '"Hello"' is just an example. Answer is B: "Hello".
+
+29. **Which of the following is a valid identifier?** *[nipu bhai mcq clouditorg exam]*  
+   (a) auto  
+   (b) register  
+   (c) _Auto  
+   (d) 2auto
+
+   answer: c — _Auto
+   explanation: _Auto is valid (underscore + letters). auto and register are keywords, cannot start with digit.
+
+30. **What is the type of 5.0?** *[nipu bhai mcq clouditorg exam]*  
+   (a) int  
+   (b) float  
+   (c) double  
+   (d) long double
+
+   answer: c — double
+   explanation: Floating-point literals without suffix are of type double in C.
+
+31. **Which of the following is not a valid escape sequence?** *[nipu bhai mcq clouditorg exam]*  
+   (a) \n  
+   (b) \t  
+   (c) \b  
+   (d) \s
+
+   answer: d — \s
+   explanation: \s is not a standard escape sequence in C.
+
+32. **Which of the following is a valid integer constant?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 078  
+   (b) 0xFG  
+   (c) 123  
+   (d) 12.3
+
+   answer: c — 123
+   explanation: 078 invalid (octal digits 0-7 only), 0xFG invalid hex, 12.3 is float constant.
+
+33. **Which of the following is a valid C data type?** *[nipu bhai mcq clouditorg exam]*  
+   (a) integer  
+   (b) float  
+   (c) real  
+   (d) doublefloat
+
+   answer: b — float
+   explanation: float is a valid C data type
+
+34. **Which keyword is used to define a constant in C?** *[nipu bhai mcq clouditorg exam]*  
+   (a) final  
+   (b) const  
+   (c) define  
+   (d) constant
+
+   answer: b — const
+   explanation: const keyword is used to declare constants
+
+35. **Correct syntax?** *[nipu bhai mcq clouditorg exam]*  
+   (a) int variable_name;  
+   (b) int variable-name;  
+   (c) variable_name int;  
+   (d) int 2variablename;
+
+   answer: a — int variable_name;
+   explanation: Valid C identifier cannot contain hyphen and cannot start with digit.
+
+36. **Suppose a C program has the floating constant 2.5. What is the best way to treat it as a float data type?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+   (a) 2.5d  
+   (b) float(2.5)  
+   (c) 2.5f  
+   (d) (double)2.5
+
+   answer: c — 2.5f  
+   explanation: The suffix f or F makes the constant a float literal.
+
+37. **On a typical 64-bit platform (char=1, int=4, double=8, natural alignment), the size of struct S { int a; char b; double c; char d; } is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) 16 bytes  
+   (b) 14 bytes  
+   (c) 20 bytes  
+   (d) 24 bytes
+
+   answer: d — 24 bytes  
+   explanation: a(4) + b(1) + 3 padding = 8, c(8) = 16, d(1) + 7 padding = 24.
+
 ## Programming Concepts (31)
+
 
 1. **Who developed the C programming language?** *[nipu bhai mcq 24], [nipu bhai mcq clouditorg exam]*  
    (a) Bjarne Stroustrup  
@@ -2260,7 +2322,8 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: d — none of the above
    explanation: Machine and assembly language are low-level; 'Japan language' is not a programming language, so none of the options is a high-level language.
 
-## Pointers & Memory Allocation (29)
+## Pointers & Memory Allocation (30)
+
 
 1. **Which of the following is false?** *[nipu bhai mcq 34]*  
    (a) Address is the numeric value associated with a memory location.  
@@ -2608,7 +2671,17 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: d — ->
    explanation: Arrow operator -> dereferences pointer and accesses member.
 
-## Control Statements & Loops (20)
+30. **int a[] = {3, 6, 9, 12, 15}; int \*p = a + 1; printf("%d", \*(p+2) - p[-1]); prints** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) 3  
+   (b) 6  
+   (c) 9  
+   (d) 12
+
+   answer: c — 9  
+   explanation: p points to a[1]. \*(p+2) = a[3] = 12 and p[-1] = a[0] = 3, so 12 - 3 = 9.
+
+## Control Statements & Loops (21)
+
 
 1. **Unrestricted use of goto is harmful, because it** *[nipu bhai mcq 173]*  
    (a) Makes debugging difficult  
@@ -2850,7 +2923,20 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: d — break  
    explanation: break leaves the loop at once; continue only skips to the next iteration.
 
+21. **How many times does the following loop execute?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   ```c
+   for (i = 1; i <= 100; i *= 3) printf("%d", i);
+   ```
+   (a) 5  
+   (b) 33  
+   (c) 100  
+   (d) 4
+
+   answer: a — 5  
+   explanation: i takes the values 1, 3, 9, 27, 81; the next value 243 is greater than 100.
+
 ## Storage Classes & Scope (12)
+
 
 1. **The value of an automatic variable that is declared but not initialized will be** *[nipu bhai mcq 43]*  
    (a) 0  
@@ -2976,6 +3062,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    explanation: extern tells compiler variable is defined in another file, implies global scope and external linkage.
 
 ## Recursion (5)
+
 
 1. **FORTRAN implementation do not permit recursion because** *[nipu bhai mcq 44]*  
    (a) They use static allocation for variables.  

@@ -1,138 +1,20 @@
 <!-- TOC START -->
-**Table of Contents** — 5 subtopics · 45 questions
+**Table of Contents** — 5 subtopics · 50 questions
 
 MCQ **practice questions** for **Operating System** — with answers and explanations. These came from no real exam, so they are kept out of `all-previous-year-question/mcq/` and are never counted in the previous-year count reports.
 
+- [Process Management & Scheduling (14)](#process-management--scheduling-14)
 - [OS Concepts & Multiprogramming (13)](#os-concepts--multiprogramming-13)
-- [Process Management & Scheduling (13)](#process-management--scheduling-13)
-- [Virtual Memory & Paging (10)](#virtual-memory--paging-10)
-- [File Systems & Disk Management (5)](#file-systems--disk-management-5)
+- [Virtual Memory & Paging (13)](#virtual-memory--paging-13)
+- [File Systems & Disk Management (6)](#file-systems--disk-management-6)
 - [Deadlock (4)](#deadlock-4)
 
 <!-- TOC END -->
 
 ---
 
-## OS Concepts & Multiprogramming (13)
+## Process Management & Scheduling (14)
 
-1. **Which of the following services is not an operating system service?** *[nipu bhai mcq clouditorg exam]*  
-   (a) User interface  
-   (b) Program execution  
-   (c) System calls  
-   (d) Error detection
-
-   answer: c — System calls
-   explanation: User interface, program execution and error detection are services the OS provides; a system call is the interface for requesting those services, not a service itself (the source key said User interface).
-
-2. **Which of the following best describes an operating system?** *[nipu bhai mcq clouditorg exam]*  
-   (a) A program that translates source code into machine code  
-   (b) Software that acts as an interface between the user and the computer hardware  
-   (c) A hardware chip that stores the BIOS  
-   (d) An application used only for managing files
-
-   answer: b — Software that acts as an interface between the user and the computer hardware
-   explanation: An OS manages hardware resources and provides the environment in which applications run, acting as the interface between user and hardware. Translating source code is the job of a compiler.
-
-3. **When a computer is powered on, the bootstrap program that starts it is usually stored in:** *[nipu bhai mcq clouditorg exam]*  
-   (a) RAM  
-   (b) Cache memory  
-   (c) The swap area of the hard disk  
-   (d) ROM or EEPROM (firmware)
-
-   answer: d — ROM or EEPROM (firmware)
-   explanation: The bootstrap program must survive power-off, so it is kept in non-volatile ROM or EEPROM, which is known as firmware.
-
-4. **Which part of the operating system is loaded into memory first during booting and stays there for the whole session?** *[nipu bhai mcq clouditorg exam]*  
-   (a) Kernel  
-   (b) Shell  
-   (c) Terminal  
-   (d) Text editor
-
-   answer: a — Kernel
-   explanation: The kernel is the core of the OS. It loads first and remains in memory at all times, handling communication between software and hardware.
-
-5. **A user program asks the operating system for a service, such as reading a file, through a:** *[nipu bhai mcq clouditorg exam]*  
-   (a) Bootstrap loader  
-   (b) Page table  
-   (c) System call  
-   (d) Device controller
-
-   answer: c — System call
-   explanation: System calls provide the interface between a running program and the services offered by the operating system.
-
-6. **In which type of kernel are most operating system services run in a separate address space from the core kernel?** *[nipu bhai mcq clouditorg exam]*  
-   (a) Monolithic kernel  
-   (b) Microkernel  
-   (c) Batch kernel  
-   (d) Spooling kernel
-
-   answer: b — Microkernel
-   explanation: In a microkernel, services are implemented in different address spaces. A monolithic kernel is a single block of code running in one address space.
-
-7. **The program that reads and interprets the commands typed by a user is called the:** *[nipu bhai mcq clouditorg exam]*  
-   (a) Shell  
-   (b) Kernel  
-   (c) Loader  
-   (d) Linker
-
-   answer: a — Shell
-   explanation: The shell is the command interpreter. It takes user commands and passes them to the kernel for execution.
-
-8. **In a batch operating system:** *[nipu bhai mcq clouditorg exam]*  
-   (a) Users interact with the computer directly through a terminal  
-   (b) Every task must respond within a strict time limit  
-   (c) Users prepare jobs offline and submit them to an operator, with no direct interaction  
-   (d) Processors in different machines share the workload
-
-   answer: c — Users prepare jobs offline and submit them to an operator, with no direct interaction
-   explanation: In batch systems, jobs are prepared offline (for example on punch cards) and handed to an operator. The user never interacts with the computer directly.
-
-9. **Which type of operating system suits military and space systems, where input must be processed within a very short, fixed time?** *[nipu bhai mcq clouditorg exam]*  
-   (a) Batch OS  
-   (b) Time-sharing OS  
-   (c) Network OS  
-   (d) Real-time OS
-
-   answer: d — Real-time OS
-   explanation: A real-time OS guarantees a very small time interval to process and respond to input, which is critical in military and space software.
-
-10. **Which statement about a 64-bit operating system is correct?** *[nipu bhai mcq clouditorg exam]*  
-   (a) It can run only on a 32-bit processor  
-   (b) It can address far more RAM than a 32-bit operating system  
-   (c) It processes only 32 bits of data at a time  
-   (d) It cannot run any 64-bit applications
-
-   answer: b — It can address far more RAM than a 32-bit operating system
-   explanation: A 32-bit system can use only about 4 GB of RAM (roughly 3.2 GB usable, per the notes), while a 64-bit system can theoretically address billions of GB.
-
-11. **The main advantage of multiprogramming is that it:** *[nipu bhai mcq clouditorg exam]*  
-   (a) Keeps the CPU busy by always having a job to run, increasing CPU utilization  
-   (b) Allows only one program in memory at a time  
-   (c) Removes the need for an operating system  
-   (d) Requires at least two processors
-
-   answer: a — Keeps the CPU busy by always having a job to run, increasing CPU utilization
-   explanation: Multiprogramming keeps several programs in memory so the CPU always has something to execute, which increases CPU utilization.
-
-12. **The ability of a computer system to use two or more CPUs at the same time is called:** *[nipu bhai mcq clouditorg exam]*  
-   (a) Multiprogramming  
-   (b) Multithreading  
-   (c) Batch processing  
-   (d) Multiprocessing
-
-   answer: d — Multiprocessing
-   explanation: Multiprocessing uses two or more processors, which improves performance and reliability. Multithreading runs several threads within a single process.
-
-13. **Initial program needed for computer start-up is** *[nipu bhai mcq clouditorg exam]*  
-   (a) Firmware  
-   (b) BIOS  
-   (c) Bootstrap program  
-   (d) Kernel
-
-   answer: c — Bootstrap program
-   explanation: Bootstrap loader starts the OS loading process.
-
-## Process Management & Scheduling (13)
 
 1. **Which of the following is a static (as opposed to a dynamic) entity?** *[nipu bhai mcq clouditorg exam]*  
    (a) Task  
@@ -251,7 +133,137 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    answer: a — First-Come-First-Served (FCFS)  
    explanation: With a huge quantum every process finishes in a single turn, in arrival order.
 
-## Virtual Memory & Paging (10)
+14. **Four processes arrive at time 0 with CPU bursts 6, 8, 7 and 3. The average waiting time under SJF is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) 7  
+   (b) 6  
+   (c) 9  
+   (d) 8
+
+   answer: a — 7  
+   explanation: Order 3, 6, 7, 8 gives waiting times 0, 3, 9, 16, whose average is 28/4 = 7.
+
+## OS Concepts & Multiprogramming (13)
+
+
+1. **Which of the following services is not an operating system service?** *[nipu bhai mcq clouditorg exam]*  
+   (a) User interface  
+   (b) Program execution  
+   (c) System calls  
+   (d) Error detection
+
+   answer: c — System calls
+   explanation: User interface, program execution and error detection are services the OS provides; a system call is the interface for requesting those services, not a service itself (the source key said User interface).
+
+2. **Which of the following best describes an operating system?** *[nipu bhai mcq clouditorg exam]*  
+   (a) A program that translates source code into machine code  
+   (b) Software that acts as an interface between the user and the computer hardware  
+   (c) A hardware chip that stores the BIOS  
+   (d) An application used only for managing files
+
+   answer: b — Software that acts as an interface between the user and the computer hardware
+   explanation: An OS manages hardware resources and provides the environment in which applications run, acting as the interface between user and hardware. Translating source code is the job of a compiler.
+
+3. **When a computer is powered on, the bootstrap program that starts it is usually stored in:** *[nipu bhai mcq clouditorg exam]*  
+   (a) RAM  
+   (b) Cache memory  
+   (c) The swap area of the hard disk  
+   (d) ROM or EEPROM (firmware)
+
+   answer: d — ROM or EEPROM (firmware)
+   explanation: The bootstrap program must survive power-off, so it is kept in non-volatile ROM or EEPROM, which is known as firmware.
+
+4. **Which part of the operating system is loaded into memory first during booting and stays there for the whole session?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Kernel  
+   (b) Shell  
+   (c) Terminal  
+   (d) Text editor
+
+   answer: a — Kernel
+   explanation: The kernel is the core of the OS. It loads first and remains in memory at all times, handling communication between software and hardware.
+
+5. **A user program asks the operating system for a service, such as reading a file, through a:** *[nipu bhai mcq clouditorg exam]*  
+   (a) Bootstrap loader  
+   (b) Page table  
+   (c) System call  
+   (d) Device controller
+
+   answer: c — System call
+   explanation: System calls provide the interface between a running program and the services offered by the operating system.
+
+6. **In which type of kernel are most operating system services run in a separate address space from the core kernel?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Monolithic kernel  
+   (b) Microkernel  
+   (c) Batch kernel  
+   (d) Spooling kernel
+
+   answer: b — Microkernel
+   explanation: In a microkernel, services are implemented in different address spaces. A monolithic kernel is a single block of code running in one address space.
+
+7. **The program that reads and interprets the commands typed by a user is called the:** *[nipu bhai mcq clouditorg exam]*  
+   (a) Shell  
+   (b) Kernel  
+   (c) Loader  
+   (d) Linker
+
+   answer: a — Shell
+   explanation: The shell is the command interpreter. It takes user commands and passes them to the kernel for execution.
+
+8. **In a batch operating system:** *[nipu bhai mcq clouditorg exam]*  
+   (a) Users interact with the computer directly through a terminal  
+   (b) Every task must respond within a strict time limit  
+   (c) Users prepare jobs offline and submit them to an operator, with no direct interaction  
+   (d) Processors in different machines share the workload
+
+   answer: c — Users prepare jobs offline and submit them to an operator, with no direct interaction
+   explanation: In batch systems, jobs are prepared offline (for example on punch cards) and handed to an operator. The user never interacts with the computer directly.
+
+9. **Which type of operating system suits military and space systems, where input must be processed within a very short, fixed time?** *[nipu bhai mcq clouditorg exam]*  
+   (a) Batch OS  
+   (b) Time-sharing OS  
+   (c) Network OS  
+   (d) Real-time OS
+
+   answer: d — Real-time OS
+   explanation: A real-time OS guarantees a very small time interval to process and respond to input, which is critical in military and space software.
+
+10. **Which statement about a 64-bit operating system is correct?** *[nipu bhai mcq clouditorg exam]*  
+   (a) It can run only on a 32-bit processor  
+   (b) It can address far more RAM than a 32-bit operating system  
+   (c) It processes only 32 bits of data at a time  
+   (d) It cannot run any 64-bit applications
+
+   answer: b — It can address far more RAM than a 32-bit operating system
+   explanation: A 32-bit system can use only about 4 GB of RAM (roughly 3.2 GB usable, per the notes), while a 64-bit system can theoretically address billions of GB.
+
+11. **The main advantage of multiprogramming is that it:** *[nipu bhai mcq clouditorg exam]*  
+   (a) Keeps the CPU busy by always having a job to run, increasing CPU utilization  
+   (b) Allows only one program in memory at a time  
+   (c) Removes the need for an operating system  
+   (d) Requires at least two processors
+
+   answer: a — Keeps the CPU busy by always having a job to run, increasing CPU utilization
+   explanation: Multiprogramming keeps several programs in memory so the CPU always has something to execute, which increases CPU utilization.
+
+12. **The ability of a computer system to use two or more CPUs at the same time is called:** *[nipu bhai mcq clouditorg exam]*  
+   (a) Multiprogramming  
+   (b) Multithreading  
+   (c) Batch processing  
+   (d) Multiprocessing
+
+   answer: d — Multiprocessing
+   explanation: Multiprocessing uses two or more processors, which improves performance and reliability. Multithreading runs several threads within a single process.
+
+13. **Initial program needed for computer start-up is** *[nipu bhai mcq clouditorg exam]*  
+   (a) Firmware  
+   (b) BIOS  
+   (c) Bootstrap program  
+   (d) Kernel
+
+   answer: c — Bootstrap program
+   explanation: Bootstrap loader starts the OS loading process.
+
+## Virtual Memory & Paging (13)
+
 
 1. **Thrashing in an operating system refers to:** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) CPU overheating  
@@ -343,7 +355,35 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    answer: b — Fixed-size blocks  
    explanation: Logical memory is divided into pages and physical memory into frames of equal size.
 
-## File Systems & Disk Management (5)
+11. **The reference string 7,0,1,2,0,3,0,4,2,3,0,3,2 is processed with 3 frames using LRU. The number of page faults is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) 9  
+   (b) 12  
+   (c) 8  
+   (d) 10
+
+   answer: a — 9  
+   explanation: Simulating LRU gives 9 page faults.
+
+12. **TLB access 10 ns, memory access 80 ns, TLB hit ratio 90%. The effective memory access time is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) 98 ns  
+   (b) 81 ns  
+   (c) 170 ns  
+   (d) 90 ns
+
+   answer: a — 98 ns  
+   explanation: 0.9 x (10 + 80) + 0.1 x (10 + 80 + 80) = 81 + 17 = 98 ns.
+
+13. **32-bit virtual addresses, 8 KB pages, 4-byte page table entries, single-level page table. The page table size is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) 4 MB  
+   (b) 2 MB  
+   (c) 512 KB  
+   (d) 1 MB
+
+   answer: b — 2 MB  
+   explanation: 2^32 / 2^13 = 2^19 entries x 4 bytes = 2 MB.
+
+## File Systems & Disk Management (6)
+
 
 1. **The time taken by a disk's read/write head to move to the required track is called:** *[nipu bhai mcq clouditorg exam]*  
    (a) Latency time  
@@ -390,7 +430,17 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    answer: b — 16TB
    explanation: In the classic NTFS implementation the maximum file size is 16 TB; 4 GB is the FAT32 file limit (the source key said 4GB).
 
+6. **The disk head is at 50. Requests: 82, 170, 43, 140, 24, 16, 190. The total head movement using SSTF is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) 310  
+   (b) 208  
+   (c) 264  
+   (d) 190
+
+   answer: b — 208  
+   explanation: SSTF order: 50→43→24→16→82→140→170→190 = 7+19+8+66+58+30+20 = 208.
+
 ## Deadlock (4)
+
 
 1. **Which of the following is NOT a necessary condition for deadlock?** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) Hold and wait  

@@ -1,26 +1,27 @@
 <!-- TOC START -->
-**Table of Contents** — 12 subtopics · 78 questions
+**Table of Contents** — 12 subtopics · 87 questions
 
 MCQ **practice questions** for **Computer Networks** — with answers and explanations. These came from no real exam, so they are kept out of `all-previous-year-question/mcq/` and are never counted in the previous-year count reports.
 
 - [Application Layer Protocols (18)](#application-layer-protocols-18)
-- [Subnetting & IP Addressing (14)](#subnetting--ip-addressing-14)
+- [Subnetting & IP Addressing (18)](#subnetting--ip-addressing-18)
 - [Network Devices & Configuration (13)](#network-devices--configuration-13)
 - [OSI & TCP-IP Model (11)](#osi--tcp-ip-model-11)
+- [Multiplexing & Data Rate (6)](#multiplexing--data-rate-6)
 - [Physical Layer & Transmission Media (5)](#physical-layer--transmission-media-5)
 - [Switching Techniques (5)](#switching-techniques-5)
 - [Networking Fundamentals & Terminology (4)](#networking-fundamentals--terminology-4)
 - [Wireless & Mobile Communication (2)](#wireless--mobile-communication-2)
-- [Multiplexing & Data Rate (2)](#multiplexing--data-rate-2)
 - [Routing Protocols (2)](#routing-protocols-2)
+- [Error Detection & Correction (2)](#error-detection--correction-2)
 - [Data Transmission & Modes (1)](#data-transmission--modes-1)
-- [Error Detection & Correction (1)](#error-detection--correction-1)
 
 <!-- TOC END -->
 
 ---
 
 ## Application Layer Protocols (18)
+
 
 1. **The range of port numbers (16-bit) is** *[nipu bhai mcq clouditorg exam]*  
    (a) 0 to 65535  
@@ -67,7 +68,7 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    answer: a — Discover
    explanation: DORA = Discover, Offer, Request, Acknowledge.
 
-6. **The DHCP server listens on UDP port** *[nipu bhai mcq clouditorg exam]*  
+6. **The DHCP server listens on UDP port** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
    (a) 53  
    (b) 68  
    (c) 25  
@@ -182,7 +183,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    answer: b — it is an application layer protocol
    explanation: IRC is an application-layer real-time chat protocol.
 
-## Subnetting & IP Addressing (14)
+## Subnetting & IP Addressing (18)
+
 
 1. **The default subnet mask of a Class C network is** *[nipu bhai mcq clouditorg exam]*  
    (a) 255.0.0.0  
@@ -310,7 +312,44 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    answer: d — 14  
    explanation: 2^4 - 2 = 14.
 
+15. **What is the broadcast address of 172.20.130.45/21?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) 172.20.131.255  
+   (b) 172.20.130.255  
+   (c) 172.20.143.255  
+   (d) 172.20.135.255
+
+   answer: d — 172.20.135.255  
+   explanation: /21 gives blocks of 8 in the third octet: 128-135, so the broadcast is 172.20.135.255.
+
+16. **The number of usable host addresses in a /22 network is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) 1024  
+   (b) 1022  
+   (c) 2046  
+   (d) 510
+
+   answer: b — 1022  
+   explanation: 2^10 - 2 = 1022.
+
+17. **What is the network address of 10.5.77.200/18?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) 10.5.0.0  
+   (b) 10.5.64.0  
+   (c) 10.5.77.0  
+   (d) 10.5.128.0
+
+   answer: b — 10.5.64.0  
+   explanation: /18 gives blocks of 64 in the third octet; 77 lies in 64-127.
+
+18. **The maximum number of usable hosts in a Class B network (no subnetting) is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) 65534  
+   (b) 16382  
+   (c) 254  
+   (d) 65536
+
+   answer: a — 65534  
+   explanation: 2^16 - 2 = 65534.
+
 ## Network Devices & Configuration (13)
+
 
 1. **The device that connects different networks and forwards packets using IP addresses is a** *[nipu bhai mcq clouditorg exam]*  
    (a) hub  
@@ -431,6 +470,7 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
 
 ## OSI & TCP-IP Model (11)
 
+
 1. **How many layers are there in the OSI model?** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) 7  
    (b) 4  
@@ -530,7 +570,65 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    answer: b — 16 bits
    explanation: UDP source/destination ports are 16-bit fields.
 
+## Multiplexing & Data Rate (6)
+
+
+1. **Router processes packets at 1 Gbps; if 10 packets (1200 bytes each) arrive at once, queuing delay for the 10th packet (in µs) is:** *[nipu bhai mcq clouditorg exam]*  
+   (a) 96  
+   (b) 86.4  
+   (c) 115.2  
+   (d) 120
+
+   answer: b — 86.4
+   explanation: Each packet takes 1200 x 8 / 10^9 s = 9.6 µs. The 10th packet waits for 9 packets: 9 x 9.6 = 86.4 µs.
+
+2. **Correct statement about DWDM** *[nipu bhai mcq clouditorg exam]*  
+   (a) It can transmit data at very high speeds  
+   (b) It can transmit very slow speeds  
+   (c) DWSM stands for digital wave division multiplexing  
+   (d) None of these
+
+   answer: a — It can transmit data at very high speeds
+   explanation: DWDM supports high-capacity optical transmission.
+
+3. **Stop-and-wait: transmission time 2 ms, one-way propagation delay 10 ms. The link utilisation is approximately** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) 8.3%  
+   (b) 20%  
+   (c) 16.7%  
+   (d) 9.09%
+
+   answer: d — 9.09%  
+   explanation: U = Tt/(Tt + 2Tp) = 2/(2 + 20) ≈ 9.09%.
+
+4. **The maximum sender window size in Go-Back-N with 5-bit sequence numbers is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) 32  
+   (b) 16  
+   (c) 15  
+   (d) 31
+
+   answer: d — 31  
+   explanation: Go-Back-N window ≤ 2^k - 1 = 31.
+
+5. **A router transmits at 1 Gbps. Eight 1500-byte packets arrive at once. The queuing delay of the 8th packet is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) 72 µs  
+   (b) 96 µs  
+   (c) 84 µs  
+   (d) 12 µs
+
+   answer: c — 84 µs  
+   explanation: Each packet takes 12,000 bits / 10⁹ = 12 µs; the 8th waits for 7 packets: 7 x 12 = 84 µs.
+
+6. **Propagation delay of a 2000 km link with signal speed 2 x 10⁸ m/s is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) 20 ms  
+   (b) 1 ms  
+   (c) 100 ms  
+   (d) 10 ms
+
+   answer: d — 10 ms  
+   explanation: Delay = distance / speed = 2 x 10⁶ / 2 x 10⁸ = 0.01 s = 10 ms.
+
 ## Physical Layer & Transmission Media (5)
+
 
 1. **Which cable is commonly used for analog CCTV cameras?** *[nipu bhai mcq clouditorg exam]*  
    (a) Coaxial Cable  
@@ -579,6 +677,7 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
 
 ## Switching Techniques (5)
 
+
 1. **ATM networks are?** *[nipu bhai mcq clouditorg exam]*  
    (a) connectionless  
    (b) Connection oriented  
@@ -626,6 +725,7 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
 
 ## Networking Fundamentals & Terminology (4)
 
+
 1. **The server that stores the Active Directory database and checks logins is the** *[nipu bhai mcq clouditorg exam]*  
    (a) Print server  
    (b) DHCP relay  
@@ -664,6 +764,7 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
 
 ## Wireless & Mobile Communication (2)
 
+
 1. **Which of the following is a type of wireless communication?** *[nipu bhai mcq clouditorg exam]*  
    (a) LAN  
    (b) WAN  
@@ -682,27 +783,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    answer: a — GFSK
    explanation: Basic-rate Bluetooth uses Gaussian frequency-shift keying (GFSK).
 
-## Multiplexing & Data Rate (2)
-
-1. **Router processes packets at 1 Gbps; if 10 packets (1200 bytes each) arrive at once, queuing delay for the 10th packet (in µs) is:** *[nipu bhai mcq clouditorg exam]*  
-   (a) 96  
-   (b) 86.4  
-   (c) 115.2  
-   (d) 120
-
-   answer: b — 86.4
-   explanation: Each packet takes 1200 x 8 / 10^9 s = 9.6 µs. The 10th packet waits for 9 packets: 9 x 9.6 = 86.4 µs.
-
-2. **Correct statement about DWDM** *[nipu bhai mcq clouditorg exam]*  
-   (a) It can transmit data at very high speeds  
-   (b) It can transmit very slow speeds  
-   (c) DWSM stands for digital wave division multiplexing  
-   (d) None of these
-
-   answer: a — It can transmit data at very high speeds
-   explanation: DWDM supports high-capacity optical transmission.
-
 ## Routing Protocols (2)
+
 
 1. **Which Routing Protocol Uses Hop Count as a Metric?** *[nipu bhai mcq clouditorg exam]*  
    (a) OSPF  
@@ -722,18 +804,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    answer: d — Checksum
    explanation: TTL changes and header checksum is recalculated.
 
-## Data Transmission & Modes (1)
+## Error Detection & Correction (2)
 
-1. **Maximum efficiency of slotted aloha at G=1 is** *[nipu bhai mcq clouditorg exam]*  
-   (a) 36.8  
-   (b) 35.8  
-   (c) 35.5  
-   (d) 37.8
-
-   answer: a — 36.8
-   explanation: Efficiency is 1/e = 0.368 = 36.8%.
-
-## Error Detection & Correction (1)
 
 1. **Which statement is true about error detection techniques?** *[nipu bhai mcq clouditorg exam]*  
    (a) CRC can detect and correct errors  
@@ -743,3 +815,24 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
 
    answer: d — All of these
    explanation: The key given is All of these, but CRC only detects errors (it cannot correct them) and Hamming code (d=3) detects up to 2-bit errors, so the question looks flawed.
+
+2. **Minimum number of parity bits needed in a Hamming code for 7 data bits is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) 5  
+   (b) 3  
+   (c) 4  
+   (d) 7
+
+   answer: c — 4  
+   explanation: 2^r ≥ m + r + 1: r = 3 gives 8 ≥ 11 (no), r = 4 gives 16 ≥ 12 (yes).
+
+## Data Transmission & Modes (1)
+
+
+1. **Maximum efficiency of slotted aloha at G=1 is** *[nipu bhai mcq clouditorg exam]*  
+   (a) 36.8  
+   (b) 35.8  
+   (c) 35.5  
+   (d) 37.8
+
+   answer: a — 36.8
+   explanation: Efficiency is 1/e = 0.368 = 36.8%.

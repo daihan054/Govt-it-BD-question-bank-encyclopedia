@@ -1,5 +1,5 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 255 questions
+**Table of Contents** — 7 subtopics · 257 questions
 
 MCQ **practice questions** for **Software Engineering** — with answers and explanations. These came from no real exam, so they are kept out of `all-previous-year-question/mcq/` and are never counted in the previous-year count reports.
 
@@ -7,15 +7,16 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
 - [Software Engineering Fundamentals (56)](#software-engineering-fundamentals-56)
 - [Cost Estimation & COCOMO (34)](#cost-estimation--cocomo-34)
 - [Software Requirements Engineering (32)](#software-requirements-engineering-32)
-- [Software Design & Metrics (29)](#software-design--metrics-29)
+- [Software Design & Metrics (30)](#software-design--metrics-30)
 - [Software Quality & Reliability (25)](#software-quality--reliability-25)
-- [Software Testing (18)](#software-testing-18)
+- [Software Testing (19)](#software-testing-19)
 
 <!-- TOC END -->
 
 ---
 
 ## SDLC Models (61)
+
 
 1. **Spiral Model was developed by** *[nipu bhai mcq 397]*  
    (a) Bev Little wood  
@@ -610,6 +611,7 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
 
 ## Software Engineering Fundamentals (56)
 
+
 1. **Software is** *[nipu bhai mcq 395]*  
    (a) Superset of programs  
    (b) Subset of programs  
@@ -1140,6 +1142,7 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
 
 ## Cost Estimation & COCOMO (34)
 
+
 1. **Effort is measured in terms of:** *[nipu bhai mcq 396]*  
    (a) Person-months  
    (b) Rupees  
@@ -1480,6 +1483,7 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
 
 ## Software Requirements Engineering (32)
 
+
 1. **Which one is not a step of requirement engineering?** *[nipu bhai mcq 399]*  
    (a) Requirements elicitation  
    (b) Requirements analysis  
@@ -1768,7 +1772,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    answer: c — Performance
    explanation: Response-time targets describe performance.
 
-## Software Design & Metrics (29)
+## Software Design & Metrics (30)
+
 
 1. **Which is not a product metric?** *[nipu bhai mcq 396]*  
    (a) Size  
@@ -2031,7 +2036,7 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    answer: a — Classification
    explanation: Abstraction, coupling (with cohesion — functional independence) and separation of concerns are basic design concepts; classification is not one of them (the source key said Separation of concern, which is wrong).
 
-29. **A good software design should have:** *[nipu bhai mcq clouditorg exam]*  
+29. **A good software design should have:** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
    (a) High cohesion and low coupling  
    (b) Low cohesion and low coupling  
    (c) High cohesion and high coupling  
@@ -2040,7 +2045,17 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    answer: a — High cohesion and low coupling
    explanation: Modules should be internally focused and minimally dependent on each other.
 
+30. **A control-flow graph has 14 edges and 11 nodes (one connected component). The cyclomatic complexity is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) 25  
+   (b) 5  
+   (c) 4  
+   (d) 3
+
+   answer: b — 5  
+   explanation: V(G) = E - N + 2P = 14 - 11 + 2 = 5.
+
 ## Software Quality & Reliability (25)
+
 
 1. **Which one is a quality attribute?** *[nipu bhai mcq 401]*  
    (a) Reliability  
@@ -2291,7 +2306,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    answer: d — High availability usually results in low performance
    explanation: Making a system highly available needs redundancy, replication and health checks, which add overhead and usually lower performance; portability also tends to cost performance (the source key said C, which is doubtful).
 
-## Software Testing (18)
+## Software Testing (19)
+
 
 1. **Software testing is** *[nipu bhai mcq 404]*  
    (a) The process of demonstrating that errors are not present  
@@ -2489,3 +2505,12 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
 
    answer: a — Functionality without knowledge of the internal code
    explanation: Black-box testers focus on inputs and expected outputs.
+
+19. **Which testing technique uses knowledge of the internal code structure?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) Black-box testing  
+   (b) Acceptance testing  
+   (c) Beta testing  
+   (d) White-box testing
+
+   answer: d — White-box testing  
+   explanation: White-box tests are designed from the internal logic of the code.

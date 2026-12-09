@@ -1,12 +1,12 @@
 <!-- TOC START -->
-**Table of Contents** — 9 subtopics · 229 questions
+**Table of Contents** — 9 subtopics · 240 questions
 
 MCQ **practice questions** for **Algorithm** — questions and options only. These came from no real exam, so they are kept out of `all-previous-year-question/mcq/` and are never counted in the previous-year count reports.
 
-- [Sorting Algorithms (58)](#sorting-algorithms-58)
-- [Graph Algorithms (43)](#graph-algorithms-43)
-- [Complexity & Analysis (38)](#complexity--analysis-38)
-- [Dynamic Programming & Greedy (36)](#dynamic-programming--greedy-36)
+- [Sorting Algorithms (62)](#sorting-algorithms-62)
+- [Graph Algorithms (46)](#graph-algorithms-46)
+- [Complexity & Analysis (39)](#complexity--analysis-39)
+- [Dynamic Programming & Greedy (39)](#dynamic-programming--greedy-39)
 - [Algorithm Design Paradigms (29)](#algorithm-design-paradigms-29)
 - [Searching Algorithms (13)](#searching-algorithms-13)
 - [NP-Completeness & Computability (5)](#np-completeness--computability-5)
@@ -17,7 +17,8 @@ MCQ **practice questions** for **Algorithm** — questions and options only. The
 
 ---
 
-## Sorting Algorithms (58)
+## Sorting Algorithms (62)
+
 
 1. **The binary tree sort implemented using a self–balancing binary search tree takes ____ time is worst case.** *[nipu bhai mcq 132]*  
    (a) O(nlogn)  
@@ -373,7 +374,32 @@ MCQ **practice questions** for **Algorithm** — questions and options only. The
    (c) Heap sort  
    (d) Insertion sort
 
-## Graph Algorithms (43)
+59. **A machine needs 150 sec to sort 3000 names by quick sort. The time needed to sort 300 names is approximately** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) 5 sec  
+   (b) 10.7 sec  
+   (c) 30 sec  
+   (d) 15 sec
+
+60. **A machine took 100 sec to sort 100 names using bubble sort. In 900 sec, it can sort approximately** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) 300 names  
+   (b) 900 names  
+   (c) 200 names  
+   (d) 600 names
+
+61. **The number of swaps bubble sort needs to sort 7, 3, 9, 2, 8, 1 in ascending order is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) 9  
+   (b) 11  
+   (c) 10  
+   (d) 15
+
+62. **The maximum number of comparisons needed to merge two sorted lists of sizes 14 and 11 is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) 24  
+   (b) 154  
+   (c) 11  
+   (d) 25
+
+## Graph Algorithms (46)
+
 
 1. **Which traversal method uses a queue?** *[nipu bhai mcq 122]*  
    (a) DFS  
@@ -657,7 +683,26 @@ MCQ **practice questions** for **Algorithm** — questions and options only. The
    (c) Bellman-Ford  
    (d) Floyd-Warshall
 
-## Complexity & Analysis (38)
+44. **The number of spanning trees of the complete graph with 5 vertices is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) 125  
+   (b) 25  
+   (c) 60  
+   (d) 120
+
+45. **Undirected weighted graph: AB=7, AC=9, AF=14, BC=10, BD=15, CD=11, CF=2, DE=6, EF=9. The shortest distance from A to E is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) 21  
+   (b) 24  
+   (c) 20  
+   (d) 22
+
+46. **For the same graph (AB=7, AC=9, AF=14, BC=10, BD=15, CD=11, CF=2, DE=6, EF=9), the weight of the minimum spanning tree is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) 38  
+   (b) 31  
+   (c) 35  
+   (d) 33
+
+## Complexity & Analysis (39)
+
 
 1. **The Complexity of an algorithm depends upon ________** *[nipu bhai mcq 143]*  
    (a) Time only  
@@ -956,7 +1001,14 @@ MCQ **practice questions** for **Algorithm** — questions and options only. The
    (c) Θ(log n)  
    (d) Θ(n)
 
-## Dynamic Programming & Greedy (36)
+39. **Solve T(n) = 4T(n/2) + n².** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) Θ(n²)  
+   (b) Θ(n³)  
+   (c) Θ(n log n)  
+   (d) Θ(n² log n)
+
+## Dynamic Programming & Greedy (39)
+
 
 1. **An algorithm which uses the past results and uses them to find the new results is ____** *[nipu bhai mcq 143]*  
    (a) Brute Force  
@@ -1174,7 +1226,26 @@ MCQ **practice questions** for **Algorithm** — questions and options only. The
    (c) Bellman-Ford algorithm  
    (d) Kruskal's algorithm
 
+37. **The length of the longest common subsequence of ABCDGH and AEDFHR is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) 4  
+   (b) 5  
+   (c) 2  
+   (d) 3
+
+38. **0/1 knapsack: weights {2,3,4,5}, values {3,4,5,6} and capacity 5. The maximum value is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) 8  
+   (b) 6  
+   (c) 9  
+   (d) 7
+
+39. **Huffman coding is applied to frequencies 3, 5, 7, 9, 12. The total weighted code length (sum of frequency x code length) is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) 76  
+   (b) 80  
+   (c) 72  
+   (d) 84
+
 ## Algorithm Design Paradigms (29)
+
 
 1. **An algorithm in which we divide the problem into subproblems and then we combine the subsolutions to form a solution to is known as ____________** *[nipu bhai mcq 142]*  
    (a) Brute Force  
@@ -1400,6 +1471,7 @@ MCQ **practice questions** for **Algorithm** — questions and options only. The
 
 ## Searching Algorithms (13)
 
+
 1. **Where is linear searching used?** *[nipu bhai mcq 150]*  
    (a) Used all the time  
    (b) When the list has only a few elements  
@@ -1480,6 +1552,7 @@ MCQ **practice questions** for **Algorithm** — questions and options only. The
 
 ## NP-Completeness & Computability (5)
 
+
 1. **A problem in NP is NP-complete if** *[nipu bhai mcq 164]*  
    (a) It can be reduced to the 3-SAT problem in polynomial time.  
    (b) The 3-SAT problem can be reduced to it in polynomial time.  
@@ -1512,6 +1585,7 @@ MCQ **practice questions** for **Algorithm** — questions and options only. The
 
 ## String Matching & Computational Geometry (4)
 
+
 1. **Which of the following is NOT a string matching algorithm?** *[nipu bhai mcq 178]*  
    (a) Rabin-Karp  
    (b) Knuth-Morris-Pratt (KMP)  
@@ -1537,6 +1611,7 @@ MCQ **practice questions** for **Algorithm** — questions and options only. The
    (d) O(log n)
 
 ## Parallel Algorithms & Speedup (3)
+
 
 1. **Which of the following problems is often solved using parallel algorithms?** *[nipu bhai mcq 178]*  
    (a) Matrix Multiplication  

@@ -1,26 +1,27 @@
 <!-- TOC START -->
-**Table of Contents** — 12 subtopics · 78 questions
+**Table of Contents** — 12 subtopics · 87 questions
 
 MCQ **practice questions** for **Computer Networks** — questions and options only. These came from no real exam, so they are kept out of `all-previous-year-question/mcq/` and are never counted in the previous-year count reports.
 
 - [Application Layer Protocols (18)](#application-layer-protocols-18)
-- [Subnetting & IP Addressing (14)](#subnetting--ip-addressing-14)
+- [Subnetting & IP Addressing (18)](#subnetting--ip-addressing-18)
 - [Network Devices & Configuration (13)](#network-devices--configuration-13)
 - [OSI & TCP-IP Model (11)](#osi--tcp-ip-model-11)
+- [Multiplexing & Data Rate (6)](#multiplexing--data-rate-6)
 - [Physical Layer & Transmission Media (5)](#physical-layer--transmission-media-5)
 - [Switching Techniques (5)](#switching-techniques-5)
 - [Networking Fundamentals & Terminology (4)](#networking-fundamentals--terminology-4)
 - [Wireless & Mobile Communication (2)](#wireless--mobile-communication-2)
-- [Multiplexing & Data Rate (2)](#multiplexing--data-rate-2)
 - [Routing Protocols (2)](#routing-protocols-2)
+- [Error Detection & Correction (2)](#error-detection--correction-2)
 - [Data Transmission & Modes (1)](#data-transmission--modes-1)
-- [Error Detection & Correction (1)](#error-detection--correction-1)
 
 <!-- TOC END -->
 
 ---
 
 ## Application Layer Protocols (18)
+
 
 1. **The range of port numbers (16-bit) is** *[nipu bhai mcq clouditorg exam]*  
    (a) 0 to 65535  
@@ -52,7 +53,7 @@ MCQ **practice questions** for **Computer Networks** — questions and options o
    (c) Request  
    (d) Acknowledge
 
-6. **The DHCP server listens on UDP port** *[nipu bhai mcq clouditorg exam]*  
+6. **The DHCP server listens on UDP port** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
    (a) 53  
    (b) 68  
    (c) 25  
@@ -128,7 +129,8 @@ MCQ **practice questions** for **Computer Networks** — questions and options o
    (c) works on proxy model  
    (d) all of these
 
-## Subnetting & IP Addressing (14)
+## Subnetting & IP Addressing (18)
+
 
 1. **The default subnet mask of a Class C network is** *[nipu bhai mcq clouditorg exam]*  
    (a) 255.0.0.0  
@@ -214,7 +216,32 @@ MCQ **practice questions** for **Computer Networks** — questions and options o
    (c) 16  
    (d) 14
 
+15. **What is the broadcast address of 172.20.130.45/21?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) 172.20.131.255  
+   (b) 172.20.130.255  
+   (c) 172.20.143.255  
+   (d) 172.20.135.255
+
+16. **The number of usable host addresses in a /22 network is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) 1024  
+   (b) 1022  
+   (c) 2046  
+   (d) 510
+
+17. **What is the network address of 10.5.77.200/18?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) 10.5.0.0  
+   (b) 10.5.64.0  
+   (c) 10.5.77.0  
+   (d) 10.5.128.0
+
+18. **The maximum number of usable hosts in a Class B network (no subnetting) is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) 65534  
+   (b) 16382  
+   (c) 254  
+   (d) 65536
+
 ## Network Devices & Configuration (13)
+
 
 1. **The device that connects different networks and forwards packets using IP addresses is a** *[nipu bhai mcq clouditorg exam]*  
    (a) hub  
@@ -296,6 +323,7 @@ MCQ **practice questions** for **Computer Networks** — questions and options o
 
 ## OSI & TCP-IP Model (11)
 
+
 1. **How many layers are there in the OSI model?** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) 7  
    (b) 4  
@@ -362,7 +390,47 @@ MCQ **practice questions** for **Computer Networks** — questions and options o
    (c) 20 bits  
    (d) 32 bits
 
+## Multiplexing & Data Rate (6)
+
+
+1. **Router processes packets at 1 Gbps; if 10 packets (1200 bytes each) arrive at once, queuing delay for the 10th packet (in µs) is:** *[nipu bhai mcq clouditorg exam]*  
+   (a) 96  
+   (b) 86.4  
+   (c) 115.2  
+   (d) 120
+
+2. **Correct statement about DWDM** *[nipu bhai mcq clouditorg exam]*  
+   (a) It can transmit data at very high speeds  
+   (b) It can transmit very slow speeds  
+   (c) DWSM stands for digital wave division multiplexing  
+   (d) None of these
+
+3. **Stop-and-wait: transmission time 2 ms, one-way propagation delay 10 ms. The link utilisation is approximately** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) 8.3%  
+   (b) 20%  
+   (c) 16.7%  
+   (d) 9.09%
+
+4. **The maximum sender window size in Go-Back-N with 5-bit sequence numbers is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) 32  
+   (b) 16  
+   (c) 15  
+   (d) 31
+
+5. **A router transmits at 1 Gbps. Eight 1500-byte packets arrive at once. The queuing delay of the 8th packet is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) 72 µs  
+   (b) 96 µs  
+   (c) 84 µs  
+   (d) 12 µs
+
+6. **Propagation delay of a 2000 km link with signal speed 2 x 10⁸ m/s is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) 20 ms  
+   (b) 1 ms  
+   (c) 100 ms  
+   (d) 10 ms
+
 ## Physical Layer & Transmission Media (5)
+
 
 1. **Which cable is commonly used for analog CCTV cameras?** *[nipu bhai mcq clouditorg exam]*  
    (a) Coaxial Cable  
@@ -396,6 +464,7 @@ MCQ **practice questions** for **Computer Networks** — questions and options o
 
 ## Switching Techniques (5)
 
+
 1. **ATM networks are?** *[nipu bhai mcq clouditorg exam]*  
    (a) connectionless  
    (b) Connection oriented  
@@ -428,6 +497,7 @@ MCQ **practice questions** for **Computer Networks** — questions and options o
 
 ## Networking Fundamentals & Terminology (4)
 
+
 1. **The server that stores the Active Directory database and checks logins is the** *[nipu bhai mcq clouditorg exam]*  
    (a) Print server  
    (b) DHCP relay  
@@ -454,6 +524,7 @@ MCQ **practice questions** for **Computer Networks** — questions and options o
 
 ## Wireless & Mobile Communication (2)
 
+
 1. **Which of the following is a type of wireless communication?** *[nipu bhai mcq clouditorg exam]*  
    (a) LAN  
    (b) WAN  
@@ -466,21 +537,8 @@ MCQ **practice questions** for **Computer Networks** — questions and options o
    (c) BPSK  
    (d) MSK
 
-## Multiplexing & Data Rate (2)
-
-1. **Router processes packets at 1 Gbps; if 10 packets (1200 bytes each) arrive at once, queuing delay for the 10th packet (in µs) is:** *[nipu bhai mcq clouditorg exam]*  
-   (a) 96  
-   (b) 86.4  
-   (c) 115.2  
-   (d) 120
-
-2. **Correct statement about DWDM** *[nipu bhai mcq clouditorg exam]*  
-   (a) It can transmit data at very high speeds  
-   (b) It can transmit very slow speeds  
-   (c) DWSM stands for digital wave division multiplexing  
-   (d) None of these
-
 ## Routing Protocols (2)
+
 
 1. **Which Routing Protocol Uses Hop Count as a Metric?** *[nipu bhai mcq clouditorg exam]*  
    (a) OSPF  
@@ -494,18 +552,26 @@ MCQ **practice questions** for **Computer Networks** — questions and options o
    (c) Destination address  
    (d) Checksum
 
-## Data Transmission & Modes (1)
+## Error Detection & Correction (2)
 
-1. **Maximum efficiency of slotted aloha at G=1 is** *[nipu bhai mcq clouditorg exam]*  
-   (a) 36.8  
-   (b) 35.8  
-   (c) 35.5  
-   (d) 37.8
-
-## Error Detection & Correction (1)
 
 1. **Which statement is true about error detection techniques?** *[nipu bhai mcq clouditorg exam]*  
    (a) CRC can detect and correct errors  
    (b) Error detection cannot be used on simplex links  
    (c) Hamming code can detect up to 3-bit errors  
    (d) All of these
+
+2. **Minimum number of parity bits needed in a Hamming code for 7 data bits is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) 5  
+   (b) 3  
+   (c) 4  
+   (d) 7
+
+## Data Transmission & Modes (1)
+
+
+1. **Maximum efficiency of slotted aloha at G=1 is** *[nipu bhai mcq clouditorg exam]*  
+   (a) 36.8  
+   (b) 35.8  
+   (c) 35.5  
+   (d) 37.8

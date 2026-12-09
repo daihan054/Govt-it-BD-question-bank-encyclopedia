@@ -1,12 +1,12 @@
 <!-- TOC START -->
-**Table of Contents** — 9 subtopics · 27 questions
+**Table of Contents** — 9 subtopics · 30 questions
 
 MCQ **practice questions** for **Math** — with answers and explanations. These came from no real exam, so they are kept out of `all-previous-year-question/mcq/` and are never counted in the previous-year count reports.
 
+- [Analytical Reasoning (7)](#analytical-reasoning-7)
 - [Basic Arithmetic (6)](#basic-arithmetic-6)
 - [Algebra (5)](#algebra-5)
 - [Geometry (4)](#geometry-4)
-- [Analytical Reasoning (4)](#analytical-reasoning-4)
 - [Percentage, Profit & Loss (3)](#percentage-profit--loss-3)
 - [Ratio & Proportion (2)](#ratio--proportion-2)
 - [Time & Work (1)](#time--work-1)
@@ -17,7 +17,74 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
 
 ---
 
+## Analytical Reasoning (7)
+
+
+1. **Book : Cover :: Painting : ?** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+   (a) Example  
+   (b) Wall  
+   (c) Color  
+   (d) Frame
+
+   answer: d — Frame
+   explanation: A cover surrounds a book, just as a frame surrounds a painting.
+
+2. **12 : 144 :: 15 : ?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 215  
+   (b) 250  
+   (c) 195  
+   (d) 225
+
+   answer: d — 225
+   explanation: The second number is the square of the first: 15^2 = 225.
+
+3. **13 : 169 :: 17 : ?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+   (a) 259  
+   (b) 279  
+   (c) 299  
+   (d) 289
+
+   answer: d — 289  
+   explanation: The second number is the square of the first: 17² = 289.
+
+4. **What comes next in the series 2, 6, 12, 20, 30, ?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+   (a) 44  
+   (b) 36  
+   (c) 42  
+   (d) 40
+
+   answer: c — 42  
+   explanation: The differences are 4, 6, 8, 10, so the next difference is 12: 30 + 12 = 42.
+
+5. **Pen : Write :: Knife : ?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) Sharp  
+   (b) Steel  
+   (c) Cut  
+   (d) Kitchen
+
+   answer: c — Cut  
+   explanation: A pen is used to write, just as a knife is used to cut.
+
+6. **What comes next in the series 3, 8, 15, 24, 35, ?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) 46  
+   (b) 50  
+   (c) 45  
+   (d) 48
+
+   answer: d — 48  
+   explanation: The terms are n² - 1 starting at n = 2: 3, 8, 15, 24, 35, 48.
+
+7. **What comes next in the series B, E, H, K, ?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) O  
+   (b) L  
+   (c) N  
+   (d) M
+
+   answer: c — N  
+   explanation: Each letter moves 3 places forward: K → N.
+
 ## Basic Arithmetic (6)
+
 
 1. **Find the value of (0.2 \* 0.2 \* 0.2).** *[nipu bhai mcq clouditorg exam]*  
    (a) 0.8  
@@ -75,6 +142,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
 
 ## Algebra (5)
 
+
 1. **The Newton-Raphson iteration formula is:** *[nipu bhai mcq clouditorg exam]*  
    (a) x1 = x0 + f(x0)/f'(x0)  
    (b) x1 = x0 - f(x0)/f'(x0)  
@@ -122,6 +190,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
 
 ## Geometry (4)
 
+
 1. **If the radius of a circle is doubled, its area becomes how many times?** *[nipu bhai mcq clouditorg exam]*  
    (a) 2 times  
    (b) 3 times  
@@ -158,45 +227,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    answer: b — 48 sq cm
    explanation: Area of triangle = 1/2 \* base \* height = 1/2 \* 12 \* 8 = 48 sq cm.
 
-## Analytical Reasoning (4)
-
-1. **Book : Cover :: Painting : ?** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
-   (a) Example  
-   (b) Wall  
-   (c) Color  
-   (d) Frame
-
-   answer: d — Frame
-   explanation: A cover surrounds a book, just as a frame surrounds a painting.
-
-2. **12 : 144 :: 15 : ?** *[nipu bhai mcq clouditorg exam]*  
-   (a) 215  
-   (b) 250  
-   (c) 195  
-   (d) 225
-
-   answer: d — 225
-   explanation: The second number is the square of the first: 15^2 = 225.
-
-3. **13 : 169 :: 17 : ?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
-   (a) 259  
-   (b) 279  
-   (c) 299  
-   (d) 289
-
-   answer: d — 289  
-   explanation: The second number is the square of the first: 17² = 289.
-
-4. **What comes next in the series 2, 6, 12, 20, 30, ?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
-   (a) 44  
-   (b) 36  
-   (c) 42  
-   (d) 40
-
-   answer: c — 42  
-   explanation: The differences are 4, 6, 8, 10, so the next difference is 12: 30 + 12 = 42.
-
 ## Percentage, Profit & Loss (3)
+
 
 1. **A person buys a product for 500 TK and sells it for 600 TK. What is the percentage of profit?** *[nipu bhai mcq clouditorg exam]*  
    (a) 10%  
@@ -227,6 +259,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
 
 ## Ratio & Proportion (2)
 
+
 1. **The ratio of two numbers is 5:8 and their difference is 69. What is the value of the smaller number?** *[nipu bhai mcq clouditorg exam]*  
    (a) 105  
    (b) 115  
@@ -247,6 +280,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
 
 ## Time & Work (1)
 
+
 1. **If 15 men can complete a work in 20 days, how many days will it take for 10 men to complete the same work?** *[nipu bhai mcq clouditorg exam]*  
    (a) 25  
    (b) 30  
@@ -258,6 +292,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
 
 ## Average & Age Problems (1)
 
+
 1. **The average age of 3 boys is 15 years. If their ages are in the ratio 3:5:7, what is the age of the youngest boy?** *[nipu bhai mcq clouditorg exam]*  
    (a) 7  
    (b) 8  
@@ -268,6 +303,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    explanation: Total age = 15 \* 3 = 45. Sum of ratios = 3+5+7 = 15. Age of youngest = (45/15) \* 3 = 9 years.
 
 ## Speed, Time & Distance (1)
+
 
 1. **A train 150m long is running at 54 km/hr. How much time will it take to pass a pole?** *[nipu bhai mcq clouditorg exam]*  
    (a) 8 sec  

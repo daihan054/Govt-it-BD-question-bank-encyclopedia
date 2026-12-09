@@ -1,11 +1,11 @@
 <!-- TOC START -->
-**Table of Contents** — 10 subtopics · 178 questions
+**Table of Contents** — 10 subtopics · 181 questions
 
 MCQ **practice questions** for **Digital Logic Design (DLD)** — questions and options only. These came from no real exam, so they are kept out of `all-previous-year-question/mcq/` and are never counted in the previous-year count reports.
 
-- [Boolean Algebra & Simplification (36)](#boolean-algebra--simplification-36)
+- [Boolean Algebra & Simplification (37)](#boolean-algebra--simplification-37)
 - [Sequential Circuits (Flip-Flops) (30)](#sequential-circuits-flip-flops-30)
-- [Number Systems & Binary Arithmetic (27)](#number-systems--binary-arithmetic-27)
+- [Number Systems & Binary Arithmetic (29)](#number-systems--binary-arithmetic-29)
 - [Counters & Shift Registers (19)](#counters--shift-registers-19)
 - [Logic Gates & Universal Gates (19)](#logic-gates--universal-gates-19)
 - [Binary Codes (BCD, Gray, Excess-3) (12)](#binary-codes-bcd-gray-excess-3-12)
@@ -18,7 +18,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — questions and 
 
 ---
 
-## Boolean Algebra & Simplification (36)
+## Boolean Algebra & Simplification (37)
+
 
 1. **The boolean expression A + BC equals** *[nipu bhai mcq 203]*  
    (a) (A.B)(A + C)  
@@ -278,7 +279,14 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — questions and 
    (c) A  
    (d) A·B
 
+37. **The simplified expression of F(A,B,C) = Σm(1,3,5,7) is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) A  
+   (b) B  
+   (c) C  
+   (d) A + B
+
 ## Sequential Circuits (Flip-Flops) (30)
+
 
 1. **Match List-I with List-II and select the correct answer using the codes given below the lists:** *[nipu bhai mcq 218]*  
    | List-I | List-II |
@@ -488,7 +496,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — questions and 
    (c) J.Q  
    (d) J.Q'
 
-## Number Systems & Binary Arithmetic (27)
+## Number Systems & Binary Arithmetic (29)
+
 
 1. **The 2's complement representation of -17 is** *[nipu bhai mcq 193]*  
    (a) 101110  
@@ -652,7 +661,20 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — questions and 
    (c) 10011  
    (d) 11001
 
+28. **The IEEE 754 single-precision hexadecimal representation of 10.25 is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) 41A40000  
+   (b) 41240000  
+   (c) 40A40000  
+   (d) 41200000
+
+29. **The 8-bit two's complement representation of -58 is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) 11000101  
+   (b) 11000110  
+   (c) 00111010  
+   (d) 10111010
+
 ## Counters & Shift Registers (19)
+
 
 1. **A n stage ripple counter can count up to** *[nipu bhai mcq 221]*  
    (a) 2$^n$  
@@ -771,6 +793,7 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — questions and 
    (d) 4
 
 ## Logic Gates & Universal Gates (19)
+
 
 1. **Which of the following sets of components is/are sufficient to implement any arbitrary boolean function:** *[nipu bhai mcq 194]*  
    1. XOR gates, NOT gates
@@ -893,6 +916,7 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — questions and 
 
 ## Binary Codes (BCD, Gray, Excess-3) (12)
 
+
 1. **Which of the following code is a weighted code?** *[nipu bhai mcq 195]*  
    (a) Gray  
    (b) Excess-3  
@@ -982,6 +1006,7 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — questions and 
 
 ## Logic Families & Digital ICs (12)
 
+
 1. **The time required for a pulse to change from 10% to 99% percent of its maximum value is defined as** *[nipu bhai mcq 221]*  
    (a) Rise time  
    (b) Decay time  
@@ -1056,6 +1081,7 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — questions and 
 
 ## Adders & Arithmetic Circuits (9)
 
+
 1. **Half-adder is also known as** *[nipu bhai mcq 216]*  
    (a) AND gate  
    (b) NAND gate  
@@ -1112,6 +1138,7 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — questions and 
 
 ## Combinational Circuits (MUX, Decoder) (8)
 
+
 1. **A multiplexer is also known as** *[nipu bhai mcq 216]*  
    (a) Coder  
    (b) Decoder  
@@ -1161,6 +1188,7 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — questions and 
    (d) To realise a combinational logic
 
 ## Digital Logic & Number Systems (6)
+
 
 1. **Digital systems are the systems which** *[nipu bhai mcq 193]*  
    (a) Deal with digital information in the external world  
