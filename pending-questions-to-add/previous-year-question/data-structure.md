@@ -1,12 +1,12 @@
 <!-- TOC START -->
-**Table of Contents** — 6 subtopics · 35 questions
+**Table of Contents** — 6 subtopics · 37 questions
 
 MCQ **previous-year questions** for **Data Structure**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
-- [Tree & Binary Search Tree (9)](#tree--binary-search-tree-9)
+- [Tree & Binary Search Tree (10)](#tree--binary-search-tree-10)
 - [Stack & Queue (8)](#stack--queue-8)
 - [Graphs & Graph Theory (8)](#graphs--graph-theory-8)
-- [Priority Queue & Heap (4)](#priority-queue--heap-4)
+- [Priority Queue & Heap (5)](#priority-queue--heap-5)
 - [Linked List (4)](#linked-list-4)
 - [Data Structure Basics (2)](#data-structure-basics-2)
 
@@ -14,7 +14,8 @@ MCQ **previous-year questions** for **Data Structure**, transcribed from the Nip
 
 ---
 
-## Tree & Binary Search Tree (9)
+## Tree & Binary Search Tree (10)
+
 
 
 
@@ -108,7 +109,17 @@ MCQ **previous-year questions** for **Data Structure**, transcribed from the Nip
    answer: d — Inorder Traversal  
    explanation: A Binary Search Tree (BST)- তে প্রতিটি node-এর ক্ষেত্রে: Left subtree \< Root \< Right subtree Inorder traversal- এর sequence হলো: Left → Root → Right তাই BST-তে Inorder Traversal করলে nodes ascending (sorted) order-এ পাওয়া যায়। \*\*Example:\*\* ``` 50 / \ 30 70 / \ / \ 20 40 60 80 ``` \*\*Inorder:\*\* 20 → 30 → 40 → 50 → 60 → 70 → 80 - এটি ascending order। Shortcut- | BST Traversal | Pattern | Result | |---|---|---| | Preorder | Root → Left → Right | Sorted নয় | | Inorder | Left → Root → Right | Ascending order | | Postorder | Left → Right → Root | Sorted নয় | | Level-order | Level by level | Sorted নয় |
 
+10. **Which traversal method is used to visit nodes in a tree?** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 821]*  
+   (a) Deque  
+   (b) BFS  
+   (c) Queue  
+   (d) Stack
+
+   answer: b — BFS  
+   explanation: BFS (Breadth-First Search) is a fundamental \*\*traversal method\*\* used to systematically explore or visit all the nodes in a tree or graph level by level. When applied to a tree, it is also known as level-order traversal.
+
 ## Stack & Queue (8)
+
 
 
 
@@ -191,6 +202,7 @@ MCQ **previous-year questions** for **Data Structure**, transcribed from the Nip
 
 
 
+
 1. **In the ....... traversal we process all of a vertex’s descendants before we move to an adjacent vertex.** *[nipu bhai mcq 732]*  
    (a) Depth Limited  
    (b) With First  
@@ -263,7 +275,8 @@ MCQ **previous-year questions** for **Data Structure**, transcribed from the Nip
    answer: b — Dijkstra  
    explanation: Dijkstra’s algorithm finds the shortest paths from a source vertex to all other vertices in a weighted graph with non-negative edge weights. It relies on a greedy approach that assumes adding an edge never decreases the path distance, which is why it strictly requires non-negative edge weights to guarantee correctness.
 
-## Priority Queue & Heap (4)
+## Priority Queue & Heap (5)
+
 
 
 
@@ -304,7 +317,17 @@ MCQ **previous-year questions** for **Data Structure**, transcribed from the Nip
    answer: a — Heap  
    explanation: The binary heap (or simply heap) is the most suitable and widely used data structure for implementing a priority queue efficiently.
 
+5. **For a n-element min-Heap:** *[49th Special BCS (Computer Science) nipu bhai mcq 828]*  
+   (a) The smallest element can be found anywhere in the heap  
+   (b) It is a type of binary search tree  
+   (c) Accessing an arbitrary element is an O(n) operation  
+   (d) The largest element is always at the root
+
+   answer: c — Accessing an arbitrary element is an O(n) operation  
+   explanation: Min-Heap property: In a min-Heap, the smallest element is always at the root (not anywhere in the heap). So (a) is incorrect. \*\*Heap vs. BST:\*\* A heap is a complete binary tree but not a binary search tree. In a BST, left \\< root \\< right, but heaps only enforce parent ≤ children. So (b) is incorrect. If we want to find a specific element, we may need to search the entire heap, which takes O(n) time. Largest element in min-Heap: The largest element is not at the root; it could be anywhere among the leaves. So (d) is incorrect.
+
 ## Linked List (4)
+
 
 
 
@@ -346,6 +369,7 @@ MCQ **previous-year questions** for **Data Structure**, transcribed from the Nip
    explanation: It is also called head insertion. newNode ⇒ next = head; head = newNode; It takes constant time O(1), because we don’t need to travel through the list.
 
 ## Data Structure Basics (2)
+
 
 
 

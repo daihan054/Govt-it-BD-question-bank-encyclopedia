@@ -1,10 +1,10 @@
 <!-- TOC START -->
-**Table of Contents** — 6 subtopics · 28 questions
+**Table of Contents** — 6 subtopics · 29 questions
 
 MCQ **previous-year questions** for **Object Oriented Programming**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
 - [Inheritance (10)](#inheritance-10)
-- [Polymorphism & Overloading (7)](#polymorphism--overloading-7)
+- [Polymorphism & Overloading (8)](#polymorphism--overloading-8)
 - [Constructors & Destructors (6)](#constructors--destructors-6)
 - [Encapsulation & Access Modifiers (2)](#encapsulation--access-modifiers-2)
 - [OOP Concepts & Principles (2)](#oop-concepts--principles-2)
@@ -15,6 +15,7 @@ MCQ **previous-year questions** for **Object Oriented Programming**, transcribed
 ---
 
 ## Inheritance (10)
+
 
 
 
@@ -121,7 +122,8 @@ MCQ **previous-year questions** for **Object Oriented Programming**, transcribed
    answer: b — Method overriding  
    explanation: Method Overriding is an OOP concept in which a subclass (child class) provides its own implementation of a method that is already defined in its superclass (parent class). \*\*Example:\*\* ```java class Animal { void sound() { System.out.println("Animal makes sound"); } } class Dog extends Animal { @Override void sound() { System.out.println("Dog barks"); } } ``` Here: - Animal is the superclass. - Dog is the subclass. - Both classes have a method named sound(). - The Dog class overrides the inherited sound() method. Overloading: Same method name but different parameters.
 
-## Polymorphism & Overloading (7)
+## Polymorphism & Overloading (8)
+
 
 
 
@@ -189,7 +191,17 @@ MCQ **previous-year questions** for **Object Oriented Programming**, transcribed
    answer: c — Method Overloading  
    explanation: a Method Overriding → Child class, parent class-এর একই method-কে নতুনভাবে define করে। (b) Dynamic Binding / Polymorphism → Runtime-এ কোন overridden method চলবে তা নির্ধারিত হয়। (c) Method Overloading → একই class-এ একই নামের method, কিন্তু different parameters রাখা হয়। (d) Encapsulation Hiding → Data/method-কে access restriction দিয়ে বাইরের সরাসরি access থেকে hide করে।
 
+8. **Which one is a compile-time polymorphism?** *[49th Special BCS (Computer Science) nipu bhai mcq 829]*  
+   (a) Virtual function  
+   (b) Operator overloading  
+   (c) Function overriding  
+   (d) Dynamic binding
+
+   answer: b — Operator overloading  
+   explanation: Polymorphism in Object-Oriented Programming (OOP) means "one name, many forms." It allows functions or operators to behave differently depending on the context. There are two types of polymorphism: | Type | When it is resolved | Example | |---|---|---| | Compile-time polymorphism | During compilation | Function overloading, Operator overloading | | Run-time polymorphism | Duringprogram execution | Virtual functions, Function overriding, Dynamic binding | \*\*Compile-time Polymorphism\*\* It is determined by the compiler before the program runs. Examples: Function Overloading Operator Overloading \*\*Why other options are incorrect\*\* (a) Virtual function → Run-time polymorphism (b) Function overriding → Run-time polymorphism (c) Dynamic binding → Run-time polymorphism (d) These are resolved during program execution, not compilation.
+
 ## Constructors & Destructors (6)
+
 
 
 
@@ -251,6 +263,7 @@ MCQ **previous-year questions** for **Object Oriented Programming**, transcribed
 
 
 
+
 1. **Suppose B is derived from A. A has a private member x.** *[nipu bhai mcq 747]*  
    Can B directly access x? [nipu bhai mcq 747]
 
@@ -275,6 +288,7 @@ MCQ **previous-year questions** for **Object Oriented Programming**, transcribed
 
 
 
+
 1. **Which of the following is not a database model** *[nipu bhai mcq 737]*  
    (a) Network Database Model  
    (b) Relational Database Model  
@@ -294,6 +308,7 @@ MCQ **previous-year questions** for **Object Oriented Programming**, transcribed
    explanation: Object-oriented programming is built on objects and the classes that define them, together with the four pillars — encapsulation, inheritance, polymorphism and abstraction. Functions alone describe procedural programming.
 
 ## Abstract Classes (1)
+
 
 
 

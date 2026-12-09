@@ -1,17 +1,18 @@
 <!-- TOC START -->
-**Table of Contents** — 3 subtopics · 18 questions
+**Table of Contents** — 3 subtopics · 19 questions
 
 MCQ **previous-year questions** for **C Programming**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
 - [Storage Classes & Scope (12)](#storage-classes--scope-12)
 - [Pointers & Memory Allocation (4)](#pointers--memory-allocation-4)
-- [Data Types & Variables (2)](#data-types--variables-2)
+- [Data Types & Variables (3)](#data-types--variables-3)
 
 <!-- TOC END -->
 
 ---
 
 ## Storage Classes & Scope (12)
+
 
 
 
@@ -130,6 +131,7 @@ MCQ **previous-year questions** for **C Programming**, transcribed from the Nipu
 
 
 
+
 1. **Which of the following statements is correct?** *[nipu bhai mcq 746]*  
    (a) Base class pointer cannot point to derived class.  
    (b) Derived class pointer cannot point to base class.  
@@ -166,7 +168,8 @@ MCQ **previous-year questions** for **C Programming**, transcribed from the Nipu
    answer: b — new  
    explanation: a class → একটি class declare/define করতে ব্যবহৃত হয়। (b) new → নতুন object তৈরি করে এবং memory allocate করে। (c) delete → Java-তে object delete করার জন্য delete keyword নেই। (d) malloc → C/C++-এ dynamic memory allocation-এর জন্য ব্যবহৃত হয়; Java-তে নয়।
 
-## Data Types & Variables (2)
+## Data Types & Variables (3)
+
 
 
 1. **Which one of the following policies was formulated by the European Union?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 781]*  
@@ -186,3 +189,19 @@ MCQ **previous-year questions** for **C Programming**, transcribed from the Nipu
 
    answer: b — import  
    explanation: a include → C/C++-এ header file include করতে ব্যবহৃত হয়; Java-তে নয়। (b) import → অন্য package-এর class/interface ব্যবহার করার জন্য আনা হয়। (c) using → C#-এ namespace বা C++-এ namespace ব্যবহারে দেখা যায়; Java-তে নয়। (d) package → কোনো class কোন package-এর অন্তর্ভুক্ত তা declare করে।
+
+3. **What is the output for the following C code segment?** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 821]*  
+   ```c
+   int i;
+   if ( printf ("0") ) i = 5;
+   else  i = 3;
+   printf("%d", i);
+   ```
+
+   (a) 3  
+   (b) 5  
+   (c) 03  
+   (d) 05
+
+   answer: d — 05  
+   explanation: printf returns the number of characters it printed, so printf("0") prints 0 and returns 1, which counts as true — therefore i = 5. The program's output is the 0 from inside the condition followed by the 5, that is 05.

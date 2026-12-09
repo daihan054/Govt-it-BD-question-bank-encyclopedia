@@ -1,12 +1,12 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 11 questions
+**Table of Contents** — 7 subtopics · 14 questions
 
 MCQ **previous-year questions** for **AI & Machine Learning**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
-- [Neural Networks & Deep Learning (3)](#neural-networks--deep-learning-3)
+- [Neural Networks & Deep Learning (5)](#neural-networks--deep-learning-5)
 - [Machine Learning Concepts (3)](#machine-learning-concepts-3)
+- [AI Fundamentals & Languages (2)](#ai-fundamentals--languages-2)
 - [Search & Problem Solving (1)](#search--problem-solving-1)
-- [AI Fundamentals & Languages (1)](#ai-fundamentals--languages-1)
 - [NLP, Vision & Robotics (1)](#nlp-vision--robotics-1)
 - [Intelligent Agents & Environments (1)](#intelligent-agents--environments-1)
 - [Expert Systems & Knowledge Representation (1)](#expert-systems--knowledge-representation-1)
@@ -15,12 +15,13 @@ MCQ **previous-year questions** for **AI & Machine Learning**, transcribed from 
 
 ---
 
-## Neural Networks & Deep Learning (3)
+## Neural Networks & Deep Learning (5)
 
 
 
 
-1. **What is the Purpose of a Neural Network in AI?** *[Senior Officer (IT) 2026 nipu bhai mcq 688]*  
+
+1. **What is the Purpose of a Neural Network in AI?** *[Senior Officer (IT) 2026 nipu bhai mcq 688], [Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 823]*  
    (a) To store files permanently in a computer  
    (b) To enable machines to learn patterns and make decisions from data  
    (c) To increase the speed of computer hardware  
@@ -47,7 +48,26 @@ MCQ **previous-year questions** for **AI & Machine Learning**, transcribed from 
    answer: b — fuzzy logic  
    explanation: Fuzzy logic handles vague or ambiguous information by allowing degrees of truth between 0 and 1, instead of a plain yes or no, so it can reason approximately — as in “the water is fairly hot”.
 
+4. **Which Algorithm used in Artificial neural network?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 816]*  
+   (a) Dijkstra Algorithm  
+   (b) Backpropagation Algorithm  
+   (c) Kruskal Algorithm  
+   (d) Prim's Algorithm
+
+   answer: b — Backpropagation Algorithm  
+   explanation: Backpropagation Algorithm: It calculates the error of the output and propagates it backward through the network to update the weights and improve accuracy. Dijkstra Algorithm: It finds the shortest path between nodes in a graph or map. Kruskal Algorithm: It finds a minimum spanning tree in a graph by sorting all edges. Prim's Algorithm: It finds a minimum spanning tree by growing a single tree one edge at a time.
+
+5. **______ method is a first order optimization method** *[49th Special BCS (Computer Science) nipu bhai mcq 828]*  
+   (a) Newton  
+   (b) Quasi-Newton  
+   (c) Gradient descent  
+   (d) Conjugate gradient
+
+   answer: c — Gradient descent  
+   explanation: In Optimization: First-order methods use only the first derivative (gradient). Second-order methods use second derivatives (Hessian). \*\*Method types:\*\* | Method | Type | |---|---| | Newton | Second order | | Quasi-Newton | Approximate second order | | Gradient Descent | First order | | Conjugate Gradient | Usually treated as higher/advanced method | Optimization methods are grouped into first-order or second-order based on the mathematical derivatives (calculus) they use: - Gradient Descent (First-Order): This method uses only the first derivative (gradient) of the function to find the lowest point (minimum value). Because it only looks at the first slope, it is a first-order optimization method. - Newton and Quasi-Newton (Second-Order): These methods use both the first derivative and the second derivative (Hessian Matrix) to find the quickest path. Therefore, they are second-order methods. - Conjugate Gradient: This is an advanced method that usually relies on second-order properties to find the best path.
+
 ## Machine Learning Concepts (3)
+
 
 
 
@@ -79,7 +99,32 @@ MCQ **previous-year questions** for **AI & Machine Learning**, transcribed from 
    answer: c — Labelled input-output examples  
    explanation: Supervised learning trains a model using labelled data, where both input and the correct output are provided. Example: Training an email classifier using emails labelled as "Spam" or "Not Spam".
 
+## AI Fundamentals & Languages (2)
+
+
+
+
+
+1. **What is AI Development?** *[Senior Officer (IT) 2026 nipu bhai mcq 688]*  
+   (a) The process of creating systems that can perform tasks requiring human intelligence  
+   (b) The process of repairing computer hardware  
+   (c) The process of designing only computer networks  
+   (d) The process of increasing internet speed
+
+   answer: a — The process of creating systems that can perform tasks requiring human intelligence  
+   explanation: AI development means building systems that carry out tasks which normally need human intelligence — understanding language, recognising images, reasoning, planning and learning from experience. The work involves collecting data, choosing and training a model, then testing and deploying it. Repairing hardware, designing networks or improving internet speed are ordinary IT jobs, not AI development.
+
+2. **What is Al Development?** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 823]*  
+   (a) The process of creating systems that can perform tasks requiring human intelligence  
+   (b) The process of repairing computer hardware  
+   (c) The process of designing only computer networks  
+   (d) The process of increasing internet speed
+
+   answer: a — The process of creating systems that can perform tasks requiring human intelligence  
+   explanation: AI development is the end-to-end process of designing, building, training, and deploying artificial intelligence systems that can learn from data, reason, and make decisions.
+
 ## Search & Problem Solving (1)
+
 
 
 
@@ -94,21 +139,8 @@ MCQ **previous-year questions** for **AI & Machine Learning**, transcribed from 
    answer: a — Local Maxima  
    explanation: Hill climbing keeps moving to a better neighbouring state and stops when no neighbour is better, so it can settle on a local maximum rather than the global one.
 
-## AI Fundamentals & Languages (1)
-
-
-
-
-1. **What is AI Development?** *[Senior Officer (IT) 2026 nipu bhai mcq 688]*  
-   (a) The process of creating systems that can perform tasks requiring human intelligence  
-   (b) The process of repairing computer hardware  
-   (c) The process of designing only computer networks  
-   (d) The process of increasing internet speed
-
-   answer: a — The process of creating systems that can perform tasks requiring human intelligence  
-   explanation: AI development means building systems that carry out tasks which normally need human intelligence — understanding language, recognising images, reasoning, planning and learning from experience. The work involves collecting data, choosing and training a model, then testing and deploying it. Repairing hardware, designing networks or improving internet speed are ordinary IT jobs, not AI development.
-
 ## NLP, Vision & Robotics (1)
+
 
 
 1. **In the Model Context Protocol, resources, and prompts to an AI the component that exposes tools, application is the:** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 775]*  
@@ -122,6 +154,7 @@ MCQ **previous-year questions** for **AI & Machine Learning**, transcribed from 
 
 ## Intelligent Agents & Environments (1)
 
+
 1. **Which of the following is a type of artificial intelligence agent?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 795]*  
    (a) Learning AI Agent  
    (b) Simple Reflex AI Agent  
@@ -132,6 +165,7 @@ MCQ **previous-year questions** for **AI & Machine Learning**, transcribed from 
    explanation: All listed are valid AI agent types. AI agents are categorized based on how they perceive and act: ▪ \*\*Simple\*\* Reflex Agent acts based on current perception. ▪ Goal-Based Agent acts to achieve specific goals. ▪ Learning Agent improves performance through experience.
 
 ## Expert Systems & Knowledge Representation (1)
+
 
 1. **What is the form of Fuzzy logic?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 796]*  
    (a) Two-valued logic  

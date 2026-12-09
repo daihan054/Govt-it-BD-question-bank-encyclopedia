@@ -1,20 +1,22 @@
 <!-- TOC START -->
-**Table of Contents** — 6 subtopics · 12 questions
+**Table of Contents** — 7 subtopics · 18 questions
 
 MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
-- [Memory Hierarchy (3)](#memory-hierarchy-3)
+- [Memory Hierarchy (6)](#memory-hierarchy-6)
+- [RAID & Storage Architecture (4)](#raid--storage-architecture-4)
 - [Intel 8085 & 8086 Microprocessors (3)](#intel-8085--8086-microprocessors-3)
 - [Interrupts & I/O (2)](#interrupts--io-2)
-- [RAID & Storage Architecture (2)](#raid--storage-architecture-2)
 - [Secondary Storage (HDD & Disk Organization) (1)](#secondary-storage-hdd--disk-organization-1)
 - [Addressing Modes & Instruction Formats (1)](#addressing-modes--instruction-formats-1)
+- [CPU & Registers (1)](#cpu--registers-1)
 
 <!-- TOC END -->
 
 ---
 
-## Memory Hierarchy (3)
+## Memory Hierarchy (6)
+
 
 
 
@@ -48,7 +50,75 @@ MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, 
    answer: c — Fully associative map  
    explanation: In Fully Associative Mapping, any block of main memory can be placed in any available cache line. There are three main cache mapping techniques: i. Direct Mapping: Each memory block maps to only one specific cache line. ii. Fully Associative Mapping: A memory block can be placed in any cache line. iii. Set-Associative Mapping: A memory block can be placed in any cache line within a specific set.
 
+4. **Which of the following is NOT a feature of modern microprocessors?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 811]*  
+   (a) Multi-core architecture  
+   (b) Cache memory support  
+   (c) Parallel processing capability  
+   (d) Mechanical storage of instructions
+
+   answer: d — Mechanical storage of instructions  
+   explanation: Modern microprocessors are purely electronic semiconductor devices. They rely on electronic storage (such as transistors and registers) rather than mechanical parts to store and process instructions. \*\*Here is why the other options are features of modern microprocessors:\*\* ▪ Multi-core architecture: Modern chips combine multiple processing units (cores) onto a single integrated circuit to handle more work. ▪ Cache memory support: High-speed internal memory (L1, L2, L3 cache) is built directly into the processor to give it ultra-fast access to frequently used data. ▪ Parallel processing capability: Microprocessors can execute multiple instructions or tasks simultaneously to boost overall performance.
+
+5. **Raspberry Pi is best described as a:** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 812]*  
+   (a) Microprocessor only  
+   (b) Network Switch  
+   (c) Sensor Module  
+   (d) Single-Board Computer
+
+   answer: d — Single-Board Computer  
+   explanation: Raspberry Pi হলো একটি Single-Board Computer (SBC)। একটি ছোট circuit board-এর মধ্যে থাকে: ▪ CPU ▪ RAM ▪ USB ports ▪ HDMI ▪ Network interface ▪ GPIO pins ▪ Storage interface এতে Linux-এর মতো operating system চালানো যায়।
+
+6. **Cache hit rate = 80%; cache access time = 5 ns; memory access time = 50 ns. Effective access time (ns) is:** *[49th Special BCS (Computer Science) nipu bhai mcq 829]*  
+   (a) 15  
+   (b) 45  
+   (c) 50  
+   (d) 55
+
+   answer: a — 15  
+   explanation: Cache hit rate = 80% Cache access = 5 ns Memory access = 50 ns Effective access time = (hit × cache time) + (miss × memory time) = (0.8×5) + (0.2×50) = 4 + 10 = 14 ≈ 15 ns
+
+## RAID & Storage Architecture (4)
+
+
+
+1. **Which RAID level uses mirroring?** *[nipu bhai mcq 765]*  
+   (a) RAID 0  
+   (b) RAID 1  
+   (c) RAID 5  
+   (d) RAID 10
+
+   answer: b — RAID 1  
+   explanation: RAID 1 = Mirroring একই data দুইটি disk-এ রাখা হয়। Disk 1 → Data A Disk 2 → Data A একটি disk fail করলেও data অন্য disk-এ থাকে।
+
+2. **Which RAID level uses block-level striping with distributed parity and can tolerate one disk failure?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 767]*  
+   (a) RAID 0  
+   (b) RAID 1  
+   (c) RAID 5  
+   (d) RAID 6
+
+   answer: c — RAID 5  
+   explanation: RAID level 5 uses block-level striping with distributed parity. RAID 0: Stripped disk array without fault tolerance. RAID 1: Mirroring and Duplexing. RAID 10 (RAID 1+0): Combining Mirroring and Striping. RAID 5: Stripping with distributed parity. RAID 6: Stripping with double parity.
+
+3. **What are the physical security measures in a data center to prevent data hacking?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 818]*  
+   (a) Encryption and Firewall  
+   (b) Data backup and RAID configuration  
+   (c) Antivirus and Password policy  
+   (d) Fingerprint-based access control and CCTV surveillance
+
+   answer: d — Fingerprint-based access control and CCTV surveillance  
+   explanation: ## Combined Bank — Senior Officer (IT)-(10225) — 22.05.2026
+
+4. **What is RAID 10?** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 823]*  
+   (a) A combination of RAID 0 and RAID 1 (Striping + Mirroring)  
+   (b) A combination of RAID I and RAID 5  
+   (c) A single disk storage technology  
+   (d) A backup software system
+
+   answer: a — A combination of RAID 0 and RAID 1 (Striping + Mirroring)  
+   explanation: RAID 0: Stripped disk array without fault tolerance. RAID 1: Mirroring and Duplexing. RAID 10 (RAID 1+0): Combining Mirroring and Striping. RAID 5: Stripping with parity. RAID 6: Stripping with double parity.
+
 ## Intel 8085 & 8086 Microprocessors (3)
+
 
 
 
@@ -86,6 +156,7 @@ MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, 
 
 
 
+
 1. **Which of the following is classified as an internal interrupt?** *[Senior Officer (IT) 2025 nipu bhai mcq 582]*  
    (a) Power failure  
    (b) Division by zero  
@@ -104,28 +175,8 @@ MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, 
    answer: c — Interrupt request register  
    explanation: The interrupt request register holds the pending interrupt requests as they arrive. The mask register decides which of them are allowed through, and the service register records which one is currently being served.
 
-## RAID & Storage Architecture (2)
-
-
-1. **Which RAID level uses mirroring?** *[nipu bhai mcq 765]*  
-   (a) RAID 0  
-   (b) RAID 1  
-   (c) RAID 5  
-   (d) RAID 10
-
-   answer: b — RAID 1  
-   explanation: RAID 1 = Mirroring একই data দুইটি disk-এ রাখা হয়। Disk 1 → Data A Disk 2 → Data A একটি disk fail করলেও data অন্য disk-এ থাকে।
-
-2. **Which RAID level uses block-level striping with distributed parity and can tolerate one disk failure?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 767]*  
-   (a) RAID 0  
-   (b) RAID 1  
-   (c) RAID 5  
-   (d) RAID 6
-
-   answer: c — RAID 5  
-   explanation: RAID level 5 uses block-level striping with distributed parity. RAID 0: Stripped disk array without fault tolerance. RAID 1: Mirroring and Duplexing. RAID 10 (RAID 1+0): Combining Mirroring and Striping. RAID 5: Stripping with distributed parity. RAID 6: Stripping with double parity.
-
 ## Secondary Storage (HDD & Disk Organization) (1)
+
 
 
 
@@ -143,6 +194,7 @@ MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, 
 
 
 
+
 1. **Which of the following is not a form of memory ?** *[nipu bhai mcq 750]*  
    (a) Instruction cache  
    (b) Instruction register  
@@ -151,3 +203,14 @@ MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, 
 
    answer: c — Instruction opcode  
    explanation: An instruction opcode is just the bit pattern that says which operation to perform — it is data, not a storage device. The instruction cache and the instruction register are both forms of memory.
+
+## CPU & Registers (1)
+
+1. **Which index is primarily used to measure the inflation rate in a country?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 816]*  
+   (a) GDP  
+   (b) CPI  
+   (c) FDI  
+   (d) HDI
+
+   answer: b — CPI  
+   explanation: Inflation is measured with the Consumer Price Index (CPI), which tracks the price of a fixed basket of goods and services bought by households. GDP measures output, FDI foreign investment and HDI human development.

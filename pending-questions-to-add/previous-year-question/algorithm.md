@@ -1,9 +1,9 @@
 <!-- TOC START -->
-**Table of Contents** — 3 subtopics · 7 questions
+**Table of Contents** — 3 subtopics · 8 questions
 
 MCQ **previous-year questions** for **Algorithm**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
-- [Complexity & Analysis (3)](#complexity--analysis-3)
+- [Complexity & Analysis (4)](#complexity--analysis-4)
 - [Sorting Algorithms (2)](#sorting-algorithms-2)
 - [Dynamic Programming & Greedy (2)](#dynamic-programming--greedy-2)
 
@@ -11,7 +11,8 @@ MCQ **previous-year questions** for **Algorithm**, transcribed from the Nipu bha
 
 ---
 
-## Complexity & Analysis (3)
+## Complexity & Analysis (4)
+
 
 
 
@@ -42,7 +43,22 @@ MCQ **previous-year questions** for **Algorithm**, transcribed from the Nipu bha
    answer: c — Merge sort  
    explanation: Merge Sort: Average time complexity = O(nlogn) Bubble Sort: Average time complexity = O(n²) Selection Sort: Average time complexity = O(n²) Linear Search: Average time complexity = O(n)
 
+4. **What will be the time complexity of the following algorithm?** *[49th Special BCS (Computer Science) nipu bhai mcq 829]*  
+   ```c
+   sum = 0;
+   for(i = 1; i <= n; i = i*2) for(j = 1; j <= n; j + + ) sum + = i*j;
+   ```
+
+   (a) O(n)  
+   (b) O(log n)  
+   (c) O(n²)  
+   (d) O(n log n)
+
+   answer: d — O(n log n)  
+   explanation: \*\*Step 1: Outer loop\*\* Starts at i=1, doubles each time (i=i\\\*2). Runs until i ≤ n. So outer loop complexity = O(log n). \*\*Step 2: Inner loop\*\* Runs from j=1 to n. Number of iterations = n. So inner loop complexity = O(n). \*\*Step 3: Total complexity\*\* Outer loop (O(log n)) × Inner loop (O(n)) = O(n log n).
+
 ## Sorting Algorithms (2)
+
 
 
 
@@ -65,6 +81,7 @@ MCQ **previous-year questions** for **Algorithm**, transcribed from the Nipu bha
    explanation: Quick Sort, like Merge Sort, is a divide-and-conquer algorithm.
 
 ## Dynamic Programming & Greedy (2)
+
 
 
 1. **For coin denominations (1, 3, 4) and a target of 6, which statement is correct?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 770]*  

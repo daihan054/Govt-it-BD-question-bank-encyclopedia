@@ -1,18 +1,20 @@
 <!-- TOC START -->
-**Table of Contents** — 4 subtopics · 132 questions
+**Table of Contents** — 5 subtopics · 162 questions
 
 MCQ **previous-year questions** for **Computer Fundamental**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
-- [Computer Fundamentals & Generations (115)](#computer-fundamentals--generations-115)
-- [Hardware Components & Peripherals (7)](#hardware-components--peripherals-7)
+- [Computer Fundamentals & Generations (143)](#computer-fundamentals--generations-143)
+- [Hardware Components & Peripherals (8)](#hardware-components--peripherals-8)
 - [ICT & Emerging Technology (5)](#ict--emerging-technology-5)
 - [Number Systems & Data Representation (5)](#number-systems--data-representation-5)
+- [Acronyms & Abbreviations (1)](#acronyms--abbreviations-1)
 
 <!-- TOC END -->
 
 ---
 
-## Computer Fundamentals & Generations (115)
+## Computer Fundamentals & Generations (143)
+
 
 
 
@@ -991,7 +993,7 @@ MCQ **previous-year questions** for **Computer Fundamental**, transcribed from t
    answer: b — Saint Martin's  
    explanation: Saint Martin's Island, off Cox's Bazar, is Bangladesh's only coral island.
 
-106. **যা দমন করা কষ্টকর, তাকে এক কথায় কী বলে?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 799]*  
+106. **যা দমন করা কষ্টকর, তাকে এক কথায় কী বলে?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 799], [Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 814]*  
    (a) দুর্দমনীয়  
    (b) দুর্লভ  
    (c) দুর্গম  
@@ -1081,7 +1083,260 @@ MCQ **previous-year questions** for **Computer Fundamental**, transcribed from t
    answer: d — Contrast  
    explanation: a Balance – Design-এর বিভিন্ন element-এর মধ্যে ভারসাম্য তৈরি করে। (b) Alignment – Text, image, button ইত্যাদিকে সুশৃঙ্খলভাবে সারিবদ্ধ করে। (c) Rhythm – Element-এর পুনরাবৃত্তির মাধ্যমে visual flow/ছন্দ তৈরি করে। (d) Contrast – colour, brightness, size ইত্যাদির পার্থক্য ব্যবহার করে গুরুত্বপূর্ণ object-কে আলাদা ও চোখে পড়ার মতো করে।
 
-## Hardware Components & Peripherals (7)
+116. **Complete the conditional sentence: If I had known you were in the hospital, I ___ to visit you.** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 812]*  
+   (a) would go  
+   (b) will go  
+   (c) would have gone  
+   (d) had gone
+
+   answer: c — would have gone  
+   explanation: This is a third conditional, about an unreal situation in the past: if + had + past participle in the if-clause, and would have + past participle in the main clause. So “If I had known …, I would have gone to visit you.”
+
+117. **Choose the correct question tag: Let's go for a walk by the river, ___?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 812]*  
+   (a) will you  
+   (b) shall we  
+   (c) don't we  
+   (d) do us
+
+   answer: b — shall we  
+   explanation: A sentence beginning with “Let's” takes the tag “shall we?”, because it is a suggestion that includes the speaker. (“Let us …” meaning “allow us” would take “will you?”)
+
+118. **Bread and butter ___ my favorite breakfast.** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 813]*  
+   (a) are  
+   (b) is  
+   (c) were  
+   (d) have been
+
+   answer: b — is  
+   explanation: “Bread and butter” is one single idea (a single dish), so it takes a singular verb: “Bread and butter is my favourite breakfast.” Two joined nouns that name one thing always behave like this.
+
+119. **Identify the correct sentence:** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 813]*  
+   (a) He is senior than me.  
+   (b) He is senior to me.  
+   (c) He is more senior than me.  
+   (d) He is senior from me.
+
+   answer: b — He is senior to me.  
+   explanation: Latin comparatives such as senior, junior, superior, inferior and prior are followed by “to”, never by “than” — so “He is senior to me” is correct.
+
+120. **One-word substitution: A person who writes or compiles a dictionary is called a ___.** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 813]*  
+   (a) Calligrapher  
+   (b) Lexicographer  
+   (c) Cartographer  
+   (d) Choreographer
+
+   answer: b — Lexicographer  
+   explanation: A person who writes or compiles a dictionary is a lexicographer. A calligrapher writes beautifully by hand, a cartographer draws maps and a choreographer arranges dance.
+
+121. **Choose the correct question tag: He hardly ever speaks to anyone, ___?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 813]*  
+   (a) does he  
+   (b) doesn't he  
+   (c) did he  
+   (d) didn't he
+
+   answer: a — does he  
+   explanation: “Hardly ever” already carries a negative sense, so the sentence counts as negative and takes a positive tag in the same tense: “He hardly ever speaks to anyone, does he?”
+
+122. **Right form of verbs: By the time you arrive, we ___ the work.** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 813]*  
+   (a) will finish  
+   (b) finished  
+   (c) will have finished  
+   (d) finish
+
+   answer: c — will have finished  
+   explanation: The work will be complete before the other action happens, so this needs the future perfect: “By the time you arrive, we will have finished the work.”
+
+123. **Change the voice: "Open the window."** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 813]*  
+   (a) Let the window be opened.  
+   (b) Let the window open.  
+   (c) The window should be opened.  
+   (d) Let the window opened.
+
+   answer: a — Let the window be opened.  
+   explanation: ## Combined bank — Senior Officer(IT) — 25/07/2026 (Total Marks: 100)
+
+124. **Choose the correctly spelled word:** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 814]*  
+   (a) Bureaucracy  
+   (b) Bureaucracy  
+   (c) Bureaucracy  
+   (d) Bureaucracy
+
+   answer: b — Bureaucracy  
+   explanation: The correct spelling is “bureaucracy”. NOTE: all four options were printed identically in the book, so the distractors were lost in the source and must be restored from the original paper.
+
+125. **Change the voice: æShut the door.”** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 814]*  
+   (a) Let the door be shut.  
+   (b) The door should be shut.  
+   (c) Let the door shut.  
+   (d) Shut the door.
+
+   answer: a — Let the door be shut.  
+   explanation: An imperative sentence becomes passive with “Let … be …”, so “Shut the door” turns into “Let the door be shut.”
+
+126. **"A piece of cake" means-** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
+   (a) A difficult task  
+   (b) A sweet dessert  
+   (c) An easy task  
+   (d) A small portion
+
+   answer: c — An easy task  
+   explanation: “A piece of cake” is an idiom for something very easy to do — it has nothing to do with actual cake.
+
+127. **Which one is a correct sentence?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
+   (a) One of my friend is going.  
+   (b) One of my friends are going.  
+   (c) One of my friend are going.  
+   (d) One of my friends is going.
+
+   answer: d — One of my friends is going.  
+   explanation: “One of” is followed by a plural noun, but the verb agrees with the singular “one”: “One of my friends is going.”
+
+128. **The adjective form of "Sun" is:** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
+   (a) Sunny  
+   (b) Solat  
+   (c) Sol  
+   (d) Sunday
+
+   answer: a — Sunny  
+   explanation: The adjective formed from the noun “sun” is “sunny”, as in a sunny day. Sunday is a noun and “sol” is the Latin word for sun.
+
+129. **If x + y = 12 and xy = 32, what is the value of x² + y²?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
+   (a) 80  
+   (b) 100  
+   (c) 144  
+   (d) 64
+
+   answer: a — 80  
+   explanation: x² + y² = (x + y)²−2xy Substitute x+y = 12 and xy = 32: x² + y² = 122 – 2(32) = 144 – 64 = 80
+
+130. **Which country is the largest trading partner of Bangladesh?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
+   (a) India  
+   (b) USA  
+   (c) China  
+   (d) Japan
+
+   answer: c — China  
+   explanation: The book keys China, which is the largest source of Bangladesh's imports and therefore its biggest trading partner by total trade volume. (The United States remains the largest single destination for Bangladesh's exports.)
+
+131. **Which of the following countries is NOT a neighbor of Bangladesh?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
+   (a) Afghanistan  
+   (b) Nepal  
+   (c) Myanmar  
+   (d) Bhutan
+
+   answer: a — Afghanistan  
+   explanation: Bangladesh borders only India and Myanmar on land, and Nepal and Bhutan are very close neighbours in the region, but Afghanistan is far away and shares no border with it.
+
+132. **Which river separates Bangladesh from Myanmar?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 816]*  
+   (a) Naf  
+   (b) Karnaphuli  
+   (c) Teesta  
+   (d) Halda
+
+   answer: a — Naf  
+   explanation: The Naf river forms the border between Bangladesh (Teknaf, Cox's Bazar) and Myanmar.
+
+133. **Which organization regulates the stock market in Bangladesh?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 816]*  
+   (a) Bangladesh Bank  
+   (b) BSEC  
+   (c) NBR  
+   (d) DSE
+
+   answer: b — BSEC  
+   explanation: The Bangladesh Securities and Exchange Commission (BSEC) is the regulator of the capital market. DSE is a stock exchange, Bangladesh Bank regulates banks and the NBR collects taxes.
+
+134. **What is the useful technique of Password security?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 817]*  
+   (a) Storing passwords in a text file  
+   (b) Encryption  
+   (c) Salted Hash  
+   (d) Plain text storage
+
+   answer: c — Salted Hash  
+   explanation: Salted Hash adds a random extra piece of text (called a "salt") to a password before scrambling it into an unreadable code (hash). This prevents hackers from using pre-made lists, known as rainbow tables, to guess many passwords at once.
+
+135. **What is the meaning of 'French leave'?** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 819]*  
+   (a) Leave on holidays  
+   (b) Spending time in French  
+   (c) Leave without permission  
+   (d) Emergency leave
+
+   answer: c — Leave without permission  
+   explanation: “French leave” means taking leave without permission — going away without telling anyone.
+
+136. **Identify the correct passive form of the sentence "Open the door".** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 819]*  
+   (a) Let the door is opened  
+   (b) Let the door be opened  
+   (c) Let the door be open  
+   (d) The door should be opened
+
+   answer: b — Let the door be opened  
+   explanation: An imperative becomes passive with “Let … be …”, so “Open the door” becomes “Let the door be opened.”
+
+137. **What is the abstract noun form of 'Hero'?** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 819]*  
+   (a) Heroism  
+   (b) Heroine  
+   (c) Heroic  
+   (d) Hero-like
+
+   answer: a — Heroism  
+   explanation: The abstract noun from “hero” is “heroism”, the quality of being a hero. “Heroine” is the feminine noun and “heroic” is the adjective.
+
+138. **Choose the correct one.** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 819]*  
+   (a) Let he, you and I go their  
+   (b) Let you, me and him go there  
+   (c) Let you, him and me go their  
+   (d) Let I, you and he go there
+
+   answer: b — Let you, me and him go there  
+   explanation: The polite order of pronouns after “let” is second person, first person, third person, all in the objective case, and the place word is “there” (not “their”): “Let you, me and him go there.”
+
+139. **He was accused ___ sealing.** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 819]*  
+   (a) of  
+   (b) by  
+   (c) for  
+   (d) with
+
+   answer: a — of  
+   explanation: “Accuse” takes the preposition “of”: he was accused of stealing. (“Charge” is the verb that takes “with”.)
+
+140. **Convert: $15_{10} = (?)_2$** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 824]*  
+   (a) 1010  
+   (b) 1111  
+   (c) 1101  
+   (d) 1001
+
+   answer: b — 1111  
+   explanation: Divide 15 by 2 repeatedly and read the remainders upward: 15 = 8 + 4 + 2 + 1 = 1111 in binary. So 15₁₀ = 1111₂.
+
+141. **Calculate: $1010_2 - 10_2 = (?)_2$** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 824]*  
+   (a) $1110_2$  
+   (b) $1000_2$  
+   (c) $0110_2$  
+   (d) $1010_2$
+
+   answer: b — $1000_2$  
+   explanation: $1010_2 = 10_{10}$ $10_2 = 2_{10}$ $10_{10} - 2_{10} = 8_{10}$ $8_{10} = 1000_2$
+
+142. **What is Dem.and Money?** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 824]*  
+   (a) Money kept only for investment purposes  
+   (b) Money that people want to hold for transactions and daily needs  
+   (c) Money stored in a bank for a fixed period  
+   (d) Money used only for international trade
+
+   answer: b — Money that people want to hold for transactions and daily needs  
+   explanation: The demand for money is the desired holding of financial assets in the form of money: that is, cash or bank deposits rather than investments.
+
+143. **A relation R on set B is an equivalence relation if it is:** *[49th Special BCS (Computer Science) nipu bhai mcq 830]*  
+   (a) Reflexive and symmetric  
+   (b) Reflexive and transitive  
+   (c) Symmetric and transitive  
+   (d) Reflexive, symmetric and transitive
+
+   answer: d — Reflexive, symmetric and transitive  
+   explanation: A relation R on a set B is called an equivalence relation if it satisfies three properties: 1\. Reflexive: For every element a∈B, aRa. 2\. Symmetric: If aRb then bRa. 3\. Transitive: If aRb and bRc, then aRc.
+
+## Hardware Components & Peripherals (8)
+
 
 
 
@@ -1150,7 +1405,17 @@ MCQ **previous-year questions** for **Computer Fundamental**, transcribed from t
    answer: c — CPU  
    explanation: (a) Keyboard – কম্পিউটারে input দেওয়ার জন্য ব্যবহৃত peripheral device. (b) Mouse – কম্পিউটারে input দেওয়ার জন্য ব্যবহৃত peripheral device. (c) CPU – কম্পিউটারের মূল processing unit; এটি peripheral device নয়। (d) Printer – কম্পিউটার থেকে output নেওয়ার জন্য ব্যবহৃত peripheral device.
 
+8. **Which are not performance characteristics of hard disk?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 818]*  
+   (a) data transfer time  
+   (b) response time  
+   (c) power consumption  
+   (d) shelf life
+
+   answer: d — shelf life  
+   explanation: Performance characteristics of a hard disk are factors that describe how fast or efficiently the disk performs operations. ▪ Data transfer time → Time required to transfer data between disk and computer. ▪ Response time → Time taken by the disk to respond to a request. ▪ Power consumption → Indicates energy efficiency and operational characteristics. ▪ Shelf life → Refers to how long a disk can remain stored without use. It is not a performance characteristic.
+
 ## ICT & Emerging Technology (5)
+
 
 
 
@@ -1206,6 +1471,7 @@ MCQ **previous-year questions** for **Computer Fundamental**, transcribed from t
 
 
 
+
 1. **The number of full and half-adders required to add 16-bit numbers is** *[nipu bhai mcq 748]*  
    (a) 8 half-adders, 8 full-adders  
    (b) 1 half-adder, 15 full-adders  
@@ -1252,3 +1518,14 @@ MCQ **previous-year questions** for **Computer Fundamental**, transcribed from t
 
    answer: c — 64.0 kbps  
    explanation: Given- Maximum frequency = 3.4 kHz Sampling rate = 8 kHz = 8000 samples/s Quantization = 8 bits/sample So, PCM Bit Rate = Sampling Rate × Bits per Sample = 8000 × 8 = 64000 bits/s = 64 kbps
+
+## Acronyms & Abbreviations (1)
+
+1. **CBS full form** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 816]*  
+   (a) Central Banking System  
+   (b) Core Banking Solution  
+   (c) Computer Banking Service  
+   (d) Central Bank Software
+
+   answer: b — Core Banking Solution  
+   explanation: In banking CBS stands for Core Banking Solution — the central software that keeps all branches on one database, so a customer can be served from any branch.

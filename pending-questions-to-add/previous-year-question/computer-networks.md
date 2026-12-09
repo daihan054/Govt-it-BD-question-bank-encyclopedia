@@ -1,17 +1,17 @@
 <!-- TOC START -->
-**Table of Contents** — 14 subtopics · 125 questions
+**Table of Contents** — 14 subtopics · 133 questions
 
 MCQ **previous-year questions** for **Computer Networks**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
-- [Application Layer Protocols (26)](#application-layer-protocols-26)
+- [Application Layer Protocols (28)](#application-layer-protocols-28)
 - [OSI & TCP-IP Model (26)](#osi--tcp-ip-model-26)
-- [Network Devices & Configuration (19)](#network-devices--configuration-19)
+- [Network Devices & Configuration (22)](#network-devices--configuration-22)
 - [Subnetting & IP Addressing (18)](#subnetting--ip-addressing-18)
 - [Network Types & Topology (7)](#network-types--topology-7)
+- [Networking Fundamentals & Terminology (7)](#networking-fundamentals--terminology-7)
 - [Multiplexing & Data Rate (6)](#multiplexing--data-rate-6)
-- [Networking Fundamentals & Terminology (5)](#networking-fundamentals--terminology-5)
 - [Routing Protocols (5)](#routing-protocols-5)
-- [Physical Layer & Transmission Media (4)](#physical-layer--transmission-media-4)
+- [Physical Layer & Transmission Media (5)](#physical-layer--transmission-media-5)
 - [LAN Technologies & Media Access (3)](#lan-technologies--media-access-3)
 - [IPv6 Addressing (3)](#ipv6-addressing-3)
 - [Switching Techniques (1)](#switching-techniques-1)
@@ -22,7 +22,8 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
 
 ---
 
-## Application Layer Protocols (26)
+## Application Layer Protocols (28)
+
 
 
 
@@ -46,7 +47,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    answer: c — POP3  
    explanation: POP3 downloads the mail to the local computer and by default removes the copy from the server, which is why mail fetched on one machine disappears from the others. IMAP keeps the mail on the server, SMTP only sends mail, and SNMP manages network devices.
 
-3. **What is DHCP?** *[Senior Officer (IT) 2026 nipu bhai mcq 472], [Senior Officer (IT) 2026 nipu bhai mcq 481]*  
+3. **What is DHCP?** *[Senior Officer (IT) 2026 nipu bhai mcq 472], [Senior Officer (IT) 2026 nipu bhai mcq 481], [Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 823]*  
    (a) Dynamic Host Configuration Protocol  
    (b) Data Host Control Protocol  
    (c) Digital Hypertext Configuration Protocol  
@@ -55,7 +56,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    answer: a — Dynamic Host Configuration Protocol  
    explanation: DHCP stands for Dynamic Host Configuration Protocol. It hands a client an IP address, subnet mask, default gateway and DNS server automatically, so nobody has to configure each machine by hand.
 
-4. **HTTP stands for** *[Senior Officer (IT) 2026 nipu bhai mcq 478], [Senior Officer (IT) 2026 nipu bhai mcq 481]*  
+4. **HTTP stands for** *[Senior Officer (IT) 2026 nipu bhai mcq 478], [Senior Officer (IT) 2026 nipu bhai mcq 481], [Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 822]*  
    (a) Hyper Text Transfer Protocol  
    (b) HighText Transfer Program  
    (c) Hyper Transfer Text Process  
@@ -82,7 +83,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    answer: d — 443  
    explanation: HTTPS uses TCP port 443. Port 21 is FTP control, 25 is SMTP and 80 is plain HTTP.
 
-7. **What is the HTTPs Port Number?** *[Senior Officer (IT) 2026 nipu bhai mcq 481]*  
+7. **What is the HTTPs Port Number?** *[Senior Officer (IT) 2026 nipu bhai mcq 481], [Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 822]*  
    (a) 21  
    (b) 80  
    (c) 443  
@@ -262,7 +263,26 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    answer: a — Dynamic Host Configuration Protocol  
    explanation: DHCP stands for Dynamic Host Configuration Protocol. It hands out IP addresses, subnet masks, gateways and DNS servers to hosts automatically, so nothing has to be typed in by hand.
 
+27. **Whis is the Port number of HTTPS?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 816]*  
+   (a) 21  
+   (b) 25  
+   (c) 80  
+   (d) 443
+
+   answer: d — 443  
+   explanation: HTTPS uses TCP port 443. Port 80 is plain HTTP, 21 is FTP control and 25 is SMTP.
+
+28. **________is used to store web addresses for future use?** *[49th Special BCS (Computer Science) nipu bhai mcq 826]*  
+   (a) Routing  
+   (b) DNS resolution  
+   (c) Caching  
+   (d) ARP resolution
+
+   answer: c — Caching  
+   explanation: Caching stores frequently accessed data (like web pages or addresses) temporarily so they can be retrieved faster later. In networking, DNS caching temporarily stores resolved domain-to-IP mappings on a local device, browser, or router. This speeds up future website loads by avoiding repeated lookups on the internet. \*\*Other options:\*\* Routing → Determines the path between source and destination. DNS Resolution → Converts a readable domain name (e.g., google.com) into an IP address. Caching → Stores previously resolved/accessed information for future use. ARP resolution – ARP(Address Resolution Protocol) Resolution is the process of finding the MAC (physical) address of a device from its IP address within a local network.
+
 ## OSI & TCP-IP Model (26)
+
 
 
 
@@ -286,7 +306,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    answer: c — ARP  
    explanation: ARP (Address Resolution Protocol) is used to map an IP address to a MAC address in a local network. Example: When a computer knows the destination IP address, it uses ARP to find the corresponding MAC address before sending frames over Ethernet.
 
-3. **Which transport layer protocol operates in a connection-oriented, connection-based, reliable, real-time streaming environment, typically associated with live communications?** *[Officer (IT) 2026 nipu bhai mcq 470], [Officer (IT) 2026 nipu bhai mcq 480]*  
+3. **Which transport layer protocol operates in a connection-oriented, connection-based, reliable, real-time streaming environment, typically associated with live communications?** *[Officer (IT) 2026 nipu bhai mcq 470], [Officer (IT) 2026 nipu bhai mcq 480], [Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 811]*  
    (a) Transmission Control Protocol (TCP)  
    (b) User Datagram Protocol (UDP)  
    (c) Internet Control Message Protocol (ICMP)  
@@ -295,7 +315,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    answer: a — Transmission Control Protocol (TCP)  
    explanation: TCP is the connection-oriented, reliable transport protocol: it sets up a connection with a three-way handshake, numbers every byte and retransmits what is lost. UDP is connectionless, while ICMP and ARP are not transport protocols at all.
 
-4. **Routing is performed at which layer of the OSI model?** *[Senior Officer (IT) 2026 nipu bhai mcq 480]*  
+4. **Routing is performed at which layer of the OSI model?** *[Senior Officer (IT) 2026 nipu bhai mcq 480], [Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 819]*  
    (a) Physical Layer  
    (b) Data Link Layer  
    (c) Network Layer  
@@ -502,7 +522,8 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    answer: b — Network Access Layer  
    explanation: The TCP/IP model's Network Access (link) layer does the work of both the OSI Data Link and Physical layers — framing, MAC addressing and the actual transmission of bits.
 
-## Network Devices & Configuration (19)
+## Network Devices & Configuration (22)
+
 
 
 
@@ -535,7 +556,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    answer: c — ipconfig /all  
    explanation: ipconfig /all lists every interface with its physical (MAC) address along with the IP address, mask, gateway and DNS servers. ping tests reachability, tracert shows the route and nslookup queries DNS.
 
-4. **Which command is used to test connectivity between devices?** *[Senior Officer (IT) 2026 nipu bhai mcq 481]*  
+4. **Which command is used to test connectivity between devices?** *[Senior Officer (IT) 2026 nipu bhai mcq 481], [Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 822]*  
    (a) ipconfig  
    (b) ping  
    (c) tracert  
@@ -544,7 +565,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    answer: b — ping  
    explanation: ping sends ICMP echo requests and waits for replies, which is the simplest way to check whether another device is reachable. ipconfig shows local settings, tracert lists the hops and nslookup queries DNS.
 
-5. **Which is a Layer 2 Device?** *[Senior Officer (IT) 2026 nipu bhai mcq 481]*  
+5. **Which is a Layer 2 Device?** *[Senior Officer (IT) 2026 nipu bhai mcq 481], [Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 822]*  
    (a) Router  
    (b) Switch  
    (c) Gateway  
@@ -562,7 +583,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    answer: b — 86.4  
    explanation: Each 1200-byte packet is 9,600 bits, which at 1 Gbps takes 9.6 microseconds. The 10th packet must wait for the 9 ahead of it: 9 x 9.6 = 86.4 microseconds.
 
-7. **Operates at the network layer and is used to connect different networks?** *[49th BCS nipu bhai mcq 482]*  
+7. **Operates at the network layer and is used to connect different networks?** *[49th BCS nipu bhai mcq 482], [49th Special BCS (Computer Science) nipu bhai mcq 830]*  
    (a) Hub  
    (b) Switch  
    (c) Router  
@@ -696,7 +717,35 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    answer: b — Switch  
    explanation: a Modem → Internet connection-এর জন্য digital ↔ analog signal conversion করে। (b) Switch → GKB LAN-এর একাধিক computer/device-কে সংযুক্ত করে। (c) Scanner → Paper/document-এর image বা text digital form-এ convert করে। (d) Printer → Digital document-এর hard copy তৈরি করে।
 
+20. **The Padma Multipurpose Bridge is how many kilometers long?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 816]*  
+   (a) 4.8 km  
+   (b) 5.8 km  
+   (c) 6.15 km  
+   (d) 7.15 km
+
+   answer: c — 6.15 km  
+   explanation: The Padma Multipurpose Bridge is 6.15 km long (and 18.10 m wide), making it the longest bridge in Bangladesh.
+
+21. **Which statement always executes at least one block?** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 824]*  
+   (a) if  
+   (b) switch  
+   (c) if-else  
+   (d) none
+
+   answer: c — if-else  
+   explanation: An if-else always runs exactly one of its two blocks: the if-block when the condition is true and the else-block when it is false. A plain if or a switch without a matching case may run nothing at all.
+
+22. **A router processes packets at 1 Gbps; if 10 packets (1200 bytes each) arrive at once, queuing delay for the 10th packet (in µs) is:** *[49th Special BCS (Computer Science) nipu bhai mcq 827]*  
+   (a) 96  
+   (b) 86.4  
+   (c) 115.2  
+   (d) 120
+
+   answer: b — 86.4  
+   explanation: \*\*Given:\*\* Router speed = 1 Gbps = 10^9bits/sec Packet size = 1200 bytes 1 byte = 8 bits \*\*Packet size in bits:\*\* 1200 × 8 = 9600 bits Transmission time per packet: $9600/10^9 = 9.6 \times 10^{-6}$ s = 9.6µs For 10 packets arriving simultaneously, the 10th packet waits for 9 packets. 9 × 9.6 = 86.4 µs
+
 ## Subnetting & IP Addressing (18)
+
 
 
 
@@ -711,7 +760,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    answer: b — Convert private IP addresses into public IP addresses  
    explanation: NAT rewrites the private IP address of a host into a public one on the way out and back again on the way in, so a whole private LAN can share a few public addresses. It does not encrypt traffic, hand out MAC addresses or block viruses.
 
-2. **Which is a Class A IP Address?** *[Senior Officer (IT) 2026 nipu bhai mcq 465], [Senior Officer (IT) 2026 nipu bhai mcq 480]*  
+2. **Which is a Class A IP Address?** *[Senior Officer (IT) 2026 nipu bhai mcq 465], [Senior Officer (IT) 2026 nipu bhai mcq 480], [Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 819]*  
    (a) 10.25.16.5  
    (b) 172.16.10.1  
    (c) 192.168.1.10  
@@ -720,7 +769,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    answer: a — 10.25.16.5  
    explanation: Class A runs from 1.0.0.0 to 126.255.255.255, so 10.25.16.5 is Class A. 172.16.10.1 is Class B, 192.168.1.10 is Class C and 224.0.0.5 is Class D, which is reserved for multicast.
 
-3. **Which is a Private IP Address?** *[Senior Officer (IT) 2026 nipu bhai mcq 466], [Senior Officer (IT) 2026 nipu bhai mcq 480]*  
+3. **Which is a Private IP Address?** *[Senior Officer (IT) 2026 nipu bhai mcq 466], [Senior Officer (IT) 2026 nipu bhai mcq 480], [Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 820]*  
    (a) 8.8.8.8  
    (b) 172.16.5.10  
    (c) 200.1.1.1  
@@ -738,7 +787,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    answer: c — Class C  
    explanation: The first octet 192 falls in 192-223, which is Class C. Class A is 1-126, Class B is 128-191 and Class D (multicast) is 224-239.
 
-5. **What is the broadcast address of 192.168.10.1/26?** *[Senior Officer (IT) 2026 nipu bhai mcq 466], [Senior Officer (IT) 2026 nipu bhai mcq 480]*  
+5. **What is the broadcast address of 192.168.10.1/26?** *[Senior Officer (IT) 2026 nipu bhai mcq 466], [Senior Officer (IT) 2026 nipu bhai mcq 480], [Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 821]*  
    (a) 192.168.10.0  
    (b) 192.168.10.62  
    (c) 192.168.10.63  
@@ -870,7 +919,8 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
 
 
 
-1. **Which one is false with respect to a VLAN?** *[49th BCS nipu bhai mcq 482]*  
+
+1. **Which one is false with respect to a VLAN?** *[49th BCS nipu bhai mcq 482], [49th Special BCS (Computer Science) nipu bhai mcq 827]*  
    (a) Provides a logical separation on Layer 2  
    (b) Improves security  
    (c) VLAN tag can distinguish traffic  
@@ -933,7 +983,78 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    answer: b — 1250 meters  
    explanation: 1hr = 60min In 60 min, a man can cross = 5000m (5km) In 15 min, a man can cross = $\frac{5000 \times 15}{60}$ m = 1250m
 
+## Networking Fundamentals & Terminology (7)
+
+
+
+
+
+
+1. **In a network, the response and transit time is used to assess —** *[Combined Bank Officer (IT) 2024 nipu bhai mcq 482]*  
+   (a) Reliability  
+   (b) Longevity  
+   (c) Performance  
+   (d) Security
+
+   answer: c — Performance  
+   explanation: Response time and transit time are measures of how quickly the network does its work, so they assess performance. Reliability is about failure and recovery, and security is about protecting the data.
+
+2. **Congestion control occur in which layer** *[BPSC Assistant Network Engineer 2019 nipu bhai mcq 485]*  
+   (a) Physical  
+   (b) data link  
+   (c) Network  
+   (d) Transport
+
+   answer: d — Transport  
+   explanation: Congestion control is handled at the transport layer, where TCP watches for loss and shrinks its sending window. The network layer only forwards packets.
+
+3. **What are computer crimes conducted using the Internet called?** *[Senior Officer (IT) 2026 nipu bhai mcq 526]*  
+   (a) Cyber Crimes  
+   (b) Computer Hardware Crimes  
+   (c) Software Errors  
+   (d) Network Maintenance
+
+   answer: a — Cyber Crimes  
+   explanation: Crimes committed over the internet are called cyber crimes - fraud, hacking, identity theft and the rest.
+
+4. **For a memory system, the cycle time is** *[nipu bhai mcq 750]*  
+   (a) Same as the access time  
+   (b) Longer than the access time  
+   (c) Shorter than the access time  
+   (d) multiple of the access time
+
+   answer: b — Longer than the access time  
+   explanation: For Memory Access Cycle time=Latency time + Transfer Time Latency time is overhead of finding the right memory location and preparing to access it Transfer Time = Time required to transfer the data. Hence cycle time is longer than access time .
+
+5. **What is a key characteristic of microservices?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 791]*  
+   (a) Single executable for all functions  
+   (b) Independent deployment  
+   (c) One shared process  
+   (d) No network communication
+
+   answer: b — Independent deployment  
+   explanation: \*\*Microservices\*\* are small, loosely coupled services that can be developed, deployed, and scaled independently of one another. Each service typically handles a specific business function.
+
+6. **Which component processes sensor data and controls IoT devices?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 812]*  
+   (a) Microcontroller  
+   (b) Scanner  
+   (c) Printer  
+   (d) Monitor
+
+   answer: a — Microcontroller  
+   explanation: Microcontroller (MCU) হলো IoT device-এর ছোট computer/controller। এটি sensor থেকে data নেয়, process করে এবং প্রয়োজন অনুযায়ী device control করে। Temperature Sensor → Microcontroller→ Fan ON/OFF
+
+7. **What are computer crimes that are organized around the Internet called?** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 824]*  
+   (a) Cyber Crimes  
+   (b) Computer Hardware Crimes  
+   (c) Software Errors  
+   (d) Network Maintenance
+
+   answer: a — Cyber Crimes  
+   explanation: Crimes committed through the Internet — hacking, phishing, online fraud, identity theft — are called cyber crimes.
+
 ## Multiplexing & Data Rate (6)
+
 
 
 
@@ -993,64 +1114,14 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    answer: d — H.265 (HEVC)  
    explanation: Modern surveillance systems rely on efficient video compression to store and transmit high-quality footage while minimizing bandwidth and storage use. ▪ \*\*H.265 (HEVC)\*\* – High Efficiency Video Coding – is the \*\*most widely used\*\* standard today. It offers about \*\*50% better compression\*\* than H.264 while maintaining similar visual quality. ▪ \*\*MPEG-1\*\* is outdated, and \*\*BMP\*\* and \*\*TIFF\*\* are image formats, not video compression standards.
 
-## Networking Fundamentals & Terminology (5)
-
-
-
-
-
-1. **In a network, the response and transit time is used to assess —** *[Combined Bank Officer (IT) 2024 nipu bhai mcq 482]*  
-   (a) Reliability  
-   (b) Longevity  
-   (c) Performance  
-   (d) Security
-
-   answer: c — Performance  
-   explanation: Response time and transit time are measures of how quickly the network does its work, so they assess performance. Reliability is about failure and recovery, and security is about protecting the data.
-
-2. **Congestion control occur in which layer** *[BPSC Assistant Network Engineer 2019 nipu bhai mcq 485]*  
-   (a) Physical  
-   (b) data link  
-   (c) Network  
-   (d) Transport
-
-   answer: d — Transport  
-   explanation: Congestion control is handled at the transport layer, where TCP watches for loss and shrinks its sending window. The network layer only forwards packets.
-
-3. **What are computer crimes conducted using the Internet called?** *[Senior Officer (IT) 2026 nipu bhai mcq 526]*  
-   (a) Cyber Crimes  
-   (b) Computer Hardware Crimes  
-   (c) Software Errors  
-   (d) Network Maintenance
-
-   answer: a — Cyber Crimes  
-   explanation: Crimes committed over the internet are called cyber crimes - fraud, hacking, identity theft and the rest.
-
-4. **For a memory system, the cycle time is** *[nipu bhai mcq 750]*  
-   (a) Same as the access time  
-   (b) Longer than the access time  
-   (c) Shorter than the access time  
-   (d) multiple of the access time
-
-   answer: b — Longer than the access time  
-   explanation: For Memory Access Cycle time=Latency time + Transfer Time Latency time is overhead of finding the right memory location and preparing to access it Transfer Time = Time required to transfer the data. Hence cycle time is longer than access time .
-
-5. **What is a key characteristic of microservices?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 791]*  
-   (a) Single executable for all functions  
-   (b) Independent deployment  
-   (c) One shared process  
-   (d) No network communication
-
-   answer: b — Independent deployment  
-   explanation: \*\*Microservices\*\* are small, loosely coupled services that can be developed, deployed, and scaled independently of one another. Each service typically handles a specific business function.
-
 ## Routing Protocols (5)
 
 
 
 
 
-1. **Which routing protocol uses hop count as a metric?** *[Senior Officer (IT) 2026 nipu bhai mcq 467], [Senior Officer (IT) 2026 nipu bhai mcq 481]*  
+
+1. **Which routing protocol uses hop count as a metric?** *[Senior Officer (IT) 2026 nipu bhai mcq 467], [Senior Officer (IT) 2026 nipu bhai mcq 481], [Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 823]*  
    (a) OSPF  
    (b) RIP  
    (c) BGP  
@@ -1095,7 +1166,8 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    answer: b — Routing table  
    explanation: The outcome of Djikstra’s calculation is the main source of entries in the routing table as it is the algorithm that is used to find the shortest path in OSPF. The calculations are done after receiving every new LSU.
 
-## Physical Layer & Transmission Media (4)
+## Physical Layer & Transmission Media (5)
+
 
 
 
@@ -1110,7 +1182,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    answer: a — Coaxial Cable  
    explanation: Analog CCTV cameras are wired with coaxial cable, which carries the video signal well over long runs. Fiber is used for high-speed data links, HDMI for short display cables and SATA for internal drives.
 
-2. **Which of the following is a guided transmission medium?** *[49th BCS nipu bhai mcq 481]*  
+2. **Which of the following is a guided transmission medium?** *[49th BCS nipu bhai mcq 481], [49th Special BCS (Computer Science) nipu bhai mcq 825]*  
    (a) Radiowave  
    (b) Microwave  
    (c) Coaxial Cable  
@@ -1137,7 +1209,17 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    answer: b — 100 meters  
    explanation: In 10/100/1000BASE-T applications, the maximum cable distance of a Cat 6 cable is 100 meters or 328 feet.
 
+5. **What is Single Center Cable?** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 821]*  
+   (a) Single-mode Fiber Optic Cable  
+   (b) Coaxial Cable  
+   (c) Twisted Pair Cable  
+   (d) Multi-mode Fiber Cable
+
+   answer: a — Single-mode Fiber Optic Cable  
+   explanation: \*\*Single-mode Fiber Optic Cable\*\* has a very narrow center core that allows only a single ray or mode of light to pass through.
+
 ## LAN Technologies & Media Access (3)
+
 
 
 
@@ -1186,6 +1268,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
 
 
 
+
 1. **একটি IPV6 address এর দৈর্ঘ্য কত?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 483]*  
    (a) 32 bits  
    (b) 128 bits  
@@ -1219,6 +1302,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
 
 
 
+
 1. **Which switching technique is used by the Internet?** *[Officer (IT) 2026 nipu bhai mcq 466], [Officer (IT) 2026 nipu bhai mcq 480]*  
    (a) Circuit Switching  
    (b) Packet Switching  
@@ -1234,6 +1318,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
 
 
 
+
 1. **The type of internet connection might be compared to regular telephone call, in a term of its duration:** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 486]*  
    (a) Baseband  
    (b) Broadband  
@@ -1244,6 +1329,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    explanation: A dial-up connection is like an ordinary telephone call: you connect for the length of the session and hang up afterwards, and the line is busy while you are on it. Baseband and broadband describe signalling, not duration.
 
 ## Error Detection & Correction (1)
+
 
 
 

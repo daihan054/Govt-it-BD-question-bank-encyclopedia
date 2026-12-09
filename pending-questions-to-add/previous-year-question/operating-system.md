@@ -1,21 +1,22 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 50 questions
+**Table of Contents** — 7 subtopics · 59 questions
 
 MCQ **previous-year questions** for **Operating System**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
-- [Process Management & Scheduling (15)](#process-management--scheduling-15)
-- [Virtual Memory & Paging (14)](#virtual-memory--paging-14)
-- [Deadlock (8)](#deadlock-8)
+- [Process Management & Scheduling (17)](#process-management--scheduling-17)
+- [Virtual Memory & Paging (17)](#virtual-memory--paging-17)
+- [Deadlock (9)](#deadlock-9)
 - [Linux/UNIX Commands & Administration (4)](#linuxunix-commands--administration-4)
-- [Process Synchronization (3)](#process-synchronization-3)
-- [File Systems & Disk Management (3)](#file-systems--disk-management-3)
-- [OS Concepts & Multiprogramming (3)](#os-concepts--multiprogramming-3)
+- [Process Synchronization (4)](#process-synchronization-4)
+- [File Systems & Disk Management (4)](#file-systems--disk-management-4)
+- [OS Concepts & Multiprogramming (4)](#os-concepts--multiprogramming-4)
 
 <!-- TOC END -->
 
 ---
 
-## Process Management & Scheduling (15)
+## Process Management & Scheduling (17)
+
 
 
 
@@ -164,7 +165,26 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: d — Round Robin  
    explanation: Round Robin = Fixed time slice. FCFS = First Come, First Served. SJF = Shortest Job First. Priority Scheduling = Highest priority first.
 
-## Virtual Memory & Paging (14)
+16. **Which scheduling algorithm always executes a fixed time slice?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 811]*  
+   (a) FCFS  
+   (b) Round Robin  
+   (c) SJF  
+   (d) Priority Scheduling
+
+   answer: b — Round Robin  
+   explanation: The \*\*Round Robin (RR)\*\* scheduling algorithm always executes a fixed time slice, known as a time quantum or time slice.
+
+17. **Which scheduling algorithm may cause starvation?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 816]*  
+   (a) Round Robin  
+   (b) FCFS  
+   (c) Priority  
+   (d) Multilevel Queue
+
+   answer: c — Priority  
+   explanation: Priority Scheduling and Shortest Job First (SJF) (including Shortest Remaining Time First) are the main CPU scheduling algorithms that may cause starvation.
+
+## Virtual Memory & Paging (17)
+
 
 
 
@@ -309,7 +329,35 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: b — Evil twin  
    explanation: Evil Twin - occurs when an attacker creates a fake Wi-Fi access point that imitates a legitimate network to intercept user traffic and steal sensitive information, such as login credentials. MAC filtering - A security method that allows or blocks network access based on hardware addresses, not a fake access point attack. Port scanning - A technique used to probe a server or host for open ports and services. Packet fragmentation - A method of breaking down IP datagrams into smaller pieces for transmission across networks.
 
-## Deadlock (8)
+15. **Virtual memory allows:** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 812]*  
+   (a) Faster Internet access  
+   (b) Execution of programs larger than physical RAM  
+   (c) Permanent storage of files  
+   (d) Elimination of secondary storage
+
+   answer: b — Execution of programs larger than physical RAM  
+   explanation: Virtual memory keeps only the pages a program is actually using in RAM and leaves the rest on disk, so a program bigger than the physical memory can still run. It does not speed up the Internet, store files permanently or remove the need for a disk — in fact it depends on the disk.
+
+16. **Thrashing in memory management occurs when:** *[49th Special BCS (Computer Science) nipu bhai mcq 826]*  
+   (a) Page size is too small  
+   (b) CPU utilization is very high  
+   (c) The system spends more time swapping pages than executing processes  
+   (d) Page table is too large
+
+   answer: c — The system spends more time swapping pages than executing processes  
+   explanation: When RAM is small size but large program run than CPU data sends disk and return RAM this processing is called Thrashing. Thrashing occurs when the OS spends more time swapping pages between memory and disk than executing processes. This leads to frequent page faults, low CPU utilization, and poor performance. \*\*Causes:\*\* High multiprogramming – Too many processes are loaded into memory. Insufficient frames – Each process gets fewer frames than it needs. Frequent page replacement – High page faults cause continuous swapping. /\\\* Thrashing happens when the operating system spends more time swapping pages between RAM and disk instead of executing processes. \*\*Simple example:\*\* Imagine our computer has 4 GB of RAM, but we are running many programs that need 8 GB of memory. The OS continuously moves pages between RAM and the hard disk to make space for different programs. \*\*As a result:\*\* ▪ CPU spends less time executing programs. ▪ Disk activity becomes very high. ▪ The computer becomes extremely slow. This condition is called Thrashing.
+
+17. **In virtual memory, TLB is used to:** *[49th Special BCS (Computer Science) nipu bhai mcq 827]*  
+   (a) store instructions  
+   (b) control data transfers  
+   (c) handle cache misses  
+   (d) translate virtual address to physical address quickly
+
+   answer: d — translate virtual address to physical address quickly  
+   explanation: TLB stands for Translation Lookaside Buffer. It is a small, fast cache that stores recently used mappings of: Virtual address → Physical address \*\*Purpose:\*\* Speeds up address translation in Virtual Memory systems. Prevents the CPU from repeatedly accessing the slower page table.
+
+## Deadlock (9)
+
 
 
 
@@ -387,7 +435,17 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: b — Dirty read  
    explanation: A Dirty Read occurs when one transaction reads data that has been modified by another transaction but has not yet been committed.
 
+9. **A deadlock avoidance algorithm dynamically examines ____ to ensure that a circular wait condition can never exist.** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 816]*  
+   (a) Operating system  
+   (b) Resource allocation  
+   (c) System storage state  
+   (d) CPU resources
+
+   answer: b — Resource allocation  
+   explanation: A deadlock avoidance algorithm dynamically examines the \*\*resource-allocation state\*\* to ensure that a circular wait condition can never exist.
+
 ## Linux/UNIX Commands & Administration (4)
+
 
 
 
@@ -429,7 +487,8 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: b — SSH  
    explanation: SSH (Secure Shell) creates an \*\*encrypted cryptographic tunnel\*\* over an unsecured network. It operates on \*\*port 22\*\* by default and protects sensitive data, usernames, and passwords from interception. It is the industry standard for managing remote Linux/Unix servers via the command line. Telnet: While it provides remote command-line access, it transmits all data including passwords in \*\*plain text.\*\* It is highly insecure and has been largely replaced by SSH. \*\*FTP (File Transfer Protocol):\*\* This protocol is specifically designed for \*\*transferring files\*\* between systems, not for executing command-line interfaces or managing operating systems. \*\*SNMP (Simple Network Management Protocol):\*\* This is used for \*\*monitoring and managing network devices\*\* (like routers, switches) to gather status metrics, not for providing an interactive remote command-line login.
 
-## Process Synchronization (3)
+## Process Synchronization (4)
+
 
 
 
@@ -462,7 +521,17 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: c — where shared resources are accessed  
    explanation: A critical section is the part of a program where shared resources are accessed, which is why only one process may be inside it at a time.
 
-## File Systems & Disk Management (3)
+4. **Which criterion is not mandatory for a solution of a critical section problem?** *[49th Special BCS (Computer Science) nipu bhai mcq 828]*  
+   (a) Mutual exclusion  
+   (b) Bounded waiting  
+   (c) Circular waiting  
+   (d) Progress
+
+   answer: c — Circular waiting  
+   explanation: The Critical Section Problem in operating systems has three required conditions: 1\. Mutual Exclusion – Only one process can enter the critical section at a time. 2\. Progress – If no process is in the critical section, selection of the next process cannot be postponed indefinitely. 3\. Bounded Waiting – A process will not wait forever to enter the critical section. Circular waiting is actually a deadlock condition, not a requirement of the critical section solution.
+
+## File Systems & Disk Management (4)
+
 
 
 
@@ -498,7 +567,17 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: c — Tree  
    explanation: A Tree is the most suitable data structure for representing a hierarchical file system because it organizes data in a parent-child relationship. For example, a file system contains: ▪ Root directory: The top-level directory. ▪ Directories (folders): Can contain subdirectories and files. ▪ Files: Stored inside directories.
 
-## OS Concepts & Multiprogramming (3)
+4. **Which Git command is used in file local repository?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 817]*  
+   (a) git clone  
+   (b) git init  
+   (c) git push  
+   (d) git pull
+
+   answer: b — git init  
+   explanation: git init is used to initialize a brand new, empty \*\*local Git repository\*\* directly within an existing project or directory on your local file system. It sets up the hidden .git folder required to track your project files locally.
+
+## OS Concepts & Multiprogramming (4)
+
 
 
 
@@ -530,3 +609,12 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
 
    answer: b — nbtstat  
    explanation: The nbtstat command displays NetBIOS over TCP/IP (NetBT) statistics and NetBIOS name tables on Windows. ▪ netsh — Configures and displays network settings. ▪ nbtstat — Displays NetBIOS statistics and name tables. ▪ pathping — Analyzes network latency and packet loss along a route. ▪ route print — Displays the IP routing table.
+
+4. **A computer operator in an organization has accidentally deleted an important document. How can the document be recovered?** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 824]*  
+   (a) By formatting the hard disk  
+   (b) By restoring from the Recycle Bin or backup copy  
+   (c) By installing a new operating system  
+   (d) By deleting temporary files
+
+   answer: b — By restoring from the Recycle Bin or backup copy  
+   explanation: A file deleted by mistake in Windows normally goes to the Recycle Bin, so it can be restored from there (or from a backup). Formatting the disk or reinstalling the system would destroy the file instead of recovering it.

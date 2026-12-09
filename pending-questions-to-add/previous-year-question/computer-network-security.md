@@ -1,12 +1,12 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 31 questions
+**Table of Contents** — 7 subtopics · 35 questions
 
 MCQ **previous-year questions** for **Computer Network Security**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
+- [Security Principles (CIA Triad) (10)](#security-principles-cia-triad-10)
 - [Cryptography (9)](#cryptography-9)
-- [Security Principles (CIA Triad) (8)](#security-principles-cia-triad-8)
-- [Malware & Security Threats (5)](#malware--security-threats-5)
-- [Security Devices & Firewalls (5)](#security-devices--firewalls-5)
+- [Malware & Security Threats (6)](#malware--security-threats-6)
+- [Security Devices & Firewalls (6)](#security-devices--firewalls-6)
 - [Security Protocols (2)](#security-protocols-2)
 - [Cyber Ethics & Cyber Law (1)](#cyber-ethics--cyber-law-1)
 - [Cyber Attacks & Threats (1)](#cyber-attacks--threats-1)
@@ -15,7 +15,104 @@ MCQ **previous-year questions** for **Computer Network Security**, transcribed f
 
 ---
 
+## Security Principles (CIA Triad) (10)
+
+
+
+
+
+1. **What is Two-Factor Authentication?** *[Senior Officer (IT) 2026 nipu bhai mcq 517], [Senior Officer (IT) 2026 nipu bhai mcq 526], [Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 822]*  
+   (a) A security process that requires two different methods of verification  
+   (b) A method of creating two user accounts  
+   (c) A technique used to store two copies of data  
+   (d) A process of using two passwords only
+
+   answer: a — A security process that requires two different methods of verification  
+   explanation: 2FA adds an extra defense layer by requiring two independent factors: knowledge (password), possession (phone/token), or inherence (biometrics).
+
+2. **Which of the following best describes the CIA Triad in information security?** *[Officer (IT) 2026 nipu bhai mcq 526], [Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 809]*  
+   (a) Confidentiality, Integrity, Availability  
+   (b) Confidentiality, Internet, Authentication  
+   (c) Communication, Integrity, Access  
+   (d) Cryptography, Identification, Authorization
+
+   answer: a — Confidentiality, Integrity, Availability  
+   explanation: The CIA Triad stands for Confidentiality, Integrity and Availability - the three goals every security control serves.
+
+3. **Which of the following is the most secure method for remote administration of a Linux server?** *[Officer (IT) 2026 nipu bhai mcq 582]*  
+   (a) Telnet using root account  
+   (b) SSH using password authentication  
+   (c) SSH using key-based authentication  
+   (d) VNC without encryption
+
+   answer: c — SSH using key-based authentication  
+   explanation: SSH with key-based authentication is the most secure of the four: there is no password to guess or phish, and the session is encrypted. Telnet and unencrypted VNC send everything in clear.
+
+4. **A distributed store keeps serving requests on both sides of a network partition. According to the CAP theorem, which property is sacrificed?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 773]*  
+   (a) Partition tolerance  
+   (b) Availability  
+   (c) Latency  
+   (d) Consistency
+
+   answer: d — Consistency  
+   explanation: According to the CAP Theorem, a distributed system must balance three properties: C – Consistency: All nodes see the same latest data. A – Availability: Every request receives a response. P – Partition Tolerance: The system continues operating despite network communication failures. During a network partition, choosing Availability over Consistency means sacrificing Consistency. So, Consistency is sacrificed.
+
+5. **A logged-in user with a "viewer" role receives HTTP 403 on an admin page. Which concept denied access?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 774]*  
+   (a) Authentication  
+   (b) Encryption  
+   (c) Hashing  
+   (d) Authorization
+
+   answer: d — Authorization  
+   explanation: The user is already logged in (authenticated), but the viewer role does not have permission to access the admin page. Therefore, access is denied by Authorization, resulting in HTTP 403 Forbidden. 401 = Authentication problem. 403 = Authorization/permission problem.
+
+6. **Which technology distributes incoming requests across multiple servers?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 788]*  
+   (a) ARP  
+   (b) Load balancing  
+   (c) Subnetting  
+   (d) Encapsulation
+
+   answer: b — Load balancing  
+   explanation: Load balancing distributes incoming requests across multiple servers to improve performance, reliability, and availability. Suppose a website runs on three servers. Instead of sending all requests to one server, the load balancer distributes them among available servers.
+
+7. **Which authorization framework is most commonly used in the hidden layers of decentralized networks?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 803]*  
+   (a) Sigmoid  
+   (b) Tech  
+   (c) ReLU  
+   (d) Softmax
+
+   answer: c — ReLU  
+   explanation: a Sigmoid – Activation function; সাধারণত binary output/probability-এর ক্ষেত্রে ব্যবহৃত হয়। (b) Tech – প্রচলিত কোনো standard activation function নয়। (c) Relu – Rectified Linear Unit; Neural Network-এর hidden layers-এ বহুল ব্যবহৃত activation function। (d) Softmax – সাধারণত multi-class classification-এর output layer-এ ব্যবহৃত হয়।
+
+8. **Which of the following is an example of "something you are" in authentication?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 809]*  
+   (a) Password  
+   (b) Smart Card  
+   (c) Fingerprint  
+   (d) PIN
+
+   answer: c — Fingerprint  
+   explanation: c \*\*Something you are:\*\* This refers to unique physical or biological characteristics (biometrics). A \*\*fingerprint\*\* is an inherent physical trait unique to you, making it a perfect example of this factor. Other examples include facial recognition, iris scans, and voice patterns. \*\*(a) Password: "something you know"\*\* \*\*(b) Smart Card: "something you have"\*\* \*\*(d) PIN: "something you know"\*\*
+
+9. **Which switching technique is used by the Internet?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 811]*  
+   (a) Circuit Switching  
+   (b) Packet Switching  
+   (c) Message Switching  
+   (d) Bus Switching
+
+   answer: b — Packet Switching  
+   explanation: Packet switching is highly efficient because it allows multiple users to share the same network bandwidth. It supports dynamic routing, adapts to changing network conditions, and ensures data integrity through error checking and retransmission mechanisms.
+
+10. **In the CIA Triad, what does "A" stand for?** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 823]*  
+   (a) Authentication  
+   (b) Availability  
+   (c) Authorization  
+   (d) Access Control
+
+   answer: b — Availability  
+   explanation: CIA Triad has three terms, C = Confidentiality, I = Integrity, A = Availability.
+
 ## Cryptography (9)
+
 
 
 
@@ -114,84 +211,8 @@ MCQ **previous-year questions** for **Computer Network Security**, transcribed f
    answer: c — SHA-256  
    explanation: SHA-256 (Secure Hash Algorithm 256-bit) → is a cryptographic hash function that converts any input into a unique, fixed-size 256-bit (32-byte) string, primarily used for data integrity. AES (Advanced Encryption Standard) → is a symmetric encryption algorithm. RSA (Rivest-Shamir-Adleman) → is an asymmetric public-key encryption and digital signature algorithm. Diffie-Hellman → a key exchange protocol, not a hash function.
 
-## Security Principles (CIA Triad) (8)
+## Malware & Security Threats (6)
 
-
-
-
-1. **What is Two-Factor Authentication?** *[Senior Officer (IT) 2026 nipu bhai mcq 517], [Senior Officer (IT) 2026 nipu bhai mcq 526]*  
-   (a) A security process that requires two different methods of verification  
-   (b) A method of creating two user accounts  
-   (c) A technique used to store two copies of data  
-   (d) A process of using two passwords only
-
-   answer: a — A security process that requires two different methods of verification  
-   explanation: 2FA adds an extra defense layer by requiring two independent factors: knowledge (password), possession (phone/token), or inherence (biometrics).
-
-2. **Which of the following best describes the CIA Triad in information security?** *[Officer (IT) 2026 nipu bhai mcq 526], [Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 809]*  
-   (a) Confidentiality, Integrity, Availability  
-   (b) Confidentiality, Internet, Authentication  
-   (c) Communication, Integrity, Access  
-   (d) Cryptography, Identification, Authorization
-
-   answer: a — Confidentiality, Integrity, Availability  
-   explanation: The CIA Triad stands for Confidentiality, Integrity and Availability - the three goals every security control serves.
-
-3. **Which of the following is the most secure method for remote administration of a Linux server?** *[Officer (IT) 2026 nipu bhai mcq 582]*  
-   (a) Telnet using root account  
-   (b) SSH using password authentication  
-   (c) SSH using key-based authentication  
-   (d) VNC without encryption
-
-   answer: c — SSH using key-based authentication  
-   explanation: SSH with key-based authentication is the most secure of the four: there is no password to guess or phish, and the session is encrypted. Telnet and unencrypted VNC send everything in clear.
-
-4. **A distributed store keeps serving requests on both sides of a network partition. According to the CAP theorem, which property is sacrificed?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 773]*  
-   (a) Partition tolerance  
-   (b) Availability  
-   (c) Latency  
-   (d) Consistency
-
-   answer: d — Consistency  
-   explanation: According to the CAP Theorem, a distributed system must balance three properties: C – Consistency: All nodes see the same latest data. A – Availability: Every request receives a response. P – Partition Tolerance: The system continues operating despite network communication failures. During a network partition, choosing Availability over Consistency means sacrificing Consistency. So, Consistency is sacrificed.
-
-5. **A logged-in user with a "viewer" role receives HTTP 403 on an admin page. Which concept denied access?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 774]*  
-   (a) Authentication  
-   (b) Encryption  
-   (c) Hashing  
-   (d) Authorization
-
-   answer: d — Authorization  
-   explanation: The user is already logged in (authenticated), but the viewer role does not have permission to access the admin page. Therefore, access is denied by Authorization, resulting in HTTP 403 Forbidden. 401 = Authentication problem. 403 = Authorization/permission problem.
-
-6. **Which technology distributes incoming requests across multiple servers?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 788]*  
-   (a) ARP  
-   (b) Load balancing  
-   (c) Subnetting  
-   (d) Encapsulation
-
-   answer: b — Load balancing  
-   explanation: Load balancing distributes incoming requests across multiple servers to improve performance, reliability, and availability. Suppose a website runs on three servers. Instead of sending all requests to one server, the load balancer distributes them among available servers.
-
-7. **Which authorization framework is most commonly used in the hidden layers of decentralized networks?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 803]*  
-   (a) Sigmoid  
-   (b) Tech  
-   (c) ReLU  
-   (d) Softmax
-
-   answer: c — ReLU  
-   explanation: a Sigmoid – Activation function; সাধারণত binary output/probability-এর ক্ষেত্রে ব্যবহৃত হয়। (b) Tech – প্রচলিত কোনো standard activation function নয়। (c) Relu – Rectified Linear Unit; Neural Network-এর hidden layers-এ বহুল ব্যবহৃত activation function। (d) Softmax – সাধারণত multi-class classification-এর output layer-এ ব্যবহৃত হয়।
-
-8. **Which of the following is an example of "something you are" in authentication?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 809]*  
-   (a) Password  
-   (b) Smart Card  
-   (c) Fingerprint  
-   (d) PIN
-
-   answer: c — Fingerprint  
-   explanation: c \*\*Something you are:\*\* This refers to unique physical or biological characteristics (biometrics). A \*\*fingerprint\*\* is an inherent physical trait unique to you, making it a perfect example of this factor. Other examples include facial recognition, iris scans, and voice patterns. \*\*(a) Password: "something you know"\*\* \*\*(b) Smart Card: "something you have"\*\* \*\*(d) PIN: "something you know"\*\*
-
-## Malware & Security Threats (5)
 
 
 
@@ -241,12 +262,22 @@ MCQ **previous-year questions** for **Computer Network Security**, transcribed f
    answer: c — Eradication  
    explanation: The \*\*Eradication\*\* phase of incident response removes malware and other threats from infected systems.
 
-## Security Devices & Firewalls (5)
+6. **What is a Bug?** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 822]*  
+   (a) A type of computer hardware  
+   (b) An error or defect in a software program  
+   (c) A computer virus only  
+   (d) A programming language
+
+   answer: b — An error or defect in a software program  
+   explanation: A software is an error in a computer program or system which can cause an incorrect and unexpected result. Through debugging bugs can be fixed.
+
+## Security Devices & Firewalls (6)
 
 
 
 
-1. **What is Firewall?** *[Senior Officer (IT) 2026 nipu bhai mcq 526]*  
+
+1. **What is Firewall?** *[Senior Officer (IT) 2026 nipu bhai mcq 526], [Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 817]*  
    (a) A device used for printing documents  
    (b) A network security system that filters network traffic  
    (c) A software used for creating presentations  
@@ -291,7 +322,17 @@ MCQ **previous-year questions** for **Computer Network Security**, transcribed f
    answer: b — Conserving public IPv4 addresses by mapping private IPs to public IPs  
    explanation: Network Address Translation (NAT) translates private IP addresses into public IP addresses, allowing multiple devices on a private network to share a public IPv4 address.
 
+6. **What is the purpose of a Firewall?** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 820]*  
+   (a) To increase internet speed  
+   (b) To protect a network from unauthorized access  
+   (c) To store data permanently  
+   (d) To create computer programs
+
+   answer: b — To protect a network from unauthorized access  
+   explanation: A firewall filters the traffic entering and leaving a network against a set of rules, so it blocks unauthorised access while letting legitimate traffic through. It is a security control, not a storage or speed device.
+
 ## Security Protocols (2)
+
 
 
 
@@ -319,6 +360,7 @@ MCQ **previous-year questions** for **Computer Network Security**, transcribed f
 
 
 
+
 1. **Which of the following describes investigating moral conduct concerning the digital media landscape?** *[Combined Bank Officer (IT) 2024 nipu bhai mcq 525]*  
    (a) Cyber law  
    (b) Cyber safety  
@@ -329,6 +371,7 @@ MCQ **previous-year questions** for **Computer Network Security**, transcribed f
    explanation: Cyber ethics studies right and wrong conduct in the digital world. Cyber law is the legislation, cyber safety is personal protection and cyber security is the technical defence.
 
 ## Cyber Attacks & Threats (1)
+
 
 
 1. **Which attack tricks a browser into sending an authenticated request?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 786]*  

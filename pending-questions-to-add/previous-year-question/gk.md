@@ -1,16 +1,17 @@
 <!-- TOC START -->
-**Table of Contents** — 2 subtopics · 5 questions
+**Table of Contents** — 2 subtopics · 7 questions
 
 MCQ **previous-year questions** for **General Knowledge**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
-- [Bangladesh Affairs (3)](#bangladesh-affairs-3)
-- [International Affairs (2)](#international-affairs-2)
+- [Bangladesh Affairs (4)](#bangladesh-affairs-4)
+- [International Affairs (3)](#international-affairs-3)
 
 <!-- TOC END -->
 
 ---
 
-## Bangladesh Affairs (3)
+## Bangladesh Affairs (4)
+
 
 
 1. **During the Liberation War in 1971, the Bangladesh Citizens' Committee (BCC) in the USA was established by-** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 780]*  
@@ -40,7 +41,17 @@ MCQ **previous-year questions** for **General Knowledge**, transcribed from the 
    answer: a — Sector 2  
    explanation: During the 1971 Liberation War the capital Dhaka fell under Sector 2, which covered Dhaka, Comilla and Faridpur.
 
-## International Affairs (2)
+4. **Which year did Bangladesh become a member of the United Nations?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
+   (a) 1972  
+   (b) 1973  
+   (c) 1974  
+   (d) 1975
+
+   answer: c — 1974  
+   explanation: Bangladesh became the 136th member of the United Nations on 17 September 1974.
+
+## International Affairs (3)
+
 
 1. **Which two country is hosting FIFA ASEAN Cup 2026?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 797]*  
    (a) Indonesia and Hongkong  
@@ -59,3 +70,12 @@ MCQ **previous-year questions** for **General Knowledge**, transcribed from the 
 
    answer: c — Kathmandu  
    explanation: The SAARC Secretariat is in Kathmandu, Nepal, where it has been since the body was set up in 1985.
+
+3. **Where is the headquarters of the World Bank located?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
+   (a) New York  
+   (b) Washington D.C.  
+   (c) Geneva  
+   (d) London
+
+   answer: b — Washington D.C.  
+   explanation: The World Bank has its headquarters in Washington, D.C., USA — as does the IMF. The UN is in New York and the WTO in Geneva.

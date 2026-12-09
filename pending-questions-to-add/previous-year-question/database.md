@@ -1,25 +1,26 @@
 <!-- TOC START -->
-**Table of Contents** — 11 subtopics · 76 questions
+**Table of Contents** — 11 subtopics · 89 questions
 
 MCQ **previous-year questions** for **Database**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
-- [SQL Commands & Queries (19)](#sql-commands--queries-19)
-- [Transaction Management & ACID (13)](#transaction-management--acid-13)
+- [SQL Commands & Queries (25)](#sql-commands--queries-25)
+- [Transaction Management & ACID (16)](#transaction-management--acid-16)
 - [DBMS Concepts & Architecture (11)](#dbms-concepts--architecture-11)
+- [Keys in DBMS (10)](#keys-in-dbms-10)
+- [Normalization (9)](#normalization-9)
 - [Relational Model & Terminology (8)](#relational-model--terminology-8)
-- [Keys in DBMS (8)](#keys-in-dbms-8)
-- [Normalization (8)](#normalization-8)
 - [SQL Joins (3)](#sql-joins-3)
 - [PL/SQL & Triggers (2)](#plsql--triggers-2)
 - [Concurrency Control & Locking (2)](#concurrency-control--locking-2)
-- [Indexing & Query Optimization (1)](#indexing--query-optimization-1)
+- [Indexing & Query Optimization (2)](#indexing--query-optimization-2)
 - [ER Diagram & Data Modeling (1)](#er-diagram--data-modeling-1)
 
 <!-- TOC END -->
 
 ---
 
-## SQL Commands & Queries (19)
+## SQL Commands & Queries (25)
+
 
 
 
@@ -210,7 +211,62 @@ MCQ **previous-year questions** for **Database**, transcribed from the Nipu bhai
    answer: d — INNER JOIN  
    explanation: INER JOIN = Matching rows only. LEFT JOIN = All left rows. RIGHT JOIN = All right rows. FULL JOIN = All rows from both tables.
 
-## Transaction Management & ACID (13)
+20. **If you want to sort the results of a student list query based on their GPA from highest to lowest, which clause would you append?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 812]*  
+   (a) GROUP BY GPA ASC  
+   (b) ORDER BY GPA DESC  
+   (c) SORT BY GPA  
+   (d) HAVING GPA HIGHEST
+
+   answer: b — ORDER BY GPA DESC  
+   explanation: In SQL, the ORDER BY clause is used to sort the result set, and the DESC keyword specifies that the sorting should be in descending order (from highest to lowest).
+
+21. **Which SQL command is used to retrieve data from a database?** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 819]*  
+   (a) INSERT  
+   (b) UPDATE  
+   (c) SELECT  
+   (d) DELETE
+
+   answer: c — SELECT  
+   explanation: The SELECT statement is used in SQL to retrieve or fetch data from one or more database tables. Example: SELECT \\\* FROM Student;
+
+22. **Which SQL clause is used to filter rows (records) in a query?** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 820]*  
+   (a) SELECT  
+   (b) WHERE  
+   (c) ORDER BY  
+   (d) GROUP BY
+
+   answer: b — WHERE  
+   explanation: The WHERE \*\*clause\*\* is used to filter individual rows (records) in a SQL query. It extracts only the records that fulfill a specified condition.
+
+23. **Which symbol is used as a wildcard in SQL LIKE operator?** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 820]*  
+   (a) #  
+   (b) %  
+   (c) &  
+   (d) @
+
+   answer: b — %  
+   explanation: % (percent) – Matches zero or more characters. \*\*Example:\*\* SELECT \\\* FROM student WHERE name LIKE ‘A%’;
+
+24. **Which SQL command is used to give user permission to access a table?** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 820]*  
+   (a) GRANT  
+   (b) REVOKE  
+   (c) COMMIT  
+   (d) CREATE
+
+   answer: a — GRANT  
+   explanation: GRANT used to give privileges/permissions to a user (like SELECT, INSERT, UPDATE etc) on a database object (table, view). \*\*Example:\*\* GRANT SELECT ON student TO Table1;
+
+25. **What is the best method to protect passwords when storing them in a database?** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 820]*  
+   (a) Store passwords as plain text  
+   (b) Store passwords using encryption only  
+   (c) Store passwords using salted hashing  
+   (d) Store passwords in a text file
+
+   answer: c — Store passwords using salted hashing  
+   explanation: The best method to protect passwords in a database is salted hashing using a slow, secure hashing algorithm. A salt is added to the hashing process to force their uniqueness, increase their complexity without increasing user requirements, and mitigate password attacks like hash tables.
+
+## Transaction Management & ACID (16)
+
 
 
 
@@ -338,7 +394,35 @@ MCQ **previous-year questions** for **Database**, transcribed from the Nipu bhai
    answer: b — User Experience  
    explanation: It refers to the \*\*overall experience a user has when interacting with a website, mobile app, software, or system.\*\* Example: Consider a banking app: ▪ Easy to log in → Good UX ▪ Simple navigation → Good UX ▪ Fast response → Good UX ▪ Easy-to-understand error messages → Good UX ▪ Easy transaction process → Good UX
 
+14. **What does RTGS stand for in banking?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
+   (a) Real-Time Gross Settlement  
+   (b) Ready Transaction Gross System  
+   (c) Reserve Transfer Gross System  
+   (d) Real-Time General Settlement
+
+   answer: a — Real-Time Gross Settlement  
+   explanation: RTGS stands for Real-Time Gross Settlement — a system in which large interbank payments are settled one by one, immediately, instead of being batched up for later clearing.
+
+15. **What is the full meaning of RTGS?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 817]*  
+   (a) Real Time Gross Settlement  
+   (b) Real Transfer Global System  
+   (c) Rapid Transaction Guarantee Service  
+   (d) Real Time Gateway System
+
+   answer: a — Real Time Gross Settlement  
+   explanation: RTGS stands for Real Time Gross Settlement. ▪ Real Time → Transactions are processed immediately. ▪ Gross → Each transaction is settled individually, not netted with others. ▪ Settlement → The actual transfer of funds between banks is completed. ▪ BEFTN → Bangladesh Electronic Fund Transfer Network. ▪ NPSB → National Payment Switch Bangladesh.
+
+16. **Which one is not an ACID property?** *[49th Special BCS (Computer Science) nipu bhai mcq 825]*  
+   (a) Authenticity  
+   (b) Consistency  
+   (c) Isolation  
+   (d) Durability
+
+   answer: a — Authenticity  
+   explanation: ACID properties are used in database transactions to ensure reliability. They are: A – Atomicity (Translation will successfully complete or failure.) C – Consistency (database remains valid before and after transaction) I – Isolation (transactions do not interfere with each other) D – Durability (if one translation is commit then data permanently store in database .If system is crash or failure data will not loss.) Authenticity is not part of ACID.
+
 ## DBMS Concepts & Architecture (11)
+
 
 
 
@@ -354,7 +438,7 @@ MCQ **previous-year questions** for **Database**, transcribed from the Nipu bhai
    answer: d — All of these  
    explanation: A DNS database holds name server (NS) records, hostname-to-address (A) records and hostname aliases (CNAME), so all three are in it.
 
-2. **If data is stored in a SQL database, which attack is possible to hack the data?** *[Senior Officer (IT) 2026 nipu bhai mcq 526]*  
+2. **If data is stored in a SQL database, which attack is possible to hack the data?** *[Senior Officer (IT) 2026 nipu bhai mcq 526], [Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 816]*  
    (a) Phishing Attack  
    (b) SQL Injection Attack  
    (c) DDoS Attack  
@@ -444,7 +528,194 @@ MCQ **previous-year questions** for **Database**, transcribed from the Nipu bhai
    answer: b — A distributed and tamper-resistant digital ledger  
    explanation: Blockchain is best described as a distributed and tamper-resistant digital ledger.
 
+## Keys in DBMS (10)
+
+
+
+
+
+
+
+
+1. **কোনটি দিয়ে Database Table এ uniqueness নিশ্চিত করা হয়?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 483]*  
+   (a) Primary Key  
+   (b) Foreign Key  
+   (c) Entity  
+   (d) Null
+
+   answer: a — Primary Key  
+   explanation: A primary key guarantees uniqueness: no two rows may share its value and it cannot be NULL. A foreign key only points at another table's key.
+
+2. **In case of entity integrity, the primary key maybe** *[nipu bhai mcq 738]*  
+   (a) not Null  
+   (b) Null  
+   (c) both Null  
+   (d) any value
+
+   answer: a — not Null  
+   explanation: Entity integrity says the primary key must uniquely identify every row, so it can never be NULL — a NULL would mean the row has no identity. It must also be unique.
+
+3. **E-R model uses this symbol to represent a weak entity set?** *[nipu bhai mcq 739]*  
+   (a) Dotted rectangle.  
+   (b) Diamond  
+   (c) Doubly outlined rectangle  
+   (d) None of these
+
+   answer: c — Doubly outlined rectangle  
+   explanation: 45. Consider the following statements: 1. A domain specifies the set of permissible values for an attribute. 2. If an attribute contains NULL values, that attribute cannot be a candidate key.
+
+4. **Key to represent the relationship between tables is called** *[nipu bhai mcq 739]*  
+   (a) Primary key  
+   (b) Secondary Key  
+   (c) Foreign Key  
+   (d) None of these
+
+   answer: c — Foreign Key  
+   explanation: A foreign key is a column in one table that holds the primary-key value of another table, and that is what records the relationship between the two tables.
+
+5. **An instance of relational schema R (A, B, C) has distinct values of A, including NULL values. Which one of the following is true?** *[nipu bhai mcq 740]*  
+   (a) A is a candidate key  
+   (b) A is not a candidate key  
+   (c) A is a Primary Key  
+   (d) Both (A) and ©
+
+   answer: b — A is not a candidate key  
+   explanation: A candidate key must be unique and must never be NULL. Since the column A contains NULL values, A cannot be a candidate key (and therefore cannot be the primary key either).
+
+6. **Data dictionary is** *[nipu bhai mcq 754]*  
+   (a) Large collection of data mostly stored in a computer system  
+   (b) The removal of noise errors and incorrect input from a database  
+   (c) The systematic description of the syntactic structure of a specific database. It describes the structure of the attributes the tables and foreign key relations hips.  
+   (d) None of these
+
+   answer: c — The systematic description of the syntactic structure of a specific database. It describes the structure of the attributes the tables and foreign key relations hips.  
+   explanation: A data dictionary is the systematic description of the syntactic structure of the data — the names, types, widths and meanings of every data item, kept as metadata about the database.
+
+7. **Data cleaning is** *[nipu bhai mcq 754]*  
+   (a) Large collection of data mostly stored in a computer system  
+   (b) The removal of noise errors and incorrect input from a database  
+   (c) The systematic description of the syntactic structure of a specific database. It describes the structure of the attributes of the tables and foreign key relationships.  
+   (d) None of these
+
+   answer: b — The removal of noise errors and incorrect input from a database  
+   explanation: Data cleaning is the step that removes noise, errors and inconsistent records from the data before it is analysed, so that the results of mining or reporting can be trusted.
+
+8. **A column that refers to the primary key of another table is called a-** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 771]*  
+   (a) Candidate key  
+   (b) Foreign key  
+   (c) Super key  
+   (d) Composite key
+
+   answer: b — Foreign key  
+   explanation: A Foreign Key is a column (or group of columns) in one table that refers to the primary key of another table. Example: Student table: Student_ID (Primary Key) Marks table: Student_ID (Foreign Key)
+
+9. **In an ER diagram, a rectangle represents:** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 812]*  
+   (a) Relationship  
+   (b) Attribute  
+   (c) Entity  
+   (d) Primary Key
+
+   answer: c — Entity  
+   explanation: \*\*Rectangle → Entity\*\* \*\*Diamond → Relationship\*\* \*\*Oval → Attribute\*\* Underlined Attribute → Primary Key
+
+10. **Which one is used to uniquely identify a record in a database table?** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 821]*  
+   (a) Foreign Key  
+   (b) Primary Key  
+   (c) Candidate Key  
+   (d) Composite Key
+
+   answer: b — Primary Key  
+   explanation: A \*\*primary key\*\* is used to uniquely identify a record or row in a database table.
+
+## Normalization (9)
+
+
+
+
+
+1. **Which is a bottom-up approach to database design that design by examining the relationship between attributes:** *[nipu bhai mcq 742]*  
+   (a) Functional dependency  
+   (b) Database modeling  
+   (c) Normalization  
+   (d) Decomposition
+
+   answer: c — Normalization  
+   explanation: Normalisation is the process of removing redundancy and unwanted data.
+
+2. **Which approach starts by analyzing functional dependencies among attributes and then decomposes relations into smaller relations?** *[nipu bhai mcq 743]*  
+   (a) ER Modeling  
+   (b) Normalization  
+   (c) Query Processing  
+   (d) Indexing
+
+   answer: b — Normalization  
+   explanation: Normalization is a bottom-up approach to database design. It uses functional dependencies to identify better relational structures.
+
+3. **Which forms are based on the concept of functional dependency:** *[nipu bhai mcq 743]*  
+   (a) 1NF  
+   (b) 2NF  
+   (c) 3NF  
+   (d) 4NF
+
+   answer: c — 3NF  
+   explanation: The table is in 3NF if every non-prime attribute of R is non-transitively dependent (i.e. directly dependent) on every superkey of R. 80. \*\*Consider relation:\*\* STUDENT(Roll, Name, Dept, DeptHead) \*\*Suppose:\*\* Dept → DeptHead What does this functional dependency mean? [nipu bhai mcq 743] a) Roll determines DeptHead b) DeptHead determines Dept c) Dept determines DeptHead d) Name determines Dept Ans: c Dept → DeptHead means for a particular department, there is only one corresponding department head.
+
+4. **In the ______ normal form, a composite attribute is converted to individual attributes.** *[nipu bhai mcq 744]*  
+   (a) First  
+   (b) Second  
+   (c) Third  
+   (d) Fourth
+
+   answer: a — First  
+   explanation: The first normal form is used to eliminate the duplicate information.
+
+5. **A table on the many side of a one to many or many to many relationship must:** *[nipu bhai mcq 744]*  
+   (a) Be in Second Normal Form (2NF)  
+   (b) Be in Third Normal Form (3NF)  
+   (c) Have a single attribute key  
+   (d) Have a composite key
+
+   answer: d — Have a composite key  
+   explanation: The relation in second normal form is also in first normal form and no partial dependencies on any column in primary key.
+
+6. **Which normal form primarily eliminates partial functional dependencies on a candidate key?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 778]*  
+   (a) First Normal Form (1NF)  
+   (b) Second Normal Form (2NF)  
+   (c) Third Normal Form (3NF)  
+   (d) Boyce-Codd Normal Form (BCNF)
+
+   answer: b — Second Normal Form (2NF)  
+   explanation: First Normal Form (1NF): Atomic values (no repeating groups). Second Normal Form (2NF): Eliminates partial dependencies. Third Normal Form (3NF): Eliminates transitive dependencies. Boyce-Codd Normal Form (BCNF): Every determinant must be a superkey. Fourth Normal Form (4NF): Eliminates non-trivial multivalued dependencies.
+
+7. **Which normal form eliminates transitive dependencies of non-key attributes on candidate keys?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 779]*  
+   (a) First Normal Form (1NF)  
+   (b) Second Normal Form (2NF)  
+   (c) Third Normal Form (3NF)  
+   (d) Fourth Normal Form (4NF)
+
+   answer: c — Third Normal Form (3NF)  
+   explanation: Third Normal Form removes transitive dependencies: no non-key attribute may depend on another non-key attribute. 2NF only removes partial dependencies on part of a composite key, and 4NF deals with multivalued dependencies.
+
+8. **Which normal form eliminates partial dependency on a candidate key?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 786]*  
+   (a) 1NF  
+   (b) 2NF  
+   (c) 3NF  
+   (d) BCNF
+
+   answer: b — 2NF  
+   explanation: 1NF(First Normal Form) → Remove multivalued attributes. 2NF(Second Normal Form) → Remove partial dependency. 3NF(Third Normal Form) → Remove functional dependency. BCNF(Boyce-Codd Normal Form) → Make sure every determinant is a candidate key.
+
+9. **Which normal form is used to remove partial dependency?** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 820]*  
+   (a) First Normal Form (1NF)  
+   (b) Second Normal Form (2NF)  
+   (c) Third Normal Form (3NF)  
+   (d) Boyce-Codd Normal Form (BCNF)
+
+   answer: b — Second Normal Form (2NF)  
+   explanation: The \*\*Second Normal Form (2NF)\*\* is used to remove partial dependency. Every non-key attribute must depend on the whole primary key, not just a part of it.
+
 ## Relational Model & Terminology (8)
+
 
 
 
@@ -533,164 +804,8 @@ MCQ **previous-year questions** for **Database**, transcribed from the Nipu bhai
    answer: d — domain.  
    explanation: The set of all permitted values for an attribute is its domain — for example the domain of a “grade” column might be {A, B, C, D, F}. An attribute is the column itself, a tuple is a row, and degree is the number of attributes.
 
-## Keys in DBMS (8)
-
-
-
-
-
-
-
-1. **কোনটি দিয়ে Database Table এ uniqueness নিশ্চিত করা হয়?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 483]*  
-   (a) Primary Key  
-   (b) Foreign Key  
-   (c) Entity  
-   (d) Null
-
-   answer: a — Primary Key  
-   explanation: A primary key guarantees uniqueness: no two rows may share its value and it cannot be NULL. A foreign key only points at another table's key.
-
-2. **In case of entity integrity, the primary key maybe** *[nipu bhai mcq 738]*  
-   (a) not Null  
-   (b) Null  
-   (c) both Null  
-   (d) any value
-
-   answer: a — not Null  
-   explanation: Entity integrity says the primary key must uniquely identify every row, so it can never be NULL — a NULL would mean the row has no identity. It must also be unique.
-
-3. **E-R model uses this symbol to represent a weak entity set?** *[nipu bhai mcq 739]*  
-   (a) Dotted rectangle.  
-   (b) Diamond  
-   (c) Doubly outlined rectangle  
-   (d) None of these
-
-   answer: c — Doubly outlined rectangle  
-   explanation: 45. Consider the following statements: 1. A domain specifies the set of permissible values for an attribute. 2. If an attribute contains NULL values, that attribute cannot be a candidate key.
-
-4. **Key to represent the relationship between tables is called** *[nipu bhai mcq 739]*  
-   (a) Primary key  
-   (b) Secondary Key  
-   (c) Foreign Key  
-   (d) None of these
-
-   answer: c — Foreign Key  
-   explanation: A foreign key is a column in one table that holds the primary-key value of another table, and that is what records the relationship between the two tables.
-
-5. **An instance of relational schema R (A, B, C) has distinct values of A, including NULL values. Which one of the following is true?** *[nipu bhai mcq 740]*  
-   (a) A is a candidate key  
-   (b) A is not a candidate key  
-   (c) A is a Primary Key  
-   (d) Both (A) and ©
-
-   answer: b — A is not a candidate key  
-   explanation: A candidate key must be unique and must never be NULL. Since the column A contains NULL values, A cannot be a candidate key (and therefore cannot be the primary key either).
-
-6. **Data dictionary is** *[nipu bhai mcq 754]*  
-   (a) Large collection of data mostly stored in a computer system  
-   (b) The removal of noise errors and incorrect input from a database  
-   (c) The systematic description of the syntactic structure of a specific database. It describes the structure of the attributes the tables and foreign key relations hips.  
-   (d) None of these
-
-   answer: c — The systematic description of the syntactic structure of a specific database. It describes the structure of the attributes the tables and foreign key relations hips.  
-   explanation: A data dictionary is the systematic description of the syntactic structure of the data — the names, types, widths and meanings of every data item, kept as metadata about the database.
-
-7. **Data cleaning is** *[nipu bhai mcq 754]*  
-   (a) Large collection of data mostly stored in a computer system  
-   (b) The removal of noise errors and incorrect input from a database  
-   (c) The systematic description of the syntactic structure of a specific database. It describes the structure of the attributes of the tables and foreign key relationships.  
-   (d) None of these
-
-   answer: b — The removal of noise errors and incorrect input from a database  
-   explanation: Data cleaning is the step that removes noise, errors and inconsistent records from the data before it is analysed, so that the results of mining or reporting can be trusted.
-
-8. **A column that refers to the primary key of another table is called a-** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 771]*  
-   (a) Candidate key  
-   (b) Foreign key  
-   (c) Super key  
-   (d) Composite key
-
-   answer: b — Foreign key  
-   explanation: A Foreign Key is a column (or group of columns) in one table that refers to the primary key of another table. Example: Student table: Student_ID (Primary Key) Marks table: Student_ID (Foreign Key)
-
-## Normalization (8)
-
-
-
-
-1. **Which is a bottom-up approach to database design that design by examining the relationship between attributes:** *[nipu bhai mcq 742]*  
-   (a) Functional dependency  
-   (b) Database modeling  
-   (c) Normalization  
-   (d) Decomposition
-
-   answer: c — Normalization  
-   explanation: Normalisation is the process of removing redundancy and unwanted data.
-
-2. **Which approach starts by analyzing functional dependencies among attributes and then decomposes relations into smaller relations?** *[nipu bhai mcq 743]*  
-   (a) ER Modeling  
-   (b) Normalization  
-   (c) Query Processing  
-   (d) Indexing
-
-   answer: b — Normalization  
-   explanation: Normalization is a bottom-up approach to database design. It uses functional dependencies to identify better relational structures.
-
-3. **Which forms are based on the concept of functional dependency:** *[nipu bhai mcq 743]*  
-   (a) 1NF  
-   (b) 2NF  
-   (c) 3NF  
-   (d) 4NF
-
-   answer: c — 3NF  
-   explanation: The table is in 3NF if every non-prime attribute of R is non-transitively dependent (i.e. directly dependent) on every superkey of R. 80. \*\*Consider relation:\*\* STUDENT(Roll, Name, Dept, DeptHead) \*\*Suppose:\*\* Dept → DeptHead What does this functional dependency mean? [nipu bhai mcq 743] a) Roll determines DeptHead b) DeptHead determines Dept c) Dept determines DeptHead d) Name determines Dept Ans: c Dept → DeptHead means for a particular department, there is only one corresponding department head.
-
-4. **In the ______ normal form, a composite attribute is converted to individual attributes.** *[nipu bhai mcq 744]*  
-   (a) First  
-   (b) Second  
-   (c) Third  
-   (d) Fourth
-
-   answer: a — First  
-   explanation: The first normal form is used to eliminate the duplicate information.
-
-5. **A table on the many side of a one to many or many to many relationship must:** *[nipu bhai mcq 744]*  
-   (a) Be in Second Normal Form (2NF)  
-   (b) Be in Third Normal Form (3NF)  
-   (c) Have a single attribute key  
-   (d) Have a composite key
-
-   answer: d — Have a composite key  
-   explanation: The relation in second normal form is also in first normal form and no partial dependencies on any column in primary key.
-
-6. **Which normal form primarily eliminates partial functional dependencies on a candidate key?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 778]*  
-   (a) First Normal Form (1NF)  
-   (b) Second Normal Form (2NF)  
-   (c) Third Normal Form (3NF)  
-   (d) Boyce-Codd Normal Form (BCNF)
-
-   answer: b — Second Normal Form (2NF)  
-   explanation: First Normal Form (1NF): Atomic values (no repeating groups). Second Normal Form (2NF): Eliminates partial dependencies. Third Normal Form (3NF): Eliminates transitive dependencies. Boyce-Codd Normal Form (BCNF): Every determinant must be a superkey. Fourth Normal Form (4NF): Eliminates non-trivial multivalued dependencies.
-
-7. **Which normal form eliminates transitive dependencies of non-key attributes on candidate keys?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 779]*  
-   (a) First Normal Form (1NF)  
-   (b) Second Normal Form (2NF)  
-   (c) Third Normal Form (3NF)  
-   (d) Fourth Normal Form (4NF)
-
-   answer: c — Third Normal Form (3NF)  
-   explanation: Third Normal Form removes transitive dependencies: no non-key attribute may depend on another non-key attribute. 2NF only removes partial dependencies on part of a composite key, and 4NF deals with multivalued dependencies.
-
-8. **Which normal form eliminates partial dependency on a candidate key?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 786]*  
-   (a) 1NF  
-   (b) 2NF  
-   (c) 3NF  
-   (d) BCNF
-
-   answer: b — 2NF  
-   explanation: 1NF(First Normal Form) → Remove multivalued attributes. 2NF(Second Normal Form) → Remove partial dependency. 3NF(Third Normal Form) → Remove functional dependency. BCNF(Boyce-Codd Normal Form) → Make sure every determinant is a candidate key.
-
 ## SQL Joins (3)
+
 
 
 
@@ -727,6 +842,7 @@ MCQ **previous-year questions** for **Database**, transcribed from the Nipu bhai
 
 
 
+
 1. **The conceptual view represents only a particular user's portion of the database.** *[nipu bhai mcq 736]*  
    Which of the following statements are correct? [nipu bhai mcq 736]
 
@@ -750,6 +866,7 @@ MCQ **previous-year questions** for **Database**, transcribed from the Nipu bhai
 ## Concurrency Control & Locking (2)
 
 
+
 1. **In database transaction scheduling, a schedule is conflict-serializable if and only if its precedence graph is:** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 779]*  
    (a) Complete  
    (b) Connected  
@@ -768,7 +885,8 @@ MCQ **previous-year questions** for **Database**, transcribed from the Nipu bhai
    answer: a — growing & shrinking phase  
    explanation: The Two-Phase Locking (2PL) Protocol consists of two phases: i. Growing Phase: A transaction can acquire locks but cannot release any locks. ii. Shrinking Phase: A transaction can release locks but cannot acquire any new locks.
 
-## Indexing & Query Optimization (1)
+## Indexing & Query Optimization (2)
+
 
 
 
@@ -795,7 +913,17 @@ MCQ **previous-year questions** for **Database**, transcribed from the Nipu bhai
    answer: b — (2)  
    explanation: Sequential Search takes O(N) time complexity for doing the search operation. For branch and bound search Dynamic programming principle can be used to discard redundant partial paths. In Exponential Search, we repeatedly double the index until either i is greater than or equal to the length of the array or the value at index i is greater than or equal to the target value x. Binary Search takes O(LogN) time complexity for doing the search operation. So, option (B) is correct.
 
+2. **The chromatic index of a bipartite graph with at least one edge is:** *[49th Special BCS (Computer Science) nipu bhai mcq 830]*  
+   (a) 1  
+   (b) 2  
+   (c) 3  
+   (d) 4
+
+   answer: b — 2  
+   explanation: \*\*Bipartite Graphs\*\* The chromatic number of a bipartite graph (with at least 1 edge) is 2. [Figure: bipartite graph diagram]
+
 ## ER Diagram & Data Modeling (1)
+
 
 
 

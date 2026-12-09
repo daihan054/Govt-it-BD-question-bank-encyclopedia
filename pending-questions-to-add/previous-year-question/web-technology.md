@@ -1,18 +1,20 @@
 <!-- TOC START -->
-**Table of Contents** — 4 subtopics · 17 questions
+**Table of Contents** — 5 subtopics · 19 questions
 
 MCQ **previous-year questions** for **Web Technology**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
 - [HTML, XML & Web Fundamentals (11)](#html-xml--web-fundamentals-11)
 - [Web Servers & CMS (3)](#web-servers--cms-3)
-- [HTTP & Status Codes (2)](#http--status-codes-2)
+- [HTTP & Status Codes (3)](#http--status-codes-3)
 - [CSS & Styling (1)](#css--styling-1)
+- [PHP & Server-Side (1)](#php--server-side-1)
 
 <!-- TOC END -->
 
 ---
 
 ## HTML, XML & Web Fundamentals (11)
+
 
 
 
@@ -118,6 +120,7 @@ MCQ **previous-year questions** for **Web Technology**, transcribed from the Nip
 ## Web Servers & CMS (3)
 
 
+
 1. **Which protocol resolves domain names to IP addresses?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 772]*  
    (a) DHCP  
    (b) DNS  
@@ -145,7 +148,8 @@ MCQ **previous-year questions** for **Web Technology**, transcribed from the Nip
    answer: b — access-list 101 deny tep any host 172.16.1.50 eq 80  
    explanation: The valid extended ACL rule is: \*\*access-list 101 deny tcp any host 172.16.1.50 eq 80\*\* 101 — Extended ACL number. deny — Blocks matching traffic tcp — Specifies TCP traffic any — Matches traffic from any source. host 172.16.1.50 — Specifies the destination web server. eq 80 — Matches destination port 80 (HTTP).
 
-## HTTP & Status Codes (2)
+## HTTP & Status Codes (3)
+
 
 
 
@@ -180,7 +184,17 @@ MCQ **previous-year questions** for **Web Technology**, transcribed from the Nip
    answer: b — 201  
    explanation: 201: Created status code indicates that a POST request was successful and a new resource was created on the server. 200 OK: The request was successful. 301 Moved Permanently: The requested resource has permanently moved to another URL. 401 Unauthorized: Authentication is required or the provided credentials are invalid.
 
+3. **What is a 404 Error?** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 824]*  
+   (a) Server is not found  
+   (b) Requested web page or resource is not found on the server  
+   (c) Internet connection is disconnected  
+   (d) A security attack on a website
+
+   answer: b — Requested web page or resource is not found on the server  
+   explanation: HTTP Status Code: 4xx - Client Error 400: Bad Request – Invalid syntax 401: Unauthorized – Authentication required 404: Not Found – Resource not available
+
 ## CSS & Styling (1)
+
 
 1. **Which technology supports remote procedure calls with strongly service contracts?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 791]*  
    (a) CSS  
@@ -190,3 +204,14 @@ MCQ **previous-year questions** for **Web Technology**, transcribed from the Nip
 
    answer: b — gRPC  
    explanation: \*\*gRPC\*\* is a high-performance Remote Procedure Call (RPC) framework that uses strongly defined service contracts, typically specified with Protocol Buffers (Protobuf), to enable efficient communication between services.
+
+## PHP & Server-Side (1)
+
+1. **What is the use of Client-side scripting?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 818]*  
+   (a) PHP  
+   (b) Java Servlet  
+   (c) JavaScript  
+   (d) ASP.NET
+
+   answer: c — JavaScript  
+   explanation: \*\*Client-side scripting\*\* means the script runs \*\*on the user's web browser (client)\*\* rather than on the web server. \*\*JavaScript\*\* is the most common client-side scripting language.

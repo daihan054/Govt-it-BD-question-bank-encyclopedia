@@ -1,23 +1,24 @@
 <!-- TOC START -->
-**Table of Contents** — 9 subtopics · 30 questions
+**Table of Contents** — 9 subtopics · 34 questions
 
 MCQ **previous-year questions** for **Digital Logic Design**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
 - [Combinational Circuits (MUX, Decoder) (8)](#combinational-circuits-mux-decoder-8)
-- [Logic Gates & Universal Gates (7)](#logic-gates--universal-gates-7)
+- [Logic Gates & Universal Gates (8)](#logic-gates--universal-gates-8)
 - [Counters & Shift Registers (6)](#counters--shift-registers-6)
+- [Number Systems & Binary Arithmetic (3)](#number-systems--binary-arithmetic-3)
 - [Logic Families & Digital ICs (2)](#logic-families--digital-ics-2)
-- [Number Systems & Binary Arithmetic (2)](#number-systems--binary-arithmetic-2)
 - [Adders & Arithmetic Circuits (2)](#adders--arithmetic-circuits-2)
+- [Boolean Algebra & Simplification (2)](#boolean-algebra--simplification-2)
+- [Sequential Circuits (Flip-Flops) (2)](#sequential-circuits-flip-flops-2)
 - [Digital Logic & Number Systems (1)](#digital-logic--number-systems-1)
-- [Boolean Algebra & Simplification (1)](#boolean-algebra--simplification-1)
-- [Sequential Circuits (Flip-Flops) (1)](#sequential-circuits-flip-flops-1)
 
 <!-- TOC END -->
 
 ---
 
 ## Combinational Circuits (MUX, Decoder) (8)
+
 
 
 
@@ -94,7 +95,8 @@ MCQ **previous-year questions** for **Digital Logic Design**, transcribed from t
    answer: c — Flip-Flop  
    explanation: a Encoder – একাধিক input-কে binary code-এ রূপান্তর করে। (b) Multiplexer (MUX) – একাধিক input থেকে একটি input নির্বাচন করে output দেয়। (c) Flip-Flop – একটি bit (0 বা 1) information store করতে পারে। (d) Decoder – Binary input-কে একাধিক output-এর নির্দিষ্ট লাইনে decode করে।
 
-## Logic Gates & Universal Gates (7)
+## Logic Gates & Universal Gates (8)
+
 
 
 
@@ -161,7 +163,17 @@ MCQ **previous-year questions** for **Digital Logic Design**, transcribed from t
    answer: b — NAND and NOR  
    explanation: A universal gate is a logic gate that can implement any Boolean function without needing to use any other gate type. By combining multiple NAND or NOR gates in specific arrangements, you can perfectly replicate the behaviors of all three basic logic gates: AND, OR, and NOT. ▪ NAND represents an inverted AND gate (NOT + AND). ▪ NOR represents an inverted OR gate (NOT + OR).
 
+8. **Which of the following is a Tautology?** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 821]*  
+   (a) P→¬P  
+   (b) P → P  
+   (c) P V ¬P  
+   (d) ¬P
+
+   answer: c — P V ¬P  
+   explanation: A tautology is a logical statement that is always true for all possible truth values. \*\*Truth Table:\*\* | P | ¬P | P V ¬P | |---|---|---| | T | F | T | | F | T | T |
+
 ## Counters & Shift Registers (6)
+
 
 
 
@@ -220,29 +232,8 @@ MCQ **previous-year questions** for **Digital Logic Design**, transcribed from t
    answer: b — Fetch Cycle  
    explanation: a Execution Cycle → Decoded instruction অনুযায়ী actual operation সম্পন্ন হয়। (b) Fetch Cycle → PC-এর address MAR-এ copy হয়, তারপর সেই address থেকে instruction memory থেকে fetch করা হয়। (c) Decode Cycle → CPU fetched instruction-এর meaning/operation decode করে। (d) Reset Sequence → CPU reset হলে initial state-এ ফিরে যায় এবং execution শুরু করার জন্য প্রস্তুত হয়।
 
-## Logic Families & Digital ICs (2)
+## Number Systems & Binary Arithmetic (3)
 
-
-
-1. **Which of the following statements is wrong ?** *[nipu bhai mcq 748]*  
-   (a) Propagation delay is the time required for a gate to change its state  
-   (b) Noise immunity is the amount of noise which can be applied to the input of a gate without causing the gate to change state  
-   (c) Fan-in of a gate is always equal to fan-out of the same gate  
-   (d) Operating speed is the maximum frequency at which digital data can be applied to a gate
-
-   answer: c — Fan-in of a gate is always equal to fan-out of the same gate  
-   explanation: Fan-in and fan-out are different things — fan-in is the number of inputs a gate accepts, fan-out is the number of gate inputs its output can drive — so saying they are always equal is wrong. The other three statements are correct definitions.
-
-2. **Extremely low power dissipation and low cost per gate can be achieved in:** *[nipu bhai mcq 750]*  
-   (a) MOS ICs  
-   (b) C MOS ICs  
-   (c) TTL ICs  
-   (d) ECL ICs
-
-   answer: b — C MOS ICs  
-   explanation: CMOS ICs draw almost no current when they are not switching, so their power dissipation is extremely low, and they pack densely, which keeps the cost per gate low. TTL and especially ECL consume far more power.
-
-## Number Systems & Binary Arithmetic (2)
 
 
 
@@ -265,7 +256,40 @@ MCQ **previous-year questions** for **Digital Logic Design**, transcribed from t
    answer: b — Multiple input lines into a coded output  
    explanation: a Binary to Decimal – Binary সংখ্যাকে Decimal-এ রূপান্তর করে; Encoder-এর কাজ নয়। (b) Multiple input lines into a coded output – একাধিক Input-এর মধ্যে সক্রিয় Input-কে Binary/Coded Output-এ রূপান্তর করে। (c) Analog to Digital – Analog signal-কে Digital signal-এ রূপান্তর করে; এটি ADC-এর কাজ। (d) Serial to Parallel – Serial data-কে Parallel data-তে রূপান্তর করে; এটি Serial-to-Parallel converter-এর কাজ।
 
+3. **Convert: $(1E.53)_{16} = (?)_8$** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 817]*  
+   (a) $(35.246)_8$  
+   (b) $(46.246)_8$  
+   (c) $(26.246)_8$  
+   (d) $(36.246)_8$
+
+   answer: d — $(36.246)_8$  
+   explanation: To convert $(1E.53)_{16}$ to octal: Step 1: Convert hexadecimal to binary 1=0001,E=1110,5=0101,3=0011 So, $(1E.53)_{16}$ = $(0001\ 1110.0101\ 0011)_2$ Step 2: Group binary digits in sets of 3 From the decimal point: 0001 1110.0101 0011 Pad with zeros and group: 011 110.010 100 110 Step 3: Convert each group to octal 011=3,110=6,010=2,100=4,110=6 Therefore, $(1E.53)_{16}$ = $(36.246)_8$
+
+## Logic Families & Digital ICs (2)
+
+
+
+
+1. **Which of the following statements is wrong ?** *[nipu bhai mcq 748]*  
+   (a) Propagation delay is the time required for a gate to change its state  
+   (b) Noise immunity is the amount of noise which can be applied to the input of a gate without causing the gate to change state  
+   (c) Fan-in of a gate is always equal to fan-out of the same gate  
+   (d) Operating speed is the maximum frequency at which digital data can be applied to a gate
+
+   answer: c — Fan-in of a gate is always equal to fan-out of the same gate  
+   explanation: Fan-in and fan-out are different things — fan-in is the number of inputs a gate accepts, fan-out is the number of gate inputs its output can drive — so saying they are always equal is wrong. The other three statements are correct definitions.
+
+2. **Extremely low power dissipation and low cost per gate can be achieved in:** *[nipu bhai mcq 750]*  
+   (a) MOS ICs  
+   (b) C MOS ICs  
+   (c) TTL ICs  
+   (d) ECL ICs
+
+   answer: b — C MOS ICs  
+   explanation: CMOS ICs draw almost no current when they are not switching, so their power dissipation is extremely low, and they pack densely, which keeps the cost per gate low. TTL and especially ECL consume far more power.
+
 ## Adders & Arithmetic Circuits (2)
+
 
 
 
@@ -287,7 +311,50 @@ MCQ **previous-year questions** for **Digital Logic Design**, transcribed from t
    answer: c — Three inputs and two outputs  
    explanation: A Full Adder takes three binary inputs: ▪ A (first bit) ▪ B (second bit) ▪ C-IN (carry input) and it produces two outputs: ▪ Sum (S) ▪ Carry Out (C-OUT)
 
+## Boolean Algebra & Simplification (2)
+
+
+1. **In digital logic, what is the simplified output expression Y for a circuit defined by Y = AB + AB’ + A’B?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 793]*  
+   (a) A + B  
+   (b) AB  
+   (c) A’ + B  
+   (d) A xor B
+
+   answer: a — A + B  
+   explanation: Group the terms: AB + AB' = A(B + B') = A. That leaves Y = A + A'B, and A + A'B = A + B (absorption). So the circuit simplifies to a plain OR gate.
+
+2. **A + AB = A; What type of theorem is this?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 818]*  
+   (a) Associative Theorem  
+   (b) Absorption Theorem  
+   (c) Distributive Theorem  
+   (d) Complement Theorem
+
+   answer: b — Absorption Theorem  
+   explanation: | Law/Theorem | Law of Addition (OR) | Law of Multiplication (AND) | |---|---|---| | Identity | A + 0 = A | A · 1 = A | | Annulment | A + 1 = 1 | A · 0 = 0 | | Idempotant | A + A = A | A · A = A | | Complement | $A + \overline{A} = 1$ | $A \cdot \overline{A} = 0$ | | Commutative | A + B = B + A | A · B = B · A | | Associative | A+(B+C) = (A+B)+C | A(B·C) = (A·B)·C | | Absorption | A + (A·B) = A | A(A + B) = A | | Distributive | A+(B·C) = (A+B)·(A+C) | A(B+C) = (A·B) + (A·C) | | DeMorgan's | $\overline{A + B} = \overline{A} \cdot \overline{B}$ | $\overline{A \cdot B} = \overline{A} + \overline{B}$ | | Double Negative | $\overline{\overline{A}} = A$ | |
+
+## Sequential Circuits (Flip-Flops) (2)
+
+
+1. **In a JK flip-flop, if J = 0, K = 1 and the current state is Q = 1, what will be the next output after one clock pulse?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 795]*  
+   (a) Q will remain 1; Q' will remain 0  
+   (b) Q will toggle to 0; Q' will toggle to 1  
+   (c) Q will be reset to 0; Q' will be set to 1  
+   (d) The output will be undefined
+
+   answer: c — Q will be reset to 0; Q' will be set to 1  
+   explanation: The given problem states that J = 0, K = 1, and the current state is Q = 1. Referring to the JK flip-flop’s functional table: For J = 0 and K = 1, the flip-flop performs a Reset operation. Reset operation sets the output Q to 0 and the complementary output Q’ to 1. Thus, the next output after one clock pulse will be: Q = 0; Q’ = 1 Therefore, the correct option is: Q will be reset to 0; Q’ will be set to 1.
+
+2. **In J-K Flip Flop, when J = 1 K = 1 which mode is used?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 816]*  
+   (a) Set Mode  
+   (b) Reset Mode  
+   (c) Toggle Mode  
+   (d) No Change Mode
+
+   answer: c — Toggle Mode  
+   explanation: In a J-K Flip Flop: | J | K | Operation | |---|---|---| | 0 | 0 | No Change | | 0 | 1 | Reset | | 1 | 0 | Set | | 1 | 1 | Toggle |
+
 ## Digital Logic & Number Systems (1)
+
 
 
 
@@ -299,25 +366,3 @@ MCQ **previous-year questions** for **Digital Logic Design**, transcribed from t
 
    answer: a — input combination at the time  
    explanation: In a combinational circuit the output at any moment is decided entirely by the input combination present at that moment — there is no memory of earlier inputs or outputs. Circuits that remember are sequential.
-
-## Boolean Algebra & Simplification (1)
-
-1. **In digital logic, what is the simplified output expression Y for a circuit defined by Y = AB + AB’ + A’B?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 793]*  
-   (a) A + B  
-   (b) AB  
-   (c) A’ + B  
-   (d) A xor B
-
-   answer: a — A + B  
-   explanation: Group the terms: AB + AB' = A(B + B') = A. That leaves Y = A + A'B, and A + A'B = A + B (absorption). So the circuit simplifies to a plain OR gate.
-
-## Sequential Circuits (Flip-Flops) (1)
-
-1. **In a JK flip-flop, if J = 0, K = 1 and the current state is Q = 1, what will be the next output after one clock pulse?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 795]*  
-   (a) Q will remain 1; Q' will remain 0  
-   (b) Q will toggle to 0; Q' will toggle to 1  
-   (c) Q will be reset to 0; Q' will be set to 1  
-   (d) The output will be undefined
-
-   answer: c — Q will be reset to 0; Q' will be set to 1  
-   explanation: The given problem states that J = 0, K = 1, and the current state is Q = 1. Referring to the JK flip-flop’s functional table: For J = 0 and K = 1, the flip-flop performs a Reset operation. Reset operation sets the output Q to 0 and the complementary output Q’ to 1. Thus, the next output after one clock pulse will be: Q = 0; Q’ = 1 Therefore, the correct option is: Q will be reset to 0; Q’ will be set to 1.

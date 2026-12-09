@@ -13,6 +13,7 @@ MCQ **previous-year questions** for **Bangla**, transcribed from the Nipu bhai b
 
 ## বাংলা ব্যাকরণ (2)
 
+
 1. **Which of the following is the most secure practice for protecting a computer system?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 804]*  
    (a) Share passwords with colleagues.  
    (b) Disable antivirus software.  
@@ -34,6 +35,7 @@ MCQ **previous-year questions** for **Bangla**, transcribed from the Nipu bhai b
 ## General (1)
 
 
+
 1. **ইন্টারনেট নেটওয়ার্কে Media Access করার জন্য কোন পদ্ধতি ব্যবহৃত হয়?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 483]*  
    (a) CSMA/CD  
    (b) CSMA/CA  
@@ -45,7 +47,8 @@ MCQ **previous-year questions** for **Bangla**, transcribed from the Nipu bhai b
 
 ## সন্ধি ও বিচ্ছেদ (1)
 
-1. **'পরীক্ষা' শব্দের সঠিক সন্ধি বিচ্ছেদ কোনটি?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 798], [Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 799]*  
+
+1. **'পরীক্ষা' শব্দের সঠিক সন্ধি বিচ্ছেদ কোনটি?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 798], [Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 799], [Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 814]*  
    (a) পরি + ইক্ষা  
    (b) পরী + ঈক্ষা  
    (c) পরি + ঈক্ষা  
