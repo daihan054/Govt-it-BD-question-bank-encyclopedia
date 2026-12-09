@@ -1,0 +1,72 @@
+<!-- TOC START -->
+**Table of Contents** — 3 subtopics · 6 questions
+
+MCQ **practice questions** for **Digital Logic Design**, transcribed from the Nipu bhai book - with answers and explanations. These came from no real exam, so under RULE 1c they belong in `practice mcq questions/` once reviewed and are never counted in the previous-year count reports.
+
+- [Logic Gates & Universal Gates (4)](#logic-gates--universal-gates-4)
+- [Counters & Shift Registers (1)](#counters--shift-registers-1)
+- [Logic Families & Digital ICs (1)](#logic-families--digital-ics-1)
+
+<!-- TOC END -->
+
+---
+
+## Logic Gates & Universal Gates (4)
+
+1. **Packets of the same session may be routed through different paths in** *[nipu bhai mcq 467]*  
+   (a) TCP, but not UDP  
+   (b) TCP and UDP  
+   (c) UDP, but not TCP  
+   (d) Neither TCP nor UDP
+
+   answer: b — TCP and UDP  
+   explanation: TCP and UDP both are transport layer protocol. Both provide end to end connectivity but not give guarantee to pass the packet with the same path.
+
+2. **In ________, the level of the voltage determines the value of the bit.** *[nipu bhai mcq 479]*  
+   (a) NRZ-I  
+   (b) NRZ-L  
+   (c) both (a) and (b)  
+   (d) neither (a) nor (b)
+
+   answer: b — NRZ-L  
+   explanation: Digital Signals (Digital-to-Digital Conversion) Digital-to-Digital conversion is the process of encoding digital data into digital signals so that it can be transmitted over a network medium. | Technique | Description | Example / Notes | |---|---|---| | NRZ (Non-Return-to-Zero) | 1 = High, 0 = Low (no neutral voltage) | Simple but may cause synchronization problems | | NRZI (Non-Return-to-Zero Inverted) | Signal changes for 1, no change for 0 | Used in USB | | Manchester | Combines clock and data; transition in middle of bit interval | Used in Ethernet | | Differential Manchester | Transition at start = 0, mid-bit transition always present | More reliable than Manchester | | Bipolar-AMI | Uses +, -, 0 voltages; 0 is neutral, alternate 1s are +/– | Reduces DC component, used in T1 lines |
+
+3. **In ________ encoding, the duration of the bit is divided into two halves. The voltage remains at one level during the first half and moves to the other level in the second half. The transition at the middle of the bit provides synchronization.** *[nipu bhai mcq 479]*  
+   (a) Manchester  
+   (b) differential Manchester  
+   (c) both (a) and (b)  
+   (d) neither (a) nor (b)
+
+   answer: c — both (a) and (b)  
+   explanation: Both Manchester and differential Manchester split the bit duration into two halves and change the level in the middle, so each bit carries its own clock. Hence both (a) and (b) fit the description.
+
+4. **In ________ there is always a transition at the middle of the bit, but the bit values are determined at the beginning of the bit. If the next bit is 0, there is a transition; if the next bit is 1, there is none.** *[nipu bhai mcq 479]*  
+   (a) Manchester  
+   (b) differential Manchester  
+   (c) both (a) and (b)  
+   (d) neither (a) nor (b)
+
+   answer: b — differential Manchester  
+   explanation: Differential Manchester always has a transition in the middle of the bit for synchronization, but the bit value is decided by whether there is also a transition at the start of the bit.
+
+## Counters & Shift Registers (1)
+
+1. **How many digits of the network user Address are known as the DNIC (Data Network Identification Code)?** *[nipu bhai mcq 468]*  
+   (a) First three  
+   (b) First four  
+   (c) First five  
+   (d) First seven
+
+   answer: b — First four  
+   explanation: As per the format, the first 4 digits of the international data number, the three digits that may represent the counter code one 1-digit network code i.e. the network digit.
+
+## Logic Families & Digital ICs (1)
+
+1. **During normal IP packet forwarding by routers which of the following packet fields are updated** *[nipu bhai mcq 468]*  
+   (a) IP header source address  
+   (b) IP header destination address  
+   (c) IP header TTL  
+   (d) IP header check sum
+
+   answer: c — IP header TTL  
+   explanation: During forwarding of an IP packet by routers, the packet fields namely IP header source address and IP header destination address remains same whereas check own and TTL are updated.
