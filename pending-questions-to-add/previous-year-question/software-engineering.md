@@ -1,18 +1,19 @@
 <!-- TOC START -->
-**Table of Contents** — 4 subtopics · 13 questions
+**Table of Contents** — 4 subtopics · 20 questions
 
 MCQ **previous-year questions** for **Software Engineering**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
-- [Software Testing (9)](#software-testing-9)
-- [SDLC Models (2)](#sdlc-models-2)
-- [Software Design & Metrics (1)](#software-design--metrics-1)
-- [Software Quality & Reliability (1)](#software-quality--reliability-1)
+- [Software Testing (11)](#software-testing-11)
+- [SDLC Models (4)](#sdlc-models-4)
+- [Software Design & Metrics (3)](#software-design--metrics-3)
+- [Software Quality & Reliability (2)](#software-quality--reliability-2)
 
 <!-- TOC END -->
 
 ---
 
-## Software Testing (9)
+## Software Testing (11)
+
 
 1. **Maintenance, conversion, training and business position are examples. Select one answer** *[nipu bhai mcq 755]*  
    (a) IS service  
@@ -95,7 +96,26 @@ MCQ **previous-year questions** for **Software Engineering**, transcribed from t
    answer: b — Integration Testing  
    explanation: Integration Testing বিভিন্ন module একসাথে কাজ করছে কি না পরীক্ষা করে। Module A + Module B + Module C Integration Test
 
-## SDLC Models (2)
+10. **Testing performed to decide whether a system meets the customer's requirements and can be accepted is:** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 773]*  
+   (a) Unit testing  
+   (b) Integration testing  
+   (c) Acceptance testing  
+   (d) Regression testing
+
+   answer: c — Acceptance testing  
+   explanation: Acceptance Testing is performed to determine whether a software system meets the customer's requirements and is ready for acceptance. It verifies customer requirements and checks whether the system meets business needs.
+
+11. **Which testing level verifies interactions between integrated software components?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 785]*  
+   (a) Unit testing  
+   (b) Integration testing  
+   (c) Stress testing  
+   (d) Acceptance testing
+
+   answer: b — Integration testing  
+   explanation: Integration testing: This level specifically focuses on uncovering faults in the interactions and data flow between integrated modules or components. It ensures that independently developed units work together correctly as a cohesive group. Unit testing: Focuses on testing individual units, functions, or components of code in isolation, usually performed by developers. Stress testing: A type of non-functional performance testing designed to evaluate how the system behaves under extreme workloads or beyond its normal operational capacity. Acceptance testing: The final level of testing where the product is validated against business requirements to determine if it is ready for deployment or release to end-users.
+
+## SDLC Models (4)
+
 
 1. **A business can prosper in rapidly changing markets while offering its customers individualized solutions to their needs through** *[nipu bhai mcq 755]*  
    (a) strategic business use of internet technologies  
@@ -115,7 +135,26 @@ MCQ **previous-year questions** for **Software Engineering**, transcribed from t
    answer: a — Requirements analysis  
    explanation: The Requirements Analysis phase primarily identifies user needs and system requirements. During this phase, developers and system analysts determine: ▪ What the users need. ▪ What the system should do. ▪ Functional and non-functional requirements. ▪ System constraints and expectations.
 
-## Software Design & Metrics (1)
+3. **In Scrum, a fixed-length iteration that produces a potentially shippable increment is called a:** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 772]*  
+   (a) Backlog  
+   (b) Sprint  
+   (c) Epic  
+   (d) Burndown
+
+   answer: b — Sprint  
+   explanation: In Scrum, a sprint is a fixed-length development cycle during which the team works to produce a potentially shippable product increment. A Sprint has a fixed duration (usually 1–4 weeks). The team completes selected Product Backlog items. Each Sprint aims to produce a usable product increment.
+
+4. **Which development model emphasizes short iterations and frequent feedback?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 788]*  
+   (a) Waterfall  
+   (b) Agile  
+   (c) Big bang  
+   (d) Pure maintenance
+
+   answer: b — Agile  
+   explanation: Agile development model emphasizes short iterations, continuous improvement, collaboration, and frequent feedback from customers or stakeholders. At the end of each iteration, a working product increment is reviewed by stakeholders, allowing the team to gather frequent feedback and adapt quickly to changing requirements.
+
+## Software Design & Metrics (3)
+
 
 
 1. **What type of architecture does Skype use while conversation?** *[Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 486]*  
@@ -127,7 +166,26 @@ MCQ **previous-year questions** for **Software Engineering**, transcribed from t
    answer: b — Peer To Peer Architecture  
    explanation: Skype carries a conversation peer to peer: once the call is set up the audio and video flow directly between the two clients instead of through a central server.
 
-## Software Quality & Reliability (1)
+2. **A well-modularized design typically shows:** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 773]*  
+   (a) High cohesion and low coupling  
+   (b) Low cohesion and high coupling  
+   (c) High cohesion and high coupling  
+   (d) Low cohesion and low coupling
+
+   answer: a — High cohesion and low coupling  
+   explanation: High cohesion and low coupling makes software easier to maintain, test, modify, and reuse. High cohesion: Each module focuses on a single, well-defined responsibility. Low coupling: Modules have minimal dependencies on one another.
+
+3. **Which pattern ensures a class has only one instance with a global access point?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 774]*  
+   (a) Factory Method  
+   (b) Builder  
+   (c) Singleton  
+   (d) Decorator
+
+   answer: c — Singleton  
+   explanation: The Singleton pattern ensures that a class has only one instance. It provides a global access point to that instance. Example: A logging system or configuration manager.
+
+## Software Quality & Reliability (2)
+
 
 1. **______ is not a software quality model.** *[nipu bhai mcq 755]*  
    (a) McCall model  
@@ -137,3 +195,12 @@ MCQ **previous-year questions** for **Software Engineering**, transcribed from t
 
    answer: c — ISO 9000  
    explanation: ISO 9000 is a family of quality management system standards for organisations, not a software product quality model. McCall, Boehm and ISO 9126 are all software quality models.
+
+2. **What does ACT stands for in Boehm model for software maintenance?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 779]*  
+   (a) Actual change track  
+   (b) Annual change track  
+   (c) Annual change traffic  
+   (d) Actual change traffic
+
+   answer: c — Annual change traffic  
+   explanation: In Boehm's maintenance model ACT stands for Annual Change Traffic: the fraction of a system's instructions that are added or modified in a year. The maintenance effort is estimated by multiplying ACT by the original development effort.

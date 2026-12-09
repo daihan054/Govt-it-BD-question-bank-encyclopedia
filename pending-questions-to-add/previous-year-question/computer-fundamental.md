@@ -1,18 +1,19 @@
 <!-- TOC START -->
-**Table of Contents** — 4 subtopics · 66 questions
+**Table of Contents** — 4 subtopics · 92 questions
 
 MCQ **previous-year questions** for **Computer Fundamental**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
-- [Computer Fundamentals & Generations (58)](#computer-fundamentals--generations-58)
+- [Computer Fundamentals & Generations (82)](#computer-fundamentals--generations-82)
 - [ICT & Emerging Technology (4)](#ict--emerging-technology-4)
-- [Number Systems & Data Representation (3)](#number-systems--data-representation-3)
-- [Hardware Components & Peripherals (1)](#hardware-components--peripherals-1)
+- [Number Systems & Data Representation (4)](#number-systems--data-representation-4)
+- [Hardware Components & Peripherals (2)](#hardware-components--peripherals-2)
 
 <!-- TOC END -->
 
 ---
 
-## Computer Fundamentals & Generations (58)
+## Computer Fundamentals & Generations (82)
+
 
 
 
@@ -566,7 +567,224 @@ MCQ **previous-year questions** for **Computer Fundamental**, transcribed from t
    answer: c — 7  
    explanation: Using the recurrence: T(n) = 2T(n − 1) + 1 T(3) = 2(3) + 1 = 7
 
+59. **Which architecture decomposes an application into small, independently deployable services?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 773]*  
+   (a) Microservices  
+   (b) Monolithic  
+   (c) Layered  
+   (d) Peer-to-peer
+
+   answer: a — Microservices  
+   explanation: Microservices: Small, independently deployable services. Monolithic: Entire application is built as one unit. Layered: Application is organized into logical layers. Peer-to-peer: Systems communicate directly without a central server.
+
+60. **"A class should have only one reason to change" describes:** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 774]*  
+   (a) Single Responsibility Principle  
+   (b) Open/Closed Principle  
+   (c) Liskov Substitution Principle  
+   (d) Interface Segregation Principle
+
+   answer: a — Single Responsibility Principle  
+   explanation: “One reason to change” is the Single Responsibility Principle: a class should do one job only, so a change in one requirement touches one class. Open/Closed is about extending without modifying, Liskov about substituting subclasses, and Interface Segregation about keeping interfaces small.
+
+61. **The cosine similarity between vectors (1, 2, 2) and (2, 1, 2) is:** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 775]*  
+   (a) 8/9  
+   (b) 2/3  
+   (c) 1/3  
+   (d) 1
+
+   answer: a — 8/9  
+   explanation: Cosine similarity = (a·b)/(|a||b|). Here a·b = 1×2 + 2×1 + 2×2 = 8, and both vectors have length √(1+4+4) = 3, so the similarity is 8/(3×3) = 8/9.
+
+62. **Which of the following is a valid C variable name?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 775]*  
+   (a) 2 value  
+   (b) total_marks  
+   (c) float  
+   (d) total-marks
+
+   answer: b — total_marks  
+   explanation: total_marks: Valid – underscores are allowed in C variable names. 2 value: Invalid – variable names cannot start with a digit or contain spaces. float: Invalid – float is a reserved keyword in C. total-marks: Invalid – hyphens (-) are not allowed in variable names.
+
+63. **If log x = 2 and log y = 3 then log (x²y) is:** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 779]*  
+   (a) 7  
+   (b) 8  
+   (c) 10  
+   (d) 12
+
+   answer: a — 7  
+   explanation: log(x²y) = 2·log x + log y = 2×2 + 3 = 7, using the rules log(ab) = log a + log b and log(aⁿ) = n·log a.
+
+64. **Given that a + b = 12 and a² + b² = 74. Find the value of (a − b)² ?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 780]*  
+   (a) 4  
+   (b) 2  
+   (c) 8  
+   (d) 16
+
+   answer: a — 4  
+   explanation: (a − b)² = 2(a² + b²) − (a + b)² = 2 × 74 − 12² = 148 − 144 = 4.
+
+65. **Find the least positive number that leaves a remainder of 4 when divided by 5, 6, or 8 and is also a multiple of 11.** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 780]*  
+   (a) 364  
+   (b) 244  
+   (c) 604  
+   (d) 484
+
+   answer: d — 484  
+   explanation: A number leaving remainder 4 on division by 5, 6 and 8 has the form 120k + 4, because LCM(5, 6, 8) = 120. Testing 124, 244, 364, 484 … the first one divisible by 11 is 484 = 11 × 44.
+
+66. **Out of 50 students in a class, 32 passed in Bangla, 28 passed in English, and 6 failed in both. How many passed in both subjects?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 780]*  
+   (a) 14  
+   (b) 18  
+   (c) 16  
+   (d) 20
+
+   answer: c — 16  
+   explanation: If 6 failed in both, then 50 − 6 = 44 passed in at least one subject. By the inclusion–exclusion rule, both = 32 + 28 − 44 = 16 students.
+
+67. **A job can be finished in 40 days by either 3 men or 5 boys. How long will 6 men and 10 boys take to finish it together?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 780]*  
+   (a) 10 days  
+   (b) 8 days  
+   (c) 12 days  
+   (d) 15 days
+
+   answer: a — 10 days  
+   explanation: Three men finish the job in 40 days, so one man does 1/120 of it per day; five boys finish it in 40 days, so one boy does 1/200 per day. Six men and ten boys together do 6/120 + 10/200 = 1/20 + 1/20 = 1/10 per day, so they need 10 days.
+
+68. **A father is three times as old as his son. After 12 years, he will be twice as old as his son. What is the son's present age?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 780]*  
+   (a) 10 years  
+   (b) 12 years  
+   (c) 14 years  
+   (d) 16 years
+
+   answer: b — 12 years  
+   explanation: Let the son be s, so the father is 3s. After 12 years 3s + 12 = 2(s + 12), which gives 3s + 12 = 2s + 24 and s = 12. The son's present age is 12 years.
+
+69. **Find the missing number in the following sequence: 2, 6, 15, 31, 56, 92?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 780]*  
+   (a) 128  
+   (b) 135  
+   (c) 141  
+   (d) 148
+
+   answer: c — 141  
+   explanation: The differences between consecutive terms are 4, 9, 16, 25, 36 — the perfect squares 2², 3², 4², 5², 6². The next difference is 7² = 49, so the missing term is 92 + 49 = 141.
+
+70. **For which value of k does the equation x² - 6x + k = 0 have two equal roots?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 780]*  
+   (a) 3  
+   (b) 6  
+   (c) 9  
+   (d) 12
+
+   answer: c — 9  
+   explanation: A quadratic has two equal roots when its discriminant is zero: b² − 4ac = (−6)² − 4×1×k = 36 − 4k = 0, so k = 9 (and then the repeated root is x = 3).
+
+71. **The first Bangladeshi to play 100 Tests is-** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 781]*  
+   (a) Tamim Iqbal  
+   (b) Shakib Al Hasan  
+   (c) Mushfiqur Rahim  
+   (d) Mahmudullah Riyad
+
+   answer: c — Mushfiqur Rahim  
+   explanation: Mushfiqur Rahim is the first Bangladeshi cricketer to play 100 Test matches, reaching the mark in 2024.
+
+72. **The previous name of Bangladesh Bank was—** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 781]*  
+   (a) Federal Bank of Pakistan  
+   (b) Reserve Bank of Pakistan  
+   (c) State Bank of Pakistan  
+   (d) National Bank of Pakistan
+
+   answer: c — State Bank of Pakistan  
+   explanation: Before independence the central banking functions in this region were carried out by the State Bank of Pakistan; its Dhaka office became Bangladesh Bank in 1971.
+
+73. **Tumbru Rohingya Camp of Bangladesh is located in —** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 781]*  
+   (a) Cox's Bazar  
+   (b) Rangamati  
+   (c) Khagrachori  
+   (d) Bandarban
+
+   answer: a — Cox's Bazar  
+   explanation: The book keys Cox's Bazar for the Tumbru Rohingya camp. NOTE: Tumbru (the Konarpara “zero line” camp) actually lies in Ghumdhum union of Naikhongchhari upazila, which belongs to Bandarban district, right next to the Cox's Bazar camps — so this answer key is worth a second look.
+
+74. **Which of the following is a Japanese multinational conglomerate investment company?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 781]*  
+   (a) Samsung  
+   (b) Alibaba  
+   (c) Oracle  
+   (d) SoftBank
+
+   answer: d — SoftBank  
+   explanation: SoftBank Group is the Japanese multinational conglomerate best known as an investment holding company (its Vision Fund invests worldwide). Samsung is South Korean, Alibaba Chinese and Oracle American.
+
+75. **Which country has no official capital city?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 781]*  
+   (a) Tuvalu  
+   (b) The Marshall Island  
+   (c) Monaco  
+   (d) Nauru
+
+   answer: d — Nauru  
+   explanation: Nauru has no official capital city; government offices sit in the district of Yaren, which is treated as the de facto capital but has never been declared the official one.
+
+76. **The 2026 AFC Women's Asian Cup is being held in —** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 781]*  
+   (a) Japan  
+   (b) China  
+   (c) Australia  
+   (d) South Africa
+
+   answer: c — Australia  
+   explanation: The 2026 AFC Women's Asian Cup is being hosted by Australia.
+
+77. **Which is the largest single source of revenue for the Government of Bangladesh?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 781]*  
+   (a) Land revenue  
+   (b) Value Added Tax  
+   (c) Export Duty  
+   (d) Income Tax
+
+   answer: b — Value Added Tax  
+   explanation: ## Combined Bank — Senior Officer (ANE/ANSE)- 25109 — Date: 16.10.2026 (Time: 1 Hour, Marks: 100)
+
+78. **In an optical fiber communication link, if the input power to a 20 km, optical fiber is 10 mW and the fiber attenuation coefficient is 0.5 dB/km, what is the output optical power at the end of the link?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 784]*  
+   (a) 0.1mW  
+   (b) 1.0 mW  
+   (c) 2.5 mW  
+   (d) 5.0 mW
+
+   answer: b — 1.0 mW  
+   explanation: Given, Input optical power, $P_{in}$ = 10 mW Fiber length, L = 20 km Attenuation coefficient, α = 0.5 dB/m Total attenuation = α × L = 0.5 × 20 = 10 dB = 0.5 × 20 = 10 dB The attenuation formula is $10\log_{10}(P_{in} / P_{out})$ = Total attenuation → $10\log_{10}(10 / P_{out}) = 10$ → $(10 / P_{out}) = 10^{10/10}$ → $P_{out} = 10 / 10 = 1$ mW
+
+79. **Which type of backup can preserve a point-in-time view of a system or data?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 788]*  
+   (a) Differential Backup  
+   (b) Snapshot  
+   (c) Incremental Backup  
+   (d) Full Backup
+
+   answer: b — Snapshot  
+   explanation: \*\*A snapshot copy or record the state of a system, virtual machine, storage volume or data.\*\* It captures and preserves the exact state and data of a system at a specific \*\*point in time.\*\* It allows the system or data to be viewed or restored to a particular state, depending on the snapshot technology. Snapshot is captures a point-in-time state where backup create a recoverable copy of data.
+
+80. **What is the principle of least privilege?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 788]*  
+   (a) Every user receives administrator access  
+   (b) All services must run as root  
+   (c) Users and processes receive only the permissions necessary for their tasks  
+   (d) Passwords should never expire
+
+   answer: c — Users and processes receive only the permissions necessary for their tasks  
+   explanation: The Principle of Least Privilege (PoLP) is a core information security concept which dictates that any user, program, or process should have only the bare minimum privileges necessary to complete its function. This minimizes the security risk and limits the potential damage from accidents, bugs, or malicious attacks.
+
+81. **What is the decimal equivalent of the binary number 101101?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 789]*  
+   (a) 35  
+   (b) 43  
+   (c) 45  
+   (d) 53
+
+   answer: c — 45  
+   explanation: Step 1: Write down the binary number: 101101 Step 2: Multiply each digit of the binary number by the corresponding power of two: $1\times2^5 + 0\times2^4 + 1\times2^3 + 1\times2^2 + 0\times2^1 + 1\times2^0$ Step 3: Solve the powers: 1×32 + 0×16 + 1×8 + 1×4 + 0×2 + 1×1 = 32 + 0 + 8 + 4 + 0 + 1 Step 4: Add up the numbers written above: 32 + 0 + 8 + 4 + 0 + 1 = 45. So, 45 is the decimal equivalent of the binary number 101101.
+
+82. **Which technique reduces external electromagnetic interference in a cable?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 790]*  
+   (a) Compression  
+   (b) Shielding  
+   (c) Routing  
+   (d) Multiplexing
+
+   answer: b — Shielding  
+   explanation: Shielding is a technique that uses a conductive barrier (like a braided mesh or foil wrapper) around the internal wires of a cable. This barrier absorbs or reflects external electromagnetic interference (EMI) and radio frequency interference (RFI), protecting the electrical signals inside from being distorted.
+
 ## ICT & Emerging Technology (4)
+
 
 
 
@@ -606,7 +824,8 @@ MCQ **previous-year questions** for **Computer Fundamental**, transcribed from t
    answer: b — User Training Program  
    explanation: A user training program is an administrative control: it works through policy and people rather than hardware or code. Security guards are a physical control, and smart cards and encryption are technical controls.
 
-## Number Systems & Data Representation (3)
+## Number Systems & Data Representation (4)
+
 
 
 1. **The number of full and half-adders required to add 16-bit numbers is** *[nipu bhai mcq 748]*  
@@ -638,7 +857,17 @@ MCQ **previous-year questions** for **Computer Fundamental**, transcribed from t
    answer: b — -3  
    explanation: Invert all bits: 11111101 → 00000010 Add 1: 00000010 + 1 = 00000011 Convert to decimal: 00000011 = 3 Since the original number is negative: -3
 
-## Hardware Components & Peripherals (1)
+4. **The dirty bit (d) is set, before which operation is carried out** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 787]*  
+   (a) write  
+   (b) read  
+   (c) initialization  
+   (d) none of the mentioned
+
+   answer: a — write  
+   explanation: The dirty bit (d) is set before a write operation to the page is carried out.
+
+## Hardware Components & Peripherals (2)
+
 
 
 
@@ -650,3 +879,12 @@ MCQ **previous-year questions** for **Computer Fundamental**, transcribed from t
 
    answer: a — RAM  
    explanation: RAM is the main memory - the CPU reads and writes program data there directly while a program runs. ROM holds firmware, and a hard disk and a floppy are secondary storage.
+
+2. **Which type of memory is generally the fastest among the following?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 789]*  
+   (a) Hard disk  
+   (b) RAM  
+   (c) L3 cache  
+   (d) CPU registers
+
+   answer: d — CPU registers  
+   explanation: \*\*CPU registers\*\* are the fastest because they are built directly inside the CPU core, allowing the processor to access data almost instantaneously. The complete speed hierarchy from fastest to slowest is exactly as follows: Registers \> L1 Cache \> L2 Cache \> L3 Cache \> RAM (Main Memory) \> Secondary Storage.

@@ -1,10 +1,10 @@
 <!-- TOC START -->
-**Table of Contents** — 6 subtopics · 22 questions
+**Table of Contents** — 6 subtopics · 25 questions
 
 MCQ **previous-year questions** for **Object Oriented Programming**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
-- [Inheritance (8)](#inheritance-8)
-- [Polymorphism & Overloading (5)](#polymorphism--overloading-5)
+- [Inheritance (10)](#inheritance-10)
+- [Polymorphism & Overloading (6)](#polymorphism--overloading-6)
 - [Constructors & Destructors (5)](#constructors--destructors-5)
 - [Encapsulation & Access Modifiers (2)](#encapsulation--access-modifiers-2)
 - [OOP Concepts & Principles (1)](#oop-concepts--principles-1)
@@ -14,7 +14,8 @@ MCQ **previous-year questions** for **Object Oriented Programming**, transcribed
 
 ---
 
-## Inheritance (8)
+## Inheritance (10)
+
 
 1. **Which of following is shared structure of a set of similar objects** *[nipu bhai mcq 744]*  
    (a)   
@@ -101,7 +102,26 @@ MCQ **previous-year questions** for **Object Oriented Programming**, transcribed
    answer: b — Multiple inheritance  
    explanation: The class in the listing derives from more than one base class at the same time, which is multiple inheritance. Multilevel would be a chain (A → B → C), and hierarchical would be several classes deriving from one base.
 
-## Polymorphism & Overloading (5)
+9. **Which of the following is NOT an object-oriented programming principle?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 775]*  
+   (a) Encapsulation  
+   (b) Inheritance generally  
+   (c) Polymorphism  
+   (d) Compilation
+
+   answer: d — Compilation  
+   explanation: The four main OOP principles are: Encapsulation, Inheritance, Polymorphism, and Abstraction.
+
+10. **Which OOP concept allows a subclass to provide its own implementation of a method inherited from a superclass?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 776]*  
+   (a) Encapsulation  
+   (b) Method overriding  
+   (c) Method overloading  
+   (d) Data abstraction
+
+   answer: b — Method overriding  
+   explanation: Method Overriding is an OOP concept in which a subclass (child class) provides its own implementation of a method that is already defined in its superclass (parent class). \*\*Example:\*\* ```java class Animal { void sound() { System.out.println("Animal makes sound"); } } class Dog extends Animal { @Override void sound() { System.out.println("Dog barks"); } } ``` Here: - Animal is the superclass. - Dog is the subclass. - Both classes have a method named sound(). - The Dog class overrides the inherited sound() method. Overloading: Same method name but different parameters.
+
+## Polymorphism & Overloading (6)
+
 
 
 1. **Which protocol can cause overload on a managed device?** *[ICB Assistant Programmer 2017 nipu bhai mcq 486]*  
@@ -149,7 +169,17 @@ MCQ **previous-year questions** for **Object Oriented Programming**, transcribed
    answer: d — All of the above  
    explanation: Static (compile-time) polymorphism is resolved by the compiler, and operator overloading, function overloading and templates are all resolved at compile time, so all of them are mechanisms of static polymorphism. Virtual functions, by contrast, give dynamic polymorphism.
 
+6. **Which OOP concept allows the same interface or method call to exhibit different behavior depending on the actual object?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 789]*  
+   (a) Encapsulation only  
+   (b) Serialization  
+   (c) Polymorphism  
+   (d) Tokenization
+
+   answer: c — Polymorphism  
+   explanation: Polymorphism allows the same interface or method call to exhibit different behaviors depending on the actual object. It is a key concept in Object-Oriented Programming (OOP).
+
 ## Constructors & Destructors (5)
+
 
 1. **Which of the following is not related to OOPS?** *[nipu bhai mcq 744]*  
    (a) Class and Object  
@@ -198,6 +228,7 @@ MCQ **previous-year questions** for **Object Oriented Programming**, transcribed
 
 ## Encapsulation & Access Modifiers (2)
 
+
 1. **Suppose B is derived from A. A has a private member x.** *[nipu bhai mcq 747]*  
    Can B directly access x? [nipu bhai mcq 747]
 
@@ -220,6 +251,7 @@ MCQ **previous-year questions** for **Object Oriented Programming**, transcribed
 
 ## OOP Concepts & Principles (1)
 
+
 1. **Which of the following is not a database model** *[nipu bhai mcq 737]*  
    (a) Network Database Model  
    (b) Relational Database Model  
@@ -230,6 +262,7 @@ MCQ **previous-year questions** for **Object Oriented Programming**, transcribed
    explanation: 35. A relational database contains a relation EMPLOYEE(Emp_ID, Name, Dept, Salary) having 500 tuples and 4 attributes. Consider the following statements: 1. The cardinality of the relation is 500.
 
 ## Abstract Classes (1)
+
 
 1. **Which of following does not have a body** *[nipu bhai mcq 744]*  
    (a) An Interface  

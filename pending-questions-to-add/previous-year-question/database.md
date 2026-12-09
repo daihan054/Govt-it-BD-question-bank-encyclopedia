@@ -1,24 +1,26 @@
 <!-- TOC START -->
-**Table of Contents** — 10 subtopics · 59 questions
+**Table of Contents** — 11 subtopics · 74 questions
 
 MCQ **previous-year questions** for **Database**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
-- [SQL Commands & Queries (15)](#sql-commands--queries-15)
-- [Transaction Management & ACID (10)](#transaction-management--acid-10)
-- [DBMS Concepts & Architecture (8)](#dbms-concepts--architecture-8)
+- [SQL Commands & Queries (19)](#sql-commands--queries-19)
+- [Transaction Management & ACID (12)](#transaction-management--acid-12)
+- [DBMS Concepts & Architecture (10)](#dbms-concepts--architecture-10)
 - [Relational Model & Terminology (8)](#relational-model--terminology-8)
-- [Keys in DBMS (7)](#keys-in-dbms-7)
-- [Normalization (5)](#normalization-5)
+- [Keys in DBMS (8)](#keys-in-dbms-8)
+- [Normalization (8)](#normalization-8)
 - [SQL Joins (3)](#sql-joins-3)
+- [PL/SQL & Triggers (2)](#plsql--triggers-2)
+- [Concurrency Control & Locking (2)](#concurrency-control--locking-2)
 - [Indexing & Query Optimization (1)](#indexing--query-optimization-1)
-- [PL/SQL & Triggers (1)](#plsql--triggers-1)
 - [ER Diagram & Data Modeling (1)](#er-diagram--data-modeling-1)
 
 <!-- TOC END -->
 
 ---
 
-## SQL Commands & Queries (15)
+## SQL Commands & Queries (19)
+
 
 
 
@@ -171,7 +173,44 @@ MCQ **previous-year questions** for **Database**, transcribed from the Nipu bhai
    answer: b — NATURAL JOIN  
    explanation: NATURAL JOIN automatically joins the two relations on the attributes they share — here B and C — and keeps one copy of each. A CROSS JOIN would pair every row with every row without matching anything.
 
-## Transaction Management & ACID (10)
+16. **Which SQL command retrieves data from a database?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 778]*  
+   (a) UPDATE  
+   (b) DELETE  
+   (c) SELECT  
+   (d) INSERT
+
+   answer: c — SELECT  
+   explanation: SELECT: Retrieves data from a database. UPDATE: Modifies existing records in a table. DELETE: Removes records from a table. INSERT: Adds new records to a table.
+
+17. **Which SQL clause filters grouped results based on an aggregate condition?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 778]*  
+   (a) WHERE  
+   (b) ORDER BY  
+   (c) HAVING  
+   (d) DISTINCT
+
+   answer: c — HAVING  
+   explanation: HAVING: Filters grouped results based on aggregate conditions. WHERE: Filters individual rows before grouping. ORDER BY: Sorts query results in ascending or descending order. DISTINCT: Removes duplicate records from query results.
+
+18. **Which SQL statement removes all rows from a table while retaining the table structure?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 778]*  
+   (a) DROP TABLE  
+   (b) TRUNCATE TABLE  
+   (c) ALTER TABLE  
+   (d) CREATE TABLE
+
+   answer: b — TRUNCATE TABLE  
+   explanation: TRUNCATE TABLE: Removes all rows but retains the table structure. DROP TABLE: Deletes the entire table, including its structure. ALTER TABLE: Modifies the table structure. CREATE TABLE: Creates a new table.
+
+19. **Which SQL join returns only rows that satisfy the join condition in** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 778]*  
+   (a) LEFT JOIN  
+   (b) RIGHT JOIN  
+   (c) FULL OUTER JOIN  
+   (d) INNER JOIN
+
+   answer: d — INNER JOIN  
+   explanation: INER JOIN = Matching rows only. LEFT JOIN = All left rows. RIGHT JOIN = All right rows. FULL JOIN = All rows from both tables.
+
+## Transaction Management & ACID (12)
+
 
 
 1. **Abbreviate ACID?** *[nipu bhai mcq 741]*  
@@ -270,7 +309,26 @@ MCQ **previous-year questions** for **Database**, transcribed from the Nipu bhai
    answer: c — Partially committed  
    explanation: A simplified transaction state sequence is: Active ↓ Partially Committed ↓ Committed If an error occurs: Active → Failed → Aborted
 
-## DBMS Concepts & Architecture (8)
+11. **A bank transfer crashes after debiting one account but before crediting the other the system rolls back the debit. Which ACID property ensures this?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 771]*  
+   (a) Isolation  
+   (b) Consistency  
+   (c) Durability  
+   (d) Atomicity
+
+   answer: d — Atomicity  
+   explanation: Atomicity is an ACID property that ensures a transaction is completed entirely or not at all. In this bank transfer example: i. The system debits money from Account A. ii. Before crediting Account B, the system crashes. iii. The system rolls back the debit operation. iv. The money remains in Account A. This means the transaction is treated as a single unit: Either all operations succeed, or none of them take effect.
+
+12. **Which property of ACID guarantees that a transaction's changes committed completely or rolled back?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 789]*  
+   (a) Consistency  
+   (b) Isolation  
+   (c) Atomicity  
+   (d) Durability
+
+   answer: c — Atomicity  
+   explanation: Atomicity ensures that a database transaction is completed entirely or not at all. If any part of the transaction fails, all changes are rolled back.
+
+## DBMS Concepts & Architecture (10)
+
 
 
 
@@ -347,7 +405,26 @@ MCQ **previous-year questions** for **Database**, transcribed from the Nipu bhai
    answer: b — Multiple users wish to access the data.  
    explanation: A plain file system can be faster than a DBMS when the application has stringent real-time needs and simple, fixed access patterns, because it avoids the DBMS's extra layers. Multiple users, complex relationships and shared access are the very reasons to choose a DBMS. NOTE: the book keys “multiple users wish to access the data”, which is the opposite of the usual answer, so this key should be reviewed.
 
+9. **The most effective primary defense against SQL injection is:** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 772]*  
+   (a) Parameterized queries  
+   (b) Longer passwords  
+   (c) Longer session timeouts  
+   (d) Disabling cookies
+
+   answer: a — Parameterized queries  
+   explanation: Parameterized queries → also called prepared statements are the most effective primary defense against SQL injection. It prevents user input from being interpreted as executable SQL code. Longer passwords → Improve password security. Longer session timeouts → Do not prevent SQL injection. Disabling cookies → Does not prevent SQL injection.
+
+10. **Which attack redirects users to a fake website?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 787]*  
+   (a) Phishing  
+   (b) Pharming  
+   (c) Man-in-the-Middle (MitM)  
+   (d) SQL Injection
+
+   answer: b — Pharming  
+   explanation: Pharming or DNS cache poisioning → A cyberattack that redirects a user's web traffic from a legitimate website to a fake, fraudulent website. Phishing is a type of Social Engineering Attack in which an attacker tricks people into revealing sensitive information, such as passwords, banking details, or login credentials, by using fake emails, SMS messages, or malicious links.
+
 ## Relational Model & Terminology (8)
+
 
 
 1. **Consider a relation STUDENT with the following structure:** *[nipu bhai mcq 737]*  
@@ -434,7 +511,8 @@ MCQ **previous-year questions** for **Database**, transcribed from the Nipu bhai
    answer: d — domain.  
    explanation: The set of all permitted values for an attribute is its domain — for example the domain of a “grade” column might be {A, B, C, D, F}. An attribute is the column itself, a tuple is a row, and degree is the number of attributes.
 
-## Keys in DBMS (7)
+## Keys in DBMS (8)
+
 
 
 
@@ -503,7 +581,17 @@ MCQ **previous-year questions** for **Database**, transcribed from the Nipu bhai
    answer: b — The removal of noise errors and incorrect input from a database  
    explanation: Data cleaning is the step that removes noise, errors and inconsistent records from the data before it is analysed, so that the results of mining or reporting can be trusted.
 
-## Normalization (5)
+8. **A column that refers to the primary key of another table is called a-** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 771]*  
+   (a) Candidate key  
+   (b) Foreign key  
+   (c) Super key  
+   (d) Composite key
+
+   answer: b — Foreign key  
+   explanation: A Foreign Key is a column (or group of columns) in one table that refers to the primary key of another table. Example: Student table: Student_ID (Primary Key) Marks table: Student_ID (Foreign Key)
+
+## Normalization (8)
+
 
 
 1. **Which is a bottom-up approach to database design that design by examining the relationship between attributes:** *[nipu bhai mcq 742]*  
@@ -551,7 +639,35 @@ MCQ **previous-year questions** for **Database**, transcribed from the Nipu bhai
    answer: d — Have a composite key  
    explanation: The relation in second normal form is also in first normal form and no partial dependencies on any column in primary key.
 
+6. **Which normal form primarily eliminates partial functional dependencies on a candidate key?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 778]*  
+   (a) First Normal Form (1NF)  
+   (b) Second Normal Form (2NF)  
+   (c) Third Normal Form (3NF)  
+   (d) Boyce-Codd Normal Form (BCNF)
+
+   answer: b — Second Normal Form (2NF)  
+   explanation: First Normal Form (1NF): Atomic values (no repeating groups). Second Normal Form (2NF): Eliminates partial dependencies. Third Normal Form (3NF): Eliminates transitive dependencies. Boyce-Codd Normal Form (BCNF): Every determinant must be a superkey. Fourth Normal Form (4NF): Eliminates non-trivial multivalued dependencies.
+
+7. **Which normal form eliminates transitive dependencies of non-key attributes on candidate keys?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 779]*  
+   (a) First Normal Form (1NF)  
+   (b) Second Normal Form (2NF)  
+   (c) Third Normal Form (3NF)  
+   (d) Fourth Normal Form (4NF)
+
+   answer: c — Third Normal Form (3NF)  
+   explanation: Third Normal Form removes transitive dependencies: no non-key attribute may depend on another non-key attribute. 2NF only removes partial dependencies on part of a composite key, and 4NF deals with multivalued dependencies.
+
+8. **Which normal form eliminates partial dependency on a candidate key?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 786]*  
+   (a) 1NF  
+   (b) 2NF  
+   (c) 3NF  
+   (d) BCNF
+
+   answer: b — 2NF  
+   explanation: 1NF(First Normal Form) → Remove multivalued attributes. 2NF(Second Normal Form) → Remove partial dependency. 3NF(Third Normal Form) → Remove functional dependency. BCNF(Boyce-Codd Normal Form) → Make sure every determinant is a candidate key.
+
 ## SQL Joins (3)
+
 
 
 1. **Cartesian product in relational algebra is** *[nipu bhai mcq 737]*  
@@ -581,7 +697,52 @@ MCQ **previous-year questions** for **Database**, transcribed from the Nipu bhai
    answer: d — Combination of projection and Cartesian product  
    explanation: A natural join is built from simpler operations: take the Cartesian product, keep only the rows where the common attributes are equal (selection), then remove the duplicate copy of those common columns (projection). The book's key points at the projection-plus-product wording; the selection step is part of it too.
 
+## PL/SQL & Triggers (2)
+
+
+
+1. **The conceptual view represents only a particular user's portion of the database.** *[nipu bhai mcq 736]*  
+   Which of the following statements are correct? [nipu bhai mcq 736]
+
+   (a) 1 and 2 only  
+   (b) 1, 2 and 3 only  
+   (c) 2, 3 and 4 only  
+   (d) 1, 2, 3 and 4
+
+   answer: b — 1, 2 and 3 only  
+   explanation: 1 → True: Conceptual schema represents the complete logical structure of the database. 2 → True: External schemas provide user-specific views. 3 → True: Internal schema deals with physical storage details. 4 → False: A particular user's view belongs to the external schema, not the conceptual schema.
+
+2. **Which attack tries common passwords against many different accounts?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 790]*  
+   (a) SQL injection  
+   (b) Password spraying  
+   (c) XSS  
+   (d) Replay attack
+
+   answer: b — Password spraying  
+   explanation: Password spraying tries a small number of commonly used passwords against a large number of different user accounts. Attackers use this method to stay below account lockout thresholds, which usually trigger after several failed attempts on a single account. Example: An attacker tries Welcome123 against 500 employee accounts instead of trying hundreds of passwords against one account.
+
+## Concurrency Control & Locking (2)
+
+1. **In database transaction scheduling, a schedule is conflict-serializable if and only if its precedence graph is:** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 779]*  
+   (a) Complete  
+   (b) Connected  
+   (c) Acyclic  
+   (d) Strongly connected
+
+   answer: c — Acyclic  
+   explanation: A schedule is conflict-serializable if and only if its precedence (serialization) graph has no directed cycle. If the graph is acyclic, the schedule is conflict-serializable.
+
+2. **The two phase locking protocol consists of ______** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 779], [Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 787]*  
+   (a) growing & shrinking phase  
+   (b) shrinking & creation phase  
+   (c) creation & growing phase  
+   (d) destruction & creation phase
+
+   answer: a — growing & shrinking phase  
+   explanation: The Two-Phase Locking (2PL) Protocol consists of two phases: i. Growing Phase: A transaction can acquire locks but cannot release any locks. ii. Shrinking Phase: A transaction can release locks but cannot acquire any new locks.
+
 ## Indexing & Query Optimization (1)
+
 
 
 1. **Match the following:** *[nipu bhai mcq 734]*  
@@ -606,21 +767,8 @@ MCQ **previous-year questions** for **Database**, transcribed from the Nipu bhai
    answer: b — (2)  
    explanation: Sequential Search takes O(N) time complexity for doing the search operation. For branch and bound search Dynamic programming principle can be used to discard redundant partial paths. In Exponential Search, we repeatedly double the index until either i is greater than or equal to the length of the array or the value at index i is greater than or equal to the target value x. Binary Search takes O(LogN) time complexity for doing the search operation. So, option (B) is correct.
 
-## PL/SQL & Triggers (1)
-
-
-1. **The conceptual view represents only a particular user's portion of the database.** *[nipu bhai mcq 736]*  
-   Which of the following statements are correct? [nipu bhai mcq 736]
-
-   (a) 1 and 2 only  
-   (b) 1, 2 and 3 only  
-   (c) 2, 3 and 4 only  
-   (d) 1, 2, 3 and 4
-
-   answer: b — 1, 2 and 3 only  
-   explanation: 1 → True: Conceptual schema represents the complete logical structure of the database. 2 → True: External schemas provide user-specific views. 3 → True: Internal schema deals with physical storage details. 4 → False: A particular user's view belongs to the external schema, not the conceptual schema.
-
 ## ER Diagram & Data Modeling (1)
+
 
 
 1. **An entity set that does not have sufficient attributes to form a primary key is a** *[nipu bhai mcq 738]*  

@@ -1,13 +1,13 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 41 questions
+**Table of Contents** — 7 subtopics · 49 questions
 
 MCQ **previous-year questions** for **Operating System**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
-- [Process Management & Scheduling (12)](#process-management--scheduling-12)
-- [Virtual Memory & Paging (12)](#virtual-memory--paging-12)
-- [Deadlock (6)](#deadlock-6)
+- [Process Management & Scheduling (15)](#process-management--scheduling-15)
+- [Virtual Memory & Paging (14)](#virtual-memory--paging-14)
+- [Deadlock (8)](#deadlock-8)
+- [Linux/UNIX Commands & Administration (4)](#linuxunix-commands--administration-4)
 - [Process Synchronization (3)](#process-synchronization-3)
-- [Linux/UNIX Commands & Administration (3)](#linuxunix-commands--administration-3)
 - [File Systems & Disk Management (3)](#file-systems--disk-management-3)
 - [OS Concepts & Multiprogramming (2)](#os-concepts--multiprogramming-2)
 
@@ -15,7 +15,8 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
 
 ---
 
-## Process Management & Scheduling (12)
+## Process Management & Scheduling (15)
+
 
 
 
@@ -135,7 +136,35 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: d — Priority Scheduling  
    explanation: In Priority Scheduling, the CPU is assigned to the process with the highest priority. High-priority processes may continuously execute before low-priority processes. As a result, low-priority processes may wait indefinitely. This is called starvation (Indefinite Blocking). Priority Scheduling can cause starvation. Aging is used to prevent starvation by gradually increasing the priority of waiting processes.
 
-## Virtual Memory & Paging (12)
+13. **Which of the following is private to each thread within a process?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 771]*  
+   (a) Heap  
+   (b) Global variables  
+   (c) Code segment  
+   (d) Stack
+
+   answer: d — Stack  
+   explanation: Threads of one process share the code segment, the heap and the global data, but each thread gets its own stack, because every thread runs its own chain of function calls and needs its own local variables and return addresses (it also has its own registers and program counter).
+
+14. **Processes P1, P2 and P3 arrive at time 0 with burst times 6, 8, and 3 ms and run in FCFS order. The average waiting time is:** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 771]*  
+   (a) 14/3 ms  
+   (b) 23/3 ms  
+   (c) 17/3 ms  
+   (d) 20/3 ms
+
+   answer: d — 20/3 ms  
+   explanation: In FCFS, processes execute in arrival order. | Process | Burst Time | Waiting Time | |---|---|---| | P1 | 6 ms | 0 ms | | P2 | 8 ms | 6 ms | | P3 | 3 ms | 14 ms | Average waiting time =( 0+6+14)/3 = 20/3
+
+15. **Which scheduling algorithm assigns each process a fixed time slice in a cyclic manner?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 779]*  
+   (a) First Come First Served  
+   (b) Shortest Job First  
+   (c) Priority Scheduling  
+   (d) Round Robin
+
+   answer: d — Round Robin  
+   explanation: Round Robin = Fixed time slice. FCFS = First Come, First Served. SJF = Shortest Job First. Priority Scheduling = Highest priority first.
+
+## Virtual Memory & Paging (14)
+
 
 
 
@@ -260,7 +289,26 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: b — 12 bits  
    explanation: Page offset bits = log₂ (Page size in bytes) = 4 × 1024 = 4096 = 2¹² Page offset = 12 bits
 
-## Deadlock (6)
+13. **During a packet analysis using Wireshark, a sequence shows an ICMP packet with Type 3, Code 3. What does this message represent?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 782]*  
+   (a) Echo Request  
+   (b) Echo Reply  
+   (c) Time Exceeded: TIL expired in transit  
+   (d) Destination Unreachable: Port Unreachable
+
+   answer: d — Destination Unreachable: Port Unreachable  
+   explanation: Wireshark is a free, open-source network protocol analyzer used to capture, inspect, and troubleshoot network traffic in real time. ICMP Type 3 indicates Destination Unreachable, and Code 3 specifies Port Unreachable. \*\*ICMP Type 3 Message Codes:\*\* | Code Value | Meaning | |---|---| | 0 | Net Unreachable | | 1 | Host Unreachable | | 2 | Protocol Unreachable | | 3 | Port Unreachable | | 4 | Fragmentation Needed and Don't Fragment was Set | | 5 | Source Route Failed |
+
+14. **Which attack creates a fake wireless access point?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 787]*  
+   (a) MAC filtering  
+   (b) Evil twin  
+   (c) Port scanning  
+   (d) Packet fragmentation
+
+   answer: b — Evil twin  
+   explanation: Evil Twin - occurs when an attacker creates a fake Wi-Fi access point that imitates a legitimate network to intercept user traffic and steal sensitive information, such as login credentials. MAC filtering - A security method that allows or blocks network access based on hardware addresses, not a fake access point attack. Port scanning - A technique used to probe a server or host for open ports and services. Packet fragmentation - A method of breaking down IP datagrams into smaller pieces for transmission across networks.
+
+## Deadlock (8)
+
 
 
 
@@ -318,38 +366,26 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: d — Preemption is allowed  
    explanation: Option (d) Preemption is allowed is not one of the four necessary conditions for deadlock. The four necessary conditions for a deadlock to occur are Mutual Exclusion, Hold and Wait, No Preemption, and Circular Wait.
 
-## Process Synchronization (3)
+7. **Requiring a process to request execution begins prevents which once before all its resources deadlock condition" -** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 772]*  
+   (a) Mutual Exclusion  
+   (b) No preemption  
+   (c) Hold and wait  
+   (d) Circular wait
 
+   answer: c — Hold and wait  
+   explanation: Requesting all resources at once prevents Hold and Wait.
 
+8. **Two transactions execute concurrently. One transaction updates an account balance, while another reads the balance before the first transaction commits. Which anomaly may occur if the second transaction reads the uncommitted value?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 777]*  
+   (a) Lost update  
+   (b) Dirty read  
+   (c) Phantom read  
+   (d) Deadlock
 
-1. **If a process is executing in its critical section, then no other processes can be executing in their critical section. What is the condition called?** *[Officer (IT) 2026 nipu bhai mcq 564], [Officer (IT) 2026 nipu bhai mcq 581]*  
-   (a) mutual exclusion  
-   (b) race condition  
-   (c) critical condition  
-   (d) synchronous condition
+   answer: b — Dirty read  
+   explanation: A Dirty Read occurs when one transaction reads data that has been modified by another transaction but has not yet been committed.
 
-   answer: a — mutual exclusion  
-   explanation: Allowing only one process inside its critical section at a time is mutual exclusion. A race condition is the bug that appears when mutual exclusion is missing.
+## Linux/UNIX Commands & Administration (4)
 
-2. **A counting semaphore was initialized to 10. Then 6 wait operations and 4 signal operations were completed on this semaphore. The resulting value of the semaphore is** *[Combined Bank Officer (IT) 2024 nipu bhai mcq 583]*  
-   (a) 0  
-   (b) 10  
-   (c) 8  
-   (d) 12
-
-   answer: c — 8  
-   explanation: A counting semaphore starting at 10 after 6 waits and 4 signals holds 10 - 6 + 4 = 8.
-
-3. **A critical section is a program segment—** *[Combined Bank Officer (IT) 2024 nipu bhai mcq 583]*  
-   (a) which should run in a certain specified amount of time  
-   (b) which avoids deadlocks  
-   (c) where shared resources are accessed  
-   (d) which must be enclosed by a pair of semaphore (wait and signal) operations
-
-   answer: c — where shared resources are accessed  
-   explanation: A critical section is the part of a program where shared resources are accessed, which is why only one process may be inside it at a time.
-
-## Linux/UNIX Commands & Administration (3)
 
 
 
@@ -380,7 +416,49 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: d — LINUX  
    explanation: The book's key here is LINUX; with the RTLinux and PREEMPT_RT patches Linux is widely used for real-time systems, while general-purpose Windows is not.
 
+4. **Which protocol is commonly used to securely access a remote Linux server through a command-line interface?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 790]*  
+   (a) Telnet  
+   (b) SSH  
+   (c) FTP  
+   (d) SNMP
+
+   answer: b — SSH  
+   explanation: SSH (Secure Shell) creates an \*\*encrypted cryptographic tunnel\*\* over an unsecured network. It operates on \*\*port 22\*\* by default and protects sensitive data, usernames, and passwords from interception. It is the industry standard for managing remote Linux/Unix servers via the command line. Telnet: While it provides remote command-line access, it transmits all data including passwords in \*\*plain text.\*\* It is highly insecure and has been largely replaced by SSH. \*\*FTP (File Transfer Protocol):\*\* This protocol is specifically designed for \*\*transferring files\*\* between systems, not for executing command-line interfaces or managing operating systems. \*\*SNMP (Simple Network Management Protocol):\*\* This is used for \*\*monitoring and managing network devices\*\* (like routers, switches) to gather status metrics, not for providing an interactive remote command-line login.
+
+## Process Synchronization (3)
+
+
+
+
+1. **If a process is executing in its critical section, then no other processes can be executing in their critical section. What is the condition called?** *[Officer (IT) 2026 nipu bhai mcq 564], [Officer (IT) 2026 nipu bhai mcq 581]*  
+   (a) mutual exclusion  
+   (b) race condition  
+   (c) critical condition  
+   (d) synchronous condition
+
+   answer: a — mutual exclusion  
+   explanation: Allowing only one process inside its critical section at a time is mutual exclusion. A race condition is the bug that appears when mutual exclusion is missing.
+
+2. **A counting semaphore was initialized to 10. Then 6 wait operations and 4 signal operations were completed on this semaphore. The resulting value of the semaphore is** *[Combined Bank Officer (IT) 2024 nipu bhai mcq 583]*  
+   (a) 0  
+   (b) 10  
+   (c) 8  
+   (d) 12
+
+   answer: c — 8  
+   explanation: A counting semaphore starting at 10 after 6 waits and 4 signals holds 10 - 6 + 4 = 8.
+
+3. **A critical section is a program segment—** *[Combined Bank Officer (IT) 2024 nipu bhai mcq 583]*  
+   (a) which should run in a certain specified amount of time  
+   (b) which avoids deadlocks  
+   (c) where shared resources are accessed  
+   (d) which must be enclosed by a pair of semaphore (wait and signal) operations
+
+   answer: c — where shared resources are accessed  
+   explanation: A critical section is the part of a program where shared resources are accessed, which is why only one process may be inside it at a time.
+
 ## File Systems & Disk Management (3)
+
 
 
 1. **Merge Sort follows the divide-and-conquer strategy.** *[nipu bhai mcq 736]*  
@@ -415,6 +493,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    explanation: A Tree is the most suitable data structure for representing a hierarchical file system because it organizes data in a parent-child relationship. For example, a file system contains: ▪ Root directory: The top-level directory. ▪ Directories (folders): Can contain subdirectories and files. ▪ Files: Stored inside directories.
 
 ## OS Concepts & Multiprogramming (2)
+
 
 
 

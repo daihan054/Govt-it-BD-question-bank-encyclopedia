@@ -1,18 +1,20 @@
 <!-- TOC START -->
-**Table of Contents** — 4 subtopics · 7 questions
+**Table of Contents** — 5 subtopics · 9 questions
 
 MCQ **previous-year questions** for **AI & Machine Learning**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
 - [Neural Networks & Deep Learning (3)](#neural-networks--deep-learning-3)
-- [Machine Learning Concepts (2)](#machine-learning-concepts-2)
+- [Machine Learning Concepts (3)](#machine-learning-concepts-3)
 - [Search & Problem Solving (1)](#search--problem-solving-1)
 - [AI Fundamentals & Languages (1)](#ai-fundamentals--languages-1)
+- [NLP, Vision & Robotics (1)](#nlp-vision--robotics-1)
 
 <!-- TOC END -->
 
 ---
 
 ## Neural Networks & Deep Learning (3)
+
 
 
 1. **What is the Purpose of a Neural Network in AI?** *[Senior Officer (IT) 2026 nipu bhai mcq 688]*  
@@ -42,7 +44,8 @@ MCQ **previous-year questions** for **AI & Machine Learning**, transcribed from 
    answer: b — fuzzy logic  
    explanation: Fuzzy logic handles vague or ambiguous information by allowing degrees of truth between 0 and 1, instead of a plain yes or no, so it can reason approximately — as in “the water is fairly hot”.
 
-## Machine Learning Concepts (2)
+## Machine Learning Concepts (3)
+
 
 
 1. **In machine learning, supervised learning means:** *[49th Special BCS nipu bhai mcq 688]*  
@@ -63,7 +66,17 @@ MCQ **previous-year questions** for **AI & Machine Learning**, transcribed from 
    answer: c — Supervised learning  
    explanation: Supervised Learning-এ input-এর সাথে correct output/label দেওয়া থাকে। \*\*Example:\*\* Input: House features Label: House price Model শেখে: Input → Expected Output ## Combined Bank — Assistant Programmer- 25106 — Date: 31.10.2026 (Time: 1 Hour, Marks: 100)
 
+3. **Supervised learning means training a model on:** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 775]*  
+   (a) Unlabelled data to find clusters  
+   (b) Rewards only, with no examples  
+   (c) Labelled input-output examples  
+   (d) Data with no target at all
+
+   answer: c — Labelled input-output examples  
+   explanation: Supervised learning trains a model using labelled data, where both input and the correct output are provided. Example: Training an email classifier using emails labelled as "Spam" or "Not Spam".
+
 ## Search & Problem Solving (1)
+
 
 
 
@@ -79,6 +92,7 @@ MCQ **previous-year questions** for **AI & Machine Learning**, transcribed from 
 ## AI Fundamentals & Languages (1)
 
 
+
 1. **What is AI Development?** *[Senior Officer (IT) 2026 nipu bhai mcq 688]*  
    (a) The process of creating systems that can perform tasks requiring human intelligence  
    (b) The process of repairing computer hardware  
@@ -87,3 +101,14 @@ MCQ **previous-year questions** for **AI & Machine Learning**, transcribed from 
 
    answer: a — The process of creating systems that can perform tasks requiring human intelligence  
    explanation: AI development means building systems that carry out tasks which normally need human intelligence — understanding language, recognising images, reasoning, planning and learning from experience. The work involves collecting data, choosing and training a model, then testing and deploying it. Repairing hardware, designing networks or improving internet speed are ordinary IT jobs, not AI development.
+
+## NLP, Vision & Robotics (1)
+
+1. **In the Model Context Protocol, resources, and prompts to an AI the component that exposes tools, application is the:** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 775]*  
+   (a) MCP server  
+   (b) Vector database  
+   (c) Tokenizer  
+   (d) Reranker
+
+   answer: a — MCP server  
+   explanation: In the Model Context Protocol (MCP), the MCP Server exposes tools, resources, and prompts to an AI application (MCP Client).

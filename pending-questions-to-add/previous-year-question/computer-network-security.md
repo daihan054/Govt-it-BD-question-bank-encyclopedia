@@ -1,20 +1,22 @@
 <!-- TOC START -->
-**Table of Contents** — 6 subtopics · 18 questions
+**Table of Contents** — 7 subtopics · 25 questions
 
 MCQ **previous-year questions** for **Computer Network Security**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
-- [Cryptography (7)](#cryptography-7)
+- [Cryptography (9)](#cryptography-9)
+- [Security Principles (CIA Triad) (6)](#security-principles-cia-triad-6)
 - [Malware & Security Threats (4)](#malware--security-threats-4)
-- [Security Principles (CIA Triad) (3)](#security-principles-cia-triad-3)
 - [Security Protocols (2)](#security-protocols-2)
+- [Security Devices & Firewalls (2)](#security-devices--firewalls-2)
 - [Cyber Ethics & Cyber Law (1)](#cyber-ethics--cyber-law-1)
-- [Security Devices & Firewalls (1)](#security-devices--firewalls-1)
+- [Cyber Attacks & Threats (1)](#cyber-attacks--threats-1)
 
 <!-- TOC END -->
 
 ---
 
-## Cryptography (7)
+## Cryptography (9)
+
 
 
 1. **Which one of the following is false for cryptography?** *[Senior Officer (IT) 2021 nipu bhai mcq 478]*  
@@ -93,7 +95,84 @@ MCQ **previous-year questions** for **Computer Network Security**, transcribed f
    answer: c — 46, 34, 42, 23, 52, 33  
    explanation: Explanation Here linear probing is used with the hash function h(k)=k mod 10. Let's analyze all the options carefully: | Key | A | B | C | D | |---|---|---|---|---| | 0 | | | | | | 1 | | | | | | 2 | 42 | 42 | 42 | 42 | | 3 | 52 | 23 | 23 | 33 | | 4 | 34 | 34 | 34 | 23 | | 5 | 23 | 52 | 52 | 34 | | 6 | 46 | 33 | 46 | 46 | | 7 | 33 | 46 | 33 | 52 | | 8 | | | | | | 9 | | | | | After analyzing all the options (c) is the correct possible order in which the key values could have been inserted in the table (a) doesn’t create the hash table as the element 52 appears before 23 in this sequence. (b) doesn't create the hash table as the element 33 appears before 46 in this sequence. (c) create the hash table as the element 42, 23 and 34 appear before 52 and 33, and 46 appears before 33. (d) doesn't create the hash table as element 33 appears before 23 in this sequence.
 
+8. **Which technique is commonly used to protect stored passwords against offline guessing attacks?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 785]*  
+   (a) Store passwords in plaintext  
+   (b) Use reversible encryption alone  
+   (c) Use a unique salt and a password-hashing  
+   (d) None
+
+   answer: c — Use a unique salt and a password-hashing  
+   explanation: A unique salt adds a random string of characters to the plaintext password before it is hashed. This ensures that even if two users share the same password, they will have completely different hashes. This technique specifically protects against offline guessing attacks, dictionary attacks, and precomputed rainbow table attacks. Passwords should be stored using a strong, salted password-hashing algorithm, such as Argon2id, bcrypt, or scrypt, with a unique salt for each password. This makes offline guessing attacks more difficult.
+
+9. **Which algorithm is a cryptographic hash function?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 786]*  
+   (a) AES  
+   (b) RSA  
+   (c) SHA-256  
+   (d) Diffie-Hellman
+
+   answer: c — SHA-256  
+   explanation: SHA-256 (Secure Hash Algorithm 256-bit) → is a cryptographic hash function that converts any input into a unique, fixed-size 256-bit (32-byte) string, primarily used for data integrity. AES (Advanced Encryption Standard) → is a symmetric encryption algorithm. RSA (Rivest-Shamir-Adleman) → is an asymmetric public-key encryption and digital signature algorithm. Diffie-Hellman → a key exchange protocol, not a hash function.
+
+## Security Principles (CIA Triad) (6)
+
+
+
+1. **What is Two-Factor Authentication?** *[Senior Officer (IT) 2026 nipu bhai mcq 517], [Senior Officer (IT) 2026 nipu bhai mcq 526]*  
+   (a) A security process that requires two different methods of verification  
+   (b) A method of creating two user accounts  
+   (c) A technique used to store two copies of data  
+   (d) A process of using two passwords only
+
+   answer: a — A security process that requires two different methods of verification  
+   explanation: 2FA adds an extra defense layer by requiring two independent factors: knowledge (password), possession (phone/token), or inherence (biometrics).
+
+2. **Which of the following best describes the CIA Triad in information security?** *[Officer (IT) 2026 nipu bhai mcq 526]*  
+   (a) Confidentiality, Integrity, Availability  
+   (b) Confidentiality, Internet, Authentication  
+   (c) Communication, Integrity, Access  
+   (d) Cryptography, Identification, Authorization
+
+   answer: a — Confidentiality, Integrity, Availability  
+   explanation: The CIA Triad stands for Confidentiality, Integrity and Availability - the three goals every security control serves.
+
+3. **Which of the following is the most secure method for remote administration of a Linux server?** *[Officer (IT) 2026 nipu bhai mcq 582]*  
+   (a) Telnet using root account  
+   (b) SSH using password authentication  
+   (c) SSH using key-based authentication  
+   (d) VNC without encryption
+
+   answer: c — SSH using key-based authentication  
+   explanation: SSH with key-based authentication is the most secure of the four: there is no password to guess or phish, and the session is encrypted. Telnet and unencrypted VNC send everything in clear.
+
+4. **A distributed store keeps serving requests on both sides of a network partition. According to the CAP theorem, which property is sacrificed?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 773]*  
+   (a) Partition tolerance  
+   (b) Availability  
+   (c) Latency  
+   (d) Consistency
+
+   answer: d — Consistency  
+   explanation: According to the CAP Theorem, a distributed system must balance three properties: C – Consistency: All nodes see the same latest data. A – Availability: Every request receives a response. P – Partition Tolerance: The system continues operating despite network communication failures. During a network partition, choosing Availability over Consistency means sacrificing Consistency. So, Consistency is sacrificed.
+
+5. **A logged-in user with a "viewer" role receives HTTP 403 on an admin page. Which concept denied access?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 774]*  
+   (a) Authentication  
+   (b) Encryption  
+   (c) Hashing  
+   (d) Authorization
+
+   answer: d — Authorization  
+   explanation: The user is already logged in (authenticated), but the viewer role does not have permission to access the admin page. Therefore, access is denied by Authorization, resulting in HTTP 403 Forbidden. 401 = Authentication problem. 403 = Authorization/permission problem.
+
+6. **Which technology distributes incoming requests across multiple servers?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 788]*  
+   (a) ARP  
+   (b) Load balancing  
+   (c) Subnetting  
+   (d) Encapsulation
+
+   answer: b — Load balancing  
+   explanation: Load balancing distributes incoming requests across multiple servers to improve performance, reliability, and availability. Suppose a website runs on three servers. Instead of sending all requests to one server, the load balancer distributes them among available servers.
+
 ## Malware & Security Threats (4)
+
 
 
 1. **Which of the following is not a malware?** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 509], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 525]*  
@@ -132,37 +211,8 @@ MCQ **previous-year questions** for **Computer Network Security**, transcribed f
    answer: b — Verify that the software is from a trusted source.  
    explanation: Before installing anything on a bank computer, confirm it comes from a trusted, verified source - that is what keeps trojaned installers out. Disabling the firewall or antivirus only widens the hole.
 
-## Security Principles (CIA Triad) (3)
-
-
-1. **What is Two-Factor Authentication?** *[Senior Officer (IT) 2026 nipu bhai mcq 517], [Senior Officer (IT) 2026 nipu bhai mcq 526]*  
-   (a) A security process that requires two different methods of verification  
-   (b) A method of creating two user accounts  
-   (c) A technique used to store two copies of data  
-   (d) A process of using two passwords only
-
-   answer: a — A security process that requires two different methods of verification  
-   explanation: 2FA adds an extra defense layer by requiring two independent factors: knowledge (password), possession (phone/token), or inherence (biometrics).
-
-2. **Which of the following best describes the CIA Triad in information security?** *[Officer (IT) 2026 nipu bhai mcq 526]*  
-   (a) Confidentiality, Integrity, Availability  
-   (b) Confidentiality, Internet, Authentication  
-   (c) Communication, Integrity, Access  
-   (d) Cryptography, Identification, Authorization
-
-   answer: a — Confidentiality, Integrity, Availability  
-   explanation: The CIA Triad stands for Confidentiality, Integrity and Availability - the three goals every security control serves.
-
-3. **Which of the following is the most secure method for remote administration of a Linux server?** *[Officer (IT) 2026 nipu bhai mcq 582]*  
-   (a) Telnet using root account  
-   (b) SSH using password authentication  
-   (c) SSH using key-based authentication  
-   (d) VNC without encryption
-
-   answer: c — SSH using key-based authentication  
-   explanation: SSH with key-based authentication is the most secure of the four: there is no password to guess or phish, and the session is encrypted. Telnet and unencrypted VNC send everything in clear.
-
 ## Security Protocols (2)
+
 
 
 1. **Which of the following statements is false for SSL?** *[Senior Officer (IT) 2021 nipu bhai mcq 479]*  
@@ -183,7 +233,30 @@ MCQ **previous-year questions** for **Computer Network Security**, transcribed f
    answer: b — SMTP  
    explanation: SMTP as originally defined sends mail in clear text with no encryption or authentication, so it is the weakest of the four. SFTP, SSL and HTTPS all encrypt what they carry.
 
+## Security Devices & Firewalls (2)
+
+
+
+1. **What is Firewall?** *[Senior Officer (IT) 2026 nipu bhai mcq 526]*  
+   (a) A device used for printing documents  
+   (b) A network security system that filters network traffic  
+   (c) A software used for creating presentations  
+   (d) A device used for storing data
+
+   answer: b — A network security system that filters network traffic  
+   explanation: A firewall is a network security system that inspects traffic and filters it against a rule set, allowing what is permitted and dropping the rest.
+
+2. **Which of the below-mentioned tool is used for Wi-Fi hacking?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 787]*  
+   (a) Wireshark  
+   (b) Nessus  
+   (c) Aircrack-ng  
+   (d) Snort
+
+   answer: c — Aircrack-ng  
+   explanation: Aircrack-ng is a suite of tools used to assess Wi-Fi network security. It can analyze wireless traffic and test the security of supported Wi-Fi encryption mechanisms. | Tool | Primary purpose | |---|---| | Wireshark | Capturing and analyzing network packets | | Nessus | Vulnerability scanning | | Aircrack-ng | Wireless network security testing and Wi-Fi key auditing | | Snort | Network Intrusion Detection and Prevention (IDS/IPS) |
+
 ## Cyber Ethics & Cyber Law (1)
+
 
 
 1. **Which of the following describes investigating moral conduct concerning the digital media landscape?** *[Combined Bank Officer (IT) 2024 nipu bhai mcq 525]*  
@@ -195,14 +268,13 @@ MCQ **previous-year questions** for **Computer Network Security**, transcribed f
    answer: c — Cyber ethics  
    explanation: Cyber ethics studies right and wrong conduct in the digital world. Cyber law is the legislation, cyber safety is personal protection and cyber security is the technical defence.
 
-## Security Devices & Firewalls (1)
+## Cyber Attacks & Threats (1)
 
+1. **Which attack tricks a browser into sending an authenticated request?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 786]*  
+   (a) XSS  
+   (b) CSRF  
+   (c) DDoS  
+   (d) Brute force
 
-1. **What is Firewall?** *[Senior Officer (IT) 2026 nipu bhai mcq 526]*  
-   (a) A device used for printing documents  
-   (b) A network security system that filters network traffic  
-   (c) A software used for creating presentations  
-   (d) A device used for storing data
-
-   answer: b — A network security system that filters network traffic  
-   explanation: A firewall is a network security system that inspects traffic and filters it against a rule set, allowing what is permitted and dropping the rest.
+   answer: b — CSRF  
+   explanation: CSRF (Cross-Site Request Forgery) tricks a user's browser into sending an unwanted, authenticated request to a website where the user is already logged in.

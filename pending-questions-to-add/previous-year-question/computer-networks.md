@@ -1,19 +1,19 @@
 <!-- TOC START -->
-**Table of Contents** — 14 subtopics · 89 questions
+**Table of Contents** — 14 subtopics · 106 questions
 
 MCQ **previous-year questions** for **Computer Networks**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
-- [Application Layer Protocols (22)](#application-layer-protocols-22)
-- [OSI & TCP-IP Model (19)](#osi--tcp-ip-model-19)
-- [Network Devices & Configuration (14)](#network-devices--configuration-14)
-- [Subnetting & IP Addressing (10)](#subnetting--ip-addressing-10)
+- [Application Layer Protocols (24)](#application-layer-protocols-24)
+- [OSI & TCP-IP Model (23)](#osi--tcp-ip-model-23)
+- [Network Devices & Configuration (16)](#network-devices--configuration-16)
+- [Subnetting & IP Addressing (13)](#subnetting--ip-addressing-13)
+- [Network Types & Topology (6)](#network-types--topology-6)
 - [Networking Fundamentals & Terminology (4)](#networking-fundamentals--terminology-4)
-- [Network Types & Topology (4)](#network-types--topology-4)
 - [Multiplexing & Data Rate (4)](#multiplexing--data-rate-4)
-- [Physical Layer & Transmission Media (3)](#physical-layer--transmission-media-3)
-- [Routing Protocols (2)](#routing-protocols-2)
+- [Physical Layer & Transmission Media (4)](#physical-layer--transmission-media-4)
+- [Routing Protocols (4)](#routing-protocols-4)
+- [LAN Technologies & Media Access (3)](#lan-technologies--media-access-3)
 - [IPv6 Addressing (2)](#ipv6-addressing-2)
-- [LAN Technologies & Media Access (2)](#lan-technologies--media-access-2)
 - [Switching Techniques (1)](#switching-techniques-1)
 - [Wireless & Mobile Communication (1)](#wireless--mobile-communication-1)
 - [Error Detection & Correction (1)](#error-detection--correction-1)
@@ -22,7 +22,8 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
 
 ---
 
-## Application Layer Protocols (22)
+## Application Layer Protocols (24)
+
 
 
 
@@ -224,7 +225,26 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    answer: a — GET  
    explanation: HTTP GET method is commonly used to retrieve (fetch) a resource or data from a server. GET → Retrieve data. POST → Submit or create data. DELETE → Delete a resource. PATCH → Partially update a resource.
 
-## OSI & TCP-IP Model (19)
+23. **Which protocol is used by network management applications to query and collect monitoring data from routers, switches, and servers?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 784]*  
+   (a) SMTP  
+   (b) SNMP  
+   (c) NTP  
+   (d) TFTP
+
+   answer: b — SNMP  
+   explanation: SNMP is an application-layer protocol used to monitor, manage, and collect information from network devices such as routers, switches, servers, printers, firewalls, and load balancers. SNMP usages default response port UDP 161. So, SNMP is used to monitor network.
+
+24. **When using the command tcpdump -i eth0 -n "tcp port 80 and host 192.168.1.100" on a Linux server, what packet stream is captured?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 785]*  
+   (a) All UDP and TCP traffic originating from host 192.168.1.100  
+   (b) Only HTTP (TCP port 80) traffic involving host 192.168.1.100 on interface eth0, with IP resolution disabled  
+   (c) ICMP and TCP port 80 broadcast frames targeting interface eth0.  
+   (d) All traffic from 192.168.1.100 except port 80 HTTP requests.
+
+   answer: b — Only HTTP (TCP port 80) traffic involving host 192.168.1.100 on interface eth0, with IP resolution disabled  
+   explanation: ▪ -i eth0: Captures packets on the eth0 network interface. ▪ -n: Disables address and port name resolution, displaying numeric values. ▪ tcp port 80: Matches TCP packets with source or destination port 80. ▪ host 192.168.1.100: Matches packets to or from the specified host. Therefore, the command captures TCP port 80 traffic involving 192.168.1.100 on interface eth0, without resolving IP addresses to hostnames.
+
+## OSI & TCP-IP Model (23)
+
 
 
 
@@ -399,7 +419,44 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    answer: c — Network layer  
    explanation: Network Layer of the OSI model is responsible for routing packets between different networks. Its main functions include: ▪ Routing: Determines the best path for data transmission between networks. ▪ Logical addressing: Uses IP addresses to identify source and destination devices. ▪ Packet forwarding: Forwards packets toward their destination.
 
-## Network Devices & Configuration (14)
+20. **In an LLM, a token is:** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 775]*  
+   (a) A password for API access  
+   (b) A unit of text the model processes  
+   (c) A neural network layer  
+   (d) A GPU instruction
+
+   answer: b — A unit of text the model processes  
+   explanation: A token is a small unit of text processed by a Large Language Model (LLM).
+
+21. **Which protocol operates at the Application Layer to provide automatic dynamic IP address configuration to host devices?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 782]*  
+   (a) ARP  
+   (b) DHCP  
+   (c) ICMP  
+   (d) IGMP
+
+   answer: b — DHCP  
+   explanation: ARP (Address Resolution Protocol): Maps IP addresses to physical MAC addresses at the Data Link Layer on a local area network (LAN). DHCP (Dynamic Host Configuration Protocol): Automatically assigns dynamic IP addresses to devices at the Application Layer. ICMP (Internet Control Message Protocol): Used for network diagnostics and error reporting (such as ping) at the Network Layer. IGMP (Internet Group Management Protocol): Manages IP multicast group memberships at the Network Layer.
+
+22. **What is the fundamental difference between TCP and UDP headers in terms of header size and fields?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 784]*  
+   (a) TCP header is bytes, UDP header is 20 bytes.  
+   (b) TCP header minimum size is 20 bytes; UDP header fixed size is 8 bytes.  
+   (c) TCP header lacks port numbers, UDP header includes sequence numbers.  
+   (d) Both TCP and UDP headers are fixed at 12 bytes with mandatory options.
+
+   answer: b — TCP header minimum size is 20 bytes; UDP header fixed size is 8 bytes.  
+   explanation: TCP: Uses sequence numbers, acknowledgment numbers, flags, and other fields to provide reliable, ordered data delivery. Its header is at least 20 bytes and can grow to 60 bytes with options. UDP: Has only four 2-byte fields: source port, destination port, length, and checksum. Therefore, its header is always 8 bytes.
+
+23. **What is the main purpose of ICMP-** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 788]*  
+   (a) File transfer  
+   (b) Hostname resolution  
+   (c) Network error reporting and diagnostic messaging  
+   (d) Dynamic IP address allocation
+
+   answer: c — Network error reporting and diagnostic messaging  
+   explanation: ICMP (Internet Control Message Protocol) used for network diagnostics and error reporting (such as ping) at the Network Layer.
+
+## Network Devices & Configuration (16)
+
 
 
 
@@ -546,7 +603,26 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    answer: c — Router  
    explanation: দুটি আলাদা network: 192.168.10.0/24 192.168.20.0/24 এক network থেকে অন্য network-এ packet পাঠাতে Router প্রয়োজন।
 
-## Subnetting & IP Addressing (10)
+15. **In telecommunications, what does BGP stand for?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 783]*  
+   (a) Basic Gateway Protocol  
+   (b) Border Gateway Protocol  
+   (c) Broadband Gateway Path  
+   (d) Binary Grouping Protocol
+
+   answer: b — Border Gateway Protocol  
+   explanation: BGP (Border Gateway Protocol) is the protocol responsible for routing data between different networks on the Internet. Think of BGP as the postal service of the Internet—just as the postal service decides the best route to deliver mail, it determines the most efficient path for data to travel across the web. It’s the protocol that enables different networks, or Autonomous Systems (AS), to communicate and share routing information, ensuring that data packets reach their intended destination.
+
+16. **Which device supplies power and data through a single Ethernet cable?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 790]*  
+   (a) UPS  
+   (b) PoE switch  
+   (c) Modem only  
+   (d) Patch panel
+
+   answer: b — PoE switch  
+   explanation: A Power over Ethernet (PoE) switch sends both electrical power and network data simultaneously through a single Ethernet cable to powered devices like IP cameras, VoIP phones, and wireless access points.
+
+## Subnetting & IP Addressing (13)
+
 
 
 
@@ -640,47 +716,35 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    answer: b — nslookup  
    explanation: nslookup google.com এটি DNS server-কে query করে domain-এর IP address জানতে পারে। \*\*Example:\*\* google.com → IP address
 
-## Networking Fundamentals & Terminology (4)
+11. **How many usable host addresses are there in a /26 IPv4 subnet?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 772]*  
+   (a) 30  
+   (b) 64  
+   (c) 126  
+   (d) 62
 
+   answer: d — 62  
+   explanation: IPv4 subnet = /26 Number of host bits, 32 − 26 = 6 Usable hosts = $2^{\text{host bits}} - 2 = 2^6 - 2 = 62$
 
+12. **The network address of host 172.16.45.200/20 is —** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 772]*  
+   (a) 172.16.40.0  
+   (b) 172.16.32.0  
+   (c) 172.16.45.0  
+   (d) 172.16.0.0
 
-1. **In a network, the response and transit time is used to assess —** *[Combined Bank Officer (IT) 2024 nipu bhai mcq 482]*  
-   (a) Reliability  
-   (b) Longevity  
-   (c) Performance  
-   (d) Security
+   answer: b — 172.16.32.0  
+   explanation: IP address = 172.16.45.200 CIDR = /20 subnet mask: /20=255.255.240.0 block size: 256−240=16 The third octet ranges are: 0–15, 16–31, 32–47, 48–63 Since 45 falls between 32 and 47, so the network address is: 172.16.32.0
 
-   answer: c — Performance  
-   explanation: Response time and transit time are measures of how quickly the network does its work, so they assess performance. Reliability is about failure and recovery, and security is about protecting the data.
+13. **In Linux system administration, which file contains the local host-to-IP address static mappings?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 784]*  
+   (a) /etc/resolv.conf  
+   (b) /etc/hosts  
+   (c) /etc/network/interfaces  
+   (d) /etc/nsswitch.conf
 
-2. **Congestion control occur in which layer** *[BPSC Assistant Network Engineer 2019 nipu bhai mcq 485]*  
-   (a) Physical  
-   (b) data link  
-   (c) Network  
-   (d) Transport
+   answer: b — /etc/hosts  
+   explanation: /etc/hosts → file stores static mappings between IP addresses and hostnames on a Linux system. The system checks this file before querying any external DNS server. /etc/resolv.conf → Lists the IP addresses of the DNS servers your system uses to look up external domains. /etc/network/interfaces — Configures network interfaces on systems that use this file. /etc/nsswitch.conf — Defines the order in which the system checks sources for information, such as hostname resolution.
 
-   answer: d — Transport  
-   explanation: Congestion control is handled at the transport layer, where TCP watches for loss and shrinks its sending window. The network layer only forwards packets.
+## Network Types & Topology (6)
 
-3. **What are computer crimes conducted using the Internet called?** *[Senior Officer (IT) 2026 nipu bhai mcq 526]*  
-   (a) Cyber Crimes  
-   (b) Computer Hardware Crimes  
-   (c) Software Errors  
-   (d) Network Maintenance
-
-   answer: a — Cyber Crimes  
-   explanation: Crimes committed over the internet are called cyber crimes - fraud, hacking, identity theft and the rest.
-
-4. **For a memory system, the cycle time is** *[nipu bhai mcq 750]*  
-   (a) Same as the access time  
-   (b) Longer than the access time  
-   (c) Shorter than the access time  
-   (d) multiple of the access time
-
-   answer: b — Longer than the access time  
-   explanation: For Memory Access Cycle time=Latency time + Transfer Time Latency time is overhead of finding the right memory location and preparing to access it Transfer Time = Time required to transfer the data. Hence cycle time is longer than access time .
-
-## Network Types & Topology (4)
 
 
 
@@ -720,7 +784,67 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    answer: c — 45  
    explanation: Links = n(n−1)/2 = 10(9)/2 = 45
 
+5. **An enterprise network experiences high jitter and packet drops on VoIP calls over a WAN link. Which Quality of Service (QoS) mechanism should be deployed so prioritize voice traffic into a strict priority queue?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 783]*  
+   (a) Weighted Random Early Detection (WRED)  
+   (b) Low Latency Queuing (LLQ)  
+   (c) Class-Based Weighted Fair Queuing (CBWFQ) without priority  
+   (d) Traffic Shaping with Leaky Bucket
+
+   answer: b — Low Latency Queuing (LLQ)  
+   explanation: The question is asking which QoS mechanism should be used for VoIP (Voice over IP) calls to assign voice traffic the highest priority and place it in a Strict Priority Queue. Enterprise Network: A network used by an organization or company. WAN Link: A network connection between geographically separated offices. VoIP Calls: Voice calls made over an IP network, such as the internet. High Jitter: Variations in the time intervals between packets arriving at their destination. Packet Drops: The loss of packets during network transmission. QoS (Quality of Service): A set of techniques used to manage network traffic and prioritize important traffic. Strict Priority Queue: A queue that allows high-priority packets to be transmitted before packets in lower-priority queues. \*\*Weighted Random Early Detection (WRED):\*\* Drops packets selectively before a queue becomes full to help prevent congestion. It does not provide a strict priority queue for voice traffic. \*\*Low Latency Queuing (LLQ):\*\* Provides a strict priority queue for delay-sensitive traffic, such as VoIP. It reduces delay and jitter, making it the best choice. \*\*Class-Based Weighted Fair Queuing (CBWFQ) without priority:\*\* Allocates bandwidth to different traffic classes but does not provide a strict priority queue without the LLQ priority feature. \*\*Traffic Shaping with Leaky Bucket:\*\* Smooths traffic by controlling its transmission rate, helping manage congestion. However, it does not directly prioritize voice traffic in a strict priority queue. \*\*So, option (b) is correct.\*\*
+
+6. **Which network topology connects all nodes to a central device (such as a switch or hub), where a single cable failure affects only that node?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 783]*  
+   (a) Bus Topology  
+   (b) Ring Topology  
+   (c) Star Topology  
+   (d) Mesh Topology
+
+   answer: c — Star Topology  
+   explanation: Star Topology connects all nodes to a central device (such as a switch or hub), where a single cable failure affects only that node in the other hand all nodes share a single central backbone cable in bus topology. If that main cable breaks, the entire network fails.
+
+## Networking Fundamentals & Terminology (4)
+
+
+
+
+1. **In a network, the response and transit time is used to assess —** *[Combined Bank Officer (IT) 2024 nipu bhai mcq 482]*  
+   (a) Reliability  
+   (b) Longevity  
+   (c) Performance  
+   (d) Security
+
+   answer: c — Performance  
+   explanation: Response time and transit time are measures of how quickly the network does its work, so they assess performance. Reliability is about failure and recovery, and security is about protecting the data.
+
+2. **Congestion control occur in which layer** *[BPSC Assistant Network Engineer 2019 nipu bhai mcq 485]*  
+   (a) Physical  
+   (b) data link  
+   (c) Network  
+   (d) Transport
+
+   answer: d — Transport  
+   explanation: Congestion control is handled at the transport layer, where TCP watches for loss and shrinks its sending window. The network layer only forwards packets.
+
+3. **What are computer crimes conducted using the Internet called?** *[Senior Officer (IT) 2026 nipu bhai mcq 526]*  
+   (a) Cyber Crimes  
+   (b) Computer Hardware Crimes  
+   (c) Software Errors  
+   (d) Network Maintenance
+
+   answer: a — Cyber Crimes  
+   explanation: Crimes committed over the internet are called cyber crimes - fraud, hacking, identity theft and the rest.
+
+4. **For a memory system, the cycle time is** *[nipu bhai mcq 750]*  
+   (a) Same as the access time  
+   (b) Longer than the access time  
+   (c) Shorter than the access time  
+   (d) multiple of the access time
+
+   answer: b — Longer than the access time  
+   explanation: For Memory Access Cycle time=Latency time + Transfer Time Latency time is overhead of finding the right memory location and preparing to access it Transfer Time = Time required to transfer the data. Hence cycle time is longer than access time .
+
 ## Multiplexing & Data Rate (4)
+
 
 
 
@@ -760,7 +884,8 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    answer: c — Half-duplex  
    explanation: | Mode | Communication | |---|---| | Simplex | One direction only | | Half-duplex | Both directions, one at a time | | Full-duplex | Both directions simultaneously | Example of half-duplex: Walkie-talkie.
 
-## Physical Layer & Transmission Media (3)
+## Physical Layer & Transmission Media (4)
+
 
 
 
@@ -791,7 +916,17 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    answer: b — UTP  
    explanation: UTP = Unshielded Twisted Pair; It is widely used in Ethernet LANs. UTP → Unshielded Twisted Pair STP → Shielded Twisted Pair The twisting helps reduce electromagnetic interference and crosstalk.
 
-## Routing Protocols (2)
+4. **What is the minimum segment length for a 1000BASE-T Ethernet connection using standard Category 6 (Cat6) twisted-pair copper cable?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 784]*  
+   (a) 50 meters  
+   (b) 100 meters  
+   (c) 185 meters  
+   (d) 500 meters
+
+   answer: b — 100 meters  
+   explanation: In 10/100/1000BASE-T applications, the maximum cable distance of a Cat 6 cable is 100 meters or 328 feet.
+
+## Routing Protocols (4)
+
 
 
 
@@ -813,29 +948,26 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    answer: d — Transport  
    explanation: Congestion Control is primarily handled at the Network Layer (Layer 3). - It ensures that the network does not become overloaded by controlling packet entry and routing. - Example: Routing protocols like OSPF, BGP can help in managing traffic and avoiding congestion.
 
-## IPv6 Addressing (2)
+3. **Which routing algorithm is associated with RIP?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 787]*  
+   (a) Link-state  
+   (b) Distance-vector  
+   (c) Path-vector  
+   (d) Flooding only
 
+   answer: b — Distance-vector  
+   explanation: Routing Information Protocol (RIP) is associated with the \*\*distance-vector routing algorithm\*\*, specifically using the \*\*Bellman–Ford algorithm\*\* to calculate the shortest paths in a network. RIP → Distance vector OSPF → Link-state BGP → Path-vector
 
+4. **Which routing protocol uses link-state information?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 789]*  
+   (a) RIP  
+   (b) OSPF  
+   (c) ARP  
+   (d) DHCP
 
-1. **একটি IPV6 address এর দৈর্ঘ্য কত?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 483]*  
-   (a) 32 bits  
-   (b) 128 bits  
-   (c) 64 bits  
-   (d) 256 bits
+   answer: b — OSPF  
+   explanation: OSPF (Open Shortest Path First) is a link-state protocol that finds the shortest path using the Dijkstra algorithm.
 
-   answer: b — 128 bits  
-   explanation: An IPv6 address is 128 bits long, written as eight groups of four hexadecimal digits. IPv4 addresses are 32 bits.
+## LAN Technologies & Media Access (3)
 
-2. **How long is an IPv6 address?** *[BPSC Assistant Maintenance Engineer 2022 nipu bhai mcq 486]*  
-   (a) 32 bits  
-   (b) 128 bits  
-   (c) 64 bits  
-   (d) 132 bits
-
-   answer: b — 128 bits  
-   explanation: An IPv6 address is 128 bits long, written as eight groups of four hexadecimal digits. IPv4 uses 32 bits.
-
-## LAN Technologies & Media Access (2)
 
 1. **Consider the following network:** *[nipu bhai mcq 758]*  
    ```
@@ -867,7 +999,40 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    answer: c — Access is controlled by possession of the token  
    explanation: In token-passing networks, a special frame called a token circulates. A station must possess the token before transmitting.
 
+3. **Why are Ethernet pairs twisted?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 790]*  
+   (a) Reduce cable weight  
+   (b) Reduce interference and crosstalk  
+   (c) Increase voltage  
+   (d) Store signals
+
+   answer: b — Reduce interference and crosstalk  
+   explanation: Twisting Ethernet cable pairs helps reduce electromagnetic interference (EMI) and crosstalk between adjacent wire pairs, improving signal quality and reliable data transmission.
+
+## IPv6 Addressing (2)
+
+
+
+
+1. **একটি IPV6 address এর দৈর্ঘ্য কত?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 483]*  
+   (a) 32 bits  
+   (b) 128 bits  
+   (c) 64 bits  
+   (d) 256 bits
+
+   answer: b — 128 bits  
+   explanation: An IPv6 address is 128 bits long, written as eight groups of four hexadecimal digits. IPv4 addresses are 32 bits.
+
+2. **How long is an IPv6 address?** *[BPSC Assistant Maintenance Engineer 2022 nipu bhai mcq 486]*  
+   (a) 32 bits  
+   (b) 128 bits  
+   (c) 64 bits  
+   (d) 132 bits
+
+   answer: b — 128 bits  
+   explanation: An IPv6 address is 128 bits long, written as eight groups of four hexadecimal digits. IPv4 uses 32 bits.
+
 ## Switching Techniques (1)
+
 
 
 
@@ -884,6 +1049,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
 
 
 
+
 1. **The type of internet connection might be compared to regular telephone call, in a term of its duration:** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 486]*  
    (a) Baseband  
    (b) Broadband  
@@ -894,6 +1060,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    explanation: A dial-up connection is like an ordinary telephone call: you connect for the length of the session and hang up afterwards, and the line is busy while you are on it. Baseband and broadband describe signalling, not duration.
 
 ## Error Detection & Correction (1)
+
 
 1. **A sender uses CRC for error detection. Which statement is correct?** *[nipu bhai mcq 758]*  
    (a) CRC can always correct any number of errors  

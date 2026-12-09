@@ -1,16 +1,18 @@
 <!-- TOC START -->
-**Table of Contents** — 2 subtopics · 12 questions
+**Table of Contents** — 3 subtopics · 14 questions
 
 MCQ **previous-year questions** for **C Programming**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
 - [Storage Classes & Scope (10)](#storage-classes--scope-10)
-- [Pointers & Memory Allocation (2)](#pointers--memory-allocation-2)
+- [Pointers & Memory Allocation (3)](#pointers--memory-allocation-3)
+- [Data Types & Variables (1)](#data-types--variables-1)
 
 <!-- TOC END -->
 
 ---
 
 ## Storage Classes & Scope (10)
+
 
 
 
@@ -104,7 +106,8 @@ MCQ **previous-year questions** for **C Programming**, transcribed from the Nipu
    answer: b — CPU register  
    explanation: CPU registers are the fastest because they are built directly inside the CPU core, allowing the processor to access data almost instantaneously. The complete speed hierarchy from fastest to slowest is exactly as follows: Registers > L1 Cache > L2 Cache > L3 Cache > RAM (Main Memory) > Secondary Storage (Hard disk/SSD).
 
-## Pointers & Memory Allocation (2)
+## Pointers & Memory Allocation (3)
+
 
 
 1. **Which of the following statements is correct?** *[nipu bhai mcq 746]*  
@@ -124,3 +127,23 @@ MCQ **previous-year questions** for **C Programming**, transcribed from the Nipu
 
    answer: d — class data members are private by default while that of structure are public by default.  
    explanation: The only real difference between a class and a struct in C++ is the default access: members of a class are private by default, while members of a struct are public by default. Both can have member functions and both can be pointed to.
+
+3. **Which C function releases dynamically allocated memory?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 776]*  
+   (a) malloc()  
+   (b) calloc()  
+   (c) realloc()  
+   (d) free()
+
+   answer: d — free()  
+   explanation: free(): Releases dynamically allocated memory. malloc(): Allocates a block of memory dynamically. calloc(): Allocates memory for multiple elements and initializes it to zero. realloc(): Changes the size of a previously allocated memory block.
+
+## Data Types & Variables (1)
+
+1. **Which one of the following policies was formulated by the European Union?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 781]*  
+   (a) The New Deal  
+   (b) The Belt and Road Initia  
+   (c) The Marshall Plan  
+   (d) The Green Deal
+
+   answer: d — The Green Deal  
+   explanation: The European Green Deal is the EU's policy package for cutting net greenhouse gas emissions to zero by 2050. The New Deal was American, the Marshall Plan was American aid to Europe, and the Belt and Road Initiative is China's.

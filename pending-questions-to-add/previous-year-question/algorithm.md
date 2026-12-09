@@ -1,38 +1,18 @@
 <!-- TOC START -->
-**Table of Contents** — 3 subtopics · 5 questions
+**Table of Contents** — 3 subtopics · 7 questions
 
 MCQ **previous-year questions** for **Algorithm**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
+- [Complexity & Analysis (3)](#complexity--analysis-3)
 - [Sorting Algorithms (2)](#sorting-algorithms-2)
-- [Complexity & Analysis (2)](#complexity--analysis-2)
-- [Dynamic Programming & Greedy (1)](#dynamic-programming--greedy-1)
+- [Dynamic Programming & Greedy (2)](#dynamic-programming--greedy-2)
 
 <!-- TOC END -->
 
 ---
 
-## Sorting Algorithms (2)
+## Complexity & Analysis (3)
 
-
-1. **Linked lists are not suitable to for the implementation of?** *[nipu bhai mcq 731]*  
-   (a) Insertion sort  
-   (b) Radix sort  
-   (c) Polynomial manipulation  
-   (d) Binary search
-
-   answer: d — Binary search  
-   explanation: It cannot be implemented using linked lists.
-
-2. **Which sorting algorithm is a comparison-based sort and typically uses a divide-and-conquer approach?** *[nipu bhai mcq 735]*  
-   (a) Bubble Sort  
-   (b) Selection Sort  
-   (c) Insertion Sort  
-   (d) Quick Sort
-
-   answer: d — Quick Sort  
-   explanation: Quick Sort, like Merge Sort, is a divide-and-conquer algorithm.
-
-## Complexity & Analysis (2)
 
 
 1. **Which one in the following is false?** *[nipu bhai mcq 735]*  
@@ -53,7 +33,39 @@ MCQ **previous-year questions** for **Algorithm**, transcribed from the Nipu bha
    answer: d — All of the above  
    explanation: 23. Consider the following statements about sorting algorithms: 1. Merge Sort has O(n log n) worst-case time complexity. 2. Standard Quick Sort can have O(n²) worst-case time complexity.
 
-## Dynamic Programming & Greedy (1)
+3. **Which sorting algorithm has an average time complexity of O(nlog n)?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 776]*  
+   (a) Bubble sort  
+   (b) Selection sort  
+   (c) Merge sort  
+   (d) Linear search
+
+   answer: c — Merge sort  
+   explanation: Merge Sort: Average time complexity = O(nlogn) Bubble Sort: Average time complexity = O(n²) Selection Sort: Average time complexity = O(n²) Linear Search: Average time complexity = O(n)
+
+## Sorting Algorithms (2)
+
+
+
+1. **Linked lists are not suitable to for the implementation of?** *[nipu bhai mcq 731]*  
+   (a) Insertion sort  
+   (b) Radix sort  
+   (c) Polynomial manipulation  
+   (d) Binary search
+
+   answer: d — Binary search  
+   explanation: It cannot be implemented using linked lists.
+
+2. **Which sorting algorithm is a comparison-based sort and typically uses a divide-and-conquer approach?** *[nipu bhai mcq 735]*  
+   (a) Bubble Sort  
+   (b) Selection Sort  
+   (c) Insertion Sort  
+   (d) Quick Sort
+
+   answer: d — Quick Sort  
+   explanation: Quick Sort, like Merge Sort, is a divide-and-conquer algorithm.
+
+## Dynamic Programming & Greedy (2)
+
 
 1. **For coin denominations (1, 3, 4) and a target of 6, which statement is correct?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 770]*  
    (a) The greedy method and the optimal solution both use 2 coins  
@@ -63,3 +75,12 @@ MCQ **previous-year questions** for **Algorithm**, transcribed from the Nipu bha
 
    answer: b — The greedy method uses 3 coins, but the optimal solution uses 2 coins  
    explanation: Given, Coin denominations = 1, 3, 4 Target = 6 Step 1: Greedy Method Choose the largest coin first: 4 → Remaining = 2 1 → Remaining = 1 1 → Remaining = 0 Total = 3 coins (4 + 1 + 1) Step 2: Optimal Solution Choose: 3 + 3 = 63 + 3 = 6 Total = 2 coins So, correct option is (b) the greedy method uses 3 coins, but the optimal solution uses 2 coins. Greedy algorithms do not always produce the optimal solution.
+
+2. **Which algorithmic technique is commonly used to solve the 0/1 Knapsack problem optimally when the capacity is a manageable integer?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 777]*  
+   (a) Greedy selection by value-to-weight ratio  
+   (b) Dynamic programming  
+   (c) Depth-first search without pruning  
+   (d) Binary search
+
+   answer: b — Dynamic programming  
+   explanation: Dynamic Programming is commonly used to solve the 0/1 Knapsack problem optimally when the capacity is a manageable integer. Fractional Knapsack: Greedy Algorithm. Longest Common Subsequence (LCS): Dynamic Programming. Binary Search: Divide and Conquer.

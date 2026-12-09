@@ -1,20 +1,21 @@
 <!-- TOC START -->
-**Table of Contents** — 6 subtopics · 19 questions
+**Table of Contents** — 6 subtopics · 33 questions
 
 MCQ **previous-year questions** for **Data Structure**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
-- [Tree & Binary Search Tree (6)](#tree--binary-search-tree-6)
-- [Stack & Queue (5)](#stack--queue-5)
+- [Tree & Binary Search Tree (8)](#tree--binary-search-tree-8)
+- [Stack & Queue (8)](#stack--queue-8)
+- [Graphs & Graph Theory (8)](#graphs--graph-theory-8)
+- [Priority Queue & Heap (4)](#priority-queue--heap-4)
 - [Linked List (3)](#linked-list-3)
-- [Priority Queue & Heap (3)](#priority-queue--heap-3)
-- [Graphs & Graph Theory (1)](#graphs--graph-theory-1)
-- [Data Structure Basics (1)](#data-structure-basics-1)
+- [Data Structure Basics (2)](#data-structure-basics-2)
 
 <!-- TOC END -->
 
 ---
 
-## Tree & Binary Search Tree (6)
+## Tree & Binary Search Tree (8)
+
 
 
 
@@ -79,7 +80,26 @@ MCQ **previous-year questions** for **Data Structure**, transcribed from the Nip
    answer: b — 8, 3, 1, 6, 10, 14  
    explanation: Preorder follows: Root → Left → Right = 8, 3, 1, 6, 10, 14 ``` 8 / \ 3 10 / \ \ 1 6 14 ```
 
-## Stack & Queue (5)
+7. **Which traversal of a binary search tree visits keys in ascending order?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 782]*  
+   (a) Preorder  
+   (b) Postorder  
+   (c) Inorder  
+   (d) Level order
+
+   answer: c — Inorder  
+   explanation: Inorder traversal of a Binary Search Tree (BST) visits nodes in the following order: Left → Root → Right (LVR) Since all keys in the left subtree are smaller than the root and all keys in the right subtree are larger, inorder traversal visits the keys in ascending order. ``` 8 / \ 3 10 / \ 1 6 ``` Inorder Traversal: Left → Root → Right 1 → 3 → 6 → 8 → 10
+
+8. **Which algorithm is commonly used for classification?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 786]*  
+   (a) K-means  
+   (b) Decision tree  
+   (c) PCA  
+   (d) Apriori
+
+   answer: b — Decision tree  
+   explanation: Decision tree → A supervised learning algorithm widely used for both classification and regression tasks. It splits data into tree-like branches based on feature conditions to assign predefined class labels. K-means→ An unsupervised learning algorithm used for clustering data into groups based on similarity, not for classifying data into predefined labels. PCA (Principal Component Analysis) → An unsupervised technique used for dimensionality reduction and feature extraction. Apriori → An unsupervised learning algorithm used for association rule mining to find frequent itemsets in transactional datasets.
+
+## Stack & Queue (8)
+
 
 
 
@@ -128,37 +148,111 @@ MCQ **previous-year questions** for **Data Structure**, transcribed from the Nip
    answer: c — Stack works on the principle of LIFO  
    explanation: A stack is last-in-first-out: the item pushed most recently is the first one popped. The other two statements are wrong — ROM is read-only, and the program counter points to the next instruction, not the last one executed.
 
-## Linked List (3)
+6. **What data structure would you mostly likely see in non recursive implementation of a recursive algorithm?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 775]*  
+   (a) Stack  
+   (b) Linked List  
+   (c) Tree  
+   (d) Queue
+
+   answer: a — Stack  
+   explanation: Recursion is implemented by the call stack, so when you rewrite a recursive algorithm without recursion you keep your own explicit stack to remember the pending work — for example in iterative tree traversal or iterative DFS.
+
+7. **Which data structure follows the LIFO principle?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 775]*  
+   (a) Queue  
+   (b) Stack  
+   (c) Linked list  
+   (d) Tree
+
+   answer: a — Queue  
+   explanation: A stack is the Last-In-First-Out structure: the item pushed last is popped first, like a pile of plates. NOTE: the book keys option (a), Queue, but a queue is First-In-First-Out — the correct answer here is Stack.
+
+8. **Which data structure is commonly used in Breadth-First Search (BFS)?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 777]*  
+   (a) Stack  
+   (b) Queue  
+   (c) Heap  
+   (d) Hash table
+
+   answer: b — Queue  
+   explanation: BFS → Queue DFS → Stack
+
+## Graphs & Graph Theory (8)
 
 
-1. **The concatenation of two list can performed in O(1) time. Which of the following variation of linked list can be used?** *[nipu bhai mcq 731]*  
-   (a) Singly linked list  
-   (b) Doubly linked list  
-   (c) Circular doubly linked list  
-   (d) Array implementation of list
 
-   answer: c — Circular doubly linked list  
-   explanation: We can easily concatenate two lists in O (1) time using singly or doubly linked list, provided that we have a pointer to the last node at least one of the lists. But in case of circular doubly linked lists, we will break the link in both the lists and hook them together. Thus circular doubly linked list concatenates two lists in O (1) time.
+1. **In the ....... traversal we process all of a vertex’s descendants before we move to an adjacent vertex.** *[nipu bhai mcq 732]*  
+   (a) Depth Limited  
+   (b) With First  
+   (c) Breadth First  
+   (d) Depth First
 
-2. **Linked list is considered as an example of ___________ type of memory allocation.** *[nipu bhai mcq 731]*  
-   (a) Dynamic  
-   (b) Static  
-   (c) Compile time  
-   (d) Heap
+   answer: d — Depth First  
+   explanation: Depth-first search is an algorithm for traversing or searching tree or graph data structures. The algorithm starts at the root node and explores as far as possible along each branch before backtracking.
 
-   answer: a — Dynamic  
-   explanation: As memory is allocated at the run time.
+2. **A tree has exactly three vertices of degree 3, and every other vertex is a leaf (degree 1). The total number of vertices is:** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 771]*  
+   (a) 8  
+   (b) 6  
+   (c) 7  
+   (d) 9
 
-3. **What differentiates a circular linked list from a normal linked list?** *[nipu bhai mcq 731]*  
-   (a) You cannot have the ‘next’ pointer point to null in a circular linked list  
-   (b) It is faster to traverse the circular linked list  
-   (c) You may or may not have the ‘next’ pointer point to null in a circular linked list  
-   (d) Head node is known in circular linked list
+   answer: a — 8  
+   explanation: For a tree with n vertices: Sum of degrees = 2(n−1) There are 3 vertices of degree 3 and x vertices of degree 1. Therefore, 3(3) + x(1) = 2(3+x−1) → 9 + x = 2(2 + x) → x = 5 Find the total number of vertices n = 3 + x → n = 3 + 5 = 8
 
-   answer: c — You may or may not have the ‘next’ pointer point to null in a circular linked list  
-   explanation: The ‘next’ pointer points to null only when the list is empty, otherwise it points to the head of the list. Every node in circular linked list can be a starting point(head).
+3. **A control-flow graph (one connected component) has 14 edges and 11 nodes. Its cyclomatic complexity is:** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 773]*  
+   (a) 3  
+   (b) 4  
+   (c) 5  
+   (d) 6
 
-## Priority Queue & Heap (3)
+   answer: c — 5  
+   explanation: Cyclomatic Complexity = Edges − Nodes + 2 × Connected Components. V(G) = E − N + 2P = 14 − 11 + 2(1) = 3 + 2 = 5
+
+4. **Which algorithm is most suitable for finding the shortest path between two vertices in an unweighted graph?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 777]*  
+   (a) Prim's algorithm  
+   (b) Depth-First Search (DFS)  
+   (c) Breadth-First Search (BFS)  
+   (d) Kruskal's algorithm
+
+   answer: c — Breadth-First Search (BFS)  
+   explanation: BFS (Breadth-First Search) is the most suitable algorithm for finding the shortest path between two vertices in an unweighted graph. DFS: Explores deeply before backtracking. Dijkstra's Algorithm: Shortest path in a weighted graph with non-negative edge weights. Floyd-Warshall: Shortest paths between all pairs of vertices.
+
+5. **Which algorithm finds the shortest paths from a single source in a graph with non-negative edge weights?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 777]*  
+   (a) Prim's algorithm  
+   (b) Kruskal's algorithm  
+   (c) Dijkstra's algorithm  
+   (d) Binary search
+
+   answer: c — Dijkstra's algorithm  
+   explanation: Dijkstra's algorithm finds the shortest paths from a single source vertex to all other reachable vertices in a graph with non-negative edge weights.
+
+6. **What is the maximum number of edges in a simple undirected graph with n vertices?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 777]*  
+   (a) (n²)  
+   (b) (n (n − 1) / 2)  
+   (c) (n (n + 1) / 2)  
+   (d) (2n)
+
+   answer: b — (n (n − 1) / 2)  
+   explanation: In a simple undirected graph at most one edge joins any pair of distinct vertices and there are no self loops, so the maximum is the number of vertex pairs: C(n,2) = n(n−1)/2, reached by the complete graph Kn.
+
+7. **Which algorithm is commonly used to find strongly connected components in a directed graph?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 778]*  
+   (a) Prim's algorithm  
+   (b) Kruskal's algorithm  
+   (c) Tarjan's algorithm  
+   (d) A\\* search
+
+   answer: c — Tarjan's algorithm  
+   explanation: Tarjan's Algorithm: Finds Strongly Connected Components (SCCs) in a directed graph. Prim's Algorithm: Finds a Minimum Spanning Tree (MST) in a weighted graph. Kruskal's Algorithm: Finds a Minimum Spanning Tree using edge sorting. A\\*: Finds an optimal path using cost and heuristic estimates.
+
+8. **Which algorithm finds the shortest paths in a weighted graph with non-negative edge weights?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 786]*  
+   (a) BFS  
+   (b) Dijkstra  
+   (c) DFS  
+   (d) Prim
+
+   answer: b — Dijkstra  
+   explanation: Dijkstra’s algorithm finds the shortest paths from a source vertex to all other vertices in a weighted graph with non-negative edge weights. It relies on a greedy approach that assumes adding an edge never decreases the path distance, which is why it strictly requires non-negative edge weights to guarantee correctness.
+
+## Priority Queue & Heap (4)
+
 
 
 1. **Which of the following is not true about comparison-based sorting algorithms?** *[nipu bhai mcq 734]*  
@@ -188,19 +282,48 @@ MCQ **previous-year questions** for **Data Structure**, transcribed from the Nip
    answer: c — Insertion Sort  
    explanation: A stable sorting algorithm preserves the relative order of equal elements. Insertion Sort is stable.
 
-## Graphs & Graph Theory (1)
+4. **Which data structure is most suitable for implementing a priority queue efficiently?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 777]*  
+   (a) Heap  
+   (b) Stack  
+   (c) Ordinary array only  
+   (d) Linked list only
+
+   answer: a — Heap  
+   explanation: The binary heap (or simply heap) is the most suitable and widely used data structure for implementing a priority queue efficiently.
+
+## Linked List (3)
 
 
-1. **In the ....... traversal we process all of a vertex’s descendants before we move to an adjacent vertex.** *[nipu bhai mcq 732]*  
-   (a) Depth Limited  
-   (b) With First  
-   (c) Breadth First  
-   (d) Depth First
 
-   answer: d — Depth First  
-   explanation: Depth-first search is an algorithm for traversing or searching tree or graph data structures. The algorithm starts at the root node and explores as far as possible along each branch before backtracking.
+1. **The concatenation of two list can performed in O(1) time. Which of the following variation of linked list can be used?** *[nipu bhai mcq 731]*  
+   (a) Singly linked list  
+   (b) Doubly linked list  
+   (c) Circular doubly linked list  
+   (d) Array implementation of list
 
-## Data Structure Basics (1)
+   answer: c — Circular doubly linked list  
+   explanation: We can easily concatenate two lists in O (1) time using singly or doubly linked list, provided that we have a pointer to the last node at least one of the lists. But in case of circular doubly linked lists, we will break the link in both the lists and hook them together. Thus circular doubly linked list concatenates two lists in O (1) time.
+
+2. **Linked list is considered as an example of ___________ type of memory allocation.** *[nipu bhai mcq 731]*  
+   (a) Dynamic  
+   (b) Static  
+   (c) Compile time  
+   (d) Heap
+
+   answer: a — Dynamic  
+   explanation: As memory is allocated at the run time.
+
+3. **What differentiates a circular linked list from a normal linked list?** *[nipu bhai mcq 731]*  
+   (a) You cannot have the ‘next’ pointer point to null in a circular linked list  
+   (b) It is faster to traverse the circular linked list  
+   (c) You may or may not have the ‘next’ pointer point to null in a circular linked list  
+   (d) Head node is known in circular linked list
+
+   answer: c — You may or may not have the ‘next’ pointer point to null in a circular linked list  
+   explanation: The ‘next’ pointer points to null only when the list is empty, otherwise it points to the head of the list. Every node in circular linked list can be a starting point(head).
+
+## Data Structure Basics (2)
+
 
 
 1. **Merge Sort is generally stable, while standard Quick Sort is generally not stable.** *[nipu bhai mcq 735]*  
@@ -213,3 +336,12 @@ MCQ **previous-year questions** for **Data Structure**, transcribed from the Nip
 
    answer: b — 1, 2, 3 and 5 only  
    explanation: 1 → True: Merge Sort = O(n log n) worst case. 2 → True: Poor pivot selection can make Quick Sort O(n²). 3 → True: Already sorted input gives Insertion Sort O(n). 4 → False: Selection Sort is O(n²), not O(n log n). 5 → True: Merge Sort is stable; standard Quick Sort is generally unstable. 24. An array contains n elements. Consider the following statements: 1. Binary Search requires the array to be sorted. 2. The worst-case time complexity of Binary Search is O(log n).
+
+2. **Consider a sorted array containing 1024 elements. Approximately how many comparisons are required in the worst case for binary search?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 776]*  
+   (a) 10  
+   (b) 32  
+   (c) 512  
+   (d) 1024
+
+   answer: a — 10  
+   explanation: Binary Search has time complexity O(logn) Given, n = 1024 so, log₂(1024) = 10

@@ -1,16 +1,18 @@
 <!-- TOC START -->
-**Table of Contents** — 2 subtopics · 7 questions
+**Table of Contents** — 3 subtopics · 11 questions
 
 MCQ **previous-year questions** for **Web Technology**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
-- [HTML, XML & Web Fundamentals (6)](#html-xml--web-fundamentals-6)
-- [HTTP & Status Codes (1)](#http--status-codes-1)
+- [HTML, XML & Web Fundamentals (7)](#html-xml--web-fundamentals-7)
+- [HTTP & Status Codes (2)](#http--status-codes-2)
+- [Web Servers & CMS (2)](#web-servers--cms-2)
 
 <!-- TOC END -->
 
 ---
 
-## HTML, XML & Web Fundamentals (6)
+## HTML, XML & Web Fundamentals (7)
+
 
 1. **HTML stands for?** *[nipu bhai mcq 752]*  
    (a) Hyper Text Markup Language  
@@ -66,7 +68,17 @@ MCQ **previous-year questions** for **Web Technology**, transcribed from the Nip
    answer: b — \<a>  
    explanation: The HTML anchor (\<a>) tag is used to create hyperlinks. \<href> & \<url>: Not valid HTML tags (though href is an attribute).
 
-## HTTP & Status Codes (1)
+7. **What does DOM stand for?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 790]*  
+   (a) Data Object Model  
+   (b) Document Object Model  
+   (c) Digital Object Model  
+   (d) Document Operation Model
+
+   answer: b — Document Object Model  
+   explanation: DOM stands for Document Object Model: the browser's tree-shaped representation of a page, in which every element is an object that scripts can read and change, so the page updates without reloading.
+
+## HTTP & Status Codes (2)
+
 
 1. **Match List-I with List-II** *[nipu bhai mcq 759]*  
    | List-I | List-II |
@@ -89,3 +101,32 @@ MCQ **previous-year questions** for **Web Technology**, transcribed from the Nip
 
    answer: a —   
    explanation: Transport → End-to-End, Network → IP/Routing, Data Link → MAC/Frame, Session → Session
+
+2. **A REST API successfully creates a new resource in response to a POST request. The most appropriate status code is:** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 774]*  
+   (a) 200  
+   (b) 201  
+   (c) 301  
+   (d) 401
+
+   answer: b — 201  
+   explanation: 201: Created status code indicates that a POST request was successful and a new resource was created on the server. 200 OK: The request was successful. 301 Moved Permanently: The requested resource has permanently moved to another URL. 401 Unauthorized: Authentication is required or the provided credentials are invalid.
+
+## Web Servers & CMS (2)
+
+1. **Which protocol resolves domain names to IP addresses?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 772]*  
+   (a) DHCP  
+   (b) DNS  
+   (c) ARP  
+   (d) NAT
+
+   answer: b — DNS  
+   explanation: DNS (Domain Name System) translates human-readable domain names into IP addresses. When you enter a website name in your browser, DNS helps find the corresponding IP address so your device can communicate with the web server.
+
+2. **Which server commonly serves web pages and acts as a reverse proxy?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 790]*  
+   (a) MySQL  
+   (b) Nginx  
+   (c) DHCP  
+   (d) Redis
+
+   answer: b — Nginx  
+   explanation: \*\*Nginx\*\* is widely used to serve static web content and standard web pages and act as a reverse proxy, forwarding client requests to backend servers.
