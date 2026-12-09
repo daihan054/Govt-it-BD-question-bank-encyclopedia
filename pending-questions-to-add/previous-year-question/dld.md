@@ -1,12 +1,12 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 18 questions
+**Table of Contents** — 7 subtopics · 22 questions
 
 MCQ **previous-year questions** for **Digital Logic Design**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
-- [Combinational Circuits (MUX, Decoder) (6)](#combinational-circuits-mux-decoder-6)
+- [Combinational Circuits (MUX, Decoder) (7)](#combinational-circuits-mux-decoder-7)
 - [Logic Gates & Universal Gates (6)](#logic-gates--universal-gates-6)
+- [Counters & Shift Registers (4)](#counters--shift-registers-4)
 - [Logic Families & Digital ICs (2)](#logic-families--digital-ics-2)
-- [Counters & Shift Registers (1)](#counters--shift-registers-1)
 - [Number Systems & Binary Arithmetic (1)](#number-systems--binary-arithmetic-1)
 - [Digital Logic & Number Systems (1)](#digital-logic--number-systems-1)
 - [Adders & Arithmetic Circuits (1)](#adders--arithmetic-circuits-1)
@@ -15,7 +15,8 @@ MCQ **previous-year questions** for **Digital Logic Design**, transcribed from t
 
 ---
 
-## Combinational Circuits (MUX, Decoder) (6)
+## Combinational Circuits (MUX, Decoder) (7)
+
 
 
 1. **A device that allows one of several analog or digital input signals which are to be selected and transmits input that is selected into a single medium is called** *[Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 484]*  
@@ -72,7 +73,17 @@ MCQ **previous-year questions** for **Digital Logic Design**, transcribed from t
    answer: a — 16 input MUX  
    explanation: Each of the four 4-input multiplexers selects one of 4 inputs, giving 4 × 4 = 16 data inputs in all, and the final 4-input multiplexer picks which of those four outputs is passed on. Together they behave as one 16-input multiplexer.
 
+7. **Which of the following is used as storage locations both in the ALU and the control section of a computer ?** *[nipu bhai mcq 751]*  
+   (a) Accumulator  
+   (b) Register  
+   (c) Adder  
+   (d) Decoder
+
+   answer: b — Register  
+   explanation: Registers are the small, very fast storage locations used inside both the ALU and the control unit to hold operands, results, addresses and status information while an instruction is being carried out.
+
 ## Logic Gates & Universal Gates (6)
+
 
 1. **In which of the following gates, the output is 1, if and only if at least one input is 1?** *[nipu bhai mcq 748]*  
    (a) NOR  
@@ -128,7 +139,48 @@ MCQ **previous-year questions** for **Digital Logic Design**, transcribed from t
    answer: c — High if all of its inputs are low  
    explanation: A NOR gate is an OR followed by an inverter, so its output is high only when every input is low. If any input is high, the output is low.
 
+## Counters & Shift Registers (4)
+
+
+
+1. **Sequence Control Register আর কি নামে পরিচিত?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 482]*  
+   (a) Program Counter  
+   (b) Instruction Counter  
+   (c) Sequence Register  
+   (d) Controlling Register
+
+   answer: a — Program Counter  
+   explanation: The Sequence Control Register is another name for the Program Counter: it holds the address of the next instruction to be fetched.
+
+2. **The register used as a working area in CPU is** *[nipu bhai mcq 751]*  
+   (a) Program counter  
+   (b) Instruction register  
+   (c) Instruction decoder  
+   (d) Accumulator
+
+   answer: d — Accumulator  
+   explanation: The accumulator is the CPU's working register: one operand usually comes from it, and the result of the ALU operation is put back into it. The program counter and instruction register hold addresses and instructions instead.
+
+3. **The size of program counter (P C) is** *[nipu bhai mcq 751]*  
+   (a) 8 bits  
+   (b) 12 bits  
+   (c) 16 bits  
+   (d) 32 bits
+
+   answer: d — 32 bits  
+   explanation: The program counter has to hold a full memory address, so its width matches the machine's address bus — the book keys 32 bits here, for a 32-bit address space. NOTE: in the 8085, the processor used elsewhere in this chapter, the program counter is 16 bits wide, so check which machine a question means.
+
+4. **Which register contains the address of the next instruction?** *[nipu bhai mcq 764]*  
+   (a) IR  
+   (b) MAR  
+   (c) PC  
+   (d) Accumulator
+
+   answer: c — PC  
+   explanation: PC = Program Counter এটি পরবর্তী instruction-এর address ধারণ করে। ▪ PC → Next instruction address ▪ IR → Current instruction ▪ MAR → Memory address
+
 ## Logic Families & Digital ICs (2)
+
 
 1. **Which of the following statements is wrong ?** *[nipu bhai mcq 748]*  
    (a) Propagation delay is the time required for a gate to change its state  
@@ -148,19 +200,8 @@ MCQ **previous-year questions** for **Digital Logic Design**, transcribed from t
    answer: b — C MOS ICs  
    explanation: CMOS ICs draw almost no current when they are not switching, so their power dissipation is extremely low, and they pack densely, which keeps the cost per gate low. TTL and especially ECL consume far more power.
 
-## Counters & Shift Registers (1)
-
-
-1. **Sequence Control Register আর কি নামে পরিচিত?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 482]*  
-   (a) Program Counter  
-   (b) Instruction Counter  
-   (c) Sequence Register  
-   (d) Controlling Register
-
-   answer: a — Program Counter  
-   explanation: The Sequence Control Register is another name for the Program Counter: it holds the address of the next instruction to be fetched.
-
 ## Number Systems & Binary Arithmetic (1)
+
 
 
 1. **10000000 এর বাইনারী নম্বরটির 2's complement ফরম্যাটের মান কত (৮বিট) ?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 483]*  
@@ -174,6 +215,7 @@ MCQ **previous-year questions** for **Digital Logic Design**, transcribed from t
 
 ## Digital Logic & Number Systems (1)
 
+
 1. **A combinational circuit is one in which the output depends on the** *[nipu bhai mcq 749]*  
    (a) input combination at the time  
    (b) input combination and the previous output  
@@ -184,6 +226,7 @@ MCQ **previous-year questions** for **Digital Logic Design**, transcribed from t
    explanation: In a combinational circuit the output at any moment is decided entirely by the input combination present at that moment — there is no memory of earlier inputs or outputs. Circuits that remember are sequential.
 
 ## Adders & Arithmetic Circuits (1)
+
 
 1. **Adders** *[nipu bhai mcq 750]*  
    (a) adds 2 bits  

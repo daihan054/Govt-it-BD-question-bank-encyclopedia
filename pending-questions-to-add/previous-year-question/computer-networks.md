@@ -1,26 +1,29 @@
 <!-- TOC START -->
-**Table of Contents** — 12 subtopics · 68 questions
+**Table of Contents** — 14 subtopics · 89 questions
 
 MCQ **previous-year questions** for **Computer Networks**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
-- [Application Layer Protocols (17)](#application-layer-protocols-17)
-- [OSI & TCP-IP Model (17)](#osi--tcp-ip-model-17)
-- [Subnetting & IP Addressing (9)](#subnetting--ip-addressing-9)
-- [Network Devices & Configuration (9)](#network-devices--configuration-9)
+- [Application Layer Protocols (22)](#application-layer-protocols-22)
+- [OSI & TCP-IP Model (19)](#osi--tcp-ip-model-19)
+- [Network Devices & Configuration (14)](#network-devices--configuration-14)
+- [Subnetting & IP Addressing (10)](#subnetting--ip-addressing-10)
 - [Networking Fundamentals & Terminology (4)](#networking-fundamentals--terminology-4)
-- [Network Types & Topology (3)](#network-types--topology-3)
+- [Network Types & Topology (4)](#network-types--topology-4)
+- [Multiplexing & Data Rate (4)](#multiplexing--data-rate-4)
+- [Physical Layer & Transmission Media (3)](#physical-layer--transmission-media-3)
 - [Routing Protocols (2)](#routing-protocols-2)
-- [Physical Layer & Transmission Media (2)](#physical-layer--transmission-media-2)
 - [IPv6 Addressing (2)](#ipv6-addressing-2)
+- [LAN Technologies & Media Access (2)](#lan-technologies--media-access-2)
 - [Switching Techniques (1)](#switching-techniques-1)
 - [Wireless & Mobile Communication (1)](#wireless--mobile-communication-1)
-- [Multiplexing & Data Rate (1)](#multiplexing--data-rate-1)
+- [Error Detection & Correction (1)](#error-detection--correction-1)
 
 <!-- TOC END -->
 
 ---
 
-## Application Layer Protocols (17)
+## Application Layer Protocols (22)
+
 
 
 1. **Domain Name থেকে IP-mapping করতে কোনটি কাজ করে?** *[BPSC Assistant Network Engineer 2019 nipu bhai mcq 449], [BPSC Assistant Network Engineer 2019 nipu bhai mcq 482]*  
@@ -176,7 +179,53 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    answer: a — Domain name  
    explanation: The book's key marks 'domain name' here. Note what the parts actually are: in aebbb@bbb.ccc the piece before the @ is the mailbox or user name and bbb.ccc after the @ is the domain name, so this key is worth re-checking before the question is merged.
 
-## OSI & TCP-IP Model (17)
+18. **Which protocol resolves domain name into IP address?** *[nipu bhai mcq 765]*  
+   (a) ARP  
+   (b) DHCP  
+   (c) DNS  
+   (d) ICMP
+
+   answer: c — DNS  
+   explanation: DNS: Domain Name → IP Address \*\*Example:\*\* google.com → 142.250.x.x \*\*মনে রাখুন:\*\* DNS → Name → IP ARP → IP → MAC DHCP → IP configuration ICMP → Error/diagnostic
+
+19. **Which protocol is commonly used to send email between mail servers?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 767]*  
+   (a) SMTP  
+   (b) FTP  
+   (c) SNMP  
+   (d) DHCP
+
+   answer: a — SMTP  
+   explanation: SMTP (Simple Mail Transfer Protocol) is commonly used to send emails between mail servers. In shortly, SMTP → Sending emails. POP3 → Receiving/downloading emails. IMAP → Accessing and synchronizing emails.
+
+20. **What is the default port number for HTTPS?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 767]*  
+   (a) 21  
+   (b) 25  
+   (c) 80  
+   (d) 443
+
+   answer: d — 443  
+   explanation: IP Address identifies a device and Port Number identifies the specific service or application running on that device. Like a server IP address is 192.168.1.10 if we user HTTP website then port number 80 , HTTPS website then port number 443 and so on. So, 192.168.1.10:443 mean we are using a HTTPS website.
+
+21. **Which device primarily forwards packets between different IP networks?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 768]*  
+   (a) Hub  
+   (b) Router  
+   (c) SNMP  
+   (d) DHCP
+
+   answer: b — Router  
+   explanation: A Router is a networking device that forwards packets between different IP networks. It uses IP addresses and routing tables to determine the appropriate path for packet delivery. Hub: Broadcasts incoming data to all connected ports. SNMP: A network management protocol, not a networking device. DHCP: A protocol that automatically assigns IP addresses to devices.
+
+22. **Which HTTP method is commonly used to retrieve a resource from a server?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 768]*  
+   (a) GET  
+   (b) POST  
+   (c) DELETE  
+   (d) PATCH
+
+   answer: a — GET  
+   explanation: HTTP GET method is commonly used to retrieve (fetch) a resource or data from a server. GET → Retrieve data. POST → Submit or create data. DELETE → Delete a resource. PATCH → Partially update a resource.
+
+## OSI & TCP-IP Model (19)
+
 
 
 1. **Which of the following pairs is an example of transport layer protocols of the OSI model?** *[BPSC Assistant Maintenance Engineer 2022 nipu bhai mcq 445]*  
@@ -332,91 +381,26 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    answer: b — Error detection & correction  
    explanation: Data Link Layer ensures reliable data transfer between adjacent nodes. Routing → Network Layer End-to-end communication → Transport Layer Encryption → Presentation Layer
 
-## Subnetting & IP Addressing (9)
+18. **Which of the following OSI Layer performs error checking of data?** *[nipu bhai mcq 757]*  
+   (a) Network  
+   (b) Transport  
+   (c) Data link  
+   (d) Phvsical
 
+   answer: c — Data link  
+   explanation: Data link layer is responsible for error checking.
 
-1. **What is the primary function of Network Address Translation (NAT)?** *[Officer (IT) 2026 nipu bhai mcq 465]*  
-   (a) Encrypt network traffic  
-   (b) Convert private IP addresses into public IP addresses  
-   (c) Assign MAC addresses  
-   (d) Block viruses
+19. **Which OSI layer is responsible for routing packets between networks?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 767]*  
+   (a) Physical layer  
+   (b) Data Link layer  
+   (c) Network layer  
+   (d) Presentation layer
 
-   answer: b — Convert private IP addresses into public IP addresses  
-   explanation: NAT rewrites the private IP address of a host into a public one on the way out and back again on the way in, so a whole private LAN can share a few public addresses. It does not encrypt traffic, hand out MAC addresses or block viruses.
+   answer: c — Network layer  
+   explanation: Network Layer of the OSI model is responsible for routing packets between different networks. Its main functions include: ▪ Routing: Determines the best path for data transmission between networks. ▪ Logical addressing: Uses IP addresses to identify source and destination devices. ▪ Packet forwarding: Forwards packets toward their destination.
 
-2. **Which is a Class A IP Address?** *[Senior Officer (IT) 2026 nipu bhai mcq 465], [Senior Officer (IT) 2026 nipu bhai mcq 480]*  
-   (a) 10.25.16.5  
-   (b) 172.16.10.1  
-   (c) 192.168.1.10  
-   (d) 224.0.0.5
+## Network Devices & Configuration (14)
 
-   answer: a — 10.25.16.5  
-   explanation: Class A runs from 1.0.0.0 to 126.255.255.255, so 10.25.16.5 is Class A. 172.16.10.1 is Class B, 192.168.1.10 is Class C and 224.0.0.5 is Class D, which is reserved for multicast.
-
-3. **Which is a Private IP Address?** *[Senior Officer (IT) 2026 nipu bhai mcq 466], [Senior Officer (IT) 2026 nipu bhai mcq 480]*  
-   (a) 8.8.8.8  
-   (b) 172.16.5.10  
-   (c) 200.1.1.1  
-   (d) 150.10.10.5
-
-   answer: b — 172.16.5.10  
-   explanation: Private ranges are 10.0.0.0/8, 172.16.0.0/12 and 192.168.0.0/16, so 172.16.5.10 is private. 8.8.8.8, 200.1.1.1 and 150.10.10.5 are all public addresses that can be routed on the internet.
-
-4. **192.168.1.100 এই IP address টি কোন class এর অন্তর্ভুক্ত?** *[BPSC Assistant Network Engineer 2019 nipu bhai mcq 466]*  
-   (a) Class A  
-   (b) Class B  
-   (c) Class C  
-   (d) Class D
-
-   answer: c — Class C  
-   explanation: The first octet 192 falls in 192-223, which is Class C. Class A is 1-126, Class B is 128-191 and Class D (multicast) is 224-239.
-
-5. **What is the broadcast address of 192.168.10.1/26?** *[Senior Officer (IT) 2026 nipu bhai mcq 466], [Senior Officer (IT) 2026 nipu bhai mcq 480]*  
-   (a) 192.168.10.0  
-   (b) 192.168.10.62  
-   (c) 192.168.10.63  
-   (d) 192.168.10.255
-
-   answer: c — 192.168.10.63  
-   explanation: Given IP Address: 192.168.10.1/26 Subnet mask: 255.255.255.192 Block size: 256 – 192 = 64 Subnet range: 192.168.10.0 – 192.168.10.63 Broadcast: 192.168.10.63
-
-6. **An organization is granted a block; one address is 2.2.2.64/20. The organization needs 10 subnets. What is the subnet prefix length?** *[BPSC Assistant Maintenance Engineer 2022 nipu bhai mcq 483]*  
-   (a) /20  
-   (b) /24  
-   (c) /23  
-   (d) /21
-
-   answer: b — /24  
-   explanation: 2.2.2. 64/20 means 20 bits is assigned for network. We need 10 subnets so 10 + 2 =12 next highest power of 2 is 4(2^4=16) , the 4 bits will be borrowed from the host and added to the network portion. So our /20 network bits becomes /24 which represent the mask.
-
-7. **কোনটি Private IP address?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 483]*  
-   (a) 192.169.10.10  
-   (b) 11.5.10.10  
-   (c) 1.1.1.1  
-   (d) 172.16.5.3
-
-   answer: d — 172.16.5.3  
-   explanation: The private ranges are 10.0.0.0/8, 172.16.0.0/12 and 192.168.0.0/16. 172.16.5.3 falls inside 172.16.0.0/12, while 192.169.10.10, 11.5.10.10 and 1.1.1.1 are all public.
-
-8. **What is not the advantage of IPV6 over IPV4?** *[Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 484]*  
-   (a) longer address  
-   (b) Classification of traffic  
-   (c) More real IP addresses  
-   (d) Jumbo Payload
-
-   answer: a — longer address  
-   explanation: A longer address is not an advantage in itself; it is simply what IPv6 has, and it makes headers bigger. The real gains are traffic classification with the flow label, a far larger supply of real addresses and jumbo payload support.
-
-9. **Which of the following TCP/IP addresses constitute the loopback address?** *[ICB Assistant Programmer 2017 nipu bhai mcq 486], [Sonali Bank Ltd. Assistant Programmer 2016 nipu bhai mcq 486]*  
-   (a) 1.1.1.1  
-   (b) 255.255.255.255  
-   (c) 127.0.0.0  
-   (d) 127.0.0.1
-
-   answer: d — 127.0.0.1  
-   explanation: 127.0.0.1 is the loopback address a host uses to talk to itself; pinging it tests the local TCP/IP stack without touching the network. 127.0.0.0 is the network id of that block, not a usable address.
-
-## Network Devices & Configuration (9)
 
 
 1. **Which network device connects multiple computers within a Local Area Network (LAN)?** *[Officer (IT) 2026 nipu bhai mcq 441], [Officer (IT) 2026 nipu bhai mcq 480]*  
@@ -500,7 +484,164 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    answer: d — interface  
    explanation: An interface is any hardware or software that sits between two devices and lets them communicate. A modem is one particular kind of interface, not the general term.
 
+10. **Which one is the reputed testing standard?** *[nipu bhai mcq 756]*  
+   (a) QAI  
+   (b) M Bridge awards  
+   (c) ISO  
+   (d) Microsoft
+
+   answer: c — ISO  
+   explanation: ISO is the recognised international standards body, and its standards (such as ISO/IEC 29119 for software testing) are the reputed testing standards. QAI is an institute and the others are not standards bodies.
+
+11. **A PC is connected to a LAN through a switch and router. It wants to communicate with a server located on another network. Which sequence is most appropriate?** *[nipu bhai mcq 757]*  
+   (a) PC → Router → Switch → Server  
+   (b) PC → Switch → Default Gateway → Remote Network  
+   (c) PC → DNS → Switch → Router  
+   (d) PC → Hub → DNS → Server
+
+   answer: b — PC → Switch → Default Gateway → Remote Network  
+   explanation: For a remote destination: PC ↓ Switch ↓ Default Gateway/Router ↓ Other Networks ↓ Remote Server The default gateway is used when the destination is outside the local subnet.
+
+12. **Four computers are connected using a traditional Ethernet hub. Later, the hub is replaced with an Ethernet switch. Which statement is generally TRUE?** *[nipu bhai mcq 758]*  
+   (a) The number of broadcast domains necessarily increases  
+   (b) Each switch port can form a separate collision domain  
+   (c) CSMA/CD becomes mandatory  
+   (d) MAC addresses are no longer required
+
+   answer: b — Each switch port can form a separate collision domain  
+   explanation: a switch does not necessarily create separate broadcast domains. VLANs or routers are typically used for broadcast-domain separation.
+
+13. **Match List-I with List-II** *[nipu bhai mcq 759], [nipu bhai mcq 760], [nipu bhai mcq 761], [nipu bhai mcq 762]*  
+   | List-I | List-II |
+   |---|---|
+   | A. Hub | P. Network Layer |
+   | B. Switch | Q. Physical Layer |
+   | C. Router | R. Data Link Layer |
+   | D. Gateway | S. Protocol conversion / higher-layer operation |
+   | | A | B | C | D |
+   |---|---|---|---|---|
+   | a) | Q | R | P | S |
+   | b) | R | Q | P | S |
+   | c) | Q | P | R | S |
+   | d) | P | R | Q | S |
+
+   (a)   
+   (b)   
+   (c)   
+   (d) 
+
+   answer: a —   
+   explanation: Hub → L1 | Switch → L2 | Router → L3 | Gateway → Higher layers
+
+14. **Networking** *[nipu bhai mcq 764]*  
+   PC: 192.168.10.25/24
+   Server: 192.168.20.10
+   Which device forwards packets between these networks? [nipu bhai mcq 764]
+
+   (a) Hub  
+   (b) Switch  
+   (c) Router  
+   (d) Repeater
+
+   answer: c — Router  
+   explanation: দুটি আলাদা network: 192.168.10.0/24 192.168.20.0/24 এক network থেকে অন্য network-এ packet পাঠাতে Router প্রয়োজন।
+
+## Subnetting & IP Addressing (10)
+
+
+
+1. **What is the primary function of Network Address Translation (NAT)?** *[Officer (IT) 2026 nipu bhai mcq 465]*  
+   (a) Encrypt network traffic  
+   (b) Convert private IP addresses into public IP addresses  
+   (c) Assign MAC addresses  
+   (d) Block viruses
+
+   answer: b — Convert private IP addresses into public IP addresses  
+   explanation: NAT rewrites the private IP address of a host into a public one on the way out and back again on the way in, so a whole private LAN can share a few public addresses. It does not encrypt traffic, hand out MAC addresses or block viruses.
+
+2. **Which is a Class A IP Address?** *[Senior Officer (IT) 2026 nipu bhai mcq 465], [Senior Officer (IT) 2026 nipu bhai mcq 480]*  
+   (a) 10.25.16.5  
+   (b) 172.16.10.1  
+   (c) 192.168.1.10  
+   (d) 224.0.0.5
+
+   answer: a — 10.25.16.5  
+   explanation: Class A runs from 1.0.0.0 to 126.255.255.255, so 10.25.16.5 is Class A. 172.16.10.1 is Class B, 192.168.1.10 is Class C and 224.0.0.5 is Class D, which is reserved for multicast.
+
+3. **Which is a Private IP Address?** *[Senior Officer (IT) 2026 nipu bhai mcq 466], [Senior Officer (IT) 2026 nipu bhai mcq 480]*  
+   (a) 8.8.8.8  
+   (b) 172.16.5.10  
+   (c) 200.1.1.1  
+   (d) 150.10.10.5
+
+   answer: b — 172.16.5.10  
+   explanation: Private ranges are 10.0.0.0/8, 172.16.0.0/12 and 192.168.0.0/16, so 172.16.5.10 is private. 8.8.8.8, 200.1.1.1 and 150.10.10.5 are all public addresses that can be routed on the internet.
+
+4. **192.168.1.100 এই IP address টি কোন class এর অন্তর্ভুক্ত?** *[BPSC Assistant Network Engineer 2019 nipu bhai mcq 466]*  
+   (a) Class A  
+   (b) Class B  
+   (c) Class C  
+   (d) Class D
+
+   answer: c — Class C  
+   explanation: The first octet 192 falls in 192-223, which is Class C. Class A is 1-126, Class B is 128-191 and Class D (multicast) is 224-239.
+
+5. **What is the broadcast address of 192.168.10.1/26?** *[Senior Officer (IT) 2026 nipu bhai mcq 466], [Senior Officer (IT) 2026 nipu bhai mcq 480]*  
+   (a) 192.168.10.0  
+   (b) 192.168.10.62  
+   (c) 192.168.10.63  
+   (d) 192.168.10.255
+
+   answer: c — 192.168.10.63  
+   explanation: Given IP Address: 192.168.10.1/26 Subnet mask: 255.255.255.192 Block size: 256 – 192 = 64 Subnet range: 192.168.10.0 – 192.168.10.63 Broadcast: 192.168.10.63
+
+6. **An organization is granted a block; one address is 2.2.2.64/20. The organization needs 10 subnets. What is the subnet prefix length?** *[BPSC Assistant Maintenance Engineer 2022 nipu bhai mcq 483]*  
+   (a) /20  
+   (b) /24  
+   (c) /23  
+   (d) /21
+
+   answer: b — /24  
+   explanation: 2.2.2. 64/20 means 20 bits is assigned for network. We need 10 subnets so 10 + 2 =12 next highest power of 2 is 4(2^4=16) , the 4 bits will be borrowed from the host and added to the network portion. So our /20 network bits becomes /24 which represent the mask.
+
+7. **কোনটি Private IP address?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 483]*  
+   (a) 192.169.10.10  
+   (b) 11.5.10.10  
+   (c) 1.1.1.1  
+   (d) 172.16.5.3
+
+   answer: d — 172.16.5.3  
+   explanation: The private ranges are 10.0.0.0/8, 172.16.0.0/12 and 192.168.0.0/16. 172.16.5.3 falls inside 172.16.0.0/12, while 192.169.10.10, 11.5.10.10 and 1.1.1.1 are all public.
+
+8. **What is not the advantage of IPV6 over IPV4?** *[Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 484]*  
+   (a) longer address  
+   (b) Classification of traffic  
+   (c) More real IP addresses  
+   (d) Jumbo Payload
+
+   answer: a — longer address  
+   explanation: A longer address is not an advantage in itself; it is simply what IPv6 has, and it makes headers bigger. The real gains are traffic classification with the flow label, a far larger supply of real addresses and jumbo payload support.
+
+9. **Which of the following TCP/IP addresses constitute the loopback address?** *[ICB Assistant Programmer 2017 nipu bhai mcq 486], [Sonali Bank Ltd. Assistant Programmer 2016 nipu bhai mcq 486]*  
+   (a) 1.1.1.1  
+   (b) 255.255.255.255  
+   (c) 127.0.0.0  
+   (d) 127.0.0.1
+
+   answer: d — 127.0.0.1  
+   explanation: 127.0.0.1 is the loopback address a host uses to talk to itself; pinging it tests the local TCP/IP stack without touching the network. 127.0.0.0 is the network id of that block, not a usable address.
+
+10. **Which Windows command performs a DNS query?** *[nipu bhai mcq 765]*  
+   (a) ipconfig  
+   (b) nslookup  
+   (c) netstat  
+   (d) tracert
+
+   answer: b — nslookup  
+   explanation: nslookup google.com এটি DNS server-কে query করে domain-এর IP address জানতে পারে। \*\*Example:\*\* google.com → IP address
+
 ## Networking Fundamentals & Terminology (4)
+
 
 
 1. **In a network, the response and transit time is used to assess —** *[Combined Bank Officer (IT) 2024 nipu bhai mcq 482]*  
@@ -539,7 +680,8 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    answer: b — Longer than the access time  
    explanation: For Memory Access Cycle time=Latency time + Transfer Time Latency time is overhead of finding the right memory location and preparing to access it Transfer Time = Time required to transfer the data. Hence cycle time is longer than access time .
 
-## Network Types & Topology (3)
+## Network Types & Topology (4)
+
 
 
 1. **Which one is false with respect to a VLAN?** *[49th BCS nipu bhai mcq 482]*  
@@ -569,28 +711,57 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    answer: c — WAN  
    explanation: A WAN spans a country or continent and reaches regional service providers, so it covers distances well over 100 miles. A LAN covers a building, a MAN a city and a WLAN a wireless local area.
 
-## Routing Protocols (2)
+4. **A full-mesh network contains 10 computers. How many point-to-point links are required?** *[nipu bhai mcq 757]*  
+   (a) 10  
+   (b) 20  
+   (c) 45  
+   (d) 90
+
+   answer: c — 45  
+   explanation: Links = n(n−1)/2 = 10(9)/2 = 45
+
+## Multiplexing & Data Rate (4)
 
 
-1. **Which routing protocol uses hop count as a metric?** *[Senior Officer (IT) 2026 nipu bhai mcq 467], [Senior Officer (IT) 2026 nipu bhai mcq 481]*  
-   (a) OSPF  
-   (b) RIP  
-   (c) BGP  
-   (d) EIGRP
 
-   answer: b — RIP  
-   explanation: RIP measures distance simply by the number of routers a packet must cross, the hop count, and caps it at 15. OSPF uses link cost from bandwidth, BGP uses path attributes and EIGRP uses a composite metric.
+1. **Which of the following is an appropriate description of throughput in a computer system?** *[Senior Officer (IT) 2025 nipu bhai mcq 582]*  
+   (a) The time required to complete one process.  
+   (b) The number of processes completed in a unit of time.  
+   (c) The total CPU time spent per process.  
+   (d) The ratio of busy to idle CPU time.
 
-2. **Congestion Control কোন layer-এ করা হয়?** *[BPSC Assistant Network Engineer 2019 nipu bhai mcq 468]*  
-   (a) Physical  
-   (b) Data link  
-   (c) Network  
-   (d) Transport
+   answer: b — The number of processes completed in a unit of time.  
+   explanation: Throughput is the number of processes completed per unit of time. Time for one process is turnaround time, not throughput.
 
-   answer: d — Transport  
-   explanation: Congestion Control is primarily handled at the Network Layer (Layer 3). - It ensures that the network does not become overloaded by controlling packet entry and routing. - Example: Routing protocols like OSPF, BGP can help in managing traffic and avoiding congestion.
+2. **If link transmits 4000 frames per second and each slot has 8 bits, the transmission rate of circuit of this TDM is ______.** *[nipu bhai mcq 752]*  
+   (a) 64 Kbps  
+   (b) 32 Mbps  
+   (c) 32 Kbps  
+   (d) 64 Mbps
 
-## Physical Layer & Transmission Media (2)
+   answer: c — 32 Kbps  
+   explanation: 15. Given the following statements : i) Frequency Division Multiplexing is a technique that can be applied when the bandwidth of a link is greater than combined bandwidth of signals to be transmitted. ii) Wavelength Division Multiplexing (WDM) is an analog multiplexing Technique to combine optical signals. iii) WDM is a Digital Multiplexing Technique. iv) TDM is a Digital Multiplexing Technique. [nipu bhai mcq 752] a) i, ii, iii, iv are true b) i, ii, iii, iv are false c) i, ii, iv true and iii false d) none Ans: c
+
+3. **A pure ALOHA Network transmits 200 bit frames using a shared channel with 200 Kbps bandwidth. If the system (all stations put together) produces 500 frames per second, then the throughput of the system is ______.** *[nipu bhai mcq 752]*  
+   (a) 0.384  
+   (b) 0.184  
+   (c) 0.286  
+   (d) 0.586
+
+   answer: b — 0.184  
+   explanation: A 200-bit frame on a 200 kbps channel takes 200/200000 = 1 ms, so with 500 frames per second the offered load is G = 500 × 0.001 = 0.5. For pure ALOHA the throughput is S = G × e^(−2G) = 0.5 × e^(−1) = 0.184.
+
+4. **Which mode is being used?** *[nipu bhai mcq 756]*  
+   (a) Simplex  
+   (b) Full-duplex  
+   (c) Half-duplex  
+   (d) Multiplex
+
+   answer: c — Half-duplex  
+   explanation: | Mode | Communication | |---|---| | Simplex | One direction only | | Half-duplex | Both directions, one at a time | | Full-duplex | Both directions simultaneously | Example of half-duplex: Walkie-talkie.
+
+## Physical Layer & Transmission Media (3)
+
 
 
 1. **Which cable is commonly used for analog CCTV cameras?** *[Officer (IT) 2026 nipu bhai mcq 480]*  
@@ -611,7 +782,39 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    answer: c — Coaxial Cable  
    explanation: Transmission media are of two types: Guided (wired) – signal travels through a physical path Types: i. Twisted pair(frequency 0 to 3.5 khz), ii. Coaxial and iii. Optical fiber cable Unguided (wireless) – signal travels through air Types: i. Radio wave: Unidirectional transmission. example: Radio, TV (frequency 1 khz to 1 Ghz)), ii. Microwave: Omnidirectional transmission example: Cellular network(Frequency 1 Ghz to 100 Ghz), iii. Infrared: Speedy and data transmitted between shorter distance.(Frequency 100 ghz-300 ghz) Therefore, Coaxial Cable is guided.
 
+3. **A company wants to connect desktop computers to an Ethernet switch using inexpensive twisted-pair cables without shielding. Which cable is most appropriate?** *[nipu bhai mcq 757]*  
+   (a) STP  
+   (b) UTP  
+   (c) Coaxial cable only  
+   (d) Fiber only
+
+   answer: b — UTP  
+   explanation: UTP = Unshielded Twisted Pair; It is widely used in Ethernet LANs. UTP → Unshielded Twisted Pair STP → Shielded Twisted Pair The twisting helps reduce electromagnetic interference and crosstalk.
+
+## Routing Protocols (2)
+
+
+
+1. **Which routing protocol uses hop count as a metric?** *[Senior Officer (IT) 2026 nipu bhai mcq 467], [Senior Officer (IT) 2026 nipu bhai mcq 481]*  
+   (a) OSPF  
+   (b) RIP  
+   (c) BGP  
+   (d) EIGRP
+
+   answer: b — RIP  
+   explanation: RIP measures distance simply by the number of routers a packet must cross, the hop count, and caps it at 15. OSPF uses link cost from bandwidth, BGP uses path attributes and EIGRP uses a composite metric.
+
+2. **Congestion Control কোন layer-এ করা হয়?** *[BPSC Assistant Network Engineer 2019 nipu bhai mcq 468]*  
+   (a) Physical  
+   (b) Data link  
+   (c) Network  
+   (d) Transport
+
+   answer: d — Transport  
+   explanation: Congestion Control is primarily handled at the Network Layer (Layer 3). - It ensures that the network does not become overloaded by controlling packet entry and routing. - Example: Routing protocols like OSPF, BGP can help in managing traffic and avoiding congestion.
+
 ## IPv6 Addressing (2)
+
 
 
 1. **একটি IPV6 address এর দৈর্ঘ্য কত?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 483]*  
@@ -632,7 +835,40 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    answer: b — 128 bits  
    explanation: An IPv6 address is 128 bits long, written as eight groups of four hexadecimal digits. IPv4 uses 32 bits.
 
+## LAN Technologies & Media Access (2)
+
+1. **Consider the following network:** *[nipu bhai mcq 758]*  
+   ```
+   PC1
+   |
+   Hub
+   / | \
+   PC2  PC3  PC4
+   ```
+   All four PCs share the same Ethernet segment. PC1 and PC3 transmit simultaneously.
+   **Which sequence is most appropriate?**
+
+   (a) Hub detects the collision and selects a winner  
+   (b) PC1 and PC3 detect collision and use binary exponential back off  
+   (c) PC1 waits for a token from PC3  
+   (d) Switch creates separate collision domains
+
+   answer: b — PC1 and PC3 detect collision and use binary exponential back off  
+   explanation: A hub operates at the physical layer and forwards signals to all connected ports. Since all PCs share the same collision domain: ``` PC1 ─┐ PC2 ─┤ PC3 ─┼── Same collision domain PC4 ─┘ ``` PC1 and PC3 can detect the collision and use CSMA/CD with binary exponential backoff.
+
+2. **A token-ring network has 20 stations. Only the station holding the token is allowed to transmit.** *[nipu bhai mcq 759]*  
+   Which statement is TRUE? [nipu bhai mcq 759]
+
+   (a) Two stations can transmit simultaneously  
+   (b) Collision probability is high  
+   (c) Access is controlled by possession of the token  
+   (d) CSMA/CD is required
+
+   answer: c — Access is controlled by possession of the token  
+   explanation: In token-passing networks, a special frame called a token circulates. A station must possess the token before transmitting.
+
 ## Switching Techniques (1)
+
 
 
 1. **Which switching technique is used by the Internet?** *[Officer (IT) 2026 nipu bhai mcq 466], [Officer (IT) 2026 nipu bhai mcq 480]*  
@@ -647,6 +883,7 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
 ## Wireless & Mobile Communication (1)
 
 
+
 1. **The type of internet connection might be compared to regular telephone call, in a term of its duration:** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 486]*  
    (a) Baseband  
    (b) Broadband  
@@ -656,14 +893,13 @@ MCQ **previous-year questions** for **Computer Networks**, transcribed from the 
    answer: c — Dial up  
    explanation: A dial-up connection is like an ordinary telephone call: you connect for the length of the session and hang up afterwards, and the line is busy while you are on it. Baseband and broadband describe signalling, not duration.
 
-## Multiplexing & Data Rate (1)
+## Error Detection & Correction (1)
 
+1. **A sender uses CRC for error detection. Which statement is correct?** *[nipu bhai mcq 758]*  
+   (a) CRC can always correct any number of errors  
+   (b) CRC is primarily an error-detection technique  
+   (c) CRC is used only at the physical layer  
+   (d) CRC eliminates the need for retransmission
 
-1. **Which of the following is an appropriate description of throughput in a computer system?** *[Senior Officer (IT) 2025 nipu bhai mcq 582]*  
-   (a) The time required to complete one process.  
-   (b) The number of processes completed in a unit of time.  
-   (c) The total CPU time spent per process.  
-   (d) The ratio of busy to idle CPU time.
-
-   answer: b — The number of processes completed in a unit of time.  
-   explanation: Throughput is the number of processes completed per unit of time. Time for one process is turnaround time, not throughput.
+   answer: b — CRC is primarily an error-detection technique  
+   explanation: CRC (Cyclic Redundancy Check) is primarily used for error detection. If an error is detected, the receiver can request retransmission depending on the protocol.

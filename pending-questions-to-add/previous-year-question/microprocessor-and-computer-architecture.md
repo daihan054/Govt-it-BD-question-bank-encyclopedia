@@ -1,11 +1,12 @@
 <!-- TOC START -->
-**Table of Contents** — 5 subtopics · 5 questions
+**Table of Contents** — 6 subtopics · 11 questions
 
 MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
-- [Intel 8085 & 8086 Microprocessors (1)](#intel-8085--8086-microprocessors-1)
-- [Memory Hierarchy (1)](#memory-hierarchy-1)
-- [Interrupts & I/O (1)](#interrupts--io-1)
+- [Memory Hierarchy (3)](#memory-hierarchy-3)
+- [Intel 8085 & 8086 Microprocessors (2)](#intel-8085--8086-microprocessors-2)
+- [Interrupts & I/O (2)](#interrupts--io-2)
+- [RAID & Storage Architecture (2)](#raid--storage-architecture-2)
 - [Secondary Storage (HDD & Disk Organization) (1)](#secondary-storage-hdd--disk-organization-1)
 - [Addressing Modes & Instruction Formats (1)](#addressing-modes--instruction-formats-1)
 
@@ -13,7 +14,41 @@ MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, 
 
 ---
 
-## Intel 8085 & 8086 Microprocessors (1)
+## Memory Hierarchy (3)
+
+
+
+1. **Which of the following is the technique that minimizes the number of write operations to main memory by updating data only in the cache memory and writing to main memory later?** *[Senior Officer (IT) 2025 nipu bhai mcq 581]*  
+   (a) Overlay  
+   (b) Write back  
+   (c) Write protected  
+   (d) Write through
+
+   answer: b — Write back  
+   explanation: Data is first updated in cache and written to main memory later.
+
+2. **Cache Memory** *[nipu bhai mcq 764]*  
+   Which mapping allows a memory block to be placed in any cache line? [nipu bhai mcq 764]
+
+   (a) Direct mapping  
+   (b) Fully associative mapping  
+   (c) Set-associative mapping  
+   (d) Sequential mapping
+
+   answer: b — Fully associative mapping  
+   explanation: Direct → Fixed line Fully Associative → Any line Set Associative → Any line within a set
+
+3. **Which cache mapping technique allows a main-memory block to be placed in any cache line?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 766]*  
+   (a) Direct mapping  
+   (b) Set-associative mapping  
+   (c) Fully associative map  
+   (d) Fixed mapping
+
+   answer: c — Fully associative map  
+   explanation: In Fully Associative Mapping, any block of main memory can be placed in any available cache line. There are three main cache mapping techniques: i. Direct Mapping: Each memory block maps to only one specific cache line. ii. Fully Associative Mapping: A memory block can be placed in any cache line. iii. Set-Associative Mapping: A memory block can be placed in any cache line within a specific set.
+
+## Intel 8085 & 8086 Microprocessors (2)
+
 
 
 
@@ -26,19 +61,17 @@ MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, 
    answer: c — 20-bit  
    explanation: The 8086 has a 20-bit external address bus, which is why it can address 2^20 = 1 MB of memory. Its data bus is 16 bits wide.
 
-## Memory Hierarchy (1)
+2. **8085 microprocessor has ______ hardware interrupts.** *[nipu bhai mcq 751]*  
+   (a) 2  
+   (b) 3  
+   (c) 4  
+   (d) 5
 
+   answer: d — 5  
+   explanation: The 8085 has five hardware interrupt pins: TRAP, RST 7.5, RST 6.5, RST 5.5 and INTR. (Its software interrupts, RST 0 to RST 7, are separate from these.)
 
-1. **Which of the following is the technique that minimizes the number of write operations to main memory by updating data only in the cache memory and writing to main memory later?** *[Senior Officer (IT) 2025 nipu bhai mcq 581]*  
-   (a) Overlay  
-   (b) Write back  
-   (c) Write protected  
-   (d) Write through
+## Interrupts & I/O (2)
 
-   answer: b — Write back  
-   explanation: Data is first updated in cache and written to main memory later.
-
-## Interrupts & I/O (1)
 
 
 1. **Which of the following is classified as an internal interrupt?** *[Senior Officer (IT) 2025 nipu bhai mcq 582]*  
@@ -50,7 +83,37 @@ MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, 
    answer: b — Division by zero  
    explanation: Division by zero is an internal interrupt (a trap) raised by the CPU while executing an instruction. Power failure, I/O completion and memory parity errors come from outside the processor.
 
+2. **The register that stores all interrupt requests is :** *[nipu bhai mcq 752]*  
+   (a) Interrupt mask register  
+   (b) Interrupt service register  
+   (c) Interrupt request register  
+   (d) Status register
+
+   answer: c — Interrupt request register  
+   explanation: The interrupt request register holds the pending interrupt requests as they arrive. The mask register decides which of them are allowed through, and the service register records which one is currently being served.
+
+## RAID & Storage Architecture (2)
+
+1. **Which RAID level uses mirroring?** *[nipu bhai mcq 765]*  
+   (a) RAID 0  
+   (b) RAID 1  
+   (c) RAID 5  
+   (d) RAID 10
+
+   answer: b — RAID 1  
+   explanation: RAID 1 = Mirroring একই data দুইটি disk-এ রাখা হয়। Disk 1 → Data A Disk 2 → Data A একটি disk fail করলেও data অন্য disk-এ থাকে।
+
+2. **Which RAID level uses block-level striping with distributed parity and can tolerate one disk failure?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 767]*  
+   (a) RAID 0  
+   (b) RAID 1  
+   (c) RAID 5  
+   (d) RAID 6
+
+   answer: c — RAID 5  
+   explanation: RAID level 5 uses block-level striping with distributed parity. RAID 0: Stripped disk array without fault tolerance. RAID 1: Mirroring and Duplexing. RAID 10 (RAID 1+0): Combining Mirroring and Striping. RAID 5: Stripping with distributed parity. RAID 6: Stripping with double parity.
+
 ## Secondary Storage (HDD & Disk Organization) (1)
+
 
 
 1. **Which of the following is major part of time taken when accessing data on the disk?** *[Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 583]*  
@@ -63,6 +126,7 @@ MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, 
    explanation: Seek time - moving the head to the right cylinder - is the largest part of a disk access, which is why disk scheduling algorithms try to shorten it.
 
 ## Addressing Modes & Instruction Formats (1)
+
 
 1. **Which of the following is not a form of memory ?** *[nipu bhai mcq 750]*  
    (a) Instruction cache  

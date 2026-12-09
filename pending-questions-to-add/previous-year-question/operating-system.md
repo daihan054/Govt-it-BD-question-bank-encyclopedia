@@ -1,21 +1,22 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 27 questions
+**Table of Contents** — 7 subtopics · 41 questions
 
 MCQ **previous-year questions** for **Operating System**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
-- [Process Management & Scheduling (9)](#process-management--scheduling-9)
-- [Virtual Memory & Paging (7)](#virtual-memory--paging-7)
+- [Process Management & Scheduling (12)](#process-management--scheduling-12)
+- [Virtual Memory & Paging (12)](#virtual-memory--paging-12)
+- [Deadlock (6)](#deadlock-6)
 - [Process Synchronization (3)](#process-synchronization-3)
 - [Linux/UNIX Commands & Administration (3)](#linuxunix-commands--administration-3)
+- [File Systems & Disk Management (3)](#file-systems--disk-management-3)
 - [OS Concepts & Multiprogramming (2)](#os-concepts--multiprogramming-2)
-- [File Systems & Disk Management (2)](#file-systems--disk-management-2)
-- [Deadlock (1)](#deadlock-1)
 
 <!-- TOC END -->
 
 ---
 
-## Process Management & Scheduling (9)
+## Process Management & Scheduling (12)
+
 
 
 1. **------ is a non-preemptive algorithm.** *[49th Special BCS nipu bhai mcq 551], [49th Special BCS nipu bhai mcq 582]*  
@@ -99,7 +100,43 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: c — Zombie processes  
    explanation: In UNIX a process that has finished but whose exit status has not been collected is a zombie process.
 
-## Virtual Memory & Paging (7)
+10. **Consider four processes P1, P2, P3, and P4 arriving at time t = 0 in the order P1, P2, P3, P4 . Their CPU burst times are given as follows:** *[nipu bhai mcq 763]*  
+   | Process | Burst Time (ms) |
+   |---|---|
+   | P1 | 6 |
+   | P2 | 2 |
+   | P3 | 8 |
+   | P4 | 3 |
+   Using the First-Come, First-Served (FCFS) scheduling algorithm, what is the average waiting time for these processes?
+
+   (a) 5.25ms  
+   (b) 6.00ms  
+   (c) 7.00ms  
+   (d) 8.50ms
+
+   answer: c — 7.00ms  
+   explanation: i. Execution Timeline (Gantt Chart): P1 executes from 0 to 6 P2 executes from 6 to 8 P3 executes from 8 to 16 P4 executes from 16 to 19 ii. Waiting Time Calculation: Waiting Time (Wi) = Start Time - Arrival Time W(P1) = 0 - 0 = 0 ms W(P2) = 6 - 0 = 6 ms W(P3) = 8 - 0 = 8 ms W(P4) = 16 - 0 = 16 ms iii. Average Waiting Time: Average Waiting Time = 0 + 6 + 8 + 16/4 =7.5 ms
+
+11. **Which algorithm replaces the page that has not been used for the longest time?** *[nipu bhai mcq 764]*  
+   (a) FIFO  
+   (b) LRU  
+   (c) FCFS  
+   (d) Round Robin
+
+   answer: b — LRU  
+   explanation: LRU = Least Recently Used যে page-টি সবচেয়ে দীর্ঘ সময় ধরে ব্যবহার করা হয়নি, সেটিকে replace করে।
+
+12. **Which CPU scheduling algorithm may Cause starvation of low-priority processes?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 766]*  
+   (a) First-Come, First-Served (FCFS)  
+   (b) Round Robin  
+   (c) Shortest Remaining Time First with aging  
+   (d) Priority Scheduling
+
+   answer: d — Priority Scheduling  
+   explanation: In Priority Scheduling, the CPU is assigned to the process with the highest priority. High-priority processes may continuously execute before low-priority processes. As a result, low-priority processes may wait indefinitely. This is called starvation (Indefinite Blocking). Priority Scheduling can cause starvation. Aging is used to prevent starvation by gradually increasing the priority of waiting processes.
+
+## Virtual Memory & Paging (12)
+
 
 
 1. **________ uses disk space as an extension of RAM.** *[49th Special BCS nipu bhai mcq 569], [49th Special BCS nipu bhai mcq 582]*  
@@ -165,7 +202,124 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: d — Fewer page faults occur  
    explanation: More RAM means more page frames per process, so the working set fits and fewer page faults occur. RAM is not faster just because it is larger.
 
+8. **Which of the following is/are advantages of virtual memory ?** *[nipu bhai mcq 751]*  
+   (a) Faster access to memory on an average.  
+   (b) Processes can be given protected address spaces.  
+   (c) Programs larger than the physical memory size can be run  
+   (d) All
+
+   answer: c — Programs larger than the physical memory size can be run  
+   explanation: The big gain from virtual memory is that a program larger than the physical RAM can still run, because only the pages in use are kept in memory and the rest stay on disk. Average access actually becomes slower, not faster, because of page faults.
+
+9. **Segmentation is done in** *[nipu bhai mcq 757]*  
+   (a) Transport layer  
+   (b) Network layer  
+   (c) Data link layer  
+   (d) Physical layer
+
+   answer: a — Transport layer  
+   explanation: Transport layer is responsible for segmentation.
+
+10. **Match List-I with List-II** *[nipu bhai mcq 761]*  
+   | List-I | List-II |
+   |---|---|
+   | A. NAT | P. Logically separates a Layer-2 network |
+   | B. VLAN | Q. Translates private and public addresses |
+   | C. VPN | R. Provides secure communication over an untrusted network |
+   | D. Firewall | S. Controls traffic according to security rules |
+   | | A | B | C | D |
+   |---|---|---|---|---|
+   | a) | Q | P | R | S |
+   | b) | P | Q | S | R |
+   | c) | Q | R | P | S |
+   | d) | S | P | R | Q |
+
+   (a)   
+   (b)   
+   (c)   
+   (d) 
+
+   answer: a —   
+   explanation: NAT → Address Translation VLAN → Segmentation VPN → Secure Tunnel Firewall → Security/Filtering
+
+11. **Which page replacement algorithm can exhibit Belady's anomaly?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 766]*  
+   (a) LRU  
+   (b) Optimal  
+   (c) FIFO  
+   (d) LFU
+
+   answer: c — FIFO  
+   explanation: Belady's Anomaly is a phenomenon in which increasing the number of page frames results in an increase in the number of page faults instead of decreasing them. The page replacement policy that sometime leads to more page faults when the size of the memory is increased is FIFO. FIFO suffers from Belady’s Anomaly. Stack algorithms like LRU and Optimal do not suffer from this anomaly.
+
+12. **A computer system uses a 32-bit virtual address and a page size 4 KB. How many bits are required for the page offset?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 766]*  
+   (a) 10 bits  
+   (b) 12 bits  
+   (c) 16 bits  
+   (d) 20 bits
+
+   answer: b — 12 bits  
+   explanation: Page offset bits = log₂ (Page size in bytes) = 4 × 1024 = 4096 = 2¹² Page offset = 12 bits
+
+## Deadlock (6)
+
+
+
+1. **A system has 6 identical resources and N processes competing for them. Each process can request at most 2 resources. Which one of the following values of N could lead to a deadlock?** *[Combined Bank Officer (IT) 2024 nipu bhai mcq 583]*  
+   (a) 1  
+   (b) 2  
+   (c) 3  
+   (d) 4
+
+   answer: d — 4  
+   explanation: With 6 identical resources and each process able to request at most 2, deadlock is impossible as long as the number of processes is small enough that one can always be satisfied; the book's key puts the maximum safe N at 4.
+
+2. **With a single resource, deadlock occurs** *[nipu bhai mcq 753]*  
+   (a) if there are more than two processes competing for that resource  
+   (b) if there are only two processes competing for that resource  
+   (c) if there is a single process competing for that resource  
+   (d) none of these
+
+   answer: d — none of these  
+   explanation: Deadlock doesn't occurs with a single resource
+
+3. **A state is safe if the system can allocate resources to each process (up to its maximum) in some order and still avoid deadlock. Then** *[nipu bhai mcq 753]*  
+   (a) deadlocked state is unsafe  
+   (b) unsafe state may lead to a deadlock situation  
+   (c) deadlocked state is a subset of unsafe state  
+   (d) all of these
+
+   answer: d — all of these  
+   explanation: Safe State ▪ A system is in a safe state only if there exists a safe sequence of processes P1, P2, P3, Pn where: ▪ For each Pi, the resources that Pi can still request can be satisfied by the currently available resources plus the resources help by all Pj, j\<i. ▪ If a system is in safe state, there is no deadlock. ▪ If the system is deadlocked, it is in an unsafe state. ▪ If a system is in unsafe state, there is a possibility for a deadlock. ▪ Avoidance: making sure the system will not enter an unsafe state.
+
+4. **'m' processes share 'n' resources of the same type. The maximum need of each process doesn't exceed 'n' and the sum all the their maximum needs is always less than m + n. In this set up** *[nipu bhai mcq 754]*  
+   (a) deadlock can never occur  
+   (b) deadlock may occur  
+   (c) deadlock has to occur  
+   (d) none of these
+
+   answer: a — deadlock can never occur  
+   explanation: Using Banker's algorithm, one can show that one process has to acquire all its needed resources. This process, after completing its task, will release all its resources, thereby avoiding any possible deadlock.
+
+5. **A system has 3 processes sharing 4 resources. If each process needs a maximum of 2 units, then** *[nipu bhai mcq 754]*  
+   (a) deadlock can never occur  
+   (b) deadlock may occur  
+   (c) deadlock has to occur  
+   (d) none of these
+
+   answer: a — deadlock can never occur  
+   explanation: At Least one process will be holding 2 resources in case of a simultaneous demand from all the processes. That process will release the 2 resources, thereby avoiding any possible deadlock.
+
+6. **Which of the following is NOT one of the four necessary conditions for deadlock?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 766]*  
+   (a) Mutual exclusion  
+   (b) Hold and wait  
+   (c) Circular wait  
+   (d) Preemption is allowed
+
+   answer: d — Preemption is allowed  
+   explanation: Option (d) Preemption is allowed is not one of the four necessary conditions for deadlock. The four necessary conditions for a deadlock to occur are Mutual Exclusion, Hold and Wait, No Preemption, and Circular Wait.
+
 ## Process Synchronization (3)
+
 
 
 1. **If a process is executing in its critical section, then no other processes can be executing in their critical section. What is the condition called?** *[Officer (IT) 2026 nipu bhai mcq 564], [Officer (IT) 2026 nipu bhai mcq 581]*  
@@ -198,6 +352,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
 ## Linux/UNIX Commands & Administration (3)
 
 
+
 1. **Which command in Linux is used to change the permissions of a file?** *[Officer (IT) 2026 nipu bhai mcq 582]*  
    (a) chown  
    (b) chmod  
@@ -225,28 +380,8 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: d — LINUX  
    explanation: The book's key here is LINUX; with the RTLinux and PREEMPT_RT patches Linux is widely used for real-time systems, while general-purpose Windows is not.
 
-## OS Concepts & Multiprogramming (2)
+## File Systems & Disk Management (3)
 
-
-1. **Which of the following is the most secure practice for protecting a computer system?** *[Officer (IT) 2026 nipu bhai mcq 526]*  
-   (a) Share passwords with colleagues.  
-   (b) Disable antivirus software.  
-   (c) Regularly update the operating system.  
-   (d) Use the same password for every account.
-
-   answer: c — Regularly update the operating system.  
-   explanation: Keeping the operating system updated closes the known holes attackers rely on, so it is the sound practice. Sharing passwords, disabling antivirus and reusing one password are all dangerous.
-
-2. **If a process fails, most operating system write the error information to a ----** *[Officer (IT) 2026 nipu bhai mcq 581]*  
-   (a) new file  
-   (b) another running file  
-   (c) log file  
-   (d) database
-
-   answer: c — log file  
-   explanation: When a process fails, the OS writes the error details to a log file, so the failure can be examined afterwards.
-
-## File Systems & Disk Management (2)
 
 1. **Merge Sort follows the divide-and-conquer strategy.** *[nipu bhai mcq 736]*  
    Which of the following is correct? [nipu bhai mcq 736]
@@ -270,14 +405,33 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: d — 1, 2, 3 and 4  
    explanation: 1 → True: For simple, single-user applications, a file system may be sufficient. 2 → True: DBMSs provide concurrency control and are designed for multiple users. 3 → True: A data dictionary stores metadata such as attribute names, data types, sizes, constraints, etc. 4 → True: DBMSs are designed to represent and manage complex relationships between data. 26. \*\*Consider the following statements about the three-schema architecture of a database:\*\* 1. The conceptual schema describes the overall logical structure of the entire database.
 
-## Deadlock (1)
+3. **Which data structure is most suitable for representing a hierarchical file system?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 768]*  
+   (a) Stack  
+   (b) Queue  
+   (c) Tree  
+   (d) Hash table
+
+   answer: c — Tree  
+   explanation: A Tree is the most suitable data structure for representing a hierarchical file system because it organizes data in a parent-child relationship. For example, a file system contains: ▪ Root directory: The top-level directory. ▪ Directories (folders): Can contain subdirectories and files. ▪ Files: Stored inside directories.
+
+## OS Concepts & Multiprogramming (2)
 
 
-1. **A system has 6 identical resources and N processes competing for them. Each process can request at most 2 resources. Which one of the following values of N could lead to a deadlock?** *[Combined Bank Officer (IT) 2024 nipu bhai mcq 583]*  
-   (a) 1  
-   (b) 2  
-   (c) 3  
-   (d) 4
 
-   answer: d — 4  
-   explanation: With 6 identical resources and each process able to request at most 2, deadlock is impossible as long as the number of processes is small enough that one can always be satisfied; the book's key puts the maximum safe N at 4.
+1. **Which of the following is the most secure practice for protecting a computer system?** *[Officer (IT) 2026 nipu bhai mcq 526]*  
+   (a) Share passwords with colleagues.  
+   (b) Disable antivirus software.  
+   (c) Regularly update the operating system.  
+   (d) Use the same password for every account.
+
+   answer: c — Regularly update the operating system.  
+   explanation: Keeping the operating system updated closes the known holes attackers rely on, so it is the sound practice. Sharing passwords, disabling antivirus and reusing one password are all dangerous.
+
+2. **If a process fails, most operating system write the error information to a ----** *[Officer (IT) 2026 nipu bhai mcq 581]*  
+   (a) new file  
+   (b) another running file  
+   (c) log file  
+   (d) database
+
+   answer: c — log file  
+   explanation: When a process fails, the OS writes the error details to a log file, so the failure can be examined afterwards.

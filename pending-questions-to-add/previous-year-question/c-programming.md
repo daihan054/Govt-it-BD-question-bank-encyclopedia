@@ -1,16 +1,17 @@
 <!-- TOC START -->
-**Table of Contents** — 2 subtopics · 6 questions
+**Table of Contents** — 2 subtopics · 12 questions
 
 MCQ **previous-year questions** for **C Programming**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
-- [Storage Classes & Scope (4)](#storage-classes--scope-4)
+- [Storage Classes & Scope (10)](#storage-classes--scope-10)
 - [Pointers & Memory Allocation (2)](#pointers--memory-allocation-2)
 
 <!-- TOC END -->
 
 ---
 
-## Storage Classes & Scope (4)
+## Storage Classes & Scope (10)
+
 
 
 1. **Virtually memory হিসেবে RAM এর পাশাপাশি কোনটি ব্যবহার হয়?** *[BPSC Assistant Network Engineer 2019 nipu bhai mcq 570]*  
@@ -49,7 +50,62 @@ MCQ **previous-year questions** for **C Programming**, transcribed from the Nipu
    answer: b — Higher bit density and low power consumption  
    explanation: A DRAM cell is one transistor and one capacitor, while an SRAM cell needs about six transistors, so DRAM packs far more bits in the same area (higher bit density) and uses less power per bit. The price is that DRAM must be refreshed constantly.
 
+5. **Disadvantage of dynamic RAM over static RAM is** *[nipu bhai mcq 751]*  
+   (a) Higher power consumption  
+   (b) Variable speed  
+   (c) Need to refresh the capacitor charge every once in two milliseconds  
+   (d) Lower Packing density
+
+   answer: c — Need to refresh the capacitor charge every once in two milliseconds  
+   explanation: Each DRAM cell keeps its bit as a charge on a tiny capacitor, and that charge leaks away, so every cell has to be refreshed hundreds of times a second by extra circuitry. Static RAM uses flip-flops, which hold their state as long as the power is on and need no refresh.
+
+6. **Which of the following is the internal memory of the system (computer) ?** *[nipu bhai mcq 751]*  
+   (a) CPU register  
+   (b) Cache  
+   (c) Main memory  
+   (d) All of these
+
+   answer: d — All of these  
+   explanation: Internal memory means the storage inside the machine that the CPU can reach directly: the CPU registers, the cache and the main memory. Disks and other external media are secondary storage, not internal memory.
+
+7. **An advantage of memory interfacing is that** *[nipu bhai mcq 751]*  
+   (a) A large memory is obtained  
+   (b) Effective speed of the memory is increased  
+   (c) The cost of the memory is reduced  
+   (d) A volatile memory is obtained
+
+   answer: b — Effective speed of the memory is increased  
+   explanation: Memory interfacing arranges several memory chips (and levels such as cache) so that the processor is served without waiting, which raises the effective speed of the memory system as the CPU sees it.
+
+8. **Data warehouse is** *[nipu bhai mcq 754]*  
+   (a) The actual discovery phase of a knowledge discovery process  
+   (b) The stage of selecting the right data for a KDD process  
+   (c) A subject-oriented integrated time variant non-volatile collection of data in support of management  
+   (d) None of these
+
+   answer: c — A subject-oriented integrated time variant non-volatile collection of data in support of management  
+   explanation: A data warehouse is a subject-oriented, integrated, time-variant and non-volatile collection of data built to support management decisions — that is Inmon's classic definition.
+
+9. **Testing which performed first is ---** *[nipu bhai mcq 756]*  
+   (a) Dynamic testing  
+   (b) Black box testing  
+   (c) White box testing  
+   (d) Static testing
+
+   answer: d — Static testing  
+   explanation: Static testing — reviews, walkthroughs and inspections of the documents and the code — can be done before the program is even runnable, so it comes first. Dynamic testing needs working code to execute.
+
+10. **Which of the following is the fastest storage location?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 769]*  
+   (a) L2 cache  
+   (b) CPU register  
+   (c) RAM  
+   (d) Hard disk
+
+   answer: b — CPU register  
+   explanation: CPU registers are the fastest because they are built directly inside the CPU core, allowing the processor to access data almost instantaneously. The complete speed hierarchy from fastest to slowest is exactly as follows: Registers > L1 Cache > L2 Cache > L3 Cache > RAM (Main Memory) > Secondary Storage (Hard disk/SSD).
+
 ## Pointers & Memory Allocation (2)
+
 
 1. **Which of the following statements is correct?** *[nipu bhai mcq 746]*  
    (a) Base class pointer cannot point to derived class.  

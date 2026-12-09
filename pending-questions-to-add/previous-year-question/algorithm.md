@@ -1,16 +1,18 @@
 <!-- TOC START -->
-**Table of Contents** — 2 subtopics · 4 questions
+**Table of Contents** — 3 subtopics · 5 questions
 
 MCQ **previous-year questions** for **Algorithm**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
 - [Sorting Algorithms (2)](#sorting-algorithms-2)
 - [Complexity & Analysis (2)](#complexity--analysis-2)
+- [Dynamic Programming & Greedy (1)](#dynamic-programming--greedy-1)
 
 <!-- TOC END -->
 
 ---
 
 ## Sorting Algorithms (2)
+
 
 1. **Linked lists are not suitable to for the implementation of?** *[nipu bhai mcq 731]*  
    (a) Insertion sort  
@@ -32,6 +34,7 @@ MCQ **previous-year questions** for **Algorithm**, transcribed from the Nipu bha
 
 ## Complexity & Analysis (2)
 
+
 1. **Which one in the following is false?** *[nipu bhai mcq 735]*  
    (a) Merge Sort is often used in combination with Insertion Sort to form hybrid sorting algorithms  
    (b) Worst case time complexity is T(N) = T(N-1) + O(N)  
@@ -49,3 +52,14 @@ MCQ **previous-year questions** for **Algorithm**, transcribed from the Nipu bha
 
    answer: d — All of the above  
    explanation: 23. Consider the following statements about sorting algorithms: 1. Merge Sort has O(n log n) worst-case time complexity. 2. Standard Quick Sort can have O(n²) worst-case time complexity.
+
+## Dynamic Programming & Greedy (1)
+
+1. **For coin denominations (1, 3, 4) and a target of 6, which statement is correct?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 770]*  
+   (a) The greedy method and the optimal solution both use 2 coins  
+   (b) The greedy method uses 3 coins, but the optimal solution uses 2 coins  
+   (c) The greedy method uses 2 coins, but the optimal solution uses 3 coins  
+   (d) The greedy method and the optimal solution both use 3 coins 24
+
+   answer: b — The greedy method uses 3 coins, but the optimal solution uses 2 coins  
+   explanation: Given, Coin denominations = 1, 3, 4 Target = 6 Step 1: Greedy Method Choose the largest coin first: 4 → Remaining = 2 1 → Remaining = 1 1 → Remaining = 0 Total = 3 coins (4 + 1 + 1) Step 2: Optimal Solution Choose: 3 + 3 = 63 + 3 = 6 Total = 2 coins So, correct option is (b) the greedy method uses 3 coins, but the optimal solution uses 2 coins. Greedy algorithms do not always produce the optimal solution.

@@ -1,5 +1,5 @@
 <!-- TOC START -->
-**Table of Contents** — 10 subtopics · 57 questions
+**Table of Contents** — 10 subtopics · 59 questions
 
 MCQ **previous-year questions** for **Database**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
@@ -7,7 +7,7 @@ MCQ **previous-year questions** for **Database**, transcribed from the Nipu bhai
 - [Transaction Management & ACID (10)](#transaction-management--acid-10)
 - [DBMS Concepts & Architecture (8)](#dbms-concepts--architecture-8)
 - [Relational Model & Terminology (8)](#relational-model--terminology-8)
-- [Keys in DBMS (5)](#keys-in-dbms-5)
+- [Keys in DBMS (7)](#keys-in-dbms-7)
 - [Normalization (5)](#normalization-5)
 - [SQL Joins (3)](#sql-joins-3)
 - [Indexing & Query Optimization (1)](#indexing--query-optimization-1)
@@ -19,6 +19,7 @@ MCQ **previous-year questions** for **Database**, transcribed from the Nipu bhai
 ---
 
 ## SQL Commands & Queries (15)
+
 
 
 
@@ -172,6 +173,7 @@ MCQ **previous-year questions** for **Database**, transcribed from the Nipu bhai
 
 ## Transaction Management & ACID (10)
 
+
 1. **Abbreviate ACID?** *[nipu bhai mcq 741]*  
    (a) Atomicity, Consistency, Isolation, Durability  
    (b) Atomicity, Concurrency, Isolation, Duplicity  
@@ -272,6 +274,7 @@ MCQ **previous-year questions** for **Database**, transcribed from the Nipu bhai
 
 
 
+
 1. **What does the DNS database contain?** *[Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 486]*  
    (a) Name server Records  
    (b) Hostname-to-address records  
@@ -345,6 +348,7 @@ MCQ **previous-year questions** for **Database**, transcribed from the Nipu bhai
    explanation: A plain file system can be faster than a DBMS when the application has stringent real-time needs and simple, fixed access patterns, because it avoids the DBMS's extra layers. Multiple users, complex relationships and shared access are the very reasons to choose a DBMS. NOTE: the book keys “multiple users wish to access the data”, which is the opposite of the usual answer, so this key should be reviewed.
 
 ## Relational Model & Terminology (8)
+
 
 1. **Consider a relation STUDENT with the following structure:** *[nipu bhai mcq 737]*  
    | Roll_No | Name | Department | CGPA |
@@ -430,7 +434,8 @@ MCQ **previous-year questions** for **Database**, transcribed from the Nipu bhai
    answer: d — domain.  
    explanation: The set of all permitted values for an attribute is its domain — for example the domain of a “grade” column might be {A, B, C, D, F}. An attribute is the column itself, a tuple is a row, and degree is the number of attributes.
 
-## Keys in DBMS (5)
+## Keys in DBMS (7)
+
 
 
 
@@ -480,7 +485,26 @@ MCQ **previous-year questions** for **Database**, transcribed from the Nipu bhai
    answer: b — A is not a candidate key  
    explanation: A candidate key must be unique and must never be NULL. Since the column A contains NULL values, A cannot be a candidate key (and therefore cannot be the primary key either).
 
+6. **Data dictionary is** *[nipu bhai mcq 754]*  
+   (a) Large collection of data mostly stored in a computer system  
+   (b) The removal of noise errors and incorrect input from a database  
+   (c) The systematic description of the syntactic structure of a specific database. It describes the structure of the attributes the tables and foreign key relations hips.  
+   (d) None of these
+
+   answer: c — The systematic description of the syntactic structure of a specific database. It describes the structure of the attributes the tables and foreign key relations hips.  
+   explanation: A data dictionary is the systematic description of the syntactic structure of the data — the names, types, widths and meanings of every data item, kept as metadata about the database.
+
+7. **Data cleaning is** *[nipu bhai mcq 754]*  
+   (a) Large collection of data mostly stored in a computer system  
+   (b) The removal of noise errors and incorrect input from a database  
+   (c) The systematic description of the syntactic structure of a specific database. It describes the structure of the attributes of the tables and foreign key relationships.  
+   (d) None of these
+
+   answer: b — The removal of noise errors and incorrect input from a database  
+   explanation: Data cleaning is the step that removes noise, errors and inconsistent records from the data before it is analysed, so that the results of mining or reporting can be trusted.
+
 ## Normalization (5)
+
 
 1. **Which is a bottom-up approach to database design that design by examining the relationship between attributes:** *[nipu bhai mcq 742]*  
    (a) Functional dependency  
@@ -529,6 +553,7 @@ MCQ **previous-year questions** for **Database**, transcribed from the Nipu bhai
 
 ## SQL Joins (3)
 
+
 1. **Cartesian product in relational algebra is** *[nipu bhai mcq 737]*  
    (a) a Unary operator.  
    (b) a Binary operator.  
@@ -558,6 +583,7 @@ MCQ **previous-year questions** for **Database**, transcribed from the Nipu bhai
 
 ## Indexing & Query Optimization (1)
 
+
 1. **Match the following:** *[nipu bhai mcq 734]*  
    | List - I | List - II |
    |---|---|
@@ -582,6 +608,7 @@ MCQ **previous-year questions** for **Database**, transcribed from the Nipu bhai
 
 ## PL/SQL & Triggers (1)
 
+
 1. **The conceptual view represents only a particular user's portion of the database.** *[nipu bhai mcq 736]*  
    Which of the following statements are correct? [nipu bhai mcq 736]
 
@@ -594,6 +621,7 @@ MCQ **previous-year questions** for **Database**, transcribed from the Nipu bhai
    explanation: 1 → True: Conceptual schema represents the complete logical structure of the database. 2 → True: External schemas provide user-specific views. 3 → True: Internal schema deals with physical storage details. 4 → False: A particular user's view belongs to the external schema, not the conceptual schema.
 
 ## ER Diagram & Data Modeling (1)
+
 
 1. **An entity set that does not have sufficient attributes to form a primary key is a** *[nipu bhai mcq 738]*  
    (a) strong entity set.  

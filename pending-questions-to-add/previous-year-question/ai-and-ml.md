@@ -1,18 +1,70 @@
 <!-- TOC START -->
-**Table of Contents** — 4 subtopics · 4 questions
+**Table of Contents** — 4 subtopics · 7 questions
 
 MCQ **previous-year questions** for **AI & Machine Learning**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
+- [Neural Networks & Deep Learning (3)](#neural-networks--deep-learning-3)
+- [Machine Learning Concepts (2)](#machine-learning-concepts-2)
 - [Search & Problem Solving (1)](#search--problem-solving-1)
-- [Neural Networks & Deep Learning (1)](#neural-networks--deep-learning-1)
 - [AI Fundamentals & Languages (1)](#ai-fundamentals--languages-1)
-- [Machine Learning Concepts (1)](#machine-learning-concepts-1)
 
 <!-- TOC END -->
 
 ---
 
+## Neural Networks & Deep Learning (3)
+
+
+1. **What is the Purpose of a Neural Network in AI?** *[Senior Officer (IT) 2026 nipu bhai mcq 688]*  
+   (a) To store files permanently in a computer  
+   (b) To enable machines to learn patterns and make decisions from data  
+   (c) To increase the speed of computer hardware  
+   (d) To create computer networks only
+
+   answer: b — To enable machines to learn patterns and make decisions from data  
+   explanation: A neural network is the part of an AI system that learns. It is built from layers of simple units whose connection weights are adjusted during training, so the network picks up patterns in the data and can then classify, predict or decide on new inputs. It has nothing to do with storing files, speeding up hardware, or wiring computers together — a “computer network” and a “neural network” are different things despite the similar name.
+
+2. **AI systems that use neuron structures to, recognize patterns in data, is** *[nipu bhai mcq 755]*  
+   (a) neural network  
+   (b) fuzzy logic  
+   (c) intelligent agent  
+   (d) genetic algorithms
+
+   answer: a — neural network  
+   explanation: A neural network is the AI technique that mimics the structure of neurons: layers of simple units whose connection weights are trained, which makes it good at recognising patterns in data.
+
+3. **AI systems that use approximate reasoning to process ambiguous data, is** *[nipu bhai mcq 755]*  
+   (a) neural network  
+   (b) fuzzy logic  
+   (c) intelligent agent  
+   (d) genetic algorithms
+
+   answer: b — fuzzy logic  
+   explanation: Fuzzy logic handles vague or ambiguous information by allowing degrees of truth between 0 and 1, instead of a plain yes or no, so it can reason approximately — as in “the water is fairly hot”.
+
+## Machine Learning Concepts (2)
+
+
+1. **In machine learning, supervised learning means:** *[49th Special BCS nipu bhai mcq 688]*  
+   (a) Training with unlabeled data  
+   (b) No training is required  
+   (c) Training with labeled data  
+   (d) Only reinforcement signals are used
+
+   answer: c — Training with labeled data  
+   explanation: Training with labeled data In supervised learning, the model is trained using labeled data, where both input and correct output are provided. Unlabeled data → Unsupervised learning No training → Incorrect Reinforcement signals → Reinforcement learning
+
+2. **Which ML type uses labeled training data?** *[nipu bhai mcq 765]*  
+   (a) Unsupervised learning  
+   (b) Reinforcement learning  
+   (c) Supervised learning  
+   (d) Semi-random learning
+
+   answer: c — Supervised learning  
+   explanation: Supervised Learning-এ input-এর সাথে correct output/label দেওয়া থাকে। \*\*Example:\*\* Input: House features Label: House price Model শেখে: Input → Expected Output ## Combined Bank — Assistant Programmer- 25106 — Date: 31.10.2026 (Time: 1 Hour, Marks: 100)
+
 ## Search & Problem Solving (1)
+
 
 
 1. **Hill climbing search is a?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 483]*  
@@ -24,18 +76,8 @@ MCQ **previous-year questions** for **AI & Machine Learning**, transcribed from 
    answer: a — Local Maxima  
    explanation: Hill climbing keeps moving to a better neighbouring state and stops when no neighbour is better, so it can settle on a local maximum rather than the global one.
 
-## Neural Networks & Deep Learning (1)
-
-1. **What is the Purpose of a Neural Network in AI?** *[Senior Officer (IT) 2026 nipu bhai mcq 688]*  
-   (a) To store files permanently in a computer  
-   (b) To enable machines to learn patterns and make decisions from data  
-   (c) To increase the speed of computer hardware  
-   (d) To create computer networks only
-
-   answer: b — To enable machines to learn patterns and make decisions from data  
-   explanation: A neural network is the part of an AI system that learns. It is built from layers of simple units whose connection weights are adjusted during training, so the network picks up patterns in the data and can then classify, predict or decide on new inputs. It has nothing to do with storing files, speeding up hardware, or wiring computers together — a “computer network” and a “neural network” are different things despite the similar name.
-
 ## AI Fundamentals & Languages (1)
+
 
 1. **What is AI Development?** *[Senior Officer (IT) 2026 nipu bhai mcq 688]*  
    (a) The process of creating systems that can perform tasks requiring human intelligence  
@@ -45,14 +87,3 @@ MCQ **previous-year questions** for **AI & Machine Learning**, transcribed from 
 
    answer: a — The process of creating systems that can perform tasks requiring human intelligence  
    explanation: AI development means building systems that carry out tasks which normally need human intelligence — understanding language, recognising images, reasoning, planning and learning from experience. The work involves collecting data, choosing and training a model, then testing and deploying it. Repairing hardware, designing networks or improving internet speed are ordinary IT jobs, not AI development.
-
-## Machine Learning Concepts (1)
-
-1. **In machine learning, supervised learning means:** *[49th Special BCS nipu bhai mcq 688]*  
-   (a) Training with unlabeled data  
-   (b) No training is required  
-   (c) Training with labeled data  
-   (d) Only reinforcement signals are used
-
-   answer: c — Training with labeled data  
-   explanation: Training with labeled data In supervised learning, the model is trained using labeled data, where both input and correct output are provided. Unlabeled data → Unsupervised learning No training → Incorrect Reinforcement signals → Reinforcement learning
