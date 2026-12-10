@@ -1,18 +1,82 @@
 #!/usr/bin/env python3
-"""Local server for the MCQ exam app.  Run:  python serve.py   (Python 3, no installs)
+"""Local Live MCQ style app.  Run:  python serve.py [port]   (Python 3, nothing to install)
 
-  http://localhost:8000          -> exam list + tracker dashboard
-  POST /api/results              -> saves an attempt to tracker/results/*.json
-  GET  /api/results              -> returns every saved attempt
+  GET  /api/bank             all questions, read from the repo's Markdown at start-up
+  GET  /api/state            results, practice log, bookmarks, settings
+  POST /api/results          save an exam attempt   -> tracker/results/
+  POST /api/practice         log practice answers   -> tracker/practice/<date>.json
+  POST /api/bookmarks        save favourite ids     -> tracker/bookmarks.json
+  POST /api/settings         save settings          -> tracker/settings.json
+  GET  /repo/<path>          question images
 """
 import json, re, sys, threading, webbrowser
 from datetime import datetime
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
+from urllib.parse import unquote
+
+import bank
 
 ROOT = Path(__file__).resolve().parent
-RESULTS = ROOT / "tracker" / "results"
-PORT = int(sys.argv[1]) if len(sys.argv) > 1 else 8000
+TRACK = ROOT / "tracker"
+RESULTS, PRACTICE = TRACK / "results", TRACK / "practice"
+PUBLIC = {"index.html", "app.js", "app.css"}
+IMAGES = {".png", ".jpg", ".jpeg", ".webp", ".gif", ".svg"}
+LOCK = threading.Lock()
+BANK = b""
+
+
+def read_json(path, default):
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return default
+
+
+def write_json(path, data):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_suffix(".tmp")
+    tmp.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+    tmp.replace(path)
+
+
+def old_attempt(result):
+    """Attempts saved by the earlier EXAM app keep only ids: add the question text."""
+    if all("q" in a for a in result.get("answers", [])):
+        return result
+    exam = read_json(ROOT / "exams" / (str(result.get("exam_id")) + ".json"), {})
+    questions = {q["id"]: q for q in exam.get("questions", [])}
+    for a in result.get("answers", []):
+        q = questions.get(a.get("id"))
+        if q:
+            a.update(q=q["text"], options=q["options"], topic=q["topic"],
+                     id=bank.question_id(q["topic"], q["text"], q["options"]))
+    return result
+
+
+def saved_exams():
+    """Hand reviewed exams in exams/ (built by scripts/build_exam.py)."""
+    out = []
+    for exam in read_json(ROOT / "exams" / "index.json", []):
+        full = read_json(ROOT / "exams" / (exam["id"] + ".json"), {})
+        out.append({"id": exam["id"], "title": exam["title"], "minutes": exam["duration_min"],
+                    "ids": [bank.question_id(q["topic"], q["text"], q["options"]) for q in full.get("questions", [])]})
+    return out
+
+
+def state():
+    results = []
+    for p in sorted(RESULTS.glob("*.json")):
+        data = read_json(p, None)
+        if data:
+            data["file"] = p.name
+            results.append(old_attempt(data))
+    practice = []
+    for p in sorted(PRACTICE.glob("*.json")):
+        practice += read_json(p, [])
+    return {"exams": saved_exams(), "results": results, "practice": practice,
+            "bookmarks": read_json(TRACK / "bookmarks.json", []),
+            "settings": read_json(TRACK / "settings.json", {})}
 
 
 class Handler(SimpleHTTPRequestHandler):
@@ -23,53 +87,96 @@ class Handler(SimpleHTTPRequestHandler):
         self.send_header("Cache-Control", "no-store")
         super().end_headers()
 
-    def _json(self, code, obj):
-        body = json.dumps(obj, ensure_ascii=False).encode("utf-8")
-        self.send_response(code)
-        self.send_header("Content-Type", "application/json; charset=utf-8")
+    def local(self):
+        """Refuse requests that reach this PC under another site's name."""
+        host = self.headers.get("Host", "").rsplit(":", 1)[0]
+        return host in ("localhost", "127.0.0.1")
+
+    def send_bytes(self, body, kind):
+        self.send_response(200)
+        self.send_header("Content-Type", kind)
         self.send_header("Content-Length", str(len(body)))
         self.end_headers()
         self.wfile.write(body)
 
+    def send_obj(self, obj):
+        self.send_bytes(json.dumps(obj, ensure_ascii=False).encode("utf-8"), "application/json; charset=utf-8")
+
     def do_GET(self):
-        if self.path.split("?")[0] == "/api/results":
-            out = []
-            for p in sorted(RESULTS.glob("*.json")):
-                try:
-                    d = json.loads(p.read_text(encoding="utf-8"))
-                    d["file"] = p.name
-                    out.append(d)
-                except Exception:
-                    pass
-            return self._json(200, out)
-        return super().do_GET()
+        if not self.local():
+            return self.send_error(403)
+        path = unquote(self.path.split("?")[0])
+        if path == "/api/bank":
+            return self.send_bytes(BANK, "application/json; charset=utf-8")
+        if path == "/api/state":
+            return self.send_obj(state())
+        if path.startswith("/repo/"):
+            target = (bank.REPO / path[6:]).resolve()
+            if bank.REPO not in target.parents or target.suffix.lower() not in IMAGES or not target.is_file():
+                return self.send_error(404)
+            return self.send_bytes(target.read_bytes(), self.guess_type(str(target)))
+        name = path.lstrip("/") or "index.html"
+        if name in PUBLIC or (name.startswith("vendor/") and ".." not in name):
+            self.path = "/" + name
+            return super().do_GET()
+        self.send_error(404)
+
+    def do_HEAD(self):
+        self.send_error(405)
 
     def do_POST(self):
-        if self.path.split("?")[0] != "/api/results":
-            return self._json(404, {"error": "not found"})
+        if not self.local() or not self.headers.get("Content-Type", "").startswith("application/json"):
+            return self.send_error(403)
         try:
-            n = int(self.headers.get("Content-Length", 0))
-            data = json.loads(self.rfile.read(n).decode("utf-8"))
-            exam = re.sub(r"[^A-Za-z0-9_-]", "", str(data["exam_id"]))[:60] or "exam"
-            stamp = datetime.now().strftime("%Y-%m-%dT%H%M%S")
-            RESULTS.mkdir(parents=True, exist_ok=True)
-            name = "%s_%s.json" % (exam, stamp)
-            (RESULTS / name).write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
-            self._json(200, {"saved": name})
+            data = json.loads(self.rfile.read(int(self.headers.get("Content-Length", 0))).decode("utf-8"))
+            with LOCK:
+                if self.path == "/api/results":
+                    exam = re.sub(r"[^A-Za-z0-9_-]", "", str(data["exam_id"]))[:60] or "exam"
+                    name = "%s_%s.json" % (exam, datetime.now().strftime("%Y-%m-%dT%H%M%S%f"))
+                    write_json(RESULTS / name, data)
+                    return self.send_obj({"saved": name})
+                if self.path == "/api/practice":
+                    path = PRACTICE / (datetime.now().strftime("%Y-%m-%d") + ".json")
+                    write_json(path, read_json(path, []) + list(data))
+                elif self.path == "/api/bookmarks":
+                    write_json(TRACK / "bookmarks.json", list(data))
+                elif self.path == "/api/settings":
+                    write_json(TRACK / "settings.json", dict(data))
+                else:
+                    return self.send_error(404)
+            self.send_obj({"ok": True})
         except Exception as e:
-            self._json(400, {"error": str(e)})
+            self.send_error(400, explain=str(e))
 
     def log_message(self, fmt, *args):
         pass
 
 
-if __name__ == "__main__":
-    srv = ThreadingHTTPServer(("127.0.0.1", PORT), Handler)
-    url = "http://localhost:%d" % PORT
-    print("MCQ exam app running at %s   (Ctrl+C to stop)" % url)
-    print("Results are saved in %s" % RESULTS)
-    threading.Timer(0.8, lambda: webbrowser.open(url)).start()
+def main():
+    global BANK
+    print("Reading questions from the repo ...")
+    questions = bank.load()
+    BANK = json.dumps(questions, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+    port = next((int(a) for a in sys.argv[1:] if a.isdigit()), 8000)
+    for p in range(port, port + 10):
+        try:
+            if sys.platform == "win32":
+                ThreadingHTTPServer.allow_reuse_address = False
+            server = ThreadingHTTPServer(("127.0.0.1", p), Handler)
+            break
+        except OSError:
+            continue
+    else:
+        sys.exit("No free port between %d and %d." % (port, port + 9))
+    url = "http://localhost:%d" % server.server_address[1]
+    print("%d questions loaded. Open %s   (Ctrl+C to stop)" % (len(questions), url))
+    if "--no-browser" not in sys.argv:
+        threading.Timer(0.8, lambda: webbrowser.open(url)).start()
     try:
-        srv.serve_forever()
+        server.serve_forever()
     except KeyboardInterrupt:
         print("\nstopped")
+
+
+if __name__ == "__main__":
+    main()

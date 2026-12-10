@@ -1,0 +1,216 @@
+"""Reads the MCQ Markdown files of this repo into a list of question dicts.
+
+Run  python bank.py  to print how many questions were read.
+"""
+import hashlib, re
+from pathlib import Path
+from urllib.parse import quote
+
+REPO = Path(__file__).resolve().parent.parent
+SOURCES = [("previous", REPO / "1. All-previous-year-answer" / "mcq-answers"),
+           ("practice", REPO / "3. Practice-mcq-answer-only")]
+
+START = re.compile(r"^\d+\.\s+(.*)$")
+TAG = re.compile(r"\s*\*\[(.+)\]\*\s*$")
+ANSWER = re.compile(r"^\s*\**answer\**\s*:\s*\**\s*(.*)$", re.I)
+EXPL = re.compile(r"^\s*\**explanation\**\s*:\s?(.*)$", re.I)
+OPTION = re.compile(r"^\s*(?:[-*]\s+)?(?:\(([A-Ea-eকখগঘঙ])\)|([A-Ea-eকখগঘঙ])[).])(?:\s+(.*))?$")
+GROUPS = ["abcde", "কখগঘঙ"]
+IMAGE = re.compile(r"!\[([^\]]*)\]\(\s*<?([^)>]+?)>?\s*\)")
+
+
+def norm(text):
+    return re.sub(r"[\W_]+", "", text.lower())
+
+
+def question_id(topic, text, options):
+    images = "".join(IMAGE.findall(text) and [m[1] for m in IMAGE.findall(text)] or [])
+    key = "|".join([topic, norm(text), images] + sorted(norm(o) or o.strip() for o in options))
+    return hashlib.sha1(key.encode("utf-8")).hexdigest()[:12]
+
+
+def position(letter):
+    for group in GROUPS:
+        if letter.lower() in group:
+            return group.index(letter.lower())
+    return None
+
+
+def strip_indent(line):
+    return line[3:] if line.startswith("   ") else line.lstrip() if line.startswith(" ") else line
+
+
+def clean(lines):
+    # trailing double space = Markdown line break; the web page keeps newlines itself
+    return "\n".join(l.rstrip() for l in lines).strip("\n").strip()
+
+
+def fix_images(text, folder):
+    def repl(m):
+        src = m.group(2)
+        if re.match(r"^(https?:|data:)", src):
+            return m.group(0)
+        path = (folder / src).resolve()
+        try:
+            rel = path.relative_to(REPO).as_posix()
+        except ValueError:
+            return m.group(1)
+        return "![%s](/repo/%s)" % (m.group(1), quote(rel))
+    return IMAGE.sub(repl, text)
+
+
+def split_options(lines):
+    """Return (question_lines, options). The options are the last a), b), c)... run."""
+    fence, starts = False, []
+    for i, line in enumerate(lines):
+        if line.lstrip().startswith("```"):
+            fence = not fence
+            continue
+        if fence:
+            continue
+        m = OPTION.match(line)
+        if m:
+            starts.append((i, position(m.group(1) or m.group(2)), m.group(3) or ""))
+    first = next((k for k in range(len(starts) - 1, -1, -1) if starts[k][1] == 0), None)
+    if first is None:
+        return lines, []
+    run = [starts[first]]
+    for item in starts[first + 1:]:
+        if item[1] == len(run):
+            run.append(item)
+    if len(run) < 2:
+        return lines, []
+    options = []
+    for k, (i, _, head) in enumerate(run):
+        end = run[k + 1][0] if k + 1 < len(run) else len(lines)
+        options.append(clean([head] + [strip_indent(l) for l in lines[i + 1:end]]))
+    return lines[:run[0][0]], options
+
+
+def exam_names(tag):
+    """Real exam names inside a source tag ('' for book / coaching practice tags)."""
+    names = []
+    for part in re.split(r"\]\*?\s*,\s*\*?\[", tag):
+        if part.strip().lower().startswith(("nipu bhai mcq", "coaching exam")):
+            continue
+        name = re.split(r"\bnipu bhai\b|\bcompact it\b|\(ET\b", part, flags=re.I)[0]
+        name = re.sub(r"\s+", " ", name).strip(" ,;-")
+        if name and name not in names:
+            names.append(name)
+    return names
+
+
+def exam_date(name):
+    """Sortable yyyy-mm-dd taken from an exam name ('' if it has none)."""
+    m = re.search(r"(\d{1,2})[.\-/](\d{1,2})[.\-/](\d{4}|\d{2})\b", name)
+    if m:
+        d, mo, y = int(m.group(1)), int(m.group(2)), int(m.group(3))
+        return "%04d-%02d-%02d" % (y + 2000 if y < 100 else y, mo, d)
+    m = re.findall(r"\b(20\d\d)\b", name)
+    return m[-1] + "-00-00" if m else ""
+
+
+def parse_file(path, source):
+    topic, folder = path.stem, path.parent
+    questions, current, fence, sub, theory = [], None, False, "", ""
+
+    def flush():
+        if not current:
+            return
+        first, body = current["first"], current["body"]
+        tag = ""
+        m = TAG.search(first)
+        if m:
+            tag, first = m.group(1), first[:m.start()]
+        first = first.strip()
+        if first.startswith("**"):
+            first = first[2:].replace("**", "", 1) if first.count("**") % 2 == 0 else first[2:]
+        inside, answer_at = False, None
+        for i, line in enumerate(body):
+            if line.lstrip().startswith("```"):
+                inside = not inside
+            elif not inside and ANSWER.match(line):
+                answer_at = i
+                break
+        if answer_at is None:
+            return
+        question_lines, options = split_options(body[:answer_at])
+        text = clean([first] + [strip_indent(l) for l in question_lines])
+        answer_text = ANSWER.match(body[answer_at]).group(1).strip().rstrip("*").strip()
+        rest = body[answer_at + 1:]
+        explanation = []
+        for i, line in enumerate(rest):
+            m = EXPL.match(line)
+            if m:
+                explanation = [m.group(1)] + [strip_indent(l) for l in rest[i + 1:]]
+                break
+        while explanation and explanation[-1].strip() in ("", "---"):
+            explanation.pop()
+        answer = None
+        am = re.match(r"^\(?([A-Ea-eকখগঘঙ])(?![^\s).,:—–\-])", answer_text)
+        if am and options:
+            pos = position(am.group(1))
+            if pos is not None and pos < len(options) and not re.search(r"none of the (printed|given)", answer_text, re.I):
+                answer = pos
+        if not options:                      # answer written inside the question: hide it
+            m = re.search(r"\n?\s*\**\bAns(?:wer)?\b\**\s*:\**", text)
+            if m:
+                if not explanation:
+                    explanation = [text[m.end():].strip(" *\n")]
+                text = text[:m.start()].rstrip(" *\n")
+        names = exam_names(tag)
+        questions.append({
+            "id": question_id(topic, text, options), "topic": topic, "source": source,
+            "sub": current["sub"], "theory": current["theory"],
+            "q": fix_images(text, folder), "options": [fix_images(o, folder) for o in options],
+            "answer": answer, "answerText": answer_text,
+            "explanation": fix_images(clean(explanation), folder),
+            "tag": tag, "exams": names,
+        })
+
+    for line in path.read_text(encoding="utf-8-sig").split("\n"):
+        if line.startswith("```"):
+            fence = not fence
+        if not fence:
+            if line.startswith("## "):
+                flush(); current = None
+                sub, theory = re.sub(r"\s*\(\d+\)$", "", line[3:].strip()), ""
+                continue
+            if line.startswith("### "):
+                flush(); current = None
+                theory = re.sub(r"\s*\(\d+\)$", "", line[4:].strip())
+                continue
+            m = START.match(line)
+            if m:
+                flush()
+                current = {"first": m.group(1), "body": [], "sub": sub, "theory": theory}
+                fence = fence or m.group(1).count("```") % 2 == 1
+                continue
+        if current is not None:
+            current["body"].append(line)
+    flush()
+    return questions
+
+
+def load():
+    """All questions; the same question asked in several exams is listed once."""
+    by_id = {}
+    for source, folder in SOURCES:
+        for path in sorted(folder.glob("*.md")):
+            for q in parse_file(path, source):
+                first = by_id.setdefault(q["id"], q)
+                if first is q:
+                    continue
+                first["exams"] = first["exams"] + [e for e in q["exams"] if e not in first["exams"]]
+                right = lambda x: None if x["answer"] is None else norm(x["options"][x["answer"]])
+                if right(first) and right(q) and right(first) != right(q):
+                    first["conflict"] = True
+    return list(by_id.values())
+
+
+if __name__ == "__main__":
+    qs = load()
+    for source, _ in SOURCES:
+        part = [q for q in qs if q["source"] == source]
+        print(source, "read:", len(part), " gradable:", sum(q["answer"] is not None for q in part),
+              " 4 options:", sum(len(q["options"]) == 4 for q in part))

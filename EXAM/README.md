@@ -1,41 +1,37 @@
-# MCQ Exam + Tracker
+# Govt IT Live MCQ (local)
 
-Take mock exams in the browser; every attempt is saved as a JSON file in `tracker/results/`, so the progress
-travels with the repo (commit + push the new result files).
+A Live MCQ style study site that runs on your own PC. Questions are read straight from this repo's Markdown.
 
-## Run (PC)
-**Easiest:** double-click `start-exam.bat` (Windows) or `start-exam.command` (Mac). Do NOT double-click `index.html` — the browser blocks loading exams from a plain file.
+## Run (Windows)
+1. Install Python 3 once (tick "Add python.exe to PATH").
+2. Double-click `start-exam.bat`. The browser opens `http://localhost:8000`.
+3. Keep the black window open while studying; close it to stop.
 
-Or from a terminal:
-```
-git pull
-cd EXAM
-python serve.py          # opens http://localhost:8000
-```
-Python 3 only, nothing to install. Press Ctrl+C to stop.
+Mac/Linux: `start-exam.command` or `python3 serve.py`. Nothing else to install, and it works offline.
 
-- **Dashboard** (`index.html`): exam list, score trend, topic-wise accuracy, most-missed questions, all attempts (with Review).
-- **Exam** (`exam.html`): every question on one scrolling page (two columns on a wide screen), a fixed bottom bar with
-  the timer / Submit / answered count, auto-submit at time-up, resume after refresh, and a result page with
-  section + topic breakdown and answer review with explanations.
-- Tap the option you already picked to clear it again (a blank carries no penalty).
-- If the server is not running, the result page offers **Download result** — put that file in `tracker/results/`.
+After `git pull`, restart the app to load new or corrected questions.
 
-## Folders
+## What is inside
+- Daily IT test and General test (the same paper all day), full model tests, custom exam, saved exams
+- Timer, negative marking, auto-submit; a refresh does not lose answers
+- Topic / subtopic practice, job solution by exam name, search, favourites
+- Wrong and skipped questions come back after 1 day, then 3, 7 and 21 days
+- Routine up to your exam date, results and topic accuracy
+
+There is no merit list: this is a single-user app.
+
+## Your data
+Everything is saved under `tracker/` (`results/`, `practice/`, `bookmarks.json`, `settings.json`).
+Commit and push it to keep progress across PCs. An unfinished exam is kept only in the browser.
+
+## Files
 | Path | What |
 |---|---|
-| `exams/*.json` | exams (questions, options, answer, explanation) + `index.json` list |
-| `tracker/results/*.json` | one file per attempt |
-| `configs/*.json` | recipe used to build an exam (topic quotas, seed, reviewed/excluded question ids) |
-| `scripts/build_exam.py` | builds `exams/<id>.json` from `1. All-previous-year-answer/mcq-answers/` |
-| `ui.css` | the shared stylesheet (design tokens + components) |
-| `common.js` | shared JS helpers used by both pages |
+| `serve.py` | local server |
+| `bank.py` | reads the questions (`python bank.py` prints the counts) |
+| `index.html`, `app.js`, `app.css` | the site |
+| `vendor/` | marked and KaTeX (MIT), for Markdown and math |
+| `exams/`, `configs/`, `scripts/build_exam.py` | hand-reviewed saved exams |
 
-## New exam
-1. Copy `configs/exam-1.json` to `configs/<new-id>.json`, change `id`, `title`, `seed`, quotas
-   (drop `pinned_ids` / `exclude_ids`).
-2. `python scripts/build_exam.py configs/<new-id>.json` — questions already used in other exams are skipped automatically.
-3. Review the questions/answers, then commit.
-
-Exam 01 follows the Bangladesh Bank AD (ICT) preliminary pattern (notice 95/2026): 100 marks = ICT 70 + GK 10 + IQ & Math 20,
-+1 per correct, −0.25 per wrong. Answers come from the repo's answer bank (spot-checked, not independently re-verified for all).
+Questions without options are shown for reading only. Questions whose two copies disagree on the answer are marked
+with a warning and left out of exams.
