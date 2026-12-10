@@ -25,11 +25,11 @@
 
 ---
 
-## Logic Gates & Universal Gates (34)
+# Logic Gates & Universal Gates (34)
 
-### Universal Gates (NAND & NOR) Proofs & Implementation (22)
+## Universal Gates (NAND & NOR) Proofs & Implementation (22)
 
-#### 1. Draw the circuit schematic diagrams to build an Exclusive-OR (XOR) logic function using only universal NAND gates. *[Officer (IT) 31 Jul 2026 bscs 02 (ET: N/A)]*
+### 1. Draw the circuit schematic diagrams to build an Exclusive-OR (XOR) logic function using only universal NAND gates. *[Officer (IT) 31 Jul 2026 bscs 02 (ET: N/A)]*
 
 Answer: XOR is 1 only when the two inputs differ.
 ```
@@ -84,7 +84,7 @@ A  B | X=(AB)' | Y1 | Y2 | F
 - Four NAND gates is the minimum for XOR. A five-gate version exists (build NOT, AND, OR separately) but is wasteful.
 - The same four-gate structure gives XNOR if one extra NAND inverter is added at the output.
 
-#### 2. Explain how any Boolean function can be implemented using only universal gates. *[Combined Bank Officer (IT) 09.05.2026 debug it (ET: N/A)]*
+### 2. Explain how any Boolean function can be implemented using only universal gates. *[Combined Bank Officer (IT) 09.05.2026 debug it (ET: N/A)]*
 
 Answer: A `universal gate` is a gate that can build every other logic gate on its own. `NAND` and `NOR` are the two universal gates.
 
@@ -137,7 +137,7 @@ Why it matters in practice
 - In `CMOS` a NAND gate needs 4 transistors, while an AND gate needs 6 (a NAND plus an inverter). Building everything from NAND therefore uses fewer transistors, not more.
 - Spare gates on a NAND IC can be reused anywhere in the circuit.
 
-#### 3. Why NAND is universal gate? *[BCC Assistant Programmer 18.10.2025 compact it 1442 (ET: BCC)]*
+### 3. Why NAND is universal gate? *[BCC Assistant Programmer 18.10.2025 compact it 1442 (ET: BCC)]*
 
 Answer: A `universal gate` is one that can build every other logic gate by itself. NAND is universal because `NOT`, `AND` and `OR` can all be made from NAND gates alone — and every Boolean function can be written using only those three operations.
 
@@ -202,7 +202,7 @@ Why one gate is enough
 
 *A gate is **universal** if the three basic gates can be built out of it alone. With NAND: tie both inputs together and you have **NOT**; follow a NAND with that NOT and you have **AND**; invert both inputs before a NAND and De Morgan gives you **OR**. (Diagram: GeeksforGeeks, "Logic Gates".)*
 
-#### 4. মৌলিক গেইট কী? NAND এবং NOR গেইটকে কেন সার্বজনীন গেইট বলা হয় ব্যাখ্যা করুন। *[18th NTRCA Assistant Teacher (ICT) 12.07.2024 compact it 406 (ET: N/A)]*
+### 4. মৌলিক গেইট কী? NAND এবং NOR গেইটকে কেন সার্বজনীন গেইট বলা হয় ব্যাখ্যা করুন। *[18th NTRCA Assistant Teacher (ICT) 12.07.2024 compact it 406 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) Basic gates
 - A `basic gate` is one of the three gates that correspond directly to the three fundamental operations of Boolean algebra. Every other gate is built from them.
@@ -267,7 +267,7 @@ Practical advantage
 
 *NAND ও NOR-কে সার্বজনীন বলা হয়, কারণ এদের যেকোনো একটি দিয়েই AND, OR ও NOT — তিনটিই বানানো যায়, ফলে যেকোনো বুলিয়ান ফাংশন বাস্তবায়ন সম্ভব। (Diagram: GeeksforGeeks, "Logic Gates".)*
 
-#### 5. X = \bar{A}BC + A\bar{B}C + AB\bar{C} + ABC সমীকরণটির সরলীকৃত মান NAND এবং NOR গেইট দ্বারা বাস্তবায়ন করুন। *[18th NTRCA Assistant Teacher (ICT) 12.07.2024 compact it 407 (ET: N/A)]*
+### 5. X = \bar{A}BC + A\bar{B}C + AB\bar{C} + ABC সমীকরণটির সরলীকৃত মান NAND এবং NOR গেইট দ্বারা বাস্তবায়ন করুন। *[18th NTRCA Assistant Teacher (ICT) 12.07.2024 compact it 407 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) The expression is
 ```
@@ -351,7 +351,7 @@ X = ((A+B) . (B+C) . (A+C))''
 ```
 - 4 NOR gates: three 2-input NORs and one 3-input NOR. An OR-AND form becomes NOR-NOR the same way an AND-OR form becomes NAND-NAND.
 
-#### 6. Implement OR gate and AND gate using minimum number of NAND and NOR gate. *[PGCB Assistant Engineer (CSE) 17.05.2024 compact it 399 (ET: BUET)]*
+### 6. Implement OR gate and AND gate using minimum number of NAND and NOR gate. *[PGCB Assistant Engineer (CSE) 17.05.2024 compact it 399 (ET: BUET)]*
 
 Answer: The idea in both cases is De Morgan's theorem, plus the fact that a NAND or NOR with its inputs tied together acts as an inverter.
 
@@ -421,7 +421,7 @@ Minimum count
 
 - The pattern is symmetric: NAND makes AND cheaply and OR expensively; NOR does the opposite. This follows directly from De Morgan's theorem.
 
-#### 7. What is Universal gate and how is constructed it? *[BRiCM Assistant Maintenance Engineer 24.02.2024 compact it 405 (ET: N/A)]*
+### 7. What is Universal gate and how is constructed it? *[BRiCM Assistant Maintenance Engineer 24.02.2024 compact it 405 (ET: N/A)]*
 
 Answer: A `universal gate` is a gate that can build every other logic gate on its own. `NAND` and `NOR` are the two universal gates.
 
@@ -483,7 +483,7 @@ Advantages
 - Spare gates on an IC can be reused anywhere in the circuit.
 - Design and testing are uniform, because every gate behaves the same way.
 
-#### 8. NAND gate ব্যবহার করে OR gate তৈরি করার logic diagram অঙ্কন করুন? *[DESCO Sub-Assistant Engineer (CSE) 16.09.2022 compact it 697 (ET: DPI)]*
+### 8. NAND gate ব্যবহার করে OR gate তৈরি করার logic diagram অঙ্কন করুন? *[DESCO Sub-Assistant Engineer (CSE) 16.09.2022 compact it 697 (ET: DPI)]*
 
 Answer: (Answered in English, as required for IT topics.) An OR gate needs `3 NAND gates`. The basis is De Morgan's theorem:
 ```
@@ -532,7 +532,7 @@ Points to note
 - A NAND gate with both inputs tied together works as an inverter, because `(A.A)' = A'`.
 - Three gates is the minimum for OR from NAND. By contrast AND needs only 2 and NOT only 1 — NAND makes AND cheaply and OR expensively, while NOR does the opposite.
 
-#### 9. (a) Implement the following expression using NAND gates only: F = AB\bar{C} + ABC + \bar{A}BC *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 compact it 687 (ET: N/A)]*
+### 9. (a) Implement the following expression using NAND gates only: F = AB\bar{C} + ABC + \bar{A}BC *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 compact it 687 (ET: N/A)]*
 
 Answer: The function is
 ```
@@ -605,7 +605,7 @@ A  B  C | G1=(AB)' | G2=(BC)' | F=(G1.G2)'
 - Only 3 NAND gates are needed. No inverters are required, because the simplified form contains no complemented variable — this is why the K-map step must come first.
 - If the unsimplified form were implemented directly, it would need 3 inverters plus four NAND gates, so simplification saves four gates.
 
-#### 10. Explain: NOR and NAND is a Universal gate. *[NPCBL Junior Assistant Manager (ICT) 2022 compact it 643 (ET: BUET)]*
+### 10. Explain: NOR and NAND is a Universal gate. *[NPCBL Junior Assistant Manager (ICT) 2022 compact it 643 (ET: BUET)]*
 
 Answer: A `universal gate` can build every other logic gate by itself. Both NAND and NOR are universal, because both can produce `NOT`, `AND` and `OR` — and every Boolean function can be written using only those three operations.
 
@@ -674,7 +674,7 @@ F = AB + CD = ((AB)' . (CD)')'
 Practical note
 - NAND is preferred in CMOS design, because a CMOS NAND puts the fast n-channel transistors in series, making it quicker than a CMOS NOR of the same size.
 
-#### 11. What is Logic gate? Prove that NAND and NOR gate is Universal gate. *[CAAB Assistant Maintenance Engineer (AME) 2022 compact it 724 (ET: N/A)]*
+### 11. What is Logic gate? Prove that NAND and NOR gate is Universal gate. *[CAAB Assistant Maintenance Engineer (AME) 2022 compact it 724 (ET: N/A)]*
 
 Answer: A `logic gate` is an electronic circuit that takes one or more binary inputs and produces one binary output according to a rule of Boolean algebra. It is the basic building block of every digital circuit.
 ```
@@ -745,7 +745,7 @@ The gates to start from
 
 *The proof is always the same three constructions — NOT, then AND, then OR — done once with NAND only and once with NOR only. (Diagram: GeeksforGeeks, "Logic Gates".)*
 
-#### 12. Implementation the following two Boolean functions using NAND gate only: (a) F = A + (B' + C)(D' + BE') (b) F = ((A + B) + CD)E *[NWPGCL Junior Assistant Manager (IT) 2022 compact it 731 (ET: N/A)]*
+### 12. Implementation the following two Boolean functions using NAND gate only: (a) F = A + (B' + C)(D' + BE') (b) F = ((A + B) + CD)E *[NWPGCL Junior Assistant Manager (IT) 2022 compact it 731 (ET: N/A)]*
 
 Answer: The rule used throughout: an `AND` becomes a NAND, an `OR` becomes a NAND with inverted inputs, and a NAND with its inputs tied together is an inverter.
 
@@ -832,7 +832,7 @@ F = 1 . 1 = 1
 
 - Gate count: (a) 8 NAND gates, (b) 6 NAND gates. In both cases the trick is the identity `X + Y = (X' . Y')'`, which turns every OR into a NAND whose inputs are already available in complemented form.
 
-#### 13. What is basic Logic gate? Which gate are called Universal gate and write down advantages of Universal gate? *[SPCBL Assistant Maintenance Engineer 20.11.2021 compact it 873-874 (ET: N/A)]*
+### 13. What is basic Logic gate? Which gate are called Universal gate and write down advantages of Universal gate? *[SPCBL Assistant Maintenance Engineer 20.11.2021 compact it 873-874 (ET: N/A)]*
 
 Answer: Basic logic gate
 - A `basic logic gate` is one of the three gates that match the three fundamental operations of Boolean algebra. Every other gate is built from them.
@@ -883,7 +883,7 @@ F = AB + CD = ((AB)'.(CD)')'
 
 - The one cost: a function that needs many OR operations uses more NAND gates than a mixed design would. In modern VLSI this is outweighed by the manufacturing advantage.
 
-#### 14. Implement X-OR gate using NAND gate. Maximum 4 NAND gate are using. *[PGCB Assistant Engineer (CSE) 30.09.2021 compact it 862 (ET: BUET)]*
+### 14. Implement X-OR gate using NAND gate. Maximum 4 NAND gate are using. *[PGCB Assistant Engineer (CSE) 30.09.2021 compact it 862 (ET: BUET)]*
 
 Answer: XOR is 1 only when the inputs differ.
 ```
@@ -938,7 +938,7 @@ Points to note
 - Adding one more NAND as an inverter at the output turns the circuit into `XNOR`, using 5 gates.
 - The same four-gate structure is used inside a half adder, where the XOR gives the sum bit and one extra NAND gives the carry.
 
-#### 15. (গ) Universal logic gate কি? 3-input এর একটি Universal logic gate এর Logic symbol এবং Truth Table দেখান। *[BPSC Assistant Programmer (ICT Ministry) 2021 compact it 770 (ET: N/A)]*
+### 15. (গ) Universal logic gate কি? 3-input এর একটি Universal logic gate এর Logic symbol এবং Truth Table দেখান। *[BPSC Assistant Programmer (ICT Ministry) 2021 compact it 770 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) A `universal logic gate` is a gate that can build every other logic gate by itself. `NAND` and `NOR` are the two universal gates, because each can produce `NOT`, `AND` and `OR` — and any Boolean function can be written using only those three.
 
@@ -1002,7 +1002,7 @@ G1 = (A.B)' ,  G2 = (G1.G1)' = A.B ,  G3 = (G2.C)' = (A.B.C)'
 ```
 - Three 2-input NAND gates give one 3-input NAND.
 
-#### 16. What is Universal gate? NAND and NOR gate কে Universal gate বলা হয় কেন? *[DMLC Assistant Teacher (ICT) 2021 compact it 827-828 (ET: N/A)]*
+### 16. What is Universal gate? NAND and NOR gate কে Universal gate বলা হয় কেন? *[DMLC Assistant Teacher (ICT) 2021 compact it 827-828 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) A `universal gate` is a gate that can build every other logic gate on its own. NAND and NOR are the two universal gates.
 
@@ -1060,7 +1060,7 @@ Advantages
 - Uniform propagation delay across the circuit, which makes timing easier to analyse.
 - Spare gates on an IC package can be reused anywhere.
 
-#### 17. How can you Implement AND, OR and NOT gates using only NAND and NOR gates? What is the main difference between Latch and Flip-flop? *[BPSC Assistant Programmer (Ministry of Health) 2021 compact it 915 (ET: N/A)]*
+### 17. How can you Implement AND, OR and NOT gates using only NAND and NOR gates? What is the main difference between Latch and Flip-flop? *[BPSC Assistant Programmer (Ministry of Health) 2021 compact it 915 (ET: N/A)]*
 
 Answer: Part 1 — building AND, OR and NOT
 
@@ -1129,7 +1129,7 @@ Part 2 — Latch versus Flip-flop
 
 - The main practical difference: a flip-flop's output changes at one predictable instant, so many of them can be clocked together in a synchronous system. A latch's output can change at any time while enabled, which causes race conditions in a large design.
 
-#### 18. Make NAND gate using NOR gate. *[BMA Signal Assistant Engineer (Computer) 2021 compact it 933 (ET: BUET)]*
+### 18. Make NAND gate using NOR gate. *[BMA Signal Assistant Engineer (Computer) 2021 compact it 933 (ET: BUET)]*
 
 Answer: A NAND gate needs `4 NOR gates`. The route is De Morgan's theorem.
 ```
@@ -1178,7 +1178,7 @@ Points to note
 - Four gates is the minimum. The dual result also holds: a NOR gate needs 4 NAND gates, by the same argument.
 - This construction is the standard proof that NOR is a `universal gate` — if NOR can build NAND, and NAND can build everything, then so can NOR.
 
-#### 19. Design 3 input NAND gate and 2 input XOR gate using 2 input NAND gate. *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 compact it 1034 (ET: BUET)]*
+### 19. Design 3 input NAND gate and 2 input XOR gate using 2 input NAND gate. *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 compact it 1034 (ET: BUET)]*
 
 Answer: Part 1 — 3-input NAND from 2-input NAND gates
 
@@ -1250,7 +1250,7 @@ A  B | X=(AB)' | Y1 | Y2 | Y
 
 - Total for the whole question: 3 NAND gates for the 3-input NAND and 4 NAND gates for the XOR.
 
-#### 20. How will realize a AND gate and OR gate using CMOS NAND and NOR gate? *[Bangladesh Bank Assistant Maintenance Engineer 2019 compact it 1051-1052 (ET: BUET)]*
+### 20. How will realize a AND gate and OR gate using CMOS NAND and NOR gate? *[Bangladesh Bank Assistant Maintenance Engineer 2019 compact it 1051-1052 (ET: BUET)]*
 
 Answer: In CMOS the natural gates are the `inverting` ones — NAND and NOR — because a CMOS gate is built as a pull-up network of PMOS transistors and a pull-down network of NMOS transistors, and that structure always inverts. AND and OR are therefore made by adding an `inverter` at the output.
 
@@ -1315,7 +1315,7 @@ A  B | (A.B)' | AND   |  (A+B)' | OR
 
 - Practical point: because AND and OR each cost an extra inverter stage, CMOS designers keep circuits in NAND/NOR form wherever possible. NAND is usually preferred over NOR, since its series transistors are the faster n-channel type, while a NOR puts the slower p-channel transistors in series.
 
-#### 21. (খ) Universal Gate কাকে বলে? Universal Gate-এর সার্বজনীনতা প্রমাণ করুন। *[16th NTRCA Lecturer (ICT) (CSE): 2019 compact it 1074 (ET: N/A)]*
+### 21. (খ) Universal Gate কাকে বলে? Universal Gate-এর সার্বজনীনতা প্রমাণ করুন। *[16th NTRCA Lecturer (ICT) (CSE): 2019 compact it 1074 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) A `universal gate` is a gate that can build every other logic gate by itself. `NAND` and `NOR` are the two universal gates.
 
@@ -1392,7 +1392,7 @@ F = AB + CD = ((AB)' . (CD)')'      -> a pure NAND-NAND circuit
 ```
 - By duality, a product-of-sums (OR-AND) circuit becomes NOR-NOR the same way, with no extra gates.
 
-#### 22. What do you understand by universality of logic gate? Prove universality of NOR logic gate. *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 1280 (ET: N/A)]*
+### 22. What do you understand by universality of logic gate? Prove universality of NOR logic gate. *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 1280 (ET: N/A)]*
 
 **Design Basic gate using NOR gate or Show that NOR is gate Universal gate.** *[BRiCM Assistant Maintenance Engineer; Date: 24 Feburary, 2025 Exam Taker: BRiCM; Exam Type: Written [bitbox it book 40]]*
 
@@ -1459,9 +1459,9 @@ Answer: Universality of a logic gate
 
    - Practical value: a whole chip can be fabricated from one repeated cell. NOR was the gate of choice in early RTL logic; CMOS designs prefer NAND, because its series transistors are the faster n-channel type.
 
-### Basic Logic Gates, Boolean Circuits & Digital Fundamentals (12)
+## Basic Logic Gates, Boolean Circuits & Digital Fundamentals (12)
 
-#### 1. NOR গেইট এর দুটি ইনপুট a, b হলে আউটপুট x কত? *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1451 (ET: N/A)]*
+### 1. NOR গেইট এর দুটি ইনপুট a, b হলে আউটপুট x কত? *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1451 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) For a two-input NOR gate with inputs a and b, the output is
 ```
@@ -1491,7 +1491,7 @@ Points to note
 - The output is 1 only for the single input combination `a = 0, b = 0`. That is why NOR is sometimes called the "all-zero detector".
 - NOR is a `universal gate`: NOT = (a + a)', OR = ((a+b)')', and AND = (a' + b')'.
 
-#### 2. (a) Consider the following logic circuit. *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 75-76]]*
+### 2. (a) Consider the following logic circuit. *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 75-76]]*
 (i) Derive the Boolean expression algebraically for T1 through T4. Derive F1 and F2 as function of the three inputs A, B and C. (ii) Use K-map to simplify these expressions F_1 and F_2, and show that they are equivalent to the ones obtained in (i).
 
 * **(i) Derive the Boolean expression algebraically for T1 through T4. Derive F1 and F2 as function of the three inputs A, B and C.**
@@ -1583,7 +1583,7 @@ The verification step
 
 - The general procedure for any such question: `label every gate output, write each label from its inputs, substitute upward to get F, expand F to minterms, plot them on the K-map, group, and compare the two results`.
 
-#### 3. (b) Draw the X-OR and X-NOR gate truth table diagram. *[Cadet College (Combined) Lecturer ICT 11.05.2025 compact it 1445 (ET: N/A)]*
+### 3. (b) Draw the X-OR and X-NOR gate truth table diagram. *[Cadet College (Combined) Lecturer ICT 11.05.2025 compact it 1445 (ET: N/A)]*
 
 Answer: XOR gate (Exclusive-OR)
 - Output is 1 when the inputs are `different`, 0 when they are the same.
@@ -1643,7 +1643,7 @@ XOR and XNOR
 
 ***XOR** answers "are the inputs different?"; **XNOR** answers "are they the same?". That is why XOR is the core of an adder and XNOR of a comparator. (Diagram: GeeksforGeeks, "Logic Gates".)*
 
-#### 4. \bar{A}\bar{B}.(\overline{A+B}).C ; Write Truth Table. *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it 1320 (ET: DU)]*
+### 4. \bar{A}\bar{B}.(\overline{A+B}).C ; Write Truth Table. *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it 1320 (ET: DU)]*
 
 Answer: The expression is
 ```
@@ -1688,7 +1688,7 @@ Logic circuit
 ```
 - Only three inverters are not needed — two inverters (for A and B) and one 3-input AND gate build the whole circuit, because the `(A+B)'` term was absorbed by simplification.
 
-#### 5. Draw the logic circuit of the Boolean Expression, Q = \bar{A}\bar{B} + BC\overline{(B+C)}; find Q as output where input (A, B, C) = (1, 0, 1). *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 compact it 307 (ET: BIBM)]*
+### 5. Draw the logic circuit of the Boolean Expression, Q = \bar{A}\bar{B} + BC\overline{(B+C)}; find Q as output where input (A, B, C) = (1, 0, 1). *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 compact it 307 (ET: BIBM)]*
 
 Answer: The expression is
 ```
@@ -1759,7 +1759,7 @@ Simplified circuit
    B ---|/
 ```
 
-#### 6. Logic Circuit of Boolean algebra: Q = \bar{C} + \bar{A}B + \overline{BC(B + C)}; Where output Q and input Q(A, B, C)=(0,0,1)? *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 compact it 315 (ET: N/A)]*
+### 6. Logic Circuit of Boolean algebra: Q = \bar{C} + \bar{A}B + \overline{BC(B + C)}; Where output Q and input Q(A, B, C)=(0,0,1)? *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 compact it 315 (ET: N/A)]*
 
 Answer: The expression is
 ```
@@ -1823,7 +1823,7 @@ Logic circuit
    C ---|/
 ```
 
-#### 7. $Y = A \cdot B + \overline{(A \cdot B)}$ *[EGCB Sub-Divisional Engineer (ICT) 28.01.2023 compact it 563 (ET: BUET)]*
+### 7. $Y = A \cdot B + \overline{(A \cdot B)}$ *[EGCB Sub-Divisional Engineer (ICT) 28.01.2023 compact it 563 (ET: BUET)]*
 
 Answer: The expression is
 ```
@@ -1870,7 +1870,7 @@ Points to note
 - The same law in its dual form gives `X . X' = 0`, a constant 0 circuit.
 - A common exam trap is to read the expression as `A.B + A'.B'`, which is `XNOR`, not a constant. Note carefully whether the bar covers the whole product `(A.B)'` or each variable separately.
 
-#### 8. Define basic logical operations with examples. (AND, OR, NOT) *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 compact it 667 (ET: N/A)]*
+### 8. Define basic logical operations with examples. (AND, OR, NOT) *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 compact it 667 (ET: N/A)]*
 
 Answer: A `logic gate` is an electronic circuit that takes one or more binary inputs and gives one binary output, following a rule of Boolean algebra. `AND`, `OR` and `NOT` are the three basic operations; every other gate is built from them.
 
@@ -1941,7 +1941,7 @@ The gates and what they do
 
 *Three gates are enough to build anything: **AND** (output 1 only when every input is 1), **OR** (output 1 when any input is 1) and **NOT** (output is the opposite of the input). Everything else is a combination of these. (Diagram: GeeksforGeeks, "Logic Gates".)*
 
-#### 9. (i) Logic gate কী? মৌলিক Logic gate কয়টি ও কী কী? সত্যক সারণিসহ আলোচনা করুন। *[BPSC Assistant Network Engineer 2020 compact it 958-959 (ET: N/A)]*
+### 9. (i) Logic gate কী? মৌলিক Logic gate কয়টি ও কী কী? সত্যক সারণিসহ আলোচনা করুন। *[BPSC Assistant Network Engineer 2020 compact it 958-959 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) A `logic gate` is an electronic circuit that takes one or more binary inputs (0 or 1) and gives one binary output, following a rule of Boolean algebra. Gates are the basic building blocks of every digital circuit — adders, registers, memories and processors are all made of them.
 
@@ -2023,7 +2023,7 @@ A  B | AND | OR | NAND | NOR | XOR | XNOR
 
 *মৌলিক গেইট তিনটি — **AND, OR, NOT**। এদের সমন্বয়েই NAND, NOR, XOR ও XNOR তৈরি হয়, আর ওই দুটি সার্বজনীন গেইট দিয়ে আবার যেকোনো বর্তনী বানানো যায়। (Diagram: GeeksforGeeks, "Logic Gates".)*
 
-#### 10. Draw a circuit to relaise the following expression using AND, OR gates and inverter: $F = \bar{A}BC + A\bar{B}C + AB\bar{C}$ *[Sonali & Janata Bank Officer (IT/ICT) 2019 compact it 1104 (ET: AUST)]*
+### 10. Draw a circuit to relaise the following expression using AND, OR gates and inverter: $F = \bar{A}BC + A\bar{B}C + AB\bar{C}$ *[Sonali & Janata Bank Officer (IT/ICT) 2019 compact it 1104 (ET: AUST)]*
 
 Answer: The function is
 ```
@@ -2084,7 +2084,7 @@ All three ------------> OR -----> F
 
 - Points to note: this is the standard `two-level AND-OR` (SOP) realisation — inverters first, then one AND per product term, then a single OR. Because the expression cannot be simplified, seven gates is the minimum for this form. If NAND-only implementation were asked, the same structure would be used with every AND and the OR replaced by NAND.
 
-#### 11. Describe the seven basic logic gates and show their truth table. *[Combined Bank Senior Officer (IT/ICT) 2019 compact it 1113 (ET: DU)]*
+### 11. Describe the seven basic logic gates and show their truth table. *[Combined Bank Senior Officer (IT/ICT) 2019 compact it 1113 (ET: DU)]*
 
 Answer: A `logic gate` takes one or more binary inputs and gives one binary output following a Boolean rule. There are seven commonly used gates: three basic, two universal and two derived.
 
@@ -2175,7 +2175,7 @@ All seven gates together
 
 *Read the chart in pairs: NAND is AND with a bubble, NOR is OR with a bubble, XNOR is XOR with a bubble — the bubble always means "then invert". (Diagram: GeeksforGeeks, "Logic Gates".)*
 
-#### 12. Why binary logic is used for digital system? *[Bangladesh Water Development Board Assistant Programmer 2018 compact it 1188 (ET: N/A)]*
+### 12. Why binary logic is used for digital system? *[Bangladesh Water Development Board Assistant Programmer 2018 compact it 1188 (ET: N/A)]*
 
 Answer: `Binary logic` uses only two values, 0 and 1, represented by two voltage levels (e.g. 0V=LOW, +5V=HIGH). Digital systems use it because:
 
@@ -2191,9 +2191,9 @@ Answer: `Binary logic` uses only two values, 0 and 1, represented by two voltage
 
 - Summary: binary gives `maximum reliability for minimum hardware` — the cost (more digits needed, e.g. 255 needs 8 bits vs 3 decimal digits) is trivial next to the gain in accuracy and simplicity.
 
-## Number Systems & Base Conversions (26)
+# Number Systems & Base Conversions (26)
 
-### 1. ডেসিমেল ৬১ এর বাইনারি মান কত? *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1450 (ET: N/A)]*
+## 1. ডেসিমেল ৬১ এর বাইনারি মান কত? *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1450 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) **(61)₁₀ = (111101)₂**
 
@@ -2244,7 +2244,7 @@ Points to note
 - For a **fractional** part the rule is the opposite: multiply repeatedly by 2 and read the **integer parts from top to bottom**.
 - Quick check: 61 is odd, so its last bit must be **1** — and it is.
 
-### 2. (b) Represent - 25 in 8 bit binary using 2's complement. *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1350 (ET: N/A)]*
+## 2. (b) Represent - 25 in 8 bit binary using 2's complement. *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1350 (ET: N/A)]*
 
 Answer: 2's complement is the standard way computers store negative numbers. The method is: write the positive value, invert every bit, then add 1.
 
@@ -2304,7 +2304,7 @@ Points to note
 - An 8-bit 2's complement register holds the range `-128 to +127`.
 - 2's complement is used because subtraction becomes addition — the same adder circuit handles both — and because it has only one representation of zero, unlike 1's complement and sign-magnitude.
 
-### 3. (a) Convert the following number:
+## 3. (a) Convert the following number:
 **i. Decimal number 9 to binary number.**
 **ii. Octal number 2671 to decimal number.**
 **iii. Octal number 756 to hexadecimal number.** *[Cadet College (Combined) Lecturer ICT 11.05.2025 compact it 1447 (ET: N/A)]*
@@ -2349,7 +2349,7 @@ Check via decimal: (756)8 = 7×64 + 5×8 + 6 = 494, and (1EE)16 = 1×256 + 14×1
 
 - Points to note: octal and hexadecimal both convert to binary digit by digit (3 bits for octal, 4 bits for hex), so binary is always the bridge between them. Decimal is the only base that needs the divide-and-remainder method.
 
-### 4. কোড কী? BCD এবং Binary কোডের মধ্যে পার্থক্য লিখুন। তিনভিত্তিক সংখ্যা পদ্ধতি সম্পর্কে ব্যাখ্যা করুন। *[18th NTRCA Assistant Teacher (ICT) 12.07.2024 compact it 407 (ET: N/A)]*
+## 4. কোড কী? BCD এবং Binary কোডের মধ্যে পার্থক্য লিখুন। তিনভিত্তিক সংখ্যা পদ্ধতি সম্পর্কে ব্যাখ্যা করুন। *[18th NTRCA Assistant Teacher (ICT) 12.07.2024 compact it 407 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) Code
 - A `code` is an agreed set of symbols used to represent information in a form a machine can store and process. In digital systems a code maps each piece of data — a decimal digit, a letter, a control action — onto a fixed pattern of bits.
@@ -2412,7 +2412,7 @@ Place values :  ... 3^3   3^2   3^1   3^0
 
 ***BCD**-তে প্রতিটি দশমিক অঙ্ককে আলাদা করে ৪ বিটে লেখা হয় (৯ = 1001), আর বিশুদ্ধ **Binary**-তে পুরো সংখ্যাটিকে একবারে বাইনারিতে রূপান্তর করা হয় — এখানেই দুটির মূল পার্থক্য। (Diagram: GeeksforGeeks, "Number System and Base Conversions".)*
 
-### 5. (9\text{D.AB}6)_{16} ও (306.51)_{10} যোগ করুন এবং ফলাফল বাইনারীতে প্রকাশ করুন। (110101) কোন সংখ্যা পদ্ধতির সংখ্যা হতে পারে বলে মনে করেন? *[18th NTRCA Assistant Teacher (ICT) 12.07.2024 compact it 407 (ET: N/A)]*
+## 5. (9\text{D.AB}6)_{16} ও (306.51)_{10} যোগ করুন এবং ফলাফল বাইনারীতে প্রকাশ করুন। (110101) কোন সংখ্যা পদ্ধতির সংখ্যা হতে পারে বলে মনে করেন? *[18th NTRCA Assistant Teacher (ICT) 12.07.2024 compact it 407 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) Part 1 — the addition
 
@@ -2489,7 +2489,7 @@ Part 2 — which number system can (110101) belong to?
 ```
 - In practice it is read as `binary`, because a string of only 0s and 1s in a digital-logic context means base 2. The safe exam answer is: any base greater than or equal to 2, most commonly binary.
 
-### 6. Convert Decimal to Octal (423)_{10} and Decimal to Hexadecimal (3000)_{10}. *[BPDB Assistant Engineer (CSE) 10.05.2024 compact it 392 (ET: BUET)]*
+## 6. Convert Decimal to Octal (423)_{10} and Decimal to Hexadecimal (3000)_{10}. *[BPDB Assistant Engineer (CSE) 10.05.2024 compact it 392 (ET: BUET)]*
 
 Answer: Part 1 — (423)10 to octal
 - Divide repeatedly by 8 and read the remainders upward.
@@ -2532,7 +2532,7 @@ Cross-check through binary
 
 - Points to note: the divide-and-remainder method works for any base — divide by the target base and read the remainders from last to first. The last remainder is always the most significant digit.
 
-### 7. $(\text{CDAB})_{16}$ কে অক্টাল এ রূপান্তর কর। *[BTCL - Junior Assistant Manager ( Technical) 05.04.2024 compact it 381 (ET: BUET)]*
+## 7. $(\text{CDAB})_{16}$ কে অক্টাল এ রূপান্তর কর। *[BTCL - Junior Assistant Manager ( Technical) 05.04.2024 compact it 381 (ET: BUET)]*
 
 Answer: (Answered in English, as required for IT topics.) Hexadecimal and octal both map directly onto binary, so the shortest route is `hex -> binary -> octal`.
 
@@ -2579,7 +2579,7 @@ Verification through decimal
 
 - Points to note: never convert hex to octal through decimal in an exam — binary is far faster and there is no chance of an arithmetic slip. Remember `4 bits per hex digit` and `3 bits per octal digit`, and always group from the right, padding on the left.
 
-### 8. Convert: (1741)_{10} = (?)_{16} *[DESCO Assistant Engineer (CSE) 10.09.2022 compact it 701 (ET: BUET)]*
+## 8. Convert: (1741)_{10} = (?)_{16} *[DESCO Assistant Engineer (CSE) 10.09.2022 compact it 701 (ET: BUET)]*
 
 Answer: Divide the decimal number repeatedly by 16 and read the remainders from bottom to top.
 ```
@@ -2618,7 +2618,7 @@ Cross-check through binary
 
 - Points to note: always read the remainders `upward` — the last remainder is the most significant digit. Any remainder from 10 to 15 must be written as a letter A to F, which is the most common mistake in this conversion.
 
-### 9. Explain Binary digits, logical levels and digital waveforms using timing diagram. *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 compact it 665 (ET: N/A)]*
+## 9. Explain Binary digits, logical levels and digital waveforms using timing diagram. *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 compact it 665 (ET: N/A)]*
 
 Answer: Binary digits
 - A `binary digit` or `bit` is the smallest unit of digital information. It has only two possible values, `0` and `1`.
@@ -2676,7 +2676,7 @@ Timing diagram
 - Reading it: the AND output is high only during the overlap of A and B; the OR output is high whenever either is high. The clock at the top sets the instants at which flip-flops sample their inputs.
 - Timing diagrams also reveal `propagation delay` — the output edge appears slightly after the input edge — and `setup and hold` violations, which are the usual cause of unreliable sequential circuits.
 
-### 10. Number Conversion: (i) (4673)_8 = (?)_{16} (ii) (7491)_{10} = (?)_{16} *[CAAB Assistant Programmer (AP) 2022 compact it 725 (ET: N/A)]*
+## 10. Number Conversion: (i) (4673)_8 = (?)_{16} (ii) (7491)_{10} = (?)_{16} *[CAAB Assistant Programmer (AP) 2022 compact it 725 (ET: N/A)]*
 
 Answer: (i) (4673)8 = (?)16
 - Octal and hex both map onto binary, so go through binary. Never through decimal.
@@ -2726,7 +2726,7 @@ Hex digit reference
 
 - Points to note: octal-to-hex and hex-to-octal always go through binary — 3 bits per octal digit, 4 bits per hex digit — and the grouping is always done from the right, padding zeros on the left.
 
-### 11. (b) Convert the following Octal number into Decimal and Hexadecimal: (651)_8 *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 compact it 891 (ET: N/A)]*
+## 11. (b) Convert the following Octal number into Decimal and Hexadecimal: (651)_8 *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 compact it 891 (ET: N/A)]*
 
 Answer: Octal to decimal — multiply each digit by its place value
 ```
@@ -2775,7 +2775,7 @@ Alternative check — decimal to hex by division
 
 - Points to note: `3 bits per octal digit`, `4 bits per hex digit`, and grouping is always done from the right with zero padding on the left.
 
-### 12. Computer এর Binary পদ্ধতি কোন সংখ্যার উপর প্রতিষ্ঠিত? *[BPSC Computer Operator 2021 compact it 781 (ET: N/A)]*
+## 12. Computer এর Binary পদ্ধতি কোন সংখ্যার উপর প্রতিষ্ঠিত? *[BPSC Computer Operator 2021 compact it 781 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) The binary system of a computer is based on the number `2`.
 
@@ -2796,7 +2796,7 @@ Why 2 and not some other base
 
 - Related bases: `octal` is base 8 and `hexadecimal` is base 16. Both are used as a short way of writing binary, since 8 = 2^3 and 16 = 2^4, so each octal digit is 3 bits and each hex digit is 4 bits.
 
-### 13. BCD code – এ কতগুলি বিট থাকে? *[DMLC Assistant Teacher (ICT) 2021 compact it 826 (ET: N/A)]*
+## 13. BCD code – এ কতগুলি বিট থাকে? *[DMLC Assistant Teacher (ICT) 2021 compact it 826 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) A BCD code uses `4 bits` for each decimal digit.
 
@@ -2822,7 +2822,7 @@ Points to note
 - BCD is used where the number has to be `displayed` as decimal — calculators, digital clocks, electricity meters and seven-segment displays — because each 4-bit group drives one digit directly with no conversion.
 - BCD addition needs a correction: if a group's sum exceeds 9, `0110` (decimal 6) is added to it.
 
-### 14. Binary Number system এর Base কত? *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 943 (ET: N/A)]*
+## 14. Binary Number system এর Base কত? *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 943 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) The base (radix) of the binary number system is `2`.
 
@@ -2846,7 +2846,7 @@ Bases of the four common number systems
 - Binary is used in computers because a transistor has two clean natural states, off and on, which gives simple circuits and strong noise immunity.
 - Octal and hexadecimal are shorthand for binary, since 8 = 2^3 and 16 = 2^4 — one octal digit is exactly 3 bits and one hex digit exactly 4 bits.
 
-### 15. (i) (1\text{AC})_{16} = (?)_{2}\text{ and }(?)_{10} *[DPDC ( Technical part) Junior Assistant Manager (ICT) 2020 compact it 974 (ET: BUET)]*
+## 15. (i) (1\text{AC})_{16} = (?)_{2}\text{ and }(?)_{10} *[DPDC ( Technical part) Junior Assistant Manager (ICT) 2020 compact it 974 (ET: BUET)]*
 
 Answer: Part 1 — (1AC)16 to binary
 - Each hexadecimal digit becomes exactly 4 bits.
@@ -2892,7 +2892,7 @@ Bonus — the same value in octal
 
 - Points to note: hex to binary is a direct digit-by-digit substitution of 4 bits, which is why hexadecimal is used as a compact way of writing long binary strings — one hex digit replaces four bits with no arithmetic at all.
 
-### 16. (ii) What is the Excess-3 code of 1010? *[DPDC ( Technical part) Junior Assistant Manager (ICT) 2020 compact it 974 (ET: BUET)]*
+## 16. (ii) What is the Excess-3 code of 1010? *[DPDC ( Technical part) Junior Assistant Manager (ICT) 2020 compact it 974 (ET: BUET)]*
 
 Answer: `Excess-3` code, also written XS-3, is a code in which the value `3` is added before the number is written in binary. It is a self-complementing code, which is why it was used in early decimal arithmetic circuits.
 ```
@@ -2949,7 +2949,7 @@ Excess-3 table for the decimal digits
 
 - Why it is called self-complementing: the 1's complement of the Excess-3 code of a digit is the Excess-3 code of its 9's complement. For example 4 is 0111; inverting gives 1000, which is Excess-3 for 5, and 9 - 4 = 5. This makes subtraction by complement very easy in hardware.
 
-### 17. There are different number systems. i. Convert (10010.101)_2 = (?)_{10} ii. (543)_{10} = (?)_{16} *[Sonali & Janata Bank Officer (IT) 2020 compact it 989 (ET: DU)]* *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
+## 17. There are different number systems. i. Convert (10010.101)_2 = (?)_{10} ii. (543)_{10} = (?)_{16} *[Sonali & Janata Bank Officer (IT) 2020 compact it 989 (ET: DU)]* *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
 
 Answer: i. (10010.101)2 = (?)10
 - Multiply each bit by its place value. Places to the left of the point are 2^0, 2^1, 2^2 …; to the right they are 2^-1, 2^-2, 2^-3 …
@@ -2997,7 +2997,7 @@ Cross-check of (543)10 through binary
 
 - Points to note: for the `integer` part of a decimal number, divide by the base and read the remainders `upward`. For the `fraction` part, multiply by the base and read the carries `downward` — the two halves use opposite methods, which is the most common source of error.
 
-### 18. Convert (343)_{10} to binary and Hexadecimal. *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 compact it 1034 (ET: BUET)]*
+## 18. Convert (343)_{10} to binary and Hexadecimal. *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 compact it 1034 (ET: BUET)]*
 
 Answer: Part 1 — (343)10 to binary
 - Divide repeatedly by 2 and read the remainders from bottom to top.
@@ -3041,7 +3041,7 @@ Check
 
 - Points to note: once the binary form is known, the hexadecimal form needs no further arithmetic — just regroup the bits in fours from the right, padding zeros on the left. The same bits regrouped in threes give the octal form, `(527)8`.
 
-### 19. (1111001101011)_2 কে অক্টাল ও হেক্সাডেসিম্যালে রূপান্তর করুন। *[NWPGCL Assistant Manager(ICT) 2020 compact it 1038 (ET: DPI)]*
+## 19. (1111001101011)_2 কে অক্টাল ও হেক্সাডেসিম্যালে রূপান্তর করুন। *[NWPGCL Assistant Manager(ICT) 2020 compact it 1038 (ET: DPI)]*
 
 Answer: (Answered in English, as required for IT topics.) Binary converts to octal and hexadecimal by simple grouping — no arithmetic is needed.
 
@@ -3091,7 +3091,7 @@ Hex     : (1E6B)16 = 1×4096 + 14×256 + 6×16 + 11
 
 - Points to note: grouping is always done `from the right`, and any short group on the left is padded with zeros. Padding on the wrong side is the commonest mistake in this conversion.
 
-### 20. (ক) Parity bit কী? $(17.625)_{10}$ কে বাইনারি এবং $(\text{AB.C})_{16}$ কে দশমিক সংখ্যায় প্রকাশ করুন। *[16th NTRCA Lecturer (ICT) (CSE): 2019 compact it 1071 (ET: N/A)]*
+## 20. (ক) Parity bit কী? $(17.625)_{10}$ কে বাইনারি এবং $(\text{AB.C})_{16}$ কে দশমিক সংখ্যায় প্রকাশ করুন। *[16th NTRCA Lecturer (ICT) (CSE): 2019 compact it 1071 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) Parity bit
 - A `parity bit` is one extra bit added to a group of data bits so that the total number of 1s becomes even or odd. It is the simplest form of error detection.
@@ -3148,7 +3148,7 @@ Fraction part:  C/16 = 12/16 = 0.75
 
 - Points to note: the `integer` part is converted by dividing and reading the remainders `upward`; the `fraction` part by multiplying and reading the carries `downward`. Mixing the two directions is the usual mistake.
 
-### 21. (খ) $(3\text{D}.4\text{C})_{16}$ এবং $(514.6)_8$ কে বাইনারি সংখ্যায় পরিবর্তন করে যোগ এবং যোগফল হেক্সাডেসিমালে প্রকাশ করুন। *[16th NTRCA Lecturer (ICT) (CSE): 2019 compact it 1071-1072 (ET: N/A)]*
+## 21. (খ) $(3\text{D}.4\text{C})_{16}$ এবং $(514.6)_8$ কে বাইনারি সংখ্যায় পরিবর্তন করে যোগ এবং যোগফল হেক্সাডেসিমালে প্রকাশ করুন। *[16th NTRCA Lecturer (ICT) (CSE): 2019 compact it 1071-1072 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) Step 1 — (3D.4C)16 to binary
 - Each hex digit becomes 4 bits, on both sides of the point.
@@ -3207,7 +3207,7 @@ Verification through decimal
 
 - Points to note: on the `fraction` side, grouping starts at the binary point and moves `right`, padding zeros on the right. On the integer side it moves `left`, padding on the left. Getting the padding direction wrong is the usual error in fractional conversions.
 
-### 22. (b) Solve the problem: $3.5_{10} + 2.4_8 + 1A.7_{16} = (?)_{16}$ *[BPSC Assistant Programmer (CSE) 2019 compact it 1132-1134 (ET: N/A)]*
+## 22. (b) Solve the problem: $3.5_{10} + 2.4_8 + 1A.7_{16} = (?)_{16}$ *[BPSC Assistant Programmer (CSE) 2019 compact it 1132-1134 (ET: N/A)]*
 
 Answer: Convert every term to decimal, add, then convert the total to hexadecimal.
 
@@ -3267,7 +3267,7 @@ Verification
 
 - Points to note: when bases are mixed, always convert everything to a `common base` first — decimal is the easiest for hand calculation. For the fraction, multiply by the target base and read the `integer carries downward`; for the integer part, divide and read the `remainders upward`.
 
-### 23. $(12345)_{10} = (?)_8$ *[Bangladesh Bank Assistant Programmer 2019 compact it 1156 (ET: DU)]*
+## 23. $(12345)_{10} = (?)_8$ *[Bangladesh Bank Assistant Programmer 2019 compact it 1156 (ET: DU)]*
 
 Answer: Divide the decimal number repeatedly by 8 and read the remainders from bottom to top.
 ```
@@ -3306,7 +3306,7 @@ Cross-check through binary
 
 - Points to note: the last remainder is always the most significant digit, so the remainders must be read `upward`. The same divide-and-remainder method works for any target base — divide by 2 for binary, 8 for octal, 16 for hexadecimal.
 
-### 24. Convert $(2345)_{10}$ to Hexadecimal and $(\text{ABCD})_{16}$ to octal number. *[ICT Ministry Assistant Programmer 2017 compact it 1240 (ET: N/A)]*
+## 24. Convert $(2345)_{10}$ to Hexadecimal and $(\text{ABCD})_{16}$ to octal number. *[ICT Ministry Assistant Programmer 2017 compact it 1240 (ET: N/A)]*
 
 Answer: Part 1 — (2345)10 to hexadecimal
 - Divide repeatedly by 16 and read the remainders upward.
@@ -3365,7 +3365,7 @@ Hex digit reference
 
 - Points to note: decimal conversions need division; hex-octal conversions need only regrouping of bits. Always group from the right and pad zeros on the left.
 
-### 25. a) Describe the binary and hexadecimal numbering methods with numerical examples. *[Ministry of Finance Programmer 2013 compact it 1269 (ET: N/A)]*
+## 25. a) Describe the binary and hexadecimal numbering methods with numerical examples. *[Ministry of Finance Programmer 2013 compact it 1269 (ET: N/A)]*
 
 Answer: Binary number system
 - `Base 2`, using only the digits `0 and 1`. Each digit is called a `bit`.
@@ -3429,7 +3429,7 @@ The four number systems
 
 *Base 2 uses 0–1, base 8 uses 0–7, base 10 uses 0–9, base 16 uses 0–9 and A–F. Because 8 = 2³ and 16 = 2⁴, octal and hex are just binary read in groups of three and four bits — which is why conversion between them needs no division at all. (Diagram: GeeksforGeeks, "Number System and Base Conversions".)*
 
-### 26. b) Why does the computer require number conversion? *[Ministry of Finance Programmer 2013 compact it 1270 (ET: N/A)]*
+## 26. b) Why does the computer require number conversion? *[Ministry of Finance Programmer 2013 compact it 1270 (ET: N/A)]*
 i. $(11101)_2$ to Decimal number
 ii. $(\text{AB8C})_{16}$ to Decimal number
 iii. $(1101111010)_2$ to Hexadecimal
@@ -3448,11 +3448,11 @@ Why conversion is needed at all
 
 *A computer can only store two voltage levels, so internally everything is binary. Humans count in decimal, and programmers read long binary strings as hex because one hex digit is exactly four bits. Conversion is simply the translation between those three habits. (Diagram: GeeksforGeeks, "Number System and Base Conversions".)*
 
-## Karnaugh Map (K-Map) (24)
+# Karnaugh Map (K-Map) (24)
 
-### Karnaugh Map Simplification (21)
+## Karnaugh Map Simplification (21)
 
-#### 1. Simplify the following boolean expression using 4 variable K-map: F(A,B,C,D) = ∑ m(0,3,5,7,8,10,11,12,13,14,15). Draw the K-map grid, clearly show your groupings (loops), and write the final simplified Sum-of-Products (SOP) expression. [SO IT 25-07-2026]
+### 1. Simplify the following boolean expression using 4 variable K-map: F(A,B,C,D) = ∑ m(0,3,5,7,8,10,11,12,13,14,15). Draw the K-map grid, clearly show your groupings (loops), and write the final simplified Sum-of-Products (SOP) expression. [SO IT 25-07-2026]
 
 Answer: F(A,B,C,D) = Sigma m(0, 3, 5, 7, 8, 10, 11, 12, 13, 14, 15)
 
@@ -3530,7 +3530,7 @@ The map layout
 
 *Rules for grouping: groups must be rectangles of size 1, 2, 4, 8 or 16; they may wrap around the edges and corners; they may overlap; and every 1 must be covered by at least one group. (Diagram: GeeksforGeeks, "Introduction of K-Map (Karnaugh Map)".)*
 
-#### 2. Simplification using K-map? *[DPDC Assistant Engineer (CSE) 17.10.2025 compact it 1453 (ET: N/A)]*
+### 2. Simplification using K-map? *[DPDC Assistant Engineer (CSE) 17.10.2025 compact it 1453 (ET: N/A)]*
 
 Answer: The question is `incomplete` — the Boolean function to be simplified was printed as part of the paper and is not present here. The complete K-map method is set out below with a worked example, so it can be applied to any function.
 
@@ -3619,7 +3619,7 @@ How the grid is read
 
 *Always write the column order as 00, 01, **11, 10** — not 00, 01, 10, 11. Getting that order wrong is the single commonest K-map mistake. (Diagram: GeeksforGeeks, "Introduction of K-Map (Karnaugh Map)".)*
 
-#### 3. (a) Consider the following logic circuit- *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1350 (ET: N/A)]*
+### 3. (a) Consider the following logic circuit- *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1350 (ET: N/A)]*
 * **(i) Derive the Boolean expression algebraically for T1 through T4. Derive F1 and F2 as function of the three inputs A, B and C.**
 * **(ii) Use K-map to simplify these expressions F1 and F2, and show that they are equivalent to the ones obtained in (i).**
 
@@ -3709,7 +3709,7 @@ The verification step
 
 - The general procedure for any such question: `label every gate output, write each label from its inputs, substitute upward to get F, expand F to minterms, plot them on the K-map, group, and compare the two results`.
 
-#### 4. b) Use the Karnaugh Map to simplify the following function. f(A,B,C) = A'B'C' + A'B'C + A'BC + A'BC' + ABC' + ABC *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 compact it 1343 (ET: N/A)]*
+### 4. b) Use the Karnaugh Map to simplify the following function. f(A,B,C) = A'B'C' + A'B'C + A'BC + A'BC' + ABC' + ABC *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 compact it 1343 (ET: N/A)]*
 
 Answer: f(A,B,C) = A'B'C' + A'B'C + A'BC + A'BC' + ABC' + ABC
 
@@ -3777,7 +3777,7 @@ Circuit
 - Six product terms of three literals each have reduced to two literals and one OR gate. That saving is exactly what a K-map is for.
 - Note that `C` disappears completely: the output does not depend on it at all.
 
-#### 5. Simplify using K-Map/SOP F = \Sigma(1,3,5,9,11,12,13,14) *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 398]]*
+### 5. Simplify using K-Map/SOP F = \Sigma(1,3,5,9,11,12,13,14) *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 398]]*
 
  Answer: $F(A,B,C,D) = \Sigma m(1, 3, 5, 9, 11, 12, 13, 14)$
 
@@ -3824,7 +3824,7 @@ Points to note
 - **m12 and m14 cannot be grouped any larger.** Their other neighbours — m8, m4, m15, m10 — are all 0, so a pair is the biggest group possible there.
 - Minterms 1 and 9 are covered **twice**, by both quads. Overlap is allowed and is usually what makes the groups as large as they can be.
 
-#### 6. Show minimal function using K-Map: F(A, B, C, D) = \sum(2, 8, 9, 11, 13, 15). *[BPDB Assistant Engineer (CSE) 10.05.2024 compact it 391 (ET: BUET)], [BICIC Assistant Programmer 2022 compact it 632 (ET: BUET)]*
+### 6. Show minimal function using K-Map: F(A, B, C, D) = \sum(2, 8, 9, 11, 13, 15). *[BPDB Assistant Engineer (CSE) 10.05.2024 compact it 391 (ET: BUET)], [BICIC Assistant Programmer 2022 compact it 632 (ET: BUET)]*
 
 Answer: F(A,B,C,D) = Sigma(2, 8, 9, 11, 13, 15)
 
@@ -3891,7 +3891,7 @@ Circuit
 
 - Point to note: `m2 could not be grouped` with anything, because none of its neighbours (m0, m3, m6, m10) is a 1. A single isolated cell always costs all n literals, which is why an isolated 1 makes an expression expensive.
 
-#### 7. Using a Karnaugh map, simplify the function (A,B,C,D) = \Sigma 0,1,2,5,7,8,9,10,13,15 into Sum of Products form. *[BR-Powergen Post: Assistant Engineer Date: 29 March, 2024 Exam Taker: BUET Marks: GK:60; Written: 5*8=40 [bitbox it book 385]]*
+### 7. Using a Karnaugh map, simplify the function (A,B,C,D) = \Sigma 0,1,2,5,7,8,9,10,13,15 into Sum of Products form. *[BR-Powergen Post: Assistant Engineer Date: 29 March, 2024 Exam Taker: BUET Marks: GK:60; Written: 5*8=40 [bitbox it book 385]]*
 
  Answer: $F(A,B,C,D) = \Sigma m(0, 1, 2, 5, 7, 8, 9, 10, 13, 15)$
 
@@ -3937,7 +3937,7 @@ Points to note
 - `A` disappears from the answer entirely. That is a real result, not an oversight: the map's top and bottom halves are identical, so the output does not depend on `A` at all.
 - Groups **may overlap** — minterms 0 and 8 appear in two groups here, which is perfectly allowed and often necessary.
 
-#### 8. 6.8 Simplify the following boolean expression using 4 variable K-map: F(A,B,C,D)= \sum m(0,3,5,7,8,10,11,12,13,14,15). Draw the K-map grid, clearly show your groupings (loops), and write the final simplified Sum-of-Products (SOP) expression. *[Bangladesh Bank Senior Officer (IT), Grade-9 (Job ID-25104) 2024 (ET: N/A)]*
+### 8. 6.8 Simplify the following boolean expression using 4 variable K-map: F(A,B,C,D)= \sum m(0,3,5,7,8,10,11,12,13,14,15). Draw the K-map grid, clearly show your groupings (loops), and write the final simplified Sum-of-Products (SOP) expression. *[Bangladesh Bank Senior Officer (IT), Grade-9 (Job ID-25104) 2024 (ET: N/A)]*
 
 Answer: F(A,B,C,D) = Sigma m(0, 3, 5, 7, 8, 10, 11, 12, 13, 14, 15)
 
@@ -4014,7 +4014,7 @@ Circuit
 
 - Rules used: loops are always of size 1, 2, 4, 8 or 16; make them as large as possible; overlapping is allowed; and the map wraps around at the edges, which is what lets m0 pair with m8.
 
-#### 9. (b) Simplify the following Boolean function using K-map. *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 compact it 489 (ET: N/A)]*
+### 9. (b) Simplify the following Boolean function using K-map. *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 compact it 489 (ET: N/A)]*
 
 Answer: The question is `incomplete` — the Boolean function to be simplified is not present. The K-map procedure is set out below with a worked example, so it applies to any function.
 
@@ -4087,7 +4087,7 @@ Common mistakes to avoid
    Treating a don't-care as a compulsory 1
 ```
 
-#### 10. Minimize the following function in SOP minimal form using K-map: *[Teletalk Assistant Manager (IT) 2023 compact it 465 (ET: N/A)]*
+### 10. Minimize the following function in SOP minimal form using K-map: *[Teletalk Assistant Manager (IT) 2023 compact it 465 (ET: N/A)]*
 
 Answer: The question is `incomplete` — the function to be minimised is not present. The complete method for reaching a minimal SOP form is set out below, with a worked example.
 
@@ -4169,7 +4169,7 @@ The alternative when the map is too large
   minimiser implements.
 ```
 
-#### 11. Simplify using K-map with logic circuit. *[Petrobangla Assistant Manager (IT) 16.09.2022 compact it 713 (ET: BUET)]*
+### 11. Simplify using K-map with logic circuit. *[Petrobangla Assistant Manager (IT) 16.09.2022 compact it 713 (ET: BUET)]*
 
 Answer: The question is `incomplete` — the function to be simplified is not present. The method, from expression to K-map to circuit, is set out below with a worked example.
 
@@ -4260,7 +4260,7 @@ The general procedure to state
      with inverters for the complemented inputs.
 ```
 
-#### 12. Simplify F(A, B, C, D) = ACD + AB + \overline{D} + AC\overline{D} using K-map and draw the logic circuits. *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 compact it 667 (ET: N/A)]*
+### 12. Simplify F(A, B, C, D) = ACD + AB + \overline{D} + AC\overline{D} using K-map and draw the logic circuits. *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 compact it 667 (ET: N/A)]*
 
 Answer: F(A, B, C, D) = ACD + AB + D' + ACD'
 
@@ -4336,7 +4336,7 @@ Logic circuit
 ```
 - The factored form `F = D' + A(B + C)` uses one OR, one AND, one inverter and one more OR — four gates instead of five, and is often preferred when gate count matters more than depth.
 
-#### 13. Simplify the following K-map: (i) K-map for function F (ii) K-map for function F *[NWPGCL Assistant Engineer (IT) 03.12.2021 compact it 879 (ET: BUET)]*
+### 13. Simplify the following K-map: (i) K-map for function F (ii) K-map for function F *[NWPGCL Assistant Engineer (IT) 03.12.2021 compact it 879 (ET: BUET)]*
 
 Answer: The question is `incomplete` — the two K-maps, which were printed as filled grids, are not present. The method for reading a completed K-map is set out below with worked examples.
 
@@ -4396,7 +4396,7 @@ Group
 
 - Common errors to avoid: binary instead of Gray-code labelling, missing wrap-around groups (especially the four corners), a group smaller than it could be, grouping a non-power-of-two number of cells, or leaving a 1 uncovered.
 
-#### 14. Simplify \bar{A}\,\bar{B}\,\bar{C} + ABC + A\bar{B}\,\bar{C} using K-map. *[JGTDSL Assistant Engineer (CSE) 08.10.2021 compact it 859 (ET: N/A)]*
+### 14. Simplify \bar{A}\,\bar{B}\,\bar{C} + ABC + A\bar{B}\,\bar{C} using K-map. *[JGTDSL Assistant Engineer (CSE) 08.10.2021 compact it 859 (ET: N/A)]*
 
 Answer: F = A'B'C' + ABC + AB'C'
 
@@ -4463,7 +4463,7 @@ Circuit
 
 - Nine literals have reduced to five. `m7 could not be grouped`, because none of its three neighbours on the map is a 1 — an isolated cell always costs the full n literals, which is a useful thing to state in the exam.
 
-#### 15. (a) A comparator has two inputs A = A_1 A_0 and B = B_1 B_0 and one output F. Output becomes one whenever the value of A > B (i) Show the truth table for F. (ii) Simplify the function using K-Map. *[BPSC Sub-Assistant Engineer (Ministry of Agriculture) 2021 compact it 798 (ET: N/A)]*
+### 15. (a) A comparator has two inputs A = A_1 A_0 and B = B_1 B_0 and one output F. Output becomes one whenever the value of A > B (i) Show the truth table for F. (ii) Simplify the function using K-Map. *[BPSC Sub-Assistant Engineer (Ministry of Agriculture) 2021 compact it 798 (ET: N/A)]*
 
 Answer: (i) Truth table
 
@@ -4534,7 +4534,7 @@ Circuit
 
 - This is the standard 2-bit magnitude comparator "greater than" output. The `A < B` output is the mirror image, `A1'B1 + A0'B1B0 + A1'A0'B0`, and `A = B` is `(A1 XNOR B1)(A0 XNOR B0)`.
 
-#### 16. Draw the k-map for the equation: *[BOF Assistant Engineer (EEE/ME/CSE) 2021 compact it 922 (ET: N/A)]*
+### 16. Draw the k-map for the equation: *[BOF Assistant Engineer (EEE/ME/CSE) 2021 compact it 922 (ET: N/A)]*
 F = A'B'C'D' + A'B'CD' + A'BCD' + A'BCD + AB'C'D' + AB'CD' + ABCD' + ABCD
 
 Answer: The function is
@@ -4623,7 +4623,7 @@ Step 6 — the logic circuit
 
 - Note: the `wrap-around` grouping is what makes `B'D'` a four-cell block (the four corners of a 4-variable map are always mutually adjacent) rather than the longer `B'C'D' + B'CD'`.
 
-#### 17. F = \bar{A}\bar{B}\bar{C} + A\bar{B}\bar{C} + \bar{A}\bar{B}C + \bar{A}BC + ABC, Simplify using K-map with logic circuit. *[Janata Bank Ltd Senior Officer ( Assistant Network Engineer) 2020 compact it 1010-1011 (ET: N/A)]*
+### 17. F = \bar{A}\bar{B}\bar{C} + A\bar{B}\bar{C} + \bar{A}\bar{B}C + \bar{A}BC + ABC, Simplify using K-map with logic circuit. *[Janata Bank Ltd Senior Officer ( Assistant Network Engineer) 2020 compact it 1010-1011 (ET: N/A)]*
 
 Answer: F = A'B'C' + AB'C' + A'B'C + A'BC + ABC
 
@@ -4700,7 +4700,7 @@ Logic circuit
 
 - Fifteen literals have reduced to six. Note that `m0 is used twice`, in Loop 1 and Loop 2 — overlapping loops are allowed and often give a smaller result.
 
-#### 18. f(a, b, c, d) = \bar{a}b\bar{c}\bar{d} + \bar{a}\bar{b}\bar{c}d + \bar{a}b\bar{c}d + ab\bar{c}\bar{d} কে K-map এর সাহায্যে Simplify করুন। *[NWPGCL Assistant Manager(ICT) 2020 compact it 1038-1039 (ET: DPI)]*
+### 18. f(a, b, c, d) = \bar{a}b\bar{c}\bar{d} + \bar{a}\bar{b}\bar{c}d + \bar{a}b\bar{c}d + ab\bar{c}\bar{d} কে K-map এর সাহায্যে Simplify করুন। *[NWPGCL Assistant Manager(ICT) 2020 compact it 1038-1039 (ET: DPI)]*
 
 Answer: (Answered in English, as required for IT topics.) f(a,b,c,d) = a'bc'd' + a'b'c'd + a'bc'd + abc'd'
 
@@ -4772,7 +4772,7 @@ Circuit
 
 - Sixteen literals have reduced to six. Note that `c' appears in both terms`, so the factored form `c'(a'd + bd')` saves one more gate input, though it adds a level of delay.
 
-#### 19. (গ) Min term কী? K-map-এর সাহায্যে সরল করুন: $\bar{A}\bar{B}\bar{C} + \bar{A}B + AB\bar{C} + AC$ *[16th NTRCA Lecturer (ICT) (CSE): 2019 compact it 1074 (ET: N/A)]*
+### 19. (গ) Min term কী? K-map-এর সাহায্যে সরল করুন: $\bar{A}\bar{B}\bar{C} + \bar{A}B + AB\bar{C} + AC$ *[16th NTRCA Lecturer (ICT) (CSE): 2019 compact it 1074 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) Minterm
 - A `minterm` is a product (AND) term that contains `every variable of the function exactly once`, either in true or in complemented form.
@@ -4857,7 +4857,7 @@ What a K-map is
 
 *The whole power of a K-map comes from the **Gray-code** labelling: neighbouring cells differ in exactly one variable, so circling two adjacent 1s cancels that variable. A group of 2 removes one variable, 4 removes two, 8 removes three. (Diagram: GeeksforGeeks, "Introduction of K-Map (Karnaugh Map)".)*
 
-#### 20. Simplify the expression: $F(A,B,C) = \bar{A}\bar{B}\bar{C} + \bar{A}B + AB\bar{C} + AC$, using k-map. *[DESCO Sub-Assistant Engineer (CSE) 2019 compact it 1119 (ET: BUET)]*
+### 20. Simplify the expression: $F(A,B,C) = \bar{A}\bar{B}\bar{C} + \bar{A}B + AB\bar{C} + AC$, using k-map. *[DESCO Sub-Assistant Engineer (CSE) 2019 compact it 1119 (ET: BUET)]*
 
 Answer: F(A,B,C) = A'B'C' + A'B + ABC' + AC
 
@@ -4937,7 +4937,7 @@ Circuit
 
 - Nine literals have reduced to five. Remember that the K-map `wraps around` at the left and right edges, which is what makes the m0-m2 pair legal.
 
-#### 21. (a) Simplify $F(A,B,C,D) = ACD+AB+\bar{D}+A\bar{C}D$ using K-map and draw the simplified circuit diagram. *[BPSC Assistant Programmer (CSE) 2019 compact it 1132-1134 (ET: N/A)]*
+### 21. (a) Simplify $F(A,B,C,D) = ACD+AB+\bar{D}+A\bar{C}D$ using K-map and draw the simplified circuit diagram. *[BPSC Assistant Programmer (CSE) 2019 compact it 1132-1134 (ET: N/A)]*
 
 Answer: F(A, B, C, D) = ACD + AB + D' + AC'D
 
@@ -5003,9 +5003,9 @@ Simplified circuit
 ```
 - The whole expression reduces to `one inverter and one OR gate`. B and C disappear completely — the output does not depend on them at all.
 
-### Miscellaneous Off-Topic Content (3)
+## Miscellaneous Off-Topic Content (3)
 
-#### 1. Sentence correction -5 *[Bangladesh Bridge Authority Post: Assistant Programmer; Date: 12 July, 2025 Exam Taker: IBA; Written: 80 Marks Tech: 3*10=30, Non-Tech: Bangla 10, Math 10, English 15, GK 15 [bitbox it book 92]]*
+### 1. Sentence correction -5 *[Bangladesh Bridge Authority Post: Assistant Programmer; Date: 12 July, 2025 Exam Taker: IBA; Written: 80 Marks Tech: 3*10=30, Non-Tech: Bangla 10, Math 10, English 15, GK 15 [bitbox it book 92]]*
 ক) (a+b)^4 - (a-b)^4 = 8ab(a^2+b^2) __(BARC Post: Programmer Exam Taker: BARC Time: 1 Hour; Date: 4 Oct, 2025 Full Marks: 40) [bitbox it book 161]__
 
 খ) একজন দোকানদার ৭ ১/২% ক্ষতিতে একটি দ্রব্য বিক্রয় করল যদি দ্রব্যটির ক্রয়মূল্য ১০% কম হতো এবংবিক্রয়মূল্য ৩১ টাকা বেশি হতো তাহলে ২০% লাভ হতো। দ্রব্যটির ক্রয়মূল্য কত? __(BARC Post: Programmer Exam Taker: BARC Time: 1 Hour; Date: 4 Oct, 2025 Full Marks: 40) [bitbox it book 161]__
@@ -5035,7 +5035,7 @@ Answer:
    - বিক্রয়মূল্য $31$ টাকা বেশি হলে ক্রয়মূল্য $= \frac{100 \times 31}{15.5} = \frac{100 \times 310}{155} = 200$ টাকা।
    - উত্তর: দ্রব্যটির ক্রয়মূল্য ২০০ টাকা।
 
-#### 2. Traversing the tree and calculate Pre-order and post-order from below Tree. *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 397]]*
+### 2. Traversing the tree and calculate Pre-order and post-order from below Tree. *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 397]]*
 
  Answer: (This is a data-structures question that appears inside the digital-logic file. **The tree figure was not captured with the question**, so the standard tree below is used to show the method — substitute your paper's tree and the procedure is identical.)
 
@@ -5104,7 +5104,7 @@ Points to note
 - A fourth traversal, **level order**, is breadth-first and uses a **queue**: here it would be `A, B, C, D, E, F, G`.
 - Given any **two** of pre-order, in-order and post-order you can rebuild the tree uniquely — but pre-order and post-order **alone** are not enough.
 
-#### 3. If you are CEO of a software company. You need a software from following three options: *[North-West Power Generation Company Limited Assistant Manager (ICT); Date: 24 Feburary, 2024 Exam taker: BUET; GK:60, Written:40 [bitbox it book 372]]*
+### 3. If you are CEO of a software company. You need a software from following three options: *[North-West Power Generation Company Limited Assistant Manager (ICT); Date: 24 Feburary, 2024 Exam taker: BUET; GK:60, Written:40 [bitbox it book 372]]*
 (a) Buy: Buy a software with cost 50 Lakh. (b) Building: Developed by developer cost 30 lakhs, possibility is 30% to develop complete software. (c) Modification: Buy and small modifications cost 30 lakh, for large modifications cost 80% increase.
 
  Answer: (This is a software-engineering decision question that appears inside the digital-logic file.)
@@ -5155,11 +5155,11 @@ Points to note
 - The decisive technique is **expected monetary value**: `Σ (probability × cost)` for each branch, then choose the smallest. Quoting the headline 30 lakh for option (b) without weighting it by the 70% failure risk is the trap this question sets.
 - Expected value is the right criterion only when the amounts are **survivable**. For a one-off decision that could bankrupt the company, the **worst case** matters more than the average.
 
-## Combinational Circuits (Adders, Encoders, MUX) (24)
+# Combinational Circuits (Adders, Encoders, MUX) (24)
 
-### Adders & Custom Combinational Logic Design (12)
+## Adders & Custom Combinational Logic Design (12)
 
-#### 1. A 3-bit input (ABC) is given to a combinational logic circuit. The output (D) should be 1 when the number of 1s in the input combination (ABC) is odd; otherwise, (D) should be 0. Construct the truth table and determine the Boolean expression for the output (D). *[BUET Msc 03.10.2026 compact it 1465 (ET: BUET)]*
+### 1. A 3-bit input (ABC) is given to a combinational logic circuit. The output (D) should be 1 when the number of 1s in the input combination (ABC) is odd; otherwise, (D) should be 0. Construct the truth table and determine the Boolean expression for the output (D). *[BUET Msc 03.10.2026 compact it 1465 (ET: BUET)]*
 
  Answer: This is an odd-parity circuit. Truth table:
  | A | B | C | D |
@@ -5185,7 +5185,7 @@ Points to note
  ```
  - Two XOR gates are enough: X = A xor B, then D = X xor C.
 
-#### 2. What is half adder? *[National Legal Aid Services Organization Assistant Maintenance Engineer 18.10.2025 compact it 1450 (ET: N/A)]*
+### 2. What is half adder? *[National Legal Aid Services Organization Assistant Maintenance Engineer 18.10.2025 compact it 1450 (ET: N/A)]*
 
 Answer: A `half adder` is a combinational circuit that adds `two` one-bit binary numbers and produces two outputs — a `Sum` and a `Carry`.
 
@@ -5234,7 +5234,7 @@ Points to note
 - Limitation: it has no `carry-in`, so half adders cannot be chained to add multi-bit numbers. Two half adders plus one OR gate make a `full adder`, which does accept a carry-in and can be chained.
 - Uses: the least significant stage of an adder, incrementers, and inside ALUs.
 
-#### 3. Design a Full Adder circuit using basic logic gates (AND, OR, NOT). Draw the truth table, derive the Boolean expressions for the Sum (S) and Carry (C_{out}), and draw the complete circuit diagram. *[Combined Bank Senior Officer (IT) 17.10.2025 compact it 1423 (ET: E-Zone)]*
+### 3. Design a Full Adder circuit using basic logic gates (AND, OR, NOT). Draw the truth table, derive the Boolean expressions for the Sum (S) and Carry (C_{out}), and draw the complete circuit diagram. *[Combined Bank Senior Officer (IT) 17.10.2025 compact it 1423 (ET: E-Zone)]*
 
 Answer: A `full adder` adds three one-bit inputs — A, B and a carry from the previous stage, `Cin` — and produces two outputs, a `Sum` and a `carry out`, `Cout`.
 
@@ -5320,7 +5320,7 @@ The full adder circuit
 
 *Sum = A ⊕ B ⊕ Cin, Carry = AB + Cin(A ⊕ B). Read the circuit and you can see those two expressions in the wiring. (Diagram: GeeksforGeeks, "Full Adder in Digital Logic".)*
 
-#### 4. Design a full adder using NAND gates only. *[Dhaka WASA Assistant Maintenance Engineer (Network) 04.07.2025 compact it 1439 (ET: BUET)]*
+### 4. Design a full adder using NAND gates only. *[Dhaka WASA Assistant Maintenance Engineer (Network) 04.07.2025 compact it 1439 (ET: BUET)]*
 
 Answer: A full adder needs `9 NAND gates`. The design is two NAND half adders plus one extra NAND to combine the carries.
 
@@ -5396,7 +5396,7 @@ A  B  Cin | H1=A(+)B | X1=(AB)' | X2=(H1.Cin)' | Sum | Cout=(X1.X2)'
 ```
 - The Sum and Cout columns match the full adder truth table exactly. The gate-saving trick is `reusing the internal NAND node` of each half adder instead of a separate OR gate — building XOR/AND/OR separately from NAND would need far more than 9 gates.
 
-#### 5. Design a full adder using two half adders and an OR gate? *[BPSC (Ministry of Food) Network/Website Manager (CSE) 21.05.2025 compact it 1339 (ET: N/A)]*
+### 5. Design a full adder using two half adders and an OR gate? *[BPSC (Ministry of Food) Network/Website Manager (CSE) 21.05.2025 compact it 1339 (ET: N/A)]*
 
 Answer: A `full adder` adds three bits — A, B and `Cin` — giving a `Sum` and a `Cout`. A `half adder` adds only two bits. Two half adders and one OR gate build a full adder.
 
@@ -5473,7 +5473,7 @@ Full adder from two half adders
 
 *The first half adder adds A and B; the second adds that partial sum to Cin; the OR gate collects the two carries, because a carry can be produced by either stage but never by both. (Diagram: GeeksforGeeks, "Full Adder in Digital Logic".)*
 
-#### 6. Truth Table from the following circuit (2-bit input A, B full adder with carry bit C_{in}). *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 compact it 314 (ET: N/A)]*
+### 6. Truth Table from the following circuit (2-bit input A, B full adder with carry bit C_{in}). *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 compact it 314 (ET: N/A)]*
 
 Answer: A `full adder` adds three one-bit inputs — A, B and the carry from the previous stage, `Cin` — and produces a `Sum` and a `carry out`, `Cout`.
 
@@ -5526,7 +5526,7 @@ Cout = Sigma m(3, 5, 6, 7)
 
 - Point worth noting: `n` full adders chained together, each one's Cout feeding the next one's Cin, form an `n-bit ripple carry adder`. The carry has to travel through every stage, which is why the ripple adder is slow and why carry-look-ahead adders were invented.
 
-#### 7. What is Half Adder circuit? Expalin with block diagram with logic circuit. *[Bangladesh Livestock Research Institute Assistant Maintenance Engineer 20.05.2023 compact it 497 (ET: N/A)]*
+### 7. What is Half Adder circuit? Expalin with block diagram with logic circuit. *[Bangladesh Livestock Research Institute Assistant Maintenance Engineer 20.05.2023 compact it 497 (ET: N/A)]*
 
 Answer: A `half adder` is a combinational circuit that adds two one-bit binary numbers A and B, producing a `Sum` bit and a `Carry` bit.
 
@@ -5588,7 +5588,7 @@ Points to note
 - Limitation: no carry-in, so half adders cannot be chained to add multi-bit numbers.
 - Uses: the least significant stage of an adder, binary incrementers, and inside the ALU of a processor.
 
-#### 8. Desugn a logic circuit that counts the number of 1s in 3 inputs (A, B, C) and outputs a two-bit binary number representing that count of 1s? *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 compact it 683 (ET: N/A)]*
+### 8. Desugn a logic circuit that counts the number of 1s in 3 inputs (A, B, C) and outputs a two-bit binary number representing that count of 1s? *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 compact it 683 (ET: N/A)]*
 
 Answer: The circuit counts how many of A, B, C are 1 and writes that count as a 2-bit number `Y1 Y0`. The count can be 0, 1, 2 or 3, which needs exactly two output bits.
 
@@ -5662,7 +5662,7 @@ Gate count
 
 - Note: this circuit is exactly a `full adder` (Y0=Sum, Y1=Cout). Any circuit counting 1s in its inputs is a `population counter`, of which the 3-input case is the full adder.
 
-#### 9. How do you design a logic circuit that has three inputs A, B, C and whose output will be high only when majority of the inputs are high. (a) Find truth table and (b) Show SOP and POS equation. *[EGCB Assistant Engineer (CSE) 2022 compact it 715 (ET: BUET)]*
+### 9. How do you design a logic circuit that has three inputs A, B, C and whose output will be high only when majority of the inputs are high. (a) Find truth table and (b) Show SOP and POS equation. *[EGCB Assistant Engineer (CSE) 2022 compact it 715 (ET: BUET)]*
 
 Answer: The output is high when a `majority` of the three inputs are high — that is, when two or three of them are 1.
 
@@ -5748,7 +5748,7 @@ A  B  C | AB+BC+AC | (A+B)(B+C)(A+C)
 
 - Point worth noting: this majority function is exactly the `carry-out` of a full adder, and it is also used in triple modular redundancy, where three copies of a circuit vote so that one failure is masked.
 
-#### 10. (a) Draw the logic diagram of Half-Adder the truth table of Full-Adder and use half Adder (S) and basic gates to build a Full-Adder. *[BPSC Sub-Assistant Engineer (Ministry of Agriculture) 2021 compact it 797 (ET: N/A)]*
+### 10. (a) Draw the logic diagram of Half-Adder the truth table of Full-Adder and use half Adder (S) and basic gates to build a Full-Adder. *[BPSC Sub-Assistant Engineer (Ministry of Agriculture) 2021 compact it 797 (ET: N/A)]*
 
 Answer: Half adder — logic diagram
 - A half adder adds two bits A and B.
@@ -5828,7 +5828,7 @@ Half adder inside the full adder
 
 *A half adder has **two** inputs and cannot accept a carry from a previous stage; a full adder has **three** and can, which is why only full adders can be chained into a multi-bit adder. (Diagram: GeeksforGeeks, "Full Adder in Digital Logic".)*
 
-#### 11. Half adder এর সাহায্যে Full adder বাস্তবায়ন করুন। *[16th NTRCA Lecturer (ICT) (CSE): 2019 compact it 1080 (ET: N/A)]*
+### 11. Half adder এর সাহায্যে Full adder বাস্তবায়ন করুন। *[16th NTRCA Lecturer (ICT) (CSE): 2019 compact it 1080 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) A `full adder` adds three bits — A, B and a carry-in `Cin` — while a `half adder` (Sum=A⊕B, Carry=A.B) adds only two. Two half adders and one OR gate build a full adder.
 
@@ -5885,7 +5885,7 @@ A  B  Cin | S1 | C1 | Sum | C2 | Cout
 
 *প্রথম হাফ অ্যাডার A ও B যোগ করে; দ্বিতীয়টি সেই যোগফলের সঙ্গে Cin যোগ করে; দুটি ক্যারি OR গেইটে মিলিয়ে চূড়ান্ত Cout পাওয়া যায়। (Diagram: GeeksforGeeks, "Full Adder in Digital Logic".)*
 
-#### 12. দুটি 1-bit full adder এর মাধ্যমে 2-bit full adder তৈরি করুন। *[NPCBL Junior Technical Engineer 2019 compact it 1149 (ET: BUET)]*
+### 12. দুটি 1-bit full adder এর মাধ্যমে 2-bit full adder তৈরি করুন। *[NPCBL Junior Technical Engineer 2019 compact it 1149 (ET: BUET)]*
 
 Answer: (Answered in English, as required for IT topics.) A 2-bit adder adds two 2-bit numbers `A1A0` and `B1B0`, with a carry-in `C0`, giving a 2-bit sum `S1S0` and a carry-out `C2`. Two 1-bit full adders chained together do this. The result is a `ripple carry adder`.
 
@@ -5928,9 +5928,9 @@ Stage 1 : A1=1, B1=0, C1=1  ->  S1 = 0 , C2 = 1
 
 - `n` full adders in a chain make an `n-bit ripple carry adder` (four form the 7483 IC), but delay grows with bit count since each stage waits for the previous carry — solved in wide adders by `carry look-ahead` logic. Setting `C0=1` with B complemented turns the same circuit into a subtractor (`A-B = A+B'+1`).
 
-### Multiplexers, Decoders & Displays (12)
+## Multiplexers, Decoders & Displays (12)
 
-#### 1. What is the difference between a Multiplexer and a Demultiplexer? Explain one practical application of each in digital systems. *[Officer (IT) 31 Jul 2026 bscs 02 (ET: N/A)]*
+### 1. What is the difference between a Multiplexer and a Demultiplexer? Explain one practical application of each in digital systems. *[Officer (IT) 31 Jul 2026 bscs 02 (ET: N/A)]*
 
 Answer: A `multiplexer (MUX)` selects one of many inputs and sends it to a single output. A `demultiplexer (DEMUX)` takes one input and sends it to one of many outputs. They are exact opposites, and both are controlled by `select lines`.
 
@@ -6014,7 +6014,7 @@ What a multiplexer does
 
 *A **MUX** is many-to-one: 2ⁿ data inputs, n select lines, one output. A **DEMUX** is the mirror image — one input, n select lines, 2ⁿ outputs. MUX gathers, DEMUX distributes. (Diagram: GeeksforGeeks, "Multiplexers in Digital Logic".)*
 
-#### 2. Multiplexing: *[Titas Gas Assistant Engineer (CSE) 24.05.2024 compact it 418 (ET: BUET)]*
+### 2. Multiplexing: *[Titas Gas Assistant Engineer (CSE) 24.05.2024 compact it 418 (ET: BUET)]*
 ```
        +-----------+
  A ---|>|---| I_3       |
@@ -6083,7 +6083,7 @@ F = m1 + m2 + m3 + m5           matches the table
 
 - How to read any MUX-based circuit: the `select lines carry the higher-order variables`, and the data inputs are the residues of the function for each select combination — 0, 1, the remaining variable, or its complement. Writing the four residues down and expanding the standard MUX equation gives the function in one step. <!-- verify -->
 
-#### 3. একটি 2:4 ডিকোডার ও একটি OR গেট ব্যবহার করে একটি হাফ এডার ডিজাইন কর। *[BTCL - Junior Assistant Manager ( Technical) 05.04.2024 compact it 382 (ET: BUET)]*
+### 3. একটি 2:4 ডিকোডার ও একটি OR গেট ব্যবহার করে একটি হাফ এডার ডিজাইন কর। *[BTCL - Junior Assistant Manager ( Technical) 05.04.2024 compact it 382 (ET: BUET)]*
 
 Answer: (Answered in English, as required for IT topics.) A `half adder` adds two bits A and B, producing
 ```
@@ -6135,7 +6135,7 @@ A  B | D0 D1 D2 D3 | Sum = D1+D2 | Carry = D3
 - Points to note: a decoder is a `minterm generator`, so any combinational function of n variables can be built from an n-to-2^n decoder plus one OR gate per output. Only `one OR gate` was needed here because the Carry is a single minterm.
 - If the decoder has `active-low` outputs, a NAND gate is used in place of the OR gate.
 
-#### 4. Design 6 \times 1 MUX by using 2 \times 1 MUX *[BIWTA Assistant Engineer (CSE) 24.02.2023 compact it 460 (ET: BUET)]*
+### 4. Design 6 \times 1 MUX by using 2 \times 1 MUX *[BIWTA Assistant Engineer (CSE) 24.02.2023 compact it 460 (ET: BUET)]*
 
 Answer: A `6x1 MUX` selects one of six inputs. It needs `3 select lines` (since 2^2 = 4 is too few and 2^3 = 8 covers 6), of which two combinations stay unused.
 
@@ -6196,7 +6196,7 @@ Gate count
 - General rule: an `N x 1` MUX built from 2x1 MUX gates needs `N - 1` of them, so 6 - 1 = 5, which matches.
 - The same tree, extended by one more 2x1 MUX in stage 2, gives a full 8x1 MUX using 7 two-to-one multiplexers.
 
-#### 5. একটি 4:1 Multiplexer এর Logic Diagram অঙ্কন করে দেখান? *[DESCO Sub-Assistant Engineer (CSE) 16.09.2022 compact it 697 (ET: DPI)]*
+### 5. একটি 4:1 Multiplexer এর Logic Diagram অঙ্কন করে দেখান? *[DESCO Sub-Assistant Engineer (CSE) 16.09.2022 compact it 697 (ET: DPI)]*
 
 Answer: (Answered in English, as required for IT topics.) A `4:1 multiplexer` has four data inputs `I0-I3`, two selection lines `S1 S0`, and one output `Y`. The select value decides which input reaches the output.
 
@@ -6266,7 +6266,7 @@ How it works
 
 *দুটি সিলেকশন লাইনের চারটি সমন্বয় (00, 01, 10, 11) চারটি ইনপুটের ঠিক একটিকে আউটপুটে পাঠায়। সূত্র: Y = S̄₁S̄₀I₀ + S̄₁S₀I₁ + S₁S̄₀I₂ + S₁S₀I₃। (Diagram: GeeksforGeeks, "Multiplexers in Digital Logic".)*
 
-#### 6. Design a 8\times 1 MUX and explain working procedure. *[Microcredit Regulatory Authority (MRA) Assistant Maintenance Engineer 2022 compact it 720 (ET: N/A)]*
+### 6. Design a 8\times 1 MUX and explain working procedure. *[Microcredit Regulatory Authority (MRA) Assistant Maintenance Engineer 2022 compact it 720 (ET: N/A)]*
 
 Answer: An `8x1 multiplexer` selects one of eight data inputs `I0-I7` and passes it to a single output `Y`. It needs `3 selection lines` `S2 S1 S0`, since 2^3 = 8.
 
@@ -6347,7 +6347,7 @@ The 8:1 multiplexer
 
 *An 8×1 MUX needs **three** select lines, because 2³ = 8. In general n select lines handle 2ⁿ inputs. (Diagram: GeeksforGeeks, "Multiplexers in Digital Logic".)*
 
-#### 7. Circuit of the following figure uses 4:1 Multiplexer, what is output of the function f? *[RAKUB Maintenance Engineer (PO) 05.10.2021 compact it 857 (ET: N/A)]*
+### 7. Circuit of the following figure uses 4:1 Multiplexer, what is output of the function f? *[RAKUB Maintenance Engineer (PO) 05.10.2021 compact it 857 (ET: N/A)]*
 
 Answer: The question is `incomplete` — the figure showing which signals are wired to the MUX inputs and select lines is not present. The method for reading any such circuit is set out below with a worked example.
 
@@ -6410,7 +6410,7 @@ Truth table check
 
 - A `2^n:1` MUX can realise any function of `n+1` variables directly from its truth table (n select lines + 1 remaining variable fed to data inputs), with no gates beyond inverters — which is why a MUX is called a `universal combinational circuit`.
 
-#### 8. For 7 segments display the input is abcdefg. When a decimal digit or value is display then its equivalent segment is high. (i) Draw logic circuit for 2-to-4 Line Decoder/De-Multiplexer *[Rupali Bank Limited Assistant Network Engineer (ANE) 2021 compact it 927-928 (ET: CTI)]*
+### 8. For 7 segments display the input is abcdefg. When a decimal digit or value is display then its equivalent segment is high. (i) Draw logic circuit for 2-to-4 Line Decoder/De-Multiplexer *[Rupali Bank Limited Assistant Network Engineer (ANE) 2021 compact it 927-928 (ET: CTI)]*
 
 Answer: A `2-to-4 line decoder` takes 2 input lines and activates exactly one of its 4 output lines. Each output corresponds to one `minterm` of the inputs. The same circuit with an added data line works as a `1-to-4 demultiplexer`.
 
@@ -6486,7 +6486,7 @@ Uses
 - `Seven-segment display driving` — a 4-to-16 (or BCD-to-7-segment) decoder turns a binary digit into the segment pattern.
 - Many real decoders have `active-low` outputs; then a NAND gate replaces each AND gate and the selected line goes to 0 while the rest stay at 1.
 
-#### 9. 4:1 MUX এর লজিক ডায়াগ্রাম ডিজাইন করুন এবং Selection Line দুটির কাজ লিখুন। *[NWPGCL Assistant Manager(ICT) 2020 compact it 1041 (ET: DPI)]*
+### 9. 4:1 MUX এর লজিক ডায়াগ্রাম ডিজাইন করুন এবং Selection Line দুটির কাজ লিখুন। *[NWPGCL Assistant Manager(ICT) 2020 compact it 1041 (ET: DPI)]*
 
 Answer: (Answered in English, as required for IT topics.) A `4:1 multiplexer` has four data inputs `I0-I3`, two selection lines `S1 S0`, and one output `Y`.
 
@@ -6545,7 +6545,7 @@ S1  S0 | address | selected input
 
 *সিলেকশন লাইনগুলোই ঠিক করে কোন ইনপুটটি আউটপুটে যাবে — এরা ঠিকানা (address) হিসেবে কাজ করে। (Diagram: GeeksforGeeks, "Multiplexers in Digital Logic".)*
 
-#### 10. (খ) Multiplexer কি? চিত্রসহ একটি Multiplexer এর গঠন ও কাজ বর্ণনা করুন। *[16th NTRCA Lecturer (ICT) (ICT): 2019 compact it 1098 (ET: N/A)]*
+### 10. (খ) Multiplexer কি? চিত্রসহ একটি Multiplexer এর গঠন ও কাজ বর্ণনা করুন। *[16th NTRCA Lecturer (ICT) (ICT): 2019 compact it 1098 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) A `multiplexer (MUX)` is a combinational circuit that has `many data inputs and one output`. Selection lines decide which input is connected to the output at that moment. It is also called a `data selector`.
 
@@ -6612,7 +6612,7 @@ Applications: selecting one of several registers to feed the ALU, sharing one tr
 
 *মাল্টিপ্লেক্সারকে বলা হয় **ডেটা সিলেক্টর** — অনেকগুলো লাইনের মধ্য থেকে একটিকে বেছে নিয়ে একটিমাত্র লাইনে পাঠায়, ফলে দামি ট্রান্সমিশন লাইনের সংখ্যা কমে। (Diagram: GeeksforGeeks, "Multiplexers in Digital Logic".)*
 
-#### 11. চিত্রে প্রদর্শিত 7 segment display দেওয়া আছে এখন 7 ও 2 display এর জন্য কোন LED High হবে? *[NPCBL Junior Technical Engineer 2019 compact it 1149 (ET: BUET)]*
+### 11. চিত্রে প্রদর্শিত 7 segment display দেওয়া আছে এখন 7 ও 2 display এর জন্য কোন LED High হবে? *[NPCBL Junior Technical Engineer 2019 compact it 1149 (ET: BUET)]*
 
 Answer: (Answered in English, as required for IT topics.) A `seven segment display` has seven LEDs named `a` to `g`. In a common-cathode display, a segment lights when its input is `HIGH (1)`.
 
@@ -6694,7 +6694,7 @@ Digit | a  b  c  d  e  f  g
 
 - Note: the two digits share segments `a` and `b`; digit 7 needs only 3 segments. In a `common anode` display the logic is reversed (LOW lights a segment). A `BCD-to-seven-segment decoder` (7447/7448) generates these signals automatically.
 
-#### 12. Design $4\times1$ MUX with two selection line & 4 input (A,B,C,D) of the following sum of product (0,3,4,5,6,7) and CD as a selection line. *[BTCL Assistant Manager (Technical) 2017 compact it 1253-1254 (ET: N/A)], [BTCL Assistant Engineer (CSE) 10.01.2017]*
+### 12. Design $4\times1$ MUX with two selection line & 4 input (A,B,C,D) of the following sum of product (0,3,4,5,6,7) and CD as a selection line. *[BTCL Assistant Manager (Technical) 2017 compact it 1253-1254 (ET: N/A)], [BTCL Assistant Engineer (CSE) 10.01.2017]*
 
 Answer: The function is
 ```
@@ -6764,9 +6764,9 @@ Check m9 (A=1,...)       : A'=0 everywhere  -> F=0  correct
 ```
 - Method: put the higher-order variables on the select lines, split the truth table into one block per select value, and read off the remaining-variable pattern (`0`, `1`, a variable, or its complement) as each MUX input.
 
-## Boolean Algebra & De Morgan’s Theorem (19)
+# Boolean Algebra & De Morgan’s Theorem (19)
 
-### 1. (a) State De-Morgan’s law with an appropriate example. *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 compact it 488 (ET: N/A)]*
+## 1. (a) State De-Morgan’s law with an appropriate example. *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 compact it 488 (ET: N/A)]*
 
 Answer: `De Morgan's laws` say how a complement is distributed over an AND or an OR. They are the most used rules in digital design, because they let AND be turned into OR and back.
 
@@ -6816,7 +6816,7 @@ The gates behind the law
 
 *De Morgan in words: **the complement of a product is the sum of the complements**, and vice versa. In symbols, (A·B)′ = A′ + B′ and (A + B)′ = A′·B′. In gates, a NAND equals an OR with inverted inputs, and a NOR equals an AND with inverted inputs. (Diagram: GeeksforGeeks, "Logic Gates".)*
 
-### 2. AB + (A(\overline{BC}))(AC + \overline{B}C) *[NPCBL Junior Assistant Manager (ICT) 2022 compact it 643 (ET: BUET)]*
+## 2. AB + (A(\overline{BC}))(AC + \overline{B}C) *[NPCBL Junior Assistant Manager (ICT) 2022 compact it 643 (ET: BUET)]*
 
 Answer: The expression is
 ```
@@ -6884,7 +6884,7 @@ Simplified circuit
 - Or, as a two-level SOP, `F = AB + AC` needs two AND gates and one OR gate.
 - Laws used: De Morgan, distributive, `X.X' = 0`, `X.X = X`, and the absorption form `X + X'Y = X + Y`.
 
-### 3. Simplify Y = A\bar{B} + \overline{(\bar{A} + B)}C in digital logic design. *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 compact it 671 (ET: N/A)]*
+## 3. Simplify Y = A\bar{B} + \overline{(\bar{A} + B)}C in digital logic design. *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 compact it 671 (ET: N/A)]*
 
 Answer: The expression is
 ```
@@ -6937,7 +6937,7 @@ Simplified circuit
 
 - Laws used: De Morgan `(X + Y)' = X'Y'`, double complement `(X')' = X`, distributive, and `1 + X = 1`. The absorption law `X + XY = X` gives the same result in one step, since `AB' + AB'C = AB'`.
 
-### 4. X+\bar{X}Y = ? *[CAAB Assistant Programmer (AP) 2022 compact it 726 (ET: N/A)]*
+## 4. X+\bar{X}Y = ? *[CAAB Assistant Programmer (AP) 2022 compact it 726 (ET: N/A)]*
 
 Answer: The identity is
 ```
@@ -6995,7 +6995,7 @@ Related absorption laws worth remembering
 ```
 - These four remove redundant terms quickly and are the fastest route through most simplification questions.
 
-### 5. (a) Simplify the following Boolean expression: (x+y+xy)(x+z) *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 compact it 890-891 (ET: N/A)]*
+## 5. (a) Simplify the following Boolean expression: (x+y+xy)(x+z) *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 compact it 890-891 (ET: N/A)]*
 
  Answer: Simplify `(x + y + xy)(x + z)`.
 
@@ -7049,7 +7049,7 @@ Points to note
 - The identity **`(x + y)(x + z) = x + yz`** is worth memorising — it is the OR-form of the distributive law and has no equivalent in ordinary algebra, where `(x+y)(x+z) ≠ x + yz`.
 - Simplification matters practically: `x + yz` needs **one AND and one OR gate**, while the original expression needs five gates. Fewer gates means lower cost, less power and less propagation delay.
 
-### 6. (b) Simplify the following expression using Boolean Algebra: \bar{x}\bar{y}z + \bar{x}yz + x\bar{y} *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 compact it 890 (ET: N/A)]*
+## 6. (b) Simplify the following expression using Boolean Algebra: \bar{x}\bar{y}z + \bar{x}yz + x\bar{y} *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 compact it 890 (ET: N/A)]*
 
 Answer: The expression is
 ```
@@ -7115,7 +7115,7 @@ Circuit
 ```
 - Laws used: distributive to factor `x'z`, and `y + y' = 1`. Seven literals have reduced to four.
 
-### 7. Simplify the Boolean expression: AB\bar{C}D + \bar{A}\bar{B}\bar{C}D + ABCD + \bar{A}\bar{B}CD + ABC\bar{D} + \bar{A}\bar{B}C\bar{D} *[BGDCL (Bakhrabad Gas) Assistant Engineer (CSE) 19.11.2021 compact it 876 (ET: BUET)]*
+## 7. Simplify the Boolean expression: AB\bar{C}D + \bar{A}\bar{B}\bar{C}D + ABCD + \bar{A}\bar{B}CD + ABC\bar{D} + \bar{A}\bar{B}C\bar{D} *[BGDCL (Bakhrabad Gas) Assistant Engineer (CSE) 19.11.2021 compact it 876 (ET: BUET)]*
 
 Answer: The expression is
 ```
@@ -7186,7 +7186,7 @@ Circuit
 ```
 - Laws used: `X + X' = 1`, `X + X = X`, and the distributive law to factor `(C + D)` out of both groups.
 
-### 8. Simplify the Boolean expression as possible: AB\bar{C}D + ABCD + \bar{A}BD *[APSCL Assistant Engineer (ICT/MIS) 12.11.2021 compact it 867 (ET: BUET)]*
+## 8. Simplify the Boolean expression as possible: AB\bar{C}D + ABCD + \bar{A}BD *[APSCL Assistant Engineer (ICT/MIS) 12.11.2021 compact it 867 (ET: BUET)]*
 
 Answer: The expression is
 ```
@@ -7247,7 +7247,7 @@ Circuit
 ```
 - A single AND gate replaces three 4-input AND gates and one OR gate. A and C disappear completely — the output does not depend on them.
 
-### 9. (ক) নিম্নলিখিত Boolean Function টি সংক্ষিপ্ত আকারে লিখুন: F(A, B, C, D) = \bar{A}\,\bar{B}\bar{C} + \bar{B}C\bar{D} + \bar{A}\bar{B}C\bar{D} + A\bar{B}\bar{C} *[BPSC Sub-Assistant Engineer (Ministry of Food) 2021 compact it 773 (ET: N/A)]*
+## 9. (ক) নিম্নলিখিত Boolean Function টি সংক্ষিপ্ত আকারে লিখুন: F(A, B, C, D) = \bar{A}\,\bar{B}\bar{C} + \bar{B}C\bar{D} + \bar{A}\bar{B}C\bar{D} + A\bar{B}\bar{C} *[BPSC Sub-Assistant Engineer (Ministry of Food) 2021 compact it 773 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) The function is
 ```
@@ -7321,7 +7321,7 @@ Circuit
 ```
 - Twelve literals have reduced to four, and the circuit is one NAND plus one inverter and one AND gate.
 
-### 10. (b) Use Algebraic manipulation to convert the following equation to sum-of-product form: y(z + \bar{w}) + x(\bar{z} + \bar{y})\bar{w} + (zw)(\overline{xy}) *[BPSC Sub-Assistant Engineer (Ministry of Agriculture) 2021 compact it 797 (ET: N/A)]*
+## 10. (b) Use Algebraic manipulation to convert the following equation to sum-of-product form: y(z + \bar{w}) + x(\bar{z} + \bar{y})\bar{w} + (zw)(\overline{xy}) *[BPSC Sub-Assistant Engineer (Ministry of Agriculture) 2021 compact it 797 (ET: N/A)]*
 
 Answer: The expression is
 $$F = y(z + \bar{w}) + x(\bar{z} + \bar{y})\bar{w} + (zw)(\overline{xy})$$
@@ -7369,7 +7369,7 @@ Points to note
 - **SOP vs POS:** a Sum of Products is an OR of ANDs (`AB + CD`); a Product of Sums is an AND of ORs (`(A+B)(C+D)`). Read which one the question wants.
 - **De Morgan's theorem is the step most often skipped.** `(xy)'` is **not** `x'y'` — it is `x' + y'`. The bar over a product becomes a **sum** of bars, and vice versa.
 
-### 11. AB\bar{C}D + \bar{A}BD + ABCD convert it into minimum lateral. *[SGFL Assistant General Engineer 2021 compact it 935 (ET: BUET)]*
+## 11. AB\bar{C}D + \bar{A}BD + ABCD convert it into minimum lateral. *[SGFL Assistant General Engineer 2021 compact it 935 (ET: BUET)]*
 
 Answer: The expression is
 ```
@@ -7434,7 +7434,7 @@ Circuit
 ```
 - One AND gate replaces three multi-input AND gates and a 3-input OR gate. `A and C disappear` — the output does not depend on them at all.
 
-### 12. Simply the following function: ABCD + \bar{A}BD + AB\bar{C}D *[DPDC ( Technical part) Junior Assistant Manager (ICT) 2020 compact it 972 (ET: BUET)]*
+## 12. Simply the following function: ABCD + \bar{A}BD + AB\bar{C}D *[DPDC ( Technical part) Junior Assistant Manager (ICT) 2020 compact it 972 (ET: BUET)]*
 
 Answer: The expression is
 ```
@@ -7499,7 +7499,7 @@ Circuit
 ```
 - Eleven literals reduce to two, and the whole circuit becomes a single AND gate. Both `A and C are redundant`.
 
-### 13. De-Morgans Law গুলো বর্ণনা করুন। *[BPSC Assistant Maintenance Engineer (ICT) 2020 compact it 1022 (ET: N/A)]*
+## 13. De-Morgans Law গুলো বর্ণনা করুন। *[BPSC Assistant Maintenance Engineer (ICT) 2020 compact it 1022 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) `De Morgan's laws` state how a complement bar is removed from over an AND or an OR term. They are the most used rules in digital logic design.
 
@@ -7571,7 +7571,7 @@ Importance
 
 *ডি মরগানের সূত্র দুটি গেইটের ভাষায়: **NAND = inverted-input OR**, আর **NOR = inverted-input AND**। ছবিটির সত্যক সারণি মিলিয়ে দেখলেই প্রমাণ হয়ে যায়। (Diagram: GeeksforGeeks, "Logic Gates".)*
 
-### 14. (ক) বুলিয়ান অ্যালজেবরার সাহায্যে সরল করুন: $\overline{x+y(x+z)}$ *[16th NTRCA Lecturer (ICT) (CSE): 2019 compact it 1073 (ET: N/A)]*
+## 14. (ক) বুলিয়ান অ্যালজেবরার সাহায্যে সরল করুন: $\overline{x+y(x+z)}$ *[16th NTRCA Lecturer (ICT) (CSE): 2019 compact it 1073 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) The expression is
 ```
@@ -7630,7 +7630,7 @@ Circuit
 - One NAND, one inverter and one AND gate.
 - Laws used: distributive, absorption `x + xy = x`, `1 + y = 1`, and both forms of De Morgan.
 
-### 15. (খ) প্রমাণ করুন: $A \oplus B = AB + \bar{A}\bar{B}$ *[16th NTRCA Lecturer (ICT) (CSE): 2019 compact it 1073-1074 (ET: N/A)]*
+## 15. (খ) প্রমাণ করুন: $A \oplus B = AB + \bar{A}\bar{B}$ *[16th NTRCA Lecturer (ICT) (CSE): 2019 compact it 1073-1074 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) The statement to prove is
 ```
@@ -7685,7 +7685,7 @@ Symbols
 
 - If the question intends the statement as printed, the correct exam answer is to say that `AB + A'B'` is the `XNOR` (equivalence) function, and that XOR is `A'B + AB'`. XNOR is used in comparators, because it outputs 1 when the two bits are equal.
 
-### 16. (ক) তিন চলকের De Morgan's উপপাদ্য দুইটি লিখুন এবং Truth table-এর সাহায্যে প্রমাণ করুন। *[16th NTRCA Lecturer (ICT) (CSE): 2019 compact it 1074 (ET: N/A)]*
+## 16. (ক) তিন চলকের De Morgan's উপপাদ্য দুইটি লিখুন এবং Truth table-এর সাহায্যে প্রমাণ করুন। *[16th NTRCA Lecturer (ICT) (CSE): 2019 compact it 1074 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) De Morgan's theorems for three variables are
 ```
@@ -7740,7 +7740,7 @@ Gate interpretation
 ```
 - Importance: these theorems are why `NAND and NOR are universal gates`, letting an AND-OR circuit be converted into an all-NAND circuit without changing its structure.
 
-### 17. Simplify the following Boolean expression: $F = \bar{A}C + A\bar{B} + B\bar{C} + ABC$ *[DESCO Assistant Engineer (CSE) 2019 compact it 1118 (ET: BUET)]*
+## 17. Simplify the following Boolean expression: $F = \bar{A}C + A\bar{B} + B\bar{C} + ABC$ *[DESCO Assistant Engineer (CSE) 2019 compact it 1118 (ET: BUET)]*
 
 Answer: The expression is
 ```
@@ -7806,7 +7806,7 @@ Circuit
   C ---|/
 ```
 
-### 18. Construct a truth table for the following function: $(r \lor (q \land \neg p)) \land \neg(r \land (q \land \neg p))$ is the same as $r \oplus (q \land \neg p)$ where $\lor = \text{OR}, \land = \text{AND}, \neg = \text{NOT}, \oplus = \text{XOR}$ *[Combined 3 Banks Assistant Programmer 2018 compact it 1198 (ET: N/A)]*
+## 18. Construct a truth table for the following function: $(r \lor (q \land \neg p)) \land \neg(r \land (q \land \neg p))$ is the same as $r \oplus (q \land \neg p)$ where $\lor = \text{OR}, \land = \text{AND}, \neg = \text{NOT}, \oplus = \text{XOR}$ *[Combined 3 Banks Assistant Programmer 2018 compact it 1198 (ET: N/A)]*
 
 Answer: The expression is
 ```
@@ -7860,7 +7860,7 @@ Result as minterms in p, q, r
 
 - Point worth noting: `(X + Y)(XY)'` is one of the standard alternative forms of XOR, along with `X'Y + XY'` and `(X (+) Y) = (X' + Y')(X + Y)`. Recognising it saves the whole truth table in an exam.
 
-### 19. Trouth table construction for $f(A,B,C,D) = (A+B) \oplus (CD)$ *[DESCO Assistant Engineer (CSE) 2016 compact it 1268 (ET: N/A)]*
+## 19. Trouth table construction for $f(A,B,C,D) = (A+B) \oplus (CD)$ *[DESCO Assistant Engineer (CSE) 2016 compact it 1268 (ET: N/A)]*
 
 Answer: The function is
 ```
@@ -7930,11 +7930,11 @@ Circuit
 
 - Point worth noting: writing the function as `X (+) Y` first, then filling in X and Y column by column, is far faster and safer than expanding all sixteen minterms by hand. The output is 1 in ten of the sixteen rows, so the SOP form is long while the gate-level form stays tiny.
 
-## Sequential Circuits (Latches & Flip-Flops) (17)
+# Sequential Circuits (Latches & Flip-Flops) (17)
 
-### Latch vs Flip-Flop Fundamentals (7)
+## Latch vs Flip-Flop Fundamentals (7)
 
-#### 1. What is Multiplexer? Difference between D latch and D flip-flop? *[BCIC Assistant Programmer 14.02.2025 compact it 1328 (ET: BUET)]*
+### 1. What is Multiplexer? Difference between D latch and D flip-flop? *[BCIC Assistant Programmer 14.02.2025 compact it 1328 (ET: BUET)]*
 
 Answer: Multiplexer
 - A `multiplexer (MUX)` is a combinational circuit with many data inputs and one output. Selection lines decide which input reaches the output, so it is also called a `data selector`.
@@ -7980,7 +7980,7 @@ D latch versus D flip-flop
 
 - In a synchronous design the flip-flop is used almost everywhere, because every stage changes at one predictable instant. A latch's transparency lets a change race through several stages in one clock period, which is the classic cause of unreliable circuits.
 
-#### 2. What is the difference between latch and flip-flop? *[SPCBL Assistant Maintenance Engineer 20.11.2021 compact it 874 (ET: N/A)]*
+### 2. What is the difference between latch and flip-flop? *[SPCBL Assistant Maintenance Engineer 20.11.2021 compact it 874 (ET: N/A)]*
 
 Answer: Both store one bit of data. The difference is `when` each responds to its input.
 
@@ -8031,7 +8031,7 @@ The master-slave construction
 
 *Latch = transparent while enabled, flip-flop = opaque except at the clock edge. That single difference is what makes synchronous design possible. (Diagram: GeeksforGeeks, "Master-Slave JK Flip Flop".)*
 
-#### 3. (ii) R-S Flip-flop এর সত্যস্য সারণি ও বৈশিষ্ট আলোচনা করুন। *[BPSC Assistant Network Engineer 2020 compact it 959-960 (ET: N/A)]*
+### 3. (ii) R-S Flip-flop এর সত্যস্য সারণি ও বৈশিষ্ট আলোচনা করুন। *[BPSC Assistant Network Engineer 2020 compact it 959-960 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) An `SR flip-flop` (Set-Reset) is the most basic memory element. `S` sets the output to 1 and `R` resets it to 0.
 
@@ -8100,7 +8100,7 @@ Characteristics
 
 *R-S ফ্লিপ-ফ্লপে R=1, S=1 অবস্থাটি **নিষিদ্ধ (invalid)**, কারণ তখন Q ও Q̄ দুটোই একই মান নিয়ে ফেলে। JK ফ্লিপ-ফ্লপ সেই অবস্থাকে **toggle**-এ রূপান্তরিত করে সমস্যাটি দূর করে। (Diagram: GeeksforGeeks, "Master-Slave JK Flip Flop".)*
 
-#### 4. (গ) Flip-Flop কী? একটি Multiplexer এর কার্যপদ্ধতি ব্যাখ্যা করুন। *[16th NTRCA Lecturer (ICT) (CSE): 2019 compact it 1075 (ET: N/A)]*
+### 4. (গ) Flip-Flop কী? একটি Multiplexer এর কার্যপদ্ধতি ব্যাখ্যা করুন। *[16th NTRCA Lecturer (ICT) (CSE): 2019 compact it 1075 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) Flip-flop
     - A `flip-flop` is a `bistable` sequential circuit that stores `one bit`, with two stable states (1, 0), staying in one until a clock edge tells it to change.
@@ -8159,7 +8159,7 @@ Answer: (Answered in English, as required for IT topics.) Flip-flop
    - Two inverters produce the complemented selects; each AND gate matches one unique combination, so `exactly one AND gate is enabled` at a time and the OR gate carries only that selected input.
    - Uses: selecting one register to feed the ALU, sharing one line among several sources, parallel-to-serial conversion.
 
-#### 5. Difference between Register and Latch. *[WZPDCL Assistant Engineer (CSE) 2019 compact it 1151 (ET: KUET)]*
+### 5. Difference between Register and Latch. *[WZPDCL Assistant Engineer (CSE) 2019 compact it 1151 (ET: KUET)]*
 
 Answer: A `latch` stores `one bit`. A `register` stores a `group of bits` — usually 8, 16, 32 or 64 — and is built from several flip-flops sharing one clock.
 
@@ -8208,7 +8208,7 @@ Difference
 
 - A flip-flop is built from two latches, and a register from n flip-flops — the latch is the smallest brick, the register is the finished wall.
 
-#### 6. What is the difference between flip-flop and latch with figure? *[Bangladesh Water Development Board Assistant Programmer 2018 compact it 1190-1191 (ET: N/A)]*
+### 6. What is the difference between flip-flop and latch with figure? *[Bangladesh Water Development Board Assistant Programmer 2018 compact it 1190-1191 (ET: N/A)]*
 
 Answer: Both a `latch` and a `flip-flop` are 1-bit memory elements. The difference is `when` they accept new data — a latch responds to the `level` of its control signal, a flip-flop to its `edge`.
 
@@ -8277,7 +8277,7 @@ Why the clock is the difference
 
 *A **latch** is level-triggered — it follows its inputs for as long as the enable line is active. A **flip-flop** is edge-triggered — it samples its inputs only at the instant the clock changes. The master-slave arrangement above is the classic way of turning two latches into one edge-triggered flip-flop. (Diagram: GeeksforGeeks, "Master-Slave JK Flip Flop".)*
 
-#### 7. What is the difference between latch and flip-flop? *[Bangladesh Bank Assistant Maintenance Engineer 2017 compact it 1227 (ET: N/A)]*
+### 7. What is the difference between latch and flip-flop? *[Bangladesh Bank Assistant Maintenance Engineer 2017 compact it 1227 (ET: N/A)]*
 
 Answer: Both store one bit of data. The difference is `when` each responds to its input.
 
@@ -8323,9 +8323,9 @@ Difference
 - Why flip-flops dominate practical design: a latch stays open for a whole half-cycle, so a new value can race forward through several stages in one clock period, giving unpredictable results. The flip-flop's edge trigger allows exactly one stage of movement per cycle, which is what makes a synchronous system analysable.
 - Latches are still used where area and power matter more than timing safety, for example in low-power pipelines — and every flip-flop is itself made of two of them.
 
-### Counters & Clock Circuits (7)
+## Counters & Clock Circuits (7)
 
-#### 1. (b) Design a 4-bit ring counter using flip-flops. Write down its working principle using. *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 compact it 687 (ET: N/A)]*
+### 1. (b) Design a 4-bit ring counter using flip-flops. Write down its working principle using. *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 compact it 687 (ET: N/A)]*
 
 Answer: A `ring counter` is a shift register whose output is fed back to its input, so a single 1 circulates round the ring. A 4-bit ring counter has `4 states`, one per flip-flop.
 
@@ -8385,7 +8385,7 @@ The ring counter idea
 
 *A ring counter is a shift register with its output fed back to its input. Load a single 1 into it and that 1 walks round the ring, so an n-bit ring counter has exactly n states — no decoding gates needed. (Diagram: GeeksforGeeks, "Shift Registers in Digital Logic".)*
 
-#### 2. Given a 100MHz clock signal derive a circuit using T-flip flops of generate 50MHz and 25MHz clock signals. Draw a timing diagram for all the three clock signal. *[Titas Gas Assistant Engineer (CSE) 2021 compact it 823-824 (ET: BUET)]*
+### 2. Given a 100MHz clock signal derive a circuit using T-flip flops of generate 50MHz and 25MHz clock signals. Draw a timing diagram for all the three clock signal. *[Titas Gas Assistant Engineer (CSE) 2021 compact it 823-824 (ET: BUET)]*
 
 Answer: A `T flip-flop` with T tied to logic 1 toggles on every active clock edge. Its output therefore completes one full cycle for every `two` input cycles, so it divides the frequency by 2.
 
@@ -8451,7 +8451,7 @@ Building a T flip-flop if only JK or D is available
 Points to note
 - This two-stage circuit is exactly a `2-bit asynchronous (ripple) counter` (Q1 = LSB, Q2 = MSB). Since FF2 is clocked by FF1's output, delays `add up`; for two stages at 100 MHz this is not a concern, but a long chain would use a `synchronous` counter instead. A third stage would give 12.5 MHz, a fourth 6.25 MHz, and so on.
 
-#### 3. There are different types of clocks available in the market. What type of clock will you use to reduce the cost of SGFL Company? *[SGFL Assistant General Engineer 2021 compact it 937 (ET: BUET)]*
+### 3. There are different types of clocks available in the market. What type of clock will you use to reduce the cost of SGFL Company? *[SGFL Assistant General Engineer 2021 compact it 937 (ET: BUET)]*
 
 Answer: The question asks which clock scheme is `cheapest` to build for a company's digital system. The answer depends on what the clock has to do.
 
@@ -8488,7 +8488,7 @@ Where the cheap option must not be used
 
 - Practical recommendation: use a `crystal-based clock source` feeding an `asynchronous ripple counter` for the low-speed counting and dividing work, and reserve the more expensive synchronous design and temperature-compensated oscillator for the parts of the system where accuracy or speed actually matters. This gives the lowest total cost without compromising the critical functions. <!-- verify -->
 
-#### 4. MOD-6 বাইনারি কাউন্টার এর Block Diagram অংকন করুন। *[NWPGCL Assistant Manager(ICT) 2020 compact it 1039 (ET: DPI)]*
+### 4. MOD-6 বাইনারি কাউন্টার এর Block Diagram অংকন করুন। *[NWPGCL Assistant Manager(ICT) 2020 compact it 1039 (ET: DPI)]*
 
 Answer: (Answered in English, as required for IT topics.) A `MOD-6` counter has 6 states, counting 000 to 101 and then resetting to 000. It needs `3 flip-flops`, because 2^2 = 4 is too few and 2^3 = 8 is enough.
 ```
@@ -8558,7 +8558,7 @@ MOD-6 কাউন্টার
 
 *MOD-6 কাউন্টারের জন্য ৩টি ফ্লিপ-ফ্লপ লাগে (২³ = ৮ ≥ ৬), আর একটি গেইট **110** (= ৬) প্যাটার্ন শনাক্ত করে কাউন্টারটিকে শূন্যে ফিরিয়ে দেয়। (Diagram: GeeksforGeeks, "Counters in Digital Logic".)*
 
-#### 5. Ripple counter কী? একটি তিন বিটের Asynchronous up ripple counter এর গঠন লিখুন। *[16th NTRCA Lecturer (ICT) (CSE): 2019 compact it 1077-1078 (ET: N/A)]*
+### 5. Ripple counter কী? একটি তিন বিটের Asynchronous up ripple counter এর গঠন লিখুন। *[16th NTRCA Lecturer (ICT) (CSE): 2019 compact it 1077-1078 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) A `ripple counter` is an `asynchronous` counter in which only the first flip-flop receives the external clock; each later flip-flop is clocked by the output of the one before it, so the count `ripples` from LSB to MSB. It is built from `toggle` flip-flops (JK with J=K=1, or D with D tied to Q'). An `n-bit` ripple counter has `2^n` states and divides the input frequency by 2^n.
 
@@ -8613,7 +8613,7 @@ Disadvantages: delays `add up` (MSB settles after `n × t_pd`, limiting speed), 
 
 *Ripple (asynchronous) কাউন্টারে প্রথম ফ্লিপ-ফ্লপই কেবল মূল clock পায়; বাকিগুলো আগেরটির আউটপুট থেকে clock নেয়। তাই গণনা ধাপে ধাপে "গড়িয়ে" যায় এবং propagation delay জমতে থাকে — এটিই এর প্রধান সীমাবদ্ধতা। (Diagram: GeeksforGeeks, "Counters in Digital Logic".)*
 
-#### 6. (c) Draw the circuit diagram of a mod-10 asynchronous ripple up counter and explain its operation. *[BPSC Assistant Programmer (CSE) 2019 compact it 1132-1134 (ET: N/A)]*
+### 6. (c) Draw the circuit diagram of a mod-10 asynchronous ripple up counter and explain its operation. *[BPSC Assistant Programmer (CSE) 2019 compact it 1132-1134 (ET: N/A)]*
 
 Answer: A `mod-10` (decade) counter counts 0000 to 1001 and then returns to 0000, giving ten states. It needs `4 flip-flops`, since 2^3 = 8 is too few and 2^4 = 16 is enough.
 ```
@@ -8692,7 +8692,7 @@ A mod-10 ripple counter
 
 *Four flip-flops would naturally count to 16. A NAND gate watches for the binary pattern **1010** (decimal 10) and immediately clears every flip-flop, so the counter cycles 0–9 and starts again. (Diagram: GeeksforGeeks, "Counters in Digital Logic".)*
 
-#### 7. What is synchronous? Why sequential circuit use synchronization. *[Bangladesh Water Development Board Assistant Programmer 2018 compact it 1189 (ET: N/A)]*
+### 7. What is synchronous? Why sequential circuit use synchronization. *[Bangladesh Water Development Board Assistant Programmer 2018 compact it 1189 (ET: N/A)]*
 
 Answer: Synchronous
 - `Synchronous` means that all the parts of a circuit change state `at the same instant`, controlled by a common `clock` signal. Every flip-flop receives the same clock and acts on the same edge.
@@ -8716,9 +8716,9 @@ Why sequential circuits use synchronization
 
 - Cost: the clock must reach every flip-flop at nearly the same time (difference = `clock skew`), needing a balanced clock tree, and the clock itself is often the largest consumer of dynamic power (mitigated by `clock gating`). This trade of power/wiring for `predictability` is worthwhile — in a system of thousands of flip-flops it is the only way the design works at all.
 
-### Combinational vs Sequential Circuits Comparison (3)
+## Combinational vs Sequential Circuits Comparison (3)
 
-#### 1. Difference between combinational and sequential circuits. *[Bangladesh Livestock Research Institute Assistant Maintenance Engineer 20.05.2023 compact it 498 (ET: N/A)]*
+### 1. Difference between combinational and sequential circuits. *[Bangladesh Livestock Research Institute Assistant Maintenance Engineer 20.05.2023 compact it 498 (ET: N/A)]*
 
 Answer: Combinational circuit
 - The output depends `only on the present inputs`. There is no memory and no clock.
@@ -8779,7 +8779,7 @@ The two circuit families
 
 ***Sequential:* output depends on the present input **and** the stored state, so the circuit needs memory and usually a clock — flip-flops, registers, counters. The feedback loop is the visible difference. (Diagram: GeeksforGeeks, "Difference between Combinational and Sequential Circuit".)*
 
-#### 2. (খ) Combinational এবং Sequential circuit এর মধ্যে পার্থক্য ডায়াগ্রাম সহকারে লিখুন। *[BPSC Sub-Assistant Engineer (Ministry of Food) 2021 compact it 773 (ET: N/A)]*
+### 2. (খ) Combinational এবং Sequential circuit এর মধ্যে পার্থক্য ডায়াগ্রাম সহকারে লিখুন। *[BPSC Sub-Assistant Engineer (Ministry of Food) 2021 compact it 773 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) Combinational circuit
 - The output depends `only on the present input`. There is no memory element and no clock, so the same input always gives the same output.
@@ -8835,7 +8835,7 @@ Difference
 
 ***Sequential* — আউটপুট বর্তমান ইনপুট **ও** পূর্বের অবস্থার (state) উপর নির্ভর করে; তাই মেমরি উপাদান ও ফিডব্যাক লুপ থাকে। (Diagram: GeeksforGeeks, "Difference between Combinational and Sequential Circuit".)*
 
-#### 3. Main difference between Combinational and Sequential circuits. *[WZPDCL Assistant Engineer (CSE) 2019 compact it 1151 (ET: KUET)]*
+### 3. Main difference between Combinational and Sequential circuits. *[WZPDCL Assistant Engineer (CSE) 2019 compact it 1151 (ET: KUET)]*
 
 Answer: The main difference is `memory`. A combinational circuit has none; a sequential circuit has memory and therefore remembers what happened before.
 
@@ -8893,9 +8893,9 @@ Feedback is the whole difference
 
 *Feedback through memory → sequential. (Diagram: GeeksforGeeks, "Difference between Combinational and Sequential Circuit".)*
 
-## Logic Families (TTL vs CMOS) (6)
+# Logic Families (TTL vs CMOS) (6)
 
-### 1. (c) Compare TTL and CMOS logic family in terms of- *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1351 (ET: N/A)]*
+## 1. (c) Compare TTL and CMOS logic family in terms of- *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1351 (ET: N/A)]*
 * **(i) Speed**
 * **(ii) Noise**
 * **(iii) Power consumption.**
@@ -8948,7 +8948,7 @@ Summary
 | Cost per gate | Higher | Lower |
 | Used in | Legacy and some interface circuits | Everything modern: CPU, memory, ASIC |
 
-### 2. Describe the important characteristics of digital IC's. *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 compact it 556 (ET: BIBM)]*
+## 2. Describe the important characteristics of digital IC's. *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 compact it 556 (ET: BIBM)]*
 
 Answer: A `digital IC` (integrated circuit) contains many logic gates fabricated on one silicon chip. Important characteristics considered when choosing one:
 
@@ -8968,7 +8968,7 @@ Answer: A `digital IC` (integrated circuit) contains many logic gates fabricated
 
 - These trade off against each other — speed, power, noise immunity and cost cannot all be maximised at once. CMOS wins on power, density and noise margin, which is why it dominates modern design.
 
-### 3. (c) What is fan-in and fan out? *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 compact it 891 (ET: N/A)]*
+## 3. (c) What is fan-in and fan out? *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 compact it 891 (ET: N/A)]*
 
 Answer: Fan-in
 - `Fan-in` is the `number of inputs` a logic gate can accept, fixed by the gate's design.
@@ -9000,7 +9000,7 @@ Fan-out
 | Effect of a large value | Slower, weaker gate | Degraded logic levels, slower edges |
 | Typical value | 2 to 4 | 10 (TTL), 50+ (CMOS) |
 
-### 4. Difference between Analog and Digital Circuit. *[SPCBL Assistant Maintenance Engineer 20.11.2021 compact it 873 (ET: N/A)]*
+## 4. Difference between Analog and Digital Circuit. *[SPCBL Assistant Maintenance Engineer 20.11.2021 compact it 873 (ET: N/A)]*
 
 Answer: An `analog circuit` works with signals that vary `continuously` over a range of values (built from R, L, C, diodes, transistors, op-amps). A `digital circuit` works with signals that take only `two discrete` values, 0 and 1 (built from logic gates, flip-flops, counters), analysed with Boolean algebra/truth tables/K-maps.
 
@@ -9024,7 +9024,7 @@ Answer: An `analog circuit` works with signals that vary `continuously` over a r
 
 - Digital is preferred mainly for `noise immunity` (every gate regenerates a clean 0/1) and `exact storage/copying` with error detection (parity, CRC). Real-world systems are usually `mixed-signal`: an ADC converts an analog sensor signal to bits for digital processing, and a DAC converts the result back for output.
 
-### 5. Sources of transient fault and permanent fault in a digital system consists of hardware and software? Example based on Hardware and software. *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 compact it 1036 (ET: BUET)]*
+## 5. Sources of transient fault and permanent fault in a digital system consists of hardware and software? Example based on Hardware and software. *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 compact it 1036 (ET: BUET)]*
 
 Answer: A `fault` is a defect that can make a digital system behave incorrectly. Faults are classified by `how long they last`.
 ```
@@ -9075,7 +9075,7 @@ Detection and handling
 
 - A transient fault `goes away on retry`, so the cure is redundancy in time — retry, ECC, re-transmission. A permanent fault does not, so the cure is redundancy in space — a spare unit or repair.
 
-### 6. What is IC? Advantages of IC over discrete component circuit. Why do IC's need small power for their operation? *[BTRC Assistant Director (Technical) 2019 compact it 1147 (ET: N/A)]*
+## 6. What is IC? Advantages of IC over discrete component circuit. Why do IC's need small power for their operation? *[BTRC Assistant Director (Technical) 2019 compact it 1147 (ET: N/A)]*
 
 Answer: What an IC is
 - An `integrated circuit (IC)` is a complete electronic circuit — transistors, diodes, resistors and their interconnections — fabricated together on a single small piece of semiconductor, usually silicon.
@@ -9102,9 +9102,9 @@ Why an IC needs small power for its operation
 - `CMOS technology` — one of the complementary transistor pair is always off, so static current is almost zero; power is drawn mainly during switching.
 - Result: a discrete gate may dissipate tens of milliwatts, while an equivalent CMOS gate on-chip dissipates nanowatts idle — this is what makes battery-powered devices possible.
 
-## 2's Complement & Binary Arithmetic (4)
+# 2's Complement & Binary Arithmetic (4)
 
-### 1. 2-এর পরিপূরক পদ্ধতি কী? 2-এর পরিপূরক পদ্ধতি ব্যবহার করে (-15)_{10} থেকে (+11)_{10} বিয়োগ করুন। *[18th NTRCA Assistant Teacher (ICT) 12.07.2024 compact it 406 (ET: N/A)]*
+## 1. 2-এর পরিপূরক পদ্ধতি কী? 2-এর পরিপূরক পদ্ধতি ব্যবহার করে (-15)_{10} থেকে (+11)_{10} বিয়োগ করুন। *[18th NTRCA Assistant Teacher (ICT) 12.07.2024 compact it 406 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) 2's complement method
 - `2's complement` is the standard way a computer stores negative numbers and performs subtraction.
@@ -9179,7 +9179,7 @@ Overflow check
 
 - Point worth noting: the `carry out is simply thrown away`; it is not an error. Overflow is detected by the sign rule above, or equivalently when the carry `into` the sign bit differs from the carry `out` of it.
 
-### 2. BCD Addition: 00010011 + 00100110 *[NPCBL Junior Assistant Manager (ICT) 2022 compact it 644 (ET: BUET)]*
+## 2. BCD Addition: 00010011 + 00100110 *[NPCBL Junior Assistant Manager (ICT) 2022 compact it 644 (ET: BUET)]*
 
 Answer: `BCD` (Binary Coded Decimal) writes each decimal digit separately as a 4-bit group. Only `0000 to 1001` are valid; the six patterns `1010 to 1111` are illegal.
 
@@ -9247,7 +9247,7 @@ Example where the correction is needed — 18 + 15
 
 - In this question `no correction was needed`, because both groups stayed within 0 to 9. Stating the correction rule anyway shows the examiner that the method is understood.
 
-### 3. (a) For two 8bit binary numbers. What will be output values in 2’s complement format: (i) (10000000+10000000) (ii) (11111111-01111111) *[BPSC Assistant Programmer (CSE) 2019 compact it 1138 (ET: N/A)]*
+## 3. (a) For two 8bit binary numbers. What will be output values in 2’s complement format: (i) (10000000+10000000) (ii) (11111111-01111111) *[BPSC Assistant Programmer (CSE) 2019 compact it 1138 (ET: N/A)]*
 
 Answer:
 
@@ -9282,7 +9282,7 @@ Answer:
 - As signed numbers: `11111111 = -1` and `01111111 = +127`, so `-1 - 127 = -128`, and `10000000` is indeed `-128` in 8-bit 2's complement — the result checks out.
 - Output: `10000000` (decimal -128), no overflow.
 
-### 4. How many bits have to change to convert int A to int B. Sample A=31 and B=14. *[Combined Bank (HBFC and BKB) Assistant Programmer 2018 compact it 1164 (ET: N/A)]*
+## 4. How many bits have to change to convert int A to int B. Sample A=31 and B=14. *[Combined Bank (HBFC and BKB) Assistant Programmer 2018 compact it 1164 (ET: N/A)]*
 
 Answer: The number of bit positions in which two numbers differ is called their `Hamming distance`. It is found by taking the `XOR` of the two numbers and counting the 1s in the result.
 
@@ -9340,9 +9340,9 @@ int bitsToChange(int a, int b) {
 
 - Point worth noting: this is exactly how `Hamming distance` is defined in coding theory. An error-correcting code keeps a minimum distance `d` between valid codewords so that up to `d-1` errors can be detected and up to `(d-1)/2` corrected.
 
-## Number Systems & Codes (3)
+# Number Systems & Codes (3)
 
-### 1. X = 00110, Y = 11100 are represented in 5-bit signed 2's complement system. Then their sum X + Y in 6-bit signed 2's complemented representation is? (05) *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 310]]*
+## 1. X = 00110, Y = 11100 are represented in 5-bit signed 2's complement system. Then their sum X + Y in 6-bit signed 2's complemented representation is? (05) *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 310]]*
 
  Answer: **The answer is `000010`.**
 
@@ -9398,7 +9398,7 @@ int bitsToChange(int a, int b) {
  - The carry out of the sign bit is **discarded**, and on its own it does **not** mean overflow. Real overflow is detected when the carry **into** the sign bit differs from the carry **out** of it — which does not happen here.
  - Range check: an `n`-bit 2's complement number spans `−2ⁿ⁻¹ … +2ⁿ⁻¹ − 1`. For 6 bits that is **−32 to +31**, and +2 fits comfortably.
 
-### 2. (b) Represent - 25 in 8 bit binary using 2's complement. *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 76]]*
+## 2. (b) Represent - 25 in 8 bit binary using 2's complement. *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 76]]*
 
 Answer: 2's complement is the standard way computers store negative numbers. The method is: write the positive value, invert every bit, then add 1.
 
@@ -9458,7 +9458,7 @@ Points to note
 - An 8-bit 2's complement register holds the range `-128 to +127`.
 - 2's complement is used because subtraction becomes addition — the same adder circuit handles both — and because it has only one representation of zero, unlike 1's complement and sign-magnitude.
 
-### 3. Convert the following octal number into decimal and hexadecimal: (651.124)_8. *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 397]]*
+## 3. Convert the following octal number into decimal and hexadecimal: (651.124)_8. *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 397]]*
 
  Answer: Convert **(651.124)₈** to decimal and to hexadecimal.
 
@@ -9522,9 +9522,9 @@ Points to note
 - Going through **binary** is always faster than octal → decimal → hexadecimal, because 3 and 4 both divide evenly into powers of 2. Never convert through decimal unless the question asks for the decimal value anyway.
 - Quick check: 425 ÷ 16 = 26 remainder 9; 26 ÷ 16 = 1 remainder 10 (A); 1 ÷ 16 = 0 remainder 1 → **1A9** ✓
 
-## Finite State Machines (FSM) (1)
+# Finite State Machines (FSM) (1)
 
-### 1. A traffic signal cycles from RED to YELLOW, YELLOW to GREEN and GREEN to RED. In each cycle RED is turned for 100 seconds, YELLOW is turned for 40 seconds and GREEN is turned for 80 seconds. The traffic has to be implemented using FSM. The only input to this FSM is a clock of 10 second period. The minimum number of flip-flops require to implement this FSM is? *[Bangladesh Oil Gas Mineral Corporation (PetroBangla) Assistant Manager (CSE/IT) 31.06.2024 compact it 1455 (ET: BUET)]*
+## 1. A traffic signal cycles from RED to YELLOW, YELLOW to GREEN and GREEN to RED. In each cycle RED is turned for 100 seconds, YELLOW is turned for 40 seconds and GREEN is turned for 80 seconds. The traffic has to be implemented using FSM. The only input to this FSM is a clock of 10 second period. The minimum number of flip-flops require to implement this FSM is? *[Bangladesh Oil Gas Mineral Corporation (PetroBangla) Assistant Manager (CSE/IT) 31.06.2024 compact it 1455 (ET: BUET)]*
 
 Answer: The number of flip-flops needed depends on the number of **distinct states**, not the number of colours — the FSM must count elapsed clock ticks to know when to switch.
 

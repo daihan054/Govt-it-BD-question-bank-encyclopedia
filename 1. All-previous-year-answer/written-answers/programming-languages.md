@@ -14,11 +14,11 @@
 
 ---
 
-## Core Programming Languages (7)
+# Core Programming Languages (7)
 
-### Sustainable Development Goals (SDG) (2)
+## Sustainable Development Goals (SDG) (2)
 
-#### 1. Number of SDGs (Sustainable Development Goals)? *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 238]]*
+### 1. Number of SDGs (Sustainable Development Goals)? *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 238]]*
 
 Answer: (This is a general-knowledge question that appears inside the programming-languages paper.)
 
@@ -65,7 +65,7 @@ Points to note
 - The guiding principle of the 2030 Agenda is **"Leave no one behind."**
 - **Goal 17** is different in kind from the rest: it is about the **means** — finance, technology, capacity building and global partnership — needed to reach the other 16.
 
-#### 2. SDG বা “Sustainable Development Goal” কী? *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 331]]*
+### 2. SDG বা “Sustainable Development Goal” কী? *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 331]]*
 
 Answer: (এটি সাধারণ জ্ঞানের প্রশ্ন, প্রোগ্রামিং ল্যাঙ্গুয়েজের ফাইলে ভুল করে এসেছে।)
 
@@ -117,9 +117,9 @@ Answer: (এটি সাধারণ জ্ঞানের প্রশ্ন, 
 - **১৭ নম্বর অভীষ্ট** বাকিগুলোর থেকে ভিন্ন প্রকৃতির — এটি অন্য ১৬টি অর্জনের **উপায়** (অর্থায়ন, প্রযুক্তি, সক্ষমতা ও বৈশ্বিক অংশীদারিত্ব) নিয়ে।
 - বাংলাদেশে SDG বাস্তবায়ন সমন্বয়ের দায়িত্ব **প্রধানমন্ত্রীর কার্যালয়ের SDG বিষয়ক মুখ্য সমন্বয়কের** এবং **পরিকল্পনা কমিশনের**।
 
-### Programming Exercise (Leap Year) (1)
+## Programming Exercise (Leap Year) (1)
 
-#### 1. Write a C/JAVA program to determine if a given year is a leap year or not. *[Dhaka Power Distribution Company (DPDC) Post: Junior Assistant Manager Exam Taker: BUET Date: 27.06.2025 [bitbox it book 81]]*
+### 1. Write a C/JAVA program to determine if a given year is a leap year or not. *[Dhaka Power Distribution Company (DPDC) Post: Junior Assistant Manager Exam Taker: BUET Date: 27.06.2025 [bitbox it book 81]]*
 
 Answer:
 
@@ -204,9 +204,9 @@ Points to note
 - Complexity: **time `O(1)`, space `O(1)`** — just three modulo operations.
 - A leap year has **366 days**, with 29 February added.
 
-### AI Search Algorithms (1)
+## AI Search Algorithms (1)
 
-#### 1. Write down the difference between informed and uninformed search algorithm. *[Dhaka Power Distribution Company (DPDC) Post: Junior Assistant Manager Exam Taker: BUET Date: 27.06.2025 [bitbox it book 82]]*
+### 1. Write down the difference between informed and uninformed search algorithm. *[Dhaka Power Distribution Company (DPDC) Post: Junior Assistant Manager Exam Taker: BUET Date: 27.06.2025 [bitbox it book 82]]*
 
 Answer:
 
@@ -247,9 +247,9 @@ Points to note
 - A heuristic is only useful if it is **cheap to compute**. A perfect but expensive heuristic can be slower overall than no heuristic at all.
 - **Greedy best-first** uses `h(n)` alone and is fast but **not optimal**; **A\*** uses `g(n) + h(n)` and is optimal with an admissible heuristic. That is the pair examiners most often ask to be separated.
 
-### RSA Algorithm & Cryptography (1)
+## RSA Algorithm & Cryptography (1)
 
-#### 1. Write the RSA Algorithm used for public key cryptography. *[ICB Asset Management Company Ltd Assistant Programmer; Date: 01 January 2024 Exam taker: FBS, DU; Marks: Non:50 Tech:50 [bitbox it book 318-319]]*
+### 1. Write the RSA Algorithm used for public key cryptography. *[ICB Asset Management Company Ltd Assistant Programmer; Date: 01 January 2024 Exam taker: FBS, DU; Marks: Non:50 Tech:50 [bitbox it book 318-319]]*
 
 Answer: **RSA** (Rivest–Shamir–Adleman, 1977) is the best-known **asymmetric** (public-key) algorithm. Its security rests on one fact: **multiplying two large primes is easy, but factoring the product back into those primes is computationally infeasible.**
 
@@ -317,9 +317,9 @@ The key pair in use
 
 *The steps, in order: pick two large primes **p** and **q**; compute **n = p·q** and **φ(n) = (p−1)(q−1)**; choose **e** coprime to φ(n); find **d** such that **e·d ≡ 1 (mod φ(n))**. Then **C = Mᵉ mod n** encrypts and **M = Cᵈ mod n** decrypts. Its security rests on the fact that factoring a large **n** back into p and q is computationally infeasible. (Diagram: GeeksforGeeks, "RSA Algorithm in Cryptography".)*
 
-### English Grammar Correction (1)
+## English Grammar Correction (1)
 
-#### 1. Change the following sentences as directed: *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 330]]*
+### 1. Change the following sentences as directed: *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 330]]*
 (a) He is capable to do the work. (Correct the sentence) (b) It is high time he leave the place. (Use the right form of verb) (c) Honesty is the best policy. (Transform the sentence into comparative degree) (d) Man is never content with long life. (e) The player (wear) Jersey No-10 is Messy. (Use the right form of verb) (f) I had been there. (Complete the sentence) (g) John, Tom and his friends were going to the playground. (Correct the sentence) (h) Four years - long time to complete the course. (Fill in the gap) (i) He is not loyal to me. (Correct the sentence) (j) He has said to me, “When will you come?” (Change the narration)
 
 Answer:
@@ -334,9 +334,9 @@ Answer:
     - (i) Corrected: He is not loyal to me. (The sentence is already grammatically correct).
     - (j) Indirect narration: He has asked me when I would come (or would go).
 
-### OS Page Replacement (LRU) (1)
+## OS Page Replacement (LRU) (1)
 
-#### 1. Consider the page reference of LRU Page Replacement Algorithm string in 7, 0, 1, 2, 0, 3, 0, 4, 2, 3, 0, 3, 2, 3. Assume number for frame 4. Find number of page faults. *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 397]]*
+### 1. Consider the page reference of LRU Page Replacement Algorithm string in 7, 0, 1, 2, 0, 3, 0, 4, 2, 3, 0, 3, 2, 3. Assume number for frame 4. Find number of page faults. *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 397]]*
 
 Answer:
  Given Reference String: 7, 0, 1, 2, 0, 3, 0, 4, 2, 3, 0, 3, 2, 3
@@ -362,9 +362,9 @@ Summary:
 - Total Page Faults = 6
 - Total Hits = 8
 
-## Visual Basic & .NET (6)
+# Visual Basic & .NET (6)
 
-### 1. What is .NET framework? Write down the different component of .NET Framework. *[Combined 5 Banks Assistant Maintenance Engineer 2019 compact it 1056 (ET: AUST)]*, *[Probashi Kallyan Bank Programmer 2019 compact it 1158 (ET: AUST)]*
+## 1. What is .NET framework? Write down the different component of .NET Framework. *[Combined 5 Banks Assistant Maintenance Engineer 2019 compact it 1056 (ET: AUST)]*, *[Probashi Kallyan Bank Programmer 2019 compact it 1158 (ET: AUST)]*
 
 Answer: What the .NET Framework is
 - The `.NET Framework` is Microsoft's platform for building and running applications on Windows: a `runtime` that executes code plus a large `class library` of ready-made functionality. Its defining feature is `language independence` — C#, VB.NET, F#, C++/CLI all compile to the same intermediate language (CIL), so a VB.NET class can be inherited by a C# class.
@@ -412,7 +412,7 @@ The pieces of the framework
 
 *Two things make up the framework: the **CLR** (Common Language Runtime), which executes the code and manages memory, security and exceptions, and the **FCL** (Framework Class Library), the enormous set of ready-made classes every .NET language shares. On top of those sit the application models — ASP.NET for the web, Windows Forms and WPF for the desktop, ADO.NET for data. (Diagram: GeeksforGeeks, "Introduction to .NET Framework".)*
 
-### 2. What is CLR in .NET framework? List the components of .NET Framework. *[Bangladesh Television Assistant Programmer 2019 compact it 1066 (ET: N/A)]*, *[Investment Corporation Bangladesh Assistant Programmer 2017 compact it 1216 (ET: N/A)]*
+## 2. What is CLR in .NET framework? List the components of .NET Framework. *[Bangladesh Television Assistant Programmer 2019 compact it 1066 (ET: N/A)]*, *[Investment Corporation Bangladesh Assistant Programmer 2017 compact it 1216 (ET: N/A)]*
 
 Answer: What CLR is
 - `CLR` (Common Language Runtime) is the .NET Framework's execution engine — the virtual machine that runs .NET programs. Code running under it is `managed code`: the CLR manages its memory, type safety and security.
@@ -469,7 +469,7 @@ What the CLR actually does
 
 *The **CLR** is .NET's virtual machine. C#, VB.NET and F# all compile not to machine code but to **CIL** (Common Intermediate Language) packaged in an assembly; at run time the CLR's **JIT compiler** turns that into native instructions for the actual processor. That indirection is what gives .NET language interoperability, automatic **garbage collection**, type safety and exception handling. (Diagram: GeeksforGeeks, "Introduction to .NET Framework".)*
 
-### 3. List the components of .NET Framework. *[Combined Bank (HBFC and BKB) Assistant Programmer 2018 compact it 1162 (ET: N/A)]*
+## 3. List the components of .NET Framework. *[Combined Bank (HBFC and BKB) Assistant Programmer 2018 compact it 1162 (ET: N/A)]*
 
 Answer: The components of the .NET Framework
 ```
@@ -516,7 +516,7 @@ The component stack
 
 *Listed bottom-up: **CLR**, **CTS** (Common Type System) and **CLS** (Common Language Specification), **FCL / BCL**, then ADO.NET, ASP.NET, Windows Forms, WPF and WCF. (Diagram: GeeksforGeeks, "Introduction to .NET Framework".)*
 
-### 4. Write down the component of .NET Framework. *[Pubali Bank Ltd. Senior Officer (SD) 2018 compact it 1175 (ET: N/A)]*
+## 4. Write down the component of .NET Framework. *[Pubali Bank Ltd. Senior Officer (SD) 2018 compact it 1175 (ET: N/A)]*
 
 Answer: The components of the .NET Framework
 ```
@@ -587,7 +587,7 @@ The parts in one picture
 
 *If the examiner wants a list, give the CLR and the class library first — everything else is built on those two. (Diagram: GeeksforGeeks, "Introduction to .NET Framework".)*
 
-### 5. What is garbage collection? Write down the difference between garbage collection in .NET 4 and earlier version of .NET *[Bangladesh Development Bank Senior Officer (IT) 2017 compact it 1219 (ET: N/A)]*
+## 5. What is garbage collection? Write down the difference between garbage collection in .NET 4 and earlier version of .NET *[Bangladesh Development Bank Senior Officer (IT) 2017 compact it 1219 (ET: N/A)]*
 
 Answer: What garbage collection is
 - `Garbage collection (GC)` is automatic memory management. The runtime finds objects that the program can no longer reach and frees the memory they occupy, so the programmer never calls `delete` or `free`.
@@ -664,7 +664,7 @@ Where garbage collection happens
 
 ***Garbage collection** is the CLR reclaiming heap memory that no live reference points to, so the programmer never calls `free()` and cannot leak in the C sense. It works in **generations** — objects that survive a collection are promoted, because most objects die young. (Diagram: GeeksforGeeks, "Introduction to .NET Framework".)*
 
-### 6. What is .NET framework? Write the main components of .NET framework? *[Agrani Bank Ltd. Officer (ICT) 2017 compact it 1224 (ET: N/A)]*
+## 6. What is .NET framework? Write the main components of .NET framework? *[Agrani Bank Ltd. Officer (ICT) 2017 compact it 1224 (ET: N/A)]*
 
 Answer: What the .NET Framework is
 - The `.NET Framework` is Microsoft's platform for building and running applications on Windows: a `runtime` that executes the code plus a large `class library` of ready-made functionality. Its defining feature is `language independence` — C#, VB.NET and F# all compile to the same intermediate language (CIL), so a VB.NET class can be inherited by a C# class. It also gives the developer automatic memory management (GC), type safety and a uniform exception model across languages.

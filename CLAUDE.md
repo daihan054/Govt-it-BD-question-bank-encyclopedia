@@ -89,7 +89,7 @@ verification checklist to run before committing.
 
 | # | What | Where |
 |---|---|---|
-| 1 | Count beside the subtopic heading | `## Subtopic (N)` in the topic file |
+| 1 | Count beside the subtopic heading | `## Subtopic (N)` in the topic file — `# Subtopic (N)` in `written-answers/`, see **RULE 1f** |
 | 2 | Count in the TOC row | `| 3 | [Subtopic](#anchor) | N |` |
 | 3 | **The TOC anchor link** | the anchor ends with the count, so it changes too |
 | 4 | Count report | `written/suggestion/written-question-count.md` or `mcq/suggestion/mcq-question-count.md` |
@@ -115,21 +115,24 @@ The safest approach is to never hand-edit counts. Add the questions first, then 
 A line is a question if, **outside a fenced code block**, it matches `^\d+\.\s`. Lines inside ``` fences never count, even if they look numbered.
 
 **`1. All-previous-year-answer/written-answers/` is the one exception.** There a question is a
-**heading**, not a list item — `### 7. <question text> *[tag]*`, or `#### 7. …` when the
-question sits under a `### Theory (M)` heading (see **RULE 1f**). So in that folder:
+**heading**, not a list item — `## 7. <question text> *[tag]*`, or `### 7. …` when the
+question sits under a `## Theory (M)` heading (see **RULE 1f**). So in that folder:
 
 | Folder | A question line is | Counting regex |
 |---|---|---|
-| `written-answers/` | a heading | `^#{3,4}\s+\d+\.\s` |
+| `written-answers/` | a heading | `^#{2,3}\s+\d+\.\s` |
 | the other three | a list item | `^\d+\.\s` |
 
 In `written-answers/` a bare `^\d+\.\s` at column 0 is **ordinary numbered-list text inside an
 answer** and must never be counted. Decide the mode per file — if the file contains any
-`^#{3,4}\s+\d+\.\s` line, count only those — so one script handles all four folders.
+`^#{2,3}\s+\d+\.\s` line, count only those — so one script handles all four folders.
+The `\d+\.\s` part of that regex is what makes the mode test safe: a `##` or `###` heading
+whose text does **not** start with a number is a theory heading (or, in the other three
+folders, a subtopic), never a question.
 
 ## Heading and anchor rules
 
-- Heading format is `## <Name> (<count>)`.
+- Heading format is `## <Name> (<count>)` — `# <Name> (<count>)` in `written-answers/`, per **RULE 1f**. The level never affects the anchor.
 - When recomputing, strip an existing **bare-number** suffix first — regex `\s*\(\d+\)$`. Only a pure number is stripped, so real headings like `(Supervised vs Unsupervised)` or `(Cables & Wiring)` survive. This makes regeneration idempotent.
 - The anchor is GitHub's slug of the **full heading including the count**: lowercase; keep Unicode letters, digits and combining marks (Bengali `া ি ্ ং` must survive), keep `-` and `_`; drop all other punctuation (`& ' ( ) + , . / ’`); turn each space into `-`. Note that dropping `&` between two spaces yields a double hyphen: `A & B` → `a--b`.
 
@@ -159,7 +162,7 @@ Run from the repo root, once per folder (`written`, then `mcq`). It is idempoten
 # -*- coding: utf-8 -*-
 import io, os, re, sys, unicodedata
 NUM   = re.compile(r"^\d+\.\s")                # question as a list item
-QHEAD = re.compile(r"^#{3,4}\s+\d+\.\s")        # question as a heading (written-answers)
+QHEAD = re.compile(r"^#{2,3}\s+\d+\.\s")        # question as a heading (written-answers)
 CNT   = re.compile(r"\s*\(\d+\)$")
 START, END = "<!-- TOC START -->", "<!-- TOC END -->"
 
@@ -209,6 +212,13 @@ for fn in sorted(os.listdir(sys.argv[1])):
     if fn.endswith(".md"): process(os.path.join(sys.argv[1], fn))
 ````
 
+**Never run this script on `1. All-previous-year-answer/written-answers/`.** It understands only the
+`## Subtopic (N)` layout of the other three folders: it splits sections on `## `, which in
+`written-answers/` is a theory or a question heading and not a subtopic (the subtopic there is `#`,
+per **RULE 1f**), and it writes the flat `| # | Subtopic | Questions |` table, while those files use
+RULE 1b's nested bullet TOC — so it would shred both the section structure and the TOC. The same
+warning is in `prompts/written-answer-prompt.md`.
+
 ## Regenerating the count report
 
 The count reports list every category and subcategory with its count, sorted descending, split into **IT questions** and **General Questions**. `gk.md`, `bangla.md`, `english.md` and `math.md` are the General files; everything else is IT. Keep the existing table format and update the three totals in the header.
@@ -226,7 +236,7 @@ There are four, one per topic folder, each in that folder's `suggestion/`:
 
 **Every count in all four reports excludes practice questions.** They are the input to frequency analysis — "which topics really come up in this exam" — so a question that came from no real exam must not be in them. Counting practice questions inflates topic frequency and makes every suggestion sheet derived from the bank lie.
 
-This is the one place where the report's count deliberately **disagrees** with the `## Subtopic (N)` heading in the topic file. The heading counts every question in the section, practice included, because RULE 1's anchors depend on it. The report counts only the previous-year ones. Both are correct; they answer different questions. Never "fix" one to match the other.
+This is the one place where the report's count deliberately **disagrees** with the subtopic heading in the topic file. The heading counts every question in the section, practice included, because RULE 1's anchors depend on it. The report counts only the previous-year ones. Both are correct; they answer different questions. Never "fix" one to match the other.
 
 **Update all four reports whenever a previous-year question is added, removed or merged** — in the same commit, exactly as RULE 1 requires for the headings and the TOC. A practice question never reaches these folders at all, so it can never change these numbers — it goes to `3. Practice-mcq-answer-only/` and `4. Practice-mcq-question-only/`.
 
@@ -251,7 +261,7 @@ Current counts, re-derived with the RULE 1c prefix test:
 | `1. All-previous-year-answer/written-answers/` | 3,540 | **3,540** | 0 | 88 |
 | `3. Practice-mcq-answer-only/` and `4. Practice-mcq-question-only/` (per file) | 3,368 | 0 | 3,368 | 0 |
 
-So for these four folders the report's total now **equals** the sum of the `## Subtopic (N)` headings. Keep running the RULE 1c prefix test anyway — it is what catches a practice question that was filed in the wrong folder.
+So for these four folders the report's total now **equals** the sum of the subtopic headings. Keep running the RULE 1c prefix test anyway — it is what catches a practice question that was filed in the wrong folder.
 
 When a new practice marker appears in the bank, add its prefix to the table above in the same commit that introduces it — otherwise it is silently counted as a real exam.
 
@@ -268,6 +278,13 @@ When a new practice marker appears in the bank, add its prefix to the table abov
 # RULE 1b — Theory clustering within subtopics
 
 `2. All-previous-year-question/written/*.md`, `1. All-previous-year-answer/written-answers/*.md`, `2. All-previous-year-question/mcq/*.md` and `1. All-previous-year-answer/mcq-answers/*.md` additionally group the questions **inside** each `## Subtopic (N)` section by underlying theory/topic, using `### Theory (M)` sub-headings — e.g. inside `## OSI & TCP/IP Reference Model (57)`, the OSI-model questions live under `### OSI Model (30)` and the TCP/IP questions under `### TCP/IP Model (27)`.
+
+**In `1. All-previous-year-answer/written-answers/` every level in this rule sits one `#` higher** —
+the subtopic is `# Subtopic (N)` and the theory is `## Theory (M)`, per **RULE 1f**. Only the level
+differs: the count in the heading, the count encoded in the anchor, the descending sort and the
+nested bullet TOC are all identical, and the anchors themselves are unchanged, because a GitHub slug
+is built from the heading text and does not depend on the heading level. Read every `###`/`##` below
+as one level higher when the file is in that folder.
 
 - **Only split a subtopic that actually mixes more than one distinct theme.** A subtopic whose questions are already one coherent theme is left flat — no `###` heading is added just to restate the subtopic's own name.
 - **A question belongs to exactly one theory — never duplicated.** If a question's content genuinely spans more than one theme, put it under whichever single theory fits best; do not split one question or list it twice.
@@ -426,7 +443,7 @@ The book printed these with the post missing, garbled or ambiguous, so they were
 
 Each practice topic file has exactly the shape of a bank topic file: a `<!-- TOC START -->` block, then `## Subtopic (N)` sections sorted by count descending — same counts-in-the-heading, same anchors, same rules as RULE 1 and RULE 1b. `4. Practice-mcq-question-only/<topic>.md` and `3. Practice-mcq-answer-only/<topic>.md` hold the same questions in the same order; only the answer and explanation differ, so a change to one is a change to both.
 
-**There are no `Previous Year Questions` / `Practice Questions` group headings any more.** They used to split every leaf section in four; 382 of them in each MCQ folder and 361 in each written folder were removed when the practice questions moved out, because a folder that holds only one kind needs no heading to say so. A leaf section is now just its numbered questions, directly under its `## Subtopic (N)` or `### Theory (M)`. `EXAM/scripts/split_previous_year_and_practice.py` was deleted with them — do not resurrect it; it would put the headings back.
+**There are no `Previous Year Questions` / `Practice Questions` group headings any more.** They used to split every leaf section in four; 382 of them in each MCQ folder and 361 in each written folder were removed when the practice questions moved out, because a folder that holds only one kind needs no heading to say so. A leaf section is now just its numbered questions, directly under its `## Subtopic (N)` or `### Theory (M)` (one level higher — `#` and `##` — in `1. All-previous-year-answer/written-answers/`, per **RULE 1f**). `EXAM/scripts/split_previous_year_and_practice.py` was deleted with them — do not resurrect it; it would put the headings back.
 
 Rules that survive the change:
 
@@ -452,23 +469,32 @@ three folders keep the bold list-item form.
 
 An answer there runs for hundreds of lines, so a question written as `1. **text**` was lost
 inside it — nothing in the page outline told you where one question ended and the next
-began. The question is therefore a real heading:
+began. The question is therefore a real heading, and the whole file is shifted up one
+level so the subtopic starts at `#`:
 
 ```
-## Logic Gates & Universal Gates (34)          <- subtopic
+# Logic Gates & Universal Gates (34)           <- subtopic
 
-### Universal Gates (NAND & NOR) Proofs (22)   <- theory, RULE 1b
+## Universal Gates (NAND & NOR) Proofs (22)    <- theory, RULE 1b
 
-#### 1. Draw the schematic for XOR using only NAND gates. *[Officer (IT) 31 Jul 2026 bscs 02 (ET: N/A)]*
+### 1. Draw the schematic for XOR using only NAND gates. *[Officer (IT) 31 Jul 2026 bscs 02 (ET: N/A)]*
 
 Answer: XOR is 1 only when the two inputs differ.
 ...
 ```
 
-- **The heading level is one below whatever the question sits under** — `###` under a
-  `## Subtopic (N)`, `####` under a `### Theory (M)`. Never the same level as its own
+- **The heading level is one below whatever the question sits under** — `##` under a
+  `# Subtopic (N)`, `###` under a `## Theory (M)`. Never the same level as its own
   parent, or the page outline would show a question as a sibling of the group it is in.
-- **The `**` bold is gone.** `#### 7. What is paging?` — a heading is already prominent, so
+- **A question heading and a theory heading can therefore both be `##`.** In a file with no
+  RULE 1b split the question sits directly under the subtopic at `##`, the level a theory
+  would occupy elsewhere, so the level alone cannot tell them apart — **the text does**: a
+  question heading's text starts with `<digits>. `, a theory heading's never does. That is
+  the test a script must use.
+- **The heading level does not change the anchors.** GitHub builds a slug from the heading
+  text only, so `# Stack (45)` and `## Stack (45)` slug identically to `#stack-45`. Shifting
+  every heading up one level left every TOC link valid, and not one was touched.
+- **The `**` bold is gone.** `## 7. What is paging?` — a heading is already prominent, so
   bolding it again only adds noise. The `*[tag]*` stays exactly as it was.
 - **The question text, the number and the tag are otherwise untouched** — same words, same
   spelling, same tag, so RULE 1c still classifies it and the question still matches its
@@ -480,7 +506,7 @@ Answer: XOR is 1 only when the two inputs differ.
 - **A numbered list at column 0 inside an answer is now legal** — it is no longer
   ambiguous with a question line, because a question is a heading. Counting therefore
   ignores it; see **How a question is counted** under RULE 1.
-- **Never write a `### <n>.` or `#### <n>.` heading inside an answer.** That is the one
+- **Never write a `## <n>.` or `### <n>.` heading inside an answer.** That is the one
   thing that now breaks the count, exactly as a column-0 `1. ` used to.
 - Question headings are **not** listed in the TOC — it stays at subtopic and theory level,
   as RULE 1b describes. GitHub's own page outline is what makes the questions navigable.

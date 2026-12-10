@@ -102,7 +102,7 @@ These are targets, not quotas. **Never pad to hit a number.** Easy language is n
 Follow the house style already in these files — plain prose, `` `backticks` `` on key terms, bare lead-in lines as mini-headings, tables, fenced code. Do not invent a new heavy template.
 
 ```markdown
-#### 7. <question text, unchanged> *[tag, unchanged]*
+### 7. <question text, unchanged> *[tag, unchanged]*
 
 Answer: <1-2 sentences answering exactly what was asked>
 
@@ -122,6 +122,9 @@ Points to note
 - <exam-ready bullet>
 - <common mistake students make>
 ```
+
+The question heading is `## 7. …` when it sits directly under a `# Subtopic (N)`, and
+`### 7. …` when it sits under a `## Theory (M)`.
 
 Everything in the answer starts at **column 0** — the old 3-space indent existed only to
 keep the body inside the list item `1. `, and the question is a heading now.
@@ -151,19 +154,19 @@ keep the body inside the list item `1. `, and the question is a heading now.
 
 These protect `CLAUDE.md` RULE 1. Counts stay in sync **by not touching anything that counts.**
 
-1. **Question headings stay byte-identical.** A question here is a heading, not a bold list item — `### 7. <text> *[tag]*`, or `#### 7. …` under a `### Theory (M)` (see `CLAUDE.md` **RULE 1f**). The `#`s, the number, the text and the tag are all untouched; only the answer body changes. There is no `**` on a question heading — do not add one back.
-2. **Never create a `### <n>.` or `#### <n>.` heading inside an answer.** That is exactly the question-counting regex (`^#{3,4}\s+\d+\.\s`) — one such line silently inflates every count in the file. A plain numbered list at column 0 inside an answer is fine now; it is no longer counted.
+1. **Question headings stay byte-identical.** A question here is a heading, not a bold list item — `## 7. <text> *[tag]*`, or `### 7. …` under a `## Theory (M)` (see `CLAUDE.md` **RULE 1f**). The `#`s, the number, the text and the tag are all untouched; only the answer body changes. There is no `**` on a question heading — do not add one back.
+2. **Never create a `## <n>.` or `### <n>.` heading inside an answer.** That is exactly the question-counting regex (`^#{2,3}\s+\d+\.\s`) — one such line silently inflates every count in the file. A plain numbered list at column 0 inside an answer is fine now; it is no longer counted.
 3. **Close every code fence at the same indentation it was opened at.** An indented fence closed at column 0 corrupts the fence state and silently changes the counted question total. This has already happened once and was caught only by the verifier.
-4. **No subtopic or theory heading changes.** `## Subtopic (N)`, `### Theory (M)`, their counts, their order and the TOC block are untouched. Elaboration changes no count, so the TOC needs no regeneration.
+4. **No subtopic or theory heading changes.** `# Subtopic (N)`, `## Theory (M)`, their counts, their order and the TOC block are untouched. Elaboration changes no count, so the TOC needs no regeneration. A heading's level is not part of its GitHub anchor slug, so the TOC links stay valid whatever level the heading sits at.
 5. **Do not "fix" pre-existing cosmetic defects** while rewriting — ~90 question headings still lack a trailing `*[tag]*`, and 95 differ in wording from their counterpart in `2. All-previous-year-question/written/`. Touching them breaks byte-identity. List them for a separate cleanup commit instead.
 6. **Preserve the `Answer:` label as-is** — plain `Answer:`, never `**Answer:**`. The answer body now starts at **column 0**, because the question is a heading and no longer a list item the body had to sit inside. A few questions use `Solution` or `উত্তর:` — leave those forms alone.
-7. **The flat vs nested split is correct.** `c-programming`, `cloud-computing`, `compiler-and-toc`, `english`, `image-processing` and `ms-office` use a table TOC with no `###`; the other 18 use a nested bullet TOC. Do not convert either way.
+7. **The flat vs nested split is correct.** All 24 files use the **bullet** TOC — there is no table TOC in this folder. `c-programming`, `cloud-computing`, `compiler-and-toc`, `english`, `image-processing` and `ms-office` have no `## Theory (M)` heading at all, so their TOC is a flat list of subtopic bullets; the other 18 carry nested theory bullets. Do not convert either way.
 
 ---
 
 ## Verification before committing
 
-**Do NOT run the `CLAUDE.md` reference TOC script on these answer files.** It emits a flat `| # | Subtopic | Questions |` table and only understands `##` headings. These files use the RULE 1b **nested bullet TOC** with `###` sub-topics, so running it would destroy the TOC. It also counts a bare `^\d+\.\s` line, which in this folder is ordinary list text inside an answer, not a question.
+**Do NOT run the `CLAUDE.md` reference TOC script on these answer files.** It emits a flat `| # | Subtopic | Questions |` table and only understands `##` headings — and in this folder a `##` line is a theory or a question heading, never a subtopic, because the subtopic itself is `#`. These files use the RULE 1b **nested bullet TOC** with `##` sub-topics, so running it would destroy the TOC. It also counts a bare `^\d+\.\s` line, which in this folder is ordinary list text inside an answer, not a question.
 
 Check all of the following instead:
 
@@ -171,9 +174,9 @@ Check all of the following instead:
 - question count unchanged
 - zero ```mermaid
 - every `images/...` path resolves to a real local file; no `https://` image sources
-- no `^#{3,4}\s+\d+\.\s` heading inside any answer body
+- no `^#{2,3}\s+\d+\.\s` heading inside any answer body
 - code fences balanced (count indented fences too)
-- `## Subtopic (N)` / `### Theory (M)` counts equal the real counted questions — counted as `^#{3,4}\s+\d+\.\s` headings
+- `# Subtopic (N)` / `## Theory (M)` counts equal the real counted questions — counted as `^#{2,3}\s+\d+\.\s` headings
 - every TOC anchor resolves to a real heading slug
 - TOC order == body order, and top-level counts descending
 

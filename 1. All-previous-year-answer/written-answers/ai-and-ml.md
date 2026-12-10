@@ -27,11 +27,11 @@
 
 ---
 
-## Artificial Intelligence & Machine Learning (23)
+# Artificial Intelligence & Machine Learning (23)
 
-### Cybersecurity & Information Security (6)
+## Cybersecurity & Information Security (6)
 
-#### 1. Explain Different types of Cyber-attack. *[Dhaka Power Distribution Company (DPDC) Post: Junior Assistant Manager Exam Taker: BUET Date: 27.06.2025 [bitbox it book 84-85]]*
+### 1. Explain Different types of Cyber-attack. *[Dhaka Power Distribution Company (DPDC) Post: Junior Assistant Manager Exam Taker: BUET Date: 27.06.2025 [bitbox it book 84-85]]*
 
 Answer: A `cyber attack` is a deliberate attempt to break into, damage or take control of a computer, a network or the data inside it. The attacker uses different techniques to compromise computer systems, networks, applications and digital assets.
 
@@ -81,7 +81,7 @@ Points to note
 - Many attacks are combined. A phishing email delivers the malware, and that malware turns the machine into part of a botnet used for a DDoS attack.
 - The fastest protections are the simple ones: do not click unknown links, keep software updated so zero-day fixes reach you, and turn on multi-factor authentication so a stolen password alone is not enough.
 
-#### 2. (b) An organization is planning to deploy a wireless network. Explain the security considerations for setting up a secure Wi-Fi network including the authentication methods, encryption protocols and best practices to prevent unauthorized access. [4 marks] *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 331-332]]*
+### 2. (b) An organization is planning to deploy a wireless network. Explain the security considerations for setting up a secure Wi-Fi network including the authentication methods, encryption protocols and best practices to prevent unauthorized access. [4 marks] *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 331-332]]*
 
  Answer: A wireless network sends data through the air, so anyone standing nearby can pick up the signal. A cable network does not have that problem. This is why Wi-Fi needs extra care in three areas: **who is allowed in, how the data is hidden, and how the network is set up.**
 
@@ -114,7 +114,7 @@ Points to note
  Points to note
  - Hiding the network name (SSID) is often listed as a best practice, but it gives almost no real protection — the name still appears in the traffic of any connected device. Treat it as tidiness, not security.
 
-#### 3. (b) What are the main security vulnerabilities commonly found in web applications? How would you address them? [3 marks] *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 332]]*
+### 3. (b) What are the main security vulnerabilities commonly found in web applications? How would you address them? [3 marks] *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 332]]*
 
  Answer: Web applications are open to everyone on the internet, so they are attacked constantly. The standard list of the most serious weaknesses is the `OWASP Top 10`. The current list, with how to fix each one, is below.
 
@@ -167,7 +167,7 @@ Points to note
  Points to note
  - One idea runs through all ten: **never trust anything that came from the client, and always re-check on the server.** Validation done only in JavaScript protects nobody, because an attacker can simply skip the browser.
 
-#### 4. (a) Explain the concept of social engineering. What are the common social engineering techniques? How can you define them? [5 marks] *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 333]]*
+### 4. (a) Explain the concept of social engineering. What are the common social engineering techniques? How can you define them? [5 marks] *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 333]]*
 
  Answer: `Social engineering` is a cyber attack that tricks **people** into giving away sensitive information or doing something that breaks security. It attacks human behaviour instead of a technical weakness. Rather than breaking the encryption, the attacker simply persuades someone to hand over the password.
 
@@ -213,7 +213,7 @@ Points to note
  Points to note
  - Social engineering attacks the `human layer`, which is why it is called the weakest link in security. Technical controls reduce the damage, but only training and good process reduce the chance of the trick working at all.
 
-#### 5. Write various types of information security against cyber threats. *[ICB Asset Management Company Ltd Assistant Programmer; Date: 01 January 2024 Exam taker: FBS, DU; Marks: Non:50 Tech:50 [bitbox it book 321]]*
+### 5. Write various types of information security against cyber threats. *[ICB Asset Management Company Ltd Assistant Programmer; Date: 01 January 2024 Exam taker: FBS, DU; Marks: Non:50 Tech:50 [bitbox it book 321]]*
 
  Answer: `Information security` is the practice of protecting information by reducing information risks. It covers the systems that process, store and send information, and guards against unauthorised access, use, disclosure, disruption, modification or destruction. The information can be digital or physical — personal, financial or confidential data. Good security always needs three things together: **people, processes and technology**.
 
@@ -250,7 +250,7 @@ Points to note
  Points to note
  - Security is only as strong as its weakest layer. The best firewall is useless if one employee gives a password away on the phone — which is why staff training counts as a real security control, not an extra.
 
-#### 6. What is the CIA Triad? Explain its three components with examples. *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [bitbox it book 222]]*
+### 6. What is the CIA Triad? Explain its three components with examples. *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [bitbox it book 222]]*
 
 Answer: The `CIA Triad` is the basic framework of information security. It guides the rules that keep data **private**, **accurate**, and **reachable by the people who need it**. The three letters stand for Confidentiality, Integrity and Availability.
 
@@ -296,9 +296,9 @@ Answer: The `CIA Triad` is the basic framework of information security. It guide
 Points to note
 - The three pull against each other. More encryption and more access checks raise confidentiality, but each extra check is one more way a genuine user can be locked out, which lowers availability. Good security balances all three instead of maximising one.
 
-### Machine Learning Concepts (4)
+## Machine Learning Concepts (4)
 
-#### 1. What is the difference between Supervised and Unsupervised learning? *[Dhaka Power Distribution Company (DPDC) Post: Junior Assistant Manager Exam Taker: BUET Date: 27.06.2025 [bitbox it book 82]]*
+### 1. What is the difference between Supervised and Unsupervised learning? *[Dhaka Power Distribution Company (DPDC) Post: Junior Assistant Manager Exam Taker: BUET Date: 27.06.2025 [bitbox it book 82]]*
 
 Answer: The difference comes down to one question: **does the training data come with the correct answers attached?** In supervised learning it does; in unsupervised learning it does not.
 
@@ -335,7 +335,7 @@ Points to note
 - A common exam trap: classification and clustering both put items into groups. The difference is that classification uses groups **fixed in advance by the labels**, while clustering **discovers** the groups from the data itself.
 - Labelling is the real-world bottleneck, which is why `semi-supervised learning` exists — a small labelled set plus a large unlabelled one.
 
-#### 2. (a) Describe the following terms: 3 *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 69]]*
+### 2. (a) Describe the following terms: 3 *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 69]]*
 (i) Supervised learning (ii) Unsupervised learning (iii) Reinforcement learning
 
 Answer: These are the three main types of machine learning. They differ in one thing above all — **what kind of data the model is given to learn from.**
@@ -381,7 +381,7 @@ Quick comparison
 Points to note
 - Two more types are worth naming if the examiner asks for more. `Semi-supervised learning` trains on a small labelled set plus a large unlabelled one, which helps when labelling is costly. `Self-supervised learning` makes its own labels from raw data by predicting one part of the data from another — this is how BERT and GPT are trained.
 
-#### 3. (c) What is activation function in Deep Neural Network? What is the usability of this? *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 70]]*
+### 3. (c) What is activation function in Deep Neural Network? What is the usability of this? *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 70]]*
 
 Answer: An `activation function` is applied to a neuron's weighted sum of inputs to produce its output. Its job is to put `non-linearity` into the network, which is what lets the network learn complex patterns.
 
@@ -432,7 +432,7 @@ How to choose
    deep networks      -> prefer the ReLU family over sigmoid and tanh
 ```
 
-#### 4. AI related Question [সম্পূর্ণ প্রশ্ন সংগ্রহ করা সম্ভব হয়নি] *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [bitbox it book 229]]*
+### 4. AI related Question [সম্পূর্ণ প্রশ্ন সংগ্রহ করা সম্ভব হয়নি] *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [bitbox it book 229]]*
 
 Answer: *The full question was not recoverable from the question paper — only that it was an AI-related question in this section. A complete answer to the question most commonly asked in this form is given below: the relationship between Artificial Intelligence, Machine Learning and Deep Learning.*
 
@@ -479,9 +479,9 @@ Answer: *The full question was not recoverable from the question paper — only 
 - **Every deep-learning system is machine learning, and every machine-learning system is AI — but not the reverse.** A rule-based expert system is AI without being ML.
 - The trade-off runs in one direction: as you move inward from AI to DL, you need **more data and more computing power** but **less human feature engineering**, and the model becomes **harder to explain**.
 
-### Mathematics & Aptitude (3)
+## Mathematics & Aptitude (3)
 
-#### 1. A box contains 10 red and 10 black marbles. If you close your eyes and pick 3 marbles, what is the probability that all 3 marbles will be black? *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 441]]*
+### 1. A box contains 10 red and 10 black marbles. If you close your eyes and pick 3 marbles, what is the probability that all 3 marbles will be black? *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 441]]*
 
  Answer: We are drawing 3 marbles together from a box of 20. The order they come out in does not matter, so this is a `combination` problem.
 
@@ -545,7 +545,7 @@ Answer: *The full question was not recoverable from the question paper — only 
  - By symmetry, P(all 3 red) is also 2/19, since there are equally many red marbles.
  - Use a **combination** when order does not matter, a **permutation** when it does. Each group of r items can be arranged in `r!` ways, which is why `nCr = nPr / r!`.
 
-#### 2. Three friends A, B, and C invest money in a business in the ratio 3:4:5. After 1 year, the profit is Tk36,000. How much profit gain by B? *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 356]]*
+### 2. Three friends A, B, and C invest money in a business in the ratio 3:4:5. After 1 year, the profit is Tk36,000. How much profit gain by B? *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 356]]*
 
  Answer: This is a `simple partnership` — all three partners invested for the same length of time (one year). In a partnership, profit is directly proportional to both the capital and the time it stays invested:
 
@@ -605,7 +605,7 @@ Answer: *The full question was not recoverable from the question paper — only 
  - Always read the question for the time period before dividing. "After 1 year" applied to everyone is your signal that it is a simple partnership.
  - Verify by adding the individual shares back to the total — it catches an arithmetic slip immediately.
 
-#### 3. Determine which pair of graphs are isomorphic. Justify your answer with reasoning or proof. [সম্পূর্ণ প্রশ্ন সংগ্রহ করা সম্ভব হয়নি] *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [bitbox it book 229]]*
+### 3. Determine which pair of graphs are isomorphic. Justify your answer with reasoning or proof. [সম্পূর্ণ প্রশ্ন সংগ্রহ করা সম্ভব হয়নি] *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [bitbox it book 229]]*
 
 Answer: Two graphs are `isomorphic` when there is a **one-to-one correspondence (bijection) between their vertex sets** that preserves adjacency. In plain words: if you can rename the vertices of one graph and get exactly the other graph, the two are isomorphic. The picture may look completely different — vertices in other places, edges drawn curved instead of straight — but the pattern of connections is the same.
 
@@ -676,9 +676,9 @@ Other useful invariants to check quickly
 Points to note
 - To **prove** isomorphism you must give the mapping. To **disprove** it, one failing invariant is enough — and that is far less work, so always check the invariants first.
 
-### Writing & Composition (3)
+## Writing & Composition (3)
 
-#### 1. Letter your younger brother about the importance of vocational training. *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 357]]*
+### 1. Letter your younger brother about the importance of vocational training. *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 357]]*
 
  Answer:
  Dhaka, Bangladesh
@@ -705,7 +705,7 @@ Points to note
  With love and best wishes,
  Your elder brother
 
-#### 2. Children's addiction to smart mobile phones has become a concern in recent years. So write a letter to the editor of an English daily expressing your views on the responsible use of smart phones. (5 \times 1 = 5) *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 329]]*
+### 2. Children's addiction to smart mobile phones has become a concern in recent years. So write a letter to the editor of an English daily expressing your views on the responsible use of smart phones. (5 \times 1 = 5) *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 329]]*
 
  Answer:
  To
@@ -730,7 +730,7 @@ Points to note
  A Concerned Citizen
  Dhaka.
 
-#### 3. Focus Witting: কৃত্রিম বুদ্ধিমত্তা (AI) দক্ষতা ও নৈতিকতা (বাংলা) *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [bitbox it book 229]]*
+### 3. Focus Witting: কৃত্রিম বুদ্ধিমত্তা (AI) দক্ষতা ও নৈতিকতা (বাংলা) *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [bitbox it book 229]]*
 
 Answer:
 **কৃত্রিম বুদ্ধিমত্তা (AI): দক্ষতা ও নৈতিকতা**
@@ -776,9 +776,9 @@ Answer:
 **উপসংহার**
 AI নিজে ভালোও নয়, মন্দও নয় — এটি একটি শক্তিশালী হাতিয়ার মাত্র। এর সুফল নির্ভর করে আমরা কীভাবে ব্যবহার করছি তার উপর। প্রযুক্তিগত দক্ষতা ও নৈতিক মূল্যবোধের সুষম সমন্বয়ই কেবল AI-এর নিরাপদ, ন্যায়সঙ্গত ও টেকসই বিকাশ নিশ্চিত করতে পারে।
 
-### Software Engineering & Programming Concepts (2)
+## Software Engineering & Programming Concepts (2)
 
-#### 1. (c) What are the main components of flowchart? [5 marks] *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 334]]*
+### 1. (c) What are the main components of flowchart? [5 marks] *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 334]]*
 
  Answer: A `flowchart` is a visual representation of an algorithm or process. It uses shapes and arrows to show the sequence of steps. Because the shapes are standard, anyone can read the logic without knowing the programming language. Flowcharts are used in software development, business process modelling and engineering.
 
@@ -832,7 +832,7 @@ AI নিজে ভালোও নয়, মন্দও নয় — এট�
  - A common exam mistake is putting a condition inside a rectangle. A condition always goes in a `diamond`, because only the diamond has more than one way out.
  - Flowcharts work well for small algorithms. For a large program they become too big to read, which is why `pseudocode` and `UML` diagrams are preferred at that scale.
 
-#### 2. A banking application requires a 4-digit PIN fo. login. If a wrong PIN is entered, an error message should be displayed. Design a test case for this scenario and explain with examples. [সম্পূর্ণ প্রশ্ন সংগ্রহ করা সম্ভব হয়নি] *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [bitbox it book 229]]*
+### 2. A banking application requires a 4-digit PIN fo. login. If a wrong PIN is entered, an error message should be displayed. Design a test case for this scenario and explain with examples. [সম্পূর্ণ প্রশ্ন সংগ্রহ করা সম্ভব হয়নি] *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [bitbox it book 229]]*
 
 Answer: A `test case` is a documented set of steps, inputs and expected outcomes used to check that software behaves as required. Good test cases catch defects early, when they are still cheap to fix, and they stay useful afterwards as documentation for future testing and maintenance.
 
@@ -882,9 +882,9 @@ Points to note
 - The error message must stay vague. "Invalid PIN" is fine; "this account number does not exist" would tell an attacker which account numbers are real.
 - A good test case is `repeatable` — any tester following the steps must get the same result, which is why the pre-condition and the exact test data are written down.
 
-### Algorithms & Problem Solving (2)
+## Algorithms & Problem Solving (2)
 
-#### 1. You have 1Gb data, but your computer can handle 64 kb data at a time. No how can you sort them. Explain your answer and write the pseudocode of the sorting code. *[National Skills Development Authority – NSDA Post: Programmer; Date: 10 March, 2024 Exam Taker: NSDA; Total:90 GK:60, T:30 [bitbox it book 376]]*
+### 1. You have 1Gb data, but your computer can handle 64 kb data at a time. No how can you sort them. Explain your answer and write the pseudocode of the sorting code. *[National Skills Development Authority – NSDA Post: Programmer; Date: 10 March, 2024 Exam Taker: NSDA; Total:90 GK:60, T:30 [bitbox it book 376]]*
 
  Answer: The data (1 GB) is far bigger than the memory available (64 KB), so no ordinary sorting algorithm will work — we cannot even load the array. The standard solution is `External Merge Sort`, used whenever data does not fit into the main memory of the computer and must stay on slower external storage such as a hard disk.
 
@@ -976,7 +976,7 @@ Points to note
  - Always read and write in large blocks through buffers. Reading one record at a time would make it unusably slow.
  - This is exactly how a database sorts a table bigger than memory, for example to run `ORDER BY` on a huge table.
 
-#### 2. The cost of a stock on each day is given in an array, find the max profit that you can make by buying and selling in those days For example, if the given array is \{100, 180, 260, 310, 40, 535, 695\}, the maximum profit can be earned by buying on day 0, and selling on day 3. Again buy on day 4 and sell on day 6. If the given array of prices is sorted in decreasing order, then profit cannot be earned at all. *[ICB - Standard Aptitude Test (SAT) Post: Assistant Programmer; Date: 01 January 2024 Exam taker: FBS, DU; Time: 1.00 Hours [bitbox it book 323]]*
+### 2. The cost of a stock on each day is given in an array, find the max profit that you can make by buying and selling in those days For example, if the given array is \{100, 180, 260, 310, 40, 535, 695\}, the maximum profit can be earned by buying on day 0, and selling on day 3. Again buy on day 4 and sell on day 6. If the given array of prices is sorted in decreasing order, then profit cannot be earned at all. *[ICB - Standard Aptitude Test (SAT) Post: Assistant Programmer; Date: 01 January 2024 Exam taker: FBS, DU; Time: 1.00 Hours [bitbox it book 323]]*
 
  Answer: The important words in the question are **"buying and selling in those days"** — any number of transactions is allowed, as long as you sell what you bought before buying again. You cannot hold two stocks at the same time. So we do not need to find one big rise; we can collect **every** rise.
 
@@ -1046,9 +1046,9 @@ Points to note
  - This works **only** because unlimited transactions are allowed. If the question allowed just **one** buy and **one** sell, the greedy sum would be wrong; you would instead track the lowest price seen so far and the best single difference.
  - The brute-force method tries every valid buy-sell pair and recurses on the rest. It runs in `O(2ⁿ)`, so it is useless for large input.
 
-### Database Concepts (1)
+## Database Concepts (1)
 
-#### 1. What is trigger, explain with example. Why trigger needed? *[ICB Asset Management Company Ltd Assistant Programmer; Date: 01 January 2024 Exam taker: FBS, DU; Marks: Non:50 Tech:50 [bitbox it book 322]]*
+### 1. What is trigger, explain with example. Why trigger needed? *[ICB Asset Management Company Ltd Assistant Programmer; Date: 01 January 2024 Exam taker: FBS, DU; Marks: Non:50 Tech:50 [bitbox it book 322]]*
 
  Answer: A `trigger` is a stored procedure that runs **automatically** when an `INSERT`, `UPDATE` or `DELETE` happens on a table. Nobody calls it — the database fires it by itself. It is used to automate actions and to help keep data consistent. That is the difference from an ordinary stored procedure, which must be called.
 
@@ -1126,9 +1126,9 @@ Points to note
  - **Never let a trigger update the same table it fires on.** An `AFTER INSERT ON Student` that runs `UPDATE Student` causes recursion, and MySQL rejects it outright. Use a `BEFORE` trigger with `SET NEW.col` instead.
  - Triggers are invisible to someone reading only the application code, so document every one. They also slow down every INSERT, UPDATE and DELETE on that table.
 
-### General Knowledge & Trivia (1)
+## General Knowledge & Trivia (1)
 
-#### 1. ক) Deep Blue কী? *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 331]]*
+### 1. ক) Deep Blue কী? *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 331]]*
 খ) Android কী? __(Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written) [bitbox it book 331]__
 
 গ) Vitamin D এর ঘাটতি মানবদেহে কী ধরনের প্রভাব ফেলে? __(Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written) [bitbox it book 331]__
@@ -1156,9 +1156,9 @@ Answer:
 - **অন্যান্য প্রভাব:** রক্তে ক্যালসিয়ামের মাত্রা কমে যাওয়া (hypocalcaemia), রোগ প্রতিরোধ ক্ষমতা হ্রাস, অবসাদ ও ক্লান্তি, এবং পড়ে যাওয়ার ঝুঁকি বৃদ্ধি।
 - **উৎস ও প্রতিরোধ:** সূর্যের আলো (ত্বকে সরাসরি রোদ লাগলে শরীর নিজেই ভিটামিন D তৈরি করে — তাই একে "sunshine vitamin" বলা হয়), চর্বিযুক্ত মাছ, ডিমের কুসুম, কলিজা ও ভিটামিন D-সমৃদ্ধ দুধ। প্রয়োজনে চিকিৎসকের পরামর্শে সাপ্লিমেন্ট নেওয়া যায়।
 
-### Digital Communication & Modulation (1)
+## Digital Communication & Modulation (1)
 
-#### 1. Draw bit error rate curve and comparison between BER and SNR and QPSK with explained. *[North-West Power Generation Company Limited Assistant Manager (ICT); Date: 24 Feburary, 2024 Exam taker: BUET; GK:60, Written:40 [bitbox it book 373-374]]*
+### 1. Draw bit error rate curve and comparison between BER and SNR and QPSK with explained. *[North-West Power Generation Company Limited Assistant Manager (ICT); Date: 24 Feburary, 2024 Exam taker: BUET; GK:60, Written:40 [bitbox it book 373-374]]*
 
  Answer: `Bit Error Rate (BER)` is the simplest way to measure how good a digital link is. It is the fraction of bits that arrive wrong:
  ```
@@ -1220,9 +1220,9 @@ Answer:
  - The catch is in the *symbol* error rate, not the bit error rate. QPSK's four points sit closer together, so symbol errors are twice as likely. The **bit** error rate stays equal only because of `Gray coding` — neighbouring constellation points differ by just one bit, so a typical symbol mistake costs only one wrong bit.
  - Going further to 8-PSK or 16-QAM packs more bits into each symbol but needs a higher Eb/N0 for the same BER. This is the permanent trade-off in digital modulation: **bandwidth efficiency versus power efficiency.**
 
-## Artificial Intelligence & Expert Systems (9)
+# Artificial Intelligence & Expert Systems (9)
 
-### 1. What is Natural Language Processing (NLP)? Discuss its major techniques and applications. *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
+## 1. What is Natural Language Processing (NLP)? Discuss its major techniques and applications. *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
 
 Answer: `Natural Language Processing (NLP)` is a branch of Artificial Intelligence that helps computers read, understand, interpret, and generate human language (text or speech). It combines computer science, linguistics, and machine learning.
 
@@ -1244,7 +1244,7 @@ Major Applications
 - **Text Summarization & Search:** Creating short summaries of long reports and improving search engines by matching meaning rather than exact keywords.
 - **Spam Filtering & Grammar Checkers:** Detecting spam emails and fixing spelling or grammar errors automatically.
 
-### 2. Intelligence can not be measured only by intelligence test because it is related to other subjects. (True or False) *[BCC Assistant Programmer 11.11.2023 compact it 545 (ET: N/A)]*
+## 2. Intelligence can not be measured only by intelligence test because it is related to other subjects. (True or False) *[BCC Assistant Programmer 11.11.2023 compact it 545 (ET: N/A)]*
 
 Answer: **True.**
 
@@ -1267,7 +1267,7 @@ The same problem appears in AI
 - This is exactly why `Alan Turing` proposed judging a machine by **conversation** rather than by a numeric score. The `Turing Test` asks whether a human judge, using text only, can tell the machine from a person — a test of behaviour, not of marks.
 - It also shows why one number cannot measure intelligence in people or in machines.
 
-### 3. Machine learning is a subset of cloud computing that can be built AI-Based. (True or False). *[BCC Assistant Programmer 11.11.2023 compact it 545 (ET: N/A)], [BCC Assistant Programmer 11.11.2023 compact it 548 (ET: N/A)]*
+## 3. Machine learning is a subset of cloud computing that can be built AI-Based. (True or False). *[BCC Assistant Programmer 11.11.2023 compact it 545 (ET: N/A)], [BCC Assistant Programmer 11.11.2023 compact it 548 (ET: N/A)]*
 
 Answer: **False.**
 
@@ -1297,7 +1297,7 @@ Why the statement is false
 
 ***False.** Machine learning is a subset of **artificial intelligence**, not of cloud computing. Cloud computing is a delivery model for computing resources — it is where ML is often **run**, not what ML is **part of**. (Diagram: GeeksforGeeks, "AI vs Machine Learning vs Deep Learning".)*
 
-### 4. An artificial intelligence is an agent is an entity that continuously revious its enviornment..... *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 449 (ET: BUET)]*
+## 4. An artificial intelligence is an agent is an entity that continuously revious its enviornment..... *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 449 (ET: BUET)]*
 
 Answer: The question is `incomplete` — the sentence was cut off in the paper. It is the standard definition of an `intelligent agent`, given below with an explanation.
 
@@ -1340,7 +1340,7 @@ PEAS — how any agent is specified
 Points to note
 - Complex or unpredictable environments are the general weakness of agents. A simple reflex agent in particular fails as soon as the environment stops being fully observable.
 
-### 5. Write PEAS for (a) Auto taxi (b) Automatic clinical test. *[BIWTA Assistant Engineer (CSE) 24.02.2023 compact it 457 (ET: BUET)]*
+## 5. Write PEAS for (a) Auto taxi (b) Automatic clinical test. *[BIWTA Assistant Engineer (CSE) 24.02.2023 compact it 457 (ET: BUET)]*
 
 Answer: `PEAS` is the standard way to describe the `task environment` of an agent. It states what success means, what the agent interacts with, and how it perceives and acts. It is always the first step in designing an agent, because you cannot build one before you know what counts as success.
 
@@ -1365,7 +1365,7 @@ Points to note
 - A common exam mistake is swapping actuators and sensors. Remember: **sensors take information IN, actuators push action OUT.**
 - The performance measure should be set on the **state of the environment**, not on how the agent feels about itself. Judging the taxi by "the agent is satisfied" would be useless; judging it by "passengers arrived safely and on time" is correct.
 
-### 6. What is Artificial Intelligence? *[Mongla Port Authority Assistant Programmer 2023 compact it 573 (ET: N/A)]*
+## 6. What is Artificial Intelligence? *[Mongla Port Authority Assistant Programmer 2023 compact it 573 (ET: N/A)]*
 
 Answer: `Artificial Intelligence (AI)` is technology that lets machines and computers perform tasks that normally need human intelligence. AI systems learn from data, recognise patterns, and make decisions to solve complex problems.
 
@@ -1422,7 +1422,7 @@ Where AI, ML and DL sit
 
 *Artificial intelligence is the broad goal of making machines behave intelligently — reasoning, planning, perceiving, understanding language. **Machine learning** is the subset that gets there by learning from data, and **deep learning** is the subset of machine learning that uses multi-layer neural networks. (Diagram: GeeksforGeeks, "AI vs Machine Learning vs Deep Learning".)*
 
-### 7. What is the father of AI? *[BARC Data Entry Officer 10.09.2022 compact it 703 (ET: N/A)]*
+## 7. What is the father of AI? *[BARC Data Entry Officer 10.09.2022 compact it 703 (ET: N/A)]*
 
 Answer: **John McCarthy** is known as the `Father of Artificial Intelligence`.
 
@@ -1460,7 +1460,7 @@ A short timeline to place him
 Points to note
 - Some exam papers accept Alan Turing as "the father of AI" because of the Turing Test. The safest answer is: **John McCarthy is the Father of AI; Alan Turing laid its theoretical foundation.** Writing both, with one line of reason each, protects the mark either way.
 
-### 8. (i) ‘Knowledge’ কী? Human Knowledge কে Computer এ প্রকাশ করার একটি flow diagram দেখান। *[BPSC Assistant Network Engineer 2020 compact it 952 (ET: N/A)]*
+## 8. (i) ‘Knowledge’ কী? Human Knowledge কে Computer এ প্রকাশ করার একটি flow diagram দেখান। *[BPSC Assistant Network Engineer 2020 compact it 952 (ET: N/A)]*
 
 Answer: `Knowledge` is processed information together with the rules and relationships that let a system reason about it and take a decision. `Knowledge representation (KR)` is how an AI system stores and organises real-world information so that it can reason, learn and decide. An agent can only act intelligently when it actually has relevant knowledge or prior experience.
 
@@ -1515,7 +1515,7 @@ Flow diagram — human knowledge into a computer
 - The `knowledge base` stores them permanently.
 - The `inference engine` applies the rules to a user query. It can work by `forward chaining` (start from known facts and move towards a conclusion — good when all the data is available at the start) or `backward chaining` (start from a hypothesis and look for facts that support it — often used in diagnosis).
 
-### 9. Who is Largely credited for breaking the German Enigma codes that provided a foundation for artificial intelligence? *[Sadharan Bima Corporation Programmer/ Assistant Programmer/Assistant Maintenance Engineer 2020 compact it 1002 (ET: DU)]*
+## 9. Who is Largely credited for breaking the German Enigma codes that provided a foundation for artificial intelligence? *[Sadharan Bima Corporation Programmer/ Assistant Programmer/Assistant Maintenance Engineer 2020 compact it 1002 (ET: DU)]*
 
 Answer: **Alan Turing.**
 
@@ -1548,9 +1548,9 @@ Criticisms worth knowing
 Points to note
 - Keep the two titles separate: **Alan Turing is the Father of Computer Science**, while **John McCarthy is the Father of Artificial Intelligence**. Exam questions often pair the two names to see if the candidate confuses them.
 
-## Generative AI & Explainable AI (XAI) (9)
+# Generative AI & Explainable AI (XAI) (9)
 
-### 1. What is Agentic AI? Explain its major components and working mechanism. How does Agentic AI differ from a standard chatbot? *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
+## 1. What is Agentic AI? Explain its major components and working mechanism. How does Agentic AI differ from a standard chatbot? *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
 
 Answer: `Agentic AI` refers to AI systems that can independently plan multi-step tasks, use external tools (like APIs, databases, or files), and make decisions to achieve a goal with minimal human help. While a standard chatbot only replies to prompts, Agentic AI actively *takes actions*.
 
@@ -1580,7 +1580,7 @@ Agentic AI vs Standard Chatbot
 | Tool Access | Mostly text-only or basic lookup | Deeply integrated with APIs, DBs, and tools |
 | Error Handling | Stops or guesses | Reflects on errors and retries differently |
 
-### 2. What is Generative AI? Explain how Large Language Models (LLMs) work and discuss their applications and challenges. *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
+## 2. What is Generative AI? Explain how Large Language Models (LLMs) work and discuss their applications and challenges. *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
 
 Answer: `Generative AI` is a type of Artificial Intelligence that can create new content—such as text, images, code, audio, or video—by learning patterns from large training datasets. `Large Language Models (LLMs)` are a major kind of Generative AI built specifically to understand and generate human language.
 
@@ -1600,7 +1600,7 @@ Challenges of LLMs
 - **Bias and Privacy:** Models may repeat biases from training data or leak sensitive information if private data is shared with them.
 - **High Cost & Outdated Knowledge:** Training and running LLMs need expensive GPUs, and static models do not know events after their training cutoff without external tools.
 
-### 3. What is an agentic AI system, and how does it interact with external tools and data sources? Explain the roles of Model Context Protocol (MCP) and an agent harness in an agentic AI system. Identify two common risks associated with agentic AI systems and explain appropriate mitigation strategies for each. *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
+## 3. What is an agentic AI system, and how does it interact with external tools and data sources? Explain the roles of Model Context Protocol (MCP) and an agent harness in an agentic AI system. Identify two common risks associated with agentic AI systems and explain appropriate mitigation strategies for each. *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
 
 Answer: An `agentic AI system` is an AI system powered by an LLM that can plan steps, make decisions, and take actions on its own to reach a goal—rather than only answering a single prompt. It interacts with external tools and data sources through structured tool calls (such as reading files, querying databases, or calling APIs), observing the results, and deciding the next step in a loop.
 
@@ -1616,7 +1616,7 @@ Two Common Risks and Mitigation Strategies
   - *Risk:* An agent can get stuck calling a failing tool repeatedly (wasting money and API limits) or accidentally send sensitive internal data to an external endpoint.
   - *Mitigation:* Run the agent harness inside an isolated `sandbox` with strict outbound network allowlists, enforce maximum step/token budgets, and keep full audit logs of every tool call.
 
-### 4. What is Retrieval-Augmented Generation (RAG)? Briefly explain the main steps involved in designing a RAG pipeline. Explain the role of a vector database in RAG and how RAG improves the accuracy and relevance of LLM-generated responses. *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
+## 4. What is Retrieval-Augmented Generation (RAG)? Briefly explain the main steps involved in designing a RAG pipeline. Explain the role of a vector database in RAG and how RAG improves the accuracy and relevance of LLM-generated responses. *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
 
 Answer: `Retrieval-Augmented Generation (RAG)` is an AI technique that connects a Large Language Model (LLM) to an external knowledge base. Before answering a user's question, the system fetches relevant facts from trusted documents and gives them to the LLM as context.
 
@@ -1634,7 +1634,7 @@ How RAG Improves Accuracy and Relevance
 - **Reduces Hallucinations:** The LLM bases its answer on real, retrieved documents instead of guessing from memory.
 - **Up-to-Date & Private Knowledge:** Organizations can update documents in the vector database anytime without paying to retrain the LLM, and the model can answer questions about internal company data safely.
 
-### 5. What is Agentive AI? Compare Agentive AI with traditional Chatbot AI. *[BUET Msc 03.10.2026 compact it 1465 (ET: BUET)]*
+## 5. What is Agentive AI? Compare Agentive AI with traditional Chatbot AI. *[BUET Msc 03.10.2026 compact it 1465 (ET: BUET)]*
 
 Answer: `Agentive` (or agentic) AI is an AI system that takes a goal, **plans the steps by itself**, uses tools to carry them out, checks the result, and repeats until the goal is achieved. A traditional chatbot only answers the message in front of it; an agentic system actually does the work.
 
@@ -1682,7 +1682,7 @@ What makes an agent
 
 *A **traditional chatbot** answers the message in front of it and stops. An **agentic AI** has a goal: it perceives, plans a sequence of steps, **uses tools**, observes the result and adapts — looping until the goal is met. The difference is autonomy over several steps rather than a single reply. (Diagram: GeeksforGeeks, "Agents in Artificial Intelligence".)*
 
-### 6. LLM stands for __________. *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1451 (ET: N/A)]*
+## 6. LLM stands for __________. *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1451 (ET: N/A)]*
 
 Answer: **Large Language Model.**
 
@@ -1709,7 +1709,7 @@ How it is built
 Points to note
 - The key limitation to remember: an LLM predicts *likely* text, not *verified truth*. It can therefore state a wrong fact with complete confidence — this is called `hallucination`. RAG and fine-tuning reduce it but do not remove it.
 
-### 7. Imagine a government agency is developing an AI-based citizen service chatbot that can automatically generate responses, summarize documents, and provide policy information to citizens. Explain how Generative AI can be used to power such a system, and how Explainable AI (XAI) techniques can ensure that its responses are transparent, reliable, and accountable. *[Combined Bank Senior Officer (IT) 17.10.2025 compact it 1428 (ET: E-Zone)]*
+## 7. Imagine a government agency is developing an AI-based citizen service chatbot that can automatically generate responses, summarize documents, and provide policy information to citizens. Explain how Generative AI can be used to power such a system, and how Explainable AI (XAI) techniques can ensure that its responses are transparent, reliable, and accountable. *[Combined Bank Senior Officer (IT) 17.10.2025 compact it 1428 (ET: E-Zone)]*
 
 Answer:
 
@@ -1731,7 +1731,7 @@ Answer:
 - Audit log — query, retrieved documents, generated answer and model version are stored for later review.
 - Bias and fairness testing before release, plus a feedback button so wrong answers get reported and corrected.
 
-### 8. b) Briefly discuss "Generative Artificial Intelligence (GAI)" & "Large Language Models (LLMs)". *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 compact it 1346 (ET: N/A)]*
+## 8. b) Briefly discuss "Generative Artificial Intelligence (GAI)" & "Large Language Models (LLMs)". *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 compact it 1346 (ET: N/A)]*
 
 Answer: `Generative AI` is a type of artificial intelligence that **creates new content** — text, images, music, video or code — by learning patterns from existing data. It uses deep learning and neural networks.
 
@@ -1773,7 +1773,7 @@ Advantages and limitations
 Points to note
 - `RAG` and fine-tuning are the usual ways to reduce hallucination, because they tie the model's answer to retrieved, reliable data instead of letting it invent one.
 
-### 9. What is ChatGPT? Write down the Pros and cons of ChatGPT. *[Combined Bank Senior Officer (IT) 13.10.2023 compact it 521 (ET: MIST)]*
+## 9. What is ChatGPT? Write down the Pros and cons of ChatGPT. *[Combined Bank Senior Officer (IT) 13.10.2023 compact it 521 (ET: MIST)]*
 
 Answer: `ChatGPT` is a conversational AI chatbot developed by `OpenAI`. It is built on the GPT (`Generative Pre-trained Transformer`) family of large language models and replies to questions in natural language.
 
@@ -1803,9 +1803,9 @@ Cons
 Points to note
 - A safe line for an exam: ChatGPT is an excellent **assistant**, not an **authority**. Use it to draft, explain and brainstorm, then check the facts against a reliable source.
 
-## Deep Learning & Neural Networks (ANN, CNN, RNN) (8)
+# Deep Learning & Neural Networks (ANN, CNN, RNN) (8)
 
-### 1. (c) What is activation function in Deep Neural Network? What is the usability of this? *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1353 (ET: N/A)]*
+## 1. (c) What is activation function in Deep Neural Network? What is the usability of this? *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1353 (ET: N/A)]*
 
 Answer: An `activation function` is applied to a neuron's weighted sum of inputs to produce its output. Its job is to introduce `non-linearity`, which is what lets the network learn complex patterns.
 
@@ -1845,7 +1845,7 @@ How to choose
                          which slow convergence
 ```
 
-### 2. What does the axon of neural network do? *[BCC Assistant Programmer 11.11.2023 compact it 546 (ET: N/A)]*
+## 2. What does the axon of neural network do? *[BCC Assistant Programmer 11.11.2023 compact it 546 (ET: N/A)]*
 
 Answer: The `axon` is the **output line of a neuron**. It carries the signal produced by the cell body away from that neuron and delivers it to other neurons.
 
@@ -1891,7 +1891,7 @@ What the parts of a neuron do
 
 *In the biological analogy the **dendrites** receive signals, the cell body sums them, and the **axon** carries the result away to other neurons. In the artificial model the axon corresponds to the **output** of the neuron, fanning out to every neuron in the next layer. (Diagram: GeeksforGeeks, "Perceptron in Machine Learning".)*
 
-### 3. What is Deep learning? *[BARC Data Entry Officer 10.09.2022 compact it 703 (ET: N/A)]*
+## 3. What is Deep learning? *[BARC Data Entry Officer 10.09.2022 compact it 703 (ET: N/A)]*
 
 Answer: `Deep learning` is a subset of machine learning that uses neural networks to learn patterns from large amounts of data, including unstructured data. It loosely imitates the neural networks of the human brain.
 
@@ -1939,7 +1939,7 @@ Deep means many layers
 
 *"Deep" simply means **many hidden layers**. Each layer learns a slightly more abstract representation than the one below — edges, then shapes, then objects — which is why deep networks dominate vision, speech and language. (Diagram: GeeksforGeeks, "Artificial Neural Networks".)*
 
-### 4. Write difference between machine learning and deep learning. *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 compact it 681 (ET: N/A)]*
+## 4. Write difference between machine learning and deep learning. *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 compact it 681 (ET: N/A)]*
 
 Answer: `Deep learning` is a **subset of machine learning** that uses neural networks with several hidden layers, which can learn complex patterns directly from raw data such as images, audio and text. Every deep learning model is a machine learning model, but not the other way round.
 
@@ -1987,7 +1987,7 @@ ML against DL
 
 *The practical difference is **feature engineering**. Classical machine learning needs a human to choose and craft the features; deep learning **learns the features itself** from raw data — at the price of needing far more data and far more computing power. (Diagram: GeeksforGeeks, "AI vs Machine Learning vs Deep Learning".)*
 
-### 5. Draw the single layer of ANN. *[NWPGCL Assistant Engineer (IT) 03.12.2021 compact it 880 (ET: BUET)]*
+## 5. Draw the single layer of ANN. *[NWPGCL Assistant Engineer (IT) 03.12.2021 compact it 880 (ET: BUET)]*
 
 Answer: A single layer ANN, called a `perceptron`, is the simplest neural network. It has only an input layer and an output layer — **no hidden layer**. It makes decisions by combining weighted inputs and applying an activation function, and is mainly used for binary classification.
 
@@ -2053,7 +2053,7 @@ A single layer
 
 *The single-layer network — the **perceptron** — is the whole idea in miniature: multiply each input by its weight, add them with a bias, pass the sum through an activation function. A single layer can only separate linearly separable data, which is precisely why hidden layers were invented. (Diagram: GeeksforGeeks, "Perceptron in Machine Learning".)*
 
-### 6. Write LSTM gates name in AI. *[JGTDSL Assistant Engineer (CSE) 08.10.2021 compact it 858 (ET: N/A)]*
+## 6. Write LSTM gates name in AI. *[JGTDSL Assistant Engineer (CSE) 08.10.2021 compact it 858 (ET: N/A)]*
 
 Answer: `LSTM` (Long Short-Term Memory) has **three gates**: the `forget gate`, the `input gate` and the `output gate`.
 
@@ -2108,7 +2108,7 @@ Simple example — reading *"Rahim went to Dhaka. He bought a book."*
 Points to note
 - A `GRU` is a simpler variant with only **two** gates — reset and update. It trains faster and often performs just as well, which is a common follow-up question.
 
-### 7. What is Artificial Neural Network (ANN)? Difference between deep learning technique and Traditional machine learning technique. *[RAKUB Maintenance Engineer (PO) 05.10.2021 compact it 856 (ET: N/A)]*
+## 7. What is Artificial Neural Network (ANN)? Difference between deep learning technique and Traditional machine learning technique. *[RAKUB Maintenance Engineer (PO) 05.10.2021 compact it 856 (ET: N/A)]*
 
 Answer: An `Artificial Neural Network (ANN)` is a computing model built from interconnected artificial neurons arranged in layers, which learn patterns from training data. ANNs are the basic building blocks of deep learning.
 
@@ -2161,7 +2161,7 @@ The structure of an ANN
 
 *Training is a loop: **forward pass** to get a prediction, measure the error, then **backpropagate** that error and nudge every weight by gradient descent. (Diagram: GeeksforGeeks, "Backpropagation in Neural Network".)*
 
-### 8. What is artificial Neural Network (ANN)? Based on ANN, describe input & hidden layer, weight and activation function. *[ICT Ministry Assistant Programmer 2017 compact it 1237-1238 (ET: N/A)]*
+## 8. What is artificial Neural Network (ANN)? Based on ANN, describe input & hidden layer, weight and activation function. *[ICT Ministry Assistant Programmer 2017 compact it 1237-1238 (ET: N/A)]*
 
 Answer: An `Artificial Neural Network` is a model made of interconnected artificial neurons arranged in layers, which learns patterns from training data by adjusting the weights on its connections.
 
@@ -2211,9 +2211,9 @@ Input, hidden and output
 
 *The **input layer** does no computation — it only passes the features in. Each **hidden** neuron computes a weighted sum of its inputs, adds a bias and applies an activation function. The **output layer** shapes the result: one neuron with sigmoid for binary classification, n neurons with softmax for n classes, one linear neuron for regression. (Diagram: GeeksforGeeks, "Artificial Neural Networks".)*
 
-## Machine Learning Paradigms (Supervised vs Unsupervised) (6)
+# Machine Learning Paradigms (Supervised vs Unsupervised) (6)
 
-### 1. (b) What is the difference between supervised and unsupervised learning? Explain with examples. *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 compact it 887 (ET: N/A)], [SGFL Assistant General Engineer 2021 compact it 936 (ET: BUET)], [DPDC Junior Assistant Manager (JAM) 27.06.2025 compact it 1440 (ET: BUET)]*
+## 1. (b) What is the difference between supervised and unsupervised learning? Explain with examples. *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 compact it 887 (ET: N/A)], [SGFL Assistant General Engineer 2021 compact it 936 (ET: BUET)], [DPDC Junior Assistant Manager (JAM) 27.06.2025 compact it 1440 (ET: BUET)]*
 
 Answer: The difference comes down to one question: **does the training data come with the correct answers attached?** In supervised learning it does; in unsupervised learning it does not. Everything else follows from that.
 
@@ -2260,7 +2260,7 @@ Labelled against unlabelled
 
 *The classic unsupervised example: **k-means** is given only the points and finds the groups itself by alternating "assign each point to the nearest centroid" and "move each centroid to the mean of its points". (Diagram: GeeksforGeeks, "K means Clustering".)*
 
-### 2. (a) Describe the following terms: *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1353 (ET: N/A)]*
+## 2. (a) Describe the following terms: *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1353 (ET: N/A)]*
 * **(i) Supervised learning**
 * **(ii) Unsupervised learning**
 * **(iii) Reinforcement learning**
@@ -2301,7 +2301,7 @@ Answer: These are the three main types of machine learning. They differ in **wha
 Points to note
 - Two further types are worth naming: `semi-supervised learning` uses a small labelled set plus a large unlabelled one, which helps when labelling is costly; `self-supervised learning` makes its own labels from raw data, which is how BERT and GPT are trained.
 
-### 3. a) Define the term "Data Mining". Explain supervised and unsupervised classification with suitable example. *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 compact it 1345 (ET: N/A)]*
+## 3. a) Define the term "Data Mining". Explain supervised and unsupervised classification with suitable example. *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 compact it 1345 (ET: N/A)]*
 
 Answer: **Data Mining**
 
@@ -2347,7 +2347,7 @@ Classification both ways
 
 ***Data mining** is the broader activity of discovering patterns in large datasets; machine learning supplies many of its tools. **Supervised classification** trains on records whose class is already known; **unsupervised classification** (clustering) is given no classes and must invent the groups. (Diagram: GeeksforGeeks, "Types of Machine Learning".)*
 
-### 4. Briefly explain supervised learning, unsupervised learning & reinforcement learning. *[BPSC (Ministry of Food) Network/Website Manager (CSE) 21.05.2025 compact it 1341 (ET: N/A)]*
+## 4. Briefly explain supervised learning, unsupervised learning & reinforcement learning. *[BPSC (Ministry of Food) Network/Website Manager (CSE) 21.05.2025 compact it 1341 (ET: N/A)]*
 
 Answer: The three differ mainly in what the model is given to learn from — labelled data, unlabelled data, or rewards from an environment.
 
@@ -2383,7 +2383,7 @@ The three paradigms
 
 ***Supervised** — the data carries the right answers, so the model learns the mapping input → label (classification, regression). **Unsupervised** — no labels at all, so the model finds structure by itself (clustering, dimensionality reduction). **Reinforcement** — no dataset; an agent acts in an environment and learns from **rewards and penalties**. (Diagram: GeeksforGeeks, "Types of Machine Learning".)*
 
-### 5. Given some features of diabetic patient dataset with some labeled data. From this it can be predict whether this patient is diabetic or not. Is this supervised learning or unsupervised learning problem. Explain in one sentence. *[Bangladesh Submarine Cables PLC (BSCPLC) Assistant Manager (Engineering) 13.12.2024 compact it 433 (ET: BUET)]*
+## 5. Given some features of diabetic patient dataset with some labeled data. From this it can be predict whether this patient is diabetic or not. Is this supervised learning or unsupervised learning problem. Explain in one sentence. *[Bangladesh Submarine Cables PLC (BSCPLC) Assistant Manager (Engineering) 13.12.2024 compact it 433 (ET: BUET)]*
 
 Answer: It is a **supervised learning** problem — the dataset already carries the correct label (diabetic / not diabetic), so the model learns from those labelled examples to predict the class of a new patient.
 
@@ -2413,7 +2413,7 @@ Points to note
 - It would only be `unsupervised` if the dataset had **no** diabetic / not-diabetic column and the task were to discover natural groups among the patients.
 - In a medical problem like this, plain `accuracy` is a misleading score, because the classes are usually imbalanced — far more non-diabetic patients than diabetic ones. `Recall` matters most here, since missing a real diabetic patient is far more harmful than a false alarm.
 
-### 6. What do you mean by machine learning? Name three machine learning application in our daily life? *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 compact it 680 (ET: N/A)]*
+## 6. What do you mean by machine learning? Name three machine learning application in our daily life? *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 compact it 680 (ET: N/A)]*
 
 Answer: `Machine learning` is a branch of Artificial Intelligence in which systems find patterns in data and use them to make predictions or decisions, **without a human coding every rule**. The algorithm is given training data, builds a model from it, and the model then handles new data.
 
@@ -2443,9 +2443,9 @@ What machine learning covers
 
 *Three applications worth naming: **spam filtering** (supervised classification), **customer segmentation** (unsupervised clustering) and **game playing or robot control** (reinforcement learning). (Diagram: GeeksforGeeks, "Types of Machine Learning".)*
 
-## Model Evaluation & Datasets (6)
+# Model Evaluation & Datasets (6)
 
-### 1. An engineering model is deployed to identify critical network hardware failures. Explain why an administrator must optimize for recall instead of precision if the business penalty for a missed failure is catastrophic. *[RAKUB Assistant Network Engineer 05-06-2026]*
+## 1. An engineering model is deployed to identify critical network hardware failures. Explain why an administrator must optimize for recall instead of precision if the business penalty for a missed failure is catastrophic. *[RAKUB Assistant Network Engineer 05-06-2026]*
 
 Answer: The administrator must optimise for `recall`, because recall measures what fraction of the **actual failures** the model catches. Maximising it minimises `False Negatives` — the cases where a real failure is missed.
 
@@ -2491,7 +2491,7 @@ Points to note
 - The same logic applies to medical screening and fire alarms. The **reverse** case is a spam filter, where a False Positive (a real email sent to spam) is worse than letting one spam through, so precision is favoured there.
 - Plain `accuracy` is useless in this problem. If only 10 of 100 devices fail, a model that predicts "no failure" for everything scores 90% accuracy while catching nothing at all. Use `F1` when you need a single balanced number.
 
-### 2. Write down the Role of Validation set in ML. *[National Legal Aid Services Organization Assistant Maintenance Engineer 18.10.2025 compact it 1448 (ET: N/A)]*
+## 2. Write down the Role of Validation set in ML. *[National Legal Aid Services Organization Assistant Maintenance Engineer 18.10.2025 compact it 1448 (ET: N/A)]*
 
 Answer: The `validation set` is a separate part of the data used to guide **design choices** — which hyperparameters to use and which model to pick. It does **not** update the model's weights directly.
 
@@ -2531,7 +2531,7 @@ Where the validation set fits
 
 *The validation set is the early-warning system for overfitting: while training error falls steadily, validation error reaches a minimum and then rises. That turning point is where training should stop. (Diagram: GeeksforGeeks, "Bias-Variance Trade Off".)*
 
-### 3. (b) Given following values: *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1353 (ET: N/A)]*
+## 3. (b) Given following values: *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1353 (ET: N/A)]*
 * **True Positive \text{(TP)} = 560**
 * **True Negative \text{(TN)} = 330**
 * **False Positive \text{(FP)} = 60**
@@ -2616,7 +2616,7 @@ Points to note
 - The `harmonic` mean is used for F1, not the ordinary average, because it punishes an unbalanced pair. A model with precision 1.0 and recall 0.0 would have an ordinary average of 0.5 but an F1 of 0 — which is the honest score.
 - Here precision and recall are close, so F1 sits between them. When they differ a lot, F1 drops towards the smaller one.
 
-### 4. b) How can we validate and check reliability of a machine learning model? *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 compact it 1345 (ET: N/A)]*
+## 4. b) How can we validate and check reliability of a machine learning model? *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 compact it 1345 (ET: N/A)]*
 
 Answer: Validating a model means checking that it works on data it has **never seen**, not on the data it was trained with. A model that scores 99% on its training data has proved nothing.
 
@@ -2657,7 +2657,7 @@ Checking a model honestly
 
 *Validate with a **held-out test set** and **k-fold cross-validation**, then report more than accuracy — **precision, recall, F1** and the **confusion matrix**, because accuracy alone is meaningless on imbalanced data. (Diagram: GeeksforGeeks, "Bias-Variance Trade Off".)*
 
-### 5. You are a designing a machine learning model for a binary classification problem. The model has three features: f1, f2, f3. Derive the objective and loss function for this problem. *[BDCCL Assistant Manager (Cloud) 14.10.2022 compact it 746 (ET: N/A)]*
+## 5. You are a designing a machine learning model for a binary classification problem. The model has three features: f1, f2, f3. Derive the objective and loss function for this problem. *[BDCCL Assistant Manager (Cloud) 14.10.2022 compact it 746 (ET: N/A)]*
 
 Answer: For binary classification with three features, the standard model is logistic regression.
 
@@ -2691,7 +2691,7 @@ Step 7 - how the minimum is reached
 - Gradient descent updates each weight: `wⱼ := wⱼ − α · ∂J/∂wⱼ`
 - The gradient simplifies to `∂J/∂wⱼ = (1/m) · Σ (ŷᵢ − yᵢ)·fⱼᵢ`, where `α` is the learning rate.
 
-### 6. Write down the difference between test set and validation set. *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 compact it 1033 (ET: BUET)]*
+## 6. Write down the difference between test set and validation set. *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 compact it 1033 (ET: BUET)]*
 
 Answer: Both the validation set and the test set are held out of training, but they answer **different questions**. Validation asks *"which settings are best?"*; test asks *"how good is the finished model on data nobody tuned against?"*
 
@@ -2734,9 +2734,9 @@ Why three sets, not two
 
 *The **training set** fits the weights. The **validation set** is used while developing, to choose hyperparameters and decide when to stop — so the model sees it indirectly, again and again. The **test set** is touched **once**, at the very end, to give an honest estimate of performance on unseen data. Tuning on the test set destroys exactly the thing it is there to measure. (Diagram: GeeksforGeeks, "Bias-Variance Trade Off".)*
 
-## Supervised Learning (Decision Trees) (4)
+# Supervised Learning (Decision Trees) (4)
 
-### 1. What is Machine Learning? Mention some real-life applications. *[Combined Bank Officer (IT) 09.05.2026 debug it (ET: N/A)]*
+## 1. What is Machine Learning? Mention some real-life applications. *[Combined Bank Officer (IT) 09.05.2026 debug it (ET: N/A)]*
 
 Answer: `Machine learning` is a branch of AI in which systems find patterns in data and use them to make predictions or decisions, without a human coding every rule. The algorithm is given training data, builds a `model` from it, and that model then handles new, unseen data.
 
@@ -2768,7 +2768,7 @@ Where ML sits
 
 *Machine learning is the part of AI that **learns from data** instead of following rules written by a programmer. Real-life applications: product recommendation, fraud detection, speech recognition, medical diagnosis, credit scoring, machine translation and self-driving cars. (Diagram: GeeksforGeeks, "AI vs Machine Learning vs Deep Learning".)*
 
-### 2. Decisiontree model in Machine Learning. *[National Legal Aid Services Organization Assistant Maintenance Engineer 18.10.2025 compact it 1448 (ET: N/A)]*
+## 2. Decisiontree model in Machine Learning. *[National Legal Aid Services Organization Assistant Maintenance Engineer 18.10.2025 compact it 1448 (ET: N/A)]*
 
 Answer: A decision tree is a supervised learning model shaped like a tree, where each internal node tests one feature, each branch is an outcome of that test, and each leaf gives the final class or value.
 
@@ -2794,7 +2794,7 @@ How the tree is built
 
 *Strengths: it is interpretable, needs no feature scaling and handles both numeric and categorical data. Weakness: a deep tree memorises the training set, so it **overfits** — which is why trees are usually pruned or combined into a **random forest**. (Diagram: GeeksforGeeks, "Decision Tree".)*
 
-### 3. What is machine learning? Differentiate among supervised learning vs unsupervised learning vs reinforcement learning. *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 339 (ET: BIBM)]*
+## 3. What is machine learning? Differentiate among supervised learning vs unsupervised learning vs reinforcement learning. *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 339 (ET: BIBM)]*
 
 Answer: `Machine learning` is the branch of AI in which a system learns patterns from data and improves its performance on a task without being explicitly programmed for every rule.
 
@@ -2838,7 +2838,7 @@ The three families
 
 *A decision tree is the most readable supervised model: each internal node asks about one feature, each branch is an answer, and each leaf is a prediction. (Diagram: GeeksforGeeks, "Decision Tree".)*
 
-### 4. (ক) Decision Tree কী? উদাহরণসহ বর্ণনা করুন। *[17th NTRCA Lecturer (ICT) (CSE): 2023 compact it 605 (ET: N/A)]*
+## 4. (ক) Decision Tree কী? উদাহরণসহ বর্ণনা করুন। *[17th NTRCA Lecturer (ICT) (CSE): 2023 compact it 605 (ET: N/A)]*
 
 Answer: A `decision tree` is a supervised learning method used for both classification and regression. It works like a **flowchart**: each internal node tests an attribute, each branch is an outcome of that test, and each leaf gives the final prediction. Decision trees are valued for being easy to interpret, flexible, and needing very little data preprocessing.
 
@@ -2909,9 +2909,9 @@ Points to note
 
 *প্রতিটি **অভ্যন্তরীণ নোড** একটি বৈশিষ্ট্য নিয়ে প্রশ্ন করে, প্রতিটি **শাখা** সেই প্রশ্নের একটি উত্তর, আর প্রতিটি **পাতা** চূড়ান্ত সিদ্ধান্ত। কোন বৈশিষ্ট্য দিয়ে ভাগ করা হবে তা ঠিক হয় **Information Gain / Entropy** বা **Gini Index** দেখে — যে বৈশিষ্ট্য সবচেয়ে বেশি বিশুদ্ধ ভাগ তৈরি করে, সেটিই আগে বসে। (Diagram: GeeksforGeeks, "Decision Tree".)*
 
-## Advanced Machine Learning & Deep Learning (RL, DL, Federated Learning) (3)
+# Advanced Machine Learning & Deep Learning (RL, DL, Federated Learning) (3)
 
-### 1. Explain the concepts of Reinforcement Learning (RL), Deep Learning (DL), and Federated Learning (FL) in the context of Machine Learning. Briefly describe how each approach differs in its learning mechanism, data usage, and real-world applications. *[Combined Bank Senior Officer (IT) 17.10.2025 compact it 1427 (ET: E-Zone)]*
+## 1. Explain the concepts of Reinforcement Learning (RL), Deep Learning (DL), and Federated Learning (FL) in the context of Machine Learning. Briefly describe how each approach differs in its learning mechanism, data usage, and real-world applications. *[Combined Bank Senior Officer (IT) 17.10.2025 compact it 1427 (ET: E-Zone)]*
 
 Answer:
 
@@ -2937,7 +2937,7 @@ Federated Learning (FL)
 Key difference in one line
 - RL learns from reward, DL learns from large centralised labelled data, and FL learns from distributed data while keeping it private.
 
-### 2. Explain reinforcement learning in the field of Machine Learning? *[BTCL Assistant Manager (Technical) 2023 compact it 593 (ET: BUET)]*
+## 2. Explain reinforcement learning in the field of Machine Learning? *[BTCL Assistant Manager (Technical) 2023 compact it 593 (ET: BUET)]*
 
 Answer: `Reinforcement Learning (RL)` is the type of machine learning in which an `agent` learns a sequence of decisions through **trial and error** by interacting with an `environment`. There is no dataset of correct answers — after each action the agent receives a `reward` (positive feedback) or a penalty, and over time it learns which actions are best.
 
@@ -2996,7 +2996,7 @@ The reinforcement learning loop
 
 *There is no training set. The **agent** observes a **state**, chooses an **action**, and the **environment** returns a **reward** and a new state. Over many episodes the agent learns a **policy** that maximises cumulative reward — balancing **exploration** of new actions against **exploitation** of what already works. (Diagram: GeeksforGeeks, "Reinforcement Learning".)*
 
-### 3. Weak and strong learner ensemble learning in Machine learning. *[GTCL Assistant Engineer (CSE) 2022 compact it 686 (ET: BUET)]*
+## 3. Weak and strong learner ensemble learning in Machine learning. *[GTCL Assistant Engineer (CSE) 2022 compact it 686 (ET: BUET)]*
 
 Answer: `Ensemble learning` combines several machine learning models so that the group performs better than any single model alone. Aggregating predictions from different models reduces errors, handles variance, and produces a more robust result.
 
@@ -3058,9 +3058,9 @@ Weak learners made strong
 
 ***Boosting** trains models **sequentially**, each one concentrating on the mistakes of the last. It attacks **bias** — AdaBoost, Gradient Boosting and XGBoost all work this way. A **weak learner** is any model slightly better than guessing; ensembling turns a crowd of them into a strong one. (Diagram: GeeksforGeeks, "Bagging vs Boosting".)*
 
-## Overfitting, Underfitting & Model Generalization (3)
+# Overfitting, Underfitting & Model Generalization (3)
 
-### 1. Define overfitting in machine learning. Explain the ways of reducing training dataset in prediction model. *[BPDB Assistant Engineer (CSE) 09.10.2026 (ET: N/A)]*
+## 1. Define overfitting in machine learning. Explain the ways of reducing training dataset in prediction model. *[BPDB Assistant Engineer (CSE) 09.10.2026 (ET: N/A)]*
 
 Answer: Overfitting happens when a model learns the training data too well. It memorises the noise and the random details instead of the general pattern, so it gives very high training accuracy but poor accuracy on new (test) data.
 
@@ -3094,7 +3094,7 @@ Fixing it
 
 *Remedies, in rough order of effort: get **more data**, use **cross-validation**, **simplify the model**, add **regularisation** (L1/L2), use **dropout** in neural networks, apply **early stopping**, and **prune** decision trees. (Diagram: GeeksforGeeks, "Underfitting and Overfitting in Machine Learning".)*
 
-### 2. What causes high training accuracy but low testing accuracy in a machine learning model, and what are its reasons and mitigation techniques? *[BUET Msc 03.10.2026 compact it 1465 (ET: BUET)]*
+## 2. What causes high training accuracy but low testing accuracy in a machine learning model, and what are its reasons and mitigation techniques? *[BUET Msc 03.10.2026 compact it 1465 (ET: BUET)]*
 
 Answer: This is `overfitting`. The model has learned the noise and random quirks of the training data along with the real patterns, so it effectively **memorises** the training set. It does very well on data it has already seen and badly on anything new.
 
@@ -3144,7 +3144,7 @@ High train, low test
 
 *Formally it is the **bias-variance trade-off**: underfitting is high bias, overfitting is high variance, and the best model sits at the minimum of total error between them. (Diagram: GeeksforGeeks, "Bias-Variance Trade Off".)*
 
-### 3. In machine learning. What will happen, when a machine is highly trained up a slight trained up? *[BPDB Assistant Engineer (CSE) 10.05.2024 compact it 395 (ET: BUET)]*
+## 3. In machine learning. What will happen, when a machine is highly trained up a slight trained up? *[BPDB Assistant Engineer (CSE) 10.05.2024 compact it 395 (ET: BUET)]*
 
 Answer: Training a model too much causes overfitting, and training it too little causes underfitting. Both give poor results on new, unseen data.
 
@@ -3172,9 +3172,9 @@ What over-training looks like
 
 *Train too long on one dataset and the model stops learning the **pattern** and starts memorising the **noise**. Training accuracy keeps climbing while validation accuracy turns and falls — the classic signature of overfitting. (Diagram: GeeksforGeeks, "Underfitting and Overfitting in Machine Learning".)*
 
-## Search Algorithms (Informed vs Uninformed Search) (2)
+# Search Algorithms (Informed vs Uninformed Search) (2)
 
-### 1. Write down the difference between informed and uninformed search algorithm. *[DPDC Junior Assistant Manager (JAM) 27.06.2025 compact it 1440 (ET: BUET)]*
+## 1. Write down the difference between informed and uninformed search algorithm. *[DPDC Junior Assistant Manager (JAM) 27.06.2025 compact it 1440 (ET: BUET)]*
 
 Answer: The difference is simple: an **informed** search has extra information telling it roughly how close it is to the goal; an **uninformed** search has none and must search blindly.
 
@@ -3219,7 +3219,7 @@ Points to note
 - A heuristic is only an **estimate**, so a badly chosen one can send the search in the wrong direction and make it slower than a blind search.
 - Informed search trades **memory for speed**: it has to keep the heuristic values and a priority queue, which uninformed search does not need.
 
-### 2. How $\alpha$-$\beta$ pruning is better than minimax search in game planning? *[ICT Ministry Assistant Programmer 2017 compact it 1243 (ET: N/A)]*
+## 2. How $\alpha$-$\beta$ pruning is better than minimax search in game planning? *[ICT Ministry Assistant Programmer 2017 compact it 1243 (ET: N/A)]*
 
 Answer: `Minimax` is the standard game-tree search. Two players take turns: the `maximizer` picks the child with the highest value, and the `minimizer` picks the lowest. To find the best move it evaluates **every** node of the tree, which becomes impossibly slow as the depth grows.
 
@@ -3270,9 +3270,9 @@ Points to note
 - How much it saves depends on `move ordering`. If the best moves are examined first, far more branches can be cut. This is why real chess engines spend effort ordering moves before searching.
 - The deeper search it allows is the real benefit: a chess program that can look two or three moves further ahead in the same time plays noticeably better.
 
-## Association Rule Learning (Market Basket Analysis) (1)
+# Association Rule Learning (Market Basket Analysis) (1)
 
-### 1. Which Machine Learning Algorithm is suitable for the case of Market - Basket Analysis? Explain the steps involved. *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1364 (ET: BUET)]*
+## 1. Which Machine Learning Algorithm is suitable for the case of Market - Basket Analysis? Explain the steps involved. *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1364 (ET: BUET)]*
 
 Answer: The Apriori algorithm is used for market basket analysis. It is an unsupervised association rule mining algorithm that finds which items customers buy together. FP-Growth is a faster alternative on very large datasets.
 
@@ -3303,9 +3303,9 @@ The algorithm for market baskets
 
 *The answer is **Apriori** (or its faster successor, FP-Growth). It rests on one observation — the **Apriori property**: if an itemset is frequent then all its subsets are frequent, so any itemset with an infrequent subset can be discarded without counting it. Rules are then scored by **support**, **confidence** and **lift**. (Diagram: GeeksforGeeks, "Apriori Algorithm".)*
 
-## Clustering & Unsupervised Learning (K-Means, Hierarchical) (1)
+# Clustering & Unsupervised Learning (K-Means, Hierarchical) (1)
 
-### 1. Consider the five points: P1 (0.07, 0.83), P2 (0.85, 0.14), P3 (0.66, 0.89), P4 (0.49, 0.64), and P5 (0.80, 0.46). Group first two points considering single-linkage hierarchical clustering technique. *[Milk Vita Assistant Manager (CSE/MIS) 2023 compact it 473 (ET: N/A)]*
+## 1. Consider the five points: P1 (0.07, 0.83), P2 (0.85, 0.14), P3 (0.66, 0.89), P4 (0.49, 0.64), and P5 (0.80, 0.46). Group first two points considering single-linkage hierarchical clustering technique. *[Milk Vita Assistant Manager (CSE/MIS) 2023 compact it 473 (ET: N/A)]*
 
 Answer: In agglomerative hierarchical clustering every point starts as its own cluster, and the two closest clusters are merged first. Single linkage means the distance between two clusters is the shortest distance between any of their members. So the first merge is simply the closest pair of points.
 

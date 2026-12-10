@@ -27,11 +27,11 @@
 
 ---
 
-## Microprocessor Architecture & Functions (38)
+# Microprocessor Architecture & Functions (38)
 
-### Microprocessor vs Microcontroller (6)
+## Microprocessor vs Microcontroller (6)
 
-#### 1. Differentiate between a microprocessor and a microcontroller. *[BUET Msc 03.10.2026 compact it 1465 (ET: BUET)]*
+### 1. Differentiate between a microprocessor and a microcontroller. *[BUET Msc 03.10.2026 compact it 1465 (ET: BUET)]*
 
 Answer: Both contain a CPU, but a **microprocessor is only the CPU**, while a **microcontroller is a whole small computer on one chip**.
 
@@ -70,7 +70,7 @@ Points to note
 - A **Raspberry Pi** uses a microprocessor and boots Linux; an **Arduino** uses a microcontroller and runs one program forever. That pair is the clearest everyday illustration.
 - Modern **SoCs** (System on Chip) blur the line — a phone chip has a powerful CPU *plus* GPU, memory controller and radios on one die.
 
-#### 2. What exactly is a microcontroller? What distinguishes a microprocessor from a microcontroller? Mention the differences between RISC and CISC microprocessors. *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 323 (ET: BIBM)]*
+### 2. What exactly is a microcontroller? What distinguishes a microprocessor from a microcontroller? Mention the differences between RISC and CISC microprocessors. *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 323 (ET: BIBM)]*
 
 Answer: What a microcontroller is
 - A `microcontroller (MCU)` is a complete small computer on a single chip. It contains a CPU, `RAM`, `ROM/Flash`, `I/O ports`, `timers`, `ADC` and serial interfaces, all in one package.
@@ -127,7 +127,7 @@ What is on the chip
 
 *A **microprocessor** is only the CPU: memory, timers and I/O are separate chips on a board around it, which makes the system powerful and expandable. A **microcontroller** puts CPU, RAM, ROM, timers, I/O ports and ADC on **one** chip — less powerful, but cheap, small and low-power, which is why it runs washing machines and not desktops. (Diagram: GeeksforGeeks, "Basic Computer Components".)*
 
-#### 3. (ক) Microprocessor এবং Microcontroller এর মাঝে দুইটি পার্থক্য লিখুন। *[প্রাসঙ্গিক টেকনিক্যাল, বিষয় কোড: ১০৫, মান: ৮০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
+### 3. (ক) Microprocessor এবং Microcontroller এর মাঝে দুইটি পার্থক্য লিখুন। *[প্রাসঙ্গিক টেকনিক্যাল, বিষয় কোড: ১০৫, মান: ৮০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
 
 Answer: (Answered in English, as required for IT topics.) A `microprocessor` contains only the CPU — the ALU, control unit and registers. A `microcontroller` contains the CPU `plus` memory, I/O ports and timers, all on one chip.
 
@@ -175,7 +175,7 @@ Fuller comparison
 
 - The simplest way to say it in an exam: a `microprocessor is the brain and needs a body built around it`; a `microcontroller is brain plus body already on one chip`.
 
-#### 4. Difference between Microprocessor and Microcontroller. *[SPCBL Assistant Maintenance Engineer 20.11.2021 compact it 870 (ET: N/A)]*
+### 4. Difference between Microprocessor and Microcontroller. *[SPCBL Assistant Maintenance Engineer 20.11.2021 compact it 870 (ET: N/A)]*
 
 Answer: A `microprocessor` contains only the CPU — the ALU, control unit and registers. A `microcontroller` contains the CPU together with memory, I/O ports and timers on the same chip.
 
@@ -226,7 +226,7 @@ Separate chips or one chip
 
 *Microprocessor = **CPU alone** (a computer on a board); microcontroller = **a whole computer on a chip**. (Diagram: GeeksforGeeks, "Basic Computer Components".)*
 
-#### 5. Microcontroller এবং Microprocessor এর মধ্যে Hardware Related পার্থক্য গুলো লিখুন। *[NWPGCL Assistant Manager(ICT) 2020 compact it 1041 (ET: DPI)]*
+### 5. Microcontroller এবং Microprocessor এর মধ্যে Hardware Related পার্থক্য গুলো লিখুন। *[NWPGCL Assistant Manager(ICT) 2020 compact it 1041 (ET: DPI)]*
 
 Answer: (Answered in English, as required for IT topics.) The hardware differences all follow from one fact: a `microprocessor` is only a CPU, while a `microcontroller` has the CPU plus memory, I/O and timers on the same chip.
 
@@ -303,7 +303,7 @@ Summary
 
 - One line for the exam: the microprocessor is `a CPU that needs a system built around it`, and the microcontroller is `a whole system already on one chip`.
 
-#### 6. Difference between microprocessor and micro-controller. *[Multiple Ministry Assistant Programmer 2017 compact it 1233 (ET: N/A)]*
+### 6. Difference between microprocessor and micro-controller. *[Multiple Ministry Assistant Programmer 2017 compact it 1233 (ET: N/A)]*
 
 Answer: A `microprocessor` contains only the CPU — the ALU, control unit and registers. A `microcontroller` contains the CPU together with memory, I/O ports and timers on the same chip.
 
@@ -349,9 +349,9 @@ Difference
 
 - The clearest one-line statement: a `microprocessor is the brain alone and needs a body built around it`; a `microcontroller is brain plus body already on a single chip`.
 
-### Registers & Flag Register (6)
+## Registers & Flag Register (6)
 
-#### 1. Flag Register কী? Intel 8086 Microprocessor-এর Control Flag গুলোর কাজ লিখুন। *[DESCO Sub-Assistant Engineer (CSE) 16.09.2022 compact it 697 (ET: DPI)]*
+### 1. Flag Register কী? Intel 8086 Microprocessor-এর Control Flag গুলোর কাজ লিখুন। *[DESCO Sub-Assistant Engineer (CSE) 16.09.2022 compact it 697 (ET: DPI)]*
 
 Answer: (Answered in English, as required for IT topics.) A `flag register` is a special register in which each bit is a single-bit indicator that records something about the result of the last operation, or controls how the processor behaves. Later instructions test these bits to make decisions, which is how conditional jumps and loops work.
 
@@ -421,7 +421,7 @@ Flag Register কোথায় থাকে
 
 *8086-এর Flag Register **১৬ বিটের**, যার ৯টি বিট ব্যবহৃত হয় — ৬টি **status flag** (Carry, Parity, Auxiliary, Zero, Sign, Overflow) এবং ৩টি **control flag** (Trap, Interrupt, Direction)। Control flag-গুলো প্রোগ্রামার নিজে সেট করেন প্রসেসরের আচরণ নিয়ন্ত্রণ করতে। (Diagram: GeeksforGeeks, "Architecture of 8086".)*
 
-#### 2. Explain four type of register. *[Microcredit Regulatory Authority (MRA) Assistant Maintenance Engineer 2022 compact it 719 (ET: N/A)]*
+### 2. Explain four type of register. *[Microcredit Regulatory Authority (MRA) Assistant Maintenance Engineer 2022 compact it 719 (ET: N/A)]*
 
 Answer: A `register` is a very small, very fast storage location inside the CPU, used to hold data, addresses and instructions while they are being processed. Registers are the fastest storage in the whole machine, faster even than cache.
 
@@ -483,7 +483,7 @@ Summary
 
 - Why registers matter to speed: a register access takes about `one clock cycle`, an L1 cache hit about 4, and a main-memory access more than 200. That is why compilers work so hard to keep the values a program uses most often in registers.
 
-#### 3. When does the parity bit occur in the microprocessors? What does it do? *[SGFL Assistant General Engineer 2021 compact it 937 (ET: BUET)]*
+### 3. When does the parity bit occur in the microprocessors? What does it do? *[SGFL Assistant General Engineer 2021 compact it 937 (ET: BUET)]*
 
 Answer: The `parity bit` (PF) is one of the status flags in the flag register. It reports whether the result of the last operation contains an `even` or an `odd` number of 1 bits.
 
@@ -532,7 +532,7 @@ Limitation
 
 - The other status flags for comparison: `ZF` (result is zero), `CF` (carry out of the MSB), `SF` (sign, copies the MSB), `OF` (signed overflow) and `AF` (auxiliary carry, used in BCD arithmetic).
 
-#### 4. ১২. 8086 মাইক্রোপ্রসেসর এর Flag Register কত বিটের? *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 compact it 942 (ET: N/A)]*
+### 4. ১২. 8086 মাইক্রোপ্রসেসর এর Flag Register কত বিটের? *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 compact it 942 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) The flag register of the Intel 8086 is `16 bits` wide.
 
@@ -563,7 +563,7 @@ Control flags — set by the programmer to control the CPU
 - The register is also called the `PSW` (Program Status Word). It is saved on the stack by `PUSHF` and restored by `POPF`, and it is pushed automatically whenever an interrupt occurs, so the flags survive the interrupt service routine.
 - For comparison, the `8085` has an 8-bit flag register with only 5 flags: S, Z, AC, P and CY.
 
-#### 5. What is Register? Write down the name of 5 CPU Register. *[BPSC Assistant Maintenance Engineer (CSE) 2020 compact it 1018 (ET: N/A)]*
+### 5. What is Register? Write down the name of 5 CPU Register. *[BPSC Assistant Maintenance Engineer (CSE) 2020 compact it 1018 (ET: N/A)]*
 
 Answer: A `register` is a very small, very fast storage location inside the CPU, used to hold data, addresses and instructions while they are being processed. A register access takes about one clock cycle, against hundreds for main memory, which is why registers exist at all.
 
@@ -616,7 +616,7 @@ Classification
 
 - Why they matter to performance: register access is roughly `200 times` faster than a main-memory access, which is why a compiler's most important optimisation is keeping the values a program uses most often in registers rather than in memory.
 
-#### 6. In an arithmetic operation the result has even number of 1s and for another operation the result is zero. Now write the the present status of the flag register. *[DESCO Sub-Assistant Engineer (CSE) 2019 compact it 1120-1121 (ET: BUET)]*
+### 6. In an arithmetic operation the result has even number of 1s and for another operation the result is zero. Now write the the present status of the flag register. *[DESCO Sub-Assistant Engineer (CSE) 2019 compact it 1120-1121 (ET: BUET)]*
 
 Answer: The question describes `two separate operations`, so the flags must be read for each. The flag register concerned is the 8085/8086 status set.
 ```
@@ -675,9 +675,9 @@ Points worth stating
 - The carry flag is the one exception that can still be 1 with a zero result: `FFH + 01H = 00H` sets `Z = 1` and `CY = 1` together.
 - These flags are what conditional jumps test — `JZ` (jump if zero), `JNZ`, `JPE` (jump if parity even), `JPO`, `JC`, `JNC` — which is how loops and `if` statements are built in machine code.
 
-### CPU, ALU & Control Unit (5)
+## CPU, ALU & Control Unit (5)
 
-#### 1. ALU কী? এর কার্যপদ্ধতি চিত্রসহ বর্ণনা করুন। *[18th NTRCA Assistant Teacher (ICT) 12.07.2024 compact it 405 (ET: N/A)]*
+### 1. ALU কী? এর কার্যপদ্ধতি চিত্রসহ বর্ণনা করুন। *[18th NTRCA Assistant Teacher (ICT) 12.07.2024 compact it 405 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) The `Arithmetic Logic Unit (ALU)` is the part of the CPU that actually performs all the arithmetic and logical operations. Every calculation a computer makes happens here.
 
@@ -765,7 +765,7 @@ ALU কোথায় বসে
 
 *ALU রেজিস্টার থেকে দুটি অপারেন্ড নেয়, Control Unit-এর নির্দেশ অনুযায়ী যোগ-বিয়োগ বা AND/OR/NOT চালায়, ফলাফল রেজিস্টারে ফেরত পাঠায় এবং **flag register**-এ Zero, Carry, Sign, Overflow-এর মতো অবস্থাসূচক বিট বসিয়ে দেয়। (Diagram: GeeksforGeeks, "Von Neumann Architecture".)*
 
-#### 2. CPU এর অর্থ কি? এর কয়টি অংশ ও কি কি? *[BPSC Computer Operator 2021 compact it 780 (ET: N/A)]*
+### 2. CPU এর অর্থ কি? এর কয়টি অংশ ও কি কি? *[BPSC Computer Operator 2021 compact it 780 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) `CPU` stands for `Central Processing Unit`. It is the part of the computer that carries out the instructions of a program — fetching them from memory, decoding them and executing them. It is called the `brain` of the computer.
 
@@ -840,7 +840,7 @@ CPU-এর ভেতরে কী আছে
 
 *CPU-এর তিনটি অংশ — **ALU** (গাণিতিক ও যৌক্তিক কাজ), **Control Unit** (নির্দেশ ডিকোড করে বাকি সব অংশকে সংকেত দেয়), আর **Register set** (কাজ চলাকালীন সবচেয়ে দ্রুত অস্থায়ী সংরক্ষণ)। (Diagram: GeeksforGeeks, "Von Neumann Architecture".)*
 
-#### 3. Central Processing Unit (CPU) -এর প্রধান কাজ কী? একটি চিত্রের সাহায্যে CPU-এর বিভিন্ন অংশ বর্ণনা করুন? *[41th BCS 2021 compact it 884 (ET: N/A)]*
+### 3. Central Processing Unit (CPU) -এর প্রধান কাজ কী? একটি চিত্রের সাহায্যে CPU-এর বিভিন্ন অংশ বর্ণনা করুন? *[41th BCS 2021 compact it 884 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) Main function of the CPU
 - The `Central Processing Unit` executes the instructions of a program. It repeatedly `fetches` an instruction from memory, `decodes` it, `executes` it and `stores` the result — the instruction cycle.
@@ -942,7 +942,7 @@ CPU-এর কাজের চিত্র
 
 *CPU-এর মূল কাজ **Fetch → Decode → Execute → Store** — মেমরি থেকে নির্দেশ আনা, তার অর্থ বোঝা, কাজটি সম্পাদন করা এবং ফল সংরক্ষণ করা। এই চক্রটিই প্রতি সেকেন্ডে কোটি কোটিবার ঘোরে। (Diagram: GeeksforGeeks, "Von Neumann Architecture".)*
 
-#### 4. Explain the functions of ALU and Control Unit of a Computer. *[Multiple Ministry Assistant Programmer 2017 compact it 1229 (ET: N/A)]*
+### 4. Explain the functions of ALU and Control Unit of a Computer. *[Multiple Ministry Assistant Programmer 2017 compact it 1229 (ET: N/A)]*
 
 Answer: The `ALU` and the `control unit` are the two working parts of the CPU — the ALU does the computing, the control unit decides what is computed and when.
 
@@ -991,7 +991,7 @@ The two units at work
 
 *The **control unit** does not compute anything — it fetches, decodes and issues control signals. The **ALU** computes but decides nothing. Together with the registers they form the processor. (Diagram: GeeksforGeeks, "Von Neumann Architecture".)*
 
-#### 5. a) Describe the central processing parts of a computer with a diagram. *[Ministry of Finance Programmer 2013 compact it 1270 (ET: N/A)]*
+### 5. a) Describe the central processing parts of a computer with a diagram. *[Ministry of Finance Programmer 2013 compact it 1270 (ET: N/A)]*
 
 Answer: The `central processing unit (CPU)` executes the instructions of a program. It has three parts: the `arithmetic logic unit`, the `control unit` and the `registers`.
 
@@ -1093,9 +1093,9 @@ The central processing parts
 
 *Note what the diagram implies: instructions and data share **one** memory and **one** bus, which is why the processor can starve waiting for memory — the von Neumann bottleneck. (Diagram: GeeksforGeeks, "Von Neumann Architecture".)*
 
-### Microprocessor Definition & Functions (4)
+## Microprocessor Definition & Functions (4)
 
-#### 1. ছোট প্রসেসরের (Microprocessor) কাজ এক নজরে এবং কী কী? *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1464 (ET: N/A)]*
+### 1. ছোট প্রসেসরের (Microprocessor) কাজ এক নজরে এবং কী কী? *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1464 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) A `microprocessor` is a single integrated circuit that contains the entire central processing unit of a computer — the ALU, the control unit and the registers. It fetches instructions from memory, decodes them and executes them.
 
@@ -1142,7 +1142,7 @@ Main parts
 - `ALU` does the arithmetic and logic. `Registers` hold data and addresses temporarily — PC, IR, accumulator, MAR, MDR, flags. `Control unit` decodes instructions and issues timing signals.
 - Examples: Intel 8085, 8086, Pentium, Core i7; AMD Ryzen; ARM Cortex.
 
-#### 2. What is Microprocessor? *[BARI Assistant Maintenance Engineer 26.08.2022 compact it 702 (ET: N/A)]*
+### 2. What is Microprocessor? *[BARI Assistant Maintenance Engineer 26.08.2022 compact it 702 (ET: N/A)]*
 
 Answer: A `microprocessor` is a single integrated circuit that contains the complete central processing unit of a computer — the arithmetic logic unit, the control unit and the registers. It fetches instructions from memory, decodes them and executes them, and it is often called the `brain` of the computer.
 
@@ -1190,7 +1190,7 @@ Characteristics that describe a microprocessor
 
 - It is `general purpose`: it runs an operating system and any program loaded into it, which is why RAM, ROM and I/O chips must be added around it. A `microcontroller`, by contrast, has all of those already on the same chip and runs one fixed embedded program.
 
-#### 3. What is Microprocessor? Explain basic component of Microprocessor. *[SPCBL Assistant Maintenance Engineer 20.11.2021 compact it 868-869 (ET: N/A)]*
+### 3. What is Microprocessor? Explain basic component of Microprocessor. *[SPCBL Assistant Maintenance Engineer 20.11.2021 compact it 868-869 (ET: N/A)]*
 
 Answer: A `microprocessor` is a single integrated circuit containing the complete central processing unit of a computer — the arithmetic logic unit, the control unit and the registers. It fetches instructions from memory, decodes them and executes them, and it is often called the brain of the computer.
 
@@ -1282,7 +1282,7 @@ The components inside
 
 *A microprocessor is the whole CPU on one chip: **ALU + control unit + registers**, talking to the outside world through the **address bus** (where), the **data bus** (what) and the **control bus** (read or write). (Diagram: GeeksforGeeks, "Von Neumann Architecture".)*
 
-#### 4. Microprocessor কি? এর আবিষ্কারে তথ্য ও যোগাযোগ প্রযুক্তিতে কি ধরনের অগ্রগতি সাধিত হয়েছে ব্যাখ্যা করুন। *[DMLC Assistant Teacher (ICT) 2021 compact it 827 (ET: N/A)]*
+### 4. Microprocessor কি? এর আবিষ্কারে তথ্য ও যোগাযোগ প্রযুক্তিতে কি ধরনের অগ্রগতি সাধিত হয়েছে ব্যাখ্যা করুন। *[DMLC Assistant Teacher (ICT) 2021 compact it 827 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) What a microprocessor is
 - A `microprocessor` is a single integrated circuit containing the complete CPU — ALU, control unit and registers — that fetches, decodes and executes instructions.
@@ -1305,9 +1305,9 @@ Cost of the advance
 
 - Summary: the microprocessor turned computing from a rare institutional resource into a cheap component usable anywhere — the PC, the Internet, mobile phones, embedded automation and AI all followed from that one change.
 
-### Bus Architecture (System/Data/USB) (4)
+## Bus Architecture (System/Data/USB) (4)
 
-#### 1. Maximum three word complete this below section: *[Bangladesh Submarine Cables PLC (BSCPLC) Assistant Manager (Engineering) 13.12.2024 compact it 431 (ET: BUET)]*
+### 1. Maximum three word complete this below section: *[Bangladesh Submarine Cables PLC (BSCPLC) Assistant Manager (Engineering) 13.12.2024 compact it 431 (ET: BUET)]*
 
 | Question | Answer |
 |---|---|
@@ -1360,7 +1360,7 @@ Summary
 | (d) System joining hardware and software | Operating System |
 | (e) Board that interfaces the processor and peripherals | Motherboard |
 
-#### 2. (খ) Typical মাইক্রোকম্পিউটারে কী কী বাস থাকে। একটি মাইক্রোপ্রসেসর এর সাথে RAM, ROM এবং I/O এর কানেকশন বাস এর মাধ্যমে দেখাও। *[BPSC Sub-Assistant Engineer (Ministry of Food) 2021 compact it 777 (ET: N/A)]*
+### 2. (খ) Typical মাইক্রোকম্পিউটারে কী কী বাস থাকে। একটি মাইক্রোপ্রসেসর এর সাথে RAM, ROM এবং I/O এর কানেকশন বাস এর মাধ্যমে দেখাও। *[BPSC Sub-Assistant Engineer (Ministry of Food) 2021 compact it 777 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) A `bus` is a set of parallel wires that carries signals between the parts of a computer. A typical microcomputer has `three` system buses.
 
@@ -1444,7 +1444,7 @@ RAM ও I/O-র সঙ্গে প্রসেসরের সংযোগ
 
 *মাইক্রোকম্পিউটারে তিনটি বাস — **Address bus** (কোথায়), **Data bus** (কী), **Control bus** (পড়া না লেখা)। প্রসেসর, RAM ও I/O — সবাই এই একই তিনটি বাসে যুক্ত থাকে। (Diagram: GeeksforGeeks, "Basic Computer Components".)*
 
-#### 3. (ক) System bus কী? বিভিন্ন প্রকার System bus সম্পর্কে সচিত্র আলোচনা করুন। *[16th NTRCA Lecturer (ICT) (CSE): 2019 compact it 1076 (ET: N/A)]*
+### 3. (ক) System bus কী? বিভিন্ন প্রকার System bus সম্পর্কে সচিত্র আলোচনা করুন। *[16th NTRCA Lecturer (ICT) (CSE): 2019 compact it 1076 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) A `system bus` is the set of parallel conducting lines that carries information between the CPU, memory and I/O devices. It is the shared communication path of the whole computer.
 
@@ -1548,7 +1548,7 @@ The three buses
 
 *The system bus has three parts: the **address bus** (unidirectional — says *where*, and its width fixes how much memory can be addressed), the **data bus** (bidirectional — carries *what*, and its width is the processor's word size), and the **control bus** (carries read/write, interrupt and clock signals). (Diagram: GeeksforGeeks, "Basic Computer Components".)*
 
-#### 4. Write down the necessary components of a USB bus with block diagram. *[ICT Ministry Assistant Programmer 2017 compact it 1237 (ET: N/A)]*
+### 4. Write down the necessary components of a USB bus with block diagram. *[ICT Ministry Assistant Programmer 2017 compact it 1237 (ET: N/A)]*
 
 Answer: `USB` (Universal Serial Bus) is a serial interface standard for connecting peripherals to a computer. It provides both `data` and `power` over one cable and supports `hot plugging` and `plug and play`.
 
@@ -1638,9 +1638,9 @@ Speeds
 
 - Why USB replaced the old serial and parallel ports: one standard connector for every device, hot pluggable, self-configuring, supplies power, and up to 127 devices on one bus instead of one device per dedicated port.
 
-### Bit-Width & Speed Comparisons (4)
+## Bit-Width & Speed Comparisons (4)
 
-#### 1. What is a 32-bit microprocessor? Explain its key characteristics. *[BUET Msc 03.10.2026 compact it 1465 (ET: BUET)]*
+### 1. What is a 32-bit microprocessor? Explain its key characteristics. *[BUET Msc 03.10.2026 compact it 1465 (ET: BUET)]*
 
 Answer: A **32-bit microprocessor** is one whose **ALU, registers and data bus are 32 bits wide**, so it processes **32 bits of data in a single operation**. The **Intel 80386** (1985) was the first 32-bit x86 processor.
 
@@ -1684,7 +1684,7 @@ Points to note
 - A 32-bit processor is **faster than a 16-bit one** for large numbers, because a 32-bit addition takes one instruction instead of several.
 - **PAE** (Physical Address Extension) let some 32-bit chips address more than 4 GB of *physical* memory, but a single process was still limited to a 4 GB virtual address space.
 
-#### 2. Discuss the factors that affect the Speed of a CPU. *[Rupali Bank Ltd. Assistant Network Engineer 04.11.2023 compact it 541 (ET: MIST)]*
+### 2. Discuss the factors that affect the Speed of a CPU. *[Rupali Bank Ltd. Assistant Network Engineer 04.11.2023 compact it 541 (ET: MIST)]*
 
 Answer: The `speed` of a CPU is how much work it completes per second — clock frequency alone doesn't decide it; several factors act together: `Real performance = clock speed x IPC x number of cores`.
 
@@ -1702,7 +1702,7 @@ Answer: The `speed` of a CPU is how much work it completes per second — clock 
 
 - Summary: `Speed = clock x IPC x cores`, all bounded by how fast cache/memory can feed the processor.
 
-#### 3. Difference between 32 bit Microprocessor and 64 bit Microprocessor with example. What is the meaning of 2.40GHz Microprocessor? Differentiate among Core Intel i3, i5 and i7 processor. Why do you prefer SSD instead of HD? *[Combined Bank Senior Officer (IT) 13.10.2023 compact it 508 (ET: MIST)]*
+### 3. Difference between 32 bit Microprocessor and 64 bit Microprocessor with example. What is the meaning of 2.40GHz Microprocessor? Differentiate among Core Intel i3, i5 and i7 processor. Why do you prefer SSD instead of HD? *[Combined Bank Senior Officer (IT) 13.10.2023 compact it 508 (ET: MIST)]*
 
 Answer: 32-bit versus 64-bit microprocessor
 - The number refers to the width of the `registers and the data path` — how many bits the CPU handles in one operation — and to the size of the address it can form.
@@ -1756,7 +1756,7 @@ Why SSD is preferred over HDD
 
 - The case for keeping a hard disk: `cost per gigabyte` is still far lower, and capacities are larger, so the usual arrangement is an `SSD for the operating system and applications` and an `HDD for bulk storage and backups`.
 
-#### 4. 8-bit microprocessor and 16-bit microprocessor write the data and address widths? *[PGCB Assistant Engineer (CSE) 30.09.2021 compact it 864 (ET: BUET)]*
+### 4. 8-bit microprocessor and 16-bit microprocessor write the data and address widths? *[PGCB Assistant Engineer (CSE) 30.09.2021 compact it 864 (ET: BUET)]*
 
 Answer: The `data bus width` is how many bits the processor transfers at once. The `address bus width` decides how much memory it can address.
 ```
@@ -1807,9 +1807,9 @@ Wider processors, for completeness
 
 - The point to state clearly: the `data bus` decides how much information moves per transfer, and therefore the speed; the `address bus` decides how much memory the processor can reach, and therefore the capacity. The two are independent — the 8085 has an 8-bit data bus but a 16-bit address bus.
 
-### GPU (3)
+## GPU (3)
 
-#### 1. b) Compare and contrast between CPU and GPU. *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 compact it 1342 (ET: N/A)]*
+### 1. b) Compare and contrast between CPU and GPU. *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 compact it 1342 (ET: N/A)]*
 
 Answer: A `CPU` is a general-purpose processor built to run a few complex tasks quickly, one after another. A `GPU` is built to run thousands of simple, identical tasks at the same time.
 
@@ -1871,7 +1871,7 @@ Why a GPU looks so different
 
 *A **CPU** has a few very capable cores optimised for **latency** — finishing one complicated task quickly. A **GPU** has thousands of simple cores optimised for **throughput** — doing the same simple operation on thousands of data items at once. That is why graphics, matrix maths and deep learning run on GPUs. (Diagram: GeeksforGeeks, "Difference between CPU and GPU".)*
 
-#### 2. GPU stands for __________? *[BARI Assistant Maintenance Engineer 10.05.2024 compact it 1461 (ET: N/A)]*
+### 2. GPU stands for __________? *[BARI Assistant Maintenance Engineer 10.05.2024 compact it 1461 (ET: N/A)]*
 
 Answer: `GPU` stands for `Graphics Processing Unit`.
 
@@ -1897,7 +1897,7 @@ Modern uses beyond graphics
 
 - Manufacturers: `NVIDIA` (GeForce, RTX, Tesla), `AMD` (Radeon), `Intel` (Arc, and the integrated UHD graphics).
 
-#### 3. What is the function of GPU? *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 compact it 676 (ET: N/A)]*
+### 3. What is the function of GPU? *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 compact it 676 (ET: N/A)]*
 
 Answer: A `GPU (Graphics Processing Unit)` is a specialised processor with thousands of small cores, built to perform many simple calculations at the same time.
 
@@ -1941,9 +1941,9 @@ What the many cores are for
 
 *The GPU renders graphics by computing millions of pixels in parallel — and the same parallelism serves video encoding, scientific simulation, cryptocurrency mining and AI training. (Diagram: GeeksforGeeks, "Difference between CPU and GPU".)*
 
-### I/O & Peripheral Interfacing (DMA, PPI, SPI) (3)
+## I/O & Peripheral Interfacing (DMA, PPI, SPI) (3)
 
-#### 1. Explain the necessary steps to communicate through a programmable peripheral interfacing device (8255 Microprocessor). *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 compact it 672 (ET: N/A)]*
+### 1. Explain the necessary steps to communicate through a programmable peripheral interfacing device (8255 Microprocessor). *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 compact it 672 (ET: N/A)]*
 
 Answer: The `8255 PPI` (Programmable Peripheral Interface) gives a microprocessor 24 programmable I/O lines, arranged as three 8-bit ports.
 ```
@@ -2049,7 +2049,7 @@ Operating modes
 
 - Practical point worth stating: the `bit set/reset (BSR) mode` writes to the same control register but with D7 = 0, so it does not change the port directions. It is used for toggling a single control line such as a relay or an LED.
 
-#### 2. (b) What is DMA? Why it is used for high-speed I/O devices? *[BPSC Assistant Maintenance Engineer (ICT) 2020 compact it 1025-1026 (ET: N/A)]*
+### 2. (b) What is DMA? Why it is used for high-speed I/O devices? *[BPSC Assistant Maintenance Engineer (ICT) 2020 compact it 1025-1026 (ET: N/A)]*
 
 Answer: What DMA is
     - `DMA (Direct Memory Access)` lets an I/O device transfer data `directly to/from main memory` without the CPU handling each byte — a separate `DMA controller (DMAC)` takes over the buses and performs the transfer while the CPU does other work.
@@ -2110,7 +2110,7 @@ Answer: What DMA is
 
    *Without DMA every word must pass **through** the CPU, so a disk transfer consumes the processor entirely. With DMA the controller is told source, destination and length, takes the bus, moves the block itself, and raises a single interrupt at the end — leaving the CPU free for the whole transfer. That is why every high-speed device uses it. (Diagram: GeeksforGeeks, "Direct Memory Access (DMA)".)*
 
-#### 3. What is SPI (Serial Peripheral Interface)? What are the advantages over parallel interface? *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 1276 (ET: N/A)]*
+### 3. What is SPI (Serial Peripheral Interface)? What are the advantages over parallel interface? *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 1276 (ET: N/A)]*
 
 Answer: What SPI is
 - `SPI` is a synchronous, full-duplex serial protocol (Motorola) connecting a `master` (usually a microcontroller) to one or more `slave` devices over a short on-board distance, using four wires:
@@ -2165,9 +2165,9 @@ Limitations, for balance
 
 - Compared with `I2C`: SPI is faster and full duplex but needs more pins; I2C needs only 2 wires and addresses up to 127 devices, but is slower and half duplex. SPI is used for SD cards, displays, ADCs and flash memory; I2C for slow sensors and EEPROMs.
 
-### 8086/8088 Architecture (2)
+## 8086/8088 Architecture (2)
 
-#### 1. 8086 microprocessor সম্বলিত একটি ডায়াগ্রাম বা ফিগার হতে ২টি পার্ট এর নাম উল্লেখ কর? *[BTCL Junior Assistant Manager 2022 compact it 640 (ET: BUET)]*
+### 1. 8086 microprocessor সম্বলিত একটি ডায়াগ্রাম বা ফিগার হতে ২টি পার্ট এর নাম উল্লেখ কর? *[BTCL Junior Assistant Manager 2022 compact it 640 (ET: BUET)]*
 
 ![Block diagram of the 8086 microprocessor split into the Execution Unit on the left and the Bus Interface Unit on the right; Part-A marks the general purpose, pointer and index register block, Part-B marks the segment and instruction pointer register block, and Part-C marks the ALU feeding the flags](images/btcl-2022-8086-architecture-part-abc.jpg)
 
@@ -2245,7 +2245,7 @@ Points to note
 - A quick way to tell the two register groups apart: `AX BX CX DX SP BP SI DI` are **general purpose** and live in the EU; `CS DS SS ES IP` are **segment/pointer** registers and live in the BIU.
 - The trapezoid symbol always means an ALU in a CPU block diagram, so `Part-C` can be identified from its shape alone.
 
-#### 2. What are the difference between 8086 and 8088 microprocessors? Mention the flags of 8086 micriprocessor. *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 1273-1275 (ET: N/A)]*
+### 2. What are the difference between 8086 and 8088 microprocessors? Mention the flags of 8086 micriprocessor. *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 1273-1275 (ET: N/A)]*
 
 Answer: Differences between the 8086 and 8088
 
@@ -2301,9 +2301,9 @@ The 8086 block diagram
 
 *8086 and 8088 are the **same internally**; only the external data bus differs — 16 bits on the 8086, 8 bits on the 8088, with a 4-byte queue instead of 6. The flag register is 16 bits wide and holds six status flags and three control flags. (Diagram: GeeksforGeeks, "Architecture of 8086".)*
 
-### Cache Memory (1)
+## Cache Memory (1)
 
-#### 1. (d) What is cache memory? Explain the concepts of cache memory. *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 73-74]]*
+### 1. (d) What is cache memory? Explain the concepts of cache memory. *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 73-74]]*
 (i) Cache hit and (ii) Cache miss.
 
 Answer:
@@ -2328,9 +2328,9 @@ Cache in the hierarchy
 
 *Cache is a small, very fast memory that keeps copies of frequently used main-memory blocks. Levels are numbered by distance from the core: **L1** (smallest and fastest, per core), **L2**, then **L3** (largest, usually shared). (Diagram: GeeksforGeeks, "Cache Memory in Computer Organization".)*
 
-## Memory Hierarchy & Storage (27)
+# Memory Hierarchy & Storage (27)
 
-### 1. The CPU is fast, but the RAM is slow, causing the CPU to wait for memory access and resulting in slow response time. *[ICB Securities Trading Company Limited Assistant Programmer 27.06.2026 debug it (ET: N/A)]*
+## 1. The CPU is fast, but the RAM is slow, causing the CPU to wait for memory access and resulting in slow response time. *[ICB Securities Trading Company Limited Assistant Programmer 27.06.2026 debug it (ET: N/A)]*
 * **a.** To improve response time, should the CPU or RAM be upgraded? Explain.
 * **b.** If the RAM speed is doubled, will the memory latency be reduced by half? Explain.
 
@@ -2351,7 +2351,7 @@ Why the gap is bridged with cache
 
 *The processor-memory speed gap is the central problem of computer architecture. The answer is a **small, fast cache** holding the data most recently and most frequently used — which works only because real programs obey the **principle of locality**. (Diagram: GeeksforGeeks, "Memory Hierarchy Design".)*
 
-### 2. Compare RAM, ROM, cache memory, and secondary storage in terms of speed and usage. *[Combined Bank Officer (IT) 09.05.2026 debug it (ET: N/A)]*
+## 2. Compare RAM, ROM, cache memory, and secondary storage in terms of speed and usage. *[Combined Bank Officer (IT) 09.05.2026 debug it (ET: N/A)]*
 
 Answer: The four form a `memory hierarchy`: as you move away from the CPU, storage gets larger and cheaper but much slower.
 ```
@@ -2390,7 +2390,7 @@ The hierarchy, fastest at the top
 
 *One rule governs the whole pyramid: as you go **down**, memory gets **bigger and cheaper but slower**. Registers are measured in bytes and picoseconds, secondary storage in terabytes and milliseconds. Every level exists only to hide the slowness of the level below it. (Diagram: GeeksforGeeks, "Memory Hierarchy Design".)*
 
-### 3. Difference between SRAM & DRAM also write Differences Cache Memory vs Flash Memory. *[BUET Assistant Programmer 21.06.2025 compact it 1434 (ET: BUET)]*
+## 3. Difference between SRAM & DRAM also write Differences Cache Memory vs Flash Memory. *[BUET Assistant Programmer 21.06.2025 compact it 1434 (ET: BUET)]*
 
 Answer: SRAM versus DRAM
 - `SRAM`: each cell is a 6-transistor flip-flop, holds its value with no refresh needed as long as powered; fast but large/expensive per bit — used for cache and CPU registers.
@@ -2420,7 +2420,7 @@ Cache memory versus Flash memory
 
 - Where each sits in the hierarchy: registers -> cache (SRAM) -> main memory (DRAM) -> SSD (flash) -> hard disk — speed falls and capacity rises at each step, exactly what the hierarchy is designed to do.
 
-### 4. কম্পিউটার স্মৃতি বলতে কী বোঝায়? কম্পিউটারের স্মৃতির শ্রেণিবিভাগ আলোচনা করুন। *[18th NTRCA Assistant Teacher (ICT) 12.07.2024 compact it 405 (ET: N/A)]*
+## 4. কম্পিউটার স্মৃতি বলতে কী বোঝায়? কম্পিউটারের স্মৃতির শ্রেণিবিভাগ আলোচনা করুন। *[18th NTRCA Assistant Teacher (ICT) 12.07.2024 compact it 405 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) Computer memory
 - `Memory` is the part of a computer that `stores` data, instructions and results so that they can be used by the processor. Without it a computer could hold nothing, not even the program it is running.
@@ -2505,7 +2505,7 @@ The hierarchy, drawn
 
 *কম্পিউটারের স্মৃতির দুটি বড় ভাগ — **প্রাইমারি** (RAM, ROM, cache; CPU সরাসরি পড়তে পারে) ও **সেকেন্ডারি** (HDD, SSD, optical, flash; স্থায়ী কিন্তু ধীর)। উপরের দিকে গেলে গতি ও দাম বাড়ে, ধারণক্ষমতা কমে। (Diagram: GeeksforGeeks, "Memory Hierarchy Design".)*
 
-### 5. DRAM stands for __________? *[BARI Assistant Maintenance Engineer 10.05.2024 compact it 1461 (ET: N/A)]*
+## 5. DRAM stands for __________? *[BARI Assistant Maintenance Engineer 10.05.2024 compact it 1461 (ET: N/A)]*
 
 Answer: `DRAM` stands for `Dynamic Random Access Memory`.
 
@@ -2534,7 +2534,7 @@ Compared with SRAM
           -> used for MAIN MEMORY
 ```
 
-### 6. What is stand for EEPROM? *[BARI Assistant Maintenance Engineer 10.05.2024 compact it 1462 (ET: N/A)]*
+## 6. What is stand for EEPROM? *[BARI Assistant Maintenance Engineer 10.05.2024 compact it 1462 (ET: N/A)]*
 
 Answer: `EEPROM` stands for `Electrically Erasable Programmable Read Only Memory`.
 
@@ -2570,7 +2570,7 @@ Uses
 
 - `Flash memory` is the descendant that took over the bulk market: it gives up byte-level erasing in exchange for far higher density and lower cost, which is why SSDs, pen drives and memory cards all use flash rather than plain EEPROM.
 
-### 7. What do you mean by memory organization? Write the different between SRAM and DRAM. *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 compact it 558 (ET: BIBM)]*
+## 7. What do you mean by memory organization? Write the different between SRAM and DRAM. *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 compact it 558 (ET: BIBM)]*
 
 Answer: Memory organization
 - `Memory organization` is how the memory of a computer is `structured, addressed and connected` to the processor so that data can be stored and retrieved efficiently.
@@ -2610,7 +2610,7 @@ SRAM versus DRAM
 
 - Both are volatile. The trade is simple: `SRAM buys speed with area, DRAM buys capacity with refresh overhead` — so a computer uses a little SRAM as cache in front of a lot of DRAM.
 
-### 8. What is dual channel RAM? Difference between single In-Line and Dual In-Line Memory Module. *[BITAC Assistant Programmer 27.10.2023 compact it 559 (ET: BUTEX)]*
+## 8. What is dual channel RAM? Difference between single In-Line and Dual In-Line Memory Module. *[BITAC Assistant Programmer 27.10.2023 compact it 559 (ET: BUTEX)]*
 
 Answer: Dual channel RAM
 - `Dual channel` is a memory configuration where the memory controller uses `two independent 64-bit paths` to RAM simultaneously instead of one, doubling theoretical bandwidth (128 bits/transfer).
@@ -2638,7 +2638,7 @@ SIMM vs DIMM
 
 - The laptop version of a DIMM is the `SO-DIMM`. Note: `dual channel` (a motherboard/CPU feature, how many paths exist) and `dual in-line` (a module's physical wiring) are unrelated despite the similar names.
 
-### 9. Differentiate among CPU register, Cache memory, Main memory and Secondary memory. *[Combined Bank Senior Officer (IT) 13.10.2023 compact it 510 (ET: MIST)]*
+## 9. Differentiate among CPU register, Cache memory, Main memory and Secondary memory. *[Combined Bank Senior Officer (IT) 13.10.2023 compact it 510 (ET: MIST)]*
 
 Answer: These four are successive levels of the `memory hierarchy`. Moving away from the CPU, storage becomes larger and cheaper but much slower.
 ```
@@ -2670,7 +2670,7 @@ Where each one sits
 
 *Order by access time: **register (< 1 ns) → cache (1–10 ns) → main memory (~100 ns) → secondary storage (ms)**. Each step down is roughly an order of magnitude slower and an order of magnitude cheaper per bit. (Diagram: GeeksforGeeks, "Memory Hierarchy Design".)*
 
-### 10. Write down the difference between RAM and ROM. *[DESCO Sub-Assistant Engineer 20.05.2023 compact it 581 (ET: DESCO)], [DMLC Assistant Teacher (ICT) 2021 compact it 826 (ET: N/A)]*
+## 10. Write down the difference between RAM and ROM. *[DESCO Sub-Assistant Engineer 20.05.2023 compact it 581 (ET: DESCO)], [DMLC Assistant Teacher (ICT) 2021 compact it 826 (ET: N/A)]*
 
 Answer: `RAM` is the computer's working memory — fast, read/write and volatile. `ROM` holds permanent firmware — non-volatile and normally read only.
 
@@ -2704,7 +2704,7 @@ Difference
 
 - How they work together at start-up: the CPU can execute nothing without instructions, and RAM is empty at power-on. So the processor begins by fetching from `ROM`, which runs the BIOS, tests the hardware, and loads the operating system from disk into `RAM`. From that point the machine runs out of RAM.
 
-### 11. (গ) Primary Memory and Secondary Memory এর উদাহরণসহ তুলনামূলক আলোচনা করুন। *[BPSC Sub-Assistant Maintenance Engineer 13.10.2022 compact it 705 (ET: N/A)]*
+## 11. (গ) Primary Memory and Secondary Memory এর উদাহরণসহ তুলনামূলক আলোচনা করুন। *[BPSC Sub-Assistant Maintenance Engineer 13.10.2022 compact it 705 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) Primary memory
 - The memory the CPU can `address directly`. A program must be loaded here before it can run.
@@ -2754,7 +2754,7 @@ How they work together
 ```
 - The reason for the split is economic: fast memory is expensive, so a computer uses a small amount of it for the work in hand and a large amount of cheap slow storage for everything else.
 
-### 12. What is the difference between Dynamic RAM and Static RAM? *[NPCBL Junior Assistant Manager (ICT) 2022 compact it 642 (ET: BUET)]*
+## 12. What is the difference between Dynamic RAM and Static RAM? *[NPCBL Junior Assistant Manager (ICT) 2022 compact it 642 (ET: BUET)]*
 
 Answer: Both are volatile read/write memories. The difference is the `cell design`, and everything else follows from it.
 
@@ -2805,7 +2805,7 @@ Difference
 - The trade-off in one line: `SRAM buys speed by spending area; DRAM buys capacity by accepting refresh overhead`.
 - That is exactly why a computer uses both — a few megabytes of SRAM as cache sitting in front of many gigabytes of DRAM. The cache hides the DRAM's latency, and the DRAM supplies the capacity the cache cannot.
 
-### 13. Give classification of memory. Differentiate between RAM and ROM. *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 compact it 664 (ET: N/A)]*
+## 13. Give classification of memory. Differentiate between RAM and ROM. *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 compact it 664 (ET: N/A)]*
 
 Answer: Classification of memory
 
@@ -2878,7 +2878,7 @@ The classification
 
 ***RAM** is volatile and read-write — it loses everything at power-off. **ROM** is non-volatile and read-mostly — it keeps the firmware that starts the machine. (Diagram: GeeksforGeeks, "Memory Hierarchy Design".)*
 
-### 14. Write down the difference between SRAM and DRAM. *[Microcredit Regulatory Authority (MRA) Assistant Maintenance Engineer 2022 compact it 718 (ET: N/A)]*
+## 14. Write down the difference between SRAM and DRAM. *[Microcredit Regulatory Authority (MRA) Assistant Maintenance Engineer 2022 compact it 718 (ET: N/A)]*
 
 Answer: Both are volatile read/write memories, and every difference follows from the `cell design`.
 
@@ -2913,7 +2913,7 @@ Difference
 - The trade-off in one line: `SRAM buys speed by spending silicon area; DRAM buys capacity by accepting the cost of refreshing`.
 - Both are used together in every computer — a few megabytes of SRAM cache in front of many gigabytes of DRAM. The cache hides the DRAM's latency; the DRAM supplies the capacity.
 
-### 15. Which of the following is non volatile memory? (a) SRAM (b) DRAM (c) ROM (d) HDD *[BCC Assistant Programmer 12.02.2021 compact it 812 (ET: BUET)]*
+## 15. Which of the following is non volatile memory? (a) SRAM (b) DRAM (c) ROM (d) HDD *[BCC Assistant Programmer 12.02.2021 compact it 812 (ET: BUET)]*
 
 Answer: The non-volatile options are `(c) ROM` and `(d) HDD`.
 
@@ -2953,7 +2953,7 @@ Volatile and non-volatile at a glance
 
 - Why it matters at start-up: RAM is empty when the machine is switched on, so the CPU must begin executing from `non-volatile` ROM. The BIOS there tests the hardware and loads the operating system from the disk into RAM.
 
-### 16. (ক) Data transfer rate এর ভিত্তিতে নিম্নোক্ত memory/storage device গুলোকে বেশী থেকে কম ক্রমানুসারে সাজান। (i) Flash drive (ii) SSD (iii) Cache memory (iv) DVD (v) RAM (vi) Magnetic HD *[BPSC Assistant Programmer (ICT Ministry) 2021 compact it 767 (ET: N/A)]*
+## 16. (ক) Data transfer rate এর ভিত্তিতে নিম্নোক্ত memory/storage device গুলোকে বেশী থেকে কম ক্রমানুসারে সাজান। (i) Flash drive (ii) SSD (iii) Cache memory (iv) DVD (v) RAM (vi) Magnetic HD *[BPSC Assistant Programmer (ICT Ministry) 2021 compact it 767 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) Arranged from the `highest` data transfer rate to the `lowest`:
 ```
@@ -2986,7 +2986,7 @@ Why the order comes out this way
 
 - Two related points worth stating. First, `random access` widens the gap far more than sequential transfer does — an SSD is roughly 100 times faster than a hard disk at random reads but only 3-5 times faster sequentially. Second, this order is exactly the `memory hierarchy`: speed falls and capacity rises as you move away from the CPU.
 
-### 17. (b) Here are given 4 types of different memory. Which memory is the faster? Write in sequence order in the following figure: Register, Hard disk, Cache, RAM. *[BITAC Assistant Maintenance Engineer (ICT) 2021 compact it 821 (ET: BUET)]*
+## 17. (b) Here are given 4 types of different memory. Which memory is the faster? Write in sequence order in the following figure: Register, Hard disk, Cache, RAM. *[BITAC Assistant Maintenance Engineer (ICT) 2021 compact it 821 (ET: BUET)]*
 
 Answer: In order from `fastest` to `slowest`:
 ```
@@ -3034,7 +3034,7 @@ The size of the gap, put in human terms
 
 - Why the hierarchy works at all: the `principle of locality`. A program reuses the same instructions and data repeatedly (`temporal locality`) and reads neighbouring addresses (`spatial locality`), so a small fast level satisfies most requests and the slow levels are reached only occasionally.
 
-### 18. RAM and ROM difference লিখ? *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 944 (ET: N/A)]*
+## 18. RAM and ROM difference লিখ? *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 944 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) `RAM` is the computer's working memory — fast, read/write and volatile. `ROM` holds permanent firmware — non-volatile and normally read only.
 
@@ -3068,7 +3068,7 @@ Difference
 
 - How they cooperate at start-up: RAM is empty at power-on, so the CPU begins fetching from `ROM`. The BIOS there tests the hardware and loads the operating system from disk into `RAM`, after which the machine runs out of RAM.
 
-### 19. (a) Write the difference between: (i) RAM and ROM (ii) Open source software and Proproetary software. *[BPSC Assistant Maintenance Engineer (ICT) 2020 compact it 1023-1024 (ET: N/A)]*
+## 19. (a) Write the difference between: (i) RAM and ROM (ii) Open source software and Proproetary software. *[BPSC Assistant Maintenance Engineer (ICT) 2020 compact it 1023-1024 (ET: N/A)]*
 
 Answer: (i) RAM and ROM
 
@@ -3110,7 +3110,7 @@ Answer: (i) RAM and ROM
 
 - Practical trade: open source gives `control and low cost` but requires in-house skill; proprietary gives `support and accountability` but costs money and creates dependence on the vendor. Many organisations, including government offices, mix the two — Linux servers running proprietary application software.
 
-### 20. (b) Outline the functions performed by memory. List some factors upon which memory can be classified. *[BPSC Assistant Maintenance Engineer (ICT) 2020 compact it 1024 (ET: N/A)]*
+## 20. (b) Outline the functions performed by memory. List some factors upon which memory can be classified. *[BPSC Assistant Maintenance Engineer (ICT) 2020 compact it 1024 (ET: N/A)]*
 
 Answer: Functions performed by memory
     - `Store the program` currently being executed, so the CPU can fetch its instructions.
@@ -3177,7 +3177,7 @@ Answer: Functions performed by memory
 
    - The classification matters because it explains the `hierarchy`: fast memory is expensive and small, slow memory is cheap and large, so a computer uses a little of each and relies on the `principle of locality` to make the arrangement work.
 
-### 21. (c) Given below the list of some memory devices. Identify which are semi-conductor, optical and magnetic memory. CD, RAM, Floppy Disk, Hard Disk, ROM, DVD. *[BPSC Assistant Maintenance Engineer (ICT) 2020 compact it 1024 (ET: N/A)]*
+## 21. (c) Given below the list of some memory devices. Identify which are semi-conductor, optical and magnetic memory. CD, RAM, Floppy Disk, Hard Disk, ROM, DVD. *[BPSC Assistant Maintenance Engineer (ICT) 2020 compact it 1024 (ET: N/A)]*
 
 Answer: The six devices classified by the technology that stores the data.
 
@@ -3231,7 +3231,7 @@ Capacity and speed, for comparison
 
 - The trend to note: semiconductor storage has been steadily replacing both of the others. `SSDs` (semiconductor) have displaced hard disks in laptops, and `pen drives` and cloud storage have displaced CDs and DVDs entirely.
 
-### 22. How Maximum size of memory (RAM) is needed that can be addressed by 32-bit system. *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 compact it 1031 (ET: BUET)]*
+## 22. How Maximum size of memory (RAM) is needed that can be addressed by 32-bit system. *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 compact it 1031 (ET: BUET)]*
 
 Answer: The amount of memory a processor can address is set by the width of its `address bus`.
 ```
@@ -3285,7 +3285,7 @@ Other bus widths, for comparison
 
 - The distinction to state clearly: the `data bus` decides how many bits move per transfer and therefore the speed; the `address bus` decides how much memory can be reached and therefore the capacity. The two are independent.
 
-### 23. What is access time and transfer time? *[Bangladesh Television Assistant Programmer 2019 compact it 1066 (ET: N/A)]*
+## 23. What is access time and transfer time? *[Bangladesh Television Assistant Programmer 2019 compact it 1066 (ET: N/A)]*
 
 Answer: Both describe how long a memory or storage operation takes, but they measure different parts of it.
 
@@ -3346,7 +3346,7 @@ Comparison
 
 - Why the distinction matters in practice: for `many small random reads` — which is what an operating system does most — `access time` decides performance, and this is exactly where an SSD beats a hard disk by a factor of about a hundred. For `one large sequential read` the transfer rate matters more, and there the gap narrows to three or four times.
 
-### 24. (ক) Memory address register and Memory buffer register কী? Primary memory and Secondary memory-এর মধ্যে পার্থক্য লিখুন। *[16th NTRCA Lecturer (ICT) (CSE): 2019 compact it 1069-1070 (ET: N/A)]*
+## 24. (ক) Memory address register and Memory buffer register কী? Primary memory and Secondary memory-এর মধ্যে পার্থক্য লিখুন। *[16th NTRCA Lecturer (ICT) (CSE): 2019 compact it 1069-1070 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) Memory Address Register (MAR)
     - Holds the `address` of the memory location the processor is about to read/write; its contents go directly on the `address bus` (a 32-bit MAR addresses 2^32 = 4 GB), and it is `unidirectional` — the CPU only writes into it.
@@ -3407,7 +3407,7 @@ Answer: (Answered in English, as required for IT topics.) Memory Address Registe
    | Portability | Fixed | Often removable |
    | Examples | RAM, ROM, cache | HDD, SSD, DVD, pen drive |
 
-### 25. (b) Difference between SRAM and DRAM. *[BPSC Assistant Programmer (CSE) 2019 compact it 1134-1136 (ET: N/A)]*
+## 25. (b) Difference between SRAM and DRAM. *[BPSC Assistant Programmer (CSE) 2019 compact it 1134-1136 (ET: N/A)]*
 
 Answer: Both are volatile read/write memories; every difference follows from the `cell design`.
 
@@ -3442,7 +3442,7 @@ Difference
 - The trade in one line: `SRAM buys speed by spending silicon area; DRAM buys capacity by accepting refresh overhead`.
 - Both appear in every computer — a few megabytes of SRAM cache in front of many gigabytes of DRAM. The cache hides the DRAM's latency while the DRAM supplies the capacity.
 
-### 26. Write the Memory faster access time memory in top and lowest access time memory is below from the following memory: [Cache Memory, Register Memory, Main Memory, Magnetic Tapes and Magnetic Disks.] *[NWPGCL Assistant Engineer (CSE) 2019 compact it 1153 (ET: RUET)]*
+## 26. Write the Memory faster access time memory in top and lowest access time memory is below from the following memory: [Cache Memory, Register Memory, Main Memory, Magnetic Tapes and Magnetic Disks.] *[NWPGCL Assistant Engineer (CSE) 2019 compact it 1153 (ET: RUET)]*
 
 Answer: In order from `fastest access time` at the top to `slowest` at the bottom:
 ```
@@ -3498,7 +3498,7 @@ Fastest to slowest
 
 *Register → L1 cache → L2 cache → L3 cache → main memory (RAM) → SSD → HDD → magnetic tape. (Diagram: GeeksforGeeks, "Memory Hierarchy Design".)*
 
-### 27. Difference between ROM and RAM. *[ICT Ministry Assistant Programmer 2017 compact it 1240-1241 (ET: N/A)]*
+## 27. Difference between ROM and RAM. *[ICT Ministry Assistant Programmer 2017 compact it 1240-1241 (ET: N/A)]*
 
 Answer: `ROM` holds permanent firmware — non-volatile and normally read only. `RAM` is the working memory — fast, read/write and volatile.
 
@@ -3532,9 +3532,9 @@ Difference
 
 - How they cooperate at start-up: RAM is empty when the power comes on, so the CPU begins fetching instructions from `ROM`. The BIOS there tests the hardware and loads the operating system from disk into `RAM`, and from that moment the machine runs out of RAM.
 
-## RAID Architecture & Storage (16)
+# RAID Architecture & Storage (16)
 
-### 1. Define RAID. Explain RAID 0, RAID 1, RAID 5, and RAID 10, highlighting their working principles, advantages, and disadvantages. *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
+## 1. Define RAID. Explain RAID 0, RAID 1, RAID 5, and RAID 10, highlighting their working principles, advantages, and disadvantages. *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
 
 Answer: `RAID (Redundant Array of Independent Disks)` is a storage technique that combines multiple physical hard drives or SSDs into a single logical drive. It is used to boost read/write speed, protect against disk failure (fault tolerance), or both.
 
@@ -3563,7 +3563,7 @@ RAID Levels Explained
 | RAID 5 | 3 | $(N-1)/N$ | 1 disk | File servers, balanced workloads |
 | RAID 10 | 4 | 50% | Multiple (1 per pair) | High-traffic banking databases |
 
-### 2. Which RAID level is best and why? *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 compact it 319 (ET: N/A)], [BEPRC Assistant Programmer 08.08.2026 (ET: N/A)]*
+## 2. Which RAID level is best and why? *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 compact it 319 (ET: N/A)], [BEPRC Assistant Programmer 08.08.2026 (ET: N/A)]*
 
 Answer: There is `no single best RAID level` — it depends on whether performance, capacity or safety matters most. For general-purpose server use, `RAID 10` is usually called best, and `RAID 5` the best value.
 
@@ -3591,7 +3591,7 @@ RAID 5 — best balance of capacity and safety
 - In practice: max speed/disposable data -> RAID 0; two disks, need safety -> RAID 1; capacity with tolerable slow writes -> RAID 5; large disks/long rebuilds -> RAID 6; database/write-heavy, budget OK -> RAID 10 (usual answer).
 - Key caveat: `RAID is not a backup` — it protects only against disk failure, not deletion, ransomware, corruption, fire or theft, since all of those get written to every disk at once. A separate off-site backup is still required.
 
-### 3. Striping with parity is done in which level of RAID. *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1452 (ET: N/A)]*
+## 3. Striping with parity is done in which level of RAID. *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1452 (ET: N/A)]*
 
 Answer: Striping with parity is done in `RAID 5`.
 
@@ -3644,7 +3644,7 @@ Where parity lives
 
 *Striping **with** parity is **RAID 5** (one parity block per stripe, rotated) and **RAID 6** (two). RAID 3 and 4 also use parity but keep it on one dedicated disk, which becomes a bottleneck. (Diagram: GeeksforGeeks, "RAID (Redundant Arrays of Independent Disks)".)*
 
-### 4. How to solve drive failure in RAID? *[Bangladesh Oil Gas Mineral Corporation (PetroBangla) Assistant Manager (CSE/IT) 31.06.2024 compact it 1454 (ET: BUET)]*
+## 4. How to solve drive failure in RAID? *[Bangladesh Oil Gas Mineral Corporation (PetroBangla) Assistant Manager (CSE/IT) 31.06.2024 compact it 1454 (ET: BUET)]*
 
 Answer: How a drive failure is handled depends on the RAID level and whether the array is `degraded` or has already lost data.
 
@@ -3666,7 +3666,7 @@ If redundancy is already exhausted (RAID 0 any failure, RAID 1/5 second failure,
 
 Preventing it: configure a hot spare, monitor SMART and replace drives showing reallocated sectors early, prefer RAID 6 over RAID 5 for large-drive arrays, avoid buying all disks from one batch, and keep off-site backups regardless.
 
-### 5. Concept of RAID, Relevance in Database, Uses in Database, is it possible? *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 compact it 319 (ET: N/A)]*
+## 5. Concept of RAID, Relevance in Database, Uses in Database, is it possible? *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 compact it 319 (ET: N/A)]*
 
 Answer: Concept of RAID
 - `RAID` stands for `Redundant Array of Independent Disks`. It combines several physical disks into `one logical drive`, so that the operating system sees a single volume.
@@ -3719,7 +3719,7 @@ Choosing the level
 
 - The essential caveat: `RAID is not a backup`. It protects only against `disk failure`. A dropped table, a ransomware attack, a corrupted page, a fire or a theft is written faithfully to every disk in the array at the same instant. A database still needs full backups, log backups and an off-site copy.
 
-### 6. What is RAID technology? Why it's important Server in data center? *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 compact it 555 (ET: BIBM)]*
+## 6. What is RAID technology? Why it's important Server in data center? *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 compact it 555 (ET: BIBM)]*
 
 Answer: What RAID technology is
 - `RAID` combines several physical disks into one logical drive using three techniques:
@@ -3750,7 +3750,7 @@ Which level a data centre uses
 
 - Caveat that must accompany any RAID answer: `RAID is not a backup` — it protects against disk failure alone. Deletion, ransomware, corruption, fire and theft hit every disk in the array simultaneously, so off-site backups remain essential.
 
-### 7. Explain the purpose of RAID. *[Pubali Bank Limited Hardware Engineer 18.03.2023 compact it 564 (ET: N/A)]*
+## 7. Explain the purpose of RAID. *[Pubali Bank Limited Hardware Engineer 18.03.2023 compact it 564 (ET: N/A)]*
 
 Answer: `RAID` (Redundant Array of Independent Disks) combines several physical disks into one logical drive, to improve `performance`, `fault tolerance` and `capacity` beyond a single disk.
 
@@ -3771,7 +3771,7 @@ Answer: `RAID` (Redundant Array of Independent Disks) combines several physical 
 - Used in database/file/mail servers, virtualisation hosts, NAS/SAN, video editing, every data centre.
 - Caveat: `RAID is not a backup` — it protects only against disk failure; accidental deletion, ransomware, corruption, fire and theft are written faithfully to every disk at once, so a separate off-site backup is still required.
 
-### 8. What do you mean by RAID? Write the difference types of RAID level. *[Ministry of Land Assistant Maintenance Engineer 2023 compact it 595 (ET: N/A)]*
+## 8. What do you mean by RAID? Write the difference types of RAID level. *[Ministry of Land Assistant Maintenance Engineer 2023 compact it 595 (ET: N/A)]*
 
 Answer: What RAID is
 - `RAID` stands for `Redundant Array of Independent Disks`. Several physical disks are combined into `one logical drive`, which the operating system sees as a single volume.
@@ -3866,7 +3866,7 @@ What each level does
 
 ***Level 5** — striping plus distributed parity; **Level 6** adds a second parity block and survives two failures; **Level 10** mirrors striped sets for both speed and safety. (Diagram: GeeksforGeeks, "RAID (Redundant Arrays of Independent Disks)".)*
 
-### 9. What is RAID? *[BKSP Assistant Programmer 03.12.2022 compact it 730 (ET: N/A)]*
+## 9. What is RAID? *[BKSP Assistant Programmer 03.12.2022 compact it 730 (ET: N/A)]*
 
 Answer: `RAID` stands for `Redundant Array of Independent Disks` (originally "Inexpensive" Disks). It is a technique that combines several physical disks into `one logical drive`, which the operating system sees as a single volume.
 
@@ -3912,7 +3912,7 @@ Where it is used
 
 - The essential caveat: `RAID is not a backup`. It protects against `disk failure` only. Accidental deletion, ransomware, corruption, fire and theft are written faithfully to every disk in the array at once, so off-site backups are still required.
 
-### 10. What is RAID? What is the classification of RAIDs? Difference between RAID 1 and RAID 5 using illustration. *[BDCCL Assistant Manager (Cyber Security) 14.10.2022 compact it 755 (ET: N/A)]*
+## 10. What is RAID? What is the classification of RAIDs? Difference between RAID 1 and RAID 5 using illustration. *[BDCCL Assistant Manager (Cyber Security) 14.10.2022 compact it 755 (ET: N/A)]*
 
 Answer: What RAID is
 - `RAID` (Redundant Array of Independent Disks) combines several physical disks into one logical drive, to gain `performance`, `fault tolerance` and `capacity`.
@@ -4008,7 +4008,7 @@ RAID levels compared
 
 ***RAID 5:* safety by parity, at the cost of only one disk — the practical compromise. RAID 1 wins on write speed and rebuild simplicity, RAID 5 on usable capacity. (Diagram: GeeksforGeeks, "RAID (Redundant Arrays of Independent Disks)".)*
 
-### 11. (a) Compare RAID 1 and RAID 5 levels. Which one you prefer? Why? *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 compact it 691 (ET: N/A)]*
+## 11. (a) Compare RAID 1 and RAID 5 levels. Which one you prefer? Why? *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 compact it 691 (ET: N/A)]*
 
 Answer: Comparison of RAID 1 and RAID 5
 
@@ -4057,7 +4057,7 @@ RAID 1 against RAID 5
 
 ***RAID 5* — far better capacity efficiency and good read speed, but every write has to update parity (the "write penalty") and a rebuild is slow and risky on large disks. Choose RAID 1 for small, write-heavy volumes such as a database log; RAID 5 for large, read-heavy storage. (Diagram: GeeksforGeeks, "RAID (Redundant Arrays of Independent Disks)".)*
 
-### 12. Why necessary to use RAID? If you choose a RAID level for an organization with huge data process. Justify your answer? *[RAKUB Maintenance Engineer (PO) 05.10.2021 compact it 854 (ET: N/A)]*
+## 12. Why necessary to use RAID? If you choose a RAID level for an organization with huge data process. Justify your answer? *[RAKUB Maintenance Engineer (PO) 05.10.2021 compact it 854 (ET: N/A)]*
 
 Answer: Why RAID is necessary
     - Disks fail — the only mechanical part left in a server, and the most failure-prone; in a large organisation several fail every month.
@@ -4098,7 +4098,7 @@ Answer: Why RAID is necessary
 
    - Standing caveat: `RAID is not a backup` — it handles disk failure alone. Deletion, ransomware, corruption, fire and theft reach every disk at once, so off-site and immutable backups are still required.
 
-### 13. What is RAID technology? Describe about the advantages of RAID technology. *[BITAC Assistant Maintenance Engineer (ICT) 2021 compact it 820 (ET: BUET)]*
+## 13. What is RAID technology? Describe about the advantages of RAID technology. *[BITAC Assistant Maintenance Engineer (ICT) 2021 compact it 820 (ET: BUET)]*
 
 Answer: What RAID technology is
 - `RAID` combines several physical disks into one logical drive, seen by the OS as a single volume, using three techniques:
@@ -4131,7 +4131,7 @@ Disadvantages, for balance
 
 - Caveat: `RAID is not a backup` — it protects only against disk failure. Deletion, ransomware, corruption, fire or theft hits every disk at once, so off-site backups remain essential.
 
-### 14. Your office need some storage device. Highest capacity 500GB. Two system backup of 30GB. Using RAID 1, Explain how many storage devices will need? *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 compact it 1032 (ET: BUET)]*
+## 14. Your office need some storage device. Highest capacity 500GB. Two system backup of 30GB. Using RAID 1, Explain how many storage devices will need? *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 compact it 1032 (ET: BUET)]*
 
 Answer: In `RAID 1` every block is written to two disks, so the `usable capacity is half` the raw capacity.
 ```
@@ -4199,7 +4199,7 @@ Practical points to add
 - The drives should be of the same model and capacity, but ideally not all from the same production batch, since drives from one batch tend to fail at similar times.
 - And the standing caveat: `RAID 1 is not a backup`. It protects against disk failure only. The two system backups should also be copied to separate `off-site` media, because a fire, a theft or a ransomware attack would destroy both mirrored disks together.
 
-### 15. What is RAID level? Write down of RAID level 0, level 1 and level 5? *[Dutch Bangla Bank Assistant Network/Hardware Engineer 2019 compact it 1159 (ET: BUET)]*
+## 15. What is RAID level? Write down of RAID level 0, level 1 and level 5? *[Dutch Bangla Bank Assistant Network/Hardware Engineer 2019 compact it 1159 (ET: BUET)]*
 
 Answer: What a RAID level is
     - A `RAID level` is a defined way of arranging data across an array's disks — each is a different trade-off between performance, capacity and fault tolerance, built from `striping` (speed), `mirroring` (redundancy) and `parity` (cheaper redundancy).
@@ -4258,7 +4258,7 @@ Answer: What a RAID level is
 
    ***RAID 5 — striping with distributed parity.** Needs at least 3 disks, survives **one** failure, and loses only one disk's worth of capacity to parity. The usual choice for servers. (Diagram: GeeksforGeeks, "RAID (Redundant Arrays of Independent Disks)".)*
 
-### 16. Describe RAID level. *[Dutch Bangla Bank Ltd. Probationary Officer (Software) 2018 compact it 1199 (ET: N/A)]*
+## 16. Describe RAID level. *[Dutch Bangla Bank Ltd. Probationary Officer (Software) 2018 compact it 1199 (ET: N/A)]*
 
 Answer: A `RAID level` defines how data is arranged across the disks of an array. Each level is a different trade-off between `performance`, `capacity` and `fault tolerance`, built from three techniques: `striping`, `mirroring` and `parity`.
 
@@ -4333,9 +4333,9 @@ Summary
 
 - Remember the caveat: `RAID is not a backup`. It survives disk failure alone; deletion, corruption, ransomware and fire reach every disk at once.
 
-## Cache Memory (15)
+# Cache Memory (15)
 
-### 1. A processor has a cache hit ratio of 90%, a cache access time of 5 ns, and a main-memory access time of 80 ns. Calculate the average memory access time, assuming a cache miss requires an additional main-memory access after the cache lookup. *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
+## 1. A processor has a cache hit ratio of 90%, a cache access time of 5 ns, and a main-memory access time of 80 ns. Calculate the average memory access time, assuming a cache miss requires an additional main-memory access after the cache lookup. *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
 
 Answer: The **Average Memory Access Time (AMAT)** is **13 ns**.
 
@@ -4361,7 +4361,7 @@ Step-by-Step Calculation
 Points to note
 - Read the wording carefully: "requires an additional main-memory access *after* the cache lookup" confirms hierarchical access ($T_c + T_m$ on miss), not simultaneous access.
 
-### 2. Explain the difference between a "Compulsory Miss" (Cold Miss) and a "Capacity Miss" in cache memory. [SO IT 25-07-2026]
+## 2. Explain the difference between a "Compulsory Miss" (Cold Miss) and a "Capacity Miss" in cache memory. [SO IT 25-07-2026]
 
 Answer: Cache misses fall into three kinds, the `three C's`: compulsory, capacity and conflict.
 
@@ -4393,7 +4393,7 @@ Conflict miss (for completeness)
 
 - Exam tip: simulate on an infinite fully-associative cache — remaining misses are compulsory; shrink to real size (still fully associative) — extra misses are capacity; apply real associativity — the rest are conflict.
 
-### 3. (d) What is cache memory? Explain the concepts of (i) Cache hit and (ii) Cache miss. *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1352 (ET: N/A)]*
+## 3. (d) What is cache memory? Explain the concepts of (i) Cache hit and (ii) Cache miss. *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1352 (ET: N/A)]*
 
 Answer: What cache memory is
 - `Cache memory` is a small, very fast memory placed between the CPU and main memory. It holds copies of the instructions and data that have been used most recently, so the CPU usually finds what it needs without waiting for RAM.
@@ -4458,7 +4458,7 @@ How cache sits between CPU and RAM
 
 *A **hit** means the word was already in the cache and is returned in a few nanoseconds. A **miss** means it was not, so the block must be fetched from main memory and installed — costing roughly ten times as long. The **hit ratio** is what decides effective memory speed. (Diagram: GeeksforGeeks, "Cache Memory in Computer Organization".)*
 
-### 4. Write advantage and disadvantage of direct mapping and associative mapping between cache memory and main memory. *[BCIC Assistant Programmer 14.02.2025 compact it 1330 (ET: BUET)]*
+## 4. Write advantage and disadvantage of direct mapping and associative mapping between cache memory and main memory. *[BCIC Assistant Programmer 14.02.2025 compact it 1330 (ET: BUET)]*
 
 Answer: The `mapping function` decides where a block of main memory may be placed in the cache — the three schemes are direct, associative and set-associative.
 
@@ -4496,7 +4496,7 @@ Associative mapping (fully associative)
 
 - Practical compromise: `set-associative mapping`, used in almost every real processor — the cache is divided into sets of `k` lines (index picks the set, block goes anywhere within it); k=4 or 8 captures nearly all of full associativity's hit-ratio benefit at a fraction of the hardware cost.
 
-### 5. How many total bits are required for a direct mapped cache with 16KB of data and 4-word blocks? Assuming a 32 bit address? *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 compact it 421 (ET: BIBM)]*
+## 5. How many total bits are required for a direct mapped cache with 16KB of data and 4-word blocks? Assuming a 32 bit address? *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 compact it 421 (ET: BIBM)]*
 
 Answer: Given
 ```
@@ -4573,7 +4573,7 @@ Verification of the overhead
 
 - Points worth noting: a `larger block size` reduces the number of lines and therefore the tag overhead, but it also increases the miss penalty and can waste bandwidth on data that is never used. If the cache were `set associative`, the index would be narrower (it selects a set rather than a line) and the tag correspondingly wider.
 
-### 6. 6.3 Explain the difference between a "Compulsory Miss" (Cold Miss) and a "Capacity Miss" in cache memory. *[Bangladesh Bank Senior Officer (IT), Grade-9 (Job ID-25104) 2024 (ET: N/A)]*
+## 6. 6.3 Explain the difference between a "Compulsory Miss" (Cold Miss) and a "Capacity Miss" in cache memory. *[Bangladesh Bank Senior Officer (IT), Grade-9 (Job ID-25104) 2024 (ET: N/A)]*
 
 Answer: Cache misses fall into the `three C's`: compulsory, capacity and conflict — the first two are asked here.
 
@@ -4605,7 +4605,7 @@ Conflict miss (for completeness)
 
 - How to separate them experimentally: simulate on an infinite fully-associative cache — remaining misses are compulsory; shrink to real size (still fully associative) — extras are capacity; apply real associativity — the rest are conflict.
 
-### 7. Write Concept of cache memory in computer. How its change performance of computer? *[BITAC Assistant Programmer 27.10.2023 compact it 559 (ET: BUTEX)]*
+## 7. Write Concept of cache memory in computer. How its change performance of computer? *[BITAC Assistant Programmer 27.10.2023 compact it 559 (ET: BUTEX)]*
 
 Answer: Concept of cache memory
 - `Cache memory` is a small, very fast memory placed between the CPU and main memory, holding copies of the instructions and data that have been used most recently.
@@ -4680,7 +4680,7 @@ Why cache improves performance
 
 *Average access time = H × Tc + (1 − H) × Tm. With a 90 % hit ratio, a 10 ns cache and a 100 ns memory, the effective time is 0.9 × 10 + 0.1 × 100 = **19 ns** — nearly five times faster than RAM alone, from a cache a thousand times smaller. (Diagram: GeeksforGeeks, "Cache Memory in Computer Organization".)*
 
-### 8. Suppose we have a 16 KB of data in a direct mapped cache with 4 word blocks. Determine the size of the tag, index and offset fields if we are using a 32-bit architecture. *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 439 (ET: BIBM)]*
+## 8. Suppose we have a 16 KB of data in a direct mapped cache with 4 word blocks. Determine the size of the tag, index and offset fields if we are using a 32-bit architecture. *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 439 (ET: BIBM)]*
 
 Answer: Given
 ```
@@ -4763,7 +4763,7 @@ Bits actually stored, as a check
 
 - Points worth noting: only `one comparator` is needed in a direct-mapped cache, which is why it is the fastest and cheapest arrangement. If the cache were `4-way set associative`, the number of sets would be 1024/4 = 256, so the index would shrink to `8 bits` and the tag would grow to `20 bits`.
 
-### 9. What is the use of cache memory? *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 compact it 676 (ET: N/A)]*
+## 9. What is the use of cache memory? *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 compact it 676 (ET: N/A)]*
 
 Answer: `Cache memory` is a small, very fast memory between the CPU and main memory, holding copies of the instructions and data most recently used.
 
@@ -4815,7 +4815,7 @@ What cache is for
 
 *Cache exists to exploit **locality of reference** — programs reuse the same data (temporal locality) and use neighbouring data (spatial locality), so a small recent-and-nearby copy satisfies most requests. (Diagram: GeeksforGeeks, "Cache Memory in Computer Organization".)*
 
-### 10. Assume that for a certain processor, a read request takes 50 nanoseconds on a cache miss and 5 nanoseconds on a cache hit. Suppose while running a program, it was observed that 80% of the processor's read requests result in a cache hit. The average read access time in nanoseconds is ______. *[PGCB Assistant Engineer (CSE) 30.09.2021 compact it 864 (ET: BUET)]*
+## 10. Assume that for a certain processor, a read request takes 50 nanoseconds on a cache miss and 5 nanoseconds on a cache hit. Suppose while running a program, it was observed that 80% of the processor's read requests result in a cache hit. The average read access time in nanoseconds is ______. *[PGCB Assistant Engineer (CSE) 30.09.2021 compact it 864 (ET: BUET)]*
 
 Answer: The average access time is the weighted mean of the hit time and the miss time.
 ```
@@ -4870,7 +4870,7 @@ How sensitive the result is to the hit ratio
 ```
 - An 80 per cent hit ratio is poor by modern standards; real caches reach 95-99 per cent, which is why the arrangement is so effective in practice.
 
-### 11. Some of the factors determine the performance of a computer system. Cache memory is one of them. Why cache memory is one of the factors to determine the performance of a computer system? *[BTRC Assistant Director (Technical) 2021 compact it 807 (ET: IBA)]*
+## 11. Some of the factors determine the performance of a computer system. Cache memory is one of them. Why cache memory is one of the factors to determine the performance of a computer system? *[BTRC Assistant Director (Technical) 2021 compact it 807 (ET: IBA)]*
 
 Answer: Cache memory determines a large part of a computer's performance because the CPU spends most of its time `waiting for memory`, and the cache is what stops that wait.
 
@@ -4900,7 +4900,7 @@ Other benefits
 - Practical evidence: two processors with identical clock and core count can differ 20-30% in real work purely from cache size/organisation — cache-aware code (loop blocking, row-major traversal) often runs several times faster than the same algorithm without regard to locality.
 - Summary: the cache doesn't make the CPU or RAM faster — it decides how often the CPU touches the ~200x-slower level at all, so the hit ratio effectively sets the machine's real speed.
 
-### 12. Cache memory কী কাজে ব্যবহৃত হয়? Compiler and Interpreater -এর মধ্যে পার্থক্য লিখুন। *[41th BCS 2021 compact it 880-881 (ET: N/A)]*
+## 12. Cache memory কী কাজে ব্যবহৃত হয়? Compiler and Interpreater -এর মধ্যে পার্থক্য লিখুন। *[41th BCS 2021 compact it 880-881 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) Uses of cache memory
 - `Cache memory` is a small, very fast SRAM between the CPU and main memory, holding the instructions and data most recently used.
@@ -4943,7 +4943,7 @@ Both translate a high-level program into machine-executable form. The difference
 
 - Many modern languages use `both`. Java compiles to `bytecode`, which the JVM then interprets, and a `JIT (Just-In-Time)` compiler translates the hot parts to native machine code while the program runs — combining the interpreter's portability with the compiler's speed. Python does the same, compiling to `.pyc` bytecode before interpreting it.
 
-### 13. (ii) Cache Memory কী? Computer এর main memory-এর সাথে এর পার্থক্য কী? *[BPSC Assistant Network Engineer 2020 compact it 951-952 (ET: N/A)], [BPSC Assistant Maintenance Engineer (CSE) 2020 compact it 1019 (ET: N/A)]*
+## 13. (ii) Cache Memory কী? Computer এর main memory-এর সাথে এর পার্থক্য কী? *[BPSC Assistant Network Engineer 2020 compact it 951-952 (ET: N/A)], [BPSC Assistant Maintenance Engineer (CSE) 2020 compact it 1019 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) What cache memory is
 - `Cache memory` is a small, very fast memory placed between the CPU and main memory, holding copies of the instructions and data that have been used most recently.
@@ -5000,7 +5000,7 @@ Worked example
 
 *Cache আকারে ছোট (KB–MB) কিন্তু অনেক দ্রুত এবং দামি; Main memory বড় (GB) কিন্তু ধীর ও সস্তা। Cache-এ থাকে কেবল সম্প্রতি ও ঘন ঘন ব্যবহৃত অংশের **অনুলিপি** — মূল তথ্য থাকে RAM-এ। (Diagram: GeeksforGeeks, "Cache Memory in Computer Organization".)*
 
-### 14. If main memory access time is 100ns, cache access time is 50 ns, cache hit rate is 90% then what is the average time to read from memory? *[Bangladesh Bank Assistant Maintenance Engineer 2017 compact it 1228 (ET: N/A)]*
+## 14. If main memory access time is 100ns, cache access time is 50 ns, cache hit rate is 90% then what is the average time to read from memory? *[Bangladesh Bank Assistant Maintenance Engineer 2017 compact it 1228 (ET: N/A)]*
 
 Answer: The average access time is the weighted mean of the time taken on a hit and on a miss.
 
@@ -5070,7 +5070,7 @@ Sensitivity to the hit ratio
 ```
 - As the hit ratio approaches 1, the average approaches the cache's own access time. That is the whole aim of cache design.
 
-### 15. Explain how cache memory is used to increase the processing speed of computer. *[Multiple Ministry Assistant Programmer 2017 compact it 1230-1231 (ET: N/A)]*
+## 15. Explain how cache memory is used to increase the processing speed of computer. *[Multiple Ministry Assistant Programmer 2017 compact it 1230-1231 (ET: N/A)]*
 
 Answer: The cache increases processing speed by making sure the CPU almost never has to wait for main memory.
 
@@ -5152,9 +5152,9 @@ The speed-up mechanism
 
 *Without cache the CPU would idle for most of every memory access. With it, the great majority of accesses are hits and the processor keeps working. (Diagram: GeeksforGeeks, "Cache Memory in Computer Organization".)*
 
-## Secondary Storage (HDD vs SSD) (10)
+# Secondary Storage (HDD vs SSD) (10)
 
-### 1. Storage technology selection directly impacts banking operations. Server A will host the Core Banking Database. Server B will host 10 years of immutable archive data. Compare Hard Disk Drives (HDD) and Solid State Drives (SSD). *[Combined Bank Officer (IT) 09.05.2026 debug it (ET: N/A)]*
+## 1. Storage technology selection directly impacts banking operations. Server A will host the Core Banking Database. Server B will host 10 years of immutable archive data. Compare Hard Disk Drives (HDD) and Solid State Drives (SSD). *[Combined Bank Officer (IT) 09.05.2026 debug it (ET: N/A)]*
 
 Answer: Server A — the Core Banking Database → use `SSD` (NVMe)
 Server B — 10 years of immutable archive → use `HDD`
@@ -5192,7 +5192,7 @@ Server B — 10-year immutable archive: `HDD`
 - Written once and almost never read, so SSD's random-access advantage is worth nothing; cost per TB dominates over hundreds of terabytes, and HDDs cost a third to a sixth as much. An unpowered SSD gradually loses charge and can lose data in a few years, while magnetic media holds state for decades — ideal for an untouched archive. Endurance is irrelevant (written once), and 150-200 MB/s sequential throughput is fine for occasional bulk retrieval.
 - Recommended: high-capacity `nearline HDDs in RAID 6` (double parity, since large-drive rebuilds take hours), with WORM/object-lock for immutability plus tape or cloud cold storage off-site.
 
-### 2. a) Define the term "SSD". Briefly describe the working principle of "SSD". *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 compact it 1342 (ET: N/A)]*
+## 2. a) Define the term "SSD". Briefly describe the working principle of "SSD". *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 compact it 1342 (ET: N/A)]*
 
 Answer: Definition
 - An `SSD (Solid State Drive)` is a storage device that keeps data in `NAND flash memory` instead of on spinning magnetic platters. It has `no moving parts` at all — hence "solid state".
@@ -5272,7 +5272,7 @@ Where SSDs sit
 
 *An SSD stores bits as **trapped charge in NAND flash cells** — no platters, no heads, no seek time. Reading is a matter of sensing a cell; writing must happen in pages, and erasing only in whole blocks, which is why SSDs need **wear levelling** and a controller with a flash translation layer. (Diagram: GeeksforGeeks, "Memory Hierarchy Design".)*
 
-### 3. Write two SSD characteristics? *[BARI Assistant Maintenance Engineer 10.05.2024 compact it 1462 (ET: N/A)]*
+## 3. Write two SSD characteristics? *[BARI Assistant Maintenance Engineer 10.05.2024 compact it 1462 (ET: N/A)]*
 
 Answer: Two characteristics of an SSD
 ```
@@ -5303,7 +5303,7 @@ Further characteristics, if more are wanted
 
 - The one-line version for an exam: an SSD is `non-volatile flash storage with no moving parts, giving microsecond access times and very high random IOPS`.
 
-### 4. (খ) Solid State Drives (SSD) এর কার্যপ্রণালী ও ব্যবহার লিখুন। *[BPSC Sub-Assistant Maintenance Engineer 13.10.2022 compact it 704 (ET: N/A)]*
+## 4. (খ) Solid State Drives (SSD) এর কার্যপ্রণালী ও ব্যবহার লিখুন। *[BPSC Sub-Assistant Maintenance Engineer 13.10.2022 compact it 704 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) Working principle of an SSD
 
@@ -5377,7 +5377,7 @@ Uses of an SSD
 
 - Where an HDD is still preferred: `bulk archives and backups`, because cost per terabyte is three to six times lower and magnetic media retains data for decades without power, whereas an unpowered SSD gradually loses charge.
 
-### 5. How can you define SSD? *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 compact it 676 (ET: N/A)]*
+## 5. How can you define SSD? *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 compact it 676 (ET: N/A)]*
 
 Answer: An `SSD (Solid State Drive)` is a storage device that stores data in `NAND flash memory` chips instead of on spinning magnetic platters. It has `no moving parts`, which is where the name "solid state" comes from.
 
@@ -5421,7 +5421,7 @@ Cell types
 
 - Where it is used: operating system and application drives, database servers, laptops, and anywhere random access dominates. `HDDs` remain the choice for bulk archives, where cost per terabyte matters more than speed.
 
-### 6. Which of the following is the unit of Hard Disk Drive? (a) Megaharz (b) Kiloharz (c) Gigabyte (d) None *[BCC Assistant Programmer 12.02.2021 compact it 812 (ET: BUET)]*
+## 6. Which of the following is the unit of Hard Disk Drive? (a) Megaharz (b) Kiloharz (c) Gigabyte (d) None *[BCC Assistant Programmer 12.02.2021 compact it 812 (ET: BUET)]*
 
 Answer: The answer is `(c) Gigabyte`.
 
@@ -5458,7 +5458,7 @@ Units actually used to describe a hard disk
 
 - One practical point worth knowing: manufacturers advertise capacity in `decimal` units where 1 GB = 1,000,000,000 bytes, while an operating system reports `binary` units where 1 GiB = 1,073,741,824 bytes. That is why a "1 TB" disk shows as about 931 GB in Windows — nothing is missing, the two are simply counting differently.
 
-### 7. In a solid state drive data is sarved to a pool of NAND flash. NAND itself is made up of what are called floating gate transmission. How does floating gate transmission store 0 and 1? *[BTRC Assistant Director (Technical) 2021 compact it 808-809 (ET: IBA)]*
+## 7. In a solid state drive data is sarved to a pool of NAND flash. NAND itself is made up of what are called floating gate transmission. How does floating gate transmission store 0 and 1? *[BTRC Assistant Director (Technical) 2021 compact it 808-809 (ET: IBA)]*
 
 Answer: A `floating-gate transistor` is the storage cell of NAND flash. It is an ordinary MOSFET with a second, completely insulated gate placed between the control gate and the channel.
 
@@ -5531,7 +5531,7 @@ Why the cells wear out
    TLC : ~3,000              QLC : ~1,000
 ```
 
-### 8. Consider a magnetic disk consisting of 16 heads and 400 cylinders. This disk has four 100-cylinder zones with the cylinders in different zones containing 160, 200, 240. and 280 sectors, respectively. Assume that each sector contains 512 bytes, average seek time between adjacent cylinders is 1 msec, and the disk rotates at 7200 RPM. Calculate the (a) disk capacity (b) maximum data transfer rate. *[BPSC Assistant Programmer (Ministry of Health) 2021 compact it 915 (ET: N/A)]*
+## 8. Consider a magnetic disk consisting of 16 heads and 400 cylinders. This disk has four 100-cylinder zones with the cylinders in different zones containing 160, 200, 240. and 280 sectors, respectively. Assume that each sector contains 512 bytes, average seek time between adjacent cylinders is 1 msec, and the disk rotates at 7200 RPM. Calculate the (a) disk capacity (b) maximum data transfer rate. *[BPSC Assistant Programmer (Ministry of Health) 2021 compact it 915 (ET: N/A)]*
 
 Answer: Given
 ```
@@ -5624,7 +5624,7 @@ Other useful figures
    Sector transfer time (zone 4) = 8.333 ms / 280 = 0.0298 ms
 ```
 
-### 9. Consider a disk pack with the following specifications- 16 surfaces, 128 tracks per surface, 256 sectors per track and 512 bytes per sector. Answer the following questions: (a) What is the capacity of disk pack? (b) If the format overhead is 32 bytes per sector, what is the formatted disk space? (c) If the disk is rotating at 3600 rpm, what is the data transfer rate? *[Rupali Bank Limited Assistant Network Engineer (ANE) 2021 compact it 924-925 (ET: CTI)]*
+## 9. Consider a disk pack with the following specifications- 16 surfaces, 128 tracks per surface, 256 sectors per track and 512 bytes per sector. Answer the following questions: (a) What is the capacity of disk pack? (b) If the format overhead is 32 bytes per sector, what is the formatted disk space? (c) If the disk is rotating at 3600 rpm, what is the data transfer rate? *[Rupali Bank Limited Assistant Network Engineer (ANE) 2021 compact it 924-925 (ET: CTI)]*
 
 Answer: Given
 ```
@@ -5718,7 +5718,7 @@ Other useful figures
 ```
 - The formula to remember: `transfer rate = bytes per track x rotations per second`. It follows directly from the fact that one full revolution passes exactly one track under the head.
 
-### 10. (i) Optical disk কীভাবে data Read/Write করে বর্ণনা করুন। *[BPSC Assistant Network Engineer 2020 compact it 951 (ET: N/A)], [BPSC Assistant Maintenance Engineer (CSE) 2020 compact it 1019 (ET: N/A)]*
+## 10. (i) Optical disk কীভাবে data Read/Write করে বর্ণনা করুন। *[BPSC Assistant Network Engineer 2020 compact it 951 (ET: N/A)], [BPSC Assistant Maintenance Engineer (CSE) 2020 compact it 1019 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) An `optical disc` — CD, DVD or Blu-ray — stores data as microscopic marks on a spiral track, and reads them with a `laser beam`. There are no magnetic fields and no contact with the surface.
 
@@ -5802,9 +5802,9 @@ Rotation
 
 - Advantages: cheap to duplicate, removable, immune to magnetic fields, and long-lived if stored properly. Disadvantages: slow (1-22 MB/s), small capacity by modern standards, and easily damaged by scratches — which is why optical media has largely been replaced by pen drives and cloud storage.
 
-## Instruction Pipelining & Hazards (10)
+# Instruction Pipelining & Hazards (10)
 
-### 1. Why do modern processor designs favor a multi-stage pipelined approach over a single-cycle implementation? [SO IT 25-07-2026]
+## 1. Why do modern processor designs favor a multi-stage pipelined approach over a single-cycle implementation? [SO IT 25-07-2026]
 
 Answer: A `single-cycle` implementation completes one whole instruction per clock cycle. A `pipelined` implementation splits the instruction into stages and overlaps consecutive instructions, so one instruction `completes` every cycle even though each takes several cycles to pass through.
 
@@ -5890,7 +5890,7 @@ Why pipelining is faster
 
 *Without a pipeline each instruction must finish before the next begins, so the hardware for four of the five stages is idle at any moment. A pipeline keeps every stage busy on a different instruction, so after the pipeline fills, **one instruction completes per clock cycle** — the ideal speed-up is the number of stages. (Diagram: GeeksforGeeks, "Instruction Pipelining".)*
 
-### 2. Write down the names of different stages of instruction pipelining in a multi-cycle datapath architecture. What is a data-hazard in a pipelined datapath? *[BPSC (Ministry) Network/Website Manager (CSE) 21.05.2025 compact it 1340 (ET: N/A)]*
+## 2. Write down the names of different stages of instruction pipelining in a multi-cycle datapath architecture. What is a data-hazard in a pipelined datapath? *[BPSC (Ministry) Network/Website Manager (CSE) 21.05.2025 compact it 1340 (ET: N/A)]*
 
 Answer: Stages of instruction pipelining
 
@@ -5998,7 +5998,7 @@ The classic five stages
 
 *The five stages are **IF** (instruction fetch), **ID** (decode and read registers), **EX** (execute in the ALU), **MEM** (memory access) and **WB** (write back). Three things spoil the ideal: **structural**, **data** and **control** hazards. (Diagram: GeeksforGeeks, "Instruction Pipelining".)*
 
-### 3. (c) Fill in the gaps RISC or CISC: *[Titas Gas Assistant Engineer (CSE) 24.05.2024 compact it 416 (ET: BUET)]*
+## 3. (c) Fill in the gaps RISC or CISC: *[Titas Gas Assistant Engineer (CSE) 24.05.2024 compact it 416 (ET: BUET)]*
 * (i) Pipelining is less efficient due to instruction complexity and variability ______
 * (ii) Emphasis on hardware simplicity and efficiency ______
 * (iii) Complex decoding due to variable instruction length ______
@@ -6025,7 +6025,7 @@ Answer: (i) Pipelining is less efficient due to instruction complexity and varia
 
 - Practical note: the distinction has blurred — modern x86 decodes CISC instructions into RISC-like micro-ops internally (CISC at the interface, RISC in the core). RISC still wins decisively on power efficiency, which is why every mobile phone uses ARM.
 
-### 4. Difference between mutliprocessor system and multi computer system, Explain Shared memory; discuss the two schemes to maintain cache coherence. What is pipelining? Explain the 4 stages of the pipeline. *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 compact it 299 (ET: BIBM)]*
+## 4. Difference between mutliprocessor system and multi computer system, Explain Shared memory; discuss the two schemes to maintain cache coherence. What is pipelining? Explain the 4 stages of the pipeline. *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 compact it 299 (ET: BIBM)]*
 
 Answer: Multiprocessor versus multicomputer system
 
@@ -6134,7 +6134,7 @@ The four stages
 ```
 - Hazards limit the gain: `structural` (two stages want the same unit), `data` (a result is not ready yet — fixed by forwarding or a stall) and `control` (a branch changes the flow — fixed by branch prediction).
 
-### 5. 6.1 Why do modern processor designs favor a multi-stage pipelined approach over a single-cycle implementation? *[Bangladesh Bank Senior Officer (IT), Grade-9 (Job ID-25104) 2024 (ET: N/A)]*
+## 5. 6.1 Why do modern processor designs favor a multi-stage pipelined approach over a single-cycle implementation? *[Bangladesh Bank Senior Officer (IT), Grade-9 (Job ID-25104) 2024 (ET: N/A)]*
 
 Answer: A `single-cycle` design completes one whole instruction per clock cycle, so the clock period must cover the `slowest` instruction. A `pipelined` design splits the instruction into stages and overlaps consecutive instructions, so the clock period need only cover the `slowest stage`.
 
@@ -6204,7 +6204,7 @@ Costs that must be mentioned
 
 - Summary: single-cycle wastes time on every instruction because the clock must suit the worst case. Pipelining sets the clock by the `slowest stage` and keeps every unit busy, buying a large throughput gain in exchange for hazard-handling logic.
 
-### 6. How computer Architecture is characterized. What are the 5 stages of the DLX pipeline? *[Bangladesh Bank Assistant Maintenance Engineer 2019 compact it 1049-1050 (ET: BUET)]*
+## 6. How computer Architecture is characterized. What are the 5 stages of the DLX pipeline? *[Bangladesh Bank Assistant Maintenance Engineer 2019 compact it 1049-1050 (ET: BUET)]*
 
 Answer: How computer architecture is characterized
 
@@ -6293,7 +6293,7 @@ The DLX pipeline
 
 *DLX uses exactly those five stages — IF, ID, EX, MEM, WB — and it is the textbook model on which almost every RISC pipeline question is based. (Diagram: GeeksforGeeks, "Instruction Pipelining".)*
 
-### 7. “Pentium processor has a superscalar architecture.” Explain the meaning of statement. *[Multiple Ministry Assistant Programmer 2017 compact it 1233 (ET: N/A)]*
+## 7. “Pentium processor has a superscalar architecture.” Explain the meaning of statement. *[Multiple Ministry Assistant Programmer 2017 compact it 1233 (ET: N/A)]*
 
 Answer: A `superscalar` processor can `issue and execute more than one instruction in the same clock cycle`, because it contains several parallel execution units. A plain pipelined processor completes at most one instruction per cycle; a superscalar one completes several.
 
@@ -6351,7 +6351,7 @@ Beyond one instruction per cycle
 
 *A plain pipeline completes **one** instruction per cycle. A **superscalar** processor has several pipelines side by side and issues more than one instruction per cycle — which is what the Pentium introduced with its U and V pipes. (Diagram: GeeksforGeeks, "Instruction Pipelining".)*
 
-### 8. Using pipeline calculate the value of fetch and execution cycle. *[BTCL Assistant Manager (Technical) 2017 compact it 1255 (ET: N/A)], [BTCL Assistant Engineer (CSE) 10.01.2017]*
+## 8. Using pipeline calculate the value of fetch and execution cycle. *[BTCL Assistant Manager (Technical) 2017 compact it 1255 (ET: N/A)], [BTCL Assistant Engineer (CSE) 10.01.2017]*
 
 Answer: The question gives no specific timings, so the standard pipeline formulas are derived and applied to a worked example. The method is what carries the marks.
 
@@ -6449,7 +6449,7 @@ Formulas to remember
 ```
 - Points worth stating: pipelining improves `throughput`, not the latency of any single instruction. The ideal speed-up equals the number of stages, and it is approached only when `n >> k` and there are no hazards. <!-- verify -->
 
-### 9. What is pipelining? Explain execution stages? *[BTCL Assistant Engineer (CSE) 10.01.2017]*
+## 9. What is pipelining? Explain execution stages? *[BTCL Assistant Engineer (CSE) 10.01.2017]*
 
 Answer: `Pipelining` is a technique where a processor splits instruction processing into several small stages and works on a different instruction in each stage at the same time, so a new instruction finishes almost every clock cycle instead of every few cycles.
 
@@ -6507,7 +6507,7 @@ Points to note
 - The clock period is set by the **slowest** stage, so the stages should be made as equal in length as possible.
 - More stages (a `superpipeline`) allow a higher clock speed but make a mispredicted branch more expensive, because more wrongly fetched instructions must be thrown away.
 
-### 10. What is pipelining? What is opcode and operand in machine code? Explain snooping cache. *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 1277 (ET: N/A)]*
+## 10. What is pipelining? What is opcode and operand in machine code? Explain snooping cache. *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 1277 (ET: N/A)]*
 
 Answer: What pipelining is
 - `Pipelining` divides the execution of an instruction into stages, and overlaps consecutive instructions so that a different instruction occupies each stage at the same time. One instruction then `completes` every clock cycle, even though each takes several cycles to pass through.
@@ -6603,9 +6603,9 @@ Pipelining in one picture
 
 *An instruction in machine code splits into an **opcode** (what to do) and **operands** (what to do it to). The pipeline decodes that split in the ID stage. (Diagram: GeeksforGeeks, "Instruction Pipelining".)*
 
-## Assembly Language & Addressing Modes (8)
+# Assembly Language & Addressing Modes (8)
 
-### 1. (a) চয়ন করুন: (i) Propagation delay; (ii) Transmission delay;
+## 1. (a) চয়ন করুন: (i) Propagation delay; (ii) Transmission delay;
 (b) SIMD instruction এর সংক্ষিপ্ত বর্ণনা লিখুন: MOV AX, A334H এবং MOV AX, [A334H] *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1464 (ET: N/A)]*
 
 Answer: (a) Propagation delay and transmission delay
@@ -6696,7 +6696,7 @@ Illustration
 
 - The `square brackets in 8086 assembly always mean "the contents of"`. Forgetting them is one of the most common beginner errors, because the instruction still assembles — it simply loads the wrong thing.
 
-### 2. Explain the difference between direct, immediate, and register addressing modes in the 8086 microprocessor. *[Combined Bank Senior Officer (IT) 17.10.2025 compact it 1424 (ET: E-Zone)]*
+## 2. Explain the difference between direct, immediate, and register addressing modes in the 8086 microprocessor. *[Combined Bank Senior Officer (IT) 17.10.2025 compact it 1424 (ET: E-Zone)]*
 
 Answer: An `addressing mode` is the way an instruction specifies where its operand is. The 8086 has several; three of them are asked here.
 
@@ -6762,7 +6762,7 @@ The other 8086 addressing modes, for completeness
    String            : MOVSB , LODSB           uses SI and DI automatically
 ```
 
-### 3. (খ) নিচের instruction দুটির মাঝে পার্থক্য লিখুন: *[প্রাসঙ্গিক টেকনিক্যাল, বিষয় কোড: ১০৫, মান: ৮০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
+## 3. (খ) নিচের instruction দুটির মাঝে পার্থক্য লিখুন: *[প্রাসঙ্গিক টেকনিক্যাল, বিষয় কোড: ১০৫, মান: ৮০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
 MOV AX, A534H এবং MOV AX, [A534H]
 
 Answer: (Answered in English, as required for IT topics.) The two instructions differ only by the `square brackets`, and that changes the addressing mode completely.
@@ -6820,7 +6820,7 @@ Difference
 - The rule to remember: in 8086 assembly, `square brackets always mean "the contents of"`. Omitting them is a common and dangerous mistake, because the instruction still assembles correctly — it simply loads the wrong thing.
 - The default segment can be overridden if needed: `MOV AX, ES:[A534H]` reads from the extra segment instead of the data segment.
 
-### 4. (b) Explain the operations of the following instructions: (i) ADC (ii) CMP (iii) JBE *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 compact it 691 (ET: N/A)]*
+## 4. (b) Explain the operations of the following instructions: (i) ADC (ii) CMP (iii) JBE *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 compact it 691 (ET: N/A)]*
 
 Answer: (i) ADC — Add with Carry
 ```
@@ -6902,7 +6902,7 @@ Summary
 | `CMP` | Compare | dest - src, result discarded | All arithmetic flags |
 | `JBE` | Jump if Below or Equal | Jump if CF = 1 or ZF = 1 | None |
 
-### 5. Assembly Language Instructions এর ক্ষেত্রে নিম্মোক্ত Instructions গুলোর কাজ লিখুন। ADC, XCHG, POP ও JNZ. *[NWPGCL Assistant Manager(ICT) 2020 compact it 1041 (ET: DPI)]*
+## 5. Assembly Language Instructions এর ক্ষেত্রে নিম্মোক্ত Instructions গুলোর কাজ লিখুন। ADC, XCHG, POP ও JNZ. *[NWPGCL Assistant Manager(ICT) 2020 compact it 1041 (ET: DPI)]*
 
 Answer: (Answered in English, as required for IT topics.) ADC — Add with Carry
 ```
@@ -6985,7 +6985,7 @@ Summary
 | `POP` | Pop from stack | dest = [SP], then SP = SP + 2 | None (except POPF) |
 | `JNZ` | Jump if Not Zero | Jump if ZF = 0 | None |
 
-### 6. Write down four common rules of Assembly language. Write different type of hazard. *[Sonali & Janata Bank Officer (IT/ICT) 2019 compact it 1104 (ET: AUST)]*
+## 6. Write down four common rules of Assembly language. Write different type of hazard. *[Sonali & Janata Bank Officer (IT/ICT) 2019 compact it 1104 (ET: AUST)]*
 
 Answer: Four common rules of assembly language
 
@@ -7086,7 +7086,7 @@ A `hazard` is a situation in which the next instruction cannot execute in the fo
 | Data | A result is not ready yet | Forwarding, stalling, compiler scheduling |
 | Control | The branch outcome is unknown | Branch prediction, delayed branch, flush |
 
-### 7. Describe addressing mode of 8086 microprocessors. *[Bangladesh Bank Assistant Maintenance Engineer 2017 compact it 1225-1226 (ET: N/A)]*
+## 7. Describe addressing mode of 8086 microprocessors. *[Bangladesh Bank Assistant Maintenance Engineer 2017 compact it 1225-1226 (ET: N/A)]*
 
 Answer: An `addressing mode` is the way an instruction specifies where its operand is. The 8086 supports the following modes.
 
@@ -7183,7 +7183,7 @@ Default segment registers
 
 - Why so many modes exist: each maps naturally onto a programming construct — immediate for constants, register indirect for pointers, indexed for arrays, based for record fields, based indexed for two-dimensional arrays. This richness is characteristic of a `CISC` design; RISC machines typically offer only two or three.
 
-### 8. Explain the instructions LDS, PUSHF, TEST and CLD. *[Multiple Ministry Assistant Programmer 2017 compact it 1235 (ET: N/A)]*
+## 8. Explain the instructions LDS, PUSHF, TEST and CLD. *[Multiple Ministry Assistant Programmer 2017 compact it 1235 (ET: N/A)]*
 
 Answer: LDS — Load pointer using DS
 ```
@@ -7268,9 +7268,9 @@ Summary
 | `TEST` | Logical compare | dest AND src, result discarded | SF, ZF, PF set; CF, OF cleared |
 | `CLD` | Clear direction flag | DF <- 0, string ops go forward | DF only |
 
-## CPU Performance & Instruction Cycle (8)
+# CPU Performance & Instruction Cycle (8)
 
-### 1. A processor operates at a clock frequency of 500 MHz. The instruction mix for a benchmark program is given below. (i) Calculate the total CPU execution time. (ii) Calculate the processor performance in Million Instructions Per Second (MIPS). *[BPDB Assistant Engineer (CSE) 09.10.2026 (ET: N/A)]*
+## 1. A processor operates at a clock frequency of 500 MHz. The instruction mix for a benchmark program is given below. (i) Calculate the total CPU execution time. (ii) Calculate the processor performance in Million Instructions Per Second (MIPS). *[BPDB Assistant Engineer (CSE) 09.10.2026 (ET: N/A)]*
 
 | Instruction Class | Instruction Count | Clock Cycles Per Instruction |
 |---|---|---|
@@ -7316,7 +7316,7 @@ Step 3 - (ii) MIPS rating
 ```
 - CPU execution time = 4 microseconds and the processor performance = 250 MIPS.
 
-### 2. Define Amdahl's law. How does it mathematically dictate the absolute maximum performance speedup a system can achieve when adding more cpu cores. *[RAKUB Assistant Network Engineer 05-06-2026]*
+## 2. Define Amdahl's law. How does it mathematically dictate the absolute maximum performance speedup a system can achieve when adding more cpu cores. *[RAKUB Assistant Network Engineer 05-06-2026]*
 
 Answer: Amdahl's Law states that the overall performance speedup of a system gained from using multiple processors is strictly limited by the sequential fraction of the program that cannot be parallelized.
 
@@ -7335,7 +7335,7 @@ Answer: Amdahl's Law states that the overall performance speedup of a system gai
   - The serial part (1 - P) forms an absolute bottleneck. If 10% of a program is serial (1 - P = 0.10), the maximum speedup can never exceed 1 / 0.10 = 10x, regardless of whether 100 or 10,000 cores are added.
   - Adding more cores yields diminishing returns as the serial execution time begins to dominate total runtime.
 
-### 3. There was a CPU cycle math *[PGCB Assistant Engineer (CSE) 17.05.2024 compact it 400 (ET: BUET)]*
+## 3. There was a CPU cycle math *[PGCB Assistant Engineer (CSE) 17.05.2024 compact it 400 (ET: BUET)]*
 
 Answer: The question is `incomplete` — only "There was a CPU cycle math" was recorded, so the figures are unknown. The complete set of CPU performance formulas and worked examples is given below.
 
@@ -7451,7 +7451,7 @@ Worked example 6 — average memory access time
 
 - The three terms of the performance equation are influenced by different things, and a good answer says so: `instruction count` depends on the compiler and the instruction set, `CPI` on the microarchitecture and the memory system, and `clock cycle time` on the circuit technology. Improving any one improves performance, and a real design must attend to all three.
 
-### 4. (খ) Clock cycle কী? একটি মাইক্রো-প্রসেসরের speed 3.5 GHz বলতে কী বোঝায়? *[প্রাসঙ্গিক টেকনিক্যাল, বিষয় কোড: ১০৫, মান: ৮০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
+## 4. (খ) Clock cycle কী? একটি মাইক্রো-প্রসেসরের speed 3.5 GHz বলতে কী বোঝায়? *[প্রাসঙ্গিক টেকনিক্যাল, বিষয় কোড: ১০৫, মান: ৮০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
 
 Answer: (Answered in English, as required for IT topics.) Clock cycle
 - A `clock cycle` is one complete oscillation of the processor's clock signal — one tick of the square wave that synchronises everything inside the CPU.
@@ -7504,7 +7504,7 @@ Worked example
 
 - Summary: `3.5 GHz` states how fast the processor's internal metronome ticks. It sets the upper limit on how quickly work can be done, but the actual speed also depends on `IPC`, the number of cores, the cache and the memory system.
 
-### 5. A program (or a program task) takes 1 billion instructions to execute on a processor running at 2 GHz. Suppose also that 50% of the instructions execute in 3 clock cycles, 30% execute in 4 clock cycles, and 20% execute in 5 clock cycles. What is the execution time for the program or task? *[RAKUB Programmer (PO) 12.10.2021 compact it 847 (ET: N/A)]*
+## 5. A program (or a program task) takes 1 billion instructions to execute on a processor running at 2 GHz. Suppose also that 50% of the instructions execute in 3 clock cycles, 30% execute in 4 clock cycles, and 20% execute in 5 clock cycles. What is the execution time for the program or task? *[RAKUB Programmer (PO) 12.10.2021 compact it 847 (ET: N/A)]*
 
 Answer: The standard CPU performance equation is
 ```
@@ -7592,7 +7592,7 @@ Related figures
 
 - Point worth stating: the three terms of the performance equation are influenced by different things. `Instruction count` depends on the compiler and the ISA, `CPI` on the microarchitecture and the memory system, and `clock cycle time` on the circuit technology. Improving any one of them improves performance, and a real design must attend to all three.
 
-### 6. Operating system math: clock frequency 700MHz. *[RAKUB Programmer (PO) 12.10.2021 compact it 852 (ET: N/A)]*
+## 6. Operating system math: clock frequency 700MHz. *[RAKUB Programmer (PO) 12.10.2021 compact it 852 (ET: N/A)]*
 
 Answer: The question is `incomplete` — only "clock frequency 700 MHz" was recorded, so the rest of the data is unknown. The calculations that a 700 MHz figure is used for are worked below.
 
@@ -7691,7 +7691,7 @@ The formulas to remember
 
 - One point worth stating: `700 MHz sounds slow by modern standards, but MHz alone means little`. A 700 MHz ARM Cortex-A processor in an embedded system may outperform an older 2 GHz chip on the same task, because it completes more instructions per cycle. Real performance is `frequency x IPC x cores`.
 
-### 7. Computer A has 3.2GHz processing speed and it has 2.0 clock speeds in a program and at the same program Computer B has 2.4 GHz processing speed with 1.2 clock speed. Which computer will run faster and how much faster? *[DESCO Assistant Engineer (CSE) 2019 compact it 1118-1119 (ET: BUET)]*
+## 7. Computer A has 3.2GHz processing speed and it has 2.0 clock speeds in a program and at the same program Computer B has 2.4 GHz processing speed with 1.2 clock speed. Which computer will run faster and how much faster? *[DESCO Assistant Engineer (CSE) 2019 compact it 1118-1119 (ET: BUET)]*
 
 Answer: Speed is judged by the `time taken per instruction`, not by clock frequency alone. The performance equation is
 ```
@@ -7752,7 +7752,7 @@ Instruction throughput, another way to state it
 
 - The lesson this question teaches: `clock speed alone does not decide performance`. Computer A has a 33 per cent higher clock but is 25 per cent slower, because its CPI is worse. Real speed is `frequency divided by CPI`, and modern architectures compete mainly on lowering CPI — better pipelines, branch prediction, superscalar issue and larger caches — rather than on raising the clock, which stopped improving significantly after about 2005.
 
-### 8. Write down factor of microprocessor speed? *[BREB Assistant Hardware & Network Engineer 2019 compact it 1124-1125 (ET: BREB)]*
+## 8. Write down factor of microprocessor speed? *[BREB Assistant Hardware & Network Engineer 2019 compact it 1124-1125 (ET: BREB)]*
 
 Answer: Microprocessor speed depends on several factors together, not clock frequency alone: `Performance = Clock frequency x IPC x Number of cores`.
 
@@ -7770,9 +7770,9 @@ Answer: Microprocessor speed depends on several factors together, not clock freq
 
 - Summary: `Speed = clock x IPC x cores`, all bounded by how fast the cache/memory can feed the processor.
 
-## Multi-Core & Multi-Threading (5)
+# Multi-Core & Multi-Threading (5)
 
-### 1. Core vs thread in networking? *[National Legal Aid Services Organization Assistant Maintenance Engineer 18.10.2025 compact it 1450 (ET: N/A)]*
+## 1. Core vs thread in networking? *[National Legal Aid Services Organization Assistant Maintenance Engineer 18.10.2025 compact it 1450 (ET: N/A)]*
 
 Answer: `Core` and `thread` are processor terms rather than networking ones, though the same words appear in networking with different meanings. Both senses are given.
 
@@ -7832,7 +7832,7 @@ Core against thread
 
 ***Core** = a real execution unit that can run instructions. **Thread** = a software stream of execution scheduled onto a core. A 4-core, 8-thread CPU has four real cores, each presenting itself to the OS as two logical processors. (Diagram: GeeksforGeeks, "Thread in Operating System".)*
 
-### 2. Core i5 and i7 Microprocessor এর মধ্যে হার্ডওয়্যারগত মূল পার্থক্য কী? *[DESCO Sub-Assistant Engineer (CSE) 16.09.2022 compact it 698 (ET: DPI)]*
+## 2. Core i5 and i7 Microprocessor এর মধ্যে হার্ডওয়্যারগত মূল পার্থক্য কী? *[DESCO Sub-Assistant Engineer (CSE) 16.09.2022 compact it 698 (ET: DPI)]*
 
 Answer: (Answered in English, as required for IT topics.) The `i5` and `i7` labels denote performance tiers within one generation; the hardware differences are:
 
@@ -7851,7 +7851,7 @@ Answer: (Answered in English, as required for IT topics.) The `i5` and `i7` labe
 - More cores/threads give real parallelism (biggest factor for encoding, compiling, virtualisation); hyper-threading adds ~20-30% by keeping execution units busy during memory stalls; a larger L3 raises the hit ratio (an L3 hit costs ~40 cycles vs ~200 for main memory), and the higher TDP funds the extra cores/clocks but needs better cooling.
 - Two warnings: the tier is `not a generation` — a newer i5 usually beats an older i7, so the generation digits (e.g. `i5-13600K`) matter more than the tier; and exact figures vary by generation, but the principle holds — i7 means more cores, threads, cache and clock, at higher power and price.
 
-### 3. What is Hyper threading? What is the use of it? *[BOF Assistant Programmer 2022 compact it 733 (ET: MIST)]*
+## 3. What is Hyper threading? What is the use of it? *[BOF Assistant Programmer 2022 compact it 733 (ET: MIST)]*
 
 Answer: What hyper-threading is
 - `Hyper-Threading (HTT)` is Intel's implementation of `Simultaneous Multithreading (SMT)`. One physical core presents itself to the OS as `two logical processors`, interleaving two threads at once — only the architectural state (registers, PC) is duplicated; the ALUs, FPU, cache and branch predictor are shared.
@@ -7889,7 +7889,7 @@ Threads inside a process
 
 *A **core** is physical hardware; a **thread** is a stream of instructions. **Hyper-threading** gives one physical core two sets of architectural registers, so when one thread stalls on a memory access the other can use the idle execution units. It is not two cores — typical gain is 20–30 %, not 100 %. (Diagram: GeeksforGeeks, "Thread in Operating System".)*
 
-### 4. Now a day, core i3, i5, i7 and i9 CPUs are aavailable. The higher the number is that means powerful processor. What is hyper threading? What does 2 core and 4 thread means? *[BTRC Assistant Director (Technical) 2021 compact it 808 (ET: IBA)]*
+## 4. Now a day, core i3, i5, i7 and i9 CPUs are aavailable. The higher the number is that means powerful processor. What is hyper threading? What does 2 core and 4 thread means? *[BTRC Assistant Director (Technical) 2021 compact it 808 (ET: IBA)]*
 
 Answer: What hyper-threading is
 - `Hyper-Threading (HTT)` is Intel's implementation of `Simultaneous Multithreading (SMT)`. One `physical` core presents itself to the operating system as `two logical processors`, so it can hold and interleave two threads at once.
@@ -7945,7 +7945,7 @@ Core i3, i5, i7 and i9
 - The essential warning: the tier number is `not a generation`. A newer i5 usually beats an older i7, so the generation code — the leading digits of the model number, as in `i5-13600K` — matters more than the tier itself.
 - Note also that a higher number is not automatically better `for a given task`: a game that uses only four threads gains nothing from an i9's extra cores, and would run just as fast on an i5 with a higher clock.
 
-### 5. ১৩. Core i7 জেনারেশন এর প্রসেসর এর উদাহরণ লিখ? *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 compact it 942 (ET: N/A)]*
+## 5. ১৩. Core i7 জেনারেশন এর প্রসেসর এর উদাহরণ লিখ? *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 compact it 942 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) An Intel `Core i7` processor's model number identifies its generation, so a full example names both.
 
@@ -7999,9 +7999,9 @@ A worked example — `i7-13700K`
 
 - The point to state clearly: the `generation number matters more than the tier`. An `i7-4770` (4th generation, 2013) is comfortably beaten by an `i5-13600` (13th generation, 2022), because a decade of architectural improvement outweighs the tier difference. When comparing processors, always read the generation digits first.
 
-## RISC vs CISC Architecture (4)
+# RISC vs CISC Architecture (4)
 
-### 1. RISC stand for __________? Write two characteristics of it's? *[BARI Assistant Maintenance Engineer 10.05.2024 compact it 1462 (ET: N/A)]*
+## 1. RISC stand for __________? Write two characteristics of it's? *[BARI Assistant Maintenance Engineer 10.05.2024 compact it 1462 (ET: N/A)]*
 
 Answer: `RISC` stands for `Reduced Instruction Set Computer`.
 
@@ -8057,7 +8057,7 @@ What "reduced" means
 
 *"Reduced" refers to the **complexity of each instruction**, not to their number. Two defining characteristics: a **load/store architecture** (only those two instructions touch memory) and **fixed-length instructions** that decode in one cycle. (Diagram: GeeksforGeeks, "Computer Organization | RISC and CISC".)*
 
-### 2. Difference between RISC and CISC. *[NPCBL Executive Trainee (IT) 2022 compact it 644 (ET: BUET)]*
+## 2. Difference between RISC and CISC. *[NPCBL Executive Trainee (IT) 2022 compact it 644 (ET: BUET)]*
 
 Answer: `RISC` (Reduced Instruction Set Computer) uses a small set of simple, uniform instructions; `CISC` (Complex Instruction Set Computer) uses a large set of powerful, varied ones.
 
@@ -8086,7 +8086,7 @@ The two philosophies
 
 ***RISC** — few, simple, fixed-length instructions, almost all finishing in one cycle; many registers; load/store only to memory; complexity pushed into the **compiler**. **CISC** — many complex, variable-length instructions that may take several cycles and work directly on memory; complexity kept in the **hardware**. (Diagram: GeeksforGeeks, "Computer Organization | RISC and CISC".)*
 
-### 3. (ক) CISC and RISC processor বলতে কি বোঝেন? *[16th NTRCA Lecturer (ICT) (CSE): 2019 compact it 1072 (ET: N/A)]*
+## 3. (ক) CISC and RISC processor বলতে কি বোঝেন? *[16th NTRCA Lecturer (ICT) (CSE): 2019 compact it 1072 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) CISC processor
 - `CISC` = Complex Instruction Set Computer: each instruction does as much work as possible, so a program needs fewer of them. Large instruction set (hundreds), variable length (1-15 bytes in x86), instructions can take many cycles and operate directly on memory, few registers (8-16), many addressing modes, microprogrammed control — smaller code, harder to pipeline. Designed when memory was expensive and compilers were poor. Examples: Intel x86, AMD64, Motorola 68000.
@@ -8113,7 +8113,7 @@ RISC processor
 
 ***RISC* (Reduced Instruction Set Computer) — অল্প ও সরল নির্দেশ, সমান দৈর্ঘ্য, বেশি রেজিস্টার, pipelining সহজ (ARM, MIPS, RISC-V)। **CISC** (Complex Instruction Set Computer) — অনেক ও জটিল নির্দেশ, ভিন্ন দৈর্ঘ্য, কম রেজিস্টার (Intel x86)। (Diagram: GeeksforGeeks, "Computer Organization | RISC and CISC".)*
 
-### 4. What is CISC and RISC? *[BREB Assistant Hardware & Network Engineer 2019 compact it 1124 (ET: BREB)]*
+## 4. What is CISC and RISC? *[BREB Assistant Hardware & Network Engineer 2019 compact it 1124 (ET: BREB)]*
 
 Answer: `CISC` and `RISC` are the two design philosophies for a processor's instruction set.
 
@@ -8182,9 +8182,9 @@ Side by side
 
 *Modern reality blurs the line: x86 chips are CISC on the outside but translate instructions into RISC-like micro-operations internally. (Diagram: GeeksforGeeks, "Computer Organization | RISC and CISC".)*
 
-## 8085 Microprocessor & Edge Computing (3)
+# 8085 Microprocessor & Edge Computing (3)
 
-### 1. (a) Edge Computing এর ধারণা সংক্ষেপে ব্যাখ্যা করুন।
+## 1. (a) Edge Computing এর ধারণা সংক্ষেপে ব্যাখ্যা করুন।
 (b) 8085 মাইক্রোপ্রসেসর কী? রেজিস্টারের ইফেক্টিভ মেমোরি অ্যাড্রেসিং কার্যকারিতা ব্যাখ্যা করুন। *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1464 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) `Edge computing` is a model in which data is processed `near where it is produced` — on or beside the device itself — instead of being sent to a distant central cloud.
@@ -8249,7 +8249,7 @@ Comparison
 
 - The two are `complementary`, not alternatives. The usual architecture is `edge for immediate decisions and filtering, cloud for long-term storage, heavy analysis and training the models` that the edge nodes then run. `Fog computing` names the intermediate layer between them.
 
-### 2. Intel 8085 ও Intel 8086 Microprocessor-এর সর্বোচ্চ ফিজিক্যাল মেমোরি ক্যাপাসিটি কত এবং কেন? *[DESCO Sub-Assistant Engineer (CSE) 16.09.2022 compact it 697 (ET: DPI)]*
+## 2. Intel 8085 ও Intel 8086 Microprocessor-এর সর্বোচ্চ ফিজিক্যাল মেমোরি ক্যাপাসিটি কত এবং কেন? *[DESCO Sub-Assistant Engineer (CSE) 16.09.2022 compact it 697 (ET: DPI)]*
 
 Answer: (Answered in English, as required for IT topics.) Maximum physical memory a processor can address is fixed by its `address bus` width: `Addressable memory = 2^(address lines)` bytes.
 
@@ -8275,7 +8275,7 @@ For comparison: 80286 (24 lines) = 16 MB, 80386 (32 lines) = 4 GB, x86-64 (48 li
 
 - Rule: memory capacity is set by the address bus, word size by the data bus — independently (the 8088 has an 8-bit data bus but the 8086's full 20-bit address bus).
 
-### 3. What is the difference between 8-bit (8085) and 16-bit (8086) microprocessor? *[PGCB Sub-Assistant Engineer (CSE) 30.09.2021 compact it 865-866 (ET: BUET)]*
+## 3. What is the difference between 8-bit (8085) and 16-bit (8086) microprocessor? *[PGCB Sub-Assistant Engineer (CSE) 30.09.2021 compact it 865-866 (ET: BUET)]*
 
 Answer: The 8085 is an 8-bit processor and the 8086 a 16-bit one — the number refers to the width of the data bus and registers.
 
