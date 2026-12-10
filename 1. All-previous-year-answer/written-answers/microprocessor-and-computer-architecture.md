@@ -2167,7 +2167,7 @@ Answer: What SPI is
 
 ### 8086/8088 Architecture (2)
 
-1. **8086 microprocessor সম্বলিত একটি ডায়াগ্রাম বা ফিগার হতে ২টি পার্ট এর নাম উল্লেখ কর?** *[BTCL Junior Assistant Manager 2022 compact it 640 (ET: BUET)]*
+1. **8086 microprocessor সম্বলিত একটি ডায়াগ্রাম বা ফিগার হতে ২টি পার্ট এর নাম উল্লেখ কর?** *[BTCL Junior Assistant Manager 2022 compact it 640 (ET: BUET)]*
 
    ![Block diagram of the 8086 microprocessor split into the Execution Unit on the left and the Bus Interface Unit on the right; Part-A marks the general purpose, pointer and index register block, Part-B marks the segment and instruction pointer register block, and Part-C marks the ALU feeding the flags](images/btcl-2022-8086-architecture-part-abc.jpg)
 
