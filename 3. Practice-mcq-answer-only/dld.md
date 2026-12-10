@@ -27,7 +27,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) None of these
 
    answer: b — (A + B) (A + C)  
-   explanation: **Correct answer: (b) (A + B)(A + C).** This is the second distributive law of Boolean algebra: OR distributes over AND.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) (A + B)(A + C).** This is the second distributive law of Boolean algebra: OR distributes over AND.
 
    In ordinary algebra only multiplication spreads over addition. In Boolean algebra both work. *AND* (written as a dot) spreads over *OR* (written as +), and OR also spreads over AND. You can check the second one by expanding the right side:
 
@@ -48,6 +52,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    | Absorption | A(A + B) = A | A + AB = A |
    | Idempotent | AA = A | A + A = A |
    | Redundancy | A(Ā + B) = AB | A + ĀB = A + B |
+
+   </details>
 
 2. **Match List-I with List-II and select the correct answer using the codes given below the lists:** *[nipu bhai mcq 204]*  
    | List-I | List-II |
@@ -72,7 +78,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) 2 4 1 3
 
    answer: b — 2 3 4 1  
-   explanation: **Correct answer: (b) 2 3 4 1.** Check each condition with the truth table of its gate.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 2 3 4 1.** Check each condition with the truth table of its gate.
 
    - **A. $A \oplus B = 0$** — XOR (exclusive OR) gives 1 only when the inputs are different. So XOR = 0 means the inputs are the same: **A = B (2)**.
    - **B. $\overline{A+B} = 0$** — this is NOR. NOR is 1 only when both inputs are 0. So NOR = 0 when at least one input is 1. Among the list, the case that fits and is not already used is **A = 1 and B = 1 (3)**.
@@ -96,6 +106,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    | NAND | at least one input is 0 |
    - XNOR is the complement of XOR: $A \odot B = \overline{A \oplus B} = AB + \overline{A}\,\overline{B}$.
 
+   </details>
+
 3. **The minimum Boolean expression for the following circuit is:** *[nipu bhai mcq 204]*  
    (a) AB + AC + BC  
    (b) A + BC  
@@ -103,7 +115,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) A + B + C
 
    answer: a — AB + AC + BC  
-   explanation: **Correct answer: (a) AB + AC + BC.** The circuit is the three-input *majority function*: its output is 1 when at least two of A, B, C are 1.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) AB + AC + BC.** The circuit is the three-input *majority function*: its output is 1 when at least two of A, B, C are 1.
 
    This question comes from ISRO CS 2016. The figure is a network of switches. Current reaches the output through three parallel paths. A path in series means AND, and switches in parallel mean OR:
 
@@ -127,6 +143,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - Majority function of 3 inputs: $AB + BC + CA$. It is also the **carry output** of a full adder.
    - A majority gate gives 1 when more than half of its inputs are 1.
 
+   </details>
+
 4. **The complement of the Boolean expression $AB(\overline{B}C + AC)$ is** *[nipu bhai mcq 204]*  
    (a) $(\overline{A} + \overline{B}) + (B + \overline{C})(A + \overline{C})$  
    (b) $(\overline{A}.\overline{B}) + (B\overline{C} + A\overline{C})$  
@@ -134,7 +152,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) $(A + B).(\overline{B} + C)(A + C)$
 
    answer: none of the printed options is correct — see the explanation  
-   explanation: **No printed option is exactly correct.** The true complement is $(\overline{A} + \overline{B}) + (B + \overline{C})(\overline{A} + \overline{C})$, which simplifies to $\overline{A} + \overline{B} + \overline{C}$. Option (a) is the intended answer, but it is misprinted: its last bracket shows $(A + \overline{C})$ instead of $(\overline{A} + \overline{C})$.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **No printed option is exactly correct.** The true complement is $(\overline{A} + \overline{B}) + (B + \overline{C})(\overline{A} + \overline{C})$, which simplifies to $\overline{A} + \overline{B} + \overline{C}$. Option (a) is the intended answer, but it is misprinted: its last bracket shows $(A + \overline{C})$ instead of $(\overline{A} + \overline{C})$.
 
    To complement an expression we use **De Morgan's laws**: the complement of a product is the sum of the complements, and the complement of a sum is the product of the complements.
 
@@ -155,6 +177,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - To complement any expression: swap AND ↔ OR and complement every variable.
    - The **dual** swaps AND ↔ OR and 0 ↔ 1 but does **not** complement the variables.
 
+   </details>
+
 5. **The minimum number of NAND gates required to implement $A + A\overline{B} + A\overline{B}C$ is equal to** *[nipu bhai mcq 205]*  
    (a) Zero  
    (b) 1  
@@ -162,7 +186,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) 7
 
    answer: a — Zero  
-   explanation: **Correct answer: (a) Zero.** The expression simplifies to just A, and a wire from input A needs no gate.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Zero.** The expression simplifies to just A, and a wire from input A needs no gate.
 
    Use the **absorption law**: $A + AX = A(1 + X) = A$, because $1 + X = 1$ for any X.
 
@@ -179,6 +207,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - Gates needed with only NOR: NOT = 1, OR = 2, AND = 3, XNOR = 4, XOR = 5.
    - NAND and NOR are called **universal gates** because any circuit can be built from either one alone.
 
+   </details>
+
 6. **What is the equivalent boolean expression in product-of-sums form for the Karnaugh map given in the figure below?** *[nipu bhai mcq 205]*  
    ![Karnaugh map for the product-of-sums question](images/dld-p205-q53-karnaugh-map-pos.jpg)
 
@@ -188,7 +218,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) $(B + \overline{D}) (\overline{B} + D)$
 
    answer: none of the printed options is correct — see the explanation  
-   explanation: **No printed option is correct.** The map's correct product-of-sums (POS) form is $(B + D)(\overline{B} + \overline{D})$. In the original GATE CS 2002 question this was option (c); here the overlines were misprinted, so (c) and (d) now show $(B + \overline{D})(\overline{B} + D)$, which is a different function.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **No printed option is correct.** The map's correct product-of-sums (POS) form is $(B + D)(\overline{B} + \overline{D})$. In the original GATE CS 2002 question this was option (c); here the overlines were misprinted, so (c) and (d) now show $(B + \overline{D})(\overline{B} + D)$, which is a different function.
 
    Read the map (columns AB, rows CD):
    - The 1s are at B = 1, D = 0 (columns 01 and 11, rows 00 and 10) and at B = 0, D = 1 (columns 00 and 10, rows 01 and 11).
@@ -210,6 +244,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - XOR in POS: $A \oplus B = (A + B)(\overline{A} + \overline{B})$.
    - XNOR in POS: $A \odot B = (A + \overline{B})(\overline{A} + B)$.
 
+   </details>
+
 7. **Which of the following boolean algebra statements represent distributive law?** *[nipu bhai mcq 205]*  
    (a) (A + B) + C = A + (B + C)  
    (b) A (B + C) = (A .B) + (A .C)  
@@ -217,7 +253,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) None of these
 
    answer: b — A (B + C) = (A .B) + (A .C)  
-   explanation: **Correct answer: (b) A(B + C) = (A·B) + (A·C).** The distributive law says AND spreads over OR, just like multiplication spreads over addition.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) A(B + C) = (A·B) + (A·C).** The distributive law says AND spreads over OR, just like multiplication spreads over addition.
 
    The *distributive law* lets you "open the bracket": one variable ANDed with a group of ORed terms equals that variable ANDed with each term separately. Boolean algebra also has a second form that ordinary algebra does not have: $A + BC = (A + B)(A + C)$.
 
@@ -237,6 +277,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    | Complement | A + Ā = 1, AĀ = 0 |
    | Involution | double complement of A = A |
 
+   </details>
+
 8. **Which of the following boolean algebra statements represent commutative law?** *[nipu bhai mcq 205]*  
    (a) (A + B) + C = A(B + C)  
    (b) A .(B + C) = (A .B) + (A .C)  
@@ -244,7 +286,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) A + A = A
 
    answer: c — A + B = B + A  
-   explanation: **Correct answer: (c) A + B = B + A.** The commutative law says the order of the inputs does not change the result.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) A + B = B + A.** The commutative law says the order of the inputs does not change the result.
 
    "Commute" means to move or swap. For OR, $A + B = B + A$; for AND, $A \cdot B = B \cdot A$. This is why the two inputs of an AND or OR gate can be swapped without changing the output.
 
@@ -259,6 +305,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - AND, OR, XOR, XNOR are **associative**; NAND and NOR are **not**.
    - Idempotent: A + A = A and A·A = A.
 
+   </details>
+
 9. **Which of the following logic expression is incorrect?** *[nipu bhai mcq 205], [nipu bhai mcq 750]*  
    (a) 1⊕0 = 1  
    (b) 1⊕1⊕0 = 1  
@@ -266,7 +314,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) 1⊕1 = 0
 
    answer: b — 1⊕1⊕0 = 1  
-   explanation: **Correct answer: (b) 1⊕1⊕0 = 1 is incorrect.** Actually 1⊕1⊕0 = 0.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 1⊕1⊕0 = 1 is incorrect.** Actually 1⊕1⊕0 = 0.
 
    XOR (exclusive OR, ⊕) gives 1 when its inputs are different and 0 when they are the same. For many inputs there is an easy rule: **XOR is 1 when the number of 1s is odd**, and 0 when it is even.
 
@@ -282,6 +334,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - XOR is commutative and associative, so the order of evaluation does not matter.
    - $A \oplus B = A\overline{B} + \overline{A}B$.
 
+   </details>
+
 10. **What values of A, B, C and D satisfy the following simultaneous boolean equation?** *[nipu bhai mcq 206]*  
    $\overline{A} + AB = 0, AB = AC, AB + A\overline{C} + CD = \overline{CD}$
    1. A = 1, B = 0, C = 0, D = 1
@@ -295,7 +349,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) None of these
 
    answer: a — 1 and 4  
-   explanation: **Correct answer: (a) 1 and 4.** The equations force A = 1, B = 0, C = 0 and leave D free, so both D = 1 (set 1) and D = 0 (set 4) work.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 1 and 4.** The equations force A = 1, B = 0, C = 0 and leave D free, so both D = 1 (set 1) and D = 0 (set 4) work.
 
    Solve one equation at a time.
 
@@ -316,6 +374,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - A sum (OR) = 0 means every term is 0. A product (AND) = 1 means every factor is 1.
    - $\overline{CD} = \overline{C} + \overline{D}$ (De Morgan), which is 1 whenever C = 0.
 
+   </details>
+
 11. **Which of the following expressions is not equivalent to x?** *[nipu bhai mcq 211], [nipu bhai mcq 749]*  
    (a) x NAND x  
    (b) x NOR x  
@@ -323,7 +383,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) x NOR 1
 
    answer: d — x NOR 1  
-   explanation: **Correct answer: (d) x NOR 1.** The question means "not equivalent to $\overline{x}$" (the bar was lost in printing). Three options give $\overline{x}$, but x NOR 1 is always 0.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) x NOR 1.** The question means "not equivalent to $\overline{x}$" (the bar was lost in printing). Three options give $\overline{x}$, but x NOR 1 is always 0.
 
    Work each option using the gate definitions. NAND = NOT of AND; NOR = NOT of OR.
    - (a) x NAND x = $\overline{x \cdot x} = \overline{x}$
@@ -343,6 +407,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - x NAND 0 = 1 and x NOR 1 = 0 (constant outputs).
    - NAND and NOR are **universal gates**.
 
+   </details>
+
 12. **To get boolean expression in the product of sum form, from a given Karnaugh map** *[nipu bhai mcq 211]*  
    (a) Don't care conditions should not be taken.  
    (b) Don't care conditions, if present, should be taken as zeroes.  
@@ -350,7 +416,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) One should cover all the 1's present and complement the resulting expression.
 
    answer: c — One should cover all the O's present and complement the resulting expression.  
-   explanation: **Correct answer: (c) Cover all the 0s and complement the resulting expression.** Grouping the 0s gives the SOP of the complement $\overline{F}$; complementing it with De Morgan's law gives F in product-of-sums (POS) form.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Cover all the 0s and complement the resulting expression.** Grouping the 0s gives the SOP of the complement $\overline{F}$; complementing it with De Morgan's law gives F in product-of-sums (POS) form.
 
    A *Karnaugh map* (K-map) is a grid that shows a function's truth table so that neighbouring cells differ in only one variable. The 0 cells of F are exactly the 1 cells of $\overline{F}$. So:
 
@@ -374,6 +444,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - SOP → group 1s → minterms (Σ). POS → group 0s → maxterms (Π).
    - In a POS sum term, a variable that is 0 is written plain; a variable that is 1 is complemented.
 
+   </details>
+
 13. **The boolean expression AB + AB' + A'C + AC is independent of the boolean variable** *[nipu bhai mcq 211]*  
    (a) A  
    (b) B  
@@ -381,7 +453,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) None of these
 
    answer: b — B  
-   explanation: **Correct answer: (b) B.** The expression simplifies to A + C, which has no B in it.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) B.** The expression simplifies to A + C, which has no B in it.
 
    Step 1: $AB + A\overline{B} = A(B + \overline{B}) = A \cdot 1 = A$
 
@@ -401,6 +477,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - Combining (adjacency) rule: $XY + X\overline{Y} = X$. On a K-map this is two neighbouring cells forming a pair, and the variable that changes drops out.
    - A variable that drops out of the minimal form is a "don't matter" input.
 
+   </details>
+
 14. **The number of possible boolean functions that can be defined for n boolean variables over n-valued boolean algebra is** *[nipu bhai mcq 211]*  
    (a) $2^{2^n}$  
    (b) $2^{n^2}$  
@@ -408,7 +486,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) $n^{n^n}$
 
    answer: d — $n^{n^n}$  
-   explanation: **Correct answer: (d) $n^{n^n}$.** There are $n^n$ input rows, and each row can be given any of n output values.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) $n^{n^n}$.** There are $n^n$ input rows, and each row can be given any of n output values.
 
    Think of a function as a filled-in truth table.
 
@@ -432,6 +514,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    | 4 | 16 | 65,536 |
    - General rule: k-valued inputs, n variables, p-valued output → $p^{k^n}$ functions.
 
+   </details>
+
 15. **The Karnaugh map for the boolean function for boolean variables is given below where A, B, Care don't care conditions. What values of A, B C, will result in the minimal expression?** *[nipu bhai mcq 212]*  
    ![Karnaugh map with don't-care cells A, B and C](images/dld-p211-q67-karnaugh-map-dont-care.jpg)
 
@@ -441,7 +525,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) A = B = 1; C = 0
 
    answer: a — A = B = C=1  
-   explanation: **Correct answer: (a) A = B = C = 1.** Making all three don't-cares 1 lets us form one quad and one pair, the fewest and largest groups possible.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) A = B = C = 1.** Making all three don't-cares 1 lets us form one quad and one pair, the fewest and largest groups possible.
 
    A *don't-care* is a cell whose output does not matter. We may set it to 0 or 1, whichever gives bigger groups and so a shorter expression.
 
@@ -465,6 +553,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - Groups must have 1, 2, 4, 8, 16 cells; bigger groups mean fewer literals.
    - Edges wrap around: column 1 is next to column 4, row 1 is next to row 4.
 
+   </details>
+
 16. **Find odd one out:** *[nipu bhai mcq 212]*  
    1. AA = A
    2. 1 + A = 1 + $\overline{A}$
@@ -477,7 +567,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) 4 only
 
    answer: d — 4 only  
-   explanation: **Correct answer: (d) 4 only.** Statements 1, 2 and 3 are true identities; statement 4 is false, because $\overline{A} + AC = \overline{A} + C$, not $A + C$.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 4 only.** Statements 1, 2 and 3 are true identities; statement 4 is false, because $\overline{A} + AC = \overline{A} + C$, not $A + C$.
 
    Check each statement:
    - **1. AA = A** — idempotent law. True.
@@ -496,6 +590,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - Null / annulment law: $A + 1 = 1$, $A \cdot 0 = 0$.
    - Identity law: $A + 0 = A$, $A \cdot 1 = A$.
 
+   </details>
+
 17. **Which of the following operation is commutative but not associative?** *[nipu bhai mcq 212]*  
    (a) AND  
    (b) OR  
@@ -503,7 +599,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) XOR
 
    answer: c — NAND  
-   explanation: **Correct answer: (c) NAND.** NAND is commutative (A NAND B = B NAND A), but grouping changes the result, so it is not associative.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) NAND.** NAND is commutative (A NAND B = B NAND A), but grouping changes the result, so it is not associative.
 
    *Commutative* means swapping inputs gives the same result. *Associative* means (A op B) op C = A op (B op C).
 
@@ -527,6 +627,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    | NAND, NOR | Yes | **No** |
    - This is why a 3-input NAND gate means $\overline{ABC}$, not two 2-input NANDs chained together.
 
+   </details>
+
 18. **Choose the false statement:** *[nipu bhai mcq 212]*  
    (a) The leftmost column is adjacent to the rightmost column.  
    (b) Maxterm groups may be formed by diagonal connection of cells.  
@@ -534,7 +636,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) Groupings may occur in the size of 2, where = 1.2.3.....n
 
    answer: b — Maxterm groups may be formed by diagonal connection of cells.  
-   explanation: **Correct answer: (b) is false.** K-map groups (of 1s or 0s) must be made of cells that are next to each other horizontally or vertically; diagonal cells are never adjacent.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) is false.** K-map groups (of 1s or 0s) must be made of cells that are next to each other horizontally or vertically; diagonal cells are never adjacent.
 
    In a K-map, the rows and columns are written in **Gray code** (00, 01, 11, 10). Because of this, two cells side by side differ in exactly one variable, and that variable drops out when they are grouped. Diagonal cells differ in **two** variables, so grouping them would not remove a variable.
 
@@ -552,6 +658,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - The four corner cells of a 4-variable map form one valid quad.
    - Make groups as large as possible and as few as possible; overlapping is allowed.
 
+   </details>
+
 19. **Minimize expression of the expression: y = A(A + B) + B($\overline{A}$ + B) is** *[nipu bhai mcq 212]*  
    (a) $\overline{A}$ + AB  
    (b) A + $\overline{B}$  
@@ -559,7 +667,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) $A\overline{B} + \overline{A}B$
 
    answer: c — A + B  
-   explanation: **Correct answer: (c) A + B.** Each half simplifies by absorption: A(A + B) = A and B(Ā + B) = B.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) A + B.** Each half simplifies by absorption: A(A + B) = A and B(Ā + B) = B.
 
    Step 1: $A(A + B) = AA + AB = A + AB = A(1 + B) = A$
 
@@ -579,6 +691,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - Idempotent: $AA = A$, $BB = B$.
    - Always check a simplification with one or two input values; it catches most mistakes.
 
+   </details>
+
 20. **The function represented by the Karnaugh map given below is:** *[nipu bhai mcq 213]*  
    | BC/A | 00 | 01 | 11 | 10 |
    |---|---|---|---|---|
@@ -591,7 +705,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) ABC
 
    answer: c — $\overline{B \oplus C}$  
-   explanation: **Correct answer: (c) $\overline{B \oplus C}$.** The 1s appear only where B = C (BC = 00 or 11), in both rows, so the output does not depend on A and equals the XNOR of B and C.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) $\overline{B \oplus C}$.** The 1s appear only where B = C (BC = 00 or 11), in both rows, so the output does not depend on A and equals the XNOR of B and C.
 
    Read the map:
    - Row A = 0: 1 at BC = 00 and 11.
@@ -611,6 +729,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - XNOR: $AB + \overline{A}\,\overline{B}$ (1 when inputs are equal).
    - A checkerboard of 1s on a K-map = XOR/XNOR, which cannot be simplified further.
 
+   </details>
+
 21. **The don't care condition in K-map represented by X, the value of X is** *[nipu bhai mcq 213]*  
    (a) 0  
    (b) 0 or 1  
@@ -618,7 +738,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) 0 and 1
 
    answer: b — 0 or 1  
-   explanation: **Correct answer: (b) 0 or 1.** A don't-care cell (X) can be taken as either 0 or 1, whichever gives a simpler expression.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 0 or 1.** A don't-care cell (X) can be taken as either 0 or 1, whichever gives a simpler expression.
 
    A *don't-care condition* is an input combination that never happens, or whose output we do not care about. For example, in a BCD circuit the inputs 1010 to 1111 never occur. On the K-map we mark such cells X (or d, or φ).
 
@@ -639,6 +763,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - BCD has 6 don't-care codes (1010–1111).
    - In SOP notation: $F = \Sigma m(\dots) + \Sigma d(\dots)$.
 
+   </details>
+
 22. **Which is odd one in K-map?** *[nipu bhai mcq 213]*  
    (a) Pairs  
    (b) Triples  
@@ -646,7 +772,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) Octets
 
    answer: b — Triples  
-   explanation: **Correct answer: (b) Triples.** K-map groups must contain a power of 2 cells (1, 2, 4, 8, 16), and 3 is not a power of 2.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Triples.** K-map groups must contain a power of 2 cells (1, 2, 4, 8, 16), and 3 is not a power of 2.
 
    A group of $2^k$ cells removes exactly k variables, because in such a block k variables take every possible value while the rest stay fixed. Three cells cannot form such a block, so a triple does not give a single product term.
 
@@ -664,6 +794,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - A group covering all 16 cells of a 4-variable map means F = 1.
    - Redundant groups (all of whose cells are already covered) should be dropped.
 
+   </details>
+
 23. **When solving Boolean expression, the precedence in descending order is** *[nipu bhai mcq 213]*  
    (a) OR, AND, NOT, Parenthesis  
    (b) Parenthesis, NOT, AND, OR  
@@ -671,7 +803,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) Parenthesis, AND, NOT, OR
 
    answer: b — Parenthesis, NOT, AND, OR  
-   explanation: **Correct answer: (b) Parenthesis, NOT, AND, OR.** Brackets are evaluated first, then complement (NOT), then AND, and OR last.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Parenthesis, NOT, AND, OR.** Brackets are evaluated first, then complement (NOT), then AND, and OR last.
 
    This is just like ordinary arithmetic: brackets first, then multiplication (AND is Boolean "multiplication"), then addition (OR is Boolean "addition"). NOT acts on a single variable or bracket and is done before AND.
 
@@ -690,6 +826,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - So $A + BC$ means $A + (BC)$, and $\overline{A}B$ means $(\overline{A})B$.
    - A bar over a whole expression acts like brackets: evaluate the inside first, then complement.
 
+   </details>
+
 24. **Simplify the Boolean function: f = A.B.C.D + A.C.D + A.D Which one of the following is true?** *[nipu bhai mcq 213]*  
    (a) A.D  
    (b) B.C  
@@ -697,7 +835,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) None of these
 
    answer: a — A.D  
-   explanation: **Correct answer: (a) A·D.** Every term contains AD, so the larger terms are absorbed by AD.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) A·D.** Every term contains AD, so the larger terms are absorbed by AD.
 
    Factor out the common part:
 
@@ -715,6 +857,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - If one product term is a part of another (AD is inside ACD and ABCD), the bigger term can be dropped.
    - $1 + \text{anything} = 1$ (annulment law).
 
+   </details>
+
 25. **Karnaugh map is used to** *[nipu bhai mcq 213]*  
    (a) Minimize the number of flip-flops in a digital circuit  
    (b) Minimize the number of gates only in digital circuit  
@@ -722,7 +866,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) Design gates
 
    answer: c — Minimize the number of gates and fan in of a digital circuit  
-   explanation: **Correct answer: (c) Minimize the number of gates and fan-in of a digital circuit.** A K-map gives the minimal SOP or POS form. Fewer terms mean fewer gates, and fewer literals per term mean fewer inputs per gate (lower fan-in).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Minimize the number of gates and fan-in of a digital circuit.** A K-map gives the minimal SOP or POS form. Fewer terms mean fewer gates, and fewer literals per term mean fewer inputs per gate (lower fan-in).
 
    A *Karnaugh map* (K-map), introduced by Maurice Karnaugh in 1953, is a grid version of a truth table. Adjacent cells differ in one variable, so grouping them visually removes variables. The result is a two-level AND-OR (or OR-AND) circuit with:
    - fewer product terms → fewer AND gates and a smaller OR gate;
@@ -738,6 +886,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - A 4-variable K-map has 16 cells; an n-variable map has $2^n$ cells.
    - Rows and columns are labelled in Gray code (00, 01, 11, 10).
 
+   </details>
+
 26. **The term Product-of-sum in Boolean algebra means** *[nipu bhai mcq 215]*  
    (a) AND function of several OR functions  
    (b) OR function of several AND functions  
@@ -745,7 +895,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) AND function of several AND functions
 
    answer: a — AND function of several OR functions  
-   explanation: **Correct answer: (a) AND function of several OR functions.** In Boolean algebra, "sum" means OR and "product" means AND, so a product of sums is several OR terms joined by AND.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) AND function of several OR functions.** In Boolean algebra, "sum" means OR and "product" means AND, so a product of sums is several OR terms joined by AND.
 
    Example of POS: $(A + B)(\overline{A} + C)(B + \overline{C})$. Each bracket is a *sum term* (an OR). The brackets are multiplied together (ANDed).
 
@@ -764,6 +918,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    | POS | AND of ORs | maxterms (Π) | NOR–NOR |
    - A *minterm* contains every variable once and is 1 for exactly one input row; a *maxterm* is 0 for exactly one row.
 
+   </details>
+
 27. **What is the Boolean expression for the following circuit** *[nipu bhai mcq 215]*  
    ![Logic circuit for the Boolean expression question](images/dld-p215-q85-logic-circuit.jpg)
 
@@ -773,7 +929,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) F(A, B) = A⊕B (A exclusive OR' ed with B)
 
    answer: c — F(A, B) = A ⊙ B  
-   explanation: **Correct answer: (c) F(A, B) = A ⊙ B.** The circuit gives 1 only when A and B are equal, which is the XNOR function.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) F(A, B) = A ⊙ B.** The circuit gives 1 only when A and B are equal, which is the XNOR function.
 
    Trace the circuit. A bubble (small circle) means NOT.
 
@@ -801,6 +961,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - XNOR = equivalence gate = $AB + \overline{A}\,\overline{B} = (A + \overline{B})(\overline{A} + B)$.
    - An AND gate with inverted inputs acts as a NOR; an OR gate with inverted inputs acts as a NAND (De Morgan / bubble pushing).
 
+   </details>
+
 28. **The logic expression for the output of the circuit shown in the figure below is:** *[nipu bhai mcq 216]*  
    ![Logic circuit whose output expression is asked](images/dld-p216-q92-logic-circuit.jpg)
 
@@ -810,7 +972,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) $\overline{AB} + \overline{BC} + \overline{CD}$
 
    answer: c — $\overline{A}\,\overline{B}C + CD$  
-   explanation: **Correct answer: (c) $\overline{A}\,\overline{B}C + CD$.** Tracing the four NAND gates and using De Morgan's law gives this sum of two products.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) $\overline{A}\,\overline{B}C + CD$.** Tracing the four NAND gates and using De Morgan's law gives this sum of two products.
 
    A bubble on an input means that input is inverted first. NAND output = NOT of AND.
 
@@ -834,6 +1000,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - A NAND with inverted inputs acts as an OR gate.
    - A NOR–NOR two-level circuit equals an OR–AND (POS) circuit.
 
+   </details>
+
 29. **The SOP form of given function: y = $\overline{(A+\overline{B}+\overline{C}+D).(\overline{A}+B)}$ is** *[nipu bhai mcq 217]*  
    (a) y = $A\overline{B}\,\overline{C}D + \overline{A}B$  
    (b) y = $\overline{A\overline{B}\,\overline{C}D + \overline{A}B}$  
@@ -841,7 +1009,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) y = $\overline{A}BC\overline{D} + A\overline{B}$
 
    answer: d — y = $\overline{A}BC\overline{D} + A\overline{B}$  
-   explanation: **Correct answer: (d) $y = \overline{A}BC\overline{D} + A\overline{B}$.** (Option (c) is printed exactly the same, so it is equally correct; this is a misprint in the source.)
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) $y = \overline{A}BC\overline{D} + A\overline{B}$.** (Option (c) is printed exactly the same, so it is equally correct; this is a misprint in the source.)
 
    Use De Morgan's law twice. First break the bar over the product of the two brackets:
 
@@ -862,6 +1034,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - The complement of a POS expression is an SOP expression, and vice versa.
    - The complement of a maxterm is the matching minterm: $\overline{M_i} = m_i$.
 
+   </details>
+
 30. **The output Y for the logic circuit shown in the figure is:** *[nipu bhai mcq 218]*  
    ![Logic circuit of NOR, AND and OR gates with inputs A and B](images/dld-p218-q101-logic-circuit.jpg)
 
@@ -871,7 +1045,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) A + $\overline{B}$
 
    answer: b — $\overline{A} + \overline{B}$  
-   explanation: **Correct answer: (b) $\overline{A} + \overline{B}$.** The top branch is always 0 and the bottom branch is NAND of A and B, so Y = $\overline{AB} = \overline{A} + \overline{B}$.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) $\overline{A} + \overline{B}$.** The top branch is always 0 and the bottom branch is NAND of A and B, so Y = $\overline{AB} = \overline{A} + \overline{B}$.
 
    Trace the circuit:
 
@@ -895,6 +1073,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - A NOR or NAND gate with its inputs tied together is a NOT gate.
    - AND with 0 gives 0; OR with 0 leaves the other input unchanged.
 
+   </details>
+
 31. **How many AND gates are required to realize the following expression Y = AB + BC?** *[nipu bhai mcq 229]*  
    (a) 4  
    (b) 8  
@@ -902,7 +1082,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) 2
 
    answer: d — 2  
-   explanation: **Correct answer: (d) 2.** The expression has two product terms, AB and BC, and each product term needs its own AND gate.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 2.** The expression has two product terms, AB and BC, and each product term needs its own AND gate.
 
    A Boolean expression written as a *sum of products* (SOP) is built in two levels. In the first level, every product term (an AND of some variables) gets one AND gate. In the second level, one OR gate adds (ORs) all those products together.
 
@@ -928,6 +1112,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - Y = AB + BC + CD needs 3 AND gates and 1 OR gate.
    - SOP maps to AND-OR, which can be redrawn as NAND-NAND. POS maps to OR-AND, which can be redrawn as NOR-NOR.
 
+   </details>
+
 32. **Product-of-Sums expressions can be implemented using ______** *[nipu bhai mcq 231]*  
    (a) 2-level OR-AND logic circuits  
    (b) 2-level NOR logic circuits  
@@ -935,7 +1121,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) Both 2-level OR-AND and NOR logic circuits
 
    answer: d — Both 2-level OR-AND and NOR logic circuits  
-   explanation: **Correct answer: (d) Both 2-level OR-AND and NOR logic circuits.** A product-of-sums (POS) expression is naturally an OR-AND circuit, and that same circuit can be rebuilt using only NOR gates.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Both 2-level OR-AND and NOR logic circuits.** A product-of-sums (POS) expression is naturally an OR-AND circuit, and that same circuit can be rebuilt using only NOR gates.
 
    A *product of sums* is an AND of several OR terms, for example F = (A + B)(A' + C). To build it:
 
@@ -964,6 +1154,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - NAND and NOR are called *universal gates* because any circuit can be built from only one of them.
    - Inverters used to complement inputs are not counted as a level.
 
+   </details>
+
 33. **Don't care conditions can be used for simplifying Boolean expressions in ______** *[nipu bhai mcq 231]*  
    (a) Registers  
    (b) Terms  
@@ -971,7 +1163,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) Latches
 
    answer: c — K-maps  
-   explanation: **Correct answer: (c) K-maps.** In a Karnaugh map, a don't-care cell (marked X or d) can be taken as 1 or 0, whichever makes a bigger group and a simpler expression.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) K-maps.** In a Karnaugh map, a don't-care cell (marked X or d) can be taken as 1 or 0, whichever makes a bigger group and a simpler expression.
 
    A *don't-care condition* is an input combination that never happens, or whose output does not matter. A common example is a BCD circuit: the inputs 1010 to 1111 are not valid BCD digits, so their outputs are don't-cares.
 
@@ -994,6 +1190,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - Group sizes must be powers of 2; groups can wrap around the edges of the map.
    - The Quine-McCluskey (tabular) method also uses don't-cares and works for many variables.
 
+   </details>
+
 34. **A product term containing all K variables of the function in either complemented or uncomplemented form is called a ______** *[nipu bhai mcq 231]*  
    (a) Minterm  
    (b) Maxterm  
@@ -1001,7 +1199,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) $\sum$ term
 
    answer: a — Minterm  
-   explanation: **Correct answer: (a) Minterm.** A minterm is a product (AND) term that contains every variable of the function exactly once, either plain or complemented.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Minterm.** A minterm is a product (AND) term that contains every variable of the function exactly once, either plain or complemented.
 
    For a function of the variables A, B and C, the term A'BC is a minterm: it uses all three variables, once each, ANDed together. A minterm is 1 for exactly one row of the truth table. The term AB is **not** a minterm of this function, because C is missing.
 
@@ -1029,6 +1231,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - With n variables there are $2^n$ minterms and $2^n$ maxterms.
    - Each maxterm is the complement of the minterm with the same index: $M_i = m_i'$.
 
+   </details>
+
 35. **Canonical form is a unique way of representing ______** *[nipu bhai mcq 232]*  
    (a) SOP  
    (b) Minterm  
@@ -1036,7 +1240,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) POS
 
    answer: c — Boolean Expressions  
-   explanation: **Correct answer: (c) Boolean Expressions.** A canonical form writes a Boolean function in one standard, unique way, so two expressions for the same function always give the same canonical form.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Boolean Expressions.** A canonical form writes a Boolean function in one standard, unique way, so two expressions for the same function always give the same canonical form.
 
    The same Boolean function can be written in many different ways. For example, A + AB, A(1 + B) and A all mean the same thing. That makes it hard to compare expressions. A *canonical form* fixes this. In canonical form, every term contains **all** the variables of the function exactly once.
 
@@ -1059,6 +1267,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - The minterm list (Σ) and the maxterm list (Π) of a function are complements of each other: together they cover all $2^n$ indexes.
    - Canonical SOP is also called *disjunctive normal form*; canonical POS is called *conjunctive normal form*.
 
+   </details>
+
 36. **According to the absorption law, A + A·B equals:** *[nipu bhai mcq clouditorg exam]*  
    (a) B  
    (b) A + B  
@@ -1066,7 +1276,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) A·B
 
    answer: c — A  
-   explanation: **Correct answer: (c) A.** By the absorption law, A + A·B = A, because the term A·B adds nothing new once A is already present.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) A.** By the absorption law, A + A·B = A, because the term A·B adds nothing new once A is already present.
 
    Proof with Boolean algebra:
 
@@ -1095,6 +1309,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
 
    - The *dual* of a law swaps + with · and 0 with 1.
 
+   </details>
+
 37. **The simplified expression of F(A,B,C) = Σm(1,3,5,7) is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
    (a) A  
    (b) B  
@@ -1102,7 +1318,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) A + B
 
    answer: c — C  
-   explanation: **Correct answer: (c) C.** The minterms 1, 3, 5 and 7 are exactly the rows where C = 1, so F = C.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) C.** The minterms 1, 3, 5 and 7 are exactly the rows where C = 1, so F = C.
 
    A minterm number is the decimal value of the input bits ABC. Write each one in binary:
 
@@ -1138,6 +1358,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
 
    - In a 3-variable K-map, a group of 2 removes 1 variable, a group of 4 removes 2 variables, and all 8 cells give F = 1.
 
+   </details>
+
 ## Number Systems & Binary Arithmetic (31)
 
 1. **The 2's complement representation of -17 is** *[nipu bhai mcq 193]*  
@@ -1147,7 +1369,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) 110001
 
    answer: c — 101111  
-   explanation: **Correct answer: (c) 101111.** Write +17 in binary, flip every bit (1's complement), then add 1.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 101111.** Write +17 in binary, flip every bit (1's complement), then add 1.
 
    *2's complement* is the usual way computers store negative integers. To get −N: write +N in binary with enough bits, invert all bits, then add 1.
 
@@ -1175,6 +1401,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - The MSB (leftmost bit) is 1 for every negative number in all three systems.
    - Taking the 2's complement twice gives back the original number.
 
+   </details>
+
 2. **The number of 1s in the binary representation of (3× 4096 + 15×256 + 5× 16 + 3) are** *[nipu bhai mcq 194]*  
    (a) 8  
    (b) 9  
@@ -1182,7 +1410,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) 12
 
    answer: c — 10  
-   explanation: **Correct answer: (c) 10.** The number is (3F53) in hexadecimal, and its binary form 0011 1111 0101 0011 has ten 1s.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 10.** The number is (3F53) in hexadecimal, and its binary form 0011 1111 0101 0011 has ten 1s.
 
    The trick is to see that 4096, 256 and 16 are powers of 16:
 
@@ -1212,6 +1444,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - Number of 1s in each hex digit: 0→0, 1→1, 3→2, 7→3, F→4, 5→2, A→2, C→2.
    - The count of 1s in a binary number is called its *population count* or *Hamming weight*.
 
+   </details>
+
 3. **Zero has two representation in** *[nipu bhai mcq 194]*  
    (a) Sign magnitude  
    (b) 1's complement  
@@ -1219,7 +1453,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) Both (a) and (b)
 
    answer: d — Both (a) and (b)  
-   explanation: **Correct answer: (d) Both (a) and (b).** Sign-magnitude and 1's complement each have two zeros, +0 and −0. 2's complement has only one zero.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Both (a) and (b).** Sign-magnitude and 1's complement each have two zeros, +0 and −0. 2's complement has only one zero.
 
    In **sign-magnitude**, the leftmost bit is the sign (0 = plus, 1 = minus) and the other bits hold the size. Zero can carry either sign: in 4 bits, +0 = 0000 and −0 = 1000.
 
@@ -1246,6 +1484,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - For 8 bits: sign-magnitude and 1's complement give −127 to +127; 2's complement gives −128 to +127.
    - Because the spare pattern is not wasted on −0, 2's complement gets one extra negative number.
 
+   </details>
+
 4. **The 2's complement representation of (539)$_{10}$ in hexadecimal is** *[nipu bhai mcq 195]*  
    (a) ABE  
    (b) DBC  
@@ -1253,7 +1493,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) 9E7
 
    answer: c — DE5  
-   explanation: **Correct answer: (c) DE5.** 539 in hex is 21B; in 12 bits (3 hex digits) its 2's complement is 1000₁₆ − 21B₁₆ = DE5₁₆.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) DE5.** 539 in hex is 21B; in 12 bits (3 hex digits) its 2's complement is 1000₁₆ − 21B₁₆ = DE5₁₆.
 
    The *2's complement* of an n-digit number N in base 2 equals $2^n - N$. Since 3 hex digits are exactly 12 bits, we can do the same thing directly in hex: subtract from $16^3$ = 1000₁₆.
 
@@ -1282,6 +1526,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - 1's complement of a binary number = 15's complement of its hex form, digit by digit.
    - Radix complement = $r^n - N$; diminished radix complement = $(r^n - 1) - N$.
 
+   </details>
+
 5. **The decimal value 0.25** *[nipu bhai mcq 195]*  
    (a) Is equivalent to the binary value 0.1  
    (b) is equivalent to the binary value 0.01  
@@ -1289,7 +1535,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) Cannot be represented precisely in binary
 
    answer: b — is equivalent to the binary value 0.01  
-   explanation: **Correct answer: (b) is equivalent to the binary value 0.01.** 0.25 = 1/4 = $2^{-2}$, and the second place after the binary point has weight $2^{-2}$.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) is equivalent to the binary value 0.01.** 0.25 = 1/4 = $2^{-2}$, and the second place after the binary point has weight $2^{-2}$.
 
    In binary, the places after the point have the weights 1/2, 1/4, 1/8, 1/16 and so on ($2^{-1}$, $2^{-2}$, $2^{-3}$, ...). So:
 
@@ -1322,6 +1572,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
 
    - A decimal fraction is exact in binary only if its denominator (in lowest terms) is a power of 2.
 
+   </details>
+
 6. **A half byte is known as** *[nipu bhai mcq 195]*  
    (a) Bug  
    (b) Nibble  
@@ -1329,7 +1581,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) Bit
 
    answer: b — Nibble  
-   explanation: **Correct answer: (b) Nibble.** Half a byte is 4 bits, and a group of 4 bits is called a nibble.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Nibble.** Half a byte is 4 bits, and a group of 4 bits is called a nibble.
 
    A *bit* is the smallest unit of data, a single 0 or 1. A *byte* is 8 bits. Half of that, 4 bits, is a *nibble* (sometimes spelled nybble). One nibble can hold 16 different values (0000 to 1111), so one hexadecimal digit fits exactly in one nibble. That is why one byte is always written as two hex digits, like 3F.
 
@@ -1351,6 +1607,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
 
    - One hex digit = one nibble; one BCD digit is also stored in one nibble.
 
+   </details>
+
 7. **The square 23 (answer in octol).** *[nipu bhai mcq 195]*  
    (a) 529  
    (b) 539  
@@ -1358,7 +1616,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) 650
 
    answer: c — 551  
-   explanation: **Correct answer: (c) 551.** Read 23 as an octal number: (23)₈ = 19, and 19² = 361 = (551)₈.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 551.** Read 23 as an octal number: (23)₈ = 19, and 19² = 361 = (551)₈.
 
    Step 1: convert (23)₈ to decimal.
 
@@ -1392,6 +1654,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - An octal number can only use digits 0 to 7, so 529 and 539 cannot even be valid octal numbers.
    - Octal ↔ binary: each octal digit = 3 bits.
 
+   </details>
+
 8. **If (123)$_5$ = (X3)$_Y$ then the number of possible values of x is** *[nipu bhai mcq 196]*  
    (a) 4  
    (b) 3  
@@ -1399,7 +1663,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) 1
 
    answer: c — 2  
-   explanation: **Correct answer: (c) 2.** (123)₅ = 38, so x·y + 3 = 38 gives x·y = 35. Only (x, y) = (1, 35) and (5, 7) are valid, so x can take 2 values.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 2.** (123)₅ = 38, so x·y + 3 = 38 gives x·y = 35. Only (x, y) = (1, 35) and (5, 7) are valid, so x can take 2 values.
 
    Step 1: convert (123)₅ to decimal.
 
@@ -1440,6 +1708,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - The smallest possible base is (largest digit in the number) + 1.
    - A similar GATE question, (123)₅ = (x8)ᵧ, gives x·y = 30 with y > 8, and the answer there is 3 solutions.
 
+   </details>
+
 9. **The binary equivalent of the decimal number 0.4375 is** *[nipu bhai mcq 196]*  
    (a) 0.0111  
    (b) 0.1011  
@@ -1447,7 +1717,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) 0.1010
 
    answer: a — 0.0111  
-   explanation: **Correct answer: (a) 0.0111.** 0.4375 = 0.25 + 0.125 + 0.0625 = $2^{-2} + 2^{-3} + 2^{-4}$, which is 0.0111 in binary.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 0.0111.** 0.4375 = 0.25 + 0.125 + 0.0625 = $2^{-2} + 2^{-3} + 2^{-4}$, which is 0.0111 in binary.
 
    Use the *multiply-by-2* method. Multiply the fraction by 2 again and again. The whole-number part (0 or 1) of each result is the next bit after the binary point:
 
@@ -1475,6 +1749,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - Place values after the binary point: 0.5, 0.25, 0.125, 0.0625, 0.03125.
    - 0.4375 = 7/16, and 7 = 0111, so the answer is "0111 shifted 4 places right".
 
+   </details>
+
 10. **Negative numbers can't be represented in** *[nipu bhai mcq 196]*  
    (a) Signed magnitude form  
    (b) 1's complement form  
@@ -1482,7 +1758,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) None of these
 
    answer: d — None of these  
-   explanation: **Correct answer: (d) None of these.** Sign-magnitude, 1's complement and 2's complement were all designed to represent negative numbers, so there is no listed form that cannot do it.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) None of these.** Sign-magnitude, 1's complement and 2's complement were all designed to represent negative numbers, so there is no listed form that cannot do it.
 
    All three are *signed number* systems. In each one, the leftmost bit (MSB) tells the sign: 0 for positive and 1 for negative.
 
@@ -1505,6 +1785,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - 8-bit ranges: sign-magnitude and 1's complement −127 to +127; 2's complement −128 to +127.
    - Modern CPUs use 2's complement because addition and subtraction use the same adder circuit.
 
+   </details>
+
 11. **(10110011100011110000)$_2$ in base 32 is** *[nipu bhai mcq 196]*  
    (a) 2214716  
    (b) 1192331  
@@ -1512,7 +1794,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) 11142316
 
    answer: a — 2214716  
-   explanation: **Correct answer: (a) 2214716.** Since 32 = $2^5$, group the bits in fives from the right: 10110 01110 00111 10000 = 22, 14, 7, 16.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 2214716.** Since 32 = $2^5$, group the bits in fives from the right: 10110 01110 00111 10000 = 22, 14, 7, 16.
 
    Each base-32 digit stands for exactly 5 bits, just as each hex digit stands for 4 bits and each octal digit for 3 bits. So you can convert by grouping, with no division needed.
 
@@ -1540,6 +1826,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - Always group integer bits starting from the right (the binary point), and add leading zeros to the last group if needed.
    - For a fraction part, group starting from the binary point going right, padding zeros at the end.
 
+   </details>
+
 12. **(1101101.1011)$_2$ = ( )$_{10}$** *[nipu bhai mcq 197]*  
    (a) 109.6875  
    (b) 109.7865  
@@ -1547,7 +1835,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) 119.08
 
    answer: a — 109.6875  
-   explanation: **Correct answer: (a) 109.6875.** The integer part 1101101 = 109, and the fraction part .1011 = 0.5 + 0.125 + 0.0625 = 0.6875.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 109.6875.** The integer part 1101101 = 109, and the fraction part .1011 = 0.5 + 0.125 + 0.0625 = 0.6875.
 
    To convert binary to decimal, multiply each bit by its place value and add. Place values to the left of the point are 1, 2, 4, 8, ... and to the right they are 1/2, 1/4, 1/8, 1/16, ...
 
@@ -1580,6 +1872,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - Shortcut: .1011 = 1011₂ / 16 = 11/16 = 0.6875.
    - Useful powers: $2^6$ = 64, $2^7$ = 128, $2^{-4}$ = 0.0625.
 
+   </details>
+
 13. **The decimal number + 122 is expressed in 2's complement form as** *[nipu bhai mcq 197]*  
    (a) 01111010  
    (b) 10000101  
@@ -1587,7 +1881,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) 01110010
 
    answer: a — 01111010  
-   explanation: **Correct answer: (a) 01111010.** In 2's complement, a positive number is stored as its normal binary form with a 0 sign bit, and 122 = 64 + 32 + 16 + 8 + 2 = 0111 1010.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 01111010.** In 2's complement, a positive number is stored as its normal binary form with a 0 sign bit, and 122 = 64 + 32 + 16 + 8 + 2 = 0111 1010.
 
    In *2's complement*, only negative numbers are changed (flip the bits and add 1). Positive numbers stay as they are, with the leftmost bit (MSB) equal to 0.
 
@@ -1611,6 +1909,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - Positive numbers look the same in sign-magnitude, 1's complement and 2's complement.
    - An 8-bit 2's complement number is negative exactly when its MSB is 1.
 
+   </details>
+
 14. **The 9's complement of 33 is** *[nipu bhai mcq 197]*  
    (a) 33  
    (b) 44  
@@ -1618,7 +1918,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) 66
 
    answer: d — 66  
-   explanation: **Correct answer: (d) 66.** The 9's complement of a decimal number is found by subtracting each digit from 9: 9 − 3 = 6 and 9 − 3 = 6, giving 66.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 66.** The 9's complement of a decimal number is found by subtracting each digit from 9: 9 − 3 = 6 and 9 − 3 = 6, giving 66.
 
    The *9's complement* is the decimal version of the 1's complement in binary. For an n-digit number N, it equals $(10^n - 1) - N$. For a 2-digit number, that is 99 − N:
 
@@ -1644,6 +1948,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - 10's complement = 9's complement + 1. So the 10's complement of 33 is 67.
    - Quick check: a number plus its 9's complement is always all 9s (33 + 66 = 99).
 
+   </details>
+
 15. **The 10's complement of 15 is** *[nipu bhai mcq 197]*  
    (a) 85  
    (b) 65  
@@ -1651,7 +1957,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) 25
 
    answer: a — 85  
-   explanation: **Correct answer: (a) 85.** The 10's complement of an n-digit number N is $10^n - N$; for 15 that is 100 − 15 = 85.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 85.** The 10's complement of an n-digit number N is $10^n - N$; for 15 that is 100 − 15 = 85.
 
    The *10's complement* is the decimal version of the binary 2's complement. There are two easy ways to find it:
 
@@ -1672,6 +1982,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - If there is no carry, the answer is negative: take the 10's complement of the sum and put a minus sign.
    - The binary twins: 9's ↔ 1's complement, 10's ↔ 2's complement.
 
+   </details>
+
 16. **The binary equivalent of (33)$_{10}$** *[nipu bhai mcq 197]*  
    (a) 100001  
    (b) 0010001  
@@ -1679,7 +1991,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) None of these
 
    answer: a — 100001  
-   explanation: **Correct answer: (a) 100001.** 33 = 32 + 1 = $2^5 + 2^0$, so the bits for 32 and 1 are 1 and the rest are 0: 100001.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 100001.** 33 = 32 + 1 = $2^5 + 2^0$, so the bits for 32 and 1 are 1 and the rest are 0: 100001.
 
    Use repeated division by 2 and read the remainders from bottom to top:
 
@@ -1706,6 +2022,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - A number of the form $2^k + 1$ is a 1, then (k − 1) zeros, then a 1: 9 = 1001, 17 = 10001, 33 = 100001, 65 = 1000001.
    - 33 in octal = 41, in hex = 21.
 
+   </details>
+
 17. **1101 – 0011 = ?** *[nipu bhai mcq 198]*  
    (a) 0110  
    (b) 0101  
@@ -1713,7 +2031,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) 0111
 
    answer: c — 1010  
-   explanation: **Correct answer: (c) 1010.** 1101₂ = 13 and 0011₂ = 3, and 13 − 3 = 10 = 1010₂.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 1010.** 1101₂ = 13 and 0011₂ = 3, and 13 − 3 = 10 = 1010₂.
 
    You can check this in decimal or do it directly in binary.
 
@@ -1745,6 +2067,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
 
    - A − B = A + (2's complement of B); if a carry comes out, drop it and the result is positive.
 
+   </details>
+
 18. **The result of the addition of the binary numbers 1101.111 and 1100.010 is** *[nipu bhai mcq 198]*  
    (a) 11011.111  
    (b) 11010.111  
@@ -1752,7 +2076,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) 11011.010
 
    answer: c — 11010.001  
-   explanation: **Correct answer: (c) 11010.001.** 1101.111 = 13.875 and 1100.010 = 12.25, and their sum 26.125 is 11010.001 in binary.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 11010.001.** 1101.111 = 13.875 and 1100.010 = 12.25, and their sum 26.125 is 11010.001 in binary.
 
    **Check in decimal:**
 
@@ -1788,6 +2116,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
 
    - Always line up the binary points before adding, just like decimal points.
 
+   </details>
+
 19. **With 2's complement representation, the range of values that can be represented on the data bus of 8-bit microprocessor is given by** *[nipu bhai mcq 199]*  
    (a) –128 to +127  
    (b) –127 to +128  
@@ -1795,7 +2125,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) –256 to +256
 
    answer: a — –128 to +127  
-   explanation: **Correct answer: (a) –128 to +127.** An n-bit 2's complement number covers $-2^{n-1}$ to $+(2^{n-1}-1)$; with n = 8 this is −128 to +127.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) –128 to +127.** An n-bit 2's complement number covers $-2^{n-1}$ to $+(2^{n-1}-1)$; with n = 8 this is −128 to +127.
 
    An 8-bit data bus carries 8 bits at a time, so there are $2^8$ = 256 different patterns. In 2's complement:
 
@@ -1821,6 +2155,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - In C, a `signed char` is 8 bits: −128 to 127.
    - Adding 1 to +127 in 8-bit 2's complement gives −128; this is called *overflow*.
 
+   </details>
+
 20. **Determine the value of x if (211)$_x$ = (152)$_8$** *[nipu bhai mcq 225]*  
    (a) –7.5  
    (b) – 6.5  
@@ -1828,7 +2164,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) 0
 
    answer: c — 7  
-   explanation: **Correct answer: (c) 7.** (152)₈ = 106, so 2x² + x + 1 = 106. This gives x = 7 or x = −7.5, and a base must be a positive whole number, so x = 7.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 7.** (152)₈ = 106, so 2x² + x + 1 = 106. This gives x = 7 or x = −7.5, and a base must be a positive whole number, so x = 7.
 
    Step 1: convert (152)₈ to decimal.
 
@@ -1861,6 +2201,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - The base must be greater than the largest digit in the number.
    - Octal place values: 1, 8, 64, 512.
 
+   </details>
+
 21. **Multiplication of (296)$_{12}$ and (57)$_{12}$ is** *[nipu bhai mcq 225]*  
    (a) 11706  
    (b) 13706  
@@ -1868,7 +2210,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) None of these
 
    answer: b — 13706  
-   explanation: **Correct answer: (b) 13706.** (296)₁₂ = 402 and (57)₁₂ = 67; 402 × 67 = 26934, which is (13706)₁₂.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 13706.** (296)₁₂ = 402 and (57)₁₂ = 67; 402 × 67 = 26934, which is (13706)₁₂.
 
    The easiest way is to convert to decimal, multiply, and convert back.
 
@@ -1906,6 +2252,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - Base 12 uses digits 0 to 9 plus two extra symbols (often A = 10, B = 11).
    - Powers of 12: 12, 144, 1728, 20736.
 
+   </details>
+
 22. **(11)$_2$ + (22)$_3$ + (44)$_5$ + (66)$_7$ is** *[nipu bhai mcq 225]*  
    (a) (55)$_6$  
    (b) (155)$_6$  
@@ -1913,7 +2261,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) None of these
 
    answer: d — None of these  
-   explanation: **Correct answer: (d) None of these.** The sum is 3 + 8 + 24 + 48 = 83 in decimal, which is (215)₆, and that is not among the options.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) None of these.** The sum is 3 + 8 + 24 + 48 = 83 in decimal, which is (215)₆, and that is not among the options.
 
    Step 1: convert each number to decimal.
 
@@ -1946,6 +2298,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - Each number here has the pattern "dd" in base (d + 1), and such a number equals $d(b + 1)$. So (11)₂ = 1×3, (22)₃ = 2×4, (44)₅ = 4×6, (66)₇ = 6×8.
    - The largest 2-digit number in base b is $b^2 - 1$, e.g. (66)₇ = 48 = 49 − 1.
 
+   </details>
+
 23. **10th element of base-3 number system is** *[nipu bhai mcq 225]*  
    (a) 22  
    (b) 12  
@@ -1953,7 +2307,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) None of these
 
    answer: c — 100  
-   explanation: **Correct answer: (c) 100.** Counting in base 3 from zero gives 0, 1, 2, 10, 11, 12, 20, 21, 22, 100, so the 10th number is 100.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 100.** Counting in base 3 from zero gives 0, 1, 2, 10, 11, 12, 20, 21, 22, 100, so the 10th number is 100.
 
    Base 3 (ternary) uses only the digits 0, 1 and 2. When a digit passes 2, it goes back to 0 and carries 1 to the next place, just as 9 rolls over to 10 in decimal.
 
@@ -1977,6 +2335,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - The largest n-digit number in base b is $b^n - 1$ (in base 3: 22₃ = 8).
    - Base 3 place values: 1, 3, 9, 27, 81.
 
+   </details>
+
 24. **When we subtract 3 from 2, the answer is------** *[nipu bhai mcq 228]*  
    (a) 0001  
    (b) 1101  
@@ -1984,7 +2344,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) 1111
 
    answer: d — 1111  
-   explanation: **Correct answer: (d) 1111.** 2 − 3 = −1, and in 4-bit 2's complement −1 is written as `1111`.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 1111.** 2 − 3 = −1, and in 4-bit 2's complement −1 is written as `1111`.
 
    Computers do subtraction by adding the *2's complement* (the negative form) of the second number. The 2's complement of a number is found by flipping every bit (1's complement) and then adding 1.
 
@@ -2006,6 +2370,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - All 1s (`1111`, `11111111`) always means −1 in 2's complement.
    - 4-bit 2's complement range: −8 to +7; n bits: $-2^{n-1}$ to $2^{n-1}-1$.
 
+   </details>
+
 25. **Any signed negative binary number is recognized by its ______** *[nipu bhai mcq 231]*  
    (a) MSB  
    (b) LSB  
@@ -2013,7 +2379,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) Nibble
 
    answer: a — MSB  
-   explanation: **Correct answer: (a) MSB.** In a signed binary number, the *Most Significant Bit* (MSB, the leftmost bit) is the sign bit. A 1 there means the number is negative.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) MSB.** In a signed binary number, the *Most Significant Bit* (MSB, the leftmost bit) is the sign bit. A 1 there means the number is negative.
 
    In signed representations (sign-magnitude, 1's complement and 2's complement) the leftmost bit is kept for the sign. 0 means positive (or zero) and 1 means negative. For example, in 8-bit 2's complement, `10000101` is negative because its MSB is 1, and `00000101` is +5.
 
@@ -2028,6 +2398,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - 8-bit ranges: sign-magnitude and 1's complement −127 to +127; 2's complement −128 to +127.
    - LSB = 0 → even number; LSB = 1 → odd number.
 
+   </details>
+
 26. **What is the binary equivalent of decimal 25?** *[nipu bhai mcq clouditorg exam]*  
    (a) 10101  
    (b) 11010  
@@ -2035,7 +2407,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) 11001
 
    answer: d — 11001  
-   explanation: **Correct answer: (d) 11001.** 25 = 16 + 8 + 1, so the bits for 16, 8 and 1 are 1 and the rest are 0: `11001`.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 11001.** 25 = 16 + 8 + 1, so the bits for 16, 8 and 1 are 1 and the rest are 0: `11001`.
 
    To change a decimal number to binary, divide by 2 again and again and write down the remainders. Then read the remainders from bottom to top.
 
@@ -2059,6 +2435,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - An odd number always ends in 1 in binary; an even number ends in 0.
    - Quick ones: 10 = `1010`, 15 = `1111`, 16 = `10000`, 31 = `11111`, 32 = `100000`.
 
+   </details>
+
 27. **The IEEE 754 single-precision hexadecimal representation of 10.25 is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
    (a) 41A40000  
    (b) 41240000  
@@ -2066,7 +2444,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) 41200000
 
    answer: b — 41240000  
-   explanation: **Correct answer: (b) 41240000.** 10.25 = `1010.01` in binary = $1.01001 \times 2^3$. Sign = 0, biased exponent = 3 + 127 = 130 = `10000010`, mantissa = `0100100…0`, which gives `0x41240000`.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 41240000.** 10.25 = `1010.01` in binary = $1.01001 \times 2^3$. Sign = 0, biased exponent = 3 + 127 = 130 = `10000010`, mantissa = `0100100…0`, which gives `0x41240000`.
 
    IEEE 754 *single precision* stores a real number in 32 bits: 1 sign bit, 8 exponent bits and 23 mantissa (fraction) bits. The exponent is stored with a *bias* of 127, which means we add 127 to the real exponent. The leading 1 before the binary point is not stored (it is the *hidden bit*).
 
@@ -2094,6 +2476,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - Exponent all 0s → zero or denormal; all 1s → infinity or NaN.
    - 1.0 in single precision = `0x3F800000`.
 
+   </details>
+
 28. **The 8-bit two's complement representation of -58 is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
    (a) 11000101  
    (b) 11000110  
@@ -2101,7 +2485,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) 10111010
 
    answer: b — 11000110  
-   explanation: **Correct answer: (b) 11000110.** Write +58 in 8 bits, flip every bit, then add 1.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 11000110.** Write +58 in 8 bits, flip every bit, then add 1.
 
    The *2's complement* of a number is how computers store its negative. To get −N, take the binary of +N, invert every bit (this is the 1's complement), and add 1.
 
@@ -2122,6 +2510,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - In 2's complement the MSB has weight $-2^{n-1}$ (−128 for 8 bits).
    - Sign-magnitude, 1's complement and 2's complement differ only for negative numbers; positive numbers look the same in all three.
 
+   </details>
+
 29. **Which of the following is the representation of a number in base-2 (binary)?** *[nipu bhai mcq 660]*  
    (a) 1011  
    (b) 347  
@@ -2129,7 +2519,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) 912
 
    answer: a — 1011  
-   explanation: **Correct answer: (a) 1011.** A binary (base-2) number can use only the digits 0 and 1, and `1011` uses only those.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 1011.** A binary (base-2) number can use only the digits 0 and 1, and `1011` uses only those.
 
    In any base *b*, the allowed digits are 0 to *b* − 1. So base 2 allows 0 and 1; base 8 (octal) allows 0–7; base 10 allows 0–9; base 16 (hexadecimal) allows 0–9 and A–F. `1011` in binary is 8 + 0 + 2 + 1 = 11 in decimal.
 
@@ -2149,6 +2543,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - The largest digit is always base − 1.
    - 1 octal digit = 3 bits; 1 hex digit = 4 bits.
 
+   </details>
+
 30. **The hexadecimal number 3A7 is equal to which decimal number?** *[nipu bhai mcq 763]*  
    (a) 839  
    (b) 935  
@@ -2156,7 +2552,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) 967
 
    answer: b — 935  
-   explanation: **Correct answer: (b) 935.** $3A7_{16} = 3 \times 16^2 + 10 \times 16^1 + 7 \times 16^0 = 768 + 160 + 7 = 935$.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 935.** $3A7_{16} = 3 \times 16^2 + 10 \times 16^1 + 7 \times 16^0 = 768 + 160 + 7 = 935$.
 
    To convert a hexadecimal (base-16) number to decimal, multiply each digit by 16 raised to its position (counting from 0 on the right) and add the results. In hex, A = 10, B = 11, C = 12, D = 13, E = 14, F = 15.
 
@@ -2173,6 +2573,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - Hex to binary: replace each digit by 4 bits. 3A7 = `0011 1010 0111`.
    - FF = 255, 100 (hex) = 256, FFFF = 65535.
 
+   </details>
+
 31. **The accuracy of the floating-point number representable in two 16-bit words of a computer is approximately** *[nipu bhai mcq 716]*  
    (a) 16 digits  
    (b) 6 digits  
@@ -2180,7 +2582,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) all of them
 
    answer: b — 6 digits  
-   explanation: **Correct answer: (b) 6 digits.** Two 16-bit words make 32 bits, which is a single-precision float. Its mantissa has about 24 bits, and 24 bits can hold only about 6–7 decimal digits reliably.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 6 digits.** Two 16-bit words make 32 bits, which is a single-precision float. Its mantissa has about 24 bits, and 24 bits can hold only about 6–7 decimal digits reliably.
 
    A *floating-point* number is stored as sign, exponent and *mantissa* (the significant digits). The accuracy depends only on the mantissa bits. Each decimal digit needs about 3.32 bits ($\log_2 10$). In a 32-bit format, some bits go to the sign and exponent, so the mantissa has roughly 23–24 bits. 24 bits ÷ 3.32 ≈ 7.2, so the number is reliable to about 6 (sometimes 7) significant decimal digits. The standard answer for this classic question is **6 digits**.
 
@@ -2197,6 +2603,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    | Double | 64 | 52 (+1 hidden) | about 15–16 digits |
 
    - Mantissa decides precision (accuracy); exponent decides range.
+
+   </details>
 
 ## Sequential Circuits (Flip-Flops) (30)
 
@@ -2222,7 +2630,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) 2 2 1
 
    answer: c — 1 1 2  
-   explanation: **Correct answer: (c) 1 1 2.** A multiplexer and an ALU are *combinational* circuits (1), while a register is a *sequential* circuit (2).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 1 1 2.** A multiplexer and an ALU are *combinational* circuits (1), while a register is a *sequential* circuit (2).
 
    A *combinational circuit* gives an output that depends only on its present inputs; it has no memory. A *sequential circuit* gives an output that depends on the present inputs **and** on past history, because it contains memory elements such as flip-flops.
 
@@ -2245,6 +2657,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
 
    - Combinational: no memory, no clock, no feedback. Sequential: memory + usually a clock + feedback.
 
+   </details>
+
 2. **The clock signals are used in sequential logic circuits to** *[nipu bhai mcq 221]*  
    (a) Tell the time of the day  
    (b) Tell how much time has elapsed since the system was turned on  
@@ -2252,7 +2666,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) Synchronize events in various parts of system
 
    answer: d — Synchronize events in various parts of system  
-   explanation: **Correct answer: (d) Synchronize events in various parts of system.** The clock is a regular square wave that tells every flip-flop *when* to change state, so all parts of the circuit work in step.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Synchronize events in various parts of system.** The clock is a regular square wave that tells every flip-flop *when* to change state, so all parts of the circuit work in step.
 
    A *clock signal* is a periodic pulse train (0, 1, 0, 1 …). In a *synchronous* sequential circuit, flip-flops change their outputs only at a clock edge (rising or falling) or level. Because every flip-flop sees the same clock, all state changes happen at the same moment. This prevents parts of the system from reading half-changed data.
 
@@ -2266,6 +2684,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - Clock period T = 1/f. A 1 MHz clock has T = 1 µs.
    - Triggering types: level-triggered (latch) and edge-triggered (positive edge ↑ or negative edge ↓).
 
+   </details>
+
 3. **A 2 MHz signal is applied to the input of a J-K flip-flop which is operating in the "toggle' mode. The frequency of the signal at the output will be** *[nipu bhai mcq 221]*  
    (a) 1 MHz  
    (b) 2 MHz  
@@ -2273,7 +2693,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) 8 MHz
 
    answer: a — 1 MHz  
-   explanation: **Correct answer: (a) 1 MHz.** In toggle mode (J = K = 1) the output flips once on every clock edge, so it takes two clock pulses for one full output cycle. The output frequency is half the input: 2 MHz ÷ 2 = 1 MHz.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 1 MHz.** In toggle mode (J = K = 1) the output flips once on every clock edge, so it takes two clock pulses for one full output cycle. The output frequency is half the input: 2 MHz ÷ 2 = 1 MHz.
 
    When J and K are both 1, a JK flip-flop *toggles* — its output Q becomes the opposite of what it was at each active clock edge. Q goes high on one pulse and low on the next, so one output period covers two input periods. That is why a toggling flip-flop is a *divide-by-2* circuit.
 
@@ -2289,6 +2713,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - Example: 3 flip-flops on a 16 kHz clock → 16/8 = 2 kHz.
    - A T flip-flop with T = 1, or a JK with J = K = 1, or a D flip-flop with D = Q̄, all toggle.
 
+   </details>
+
 4. **Which of the following circuit is called latch** *[nipu bhai mcq 221]*  
    (a) AND circuit  
    (b) NAND circuit  
@@ -2296,7 +2722,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) ROM circuit
 
    answer: c — Flip-flop  
-   explanation: **Correct answer: (c) Flip-flop.** A latch is the simplest kind of flip-flop: a *bistable* circuit (it has two stable states) that stores one bit.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Flip-flop.** A latch is the simplest kind of flip-flop: a *bistable* circuit (it has two stable states) that stores one bit.
 
    A *latch* is made by cross-coupling two NOR or two NAND gates, so each gate's output feeds the other gate's input. This feedback lets it "latch" (hold) a 0 or a 1. Many textbooks call the basic SR latch an "SR flip-flop", which is why the answer is flip-flop. The modern difference is only in triggering: a latch is *level-triggered* (it follows the input while enable is high), whereas an edge-triggered flip-flop changes only at a clock edge.
 
@@ -2315,6 +2745,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - SR latch from NOR gates: active-high inputs. From NAND gates: active-low inputs.
    - Both latch and flip-flop store 1 bit.
 
+   </details>
+
 5. **T flip-flop is commonly used as** *[nipu bhai mcq 221]*  
    (a) A digital counter only  
    (b) A delay switch  
@@ -2322,7 +2754,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) None of these
 
    answer: c — A digital counter and frequency divider  
-   explanation: **Correct answer: (c) A digital counter and frequency divider.** A T (toggle) flip-flop flips its output on every clock pulse when T = 1. This halving action makes it the basic building block of counters and frequency dividers.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) A digital counter and frequency divider.** A T (toggle) flip-flop flips its output on every clock pulse when T = 1. This halving action makes it the basic building block of counters and frequency dividers.
 
    A *T flip-flop* has one input, T. If T = 0, the output Q stays the same. If T = 1, Q changes to its opposite at every clock edge. Because Q changes once per clock pulse, its frequency is half the clock frequency — this is *frequency division*. If you chain several T flip-flops, each stage divides by 2 again, and their outputs together count in binary (0, 1, 2, 3 …) — this is a *counter*.
 
@@ -2342,6 +2778,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - T flip-flop characteristic equation: $Q_{n+1} = T \oplus Q_n$.
    - T flip-flop = JK flip-flop with J and K tied together.
 
+   </details>
+
 6. **When a J-K flip-flop is constructed from an SRflip-flop** *[nipu bhai mcq 221]*  
    (a) S JQ, R = K + JQ  
    (b) J=S, K=R  
@@ -2349,7 +2787,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) S = JQ, R = KQ
 
    answer: d — S = JQ, R = KQ  
-   explanation: **Correct answer: (d) S = JQ, R = KQ** — read correctly as **S = JQ̄, R = KQ**. The bar over the first Q was lost in printing.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) S = JQ, R = KQ** — read correctly as **S = JQ̄, R = KQ**. The bar over the first Q was lost in printing.
 
    To convert an SR flip-flop into a JK flip-flop, we add logic in front of S and R so that the circuit behaves like JK. We write the JK truth table, find which S and R values give each next state (using the SR *excitation table*, which tells us which inputs cause a given change), and simplify with K-maps. The result is:
 
@@ -2370,6 +2812,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - JK → D: J = D, K = D̄.
    - JK characteristic equation: $Q_{n+1} = J\bar{Q}_n + \bar{K}Q_n$.
 
+   </details>
+
 7. **The following arrangement of master-slave flip flops has the initial state of P, Q as 0, 1 (respectively). After three clock cycles the output state P, Q (respectively).** *[nipu bhai mcq 222]*  
    (a) 1,0  
    (b) 1, 1  
@@ -2377,7 +2821,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) 0, 1
 
    answer: a — 1,0  
-   explanation: **Correct answer: (a) 1, 0.** This is GATE CSE 2000. In the circuit, flip-flop P toggles on every clock pulse, and flip-flop Q is a D-type that copies the old value of P. After three pulses, P = 1 and Q = 0.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 1, 0.** This is GATE CSE 2000. In the circuit, flip-flop P toggles on every clock pulse, and flip-flop Q is a D-type that copies the old value of P. After three pulses, P = 1 and Q = 0.
 
    A *master-slave* flip-flop is two latches in series. The master takes the input while the clock is high, and the slave passes it to the output when the clock goes low. So the output changes only once per clock pulse, which removes the *race-around* problem of a JK flip-flop.
 
@@ -2403,6 +2851,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - It is used to avoid the race-around condition (J = K = 1 with a wide clock pulse).
    - A D flip-flop fed from another flip-flop's output acts as a one-pulse delay.
 
+   </details>
+
 8. **The number of columns is a state table for a sequential circuit with 'm' flip-flops and 'n' inputs** *[nipu bhai mcq 222]*  
    (a) m + n  
    (b) m + 2n  
@@ -2410,7 +2860,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) 2m + 2n
 
    answer: c — 2m + n  
-   explanation: **Correct answer: (c) 2m + n.** A state table has one column for each present-state bit (m), one for each input (n) and one for each next-state bit (m), so m + n + m = 2m + n (output columns are not counted here).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 2m + n.** A state table has one column for each present-state bit (m), one for each input (n) and one for each next-state bit (m), so m + n + m = 2m + n (output columns are not counted here).
 
    A *state table* lists, for every present state and every input combination, what the next state will be. With m flip-flops, the present state needs m bits and the next state needs m bits. With n inputs, we need n input columns. Adding them gives 2m + n columns. (If the circuit has outputs, one more column per output is added, but the standard textbook answer ignores them.)
 
@@ -2427,6 +2881,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - Flip-flops needed for k states = $\lceil \log_2 k \rceil$.
    - Mealy machine: output depends on state and input. Moore machine: output depends on state only.
 
+   </details>
+
 9. **In a positive edge triggered JK flip-flop, a low J and a low K produces** *[nipu bhai mcq 222]*  
    (a) High state  
    (b) Low state  
@@ -2434,7 +2890,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) No change
 
    answer: d — No change  
-   explanation: **Correct answer: (d) No change.** In a JK flip-flop, J = 0 and K = 0 is the *hold* condition: at the clock edge the output keeps its previous value.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) No change.** In a JK flip-flop, J = 0 and K = 0 is the *hold* condition: at the clock edge the output keeps its previous value.
 
    A *JK flip-flop* has two inputs. J acts like "set" and K acts like "reset". *Positive edge triggered* means the flip-flop looks at J and K only at the moment the clock goes from 0 to 1. If both J and K are low, neither set nor reset is asked for, so Q stays as it was.
 
@@ -2454,6 +2914,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - Characteristic equation: $Q_{n+1} = J\bar{Q}_n + \bar{K}Q_n$.
    - SR flip-flop: S = R = 1 is invalid; JK fixes this by toggling.
 
+   </details>
+
 10. **Flip-Flop is used to store bit information** *[nipu bhai mcq 222]*  
    (a) 0  
    (b) 1  
@@ -2461,7 +2923,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) None of these
 
    answer: c — Either 0 or 1  
-   explanation: **Correct answer: (c) Either 0 or 1.** A flip-flop is a one-bit memory. At any time it holds exactly one binary value, which can be 0 or 1.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Either 0 or 1.** A flip-flop is a one-bit memory. At any time it holds exactly one binary value, which can be 0 or 1.
 
    A flip-flop is *bistable*: it has two stable states, called set (Q = 1) and reset (Q = 0). It stays in whichever state it is put in until an input changes it. So it can store a 0 or a 1, but only one of them at a time. To store more bits, many flip-flops are grouped into a *register* (for example, 8 flip-flops store one byte).
 
@@ -2475,6 +2941,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - Flip-flops are the storage cells of SRAM and of CPU registers.
    - Outputs Q and Q̄ are always complements of each other in a valid state.
 
+   </details>
+
 11. **Preset and clear are present in clocked RS flip-flop because** *[nipu bhai mcq 223]*  
    (a) When power is switched off, the state of flip- flop is retained.  
    (b) When power is switched on, the state of flip- flop is uncertain.  
@@ -2482,7 +2950,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) Both (b) and (c)
 
    answer: d — Both (b) and (c)  
-   explanation: **Correct answer: (d) Both (b) and (c).** When power is first switched on, a flip-flop can come up in either state at random. Preset and clear let us force it into a known starting state before normal clocked operation begins.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Both (b) and (c).** When power is first switched on, a flip-flop can come up in either state at random. Preset and clear let us force it into a known starting state before normal clocked operation begins.
 
    *Preset* (PR) forces Q = 1 and *clear* (CLR) forces Q = 0. They are *asynchronous* inputs, which means they work immediately, without waiting for the clock. At power-on, the cross-coupled gates inside a flip-flop settle in an unpredictable state. A counter or register that starts from a random value would give wrong results, so the designer uses clear (or preset) to set an initial condition first.
 
@@ -2496,6 +2968,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - They are often *active-low* (shown with a bubble): they act when the pin is 0.
    - Preset and clear must not be active at the same time.
 
+   </details>
+
 12. **The sequential circuit contains** *[nipu bhai mcq 223]*  
    (a) Combinational circuit and memory elements  
    (b) Only combinational circuit with clock  
@@ -2503,7 +2977,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) Any of these
 
    answer: a — Combinational circuit and memory elements  
-   explanation: **Correct answer: (a) Combinational circuit and memory elements.** A sequential circuit is a combinational logic block plus memory elements (flip-flops) whose stored state is fed back into the logic.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Combinational circuit and memory elements.** A sequential circuit is a combinational logic block plus memory elements (flip-flops) whose stored state is fed back into the logic.
 
    In a *sequential circuit*, the output depends on the present inputs **and** on the present state stored in memory. The combinational part computes the outputs and the next state. The memory part (flip-flops) stores that next state and feeds it back as the present state on the next clock pulse. This feedback is what gives the circuit "memory".
 
@@ -2520,6 +2998,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - Examples of sequential circuits: flip-flops, registers, counters, FSMs.
    - Mealy model: output = f(state, input). Moore model: output = f(state).
 
+   </details>
+
 13. **The flip-flop can be constructed using only** *[nipu bhai mcq 223]*  
    (a) AND gates  
    (b) OR gates  
@@ -2527,7 +3007,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) Universal gates
 
    answer: d — Universal gates  
-   explanation: **Correct answer: (d) Universal gates.** A flip-flop can be built using only NAND gates or only NOR gates. NAND and NOR are called *universal gates* because any logic circuit can be made from just one of them.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Universal gates.** A flip-flop can be built using only NAND gates or only NOR gates. NAND and NOR are called *universal gates* because any logic circuit can be made from just one of them.
 
    The basic SR latch is two NOR gates (or two NAND gates) cross-coupled, meaning each gate's output goes into the other gate's input. This feedback loop is what stores the bit. Adding more NAND gates for the clock gives a clocked SR flip-flop, and with feedback from Q and Q̄ it becomes a JK flip-flop — all with NAND gates only.
 
@@ -2541,6 +3025,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - NOT from NAND: tie both inputs together.
    - SR latch with NOR gates → active-high inputs; with NAND gates → active-low inputs (S̄R̄ latch).
    - Minimum gates: NOT = 1 NAND, AND = 2 NAND, OR = 3 NAND, XOR = 4 NAND.
+
+   </details>
 
 14. **In clocked RS flip-flop, the output is remain as previous output until** *[nipu bhai mcq 223]*  
    Truth table of clocked RS flip-flop is:
@@ -2562,7 +3048,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) R = 1, S = 1
 
    answer: c — R = 0, S = 0  
-   explanation: **Correct answer: (c) R = 0, S = 0.** With S = 0 and R = 0, the clocked RS flip-flop neither sets nor resets, so the output stays at its previous value.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) R = 0, S = 0.** With S = 0 and R = 0, the clocked RS flip-flop neither sets nor resets, so the output stays at its previous value.
 
    A *clocked RS flip-flop* is an RS latch with two extra AND/NAND gates that let S and R through only while the clock pulse (CP) is 1. During a clock pulse:
 
@@ -2583,6 +3073,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - S = R = 1 is invalid in SR; JK turns it into toggle.
    - With CP = 0 a clocked flip-flop ignores its inputs.
 
+   </details>
+
 15. **The JK flip-flop is obtained by adding** *[nipu bhai mcq 223]*  
    (a) 2 AND gate to the input of RS flip-flop.  
    (b) 2 AND gate to the input of clocked SR flip-flop with feedback of outputs of RS flip-flop  
@@ -2590,7 +3082,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) Not possible
 
    answer: b — 2 AND gate to the input of clocked SR flip-flop with feedback of outputs of RS flip-flop  
-   explanation: **Correct answer: (b) 2 AND gates to the input of a clocked SR flip-flop with feedback of the outputs.** A JK flip-flop is a clocked SR flip-flop whose two input AND (or NAND) gates also receive feedback from Q̄ and Q.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 2 AND gates to the input of a clocked SR flip-flop with feedback of the outputs.** A JK flip-flop is a clocked SR flip-flop whose two input AND (or NAND) gates also receive feedback from Q̄ and Q.
 
    In the JK circuit, the J gate gets J, the clock and **Q̄**, and the K gate gets K, the clock and **Q**. Because of this feedback, J can act only when Q = 0 and K can act only when Q = 1. So even when J = K = 1, only one gate is open at a time, and the output simply toggles instead of entering the invalid S = R = 1 state.
 
@@ -2607,6 +3103,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - J = K = 1 → toggle; with a long clock pulse this causes the *race-around condition*.
    - Race-around is fixed by a master-slave or an edge-triggered JK flip-flop.
 
+   </details>
+
 16. **Which of the following problem of RS flip-flop is eliminated by JK flip-flop?** *[nipu bhai mcq 223]*  
    (a) S = R = 1  
    (b) CP = D  
@@ -2614,7 +3112,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) R = 0, CP = 0
 
    answer: a — S = R = 1  
-   explanation: **Correct answer: (a) S = R = 1.** In an RS flip-flop, S = R = 1 is the invalid (forbidden) input, because it tries to set and reset at the same time. The JK flip-flop removes this problem: J = K = 1 simply makes the output toggle.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) S = R = 1.** In an RS flip-flop, S = R = 1 is the invalid (forbidden) input, because it tries to set and reset at the same time. The JK flip-flop removes this problem: J = K = 1 simply makes the output toggle.
 
    In an RS flip-flop built from NOR gates, S = R = 1 forces both Q and Q̄ to 0, which breaks the rule that they must be opposites. When the inputs go back to 0, the final state is unpredictable. The JK flip-flop feeds Q and Q̄ back to its input gates, so only one of the two gates can be enabled at a time. With J = K = 1, the output just flips to its complement.
 
@@ -2633,6 +3135,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
 
    - JK solves SR's invalid state; master-slave JK solves JK's race-around.
 
+   </details>
+
 17. **The number of states in state diagram determines** *[nipu bhai mcq 224]*  
    (a) Number of inputs  
    (b) Number of flip-flops  
@@ -2640,7 +3144,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) Number of combinations of inputs
 
    answer: b — Number of flip-flops  
-   explanation: **Correct answer: (b) Number of flip-flops.** Each state in the state diagram must be stored as a binary code, and n flip-flops can store $2^n$ different codes. So the number of states decides how many flip-flops are needed: $n = \lceil \log_2 k \rceil$ for k states.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Number of flip-flops.** Each state in the state diagram must be stored as a binary code, and n flip-flops can store $2^n$ different codes. So the number of states decides how many flip-flops are needed: $n = \lceil \log_2 k \rceil$ for k states.
 
    A *state diagram* shows the states of a sequential circuit as circles and the transitions between them as arrows. To build the circuit, each state is given a binary code (*state assignment*). With k states we need enough bits to give each state a unique code. For example, 5 states need 3 flip-flops ($2^2 = 4 < 5 \le 8 = 2^3$).
 
@@ -2654,6 +3162,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - A mod-N counter has N states; mod-10 (decade) counter needs 4 flip-flops.
    - n flip-flops → maximum $2^n$ states; a ring counter uses only n of them, a Johnson counter uses 2n.
 
+   </details>
+
 18. **A toggle operation cannot be performed using asingle** *[nipu bhai mcq 224]*  
    (a) NOR gate  
    (b) AND gate  
@@ -2661,7 +3171,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) XOR gate
 
    answer: b — AND gate  
-   explanation: **Correct answer: (b) AND gate.** To toggle, a circuit must be able to *invert* (turn 1 into 0 and 0 into 1). A single AND gate can never invert its input, so it cannot toggle.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) AND gate.** To toggle, a circuit must be able to *invert* (turn 1 into 0 and 0 into 1). A single AND gate can never invert its input, so it cannot toggle.
 
    *Toggling* means the output becomes the complement of a signal. With one input tied to a control value, NAND, NOR and XOR can all produce an inverted output:
 
@@ -2681,6 +3195,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - AND and OR are non-inverting; NAND, NOR, NOT, XOR (with 1) can invert.
    - AND gate is used as an *enable* gate: A·1 = A, A·0 = 0.
 
+   </details>
+
 19. **State transition table and state transition diagram form part of the design steps in** *[nipu bhai mcq 224]*  
    (a) Combinational circuits  
    (b) Amplifier circuits  
@@ -2688,7 +3204,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) Sequential circuits
 
    answer: d — Sequential circuits  
-   explanation: **Correct answer: (d) Sequential circuits.** The state transition table and state transition diagram describe how a circuit moves from one stored state to the next. Only sequential circuits have stored states, so these are steps in sequential circuit design.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Sequential circuits.** The state transition table and state transition diagram describe how a circuit moves from one stored state to the next. Only sequential circuits have stored states, so these are steps in sequential circuit design.
 
    The usual design steps for a synchronous sequential circuit are:
 
@@ -2709,6 +3229,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - *Excitation table* = which inputs are needed to move a flip-flop from present state to next state.
    - *Characteristic table* = next state for given inputs and present state.
 
+   </details>
+
 20. **Clock signals are used in sequential logic circuits to** *[nipu bhai mcq 225]*  
    (a) Tell the time of the day  
    (b) Tell how much time has elapsed since the system was turned on  
@@ -2716,7 +3238,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) Synchronize events in various parts of a system
 
    answer: d — Synchronize events in various parts of a system  
-   explanation: **Correct answer: (d) Synchronize events in various parts of a system.** The clock is a common timing signal; all flip-flops change state together at its edges, so the whole system stays in step.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Synchronize events in various parts of a system.** The clock is a common timing signal; all flip-flops change state together at its edges, so the whole system stays in step.
 
    A *clock* is a square wave that repeats at a fixed frequency. In a *synchronous* system every flip-flop is connected to the same clock, so the outputs only change at the active edge. Between edges, the combinational logic has time to settle. This keeps data consistent across the CPU, registers and counters.
 
@@ -2731,6 +3257,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - Duty cycle = high time ÷ period × 100%; a perfect square wave has 50%.
    - Clock skew = the same clock edge arriving at different flip-flops at different times.
 
+   </details>
+
 21. **The S-R, J-K and D inputs are called ______** *[nipu bhai mcq 231]*  
    (a) Asynchronous inputs  
    (b) Synchronous inputs  
@@ -2738,7 +3266,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) Unidirectional inputs
 
    answer: b — Synchronous inputs  
-   explanation: **Correct answer: (b) Synchronous inputs.** The S-R, J-K and D inputs affect the output only at the active clock edge, so they are *synchronous* (clock-controlled) inputs.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Synchronous inputs.** The S-R, J-K and D inputs affect the output only at the active clock edge, so they are *synchronous* (clock-controlled) inputs.
 
    A *synchronous input* is one whose effect waits for the clock. For example, in a D flip-flop, changing D does nothing until the next clock edge; only then does Q copy D. In contrast, *asynchronous inputs* — preset (PRE) and clear (CLR) — act at once, whatever the clock is doing. They are used to force a starting state.
 
@@ -2755,6 +3287,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
 
    - Preset → Q = 1; Clear → Q = 0. They are usually active-low.
 
+   </details>
+
 22. **Flip-flops are ______** *[nipu bhai mcq 231]*  
    (a) Stable devices  
    (b) Astable devices  
@@ -2762,7 +3296,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) Monostable devices
 
    answer: c — Bistable devices  
-   explanation: **Correct answer: (c) Bistable devices.** A flip-flop has two stable states — Q = 0 and Q = 1 — and stays in either one until an input changes it. "Bi" means two, so it is *bistable*.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Bistable devices.** A flip-flop has two stable states — Q = 0 and Q = 1 — and stays in either one until an input changes it. "Bi" means two, so it is *bistable*.
 
    Flip-flops belong to a family of circuits called *multivibrators*, which are classified by how many stable states they have:
 
@@ -2784,6 +3322,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
 
    - The 555 timer can work as astable or monostable.
 
+   </details>
+
 23. **Which of the following is the Universal Flip-flop?** *[nipu bhai mcq 231]*  
    (a) S-R flip-flop  
    (b) J-K flip-flop  
@@ -2791,7 +3331,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) D Flip-flop
 
    answer: b — J-K flip-flop  
-   explanation: **Correct answer: (b) J-K flip-flop.** A JK flip-flop can be wired to behave like an SR, a D or a T flip-flop, so it is called the *universal flip-flop*.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) J-K flip-flop.** A JK flip-flop can be wired to behave like an SR, a D or a T flip-flop, so it is called the *universal flip-flop*.
 
    A *flip-flop* is a clocked circuit that stores one bit. The JK flip-flop is an improved SR flip-flop. It uses feedback from Q and Q' so that the input J = K = 1 no longer gives an invalid output; instead the output *toggles* (flips). Because all four input pairs are useful, you can make any other flip-flop from it:
 
@@ -2816,6 +3360,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
 
    - *Race-around condition*: in a level-triggered JK with J = K = 1, the output toggles many times while the clock is high. Fix it with a master-slave or an edge-triggered design.
 
+   </details>
+
 24. **In a positive edge triggered JK flip flop, a low J and low K produces?** *[nipu bhai mcq 231]*  
    (a) High state  
    (b) Low state  
@@ -2823,7 +3369,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) No change State
 
    answer: d — No change State  
-   explanation: **Correct answer: (d) No change State.** When J = 0 and K = 0, a JK flip-flop keeps whatever value it already had, even after the clock edge arrives.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) No change State.** When J = 0 and K = 0, a JK flip-flop keeps whatever value it already had, even after the clock edge arrives.
 
    A *positive edge-triggered* flip-flop looks at its inputs only at the moment the clock goes from 0 to 1 (the rising edge). At that moment it decides the next output $Q_{n+1}$ using the characteristic equation:
 
@@ -2849,6 +3399,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - Edge triggering does not change this table; it only decides *when* the inputs are read.
    - A T flip-flop is a JK flip-flop with J = K = T, so it only has the "hold" and "toggle" rows.
 
+   </details>
+
 25. **In D flip-flop, if clock input is LOW, the D input ______** *[nipu bhai mcq 231]*  
    (a) Has no effect  
    (b) Goes high  
@@ -2856,7 +3408,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) Has effect
 
    answer: a — Has no effect  
-   explanation: **Correct answer: (a) Has no effect.** A clocked D flip-flop (or gated D latch) reads its D input only while the clock (enable) is active. When the clock is LOW, changes on D are ignored and the output keeps its old value.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Has no effect.** A clocked D flip-flop (or gated D latch) reads its D input only while the clock (enable) is active. When the clock is LOW, changes on D are ignored and the output keeps its old value.
 
    A *D flip-flop* ("data" or "delay" flip-flop) has one data input D and a clock input. Its rule is simple: when the clock is active, Q takes the value of D, so $Q_{n+1} = D$. Inside, the clock is ANDed with D and D' before they reach the storage latch. If the clock is 0, both AND gates output 0, which is the "hold" input for the latch. So D cannot reach the storage part and Q does not change.
 
@@ -2877,6 +3433,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - A *latch* is level-sensitive (it follows D for the whole time the enable is high); a *flip-flop* is edge-triggered (it samples D only at the clock edge).
    - D flip-flops are used to build registers and shift registers.
 
+   </details>
+
 26. **When both inputs of SR latches are low, the latch ______** *[nipu bhai mcq 231]*  
    (a) Q output goes high  
    (b) Q' output goes high  
@@ -2884,7 +3442,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) it goes to its next set or reset state
 
    answer: c — It remains in its previously set or reset state  
-   explanation: **Correct answer: (c) It remains in its previously set or reset state.** S = 0 and R = 0 is the *hold* (memory) input of an SR latch, so the outputs stay as they were.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) It remains in its previously set or reset state.** S = 0 and R = 0 is the *hold* (memory) input of an SR latch, so the outputs stay as they were.
 
    An *SR latch* is the simplest memory circuit. The common version uses two NOR gates. The output of each gate is fed back into an input of the other gate, so the circuit can "lock" into one of two stable states. A NOR gate with one input at 0 works like a NOT gate on its other input. So when S = R = 0, each gate just inverts the other gate's output, and the loop keeps the old values of Q and Q' forever.
 
@@ -2909,6 +3471,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - In a **NAND** SR latch the inputs are active-low: S' = R' = 1 is hold and S' = R' = 0 is invalid.
    - A latch is level-sensitive and has no clock; adding a clock/enable makes a gated latch or flip-flop.
 
+   </details>
+
 27. **Why latches are called memory devices?** *[nipu bhai mcq 231]*  
    (a) It has capability to stare 8 bits of data  
    (b) It has internal memory of 4 bit  
@@ -2916,7 +3480,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) It can store infinite amount of data
 
    answer: c — It can store one bit of data  
-   explanation: **Correct answer: (c) It can store one bit of data.** A latch has two stable states (Q = 0 or Q = 1) and stays in one of them until its inputs change it, so it remembers one bit.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) It can store one bit of data.** A latch has two stable states (Q = 0 or Q = 1) and stays in one of them until its inputs change it, so it remembers one bit.
 
    A *memory element* is any circuit whose output depends on what happened before, not only on the present input. A latch does this with *feedback*: the outputs of its gates are wired back to their inputs. Because of this loop, once the latch is set to 1 or reset to 0, it keeps that value even after the input that caused it is removed. That stored 0 or 1 is exactly one binary digit (bit). This is why latches and flip-flops are the basic building blocks of registers and static RAM.
 
@@ -2934,6 +3502,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - Combinational circuits (adders, MUX, decoders) have **no** memory; sequential circuits (latches, flip-flops, counters, registers) **do**.
    - SRAM cells are built from latch-like cross-coupled inverters; DRAM stores a bit as charge on a capacitor.
 
+   </details>
+
 28. **Which gates in Digital Circuits are required to convert a NOR-based SR latch to an SR flipflop?** *[nipu bhai mcq clouditorg exam]*  
    (a) Two 2 input AND gates  
    (b) Two 3 input AND gates  
@@ -2941,7 +3511,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) Two 3 input OR gates
 
    answer: a — Two 2 input AND gates  
-   explanation: **Correct answer: (a) Two 2 input AND gates.** Put one AND gate in front of S and one in front of R. Each gate has two inputs: the data input (S or R) and the clock. This makes the NOR latch respond only when the clock is 1.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Two 2 input AND gates.** Put one AND gate in front of S and one in front of R. Each gate has two inputs: the data input (S or R) and the clock. This makes the NOR latch respond only when the clock is 1.
 
    A plain NOR SR latch reacts at once to any change on S or R. To make it a clocked (gated) SR flip-flop we must block the inputs when the clock is 0. An AND gate does this naturally:
 
@@ -2962,6 +3536,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - JK flip-flop = SR flip-flop with 3-input gates: S side gets J, clock, Q'; R side gets K, clock, Q.
    - D flip-flop = clocked SR with D to S and D' to R (one extra NOT gate).
 
+   </details>
+
 29. **What must be used along with synchronous control inputs to trigger a change in the flip flop?** *[nipu bhai mcq clouditorg exam]*  
    (a) 0  
    (b) 1  
@@ -2969,7 +3545,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) Previous output
 
    answer: c — Clock  
-   explanation: **Correct answer: (c) Clock.** Synchronous control inputs (such as S, R, J, K, D, T) change the flip-flop only when a clock pulse or clock edge arrives.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Clock.** Synchronous control inputs (such as S, R, J, K, D, T) change the flip-flop only when a clock pulse or clock edge arrives.
 
    *Synchronous* means "in step with the clock". A synchronous input is read only at the active clock edge (or while the clock level is active). Between clock edges you can change it freely and the output will not react. This is what lets every flip-flop in a big system change at the same moment.
 
@@ -2990,6 +3570,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - Edge-triggered: reacts at the rising (positive) or falling (negative) edge.
    - Level-triggered: reacts during the whole high (or low) level of the clock.
 
+   </details>
+
 30. **What input should be given to 'S' when SR flip-flop is converted to JK flip-flop?** *[nipu bhai mcq clouditorg exam]*  
    (a) K.Q  
    (b) K.Q'  
@@ -2997,7 +3579,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) J.Q'
 
    answer: d — J.Q'  
-   explanation: **Correct answer: (d) J.Q'.** To turn an SR flip-flop into a JK flip-flop, feed $S = J\,Q'$ and $R = K\,Q$.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) J.Q'.** To turn an SR flip-flop into a JK flip-flop, feed $S = J\,Q'$ and $R = K\,Q$.
 
    The conversion is done with an *excitation table*: for every J, K and present state Q we ask, "what S and R must the SR flip-flop receive to give the JK next state?" Then we simplify with a K-map.
 
@@ -3023,6 +3609,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    | JK → T | $J = K = T$ |
    | D → T | $D = T \oplus Q$ |
 
+   </details>
+
 ## Logic Gates & Universal Gates (24)
 
 1. **Which of the following sets of components is/are sufficient to implement any arbitrary boolean function:** *[nipu bhai mcq 194]*  
@@ -3037,7 +3625,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) None of above
 
    answer: none of the printed options is correct — see the explanation  
-   explanation: **Correct answer: none of the printed options is exactly right — the standard answer is "2 and 3".** Both the 2-to-1 multiplexer and the set {AND, XOR} can build any Boolean function, once constant inputs 0 and 1 are allowed (which is the normal assumption here). The book's key gives "(a) 2 only", which misses set 3.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: none of the printed options is exactly right — the standard answer is "2 and 3".** Both the 2-to-1 multiplexer and the set {AND, XOR} can build any Boolean function, once constant inputs 0 and 1 are allowed (which is the normal assumption here). The book's key gives "(a) 2 only", which misses set 3.
 
    A set of gates is *functionally complete* (universal) if you can build NOT and also AND or OR from it, because {AND, NOT} and {OR, NOT} can already make every function. Check each set:
 
@@ -3055,6 +3647,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - Not complete: {AND, OR}, {XOR, NOT}, {XOR, XNOR}.
    - A $2^n$:1 MUX can directly implement any function of n variables (an n+1-variable function with one variable on the data lines).
 
+   </details>
+
 2. **Let X and Y be the input and Z be the output of a AND gate. The value of Z is given by** *[nipu bhai mcq 203]*  
    (a) X + Y  
    (b) X .Y  
@@ -3062,7 +3656,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) $\overline{X}.\overline{Y}$
 
    answer: b — X .Y  
-   explanation: **Correct answer: (b) X .Y.** An AND gate gives output 1 only when every input is 1, and this is written as the Boolean product Z = X · Y.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) X .Y.** An AND gate gives output 1 only when every input is 1, and this is written as the Boolean product Z = X · Y.
 
    In Boolean algebra the dot (·) means AND, the plus (+) means OR and a bar over a variable means NOT. Multiplying 0s and 1s gives exactly the AND truth table: the product is 1 only for 1 × 1. That is why AND is also called *logical multiplication*.
 
@@ -3083,6 +3681,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    | XOR | $X \oplus Y$ | inputs are different |
    | XNOR | $X \odot Y$ | inputs are equal |
 
+   </details>
+
 3. **A positive AND gate is also a negative** *[nipu bhai mcq 203]*  
    (a) NAND gate  
    (b) NOR gate  
@@ -3090,7 +3690,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) OR gate
 
    answer: d — OR gate  
-   explanation: **Correct answer: (d) OR gate.** The same physical circuit that acts as AND in positive logic acts as OR in negative logic.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) OR gate.** The same physical circuit that acts as AND in positive logic acts as OR in negative logic.
 
    *Positive logic* means high voltage = 1 and low voltage = 0. *Negative logic* swaps them: high voltage = 0 and low voltage = 1. The circuit itself does not change; only how we read the voltages changes.
 
@@ -3111,6 +3715,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    | NOR | NAND |
    | NOT | NOT |
 
+   </details>
+
 4. **A gate in which all inputs must be low to get a highoutput is called a/an** *[nipu bhai mcq 203]*  
    (a) Inverter  
    (b) NOR gate  
@@ -3118,7 +3724,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) NAND gate
 
    answer: b — NOR gate  
-   explanation: **Correct answer: (b) NOR gate.** A NOR gate gives a HIGH (1) output only when all its inputs are LOW (0).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) NOR gate.** A NOR gate gives a HIGH (1) output only when all its inputs are LOW (0).
 
    NOR means "NOT OR": $Y = \overline{A + B}$. The OR part is 0 only when every input is 0. The NOT then turns that 0 into a 1. For every other input combination the OR part is 1, so the NOR output is 0.
 
@@ -3137,6 +3747,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - "All inputs high → output low" = **NAND**.
    - NOR and NAND are the two *universal gates*; a NOR gate with both inputs tied together works as a NOT gate.
 
+   </details>
+
 5. **Logic 1 in + ve logic system is represented by** *[nipu bhai mcq 203]*  
    (a) Zero level  
    (b) Lower voltage level  
@@ -3144,7 +3756,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) Negative voltage
 
    answer: c — Higher voltage level  
-   explanation: **Correct answer: (c) Higher voltage level.** In a positive logic system, the higher of the two voltage levels stands for logic 1 and the lower one stands for logic 0.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Higher voltage level.** In a positive logic system, the higher of the two voltage levels stands for logic 1 and the lower one stands for logic 0.
 
    Digital circuits use only two voltage levels. We must agree which level means 1. In *positive logic* (the usual convention), HIGH = 1 and LOW = 0. For example, in 5 V TTL, about +5 V is logic 1 and about 0 V is logic 0. In *negative logic* the meaning is reversed: the lower level means 1.
 
@@ -3165,6 +3781,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
 
    - Changing from positive to negative logic turns AND into OR, and NAND into NOR.
 
+   </details>
+
 6. **An AND circuit** *[nipu bhai mcq 203]*  
    (a) Is a memory CKT  
    (b) Gives an output when all input signals are present simultaneously  
@@ -3172,7 +3790,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) Is a linear CKT
 
    answer: b — Gives an output when all input signals are present simultaneously  
-   explanation: **Correct answer: (b) Gives an output when all input signals are present simultaneously.** An AND circuit's output is 1 only when every input is 1 at the same time.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Gives an output when all input signals are present simultaneously.** An AND circuit's output is 1 only when every input is 1 at the same time.
 
    An *AND gate* follows the rule $Y = A \cdot B \cdot C \ldots$. If even one input is 0 ("absent"), the output is 0. So you get an output signal only when all inputs are present together. A simple real-life picture: two switches in series with a lamp — the lamp lights only when both switches are closed.
 
@@ -3189,6 +3811,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - Positive AND = negative OR; positive OR = negative AND.
    - An n-input AND gate has $2^n$ input combinations and only one of them (all 1s) gives output 1.
 
+   </details>
+
 7. **The XOR operator is** *[nipu bhai mcq 211]*  
    (a) Commutative  
    (b) Associative  
@@ -3196,7 +3820,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) Both (a) and (b)
 
    answer: d — Both (a) and (b)  
-   explanation: **Correct answer: (d) Both (a) and (b).** XOR is commutative ($A \oplus B = B \oplus A$) and associative ($(A \oplus B) \oplus C = A \oplus (B \oplus C)$), but it does not distribute over AND.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Both (a) and (b).** XOR is commutative ($A \oplus B = B \oplus A$) and associative ($(A \oplus B) \oplus C = A \oplus (B \oplus C)$), but it does not distribute over AND.
 
    *XOR* (exclusive OR) gives 1 when its inputs are different: $A \oplus B = A'B + AB'$.
 
@@ -3215,6 +3843,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - $A \oplus B \oplus B = A$ (used in swapping and simple encryption).
    - XNOR is the complement of XOR: $A \odot B = AB + A'B'$.
 
+   </details>
+
 8. **If one of the input to ____ gate is inverted then it becomes an INHIBITOR.** *[nipu bhai mcq 212]*  
    (a) AND  
    (b) NAND  
@@ -3222,7 +3852,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) XOR
 
    answer: a — AND  
-   explanation: **Correct answer: (a) AND.** An AND gate with a NOT on one input is called an *INHIBITOR* (or enable/disable gate).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) AND.** An AND gate with a NOT on one input is called an *INHIBITOR* (or enable/disable gate).
 
    Let the inputs be A (data) and B (control), with B inverted: $Y = A \cdot \overline{B}$.
 
@@ -3247,6 +3881,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    | All inputs inverted on AND | NOR (De Morgan) |
    | All inputs inverted on OR | NAND (De Morgan) |
 
+   </details>
+
 9. **The number of NOR gates required to implement NAND gate is** *[nipu bhai mcq 212]*  
    (a) 3  
    (b) 4  
@@ -3254,7 +3890,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) 2
 
    answer: b — 4  
-   explanation: **Correct answer: (b) 4.** You need four NOR gates to build one 2-input NAND gate: two to invert the inputs, one to make AND, and one more to invert the AND into NAND.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 4.** You need four NOR gates to build one 2-input NAND gate: two to invert the inputs, one to make AND, and one more to invert the AND into NAND.
 
    NOR is a *universal gate*, so it can make any other gate. Build NAND step by step:
 
@@ -3286,6 +3926,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
 
    - Easy trick: NAND is "cheap" for AND-type gates, NOR is "cheap" for OR-type gates, and the two tables are mirror images.
 
+   </details>
+
 10. **The NAND gate is equivalent to** *[nipu bhai mcq 213]*  
    (a) Bubbled AND  
    (b) Bubbled XOR  
@@ -3293,7 +3935,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) None of these
 
    answer: c — Bubbled OR  
-   explanation: **Correct answer: (c) Bubbled OR.** By De Morgan's law, $\overline{A \cdot B} = \overline{A} + \overline{B}$, so a NAND gate is the same as an OR gate whose inputs are inverted (drawn with small circles, or "bubbles", on the inputs).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Bubbled OR.** By De Morgan's law, $\overline{A \cdot B} = \overline{A} + \overline{B}$, so a NAND gate is the same as an OR gate whose inputs are inverted (drawn with small circles, or "bubbles", on the inputs).
 
    A *bubble* on a gate symbol means "invert this signal". So a "bubbled OR" is an OR gate with a bubble on each input: it first inverts A and B, then ORs them, giving $\overline{A} + \overline{B}$. De Morgan's first law tells us this equals $\overline{AB}$, the NAND output. Check with A = B = 1: NAND gives 0; bubbled OR gives 0 + 0 = 0. With any 0 input, both give 1.
 
@@ -3314,6 +3960,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
 
    - Short rule for De Morgan: "break the bar, change the sign".
 
+   </details>
+
 11. **The expression Y = AB + $\overline{A}\,\overline{B}$ is represented by** *[nipu bhai mcq 213]*  
    (a) A⊙B  
    (b) $\overline{A+B}$  
@@ -3321,7 +3969,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) A⊕B
 
    answer: a — A⊙B  
-   explanation: **Correct answer: (a) A⊙B.** $Y = AB + \overline{A}\,\overline{B}$ is 1 only when A and B are equal (both 1 or both 0). That is the XNOR (equivalence) function, written $A \odot B$.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) A⊙B.** $Y = AB + \overline{A}\,\overline{B}$ is 1 only when A and B are equal (both 1 or both 0). That is the XNOR (equivalence) function, written $A \odot B$.
 
    Look at each term:
 
@@ -3348,6 +4000,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - $A \odot B = \overline{A \oplus B}$.
    - XNOR is used as a 1-bit equality comparator; XOR is the sum bit of a half adder.
 
+   </details>
+
 12. **Which one of the following sets of gates are best suited for parity checking and parity generation?** *[nipu bhai mcq 213]*  
    (a) AND, OR, NOT gates  
    (b) XOR, XNOR gates  
@@ -3355,7 +4009,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) NAND gates
 
    answer: b — XOR, XNOR gates  
-   explanation: **Correct answer: (b) XOR, XNOR gates.** XOR gives 1 when the number of 1s at its inputs is odd, which is exactly what a parity bit measures. So XOR/XNOR gates are used to generate and check parity.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) XOR, XNOR gates.** XOR gives 1 when the number of 1s at its inputs is odd, which is exactly what a parity bit measures. So XOR/XNOR gates are used to generate and check parity.
 
    A *parity bit* is one extra bit added to data so that the total number of 1s is even (*even parity*) or odd (*odd parity*). It lets the receiver detect a single-bit error.
 
@@ -3375,6 +4033,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - 74180 / 74280 are standard parity generator/checker ICs built from XOR gates.
    - Hamming code uses several parity bits to also correct single-bit errors.
 
+   </details>
+
 13. **Which of the following is not a functionally complete set?** *[nipu bhai mcq 213]*  
    (a) AND, OR  
    (b) NOR  
@@ -3382,7 +4042,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) AND, OR, NOT
 
    answer: a — AND, OR  
-   explanation: **Correct answer: (a) AND, OR.** The set {AND, OR} cannot produce a NOT gate, so it cannot build every Boolean function. It is not functionally complete.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) AND, OR.** The set {AND, OR} cannot produce a NOT gate, so it cannot build every Boolean function. It is not functionally complete.
 
    A set of gates is *functionally complete* when any Boolean function can be built using only gates from that set. A quick test: the set must be able to make NOT, plus AND or OR.
 
@@ -3405,6 +4069,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    | {AND, OR} | No — cannot make NOT |
    | {XOR, NOT} / {XOR, XNOR} | No — cannot make AND |
 
+   </details>
+
 14. **Which of the following gate will give a 0 when both of its inputs are 1?** *[nipu bhai mcq 229]*  
    (a) AND  
    (b) OR  
@@ -3412,7 +4078,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) EXOR
 
    answer: c, d — NAND; EXOR  
-   explanation: **Correct answer: (c) NAND and (d) EXOR — both are correct.** With inputs 1 and 1, a NAND gate outputs 0 and an XOR gate also outputs 0. Some keys list only NAND, but by the truth tables XOR also gives 0 here.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) NAND and (d) EXOR — both are correct.** With inputs 1 and 1, a NAND gate outputs 0 and an XOR gate also outputs 0. Some keys list only NAND, but by the truth tables XOR also gives 0 here.
 
    Work out each gate for A = 1, B = 1:
 
@@ -3441,6 +4111,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - The only gate that gives 0 for input 1,1 **and** 1 for every other input is NAND.
    - The gates giving 0 for input 1,1 are NAND, NOR and XOR.
 
+   </details>
+
 15. **The universal gate that can be used to implement any Boolean expression is ---** *[nipu bhai mcq 229]*  
    (a) NAND  
    (b) EXOR  
@@ -3448,7 +4120,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) AND
 
    answer: a — NAND  
-   explanation: **Correct answer: (a) NAND.** NAND is a *universal gate*: using only NAND gates you can build NOT, AND and OR, and therefore any Boolean expression.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) NAND.** NAND is a *universal gate*: using only NAND gates you can build NOT, AND and OR, and therefore any Boolean expression.
 
    With NAND alone:
 
@@ -3470,6 +4146,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - NOR–NOR realisation = two-level form of a **POS** expression.
    - NAND flash memory and most CMOS standard cells are built around NAND logic.
 
+   </details>
+
 16. **The expression of an EXOR gate is ________** *[nipu bhai mcq 229]*  
    (a) $\overline{A}B + A\overline{B}$  
    (b) $AB + \overline{A}\,\overline{B}$  
@@ -3477,7 +4155,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) $\overline{A} + \overline{B}$
 
    answer: a — $\overline{A}B + A\overline{B}$  
-   explanation: **Correct answer: (a) $\overline{A}B + A\overline{B}$.** An XOR (exclusive-OR) gate gives 1 when exactly one input is 1, i.e. when the inputs are different. Writing the two "1" rows of its truth table as terms gives $\overline{A}B + A\overline{B}$.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) $\overline{A}B + A\overline{B}$.** An XOR (exclusive-OR) gate gives 1 when exactly one input is 1, i.e. when the inputs are different. Writing the two "1" rows of its truth table as terms gives $\overline{A}B + A\overline{B}$.
 
    To find a gate's expression, pick the rows where the output is 1 and write one product term per row (this is the *sum of products*, SOP, form):
 
@@ -3502,6 +4184,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - Half adder: Sum = $A \oplus B$, Carry = $AB$.
    - XOR is called the "odd detector" and the "controlled inverter" ($A \oplus 1 = \overline{A}$, $A \oplus 0 = A$).
 
+   </details>
+
 17. **The ________ gate is an OR gate followed by a NOT gate.** *[nipu bhai mcq 229]*  
    (a) NAND  
    (b) EXOR  
@@ -3509,7 +4193,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) EXNOR
 
    answer: c — NOR  
-   explanation: **Correct answer: (c) NOR.** NOR means "NOT OR": an OR gate whose output is passed through a NOT gate (inverter), so $Y = \overline{A + B}$.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) NOR.** NOR means "NOT OR": an OR gate whose output is passed through a NOT gate (inverter), so $Y = \overline{A + B}$.
 
    The name tells you the structure. The OR part gives $A + B$, and the NOT part flips it. In the symbol, the NOT is drawn as a small bubble at the output of the OR shape. So the output is 1 only when all inputs are 0.
 
@@ -3530,6 +4218,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - Do not confuse "OR followed by NOT" (NOR) with "NOT on the inputs, then OR" — the second one is NAND by De Morgan.
    - NOR alone is a universal gate.
 
+   </details>
+
 18. **Which of the following are universal gates?** *[nipu bhai mcq clouditorg exam]*  
    (a) NAND and NOR  
    (b) AND and OR  
@@ -3537,7 +4227,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) NOT and OR
 
    answer: a — NAND and NOR  
-   explanation: **Correct answer: (a) NAND and NOR.** NAND and NOR are called *universal gates* because each one alone can build NOT, AND and OR, and so any logic circuit.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) NAND and NOR.** NAND and NOR are called *universal gates* because each one alone can build NOT, AND and OR, and so any logic circuit.
 
    A *universal gate* is a single gate type that is functionally complete. For NAND: NOT = NAND with tied inputs, AND = NAND + NOT, OR = NOT on both inputs + NAND. For NOR it is the mirror image: NOT = NOR with tied inputs, OR = NOR + NOT, AND = NOT on both inputs + NOR. Because every Boolean function can be written using AND, OR and NOT, it can also be written with only NANDs or only NORs.
 
@@ -3555,6 +4249,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - Minimum NAND gates: NOT 1, AND 2, OR 3, NOR 4, XOR 4, XNOR 5.
    - Minimum NOR gates: NOT 1, OR 2, AND 3, NAND 4, XNOR 4, XOR 5.
 
+   </details>
+
 19. **Which gate is called a universal gate?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) OR  
    (b) NAND  
@@ -3562,7 +4258,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) AND
 
    answer: b — NAND  
-   explanation: **Correct answer: (b) NAND.** NAND is a universal gate because using NAND gates alone you can build every other gate and hence any digital circuit.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) NAND.** NAND is a universal gate because using NAND gates alone you can build every other gate and hence any digital circuit.
 
    The word *universal* here means "enough by itself". With only NAND gates:
 
@@ -3584,6 +4284,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - Both NAND and NOR are universal; NAND is more common in practice because CMOS NAND gates are faster and smaller than NOR gates.
    - A two-level AND–OR (SOP) circuit can be redrawn directly as NAND–NAND.
 
+   </details>
+
 20. **In which of the following gates, the output is 1, if and only if at least one input is 1?** *[nipu bhai mcq 748]*  
    (a) NOR  
    (b) AND  
@@ -3591,7 +4293,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) NAND
 
    answer: c — OR  
-   explanation: **Correct answer: (c) OR.** An OR gate outputs 1 if and only if at least one of its inputs is 1. Its output is 0 only when every input is 0.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) OR.** An OR gate outputs 1 if and only if at least one of its inputs is 1. Its output is 0 only when every input is 0.
 
    "If and only if at least one input is 1" describes the OR rule exactly: $Y = A + B$. Think of two switches in parallel feeding a lamp — closing either switch (or both) turns the lamp on.
 
@@ -3612,6 +4318,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    | odd number of inputs are 1 → output 1 | XOR |
    | inputs are equal → output 1 | XNOR |
 
+   </details>
+
 21. **What is the minimum number of two-input NAND gates used to perform the function of two input OR gate ?** *[nipu bhai mcq 748]*  
    (a) One  
    (b) Two  
@@ -3619,7 +4327,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) four
 
    answer: c — Three  
-   explanation: **Correct answer: (c) Three.** You need three 2-input NAND gates to make a 2-input OR gate: two to invert A and B, and one more to NAND the inverted signals.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Three.** You need three 2-input NAND gates to make a 2-input OR gate: two to invert A and B, and one more to NAND the inverted signals.
 
    Use De Morgan's law: $A + B = \overline{\overline{A} \cdot \overline{B}}$. The right side is just a NAND of $\overline{A}$ and $\overline{B}$. So:
 
@@ -3649,6 +4361,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
 
    - For NOR-only design the counts for AND and OR swap: OR needs 2, AND needs 3.
 
+   </details>
+
 22. **Which of the following gates are added to the inputs of the OR gate to convert it to the NAND gate ?** *[nipu bhai mcq 749]*  
    (a) NOT  
    (b) AND  
@@ -3656,7 +4370,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) XOR
 
    answer: a — NOT  
-   explanation: **Correct answer: (a) NOT.** Put a NOT gate (inverter) on each input of an OR gate. The output becomes $\overline{A} + \overline{B}$, which by De Morgan's law equals $\overline{A \cdot B}$ — the NAND function.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) NOT.** Put a NOT gate (inverter) on each input of an OR gate. The output becomes $\overline{A} + \overline{B}$, which by De Morgan's law equals $\overline{A \cdot B}$ — the NAND function.
 
    This is the "bubbled OR" idea. De Morgan's first theorem says the complement of a product equals the sum of the complements: $\overline{AB} = \overline{A} + \overline{B}$. So an OR gate with inverted inputs and a NAND gate have exactly the same truth table: output 0 only when A = B = 1.
 
@@ -3679,6 +4397,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
 
    - De Morgan's laws: $\overline{AB} = \overline{A} + \overline{B}$ and $\overline{A + B} = \overline{A}\,\overline{B}$.
 
+   </details>
+
 23. **Which table shows the logical state of a digital circuit output for every possible combination of logical states in the inputs ?** *[nipu bhai mcq 749]*  
    (a) Function table  
    (b) Truth table  
@@ -3686,7 +4406,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) ASCII table
 
    answer: b — Truth table  
-   explanation: **Correct answer: (b) Truth table.** A truth table lists every possible combination of input values and shows the output for each one.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Truth table.** A truth table lists every possible combination of input values and shows the output for each one.
 
    A digital circuit works with only two logic levels: 0 (LOW) and 1 (HIGH). If a circuit has *n* inputs, there are $2^n$ possible input combinations. A truth table has one row for each combination, so it describes the circuit's behaviour completely. For example, a 2-input gate needs 4 rows and a 3-input gate needs 8 rows.
 
@@ -3706,6 +4430,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
 
    - Number of rows in a truth table = $2^n$ for *n* inputs.
 
+   </details>
+
 24. **The output of NOR gate is** *[nipu bhai mcq 749]*  
    (a) High if all of its inputs are high  
    (b) Low if all of its inputs are low  
@@ -3713,7 +4439,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) High if only of its inputs is low
 
    answer: c — High if all of its inputs are low  
-   explanation: **Correct answer: (c) High if all of its inputs are low.** A NOR gate is an OR gate followed by a NOT gate, so its output is 1 only when every input is 0.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) High if all of its inputs are low.** A NOR gate is an OR gate followed by a NOT gate, so its output is 1 only when every input is 0.
 
    The OR gate gives 1 if **any** input is 1. The NOR gate inverts this result. So NOR gives 0 whenever any input is 1, and gives 1 only in the single case where all inputs are 0. Its Boolean expression is $Y = \overline{A + B}$.
 
@@ -3738,6 +4468,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
 
    - NAND and NOR are **universal gates**: any logic circuit can be built from only NAND or only NOR gates.
 
+   </details>
+
 ## Counters & Shift Registers (19)
 
 1. **A n stage ripple counter can count up to** *[nipu bhai mcq 221]*  
@@ -3747,7 +4479,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) 2$^{n-1}$
 
    answer: b — 2$^n$ – 1  
-   explanation: **Correct answer: (b) $2^n - 1$.** An n-stage (n flip-flop) ripple counter has $2^n$ states, numbered 0 to $2^n - 1$, so the highest number it can count up to is $2^n - 1$.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) $2^n - 1$.** An n-stage (n flip-flop) ripple counter has $2^n$ states, numbered 0 to $2^n - 1$, so the highest number it can count up to is $2^n - 1$.
 
    A **ripple counter** is an asynchronous counter. Each flip-flop stores one bit, so n flip-flops make an n-bit binary number. An n-bit number can take $2^n$ different values. Counting starts at 0, so the last value is $2^n - 1$. Example: a 3-stage counter has $2^3 = 8$ states, 000 to 111, and counts up to 7.
 
@@ -3769,6 +4505,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - Flip-flops needed for a MOD-N counter: smallest n with $2^n \ge N$.
    - An n-bit ripple counter divides the clock frequency by $2^n$.
 
+   </details>
+
 2. **Register is a** *[nipu bhai mcq 221]*  
    (a) Set of capacitor used to register input instructions in a digital computer.  
    (b) Set to paper tapes and cards put in a file.  
@@ -3776,7 +4514,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) Part of the auxiliary memory.
 
    answer: c — Temporary storage unit within the CPU having dedicated or general purpose use.  
-   explanation: **Correct answer: (c) Temporary storage unit within the CPU having dedicated or general purpose use.** A register is a very small and very fast storage place inside the CPU.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Temporary storage unit within the CPU having dedicated or general purpose use.** A register is a very small and very fast storage place inside the CPU.
 
    A **register** holds the data, instruction or address that the CPU is working on right now. It is built from flip-flops, one flip-flop per bit, so an 8-bit register has 8 flip-flops. Some registers have a **dedicated** job (for example the Program Counter holds the address of the next instruction). Others are **general purpose** and can hold any value the program needs.
 
@@ -3798,6 +4540,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - Memory speed order: Registers > Cache > Main memory (RAM) > Secondary storage.
    - An n-bit register stores n bits using n flip-flops.
 
+   </details>
+
 3. **If in a shift resistor Q, is fed back to input the resulting counter is** *[nipu bhai mcq 221]*  
    (a) Twisted ring with N 1 scale  
    (b) Ring counter with N1 scale  
@@ -3805,7 +4549,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) Ring counter with 2 N 1 scale
 
    answer: c — Twisted ring with 2 N 1 scale  
-   explanation: **Correct answer: (c) Twisted ring with 2N : 1 scale.** When the complemented output ($\overline{Q}$) of the last stage of a shift register is fed back to the input, the circuit becomes a twisted-ring (Johnson) counter with 2N states.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Twisted ring with 2N : 1 scale.** When the complemented output ($\overline{Q}$) of the last stage of a shift register is fed back to the input, the circuit becomes a twisted-ring (Johnson) counter with 2N states.
 
    A **ring counter** is a shift register whose last output $Q$ is fed back to the first input; a single 1 circulates and the counter has N states for N flip-flops. If instead the **inverted** output $\overline{Q}$ is fed back, the circuit is called a **twisted ring**, **switch-tail ring** or **Johnson counter**. Starting from all 0s, 1s fill in from the left, then 0s fill in, so it passes through **2N** states before repeating. "2N : 1 scale" means it divides the clock by 2N (MOD-2N).
 
@@ -3830,6 +4578,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - Both are synchronous counters built from shift registers.
    - A Johnson counter needs only 2-input AND gates to decode each state.
 
+   </details>
+
 4. **A switch-tail ring counter is made by using asingle DFF. The resulting circuit is** *[nipu bhai mcq 222]*  
    (a) SR flip-flop  
    (b) JK flip-flop  
@@ -3837,7 +4587,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) T-flip-flop
 
    answer: d — T-flip-flop  
-   explanation: **Correct answer: (d) T flip-flop.** A one-stage switch-tail (Johnson) counter feeds $\overline{Q}$ back to D, so the flip-flop changes state on every clock pulse — exactly what a T flip-flop with T = 1 does.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) T flip-flop.** A one-stage switch-tail (Johnson) counter feeds $\overline{Q}$ back to D, so the flip-flop changes state on every clock pulse — exactly what a T flip-flop with T = 1 does.
 
    A **switch-tail ring counter** (Johnson counter) feeds the complemented output of the last stage back to the first stage. With only **one** D flip-flop, the last stage is also the first, so we connect $D = \overline{Q}$.
 
@@ -3859,6 +4613,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - JK flip-flop to T flip-flop: tie J and K together (J = K = T).
    - A T flip-flop with T = 1 is a divide-by-2 circuit; n of them in cascade divide by $2^n$.
 
+   </details>
+
 5. **A pulse train can be delayed by a finite number periods using of clock** *[nipu bhai mcq 222]*  
    (a) A serial - in serial-out shift register  
    (b) A serial - in parallel-out shift register  
@@ -3866,7 +4622,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) A serial in parallel-out shift register
 
    answer: a — A serial - in serial-out shift register  
-   explanation: **Correct answer: (a) A serial-in serial-out shift register.** A SISO shift register outputs each input bit again after N clock pulses, so it delays a pulse train by N clock periods.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) A serial-in serial-out shift register.** A SISO shift register outputs each input bit again after N clock pulses, so it delays a pulse train by N clock periods.
 
    In a **SISO (serial-in serial-out)** shift register, the flip-flops are connected in a chain and share one clock. On every clock pulse, each bit moves one flip-flop to the right. A bit that enters the first flip-flop reaches the serial output only after it has passed through all N stages. So the output is the same pulse train as the input, but **delayed by N clock periods**. Delay time = $N \times T_{clock}$ = $N / f_{clock}$.
 
@@ -3889,6 +4649,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - Example: an 8-bit SISO register at 2 MHz gives a delay of $8 \times 0.5\,\mu s = 4\,\mu s$.
    - Loading n bits serially needs n clock pulses; loading in parallel needs 1.
 
+   </details>
+
 6. **For the initial state of 000, the function performed by the arrangement of the J-K flip-flop in the given figure is** *[nipu bhai mcq 222]*  
    ![Three J-K flip-flops connected in a ring with a common clock](images/dld-p222-q4-jk-flip-flop-ring-arrangement.jpg)
 
@@ -3898,7 +4660,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) Mod-2 Counter
 
    answer: c — Mod-6 Counter  
-   explanation: **Correct answer: (c) Mod-6 Counter.** The three J-K flip-flops in the figure form a twisted-ring (Johnson) counter, and a Johnson counter with N = 3 flip-flops goes through 2N = 6 states starting from 000.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Mod-6 Counter.** The three J-K flip-flops in the figure form a twisted-ring (Johnson) counter, and a Johnson counter with N = 3 flip-flops goes through 2N = 6 states starting from 000.
 
    This is a GATE CSE 1993 question. In the figure, each J-K flip-flop passes its output to the next stage (J = Q, K = $\overline{Q}$ of the previous stage, so each stage acts like a D flip-flop), and the last stage's outputs are fed back **crossed** to the first stage. That crossed feedback is the same as feeding $\overline{Q}$ back, which is a Johnson counter. Starting from 000, the states are:
 
@@ -3924,6 +4690,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - Unused states (here 010 and 101) form a separate lock-out loop, so a Johnson counter must be started from a valid state.
    - Ring counter: N flip-flops give N states.
 
+   </details>
+
 7. **A register is** *[nipu bhai mcq 223]*  
    (a) Individual memory unit  
    (b) Storage device  
@@ -3931,7 +4699,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) Used to store 1-bit value
 
    answer: c — Composed of flip-flop  
-   explanation: **Correct answer: (c) Composed of flip-flops.** A register is a group of flip-flops, where each flip-flop stores one bit.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Composed of flip-flops.** A register is a group of flip-flops, where each flip-flop stores one bit.
 
    A **flip-flop** is a 1-bit memory element. When n flip-flops share a common clock and are used together, they form an **n-bit register**. Registers hold data for a short time inside the CPU or other digital systems. Some registers can also shift their bits; these are called **shift registers**. This option describes what a register is actually built from, which is the textbook definition.
 
@@ -3947,6 +4719,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - Four shift register types: SISO, SIPO, PISO, PIPO.
    - Register vs counter: a register has no fixed sequence of states; a counter does.
 
+   </details>
+
 8. **The data entered in serial form is called** *[nipu bhai mcq 223]*  
    (a) Serial data  
    (b) Sequential data  
@@ -3954,7 +4728,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) Temporal code
 
    answer: d — Temporal code  
-   explanation: **Correct answer: (d) Temporal code.** Serial data is sent one bit after another over time, so its information is spread out in time — hence it is called a temporal code.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Temporal code.** Serial data is sent one bit after another over time, so its information is spread out in time — hence it is called a temporal code.
 
    "Temporal" means "related to time". In **serial** form, all bits travel on one line, one bit per clock pulse. To read the whole word you must watch the line over several clock periods; the position of each bit is a position in **time**. In **parallel** form, all bits are present at the same moment on separate lines, so the bits are spread out in **space** — this is called a **spatial code**.
 
@@ -3973,6 +4751,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - SIPO register converts temporal (serial) to spatial (parallel) code; PISO does the reverse.
    - Serial shifting moves one bit per clock pulse; parallel shifting moves all bits at once.
 
+   </details>
+
 9. **The data entered in parallel form to registers is called** *[nipu bhai mcq 223]*  
    (a) Spatial code  
    (b) Temporal code  
@@ -3980,7 +4760,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) None of these
 
    answer: a — Spatial code  
-   explanation: **Correct answer: (a) Spatial code.** In parallel form all bits are present at the same time on separate lines, so the information is spread out in space — hence it is called a spatial code.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Spatial code.** In parallel form all bits are present at the same time on separate lines, so the information is spread out in space — hence it is called a spatial code.
 
    "Spatial" means "related to space". When data is loaded into a register in **parallel**, every bit has its own wire and its own flip-flop, and all bits are loaded with a single clock pulse. The position of each bit is a physical position (which wire, which flip-flop). In **serial** form the bits follow one another in time on a single wire, which is called a **temporal code**.
 
@@ -3999,6 +4783,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - PIPO register: parallel in, parallel out — fastest, used for temporary storage.
    - PISO converts spatial to temporal; SIPO converts temporal to spatial.
 
+   </details>
+
 10. **Which one is not a type of shift register?** *[nipu bhai mcq 224]*  
    (a) Bidirectional  
    (b) Unidirectional  
@@ -4006,7 +4792,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) Right shift
 
    answer: none of the printed options is correct — see the explanation  
-   explanation: **Correct answer: none of the options is truly "not a type".** All four — bidirectional, unidirectional, left shift and right shift — are real kinds of shift register. The book's intended answer is **(b) Unidirectional**, but standard references do list unidirectional shift registers.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: none of the options is truly "not a type".** All four — bidirectional, unidirectional, left shift and right shift — are real kinds of shift register. The book's intended answer is **(b) Unidirectional**, but standard references do list unidirectional shift registers.
 
    Shift registers are classified by the **direction** in which data moves:
    - A **unidirectional** shift register moves data in only one direction. It is either a **left shift** register or a **right shift** register.
@@ -4030,6 +4820,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
 
    - Universal shift register = bidirectional + parallel load (e.g., IC 74194).
 
+   </details>
+
 11. **In a ripple counter using edge-triggered JK flip- flops, the pulse input is applied to the** *[nipu bhai mcq 224]*  
    (a) Clock input of all flip-flops  
    (b) Clock input of one flip-flops  
@@ -4037,7 +4829,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) J and K input of all flip-flops
 
    answer: b — Clock input of one flip-flops  
-   explanation: **Correct answer: (b) Clock input of one flip-flop.** In a ripple counter only the first flip-flop receives the external clock pulses; every other flip-flop is clocked by the output of the flip-flop before it.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Clock input of one flip-flop.** In a ripple counter only the first flip-flop receives the external clock pulses; every other flip-flop is clocked by the output of the flip-flop before it.
 
    A **ripple counter** is an **asynchronous** counter: its flip-flops do not change at the same time. The input pulses go to the clock of the first (least significant) flip-flop. Its output Q then drives the clock of the second flip-flop, and so on. The change "ripples" through the chain like a wave. All J and K inputs are tied HIGH (J = K = 1), so each flip-flop toggles when its clock edge arrives.
 
@@ -4060,6 +4856,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
 
    - Maximum clock frequency of an n-bit ripple counter: $f_{max} = 1 / (n \times t_{pd})$.
 
+   </details>
+
 12. **Ring shift and Johnson counters are ______** *[nipu bhai mcq 230]*  
    (a) Synchronous counters  
    (b) Asynchronous counters  
@@ -4067,7 +4865,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) Synchronous and true binary counters
 
    answer: a — Synchronous counters  
-   explanation: **Correct answer: (a) Synchronous counters.** Ring and Johnson counters are shift-register counters in which every flip-flop receives the same clock pulse at the same time, so they are synchronous.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Synchronous counters.** Ring and Johnson counters are shift-register counters in which every flip-flop receives the same clock pulse at the same time, so they are synchronous.
 
    A **ring counter** is a shift register whose last output Q is fed back to the first input. A **Johnson counter** (twisted ring) feeds back $\overline{Q}$ instead. In both, all flip-flops share one common clock line, so they all change state together — this is the meaning of **synchronous**. They are not **true binary counters**, because their outputs do not follow the binary sequence 000, 001, 010, 011, ...
 
@@ -4086,6 +4888,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
 
    - Ring and Johnson counters are also called shift-register counters.
 
+   </details>
+
 13. **Ripple counters are also called ______** *[nipu bhai mcq 230]*  
    (a) SSI counters  
    (b) Asynchronous counters  
@@ -4093,7 +4897,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) VLSI counters
 
    answer: b — Asynchronous counters  
-   explanation: **Correct answer: (b) Asynchronous counters.** In a ripple counter the flip-flops are not clocked together; each stage is triggered by the previous stage's output, so it is an asynchronous counter.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Asynchronous counters.** In a ripple counter the flip-flops are not clocked together; each stage is triggered by the previous stage's output, so it is an asynchronous counter.
 
    "Asynchronous" means "not at the same time". Only the first flip-flop gets the external clock. Its output clocks the second flip-flop, which clocks the third, and so on. Each flip-flop adds its own propagation delay, so the change spreads through the counter like a ripple on water — that is why it is called a **ripple counter**.
 
@@ -4108,6 +4916,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - Total delay of an n-bit ripple counter = $n \times t_{pd}$; a synchronous counter's delay is about one $t_{pd}$, so synchronous counters are faster.
    - Integration scale: SSI < 10 gates, MSI 10–100, LSI 100–10,000, VLSI > 10,000 gates.
 
+   </details>
+
 14. **The main difference between a register and a counter is ______** *[nipu bhai mcq 230]*  
    (a) A register has no specific sequence of states  
    (b) A counter has no specific sequence of states  
@@ -4115,7 +4925,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) A register counts data
 
    answer: a — A register has no specific sequence of states  
-   explanation: **Correct answer: (a) A register has no specific sequence of states.** A counter steps through a fixed, predefined sequence of states with each clock pulse, while a register simply stores (or shifts) whatever data is given to it.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) A register has no specific sequence of states.** A counter steps through a fixed, predefined sequence of states with each clock pulse, while a register simply stores (or shifts) whatever data is given to it.
 
    Both registers and counters are built from flip-flops. A **counter** is designed so that each clock pulse moves it to the next state in a set order, for example 000 → 001 → 010 → ... A **register** has no such built-in order. Its next contents depend only on the data you load or shift in. The only exception is a specially wired register such as a ring counter, which is a register made to follow a sequence.
 
@@ -4135,6 +4949,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
 
    - A counter is a special kind of register that goes through a predetermined sequence of states.
 
+   </details>
+
 15. **A register that is used to store binary information is called ______** *[nipu bhai mcq 230]*  
    (a) Data register  
    (b) Binary register  
@@ -4142,7 +4958,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) D Register
 
    answer: b — Binary register  
-   explanation: **Correct answer: (b) Binary register.** A register that stores binary information (0s and 1s) is called a binary register.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Binary register.** A register that stores binary information (0s and 1s) is called a binary register.
 
    A **binary register** is a group of flip-flops connected together to store data as 0s and 1s. Each flip-flop is a binary cell that holds one bit, so an n-bit binary register stores n bits. Data is loaded into it when the clock pulse arrives. This is the definition given in the Sanfoundry registers quiz and in Tutorialspoint's digital electronics notes.
 
@@ -4158,6 +4978,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - Registers that shift one way are unidirectional; registers that shift both ways are bidirectional.
    - Number of shift register types by input/output: 4 (SISO, SIPO, PISO, PIPO).
 
+   </details>
+
 16. **In serial shifting method, data shifting occurs ______** *[nipu bhai mcq 230]*  
    (a) One bit at a time  
    (b) simultaneously  
@@ -4165,7 +4987,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) Four bit at a time
 
    answer: a — One bit at a time  
-   explanation: **Correct answer: (a) One bit at a time.** In serial shifting, data moves one bit per clock pulse along a single line.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) One bit at a time.** In serial shifting, data moves one bit per clock pulse along a single line.
 
    A shift register can move data in two ways:
    - **Serial shifting:** bits enter or leave one by one through a single line. An n-bit word needs n clock pulses.
@@ -4184,6 +5010,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - Serial data = temporal code; parallel data = spatial code.
    - SIPO: serial to parallel converter; PISO: parallel to serial converter.
 
+   </details>
+
 17. **MOD-16 counter requires ______ no. of states.** *[nipu bhai mcq 231]*  
    (a) 8  
    (b) 4  
@@ -4191,7 +5019,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) 32
 
    answer: c — 16  
-   explanation: **Correct answer: (c) 16.** The MOD number of a counter is the number of different states it goes through before repeating, so a MOD-16 counter has 16 states.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 16.** The MOD number of a counter is the number of different states it goes through before repeating, so a MOD-16 counter has 16 states.
 
    The **modulus (MOD)** of a counter tells how many unique states it passes through in one full cycle. A MOD-16 counter counts 0, 1, 2, ..., 15 (0000 to 1111) and then returns to 0. That is 16 states. To make 16 states we need 4 flip-flops, because $2^4 = 16$. A MOD-16 counter also divides the input clock frequency by 16.
 
@@ -4212,6 +5044,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - Flip-flops for MOD-N: smallest n with $2^n \ge N$.
    - Output frequency of a MOD-N counter = input frequency / N.
 
+   </details>
+
 18. **High speed counter is ______** *[nipu bhai mcq 231]*  
    (a) Ring counter  
    (b) Ripple counter  
@@ -4219,7 +5053,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) Asynchronous counter
 
    answer: c — Synchronous counter  
-   explanation: **Correct answer: (c) Synchronous counter.** In a synchronous counter all flip-flops are clocked at the same time, so there is no ripple delay and it can run at a much higher clock speed.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Synchronous counter.** In a synchronous counter all flip-flops are clocked at the same time, so there is no ripple delay and it can run at a much higher clock speed.
 
    In a **ripple (asynchronous)** counter, each flip-flop waits for the one before it, so the total delay is $n \times t_{pd}$, where $t_{pd}$ is the propagation delay of one flip-flop. In a **synchronous** counter, the clock reaches every flip-flop together and the outputs settle after about one flip-flop delay (plus the gate delay). Less delay means a higher maximum clock frequency. This question appeared in the UPSC ESE 2012 paper, where the key gives synchronous counter.
 
@@ -4239,6 +5077,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
 
    - $f_{max}$ of a ripple counter = $1 / (n \times t_{pd})$.
 
+   </details>
+
 19. **How many flip-flops are needed to build a mod-16 counter?** *[nipu bhai mcq clouditorg exam]*  
    (a) 5  
    (b) 3  
@@ -4246,7 +5086,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) 4
 
    answer: d — 4  
-   explanation: **Correct answer: (d) 4.** A MOD-16 counter needs 16 states, and 4 flip-flops give exactly $2^4 = 16$ states.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 4.** A MOD-16 counter needs 16 states, and 4 flip-flops give exactly $2^4 = 16$ states.
 
    Each flip-flop stores one bit. With n flip-flops the counter can have at most $2^n$ different states. We need the smallest n with $2^n \ge 16$:
 
@@ -4265,6 +5109,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - Ring counter for N states: N flip-flops. Johnson counter for N states: N/2 flip-flops (so MOD-16 Johnson needs 8).
    - A MOD-16 counter divides the clock frequency by 16.
 
+   </details>
+
 ## Logic Families & Digital ICs (16)
 
 1. **The time required for a pulse to change from 10% to 99% percent of its maximum value is defined as** *[nipu bhai mcq 221], [nipu bhai mcq 748]*  
@@ -4274,7 +5120,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) Operating speed
 
    answer: a — Rise time  
-   explanation: **Correct answer: (a) Rise time.** The time a pulse takes to climb from a low percentage to a high percentage of its maximum value is called the rise time.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Rise time.** The time a pulse takes to climb from a low percentage to a high percentage of its maximum value is called the rise time.
 
    A real pulse cannot jump from 0 to its full value instantly; its edge has a slope. The **rise time** ($t_r$) measures how fast the leading edge goes up. The standard definition uses the **10% to 90%** points of the maximum amplitude. (The question prints "99%", which is a misprint, but the idea is still rise time.) The opposite measurement, from 90% down to 10% on the trailing edge, is the **fall time** (also called decay time).
 
@@ -4293,6 +5143,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    | Propagation delay | input 50% point → output 50% point |
    | Duty cycle | (pulse width / period) × 100% |
 
+   </details>
+
 2. **The time required for a gate or inverter to change its state is defined as** *[nipu bhai mcq 224]*  
    (a) Rise time  
    (b) Decay time  
@@ -4300,7 +5152,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) Charging time
 
    answer: c — Propagation time  
-   explanation: **Correct answer: (c) Propagation time.** The time a gate takes to change its output after its input changes is called the propagation time, or propagation delay.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Propagation time.** The time a gate takes to change its output after its input changes is called the propagation time, or propagation delay.
 
    No gate reacts instantly. Transistors inside it need a small time to switch. The **propagation delay** ($t_{pd}$) is measured from the 50% point of the input change to the 50% point of the output change. There are two values:
    - $t_{PLH}$ — output going from LOW to HIGH.
@@ -4319,6 +5175,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - Lowest power: CMOS.
    - Propagation delays add up in a ripple counter: total = $n \times t_{pd}$.
 
+   </details>
+
 3. **Which of the following is the first integrated logic family?** *[nipu bhai mcq 224]*  
    (a) RTL  
    (b) DTL  
@@ -4326,7 +5184,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) MOS
 
    answer: a — RTL  
-   explanation: **Correct answer: (a) RTL.** Resistor-Transistor Logic (RTL) was the first logic family to be made as an integrated circuit (early 1960s).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) RTL.** Resistor-Transistor Logic (RTL) was the first logic family to be made as an integrated circuit (early 1960s).
 
    A **logic family** is a group of digital ICs built with the same circuit technology, so they share voltage levels, speed and power. **RTL** uses resistors at the inputs and a transistor at the output. It was first built from separate parts, and then, around 1961–62 (Fairchild, used in the Apollo Guidance Computer), it became the first family made as a monolithic IC. Later families improved on it step by step.
 
@@ -4347,6 +5209,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
 
    - Basic gate of TTL is NAND; basic gate of ECL is OR/NOR.
 
+   </details>
+
 4. **The main advantages of CMOS as compared to TTL are** *[nipu bhai mcq 224]*  
    (a) Lower power consumption and better noise margins.  
    (b) Lower power consumption with low fan-out.  
@@ -4354,7 +5218,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) Higher power consumption with high fan-out.
 
    answer: a — Lower power consumption and better noise margins.  
-   explanation: **Correct answer: (a) Lower power consumption and better noise margins.** CMOS draws almost no current when it is not switching, and its output levels sit close to the supply rails, which gives it larger noise margins than TTL.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Lower power consumption and better noise margins.** CMOS draws almost no current when it is not switching, and its output levels sit close to the supply rails, which gives it larger noise margins than TTL.
 
    **CMOS** (Complementary MOS) uses a pair of transistors, one PMOS and one NMOS, in each stage. In a steady state one of them is always OFF, so almost no current flows from supply to ground — the static power is very low. Its output swings almost fully from 0 V to $V_{DD}$, so a noise spike must be large to change a logic level. This safety gap is the **noise margin**. **TTL** (Transistor-Transistor Logic) uses bipolar transistors that draw current all the time, and its output HIGH level is only about 3.4 V on a 5 V supply.
 
@@ -4373,6 +5241,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    | Supply | 5 V only | 3–15 V |
    | Static damage risk | low | high |
 
+   </details>
+
 5. **Standard TTL has a multiple emitter input transistor and a...output** *[nipu bhai mcq 224]*  
    (a) Totem-pole  
    (b) Chip  
@@ -4380,7 +5250,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) Loading-point
 
    answer: a — Totem-pole  
-   explanation: **Correct answer: (a) Totem-pole.** A standard TTL gate has a multiple-emitter transistor at the input and a totem-pole output stage.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Totem-pole.** A standard TTL gate has a multiple-emitter transistor at the input and a totem-pole output stage.
 
    **TTL** (Transistor-Transistor Logic) uses bipolar transistors for both the logic and the amplifying parts. Its basic gate is the NAND gate. It has three stages:
    - **Input stage:** one transistor with several emitters, one emitter per input. This does the AND function.
@@ -4400,6 +5274,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - **Tri-state** outputs have a third, high-impedance (Hi-Z) state, used for buses.
    - Standard TTL fan-out = 10; supply = 5 V.
 
+   </details>
+
 6. **In standard TTL, the 'totem pole' stage refers to** *[nipu bhai mcq 225]*  
    (a) The multi-emitter input stage  
    (b) The phase splitter  
@@ -4407,7 +5283,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) Open collector output stage
 
    answer: c — The output buffer  
-   explanation: **Correct answer: (c) The output buffer.** In standard TTL, the totem-pole is the output stage: two transistors stacked one above the other that drive the output HIGH or LOW.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) The output buffer.** In standard TTL, the totem-pole is the output stage: two transistors stacked one above the other that drive the output HIGH or LOW.
 
    The output stage of a TTL gate has an upper transistor that **sources** current (pulls the output HIGH) and a lower transistor that **sinks** current (pulls the output LOW). Only one of them is ON at a time. Because they are stacked like a totem pole, this stage is called the **totem-pole output**. It works as an output buffer: it gives low output resistance and strong drive in both logic states.
 
@@ -4429,6 +5309,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
 
    - The diode in the totem-pole stops both output transistors from turning ON together.
 
+   </details>
+
 7. **What is a transceiver circuit?** *[nipu bhai mcq 230]*  
    (a) A buffer that transfers data from input to output  
    (b) A buffer that transfers data from output to input  
@@ -4436,7 +5318,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) A buffer that can operate in one direction
 
    answer: c — A buffer that can operate in both directions  
-   explanation: **Correct answer: (c) A buffer that can operate in both directions.** A transceiver is a bidirectional buffer: it can pass data from side A to side B or from side B to side A.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) A buffer that can operate in both directions.** A transceiver is a bidirectional buffer: it can pass data from side A to side B or from side B to side A.
 
    The word comes from **trans**mitter + re**ceiver**. A digital transceiver chip (for example the 74245 octal bus transceiver) sits between two buses. A **direction (DIR)** control input chooses which way data flows, and an **enable** input can switch the outputs to a high-impedance (Hi-Z) state so the chip disconnects from the bus. This lets one data bus both send and receive, which is how a CPU data bus works.
 
@@ -4455,6 +5341,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
 
    - Address bus is unidirectional (CPU → memory); data bus is bidirectional, so it uses transceivers.
 
+   </details>
+
 8. **What is the function of a buffer circuit?** *[nipu bhai mcq 230]*  
    (a) To provide an output that is inverted from that on the input  
    (b) To provide an output that is equal to its input  
@@ -4462,7 +5350,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) To clean up the output
 
    answer: b — To provide an output that is equal to its input  
-   explanation: **Correct answer: (b) To provide an output that is equal to its input.** A buffer is a non-inverting gate: if the input is 1 the output is 1, and if the input is 0 the output is 0.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) To provide an output that is equal to its input.** A buffer is a non-inverting gate: if the input is 1 the output is 1, and if the input is 0 the output is 0.
 
    A **buffer** does not change the logic value; its Boolean expression is simply $Y = A$. So why use it? It provides **extra current** to drive many loads (higher fan-out), **isolates** one part of a circuit from another, and can add a small **delay**. A **tri-state buffer** also has an enable input; when disabled, its output goes to a high-impedance (Hi-Z) state, as if it were disconnected.
 
@@ -4480,6 +5372,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - Tri-state buffer outputs: 0, 1 and Hi-Z.
    - A bidirectional buffer is called a transceiver.
 
+   </details>
+
 9. **A multivibrator is an electronic circuit used to implement ______** *[nipu bhai mcq 230]*  
    (a) Oscillator  
    (b) Timer  
@@ -4487,7 +5381,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) All of the Mentioned
 
    answer: d — All of the Mentioned  
-   explanation: **Correct answer: (d) All of the Mentioned.** A multivibrator is a two-stage switching circuit, and its three types are used to build oscillators, timers and flip-flops.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of the Mentioned.** A multivibrator is a two-stage switching circuit, and its three types are used to build oscillators, timers and flip-flops.
 
    A **multivibrator** uses two amplifying stages (transistors or gates) with feedback, so its output switches between two levels, HIGH and LOW. How many of these levels are **stable** decides the type:
    - **Astable** — no stable state. It keeps switching by itself and produces a square wave, so it is used as an **oscillator** or clock generator.
@@ -4510,6 +5408,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - The 555 timer IC can work as astable or monostable.
    - Schmitt trigger is a related circuit that converts a slow or noisy signal into a clean square wave.
 
+   </details>
+
 10. **In an astable multivibrator, the amplifying elements are ______** *[nipu bhai mcq 230]*  
    (a) FET  
    (b) JFET  
@@ -4517,7 +5417,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) All of the Mentioned
 
    answer: d — All of the Mentioned  
-   explanation: **Correct answer: (d) All of the Mentioned.** An astable multivibrator needs two amplifying stages in a positive-feedback loop, and any active device that can amplify and switch — a BJT, FET, JFET or op-amp — can do that job.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of the Mentioned.** An astable multivibrator needs two amplifying stages in a positive-feedback loop, and any active device that can amplify and switch — a BJT, FET, JFET or op-amp — can do that job.
 
    An *astable multivibrator* is a free-running oscillator. "Astable" means it has **no stable state**: its output keeps flipping between HIGH and LOW on its own, so it produces a square wave without any trigger. Inside, two amplifying stages are cross-coupled through resistor–capacitor (RC) networks. While one stage is ON, the other is OFF; when a capacitor charges, the stages swap. The RC values set the frequency.
 
@@ -4536,6 +5440,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - The 555 timer IC can work as both an astable and a monostable multivibrator.
    - A Schmitt trigger is a bistable circuit with two threshold voltages (hysteresis).
 
+   </details>
+
 11. **Which of the following logic families has the highest maximum clock frequency?** *[nipu bhai mcq 230]*  
    (a) S-TTL  
    (b) AS-TTL  
@@ -4543,7 +5449,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) HCMOS
 
    answer: b — AS-TTL  
-   explanation: **Correct answer: (b) AS-TTL.** Advanced Schottky TTL (74AS) is the fastest family in this list, with a maximum clock frequency of about 200 MHz in standard textbook tables.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) AS-TTL.** Advanced Schottky TTL (74AS) is the fastest family in this list, with a maximum clock frequency of about 200 MHz in standard textbook tables.
 
    A *logic family* is a group of ICs built with the same circuit technology. The *maximum clock frequency* ($f_{max}$) is the highest clock rate a flip-flop of that family can follow without errors. It depends mainly on the *propagation delay* — the time a gate takes to respond to an input change. Smaller delay means higher $f_{max}$.
 
@@ -4566,6 +5476,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
 
    - Overall fastest logic family: **ECL**. Lowest power: **CMOS**.
 
+   </details>
+
 12. **The time required for a gate or inverter to change its state is called ______** *[nipu bhai mcq 231], [nipu bhai mcq 748]*  
    (a) Rise time  
    (b) Decay time  
@@ -4573,7 +5485,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) Charging time
 
    answer: c — Propagation time  
-   explanation: **Correct answer: (c) Propagation time.** The time a gate or inverter takes to change its output after its input changes is called the propagation time (propagation delay, $t_{pd}$).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Propagation time.** The time a gate or inverter takes to change its output after its input changes is called the propagation time (propagation delay, $t_{pd}$).
 
    When the input of a gate changes, the output does not change at the same instant. The internal transistors need a little time to switch. This delay is the *propagation delay*. It is measured from the 50% point of the input edge to the 50% point of the output edge. There are two values: $t_{PLH}$ (output going LOW to HIGH) and $t_{PHL}$ (output going HIGH to LOW). The average is $t_{pd} = (t_{PLH} + t_{PHL})/2$. A smaller delay means a faster gate.
 
@@ -4590,6 +5506,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - **Power dissipation** — power a gate consumes.
    - **Speed–power product** = delay × power (in picojoules); a lower value means a better family.
 
+   </details>
+
 13. **MSI stands for** *[nipu bhai mcq 716]*  
    (a) Medium Scale Integrated Circuits  
    (b) Medium System Integrated Circuits  
@@ -4597,7 +5515,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) Medium System Intelligent Circuit
 
    answer: a — Medium Scale Integrated Circuits  
-   explanation: **Correct answer: (a) Medium Scale Integrated Circuits.** MSI stands for *Medium Scale Integration* — an IC that holds roughly 10 to 100 logic gates on one chip.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Medium Scale Integrated Circuits.** MSI stands for *Medium Scale Integration* — an IC that holds roughly 10 to 100 logic gates on one chip.
 
    An *integrated circuit* (IC) puts many transistors, resistors and their connections on a single small silicon chip. ICs are grouped by how many gates (or transistors) fit on the chip. This is called the *scale of integration*. The word in the middle is always **"Scale"** — Small Scale, Medium Scale, Large Scale, Very Large Scale. MSI chips are the size of a counter, a decoder, a multiplexer or a 4-bit adder.
 
@@ -4615,6 +5537,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    | VLSI | Very Large Scale Integration | more than 10,000 | modern microprocessors, RAM |
    | ULSI | Ultra Large Scale Integration | over a million transistors | today's CPUs |
 
+   </details>
+
 14. **Which of the following statements is wrong ?** *[nipu bhai mcq 748]*  
    (a) Propagation delay is the time required for a gate to change its state  
    (b) Noise immunity is the amount of noise which can be applied to the input of a gate without causing the gate to change state  
@@ -4622,7 +5546,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) Operating speed is the maximum frequency at which digital data can be applied to a gate
 
    answer: c — Fan-in of a gate is always equal to fan-out of the same gate  
-   explanation: **Correct answer: (c) Fan-in of a gate is always equal to fan-out of the same gate.** This statement is wrong because fan-in and fan-out measure two different things, and they are usually not equal.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Fan-in of a gate is always equal to fan-out of the same gate.** This statement is wrong because fan-in and fan-out measure two different things, and they are usually not equal.
 
    - *Fan-in* is the number of inputs a gate has. A 3-input NAND gate has a fan-in of 3.
    - *Fan-out* is the number of gate inputs (of the same family) that one gate output can drive without the output voltage going out of its valid range. A standard TTL gate has a fan-out of 10.
@@ -4645,6 +5573,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    | Noise margin | noise tolerated at input | CMOS better than TTL |
    | Power dissipation | power used per gate | CMOS lowest, ECL highest |
 
+   </details>
+
 15. **Extremely low power dissipation and low cost per gate can be achieved in:** *[nipu bhai mcq 750]*  
    (a) MOS ICs  
    (b) C MOS ICs  
@@ -4652,7 +5582,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) ECL ICs
 
    answer: b — C MOS ICs  
-   explanation: **Correct answer: (b) C MOS ICs.** CMOS gates draw almost no current when they are not switching, so their power dissipation is extremely low, and they can be packed very densely, which keeps the cost per gate low.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) C MOS ICs.** CMOS gates draw almost no current when they are not switching, so their power dissipation is extremely low, and they can be packed very densely, which keeps the cost per gate low.
 
    *CMOS* means Complementary Metal-Oxide-Semiconductor. Each CMOS gate uses a pair of transistors — one p-channel MOSFET and one n-channel MOSFET — connected so that in any steady state one of them is OFF. Because one transistor is always OFF, there is no direct path from the supply to ground, and the static (idle) current is almost zero. Power is used mainly when the output switches, to charge and discharge small capacitances. MOS transistors are also very small and simple to make, so millions fit on one chip, which lowers the cost per gate.
 
@@ -4669,6 +5603,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - CMOS weakness: sensitive to static electricity; power rises with switching frequency.
    - Best noise immunity: **CMOS** (and HTL in older lists).
 
+   </details>
+
 16. **As integrated circuit is** *[nipu bhai mcq 713], [nipu bhai mcq 718]*  
    (a) a complicated circuit  
    (b) an integrating device  
@@ -4676,7 +5612,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) fabricated on a tiny silicon chip
 
    answer: d — fabricated on a tiny silicon chip  
-   explanation: **Correct answer: (d) fabricated on a tiny silicon chip.** An integrated circuit (IC) is a complete electronic circuit — transistors, resistors, small capacitors and their connections — built together on one small piece of semiconductor, usually silicon.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) fabricated on a tiny silicon chip.** An integrated circuit (IC) is a complete electronic circuit — transistors, resistors, small capacitors and their connections — built together on one small piece of semiconductor, usually silicon.
 
    Before ICs, circuits were made from separate (*discrete*) parts soldered on a board. An IC builds all those parts at the same time on one *chip* (also called a *die*) using photolithography. This is why it is also called a *monolithic* IC — "mono" means one, "lithic" means stone, i.e. one piece of silicon. The result is a circuit that is tiny, cheap in large numbers, fast (short wires) and reliable (fewer solder joints).
 
@@ -4693,6 +5633,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - Limitations: large inductors and large capacitors cannot be built on a chip, and power handling is limited.
    - Scale of integration: SSI → MSI → LSI → VLSI → ULSI.
 
+   </details>
+
 ## Binary Codes (BCD, Gray, Excess-3) (14)
 
 1. **Which of the following code is a weighted code?** *[nipu bhai mcq 195]*  
@@ -4702,7 +5644,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) 5211
 
    answer: d — 5211  
-   explanation: **Correct answer: (d) 5211.** In the 5211 code every bit position has a fixed weight (5, 2, 1, 1), so the decimal value equals the sum of the weights of the 1-bits. That is the definition of a *weighted code*.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 5211.** In the 5211 code every bit position has a fixed weight (5, 2, 1, 1), so the decimal value equals the sum of the weights of the 1-bits. That is the definition of a *weighted code*.
 
    A *weighted code* gives each bit position a fixed value (weight). To decode, you add the weights where the bit is 1. For example, in 5211 the pattern 1001 = 5 + 1 = 6. Common weighted BCD codes are 8421 (normal BCD), 2421 (Aiken), 5211 and 84-2-1 (with negative weights).
 
@@ -4723,6 +5669,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
 
    - *Self-complementing* means: inverting all bits of a digit gives the code of its 9's complement.
 
+   </details>
+
 2. **Which of the following 4 bit combination are invalid in the BCD code?** *[nipu bhai mcq 195]*  
    (a) 0010  
    (b) 0101  
@@ -4730,7 +5678,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) 1100
 
    answer: d — 1100  
-   explanation: **Correct answer: (d) 1100.** BCD uses only the ten 4-bit patterns 0000 to 1001 (decimal 0 to 9). The six patterns 1010 to 1111 (decimal 10 to 15) are invalid, and 1100 = 12 is one of them.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 1100.** BCD uses only the ten 4-bit patterns 0000 to 1001 (decimal 0 to 9). The six patterns 1010 to 1111 (decimal 10 to 15) are invalid, and 1100 = 12 is one of them.
 
    *BCD* (Binary Coded Decimal) writes each decimal digit separately as a 4-bit binary number. Four bits can make 16 patterns, but a decimal digit only goes up to 9, so only 10 patterns are used. The other six — 1010, 1011, 1100, 1101, 1110, 1111 — never appear in a valid BCD number. These are called *invalid* or *forbidden* BCD codes.
 
@@ -4746,6 +5698,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - BCD is also called the **8421 code**.
    - Example: 47 in BCD = 0100 0111, but 47 in pure binary = 101111.
 
+   </details>
+
 3. **In BCD code, each decimal digit is represented by** *[nipu bhai mcq 195]*  
    (a) 3 bits  
    (b) 4 bits  
@@ -4753,7 +5707,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) 8 bits
 
    answer: b — 4 bits  
-   explanation: **Correct answer: (b) 4 bits.** In BCD each decimal digit (0 to 9) is written as its own 4-bit binary group.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 4 bits.** In BCD each decimal digit (0 to 9) is written as its own 4-bit binary group.
 
    Three bits can show only 8 values (0–7), which is not enough for the ten digits 0–9. Four bits give 16 values, which is enough, so BCD uses 4 bits per digit and leaves 6 patterns unused. A multi-digit number is written digit by digit: 593 = 0101 1001 0011.
 
@@ -4768,6 +5726,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - BCD of a number needs more bits than pure binary (e.g. 99 needs 8 bits in BCD but 7 in binary).
    - ASCII = 7 bits, EBCDIC = 8 bits, Unicode (UTF-16) = 16 bits.
 
+   </details>
+
 4. **The BCD equivalent of decimal number 29 is** *[nipu bhai mcq 196]*  
    (a) 0010 1001  
    (b) 0011 1001  
@@ -4775,7 +5735,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) 1110 1001
 
    answer: a — 0010 1001  
-   explanation: **Correct answer: (a) 0010 1001.** Convert each decimal digit to 4 bits separately: 2 = 0010 and 9 = 1001, so 29 in BCD is 0010 1001.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 0010 1001.** Convert each decimal digit to 4 bits separately: 2 = 0010 and 9 = 1001, so 29 in BCD is 0010 1001.
 
    In BCD you never convert the whole number at once. You take each decimal digit on its own and write its 4-bit binary value.
 
@@ -4801,6 +5765,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - BCD to decimal: split into 4-bit groups from the right and read each group as one digit.
    - Excess-3 of 29: add 3 to each digit → 0101 1100.
 
+   </details>
+
 5. **BCD is mainly used in** *[nipu bhai mcq 196]*  
    (a) Microprocessors  
    (b) Floating-point operations  
@@ -4808,7 +5774,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) Memory addressing
 
    answer: c — Digital displays  
-   explanation: **Correct answer: (c) Digital displays.** BCD is mainly used where decimal digits must be shown to people, such as seven-segment displays in calculators, digital clocks, meters and counters.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Digital displays.** BCD is mainly used where decimal digits must be shown to people, such as seven-segment displays in calculators, digital clocks, meters and counters.
 
    Humans read decimal numbers. If a device stores numbers in BCD, each 4-bit group already stands for one decimal digit, so it can be sent straight to a *BCD-to-seven-segment decoder* (like the 7447 or 4511 IC) that lights the right segments. No complex binary-to-decimal conversion is needed. That is why BCD is the natural choice for digital displays.
 
@@ -4823,6 +5793,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - BCD is also used in calculators, digital clocks, electronic meters and financial (decimal) arithmetic.
    - Disadvantage of BCD: wastes 6 of 16 combinations and needs correction (+6) in addition.
 
+   </details>
+
 6. **The code which uses 7 bits to represent characters** *[nipu bhai mcq 196]*  
    (a) ASCII  
    (b) BCD  
@@ -4830,7 +5802,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) GRAY
 
    answer: a — ASCII  
-   explanation: **Correct answer: (a) ASCII.** Standard ASCII is a 7-bit code, so it can represent $2^7 = 128$ characters (codes 0 to 127).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) ASCII.** Standard ASCII is a 7-bit code, so it can represent $2^7 = 128$ characters (codes 0 to 127).
 
    *ASCII* (American Standard Code for Information Interchange) gives a number to each letter, digit, punctuation mark and control character. With 7 bits it covers 128 characters: 33 control characters (like line feed and carriage return) and 95 printable ones. When stored in an 8-bit byte, the extra bit is often 0 or used as a parity bit; "extended ASCII" uses all 8 bits for 256 characters.
 
@@ -4851,6 +5827,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - ASCII of 'A' = 65, 'a' = 97, '0' = 48, space = 32.
    - Difference between upper- and lower-case letter codes = 32.
 
+   </details>
+
 7. **The equivalent binary code of BCD number10011000 is** *[nipu bhai mcq 197]*  
    (a) 01001100  
    (b) 10001001  
@@ -4858,7 +5836,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) 1100010
 
    answer: d — 1100010  
-   explanation: **Correct answer: (d) 1100010.** BCD 1001 1000 means the decimal number 98, and 98 in pure binary is 1100010.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 1100010.** BCD 1001 1000 means the decimal number 98, and 98 in pure binary is 1100010.
 
    To change BCD to binary, first read the BCD as decimal, then convert that decimal number to binary.
 
@@ -4888,6 +5870,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - Binary → BCD: binary → decimal → write each digit in 4 bits.
    - The BCD form is usually longer than the pure binary form (98: 8 bits in BCD, 7 bits in binary).
 
+   </details>
+
 8. **The Gray code of binary 10110 is equivalent to** *[nipu bhai mcq 198]*  
    (a) 01001  
    (b) 10111  
@@ -4895,7 +5879,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) 11011
 
    answer: c — 11101  
-   explanation: **Correct answer: (c) 11101.** To convert binary to Gray code, copy the most significant bit (MSB), then XOR each pair of neighbouring binary bits from left to right.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 11101.** To convert binary to Gray code, copy the most significant bit (MSB), then XOR each pair of neighbouring binary bits from left to right.
 
    *Gray code* is a code in which two successive values differ in only one bit. The conversion rule is simple:
 
@@ -4928,6 +5916,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - An n-bit binary-to-Gray converter needs **n − 1 XOR gates**.
    - Gray code is non-weighted, also called *reflected binary* or *unit-distance* code; used in shaft encoders and K-map labelling.
 
+   </details>
+
 9. **Match List-I with List-II and select the correct answer using the codes given below the lists:** *[nipu bhai mcq 198]*  
    | List-I | List-II |
    |---|---|
@@ -4950,7 +5940,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) 3 2 1
 
    answer: none of the printed options is correct — see the explanation  
-   explanation: **Correct answer: none of the printed options.** The true matching is A → 2 (2421 is reflective), B → 3 (8421 is non-reflecting) and C → 1 (Excess-3 is sequential), i.e. **2 3 1**, which is not among (a)–(d).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: none of the printed options.** The true matching is A → 2 (2421 is reflective), B → 3 (8421 is non-reflecting) and C → 1 (Excess-3 is sequential), i.e. **2 3 1**, which is not among (a)–(d).
 
    Two code properties are being tested here:
 
@@ -4982,6 +5976,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    | Excess-3 | No | Yes | Yes |
    | Gray | No | No (it is "reflected", one-bit change) | No |
 
+   </details>
+
 10. **The quantity 837 in excess-3 BCD code would be represented as** *[nipu bhai mcq 216]*  
    (a) 10010011 0111  
    (b) 1000 0001 1001  
@@ -4989,7 +5985,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) 1000 0011 0111
 
    answer: c — 1011 0110 1010  
-   explanation: **Correct answer: (c) 1011 0110 1010.** In Excess-3 code you add 3 to each decimal digit and then write the result in 4 bits: 8 → 11 = 1011, 3 → 6 = 0110, 7 → 10 = 1010.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 1011 0110 1010.** In Excess-3 code you add 3 to each decimal digit and then write the result in 4 bits: 8 → 11 = 1011, 3 → 6 = 0110, 7 → 10 = 1010.
 
    *Excess-3* (XS-3) is a non-weighted BCD code. Each decimal digit is coded as the 4-bit binary value of (digit + 3). It is useful because it is *self-complementing* — inverting all bits gives the 9's complement — which makes decimal subtraction easier.
 
@@ -5012,6 +6012,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - XS-3 is non-weighted, self-complementing and sequential.
    - XS-3 addition: add the codes; if no carry, subtract 0011; if carry, add 0011.
 
+   </details>
+
 11. **Which of the following is termed as minimum error code?** *[nipu bhai mcq 217]*  
    (a) Binary code  
    (b) Gray code  
@@ -5019,7 +6021,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) Octal code
 
    answer: b — Gray code  
-   explanation: **Correct answer: (b) Gray code.** In Gray code only one bit changes between any two successive values, so a reading taken during a change can be wrong by at most one step. That is why it is called a *minimum-error* (or unit-distance) code.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Gray code.** In Gray code only one bit changes between any two successive values, so a reading taken during a change can be wrong by at most one step. That is why it is called a *minimum-error* (or unit-distance) code.
 
    In ordinary binary, several bits may change at once. Going from 0111 (7) to 1000 (8) changes all four bits. In a real sensor such as a rotary shaft encoder, the bits never flip at exactly the same instant, so a reading in the middle could give a totally wrong value like 1111 (15). In Gray code, 7 = 0100 and 8 = 1100 — only one bit changes, so the reading is either the old value or the new value, never a big error.
 
@@ -5035,6 +6041,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - Binary → Gray: keep MSB, then XOR adjacent bits.
    - Gray of 0–7: 000, 001, 011, 010, 110, 111, 101, 100.
 
+   </details>
+
 12. **The addition of two decimal digits in BCD can be done through ______** *[nipu bhai mcq 230]*  
    (a) BCD adder  
    (b) Full adder  
@@ -5042,7 +6050,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) Carry look ahead
 
    answer: a — BCD adder  
-   explanation: **Correct answer: (a) BCD adder.** A BCD adder adds two BCD digits and then corrects the result by adding 6 (0110) whenever the binary sum is greater than 9 or produces a carry, so the output is again a valid BCD digit.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) BCD adder.** A BCD adder adds two BCD digits and then corrects the result by adding 6 (0110) whenever the binary sum is greater than 9 or produces a carry, so the output is again a valid BCD digit.
 
    A normal 4-bit binary adder gives a binary sum from 0 to 19 (9 + 9 + carry 1). But BCD allows only 0000 to 1001 in each digit. So a BCD adder has two stages:
 
@@ -5066,6 +6078,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - Excess-3 addition instead corrects by ±3 (0011).
    - IC 7483 is a 4-bit binary adder often used to build a BCD adder.
 
+   </details>
+
 13. **Which of the following code used in present day computing was developed by IBM Corporation?** *[nipu bhai mcq 714]*  
    (a) ASCII  
    (b) Hollerith Code  
@@ -5073,7 +6087,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) EBCDIC Code
 
    answer: d — EBCDIC Code  
-   explanation: **Correct answer: (d) EBCDIC Code.** EBCDIC (Extended Binary Coded Decimal Interchange Code) was developed by IBM and is still used today on IBM mainframe and midrange systems.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) EBCDIC Code.** EBCDIC (Extended Binary Coded Decimal Interchange Code) was developed by IBM and is still used today on IBM mainframe and midrange systems.
 
    EBCDIC is an 8-bit character code, so it can represent 256 characters. IBM created it in the early 1960s for its System/360 computers, extending its older 6-bit BCD character code. Its letter codes are not in one continuous block (there are gaps between i and j, and r and s), which is a legacy of punched cards. IBM mainframes (z/OS) still use it.
 
@@ -5091,6 +6109,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    | EBCDIC | 8 | IBM, mainframes |
    | Unicode | 8/16/32 (UTF-8/16/32) | Unicode Consortium, all world scripts |
 
+   </details>
+
 14. **EBCDIC stands for** *[nipu bhai mcq 717]*  
    (a) Extended Binary Coded Decimal Interchange Code  
    (b) Extended Bit Code Decimal Interchange Code  
@@ -5098,7 +6118,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) Extended Binary Case Decimal Interchange Code
 
    answer: a — Extended Binary Coded Decimal Interchange Code  
-   explanation: **Correct answer: (a) Extended Binary Coded Decimal Interchange Code.** EBCDIC is IBM's 8-bit character code, an extended form of the older 6-bit "Binary Coded Decimal" (BCD) character code.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Extended Binary Coded Decimal Interchange Code.** EBCDIC is IBM's 8-bit character code, an extended form of the older 6-bit "Binary Coded Decimal" (BCD) character code.
 
    The name explains itself word by word:
 
@@ -5119,6 +6143,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - BCD = Binary Coded Decimal (4 bits per digit).
    - Unicode = universal code for all languages; UTF-8 is backward compatible with ASCII.
 
+   </details>
+
 ## Combinational Circuits (MUX, Decoder) (14)
 
 1. **A multiplexer is also known as** *[nipu bhai mcq 216]*  
@@ -5128,7 +6154,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) Multivibrator
 
    answer: c — Data selector  
-   explanation: **Correct answer: (c) Data selector.** A multiplexer (MUX) picks one of many input lines and passes it to a single output, so it is also called a *data selector*.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Data selector.** A multiplexer (MUX) picks one of many input lines and passes it to a single output, so it is also called a *data selector*.
 
    A *multiplexer* is a combinational circuit with $2^n$ data inputs, $n$ select lines and one output. The binary value on the select lines decides which input reaches the output. For a 4:1 MUX, select = 00 passes I0, 01 passes I1, 10 passes I2 and 11 passes I3. Because it "selects" data, the name data selector fits. It also lets many signals share one wire, which is why it is called *many-to-one*.
 
@@ -5147,6 +6177,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
 
    - A $2^n$:1 MUX can realize any Boolean function of n variables (and of n+1 variables with an inverter).
 
+   </details>
+
 2. **For a n -to -m line decoder which is true?** *[nipu bhai mcq 217]*  
    (a) m < 2$^n$  
    (b) m > 2$^n$  
@@ -5154,7 +6186,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) m ≥ 2$^n$
 
    answer: c — m ≤ 2$^n$  
-   explanation: **Correct answer: (c) m ≤ 2ⁿ.** With n input lines there are only $2^n$ different input combinations, and a decoder gives one output for each, so the number of outputs m can be at most $2^n$.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) m ≤ 2ⁿ.** With n input lines there are only $2^n$ different input combinations, and a decoder gives one output for each, so the number of outputs m can be at most $2^n$.
 
    A *decoder* is a combinational circuit that changes an n-bit binary code into one active output line. For every input combination, exactly one output becomes active. Since n bits make $2^n$ combinations, a *full* decoder has exactly $2^n$ outputs (2-to-4, 3-to-8, 4-to-16). Some decoders do not use every combination — for example, a BCD-to-decimal decoder has 4 inputs but only 10 outputs (10 ≤ 16). So in general $m \le 2^n$.
 
@@ -5173,6 +6209,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - A 3-to-8 decoder plus OR gates can build any 3-variable function (e.g., a full adder).
    - Encoder is the reverse: $2^n$ inputs → n outputs.
 
+   </details>
+
 3. **In a n-to-m line decoder, the m and n represent the number of** *[nipu bhai mcq 217]*  
    (a) Input lines and output lines respectively  
    (b) Output lines and input lines respectively  
@@ -5180,7 +6218,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) None of these
 
    answer: b — Output lines and input lines respectively  
-   explanation: **Correct answer: (b) Output lines and input lines respectively.** In the name "n-to-m line decoder", n is the number of input lines and m is the number of output lines — so m stands for outputs and n for inputs, which is what option (b) says.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Output lines and input lines respectively.** In the name "n-to-m line decoder", n is the number of input lines and m is the number of output lines — so m stands for outputs and n for inputs, which is what option (b) says.
 
    Note the order in the question: it asks what **m and n** represent, in that order. The name of a decoder is always written as "inputs-to-outputs". A 3-to-8 decoder has n = 3 inputs and m = 8 outputs. So:
 
@@ -5200,6 +6242,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - Only one output is active at a time (active-HIGH or active-LOW).
    - Encoder naming is the same style: an 8-to-3 encoder has 8 inputs and 3 outputs.
 
+   </details>
+
 4. **The reverse operation of decoder is** *[nipu bhai mcq 217]*  
    (a) Demultiplexer  
    (b) Encoder  
@@ -5207,7 +6251,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) None of these
 
    answer: b — Encoder  
-   explanation: **Correct answer: (b) Encoder.** An encoder does the reverse of a decoder: it takes one active line out of $2^n$ inputs and gives the matching n-bit binary code.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Encoder.** An encoder does the reverse of a decoder: it takes one active line out of $2^n$ inputs and gives the matching n-bit binary code.
 
    - A *decoder* converts an n-bit code into one active output out of $2^n$ (code → line).
    - An *encoder* converts one active input out of $2^n$ into an n-bit code (line → code).
@@ -5228,6 +6276,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - Priority encoder IC: 74148 (8-to-3); decimal-to-BCD priority encoder: 74147.
    - Decoder with enable = demultiplexer.
 
+   </details>
+
 5. **Which statement is true for multiplexer?** *[nipu bhai mcq 217]*  
    (a) Number of input lines equals to number of outputs lines.  
    (b) Number of input lines less than number of output lines.  
@@ -5235,7 +6285,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) Any number of input and output lines.
 
    answer: c — Number of input lines greater than the number of output lines.  
-   explanation: **Correct answer: (c) Number of input lines greater than the number of output lines.** A multiplexer has $2^n$ data inputs but only one output, so it always has more inputs than outputs.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Number of input lines greater than the number of output lines.** A multiplexer has $2^n$ data inputs but only one output, so it always has more inputs than outputs.
 
    A *multiplexer* (MUX) is a "many-to-one" circuit. It has many data inputs, a few select lines and a single output. The select lines choose which one input is connected to the output at any moment. For example, an 8:1 MUX has 8 inputs, 3 select lines and 1 output. Since $2^n \ge 2$ for any $n \ge 1$, inputs are always more than the single output.
 
@@ -5256,6 +6310,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - MUX = data selector (many-to-one); DEMUX = data distributor (one-to-many).
    - MUX is used for parallel-to-serial conversion; DEMUX for serial-to-parallel.
 
+   </details>
+
 6. **In multiplexer, the number of input lines depends on** *[nipu bhai mcq 217]*  
    (a) The number of output lines  
    (b) The number of selector lines  
@@ -5263,7 +6319,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) None of these
 
    answer: b — The number of selector lines  
-   explanation: **Correct answer: (b) The number of selector lines.** With n select lines a multiplexer can choose among $2^n$ inputs, so the number of input lines is fixed by the number of select lines.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) The number of selector lines.** With n select lines a multiplexer can choose among $2^n$ inputs, so the number of input lines is fixed by the number of select lines.
 
    The select lines carry a binary number. Each different binary value picks a different input. Two select lines can form 4 values (00, 01, 10, 11), so they can choose among 4 inputs; three select lines form 8 values, so 8 inputs; and so on. That is why the relationship is
 
@@ -5283,6 +6343,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - Number of 4:1 MUXes to build a 16:1 MUX = 5 (4 + 1).
    - Common ICs: 74151 (8:1), 74153 (dual 4:1), 74150 (16:1).
 
+   </details>
+
 7. **The dynamic hazard problem occurs in** *[nipu bhai mcq 222]*  
    (a) Combinational circuit alone  
    (b) Sequential circuit only  
@@ -5290,7 +6352,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) None of these
 
    answer: c — Both (a) and (b)  
-   explanation: **Correct answer: (c) Both (a) and (b).** A dynamic hazard comes from unequal delays along different paths of logic gates, and both combinational circuits and sequential circuits (which contain combinational logic plus flip-flops) can have it.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Both (a) and (b).** A dynamic hazard comes from unequal delays along different paths of logic gates, and both combinational circuits and sequential circuits (which contain combinational logic plus flip-flops) can have it.
 
    A *hazard* is an unwanted short glitch at a circuit's output caused by unequal propagation delays. There are two main kinds:
 
@@ -5315,6 +6381,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - Static hazards are removed by adding **redundant (consensus) terms** that cover adjacent K-map groups.
    - A circuit free of static hazards in two-level form is also free of dynamic hazards.
 
+   </details>
+
 8. **A PLA can be used** *[nipu bhai mcq 225]*  
    (a) As a microprocessor  
    (b) As a dynamic memory  
@@ -5322,7 +6390,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) To realise a combinational logic
 
    answer: d — To realise a combinational logic  
-   explanation: **Correct answer: (d) To realise a combinational logic.** A PLA (Programmable Logic Array) has a programmable AND array followed by a programmable OR array, so it directly produces Boolean functions in sum-of-products (SOP) form — that is combinational logic.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) To realise a combinational logic.** A PLA (Programmable Logic Array) has a programmable AND array followed by a programmable OR array, so it directly produces Boolean functions in sum-of-products (SOP) form — that is combinational logic.
 
    A *PLA* is a programmable logic device. The inputs (and their complements) feed an AND array that forms the needed product terms. These product terms go to an OR array, which adds them to make each output. Because **both** arrays are programmable, product terms can be shared among several outputs, which saves space. The outputs depend only on the present inputs, so a plain PLA is a combinational circuit. (A sequential circuit needs memory elements such as flip-flops added outside the PLA.)
 
@@ -5342,6 +6414,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - PLA size is written as inputs × product terms × outputs (e.g., 16 × 48 × 8).
    - CPLD and FPGA are larger programmable devices; FPGAs contain flip-flops and can build sequential logic.
 
+   </details>
+
 9. **A demultiplexer is used to** *[nipu bhai mcq 749]*  
    (a) Route the data from single input to one of many outputs  
    (b) Perform serial to parallel conversion  
@@ -5349,7 +6423,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) Select data from several inputs and route it to single output
 
    answer: c — Both (a) & (b)  
-   explanation: **Correct answer: (c) Both (a) & (b).** A demultiplexer sends a single input to one of many outputs, and by stepping the select lines it can spread a serial stream of bits onto parallel output lines — so it does both jobs.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Both (a) & (b).** A demultiplexer sends a single input to one of many outputs, and by stepping the select lines it can spread a serial stream of bits onto parallel output lines — so it does both jobs.
 
    A *demultiplexer* (DEMUX) is a "one-to-many" circuit. It has one data input, n select lines and $2^n$ outputs. The select lines decide which output receives the input; all other outputs stay at 0. This is called *data distribution*, so a DEMUX is also called a *data distributor*.
 
@@ -5367,6 +6445,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - 1:4 DEMUX outputs: $Y_0 = \bar S_1 \bar S_0 D$, $Y_1 = \bar S_1 S_0 D$, $Y_2 = S_1 \bar S_0 D$, $Y_3 = S_1 S_0 D$.
    - Common ICs: 74138 (3-to-8 decoder/DEMUX), 74155 (dual 2-to-4).
 
+   </details>
+
 10. **The digital multiplexer is basically a combination logic circuit to perform the operation** *[nipu bhai mcq 749]*  
    (a) AND-AND  
    (b) OR-OR  
@@ -5374,7 +6454,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) OR-AND
 
    answer: c — AND-OR  
-   explanation: **Correct answer: (c) AND-OR.** A multiplexer is built as a sum of products: AND gates pick the selected input, and one OR gate joins their outputs.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) AND-OR.** A multiplexer is built as a sum of products: AND gates pick the selected input, and one OR gate joins their outputs.
 
    A **multiplexer (MUX)** is a combinational circuit that has many data inputs, a few *select lines* and one output. The select lines decide which input reaches the output. For a 4:1 MUX with select lines S1 and S0, the output is:
 
@@ -5396,6 +6480,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - A MUX is also called a *data selector*, a *many-to-one* circuit and a *parallel-to-serial converter*.
    - A $2^n$:1 MUX can implement any Boolean function of n variables.
 
+   </details>
+
 11. **The function of a multiplexer is** *[nipu bhai mcq 749]*  
    (a) to decode information  
    (b) to select 1 out of N input data sources and to transmit it to single channel  
@@ -5403,7 +6489,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) to perform serial to parallel conversion
 
    answer: b — to select 1 out of N input data sources and to transmit it to single channel  
-   explanation: **Correct answer: (b) to select 1 out of N input data sources and to transmit it to single channel.** A multiplexer is a *data selector*: its select lines choose one input and send it to the single output line.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) to select 1 out of N input data sources and to transmit it to single channel.** A multiplexer is a *data selector*: its select lines choose one input and send it to the single output line.
 
    A **multiplexer (MUX)** has N data inputs, $\log_2 N$ select lines and one output. The binary number on the select lines is the "address" of the input that is connected to the output. For example, in a 4:1 MUX, select lines S1 S0 = 10 connect input I2 to the output. This lets many signals share one wire or one communication channel, one at a time. That is why a MUX is called a **many-to-one** circuit.
 
@@ -5421,6 +6511,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    | Encoder | $2^n$ lines → n-bit code | — |
    | Decoder | n-bit code → $2^n$ lines | Minterm generator |
 
+   </details>
+
 12. **A combinational logic circuit which generates a particular binary word or number is** *[nipu bhai mcq 750]*  
    (a) Decoder  
    (b) Multiplexer  
@@ -5428,7 +6520,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) Demultiplexer
 
    answer: a — Decoder  
-   explanation: **Correct answer: (a) Decoder.** A decoder reads an n-bit binary code and makes one particular output line (one particular output word) active for that code, which is the standard key for this book question.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Decoder.** A decoder reads an n-bit binary code and makes one particular output line (one particular output word) active for that code, which is the standard key for this book question.
 
    A **decoder** is a combinational circuit with n inputs and up to $2^n$ outputs. For every input code, exactly one output goes HIGH (or LOW, for active-low decoders). For example, in a 3-to-8 decoder, the input 110 (six) makes only output line 6 active. Because each output equals one *minterm* of the inputs, a decoder is also called a **minterm generator**. A BCD-to-7-segment decoder is a common example: for each digit it produces a fixed 7-bit output word that lights the right segments. Most MCQ banks (and the source book) give "decoder" for this wording; a few sites wrongly mark multiplexer.
 
@@ -5444,6 +6540,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - A 4-to-16 decoder can be made from two 3-to-8 decoders.
    - Common ICs: 74138 (3-to-8 decoder), 7447 (BCD-to-7-segment decoder).
 
+   </details>
+
 13. **If four 4 input multiplexers drive a 4 input multiplexer, we get a:** *[nipu bhai mcq 750]*  
    (a) 16 input MUX  
    (b) 8 input MUX  
@@ -5451,7 +6549,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) 2 input MUX
 
    answer: a — 16 input MUX  
-   explanation: **Correct answer: (a) 16 input MUX.** Four 4:1 MUXes give 4 × 4 = 16 data inputs, and the last 4:1 MUX picks one of their four outputs, so the whole tree works as one 16:1 multiplexer.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 16 input MUX.** Four 4:1 MUXes give 4 × 4 = 16 data inputs, and the last 4:1 MUX picks one of their four outputs, so the whole tree works as one 16:1 multiplexer.
 
    This is called a **MUX tree** (building a big MUX from small ones). A 16:1 MUX needs 4 select lines (S3 S2 S1 S0), because $2^4 = 16$.
 
@@ -5471,6 +6573,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - 64:1 from 4:1 → 16 + 4 + 1 = 21 MUXes.
    - A $2^n$:1 MUX needs $(2^n - 1)$ 2:1 MUXes, e.g. 16:1 needs 15 2:1 MUXes, 8:1 needs 7.
 
+   </details>
+
 14. **A combinational circuit is one in which the output depends on the** *[nipu bhai mcq 749]*  
    (a) input combination at the time  
    (b) input combination and the previous output  
@@ -5478,7 +6582,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) present output and the previous output
 
    answer: a — input combination at the time  
-   explanation: **Correct answer: (a) input combination at the time.** In a combinational circuit the output depends only on the inputs present right now, because the circuit has no memory.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) input combination at the time.** In a combinational circuit the output depends only on the inputs present right now, because the circuit has no memory.
 
    A **combinational circuit** is built only from logic gates (AND, OR, NOT, XOR ...). It has no flip-flops and no feedback path, so it cannot store anything. If you know the present inputs, you know the output exactly. Examples are adders, subtractors, multiplexers, decoders, encoders and comparators.
 
@@ -5499,6 +6607,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    | Clock | Not needed | Usually needed |
    | Examples | Adder, MUX, decoder, encoder, comparator | Flip-flop, counter, register |
 
+   </details>
+
 ## Adders & Arithmetic Circuits (12)
 
 1. **Half-adder is also known as** *[nipu bhai mcq 216]*  
@@ -5508,7 +6618,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) EX-OR gate
 
    answer: d — EX-OR gate  
-   explanation: **Correct answer: (d) EX-OR gate.** A half adder's main output, the SUM, is exactly the EX-OR of its two inputs, so among these options the EX-OR gate is the one that matches a half adder.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) EX-OR gate.** A half adder's main output, the SUM, is exactly the EX-OR of its two inputs, so among these options the EX-OR gate is the one that matches a half adder.
 
    A **half adder** is a combinational circuit that adds two single bits, A and B. It gives two outputs:
 
@@ -5531,6 +6645,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - Full adder = 2 half adders + 1 OR gate.
    - Half subtractor: Difference = $A \oplus B$, Borrow = $\overline{A}B$.
 
+   </details>
+
 2. **A comparison between serial and parallel adder reveals that serial adder** *[nipu bhai mcq 216]*  
    (a) Is slower  
    (b) Is faster  
@@ -5538,7 +6654,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) Is more complicate
 
    answer: a — Is slower  
-   explanation: **Correct answer: (a) Is slower.** A serial adder adds only one pair of bits per clock pulse, so an n-bit addition takes n clock pulses, while a parallel adder adds all bits at once.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Is slower.** A serial adder adds only one pair of bits per clock pulse, so an n-bit addition takes n clock pulses, while a parallel adder adds all bits at once.
 
    A **serial adder** uses just **one full adder**, two shift registers for the numbers, and one D flip-flop to remember the carry. On each clock pulse, the lowest bits are shifted into the full adder, the sum bit is shifted out, and the carry is stored in the flip-flop for the next pulse. So it needs very little hardware but takes many clock pulses.
 
@@ -5559,6 +6679,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    | Circuit type | Sequential (uses flip-flop, shift registers) | Combinational |
    | Carry stored in | D flip-flop | Passed to next full adder |
 
+   </details>
+
 3. **How many full adders are needed to construct an m-bit parallel adder** *[nipu bhai mcq 216]*  
    (a) m/2  
    (b) m  
@@ -5566,7 +6688,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) m + 1
 
    answer: b — m  
-   explanation: **Correct answer: (b) m.** An m-bit parallel adder uses one full adder for every bit position, so it needs m full adders.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) m.** An m-bit parallel adder uses one full adder for every bit position, so it needs m full adders.
 
    A **parallel adder** adds two m-bit binary numbers at the same time. It is made by connecting full adders in a chain: the carry-out of each full adder goes into the carry-in of the next higher full adder. A **full adder** adds three bits — $A_i$, $B_i$ and the carry coming from the lower stage — and gives a sum bit and a carry bit. Since each bit position needs its own full adder, an m-bit adder needs m of them. The carry-in of the first (lowest) stage is usually set to 0, or used as an input carry. GeeksforGeeks states this directly: an n-bit parallel adder requires n full adders.
 
@@ -5584,6 +6710,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - Because the carry ripples from stage to stage, it is also called a **ripple carry adder**; delay grows with m.
    - A **carry look-ahead adder** removes this ripple delay.
 
+   </details>
+
 4. **Full adder forms:** *[nipu bhai mcq 217]*  
    (a) The sum of two bits and a previous carry  
    (b) The sum of two binary values of 4-bit  
@@ -5591,7 +6719,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) The sum of two octal values with carry
 
    answer: a — The sum of two bits and a previous carry  
-   explanation: **Correct answer: (a) The sum of two bits and a previous carry.** A full adder has three 1-bit inputs — A, B and the carry from the previous stage — and produces a Sum and a Carry-out.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) The sum of two bits and a previous carry.** A full adder has three 1-bit inputs — A, B and the carry from the previous stage — and produces a Sum and a Carry-out.
 
    A **full adder** is the basic block of multi-bit binary addition. When we add two binary numbers column by column, each column (except the first) has three bits to add: the two number bits and the carry from the column on its right. A full adder handles exactly this.
 
@@ -5616,6 +6748,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    | Gates | 1 XOR + 1 AND | 2 XOR + 2 AND + 1 OR |
    | Built from | — | 2 half adders + 1 OR gate |
 
+   </details>
+
 5. **How many full adders are required to construct an m-bit parallel adder?** *[nipu bhai mcq 231]*  
    (a) m/2  
    (b) m  
@@ -5623,7 +6757,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) m+1
 
    answer: b — m  
-   explanation: **Correct answer: (b) m.** A standard m-bit parallel adder uses one full adder per bit, so it needs m full adders. The book's key (m − 1) is not the standard answer.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) m.** A standard m-bit parallel adder uses one full adder per bit, so it needs m full adders. The book's key (m − 1) is not the standard answer.
 
    A **parallel adder** chains full adders so that the carry-out of each stage feeds the carry-in of the next stage. A **full adder** adds three bits ($A_i$, $B_i$ and the incoming carry). Every bit position needs one full adder, so an m-bit adder needs m full adders. The carry-in of the lowest stage is set to 0 or used as an external input carry. GeeksforGeeks (Parallel Adder and Parallel Subtractor) says: an n-bit parallel adder requires n full adders.
 
@@ -5643,6 +6781,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - Ripple carry delay grows with the number of bits; a carry look-ahead adder fixes it.
    - A serial adder needs only 1 full adder + 1 D flip-flop.
 
+   </details>
+
 6. **Which of the following will give the sum of full adders as output?** *[nipu bhai mcq 231]*  
    (a) Three point major circuit  
    (b) Three bit parity checker  
@@ -5650,7 +6790,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) Three bit counter
 
    answer: b — Three bit parity checker  
-   explanation: **Correct answer: (b) Three bit parity checker.** The Sum of a full adder is $A \oplus B \oplus C$, which is 1 when an odd number of inputs are 1 — exactly what a 3-bit (odd) parity checker outputs.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Three bit parity checker.** The Sum of a full adder is $A \oplus B \oplus C$, which is 1 when an odd number of inputs are 1 — exactly what a 3-bit (odd) parity checker outputs.
 
    **Parity** means whether the number of 1s in a group of bits is odd or even. A **parity checker/generator** for 3 bits is just a 3-input XOR: its output is 1 when the count of 1s is odd.
 
@@ -5676,6 +6820,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - XOR gate = odd-1s detector; XNOR gate = even-1s (equality) detector.
    - An n-bit parity generator needs (n − 1) XOR gates.
 
+   </details>
+
 7. **What distinguishes the look-ahead-carry adder?** *[nipu bhai mcq 232]*  
    (a) It is slower than the ripple-carry adder  
    (b) It is easier to implement logically than a full adder  
@@ -5683,7 +6829,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) It requires advance knowledge of the final answer
 
    answer: c — It is faster than a ripple-carry adder  
-   explanation: **Correct answer: (c) It is faster than a ripple-carry adder.** A carry look-ahead adder (CLA) works out every carry directly from the input bits, so it does not wait for the carry to ripple through each stage.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) It is faster than a ripple-carry adder.** A carry look-ahead adder (CLA) works out every carry directly from the input bits, so it does not wait for the carry to ripple through each stage.
 
    In a **ripple-carry adder (RCA)**, full adders are chained. Stage 2 cannot give a correct result until stage 1 sends its carry, stage 3 waits for stage 2, and so on. The delay grows linearly with the number of bits, O(n).
 
@@ -5708,6 +6858,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    | Hardware | Simple, cheap | Complex, costly |
    | IC example | 7483 | 74182 (look-ahead carry generator) |
 
+   </details>
+
 8. **Carry look ahead logic uses the concepts of ______** *[nipu bhai mcq 232]*  
    (a) Inverting the inputs  
    (b) Complementing the outputs  
@@ -5715,7 +6867,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) Ripple factor
 
    answer: c — Generating and propagating carries  
-   explanation: **Correct answer: (c) Generating and propagating carries.** A carry look-ahead adder is built on two signals per bit: carry **generate** ($G_i$) and carry **propagate** ($P_i$).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Generating and propagating carries.** A carry look-ahead adder is built on two signals per bit: carry **generate** ($G_i$) and carry **propagate** ($P_i$).
 
    When we add bits $A_i$ and $B_i$ in a stage:
 
@@ -5743,6 +6899,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - CLA delay stays small as bits increase; RCA delay grows linearly.
    - IC 74182 is a look-ahead carry generator.
 
+   </details>
+
 9. **In a half adder, the SUM output is given by:** *[nipu bhai mcq clouditorg exam]*  
    (a) NAND of the two inputs  
    (b) AND of the two inputs  
@@ -5750,7 +6908,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) XOR of the two inputs
 
    answer: d — XOR of the two inputs  
-   explanation: **Correct answer: (d) XOR of the two inputs.** In a half adder, SUM = $A \oplus B$ and CARRY = $A \cdot B$.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) XOR of the two inputs.** In a half adder, SUM = $A \oplus B$ and CARRY = $A \cdot B$.
 
    A **half adder** adds two single bits. Look at its truth table:
 
@@ -5777,6 +6939,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - Full adder: Sum = $A \oplus B \oplus C_{in}$, Carry = $AB + C_{in}(A \oplus B)$.
    - A half adder needs 5 NAND gates (or 5 NOR gates) when built from universal gates.
 
+   </details>
+
 10. **Parallel adders are** *[nipu bhai mcq 749]*  
    (a) combinational logic circuits  
    (b) sequential logic circuits  
@@ -5784,7 +6948,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) None of these
 
    answer: a — combinational logic circuits  
-   explanation: **Correct answer: (a) combinational logic circuits.** A parallel adder is made only of full adders (logic gates). It has no memory, so its outputs depend only on the present inputs.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) combinational logic circuits.** A parallel adder is made only of full adders (logic gates). It has no memory, so its outputs depend only on the present inputs.
 
    A **combinational circuit** is a circuit whose output depends only on its current inputs. It has no flip-flops and no clock. A **parallel adder** takes two n-bit numbers on n pairs of input lines, passes them through n full adders chained by their carries, and gives the n-bit sum plus a final carry. Nothing is stored. As soon as the inputs change and the carries settle, the new sum appears. So it is combinational.
 
@@ -5800,6 +6968,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - Sequential: flip-flop, register, shift register, counter, serial adder.
    - Parallel adder = fast, more hardware; serial adder = slow, less hardware.
 
+   </details>
+
 11. **The number of full and half-adders required to add 16-bit numbers is** *[nipu bhai mcq 748]*  
    (a) 8 half-adders, 8 full-adders  
    (b) 1 half-adder, 15 full-adders  
@@ -5807,7 +6977,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) 4 half-adders, 12 full-adders
 
    answer: b — 1 half-adder, 15 full-adders  
-   explanation: **Correct answer: (b) 1 half-adder, 15 full-adders.** The lowest bit has no incoming carry, so a half adder is enough there; every one of the other 15 bits must also add the carry from below, so each needs a full adder.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 1 half-adder, 15 full-adders.** The lowest bit has no incoming carry, so a half adder is enough there; every one of the other 15 bits must also add the carry from below, so each needs a full adder.
 
    Adding two 16-bit numbers is done column by column, from bit 0 (least significant) to bit 15:
 
@@ -5827,6 +7001,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - A full adder = 2 half adders + 1 OR gate.
    - 4-bit adder IC: 7483 / 74283.
 
+   </details>
+
 12. **Adders** *[nipu bhai mcq 750]*  
    (a) adds 2 bits  
    (b) is called so because a full adder involves two half-adders  
@@ -5834,7 +7010,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) All
 
    answer: d — All  
-   explanation: **Correct answer: (d) All.** The question is really about the **half adder** (the word "half" seems to be missing from the printed question): it adds 2 bits, it gets its name because two half adders make one full adder, and it has two inputs and two outputs.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All.** The question is really about the **half adder** (the word "half" seems to be missing from the printed question): it adds 2 bits, it gets its name because two half adders make one full adder, and it has two inputs and two outputs.
 
    A **half adder** is the simplest adding circuit. Check each statement:
 
@@ -5855,6 +7035,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - Half adder from NAND only: 5 gates; full adder from NAND only: 9 gates.
    - Half subtractor: Difference = $A \oplus B$, Borrow = $\overline{A}B$.
 
+   </details>
+
 ## Digital Logic & Number Systems (6)
 
 1. **Digital systems are the systems which** *[nipu bhai mcq 193]*  
@@ -5864,7 +7046,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) Handle information in digital form internally
 
    answer: d — Handle information in digital form internally  
-   explanation: **Correct answer: (d) Handle information in digital form internally.** A digital system stores and processes information inside it as discrete values (0s and 1s), even when the outside world is analog.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Handle information in digital form internally.** A digital system stores and processes information inside it as discrete values (0s and 1s), even when the outside world is analog.
 
    A **digital signal** takes only a few fixed values — in binary, just two: LOW (0) and HIGH (1). A **digital system** is any system that works on information in this form inside itself: computers, calculators, digital watches, mobile phones. The real world (sound, temperature, light) is usually analog, so a digital system often uses an **ADC** (analog-to-digital converter) at the input and a **DAC** (digital-to-analog converter) at the output. What makes the system "digital" is how it handles information **internally**.
 
@@ -5879,6 +7065,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - ADC: analog → digital; DAC: digital → analog.
    - Digital advantages: noise immunity, easy storage, programmability, high precision, easy to design.
 
+   </details>
+
 2. **Analog systems are different from digital systems because** *[nipu bhai mcq 193]*  
    (a) They use transistors  
    (b) They handle information in analog form  
@@ -5886,7 +7074,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) They are slow
 
    answer: b — They handle information in analog form  
-   explanation: **Correct answer: (b) They handle information in analog form.** An analog system works with continuous signals that can take any value in a range, while a digital system works with discrete values.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) They handle information in analog form.** An analog system works with continuous signals that can take any value in a range, while a digital system works with discrete values.
 
    An **analog signal** changes smoothly and can have infinitely many values — for example the voltage from a microphone, or the needle of an old speedometer. An **analog system** (an audio amplifier, a radio tuner, a mercury thermometer) handles information in this continuous form. A **digital system** first turns information into discrete levels (0 and 1) and works on those. So the real difference is the **form** of the information.
 
@@ -5905,6 +7097,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    | Storage | Difficult | Easy |
    | Examples | Amplifier, thermometer | Computer, calculator |
 
+   </details>
+
 3. **Why are digital circuits easier to design than analog circuits?** *[nipu bhai mcq 193]*  
    (a) They do not control electricity precisely over a wide range.  
    (b) They are made in the form of ICs.  
@@ -5912,7 +7106,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) They are smaller in size.
 
    answer: a — They do not control electricity precisely over a wide range.  
-   explanation: **Correct answer: (a) They do not control electricity precisely over a wide range.** A digital circuit only has to tell HIGH from LOW, so it does not need exact voltages or currents. That makes it much easier to design.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) They do not control electricity precisely over a wide range.** A digital circuit only has to tell HIGH from LOW, so it does not need exact voltages or currents. That makes it much easier to design.
 
    In an **analog circuit**, every small change in voltage carries meaning. The designer must control voltage and current accurately over a wide continuous range, and fight noise, temperature drift and component tolerance. In a **digital circuit**, a voltage only has to fall inside the "LOW" band or the "HIGH" band. For example, in TTL logic any input from 2 V to 5 V counts as 1. Small errors do not change the result. So the designer works mostly with simple on/off switching and Boolean logic, which is easier.
 
@@ -5927,6 +7125,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - Main advantages of digital: easier design, noise immunity, easy storage, programmability, precision limited only by number of bits.
    - Main drawback of digital: the real world is analog, so ADC/DAC are needed.
 
+   </details>
+
 4. **A digital gate can respond to an input signal in** *[nipu bhai mcq 193]*  
    (a) About a second  
    (b) About a hundredth of a second  
@@ -5934,7 +7134,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) milliseconds
 
    answer: c — A few billionth of a second  
-   explanation: **Correct answer: (c) A few billionth of a second.** Digital gates switch in **nanoseconds** — a nanosecond is one billionth ($10^{-9}$) of a second.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) A few billionth of a second.** Digital gates switch in **nanoseconds** — a nanosecond is one billionth ($10^{-9}$) of a second.
 
    The time a gate takes to change its output after its input changes is called **propagation delay** ($t_{pd}$). For common logic families it is only a few nanoseconds, for example about 10 ns for a standard TTL 7400 NAND gate, and well below 1 ns for gates inside modern processors. That tiny delay is why digital systems can do millions or billions of operations every second.
 
@@ -5949,6 +7153,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - Fastest logic family: **ECL** (lowest delay). Lowest power: **CMOS**.
    - Speed-power product = propagation delay × power dissipation (a figure of merit for logic families).
 
+   </details>
+
 5. **Analog methods are not used for handling extremely precise information because** *[nipu bhai mcq 193]*  
    (a) Precise information always involves numbers which are inherently digital.  
    (b) There are limits to how closely an analog signal can reproduce the information.  
@@ -5956,7 +7162,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) They are very expensive.
 
    answer: b — There are limits to how closely an analog signal can reproduce the information.  
-   explanation: **Correct answer: (b) There are limits to how closely an analog signal can reproduce the information.** Noise, drift and component tolerance stop an analog signal from carrying information with very high accuracy.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) There are limits to how closely an analog signal can reproduce the information.** Noise, drift and component tolerance stop an analog signal from carrying information with very high accuracy.
 
    An **analog signal** stores information in the exact value of a voltage or current. But every real circuit adds a little **noise** (random unwanted signal), parts change with temperature and age (**drift**), and resistors or capacitors are never exactly their marked value (**tolerance**). So the signal can only reproduce the information to within a certain error. You cannot make it much more accurate just by "trying harder".
 
@@ -5973,6 +7183,8 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    - Resolution of an n-bit ADC = full-scale range / $2^n$ (roughly).
    - Digital signals have **noise immunity**; analog signals do not.
 
+   </details>
+
 6. **A digital system consists of ____ types of circuits.** *[nipu bhai mcq 210]*  
    (a) 2  
    (b) 3  
@@ -5980,7 +7192,11 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    (d) 5
 
    answer: a — 2  
-   explanation: **Correct answer: (a) 2.** Digital circuits are of two types: **combinational** and **sequential**.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 2.** Digital circuits are of two types: **combinational** and **sequential**.
 
    - A **combinational circuit** gives an output that depends only on the present inputs. It has no memory. Examples: adders, subtractors, multiplexers, decoders, encoders, comparators.
    - A **sequential circuit** gives an output that depends on the present inputs **and** on its stored past state. It has memory elements (latches and flip-flops) and usually a clock. Examples: flip-flops, registers, counters.
@@ -6001,3 +7217,5 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
 
    - Sequential circuits are further split into **synchronous** (common clock) and **asynchronous** (no common clock).
    - Basic memory element of a sequential circuit = flip-flop (stores 1 bit).
+
+   </details>
