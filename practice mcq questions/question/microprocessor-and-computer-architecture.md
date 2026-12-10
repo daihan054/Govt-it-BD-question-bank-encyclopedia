@@ -1,25 +1,24 @@
 <!-- TOC START -->
-**Table of Contents** — 10 subtopics · 296 questions
+**Table of Contents** — 10 subtopics · 335 questions
 
 MCQ **practice questions** for **Microprocessor & Computer Architecture** — questions and options only. These came from no real exam, so they are kept out of `all-previous-year-question/mcq/` and are never counted in the previous-year count reports.
 
-- [CPU & Registers (78)](#cpu--registers-78)
-- [Memory Hierarchy (58)](#memory-hierarchy-58)
-- [Intel 8085 & 8086 Microprocessors (37)](#intel-8085--8086-microprocessors-37)
+- [CPU & Registers (89)](#cpu--registers-89)
+- [Memory Hierarchy (76)](#memory-hierarchy-76)
+- [Intel 8085 & 8086 Microprocessors (38)](#intel-8085--8086-microprocessors-38)
 - [Pipelining & Hazards (34)](#pipelining--hazards-34)
-- [Addressing Modes & Instruction Formats (29)](#addressing-modes--instruction-formats-29)
+- [Addressing Modes & Instruction Formats (30)](#addressing-modes--instruction-formats-30)
+- [Interrupts & I/O (23)](#interrupts--io-23)
 - [Assembly Language & Machine Code (18)](#assembly-language--machine-code-18)
 - [Control Unit & Microprogramming (18)](#control-unit--microprogramming-18)
-- [Interrupts & I/O (17)](#interrupts--io-17)
-- [Secondary Storage (HDD & Disk Organization) (5)](#secondary-storage-hdd--disk-organization-5)
-- [RAID & Storage Architecture (2)](#raid--storage-architecture-2)
+- [Secondary Storage (HDD & Disk Organization) (6)](#secondary-storage-hdd--disk-organization-6)
+- [RAID & Storage Architecture (3)](#raid--storage-architecture-3)
 
 <!-- TOC END -->
 
 ---
 
-## CPU & Registers (78)
-
+## CPU & Registers (89)
 
 1. **The register which keeps track of the execution of a program and which contains the memory address of the instruction which is to be executed next is known as —** *[nipu bhai mcq 252]*  
    (a) Index-Register  
@@ -127,374 +126,439 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — qu
    (c) halt state  
    (d) low impedance state
 
-18. **Communication between processors using a common system bus and common memory takes place in ______** *[nipu bhai mcq 278]*  
-   (a) loosely coupled system  
-   (b) tightly coupled system  
-   (c) tightly and loosely coupled system  
-   (d) none of the mentioned
-
-19. **If the segment descriptor bit, S=0, then the descriptor is** *[nipu bhai mcq 278]*  
+18. **If the segment descriptor bit, S=0, then the descriptor is** *[nipu bhai mcq 278]*  
    (a) data segment descriptor  
    (b) code segment descriptor  
    (c) system descriptor  
    (d) all of the mentioned
 
-20. **Each logical processor maintains a set of architecture state which consists of ______** *[nipu bhai mcq 278]*  
+19. **Each logical processor maintains a set of architecture state which consists of ______** *[nipu bhai mcq 278]*  
    (a) general purpose registers  
    (b) machine state register  
    (c) advanced programmed interrupt controller  
    (d) all of the mentioned
 
-21. **What is computer architecture?** *[nipu bhai mcq 267]*  
+20. **What is computer architecture?** *[nipu bhai mcq 267]*  
    (a) set of categories and methods that specify the functioning, organisation, and implementation of computer systems  
    (b) set of principles and methods that specify the functioning, organisation, and implementation of computer systems  
    (c) set of functions and methods that specify the functioning, organisation, and implementation of computer systems  
    (d) None of the mentioned
 
-22. **The basic functional units of a computer are:** *[nipu bhai mcq 267]*  
+21. **The basic functional units of a computer are:** *[nipu bhai mcq 267]*  
    (a) Input, Output, CPU, Memory  
    (b) ALU, CU, Registers only  
    (c) Hardware and Software  
    (d) None of these
 
-23. **The part of CPU which performs arithmetic and logical operations is:** *[nipu bhai mcq 267]*  
+22. **The part of CPU which performs arithmetic and logical operations is:** *[nipu bhai mcq 267]*  
    (a) Control Unit  
    (b) ALU  
    (c) Memory Unit  
    (d) Register
 
-24. **Which register holds the address of the next instruction to be executed?** *[nipu bhai mcq 267]*  
+23. **Which register holds the address of the next instruction to be executed?** *[nipu bhai mcq 267]*  
    (a) MAR  
    (b) MDR  
    (c) PC  
    (d) IR
 
-25. **Which register holds the instruction currently being executed?** *[nipu bhai mcq 268]*  
+24. **Which register holds the instruction currently being executed?** *[nipu bhai mcq 268]*  
    (a) PC  
    (b) IR  
    (c) MAR  
    (d) MDR
 
-26. **The primary function of MAR (Memory Address Register) is:** *[nipu bhai mcq 268]*  
+25. **The primary function of MAR (Memory Address Register) is:** *[nipu bhai mcq 268]*  
    (a) Store data temporarily  
    (b) Store memory address  
    (c) Store instructions  
    (d) Store results
 
-27. **A register that stores the result of arithmetic and logic operations is:** *[nipu bhai mcq 268]*  
+26. **A register that stores the result of arithmetic and logic operations is:** *[nipu bhai mcq 268]*  
    (a) Accumulator  
    (b) PC  
    (c) IR  
    (d) MAR
 
-28. **An instruction cycle refers to** *[nipu bhai mcq 268]*  
+27. **An instruction cycle refers to** *[nipu bhai mcq 268]*  
    (a) fetching an instruction.  
    (b) executing an instruction.  
    (c) fetching, decoding and executing an instruction.  
    (d) reading and executing an instruction.
 
-29. **In computer organization, MIPS stands for:** *[nipu bhai mcq 269]*  
+28. **In computer organization, MIPS stands for:** *[nipu bhai mcq 269]*  
    (a) Million Instructions Per Second  
    (b) Memory Instructions Per Second  
    (c) Micro Instructions Per Second  
    (d) Machine Instructions Per Second
 
-30. **The CPU register which stores memory data being transferred is:** *[nipu bhai mcq 269]*  
+29. **The CPU register which stores memory data being transferred is:** *[nipu bhai mcq 269]*  
    (a) MAR  
    (b) MDR  
    (c) PC  
    (d) IR
 
-31. **The stack in computer organization works on:** *[nipu bhai mcq 270]*  
+30. **The stack in computer organization works on:** *[nipu bhai mcq 270]*  
    (a) FIFO  
    (b) LIFO  
    (c) Random  
    (d) Parallel access
 
-32. **Which memory is located inside the CPU?** *[nipu bhai mcq 270]*  
+31. **Which memory is located inside the CPU?** *[nipu bhai mcq 270]*  
    (a) RAM  
    (b) Registers  
    (c) ROM  
    (d) Cache only
 
-33. **The instruction cycle consists of:** *[nipu bhai mcq 270]*  
+32. **The instruction cycle consists of:** *[nipu bhai mcq 270]*  
    (a) Fetch and Execute  
    (b) Fetch, Decode, Execute  
    (c) Fetch, Execute, Store  
    (d) Decode and Execute
 
-34. **The average CPI (cycles per instruction) depends on:** *[nipu bhai mcq 270]*  
+33. **The average CPI (cycles per instruction) depends on:** *[nipu bhai mcq 270]*  
    (a) Instruction mix  
    (b) Number of cycles  
    (c) Clock frequency  
    (d) All of these
 
-35. **The instructions which can be run only supervisor mode are?** *[nipu bhai mcq 273]*  
+34. **The instructions which can be run only supervisor mode are?** *[nipu bhai mcq 273]*  
    (a) Non-privileged instructions  
    (b) System instructions  
    (c) Privileged instructions  
    (d) Exception instructions
 
-36. **A privilege exception is raised ______** *[nipu bhai mcq 274]*  
+35. **A privilege exception is raised ______** *[nipu bhai mcq 274]*  
    (a) When a process tries to change the mode of the system  
    (b) When a process tries to change the priority level of the other processes  
    (c) When a process tries to access the memory allocated to other users  
    (d) All of the mentioned
 
-37. **How many Single Precision 32 bit Floating point registers are available in the MIPS32 ISA** *[nipu bhai mcq clouditorg exam]*  
+36. **How many Single Precision 32 bit Floating point registers are available in the MIPS32 ISA** *[nipu bhai mcq clouditorg exam]*  
    (a) 32  
    (b) 16  
    (c) 64  
    (d) 8
 
-38. **By what other name is the Sequence Control Register known?** *[nipu bhai mcq clouditorg exam]*  
+37. **By what other name is the Sequence Control Register known?** *[nipu bhai mcq clouditorg exam]*  
    (a) Program Counter  
    (b) Instruction Counter  
    (c) Sequence Register  
    (d) Controlling Register
 
-39. **The Program Counter (PC) holds:** *[nipu bhai mcq clouditorg exam]*  
+38. **The Program Counter (PC) holds:** *[nipu bhai mcq clouditorg exam]*  
    (a) The stack size  
    (b) The current instruction's opcode  
    (c) The address of the next instruction to be executed  
    (d) The result of the last operation
 
-40. **Which register holds the memory address of the next instruction to be fetched and executed?** *[nipu bhai mcq clouditorg exam]*  
+39. **Which register holds the memory address of the next instruction to be fetched and executed?** *[nipu bhai mcq clouditorg exam]*  
    (a) Accumulator  
    (b) Stack pointer  
    (c) Program counter  
    (d) Instruction register
 
-41. **Zero, Carry and Sign bits, which are set or reset after an ALU operation, are known as:** *[nipu bhai mcq clouditorg exam]*  
+40. **Zero, Carry and Sign bits, which are set or reset after an ALU operation, are known as:** *[nipu bhai mcq clouditorg exam]*  
    (a) Flags  
    (b) Opcodes  
    (c) Mnemonics  
    (d) Address lines
 
-42. **Which unit of the CPU tells the memory, ALU and I/O devices how to respond to a program's instructions?** *[nipu bhai mcq clouditorg exam]*  
+41. **Which unit of the CPU tells the memory, ALU and I/O devices how to respond to a program's instructions?** *[nipu bhai mcq clouditorg exam]*  
    (a) Arithmetic Logic Unit  
    (b) Input unit  
    (c) Control unit  
    (d) Output unit
 
-43. **Which of the following statements is false about CISC architectures?** *[nipu bhai mcq 261]*  
+42. **Which of the following statements is false about CISC architectures?** *[nipu bhai mcq 261]*  
    (a) CISC machine instructions may include complex addressing modes, which require many clock cycles to carry out.  
    (b) CISC control units are typically micro- programmed, allowing the instruction set to be more flexible.  
    (c) In the CISC instruction set, all arithmetic/logic instructions must be register based.  
    (d) CISC architectures may perform better in network centric applications than RISC.
 
-44. **Which was the first commercial microprocessor?** *[nipu bhai mcq 274]*  
+43. **Which was the first commercial microprocessor?** *[nipu bhai mcq 274]*  
    (a) Intel 8086  
    (b) Intel 4004  
    (c) Intel 8088  
    (d) Motorola 68000
 
-45. **Which of the following microprocessors is a 32-bit processor?** *[nipu bhai mcq 278]*  
+44. **Which of the following microprocessors is a 32-bit processor?** *[nipu bhai mcq 278]*  
    (a) 8085  
    (b) 8086  
    (c) 80286  
    (d) 80386
 
-46. **Which of the following is a type of microprocessor?** *[nipu bhai mcq 279]*  
+45. **Which of the following is a type of microprocessor?** *[nipu bhai mcq 279]*  
    (a) CISC  
    (b) RISC  
    (c) EPIC  
    (d) All of the mentioned
 
-47. **Which type of architecture is used in most modern computers?** *[nipu bhai mcq 268]*  
+46. **Which type of architecture is used in most modern computers?** *[nipu bhai mcq 268]*  
    (a) Harvard  
    (b) Von Neumann  
    (c) RISC  
    (d) CISC
 
-48. **Which of the following is the subcategories of computer architecture?** *[nipu bhai mcq 268]*  
+47. **Which of the following is the subcategories of computer architecture?** *[nipu bhai mcq 268]*  
    (a) Microarchitecture  
    (b) Instruction set architecture  
    (c) Systems design  
    (d) All of the mentioned
 
-49. **In CISC architecture most of the complex instructions are stored in ______** *[nipu bhai mcq 268]*  
+48. **In CISC architecture most of the complex instructions are stored in ______** *[nipu bhai mcq 268]*  
    (a) CMOS  
    (b) Register  
    (c) Transistors  
    (d) Diodes
 
-50. **Flynn's classification with a single instruction and single data stream is:** *[nipu bhai mcq 269]*  
+49. **Flynn's classification with a single instruction and single data stream is:** *[nipu bhai mcq 269]*  
    (a) SISD  
    (b) SIMD  
    (c) MISD  
    (d) MIMD
 
-51. **Which of the following is an example of SIMD?** *[nipu bhai mcq 269]*  
+50. **Which of the following is an example of SIMD?** *[nipu bhai mcq 269]*  
    (a) Multiprocessor  
    (b) Vector processor  
    (c) Multicore CPU  
    (d) Distributed system
 
-52. **RISC architecture emphasizes:** *[nipu bhai mcq 269]*  
+51. **RISC architecture emphasizes:** *[nipu bhai mcq 269]*  
    (a) Complex instructions  
    (b) Simple instructions  
    (c) Fewer registers  
    (d) Low clock rate
 
-53. **CISC architecture emphasizes:** *[nipu bhai mcq 269]*  
+52. **CISC architecture emphasizes:** *[nipu bhai mcq 269]*  
    (a) Simple instruction set  
    (b) Complex instruction set  
    (c) Reduced memory usage  
    (d) Low-level hardware
 
-54. **Which technique allows multiple processors to execute tasks simultaneously?** *[nipu bhai mcq 269]*  
+53. **Which technique allows multiple processors to execute tasks simultaneously?** *[nipu bhai mcq 269]*  
    (a) Multiprocessing  
    (b) Multithreading  
    (c) Pipelining  
    (d) Virtualization
 
-55. **Which architecture uses separate memory for instructions and data?** *[nipu bhai mcq 269]*  
+54. **Which architecture uses separate memory for instructions and data?** *[nipu bhai mcq 269]*  
    (a) Von Neumann  
    (b) Harvard  
    (c) CISC  
    (d) RISC
 
-56. **In Flynn's classification, MIMD stands for:** *[nipu bhai mcq 270]*  
+55. **In Flynn's classification, MIMD stands for:** *[nipu bhai mcq 270]*  
    (a) Multiple Instruction, Multiple Data  
    (b) Many Instructions, Many Data  
    (c) Micro Instruction, Micro Data  
    (d) Multiple Integer, Multiple Decimal
 
-57. **Which of the following is a key difference between RISC and CISC architectures?** *[nipu bhai mcq 271]*  
+56. **Which of the following is a key difference between RISC and CISC architectures?** *[nipu bhai mcq 271]*  
    (a) RISC instructions are simpler  
    (b) RISC uses fewer instructions  
    (c) CISC uses more instructions  
    (d) All of the above
 
-58. **The set of loosely connected computers are called as ______** *[nipu bhai mcq 272]*  
+57. **The set of loosely connected computers are called as ______** *[nipu bhai mcq 272]*  
    (a) LAN  
    (b) WAN  
    (c) Workstation  
    (d) Cluster
 
-59. **Each computer in a cluster is connected using ______** *[nipu bhai mcq 272]*  
+58. **Each computer in a cluster is connected using ______** *[nipu bhai mcq 272]*  
    (a) UTP  
    (b) Rj-45  
    (c) STP  
    (d) Coaxial cable
 
-60. **In the client server model of the cluster ______ approach is used.** *[nipu bhai mcq 272]*  
+59. **In the client server model of the cluster ______ approach is used.** *[nipu bhai mcq 272]*  
    (a) Load configuration  
    (b) FIFO  
    (c) Bankers algorithm  
    (d) Round robin
 
-61. **Both the CISC and RISC architectures have been developed to reduce the ______** *[nipu bhai mcq 272]*  
+60. **Both the CISC and RISC architectures have been developed to reduce the ______** *[nipu bhai mcq 272]*  
    (a) Cost  
    (b) Time delay  
    (c) Semantic gap  
    (d) All of the mentioned
 
-62. **In CISC architecture most of the complex instructions are stored in ______** *[nipu bhai mcq 273]*  
+61. **In CISC architecture most of the complex instructions are stored in ______** *[nipu bhai mcq 273]*  
    (a) Register  
    (b) Diodes  
    (c) CMOS  
    (d) Transistors
 
-63. **Which one is the 14th Generation intel processor?** *[nipu bhai mcq clouditorg exam]*  
+62. **Which one is the 14th Generation intel processor?** *[nipu bhai mcq clouditorg exam]*  
    (a) Intel core i7-9850HL  
    (b) Intel core i5-9400H  
    (c) Intel core i9-1400k  
    (d) All of the above
 
-64. **Which of the following is a type of computer architecture?** *[nipu bhai mcq clouditorg exam]*  
+63. **Which of the following is a type of computer architecture?** *[nipu bhai mcq clouditorg exam]*  
    (a) Microarchitecture  
    (b) Harvard Architecture  
    (c) Von-Neumann Architecture  
    (d) All of the mentioned
 
-65. **Intel 4004, the first microprocessor (introduced in 1971), was a:** *[nipu bhai mcq clouditorg exam]*  
-   (a) 4-bit processor  
-   (b) 8-bit processor  
-   (c) 16-bit processor  
-   (d) 32-bit processor
-
-66. **The system bus is made up of** *[nipu bhai mcq 256]*  
+64. **The system bus is made up of** *[nipu bhai mcq 256]*  
    (a) Data bus  
    (b) Data bus and address bus  
    (c) Data bus and control bus  
    (d) Data bus, control bus and address bus
 
-67. **To prevent signals from colliding on the bus, —— prioritize access to memory by channels and processors.** *[nipu bhai mcq 257]*  
+65. **To prevent signals from colliding on the bus, —— prioritize access to memory by channels and processors.** *[nipu bhai mcq 257]*  
    (a) A register  
    (b) Interrupts  
    (c) The processor scheduler  
    (d) A controller
 
-68. **—— improve system performance by temporarily storing data during transfers between devices or processes that operate at different speeds.** *[nipu bhai mcq 257]*  
+66. **—— improve system performance by temporarily storing data during transfers between devices or processes that operate at different speeds.** *[nipu bhai mcq 257]*  
    (a) Caches  
    (b) Controllers  
    (c) Buffers  
    (d) Registers
 
-69. **A bi-directional bus between a memory and CPU, possibly has three states. While the bus behaves like a open circuit, the output does not carry a signal in other state it carry signal in both direction, Which one of the following is 3rd state?** *[nipu bhai mcq 257]*  
+67. **A bi-directional bus between a memory and CPU, possibly has three states. While the bus behaves like a open circuit, the output does not carry a signal in other state it carry signal in both direction, Which one of the following is 3rd state?** *[nipu bhai mcq 257]*  
    (a) 0  
    (b) 1  
    (c) High impedance  
    (d) (a) and (c) both
 
-70. **The read/write line** *[nipu bhai mcq 244]*  
+68. **The read/write line** *[nipu bhai mcq 244]*  
    (a) Belongs to the data bus  
    (b) Belongs to the control bus  
    (c) Belongs to the address bus  
    (d) CPU bus
 
-71. **How does a microprocessor communicate with memory?** *[nipu bhai mcq 274]*  
+69. **How does a microprocessor communicate with memory?** *[nipu bhai mcq 274]*  
    (a) Using interrupts  
    (b) Using buses  
    (c) Using direct connections  
    (d) Using DMA
 
-72. **Which bus carries control signals between CPU and other units?** *[nipu bhai mcq 268]*  
+70. **Which bus carries control signals between CPU and other units?** *[nipu bhai mcq 268]*  
    (a) Data bus  
    (b) Address bus  
    (c) Control bus  
    (d) System bus
 
-73. **The width of the data bus determines:** *[nipu bhai mcq 268]*  
+71. **The width of the data bus determines:** *[nipu bhai mcq 268]*  
    (a) Size of memory  
    (b) Speed of CPU  
    (c) Number of bits transferred at a time  
    (d) Instruction length
 
-74. **The bandwidth of a system depends on:** *[nipu bhai mcq 269]*  
+72. **The bandwidth of a system depends on:** *[nipu bhai mcq 269]*  
    (a) Clock speed  
    (b) Bus width  
    (c) Both a and b  
    (d) None
 
-75. **Which bus is unidirectional?** *[nipu bhai mcq 270]*  
+73. **Which bus is unidirectional?** *[nipu bhai mcq 270]*  
    (a) Data bus  
    (b) Address bus  
    (c) Control bus  
    (d) All of these
 
-76. **ISO stands for ______** *[nipu bhai mcq 273]*  
+74. **ISO stands for ______** *[nipu bhai mcq 273]*  
    (a) International Standards Organisation  
    (b) International Software Organisation  
    (c) Industrial Standards Organisation  
    (d) Industrial Software Organisation
 
-77. **In a data transfer operation involving SCSI BUS, the control is with ______** *[nipu bhai mcq 273]*  
+75. **In a data transfer operation involving SCSI BUS, the control is with ______** *[nipu bhai mcq 273]*  
    (a) Initiator  
    (b) Target  
    (c) SCSI controller  
    (d) Target Controller
 
-78. **The SCSI BUS uses ______ arbitration.** *[nipu bhai mcq 273]*  
+76. **The SCSI BUS uses ______ arbitration.** *[nipu bhai mcq 273]*  
    (a) Distributed  
    (b) Centralized  
    (c) Daisy chain  
    (d) Hybrid
 
-## Memory Hierarchy (58)
+77. **What is the size of limit register?** *[nipu bhai mcq 574]*  
+   (a) 8 bits  
+   (b) 16 bits  
+   (c) 32 bits  
+   (d) 64 bits
 
+78. **Program counter specifies the address of** *[nipu bhai mcq 554]*  
+   (a) The current instruction to execute  
+   (b) The previous instruction to execute  
+   (c) The next instruction to execute  
+   (d) The last instruction to execute
+
+79. **Registers, which are partially visible to users and used to hold conditional, are known as** *[nipu bhai mcq 713]*  
+   (a) PC  
+   (b) memory address register  
+   (c) general purpose register  
+   (d) flags
+
+80. **Which of the following registers is loaded with the contents of the memory location pointed by the PC?** *[nipu bhai mcq 719]*  
+   (a) memory address registers  
+   (b) memory data registers  
+   (c) instruction register  
+   (d) program counter
+
+81. **The register used as a working area in CPU is** *[nipu bhai mcq 751]*  
+   (a) Program counter  
+   (b) Instruction register  
+   (c) Instruction decoder  
+   (d) Accumulator
+
+82. **The size of program counter (P C) is** *[nipu bhai mcq 751]*  
+   (a) 8 bits  
+   (b) 12 bits  
+   (c) 16 bits  
+   (d) 32 bits
+
+83. **Which register contains the address of the next instruction?** *[nipu bhai mcq 764]*  
+   (a) IR  
+   (b) MAR  
+   (c) PC  
+   (d) Accumulator
+
+84. **Which of the following is used as storage locations both in the ALU and the control section of a computer ?** *[nipu bhai mcq 751]*  
+   (a) Accumulator  
+   (b) Register  
+   (c) Adder  
+   (d) Decoder
+
+85. **One of the main feature that distinguish microprocessors from micro-computers is** *[nipu bhai mcq 713]*  
+   (a) words are usually larger in microprocessors  
+   (b) words are shorter in microprocessors  
+   (c) microprocessors does not contain I/O devices  
+   (d) exactly the same as the machine cycle time
+
+86. **ALU is** *[nipu bhai mcq 715]*  
+   (a) Arithmetic Logic Unit  
+   (b) Array Logic Unit  
+   (c) Application Logic Unit  
+   (d) none of them
+
+87. **Who invented the microprocessor?** *[nipu bhai mcq 715]*  
+   (a) Marcian E Huff  
+   (b) Herman H Goldstein  
+   (c) Joseph Jacquard  
+   (d) all of them
+
+88. **The ALU of a computer responds to the commands coming from** *[nipu bhai mcq 717]*  
+   (a) primary memory  
+   (b) control section  
+   (c) external memory  
+   (d) cache memory
+
+89. **The basic architecture of computer was developed by** *[nipu bhai mcq 711]*  
+   (a) John Von Neumann  
+   (b) Charles Babbage  
+   (c) Blaise Pascal  
+   (d) Garden Moore
+
+## Memory Hierarchy (76)
 
 1. **Non-volatility is an important advantage of** *[nipu bhai mcq 224]*  
    (a) CCD's  
@@ -502,7 +566,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — qu
    (c) PROM  
    (d) EPROM
 
-2. **Which of the following memory medium is not used as main memory system?** *[nipu bhai mcq 224]*  
+2. **Which of the following memory medium is not used as main memory system?** *[nipu bhai mcq 224], [nipu bhai mcq 712]*  
    (a) Magnetic core  
    (b) Semiconductor  
    (c) Magnetic tape  
@@ -592,7 +656,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — qu
    (c) Transfer rate  
    (d) Latency time
 
-17. **A computer system has 4 K-word cache organized in a block-set-associative manner, with 4 blocks per set, 64 words per block. Memory is word addressable. The number of bits in the SET and WORD fields of the main memory address format is** *[nipu bhai mcq 246]*  
+17. **A computer system has 4 K-word cache organized in a block-set-associative manner, with 4 blocks per set, 64 words per block. Memory is word addressable. The number of bits in the SET and WORD fields of the main memory address format is** *[nipu bhai mcq 246], [nipu bhai mcq 572]*  
    (a) 15, 4  
    (b) 6, 4  
    (c) 7, 6  
@@ -610,242 +674,351 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — qu
    (c) Memory interleaving  
    (d) None of these
 
-20. **The dirty bit(D) is set, before which operation is carried out** *[nipu bhai mcq 274]*  
-   (a) write  
-   (b) read  
-   (c) initialization  
-   (d) none of the mentioned
-
-21. **Which of the following is the fastest memory in a microprocessor system?** *[nipu bhai mcq 278]*  
+20. **Which of the following is the fastest memory in a microprocessor system?** *[nipu bhai mcq 278]*  
    (a) Cache  
    (b) RAM  
    (c) ROM  
    (d) Hard disk
 
-22. **The page table cache is also known as ___** *[nipu bhai mcq 279]*  
+21. **The page table cache is also known as ___** *[nipu bhai mcq 279]*  
    (a) page table storage  
    (b) storage buffer  
    (c) translation look aside buffer  
    (d) all of the mentioned
 
-23. **The small extremely fast, RAM's all called as ______** *[nipu bhai mcq 267]*  
+22. **The small extremely fast, RAM's all called as ______** *[nipu bhai mcq 267]*  
    (a) Heaps  
    (b) Accumulators  
    (c) Stacks  
    (d) Cache
 
-24. **Which memory unit has lowest access time?** *[nipu bhai mcq 267]*  
+23. **Which memory unit has lowest access time?** *[nipu bhai mcq 267]*  
    (a) Cache  
    (b) Registers  
    (c) Optical disk  
    (d) Main memory
 
-25. **The smallest unit of data in computer memory is:** *[nipu bhai mcq 267]*  
+24. **The smallest unit of data in computer memory is:** *[nipu bhai mcq 267]*  
    (a) Bit  
    (b) Byte  
    (c) Word  
    (d) Nibble
 
-26. **The memory which is fastest to access is:** *[nipu bhai mcq 267]*  
+25. **The memory which is fastest to access is:** *[nipu bhai mcq 267]*  
    (a) Cache  
    (b) Main memory  
    (c) Virtual memory  
    (d) Secondary storage
 
-27. **More than one word are put in one cache block to** *[nipu bhai mcq 267]*  
+26. **More than one word are put in one cache block to** *[nipu bhai mcq 267]*  
    (a) exploit the temporal locality of reference in a program.  
    (b) exploit the spatial locality of reference in a program.  
    (c) reduce the miss penalty.  
    (d) none of the above.
 
-28. **Cache memory works on the principle of:** *[nipu bhai mcq 268]*  
+27. **Cache memory works on the principle of:** *[nipu bhai mcq 268]*  
    (a) Locality of reference  
    (b) Associativity  
    (c) Parallelism  
    (d) Virtualization
 
-29. **Virtual memory is implemented using:** *[nipu bhai mcq 268]*  
+28. **Virtual memory is implemented using:** *[nipu bhai mcq 268]*  
    (a) Cache  
    (b) RAM  
    (c) Secondary storage  
    (d) Registers
 
-30. **Which mapping technique is simplest in cache memory?** *[nipu bhai mcq 269]*  
+29. **Which mapping technique is simplest in cache memory?** *[nipu bhai mcq 269]*  
    (a) Direct mapping  
    (b) Associative mapping  
    (c) Set-associative mapping  
    (d) Block mapping
 
-31. **The hit ratio in cache memory refers to:** *[nipu bhai mcq 269]*  
+30. **The hit ratio in cache memory refers to:** *[nipu bhai mcq 269]*  
    (a) Cache access failures  
    (b) Cache access successes  
    (c) Disk access  
    (d) None of these
 
-32. **Which memory is used to improve average memory access time?** *[nipu bhai mcq 269]*  
+31. **Which memory is used to improve average memory access time?** *[nipu bhai mcq 269]*  
    (a) RAM  
    (b) Cache  
    (c) ROM  
    (d) Hard disk
 
-33. **Which computer memory has the shortest access time?** *[nipu bhai mcq 270]*  
+32. **Which computer memory has the shortest access time?** *[nipu bhai mcq 270]*  
    (a) Cache  
    (b) RAM  
    (c) Registers  
    (d) Hard disk
 
-34. **Which logic circuit is used for memory address decoding?** *[nipu bhai mcq 270]*  
+33. **Which logic circuit is used for memory address decoding?** *[nipu bhai mcq 270]*  
    (a) Encoder  
    (b) Decoder  
    (c) Multiplexer  
    (d) Demultiplexer
 
-35. **The main advantage of virtual memory is:** *[nipu bhai mcq 270]*  
+34. **The main advantage of virtual memory is:** *[nipu bhai mcq 270]*  
    (a) Faster execution  
    (b) Larger address space  
    (c) Reduced cache misses  
    (d) Increased clock speed
 
-36. **Which of the following statements is false?** *[nipu bhai mcq 271]*  
+35. **Which of the following statements is false?** *[nipu bhai mcq 271]*  
    (a) Virtual memory implements the translation of a program's address space into physical memory address space.  
    (b) Virtual memory allows each program to exceed the size of the primary memory.  
    (c) Virtual memory increases the degree of multiprogramming.  
    (d) Virtual memory reduces the context-switching overhead.
 
-37. **The reason for the cells to lose their state over time is ________** *[nipu bhai mcq 271]*  
+36. **The reason for the cells to lose their state over time is ________** *[nipu bhai mcq 271]*  
    (a) Use of Shift registers  
    (b) The lower voltage levels  
    (c) Usage of capacitors to store the charge  
    (d) None of the mentioned
 
-38. **In order to read multiple bytes of a row at the same time, we make use of ______** *[nipu bhai mcq 271]*  
+37. **In order to read multiple bytes of a row at the same time, we make use of ______** *[nipu bhai mcq 271]*  
    (a) Memory extension  
    (b) Cache  
    (c) Shift register  
    (d) Latch
 
-39. **The difference in the address and data connection between DRAM's and SDRAM's is ______** *[nipu bhai mcq 271]*  
+38. **The difference in the address and data connection between DRAM's and SDRAM's is ______** *[nipu bhai mcq 271]*  
    (a) The requirement of more address lines in SDRAM's  
    (b) The usage of a buffer in SDRAM's  
    (c) The usage of more number of pins in SDRAM's  
    (d) None of the mentioned
 
-40. **The chip can be disabled or cut off from an external connection using ______** *[nipu bhai mcq 272]*  
+39. **The chip can be disabled or cut off from an external connection using ______** *[nipu bhai mcq 272]*  
    (a) ACPT  
    (b) RESET  
    (c) LOCK  
    (d) Chip select
 
-41. **The controller multiplexes the addresses after getting the ______ signal.** *[nipu bhai mcq 272]*  
+40. **The controller multiplexes the addresses after getting the ______ signal.** *[nipu bhai mcq 272]*  
    (a) INTR  
    (b) ACK  
    (c) RESET  
    (d) Request
 
-42. **The data is transferred over the RAMBUS as ______** *[nipu bhai mcq 272]*  
+41. **The data is transferred over the RAMBUS as ______** *[nipu bhai mcq 272]*  
    (a) Blocks  
    (b) Swing voltages  
    (c) Bits  
    (d) Packets
 
-43. **The memory devices which are similar to EEPROM but differ in the cost effectiveness is ______** *[nipu bhai mcq 272]*  
+42. **The memory devices which are similar to EEPROM but differ in the cost effectiveness is ______** *[nipu bhai mcq 272]*  
    (a) CMOS  
    (b) Memory sticks  
    (c) Blue-ray devices  
    (d) Flash memory
 
-44. **The flash memory modules designed to replace the functioning of a hard disk is ______** *[nipu bhai mcq 272]*  
+43. **The flash memory modules designed to replace the functioning of a hard disk is ______** *[nipu bhai mcq 272]*  
    (a) RIMM  
    (b) FIMM  
    (c) Flash drives  
    (d) DIMM
 
-45. **The virtual memory basically stores the next segment of data to be executed on the ______** *[nipu bhai mcq 273]*  
+44. **The virtual memory basically stores the next segment of data to be executed on the ______** *[nipu bhai mcq 273]*  
    (a) Secondary storage  
    (b) Disks  
    (c) RAM  
    (d) ROM
 
-46. **The associatively mapped virtual memory makes use of ______** *[nipu bhai mcq 273]*  
+45. **The associatively mapped virtual memory makes use of ______** *[nipu bhai mcq 273]*  
    (a) TLB  
    (b) Page table  
    (c) Frame table  
    (d) None of the mentioned
 
-47. **The method of mapping the consecutive memory blocks to consecutive cache blocks is called ______** *[nipu bhai mcq 273]*  
+46. **The method of mapping the consecutive memory blocks to consecutive cache blocks is called ______** *[nipu bhai mcq 273]*  
    (a) Set associative  
    (b) Associative  
    (c) Direct  
    (d) Indirect
 
-48. **While using the direct mapping technique, in a 16 bit system the higher order 5 bits are used for ______** *[nipu bhai mcq 273]*  
+47. **While using the direct mapping technique, in a 16 bit system the higher order 5 bits are used for ______** *[nipu bhai mcq 273]*  
    (a) Tag  
    (b) Block  
    (c) Word  
    (d) Id
 
-49. **In LRU, the referenced blocks counter is set to'0' and that of the previous blocks are incremented by one and others remain same, in the case of ______** *[nipu bhai mcq 273]*  
+48. **In LRU, the referenced blocks counter is set to'0' and that of the previous blocks are incremented by one and others remain same, in the case of ______** *[nipu bhai mcq 273]*  
    (a) Hit  
    (b) Miss  
    (c) Delay  
    (d) None of the mentioned
 
-50. **The main memory is structured into modules each with its own address register called ______** *[nipu bhai mcq 273]*  
+49. **The main memory is structured into modules each with its own address register called ______** *[nipu bhai mcq 273]*  
    (a) ABR  
    (b) TLB  
    (c) PC  
    (d) IR
 
-51. **Which of the following would most likely be at the top of the memory storage hierarchy?** *[nipu bhai mcq clouditorg exam]*  
+50. **Which of the following would most likely be at the top of the memory storage hierarchy?** *[nipu bhai mcq clouditorg exam]*  
    (a) Registers  
    (b) Magnetic tape  
    (c) Main memory  
    (d) Secondary storage
 
-52. **Which one is the Main Memory?** *[nipu bhai mcq clouditorg exam]*  
+51. **Which one is the Main Memory?** *[nipu bhai mcq clouditorg exam]*  
    (a) RAM  
    (b) ROM  
    (c) HDD  
    (d) Floppy
 
-53. **Cache memory is placed between:** *[nipu bhai mcq clouditorg exam]*  
+52. **Cache memory is placed between:** *[nipu bhai mcq clouditorg exam]*  
    (a) The CPU and main memory  
    (b) Input and output devices  
    (c) Main memory and hard disk  
    (d) Hard disk and network
 
-54. **Cache memory improves performance because programs tend to access the same and nearby memory locations repeatedly. This principle is called:** *[nipu bhai mcq clouditorg exam]*  
+53. **Cache memory improves performance because programs tend to access the same and nearby memory locations repeatedly. This principle is called:** *[nipu bhai mcq clouditorg exam]*  
    (a) Locality of reference  
    (b) Virtual addressing  
    (c) Memory interleaving  
    (d) Demand paging
 
-55. **The small, extremely fast memory placed between the CPU and main memory is called:** *[nipu bhai mcq clouditorg exam]*  
+54. **The small, extremely fast memory placed between the CPU and main memory is called:** *[nipu bhai mcq clouditorg exam]*  
    (a) Virtual memory  
    (b) Secondary memory  
    (c) ROM  
    (d) Cache memory
 
-56. **Main memory (RAM) is generally made of:** *[nipu bhai mcq clouditorg exam]*  
+55. **Main memory (RAM) is generally made of:** *[nipu bhai mcq clouditorg exam]*  
    (a) Semiconductors  
    (b) Magnetic platters  
    (c) Optical discs  
    (d) Magnetic tape
 
-57. **Which of the following is at the top (fastest) of the memory hierarchy?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+56. **Which of the following is at the top (fastest) of the memory hierarchy?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) Secondary storage  
    (b) Registers  
    (c) Magnetic tape  
    (d) Main memory
 
-58. **A 64 KB direct-mapped cache with 32-byte blocks and 32-bit addresses has how many tag bits?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+57. **A 64 KB direct-mapped cache with 32-byte blocks and 32-bit addresses has how many tag bits?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
    (a) 17  
    (b) 16  
    (c) 11  
    (d) 15
 
-## Intel 8085 & 8086 Microprocessors (37)
+58. **EEPROM stands for** *[nipu bhai mcq 714]*  
+   (a) Electrically Erasable Programmable Read Only Memory  
+   (b) Easily Erasable Programmable Real Only Memory  
+   (c) Electronic Erasable Programmable Read Only Memory  
+   (d) none of them
 
+59. **Which of the following memories must be refreshed many times per second?** *[nipu bhai mcq 717]*  
+   (a) static RAM  
+   (b) dynamic RAM  
+   (c) EPROM  
+   (d) ROM
+
+60. **Which memory is difficult to interface with processor ?** *[nipu bhai mcq 750]*  
+   (a) Static memory  
+   (b) Dynamic memory  
+   (c) ROM  
+   (d) None of these
+
+61. **In comparison with static RAM memory, the dynamic RAM memory has** *[nipu bhai mcq 750]*  
+   (a) Lower bit density and higher power consumption  
+   (b) Higher bit density and low power consumption  
+   (c) Lower bit density and lower power consumption  
+   (d) None of these
+
+62. **Disadvantage of dynamic RAM over static RAM is** *[nipu bhai mcq 751]*  
+   (a) Higher power consumption  
+   (b) Variable speed  
+   (c) Need to refresh the capacitor charge every once in two milliseconds  
+   (d) Lower Packing density
+
+63. **Which of the following is the internal memory of the system (computer) ?** *[nipu bhai mcq 751]*  
+   (a) CPU register  
+   (b) Cache  
+   (c) Main memory  
+   (d) All of these
+
+64. **An advantage of memory interfacing is that** *[nipu bhai mcq 751]*  
+   (a) A large memory is obtained  
+   (b) Effective speed of the memory is increased  
+   (c) The cost of the memory is reduced  
+   (d) A volatile memory is obtained
+
+65. **Desirable characteristic(s) of a memory system is(are)** *[nipu bhai mcq 750]*  
+   (a) Speed and reliability  
+   (b) Low power consumption  
+   (c) Durability and compactness  
+   (d) All
+
+66. **The minimum time delay required between initiation of two successive memory operations is called** *[nipu bhai mcq 750]*  
+   (a) Memory cycle time  
+   (b) Memory access time  
+   (c) Transmission time  
+   (d) Fetch Time
+
+67. **Four memory chips of 16 x 4 size have their address bases connected together. The system will be of size** *[nipu bhai mcq 751]*  
+   (a) 64 x 64  
+   (b) 16 x 16  
+   (c) 32 x 16  
+   (d) 256 x 1
+
+68. **The big-endian format is one in which** *[nipu bhai mcq 531]*  
+   (a) the least significant byte is stored in the low-address byte position  
+   (b) the least significant byte is stored in the high-address byte position  
+   (c) the most significant byte is stored in the high-address byte position  
+   (d) the most significant byte is stored in the low-address byte position
+
+69. **For a memory system, the cycle time is** *[nipu bhai mcq 750]*  
+   (a) Same as the access time  
+   (b) Longer than the access time  
+   (c) Shorter than the access time  
+   (d) multiple of the access time
+
+70. **Memory consisting of electronic circuits attached into silicon chip is known as** *[nipu bhai mcq 751]*  
+   (a) Magnetic core memory  
+   (b) Semiconductor memory  
+   (c) Thin film memory  
+   (d) None of these
+
+71. **A dynamic RAM consists of** *[nipu bhai mcq 751]*  
+   (a) 6 transistors  
+   (b) 2 transistors and 2 capacitors  
+   (c) 1 transistor and 1 capacitor  
+   (d) None of these
+
+72. **Spatial locality refers to the property that once a location is referenced** *[nipu bhai mcq 570]*  
+   (a) It will not be referenced again  
+   (b) It will be referenced again  
+   (c) A nearby location will be referenced soon  
+   (d) None of the above
+
+73. **A storage area used to store data to compensate for the difference in speed at which the different units can handle data is** *[nipu bhai mcq 718]*  
+   (a) memory  
+   (b) buffer  
+   (c) accumulator  
+   (d) address
+
+74. **Dirty bit is used to show the** *[nipu bhai mcq 571]*  
+   (a) Page with corrupted data  
+   (b) Wrong page in the memory  
+   (c) Page that is modified after being loaded into cache memory  
+   (d) Page that is less frequently accessed
+
+75. **In memory hierarchy moving from register to hard disk. Which of the following are false?** *[nipu bhai mcq 573]*  
+   (a) Memory size increases  
+   (b) Cost per unit decreases  
+   (c) Access time decreases  
+   (d) None of the above
+
+76. **Cache Memory** *[nipu bhai mcq 764]*  
+   Which mapping allows a memory block to be placed in any cache line? [nipu bhai mcq 764]
+
+   (a) Direct mapping  
+   (b) Fully associative mapping  
+   (c) Set-associative mapping  
+   (d) Sequential mapping
+
+## Intel 8085 & 8086 Microprocessors (38)
 
 1. **Intel 8086 is a ___ bit processor.** *[nipu bhai mcq 274]*  
    (a) 8  
@@ -1069,8 +1242,13 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — qu
    (c) 8  
    (d) 16
 
-## Pipelining & Hazards (34)
+38. **8085 microprocessor has ______ hardware interrupts.** *[nipu bhai mcq 751]*  
+   (a) 2  
+   (b) 3  
+   (c) 4  
+   (d) 5
 
+## Pipelining & Hazards (34)
 
 1. **Pipelining improves CPU performance due to** *[nipu bhai mcq 260]*  
    (a) Reduced memory access time  
@@ -1276,8 +1454,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — qu
    (c) 3.5  
    (d) 3.94
 
-## Addressing Modes & Instruction Formats (29)
-
+## Addressing Modes & Instruction Formats (30)
 
 1. **Which of the following instructions required 1-address space?** *[nipu bhai mcq 251]*  
    (a) 2050  
@@ -1499,247 +1676,13 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — qu
    (c) Register Indirect Addressing  
    (d) Direct Addressing
 
-## Assembly Language & Machine Code (18)
+30. **Which of the following is not a form of memory ?** *[nipu bhai mcq 750]*  
+   (a) Instruction cache  
+   (b) Instruction register  
+   (c) Instruction opcode  
+   (d) Both (a) and (b)
 
-
-1. **Which assembly instruction loads data from memory into a register in a typical microprocessor?** *[nipu bhai mcq 274]*  
-   (a) MOV  
-   (b) STORE  
-   (c) ADD  
-   (d) JUMP
-
-2. **Which instruction sets the carry flag?** *[nipu bhai mcq 274]*  
-   (a) CLC  
-   (b) STC  
-   (c) CLI  
-   (d) STI
-
-3. **Which instruction is used to restart execution from a specific memory location in 8085?** *[nipu bhai mcq 276]*  
-   (a) CALL  
-   (b) JMP  
-   (c) RST  
-   (d) RET
-
-4. **Which instruction in 8086 is used to halt the CPU?** *[nipu bhai mcq 276]*  
-   (a) JMP  
-   (b) CALL  
-   (c) HLT  
-   (d) INT
-
-5. **In 8086, the MOV instruction is used for:** *[nipu bhai mcq 277]*  
-   (a) Data transfer  
-   (b) Arithmetic operation  
-   (c) Logical operation  
-   (d) Interrupt handling
-
-6. **Which instruction is used to load the effective address into a register?** *[nipu bhai mcq 277]*  
-   (a) LEA  
-   (b) LDS  
-   (c) LES  
-   (d) LDA
-
-7. **In 8086, which instruction is used to divide two numbers?** *[nipu bhai mcq 277]*  
-   (a) DIV  
-   (b) MUL  
-   (c) IDIV  
-   (d) IMUL
-
-8. **Which instruction is used to multiply numbers in 8086?** *[nipu bhai mcq 277]*  
-   (a) ADD  
-   (b) MUL  
-   (c) IMUL  
-   (d) INC
-
-9. **Which of the following is a conditional jump instruction in 8086?** *[nipu bhai mcq 278]*  
-   (a) JMP  
-   (b) CALL  
-   (c) JZ  
-   (d) INT
-
-10. **The instruction RAL in 8085 performs:** *[nipu bhai mcq 278]*  
-   (a) Rotate left without carry  
-   (b) Rotate left through carry  
-   (c) Rotate right through carry  
-   (d) Rotate right without carry
-
-11. **Which instruction in assembly language can exchange the contents of two registers?** *[nipu bhai mcq 278]*  
-   (a) MOV  
-   (b) XCHG  
-   (c) CMP  
-   (d) ADD
-
-12. **Which instruction is used to increment the contents of a register in assembly language?** *[nipu bhai mcq 278]*  
-   (a) INC  
-   (b) ADD  
-   (c) MOV  
-   (d) SUB
-
-13. **The instruction CALL in 8086 is used for:** *[nipu bhai mcq 278]*  
-   (a) Looping  
-   (b) Subroutine call  
-   (c) Interrupt request  
-   (d) Stack pointer initialization
-
-14. **RET instruction in 8086 is used for:** *[nipu bhai mcq 279]*  
-   (a) Returning from an interrupt  
-   (b) Returning from a subroutine  
-   (c) Restarting execution  
-   (d) Returning to DOS
-
-15. **The two facilities provided by the debugger is ______** *[nipu bhai mcq 274]*  
-   (a) Trace points  
-   (b) Break points  
-   (c) Compile  
-   (d) Both Trace and Break points
-
-16. **What is the result of executing this MIPS instruction sequence?** *[nipu bhai mcq clouditorg exam]*  
-   ```text
-   lw $t0, 24($s4) , add $t1, $t0, $s1, sw $t1, 16($s4)
-   ```
-   (a) A[4] = A[6] - g  
-   (b) A[4] =A[6] + g  
-   (c) A[6] = A[4] + g  
-   (d) A[4] =A[6] + 24
-
-17. **Given that the array A is stored at base address in $s4 and each element is 4 bytes, what is the byte offset for A[4]?** *[nipu bhai mcq clouditorg exam]*  
-   (a) 8  
-   (b) 16  
-   (c) 12  
-   (d) 24
-
-18. **What is the purpose of the following instruction** *[nipu bhai mcq clouditorg exam]*  
-   ```text
-   lw $t0, 24($s4)
-   ```
-   (a) Load the base address of array A into $t0.  
-   (b) Load the value of A[6] into $t0.  
-   (c) Store the value at $t0 into memory.  
-   (d) Add 24 to the value in $s4 and store in $t0.
-
-## Control Unit & Microprogramming (18)
-
-
-1. **Programming that actually controls the path of the data within the computer is called** *[nipu bhai mcq 256]*  
-   (a) micro programming  
-   (b) system programming  
-   (c) assemble language  
-   (d) machine language programming
-
-2. **The control signal indicates** *[nipu bhai mcq 256]*  
-   (a) whether a data is read into or written out to memory  
-   (b) whether CPU is accessing memory of input/output device  
-   (c) whether input/output device or memory is ready to transfer data  
-   (d) All of the above
-
-3. **The ____ unit is often known as the computer system's nerve center.** *[nipu bhai mcq 256]*  
-   (a) Input unit  
-   (b) Output unit  
-   (c) Arithmetic and logic unit  
-   (d) Control unit
-
-4. **Halt operation comes under——** *[nipu bhai mcq 257]*  
-   (a) Data transfer  
-   (b) Control transfer  
-   (c) Conversion  
-   (d) I/O transfer
-
-5. **Horizontal microinstruction have which of the following attributes?** *[nipu bhai mcq 257]*  
-   1. Short formats
-   2. Limited ability to express parallel micro operations.
-   3. Considerable encoding of the control information.
-
-   Consider the following figure:
-
-   ![The control inputs go to a PLA that produces the control signals, and a register feeds part of the output back to the PLA](images/control-unit-pla-control-signals-figure.jpg)
-
-   (a) 1 and 2  
-   (b) 2 and 3  
-   (c) 1, 2 and 3  
-   (d) None of these
-
-6. **The above circuit represents** *[nipu bhai mcq 258]*  
-   1. Hard-wired control unit
-   2. Micro programmed control unit
-
-   (a) Only 1  
-   (b) Only 1  
-   (c) Both 1 and 2  
-   (d) Either 1 or 2
-
-7. **A micro programmed control unit** *[nipu bhai mcq 258]*  
-   (a) Is faster than a hard-wired control unit.  
-   (b) Facilitates easy implementation of new instructions.  
-   (c) is useful when very small programs are to be run.  
-   (d) Usually refers to the control unit of a microprocessor.
-
-8. **The microinstructions stored in the control memory of a processor have a width of 26 bits. Each microinstruction is divided into three fields: a micro-operation field of 13 bits, a next address field (X), and a MUX select field (Y). There are 8 status bits in the inputs of the MUX. How many bits are there in the X and Y fields, and what is the size of the control memory in number of words?** *[nipu bhai mcq 258]*  
-   (a) 10, 3, 1024  
-   (b) 8, 5, 256  
-   (c) 5, 8, 2048  
-   (d) 10, 3, 512
-
-9. **Horizontal microprogramming** *[nipu bhai mcq 258]*  
-   (a) Does not require use of signal decodes.  
-   (b) Results in larger sized micro-instructions than vertical micro-programming.  
-   (c) Uses one bit for each control signal.  
-   (d) All of these
-
-10. **Which of the following units is used to superwise each instruction in the CPU?** *[nipu bhai mcq 258]*  
-   (a) Control logic unit  
-   (b) Accumulator  
-   (c) ALU  
-   (d) Control register
-
-11. **Which of the following units is responsible for coordinating various operations using timing signals?** *[nipu bhai mcq 258]*  
-   (a) ALU  
-   (b) control unit  
-   (c) Memory unit  
-   (d) 1/O unit
-
-12. **A—— is required to translate such microprogram into executable programs that can be stored in the control memory in micro- programming.** *[nipu bhai mcq 261]*  
-   (a) Micro assembler  
-   (b) Micro compiler  
-   (c) Microprogrammed CPU  
-   (d) Microprogrammed counter
-
-13. **The program controllers for digital computers work** *[nipu bhai mcq 225]*  
-   (a) Synchronously  
-   (b) Asynchronously  
-   (c) At random  
-   (d) Progressively
-
-14. **The control unit is responsible for:** *[nipu bhai mcq 268]*  
-   (a) Performing arithmetic  
-   (b) Storing data  
-   (c) Directing data flow and execution  
-   (d) Holding instructions
-
-15. **Which organization of control unit uses hardwired control signals?** *[nipu bhai mcq 269]*  
-   (a) Hardwired control unit  
-   (b) Microprogrammed control unit  
-   (c) Both  
-   (d) None
-
-16. **Microprogramming is stored in:** *[nipu bhai mcq 269]*  
-   (a) RAM  
-   (b) ROM  
-   (c) Registers  
-   (d) Cache
-
-17. **Which is not a type of micro-operation?** *[nipu bhai mcq 270]*  
-   (a) Arithmetic  
-   (b) Control  
-   (c) Logical  
-   (d) Data transfer
-
-18. **What is the main function of the Control Unit in a computer?** *[nipu bhai mcq 271]*  
-   (a) To execute instructions  
-   (b) To transfer data between input and output devices  
-   (c) To perform arithmetic operations  
-   (d) To store data
-
-## Interrupts & I/O (17)
-
+## Interrupts & I/O (23)
 
 1. **In case of vectored interrupt, interrupt vector means** *[nipu bhai mcq 252]*  
    (a) The branch information from the source which interrupts the system  
@@ -1862,8 +1805,280 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — qu
    (c) Main memory  
    (d) Disk
 
-## Secondary Storage (HDD & Disk Organization) (5)
+18. **Which of the following is hardware generated signal?** *[nipu bhai mcq 552]*  
+   (a) Interrupt  
+   (b) Trap  
+   (c) Both a) and b)  
+   (d) Neither a) nor b)
 
+19. **When an interrupt occurs, an operating system** *[nipu bhai mcq 553]*  
+   (a) Ignores the interrupt  
+   (b) Always changes the stage of the interrupted process after processing the interrupt  
+   (c) Always resumes execution of the interrupted process after processing the interrupt  
+   (d) May change the state of the interrupted process to "blocked" and schedule another process
+
+20. **DMA stands for** *[nipu bhai mcq 573]*  
+   (a) Direct mode action  
+   (b) Direct memory access  
+   (c) Digital mode action  
+   (d) Digital memory acceptor
+
+21. **A signal is a virtual interrupt which is created by which of the following** *[nipu bhai mcq 573]*  
+   (a) Hardware  
+   (b) OS  
+   (c) PCB  
+   (d) TLB
+
+22. **An interrupt in a computer system is:** *[nipu bhai mcq 589]*  
+   (a) A signal to the operating system that a program has crashed  
+   (b) A signal indicating the completion of an I/O operation  
+   (c) A request for CPU processing time  
+   (d) None of the above
+
+23. **The register that stores all interrupt requests is :** *[nipu bhai mcq 752]*  
+   (a) Interrupt mask register  
+   (b) Interrupt service register  
+   (c) Interrupt request register  
+   (d) Status register
+
+## Assembly Language & Machine Code (18)
+
+1. **Which assembly instruction loads data from memory into a register in a typical microprocessor?** *[nipu bhai mcq 274]*  
+   (a) MOV  
+   (b) STORE  
+   (c) ADD  
+   (d) JUMP
+
+2. **Which instruction sets the carry flag?** *[nipu bhai mcq 274]*  
+   (a) CLC  
+   (b) STC  
+   (c) CLI  
+   (d) STI
+
+3. **Which instruction is used to restart execution from a specific memory location in 8085?** *[nipu bhai mcq 276]*  
+   (a) CALL  
+   (b) JMP  
+   (c) RST  
+   (d) RET
+
+4. **Which instruction in 8086 is used to halt the CPU?** *[nipu bhai mcq 276]*  
+   (a) JMP  
+   (b) CALL  
+   (c) HLT  
+   (d) INT
+
+5. **In 8086, the MOV instruction is used for:** *[nipu bhai mcq 277]*  
+   (a) Data transfer  
+   (b) Arithmetic operation  
+   (c) Logical operation  
+   (d) Interrupt handling
+
+6. **Which instruction is used to load the effective address into a register?** *[nipu bhai mcq 277]*  
+   (a) LEA  
+   (b) LDS  
+   (c) LES  
+   (d) LDA
+
+7. **In 8086, which instruction is used to divide two numbers?** *[nipu bhai mcq 277]*  
+   (a) DIV  
+   (b) MUL  
+   (c) IDIV  
+   (d) IMUL
+
+8. **Which instruction is used to multiply numbers in 8086?** *[nipu bhai mcq 277]*  
+   (a) ADD  
+   (b) MUL  
+   (c) IMUL  
+   (d) INC
+
+9. **Which of the following is a conditional jump instruction in 8086?** *[nipu bhai mcq 278]*  
+   (a) JMP  
+   (b) CALL  
+   (c) JZ  
+   (d) INT
+
+10. **The instruction RAL in 8085 performs:** *[nipu bhai mcq 278]*  
+   (a) Rotate left without carry  
+   (b) Rotate left through carry  
+   (c) Rotate right through carry  
+   (d) Rotate right without carry
+
+11. **Which instruction in assembly language can exchange the contents of two registers?** *[nipu bhai mcq 278]*  
+   (a) MOV  
+   (b) XCHG  
+   (c) CMP  
+   (d) ADD
+
+12. **Which instruction is used to increment the contents of a register in assembly language?** *[nipu bhai mcq 278]*  
+   (a) INC  
+   (b) ADD  
+   (c) MOV  
+   (d) SUB
+
+13. **The instruction CALL in 8086 is used for:** *[nipu bhai mcq 278]*  
+   (a) Looping  
+   (b) Subroutine call  
+   (c) Interrupt request  
+   (d) Stack pointer initialization
+
+14. **RET instruction in 8086 is used for:** *[nipu bhai mcq 279]*  
+   (a) Returning from an interrupt  
+   (b) Returning from a subroutine  
+   (c) Restarting execution  
+   (d) Returning to DOS
+
+15. **The two facilities provided by the debugger is ______** *[nipu bhai mcq 274]*  
+   (a) Trace points  
+   (b) Break points  
+   (c) Compile  
+   (d) Both Trace and Break points
+
+16. **What is the result of executing this MIPS instruction sequence?** *[nipu bhai mcq clouditorg exam]*  
+   ```text
+   lw $t0, 24($s4) , add $t1, $t0, $s1, sw $t1, 16($s4)
+   ```
+   (a) A[4] = A[6] - g  
+   (b) A[4] =A[6] + g  
+   (c) A[6] = A[4] + g  
+   (d) A[4] =A[6] + 24
+
+17. **Given that the array A is stored at base address in $s4 and each element is 4 bytes, what is the byte offset for A[4]?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 8  
+   (b) 16  
+   (c) 12  
+   (d) 24
+
+18. **What is the purpose of the following instruction** *[nipu bhai mcq clouditorg exam]*  
+   ```text
+   lw $t0, 24($s4)
+   ```
+   (a) Load the base address of array A into $t0.  
+   (b) Load the value of A[6] into $t0.  
+   (c) Store the value at $t0 into memory.  
+   (d) Add 24 to the value in $s4 and store in $t0.
+
+## Control Unit & Microprogramming (18)
+
+1. **Programming that actually controls the path of the data within the computer is called** *[nipu bhai mcq 256]*  
+   (a) micro programming  
+   (b) system programming  
+   (c) assemble language  
+   (d) machine language programming
+
+2. **The control signal indicates** *[nipu bhai mcq 256]*  
+   (a) whether a data is read into or written out to memory  
+   (b) whether CPU is accessing memory of input/output device  
+   (c) whether input/output device or memory is ready to transfer data  
+   (d) All of the above
+
+3. **The ____ unit is often known as the computer system's nerve center.** *[nipu bhai mcq 256]*  
+   (a) Input unit  
+   (b) Output unit  
+   (c) Arithmetic and logic unit  
+   (d) Control unit
+
+4. **Halt operation comes under——** *[nipu bhai mcq 257]*  
+   (a) Data transfer  
+   (b) Control transfer  
+   (c) Conversion  
+   (d) I/O transfer
+
+5. **Horizontal microinstruction have which of the following attributes?** *[nipu bhai mcq 257]*  
+   1. Short formats
+   2. Limited ability to express parallel micro operations.
+   3. Considerable encoding of the control information.
+
+   Consider the following figure:
+
+   ![The control inputs go to a PLA that produces the control signals, and a register feeds part of the output back to the PLA](images/control-unit-pla-control-signals-figure.jpg)
+
+   (a) 1 and 2  
+   (b) 2 and 3  
+   (c) 1, 2 and 3  
+   (d) None of these
+
+6. **The above circuit represents** *[nipu bhai mcq 258]*  
+   1. Hard-wired control unit
+   2. Micro programmed control unit
+
+   (a) Only 1  
+   (b) Only 1  
+   (c) Both 1 and 2  
+   (d) Either 1 or 2
+
+7. **A micro programmed control unit** *[nipu bhai mcq 258]*  
+   (a) Is faster than a hard-wired control unit.  
+   (b) Facilitates easy implementation of new instructions.  
+   (c) is useful when very small programs are to be run.  
+   (d) Usually refers to the control unit of a microprocessor.
+
+8. **The microinstructions stored in the control memory of a processor have a width of 26 bits. Each microinstruction is divided into three fields: a micro-operation field of 13 bits, a next address field (X), and a MUX select field (Y). There are 8 status bits in the inputs of the MUX. How many bits are there in the X and Y fields, and what is the size of the control memory in number of words?** *[nipu bhai mcq 258]*  
+   (a) 10, 3, 1024  
+   (b) 8, 5, 256  
+   (c) 5, 8, 2048  
+   (d) 10, 3, 512
+
+9. **Horizontal microprogramming** *[nipu bhai mcq 258]*  
+   (a) Does not require use of signal decodes.  
+   (b) Results in larger sized micro-instructions than vertical micro-programming.  
+   (c) Uses one bit for each control signal.  
+   (d) All of these
+
+10. **Which of the following units is used to superwise each instruction in the CPU?** *[nipu bhai mcq 258]*  
+   (a) Control logic unit  
+   (b) Accumulator  
+   (c) ALU  
+   (d) Control register
+
+11. **Which of the following units is responsible for coordinating various operations using timing signals?** *[nipu bhai mcq 258]*  
+   (a) ALU  
+   (b) control unit  
+   (c) Memory unit  
+   (d) 1/O unit
+
+12. **A—— is required to translate such microprogram into executable programs that can be stored in the control memory in micro- programming.** *[nipu bhai mcq 261]*  
+   (a) Micro assembler  
+   (b) Micro compiler  
+   (c) Microprogrammed CPU  
+   (d) Microprogrammed counter
+
+13. **The program controllers for digital computers work** *[nipu bhai mcq 225]*  
+   (a) Synchronously  
+   (b) Asynchronously  
+   (c) At random  
+   (d) Progressively
+
+14. **The control unit is responsible for:** *[nipu bhai mcq 268]*  
+   (a) Performing arithmetic  
+   (b) Storing data  
+   (c) Directing data flow and execution  
+   (d) Holding instructions
+
+15. **Which organization of control unit uses hardwired control signals?** *[nipu bhai mcq 269]*  
+   (a) Hardwired control unit  
+   (b) Microprogrammed control unit  
+   (c) Both  
+   (d) None
+
+16. **Microprogramming is stored in:** *[nipu bhai mcq 269]*  
+   (a) RAM  
+   (b) ROM  
+   (c) Registers  
+   (d) Cache
+
+17. **Which is not a type of micro-operation?** *[nipu bhai mcq 270]*  
+   (a) Arithmetic  
+   (b) Control  
+   (c) Logical  
+   (d) Data transfer
+
+18. **What is the main function of the Control Unit in a computer?** *[nipu bhai mcq 271]*  
+   (a) To execute instructions  
+   (b) To transfer data between input and output devices  
+   (c) To perform arithmetic operations  
+   (d) To store data
+
+## Secondary Storage (HDD & Disk Organization) (6)
 
 1. **In magnetic disks, data is organized on the platter in a concentric sets of rings called** *[nipu bhai mcq 224]*  
    (a) Sector  
@@ -1895,8 +2110,13 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — qu
    (c) 4  
    (d) 8
 
-## RAID & Storage Architecture (2)
+6. **Before a disk drive can access any sector record, a computer program has to provide the record's disk address. What information does this address specify?** *[nipu bhai mcq 716]*  
+   (a) track number  
+   (b) sector number  
+   (c) surface number  
+   (d) all of them
 
+## RAID & Storage Architecture (3)
 
 1. **Which RAID level provides fault tolerance and striping without parity?** *[nipu bhai mcq 374]*  
    (a) RAID 0  
@@ -1909,3 +2129,9 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — qu
    (b) RAID 0  
    (c) RAID 6  
    (d) RAID 1
+
+3. **Which RAID level uses mirroring?** *[nipu bhai mcq 765]*  
+   (a) RAID 0  
+   (b) RAID 1  
+   (c) RAID 5  
+   (d) RAID 10

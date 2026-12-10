@@ -1,31 +1,31 @@
 <!-- TOC START -->
-**Table of Contents** — 5 subtopics · 23 questions
+**Table of Contents** — 5 subtopics · 25 questions
 
-- [MS Excel (10)](#ms-excel-10)
+- [MS Excel (11)](#ms-excel-11)
 - [MS Word (5)](#ms-word-5)
 - [MS Office & Shortcuts (4)](#ms-office--shortcuts-4)
   - [General Computer & OS Knowledge (2)](#general-computer--os-knowledge-2)
   - [English Language & Literature (2)](#english-language--literature-2)
 - [MS PowerPoint (3)](#ms-powerpoint-3)
-- [MS Access (1)](#ms-access-1)
+- [MS Access (2)](#ms-access-2)
 
 <!-- TOC END -->
 
 ---
 
-## MS Excel (10)
+## MS Excel (11)
 
-1. **Which is the correct Addition formula in MS Excel?** *[BREB Assistant Programmer 2023 compact it 32 (ET: N/A)]*  
+1. **In Microsoft Excel, every formula must begin with which of the following symbols?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 798]*  
+   (a) #  
+   (b) @  
+   (c) +  
+   (d) =
+
+2. **Which is the correct Addition formula in MS Excel?** *[BREB Assistant Programmer 2023 compact it 32 (ET: N/A)]*  
    (a) sum(C9:C12)  
    (b) = sum(C9:C12)  
    (c) sum=(C9:C12)  
    (d) sum(C9+C12)
-
-2. **In a spreadsheet, ________ can help you make sense of a worksheet contents.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 163 (ET: N/A)]*  
-   A) value  
-   B) Labels  
-   C) formula  
-   D) macros
 
 3. **Multiple calculation can be made in a single formula using.** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 170 (ET: N/A)]*  
    a) Standard Formula  
@@ -39,37 +39,43 @@
    c) Formula bar  
    d) Standard tool bar
 
-5. **পরিসংখ্যানের বিভিন্ন পরিমাপ নির্ণয়ের জন্য নিচের কোনটি ব্যবহৃত হয়?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 198 (ET: IBA)]*  
+5. **In a spreadsheet, ________ can help you make sense of a worksheet contents.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 163 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 964], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1002]*  
+   A) value  
+   B) Labels  
+   C) formula  
+   D) macros
+
+6. **পরিসংখ্যানের বিভিন্ন পরিমাপ নির্ণয়ের জন্য নিচের কোনটি ব্যবহৃত হয়?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 198 (ET: IBA)]*  
    A. MS Word  
    B. MS Access  
    C. MS Excel  
    D. MS Power Point
 
-6. **কপি ফরমেট করার শর্টকাট কোনটি?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 199 (ET: IBA)]*  
+7. **কপি ফরমেট করার শর্টকাট কোনটি?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 199 (ET: IBA)]*  
    A. Clt+C  
    B. Shift+C  
    C. Clt+Shift+C  
    D. Alt + Shift +C
 
-7. **Which of the following is spreadsheet software?** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 239 (ET: N/A)]*  
+8. **Which of the following is spreadsheet software?** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 239 (ET: N/A)]*  
    A) Adobe Acrobat  
    B) MS Excel  
    C) Fax Pro  
    D) Power Point
 
-8. **What is entered by the function = today()?** *[Bangladesh Bank Assistant Programmer 2011 compact it 274 (ET: N/A)]*  
+9. **What is entered by the function = today()?** *[Bangladesh Bank Assistant Programmer 2011 compact it 274 (ET: N/A)]*  
    a. The date value for the day according to system clock  
    b. The time value according to system clock  
    c. Today's date as text format  
    d. All of the above
 
-9. **What happens when you press Ctrl+X after selecting some cells in Excel?** *[Bangladesh Bank Assistant Programmer 2011 compact it 274 (ET: N/A)]*  
+10. **What happens when you press Ctrl+X after selecting some cells in Excel?** *[Bangladesh Bank Assistant Programmer 2011 compact it 274 (ET: N/A)]*  
    a. The cell content of selected cells disappears from cell and stored in clipboard  
    b. The cells selected are marked for cutting  
    c. The selected cells are deleted and shifted left  
    d. The selected cells are deleted and shifted up
 
-10. **What program do you use to create a spreadsheet?** *[Bangladesh Bank Assistant Programmer 2011 compact it 274 (ET: N/A)]*  
+11. **What program do you use to create a spreadsheet?** *[Bangladesh Bank Assistant Programmer 2011 compact it 274 (ET: N/A)]*  
    a. Word  
    b. Excel  
    c. Access  
@@ -89,7 +95,7 @@
    C. All Pages  
    D. Even Pages
 
-3. **The feature in MS word automatically connects correct spelling, typing, capitalization on grammar errors ---** *[BREB Assistant General Manager (IT) 2016 compact it 256 (ET: N/A)]*  
+3. **The feature in MS word automatically connects correct spelling, typing, capitalization on grammar errors ---** *[BREB Assistant General Manager (IT) 2016 compact it 256 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1041]*  
    A) Auto fix  
    B) Auto spell  
    C) Auto mark  
@@ -153,9 +159,15 @@
    c. Selecting  
    d. Moving
 
-## MS Access (1)
+## MS Access (2)
 
-1. **Which of the following is not a type of Microsoft Access Database object?** *[Bangladesh Bank Assistant Programmer 2011 compact it 274 (ET: N/A)]*  
+1. **What kind of data is a name?** *[BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1039]*  
+   (a) Logical  
+   (b) Number  
+   (c) Text  
+   (d) Currency
+
+2. **Which of the following is not a type of Microsoft Access Database object?** *[Bangladesh Bank Assistant Programmer 2011 compact it 274 (ET: N/A)]*  
    a. Table  
    b. Form  
    c. Worksheets  

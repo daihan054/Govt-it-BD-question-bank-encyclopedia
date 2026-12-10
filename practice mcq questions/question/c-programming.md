@@ -1,15 +1,15 @@
 <!-- TOC START -->
-**Table of Contents** — 9 subtopics · 263 questions
+**Table of Contents** — 9 subtopics · 299 questions
 
 MCQ **practice questions** for **C Programming** — questions and options only. These came from no real exam, so they are kept out of `all-previous-year-question/mcq/` and are never counted in the previous-year count reports.
 
-- [Output Tracing (46)](#output-tracing-46)
-- [Arrays & Functions (41)](#arrays--functions-41)
-- [Operators & Expressions (40)](#operators--expressions-40)
-- [Data Types & Variables (37)](#data-types--variables-37)
-- [Programming Concepts (31)](#programming-concepts-31)
-- [Pointers & Memory Allocation (30)](#pointers--memory-allocation-30)
-- [Control Statements & Loops (21)](#control-statements--loops-21)
+- [Output Tracing (55)](#output-tracing-55)
+- [Arrays & Functions (50)](#arrays--functions-50)
+- [Operators & Expressions (43)](#operators--expressions-43)
+- [Data Types & Variables (43)](#data-types--variables-43)
+- [Programming Concepts (36)](#programming-concepts-36)
+- [Pointers & Memory Allocation (33)](#pointers--memory-allocation-33)
+- [Control Statements & Loops (22)](#control-statements--loops-22)
 - [Storage Classes & Scope (12)](#storage-classes--scope-12)
 - [Recursion (5)](#recursion-5)
 
@@ -17,8 +17,7 @@ MCQ **practice questions** for **C Programming** — questions and options only.
 
 ---
 
-## Output Tracing (46)
-
+## Output Tracing (55)
 
 1. **The following program:** *[nipu bhai mcq 34]*  
    ```c
@@ -34,7 +33,7 @@ MCQ **practice questions** for **C Programming** — questions and options only.
    (c) Printing of starting address of the function main  
    (d) An infinite loop
 
-2. **The statement printf("%d", 10? 0? 5: 11: 12); prints** *[nipu bhai mcq 42], [nipu bhai mcq clouditorg exam]*  
+2. **The statement printf("%d", 10? 0? 5: 11: 12); prints** *[nipu bhai mcq 42], [nipu bhai mcq clouditorg exam], [nipu bhai mcq 719]*  
    (a) 10  
    (b) 0  
    (c) 12  
@@ -576,8 +575,127 @@ MCQ **practice questions** for **C Programming** — questions and options only.
    (c) ab7  
    (d) 7
 
-## Arrays & Functions (41)
+47. **The statement printf(“%c”, 100); will print?** *[nipu bhai mcq 719]*  
+   (a) prints 100  
+   (b) print garbage  
+   (c) prints ASCII equivalent of 100  
+   (d) None of the above
 
+48. **What will be the output of the following statements ?** *[nipu bhai mcq 720]*  
+   ```c
+   int a = 5, b = 2, c = 10, i = a>b
+   void main()
+   { printf(“hello”); main(); }
+   ```
+
+   (a) 1  
+   (b) 2  
+   (c) infinite number of times  
+   (d) none of these
+
+49. **What will be the output of the following program ?** *[nipu bhai mcq 721]*  
+   ```c
+   #include
+   void main()
+   {
+   int a = 36, b = 9;
+   printf(“%d”, a >> a / b-2);
+   }
+   ```
+
+   (a) 9  
+   (b) 7  
+   (c) 5  
+   (d) none of these
+
+50. **Find the output of the following program. void main() { int i=01289; printf("%d", i); }** *[nipu bhai mcq 720]*  
+   (a) 0289  
+   (b) Syntax error  
+   (c) 713  
+   (d) 0713
+
+51. **What is the output?** *[nipu bhai mcq 724]*  
+   ```c
+   void main()
+   {
+   int a=10,b=20;
+   char x=1,y=0;
+   if(a,b,x,y)
+   {
+   printf(“EXAM”);
+   }
+   }
+   ```
+
+   (a) XAM is printed  
+   (b) exam is printed  
+   (c) Compiler Error  
+   (d) Nothing is printed
+
+52. **What is the output of this program?** *[nipu bhai mcq 725]*  
+   (a) program will not compile  
+   (b) 10  
+   (c) god only knows  
+   (d) address of I
+
+53. **What will be the output of the following program ?** *[nipu bhai mcq 721]*  
+   ```c
+   #include
+   void main()
+   { int a = 2;
+   switch(a)
+   { case 1:
+   printf(“goodbye”); break;
+   case 2:
+   continue;
+   case 3:
+   printf(“bye”);
+   }
+   }
+   ```
+
+   (a) error  
+   (b) goodbye  
+   (c) bye  
+   (d) byegoodbye
+
+54. **What is the output of the following code?** *[nipu bhai mcq 724]*  
+   ```c
+   #include <stdio.h>
+   int main() {
+   int a[2][3] = {
+   {1, 2, 3},
+   {4, 5, 6}
+   };
+   int (*p)[3] = a;
+   printf("%d %d %d", **p, *(*(p + 1) + 2), *(*p + 1));
+   return 0;
+   }
+   ```
+
+   (a) 1 5 21 5 2  
+   (b) 1 6 21 6 2  
+   (c) 4 6 24 6 2  
+   (d) 1 6 31 6 3
+
+55. **What is the output of the following code?** *[nipu bhai mcq 722]*  
+   ```c
+   #include <stdio.h>
+   int main() {
+   int a[10] = {10, 11, 12, 13, 14, 15, 16, 17, 18, 19};
+   int *b = a + 4;
+   int *c = &(a[4]);
+   printf("%d %d %d", *b, *c, b == c);
+   return 0;
+   }
+   ```
+
+   (a) 14 14 1  
+   (b) 14 14 0  
+   (c) 4 4 1  
+   (d) Compilation error
+
+## Arrays & Functions (50)
 
 1. **Choose the false statements** *[nipu bhai mcq 52]*  
    (a) Array stores data of the same type  
@@ -921,8 +1039,63 @@ MCQ **practice questions** for **C Programming** — questions and options only.
    (c) int  
    (d) char
 
-## Operators & Expressions (40)
+42. **Which of the following function is more appropriate for reading in a multi-word string?** *[nipu bhai mcq 725]*  
+   (a) printf()  
+   (b) scanf()  
+   (c) gets()  
+   (d) puts()
 
+43. **Out of fgets() and gets() which function is safe to use?** *[nipu bhai mcq 726]*  
+   (a) gets()  
+   (b) fgets()  
+   (c) ==  
+   (d) None of the above
+
+44. **If the two strings are identical, then strcmp() function returns** *[nipu bhai mcq 725]*  
+   (a) -1  
+   (b) 1  
+   (c) 0  
+   (d) Yes
+
+45. **What will happen if in a C program you assign a value to an array element whose subscript exceeds the size of array?** *[nipu bhai mcq 722]*  
+   (a) The element will be set to 0.  
+   (b) The compiler would report an error.  
+   (c) The program may crash if some important data gets overwritten.  
+   (d) The array size would appropriately grow.
+
+46. **What is function?** *[nipu bhai mcq 721]*  
+   (a) Function is a block of statements that perform some specific task.  
+   (b) Function is the fundamental modular unit. A function is usually designed to perform a specific task.  
+   (c) Function is a block of code that performs a specific task. It has a name and it is reusable  
+   (d) All the above
+
+47. **The Default Parameter Passing Mechanism is called as** *[nipu bhai mcq 721]*  
+   (a) Call by Value  
+   (b) Call by Reference  
+   (c) Call by Address  
+   (d) Call by Name
+
+48. **int testarray[3][2][2] = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12};** *[nipu bhai mcq 722]*  
+   What value does testarray[2][1][0] in the sample code above contain? [nipu bhai mcq 722]
+
+   (a) 11  
+   (b) 7  
+   (c) 5  
+   (d) 9
+
+49. **Prototype of a function means ______** *[nipu bhai mcq 725]*  
+   (a) Name of Function  
+   (b) Output of Function  
+   (c) Declaration of Function  
+   (d) Input of a Function
+
+50. **What is right way to Initialization array?** *[nipu bhai mcq 720]*  
+   (a) int num[6] = { 2, 4, 12, 5, 45, 5 } ;  
+   (b) int n{} = { 2, 4, 12, 5, 45, 5 } ;  
+   (c) int n{6} = { 2, 4, 12 } ;  
+   (d) int n(6) = { 2, 4, 12, 5, 45, 5 } ;
+
+## Operators & Expressions (43)
 
 1. **a << 1 is equivalent to** *[nipu bhai mcq 34]*  
    (a) Multiplying a by 2  
@@ -1236,8 +1409,25 @@ MCQ **practice questions** for **C Programming** — questions and options only.
    (c) 8  
    (d) 3
 
-## Data Types & Variables (37)
+41. **Which of the following is allowed in a C Arithmetic instruction** *[nipu bhai mcq 719]*  
+   (a) []  
+   (b) {}  
+   (c) ()  
+   (d) None of the above
 
+42. **Which of the following shows the correct hierarchy of arithmetic operations in C** *[nipu bhai mcq 720]*  
+   (a) / + \\* –  
+   (b) \\* – / +  
+   (c) + – / \\*  
+   (d) \\* / + –
+
+43. **Bitwise operators can operate upon?** *[nipu bhai mcq 721]*  
+   (a) double and chars  
+   (b) floats and doubles  
+   (c) int and floats  
+   (d) ints and chars
+
+## Data Types & Variables (43)
 
 1. **Which of the following is true for variable names in C?** *[nipu bhai mcq 32]*  
    (a) They can contain alphanumeric characters as well as special characters  
@@ -1495,8 +1685,43 @@ MCQ **practice questions** for **C Programming** — questions and options only.
    (c) 20 bytes  
    (d) 24 bytes
 
-## Programming Concepts (31)
+38. **Which one is not a reserve keyword in C Language?** *[nipu bhai mcq 725]*  
+   (a) auto  
+   (b) main  
+   (c) case  
+   (d) register
 
+39. **A C variable cannot start with** *[nipu bhai mcq 719], [nipu bhai mcq 720]*  
+   (a) An alphabet  
+   (b) A number  
+   (c) A special symbol other than underscore  
+   (d) both (b) and (c)
+
+40. **Which is the right way to declare constant in C?** *[nipu bhai mcq 719]*  
+   (a) int constant var =10;  
+   (b) int const var = 10;  
+   (c) const int var = 10;  
+   (d) B & C Both
+
+41. **Which one of the following is not a valid identifier?** *[nipu bhai mcq 720]*  
+   (a) \_examveda  
+   (b) 1examveda  
+   (c) exam\_veda  
+   (d) examveda1
+
+42. **Which of the following is not a correct variable type?** *[nipu bhai mcq 720]*  
+   (a) float  
+   (b) real  
+   (c) int  
+   (d) double
+
+43. **What is the difference between a declaration and a definition of a variable?** *[nipu bhai mcq 720]*  
+   (a) Both can occur multiple times, but a declaration must occur first.  
+   (b) A definition occurs once, but a declaration may occur many times.  
+   (c) Both can occur multiple times, but a definition must occur first.  
+   (d) A declaration occurs once, but a definition may occur many times.
+
+## Programming Concepts (36)
 
 1. **Who developed the C programming language?** *[nipu bhai mcq 24], [nipu bhai mcq clouditorg exam]*  
    (a) Bjarne Stroustrup  
@@ -1736,8 +1961,44 @@ MCQ **practice questions** for **C Programming** — questions and options only.
    (c) Japan language  
    (d) none of the above
 
-## Pointers & Memory Allocation (30)
+32. **The number of tokens in the following C statement** *[nipu bhai mcq 618], [nipu bhai mcq 619], [nipu bhai mcq 629], [nipu bhai mcq 630]*  
+   printf("%d, &i = %x", i,&i);
 
+   (a) 3  
+   (b) 26  
+   (c) 10  
+   (d) 21
+
+33. **Which of the following operations can be performed on the file "NOTES.TXT" using the below code?** *[nipu bhai mcq 726]*  
+   ```c
+   FILE *fp;
+   fp = fopen("NOTES.TXT", "r+");
+   ```
+
+   (a) Reading  
+   (b) Writing  
+   (c) Appending  
+   (d) Read and Write
+
+34. **What is C Tokens?** *[nipu bhai mcq 721]*  
+   (a) The smallest individual units of c program  
+   (b) The basic element recognized by the compiler  
+   (c) The largest individual units of program  
+   (d) a & b Both
+
+35. **Standard ANSI C recognizes ______ number of keywords?** *[nipu bhai mcq 720]*  
+   (a) 30  
+   (b) 32  
+   (c) 24  
+   (d) 36
+
+36. **C was primarily developed as** *[nipu bhai mcq 719]*  
+   (a) System programming language  
+   (b) General purpose language  
+   (c) Data processing language  
+   (d) None of the above.
+
+## Pointers & Memory Allocation (33)
 
 1. **Which of the following is false?** *[nipu bhai mcq 34]*  
    (a) Address is the numeric value associated with a memory location.  
@@ -2004,8 +2265,25 @@ MCQ **practice questions** for **C Programming** — questions and options only.
    (c) 9  
    (d) 12
 
-## Control Statements & Loops (21)
+31. **The ________ memory allocation function modifies the previous allocated space.** *[nipu bhai mcq 721]*  
+   (a) calloc  
+   (b) free  
+   (c) malloc  
+   (d) realloc
 
+32. **A pointer is** *[nipu bhai mcq 725]*  
+   (a) A keyword used to create variables  
+   (b) A variable that stores address of an instruction  
+   (c) A variable that stores address of other variable  
+   (d) All of the above
+
+33. **Specify the 2 library functions to dynamically allocate memory?** *[nipu bhai mcq 726]*  
+   (a) malloc() and memalloc()  
+   (b) malloc() and memalloc()  
+   (c) malloc() and calloc()  
+   (d) memalloc() and faralloc()
+
+## Control Statements & Loops (22)
 
 1. **Unrestricted use of goto is harmful, because it** *[nipu bhai mcq 173]*  
    (a) Makes debugging difficult  
@@ -2196,8 +2474,13 @@ MCQ **practice questions** for **C Programming** — questions and options only.
    (c) 100  
    (d) 4
 
-## Storage Classes & Scope (12)
+22. **Which one of the following sentences is true ?** *[nipu bhai mcq 719]*  
+   (a) The body of a while loop is executed at least once.  
+   (b) The body of a do … while loop is executed at least once.  
+   (c) The body of a do … while loop is executed zero or more times.  
+   (d) A for loop can never be used in place of a while loop.
 
+## Storage Classes & Scope (12)
 
 1. **The value of an automatic variable that is declared but not initialized will be** *[nipu bhai mcq 43]*  
    (a) 0  
@@ -2287,7 +2570,6 @@ MCQ **practice questions** for **C Programming** — questions and options only.
    (d) All of the above
 
 ## Recursion (5)
-
 
 1. **FORTRAN implementation do not permit recursion because** *[nipu bhai mcq 44]*  
    (a) They use static allocation for variables.  

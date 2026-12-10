@@ -1,10 +1,10 @@
 <!-- TOC START -->
-**Table of Contents** — 5 subtopics · 20 questions
+**Table of Contents** — 5 subtopics · 21 questions
 
 MCQ **practice questions** for **English** — questions and options only. These came from no real exam, so they are kept out of `all-previous-year-question/mcq/` and are never counted in the previous-year count reports.
 
 - [English Grammar (10)](#english-grammar-10)
-- [Vocabulary, Synonyms & Antonyms (5)](#vocabulary-synonyms--antonyms-5)
+- [Vocabulary, Synonyms & Antonyms (6)](#vocabulary-synonyms--antonyms-6)
 - [English Literature (3)](#english-literature-3)
 - [Idioms & Phrases (1)](#idioms--phrases-1)
 - [Spelling (1)](#spelling-1)
@@ -75,7 +75,7 @@ MCQ **practice questions** for **English** — questions and options only. These
    (c) He said he worked for two hours.  
    (d) He told that he was working for two hours.
 
-## Vocabulary, Synonyms & Antonyms (5)
+## Vocabulary, Synonyms & Antonyms (6)
 
 1. **What is the synonym of 'Candid'?** *[nipu bhai mcq clouditorg exam]*  
    (a) Deceptive  
@@ -106,6 +106,12 @@ MCQ **practice questions** for **English** — questions and options only. These
    (b) Clear  
    (c) Confusing  
    (d) Dark
+
+6. **An error in software or hardware is called a bug. What is the alternative computer jargon for it?** *[nipu bhai mcq 713]*  
+   (a) leech  
+   (b) sued  
+   (c) slug  
+   (d) glitch
 
 ## English Literature (3)
 

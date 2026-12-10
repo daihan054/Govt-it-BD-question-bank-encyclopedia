@@ -1,22 +1,21 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 283 questions
+**Table of Contents** — 7 subtopics · 315 questions
 
 MCQ **practice questions** for **Data Structure** — questions and options only. These came from no real exam, so they are kept out of `all-previous-year-question/mcq/` and are never counted in the previous-year count reports.
 
-- [Tree & Binary Search Tree (92)](#tree--binary-search-tree-92)
-- [Stack & Queue (64)](#stack--queue-64)
-- [Graphs & Graph Theory (32)](#graphs--graph-theory-32)
-- [Data Structure Basics (28)](#data-structure-basics-28)
-- [Hashing & Hash Tables (28)](#hashing--hash-tables-28)
-- [Linked List (22)](#linked-list-22)
+- [Tree & Binary Search Tree (96)](#tree--binary-search-tree-96)
+- [Stack & Queue (76)](#stack--queue-76)
+- [Graphs & Graph Theory (37)](#graphs--graph-theory-37)
+- [Data Structure Basics (35)](#data-structure-basics-35)
+- [Hashing & Hash Tables (29)](#hashing--hash-tables-29)
+- [Linked List (25)](#linked-list-25)
 - [Priority Queue & Heap (17)](#priority-queue--heap-17)
 
 <!-- TOC END -->
 
 ---
 
-## Tree & Binary Search Tree (92)
-
+## Tree & Binary Search Tree (96)
 
 1. **Which of the following is not an advantage of trees?** *[nipu bhai mcq 111]*  
    (a) Hierarchical structure  
@@ -120,7 +119,7 @@ MCQ **practice questions** for **Data Structure** — questions and options only
    (c) Both balanced binary search tree and heap can be used  
    (d) Neither balanced binary search tree nor heap. can be used
 
-17. **The following numbers are inserted into an empty binary search tree in the given order: 10, 1, 3, 5, 15, 12, 16. What is the height of the binary search tree (the height is the maximum distance of a leaf node from the root)?** *[nipu bhai mcq 119], [nipu bhai mcq clouditorg exam]*  
+17. **The following numbers are inserted into an empty binary search tree in the given order: 10, 1, 3, 5, 15, 12, 16. What is the height of the binary search tree (the height is the maximum distance of a leaf node from the root)?** *[nipu bhai mcq 119], [nipu bhai mcq clouditorg exam], [nipu bhai mcq 732]*  
    (a) 2  
    (b) 3  
    (c) 4  
@@ -576,8 +575,38 @@ MCQ **practice questions** for **Data Structure** — questions and options only
    (c) 1, 3, 5, 7, 8, 9  
    (d) 5, 1, 3, 8, 9, 7
 
-## Stack & Queue (64)
+93. **In a binary tree with n nodes, every node has an odd number of descendants. Every node is considered to be its own descendant. What is the number of nodes in the tree that have exactly one child?** *[nipu bhai mcq 658]*  
+   (a) 0  
+   (b) 1  
+   (c) (n – 1)/2  
+   (d) n – 1
 
+94. **To represent hierarchical relationships between elements, which data structure is suitable?** *[nipu bhai mcq 731]*  
+   (a) Graph  
+   (b) Tree  
+   (c) Dequeue  
+   (d) Priority
+
+95. **Tree is more suitable for represent hierarchical relationships. Its store data hierarchically in memory.** *[nipu bhai mcq 731]*  
+   Evaluate the following and choose the correct answer.
+   a/b+c\*d where a=4, b=2, c=2, d=1. [nipu bhai mcq 731]
+
+   (a) 1  
+   (b) 4  
+   (c) 5  
+   (d) 2
+
+96. **A binary search tree (BST) is constructed by inserting the following sequence of keys one by one into an initially empty BST:** *[nipu bhai mcq 762]*  
+   15, 10, 20, 8, 12, 18, 25
+   **What is the post-order traversal sequence of the resulting binary search tree?**
+   **Options:** [nipu bhai mcq 762]
+
+   (a) 8, 12, 10, 18, 25, 20, 15  
+   (b) 8, 10, 12, 15, 18, 20, 25  
+   (c) 15, 10, 8, 12, 20, 18, 25  
+   (d) 8, 12, 18, 25, 10, 20, 15
+
+## Stack & Queue (76)
 
 1. **Consider the implementation of the stack using partially filled array. What goes wrong, if we try to store the top of the stack at location [0] and the bottom of the stack at the last position of the array:** *[nipu bhai mcq 106]*  
    (a) Both push and pop would require non-linear time  
@@ -975,8 +1004,79 @@ MCQ **practice questions** for **Data Structure** — questions and options only
    (c) 4  
    (d) 5
 
-## Graphs & Graph Theory (32)
+65. **How many stacks are required for evaluation of prefix expression?** *[nipu bhai mcq 732]*  
+   (a) one  
+   (b) two  
+   (c) three  
+   (d) four
 
+66. **While evaluating a prefix expression, the string is read from?** *[nipu bhai mcq 732]*  
+   (a) left to right  
+   (b) right to left  
+   (c) center to right  
+   (d) center to left to right
+
+67. **Which of the following data structures is linear type?** *[nipu bhai mcq 728]*  
+   (a) Stack  
+   (b) Graph  
+   (c) Trees  
+   (d) Binary tree
+
+68. **Process of inserting an element in stack is called ______** *[nipu bhai mcq 728]*  
+   (a) Create  
+   (b) Push  
+   (c) Evaluation  
+   (d) Pop
+
+69. **In a stack, if a user tries to remove an element from empty stack it is called ______** *[nipu bhai mcq 728]*  
+   (a) Underflow  
+   (b) Empty collection  
+   (c) Overflow  
+   (d) Garbage Collection
+
+70. **What is the value of the postfix expression 6 3 2 4 + – \\*:** *[nipu bhai mcq 729]*  
+   (a) 1  
+   (b) 40  
+   (c) 74  
+   (d) -18
+
+71. **Stack A has the entries a, b, c (with a on top). Stack B is empty. An entry popped out of stack A can be printed immediately or pushed to stack B. An entry popped out of the stack B can be only be printed. In this arrangement, which of the following permutations of a, b, c are not possible?** *[nipu bhai mcq 729]*  
+   (a) b a c  
+   (b) b c a  
+   (c) c a b  
+   (d) a b c
+
+72. **A linear list of elements in which deletion can be done from one end (front) and insertion can take place only at the other end (rear) is known as a ?** *[nipu bhai mcq 730]*  
+   (a) Queue  
+   (b) Stack  
+   (c) Tree  
+   (d) Linked list
+
+73. **Circular Queue is also known as ______** *[nipu bhai mcq 731]*  
+   (a) Ring Buffer  
+   (b) Square Buffer  
+   (c) Rectangle Buffer  
+   (d) Curve Buffer
+
+74. **If the elements “A”, “B”, “C” and “D” are placed in a queue and are deleted one at a time, in what order will they be removed?** *[nipu bhai mcq 731]*  
+   (a) ABCD  
+   (b) DCBA  
+   (c) DCAB  
+   (d) ABDC
+
+75. **The infix expression A + (B - C)\\* D is correctly represented in prefix notation as** *[nipu bhai mcq 732]*  
+   (a) A + B − C \\* D  
+   (b) + A \\* − B C D  
+   (c) A B C − D \\* +  
+   (d) A + B C − D \\*
+
+76. **Which of the following statements is true ?** *[nipu bhai mcq 751]*  
+   (a) ROM is a Read / Write memory  
+   (b) PC points to the last instruction that was executed  
+   (c) Stack works on the principle of LIFO  
+   (d) All of above
+
+## Graphs & Graph Theory (37)
 
 1. **What is the maximum number of edges in a simple graph with 5 vertices?** *[nipu bhai mcq 121], [nipu bhai mcq clouditorg exam]*  
    (a) 5  
@@ -1070,7 +1170,7 @@ MCQ **practice questions** for **Data Structure** — questions and options only
    (c) nd  
    (d) nd/2
 
-16. **The maximum number of edges in n-nodes undirected graph without self loops is** *[nipu bhai mcq 169]*  
+16. **The maximum number of edges in n-nodes undirected graph without self loops is** *[nipu bhai mcq 169], [nipu bhai mcq 658]*  
    (a) n$^2$  
    (b) $\frac{n(n-1)}{2}$  
    (c) n – 1  
@@ -1172,8 +1272,42 @@ MCQ **practice questions** for **Data Structure** — questions and options only
    (c) Array  
    (d) Tree
 
-## Data Structure Basics (28)
+33. **A non-planar graph with minimum number of vertices has** *[nipu bhai mcq 658]*  
+   (a) 9 edges, 6 vertices  
+   (b) 6 edges, 4 vertices  
+   (c) 10 edges, 5 vertices  
+   (d) 9 edges, 5 vertices
 
+34. **The degree sequence of a simple graph is the sequence of the degrees of the nodes in the graph in decreasing order. Which of the following sequences can not be the degree sequence of any graph?** *[nipu bhai mcq 658]*  
+   I. 7.6.5.4.4.3.2.1
+   II. 6.6.6.6.3.3.2.2
+   III. 7, 6, 6, 4, 4, 3, 2, 2
+   IV 8.7.7.6, 4.2.1.1
+
+   (a) I and II  
+   (b) III and IV  
+   (c) IV only  
+   (d) II and IV
+
+35. **In the ....... traversal we process all of a vertex’s descendants before we move to an adjacent vertex.** *[nipu bhai mcq 732]*  
+   (a) Depth Limited  
+   (b) With First  
+   (c) Breadth First  
+   (d) Depth First
+
+36. **The data structure required for Breadth First Traversal on a graph is?** *[nipu bhai mcq 730]*  
+   (a) Stack  
+   (b) Array  
+   (c) Queue  
+   (d) Tree
+
+37. **Which one of the following is TRUE for any smole connected undirected graph with more mar 2 vertices** *[nipu bhai mcq 658]*  
+   (a) No two vertices have the same degree  
+   (b) At least two vertices have the same degree  
+   (c) At least three vertices have the same degree  
+   (d) All vertices have the same degree
+
+## Data Structure Basics (35)
 
 1. **An array of similar data types which themselves are a collection of dissimilar data type are ----** *[nipu bhai mcq 125]*  
    (a) Stack  
@@ -1369,8 +1503,49 @@ MCQ **practice questions** for **Data Structure** — questions and options only
    (c) Spatial locality  
    (d) Scheduling of Processes
 
-## Hashing & Hash Tables (28)
+29. **What is an array?** *[nipu bhai mcq 720]*  
+   (a) An array is a collection of variables that are of the dissimilar data type.  
+   (b) An array is a collection of variables that are of the same data type.  
+   (c) An array is not a collection of variables that are of the same data type.  
+   (d) None of the above.
 
+30. **An array elements are always stored in ________ memory locations.** *[nipu bhai mcq 720]*  
+   (a) Sequential  
+   (b) Random  
+   (c) Sequential and Random  
+   (d) None of the above
+
+31. **Which of the following best distinguishes a subarray from a subsequence of a 1-D array?** *[nipu bhai mcq 722]*  
+   (a) Subarrays preserve the original order, subsequences need not.  
+   (b) Subarrays are contiguous slices, subsequences can skip elements.  
+   (c) All subarrays are subsequences, but not all subsequences are subarrays.  
+   (d) Both b and c.
+
+32. **Which of the following data structure can’t store the nonhomogeneous data elements?** *[nipu bhai mcq 728]*  
+   (a) Arrays  
+   (b) Stacks  
+   (c) Records  
+   (d) None of the above
+
+33. **Elements in an array are accessed ______** *[nipu bhai mcq 728]*  
+   (a) randomly  
+   (b) sequentially  
+   (c) exponentially  
+   (d) logarithmically
+
+34. **Which in-place procedure deletes the element at index k from a 1D array of length n (shifting remaining)?** *[nipu bhai mcq 722]*  
+   (a) Swap A[k] with A[n−1], then reduce length by 1  
+   (b) For i from k to n−2, set A[i] = A[i+1]  
+   (c) Mark A[k] as null  
+   (d) Reverse subarray [k..n−1]
+
+35. **What are the advantages of arrays?** *[nipu bhai mcq 728]*  
+   (a) Objects of mixed data types can be stored  
+   (b) Elements in an array cannot be sorted  
+   (c) Index of first element of an array is 1  
+   (d) Easier to store elements of same data type
+
+## Hashing & Hash Tables (29)
 
 1. **Which of the following statement(s) is TRUE?** *[nipu bhai mcq 129]*  
    I. A hash function takes a message of arbitrary length and generates a fixed length code.
@@ -1554,8 +1729,26 @@ MCQ **practice questions** for **Data Structure** — questions and options only
    (c) 5  
    (d) 4
 
-## Linked List (22)
+29. **A hash table of length 10 uses open addressing with hash function h(k)=k mod 10, and linear probing. After inserting 6 values into an empty hash table, the table is as shown below.** *[nipu bhai mcq 733]*  
+   | 0 | |
+   |---|---|
+   | 1 | |
+   | 2 | 42 |
+   | 3 | 23 |
+   | 4 | 34 |
+   | 5 | 52 |
+   | 6 | 46 |
+   | 7 | 33 |
+   | 8 | |
+   | 9 | |
+   Which one of the following choices gives a possible order in which the key values could have been inserted in the table?
 
+   (a) 46, 42, 34, 52, 23, 33  
+   (b) 34, 42, 23, 52, 33, 46  
+   (c) 46, 34, 42, 23, 52, 33  
+   (d) 42, 46, 33, 23, 34, 52
+
+## Linked List (25)
 
 1. **In the worst case, the number of comparisons needed to search singly linked list of length n for a given element is** *[nipu bhai mcq 104]*  
    (a) log₂n  
@@ -1690,7 +1883,7 @@ MCQ **practice questions** for **Data Structure** — questions and options only
    (c) Middle  
    (d) None of the above
 
-14. **The concatenation of two lists is to be performed in O(1) time. Which of the following implementations of a list could be used?** *[nipu bhai mcq 101]*  
+14. **The concatenation of two lists is to be performed in O(1) time. Which of the following implementations of a list could be used?** *[nipu bhai mcq 101], [nipu bhai mcq 731]*  
    (a) Singly linked list  
    (b) Doubly linked list  
    (c) Circular doubly linked list  
@@ -1753,8 +1946,25 @@ MCQ **practice questions** for **Data Structure** — questions and options only
    (c) O(log n)  
    (d) O(n log n)
 
-## Priority Queue & Heap (17)
+23. **Linked lists are not suitable to for the implementation of?** *[nipu bhai mcq 731]*  
+   (a) Insertion sort  
+   (b) Radix sort  
+   (c) Polynomial manipulation  
+   (d) Binary search
 
+24. **Linked list is considered as an example of ___________ type of memory allocation.** *[nipu bhai mcq 731]*  
+   (a) Dynamic  
+   (b) Static  
+   (c) Compile time  
+   (d) Heap
+
+25. **What differentiates a circular linked list from a normal linked list?** *[nipu bhai mcq 731]*  
+   (a) You cannot have the ‘next’ pointer point to null in a circular linked list  
+   (b) It is faster to traverse the circular linked list  
+   (c) You may or may not have the ‘next’ pointer point to null in a circular linked list  
+   (d) Head node is known in circular linked list
+
+## Priority Queue & Heap (17)
 
 1. **What is the prototype of a priority queue?** *[nipu bhai mcq 111], [nipu bhai mcq clouditorg exam]*  
    (a) Time sharing system  

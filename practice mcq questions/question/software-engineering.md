@@ -1,22 +1,21 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 257 questions
+**Table of Contents** — 7 subtopics · 275 questions
 
 MCQ **practice questions** for **Software Engineering** — questions and options only. These came from no real exam, so they are kept out of `all-previous-year-question/mcq/` and are never counted in the previous-year count reports.
 
-- [SDLC Models (61)](#sdlc-models-61)
-- [Software Engineering Fundamentals (56)](#software-engineering-fundamentals-56)
+- [SDLC Models (65)](#sdlc-models-65)
+- [Software Engineering Fundamentals (57)](#software-engineering-fundamentals-57)
 - [Cost Estimation & COCOMO (34)](#cost-estimation--cocomo-34)
 - [Software Requirements Engineering (32)](#software-requirements-engineering-32)
-- [Software Design & Metrics (30)](#software-design--metrics-30)
-- [Software Quality & Reliability (25)](#software-quality--reliability-25)
-- [Software Testing (19)](#software-testing-19)
+- [Software Testing (31)](#software-testing-31)
+- [Software Design & Metrics (29)](#software-design--metrics-29)
+- [Software Quality & Reliability (27)](#software-quality--reliability-27)
 
 <!-- TOC END -->
 
 ---
 
-## SDLC Models (61)
-
+## SDLC Models (65)
 
 1. **Spiral Model was developed by** *[nipu bhai mcq 397]*  
    (a) Bev Little wood  
@@ -401,8 +400,31 @@ MCQ **practice questions** for **Software Engineering** — questions and option
    (c) Testing  
    (d) Coding
 
-## Software Engineering Fundamentals (56)
+62. **The first step of the implementation phase is** *[nipu bhai mcq 755]*  
+   (a) select the computer  
+   (b) announce the implementation project  
+   (c) implementation planning  
+   (d) prepare physical facilities
 
+63. **Includes acquisition testing, training and conversion to a new system** *[nipu bhai mcq 755]*  
+   (a) computer industry  
+   (b) implementation process  
+   (c) Hardware  
+   (d) software
+
+64. **Modifying an operational system by adding Internet Web site access would be an example of** *[nipu bhai mcq 755]*  
+   (a) Documentation  
+   (b) systems maintenance  
+   (c) system developments  
+   (d) none of these
+
+65. **A business can prosper in rapidly changing markets while offering its customers individualized solutions to their needs through** *[nipu bhai mcq 755]*  
+   (a) strategic business use of internet technologies  
+   (b) virtual company  
+   (c) agile competitor  
+   (d) total quality mangement
+
+## Software Engineering Fundamentals (57)
 
 1. **Software is** *[nipu bhai mcq 395]*  
    (a) Superset of programs  
@@ -686,25 +708,19 @@ MCQ **practice questions** for **Software Engineering** — questions and option
    (c) Lack of adequate training  
    (d) All of the mentioned
 
-47. **What does ACT stands for in In Boehm model for software maintenance?** *[nipu bhai mcq 424]*  
-   (a) Actual change track  
-   (b) Annual change track  
-   (c) Annual change traffic  
-   (d) Actual change traffic
-
-48. **The incorrect activity among the following for the configuration management of a software system is ________** *[nipu bhai mcq 424]*  
+47. **The incorrect activity among the following for the configuration management of a software system is ________** *[nipu bhai mcq 424]*  
    (a) Version management  
    (b) System management  
    (c) Change management  
    (d) Internship management
 
-49. **________ & ________ are two kinds of software products.** *[nipu bhai mcq 426]*  
+48. **________ & ________ are two kinds of software products.** *[nipu bhai mcq 426]*  
    (a) CAD, CAM  
    (b) Firmware, Embedded  
    (c) Generic, Customised  
    (d) None of the mentioned
 
-50. **The work associated with software engineering can be categorized into three generic phases, regardless of application area, project size, or complexity namely the ________ phase which focuses on what, the ________ phase which focuses on how and the ________ phase which focuses on change.** *[nipu bhai mcq 426]*  
+49. **The work associated with software engineering can be categorized into three generic phases, regardless of application area, project size, or complexity namely the ________ phase which focuses on what, the ________ phase which focuses on how and the ________ phase which focuses on change.** *[nipu bhai mcq 426]*  
    i. support
    ii. development
    iii. definition
@@ -714,44 +730,55 @@ MCQ **practice questions** for **Software Engineering** — questions and option
    (c) 3, 2, 1  
    (d) 3, 1, 2
 
-51. **Which one of the following is not a fundamental activity for software processes in software engineering ?** *[nipu bhai mcq 426]*  
+50. **Which one of the following is not a fundamental activity for software processes in software engineering ?** *[nipu bhai mcq 426]*  
    (a) Software Verification  
    (b) Software Validation  
    (c) Software design and implementation  
    (d) Software evolution
 
-52. **________ is not among the eight principles followed by the Software Code of Ethics and Professional Practice.** *[nipu bhai mcq 428]*  
+51. **________ is not among the eight principles followed by the Software Code of Ethics and Professional Practice.** *[nipu bhai mcq 428]*  
    (a) PRODUCT  
    (b) ENVIRONMENT  
    (c) PUBLIC  
    (d) PROFESSION
 
-53. **Which of the following are CASE tools?** *[nipu bhai mcq 428]*  
+52. **Which of the following are CASE tools?** *[nipu bhai mcq 428]*  
    (a) Central Repository  
    (b) Integrated Case Tools  
    (c) Upper Case Tools  
    (d) All of the mentioned
 
-54. **Which of the following is not a part of Software evolution?** *[nipu bhai mcq 428]*  
+53. **Which of the following is not a part of Software evolution?** *[nipu bhai mcq 428]*  
    (a) Re-engineering activities  
    (b) Maintenance activities  
    (c) Development activities  
    (d) Negotiating with client
 
-55. **Which of the following manuals is a user documentation?** *[nipu bhai mcq 428]*  
+54. **Which of the following manuals is a user documentation?** *[nipu bhai mcq 428]*  
    (a) SRS Software Requirement Specification  
    (b) SDD Software Design Document  
    (c) System Overview  
    (d) None of the mentioned
 
-56. **Which tools are used to modify online database systems?** *[nipu bhai mcq 428]*  
+55. **Which tools are used to modify online database systems?** *[nipu bhai mcq 428]*  
    (a) Reverse engineering specification tools  
    (b) Code restructuring and analysis tools  
    (c) Test management tools  
    (d) online system re-engineering tools
 
-## Cost Estimation & COCOMO (34)
+56. **Planning and controlling data centre operations, is** *[nipu bhai mcq 755]*  
+   (a) operations management  
+   (b) data center  
+   (c) development center  
+   (d) information center
 
+57. **Maintenance, conversion, training and business position are examples. Select one answer** *[nipu bhai mcq 755]*  
+   (a) IS service  
+   (b) end user resistance  
+   (c) conversion methods  
+   (d) system testing
+
+## Cost Estimation & COCOMO (34)
 
 1. **Effort is measured in terms of:** *[nipu bhai mcq 396]*  
    (a) Person-months  
@@ -964,7 +991,6 @@ MCQ **practice questions** for **Software Engineering** — questions and option
 
 ## Software Requirements Engineering (32)
 
-
 1. **Which one is not a step of requirement engineering?** *[nipu bhai mcq 399]*  
    (a) Requirements elicitation  
    (b) Requirements analysis  
@@ -1157,8 +1183,207 @@ MCQ **practice questions** for **Software Engineering** — questions and option
    (c) Performance  
    (d) Modifiability
 
-## Software Design & Metrics (30)
+## Software Testing (31)
 
+1. **Software testing is** *[nipu bhai mcq 404]*  
+   (a) The process of demonstrating that errors are not present  
+   (b) The process of establishing confidence that a program does what it is supposed to do.  
+   (c) The process of executing a program to show it is working as per specifications.  
+   (d) The process of executing a program with the intent of finding errors.
+
+2. **Software mistakes during coding are known as:** *[nipu bhai mcq 409], [nipu bhai mcq 756]*  
+   (a) Failures  
+   (b) Defects  
+   (c) Bugs  
+   (d) Errors
+
+3. **Functional testing is known as:** *[nipu bhai mcq 409]*  
+   (a) Structural testing  
+   (b) Behavior testing  
+   (c) Regression testing  
+   (d) None of the above
+
+4. **Regression testing is primarily related to:** *[nipu bhai mcq 409]*  
+   (a) Functional testing  
+   (b) Data flow testing  
+   (c) Development testing  
+   (d) Maintenance testing
+
+5. **Match the following:** *[nipu bhai mcq 413]*  
+
+   | List-I | List-II |
+   |---|---|
+   | A. Unit test | 1. Requirements |
+   | B. System test | 2. Design |
+   | C. Validation test | 3. Code |
+   | D. Integration test | 4. System Engineering |
+
+   Which of the following is true?
+
+   (a) A-2, B-3, C-4, D-1  
+   (b) A-1, B-2, C-4, D-3  
+   (c) A-3, B-4, C-1, D-2  
+   (d) None of the above
+
+6. **Black Box testing is done** *[nipu bhai mcq 414]*  
+   (a) To show that software is operational at its interfaces i.e. input and output  
+   (b) To examine internal details of code  
+   (c) At client side  
+   (d) None of above
+
+7. **Which of the following is used for test data generation?** *[nipu bhai mcq 415]*  
+   (a) White Box  
+   (b) Black Box  
+   (c) Boundary-value analysis.  
+   (d) All of the above
+
+8. **Following is used to demonstrate that the new release of software still performs the old one did by rerunning the old tests:** *[nipu bhai mcq 416]*  
+   (a) Functional testing  
+   (b) Path testing  
+   (c) Stress testing  
+   (d) Regression testing
+
+9. **To carry out white box testing of a program, its flow chart representation is obtained as shown in the figure below:** *[nipu bhai mcq 416]*  
+   For basis path based testing of this program, its cyclomatic complexity is
+
+   (a) 5  
+   (b) 4  
+   (c) 3  
+   (d) 2
+
+10. **What is Software Testing?** *[nipu bhai mcq 418]*  
+   (a) Analyzing documentation  
+   (b) Writing code  
+   (c) Executing a system to identify bugs and errors  
+   (d) Compiling source code
+
+11. **What is User Acceptance Testing (UAT)?** *[nipu bhai mcq 418]*  
+   (a) Debugging system errors  
+   (b) Running automated test execution  
+   (c) Validating business requirements with end-users  
+   (d) Testing system architecture
+
+12. **Which of the following tools is primarily used for automating web application testing?** *[nipu bhai mcq 418]*  
+   (a) JMeter  
+   (b) SonarQube  
+   (c) Selenium  
+   (d) Bugzilla
+
+13. **Which of the following is not a part of bug report?** *[nipu bhai mcq 421]*  
+   (a) Test case  
+   (b) Output  
+   (c) Software Version  
+   (d) LOC
+
+14. **Software Debugging is known as ________________** *[nipu bhai mcq 424]*  
+   (a) identifying the task to be computerized  
+   (b) creating program code  
+   (c) creating the algorithm  
+   (d) finding and correcting errors in the program code
+
+15. **What is the primary objective of software testing?** *[nipu bhai mcq 427]*  
+   (a) To fix bugs in the software  
+   (b) To develop new features for the software  
+   (c) To identify and ensure the software is free of defects and meets the specified requirements  
+   (d) To improve the speed of the software
+
+16. **Which of the following is a key consideration for Mobile Application Testing?** *[nipu bhai mcq 428]*  
+   (a) Screen size variations  
+   (b) Fast internet  
+   (c) High device storage  
+   (d) Desktop resolution
+
+17. **Testing done by real users in the real environment with actual data is** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+   (a) alpha testing  
+   (b) beta testing  
+   (c) unit testing  
+   (d) smoke testing
+
+18. **Black-box testing checks:** *[nipu bhai mcq clouditorg exam]*  
+   (a) Functionality without knowledge of the internal code  
+   (b) Only the compiler output  
+   (c) Only memory usage  
+   (d) Internal code structure
+
+19. **Which testing technique uses knowledge of the internal code structure?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) Black-box testing  
+   (b) Acceptance testing  
+   (c) Beta testing  
+   (d) White-box testing
+
+20. **Testing which performed first is ---** *[nipu bhai mcq 756]*  
+   (a) Dynamic testing  
+   (b) Black box testing  
+   (c) White box testing  
+   (d) Static testing
+
+21. **the testing have been stopped When ______** *[nipu bhai mcq 755]*  
+   (a) the faults have been fixed  
+   (b) all the tests run  
+   (c) the time completed  
+   (d) the risk are resolved
+
+22. **______ is not Structural Testing?** *[nipu bhai mcq 756]*  
+   (a) Parallel  
+   (b) Acceptance  
+   (c) Stress  
+   (d) Regression
+
+23. **Verification is ______** *[nipu bhai mcq 756]*  
+   (a) Making sure that it is what the user really wants  
+   (b) Checking that we are building the right system  
+   (c) Checking that we are building the system right  
+   (d) Performed by an independent test team
+
+24. **Which one of the following techniques is applied for usability testing?** *[nipu bhai mcq 755]*  
+   (a) White box  
+   (b) Black box  
+   (c) Grey box  
+   (d) All of the mentioned above
+
+25. **Testing of individual components by the developers are comes under ______** *[nipu bhai mcq 755]*  
+   (a) Integration testing  
+   (b) Validation testing  
+   (c) Unit testing  
+   (d) None of mentioned
+
+26. **Which one is the main focus of acceptance testing.** *[nipu bhai mcq 756]*  
+   (a) testing the system with other systems  
+   (b) testing for a business perspective  
+   (c) finding faults in the system  
+   (d) testing the system with other systems
+
+27. **Full form of ITG.** *[nipu bhai mcq 756]*  
+   (a) individual testing group  
+   (b) integration testing group  
+   (c) instantaneous test group  
+   (d) independent test group
+
+28. **Which of the following is/are White box technique?\** *[nipu bhai mcq 756]*  
+   (a) Statement Testing  
+   (b) Decision Testing  
+   (c) Condition Coverage  
+   (d) All of the mentioned
+
+29. **Alpha testing is done at** *[nipu bhai mcq 756]*  
+   (a) Developer’s end  
+   (b) User’s end  
+   (c) Developer’s & User’s end  
+   (d) None of the mentioned
+
+30. **Boundary value analysis belongs to?** *[nipu bhai mcq 756]*  
+   (a) White Box Testing  
+   (b) Black Box Testing  
+   (c) White Box & Black Box Testing  
+   (d) None of the mentioned
+
+31. **Which testing checks whether different modules work correctly when integrated?** *[nipu bhai mcq 765]*  
+   (a) Unit Testing  
+   (b) Integration Testing  
+   (c) Acceptance Testing  
+   (d) Regression Testing
+
+## Software Design & Metrics (29)
 
 1. **Which is not a product metric?** *[nipu bhai mcq 396]*  
    (a) Size  
@@ -1334,20 +1559,13 @@ MCQ **practice questions** for **Software Engineering** — questions and option
    (c) Coupling  
    (d) Separation of concern
 
-29. **A good software design should have:** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
-   (a) High cohesion and low coupling  
-   (b) Low cohesion and low coupling  
-   (c) High cohesion and high coupling  
-   (d) Low cohesion and high coupling
-
-30. **A control-flow graph has 14 edges and 11 nodes (one connected component). The cyclomatic complexity is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+29. **A control-flow graph has 14 edges and 11 nodes (one connected component). The cyclomatic complexity is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
    (a) 25  
    (b) 5  
    (c) 4  
    (d) 3
 
-## Software Quality & Reliability (25)
-
+## Software Quality & Reliability (27)
 
 1. **Which one is a quality attribute?** *[nipu bhai mcq 401]*  
    (a) Reliability  
@@ -1510,131 +1728,14 @@ MCQ **practice questions** for **Software Engineering** — questions and option
    (c) High portability usually results in high performance  
    (d) High availability usually results in low performance
 
-## Software Testing (19)
+26. **Which one is the reputed testing standard?** *[nipu bhai mcq 756]*  
+   (a) QAI  
+   (b) M Bridge awards  
+   (c) ISO  
+   (d) Microsoft
 
-
-1. **Software testing is** *[nipu bhai mcq 404]*  
-   (a) The process of demonstrating that errors are not present  
-   (b) The process of establishing confidence that a program does what it is supposed to do.  
-   (c) The process of executing a program to show it is working as per specifications.  
-   (d) The process of executing a program with the intent of finding errors.
-
-2. **Software mistakes during coding are known as:** *[nipu bhai mcq 409]*  
-   (a) Failures  
-   (b) Defects  
-   (c) Bugs  
-   (d) Errors
-
-3. **Functional testing is known as:** *[nipu bhai mcq 409]*  
-   (a) Structural testing  
-   (b) Behavior testing  
-   (c) Regression testing  
-   (d) None of the above
-
-4. **Regression testing is primarily related to:** *[nipu bhai mcq 409]*  
-   (a) Functional testing  
-   (b) Data flow testing  
-   (c) Development testing  
-   (d) Maintenance testing
-
-5. **Match the following:** *[nipu bhai mcq 413]*  
-
-   | List-I | List-II |
-   |---|---|
-   | A. Unit test | 1. Requirements |
-   | B. System test | 2. Design |
-   | C. Validation test | 3. Code |
-   | D. Integration test | 4. System Engineering |
-
-   Which of the following is true?
-
-   (a) A-2, B-3, C-4, D-1  
-   (b) A-1, B-2, C-4, D-3  
-   (c) A-3, B-4, C-1, D-2  
-   (d) None of the above
-
-6. **Black Box testing is done** *[nipu bhai mcq 414]*  
-   (a) To show that software is operational at its interfaces i.e. input and output  
-   (b) To examine internal details of code  
-   (c) At client side  
-   (d) None of above
-
-7. **Which of the following is used for test data generation?** *[nipu bhai mcq 415]*  
-   (a) White Box  
-   (b) Black Box  
-   (c) Boundary-value analysis.  
-   (d) All of the above
-
-8. **Following is used to demonstrate that the new release of software still performs the old one did by rerunning the old tests:** *[nipu bhai mcq 416]*  
-   (a) Functional testing  
-   (b) Path testing  
-   (c) Stress testing  
-   (d) Regression testing
-
-9. **To carry out white box testing of a program, its flow chart representation is obtained as shown in the figure below:** *[nipu bhai mcq 416]*  
-   For basis path based testing of this program, its cyclomatic complexity is
-
-   (a) 5  
-   (b) 4  
-   (c) 3  
-   (d) 2
-
-10. **What is Software Testing?** *[nipu bhai mcq 418]*  
-   (a) Analyzing documentation  
-   (b) Writing code  
-   (c) Executing a system to identify bugs and errors  
-   (d) Compiling source code
-
-11. **What is User Acceptance Testing (UAT)?** *[nipu bhai mcq 418]*  
-   (a) Debugging system errors  
-   (b) Running automated test execution  
-   (c) Validating business requirements with end-users  
-   (d) Testing system architecture
-
-12. **Which of the following tools is primarily used for automating web application testing?** *[nipu bhai mcq 418]*  
-   (a) JMeter  
-   (b) SonarQube  
-   (c) Selenium  
-   (d) Bugzilla
-
-13. **Which of the following is not a part of bug report?** *[nipu bhai mcq 421]*  
-   (a) Test case  
-   (b) Output  
-   (c) Software Version  
-   (d) LOC
-
-14. **Software Debugging is known as ________________** *[nipu bhai mcq 424]*  
-   (a) identifying the task to be computerized  
-   (b) creating program code  
-   (c) creating the algorithm  
-   (d) finding and correcting errors in the program code
-
-15. **What is the primary objective of software testing?** *[nipu bhai mcq 427]*  
-   (a) To fix bugs in the software  
-   (b) To develop new features for the software  
-   (c) To identify and ensure the software is free of defects and meets the specified requirements  
-   (d) To improve the speed of the software
-
-16. **Which of the following is a key consideration for Mobile Application Testing?** *[nipu bhai mcq 428]*  
-   (a) Screen size variations  
-   (b) Fast internet  
-   (c) High device storage  
-   (d) Desktop resolution
-
-17. **Testing done by real users in the real environment with actual data is** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
-   (a) alpha testing  
-   (b) beta testing  
-   (c) unit testing  
-   (d) smoke testing
-
-18. **Black-box testing checks:** *[nipu bhai mcq clouditorg exam]*  
-   (a) Functionality without knowledge of the internal code  
-   (b) Only the compiler output  
-   (c) Only memory usage  
-   (d) Internal code structure
-
-19. **Which testing technique uses knowledge of the internal code structure?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
-   (a) Black-box testing  
-   (b) Acceptance testing  
-   (c) Beta testing  
-   (d) White-box testing
+27. **______ is not a software quality model.** *[nipu bhai mcq 755]*  
+   (a) McCall model  
+   (b) Boehm model  
+   (c) ISO 9000  
+   (d) ISO 9126

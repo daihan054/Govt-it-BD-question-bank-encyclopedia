@@ -1,21 +1,22 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 107 questions
+**Table of Contents** — 8 subtopics · 139 questions
 
 MCQ **practice questions** for **Object-Oriented Programming (OOP)** — questions and options only. These came from no real exam, so they are kept out of `all-previous-year-question/mcq/` and are never counted in the previous-year count reports.
 
-- [OOP Concepts & Principles (29)](#oop-concepts--principles-29)
+- [OOP Concepts & Principles (39)](#oop-concepts--principles-39)
 - [Java Programming (19)](#java-programming-19)
-- [Polymorphism & Overloading (16)](#polymorphism--overloading-16)
-- [Constructors & Destructors (14)](#constructors--destructors-14)
-- [Inheritance (13)](#inheritance-13)
-- [Encapsulation & Access Modifiers (9)](#encapsulation--access-modifiers-9)
-- [Exception Handling (7)](#exception-handling-7)
+- [Polymorphism & Overloading (19)](#polymorphism--overloading-19)
+- [Constructors & Destructors (17)](#constructors--destructors-17)
+- [Inheritance (17)](#inheritance-17)
+- [Encapsulation & Access Modifiers (15)](#encapsulation--access-modifiers-15)
+- [Exception Handling (11)](#exception-handling-11)
+- [Abstract Classes (2)](#abstract-classes-2)
 
 <!-- TOC END -->
 
 ---
 
-## OOP Concepts & Principles (29)
+## OOP Concepts & Principles (39)
 
 1. **When is the memory allocated for an object gets free?** *[nipu bhai mcq 76], [nipu bhai mcq 320]*  
    (a) At termination of program  
@@ -206,6 +207,66 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — questio
    (c) abstract a;  
    (d) Boolean a;
 
+30. **What is correct about the static data member of a class?** *[nipu bhai mcq 747]*  
+   (a) A static member function can access only static data members of a class.  
+   (b) A static data member is shared among all the object of the class.  
+   (c) A static data member can be accessed directly from main().  
+   (d) Both A and B.
+
+31. **Which of the following is correct about class and structure?** *[nipu bhai mcq 746]*  
+   (a) class can have member functions while structure cannot.  
+   (b) class data members are public by default while that of structure are private.  
+   (c) Pointer to structure or classes cannot be declared.  
+   (d) class data members are private by default while that of structure are public by default.
+
+32. **Which of the following concept of oops allows compiler to insert arguments in a function call if it is not specified?** *[nipu bhai mcq 746]*  
+   (a) Call by value  
+   (b) Call by reference  
+   (c) Default arguments  
+   (d) Call by pointer
+
+33. **OOPs is invented by ______** *[nipu bhai mcq 744]*  
+   (a) Andrea Ferro  
+   (b) Dennis Ritchie  
+   (c) Adele Goldberg  
+   (d) Alan Kay
+
+34. **Which of the following is an abstract data type?** *[nipu bhai mcq 744]*  
+   (a) Double  
+   (b) String  
+   (c) Int  
+   (d) Class
+
+35. **Which of the following term is used for a function defined inside a class?** *[nipu bhai mcq 746]*  
+   (a) Member Variable  
+   (b) Member function  
+   (c) Class function  
+   (d) Classic function
+
+36. **Which of the following statements is correct?** *[nipu bhai mcq 747]*  
+   (a) Class is an instance of an object.  
+   (b) Object is an instance of a class.  
+   (c) Class is an instance of data type.  
+   (d) None
+
+37. **Which of following is shared structure of a set of similar objects** *[nipu bhai mcq 744]*  
+   (a)   
+   (b) A Class  
+   (c) Inheritance  
+   (d) None of Above
+
+38. **Which of the following is not related to OOPS?** *[nipu bhai mcq 744]*  
+   (a) Class and Object  
+   (b) Constructor and Destructor  
+   (c) Structure and Union  
+   (d) Inheritance and Polymorphism
+
+39. **Which of the following is not the member of class?** *[nipu bhai mcq 745]*  
+   (a) Static function  
+   (b) Friend function  
+   (c) Const function  
+   (d) Virtual function
+
 ## Java Programming (19)
 
 1. **In java, _______ takes care of managing memory for objects dynamically.** *[nipu bhai mcq 76]*  
@@ -322,7 +383,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — questio
    (c) short  
    (d) long
 
-## Polymorphism & Overloading (16)
+## Polymorphism & Overloading (19)
 
 1. **Use of pointers or reference to an abstract class gives rise to which among the following feature?** *[nipu bhai mcq 76]*  
    (a) Static Polymorphism  
@@ -420,7 +481,25 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — questio
    (c) Encapsulation  
    (d) Polymorphism
 
-## Constructors & Destructors (14)
+17. **Which OOP feature allows the same interface/method call to behave differently for different objects?** *[nipu bhai mcq 746]*  
+   (a) Encapsulation  
+   (b) Inheritance  
+   (c) Polymorphism  
+   (d) Constructor
+
+18. **Which of the following concepts means waiting until runtime to determine which function to call?** *[nipu bhai mcq 747]*  
+   (a) Data hiding  
+   (b) Dynamic casting  
+   (c) Dynamic binding  
+   (d) Dynamic loading
+
+19. **Which of the following is a mechanism of static polymorphism?** *[nipu bhai mcq 747]*  
+   (a) Operator overloading  
+   (b) Function overloading  
+   (c) Templates  
+   (d) All of the above
+
+## Constructors & Destructors (17)
 
 1. **If in multiple inheritance, class C inherits class B, and Class B inherits class A. In which sequence are their destructors called if an object of class C was declared?** *[nipu bhai mcq 84]*  
    (a) \~C() then \~B() then \~A()  
@@ -504,7 +583,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — questio
    (c) Only static  
    (d) Only private
 
-12. **Which among the following is not true for copy constructor?** *[nipu bhai mcq 319]*  
+12. **Which among the following is not true for copy constructor?** *[nipu bhai mcq 319], [nipu bhai mcq 745]*  
    (a) The argument object is passed by reference  
    (b) It can be defined with zero arguments  
    (c) Used when an object is passed by value to a function  
@@ -531,7 +610,25 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — questio
    (c) Depends on how we call the object  
    (d) Not possible
 
-## Inheritance (13)
+15. **Which statement about a constructor is TRUE?** *[nipu bhai mcq 746]*  
+   (a) It is used to initialize an object  
+   (b) It must always return an integer  
+   (c) It is inherited exactly like normal methods  
+   (d) It must be declared static
+
+16. **Which of the following is not a type of constructor?** *[nipu bhai mcq 746]*  
+   (a) Copy constructor  
+   (b) Friend constructor  
+   (c) Default constructor  
+   (d) Parameterized constructor
+
+17. **Which statement is TRUE about a destructor in C++?** *[nipu bhai mcq 748]*  
+   (a) It initializes an object  
+   (b) It is called when an object is destroyed  
+   (c) It must return int  
+   (d) It can have multiple parameters
+
+## Inheritance (17)
 
 1. **In OOP, the mechanism of deriving a new class from an existing one is called:** *[nipu bhai mcq 84]*  
    (a) Polymorphism  
@@ -593,7 +690,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — questio
    (c) implements  
    (d) interface
 
-11. **Which Feature of OOP illustrated the code reusability?** *[nipu bhai mcq 319]*  
+11. **Which Feature of OOP illustrated the code reusability?** *[nipu bhai mcq 319], [nipu bhai mcq 745]*  
    (a) Polymorphism  
    (b) Abstraction  
    (c) Encapsulation  
@@ -611,7 +708,36 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — questio
    (c) Protected  
    (d) Protected and Private
 
-## Encapsulation & Access Modifiers (9)
+14. **Which of the following statements is correct?** *[nipu bhai mcq 746]*  
+   (a) Base class pointer cannot point to derived class.  
+   (b) Derived class pointer cannot point to base class.  
+   (c) Pointers to derived classes cannot be created.  
+   (d) Pointer to base class cannot be created.
+
+15. **Which language doesn't support single level inheritance?** *[nipu bhai mcq 745]*  
+   (a) C language  
+   (b) Java  
+   (c) Kotlin  
+   (d) C++
+
+16. **Which of the following is not a type of inheritance?** *[nipu bhai mcq 747]*  
+   (a) Multiple  
+   (b) Multilevel  
+   (c) Distributive  
+   (d) Hierarchical
+
+17. **Which inheritance type is used in the class given below?** *[nipu bhai mcq 747]*  
+   ```cpp
+   class A : public X, public Y
+   {}
+   ```
+
+   (a) Multilevel inheritance  
+   (b) Multiple inheritance  
+   (c) Hybrid inheritance  
+   (d) Hierarchical Inheritance
+
+## Encapsulation & Access Modifiers (15)
 
 1. **Data hiding in OOP is achieved using:** *[nipu bhai mcq 83]*  
    (a) Inheritance  
@@ -667,7 +793,53 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — questio
    (c) Polymorphism  
    (d) Inheritance
 
-## Exception Handling (7)
+10. **In oops public, private & protected are** *[nipu bhai mcq 744]*  
+   (a) Classes  
+   (b) Access Modifiers  
+   (c) Interfaces  
+   (d) Method signature
+
+11. **Which statement is TRUE regarding protected members?** *[nipu bhai mcq 745]*  
+   (a) They can be accessed from anywhere  
+   (b) They can be accessed directly by derived classes  
+   (c) They can only be accessed inside the same class  
+   (d) They cannot be inherited
+
+12. **A private member of a class is visible to** *[nipu bhai mcq 744]*  
+   (a) every where  
+   (b) in sub class  
+   (c) members to same package  
+   (d) only members of same class
+
+13. **Consider:** *[nipu bhai mcq 744], [nipu bhai mcq 745], [nipu bhai mcq 747]*  
+   ```cpp
+   class A {
+   private:
+   int x;
+   };
+   ```
+   Who can directly access x?
+
+   (a) Any class  
+   (b) Derived classes  
+   (c) Any object of class A  
+   (d) Member functions/friends with permitted access of class A
+
+14. **Suppose B is derived from A. A has a private member x.** *[nipu bhai mcq 747]*  
+   Can B directly access x? [nipu bhai mcq 747]
+
+   (a) Yes, always  
+   (b) No  
+   (c) Yes, if B is in the same package  
+   (d) Yes, if x is static
+
+15. **Which statement best distinguishes abstraction from encapsulation?** *[nipu bhai mcq 747]*  
+   (a) Abstraction hides implementation details; encapsulation controls access to data  
+   (b) Abstraction means inheritance; encapsulation means polymorphism  
+   (c) Both are exactly the same  
+   (d) Encapsulation hides only methods
+
+## Exception Handling (11)
 
 1. **The catching of base class exception _______ in java.** *[nipu bhai mcq 84]*  
    (a) After derived class is not allowed by compiler  
@@ -710,3 +882,41 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — questio
    (b) finally  
    (c) thrown  
    (d) catch
+
+8. **Which of the following is a universal class for exception handling?** *[nipu bhai mcq 745]*  
+   (a) Object  
+   (b) Errors  
+   (c) Exceptions  
+   (d) Maths
+
+9. **Which among the following handles the undefined class exception in the program?** *[nipu bhai mcq 745]*  
+   (a) ClassNotFound  
+   (b) NoClassException  
+   (c) ClassFoundException  
+   (d) ClassNotFoundException handles the undefined class exception in program
+
+10. **How many catch blocks can you use with a single Try block?** *[nipu bhai mcq 746]*  
+   (a) Only 2  
+   (b) Only 1  
+   (c) Maximum 256  
+   (d) As many as required
+
+11. **When does the Array Index Out Of Bounds Exception occur?** *[nipu bhai mcq 728]*  
+   (a) Compile-time  
+   (b) Run-time  
+   (c) Not an error  
+   (d) Not an exception at all
+
+## Abstract Classes (2)
+
+1. **We cannot create instance of** *[nipu bhai mcq 744]*  
+   (a) Anonymous class  
+   (b) Nested class  
+   (c) Parent class  
+   (d) Abstract class
+
+2. **Which of following does not have a body** *[nipu bhai mcq 744]*  
+   (a) An Interface  
+   (b) A Class  
+   (c) An Abstract Method  
+   (d) none of above

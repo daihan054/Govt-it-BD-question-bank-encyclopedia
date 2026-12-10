@@ -1,28 +1,365 @@
 <!-- TOC START -->
-**Table of Contents** — 13 subtopics · 320 questions
+**Table of Contents** — 13 subtopics · 361 questions
 
 MCQ **practice questions** for **Database** — questions and options only. These came from no real exam, so they are kept out of `all-previous-year-question/mcq/` and are never counted in the previous-year count reports.
 
-- [SQL Commands & Queries (50)](#sql-commands--queries-50)
-- [DBMS Concepts & Architecture (43)](#dbms-concepts--architecture-43)
+- [DBMS Concepts & Architecture (55)](#dbms-concepts--architecture-55)
+- [SQL Commands & Queries (54)](#sql-commands--queries-54)
 - [Model Test: BB AD (ICT) Exam Two — Database Management (40)](#model-test-bb-ad-ict-exam-two--database-management-40)
-- [Normalization (37)](#normalization-37)
-- [Keys in DBMS (33)](#keys-in-dbms-33)
-- [Relational Model & Terminology (30)](#relational-model--terminology-30)
+- [Normalization (40)](#normalization-40)
+- [Keys in DBMS (35)](#keys-in-dbms-35)
+- [Relational Model & Terminology (33)](#relational-model--terminology-33)
+- [ER Diagram & Data Modeling (28)](#er-diagram--data-modeling-28)
 - [Concurrency Control & Locking (26)](#concurrency-control--locking-26)
-- [ER Diagram & Data Modeling (25)](#er-diagram--data-modeling-25)
-- [Transaction Management & ACID (12)](#transaction-management--acid-12)
-- [SQL Joins (8)](#sql-joins-8)
+- [Transaction Management & ACID (20)](#transaction-management--acid-20)
+- [SQL Joins (13)](#sql-joins-13)
 - [PL/SQL & Triggers (7)](#plsql--triggers-7)
 - [Indexing & Query Optimization (6)](#indexing--query-optimization-6)
-- [Data Warehousing & Data Mining (3)](#data-warehousing--data-mining-3)
+- [Data Warehousing & Data Mining (4)](#data-warehousing--data-mining-4)
 
 <!-- TOC END -->
 
 ---
 
-## SQL Commands & Queries (50)
+## DBMS Concepts & Architecture (55)
 
+1. **What is the primary difference between a file system and a DBMS in terms of data organization?** *[nipu bhai mcq 324]*  
+   (a) File systems primarily manage data in a hierarchical structure of files and directories, while DBMSs manage structured data with defined relationships.  
+   (b) File systems offer advanced querying capabilities, while DBMSs are limited to simple file retrieval.  
+   (c) DBMSs focus solely on storing images and multimedia, while file systems handle text files.  
+   (d) File systems provide robust data security features, which are absent in DBMSs.
+
+2. **Redundancy is dangerous as it is a potential threat to data** *[nipu bhai mcq 324]*  
+   (a) Integrity  
+   (b) Consistency  
+   (c) Sufficiency  
+   (d) Both (a) and (b) above
+
+3. **Controlling redundancy in a database management system helps to** *[nipu bhai mcq 325]*  
+   (a) Avoid duplication of effort.  
+   (b) Avoid unnecessary wastage of storage space  
+   (c) Avoid inconsistence among data.  
+   (d) All of the above
+
+4. **Which of the following is not usually part of the responsibilities of a database administrator?** *[nipu bhai mcq 325]*  
+   (a) Approving structural changes to the database.  
+   (b) Designing data entry screens.  
+   (c) Ensuring that an adequate back-up regime is in place.  
+   (d) Issuing accounts to users and monitoring the performance of the system.
+
+5. **A specific example where physical data independence would not hold is** *[nipu bhai mcq 325]*  
+   (a) When data file is changed from an unordered file to a sorted file.  
+   (b) When an additional access structure, (example, an index) is created for a relation.  
+   (c) When DBA decides to store the data in a B tree.  
+   (d) When the user writes an application program to join tables.
+
+6. **Data Independency in DBMS is known as** *[nipu bhai mcq 325]*  
+   (a) Data modeling  
+   (b) Data hiding  
+   (c) Data capturing  
+   (d) Data consistency
+
+7. **The database environment has all of the following components except** *[nipu bhai mcq 325], [nipu bhai mcq 738]*  
+   (a) Users  
+   (b) Separate files  
+   (c) Database  
+   (d) Database administration
+
+8. **The way a particular application views the data from the database that the application uses is a** *[nipu bhai mcq 325]*  
+   (a) Module  
+   (b) Relational  
+   (c) Schema  
+   (d) Subschema
+
+9. **A data dictionary doesn't provide information about** *[nipu bhai mcq 325]*  
+   (a) Where data is located  
+   (b) The size of the disk storage disk  
+   (c) Who owns or is responsible for the data.  
+   (d) How the data is used.
+
+10. **The database administrator is, in effect, the coordinator between the — and the —** *[nipu bhai mcq 325]*  
+   (a) DBMS; database  
+   (b) Application program; database  
+   (c) Database; users  
+   (d) Application programs; users
+
+11. **Which of the following is not an advantage of the database approach?** *[nipu bhai mcq 326]*  
+   (a) Elimination of the data redundancy  
+   (b) Ability to associate related data  
+   (c) Increased security  
+   (d) All of the above are advantages
+
+12. **What does the data dictionary identify?** *[nipu bhai mcq 326]*  
+   (a) Field names  
+   (b) Field types  
+   (c) Field formates  
+   (d) All of the above
+
+13. **Which is one function of a database management system (DBMS)?** *[nipu bhai mcq 326]*  
+   (a) Ensuring usability  
+   (b) Identifying what a user needs  
+   (c) Deciding what to do with legacy systems  
+   (d) Preventing errors arising, while enabling multiple, simultaneous users
+
+14. **Which of the following best describes the internal level of the ANSI/SPARC three level architecture?** *[nipu bhai mcq 326]*  
+   (a) The internal level is concerned with the layout of records and their locations within disk blocks.  
+   (b) The internal level is concerned with the data as seen by individuals internal to the enterprise.  
+   (c) The internal level is concerned with the users view of the data.  
+   (d) The internal level provides a conceptual view of the data structure.
+
+15. **Manager's salary details are hidden from the employee. This is** *[nipu bhai mcq 330]*  
+   (a) Conceptual level data hiding  
+   (b) Physical level data hiding  
+   (c) External level data hiding  
+   (d) None of the above
+
+16. **____ is a database management system which supports multiple users concurrently.** *[nipu bhai mcq 368], [nipu bhai mcq clouditorg exam]*  
+   (a) distributed database system  
+   (b) multiuser database system  
+   (c) single-user database system  
+   (d) centralized database system
+
+17. **What is the main limitation of hierarchical Databases?** *[nipu bhai mcq 371]*  
+   (a) Limited capacity (unable to hold much data)  
+   (b) Limited flexibility in accessing data  
+   (c) Overhead associated with maintaining indexes  
+   (d) The performance of the database is poor
+
+18. **Initial queries from users are translated into a ____ database language such as SQL.** *[nipu bhai mcq 372]*  
+   (a) Low-level  
+   (b) Medium-level  
+   (c) High-level  
+   (d) None
+
+19. **Which of the following is not a function of DBA?** *[nipu bhai mcq 372]*  
+   (a) Network maintenance  
+   (b) Routine maintenance  
+   (c) Defining the schema  
+   (d) Data access through authorization
+
+20. **Copies of same data at multiple places is** *[nipu bhai mcq clouditorg exam]*  
+   (a) Data Repository  
+   (b) Data Inconsistency  
+   (c) Data Mining  
+   (d) Data Redundancy
+
+21. **Data about data is** *[nipu bhai mcq clouditorg exam]*  
+   (a) Directory  
+   (b) Sub Data  
+   (c) Warehouse  
+   (d) Meta Data
+
+22. **Database Management Query language is generally designed for _____** *[nipu bhai mcq clouditorg exam]*  
+   (a) Support end-users using English-like commands  
+   (b) Specifying database structure  
+   (c) Supporting complex application development  
+   (d) All of the above
+
+23. **Used for creating relation structure and deleting relation** *[nipu bhai mcq clouditorg exam]*  
+   (a) DML  
+   (b) Query  
+   (c) Relational Schema  
+   (d) DDL
+
+24. **DBMS is a type of _____ software** *[nipu bhai mcq clouditorg exam]*  
+   (a) System software  
+   (b) Application software  
+   (c) General software  
+   (d) Both A and C
+
+25. **Ability to query/insert/delete/modify tuples is provided by** *[nipu bhai mcq clouditorg exam]*  
+   (a) DML  
+   (b) DDL  
+   (c) Query  
+   (d) Relational Schema
+
+26. **DBA refers to** *[nipu bhai mcq clouditorg exam]*  
+   (a) Data Bank Administrator  
+   (b) Database Administrator  
+   (c) Data Administrator  
+   (d) None of the above
+
+27. **Purpose of DML** *[nipu bhai mcq clouditorg exam]*  
+   (a) Addition of new structure  
+   (b) Manipulation and processing of database data  
+   (c) Definition of physical structure  
+   (d) All of the above
+
+28. **The term Data refers to** *[nipu bhai mcq clouditorg exam]*  
+   (a) Electronic representation of information  
+   (b) Basic information  
+   (c) Raw facts and figures  
+   (d) Both A and C
+
+29. **Used in application programs to request data from DBMS** *[nipu bhai mcq clouditorg exam]*  
+   (a) Data Manipulation Language  
+   (b) Data Definition Language  
+   (c) Data Control Language  
+   (d) All of the above
+
+30. **DBMS can be considered as a collection of _____ enabling create/maintain database** *[nipu bhai mcq clouditorg exam]*  
+   (a) Translators  
+   (b) Programs  
+   (c) Keys  
+   (d) Language activity
+
+31. **Collection of information stored in DB at a specific time is** *[nipu bhai mcq clouditorg exam]*  
+   (a) Independence  
+   (b) Instance of database  
+   (c) Schema  
+   (d) Data domain
+
+32. **Data independence refers to** *[nipu bhai mcq clouditorg exam]*  
+   (a) Data defined separately from programs  
+   (b) Program independence from logical attributes  
+   (c) Program independence from physical attributes  
+   (d) Both B and C
+
+33. **Total view of database content is** *[nipu bhai mcq clouditorg exam]*  
+   (a) Conceptual view  
+   (b) Physical view  
+   (c) Internal view  
+   (d) External view
+
+34. **Which file organization requires overflow blocks?** *[nipu bhai mcq 363]*  
+   (a) Heap  
+   (b) Sequential  
+   (c) Hash  
+   (d) Indexed
+
+35. **Choose the correct statements:** *[nipu bhai mcq 363]*  
+   (a) For fixed length records unspanned organization is preferred.  
+   (b) For variable length records unspanned organization is preferred.  
+   (c) For fixed length records spanned organization is preferred.  
+   (d) None of the above
+
+36. **Which of the following is not a file operation?** *[nipu bhai mcq 363]*  
+   (a) Find Next  
+   (b) Find  
+   (c) Reset  
+   (d) None of these
+
+37. **Index sequential file is made of all of these except** *[nipu bhai mcq 363]*  
+   (a) Primary data storage area  
+   (b) Overflow area  
+   (c) Hierarchy of indices  
+   (d) Address of prime data track
+
+38. **In Sequential File Organization using the Pile File Method, how are new records inserted?** *[nipu bhai mcq 375]*  
+   (a) In sorted order based on primary key  
+   (b) At the beginning of the file  
+   (c) At any available memory block  
+   (d) At the end of the file
+
+39. **In Heap File Organization, where is a new record inserted if the last block is full?** *[nipu bhai mcq 376]*  
+   (a) In a block determined by hashing  
+   (b) It’s discarded  
+   (c) In any available block chosen by DBMS  
+   (d) Always in block 0
+
+40. **The physical locations of a record is determined by a mathematical formula that transforms file key into a record location in a-** *[nipu bhai mcq 376]*  
+   (a) Heap file  
+   (b) Hashed file  
+   (c) Both A and B  
+   (d) None
+
+41. **What is a cluster key in clustered file organization?** *[nipu bhai mcq 376]*  
+   (a) A temporary table name  
+   (b) A foreign key from a secondary table only  
+   (c) A shared field like foreign key used to group related records  
+   (d) A unique index assigned randomly
+
+42. **Each data file has a _____ describing how data is stored** *[nipu bhai mcq clouditorg exam]*  
+   (a) File structure  
+   (b) Records  
+   (c) Fields  
+   (d) Database
+
+43. **A file is basically a collection of related _____** *[nipu bhai mcq clouditorg exam]*  
+   (a) Rows and Columns  
+   (b) Fields  
+   (c) Database  
+   (d) Records
+
+44. **ODBC stands for** *[nipu bhai mcq 737]*  
+   (a) Object Database Connectivity.  
+   (b) Oral Database Connectivity.  
+   (c) Oracle Database Connectivity.  
+   (d) Open Database Connectivity.
+
+45. **A logical schema** *[nipu bhai mcq 737]*  
+   (a) is the entire database.  
+   (b) is a standard way of organising information into accessible parts.  
+   (c) describes how data is actually stored on disk.  
+   (d) both (A) and (c)
+
+46. **Architecture of the database can be viewed as** *[nipu bhai mcq 737]*  
+   (a) two levels.  
+   (b) four levels.  
+   (c) three levels.  
+   (d) one level.
+
+47. **Which one of the following statements is false?** *[nipu bhai mcq 739]*  
+   (a) The data dictionary is normally maintained by the database administrator.  
+   (b) Data elements in the database can be modified by changing the data dictionary.  
+   (c) The data dictionary contains the name and description of each data element.  
+   (d) A data dictionary is a tool used exclusively by the database administrator.
+
+48. **It is better to use files than a DBMS when there are** *[nipu bhai mcq 739]*  
+   (a) Stringent real-time requirements.  
+   (b) Multiple users wish to access the data.  
+   (c) Complex relationships among data.  
+   (d) All of the above.
+
+49. **The property/properties of a database is/are:** *[nipu bhai mcq 738]*  
+   (a) It is an integrated collection of logically related records.  
+   (b) It consolidates separate files into a common pool of data records.  
+   (c) Data stored in a database is independent of the application programs using it.  
+   (d) All of the above.
+
+50. **The external schema represents the physical storage structure of the database.** *[nipu bhai mcq 737]*  
+   Which of the following is correct? [nipu bhai mcq 737]
+
+   (a) 1 and 2 only  
+   (b) 1, 2 and 3 only  
+   (c) 2, 3 and 4 only  
+   (d) 1, 2, 3 and 4
+
+51. **Data dictionary is** *[nipu bhai mcq 754]*  
+   (a) Large collection of data mostly stored in a computer system  
+   (b) The removal of noise errors and incorrect input from a database  
+   (c) The systematic description of the syntactic structure of a specific database. It describes the structure of the attributes the tables and foreign key relations hips.  
+   (d) None of these
+
+52. **The conceptual view represents only a particular user's portion of the database.** *[nipu bhai mcq 736]*  
+   Which of the following statements are correct? [nipu bhai mcq 736]
+
+   (a) 1 and 2 only  
+   (b) 1, 2 and 3 only  
+   (c) 2, 3 and 4 only  
+   (d) 1, 2, 3 and 4
+
+53. **Which of the following is an Open Source DBMS?** *[nipu bhai mcq 744]*  
+   (a) MySQL  
+   (b) Microsoft SQL Server  
+   (c) Microsoft Access  
+   (d) Oracle
+
+54. **Which of the following is not a database model** *[nipu bhai mcq 737]*  
+   (a) Network Database Model  
+   (b) Relational Database Model  
+   (c) Object Oriented Database Model  
+   (d) None
+
+55. **Complex relationships among data are generally easier to manage using a DBMS than a conventional file system.** *[nipu bhai mcq 736]*  
+   Which of the following is correct? [nipu bhai mcq 736]
+
+   (a) 1 and 2 only  
+   (b) 2 and 3 only  
+   (c) 1, 2 and 4 only  
+   (d) 1, 2, 3 and 4
+
+## SQL Commands & Queries (54)
 
 1. **The database language that allows you to access or maintain data in a database** *[nipu bhai mcq 346]*  
    (a) DCL  
@@ -328,269 +665,35 @@ MCQ **practice questions** for **Database** — questions and options only. Thes
    (c) SELECT  
    (d) WHERE
 
-## DBMS Concepts & Architecture (43)
+51. **The ______ operator is used to compare a value to a list of literals values that have been specified.** *[nipu bhai mcq 740]*  
+   (a) BETWEEN  
+   (b) ANY  
+   (c) IN  
+   (d) ALL
 
+52. **DDL is mainly used to insert, update, and delete individual records.** *[nipu bhai mcq 738]*  
+   Which of the following is correct? [nipu bhai mcq 738]
 
-1. **What is the primary difference between a file system and a DBMS in terms of data organization?** *[nipu bhai mcq 324]*  
-   (a) File systems primarily manage data in a hierarchical structure of files and directories, while DBMSs manage structured data with defined relationships.  
-   (b) File systems offer advanced querying capabilities, while DBMSs are limited to simple file retrieval.  
-   (c) DBMSs focus solely on storing images and multimedia, while file systems handle text files.  
-   (d) File systems provide robust data security features, which are absent in DBMSs.
+   (a) 1 and 2 only  
+   (b) 1, 2 and 3 only  
+   (c) 2, 3 and 4 only  
+   (d) 1, 2, 3 and 4
 
-2. **Redundancy is dangerous as it is a potential threat to data** *[nipu bhai mcq 324]*  
-   (a) Integrity  
-   (b) Consistency  
-   (c) Sufficiency  
-   (d) Both (a) and (b) above
+53. **Count function in SQL returns the number of** *[nipu bhai mcq 739]*  
+   (a) values.  
+   (b) distinct values.  
+   (c) groups.  
+   (d) columns.
 
-3. **Controlling redundancy in a database management system helps to** *[nipu bhai mcq 325]*  
-   (a) Avoid duplication of effort.  
-   (b) Avoid unnecessary wastage of storage space  
-   (c) Avoid inconsistence among data.  
-   (d) All of the above
+54. **SELECT NULL FROM EMPLOYEE;** *[nipu bhai mcq 740]*  
+   Which of the following statements are syntactically valid SQL expressions? [nipu bhai mcq 740]
 
-4. **Which of the following is not usually part of the responsibilities of a database administrator?** *[nipu bhai mcq 325]*  
-   (a) Approving structural changes to the database.  
-   (b) Designing data entry screens.  
-   (c) Ensuring that an adequate back-up regime is in place.  
-   (d) Issuing accounts to users and monitoring the performance of the system.
-
-5. **A specific example where physical data independence would not hold is** *[nipu bhai mcq 325]*  
-   (a) When data file is changed from an unordered file to a sorted file.  
-   (b) When an additional access structure, (example, an index) is created for a relation.  
-   (c) When DBA decides to store the data in a B tree.  
-   (d) When the user writes an application program to join tables.
-
-6. **Data Independency in DBMS is known as** *[nipu bhai mcq 325]*  
-   (a) Data modeling  
-   (b) Data hiding  
-   (c) Data capturing  
-   (d) Data consistency
-
-7. **The database environment has all of the following components except** *[nipu bhai mcq 325]*  
-   (a) Users  
-   (b) Separate files  
-   (c) Database  
-   (d) Database administration
-
-8. **The way a particular application views the data from the database that the application uses is a** *[nipu bhai mcq 325]*  
-   (a) Module  
-   (b) Relational  
-   (c) Schema  
-   (d) Subschema
-
-9. **A data dictionary doesn't provide information about** *[nipu bhai mcq 325]*  
-   (a) Where data is located  
-   (b) The size of the disk storage disk  
-   (c) Who owns or is responsible for the data.  
-   (d) How the data is used.
-
-10. **The database administrator is, in effect, the coordinator between the — and the —** *[nipu bhai mcq 325]*  
-   (a) DBMS; database  
-   (b) Application program; database  
-   (c) Database; users  
-   (d) Application programs; users
-
-11. **Which of the following is not an advantage of the database approach?** *[nipu bhai mcq 326]*  
-   (a) Elimination of the data redundancy  
-   (b) Ability to associate related data  
-   (c) Increased security  
-   (d) All of the above are advantages
-
-12. **What does the data dictionary identify?** *[nipu bhai mcq 326]*  
-   (a) Field names  
-   (b) Field types  
-   (c) Field formates  
-   (d) All of the above
-
-13. **Which is one function of a database management system (DBMS)?** *[nipu bhai mcq 326]*  
-   (a) Ensuring usability  
-   (b) Identifying what a user needs  
-   (c) Deciding what to do with legacy systems  
-   (d) Preventing errors arising, while enabling multiple, simultaneous users
-
-14. **Which of the following best describes the internal level of the ANSI/SPARC three level architecture?** *[nipu bhai mcq 326]*  
-   (a) The internal level is concerned with the layout of records and their locations within disk blocks.  
-   (b) The internal level is concerned with the data as seen by individuals internal to the enterprise.  
-   (c) The internal level is concerned with the users view of the data.  
-   (d) The internal level provides a conceptual view of the data structure.
-
-15. **Manager's salary details are hidden from the employee. This is** *[nipu bhai mcq 330]*  
-   (a) Conceptual level data hiding  
-   (b) Physical level data hiding  
-   (c) External level data hiding  
-   (d) None of the above
-
-16. **____ is a database management system which supports multiple users concurrently.** *[nipu bhai mcq 368], [nipu bhai mcq clouditorg exam]*  
-   (a) distributed database system  
-   (b) multiuser database system  
-   (c) single-user database system  
-   (d) centralized database system
-
-17. **What is the main limitation of hierarchical Databases?** *[nipu bhai mcq 371]*  
-   (a) Limited capacity (unable to hold much data)  
-   (b) Limited flexibility in accessing data  
-   (c) Overhead associated with maintaining indexes  
-   (d) The performance of the database is poor
-
-18. **Initial queries from users are translated into a ____ database language such as SQL.** *[nipu bhai mcq 372]*  
-   (a) Low-level  
-   (b) Medium-level  
-   (c) High-level  
-   (d) None
-
-19. **Which of the following is not a function of DBA?** *[nipu bhai mcq 372]*  
-   (a) Network maintenance  
-   (b) Routine maintenance  
-   (c) Defining the schema  
-   (d) Data access through authorization
-
-20. **Copies of same data at multiple places is** *[nipu bhai mcq clouditorg exam]*  
-   (a) Data Repository  
-   (b) Data Inconsistency  
-   (c) Data Mining  
-   (d) Data Redundancy
-
-21. **Data about data is** *[nipu bhai mcq clouditorg exam]*  
-   (a) Directory  
-   (b) Sub Data  
-   (c) Warehouse  
-   (d) Meta Data
-
-22. **Database Management Query language is generally designed for _____** *[nipu bhai mcq clouditorg exam]*  
-   (a) Support end-users using English-like commands  
-   (b) Specifying database structure  
-   (c) Supporting complex application development  
-   (d) All of the above
-
-23. **Used for creating relation structure and deleting relation** *[nipu bhai mcq clouditorg exam]*  
-   (a) DML  
-   (b) Query  
-   (c) Relational Schema  
-   (d) DDL
-
-24. **DBMS is a type of _____ software** *[nipu bhai mcq clouditorg exam]*  
-   (a) System software  
-   (b) Application software  
-   (c) General software  
-   (d) Both A and C
-
-25. **Ability to query/insert/delete/modify tuples is provided by** *[nipu bhai mcq clouditorg exam]*  
-   (a) DML  
-   (b) DDL  
-   (c) Query  
-   (d) Relational Schema
-
-26. **DBA refers to** *[nipu bhai mcq clouditorg exam]*  
-   (a) Data Bank Administrator  
-   (b) Database Administrator  
-   (c) Data Administrator  
-   (d) None of the above
-
-27. **Purpose of DML** *[nipu bhai mcq clouditorg exam]*  
-   (a) Addition of new structure  
-   (b) Manipulation and processing of database data  
-   (c) Definition of physical structure  
-   (d) All of the above
-
-28. **The term Data refers to** *[nipu bhai mcq clouditorg exam]*  
-   (a) Electronic representation of information  
-   (b) Basic information  
-   (c) Raw facts and figures  
-   (d) Both A and C
-
-29. **Used in application programs to request data from DBMS** *[nipu bhai mcq clouditorg exam]*  
-   (a) Data Manipulation Language  
-   (b) Data Definition Language  
-   (c) Data Control Language  
-   (d) All of the above
-
-30. **DBMS can be considered as a collection of _____ enabling create/maintain database** *[nipu bhai mcq clouditorg exam]*  
-   (a) Translators  
-   (b) Programs  
-   (c) Keys  
-   (d) Language activity
-
-31. **Collection of information stored in DB at a specific time is** *[nipu bhai mcq clouditorg exam]*  
-   (a) Independence  
-   (b) Instance of database  
-   (c) Schema  
-   (d) Data domain
-
-32. **Data independence refers to** *[nipu bhai mcq clouditorg exam]*  
-   (a) Data defined separately from programs  
-   (b) Program independence from logical attributes  
-   (c) Program independence from physical attributes  
-   (d) Both B and C
-
-33. **Total view of database content is** *[nipu bhai mcq clouditorg exam]*  
-   (a) Conceptual view  
-   (b) Physical view  
-   (c) Internal view  
-   (d) External view
-
-34. **Which file organization requires overflow blocks?** *[nipu bhai mcq 363]*  
-   (a) Heap  
-   (b) Sequential  
-   (c) Hash  
-   (d) Indexed
-
-35. **Choose the correct statements:** *[nipu bhai mcq 363]*  
-   (a) For fixed length records unspanned organization is preferred.  
-   (b) For variable length records unspanned organization is preferred.  
-   (c) For fixed length records spanned organization is preferred.  
-   (d) None of the above
-
-36. **Which of the following is not a file operation?** *[nipu bhai mcq 363]*  
-   (a) Find Next  
-   (b) Find  
-   (c) Reset  
-   (d) None of these
-
-37. **Index sequential file is made of all of these except** *[nipu bhai mcq 363]*  
-   (a) Primary data storage area  
-   (b) Overflow area  
-   (c) Hierarchy of indices  
-   (d) Address of prime data track
-
-38. **In Sequential File Organization using the Pile File Method, how are new records inserted?** *[nipu bhai mcq 375]*  
-   (a) In sorted order based on primary key  
-   (b) At the beginning of the file  
-   (c) At any available memory block  
-   (d) At the end of the file
-
-39. **In Heap File Organization, where is a new record inserted if the last block is full?** *[nipu bhai mcq 376]*  
-   (a) In a block determined by hashing  
-   (b) It’s discarded  
-   (c) In any available block chosen by DBMS  
-   (d) Always in block 0
-
-40. **The physical locations of a record is determined by a mathematical formula that transforms file key into a record location in a-** *[nipu bhai mcq 376]*  
-   (a) Heap file  
-   (b) Hashed file  
-   (c) Both A and B  
-   (d) None
-
-41. **What is a cluster key in clustered file organization?** *[nipu bhai mcq 376]*  
-   (a) A temporary table name  
-   (b) A foreign key from a secondary table only  
-   (c) A shared field like foreign key used to group related records  
-   (d) A unique index assigned randomly
-
-42. **Each data file has a _____ describing how data is stored** *[nipu bhai mcq clouditorg exam]*  
-   (a) File structure  
-   (b) Records  
-   (c) Fields  
-   (d) Database
-
-43. **A file is basically a collection of related _____** *[nipu bhai mcq clouditorg exam]*  
-   (a) Rows and Columns  
-   (b) Fields  
-   (c) Database  
-   (d) Records
+   (a) 1, 2, 3 and 4 only  
+   (b) 1, 3, 4 and 5 only  
+   (c) 1, 2 and 5 only  
+   (d) 1, 3 and 5 only
 
 ## Model Test: BB AD (ICT) Exam Two — Database Management (40)
-
 
 1. **What is the primary function of a Database Management System (DBMS)?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [nipu bhai mcq 368], [nipu bhai mcq clouditorg exam]*  
    (a) Managing software installation  
@@ -742,31 +845,31 @@ MCQ **practice questions** for **Database** — questions and options only. Thes
    (c) 16  
    (d) 24
 
-26. **SET concept is used in:** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [nipu bhai mcq clouditorg exam]*  
+26. **SET concept is used in:** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [nipu bhai mcq clouditorg exam], [nipu bhai mcq 739]*  
    (a) Network Model  
    (b) Hierarchical Model  
    (c) Relational Model  
    (d) None of these
 
-27. **Relational Algebra is:** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [nipu bhai mcq clouditorg exam]*  
+27. **Relational Algebra is:** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [nipu bhai mcq clouditorg exam], [nipu bhai mcq 739]*  
    (a) Data Definition Language  
    (b) Meta Language  
    (c) Procedural Query Language  
    (d) None of the above
 
-28. **Key to represent the relationship between tables is called:** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [nipu bhai mcq clouditorg exam]*  
+28. **Key to represent the relationship between tables is called:** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [nipu bhai mcq clouditorg exam], [nipu bhai mcq 739]*  
    (a) Primary key  
    (b) Secondary Key  
    (c) Foreign Key  
    (d) None of these
 
-29. **______ produces the relation that has attributes of R1 and R2.** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [nipu bhai mcq clouditorg exam]*  
+29. **______ produces the relation that has attributes of R1 and R2.** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [nipu bhai mcq clouditorg exam], [nipu bhai mcq 739]*  
    (a) Cartesian product  
    (b) Difference  
    (c) Intersection  
    (d) Product
 
-30. **Which of the following is a valid SQL type?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [nipu bhai mcq 349], [nipu bhai mcq clouditorg exam]*  
+30. **Which of the following is a valid SQL type?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [nipu bhai mcq 349], [nipu bhai mcq clouditorg exam], [nipu bhai mcq 740]*  
    (a) CHARACTER  
    (b) NUMERIC  
    (c) FLOAT  
@@ -778,62 +881,61 @@ MCQ **practice questions** for **Database** — questions and options only. Thes
    (c) 1, 2 and 5 only  
    (d) 1, 3 and 5 only
 
-32. **Which of the following is a comparison operator in SQL?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [nipu bhai mcq clouditorg exam]*  
+32. **Which of the following is a comparison operator in SQL?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [nipu bhai mcq clouditorg exam], [nipu bhai mcq 740]*  
    (a) =  
    (b) LIKE  
    (c) BETWEEN  
    (d) All of the above
 
-33. **A set of possible data values is called:** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [nipu bhai mcq clouditorg exam]*  
+33. **A set of possible data values is called:** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [nipu bhai mcq clouditorg exam], [nipu bhai mcq 740]*  
    (a) attribute  
    (b) degree  
    (c) tuple  
    (d) domain
 
-34. **A data dictionary is a special file that contains:** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [nipu bhai mcq clouditorg exam]*  
+34. **A data dictionary is a special file that contains:** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [nipu bhai mcq clouditorg exam], [nipu bhai mcq 740]*  
    (a) The name of all fields in all files  
    (b) The width of all fields in all files  
    (c) The data type of all fields in all files  
    (d) All of the above
 
-35. **An instance of relational schema R(A,B,C) has distinct values of A, including NULL values. Which one of the following is true?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [nipu bhai mcq clouditorg exam]*  
+35. **An instance of relational schema R(A,B,C) has distinct values of A, including NULL values. Which one of the following is true?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [nipu bhai mcq clouditorg exam], [nipu bhai mcq 740]*  
    (a) A is a candidate key  
    (b) A is not a candidate key  
    (c) A is a Primary Key  
    (d) Both A and C
 
-36. **The natural join is equal to:** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [nipu bhai mcq clouditorg exam]*  
+36. **The natural join is equal to:** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [nipu bhai mcq clouditorg exam], [nipu bhai mcq 740]*  
    (a) Cartesian Product  
    (b) Combination of Union and Cartesian product  
    (c) Combination of selection and Cartesian product  
    (d) Combination of projection and Cartesian product
 
-37. **A data manipulation command that combines the records from one or more tables is called:** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [nipu bhai mcq clouditorg exam]*  
+37. **A data manipulation command that combines the records from one or more tables is called:** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [nipu bhai mcq clouditorg exam], [nipu bhai mcq 740]*  
    (a) SELECT  
    (b) PROJECT  
    (c) JOIN  
    (d) PRODUCT
 
-38. **In E-R diagram generalisation is represented by:** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [nipu bhai mcq clouditorg exam]*  
+38. **In E-R diagram generalisation is represented by:** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [nipu bhai mcq clouditorg exam], [nipu bhai mcq 740]*  
    (a) Ellipse  
    (b) Dashed ellipse  
    (c) Rectangle  
    (d) Triangle
 
-39. **A table joined with itself is called:** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [nipu bhai mcq clouditorg exam]*  
+39. **A table joined with itself is called:** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [nipu bhai mcq clouditorg exam], [nipu bhai mcq 741]*  
    (a) Join  
    (b) Self Join  
    (c) Outer Join  
    (d) Equal Join
 
-40. **______ data type can store unstructured data.** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [nipu bhai mcq clouditorg exam]*  
+40. **______ data type can store unstructured data.** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [nipu bhai mcq clouditorg exam], [nipu bhai mcq 741]*  
    (a) RAW  
    (b) CHAR  
    (c) NUMERIC  
    (d) VARCHAR
 
-## Normalization (37)
-
+## Normalization (40)
 
 1. **Which normal form is considered adequate for relational database design?** *[nipu bhai mcq 340]*  
    (a) 2 NF  
@@ -943,7 +1045,7 @@ MCQ **practice questions** for **Database** — questions and options only. Thes
    (c) Have a composite key  
    (d) Have all non key fields depend on the whole primary key
 
-19. **Functional Dependencies are the types of constraints that are based on** *[nipu bhai mcq 370]*  
+19. **Functional Dependencies are the types of constraints that are based on** *[nipu bhai mcq 370], [nipu bhai mcq 743]*  
    (a) Key  
    (b) Key revisited  
    (c) Superset key  
@@ -1062,8 +1164,25 @@ MCQ **practice questions** for **Database** — questions and options only. Thes
    (c) BCNF  
    (d) 2NF
 
-## Keys in DBMS (33)
+38. **Which is a bottom-up approach to database design that design by examining the relationship between attributes:** *[nipu bhai mcq 742]*  
+   (a) Functional dependency  
+   (b) Database modeling  
+   (c) Normalization  
+   (d) Decomposition
 
+39. **Which approach starts by analyzing functional dependencies among attributes and then decomposes relations into smaller relations?** *[nipu bhai mcq 743]*  
+   (a) ER Modeling  
+   (b) Normalization  
+   (c) Query Processing  
+   (d) Indexing
+
+40. **Which forms are based on the concept of functional dependency:** *[nipu bhai mcq 743]*  
+   (a) 1NF  
+   (b) 2NF  
+   (c) 3NF  
+   (d) 4NF
+
+## Keys in DBMS (35)
 
 1. **In airline reservation system, the entities are date, flight number, place of departure, destination, type of plane and seats available. The primary key is** *[nipu bhai mcq 330]*  
    (a) Flight number  
@@ -1277,8 +1396,19 @@ MCQ **practice questions** for **Database** — questions and options only. Thes
    (c) 5  
    (d) 4
 
-## Relational Model & Terminology (30)
+34. **A table on the many side of a one to many or many to many relationship must:** *[nipu bhai mcq 744]*  
+   (a) Be in Second Normal Form (2NF)  
+   (b) Be in Third Normal Form (3NF)  
+   (c) Have a single attribute key  
+   (d) Have a composite key
 
+35. **In case of entity integrity, the primary key maybe** *[nipu bhai mcq 738]*  
+   (a) not Null  
+   (b) Null  
+   (c) both Null  
+   (d) any value
+
+## Relational Model & Terminology (33)
 
 1. **The set of permitted values for each attribute is called its** *[nipu bhai mcq 329]*  
    (a) Attribute set  
@@ -1422,7 +1552,7 @@ MCQ **practice questions** for **Database** — questions and options only. Thes
    (c) Tuples have no order  
    (d) Tuples must be sorted by primary key
 
-24. **What is relation calculus?** *[nipu bhai mcq clouditorg exam]*  
+24. **What is relation calculus?** *[nipu bhai mcq clouditorg exam], [nipu bhai mcq 737]*  
    (a) Procedural language  
    (b) Non-procedural language  
    (c) High-level language  
@@ -1464,184 +1594,35 @@ MCQ **practice questions** for **Database** — questions and options only. Thes
    (c) 60 tuples and 12 attributes  
    (d) 17 tuples and 12 attributes
 
-## Concurrency Control & Locking (26)
+31. **Consider a relation STUDENT with the following structure:** *[nipu bhai mcq 737]*  
+   | Roll_No | Name | Department | CGPA |
+   |---|---|---|---|
+   | 101 | A | CSE | 8.5 |
+   | 102 | B | EEE | 7.8 |
+   | 103 | C | CSE | 9.1 |
+   | 104 | D | ME | 8.0 |
+   Which of the following is false?
 
+   (a) Cardinality = 4 and Degree = 4  
+   (b) Here number of attribute is 4.  
+   (c) Roll_no may be primary key.  
+   (d) Cardinality = 8 and Degree = 4
 
-1. **The concept of locking can be used to solve the problem of** *[nipu bhai mcq 361]*  
-   1. Lost update
-   2. Uncommitted dependency
-   3. Inconsistent data
-   4. Deadlock
+32. **In a relational model, relations are termed as** *[nipu bhai mcq 737]*  
+   (a) Tuples.  
+   (b) Attributes  
+   (c) Tables.  
+   (d) Rows.
 
-   (a) 1 and 4  
-   (b) 2, 3 and 4  
-   (c) 1, 2 and 3  
-   (d) All 1, 2, 3 and 4 can be solved
+33. **The cardinality of a relation refers to the number of attributes in the relation.** *[nipu bhai mcq 739]*  
+   Which of the following is correct? [nipu bhai mcq 739]
 
-2. **What are the potential problems when a DBMS executes multiple transactions concurrently?** *[nipu bhai mcq 361]*  
-   1. The lost update problem
-   2. The dirty read problem
-   3. The unrepeatable read problem
-   4. The phantom problem
+   (a) 1, 2 and 4 only  
+   (b) 1, 3 and 4 only  
+   (c) 2, 4 and 5 only  
+   (d) 1, 2, 3 and 5 only
 
-   (a) 3 and 4 only  
-   (b) 1, 2 and 4 only  
-   (c) 2 and 3 only  
-   (d) All of 1, 2, 3 and 4
-
-3. **Assume transaction A holds a shared lock R transaction B also requests for a shared lock R, it will** *[nipu bhai mcq 362]*  
-   (a) Result in a deadlock situation  
-   (b) Immediately be granted  
-   (c) Immediately be rejected  
-   (d) Be granted as soon as it is released by A
-
-4. **Which of the following steps must be taken while choosing a victim?** *[nipu bhai mcq 370]*  
-   (a) Avoiding starvation  
-   (b) Number of transactions involved in rollback  
-   (c) Data items used by the transaction  
-   (d) All of the mentioned
-
-5. **The deadlock state can be changed back to stable state by using ________ statement.** *[nipu bhai mcq 370]*  
-   (a) Commit  
-   (b) Rollback  
-   (c) Savepoint  
-   (d) Deadlock
-
-6. **The deadlock in a set of a transaction can be determined by** *[nipu bhai mcq 370]*  
-   (a) Read-only graph  
-   (b) Wait graph  
-   (c) Wait-for graph  
-   (d) All of the mentioned
-
-7. **During the execution of a transaction, a deadlock occurs. What is a typical solution to resolve this issue?** *[nipu bhai mcq 370]*  
-   (a) Increasing the transaction timeout period  
-   (b) Rolling back one of the transactions involved in the deadlock  
-   (c) Eliminating all indexes on the tables involved  
-   (d) Splitting the transaction into smaller transactions
-
-8. **Selecting the victim to be rollbacked to the previous state is determined by the minimum cost. The factors determining cost of rollback is** *[nipu bhai mcq 371]*  
-   (a) How long the transaction has computed, and how much longer the transaction will compute before it completes its designated task  
-   (b) How many data items the transaction has used  
-   (c) How many more data items the transaction needs for it to complete  
-   (d) All of the mentioned
-
-9. **Challenges of Lock-Based Protocols** *[nipu bhai mcq 371]*  
-   (a) Deadlock  
-   (b) Starvation  
-   (c) a & b  
-   (d) none
-
-10. **In lock-based protocols for databases, there are generally ___ primary types of locks.** *[nipu bhai mcq 371]*  
-   (a) 8  
-   (b) 6  
-   (c) 3  
-   (d) 2
-
-11. **If Locking as well as Unlocking can be performed in 2 phases, a transaction is considered to follow the Two-Phase Locking protocol. The two phases are known as** *[nipu bhai mcq 371]*  
-   (a) growing phases  
-   (b) shrinking phases  
-   (c) a & b  
-   (d) none of above
-
-12. **The causes of starvation :** *[nipu bhai mcq 372]*  
-   (a) When the locked item waiting scheme is not correctly controlled.  
-   (b) When a resource leak occurs.  
-   (c) The same transaction is repeatedly chosen as a victim.  
-   (d) above all
-
-13. **Which of the following schedules is conflict serializable?** *[nipu bhai mcq 374]*  
-   (a) T1 → T2 → T3  
-   (b) T2 → T1 → T3  
-   (c) T1 → T3 → T2  
-   (d) All of the above
-
-14. **Consider the following two statements about database transaction schedules:** *[nipu bhai mcq 375]*  
-   I. Strict two-phase locking protocol generates conflict serializable schedules that are also recoverable.
-   II. Timestamp-ordering concurrency control protocol with Thomas write rule can generate view serializable schedules that are not conflict serializable.
-   Which of the above statements is/are TRUE?
-
-   (a) Both I and II  
-   (b) Neither I nor II  
-   (c) II only  
-   (d) I only
-
-15. **In a database management system that utilizes the Graph-Based Tree Protocol for concurrency control, a transaction T1 has successfully locked data items at nodes A and B, where A is the parent of B. If T1 now released its lock on A, which of the following actions can T1 legally perform next?** *[nipu bhai mcq 375]*  
-   (a) T1 can re-lock node $A$ at any time if it needs to update it again  
-   (b) T1 can lock a child node C of B, provided it still holds the lock on B  
-   (c) T1 cannot acquire any new locks because it has entered its shrinking phase  
-   (d) T1 can lock the root node of the tree to initiate a new traversal path
-
-16. **Which of the following concurrency control protocols ensure both conflict serializability and freedom from deadlock?** *[nipu bhai mcq 375]*  
-   I. 2-phase locking
-   II. Time-stamp ordering
-
-   (a) I only  
-   (b) II only  
-   (c) Both I and II  
-   (d) Neither I nor II
-
-17. **Which of the following properties is ALWAYS guaranteed by any schedule that strictly follows the Two-Phase Locking (2PL) protocol?** *[nipu bhai mcq 375]*  
-   (a) Freedom from Deadlocks  
-   (b) Freedom from Cascading Rollbacks  
-   (c) View Serializability but not Conflict Serializablity  
-   (d) Conflict Serializability
-
-18. **Consider the Strict Two-Phase Locking (Strict 2PL) protocol. Which of the following statements is TRUE?** *[nipu bhai mcq 375]*  
-   (a) It ensures serializability but may cause deadlocks  
-   (b) It ensures serializability and prevents deadlocks  
-   (c) It prevents deadlocks but does not ensure serializability  
-   (d) It neither ensures serializability nor prevents deadlocks
-
-19. **In a database management system using Multiple Granularity Locking (MGL), the data    items are organized in a tree hierarchy. If a transaction intends to explicitly lock a node at a lower level of the hierarchy in an Exclusive (X) mode, what lock must it first implicitly or explicitly obtain on all the ancestor nodes of that target node?** *[nipu bhai mcq 375]*  
-   (a) Shared (S) lock  
-   (b) Intent Shared (IS) lock  
-   (c) Intent Exclusive (IX) lock  
-   (d) No lock is required on ancestor nodes
-
-20. **What is a serial schedule in DBMS?** *[nipu bhai mcq 377]*  
-   (a) Transactions are interleaved  
-   (b) Transactions are executed in parallel  
-   (c) Transactions are executed one after another  
-   (d) Transactions skip certain operations
-
-21. **Which of the following types of schedule always preserves consistency?** *[nipu bhai mcq 377]*  
-   (a) Non-serial schedule  
-   (b) Serial schedule  
-   (c) Preemptive schedule  
-   (d) Parallel schedule
-
-22. **Which schedule allows concurrent execution but still ensures correctness like a serial schedule?** *[nipu bhai mcq 377]*  
-   (a) Non-serializable schedule  
-   (b) Serial schedule  
-   (c) Serializable schedule  
-   (d) Cascading schedule
-
-23. **Which technique detects deadlocks using a cycle in a graph?** *[nipu bhai mcq 377]*  
-   (a) Timeout method  
-   (b) Wait-Die Scheme  
-   (c) Wait-for Graph  
-   (d) Lock Timeout
-
-24. **What is the primary difference between Wait-Die and Wound-wait schemes?** *[nipu bhai mcq 377]*  
-   (a) One uses exclusive locks, the other doesn’t  
-   (b) Wait-Die uses preemption, Wound-Wait doesn’t  
-   (c) Wait-Die lets older transactions wait; Wound-Wait forces younger to abort  
-   (d) Wait-Die is for detection; Wound-Wait is for avoidance
-
-25. **Which strategy can be used to avoid deadlocks in smaller databases?** *[nipu bhai mcq 377]*  
-   (a) Restart the database frequently  
-   (b) Random lock allocation  
-   (c) Enforce lock ordering and use READ COMMITTED level  
-   (d) Abort all long transactions
-
-26. **Schedule: r1(x) r2(x) w1(x) w2(x). Is it conflict serializable?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
-   (a) No, the precedence graph has a cycle  
-   (b) Yes, equivalent to T2 then T1  
-   (c) Only if x is not shared  
-   (d) Yes, equivalent to T1 then T2
-
-## ER Diagram & Data Modeling (25)
-
+## ER Diagram & Data Modeling (28)
 
 1. **A data model is a collection of conceptual tools for describing** *[nipu bhai mcq 329]*  
    (a) Data and data relationships.  
@@ -1805,8 +1786,200 @@ MCQ **practice questions** for **Database** — questions and options only. Thes
    (c) Aggregation  
    (d) None of the above
 
-## Transaction Management & ACID (12)
+26. **We indicate roles in E-R diagrams by labeling the lines that connect ______ to ______** *[nipu bhai mcq 744]*  
+   (a) Diamond ,diamond  
+   (b) Rectangle, diamond  
+   (c) Rectangle, rectangle  
+   (d) Diamond, rectangle
 
+27. **E-R model uses this symbol to represent a weak entity set?** *[nipu bhai mcq 739]*  
+   (a) Dotted rectangle.  
+   (b) Diamond  
+   (c) Doubly outlined rectangle  
+   (d) None of these
+
+28. **An entity set that does not have sufficient attributes to form a primary key is a** *[nipu bhai mcq 738]*  
+   (a) strong entity set.  
+   (b) weak entity set.  
+   (c) simple entity set.  
+   (d) primary entity set
+
+## Concurrency Control & Locking (26)
+
+1. **The concept of locking can be used to solve the problem of** *[nipu bhai mcq 361]*  
+   1. Lost update
+   2. Uncommitted dependency
+   3. Inconsistent data
+   4. Deadlock
+
+   (a) 1 and 4  
+   (b) 2, 3 and 4  
+   (c) 1, 2 and 3  
+   (d) All 1, 2, 3 and 4 can be solved
+
+2. **What are the potential problems when a DBMS executes multiple transactions concurrently?** *[nipu bhai mcq 361]*  
+   1. The lost update problem
+   2. The dirty read problem
+   3. The unrepeatable read problem
+   4. The phantom problem
+
+   (a) 3 and 4 only  
+   (b) 1, 2 and 4 only  
+   (c) 2 and 3 only  
+   (d) All of 1, 2, 3 and 4
+
+3. **Assume transaction A holds a shared lock R transaction B also requests for a shared lock R, it will** *[nipu bhai mcq 362]*  
+   (a) Result in a deadlock situation  
+   (b) Immediately be granted  
+   (c) Immediately be rejected  
+   (d) Be granted as soon as it is released by A
+
+4. **Which of the following steps must be taken while choosing a victim?** *[nipu bhai mcq 370]*  
+   (a) Avoiding starvation  
+   (b) Number of transactions involved in rollback  
+   (c) Data items used by the transaction  
+   (d) All of the mentioned
+
+5. **The deadlock state can be changed back to stable state by using ________ statement.** *[nipu bhai mcq 370]*  
+   (a) Commit  
+   (b) Rollback  
+   (c) Savepoint  
+   (d) Deadlock
+
+6. **The deadlock in a set of a transaction can be determined by** *[nipu bhai mcq 370]*  
+   (a) Read-only graph  
+   (b) Wait graph  
+   (c) Wait-for graph  
+   (d) All of the mentioned
+
+7. **During the execution of a transaction, a deadlock occurs. What is a typical solution to resolve this issue?** *[nipu bhai mcq 370]*  
+   (a) Increasing the transaction timeout period  
+   (b) Rolling back one of the transactions involved in the deadlock  
+   (c) Eliminating all indexes on the tables involved  
+   (d) Splitting the transaction into smaller transactions
+
+8. **Selecting the victim to be rollbacked to the previous state is determined by the minimum cost. The factors determining cost of rollback is** *[nipu bhai mcq 371]*  
+   (a) How long the transaction has computed, and how much longer the transaction will compute before it completes its designated task  
+   (b) How many data items the transaction has used  
+   (c) How many more data items the transaction needs for it to complete  
+   (d) All of the mentioned
+
+9. **Challenges of Lock-Based Protocols** *[nipu bhai mcq 371]*  
+   (a) Deadlock  
+   (b) Starvation  
+   (c) a & b  
+   (d) none
+
+10. **In lock-based protocols for databases, there are generally ___ primary types of locks.** *[nipu bhai mcq 371]*  
+   (a) 8  
+   (b) 6  
+   (c) 3  
+   (d) 2
+
+11. **If Locking as well as Unlocking can be performed in 2 phases, a transaction is considered to follow the Two-Phase Locking protocol. The two phases are known as** *[nipu bhai mcq 371]*  
+   (a) growing phases  
+   (b) shrinking phases  
+   (c) a & b  
+   (d) none of above
+
+12. **The causes of starvation :** *[nipu bhai mcq 372]*  
+   (a) When the locked item waiting scheme is not correctly controlled.  
+   (b) When a resource leak occurs.  
+   (c) The same transaction is repeatedly chosen as a victim.  
+   (d) above all
+
+13. **Which of the following schedules is conflict serializable?** *[nipu bhai mcq 374]*  
+   (a) T1 → T2 → T3  
+   (b) T2 → T1 → T3  
+   (c) T1 → T3 → T2  
+   (d) All of the above
+
+14. **Consider the following two statements about database transaction schedules:** *[nipu bhai mcq 375]*  
+   I. Strict two-phase locking protocol generates conflict serializable schedules that are also recoverable.
+   II. Timestamp-ordering concurrency control protocol with Thomas write rule can generate view serializable schedules that are not conflict serializable.
+   Which of the above statements is/are TRUE?
+
+   (a) Both I and II  
+   (b) Neither I nor II  
+   (c) II only  
+   (d) I only
+
+15. **In a database management system that utilizes the Graph-Based Tree Protocol for concurrency control, a transaction T1 has successfully locked data items at nodes A and B, where A is the parent of B. If T1 now released its lock on A, which of the following actions can T1 legally perform next?** *[nipu bhai mcq 375]*  
+   (a) T1 can re-lock node $A$ at any time if it needs to update it again  
+   (b) T1 can lock a child node C of B, provided it still holds the lock on B  
+   (c) T1 cannot acquire any new locks because it has entered its shrinking phase  
+   (d) T1 can lock the root node of the tree to initiate a new traversal path
+
+16. **Which of the following concurrency control protocols ensure both conflict serializability and freedom from deadlock?** *[nipu bhai mcq 375], [nipu bhai mcq 584]*  
+   I. 2-phase locking
+   II. Time-stamp ordering
+
+   (a) I only  
+   (b) II only  
+   (c) Both I and II  
+   (d) Neither I nor II
+
+17. **Which of the following properties is ALWAYS guaranteed by any schedule that strictly follows the Two-Phase Locking (2PL) protocol?** *[nipu bhai mcq 375]*  
+   (a) Freedom from Deadlocks  
+   (b) Freedom from Cascading Rollbacks  
+   (c) View Serializability but not Conflict Serializablity  
+   (d) Conflict Serializability
+
+18. **Consider the Strict Two-Phase Locking (Strict 2PL) protocol. Which of the following statements is TRUE?** *[nipu bhai mcq 375]*  
+   (a) It ensures serializability but may cause deadlocks  
+   (b) It ensures serializability and prevents deadlocks  
+   (c) It prevents deadlocks but does not ensure serializability  
+   (d) It neither ensures serializability nor prevents deadlocks
+
+19. **In a database management system using Multiple Granularity Locking (MGL), the data    items are organized in a tree hierarchy. If a transaction intends to explicitly lock a node at a lower level of the hierarchy in an Exclusive (X) mode, what lock must it first implicitly or explicitly obtain on all the ancestor nodes of that target node?** *[nipu bhai mcq 375]*  
+   (a) Shared (S) lock  
+   (b) Intent Shared (IS) lock  
+   (c) Intent Exclusive (IX) lock  
+   (d) No lock is required on ancestor nodes
+
+20. **What is a serial schedule in DBMS?** *[nipu bhai mcq 377]*  
+   (a) Transactions are interleaved  
+   (b) Transactions are executed in parallel  
+   (c) Transactions are executed one after another  
+   (d) Transactions skip certain operations
+
+21. **Which of the following types of schedule always preserves consistency?** *[nipu bhai mcq 377]*  
+   (a) Non-serial schedule  
+   (b) Serial schedule  
+   (c) Preemptive schedule  
+   (d) Parallel schedule
+
+22. **Which schedule allows concurrent execution but still ensures correctness like a serial schedule?** *[nipu bhai mcq 377]*  
+   (a) Non-serializable schedule  
+   (b) Serial schedule  
+   (c) Serializable schedule  
+   (d) Cascading schedule
+
+23. **Which technique detects deadlocks using a cycle in a graph?** *[nipu bhai mcq 377]*  
+   (a) Timeout method  
+   (b) Wait-Die Scheme  
+   (c) Wait-for Graph  
+   (d) Lock Timeout
+
+24. **What is the primary difference between Wait-Die and Wound-wait schemes?** *[nipu bhai mcq 377]*  
+   (a) One uses exclusive locks, the other doesn’t  
+   (b) Wait-Die uses preemption, Wound-Wait doesn’t  
+   (c) Wait-Die lets older transactions wait; Wound-Wait forces younger to abort  
+   (d) Wait-Die is for detection; Wound-Wait is for avoidance
+
+25. **Which strategy can be used to avoid deadlocks in smaller databases?** *[nipu bhai mcq 377]*  
+   (a) Restart the database frequently  
+   (b) Random lock allocation  
+   (c) Enforce lock ordering and use READ COMMITTED level  
+   (d) Abort all long transactions
+
+26. **Schedule: r1(x) r2(x) w1(x) w2(x). Is it conflict serializable?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) No, the precedence graph has a cycle  
+   (b) Yes, equivalent to T2 then T1  
+   (c) Only if x is not shared  
+   (d) Yes, equivalent to T1 then T2
+
+## Transaction Management & ACID (20)
 
 1. **TCL stands for:** *[nipu bhai mcq 346]*  
    (a) Transaction control language  
@@ -1820,13 +1993,13 @@ MCQ **practice questions** for **Database** — questions and options only. Thes
    (c) Rolled back  
    (d) Failed
 
-3. **A ______ consists of a sequence of query for insert and update statements.** *[nipu bhai mcq 361]*  
+3. **A ______ consists of a sequence of query for insert and update statements.** *[nipu bhai mcq 361], [nipu bhai mcq 741]*  
    (a) Transaction  
    (b) Commit  
    (c) Rollback  
    (d) Flashback
 
-4. **Which of the following makes the transaction permanent in the database?** *[nipu bhai mcq 361]*  
+4. **Which of the following makes the transaction permanent in the database?** *[nipu bhai mcq 361], [nipu bhai mcq 742]*  
    (a) View  
    (b) Commit  
    (c) Rollback  
@@ -1880,8 +2053,61 @@ MCQ **practice questions** for **Database** — questions and options only. Thes
    (c) Save point  
    (d) None of the above
 
-## SQL Joins (8)
+13. **Abbreviate ACID?** *[nipu bhai mcq 741]*  
+   (a) Atomicity, Consistency, Isolation, Durability  
+   (b) Atomicity, Concurrency, Isolation, Duplicity  
+   (c) Aggregation, Consistency, Isolation, Durability  
+   (d) Atomicity, Consistency, Identity, Durability
 
+14. **A transaction T1 updates a database and successfully executes COMMIT. Immediately afterward, the database server crashes. When the system is restarted, the updates performed by T1 are still present.** *[nipu bhai mcq 741]*  
+   Which ACID property is primarily responsible for this behavior? [nipu bhai mcq 741]
+
+   (a) Atomicity  
+   (b) Consistency  
+   (c) Isolation  
+   (d) Durability
+
+15. **A bank transaction transfers 5,000 from Account A to Account B. The system performs:** *[nipu bhai mcq 741]*  
+   Debit 5,000 from A
+   Credit 5,000 to B
+   Suppose the system crashes after debiting A but before crediting B. Which ACID property primarily ensures that the database does not remain in this incomplete state? [nipu bhai mcq 741]
+
+   (a) Consistency  
+   (b) Atomicity  
+   (c) Isolation  
+   (d) Durability
+
+16. **In case of any shut down during a transaction before commit which of the following statements is done automatically?** *[nipu bhai mcq 742]*  
+   (a) View  
+   (b) Commit  
+   (c) Rollback  
+   (d) Flashback
+
+17. **Which of the following best defines a transaction?** *[nipu bhai mcq 742]*  
+   (a) A single SQL SELECT statement only  
+   (b) A sequence of database operations treated as one logical unit  
+   (c) A database table  
+   (d) A backup of the database
+
+18. **Which SQL command makes the changes of the current transaction permanent?** *[nipu bhai mcq 742]*  
+   (a) SAVEPOINT  
+   (b) ROLLBACK  
+   (c) COMMIT  
+   (d) DELETE
+
+19. **Suppose a transaction performs several UPDATE operations but the system crashes before COMMIT. What should happen to the uncommitted changes when the database recovers?** *[nipu bhai mcq 742]*  
+   (a) They must be retained  
+   (b) They must be rolled back  
+   (c) They must be committed  
+   (d) They are converted into a view
+
+20. **A transaction has completed all its operations successfully and is ready to commit. Which state is it in?** *[nipu bhai mcq 743]*  
+   (a) Active  
+   (b) Failed  
+   (c) Partially committed  
+   (d) Aborted
+
+## SQL Joins (13)
 
 1. **How many join types in join condition:** *[nipu bhai mcq 352]*  
    (a) 2  
@@ -1931,8 +2157,45 @@ MCQ **practice questions** for **Database** — questions and options only. Thes
    (c) Select name, course_id from instructor;  
    (d) Select course_id from instructor join teaches;
 
-## PL/SQL & Triggers (7)
+9. **Which of the join operations do not preserve non matched tuples?** *[nipu bhai mcq 741]*  
+   (a) Left outer join  
+   (b) Right outer join  
+   (c) Inner join  
+   (d) Natural join
 
+10. **In SQL the statement select \\* from R, S is equivalent to** *[nipu bhai mcq 741]*  
+   (a) Select \\* from R natural join S  
+   (b) Select \\* from R cross join S  
+   (c) Select \\* from R union join S  
+   (d) Select \\* from R inner join S
+
+11. **Consider the following SQL query:** *[nipu bhai mcq 742]*  
+   SELECT \*
+   FROM R, S;
+   Assume R has 5 tuples and S has 4 tuples. How many tuples will the result contain? [nipu bhai mcq 742]
+
+   (a) 5  
+   (b) 4  
+   (c) 9  
+   (d) 20
+
+12. **\*\*Suppose:\*\*** *[nipu bhai mcq 743]*  
+   R(A, B, C)
+   S(B, C, D)
+   Which operation automatically matches tuples based on their common attributes B and C? [nipu bhai mcq 743]
+
+   (a) CROSS JOIN  
+   (b) NATURAL JOIN  
+   (c) UNION  
+   (d) DIFFERENCE
+
+13. **Cartesian product in relational algebra is** *[nipu bhai mcq 737]*  
+   (a) a Unary operator.  
+   (b) a Binary operator.  
+   (c) a Ternary operator.  
+   (d) not defined.
+
+## PL/SQL & Triggers (7)
 
 1. **A trigger is** *[nipu bhai mcq 361]*  
    (a) A statement that enables to start any DBMS  
@@ -1978,7 +2241,6 @@ MCQ **practice questions** for **Database** — questions and options only. Thes
 
 ## Indexing & Query Optimization (6)
 
-
 1. **An index in a database is used to:** *[nipu bhai mcq 370]*  
    (a) Decrease storage space  
    (b) Increase data redundancy  
@@ -2015,8 +2277,7 @@ MCQ **practice questions** for **Database** — questions and options only. Thes
    (c) 102  
    (d) 170
 
-## Data Warehousing & Data Mining (3)
-
+## Data Warehousing & Data Mining (4)
 
 1. **Data warehouse provides** *[nipu bhai mcq 374]*  
    (a) transaction responsiveness.  
@@ -2035,3 +2296,9 @@ MCQ **practice questions** for **Database** — questions and options only. Thes
    (b) Data recovery tool  
    (c) Data mining  
    (d) Both B and C
+
+4. **Data warehouse is** *[nipu bhai mcq 754]*  
+   (a) The actual discovery phase of a knowledge discovery process  
+   (b) The stage of selecting the right data for a KDD process  
+   (c) A subject-oriented integrated time variant non-volatile collection of data in support of management  
+   (d) None of these
