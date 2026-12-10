@@ -18,7 +18,11 @@ MCQ **practice questions** for **Web Technology** — with answers and explanati
    (d) Both (a) and (b)
 
    answer: d — Both (a) and (b)  
-   explanation: **Correct answer: (d) Both (a) and (b).** `<SELECT>` and `<BODY>` are both container tags, because each one has an opening tag, some content, and a closing tag.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Both (a) and (b).** `<SELECT>` and `<BODY>` are both container tags, because each one has an opening tag, some content, and a closing tag.
 
    HTML tags come in two kinds. A **container tag** (also called a paired tag) wraps content between an opening tag and a closing tag, like `<body> ... </body>`. An **empty tag** (also called a void element) has only an opening tag and no content inside it, like `<br>` or `<input>`.
 
@@ -50,6 +54,8 @@ MCQ **practice questions** for **Web Technology** — with answers and explanati
    - A container tag can hold other tags, even empty ones: `<p>Hello<br>World</p>`.
    - If you forget a container's closing tag, the layout can break. An empty tag has nothing to close.
 
+   </details>
+
 2. **Which of the following tag is used to mark the beginning of a paragraph ?** *[nipu bhai mcq 753]*  
    (a) \<TD>  
    (b) \<br>  
@@ -57,7 +63,11 @@ MCQ **practice questions** for **Web Technology** — with answers and explanati
    (d) \<TR>
 
    answer: c — \<P>  
-   explanation: **Correct answer: (c) `<P>`.** The `<p>` tag starts a paragraph, and `</p>` ends it.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) `<P>`.** The `<p>` tag starts a paragraph, and `</p>` ends it.
 
    A **paragraph** is a block of text. When the browser sees `<p>`, it starts the text on a new line and adds some empty space above and below the block. HTML tags are not case-sensitive, so `<P>` and `<p>` mean the same thing.
 
@@ -83,6 +93,8 @@ MCQ **practice questions** for **Web Technology** — with answers and explanati
    | `<table>`, `<tr>`, `<td>`, `<th>` | Table, row, data cell, header cell |
    | `<h1>`–`<h6>` | Headings, `<h1>` is the largest |
 
+   </details>
+
 3. **The attribute of \<form> tag** *[nipu bhai mcq 753]*  
    (a) Method  
    (b) Action  
@@ -90,7 +102,11 @@ MCQ **practice questions** for **Web Technology** — with answers and explanati
    (d) None of these
 
    answer: c — Both (a)&(b  
-   explanation: **Correct answer: (c) Both (a) & (b).** `method` and `action` are both attributes of the `<form>` tag.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Both (a) & (b).** `method` and `action` are both attributes of the `<form>` tag.
 
    A **form** collects input from the user, such as a name or a password, and sends it to a server. An **attribute** is extra information written inside the opening tag. Two form attributes decide how the data is sent:
 
@@ -122,6 +138,8 @@ MCQ **practice questions** for **Web Technology** — with answers and explanati
    - If `method` is not written, the default is `GET`.
    - Other form attributes: `name`, `target`, `enctype` (use `multipart/form-data` for file uploads), `autocomplete`.
 
+   </details>
+
 4. **www is based on which model?** *[nipu bhai mcq 753]*  
    (a) Local-server  
    (b) Client-server  
@@ -129,7 +147,11 @@ MCQ **practice questions** for **Web Technology** — with answers and explanati
    (d) None of these
 
    answer: b — Client-server  
-   explanation: **Correct answer: (b) Client-server.** On the World Wide Web, a browser (the client) asks for a page, and a web server sends the page back.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Client-server.** On the World Wide Web, a browser (the client) asks for a page, and a web server sends the page back.
 
    The **client-server model** splits work between two sides. The **client** asks for a service. The **server** provides it. On the Web:
 
@@ -153,6 +175,8 @@ MCQ **practice questions** for **Web Technology** — with answers and explanati
    - Default ports: HTTP 80, HTTPS 443.
    - The Internet is the network; the WWW is one service that runs on it.
 
+   </details>
+
 5. **Which of the tag is used to creates a number list?** *[nipu bhai mcq 753]*  
    (a) \<LI>  
    (b) \<OL>  
@@ -160,7 +184,11 @@ MCQ **practice questions** for **Web Technology** — with answers and explanati
    (d) None of these
 
    answer: c — \<LI> and \<OL>  
-   explanation: **Correct answer: (c) `<LI>` and `<OL>`.** A numbered list is built with the `<ol>` tag, and each item inside it is written with an `<li>` tag.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) `<LI>` and `<OL>`.** A numbered list is built with the `<ol>` tag, and each item inside it is written with an `<li>` tag.
 
    An **ordered list** is a list where the order of items matters, so the browser puts a number in front of each item. Two tags work together:
 
@@ -193,6 +221,8 @@ MCQ **practice questions** for **Web Technology** — with answers and explanati
    - `<ol type="A">`, `type="a"`, `type="I"`, `type="i"` change the numbering to letters or Roman numerals.
    - `<ol start="5">` starts counting from 5; `<ol reversed>` counts down.
 
+   </details>
+
 6. **How can you make an e-mail link?** *[nipu bhai mcq 753]*  
    (a) \<mail href +"xxx@y.com">  
    (b) \<a href ="mail to: xxx@y.com">  
@@ -200,7 +230,11 @@ MCQ **practice questions** for **Web Technology** — with answers and explanati
    (d) Both (b) and (c)
 
    answer: b — \<a href ="mail to: xxx@y.com">  
-   explanation: **Correct answer: (b).** An e-mail link is an ordinary anchor tag whose `href` uses the `mailto:` scheme. The correct code is `<a href="mailto:xxx@y.com">`.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b).** An e-mail link is an ordinary anchor tag whose `href` uses the `mailto:` scheme. The correct code is `<a href="mailto:xxx@y.com">`.
 
    Note: the option prints `mail to:` with a space. The real keyword is `mailto:` written as one word. Option (b) is still the only one that uses this idea.
 
@@ -224,6 +258,8 @@ MCQ **practice questions** for **Web Technology** — with answers and explanati
    - A phone link uses `tel:`, for example `<a href="tel:+8801700000000">`.
    - An image link: put `<img>` inside `<a>`. A page link: `<a href="https://...">`.
 
+   </details>
+
 7. **HTML stands for?** *[nipu bhai mcq 752]*  
    (a) Hyper Text Markup Language  
    (b) High Text Markup Language  
@@ -231,7 +267,11 @@ MCQ **practice questions** for **Web Technology** — with answers and explanati
    (d) None of these
 
    answer: a — Hyper Text Markup Language  
-   explanation: **Correct answer: (a) Hyper Text Markup Language.** HTML is the standard language used to build the structure of web pages.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Hyper Text Markup Language.** HTML is the standard language used to build the structure of web pages.
 
    - **Hyper Text** means text that contains links to other pages. You click a link and move to another document.
    - **Markup** means the content is marked with **tags**, like `<p>` or `<h1>`, that tell the browser what each part is: a heading, a paragraph, an image, and so on.
@@ -258,6 +298,8 @@ MCQ **practice questions** for **Web Technology** — with answers and explanati
    - HTML files are saved as `.html` or `.htm`.
    - HTML is a markup language, not a programming language.
 
+   </details>
+
 8. **Which of the following statements is not correct ?** *[nipu bhai mcq 753]*  
    (a) HTML is not screen precise formatting language.  
    (b) HTML does not specify a logic.  
@@ -265,7 +307,11 @@ MCQ **practice questions** for **Web Technology** — with answers and explanati
    (d) HTML is a programming language.
 
    answer: d — HTML is a programming language.  
-   explanation: **Correct answer: (d) HTML is a programming language.** This statement is not correct. HTML is a *markup* language, not a programming language.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) HTML is a programming language.** This statement is not correct. HTML is a *markup* language, not a programming language.
 
    A **programming language** (like C or Java) can make decisions and repeat work. It has variables, conditions (`if`) and loops (`for`, `while`). A **markup language** only describes content. It tells the browser "this is a heading" or "this is a list". HTML has no variables, no conditions and no loops, so it cannot express logic or calculate anything.
 
@@ -287,6 +333,8 @@ MCQ **practice questions** for **Web Technology** — with answers and explanati
 
    - **DOM** (Document Object Model) is the tree of page elements that JavaScript can change.
 
+   </details>
+
 9. **How can you open a link in a new browser window?** *[nipu bhai mcq 753]*  
    (a) \< a href = "url" target = "new">  
    (b) \<a href = "url" target= "_blank">  
@@ -294,7 +342,11 @@ MCQ **practice questions** for **Web Technology** — with answers and explanati
    (d) \<a href = "url" target ="open">
 
    answer: b — \<a href = "url" target= "_blank">  
-   explanation: **Correct answer: (b) `<a href="url" target="_blank">`.** The value `_blank` of the `target` attribute opens the link in a new browser window or tab.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) `<a href="url" target="_blank">`.** The value `_blank` of the `target` attribute opens the link in a new browser window or tab.
 
    The `target` attribute of the `<a>` tag tells the browser *where* to open the linked page. Its special values start with an underscore (`_`). `_blank` means "open in a new, empty window or tab". Modern browsers usually open a new tab.
 
@@ -320,6 +372,8 @@ MCQ **practice questions** for **Web Technology** — with answers and explanati
    | `_top` | Full body of the window, leaving all frames |
    | *framename* | A named frame or window |
 
+   </details>
+
 10. **What i s the correct HTML for adding a background color?** *[nipu bhai mcq 753]*  
    (a) \<background>yellow\<Background>  
    (b) \<body color = "yellow">  
@@ -327,7 +381,11 @@ MCQ **practice questions** for **Web Technology** — with answers and explanati
    (d) \<body bg ="yellow">
 
    answer: c — \<body bg color = "yellow">  
-   explanation: **Correct answer: (c).** The old HTML way to colour a page is the `bgcolor` attribute of the `<body>` tag: `<body bgcolor="yellow">`.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c).** The old HTML way to colour a page is the `bgcolor` attribute of the `<body>` tag: `<body bgcolor="yellow">`.
 
    Note: the option prints `bg color` with a space. The real attribute name is `bgcolor` written as one word. Option (c) is still the only option that uses this attribute.
 
@@ -362,6 +420,8 @@ MCQ **practice questions** for **Web Technology** — with answers and explanati
 
    - `bgcolor` also worked on `<table>`, `<tr>` and `<td>`.
 
+   </details>
+
 11. **The web standard allows programmers on many different computer platforms to dispersed format and display the information server. These programs are called** *[nipu bhai mcq 753]*  
    (a) Web Browsers  
    (b) HTML  
@@ -369,7 +429,11 @@ MCQ **practice questions** for **Web Technology** — with answers and explanati
    (d) None of these
 
    answer: a — Web Browsers  
-   explanation: **Correct answer: (a) Web Browsers.** A web browser is the program that fetches web pages from a server and formats and displays them on the user's computer.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Web Browsers.** A web browser is the program that fetches web pages from a server and formats and displays them on the user's computer.
 
    A **web browser** is client software for using the World Wide Web. Because the Web follows open standards (HTML, HTTP, URL), any browser on any platform, such as Windows, Linux, macOS or Android, can read the same page and show it correctly. The browser:
 
@@ -398,3 +462,5 @@ MCQ **practice questions** for **Web Technology** — with answers and explanati
    | Safari | Apple |
 
    - Browser = client side. Web server (Apache, Nginx, IIS) = server side.
+
+   </details>
