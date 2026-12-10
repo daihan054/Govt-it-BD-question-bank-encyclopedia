@@ -18,7 +18,11 @@ MCQ **practice questions** for **Programming Languages** — with answers and ex
    (d) none of them
 
    answer: c — both a and b  
-   explanation: **Correct answer: (c) both a and b.** Machine language and assembly language are both *low level languages*, because both are written for one particular processor and work very close to the hardware.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) both a and b.** Machine language and assembly language are both *low level languages*, because both are written for one particular processor and work very close to the hardware.
 
    A **low level language** is a language that is close to what the CPU understands. It gives little or no *abstraction* (hiding of hardware details).
 
@@ -46,6 +50,8 @@ MCQ **practice questions** for **Programming Languages** — with answers and ex
    - Machine language = **first generation (1GL)**, assembly = **second generation (2GL)**, high level = **third generation (3GL)**.
    - The only language a computer understands directly is machine language.
 
+   </details>
+
 2. **Which of the following is machine independence program?** *[nipu bhai mcq 718]*  
    (a) high level language  
    (b) low level language  
@@ -53,7 +59,11 @@ MCQ **practice questions** for **Programming Languages** — with answers and ex
    (d) machine language
 
    answer: a — high level language  
-   explanation: **Correct answer: (a) high level language.** A high level language program does not depend on one type of machine, so the same source code can run on different computers after it is translated for each one.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) high level language.** A high level language program does not depend on one type of machine, so the same source code can run on different computers after it is translated for each one.
 
    **Machine independence** (also called *portability*) means a program is not tied to one CPU or one hardware design. High level languages such as C, Java and Python use English-like statements (`if`, `while`, `print`). They do not name the CPU's registers or binary codes. A **compiler** or **interpreter** for each machine takes care of those hardware details. So you write the program once, and you only need a translator for the new machine. Small changes may sometimes be needed, but the program is largely portable.
 
@@ -70,6 +80,8 @@ MCQ **practice questions** for **Programming Languages** — with answers and ex
    - Java goes one step further: it compiles to *bytecode* that runs on any machine with a JVM — "write once, run anywhere".
    - Translators: assembler (assembly to machine code), compiler (whole program at once), interpreter (one line at a time).
 
+   </details>
+
 3. **FORTRAN is** *[nipu bhai mcq 713]*  
    (a) File Translation  
    (b) Format Translation  
@@ -77,7 +89,11 @@ MCQ **practice questions** for **Programming Languages** — with answers and ex
    (d) Floppy Translation
 
    answer: c — Formula Translation  
-   explanation: **Correct answer: (c) Formula Translation.** The name FORTRAN comes from **FORmula TRANslation**, because the language was made to turn mathematical formulas into computer programs.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Formula Translation.** The name FORTRAN comes from **FORmula TRANslation**, because the language was made to turn mathematical formulas into computer programs.
 
    FORTRAN was created at **IBM** by a team led by **John Backus**. Work began in 1954 and the first compiler came out in **1957**, for the IBM 704 computer. It is known as the **first widely used high level language**. Before it, scientists had to write programs in assembly language. FORTRAN let them write formulas in a form close to normal algebra, and its compiler turned them into fast machine code. It is still used today for scientific and engineering work, such as weather forecasting.
 
@@ -98,6 +114,8 @@ MCQ **practice questions** for **Programming Languages** — with answers and ex
 
    - John Backus also co-created **BNF (Backus-Naur Form)**, a notation for writing the grammar of a language.
 
+   </details>
+
 4. **Which of the following is not a programming language?** *[nipu bhai mcq 717]*  
    (a) basic  
    (b) FORTRAN  
@@ -105,7 +123,11 @@ MCQ **practice questions** for **Programming Languages** — with answers and ex
    (d) PASCAL
 
    answer: c — LASER  
-   explanation: **Correct answer: (c) LASER.** LASER is not a programming language. It is a short form of **Light Amplification by Stimulated Emission of Radiation**, a device that makes a narrow, strong beam of light.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) LASER.** LASER is not a programming language. It is a short form of **Light Amplification by Stimulated Emission of Radiation**, a device that makes a narrow, strong beam of light.
 
    A **programming language** is a set of words and rules used to write instructions for a computer. BASIC, FORTRAN and PASCAL all fit this definition. A laser is a piece of hardware technology. Computers use it inside **laser printers** and optical drives (CD/DVD), which is why it can sound "computer-like", but you cannot write a program in it.
 
@@ -121,6 +143,8 @@ MCQ **practice questions** for **Programming Languages** — with answers and ex
    - HTML is a *markup* language, not a programming language, because it only describes the structure of a web page.
    - Language creators often asked: FORTRAN – John Backus; C – Dennis Ritchie; C++ – Bjarne Stroustrup; Java – James Gosling; Pascal – Niklaus Wirth; Python – Guido van Rossum.
 
+   </details>
+
 5. **A complier is a translating program which** *[nipu bhai mcq 718]*  
    (a) translates instruction of a high language into machine language  
    (b) translates entire source program into machine language program  
@@ -128,7 +152,11 @@ MCQ **practice questions** for **Programming Languages** — with answers and ex
    (d) all of them
 
    answer: d — all of them  
-   explanation: **Correct answer: (d) all of them.** A compiler translates a high level program into machine language, it translates the whole program in one go, and once that is done the compiler is not needed to run the program — so all three statements are true.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) all of them.** A compiler translates a high level program into machine language, it translates the whole program in one go, and once that is done the compiler is not needed to run the program — so all three statements are true.
 
    A **compiler** is a *language translator*: a program that changes code from one language to another. It reads the full **source code** (the program you wrote in a high level language such as C) and produces **object code** (the same program in machine language). This output is saved as a file, for example an `.exe` file. You can run that file many times without translating it again, so the compiler plays no part while the program runs.
 
@@ -154,6 +182,8 @@ MCQ **practice questions** for **Programming Languages** — with answers and ex
 
    - A compiler needs more memory (it stores object code); an interpreter is easier for debugging.
 
+   </details>
+
 6. **Which is the limitation of high level language?** *[nipu bhai mcq 719]*  
    (a) lower efficiency  
    (b) machine dependence  
@@ -161,7 +191,11 @@ MCQ **practice questions** for **Programming Languages** — with answers and ex
    (d) none of them
 
    answer: a — lower efficiency  
-   explanation: **Correct answer: (a) lower efficiency.** A high level language program usually runs slower and uses more memory than the same program written in a low level language, so lower efficiency is its main limitation.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) lower efficiency.** A high level language program usually runs slower and uses more memory than the same program written in a low level language, so lower efficiency is its main limitation.
 
    A **high level language** (C, Java, Python) is easy for people to read and write. But the computer cannot run it directly. It must first be changed into machine code by a **compiler** or an **interpreter**. The machine code that a translator produces is usually not as tight as code a skilled programmer writes by hand in assembly. The language also hides the hardware, so the programmer has less direct control over the CPU and memory. The result: a bit slower execution and more memory use. That is what "lower efficiency" means.
 
@@ -180,3 +214,5 @@ MCQ **practice questions** for **Programming Languages** — with answers and ex
 
    - High level code is called *problem oriented*; low level code is called *machine oriented*.
    - System software like device drivers and boot code often uses assembly when speed and control matter most.
+
+   </details>
