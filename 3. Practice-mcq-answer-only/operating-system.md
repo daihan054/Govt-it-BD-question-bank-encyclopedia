@@ -23,7 +23,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Thread
 
    answer: b — Program  
-   explanation: **Correct answer: (b) Program.** A program is a *passive* (static) entity: just a file of instructions stored on disk. It does nothing until it is loaded and run.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Program.** A program is a *passive* (static) entity: just a file of instructions stored on disk. It does nothing until it is loaded and run.
 
    When the OS loads a program into memory and starts running it, the running copy is called a **process**. A process is an *active* (dynamic) entity: it has a program counter, CPU registers, a stack, a heap and a state (ready, running, waiting) that keeps changing. One program can give many processes; for example, opening the same browser twice creates two processes from one program file.
 
@@ -43,6 +47,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - A process in memory has four parts: **text (code), data, heap, stack**.
    - Every process is described by a **Process Control Block (PCB)**.
 
+   </details>
+
 2. **If a time quantum used in round-robin preemptive CPU scheduling is allowed to grow too large, the algorithm degenerates to:** *[nipu bhai mcq clouditorg exam]*  
    (a) Shortest-Job-First (SJF)  
    (b) Shortest-Time-Remaining (STR)  
@@ -50,7 +56,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) First-Come-First-Served (FCFS)
 
    answer: d — First-Come-First-Served (FCFS)  
-   explanation: **Correct answer: (d) First-Come-First-Served (FCFS).** If the time quantum is larger than every CPU burst, no process is ever preempted, so processes simply run to completion in arrival order. That is exactly FCFS.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) First-Come-First-Served (FCFS).** If the time quantum is larger than every CPU burst, no process is ever preempted, so processes simply run to completion in arrival order. That is exactly FCFS.
 
    **Round Robin (RR)** gives each process in the ready queue a fixed slice of CPU time called the *time quantum*. When the quantum ends, the process is moved to the back of the queue. If the quantum is huge, every process finishes its whole burst inside its first slice. The timer never interrupts anyone, and the queue order (arrival order) decides who runs next. So RR "degenerates" into FCFS.
 
@@ -70,6 +80,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - RR has **no starvation**; every process gets a turn.
    - RR gives good **response time** but often higher average turnaround time than SJF.
 
+   </details>
+
 3. **A process that has all the resources it needs and is waiting only to be assigned the CPU is in which state?** *[nipu bhai mcq clouditorg exam]*  
    (a) New  
    (b) Waiting  
@@ -77,7 +89,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Ready
 
    answer: d — Ready  
-   explanation: **Correct answer: (d) Ready.** A ready process is loaded in main memory and has every resource it needs. The only thing missing is the CPU, so it waits in the *ready queue* for the scheduler to pick it.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Ready.** A ready process is loaded in main memory and has every resource it needs. The only thing missing is the CPU, so it waits in the *ready queue* for the scheduler to pick it.
 
    A process moves through several **states** during its life. Look at the five-state model below. *Admit* takes a new process to Ready. *Dispatch* gives it the CPU (Running). A *time-out* sends it back to Ready. If it must wait for an event such as I/O, it goes to Blocked (Waiting), and when the event happens it returns to Ready, not straight to Running.
 
@@ -95,6 +111,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Waiting → Ready happens when **I/O completes**.
    - Extra states in the seven-state model: **Suspended Ready** and **Suspended Blocked** (process swapped out to disk).
 
+   </details>
+
 4. **A running process moves to the Waiting state when it:** *[nipu bhai mcq clouditorg exam]*  
    (a) Requests an I/O operation or waits for an event  
    (b) Is admitted into the system  
@@ -102,7 +120,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Finishes its execution
 
    answer: a — Requests an I/O operation or waits for an event  
-   explanation: **Correct answer: (a) Requests an I/O operation or waits for an event.** A running process that cannot continue until something outside the CPU happens (disk read, keyboard input, a signal) gives up the CPU and goes to the Waiting (Blocked) state.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Requests an I/O operation or waits for an event.** A running process that cannot continue until something outside the CPU happens (disk read, keyboard input, a signal) gives up the CPU and goes to the Waiting (Blocked) state.
 
    Keeping the CPU idle while one process waits for a slow device would waste time. So the OS moves the waiting process to the **Waiting state** and puts it on a *device queue*. The scheduler then gives the CPU to another ready process. When the I/O finishes, the waiting process goes back to **Ready**, not straight to Running.
 
@@ -123,6 +145,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - A Waiting process can **never** go directly to Running.
 
+   </details>
+
 5. **Information such as process ID, process state, priority and program counter is stored in the:** *[nipu bhai mcq clouditorg exam]*  
    (a) Page table  
    (b) File Allocation Table  
@@ -130,7 +154,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Frame table
 
    answer: c — Process Control Block (PCB)  
-   explanation: **Correct answer: (c) Process Control Block (PCB).** The OS keeps one PCB for every process, and that PCB stores everything the OS needs to manage the process: its ID, state, priority, program counter and more.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Process Control Block (PCB).** The OS keeps one PCB for every process, and that PCB stores everything the OS needs to manage the process: its ID, state, priority, program counter and more.
 
    A **PCB** (also called a *Task Control Block*) is a data structure inside the kernel. When the CPU switches from one process to another, the OS saves the old process's registers and program counter into its PCB and loads the new process's values from its PCB. All PCBs are linked from the **process table**, which is indexed by process ID (PID).
 
@@ -151,6 +179,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - **Accounting info** – CPU time used, time limits
    - **I/O status info** – list of open files and devices
 
+   </details>
+
 6. **Which statement is TRUE when comparing threads with processes?** *[nipu bhai mcq clouditorg exam]*  
    (a) Threads take more time to create than processes  
    (b) Threads of the same process share code, data and files  
@@ -158,7 +188,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Threads are heavyweight while processes are lightweight
 
    answer: b — Threads of the same process share code, data and files  
-   explanation: **Correct answer: (b) Threads of the same process share code, data and files.** All threads of a process live in the same address space, so they share its code section, data section and open files. Each thread keeps only its own registers, program counter and stack.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Threads of the same process share code, data and files.** All threads of a process live in the same address space, so they share its code section, data section and open files. Each thread keeps only its own registers, program counter and stack.
 
    A **thread** is the smallest unit of execution inside a process. It is called a *lightweight process* because creating one does not need a new address space. Since threads share memory, they talk to each other easily, and switching between them is cheap; the OS does not need to change memory maps.
 
@@ -182,6 +216,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - **User-level threads** are managed by a library; **kernel-level threads** are managed by the OS.
 
+   </details>
+
 7. **In UNIX, a child process that has terminated but whose exit status has not yet been read by its parent is called a(n):** *[nipu bhai mcq clouditorg exam]*  
    (a) Orphan process  
    (b) Daemon process  
@@ -189,7 +225,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Sleeping process
 
    answer: c — Zombie process  
-   explanation: **Correct answer: (c) Zombie process.** A zombie (also called a *defunct* process) has finished running, but its entry still sits in the process table because the parent has not yet read its exit status.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Zombie process.** A zombie (also called a *defunct* process) has finished running, but its entry still sits in the process table because the parent has not yet read its exit status.
 
    In UNIX, when a child process ends, the kernel frees its memory but keeps a small entry in the process table holding the child's exit status. The parent reads that status by calling `wait()` or `waitpid()`. Only then is the entry removed. Until that moment the child is a *zombie*: dead, but not yet fully gone. Too many zombies can fill the process table, so the system cannot create new processes.
 
@@ -208,6 +248,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - `fork()` creates a child; `exit()` ends it; `wait()` reaps it.
    - A zombie cannot be killed with `kill -9`; you must make the parent call `wait()` or end the parent.
 
+   </details>
+
 8. **After the short-term scheduler selects a process, which module actually gives that process control of the CPU?** *[nipu bhai mcq clouditorg exam]*  
    (a) Dispatcher  
    (b) Loader  
@@ -215,7 +257,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Linker
 
    answer: a — Dispatcher  
-   explanation: **Correct answer: (a) Dispatcher.** The short-term scheduler only *chooses* the next process. The dispatcher is the module that actually *gives* that process the CPU.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Dispatcher.** The short-term scheduler only *chooses* the next process. The dispatcher is the module that actually *gives* that process the CPU.
 
    The **dispatcher** does three jobs: it performs the **context switch** (saves the old process's state and loads the new one), it switches the CPU to **user mode**, and it **jumps** to the correct place in the new program so it continues where it stopped. Because it runs on every process switch, it must be very fast. The time it takes to stop one process and start another is called **dispatch latency**.
 
@@ -233,6 +279,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - Scheduler = **decision maker**; dispatcher = **action taker**.
 
+   </details>
+
 9. **Which scheduling criterion is defined as the number of processes completed per unit time?** *[nipu bhai mcq clouditorg exam]*  
    (a) Turnaround time  
    (b) Response time  
@@ -240,7 +288,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Waiting time
 
    answer: c — Throughput  
-   explanation: **Correct answer: (c) Throughput.** Throughput is the number of processes that finish their work in one unit of time, for example 10 processes per second.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Throughput.** Throughput is the number of processes that finish their work in one unit of time, for example 10 processes per second.
 
    CPU-scheduling algorithms are compared using a few standard measures called *scheduling criteria*. Throughput is a system-wide measure: it tells how much work the whole system gets done. The other common criteria are measured for each process. A good scheduler tries to **maximise** CPU utilisation and throughput and **minimise** turnaround, waiting and response time.
 
@@ -261,6 +313,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - **SJF** gives the minimum average waiting time.
    - **Round Robin** gives good response time for interactive users.
 
+   </details>
+
 10. **If the time quantum of round-robin scheduling becomes very large, the algorithm degenerates into** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) First-Come-First-Served (FCFS)  
    (b) Priority scheduling  
@@ -268,7 +322,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Shortest Time Remaining
 
    answer: a — First-Come-First-Served (FCFS)  
-   explanation: **Correct answer: (a) First-Come-First-Served (FCFS).** When the time quantum is larger than every CPU burst, no process is ever interrupted, so each one runs to completion in the order it arrived. That is FCFS.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) First-Come-First-Served (FCFS).** When the time quantum is larger than every CPU burst, no process is ever interrupted, so each one runs to completion in the order it arrived. That is FCFS.
 
    In **Round Robin (RR)**, every ready process gets the CPU for a fixed *time quantum*, then goes to the back of the ready queue. The quantum is what makes RR preemptive. If the quantum becomes very large, the timer never fires before a process finishes. The only thing that decides the order is the queue order, which is arrival order. So RR behaves exactly like FCFS.
 
@@ -286,6 +344,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    | Priority | Either | Yes (fixed by *aging*) | Smaller number often = higher priority |
    | Round Robin | Yes | No | Time quantum; large quantum → FCFS |
 
+   </details>
+
 11. **Four processes arrive at time 0 with CPU bursts 6, 8, 7 and 3. The average waiting time under SJF is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
    (a) 7  
    (b) 6  
@@ -293,7 +353,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) 8
 
    answer: a — 7  
-   explanation: **Correct answer: (a) 7.** SJF runs the shortest burst first, so the order is 3, 6, 7, 8. The waiting times are 0, 3, 9, 16 and their average is 28 / 4 = 7.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 7.** SJF runs the shortest burst first, so the order is 3, 6, 7, 8. The waiting times are 0, 3, 9, 16 and their average is 28 / 4 = 7.
 
    **Shortest Job First (SJF)** always picks the ready process with the smallest CPU burst. All four processes arrive at time 0, so we simply sort the bursts.
 
@@ -317,6 +381,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - SJF is **optimal**: it gives the **minimum average waiting time** for a given set of processes.
    - SJF can cause **starvation** of long jobs, and the real burst length is hard to know in advance (it is predicted with *exponential averaging*).
 
+   </details>
+
 12. **What is turn around time (rounding to the nearest hundredth) for process 'B'?** *[nipu bhai mcq 557]*  
    (a) 7  
    (b) 11  
@@ -324,7 +390,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) None of the above
 
    answer: b — 11  
-   explanation: **Correct answer: (b) 11.** Process B finishes at 12.0001 and arrived at 1.0001, so its turnaround time is 12.0001 − 1.0001 = 11.00.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 11.** Process B finishes at 12.0001 and arrived at 1.0001, so its turnaround time is 12.0001 − 1.0001 = 11.00.
 
    The table for this question is not printed in the entry. It comes from a well-known quiz set that uses this process table with **preemptive priority scheduling**, where a **larger** priority number means a **higher** priority:
 
@@ -354,6 +424,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Waiting time = Turnaround time − Burst time (B: 11 − 3 = 8).
    - Priority scheduling can cause **starvation**; the fix is **aging** (slowly raising the priority of waiting processes).
 
+   </details>
+
 13. **What is the average turn around time (rounding to the nearest hundredth)** *[nipu bhai mcq 557]*  
    (a) 9  
    (b) 9.50  
@@ -361,7 +433,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) None of the above
 
    answer: a — 9  
-   explanation: **Correct answer: (a) 9.** The four turnaround times are 15, 11, 3 and 7. They add up to 36, and 36 / 4 = 9.00.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 9.** The four turnaround times are 15, 11, 3 and 7. They add up to 36, and 36 / 4 = 9.00.
 
    This question uses the same process table as the previous one (it is not printed in the entry): A (arrival 0.0000, burst 4, priority 3), B (1.0001, 3, 4), C (2.0001, 3, 6), D (3.0001, 5, 5), scheduled by **preemptive priority** where a larger number means higher priority.
 
@@ -385,6 +461,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Average waiting time = average TAT − average burst. Here: 9 − 15/4 = 9 − 3.75 = 5.25.
    - The odd arrival times like 1.0001 are used only so that no two events happen at exactly the same moment, which removes tie-breaking doubts.
 
+   </details>
+
 14. **Mutual exclusion problem occurs** *[nipu bhai mcq 561]*  
    (a) Between two disjoint processes that do not interact.  
    (b) Among processes that share resources.  
@@ -392,7 +470,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) None of the above
 
    answer: b — Among processes that share resources.  
-   explanation: **Correct answer: (b) Among processes that share resources.** Mutual exclusion is needed only when two or more processes use the same resource (shared data, a printer, a file) and could otherwise use it at the same time and corrupt it.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Among processes that share resources.** Mutual exclusion is needed only when two or more processes use the same resource (shared data, a printer, a file) and could otherwise use it at the same time and corrupt it.
 
    **Mutual exclusion** means that when one process is inside its *critical section* (the part of code that touches the shared resource), no other process may enter its own critical section for that resource. Without this rule, a **race condition** can happen: the final result depends on the exact order in which the processes run. For example, two processes both adding 1 to a shared counter can lose one update.
 
@@ -407,6 +489,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Tools: **semaphores**, **mutex locks**, **monitors**, Peterson's solution, `test-and-set` instruction.
    - Mutual exclusion is also one of the **four Coffman conditions for deadlock** (with hold-and-wait, no preemption, circular wait).
 
+   </details>
+
 15. **The main function of shared memory is to** *[nipu bhai mcq 572]*  
    (a) Use primary memory efficiently  
    (b) Do intra process communication  
@@ -414,7 +498,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) None of these
 
    answer: c — Do inter process communication  
-   explanation: **Correct answer: (c) Do inter process communication.** Shared memory is a block of memory that two or more processes can all read and write, so they can pass data to each other through it.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Do inter process communication.** Shared memory is a block of memory that two or more processes can all read and write, so they can pass data to each other through it.
 
    Normally the OS keeps every process in its own address space, so one process cannot touch another's memory. **Inter-process communication (IPC)** is the set of methods that lets separate processes exchange data. With **shared memory**, the processes ask the OS to map one common region into all their address spaces. After that, writing to the region is ordinary memory access with no system call, so it is the **fastest** IPC method. The processes must still synchronise (for example with semaphores) so they do not write at the same time.
 
@@ -432,6 +520,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Other IPC methods: **pipes**, named pipes (FIFOs), **message queues**, **sockets**, **signals**.
    - Message passing is easier for distributed systems; shared memory needs synchronisation by the programmer.
 
+   </details>
+
 16. **CPU-bound process spends more time in:** *[nipu bhai mcq 586]*  
    (a) I/O  
    (b) Memory  
@@ -439,7 +529,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Disk
 
    answer: c — CPU  
-   explanation: **Correct answer: (c) CPU.** A CPU-bound process spends most of its time doing calculations, so it uses long CPU bursts and asks for I/O only rarely.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) CPU.** A CPU-bound process spends most of its time doing calculations, so it uses long CPU bursts and asks for I/O only rarely.
 
    Every process alternates between **CPU bursts** (computing) and **I/O bursts** (waiting for a device). A **CPU-bound** process, such as a video encoder or a scientific simulation, has a few long CPU bursts. An **I/O-bound** process, such as a text editor or a web server, has many short CPU bursts and spends most of its time waiting for I/O. The long-term scheduler should admit a good *mix* of both kinds so that the CPU and the devices both stay busy.
 
@@ -458,6 +552,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - If all are CPU-bound, device queues are empty and devices sit idle.
    - FCFS with one CPU-bound job and many I/O-bound jobs causes the **convoy effect**.
 
+   </details>
+
 17. **The bounded buffer problem is also known as ________** *[nipu bhai mcq 589]*  
    (a) Readers–Writers problem  
    (b) Dining–Philosophers problem  
@@ -465,7 +561,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) None of the mentioned
 
    answer: c — Producer–Consumer problem  
-   explanation: **Correct answer: (c) Producer–Consumer problem.** The bounded buffer problem and the producer–consumer problem are the same classic synchronisation problem.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Producer–Consumer problem.** The bounded buffer problem and the producer–consumer problem are the same classic synchronisation problem.
 
    In this problem, a **producer** process puts items into a shared buffer and a **consumer** process takes them out. The buffer is *bounded*: it has a fixed number of slots, say n. So the producer must wait when the buffer is full, and the consumer must wait when it is empty. Both must also avoid changing the buffer at the same moment. The standard solution uses three **semaphores** (integer variables changed only by `wait()` and `signal()`):
 
@@ -487,6 +587,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    | Dining Philosophers | Many processes needing several shared resources; deadlock |
    | Sleeping Barber | Waiting room with limited chairs |
 
+   </details>
+
 18. **Which of the following system calls does not return control to the calling point, on termination?** *[nipu bhai mcq 590]*  
    (a) fork  
    (b) exec  
@@ -494,7 +596,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) longjmp
 
    answer: b — exec  
-   explanation: **Correct answer: (b) exec.** A successful `exec` replaces the calling process's whole memory image (code, data, stack) with a new program, so there is no old code left to return to.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) exec.** A successful `exec` replaces the calling process's whole memory image (code, data, stack) with a new program, so there is no old code left to return to.
 
    The `exec` family (`execl`, `execv`, `execvp` and others) loads a new program into the *current* process. The PID stays the same, but everything else is replaced and the new program starts from its `main()`. Therefore the lines written after a successful `exec` call never run. `exec` returns only if it **fails** (for example, the file does not exist), and then it returns −1.
 
@@ -518,6 +624,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - The usual way to run a new program in UNIX is **fork + exec**.
 
+   </details>
+
 19. **Concurrent processes are processes that** *[nipu bhai mcq 545], [nipu bhai mcq 590]*  
    (a) Do not overlap in time  
    (b) Overlap in time  
@@ -525,7 +633,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) None of the above
 
    answer: b — Overlap in time  
-   explanation: **Correct answer: (b) Overlap in time.** Two processes are *concurrent* when their lifetimes overlap: one starts before the other has finished, even if they never run at the very same instant.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Overlap in time.** Two processes are *concurrent* when their lifetimes overlap: one starts before the other has finished, even if they never run at the very same instant.
 
    On a single CPU, the OS runs one process for a short time, then switches to another, then back. Each process is "in progress" during the same time period, so they **overlap in time**, but at any single instant only one is actually executing. This is called **interleaving**. On a multiprocessor, concurrent processes may also run at exactly the same time; that special case is called **parallelism**. So concurrency is about overlapping lifetimes, not necessarily simultaneous execution.
 
@@ -544,6 +656,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Concurrent processes that share data need **synchronisation** to avoid race conditions.
    - *Multiprogramming* gives concurrency on one CPU by keeping several jobs in memory.
 
+   </details>
+
 20. **Context switching involves:** *[nipu bhai mcq 585]*  
    (a) Changing files  
    (b) Kernel to user switch  
@@ -551,7 +665,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Ending processes
 
    answer: c — Saving/restoring CPU state  
-   explanation: **Correct answer: (c) Saving/restoring CPU state.** A context switch saves the CPU state (registers, program counter and so on) of the running process into its PCB, then loads the saved state of the next process from that process's PCB.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Saving/restoring CPU state.** A context switch saves the CPU state (registers, program counter and so on) of the running process into its PCB, then loads the saved state of the next process from that process's PCB.
 
    The **context** of a process is everything the CPU needs to continue it later: the program counter, CPU registers, stack pointer and memory-management information. When an interrupt or system call makes the OS switch processes, it stores P0's context in PCB0 and reloads P1's context from PCB1. Later the reverse happens, and P0 continues exactly where it stopped. During the switch the CPU does no useful user work, so context switching is pure **overhead**.
 
@@ -568,6 +686,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - The **dispatcher** performs the context switch.
    - Triggers: timer interrupt (quantum over), I/O request, I/O completion interrupt, higher-priority process arriving, system call.
 
+   </details>
+
 21. **Which causes context switching?** *[nipu bhai mcq 586]*  
    (a) File creation  
    (b) I/O completion  
@@ -575,7 +695,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) All of the above
 
    answer: d — All of the above  
-   explanation: **Correct answer: (d) All of the above.** Any event that hands control to the OS and changes who should run can lead to a context switch, and all three listed events can do that.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of the above.** Any event that hands control to the OS and changes who should run can lead to a context switch, and all three listed events can do that.
 
    A **context switch** happens when the OS stops one process and starts another. The OS gets the chance to switch whenever it regains control through an interrupt or a system call:
 
@@ -590,6 +714,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - A **mode switch** (user ↔ kernel) is not the same as a context switch; it can happen without changing the running process.
    - Context switch time is pure overhead.
 
+   </details>
+
 22. **I/O-bound process spends more time in:** *[nipu bhai mcq 586]*  
    (a) CPU  
    (b) I/O  
@@ -597,7 +723,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Cache
 
    answer: b — I/O  
-   explanation: **Correct answer: (b) I/O.** An I/O-bound process spends most of its life waiting for input/output devices such as disks, keyboards or networks, and uses the CPU only in short bursts.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) I/O.** An I/O-bound process spends most of its life waiting for input/output devices such as disks, keyboards or networks, and uses the CPU only in short bursts.
 
    Every process alternates between **CPU bursts** (computing) and **I/O bursts** (waiting for a device). An **I/O-bound** process has many short CPU bursts with long I/O waits between them. Examples are a text editor that waits for keystrokes, or a program that copies files. Because it uses the CPU for only a moment each time, giving it the CPU quickly makes the system feel responsive.
 
@@ -615,6 +745,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - The **long-term scheduler** tries to admit a balanced mix of both types.
    - I/O-bound processes spend most time in the **waiting (blocked)** state and in **device queues**.
 
+   </details>
+
 23. **Suppose that a process is in 'BLOCKED' state waiting for some I/O service. When the service is completed, it goes to the** *[nipu bhai mcq 545]*  
    (a) RUNNING state  
    (b) READY state  
@@ -622,7 +754,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) TERMINATED state
 
    answer: b — READY state  
-   explanation: **Correct answer: (b) READY state.** When the I/O a blocked process was waiting for is finished, the process becomes able to run again, so it moves to the Ready state and joins the ready queue. It does not go straight to Running.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) READY state.** When the I/O a blocked process was waiting for is finished, the process becomes able to run again, so it moves to the Ready state and joins the ready queue. It does not go straight to Running.
 
    A **blocked** (waiting) process cannot use the CPU until its event happens. When the device finishes, it sends an *interrupt*. The OS then marks the process as ready and puts it in the **ready queue**. The CPU may be busy with another process, so the blocked process must wait its turn like every other ready process. The scheduler later dispatches it to Running.
 
@@ -642,6 +778,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - There is **no** Blocked → Running transition in any standard state model.
 
+   </details>
+
 24. **The processes that are residing in main memory and are ready and waiting to execute are kept on a list called ________** *[nipu bhai mcq 584]*  
    (a) job queue  
    (b) ready queue  
@@ -649,7 +787,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) process queue
 
    answer: b — ready queue  
-   explanation: **Correct answer: (b) ready queue.** The ready queue holds all processes that are in main memory, ready to run, and only waiting for the CPU.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) ready queue.** The ready queue holds all processes that are in main memory, ready to run, and only waiting for the CPU.
 
    The OS keeps processes on several **scheduling queues**. The short-term (CPU) scheduler always picks the next process from the **ready queue** and gives it the CPU. The ready queue is usually a linked list of PCBs: a header points to the first and last PCB, and each PCB points to the next one.
 
@@ -672,6 +814,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - The **long-term scheduler** moves jobs from the job pool on disk into memory (into the ready queue).
    - A process moves among these queues many times in its life (shown in a *queueing diagram*).
 
+   </details>
+
 25. **Ready queue contains:** *[nipu bhai mcq 585]*  
    (a) Blocked processes  
    (b) Terminated processes  
@@ -679,7 +823,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Ready-to-run processes
 
    answer: d — Ready-to-run processes  
-   explanation: **Correct answer: (d) Ready-to-run processes.** The ready queue holds processes that are in main memory and have everything they need except the CPU.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Ready-to-run processes.** The ready queue holds processes that are in main memory and have everything they need except the CPU.
 
    When a process is admitted, or when its I/O finishes, or when its time slice ends, the OS puts its PCB into the **ready queue**. The CPU scheduler picks one process from this queue each time the CPU becomes free. Processes waiting for something else, such as a disk read, are not in the ready queue; they sit in a device queue instead.
 
@@ -694,6 +842,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - The ready queue is usually stored as a **linked list of PCBs**.
    - The number of processes in the ready queue is not limited by the number of CPUs; it depends on memory and queue size.
 
+   </details>
+
 26. **Bounded capacity and Unbounded capacity queues are referred to as ________** *[nipu bhai mcq 590]*  
    (a) Programmed buffering  
    (b) Automatic buffering  
@@ -701,7 +851,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) No buffering
 
    answer: b — Automatic buffering  
-   explanation: **Correct answer: (b) Automatic buffering.** In message passing, a link with a bounded or unbounded queue stores messages for the receiver automatically, so these two cases are called *automatic buffering*. The zero-capacity case is called *no buffering*.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Automatic buffering.** In message passing, a link with a bounded or unbounded queue stores messages for the receiver automatically, so these two cases are called *automatic buffering*. The zero-capacity case is called *no buffering*.
 
    In **message passing**, processes talk by `send()` and `receive()`. Messages that are sent but not yet received wait in a temporary queue attached to the link. Standard textbooks (Silberschatz) describe three ways to build that queue:
 
@@ -725,6 +879,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - Message passing can also be **blocking (synchronous)** or **non-blocking (asynchronous)** for both send and receive.
 
+   </details>
+
 27. **If a system contains n processors and n processes then what will be maximum and minimum processes in running state respectively.** *[nipu bhai mcq 554]*  
    (a) n, n  
    (b) n, 0  
@@ -732,7 +888,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) n², n²
 
    answer: b — n, 0  
-   explanation: **Correct answer: (b) n, 0.** Each processor can run only one process at a time, so at most n processes can be running. At the other extreme, all n processes could be ready or blocked at the same moment, so the minimum is 0.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) n, 0.** Each processor can run only one process at a time, so at most n processes can be running. At the other extreme, all n processes could be ready or blocked at the same moment, so the minimum is 0.
 
    A process is in the **Running** state only while a CPU is actually executing its instructions. One CPU executes one process at a time. With n processors and n processes:
 
@@ -754,6 +914,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - On a **single CPU**, at most **one** process can be running at any instant.
    - The number of ready or blocked processes does **not** depend on the number of CPUs.
 
+   </details>
+
 28. **PCB stands for:** *[nipu bhai mcq 584]*  
    (a) Process Control Block  
    (b) Program Control Block  
@@ -761,7 +923,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Printed Circuit Board
 
    answer: a — Process Control Block  
-   explanation: **Correct answer: (a) Process Control Block.** PCB stands for Process Control Block, the kernel data structure that stores all the information the OS needs about one process.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Process Control Block.** PCB stands for Process Control Block, the kernel data structure that stores all the information the OS needs about one process.
 
    The OS creates a PCB when a process is created and deletes it when the process ends. The PCB is how the OS "knows" a process. During a **context switch**, the CPU state of the old process is saved into its PCB and the state of the new process is loaded from its PCB. All PCBs are reachable from the **process table**, and scheduling queues (ready queue, device queues) are lists of PCBs.
 
@@ -778,6 +944,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Other names: **Task Control Block (TCB)** or **process descriptor**. In Linux it is `struct task_struct`.
    - For threads, each thread has a **Thread Control Block** holding its own registers, PC and stack pointer.
 
+   </details>
+
 29. **A process is:** *[nipu bhai mcq 584]*  
    (a) An instance of a program in execution  
    (b) A set of instructions stored on disk  
@@ -785,7 +953,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) A type of computer virus
 
    answer: a — An instance of a program in execution  
-   explanation: **Correct answer: (a) An instance of a program in execution.** A process is a program that has been loaded into memory and is being run, together with its current activity.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) An instance of a program in execution.** A process is a program that has been loaded into memory and is being run, together with its current activity.
 
    A **program** is just a file of instructions on disk; it is passive. When it starts running, the OS creates a **process**, which is active. A process includes the program code plus its current activity: the **program counter** (next instruction), **CPU registers**, and its own memory, which is divided into **text** (code), **data** (global variables), **heap** (dynamically allocated memory) and **stack** (function calls and local variables). The OS tracks each process with a Process Control Block (PCB).
 
@@ -805,6 +977,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - One program can create **many processes** (e.g. two browser windows).
    - Process states: **New, Ready, Running, Waiting, Terminated**.
 
+   </details>
+
 30. **Match List-I with List-II select the correct answer using the codes given below the lists:** *[nipu bhai mcq 578]*  
    | List-I | List-II |
    |---|---|
@@ -820,7 +994,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    | (d) | 2 | 1 | 4 | 3 |
 
    answer: c — 2 4 1 3  
-   explanation: **Correct answer: (c) A-2, B-4, C-1, D-3.** Disk scheduling uses SCAN, batch processing uses FIFO, time sharing uses Round Robin, and interrupt processing follows LIFO. This is GATE CS 1997, and the accepted answer is (c).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) A-2, B-4, C-1, D-3.** Disk scheduling uses SCAN, batch processing uses FIFO, time sharing uses Round Robin, and interrupt processing follows LIFO. This is GATE CS 1997, and the accepted answer is (c).
 
    Matching each item:
 
@@ -844,6 +1022,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    | C-SCAN | Sweep one way, jump back to start |
    | LOOK / C-LOOK | Like SCAN / C-SCAN but turn at the last request |
 
+   </details>
+
 31. **Processes can communicate with each other using ____ and ____.** *[nipu bhai mcq 580]*  
    (a) Shared Memory and Message Passing  
    (b) Shared Memory and Data controller  
@@ -851,7 +1031,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Devices drivers and other peripherals
 
    answer: a — Shared Memory and Message Passing  
-   explanation: **Correct answer: (a) Shared Memory and Message Passing.** These are the two basic models of *inter-process communication (IPC)*, the ways separate processes exchange data.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Shared Memory and Message Passing.** These are the two basic models of *inter-process communication (IPC)*, the ways separate processes exchange data.
 
    Every process normally has its own private memory, so one process cannot simply read another's variables. The OS gives two ways around this:
 
@@ -882,6 +1066,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Message passing is implemented with **pipes, message queues and sockets**.
    - Processes that share data are called *cooperating processes*; independent processes do not need IPC.
 
+   </details>
+
 32. **In preemptive scheduling:** *[nipu bhai mcq 585]*  
    (a) CPU is never taken  
    (b) Jobs run till completion  
@@ -889,7 +1075,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) None
 
    answer: c — CPU can be taken any time  
-   explanation: **Correct answer: (c) CPU can be taken any time.** In *preemptive scheduling* the operating system can take the CPU away from a running process before it finishes.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) CPU can be taken any time.** In *preemptive scheduling* the operating system can take the CPU away from a running process before it finishes.
 
    The *scheduler* is the part of the OS that decides which process uses the CPU. In preemptive scheduling, the scheduler can interrupt the running process when, for example, its time slice ends or a more important (higher-priority) or shorter process arrives. The interrupted process is not killed; it goes back to the **ready queue** and continues later from where it stopped. This keeps the system responsive, because no single process can hold the CPU for too long.
 
@@ -914,6 +1104,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Preemption causes more **context switches** (saving one process's state and loading another's), which adds overhead.
    - Time-sharing and real-time systems need preemptive scheduling.
 
+   </details>
+
 33. **Thread is:** *[nipu bhai mcq 585]*  
    (a) Process  
    (b) Lightweight process  
@@ -921,7 +1113,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Interrupt
 
    answer: b — Lightweight process  
-   explanation: **Correct answer: (b) Lightweight process.** A *thread* is the smallest unit of execution inside a process, and it is called a lightweight process because it needs far fewer resources than a full process.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Lightweight process.** A *thread* is the smallest unit of execution inside a process, and it is called a lightweight process because it needs far fewer resources than a full process.
 
    A *process* is a program in execution with its own memory, open files and other resources. A thread lives inside a process. All threads of one process **share** the code, the data (global variables) and open files. Each thread keeps only a few private things: its own **program counter** (the next instruction), its **registers** and its **stack**. Because so little is private, creating a thread or switching between threads is much cheaper than doing the same with processes. That is why it is "light".
 
@@ -939,6 +1135,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Thread context switch is faster than process context switch.
    - Using many threads in one process is called **multithreading**.
 
+   </details>
+
 34. **Consider three CPU-intensive processes which required 10, 20 and 30 time units and arrives at times 0, 2 and 6 respectively. How many context switches are needed if the operating system implements a shortest remaining time first scheduling algorithm? Do not count the context switch at time 0 and at the end.** *[nipu bhai mcq 558]*  
    (a) 1  
    (b) 2  
@@ -946,7 +1144,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) 4
 
    answer: b — 2  
-   explanation: **Correct answer: (b) 2.** Under Shortest Remaining Time First, P1 is never preempted, so the CPU switches only twice: P1 to P2, and P2 to P3.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 2.** Under Shortest Remaining Time First, P1 is never preempted, so the CPU switches only twice: P1 to P2, and P2 to P3.
 
    *Shortest Remaining Time First (SRTF)* is the preemptive form of SJF. Whenever a new process arrives, the scheduler compares the remaining time of the running process with the burst time of the new one and runs whichever is smaller. A *context switch* means saving the state of one process and loading another onto the CPU.
 
@@ -975,6 +1177,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - SRTF gives the **minimum average waiting time** but can **starve** long processes.
    - This is a GATE CS 2011 question; read carefully whether the first and last switches are counted.
 
+   </details>
+
 35. **What is a medium-term scheduler?** *[nipu bhai mcq 589]*  
    (a) It selects which process has to be brought into the ready queue  
    (b) It selects which process has to be executed next and allocates CPU  
@@ -982,7 +1186,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) None of the mentioned
 
    answer: c — It selects which process to remove from memory by swapping  
-   explanation: **Correct answer: (c) It selects which process to remove from memory by swapping.** The medium-term scheduler handles *swapping*: it moves a process out of main memory to disk, and later brings it back.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) It selects which process to remove from memory by swapping.** The medium-term scheduler handles *swapping*: it moves a process out of main memory to disk, and later brings it back.
 
    When RAM becomes too full, or too many processes are waiting, the OS can temporarily **swap out** a process: its memory image is copied to the disk and the process is marked *suspended*. This frees memory for other processes. Later, the medium-term scheduler **swaps it back in** so it can continue. In this way it reduces the *degree of multiprogramming* (the number of processes in memory) when needed.
 
@@ -1006,6 +1214,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - The **dispatcher** is the module that actually gives the CPU to the process chosen by the short-term scheduler.
    - Time-sharing systems often have no long-term scheduler but do use a medium-term scheduler.
 
+   </details>
+
 36. **In a time-sharing operating system, when the time slot given to a process is completed, the process goes from the RUNNING state to the** *[nipu bhai mcq 545]*  
    (a) BLOCKED state  
    (b) READY state  
@@ -1013,7 +1223,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) TERMINATED state
 
    answer: b — READY state  
-   explanation: **Correct answer: (b) READY state.** When its time slice ends, the process is not finished and is not waiting for anything; it simply lost the CPU, so it goes back to the ready queue.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) READY state.** When its time slice ends, the process is not finished and is not waiting for anything; it simply lost the CPU, so it goes back to the ready queue.
 
    In a *time-sharing* system each process gets a small fixed slice of CPU time called a *time quantum*. A hardware timer interrupts the CPU when the quantum runs out. The OS then saves the process's state and puts it at the end of the **ready queue**. It is still able to run; it is just waiting for its next turn. This transition is called **time-out** (or preemption).
 
@@ -1039,6 +1253,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - A blocked process can **never** go directly to Running; it must go to Ready first.
 
+   </details>
+
 37. **Starvation occurs when:** *[nipu bhai mcq 585]*  
    (a) Process runs forever  
    (b) No CPU is assigned  
@@ -1046,7 +1262,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) CPU is overloaded
 
    answer: c — Process waits indefinitely  
-   explanation: **Correct answer: (c) Process waits indefinitely.** *Starvation* means a ready process keeps waiting for the CPU (or another resource) for an unbounded time, because the scheduler keeps choosing other processes.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Process waits indefinitely.** *Starvation* means a ready process keeps waiting for the CPU (or another resource) for an unbounded time, because the scheduler keeps choosing other processes.
 
    The starving process is not stuck because of an error. It is ready to run, but the scheduling rule always favours someone else. For example, in **priority scheduling**, if high-priority processes keep arriving, a low-priority process may never be picked. In **SJF**, if short jobs keep arriving, a long job may wait forever. Starvation is also called *indefinite blocking*.
 
@@ -1071,6 +1291,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - **Starvation vs deadlock:** in starvation, other processes still make progress; in deadlock, a group of processes all wait for each other and **none** can proceed.
    - Cure for starvation: **aging**.
 
+   </details>
+
 38. **Which of the following best defines the term 'process' in the context of an operating system?** *[nipu bhai mcq 588]*  
    (a) A program in execution  
    (b) A program in memory  
@@ -1078,7 +1300,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) An instance of the OS kernel
 
    answer: a — A program in execution  
-   explanation: **Correct answer: (a) A program in execution.** A *process* is a program that is currently running, together with everything the OS needs to run it.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) A program in execution.** A *process* is a program that is currently running, together with everything the OS needs to run it.
 
    A *program* is a passive file on disk, such as `notepad.exe`; it just contains instructions. When you run it, the OS loads it into memory and creates a process. The process is an **active** thing: it has a **program counter** (pointing to the next instruction), CPU register values, a stack, a heap, data and open files. One program can give rise to many processes; opening two Notepad windows creates two separate processes from the same program.
 
@@ -1097,6 +1323,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - A **thread** is a lightweight unit of execution inside a process.
    - A new process is created in UNIX with the `fork()` system call.
 
+   </details>
+
 39. **Round robin scheduling falls under the category of ___** *[nipu bhai mcq 552]*  
    (a) Non-preemptive scheduling  
    (b) Preemptive scheduling  
@@ -1104,7 +1332,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) None of the mentioned
 
    answer: b — Preemptive scheduling  
-   explanation: **Correct answer: (b) Preemptive scheduling.** Round Robin takes the CPU away from a process as soon as its time quantum ends, even if the process is not finished. Taking the CPU away is exactly what *preemptive* means.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Preemptive scheduling.** Round Robin takes the CPU away from a process as soon as its time quantum ends, even if the process is not finished. Taking the CPU away is exactly what *preemptive* means.
 
    In *Round Robin (RR)*, every ready process gets a small fixed slice of CPU time called the *time quantum* (for example 10 ms). A timer interrupt fires when the quantum ends. If the process still has work left, the OS moves it to the **back of the ready queue** and gives the CPU to the next process. So the scheduler does not wait for the process to finish or block.
 
@@ -1124,6 +1356,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Its ready queue is a **circular (FIFO) queue**.
    - RR usually has a higher average turnaround time than SJF, but much better **response time**.
 
+   </details>
+
 40. **Consider the 3 processes, P1, P2 and P3 shown in the table.** *[nipu bhai mcq 552]*  
    | Process | Arrival time | Time Unit |
    |---|---|---|
@@ -1138,7 +1372,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) FCFS: P1, P3, P2 / RR2: P1, P2, P3
 
    answer: c — FCFS: P1, P2, P3 / RR2: P1, P3, P2  
-   explanation: **Correct answer: (c) FCFS: P1, P2, P3 / RR2: P1, P3, P2.** FCFS simply finishes jobs in arrival order, while Round Robin with quantum 2 lets the short P3 finish before the long P2.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) FCFS: P1, P2, P3 / RR2: P1, P3, P2.** FCFS simply finishes jobs in arrival order, while Round Robin with quantum 2 lets the short P3 finish before the long P2.
 
    **FCFS** (First Come First Served) runs each process to completion in arrival order:
 
@@ -1173,6 +1411,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Tie rule: a newly arriving process enters the queue **before** the process just preempted at the same instant.
    - Turnaround time = completion time - arrival time; waiting time = turnaround time - burst time.
 
+   </details>
+
 41. **What is PCB (Process control block)?** *[nipu bhai mcq 554]*  
    (a) A PCB just contains the information of terminated processes  
    (b) A PCB just contains information about new processes  
@@ -1180,7 +1420,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) A PCB contains information about the process, i.e. registers
 
    answer: d — A PCB contains information about the process, i.e. registers  
-   explanation: **Correct answer: (d) A PCB contains information about the process, i.e. registers.** The *Process Control Block (PCB)* is the data structure in which the OS stores everything about one process, including its saved CPU register values.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) A PCB contains information about the process, i.e. registers.** The *Process Control Block (PCB)* is the data structure in which the OS stores everything about one process, including its saved CPU register values.
 
    Every process, whatever its state (new, ready, running, waiting), has its own PCB, created when the process is created and removed when it ends. When the OS performs a *context switch*, it saves the running process's register values and program counter into that process's PCB, and loads the next process's values from its PCB. That is how a process can stop and later continue exactly where it left off.
 
@@ -1201,6 +1445,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - The OS keeps all PCBs in a **process table**.
    - Context switching = save state into old PCB + load state from new PCB.
 
+   </details>
+
 42. **Process Control Block (PCB) of all running process reside in which of the following?** *[nipu bhai mcq 554]*  
    (a) RAM  
    (b) Hard disk  
@@ -1208,7 +1454,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) None of these
 
    answer: a — RAM  
-   explanation: **Correct answer: (a) RAM.** PCBs are kept in main memory (RAM), inside the kernel's protected area, because the OS needs to read and update them very quickly.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) RAM.** PCBs are kept in main memory (RAM), inside the kernel's protected area, because the OS needs to read and update them very quickly.
 
    The *Process Control Block (PCB)* stores the state of a process: process ID, state, program counter, saved registers, scheduling and memory information. The scheduler and the dispatcher look at PCBs on every context switch, which can happen hundreds of times per second. Such frequent access is only practical if the PCBs stay in main memory. They live in **kernel space**, so ordinary user programs cannot read or change them. The OS links them together in a **process table** and in queues such as the ready queue.
 
@@ -1226,6 +1476,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - PCB is created at process creation and deleted at termination.
    - Saving and loading PCBs is the overhead of a **context switch**.
 
+   </details>
+
 43. **Starvation can be avoided by which of the following statements:** *[nipu bhai mcq 555]*  
    1. By using shortest job first resource allocation policy.
    2. By using first-come, first serve resource allocation policy.
@@ -1236,7 +1488,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) None of the above
 
    answer: b — 2 only  
-   explanation: **Correct answer: (b) 2 only.** First-Come First-Served avoids starvation because every process is served in arrival order, so each one is sure to reach the front of the queue. Shortest Job First does not avoid it.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 2 only.** First-Come First-Served avoids starvation because every process is served in arrival order, so each one is sure to reach the front of the queue. Shortest Job First does not avoid it.
 
    *Starvation* means a ready process waits for an unlimited time because the scheduler keeps choosing other processes.
 
@@ -1262,6 +1518,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - The general cure for starvation is **aging** (raising the priority of a process the longer it waits).
 
+   </details>
+
 44. **Suppose a system contains n processes and system uses the round robin algorithm for CPU scheduling then which data structure is best suited ready queue of the processes.** *[nipu bhai mcq 555]*  
    (a) Stack  
    (b) Queue  
@@ -1269,7 +1527,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Tree
 
    answer: c — Circular queue  
-   explanation: **Correct answer: (c) Circular queue.** In Round Robin the scheduler goes through the ready processes one after another and, after the last one, comes back to the first, which is exactly how a circular queue works.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Circular queue.** In Round Robin the scheduler goes through the ready processes one after another and, after the last one, comes back to the first, which is exactly how a circular queue works.
 
    In *Round Robin (RR)*, each process gets a fixed *time quantum*. The scheduler takes the process at the front of the ready queue and runs it for one quantum. If it finishes, it leaves. If not, it is put at the **tail** of the same queue. So the processes keep going round and round in the same order. A *circular queue* is a FIFO queue whose last position connects back to the first, so it supports this "take from front, put back at rear" cycle efficiently without shifting elements.
 
@@ -1293,6 +1555,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - RR is **preemptive** and **starvation-free**, and it is designed for **time-sharing** systems.
 
+   </details>
+
 45. **If a system contains CPU bound processes then which of the following scheduling algorithm produces maximum efficiency of the CPU.** *[nipu bhai mcq 555]*  
    (a) FIFO  
    (b) Round robin  
@@ -1300,7 +1564,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Priority
 
    answer: c — SJF  
-   explanation: **Correct answer: (c) SJF.** Shortest Job First finishes the largest number of jobs in a given time, so it gives the maximum *throughput*, which is how this question measures CPU efficiency.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) SJF.** Shortest Job First finishes the largest number of jobs in a given time, so it gives the maximum *throughput*, which is how this question measures CPU efficiency.
 
    A *CPU-bound* process spends most of its time computing and rarely waits for I/O, so it has long CPU bursts. *Throughput* is the number of processes completed per unit time. SJF always runs the job with the smallest CPU burst first. Short jobs leave the system quickly, so more jobs are completed early and the average waiting time is the smallest possible. SJF is proven optimal for average waiting time.
 
@@ -1325,6 +1593,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - SJF needs the next CPU burst length in advance, so in practice it is **predicted** (exponential averaging).
    - SJF can **starve** long jobs.
 
+   </details>
+
 46. **The time interval between the time of submission of a process to the time of completion of at process is known as which of the following?** *[nipu bhai mcq 555]*  
    (a) Waiting time  
    (b) Response time  
@@ -1332,7 +1602,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) None of these
 
    answer: c — Turn around time  
-   explanation: **Correct answer: (c) Turn around time.** *Turnaround time* is the total time from when a process is submitted until it is completed.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Turn around time.** *Turnaround time* is the total time from when a process is submitted until it is completed.
 
    Turnaround time counts everything the process goes through: waiting in the ready queue, running on the CPU, and doing I/O. It is computed as:
 
@@ -1359,6 +1633,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Burst time (BT) is the CPU time a process needs.
    - For a non-preemptive algorithm, response time = waiting time.
 
+   </details>
+
 47. **The jobs are assumed to have arrived at time 0 and in the order p, q, r, s, t. Calculate the departure time for job p if scheduling is round- robin with time slice of 1.** *[nipu bhai mcq 556]*  
    | Job ID | CPU Burst Time |
    |---|---|
@@ -1374,7 +1650,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) 12
 
    answer: c — 11  
-   explanation: **Correct answer: (c) 11.** With a time slice of 1, job p gets one unit every round, and its fourth (last) unit ends at time 11.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 11.** With a time slice of 1, job p gets one unit every round, and its fourth (last) unit ends at time 11.
 
    In *Round Robin (RR)*, the ready processes take turns in a fixed order, each running for one *time slice* (here 1 unit). A finished job leaves the queue; an unfinished one goes to the back. The *departure time* (completion time) is the moment a job finishes.
 
@@ -1402,6 +1682,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Completion times here: q = 2, s = 4, t = 8, p = 11, r = 16.
    - Turnaround time of p = 11 - 0 = 11; waiting time of p = 11 - 4 = 7.
 
+   </details>
+
 48. **Below process arrive in the order P1, P2, P3 and are served in FCFS order. The average turn around and average waiting time is______ time is______** *[nipu bhai mcq 556]*  
    | Process | CPU Burst time | Arrival Time |
    |---|---|---|
@@ -1416,7 +1698,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) 4.75 millisec, 8 millisec
 
    answer: c — 8 millisec, 4.75 millisec  
-   explanation: **Correct answer: (c) 8 millisec, 4.75 millisec.** Average turnaround time is 32/4 = 8 ms and average waiting time is 19/4 = 4.75 ms.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 8 millisec, 4.75 millisec.** Average turnaround time is 32/4 = 8 ms and average waiting time is 19/4 = 4.75 ms.
 
    In *FCFS* (First Come First Served) the CPU runs processes in arrival order, each to completion. The question mentions three processes, but the table has four (P1 to P4), so all four are used.
 
@@ -1451,6 +1737,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - FCFS suffers from the **convoy effect**: here tiny P4 (1 ms) waits 9 ms behind longer jobs. SJF would reduce the average waiting time.
    - Always check that the average uses the number of processes in the table.
 
+   </details>
+
 49. **Consider the following performance table for FCFS scheduling For this batch of processes, the throughout with be------** *[nipu bhai mcq 557]*  
    | Position in batch | Job arrival time (AI) | Job completion time (Ci) |
    |---|---|---|
@@ -1466,7 +1754,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) 0.238
 
    answer: b — 0.192  
-   explanation: **Correct answer: (b) 0.192.** Throughput = jobs completed / time taken = 5 / (29 - 3) = 5 / 26 ≈ 0.192 jobs per time unit.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 0.192.** Throughput = jobs completed / time taken = 5 / (29 - 3) = 5 / 26 ≈ 0.192 jobs per time unit.
 
    *Throughput* measures how much work the system finishes per unit of time: the number of processes completed divided by the length of the time interval in which they were processed.
 
@@ -1494,6 +1786,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Throughput should be **maximised**; the time metrics should be **minimised**.
    - With the same table you can also find turnaround times: 5, 2, 6, 6, 14 (average 33/5 = 6.6).
 
+   </details>
+
 50. **Consider we have four processes P1, P2, P3 and P4 and consider the following table. Consider the a < b < c < d where a, b, c and d is the execution time of P1, P2, P3 and P4 respectively** *[nipu bhai mcq 557]*  
    | Process | Execution time |
    |---|---|
@@ -1509,7 +1803,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) None of these
 
    answer: b — (4a+3b+2c+ d)/4  
-   explanation: **Correct answer: (b) (4a + 3b + 2c + d)/4.** SJF runs the jobs in order a, b, c, d; the shortest job's time is added into all four completion times, so it gets weight 4.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) (4a + 3b + 2c + d)/4.** SJF runs the jobs in order a, b, c, d; the shortest job's time is added into all four completion times, so it gets weight 4.
 
    *Shortest Job First (SJF)* always runs the process with the smallest execution time first. Since a < b < c < d and all processes arrive at time 0, the order is P1, P2, P3, P4.
 
@@ -1540,6 +1838,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Average waiting time here = (0 + a + (a+b) + (a+b+c))/4 = (3a + 2b + c)/4.
    - SJF is optimal but needs burst times in advance and can **starve** long jobs.
 
+   </details>
+
 51. **Which of the following Statement is TRUE for Shortest-Job-First Scheduling** *[nipu bhai mcq 558]*  
    1. The SJF algorithm is a special case of the general priority-scheduling algorithm
    2. It can be implemented at the level of short-term CPU scheduling
@@ -1552,7 +1852,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) 1, 2, 3, 4
 
    answer: c — 1, 3, 4  
-   explanation: **Correct answer: (c) 1, 3, 4.** Statement 2 is false: the standard textbook (Silberschatz) says SJF *cannot* be implemented exactly at the level of short-term CPU scheduling, because the length of the next CPU burst is not known in advance.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 1, 3, 4.** Statement 2 is false: the standard textbook (Silberschatz) says SJF *cannot* be implemented exactly at the level of short-term CPU scheduling, because the length of the next CPU burst is not known in advance.
 
    Checking each statement:
 
@@ -1577,6 +1881,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    | Prediction formula | $\tau_{n+1} = \alpha t_n + (1-\alpha)\tau_n$ |
    | Risk | Starvation of long jobs |
 
+   </details>
+
 52. **Match List-I and List-II and select correct answer using codes given below:** *[nipu bhai mcq 558]*  
    | List-I | List-II |
    |---|---|
@@ -1592,7 +1898,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    | d) | 2 | 3 | 4 | 1 |
 
    answer: d — 2 3 4 1  
-   explanation: **Correct answer: (d) A-2, B-3, C-4, D-1.** Fork creates a process, the dispatcher does the context switch, the long-term scheduler controls the degree of multiprogramming, and message passing is a form of inter-process communication.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) A-2, B-3, C-4, D-1.** Fork creates a process, the dispatcher does the context switch, the long-term scheduler controls the degree of multiprogramming, and message passing is a form of inter-process communication.
 
    - **A. Fork → 2. Process creation.** `fork()` is the UNIX system call that creates a new *child process*, an almost exact copy of the calling *parent process*.
    - **B. Context switch → 3. Dispatcher.** A *context switch* saves the state of the running process into its PCB and loads the state of the next process. The *dispatcher* is the OS module that does this, then switches to user mode and jumps to the right instruction of the new process.
@@ -1617,6 +1927,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    | Short-term scheduler | Picks next process for CPU |
    | IPC models | Shared memory, message passing |
 
+   </details>
+
 53. **A thread** *[nipu bhai mcq 560]*  
    (a) is a light weight process where the context switching is low  
    (b) is light weight process where the context a switching is high  
@@ -1624,7 +1936,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) None of the above
 
    answer: a — is a light weight process where the context switching is low  
-   explanation: **Correct answer: (a) is a light weight process where the context switching is low.** Threads of the same process share most of their resources, so switching between them saves and loads very little, which makes the context-switch cost **low**, not high.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) is a light weight process where the context switching is low.** Threads of the same process share most of their resources, so switching between them saves and loads very little, which makes the context-switch cost **low**, not high.
 
    A *thread* is the smallest unit of execution inside a process. All threads of one process share the **code, data and open files**. Each thread keeps only its own **program counter, registers and stack**. A *context switch* means saving the state of the running unit and loading the state of the next one. Between two threads of the same process, the memory map (page tables) does not change, so the OS only swaps a small amount of state. That is why a thread is called a *lightweight process*: it is cheap to create and cheap to switch.
 
@@ -1649,6 +1965,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - Thread context switch is cheaper still for **user-level threads** (no kernel involvement) than for **kernel-level threads**.
 
+   </details>
+
 54. **Which scheduling algorithm may lead to starvation?** *[nipu bhai mcq 584]*  
    (a) FCFS  
    (b) SJF  
@@ -1656,7 +1974,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Multilevel Queue
 
    answer: b — SJF  
-   explanation: **Correct answer: (b) SJF.** Shortest Job First can starve a long process, because new short processes may keep arriving and always get the CPU first.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) SJF.** Shortest Job First can starve a long process, because new short processes may keep arriving and always get the CPU first.
 
    *Starvation* means a ready process waits for an unlimited time because the scheduler keeps choosing others. In *SJF*, the scheduler always picks the process with the smallest CPU burst. Imagine one long job (100 ms) waiting while short jobs (2 ms each) keep arriving. Every time the CPU becomes free, a short job is chosen, so the long job may wait forever.
 
@@ -1682,6 +2004,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Solution to starvation: **aging** – slowly increase the priority of a process the longer it waits.
    - Starvation is different from **deadlock**: in starvation others still make progress; in deadlock none of the involved processes can proceed.
 
+   </details>
+
 55. **The primary difference between a process and a thread is:** *[nipu bhai mcq 584]*  
    (a) A thread is a part of a process  
    (b) A process is less resource-intensive  
@@ -1689,7 +2013,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) All of the above
 
    answer: a — A thread is a part of a process  
-   explanation: **Correct answer: (a) A thread is a part of a process.** A process is a running program with its own resources, and a thread is a single flow of execution that lives inside a process.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) A thread is a part of a process.** A process is a running program with its own resources, and a thread is a single flow of execution that lives inside a process.
 
    Every process has at least one thread. A process can create several threads, and all of them **share** the process's memory (code, data, heap) and its open files. Each thread has only a few private things: its own program counter, registers and stack. So the thread is a part of the process, not an independent unit with its own resources.
 
@@ -1713,6 +2041,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - A crash in one thread can bring down the whole process; a crash in one process usually does not affect others.
 
+   </details>
+
 56. **Best for time-sharing systems:** *[nipu bhai mcq 585]*  
    (a) FCFS  
    (b) SJF  
@@ -1720,7 +2050,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Priority
 
    answer: c — Round Robin  
-   explanation: **Correct answer: (c) Round Robin.** Round Robin was designed for *time-sharing* systems: it gives each process a small fixed slice of CPU time in turn, so every user gets a quick response.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Round Robin.** Round Robin was designed for *time-sharing* systems: it gives each process a small fixed slice of CPU time in turn, so every user gets a quick response.
 
    A *time-sharing* (multitasking) system lets many users or programs use the computer at the same time, and each one should feel that the machine responds immediately. Round Robin achieves this by giving each ready process a *time quantum* (for example 10–100 ms). When the quantum ends, the process is preempted and moved to the back of the ready queue. With n processes, no process waits more than (n - 1) × quantum before its next turn, so the **response time** is short and fair for everyone.
 
@@ -1742,6 +2076,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - RR is preemptive and starvation-free.
    - A quantum that is too small causes too many context switches; one that is too large turns RR into FCFS.
 
+   </details>
+
 57. **Not a CPU scheduling algorithm:** *[nipu bhai mcq 585]*  
    (a) FCFS  
    (b) SJF  
@@ -1749,7 +2085,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Round Robin
 
    answer: c — LIFO  
-   explanation: **Correct answer: (c) LIFO.** LIFO (Last In, First Out) is the rule of a *stack*, not a standard CPU scheduling algorithm.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) LIFO.** LIFO (Last In, First Out) is the rule of a *stack*, not a standard CPU scheduling algorithm.
 
    A *CPU scheduling algorithm* decides which ready process gets the CPU next. If the OS used LIFO, the most recently arrived process would always run first. Processes that arrived earlier would keep getting pushed down and could wait forever, which is unfair and causes starvation. So operating systems do not use it for CPU scheduling. LIFO appears in data structures (stack), function-call handling and inventory accounting.
 
@@ -1773,6 +2113,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    Other "FIFO/LRU/Optimal" names belong to **page replacement**, and "SCAN/C-SCAN/SSTF" belong to **disk scheduling** – do not mix them up.
 
+   </details>
+
 58. **Starvation-free algorithm:** *[nipu bhai mcq 585]*  
    (a) SJF  
    (b) FCFS  
@@ -1780,7 +2122,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Multilevel
 
    answer: b — FCFS  
-   explanation: **Correct answer: (b) FCFS.** First-Come First-Served is starvation-free: processes are served strictly in arrival order, so every process eventually reaches the front of the queue.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) FCFS.** First-Come First-Served is starvation-free: processes are served strictly in arrival order, so every process eventually reaches the front of the queue.
 
    *Starvation* means a ready process waits for an unlimited time because the scheduler keeps choosing others. In FCFS, a new process always joins the **back** of the ready queue and nobody can jump ahead of it. A process only waits for the finite number of jobs already in front of it, so its wait is always limited. Its wait may be long (the *convoy effect*, when a long job delays short ones), but it is never unlimited.
 
@@ -1804,6 +2150,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - **Aging** = gradually raising the priority of a process that has waited long; it removes starvation from priority-based schemes.
    - FCFS weakness: **convoy effect** and high average waiting time; RR weakness: context-switch overhead.
 
+   </details>
+
 59. **Dispatcher is responsible for:** *[nipu bhai mcq 585]*  
    (a) CPU allocation  
    (b) Disk scheduling  
@@ -1811,7 +2159,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Process creation
 
    answer: a — CPU allocation  
-   explanation: **Correct answer: (a) CPU allocation.** The *dispatcher* is the OS module that actually hands the CPU to the process chosen by the short-term scheduler.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) CPU allocation.** The *dispatcher* is the OS module that actually hands the CPU to the process chosen by the short-term scheduler.
 
    The *short-term (CPU) scheduler* only **decides** which ready process should run next. The dispatcher then **does** the work of giving it the CPU. Its jobs are:
 
@@ -1838,6 +2190,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - Scheduler = **decides**; dispatcher = **executes the decision**.
 
+   </details>
+
 60. **Which of the following is a major disadvantage of the round-robin scheduling algorithm?** *[nipu bhai mcq 587]*  
    (a) Process starvation  
    (b) High CPU utilization  
@@ -1845,7 +2199,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) None of the above
 
    answer: c — High turnaround time for processes  
-   explanation: **Correct answer: (c) High turnaround time for processes.** Round Robin keeps interrupting every process to give others a turn, so each process takes longer to finish overall; its average turnaround time is usually higher than SJF's.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) High turnaround time for processes.** Round Robin keeps interrupting every process to give others a turn, so each process takes longer to finish overall; its average turnaround time is usually higher than SJF's.
 
    In *Round Robin (RR)*, each process runs for one *time quantum*, then goes to the back of the ready queue. A long job is cut into many small pieces, with other processes running in between, so its completion is delayed. Even short jobs finish later than they would under SJF. On top of that, every switch is a *context switch*, which is pure overhead (no useful work), and this extra time also adds to turnaround. A small quantum makes both effects worse.
 
@@ -1869,6 +2227,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Performance of RR depends heavily on the size of the time quantum.
    - RR does not consider priority or burst length; every process is treated the same.
 
+   </details>
+
 61. **Which of the following scheduling algorithms is used in real-time systems?** *[nipu bhai mcq 588]*  
    (a) Round Robin  
    (b) Priority Scheduling  
@@ -1876,7 +2236,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) SJF
 
    answer: b — Priority Scheduling  
-   explanation: **Correct answer: (b) Priority Scheduling.** A real-time system must finish urgent tasks before their deadlines, so its scheduler always runs the most urgent (highest-priority) task first and lets it preempt less urgent work.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Priority Scheduling.** A real-time system must finish urgent tasks before their deadlines, so its scheduler always runs the most urgent (highest-priority) task first and lets it preempt less urgent work.
 
    A *real-time system* is a system where a late answer is a wrong answer, for example an airbag controller or a pacemaker. *Preemptive priority scheduling* gives every task a priority number and, whenever a higher-priority task becomes ready, takes the CPU away from the running lower-priority task. The famous real-time algorithms are both priority based:
 
@@ -1901,6 +2265,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - RM is the best **static**-priority method; EDF is the best **dynamic**-priority method and can use up to 100% of the CPU.
    - Problem of priority scheduling: **starvation** of low-priority processes; cure: **aging** (slowly raising the priority of a waiting process).
 
+   </details>
+
 62. **Which of the following is a feature of the "multilevel queue scheduling" algorithm?** *[nipu bhai mcq 588]*  
    (a) All processes are given equal priority  
    (b) Processes are divided into multiple queues based on priority  
@@ -1908,7 +2274,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Processes are scheduled based on their CPU burst time
 
    answer: b — Processes are divided into multiple queues based on priority  
-   explanation: **Correct answer: (b) Processes are divided into multiple queues based on priority.** In multilevel queue (MLQ) scheduling, the ready queue is split into several separate queues, and each process is placed in one of them by its priority or type.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Processes are divided into multiple queues based on priority.** In multilevel queue (MLQ) scheduling, the ready queue is split into several separate queues, and each process is placed in one of them by its priority or type.
 
    The *ready queue* is the list of processes waiting for the CPU. MLQ splits it into classes such as **system processes**, **interactive processes** and **batch processes**. Key points:
 
@@ -1936,6 +2306,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - In MLFQ a process that uses too much CPU is moved **down**; a process that waits too long is moved **up** (aging).
 
+   </details>
+
 63. **Which is NOT a valid process state?** *[nipu bhai mcq 590]*  
    (a) New  
    (b) Ready  
@@ -1943,7 +2315,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Compiling
 
    answer: d — Compiling  
-   explanation: **Correct answer: (d) Compiling.** Compiling is a job that a program (the compiler) does; it is not one of the states an operating system uses to track a process.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Compiling.** Compiling is a job that a program (the compiler) does; it is not one of the states an operating system uses to track a process.
 
    A *process* is a program in execution. During its life the OS moves it through a fixed set of *states*. The common five-state model has **New, Ready, Running, Waiting (Blocked)** and **Terminated (Exit)**. When main memory is full, the OS may swap a process out to disk; this adds two more states, **Suspended Ready** and **Suspended Blocked**, giving the seven-state model.
 
@@ -1971,6 +2347,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - A process can go to **Running only from Ready**.
    - The OS keeps each process's state in its **PCB** (Process Control Block).
 
+   </details>
+
 64. **Consider four processes P1, P2, P3, and P4 arriving at time t = 0 in the order P1, P2, P3, P4 . Their CPU burst times are given as follows:** *[nipu bhai mcq 763]*  
    | Process | Burst Time (ms) |
    |---|---|
@@ -1986,7 +2364,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) 8.50ms
 
    answer: none of the printed options is correct — see the explanation  
-   explanation: **Correct answer: none of the printed options. The average waiting time is 7.5 ms.** In FCFS the processes simply run in arrival order (P1, P2, P3, P4), and the waits add up to 30 ms for 4 processes.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: none of the printed options. The average waiting time is 7.5 ms.** In FCFS the processes simply run in arrival order (P1, P2, P3, P4), and the waits add up to 30 ms for 4 processes.
 
    *FCFS (First-Come, First-Served)* is a non-preemptive scheduling algorithm: the CPU is given to processes in the order they arrive, and a running process keeps the CPU until it finishes. *Waiting time* is the time a process spends in the ready queue: Waiting Time = Turnaround Time − Burst Time. Since every process arrives at t = 0, waiting time here is just the start time.
 
@@ -2017,6 +2399,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - FCFS suffers from the **convoy effect**: short jobs wait behind a long job.
    - Turnaround Time = Completion Time − Arrival Time; Response Time = First CPU time − Arrival Time.
 
+   </details>
+
 65. **Which system call creates the new process in Linux?** *[nipu bhai mcq 580]*  
    (a) Create  
    (b) Fork  
@@ -2024,7 +2408,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Vfork
 
    answer: b — Fork  
-   explanation: **Correct answer: (b) Fork.** In Linux and other UNIX systems, the `fork()` system call creates a new process (the *child*) that is an almost exact copy of the calling process (the *parent*).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Fork.** In Linux and other UNIX systems, the `fork()` system call creates a new process (the *child*) that is an almost exact copy of the calling process (the *parent*).
 
    A *system call* is the way a program asks the operating system kernel to do work for it. After `fork()`, both parent and child continue from the next instruction. They tell themselves apart by the return value:
 
@@ -2055,6 +2443,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - A child whose parent has not called `wait()` after it ends is a **zombie**; a child whose parent died first is an **orphan** (adopted by `init`/`systemd`).
    - Windows uses `CreateProcess()` instead of `fork()`.
 
+   </details>
+
 ## Virtual Memory & Paging (59)
 
 1. **Thrashing in an operating system refers to:** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
@@ -2064,7 +2454,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) A virus attack
 
    answer: b — Excessive paging that degrades performance  
-   explanation: **Correct answer: (b) Excessive paging that degrades performance.** Thrashing happens when the system spends more time moving pages between RAM and disk than running the actual programs.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Excessive paging that degrades performance.** Thrashing happens when the system spends more time moving pages between RAM and disk than running the actual programs.
 
    In *virtual memory*, a process's pages can sit on disk and are loaded into RAM when needed. A *page fault* occurs when a needed page is not in RAM. If processes do not have enough *frames* (RAM blocks) to hold the pages they are actively using, they fault again and again. The CPU sits idle while the disk works, CPU utilization falls, the OS thinks the CPU is free and admits even more processes, and the problem gets worse.
 
@@ -2087,6 +2481,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
      - Reduce multiprogramming, add more RAM, use local page replacement.
    - Thrashing is explained by the **locality of reference** principle.
 
+   </details>
+
 2. **Which memory management technique divides memory into fixed-size blocks?** *[nipu bhai mcq clouditorg exam]*  
    (a) Segmentation  
    (b) Paging  
@@ -2094,7 +2490,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Swapping only
 
    answer: b — Paging  
-   explanation: **Correct answer: (b) Paging.** Paging splits a process's logical memory into fixed-size blocks called *pages* and physical memory into blocks of the same size called *frames*.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Paging.** Paging splits a process's logical memory into fixed-size blocks called *pages* and physical memory into blocks of the same size called *frames*.
 
    Because every page and every frame has the same size, any page can be loaded into any free frame. The process no longer needs one continuous piece of RAM. This removes **external fragmentation** (free memory broken into small unusable holes). A *page table* records which frame holds each page.
 
@@ -2117,6 +2517,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Logical address in paging = page number (p) + page offset (d).
    - Internal fragmentation in paging is at most one page minus one byte, on the last page of a process.
 
+   </details>
+
 3. **The address generated by the CPU, which is mapped to a physical address at run time, is also known as a:** *[nipu bhai mcq clouditorg exam]*  
    (a) Absolute address  
    (b) Virtual address  
@@ -2124,7 +2526,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Symbolic address
 
    answer: b — Virtual address  
-   explanation: **Correct answer: (b) Virtual address.** The address the CPU produces is called a *logical address*; when it is mapped to a physical address at run time it is usually called a *virtual address*.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Virtual address.** The address the CPU produces is called a *logical address*; when it is mapped to a physical address at run time it is usually called a *virtual address*.
 
    A program never sees real RAM locations. The CPU works with logical addresses that start from 0 for each process. While the program runs, a hardware unit called the *MMU* (Memory Management Unit) turns each logical address into a *physical address*, the real location in RAM. This run-time mapping is called *execution-time binding*, and under it the terms logical address and virtual address mean the same thing.
 
@@ -2146,6 +2552,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Set of all logical addresses = **logical address space**; set of all physical addresses = **physical address space**.
    - The user program can never see physical addresses directly.
 
+   </details>
+
 4. **Which hardware unit translates virtual addresses into physical addresses while a program is running?** *[nipu bhai mcq clouditorg exam]*  
    (a) Memory Management Unit (MMU)  
    (b) Arithmetic Logic Unit (ALU)  
@@ -2153,7 +2561,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Program counter
 
    answer: a — Memory Management Unit (MMU)  
-   explanation: **Correct answer: (a) Memory Management Unit (MMU).** The MMU is the hardware device that converts every virtual (logical) address made by the CPU into a physical RAM address while the program runs.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Memory Management Unit (MMU).** The MMU is the hardware device that converts every virtual (logical) address made by the CPU into a physical RAM address while the program runs.
 
    In the simplest scheme the MMU holds a *relocation register* (base register). It adds this value to each logical address. For example, if the relocation register holds 14000, logical address 346 becomes physical address 14346. With paging, the MMU instead uses the *page table* and a small fast cache of it called the *TLB* to find the right frame.
 
@@ -2173,6 +2585,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - The **TLB** (Translation Lookaside Buffer) is a cache inside the MMU that stores recent page-to-frame translations.
    - Translation at run time = **execution-time binding**; it lets the OS move a process in memory.
 
+   </details>
+
 5. **In paging, physical memory is divided into fixed-size blocks called ______, and logical memory is divided into blocks of the same size called ______.** *[nipu bhai mcq clouditorg exam]*  
    (a) pages, frames  
    (b) segments, pages  
@@ -2180,7 +2594,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) frames, pages
 
    answer: d — frames, pages  
-   explanation: **Correct answer: (d) frames, pages.** In paging, physical memory (RAM) is cut into fixed-size blocks called **frames**, and a process's logical memory is cut into blocks of the same size called **pages**.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) frames, pages.** In paging, physical memory (RAM) is cut into fixed-size blocks called **frames**, and a process's logical memory is cut into blocks of the same size called **pages**.
 
    The order in the question matters: the first blank is about *physical* memory (frames) and the second is about *logical* memory (pages). The CPU's logical address is split into a page number *p* and an offset *d*. The page table turns *p* into a frame number *f*, and the physical address is *f* followed by the same offset *d*.
 
@@ -2201,6 +2619,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Paging removes **external** fragmentation but can leave **internal** fragmentation in the last page.
    - Backing store (disk) is divided into blocks of the same size as frames.
 
+   </details>
+
 6. **In demand paging, the lazy swapper brings a page into memory:** *[nipu bhai mcq clouditorg exam]*  
    (a) Only when that page is actually needed  
    (b) All pages of the process at once, before execution  
@@ -2208,7 +2628,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) In random order at fixed intervals
 
    answer: a — Only when that page is actually needed  
-   explanation: **Correct answer: (a) Only when that page is actually needed.** A lazy swapper never brings a page into memory unless the running program actually asks for it.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Only when that page is actually needed.** A lazy swapper never brings a page into memory unless the running program actually asks for it.
 
    *Demand paging* is the virtual-memory method where a process starts with few or no pages in RAM. When the CPU touches a page that is not in memory, a *page fault* occurs and the OS loads just that page. The part of the OS that does this is called a *pager* (old name: *lazy swapper*). "Lazy" means it does no work in advance. A swapper deals with whole processes, while a pager deals with single pages, so "pager" is the more correct term.
 
@@ -2232,6 +2656,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Effective access time = (1 − p) × memory access + p × page-fault service time, where p is the page-fault rate.
    - Demand paging works well because of **locality of reference**.
 
+   </details>
+
 7. **Which page replacement algorithm replaces the page that has not been used for the longest period of time?** *[nipu bhai mcq clouditorg exam]*  
    (a) FIFO  
    (b) LRU  
@@ -2239,7 +2665,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) MFU
 
    answer: b — LRU  
-   explanation: **Correct answer: (b) LRU.** Least Recently Used replaces the page whose last use is furthest in the past, that is, the page that has not been used for the longest time.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) LRU.** Least Recently Used replaces the page whose last use is furthest in the past, that is, the page that has not been used for the longest time.
 
    A *page replacement algorithm* decides which page to remove from RAM when a new page must come in and all frames are full. LRU looks **backward** in time. Its idea is that a page not used for a long time is probably not needed soon. LRU usually gives close to the best result, and it never suffers from Belady's anomaly, but it needs hardware help (counters or a stack) to track the time of last use.
 
@@ -2264,6 +2694,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - **LFU** removes the page with the smallest use count; **MFU** removes the page with the largest use count.
    - **Second-chance (Clock)** algorithm is a cheap approximation of LRU using a reference bit.
 
+   </details>
+
 8. **Why is the Optimal page replacement algorithm considered the best?** *[nipu bhai mcq clouditorg exam]*  
    (a) It is easiest to implement  
    (b) It uses past information  
@@ -2271,7 +2703,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) It uses queue
 
    answer: c — It replaces the page that will not be used for the longest time in future  
-   explanation: **Correct answer: (c) It replaces the page that will not be used for the longest time in future.** By throwing out the page needed farthest in the future, the Optimal algorithm causes the fewest possible page faults for any reference string.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) It replaces the page that will not be used for the longest time in future.** By throwing out the page needed farthest in the future, the Optimal algorithm causes the fewest possible page faults for any reference string.
 
    The Optimal algorithm (also called **OPT** or **MIN**, proposed by Belady) looks **ahead** at the future page requests. When a frame is needed, it removes the page whose next use is the latest (or which is never used again). No other algorithm can produce fewer page faults with the same number of frames. The catch is that a real OS cannot know future requests, so Optimal cannot be built in practice. It is used as a **benchmark** to judge other algorithms.
 
@@ -2288,6 +2724,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Example: for 7, 0, 1, 2, 0, 3, 0, 4, 2, 3, 0, 3, 2 with 3 frames, Optimal gives 7 faults, LRU gives 9 and FIFO gives 10.
    - Optimal is mainly used in comparison studies and exam calculations.
 
+   </details>
+
 9. **Which is a disadvantage of FIFO page replacement?** *[nipu bhai mcq clouditorg exam]*  
    (a) Uses future knowledge  
    (b) Suffers from Belady's Anomaly  
@@ -2295,7 +2733,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Requires stack implementation
 
    answer: b — Suffers from Belady's Anomaly  
-   explanation: **Correct answer: (b) Suffers from Belady's Anomaly.** With FIFO page replacement, giving a process **more** frames can sometimes cause **more** page faults; this odd result is called Belady's anomaly.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Suffers from Belady's Anomaly.** With FIFO page replacement, giving a process **more** frames can sometimes cause **more** page faults; this odd result is called Belady's anomaly.
 
    *FIFO (First In, First Out)* keeps the pages in a queue in the order they were loaded and always removes the oldest one. It is simple, but it ignores how often or how recently a page is used. So it may throw out a page that is used all the time. Because of this, the set of pages held with n frames is not always a part of the set held with n + 1 frames, and the fault count can rise when frames are added.
 
@@ -2314,6 +2756,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Belady's anomaly was found by **László Bélády** in 1969.
    - FIFO advantage: easy to understand and to program; low overhead.
 
+   </details>
+
 10. **Paging divides memory into** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) Variable-size blocks  
    (b) Fixed-size blocks  
@@ -2321,7 +2765,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Only two parts
 
    answer: b — Fixed-size blocks  
-   explanation: **Correct answer: (b) Fixed-size blocks.** Paging cuts logical memory into fixed-size *pages* and physical memory into *frames* of exactly the same size.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Fixed-size blocks.** Paging cuts logical memory into fixed-size *pages* and physical memory into *frames* of exactly the same size.
 
    Since all blocks are the same size, any page fits into any free frame. The OS only needs a *page table* to remember which frame holds which page. This means a process does not need one continuous region of RAM, and **external fragmentation** disappears. The cost is a little **internal fragmentation**: the last page of a process may be only partly used.
 
@@ -2338,6 +2786,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Segmented paging combines both: each segment is itself divided into pages.
    - Page size is a power of 2, so splitting an address into page number and offset is just splitting its bits.
 
+   </details>
+
 11. **The reference string 7,0,1,2,0,3,0,4,2,3,0,3,2 is processed with 3 frames using LRU. The number of page faults is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
    (a) 9  
    (b) 12  
@@ -2345,7 +2795,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) 10
 
    answer: a — 9  
-   explanation: **Correct answer: (a) 9.** Simulating LRU with 3 frames on the string 7, 0, 1, 2, 0, 3, 0, 4, 2, 3, 0, 3, 2 gives 9 page faults and 4 hits.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 9.** Simulating LRU with 3 frames on the string 7, 0, 1, 2, 0, 3, 0, 4, 2, 3, 0, 3, 2 gives 9 page faults and 4 hits.
 
    *LRU (Least Recently Used)* replaces the page whose last use is furthest in the past. A *page fault* (F) happens when the requested page is not already in a frame. For each fault with full frames, look back to find which resident page was used longest ago.
 
@@ -2383,6 +2837,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Hit ratio = hits / total references = 4 / 13 here.
    - Optimal ≤ LRU in faults for any string; LRU and Optimal never show Belady's anomaly.
 
+   </details>
+
 12. **TLB access 10 ns, memory access 80 ns, TLB hit ratio 90%. The effective memory access time is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
    (a) 98 ns  
    (b) 81 ns  
@@ -2390,7 +2846,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) 90 ns
 
    answer: a — 98 ns  
-   explanation: **Correct answer: (a) 98 ns.** A TLB hit costs one TLB lookup plus one memory access (90 ns); a TLB miss costs the TLB lookup plus two memory accesses (170 ns); weighting them by 90% and 10% gives 98 ns.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 98 ns.** A TLB hit costs one TLB lookup plus one memory access (90 ns); a TLB miss costs the TLB lookup plus two memory accesses (170 ns); weighting them by 90% and 10% gives 98 ns.
 
    The *TLB (Translation Lookaside Buffer)* is a small, very fast cache that stores recent page-number → frame-number translations. The *hit ratio* is the fraction of lookups found in the TLB.
 
@@ -2423,6 +2883,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Higher hit ratio → EMAT moves closer to c + m.
    - With a k-level page table, a miss costs c + (k + 1)m.
 
+   </details>
+
 13. **32-bit virtual addresses, 8 KB pages, 4-byte page table entries, single-level page table. The page table size is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
    (a) 4 MB  
    (b) 2 MB  
@@ -2430,7 +2892,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) 1 MB
 
    answer: b — 2 MB  
-   explanation: **Correct answer: (b) 2 MB.** The page table needs one entry per virtual page: 2^32 / 2^13 = 2^19 entries, and 2^19 × 4 bytes = 2^21 bytes = 2 MB.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 2 MB.** The page table needs one entry per virtual page: 2^32 / 2^13 = 2^19 entries, and 2^19 × 4 bytes = 2^21 bytes = 2 MB.
 
    A *single-level page table* holds one *page table entry (PTE)* for every page in the virtual address space. Each PTE stores a frame number plus control bits (valid, dirty and so on). So:
 
@@ -2459,6 +2925,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Large page tables are reduced with **multilevel (hierarchical) paging**, **hashed page tables** or **inverted page tables** (one entry per physical frame).
    - 2^10 = 1 K, 2^20 = 1 M, 2^30 = 1 G.
 
+   </details>
+
 14. **The first-fit. best-fit and the worst-fit algorithm can be used for** *[nipu bhai mcq 571]*  
    (a) Contiguous allocation of memory  
    (b) Linked allocation of memory  
@@ -2466,7 +2934,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) All of the above
 
    answer: a — Contiguous allocation of memory  
-   explanation: **Correct answer: (a) Contiguous allocation of memory.** First-fit, best-fit and worst-fit are rules for choosing a free hole when each process must get one continuous block of memory.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Contiguous allocation of memory.** First-fit, best-fit and worst-fit are rules for choosing a free hole when each process must get one continuous block of memory.
 
    In *contiguous memory allocation* (variable or dynamic partitioning), every process gets a single unbroken region of RAM. Over time, free memory becomes a list of *holes* of different sizes. When a new process arrives, the OS must pick a hole that is big enough:
 
@@ -2493,6 +2965,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - External fragmentation is fixed by **compaction** (moving processes together) or avoided by **paging**.
    - Fixed partitioning causes **internal** fragmentation; variable partitioning causes **external** fragmentation.
 
+   </details>
+
 15. **____ Address is an actual location in main memory whereas ____ address is a reference to a memory location.** *[nipu bhai mcq 554]*  
    (a) Absolute address and physical address  
    (b) Physical address and virtual address  
@@ -2500,7 +2974,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) None
 
    answer: b — Physical address and virtual address  
-   explanation: **Correct answer: (b) Physical address and virtual address.** A physical address is the real location of a byte in main memory, while a virtual (logical) address is only a reference that the program uses and that must be translated.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Physical address and virtual address.** A physical address is the real location of a byte in main memory, while a virtual (logical) address is only a reference that the program uses and that must be translated.
 
    The CPU generates *virtual addresses*; each process sees its own address space starting at 0. The *MMU* (Memory Management Unit) translates each virtual address into a *physical address* in RAM while the program runs. Because of this translation, two processes can both use virtual address 1000 but reach different physical locations.
 
@@ -2521,6 +2999,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - Logical and physical addresses are **the same** with compile-time and load-time binding; they **differ** with execution-time binding.
 
+   </details>
+
 16. **Which of the following binding methods generated identical logical and physical addresses?** *[nipu bhai mcq 574]*  
    1. Compile time
    2. Load time
@@ -2532,7 +3012,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) 3 only
 
    answer: a — 1 and 2 only  
-   explanation: **Correct answer: (a) 1 and 2 only.** Compile-time and load-time binding produce identical logical and physical addresses; only execution-time binding makes them different.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 1 and 2 only.** Compile-time and load-time binding produce identical logical and physical addresses; only execution-time binding makes them different.
 
    *Address binding* means fixing the final memory address of a program's instructions and data. It can happen at three times:
 
@@ -2555,6 +3039,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - Most modern operating systems use **execution-time binding**; it needs hardware support (MMU, relocation register).
 
+   </details>
+
 17. **A system contains 16 MB of primary memory and fixed partitions, all of the size 65536 bytes What is the minimum number of bits needed in an entry in the process table to record all of the partitions.** *[nipu bhai mcq 574]*  
    (a) 8 bits  
    (b) 16 bits  
@@ -2562,7 +3048,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) 64 bits
 
    answer: a — 8 bits  
-   explanation: **Correct answer: (a) 8 bits.** 16 MB divided into 64 KB partitions gives 2^24 / 2^16 = 2^8 = 256 partitions, and 8 bits are enough to number 256 partitions.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 8 bits.** 16 MB divided into 64 KB partitions gives 2^24 / 2^16 = 2^8 = 256 partitions, and 8 bits are enough to number 256 partitions.
 
    In *fixed partitioning*, main memory is cut in advance into partitions of a set size. The *process table* (the OS's list of processes) must store which partition a process is in. The number of bits needed for this is log2(number of partitions).
 
@@ -2587,6 +3077,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - In this system, the limit register needs 16 bits and a full physical address needs 24 bits (8 for partition + 16 for offset).
    - Fixed partitioning suffers from **internal fragmentation** (unused space inside a partition) and limits the degree of multiprogramming to the number of partitions.
 
+   </details>
+
 18. **Consider an address of 16 bit, with 4 bit as segment number, then maximum possible segment size is** *[nipu bhai mcq 575]*  
    (a) 16  
    (b) 65536  
@@ -2594,7 +3086,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) 12
 
    answer: c — 4096  
-   explanation: **Correct answer: (c) 4096.** Of the 16 address bits, 4 select the segment, so the remaining 12 bits form the offset, and 2^12 = 4096 is the largest possible segment size.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 4096.** Of the 16 address bits, 4 select the segment, so the remaining 12 bits form the offset, and 2^12 = 4096 is the largest possible segment size.
 
    In *segmentation*, a logical address has two parts: a *segment number (s)* and an *offset (d)* inside that segment. The segment table stores each segment's *base* (start address) and *limit* (length). The offset must be smaller than the limit. Since the offset field has a fixed number of bits, it decides the maximum size a segment can ever have.
 
@@ -2619,6 +3115,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Physical address = base + offset, but only if offset < limit; otherwise a trap (segmentation fault).
    - Segmentation has variable-size segments, so it causes **external** fragmentation but no internal fragmentation.
 
+   </details>
+
 19. **Consider the 23 bit logical address specified as** *[nipu bhai mcq 576]*  
    | Segment | Page | Words |
    |---|---|---|
@@ -2631,7 +3129,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) 512K words
 
    answer: c — 256 K words  
-   explanation: **Correct answer: (c) 256 K words.** The segment number takes 5 of the 23 bits, so the page and word fields together (9 + 9 = 18 bits) address one segment, and 2^18 words = 256 K words.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 256 K words.** The segment number takes 5 of the 23 bits, so the page and word fields together (9 + 9 = 18 bits) address one segment, and 2^18 words = 256 K words.
 
    This is *segmented paging*: the logical address is split into a segment number, a page number inside that segment, and a word offset inside that page. One segment can hold at most 2^9 = 512 pages, and each page holds 2^9 = 512 words. So the largest segment is 512 × 512 words.
 
@@ -2654,6 +3156,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - In segmented paging each segment has its own page table, which removes external fragmentation of segments.
    - Quick powers: 2^16 = 64 K, 2^17 = 128 K, 2^18 = 256 K, 2^19 = 512 K, 2^20 = 1 M.
 
+   </details>
+
 20. **LRU stands for:** *[nipu bhai mcq 587]*  
    (a) Least Recently Used  
    (b) Least Repeated Use  
@@ -2661,7 +3165,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Least Referenced Unit
 
    answer: a — Least Recently Used  
-   explanation: **Correct answer: (a) Least Recently Used.** LRU is a page replacement algorithm that removes the page which has not been used for the longest time.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Least Recently Used.** LRU is a page replacement algorithm that removes the page which has not been used for the longest time.
 
    When RAM is full and a new page must be loaded, the OS must pick a *victim* page to remove. LRU uses the recent past to guess the future: a page not used for a long time is probably not needed soon. It performs close to the Optimal algorithm and does not suffer from Belady's anomaly. It needs extra hardware or bookkeeping (counters, a stack, or reference bits) to know when each page was last used.
 
@@ -2685,6 +3193,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - LRU can be implemented with a **counter** (time of last use) per page or a **stack** of page numbers; the Clock (second-chance) algorithm approximates it.
    - LRU is also widely used for cache replacement.
 
+   </details>
+
 21. **A FIFO replacement algorithm associates with each page the** *[nipu bhai mcq 570]*  
    (a) time it was brought into memory  
    (b) size of the page in memory  
@@ -2692,7 +3202,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) all of the mentioned
 
    answer: a — time it was brought into memory  
-   explanation: **Correct answer: (a) time it was brought into memory.** FIFO needs to know which page entered memory first, so it links each page with its loading time (or simply keeps pages in a queue in loading order).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) time it was brought into memory.** FIFO needs to know which page entered memory first, so it links each page with its loading time (or simply keeps pages in a queue in loading order).
 
    *FIFO (First In, First Out)* page replacement removes the page that has been in memory the longest. In practice the OS keeps a FIFO queue: a newly loaded page goes to the tail, and the victim is always taken from the head. FIFO does not care how often or how recently a page is used, only when it arrived.
 
@@ -2712,6 +3226,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - FIFO suffers from **Belady's anomaly** (more frames can give more faults).
    - Second-chance (Clock) improves FIFO by giving a page with reference bit = 1 another chance.
 
+   </details>
+
 22. **If there are 32 segments, each of size 1 K bytes, then the logical address should have** *[nipu bhai mcq 572]*  
    (a) 13 bits  
    (b) 14 bits  
@@ -2719,7 +3235,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) 16 bits
 
    answer: c — 15 bits  
-   explanation: **Correct answer: (c) 15 bits.** 5 bits are needed to choose one of 32 segments and 10 bits to choose one of the 1024 bytes inside a 1 KB segment, so the logical address needs 5 + 10 = 15 bits.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 15 bits.** 5 bits are needed to choose one of 32 segments and 10 bits to choose one of the 1024 bytes inside a 1 KB segment, so the logical address needs 5 + 10 = 15 bits.
 
    In *segmentation*, a logical address = *segment number* + *offset* inside the segment. Each field must be just wide enough to count all its possible values. The bits needed to count N values = log2(N).
 
@@ -2746,6 +3266,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Physical address = base (from the segment table) + offset, if offset < limit.
    - 2^10 = 1 K, 2^5 = 32, 2^15 = 32 K.
 
+   </details>
+
 23. **Consider a system with 80% hit ratio, 50 ns time search the associative registers, 750 ns to access memory. Find the effective access time.** *[nipu bhai mcq 575]*  
    (a) 640 ns  
    (b) 950 ns  
@@ -2753,7 +3275,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) 800 ns
 
    answer: b — 950 ns  
-   explanation: **Correct answer: (b) 950 ns.** A hit costs 50 + 750 = 800 ns, a miss costs 50 + 750 + 750 = 1550 ns, and 0.8 × 800 + 0.2 × 1550 = 640 + 310 = 950 ns.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 950 ns.** A hit costs 50 + 750 = 800 ns, a miss costs 50 + 750 + 750 = 1550 ns, and 0.8 × 800 + 0.2 × 1550 = 640 + 310 = 950 ns.
 
    The *associative registers* here are the *TLB* (Translation Lookaside Buffer), a small fast memory that stores recent page-to-frame translations. The *hit ratio* is the share of lookups found there.
 
@@ -2783,6 +3309,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - If the TLB and memory are searched in parallel, do not add the TLB time on a miss.
    - Higher hit ratio → lower EAT.
 
+   </details>
+
 24. **In pages memory, the page hit ratio is unity. The time required to access a page in primary memory is 20 ns, then the average time required to access page is** *[nipu bhai mcq 577]*  
    (a) 14 ns  
    (b) 20 ns  
@@ -2790,7 +3318,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) 10 ns
 
    answer: b — 20 ns  
-   explanation: **Correct answer: (b) 20 ns.** A hit ratio of unity (1, i.e. 100%) means every page access is a hit, so the average access time is exactly the primary-memory access time, 20 ns.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 20 ns.** A hit ratio of unity (1, i.e. 100%) means every page access is a hit, so the average access time is exactly the primary-memory access time, 20 ns.
 
    The *hit ratio* is the fraction of accesses where the page is already in primary memory. The average (effective) access time mixes the hit time and the miss time:
 
@@ -2811,6 +3343,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - For demand paging: EAT = (1 − p) × memory time + p × page-fault service time, where p is the page-fault rate.
    - Even a tiny page-fault rate makes EAT much larger, because a page fault (disk access) takes milliseconds while memory takes nanoseconds.
 
+   </details>
+
 25. **The minimum number of page frames that must be allocated to a running process in a virtual memory environment is determined by ____________** *[nipu bhai mcq 586]*  
    (a) the instruction set architecture  
    (b) page size  
@@ -2818,7 +3352,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) number of processes in memory
 
    answer: a — the instruction set architecture  
-   explanation: **Correct answer: (a) the instruction set architecture.** The minimum number of frames a process must get equals the largest number of pages one machine instruction can touch, and that depends on the instruction set.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) the instruction set architecture.** The minimum number of frames a process must get equals the largest number of pages one machine instruction can touch, and that depends on the instruction set.
 
    A page fault can occur in the middle of an instruction. After the fault is handled, the instruction is restarted from the beginning. If the instruction needs several pages at once (the page holding the instruction itself plus pages for each memory operand), all of them must be in memory together. Otherwise the instruction would keep faulting and never finish. So the CPU's instruction format and addressing modes, that is, its *instruction set architecture (ISA)*, fix the floor. Example: the IBM 370 move-character instruction can span two pages for the instruction and two each for the source and destination, needing up to 6 frames.
 
@@ -2836,6 +3374,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - **Global replacement** can take a frame from any process; **local replacement** only from the process's own frames.
    - Giving a process fewer frames than it actively needs leads to **thrashing**.
 
+   </details>
+
 26. **Example 1: Determine the page faults when FIFO is applied to the following string with 3 frames 2, 4, 3, 1, 5, 3, 2, 5, 3, 1, 4, 2** *[nipu bhai mcq 569]*  
    ![FIFO page fault table](images/os-p569-q85-fifo-page-fault-table.jpg)
 
@@ -2845,7 +3385,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) 7
 
    answer: a — 10  
-   explanation: **Correct answer: (a) 10.** FIFO (First In, First Out) always throws out the page that came into memory first. With 3 frames, this string gives 10 page faults and only 2 hits.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 10.** FIFO (First In, First Out) always throws out the page that came into memory first. With 3 frames, this string gives 10 page faults and only 2 hits.
 
    A *page fault* happens when the CPU asks for a page that is not in any frame. A *hit* happens when the page is already there. FIFO keeps the pages in a queue: a new page joins the back, and on a fault with full frames, the page at the front (the oldest) is removed.
 
@@ -2879,6 +3423,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Optimal: remove the page that will not be used for the longest time in the future; gives the fewest faults.
    - Hit ratio = hits / total references (here 2/12).
 
+   </details>
+
 27. **Virtual memory is** *[nipu bhai mcq 570]*  
    (a) An extremely large main memory  
    (b) An extremely large secondary memory  
@@ -2886,7 +3432,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) A type of memory used in super computers
 
    answer: c — An illusion of an extremely large memory  
-   explanation: **Correct answer: (c) An illusion of an extremely large memory.** Virtual memory is a technique that makes each program feel it has a very large main memory, even though the real RAM is small.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) An illusion of an extremely large memory.** Virtual memory is a technique that makes each program feel it has a very large main memory, even though the real RAM is small.
 
    *Virtual memory* works by keeping only the needed parts of a program in RAM. The rest stays on the hard disk (in a *swap area*). Each program uses *virtual addresses*. A hardware unit called the *MMU* (Memory Management Unit) turns these into real *physical addresses* using a *page table*. When a needed page is not in RAM, the OS brings it in from the disk. So the large memory is not real hardware; it is an illusion built from RAM + disk.
 
@@ -2905,6 +3455,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Too many page faults → **thrashing**.
    - Drawback: disk is slow, so heavy use of virtual memory slows the system.
 
+   </details>
+
 28. **Page fault occurs when** *[nipu bhai mcq 570], [nipu bhai mcq 585]*  
    (a) The page is corrupted by application software  
    (b) The page is in main memory  
@@ -2912,7 +3464,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) The tries to divide a number by 0
 
    answer: c — The page is not in main memory  
-   explanation: **Correct answer: (c) The page is not in main memory.** A page fault is raised when a program uses a page that is valid but is not loaded in RAM at that moment.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) The page is not in main memory.** A page fault is raised when a program uses a page that is valid but is not loaded in RAM at that moment.
 
    In *paging*, a program is split into equal blocks called *pages*, and RAM is split into blocks of the same size called *frames*. The page table has a *valid–invalid bit* for each page. When the CPU uses a page whose bit says "not in memory", the hardware traps to the operating system. This trap is the *page fault*. The OS then:
    - finds the page on disk,
@@ -2932,6 +3488,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Very frequent page faults → **thrashing**.
    - With demand paging, the first use of every page is always a fault.
 
+   </details>
+
 29. **Which of the following page replacement algorithms suffers from Belady's Anomaly?** *[nipu bhai mcq 570], [nipu bhai mcq 571]*  
    (a) Optimal replacement  
    (b) LRU  
@@ -2939,7 +3497,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Both optimal replacement and FIFO
 
    answer: c — FIFO  
-   explanation: **Correct answer: (c) FIFO.** Belady's anomaly means that giving a process *more* frames can produce *more* page faults. FIFO can show this, but Optimal and LRU never do.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) FIFO.** Belady's anomaly means that giving a process *more* frames can produce *more* page faults. FIFO can show this, but Optimal and LRU never do.
 
    Normally, more frames should mean fewer page faults. FIFO breaks this rule for some reference strings because it removes the oldest page, even if that page is still useful. The classic example is the string 1, 2, 3, 4, 1, 2, 5, 1, 2, 3, 4, 5: FIFO gives **9 faults with 3 frames** but **10 faults with 4 frames**.
 
@@ -2965,6 +3527,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - Classic string: 1 2 3 4 1 2 5 1 2 3 4 5 → FIFO: 3 frames = 9 faults, 4 frames = 10 faults.
 
+   </details>
+
 30. **The page replacement policy that sometimes leads to more page faults when the size of the memory is increased is** *[nipu bhai mcq 571]*  
    (a) FIFO  
    (b) LRU  
@@ -2972,7 +3536,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) None of the above
 
    answer: a — FIFO  
-   explanation: **Correct answer: (a) FIFO.** The situation where more memory (more frames) leads to more page faults is called *Belady's anomaly*, and FIFO is the policy that shows it.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) FIFO.** The situation where more memory (more frames) leads to more page faults is called *Belady's anomaly*, and FIFO is the policy that shows it.
 
    *FIFO* (First In, First Out) replaces the page that has been in memory the longest. It does not look at how often or how recently a page is used. Because of this, the set of pages kept with 4 frames is not always a superset of the pages kept with 3 frames. For some reference strings, this makes the fault count go up when frames are added. Example: string 1 2 3 4 1 2 5 1 2 3 4 5 gives 9 faults with 3 frames but 10 faults with 4 frames.
 
@@ -2988,6 +3556,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Stack property: pages in memory with n frames ⊆ pages in memory with n+1 frames.
    - Not every string shows the anomaly under FIFO; only some do.
 
+   </details>
+
 31. **Overlay is** *[nipu bhai mcq 571]*  
    (a) A part of an operating system  
    (b) A specific memory location  
@@ -2995,7 +3565,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Overloading the system with many user fie
 
    answer: c — A single contiguous memory that was used in the olden days for running large programsby swapping  
-   explanation: **Correct answer: (c) A single contiguous memory that was used in the olden days for running large programs by swapping.** Overlaying is an old technique that lets a program larger than memory run by keeping only the needed part in one memory area and swapping other parts into the same area when required.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) A single contiguous memory that was used in the olden days for running large programs by swapping.** Overlaying is an old technique that lets a program larger than memory run by keeping only the needed part in one memory area and swapping other parts into the same area when required.
 
    Before virtual memory existed, a program had to fit in main memory. With *overlays*, the programmer splits the program into parts that are not needed at the same time. A small fixed part (such as common routines) always stays in memory. The other parts take turns using the same memory region: when one part finishes, the next part is loaded over it ("overlaid"). The overlay plan is made by the **programmer**, not by the OS.
 
@@ -3013,6 +3587,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Classic example: two-pass assembler — Pass 1 and Pass 2 share the same area; symbol table and common routines stay loaded.
    - Replaced in modern systems by **virtual memory**, which does the same job automatically.
 
+   </details>
+
 32. **Fragmentation is** *[nipu bhai mcq 571]*  
    (a) Dividing the secondary memory into equalsized fragments  
    (b) Dividing the main memory into equal-sizefragments  
@@ -3020,7 +3596,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Fragments of memory words unused in a page
 
    answer: d — Fragments of memory words unused in a page  
-   explanation: **Correct answer: (d) Fragments of memory words unused in a page.** Fragmentation means memory that is wasted because it cannot be used. In paging, the unused words left inside a page are exactly such waste.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Fragments of memory words unused in a page.** Fragmentation means memory that is wasted because it cannot be used. In paging, the unused words left inside a page are exactly such waste.
 
    *Fragmentation* happens when free memory exists but is broken into pieces that are too small or are locked inside an allocated block, so it cannot be given to a process. There are two kinds:
    - *Internal fragmentation*: a process gets a block bigger than it needs, and the extra space inside the block is wasted. Example: page size is 4 KB and a process needs 9 KB. It gets 3 pages (12 KB), so 3 KB in the last page is unused.
@@ -3045,6 +3625,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Cure for external fragmentation: **compaction** or paging.
    - Average internal waste in paging ≈ half a page per process.
 
+   </details>
+
 33. **In partitioned memory allocation scheme, the** *[nipu bhai mcq 572]*  
    (a) Best fit algorithm is always better than the first fit algorithm.  
    (b) First fit algorithm is always better than the best fit algorithm.  
@@ -3052,7 +3634,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) None of these
 
    answer: c — Superiority of the first fit and best-fit algorithms depend on the sequence of memory requests.  
-   explanation: **Correct answer: (c) Superiority of the first fit and best-fit algorithms depend on the sequence of memory requests.** Neither algorithm wins every time; which one is better depends on the order and sizes of the requests.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Superiority of the first fit and best-fit algorithms depend on the sequence of memory requests.** Neither algorithm wins every time; which one is better depends on the order and sizes of the requests.
 
    In *partitioned (variable) allocation*, free memory is a list of *holes*. When a process arrives, the OS picks a hole:
    - *First fit*: take the first hole that is big enough. It is fast because it stops searching early.
@@ -3076,6 +3662,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - All of them suffer from **external fragmentation**.
 
+   </details>
+
 34. **In a paged segmented scheme of memory management, the segment table itself must have a page table because** *[nipu bhai mcq 572]*  
    (a) The segment table is often too large to fit inone page  
    (b) Each segment is spread over a number of pages  
@@ -3083,7 +3671,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) The processor's description base register points to a page table
 
    answer: a — The segment table is often too large to fit inone page  
-   explanation: **Correct answer: (a) The segment table is often too large to fit in one page.** When the segment table grows bigger than one page, it cannot be kept as one contiguous block, so the segment table itself is split into pages and needs its own page table.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) The segment table is often too large to fit in one page.** When the segment table grows bigger than one page, it cannot be kept as one contiguous block, so the segment table itself is split into pages and needs its own page table.
 
    In *segmentation*, a program is divided into variable-size logical parts called *segments* (code, data, stack, and so on). A *segment table* stores the base and limit of each segment. If a process has a very large number of segments, the segment table becomes large too. A large table that must sit in one contiguous block brings back the same problem paging was made to solve (finding a big free contiguous area). So the system pages the segment table: it is broken into page-size pieces, and a page table is used to find each piece. This question appears as GATE CSE 1995.
 
@@ -3099,6 +3691,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Logical address in segmentation + paging: (segment no., page no., offset).
    - Intel x86 (protected mode) combined segmentation with paging.
 
+   </details>
+
 35. **Locality of reference implies that the page reference being made by a process** *[nipu bhai mcq 573]*  
    (a) Will always be to the page used in the previous page reference.  
    (b) Is likely to be one of the pages used in the last few page references.  
@@ -3106,7 +3700,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Will always leads to a page fault.
 
    answer: b — Is likely to be one of the pages used in the last few page references.  
-   explanation: **Correct answer: (b) Is likely to be one of the pages used in the last few page references.** Locality of reference says a program tends to keep using the same small set of pages for a while, so the next reference is very likely to be a recently used page.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Is likely to be one of the pages used in the last few page references.** Locality of reference says a program tends to keep using the same small set of pages for a while, so the next reference is very likely to be a recently used page.
 
    *Locality of reference* is the habit of programs to access a small part of their memory at any one time. It has two forms:
    - *Temporal locality*: a location used recently will probably be used again soon (for example, a loop variable).
@@ -3126,6 +3724,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - If the frames given are smaller than the working set (locality), the process **thrashes**.
    - Loops and arrays show strong locality; random jumps (like linked lists spread in memory) show weak locality.
 
+   </details>
+
 36. **Dirty bit for a page in a page table** *[nipu bhai mcq 573]*  
    (a) Helps avoid unnecessary writes on a pagingdevice  
    (b) Helps maintain LRU information  
@@ -3133,7 +3733,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) None of these
 
    answer: a — Helps avoid unnecessary writes on a pagingdevice  
-   explanation: **Correct answer: (a) Helps avoid unnecessary writes on a paging device.** The dirty bit tells the OS whether a page was changed after it was loaded. If it was not changed, the page can be thrown away without writing it back to disk.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Helps avoid unnecessary writes on a paging device.** The dirty bit tells the OS whether a page was changed after it was loaded. If it was not changed, the page can be thrown away without writing it back to disk.
 
    Each page table entry has some extra bits. The *dirty bit* (also called the *modify bit*) is set to 1 by hardware whenever the CPU writes to that page. When the OS must remove a page from RAM (page replacement):
    - Dirty bit = 0: the copy on disk is still correct, so the OS simply reuses the frame. No disk write is needed.
@@ -3156,6 +3760,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    | Protection | Read / write / execute rights |
    | Caching disabled | Do not cache this page (used for device memory) |
 
+   </details>
+
 37. **Suppose that a certain computer will paged virtual memory has 4 KB pages, a 32-bit byte- addressable virtual address space and, 30 bit byte-addressable physical address space. The system manages an inverted page table. Where each entry includes the page number plus 12 overhead bits. How big is the basic inverted page table including page number and overhead bits?** *[nipu bhai mcq 573]*  
    (a) 2^10 B  
    (b) 2^20 B  
@@ -3163,7 +3769,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) 2^32 B
 
    answer: b — 2^20 B  
-   explanation: **Correct answer: (b) 2^20 B.** An inverted page table has one entry per physical frame. There are 2^18 frames and each entry is 32 bits (4 bytes), so the table is 2^18 × 4 = 2^20 bytes.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 2^20 B.** An inverted page table has one entry per physical frame. There are 2^18 frames and each entry is 32 bits (4 bytes), so the table is 2^18 × 4 = 2^20 bytes.
 
    An *inverted page table* turns the normal idea around. A normal page table has one entry for every *virtual page* of a process. An inverted page table has one entry for every *physical frame* in RAM, shared by all processes. So its size depends on the physical memory, not on the virtual address space.
 
@@ -3188,6 +3798,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Saves memory, but lookup needs a **search**, so hashing and a TLB are used.
    - Sharing pages is harder, since each frame has only one entry.
 
+   </details>
+
 38. **Which of the following statements is true?** *[nipu bhai mcq 574]*  
    (a) Segmentation is faster then paging  
    (b) Paging is faster then segmentation.  
@@ -3195,7 +3807,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) None of these
 
    answer: b — Paging is faster then segmentation.  
-   explanation: **Correct answer: (b) Paging is faster than segmentation.** Standard comparisons (for example, GeeksforGeeks' paging vs segmentation table) list paging as faster, because fixed-size pages make address translation and memory allocation simple.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Paging is faster than segmentation.** Standard comparisons (for example, GeeksforGeeks' paging vs segmentation table) list paging as faster, because fixed-size pages make address translation and memory allocation simple.
 
    *Paging* divides memory into equal, fixed-size blocks (pages and frames). Translation only needs to split the address into page number and offset, look up the frame, and join the frame number with the offset. Any free frame can hold any page, so allocation is quick.
 
@@ -3217,6 +3833,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    | Speed | Faster | Slower |
    | Address | page no. + offset | segment no. + offset |
 
+   </details>
+
 39. **Consider a paging system with 16 MB of physical memory, 256 pages of logical address space and a page size of 1 KB.** *[nipu bhai mcq 574]*  
    How many bits are in logical address space
 
@@ -3226,7 +3844,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) 16 bits
 
    answer: c — 18 bits  
-   explanation: **Correct answer: (c) 18 bits.** The logical address space is 256 pages × 1 KB = 2^8 × 2^10 = 2^18 bytes, so 18 bits are needed to address every byte.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 18 bits.** The logical address space is 256 pages × 1 KB = 2^8 × 2^10 = 2^18 bytes, so 18 bits are needed to address every byte.
 
    A *logical (virtual) address* is the address a program uses. In paging it has two parts: a *page number* and an *offset* inside the page. The number of bits needed is log₂ of the size of the logical address space.
 
@@ -3248,6 +3870,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Page size = frame size, so the **offset bits are the same** in both addresses.
    - Number of frames = physical memory / frame size (here 2^24 / 2^10 = 2^14 frames).
 
+   </details>
+
 40. **A page frame needed how many memory space?** *[nipu bhai mcq 575]*  
    (a) 1 KB  
    (b) 2 KB  
@@ -3255,7 +3879,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) 3 KB
 
    answer: a — 1 KB  
-   explanation: **Correct answer: (a) 1 KB.** This question follows the previous one, where the page size is 1 KB. A page frame is always the same size as a page, so each frame needs 1 KB of memory.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 1 KB.** This question follows the previous one, where the page size is 1 KB. A page frame is always the same size as a page, so each frame needs 1 KB of memory.
 
    In *paging*, the logical memory of a process is cut into *pages*, and physical memory (RAM) is cut into *frames*. A page is loaded into a frame, so the two must be exactly the same size. That is why the offset part of the logical address and the physical address has the same number of bits.
 
@@ -3273,6 +3901,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Number of pages = logical memory / page size.
    - Bigger pages → smaller page table but more internal fragmentation.
 
+   </details>
+
 41. **In a simple paging system with 2^24 bytes of physical memory, 256 pages of logical address space, and a page size of 2^10 bytes, how many bits are in logical address.** *[nipu bhai mcq 575]*  
    (a) 4  
    (b) 14  
@@ -3280,7 +3910,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) 18
 
    answer: d — 18  
-   explanation: **Correct answer: (d) 18.** The logical address space is 256 pages × 2^10 bytes = 2^8 × 2^10 = 2^18 bytes, so the logical address has 18 bits.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 18.** The logical address space is 256 pages × 2^10 bytes = 2^8 × 2^10 = 2^18 bytes, so the logical address has 18 bits.
 
    In *paging*, a logical address = *page number* + *offset*. The page number picks one of the pages, and the offset picks a byte inside that page.
 
@@ -3302,6 +3936,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Offset bits are the same in both, because page size = frame size.
    - Page table entries = number of pages (here 256); each entry holds a frame number (here 14 bits).
 
+   </details>
+
 42. **Assume a machine with 64 MB physical memory and 32 bits virtual address space. If the page size is 4 KB, what is the approximate size of the page table?** *[nipu bhai mcq 575]*  
    (a) 16 MB  
    (b) 1 MB  
@@ -3309,7 +3945,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) 2 MB
 
    answer: d — 2 MB  
-   explanation: **Correct answer: (d) 2 MB.** The page table has 2^20 entries, and each entry needs a 14-bit frame number (about 2 bytes). So the size is about 2^20 × 2 B = 2 MB.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 2 MB.** The page table has 2^20 entries, and each entry needs a 14-bit frame number (about 2 bytes). So the size is about 2^20 × 2 B = 2 MB.
 
    A *page table* has one entry for every page of the virtual address space. Each entry must store the *frame number* where that page sits in physical memory.
 
@@ -3331,6 +3971,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Entry size ≥ frame number bits = log₂(physical memory / page size), plus any control bits.
    - Large page tables are reduced with **multi-level paging**, **hashed** or **inverted** page tables.
 
+   </details>
+
 43. **On a system using simple segmentation, following is the segment table:** *[nipu bhai mcq 576]*  
    | Segment | Base | Length |
    |---|---|---|
@@ -3346,7 +3988,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) 800
 
    answer: a — 720  
-   explanation: **Correct answer: (a) 720.** Logical address 3.222 means segment 3, offset 222. Segment 3 has base 498 and length 302. Since 222 < 302, the address is valid, and the physical address = 498 + 222 = 720.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 720.** Logical address 3.222 means segment 3, offset 222. Segment 3 has base 498 and length 302. Since 222 < 302, the address is valid, and the physical address = 498 + 222 = 720.
 
    In *segmentation*, a logical address has two parts: (*segment number*, *offset*). The *segment table* gives, for each segment, its *base* (start address in physical memory) and its *limit* or length (its size). The hardware does two things:
    - Check: offset < limit. If not, it raises a trap (*segmentation fault*).
@@ -3371,6 +4017,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Segment table registers: **STBR** (base of table) and **STLR** (number of segments).
    - Segmentation gives external fragmentation, but no internal fragmentation.
 
+   </details>
+
 44. **Consider virtual address space of 32 bits and page size is of 4 KB. Consider RAM of 128 KB. Then what will be ratio of page table and inverted page table size if each entry in both is of 4 B?** *[nipu bhai mcq 576]*  
    (a) 2^15:1  
    (b) 2^20:1  
@@ -3378,7 +4026,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) None of these
 
    answer: a — 2^15:1  
-   explanation: **Correct answer: (a) 2^15 : 1.** The normal page table has 2^20 entries (one per virtual page), while the inverted page table has only 2^5 entries (one per frame). With the same entry size, the ratio is 2^20 : 2^5 = 2^15 : 1.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 2^15 : 1.** The normal page table has 2^20 entries (one per virtual page), while the inverted page table has only 2^5 entries (one per frame). With the same entry size, the ratio is 2^20 : 2^5 = 2^15 : 1.
 
    A normal *page table* has one entry for each *page* of the virtual address space. An *inverted page table* has one entry for each *frame* of physical memory. When physical memory is small and the virtual space is huge, the inverted table is much smaller.
 
@@ -3401,6 +4053,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Inverted table saves space but needs a search; hashing and a TLB speed it up.
    - When entry sizes are equal, the ratio is simply pages : frames.
 
+   </details>
+
 45. **On s system using paging and segmentation, the virtual address space consists of up to 8 segments where each segment can be upto 2^29 bytes long. The hard ware pages each segment into 256 bytes pages. How many bits in the virtual address specify the page number?** *[nipu bhai mcq 576]*  
    (a) 32  
    (b) 3  
@@ -3408,7 +4062,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) 21
 
    answer: d — 21  
-   explanation: **Correct answer: (d) 21.** Each segment can be 2^29 bytes, and each page is 256 = 2^8 bytes, so one segment has 2^29 / 2^8 = 2^21 pages. Picking one of 2^21 pages needs 21 bits.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 21.** Each segment can be 2^29 bytes, and each page is 256 = 2^8 bytes, so one segment has 2^29 / 2^8 = 2^21 pages. Picking one of 2^21 pages needs 21 bits.
 
    This system uses *segmentation with paging*: the virtual address is first split into a *segment number*, and each segment is then divided into fixed-size *pages*. So the virtual address has three fields: segment number, page number (inside the segment), and offset (inside the page).
 
@@ -3433,6 +4091,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Offset bits = log₂(page size).
    - Each segment has its **own page table**; the segment table entry points to it.
 
+   </details>
+
 46. **Match List-I with List-II select the correct answer using the codes given below the lists:** *[nipu bhai mcq 577], [nipu bhai mcq 555]*  
    | List-I | List-II |
    |---|---|
@@ -3449,7 +4109,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    | (d) | 3 | 1 | 4 | 2 |
 
    answer: d — 3 1 4 2  
-   explanation: **Correct answer: (d) A-3, B-1, C-4, D-2.** Next fit continues from where it stopped last time, the buddy system splits memory into small blocks, best fit is fastest when holes are sorted by size, and first fit is fastest when holes are sorted by address.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) A-3, B-1, C-4, D-2.** Next fit continues from where it stopped last time, the buddy system splits memory into small blocks, best fit is fastest when holes are sorted by size, and first fit is fastest when holes are sorted by address.
 
    These are ways to choose a free *hole* (free memory block) for a new request:
    - **A. Next fit → 3.** It works like first fit, but it does not restart from the beginning. It continues searching from the place where it left off last time.
@@ -3470,6 +4134,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - First fit: fastest in general. Best fit: smallest leftover holes. Worst fit: largest leftover hole.
    - Variable partitioning methods suffer from **external fragmentation**.
 
+   </details>
+
 47. **Thrashing** *[nipu bhai mcq 579]*  
    (a) Reduces page I/O  
    (b) Decreases the degree of multiprogramming  
@@ -3477,7 +4143,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Improves the system performance
 
    answer: c — Implies excessive page I/O  
-   explanation: **Correct answer: (c) Implies excessive page I/O.** Thrashing is the state where the system spends most of its time moving pages between RAM and disk instead of doing useful work.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Implies excessive page I/O.** Thrashing is the state where the system spends most of its time moving pages between RAM and disk instead of doing useful work.
 
    When too many processes are in memory, each one gets too few *frames*. A process then keeps needing pages that are not in RAM, so *page faults* happen again and again. The disk becomes busy with page reads and writes (page I/O), while the CPU sits idle waiting. The OS sees low CPU use and may load even more processes, which makes things worse. This question appears as GATE CSE 1997.
 
@@ -3495,6 +4165,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Solutions: **working set model**, **page fault frequency (PFF)** control, local page replacement, suspending some processes, adding RAM.
    - If the frames given < the process's locality (working set) → thrashing.
 
+   </details>
+
 48. **On a system the average process size be 128 KB and each page entry requires 8 bytes then what will be the optimal page size.** *[nipu bhai mcq 579]*  
    (a) 1024 bytes  
    (b) 1448 bytes  
@@ -3502,7 +4174,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) 2048 bytes
 
    answer: b — 1448 bytes  
-   explanation: **Correct answer: (b) 1448 bytes.** The page size that gives the least overhead is $p = \sqrt{2se}$. With s = 128 KB and e = 8 bytes, $p = \sqrt{2 \times 2^{17} \times 2^3} = \sqrt{2^{21}} = 2^{10}\sqrt{2} \approx 1448$ bytes.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 1448 bytes.** The page size that gives the least overhead is $p = \sqrt{2se}$. With s = 128 KB and e = 8 bytes, $p = \sqrt{2 \times 2^{17} \times 2^3} = \sqrt{2^{21}} = 2^{10}\sqrt{2} \approx 1448$ bytes.
 
    Choosing a page size is a trade-off between two kinds of waste:
    - *Page table overhead*: smaller pages mean more pages, so a bigger page table. A process of size s needs s/p entries of e bytes each = $se/p$ bytes.
@@ -3525,6 +4201,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Large pages: smaller page table, faster disk transfer, more internal fragmentation.
    - Average internal fragmentation per process = half a page.
 
+   </details>
+
 49. **Thrashing is caused by:** *[nipu bhai mcq 586]*  
    (a) Too many processes  
    (b) Low CPU usage  
@@ -3532,7 +4210,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) No deadlock
 
    answer: a — Too many processes  
-   explanation: **Correct answer: (a) Too many processes.** Thrashing is *caused* by a very high degree of multiprogramming: so many processes are in memory that none of them gets enough frames. "Excessive paging" is what thrashing *is*, not what causes it.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Too many processes.** Thrashing is *caused* by a very high degree of multiprogramming: so many processes are in memory that none of them gets enough frames. "Excessive paging" is what thrashing *is*, not what causes it.
 
    *Thrashing* is the state where the OS spends more time swapping pages between RAM and disk than running processes. It starts like this:
    - Too many processes are loaded, so each gets only a few *frames*.
@@ -3553,6 +4235,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Fix: **working set model**, **page fault frequency** control, reduce multiprogramming, add RAM.
    - Local page replacement limits thrashing to one process; global replacement can spread it.
 
+   </details>
+
 50. **Paging eliminates:** *[nipu bhai mcq 586]*  
    (a) Internal fragmentation  
    (b) External fragmentation  
@@ -3560,7 +4244,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Neither
 
    answer: b — External fragmentation  
-   explanation: **Correct answer: (b) External fragmentation.** In paging, memory is split into equal frames, and any free frame can hold any page, so scattered free holes are never a problem. But the last page of a process may be partly empty, so internal fragmentation still exists.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) External fragmentation.** In paging, memory is split into equal frames, and any free frame can hold any page, so scattered free holes are never a problem. But the last page of a process may be partly empty, so internal fragmentation still exists.
 
    *External fragmentation* means there is enough free memory in total, but it is broken into small, separate holes, so a large request cannot be met. *Internal fragmentation* means space is wasted *inside* an allocated block.
 
@@ -3583,6 +4271,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - **Compaction** is another way to solve external fragmentation, but it is slow.
 
+   </details>
+
 51. **Segmentation allows:** *[nipu bhai mcq 587]*  
    (a) Variable-size memory allocation  
    (b) Fixed-size allocation  
@@ -3590,7 +4280,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Paging
 
    answer: a — Variable-size memory allocation  
-   explanation: **Correct answer: (a) Variable-size memory allocation.** Segmentation divides a program into logical parts (segments) of different sizes, and each segment gets exactly as much memory as it needs.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Variable-size memory allocation.** Segmentation divides a program into logical parts (segments) of different sizes, and each segment gets exactly as much memory as it needs.
 
    In *segmentation*, the program is seen the way the programmer sees it: as a set of logical units such as the main code, functions, global data, the stack and the heap. Each unit is a *segment*, and segments have different lengths. A logical address is (segment number, offset). The *segment table* stores the *base* (start address) and *limit* (length) of each segment.
 
@@ -3608,6 +4302,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Address check: offset must be < limit, otherwise a trap (segmentation fault).
    - Segments make **sharing and protection** easy (for example, a read-only code segment).
 
+   </details>
+
 52. **Optimal page replacement needs:** *[nipu bhai mcq 587]*  
    (a) Future knowledge  
    (b) Past reference  
@@ -3615,7 +4311,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) None
 
    answer: a — Future knowledge  
-   explanation: **Correct answer: (a) Future knowledge.** The Optimal algorithm replaces the page that will not be used for the longest time in the future, so it must know the future page references.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Future knowledge.** The Optimal algorithm replaces the page that will not be used for the longest time in the future, so it must know the future page references.
 
    *Page replacement* chooses which page to remove from RAM when a page fault occurs and no frame is free. The *Optimal* algorithm (also called OPT or MIN, from Belady) looks ahead in the reference string and removes the page whose next use is farthest away (or never). This gives the lowest possible number of page faults.
 
@@ -3637,6 +4337,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - Optimal gives the **minimum** page faults for any string and frame count.
 
+   </details>
+
 53. **Which of the following is an advantage of using virtual memory?** *[nipu bhai mcq 587]*  
    (a) Faster process execution  
    (b) Greater program size than physical memory  
@@ -3644,7 +4346,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Reduces CPU time
 
    answer: b — Greater program size than physical memory  
-   explanation: **Correct answer: (b) Greater program size than physical memory.** Virtual memory lets a program run even when it is larger than the RAM, because only the parts in use need to be in RAM; the rest stays on disk.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Greater program size than physical memory.** Virtual memory lets a program run even when it is larger than the RAM, because only the parts in use need to be in RAM; the rest stays on disk.
 
    *Virtual memory* gives each process a large *virtual address space*. The OS, with help from the *MMU*, maps virtual pages to physical frames. Pages that are not needed right now are kept on the disk (swap space) and brought in only on demand (*demand paging*). So a program does not need to fit completely in RAM, and more programs can be kept in memory at the same time (higher degree of multiprogramming).
 
@@ -3659,6 +4365,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Implemented by **demand paging** or demand segmentation.
    - Missing page → **page fault** → OS loads it from disk.
 
+   </details>
+
 54. **Which page replacement algorithm suffers from Belady's anomaly?** *[nipu bhai mcq 587]*  
    (a) FIFO  
    (b) LRU  
@@ -3666,7 +4374,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) LFU
 
    answer: a — FIFO  
-   explanation: **Correct answer: (a) FIFO.** With FIFO, giving a process more frames can sometimes increase the number of page faults. This strange effect is called Belady's anomaly.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) FIFO.** With FIFO, giving a process more frames can sometimes increase the number of page faults. This strange effect is called Belady's anomaly.
 
    *FIFO* (First In, First Out) removes the page that entered memory first, whether or not it is still being used. Because it ignores usage, the pages it keeps with n+1 frames are not always a superset of the pages it keeps with n frames. Classic example: the string 1, 2, 3, 4, 1, 2, 5, 1, 2, 3, 4, 5 gives **9 faults with 3 frames** but **10 faults with 4 frames**.
 
@@ -3681,6 +4393,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Not shown by **LRU** and **Optimal** (stack algorithms).
    - Stack property: pages in memory with n frames ⊆ pages in memory with n+1 frames.
 
+   </details>
+
 55. **Which of the following is NOT a page replacement algorithm?** *[nipu bhai mcq 587]*  
    (a) FIFO  
    (b) LRU  
@@ -3688,7 +4402,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Round Robin
 
    answer: d — Round Robin  
-   explanation: **Correct answer: (d) Round Robin.** Round Robin is a *CPU scheduling* algorithm. It decides which process gets the CPU next; it does not decide which page to remove from memory.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Round Robin.** Round Robin is a *CPU scheduling* algorithm. It decides which process gets the CPU next; it does not decide which page to remove from memory.
 
    A *page replacement algorithm* picks a page to remove from RAM when a page fault occurs and all frames are full. FIFO, LRU and Clock are all page replacement algorithms. *Round Robin* instead gives each ready process a fixed time slice called a *time quantum*, and moves to the next process when the slice ends.
 
@@ -3710,6 +4428,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - FIFO appears in both lists (as FIFO for pages and FCFS for CPU), but Round Robin is only for CPU scheduling.
    - Round Robin is preemptive and is used in time-sharing systems.
 
+   </details>
+
 56. **Which of the following is NOT a form of memory management?** *[nipu bhai mcq 588]*  
    (a) Segmentation  
    (b) Paging  
@@ -3717,7 +4437,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Preemption
 
    answer: d — Preemption  
-   explanation: **Correct answer: (d) Preemption.** Preemption is a CPU scheduling idea, not a way of managing memory.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Preemption.** Preemption is a CPU scheduling idea, not a way of managing memory.
 
    **Memory management** is the part of the OS that decides which process gets which part of main memory (RAM), keeps track of free and used memory, and moves data between RAM and disk when needed. Segmentation, paging and swapping are all tools for this job. **Preemption** means the OS takes the CPU away from a running process before it finishes (for example, when its time slice ends or a higher-priority process arrives). That is about *who uses the CPU*, not *where data sits in memory*.
 
@@ -3738,6 +4462,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - Paging causes *internal* fragmentation; segmentation causes *external* fragmentation.
 
+   </details>
+
 57. **Which of the following are valid memory management techniques?** *[nipu bhai mcq 588]*  
    (a) Contiguous memory allocation  
    (b) Paging  
@@ -3745,7 +4471,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) All of the above
 
    answer: d — All of the above  
-   explanation: **Correct answer: (d) All of the above.** Contiguous allocation, paging and segmentation are all standard memory management techniques.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of the above.** Contiguous allocation, paging and segmentation are all standard memory management techniques.
 
    Memory management techniques are divided into two families:
 
@@ -3770,6 +4500,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - **Compaction** fixes external fragmentation by sliding used blocks together.
    - Placement strategies for variable partitions: first fit, best fit, worst fit (first fit is usually fastest).
 
+   </details>
+
 58. **Which of the following is/are advantages of virtual memory ?** *[nipu bhai mcq 751]*  
    (a) Faster access to memory on an average.  
    (b) Processes can be given protected address spaces.  
@@ -3777,7 +4509,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) All
 
    answer: c — Programs larger than the physical memory size can be run  
-   explanation: **Correct answer: (c) Programs larger than the physical memory size can be run.** This is the classic, defining advantage of virtual memory.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Programs larger than the physical memory size can be run.** This is the classic, defining advantage of virtual memory.
 
    **Virtual memory** is a technique where the OS uses part of the disk as if it were extra RAM. A program is split into pages, and only the pages it is using right now are kept in RAM. The rest stay on disk until they are needed. Because of this, a program can be bigger than the real (physical) memory and still run. Each process also gets its own private *virtual address space*, so one process cannot read or damage another's memory — that is why option (b) is also a true benefit.
 
@@ -3796,6 +4532,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - The hardware that translates virtual to physical addresses is the **MMU** (Memory Management Unit).
    - In GATE CS 1999 the answer to the same idea was "protected address spaces **and** larger programs".
 
+   </details>
+
 59. **Which algorithm replaces the page that has not been used for the longest time?** *[nipu bhai mcq 764]*  
    (a) FIFO  
    (b) LRU  
@@ -3803,7 +4541,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Round Robin
 
    answer: b — LRU  
-   explanation: **Correct answer: (b) LRU.** LRU (Least Recently Used) removes the page whose last use is furthest in the past.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) LRU.** LRU (Least Recently Used) removes the page whose last use is furthest in the past.
 
    When a page fault happens and all frames (slots in RAM) are full, the OS must throw one page out. This choice is made by a **page replacement algorithm**. LRU looks back in time: it keeps track of when each page was last used and replaces the one that has gone unused for the longest time. The idea is that a page not used for a long time is unlikely to be needed soon.
 
@@ -3829,6 +4571,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Optimal gives the fewest faults but cannot be built, because the future is unknown; it is used as a benchmark.
    - LRU and Optimal are **stack algorithms**, so they never show Belady's anomaly.
 
+   </details>
+
 ## OS Concepts & Multiprogramming (55)
 
 1. **Which of the following services is not an operating system service?** *[nipu bhai mcq clouditorg exam]*  
@@ -3838,7 +4582,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Error detection
 
    answer: c — System calls  
-   explanation: **Correct answer: (c) System calls.** A system call is not a service by itself; it is the *doorway* a program uses to ask the OS for a service.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) System calls.** A system call is not a service by itself; it is the *doorway* a program uses to ask the OS for a service.
 
    An **operating system service** is a job the OS does for users and programs. The standard list (Silberschatz) is: user interface, program execution, I/O operations, file-system manipulation, communication, error detection, resource allocation, accounting, and protection and security. A **system call** is the programming interface to these services — for example, a program calls `read()` to get the *I/O* and *file* services. So system calls are the *means* of getting a service, not one of the services.
 
@@ -3853,6 +4601,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - System call types: process control (`fork`, `exit`), file management (`open`, `read`), device management, information maintenance (`getpid`, `time`), communication (`pipe`), protection (`chmod`).
    - A system call switches the CPU from **user mode** to **kernel mode**.
 
+   </details>
+
 2. **Which of the following best describes an operating system?** *[nipu bhai mcq clouditorg exam]*  
    (a) A program that translates source code into machine code  
    (b) Software that acts as an interface between the user and the computer hardware  
@@ -3860,7 +4610,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) An application used only for managing files
 
    answer: b — Software that acts as an interface between the user and the computer hardware  
-   explanation: **Correct answer: (b) Software that acts as an interface between the user and the computer hardware.** That is the standard textbook definition of an operating system.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Software that acts as an interface between the user and the computer hardware.** That is the standard textbook definition of an operating system.
 
    An **operating system (OS)** is system software that sits between you (and your applications) and the hardware. It manages the CPU, memory, disks and other devices, and it gives programs a simple, safe way to use them. Without an OS, every program would need to talk to the hardware directly. Examples: Windows, Linux, macOS, Android.
 
@@ -3876,6 +4630,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - **Kernel** = core of the OS; **shell** = command interpreter between user and kernel.
    - First OS for PCs from Microsoft: MS-DOS; Linux kernel was created by Linus Torvalds (1991).
 
+   </details>
+
 3. **When a computer is powered on, the bootstrap program that starts it is usually stored in:** *[nipu bhai mcq clouditorg exam]*  
    (a) RAM  
    (b) Cache memory  
@@ -3883,7 +4639,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) ROM or EEPROM (firmware)
 
    answer: d — ROM or EEPROM (firmware)  
-   explanation: **Correct answer: (d) ROM or EEPROM (firmware).** The bootstrap program must still be there after power is switched off, so it lives in non-volatile memory.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) ROM or EEPROM (firmware).** The bootstrap program must still be there after power is switched off, so it lives in non-volatile memory.
 
    When you turn a computer on, RAM is empty. Something must already be stored in the machine to start everything. That something is the **bootstrap program** (bootstrap loader). It is kept in **ROM** (Read-Only Memory) or **EEPROM** (Electrically Erasable Programmable ROM). Both are **non-volatile** — they keep their contents without power. Software stored this way inside hardware is called **firmware**. The bootstrap program runs self-tests, finds the boot device, and loads the OS kernel from disk into RAM.
 
@@ -3899,6 +4659,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - **Cold boot** = starting from power-off; **warm boot** = restart without cutting power.
    - ROM, PROM, EPROM, EEPROM, flash = non-volatile; RAM, cache, registers = volatile.
 
+   </details>
+
 4. **Which part of the operating system is loaded into memory first during booting and stays there for the whole session?** *[nipu bhai mcq clouditorg exam]*  
    (a) Kernel  
    (b) Shell  
@@ -3906,7 +4668,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Text editor
 
    answer: a — Kernel  
-   explanation: **Correct answer: (a) Kernel.** The kernel is the first part of the OS loaded during booting, and it stays in main memory until the computer shuts down.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Kernel.** The kernel is the first part of the OS loaded during booting, and it stays in main memory until the computer shuts down.
 
    The **kernel** is the core of the operating system. After the boot loader brings it into RAM, it takes control and stays **resident** (always in memory) for the whole session. It must stay there because every program needs it all the time: it schedules processes, manages memory, talks to devices through drivers and handles system calls. Other programs come and go, but the kernel never leaves.
 
@@ -3924,6 +4690,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Kernel types: **monolithic** (Linux), **microkernel** (MINIX, QNX), **hybrid** (Windows NT, macOS XNU), exokernel, nanokernel.
    - In Linux the kernel file is usually `vmlinuz`; the first user process is `init`/`systemd` (PID 1).
 
+   </details>
+
 5. **A user program asks the operating system for a service, such as reading a file, through a:** *[nipu bhai mcq clouditorg exam]*  
    (a) Bootstrap loader  
    (b) Page table  
@@ -3931,7 +4699,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Device controller
 
    answer: c — System call  
-   explanation: **Correct answer: (c) System call.** A system call is how a running program asks the operating system to do something for it, such as reading a file.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) System call.** A system call is how a running program asks the operating system to do something for it, such as reading a file.
 
    User programs run in **user mode**, where they are not allowed to touch hardware directly. When a program needs a protected job done — open a file, read from disk, create a process, send data on the network — it makes a **system call**. The CPU then switches to **kernel mode**, the kernel does the work safely, and control returns to the program with the result. In C, functions like `open()`, `read()` and `fork()` are wrappers around system calls.
 
@@ -3954,6 +4726,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - A system call is triggered by a **software interrupt / trap** instruction.
    - **API** (e.g. POSIX, Win32) is the library layer programmers call; it makes the system call underneath.
 
+   </details>
+
 6. **In which type of kernel are most operating system services run in a separate address space from the core kernel?** *[nipu bhai mcq clouditorg exam]*  
    (a) Monolithic kernel  
    (b) Microkernel  
@@ -3961,7 +4735,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Spooling kernel
 
    answer: b — Microkernel  
-   explanation: **Correct answer: (b) Microkernel.** A microkernel keeps only the bare minimum inside the kernel and runs most OS services as separate programs in user space.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Microkernel.** A microkernel keeps only the bare minimum inside the kernel and runs most OS services as separate programs in user space.
 
    A **microkernel** contains only the most basic functions: low-level memory management, CPU scheduling and **IPC** (inter-process communication, i.e. message passing). Everything else — device drivers, file systems, network stacks — runs as separate *server* processes, each in its **own address space** in user mode. These parts talk to each other by sending messages through the kernel. A **monolithic kernel**, in contrast, puts all OS services together in one big program that runs in a single kernel address space.
 
@@ -3985,6 +4763,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - **Hybrid kernel** mixes both: Windows NT/10, macOS (XNU).
 
+   </details>
+
 7. **The program that reads and interprets the commands typed by a user is called the:** *[nipu bhai mcq clouditorg exam]*  
    (a) Shell  
    (b) Kernel  
@@ -3992,7 +4772,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Linker
 
    answer: a — Shell  
-   explanation: **Correct answer: (a) Shell.** The shell is the command interpreter: it reads what the user types and gets the kernel to carry it out.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Shell.** The shell is the command interpreter: it reads what the user types and gets the kernel to carry it out.
 
    The **shell** is the outer layer of the OS that the user talks to. When you type a command such as `ls` or `dir`, the shell reads it, checks it, and then asks the kernel (through system calls) to run the right program. Then it shows you the result and waits for the next command. It is called a "shell" because it wraps around the kernel. A shell can be text-based (CLI) or graphical (GUI, like Windows Explorer).
 
@@ -4008,6 +4792,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - A **shell script** is a file of shell commands run together.
    - Program build chain: **compiler → assembler → linker → loader**.
 
+   </details>
+
 8. **In a batch operating system:** *[nipu bhai mcq clouditorg exam]*  
    (a) Users interact with the computer directly through a terminal  
    (b) Every task must respond within a strict time limit  
@@ -4015,7 +4801,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Processors in different machines share the workload
 
    answer: c — Users prepare jobs offline and submit them to an operator, with no direct interaction  
-   explanation: **Correct answer: (c) Users prepare jobs offline and submit them to an operator, with no direct interaction.** This is exactly how a batch operating system works.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Users prepare jobs offline and submit them to an operator, with no direct interaction.** This is exactly how a batch operating system works.
 
    In a **batch operating system**, users do not sit at the computer. Each user prepares a *job* (program + data + control instructions) offline — in the early days on punch cards — and hands it to a computer **operator**. The operator groups jobs with similar needs into **batches** and feeds them to the machine. The OS then runs the jobs one after another, automatically. The user gets the output later and cannot interact with the job while it runs.
 
@@ -4039,6 +4829,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - Main drawback of batch: CPU sits **idle during I/O** and turnaround time is long.
 
+   </details>
+
 9. **Which type of operating system suits military and space systems, where input must be processed within a very short, fixed time?** *[nipu bhai mcq clouditorg exam]*  
    (a) Batch OS  
    (b) Time-sharing OS  
@@ -4046,7 +4838,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Real-time OS
 
    answer: d — Real-time OS  
-   explanation: **Correct answer: (d) Real-time OS.** A real-time OS is built to respond to input within a very short, guaranteed time — vital in military and space systems.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Real-time OS.** A real-time OS is built to respond to input within a very short, guaranteed time — vital in military and space systems.
 
    A **real-time operating system (RTOS)** is judged not only on giving the right result but on giving it **on time**. Every task has a **deadline**. In a missile guidance system, a satellite or a spacecraft, a late answer can be as bad as a wrong one. So an RTOS uses fast, predictable scheduling (usually priority-based and preemptive) and keeps its response time small and fixed.
 
@@ -4066,6 +4862,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Hard real-time systems usually **avoid virtual memory** because page faults make timing unpredictable.
    - Popular RTOS names: VxWorks, QNX, FreeRTOS, RTLinux.
 
+   </details>
+
 10. **Which statement about a 64-bit operating system is correct?** *[nipu bhai mcq clouditorg exam]*  
    (a) It can run only on a 32-bit processor  
    (b) It can address far more RAM than a 32-bit operating system  
@@ -4073,7 +4871,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) It cannot run any 64-bit applications
 
    answer: b — It can address far more RAM than a 32-bit operating system  
-   explanation: **Correct answer: (b) It can address far more RAM than a 32-bit operating system.** A 64-bit address can name vastly more memory locations than a 32-bit one.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) It can address far more RAM than a 32-bit operating system.** A 64-bit address can name vastly more memory locations than a 32-bit one.
 
    The "bit" size of an OS tells how wide its memory addresses and registers are. A **32-bit** address can name $2^{32}$ bytes = **4 GB**, so a 32-bit OS cannot use more than about 4 GB of RAM (in practice Windows showed around 3–3.5 GB usable). A **64-bit** address can name $2^{64}$ bytes = **16 exabytes** in theory, which is billions of GB. Real 64-bit systems limit this further, but they easily handle 16 GB, 64 GB or more.
 
@@ -4094,6 +4896,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Windows naming: 32-bit is often written **x86**; 64-bit is **x64** or **AMD64**.
    - Unit chain: KB → MB → GB → TB → PB → EB (each step × 1024).
 
+   </details>
+
 11. **The main advantage of multiprogramming is that it:** *[nipu bhai mcq clouditorg exam]*  
    (a) Keeps the CPU busy by always having a job to run, increasing CPU utilization  
    (b) Allows only one program in memory at a time  
@@ -4101,7 +4905,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Requires at least two processors
 
    answer: a — Keeps the CPU busy by always having a job to run, increasing CPU utilization  
-   explanation: **Correct answer: (a) Keeps the CPU busy by always having a job to run, increasing CPU utilization.** That is the whole reason multiprogramming exists.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Keeps the CPU busy by always having a job to run, increasing CPU utilization.** That is the whole reason multiprogramming exists.
 
    In **multiprogramming**, the OS keeps several jobs in main memory at the same time. The CPU runs one job. When that job has to wait — for example, for a disk read or keyboard input — the CPU does not sit idle. The OS immediately switches it to another job that is ready. Because there is almost always some job ready to run, the CPU stays busy, and **CPU utilization** (the share of time the CPU does useful work) goes up.
 
@@ -4124,6 +4932,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - **Degree of multiprogramming** = number of processes in memory; it is controlled by the **long-term scheduler**.
 
+   </details>
+
 12. **The ability of a computer system to use two or more CPUs at the same time is called:** *[nipu bhai mcq clouditorg exam]*  
    (a) Multiprogramming  
    (b) Multithreading  
@@ -4131,7 +4941,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Multiprocessing
 
    answer: d — Multiprocessing  
-   explanation: **Correct answer: (d) Multiprocessing.** Using two or more CPUs at the same time is called multiprocessing.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Multiprocessing.** Using two or more CPUs at the same time is called multiprocessing.
 
    A **multiprocessing** system has two or more processors (CPUs or cores) that share the same main memory and devices. Different processes can then run truly at the same moment, one on each CPU. This gives **more throughput** (more work done per second) and **better reliability** — if one CPU fails, the others can carry on (called *graceful degradation*).
 
@@ -4150,6 +4964,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - A multi-core chip (dual-core, quad-core) is multiprocessing on one chip.
    - Multiprocessing = true **parallelism**; multiprogramming on one CPU = only **concurrency** (interleaving).
 
+   </details>
+
 13. **Initial program needed for computer start-up is** *[nipu bhai mcq clouditorg exam]*  
    (a) Firmware  
    (b) BIOS  
@@ -4157,7 +4973,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Kernel
 
    answer: c — Bootstrap program  
-   explanation: **Correct answer: (c) Bootstrap program.** The initial program that runs when the computer is switched on is called the bootstrap program (bootstrap loader).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Bootstrap program.** The initial program that runs when the computer is switched on is called the bootstrap program (bootstrap loader).
 
    At power-on, RAM is empty, so the CPU starts executing a small program kept in non-volatile memory. This **bootstrap program** tests the hardware, initialises the CPU registers and device controllers, finds the operating system on the disk, and loads the **kernel** into memory. Its name comes from the phrase "pulling yourself up by your bootstraps" — a small program that starts the bigger one.
 
@@ -4173,6 +4993,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - The boot sector of a disk is the **MBR** (Master Boot Record) or a **GPT** partition with UEFI.
    - The term "booting" itself comes from *bootstrapping*.
 
+   </details>
+
 14. **Identify one of the following which need not be part of operating system?** *[nipu bhai mcq 551]*  
    (a) CPU scheduling  
    (b) Page replacement  
@@ -4180,7 +5002,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Compiler
 
    answer: d — Compiler  
-   explanation: **Correct answer: (d) Compiler.** A compiler is an application program that translates code; the OS does not need it to work.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Compiler.** A compiler is an application program that translates code; the OS does not need it to work.
 
    The **operating system** must do certain jobs to run the computer at all: schedule the CPU, manage memory, handle files and devices. A **compiler** is a separate program that translates source code written in a high-level language (like C) into machine code. It is language-specific and is needed only by programmers, so it is **system software / a utility**, not a part of the OS. Many computers (phones, ATMs, embedded devices) run an OS with no compiler installed at all.
 
@@ -4195,6 +5021,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Language translators: **compiler** (whole program at once, e.g. C), **interpreter** (line by line, e.g. Python), **assembler** (assembly → machine code).
    - System software = OS + utilities + translators + drivers; application software = programs for end users.
 
+   </details>
+
 15. **Which of the following is a service not supported by the operating system?** *[nipu bhai mcq 571]*  
    (a) Protection  
    (b) Accounting  
@@ -4202,7 +5030,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) I/O operation
 
    answer: c — Compilation  
-   explanation: **Correct answer: (c) Compilation.** Compiling source code is done by a compiler program, not by the operating system.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Compilation.** Compiling source code is done by a compiler program, not by the operating system.
 
    An **operating system service** is something the OS provides to every program and user, such as running programs, doing I/O, protecting resources and keeping usage records. **Compilation** is different: it turns a program in a high-level language into machine code, and the rules depend on the language (C, Java, Pascal…). So it is done by a language-specific **compiler**, which is a separate program that itself uses OS services.
 
@@ -4217,6 +5049,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Things the OS does **not** do: compile code, edit documents, run a DBMS query engine — these are separate software.
    - Compiler converts the **whole** program at once; interpreter converts **line by line**.
 
+   </details>
+
 16. **Memory protection is normally done by the** *[nipu bhai mcq 572]*  
    (a) Processor and the associated hardware  
    (b) Operating system  
@@ -4224,7 +5058,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) User program
 
    answer: a — Processor and the associated hardware  
-   explanation: **Correct answer: (a) Processor and the associated hardware.** Every single memory access is checked by hardware, because software would be far too slow to check each one.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Processor and the associated hardware.** Every single memory access is checked by hardware, because software would be far too slow to check each one.
 
    **Memory protection** stops a process from reading or writing memory that does not belong to it. The usual method uses two registers: a **base register** (where the process's memory starts) and a **limit register** (how big it is). On *every* memory access, the CPU's hardware — the **MMU** (Memory Management Unit) — checks that the address lies between base and base + limit. If not, the hardware raises a **trap** (an error interrupt) and the OS ends or warns the process. The OS only *sets up* the registers or page tables, using privileged instructions; the actual checking is done by the processor and its hardware. That is why standard MCQ keys give "processor and associated hardware".
 
@@ -4240,6 +5078,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - **MMU** translates logical addresses to physical addresses at run time.
    - **MPU** (Memory Protection Unit) is a simpler protection-only unit used in small embedded CPUs.
 
+   </details>
+
 17. **Kernel is:** *[nipu bhai mcq 585]*  
    (a) Shell  
    (b) Utility  
@@ -4247,7 +5087,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Compiler
 
    answer: c — Core of OS  
-   explanation: **Correct answer: (c) Core of OS.** The kernel is the central, most important part of the operating system.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Core of OS.** The kernel is the central, most important part of the operating system.
 
    The **kernel** is the part of the OS that sits directly on top of the hardware. It is loaded into memory first during booting and stays there the whole time. It runs in **kernel mode** (full privilege) and does the basic jobs: process management (creating and scheduling processes), memory management, device management through drivers, file management, and handling **system calls** from programs. Everything else in the OS is built around it — which is why it is called the *kernel*, the "core" or "seed".
 
@@ -4269,6 +5113,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Linux is technically only a **kernel**, written by Linus Torvalds in 1991; a full system is called a *distribution* (Ubuntu, Fedora).
    - Switching from user mode to kernel mode happens on a **system call, interrupt or trap**.
 
+   </details>
+
 18. **Which of the following are real-time systems?** *[nipu bhai mcq 544], [nipu bhai mcq 590]*  
    1. An on-line railway reservation system
    2. A process control system
@@ -4281,7 +5127,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) 1, 2, 3 and 4
 
    answer: c — 2 and 3  
-   explanation: **Correct answer: (c) 2 and 3.** A process control system and an aircraft control system must react within strict time limits, so they are real-time systems.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 2 and 3.** A process control system and an aircraft control system must react within strict time limits, so they are real-time systems.
 
    A **real-time system** is one where the result must come within a fixed **deadline**; a late answer counts as a failure. Check each item:
 
@@ -4303,6 +5153,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - **Batch** examples: payroll, billing, bank statements, mailing labels.
    - **On-line / interactive** examples: railway or airline reservation, ATM, online banking.
 
+   </details>
+
 19. **Which of the following operations need not to be privileged?** *[nipu bhai mcq 551]*  
    (a) Read the clock  
    (b) Access IO device  
@@ -4310,7 +5162,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) None of these
 
    answer: a — Read the clock  
-   explanation: **Correct answer: (a) Read the clock.** Reading the clock cannot harm the system or other users, so it does not need to be a privileged instruction.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Read the clock.** Reading the clock cannot harm the system or other users, so it does not need to be a privileged instruction.
 
    A **privileged instruction** is one the CPU allows only in **kernel mode** (when the OS is running). If a user program tries it in **user mode**, the hardware traps to the OS. An instruction is made privileged when misusing it could crash the system, break protection, or affect other users. Simply *reading* the current time only gives information; it changes nothing, so any program may do it.
 
@@ -4333,6 +5189,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - The **mode bit** in hardware tells the current mode: 0 = kernel, 1 = user (Silberschatz convention).
    - Going from user to kernel mode happens only through a **trap, interrupt or system call**.
 
+   </details>
+
 20. **Which of the following applications are well suited for batch processing?** *[nipu bhai mcq 553]*  
    1. Process control
    2. Video game control
@@ -4345,7 +5203,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) All of the above
 
    answer: b — 3 and 4 only  
-   explanation: **Correct answer: (b) 3 and 4 only.** Preparing pay bills and mailing addresses are large, repeated jobs with no need for an instant reply — perfect for batch processing.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 3 and 4 only.** Preparing pay bills and mailing addresses are large, repeated jobs with no need for an instant reply — perfect for batch processing.
 
    **Batch processing** means collecting many similar records or jobs and processing them together later, without any user interacting while they run. It suits work that is high-volume, repetitive and not urgent.
 
@@ -4365,6 +5227,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Real-time jobs: process control, aircraft control, missile systems, robotics.
    - Interactive / time-sharing jobs: games, text editing, online reservation.
 
+   </details>
+
 21. **A system with multiple CPU's is called** *[nipu bhai mcq 553]*  
    (a) Time sharing system  
    (b) Desktop system  
@@ -4372,7 +5236,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Parallel system
 
    answer: d — Parallel system  
-   explanation: **Correct answer: (d) Parallel system.** A computer with two or more CPUs that work together is called a parallel system (also a multiprocessor or tightly coupled system).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Parallel system.** A computer with two or more CPUs that work together is called a parallel system (also a multiprocessor or tightly coupled system).
 
    In a **parallel system**, several CPUs sit in the same machine and share the same main memory, clock and devices. Because more than one CPU is available, several tasks — or several parts of one task — can run at exactly the same moment. This gives three gains: **more throughput** (more work per second), **economy of scale** (CPUs share memory, power and disks), and **higher reliability** (if one CPU fails, the others keep going).
 
@@ -4392,6 +5260,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Multiprocessor types: **symmetric (SMP)** — all CPUs equal; **asymmetric** — one master CPU controls the others.
    - **Graceful degradation**: the system keeps working (slower) when a part fails; **fault tolerant** systems keep working with no slowdown.
 
+   </details>
+
 22. **Which of the following features will characterize an OS as multi programmed OS?** *[nipu bhai mcq 580]*  
    1. More than one program may be loaded into main memory at the same time.
    2. If a program waits for certain event, another program is immediately scheduled.
@@ -4403,7 +5273,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) (1), (2) and (3) only
 
    answer: b — (1) and (2) only  
-   explanation: **Correct answer: (b) (1) and (2) only.** Several programs in memory plus switching to another program when one waits are what make an OS multiprogrammed. Feature (3) does not.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) (1) and (2) only.** Several programs in memory plus switching to another program when one waits are what make an OS multiprogrammed. Feature (3) does not.
 
    **Multiprogramming** means keeping more than one program in main memory so the CPU always has work to do. Check each feature:
 
@@ -4424,6 +5298,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - **Degree of multiprogramming** = number of processes in memory; controlled by the **long-term (job) scheduler**.
    - Too high a degree of multiprogramming with virtual memory → **thrashing**.
 
+   </details>
+
 23. **Which of the following is a feature of a distributed system?** *[nipu bhai mcq 588]*  
    (a) Single control of all resources  
    (b) Processes share memory space  
@@ -4431,7 +5307,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) All of the above
 
    answer: c — Multiple independent systems coordinate together  
-   explanation: **Correct answer: (c) Multiple independent systems coordinate together.** A distributed system is a group of separate computers that work together over a network and look like one system to the user.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Multiple independent systems coordinate together.** A distributed system is a group of separate computers that work together over a network and look like one system to the user.
 
    In a **distributed system**, each computer (called a *node* or *site*) has its **own CPU, own memory and own clock**. The nodes are connected by a network and cooperate by **sending messages** to each other. Users can use files, printers and processing power on other machines as if they were local. Because there are many independent machines, the system has no single point of control and can keep working if one node fails.
 
@@ -4447,6 +5327,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Examples of distributed OS: LOCUS, Amoeba, MICROS; examples of distributed systems: the Internet, cloud services, Google search cluster.
    - **Network OS** (e.g. Windows Server) — users know which machine they are using; **distributed OS** — the machines appear as one.
 
+   </details>
+
 24. **An operating system's primary function includes which of the following?** *[nipu bhai mcq 584]*  
    (a) Providing user interface  
    (b) Managing hardware resources  
@@ -4454,7 +5336,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) All of the above
 
    answer: d — All of the above  
-   explanation: **Correct answer: (d) All of the above.** Giving a user interface, managing hardware, and tracking every byte of main memory are all functions of an operating system.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of the above.** Giving a user interface, managing hardware, and tracking every byte of main memory are all functions of an operating system.
 
    The OS is the manager of the whole computer. Its main functions are:
 
@@ -4480,6 +5366,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    | Error detection | Detect and handle hardware/software errors |
    | Accounting | Record resource usage per user |
 
+   </details>
+
 25. **Which of the following is an example of a SPOOLED device?** *[nipu bhai mcq 545]*  
    (a) The terminal used to enter the input data for a program being executed.  
    (b) The secondary memory device in a virtual memory system.  
@@ -4487,7 +5375,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) One tries to divide a number by 0
 
    answer: c — A line printer used to print the output of a no. of Jobs.  
-   explanation: **Correct answer: (c) A line printer used to print the output of a number of jobs.** A shared printer is the classic example of a spooled device.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) A line printer used to print the output of a number of jobs.** A shared printer is the classic example of a spooled device.
 
    **SPOOL** stands for **Simultaneous Peripheral Operations On-Line**. A slow device like a printer can serve only one job at a time, but many programs may want to print at once. So the OS writes each job's output first to a **spool** — a queue area on the disk. The programs finish quickly and carry on with other work. A separate process then sends the spooled jobs to the printer one by one, usually in **FIFO** (first in, first out) order. This lets the CPU work on one job while the printer is busy with another job's output.
 
@@ -4510,6 +5402,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - A spooled device is a **dedicated device made to look shared** (a virtual device).
    - Spooling was first used with card readers and line printers in batch systems.
 
+   </details>
+
 26. **What is an operating system?** *[nipu bhai mcq 542]*  
    (a) interface between the hardware and application programs  
    (b) collection of programs that manages hardware resources  
@@ -4517,7 +5411,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) all of the mentioned
 
    answer: d — all of the mentioned  
-   explanation: **Correct answer: (d) all of the mentioned.** An operating system is an interface between hardware and programs, a set of programs that manages hardware, and a provider of services to applications — all at once.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) all of the mentioned.** An operating system is an interface between hardware and programs, a set of programs that manages hardware, and a provider of services to applications — all at once.
 
    An **operating system (OS)** can be described in three ways, and each one is true:
 
@@ -4535,6 +5433,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Popular OS: Windows, Linux, macOS, UNIX (desktop/server); Android, iOS (mobile).
    - The OS is the first software loaded at boot (after the bootstrap program) and the one program always running is the **kernel**.
 
+   </details>
+
 27. **How many types of the operating system are there?** *[nipu bhai mcq 542]*  
    (a) 3  
    (b) 8  
@@ -4542,7 +5442,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) 6
 
    answer: c — 7  
-   explanation: **Correct answer: (c) 7.** The commonly quoted list has seven types: Batch, Multitasking (Time-sharing), Multiprocessing, Real-time, Distributed, Network and Mobile OS.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 7.** The commonly quoted list has seven types: Batch, Multitasking (Time-sharing), Multiprocessing, Real-time, Distributed, Network and Mobile OS.
 
    An *operating system (OS)* is the software that manages the hardware and lets you run programs. OS "types" are not a fixed law of nature; books group them in different ways. The MCQ answer key behind this question counts seven groups, putting multiprogramming and multitasking together. GeeksforGeeks lists multiprogramming as its own heading, which gives eight, and some short notes list only five. In the exam, pick **7** when it is offered, because that is the standard key for this exact question.
 
@@ -4563,6 +5467,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    | Network | Server shares files and printers over a LAN | Novell NetWare, Windows Server |
    | Mobile | Runs phones and tablets | Android, iOS |
 
+   </details>
+
 28. **Which of the following is the feature of the operating system?** *[nipu bhai mcq 542]*  
    (a) Error detection aids  
    (b) Control over system performance  
@@ -4570,7 +5476,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) All of the above
 
    answer: d — All of the above  
-   explanation: **Correct answer: (d) All of the above.** Error detection, control over system performance, job accounting and coordination between software and users are all standard features of an operating system.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of the above.** Error detection, control over system performance, job accounting and coordination between software and users are all standard features of an operating system.
 
    Think of the OS as the manager of the whole computer. Besides running programs, it watches the machine and keeps records:
    - **Error detection aids** — the OS checks for hardware faults, memory errors and illegal instructions, and reports or handles them.
@@ -4589,6 +5499,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Job accounting, error detection, performance control
    - User interface (CLI or GUI)
 
+   </details>
+
 29. **The software that contains the core components of the operating system is called** *[nipu bhai mcq 543]*  
    (a) Controller  
    (b) Root  
@@ -4596,7 +5508,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) None of the above
 
    answer: c — Kernel  
-   explanation: **Correct answer: (c) Kernel.** The kernel is the core part of the operating system; it holds the most basic services such as process, memory and device management.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Kernel.** The kernel is the core part of the operating system; it holds the most basic services such as process, memory and device management.
 
    The kernel is the first part of the OS loaded at boot, and it stays in main memory (RAM) the whole time the computer is on. It runs in *kernel mode* (a privileged CPU mode with full access to hardware). Normal programs run in *user mode* and must ask the kernel for help through *system calls*. The other parts of the OS — the shell, utilities, GUI — are built on top of the kernel.
 
@@ -4616,6 +5532,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - The **shell** is the outer layer that takes user commands and passes them to the kernel.
 
+   </details>
+
 30. **When a computer is switched on, where is the operating system loaded?** *[nipu bhai mcq 543]*  
    (a) BIOS  
    (b) ROM  
@@ -4623,7 +5541,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) RAM
 
    answer: d — RAM  
-   explanation: **Correct answer: (d) RAM.** At start-up the OS is copied from the disk (secondary storage) into RAM (main memory), because the CPU can run only the code that is in main memory.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) RAM.** At start-up the OS is copied from the disk (secondary storage) into RAM (main memory), because the CPU can run only the code that is in main memory.
 
    When you press the power button, the CPU first runs firmware stored in ROM. This firmware is the *BIOS* (Basic Input/Output System) or its modern form *UEFI*. It runs a self-test, finds a boot device and starts the *bootstrap loader*. The loader reads the OS kernel from the hard disk or SSD and places it in RAM. From then on the OS runs from RAM.
 
@@ -4640,6 +5562,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Kernel starts, then the login screen or shell appears
    - **Cold boot** = start from power off; **warm boot** = restart without switching power off (e.g. Ctrl+Alt+Del)
 
+   </details>
+
 31. **The Operating System is responsible for** *[nipu bhai mcq 543]*  
    (a) controlling peripheral devices such as monitor, printers, disk drives  
    (b) providing an interface that allows users to choose programs to run/manipulate files  
@@ -4647,7 +5571,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) All of the above
 
    answer: d — All of the above  
-   explanation: **Correct answer: (d) All of the above.** Controlling devices, giving the user an interface to run programs and handle files, and managing files on disk are all jobs of the OS.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of the above.** Controlling devices, giving the user an interface to run programs and handle files, and managing files on disk are all jobs of the OS.
 
    The operating system sits between the user and the hardware. Each option is one of its standard duties:
    - **(a) Device management** — the OS controls the monitor, printer and disk drives through small programs called *device drivers*.
@@ -4662,6 +5590,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - A **device driver** is the translator between the OS and one particular device.
    - The OS acts as a **resource manager** (shares CPU, memory, devices) and as an **extended machine** (hides hardware details behind simple calls).
 
+   </details>
+
 32. **Which of the following operating system does not interact with the computer directly, in fact in this operating system each user prepares his job in an offline device and submits it to the computer?** *[nipu bhai mcq 543]*  
    (a) Batch Operating system  
    (b) Multitasking Operating System  
@@ -4669,7 +5599,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Distributed Operating System
 
    answer: a — Batch Operating system  
-   explanation: **Correct answer: (a) Batch Operating System.** In a batch OS, users never talk to the computer directly; they prepare jobs offline and hand them to an operator, who runs them in groups called *batches*.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Batch Operating System.** In a batch OS, users never talk to the computer directly; they prepare jobs offline and hand them to an operator, who runs them in groups called *batches*.
 
    In early computers, a user wrote a program and its data on punched cards or magnetic tape. This is called preparing a job "offline", because it is done away from the computer. The user gave the cards to the computer *operator*. The operator collected jobs with similar needs (for example, all FORTRAN jobs) into one batch and fed the batch to the machine. The OS then ran the jobs one after another with no user input. The output came back later as a printout.
 
@@ -4686,6 +5620,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Example: IBM OS/360; payroll and bank statement processing.
    - Batch → multiprogramming (keep several jobs in memory) → time-sharing (add interaction with time slices).
 
+   </details>
+
 33. **____ Operating system is a technique that enables many people, located at various terminals, to use a particular computer system at the same time?** *[nipu bhai mcq 543]*  
    (a) Batch Operating system  
    (b) Multitasking Operating System  
@@ -4693,7 +5629,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Distributed Operating System
 
    answer: c — Time-sharing Operating System  
-   explanation: **Correct answer: (c) Time-sharing Operating System.** A time-sharing OS lets many users at different terminals use one computer at the same time by giving each user a small slice of CPU time in turn.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Time-sharing Operating System.** A time-sharing OS lets many users at different terminals use one computer at the same time by giving each user a small slice of CPU time in turn.
 
    The CPU can run only one instruction stream at a time on one core. A time-sharing OS gives each user, or each task, a short *time slice* (also called a *time quantum*), for example a few milliseconds. When the slice ends, the OS switches to the next user. The switching is so fast that every user feels the computer is working only for them. Time-sharing is the logical extension of multiprogramming: multiprogramming keeps the CPU busy, and time-sharing adds fast response for interactive users.
 
@@ -4711,6 +5651,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - CPU scheduling used: **Round Robin**.
    - Examples: UNIX, Multics.
 
+   </details>
+
 34. **Which of the following Operating systems use multiple central processors to serve multiple real-time applications and multiple users?** *[nipu bhai mcq 543]*  
    (a) Batch Operating system  
    (b) Multitasking Operating System  
@@ -4718,7 +5660,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Distributed Operating System
 
    answer: d — Distributed Operating System  
-   explanation: **Correct answer: (d) Distributed Operating System.** A distributed OS uses many separate CPUs (often in different machines) linked by a network to serve many real-time applications and many users, while looking like one single system.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Distributed Operating System.** A distributed OS uses many separate CPUs (often in different machines) linked by a network to serve many real-time applications and many users, while looking like one single system.
 
    In a distributed system, each computer (called a *node* or *site*) has its own processor and memory. The nodes talk to each other over a communication network. The distributed OS hides this from the user: files, printers and computing power on any node can be used as if they were local. Because work is spread over many processors, the system is faster, and if one node fails the others keep running. Such systems are called *loosely coupled*, because the processors do not share memory or a clock.
 
@@ -4735,6 +5681,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Advantages: resource sharing, speed-up, reliability, easy expansion.
    - Examples: Amoeba, Plan 9, LOCUS.
 
+   </details>
+
 35. **____ is the heart of an operating system?** *[nipu bhai mcq 544]*  
    (a) Software  
    (b) Programs  
@@ -4742,7 +5690,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Kernel
 
    answer: d — Kernel  
-   explanation: **Correct answer: (d) Kernel.** The kernel is called the heart of the operating system because it controls everything else: CPU time, memory, devices and files.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Kernel.** The kernel is called the heart of the operating system because it controls everything else: CPU time, memory, devices and files.
 
    The kernel sits in the middle. Above it are applications such as a browser or a word processor. Below it is hardware: the CPU, memory and devices. Applications cannot touch hardware directly. They ask the kernel through *system calls*, and the kernel does the work in *kernel mode* (the privileged mode). The kernel is loaded first at boot and stays in RAM until shutdown.
 
@@ -4760,6 +5712,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Kernel jobs: process scheduling, memory management, device drivers, file system, system calls, interrupt handling.
    - Linux is a monolithic kernel; Minix and QNX are microkernels; Windows NT and macOS are hybrid.
 
+   </details>
+
 36. **In a multiprogramming environment** *[nipu bhai mcq 545]*  
    (a) The processor executes more than process at a time one  
    (b) The programs are developed by more then one person  
@@ -4767,7 +5721,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) A single user can execute many programs at the same time
 
    answer: c — More than one process resides in the memory  
-   explanation: **Correct answer: (c) More than one process resides in the memory.** Multiprogramming means the OS keeps several programs in main memory at the same time, so the CPU always has another job to run when the current one waits.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) More than one process resides in the memory.** Multiprogramming means the OS keeps several programs in main memory at the same time, so the CPU always has another job to run when the current one waits.
 
    A program often has to wait for slow input/output (I/O), such as reading a disk. In a single-program system the CPU sits idle during this wait. In multiprogramming, several jobs are loaded into memory together. When the running job waits for I/O, the OS switches the CPU to another job that is ready. So the CPU stays busy. On a single CPU, still only **one** process runs at any instant; the others are waiting in memory.
 
@@ -4785,6 +5743,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Multitasking/time-sharing = multiprogramming + time slices for quick response.
    - Multiprocessing = more than one CPU, true parallel execution.
 
+   </details>
+
 37. **Distributed systems should** *[nipu bhai mcq 553]*  
    (a) Meet prescribed time constraints  
    (b) Aim better resource sharing  
@@ -4792,7 +5752,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Aim low system overhead
 
    answer: b — Aim better resource sharing  
-   explanation: **Correct answer: (b) Aim better resource sharing.** The main reason to build a distributed system is to let users on one computer use the resources — files, printers, data, CPU power — of other computers on the network.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Aim better resource sharing.** The main reason to build a distributed system is to let users on one computer use the resources — files, printers, data, CPU power — of other computers on the network.
 
    A *distributed system* is a group of independent computers joined by a network that appears to its users as one computer. Each machine keeps its own CPU and memory. Because the machines are linked, a user at one site can open a file stored at another site, print on a remote printer, or send heavy work to a faster machine. This sharing of resources is the first and most important goal; speed-up and reliability come from it.
 
@@ -4808,6 +5772,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - **Communication** — users at different sites exchange data and mail.
    - Distributed = loosely coupled; examples: Amoeba, Plan 9, LOCUS.
 
+   </details>
+
 38. **Which of the following is not a function of operating system?** *[nipu bhai mcq 553]*  
    (a) Process management  
    (b) Device management  
@@ -4815,7 +5781,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Power management
 
    answer: c — Network management  
-   explanation: **Correct answer: (c) Network management.** In the classic list of OS functions, network management is not included; it is usually done by separate network software and tools, while process, device and power management are standard OS jobs.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Network management.** In the classic list of OS functions, network management is not included; it is usually done by separate network software and tools, while process, device and power management are standard OS jobs.
 
    Textbooks list the core functions of an operating system as process management, memory management, file management, device (I/O) management, security and protection. Modern OSs also do **power management** — they put the screen and disk to sleep, slow down the CPU when idle and handle hibernate/sleep modes. *Network management* means monitoring and configuring routers, switches and links across a whole network (for example with SNMP tools). That job belongs to network management software, not to the operating system itself.
 
@@ -4830,6 +5800,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Core OS functions: process, memory, file, device, security, user interface.
    - Not OS functions (usual MCQ keys): virus protection (antivirus), network management, compiling programs (compiler), database management (DBMS).
 
+   </details>
+
 39. **When more than one processes are running concurrently on a system** *[nipu bhai mcq 553]*  
    (a) Batched system  
    (b) Real-time system  
@@ -4837,7 +5809,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Multiprocessing system
 
    answer: c — Multi programming system  
-   explanation: **Correct answer: (c) Multi programming system.** When more than one process runs concurrently — that is, several processes are in memory and the CPU switches among them — the system is a multiprogramming system.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Multi programming system.** When more than one process runs concurrently — that is, several processes are in memory and the CPU switches among them — the system is a multiprogramming system.
 
    *Concurrent* means "in overlapping time", not "at the exact same instant". In a multiprogramming system, several processes are loaded in main memory. The CPU runs one of them. When that process waits for I/O, the OS gives the CPU to another ready process. Over a period of time all of them make progress, so they are running concurrently, even on a single CPU. This keeps the CPU busy and increases *throughput* (jobs finished per unit time).
 
@@ -4857,6 +5833,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - Concurrency = dealing with many tasks at once; parallelism = doing many tasks at the same instant.
 
+   </details>
+
 40. **Consider the following statements:** *[nipu bhai mcq 554]*  
    S1: The OS is designed to maximize the resource utilization.
    S2: The control program manages the system programs.
@@ -4868,7 +5846,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Both S1 and S2 are false
 
    answer: a — S1 is true S2 is false  
-   explanation: **Correct answer: (a) S1 is true, S2 is false.** An OS is designed to make the best use of resources, but a *control program* manages the execution of **user** programs, not the system programs.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) S1 is true, S2 is false.** An OS is designed to make the best use of resources, but a *control program* manages the execution of **user** programs, not the system programs.
 
    - **S1 is true.** One main goal of an operating system — especially on large shared machines such as mainframes — is to keep the CPU, memory and I/O devices as busy and fairly shared as possible. This is called maximizing *resource utilization*. The OS is often described as a **resource allocator**.
    - **S2 is false.** In Silberschatz's textbook, the OS is also a **control program**: it controls the execution of *user programs* to prevent errors and improper use of the computer, and it controls I/O devices. It does not "manage the system programs". System programs (compilers, editors, shells) are separate utilities that run on top of the OS.
@@ -4884,6 +5866,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Goals: convenience (user view) and efficiency/resource utilization (system view).
    - **System programs** = utilities shipped with the OS (file manager, compiler, shell), not part of the kernel.
 
+   </details>
+
 41. **Kernel is** *[nipu bhai mcq 560]*  
    (a) Considered as the critical part of the operating system.  
    (b) The software which monitors the operating system.  
@@ -4891,7 +5875,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) None of the above
 
    answer: c — The set of primitive functions upon which the rest of operating system functions are built up.  
-   explanation: **Correct answer: (c) The set of primitive functions upon which the rest of operating system functions are built up.** The kernel provides the most basic services; every other part of the OS is built on top of them.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) The set of primitive functions upon which the rest of operating system functions are built up.** The kernel provides the most basic services; every other part of the OS is built on top of them.
 
    A *primitive* function is a very basic operation that cannot be broken down further, such as creating a process, switching between processes, allocating a block of memory or sending a message. The kernel offers exactly these basic operations. Higher-level OS parts — the file system interface, the shell, utilities and the GUI — call these primitives to do their own work. That is why the kernel is described as the foundation, or the "core", of the OS.
 
@@ -4906,6 +5894,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Kernel stays resident in RAM from boot to shutdown.
    - **Microkernel** keeps only the minimum primitives (IPC, basic scheduling, memory) in the kernel; **monolithic** kernel puts all services inside.
 
+   </details>
+
 42. **Supervisor call** *[nipu bhai mcq 560]*  
    (a) is a call made by the supervisor of the system.  
    (b) is a call with control functions.  
@@ -4913,7 +5903,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) as a call made by someone working in root directory.
 
    answer: c — are privileged calls that are used to perform resource management functions, which are controlled by the operating system.  
-   explanation: **Correct answer: (c) Privileged calls that are used to perform resource management functions, which are controlled by the operating system.** A supervisor call is the way a user program asks the OS (the "supervisor") to do a privileged job for it.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Privileged calls that are used to perform resource management functions, which are controlled by the operating system.** A supervisor call is the way a user program asks the OS (the "supervisor") to do a privileged job for it.
 
    The CPU has two modes. In *user mode* a program cannot touch hardware or other programs' memory. In *supervisor mode* (also called kernel or privileged mode) the OS can do anything. When a program needs a protected service — open a file, get memory, start I/O — it executes a special instruction. On IBM mainframes this instruction is literally named **SVC (Supervisor Call)**. It switches the CPU into supervisor mode and jumps to the OS code. The OS does the resource management work and then returns to the program in user mode. Today this is usually called a *system call*, *trap* or *software interrupt*.
 
@@ -4928,6 +5922,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Privileged instructions (I/O, set timer, disable interrupts, change mode bit to kernel) run only in kernel mode.
    - Switching from user to kernel mode happens on a system call, an interrupt or an exception.
 
+   </details>
+
 43. **By using the specific system call, we can ____________** *[nipu bhai mcq 578]*  
    (a) open the file  
    (b) read the file  
@@ -4935,7 +5931,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) all of the mentioned
 
    answer: d — all of the mentioned  
-   explanation: **Correct answer: (d) all of the mentioned.** Opening, reading and writing a file are each done through system calls — for example `open()`, `read()` and `write()` in UNIX/Linux.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) all of the mentioned.** Opening, reading and writing a file are each done through system calls — for example `open()`, `read()` and `write()` in UNIX/Linux.
 
    A *system call* is the doorway a program uses to ask the kernel for a service it cannot do itself. Files live on the disk, and only the OS may control the disk. So when a program wants to use a file, it must go through system calls:
 
@@ -4964,6 +5964,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - Programs usually call system calls through an **API** (POSIX, Win32) rather than directly.
 
+   </details>
+
 44. **In a multiprocessing system, processes:** *[nipu bhai mcq 584]*  
    (a) Are executed one at a time  
    (b) Can share resources efficiently  
@@ -4971,7 +5973,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Must communicate using inter-process communication (IPC)
 
    answer: c — Are executed in parallel  
-   explanation: **Correct answer: (c) Are executed in parallel.** A multiprocessing system has two or more CPUs (or cores), so several processes truly run at the same instant — one on each processor.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Are executed in parallel.** A multiprocessing system has two or more CPUs (or cores), so several processes truly run at the same instant — one on each processor.
 
    *Multiprocessing* means using more than one processor inside one computer. The processors usually share the same main memory, bus and clock, so the system is called *tightly coupled*. Because each CPU can run its own process, two or more processes really execute together. This is *parallel execution*, unlike a single CPU that only switches quickly between processes.
 
@@ -4991,6 +5997,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - Advantages: higher throughput, reliability (*graceful degradation* when one CPU fails), economy of scale.
 
+   </details>
+
 45. **System with strict deadlines:** *[nipu bhai mcq 585]*  
    (a) Batch  
    (b) Time-sharing  
@@ -4998,7 +6006,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Multiprogramming
 
    answer: c — Real-time  
-   explanation: **Correct answer: (c) Real-time.** A real-time operating system must finish each task within a fixed time limit (deadline); a late answer counts as a wrong answer.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Real-time.** A real-time operating system must finish each task within a fixed time limit (deadline); a late answer counts as a wrong answer.
 
    In a *real-time system* the correctness of a result depends not only on the value but also on **when** it is produced. Examples are airbag controllers, pacemakers, missile guidance and industrial robots. If the airbag opens one second late, the result is useless even though it opened. So a real-time OS is built to give a guaranteed, predictable response time.
 
@@ -5018,6 +6030,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - RTOS examples: VxWorks, QNX, RTLinux, FreeRTOS.
    - RTOS scheduling: priority-based preemptive, Rate Monotonic, Earliest Deadline First (EDF).
 
+   </details>
+
 46. **Which is true about the operating system kernel?** *[nipu bhai mcq 588]*  
    (a) It runs in user mode  
    (b) It is the central control program of the system  
@@ -5025,7 +6039,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) It executes only non-essential tasks
 
    answer: b — It is the central control program of the system  
-   explanation: **Correct answer: (b) It is the central control program of the system.** The kernel is the core of the OS; it controls processes, memory, devices and files, and it talks directly to the hardware.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) It is the central control program of the system.** The kernel is the core of the OS; it controls processes, memory, devices and files, and it talks directly to the hardware.
 
    When the computer boots, the kernel is loaded into RAM first and stays there. Every other program depends on it. User programs ask the kernel for services through system calls. The kernel runs in *kernel mode* (privileged mode), where it is allowed to execute special instructions and access all memory and devices.
 
@@ -5040,6 +6058,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Kernel types: monolithic (Linux), microkernel (Minix, QNX), hybrid (Windows NT, macOS).
    - A crash in kernel mode can bring down the whole system (e.g. Windows "blue screen", Linux "kernel panic").
 
+   </details>
+
 47. **Which of the following is NOT a valid OS resource?** *[nipu bhai mcq 588]*  
    (a) CPU time  
    (b) Printer  
@@ -5047,7 +6067,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Web browser
 
    answer: d — Web browser  
-   explanation: **Correct answer: (d) Web browser.** A web browser is an application program that the OS runs; it is not a resource that the OS manages and shares.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Web browser.** A web browser is an application program that the OS runs; it is not a resource that the OS manages and shares.
 
    A *resource* is anything a process needs and that the OS hands out, tracks and takes back. Resources can be hardware (CPU time, memory, disk, printer, network bandwidth) or software objects (files, semaphores, locks). The OS decides which process gets which resource and for how long. A web browser (Chrome, Firefox) is just one more process — it is a *consumer* of resources, asking the OS for CPU time, memory and network bandwidth.
 
@@ -5062,6 +6086,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - **Non-preemptable** resources cannot be taken back without harm (printer in use, tape drive) — these cause deadlocks.
    - Applications (browser, MS Word, games) are **application software**; the OS is **system software**.
 
+   </details>
+
 48. **The processes of starting or restarting a computer system by loading instructions from a secondary storage device into the completer memory is called** *[nipu bhai mcq 714]*  
    (a) duping  
    (b) booting  
@@ -5069,7 +6095,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) all of them
 
    answer: b — booting  
-   explanation: **Correct answer: (b) booting.** Booting is the process of starting or restarting a computer by loading the operating system from secondary storage (hard disk or SSD) into main memory (RAM).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) booting.** Booting is the process of starting or restarting a computer by loading the operating system from secondary storage (hard disk or SSD) into main memory (RAM).
 
    When the power comes on, RAM is empty. The CPU starts running a small program stored in ROM — the BIOS or UEFI firmware. It checks the hardware (POST), finds the boot device and runs the *bootstrap loader*. The loader reads the kernel from the disk into RAM and hands control to it. The kernel then starts the system services and the login screen. The word comes from "pulling yourself up by your own bootstraps", because the computer starts itself with a tiny program.
 
@@ -5087,6 +6117,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - **MBR** (Master Boot Record) = first sector of the disk, 512 bytes; holds the first-stage boot loader.
    - Common boot loaders: GRUB (Linux), Windows Boot Manager (bootmgr), NTLDR (older Windows).
 
+   </details>
+
 49. **Time sharing provides** *[nipu bhai mcq 554]*  
    (a) Disk management  
    (b) File system management  
@@ -5094,7 +6126,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) All of the above
 
    answer: c — Concurrent execution  
-   explanation: **Correct answer: (c) Concurrent execution.** Time-sharing lets many users' programs make progress at the same time by switching the CPU among them very quickly; this is concurrent execution.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Concurrent execution.** Time-sharing lets many users' programs make progress at the same time by switching the CPU among them very quickly; this is concurrent execution.
 
    In a *time-sharing* system each process gets a short slice of CPU time (a *time quantum*). When the slice ends, the OS saves the process's state (a *context switch*) and gives the CPU to the next process. Since every slice is only a few milliseconds, all users see their programs running "at once". On a single CPU this is an illusion of parallelism, which is exactly what *concurrent execution* means — tasks progress in overlapping time.
 
@@ -5110,6 +6146,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Too small a quantum → too many context switches; too large → behaves like FCFS.
    - First well-known time-sharing systems: CTSS and Multics; UNIX followed.
 
+   </details>
+
 50. **Which of the following is not a network operating system?** *[nipu bhai mcq 544]*  
    (a) Mac OS X  
    (b) Novell Netware  
@@ -5117,7 +6155,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Oracle
 
    answer: d — Oracle  
-   explanation: **Correct answer: (d) Oracle.** Oracle is a database management system (DBMS), not an operating system of any kind, so it cannot be a network operating system.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Oracle.** Oracle is a database management system (DBMS), not an operating system of any kind, so it cannot be a network operating system.
 
    A *network operating system (NOS)* is an OS made to manage a network: it lets a server share files, printers and applications with client computers, and it handles user accounts and security across the network. Novell NetWare is the classic example; UNIX-like systems such as BSD and Mac OS X also include full networking and server features, so MCQ keys treat them as network-capable OSs.
 
@@ -5133,6 +6175,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - NOS vs distributed OS: in a NOS users know the machines are separate; a distributed OS hides that and looks like one computer.
    - Oracle, MySQL, SQL Server = DBMS (application software).
 
+   </details>
+
 51. **Which of the following are single-user operating system?** *[nipu bhai mcq 544]*  
    (a) DOS  
    (b) Unix  
@@ -5140,7 +6184,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Windows
 
    answer: a — DOS  
-   explanation: **Correct answer: (a) DOS.** MS-DOS is a single-user, single-tasking operating system: one person uses it, and it runs one program at a time.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) DOS.** MS-DOS is a single-user, single-tasking operating system: one person uses it, and it runs one program at a time.
 
    A *single-user* OS lets only one user work on the computer at a time and has no system of separate user accounts. MS-DOS (Microsoft Disk Operating System), released in 1981, was a simple command-line OS for the IBM PC. It had no user logins and ran only one program at a time, so it is the standard example of a single-user, single-task OS.
 
@@ -5161,6 +6209,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - MS-DOS is command-line (CLI); command interpreter is `COMMAND.COM`.
    - Palm OS and early Mac OS are also single-user examples.
 
+   </details>
+
 52. **Which one of the following is not a real time operating system?** *[nipu bhai mcq 583]*  
    (a) VxWorks  
    (b) Windows CE  
@@ -5168,7 +6218,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Palm OS
 
    answer: d — Palm OS  
-   explanation: **Correct answer: (d) Palm OS.** Palm OS was a general-purpose OS for handheld PDAs (personal digital assistants); it was not built to guarantee deadlines, so it is not a real-time OS.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Palm OS.** Palm OS was a general-purpose OS for handheld PDAs (personal digital assistants); it was not built to guarantee deadlines, so it is not a real-time OS.
 
    A *real-time operating system (RTOS)* promises that tasks will finish within fixed time limits. It uses priority-based preemptive scheduling and has small, predictable delays. Palm OS ran address books, calendars and notes on Palm handhelds. It was simple and single-threaded for applications and gave no timing guarantees.
 
@@ -5183,6 +6237,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - **Hard RTOS** — missing a deadline is failure; **soft RTOS** — a late result lowers quality but is tolerated.
    - Key RTOS properties: determinism, low interrupt latency, priority-based preemptive scheduling.
 
+   </details>
+
 53. **Which of the following is not a type of operating system?** *[nipu bhai mcq 584]*  
    (a) Batch Operating System  
    (b) Real-time Operating System  
@@ -5190,7 +6246,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Distributed Operating System
 
    answer: c — Sequential Operating System  
-   explanation: **Correct answer: (c) Sequential Operating System.** There is no recognised category called "Sequential Operating System"; batch, real-time and distributed are all standard OS types.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Sequential Operating System.** There is no recognised category called "Sequential Operating System"; batch, real-time and distributed are all standard OS types.
 
    Textbooks group operating systems by how they run jobs and serve users. Batch, multiprogramming, time-sharing, multiprocessing, real-time, distributed, network and mobile OSs are the usual names. Every program runs its own instructions sequentially, but "sequential OS" is not a type name in any standard source — it is the made-up option in this MCQ.
 
@@ -5212,6 +6272,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    | Multiprocessing | Two or more CPUs | Linux on multicore |
    | Mobile | Phones and tablets | Android, iOS |
 
+   </details>
+
 54. **What is a bootstrap program?** *[nipu bhai mcq 544]*  
    (a) It is the first code that is executed when the computer system is started  
    (b) It is the program that helps in restarting the system  
@@ -5219,7 +6281,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) None
 
    answer: a — It is the first code that is executed when the computer system is started  
-   explanation: **Correct answer: (a) It is the first code that is executed when the computer system is started.** The bootstrap program is the small start-up program that runs at power-on, sets up the hardware and loads the OS kernel into memory.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) It is the first code that is executed when the computer system is started.** The bootstrap program is the small start-up program that runs at power-on, sets up the hardware and loads the OS kernel into memory.
 
    When a computer is switched on, main memory (RAM) is empty, so the CPU cannot run the OS yet. It begins at a fixed address in non-volatile memory (ROM, EEPROM or flash, also called *firmware*). The code at that address is the *bootstrap program*. It initializes the CPU registers, device controllers and memory, then finds the OS kernel on the disk, loads it into RAM and jumps to it. After that, the kernel takes over.
 
@@ -5234,6 +6300,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Two-stage booting: a tiny loader in ROM reads a larger boot program from the disk's **boot block / MBR**, which then loads the kernel.
    - Examples of later-stage boot loaders: GRUB (Linux), Windows Boot Manager.
 
+   </details>
+
 55. **Bootstrap loader is always stored in** *[nipu bhai mcq 573]*  
    (a) Cache  
    (b) ROM  
@@ -5241,7 +6309,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Disk
 
    answer: b — ROM  
-   explanation: **Correct answer: (b) ROM.** The bootstrap loader is kept in ROM (read-only, non-volatile memory) so that it is always there when the power comes on.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) ROM.** The bootstrap loader is kept in ROM (read-only, non-volatile memory) so that it is always there when the power comes on.
 
    RAM is *volatile*: it loses everything when the power is switched off. At power-on, RAM is empty, so the first program the CPU runs cannot be stored there. ROM keeps its contents without power, so the bootstrap loader is placed in ROM (in modern PCs, in flash/EEPROM firmware together with BIOS or UEFI). The CPU jumps to the ROM address at start-up, runs the loader, and the loader copies the OS from the disk into RAM.
 
@@ -5255,6 +6327,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - BIOS and bootstrap code are called **firmware** — software stored in ROM.
    - Boot order: ROM bootstrap → POST → boot sector/MBR → kernel loaded into RAM.
 
+   </details>
+
 ## Deadlock (35)
 
 1. **Which of the following is NOT a necessary condition for deadlock?** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
@@ -5264,7 +6338,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Preemption
 
    answer: d — Preemption  
-   explanation: **Correct answer: (d) Preemption.** The four necessary conditions for deadlock are mutual exclusion, hold and wait, **no** preemption and circular wait; "preemption" itself is the opposite of a deadlock condition.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Preemption.** The four necessary conditions for deadlock are mutual exclusion, hold and wait, **no** preemption and circular wait; "preemption" itself is the opposite of a deadlock condition.
 
    A *deadlock* is a situation where a set of processes wait forever, because each one holds a resource that another one needs. Coffman (1971) showed that a deadlock can happen only if all four conditions hold together:
    - **Mutual exclusion** — at least one resource can be used by only one process at a time.
@@ -5285,6 +6363,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - **Detection**: wait-for graph cycle (single instance resources).
    - **Ignore** it: Ostrich algorithm (used by UNIX and Windows).
 
+   </details>
+
 2. **Which of the following is NOT one of the four necessary conditions for a deadlock?** *[nipu bhai mcq clouditorg exam]*  
    (a) Mutual exclusion  
    (b) Hold and wait  
@@ -5292,7 +6372,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Circular wait
 
    answer: c — Preemption  
-   explanation: **Correct answer: (c) Preemption.** The four necessary conditions are mutual exclusion, hold and wait, **no** preemption and circular wait. "Preemption" is the opposite of a deadlock condition.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Preemption.** The four necessary conditions are mutual exclusion, hold and wait, **no** preemption and circular wait. "Preemption" is the opposite of a deadlock condition.
 
    A *deadlock* is a state where a set of processes are all blocked, and each one is waiting for a resource that another one in the set is holding. Deadlock can happen only when all four Coffman conditions are true at the same time. *Preemption* means the operating system (OS) can forcibly take a resource away from a process. If the OS can do that, it can break the waiting chain, so preemption actually helps to remove deadlock.
 
@@ -5315,6 +6399,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - All four must hold together; break any one and deadlock cannot happen.
    - These are also called the **Coffman conditions** (1971).
 
+   </details>
+
 3. **Banker's algorithm is used for:** *[nipu bhai mcq clouditorg exam]*  
    (a) Deadlock avoidance  
    (b) Page replacement  
@@ -5322,7 +6408,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) CPU scheduling
 
    answer: a — Deadlock avoidance  
-   explanation: **Correct answer: (a) Deadlock avoidance.** The Banker's algorithm grants a resource request only if the system stays in a *safe state* after the grant.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Deadlock avoidance.** The Banker's algorithm grants a resource request only if the system stays in a *safe state* after the grant.
 
    The Banker's algorithm was designed by Edsger Dijkstra. It works like a careful bank manager who never lends money if, afterwards, the bank could fail to serve all its customers. Each process first declares the maximum number of resources it may need. On every request, the OS pretends to grant it and runs a *safety algorithm*. If a *safe sequence* still exists (an order in which every process can finish), the request is granted. Otherwise the process must wait. Because the system never enters an unsafe state, deadlock is *avoided*.
 
@@ -5338,6 +6428,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Drawbacks: maximum need must be known in advance, and the number of processes and resources must be fixed.
    - Avoidance = decide at run time using safe states; Prevention = remove one of the four conditions by design.
 
+   </details>
+
 4. **Requiring every process to request resources in a fixed, increasing order of resource types prevents which deadlock condition?** *[nipu bhai mcq clouditorg exam]*  
    (a) Mutual exclusion  
    (b) Hold and wait  
@@ -5345,7 +6437,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Circular wait
 
    answer: d — Circular wait  
-   explanation: **Correct answer: (d) Circular wait.** If every process must request resource types in one fixed increasing order, a closed loop of waiting processes can never form.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Circular wait.** If every process must request resource types in one fixed increasing order, a closed loop of waiting processes can never form.
 
    *Circular wait* means there is a chain P1 → P2 → ... → Pn → P1, where each process waits for a resource held by the next one. To prevent it, the OS gives every resource type a unique number, for example Tape = 1, Disk = 2, Printer = 3. A process holding resource number 2 may ask only for numbers greater than 2. So arrows in the wait chain always point "upward" in number. A chain that only goes upward can never come back to its start, so the cycle is impossible.
 
@@ -5364,6 +6460,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - "Spool everything" (e.g. printer spooling) attacks **mutual exclusion**.
    - "Order resources numerically" breaks **circular wait**.
 
+   </details>
+
 5. **The resource allocation graph is not applicable to a resource allocation system ________** *[nipu bhai mcq 589]*  
    (a) with multiple instances of each resource type  
    (b) with a single instance of each resource type  
@@ -5371,7 +6469,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) none of the mentioned
 
    answer: a — with multiple instances of each resource type  
-   explanation: **Correct answer: (a) with multiple instances of each resource type.** The basic resource allocation graph (RAG) cycle test works only when each resource type has one instance. With multiple instances, a cycle does not prove deadlock.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) with multiple instances of each resource type.** The basic resource allocation graph (RAG) cycle test works only when each resource type has one instance. With multiple instances, a cycle does not prove deadlock.
 
    A *resource allocation graph* shows processes as circles and resources as boxes. A dot inside a box is one *instance* (copy) of that resource. An arrow from a process to a resource is a *request edge*. An arrow from a resource to a process is an *assignment edge*. With single instances, a cycle in the graph means deadlock for sure. With multiple instances, a cycle may exist while some process can still finish and free its resources. Then the cycle breaks and there is no deadlock. So for multiple instances we need a matrix method such as the Banker's-style detection algorithm.
 
@@ -5392,6 +6494,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - A *wait-for graph* (RAG with resource nodes removed) is used for deadlock detection with single instances.
    - A *claim edge* (dashed line) is used in the RAG avoidance algorithm.
 
+   </details>
+
 6. **Referring to below system state diagram how many resources are available?** *[nipu bhai mcq 564]*  
    ![Resource allocation graph](images/os-p564-q74-resource-allocation-graph.jpg)
    1. One instance of resource R1.
@@ -5403,7 +6507,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Neither 1 nor 2
 
    answer: b — Only 2  
-   explanation: **Correct answer (as per the book key): (b) Only 2.** The figure for this question is missing, so the answer follows the source key: in the given graph, the instances of R2 are counted as free.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer (as per the book key): (b) Only 2.** The figure for this question is missing, so the answer follows the source key: in the given graph, the instances of R2 are counted as free.
 
    In a *resource allocation graph* (RAG), each box is a resource type and each dot inside it is one *instance* (copy). An arrow from a resource dot to a process is an *assignment edge*: that instance is in use. An arrow from a process to a box is a *request edge*: the process is waiting. To find how many instances are **available**, use this rule:
 
@@ -5422,6 +6530,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Available = total instances − allocated instances.
    - Single instance + cycle = deadlock; multiple instances + cycle = maybe deadlock.
 
+   </details>
+
 7. **An operating system implements a policy that requires a process to release all resources before making a request for another resource.** *[nipu bhai mcq 566]*  
    (a) Both starvation and deadlock can occur  
    (b) Starvation can occur but deadlock cannot occur  
@@ -5429,7 +6539,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Neither starvation nor deadlock can occur
 
    answer: b — Starvation can occur but deadlock cannot occur  
-   explanation: **Correct answer: (b) Starvation can occur but deadlock cannot occur.** Releasing everything before a new request breaks the *hold and wait* condition, so deadlock is impossible, but a process may keep losing the resources it needs and starve.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Starvation can occur but deadlock cannot occur.** Releasing everything before a new request breaks the *hold and wait* condition, so deadlock is impossible, but a process may keep losing the resources it needs and starve.
 
    *Hold and wait* means a process holds at least one resource while waiting for another. Under this policy a process never holds anything while it asks for more, so this condition can never be true. Since all four conditions are needed for deadlock, deadlock cannot happen. However, *starvation* (waiting for an indefinitely long time) is still possible. Suppose a process needs a popular resource together with the ones it just gave up. Each time it releases and asks again, other processes may grab those resources first. It can keep losing the race forever. This is a GATE CS 2008 question, and its official answer is (B).
 
@@ -5443,6 +6557,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Every deadlocked process is starving, but a starving process is not necessarily deadlocked.
    - **Aging** (slowly raising the priority of a waiting process) is the usual cure for starvation.
 
+   </details>
+
 8. **Banker's Algorithm works only if:** *[nipu bhai mcq 563]*  
    (a) Resources are unlimited  
    (b) Maximum resource need is known  
@@ -5450,7 +6566,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Paging is used
 
    answer: b — Maximum resource need is known  
-   explanation: **Correct answer: (b) Maximum resource need is known.** The Banker's algorithm can judge whether a state is safe only if each process declares, in advance, the maximum number of each resource it may ever need.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Maximum resource need is known.** The Banker's algorithm can judge whether a state is safe only if each process declares, in advance, the maximum number of each resource it may ever need.
 
    The algorithm keeps four tables. **Max** holds each process's declared maximum demand. **Allocation** holds what it has now. **Need** = Max − Allocation, which is what it may still ask for. **Available** is what is free. The safety check asks: "Can I find an order in which each process gets its full remaining Need and finishes?" Without the Max values, Need cannot be computed, so the check is impossible. That is why prior knowledge of maximum need is the key requirement.
 
@@ -5465,6 +6585,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Time complexity of the safety algorithm is about $O(m \times n^2)$ for m resource types and n processes.
    - It is an **avoidance** method, proposed by **Dijkstra**.
 
+   </details>
+
 9. **Banker's Algorithm is used for:** *[nipu bhai mcq 563]*  
    (a) Deadlock prevention  
    (b) Deadlock detection  
@@ -5472,7 +6594,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Deadlock recovery
 
    answer: c — Deadlock avoidance  
-   explanation: **Correct answer: (c) Deadlock avoidance.** Before granting any request, the Banker's algorithm checks whether the system would still be in a safe state, and makes the process wait if not.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Deadlock avoidance.** Before granting any request, the Banker's algorithm checks whether the system would still be in a safe state, and makes the process wait if not.
 
    *Deadlock avoidance* means the OS looks ahead at run time and refuses any allocation that could lead to deadlock. The Banker's algorithm does exactly this. It tentatively grants the request, then runs the *safety algorithm* to look for a *safe sequence*. If one exists, the grant stays. If not, the grant is rolled back. So the system never even enters an unsafe state.
 
@@ -5489,6 +6615,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    | Detection & recovery | After deadlock | Wait-for graph, kill process, preempt |
    | Ignorance | Never | Ostrich algorithm (UNIX, Windows) |
 
+   </details>
+
 10. **Which condition indicates a safe state?** *[nipu bhai mcq 563]*  
    (a) All resources are free  
    (b) Deadlock exists  
@@ -5496,7 +6624,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Starvation occurs
 
    answer: c — Safe sequence exists  
-   explanation: **Correct answer: (c) Safe sequence exists.** A system is in a *safe state* when there is at least one order of processes in which each one can get all it still needs, finish, and release its resources.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Safe sequence exists.** A system is in a *safe state* when there is at least one order of processes in which each one can get all it still needs, finish, and release its resources.
 
    A *safe sequence* is an order like <P2, P1, P3>. P2's remaining need must fit in the currently free resources. When P2 finishes, it returns its resources, so P1's need must then fit, and so on until every process finishes. If such an order exists, the state is safe, and the OS can always avoid deadlock by following it. Note that a state can be safe even if few resources are free, as long as some process can finish first.
 
@@ -5512,6 +6644,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - There can be more than one safe sequence for the same state.
    - The Banker's *safety algorithm* finds a safe sequence.
 
+   </details>
+
 11. **Necessary conditions for deadlock are** *[nipu bhai mcq 564]*  
    (a) Non-preemption and circular wait  
    (b) Mutual exclusion and partial allocation  
@@ -5519,7 +6653,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) None of the above
 
    answer: c — Both (a) and (b)  
-   explanation: **Correct answer: (c) Both (a) and (b).** The four necessary conditions are mutual exclusion, hold and wait (also called *partial allocation*), no preemption (non-preemption) and circular wait. Option (a) names two of them and option (b) names the other two.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Both (a) and (b).** The four necessary conditions are mutual exclusion, hold and wait (also called *partial allocation*), no preemption (non-preemption) and circular wait. Option (a) names two of them and option (b) names the other two.
 
    Some textbooks use different names for the same conditions. *Partial allocation* means a process has been given only part of what it needs and is waiting for the rest while holding that part. This is just another name for *hold and wait*. *Non-preemption* is the same as *no preemption*: a resource cannot be taken away from a process; it must be released voluntarily. So (a) + (b) together give the full list of four conditions, and all four must hold at the same time for deadlock.
 
@@ -5538,6 +6676,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - All four are **necessary**; together they are **sufficient** only when each resource has a single instance.
 
+   </details>
+
 12. **Which of the following statements is not true?** *[nipu bhai mcq 564]*  
    (a) Deadlock can never occur if resources canbe shared by competing processes.  
    (b) Deadlock can never occur if resources must be requested in the same order by processes.  
@@ -5545,7 +6685,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) If the resource allocation graph depicts a cycle then deadlock has certainly occured.
 
    answer: d — If the resource allocation graph depicts a cycle then deadlock has certainly occured.  
-   explanation: **Correct answer: (d) If the resource allocation graph depicts a cycle then deadlock has certainly occurred.** This statement is false, because when a resource type has several instances, a cycle may exist without any deadlock.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) If the resource allocation graph depicts a cycle then deadlock has certainly occurred.** This statement is false, because when a resource type has several instances, a cycle may exist without any deadlock.
 
    In a *resource allocation graph* (RAG), a cycle is always *necessary* for deadlock. It is also *sufficient* only when every resource type has exactly one instance. If a resource has two or more instances, a process outside the cycle may finish and release an instance. The waiting process inside the cycle then gets it, and the cycle disappears. So "a cycle means deadlock for certain" is not true in general.
 
@@ -5564,6 +6708,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Cycle + multiple instances → deadlock possible, check with the detection algorithm.
    - Breaking any one of the four conditions is enough to prevent deadlock.
 
+   </details>
+
 13. **A process must be holding at least one resource and waiting to acquire additional resources that are currently being held by other processes. This condition for deadlock is known as ________.** *[nipu bhai mcq 564]*  
    (a) Mutual Exclusion  
    (b) Hold and wait  
@@ -5571,7 +6717,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Circular wait
 
    answer: b — Hold and wait  
-   explanation: **Correct answer: (b) Hold and wait.** A process that holds at least one resource while waiting for more resources held by others is in the *hold and wait* condition.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Hold and wait.** A process that holds at least one resource while waiting for more resources held by others is in the *hold and wait* condition.
 
    This is one of the four necessary conditions of deadlock. The process is not willing to give up what it already has, yet it cannot continue until it gets more. If other processes behave the same way, they can end up waiting for each other forever.
 
@@ -5588,6 +6738,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - To prevent it: (i) a process requests all its resources before it starts, or (ii) a process may request only when it holds nothing.
    - Both methods cause **low resource utilization** and possible **starvation**.
 
+   </details>
+
 14. **Which of the following resources can cause deadlock?** *[nipu bhai mcq 564]*  
    (a) files  
    (b) printers  
@@ -5595,7 +6747,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) all of the above
 
    answer: b — printers  
-   explanation: **Correct answer: (b) printers.** A printer is a *non-sharable* resource: only one process can use it at a time, so processes may hold it and wait for each other, which can lead to deadlock.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) printers.** A printer is a *non-sharable* resource: only one process can use it at a time, so processes may hold it and wait for each other, which can lead to deadlock.
 
    Deadlock needs *mutual exclusion*: the resource must be usable by only one process at a time. A printer is the classic example because two jobs cannot print on the same page at the same time. Read-only files and shared (reentrant) programs can be used by many processes at once, so nobody has to wait for them, and they cannot cause deadlock. This MCQ comes from a standard question whose option (a) is "read-only files". The book prints only "files"; a file opened for exclusive writing could in theory be locked, but the expected answer is still printers.
 
@@ -5613,6 +6769,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - **Spooling** a printer makes it act sharable, which attacks mutual exclusion.
 
+   </details>
+
 15. **Minimum number of processes required for deadlock is** *[nipu bhai mcq 565]*  
    (a) 0  
    (b) 1  
@@ -5620,7 +6778,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) None of these
 
    answer: c — 2  
-   explanation: **Correct answer: (c) 2.** Deadlock needs a *circular wait*: at least two processes, each holding a resource the other needs.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 2.** Deadlock needs a *circular wait*: at least two processes, each holding a resource the other needs.
 
    The smallest deadlock looks like this: P1 holds R1 and waits for R2, while P2 holds R2 and waits for R1. Neither can move. With only one process there is nobody else to hold the resource it waits for, so the textbook answer is 2. (In real code a single thread can block itself, for example by locking the same non-recursive lock twice, but exam answers treat that as a programming bug, not a classic deadlock.)
 
@@ -5634,6 +6796,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Classic resource-count formula: with n processes each needing at most k units of one resource, deadlock is impossible if total units $\ge n(k-1)+1$.
    - Example: 3 processes each needing 2 units → minimum $3(2-1)+1 = 4$ units guarantees no deadlock.
 
+   </details>
+
 16. **Dijkstra's banking algorithm in an operating system performs** *[nipu bhai mcq 565]*  
    (a) Deadlock avoidance  
    (b) Deadlock recovery  
@@ -5641,7 +6805,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Context switching
 
    answer: a — Deadlock avoidance  
-   explanation: **Correct answer: (a) Deadlock avoidance.** Dijkstra's Banker's algorithm allocates resources only if the system will stay in a safe state, so deadlock never gets a chance to form.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Deadlock avoidance.** Dijkstra's Banker's algorithm allocates resources only if the system will stay in a safe state, so deadlock never gets a chance to form.
 
    Edsger Dijkstra named it after a banker who lends money only when he is sure he can still satisfy every customer's maximum loan. In the OS, each process declares its maximum need. On each request, the algorithm pretends to grant it and checks whether a *safe sequence* still exists. If yes, it grants; if no, the process waits. This run-time check is called *deadlock avoidance*.
 
@@ -5655,6 +6823,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Banker's = avoidance; resource ordering = prevention; wait-for graph = detection.
    - Banker's needs prior knowledge of **maximum claims**.
 
+   </details>
+
 17. **To avoid deadlock ________.** *[nipu bhai mcq 565]*  
    (a) There must be a fixed number of resources to allocate  
    (b) Resource allocation must be done only once  
@@ -5662,7 +6832,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) The inversion technique can be used
 
    answer: a — There must be a fixed number of resources to allocate  
-   explanation: **Correct answer: (a) There must be a fixed number of resources to allocate.** Deadlock avoidance (for example, the Banker's algorithm) can decide whether a state is safe only when the total number of each resource is fixed and known.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) There must be a fixed number of resources to allocate.** Deadlock avoidance (for example, the Banker's algorithm) can decide whether a state is safe only when the total number of each resource is fixed and known.
 
    *Deadlock avoidance* means the OS checks every request at run time and grants it only if the system stays in a *safe state*. To compute safety, the OS adds up what is free (Available) and compares it with what each process still needs (Need). If resources could appear or vanish at any moment, these numbers would not be reliable and the check would be meaningless. That is why avoidance assumes a fixed number of resources, a fixed number of processes, and known maximum claims.
 
@@ -5676,6 +6850,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Avoidance is less restrictive than prevention, so resource utilization is better.
    - Avoidance tools: Banker's algorithm (multiple instances), RAG with *claim edges* (single instance).
 
+   </details>
+
 18. **Which of the following approach is used to recover a process from deadlock?** *[nipu bhai mcq 565]*  
    (a) Preempt resources  
    (b) Terminate one or more processes involved in the deadlock  
@@ -5683,7 +6859,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) All of the above
 
    answer: d — All of the above  
-   explanation: **Correct answer: (d) All of the above.** Resource preemption, process termination and manual handling by the operator are all accepted ways to recover from deadlock.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of the above.** Resource preemption, process termination and manual handling by the operator are all accepted ways to recover from deadlock.
 
    Once a detection algorithm finds a deadlock, the system must break it. There are two automatic ways. *Process termination* kills either all deadlocked processes or one at a time until the cycle breaks. *Resource preemption* takes resources away from some processes and gives them to others; the victim is *rolled back* to a safe point and restarted later. The simplest way is to tell the system operator and let a human decide what to kill or restart.
 
@@ -5696,6 +6876,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Resource preemption issues: **selecting a victim** (minimum cost), **rollback** (total or partial), and **starvation** (the same process may be chosen every time; fix by counting rollbacks in the cost).
    - Recovery comes after **detection**; it is not prevention or avoidance.
 
+   </details>
+
 19. **Suppose we have a system in which processes is in hold and wait condition then which of the following approach prevent the deadlock.** *[nipu bhai mcq 565]*  
    (a) Request all resources initially  
    (b) Spool everything  
@@ -5703,7 +6885,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Order resources numerically
 
    answer: a — Request all resources initially  
-   explanation: **Correct answer: (a) Request all resources initially.** If a process must get every resource it needs before it starts, it never holds some while waiting for others, so the *hold and wait* condition is broken.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Request all resources initially.** If a process must get every resource it needs before it starts, it never holds some while waiting for others, so the *hold and wait* condition is broken.
 
    *Hold and wait* means a process keeps the resources it has and waits for more. There are two standard ways to stop it. First, a process asks for all its resources at the beginning and starts only after getting all of them. Second, a process may request new resources only when it is holding none. Option (a) is the first method.
 
@@ -5722,6 +6908,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - This four-row table (from Tanenbaum) is asked very often in MCQs.
 
+   </details>
+
 20. **An operating system makes use of Banker's algorithm to allocate 12 printers. Printers will be allocated to a process requesting them only if there are enough available printers to allow it to run to completion.** *[nipu bhai mcq 565]*  
    User 1 using 7 printers and will need at most a total of 10 printers.
    User 2 is using 1 printer and will need at most 4 printers. User 3 is using 2 printers and will need at most 4 printers. Each user is currently requesting 1 more printer. Which of the following is true?
@@ -5732,7 +6920,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) The operating system will not grant any more printers until some are relinquished.
 
    answer: c — The operating system will grant a printer to User 3 only.  
-   explanation: **Correct answer: (c) The operating system will grant a printer to User 3 only.** Only User 3's request leaves the system in a safe state.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) The operating system will grant a printer to User 3 only.** Only User 3's request leaves the system in a safe state.
 
    **Step 1: Find what is free.** Total = 12. Allocated = 7 + 1 + 2 = 10. Available = 12 − 10 = **2**.
 
@@ -5761,6 +6953,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - A request is granted only if the state after granting is safe.
    - Look for a process whose Need ≤ Available, let it finish, add back its Allocation, repeat.
 
+   </details>
+
 21. **A state is safe if the system can allocate resources to each process (up to its maximum) in some order and still avoid deadlock, which of the following is/are true** *[nipu bhai mcq 566]*  
    1. Deadlocked state is unsafe.
    2. Unsafe state may lead to a deadlock situation.
@@ -5773,7 +6967,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) 1, 2 and 4
 
    answer: d — 1, 2 and 4  
-   explanation: **Correct answer: (d) 1, 2 and 4.** Every deadlocked state is unsafe, an unsafe state *may* lead to deadlock, and deadlocked states form a subset of unsafe states. Statement 3 is false.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 1, 2 and 4.** Every deadlocked state is unsafe, an unsafe state *may* lead to deadlock, and deadlocked states form a subset of unsafe states. Statement 3 is false.
 
    A *safe state* is one where at least one *safe sequence* exists, so the OS can let every process finish. An *unsafe state* has no such guarantee. Whether deadlock actually happens then depends on what the processes request next. For example, a process might release resources early or finish without asking for its full maximum, and deadlock never comes. So unsafe means "deadlock is possible", not "deadlock is certain".
 
@@ -5796,6 +6994,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - The Banker's algorithm keeps the system **only** in safe states.
 
+   </details>
+
 22. **Which of the following is NOT true of deadlock prevention and deadlock avoidance schemes?** *[nipu bhai mcq 566]*  
    (a) In deadlock prevention, the request y resulting resources is always granted if the state is safe.  
    (b) In deadlock avoidance, the request for resources is always granted if the resulting state is safe.  
@@ -5803,7 +7003,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Deadlock avoidance requires knowledge of resource requirements a priori
 
    answer: a — In deadlock prevention, the request y resulting resources is always granted if the state is safe.  
-   explanation: **Correct answer: (a) In deadlock prevention, the request for resources is always granted if the resulting state is safe.** This is false. Prevention does not check safe states at all; it simply blocks any request that breaks its design rule.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) In deadlock prevention, the request for resources is always granted if the resulting state is safe.** This is false. Prevention does not check safe states at all; it simply blocks any request that breaks its design rule.
 
    *Deadlock prevention* makes one of the four necessary conditions impossible by design. For example, with resource ordering, a request for a lower-numbered resource is refused even if granting it would be perfectly safe. *Deadlock avoidance* instead checks each request at run time: if the resulting state is safe, it is granted. So the "always granted if safe" behaviour belongs to avoidance, not prevention.
 
@@ -5821,6 +7025,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    | Restrictiveness | More restrictive | Less restrictive |
    | Example | Resource ordering | Banker's algorithm |
 
+   </details>
+
 23. **When all the low priority processes got blocked, while the high priority processes execute then this situation is termed as ____.** *[nipu bhai mcq 580]*  
    (a) Deadlock  
    (b) Starvation  
@@ -5828,7 +7034,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Aging
 
    answer: b — Starvation  
-   explanation: **Correct answer: (b) Starvation.** When low-priority processes wait for a very long (possibly infinite) time because high-priority processes keep getting the CPU or resources, the situation is called *starvation*.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Starvation.** When low-priority processes wait for a very long (possibly infinite) time because high-priority processes keep getting the CPU or resources, the situation is called *starvation*.
 
    *Starvation* (also called *indefinite blocking*) happens mainly with priority scheduling and with SJF/SRTF. As long as higher-priority work keeps arriving, the scheduler always picks it, and the low-priority process never runs. Unlike deadlock, the system is still making progress; only some processes are left out.
 
@@ -5843,6 +7053,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Cure for starvation: **aging**.
    - Cure for priority inversion: **priority inheritance** (used to fix the Mars Pathfinder bug).
 
+   </details>
+
 24. **Every starvation is a deadlock?** *[nipu bhai mcq 580]*  
    (a) Strongly agree  
    (b) Strongly disagree  
@@ -5850,7 +7062,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Not possible
 
    answer: c — Not necessary  
-   explanation: **Correct answer: (c) Not necessary.** Every deadlock causes starvation, but a starving process is not necessarily deadlocked.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Not necessary.** Every deadlock causes starvation, but a starving process is not necessarily deadlocked.
 
    *Starvation* means a process waits for a very long or unbounded time, while the rest of the system keeps working. For example, a low-priority process may never get the CPU because high-priority processes keep arriving. Nothing is stuck in a cycle; the scheduler is just unfair to it. *Deadlock* is a stronger situation: a group of processes each hold a resource and wait for one held by another, so none of them can ever move. Deadlocked processes are starving too, but the reverse is not true.
 
@@ -5869,6 +7085,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - *Livelock*: processes keep changing state but still make no progress.
 
+   </details>
+
 25. **Which of the following scenarios best demonstrates a deadlock?** *[nipu bhai mcq 586]*  
    (a) Two or more processes are waiting indefinitely for an event that can only be caused by one of the waiting processes  
    (b) A process waiting for a resource that's never released  
@@ -5876,7 +7094,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) All of the above
 
    answer: a — Two or more processes are waiting indefinitely for an event that can only be caused by one of the waiting processes  
-   explanation: **Correct answer: (a) Two or more processes are waiting indefinitely for an event that can only be caused by one of the waiting processes.** This is the textbook definition of deadlock.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Two or more processes are waiting indefinitely for an event that can only be caused by one of the waiting processes.** This is the textbook definition of deadlock.
 
    The key idea is that the waiting is *mutual*. Each process in the group is waiting for something (a resource release or a signal) that only another process **in the same group** can provide. Since all of them are waiting, nobody provides it, and they wait forever. Example: P1 holds R1 and waits for R2, while P2 holds R2 and waits for R1.
 
@@ -5890,6 +7112,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Infinite loop = busy, not blocked; livelock = active but no progress; starvation = waiting while others progress.
    - Deadlock needs all four Coffman conditions at the same time.
 
+   </details>
+
 26. **Deadlock occurs when:** *[nipu bhai mcq 586]*  
    (a) Process waits forever  
    (b) Resources are not shared  
@@ -5897,7 +7121,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) All of the above
 
    answer: d — All of the above  
-   explanation: **Correct answer: (d) All of the above.** This loosely worded question lists features that are all present in a deadlock: processes wait forever, the resources involved are not sharable, and processes hold resources while waiting for more.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of the above.** This loosely worded question lists features that are all present in a deadlock: processes wait forever, the resources involved are not sharable, and processes hold resources while waiting for more.
 
    Look at what each option means:
    - *Process waits forever* – a deadlocked process stays blocked permanently.
@@ -5914,6 +7142,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Necessary conditions: mutual exclusion, hold and wait, no preemption, circular wait.
    - Missing any one condition → no deadlock.
 
+   </details>
+
 27. **Not a deadlock condition:** *[nipu bhai mcq 586]*  
    (a) Mutual exclusion  
    (b) Hold and wait  
@@ -5921,7 +7151,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Circular wait
 
    answer: c — Preemption  
-   explanation: **Correct answer: (c) Preemption.** The deadlock condition is **no** preemption. Plain "preemption" means resources can be taken away, which works against deadlock.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Preemption.** The deadlock condition is **no** preemption. Plain "preemption" means resources can be taken away, which works against deadlock.
 
    *No preemption* means a resource can be released only by the process holding it, after it finishes using it. If the OS is allowed to *preempt* (forcibly take) a resource, it can give the resource to a waiting process, which breaks the waiting chain. That is why allowing preemption is one of the deadlock prevention methods, not a cause of deadlock.
 
@@ -5935,6 +7169,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Preemption works well for resources whose state is easy to save, such as CPU registers and memory; it is hard for printers or tape drives.
    - If a process cannot get a resource, one prevention rule makes it release everything it holds (implicit preemption).
 
+   </details>
+
 28. **In which of the following cases is deadlock least likely to occur?** *[nipu bhai mcq 586]*  
    (a) If the system has low memory  
    (b) If the system is not using preemptive scheduling  
@@ -5942,7 +7178,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) If processes hold resources and wait for others
 
    answer: c — If the system uses resource allocation graphs  
-   explanation: **Correct answer: (c) If the system uses resource allocation graphs.** Among the choices, only the RAG is a deadlock-handling tool; the other three options describe conditions that make deadlock more likely.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) If the system uses resource allocation graphs.** Among the choices, only the RAG is a deadlock-handling tool; the other three options describe conditions that make deadlock more likely.
 
    A *resource allocation graph* (RAG) shows which process holds which resource and which process is waiting for which resource. The OS can use it to *detect* a cycle and, with *claim edges*, to *avoid* granting a request that would create a cycle. A RAG by itself does not stop deadlock; it helps the OS see and handle it, which is why the answer says "least likely".
 
@@ -5957,6 +7197,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Wait-for graph (RAG without resource nodes): used for deadlock **detection** with single instances.
    - Banker's algorithm: avoidance with multiple instances.
 
+   </details>
+
 29. **Acyclic graph is used in:** *[nipu bhai mcq 587]*  
    (a) File structure  
    (b) Deadlock  
@@ -5964,7 +7206,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) CPU scheduling
 
    answer: c — Directory structure  
-   explanation: **Correct answer: (c) Directory structure.** The *acyclic-graph directory* is a standard file-system directory structure that lets a file or subdirectory be shared by several directories without ever forming a cycle.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Directory structure.** The *acyclic-graph directory* is a standard file-system directory structure that lets a file or subdirectory be shared by several directories without ever forming a cycle.
 
    A *tree* directory gives every file exactly one parent. An *acyclic-graph directory* relaxes this: the same file or subdirectory can appear in two or more directories through *links* (in UNIX, hard links or symbolic links). "Acyclic" means there are no cycles, so a directory can never become its own descendant. This makes sharing easy, for example two users working on one project folder, while searching and deleting stay manageable.
 
@@ -5987,6 +7233,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - Deleting in an acyclic graph needs a *reference count* to avoid dangling links.
 
+   </details>
+
 30. **Which of the following is NOT part of the deadlock prevention strategy?** *[nipu bhai mcq 588]*  
    (a) Mutual exclusion  
    (b) Hold and wait  
@@ -5994,7 +7242,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Circular wait
 
    answer: a — Mutual exclusion  
-   explanation: **Correct answer: (a) Mutual exclusion.** Deadlock prevention can practically attack hold and wait, no preemption and circular wait, but it generally cannot remove mutual exclusion, because some resources (like a printer) are non-sharable by nature.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Mutual exclusion.** Deadlock prevention can practically attack hold and wait, no preemption and circular wait, but it generally cannot remove mutual exclusion, because some resources (like a printer) are non-sharable by nature.
 
    *Deadlock prevention* means designing the system so that at least one of the four necessary conditions can never hold. For *mutual exclusion*, we would have to make every resource sharable. Read-only files can be shared, but a printer, a tape drive or a lock cannot be used by two processes at once. So textbooks say mutual exclusion "must hold" for non-sharable resources, and prevention focuses on the other three conditions. The question is loosely worded; the book key (d) is wrong because breaking circular wait by resource ordering is the most popular prevention method.
 
@@ -6009,6 +7261,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - No preemption: preempt resources whose state is easy to save (CPU, memory).
    - Circular wait: total ordering of resource types; the most practical method.
 
+   </details>
+
 31. **Deadlock prevention technique:** *[nipu bhai mcq 590]*  
    (a) Banker's Algorithm  
    (b) Round Robin  
@@ -6016,7 +7270,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) None
 
    answer: d — None  
-   explanation: **Correct answer: (d) None.** The Banker's algorithm is a deadlock **avoidance** technique, not a prevention technique, and Round Robin and SJF are CPU scheduling algorithms. So none of the listed options is a deadlock prevention technique.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) None.** The Banker's algorithm is a deadlock **avoidance** technique, not a prevention technique, and Round Robin and SJF are CPU scheduling algorithms. So none of the listed options is a deadlock prevention technique.
 
    *Prevention* removes one of the four necessary conditions by design: for example, numbering resources so circular wait cannot form, or making a process request all its resources at the start. It never needs to look at safe or unsafe states. *Avoidance* lets all four conditions exist but checks every request at run time and grants it only if the system stays in a safe state. The Banker's algorithm does exactly this run-time safety check, so it is avoidance. The book key picks (a), and its own note admits that Banker's is avoidance, so (d) is the strictly correct choice.
 
@@ -6037,6 +7295,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    | Recovery | Kill process, preempt resources, rollback |
    | Ignorance | Ostrich algorithm |
 
+   </details>
+
 32. **With a single resource, deadlock occurs** *[nipu bhai mcq 753]*  
    (a) if there are more than two processes competing for that resource  
    (b) if there are only two processes competing for that resource  
@@ -6044,7 +7304,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) none of these
 
    answer: d — none of these  
-   explanation: **Correct answer: (d) none of these.** A deadlock needs at least two resources, because each process must *hold* one resource while *waiting* for another. With only one resource, no circular wait can form.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) none of these.** A deadlock needs at least two resources, because each process must *hold* one resource while *waiting* for another. With only one resource, no circular wait can form.
 
    A *deadlock* is a situation where a group of processes wait for each other forever. It can happen only when all four *Coffman conditions* are true at the same time: mutual exclusion, hold and wait, no preemption and circular wait.
 
@@ -6068,6 +7332,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Waiting for a busy resource is *blocking*, not deadlock.
    - In a resource-allocation graph with single-instance resources, a cycle means deadlock.
 
+   </details>
+
 33. **A state is safe if the system can allocate resources to each process (up to its maximum) in some order and still avoid deadlock. Then** *[nipu bhai mcq 753]*  
    (a) deadlocked state is unsafe  
    (b) unsafe state may lead to a deadlock situation  
@@ -6075,7 +7341,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) all of these
 
    answer: d — all of these  
-   explanation: **Correct answer: (d) all of these.** Every deadlocked state is unsafe, an unsafe state may (but need not) lead to deadlock, and so the set of deadlocked states sits inside the set of unsafe states.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) all of these.** Every deadlocked state is unsafe, an unsafe state may (but need not) lead to deadlock, and so the set of deadlocked states sits inside the set of unsafe states.
 
    A *safe state* is a state where the OS can find at least one *safe sequence*: an order of processes in which each one can get its maximum need from the free resources plus the resources released by the processes before it. If such an order exists, every process can finish, so a safe state never has a deadlock.
 
@@ -6094,6 +7364,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Banker's algorithm needs each process's *maximum* need in advance and uses the matrices Available, Max, Allocation and Need (Need = Max − Allocation).
    - Prevention breaks one Coffman condition; avoidance checks safety; detection and recovery lets deadlock happen and then fixes it.
 
+   </details>
+
 34. **'m' processes share 'n' resources of the same type. The maximum need of each process doesn't exceed 'n' and the sum all the their maximum needs is always less than m + n. In this set up** *[nipu bhai mcq 754]*  
    (a) deadlock can never occur  
    (b) deadlock may occur  
@@ -6101,7 +7373,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) none of these
 
    answer: a — deadlock can never occur  
-   explanation: **Correct answer: (a) deadlock can never occur.** If the sum of all maximum needs is less than m + n, the processes can never hold all n resources while each still waits for one more.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) deadlock can never occur.** If the sum of all maximum needs is less than m + n, the processes can never hold all n resources while each still waits for one more.
 
    Let the processes have maximum needs $S_1, S_2, \dots, S_m$, and let there be n identical resource units.
 
@@ -6122,6 +7398,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Minimum resources to guarantee no deadlock = $\sum (S_i - 1) + 1$.
    - Maximum resources with which deadlock is still possible = $\sum (S_i - 1)$.
 
+   </details>
+
 35. **A system has 3 processes sharing 4 resources. If each process needs a maximum of 2 units, then** *[nipu bhai mcq 754]*  
    (a) deadlock can never occur  
    (b) deadlock may occur  
@@ -6129,7 +7407,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) none of these
 
    answer: a — deadlock can never occur  
-   explanation: **Correct answer: (a) deadlock can never occur.** Even in the worst case, at least one process can always get its second unit, finish, and free its resources.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) deadlock can never occur.** Even in the worst case, at least one process can always get its second unit, finish, and free its resources.
 
    Use the "everyone holds one less than the maximum" trick.
 
@@ -6158,6 +7440,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - With R units and each process needing k, the *largest* number of processes that is still deadlock-free is $\lfloor (R - 1)/(k - 1) \rfloor$.
    - With n processes each needing k, the *largest* R at which deadlock is still possible is $n(k - 1)$.
 
+   </details>
+
 ## File Systems & Disk Management (21)
 
 1. **The time taken by a disk's read/write head to move to the required track is called:** *[nipu bhai mcq clouditorg exam]*  
@@ -6167,7 +7451,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Rotational delay
 
    answer: b — Seek time  
-   explanation: **Correct answer: (b) Seek time.** Seek time is the time the disk arm takes to move the read/write head to the track (cylinder) that holds the data.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Seek time.** Seek time is the time the disk arm takes to move the read/write head to the track (cylinder) that holds the data.
 
    A hard disk has spinning platters. Each platter surface is divided into circles called *tracks*, and each track into *sectors*. To read a sector, the disk does three things in order:
    - It moves the head to the right track. This is the **seek time**. It is usually the largest part of the access time, so disk scheduling algorithms try to reduce it.
@@ -6189,6 +7477,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Transfer time = data size ÷ transfer rate.
    - FCFS, SSTF, SCAN, C-SCAN, LOOK and C-LOOK are disk scheduling algorithms that aim to cut total seek time.
 
+   </details>
+
 2. **FAT stands for** *[nipu bhai mcq clouditorg exam]*  
    (a) File Allocation Tree  
    (b) File Allocation Table  
@@ -6196,7 +7486,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) All of the above
 
    answer: b — File Allocation Table  
-   explanation: **Correct answer: (b) File Allocation Table.** FAT is a file system named after its main data structure, a table that records which disk clusters belong to which file.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) File Allocation Table.** FAT is a file system named after its main data structure, a table that records which disk clusters belong to which file.
 
    The disk is divided into small units called *clusters*. The FAT has one entry per cluster. Each entry holds the number of the next cluster of the same file, or a special mark for "end of file" or "free". So a file is a *linked list* of clusters, and the links are kept in the table instead of inside the data blocks. This is a form of *linked allocation*.
 
@@ -6216,6 +7510,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - FAT was made by Microsoft for MS-DOS.
    - NTFS = New Technology File System (Windows NT and later).
 
+   </details>
+
 3. **Maximum size supported by FAT (as given)** *[nipu bhai mcq clouditorg exam]*  
    (a) 8GB  
    (b) 4GB  
@@ -6223,7 +7519,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) None of the above
 
    answer: b — 4GB  
-   explanation: **Correct answer: (b) 4GB.** In FAT32, the largest single file is 4 GB minus 1 byte, because the file size is stored in a 32-bit field.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 4GB.** In FAT32, the largest single file is 4 GB minus 1 byte, because the file size is stored in a 32-bit field.
 
    FAT32 stores each file's size in its directory entry as a 32-bit number. The largest value a 32-bit number can hold is $2^{32} - 1 = 4{,}294{,}967{,}295$ bytes, which is just under 4 GB. So you cannot copy a 5 GB movie or a large ISO file onto a FAT32 pen drive, even if the drive has free space.
 
@@ -6246,6 +7546,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Windows' own format tool creates FAT32 volumes only up to 32 GB, though larger ones can be mounted.
    - Move to NTFS or exFAT when you need files larger than 4 GB.
 
+   </details>
+
 4. **NTFS refers to** *[nipu bhai mcq clouditorg exam]*  
    (a) New Technology File System  
    (b) New Tree File System  
@@ -6253,7 +7555,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Both A and C
 
    answer: a — New Technology File System  
-   explanation: **Correct answer: (a) New Technology File System.** NTFS is the standard file system of Windows, first released with Windows NT 3.1 in 1993.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) New Technology File System.** NTFS is the standard file system of Windows, first released with Windows NT 3.1 in 1993.
 
    NTFS replaced FAT on Windows systems. Its heart is the *Master File Table* (MFT), a database that has one record for every file and folder on the volume. NTFS adds features that FAT does not have:
    - *Journaling*: it logs changes first, so the disk can be repaired quickly after a crash or power cut.
@@ -6276,6 +7582,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    | HFS+ / APFS | Hierarchical File System Plus / Apple File System | macOS |
    | ReFS | Resilient File System | Windows Server |
 
+   </details>
+
 5. **Maximum size supported by NTFS (as per provided key)** *[nipu bhai mcq clouditorg exam]*  
    (a) 4GB  
    (b) 16TB  
@@ -6283,7 +7591,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) 8TB
 
    answer: b — 16TB  
-   explanation: **Correct answer: (b) 16TB.** With the default 4 KB cluster size, classic NTFS (as in Windows XP/7) supports files and volumes up to about 16 TB.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 16TB.** With the default 4 KB cluster size, classic NTFS (as in Windows XP/7) supports files and volumes up to about 16 TB.
 
    NTFS addresses the disk in *clusters* (groups of sectors). The maximum size depends on how many clusters NTFS can count and how big each cluster is. With 4 KB clusters and about $2^{32}$ clusters, the limit is $2^{32} \times 4\text{ KB} = 16$ TB. Bigger clusters raise the limit: with 64 KB clusters the volume can reach 256 TB, and newer Windows versions with very large clusters go into petabytes.
 
@@ -6307,6 +7619,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - FAT32: max file 4 GB, max volume about 2 TB.
    - NTFS supports journaling, permissions (ACLs), compression, encryption and quotas; FAT32 does not.
 
+   </details>
+
 6. **The disk head is at 50. Requests: 82, 170, 43, 140, 24, 16, 190. The total head movement using SSTF is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
    (a) 310  
    (b) 208  
@@ -6314,7 +7628,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) 190
 
    answer: b — 208  
-   explanation: **Correct answer: (b) 208.** SSTF always moves the head to the pending request that is nearest to its current position.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 208.** SSTF always moves the head to the pending request that is nearest to its current position.
 
    *SSTF (Shortest Seek Time First)* is a disk scheduling algorithm. At each step it looks at all waiting requests and picks the one with the smallest distance from the head. This keeps every single move short.
 
@@ -6350,6 +7668,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - SSTF is like Shortest Job First for disks: low average seek time, but not optimal and can starve requests.
 
+   </details>
+
 7. **What is the advantage of caching in remote file access?** *[nipu bhai mcq 590]*  
    (a) Reduced network traffic by retaining recently accessed disk blocks  
    (b) Faster network access  
@@ -6357,7 +7677,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) None of the mentioned
 
    answer: a — Reduced network traffic by retaining recently accessed disk blocks  
-   explanation: **Correct answer: (a) Reduced network traffic by retaining recently accessed disk blocks.** The client keeps a local copy of recently used blocks, so repeated reads do not travel over the network.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Reduced network traffic by retaining recently accessed disk blocks.** The client keeps a local copy of recently used blocks, so repeated reads do not travel over the network.
 
    In a *distributed file system* (like NFS or AFS), files live on a remote server. Without caching, every read sends a request across the network to the server. With *caching*, the client keeps the disk blocks it used recently in its own memory or local disk. If the same block is needed again, it is served locally. This means:
    - Less network traffic.
@@ -6382,6 +7706,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Consistency check approaches: *client-initiated* (client asks the server if its copy is valid) and *server-initiated* (server tells clients when data changes).
    - Cache location: main memory (fast) or local disk (larger, survives a reboot).
 
+   </details>
+
 8. **Suppose that the head of a moving head disk with 192 tracks, numbered 0 to 191, is currently serving a request at track 80 and has just finished at track 62. The queue of the request is kept in the FIFO order: 119, 58, 114, 28, 111, 55, 103, 30, 75. What is the total number of tracks traversed by head movements needed to satisfy these request for the Elevator disk-scheduling algorithms?** *[nipu bhai mcq 579]*  
    (a) 143  
    (b) 130  
@@ -6389,7 +7715,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) 547
 
    answer: b — 130  
-   explanation: **Correct answer: (b) 130.** The head is moving upward (62 → 80), so the elevator algorithm serves all higher requests first, then reverses and serves the lower ones: (119 − 80) + (119 − 28) = 39 + 91 = 130.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 130.** The head is moving upward (62 → 80), so the elevator algorithm serves all higher requests first, then reverses and serves the lower ones: (119 − 80) + (119 − 28) = 39 + 91 = 130.
 
    The *elevator algorithm* moves the disk arm in one direction and serves every request on the way, like a lift going up and stopping at each floor. When nothing is left in that direction it reverses.
 
@@ -6418,6 +7748,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - SCAN = elevator, goes to the disk end; LOOK goes only to the last request.
    - C-SCAN and C-LOOK serve in one direction only and jump back.
 
+   </details>
+
 9. **Which of the following is a hierarchical file organization?** *[nipu bhai mcq 590]*  
    (a) Single-level directory  
    (b) Two-level directory  
@@ -6425,7 +7757,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) None of the above
 
    answer: c — Tree-structured directory  
-   explanation: **Correct answer: (c) Tree-structured directory.** A tree-structured directory lets directories contain subdirectories to any depth, which forms a hierarchy (a tree) with one root.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Tree-structured directory.** A tree-structured directory lets directories contain subdirectories to any depth, which forms a hierarchy (a tree) with one root.
 
    A *directory* is a special file that keeps a list of files and their details. Operating systems organise directories in a few ways:
    - **Single-level**: all files of all users sit in one directory. Names must be unique.
@@ -6452,6 +7788,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - *Absolute path* starts from the root; *relative path* starts from the current working directory.
 
+   </details>
+
 10. **Disk requests come to a disk driver for cylinders 98, 183, 37, 122, 14, 124, 65, 67 in that order at a time when the disk drive is reading from cylinder 53. The total seek time, if the disk arm scheduling algorithm is shortest seek time first, is** *[nipu bhai mcq 579]*  
    (a) 236  
    (b) 331  
@@ -6459,7 +7797,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) None of the above
 
    answer: a — 236  
-   explanation: **Correct answer: (a) 236.** Shortest Seek Time First always serves the request nearest to the current head position; the order is 53 → 65 → 67 → 37 → 14 → 98 → 122 → 124 → 183.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 236.** Shortest Seek Time First always serves the request nearest to the current head position; the order is 53 → 65 → 67 → 37 → 14 → 98 → 122 → 124 → 183.
 
    *SSTF (Shortest Seek Time First)* is a disk scheduling algorithm. At every step it compares the distance from the head to each waiting request and goes to the closest one. Here "seek time" is measured as the number of cylinders the head moves.
 
@@ -6493,6 +7835,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Watch the close call at step 3: from 67, 37 is 30 away and 98 is 31 away, so SSTF goes to 37.
    - SSTF can cause starvation of far-away requests.
 
+   </details>
+
 11. **In SSTF, the next request is:** *[nipu bhai mcq 587]*  
    (a) Closest to current  
    (b) Farthest  
@@ -6500,7 +7844,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) FCFS
 
    answer: a — Closest to current  
-   explanation: **Correct answer: (a) Closest to current.** SSTF picks the pending request that is closest to the current head position, so each seek is as short as possible.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Closest to current.** SSTF picks the pending request that is closest to the current head position, so each seek is as short as possible.
 
    *SSTF (Shortest Seek Time First)* is a disk scheduling algorithm. The disk keeps a queue of track requests. After each request is served, SSTF measures the distance from the head to every waiting request and goes to the nearest one. Because seek time grows with distance, choosing the nearest request gives a short seek each time and a low average seek time overall.
 
@@ -6518,6 +7866,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - LOOK and C-LOOK are SCAN and C-SCAN that turn back at the last request instead of the disk edge.
    - FCFS is the fairest and has no starvation, but usually has the largest total head movement.
 
+   </details>
+
 12. **The cylinder skew problem is concern with which of the following** *[nipu bhai mcq 579]*  
    (a) Semaphore  
    (b) Thrashing  
@@ -6525,7 +7875,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Deadlock
 
    answer: c — Interleaving  
-   explanation: **Correct answer: (c) Interleaving.** Cylinder skew is a way of laying out sector numbers on the disk, just like interleaving, so that the head does not miss the next sector and lose a full rotation.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Interleaving.** Cylinder skew is a way of laying out sector numbers on the disk, just like interleaving, so that the head does not miss the next sector and lose a full rotation.
 
    When the disk reads a long file, it finishes the last sector of one cylinder and must move the head to the next cylinder. This short move (a track-to-track seek) takes time, and meanwhile the platter keeps spinning. If sector 0 of the new cylinder started at the same angle, it would already have passed under the head, and the disk would wait almost a full rotation.
 
@@ -6542,6 +7896,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - *Interleave factor* 1:1 means no interleaving; 1:2 means one sector is skipped between logical sectors.
    - All three reduce wasted rotational latency.
 
+   </details>
+
 13. **FCFS disk scheduling leads to:** *[nipu bhai mcq 587]*  
    (a) Fast access  
    (b) Starvation  
@@ -6549,7 +7905,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Best throughput
 
    answer: c — Long wait times  
-   explanation: **Correct answer: (c) Long wait times.** FCFS serves disk requests strictly in arrival order, without looking at where they are, so the head swings back and forth and requests wait a long time.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Long wait times.** FCFS serves disk requests strictly in arrival order, without looking at where they are, so the head swings back and forth and requests wait a long time.
 
    *FCFS (First-Come, First-Served)* is the simplest disk scheduling algorithm. The request that arrived first is served first. It is fair and easy to build, but it ignores the head position. If requests alternate between the inner and outer tracks, the arm makes long, wasteful seeks. This raises the total head movement and the average waiting (response) time.
 
@@ -6571,6 +7931,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - On a lightly loaded disk (queue nearly empty), all algorithms behave like FCFS.
 
+   </details>
+
 14. **------is a unique tag, usually a number , identifies the file within the file system.** *[nipu bhai mcq 577]*  
    (a) File identifier  
    (b) File name  
@@ -6578,7 +7940,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) None of these
 
    answer: a — File identifier  
-   explanation: **Correct answer: (a) File identifier.** The identifier is a unique tag, usually a number, that the file system uses internally to tell one file from every other file.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) File identifier.** The identifier is a unique tag, usually a number, that the file system uses internally to tell one file from every other file.
 
    A file has several *attributes* (properties) kept in its directory entry or its control block. The name is for people; the identifier is for the system. Two files in different folders can have the same name, but their identifiers are always different. In Unix-like systems this identifier is the *inode number*; in NTFS it is the file's record number in the Master File Table.
 
@@ -6602,6 +7968,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - All these attributes together are the file's *metadata*.
    - Directory entries map a name to the identifier (e.g. name → inode number).
 
+   </details>
+
 15. **To create a file** *[nipu bhai mcq 578]*  
    (a) Allocate the space in file system  
    (b) Make an entry for new file in directory  
@@ -6609,7 +7977,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) None of these
 
    answer: c — Both (a) and (b)  
-   explanation: **Correct answer: (c) Both (a) and (b).** To create a file the OS must first find free space for it in the file system, and then add an entry for the new file in a directory.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Both (a) and (b).** To create a file the OS must first find free space for it in the file system, and then add an entry for the new file in a directory.
 
    Creating a file is a basic file operation done by a *system call* (such as `creat()` or `open()` with the create flag in Unix). It takes two steps:
    - **Allocate space**: the file system finds free space (or at least sets up the structures, like an inode, to hold it).
@@ -6635,6 +8007,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - `open()` puts the file into the *open-file table* so later calls avoid searching the directory again; `close()` removes it.
 
+   </details>
+
 16. **The data block of a very large file in the Unix file system are allocated using** *[nipu bhai mcq 579]*  
    (a) Contiguous allocation  
    (b) Linked allocation  
@@ -6642,7 +8016,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) An extension of indexed allocation
 
    answer: d — An extension of indexed allocation  
-   explanation: **Correct answer: (d) An extension of indexed allocation.** Unix keeps the block addresses of a file in its inode, using direct pointers plus single, double and triple indirect pointers. This multi-level index is an extended form of indexed allocation.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) An extension of indexed allocation.** Unix keeps the block addresses of a file in its inode, using direct pointers plus single, double and triple indirect pointers. This multi-level index is an extended form of indexed allocation.
 
    In *indexed allocation*, each file has an *index block* that lists the addresses of all its data blocks. A single index block can hold only a limited number of addresses, so very large files need more. Unix solves this with a *combined (multi-level) scheme* inside the *inode* (index node):
    - About 12 **direct** pointers point straight to data blocks (fast for small files).
@@ -6664,6 +8042,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Inode holds metadata (owner, permissions, size, times, link count) but **not** the file name; the name lives in the directory entry.
    - Indexed allocation gives direct (random) access and no external fragmentation.
 
+   </details>
+
 17. **What is the reference count field in the Inode?** *[nipu bhai mcq 580]*  
    (a) It counts the number of processes currently executing in the inode.  
    (b) It counts the number of hard links presently pointing at a particular inode.  
@@ -6671,7 +8051,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) None of the above
 
    answer: b — It counts the number of hard links presently pointing at a particular inode.  
-   explanation: **Correct answer: (b) It counts the number of hard links presently pointing at a particular inode.** The inode's link (reference) count tells how many directory entries (names) point to the same file; the file's data is freed only when this count drops to zero.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) It counts the number of hard links presently pointing at a particular inode.** The inode's link (reference) count tells how many directory entries (names) point to the same file; the file's data is freed only when this count drops to zero.
 
    An *inode* is the Unix structure that stores a file's metadata and block pointers. The file's *name* is not inside the inode; it lives in a directory entry that points to the inode number. A *hard link* is just one more directory entry pointing to the same inode, so one file can have several names.
 
@@ -6701,6 +8085,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - A new directory starts with link count 2 (its name and its own `.` entry).
 
+   </details>
+
 18. **File system manages:** *[nipu bhai mcq 587]*  
    (a) Memory  
    (b) I/O  
@@ -6708,7 +8094,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) CPU
 
    answer: c — Files and directories  
-   explanation: **Correct answer: (c) Files and directories.** The file system is the part of the OS that stores, names, organises and protects files and directories on storage devices.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Files and directories.** The file system is the part of the OS that stores, names, organises and protects files and directories on storage devices.
 
    A *file system* decides how data is laid out on a disk, SSD or pen drive and how users find it again. Its jobs include:
    - Naming files and keeping them in directories (folders).
@@ -6735,6 +8125,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Common file systems: FAT32, exFAT, NTFS (Windows), ext4 (Linux), APFS (macOS).
    - File allocation methods: contiguous, linked, indexed.
 
+   </details>
+
 19. **Which is NOT a file allocation method?** *[nipu bhai mcq 587]*  
    (a) Contiguous  
    (b) Linked  
@@ -6742,7 +8134,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Graph
 
    answer: d — Graph  
-   explanation: **Correct answer: (d) Graph.** The three standard file allocation methods are contiguous, linked and indexed. "Graph" is not an allocation method.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Graph.** The three standard file allocation methods are contiguous, linked and indexed. "Graph" is not an allocation method.
 
    A *file allocation method* decides which disk blocks a file uses and how the OS finds them.
    - **Contiguous**: the file occupies one continuous run of blocks. The directory stores only the start block and length. Reading is fast (sequential and direct access), but it suffers *external fragmentation* and files are hard to grow.
@@ -6762,6 +8158,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - "Graph" is a *directory* structure (acyclic graph, general graph), not an allocation method.
 
+   </details>
+
 20. **What is a file system?** *[nipu bhai mcq 589]*  
    (a) A method to store data in RAM  
    (b) A way to organize and store files on storage devices  
@@ -6769,7 +8167,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) A type of CPU register
 
    answer: b — A way to organize and store files on storage devices  
-   explanation: **Correct answer: (b) A way to organize and store files on storage devices.** A file system is the method and set of data structures an OS uses to store, name, find and manage files on a disk, SSD or other storage.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) A way to organize and store files on storage devices.** A file system is the method and set of data structures an OS uses to store, name, find and manage files on a disk, SSD or other storage.
 
    Raw storage is just a long row of blocks. Without a file system, data would be one big mass with no names and no way to know where one file ends and another begins. The file system adds structure:
    - It splits the storage into blocks and keeps track of which are free.
@@ -6794,6 +8196,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - *Journaling* (NTFS, ext3, ext4) logs changes so the file system recovers fast after a crash; FAT32 and ext2 have no journal.
 
+   </details>
+
 21. **Which file system attribute stores the file type, size, and timestamps?** *[nipu bhai mcq 590]*  
    (a) File name  
    (b) File content  
@@ -6801,7 +8205,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) File handle
 
    answer: c — File metadata  
-   explanation: **Correct answer: (c) File metadata.** Metadata is "data about data": the information that describes a file, such as its type, size, owner, permissions and timestamps, kept separately from the file's actual contents.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) File metadata.** Metadata is "data about data": the information that describes a file, such as its type, size, owner, permissions and timestamps, kept separately from the file's actual contents.
 
    Every file has two parts:
    - The **content**: the real data, such as the text of a document or the pixels of a photo.
@@ -6819,6 +8227,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - The inode stores metadata and block pointers, but **not** the file name; the name is in the directory entry.
    - Common file attributes: name, identifier, type, location, size, protection, time/date/user ID.
 
+   </details>
+
 ## Process Synchronization (8)
 
 1. **Critical region is** *[nipu bhai mcq 560]*  
@@ -6828,7 +8238,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) None of these
 
    answer: b — A set of instructions that access common shared resource which exclude one another in time.  
-   explanation: **Correct answer: (b) A set of instructions that access common shared resource which exclude one another in time.** A critical region (critical section) is the part of a program that uses shared data, and only one process may run it at a time.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) A set of instructions that access common shared resource which exclude one another in time.** A critical region (critical section) is the part of a program that uses shared data, and only one process may run it at a time.
 
    When two or more processes share a variable, file or device, their code that touches that shared thing is called the *critical region* or *critical section*. If two processes run it at the same time, their steps can interleave and corrupt the data. This bug is called a *race condition*. So the OS or the program must make the critical regions *mutually exclusive in time*: while one process is inside, others must wait.
 
@@ -6850,6 +8264,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Code structure: entry section → critical section → exit section → remainder section.
    - Tools: Peterson's algorithm, test-and-set, semaphores, mutex locks, monitors.
 
+   </details>
+
 2. **----is a high level abstraction over semaphore.** *[nipu bhai mcq 560]*  
    (a) Shared memory  
    (b) Message passing  
@@ -6857,7 +8273,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Mutual exclusion
 
    answer: c — Monitor  
-   explanation: **Correct answer: (c) Monitor.** A monitor is a high-level synchronization construct that hides the low-level wait and signal operations of semaphores inside a safe, structured package.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Monitor.** A monitor is a high-level synchronization construct that hides the low-level wait and signal operations of semaphores inside a safe, structured package.
 
    Semaphores work, but they are easy to misuse. Swapping a `wait()` and a `signal()`, or forgetting one, can cause a deadlock or break mutual exclusion, and such bugs are hard to find. A *monitor* (proposed by Hoare and Brinch Hansen) fixes this:
    - It groups the shared data and the procedures that use it into one module, like a class.
@@ -6877,6 +8297,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Monitor: high level; mutual exclusion is automatic; uses condition variables.
    - If no process is waiting, `x.signal()` on a monitor condition has no effect, unlike semaphore `signal()`, which always increments the value.
 
+   </details>
+
 3. **At a particular time, the value of a counting semaphore is 10. It will become 7 after** *[nipu bhai mcq 560]*  
    1. 3 V operations
    2. 3P operations
@@ -6889,7 +8311,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) 4 only
 
    answer: c — 2 and 4  
-   explanation: **Correct answer: (c) 2 and 4.** A P (wait) operation subtracts 1 from a counting semaphore and a V (signal) operation adds 1, so we need a net change of −3.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 2 and 4.** A P (wait) operation subtracts 1 from a counting semaphore and a V (signal) operation adds 1, so we need a net change of −3.
 
    A *counting semaphore* is an integer that counts available units of a resource.
    - **P** (from Dutch *proberen*, "to test") = `wait()` = value − 1.
@@ -6917,6 +8343,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - A *binary semaphore* takes only 0 or 1 and works like a mutex lock.
    - Counting semaphores control access to a resource with several identical instances.
 
+   </details>
+
 4. **Semaphores are used to solve the problem of** *[nipu bhai mcq 561]*  
    1. Race condition
    2. Process synchronization
@@ -6928,7 +8356,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) None of the above
 
    answer: c — All of the above  
-   explanation: **Correct answer: (c) All of the above.** Semaphores are a synchronization tool, and they are used to enforce mutual exclusion, which in turn prevents race conditions.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) All of the above.** Semaphores are a synchronization tool, and they are used to enforce mutual exclusion, which in turn prevents race conditions.
 
    A *semaphore* is an integer variable that is changed only by two atomic operations: `wait()` (P), which decreases it and blocks the caller if no unit is free, and `signal()` (V), which increases it and wakes a waiting process.
 
@@ -6949,6 +8381,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Busy-waiting semaphores are called *spinlocks*.
    - Wrong order of `wait()` calls can cause **deadlock**; semaphores do not prevent deadlock by themselves.
 
+   </details>
+
 5. **Peterson's algorithm is the solution of which of the following problem.** *[nipu bhai mcq 561]*  
    (a) Deadlock  
    (b) Mutual exclusion  
@@ -6956,7 +8390,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Paging
 
    answer: b — Mutual exclusion  
-   explanation: **Correct answer: (b) Mutual exclusion.** Peterson's algorithm is a software solution to the critical-section problem for two processes; it guarantees that only one of them is in its critical section at a time.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Mutual exclusion.** Peterson's algorithm is a software solution to the critical-section problem for two processes; it guarantees that only one of them is in its critical section at a time.
 
    Peterson's algorithm (Gary L. Peterson, 1981) uses two shared variables:
    - `flag[2]`: `flag[i] = true` means process i wants to enter.
@@ -6985,6 +8423,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Bakery algorithm (Lamport) solves it for n processes.
    - On modern CPUs, instruction reordering can break it without memory barriers.
 
+   </details>
+
 6. **Semaphore is used for:** *[nipu bhai mcq 585]*  
    (a) Memory management  
    (b) Process synchronization  
@@ -6992,7 +8432,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) File handling
 
    answer: b — Process synchronization  
-   explanation: **Correct answer: (b) Process synchronization.** A semaphore is a tool that makes processes take turns when they use a shared resource, so it is used for process synchronization.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Process synchronization.** A semaphore is a tool that makes processes take turns when they use a shared resource, so it is used for process synchronization.
 
    A *semaphore* is a simple integer variable that the operating system protects. Programs can change it only through two *atomic* operations (an atomic operation runs completely, with no interruption in the middle):
 
@@ -7022,6 +8466,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    | Misuse | wrong order of wait() calls can cause deadlock |
    | Classic problems | producer-consumer, readers-writers, dining philosophers |
 
+   </details>
+
 7. **Critical section is used to:** *[nipu bhai mcq 586]*  
    (a) Access memory  
    (b) Handle interrupts  
@@ -7029,7 +8475,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) Increase speed
 
    answer: c — Avoid race conditions  
-   explanation: **Correct answer: (c) Avoid race conditions.** The critical section is the part of a program that uses shared data. Letting only one process run it at a time is how we avoid race conditions.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Avoid race conditions.** The critical section is the part of a program that uses shared data. Letting only one process run it at a time is how we avoid race conditions.
 
    A *race condition* happens when two or more processes read and change the same shared data at the same time, and the final result depends on the exact order in which they run. For example, two processes both read `count = 5`, both add 1, and both write back 6, so one update is lost.
 
@@ -7063,6 +8513,8 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Hardware solutions: Test-and-Set, Compare-and-Swap, disabling interrupts.
    - OS tools: mutex locks, semaphores, monitors.
 
+   </details>
+
 8. **In operating systems, a semaphore is:** *[nipu bhai mcq 588]*  
    (a) A type of malware  
    (b) A signal mechanism  
@@ -7070,7 +8522,11 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    (d) An I/O device driver
 
    answer: b — A signal mechanism  
-   explanation: **Correct answer: (b) A signal mechanism.** A semaphore is a synchronization tool: processes use it to signal each other about when a shared resource is free.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) A signal mechanism.** A semaphore is a synchronization tool: processes use it to signal each other about when a shared resource is free.
 
    A *semaphore* is an integer variable shared by processes. It can be changed only by two atomic (uninterruptible) operations:
 
@@ -7098,3 +8554,5 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - A **mutex** is a locking mechanism with an owner; a **semaphore** is a signalling mechanism with no owner, so any process can call signal.
    - Busy-waiting semaphores are called **spinlocks**.
    - Bad use of semaphores can cause **deadlock**, **starvation** and **priority inversion**.
+
+   </details>
