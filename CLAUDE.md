@@ -114,6 +114,19 @@ The safest approach is to never hand-edit counts. Add the questions first, then 
 
 A line is a question if, **outside a fenced code block**, it matches `^\d+\.\s`. Lines inside ``` fences never count, even if they look numbered.
 
+**`1. All-previous-year-answer/written-answers/` is the one exception.** There a question is a
+**heading**, not a list item — `### 7. <question text> *[tag]*`, or `#### 7. …` when the
+question sits under a `### Theory (M)` heading (see **RULE 1f**). So in that folder:
+
+| Folder | A question line is | Counting regex |
+|---|---|---|
+| `written-answers/` | a heading | `^#{3,4}\s+\d+\.\s` |
+| the other three | a list item | `^\d+\.\s` |
+
+In `written-answers/` a bare `^\d+\.\s` at column 0 is **ordinary numbered-list text inside an
+answer** and must never be counted. Decide the mode per file — if the file contains any
+`^#{3,4}\s+\d+\.\s` line, count only those — so one script handles all four folders.
+
 ## Heading and anchor rules
 
 - Heading format is `## <Name> (<count>)`.
@@ -145,7 +158,8 @@ Run from the repo root, once per folder (`written`, then `mcq`). It is idempoten
 ````python
 # -*- coding: utf-8 -*-
 import io, os, re, sys, unicodedata
-NUM   = re.compile(r"^\d+\.\s")
+NUM   = re.compile(r"^\d+\.\s")                # question as a list item
+QHEAD = re.compile(r"^#{3,4}\s+\d+\.\s")        # question as a heading (written-answers)
 CNT   = re.compile(r"\s*\(\d+\)$")
 START, END = "<!-- TOC START -->", "<!-- TOC END -->"
 
@@ -159,6 +173,7 @@ def slug(t):
 
 def process(path):
     lines = io.open(path, encoding="utf-8").read().split("\n")
+    num = QHEAD if any(QHEAD.match(l) for l in lines) else NUM   # see "How a question is counted"
     if lines and lines[0].strip() == START:              # drop old TOC
         e = lines.index(END) + 1
         while e < len(lines) and lines[e].strip() in ("", "---"): e += 1
@@ -173,7 +188,7 @@ def process(path):
             cur = [CNT.sub("", l[3:].strip()), [], 0]; secs.append(cur); continue
         if cur is None: continue
         cur[1].append(l)
-        if not fence and NUM.match(l): cur[2] += 1
+        if not fence and num.match(l): cur[2] += 1
     if not secs: return
     secs.sort(key=lambda s: -s[2])                       # stable, descending
     total = sum(s[2] for s in secs)
@@ -427,6 +442,48 @@ Rules that survive the change:
 | a practice question | `4. Practice-mcq-question-only/<topic>.md` **and** `3. Practice-mcq-answer-only/<topic>.md` | renumber, fix the heading counts, rebuild the TOC — the count reports do **not** change |
 
 Never put a practice question into `all-previous-year-*`, and never put a previous-year question into `3. Practice-mcq-answer-only/` or `4. Practice-mcq-question-only/`. The tag decides, not convenience.
+
+---
+
+# RULE 1f — In `written-answers/` a question is a heading, not a bold list item
+
+Only `1. All-previous-year-answer/written-answers/*.md` follows this rule. The other
+three folders keep the bold list-item form.
+
+An answer there runs for hundreds of lines, so a question written as `1. **text**` was lost
+inside it — nothing in the page outline told you where one question ended and the next
+began. The question is therefore a real heading:
+
+```
+## Logic Gates & Universal Gates (34)          <- subtopic
+
+### Universal Gates (NAND & NOR) Proofs (22)   <- theory, RULE 1b
+
+#### 1. Draw the schematic for XOR using only NAND gates. *[Officer (IT) 31 Jul 2026 bscs 02 (ET: N/A)]*
+
+Answer: XOR is 1 only when the two inputs differ.
+...
+```
+
+- **The heading level is one below whatever the question sits under** — `###` under a
+  `## Subtopic (N)`, `####` under a `### Theory (M)`. Never the same level as its own
+  parent, or the page outline would show a question as a sibling of the group it is in.
+- **The `**` bold is gone.** `#### 7. What is paging?` — a heading is already prominent, so
+  bolding it again only adds noise. The `*[tag]*` stays exactly as it was.
+- **The question text, the number and the tag are otherwise untouched** — same words, same
+  spelling, same tag, so RULE 1c still classifies it and the question still matches its
+  counterpart in `2. All-previous-year-question/written/`.
+- **The answer body sits at column 0.** It used to be indented 3-4 spaces to stay inside
+  the list item `1. `; with the list gone that indent would have turned every block at
+  4 spaces into a code block, so the body was dedented by exactly the item's content
+  width. Relative nesting inside the answer is unchanged.
+- **A numbered list at column 0 inside an answer is now legal** — it is no longer
+  ambiguous with a question line, because a question is a heading. Counting therefore
+  ignores it; see **How a question is counted** under RULE 1.
+- **Never write a `### <n>.` or `#### <n>.` heading inside an answer.** That is the one
+  thing that now breaks the count, exactly as a column-0 `1. ` used to.
+- Question headings are **not** listed in the TOC — it stays at subtopic and theory level,
+  as RULE 1b describes. GitHub's own page outline is what makes the questions navigable.
 
 ---
 

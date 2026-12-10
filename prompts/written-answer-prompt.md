@@ -102,24 +102,29 @@ These are targets, not quotas. **Never pad to hit a number.** Easy language is n
 Follow the house style already in these files — plain prose, `` `backticks` `` on key terms, bare lead-in lines as mini-headings, tables, fenced code. Do not invent a new heavy template.
 
 ```markdown
+#### 7. <question text, unchanged> *[tag, unchanged]*
+
 Answer: <1-2 sentences answering exactly what was asked>
 
-   <simple explanation - short sentences, everyday words>
+<simple explanation - short sentences, everyday words>
 
-   ![<full descriptive sentence of what the diagram shows>](images/<name>.<ext>)
+![<full descriptive sentence of what the diagram shows>](images/<name>.<ext>)
 
-   *<teaching caption>.*
+*<teaching caption>.*
 
-   | Point | A | B |
-   |---|---|---|
+| Point | A | B |
+|---|---|---|
 
-   Example
-   <worked example with real numbers and real output>
+Example
+<worked example with real numbers and real output>
 
-   Points to note
-   - <exam-ready bullet>
-   - <common mistake students make>
+Points to note
+- <exam-ready bullet>
+- <common mistake students make>
 ```
+
+Everything in the answer starts at **column 0** — the old 3-space indent existed only to
+keep the body inside the list item `1. `, and the question is a heading now.
 
 ---
 
@@ -138,7 +143,7 @@ Answer: <1-2 sentences answering exactly what was asked>
 1. If a matching verified diagram already exists in `1. All-previous-year-answer/written-answers/images/` or `hand-note/images/`, reuse/copy it into `1. All-previous-year-answer/written-answers/images/`.
 2. Otherwise, find a relevant and accurate diagram from a reliable source, download it, name it `<concept>.<ext>`, confirm it is a real image file, and save it to `1. All-previous-year-answer/written-answers/images/`.
 3. Reference it as a **local relative path**: `images/<name>.<ext>`. **No `https://` image sources** — hotlinked images break when the source moves.
-4. Format: long descriptive alt text (a full sentence describing what the diagram shows, not "diagram"), blank line, italic caption describing the diagram, indented to match the answer body.
+4. Format: long descriptive alt text (a full sentence describing what the diagram shows, not "diagram"), blank line, italic caption describing the diagram, at column 0 like the rest of the answer body.
 
 ---
 
@@ -146,29 +151,29 @@ Answer: <1-2 sentences answering exactly what was asked>
 
 These protect `CLAUDE.md` RULE 1. Counts stay in sync **by not touching anything that counts.**
 
-1. **Question lines stay byte-identical.** Text, `**bold**`, exam tag, `compact it NNN`, `(ET: …)`. Only the answer body changes.
-2. **Never create a line matching `^\d+\.\s` at column 0 inside an answer.** That is exactly the question-counting regex — one such line silently inflates every count in the file. Numbered lists inside answers must be **indented ≥ 3 spaces** or use `-` bullets.
+1. **Question headings stay byte-identical.** A question here is a heading, not a bold list item — `### 7. <text> *[tag]*`, or `#### 7. …` under a `### Theory (M)` (see `CLAUDE.md` **RULE 1f**). The `#`s, the number, the text and the tag are all untouched; only the answer body changes. There is no `**` on a question heading — do not add one back.
+2. **Never create a `### <n>.` or `#### <n>.` heading inside an answer.** That is exactly the question-counting regex (`^#{3,4}\s+\d+\.\s`) — one such line silently inflates every count in the file. A plain numbered list at column 0 inside an answer is fine now; it is no longer counted.
 3. **Close every code fence at the same indentation it was opened at.** An indented fence closed at column 0 corrupts the fence state and silently changes the counted question total. This has already happened once and was caught only by the verifier.
-4. **No heading changes.** `## Subtopic (N)`, `### Sub-topic (M)`, their counts, their order and the TOC block are untouched. Elaboration changes no count, so the TOC needs no regeneration.
-5. **Do not "fix" pre-existing cosmetic defects** while rewriting — 7 question lines in `computer-networks.md` lack a leading `**`, ~90 lack a trailing `*[tag]*`, some `database.md` questions have nested-`**` corruption. Touching them breaks byte-identity. List them for a separate cleanup commit instead.
-6. **Preserve the `Answer:` label as-is** — plain `Answer:`, never `**Answer:**`. Indentation is genuinely mixed across the files (0, 3 and 4 spaces); **match whatever that question already uses**, do not normalise. A few questions use `Solution` or `উত্তর:` — leave those forms alone.
+4. **No subtopic or theory heading changes.** `## Subtopic (N)`, `### Theory (M)`, their counts, their order and the TOC block are untouched. Elaboration changes no count, so the TOC needs no regeneration.
+5. **Do not "fix" pre-existing cosmetic defects** while rewriting — ~90 question headings still lack a trailing `*[tag]*`, and 95 differ in wording from their counterpart in `2. All-previous-year-question/written/`. Touching them breaks byte-identity. List them for a separate cleanup commit instead.
+6. **Preserve the `Answer:` label as-is** — plain `Answer:`, never `**Answer:**`. The answer body now starts at **column 0**, because the question is a heading and no longer a list item the body had to sit inside. A few questions use `Solution` or `উত্তর:` — leave those forms alone.
 7. **The flat vs nested split is correct.** `c-programming`, `cloud-computing`, `compiler-and-toc`, `english`, `image-processing` and `ms-office` use a table TOC with no `###`; the other 18 use a nested bullet TOC. Do not convert either way.
 
 ---
 
 ## Verification before committing
 
-**Do NOT run the `CLAUDE.md` reference TOC script on these answer files.** It emits a flat `| # | Subtopic | Questions |` table and only understands `##` headings. These files use the RULE 1b **nested bullet TOC** with `###` sub-topics, so running it would destroy the TOC.
+**Do NOT run the `CLAUDE.md` reference TOC script on these answer files.** It emits a flat `| # | Subtopic | Questions |` table and only understands `##` headings. These files use the RULE 1b **nested bullet TOC** with `###` sub-topics, so running it would destroy the TOC. It also counts a bare `^\d+\.\s` line, which in this folder is ordinary list text inside an answer, not a question.
 
 Check all of the following instead:
 
-- question lines byte-identical to the baseline commit (`git show <base>:<path>`)
+- question headings byte-identical to the baseline commit (`git show <base>:<path>`)
 - question count unchanged
 - zero ```mermaid
 - every `images/...` path resolves to a real local file; no `https://` image sources
-- no `^\d+\.\s` line at column 0 inside any answer body
+- no `^#{3,4}\s+\d+\.\s` heading inside any answer body
 - code fences balanced (count indented fences too)
-- `##` / `###` heading counts equal the real counted questions
+- `## Subtopic (N)` / `### Theory (M)` counts equal the real counted questions — counted as `^#{3,4}\s+\d+\.\s` headings
 - every TOC anchor resolves to a real heading slug
 - TOC order == body order, and top-level counts descending
 
