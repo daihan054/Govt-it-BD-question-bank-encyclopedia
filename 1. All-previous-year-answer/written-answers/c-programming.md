@@ -1,7 +1,7 @@
 <!-- TOC START -->
-**Table of Contents** — 10 subtopics · 303 questions
+**Table of Contents** — 10 subtopics · 304 questions
 
-- [Basic Programs & Control Statements (135)](#basic-programs--control-statements-135)
+- [Basic Programs & Control Statements (136)](#basic-programs--control-statements-136)
 - [Output Tracing & Control Flow (57)](#output-tracing--control-flow-57)
 - [Recursion & Functions (39)](#recursion--functions-39)
 - [Operators, Data Types & Language Concepts (26)](#operators-data-types--language-concepts-26)
@@ -16,7 +16,7 @@
 
 ---
 
-## Basic Programs & Control Statements (135)
+## Basic Programs & Control Statements (136)
 
 1. **Given the following examples, write a program in C, C++, or Java that takes an array of integers as input and determines whether the array is sorted in ascending order, descending order, or is unordered.** *[BUET Msc 03.10.2026 compact it 1465 (ET: BUET)]*
     arr[] = {-3, -2, -1, 0, 1, 2} -> Ascending order
@@ -8359,7 +8359,7 @@ Answer: Each group is a triangular number `i(i+1)/2`, so the whole series is the
 
      - Carrying `term` forward keeps the loop `O(n)`; a nested loop would make it `O(n²)`.
 
-124. **Write a program to find out the minimum number from a series.** *[BTCL Assistant Manager (Technical) 2017 compact it 1254 (ET: N/A)]*
+124. **Write a program to find out the minimum number from a series.** *[BTCL Assistant Manager (Technical) 2017 compact it 1254 (ET: N/A)], [BTCL Assistant Engineer (CSE) 10.01.2017]*
 
    Answer: The minimum can be found **without storing the numbers at all** — read the first one as the starting minimum, then compare each new number against it.
 
@@ -8427,7 +8427,111 @@ Answer: Each group is a triangular number `i(i+1)/2`, so the whole series is the
    - Complexity: **O(n)** time with `n − 1` comparisons — optimal, since the minimum cannot be known without seeing every value.
    - Changing `<` to `>` turns the same program into a maximum finder.
 
-125. **Write a C program to reverse an integer number.** *[BCC Assistant Programmer 2017 compact it 1256-1257 (ET: N/A)]*
+125. **Find the smallest and second smallest elements in an array.** *[BTCL Assistant Engineer (CSE) 10.01.2017]*
+
+   Answer: Scan the array **once**, keeping two variables — `first` (the smallest seen so far) and `second` (the smallest seen so far that is still larger than `first`). This runs in `O(n)` time and uses `O(1)` extra memory.
+
+   The logic for each element `a[i]`
+   ```
+      if a[i] < first          ->  second = first ;  first = a[i]
+      else if a[i] < second
+              and a[i] != first ->  second = a[i]
+      else                      ->  ignore it
+   ```
+   - The first test means a new champion has arrived, so the old champion is demoted to runner-up.
+   - The second test means the value is not the smallest but beats the current runner-up.
+   - The `a[i] != first` guard keeps a repeated smallest value from also becoming the second smallest.
+
+   Program
+   ```c
+      #include <stdio.h>
+      #include <limits.h>
+
+      int main(void) {
+          int a[100], n, i;
+          int first = INT_MAX, second = INT_MAX;
+
+          printf("How many elements? ");
+          scanf("%d", &n);
+
+          if (n < 2) {
+              printf("Need at least 2 elements.\n");
+              return 0;
+          }
+
+          printf("Enter %d numbers: ", n);
+          for (i = 0; i < n; i++)
+              scanf("%d", &a[i]);
+
+          for (i = 0; i < n; i++) {
+              if (a[i] < first) {
+                  second = first;
+                  first  = a[i];
+              } else if (a[i] < second && a[i] != first) {
+                  second = a[i];
+              }
+          }
+
+          if (second == INT_MAX)
+              printf("No second smallest element (all values are equal).\n");
+          else
+              printf("Smallest = %d , Second smallest = %d\n", first, second);
+
+          return 0;
+      }
+   ```
+
+   Line-by-line walk-through
+   - `INT_MAX` from `<limits.h>` is the largest possible `int`. Starting both variables there guarantees that the very first array element is smaller, so the comparisons work without any special case for `i = 0`.
+   - `second = first; first = a[i];` must be written in **that order**. Swapping the two lines would copy the new value into both variables and lose the old minimum.
+   - The final `if` catches an array such as `{7, 7, 7}`, where there is no distinct second smallest.
+
+   Sample input and output
+   ```
+      How many elements? 6
+      Enter 6 numbers: 12 13 1 10 34 1
+      Smallest = 1 , Second smallest = 10
+   ```
+   ```
+      Trace of the single pass
+
+      a[i]   first   second   what happened
+      ----   -----   ------   ---------------------------------------
+       12      12     MAX     12 < MAX , so it becomes first
+       13      12      13     13 is not < 12 , but 13 < MAX -> second
+        1       1      12     1 < 12 , so first moves down to second
+       10       1      10     10 is not < 1 , but 10 < 12 -> second
+       34       1      10     bigger than both , ignored
+        1       1      10     equals first , the guard rejects it
+   ```
+
+   Variation 1 — allow a repeated smallest value to count
+   ```c
+      /* for {12, 13, 1, 10, 34, 1} this prints 1 and 1 */
+      for (i = 0; i < n; i++) {
+          if (a[i] < first)      { second = first; first = a[i]; }
+          else if (a[i] < second) { second = a[i]; }
+      }
+   ```
+   - Dropping the `a[i] != first` guard changes the meaning from "second smallest **distinct** value" to "second element in sorted order". Read the question to see which is wanted; most exam answers want the distinct version.
+
+   Variation 2 — sort first (simpler, but slower)
+   ```c
+      /* sort ascending, then a[0] and the first value different from a[0] */
+      qsort(a, n, sizeof(int), cmp);
+      smallest = a[0];
+      for (i = 1; i < n && a[i] == a[0]; i++) ;
+      second = (i < n) ? a[i] : -1;
+   ```
+   - Correct, but sorting costs `O(n log n)` where the single scan costs only `O(n)`.
+
+   Pitfalls
+   - Initialising `first` and `second` to `0` instead of `INT_MAX` breaks on arrays of positive numbers — nothing is ever smaller than 0, so the answer stays 0.
+   - Initialising with `first = a[0]; second = a[1];` without first checking which of the two is smaller gives a wrong answer for an input like `{5, 2, 9}`.
+   - Running two separate passes — find the minimum, then find the minimum of the rest — also works and is easy to explain, but it reads the array twice. Mention the single pass to show you know the efficient version.
+   - Always handle `n < 2` and the all-equal case; examiners look for those checks.
+
+126. **Write a C program to reverse an integer number.** *[BCC Assistant Programmer 2017 compact it 1256-1257 (ET: N/A)]*
 
    Answer:
 
@@ -8509,7 +8613,7 @@ Answer: Each group is a triangular number `i(i+1)/2`, so the whole series is the
    - Complexity: **O(d)** time where d is the digit count, **O(1)** space.
    - The same loop answers the **palindrome** question — reverse the number and compare it with the original.
 
-126. **Write a C program to acending (A-Z) using selection sort.** *[BCC Assistant Programmer 2017 compact it 1257 (ET: N/A)]*
+127. **Write a C program to acending (A-Z) using selection sort.** *[BCC Assistant Programmer 2017 compact it 1257 (ET: N/A)]*
 
    Answer: Selection sort works on characters exactly as it does on numbers, because characters compare by their **ASCII values**.
 
@@ -8592,7 +8696,7 @@ Answer: Each group is a triangular number `i(i+1)/2`, so the whole series is the
    - Selection sort's one real virtue is its **minimal number of swaps**, which matters when writing is expensive (flash memory, for instance).
    - The `if (min != i)` test avoids a pointless self-swap when the smallest element is already in position.
 
-127. **Write a structured program to display Fibonacci series up to 100 Numbers.** *[Bangladesh Bank Assistant Programmer 2016 compact it 1265 (ET: N/A)]*
+128. **Write a structured program to display Fibonacci series up to 100 Numbers.** *[Bangladesh Bank Assistant Programmer 2016 compact it 1265 (ET: N/A)]*
 
    Answer: "Structured" means the logic lives in its own **function** rather than being buried inside `main`.
 
@@ -8666,7 +8770,7 @@ Answer: Each group is a triangular number `i(i+1)/2`, so the whole series is the
    - The guards `if (n >= 1)` and `if (n >= 2)` make the function correct for `n = 0, 1, 2` as well — without them, calling it with `n = 0` would still print `0 1`.
    - Complexity: **O(n)** time, **O(1)** space. The recursive version would be **O(2ⁿ)** and unusable past about n = 40.
 
-128. **Write a program in any language to find out maximum among three numbers.** *[DESCO Assistant Engineer (CSE) 2016 compact it 1267 (ET: N/A)]*
+129. **Write a program in any language to find out maximum among three numbers.** *[DESCO Assistant Engineer (CSE) 2016 compact it 1267 (ET: N/A)]*
 
 **Write a program to find the summation and average of an integer and float number.** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 25 April, 2025 Exam Taker: BPSC; Lab [bitbox it book 43]]*
 
@@ -8707,7 +8811,7 @@ Answer:
      - The running-maximum form is preferred because it extends unchanged to any number of values.
      - Only 2 comparisons are needed, which is the minimum for three values. Time complexity `O(1)`.
 
-129. **Write a program (in C or any language) to find the sum of even numbers from 1 to n.** *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [bitbox it book 221]]*
+130. **Write a program (in C or any language) to find the sum of even numbers from 1 to n.** *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [bitbox it book 221]]*
 
    Answer:
 
@@ -8770,7 +8874,7 @@ Answer:
    - The matching result for **odd** numbers up to n is **`k²`** where `k = (n+1)/2`.
    - Complexity: loop **O(n)**, formula **O(1)**. Giving both shows you understand the mathematics behind the loop.
 
-130. **Write a C program that performs this matrices problem. Calculate and display the sum of the elements on the main diagonal and the sum of the elements on the anti-diagonal of the product matrix.** *[compact it 520]*
+131. **Write a C program that performs this matrices problem. Calculate and display the sum of the elements on the main diagonal and the sum of the elements on the anti-diagonal of the product matrix.** *[compact it 520]*
 
     Answer:
 
@@ -8815,7 +8919,7 @@ Answer:
     }
     ```
 
-131. **Array - Reverse the whole array.** *[Huo Academy Coding Practice Set habib collection 48 (ET: N/A)]*
+132. **Array - Reverse the whole array.** *[Huo Academy Coding Practice Set habib collection 48 (ET: N/A)]*
 
    Answer: Reverse the array **in place** using two pointers that walk towards each other from the two ends.
 
@@ -8895,7 +8999,7 @@ Answer:
    - Reversing **twice** returns the array to its original order — a quick way to test the function.
    - The same two-pointer idea reverses a **string**, and is also how a palindrome is checked without any extra memory.
 
-132. **Array - Frequency count of elements.** *[Huo Academy Coding Practice Set habib collection 49 (ET: N/A)]*
+133. **Array - Frequency count of elements.** *[Huo Academy Coding Practice Set habib collection 49 (ET: N/A)]*
 
 Answer:
 
@@ -8940,7 +9044,7 @@ Answer:
     - Complexity O(n²) with O(n) extra space.
     - When the values are small non-negative integers, a counting array is far better: `freq[arr[i]]++` in one pass gives O(n) time, at the cost of an array as large as the maximum value.
 
-133. **Matrix - Sum of two matrices.** *[Huo Academy Coding Practice Set habib collection 52 (ET: N/A)]*
+134. **Matrix - Sum of two matrices.** *[Huo Academy Coding Practice Set habib collection 52 (ET: N/A)]*
 
 Answer:
 
@@ -8982,7 +9086,7 @@ Answer:
     - Both matrices must have exactly the same dimensions (m×n). This is the key difference from multiplication, which only needs the columns of A to match the rows of B.
     - Time complexity O(m×n) — one pass over every cell.
 
-134. **Matrix - Find the transpose.** *[Huo Academy Coding Practice Set habib collection 54 (ET: N/A)]*
+135. **Matrix - Find the transpose.** *[Huo Academy Coding Practice Set habib collection 54 (ET: N/A)]*
 
 Answer:
 
@@ -9027,7 +9131,7 @@ Answer:
     - For a square matrix it can be done in place by swapping only the upper triangle: loop `j` from `i+1`, and swap `A[i][j]` with `A[j][i]`. Looping `j` from 0 would swap every pair twice and give back the original matrix.
     - Time O(m×n).
 
-135. **Matrix - Check identity matrix.** *[Huo Academy Coding Practice Set habib collection 56 (ET: N/A)]*
+136. **Matrix - Check identity matrix.** *[Huo Academy Coding Practice Set habib collection 56 (ET: N/A)]*
 
 Answer:
 
@@ -12282,7 +12386,7 @@ return 0;
     - This prints `100 99 98 ... 2 1` and stops cleanly at zero.
     - If counting down to 0 inclusive is required, use a signed `int` with the condition `i >= 0`.
 
-52. **Find the output of a program.** *[BTCL Assistant Manager (Technical) 2017 compact it 1255 (ET: N/A)]*
+52. **Find the output of a program.** *[BTCL Assistant Manager (Technical) 2017 compact it 1255 (ET: N/A)], [BTCL Assistant Engineer (CSE) 10.01.2017]*
 ```c
 #include<stdio.h>
 #define N 7
