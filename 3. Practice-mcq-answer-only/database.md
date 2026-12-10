@@ -1,12 +1,12 @@
 <!-- TOC START -->
-**Table of Contents** — 13 subtopics · 359 questions
+**Table of Contents** — 13 subtopics · 361 questions
 
 MCQ **practice questions** for **Database** — with answers and explanations. These came from no real exam, so they are kept out of `2. All-previous-year-question/mcq/` and are never counted in the previous-year count reports.
 
 - [DBMS Concepts & Architecture (55)](#dbms-concepts--architecture-55)
-- [SQL Commands & Queries (53)](#sql-commands--queries-53)
+- [SQL Commands & Queries (54)](#sql-commands--queries-54)
+- [Normalization (41)](#normalization-41)
 - [Model Test: BB AD (ICT) Exam Two — Database Management (40)](#model-test-bb-ad-ict-exam-two--database-management-40)
-- [Normalization (40)](#normalization-40)
 - [Keys in DBMS (34)](#keys-in-dbms-34)
 - [Relational Model & Terminology (33)](#relational-model--terminology-33)
 - [ER Diagram & Data Modeling (28)](#er-diagram--data-modeling-28)
@@ -1502,7 +1502,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Plain files may be enough for: simple single-user programs, small fixed data, strict real-time or embedded systems.
    - File-system problems: **redundancy, inconsistency, data isolation, integrity, atomicity, concurrent access, security**.
 
-## SQL Commands & Queries (53)
+## SQL Commands & Queries (54)
 
 1. **The database language that allows you to access or maintain data in a database** *[nipu bhai mcq 346]*  
    (a) DCL  
@@ -3266,6 +3266,1207 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Aggregates like SUM, AVG and COUNT(col) skip NULLs; `COUNT(*)` does not.
    - Any arithmetic with NULL gives NULL: `5 + NULL` = NULL.
 
+54. **Consider the following DBMS operations:** *[nipu bhai mcq 738]*  
+   P: Creating a new relation  
+   Q: Inserting a tuple into an existing relation  
+   R: Granting permission to a user  
+   S: Retrieving tuples from a relation  
+   T: Modifying the structure of an existing relation  
+   Which of the following correctly classifies these operations?  
+   (a) P–DDL, Q–DML, R–DCL, S–DML, T–DDL  
+   (b) P–DML, Q–DDL, R–DCL, S–DDL, T–DML  
+   (c) P–DDL, Q–DCL, R–DML, S–DML, T–DDL  
+   (d) P–DCL, Q–DML, R–DDL, S–DML, T–DDL  
+
+   answer: a — P–DDL, Q–DML, R–DCL, S–DML, T–DDL  
+   explanation: **Correct answer: (a) P–DDL, Q–DML, R–DCL, S–DML, T–DDL.** Commands that change the *structure* are DDL, commands that work on the *data rows* are DML, and commands that control *permissions* are DCL.
+
+   SQL commands are grouped by what they act on:
+   - **DDL (Data Definition Language)** defines or changes the structure (schema) of database objects. Creating a new relation is `CREATE TABLE` (P), and changing its structure is `ALTER TABLE` (T). Both are DDL.
+   - **DML (Data Manipulation Language)** works on the data stored inside tables. Inserting a tuple (row) is `INSERT` (Q). Retrieving tuples is `SELECT` (S). Classic DBMS textbooks put retrieval under DML; some sources, such as GeeksforGeeks, give `SELECT` its own group called DQL (Data Query Language). Either way, S is not DDL or DCL.
+   - **DCL (Data Control Language)** gives or takes away access rights. Granting permission is `GRANT` (R).
+
+   ![Tree of SQL command types: DDL (CREATE, DROP, ALTER, TRUNCATE), DML (INSERT, UPDATE, DELETE), TCL (COMMIT, SAVEPOINT, ROLLBACK), DQL (SELECT) and DCL (GRANT, REVOKE)](images/database-sql-command-types.webp)
+   *Figure: Types of SQL commands. Source: GeeksforGeeks.*
+
+   **Why the other options are wrong:**
+   - (b) calls creating a relation DML and inserting a row DDL — both swapped; it also calls retrieval DDL and ALTER DML.
+   - (c) calls INSERT a DCL command and GRANT a DML command — swapped.
+   - (d) calls CREATE a DCL command and GRANT a DDL command — swapped.
+
+   **Remember for the exam:**
+
+   | Group | Commands |
+   |---|---|
+   | DDL | CREATE, ALTER, DROP, TRUNCATE, RENAME, COMMENT |
+   | DML | INSERT, UPDATE, DELETE (and SELECT in classic books) |
+   | DQL | SELECT |
+   | DCL | GRANT, REVOKE |
+   | TCL | COMMIT, ROLLBACK, SAVEPOINT |
+
+   - `TRUNCATE` is DDL (removes all rows, keeps the structure); `DELETE` is DML (removes chosen rows, can be rolled back).
+   - `DROP` removes the table itself, structure and data together.
+
+## Normalization (41)
+
+1. **Which normal form is considered adequate for relational database design?** *[nipu bhai mcq 340]*  
+   (a) 2 NF  
+   (b) 3 NF  
+   (c) 4NF  
+   (d) BCNF
+
+   answer: b — 3 NF  
+   explanation: **Correct answer: (b) 3 NF.** Third Normal Form is considered adequate for normal relational database design, because it removes most redundancy and anomalies while always allowing a lossless, dependency-preserving decomposition.
+
+   **Why it is right**
+
+   Each higher normal form is stricter than the one before, as the nested circles show. 3NF removes partial and transitive dependencies, which cause most insert, update and delete anomalies. A very useful property is that **any** relation can be broken into 3NF tables that are both *lossless* (joining them gives back the original data) and *dependency preserving* (every functional dependency can still be checked inside a single table). BCNF is stricter, but a BCNF decomposition may lose some dependencies. 4NF and 5NF deal with rare multivalued and join dependencies. So most practical designs stop at 3NF.
+
+   ![Nested circles showing 1NF containing 2NF, then 3NF, BCNF, 4NF and 5NF at the centre](images/database-normal-forms-venn-diagram.webp)
+   *Figure: Each normal form is a subset of the one outside it. Source: GeeksforGeeks.*
+
+   **Why the other options are wrong**
+
+   - **(a) 2 NF:** still allows transitive dependency, so anomalies remain.
+   - **(c) 4NF:** handles multivalued dependency; stricter than needed for normal design and may not preserve all FDs.
+   - **(d) BCNF:** stricter than 3NF; dependency preservation is not always possible.
+
+   **Remember for the exam**
+
+   - Lossless + dependency-preserving decomposition is always possible up to **3NF**.
+   - Lossless decomposition is always possible up to **BCNF**, but dependency preservation is not guaranteed.
+   - Every BCNF relation is in 3NF; not every 3NF relation is in BCNF.
+   - A relation with only two attributes is always in BCNF.
+
+2. **By normalizing relations or sets of relations, one minimizes ____.** *[nipu bhai mcq 340]*  
+   (a) Data  
+   (b) Fields  
+   (c) Redundancy  
+   (d) Database
+
+   answer: c — Redundancy  
+   explanation: **Correct answer: (c) Redundancy.** Normalization splits relations into well-designed smaller relations so that the same fact is not stored many times; that is, it minimizes *redundancy*.
+
+   **Why it is right**
+
+   *Redundancy* means storing the same data in more than one place. For example, if a department's name and head are repeated in every employee row, the same information is copied again and again. This wastes space and causes *anomalies*:
+
+   - **Insertion anomaly:** cannot add a new department until an employee joins it.
+   - **Update anomaly:** changing the head means editing many rows; missing one leaves the data inconsistent.
+   - **Deletion anomaly:** deleting the last employee also deletes the department's details.
+
+   Normalization uses functional dependencies to split the table (e.g. into `Employee` and `Department`), so each fact is stored once.
+
+   **Why the other options are wrong**
+
+   - **(a) Data:** normalization keeps all the data; nothing useful is lost.
+   - **(b) Fields:** the total number of fields may even grow, since key columns are repeated across tables to link them.
+   - **(d) Database:** normalization does not shrink or remove the database itself.
+
+   **Remember for the exam**
+
+   - Goal of normalization: reduce redundancy and remove insertion, update and deletion anomalies.
+   - Normalization was introduced by **E. F. Codd**.
+   - *Denormalization* adds controlled redundancy back to make reads faster.
+   - A good decomposition must be **lossless join**; ideally also **dependency preserving**.
+
+3. **When a relation is in 2NF and there is ____, it is in 3NF.** *[nipu bhai mcq 340]*  
+   (a) Transitive Dependency  
+   (b) No Transition Dependency  
+   (c) Relational Dependency  
+   (d) No Relational Dependency
+
+   answer: b — No Transition Dependency  
+   explanation: **Correct answer: (b) No Transition Dependency.** A relation is in 3NF when it is already in 2NF and has no *transitive dependency* ("transition dependency" in the option is a misspelling of this).
+
+   A *functional dependency* (FD) X → Y means: if you know X, you know exactly one value of Y. A *transitive dependency* is a chain like `StudentID → DeptID → DeptName`. Here DeptName depends on the key only *through* another non-key column, DeptID. This causes repeated data: the department name is stored again for every student of that department. 3NF removes such chains by moving `DeptID, DeptName` into a separate table.
+
+   Why the other options are wrong:
+
+   - **(a) Transitive Dependency** — this is exactly what 3NF forbids, so having it keeps the table out of 3NF.
+   - **(c) Relational Dependency** — not a standard term in normalization.
+   - **(d) No Relational Dependency** — also not a standard term; it does not define any normal form.
+
+   **Remember for the exam**
+
+   - 1NF removes multi-valued (non-atomic) cells.
+   - 2NF = 1NF + no *partial* dependency.
+   - 3NF = 2NF + no *transitive* dependency.
+   - BCNF = for every FD X → Y, X must be a superkey.
+   - Formal 3NF test: for every non-trivial FD X → A, either X is a superkey or A is a prime attribute (part of some candidate key).
+
+4. **What is TRUE about the First Normal Form (1NF)?** *[nipu bhai mcq 340]*  
+   (a) If a relation contains an atomic value, it will be 1NF.  
+   (b) A table attribute cannot contain more than one value, according to this rule.  
+   (c) A single-valued attribute can only be stored in it.  
+   (d) All of the above
+
+   answer: d — All of the above  
+   explanation: **Correct answer: (d) All of the above.** All three statements describe the same rule of First Normal Form: every cell of the table must hold one single, indivisible value.
+
+   An *atomic value* is a value that cannot be split further in the table's meaning — for example, one phone number, not "0171..., 0181..." in the same cell. A relation is in 1NF when every attribute (column) holds only such single values and there are no repeating groups. If a student has two phone numbers, 1NF says store them in two rows (or a separate table), not in one cell.
+
+   Why each statement is true:
+
+   - **(a)** A relation whose attributes hold only atomic values is, by definition, in 1NF.
+   - **(b)** "An attribute cannot contain more than one value" is the same rule said the other way round.
+   - **(c)** "Only single-valued attributes can be stored" is again the same rule.
+
+   Since (a), (b) and (c) are all correct, (d) is the answer.
+
+   **Remember for the exam**
+
+   - 1NF is the base of all other normal forms: a table must be in 1NF before it can be in 2NF, 3NF or BCNF.
+   - 1NF problems: multi-valued attributes, composite attributes stored as one string, repeating groups (Phone1, Phone2, Phone3 columns).
+   - A table in 1NF can still have partial and transitive dependencies — those are fixed by 2NF and 3NF.
+   - Every relation in the pure relational model is in 1NF by definition.
+
+5. **What is TRUE about the Second Normal Form (2NF)?** *[nipu bhai mcq 340]*  
+   (a) Relational must belong to 1NF in the 2NF.  
+   (b) All attributes other than the primary key are fully functional in the second normal form  
+   (c) Both A and B  
+   (d) None of the above
+
+   answer: c — Both A and B  
+   explanation: **Correct answer: (c) Both A and B.** 2NF has two conditions: the relation must already be in 1NF, and every non-key attribute must be *fully* functionally dependent on the primary key.
+
+   *Full functional dependency* means a non-key column depends on the **whole** key, not on just a part of it. This only matters when the key is *composite* (made of two or more columns). Example: in `Enroll(StudentID, CourseID, CourseName)`, the key is (StudentID, CourseID), but `CourseName` depends on `CourseID` alone. That is a *partial dependency*, so the table is not in 2NF. The fix is to move `CourseID, CourseName` into its own `Course` table.
+
+   Why the other options are wrong:
+
+   - **(a) alone** and **(b) alone** each state only half of the definition; both conditions are needed together.
+   - **(d) None of the above** — wrong, because both statements are true.
+
+   **Remember for the exam**
+
+   - Partial dependency = non-prime attribute depends on a *proper part* of a candidate key.
+   - If every candidate key has a single column, a 1NF table is automatically in 2NF.
+   - A *prime attribute* is a column that is part of some candidate key; a *non-prime attribute* is not part of any candidate key.
+   - 2NF does not remove transitive dependency — that is the job of 3NF.
+
+6. **What is TRUE about the Third Normal Form (3NF)?** *[nipu bhai mcq 340]*  
+   (a) When a relation is in 2NF and does not contain transitive partial dependencies, it will be in 3NF.  
+   (b) Data duplication is reduced by using 3NF.  
+   (c) It helps maintain the integrity of the data.  
+   (d) All of the above
+
+   answer: d — All of the above  
+   explanation: **Correct answer: (d) All of the above.** 3NF means the relation is in 2NF and has no transitive dependency; because of this it stores less duplicate data and keeps data consistent.
+
+   A *transitive dependency* is when a non-key column depends on another non-key column, e.g. `EmpID → DeptID → DeptName`. In such a table the department name is repeated for every employee of that department. If the name changes, many rows must be changed, and a missed row makes the data inconsistent (an *update anomaly*). 3NF splits the table so each fact is stored once.
+
+   Why each statement is true:
+
+   - **(a)** This is the definition of 3NF (2NF + no transitive dependency). The phrase "transitive partial dependencies" is loose wording, but the intended meaning is correct.
+   - **(b)** Removing transitive dependencies removes repeated data, so duplication is reduced.
+   - **(c)** With each fact stored in one place, update, insert and delete anomalies drop, so *data integrity* (correctness and consistency of data) is better kept.
+
+   **Remember for the exam**
+
+   - 3NF formal rule: for every non-trivial FD X → A, X is a superkey **or** A is a prime attribute.
+   - BCNF drops the "or A is prime" part, so BCNF is stricter than 3NF.
+   - A 3NF decomposition that is both lossless and dependency preserving always exists; for BCNF it may not.
+   - Most practical database designs stop at 3NF or BCNF.
+
+7. **If every non key attribute is functionally dependent on the primary key, then the relation will be in** *[nipu bhai mcq 341]*  
+   (a) First normal form  
+   (b) Second normal form.  
+   (c) Third normal form  
+   (d) Fourth normal form
+
+   answer: b — Second normal form.  
+   explanation: **Correct answer: (b) Second normal form.** The statement says every non-key attribute depends (fully) on the primary key. That is exactly the 2NF condition — no partial dependency. It says nothing about transitive dependency, so 3NF is not guaranteed.
+
+   Think of it this way. 2NF only asks: "Does every non-key column depend on the **whole** key?" 3NF asks one more thing: "Does any non-key column depend on **another non-key** column?" The question only answers the first.
+
+   Example: `R(A, B, C)` with key A and FDs `A → B`, `B → C`.
+
+   - Every non-key attribute (B and C) depends on the key A — B directly, C through B. So the given condition holds.
+   - There is no partial dependency (the key has one column), so R **is** in 2NF.
+   - But `B → C` is a non-key → non-key dependency, a transitive dependency, so R is **not** in 3NF.
+
+   So the condition guarantees 2NF, not 3NF.
+
+   Why the other options are wrong:
+
+   - **(a) First normal form** — true but not the best answer; the condition gives more than 1NF.
+   - **(c) Third normal form** — would also need "no transitive dependency", which the statement does not promise.
+   - **(d) Fourth normal form** — needs BCNF plus no multivalued dependency; far beyond the given condition.
+
+   **Remember for the exam**
+
+   - "Fully functionally dependent on the primary key" → **2NF**.
+   - "Depends on the key, the whole key, and nothing but the key" → **3NF**.
+   - "Every determinant is a candidate key" → **BCNF**.
+   - "No multivalued dependency" → **4NF**; "no join dependency" → **5NF**.
+
+8. **Given the functional dependencies: X → W, X → Y, Y → Z and Z → PQ. Which of the following does not hold good?** *[nipu bhai mcq 341]*  
+   (a) X→ Z  
+   (b) W → Z  
+   (c) X → WY  
+   (d) None of these
+
+   answer: b — W → Z  
+   explanation: **Correct answer: (b) W → Z.** Nothing in the given FDs starts from W, so W cannot determine Z. Both X → Z and X → WY can be derived, so they hold.
+
+   To check whether an FD P → Q holds, find the *attribute closure* P⁺ — the set of all attributes that P can determine using the given FDs — and see if Q is inside it.
+
+   Given: `X → W`, `X → Y`, `Y → Z`, `Z → PQ`.
+
+   - Step 1: X⁺ starts as {X}.
+   - Step 2: X → W and X → Y give {X, W, Y}.
+   - Step 3: Y → Z gives {X, W, Y, Z}.
+   - Step 4: Z → PQ gives X⁺ = {X, W, Y, Z, P, Q}.
+   - Step 5: W⁺ = {W} only, because no FD has W on its left side.
+
+   Why each option is right or wrong:
+
+   - **(a) X → Z** holds — Z is in X⁺ (by transitivity: X → Y and Y → Z).
+   - **(b) W → Z** does **not** hold — Z is not in W⁺ = {W}.
+   - **(c) X → WY** holds — by the union rule, X → W and X → Y give X → WY.
+   - **(d) None of these** — wrong, because (b) does not hold.
+
+   **Remember for the exam — Armstrong's axioms**
+
+   | Rule | Statement |
+   |---|---|
+   | Reflexivity | If Y ⊆ X, then X → Y |
+   | Augmentation | If X → Y, then XZ → YZ |
+   | Transitivity | If X → Y and Y → Z, then X → Z |
+   | Union (derived) | If X → Y and X → Z, then X → YZ |
+   | Decomposition (derived) | If X → YZ, then X → Y and X → Z |
+   | Pseudo-transitivity (derived) | If X → Y and WY → Z, then WX → Z |
+
+9. **For a database relation A(a, b, c, d) where the domains of a, b, c and d include only atomic values, only the following functional dependencies and those that can be inferred from them hold. a → c, b → d. The relation is in** *[nipu bhai mcq 341]*  
+   (a) First normal form but not in second normal form  
+   (b) Second normal form but not in third normal form  
+   (c) Third normal form.  
+   (d) None of the above
+
+   answer: a — First normal form but not in second normal form  
+   explanation: **Correct answer: (a) First normal form but not in second normal form.** The only candidate key is `ab`, and both `a → c` and `b → d` are partial dependencies, so 2NF fails. All values are atomic, so 1NF holds.
+
+   Step 1 — find the key. a and b never appear on the right side of any FD, so every key must contain both. (ab)⁺ = {a, b} + c (from a → c) + d (from b → d) = {a, b, c, d}. So `ab` is the only candidate key.
+
+   Step 2 — check 1NF. The question says all domains hold only atomic values, so R is in 1NF.
+
+   Step 3 — check 2NF. The non-prime attributes are c and d. `c` depends only on `a`, which is a part of the key; `d` depends only on `b`, also a part of the key. These are *partial dependencies*, so R is **not** in 2NF.
+
+   Why the other options are wrong:
+
+   - **(b) 2NF but not 3NF** — R is not even in 2NF.
+   - **(c) 3NF** — impossible, because 3NF needs 2NF first.
+   - **(d) None of the above** — wrong, because (a) is exactly right.
+
+   **Remember for the exam**
+
+   - Quick key trick: an attribute that never appears on the right side of any FD must be in **every** candidate key.
+   - Partial dependency appears only when the candidate key is composite.
+   - Fix: decompose into `R1(a, c)`, `R2(b, d)`, `R3(a, b)` — every table is now in BCNF.
+   - This question is from GATE CS 1997.
+
+10. **Third normal form is inadequate in situations where the relation** *[nipu bhai mcq 341]*  
+   (a) Has multiple candidate keys  
+   (b) Has candidate keys that are composite  
+   (c) Has overlapped candidate keys  
+   (d) All of the above
+
+   answer: d — All of the above  
+   explanation: **Correct answer: (d) All of the above.** 3NF is not enough when a relation has more than one candidate key, the keys are composite, and the keys overlap (share a column). This gap is why BCNF was introduced.
+
+   A *candidate key* is a minimal set of columns that identifies each row uniquely. 3NF allows an FD X → A where X is not a superkey, as long as A is a *prime attribute* (part of some candidate key). When several composite keys overlap, such FDs can still cause repeated data and anomalies, yet 3NF does not catch them. BCNF closes the gap by requiring the left side of every non-trivial FD to be a superkey.
+
+   Example: `Teach(Student, Subject, Teacher)` with `Teacher → Subject` and `(Student, Subject) → Teacher`. Keys are (Student, Subject) and (Student, Teacher) — multiple, composite and overlapping. The table is in 3NF (Subject is prime) but not in BCNF (Teacher is not a superkey).
+
+   Why picking one option alone is not enough:
+
+   - **(a), (b), (c)** each name one part of the same situation; textbooks (Korth, Navathe) list all three together, so (d) is the answer.
+
+   **Remember for the exam**
+
+   - If a relation has only one candidate key, 3NF and BCNF are the same.
+   - BCNF is also called "3.5NF".
+   - Every BCNF relation is in 3NF, but not every 3NF relation is in BCNF.
+   - BCNF decomposition is always lossless but may not preserve all dependencies.
+
+11. **If a relation scheme is in BCNF, then it is also in** *[nipu bhai mcq 342]*  
+   (a) First normal form  
+   (b) Second normal form  
+   (c) Third normal form  
+   (d) All of the above
+
+   answer: d — All of the above  
+   explanation: **Correct answer: (d) All of the above.** Normal forms are nested: each higher form includes all the rules of the lower ones. So a BCNF relation is automatically in 3NF, 2NF and 1NF.
+
+   Each normal form is defined as "the previous form + one more rule". 2NF = 1NF + no partial dependency. 3NF = 2NF + no transitive dependency. BCNF = for every non-trivial FD X → Y, X is a superkey — and this rule is stronger than the 3NF rule, so it also removes partial and transitive dependencies. Because BCNF is more restrictive, any relation that passes BCNF also passes every weaker test.
+
+   ![Venn diagram of nested normal forms: 1NF contains 2NF, which contains 3NF, then BCNF, 4NF and 5NF at the centre](images/database-normal-forms-venn-diagram.webp)
+   *Figure: Normal forms are nested — every inner form is also in all outer forms. Source: GeeksforGeeks.*
+
+   Why picking only one option is incomplete:
+
+   - **(a) 1NF**, **(b) 2NF**, **(c) 3NF** — each is true, but each alone leaves out the other two. (d) covers all.
+
+   **Remember for the exam**
+
+   - Order from weakest to strongest: 1NF → 2NF → 3NF → BCNF → 4NF → 5NF → 6NF (DKNF is also defined as an ideal form).
+   - The reverse is not true: a 3NF relation need not be in BCNF.
+   - A relation with only two attributes is always in BCNF.
+   - 4NF deals with multivalued dependency; 5NF (also called PJNF) deals with join dependency.
+
+12. **For relation R(A, B, C, D, E, F) the set of FD's are [A → BC, B → CD, C → DE, D → EF, E → FA] What is the candidate key for R?** *[nipu bhai mcq 342]*  
+   (a) A  
+   (b) C  
+   (c) D  
+   (d) F
+
+   answer: a — A  
+   explanation: **Correct answer: (a) A** (as the book expects). A⁺ contains every attribute, so A is a candidate key. Note: C and D are candidate keys as well, so options (b) and (c) are also correct — the question is badly framed. Only F is definitely not a key.
+
+   To test a candidate key, compute its *closure* (everything it determines). If the closure is all of R and the set is minimal (a single attribute is always minimal), it is a candidate key.
+
+   FDs: `A → BC`, `B → CD`, `C → DE`, `D → EF`, `E → FA`.
+
+   - A⁺: A → B, C; B → D; C → E; D → F. So A⁺ = {A, B, C, D, E, F}. **Key.**
+   - C⁺: C → D, E; D → F; E → A; A → B. So C⁺ = all. **Key.**
+   - D⁺: D → E, F; E → A; A → B, C. So D⁺ = all. **Key.**
+   - F⁺: no FD starts with F, so F⁺ = {F}. **Not a key.**
+   - In fact B⁺ and E⁺ are also all of R, so A, B, C, D and E are all candidate keys.
+
+   Why the options stand as they do:
+
+   - **(a) A** — a candidate key; the book's intended answer.
+   - **(b) C** and **(c) D** — also candidate keys, so the question has more than one correct option.
+   - **(d) F** — wrong; F determines nothing else.
+
+   **Remember for the exam**
+
+   - *Super key*: any set whose closure is all attributes. *Candidate key*: a minimal super key. *Primary key*: the one candidate key chosen by the designer.
+   - When FDs form a cycle (A → … → E → A), every attribute in the cycle tends to be a key.
+   - An attribute that never appears on any right-hand side must be in every key.
+
+13. **A set of FDs is given for a relation R(A, B, C, D, E, F, G): (A → B, BC → DE, AEF → G). What is the closure of {A, C}+ under this set?** *[nipu bhai mcq 342]*  
+   (a) A, B, C  
+   (b) A, B, C, D  
+   (c) A, B, C, D, E, F  
+   (d) A, B, C, D, E
+
+   answer: d — A, B, C, D, E  
+   explanation: **Correct answer: (d) A, B, C, D, E.** Starting from {A, C} and applying the FDs repeatedly adds B, then D and E. G cannot be added because F is never reached.
+
+   The *closure* {A, C}⁺ is the set of all attributes that A and C together can determine. Algorithm: start with the set itself, then keep applying any FD whose left side is fully inside the set, until nothing new is added.
+
+   FDs: `A → B`, `BC → DE`, `AEF → G`.
+
+   - Step 1: start with {A, C}.
+   - Step 2: A → B is usable (A is in the set). Set = {A, B, C}.
+   - Step 3: BC → DE is usable (B and C are in the set). Set = {A, B, C, D, E}.
+   - Step 4: AEF → G needs F, but F is not in the set and no FD produces F. Stop.
+
+   So {A, C}⁺ = {A, B, C, D, E}.
+
+   Why the other options are wrong:
+
+   - **(a) A, B, C** — stops too early; BC → DE still applies.
+   - **(b) A, B, C, D** — misses E, which comes with D from BC → DE.
+   - **(c) A, B, C, D, E, F** — F is never derived; nothing determines F.
+
+   **Remember for the exam**
+
+   - If X⁺ contains all attributes, X is a super key.
+   - Closure is used to: test whether an FD holds (Y ⊆ X⁺?), find candidate keys, and check equivalence of two FD sets.
+   - Attributes that appear on no right side (here A, C, F) must be in every candidate key — so the key of this R must include A, C and F; (ACF)⁺ = all, so ACF is the candidate key.
+
+14. **Relation R has attributes A, B, C, D, E, F, G, H, I, J and satisfies FD's: ABD → E, C → J, AB → G, CI → I, B → F, G → HI. Find candidate key** *[nipu bhai mcq 343]*  
+   (a) A, B, C. I  
+   (b) A, B, C, D, G  
+   (c) A, B, C, D, E  
+   (d) A, B, C, D
+
+   answer: d — A, B, C, D  
+   explanation: **Correct answer: (d) A, B, C, D.** (ABCD)⁺ gives all ten attributes, and A, B, C and D are each required, so ABCD is the (only) candidate key.
+
+   FDs: `ABD → E`, `C → J`, `AB → G`, `CI → I`, `B → F`, `G → HI`.
+
+   Step 1 — find attributes that never appear on a right side: A, B, C, D. They cannot be derived, so every candidate key must contain all four.
+
+   Step 2 — compute (ABCD)⁺:
+
+   - Start {A, B, C, D}.
+   - ABD → E adds E; C → J adds J; AB → G adds G; B → F adds F.
+   - G → HI adds H and I.
+   - Result: {A, B, C, D, E, F, G, H, I, J} = all of R.
+
+   Step 3 — ABCD is minimal, because removing any of A, B, C, D leaves an attribute that nothing can produce. So it is a candidate key, and it is the only one.
+
+   Why the other options are wrong:
+
+   - **(a) A, B, C, I** — misses D, and D cannot be derived, so its closure never contains D.
+   - **(b) A, B, C, D, G** — a super key, but not minimal (G is already derived from AB).
+   - **(c) A, B, C, D, E** — also a super key with an extra attribute E (from ABD).
+
+   **Remember for the exam**
+
+   - Candidate key = minimal super key; adding any attribute to a candidate key gives a super key, not a candidate key.
+   - `CI → I` is a *trivial* FD (the right side is inside the left side), so it gives no new information.
+   - Non-prime attributes here (E, F, G, H, I, J) depend on parts of the key (e.g. B → F), so this relation is not even in 2NF.
+
+15. **Consider the relation R with four attributes A, B, C and D the functional dependencies {(A, B) → (C, D) and C → D}. Which of the following statements is/are correct?** *[nipu bhai mcq 343]*  
+   (a) C is key for relation R  
+   (b) R is in 3 NF  
+   (c) Functional dependency C → D violates 3 NF  
+   (d) R is in BCNF
+
+   answer: c — Functional dependency C → D violates 3 NF  
+   explanation: **Correct answer: (c) Functional dependency C → D violates 3NF.** The only candidate key is AB. In C → D, C is not a superkey and D is not a prime attribute, so the 3NF rule is broken.
+
+   Step 1 — key: A and B never appear on a right side, and (AB)⁺ = {A, B, C, D}. So AB is the only candidate key. Prime attributes: A, B. Non-prime: C, D.
+
+   Step 2 — 2NF: no non-prime attribute depends on only A or only B, so R is in 2NF.
+
+   Step 3 — 3NF test for C → D: for every non-trivial FD X → Y, either X must be a superkey or Y must be prime. Here C⁺ = {C, D}, so C is not a superkey, and D is not prime. Both conditions fail, so C → D violates 3NF. It is a *transitive dependency*: AB → C → D.
+
+   Why the other options are wrong:
+
+   - **(a) C is key** — wrong; C⁺ = {C, D} does not include A and B.
+   - **(b) R is in 3NF** — wrong; C → D breaks 3NF.
+   - **(d) R is in BCNF** — wrong; BCNF is stricter than 3NF, and R is not even in 3NF.
+
+   **Remember for the exam**
+
+   - Fix: decompose into `R1(A, B, C)` and `R2(C, D)`. Both are in BCNF, and the join on C is lossless because C is the key of R2.
+   - A non-key → non-key FD is the typical sign of a 3NF violation.
+   - A part-of-key → non-key FD is the typical sign of a 2NF violation.
+
+16. **Consider a relation schema R= (A, B, C, D, E, F, G, H, I) on which the following functional dependency hold (ABD → E, AB → G, B → F, C → J, CJ → I. G → H) then what are the candidate keys of R?** *[nipu bhai mcq 343]*  
+   (a) A, B, C, D  
+   (b) A, B, G, F  
+   (c) A, B, C, I  
+   (d) A, B, C
+
+   answer: a — A, B, C, D  
+   explanation: **Correct answer: (a) A, B, C, D.** A, B, C and D never appear on the right side of any FD, so every key must contain them, and (ABCD)⁺ covers every attribute of R.
+
+   Note: the FDs mention J, but J is not listed in R. Whether J is counted or not, the answer is the same: C → J and CJ → I together give C → I.
+
+   FDs: `ABD → E`, `AB → G`, `B → F`, `C → J`, `CJ → I`, `G → H`.
+
+   Compute (ABCD)⁺:
+
+   - Start {A, B, C, D}.
+   - ABD → E adds E; AB → G adds G; B → F adds F.
+   - C → J adds J; then CJ → I adds I.
+   - G → H adds H.
+   - Result: {A, B, C, D, E, F, G, H, I} (+ J) = every attribute of R.
+
+   ABCD is minimal, because none of A, B, C, D can be produced by any FD.
+
+   Why the other options are wrong:
+
+   - **(b) A, B, G, F** — misses C and D, which nothing can derive.
+   - **(c) A, B, C, I** — misses D, so D (and E) are never reached.
+   - **(d) A, B, C** — misses D as well.
+
+   **Remember for the exam**
+
+   - First list the attributes that appear on **no** right-hand side; they form the core of every candidate key.
+   - If the core's closure already covers all attributes, the core is the **only** candidate key.
+   - This is the same pattern as GATE-style "find the candidate key" questions: always check minimality after finding a super key.
+
+17. **Which statement is not true for functional dependency?** *[nipu bhai mcq 369]*  
+   (a) A functional dependency is denoted as X→Y  
+   (b) foundation of database normalization  
+   (c) describes a relationship between two sets  
+   (d) a many-to-many relationship is a functional dependency
+
+   answer: d — a many-to-many relationship is a functional dependency  
+   explanation: **Correct answer: (d) a many-to-many relationship is a functional dependency.** This is false. In an FD X → Y, each value of X maps to exactly **one** value of Y. A many-to-many relationship lets one value map to many values, so it cannot be an FD.
+
+   A *functional dependency* (FD) is a constraint between two sets of attributes in a relation. X → Y means: whenever two rows have the same X value, they must also have the same Y value. X is called the *determinant* and Y the *dependent*. Example: `RollNo → Name` — one roll number always gives one name. But `Student ↔ Course` is many-to-many: one student takes many courses, so `Student → Course` does not hold.
+
+   Why the other statements are true:
+
+   - **(a)** X → Y is the standard notation of an FD.
+   - **(b)** FDs are the foundation of normalization; 2NF, 3NF and BCNF are all defined using FDs.
+   - **(c)** An FD describes a relationship between two sets of attributes (X and Y).
+
+   **Remember for the exam**
+
+   - *Trivial FD*: Y ⊆ X (e.g. AB → A). *Non-trivial FD*: Y is not a subset of X.
+   - *Fully functional dependency*: Y depends on the whole X, not on any proper subset.
+   - *Multivalued dependency* X →→ Y: one X value gives a **set** of Y values; it is the basis of 4NF.
+   - FD rules (Armstrong's axioms): reflexivity, augmentation, transitivity.
+
+18. **Tables in second normal form (2NF):** *[nipu bhai mcq 370]*  
+   (a) Eliminate all hidden dependencies  
+   (b) Eliminate the possibility of a insertion anomalies  
+   (c) Have a composite key  
+   (d) Have all non key fields depend on the whole primary key
+
+   answer: d — Have all non key fields depend on the whole primary key  
+   explanation: **Correct answer: (d) Have all non key fields depend on the whole primary key.** That is the 2NF rule: no *partial dependency*, so no non-key field depends on only part of a composite key.
+
+   Example: `OrderLine(OrderID, ProductID, Qty, ProductName)` with key (OrderID, ProductID). `Qty` depends on both columns — fine. `ProductName` depends only on `ProductID` — a partial dependency. To reach 2NF, move `ProductName` into a `Product(ProductID, ProductName)` table. Now every non-key field in each table depends on the whole key.
+
+   Why the other options are wrong:
+
+   - **(a) Eliminate all hidden dependencies** — no; transitive dependencies can still remain in 2NF (removed only in 3NF), and multivalued ones remain until 4NF.
+   - **(b) Eliminate insertion anomalies** — no; a 2NF table with a transitive dependency still has insertion, update and deletion anomalies.
+   - **(c) Have a composite key** — not required. A table with a single-column key is in 2NF automatically once it is in 1NF.
+
+   **Remember for the exam**
+
+   - 2NF only matters for tables with a composite candidate key.
+   - *Insertion anomaly*: cannot add a fact without unrelated data. *Update anomaly*: the same fact must be changed in many rows. *Deletion anomaly*: deleting a row loses an unrelated fact.
+   - 3NF removes transitive dependency; BCNF requires every determinant to be a candidate key.
+
+19. **Functional Dependencies are the types of constraints that are based on** *[nipu bhai mcq 370], [nipu bhai mcq 743]*  
+   (a) Key  
+   (b) Key revisited  
+   (c) Superset key  
+   (d) None of the mentioned
+
+   answer: a — Key  
+   explanation: **Correct answer: (a) Key.** A functional dependency is a generalisation of the idea of a key. A key says "these columns decide the whole row"; an FD says "these columns decide some other columns".
+
+   If K is a key of relation R, then K → (all attributes of R). So a key constraint is just a special FD whose right side is the whole relation. FDs widen this idea: X → Y can hold even when X is not a key (for example `DeptID → DeptName` inside an Employee table). This is why textbooks such as Korth describe FDs as constraints based on, and extending, the notion of keys. This MCQ appears in Sanfoundry's DBMS set with answer "Key".
+
+   Why the other options are wrong:
+
+   - **(b) Key revisited** — not a database term; it is a distractor.
+   - **(c) Superset key** — not a standard term (the real term is *super key*); FDs are not defined from it.
+   - **(d) None of the mentioned** — wrong, because (a) is correct.
+
+   **Remember for the exam**
+
+   - *Super key*: any set of attributes that uniquely identifies a row.
+   - *Candidate key*: a minimal super key. *Primary key*: the chosen candidate key (no NULLs).
+   - X is a super key of R exactly when X → R (X⁺ = all attributes).
+   - FDs are used to find keys, test normal forms, and check lossless and dependency-preserving decompositions.
+
+20. **The primary purpose of normalizing a database is to:** *[nipu bhai mcq 370]*  
+   (a) Reduce the database size  
+   (b) Increase query speed  
+   (c) Reduce data redundancy and improve data integrity  
+   (d) Simplify security management
+
+   answer: c — Reduce data redundancy and improve data integrity  
+   explanation: **Correct answer: (c) Reduce data redundancy and improve data integrity.** Normalization splits data into well-structured tables so each fact is stored once. That removes duplicate data and keeps the data correct and consistent.
+
+   *Data redundancy* means the same fact stored in many places. *Data integrity* means the data stays accurate and consistent. When a customer's address is stored in every order row, changing it needs many updates, and missing one makes the data disagree with itself (an *anomaly*). Normalization stores the address once in a Customer table and links orders to it with a key.
+
+   Why the other options are wrong:
+
+   - **(a) Reduce the database size** — this can happen as a side effect, but it is not the main goal.
+   - **(b) Increase query speed** — often the opposite; more tables mean more joins, which can slow reads. (That is why *denormalization* exists.)
+   - **(d) Simplify security management** — security is handled by users, roles and privileges (GRANT/REVOKE), not by normalization.
+
+   **Remember for the exam**
+
+   - Normalization was introduced by **E. F. Codd** (1NF in 1970; 2NF and 3NF in 1971; BCNF with Boyce in 1974).
+   - It removes three anomalies: **insertion, update, deletion**.
+   - Normalization is done by **decomposition**, which must be **lossless** (no data lost on join) and ideally **dependency preserving**.
+   - Denormalization adds redundancy back on purpose to speed up reads.
+
+21. **A table is in 3NF if it is in 2NF and if it has no ___________** *[nipu bhai mcq 372]*  
+   (a) Functional Dependencies  
+   (b) Transitive Dependencies  
+   (c) Trivial Functional Dependency  
+   (d) Multivalued Dependencies
+
+   answer: b — Transitive Dependencies  
+   explanation: **Correct answer: (b) Transitive Dependencies.** A table is in 3NF when it is in 2NF and no non-key attribute depends on the key through another non-key attribute.
+
+   A *transitive dependency* is a chain A → B → C, where A is the key and B and C are non-key columns. Example: `Student(RollNo, HallID, HallName)` — `RollNo → HallID` and `HallID → HallName`, so HallName depends on RollNo only through HallID. The hall name repeats for every student of that hall. Splitting into `Student(RollNo, HallID)` and `Hall(HallID, HallName)` puts the table in 3NF.
+
+   Why the other options are wrong:
+
+   - **(a) Functional Dependencies** — every table with a key has FDs (the key determines every column), so 3NF cannot forbid them.
+   - **(c) Trivial Functional Dependency** — trivial FDs like AB → A always hold and cause no problem.
+   - **(d) Multivalued Dependencies** — these are removed in 4NF, not 3NF.
+
+   **Remember for the exam**
+
+   - Formal 3NF rule: for every non-trivial FD X → A, X is a superkey **or** A is a prime attribute.
+   - Codd's phrase: every non-key attribute must depend on "the key, the whole key, and nothing but the key".
+   - 2NF → no partial dependency; 3NF → no transitive dependency; BCNF → every determinant is a candidate key; 4NF → no multivalued dependency.
+
+22. **Which normal form is concerned with removing partial dependency between columns of a database table?** *[nipu bhai mcq 372]*  
+   (a) 1NF  
+   (b) 2NF  
+   (c) 3NF  
+   (d) BCNF
+
+   answer: b — 2NF  
+   explanation: **Correct answer: (b) 2NF.** Second Normal Form removes *partial dependency* — a non-key column that depends on only part of a composite key.
+
+   A partial dependency can only exist when the key has two or more columns. Example: in `Result(StudentID, SubjectCode, Marks, SubjectName)`, the key is (StudentID, SubjectCode). `SubjectName` depends on `SubjectCode` alone, which is half of the key. 2NF fixes it by moving `SubjectName` to a `Subject(SubjectCode, SubjectName)` table.
+
+   Why the other options are wrong:
+
+   - **(a) 1NF** — deals with atomic values and repeating groups, not dependencies between columns.
+   - **(c) 3NF** — removes *transitive* dependency (non-key → non-key).
+   - **(d) BCNF** — requires every determinant to be a superkey; it handles anomalies left after 3NF, such as overlapping candidate keys.
+
+   **Remember for the exam**
+
+   | Normal form | Condition (on top of the previous form) | Removes |
+   |---|---|---|
+   | 1NF | Every cell holds one atomic value | Repeating groups, multi-valued cells |
+   | 2NF | No non-key attribute depends on only part of a candidate key | Partial dependency |
+   | 3NF | No non-key attribute depends on another non-key attribute | Transitive dependency |
+   | BCNF | For every non-trivial FD X → Y, X is a superkey | Anomalies from overlapping candidate keys |
+   | 4NF | No non-trivial multivalued dependency | Multivalued dependency |
+   | 5NF | No non-trivial join dependency | Join dependency |
+
+23. **The ____________ normalization introduced by Chris Date, Hugh Darwen, and Nikos Lorentzos.** *[nipu bhai mcq 372]*  
+   (a) Third  
+   (b) Fourth  
+   (c) Fifth  
+   (d) Sixth
+
+   answer: d — Sixth  
+   explanation: **Correct answer: (d) Sixth.** Sixth Normal Form (6NF) was defined by C. J. Date, Hugh Darwen and Nikos Lorentzos in their book *Temporal Data and the Relational Model* (2003).
+
+   A relation is in 6NF when it cannot be split any further without losing information — every *join dependency* it has is trivial. In practice, a 6NF table holds a key plus at most one other attribute. The authors designed it for *temporal data* — data with time intervals, like "this employee had this salary from date X to date Y" — so that each fact can change over time on its own.
+
+   Why the other options are wrong:
+
+   - **(a) Third** — defined by E. F. Codd in 1971.
+   - **(b) Fourth** — defined by Ronald Fagin in 1977 (multivalued dependency).
+   - **(c) Fifth** — defined by Ronald Fagin in 1979 (join dependency, also called PJNF).
+
+   **Remember for the exam**
+
+   | Normal form | Introduced by | Year |
+   |---|---|---|
+   | 1NF | E. F. Codd | 1970 |
+   | 2NF, 3NF | E. F. Codd | 1971 |
+   | BCNF | Raymond Boyce and E. F. Codd | 1974 |
+   | 4NF | Ronald Fagin | 1977 |
+   | 5NF (PJNF) | Ronald Fagin | 1979 |
+   | DKNF | Ronald Fagin | 1981 |
+   | 6NF | Date, Darwen, Lorentzos | 2003 |
+
+   - 6NF is used in some data warehouses (e.g. Anchor Modeling).
+
+24. **False statement for normalization-** *[nipu bhai mcq 372]*  
+   (a) Normalization organizes data into multiple tables based on logical relationships, making the database more manageable and understandable.  
+   (b) Normalization aims to eliminate duplicate data  
+   (c) Minimize redundancy and improve data integrity  
+   (d) It doesn’t follow a series of guidelines
+
+   answer: d — It doesn’t follow a series of guidelines  
+   explanation: **Correct answer: (d) It doesn't follow a series of guidelines.** This is false. Normalization follows a clear step-by-step set of rules called *normal forms* (1NF, 2NF, 3NF, BCNF, 4NF, 5NF).
+
+   Normalization is a systematic design process. You start with one big table, check it against 1NF, then 2NF, then 3NF and so on, and at each step you split the table to remove one kind of problem (non-atomic values, partial dependency, transitive dependency …). Each normal form is a guideline with an exact test, so the process is anything but guideline-free.
+
+   Why the other statements are true:
+
+   - **(a)** Normalization splits data into several related tables linked by keys, which makes the design easier to manage and understand.
+   - **(b)** A main aim is removing duplicate data.
+   - **(c)** Less redundancy means fewer anomalies, so data integrity improves.
+
+   **Remember for the exam**
+
+   - Normalization works by **decomposition** (splitting a relation into smaller ones).
+   - A good decomposition is **lossless** (joining the parts gives back exactly the original rows) and **dependency preserving** (every FD can still be checked inside one table).
+   - Normalization removes **insertion, update and deletion** anomalies.
+   - The opposite process, **denormalization**, adds controlled redundancy to speed up reads.
+
+25. **Which normal form is concerned with removing transitive dependency?** *[nipu bhai mcq 374]*  
+   (a) 1NF  
+   (b) 2NF  
+   (c) 3NF  
+   (d) BCNF
+
+   answer: c — 3NF  
+   explanation: **Correct answer: (c) 3NF.** Third Normal Form removes *transitive dependency*, where a non-key column depends on another non-key column instead of directly on the key. (3NF is **not** the highest normal form — BCNF, 4NF, 5NF and 6NF come after it.)
+
+   Example: `Employee(EmpID, DeptID, DeptLocation)` has `EmpID → DeptID` and `DeptID → DeptLocation`. DeptLocation reaches the key only through DeptID, which is a transitive dependency. Storing the location in every employee row wastes space and causes update anomalies. 3NF splits it into `Employee(EmpID, DeptID)` and `Dept(DeptID, DeptLocation)`.
+
+   Why the other options are wrong:
+
+   - **(a) 1NF** — makes values atomic; does not deal with dependencies.
+   - **(b) 2NF** — removes *partial* dependency (non-key depends on part of a composite key).
+   - **(d) BCNF** — goes further than 3NF: every determinant must be a superkey. It is not the form "concerned with removing transitive dependency"; that is the textbook description of 3NF.
+
+   **Remember for the exam**
+
+   | Normal form | Condition (on top of the previous form) | Removes |
+   |---|---|---|
+   | 1NF | Every cell holds one atomic value | Repeating groups, multi-valued cells |
+   | 2NF | No non-key attribute depends on only part of a candidate key | Partial dependency |
+   | 3NF | No non-key attribute depends on another non-key attribute | Transitive dependency |
+   | BCNF | For every non-trivial FD X → Y, X is a superkey | Anomalies from overlapping candidate keys |
+   | 4NF | No non-trivial multivalued dependency | Multivalued dependency |
+   | 5NF | No non-trivial join dependency | Join dependency |
+
+26. **Consider a relation R(A, B, C, D, E) with the following functional dependencies:** *[nipu bhai mcq 374]*  
+   A → BC
+   B → D
+   CD → E
+   Which of the following statements is TRUE?
+
+   (a) A is a candidate key  
+   (b) {A, C} is a candidate key  
+   (c) R is in 3NF but not in BCNF  
+   (d) R is not in 2NF
+
+   answer: a — A is a candidate key  
+   explanation: **Correct answer: (a) A is a candidate key.** A⁺ contains all five attributes and A is a single attribute, so A is a candidate key (in fact the only one).
+
+   Step 1 — closure of A:
+
+   - Start {A}.
+   - A → BC adds B and C.
+   - B → D adds D.
+   - CD → E adds E (both C and D are now in the set).
+   - So A⁺ = {A, B, C, D, E}. A is a super key and, being a single attribute, it is minimal, so A is a candidate key. A never appears on a right side, so every key must contain A — A is the **only** candidate key.
+
+   Step 2 — normal form:
+
+   - Prime attribute: A. Non-prime: B, C, D, E.
+   - 2NF: the key has one column, so a partial dependency is impossible. R **is** in 2NF.
+   - 3NF: in B → D, B is not a superkey and D is not prime. So R is **not** in 3NF (and so not in BCNF).
+
+   Why the other options are wrong:
+
+   - **(b) {A, C} is a candidate key** — {A, C} is a super key but not minimal, because A alone is a key.
+   - **(c) R is in 3NF but not in BCNF** — R is not even in 3NF (B → D and CD → E violate it).
+   - **(d) R is not in 2NF** — false; with a single-attribute key there is no partial dependency.
+
+   **Remember for the exam**
+
+   - A relation whose every candidate key is a single attribute is always in 2NF (if it is in 1NF).
+   - Super key = closure is everything; candidate key = minimal super key.
+   - 3NF violation sign: non-key → non-key FD (here B → D).
+
+27. **Which of the following is the primary objective of performing Denormalization in a database?** *[nipu bhai mcq 376]*  
+   (a) To eliminate all redundant data and functional dependencies  
+   (b) To improve the performance of read-intensive queries by reducing the number of joins  
+   (c) To ensure the database strictly adheres to the Domain-Key Normal Form (DKNF)  
+   (d) To increase the speed of INSERT and UPDATE operations by simplifying the table structure
+
+   answer: b — To improve the performance of read-intensive queries by reducing the number of joins  
+   explanation: **Correct answer: (b) To improve the performance of read-intensive queries by reducing the number of joins.** Denormalization adds some redundant data on purpose so that frequent queries can read from fewer tables.
+
+   *Denormalization* is an optimization done **after** a database has been normalized. In a fully normalized design, data is spread over many tables, and a query often needs several *joins* (combining rows from two tables on a matching key). Joins are expensive on large tables. By copying a few columns (e.g. customer name into the Orders table), or storing pre-computed totals or summary tables, reads become faster and simpler.
+
+   Why the other options are wrong:
+
+   - **(a) Eliminate redundant data** — that is the goal of normalization; denormalization *adds* redundancy.
+   - **(c) Adhere to DKNF** — Domain-Key Normal Form is an ideal normal form; denormalization moves away from normal forms, not toward them.
+   - **(d) Speed up INSERT and UPDATE** — the opposite; redundant copies must all be updated, so writes become slower and harder.
+
+   **Remember for the exam**
+
+   - Denormalization techniques: duplicate columns, pre-computed (derived) columns, summary/aggregate tables, merging tables, materialized views.
+   - Good for: read-heavy systems, reporting, data warehouses (OLAP).
+   - Bad for: write-heavy systems (OLTP) where consistency matters most.
+   - Cost: extra storage, risk of inconsistent copies, more complex updates.
+
+28. **In which of the following scenarios is Denormalization most likely to be preferred over high levels of Normalization?** *[nipu bhai mcq 376]*  
+   (a) A banking system where data consistency and atomicity of transactions are the highest priority  
+   (b) A real-time inventory system where stock levels are updated thousands of times per second  
+   (c) A reporting dashboard for an e-commerce site that aggregates millions of historical sales records  
+   (d) A metadata repository that requires strict adherence to 5NF to prevent join dependencies
+
+   answer: c — A reporting dashboard for an e-commerce site that aggregates millions of historical sales records  
+   explanation: **Correct answer: (c) A reporting dashboard for an e-commerce site that aggregates millions of historical sales records.** This is a read-heavy workload on data that rarely changes, which is exactly where denormalization pays off.
+
+   *Denormalization* stores some data redundantly (for example, summary tables of daily sales, or the product name copied into each sales row) so that queries need fewer joins and fewer repeated calculations. A dashboard mostly *reads* and *aggregates* large volumes of old data. Historical sales are not updated, so the main downside of redundancy — keeping many copies in sync — hardly matters. Data warehouses and reporting systems use star schemas, which are denormalized for this reason.
+
+   Why the other options are wrong:
+
+   - **(a) Banking system** — consistency and atomic transactions come first; redundant copies risk inconsistent balances, so a normalized design is preferred.
+   - **(b) Real-time inventory with thousands of updates per second** — write-heavy; every redundant copy would need updating, slowing writes and risking mismatches.
+   - **(d) Strict 5NF metadata repository** — the requirement itself is high normalization, the opposite of denormalization.
+
+   **Remember for the exam**
+
+   | Workload | Typical design |
+   |---|---|
+   | OLTP (banking, orders, inventory) — many small writes | Normalized (3NF/BCNF) |
+   | OLAP (reports, dashboards, data warehouse) — large reads | Denormalized (star / snowflake schema) |
+
+   - Star schema = one fact table + denormalized dimension tables; snowflake schema normalizes the dimensions.
+
+29. **Which of the following operations is commonly reduced through denormalization?** *[nipu bhai mcq 376]*  
+   (a) Projection  
+   (b) Selection  
+   (c) Join  
+   (d) Aggregation
+
+   answer: c — Join  
+   explanation: **Correct answer: (c) Join.** Denormalization copies related data into one table, so queries no longer have to *join* several tables to get it.
+
+   A *join* combines rows from two tables on a matching column, such as `Orders.Customer_ID = Customers.Customer_ID`. In a normalized design, customer details live only in the Customers table, so showing an order with the customer's name and city needs a join every time. On large tables this is one of the most expensive operations a database does.
+
+   ![Normalized structure: a Customers table and an Orders table linked by a JOIN on Customer_ID](images/database-denormalization-normalized-structure.webp)
+   *Figure: In the normalized design, reading an order with its customer's name needs a JOIN. Source: GeeksforGeeks.*
+
+   If Customer_Name and City are copied into the Orders table, the same query reads one table only — no join.
+
+   Why the other options are wrong:
+
+   - **(a) Projection** — choosing columns (π). Every query still selects its columns; denormalization does not reduce this.
+   - **(b) Selection** — choosing rows by a condition (σ, the WHERE clause). Still needed in either design.
+   - **(d) Aggregation** — summary tables can pre-compute some aggregates, but the operation denormalization is mainly known for reducing is the join.
+
+   **Remember for the exam**
+
+   - Relational algebra: σ = selection (rows), π = projection (columns), ⋈ = join, × = Cartesian product, ∪ ∩ − = set operations.
+   - Denormalization trades **faster reads** for **extra storage and harder updates**.
+   - Materialized views are a controlled way to store pre-joined or pre-aggregated data.
+
+30. **Which of the following best differentiates normalization and denormalization?** *[nipu bhai mcq 376]*  
+   (a) Normalization increases query speed; denormalization decreases it  
+   (b) Normalization removes redundant data; denormalization adds it for performance  
+   (c) Normalization is used only in NoSQL databases  
+   (d) Denormalization ensures referential integrity
+
+   answer: b — Normalization removes redundant data; denormalization adds it for performance  
+   explanation: **Correct answer: (b) Normalization removes redundant data; denormalization adds it for performance.** These two processes move in opposite directions: one splits tables to remove duplicates, the other merges or copies data back to make reads faster.
+
+   *Normalization* divides data into smaller related tables so that every fact is stored once; this protects data integrity. *Denormalization* is applied later on a normalized design: it deliberately repeats some data so frequent queries avoid joins.
+
+   ![Denormalized Orders table where Customer_Name and City are repeated in every order row](images/database-denormalization-denormalized-structure.webp)
+   *Figure: A denormalized Orders table — the customer's name and city are repeated (e.g. Rahul, Delhi appears twice) so no join is needed. Source: GeeksforGeeks.*
+
+   Why the other options are wrong:
+
+   - **(a)** It is the reverse: normalization can slow reads (more joins); denormalization usually speeds them up.
+   - **(c)** Normalization is a core relational (SQL) database concept; NoSQL systems actually tend to use denormalized data.
+   - **(d)** Referential integrity is ensured by foreign key constraints; denormalization makes integrity harder to keep, not easier.
+
+   **Remember for the exam**
+
+   | Point | Normalization | Denormalization |
+   |---|---|---|
+   | Redundancy | Removed | Added on purpose |
+   | Number of tables | More | Fewer |
+   | Joins needed | More | Fewer |
+   | Read speed | Slower | Faster |
+   | Write / update | Easier, consistent | Harder, risk of inconsistency |
+   | Best for | OLTP | OLAP, reporting |
+
+31. **In which scenario is denormalization most beneficial?** *[nipu bhai mcq 376]*  
+   (a) When updates are frequent  
+   (b) When data changes frequently  
+   (c) When reads are frequent and joins are expensive  
+   (d) When memory usage must be minimized
+
+   answer: c — When reads are frequent and joins are expensive  
+   explanation: **Correct answer: (c) When reads are frequent and joins are expensive.** Denormalization saves join work on every read, so it pays off when the same data is read very often and joining it is costly.
+
+   *Denormalization* copies data (or stores pre-computed totals) so a query can get everything from one table. The price is that every copy must be updated whenever the data changes. So the trade-off is simple: if reads are many and writes are few, the time saved on reads is much bigger than the extra cost of updates.
+
+   Why the other options are wrong:
+
+   - **(a) When updates are frequent** — each update must change every redundant copy, so frequent updates make denormalization costly and risky.
+   - **(b) When data changes frequently** — same problem as (a); copies can go out of sync, causing inconsistent data.
+   - **(d) When memory usage must be minimized** — denormalization stores duplicate data, so it uses **more** storage, not less.
+
+   **Remember for the exam**
+
+   - Use denormalization when: read-heavy workload, costly frequent joins, reporting/analytics, repeated aggregates.
+   - Avoid it when: write-heavy workload, strict consistency needed, storage is tight, normalized queries are already fast.
+   - Common forms: redundant columns, derived (pre-computed) columns, summary tables, materialized views, merged tables.
+
+32. **R(A, B, C, D) is a relation. Which of the following does not have a lossless-join, dependency preserving BCNF decomposition?** *[nipu bhai mcq 376]*  
+   (a) A→B, B→CD  
+   (b) A → B, B → C, C→D  
+   (c) AB →C, C → AD  
+   (d) A →BCD
+
+   answer: c — AB →C, C → AD  
+   explanation: **Correct answer: (c) AB → C, C → AD.** Here C → A breaks BCNF, but any decomposition that fixes it separates A, B and C, so the dependency AB → C can no longer be checked in one table. (GATE CS 2001.)
+
+   *BCNF* needs the left side of every non-trivial FD to be a superkey. A decomposition is *lossless* when joining the parts gives back exactly the original rows, and *dependency preserving* when every FD can be checked inside a single part.
+
+   Option (c): `AB → C`, `C → AD`.
+
+   - Keys: (AB)⁺ = {A, B, C, D}, so AB is a key. C⁺ = {C, A, D} is not a key.
+   - C → AD violates BCNF (C is not a superkey).
+   - Split on it: `R1(C, A, D)` and `R2(C, B)`. Lossless (C is the key of R1), both parts in BCNF.
+   - But AB → C now has A in R1 and B in R2 — it cannot be checked in one table. Keeping `ABC` together does not help, because C → A still violates BCNF there. So no lossless, dependency-preserving BCNF decomposition exists.
+
+   Why the other options are wrong (each has such a decomposition):
+
+   - **(a) A → B, B → CD** — `R1(A, B)`, `R2(B, C, D)`; both in BCNF, all FDs kept.
+   - **(b) A → B, B → C, C → D** — `R1(A, B)`, `R2(B, C)`, `R3(C, D)`; all in BCNF, all FDs kept.
+   - **(d) A → BCD** — A is the key and the only determinant, so R is already in BCNF.
+
+   **Remember for the exam**
+
+   - A **3NF** decomposition that is lossless and dependency preserving **always** exists.
+   - A **BCNF** decomposition that is lossless always exists, but it may **not** preserve dependencies.
+   - Lossless test for a split into R1 and R2: R1 ∩ R2 must be a key of R1 or of R2.
+   - Classic warning sign: a non-key attribute determines part of a composite key (here C → A with key AB).
+
+33. **Relation R with an associated set of functional dependencies, F, is decomposed into BCNF. The redundancy (arising out of functional dependencies) in the resulting set of relations is –** *[nipu bhai mcq 377]*  
+   (a) Zero  
+   (b) More than zero but less than that of an equivalent 3NF decomposition  
+   (c) Proportional to the size of F⁺  
+   (d) Indeterminate
+
+   answer: a — Zero  
+   explanation: **Correct answer: (a) Zero.** In BCNF the left side of every non-trivial functional dependency is a superkey, so no fact decided by a functional dependency can be stored twice.
+
+   A *functional dependency* (FD) X → Y means: if two rows have the same X, they must have the same Y. Redundancy appears when X is **not** a key — then many rows share the same X and all of them repeat the same Y. *Boyce-Codd Normal Form* (BCNF) says: for every non-trivial FD X → Y, X must be a *superkey* (a set of attributes that identifies each row uniquely). If X is a superkey, no two rows can share X, so Y is never repeated. That is why the redundancy that comes **from FDs** is zero. (Redundancy from *multivalued dependencies* can still exist; 4NF removes that.)
+
+   ![Nested circles showing 1NF containing 2NF, which contains 3NF, then BCNF, 4NF and 5NF in the centre](images/database-normal-forms-venn-diagram.webp)
+   *Figure: Each higher normal form is a stricter subset of the one before it. Source: GeeksforGeeks.*
+
+   **Why the other options are wrong**
+   - (b) "More than zero" is false — BCNF leaves no FD-based redundancy at all.
+   - (c) Redundancy does not grow with the size of F⁺ (the closure of F) after a BCNF decomposition.
+   - (d) It is not indeterminate; the BCNF definition fixes it at zero.
+
+   **Remember for the exam**
+
+   | Point | 3NF | BCNF |
+   |---|---|---|
+   | Rule for X → Y | X is a superkey **or** Y is a prime attribute | X must be a superkey |
+   | FD-based redundancy | Some may remain | Zero |
+   | Lossless decomposition always possible? | Yes | Yes |
+   | Dependency-preserving always possible? | Yes | **No** |
+
+   - This question is GATE CS 2002.
+   - *Prime attribute* = an attribute that is part of some candidate key.
+
+34. **The main purpose of normalization is to** *[nipu bhai mcq clouditorg exam]*  
+   (a) increase redundancy  
+   (b) reduce data redundancy  
+   (c) encrypt data  
+   (d) speed up the network
+
+   answer: b — reduce data redundancy  
+   explanation: **Correct answer: (b) reduce data redundancy.** Normalization splits a badly designed table into smaller, well-structured tables so the same fact is not stored again and again.
+
+   *Redundancy* means the same data is repeated in many rows. For example, if a department's name and head are stored in every employee row, a change of head must be made in hundreds of rows. Repetition wastes space and causes **anomalies** (problems when we change data):
+   - *Insertion anomaly* — you cannot add a fact without adding some unrelated fact.
+   - *Update anomaly* — you change one copy and forget another, so the data becomes inconsistent.
+   - *Deletion anomaly* — deleting one row accidentally removes another fact you wanted to keep.
+
+   Normalization uses functional dependencies to decompose tables and remove these problems.
+
+   **Why the other options are wrong**
+   - (a) It *decreases* redundancy, not increases it. (Increasing redundancy on purpose for speed is called *denormalization*.)
+   - (c) Encryption is a security topic, not a design topic.
+   - (d) Normalization has nothing to do with network speed.
+
+   **Remember for the exam**
+   - Normalization was introduced by **E. F. Codd**.
+   - Goals: remove redundancy, avoid anomalies, keep data consistent.
+   - Order: 1NF → 2NF → 3NF → BCNF → 4NF → 5NF.
+   - Decomposition must be **lossless** (joining back gives the original table) and ideally **dependency preserving**.
+   - Downside of heavy normalization: more tables, so more joins in queries.
+
+35. **Second Normal Form (2NF) removes** *[nipu bhai mcq clouditorg exam]*  
+   (a) partial dependency  
+   (b) transitive dependency  
+   (c) all null values  
+   (d) primary keys
+
+   answer: a — partial dependency  
+   explanation: **Correct answer: (a) partial dependency.** A table is in 2NF when it is in 1NF and no non-prime attribute depends on only *part* of a composite candidate key.
+
+   A *partial dependency* happens when the key has two or more columns and some non-key column depends on just one of them. Example: in `Enroll(StudentID, CourseID, CourseName)` the key is (StudentID, CourseID), but `CourseID → CourseName`. CourseName depends on only half of the key, so it repeats for every student in that course. 2NF fixes this by moving `CourseID, CourseName` into a separate `Course` table.
+
+   Note: if the primary key has only **one** column, a partial dependency is impossible, so any 1NF table with a single-column key is already in 2NF.
+
+   **Why the other options are wrong**
+   - (b) Transitive dependency is removed by **3NF**, not 2NF.
+   - (c) Null values are not what normal forms deal with.
+   - (d) Normalization never removes primary keys; every table still needs one.
+
+   **Remember for the exam**
+
+   | Normal form | Condition / what it removes |
+   |---|---|
+   | 1NF | Atomic (single) values, no repeating groups |
+   | 2NF | 1NF + no partial dependency |
+   | 3NF | 2NF + no transitive dependency |
+   | BCNF | Every determinant is a superkey |
+   | 4NF | BCNF + no multivalued dependency |
+   | 5NF | 4NF + no join dependency |
+
+36. **Third Normal Form (3NF) removes:** *[nipu bhai mcq clouditorg exam]*  
+   (a) Transitive dependency  
+   (b) Partial dependency  
+   (c) Primary keys  
+   (d) Multivalued attributes
+
+   answer: a — Transitive dependency  
+   explanation: **Correct answer: (a) Transitive dependency.** A table is in 3NF when it is in 2NF and no non-prime attribute depends on the key *through* another non-prime attribute.
+
+   A *transitive dependency* is a chain: Key → X and X → Y, where X is not a key. Then Y depends on the key only indirectly. Example: `Student(Roll, Dept, DeptHead)` with `Roll → Dept` and `Dept → DeptHead`. DeptHead is repeated for every student of the same department. 3NF splits it into `Student(Roll, Dept)` and `Department(Dept, DeptHead)`.
+
+   Formal test: for every non-trivial FD X → Y, either X is a superkey **or** Y is a *prime attribute* (part of some candidate key).
+
+   **Why the other options are wrong**
+   - (b) Partial dependency is removed by **2NF**.
+   - (c) Primary keys are never removed; they are needed in every table.
+   - (d) Multivalued attributes are removed by **1NF** (atomic values); multivalued *dependencies* are removed by **4NF**.
+
+   **Remember for the exam**
+   - 1NF → atomic values.
+   - 2NF → no partial dependency (non-prime depends on whole key).
+   - 3NF → no transitive dependency (non-prime depends only on the key).
+   - Easy rhyme: "the key, the whole key, and nothing but the key."
+   - BCNF → every determinant must be a superkey (stricter than 3NF).
+   - 3NF decomposition is always lossless **and** dependency preserving.
+
+37. **R(A,B,C) has the FDs AB→C and C→B. The highest normal form of R is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) 3NF  
+   (b) 1NF  
+   (c) BCNF  
+   (d) 2NF
+
+   answer: a — 3NF  
+   explanation: **Correct answer: (a) 3NF.** Every attribute of R is part of some candidate key, so 3NF holds; but in C → B the left side C is not a superkey, so BCNF fails.
+
+   **Step 1: Find the candidate keys.**
+   - AB⁺ = {A, B, C} (using AB → C). So **AB** is a key.
+   - AC⁺ = {A, C, B} (using C → B). So **AC** is a key.
+   - A alone, B alone or C alone cannot reach all attributes, so both keys are minimal.
+
+   **Step 2: Find prime attributes.** A *prime attribute* is one that belongs to some candidate key. Here A, B and C are all prime.
+
+   **Step 3: Check each normal form.**
+   - 2NF: needs no non-prime attribute partially dependent on a key. There are no non-prime attributes, so 2NF holds.
+   - 3NF: for each FD X → Y, X must be a superkey **or** Y must be prime. AB → C: AB is a superkey. C → B: B is prime. So 3NF holds.
+   - BCNF: for each FD X → Y, X must be a superkey. C → B fails, because C is not a superkey.
+
+   So the highest normal form is **3NF**.
+
+   **Why the other options are wrong**
+   - (b) 1NF and (d) 2NF are true, but they are not the *highest*.
+   - (c) BCNF fails because of C → B.
+
+   **Remember for the exam**
+   - If **all attributes are prime**, the relation is at least in 3NF.
+   - If **every candidate key is a single attribute**, a 3NF relation is also in 2NF automatically (no partial dependency possible).
+   - If a relation has only **two attributes**, it is always in BCNF.
+   - This pattern (AB → C, C → B) is the classic "3NF but not BCNF" case: any BCNF decomposition of it loses the dependency AB → C.
+
+38. **Which is a bottom-up approach to database design that design by examining the relationship between attributes:** *[nipu bhai mcq 742]*  
+   (a) Functional dependency  
+   (b) Database modeling  
+   (c) Normalization  
+   (d) Decomposition
+
+   answer: c — Normalization  
+   explanation: **Correct answer: (c) Normalization.** Normalization is the bottom-up design technique: it starts from individual attributes and the functional dependencies between them, and builds well-formed tables from there.
+
+   There are two broad ways to design a database:
+   - **Top-down** — start with big things (entities and relationships) and refine them. This is *ER modeling*.
+   - **Bottom-up** — start with small things (attributes) and examine how they depend on each other. This is *normalization*.
+
+   Normalization looks at *functional dependencies* (X → Y: the value of X decides the value of Y). Using them, it groups attributes that truly belong together and splits apart those that cause redundancy, step by step through 1NF, 2NF, 3NF and BCNF.
+
+   **Why the other options are wrong**
+   - (a) A functional dependency is the *tool* normalization uses, not the design approach itself.
+   - (b) Database (ER) modeling is a **top-down** approach.
+   - (d) Decomposition is one *step* inside normalization (splitting a table), not the whole approach.
+
+   **Remember for the exam**
+   - Top-down design = ER model / conceptual modeling.
+   - Bottom-up design = normalization (also called *design by synthesis*).
+   - In practice, designers use ER modeling first and then normalization to check and refine the tables.
+   - Normalization was proposed by E. F. Codd; 1NF in 1970, 2NF and 3NF in 1971, BCNF in 1974.
+
+39. **Which approach starts by analyzing functional dependencies among attributes and then decomposes relations into smaller relations?** *[nipu bhai mcq 743]*  
+   (a) ER Modeling  
+   (b) Normalization  
+   (c) Query Processing  
+   (d) Indexing
+
+   answer: b — Normalization  
+   explanation: **Correct answer: (b) Normalization.** Normalization studies the functional dependencies among attributes and then decomposes (splits) a relation into smaller relations that have less redundancy.
+
+   How normalization works:
+   - **Step 1:** List the attributes and the *functional dependencies* (FDs) among them. An FD X → Y means X decides Y.
+   - **Step 2:** Find the candidate keys.
+   - **Step 3:** Check the table against 1NF, 2NF, 3NF and BCNF.
+   - **Step 4:** If a rule is broken, *decompose* the table into smaller ones so that each FD's left side becomes a key of its own table.
+
+   Each split must be **lossless** — joining the pieces back must give the original data with no fake (spurious) rows.
+
+   **Why the other options are wrong**
+   - (a) ER modeling starts with entities and relationships (top-down), not with FDs.
+   - (c) Query processing is about turning SQL into an efficient execution plan.
+   - (d) Indexing builds extra structures (like B+ trees) to speed up searches; it does not change table design.
+
+   **Remember for the exam**
+   - Normalization = bottom-up design; ER modeling = top-down design.
+   - Two properties of a good decomposition: **lossless join** and **dependency preservation**.
+   - Lossless test for splitting R into R1 and R2: the common attributes (R1 ∩ R2) must be a key of R1 or of R2.
+   - 3NF can always keep both properties; BCNF guarantees lossless but not always dependency preservation.
+
+40. **Which forms are based on the concept of functional dependency:** *[nipu bhai mcq 743]*  
+   (a) 1NF  
+   (b) 2NF  
+   (c) 3NF  
+   (d) 4NF
+
+   answer: c — 3NF  
+   explanation: **Correct answer: (c) 3NF.** 3NF is defined directly in terms of functional dependencies: no non-prime attribute may depend on the key transitively, through another non-key attribute.
+
+   A *functional dependency* (FD) X → Y means the value of X decides the value of Y. 3NF says: for every non-trivial FD X → Y, either X is a *superkey* (identifies each row) or Y is a *prime attribute* (part of some candidate key). This rule only makes sense in the language of FDs, so 3NF is the textbook example of an FD-based normal form.
+
+   Small note on the wording: 2NF (no partial dependency) and BCNF are also based on FDs. The usual answer key for this MCQ still marks 3NF, so pick 3NF in the exam.
+
+   **Why the other options are wrong**
+   - (a) 1NF is about *atomic values* (no lists or repeating groups in a cell); it uses no dependencies.
+   - (b) 2NF uses FDs too, but the standard key for this question is 3NF.
+   - (d) 4NF is based on *multivalued dependencies* (MVDs), not FDs.
+
+   **Remember for the exam**
+
+   | Normal form | Based on |
+   |---|---|
+   | 1NF | Atomic values (no dependency concept) |
+   | 2NF | FDs — no partial dependency |
+   | 3NF | FDs — no transitive dependency |
+   | BCNF | FDs — every determinant is a superkey |
+   | 4NF | Multivalued dependencies |
+   | 5NF (PJNF) | Join dependencies |
+
+   - Example FD: in `STUDENT(Roll, Name, Dept, DeptHead)`, `Dept → DeptHead` means each department has exactly one head.
+
+41. **Consider relation: STUDENT(Roll, Name, Dept, DeptHead) Suppose: Dept → DeptHead What does this functional dependency mean?** *[nipu bhai mcq 743]*  
+   (a) Roll determines DeptHead  
+   (b) DeptHead determines Dept  
+   (c) Dept determines DeptHead  
+   (d) Name determines Dept  
+
+   answer: c — Dept determines DeptHead  
+   explanation: **Correct answer: (c) Dept determines DeptHead.** The arrow X → Y is read "X determines Y", so Dept → DeptHead means each department has exactly one department head.
+
+   A **functional dependency (FD)** X → Y says: if two rows have the same value of X, they must also have the same value of Y. The left side X is called the **determinant**, and the right side Y is called the **dependent**. For example:
+
+   | Roll | Name | Dept | DeptHead |
+   |---|---|---|---|
+   | 1 | Rahim | CSE | Dr. Karim |
+   | 2 | Karim | CSE | Dr. Karim |
+   | 3 | Sumi | EEE | Dr. Hasan |
+
+   Both CSE rows show the same head. If one CSE row showed a different head, the FD Dept → DeptHead would be broken.
+
+   **Why the other options are wrong:**
+   - (a) Roll determines DeptHead — this can be *derived* (Roll → Dept and Dept → DeptHead give Roll → DeptHead), but it is not what the given FD says.
+   - (b) DeptHead determines Dept — this reverses the arrow. An FD works in one direction only; X → Y does not mean Y → X.
+   - (d) Name determines Dept — not given, and not safe: two students can have the same name but study in different departments.
+
+   **Remember for the exam:**
+   - **Trivial FD**: Y is part of X, e.g. {Roll, Name} → Name.
+   - **Transitive dependency**: X → Y and Y → Z give X → Z. Here Roll → Dept → DeptHead is transitive.
+   - A transitive dependency of a non-key attribute on the key breaks **3NF**. Fix it by splitting: STUDENT(Roll, Name, Dept) and DEPARTMENT(Dept, DeptHead).
+   - **Armstrong's axioms**: reflexivity, augmentation, transitivity.
+
 ## Model Test: BB AD (ICT) Exam Two — Database Management (40)
 
 1. **What is the primary function of a Database Management System (DBMS)?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [nipu bhai mcq 368], [nipu bhai mcq clouditorg exam]*  
@@ -4532,1136 +5733,6 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
    - In standard SQL / SQL Server, the binary types are `BINARY`, `VARBINARY` and `BLOB`.
    - New designs should use **BLOB** instead of LONG RAW.
-
-## Normalization (40)
-
-1. **Which normal form is considered adequate for relational database design?** *[nipu bhai mcq 340]*  
-   (a) 2 NF  
-   (b) 3 NF  
-   (c) 4NF  
-   (d) BCNF
-
-   answer: b — 3 NF  
-   explanation: **Correct answer: (b) 3 NF.** Third Normal Form is considered adequate for normal relational database design, because it removes most redundancy and anomalies while always allowing a lossless, dependency-preserving decomposition.
-
-   **Why it is right**
-
-   Each higher normal form is stricter than the one before, as the nested circles show. 3NF removes partial and transitive dependencies, which cause most insert, update and delete anomalies. A very useful property is that **any** relation can be broken into 3NF tables that are both *lossless* (joining them gives back the original data) and *dependency preserving* (every functional dependency can still be checked inside a single table). BCNF is stricter, but a BCNF decomposition may lose some dependencies. 4NF and 5NF deal with rare multivalued and join dependencies. So most practical designs stop at 3NF.
-
-   ![Nested circles showing 1NF containing 2NF, then 3NF, BCNF, 4NF and 5NF at the centre](images/database-normal-forms-venn-diagram.webp)
-   *Figure: Each normal form is a subset of the one outside it. Source: GeeksforGeeks.*
-
-   **Why the other options are wrong**
-
-   - **(a) 2 NF:** still allows transitive dependency, so anomalies remain.
-   - **(c) 4NF:** handles multivalued dependency; stricter than needed for normal design and may not preserve all FDs.
-   - **(d) BCNF:** stricter than 3NF; dependency preservation is not always possible.
-
-   **Remember for the exam**
-
-   - Lossless + dependency-preserving decomposition is always possible up to **3NF**.
-   - Lossless decomposition is always possible up to **BCNF**, but dependency preservation is not guaranteed.
-   - Every BCNF relation is in 3NF; not every 3NF relation is in BCNF.
-   - A relation with only two attributes is always in BCNF.
-
-2. **By normalizing relations or sets of relations, one minimizes ____.** *[nipu bhai mcq 340]*  
-   (a) Data  
-   (b) Fields  
-   (c) Redundancy  
-   (d) Database
-
-   answer: c — Redundancy  
-   explanation: **Correct answer: (c) Redundancy.** Normalization splits relations into well-designed smaller relations so that the same fact is not stored many times; that is, it minimizes *redundancy*.
-
-   **Why it is right**
-
-   *Redundancy* means storing the same data in more than one place. For example, if a department's name and head are repeated in every employee row, the same information is copied again and again. This wastes space and causes *anomalies*:
-
-   - **Insertion anomaly:** cannot add a new department until an employee joins it.
-   - **Update anomaly:** changing the head means editing many rows; missing one leaves the data inconsistent.
-   - **Deletion anomaly:** deleting the last employee also deletes the department's details.
-
-   Normalization uses functional dependencies to split the table (e.g. into `Employee` and `Department`), so each fact is stored once.
-
-   **Why the other options are wrong**
-
-   - **(a) Data:** normalization keeps all the data; nothing useful is lost.
-   - **(b) Fields:** the total number of fields may even grow, since key columns are repeated across tables to link them.
-   - **(d) Database:** normalization does not shrink or remove the database itself.
-
-   **Remember for the exam**
-
-   - Goal of normalization: reduce redundancy and remove insertion, update and deletion anomalies.
-   - Normalization was introduced by **E. F. Codd**.
-   - *Denormalization* adds controlled redundancy back to make reads faster.
-   - A good decomposition must be **lossless join**; ideally also **dependency preserving**.
-
-3. **When a relation is in 2NF and there is ____, it is in 3NF.** *[nipu bhai mcq 340]*  
-   (a) Transitive Dependency  
-   (b) No Transition Dependency  
-   (c) Relational Dependency  
-   (d) No Relational Dependency
-
-   answer: b — No Transition Dependency  
-   explanation: **Correct answer: (b) No Transition Dependency.** A relation is in 3NF when it is already in 2NF and has no *transitive dependency* ("transition dependency" in the option is a misspelling of this).
-
-   A *functional dependency* (FD) X → Y means: if you know X, you know exactly one value of Y. A *transitive dependency* is a chain like `StudentID → DeptID → DeptName`. Here DeptName depends on the key only *through* another non-key column, DeptID. This causes repeated data: the department name is stored again for every student of that department. 3NF removes such chains by moving `DeptID, DeptName` into a separate table.
-
-   Why the other options are wrong:
-
-   - **(a) Transitive Dependency** — this is exactly what 3NF forbids, so having it keeps the table out of 3NF.
-   - **(c) Relational Dependency** — not a standard term in normalization.
-   - **(d) No Relational Dependency** — also not a standard term; it does not define any normal form.
-
-   **Remember for the exam**
-
-   - 1NF removes multi-valued (non-atomic) cells.
-   - 2NF = 1NF + no *partial* dependency.
-   - 3NF = 2NF + no *transitive* dependency.
-   - BCNF = for every FD X → Y, X must be a superkey.
-   - Formal 3NF test: for every non-trivial FD X → A, either X is a superkey or A is a prime attribute (part of some candidate key).
-
-4. **What is TRUE about the First Normal Form (1NF)?** *[nipu bhai mcq 340]*  
-   (a) If a relation contains an atomic value, it will be 1NF.  
-   (b) A table attribute cannot contain more than one value, according to this rule.  
-   (c) A single-valued attribute can only be stored in it.  
-   (d) All of the above
-
-   answer: d — All of the above  
-   explanation: **Correct answer: (d) All of the above.** All three statements describe the same rule of First Normal Form: every cell of the table must hold one single, indivisible value.
-
-   An *atomic value* is a value that cannot be split further in the table's meaning — for example, one phone number, not "0171..., 0181..." in the same cell. A relation is in 1NF when every attribute (column) holds only such single values and there are no repeating groups. If a student has two phone numbers, 1NF says store them in two rows (or a separate table), not in one cell.
-
-   Why each statement is true:
-
-   - **(a)** A relation whose attributes hold only atomic values is, by definition, in 1NF.
-   - **(b)** "An attribute cannot contain more than one value" is the same rule said the other way round.
-   - **(c)** "Only single-valued attributes can be stored" is again the same rule.
-
-   Since (a), (b) and (c) are all correct, (d) is the answer.
-
-   **Remember for the exam**
-
-   - 1NF is the base of all other normal forms: a table must be in 1NF before it can be in 2NF, 3NF or BCNF.
-   - 1NF problems: multi-valued attributes, composite attributes stored as one string, repeating groups (Phone1, Phone2, Phone3 columns).
-   - A table in 1NF can still have partial and transitive dependencies — those are fixed by 2NF and 3NF.
-   - Every relation in the pure relational model is in 1NF by definition.
-
-5. **What is TRUE about the Second Normal Form (2NF)?** *[nipu bhai mcq 340]*  
-   (a) Relational must belong to 1NF in the 2NF.  
-   (b) All attributes other than the primary key are fully functional in the second normal form  
-   (c) Both A and B  
-   (d) None of the above
-
-   answer: c — Both A and B  
-   explanation: **Correct answer: (c) Both A and B.** 2NF has two conditions: the relation must already be in 1NF, and every non-key attribute must be *fully* functionally dependent on the primary key.
-
-   *Full functional dependency* means a non-key column depends on the **whole** key, not on just a part of it. This only matters when the key is *composite* (made of two or more columns). Example: in `Enroll(StudentID, CourseID, CourseName)`, the key is (StudentID, CourseID), but `CourseName` depends on `CourseID` alone. That is a *partial dependency*, so the table is not in 2NF. The fix is to move `CourseID, CourseName` into its own `Course` table.
-
-   Why the other options are wrong:
-
-   - **(a) alone** and **(b) alone** each state only half of the definition; both conditions are needed together.
-   - **(d) None of the above** — wrong, because both statements are true.
-
-   **Remember for the exam**
-
-   - Partial dependency = non-prime attribute depends on a *proper part* of a candidate key.
-   - If every candidate key has a single column, a 1NF table is automatically in 2NF.
-   - A *prime attribute* is a column that is part of some candidate key; a *non-prime attribute* is not part of any candidate key.
-   - 2NF does not remove transitive dependency — that is the job of 3NF.
-
-6. **What is TRUE about the Third Normal Form (3NF)?** *[nipu bhai mcq 340]*  
-   (a) When a relation is in 2NF and does not contain transitive partial dependencies, it will be in 3NF.  
-   (b) Data duplication is reduced by using 3NF.  
-   (c) It helps maintain the integrity of the data.  
-   (d) All of the above
-
-   answer: d — All of the above  
-   explanation: **Correct answer: (d) All of the above.** 3NF means the relation is in 2NF and has no transitive dependency; because of this it stores less duplicate data and keeps data consistent.
-
-   A *transitive dependency* is when a non-key column depends on another non-key column, e.g. `EmpID → DeptID → DeptName`. In such a table the department name is repeated for every employee of that department. If the name changes, many rows must be changed, and a missed row makes the data inconsistent (an *update anomaly*). 3NF splits the table so each fact is stored once.
-
-   Why each statement is true:
-
-   - **(a)** This is the definition of 3NF (2NF + no transitive dependency). The phrase "transitive partial dependencies" is loose wording, but the intended meaning is correct.
-   - **(b)** Removing transitive dependencies removes repeated data, so duplication is reduced.
-   - **(c)** With each fact stored in one place, update, insert and delete anomalies drop, so *data integrity* (correctness and consistency of data) is better kept.
-
-   **Remember for the exam**
-
-   - 3NF formal rule: for every non-trivial FD X → A, X is a superkey **or** A is a prime attribute.
-   - BCNF drops the "or A is prime" part, so BCNF is stricter than 3NF.
-   - A 3NF decomposition that is both lossless and dependency preserving always exists; for BCNF it may not.
-   - Most practical database designs stop at 3NF or BCNF.
-
-7. **If every non key attribute is functionally dependent on the primary key, then the relation will be in** *[nipu bhai mcq 341]*  
-   (a) First normal form  
-   (b) Second normal form.  
-   (c) Third normal form  
-   (d) Fourth normal form
-
-   answer: b — Second normal form.  
-   explanation: **Correct answer: (b) Second normal form.** The statement says every non-key attribute depends (fully) on the primary key. That is exactly the 2NF condition — no partial dependency. It says nothing about transitive dependency, so 3NF is not guaranteed.
-
-   Think of it this way. 2NF only asks: "Does every non-key column depend on the **whole** key?" 3NF asks one more thing: "Does any non-key column depend on **another non-key** column?" The question only answers the first.
-
-   Example: `R(A, B, C)` with key A and FDs `A → B`, `B → C`.
-
-   - Every non-key attribute (B and C) depends on the key A — B directly, C through B. So the given condition holds.
-   - There is no partial dependency (the key has one column), so R **is** in 2NF.
-   - But `B → C` is a non-key → non-key dependency, a transitive dependency, so R is **not** in 3NF.
-
-   So the condition guarantees 2NF, not 3NF.
-
-   Why the other options are wrong:
-
-   - **(a) First normal form** — true but not the best answer; the condition gives more than 1NF.
-   - **(c) Third normal form** — would also need "no transitive dependency", which the statement does not promise.
-   - **(d) Fourth normal form** — needs BCNF plus no multivalued dependency; far beyond the given condition.
-
-   **Remember for the exam**
-
-   - "Fully functionally dependent on the primary key" → **2NF**.
-   - "Depends on the key, the whole key, and nothing but the key" → **3NF**.
-   - "Every determinant is a candidate key" → **BCNF**.
-   - "No multivalued dependency" → **4NF**; "no join dependency" → **5NF**.
-
-8. **Given the functional dependencies: X → W, X → Y, Y → Z and Z → PQ. Which of the following does not hold good?** *[nipu bhai mcq 341]*  
-   (a) X→ Z  
-   (b) W → Z  
-   (c) X → WY  
-   (d) None of these
-
-   answer: b — W → Z  
-   explanation: **Correct answer: (b) W → Z.** Nothing in the given FDs starts from W, so W cannot determine Z. Both X → Z and X → WY can be derived, so they hold.
-
-   To check whether an FD P → Q holds, find the *attribute closure* P⁺ — the set of all attributes that P can determine using the given FDs — and see if Q is inside it.
-
-   Given: `X → W`, `X → Y`, `Y → Z`, `Z → PQ`.
-
-   - Step 1: X⁺ starts as {X}.
-   - Step 2: X → W and X → Y give {X, W, Y}.
-   - Step 3: Y → Z gives {X, W, Y, Z}.
-   - Step 4: Z → PQ gives X⁺ = {X, W, Y, Z, P, Q}.
-   - Step 5: W⁺ = {W} only, because no FD has W on its left side.
-
-   Why each option is right or wrong:
-
-   - **(a) X → Z** holds — Z is in X⁺ (by transitivity: X → Y and Y → Z).
-   - **(b) W → Z** does **not** hold — Z is not in W⁺ = {W}.
-   - **(c) X → WY** holds — by the union rule, X → W and X → Y give X → WY.
-   - **(d) None of these** — wrong, because (b) does not hold.
-
-   **Remember for the exam — Armstrong's axioms**
-
-   | Rule | Statement |
-   |---|---|
-   | Reflexivity | If Y ⊆ X, then X → Y |
-   | Augmentation | If X → Y, then XZ → YZ |
-   | Transitivity | If X → Y and Y → Z, then X → Z |
-   | Union (derived) | If X → Y and X → Z, then X → YZ |
-   | Decomposition (derived) | If X → YZ, then X → Y and X → Z |
-   | Pseudo-transitivity (derived) | If X → Y and WY → Z, then WX → Z |
-
-9. **For a database relation A(a, b, c, d) where the domains of a, b, c and d include only atomic values, only the following functional dependencies and those that can be inferred from them hold. a → c, b → d. The relation is in** *[nipu bhai mcq 341]*  
-   (a) First normal form but not in second normal form  
-   (b) Second normal form but not in third normal form  
-   (c) Third normal form.  
-   (d) None of the above
-
-   answer: a — First normal form but not in second normal form  
-   explanation: **Correct answer: (a) First normal form but not in second normal form.** The only candidate key is `ab`, and both `a → c` and `b → d` are partial dependencies, so 2NF fails. All values are atomic, so 1NF holds.
-
-   Step 1 — find the key. a and b never appear on the right side of any FD, so every key must contain both. (ab)⁺ = {a, b} + c (from a → c) + d (from b → d) = {a, b, c, d}. So `ab` is the only candidate key.
-
-   Step 2 — check 1NF. The question says all domains hold only atomic values, so R is in 1NF.
-
-   Step 3 — check 2NF. The non-prime attributes are c and d. `c` depends only on `a`, which is a part of the key; `d` depends only on `b`, also a part of the key. These are *partial dependencies*, so R is **not** in 2NF.
-
-   Why the other options are wrong:
-
-   - **(b) 2NF but not 3NF** — R is not even in 2NF.
-   - **(c) 3NF** — impossible, because 3NF needs 2NF first.
-   - **(d) None of the above** — wrong, because (a) is exactly right.
-
-   **Remember for the exam**
-
-   - Quick key trick: an attribute that never appears on the right side of any FD must be in **every** candidate key.
-   - Partial dependency appears only when the candidate key is composite.
-   - Fix: decompose into `R1(a, c)`, `R2(b, d)`, `R3(a, b)` — every table is now in BCNF.
-   - This question is from GATE CS 1997.
-
-10. **Third normal form is inadequate in situations where the relation** *[nipu bhai mcq 341]*  
-   (a) Has multiple candidate keys  
-   (b) Has candidate keys that are composite  
-   (c) Has overlapped candidate keys  
-   (d) All of the above
-
-   answer: d — All of the above  
-   explanation: **Correct answer: (d) All of the above.** 3NF is not enough when a relation has more than one candidate key, the keys are composite, and the keys overlap (share a column). This gap is why BCNF was introduced.
-
-   A *candidate key* is a minimal set of columns that identifies each row uniquely. 3NF allows an FD X → A where X is not a superkey, as long as A is a *prime attribute* (part of some candidate key). When several composite keys overlap, such FDs can still cause repeated data and anomalies, yet 3NF does not catch them. BCNF closes the gap by requiring the left side of every non-trivial FD to be a superkey.
-
-   Example: `Teach(Student, Subject, Teacher)` with `Teacher → Subject` and `(Student, Subject) → Teacher`. Keys are (Student, Subject) and (Student, Teacher) — multiple, composite and overlapping. The table is in 3NF (Subject is prime) but not in BCNF (Teacher is not a superkey).
-
-   Why picking one option alone is not enough:
-
-   - **(a), (b), (c)** each name one part of the same situation; textbooks (Korth, Navathe) list all three together, so (d) is the answer.
-
-   **Remember for the exam**
-
-   - If a relation has only one candidate key, 3NF and BCNF are the same.
-   - BCNF is also called "3.5NF".
-   - Every BCNF relation is in 3NF, but not every 3NF relation is in BCNF.
-   - BCNF decomposition is always lossless but may not preserve all dependencies.
-
-11. **If a relation scheme is in BCNF, then it is also in** *[nipu bhai mcq 342]*  
-   (a) First normal form  
-   (b) Second normal form  
-   (c) Third normal form  
-   (d) All of the above
-
-   answer: d — All of the above  
-   explanation: **Correct answer: (d) All of the above.** Normal forms are nested: each higher form includes all the rules of the lower ones. So a BCNF relation is automatically in 3NF, 2NF and 1NF.
-
-   Each normal form is defined as "the previous form + one more rule". 2NF = 1NF + no partial dependency. 3NF = 2NF + no transitive dependency. BCNF = for every non-trivial FD X → Y, X is a superkey — and this rule is stronger than the 3NF rule, so it also removes partial and transitive dependencies. Because BCNF is more restrictive, any relation that passes BCNF also passes every weaker test.
-
-   ![Venn diagram of nested normal forms: 1NF contains 2NF, which contains 3NF, then BCNF, 4NF and 5NF at the centre](images/database-normal-forms-venn-diagram.webp)
-   *Figure: Normal forms are nested — every inner form is also in all outer forms. Source: GeeksforGeeks.*
-
-   Why picking only one option is incomplete:
-
-   - **(a) 1NF**, **(b) 2NF**, **(c) 3NF** — each is true, but each alone leaves out the other two. (d) covers all.
-
-   **Remember for the exam**
-
-   - Order from weakest to strongest: 1NF → 2NF → 3NF → BCNF → 4NF → 5NF → 6NF (DKNF is also defined as an ideal form).
-   - The reverse is not true: a 3NF relation need not be in BCNF.
-   - A relation with only two attributes is always in BCNF.
-   - 4NF deals with multivalued dependency; 5NF (also called PJNF) deals with join dependency.
-
-12. **For relation R(A, B, C, D, E, F) the set of FD's are [A → BC, B → CD, C → DE, D → EF, E → FA] What is the candidate key for R?** *[nipu bhai mcq 342]*  
-   (a) A  
-   (b) C  
-   (c) D  
-   (d) F
-
-   answer: a — A  
-   explanation: **Correct answer: (a) A** (as the book expects). A⁺ contains every attribute, so A is a candidate key. Note: C and D are candidate keys as well, so options (b) and (c) are also correct — the question is badly framed. Only F is definitely not a key.
-
-   To test a candidate key, compute its *closure* (everything it determines). If the closure is all of R and the set is minimal (a single attribute is always minimal), it is a candidate key.
-
-   FDs: `A → BC`, `B → CD`, `C → DE`, `D → EF`, `E → FA`.
-
-   - A⁺: A → B, C; B → D; C → E; D → F. So A⁺ = {A, B, C, D, E, F}. **Key.**
-   - C⁺: C → D, E; D → F; E → A; A → B. So C⁺ = all. **Key.**
-   - D⁺: D → E, F; E → A; A → B, C. So D⁺ = all. **Key.**
-   - F⁺: no FD starts with F, so F⁺ = {F}. **Not a key.**
-   - In fact B⁺ and E⁺ are also all of R, so A, B, C, D and E are all candidate keys.
-
-   Why the options stand as they do:
-
-   - **(a) A** — a candidate key; the book's intended answer.
-   - **(b) C** and **(c) D** — also candidate keys, so the question has more than one correct option.
-   - **(d) F** — wrong; F determines nothing else.
-
-   **Remember for the exam**
-
-   - *Super key*: any set whose closure is all attributes. *Candidate key*: a minimal super key. *Primary key*: the one candidate key chosen by the designer.
-   - When FDs form a cycle (A → … → E → A), every attribute in the cycle tends to be a key.
-   - An attribute that never appears on any right-hand side must be in every key.
-
-13. **A set of FDs is given for a relation R(A, B, C, D, E, F, G): (A → B, BC → DE, AEF → G). What is the closure of {A, C}+ under this set?** *[nipu bhai mcq 342]*  
-   (a) A, B, C  
-   (b) A, B, C, D  
-   (c) A, B, C, D, E, F  
-   (d) A, B, C, D, E
-
-   answer: d — A, B, C, D, E  
-   explanation: **Correct answer: (d) A, B, C, D, E.** Starting from {A, C} and applying the FDs repeatedly adds B, then D and E. G cannot be added because F is never reached.
-
-   The *closure* {A, C}⁺ is the set of all attributes that A and C together can determine. Algorithm: start with the set itself, then keep applying any FD whose left side is fully inside the set, until nothing new is added.
-
-   FDs: `A → B`, `BC → DE`, `AEF → G`.
-
-   - Step 1: start with {A, C}.
-   - Step 2: A → B is usable (A is in the set). Set = {A, B, C}.
-   - Step 3: BC → DE is usable (B and C are in the set). Set = {A, B, C, D, E}.
-   - Step 4: AEF → G needs F, but F is not in the set and no FD produces F. Stop.
-
-   So {A, C}⁺ = {A, B, C, D, E}.
-
-   Why the other options are wrong:
-
-   - **(a) A, B, C** — stops too early; BC → DE still applies.
-   - **(b) A, B, C, D** — misses E, which comes with D from BC → DE.
-   - **(c) A, B, C, D, E, F** — F is never derived; nothing determines F.
-
-   **Remember for the exam**
-
-   - If X⁺ contains all attributes, X is a super key.
-   - Closure is used to: test whether an FD holds (Y ⊆ X⁺?), find candidate keys, and check equivalence of two FD sets.
-   - Attributes that appear on no right side (here A, C, F) must be in every candidate key — so the key of this R must include A, C and F; (ACF)⁺ = all, so ACF is the candidate key.
-
-14. **Relation R has attributes A, B, C, D, E, F, G, H, I, J and satisfies FD's: ABD → E, C → J, AB → G, CI → I, B → F, G → HI. Find candidate key** *[nipu bhai mcq 343]*  
-   (a) A, B, C. I  
-   (b) A, B, C, D, G  
-   (c) A, B, C, D, E  
-   (d) A, B, C, D
-
-   answer: d — A, B, C, D  
-   explanation: **Correct answer: (d) A, B, C, D.** (ABCD)⁺ gives all ten attributes, and A, B, C and D are each required, so ABCD is the (only) candidate key.
-
-   FDs: `ABD → E`, `C → J`, `AB → G`, `CI → I`, `B → F`, `G → HI`.
-
-   Step 1 — find attributes that never appear on a right side: A, B, C, D. They cannot be derived, so every candidate key must contain all four.
-
-   Step 2 — compute (ABCD)⁺:
-
-   - Start {A, B, C, D}.
-   - ABD → E adds E; C → J adds J; AB → G adds G; B → F adds F.
-   - G → HI adds H and I.
-   - Result: {A, B, C, D, E, F, G, H, I, J} = all of R.
-
-   Step 3 — ABCD is minimal, because removing any of A, B, C, D leaves an attribute that nothing can produce. So it is a candidate key, and it is the only one.
-
-   Why the other options are wrong:
-
-   - **(a) A, B, C, I** — misses D, and D cannot be derived, so its closure never contains D.
-   - **(b) A, B, C, D, G** — a super key, but not minimal (G is already derived from AB).
-   - **(c) A, B, C, D, E** — also a super key with an extra attribute E (from ABD).
-
-   **Remember for the exam**
-
-   - Candidate key = minimal super key; adding any attribute to a candidate key gives a super key, not a candidate key.
-   - `CI → I` is a *trivial* FD (the right side is inside the left side), so it gives no new information.
-   - Non-prime attributes here (E, F, G, H, I, J) depend on parts of the key (e.g. B → F), so this relation is not even in 2NF.
-
-15. **Consider the relation R with four attributes A, B, C and D the functional dependencies {(A, B) → (C, D) and C → D}. Which of the following statements is/are correct?** *[nipu bhai mcq 343]*  
-   (a) C is key for relation R  
-   (b) R is in 3 NF  
-   (c) Functional dependency C → D violates 3 NF  
-   (d) R is in BCNF
-
-   answer: c — Functional dependency C → D violates 3 NF  
-   explanation: **Correct answer: (c) Functional dependency C → D violates 3NF.** The only candidate key is AB. In C → D, C is not a superkey and D is not a prime attribute, so the 3NF rule is broken.
-
-   Step 1 — key: A and B never appear on a right side, and (AB)⁺ = {A, B, C, D}. So AB is the only candidate key. Prime attributes: A, B. Non-prime: C, D.
-
-   Step 2 — 2NF: no non-prime attribute depends on only A or only B, so R is in 2NF.
-
-   Step 3 — 3NF test for C → D: for every non-trivial FD X → Y, either X must be a superkey or Y must be prime. Here C⁺ = {C, D}, so C is not a superkey, and D is not prime. Both conditions fail, so C → D violates 3NF. It is a *transitive dependency*: AB → C → D.
-
-   Why the other options are wrong:
-
-   - **(a) C is key** — wrong; C⁺ = {C, D} does not include A and B.
-   - **(b) R is in 3NF** — wrong; C → D breaks 3NF.
-   - **(d) R is in BCNF** — wrong; BCNF is stricter than 3NF, and R is not even in 3NF.
-
-   **Remember for the exam**
-
-   - Fix: decompose into `R1(A, B, C)` and `R2(C, D)`. Both are in BCNF, and the join on C is lossless because C is the key of R2.
-   - A non-key → non-key FD is the typical sign of a 3NF violation.
-   - A part-of-key → non-key FD is the typical sign of a 2NF violation.
-
-16. **Consider a relation schema R= (A, B, C, D, E, F, G, H, I) on which the following functional dependency hold (ABD → E, AB → G, B → F, C → J, CJ → I. G → H) then what are the candidate keys of R?** *[nipu bhai mcq 343]*  
-   (a) A, B, C, D  
-   (b) A, B, G, F  
-   (c) A, B, C, I  
-   (d) A, B, C
-
-   answer: a — A, B, C, D  
-   explanation: **Correct answer: (a) A, B, C, D.** A, B, C and D never appear on the right side of any FD, so every key must contain them, and (ABCD)⁺ covers every attribute of R.
-
-   Note: the FDs mention J, but J is not listed in R. Whether J is counted or not, the answer is the same: C → J and CJ → I together give C → I.
-
-   FDs: `ABD → E`, `AB → G`, `B → F`, `C → J`, `CJ → I`, `G → H`.
-
-   Compute (ABCD)⁺:
-
-   - Start {A, B, C, D}.
-   - ABD → E adds E; AB → G adds G; B → F adds F.
-   - C → J adds J; then CJ → I adds I.
-   - G → H adds H.
-   - Result: {A, B, C, D, E, F, G, H, I} (+ J) = every attribute of R.
-
-   ABCD is minimal, because none of A, B, C, D can be produced by any FD.
-
-   Why the other options are wrong:
-
-   - **(b) A, B, G, F** — misses C and D, which nothing can derive.
-   - **(c) A, B, C, I** — misses D, so D (and E) are never reached.
-   - **(d) A, B, C** — misses D as well.
-
-   **Remember for the exam**
-
-   - First list the attributes that appear on **no** right-hand side; they form the core of every candidate key.
-   - If the core's closure already covers all attributes, the core is the **only** candidate key.
-   - This is the same pattern as GATE-style "find the candidate key" questions: always check minimality after finding a super key.
-
-17. **Which statement is not true for functional dependency?** *[nipu bhai mcq 369]*  
-   (a) A functional dependency is denoted as X→Y  
-   (b) foundation of database normalization  
-   (c) describes a relationship between two sets  
-   (d) a many-to-many relationship is a functional dependency
-
-   answer: d — a many-to-many relationship is a functional dependency  
-   explanation: **Correct answer: (d) a many-to-many relationship is a functional dependency.** This is false. In an FD X → Y, each value of X maps to exactly **one** value of Y. A many-to-many relationship lets one value map to many values, so it cannot be an FD.
-
-   A *functional dependency* (FD) is a constraint between two sets of attributes in a relation. X → Y means: whenever two rows have the same X value, they must also have the same Y value. X is called the *determinant* and Y the *dependent*. Example: `RollNo → Name` — one roll number always gives one name. But `Student ↔ Course` is many-to-many: one student takes many courses, so `Student → Course` does not hold.
-
-   Why the other statements are true:
-
-   - **(a)** X → Y is the standard notation of an FD.
-   - **(b)** FDs are the foundation of normalization; 2NF, 3NF and BCNF are all defined using FDs.
-   - **(c)** An FD describes a relationship between two sets of attributes (X and Y).
-
-   **Remember for the exam**
-
-   - *Trivial FD*: Y ⊆ X (e.g. AB → A). *Non-trivial FD*: Y is not a subset of X.
-   - *Fully functional dependency*: Y depends on the whole X, not on any proper subset.
-   - *Multivalued dependency* X →→ Y: one X value gives a **set** of Y values; it is the basis of 4NF.
-   - FD rules (Armstrong's axioms): reflexivity, augmentation, transitivity.
-
-18. **Tables in second normal form (2NF):** *[nipu bhai mcq 370]*  
-   (a) Eliminate all hidden dependencies  
-   (b) Eliminate the possibility of a insertion anomalies  
-   (c) Have a composite key  
-   (d) Have all non key fields depend on the whole primary key
-
-   answer: d — Have all non key fields depend on the whole primary key  
-   explanation: **Correct answer: (d) Have all non key fields depend on the whole primary key.** That is the 2NF rule: no *partial dependency*, so no non-key field depends on only part of a composite key.
-
-   Example: `OrderLine(OrderID, ProductID, Qty, ProductName)` with key (OrderID, ProductID). `Qty` depends on both columns — fine. `ProductName` depends only on `ProductID` — a partial dependency. To reach 2NF, move `ProductName` into a `Product(ProductID, ProductName)` table. Now every non-key field in each table depends on the whole key.
-
-   Why the other options are wrong:
-
-   - **(a) Eliminate all hidden dependencies** — no; transitive dependencies can still remain in 2NF (removed only in 3NF), and multivalued ones remain until 4NF.
-   - **(b) Eliminate insertion anomalies** — no; a 2NF table with a transitive dependency still has insertion, update and deletion anomalies.
-   - **(c) Have a composite key** — not required. A table with a single-column key is in 2NF automatically once it is in 1NF.
-
-   **Remember for the exam**
-
-   - 2NF only matters for tables with a composite candidate key.
-   - *Insertion anomaly*: cannot add a fact without unrelated data. *Update anomaly*: the same fact must be changed in many rows. *Deletion anomaly*: deleting a row loses an unrelated fact.
-   - 3NF removes transitive dependency; BCNF requires every determinant to be a candidate key.
-
-19. **Functional Dependencies are the types of constraints that are based on** *[nipu bhai mcq 370], [nipu bhai mcq 743]*  
-   (a) Key  
-   (b) Key revisited  
-   (c) Superset key  
-   (d) None of the mentioned
-
-   answer: a — Key  
-   explanation: **Correct answer: (a) Key.** A functional dependency is a generalisation of the idea of a key. A key says "these columns decide the whole row"; an FD says "these columns decide some other columns".
-
-   If K is a key of relation R, then K → (all attributes of R). So a key constraint is just a special FD whose right side is the whole relation. FDs widen this idea: X → Y can hold even when X is not a key (for example `DeptID → DeptName` inside an Employee table). This is why textbooks such as Korth describe FDs as constraints based on, and extending, the notion of keys. This MCQ appears in Sanfoundry's DBMS set with answer "Key".
-
-   Why the other options are wrong:
-
-   - **(b) Key revisited** — not a database term; it is a distractor.
-   - **(c) Superset key** — not a standard term (the real term is *super key*); FDs are not defined from it.
-   - **(d) None of the mentioned** — wrong, because (a) is correct.
-
-   **Remember for the exam**
-
-   - *Super key*: any set of attributes that uniquely identifies a row.
-   - *Candidate key*: a minimal super key. *Primary key*: the chosen candidate key (no NULLs).
-   - X is a super key of R exactly when X → R (X⁺ = all attributes).
-   - FDs are used to find keys, test normal forms, and check lossless and dependency-preserving decompositions.
-
-20. **The primary purpose of normalizing a database is to:** *[nipu bhai mcq 370]*  
-   (a) Reduce the database size  
-   (b) Increase query speed  
-   (c) Reduce data redundancy and improve data integrity  
-   (d) Simplify security management
-
-   answer: c — Reduce data redundancy and improve data integrity  
-   explanation: **Correct answer: (c) Reduce data redundancy and improve data integrity.** Normalization splits data into well-structured tables so each fact is stored once. That removes duplicate data and keeps the data correct and consistent.
-
-   *Data redundancy* means the same fact stored in many places. *Data integrity* means the data stays accurate and consistent. When a customer's address is stored in every order row, changing it needs many updates, and missing one makes the data disagree with itself (an *anomaly*). Normalization stores the address once in a Customer table and links orders to it with a key.
-
-   Why the other options are wrong:
-
-   - **(a) Reduce the database size** — this can happen as a side effect, but it is not the main goal.
-   - **(b) Increase query speed** — often the opposite; more tables mean more joins, which can slow reads. (That is why *denormalization* exists.)
-   - **(d) Simplify security management** — security is handled by users, roles and privileges (GRANT/REVOKE), not by normalization.
-
-   **Remember for the exam**
-
-   - Normalization was introduced by **E. F. Codd** (1NF in 1970; 2NF and 3NF in 1971; BCNF with Boyce in 1974).
-   - It removes three anomalies: **insertion, update, deletion**.
-   - Normalization is done by **decomposition**, which must be **lossless** (no data lost on join) and ideally **dependency preserving**.
-   - Denormalization adds redundancy back on purpose to speed up reads.
-
-21. **A table is in 3NF if it is in 2NF and if it has no ___________** *[nipu bhai mcq 372]*  
-   (a) Functional Dependencies  
-   (b) Transitive Dependencies  
-   (c) Trivial Functional Dependency  
-   (d) Multivalued Dependencies
-
-   answer: b — Transitive Dependencies  
-   explanation: **Correct answer: (b) Transitive Dependencies.** A table is in 3NF when it is in 2NF and no non-key attribute depends on the key through another non-key attribute.
-
-   A *transitive dependency* is a chain A → B → C, where A is the key and B and C are non-key columns. Example: `Student(RollNo, HallID, HallName)` — `RollNo → HallID` and `HallID → HallName`, so HallName depends on RollNo only through HallID. The hall name repeats for every student of that hall. Splitting into `Student(RollNo, HallID)` and `Hall(HallID, HallName)` puts the table in 3NF.
-
-   Why the other options are wrong:
-
-   - **(a) Functional Dependencies** — every table with a key has FDs (the key determines every column), so 3NF cannot forbid them.
-   - **(c) Trivial Functional Dependency** — trivial FDs like AB → A always hold and cause no problem.
-   - **(d) Multivalued Dependencies** — these are removed in 4NF, not 3NF.
-
-   **Remember for the exam**
-
-   - Formal 3NF rule: for every non-trivial FD X → A, X is a superkey **or** A is a prime attribute.
-   - Codd's phrase: every non-key attribute must depend on "the key, the whole key, and nothing but the key".
-   - 2NF → no partial dependency; 3NF → no transitive dependency; BCNF → every determinant is a candidate key; 4NF → no multivalued dependency.
-
-22. **Which normal form is concerned with removing partial dependency between columns of a database table?** *[nipu bhai mcq 372]*  
-   (a) 1NF  
-   (b) 2NF  
-   (c) 3NF  
-   (d) BCNF
-
-   answer: b — 2NF  
-   explanation: **Correct answer: (b) 2NF.** Second Normal Form removes *partial dependency* — a non-key column that depends on only part of a composite key.
-
-   A partial dependency can only exist when the key has two or more columns. Example: in `Result(StudentID, SubjectCode, Marks, SubjectName)`, the key is (StudentID, SubjectCode). `SubjectName` depends on `SubjectCode` alone, which is half of the key. 2NF fixes it by moving `SubjectName` to a `Subject(SubjectCode, SubjectName)` table.
-
-   Why the other options are wrong:
-
-   - **(a) 1NF** — deals with atomic values and repeating groups, not dependencies between columns.
-   - **(c) 3NF** — removes *transitive* dependency (non-key → non-key).
-   - **(d) BCNF** — requires every determinant to be a superkey; it handles anomalies left after 3NF, such as overlapping candidate keys.
-
-   **Remember for the exam**
-
-   | Normal form | Condition (on top of the previous form) | Removes |
-   |---|---|---|
-   | 1NF | Every cell holds one atomic value | Repeating groups, multi-valued cells |
-   | 2NF | No non-key attribute depends on only part of a candidate key | Partial dependency |
-   | 3NF | No non-key attribute depends on another non-key attribute | Transitive dependency |
-   | BCNF | For every non-trivial FD X → Y, X is a superkey | Anomalies from overlapping candidate keys |
-   | 4NF | No non-trivial multivalued dependency | Multivalued dependency |
-   | 5NF | No non-trivial join dependency | Join dependency |
-
-23. **The ____________ normalization introduced by Chris Date, Hugh Darwen, and Nikos Lorentzos.** *[nipu bhai mcq 372]*  
-   (a) Third  
-   (b) Fourth  
-   (c) Fifth  
-   (d) Sixth
-
-   answer: d — Sixth  
-   explanation: **Correct answer: (d) Sixth.** Sixth Normal Form (6NF) was defined by C. J. Date, Hugh Darwen and Nikos Lorentzos in their book *Temporal Data and the Relational Model* (2003).
-
-   A relation is in 6NF when it cannot be split any further without losing information — every *join dependency* it has is trivial. In practice, a 6NF table holds a key plus at most one other attribute. The authors designed it for *temporal data* — data with time intervals, like "this employee had this salary from date X to date Y" — so that each fact can change over time on its own.
-
-   Why the other options are wrong:
-
-   - **(a) Third** — defined by E. F. Codd in 1971.
-   - **(b) Fourth** — defined by Ronald Fagin in 1977 (multivalued dependency).
-   - **(c) Fifth** — defined by Ronald Fagin in 1979 (join dependency, also called PJNF).
-
-   **Remember for the exam**
-
-   | Normal form | Introduced by | Year |
-   |---|---|---|
-   | 1NF | E. F. Codd | 1970 |
-   | 2NF, 3NF | E. F. Codd | 1971 |
-   | BCNF | Raymond Boyce and E. F. Codd | 1974 |
-   | 4NF | Ronald Fagin | 1977 |
-   | 5NF (PJNF) | Ronald Fagin | 1979 |
-   | DKNF | Ronald Fagin | 1981 |
-   | 6NF | Date, Darwen, Lorentzos | 2003 |
-
-   - 6NF is used in some data warehouses (e.g. Anchor Modeling).
-
-24. **False statement for normalization-** *[nipu bhai mcq 372]*  
-   (a) Normalization organizes data into multiple tables based on logical relationships, making the database more manageable and understandable.  
-   (b) Normalization aims to eliminate duplicate data  
-   (c) Minimize redundancy and improve data integrity  
-   (d) It doesn’t follow a series of guidelines
-
-   answer: d — It doesn’t follow a series of guidelines  
-   explanation: **Correct answer: (d) It doesn't follow a series of guidelines.** This is false. Normalization follows a clear step-by-step set of rules called *normal forms* (1NF, 2NF, 3NF, BCNF, 4NF, 5NF).
-
-   Normalization is a systematic design process. You start with one big table, check it against 1NF, then 2NF, then 3NF and so on, and at each step you split the table to remove one kind of problem (non-atomic values, partial dependency, transitive dependency …). Each normal form is a guideline with an exact test, so the process is anything but guideline-free.
-
-   Why the other statements are true:
-
-   - **(a)** Normalization splits data into several related tables linked by keys, which makes the design easier to manage and understand.
-   - **(b)** A main aim is removing duplicate data.
-   - **(c)** Less redundancy means fewer anomalies, so data integrity improves.
-
-   **Remember for the exam**
-
-   - Normalization works by **decomposition** (splitting a relation into smaller ones).
-   - A good decomposition is **lossless** (joining the parts gives back exactly the original rows) and **dependency preserving** (every FD can still be checked inside one table).
-   - Normalization removes **insertion, update and deletion** anomalies.
-   - The opposite process, **denormalization**, adds controlled redundancy to speed up reads.
-
-25. **Which normal form is concerned with removing transitive dependency?** *[nipu bhai mcq 374]*  
-   (a) 1NF  
-   (b) 2NF  
-   (c) 3NF  
-   (d) BCNF
-
-   answer: c — 3NF  
-   explanation: **Correct answer: (c) 3NF.** Third Normal Form removes *transitive dependency*, where a non-key column depends on another non-key column instead of directly on the key. (3NF is **not** the highest normal form — BCNF, 4NF, 5NF and 6NF come after it.)
-
-   Example: `Employee(EmpID, DeptID, DeptLocation)` has `EmpID → DeptID` and `DeptID → DeptLocation`. DeptLocation reaches the key only through DeptID, which is a transitive dependency. Storing the location in every employee row wastes space and causes update anomalies. 3NF splits it into `Employee(EmpID, DeptID)` and `Dept(DeptID, DeptLocation)`.
-
-   Why the other options are wrong:
-
-   - **(a) 1NF** — makes values atomic; does not deal with dependencies.
-   - **(b) 2NF** — removes *partial* dependency (non-key depends on part of a composite key).
-   - **(d) BCNF** — goes further than 3NF: every determinant must be a superkey. It is not the form "concerned with removing transitive dependency"; that is the textbook description of 3NF.
-
-   **Remember for the exam**
-
-   | Normal form | Condition (on top of the previous form) | Removes |
-   |---|---|---|
-   | 1NF | Every cell holds one atomic value | Repeating groups, multi-valued cells |
-   | 2NF | No non-key attribute depends on only part of a candidate key | Partial dependency |
-   | 3NF | No non-key attribute depends on another non-key attribute | Transitive dependency |
-   | BCNF | For every non-trivial FD X → Y, X is a superkey | Anomalies from overlapping candidate keys |
-   | 4NF | No non-trivial multivalued dependency | Multivalued dependency |
-   | 5NF | No non-trivial join dependency | Join dependency |
-
-26. **Consider a relation R(A, B, C, D, E) with the following functional dependencies:** *[nipu bhai mcq 374]*  
-   A → BC
-   B → D
-   CD → E
-   Which of the following statements is TRUE?
-
-   (a) A is a candidate key  
-   (b) {A, C} is a candidate key  
-   (c) R is in 3NF but not in BCNF  
-   (d) R is not in 2NF
-
-   answer: a — A is a candidate key  
-   explanation: **Correct answer: (a) A is a candidate key.** A⁺ contains all five attributes and A is a single attribute, so A is a candidate key (in fact the only one).
-
-   Step 1 — closure of A:
-
-   - Start {A}.
-   - A → BC adds B and C.
-   - B → D adds D.
-   - CD → E adds E (both C and D are now in the set).
-   - So A⁺ = {A, B, C, D, E}. A is a super key and, being a single attribute, it is minimal, so A is a candidate key. A never appears on a right side, so every key must contain A — A is the **only** candidate key.
-
-   Step 2 — normal form:
-
-   - Prime attribute: A. Non-prime: B, C, D, E.
-   - 2NF: the key has one column, so a partial dependency is impossible. R **is** in 2NF.
-   - 3NF: in B → D, B is not a superkey and D is not prime. So R is **not** in 3NF (and so not in BCNF).
-
-   Why the other options are wrong:
-
-   - **(b) {A, C} is a candidate key** — {A, C} is a super key but not minimal, because A alone is a key.
-   - **(c) R is in 3NF but not in BCNF** — R is not even in 3NF (B → D and CD → E violate it).
-   - **(d) R is not in 2NF** — false; with a single-attribute key there is no partial dependency.
-
-   **Remember for the exam**
-
-   - A relation whose every candidate key is a single attribute is always in 2NF (if it is in 1NF).
-   - Super key = closure is everything; candidate key = minimal super key.
-   - 3NF violation sign: non-key → non-key FD (here B → D).
-
-27. **Which of the following is the primary objective of performing Denormalization in a database?** *[nipu bhai mcq 376]*  
-   (a) To eliminate all redundant data and functional dependencies  
-   (b) To improve the performance of read-intensive queries by reducing the number of joins  
-   (c) To ensure the database strictly adheres to the Domain-Key Normal Form (DKNF)  
-   (d) To increase the speed of INSERT and UPDATE operations by simplifying the table structure
-
-   answer: b — To improve the performance of read-intensive queries by reducing the number of joins  
-   explanation: **Correct answer: (b) To improve the performance of read-intensive queries by reducing the number of joins.** Denormalization adds some redundant data on purpose so that frequent queries can read from fewer tables.
-
-   *Denormalization* is an optimization done **after** a database has been normalized. In a fully normalized design, data is spread over many tables, and a query often needs several *joins* (combining rows from two tables on a matching key). Joins are expensive on large tables. By copying a few columns (e.g. customer name into the Orders table), or storing pre-computed totals or summary tables, reads become faster and simpler.
-
-   Why the other options are wrong:
-
-   - **(a) Eliminate redundant data** — that is the goal of normalization; denormalization *adds* redundancy.
-   - **(c) Adhere to DKNF** — Domain-Key Normal Form is an ideal normal form; denormalization moves away from normal forms, not toward them.
-   - **(d) Speed up INSERT and UPDATE** — the opposite; redundant copies must all be updated, so writes become slower and harder.
-
-   **Remember for the exam**
-
-   - Denormalization techniques: duplicate columns, pre-computed (derived) columns, summary/aggregate tables, merging tables, materialized views.
-   - Good for: read-heavy systems, reporting, data warehouses (OLAP).
-   - Bad for: write-heavy systems (OLTP) where consistency matters most.
-   - Cost: extra storage, risk of inconsistent copies, more complex updates.
-
-28. **In which of the following scenarios is Denormalization most likely to be preferred over high levels of Normalization?** *[nipu bhai mcq 376]*  
-   (a) A banking system where data consistency and atomicity of transactions are the highest priority  
-   (b) A real-time inventory system where stock levels are updated thousands of times per second  
-   (c) A reporting dashboard for an e-commerce site that aggregates millions of historical sales records  
-   (d) A metadata repository that requires strict adherence to 5NF to prevent join dependencies
-
-   answer: c — A reporting dashboard for an e-commerce site that aggregates millions of historical sales records  
-   explanation: **Correct answer: (c) A reporting dashboard for an e-commerce site that aggregates millions of historical sales records.** This is a read-heavy workload on data that rarely changes, which is exactly where denormalization pays off.
-
-   *Denormalization* stores some data redundantly (for example, summary tables of daily sales, or the product name copied into each sales row) so that queries need fewer joins and fewer repeated calculations. A dashboard mostly *reads* and *aggregates* large volumes of old data. Historical sales are not updated, so the main downside of redundancy — keeping many copies in sync — hardly matters. Data warehouses and reporting systems use star schemas, which are denormalized for this reason.
-
-   Why the other options are wrong:
-
-   - **(a) Banking system** — consistency and atomic transactions come first; redundant copies risk inconsistent balances, so a normalized design is preferred.
-   - **(b) Real-time inventory with thousands of updates per second** — write-heavy; every redundant copy would need updating, slowing writes and risking mismatches.
-   - **(d) Strict 5NF metadata repository** — the requirement itself is high normalization, the opposite of denormalization.
-
-   **Remember for the exam**
-
-   | Workload | Typical design |
-   |---|---|
-   | OLTP (banking, orders, inventory) — many small writes | Normalized (3NF/BCNF) |
-   | OLAP (reports, dashboards, data warehouse) — large reads | Denormalized (star / snowflake schema) |
-
-   - Star schema = one fact table + denormalized dimension tables; snowflake schema normalizes the dimensions.
-
-29. **Which of the following operations is commonly reduced through denormalization?** *[nipu bhai mcq 376]*  
-   (a) Projection  
-   (b) Selection  
-   (c) Join  
-   (d) Aggregation
-
-   answer: c — Join  
-   explanation: **Correct answer: (c) Join.** Denormalization copies related data into one table, so queries no longer have to *join* several tables to get it.
-
-   A *join* combines rows from two tables on a matching column, such as `Orders.Customer_ID = Customers.Customer_ID`. In a normalized design, customer details live only in the Customers table, so showing an order with the customer's name and city needs a join every time. On large tables this is one of the most expensive operations a database does.
-
-   ![Normalized structure: a Customers table and an Orders table linked by a JOIN on Customer_ID](images/database-denormalization-normalized-structure.webp)
-   *Figure: In the normalized design, reading an order with its customer's name needs a JOIN. Source: GeeksforGeeks.*
-
-   If Customer_Name and City are copied into the Orders table, the same query reads one table only — no join.
-
-   Why the other options are wrong:
-
-   - **(a) Projection** — choosing columns (π). Every query still selects its columns; denormalization does not reduce this.
-   - **(b) Selection** — choosing rows by a condition (σ, the WHERE clause). Still needed in either design.
-   - **(d) Aggregation** — summary tables can pre-compute some aggregates, but the operation denormalization is mainly known for reducing is the join.
-
-   **Remember for the exam**
-
-   - Relational algebra: σ = selection (rows), π = projection (columns), ⋈ = join, × = Cartesian product, ∪ ∩ − = set operations.
-   - Denormalization trades **faster reads** for **extra storage and harder updates**.
-   - Materialized views are a controlled way to store pre-joined or pre-aggregated data.
-
-30. **Which of the following best differentiates normalization and denormalization?** *[nipu bhai mcq 376]*  
-   (a) Normalization increases query speed; denormalization decreases it  
-   (b) Normalization removes redundant data; denormalization adds it for performance  
-   (c) Normalization is used only in NoSQL databases  
-   (d) Denormalization ensures referential integrity
-
-   answer: b — Normalization removes redundant data; denormalization adds it for performance  
-   explanation: **Correct answer: (b) Normalization removes redundant data; denormalization adds it for performance.** These two processes move in opposite directions: one splits tables to remove duplicates, the other merges or copies data back to make reads faster.
-
-   *Normalization* divides data into smaller related tables so that every fact is stored once; this protects data integrity. *Denormalization* is applied later on a normalized design: it deliberately repeats some data so frequent queries avoid joins.
-
-   ![Denormalized Orders table where Customer_Name and City are repeated in every order row](images/database-denormalization-denormalized-structure.webp)
-   *Figure: A denormalized Orders table — the customer's name and city are repeated (e.g. Rahul, Delhi appears twice) so no join is needed. Source: GeeksforGeeks.*
-
-   Why the other options are wrong:
-
-   - **(a)** It is the reverse: normalization can slow reads (more joins); denormalization usually speeds them up.
-   - **(c)** Normalization is a core relational (SQL) database concept; NoSQL systems actually tend to use denormalized data.
-   - **(d)** Referential integrity is ensured by foreign key constraints; denormalization makes integrity harder to keep, not easier.
-
-   **Remember for the exam**
-
-   | Point | Normalization | Denormalization |
-   |---|---|---|
-   | Redundancy | Removed | Added on purpose |
-   | Number of tables | More | Fewer |
-   | Joins needed | More | Fewer |
-   | Read speed | Slower | Faster |
-   | Write / update | Easier, consistent | Harder, risk of inconsistency |
-   | Best for | OLTP | OLAP, reporting |
-
-31. **In which scenario is denormalization most beneficial?** *[nipu bhai mcq 376]*  
-   (a) When updates are frequent  
-   (b) When data changes frequently  
-   (c) When reads are frequent and joins are expensive  
-   (d) When memory usage must be minimized
-
-   answer: c — When reads are frequent and joins are expensive  
-   explanation: **Correct answer: (c) When reads are frequent and joins are expensive.** Denormalization saves join work on every read, so it pays off when the same data is read very often and joining it is costly.
-
-   *Denormalization* copies data (or stores pre-computed totals) so a query can get everything from one table. The price is that every copy must be updated whenever the data changes. So the trade-off is simple: if reads are many and writes are few, the time saved on reads is much bigger than the extra cost of updates.
-
-   Why the other options are wrong:
-
-   - **(a) When updates are frequent** — each update must change every redundant copy, so frequent updates make denormalization costly and risky.
-   - **(b) When data changes frequently** — same problem as (a); copies can go out of sync, causing inconsistent data.
-   - **(d) When memory usage must be minimized** — denormalization stores duplicate data, so it uses **more** storage, not less.
-
-   **Remember for the exam**
-
-   - Use denormalization when: read-heavy workload, costly frequent joins, reporting/analytics, repeated aggregates.
-   - Avoid it when: write-heavy workload, strict consistency needed, storage is tight, normalized queries are already fast.
-   - Common forms: redundant columns, derived (pre-computed) columns, summary tables, materialized views, merged tables.
-
-32. **R(A, B, C, D) is a relation. Which of the following does not have a lossless-join, dependency preserving BCNF decomposition?** *[nipu bhai mcq 376]*  
-   (a) A→B, B→CD  
-   (b) A → B, B → C, C→D  
-   (c) AB →C, C → AD  
-   (d) A →BCD
-
-   answer: c — AB →C, C → AD  
-   explanation: **Correct answer: (c) AB → C, C → AD.** Here C → A breaks BCNF, but any decomposition that fixes it separates A, B and C, so the dependency AB → C can no longer be checked in one table. (GATE CS 2001.)
-
-   *BCNF* needs the left side of every non-trivial FD to be a superkey. A decomposition is *lossless* when joining the parts gives back exactly the original rows, and *dependency preserving* when every FD can be checked inside a single part.
-
-   Option (c): `AB → C`, `C → AD`.
-
-   - Keys: (AB)⁺ = {A, B, C, D}, so AB is a key. C⁺ = {C, A, D} is not a key.
-   - C → AD violates BCNF (C is not a superkey).
-   - Split on it: `R1(C, A, D)` and `R2(C, B)`. Lossless (C is the key of R1), both parts in BCNF.
-   - But AB → C now has A in R1 and B in R2 — it cannot be checked in one table. Keeping `ABC` together does not help, because C → A still violates BCNF there. So no lossless, dependency-preserving BCNF decomposition exists.
-
-   Why the other options are wrong (each has such a decomposition):
-
-   - **(a) A → B, B → CD** — `R1(A, B)`, `R2(B, C, D)`; both in BCNF, all FDs kept.
-   - **(b) A → B, B → C, C → D** — `R1(A, B)`, `R2(B, C)`, `R3(C, D)`; all in BCNF, all FDs kept.
-   - **(d) A → BCD** — A is the key and the only determinant, so R is already in BCNF.
-
-   **Remember for the exam**
-
-   - A **3NF** decomposition that is lossless and dependency preserving **always** exists.
-   - A **BCNF** decomposition that is lossless always exists, but it may **not** preserve dependencies.
-   - Lossless test for a split into R1 and R2: R1 ∩ R2 must be a key of R1 or of R2.
-   - Classic warning sign: a non-key attribute determines part of a composite key (here C → A with key AB).
-
-33. **Relation R with an associated set of functional dependencies, F, is decomposed into BCNF. The redundancy (arising out of functional dependencies) in the resulting set of relations is –** *[nipu bhai mcq 377]*  
-   (a) Zero  
-   (b) More than zero but less than that of an equivalent 3NF decomposition  
-   (c) Proportional to the size of F⁺  
-   (d) Indeterminate
-
-   answer: a — Zero  
-   explanation: **Correct answer: (a) Zero.** In BCNF the left side of every non-trivial functional dependency is a superkey, so no fact decided by a functional dependency can be stored twice.
-
-   A *functional dependency* (FD) X → Y means: if two rows have the same X, they must have the same Y. Redundancy appears when X is **not** a key — then many rows share the same X and all of them repeat the same Y. *Boyce-Codd Normal Form* (BCNF) says: for every non-trivial FD X → Y, X must be a *superkey* (a set of attributes that identifies each row uniquely). If X is a superkey, no two rows can share X, so Y is never repeated. That is why the redundancy that comes **from FDs** is zero. (Redundancy from *multivalued dependencies* can still exist; 4NF removes that.)
-
-   ![Nested circles showing 1NF containing 2NF, which contains 3NF, then BCNF, 4NF and 5NF in the centre](images/database-normal-forms-venn-diagram.webp)
-   *Figure: Each higher normal form is a stricter subset of the one before it. Source: GeeksforGeeks.*
-
-   **Why the other options are wrong**
-   - (b) "More than zero" is false — BCNF leaves no FD-based redundancy at all.
-   - (c) Redundancy does not grow with the size of F⁺ (the closure of F) after a BCNF decomposition.
-   - (d) It is not indeterminate; the BCNF definition fixes it at zero.
-
-   **Remember for the exam**
-
-   | Point | 3NF | BCNF |
-   |---|---|---|
-   | Rule for X → Y | X is a superkey **or** Y is a prime attribute | X must be a superkey |
-   | FD-based redundancy | Some may remain | Zero |
-   | Lossless decomposition always possible? | Yes | Yes |
-   | Dependency-preserving always possible? | Yes | **No** |
-
-   - This question is GATE CS 2002.
-   - *Prime attribute* = an attribute that is part of some candidate key.
-
-34. **The main purpose of normalization is to** *[nipu bhai mcq clouditorg exam]*  
-   (a) increase redundancy  
-   (b) reduce data redundancy  
-   (c) encrypt data  
-   (d) speed up the network
-
-   answer: b — reduce data redundancy  
-   explanation: **Correct answer: (b) reduce data redundancy.** Normalization splits a badly designed table into smaller, well-structured tables so the same fact is not stored again and again.
-
-   *Redundancy* means the same data is repeated in many rows. For example, if a department's name and head are stored in every employee row, a change of head must be made in hundreds of rows. Repetition wastes space and causes **anomalies** (problems when we change data):
-   - *Insertion anomaly* — you cannot add a fact without adding some unrelated fact.
-   - *Update anomaly* — you change one copy and forget another, so the data becomes inconsistent.
-   - *Deletion anomaly* — deleting one row accidentally removes another fact you wanted to keep.
-
-   Normalization uses functional dependencies to decompose tables and remove these problems.
-
-   **Why the other options are wrong**
-   - (a) It *decreases* redundancy, not increases it. (Increasing redundancy on purpose for speed is called *denormalization*.)
-   - (c) Encryption is a security topic, not a design topic.
-   - (d) Normalization has nothing to do with network speed.
-
-   **Remember for the exam**
-   - Normalization was introduced by **E. F. Codd**.
-   - Goals: remove redundancy, avoid anomalies, keep data consistent.
-   - Order: 1NF → 2NF → 3NF → BCNF → 4NF → 5NF.
-   - Decomposition must be **lossless** (joining back gives the original table) and ideally **dependency preserving**.
-   - Downside of heavy normalization: more tables, so more joins in queries.
-
-35. **Second Normal Form (2NF) removes** *[nipu bhai mcq clouditorg exam]*  
-   (a) partial dependency  
-   (b) transitive dependency  
-   (c) all null values  
-   (d) primary keys
-
-   answer: a — partial dependency  
-   explanation: **Correct answer: (a) partial dependency.** A table is in 2NF when it is in 1NF and no non-prime attribute depends on only *part* of a composite candidate key.
-
-   A *partial dependency* happens when the key has two or more columns and some non-key column depends on just one of them. Example: in `Enroll(StudentID, CourseID, CourseName)` the key is (StudentID, CourseID), but `CourseID → CourseName`. CourseName depends on only half of the key, so it repeats for every student in that course. 2NF fixes this by moving `CourseID, CourseName` into a separate `Course` table.
-
-   Note: if the primary key has only **one** column, a partial dependency is impossible, so any 1NF table with a single-column key is already in 2NF.
-
-   **Why the other options are wrong**
-   - (b) Transitive dependency is removed by **3NF**, not 2NF.
-   - (c) Null values are not what normal forms deal with.
-   - (d) Normalization never removes primary keys; every table still needs one.
-
-   **Remember for the exam**
-
-   | Normal form | Condition / what it removes |
-   |---|---|
-   | 1NF | Atomic (single) values, no repeating groups |
-   | 2NF | 1NF + no partial dependency |
-   | 3NF | 2NF + no transitive dependency |
-   | BCNF | Every determinant is a superkey |
-   | 4NF | BCNF + no multivalued dependency |
-   | 5NF | 4NF + no join dependency |
-
-36. **Third Normal Form (3NF) removes:** *[nipu bhai mcq clouditorg exam]*  
-   (a) Transitive dependency  
-   (b) Partial dependency  
-   (c) Primary keys  
-   (d) Multivalued attributes
-
-   answer: a — Transitive dependency  
-   explanation: **Correct answer: (a) Transitive dependency.** A table is in 3NF when it is in 2NF and no non-prime attribute depends on the key *through* another non-prime attribute.
-
-   A *transitive dependency* is a chain: Key → X and X → Y, where X is not a key. Then Y depends on the key only indirectly. Example: `Student(Roll, Dept, DeptHead)` with `Roll → Dept` and `Dept → DeptHead`. DeptHead is repeated for every student of the same department. 3NF splits it into `Student(Roll, Dept)` and `Department(Dept, DeptHead)`.
-
-   Formal test: for every non-trivial FD X → Y, either X is a superkey **or** Y is a *prime attribute* (part of some candidate key).
-
-   **Why the other options are wrong**
-   - (b) Partial dependency is removed by **2NF**.
-   - (c) Primary keys are never removed; they are needed in every table.
-   - (d) Multivalued attributes are removed by **1NF** (atomic values); multivalued *dependencies* are removed by **4NF**.
-
-   **Remember for the exam**
-   - 1NF → atomic values.
-   - 2NF → no partial dependency (non-prime depends on whole key).
-   - 3NF → no transitive dependency (non-prime depends only on the key).
-   - Easy rhyme: "the key, the whole key, and nothing but the key."
-   - BCNF → every determinant must be a superkey (stricter than 3NF).
-   - 3NF decomposition is always lossless **and** dependency preserving.
-
-37. **R(A,B,C) has the FDs AB→C and C→B. The highest normal form of R is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
-   (a) 3NF  
-   (b) 1NF  
-   (c) BCNF  
-   (d) 2NF
-
-   answer: a — 3NF  
-   explanation: **Correct answer: (a) 3NF.** Every attribute of R is part of some candidate key, so 3NF holds; but in C → B the left side C is not a superkey, so BCNF fails.
-
-   **Step 1: Find the candidate keys.**
-   - AB⁺ = {A, B, C} (using AB → C). So **AB** is a key.
-   - AC⁺ = {A, C, B} (using C → B). So **AC** is a key.
-   - A alone, B alone or C alone cannot reach all attributes, so both keys are minimal.
-
-   **Step 2: Find prime attributes.** A *prime attribute* is one that belongs to some candidate key. Here A, B and C are all prime.
-
-   **Step 3: Check each normal form.**
-   - 2NF: needs no non-prime attribute partially dependent on a key. There are no non-prime attributes, so 2NF holds.
-   - 3NF: for each FD X → Y, X must be a superkey **or** Y must be prime. AB → C: AB is a superkey. C → B: B is prime. So 3NF holds.
-   - BCNF: for each FD X → Y, X must be a superkey. C → B fails, because C is not a superkey.
-
-   So the highest normal form is **3NF**.
-
-   **Why the other options are wrong**
-   - (b) 1NF and (d) 2NF are true, but they are not the *highest*.
-   - (c) BCNF fails because of C → B.
-
-   **Remember for the exam**
-   - If **all attributes are prime**, the relation is at least in 3NF.
-   - If **every candidate key is a single attribute**, a 3NF relation is also in 2NF automatically (no partial dependency possible).
-   - If a relation has only **two attributes**, it is always in BCNF.
-   - This pattern (AB → C, C → B) is the classic "3NF but not BCNF" case: any BCNF decomposition of it loses the dependency AB → C.
-
-38. **Which is a bottom-up approach to database design that design by examining the relationship between attributes:** *[nipu bhai mcq 742]*  
-   (a) Functional dependency  
-   (b) Database modeling  
-   (c) Normalization  
-   (d) Decomposition
-
-   answer: c — Normalization  
-   explanation: **Correct answer: (c) Normalization.** Normalization is the bottom-up design technique: it starts from individual attributes and the functional dependencies between them, and builds well-formed tables from there.
-
-   There are two broad ways to design a database:
-   - **Top-down** — start with big things (entities and relationships) and refine them. This is *ER modeling*.
-   - **Bottom-up** — start with small things (attributes) and examine how they depend on each other. This is *normalization*.
-
-   Normalization looks at *functional dependencies* (X → Y: the value of X decides the value of Y). Using them, it groups attributes that truly belong together and splits apart those that cause redundancy, step by step through 1NF, 2NF, 3NF and BCNF.
-
-   **Why the other options are wrong**
-   - (a) A functional dependency is the *tool* normalization uses, not the design approach itself.
-   - (b) Database (ER) modeling is a **top-down** approach.
-   - (d) Decomposition is one *step* inside normalization (splitting a table), not the whole approach.
-
-   **Remember for the exam**
-   - Top-down design = ER model / conceptual modeling.
-   - Bottom-up design = normalization (also called *design by synthesis*).
-   - In practice, designers use ER modeling first and then normalization to check and refine the tables.
-   - Normalization was proposed by E. F. Codd; 1NF in 1970, 2NF and 3NF in 1971, BCNF in 1974.
-
-39. **Which approach starts by analyzing functional dependencies among attributes and then decomposes relations into smaller relations?** *[nipu bhai mcq 743]*  
-   (a) ER Modeling  
-   (b) Normalization  
-   (c) Query Processing  
-   (d) Indexing
-
-   answer: b — Normalization  
-   explanation: **Correct answer: (b) Normalization.** Normalization studies the functional dependencies among attributes and then decomposes (splits) a relation into smaller relations that have less redundancy.
-
-   How normalization works:
-   - **Step 1:** List the attributes and the *functional dependencies* (FDs) among them. An FD X → Y means X decides Y.
-   - **Step 2:** Find the candidate keys.
-   - **Step 3:** Check the table against 1NF, 2NF, 3NF and BCNF.
-   - **Step 4:** If a rule is broken, *decompose* the table into smaller ones so that each FD's left side becomes a key of its own table.
-
-   Each split must be **lossless** — joining the pieces back must give the original data with no fake (spurious) rows.
-
-   **Why the other options are wrong**
-   - (a) ER modeling starts with entities and relationships (top-down), not with FDs.
-   - (c) Query processing is about turning SQL into an efficient execution plan.
-   - (d) Indexing builds extra structures (like B+ trees) to speed up searches; it does not change table design.
-
-   **Remember for the exam**
-   - Normalization = bottom-up design; ER modeling = top-down design.
-   - Two properties of a good decomposition: **lossless join** and **dependency preservation**.
-   - Lossless test for splitting R into R1 and R2: the common attributes (R1 ∩ R2) must be a key of R1 or of R2.
-   - 3NF can always keep both properties; BCNF guarantees lossless but not always dependency preservation.
-
-40. **Which forms are based on the concept of functional dependency:** *[nipu bhai mcq 743]*  
-   (a) 1NF  
-   (b) 2NF  
-   (c) 3NF  
-   (d) 4NF
-
-   answer: c — 3NF  
-   explanation: **Correct answer: (c) 3NF.** 3NF is defined directly in terms of functional dependencies: no non-prime attribute may depend on the key transitively, through another non-key attribute.
-
-   A *functional dependency* (FD) X → Y means the value of X decides the value of Y. 3NF says: for every non-trivial FD X → Y, either X is a *superkey* (identifies each row) or Y is a *prime attribute* (part of some candidate key). This rule only makes sense in the language of FDs, so 3NF is the textbook example of an FD-based normal form.
-
-   Small note on the wording: 2NF (no partial dependency) and BCNF are also based on FDs. The usual answer key for this MCQ still marks 3NF, so pick 3NF in the exam.
-
-   **Why the other options are wrong**
-   - (a) 1NF is about *atomic values* (no lists or repeating groups in a cell); it uses no dependencies.
-   - (b) 2NF uses FDs too, but the standard key for this question is 3NF.
-   - (d) 4NF is based on *multivalued dependencies* (MVDs), not FDs.
-
-   **Remember for the exam**
-
-   | Normal form | Based on |
-   |---|---|
-   | 1NF | Atomic values (no dependency concept) |
-   | 2NF | FDs — no partial dependency |
-   | 3NF | FDs — no transitive dependency |
-   | BCNF | FDs — every determinant is a superkey |
-   | 4NF | Multivalued dependencies |
-   | 5NF (PJNF) | Join dependencies |
-
-   - Example FD: in `STUDENT(Roll, Name, Dept, DeptHead)`, `Dept → DeptHead` means each department has exactly one head.
 
 ## Keys in DBMS (34)
 

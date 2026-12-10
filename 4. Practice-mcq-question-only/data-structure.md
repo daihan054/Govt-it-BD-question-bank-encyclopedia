@@ -1,10 +1,10 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 311 questions
+**Table of Contents** — 7 subtopics · 314 questions
 
 MCQ **practice questions** for **Data Structure** — questions and options only. These came from no real exam, so they are kept out of `2. All-previous-year-question/mcq/` and are never counted in the previous-year count reports.
 
 - [Tree & Binary Search Tree (95)](#tree--binary-search-tree-95)
-- [Stack & Queue (76)](#stack--queue-76)
+- [Stack & Queue (79)](#stack--queue-79)
 - [Graphs & Graph Theory (37)](#graphs--graph-theory-37)
 - [Data Structure Basics (33)](#data-structure-basics-33)
 - [Hashing & Hash Tables (29)](#hashing--hash-tables-29)
@@ -600,7 +600,7 @@ MCQ **practice questions** for **Data Structure** — questions and options only
    (c) 15, 10, 8, 12, 20, 18, 25  
    (d) 8, 12, 18, 25, 10, 20, 15
 
-## Stack & Queue (76)
+## Stack & Queue (79)
 
 1. **Consider the implementation of the stack using partially filled array. What goes wrong, if we try to store the top of the stack at location [0] and the bottom of the stack at the last position of the array:** *[nipu bhai mcq 106]*  
    (a) Both push and pop would require non-linear time  
@@ -1069,6 +1069,29 @@ MCQ **practice questions** for **Data Structure** — questions and options only
    (b) PC points to the last instruction that was executed  
    (c) Stack works on the principle of LIFO  
    (d) All of above
+
+77. **Consider the following sequence of operations on an empty stack. Push(54); push(52); pop(); push(55); push(62); s=pop(); Consider the following sequence of operations on an empty queue. enqueue(21); enqueue(24); dequeue(); enqueue(28); enqueue(32); q=dequeue(); The value of s+q is ______.** *[nipu bhai mcq 729]*  
+   (a) 86  
+   (b) 68  
+   (c) 24  
+   (d) 94  
+
+78. **Consider the following operation performed on a stack of size 5. Push(1); Pop(); Push(2); Push(3); Pop(); Push(4); Pop(); Pop(); Push(5); After the completion of all operation, the number of elements present in stack are** *[nipu bhai mcq 730]*  
+   (a) 1  
+   (b) 2  
+   (c) 3  
+   (d) 4  
+
+79. **Consider the following statements:** *[nipu bhai mcq 730]*  
+   (i) First-in-first out types of computations are efficiently supported by STACKS.  
+   (ii) Implementing LISTS on linked lists is more efficient than implementing LISTS on an array for almost all the basic LIST operations.  
+   (iii) Implementing QUEUES on a circular array is more efficient than implementing QUEUES on a linear array with two indices.  
+   (iv) Last-in-first-out type of computations are efficiently supported by QUEUES.  
+   Which of the following is correct?  
+   (a) (ii) is true  
+   (b) (i) and (ii) are true  
+   (c) (iii) is true  
+   (d) (ii) and (iv) are true  
 
 ## Graphs & Graph Theory (37)
 

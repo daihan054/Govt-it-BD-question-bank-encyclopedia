@@ -1,10 +1,10 @@
 <!-- TOC START -->
-**Table of Contents** — 3 subtopics · 52 questions
+**Table of Contents** — 3 subtopics · 53 questions
 
 MCQ **practice questions** for **Computer Fundamentals** — questions and options only. These came from no real exam, so they are kept out of `2. All-previous-year-question/mcq/` and are never counted in the previous-year count reports.
 
 - [Computer Fundamentals & Generations (32)](#computer-fundamentals--generations-32)
-- [Hardware Components & Peripherals (17)](#hardware-components--peripherals-17)
+- [Hardware Components & Peripherals (18)](#hardware-components--peripherals-18)
 - [Software Types & Classification (3)](#software-types--classification-3)
 
 <!-- TOC END -->
@@ -205,7 +205,7 @@ MCQ **practice questions** for **Computer Fundamentals** — questions and optio
    (c) high level procedural language were first used  
    (d) online real time systems first become popular
 
-## Hardware Components & Peripherals (17)
+## Hardware Components & Peripherals (18)
 
 1. **কম্পিউটারের মস্তিষ্ক বলা হয় কোন অংশকে?** *[nipu bhai mcq clouditorg exam]*  
    (a) RAM  
@@ -308,6 +308,17 @@ MCQ **practice questions** for **Computer Fundamentals** — questions and optio
    (b) Visual Graphics Array  
    (c) Volatile Graphics Array  
    (d) Video Graphics Adapter
+
+18. **Arithmetic logic unit** *[nipu bhai mcq 711]*  
+   I. perform arithmetic operations  
+   II. store data  
+   III. perform comparison  
+   IV. communicate with input devices  
+   from above the correct one is  
+   (a) I only  
+   (b) II only  
+   (c) I and II only  
+   (d) I and III only  
 
 ## Software Types & Classification (3)
 

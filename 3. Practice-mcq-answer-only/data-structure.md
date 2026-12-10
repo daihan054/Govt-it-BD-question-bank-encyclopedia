@@ -1,10 +1,10 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 311 questions
+**Table of Contents** — 7 subtopics · 314 questions
 
 MCQ **practice questions** for **Data Structure** — with answers and explanations. These came from no real exam, so they are kept out of `2. All-previous-year-question/mcq/` and are never counted in the previous-year count reports.
 
 - [Tree & Binary Search Tree (95)](#tree--binary-search-tree-95)
-- [Stack & Queue (76)](#stack--queue-76)
+- [Stack & Queue (79)](#stack--queue-79)
 - [Graphs & Graph Theory (37)](#graphs--graph-theory-37)
 - [Data Structure Basics (33)](#data-structure-basics-33)
 - [Hashing & Hash Tables (29)](#hashing--hash-tables-29)
@@ -2815,7 +2815,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Inorder of any BST is the keys in ascending order.
    - Level order of this tree: 15, 10, 20, 8, 12, 18, 25.
 
-## Stack & Queue (76)
+## Stack & Queue (79)
 
 1. **Consider the implementation of the stack using partially filled array. What goes wrong, if we try to store the top of the stack at location [0] and the bottom of the stack at the last position of the array:** *[nipu bhai mcq 106]*  
    (a) Both push and pop would require non-linear time  
@@ -5209,6 +5209,131 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    | PC | address of the next instruction |
    | IR (Instruction Register) | holds the instruction now being executed |
    | SP (Stack Pointer) | address of the top of the stack in memory |
+
+77. **Consider the following sequence of operations on an empty stack. Push(54); push(52); pop(); push(55); push(62); s=pop(); Consider the following sequence of operations on an empty queue. enqueue(21); enqueue(24); dequeue(); enqueue(28); enqueue(32); q=dequeue(); The value of s+q is ______.** *[nipu bhai mcq 729]*  
+   (a) 86  
+   (b) 68  
+   (c) 24  
+   (d) 94  
+
+   answer: a — 86  
+   explanation: **Correct answer: (a) 86.** The stack gives back the last item pushed, so s = 62. The queue gives back the oldest item still waiting, so q = 24. So s + q = 62 + 24 = 86.
+
+   A **stack** follows LIFO (Last In, First Out). `push` puts an item on the top and `pop` takes the item from the top. A **queue** follows FIFO (First In, First Out). `enqueue` adds an item at the rear (back) and `dequeue` removes the item at the front.
+
+   **Stack trace:**
+
+   | Operation | Stack (bottom → top) |
+   |---|---|
+   | push(54) | 54 |
+   | push(52) | 54, 52 |
+   | pop() | 54 (52 removed) |
+   | push(55) | 54, 55 |
+   | push(62) | 54, 55, 62 |
+   | s = pop() | 54, 55 → **s = 62** |
+
+   **Queue trace:**
+
+   | Operation | Queue (front → rear) |
+   |---|---|
+   | enqueue(21) | 21 |
+   | enqueue(24) | 21, 24 |
+   | dequeue() | 24 (21 removed) |
+   | enqueue(28) | 24, 28 |
+   | enqueue(32) | 24, 28, 32 |
+   | q = dequeue() | 28, 32 → **q = 24** |
+
+   ![Stack with push and pop at the same end (LIFO) compared with a queue that inserts at the rear and deletes at the front (FIFO)](images/data-structure-stack-vs-queue.webp)
+   *Figure: Stack (LIFO) vs queue (FIFO). Source: GeeksforGeeks.*
+
+   **Why the other options are wrong:**
+   - (b) 68 — no correct trace gives this value; it is just 86 with the digits swapped.
+   - (c) 24 — this is only q; the value of s was left out.
+   - (d) 94 — you get this if you treat the queue like a stack and take q = 32 (62 + 32).
+
+   **Remember for the exam:**
+   - Stack: insert and delete at the **same end** (top). Queue: insert at the **rear**, delete at the **front**.
+   - push, pop, enqueue and dequeue all take O(1) time.
+   - Pop on an empty stack = **underflow**; push on a full stack = **overflow**.
+   - Quick trick: a stack pop returns the **newest** item still inside; a queue dequeue returns the **oldest** item still inside.
+   - Stack uses: recursion, undo, balanced brackets, DFS. Queue uses: BFS, CPU scheduling, printer jobs.
+
+78. **Consider the following operation performed on a stack of size 5. Push(1); Pop(); Push(2); Push(3); Pop(); Push(4); Pop(); Pop(); Push(5); After the completion of all operation, the number of elements present in stack are** *[nipu bhai mcq 730]*  
+   (a) 1  
+   (b) 2  
+   (c) 3  
+   (d) 4  
+
+   answer: a — 1  
+   explanation: **Correct answer: (a) 1.** After all nine operations, only the element 5 is left in the stack.
+
+   A **stack** is a LIFO (Last In, First Out) list. `Push` puts an element on the top, and `Pop` removes the element on the top. Let us trace it step by step:
+
+   | Step | Operation | Stack (bottom → top) | Count |
+   |---|---|---|---|
+   | Step 1 | Push(1) | 1 | 1 |
+   | Step 2 | Pop() | empty (1 removed) | 0 |
+   | Step 3 | Push(2) | 2 | 1 |
+   | Step 4 | Push(3) | 2, 3 | 2 |
+   | Step 5 | Pop() | 2 (3 removed) | 1 |
+   | Step 6 | Push(4) | 2, 4 | 2 |
+   | Step 7 | Pop() | 2 (4 removed) | 1 |
+   | Step 8 | Pop() | empty (2 removed) | 0 |
+   | Step 9 | Push(5) | 5 | **1** |
+
+   Shortcut: there are 5 pushes and 4 pops, so 5 − 4 = 1 element remains. This shortcut works only because no Pop was done on an empty stack. The stack never holds more than 2 elements, so its size limit of 5 is never reached.
+
+   **Why the other options are wrong:**
+   - (b) 2 — this is the largest size the stack reaches in the middle (after Step 4 and Step 6), not the size at the end.
+   - (c) 3 — the stack never holds 3 elements at any point.
+   - (d) 4 — this is the number of Pop operations, not the number of elements left.
+
+   **Remember for the exam:**
+   - **Underflow**: Pop on an empty stack. **Overflow**: Push on a full stack.
+   - Here there is no underflow and no overflow, so all operations run smoothly (the book asks the same sequence with letters a–e in another question).
+   - Elements left = pushes − pops, as long as no underflow happened.
+   - Push, Pop and Peek (look at the top without removing it) all take O(1) time.
+
+79. **Consider the following statements:** *[nipu bhai mcq 730]*  
+   (i) First-in-first out types of computations are efficiently supported by STACKS.  
+   (ii) Implementing LISTS on linked lists is more efficient than implementing LISTS on an array for almost all the basic LIST operations.  
+   (iii) Implementing QUEUES on a circular array is more efficient than implementing QUEUES on a linear array with two indices.  
+   (iv) Last-in-first-out type of computations are efficiently supported by QUEUES.  
+   Which of the following is correct?  
+   (a) (ii) is true  
+   (b) (i) and (ii) are true  
+   (c) (iii) is true  
+   (d) (ii) and (iv) are true  
+
+   answer: c — (iii) is true  
+   explanation: **Correct answer: (c) (iii) is true.** Statement (iii) is true without any doubt, (i) and (iv) are clearly false, and (ii) is only partly true, so (c) is the safest choice here.
+
+   Check each statement:
+   - **(i) False.** First-In-First-Out (FIFO) is the rule of a **queue**. A **stack** follows Last-In-First-Out (LIFO).
+   - **(ii) Only partly true.** A **linked list** stores items in nodes joined by pointers. It can insert or delete a node by changing a few pointers, with no shifting, and it can grow without a fixed size. But an **array** reaches any item by its index in O(1) time, while a linked list must walk node by node, which takes O(n). So a linked list is not better for *every* basic operation.
+   - **(iii) True.** A queue on a **linear array** with two indices (front and rear) keeps moving the rear to the right. Slots freed at the front are never used again, so the queue can report "full" while empty slots exist. A **circular array** wraps the index back to 0 with `rear = (rear + 1) % size`, so every slot is reused.
+   - **(iv) False.** LIFO is supported by **stacks**, not queues.
+
+   **Why the other options are wrong:**
+   - (a) (ii) is true — (ii) is not fully true, because arrays win at access by index.
+   - (b) includes (i), which is false.
+   - (d) includes (iv), which is false.
+
+   Note: this is GATE CSE 1996. The original paper printed the option "(ii) and (iii) are true", and its key accepted (ii) as true. In this version that option is missing, so (c) is the answer the book key gives.
+
+   **Remember for the exam:**
+
+   | Structure | Rule | Main uses |
+   |---|---|---|
+   | Stack | LIFO | recursion, undo, expression conversion, DFS |
+   | Queue | FIFO | CPU scheduling, printer jobs, BFS |
+   | Circular queue | FIFO, wraps around | buffers; reuses freed slots |
+
+   | Operation | Array | Linked list |
+   |---|---|---|
+   | Access by index | O(1) | O(n) |
+   | Insert/delete at a known place | O(n) (shifting) | O(1) |
+   | Size | fixed | grows as needed |
 
 ## Graphs & Graph Theory (37)
 

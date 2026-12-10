@@ -234,7 +234,7 @@ Current counts, re-derived with the RULE 1c prefix test:
 | `1. All-previous-year-answer/mcq-answers/` | 4,476 | **4,476** | 0 | 15 |
 | `2. All-previous-year-question/written/` | 3,540 | **3,540** | 0 | 101 |
 | `1. All-previous-year-answer/written-answers/` | 3,540 | **3,540** | 0 | 88 |
-| `3. Practice-mcq-answer-only/` and `4. Practice-mcq-question-only/` (per file) | 3,368 | 0 | 3,368 | 0 |
+| `3. Practice-mcq-answer-only/` and `4. Practice-mcq-question-only/` (per file) | 3,374 | 0 | 3,374 | 0 |
 
 So for these four folders the report's total now **equals** the sum of the `## Subtopic (N)` headings. Keep running the RULE 1c prefix test anyway — it is what catches a practice question that was filed in the wrong folder.
 
@@ -299,7 +299,7 @@ So this is a **prefix test, not a substring test**. `"nipu bhai mcq" in part` is
 
 **Match the tag with a non-greedy regex**: `\*\[(.+?)\]\*`. `\*\[([^\]]+)\]\*` silently misses every merged tag, because in `*[A], [B]*` the first `]` is followed by `,` and not `*` — that one mistake misclassified 616 questions.
 
-Current split of the 7,844 MCQ questions, now that the two kinds live in different folders:
+Current split of the 7,850 MCQ questions, now that the two kinds live in different folders:
 
 | Class | Questions | Lives in |
 |---|---|---|
@@ -307,10 +307,10 @@ Current split of the 7,844 MCQ questions, now that the two kinds live in differe
 | previous-year, from the book | 1,100 | `2. All-previous-year-question/mcq/` |
 | no tag yet — tag it when you touch it, counted as previous-year | 15 | `2. All-previous-year-question/mcq/` |
 | **previous-year total** | **4,476** | **`2. All-previous-year-question/mcq/`** |
-| book practice only | 3,208 | `3. Practice-mcq-answer-only/` and `4. Practice-mcq-question-only/` |
+| book practice only | 3,214 | `3. Practice-mcq-answer-only/` and `4. Practice-mcq-question-only/` |
 | coaching centre model test only | 106 | `3. Practice-mcq-answer-only/` and `4. Practice-mcq-question-only/` |
 | both a book tag and a coaching-centre tag | 54 | `3. Practice-mcq-answer-only/` and `4. Practice-mcq-question-only/` |
-| **practice total** | **3,368** | **`3. Practice-mcq-answer-only/` and `4. Practice-mcq-question-only/`** |
+| **practice total** | **3,374** | **`3. Practice-mcq-answer-only/` and `4. Practice-mcq-question-only/`** |
 
 Three consequences that are easy to get wrong:
 
@@ -403,8 +403,8 @@ The book printed these with the post missing, garbled or ambiguous, so they were
 `2. All-previous-year-question/{mcq,written}/*.md` and `1. All-previous-year-answer/{mcq-answers,written-answers}/*.md` contain **previous-year questions only**. Everything RULE 1c classifies as non-exam lives at the repo root:
 
 ```
-4. Practice-mcq-question-only/<topic>.md    3,368 questions in 21 topic files — question + options only
-3. Practice-mcq-answer-only/<topic>.md      3,368 questions in 21 topic files — + answer + explanation
+4. Practice-mcq-question-only/<topic>.md    3,374 questions in 21 topic files — question + options only
+3. Practice-mcq-answer-only/<topic>.md      3,374 questions in 21 topic files — + answer + explanation
 ```
 
 **One file per topic, not one big file**, and the file names are the bank's own topic names — `database.md`, `dld.md`, `oop.md` … — so `4. Practice-mcq-question-only/database.md` is the practice counterpart of `2. All-previous-year-question/mcq/database.md`. A topic file exists only if that topic actually has practice questions, which is why there are 21 and not 24 (electrical-and-electronics, mechanical-engineering and ms-office have none).

@@ -1,10 +1,10 @@
 <!-- TOC START -->
-**Table of Contents** — 3 subtopics · 52 questions
+**Table of Contents** — 3 subtopics · 53 questions
 
 MCQ **practice questions** for **Computer Fundamentals** — with answers and explanations. These came from no real exam, so they are kept out of `2. All-previous-year-question/mcq/` and are never counted in the previous-year count reports.
 
 - [Computer Fundamentals & Generations (32)](#computer-fundamentals--generations-32)
-- [Hardware Components & Peripherals (17)](#hardware-components--peripherals-17)
+- [Hardware Components & Peripherals (18)](#hardware-components--peripherals-18)
 - [Software Types & Classification (3)](#software-types--classification-3)
 
 <!-- TOC END -->
@@ -812,7 +812,7 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    - 4th generation: microprocessors (VLSI), PCs, GUIs, computer networks, distributed processing.
    - 5th generation: artificial intelligence, natural language processing, parallel processing.
 
-## Hardware Components & Peripherals (17)
+## Hardware Components & Peripherals (18)
 
 1. **কম্পিউটারের মস্তিষ্ক বলা হয় কোন অংশকে?** *[nipu bhai mcq clouditorg exam]*  
    (a) RAM  
@@ -1237,6 +1237,46 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
 
    - VGA is an *analog* interface; DVI, HDMI and DisplayPort are *digital* interfaces.
    - VGA connector = 15-pin DE-15 (often called DB-15).
+
+18. **Arithmetic logic unit** *[nipu bhai mcq 711]*  
+   I. perform arithmetic operations  
+   II. store data  
+   III. perform comparison  
+   IV. communicate with input devices  
+   from above the correct one is  
+   (a) I only  
+   (b) II only  
+   (c) I and II only  
+   (d) I and III only  
+
+   answer: d — I and III only  
+   explanation: **Correct answer: (d) I and III only.** The ALU does arithmetic (statement I) and logical work such as comparing two values (statement III). Storing data and talking to input devices are jobs of other units.
+
+   The **ALU (Arithmetic Logic Unit)** is the part of the CPU that does the actual calculation. It takes operands (input values) from registers, works on them, and sends the result back to a register or memory. Its jobs are:
+   - **Arithmetic operations**: addition, subtraction, increment, decrement (multiplication and division are built from these).
+   - **Logical operations**: AND, OR, NOT, XOR.
+   - **Comparison**: checks equal to, greater than or less than, and sets **flags** (small status bits such as Zero, Carry, Sign and Overflow) to show the result.
+
+   ![Block diagram of a computer showing the input unit, the CPU with control unit, ALU and internal memory, main memory, secondary storage and output unit, with data and control paths](images/computer-fundamental-functional-units-block-diagram.webp)
+   *Figure: Main functional units of a computer. Source: GeeksforGeeks.*
+
+   **Why the other options are wrong:**
+   - (a) I only — misses comparison, which is a core ALU job.
+   - (b) II only — storing data is the job of the **memory unit** and the CPU **registers**, not the ALU.
+   - (c) I and II only — again says the ALU stores data, which is wrong.
+   - Statement IV is also wrong: the **control unit** and the input/output interfaces handle communication with input devices.
+
+   **Remember for the exam:**
+
+   | Unit | Main job |
+   |---|---|
+   | ALU | arithmetic, logic and comparison |
+   | Control Unit (CU) | fetches and decodes instructions, sends control signals to all units |
+   | Registers | very small, very fast storage inside the CPU |
+   | Memory unit | holds data and programs |
+
+   - CPU = ALU + CU (+ registers). The CPU is called the "brain" of the computer.
+   - The **accumulator** is the register that holds an ALU result.
 
 ## Software Types & Classification (3)
 
