@@ -1,8 +1,8 @@
 <!-- TOC START -->
-**Table of Contents** — 33 subtopics · 568 questions
+**Table of Contents** — 33 subtopics · 570 questions
 
-- [Subnetting & IP Addressing (125)](#subnetting--ip-addressing-125)
-  - [Subnetting & CIDR Calculations (85)](#subnetting--cidr-calculations-85)
+- [Subnetting & IP Addressing (126)](#subnetting--ip-addressing-126)
+  - [Subnetting & CIDR Calculations (86)](#subnetting--cidr-calculations-86)
   - [IP Address Classes & Public/Private Ranges (28)](#ip-address-classes--publicprivate-ranges-28)
   - [IP Addressing Fundamentals & Special Addresses (12)](#ip-addressing-fundamentals--special-addresses-12)
 - [OSI & TCP/IP Reference Model (59)](#osi--tcpip-reference-model-59)
@@ -37,7 +37,7 @@
 - [Network Topologies (15)](#network-topologies-15)
 - [IPv6 Addressing (15)](#ipv6-addressing-15)
 - [Flow Control & Data Link Layer (Stop-and-Wait) (15)](#flow-control--data-link-layer-stop-and-wait-15)
-- [Physical Layer & Optical Fiber (Attenuation & Power Budget) (13)](#physical-layer--optical-fiber-attenuation--power-budget-13)
+- [Physical Layer & Optical Fiber (Attenuation & Power Budget) (14)](#physical-layer--optical-fiber-attenuation--power-budget-14)
 - [Network Services (DHCP, NAT) (11)](#network-services-dhcp-nat-11)
 - [Digital Modulation & Signal Processing (BPSK, QPSK) (11)](#digital-modulation--signal-processing-bpsk-qpsk-11)
 - [Email Architecture & Protocols (SMTP, POP3, IMAP) (10)](#email-architecture--protocols-smtp-pop3-imap-10)
@@ -58,9 +58,9 @@
 
 ---
 
-## Subnetting & IP Addressing (125)
+## Subnetting & IP Addressing (126)
 
-### Subnetting & CIDR Calculations (85)
+### Subnetting & CIDR Calculations (86)
 
 1. **Divide the network 192.168.10.0/24 into four equal-sized subnets and determine the following for each subnet:** *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
    - Network address
@@ -4305,7 +4305,7 @@ Answer: The address 172.16.2.1/22 is a **host** address. The first job is to fin
    - "First and last address of the block" means the **network** and **broadcast** addresses — not the first and last *usable* ones. Give both pairs if the wording is at all ambiguous.
    - The address `.39` itself is an ordinary host address somewhere in the middle of the block; any address from .32 to .47 gives the same answer.
 
-85. **Given an IP address 10.2.3.20/22, Find out the number of host and subnet mask.** *[BTCL Assistant Manager (Technical) 2017 compact it 1254 (ET: N/A)]*
+85. **Given an IP address 10.2.3.20/22, Find out the number of host and subnet mask.** *[BTCL Assistant Manager (Technical) 2017 compact it 1254 (ET: N/A)], [BTCL Assistant Engineer (CSE) 10.01.2017]*
 
 **Briefly explain what is meant by NAT. how can NAT help in IP address depletion?** *[BRiCM Assistant Maintenance Engineer; Date: 24 Feburary, 2025 Exam Taker: BRiCM; Exam Type: Written [bitbox it book 42]]*
 
@@ -4380,6 +4380,84 @@ Answer: The address 172.16.2.1/22 is a **host** address. The first job is to fin
    Points to note
    - When a paper merges several questions under one number, **answer every part**. Marks are allotted per part, and a missed part is a missed mark.
    - NAT and private addressing are two halves of the same idea: RFC 1918 provides the reusable addresses, NAT makes them reach the internet.
+
+86. **Subnet the class C IP address 195.1.1.0 So that you have at least 2 subnets each subnet must have room for 48 hosts. What are the two possible subnet masks?** *[BTCL Assistant Engineer (CSE) 10.01.2017]*
+
+   Answer: The two possible subnet masks are `255.255.255.128` (`/25`) and `255.255.255.192` (`/26`).
+
+   Step 1 — start from the default class C mask
+   ```
+      195.1.1.0 is a CLASS C address  (first octet 192-223)
+
+      Default mask : 255.255.255.0  = /24
+      Network bits : 24      Host bits : 8
+   ```
+   - All the subnetting happens inside the last octet, because that is where the 8 host bits are.
+
+   Step 2 — how many host bits does "48 hosts" need?
+   - In every subnet two addresses are reserved: the first is the `network address` and the last is the `broadcast address`. So with `h` host bits:
+   ```
+      usable hosts = 2^h - 2
+   ```
+   ```
+      h = 5  ->  2^5 - 2 = 30   hosts    too few  (30 < 48)
+      h = 6  ->  2^6 - 2 = 62   hosts    OK       (62 >= 48)
+      h = 7  ->  2^7 - 2 = 126  hosts    OK
+      h = 8  ->  2^8 - 2 = 254  hosts    but then there is only ONE subnet
+   ```
+   - So the host bits must be **6 or 7**. Fewer than 6 cannot hold 48 hosts; 8 leaves no bits to make subnets with.
+
+   Step 3 — check the "at least 2 subnets" condition
+   ```
+      Bits borrowed for subnets = 8 - h
+
+      h = 7  ->  1 bit borrowed  ->  2^1 = 2 subnets     OK (at least 2)
+      h = 6  ->  2 bits borrowed ->  2^2 = 4 subnets     OK (more than 2)
+   ```
+   - Both choices satisfy both conditions, which is exactly why the question says **two** possible masks.
+
+   Step 4 — write the two masks
+   ```
+      h = 7 :  last octet = 1000 0000  = 128  ->  255.255.255.128  = /25
+      h = 6 :  last octet = 1100 0000  = 192  ->  255.255.255.192  = /26
+   ```
+
+   The two answers side by side
+
+   | Item | Option 1 | Option 2 |
+   |---|---|---|
+   | Subnet mask | **255.255.255.128** | **255.255.255.192** |
+   | CIDR | /25 | /26 |
+   | Bits borrowed | 1 | 2 |
+   | Host bits | 7 | 6 |
+   | Number of subnets | 2 | 4 |
+   | Addresses per subnet | 128 | 64 |
+   | Usable hosts per subnet | 126 | 62 |
+   | Block size | 128 | 64 |
+
+   The actual subnets
+   ```
+      With /25  (255.255.255.128) , block size 128
+
+         Subnet 1 : 195.1.1.0    hosts 195.1.1.1   - 195.1.1.126   bcast 195.1.1.127
+         Subnet 2 : 195.1.1.128  hosts 195.1.1.129 - 195.1.1.254   bcast 195.1.1.255
+
+      With /26  (255.255.255.192) , block size 64
+
+         Subnet 1 : 195.1.1.0    hosts 195.1.1.1   - 195.1.1.62    bcast 195.1.1.63
+         Subnet 2 : 195.1.1.64   hosts 195.1.1.65  - 195.1.1.126   bcast 195.1.1.127
+         Subnet 3 : 195.1.1.128  hosts 195.1.1.129 - 195.1.1.190   bcast 195.1.1.191
+         Subnet 4 : 195.1.1.192  hosts 195.1.1.193 - 195.1.1.254   bcast 195.1.1.255
+   ```
+
+   Which one to actually use
+   - `/26` is the better engineering choice. It still gives 62 hosts per subnet (enough for 48, with room to grow) but produces 4 subnets instead of 2, so fewer addresses are wasted.
+   - `/25` wastes 126 - 48 = 78 addresses in every subnet, and it leaves no spare subnet for future use.
+
+   Points to note
+   - Work out the **host** requirement first, then see how many subnets fall out. Starting from the subnet count is the usual cause of a wrong answer here.
+   - The block size is simply `256 - (last octet of the mask)`: `256 - 128 = 128`, `256 - 192 = 64`. Subnet addresses then count up in steps of that block size.
+   - Do not forget the "-2" in `2^h - 2`. With `h = 6` the subnet has 64 addresses but only **62** usable hosts.
 
 ### IP Address Classes & Public/Private Ranges (28)
 
@@ -18216,7 +18294,7 @@ Answer:
 
     - Frame size: minimum 64 bytes, maximum 1518 bytes, not counting the preamble and SFD. A jumbo frame extends the data field up to 9000 bytes but is outside the standard.
 
-## Physical Layer & Optical Fiber (Attenuation & Power Budget) (13)
+## Physical Layer & Optical Fiber (Attenuation & Power Budget) (14)
 
 1. **A fiber optic network is designed using single-mode fiber with an attenuation of 0.35 dB/km. The network includes a splitter with a 14 dB loss as specified in the datasheet. Additionally, there are two mechanical splices (each with 0.1 dB loss) and two connectors (each with 0.75 dB loss). Given the following parameters:**
    * **Transmitter Power: 5 dBm**
@@ -18676,6 +18754,85 @@ Answer:
 | Cost | Lower | Higher |
 | Typical use | LAN, data centre, building backbone | WAN, metro, submarine |
 
+14. **Answer the following:** *[BTCL Assistant Engineer (CSE) 10.01.2017]*
+   (a) The attenuation of a signal is -10dB. What is the final signal power of it was originally 5W?
+   (b) A signal has passed through three cascaded amplifiers, each with a 4dB gain.
+   (c) If the bandwidth of the channel is 5Kbps, how long does it take to send a frame of 100000 bits out of this device?
+
+   Answer: `(a) 0.5 W`, `(b) total gain = 12 dB, which is a power ratio of about 15.85`, `(c) 20 seconds`.
+
+   The one formula behind (a) and (b)
+   ```
+                      P2
+      dB = 10 log10 ( -- )          P1 = power in , P2 = power out
+                      P1
+   ```
+   - A **negative** dB value means the signal lost power (`attenuation`); a **positive** value means it gained power (`amplification`).
+   - The decibel is a `relative` unit — it compares two powers, it never states a power on its own.
+
+   (a) Attenuation of -10 dB with an input of 5 W
+   ```
+      -10 = 10 log10 (P2 / 5)
+
+      -1  = log10 (P2 / 5)
+
+      P2/5 = 10^(-1) = 0.1
+
+      P2 = 5 x 0.1 = 0.5 W
+   ```
+   ```
+      Final signal power = 0.5 W
+   ```
+   - Useful shortcut to remember: **every -10 dB divides the power by 10**, and every +10 dB multiplies it by 10. Likewise -3 dB halves the power and +3 dB doubles it.
+
+   (b) Three cascaded amplifiers of 4 dB each
+   - When stages are connected one after another, their power **ratios multiply**, so their **decibel values simply add**. That is the main reason engineers work in dB at all.
+   ```
+      Total gain = 4 + 4 + 4 = 12 dB
+   ```
+   ```
+      As a plain power ratio :
+
+         12 = 10 log10 (P_out / P_in)
+         1.2 = log10 (P_out / P_in)
+         P_out / P_in = 10^1.2 = 15.85
+
+      So the output power is about 15.85 times the input power.
+   ```
+   ```
+      Check by multiplying the ratios instead of adding the dB :
+
+         4 dB  -> 10^0.4 = 2.512 times
+         2.512 x 2.512 x 2.512 = 15.85     same answer
+   ```
+   - If the input power were, say, 1 mW, the output would be `1 x 15.85 = 15.85 mW`.
+
+   (c) Time to send a 100,000-bit frame over a 5 Kbps channel
+   ```
+      Transmission time =  frame size (bits) / data rate (bits per second)
+   ```
+   ```
+      5 Kbps = 5 x 1000 = 5,000 bits per second
+
+                     100,000 bits
+      Time  =  ----------------------  =  20 seconds
+                 5,000 bits/second
+   ```
+   - Note what the question calls "bandwidth" is given in **Kbps**, which is a data rate in bits per second, not a frequency range in Hz. Divide bits by bits-per-second and the answer comes out in seconds.
+
+   Summary of the three answers
+
+   | Part | Working | Answer |
+   |---|---|---|
+   | (a) | `5 x 10^(-10/10)` | **0.5 W** |
+   | (b) | `4 + 4 + 4` | **12 dB** (power ratio about **15.85**) |
+   | (c) | `100000 / 5000` | **20 seconds** |
+
+   Points to note
+   - Use `10 log10` for **power** ratios and `20 log10` for **voltage** ratios. Using the wrong one doubles or halves the dB answer.
+   - In a long link, add up every gain and loss in dB to get the end-to-end figure: `total dB = (sum of gains) - (sum of losses)`. This is how an optical fibre power budget is calculated.
+   - Keep the units straight in (c): `Kbps` here means `1000 bits/s`, and this is transmission time only — propagation delay through the medium is a separate quantity.
+
 ## Network Services (DHCP, NAT) (11)
 
 1. **NAT Stands for __________?** *[BARI Assistant Maintenance Engineer 10.05.2024 compact it 1461 (ET: N/A)]*
@@ -19045,7 +19202,7 @@ Answer:
     - DHCPRELEASE returns the address when the host shuts down. If the lease expires with no renewal, the address goes back to the pool.
     - If the DHCP server is on a different subnet, a relay agent on the router forwards the client's broadcast to it.
 
-11. **Write the disadvantage of manual IP. Name the protocol of dynamic IP assigning. DHCP how works?** *[BTCL Assistant Manager (Technical) 2017 compact it 1255 (ET: N/A)]*
+11. **Write the disadvantage of manual IP. Name the protocol of dynamic IP assigning. DHCP how works?** *[BTCL Assistant Manager (Technical) 2017 compact it 1255 (ET: N/A)], [BTCL Assistant Engineer (CSE) 10.01.2017]*
 
 Answer:
 
