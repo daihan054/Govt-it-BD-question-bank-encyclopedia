@@ -20,7 +20,11 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    (d) Super computer
 
    answer: b — Micro computer  
-   explanation: **Correct answer: (b) Micro computer.** A microcomputer, such as a desktop or laptop PC, is the smallest and least powerful of the four classes listed.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Micro computer.** A microcomputer, such as a desktop or laptop PC, is the smallest and least powerful of the four classes listed.
 
    Computers are often grouped by size and power. A *microcomputer* is built around a single microprocessor (one CPU chip) and is made for one user at a time. A *minicomputer* is bigger and can serve several users at once. A *mainframe* serves hundreds or thousands of users, for example in a bank. A *supercomputer* is the fastest of all and is used for heavy scientific calculations.
 
@@ -41,6 +45,8 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    - Order by power: Super > Mainframe > Mini > Micro.
    - Supercomputer speed is measured in FLOPS (floating-point operations per second).
 
+   </details>
+
 2. **A device that works in conjunction with a computer but not as part of it is called** *[nipu bhai mcq 195]*  
    (a) Microprocessor  
    (b) Peripheral device  
@@ -48,7 +54,11 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    (d) Memory
 
    answer: b — Peripheral device  
-   explanation: **Correct answer: (b) Peripheral device.** A peripheral device is connected to a computer and works with it, but it is not part of the computer's core (the CPU and main memory).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Peripheral device.** A peripheral device is connected to a computer and works with it, but it is not part of the computer's core (the CPU and main memory).
 
    The core of a computer is the CPU (central processing unit, which does the processing) and the main memory (which holds running programs and data). Anything plugged in from outside to give data in, take results out, or store data is called a *peripheral*. A printer, scanner, keyboard, mouse, external hard disk and webcam are all peripherals. The computer can still be a computer without one particular peripheral, which is why it is "not part of it".
 
@@ -64,6 +74,8 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    - Both input and output: touch screen, modem, network card.
    - A *device driver* is the software that lets the OS talk to a peripheral.
 
+   </details>
+
 3. **Digital computers are more widely used as compared to analog computers because they are** *[nipu bhai mcq 195]*  
    (a) Easier to maintain  
    (b) Less expensive  
@@ -71,7 +83,11 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    (d) Useful over wider ranges of problem types
 
    answer: d — Useful over wider ranges of problem types  
-   explanation: **Correct answer: (d) Useful over wider ranges of problem types.** A digital computer is a general-purpose machine: by changing the program, it can solve almost any kind of problem.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Useful over wider ranges of problem types.** A digital computer is a general-purpose machine: by changing the program, it can solve almost any kind of problem.
 
    An *analog computer* works on continuously changing physical quantities such as voltage, pressure or temperature. It is usually built for one narrow kind of job, for example solving a particular set of differential equations or showing speed on a speedometer. A *digital computer* works on discrete numbers (0 and 1). Because it follows stored instructions, the same machine can do accounting, play games, process images or run scientific simulations. This flexibility is the main reason digital computers replaced analog ones in most places.
 
@@ -88,6 +104,8 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    | Purpose | Special purpose | General purpose | Special (e.g. ICU, hospital) |
    | Example | Speedometer, thermometer, slide rule | PC, laptop | ECG machine, petrol pump unit |
 
+   </details>
+
 4. **Fourth-generation computers are mainly based on:** *[nipu bhai mcq clouditorg exam]*  
    (a) Vacuum tubes  
    (b) Transistors  
@@ -95,7 +113,11 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    (d) Artificial intelligence
 
    answer: c — VLSI circuits  
-   explanation: **Correct answer: (c) VLSI circuits.** Fourth-generation computers (about 1971–1980) were built with Very Large Scale Integration (VLSI) chips, which made the microprocessor possible.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) VLSI circuits.** Fourth-generation computers (about 1971–1980) were built with Very Large Scale Integration (VLSI) chips, which made the microprocessor possible.
 
    *Integration* means putting many electronic parts, mainly transistors, on one small silicon chip. With VLSI, thousands of transistors could be placed on a single chip. This allowed the whole CPU to fit on one chip, called a *microprocessor* (the Intel 4004 of 1971 was the first). Computers became small, cheap and personal, and the IBM PC and Apple II belong to this generation.
 
@@ -117,6 +139,8 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    - Integration levels: SSI (up to ~10 gates) → MSI (~100) → LSI (~1,000) → VLSI (thousands to lakhs of transistors) → ULSI (millions).
    - First microprocessor: Intel 4004 (1971), a 4-bit chip.
 
+   </details>
+
 5. **Which of the following is NOT one of the main functional units of a computer?** *[nipu bhai mcq clouditorg exam]*  
    (a) Input unit  
    (b) Arithmetic & Logic Unit  
@@ -124,7 +148,11 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    (d) Compiler
 
    answer: d — Compiler  
-   explanation: **Correct answer: (d) Compiler.** A compiler is a piece of software that translates a program; it is not a hardware unit of the computer.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Compiler.** A compiler is a piece of software that translates a program; it is not a hardware unit of the computer.
 
    A computer has five basic *functional units*, that is, hardware blocks that each do one job:
    - **Input unit** takes data and instructions in (keyboard, mouse).
@@ -146,6 +174,8 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    - The control unit is called the "nerve centre"; the CPU is called the "brain" of the computer.
    - Compiler, interpreter and assembler are *language translators* (system software), not hardware.
 
+   </details>
+
 6. **Super computers are mainly useful for** *[nipu bhai mcq 712]*  
    (a) Mathematical intensive scientific applications  
    (b) Data-retrieval operations  
@@ -153,7 +183,11 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    (d) All of the above
 
    answer: a — Mathematical intensive scientific applications  
-   explanation: **Correct answer: (a) Mathematical intensive scientific applications.** Supercomputers are built to do huge amounts of number crunching very fast, so their main use is heavy scientific and engineering calculation.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Mathematical intensive scientific applications.** Supercomputers are built to do huge amounts of number crunching very fast, so their main use is heavy scientific and engineering calculation.
 
    A *supercomputer* is the fastest kind of computer of its time. It uses thousands of processors working in parallel. Its speed is measured in *FLOPS* (floating-point operations per second, that is, calculations with decimal numbers), not in MIPS like ordinary computers. Typical jobs are weather forecasting, climate modelling, nuclear and space research, molecular modelling and code breaking. All of these need billions of mathematical operations.
 
@@ -168,6 +202,8 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    - Cray-1 (1976) is a famous early supercomputer.
    - Mainframe → many users and transactions; supercomputer → speed of calculation.
 
+   </details>
+
 7. **A digital computer did not score over, an analog computer in terms of** *[nipu bhai mcq 712]*  
    (a) speed  
    (b) accuracy  
@@ -175,7 +211,11 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    (d) cost
 
    answer: b — accuracy  
-   explanation: **Correct answer: (b) accuracy.** This is the answer given by the standard question banks (the book and Byjus both key "accuracy"). Note that the question is poorly worded: in modern practice a digital computer is usually *more* accurate than an analog one.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) accuracy.** This is the answer given by the standard question banks (the book and Byjus both key "accuracy"). Note that the question is poorly worded: in modern practice a digital computer is usually *more* accurate than an analog one.
 
    The idea behind the key is this. An *analog computer* measures a real, continuous quantity (like a voltage) directly, so in principle it is not limited to a fixed number of digits. A *digital computer* stores every value in a fixed number of bits, so numbers such as 1/3 or π are always rounded a little. In that narrow sense the old textbooks said the digital computer did not "score over" (beat) the analog computer in accuracy. In speed, reliability and cost of general use, digital computers clearly won.
 
@@ -197,6 +237,8 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    - Analog examples: speedometer, voltmeter, thermometer, slide rule.
    - Hybrid computer = analog + digital (e.g. ICU patient monitor).
 
+   </details>
+
 8. **In analog computer** *[nipu bhai mcq 712]*  
    (a) input is first converted to digital form  
    (b) input is never converted to digital form  
@@ -204,7 +246,11 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    (d) all of them
 
    answer: b — input is never converted to digital form  
-   explanation: **Correct answer: (b) input is never converted to digital form.** An analog computer works directly on continuous physical quantities, so there is no step that turns the input into digital numbers.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) input is never converted to digital form.** An analog computer works directly on continuous physical quantities, so there is no step that turns the input into digital numbers.
 
    An *analog signal* changes smoothly and can take any value in a range, for example a voltage that rises from 2.1 V to 2.7 V. An *analog computer* feeds such signals straight into circuits (adders, integrators, multipliers built from amplifiers) or into mechanical parts like gears. The result also comes out as a continuous quantity, usually shown by a pointer on a dial or a line on a graph. Converting to digital form (0s and 1s) is what a *digital* computer needs, and it is done by an *ADC* (analog-to-digital converter).
 
@@ -219,6 +265,8 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    - Analog computer examples: speedometer, thermometer, voltmeter, slide rule, differential analyser.
    - A *hybrid computer* uses both analog and digital parts, with ADC/DAC between them.
 
+   </details>
+
 9. **Which of the following is the first generation of computer?** *[nipu bhai mcq 712]*  
    (a) EDSAC  
    (b) IBM-1401  
@@ -226,7 +274,11 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    (d) ICL-2900
 
    answer: a — EDSAC  
-   explanation: **Correct answer: (a) EDSAC.** EDSAC (Electronic Delay Storage Automatic Calculator) was a vacuum-tube machine built at Cambridge University, UK, that ran its first program in 1949, so it belongs to the first generation.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) EDSAC.** EDSAC (Electronic Delay Storage Automatic Calculator) was a vacuum-tube machine built at Cambridge University, UK, that ran its first program in 1949, so it belongs to the first generation.
 
    A *first-generation* computer used vacuum tubes for its circuits. EDSAC is also famous as the first practical *stored-program* computer in regular service. A stored-program computer keeps its instructions in memory together with its data, which is the von Neumann idea used by almost every computer today. EDSAC used mercury delay lines as memory.
 
@@ -249,6 +301,8 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    - First commercial computer in the USA: UNIVAC I (1951).
    - First stored-program computer to run a program: Manchester "Baby" (1948); first in regular use: EDSAC (1949).
 
+   </details>
+
 10. **Chief component of first generation computer was** *[nipu bhai mcq 712]*  
    (a) transistors  
    (b) vacuum tubes and valves  
@@ -256,7 +310,11 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    (d) none of them
 
    answer: b — vacuum tubes and valves  
-   explanation: **Correct answer: (b) vacuum tubes and valves.** First-generation computers (about 1946–1959) used vacuum tubes, also called thermionic valves, as their main switching parts.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) vacuum tubes and valves.** First-generation computers (about 1946–1959) used vacuum tubes, also called thermionic valves, as their main switching parts.
 
    A *vacuum tube* is a glass tube with the air removed. A heated metal part inside gives off electrons, and the flow of electrons can be switched on or off. This lets the tube act as a switch for 0 and 1, or as an amplifier. Because tubes were large, used a lot of power and gave off much heat, first-generation computers filled whole rooms and often broke down. ENIAC, for example, had about 18,000 vacuum tubes. These machines used machine language and punched cards, and magnetic drums were used as memory.
 
@@ -275,6 +333,8 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    - 4th gen: VLSI microprocessor; PCs.
    - 5th gen: ULSI and artificial intelligence.
 
+   </details>
+
 11. **Modern Computer are very reliable but they are not** *[nipu bhai mcq 713]*  
    (a) fast  
    (b) powerful  
@@ -282,7 +342,11 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    (d) cheap
 
    answer: c — infallible  
-   explanation: **Correct answer: (c) infallible.** *Infallible* means "never able to make a mistake". Computers are reliable, but they are not infallible.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) infallible.** *Infallible* means "never able to make a mistake". Computers are reliable, but they are not infallible.
 
    A computer does exactly what its program tells it to do, very fast and very consistently. That makes it *reliable*. However, it can still give wrong results: the program may have a bug, the input data may be wrong, or a part of the hardware may fail. This is summed up by the phrase **GIGO — Garbage In, Garbage Out**: if wrong data goes in, wrong results come out. A computer also cannot think for itself or judge whether its answer makes sense.
 
@@ -296,6 +360,8 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    - Limitations: no intelligence (no IQ), no feelings, no decision-making of its own, depends fully on instructions.
    - GIGO = Garbage In, Garbage Out.
 
+   </details>
+
 12. **Which of the following required large computer memory?** *[nipu bhai mcq 713]*  
    (a) imaging  
    (b) graphics  
@@ -303,7 +369,11 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    (d) all of them
 
    answer: d — all of them  
-   explanation: **Correct answer: (d) all of them.** Imaging, graphics and voice are all *multimedia* data, and every one of them needs much more memory than plain text.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) all of them.** Imaging, graphics and voice are all *multimedia* data, and every one of them needs much more memory than plain text.
 
    Text is stored as characters, usually 1 byte each, so a full page of text is only a few kilobytes. Multimedia is different:
    - An **image** is stored as millions of *pixels* (tiny dots), and each pixel needs several bytes for its colour.
@@ -320,6 +390,8 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    - Compression saves space: JPEG/PNG for images, MP3 for audio, MP4 for video.
    - Video needs the most memory of all multimedia types.
 
+   </details>
+
 13. **Super Computer was invented by** *[nipu bhai mcq 714]*  
    (a) J.H. Van Tassel  
    (b) J.C Perrier  
@@ -327,7 +399,11 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    (d) A.J. Garnering
 
    answer: a — J.H. Van Tassel  
-   explanation: **Correct answer (as keyed): (a) J.H. Van Tassel.** This is the answer printed in the book and in the common Indian/Bangladeshi quiz banks. Be careful: no reliable history source supports it. In real computing history, **Seymour Cray** is called the *father of supercomputing*, and he is not among the options.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer (as keyed): (a) J.H. Van Tassel.** This is the answer printed in the book and in the common Indian/Bangladeshi quiz banks. Be careful: no reliable history source supports it. In real computing history, **Seymour Cray** is called the *father of supercomputing*, and he is not among the options.
 
    A *supercomputer* is the fastest type of computer of its time, used for very heavy scientific calculations. Seymour Cray designed the **CDC 6600** in 1964 at Control Data Corporation. It is widely called the first supercomputer. He later started Cray Research and built the famous **Cray-1** (1976). So if an exam gives "Seymour Cray" as an option, choose it. If it gives only these four names, the expected answer is Van Tassel.
 
@@ -342,6 +418,8 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    - India's first supercomputer: PARAM 8000 (1991).
    - Father of the computer: Charles Babbage; father of modern computer science: Alan Turing.
 
+   </details>
+
 14. **Second Generations computers were developed during** *[nipu bhai mcq 714]*  
    (a) 1949 to 1955  
    (b) 1956 to 1965  
@@ -349,7 +427,11 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    (d) 1970 to 1990
 
    answer: b — 1956 to 1965  
-   explanation: **Correct answer: (b) 1956 to 1965.** Second-generation computers used transistors and were built from the mid/late 1950s to about 1965.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 1956 to 1965.** Second-generation computers used transistors and were built from the mid/late 1950s to about 1965.
 
    The *transistor* was invented at Bell Labs in 1947. It is a small semiconductor switch that replaced the vacuum tube. Transistor computers started to appear around 1956 (for example the TX-0) and became common from about 1959. Different books give slightly different start years (1956, 1957 or 1959), but all of them end the second generation around 1963–1965, when integrated circuits took over. Of the four options, only 1956 to 1965 fits this period. Transistors made computers smaller, faster, cheaper, more reliable and cooler than tube machines.
 
@@ -371,6 +453,8 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    - Second-generation features: transistors, magnetic core memory, assembly language, early high-level languages (FORTRAN, COBOL), batch processing.
    - Examples: IBM 1401, IBM 7094, CDC 1604, UNIVAC 1108.
 
+   </details>
+
 15. **The special files of DOS are** *[nipu bhai mcq 715]*  
    (a) COM  
    (b) EXE  
@@ -378,7 +462,11 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    (d) all of them
 
    answer: d — all of them  
-   explanation: **Correct answer: (d) all of them.** In MS-DOS, files with the extensions **.COM**, **.EXE** and **.BAT** are the special *executable* files: DOS can run each of them directly by typing its name.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) all of them.** In MS-DOS, files with the extensions **.COM**, **.EXE** and **.BAT** are the special *executable* files: DOS can run each of them directly by typing its name.
 
    An *extension* is the part of a file name after the dot. DOS looks at it to decide whether a file is a program.
    - **.COM** (command file): the oldest and simplest program format. The whole program must fit in one 64 KB memory segment.
@@ -395,6 +483,8 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    - AUTOEXEC.BAT runs automatically at start-up; CONFIG.SYS sets up the system.
    - Internal commands (inside COMMAND.COM): DIR, COPY, DEL, CLS, TYPE. External commands (separate files): FORMAT, CHKDSK, XCOPY.
 
+   </details>
+
 16. **One computer that is not considered a portable computer is** *[nipu bhai mcq 715]*  
    (a) minicomputer  
    (b) a laptop computer  
@@ -402,7 +492,11 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    (d) none of them
 
    answer: a — minicomputer  
-   explanation: **Correct answer: (a) minicomputer.** A minicomputer is a mid-sized, multi-user machine that stays in one place, so it is not a portable computer.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) minicomputer.** A minicomputer is a mid-sized, multi-user machine that stays in one place, so it is not a portable computer.
 
    A *portable computer* is one designed to be carried and used anywhere. It has its own screen and keyboard and usually runs on a battery. Laptops, notebooks, tablets, palmtops and smartphones are portable. A *minicomputer* (for example DEC's PDP-11) is bigger than a PC and serves many users through terminals. It sits in a room or a rack and needs mains power, so nobody counts it as portable.
 
@@ -416,6 +510,8 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    - Not portable: desktop, workstation, minicomputer, mainframe, supercomputer.
    - Smallest of the micro family by size: palmtop/handheld.
 
+   </details>
+
 17. **Most important advantages of an IC is its** *[nipu bhai mcq 717], [nipu bhai mcq 718]*  
    (a) easy replacement in case of circuit failure  
    (b) extremely high reliability  
@@ -423,7 +519,11 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    (d) low powers consumption
 
    answer: b — extremely high reliability  
-   explanation: **Correct answer: (b) extremely high reliability.** The biggest advantage of an IC is that it rarely fails, because all its parts are made together on one piece of silicon.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) extremely high reliability.** The biggest advantage of an IC is that it rarely fails, because all its parts are made together on one piece of silicon.
 
    An *integrated circuit (IC)*, or chip, contains many transistors, resistors and capacitors, all formed on a single small piece of silicon. In an older circuit built from separate parts, every part was joined by soldered wires, and each joint was a place where the circuit could break. An IC has almost no such external joints, so it is far more reliable. ICs are also smaller, lighter, faster, cheaper in bulk and use less power, but reliability is usually named as the *most important* advantage.
 
@@ -441,6 +541,8 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    - ICs defined the third generation of computers.
    - Drawbacks of ICs: cannot handle high power, inductors are hard to build inside, a faulty chip must be replaced as a whole.
 
+   </details>
+
 18. **The act of retrieving existing data from memory is called** *[nipu bhai mcq 717]*  
    (a) read-out  
    (b) read from  
@@ -448,7 +550,11 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    (d) all of them
 
    answer: d — all of them  
-   explanation: **Correct answer: (d) all of them.** Taking data that is already stored in memory is called a *read* operation, and "read", "read from" and "read-out" are all names for the same act.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) all of them.** Taking data that is already stored in memory is called a *read* operation, and "read", "read from" and "read-out" are all names for the same act.
 
    Memory supports two basic operations. A **read** copies the data stored at an address so the CPU can use it; the data in memory stays unchanged, so a normal read is *non-destructive*. A **write** stores new data at an address and replaces whatever was there. Because older books used different wordings, "read-out" and "read from" both describe the same retrieving step.
 
@@ -461,6 +567,8 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    - Time to complete one read is called *access time*.
    - ROM = Read Only Memory: you can read it but normally cannot write to it.
 
+   </details>
+
 19. **All modern computer operate on** *[nipu bhai mcq 717]*  
    (a) information  
    (b) floppies  
@@ -468,7 +576,11 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    (d) word
 
    answer: c — data  
-   explanation: **Correct answer: (c) data.** A computer takes in *data*, processes it, and gives out *information*.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) data.** A computer takes in *data*, processes it, and gives out *information*.
 
    *Data* means raw facts and figures, such as a list of marks: 65, 72, 81. On its own, it may not mean much. *Information* is data that has been processed into a meaningful form, such as "the class average is 72.7". So the computer operates on data, and information is the result. This cycle is called **Input → Process → Output (IPO)**.
 
@@ -483,6 +595,8 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    - Smallest unit of data: bit; 8 bits = 1 byte; 4 bits = 1 nibble.
    - A *word* is the number of bits a CPU processes at one time (word length: 16, 32 or 64 bits).
 
+   </details>
+
 20. **The first electronic computer in the world was** *[nipu bhai mcq 718]*  
    (a) UNIVAC  
    (b) EDVAC  
@@ -490,7 +604,11 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    (d) all of them
 
    answer: c — ENIAC  
-   explanation: **Correct answer: (c) ENIAC.** ENIAC (Electronic Numerical Integrator and Computer), completed in 1946 in the USA, is counted as the world's first general-purpose electronic digital computer.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) ENIAC.** ENIAC (Electronic Numerical Integrator and Computer), completed in 1946 in the USA, is counted as the world's first general-purpose electronic digital computer.
 
    ENIAC was built by John Presper Eckert and John Mauchly at the University of Pennsylvania. It used about 18,000 vacuum tubes, weighed about 30 tonnes and filled a large room. It was programmed by setting switches and plugging cables, because it could not store its program in memory. Later machines solved that problem.
 
@@ -511,6 +629,8 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
 
    - Bangladesh's first computer: IBM 1620, installed at the Atomic Energy Centre, Dhaka, in 1964.
 
+   </details>
+
 21. **Which statement is valid about computer program?** *[nipu bhai mcq 718]*  
    (a) it is understood by a computer  
    (b) it is understood by programmer  
@@ -518,7 +638,11 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    (d) all of them
 
    answer: d — all of them  
-   explanation: **Correct answer (as keyed): (d) all of them.** A program is written so the programmer can read it, translated so the computer can run it, and used by the user, so the book accepts all three statements. Note the question is loosely worded: a similar quiz bank keys "both computer and programmer", which is not printed here.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer (as keyed): (d) all of them.** A program is written so the programmer can read it, translated so the computer can run it, and used by the user, so the book accepts all three statements. Note the question is loosely worded: a similar quiz bank keys "both computer and programmer", which is not printed here.
 
    A *computer program* is a set of instructions that tells the computer what to do. The programmer writes it in a high-level language such as C or Python; this human-readable form is called *source code*. A *compiler* or *interpreter* then translates it into *machine code* (0s and 1s), the only language the CPU understands directly. The *user* runs the finished program and understands what it does through its screens and menus, even without reading its code.
 
@@ -532,6 +656,8 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    - Machine language is the only language a computer understands directly.
    - Translators: compiler (whole program at once), interpreter (line by line), assembler (assembly → machine code).
 
+   </details>
+
 22. **An error in computer data is called** *[nipu bhai mcq 719]*  
    (a) chip  
    (b) bug  
@@ -539,7 +665,11 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    (d) storage
 
    answer: b — bug  
-   explanation: **Correct answer: (b) bug.** An error in a program or in computer data is called a *bug*, and finding and removing it is called *debugging*.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) bug.** An error in a program or in computer data is called a *bug*, and finding and removing it is called *debugging*.
 
    The word became famous in 1947, when Grace Hopper's team found a real moth stuck inside a relay of the Harvard Mark II computer. They taped it into the log book as the "first actual case of bug being found". Today a bug means any mistake that makes a program behave wrongly. Programmers use a tool called a *debugger* to run a program step by step and locate bugs.
 
@@ -553,6 +683,8 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    - Debugging = finding and fixing bugs; debugger = the tool used for it.
    - Grace Hopper also built one of the first compilers and helped create COBOL.
 
+   </details>
+
 23. **Which of the following is the unit to express the memory of a computer?** *[nipu bhai mcq 716]*  
    (a) complier  
    (b) bus  
@@ -560,7 +692,11 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    (d) clone
 
    answer: c — byte  
-   explanation: **Correct answer: (c) byte.** Computer memory is measured in bytes and in larger units built from bytes, such as KB, MB, GB and TB.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) byte.** Computer memory is measured in bytes and in larger units built from bytes, such as KB, MB, GB and TB.
 
    The smallest unit of data is the *bit* (binary digit), which is either 0 or 1. Eight bits make one *byte*, which is enough to store one character such as "A". Memory size, file size and storage capacity are all expressed in bytes and their multiples.
 
@@ -583,6 +719,8 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
 
    - Order: bit < nibble < byte < KB < MB < GB < TB < PB < EB < ZB < YB.
 
+   </details>
+
 24. **Which statement is valid?** *[nipu bhai mcq 718]*  
    (a) 1 KB = 1024 bytes  
    (b) 1 MB = 2048 bytes  
@@ -590,7 +728,11 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    (d) 1 KB = 1000 bytes
 
    answer: a — 1 KB = 1024 bytes  
-   explanation: **Correct answer: (a) 1 KB = 1024 bytes.** Computer memory works in powers of two, so 1 kilobyte is $2^{10}$ = 1024 bytes.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 1 KB = 1024 bytes.** Computer memory works in powers of two, so 1 kilobyte is $2^{10}$ = 1024 bytes.
 
    Inside a computer everything is binary, so memory sizes grow in powers of 2. The power of 2 closest to one thousand is $2^{10}$ = 1024, so that number was chosen as the "kilo" for memory. In the same way, 1 MB = 1024 KB = $2^{20}$ bytes, and 1 GB = 1024 MB = $2^{30}$ bytes.
 
@@ -605,6 +747,8 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    - The official binary names are KiB, MiB and GiB (kibibyte, mebibyte, gibibyte).
    - 1 byte = 8 bits; 1 nibble = 4 bits.
 
+   </details>
+
 25. **Human beings are referred to as Homosapinens, which device is called Silicon Sapiens?** *[nipu bhai mcq 711]*  
    (a) monitor  
    (b) hardware  
@@ -612,7 +756,11 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    (d) computer
 
    answer: d — computer  
-   explanation: **Correct answer: (d) computer.** Human beings are called *Homo sapiens* ("wise man"), and the computer is jokingly called *Silicon Sapiens* because its "brain" is made of silicon chips.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) computer.** Human beings are called *Homo sapiens* ("wise man"), and the computer is jokingly called *Silicon Sapiens* because its "brain" is made of silicon chips.
 
    The name compares a human to a computer. Like a thinking person, a computer takes in information, processes it and produces an answer. But instead of living brain cells, it uses integrated circuits (ICs) made of silicon, a semiconductor material. Quiz sites such as Testbook and Byjus give "computer" as the answer.
 
@@ -626,6 +774,8 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    - "In silico" means "done on a computer or by computer simulation".
    - The CPU is called the "brain" of the computer.
 
+   </details>
+
 26. **A term associated with the comparison of processing speeds of different computer system is** *[nipu bhai mcq 714]*  
    (a) EFTS  
    (b) MPG  
@@ -633,7 +783,11 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    (d) CFPS
 
    answer: c — MIPS  
-   explanation: **Correct answer: (c) MIPS.** MIPS stands for *Million Instructions Per Second*. It is a common way to compare how fast different processors are.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) MIPS.** MIPS stands for *Million Instructions Per Second*. It is a common way to compare how fast different processors are.
 
    A processor carries out *instructions*, the small basic steps of a program such as "add", "load" or "compare". If a CPU completes 500 million instructions every second, its speed is 500 MIPS. MIPS is simple, but it is not a perfect measure: one instruction on one CPU may do more work than one instruction on another, so MIPS is best used to compare similar machines.
 
@@ -654,6 +808,8 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
 
    - Printer speed: CPS (characters per second), LPM (lines per minute), PPM (pages per minute).
 
+   </details>
+
 27. **What is meant by a dedicated computer?** *[nipu bhai mcq 715]*  
    (a) which is used by one person only  
    (b) which is assigned one and only task  
@@ -661,7 +817,11 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    (d) which is meant for application software
 
    answer: b — which is assigned one and only task  
-   explanation: **Correct answer: (b) which is assigned one and only task.** A *dedicated computer* is a computer set aside to do one particular job only.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) which is assigned one and only task.** A *dedicated computer* is a computer set aside to do one particular job only.
 
    "Dedicated" means "given fully to one purpose". A dedicated computer runs just one application or service all the time. Examples are a computer used only as a file server, a machine that only controls the traffic lights of a junction, or an ATM computer. In networking, a *dedicated server* is a computer that only serves the network (for files, printing or e-mail) and is not used as a normal user's desktop.
 
@@ -676,6 +836,8 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    - *Embedded system*: a small computer built inside another device to do one job, e.g. in a washing machine, microwave or car.
    - Dedicated server vs non-dedicated server: the second one is also used as a workstation.
 
+   </details>
+
 28. **UNIVAC is** *[nipu bhai mcq 713]*  
    (a) Universal Automatic Computer  
    (b) Universal Array Computer  
@@ -683,7 +845,11 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    (d) Unvalued Automatic Computer
 
    answer: a — Universal Automatic Computer  
-   explanation: **Correct answer: (a) Universal Automatic Computer.** UNIVAC stands for UNIVersal Automatic Computer.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Universal Automatic Computer.** UNIVAC stands for UNIVersal Automatic Computer.
 
    UNIVAC I was designed by J. Presper Eckert and John Mauchly, the same people who built ENIAC. It was delivered to the US Census Bureau in 1951 and is known as the **first commercial computer** made in the USA. It became famous in 1952 when it correctly predicted the result of the US presidential election. UNIVAC I used vacuum tubes, so it is a first-generation computer, and it was one of the first to store data on magnetic tape.
 
@@ -702,6 +868,8 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
 
    - First commercial computer overall: Ferranti Mark 1 (UK, 1951); in the USA: UNIVAC I.
 
+   </details>
+
 29. **A typical modern computer uses** *[nipu bhai mcq 712]*  
    (a) Magnetic cores for secondary storage  
    (b) LSI chips  
@@ -709,7 +877,11 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    (d) More than 10,000 vaccum tubes
 
    answer: b — LSI chips  
-   explanation: **Correct answer: (b) LSI chips.** Modern computers are built from integrated-circuit chips, and among the options only LSI (Large Scale Integration) chips match that.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) LSI chips.** Modern computers are built from integrated-circuit chips, and among the options only LSI (Large Scale Integration) chips match that.
 
    *Large Scale Integration* means placing thousands of transistors on one silicon chip. LSI, and later VLSI and ULSI, made it possible to put a whole CPU or a large block of memory on a single chip. Every modern computer, from a phone to a server, is built from such chips. (Today's chips actually hold billions of transistors, but among the four choices LSI chips is the only correct one.)
 
@@ -730,6 +902,8 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
 
    - Primary memory today: RAM (semiconductor); secondary: HDD, SSD, pen drive.
 
+   </details>
+
 30. **In how many generations a computer can be classified** *[nipu bhai mcq 711]*  
    (a) 3  
    (b) 4  
@@ -737,7 +911,11 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    (d) 6
 
    answer: c — 5  
-   explanation: **Correct answer: (c) 5.** Computers are usually classified into five generations, based on the main electronic technology used in each period.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 5.** Computers are usually classified into five generations, based on the main electronic technology used in each period.
 
    A *generation* is a stage in the history of computers when one key technology was used. Each new technology made computers smaller, faster, cheaper and more reliable. The fifth generation is still going on; it focuses on artificial intelligence, parallel processing and ULSI chips.
 
@@ -758,6 +936,8 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    - Exact years differ slightly between books, but the order of technologies never changes: vacuum tube → transistor → IC → VLSI → ULSI/AI.
    - Languages by generation: machine language (1st), assembly (2nd), high-level languages (3rd), 4GL such as SQL (4th), AI languages such as Prolog and LISP (5th).
 
+   </details>
+
 31. **First generation of computer was based on which technology?** *[nipu bhai mcq 711]*  
    (a) Transistor  
    (b) LSI  
@@ -765,7 +945,11 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    (d) Vaccum Tube
 
    answer: d — Vaccum Tube  
-   explanation: **Correct answer: (d) Vacuum Tube.** First-generation computers (about 1940–1956) used *vacuum tubes* as the switching parts of their circuits.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Vacuum Tube.** First-generation computers (about 1940–1956) used *vacuum tubes* as the switching parts of their circuits.
 
    **Why this is right:** A *vacuum tube* is a glass tube with no air inside. It can switch an electric current on and off, so it can store and process the 0s and 1s a computer needs. Early computers used thousands of these tubes. That made them huge (a whole room), costly, slow by today's standards and very hot. Tubes burned out often, so the machines broke down a lot. They used *magnetic drums* for memory, were programmed in *machine language* (pure 0s and 1s), and took input from punched cards and paper tape.
 
@@ -789,6 +973,8 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
 
    - Language: 1st = machine language, 2nd = assembly (plus early FORTRAN/COBOL), 3rd onward = high-level languages.
 
+   </details>
+
 32. **In the third Generation of computers** *[nipu bhai mcq 717]*  
    (a) distributed data processing first became popular  
    (b) an operating system was first developed  
@@ -796,7 +982,11 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    (d) online real time systems first become popular
 
    answer: d — online real time systems first become popular  
-   explanation: **Correct answer: (d) online real time systems first become popular.** Third-generation computers (about 1964–1971) used *integrated circuits* and were fast enough to answer users at once, so online real-time systems spread in this period.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) online real time systems first become popular.** Third-generation computers (about 1964–1971) used *integrated circuits* and were fast enough to answer users at once, so online real-time systems spread in this period.
 
    **Why this is right:** An *integrated circuit (IC)* puts many transistors on one small silicon chip. This made computers smaller, cheaper and much faster. Third-generation machines also had better operating systems with *multiprogramming* and *time-sharing*. Time-sharing lets many users, each at their own terminal, use one computer at the same time. A *real-time system* is one that must respond within a fixed, short time. An *online* system is one where the user is connected to the computer directly. Together these made things like airline seat reservation and online banking practical for the first time.
 
@@ -812,6 +1002,8 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    - 4th generation: microprocessors (VLSI), PCs, GUIs, computer networks, distributed processing.
    - 5th generation: artificial intelligence, natural language processing, parallel processing.
 
+   </details>
+
 ## Hardware Components & Peripherals (18)
 
 1. **কম্পিউটারের মস্তিষ্ক বলা হয় কোন অংশকে?** *[nipu bhai mcq clouditorg exam]*  
@@ -821,7 +1013,11 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    (d) Hard Disk
 
    answer: c — CPU  
-   explanation: **Correct answer: (c) CPU.** The CPU (Central Processing Unit) is called the brain of the computer because it carries out every instruction and controls all the other parts.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) CPU.** The CPU (Central Processing Unit) is called the brain of the computer because it carries out every instruction and controls all the other parts.
 
    **Why this is right:** Just as the brain thinks and gives orders to the body, the CPU reads program instructions, does the calculations and decisions, and tells the memory and input/output devices what to do. It has three main parts:
    - **ALU (Arithmetic Logic Unit):** does arithmetic (+, -, x, /) and logic or comparison work (AND, OR, greater than, equal to).
@@ -839,6 +1035,8 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    - A *microprocessor* is a complete CPU on a single chip. Intel 4004 (1971) was the first one.
    - Main working memory = RAM (volatile); permanent startup program (BIOS) = ROM.
 
+   </details>
+
 2. **On which chip is the BIOS program permanently stored?** *[nipu bhai mcq 543]*  
    (a) RAM  
    (b) ROM  
@@ -846,7 +1044,11 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    (d) None of these
 
    answer: b — ROM  
-   explanation: **Correct answer: (b) ROM.** The BIOS is stored permanently in ROM (Read Only Memory) because ROM keeps its contents even when the power is off.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) ROM.** The BIOS is stored permanently in ROM (Read Only Memory) because ROM keeps its contents even when the power is off.
 
    **Why this is right:** *BIOS* (Basic Input/Output System) is the first program that runs when you switch on a computer. It runs the *POST* (Power-On Self-Test) to check the hardware, and then finds and loads the operating system from the disk. This process is called *booting*. Since the BIOS must be ready at the very first moment, it has to sit in *non-volatile* memory — memory that does not lose data when the power goes off. ROM is non-volatile, so it is the right place. A program kept inside a ROM chip like this is called *firmware*. Modern boards keep the BIOS (or its newer form, UEFI) in flash memory, which is a kind of EEPROM, so it can be updated.
 
@@ -862,6 +1064,8 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    - *Bootstrap loader* = the small program that loads the OS into RAM.
    - Software stored in ROM = firmware.
 
+   </details>
+
 3. **An online backing storage system capable of storing larger quantities of data of** *[nipu bhai mcq 719]*  
    (a) CPU  
    (b) memory  
@@ -869,7 +1073,11 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    (d) secondary storage
 
    answer: c — mass storage  
-   explanation: **Correct answer: (c) mass storage.** *Mass storage* is the name for online backing storage that can hold very large amounts of data and keep it available to the computer.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) mass storage.** *Mass storage* is the name for online backing storage that can hold very large amounts of data and keep it available to the computer.
 
    **Why this is right:** *Backing storage* (also called secondary or auxiliary storage) keeps data permanently, outside the main memory. *Online* means the storage is connected to the computer and can be used without a person loading a tape or disk by hand. When such storage is built to hold huge quantities of data — terabytes or more — it is called *mass storage*. Examples are large hard-disk arrays (RAID), tape libraries and optical disc jukeboxes. Their main goal is a very large capacity at a low cost per byte.
 
@@ -885,6 +1093,8 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    - Magnetic tape = sequential access; disks = direct (random) access.
    - Order of speed: registers > cache > RAM > SSD > HDD > tape.
 
+   </details>
+
 4. **Auto dialing allow** *[nipu bhai mcq 475]*  
    (a) You to dial a phone numbers by typing them on the keyboard.  
    (b) A personal computer to answer incoming calls without human assistance.  
@@ -892,7 +1102,11 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    (d) None of these
 
    answer: a — You to dial a phone numbers by typing them on the keyboard.  
-   explanation: **Correct answer: (a) You to dial a phone numbers by typing them on the keyboard.** *Auto dialing* (auto-dial) is a modem feature: you type the phone number on the computer and the modem dials it for you.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) You to dial a phone numbers by typing them on the keyboard.** *Auto dialing* (auto-dial) is a modem feature: you type the phone number on the computer and the modem dials it for you.
 
    **Why this is right:** A *modem* (modulator-demodulator) connects a computer to a telephone line. With the auto-dial feature, you do not need to pick up a phone and press its buttons. The communication software sends the number you typed to the modem as a command (for example the Hayes command `ATDT 5551234`, where `D` means dial and `T` means tone dialing). The modem then dials the number and makes the connection by itself.
 
@@ -908,6 +1122,8 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    - Modem converts digital signals to analog (modulation) and back (demodulation).
    - Modem speed is measured in bps (bits per second).
 
+   </details>
+
 5. **The memory which is programmed at the time it is manufactured** *[nipu bhai mcq 712]*  
    (a) POM  
    (b) RAM  
@@ -915,7 +1131,11 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    (d) EPROM
 
    answer: a — POM  
-   explanation: **Correct answer: (a) POM — a misprint of ROM.** Ordinary ROM (called *mask ROM*) gets its data written in the factory, while the chip is being made. PROM is sold blank and programmed later.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) POM — a misprint of ROM.** Ordinary ROM (called *mask ROM*) gets its data written in the factory, while the chip is being made. PROM is sold blank and programmed later.
 
    **Why this is right:** In a *mask ROM*, the maker builds the data right into the chip's circuit using a pattern (a *mask*) during manufacturing. After that, nobody can change it. This is cheap when millions of identical chips are needed. A *PROM* (Programmable ROM) is the opposite: it leaves the factory empty, and the user writes data into it once, using a device called a *PROM programmer* (or PROM burner). Because the question says "programmed at the time it is manufactured", it describes ROM. The printed option "POM" does not exist as a memory type; it is a typing mistake for ROM.
 
@@ -936,6 +1156,8 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
 
    - All ROM types are non-volatile.
 
+   </details>
+
 6. **CD-ROM stands for** *[nipu bhai mcq 714]*  
    (a) Compactable Read Only Memory  
    (b) Compact Data Read Only Memory  
@@ -943,7 +1165,11 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    (d) Compact Disk Read Only Memory
 
    answer: d — Compact Disk Read Only Memory  
-   explanation: **Correct answer: (d) Compact Disk Read Only Memory.** CD-ROM stands for *Compact Disc Read-Only Memory* — an optical disc whose data can be read but not changed.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Compact Disk Read Only Memory.** CD-ROM stands for *Compact Disc Read-Only Memory* — an optical disc whose data can be read but not changed.
 
    **Why this is right:** A *CD-ROM* is a plastic disc. Data is stored as tiny pits and flat areas (called *lands*) on its surface. A laser beam in the CD drive shines on the disc and reads these patterns as 0s and 1s. This is why it is called *optical storage*. "Read-only" means the data is pressed into the disc at the factory, and the user cannot write or erase it. A standard CD holds about 650–700 MB. Software, music and games were commonly sold on CD-ROMs.
 
@@ -960,6 +1186,8 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    - CD uses a red/infrared laser of about 780 nm.
    - All of these are *optical* storage; hard disks are *magnetic*; SSD and pen drives are *flash (semiconductor)*.
 
+   </details>
+
 7. **Personal computers use a number of chips mounted on a main circuit board. What is the common name for such boards?** *[nipu bhai mcq 715]*  
    (a) daughter board  
    (b) motherboard  
@@ -967,7 +1195,11 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    (d) breadboard
 
    answer: b — motherboard  
-   explanation: **Correct answer: (b) motherboard.** The main circuit board of a PC, on which the CPU, memory chips and other chips are mounted, is called the *motherboard*.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) motherboard.** The main circuit board of a PC, on which the CPU, memory chips and other chips are mounted, is called the *motherboard*.
 
    **Why this is right:** A *printed circuit board (PCB)* is a flat board with thin copper lines that connect electronic parts. The motherboard is the biggest PCB in the computer case. It holds the CPU socket, RAM slots, the BIOS chip, the chipset and expansion slots. It also supplies power and carries data between all these parts, so every other component connects to it. It is also called the *mainboard*, *system board* or *main circuit board*.
 
@@ -985,6 +1217,8 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    - *Form factor* = size and layout standard: ATX, Micro-ATX, Mini-ITX.
    - The CMOS battery on the motherboard keeps date, time and BIOS settings.
 
+   </details>
+
 8. **Which of the devices can be used to directly image printed text?** *[nipu bhai mcq 715]*  
    (a) OCR  
    (b) OMR  
@@ -992,7 +1226,11 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    (d) all of them
 
    answer: a — OCR  
-   explanation: **Correct answer: (a) OCR.** *OCR (Optical Character Recognition / Reader)* scans printed text and turns the image of each letter into text the computer can edit.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) OCR.** *OCR (Optical Character Recognition / Reader)* scans printed text and turns the image of each letter into text the computer can edit.
 
    **Why this is right:** An OCR device or software first takes an image of the page with a scanner or camera. Then it studies the shape of each character and matches it with known letters and digits. The result is machine-readable text that you can edit, search or copy. This works for ordinary printed text in normal fonts, so OCR is the device that can directly read printed text. Examples: scanning a book page into a Word file, or reading number plates.
 
@@ -1013,6 +1251,8 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
 
    - All of these are *input* devices.
 
+   </details>
+
 9. **The output quality of a printer is measured my** *[nipu bhai mcq 716]*  
    (a) dot per inch  
    (b) dot per s. inch  
@@ -1020,7 +1260,11 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    (d) all of them
 
    answer: a — dot per inch  
-   explanation: **Correct answer: (a) dot per inch.** Printer output quality, or *resolution*, is measured in **dpi (dots per inch)** — how many ink or toner dots the printer can place in a line one inch long.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) dot per inch.** Printer output quality, or *resolution*, is measured in **dpi (dots per inch)** — how many ink or toner dots the printer can place in a line one inch long.
 
    **Why this is right:** A printer builds every letter and picture out of tiny dots. If it can fit more dots into each inch, the dots are smaller and closer together. Then curves look smooth and small text looks sharp. So a 1200 dpi printer gives finer output than a 300 dpi printer. dpi is a *linear* measure (dots along one inch), and it is often given for both directions, for example 1200 x 600 dpi. Common values are 300–720 dpi for basic inkjets and 600–2400 dpi for laser printers. Some MCQ books key "dots per square inch", but the standard unit used by printer makers and references is dots per inch.
 
@@ -1036,6 +1280,8 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    - Impact printers: dot-matrix, daisy-wheel, line printer. Non-impact: laser, inkjet, thermal.
    - Mouse sensitivity is also given in dpi (or CPI).
 
+   </details>
+
 10. **A dumb terminal has** *[nipu bhai mcq 716]*  
    (a) an embedded microcomputer  
    (b) extensive memory  
@@ -1043,7 +1289,11 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    (d) a keyboard and screen
 
    answer: d — a keyboard and screen  
-   explanation: **Correct answer: (d) a keyboard and screen.** A *dumb terminal* is just a keyboard and a screen connected to a central computer; it has no processing power of its own.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) a keyboard and screen.** A *dumb terminal* is just a keyboard and a screen connected to a central computer; it has no processing power of its own.
 
    **Why this is right:** A *terminal* is a device used to send data to a computer and see its replies. A dumb terminal only sends the keys you press to the main computer (a mainframe or server) and shows on its screen whatever the main computer sends back. All the processing and storage happen on the central computer. It has no CPU of its own for running programs, and almost no memory. Old bank and railway booking counters used dumb terminals connected to a mainframe.
 
@@ -1063,6 +1313,8 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    - A *thin client* is the modern relative of a dumb terminal: most work runs on a server.
    - A *POS terminal* (Point of Sale) is used at shop counters.
 
+   </details>
+
 11. **Plotter accuracy is measured in terms of repeatable and** *[nipu bhai mcq 717]*  
    (a) buffer size  
    (b) resolution  
@@ -1070,7 +1322,11 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    (d) intelligence
 
    answer: b — resolution  
-   explanation: **Correct answer: (b) resolution.** Plotter accuracy is measured in terms of **repeatability** and **resolution**.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) resolution.** Plotter accuracy is measured in terms of **repeatability** and **resolution**.
 
    **Why this is right:** A *plotter* is an output device that draws large, precise drawings (maps, building plans, engineering designs) by moving a pen or print head across paper. Two numbers tell how accurate it is:
    - **Resolution** is the smallest step the pen can move. A smaller step means finer detail and smoother lines.
@@ -1089,6 +1345,8 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    - Modern large-format "plotters" are mostly inkjet printers.
    - Printer quality = dpi; plotter accuracy = resolution + repeatability.
 
+   </details>
+
 12. **Regarding a VDU, which statement is more correct?** *[nipu bhai mcq 717]*  
    (a) it is an output device  
    (b) it is an input device  
@@ -1096,7 +1354,11 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    (d) it is hardware item
 
    answer: c — it is a peripheral device  
-   explanation: **Correct answer: (c) it is a peripheral device.** A VDU (*Visual Display Unit*, the monitor) is a device attached to the computer from outside, so "peripheral device" is the description the standard key gives.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) it is a peripheral device.** A VDU (*Visual Display Unit*, the monitor) is a device attached to the computer from outside, so "peripheral device" is the description the standard key gives.
 
    **Why this is right:** A *peripheral device* is any device that is connected to the computer but is not part of its core (the CPU and main memory). Peripherals include input devices (keyboard, mouse), output devices (monitor, printer) and storage devices (external disks). A VDU shows text and pictures produced by the computer and sits outside the system unit, so it is a peripheral. Note that the question is a little ambiguous: a VDU is also an output device and a hardware item. The book's key picks "peripheral" as the "more correct" answer because it is the broadest statement that is fully true of the VDU, especially of old VDU terminals that also had a keyboard for input.
 
@@ -1112,6 +1374,8 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    - Touch screen = both input and output device.
    - Soft copy = output on screen; hard copy = output on paper.
 
+   </details>
+
 13. **Two kinds of main memory are** *[nipu bhai mcq 718]*  
    (a) primary and secondary  
    (b) random and sequential  
@@ -1119,7 +1383,11 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    (d) all of them
 
    answer: c — ROM and RAM  
-   explanation: **Correct answer: (c) ROM and RAM.** Main (primary) memory is made of two kinds of chips: **RAM** (Random Access Memory) and **ROM** (Read Only Memory).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) ROM and RAM.** Main (primary) memory is made of two kinds of chips: **RAM** (Random Access Memory) and **ROM** (Read Only Memory).
 
    **Why this is right:** *Main memory* is the memory the CPU can use directly. **RAM** holds the programs and data that are being used right now. It can be read and written, but it is *volatile* — its contents are lost when the power goes off. **ROM** holds fixed programs such as the BIOS. It is *non-volatile* — its contents stay even without power — and normally it can only be read.
 
@@ -1142,6 +1410,8 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
 
    - SRAM is faster and costlier (used for cache); DRAM needs refreshing and is used for main memory.
 
+   </details>
+
 14. **The latest PC keyboards use a circuit that senses the movement by the change in its capacitance** *[nipu bhai mcq 718]*  
    (a) capacitance keyboard  
    (b) mechanical keyboard  
@@ -1149,7 +1419,11 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    (d) dvorak keyboard
 
    answer: a — capacitance keyboard  
-   explanation: **Correct answer: (a) capacitance keyboard.** A *capacitance (capacitive) keyboard* senses a key press by detecting the change in capacitance in the circuit under the key.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) capacitance keyboard.** A *capacitance (capacitive) keyboard* senses a key press by detecting the change in capacitance in the circuit under the key.
 
    **Why this is right:** *Capacitance* is the ability of two metal plates, kept close but not touching, to store electric charge. Its value depends on the gap between the plates. In a capacitive keyboard, pressing a key moves a plate closer to another one. The gap changes, so the capacitance changes, and the keyboard's circuit detects this change as a key press. No metal contacts have to touch each other, so nothing rubs or wears out. That is why capacitive keyboards are reliable and last a long time.
 
@@ -1165,6 +1439,8 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    - Function keys: F1–F12; toggle keys: Caps Lock, Num Lock, Scroll Lock.
    - Keyboard is the most common input device.
 
+   </details>
+
 15. **Offline device is** *[nipu bhai mcq 718]*  
    (a) a device which is not connected to CPU  
    (b) a device which is connected to CPU  
@@ -1172,7 +1448,11 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    (d) an I/O device
 
    answer: a — a device which is not connected to CPU  
-   explanation: **Correct answer: (a) a device which is not connected to CPU.** An *offline device* is one that is not connected to, or not under the control of, the CPU at that moment.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) a device which is not connected to CPU.** An *offline device* is one that is not connected to, or not under the control of, the CPU at that moment.
 
    **Why this is right:** The words *online* and *offline* describe whether a device can talk to the processor right now. An **online** device is connected and under the CPU's control, so data can flow between them directly. An **offline** device works on its own, away from the CPU. For example, in old systems people typed data onto tapes or punched cards using a separate machine (offline), and later fed them to the computer. A printer that is switched off or unplugged is also "offline" — the computer cannot send it any job until it is brought back online.
 
@@ -1187,6 +1467,8 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    - *Off-line processing* = preparing data separately before giving it to the computer.
    - DASD = Direct Access Storage Device (e.g. disks); tape = sequential access.
 
+   </details>
+
 16. **A computer is running very slowly. The most likely cause is:** *[nipu bhai mcq 588]*  
    (a) Too many browser tabs open  
    (b) Insufficient RAM  
@@ -1194,7 +1476,11 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    (d) A disconnected printer
 
    answer: b — Insufficient RAM  
-   explanation: **Correct answer: (b) Insufficient RAM.** When a computer does not have enough RAM, it has to keep moving data to and from the much slower hard disk, so the whole system becomes very slow.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Insufficient RAM.** When a computer does not have enough RAM, it has to keep moving data to and from the much slower hard disk, so the whole system becomes very slow.
 
    **Why this is right:** *RAM* is the fast working memory where the CPU keeps running programs and their data. When RAM fills up, the operating system moves some of that data out to a part of the disk called *virtual memory* (the *page file* or *swap space*). A disk is thousands of times slower than RAM. If RAM is too small, the computer spends most of its time swapping data back and forth instead of doing useful work. This heavy swapping is called *thrashing*, and the user feels it as a general, system-wide slowdown. That is why low RAM is the most common and most likely single cause.
 
@@ -1209,6 +1495,8 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    - Virtual memory = disk space used as an extension of RAM.
    - Thrashing = the system spends more time swapping pages than executing programs.
 
+   </details>
+
 17. **VGA is** *[nipu bhai mcq 715]*  
    (a) Video Graphics Array  
    (b) Visual Graphics Array  
@@ -1216,7 +1504,11 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    (d) Video Graphics Adapter
 
    answer: a — Video Graphics Array  
-   explanation: **Correct answer: (a) Video Graphics Array.** VGA stands for *Video Graphics Array*, a display standard introduced by IBM in 1987.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Video Graphics Array.** VGA stands for *Video Graphics Array*, a display standard introduced by IBM in 1987.
 
    **Why this is right:** VGA set a standard way for a computer to send pictures to a monitor. Its best-known mode is **640 x 480 pixels with 16 colours**; at a lower resolution of **320 x 200** it could show **256 colours**. The name "VGA" is also used for the blue 15-pin analog connector (the D-sub port) found on older monitors and projectors. "640 x 480" resolution itself is still often just called "VGA resolution".
 
@@ -1238,6 +1530,8 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    - VGA is an *analog* interface; DVI, HDMI and DisplayPort are *digital* interfaces.
    - VGA connector = 15-pin DE-15 (often called DB-15).
 
+   </details>
+
 18. **Arithmetic logic unit** *[nipu bhai mcq 711]*  
    I. perform arithmetic operations  
    II. store data  
@@ -1250,7 +1544,11 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    (d) I and III only  
 
    answer: d — I and III only  
-   explanation: **Correct answer: (d) I and III only.** The ALU does arithmetic (statement I) and logical work such as comparing two values (statement III). Storing data and talking to input devices are jobs of other units.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) I and III only.** The ALU does arithmetic (statement I) and logical work such as comparing two values (statement III). Storing data and talking to input devices are jobs of other units.
 
    The **ALU (Arithmetic Logic Unit)** is the part of the CPU that does the actual calculation. It takes operands (input values) from registers, works on them, and sends the result back to a register or memory. Its jobs are:
    - **Arithmetic operations**: addition, subtraction, increment, decrement (multiplication and division are built from these).
@@ -1278,6 +1576,8 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    - CPU = ALU + CU (+ registers). The CPU is called the "brain" of the computer.
    - The **accumulator** is the register that holds an ALU result.
 
+   </details>
+
 ## Software Types & Classification (3)
 
 1. **A program written in a high-level language, before it is compiled, is called a(n):** *[nipu bhai mcq clouditorg exam]*  
@@ -1287,7 +1587,11 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    (d) Machine code
 
    answer: b — Source program  
-   explanation: **Correct answer: (b) Source program.** A program written by a programmer in a high-level language, before it is translated, is called the *source program* (or *source code*).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Source program.** A program written by a programmer in a high-level language, before it is translated, is called the *source program* (or *source code*).
 
    **Why this is right:** A *high-level language* (like C, Java or Python) is close to human language, so people can read and write it, but the CPU cannot run it directly. A *compiler* is a program that translates the whole source program into machine language. The text you type, such as `main.c`, is the **source program**. The machine-language result produced by the compiler is the **object program** (or object code), such as `main.o` or `main.obj`. A *linker* then joins the object code with library code to make the **executable program** (such as `main.exe`), which the computer can run.
 
@@ -1301,6 +1605,8 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    - *Compiler* translates the whole program at once; *interpreter* translates and runs line by line; *assembler* converts assembly language to machine code.
    - Only machine language (0s and 1s) can be run directly by the CPU.
 
+   </details>
+
 2. **The advantage of using prewritten software packages is** *[nipu bhai mcq 755]*  
    (a) saves time and cost  
    (b) eliminates writing program  
@@ -1308,7 +1614,11 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    (d) all of these
 
    answer: d — all of these  
-   explanation: **Correct answer: (d) all of these.** A prewritten software package saves time and cost, removes the need to write the program yourself, and comes already tested, so all the listed points are advantages.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) all of these.** A prewritten software package saves time and cost, removes the need to write the program yourself, and comes already tested, so all the listed points are advantages.
 
    **Why this is right:** A *prewritten* (ready-made, packaged, or *off-the-shelf*) software package is a program built by a company and sold to many users, such as MS Office or an accounting package. Compare it with *custom* (tailor-made) software, which is written for one organisation:
    - **Saves time and cost:** the work is already done, and the vendor spreads the development cost over many buyers, so each buyer pays much less.
@@ -1330,6 +1640,8 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    - Main disadvantage of packaged software: it may not match the organisation's exact needs and is hard to customise.
    - Examples of packaged software: MS Word, Excel, Tally, Photoshop.
 
+   </details>
+
 3. **The translator is best described as** *[nipu bhai mcq 611], [nipu bhai mcq 625]*  
    (a) Application software  
    (b) A system software  
@@ -1337,7 +1649,11 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    (d) All of the above
 
    answer: b — A system software  
-   explanation: **Correct answer: (b) A system software.** A *translator* (compiler, interpreter or assembler) is system software, because it helps to run the computer and to make programs, rather than doing a user's task.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) A system software.** A *translator* (compiler, interpreter or assembler) is system software, because it helps to run the computer and to make programs, rather than doing a user's task.
 
    **Why this is right:** Software is divided into two big groups. *System software* manages the computer itself and gives a platform for other programs. *Application software* does a job for the user, like writing a letter or playing music. A *translator* (also called a *language processor*) converts a program written by a programmer into machine code that the CPU understands. It does not do any user's own task; it supports program development and execution. So it belongs to system software, along with the operating system and utility programs.
 
@@ -1357,3 +1673,5 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
 
    - System software = operating system + language translators + utility programs (antivirus, disk cleanup) + device drivers.
    - Compiled languages: C, C++. Interpreted: Python, JavaScript. Java uses both (compiled to bytecode, then interpreted/JIT by the JVM).
+
+   </details>
