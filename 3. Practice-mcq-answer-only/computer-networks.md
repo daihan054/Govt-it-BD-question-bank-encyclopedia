@@ -31,7 +31,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) 6
 
    answer: a — 7  
-   explanation: **Correct answer: (a) 7.** The OSI (Open Systems Interconnection) model splits network communication into seven layers, each with its own job.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 7.** The OSI (Open Systems Interconnection) model splits network communication into seven layers, each with its own job.
 
    The OSI model is a *reference model* made by ISO (International Organization for Standardization). It does not send data itself; it is a map that tells us which job happens where. From bottom to top, the layers are Physical, Data Link, Network, Transport, Session, Presentation and Application. A common memory trick (top to bottom) is **"All People Seem To Need Data Processing"**.
 
@@ -57,6 +61,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
 
    - In the TCP/IP model, OSI's Session and Presentation jobs are merged into the Application layer.
 
+   </details>
+
 2. **IP addressing and routing work in the** *[nipu bhai mcq clouditorg exam]*  
    (a) Data link layer  
    (b) Transport layer  
@@ -64,7 +70,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Network layer
 
    answer: d — Network layer  
-   explanation: **Correct answer: (d) Network layer.** The Network layer (Layer 3) gives every device a logical address (the IP address) and chooses the path a packet takes from source to destination. That path choosing is called *routing*.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Network layer.** The Network layer (Layer 3) gives every device a logical address (the IP address) and chooses the path a packet takes from source to destination. That path choosing is called *routing*.
 
    The Data Link layer can only move a frame to the next device on the same link, using a physical (MAC) address. To cross many networks, we need an address that works worldwide and a way to pick the next hop. The Network layer adds an IP header with the source and destination IP addresses. Routers read this header and forward the packet toward its destination using their *routing tables* (lists of known networks and where to send packets for them).
 
@@ -84,6 +94,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Network layer jobs: logical addressing, routing, packet forwarding, fragmentation, internetworking.
    - Network layer protocols: IP, ICMP, IGMP, routing protocols (RIP, OSPF).
 
+   </details>
+
 3. **Encryption, compression and data format translation are done in the** *[nipu bhai mcq clouditorg exam]*  
    (a) Session layer  
    (b) Transport layer  
@@ -91,7 +103,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Application layer
 
    answer: c — Presentation layer  
-   explanation: **Correct answer: (c) Presentation layer.** The Presentation layer (Layer 6) prepares data so that the receiver can understand it: it translates formats, encrypts and decrypts, and compresses and decompresses data.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Presentation layer.** The Presentation layer (Layer 6) prepares data so that the receiver can understand it: it translates formats, encrypts and decrypts, and compresses and decompresses data.
 
    Two computers may store data in different ways (for example ASCII vs EBCDIC character codes). The Presentation layer converts the data into a common format before sending and back again on arrival. This is called *translation*. It also does *encryption* (scrambling data so only the right receiver can read it) and *compression* (making data smaller so it travels faster). That is why it is often called the "syntax layer" or "translator" of the network.
 
@@ -106,6 +122,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Session layer = dialog control + synchronization (checkpoints).
    - Application layer = user services such as HTTP, FTP, SMTP, DNS, Telnet.
 
+   </details>
+
 4. **The data unit (PDU) of the Data Link layer is called a** *[nipu bhai mcq clouditorg exam]*  
    (a) packet  
    (b) frame  
@@ -113,7 +131,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) bit
 
    answer: b — frame  
-   explanation: **Correct answer: (b) frame.** At the Data Link layer, a packet from the Network layer is wrapped with a header and a trailer, and this unit is called a *frame*.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) frame.** At the Data Link layer, a packet from the Network layer is wrapped with a header and a trailer, and this unit is called a *frame*.
 
    Each layer adds its own control information (a header, sometimes a trailer) to the data it gets from the layer above. This wrapping is called *encapsulation*. The name of the data unit changes at each layer; this name is the layer's *PDU* (Protocol Data Unit). The Data Link layer adds a header with the source and destination MAC addresses, and a trailer with an error check value (FCS, usually a CRC). The result is a frame.
 
@@ -135,6 +157,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Memory trick (top to bottom): **D**ata, **S**egment, **P**acket, **F**rame, **B**it — "Do Some People Fear Birthdays".
    - Only the Data Link layer adds a trailer as well as a header.
 
+   </details>
+
 5. **HTTP protocol works on which layer?** *[nipu bhai mcq clouditorg exam]*  
    (a) Physical  
    (b) Data-link  
@@ -142,7 +166,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) None of these
 
    answer: c — Application  
-   explanation: **Correct answer: (c) Application.** HTTP (HyperText Transfer Protocol) is an Application layer protocol. It is the rule set that web browsers and web servers use to ask for and send web pages.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Application.** HTTP (HyperText Transfer Protocol) is an Application layer protocol. It is the rule set that web browsers and web servers use to ask for and send web pages.
 
    The Application layer is the top layer. It is the layer the user's program talks to directly. A browser sends an HTTP *request* (such as `GET /index.html`) and the server answers with an HTTP *response*. HTTP itself does not move bits on a cable or find a route; it hands its message down to TCP (Transport layer), which uses IP (Network layer), and so on.
 
@@ -164,6 +192,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
 
    - HTTP is *stateless*: the server does not remember earlier requests by itself.
 
+   </details>
+
 6. **Destination port size in UDP is** *[nipu bhai mcq clouditorg exam]*  
    (a) 8 bits  
    (b) 16 bits  
@@ -171,7 +201,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) 32 bits
 
    answer: b — 16 bits  
-   explanation: **Correct answer: (b) 16 bits.** In the UDP header, the destination port field is 16 bits long, so a port number can be any value from 0 to 65,535.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 16 bits.** In the UDP header, the destination port field is 16 bits long, so a port number can be any value from 0 to 65,535.
 
    UDP (User Datagram Protocol) is a simple Transport layer protocol. Its header is fixed at only **8 bytes** and has four fields, each 16 bits (2 bytes) wide: source port, destination port, length, and checksum. A *port number* tells the receiving computer which program (process) should get the data.
 
@@ -190,6 +224,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - UDP length field (16 bits) covers header + data, so the minimum value is 8.
    - UDP checksum is optional in IPv4 but mandatory in IPv6.
 
+   </details>
+
 7. **Application layer offers ________ service.** *[nipu bhai mcq 490]*  
    (a) End to end  
    (b) Process to process  
@@ -197,7 +233,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) None of the mentioned
 
    answer: a — End to end  
-   explanation: **Correct answer: (a) End to end.** In this standard question set, the Application layer is said to give *end-to-end* service, while *process-to-process* delivery is the job of the Transport layer.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) End to end.** In this standard question set, the Application layer is said to give *end-to-end* service, while *process-to-process* delivery is the job of the Transport layer.
 
    *End-to-end* means the communication is between the two end hosts only; routers in the middle never look at Application layer data. In Forouzan's description of the TCP/IP model, the Application, Transport and Network layers are all end-to-end layers, while Data Link and Physical work hop to hop. *Process-to-process* delivery means bringing data to the correct running program on a host, which is done using port numbers — a Transport layer task (TCP or UDP).
 
@@ -218,6 +258,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
 
    - A socket = IP address + port number; it identifies one end of a process-to-process connection.
 
+   </details>
+
 8. **Match the following Layers and Protocols for a user browsing with SSL:** *[nipu bhai mcq 489]*  
    | List-1 | List-2 |
    |---|---|
@@ -232,7 +274,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) A-3, B-1, C-4, D-2
 
    answer: a — A-4, B-1, C-2, D-3  
-   explanation: **Correct answer: (a) A-4, B-1, C-2, D-3.** When a user browses a web page, HTTP works at the Application layer, TCP at the Transport layer, IP at the Network layer, and PPP at the Data Link layer.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) A-4, B-1, C-2, D-3.** When a user browses a web page, HTTP works at the Application layer, TCP at the Transport layer, IP at the Network layer, and PPP at the Data Link layer.
 
    Each layer of the stack needs its own protocol to do its job:
    - **HTTP** (Application) carries the web request and response. With SSL/TLS added, it becomes HTTPS.
@@ -255,6 +301,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    | Network | IP, ICMP, IGMP, ARP (often placed between L2 and L3), RIP, OSPF |
    | Data Link | Ethernet, PPP, HDLC, Frame Relay |
 
+   </details>
+
 9. **Match List-I with List-II and select the correct answer using the codes given below the lists:** *[nipu bhai mcq 446]*  
    | List-I | List-II |
    |---|---|
@@ -269,7 +317,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) A-4, B-3, C-2, D-1
 
    answer: b — A-3, B-2, C-4, D-1  
-   explanation: **Correct answer: (b) A-3, B-2, C-4, D-1.** Session layer organises the data exchange (with sync points), Transport layer gives end-to-end connectivity, Application layer supports the user process (file transfer), and MDI connects the device to the physical channel.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) A-3, B-2, C-4, D-1.** Session layer organises the data exchange (with sync points), Transport layer gives end-to-end connectivity, Application layer supports the user process (file transfer), and MDI connects the device to the physical channel.
 
    - **Session layer → 3:** It sets up and controls a dialog between two users. It also inserts *synchronization points* (checkpoints) so a long transfer can resume from the last checkpoint after a failure.
    - **Transport layer → 2:** It provides end-to-end (source host to destination host, process to process) delivery, with segmentation, flow control and error control.
@@ -286,6 +338,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Transport layer: port addressing, segmentation and reassembly, end-to-end flow and error control.
    - DTE = Data Terminal Equipment (computer); DCE = Data Circuit-terminating Equipment (modem).
 
+   </details>
+
 10. **Which of the following OSI level is more closely related to the physical communications facilities?** *[nipu bhai mcq 446]*  
    (a) Application  
    (b) Session  
@@ -293,7 +347,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Data link
 
    answer: d — Data link  
-   explanation: **Correct answer: (d) Data link.** Among the given options, the Data Link layer sits right above the Physical layer, so it is the one most closely tied to the physical communication facilities.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Data link.** Among the given options, the Data Link layer sits right above the Physical layer, so it is the one most closely tied to the physical communication facilities.
 
    The Physical layer (Layer 1) is the layer that actually deals with cables, signals and connectors, but it is not in the options. The Data Link layer (Layer 2) works directly on top of it. It takes the raw bit stream from the physical link and turns it into frames, adds MAC addresses, and detects errors on that one link. So it is the layer that controls access to the physical medium (through its MAC sublayer). The higher layers (Network, Session, Application) are further away and do not care what kind of wire or radio is used.
 
@@ -306,6 +364,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Lower layers (1–3) are "network support" layers; upper layers (5–7) are "user support" layers; Layer 4 links the two.
    - Data Link has two sublayers: **LLC** (Logical Link Control, upper) and **MAC** (Media Access Control, lower, next to the hardware).
    - Physical layer: bit encoding, data rate, cables, connectors, topology, transmission mode.
+
+   </details>
 
 11. **Match the following:** *[nipu bhai mcq 446]*  
    | List-I | List-II |
@@ -321,7 +381,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) A-2, B-1, C-3, D-4
 
    answer: a — A-3, B-1, C-4, D-2  
-   explanation: **Correct answer: (a) A-3, B-1, C-4, D-2.** Data Link detects and recovers from errors, Physical keeps the circuit between DTE and DCE, Presentation handles data syntax, and Network does routing.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) A-3, B-1, C-4, D-2.** Data Link detects and recovers from errors, Physical keeps the circuit between DTE and DCE, Presentation handles data syntax, and Network does routing.
 
    - **Data link layer → 3:** It adds a check value (CRC) to each frame to detect transmission errors, and can ask for a resend (ARQ, Automatic Repeat reQuest) to recover from them.
    - **Physical layer → 1:** It is the lowest layer. It defines the electrical and mechanical rules to activate, maintain and deactivate the physical circuit between the DTE (computer) and the DCE (modem).
@@ -345,6 +409,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    | Presentation | syntax, translation, encryption, compression |
    | Application | user services, file transfer, e-mail |
 
+   </details>
+
 12. **Choose the best matching between List-I and List-II.** *[nipu bhai mcq 447]*  
    | List-I | List-II |
    |---|---|
@@ -359,7 +425,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) P-1, Q-3, R-2
 
    answer: a — P-1, Q-4, R-3  
-   explanation: **Correct answer: (a) P-1, Q-4, R-3.** The Data Link layer makes delivery over one point-to-point link reliable, the Network layer routes data from node to node, and the Transport layer gives end-to-end communication between processes.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) P-1, Q-4, R-3.** The Data Link layer makes delivery over one point-to-point link reliable, the Network layer routes data from node to node, and the Transport layer gives end-to-end communication between processes.
 
    - **Data link layer → 1:** It works over one physical link between two directly connected nodes. It uses framing, error detection (CRC) and, where needed, retransmission, so that the data crossing that one link arrives correctly.
    - **Network layer → 4:** It decides the next hop for each packet using routing tables, moving it from one network node (router) to the next until it reaches the destination network.
@@ -374,6 +444,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Hop-to-hop (node-to-node) = Data Link; host-to-host = Network; process-to-process = Transport.
    - This is a GATE CS 2004 question; the official key is P-1, Q-4, R-3.
 
+   </details>
+
 13. **Which of the following connectivity devices typically work at the physical layer of the OS model?** *[nipu bhai mcq 447]*  
    (a) Routers  
    (b) Bridges  
@@ -381,7 +453,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Gateways
 
    answer: c — Repeaters  
-   explanation: **Correct answer: (c) Repeaters.** A repeater works at the Physical layer. It only receives a weak signal and regenerates it to full strength; it does not read any address.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Repeaters.** A repeater works at the Physical layer. It only receives a weak signal and regenerates it to full strength; it does not read any address.
 
    As a signal travels along a cable, it gets weaker (this is called *attenuation*). A repeater picks up the weak signal, rebuilds the original bit pattern, and sends it on. It does not understand frames, MAC addresses or IP addresses — it only sees bits. That is exactly the Physical layer's level. A *hub* is simply a repeater with many ports, so it is also a Layer 1 device.
 
@@ -403,6 +479,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Hub = multiport repeater; switch = multiport bridge.
    - A hub has one collision domain; each switch port is its own collision domain.
 
+   </details>
+
 14. **Which statement is/are false about OSI and TCP/ IP model.** *[nipu bhai mcq 449]*  
    (a) All the functions of TCP/IP layers are fully implemented.  
    (b) TCP/IP appears prior to OSI model.  
@@ -410,7 +488,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Open system inter-communication is not possible with TCP/IP model.
 
    answer: c, d — OSI model appears prior to TCP/IP model.; Open system inter-communication is not possible with TCP/IP model.  
-   explanation: **Correct answer: (c) and (d) are false.** TCP/IP came before the OSI model, so (c) is false; and TCP/IP is exactly what lets different systems talk to each other, so (d) is false too.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) and (d) are false.** TCP/IP came before the OSI model, so (c) is false; and TCP/IP is exactly what lets different systems talk to each other, so (d) is false too.
 
    **History:** TCP/IP was built in the 1970s for ARPANET by the US Department of Defense. ARPANET switched to TCP/IP on 1 January 1983. The OSI reference model was published by ISO in 1984, after TCP/IP was already working. So statement (b) "TCP/IP appears prior to OSI" is true and (c) is its false opposite.
 
@@ -433,6 +515,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    | Network layer service | Connectionless and connection-oriented | Connectionless only (IP) |
    | Transport layer service | Connection-oriented | Both (TCP and UDP) |
 
+   </details>
+
 15. **Which of the following is/are true about TCP** *[nipu bhai mcq 449]*  
    (a) In TCP, a unique sequence number is assign to each byte.  
    (b) In TCP, TCP leader size should be minimum 20 byte.  
@@ -440,7 +524,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) If the size of data is less than the TCP Header size then that problem is called silly window syndrome.
 
    answer: a, b, c, d — In TCP, a unique sequence number is assign to each byte.; In TCP, TCP leader size should be minimum 20 byte.; Minimum value of thunder length field is 0101 to achieve TCP Header size 20 byte.; If the size of data is less than the TCP Header size then that problem is called silly window syndrome.  
-   explanation: **Correct answer: all four — (a), (b), (c) and (d) are true.** (In the options, "leader size" means *header size* and "thunder length field" means the *header length* field.)
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: all four — (a), (b), (c) and (d) are true.** (In the options, "leader size" means *header size* and "thunder length field" means the *header length* field.)
 
    **(a) True — one sequence number per byte.** TCP treats data as a *byte stream*. Every byte gets its own number. The sequence number in a segment's header is the number of the first byte in that segment. The receiver uses these numbers to put bytes back in order and to spot missing data.
 
@@ -459,6 +547,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Six classic flags: URG, ACK, PSH, RST, SYN, FIN.
    - Silly window fixes: **Nagle's algorithm** (sender side), **Clark's solution** and delayed ACK (receiver side).
 
+   </details>
+
 16. **Which of the following assertions is FALSE about the Internet Protocol (IP)?** *[nipu bhai mcq 451]*  
    (a) It is possible for a computer to have multiple IP addresses.  
    (b) IP packets from the same source to the same destination can take different routes in the network.  
@@ -466,7 +556,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) The packet source cannot set the route of an outgoing packets; the route is determined only by the routing tables in the routers on the way.
 
    answer: d — The packet source cannot set the route of an outgoing packets; the route is determined only by the routing tables in the routers on the way.  
-   explanation: **Correct answer: (d).** The statement in (d) is false because IP has a *source routing* option that lets the sender itself set the route a packet should follow. So the route is not decided only by routers' tables.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d).** The statement in (d) is false because IP has a *source routing* option that lets the sender itself set the route a packet should follow. So the route is not decided only by routers' tables.
 
    IPv4 has two header options for this: **Strict Source Route** (the packet must follow exactly the listed routers) and **Loose Source Route** (the packet must pass through the listed routers but may use others in between). Normally routing is done hop by hop with routing tables, but these options show the source *can* set the route. (Today most networks block source routing for security, but the protocol allows it.)
 
@@ -480,6 +574,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - IP is connectionless, unreliable, best-effort; reliability comes from TCP above it.
    - IPv4 header: 20–60 bytes; IPv6 header: fixed 40 bytes.
 
+   </details>
+
 17. **End-to-end connectivity is provided from host-to-host in** *[nipu bhai mcq 455]*  
    (a) Network layer  
    (b) Session layer  
@@ -487,7 +583,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Transport layer
 
    answer: d — Transport layer  
-   explanation: **Correct answer: (d) Transport layer.** The Transport layer gives true end-to-end connectivity between the two end hosts; in the old DoD/TCP-IP model this layer is even called the "Host-to-Host" layer.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Transport layer.** The Transport layer gives true end-to-end connectivity between the two end hosts; in the old DoD/TCP-IP model this layer is even called the "Host-to-Host" layer.
 
    The layers below it only see part of the path. The Data Link layer works on one link at a time (hop to hop). The Network layer moves each packet through many routers, but every router handles it again. The Transport layer exists only in the two end systems: routers in the middle do not run TCP or UDP on the passing traffic. So TCP's connection, flow control, error control and retransmission all run *end to end*, directly between sender and receiver.
 
@@ -507,6 +607,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Original TCP/IP (DoD) model layers: Network Access, Internet, Host-to-Host (Transport), Application.
    - Transport layer jobs: port addressing, segmentation and reassembly, connection control, end-to-end flow control, end-to-end error control.
 
+   </details>
+
 18. **An example of a network layer is** *[nipu bhai mcq 468]*  
    (a) Internet Protocol (IP)-ARPANET  
    (b) X.25 Packet Level Protocol (PLP)-ISO  
@@ -514,7 +616,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) All of these
 
    answer: d — All of these  
-   explanation: **Correct answer: (d) All of these.** IP of ARPANET, the X.25 Packet Level Protocol, and USENET's source routing with domain naming all do Network-layer work — addressing packets and moving them between networks.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of these.** IP of ARPANET, the X.25 Packet Level Protocol, and USENET's source routing with domain naming all do Network-layer work — addressing packets and moving them between networks.
 
    - **IP (ARPANET):** The Internet Protocol was built for ARPANET, the network that grew into the Internet. It gives every host a logical address and routes datagrams between networks — the classic Network layer protocol.
    - **X.25 PLP (ISO):** X.25 is an older ITU-T/ISO standard for packet-switched networks. It has three levels: Physical, Frame (LAPB, Data Link) and **Packet Level Protocol**. PLP sets up virtual circuits and moves packets, so it sits at Layer 3.
@@ -529,6 +635,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Other Network layer protocols: ICMP, IGMP, IPsec, routing protocols like RIP, OSPF, BGP (BGP actually runs over TCP).
    - Frame Relay is often called the faster successor of X.25; it removes most error checking at each hop.
 
+   </details>
+
 19. **At which layer of the OSI model the router configuration problem reside** *[nipu bhai mcq 468]*  
    (a) Transport  
    (b) Network  
@@ -536,7 +644,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Physical
 
    answer: b — Network  
-   explanation: **Correct answer: (b) Network.** A router is a Network layer (Layer 3) device, so a problem with its configuration — wrong IP addresses, wrong routes, missing routing table entries — is a Network layer problem.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Network.** A router is a Network layer (Layer 3) device, so a problem with its configuration — wrong IP addresses, wrong routes, missing routing table entries — is a Network layer problem.
 
    A router reads the destination IP address of each packet and looks it up in its *routing table* to pick the next hop. Configuring a router mainly means setting interface IP addresses, subnet masks, static routes and routing protocols (RIP, OSPF, etc.). All of these are Layer 3 settings. If the config is wrong, packets go to the wrong place or get dropped, and the fault lies in the Network layer.
 
@@ -557,6 +669,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
 
    - `ping` and `traceroute` test Layer 3 reachability (they use ICMP).
 
+   </details>
+
 20. **Which of the following TCP/IP internet protocol a diskless machine uses to obtain its IP address from a server?** *[nipu bhai mcq 469]*  
    (a) RDP  
    (b) RARP  
@@ -564,7 +678,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) X 25
 
    answer: b — RARP  
-   explanation: **Correct answer: (b) RARP.** RARP (Reverse Address Resolution Protocol) lets a diskless machine, which knows only its own MAC (hardware) address, ask a server for its IP address.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) RARP.** RARP (Reverse Address Resolution Protocol) lets a diskless machine, which knows only its own MAC (hardware) address, ask a server for its IP address.
 
    A diskless workstation has no hard disk to store its IP setting. When it boots, it can read only its MAC address from its network card. It broadcasts a RARP request saying "this is my MAC address — what is my IP?" A RARP server on the same network looks up the MAC in its table and replies with the matching IP address. RARP is defined in RFC 903. It is now obsolete and has been replaced by BOOTP and then DHCP, which can also give the subnet mask, gateway and more.
 
@@ -583,6 +701,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    | DHCP | IP, mask, gateway, DNS (leased) | MAC address | Modern replacement, UDP 67/68 |
    | InARP | IP address | DLCI (Frame Relay) | Inverse ARP |
 
+   </details>
+
 21. **Which TCP/IP transport layer protocol is faster?** *[nipu bhai mcq 469]*  
    (a) ICMP-because it is connection-oriented  
    (b) TCP-because it is connected-oriented  
@@ -590,7 +710,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) IP-because it is connection-less
 
    answer: c — UDP because it is connection-less  
-   explanation: **Correct answer: (c) UDP, because it is connection-less.** UDP sends data at once without setting up a connection, without waiting for acknowledgements, and with a tiny header, so it is faster than TCP.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) UDP, because it is connection-less.** UDP sends data at once without setting up a connection, without waiting for acknowledgements, and with a tiny header, so it is faster than TCP.
 
    TCP is *connection-oriented*: before sending data it does a three-way handshake (SYN, SYN-ACK, ACK), then numbers every byte, waits for acknowledgements, resends lost data, and controls flow and congestion. All this makes TCP reliable but slower. UDP is *connectionless*: it just wraps the data in an 8-byte header and sends it. No handshake, no ACKs, no resends. This makes UDP fast and light, so it suits video streaming, voice calls (VoIP), online games and DNS lookups.
 
@@ -611,6 +735,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    | Speed | Slower | Faster |
    | Used by | HTTP, FTP, SMTP, SSH | DNS, DHCP, SNMP, TFTP, VoIP |
 
+   </details>
+
 22. **What is the maximum size of data that the application layer can pass on the TCP layer below?** *[nipu bhai mcq 470]*  
    (a) Any size  
    (b) 116 byte  
@@ -618,7 +744,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) 1500 byte
 
    answer: a — Any size  
-   explanation: **Correct answer: (a) Any size.** The application can hand TCP a stream of data of any length; TCP itself cuts it into segments that fit the network.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Any size.** The application can hand TCP a stream of data of any length; TCP itself cuts it into segments that fit the network.
 
    This is GATE CS 2008. TCP is a *byte-stream* protocol. The application simply writes bytes into TCP's send buffer, as much as it wants. TCP then breaks the stream into segments, each limited by the *MSS* (Maximum Segment Size, often 1460 bytes on Ethernet; default 536 bytes). So the limit is on each segment, not on what the application gives. This breaking up is called *segmentation*, and the receiver's TCP puts the pieces back in order.
 
@@ -632,6 +762,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - TCP default MSS (if not negotiated) = 536 bytes.
    - TCP segments the data; IP fragments packets that are bigger than the link's MTU.
 
+   </details>
+
 23. **In TCP, a unique sequence number is assigned to each** *[nipu bhai mcq 470], [nipu bhai mcq 471]*  
    (a) Byte  
    (b) Word  
@@ -639,7 +771,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Message
 
    answer: a — Byte  
-   explanation: **Correct answer: (a) Byte.** TCP numbers every single byte of data it sends; the sequence number in a segment is the number of its first byte.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Byte.** TCP numbers every single byte of data it sends; the sequence number in a segment is the number of its first byte.
 
    TCP sees the data from the application as a continuous *stream of bytes*, not as separate messages. At connection setup, each side picks a random *Initial Sequence Number* (ISN). After that, every data byte gets the next number. For example, if the ISN is 1000 and a segment carries 200 bytes, it covers bytes 1001–1200, and the next segment starts at 1201. The receiver's *acknowledgement number* is the number of the next byte it expects (here, 1201). Numbering bytes lets TCP detect lost or duplicate data and put out-of-order segments back in order.
 
@@ -654,6 +790,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Acknowledgement is *cumulative*: ACK = n means all bytes up to n − 1 have arrived.
    - The ISN is random, to avoid confusion with old connections and to resist spoofing attacks.
 
+   </details>
+
 24. **Which one of the following statements is FALSE?** *[nipu bhai mcq 471], [nipu bhai mcq 467]*  
    (a) TCP guarantees a minimum communication rate  
    (b) TCP ensures in-order delivery  
@@ -661,7 +799,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) TCP employs retransmission to compensate for packet loss
 
    answer: a — TCP guarantees a minimum communication rate  
-   explanation: **Correct answer: (a) TCP guarantees a minimum communication rate.** This is false — TCP gives no promise about speed. The other three statements are true features of TCP.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) TCP guarantees a minimum communication rate.** This is false — TCP gives no promise about speed. The other three statements are true features of TCP.
 
    TCP promises *reliability*: data will arrive, in order, without errors. It does not promise *throughput* (speed) or delay. In fact, TCP's congestion control will slow the sender down whenever the network is busy, so the rate can drop very low. Services that need a guaranteed rate (like some real-time video) need special network support such as QoS, not plain TCP. This question is GATE IT 2004.
 
@@ -676,6 +818,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Flow control uses the receiver's *window size* (rwnd); congestion control uses *cwnd*.
    - Congestion control phases: slow start (exponential growth), congestion avoidance (linear growth, AIMD), fast retransmit and fast recovery.
 
+   </details>
+
 25. **Error control is a mandatory service of** *[nipu bhai mcq 472]*  
    (a) Network layer  
    (b) Transport layer  
@@ -683,7 +827,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Data link layer
 
    answer: d — Data link layer  
-   explanation: **Correct answer: (d) Data link layer.** As per this question's source, error control is a required service of the Data Link layer: every frame carries a check value, so errors on each link are always caught.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Data link layer.** As per this question's source, error control is a required service of the Data Link layer: every frame carries a check value, so errors on each link are always caught.
 
    The Data Link layer works on a single link, where noise can flip bits. To catch this, the sender adds a *Frame Check Sequence* (FCS) — usually a CRC (Cyclic Redundancy Check) — to the trailer of **every** frame. The receiver recomputes it; if it does not match, the frame is damaged. Then the frame is either discarded or resent using *ARQ* (Automatic Repeat reQuest) methods such as Stop-and-Wait, Go-Back-N and Selective Repeat.
 
@@ -699,6 +847,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Error detection codes: parity, checksum, CRC; error correction: Hamming code.
    - ARQ types: Stop-and-Wait (window 1), Go-Back-N (sender window up to $2^m - 1$), Selective Repeat (window up to $2^{m-1}$).
 
+   </details>
+
 26. **Which layer of OSI model is responsible for compression and decompression of data?** *[nipu bhai mcq 473]*  
    (a) Application  
    (b) Presentation  
@@ -706,7 +856,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Transport
 
    answer: b — Presentation  
-   explanation: **Correct answer: (b) Presentation.** The Presentation layer (Layer 6) compresses data before sending and decompresses it on arrival, to reduce the number of bits sent.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Presentation.** The Presentation layer (Layer 6) compresses data before sending and decompresses it on arrival, to reduce the number of bits sent.
 
    *Compression* means storing the same information in fewer bits. Smaller data travels faster and uses less bandwidth — very useful for images, audio and video. The Presentation layer deals with *how data looks* (its format), so compression, along with encryption and translation, is its job. Compression can be *lossless* (exact original comes back, e.g. ZIP) or *lossy* (some detail is lost, e.g. JPEG, MP3).
 
@@ -721,6 +875,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Lossy compression: JPEG, MP3, MPEG.
    - In the TCP/IP model there is no separate Presentation layer; these jobs are done by the Application layer.
 
+   </details>
+
 27. **At network layer protocol defined by TCP/IP is** *[nipu bhai mcq 473]*  
    (a) TCP  
    (b) UDP  
@@ -728,7 +884,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) None of these
 
    answer: c — IP  
-   explanation: **Correct answer: (c) IP.** In the TCP/IP model, the main protocol of the Network layer (called the *Internet layer*) is IP, the Internet Protocol.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) IP.** In the TCP/IP model, the main protocol of the Network layer (called the *Internet layer*) is IP, the Internet Protocol.
 
    IP gives every device a logical address (IPv4: 32 bits, IPv6: 128 bits) and carries data in units called *datagrams* from the source host to the destination host, through routers. It is *connectionless* and *best effort*: it does not set up a connection and does not promise delivery. Helper protocols live with it in the same layer: ICMP (error and control messages, used by `ping`), IGMP (multicast group management) and ARP/RARP (address mapping, often placed at the boundary with the Data Link layer).
 
@@ -749,6 +909,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Despite the name "TCP/IP", TCP is Layer 4 and IP is Layer 3.
    - IP protocol numbers inside the IP header: ICMP = 1, TCP = 6, UDP = 17.
 
+   </details>
+
 28. **Which one of the following is not a function of network layer?** *[nipu bhai mcq 487]*  
    (a) congestion control  
    (b) error control  
@@ -756,7 +918,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) inter-networking
 
    answer: b — error control  
-   explanation: **Correct answer: (b) error control.** Error control is not a Network layer job; it is done by the Data Link layer (per link) and the Transport layer (end to end).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) error control.** Error control is not a Network layer job; it is done by the Data Link layer (per link) and the Transport layer (end to end).
 
    The Network layer's work is to move packets from the source network to the destination network. For this it does:
    - **Routing** — finding the best path using routing algorithms.
@@ -780,6 +946,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    | Routing, logical addressing, fragmentation | Network |
    | Framing, MAC addressing | Data Link |
 
+   </details>
+
 29. **What is the term for an endpoint of an inter-process communication flow across a computer network?** *[nipu bhai mcq 488]*  
    (a) port  
    (b) machine  
@@ -787,7 +955,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) pipe
 
    answer: c — socket  
-   explanation: **Correct answer: (c) socket.** A socket is one endpoint of a two-way communication link between two processes (running programs) over a network.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) socket.** A socket is one endpoint of a two-way communication link between two processes (running programs) over a network.
 
    A network connection is not just between two computers; it is between two *processes*. To reach the right process, we need both the computer's IP address and the program's port number. This pair — **IP address + port number** — is called a *socket address*, and the software object a program uses to send and receive data through it is the *socket*. For example, a web server listening at `192.168.1.5:80` has a socket bound to port 80. A TCP connection is uniquely identified by the two sockets at its ends (source IP, source port, destination IP, destination port).
 
@@ -802,6 +974,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Server socket calls: `socket()`, `bind()`, `listen()`, `accept()`; client: `socket()`, `connect()`.
    - Berkeley (BSD) sockets is the classic socket API; Winsock is the Windows version.
 
+   </details>
+
 30. **Which layer does the data link layer take packets from and encapsulate them into frames for transmission?** *[nipu bhai mcq 488]*  
    (a) transport layer  
    (b) application layer  
@@ -809,7 +983,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) physical layer
 
    answer: c — network layer  
-   explanation: **Correct answer: (c) network layer.** The Data Link layer receives packets from the Network layer just above it, adds a header and a trailer, and so forms frames.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) network layer.** The Data Link layer receives packets from the Network layer just above it, adds a header and a trailer, and so forms frames.
 
    As data goes down the stack at the sender, each layer wraps what it got from the layer above. This is called *encapsulation*:
    - The Application layer produces data (a message).
@@ -833,6 +1011,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Only the Data Link layer adds both a header and a trailer.
    - The frame's MAC addresses change at every hop; the packet's source and destination IP addresses stay the same end to end (without NAT).
 
+   </details>
+
 31. **Which of the following layers of the OSI Reference model is also called end-to-end layer?** *[nipu bhai mcq 489]*  
    (a) Network layer  
    (b) Data Link layer  
@@ -840,7 +1020,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Transport layer
 
    answer: d — Transport layer  
-   explanation: **Correct answer: (d) Transport layer.** The transport layer (Layer 4) is called the *end-to-end layer* because it talks only between the two end computers, not with the routers in between.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Transport layer.** The transport layer (Layer 4) is called the *end-to-end layer* because it talks only between the two end computers, not with the routers in between.
 
    **Why it is right:** A message from your browser passes through many routers. Routers work only up to the network layer; they never open the transport header. Only the sending host and the receiving host run TCP or UDP. So the transport layer forms a logical link from one end system straight to the other end system. That is why we call it *end-to-end*. It also uses *port numbers* (16-bit numbers that identify a program on a host) to hand data to the right application.
 
@@ -863,6 +1047,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Transport layer = end-to-end layer = process-to-process layer.
    - Routers implement layers 1 to 3 only; hosts implement all layers.
 
+   </details>
+
 32. **Which layer of OSI is responsible for end-to-end delivery?** *[nipu bhai mcq 489]*  
    (a) Data Link  
    (b) Network  
@@ -870,7 +1056,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Session
 
    answer: c — Transport  
-   explanation: **Correct answer: (c) Transport.** The transport layer is responsible for end-to-end delivery, i.e. delivering the whole message from the sending process to the receiving process.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Transport.** The transport layer is responsible for end-to-end delivery, i.e. delivering the whole message from the sending process to the receiving process.
 
    **Why it is right:** Each OSI layer has its own "delivery" job. The data link layer moves a frame across one link. The network layer moves a packet from the source host to the destination host. But a host runs many programs at the same time. The transport layer adds *port numbers* so the data reaches the correct program at the far end. It also makes sure the full message arrives: TCP puts segments back in order, checks for errors with a checksum, and re-sends lost data. Because it works only between the two end hosts, this is called *end-to-end delivery*.
 
@@ -890,6 +1080,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Addresses used: MAC address (L2), IP address (L3), port number (L4).
    - TCP = reliable, connection-oriented; UDP = unreliable, connectionless. Both are transport protocols.
 
+   </details>
+
 33. **Which of the following is the network layer protocol for the internet?** *[nipu bhai mcq 489]*  
    (a) hypertext transfer protocol  
    (b) file transfer protocol  
@@ -897,7 +1089,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) internet protocol
 
    answer: d — internet protocol  
-   explanation: **Correct answer: (d) internet protocol.** IP (Internet Protocol) is the main network-layer protocol of the Internet. It gives every host a logical address (the IP address) and carries packets from the source host to the destination host.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) internet protocol.** IP (Internet Protocol) is the main network-layer protocol of the Internet. It gives every host a logical address (the IP address) and carries packets from the source host to the destination host.
 
    **Why it is right:** The network layer (Layer 3) does two jobs: *logical addressing* and *routing* (choosing a path through routers). On the Internet, IP does both. Every packet carries a source IP address and a destination IP address in its header, and each router reads the destination address to decide where to forward it. Helper protocols such as ICMP (error and ping messages) and IGMP (multicast groups) also sit at this layer and work together with IP.
 
@@ -920,6 +1116,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
 
    - ARP is often listed with the network layer (it maps an IP address to a MAC address), though some books place it between L2 and L3.
 
+   </details>
+
 34. **Which layer provides the services to user?** *[nipu bhai mcq 490]*  
    (a) physical layer  
    (b) presentation layer  
@@ -927,7 +1125,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) application layer
 
    answer: d — application layer  
-   explanation: **Correct answer: (d) application layer.** The application layer is the top layer, and it is the only layer that directly gives network services to the user and the user's programs.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) application layer.** The application layer is the top layer, and it is the only layer that directly gives network services to the user and the user's programs.
 
    **Why it is right:** When you browse a web site, send an email or download a file, your program talks to the application layer. This layer offers ready-made services such as web access (HTTP), email (SMTP, POP3, IMAP), file transfer (FTP) and name lookup (DNS). The lower layers only help to move the data; the user never deals with them directly. That is why the application layer is called the *interface between the user (or user's program) and the network*. It is the top layer in both the OSI model and the TCP/IP model.
 
@@ -950,6 +1152,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
 
    - Memory trick (top to bottom): "All People Seem To Need Data Processing".
 
+   </details>
+
 35. **The packet of information at the application layer is called ________** *[nipu bhai mcq 490]*  
    (a) Packet  
    (b) Message  
@@ -957,7 +1161,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Frame
 
    answer: b — Message  
-   explanation: **Correct answer: (b) Message.** Data at the application layer is called a *message*.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Message.** Data at the application layer is called a *message*.
 
    **Why it is right:** As data moves down the layers, each layer wraps it with its own header. This is called *encapsulation*. Each layer gives its data unit a special name, called the *PDU* (Protocol Data Unit). The application layer simply creates a message, for example an HTTP request or an email. The transport layer then breaks the message into segments, the network layer puts each segment into a packet, and the data link layer puts each packet into a frame.
 
@@ -979,6 +1187,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Encapsulation happens at the sender (headers added going down). De-encapsulation happens at the receiver (headers removed going up).
    - Only the data link layer usually adds a trailer too (for error detection, e.g. CRC).
 
+   </details>
+
 36. **Application developer has permission to decide the following on transport layer side** *[nipu bhai mcq 490]*  
    (a) Transport layer protocol  
    (b) Maximum buffer size  
@@ -986,7 +1196,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) None of the mentioned
 
    answer: c — Both Transport layer protocol and Maximum buffer size  
-   explanation: **Correct answer: (c) Both Transport layer protocol and Maximum buffer size.** On the transport side, a developer can choose which transport protocol to use and can set a few parameters such as buffer sizes; everything else is controlled by the operating system.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Both Transport layer protocol and Maximum buffer size.** On the transport side, a developer can choose which transport protocol to use and can set a few parameters such as buffer sizes; everything else is controlled by the operating system.
 
    **Why it is right:** A program sends data through a *socket*. A socket is the door between the application process and the transport layer. The developer has full control of the application side of this door, but very little control of the transport side, because TCP and UDP are built into the operating system. The standard textbook (Kurose and Ross) lists the two things a developer *can* still decide:
    - The **choice of transport protocol**, for example TCP for reliable delivery or UDP for fast, connectionless delivery.
@@ -1002,6 +1216,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Things the OS controls (not the developer): retransmission, congestion control, flow control windows, routing.
    - TCP socket in Java: `Socket` (client) and `ServerSocket` (server). UDP socket in Java: `DatagramSocket` and `DatagramPacket`.
 
+   </details>
+
 37. **Which classes are used for connection-less socket programming?** *[nipu bhai mcq 493]*  
    (a) Datagram Socket  
    (b) Datagram Packet  
@@ -1009,7 +1225,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Server Socket
 
    answer: c — Both Datagram Socket & Datagram Packet  
-   explanation: **Correct answer: (c) Both Datagram Socket & Datagram Packet.** In Java, connection-less (UDP) socket programming uses the `DatagramSocket` class together with the `DatagramPacket` class.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Both Datagram Socket & Datagram Packet.** In Java, connection-less (UDP) socket programming uses the `DatagramSocket` class together with the `DatagramPacket` class.
 
    **Why it is right:** *Connection-less* means no connection is set up before sending; each piece of data travels alone, like a letter in the post. This is how UDP works. A *datagram* is one such independent packet; it has no guarantee that it will arrive, arrive in order, or arrive on time. Java splits the work into two classes:
    - `DatagramSocket` is the socket that sends and receives datagrams (`send()` and `receive()`).
@@ -1039,6 +1259,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Both classes are in the `java.net` package.
    - `ServerSocket.accept()` waits for a client and returns a `Socket`.
 
+   </details>
+
 38. **Suppose a TCP connection is transferring a file of 1000 bytes. The first byte is numbered 10001. What is the sequence number of the segment if all data is sent in only one segment?** *[nipu bhai mcq 494]*  
    (a) 10000  
    (b) 10001  
@@ -1046,7 +1268,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) 11001
 
    answer: b — 10001  
-   explanation: **Correct answer: (b) 10001.** The sequence number of a TCP segment is the number of the *first data byte* in that segment. All 1000 bytes go in one segment, and the first byte is 10001, so the segment's sequence number is 10001.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 10001.** The sequence number of a TCP segment is the number of the *first data byte* in that segment. All 1000 bytes go in one segment, and the first byte is 10001, so the segment's sequence number is 10001.
 
    **Why it is right:** TCP numbers every *byte* it sends, not every segment. The first byte gets a starting number (chosen at random during connection set-up), and each next byte gets the next number. The 32-bit *Sequence Number* field in the TCP header then holds the number of the first byte carried in that segment.
 
@@ -1069,6 +1295,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - If a 5000-byte file is split into 5 segments of 1000 bytes starting at 10001: segments start at 10001, 11001, 12001, 13001, 14001.
    - SYN and FIN each use up one sequence number, even though they carry no data.
 
+   </details>
+
 39. **In the ______ layer of OSI model, packet filtering firewalls are implemented.** *[nipu bhai mcq 523]*  
    (a) Application layer  
    (b) Session layer  
@@ -1076,7 +1304,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Network layer
 
    answer: d — Network layer  
-   explanation: **Correct answer: (d) Network layer.** A packet filtering firewall works at the network layer (Layer 3) of the OSI model. It checks each packet's header and either lets it pass or drops it.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Network layer.** A packet filtering firewall works at the network layer (Layer 3) of the OSI model. It checks each packet's header and either lets it pass or drops it.
 
    **Why it is right:** A *firewall* is a guard between a trusted network and an untrusted network, such as the Internet. A *packet filter* is the simplest firewall, often built into a router. For every incoming or outgoing packet, it reads header fields such as the source IP address, destination IP address, protocol (TCP, UDP, ICMP) and port numbers. It compares them with a list of rules (an *access control list*). If a rule allows the packet, it forwards it; otherwise it discards it. It looks at each packet alone and does not read the data inside, which makes it fast but simple. Because it mainly works with IP-level information, it is placed at the network layer (it also peeks at transport port numbers).
 
@@ -1097,6 +1329,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    | Circuit-level gateway | Session (L5) | TCP handshake / session validity |
    | Application gateway (proxy) | Application (L7) | Full application data, user authentication |
 
+   </details>
+
 40. **Which of the following OSI Layer performs error checking of data?** *[nipu bhai mcq 757]*  
    (a) Network  
    (b) Transport  
@@ -1104,7 +1338,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Phvsical
 
    answer: c — Data link  
-   explanation: **Correct answer: (c) Data link.** In the OSI model, error checking of data is the classic job of the data link layer, which checks each frame for errors as it crosses a link.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Data link.** In the OSI model, error checking of data is the classic job of the data link layer, which checks each frame for errors as it crosses a link.
 
    **Why it is right:** Bits can get flipped by noise on a wire or a radio link. The data link layer adds a *trailer* to every frame. This trailer holds an error-detecting code, most often a *CRC* (Cyclic Redundancy Check, a checksum computed by polynomial division). The receiver recomputes the CRC; if it does not match, the frame is damaged and is dropped or re-sent. So error detection (and, in some protocols, correction) is a main service of Layer 2.
 
@@ -1122,6 +1360,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Data link = hop-to-hop error control; Transport = end-to-end error control.
    - Flow control is done by both the data link layer (per link) and the transport layer (end to end).
 
+   </details>
+
 41. **Packets of the same session may be routed through different paths in** *[nipu bhai mcq 467]*  
    (a) TCP, but not UDP  
    (b) TCP and UDP  
@@ -1129,7 +1369,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Neither TCP nor UDP
 
    answer: b — TCP and UDP  
-   explanation: **Correct answer: (b) TCP and UDP.** Choosing the path of a packet is done by the network layer (IP), not by TCP or UDP. So packets of the same session may take different paths whether TCP or UDP is used. This is GATE CS 2005 question 23.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) TCP and UDP.** Choosing the path of a packet is done by the network layer (IP), not by TCP or UDP. So packets of the same session may take different paths whether TCP or UDP is used. This is GATE CS 2005 question 23.
 
    **Why it is right:** TCP and UDP live only in the two end hosts. Routers in the middle do not look at the transport header; they only read the destination IP address and pick the best next hop at that moment. IP is a *datagram* (connectionless) service, so each packet is routed on its own. If a link fails or a route changes, the next packet can go another way. TCP being *connection-oriented* only means the two ends agree to talk and keep state (sequence numbers, acknowledgements); it does not reserve one fixed path. TCP then fixes any out-of-order arrival using sequence numbers, while UDP leaves that to the application.
 
@@ -1149,6 +1393,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
 
    - Virtual-circuit networks (e.g. ATM, Frame Relay) do use one fixed path for all packets; IP datagram networks do not.
 
+   </details>
+
 42. **The —— measures the number of lost or garbled messages as a fraction of the total sent in the sampling period.** *[nipu bhai mcq 475]*  
    (a) Residual error rate  
    (b) Transfer failure probability  
@@ -1156,7 +1402,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Connection establishment failure probability
 
    answer: a — Residual error rate  
-   explanation: **Correct answer: (a) Residual error rate.** The residual error rate (or residual error ratio) is the fraction of messages that were lost or garbled out of all messages sent in the measuring period.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Residual error rate.** The residual error rate (or residual error ratio) is the fraction of messages that were lost or garbled out of all messages sent in the measuring period.
 
    **Why it is right:** The transport layer offers a *quality of service* (QoS), and textbooks such as Tanenbaum list some parameters to measure it. "Residual" means "left over": these are the errors that remain even after the network and transport layer have done their error control. In theory this value should be zero, because the transport layer is supposed to hide all network errors from the user. In practice it is a very small number.
 
@@ -1175,6 +1425,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Priority: which connections get served first when the network is busy.
    - Resilience: the chance that the transport layer itself ends a connection because of internal problems or congestion.
 
+   </details>
+
 43. **Consider the following statement regarding IP. Fragmentation.** *[nipu bhai mcq 477]*  
    S1 : At the sender host fragmentation is not required.
    S2 : In case of Ethernet the maximum data/payload after fragmentation is 1500 Bytes.
@@ -1186,7 +1438,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) S2 Correct
 
    answer: b, c — S2 Incorrect; S1 Incorrect  
-   explanation: **Correct answer: (b) S2 Incorrect and (c) S1 Incorrect.** Both statements are false. In IPv4 the sender host can fragment a datagram, and on Ethernet 1500 bytes is the MTU for the whole IP datagram (header plus data), so a fragment can carry at most 1480 bytes of data.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) S2 Incorrect and (c) S1 Incorrect.** Both statements are false. In IPv4 the sender host can fragment a datagram, and on Ethernet 1500 bytes is the MTU for the whole IP datagram (header plus data), so a fragment can carry at most 1480 bytes of data.
 
    **Why it is right:** *Fragmentation* means cutting one IP datagram into smaller pieces so that each piece fits the *MTU* (Maximum Transmission Unit, the biggest packet a link can carry). Ethernet's MTU is 1500 bytes.
 
@@ -1206,6 +1462,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Offset = (bytes of data before this fragment) ÷ 8.
    - Reassembly is done only at the final destination.
 
+   </details>
+
 44. **Which layer is responsible for process to process delivery in a general network model?** *[nipu bhai mcq 489]*  
    (a) session layer  
    (b) data link layer  
@@ -1213,7 +1471,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) network layer
 
    answer: c — transport layer  
-   explanation: **Correct answer: (c) transport layer.** The transport layer gives process-to-process delivery: it delivers data from one running program (process) on the sender to the correct program on the receiver, using port numbers.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) transport layer.** The transport layer gives process-to-process delivery: it delivers data from one running program (process) on the sender to the correct program on the receiver, using port numbers.
 
    **Why it is right:** A *process* is a program that is running, like a browser or an email client. One computer runs many processes at once. The network layer can bring a packet to the right *computer* (using the IP address), but it cannot tell which program should get it. The transport layer solves this with *port numbers* (16-bit numbers, 0 to 65535). At the sender, it collects data from many processes and adds their port numbers (*multiplexing*). At the receiver, it reads the destination port and hands the data to the matching process (*demultiplexing*).
 
@@ -1235,6 +1497,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
 
    - Socket address = IP address + port number; it identifies one process on the Internet.
 
+   </details>
+
 45. **Segmentation is done in** *[nipu bhai mcq 757]*  
    (a) Transport layer  
    (b) Network layer  
@@ -1242,7 +1506,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Physical layer
 
    answer: a — Transport layer  
-   explanation: **Correct answer: (a) Transport layer.** Segmentation, cutting a large message into smaller pieces called *segments*, is done by the transport layer.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Transport layer.** Segmentation, cutting a large message into smaller pieces called *segments*, is done by the transport layer.
 
    **Why it is right:** An application can hand over a very large message, for example a big file. The network cannot send it in one piece. So the transport layer at the sender breaks the message into segments. It adds a header to each segment with the port numbers and, in TCP, a *sequence number* so the receiver knows the correct order. At the receiver, the transport layer uses these sequence numbers to put the segments back together (*reassembly*) before giving the message to the application. In TCP, the size of each segment is limited by the *MSS* (Maximum Segment Size), so that each segment fits inside one IP packet.
 
@@ -1262,6 +1530,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
 
    - Default MSS for IPv4 is 536 bytes; on Ethernet a typical MSS is 1460 bytes (1500 − 20 IP − 20 TCP).
 
+   </details>
+
 46. **What is the full form of OSI?** *[nipu bhai mcq 487]*  
    (a) optical service implementation  
    (b) open service Internet  
@@ -1269,7 +1539,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) operating system interface
 
    answer: c — open system interconnection  
-   explanation: **Correct answer: (c) open system interconnection.** OSI stands for *Open Systems Interconnection*. It is a 7-layer reference model made by ISO (the International Organization for Standardization).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) open system interconnection.** OSI stands for *Open Systems Interconnection*. It is a 7-layer reference model made by ISO (the International Organization for Standardization).
 
    **Why it is right:** "Open system" means any system that follows the same public standards, whatever the maker, so that computers from different companies can talk to each other. "Interconnection" means linking these systems. The OSI model splits the job of network communication into seven layers. Each layer does one clear task and serves the layer above it. Because it is a *reference* model, it is mainly used for teaching, designing and troubleshooting; the real Internet runs on the TCP/IP model.
 
@@ -1284,6 +1558,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - TCP/IP model has 4 layers (Application, Transport, Internet, Network Access); some books show 5.
    - In TCP/IP, the OSI application, presentation and session layers are merged into one application layer.
    - ISO is the organization, OSI is the model: "ISO made OSI".
+
+   </details>
 
 47. **Match List-I with List-II** *[nipu bhai mcq 759]*  
    | List-I | List-II |
@@ -1305,7 +1581,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) 
 
    answer: a —   
-   explanation: **Correct answer: (a) A-Q, B-P, C-R, D-S.** Transport gives end-to-end delivery and flow control, Network does logical addressing and routing, Data Link does framing and MAC addressing, and Session manages dialogs.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) A-Q, B-P, C-R, D-S.** Transport gives end-to-end delivery and flow control, Network does logical addressing and routing, Data Link does framing and MAC addressing, and Session manages dialogs.
 
    **Why it is right:** Match each layer with its main job:
    - **A. Transport layer → Q.** It delivers data end-to-end between processes and uses flow control so a fast sender does not flood a slow receiver (TCP sliding window).
@@ -1332,6 +1612,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    | Data Link | Frames, MAC address, error detection (CRC) |
    | Physical | Bits, signals, cables, hubs |
 
+   </details>
+
 ## Application Layer Protocols (40)
 
 1. **The range of port numbers (16-bit) is** *[nipu bhai mcq clouditorg exam]*  
@@ -1341,7 +1623,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) 1 to 32767
 
    answer: a — 0 to 65535  
-   explanation: **Correct answer: (a) 0 to 65535.** A port number is 16 bits long, so it can hold 2^16 = 65,536 different values, from 0 to 65535.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 0 to 65535.** A port number is 16 bits long, so it can hold 2^16 = 65,536 different values, from 0 to 65535.
 
    **Why it is right:** A *port number* tells the transport layer (TCP or UDP) which program on a computer should get the data. The port field in the TCP and UDP header is 16 bits wide. With 16 bits, the smallest value is 0 and the largest is 2^16 − 1 = 65535. So the full range is 0 to 65535.
 
@@ -1361,6 +1647,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Port numbers are managed by IANA (Internet Assigned Numbers Authority).
    - Socket = IP address + port number.
 
+   </details>
+
 2. **SSH uses port number** *[nipu bhai mcq clouditorg exam]*  
    (a) 21  
    (b) 23  
@@ -1368,7 +1656,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) 22
 
    answer: d — 22  
-   explanation: **Correct answer: (d) 22.** SSH (Secure Shell) uses TCP port 22.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 22.** SSH (Secure Shell) uses TCP port 22.
 
    **Why it is right:** SSH is a protocol for logging in to a remote computer and running commands on it safely. It *encrypts* everything, including passwords, so nobody on the network can read them. It replaced Telnet, which sends everything, even passwords, as plain text. The well-known port reserved for SSH is 22. Tools that run over SSH, such as SFTP (secure file transfer) and SCP (secure copy), also use port 22.
 
@@ -1394,6 +1686,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    | 161 / 162 | SNMP / SNMP trap | UDP |
    | 443 | HTTPS | TCP |
 
+   </details>
+
 3. **DNS is used to** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) give IP addresses automatically  
    (b) encrypt traffic  
@@ -1401,7 +1695,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) filter packets
 
    answer: c — convert a domain name to an IP address  
-   explanation: **Correct answer: (c) convert a domain name to an IP address.** DNS (Domain Name System) turns a name people can remember, like `www.example.com`, into the IP address computers need, like `93.184.216.34`.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) convert a domain name to an IP address.** DNS (Domain Name System) turns a name people can remember, like `www.example.com`, into the IP address computers need, like `93.184.216.34`.
 
    **Why it is right:** Computers find each other using IP addresses, but people find numbers hard to remember. DNS works like the phone book of the Internet: you give it a name, it gives back the number. DNS is a *distributed database*: no single server holds all names. Instead, root servers, TLD servers (for `.com`, `.bd` and so on) and authoritative servers each hold a part, and a resolver asks them step by step. DNS is an application-layer protocol and mainly uses UDP port 53 (TCP port 53 for large replies and zone transfers).
 
@@ -1417,6 +1715,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - There are 13 named root server identities (A to M).
    - ARP maps IP → MAC; DNS maps name → IP. Do not mix them up.
 
+   </details>
+
 4. **The DNS record that shows the mail server of a domain is** *[nipu bhai mcq clouditorg exam]*  
    (a) A  
    (b) MX  
@@ -1424,7 +1724,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) PTR
 
    answer: b — MX  
-   explanation: **Correct answer: (b) MX.** The MX (Mail Exchanger) record names the mail server that accepts email for a domain.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) MX.** The MX (Mail Exchanger) record names the mail server that accepts email for a domain.
 
    **Why it is right:** When someone sends an email to `user@example.com`, the sender's mail server asks DNS: "Which server receives mail for example.com?" DNS answers with the domain's MX record(s), for example `mail.example.com`. Each MX record also has a *preference* (priority) number; the server with the lowest number is tried first, and the others act as backups. The sender's server then looks up the IP address of that mail server and delivers the email using SMTP.
 
@@ -1446,6 +1750,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    | SOA | Start of Authority: main facts about the zone |
    | TXT | Free text (used for SPF, domain verification) |
 
+   </details>
+
 5. **The first message sent by a DHCP client is** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) Discover  
    (b) Offer  
@@ -1453,7 +1759,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Acknowledge
 
    answer: a — Discover  
-   explanation: **Correct answer: (a) Discover.** A DHCP client starts by broadcasting a DHCPDISCOVER message to find any DHCP server on the network.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Discover.** A DHCP client starts by broadcasting a DHCPDISCOVER message to find any DHCP server on the network.
 
    **Why it is right:** DHCP (Dynamic Host Configuration Protocol) gives a computer its IP address, subnet mask, default gateway and DNS server automatically. A new computer has no IP address yet and does not know where the server is, so it must *broadcast* (send to everyone on the LAN). The whole exchange has four messages, remembered as **DORA**:
    - Step 1: **Discover** – client broadcasts: "Is there any DHCP server?"
@@ -1473,6 +1783,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - A DHCP relay agent forwards DHCP messages between subnets.
    - DHCP grew out of the older BOOTP protocol.
 
+   </details>
+
 6. **The DHCP server listens on UDP port** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
    (a) 53  
    (b) 68  
@@ -1480,7 +1792,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) 67
 
    answer: d — 67  
-   explanation: **Correct answer: (d) 67.** The DHCP server listens on UDP port 67, and the DHCP client uses UDP port 68.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 67.** The DHCP server listens on UDP port 67, and the DHCP client uses UDP port 68.
 
    **Why it is right:** DHCP uses UDP because the client has no IP address yet and needs quick broadcast messages, not a TCP connection. Two fixed well-known ports are used so both sides know where to listen, even for broadcast replies. The server waits for DHCPDISCOVER and DHCPREQUEST messages on port 67. It sends its DHCPOFFER and DHCPACK replies to port 68, where the client listens. Using a fixed client port (instead of a random one) is needed because the server may have to broadcast its reply, and every client must know which port to listen on.
 
@@ -1502,6 +1818,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
 
    - DORA order: Discover → Offer → Request → Acknowledge.
 
+   </details>
+
 7. **Which of the following does Domain Name to IP mapping?** *[nipu bhai mcq clouditorg exam]*  
    (a) HTTP  
    (b) SMTP  
@@ -1509,7 +1827,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Telnet
 
    answer: c — DNS  
-   explanation: **Correct answer: (c) DNS.** DNS (Domain Name System) maps domain names to IP addresses, so you can type a name instead of a number.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) DNS.** DNS (Domain Name System) maps domain names to IP addresses, so you can type a name instead of a number.
 
    **Why it is right:** Every device on the Internet is reached by its IP address. People prefer names such as `www.google.com`. When you type a name, your computer's DNS resolver asks DNS servers for the matching IP address, and only then does the browser connect to that address. This "name to IP" mapping is exactly the job of DNS. DNS is an application-layer protocol that mainly runs on UDP port 53.
 
@@ -1531,6 +1853,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - The local `hosts` file was used for name mapping before DNS; DNS replaced it because one file could not scale.
    - DNS was designed by Paul Mockapetris (1983).
 
+   </details>
+
 8. **Which of the following does the FTP protocol use?** *[nipu bhai mcq clouditorg exam]*  
    (a) IP  
    (b) TCP  
@@ -1538,7 +1862,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) SMTP
 
    answer: b — TCP  
-   explanation: **Correct answer: (b) TCP.** FTP (File Transfer Protocol) runs on top of TCP, because a file must arrive complete and in the right order.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) TCP.** FTP (File Transfer Protocol) runs on top of TCP, because a file must arrive complete and in the right order.
 
    **Why it is right:** When you copy a file, even one missing byte can damage it. TCP is *reliable*: it numbers every byte, waits for acknowledgements, re-sends lost data and puts data back in order. So FTP uses TCP. FTP is special because it opens **two TCP connections**:
    - A *control connection* on port 21, which carries commands (like `USER`, `PASS`, `RETR`) and replies. It stays open for the whole session.
@@ -1563,6 +1891,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - FTP sends passwords as plain text; SFTP and FTPS encrypt them.
    - Active mode: server connects back from port 20; passive mode: client opens both connections.
 
+   </details>
+
 9. **What is the default port number of HTTP?** *[nipu bhai mcq clouditorg exam]*  
    (a) 443  
    (b) 21  
@@ -1570,7 +1900,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) 80
 
    answer: d — 80  
-   explanation: **Correct answer: (d) 80.** The default port of HTTP (HyperText Transfer Protocol) is TCP port 80.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 80.** The default port of HTTP (HyperText Transfer Protocol) is TCP port 80.
 
    **Why it is right:** HTTP is the application-layer protocol that browsers use to fetch web pages. When you type `http://example.com` without a port, the browser connects to TCP port 80 on the server by default. The secure version, HTTPS (HTTP over TLS), encrypts the traffic and uses port 443 by default. Port 8080 is a common *alternative* HTTP port, often used by proxies or test servers, but it is not the default.
 
@@ -1596,6 +1930,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - HTTP is *stateless*: the server does not remember earlier requests; cookies are used to keep state.
    - HTTP/1.1 and HTTP/2 run on TCP; HTTP/3 runs on QUIC over UDP.
 
+   </details>
+
 10. **DNS client is called** *[nipu bhai mcq clouditorg exam]*  
    (a) DNS server  
    (b) DNS Name  
@@ -1603,7 +1939,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) DNS inquirer
 
    answer: c — DNS resolver  
-   explanation: **Correct answer: (c) DNS resolver.** The DNS client is called the *resolver*. It is the part that asks DNS servers for the IP address of a name.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) DNS resolver.** The DNS client is called the *resolver*. It is the part that asks DNS servers for the IP address of a name.
 
    **Why it is right:** When a program needs an IP address, it calls the resolver (a small library in the operating system, the *stub resolver*). The resolver first checks its local cache. If the answer is not there, it sends a query to a DNS server, usually a *recursive resolver* run by the ISP or by a public service such as 8.8.8.8. That recursive resolver asks the root server, then the TLD server (for example `.com`), and finally the authoritative server, and then returns the IP address to the client. So "resolver" is the standard name for the DNS client side.
 
@@ -1622,6 +1962,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Each record is kept in cache for its TTL (Time To Live).
    - `nslookup` and `dig` are command-line tools to test DNS.
 
+   </details>
+
 11. **Entire hostname can have maximum** *[nipu bhai mcq clouditorg exam]*  
    (a) 511 characters  
    (b) 255 characters  
@@ -1629,7 +1971,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) 31 characters
 
    answer: b — 255 characters  
-   explanation: **Correct answer: (b) 255 characters.** RFC 1035 limits a full domain name (hostname) to 255 octets in total, and each label (the part between dots) to 63 octets.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 255 characters.** RFC 1035 limits a full domain name (hostname) to 255 octets in total, and each label (the part between dots) to 63 octets.
 
    **Why it is right:** A domain name is made of *labels* separated by dots, for example `www`, `example` and `com` in `www.example.com`. The DNS standard (RFC 1035) sets two limits:
    - Each label: 1 to 63 octets (characters).
@@ -1649,12 +1995,18 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - DNS names are not case-sensitive (`EXAMPLE.com` = `example.com`).
    - The root label is empty and is written as a final dot (`www.example.com.`); a name ending with that dot is a *fully qualified domain name* (FQDN).
 
+   </details>
+
 12. **Wildcard domain labels begin with** *[nipu bhai mcq clouditorg exam]*  
    (a) .  
    (b) 0
 
    answer: none of the printed options is correct — see the explanation  
-   explanation: **Correct answer: none of the printed options.** A wildcard DNS label begins with an asterisk (`*`), as in `*.example.com`. Neither "." nor "0" is correct.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: none of the printed options.** A wildcard DNS label begins with an asterisk (`*`), as in `*.example.com`. Neither "." nor "0" is correct.
 
    **Why it is right:** A *wildcard DNS record* is a record that matches any name that does not have its own record. For example, a record for `*.example.com` will answer for `abc.example.com`, `shop.example.com` and so on, if those names are not defined separately. The rules are:
    - The wildcard label is a single asterisk `*`.
@@ -1673,6 +2025,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - `@` in a zone file means the zone's own name (the "origin"), e.g. `@ IN MX 10 mail.example.com.`
    - Each label: up to 63 characters; full name: up to 255 octets.
 
+   </details>
+
 13. **Correct statement about IRC** *[nipu bhai mcq clouditorg exam]*  
    (a) sends messages in virtual time  
    (b) it is an application layer protocol  
@@ -1680,7 +2034,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) all of these
 
    answer: b — it is an application layer protocol  
-   explanation: **Correct answer: (b) it is an application layer protocol.** IRC (Internet Relay Chat) is an application-layer protocol for text chat in real time.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) it is an application layer protocol.** IRC (Internet Relay Chat) is an application-layer protocol for text chat in real time.
 
    **Why it is right:** IRC was created in 1988 by Jarkko Oikarinen in Finland. Users run an IRC *client* program and connect to an IRC *server*. They join *channels* (group chat rooms whose names start with `#`) or send private messages. Messages are passed on (relayed) from server to server, so users on different servers can talk to each other. IRC runs over TCP, usually on port 6667 (or 6697 with TLS encryption). Like HTTP or SMTP, it sits at the top of the TCP/IP stack, so it is an application-layer protocol.
 
@@ -1695,6 +2053,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - DCC (Direct Client-to-Client) lets two IRC users chat or send files directly.
    - Other chat protocols: XMPP (Jabber, port 5222), SIP for voice/video calls (port 5060).
 
+   </details>
+
 14. **With electronic mail you can do which of the following?** *[nipu bhai mcq 474]*  
    1. Send and read mail
    2. Delete, reply to, or forward
@@ -1707,7 +2067,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) All of these
 
    answer: c — 1 and 2  
-   explanation: **Correct answer: (c) 1 and 2.** With e-mail you can send and read your own mail, and you can delete, reply to or forward it. You cannot delete mail that sits in another person's mailbox.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 1 and 2.** With e-mail you can send and read your own mail, and you can delete, reply to or forward it. You cannot delete mail that sits in another person's mailbox.
 
    **Why it is right:** E-mail (electronic mail) is a service that moves messages from one user's mailbox to another user's mailbox over a network. Each user owns a private *mailbox* on a mail server, protected by a username and password. Your mail program (called a *user agent*, such as Outlook or Gmail) lets you work only on the messages inside your own mailbox: compose and send, read, reply, forward and delete.
 
@@ -1724,6 +2088,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - MIME = lets e-mail carry attachments such as images, audio and video.
    - Common actions in a mail client: Compose, Send, Reply, Reply All, Forward, Delete, Attach.
 
+   </details>
+
 15. **Which protocol is a signaling communication protocol used for controlling multimedia communication sessions?** *[nipu bhai mcq 490]*  
    (a) session initiation protocol  
    (b) session modelling protocol  
@@ -1731,7 +2097,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) resource reservation protocol
 
    answer: a — session initiation protocol  
-   explanation: **Correct answer: (a) session initiation protocol.** SIP (Session Initiation Protocol) is the signaling protocol that starts, changes and ends real-time multimedia sessions such as voice and video calls.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) session initiation protocol.** SIP (Session Initiation Protocol) is the signaling protocol that starts, changes and ends real-time multimedia sessions such as voice and video calls.
 
    **Why it is right:** *Signaling* means exchanging control messages that set up and manage a call, not carrying the voice or video itself. SIP sends text messages such as INVITE (start a call), ACK (confirm), BYE (end a call) and REGISTER (tell the server where a user is). Once the call is set up, the actual audio and video travel using RTP (Real-time Transport Protocol), and the media details (codecs, ports) are described with SDP (Session Description Protocol). SIP is an application layer protocol and can run over UDP, TCP or TLS.
 
@@ -1753,6 +2123,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - SIP ports: 5060 (plain), 5061 (over TLS).
    - SIP is text-based and looks like HTTP (requests and response codes like 200 OK).
 
+   </details>
+
 16. **Pick the odd one out.** *[nipu bhai mcq 491]*  
    (a) File transfer  
    (b) File download  
@@ -1760,7 +2132,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Interactive games
 
    answer: d — Interactive games  
-   explanation: **Correct answer: (d) Interactive games.** File transfer, file download and e-mail are data services that need every bit delivered but can wait; interactive games are *time-sensitive* and can tolerate a little data loss.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Interactive games.** File transfer, file download and e-mail are data services that need every bit delivered but can wait; interactive games are *time-sensitive* and can tolerate a little data loss.
 
    **Why it is right:** Network applications can be grouped by what they need from the network:
    - *Data loss*: can the app accept some lost data?
@@ -1783,6 +2159,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    | Stored audio/video | loss-tolerant | needs minimum | yes (few seconds) |
    | Interactive games | loss-tolerant | a few kbps | yes (about 100 ms) |
 
+   </details>
+
 17. **Application layer protocol defines ________** *[nipu bhai mcq 491]*  
    (a) types of messages exchanged  
    (b) message format, syntax and semantics  
@@ -1790,7 +2168,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) all of the mentioned
 
    answer: d — all of the mentioned  
-   explanation: **Correct answer: (d) all of the mentioned.** An application layer protocol defines the types of messages, their format (syntax and meaning) and the rules for when and how processes send and respond to them.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) all of the mentioned.** An application layer protocol defines the types of messages, their format (syntax and meaning) and the rules for when and how processes send and respond to them.
 
    **Why it is right:** Two programs on different computers (for example, a browser and a web server) can talk only if they follow the same rules. An application layer protocol writes those rules down. It defines:
    - **Types of messages** - for example, request messages and response messages in HTTP.
@@ -1809,6 +2191,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Common application layer protocols and ports: HTTP 80, HTTPS 443, FTP 20/21, SMTP 25, DNS 53, Telnet 23, SSH 22, POP3 110, IMAP 143, SNMP 161/162, DHCP 67/68.
    - An application layer protocol runs on end hosts only, not on routers.
 
+   </details>
+
 18. **Which one of the following is not an application layer protocol?** *[nipu bhai mcq 491]*  
    (a) media gateway protocol  
    (b) dynamic host configuration protocol  
@@ -1816,7 +2200,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) session initiation protocol
 
    answer: c — resource reservation protocol  
-   explanation: **Correct answer: (c) resource reservation protocol.** RSVP (Resource Reservation Protocol) is not an application layer protocol; it works below the application layer to reserve network resources for quality of service (QoS).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) resource reservation protocol.** RSVP (Resource Reservation Protocol) is not an application layer protocol; it works below the application layer to reserve network resources for quality of service (QoS).
 
    **Why it is right:** RSVP lets a receiver ask every router on a path to keep aside bandwidth and buffer space for a data flow, such as a video stream. It is part of the *Integrated Services* (IntServ) model of QoS. It does not carry user data and does not offer a service to the user directly. Wikipedia lists RSVP as a transport layer protocol, while its RFC (RFC 2205) calls it an Internet control protocol like ICMP. Either way, it is not an application layer protocol. The other three options all are.
 
@@ -1836,6 +2224,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - *ARP is usually placed between the network and data link layers.
    - IntServ uses RSVP (per-flow reservation); DiffServ marks packets with DSCP instead.
 
+   </details>
+
 19. **Which of the following is an application layer service?** *[nipu bhai mcq 491]*  
    (a) Network virtual terminal  
    (b) File transfer, access, and management  
@@ -1843,7 +2233,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) All of the mentioned
 
    answer: d — All of the mentioned  
-   explanation: **Correct answer: (d) All of the mentioned.** Network virtual terminal, file transfer/access/management and mail service are all classic services of the application layer.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of the mentioned.** Network virtual terminal, file transfer/access/management and mail service are all classic services of the application layer.
 
    **Why it is right:** The application layer is the layer that gives network services directly to the user. Textbooks (Forouzan) list these standard services:
    - **Network virtual terminal (NVT)** - a software version of a terminal that lets you log in to a remote computer as if you were sitting at it (Telnet uses NVT).
@@ -1867,6 +2261,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
 
    - Telnet is the standard example of a virtual terminal service; FTP is the standard example of file transfer.
 
+   </details>
+
 20. **Which of the following protocol is used for transferring electronic mail messages from one machine to another?** *[nipu bhai mcq 448]*  
    (a) FTP  
    (b) SNMP  
@@ -1874,7 +2270,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) RPC
 
    answer: c — SMTP  
-   explanation: **Correct answer: (c) SMTP.** SMTP (Simple Mail Transfer Protocol) is the protocol that carries e-mail messages from one machine to another, from the sender's client to its mail server and between mail servers.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) SMTP.** SMTP (Simple Mail Transfer Protocol) is the protocol that carries e-mail messages from one machine to another, from the sender's client to its mail server and between mail servers.
 
    **Why it is right:** SMTP is a *push* protocol: the sending side opens a TCP connection and pushes the message to the receiving server. The client and server talk with simple text commands such as HELO (greeting), MAIL FROM (sender), RCPT TO (recipient), DATA (the message body) and QUIT (close). SMTP uses TCP port 25 between servers and port 587 when a user's mail program submits a message. SMTP only *sends*. The receiver reads mail from its server with a *pull* protocol, POP3 or IMAP.
 
@@ -1894,6 +2294,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
 
    - SMTP carries only 7-bit ASCII text, so MIME encodes binary attachments (Base64) first.
 
+   </details>
+
 21. **Consider the three commands: PROMPT, HEAD and RCPT. Which of the following options indicate a correct association of these commands with protocols where these are used?** *[nipu bhai mcq 473]*  
    (a) HTTP, SMTP, FTP  
    (b) FTP, HTTP, SMTP  
@@ -1901,7 +2303,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) SMTP, HTTP, FTP
 
    answer: b — FTP, HTTP, SMTP  
-   explanation: **Correct answer: (b) FTP, HTTP, SMTP.** PROMPT is an FTP client command, HEAD is an HTTP request method and RCPT is an SMTP command. (GATE IT 2005)
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) FTP, HTTP, SMTP.** PROMPT is an FTP client command, HEAD is an HTTP request method and RCPT is an SMTP command. (GATE IT 2005)
 
    **Why it is right:**
    - **PROMPT (FTP)** - in the command-line FTP client, `prompt` turns off the yes/no question asked for each file during `mget` (get many files) or `mput` (put many files).
@@ -1922,6 +2328,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    | HTTP | GET, HEAD, POST, PUT, DELETE, OPTIONS, TRACE |
    | POP3 | USER, PASS, LIST, RETR, DELE, QUIT |
 
+   </details>
+
 22. **HELO and PORT, respectively, are commands from the protocols** *[nipu bhai mcq 474]*  
    (a) FTP and HTTP  
    (b) TELNET and POP3  
@@ -1929,7 +2337,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) SMTP and FTP
 
    answer: d — SMTP and FTP  
-   explanation: **Correct answer: (d) SMTP and FTP.** HELO is the greeting command of SMTP, and PORT is the FTP command that tells the server where to open the data connection. (GATE IT 2006)
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) SMTP and FTP.** HELO is the greeting command of SMTP, and PORT is the FTP command that tells the server where to open the data connection. (GATE IT 2006)
 
    **Why it is right:**
    - **HELO (SMTP)** - the first command an SMTP client sends after connecting. It says "hello" and gives the client's domain name, so the mail server knows who is talking. Its newer form is **EHLO** (Extended HELO), used by ESMTP.
@@ -1946,6 +2358,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - FTP is *out-of-band* (control and data on separate connections); HTTP and SMTP are *in-band*.
    - SMTP command order: HELO/EHLO, MAIL FROM, RCPT TO, DATA, QUIT.
 
+   </details>
+
 23. **Which of the following TCP/IP protocol is used for the file transfer with minimal capability and minimal overhead?** *[nipu bhai mcq 474]*  
    (a) RARP  
    (b) FTP  
@@ -1953,7 +2367,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) TELNET
 
    answer: c — TFTP  
-   explanation: **Correct answer: (c) TFTP.** TFTP (Trivial File Transfer Protocol) is the simple, low-overhead file transfer protocol: it runs over UDP and has no login and no directory listing.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) TFTP.** TFTP (Trivial File Transfer Protocol) is the simple, low-overhead file transfer protocol: it runs over UDP and has no login and no directory listing.
 
    **Why it is right:** "Trivial" means very simple. TFTP can only read a file from a server or write a file to it. It uses **UDP port 69**, not TCP, so there is no connection set-up. It sends the file in blocks of 512 bytes and waits for an acknowledgement (ACK) for each block before sending the next one - this simple stop-and-wait scheme gives just enough reliability. Because it is so small, it is used where memory is limited, such as booting diskless workstations, network booting (PXE) and loading firmware or configuration files onto routers and switches.
 
@@ -1973,6 +2391,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    | Overhead | higher | minimal |
    | Typical use | general file transfer | boot files, router configs |
 
+   </details>
+
 24. **Which of the following protocol is used for remote terminal connection service?** *[nipu bhai mcq 474]*  
    (a) TELNET  
    (b) FTP  
@@ -1980,7 +2400,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) UDP
 
    answer: a — TELNET  
-   explanation: **Correct answer: (a) TELNET.** TELNET (Teletype Network) gives a remote terminal connection: you type commands on your computer and they run on a distant computer.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) TELNET.** TELNET (Teletype Network) gives a remote terminal connection: you type commands on your computer and they run on a distant computer.
 
    **Why it is right:** A *terminal* is the keyboard-and-screen interface used to give commands to a computer. TELNET makes your local screen act as a terminal of a remote machine. It is a client-server protocol that runs on **TCP port 23**. To work with many types of computers, TELNET uses a common format called the *Network Virtual Terminal (NVT)*: the client turns your keystrokes into NVT characters, and the server turns them back into the form the remote system understands.
 
@@ -1995,6 +2419,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - rlogin is an older Unix remote login tool (port 513).
    - Remote desktop with a graphical screen: RDP (port 3389), VNC (port 5900).
 
+   </details>
+
 25. **Identify the correct sequence in which the following packets are transmitted on the network by a host when a browser requests a webpage from a remote server, assuming that the host has just been restarted.** *[nipu bhai mcq 474]*  
    (a) HTTP GET request, DNS query, TCP SYN  
    (b) DNS query, HTTP GET request, TCP SYN  
@@ -2002,7 +2428,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) TCP SYN, DNS query, HTTP GET request
 
    answer: c — DNS query, TCP SYN, HTTP GET request  
-   explanation: **Correct answer: (c) DNS query, TCP SYN, HTTP GET request.** The host must first learn the server's IP address (DNS), then open a TCP connection (SYN), and only then send the HTTP GET. (GATE CS 2016)
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) DNS query, TCP SYN, HTTP GET request.** The host must first learn the server's IP address (DNS), then open a TCP connection (SYN), and only then send the HTTP GET. (GATE CS 2016)
 
    **Why it is right:** Follow what a just-restarted host must do when you type a web address:
    - Step 1: **DNS query.** Its DNS cache is empty after the restart, so it does not know the server's IP address. It sends a DNS query (over UDP port 53) to turn the name into an IP address.
@@ -2021,6 +2451,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - DNS normally uses UDP 53 (TCP 53 for zone transfers and large replies).
    - HTTP 80, HTTPS 443; HTTPS adds a TLS handshake after the TCP handshake and before the GET.
 
+   </details>
+
 26. **Which of the following is/are true?** *[nipu bhai mcq 478], [nipu bhai mcq 467]*  
    (a) ARP Protocol is use to find MAC address corresponding to IP address of Host.  
    (b) The exist dedicated RARP server for Every host.  
@@ -2028,7 +2460,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Boot Protocol is an application layer Protocol.
 
    answer: a, d — ARP Protocol is use to find MAC address corresponding to IP address of Host.; Boot Protocol is an application layer Protocol.  
-   explanation: **Correct answer: (a) and (d).** ARP finds the MAC address that matches a known IP address, and BOOTP is an application layer protocol. Statements (b) and (c) are false.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) and (d).** ARP finds the MAC address that matches a known IP address, and BOOTP is an application layer protocol. Statements (b) and (c) are false.
 
    **Why it is right:**
    - **(a) True.** ARP (Address Resolution Protocol) broadcasts "Who has IP X?" on the local network, and the owner replies with its MAC (hardware) address. So ARP maps IP address to MAC address.
@@ -2049,6 +2485,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
 
    - DHCP steps: Discover, Offer, Request, Acknowledge (DORA).
 
+   </details>
+
 27. **Which of the following is/are stateless Application layer protocol.** *[nipu bhai mcq 478]*  
    (a) HTTP  
    (b) TCP  
@@ -2056,7 +2494,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) DNS
 
    answer: a, d — HTTP; DNS  
-   explanation: **Correct answer: (a) HTTP and (d) DNS.** Both are stateless application layer protocols: the server answers each request on its own and keeps no memory of earlier requests.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) HTTP and (d) DNS.** Both are stateless application layer protocols: the server answers each request on its own and keeps no memory of earlier requests.
 
    **Why it is right:** A protocol is **stateless** when the server does not store any information (state) about the client between requests. Every request carries all the information needed to answer it.
    - **HTTP** - the web server treats each request separately. It does not remember that you visited a page a second ago. Websites add memory with *cookies* and *sessions* on top of HTTP.
@@ -2078,6 +2520,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
 
    - GATE CS 2016 asked the reverse: FTP and POP3 are stateful application layer protocols.
 
+   </details>
+
 28. **Which of the following allows you to connect and login to a remote computer?** *[nipu bhai mcq 490]*  
    (a) SMTP  
    (b) HTTP  
@@ -2085,7 +2529,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Telnet
 
    answer: d — Telnet  
-   explanation: **Correct answer: (d) Telnet.** Telnet lets you connect to a remote computer, log in with a user name and password, and then use its command line as if you were sitting at it.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Telnet.** Telnet lets you connect to a remote computer, log in with a user name and password, and then use its command line as if you were sitting at it.
 
    **Why it is right:** Telnet is a client-server application layer protocol that runs over **TCP port 23**. The Telnet client on your machine connects to the Telnet server on the remote machine. The server asks for your login name and password, and after that every command you type is carried to the remote computer and its output is sent back to your screen. This is called *remote login*.
 
@@ -2100,6 +2548,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Telnet uses the Network Virtual Terminal (NVT) so that different kinds of computers can understand each other's keystrokes.
    - Telnet is also used to test whether a TCP port is open, for example `telnet mail.example.com 25`.
 
+   </details>
+
 29. **Which is not a application layer protocol?** *[nipu bhai mcq 490]*  
    (a) HTTP  
    (b) SMTP  
@@ -2107,7 +2557,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) TCP
 
    answer: d — TCP  
-   explanation: **Correct answer: (d) TCP.** TCP (Transmission Control Protocol) is a transport layer protocol, not an application layer protocol.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) TCP.** TCP (Transmission Control Protocol) is a transport layer protocol, not an application layer protocol.
 
    **Why it is right:** The *transport layer* gives process-to-process delivery: it carries data between two programs on two hosts. TCP does this reliably - it sets up a connection, numbers the bytes, resends lost data and controls the sending speed. Application layer protocols such as HTTP, SMTP and FTP do not do this themselves; they *use* TCP underneath them to move their messages.
 
@@ -2128,6 +2582,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Over TCP: HTTP, FTP, SMTP, Telnet, SSH, POP3, IMAP.
    - Over UDP: DNS queries, DHCP, TFTP, SNMP, RIP.
 
+   </details>
+
 30. **Which one of the following allows a user at one site to establish a connection to another site and then pass keystrokes from local host to remote host?** *[nipu bhai mcq 491]*  
    (a) HTTP  
    (b) FTP  
@@ -2135,7 +2591,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) TCP
 
    answer: c — Telnet  
-   explanation: **Correct answer: (c) Telnet.** Telnet lets a user at one site connect to a remote site and then passes every keystroke from the local host to the remote host.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Telnet.** Telnet lets a user at one site connect to a remote site and then passes every keystroke from the local host to the remote host.
 
    **Why it is right:** In a Telnet session the remote computer does the work and your computer only acts as its keyboard and screen. The figure shows the path of one keystroke:
    - The local terminal driver gives the keystroke to the **Telnet client**.
@@ -2156,6 +2616,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Telnet control commands start with the byte **IAC** (Interpret As Command, value 255).
    - Telnet can work in character-at-a-time mode or line mode.
 
+   </details>
+
 31. **Which one of the following protocol delivers/stores mail to reciever server?** *[nipu bhai mcq 491]*  
    (a) simple mail transfer protocol  
    (b) post office protocol  
@@ -2163,7 +2625,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) hypertext transfer protocol
 
    answer: a — simple mail transfer protocol  
-   explanation: **Correct answer: (a) simple mail transfer protocol.** SMTP pushes the mail from the sender's side and delivers it to the receiver's mail server, where it is stored in the receiver's mailbox.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) simple mail transfer protocol.** SMTP pushes the mail from the sender's side and delivers it to the receiver's mail server, where it is stored in the receiver's mailbox.
 
    **Why it is right:** E-mail delivery has two separate stages:
    - **Push stage (SMTP):** the sender's mail program hands the message to its mail server, and that server opens a TCP connection (port 25) to the receiver's mail server and pushes the message across. Programs that do this are called *Message Transfer Agents* (MTAs). The message is stored in the receiver's mailbox on that server.
@@ -2184,6 +2650,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Ports: SMTP 25/587, POP3 110, IMAP 143.
    - POP3 normally deletes mail from the server after download; IMAP keeps it on the server.
 
+   </details>
+
 32. **Which one of the following is an internet standard protocol for managing devices on IP network?** *[nipu bhai mcq 491]*  
    (a) dynamic host configuration protocol  
    (b) simple network management protocol  
@@ -2191,7 +2659,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) media gateway protocol
 
    answer: b — simple network management protocol  
-   explanation: **Correct answer: (b) simple network management protocol.** SNMP is the Internet standard protocol for monitoring and managing devices such as routers, switches, servers and printers on an IP network.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) simple network management protocol.** SNMP is the Internet standard protocol for monitoring and managing devices such as routers, switches, servers and printers on an IP network.
 
    **Why it is right:** SNMP has three main parts:
    - **SNMP manager** (Network Management Station, NMS) - the central computer that asks devices for information and can change their settings.
@@ -2213,6 +2685,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - SNMPv1 and v2c use plain-text *community strings*; SNMPv3 adds authentication and encryption.
    - SNMP uses SMI (rules for naming objects) and MIB (the objects themselves).
 
+   </details>
+
 33. **SNMP is the framework for managing devices in an internet using the ________** *[nipu bhai mcq 492]*  
    (a) TCP/IP protocol  
    (b) UDP  
@@ -2220,7 +2694,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) None
 
    answer: a — TCP/IP protocol  
-   explanation: **Correct answer: (a) TCP/IP protocol.** SNMP is the framework for managing devices in an internet that uses the TCP/IP protocol suite.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) TCP/IP protocol.** SNMP is the framework for managing devices in an internet that uses the TCP/IP protocol suite.
 
    **Why it is right:** This is the textbook definition (Forouzan): SNMP lets a few *manager* stations control many *agents* (routers, switches, hosts) in a network built on the **TCP/IP protocol suite**. SNMP itself is an application layer protocol inside that suite. Because the manager and agents are ordinary TCP/IP hosts, SNMP can manage devices from different makers running on different physical networks.
 
@@ -2235,6 +2713,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - SNMP is in the application layer of TCP/IP.
    - Versions: v1 (basic), v2c (adds GetBulk, Inform), v3 (adds security).
 
+   </details>
+
 34. **Which protocol resolves domain name into IP address?** *[nipu bhai mcq 765]*  
    (a) ARP  
    (b) DHCP  
@@ -2242,7 +2722,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) ICMP
 
    answer: c — DNS  
-   explanation: **Correct answer: (c) DNS.** DNS (Domain Name System) turns a domain name such as `google.com` into the IP address of the server, for example `142.250.x.x`.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) DNS.** DNS (Domain Name System) turns a domain name such as `google.com` into the IP address of the server, for example `142.250.x.x`.
 
    **Why it is right:** People remember names; computers send packets to IP addresses. DNS is the Internet's "phone book" that links the two. When you open a website, your computer sends a DNS query (normally over UDP port 53) to a DNS server and gets back the IP address of that name. Only then can it connect to the server.
 
@@ -2264,6 +2748,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
 
    - DNS record types: A (IPv4), AAAA (IPv6), CNAME (alias), MX (mail server), NS (name server), PTR (reverse).
 
+   </details>
+
 35. **E-mail is ________** *[nipu bhai mcq 491]*  
    (a) Loss-tolerant application  
    (b) Bandwidth-sensitive application  
@@ -2271,7 +2757,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) None of the mentioned
 
    answer: c — Elastic application  
-   explanation: **Correct answer: (c) Elastic application.** E-mail is elastic because it can work with whatever throughput (speed) the network has at the moment - fast or slow, the mail still gets through.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Elastic application.** E-mail is elastic because it can work with whatever throughput (speed) the network has at the moment - fast or slow, the mail still gets through.
 
    **Why it is right:** An **elastic application** is one that does not need a fixed minimum bandwidth. If the network is busy it simply takes longer; if the network is free it finishes quicker. E-mail, file transfer and web browsing are elastic. E-mail is also **not loss-tolerant**: every byte of a message or attachment must arrive correctly. That is why e-mail runs over TCP, which retransmits lost data.
 
@@ -2290,6 +2780,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    | Internet telephony / video call | loss-tolerant | bandwidth-sensitive | yes | usually UDP (RTP) |
    | Interactive games | loss-tolerant | few kbps | yes | usually UDP |
 
+   </details>
+
 36. **The ________ translates internet domain and host names to IP address.** *[nipu bhai mcq 491]*  
    (a) domain name system  
    (b) routing information protocol  
@@ -2297,7 +2789,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) internet relay chat
 
    answer: a — domain name system  
-   explanation: **Correct answer: (a) domain name system.** DNS (Domain Name System) translates Internet domain and host names, such as `www.example.com`, into IP addresses.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) domain name system.** DNS (Domain Name System) translates Internet domain and host names, such as `www.example.com`, into IP addresses.
 
    **Why it is right:** Every server on the Internet is reached by an IP address, but long numbers are hard to remember. DNS lets people use names instead. When you type a website name, a DNS resolver asks the DNS servers in order - root server, then top-level domain (TLD) server such as `.com`, then the domain's *authoritative* server - and returns the IP address. The answer is saved in a cache for a while (its TTL, time to live) so the next lookup is faster.
 
@@ -2313,6 +2809,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - **Recursive** query: the resolver does all the work and returns the final answer. **Iterative** query: each server returns a referral to the next server.
    - FQDN = Fully Qualified Domain Name, e.g. `www.example.com.`
 
+   </details>
+
 37. **Which Windows command performs a DNS query?** *[nipu bhai mcq 765]*  
    (a) ipconfig  
    (b) nslookup  
@@ -2320,7 +2818,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) tracert
 
    answer: b — nslookup  
-   explanation: **Correct answer: (b) nslookup.** `nslookup` (name server lookup) sends a DNS query to a DNS server and shows the IP address for a domain name.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) nslookup.** `nslookup` (name server lookup) sends a DNS query to a DNS server and shows the IP address for a domain name.
 
    **Why it is right:** For example:
 
@@ -2352,6 +2854,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    | netstat | show connections and ports |
    | arp -a | show the ARP cache |
 
+   </details>
+
 38. **Which of the following maintains the Domain Name System?** *[nipu bhai mcq 488]*  
    (a) a single server  
    (b) a single computer  
@@ -2359,7 +2863,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) none of the mentioned
 
    answer: c — distributed database system  
-   explanation: **Correct answer: (c) distributed database system.** DNS is kept in a distributed database: the name records are split across many servers around the world, arranged in a hierarchy.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) distributed database system.** DNS is kept in a distributed database: the name records are split across many servers around the world, arranged in a hierarchy.
 
    **Why it is right:** A *distributed database* is one whose data is stored on many computers that work together as one system. No single DNS server holds all the names of the Internet. Instead:
    - **Root servers** know where the top-level domain servers are.
@@ -2382,6 +2890,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Primary server holds the original zone file; secondary servers copy it by *zone transfer* (TCP 53).
    - Generic domains (.com, .edu), country domains (.bd, .in), and the inverse domain (in-addr.arpa) for reverse lookup.
 
+   </details>
+
 39. **DNS is used to locate the:** *[nipu bhai mcq 472]*  
    (a) MAC address of URL  
    (b) IP address of URL  
@@ -2389,7 +2899,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Domain name of a URL
 
    answer: b — IP address of URL  
-   explanation: **Correct answer: (b) IP address of URL.** DNS takes the domain name inside a URL (for example `www.example.com` in `https://www.example.com/page`) and finds the IP address of the server.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) IP address of URL.** DNS takes the domain name inside a URL (for example `www.example.com` in `https://www.example.com/page`) and finds the IP address of the server.
 
    **Why it is right:** A browser cannot connect to a name; it needs an IP address. The lookup works like this (see the figure):
    - The browser/OS first checks its own cache.
@@ -2411,6 +2925,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Forward lookup: name to IP (A/AAAA record). Reverse lookup: IP to name (PTR record).
    - Resolver order: browser cache, OS cache / hosts file, resolver, root, TLD, authoritative.
 
+   </details>
+
 40. **The ASCII encoding of binary data is called** *[nipu bhai mcq 491]*  
    (a) base 64 encoding  
    (b) base 32 encoding  
@@ -2418,7 +2934,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) base 8 encoding
 
    answer: a — base 64 encoding  
-   explanation: **Correct answer: (a) base 64 encoding.** Base64 turns any binary data into plain ASCII text characters, so it can travel safely through text-only systems such as e-mail.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) base 64 encoding.** Base64 turns any binary data into plain ASCII text characters, so it can travel safely through text-only systems such as e-mail.
 
    **Why it is right:** SMTP was designed to carry only 7-bit ASCII text. A photo or a PDF is raw binary, and some of its bytes could be misread or changed by mail servers. Base64 solves this:
    - Take the data **3 bytes (24 bits)** at a time.
@@ -2439,6 +2959,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Base64 is encoding, not encryption: anyone can decode it.
    - Also used in data URLs, HTTP Basic authentication headers and storing binary data in XML/JSON.
 
+   </details>
+
 ## Networking Fundamentals & Terminology (39)
 
 1. **The server that stores the Active Directory database and checks logins is the** *[nipu bhai mcq clouditorg exam]*  
@@ -2448,7 +2970,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Web proxy
 
    answer: c — Domain Controller  
-   explanation: **Correct answer: (c) Domain Controller.** A domain controller (DC) is the Windows server that stores the Active Directory database and checks users' logins for the domain.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Domain Controller.** A domain controller (DC) is the Windows server that stores the Active Directory database and checks users' logins for the domain.
 
    **Why it is right:** *Active Directory (AD)* is Microsoft's directory service. It keeps one central list of users, computers, groups and their passwords and permissions. A **domain** is a group of these objects managed together. The server that holds a copy of the AD database (the file `NTDS.dit`) and answers login requests is the domain controller. When a user signs in, the DC verifies the password using **Kerberos** (with NTLM as an older fallback). Programs search and read the directory using **LDAP** (Lightweight Directory Access Protocol). A domain usually has two or more DCs that copy (replicate) the database to each other for backup.
 
@@ -2464,6 +2990,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - AD structure: Forest > Tree > Domain > Organizational Unit (OU) > objects.
    - Group Policy (GPO) settings are delivered to domain computers through the DCs.
 
+   </details>
+
 2. **What is the internet?** *[nipu bhai mcq clouditorg exam], [nipu bhai mcq 441]*  
    (a) A network of interconnected local area networks  
    (b) A collection of unrelated computers  
@@ -2471,7 +2999,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) A single network
 
    answer: c — Interconnection of wide area networks  
-   explanation: **Correct answer: (c) Interconnection of wide area networks.** The Internet is a worldwide "network of networks", built by joining many wide area networks (WANs) that cover cities, countries and continents.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Interconnection of wide area networks.** The Internet is a worldwide "network of networks", built by joining many wide area networks (WANs) that cover cities, countries and continents.
 
    **Why it is right:** A **WAN** (Wide Area Network) covers a large geographic area, such as an ISP's national network. The Internet is formed when these WANs - and the many smaller networks attached to them - are linked by routers and all use the common **TCP/IP** protocol suite. Since its backbone is made of WANs joined together, standard references describe the Internet as the interconnection of WANs. (It also reaches millions of LANs at the edges, which is why option (a) looks tempting, but the usual key is WANs.)
 
@@ -2493,6 +3025,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
 
    - ARPANET (1969) is the ancestor of the Internet; TCP/IP became its standard on 1 January 1983.
 
+   </details>
+
 3. **MAC Address কয় bit?** *[nipu bhai mcq clouditorg exam]*  
    (a) 32  
    (b) 48  
@@ -2500,7 +3034,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) 128
 
    answer: b — 48  
-   explanation: **Correct answer: (b) 48.** A MAC address is 48 bits (6 bytes) long.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 48.** A MAC address is 48 bits (6 bytes) long.
 
    **Why it is right:** A **MAC address** (Media Access Control address) is the hardware address burned into a network card. It is written as 12 hexadecimal digits in 6 pairs, for example `00:1A:2B:3C:4D:5E`. Each hex digit is 4 bits, so 12 x 4 = 48 bits. The first 24 bits are the **OUI** (Organizationally Unique Identifier), which identifies the maker; the last 24 bits are given by the maker to each card.
 
@@ -2521,6 +3059,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Broadcast MAC address: `FF:FF:FF:FF:FF:FF`.
    - MAC is also called physical / hardware / burned-in address; ARP maps IP to MAC.
 
+   </details>
+
 4. **Which server allows LAN users to share data?** *[nipu bhai mcq clouditorg exam]*  
    (a) Data server  
    (b) Point server  
@@ -2528,7 +3068,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Communication server
 
    answer: c — File server  
-   explanation: **Correct answer: (c) File server.** A file server is a computer on the LAN whose main job is to store files and let other users on the network open, save and share them.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) File server.** A file server is a computer on the LAN whose main job is to store files and let other users on the network open, save and share them.
 
    A *server* is a computer that gives a service to other computers, called *clients*. In a LAN (Local Area Network, a network inside one building or campus), one powerful machine is often given a large disk and set up as a **file server**. Users save their documents, data and even programs on it, so everyone with permission can use the same copy. This saves disk space, keeps one up-to-date version of each file and makes backup easy.
 
@@ -2549,6 +3093,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    | Mail server | Stores and forwards e-mail (SMTP, POP3, IMAP) |
    | DNS server | Turns domain names into IP addresses |
 
+   </details>
+
 5. **Which of the following is not a service primitive?** *[nipu bhai mcq 469]*  
    (a) Connect  
    (b) Listen  
@@ -2556,7 +3102,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Sound
 
    answer: d — Sound  
-   explanation: **Correct answer: (d) Sound.** Listen, Connect and Send are real *service primitives* of a connection-oriented service; "Sound" is not a primitive at all.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Sound.** Listen, Connect and Send are real *service primitives* of a connection-oriented service; "Sound" is not a primitive at all.
 
    A **service primitive** is a basic operation that a user program (or a higher layer) calls to use the service of a lower layer. For a connection-oriented service such as TCP, Tanenbaum lists a small set of primitives:
    - **LISTEN** – the server waits for an incoming connection.
@@ -2580,6 +3130,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Connectionless service primitives: **Unitdata** (send one packet) and **Facility/Report** (get network status).
    - In TCP, `connect()` on the client is what sends the first SYN of the three-way handshake.
 
+   </details>
+
 6. **In a client/server networking environment, the processing** *[nipu bhai mcq 469]*  
    (a) Takes place only on the client side  
    (b) Of requests by the client is handled by the server  
@@ -2587,7 +3139,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) None of these
 
    answer: b — Of requests by the client is handled by the server  
-   explanation: **Correct answer: (b) Of requests by the client is handled by the server.** In the client/server model the client sends a request, and the server does the work needed to answer it.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Of requests by the client is handled by the server.** In the client/server model the client sends a request, and the server does the work needed to answer it.
 
    In a **client/server** network, a *client* is the computer or program a user works on (for example a web browser). A *server* is a more powerful machine that waits for requests and provides a service (web pages, files, database results). The client sends a request, the server processes it and sends back a response. The client still does some processing of its own, such as showing the result on screen, so processing is not limited to one side.
 
@@ -2608,6 +3164,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Thin client: most processing on the server. Thick (fat) client: much processing on the client.
    - Request-response is the basic pattern of client/server communication.
 
+   </details>
+
 7. **Which connection is necessary for a computer to join the internet?** *[nipu bhai mcq 490]*  
    (a) internet society  
    (b) internet service provider  
@@ -2615,7 +3173,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) internet architecture board
 
    answer: b — internet service provider  
-   explanation: **Correct answer: (b) internet service provider.** A computer joins the Internet through an **ISP** (Internet Service Provider), the company that gives it a connection and an IP address.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) internet service provider.** A computer joins the Internet through an **ISP** (Internet Service Provider), the company that gives it a connection and an IP address.
 
    The Internet is a "network of networks". A home or office computer cannot plug itself into it directly. It must connect to an **ISP**, which owns links to bigger networks. The ISP gives the user an access line (fibre, DSL, cable, mobile data), assigns a **public IP address** (a unique number that identifies a device on the Internet), and carries the traffic onward. Small local ISPs connect to regional ISPs, which connect to large backbone (Tier-1) providers.
 
@@ -2630,6 +3192,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - In Bangladesh, ISPs are licensed by **BTRC**.
    - Ways an ISP connects users: dial-up, DSL, cable, fibre (FTTH), mobile (3G/4G/5G), satellite.
 
+   </details>
+
 8. **In which topology does the failure of a single communication link generally have the least effect on overall connectivity?** *[nipu bhai mcq 757]*  
    (a) Bus  
    (b) Ring  
@@ -2637,7 +3201,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Full mesh
 
    answer: d — Full mesh  
-   explanation: **Correct answer: (d) Full mesh.** In a full mesh every device has its own direct link to every other device, so if one link breaks, traffic simply uses another path.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Full mesh.** In a full mesh every device has its own direct link to every other device, so if one link breaks, traffic simply uses another path.
 
    A **topology** is the way devices in a network are connected. In a **full mesh**, each pair of devices has a dedicated *point-to-point link* (a cable that joins only those two devices). Because there are many alternative paths, the failure of one link cuts off nobody. This is why mesh is the most *fault-tolerant* (able to keep working when a part fails) topology. The price is cost: with $n$ devices you need $n(n-1)/2$ links and each device needs $n-1$ ports.
 
@@ -2660,6 +3228,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
 
    - Mesh: most reliable and most expensive; used in WAN backbones.
 
+   </details>
+
 9. **Which of the following computer network is built on the top of another network?** *[nipu bhai mcq 487]*  
    (a) overlay network  
    (b) prime network  
@@ -2667,7 +3237,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) chief network
 
    answer: a — overlay network  
-   explanation: **Correct answer: (a) overlay network.** An *overlay network* is a logical network built on top of another, existing network.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) overlay network.** An *overlay network* is a logical network built on top of another, existing network.
 
    An **overlay network** is made of virtual (logical) links laid over a real physical network called the *underlay*. Two nodes in the overlay may look directly connected, but their traffic actually travels through many routers of the network underneath. The Internet itself started as an overlay on the telephone network. Today, common overlays are:
    - **VPN** (Virtual Private Network) – a private network tunnelled over the public Internet.
@@ -2683,6 +3257,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - VPN, P2P, CDN and Tor are standard examples of overlay networks.
    - **Virtual LAN (VLAN)** splits one physical LAN into separate logical LANs – related idea, but at layer 2.
 
+   </details>
+
 10. **Which three areas have advanced due to significant contributions from Broadband Network and Services?** *[nipu bhai mcq 493]*  
    (a) ATM, SONET/SDH, and broadband access technology  
    (b) MPLS, Switching technology, and broadband technology  
@@ -2690,7 +3266,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) VPN, Firewall, and WAN technology
 
    answer: a — ATM, SONET/SDH, and broadband access technology  
-   explanation: **Correct answer: (a) ATM, SONET/SDH, and broadband access technology.** Broadband networks and services pushed forward fast cell switching (ATM), fast optical transport (SONET/SDH) and broadband access links to homes and offices.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) ATM, SONET/SDH, and broadband access technology.** Broadband networks and services pushed forward fast cell switching (ATM), fast optical transport (SONET/SDH) and broadband access links to homes and offices.
 
    Older services such as Frame Relay and narrowband ISDN could not give the large *bandwidth* (data rate) that video and multimedia need. This led to **Broadband ISDN (B-ISDN)**. Its key pieces became the three areas named in option (a):
    - **ATM** (Asynchronous Transfer Mode) – switches small fixed-size *cells* of 53 bytes; it was chosen as the switching technology of B-ISDN.
@@ -2708,6 +3288,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Narrowband ISDN BRI = 2B + D = **144 kbps**; PRI = 23B + D (T1) or 30B + D (E1).
    - Frame Relay uses variable-length frames; ATM uses fixed-length cells.
 
+   </details>
+
 11. **What was the name of the first network?** *[nipu bhai mcq 489]*  
    (a) ASAPNET  
    (b) ARPANET  
@@ -2715,7 +3297,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) NSFNET
 
    answer: b — ARPANET  
-   explanation: **Correct answer: (b) ARPANET.** ARPANET (Advanced Research Projects Agency Network), started by the US Department of Defense in 1969, is known as the first packet-switched wide-area network and the ancestor of the Internet.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) ARPANET.** ARPANET (Advanced Research Projects Agency Network), started by the US Department of Defense in 1969, is known as the first packet-switched wide-area network and the ancestor of the Internet.
 
    ARPANET first linked four sites in 1969: UCLA, Stanford Research Institute (SRI), UC Santa Barbara and the University of Utah. The first message was sent from UCLA to SRI on 29 October 1969. It used **packet switching**, which means data is cut into small packets that travel separately and are put back together at the destination. At first ARPANET used a protocol called **NCP** (Network Control Program). It switched to **TCP/IP** on 1 January 1983, a date often called the "birth of the Internet". (So the old claim that ARPANET used TCP/IP in 1969 is not correct.)
 
@@ -2731,6 +3317,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - World Wide Web: **Tim Berners-Lee**, 1989–1991, at CERN.
    - First e-mail on ARPANET: **Ray Tomlinson**, 1971 (introduced the `@` sign).
 
+   </details>
+
 12. **Bulletin board system** *[nipu bhai mcq 475]*  
    (a) is a public access message system.  
    (b) is a modem capable of accepting commands.  
@@ -2738,7 +3326,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Converts digital signals to analog signals.
 
    answer: a — is a public access message system.  
-   explanation: **Correct answer: (a) is a public access message system.** A Bulletin Board System (BBS) is a computer that users dial into to read and post public messages and exchange files.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) is a public access message system.** A Bulletin Board System (BBS) is a computer that users dial into to read and post public messages and exchange files.
 
    A **BBS** is a server that runs special software so that other users can connect to it, usually by dialling its phone number with a **modem** and using a terminal program. Once logged in, a user can read and post messages on public message boards, send private messages, upload and download files, and play simple online games. The first public dial-up BBS, **CBBS**, was started by Ward Christensen and Randy Suess in Chicago in 1978. BBSes were popular before the World Wide Web and are the ancestors of today's online forums.
 
@@ -2753,6 +3345,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - **Usenet** (1980) = distributed discussion system of newsgroups, a cousin of BBS.
    - **FidoNet** connected many BBSes so they could exchange messages.
 
+   </details>
+
 13. **Which network topology requires a central controller or hub?** *[nipu bhai mcq 489], [nipu bhai mcq 441]*  
    (a) Ring  
    (b) Bus  
@@ -2760,7 +3354,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Mesh
 
    answer: c — Star  
-   explanation: **Correct answer: (c) Star.** In a star topology every device is wired to one central device – a hub or switch – and all traffic passes through it.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Star.** In a star topology every device is wired to one central device – a hub or switch – and all traffic passes through it.
 
    In a **star topology**, devices are not linked to each other directly. Each one has its own cable (a dedicated point-to-point link) to a central **hub** or **switch**, which acts as the controller. When one computer sends data, it goes to the hub, and the hub passes it on (a hub repeats it to all ports; a switch sends it only to the right port). Star networks are easy to install and manage: adding a device just means adding one cable, and a broken cable affects only one device. The weak point is the centre – if the hub fails, the whole network stops.
 
@@ -2778,6 +3376,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - **Tree** topology = several stars joined by a backbone (hierarchical).
    - **Extended star** = stars connected to a central star.
 
+   </details>
+
 14. **What is a computer network?** *[nipu bhai mcq 440]*  
    (a) A device used to display information on a computer screen  
    (b) A collection of interconnected computers and devices that can communicate and share resources  
@@ -2785,7 +3385,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) The physical casing that protects a computer's internal components
 
    answer: b — A collection of interconnected computers and devices that can communicate and share resources  
-   explanation: **Correct answer: (b) A collection of interconnected computers and devices that can communicate and share resources.** That is the definition of a computer network.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) A collection of interconnected computers and devices that can communicate and share resources.** That is the definition of a computer network.
 
    A **computer network** is two or more computers and other devices (printers, phones, servers) joined by links – cables or wireless signals – so they can exchange data and share resources. *Resources* include files, printers, storage and an Internet connection. The devices on a network are called **nodes**, and the links that join them form the network's **topology**. For communication to work, all nodes follow the same **protocols** (agreed rules).
 
@@ -2801,6 +3405,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Networks by design: **client/server** and **peer-to-peer**.
    - Data flow modes: **simplex** (one way), **half duplex** (both ways, one at a time), **full duplex** (both ways at once).
 
+   </details>
+
 15. **________ is a communication system that spans through a large area.** *[nipu bhai mcq 440]*  
    (a) Wide Area Networks (WAN)  
    (b) Metropolitan Area Networks (MAN)  
@@ -2808,7 +3414,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Personal Area Network (PAN)
 
    answer: a — Wide Area Networks (WAN)  
-   explanation: **Correct answer: (a) Wide Area Networks (WAN).** A WAN covers a very large area – a country, a continent or the whole world.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Wide Area Networks (WAN).** A WAN covers a very large area – a country, a continent or the whole world.
 
    A **Wide Area Network (WAN)** links computers and smaller networks (LANs) that are far apart. Since the distances are huge, a WAN usually uses links leased from telecom companies: fibre-optic lines, undersea cables, microwave links and satellites. Because the links are long and shared, WANs are slower and have more errors than LANs, and they are often owned by many organisations together. The **Internet** is the largest WAN.
 
@@ -2832,6 +3442,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Speed and error-free rate: **LAN highest, WAN lowest**.
    - WAN technologies: leased line, X.25, Frame Relay, ATM, MPLS, satellite.
 
+   </details>
+
 16. **Which type of network usually covers a city?** *[nipu bhai mcq 440]*  
    (a) LAN  
    (b) MAN  
@@ -2839,7 +3451,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) PAN
 
    answer: b — MAN  
-   explanation: **Correct answer: (b) MAN.** A Metropolitan Area Network (MAN) covers a city or a large town.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) MAN.** A Metropolitan Area Network (MAN) covers a city or a large town.
 
    A **MAN** is bigger than a LAN but smaller than a WAN. It usually joins many LANs – offices, college campuses, government buildings and homes – spread across one city. MANs are often built with high-speed **fibre-optic** cables, microwave links or Metro Ethernet, and are run by a city authority, a large company or an ISP. A city-wide cable TV network is the classic textbook example. A MAN can be connected to a WAN so its users reach the rest of the world.
 
@@ -2858,6 +3474,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - LAN standards: **IEEE 802.3 (Ethernet)**, **802.11 (Wi-Fi)**; PAN: **802.15 (Bluetooth)**.
    - **CAN** (Campus Area Network) sits between LAN and MAN – e.g. a university campus.
 
+   </details>
+
 17. **Which of the following is an example of a LAN?** *[nipu bhai mcq 440]*  
    (a) Internet  
    (b) College computer lab  
@@ -2865,7 +3483,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Mobile Bluetooth
 
    answer: b — College computer lab  
-   explanation: **Correct answer: (b) College computer lab.** The computers in a lab are joined within one room or building, which is exactly what a LAN is.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) College computer lab.** The computers in a lab are joined within one room or building, which is exactly what a LAN is.
 
    A **Local Area Network (LAN)** connects devices in a small area such as a home, office, lab, building or campus. A college lab's PCs are usually wired to a switch with Ethernet cables or joined by Wi-Fi, and they share a printer, a file server and one Internet connection. LANs are usually privately owned and give high speed (100 Mbps to 10 Gbps) with very few errors, because the distances are short.
 
@@ -2890,6 +3512,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - LAN standards: **IEEE 802.3 Ethernet** (wired) and **IEEE 802.11 Wi-Fi** (wireless).
    - Common LAN device: **switch**; device that joins a LAN to other networks: **router**.
 
+   </details>
+
 18. **A local area network** *[nipu bhai mcq 440]*  
    (a) That connects thirty personal computers can provide more computing power than a minicomputer.  
    (b) Controls error detection and correction.  
@@ -2897,7 +3521,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) None of these
 
    answer: a — That connects thirty personal computers can provide more computing power than a minicomputer.  
-   explanation: **Correct answer: (a) That connects thirty personal computers can provide more computing power than a minicomputer.** By linking many PCs, a LAN pools their combined processing power and resources, which can be more than one shared minicomputer gives.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) That connects thirty personal computers can provide more computing power than a minicomputer.** By linking many PCs, a LAN pools their combined processing power and resources, which can be more than one shared minicomputer gives.
 
    A **Local Area Network (LAN)** joins computers in a small area so they can share files, printers and an Internet connection. In the 1980s, firms used a single **minicomputer** (a mid-sized shared computer) with many dumb terminals. When cheap PCs arrived, linking around thirty of them in a LAN gave every user their own processor, while still letting everyone share data and devices through the network. The total computing power of the group could be greater than one minicomputer. This idea – spreading work over many networked machines – is the basis of *distributed computing*.
 
@@ -2919,6 +3547,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
 
    - Error detection/correction → **Data Link Layer** (CRC, parity, Hamming code).
 
+   </details>
+
 19. **A network which is constructed by using public wires to connect to a private network is called ________** *[nipu bhai mcq 442]*  
    (a) Local Area Network  
    (b) Wide Area Network  
@@ -2926,7 +3556,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Virtual Private Network
 
    answer: d — Virtual Private Network  
-   explanation: **Correct answer: (d) Virtual Private Network.** A VPN uses public lines such as the Internet to build a secure, private connection into an organisation's network.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Virtual Private Network.** A VPN uses public lines such as the Internet to build a secure, private connection into an organisation's network.
 
    A **Virtual Private Network (VPN)** creates an encrypted *tunnel* across a public network. *Tunnelling* means wrapping each private packet inside another packet so it can travel over the Internet. *Encryption* scrambles the data so outsiders cannot read it. To the user it feels like being plugged straight into the office LAN, even when sitting at home. It is "virtual" because no private cable is laid – the public wires are reused – and "private" because the traffic is protected. Banks and companies use VPNs to join branch offices and to let staff work remotely.
 
@@ -2941,6 +3575,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - **Intranet** = private network for staff; **Extranet** = intranet opened to partners; a VPN is often used to reach both.
    - A VPN is an example of an **overlay network**.
 
+   </details>
+
 20. **Protocols are** *[nipu bhai mcq 443]*  
    (a) Agreements on how communication components and DTE's are to communicate.  
    (b) Logical communication channels used for transferring data.  
@@ -2948,7 +3584,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) None of the above
 
    answer: a — Agreements on how communication components and DTE's are to communicate.  
-   explanation: **Correct answer: (a) Agreements on how communication components and DTE's are to communicate.** A protocol is a set of agreed rules that lets two devices communicate.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Agreements on how communication components and DTE's are to communicate.** A protocol is a set of agreed rules that lets two devices communicate.
 
    A **protocol** is a set of rules that both the sender and the receiver follow, so they understand each other. **DTE** (Data Terminal Equipment) means the end device, such as a computer or terminal, that creates or uses the data. A protocol decides:
    - **Syntax** – the format and structure of the data (which bits mean what).
@@ -2968,6 +3608,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Examples by layer: HTTP, FTP, SMTP (application); TCP, UDP (transport); IP (network); Ethernet (data link).
    - **DTE** = computer/terminal; **DCE** (Data Circuit-terminating Equipment) = modem or network device that connects the DTE to the line.
 
+   </details>
+
 21. **The X.25 standard specifies a** *[nipu bhai mcq 471]*  
    (a) Technique for dial access  
    (b) Technique for start-stop data  
@@ -2975,7 +3617,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) DTE/DCE interface
 
    answer: d — DTE/DCE interface  
-   explanation: **Correct answer: (d) DTE/DCE interface.** X.25 is an ITU-T standard that defines the interface between a user's DTE and the network's DCE on a packet-switched public data network.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) DTE/DCE interface.** X.25 is an ITU-T standard that defines the interface between a user's DTE and the network's DCE on a packet-switched public data network.
 
    **X.25** was published by the CCITT (now ITU-T) in 1976. It does not describe how the inside of the network works; it only describes how a user device talks to the network. **DTE** (Data Terminal Equipment) is the user's computer or terminal. **DCE** (Data Circuit-terminating Equipment) is the network-side device, such as a modem or packet switch. X.25 sends data in packets over **virtual circuits** (logical paths set up before data is sent) and does heavy error checking at every hop, because the lines of that time were noisy.
 
@@ -2991,6 +3637,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - **PAD** = Packet Assembler/Disassembler (standards X.3, X.28, X.29).
    - **Frame Relay** replaced X.25: it drops per-hop error control, so it is faster.
 
+   </details>
+
 22. **When a collection of various computers appears as a single coherent system to its clients, what is this called?** *[nipu bhai mcq 487]*  
    (a) mail system  
    (b) networking system  
@@ -2998,7 +3646,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) distributed system
 
    answer: d — distributed system  
-   explanation: **Correct answer: (d) distributed system.** When many independent computers work together and look like one single system to the user, it is called a distributed system.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) distributed system.** When many independent computers work together and look like one single system to the user, it is called a distributed system.
 
    A **distributed system** is a group of independent computers that talk to each other by passing messages over a network and work towards one common goal. The key idea is **transparency**: the user does not see the separate machines, their locations or their failures – everything appears as one coherent system. A plain **computer network** is different: it just links computers, and the user knows which machine they are using (for example, logging in to a particular server). In short, the network is the "roads", and the distributed system is the software that makes many cars act like one fleet.
 
@@ -3013,6 +3665,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Benefits: resource sharing, scalability, fault tolerance, higher performance.
    - Challenges: no global clock, partial failures, keeping data consistent.
 
+   </details>
+
 23. **What are nodes in a computer network?** *[nipu bhai mcq 487]*  
    (a) the computer that routes the data  
    (b) the computer that terminates the data  
@@ -3020,7 +3674,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) all of the mentioned
 
    answer: d — all of the mentioned  
-   explanation: **Correct answer: (d) all of the mentioned.** A node is any device on the network that can send (originate), receive (terminate) or forward (route) data.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) all of the mentioned.** A node is any device on the network that can send (originate), receive (terminate) or forward (route) data.
 
    A **node** is any connection point in a network that can create, receive or pass on data. So a node can be:
    - a computer that **originates** data (the sender, or source),
@@ -3038,6 +3696,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - **Intermediate node** = forwards data (router, switch, bridge).
    - In a mesh of $n$ nodes: links = $n(n-1)/2$; in a star: $n$ links.
 
+   </details>
+
 24. **Transit time and response time measure the ______ of a network** *[nipu bhai mcq 515]*  
    (a) Performance  
    (b) Reliability  
@@ -3045,7 +3705,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Longevity
 
    answer: a — Performance  
-   explanation: **Correct answer: (a) Performance.** Transit time and response time measure how fast a network does its work, which is its performance.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Performance.** Transit time and response time measure how fast a network does its work, which is its performance.
 
    A good network is judged by three criteria: **performance, reliability and security**. Performance is about speed:
    - **Transit time** – the time a message takes to travel from one device to another.
@@ -3068,6 +3732,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
 
    - Factors affecting performance: **number of users, transmission medium, hardware, software**.
 
+   </details>
+
 25. **Network failure is primarily a ______ issue.** *[nipu bhai mcq 515]*  
    (a) Performance  
    (b) Reliability  
@@ -3075,7 +3741,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Longevity
 
    answer: b — Reliability  
-   explanation: **Correct answer: (b) Reliability.** Whether a network goes down, and how often, is a question of its reliability.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Reliability.** Whether a network goes down, and how often, is a question of its reliability.
 
    **Reliability** means how dependable a network is – how well it keeps working over time. Following the standard network criteria (performance, reliability, security), reliability is measured by:
    - **Frequency of failure** – how often the network breaks down.
@@ -3095,6 +3765,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Ways to improve reliability: redundant links (mesh), backup power, dual rings, backups and disaster recovery sites.
    - Unauthorized access and viruses → **security** issues.
 
+   </details>
+
 26. **______ is a network reliability issue.** *[nipu bhai mcq 515]*  
    (a) The number of users  
    (b) The type of transmission medium  
@@ -3102,7 +3774,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Unauthorized access
 
    answer: c — The frequency of failure  
-   explanation: **Correct answer: (c) The frequency of failure.** How often a network fails is a direct measure of its reliability.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) The frequency of failure.** How often a network fails is a direct measure of its reliability.
 
    **Reliability** describes how dependable a network is. It is measured by three things:
    - **Frequency of failure** – how often something breaks.
@@ -3126,6 +3802,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
 
    - Reliability numbers: **MTBF** (higher = better), **MTTR** (lower = better).
 
+   </details>
+
 27. **A network that requires human intervention to route signals is called a** *[nipu bhai mcq 475]*  
    (a) Bus network  
    (b) Ring network  
@@ -3133,7 +3811,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) T-switched network
 
    answer: d — T-switched network  
-   explanation: **Correct answer: (d) T-switched network.** In the quiz banks this question comes from, a network whose signals are routed by a human operator is called a T-switched network.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) T-switched network.** In the quiz banks this question comes from, a network whose signals are routed by a human operator is called a T-switched network.
 
    The idea comes from early **telephone switching**. In the first telephone exchanges, a human **operator** sat at a switchboard and joined callers by plugging cables into sockets. The network could not route a call on its own – a person had to make every connection. Quiz sources call such a manually switched network a **T-switched network**. Modern networks do this automatically: telephone exchanges use electronic switches, and data networks use routers and switches that decide the path without human help.
 
@@ -3147,6 +3829,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Switching methods: **circuit switching** (dedicated path, e.g. old telephone), **packet switching** (Internet), **message switching** (store-and-forward whole messages).
    - Early telephone exchanges were **manual** (operator switchboards); the **Strowger** switch (1891) made automatic switching possible.
 
+   </details>
+
 28. **Working of the WAN generally involves** *[nipu bhai mcq 478]*  
    (a) Satellite  
    (b) Frame Delay  
@@ -3154,7 +3838,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) All of these
 
    answer: d — All of these  
-   explanation: **Correct answer: (d) All of these.** WANs are built using technologies such as satellite links, Frame Relay ("Frame Delay" in the option is a misprint) and ATM.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of these.** WANs are built using technologies such as satellite links, Frame Relay ("Frame Delay" in the option is a misprint) and ATM.
 
    A **Wide Area Network (WAN)** joins LANs that are far apart – across a country or the world. Because no single cable can do that, WANs use long-distance carrier technologies:
    - **Satellite** – radio links through satellites, useful for remote areas and across oceans.
@@ -3177,6 +3865,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    | MPLS | Label switching, modern carrier WAN |
    | Satellite / VSAT | Long delay (~250 ms one way for GEO) |
 
+   </details>
+
 29. **Which among the following network topologies has the highest transmission speed?** *[nipu bhai mcq 487]*  
    (a) LAN  
    (b) WAN  
@@ -3184,7 +3874,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Both LAN and WAN have equal transmission speeds.
 
    answer: a — LAN  
-   explanation: **Correct answer: (a) LAN.** A Local Area Network gives the highest data rate because its links are short, private and have little interference.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) LAN.** A Local Area Network gives the highest data rate because its links are short, private and have little interference.
 
    (Note: LAN, MAN and WAN are not *topologies* – a topology is a layout like star or bus. They are network **types by size**. The question means "which network type is fastest".)
 
@@ -3206,6 +3900,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    | Cost | Lowest | Medium | Highest |
    | Example | Office LAN | City cable TV | Internet |
 
+   </details>
+
 30. **Which topology requires a multipoint connection?** *[nipu bhai mcq 488]*  
    (a) Ring  
    (b) Bus  
@@ -3213,7 +3909,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Mesh
 
    answer: b — Bus  
-   explanation: **Correct answer: (b) Bus.** In a bus topology all devices share one cable, which is a multipoint connection.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Bus.** In a bus topology all devices share one cable, which is a multipoint connection.
 
    There are two types of line configuration:
    - **Point-to-point** – a dedicated link between exactly two devices.
@@ -3241,6 +3941,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Bus uses **1 backbone + n drop lines**; needs **terminators** at both ends.
    - Classic bus Ethernet (10Base2, 10Base5) used **coaxial cable** and CSMA/CD.
 
+   </details>
+
 31. **Which one of the following is an architecture paradigms?** *[nipu bhai mcq 490]*  
    (a) Peer to peer  
    (b) Client-server  
@@ -3248,7 +3950,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Both Peer-to-Peer & Client-Server
 
    answer: d — Both Peer-to-Peer & Client-Server  
-   explanation: **Correct answer: (d) Both Peer-to-Peer & Client-Server.** The two main network architecture paradigms are client/server and peer-to-peer; HTTP is a protocol, not an architecture.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Both Peer-to-Peer & Client-Server.** The two main network architecture paradigms are client/server and peer-to-peer; HTTP is a protocol, not an architecture.
 
    An **architecture paradigm** is the overall model that decides how the computers in a network share work and talk to each other. There are two main ones:
    - **Client-server** – dedicated servers provide services; clients send requests and get responses. Control is central. Example: the web, e-mail.
@@ -3271,6 +3977,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
 
    - **Hybrid** model: mixes both (e.g. a central server for lookup, peers for data transfer).
 
+   </details>
+
 32. **Which of the following allows LAN users to share computer programs and data?** *[nipu bhai mcq 492]*  
    (a) File server  
    (b) Network  
@@ -3278,7 +3986,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Print server
 
    answer: a — File server  
-   explanation: **Correct answer: (a) File server.** A file server stores programs and data centrally so that every LAN user can share them.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) File server.** A file server stores programs and data centrally so that every LAN user can share them.
 
    A **file server** is a computer on a LAN that holds shared files and applications on its disks. Users can open, save and run them from their own computers, subject to access rights. This keeps one central copy of data, saves disk space on each PC and makes backup and security easier. File sharing on a LAN is usually done with file-sharing protocols such as **SMB/CIFS** (Windows) or **NFS** (Unix/Linux); **FTP** (ports 20 and 21) is a different protocol used mostly for transferring files across the Internet.
 
@@ -3300,6 +4012,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
 
    - **NAS** (Network Attached Storage) is a ready-made file server appliance.
 
+   </details>
+
 33. **A full-mesh network contains 10 computers. How many point-to-point links are required?** *[nipu bhai mcq 757]*  
    (a) 10  
    (b) 20  
@@ -3307,7 +4021,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) 90
 
    answer: c — 45  
-   explanation: **Correct answer: (c) 45.** A full mesh of $n$ devices needs $n(n-1)/2$ links, so 10 computers need $10 \times 9 / 2 = 45$ links.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 45.** A full mesh of $n$ devices needs $n(n-1)/2$ links, so 10 computers need $10 \times 9 / 2 = 45$ links.
 
    In a **full mesh**, every device has its own dedicated point-to-point link to every other device. Count it step by step:
 
@@ -3335,6 +4053,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
 
    - Quick values: 4 → 6, 5 → 10, 6 → 15, 8 → 28, 10 → 45, 12 → 66 links.
 
+   </details>
+
 34. **ICMP (Internet Control Message) Protocol is** *[nipu bhai mcq 474]*  
    (a) A protocol used to dynamically bind a high level IP Address to a low-level physical hardware address.  
    (b) A protocol for transferring files from one machine to another.  
@@ -3342,7 +4062,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) A protocol that handles error and control messages.
 
    answer: d — A protocol that handles error and control messages.  
-   explanation: **Correct answer: (d) A protocol that handles error and control messages.** ICMP (Internet Control Message Protocol) is the helper protocol of IP. Routers and hosts use it to report problems and to send small control messages.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) A protocol that handles error and control messages.** ICMP (Internet Control Message Protocol) is the helper protocol of IP. Routers and hosts use it to report problems and to send small control messages.
 
    **Why it is right:** IP itself is *unreliable* — it just sends packets and does not tell anyone when something goes wrong. ICMP fills this gap. When a router has to drop a packet, it sends an ICMP message back to the sender to say why. ICMP works at the **network layer** (Layer 3) and its messages travel inside IP packets (IP protocol number 1). Two kinds of message exist:
    - **Error-reporting messages** — Destination Unreachable, Time Exceeded, Source Quench, Parameter Problem, Redirect.
@@ -3366,6 +4090,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - ICMP never reports an error about another ICMP error message.
    - ICMPv6 (for IPv6) also does the job of ARP through *Neighbor Discovery*.
 
+   </details>
+
 35. **Which type of network shares the communication channel among all the machines?** *[nipu bhai mcq 488]*  
    (a) anycast network  
    (b) multicast network  
@@ -3373,7 +4099,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) broadcast network
 
    answer: d — broadcast network  
-   explanation: **Correct answer: (d) broadcast network.** In a broadcast network all machines share one single communication channel, so a packet sent by any machine is received by every other machine on it.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) broadcast network.** In a broadcast network all machines share one single communication channel, so a packet sent by any machine is received by every other machine on it.
 
    **Why it is right:** A *broadcast network* (also called a multi-access or shared-medium network) has only one channel. When one station transmits, every station hears the frame. Each station then checks the destination address inside the frame: if the address is its own it keeps the frame, otherwise it ignores it. Classic Ethernet on a bus or hub and wireless LANs (Wi-Fi) work this way. Because all stations share the channel, only one can talk at a time, so a *medium access control* method such as CSMA/CD or CSMA/CA is needed to avoid or handle collisions.
 
@@ -3397,6 +4127,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - IPv6 has **no broadcast**; it uses multicast instead.
    - MAC broadcast address = `FF:FF:FF:FF:FF:FF`.
 
+   </details>
+
 36. **The topology with highest reliability is** *[nipu bhai mcq 441]*  
    (a) Bus topology  
    (b) Star topology  
@@ -3404,7 +4136,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Mesh topology
 
    answer: d — Mesh topology  
-   explanation: **Correct answer: (d) Mesh topology.** In a full mesh every device has its own dedicated point-to-point link to every other device, so if one link fails the data simply takes another path.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Mesh topology.** In a full mesh every device has its own dedicated point-to-point link to every other device, so if one link fails the data simply takes another path.
 
    **Why it is right:** *Reliability* means the network keeps working when something breaks. In a mesh there are many alternative paths between any two devices. A broken cable affects only the two devices on that cable, and even they can still talk through other devices. A dedicated link also carries traffic for only two devices, so there is no sharing, less congestion and better privacy. The price is cost: a full mesh of $n$ devices needs $n(n-1)/2$ cables and each device needs $n-1$ ports.
 
@@ -3428,6 +4164,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Most reliable / most expensive: **mesh**. Easiest to install and add devices: **star**. Cheapest cabling: **bus**.
    - Example: 5 devices in full mesh need 5 x 4 / 2 = **10** links and 4 ports per device.
 
+   </details>
+
 37. **How do two devices become part of a network?** *[nipu bhai mcq 488]*  
    (a) PIDs of the processes running of different devices are same  
    (b) a process in one device is able to exchange information with a process in another device  
@@ -3435,7 +4173,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) a process is running on both devices
 
    answer: b — a process in one device is able to exchange information with a process in another device  
-   explanation: **Correct answer: (b) a process in one device is able to exchange information with a process in another device.** Two devices are said to be in a network when a program running on one can send data to, and receive data from, a program running on the other.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) a process in one device is able to exchange information with a process in another device.** Two devices are said to be in a network when a program running on one can send data to, and receive data from, a program running on the other.
 
    **Why it is right:** A *process* is a program that is running. Networking is really communication between processes, not between boxes. For example, your web browser (a process on your laptop) talks to a web server program (a process on a remote machine). For this to happen there must be a link (wired or wireless) and both sides must follow the same set of rules, called a *protocol*. Once process-to-process data exchange is possible, the two devices are part of the same network. This is also why the transport layer uses **port numbers** — they identify which process on a host should get the data.
 
@@ -3450,6 +4192,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Node-to-node (hop-to-hop) delivery: **data link layer** (MAC address).
    - Socket = IP address + port number; it identifies one end of a process-to-process connection.
 
+   </details>
+
 38. **How many digits of the network user Address are known as the DNIC (Data Network Identification Code)?** *[nipu bhai mcq 468]*  
    (a) First three  
    (b) First four  
@@ -3457,7 +4201,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) First seven
 
    answer: b — First four  
-   explanation: **Correct answer: (b) First four.** In the ITU-T X.121 numbering plan for public data networks, the **DNIC (Data Network Identification Code)** is the first four digits of the international data number.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) First four.** In the ITU-T X.121 numbering plan for public data networks, the **DNIC (Data Network Identification Code)** is the first four digits of the international data number.
 
    **Why it is right:** X.121 is the addressing plan used by older public data networks such as X.25 packet networks. A full international data number is split like this:
    - **DNIC — 4 digits.** The first 3 digits are the **DCC (Data Country Code)**, which identifies the country. The 4th digit identifies a particular network inside that country.
@@ -3481,6 +4229,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Full X.121 address: up to **14 digits** (4-digit DNIC + up to 10-digit NTN).
    - X.121 addresses are used by **X.25** networks.
 
+   </details>
+
 39. **Match List-I with List-II** *[nipu bhai mcq 761]*  
    | List-I | List-II |
    |---|---|
@@ -3501,7 +4251,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) 
 
    answer: a —   
-   explanation: **Correct answer: (a) A-Q, B-P, C-R, D-S.** NAT translates addresses, a VLAN splits a Layer-2 network, a VPN gives a secure tunnel over an untrusted network, and a firewall filters traffic by security rules.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) A-Q, B-P, C-R, D-S.** NAT translates addresses, a VLAN splits a Layer-2 network, a VPN gives a secure tunnel over an untrusted network, and a firewall filters traffic by security rules.
 
    **Why it is right:**
    - **NAT (Network Address Translation) → Q.** NAT runs on a router. It swaps private addresses (like `192.168.x.x`) for a public address when packets leave the network, and swaps them back for replies. This lets many devices share one public IP.
@@ -3526,6 +4280,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Private IPv4 ranges used with NAT: `10.0.0.0/8`, `172.16.0.0/12`, `192.168.0.0/16`.
    - Inter-VLAN traffic needs a **router** or a **Layer-3 switch**.
 
+   </details>
+
 ## Network Devices & Configuration (31)
 
 1. **The device that connects different networks and forwards packets using IP addresses is a** *[nipu bhai mcq clouditorg exam]*  
@@ -3535,7 +4291,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) switch
 
    answer: b — router  
-   explanation: **Correct answer: (b) router.** A router joins different networks and decides where to send each packet by looking at its destination **IP address**.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) router.** A router joins different networks and decides where to send each packet by looking at its destination **IP address**.
 
    **Why it is right:** A router works at the **network layer** (Layer 3). Each router keeps a *routing table*, which lists known networks and the next hop to reach them. When a packet arrives, the router reads the destination IP address, finds the best match in the table, and forwards the packet out of the right interface. Routing tables are filled by hand (static routes) or by routing protocols such as RIP, OSPF and BGP. Routers also separate *broadcast domains*: a broadcast on one network does not cross into another.
 
@@ -3553,6 +4313,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    | Router | 3 | IP address | Yes | Yes |
    | Gateway | up to 7 | protocol conversion | Yes | Yes |
 
+   </details>
+
 2. **A switch forwards frames using the** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) MAC address table  
    (b) IP routing table only  
@@ -3560,7 +4322,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) port number list
 
    answer: a — MAC address table  
-   explanation: **Correct answer: (a) MAC address table.** A switch reads the destination MAC address of each frame and looks it up in its MAC address table to find the one port where that device lives.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) MAC address table.** A switch reads the destination MAC address of each frame and looks it up in its MAC address table to find the one port where that device lives.
 
    **Why it is right:** A switch works at the **data link layer** (Layer 2). It *learns* addresses by itself: whenever a frame comes in, the switch writes the frame's **source** MAC address and the incoming port into its MAC address table (on Cisco it is also called the *CAM table*). To forward a frame, it looks up the **destination** MAC address:
    - **Found** → send the frame out of that one port only (*forwarding*).
@@ -3579,6 +4345,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Switching methods: *store-and-forward* (checks CRC), *cut-through* (reads only destination MAC), *fragment-free* (reads first 64 bytes).
    - Cisco command to see the table: `show mac address-table`.
 
+   </details>
+
 3. **Which device sends incoming data to all of its ports?** *[nipu bhai mcq clouditorg exam]*  
    (a) switch  
    (b) router  
@@ -3586,7 +4354,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) hub
 
    answer: d — hub  
-   explanation: **Correct answer: (d) hub.** A hub is a Layer-1 device: whatever signal comes in on one port is copied out to all the other ports, without looking at any address.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) hub.** A hub is a Layer-1 device: whatever signal comes in on one port is copied out to all the other ports, without looking at any address.
 
    **Why it is right:** A hub works at the **physical layer**. It only understands electrical signals (bits), so it cannot tell which computer a frame is meant for. It simply repeats the signal to every port. Each computer then checks the frame and drops it if it is not addressed to it. Because all ports share the same bandwidth, two computers sending at once cause a **collision** — the whole hub is one collision domain. This wastes bandwidth and is insecure, since every device sees every frame. That is why hubs have been replaced by switches.
 
@@ -3602,6 +4374,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Router: 1 broadcast domain **per interface**.
    - Types of hub: *active* (regenerates signal), *passive* (just passes it), *intelligent/smart* (has management features).
 
+   </details>
+
 4. **Which is true about ping command?** *[nipu bhai mcq clouditorg exam]*  
    (a) Ping stands for Packet Internet Generator  
    (b) checks port-level connectivity  
@@ -3609,7 +4383,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) activates RARP protocol
 
    answer: c — summarizes packet loss and round-trip delay between two IP endpoints  
-   explanation: **Correct answer: (c) summarizes packet loss and round-trip delay between two IP endpoints.** At the end of a run, `ping` prints how many packets were sent, how many came back (packet loss) and the minimum / average / maximum round-trip time (RTT).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) summarizes packet loss and round-trip delay between two IP endpoints.** At the end of a run, `ping` prints how many packets were sent, how many came back (packet loss) and the minimum / average / maximum round-trip time (RTT).
 
    **Why it is right:** `ping` sends ICMP **Echo Request** messages to a target IP address. If the target is reachable, it answers with ICMP **Echo Reply** messages. For every reply, ping measures the *round-trip time* — the time from sending the request until the reply arrives. At the end it shows a summary such as `4 packets transmitted, 4 received, 0% packet loss` and `rtt min/avg/max`. So ping answers two questions: "Is the host reachable?" and "How long is the delay?"
 
@@ -3630,6 +4408,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
 
    - `ping 127.0.0.1` tests the host's own TCP/IP stack (loopback).
 
+   </details>
+
 5. **Second name of proxy server is** *[nipu bhai mcq clouditorg exam]*  
    (a) Proxy tools  
    (b) Application proxy  
@@ -3637,7 +4417,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) All of these
 
    answer: c — Application-level gateway  
-   explanation: **Correct answer: (c) Application-level gateway.** A proxy server that sits between users and outside servers and checks requests at the application layer is called an *application-level gateway* (also known as a proxy firewall).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Application-level gateway.** A proxy server that sits between users and outside servers and checks requests at the application layer is called an *application-level gateway* (also known as a proxy firewall).
 
    **Why it is right:** A proxy server works **on behalf of** the client. The user's browser sends its request to the proxy, not straight to the Internet. The proxy reads the full application message (for example the HTTP request), checks it against rules, and then makes a fresh connection to the real server itself. The inside network therefore never connects directly to the outside. Because this checking happens at the application layer (Layer 7), the textbook name for this kind of firewall is **application-level gateway**. It can, for example, allow HTTP `GET` but block `PUT`, or block certain websites. It is slower than a packet filter because it must open and read every message.
 
@@ -3658,6 +4442,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - An application gateway placed on the outer edge of a network is often called a **bastion host**.
    - *Forward proxy* hides clients; *reverse proxy* hides servers.
 
+   </details>
+
 6. **Which utility uses TTL to elicit ICMP errors?** *[nipu bhai mcq clouditorg exam]*  
    (a) Ping  
    (b) Route  
@@ -3665,7 +4451,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Ifconfig
 
    answer: c — Traceroute  
-   explanation: **Correct answer: (c) Traceroute.** Traceroute deliberately sends packets with a small, increasing **TTL** so that each router on the path drops one and replies with an ICMP *Time Exceeded* error.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Traceroute.** Traceroute deliberately sends packets with a small, increasing **TTL** so that each router on the path drops one and replies with an ICMP *Time Exceeded* error.
 
    **Why it is right:** Every IP packet has a **TTL (Time To Live)** field. Each router lowers it by 1; when it becomes 0 the router drops the packet and sends an ICMP **Time Exceeded** (type 11) message back to the sender. Traceroute uses this on purpose:
    - Step 1: send a packet with TTL = 1 → the 1st router replies → its address is learned.
@@ -3688,6 +4478,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - `* * *` in the output = that router did not reply (often blocked by a firewall).
    - `pathping` (Windows) = ping + tracert combined.
 
+   </details>
+
 7. **Which is not a networking device?** *[nipu bhai mcq clouditorg exam]*  
    (a) Hub  
    (b) Switch  
@@ -3695,7 +4487,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) None of these
 
    answer: d — None of these  
-   explanation: **Correct answer: (d) None of these.** Hub, switch and bridge are all networking devices, so none of the listed items is a "non-networking" device.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) None of these.** Hub, switch and bridge are all networking devices, so none of the listed items is a "non-networking" device.
 
    **Why it is right:** A *networking device* is hardware that connects computers and moves data between them. All three options do this:
    - **Hub** — a Layer-1 device that joins many computers and repeats every signal to all ports.
@@ -3720,6 +4516,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    | Gateway | up to 7 | joins networks with different protocols |
    | NIC | 1 + 2 | connects a computer to the network |
 
+   </details>
+
 8. **Which of the following devices forwards packets between networks by processing the routing information included in the packet?** *[nipu bhai mcq 488]*  
    (a) firewall  
    (b) bridge  
@@ -3727,7 +4525,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) router
 
    answer: d — router  
-   explanation: **Correct answer: (d) router.** A router reads the routing information (the destination IP address) in each packet and uses its routing table to forward the packet from one network to another.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) router.** A router reads the routing information (the destination IP address) in each packet and uses its routing table to forward the packet from one network to another.
 
    **Why it is right:** A router is a **Layer-3 (network layer)** device that connects two or more different networks, for example your home LAN and your ISP. For every incoming packet it:
    - reads the destination IP address in the IP header,
@@ -3752,6 +4554,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
 
    - Router = Layer 3; separates both collision and broadcast domains.
 
+   </details>
+
 9. **A bridge can—** *[nipu bhai mcq 443]*  
    (a) Filter a frame  
    (b) Forward a frame  
@@ -3759,7 +4563,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) All of these
 
    answer: d — All of these  
-   explanation: **Correct answer: (d) All of these.** A bridge can filter a frame, forward a frame and extend a LAN — all three are its normal jobs.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of these.** A bridge can filter a frame, forward a frame and extend a LAN — all three are its normal jobs.
 
    **Why it is right:** A *bridge* is a **Layer-2 (data link)** device that connects two LAN segments that use the same protocol. It keeps a table of MAC addresses and the side (port) each one is on. For every frame it:
    - **Filters** — if the destination is on the same side the frame came from, the bridge drops it, so local traffic stays local.
@@ -3778,6 +4586,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Bridges use the **Spanning Tree Protocol (IEEE 802.1D)** to avoid loops.
    - A switch is a **multiport bridge**.
 
+   </details>
+
 10. **Which of the following items is not used in local area network (LAN)?** *[nipu bhai mcq 443]*  
    (a) Computer  
    (b) Modem  
@@ -3785,7 +4595,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Cable
 
    answer: b — Modem  
-   explanation: **Correct answer: (b) Modem.** A LAN is built from computers, shared devices like printers, cables and connecting devices like switches; a modem is not needed inside a LAN.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Modem.** A LAN is built from computers, shared devices like printers, cables and connecting devices like switches; a modem is not needed inside a LAN.
 
    **Why it is right:** A **LAN (Local Area Network)** links devices in a small area such as an office or a building. All its devices already use digital signals over the same cables or Wi-Fi, so no conversion is needed. A **modem** (modulator-demodulator) is used when digital data must travel over an analog line, such as a telephone line, usually over long distances to an ISP. In other words, a modem connects a network to the *outside* (a WAN or the Internet); it is not a building block of the LAN itself.
 
@@ -3800,6 +4614,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Typical LAN cable: twisted pair (Cat5e/Cat6) with **RJ-45** connectors; maximum length about 100 m.
    - Modem is needed for: dial-up, DSL, cable Internet — i.e. links to a WAN.
 
+   </details>
+
 11. **Different computers are connected to a LAN by a cable and** *[nipu bhai mcq 443]*  
    (a) Modem  
    (b) Interface card  
@@ -3807,7 +4623,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Telephone lines
 
    answer: b — Interface card  
-   explanation: **Correct answer: (b) Interface card.** Each computer joins a LAN through a cable plugged into its **network interface card (NIC)**.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Interface card.** Each computer joins a LAN through a cable plugged into its **network interface card (NIC)**.
 
    **Why it is right:** A **NIC (Network Interface Card)**, also called a network adapter or LAN card, is the hardware that lets a computer talk on a network. It has a port (for example an RJ-45 socket for Ethernet) where the LAN cable is plugged in, or an antenna for Wi-Fi. The NIC turns the computer's data into signals on the cable and back again. Every NIC has a unique 48-bit **MAC address** burned in by the maker, which LAN devices such as switches use to deliver frames. So the two basic needs for a wired LAN connection are a **cable** and a **NIC**.
 
@@ -3821,6 +4641,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - MAC address = **48 bits** (6 bytes), written in hex, e.g. `00:1A:2B:3C:4D:5E`; first 24 bits = **OUI** (maker's ID).
    - Common LAN connector: **RJ-45**; telephone connector: **RJ-11**.
 
+   </details>
+
 12. **Which of the following is/are true regarding a bridge?** *[nipu bhai mcq 448]*  
    (a) Bridge reduce collision domain.  
    (b) Bridge is use to Connect two or more LAN segment.  
@@ -3828,7 +4650,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Bridge reduce broadcast domain.
 
    answer: a, b, c — Bridge reduce collision domain.; Bridge is use to Connect two or more LAN segment.; Bridge is Data link layer device.  
-   explanation: **Correct answer: (a), (b) and (c) are true; (d) is false.** A bridge is a data link layer device that joins LAN segments and reduces collision domains, but it does **not** reduce the broadcast domain.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a), (b) and (c) are true; (d) is false.** A bridge is a data link layer device that joins LAN segments and reduces collision domains, but it does **not** reduce the broadcast domain.
 
    **Why it is right:**
    - **(c) Data link layer device — true.** A bridge reads MAC addresses in frames, which is Layer-2 information.
@@ -3846,6 +4672,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
 
    - Example: a 24-port switch with no VLANs = 24 collision domains, 1 broadcast domain.
 
+   </details>
+
 13. **A T-switch is used to** *[nipu bhai mcq 454]*  
    (a) Control how messages are passed between computers.  
    (b) Echo every character that is received.  
@@ -3853,7 +4681,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Rearrange the connections between computing equipments.
 
    answer: d — Rearrange the connections between computing equipments.  
-   explanation: **Correct answer: (d) Rearrange the connections between computing equipments.** A T-switch is a simple switch box that lets you change which devices are linked to each other, for example letting two computers share one printer.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Rearrange the connections between computing equipments.** A T-switch is a simple switch box that lets you change which devices are linked to each other, for example letting two computers share one printer.
 
    **Why it is right:** A *T-switch* (also called a switch box or data switch) has one common port and two or more device ports, shaped like the letter "T" in its simplest form. By turning a knob or pressing a button, you choose which device is connected to the common port. Common uses were:
    - two computers sharing one printer or modem,
@@ -3873,6 +4705,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - **Concentrator** — combines many low-speed lines into fewer higher-speed lines.
    - **Patch panel** — a passive panel where cables are re-connected by hand.
 
+   </details>
+
 14. **Null modems are a type of** *[nipu bhai mcq 455]*  
    (a) Modem eliminator  
    (b) Modem  
@@ -3880,7 +4714,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Protocol converter
 
    answer: a — Modem eliminator  
-   explanation: **Correct answer: (a) Modem eliminator.** A null modem connects two computers (DTEs) directly by crossing their wires, so it removes the need for a pair of modems — that is why it is called a *modem eliminator*.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Modem eliminator.** A null modem connects two computers (DTEs) directly by crossing their wires, so it removes the need for a pair of modems — that is why it is called a *modem eliminator*.
 
    **Why it is right:** In RS-232 serial communication, a **DTE (Data Terminal Equipment)** such as a computer normally talks to a **DCE (Data Circuit-terminating Equipment)** such as a modem. Two computers close to each other do not need modems at all. A *null modem* cable or adapter connects DTE to DTE directly by crossing the lines:
    - Transmit Data (TD) ↔ Receive Data (RD)
@@ -3900,6 +4738,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - RS-232 connectors: **DB-25** and **DB-9**.
    - Ethernet equivalent idea: a **crossover cable** joins two PCs directly.
 
+   </details>
+
 15. **A hub in network is** *[nipu bhai mcq 455]*  
    (a) A multiport signal repeater or concentrator.  
    (b) A multiplug like device to allow many computers to be connected.  
@@ -3907,7 +4747,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) The central power supply.
 
    answer: a — A multiport signal repeater or concentrator.  
-   explanation: **Correct answer: (a) A multiport signal repeater or concentrator.** A hub takes the signal arriving on one port, regenerates it and sends it out of all its other ports, so it is simply a repeater with many ports.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) A multiport signal repeater or concentrator.** A hub takes the signal arriving on one port, regenerates it and sends it out of all its other ports, so it is simply a repeater with many ports.
 
    **Why it is right:** A *repeater* is a Layer-1 device that cleans up and boosts a weak signal. A **hub** does the same thing but has many ports (4, 8, 16, 24...). Every computer in a star-shaped LAN plugs into the hub, so the hub is the central meeting point — that is why it is also called a **concentrator**. All devices connected to a hub form one network segment: they share the same bandwidth, one collision domain and one broadcast domain. The hub never looks at MAC or IP addresses.
 
@@ -3923,6 +4767,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - A hub forms a **physical star** but a **logical bus** (everyone hears everything).
    - Ethernet's old **5-4-3 rule**: at most 5 segments, 4 repeaters/hubs, 3 populated segments in one collision domain.
 
+   </details>
+
 16. **In a network of LANs connected by bridges, packets are sent from one LAN to another through intermediate bridges. Since more than one path may exist between two LANs, packets may have to be routed through multiple bridges. Why is the spanning tree algorithm used for bridge-routing?** *[nipu bhai mcq 459]*  
    (a) For shortest path routing between LANS  
    (b) For avoiding loops in the routing paths  
@@ -3930,7 +4776,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) For minimizing collisions
 
    answer: b — For avoiding loops in the routing paths  
-   explanation: **Correct answer: (b) For avoiding loops in the routing paths.** The spanning tree algorithm switches off extra (redundant) bridge links so that only one active path exists between any two LANs, which removes loops.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) For avoiding loops in the routing paths.** The spanning tree algorithm switches off extra (redundant) bridge links so that only one active path exists between any two LANs, which removes loops.
 
    **Why it is right:** Engineers add extra bridge links for backup, but extra links create **loops**. A loop is deadly at Layer 2 because Ethernet frames have no TTL field: a broadcast frame keeps going round forever, causing a **broadcast storm**, duplicate frames and an unstable MAC table. The **Spanning Tree Protocol (STP, IEEE 802.1D)** fixes this. The bridges exchange messages called **BPDUs (Bridge Protocol Data Units)** and:
    - Step 1: elect a **root bridge** — the one with the lowest Bridge ID (priority + MAC address).
@@ -3953,6 +4803,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Default bridge priority = **32768**; lowest Bridge ID wins.
    - Faster versions: **RSTP (802.1w)**, **MSTP (802.1s)**; Cisco: **PVST+** (one tree per VLAN).
 
+   </details>
+
 17. **Which of the following statements is FALSE regarding a bridge?** *[nipu bhai mcq 460]*  
    (a) Bridge is a layer 2 device  
    (b) Bridge reduces collision domain  
@@ -3960,7 +4812,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Bridge reduces broadcast domain
 
    answer: d — Bridge reduces broadcast domain  
-   explanation: **Correct answer: (d) Bridge reduces broadcast domain.** This statement is false: a bridge forwards broadcast frames to all its ports, so it does not break up the broadcast domain.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Bridge reduces broadcast domain.** This statement is false: a bridge forwards broadcast frames to all its ports, so it does not break up the broadcast domain.
 
    **Why it is right:** Two terms are key here:
    - **Collision domain** — the part of a network where two frames sent at the same moment can collide.
@@ -3984,6 +4840,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - A hub separates neither; a router separates both.
    - Too many broadcasts in one big domain cause a **broadcast storm**; routers and VLANs are the cure.
 
+   </details>
+
 18. **Which of the following is NOT true with respect to a transparent bridge and a router?** *[nipu bhai mcq 471]*  
    (a) Both bridge and router selectively forward data packets  
    (b) A bridge uses IP addresses while a router uses MAC addresses  
@@ -3991,7 +4849,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) A router can connect between a LAN and a WAN
 
    answer: b — A bridge uses IP addresses while a router uses MAC addresses  
-   explanation: **Correct answer: (b) A bridge uses IP addresses while a router uses MAC addresses.** This is the false statement — it is exactly backwards: a bridge uses **MAC** addresses (Layer 2) and a router uses **IP** addresses (Layer 3).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) A bridge uses IP addresses while a router uses MAC addresses.** This is the false statement — it is exactly backwards: a bridge uses **MAC** addresses (Layer 2) and a router uses **IP** addresses (Layer 3).
 
    **Why it is right:** A **transparent bridge** sits inside a LAN. It looks only at the MAC addresses in frame headers. It is called *transparent* because hosts do not know it exists — they need no setup for it. A **router** connects different networks. It reads the destination **IP address** in the packet header and uses its routing table to choose the next hop. So statement (b) swaps the two address types and is not true.
 
@@ -4010,6 +4872,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    | Broadcasts | forwarded | blocked |
    | Loop control | Spanning Tree Protocol | TTL + routing protocols |
 
+   </details>
+
 19. **A device that can convert digital signals to analog signals is (only in networking)** *[nipu bhai mcq 475]*  
    (a) A packet  
    (b) A modem  
@@ -4017,7 +4881,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) None of these
 
    answer: b — A modem  
-   explanation: **Correct answer: (b) A modem.** A modem (modulator-demodulator) changes a computer's digital signal into an analog signal that can travel on a telephone or cable line, and changes it back at the other end.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) A modem.** A modem (modulator-demodulator) changes a computer's digital signal into an analog signal that can travel on a telephone or cable line, and changes it back at the other end.
 
    **Why it is right:** Computers work with *digital* signals (0s and 1s). Many long-distance lines, such as telephone lines, were built to carry *analog* signals (smooth waves, like voice). A **modem** solves this mismatch:
    - **Modulator** (sending side) — puts the digital bits onto an analog *carrier wave* by changing the wave's amplitude, frequency or phase. This is called *modulation*.
@@ -4042,6 +4910,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Dial-up modem top speed: **56 kbps**.
    - Modem works at the **physical layer**.
 
+   </details>
+
 20. **Which command is used to check whether the trunking is configured or not?** *[nipu bhai mcq 487]*  
    (a) switchport mode trunk  
    (b) switchport mode access  
@@ -4049,7 +4919,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) show running configuration
 
    answer: c — show interface trunk  
-   explanation: **Correct answer: (c) show interface trunk.** On a Cisco switch, `show interfaces trunk` lists which ports are working as trunks and which VLANs each trunk carries.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) show interface trunk.** On a Cisco switch, `show interfaces trunk` lists which ports are working as trunks and which VLANs each trunk carries.
 
    **Why it is right:** A **trunk** is a switch link that carries traffic for many VLANs at once. Each frame gets a VLAN tag (IEEE **802.1Q**) so the other switch knows which VLAN it belongs to. After configuring trunks, you need to *verify* them, and that is what the `show` commands are for. `show interfaces trunk` displays, for each trunk port, its mode, encapsulation (802.1q), status, native VLAN and the list of allowed / active VLANs. If the output is empty, no trunk is up.
 
@@ -4071,6 +4945,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Native VLAN (untagged on 802.1Q trunks) = **VLAN 1** by default.
    - Cisco's old trunking protocol: **ISL**; standard: **802.1Q**; auto-negotiation: **DTP**.
 
+   </details>
+
 21. **Which command is used to reboot a switch?** *[nipu bhai mcq 487]*  
    (a) shutdown  
    (b) copy run start  
@@ -4078,7 +4954,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) reload
 
    answer: d — reload  
-   explanation: **Correct answer: (d) reload.** On Cisco IOS switches and routers, the privileged-mode command `reload` restarts (reboots) the device.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) reload.** On Cisco IOS switches and routers, the privileged-mode command `reload` restarts (reboots) the device.
 
    **Why it is right:** When you type `reload` in privileged EXEC mode (`Switch#`), IOS asks for confirmation and then restarts. When it boots again, it loads the **startup-config** saved in NVRAM. Any change that is only in the **running-config** (in RAM) and was not saved will be lost, so IOS warns you to save first.
 
@@ -4106,6 +4986,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - `erase startup-config` + `reload` = factory-style reset.
    - `end` or `Ctrl+Z` jumps straight back to privileged EXEC mode.
 
+   </details>
+
 22. **Which of this is not a network edge device?** *[nipu bhai mcq 488], [nipu bhai mcq 441]*  
    (a) Switch  
    (b) PC  
@@ -4113,7 +4995,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Servers
 
    answer: a — Switch  
-   explanation: **Correct answer: (a) Switch.** A switch belongs to the network core/infrastructure that moves data; it is not an *end system* (host) sitting at the network edge.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Switch.** A switch belongs to the network core/infrastructure that moves data; it is not an *end system* (host) sitting at the network edge.
 
    **Why it is right:** In the textbook model of the Internet (Kurose & Ross), the network is split into two parts:
    - **Network edge** — the *end systems* or *hosts*: PCs, laptops, smartphones, servers, IoT devices. They run application programs such as web browsers, email clients and web servers. Data starts and ends here.
@@ -4130,6 +5016,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Two kinds of packet switch: **routers** (Layer 3) and **link-layer switches** (Layer 2).
    - Access networks connect the edge to the core: DSL, cable, FTTH, Wi-Fi, 4G/5G.
 
+   </details>
+
 23. **For default gateway, which of following commands will you use on a Cisco router?** *[nipu bhai mcq 490]*  
    (a) IP default network  
    (b) IP default gateway  
@@ -4137,7 +5025,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Default network
 
    answer: a — IP default network  
-   explanation: **Correct answer: (a) IP default network.** On a Cisco router that is routing, the command `ip default-network` marks a network as the candidate default route, which acts as the router's way out to unknown destinations.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) IP default network.** On a Cisco router that is routing, the command `ip default-network` marks a network as the candidate default route, which acts as the router's way out to unknown destinations.
 
    **Why it is right:** A *default route* (gateway of last resort) is the path a router uses when no other route matches the destination. Cisco gives three ways to set it, and which one works depends on whether IP routing is on:
    - **`ip default-network <network>`** — used when **IP routing is enabled** (a normal router). It flags a network as the candidate default; the router then uses the route to that network as its gateway of last resort.
@@ -4159,6 +5051,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    | Layer-2 switch (no routing) | `ip default-gateway <ip>` |
    | Check the result | `show ip route` → "Gateway of last resort is ..." |
 
+   </details>
+
 24. **Which of the following statements is true about modems?** *[nipu bhai mcq 493]*  
    (a) Modems use the telephone lines  
    (b) Modem stands for modulator and demodulator  
@@ -4166,7 +5060,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Both 1 and 2
 
    answer: d — Both 1 and 2  
-   explanation: **Correct answer: (d) Both 1 and 2** — i.e. both (a) and (b) are true. MODEM stands for **MO**dulator-**DEM**odulator, and modems are the devices that let computers send data over telephone lines.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Both 1 and 2** — i.e. both (a) and (b) are true. MODEM stands for **MO**dulator-**DEM**odulator, and modems are the devices that let computers send data over telephone lines.
 
    **Why it is right:**
    - **(b) is true.** The name itself comes from its two jobs: the *modulator* turns digital bits into an analog signal, and the *demodulator* turns the analog signal back into bits.
@@ -4188,6 +5086,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Low-speed modems used **FSK**; faster ones use **PSK/QAM**.
    - Modem connects **DTE** (computer) to the line, so a modem is a **DCE**.
 
+   </details>
+
 25. **Packet filtering firewalls are deployed on ______** *[nipu bhai mcq 523]*  
    (a) routers  
    (b) switches  
@@ -4195,7 +5095,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) repeaters
 
    answer: a — routers  
-   explanation: **Correct answer: (a) routers.** A packet filtering firewall is usually a set of rules (an *access control list*, ACL) running on a router, most often the border router that joins the private network to the Internet.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) routers.** A packet filtering firewall is usually a set of rules (an *access control list*, ACL) running on a router, most often the border router that joins the private network to the Internet.
 
    A *packet filtering firewall* checks every packet's header — source IP, destination IP, protocol, and port numbers — against a rule list. If a rule allows the packet, it is forwarded; otherwise it is dropped. These are exactly the fields a router already reads when it forwards packets at the network layer (Layer 3). That is why router vendors such as Cisco build packet filtering into their routers as ACLs. It is cheap, fast, and needs no extra box.
 
@@ -4217,6 +5121,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
 
    - Packet filters are the fastest and cheapest, but cannot see the data inside the packet.
 
+   </details>
+
 26. **A PC is connected to a LAN through a switch and router. It wants to communicate with a server located on another network. Which sequence is most appropriate?** *[nipu bhai mcq 757]*  
    (a) PC → Router → Switch → Server  
    (b) PC → Switch → Default Gateway → Remote Network  
@@ -4224,7 +5130,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) PC → Hub → DNS → Server
 
    answer: b — PC → Switch → Default Gateway → Remote Network  
-   explanation: **Correct answer: (b) PC → Switch → Default Gateway → Remote Network.** When the destination is on another network, the PC hands the frame to its local switch, and the switch delivers it to the default gateway (the router), which forwards it toward the remote network.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) PC → Switch → Default Gateway → Remote Network.** When the destination is on another network, the PC hands the frame to its local switch, and the switch delivers it to the default gateway (the router), which forwards it toward the remote network.
 
    The PC first compares the server's IP address with its own IP and subnet mask. If both are on the same subnet, the PC sends directly. If not, the PC sends the packet to its *default gateway* — the router interface on the local LAN. The PC uses ARP to find the gateway's MAC address, then sends the frame through the switch. The switch forwards it at Layer 2 to the router's port. The router reads the destination IP, checks its routing table, and sends the packet onward until it reaches the server's network.
 
@@ -4239,6 +5149,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - The destination **IP** stays the same end to end; the **MAC** addresses change at every router hop.
    - Switch = Layer 2 (MAC); router = Layer 3 (IP); DNS = name-to-IP lookup service.
 
+   </details>
+
 27. **Four computers are connected using a traditional Ethernet hub. Later, the hub is replaced with an Ethernet switch. Which statement is generally TRUE?** *[nipu bhai mcq 758]*  
    (a) The number of broadcast domains necessarily increases  
    (b) Each switch port can form a separate collision domain  
@@ -4246,7 +5158,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) MAC addresses are no longer required
 
    answer: b — Each switch port can form a separate collision domain  
-   explanation: **Correct answer: (b) Each switch port can form a separate collision domain.** A switch gives every port its own collision domain, while all ports still share one broadcast domain.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Each switch port can form a separate collision domain.** A switch gives every port its own collision domain, while all ports still share one broadcast domain.
 
    A *collision domain* is the part of a network where two frames sent at the same time can crash into each other. A *broadcast domain* is the set of devices that receive a broadcast frame (for example an ARP request). A hub repeats every signal to all ports, so all four PCs share one collision domain. A switch learns MAC addresses and sends each frame only to the right port. Each port becomes its own collision domain, and with full-duplex links collisions disappear. But a switch still floods broadcasts to all ports, so the broadcast domain does not change.
 
@@ -4264,6 +5180,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    | Hub / repeater | 1 | 1 for all ports | 1 |
    | Switch / bridge | 2 | 1 per port | 1 (unless VLANs) |
    | Router | 3 | 1 per port | 1 per port |
+
+   </details>
 
 28. **Match List-I with List-II** *[nipu bhai mcq 759], [nipu bhai mcq 760], [nipu bhai mcq 761], [nipu bhai mcq 762]*  
    | List-I | List-II |
@@ -4285,7 +5203,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) 
 
    answer: a —   
-   explanation: **Correct answer: (a) A–Q, B–R, C–P, D–S.** A hub works at the Physical layer, a switch at the Data Link layer, a router at the Network layer, and a gateway does protocol conversion at higher layers.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) A–Q, B–R, C–P, D–S.** A hub works at the Physical layer, a switch at the Data Link layer, a router at the Network layer, and a gateway does protocol conversion at higher layers.
 
    Each device works at the layer whose information it understands:
    - A **hub** only sees electrical signals (bits). It repeats them out of every port → *Physical layer* (Q).
@@ -4307,6 +5229,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    | Gateway | Up to 7 | Protocol conversion |
    | Modem | 1 Physical | Digital ↔ analog signal |
 
+   </details>
+
 29. **Networking** *[nipu bhai mcq 764]*  
    PC: 192.168.10.25/24
    Server: 192.168.20.10
@@ -4318,7 +5242,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Repeater
 
    answer: c — Router  
-   explanation: **Correct answer: (c) Router.** The PC is on network 192.168.10.0/24 and the server is on 192.168.20.0/24; only a router can forward packets between two different IP networks.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Router.** The PC is on network 192.168.10.0/24 and the server is on 192.168.20.0/24; only a router can forward packets between two different IP networks.
 
    With a /24 mask, the first three octets are the network part. The PC's network is 192.168.**10**.0 and the server's network is 192.168.**20**.0. They differ, so they are two separate networks (subnets). Moving a packet from one IP network to another is *routing*, which happens at the Network layer (Layer 3). A router reads the destination IP address, looks in its routing table, and sends the packet out of the correct interface. The PC sends such packets to its default gateway, which is the router.
 
@@ -4333,6 +5261,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Inter-VLAN or inter-subnet traffic needs a router or a Layer 3 switch.
    - A router splits broadcast domains; a switch does not.
 
+   </details>
+
 30. **Which command is used to configure telnet for remote access?** *[nipu bhai mcq 493]*  
    (a) enable  
    (b) login  
@@ -4340,7 +5270,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) interface fastEthernet 0/1
 
    answer: c — line vty 0 4  
-   explanation: **Correct answer: (c) line vty 0 4.** This command enters the configuration of the virtual terminal (VTY) lines, which are the lines Telnet and SSH sessions use for remote access to a Cisco device.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) line vty 0 4.** This command enters the configuration of the virtual terminal (VTY) lines, which are the lines Telnet and SSH sessions use for remote access to a Cisco device.
 
    A *VTY line* is a software "virtual" console line. Each remote Telnet or SSH user takes one VTY line. `0 4` selects lines 0 to 4, so five users can log in at the same time. A typical setup is:
 
@@ -4367,6 +5301,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    | `transport input ssh` | Allow only SSH on VTY lines |
    | Telnet port 23, SSH port 22 | Telnet sends data in plain text; SSH encrypts |
 
+   </details>
+
 31. **How to enable different ports to access a VLAN?** *[nipu bhai mcq 487]*  
    (a) switchport access vlan  
    (b) switchport mode access  
@@ -4374,7 +5310,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) switchport mode trunk
 
    answer: a — switchport access vlan  
-   explanation: **Correct answer: (a) switchport access vlan.** The interface command `switchport access vlan <id>` places a switch port into the given VLAN, so the device on that port becomes a member of that VLAN.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) switchport access vlan.** The interface command `switchport access vlan <id>` places a switch port into the given VLAN, so the device on that port becomes a member of that VLAN.
 
    A *VLAN* (Virtual LAN) splits one physical switch into several logical networks. An *access port* carries traffic for exactly one VLAN and connects to an end device such as a PC. A common sequence on a Cisco switch is:
 
@@ -4397,6 +5337,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Default VLAN = VLAN 1; native VLAN on a trunk is untagged (VLAN 1 by default).
    - `vlan 10` + `name SALES` creates and names a VLAN.
 
+   </details>
+
 ## LAN Technologies & Media Access (22)
 
 1. **Which one of the following is not a class of LAN** *[nipu bhai mcq 442]*  
@@ -4406,7 +5348,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Token ring
 
    answer: a — Broadband  
-   explanation: **Correct answer: (a) Broadband.** CSMA/CD, Token Bus and Token Ring are LAN access methods (ways stations share the medium); broadband is only a signalling technique, not a class of LAN.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Broadband.** CSMA/CD, Token Bus and Token Ring are LAN access methods (ways stations share the medium); broadband is only a signalling technique, not a class of LAN.
 
    LANs are usually classified by their *medium access control* (MAC) method — the rule that decides which station may transmit and when. The IEEE 802 committee defined three classic LAN classes:
    - **IEEE 802.3** — CSMA/CD (Ethernet): listen first, transmit, detect collisions.
@@ -4432,6 +5378,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
 
    - Baseband = one signal uses the full bandwidth; broadband = many signals on different frequencies.
 
+   </details>
+
 2. **Local area networks can transmit** *[nipu bhai mcq 454]*  
    (a) Faster than telecommunications over public telephone lines.  
    (b) Slower than telecommunications over public telephone lines.  
@@ -4439,7 +5387,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Both (a) and (c)
 
    answer: d — Both (a) and (c)  
-   explanation: **Correct answer: (d) Both (a) and (c).** A LAN sends data much faster than a modem link over the public telephone line, and it commonly uses twisted-pair or coaxial cable.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Both (a) and (c).** A LAN sends data much faster than a modem link over the public telephone line, and it commonly uses twisted-pair or coaxial cable.
 
    A *Local Area Network* (LAN) covers a small area such as one building, and the organisation owns the cables. Because the distances are short and the cable is dedicated, a LAN runs at high speed — classic Ethernet at 10 Mbps, Fast Ethernet at 100 Mbps, and Gigabit Ethernet at 1 Gbps. A dial-up modem on a public telephone line was limited to about 56 kbps, which is far slower. Typical LAN media are *twisted-pair* cable (UTP/STP, e.g. Cat5e/Cat6) and *coaxial* cable (used by old 10Base2 and 10Base5 Ethernet). Fibre optic is also used for the backbone.
 
@@ -4458,6 +5410,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
 
    - Ethernet names: 10Base-T (twisted pair), 10Base2 (thin coax, 185 m), 10Base5 (thick coax, 500 m), 10Base-F (fibre).
 
+   </details>
+
 3. **FDDI is** *[nipu bhai mcq 454]*  
    (a) Ring network  
    (b) Star network  
@@ -4465,7 +5419,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Bus based network
 
    answer: a — Ring network  
-   explanation: **Correct answer: (a) Ring network.** FDDI (Fiber Distributed Data Interface) is a 100 Mbps fibre-optic LAN built as two counter-rotating token rings.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Ring network.** FDDI (Fiber Distributed Data Interface) is a 100 Mbps fibre-optic LAN built as two counter-rotating token rings.
 
    FDDI is an ANSI/ISO standard based on the token-ring idea. It uses two rings of optical fibre. The *primary ring* carries data. The *secondary ring* carries data in the opposite direction and is a backup. If a cable breaks, the stations on both sides of the break join the two rings into one loop, so the network keeps working. Access to the ring is by *token passing* — only the station that holds the token may send. Each ring runs at 100 Mbps and the network can span up to about 100 km (200 km for a single ring).
 
@@ -4481,6 +5439,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - FDDI's MTU (largest frame data) is 4352 bytes.
    - Token Ring = IEEE 802.5 (4/16 Mbps); FDDI = ANSI X3T9.5.
 
+   </details>
+
 4. **What is the default maximum packet size for 16 MB Token Ring Network?** *[nipu bhai mcq 455]*  
    (a) 576 bytes  
    (b) 1101 bytes  
@@ -4488,7 +5448,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) 4352 bytes
 
    answer: d — 4352 bytes  
-   explanation: **Correct answer: (d) 4352 bytes.** Among the given options, 4352 bytes is the only realistic maximum packet size for a 16 Mbps Token Ring; the other three values are far too small for that network.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 4352 bytes.** Among the given options, 4352 bytes is the only realistic maximum packet size for a 16 Mbps Token Ring; the other three values are far too small for that network.
 
    The *maximum packet size* (often called the *MTU*, Maximum Transmission Unit) is the largest block of data one frame can carry on a network. Token Ring allows much larger frames than Ethernet, because only the token holder sends and there are no collisions to limit frame length. A 4 Mbps ring allows frames of about 4.5 KB, and a 16 Mbps ring allows even larger ones. The quiz books list 4352 bytes as the default maximum for 16 Mbps Token Ring.
 
@@ -4510,6 +5474,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    | X.25 / minimum IP datagram | 576 |
    | ARCnet (standard packet) | 508 |
 
+   </details>
+
 5. **PURE ALOHA** *[nipu bhai mcq 456]*  
    (a) Does not require global time synchronization  
    (b) Does require global time synchronization  
@@ -4517,7 +5483,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) None of these
 
    answer: a — Does not require global time synchronization  
-   explanation: **Correct answer: (a) Does not require global time synchronization.** In pure ALOHA a station sends a frame the moment it has one, so there are no shared time slots and no clock agreement is needed.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Does not require global time synchronization.** In pure ALOHA a station sends a frame the moment it has one, so there are no shared time slots and no clock agreement is needed.
 
    *ALOHA* is the oldest random-access protocol, used in the 1970s radio network of the University of Hawaii. In **pure ALOHA** a station transmits whenever it has data. If two frames overlap, even partly, both are destroyed. The sender learns about the loss when no acknowledgement arrives, waits a *random* back-off time, and sends again. The wait must be random; if both stations waited the same time they would collide again and again. Because transmissions can start at any instant, the *vulnerable time* (the window in which another frame can destroy yours) is two frame times, 2 × Tfr.
 
@@ -4535,6 +5505,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    | Throughput S | G·e^(−2G) | G·e^(−G) |
    | Max throughput | 18.4% at G = 0.5 | 36.8% at G = 1 |
 
+   </details>
+
 6. **Slotted ALOHA** *[nipu bhai mcq 456]*  
    (a) Divide time into discrete intervals  
    (b) Require global time synchronization  
@@ -4542,7 +5514,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) None of these
 
    answer: c — Both (a) and (b)  
-   explanation: **Correct answer: (c) Both (a) and (b).** Slotted ALOHA divides time into fixed slots of one frame time each, and every station must be synchronised to the same slot boundaries, so both statements are true.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Both (a) and (b).** Slotted ALOHA divides time into fixed slots of one frame time each, and every station must be synchronised to the same slot boundaries, so both statements are true.
 
    Slotted ALOHA was proposed to improve pure ALOHA. Time is cut into equal *slots*, each exactly as long as one frame takes to send. A station may start sending only at the beginning of a slot. If it gets data in the middle of a slot, it waits for the next one. For this to work, all stations must agree on where each slot starts. This needs *global time synchronization* — for example, a special station sends a short timing signal ("pip") at the start of each slot. Because frames can now only collide if they choose the same slot, the vulnerable time halves from 2 × Tfr to Tfr, and the maximum throughput doubles.
 
@@ -4560,6 +5536,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Vulnerable time: pure = 2 × Tfr, slotted = Tfr.
    - Pure ALOHA needs no synchronisation; slotted ALOHA does.
 
+   </details>
+
 7. **CSMA/CD** *[nipu bhai mcq 456]*  
    (a) Is an important protocol  
    (b) Is IEEE 802.3 (ethernet)  
@@ -4567,7 +5545,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) None of these
 
    answer: c — Both (a) and (b)  
-   explanation: **Correct answer: (c) Both (a) and (b).** CSMA/CD is an important medium access protocol, and it is the access method defined in IEEE 802.3, the classic Ethernet standard.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Both (a) and (b).** CSMA/CD is an important medium access protocol, and it is the access method defined in IEEE 802.3, the classic Ethernet standard.
 
    *CSMA/CD* stands for **Carrier Sense Multiple Access with Collision Detection**:
    - *Carrier sense* — a station listens to the cable before sending.
@@ -4590,6 +5572,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Collision detection needs Tx ≥ 2 × Tp (transmission time at least twice the propagation delay).
    - Minimum Ethernet frame = 64 bytes; back-off gives up after 16 attempts.
 
+   </details>
+
 8. **In the carrier sense network if the prevailing condition is a 'channel busy, then if the technique used is** *[nipu bhai mcq 456]*  
    (a) Non-persistent then it results in randomized wait and sense.  
    (b) 1-persistent then the channel is continually sensed.  
@@ -4597,7 +5581,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Both (a) and (b)
 
    answer: d — Both (a) and (b)  
-   explanation: **Correct answer: (d) Both (a) and (b).** When the channel is busy, a non-persistent station waits a random time and senses again, and a 1-persistent station keeps sensing the channel continuously; the p-persistent statement is wrong.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Both (a) and (b).** When the channel is busy, a non-persistent station waits a random time and senses again, and a 1-persistent station keeps sensing the channel continuously; the p-persistent statement is wrong.
 
    *CSMA* stations always listen before sending. The three *persistence methods* differ in what a station does when it finds the channel **busy**:
    - **1-persistent** — keep sensing non-stop; send at once (with probability 1) as soon as the channel becomes idle. Simple, but many waiting stations start together and collide. Used by Ethernet.
@@ -4615,6 +5603,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    | Non-persistent | Wait random time, re-sense | Send immediately | Lowest | Highest |
    | p-persistent | Sense continuously | Send with prob. p | Medium | Medium |
 
+   </details>
+
 9. **In some types of networks, a special packet called the token is used to guarantee access to the network media which of the following network can't use this method?** *[nipu bhai mcq 458]*  
    (a) ARCnet  
    (b) FDDI  
@@ -4622,7 +5612,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Token Ring
 
    answer: c — ATM  
-   explanation: **Correct answer: (c) ATM.** ARCnet, FDDI and Token Ring all control access with a token, but ATM is a cell-switching technology that uses no token at all.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) ATM.** ARCnet, FDDI and Token Ring all control access with a token, but ATM is a cell-switching technology that uses no token at all.
 
    *Token passing* means a special control frame, the *token*, moves from station to station. Only the station holding the token may transmit, so collisions never happen.
    - **ARCnet** (Attached Resource Computer network, 2.5 Mbps) passes the token among stations in order of their addresses.
@@ -4639,6 +5633,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Token Bus = IEEE 802.4; Token Ring = IEEE 802.5.
    - Token-passing networks are collision-free and give a guaranteed maximum waiting time.
 
+   </details>
+
 10. **In the Ethernet network, what method is used to access the media?** *[nipu bhai mcq 458]*  
    (a) Demand priority  
    (b) CSMA/CD  
@@ -4646,7 +5642,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) CSMA/CA
 
    answer: b — CSMA/CD  
-   explanation: **Correct answer: (b) CSMA/CD.** Classic (shared, half-duplex) Ethernet uses CSMA/CD — Carrier Sense Multiple Access with Collision Detection — to decide who may use the cable.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) CSMA/CD.** Classic (shared, half-duplex) Ethernet uses CSMA/CD — Carrier Sense Multiple Access with Collision Detection — to decide who may use the cable.
 
    In CSMA/CD a station first listens to the medium (*carrier sense*). If it is idle, it starts sending. While sending, it keeps listening; if a *collision* is detected, it stops, sends a jam signal, and waits a random back-off time before trying again. This method is defined in IEEE 802.3, the Ethernet standard. Modern full-duplex switched Ethernet has no collisions, so CSMA/CD is not active there, but it remains the access method named for Ethernet.
 
@@ -4664,6 +5664,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    | 100VG-AnyLAN (802.12) | Demand priority |
    | Bluetooth piconet | Polling by master |
 
+   </details>
+
 11. **Consider's be the average number of new frames generated per frame time. If s > 1, then (nearly)** *[nipu bhai mcq 458]*  
    (a) Frame not at all collide  
    (b) Every frame will suffer collision  
@@ -4671,7 +5673,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) No change in throughput
 
    answer: b — Every frame will suffer collision  
-   explanation: **Correct answer: (b) Every frame will suffer collision.** If on average more than one new frame is generated per frame time, the stations are offering more traffic than the channel can carry, so nearly every frame collides.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Every frame will suffer collision.** If on average more than one new frame is generated per frame time, the stations are offering more traffic than the channel can carry, so nearly every frame collides.
 
    In ALOHA analysis, *frame time* is the time needed to send one standard frame. Let S be the average number of new frames created per frame time. The channel can successfully carry at most one frame per frame time. So:
    - If 0 < S < 1, the channel can, in principle, keep up, though some collisions still happen.
@@ -4689,6 +5695,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Pure ALOHA: S = G·e^(−2G), best at G = 0.5 → 18.4%.
    - Slotted ALOHA: S = G·e^(−G), best at G = 1 → 36.8%.
 
+   </details>
+
 12. **A 2 Km long broadcast LAN has 10^7 bps bandwidth and uses CSMA/CD. The signal travels along the wire at 2 × 10^8 m/s. What is the minimum packet size that can be used on this network?** *[nipu bhai mcq 459]*  
    (a) 50 bytes  
    (b) 100 bytes  
@@ -4696,7 +5704,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) None of these
 
    answer: d — None of these  
-   explanation: **Correct answer: (d) None of these.** The minimum frame size is 200 bits, which is 25 bytes — not 50, 100 or 200 bytes. (This is GATE CS 2003; the official answer is (d).)
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) None of these.** The minimum frame size is 200 bits, which is 25 bytes — not 50, 100 or 200 bytes. (This is GATE CS 2003; the official answer is (d).)
 
    In CSMA/CD a sender must still be transmitting when news of a collision comes back from the far end of the cable. The worst case is a round trip, so the *transmission time* must be at least twice the *propagation delay*:
 
@@ -4722,6 +5734,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Standard Ethernet: 10 Mbps, slot time 51.2 µs → minimum frame 512 bits = 64 bytes.
    - Efficiency of CSMA/CD = 1 / (1 + 6.44a), where a = Tp / Tx.
 
+   </details>
+
 13. **A and B are the only two stations on an Ethernet. Each has a steady queue of frames to send. Both A and B attempt to transmit a frame, collide, and A wins the first back off race. At the end of this successful transmission by A, both A and B at tempt to transmit and collide. The probability that A wins the second back off race is—** *[nipu bhai mcq 459]*  
    (a) 0.5  
    (b) 0.625  
@@ -4729,7 +5743,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) 1.0
 
    answer: b — 0.625  
-   explanation: **Correct answer: (b) 0.625.** In the second race A is on its 1st collision (picks K from {0, 1}) while B is on its 2nd collision (picks K from {0, 1, 2, 3}), so A wins in 5 of the 8 equally likely cases: 5/8 = 0.625. (GATE CS 2004.)
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 0.625.** In the second race A is on its 1st collision (picks K from {0, 1}) while B is on its 2nd collision (picks K from {0, 1, 2, 3}), so A wins in 5 of the 8 equally likely cases: 5/8 = 0.625. (GATE CS 2004.)
 
    Ethernet uses *binary exponential back-off*. After the n-th collision of the same frame, a station picks a random number K from 0 to 2ⁿ − 1 and waits K slot times. The station with the smaller K sends first and "wins"; equal K values collide again.
 
@@ -4756,6 +5774,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - The winner gets an advantage in later races — this is the *capture effect*.
    - K range stops growing after 10 collisions (max 1023); the frame is dropped after 16 attempts.
 
+   </details>
+
 14. **Which of the following statements is TRUE about CSMA/CD** *[nipu bhai mcq 460]*  
    (a) IEEE 802.11 wireless LAN runs CSMA/CD protocol  
    (b) Ethernet is not based on CSMA/CD protocol  
@@ -4763,7 +5783,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) There is no contention in a CSMA/CD network
 
    answer: c — CSMA/CD is not suitable for a high propagation delay network like satellite network  
-   explanation: **Correct answer: (c) CSMA/CD is not suitable for a high propagation delay network like satellite network.** With a very long propagation delay, collisions are detected too late and frames would have to be enormous, so efficiency becomes very poor.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) CSMA/CD is not suitable for a high propagation delay network like satellite network.** With a very long propagation delay, collisions are detected too late and frames would have to be enormous, so efficiency becomes very poor.
 
    CSMA/CD only works if a sender is still transmitting when a collision signal returns, i.e. Tx ≥ 2Tp. In a satellite link the one-way delay is about 270 ms. To satisfy the rule, every frame would have to be huge, and the channel would sit wasted during long collision periods. The efficiency formula, 1 / (1 + 6.44a) with a = Tp / Tx, shows that efficiency falls sharply as Tp grows. Also, a ground station often cannot hear the other stations directly, so it cannot sense the carrier or detect collisions at all.
 
@@ -4778,6 +5802,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Satellite and long links use reservation or TDMA/FDMA schemes instead.
    - CSMA/CD condition: Tx ≥ 2Tp, i.e. L ≥ 2 × Tp × B.
 
+   </details>
+
 15. **Which of the following is not a field in the Ethernet message packet?** *[nipu bhai mcq 465]*  
    (a) Type  
    (b) Data  
@@ -4785,7 +5811,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Address
 
    answer: c — Pin-code  
-   explanation: **Correct answer: (c) Pin-code.** An Ethernet frame has address, type/length, data and CRC fields; there is no "pin-code" field.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Pin-code.** An Ethernet frame has address, type/length, data and CRC fields; there is no "pin-code" field.
 
    An *Ethernet frame* is the unit of data sent on an Ethernet LAN at the Data Link layer. Its fields carry everything a receiver needs: who it is for, who sent it, what kind of data is inside, the data itself, and a check value to detect errors. A pin-code (a postal code or a security PIN) has nothing to do with this.
 
@@ -4803,6 +5833,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Minimum frame 64 bytes (data padded to 46); maximum 1518 bytes (MTU 1500).
    - MAC address = 48 bits; broadcast address = FF:FF:FF:FF:FF:FF.
 
+   </details>
+
 16. **Contention is** *[nipu bhai mcq 469]*  
    (a) One or more conductors that serve as a common connection for a related group of devices.  
    (b) A continuous frequency capable of being modulated or impressed with a second signal.  
@@ -4810,7 +5842,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) A collection of interconnected functional units that provides a data communications service among stations attached to the network.
 
    answer: c — The condition when two or more stations attempt to use the same channel at the same time.  
-   explanation: **Correct answer: (c) The condition when two or more stations attempt to use the same channel at the same time.** Contention means competition among stations for one shared medium.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) The condition when two or more stations attempt to use the same channel at the same time.** Contention means competition among stations for one shared medium.
 
    When many stations share one channel and none of them is in charge, each station decides for itself when to send. If two or more want to send at the same moment, they are *contending* for the channel. Contention can lead to *collisions*, where signals overlap and are destroyed. Protocols that allow this free competition — ALOHA, CSMA, CSMA/CD, CSMA/CA — are called *contention-based* or *random access* protocols.
 
@@ -4826,6 +5862,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    | Controlled access | Token passing, polling, reservation | No |
    | Channelization | FDMA, TDMA, CDMA | No |
 
+   </details>
+
 17. **Which of the following has the smallest default maximum Physical Receive Packet size?** *[nipu bhai mcq 470]*  
    (a) ARCnet  
    (b) Ethernet  
@@ -4833,7 +5871,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Token Ring [16 Mbps]
 
    answer: a — ARCnet  
-   explanation: **Correct answer: (a) ARCnet.** Standard ARCnet can carry packets of at most 508 bytes, which is smaller than Ethernet (1500 bytes) and both Token Ring speeds.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) ARCnet.** Standard ARCnet can carry packets of at most 508 bytes, which is smaller than Ethernet (1500 bytes) and both Token Ring speeds.
 
    The *maximum packet size* (MTU) is the largest block of data a single frame can carry on a given network. *ARCnet* (Attached Resource Computer network) is an old token-passing LAN that runs at 2.5 Mbps. Its hardware buffers are small, so a standard ARCnet packet holds up to 508 bytes of data. That is even below the 576-byte minimum that every IP host must accept, so IP over ARCnet (RFC 1201) needs a special fragmentation layer to send bigger datagrams. All the other choices allow larger frames:
    - Ethernet: 1500 bytes of data per frame.
@@ -4857,6 +5899,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
 
    - ARCnet: 2.5 Mbps, token passing, invented by Datapoint in 1977.
 
+   </details>
+
 18. **Which of the following statement is/are false about CSMA/CD protocol.** *[nipu bhai mcq 478]*  
    (a) To detect collision in CSMD/CD transmission time should be greater than or equal to twice of propagation delay (Tx>2Tp).  
    (b) Ethernet is not based on CSMA/CD.  
@@ -4864,7 +5908,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) There is contention in CSMA/CD Network.
 
    answer: b, c — Ethernet is not based on CSMA/CD.; There is no contention in CSMA/CD Network.  
-   explanation: **Correct answer: (b) and (c) are the false statements.** Ethernet *is* based on CSMA/CD, and a CSMA/CD network *does* have contention; statements (a) and (d) are true.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) and (c) are the false statements.** Ethernet *is* based on CSMA/CD, and a CSMA/CD network *does* have contention; statements (a) and (d) are true.
 
    *CSMA/CD* lets many stations share one cable. Each station listens, sends when the channel is idle, and watches for collisions while sending. Because no one controls the order, stations compete for the medium — this competition is called *contention*. That is why CSMA/CD is classed as a *contention* (random access) protocol. Classic Ethernet, defined in IEEE 802.3, uses exactly this method.
 
@@ -4882,6 +5930,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - On a collision: stop, send a 48-bit jam signal, back off with binary exponential back-off, give up after 16 tries.
    - Wi-Fi uses CSMA/CA, not CSMA/CD.
 
+   </details>
+
 19. **Which of the following are Gigabit Ethernets?** *[nipu bhai mcq 488]*  
    (a) 1000 BASE-LX  
    (b) 1000 BASE-CX  
@@ -4889,7 +5939,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) All of the mentioned
 
    answer: d — All of the mentioned  
-   explanation: **Correct answer: (d) All of the mentioned.** 1000BASE-LX, 1000BASE-CX and 1000BASE-SX are all Gigabit Ethernet physical layers defined in IEEE 802.3z; they run at 1000 Mbps (1 Gbps).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of the mentioned.** 1000BASE-LX, 1000BASE-CX and 1000BASE-SX are all Gigabit Ethernet physical layers defined in IEEE 802.3z; they run at 1000 Mbps (1 Gbps).
 
    The name of an Ethernet standard tells you its features. **1000** = 1000 Mbps speed, **BASE** = baseband signalling, and the suffix tells you the medium. *Gigabit Ethernet* (GbE) carries Ethernet frames at 1 Gbps and keeps the same frame format as older Ethernet. IEEE 802.3z (1998) defined the 1000BASE-X family:
    - **1000BASE-SX** — S = *short* wavelength (850 nm) laser over multimode fibre, up to about 550 m.
@@ -4909,6 +5963,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
 
    - 10BASE-T = Ethernet (10 Mbps); 100BASE-TX = Fast Ethernet; 10GBASE = 10 Gigabit Ethernet (802.3ae).
 
+   </details>
+
 20. **Consider the following network:** *[nipu bhai mcq 758]*  
    ```
    PC1
@@ -4926,7 +5982,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Switch creates separate collision domains
 
    answer: b — PC1 and PC3 detect collision and use binary exponential back off  
-   explanation: **Correct answer: (b) PC1 and PC3 detect collision and use binary exponential back off.** A hub has no intelligence, so the sending PCs themselves notice the collision and each waits a random back-off time before retrying.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) PC1 and PC3 detect collision and use binary exponential back off.** A hub has no intelligence, so the sending PCs themselves notice the collision and each waits a random back-off time before retrying.
 
    A *hub* is a Physical layer (Layer 1) device. It takes the bits that arrive on one port and repeats them out of all other ports. All four PCs therefore share one *collision domain*. When PC1 and PC3 transmit together, their signals overlap on the shared segment. Both are running *CSMA/CD*: while sending they also listen, so each one sees that the signal on the wire is not what it sent. Each then:
    - stops sending and sends a short *jam signal* so all stations know,
@@ -4944,6 +6004,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Back-off: after the 1st collision K ∈ {0,1}, after the 2nd K ∈ {0..3}; capped at 1023 after 10 collisions; frame dropped after 16 tries.
    - Slot time in 10 Mbps Ethernet = 51.2 µs (512 bit times).
 
+   </details>
+
 21. **A token-ring network has 20 stations. Only the station holding the token is allowed to transmit.** *[nipu bhai mcq 759]*  
    Which statement is TRUE? [nipu bhai mcq 759]
 
@@ -4953,7 +6015,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) CSMA/CD is required
 
    answer: c — Access is controlled by possession of the token  
-   explanation: **Correct answer: (c) Access is controlled by possession of the token.** In a token ring, a station may transmit only while it holds the token, so the token decides who uses the ring.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Access is controlled by possession of the token.** In a token ring, a station may transmit only while it holds the token, so the token decides who uses the ring.
 
    *Token Ring* (IEEE 802.5) connects stations in a logical ring. A small special frame called the *token* travels from one station to the next. A station that has data waits for the free token, grabs it, and sends its frame. The frame goes around the ring; the destination copies it, and the sender removes it when it returns. The sender then releases a new free token to the next station. Since only one station holds the token at a time, only one station sends at a time. There are no collisions, and every station gets a turn within a known maximum time.
 
@@ -4969,6 +6035,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - A *monitor station* watches for a lost token and creates a new one.
    - Token passing = controlled access, collision-free, fair, but adds waiting time for the token.
 
+   </details>
+
 22. **A pure ALOHA Network transmits 200 bit frames using a shared channel with 200 Kbps bandwidth. If the system (all stations put together) produces 500 frames per second, then the throughput of the system is ______.** *[nipu bhai mcq 752]*  
    (a) 0.384  
    (b) 0.184  
@@ -4976,7 +6044,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) 0.586
 
    answer: b — 0.184  
-   explanation: **Correct answer: (b) 0.184.** The frame time is 1 ms, so 500 frames per second gives an offered load G = 0.5, and pure ALOHA throughput S = G·e^(−2G) = 0.5 × e^(−1) ≈ 0.184.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 0.184.** The frame time is 1 ms, so 500 frames per second gives an offered load G = 0.5, and pure ALOHA throughput S = G·e^(−2G) = 0.5 × e^(−1) ≈ 0.184.
 
    In pure ALOHA, *G* is the average number of frames offered per frame time, and *S* (throughput) is the fraction of frame times that carry a successful frame. A frame succeeds only if no other frame starts within one frame time before or after it, so the vulnerable time is 2 frame times.
 
@@ -5003,6 +6075,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
 
    - Common variants: 1000 frames/s → G = 1 → S = e^(−2) ≈ 0.135; 250 frames/s → G = 0.25 → S ≈ 0.152.
 
+   </details>
+
 ## Subnetting & IP Addressing (19)
 
 1. **The default subnet mask of a Class C network is** *[nipu bhai mcq clouditorg exam]*  
@@ -5012,7 +6086,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) 255.255.255.128
 
    answer: c — 255.255.255.0  
-   explanation: **Correct answer: (c) 255.255.255.0.** A Class C address uses the first 24 bits for the network, so its default mask is /24, which is 255.255.255.0.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 255.255.255.0.** A Class C address uses the first 24 bits for the network, so its default mask is /24, which is 255.255.255.0.
 
    A *subnet mask* marks which bits of an IP address belong to the network part (1s) and which belong to the host part (0s). In *classful addressing* the first bits of the address fix its class, and each class has a default mask. Class C addresses start with bits 110, so the first octet is 192–223. The first three octets (24 bits) are the network ID and the last octet (8 bits) is the host ID. That gives 2⁸ − 2 = 254 usable hosts per Class C network.
 
@@ -5035,6 +6113,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
 
    - 127.x.x.x is reserved for loopback.
 
+   </details>
+
 2. **The subnet mask for /26 is** *[nipu bhai mcq clouditorg exam]*  
    (a) 255.255.255.128  
    (b) 255.255.255.192  
@@ -5042,7 +6122,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) 255.255.255.240
 
    answer: b — 255.255.255.192  
-   explanation: **Correct answer: (b) 255.255.255.192.** A /26 mask has 26 ones: 24 ones fill the first three octets, and the last 2 ones sit at the left of the fourth octet, giving `11000000` = 192.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 255.255.255.192.** A /26 mask has 26 ones: 24 ones fill the first three octets, and the last 2 ones sit at the left of the fourth octet, giving `11000000` = 192.
 
    A *subnet mask* is a 32-bit pattern. The 1-bits mark the network part of an IP address and the 0-bits mark the host part. The number after the slash (CIDR notation) simply counts the 1-bits.
 
@@ -5072,6 +6156,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Quick trick: block size = 256 − last mask octet (256 − 192 = 64).
    - Usable hosts = $2^{h} - 2$, where *h* = 32 − prefix.
 
+   </details>
+
 3. **Usable host addresses in a /24 network are** *[nipu bhai mcq clouditorg exam]*  
    (a) 254  
    (b) 256  
@@ -5079,7 +6165,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) 253
 
    answer: a — 254  
-   explanation: **Correct answer: (a) 254.** A /24 network leaves 8 host bits, which give $2^8 = 256$ addresses; two of them are reserved, so 254 can be given to hosts.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 254.** A /24 network leaves 8 host bits, which give $2^8 = 256$ addresses; two of them are reserved, so 254 can be given to hosts.
 
    In every subnet, two addresses cannot be assigned to a device:
    - the **network address** – all host bits are 0 (it names the network itself);
@@ -5097,6 +6187,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - /24 → 254, /25 → 126, /26 → 62, /27 → 30, /28 → 14, /29 → 6, /30 → 2.
    - /31 is a special case used on point-to-point links (2 addresses, no broadcast).
 
+   </details>
+
 4. **Usable host addresses in a /27 network are** *[nipu bhai mcq clouditorg exam]*  
    (a) 32  
    (b) 62  
@@ -5104,7 +6196,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) 30
 
    answer: d — 30  
-   explanation: **Correct answer: (d) 30.** A /27 leaves 5 host bits: $2^5 = 32$ addresses, minus the network and broadcast addresses, gives 30 usable hosts.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 30.** A /27 leaves 5 host bits: $2^5 = 32$ addresses, minus the network and broadcast addresses, gives 30 usable hosts.
 
    The prefix /27 means 27 bits belong to the network. The rest, 32 − 27 = 5 bits, form the host part. Five bits can make 32 different patterns. The all-zeros pattern is the network address and the all-ones pattern is the broadcast address, so neither can be given to a computer. That leaves 30.
 
@@ -5120,6 +6216,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Number of subnets made by borrowing *s* bits = $2^{s}$ (a Class C split into /27 gives $2^3 = 8$ subnets).
    - /27 → mask .224, block 32, 30 hosts.
 
+   </details>
+
 5. **You have an IP address of 172.16.13.5 with a 255.255.255.128 subnet mask. What is your class of address, subnet address, and broadcast address?** *[nipu bhai mcq clouditorg exam]*  
    (a) Class A, Subnet 172.16.13.0, Broadcast address 172.16.13.127  
    (b) Class B, Subnet 172.16.13.0, Broadcast address 172.16.13.127  
@@ -5127,7 +6225,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Class B, Subnet 172.16.0.0, Broadcast address 172.16.255.255
 
    answer: b — Class B, Subnet 172.16.13.0, Broadcast address 172.16.13.127  
-   explanation: **Correct answer: (b) Class B, Subnet 172.16.13.0, Broadcast address 172.16.13.127.** The first octet 172 falls in 128–191, so it is Class B; the mask .128 makes blocks of 128 in the last octet, and 5 falls in the block 0–127.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Class B, Subnet 172.16.13.0, Broadcast address 172.16.13.127.** The first octet 172 falls in 128–191, so it is Class B; the mask .128 makes blocks of 128 in the last octet, and 5 falls in the block 0–127.
 
    Step 1: Find the class. The first octet is 172. Class B covers 128–191, so the address is Class B.
 
@@ -5146,6 +6248,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - 172.16.0.0 – 172.31.255.255 is the private range inside Class B.
    - Usable range here: 172.16.13.1 – 172.16.13.126 (126 hosts).
 
+   </details>
+
 6. **Default network mask for CLASS B is?** *[nipu bhai mcq clouditorg exam]*  
    (a) 255.0.0.0  
    (b) 255.255.0.0  
@@ -5153,7 +6257,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) 255.255.255.255
 
    answer: b — 255.255.0.0  
-   explanation: **Correct answer: (b) 255.255.0.0.** In classful addressing a Class B address uses the first 16 bits for the network and the last 16 bits for hosts, so its default mask is /16 = 255.255.0.0.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 255.255.0.0.** In classful addressing a Class B address uses the first 16 bits for the network and the last 16 bits for hosts, so its default mask is /16 = 255.255.0.0.
 
    A *default mask* is the mask an address class uses when no subnetting is done. Class B was designed for medium-size networks: 16 network bits (the first two bits are fixed as `10`) and 16 host bits, giving $2^{16} - 2 = 65{,}534$ usable hosts per network.
 
@@ -5172,6 +6280,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    | D | 224–239 | 1110 | none (multicast) | – |
    | E | 240–255 | 1111 | none (experimental) | – |
 
+   </details>
+
 7. **The first octet of a Class A IP address ranges from:** *[nipu bhai mcq clouditorg exam]*  
    (a) 192 to 223  
    (b) 128 to 191  
@@ -5179,7 +6289,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) 224 to 239
 
    answer: c — 1 to 126  
-   explanation: **Correct answer: (c) 1 to 126.** A Class A address starts with the bit `0`, so its first octet can be 0–127; 0 and 127 are reserved, leaving 1–126 for real networks.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 1 to 126.** A Class A address starts with the bit `0`, so its first octet can be 0–127; 0 and 127 are reserved, leaving 1–126 for real networks.
 
    In *classful addressing* (the old IPv4 scheme), the first few bits of an address decide its class. For Class A the first bit is `0`, so the first octet ranges from `00000000` (0) to `01111111` (127). Two values are kept aside:
    - **0** means "this network" and is not used for hosts.
@@ -5200,6 +6314,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Class E: 240–255, reserved for experiments.
    - Private Class A block: 10.0.0.0/8.
 
+   </details>
+
 8. **What is the broadcast address of 192.168.5.70/26?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) 192.168.5.126  
    (b) 192.168.5.127  
@@ -5207,7 +6323,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) 192.168.5.255
 
    answer: b — 192.168.5.127  
-   explanation: **Correct answer: (b) 192.168.5.127.** A /26 splits the last octet into blocks of 64; .70 lies in the block 64–127, so the broadcast address is the last one, 192.168.5.127.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 192.168.5.127.** A /26 splits the last octet into blocks of 64; .70 lies in the block 64–127, so the broadcast address is the last one, 192.168.5.127.
 
    Step 1: /26 → mask 255.255.255.192. Block size = 256 − 192 = 64.
 
@@ -5230,6 +6350,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - First usable host = network + 1; last usable host = broadcast − 1.
    - 255.255.255.255 is the *limited broadcast* (never forwarded by routers).
 
+   </details>
+
 9. **How many usable host addresses are there in a /28 network?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) 15  
    (b) 30  
@@ -5237,7 +6359,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) 14
 
    answer: d — 14  
-   explanation: **Correct answer: (d) 14.** A /28 leaves 4 host bits: $2^4 = 16$ addresses, minus the network and broadcast addresses, gives 14.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 14.** A /28 leaves 4 host bits: $2^4 = 16$ addresses, minus the network and broadcast addresses, gives 14.
 
    Host bits = 32 − 28 = 4. Four bits make 16 patterns (0000 to 1111). The pattern 0000 is the network address and 1111 is the broadcast address, so 16 − 2 = 14 addresses can be given to devices. The mask for /28 is 255.255.255.240, and each block holds 16 addresses (.0–.15, .16–.31, …).
 
@@ -5251,6 +6377,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - /29 → mask .248, block 8, 6 hosts.
    - /30 → mask .252, block 4, 2 hosts (common on router-to-router links).
 
+   </details>
+
 10. **What is the broadcast address of 172.20.130.45/21?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
    (a) 172.20.131.255  
    (b) 172.20.130.255  
@@ -5258,7 +6386,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) 172.20.135.255
 
    answer: d — 172.20.135.255  
-   explanation: **Correct answer: (d) 172.20.135.255.** A /21 mask makes blocks of 8 in the third octet; 130 lies in 128–135, so the broadcast is 172.20.135.255.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 172.20.135.255.** A /21 mask makes blocks of 8 in the third octet; 130 lies in 128–135, so the broadcast is 172.20.135.255.
 
    Step 1: /21 = 8 + 8 + 5 bits. The interesting octet is the third one, where 5 bits belong to the network. Mask = 255.255.248.0 (`11111000` = 248).
 
@@ -5278,6 +6410,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - /21 holds $2^{11} - 2 = 2046$ usable hosts.
    - /20 → 255.255.240.0, /21 → 255.255.248.0, /22 → 255.255.252.0, /23 → 255.255.254.0.
 
+   </details>
+
 11. **The number of usable host addresses in a /22 network is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
    (a) 1024  
    (b) 1022  
@@ -5285,7 +6419,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) 510
 
    answer: b — 1022  
-   explanation: **Correct answer: (b) 1022.** A /22 leaves 10 host bits: $2^{10} = 1024$ addresses, minus 2 reserved ones, gives 1022 usable hosts.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 1022.** A /22 leaves 10 host bits: $2^{10} = 1024$ addresses, minus 2 reserved ones, gives 1022 usable hosts.
 
    Host bits = 32 − 22 = 10. Ten bits make 1024 patterns. The all-zeros host part is the network address and the all-ones host part is the broadcast address, so 1024 − 2 = 1022. A /22 covers four /24 blocks (for example 10.0.0.0 to 10.0.3.255), and its mask is 255.255.252.0.
 
@@ -5304,6 +6442,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    | /23 | 255.255.254.0 | 510 |
    | /24 | 255.255.255.0 | 254 |
 
+   </details>
+
 12. **What is the network address of 10.5.77.200/18?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
    (a) 10.5.0.0  
    (b) 10.5.64.0  
@@ -5311,7 +6451,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) 10.5.128.0
 
    answer: b — 10.5.64.0  
-   explanation: **Correct answer: (b) 10.5.64.0.** A /18 mask is 255.255.192.0, which makes blocks of 64 in the third octet; 77 lies in 64–127, so the network address is 10.5.64.0.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 10.5.64.0.** A /18 mask is 255.255.192.0, which makes blocks of 64 in the third octet; 77 lies in 64–127, so the network address is 10.5.64.0.
 
    Step 1: /18 = 8 + 8 + 2 bits. In the third octet only 2 bits are network bits: `11000000` = 192. Mask = 255.255.192.0.
 
@@ -5331,6 +6475,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - /18 holds $2^{14} - 2 = 16{,}382$ usable hosts.
    - 10.0.0.0/8 is a private range, so this is a private address.
 
+   </details>
+
 13. **The maximum number of usable hosts in a Class B network (no subnetting) is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
    (a) 65534  
    (b) 16382  
@@ -5338,7 +6484,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) 65536
 
    answer: a — 65534  
-   explanation: **Correct answer: (a) 65534.** A Class B network has 16 host bits: $2^{16} = 65{,}536$ addresses, minus the network and broadcast addresses, gives 65,534 usable hosts.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 65534.** A Class B network has 16 host bits: $2^{16} = 65{,}536$ addresses, minus the network and broadcast addresses, gives 65,534 usable hosts.
 
    Class B uses the default mask 255.255.0.0 (/16). The first two octets name the network and the last two octets (16 bits) name the host. Without subnetting, one Class B network such as 150.10.0.0 runs from 150.10.0.0 (network) to 150.10.255.255 (broadcast), and every address in between can be a host.
 
@@ -5352,6 +6502,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Class B: $2^{16} - 2 = 65{,}534$ hosts per network; $2^{14} = 16{,}384$ networks.
    - Class C: $2^{8} - 2 = 254$ hosts per network; $2^{21} = 2{,}097{,}152$ networks.
 
+   </details>
+
 14. **Which of the following is not a class A host address?** *[nipu bhai mcq 466]*  
    (a) 128.4.5.6  
    (b) 117.4.5.1  
@@ -5359,7 +6511,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) 117.8.0.0
 
    answer: a — 128.4.5.6  
-   explanation: **Correct answer: (a) 128.4.5.6.** Its first octet is 128, which is in the Class B range (128–191), so it is not a Class A address at all.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 128.4.5.6.** Its first octet is 128, which is in the Class B range (128–191), so it is not a Class A address at all.
 
    A Class A address has a first octet from 0 to 127 (1–126 usable). Here:
    - 128.4.5.6 → first octet 128 → **Class B**. This is the intended answer.
@@ -5379,6 +6535,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Class A network IDs: 1.0.0.0 to 126.0.0.0.
    - 127.x.x.x is loopback, never a host on a network.
 
+   </details>
+
 15. **Which of the following is a class B host address?** *[nipu bhai mcq 466]*  
    (a) 230.0.0.0  
    (b) 130.4.5.6  
@@ -5386,7 +6544,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) 30.4.5.6
 
    answer: b — 130.4.5.6  
-   explanation: **Correct answer: (b) 130.4.5.6.** Its first octet 130 lies in 128–191, which is the Class B range, and its host part (5.6) is neither all 0s nor all 1s.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 130.4.5.6.** Its first octet 130 lies in 128–191, which is the Class B range, and its host part (5.6) is neither all 0s nor all 1s.
 
    To find the class, look only at the first octet:
    - 1–126 → Class A
@@ -5406,6 +6568,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Class B private range: 172.16.0.0 – 172.31.255.255.
    - Class B default mask: 255.255.0.0.
 
+   </details>
+
 16. **How many bits internet address is assigned each host on a TCP/IP internet which is used all communication with the host?** *[nipu bhai mcq 468]*  
    (a) 16 bits  
    (b) 32 bits  
@@ -5413,7 +6577,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) 64 bits
 
    answer: b — 32 bits  
-   explanation: **Correct answer: (b) 32 bits.** On a TCP/IP internet each host gets a 32-bit IPv4 address, which is used for all communication with that host.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 32 bits.** On a TCP/IP internet each host gets a 32-bit IPv4 address, which is used for all communication with that host.
 
    An *IP address* is the logical address that the Internet Protocol uses to deliver packets to the right machine. IPv4 addresses are 32 bits long and are written in *dotted decimal* form as four 8-bit octets, for example 192.168.1.10. A 32-bit space gives $2^{32}$ ≈ 4.3 billion addresses.
 
@@ -5431,6 +6599,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    | MAC | 48 bits | Data link |
    | Port | 16 bits | Transport |
 
+   </details>
+
 17. **IP address can be used to specify a broadcast and map to hardware broadcast if available. By conversion broadcast address has hosted all bits** *[nipu bhai mcq 466]*  
    (a) 0  
    (b) 1  
@@ -5438,7 +6608,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) None of these
 
    answer: b — 1  
-   explanation: **Correct answer: (b) 1.** By convention, a broadcast address has every bit of its host part set to 1.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 1.** By convention, a broadcast address has every bit of its host part set to 1.
 
    In an IP address, the network part says *which network* and the host part says *which machine*. Two host-part patterns are special:
    - **All 1s** → *broadcast address*. A packet sent here is delivered to every host on that network. If the underlying LAN supports it, IP maps this to the hardware broadcast (for Ethernet, MAC address FF:FF:FF:FF:FF:FF).
@@ -5456,6 +6630,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Limited broadcast: 255.255.255.255; stays inside the local network.
    - Ethernet broadcast MAC: FF:FF:FF:FF:FF:FF.
 
+   </details>
+
 18. **The subnet mask for a particular network is 255.255.31.0 Which of the following pairs of IP addresses could belong to this network?** *[nipu bhai mcq 471]*  
    (a) 172.57.88.62 and 172.56.87.23.2  
    (b) 10.35.28.2 and 10.35.29.4  
@@ -5463,7 +6639,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) 128.8.129.43 and 128.8.161.55
 
    answer: d — 128.8.129.43 and 128.8.161.55  
-   explanation: **Correct answer: (d) 128.8.129.43 and 128.8.161.55.** When each address is ANDed with the mask 255.255.31.0, both give the same network part, 128.8.1.0, so they can be on the same network.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 128.8.129.43 and 128.8.161.55.** When each address is ANDed with the mask 255.255.31.0, both give the same network part, 128.8.1.0, so they can be on the same network.
 
    This is GATE CS 2003. The mask 255.255.31.0 is unusual (non-contiguous), but the rule does not change: two hosts are on the same network if *IP AND mask* gives the same result for both.
 
@@ -5484,6 +6664,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Bits that are 0 in the mask are ignored when comparing.
    - Real networks use contiguous masks; non-contiguous masks appear only in such tricky exam questions.
 
+   </details>
+
 19. **ARP (Address Resolution Protocol) is** *[nipu bhai mcq 474]*  
    (a) A protocol used to dynamically bind IP Address to a low-level physical hardware address.  
    (b) A high level protocol for transferring files from one machine to another.  
@@ -5491,7 +6673,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) A protocol that handles error and control messages.
 
    answer: a — A protocol used to dynamically bind IP Address to a low-level physical hardware address.  
-   explanation: **Correct answer: (a) A protocol used to dynamically bind IP Address to a low-level physical hardware address.** ARP finds the MAC address that belongs to a known IP address on the local network.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) A protocol used to dynamically bind IP Address to a low-level physical hardware address.** ARP finds the MAC address that belongs to a known IP address on the local network.
 
    A packet carries the destination *IP address* (logical address). But on a LAN such as Ethernet, a frame can only be delivered using the *MAC address* (the 48-bit physical address burned into the network card). ARP (Address Resolution Protocol) fills this gap:
    - The sender broadcasts an **ARP request**: "Who has IP 192.168.1.5?"
@@ -5510,6 +6696,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - ARP request is a broadcast; ARP reply is a unicast.
    - ARP works between the network layer and the data link layer; IPv6 uses NDP instead of ARP.
 
+   </details>
+
 ## Multiplexing & Data Rate (19)
 
 1. **Correct statement about DWDM** *[nipu bhai mcq clouditorg exam]*  
@@ -5519,7 +6707,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) None of these
 
    answer: a — It can transmit data at very high speeds  
-   explanation: **Correct answer: (a) It can transmit data at very high speeds.** DWDM sends many light signals of different wavelengths through one optical fibre at the same time, so the total capacity of the fibre becomes very large.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) It can transmit data at very high speeds.** DWDM sends many light signals of different wavelengths through one optical fibre at the same time, so the total capacity of the fibre becomes very large.
 
    *WDM* (Wavelength Division Multiplexing) is FDM for light: each input signal is given its own wavelength (colour) and all of them travel together through a single fibre. *DWDM* (Dense WDM) packs these wavelengths very close together, so one fibre can carry dozens or even well over a hundred channels. If each channel carries, say, 100 Gbps, the fibre carries terabits per second. That is why DWDM is used in long-distance and submarine backbone links.
 
@@ -5533,6 +6725,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - CWDM = Coarse WDM: wide channel spacing, fewer channels, cheaper, shorter distances.
    - DWDM = Dense WDM: narrow spacing, many channels, long haul; uses optical amplifiers (EDFA) and OADMs.
 
+   </details>
+
 2. **Stop-and-wait: transmission time 2 ms, one-way propagation delay 10 ms. The link utilisation is approximately** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
    (a) 8.3%  
    (b) 20%  
@@ -5540,7 +6734,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) 9.09%
 
    answer: d — 9.09%  
-   explanation: **Correct answer: (d) 9.09%.** Stop-and-wait utilisation is $U = \frac{T_t}{T_t + 2T_p} = \frac{2}{2 + 2 \times 10} = \frac{2}{22} \approx 0.0909$, i.e. about 9.09%.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 9.09%.** Stop-and-wait utilisation is $U = \frac{T_t}{T_t + 2T_p} = \frac{2}{2 + 2 \times 10} = \frac{2}{22} \approx 0.0909$, i.e. about 9.09%.
 
    In *stop-and-wait*, the sender sends one frame and then waits for its acknowledgement (ACK) before sending the next. One full cycle therefore takes:
    - the transmission time $T_t$ (time to push the frame's bits onto the link) = 2 ms,
@@ -5568,6 +6766,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Sliding window with window *W*: efficiency $= \frac{W}{1 + 2a}$ (capped at 100%).
    - Stop-and-wait is efficient only when $a$ is small (short links, large frames).
 
+   </details>
+
 3. **The maximum sender window size in Go-Back-N with 5-bit sequence numbers is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
    (a) 32  
    (b) 16  
@@ -5575,7 +6775,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) 31
 
    answer: d — 31  
-   explanation: **Correct answer: (d) 31.** With *k*-bit sequence numbers, the Go-Back-N sender window can be at most $2^k - 1$; for k = 5 that is $32 - 1 = 31$.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 31.** With *k*-bit sequence numbers, the Go-Back-N sender window can be at most $2^k - 1$; for k = 5 that is $32 - 1 = 31$.
 
    *Go-Back-N (GBN)* is a sliding window protocol. The sender may send up to *W* frames without waiting for ACKs, but the receiver window is only 1 – it accepts frames strictly in order. If a frame is lost, the sender goes back and resends that frame and every frame after it.
 
@@ -5599,6 +6803,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
 
    - GBN uses cumulative ACKs; Selective Repeat resends only the lost frame.
 
+   </details>
+
 4. **A router transmits at 1 Gbps. Eight 1500-byte packets arrive at once. The queuing delay of the 8th packet is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
    (a) 72 µs  
    (b) 96 µs  
@@ -5606,7 +6812,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) 12 µs
 
    answer: c — 84 µs  
-   explanation: **Correct answer: (c) 84 µs.** Each packet needs 12 µs to be transmitted, and the 8th packet must wait while the 7 packets ahead of it are sent: 7 × 12 = 84 µs.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 84 µs.** Each packet needs 12 µs to be transmitted, and the 8th packet must wait while the 7 packets ahead of it are sent: 7 × 12 = 84 µs.
 
    *Queuing delay* is the time a packet waits in the router's buffer before its own transmission starts. *Transmission delay* is the time to push all bits of one packet onto the link: $T_t = L / R$.
 
@@ -5626,6 +6836,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Propagation delay = d / s (depends on distance and signal speed).
    - Average queuing delay of N packets arriving together = $\frac{(N-1)}{2} \times T_t$.
 
+   </details>
+
 5. **Propagation delay of a 2000 km link with signal speed 2 x 10⁸ m/s is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
    (a) 20 ms  
    (b) 1 ms  
@@ -5633,7 +6845,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) 10 ms
 
    answer: d — 10 ms  
-   explanation: **Correct answer: (d) 10 ms.** Propagation delay = distance ÷ signal speed = $\frac{2 \times 10^6 \text{ m}}{2 \times 10^8 \text{ m/s}} = 0.01$ s = 10 ms.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 10 ms.** Propagation delay = distance ÷ signal speed = $\frac{2 \times 10^6 \text{ m}}{2 \times 10^8 \text{ m/s}} = 0.01$ s = 10 ms.
 
    *Propagation delay* is the time a single bit takes to travel from one end of the link to the other. It depends only on the length of the link and how fast the signal moves in the medium – not on packet size or bandwidth.
 
@@ -5652,6 +6868,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Speed of light in vacuum = 3 × 10⁸ m/s; in cable/fibre ≈ 2 × 10⁸ m/s.
    - Bandwidth-delay product = R × T_p (bits "in flight" on the link).
 
+   </details>
+
 6. **Baud means the** *[nipu bhai mcq 472]*  
    (a) Number of bits transmitted per unit time  
    (b) Number of bytes transmitted per unit time  
@@ -5659,7 +6877,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) None of these
 
    answer: c — Rate at which the signal changes  
-   explanation: **Correct answer: (c) Rate at which the signal changes.** Baud (baud rate) counts the number of signal elements – signal changes or symbols – sent per second.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Rate at which the signal changes.** Baud (baud rate) counts the number of signal elements – signal changes or symbols – sent per second.
 
    A *signal element* (or *symbol*) is the smallest unit of a signal, such as one voltage level or one phase state held for a short time. Baud rate tells how many of these units are sent each second. One signal element can carry one bit or several bits, depending on how many levels the signal has. So:
 
@@ -5678,6 +6900,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Bits per symbol = $\log_2 L$, where *L* = number of signal levels.
    - Bandwidth needed depends on the baud rate, not directly on the bit rate.
 
+   </details>
+
 7. **The ________ rate defines the number of data elements sent in 1s; the ________ rate is the number of signal elements sent in 1s** *[nipu bhai mcq 479]*  
    (a) data; signal  
    (b) signal; data  
@@ -5685,7 +6909,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) none of the above
 
    answer: a — data; signal  
-   explanation: **Correct answer: (a) data; signal.** The *data rate* is the number of data elements (bits) sent in 1 second; the *signal rate* is the number of signal elements sent in 1 second.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) data; signal.** The *data rate* is the number of data elements (bits) sent in 1 second; the *signal rate* is the number of signal elements sent in 1 second.
 
    Forouzan's data communications text separates two ideas:
    - A **data element** is the smallest piece of information – a bit. The *data rate* (bit rate) counts bits per second (bps).
@@ -5705,6 +6933,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Goal in line coding: high data rate with low signal rate (needs less bandwidth).
    - If r = 1, data rate = signal rate.
 
+   </details>
+
 8. **The signal rate is sometimes called the ________ rate** *[nipu bhai mcq 479]*  
    (a) baud  
    (b) bit  
@@ -5712,7 +6942,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) none of the above
 
    answer: a — baud  
-   explanation: **Correct answer: (a) baud.** The signal rate – the number of signal elements sent per second – is also called the *baud rate* (or pulse rate / modulation rate).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) baud.** The signal rate – the number of signal elements sent per second – is also called the *baud rate* (or pulse rate / modulation rate).
 
    A signal element (symbol) is one unit of the transmitted signal, such as one voltage level. Counting these per second gives the signal rate, and its unit is the *baud*, named after the telegraph inventor Émile Baudot. The *bit rate* is a different quantity: it counts data bits per second. When one signal element carries more than one bit, the bit rate is higher than the baud rate.
 
@@ -5726,6 +6960,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Other names for signal rate: pulse rate, modulation rate, symbol rate.
    - Example: 1000 baud with 4 bits/symbol → 4000 bps.
 
+   </details>
+
 9. **A digital communication system transmits 4 bits per signal element at a rate of 1200 baud.** *[nipu bhai mcq 757]*  
    What is the bit rate? [nipu bhai mcq 757]
 
@@ -5735,7 +6971,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) 4800 bps
 
    answer: d — 4800 bps  
-   explanation: **Correct answer: (d) 4800 bps.** Bit rate = baud rate × bits per signal element = 1200 × 4 = 4800 bps.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 4800 bps.** Bit rate = baud rate × bits per signal element = 1200 × 4 = 4800 bps.
 
    *Baud rate* tells how many signal elements (symbols) are sent each second. Each signal element here carries 4 bits, which means the signal uses $2^4 = 16$ different levels or states (for example 16-QAM).
 
@@ -5753,6 +6993,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Baud = Bit rate ÷ bits per symbol.
    - 16 levels → 4 bits/symbol; 8 levels → 3 bits/symbol; 4 levels → 2 bits/symbol.
 
+   </details>
+
 10. **How is a single channel shared by multiple signals in a computer network?** *[nipu bhai mcq 487]*  
    (a) multiplexing  
    (b) phase modulation  
@@ -5760,7 +7002,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) digital modulation
 
    answer: a — multiplexing  
-   explanation: **Correct answer: (a) multiplexing.** Multiplexing combines several signals so they can share a single channel or link, and a demultiplexer separates them again at the other end.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) multiplexing.** Multiplexing combines several signals so they can share a single channel or link, and a demultiplexer separates them again at the other end.
 
    *Multiplexing* lets many users share one costly link instead of laying a separate cable for each. A device called a **multiplexer (MUX)** combines the inputs onto one link, and a **demultiplexer (DEMUX)** at the far end splits them back to their destinations. The main kinds are:
    - **FDM** – each signal gets its own frequency band (radio, cable TV).
@@ -5778,6 +7024,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - FDM and WDM are analog techniques; TDM is a digital technique.
    - Synchronous TDM gives fixed slots; statistical TDM gives slots only to active inputs.
 
+   </details>
+
 11. **FDM devices can operate** *[nipu bhai mcq 455]*  
    (a) On multipoint analog data channels  
    (b) More efficiently than dumb TDMS  
@@ -5785,7 +7033,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Like modem sharing devices
 
    answer: a — On multipoint analog data channels  
-   explanation: **Correct answer: (a) On multipoint analog data channels.** FDM is an analog technique, so FDM devices work on analog channels, such as telephone lines, where several stations share one line by using different frequency bands.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) On multipoint analog data channels.** FDM is an analog technique, so FDM devices work on analog channels, such as telephone lines, where several stations share one line by using different frequency bands.
 
    *Frequency Division Multiplexing (FDM)* divides the total bandwidth of a link into smaller frequency bands. Each signal is shifted to its own band, and narrow unused strips called *guard bands* keep neighbouring bands from interfering. All signals travel at the same time. Because the combined signal is analog, FDM is used on analog channels: old telephone trunk lines, radio and TV broadcasting, and cable TV. On a multipoint line (one line shared by several stations), each station can be given its own frequency band.
 
@@ -5801,6 +7053,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - TDM → digital, time slots; synchronous ("dumb") TDM gives fixed slots, statistical ("smart") TDM gives slots on demand.
    - WDM is FDM for light on optical fibre.
 
+   </details>
+
 12. **Satellite switched Time-division multiple access (SS/TDMA) is** *[nipu bhai mcq 456]*  
    (a) The method of determining which device has access to the transmission medium at any time.  
    (b) A medium access control technique for multiple access transmission media..  
@@ -5808,7 +7062,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) All of these
 
    answer: c — A form of TDMA in which act switching is used to dynamically change the channel assignments.  
-   explanation: **Correct answer: (c) A form of TDMA in which act switching is used to dynamically change the channel assignments.** SS/TDMA is TDMA in which the satellite's on-board switch reconnects beams (a circuit-switching action) to change channel assignments from frame to frame. The word "act" in the option is a misprint of "circuit".
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) A form of TDMA in which act switching is used to dynamically change the channel assignments.** SS/TDMA is TDMA in which the satellite's on-board switch reconnects beams (a circuit-switching action) to change channel assignments from frame to frame. The word "act" in the option is a misprint of "circuit".
 
    *TDMA* (Time Division Multiple Access) lets several earth stations share one satellite channel by giving each station its own time slot in a repeating frame. In **Satellite-Switched TDMA (SS/TDMA)**, the satellite has several spot beams and a fast switch matrix on board. In step with the TDMA frame, the switch connects each uplink beam to a chosen downlink beam. By changing these connections, the system dynamically changes which station is connected to which, so channel assignments can follow traffic demand. Intelsat VI used this method.
 
@@ -5822,6 +7080,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - SS/TDMA → TDMA + on-board beam switching (spot beams).
    - Satellite links have high propagation delay (about 270 ms one way for GEO).
 
+   </details>
+
 13. **Non-polling system is** *[nipu bhai mcq 457]*  
    (a) TDMA  
    (b) Stop and wait  
@@ -5829,7 +7089,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) None of these
 
    answer: a — TDMA  
-   explanation: **Correct answer: (a) TDMA.** In TDMA (Time Division Multiple Access) every station already owns a fixed time slot, so no central controller has to ask ("poll") each station before it may send.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) TDMA.** In TDMA (Time Division Multiple Access) every station already owns a fixed time slot, so no central controller has to ask ("poll") each station before it may send.
 
    **Why it is right:** A *polling* system has a master station (the primary) that asks each secondary station in turn, "Do you have data to send?" Only the station that is asked may transmit. In TDMA the shared channel time is cut into repeating frames, and every frame is cut into slots. Station 1 always sends in slot 1, station 2 in slot 2, and so on. The slots are pre-assigned, so stations never wait for a poll message and never collide. That is why TDMA is called a **non-polling** (fixed assignment) system.
 
@@ -5849,6 +7113,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Polling uses *select* (primary sends to secondary) and *poll* (primary asks secondary to send) messages.
    - ARQ = Automatic Repeat reQuest: Stop-and-Wait, Go-Back-N, Selective Repeat.
 
+   </details>
+
 14. **How many characters per sec (7 bits + 1 parity) can be transmitted over a 2400 bps line if the transfer is synchronous (1 start and 1 stop bit)?** *[nipu bhai mcq 457]*  
    (a) 300  
    (b) 240  
@@ -5856,7 +7122,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) 275
 
    answer: a — 300  
-   explanation: **Correct answer: (a) 300.** In synchronous transfer, start and stop bits are not sent, so each character is only 8 bits (7 data + 1 parity), and $2400 \div 8 = 300$ characters per second.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 300.** In synchronous transfer, start and stop bits are not sent, so each character is only 8 bits (7 data + 1 parity), and $2400 \div 8 = 300$ characters per second.
 
    **Why it is right:** In *synchronous* transmission, sender and receiver share a common clock, and data goes as a continuous block of bits. The receiver does not need a start bit to know where a character begins, so the "(1 start and 1 stop bit)" in the question is not used.
 
@@ -5880,6 +7150,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
 
    - Async efficiency with 8 data bits + 1 start + 1 stop = 8/10 = 80%.
 
+   </details>
+
 15. **If the data rate of ring is 20 Mbps, signal propagation speed is 200 m/us, then the number of bits that can be placed on the channel of 200 km is** *[nipu bhai mcq 457]*  
    (a) 2,000 bits  
    (b) 20,000 bits  
@@ -5887,7 +7159,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) None of these
 
    answer: b — 20,000 bits  
-   explanation: **Correct answer: (b) 20,000 bits.** The bits "in flight" on a channel equal data rate × propagation time. Here the signal needs 1 ms to cross 200 km, and in 1 ms a 20 Mbps link puts 20,000 bits on the wire.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 20,000 bits.** The bits "in flight" on a channel equal data rate × propagation time. Here the signal needs 1 ms to cross 200 km, and in 1 ms a 20 Mbps link puts 20,000 bits on the wire.
 
    **Why it is right:** *Propagation time* is the time a signal takes to travel from one end of the medium to the other. While the first bit is still travelling, the sender keeps pushing more bits. The number of bits that fit on the medium at one moment is called the **bandwidth-delay product**.
 
@@ -5911,6 +7187,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Signal speed in copper or fiber is about $2 \times 10^{8}$ m/s (two-thirds of light speed in vacuum).
    - Bit length on the wire = speed / data rate; here $2 \times 10^{8} / 2 \times 10^{7}$ = 10 m per bit.
 
+   </details>
+
 16. **The frame relay committed information rate represents** *[nipu bhai mcq 467]*  
    (a) Maximum data rate on the network  
    (b) Steady state data rate on the network  
@@ -5918,7 +7196,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Interface data rate
 
    answer: c — Minimum data rate on the network  
-   explanation: **Correct answer: (c) Minimum data rate on the network.** The CIR (Committed Information Rate) is the rate the Frame Relay provider *guarantees* to carry for a virtual circuit under normal conditions, so it is the minimum rate the customer can count on.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Minimum data rate on the network.** The CIR (Committed Information Rate) is the rate the Frame Relay provider *guarantees* to carry for a virtual circuit under normal conditions, so it is the minimum rate the customer can count on.
 
    **Why it is right:** Frame Relay is an older packet-switched WAN service. A customer buys a virtual circuit and agrees a CIR with the provider. Traffic up to the CIR is always delivered. The customer may send bursts above the CIR when the network has spare capacity, but those extra frames are marked **DE** (Discard Eligible) and may be dropped during congestion. So CIR is the floor (guaranteed minimum), not the ceiling. CIR is measured over a time interval $T_c$:
 
@@ -5937,6 +7219,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Frame Relay works at the physical and data link layers and uses DLCI (Data Link Connection Identifier) to name virtual circuits.
    - FECN / BECN bits signal congestion forward / backward.
 
+   </details>
+
 17. **Choose the correct statements(s):** *[nipu bhai mcq 475]*  
    (a) Baseband network uses analog technology.  
    (b) Baseband network is Time Division Multiplexed.  
@@ -5944,7 +7228,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) In broadband network, the carrier signals operate at lower frequency.
 
    answer: b — Baseband network is Time Division Multiplexed.  
-   explanation: **Correct answer: (b) Baseband network is Time Division Multiplexed.** A baseband network sends one digital signal that uses the whole bandwidth of the cable, so stations share it by taking turns in time (TDM).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Baseband network is Time Division Multiplexed.** A baseband network sends one digital signal that uses the whole bandwidth of the cable, so stations share it by taking turns in time (TDM).
 
    **Why it is right:** In **baseband** transmission, digital pulses go straight onto the wire without being placed on a carrier wave. The signal takes the full bandwidth, so only one channel exists. Several users can still share it by sending at different times, which is time division multiplexing (TDM). Classic Ethernet is baseband (the "Base" in 10BASE-T). In **broadband** transmission, the data is modulated onto analog carrier waves of different frequencies, so the cable carries many channels at once using frequency division multiplexing (FDM). Cable TV is broadband.
 
@@ -5964,6 +7252,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    | Coax impedance | 50 ohm | 75 ohm |
    | Example | Ethernet 10BASE-T | Cable TV, DSL |
 
+   </details>
+
 18. **The amount of uncertainty in a system of symbol is called** *[nipu bhai mcq 476]*  
    (a) Bandwidth  
    (b) Entropy  
@@ -5971,7 +7261,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Quantum
 
    answer: b — Entropy  
-   explanation: **Correct answer: (b) Entropy.** In information theory, entropy is the average uncertainty (or average information) of the symbols a source produces.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Entropy.** In information theory, entropy is the average uncertainty (or average information) of the symbols a source produces.
 
    **Why it is right:** Claude Shannon defined entropy in 1948. If a source emits symbols with probabilities $p_i$, its entropy is
 
@@ -5990,6 +7284,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Entropy = minimum average bits per symbol for lossless coding (Shannon's source coding theorem); Huffman coding gets close to it.
    - Unit: bits (log base 2), nats (natural log), decits/Hartleys (log base 10).
 
+   </details>
+
 19. **If a link transmits 4000 frames per second, and each slot has 8 bits, what is the transmission rate of the circuit using Time Division Multiplexing (TDM)?** *[nipu bhai mcq 491]*  
    (a) 500kbps  
    (b) 32kbps  
@@ -5997,7 +7293,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) 500bps
 
    answer: b — 32kbps  
-   explanation: **Correct answer: (b) 32 kbps.** Transmission rate = frames per second × bits per slot = $4000 \times 8 = 32{,}000$ bps = 32 kbps.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 32 kbps.** Transmission rate = frames per second × bits per slot = $4000 \times 8 = 32{,}000$ bps = 32 kbps.
 
    **Why it is right:** In **synchronous TDM** (Time Division Multiplexing), the link time is divided into repeating *frames*. Each frame is divided into *slots*, and each input source owns one slot in every frame, even if it has nothing to send. If 4000 frames pass every second and the slot carries 8 bits, then the slot alone carries:
 
@@ -6023,6 +7323,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - E1 line: 32 slots × 8 bits × 8000 = 2.048 Mbps.
    - Synchronous TDM wastes empty slots; **statistical TDM** gives slots only to sources that have data.
 
+   </details>
+
 ## Physical Layer & Transmission Media (13)
 
 1. **Maximum data transfer rate of optical fiber wire (given options)** *[nipu bhai mcq clouditorg exam]*  
@@ -6032,7 +7334,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) None of these
 
    answer: c — 1000 Mbps  
-   explanation: **Correct answer: (c) 1000 Mbps.** Among the given choices, only 1000 Mbps (1 Gbps) is in the range of optical fiber; real fiber links go much higher (10 Gbps, 100 Gbps and beyond).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 1000 Mbps.** Among the given choices, only 1000 Mbps (1 Gbps) is in the range of optical fiber; real fiber links go much higher (10 Gbps, 100 Gbps and beyond).
 
    **Why it is right:** Optical fiber carries data as pulses of light through a thin glass core. Light has a very high frequency (about $10^{14}$ Hz), so fiber has a huge bandwidth, very low loss and no electromagnetic interference. Gigabit Ethernet over fiber (1000BASE-SX/LX) runs at 1000 Mbps, and modern links run at 10–400 Gbps. The question says "given options", so we pick the highest realistic value offered.
 
@@ -6052,6 +7358,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
 
    - Fiber works on **total internal reflection**; core refractive index > cladding.
 
+   </details>
+
 2. **SONET stands for** *[nipu bhai mcq clouditorg exam]*  
    (a) Signal Operation Network  
    (b) Synchronous Optical Network  
@@ -6059,7 +7367,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Signal Optical Network
 
    answer: b — Synchronous Optical Network  
-   explanation: **Correct answer: (b) Synchronous Optical Network.** SONET is the North American standard for sending many digital streams over optical fiber using one shared master clock.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Synchronous Optical Network.** SONET is the North American standard for sending many digital streams over optical fiber using one shared master clock.
 
    **Why it is right:** SONET was defined by ANSI (based on a Bellcore proposal). "Synchronous" means every device in the network is timed from a common clock, so streams can be added or dropped easily. "Optical" means it runs on fiber. Its basic signal is **STS-1** (Synchronous Transport Signal level 1) at 51.84 Mbps; the optical form is called **OC-1** (Optical Carrier 1). The international version by ITU-T is **SDH** (Synchronous Digital Hierarchy).
 
@@ -6078,6 +7390,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - A SONET frame is 9 rows × 90 columns = 810 bytes, sent 8000 times per second.
    - SONET devices: STS multiplexer, regenerator, add/drop multiplexer.
 
+   </details>
+
 3. **Maximum length of STP wire is** *[nipu bhai mcq clouditorg exam]*  
    (a) 20 ft  
    (b) 50 ft  
@@ -6085,7 +7399,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) 100 meters
 
    answer: d — 100 meters  
-   explanation: **Correct answer: (d) 100 meters.** For Ethernet over twisted-pair cable (shielded STP or unshielded UTP), one cable run from the switch to the device can be at most 100 meters.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 100 meters.** For Ethernet over twisted-pair cable (shielded STP or unshielded UTP), one cable run from the switch to the device can be at most 100 meters.
 
    **Why it is right:** *Twisted pair* cable has pairs of copper wires twisted around each other to cancel noise. **STP** (Shielded Twisted Pair) adds a metal foil or braided shield around the pairs to block outside electromagnetic interference (EMI). Even with the shield, the signal gets weaker (attenuation) and more distorted as the cable gets longer. The Ethernet cabling standards (10BASE-T, 100BASE-TX, 1000BASE-T) therefore fix the maximum segment length at **100 m** (90 m of fixed cable + 10 m of patch cords). Beyond that, you need a switch, repeater or fiber.
 
@@ -6102,6 +7420,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - The "5-4-3 rule" (old Ethernet): 5 segments, 4 repeaters, 3 populated segments.
    - STP costs more than UTP and is harder to install, but resists EMI better.
 
+   </details>
+
 4. **Which of the following frequency ranges is used for AM radio transmission?** *[nipu bhai mcq 476]*  
    (a) Very Low Frequency: 3 kHz to 30 kHz  
    (b) Medium Frequency: 300 kHz to 3 MHz  
@@ -6109,7 +7429,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Very High Frequency: 30 MHz to 300 MHz
 
    answer: b — Medium Frequency: 300 kHz to 3 MHz  
-   explanation: **Correct answer: (b) Medium Frequency: 300 kHz to 3 MHz.** AM (medium-wave) radio broadcasts between about 535 kHz and 1605 kHz, which lies inside the MF band.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Medium Frequency: 300 kHz to 3 MHz.** AM (medium-wave) radio broadcasts between about 535 kHz and 1605 kHz, which lies inside the MF band.
 
    **Why it is right:** The ITU (International Telecommunication Union) splits the radio spectrum into bands that grow ten times at each step. AM stands for *Amplitude Modulation*: the strength (amplitude) of the carrier wave is changed to carry the sound. MF waves travel along the ground (ground waves) and, at night, bounce off the ionosphere, so AM stations can be heard over long distances.
 
@@ -6131,6 +7455,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    | SHF | 3–30 GHz | Microwave links, satellite, radar |
    | EHF | 30–300 GHz | Radar, mm-wave, 5G |
 
+   </details>
+
 5. **What frequency range is used for FM radio transmission?** *[nipu bhai mcq 476]*  
    (a) Very Low Frequency: 3 kHz to 30 kHz  
    (b) Low Frequency: 30 kHz to 300 kHz  
@@ -6138,7 +7464,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Very High Frequency: 30 MHz to 300 MHz
 
    answer: d — Very High Frequency: 30 MHz to 300 MHz  
-   explanation: **Correct answer: (d) Very High Frequency: 30 MHz to 300 MHz.** FM radio broadcasts between 88 and 108 MHz, which sits inside the VHF band.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Very High Frequency: 30 MHz to 300 MHz.** FM radio broadcasts between 88 and 108 MHz, which sits inside the VHF band.
 
    **Why it is right:** FM stands for *Frequency Modulation*: the frequency of the carrier wave is changed to carry the sound, while its amplitude stays fixed. Because noise mostly changes amplitude, FM sounds cleaner than AM. VHF waves travel mostly in straight lines (line-of-sight), so an FM station covers a city-sized area, and the antenna height matters. The same VHF band is also used for some TV channels and aircraft radio.
 
@@ -6155,6 +7485,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Satellite, microwave links, radar → **SHF** (3–30 GHz).
    - Each band is 10 times wider than the previous one (3, 30, 300 ...).
 
+   </details>
+
 6. **What frequency range is used for TV transmission and low power microwave applications?** *[nipu bhai mcq 476]*  
    (a) Very Low Frequency: 3 kHz to 30 kHz  
    (b) Medium Frequency: 300 kHz to 3 MHz  
@@ -6162,7 +7494,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Super High Frequency: 3000 MHz to 30000 MHz
 
    answer: c — Ultra High Frequency: 300 MHz to 3000 MHz  
-   explanation: **Correct answer: (c) Ultra High Frequency: 300 MHz to 3000 MHz.** UHF carries TV broadcasting and low-power microwave uses such as mobile phones, Wi-Fi at 2.4 GHz, Bluetooth and microwave ovens.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Ultra High Frequency: 300 MHz to 3000 MHz.** UHF carries TV broadcasting and low-power microwave uses such as mobile phones, Wi-Fi at 2.4 GHz, Bluetooth and microwave ovens.
 
    **Why it is right:** UHF waves have wavelengths between 10 cm and 1 m. They travel by line-of-sight and pass through walls reasonably well, and the antennas are small. This makes UHF ideal for TV channels (UHF TV), cellular phones, GPS and short-range, low-power microwave devices. The lower edge of the microwave region is usually taken as 300 MHz, so UHF is the "low-power microwave" band.
 
@@ -6184,6 +7520,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Microwaves: roughly 300 MHz – 300 GHz; they need line-of-sight and are **unidirectional**.
    - Radio waves (3 kHz – 1 GHz) are **omnidirectional**.
 
+   </details>
+
 7. **Manchester code is a** *[nipu bhai mcq 456]*  
    (a) Non-return to zero code  
    (b) Polar code  
@@ -6191,7 +7529,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) None of these
 
    answer: c — Both (a) and (b)  
-   explanation: **Correct answer: (c) Both (a) and (b).** Manchester code uses only two voltage levels, +V and −V, so it is a **polar** code, and it never rests at a zero level during a bit, so communication textbooks also list it as a **non-return-to-zero** (split-phase, "Manchester NRZ") format.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Both (a) and (b).** Manchester code uses only two voltage levels, +V and −V, so it is a **polar** code, and it never rests at a zero level during a bit, so communication textbooks also list it as a **non-return-to-zero** (split-phase, "Manchester NRZ") format.
 
    **Why it is right:** In Manchester encoding each bit is split into two halves. The signal is high for one half and low for the other, and there is always a transition in the middle of the bit. The direction of that mid-bit transition gives the bit value (in IEEE 802.3 Ethernet: low-to-high = 1, high-to-low = 0). Because both levels are on opposite sides of zero, it is polar. Because the signal moves directly between +V and −V and never sits at 0 V, it does not "return to zero" like RZ codes do. Networking books such as Forouzan place it in the **polar → biphase** family and describe it as a mix of the RZ idea (mid-bit transition) and NRZ-L.
 
@@ -6205,6 +7547,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Manchester → Ethernet (IEEE 802.3); Differential Manchester → Token Ring (IEEE 802.5).
    - Line code families: unipolar (NRZ), polar (NRZ-L, NRZ-I, RZ, Manchester, Differential Manchester), bipolar (AMI, pseudoternary).
 
+   </details>
+
 8. **Which one is the least expensive that can support 100 Mbps?** *[nipu bhai mcq 458]*  
    (a) Coaxial  
    (b) UTP  
@@ -6212,7 +7556,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) STP
 
    answer: b — UTP  
-   explanation: **Correct answer: (b) UTP.** Unshielded Twisted Pair (Cat 5 and above) supports 100 Mbps (Fast Ethernet, 100BASE-TX) and is the cheapest of the four media.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) UTP.** Unshielded Twisted Pair (Cat 5 and above) supports 100 Mbps (Fast Ethernet, 100BASE-TX) and is the cheapest of the four media.
 
    **Why it is right:** UTP is just copper pairs twisted together inside a plastic jacket, with no metal shield. The twisting cancels much of the noise, it is light, flexible and easy to install, and it costs the least per meter. Category 5 UTP was designed for 100 Mbps, and Cat 5e/Cat 6 carry 1 Gbps. So when the goal is "100 Mbps at the lowest cost", UTP is the standard choice in every office LAN.
 
@@ -6232,6 +7580,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
 
    - Cat 3 → 10 Mbps; Cat 5 → 100 Mbps; Cat 5e → 1 Gbps; Cat 6 → 1 Gbps (10 Gbps up to 55 m); Cat 6a → 10 Gbps.
 
+   </details>
+
 9. **The frequency range at which the LAN coaxial cables will be used is** *[nipu bhai mcq 465]*  
    (a) 10^6 to 10^8 Hz  
    (b) 10^0 to 10^11 Hz  
@@ -6239,7 +7589,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) 10^14 to 10^15 Hz
 
    answer: a — 10^6 to 10^8 Hz  
-   explanation: **Correct answer: (a) $10^6$ to $10^8$ Hz.** In the standard picture of the electromagnetic spectrum used for communication (Tanenbaum's figure), coaxial cable covers roughly the MHz range, about $10^6$ to $10^8$ Hz.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) $10^6$ to $10^8$ Hz.** In the standard picture of the electromagnetic spectrum used for communication (Tanenbaum's figure), coaxial cable covers roughly the MHz range, about $10^6$ to $10^8$ Hz.
 
    **Why it is right:** Coaxial cable has a central copper conductor, an insulating layer, a braided metal shield and an outer jacket. The shield keeps the signal inside and noise outside, so coax can carry much higher frequencies than twisted pair. That is why it is used for cable TV and old Ethernet LANs (10BASE2, 10BASE5). Each medium has its own "window" on the spectrum, as the table at the end shows.
 
@@ -6260,6 +7614,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Coax connectors: BNC (thin Ethernet, CCTV), F-type (cable TV).
    - Coax grades by RG number: RG-58 (thin Ethernet, 50 ohm), RG-8/RG-11 (thick Ethernet), RG-59 (cable TV, 75 ohm).
 
+   </details>
+
 10. **A company wants to connect desktop computers to an Ethernet switch using inexpensive twisted-pair cables without shielding. Which cable is most appropriate?** *[nipu bhai mcq 757]*  
    (a) STP  
    (b) UTP  
@@ -6267,7 +7623,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Fiber only
 
    answer: b — UTP  
-   explanation: **Correct answer: (b) UTP.** Unshielded Twisted Pair is the low-cost, unshielded twisted-pair cable used to connect desktop computers to an Ethernet switch.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) UTP.** Unshielded Twisted Pair is the low-cost, unshielded twisted-pair cable used to connect desktop computers to an Ethernet switch.
 
    **Why it is right:** The question gives two clues: *twisted pair* and *without shielding*. UTP is exactly that: pairs of insulated copper wires twisted together inside a plastic jacket, with no metal foil or braid. The twisting makes noise affect both wires of a pair equally, so it cancels out at the receiver and also reduces crosstalk (signal leaking from one pair into another). UTP with RJ-45 connectors is the normal cable for office and home Ethernet.
 
@@ -6286,6 +7646,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Max Ethernet run on UTP: **100 m**.
    - More twists per unit length → less crosstalk → higher category.
 
+   </details>
+
 11. **In ________, the level of the voltage determines the value of the bit.** *[nipu bhai mcq 479]*  
    (a) NRZ-I  
    (b) NRZ-L  
@@ -6293,7 +7655,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) neither (a) nor (b)
 
    answer: b — NRZ-L  
-   explanation: **Correct answer: (b) NRZ-L.** In NRZ-L (Non-Return-to-Zero Level), the voltage *level* itself tells the bit value: one level means 0 and the other means 1.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) NRZ-L.** In NRZ-L (Non-Return-to-Zero Level), the voltage *level* itself tells the bit value: one level means 0 and the other means 1.
 
    **Why it is right:** NRZ-L and NRZ-I are both **polar** line codes, which means they use a positive and a negative voltage. They differ in what carries the data:
    - **NRZ-L** (Level): the receiver looks at the level during the bit. In Forouzan's convention, positive = 0 and negative = 1 (some books swap it).
@@ -6319,6 +7685,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
 
    - Baseline wandering and DC problems are worse in NRZ-L than in NRZ-I.
 
+   </details>
+
 12. **In ________ encoding, the duration of the bit is divided into two halves. The voltage remains at one level during the first half and moves to the other level in the second half. The transition at the middle of the bit provides synchronization.** *[nipu bhai mcq 479]*  
    (a) Manchester  
    (b) differential Manchester  
@@ -6326,7 +7694,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) neither (a) nor (b)
 
    answer: a — Manchester  
-   explanation: **Correct answer: (a) Manchester.** The sentence is the textbook (Forouzan) definition of Manchester encoding: each bit is split into two halves, the level flips in the middle, and that mid-bit flip gives both the bit value and the clock.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Manchester.** The sentence is the textbook (Forouzan) definition of Manchester encoding: each bit is split into two halves, the level flips in the middle, and that mid-bit flip gives both the bit value and the clock.
 
    **Why it is right:** In Manchester encoding, the signal sits at one level for the first half of the bit and at the other level for the second half. The *direction* of the middle transition is the data: in IEEE 802.3 Ethernet, low-to-high = 1 and high-to-low = 0. Because a transition happens in every bit, the receiver can keep its clock in step with the sender, so the code is *self-synchronizing*. Manchester combines the RZ idea (transition in the middle of the bit) with NRZ-L (level-based bits).
 
@@ -6344,6 +7716,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Both need **twice the bandwidth** of NRZ (minimum bandwidth = bit rate N, versus N/2 for NRZ).
    - Differential Manchester = idea of RZ + NRZ-I; Manchester = idea of RZ + NRZ-L.
 
+   </details>
+
 13. **In ________ there is always a transition at the middle of the bit, but the bit values are determined at the beginning of the bit. If the next bit is 0, there is a transition; if the next bit is 1, there is none.** *[nipu bhai mcq 479]*  
    (a) Manchester  
    (b) differential Manchester  
@@ -6351,7 +7725,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) neither (a) nor (b)
 
    answer: b — differential Manchester  
-   explanation: **Correct answer: (b) differential Manchester.** In differential Manchester there is always a mid-bit transition for the clock, and the bit value is shown by whether the signal also changes at the *start* of the bit: change = 0, no change = 1.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) differential Manchester.** In differential Manchester there is always a mid-bit transition for the clock, and the bit value is shown by whether the signal also changes at the *start* of the bit: change = 0, no change = 1.
 
    **Why it is right:** Differential Manchester mixes two ideas. From RZ it takes the transition in the middle of every bit, which keeps sender and receiver in sync. From NRZ-I it takes "data is a change, not a level". So the receiver checks only the bit boundary: if the level flips there, the bit is 0; if it stays, the bit is 1. Because only the presence of a transition matters, not its direction, the code still works even if the two wires are swapped (polarity reversed).
 
@@ -6370,6 +7748,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    | Polarity swap safe? | No | Yes |
    | Used in | Ethernet (802.3) | Token Ring (802.5) |
 
+   </details>
+
 ## Wireless & Mobile Communication (12)
 
 1. **Which of the following is a type of wireless communication?** *[nipu bhai mcq clouditorg exam]*  
@@ -6379,7 +7759,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) All of the mentioned
 
    answer: d — All of the mentioned  
-   explanation: **Correct answer: (d) All of the mentioned.** LAN, WAN and PAN can all be built without wires, as WLAN, WWAN and WPAN.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of the mentioned.** LAN, WAN and PAN can all be built without wires, as WLAN, WWAN and WPAN.
 
    **Why it is right:** The names LAN, WAN and PAN describe the *size* of the area a network covers, not the medium. Any of them can use radio waves instead of cables:
    - **Wireless PAN (WPAN):** a few meters around one person, e.g. Bluetooth earbuds, Zigbee.
@@ -6398,6 +7782,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    | WMAN | 802.16 | WiMAX |
    | WWAN | 3GPP (not IEEE) | GSM, LTE, 5G |
 
+   </details>
+
 2. **Which modulation scheme is used by Bluetooth?** *[nipu bhai mcq clouditorg exam]*  
    (a) GFSK  
    (b) DQPSK  
@@ -6405,7 +7791,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) MSK
 
    answer: a — GFSK  
-   explanation: **Correct answer: (a) GFSK.** Classic Bluetooth (Basic Rate, 1 Mbps) and Bluetooth Low Energy both use GFSK, Gaussian Frequency Shift Keying.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) GFSK.** Classic Bluetooth (Basic Rate, 1 Mbps) and Bluetooth Low Energy both use GFSK, Gaussian Frequency Shift Keying.
 
    **Why it is right:** In *Frequency Shift Keying* (FSK), a 1 and a 0 are sent as two slightly different carrier frequencies. In **GFSK**, the data pulses are first smoothed by a Gaussian filter, so the frequency changes gently instead of jumping. This keeps the signal inside a narrow channel and reduces interference with neighbouring channels, which suits cheap, low-power radios. Bluetooth sends this signal in the 2.4 GHz ISM band and hops among channels 1600 times per second (FHSS, Frequency Hopping Spread Spectrum).
 
@@ -6420,6 +7810,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - A **piconet** = 1 master + up to 7 active slaves; linked piconets form a **scatternet**.
    - Range: about 10 m (Class 2).
 
+   </details>
+
 3. **In AMPS, the communication between mobile and base station is:** *[nipu bhai mcq 492]*  
    (a) Digital  
    (b) Analog  
@@ -6427,7 +7819,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Packet-switched
 
    answer: b — Analog  
-   explanation: **Correct answer: (b) Analog.** AMPS (Advanced Mobile Phone System) is a first-generation (1G) cellular system that carries voice between the phone and the base station as an analog FM (frequency modulation) signal.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Analog.** AMPS (Advanced Mobile Phone System) is a first-generation (1G) cellular system that carries voice between the phone and the base station as an analog FM (frequency modulation) signal.
 
    **Why it is right:** AMPS was developed by Bell Labs and launched in the USA in 1983. The voice was not turned into bits; the sound wave directly changed the frequency of the radio carrier (analog FM). Each call got its own pair of 30 kHz channels (one up, one down), which is FDMA. Because the signal was analog, anyone with a scanner could listen to calls, and capacity was low.
 
@@ -6448,6 +7844,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
 
    - AMPS band: 800 MHz, channel spacing 30 kHz.
 
+   </details>
+
 4. **Compared to analog systems, digital cellular systems have:** *[nipu bhai mcq 492]*  
    (a) Higher call drop rates  
    (b) Higher security and capacity  
@@ -6455,7 +7853,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) More interference
 
    answer: b — Higher security and capacity  
-   explanation: **Correct answer: (b) Higher security and capacity.** Digital cellular systems turn voice into bits, so they can encrypt it (security) and compress and multiplex it so that more users share the same spectrum (capacity).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Higher security and capacity.** Digital cellular systems turn voice into bits, so they can encrypt it (security) and compress and multiplex it so that more users share the same spectrum (capacity).
 
    **Why it is right:** In an analog system (1G, like AMPS), each call needs a whole radio channel and the voice travels as a plain FM wave that anyone can listen to. In a digital system (2G onward), the voice is sampled, coded and compressed into a small bit stream. Bits can be scrambled with a secret key, so eavesdropping becomes hard. Many compressed calls can share one channel using TDMA or CDMA, so one cell serves many more users. Digital also allows error correction, SMS and data.
 
@@ -6470,6 +7872,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - GSM: TDMA with 8 time slots per 200 kHz carrier.
    - Analog 1G weak points: no security, low capacity, no data service.
 
+   </details>
+
 5. **What frequency range is used for microwave communications, satellite and radar?** *[nipu bhai mcq 476]*  
    (a) Low Frequency: 30 kHz to 300 kHz  
    (b) Medium Frequency: 300 kHz to 3 MHz  
@@ -6477,7 +7881,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Extremely High Frequency: 30,000 MHz
 
    answer: c — Super High Frequency: 3000 MHz to 30000 MHz  
-   explanation: **Correct answer: (c) Super High Frequency: 3000 MHz to 30000 MHz.** The SHF band (3–30 GHz) is the main band for microwave relay links, satellite communication and most radar.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Super High Frequency: 3000 MHz to 30000 MHz.** The SHF band (3–30 GHz) is the main band for microwave relay links, satellite communication and most radar.
 
    **Why it is right:** SHF waves have wavelengths of 1–10 cm. Small dish antennas can focus them into narrow beams, and the atmosphere absorbs them only a little. That is exactly what point-to-point microwave links, satellite up/down links (C band 4–8 GHz, Ku band 12–18 GHz) and radar need. Wikipedia's ITU band table lists satellite communications, most modern radar and microwave relay under SHF.
 
@@ -6498,6 +7906,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
 
    - Satellite bands: L (1–2 GHz), C (4–8 GHz), X (8–12 GHz), Ku (12–18 GHz), Ka (26–40 GHz).
 
+   </details>
+
 6. **Which of the following is an example of an analog cellular system?** *[nipu bhai mcq 492]*  
    (a) GSM  
    (b) CDMA  
@@ -6505,7 +7915,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) LTE
 
    answer: c — AMPS  
-   explanation: **Correct answer: (c) AMPS.** AMPS (Advanced Mobile Phone System) is the classic first-generation (1G) analog cellular system; GSM, CDMA and LTE are all digital.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) AMPS.** AMPS (Advanced Mobile Phone System) is the classic first-generation (1G) analog cellular system; GSM, CDMA and LTE are all digital.
 
    **Why it is right:** AMPS was built by Bell Labs and started commercial service in the USA in 1983. It sent voice as an analog FM signal and gave each call its own frequency channel (FDMA, Frequency Division Multiple Access). It introduced the cellular idea itself: dividing an area into small *cells*, reusing frequencies in distant cells, and *handoff* (passing a call from one cell to the next).
 
@@ -6521,6 +7935,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - 4G: LTE, WiMAX; 5G: NR (New Radio).
    - Bangladesh's first mobile operator (Citycell, 1993) started on AMPS, later moving to CDMA.
 
+   </details>
+
 7. **Which generation of cellular systems primarily uses digital transmission?** *[nipu bhai mcq 492]*  
    (a) 1G  
    (b) 2G  
@@ -6528,7 +7944,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) 0G
 
    answer: b — 2G  
-   explanation: **Correct answer: (b) 2G.** Second-generation cellular systems (GSM, IS-95) were the first to carry voice digitally; 1G was analog.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 2G.** Second-generation cellular systems (GSM, IS-95) were the first to carry voice digitally; 1G was analog.
 
    **Why it is right:** 2G phones convert speech into bits with a speech codec, compress it, protect it with error-correcting codes and send it over the radio as digital symbols. This brought encryption, higher capacity, clearer voice, SMS and later basic data (GPRS, EDGE). GSM launched in Finland in 1991 and became the world's main 2G standard.
 
@@ -6549,6 +7969,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    | 4G | All-IP, high speed | LTE |
    | 5G | Very high speed, low latency | NR |
 
+   </details>
+
 8. **Which multiple access technique is used in analog AMPS systems?** *[nipu bhai mcq 492]*  
    (a) FDMA  
    (b) TDMA  
@@ -6556,7 +7978,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) OFDMA
 
    answer: a — FDMA  
-   explanation: **Correct answer: (a) FDMA.** AMPS used Frequency Division Multiple Access: the spectrum is split into 30 kHz channels, and each call gets its own channel pair for the whole call.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) FDMA.** AMPS used Frequency Division Multiple Access: the spectrum is split into 30 kHz channels, and each call gets its own channel pair for the whole call.
 
    **Why it is right:** In FDMA the available band is cut into many narrow frequency channels. Each active user gets one channel (in AMPS, one for the uplink and one for the downlink) and keeps it until the call ends. Analog FM voice fits naturally into this, because each voice signal just needs its own slice of frequency. Different users are separated by frequency, not by time or code.
 
@@ -6576,6 +8002,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
 
    - GSM actually uses FDMA + TDMA together: 200 kHz carriers, each with 8 time slots.
 
+   </details>
+
 9. **Which cellular system generation introduced data services like SMS?** *[nipu bhai mcq 492]*  
    (a) 1G  
    (b) 2G  
@@ -6583,7 +8011,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) 4G
 
    answer: b — 2G  
-   explanation: **Correct answer: (b) 2G.** SMS (Short Message Service) was introduced with the 2G digital GSM system; the first SMS was sent in 1992.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 2G.** SMS (Short Message Service) was introduced with the 2G digital GSM system; the first SMS was sent in 1992.
 
    **Why it is right:** Because 2G sends everything as digital bits, it can carry short text messages on the signalling channels used for call setup, even while no call is active. An SMS holds up to 160 characters (7-bit alphabet). 2G also brought basic circuit-switched data (around 9.6 kbps), later improved by GPRS (2.5G) and EDGE (2.75G).
 
@@ -6598,6 +8030,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - GPRS ≈ up to 114 kbps; EDGE ≈ up to 384 kbps.
    - 3G: video calling and mobile internet; 4G: all-IP, VoLTE.
 
+   </details>
+
 10. **CDMA technology is primarily associated with:** *[nipu bhai mcq 492]*  
    (a) Analog cellular systems  
    (b) 2G digital systems  
@@ -6605,7 +8039,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) 1G analog systems
 
    answer: c — 3G digital systems  
-   explanation: **Correct answer: (c) 3G digital systems.** CDMA (Code Division Multiple Access) is the air-interface technology behind every major 3G standard: UMTS/WCDMA, CDMA2000 and TD-SCDMA.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 3G digital systems.** CDMA (Code Division Multiple Access) is the air-interface technology behind every major 3G standard: UMTS/WCDMA, CDMA2000 and TD-SCDMA.
 
    **Why it is right:** In CDMA all users transmit on the same wide frequency band at the same time. Each user's data is multiplied by a unique spreading code. The receiver uses the same code to pull out its own signal; everyone else's signal looks like low-level noise. This *spread spectrum* method gives high capacity, soft handoff and good resistance to interference, which is why the ITU's 3G (IMT-2000) family is built on it. CDMA did first appear in 2G as IS-95 (cdmaOne), but most 2G networks in the world (GSM) used TDMA; only in 3G did CDMA become the main technology everywhere.
 
@@ -6619,6 +8057,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - CDMA principles: spreading codes (Walsh codes), **soft handoff**, frequency reuse factor 1, power control.
    - 4G LTE dropped CDMA for **OFDMA**.
 
+   </details>
+
 11. **What is the main advantage of digital over analog cellular systems?** *[nipu bhai mcq 492]*  
    (a) Limited coverage  
    (b) Better voice quality and security  
@@ -6626,7 +8066,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) More power consumption
 
    answer: b — Better voice quality and security  
-   explanation: **Correct answer: (b) Better voice quality and security.** A digital cellular system turns the voice into bits, so it can fix errors and scramble (encrypt) the call.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Better voice quality and security.** A digital cellular system turns the voice into bits, so it can fix errors and scramble (encrypt) the call.
 
    **Why it is right**
 
@@ -6653,6 +8097,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
 
    - Digital advantages: better voice quality, security, higher capacity, longer battery life, data services.
 
+   </details>
+
 12. **Which of the following is a disadvantage of analog cellular systems?** *[nipu bhai mcq 492]*  
    (a) Susceptible to eavesdropping  
    (b) Better capacity  
@@ -6660,7 +8106,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) High spectrum efficiency
 
    answer: a — Susceptible to eavesdropping  
-   explanation: **Correct answer: (a) Susceptible to eavesdropping.** An analog call travels as a plain radio wave, so anyone with a suitable radio receiver can tune in and listen.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Susceptible to eavesdropping.** An analog call travels as a plain radio wave, so anyone with a suitable radio receiver can tune in and listen.
 
    **Why it is right**
 
@@ -6684,6 +8134,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
 
    Digital (2G+) systems fix all of these.
 
+   </details>
+
 ## Switching Techniques (11)
 
 1. **ATM networks are?** *[nipu bhai mcq clouditorg exam]*  
@@ -6693,7 +8145,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) All of the mentioned
 
    answer: b — Connection oriented  
-   explanation: **Correct answer: (b) Connection oriented.** ATM first sets up a *virtual circuit* (a fixed logical path) between the two ends, and only then sends data.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Connection oriented.** ATM first sets up a *virtual circuit* (a fixed logical path) between the two ends, and only then sends data.
 
    **Why it is right**
 
@@ -6716,6 +8172,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    | Switching type | Cell switching (a form of packet switching) |
    | Used for | Voice, video and data together (B-ISDN) |
 
+   </details>
+
 2. **In which switching method message is divided into small packets?** *[nipu bhai mcq clouditorg exam]*  
    (a) Message switching  
    (b) Packet switching  
@@ -6723,7 +8181,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) None of these
 
    answer: b — Packet switching  
-   explanation: **Correct answer: (b) Packet switching.** In packet switching, a message is cut into small pieces called *packets*, and each packet is sent through the network separately.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Packet switching.** In packet switching, a message is cut into small pieces called *packets*, and each packet is sent through the network separately.
 
    **Why it is right**
 
@@ -6745,6 +8207,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
 
    - Packet switching has two styles: *datagram* (connectionless, e.g. IP) and *virtual circuit* (connection oriented, e.g. ATM, X.25, Frame Relay).
 
+   </details>
+
 3. **Which switching method creates point-to-point physical connection?** *[nipu bhai mcq clouditorg exam]*  
    (a) Message switching  
    (b) Packet switching  
@@ -6752,7 +8216,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) None of these
 
    answer: c — Circuit switching  
-   explanation: **Correct answer: (c) Circuit switching.** Circuit switching sets up one dedicated end-to-end path between the two devices before they talk, and keeps it reserved for the whole session.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Circuit switching.** Circuit switching sets up one dedicated end-to-end path between the two devices before they talk, and keeps it reserved for the whole session.
 
    **Why it is right**
 
@@ -6775,6 +8243,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Used in: PSTN / POTS telephone networks.
    - Packet switching and message switching are both store-and-forward; circuit switching is not.
 
+   </details>
+
 4. **POTS network works on principle of** *[nipu bhai mcq clouditorg exam]*  
    (a) Telephone switching  
    (b) Proxy server  
@@ -6782,7 +8252,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Circuit system
 
    answer: d — Circuit system  
-   explanation: **Correct answer: (d) Circuit system.** POTS (Plain Old Telephone Service) works on circuit switching: a dedicated path is set up between two phones for the length of the call.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Circuit system.** POTS (Plain Old Telephone Service) works on circuit switching: a dedicated path is set up between two phones for the length of the call.
 
    **Why it is right**
 
@@ -6802,6 +8276,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Voice band of a phone line: about 300 Hz to 3400 Hz.
    - Dial-up modems carried data over POTS lines; VoIP carries voice over packet-switched IP networks instead.
 
+   </details>
+
 5. **Which of the following is/are true regarding circuit switching technique.** *[nipu bhai mcq 477]*  
    (a) The whole message' is sent from source to destination without being divided into packets.  
    (b) One global header is Present with the entire message as message leaves the source machine.  
@@ -6809,7 +8285,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) The whole message is sent from source to destination is divided into many packets.
 
    answer: a, c — The whole message' is sent from source to destination without being divided into packets.; Reordering of message is not required at the destination.  
-   explanation: **Correct answer: (a) and (c).** In circuit switching the whole message flows over one reserved path without being cut into packets, so it arrives in the same order it was sent and needs no reordering.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) and (c).** In circuit switching the whole message flows over one reserved path without being cut into packets, so it arrives in the same order it was sent and needs no reordering.
 
    **Why it is right**
 
@@ -6834,6 +8314,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    | Delay | Constant | Variable |
    | Bandwidth use | Wasteful when idle | Efficient, shared |
 
+   </details>
+
 6. **Communication via circuit switching involves three phases which are:** *[nipu bhai mcq 454]*  
    (a) Circuit establishment, data transfer, circuit disconnect.  
    (b) Circuit establishment, data compression, circuit disconnect.  
@@ -6841,7 +8323,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Circuit establishment, data compression.
 
    answer: a — Circuit establishment, data transfer, circuit disconnect.  
-   explanation: **Correct answer: (a) Circuit establishment, data transfer, circuit disconnect.** Every circuit-switched call goes through these three phases: build the path, use it, then release it.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Circuit establishment, data transfer, circuit disconnect.** Every circuit-switched call goes through these three phases: build the path, use it, then release it.
 
    **Why it is right**
 
@@ -6862,6 +8348,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Message switching: no setup; whole message is stored and forwarded at each node.
    - Setup delay is the main extra cost of circuit switching; after setup, delay is constant.
 
+   </details>
+
 7. **A packet-switching network** *[nipu bhai mcq 465]*  
    (a) Is free  
    (b) Can reduce the cost of using an information utility  
@@ -6869,7 +8357,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Both (b) and (c)
 
    answer: d — Both (b) and (c)  
-   explanation: **Correct answer: (d) Both (b) and (c).** Packet switching lets many users share the same lines, and that sharing makes it cheaper to use a remote information service.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Both (b) and (c).** Packet switching lets many users share the same lines, and that sharing makes it cheaper to use a remote information service.
 
    **Why it is right**
 
@@ -6890,6 +8382,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Disadvantages: variable delay (jitter), packets may arrive out of order, header overhead.
    - Examples: Internet (IP), X.25, Frame Relay, ATM.
 
+   </details>
+
 8. **What does each packet contain in a virtual circuit network?** *[nipu bhai mcq 489]*  
    (a) only source address  
    (b) only destination address  
@@ -6897,7 +8391,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) a short VC number
 
    answer: d — a short VC number  
-   explanation: **Correct answer: (d) a short VC number.** In a virtual circuit network, each packet carries only a small *virtual circuit identifier (VCI)*, not the full source and destination addresses.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) a short VC number.** In a virtual circuit network, each packet carries only a small *virtual circuit identifier (VCI)*, not the full source and destination addresses.
 
    **Why it is right**
 
@@ -6918,6 +8416,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    | Order | In order | May be out of order |
    | Examples | ATM, X.25, Frame Relay | IP (Internet) |
 
+   </details>
+
 9. **In a packet switching network, if the message size is 48 bytes and each packet contains a header of 3 bytes. If 24 packets are required to transmit the message, the packet size is ________** *[nipu bhai mcq 489]*  
    (a) 2 bytes  
    (b) 1 byte  
@@ -6925,7 +8425,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) 5 bytes
 
    answer: d — 5 bytes  
-   explanation: **Correct answer: (d) 5 bytes.** Each packet carries 2 bytes of the message plus a 3-byte header, so each packet is 5 bytes.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 5 bytes.** Each packet carries 2 bytes of the message plus a 3-byte header, so each packet is 5 bytes.
 
    **Why it is right**
 
@@ -6954,6 +8458,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Total overhead = number of packets x header size (here 24 x 3 = 72 bytes).
    - Smaller packets mean more packets and more header overhead, but less waiting at each store-and-forward router.
 
+   </details>
+
 10. **Which of the following statements is False?** *[nipu bhai mcq 493]*  
    (a) Packet switching leads to better utilization of bandwidth resources than circuit switching.  
    (b) Packet switching results in less variation in the delay than circuit switching.  
@@ -6961,7 +8467,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Packet switching can lead to reordering unlike circuit switching.
 
    answer: b — Packet switching results in less variation in the delay than circuit switching.  
-   explanation: **Correct answer: (b) is the FALSE statement.** Packet switching gives *more* variation in delay than circuit switching, not less.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) is the FALSE statement.** Packet switching gives *more* variation in delay than circuit switching, not less.
 
    **Why it is right**
 
@@ -6984,6 +8494,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    | Bandwidth use | Wasteful | Efficient |
    | Processing at routers | Little | Per-packet processing |
 
+   </details>
+
 11. **Establishing a virtual "connection" is functionally equivalent to** *[nipu bhai mcq 471]*  
    (a) Placing a telephone call prior to a conversation  
    (b) Connecting a virtual memory  
@@ -6991,7 +8503,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) None of the above
 
    answer: a — Placing a telephone call prior to a conversation  
-   explanation: **Correct answer: (a) Placing a telephone call prior to a conversation.** Just as you dial and get connected before you start talking, a virtual connection is set up first and only then is data sent.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Placing a telephone call prior to a conversation.** Just as you dial and get connected before you start talking, a virtual connection is set up first and only then is data sent.
 
    **Why it is right**
 
@@ -7009,6 +8525,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Connectionless service = postal model (each letter/packet carries the full address). Examples: IP, UDP.
    - DTE = user device (computer, terminal); DCE = network side device (modem, CSU/DSU).
 
+   </details>
+
 ## Data Transmission & Modes (11)
 
 1. **Maximum efficiency of slotted aloha at G=1 is** *[nipu bhai mcq clouditorg exam]*  
@@ -7018,7 +8536,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) 37.8
 
    answer: a — 36.8  
-   explanation: **Correct answer: (a) 36.8.** Slotted ALOHA reaches its best throughput of $1/e \approx 0.368$, i.e. 36.8%, when the load $G = 1$.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 36.8.** Slotted ALOHA reaches its best throughput of $1/e \approx 0.368$, i.e. 36.8%, when the load $G = 1$.
 
    **Why it is right**
 
@@ -7045,6 +8567,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Slotted ALOHA needs clock synchronization among stations.
    - ALOHA was developed at the University of Hawaii.
 
+   </details>
+
 2. **Unmodulated signal coming from a transmitter is known as** *[nipu bhai mcq 475]*  
    (a) Carrier signal  
    (b) Baseband signal  
@@ -7052,7 +8576,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) None of these
 
    answer: b — Baseband signal  
-   explanation: **Correct answer: (b) Baseband signal.** The original signal from the source, before it is modulated onto a carrier, is called the *baseband signal*.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Baseband signal.** The original signal from the source, before it is modulated onto a carrier, is called the *baseband signal*.
 
    **Why it is right**
 
@@ -7072,6 +8600,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Types of modulation: AM / FM / PM for analog; ASK / FSK / PSK / QAM for digital data.
    - Baseband transmission example: Ethernet over twisted pair (digital pulses sent directly).
 
+   </details>
+
 3. **Baseband is** *[nipu bhai mcq 476]*  
    (a) Transmission of signals without modulation  
    (b) A signal all of whose energy is contains within a finite frequency range is finite by near to zero.  
@@ -7079,7 +8609,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) All of the above
 
    answer: a — Transmission of signals without modulation  
-   explanation: **Correct answer: (a) Transmission of signals without modulation.** In baseband transmission, the digital signal is put straight onto the wire as voltage pulses, without riding on a carrier wave.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Transmission of signals without modulation.** In baseband transmission, the digital signal is put straight onto the wire as voltage pulses, without riding on a carrier wave.
 
    **Why it is right**
 
@@ -7102,6 +8636,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    | Encoding | Manchester / Differential Manchester | PSK |
    | Example | Ethernet LAN | Cable TV, cable internet |
 
+   </details>
+
 4. **Broadband uses** *[nipu bhai mcq 476]*  
    (a) Manchester encoding  
    (b) FSK encoding  
@@ -7109,7 +8645,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) PSK encoding
 
    answer: d — PSK encoding  
-   explanation: **Correct answer: (d) PSK encoding.** Broadband transmission puts data on analog carrier waves, and the standard comparison tables list *PSK (Phase Shift Keying)* as its encoding method.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) PSK encoding.** Broadband transmission puts data on analog carrier waves, and the standard comparison tables list *PSK (Phase Shift Keying)* as its encoding method.
 
    **Why it is right**
 
@@ -7132,6 +8672,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Baseband = digital, line coding (Manchester), TDM.
    - Broadband = analog carriers, modulation (PSK), FDM.
 
+   </details>
+
 5. **In a ________ scheme, all the signal levels are on one side of the time axis, either above or below.** *[nipu bhai mcq 479]*  
    (a) polar  
    (b) bipolar  
@@ -7139,7 +8681,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) all of the above
 
    answer: c — unipolar  
-   explanation: **Correct answer: (c) unipolar.** In a unipolar scheme, every voltage level is on one side of the time axis: for example, 1 = positive voltage and 0 = zero volts.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) unipolar.** In a unipolar scheme, every voltage level is on one side of the time axis: for example, 1 = positive voltage and 0 = zero volts.
 
    **Why it is right**
 
@@ -7166,6 +8712,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Unipolar NRZ has a DC component and poor synchronization, so it is rarely used now.
    - Manchester gives self-clocking (a transition in the middle of every bit).
 
+   </details>
+
 6. **What type of transmission is involved in communication between a computer and a keyboard?** *[nipu bhai mcq 492], [nipu bhai mcq 442]*  
    (a) Half-duplex  
    (b) Full-duplex  
@@ -7173,7 +8721,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Automatic
 
    answer: c — Simplex  
-   explanation: **Correct answer: (c) Simplex.** A keyboard only sends data to the computer; the computer does not send typing data back, so the flow is one-way.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Simplex.** A keyboard only sends data to the computer; the computer does not send typing data back, so the flow is one-way.
 
    **Why it is right**
 
@@ -7196,6 +8748,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Simplex uses the full channel capacity in one direction.
    - Full-duplex needs two paths (or two frequency bands): one for each direction.
 
+   </details>
+
 7. **Which mode is being used?** *[nipu bhai mcq 756]*  
    (a) Simplex  
    (b) Full-duplex  
@@ -7203,7 +8757,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Multiplex
 
    answer: c — Half-duplex  
-   explanation: **Correct answer: (c) Half-duplex.** The question originally showed a picture (most likely a walkie-talkie style link), where both sides can talk but only one at a time - that is half-duplex.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Half-duplex.** The question originally showed a picture (most likely a walkie-talkie style link), where both sides can talk but only one at a time - that is half-duplex.
 
    **Why it is right**
 
@@ -7225,6 +8783,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
 
    - Hint words: "take turns", "push-to-talk", "over" = half-duplex; "at the same time", "simultaneously" = full-duplex.
 
+   </details>
+
 8. **Which of the following isn't a type of transmission mode?** *[nipu bhai mcq 442]*  
    (a) physical  
    (b) simplex  
@@ -7232,7 +8792,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) half duplex
 
    answer: a — physical  
-   explanation: **Correct answer: (a) physical.** There are only three transmission modes - simplex, half-duplex and full-duplex. "Physical" is not one of them.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) physical.** There are only three transmission modes - simplex, half-duplex and full-duplex. "Physical" is not one of them.
 
    **Why it is right**
 
@@ -7264,6 +8828,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Transmission mode is decided at the Physical layer of the OSI model.
    - Do not mix it up with *serial vs parallel* or *synchronous vs asynchronous* transmission, which describe how bits are sent, not direction.
 
+   </details>
+
 9. **The method of communication in which transmission takes place in both directions, but only in one directions at a time is called** *[nipu bhai mcq 442]*  
    (a) Simplex  
    (b) Four wire circuit  
@@ -7271,7 +8837,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Half duplex
 
    answer: d — Half duplex  
-   explanation: **Correct answer: (d) Half duplex.** In half-duplex, data can travel in both directions, but the two sides must take turns - only one direction at a time.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Half duplex.** In half-duplex, data can travel in both directions, but the two sides must take turns - only one direction at a time.
 
    **Why it is right**
 
@@ -7297,6 +8867,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Old Ethernet hubs work in half-duplex (and need CSMA/CD); switches allow full-duplex.
    - Two-wire line = usually half-duplex; four-wire line = full-duplex.
 
+   </details>
+
 10. **In a broad sense, a railway track is an example of** *[nipu bhai mcq 442]*  
    (a) Simplex  
    (b) Half-duplex  
@@ -7304,7 +8876,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) All of these
 
    answer: b — Half-duplex  
-   explanation: **Correct answer: (b) Half-duplex.** A single railway track can carry trains in both directions, but only one direction at a time - just like a half-duplex link.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Half-duplex.** A single railway track can carry trains in both directions, but only one direction at a time - just like a half-duplex link.
 
    **Why it is right**
 
@@ -7326,6 +8902,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    | Single railway track, one-lane bridge, walkie-talkie | Half-duplex |
    | Two-lane road, telephone call | Full-duplex |
 
+   </details>
+
 11. **Start bit tells the receiver that it about to receive a byte and stop bit is used to detect band rate or byte length mismatch** *[nipu bhai mcq 455]*  
    (a) Error detection  
    (b) Synchronization  
@@ -7333,7 +8911,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Slowing down the communication
 
    answer: b — Synchronization  
-   explanation: **Correct answer: (b) Synchronization.** Start and stop bits let the receiver know exactly where each byte begins and ends, so its timing lines up with the sender for every character.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Synchronization.** Start and stop bits let the receiver know exactly where each byte begins and ends, so its timing lines up with the sender for every character.
 
    **Why it is right**
 
@@ -7360,6 +8942,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Asynchronous = start/stop bits per character, gaps allowed between characters.
    - Synchronous = blocks of data with a shared clock or sync characters, no per-byte start/stop bits, more efficient.
 
+   </details>
+
 ## Data Link Layer & Flow Control (11)
 
 1. **A channel has a bit rate of 4 Kbps and one-way propagation delay of 20 ms. The channel uses stop and wait protocol. The transmission time of the acknowledgement frame is negligible. To get a channel efficiency of at least 50%, the minimum frame size should be** *[nipu bhai mcq 477]*  
@@ -7369,7 +8953,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) 160 bits
 
    answer: d — 160 bits  
-   explanation: **Correct answer: (d) 160 bits.** For stop-and-wait efficiency to be at least 50%, the frame's transmission time must be at least twice the one-way propagation delay, which gives $L \ge 160$ bits.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 160 bits.** For stop-and-wait efficiency to be at least 50%, the frame's transmission time must be at least twice the one-way propagation delay, which gives $L \ge 160$ bits.
 
    **Why it is right**
 
@@ -7408,6 +8996,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Throughput = $\eta \times$ bandwidth.
    - Go-Back-N with window N: $\eta = \dfrac{N}{1 + 2a}$ (max 1). Stop-and-wait is the case N = 1.
 
+   </details>
+
 2. **Which of the following tasks is not done by data link layer?** *[nipu bhai mcq 453]*  
    (a) framing  
    (b) error control  
@@ -7415,7 +9005,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) channel coding
 
    answer: d — channel coding  
-   explanation: **Correct answer: (d) channel coding.** Channel coding belongs to the physical layer. Framing, error control and flow control are the data link layer's own jobs.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) channel coding.** Channel coding belongs to the physical layer. Framing, error control and flow control are the data link layer's own jobs.
 
    **Why it is right**
 
@@ -7445,6 +9039,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
 
    - Sub-layers of the data link layer: LLC (Logical Link Control) and MAC (Media Access Control).
 
+   </details>
+
 3. **What is flow control?** *[nipu bhai mcq 454]*  
    (a) To find the best route to a destination.  
    (b) To be able to send a beacon message when congestion occurs.  
@@ -7452,7 +9048,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) To keep the transmitting device from transmitting no faster than the receiving device can receive.
 
    answer: d — To keep the transmitting device from transmitting no faster than the receiving device can receive.  
-   explanation: **Correct answer: (d) To keep the transmitting device from transmitting faster than the receiving device can receive.** Flow control matches the sender's speed to what the receiver can handle. (The option's "no faster" is a printing slip for "faster"; the meaning is clear.)
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) To keep the transmitting device from transmitting faster than the receiving device can receive.** Flow control matches the sender's speed to what the receiver can handle. (The option's "no faster" is a printing slip for "faster"; the meaning is clear.)
 
    **Why it is right**
 
@@ -7472,6 +9072,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    | Congestion control | The network | Network, Transport | TCP slow start, choke packets |
    | Error control | Data correctness | Data link, Transport | CRC, ARQ (Stop-and-wait, Go-Back-N, Selective Repeat) |
 
+   </details>
+
 4. **BSC is a** *[nipu bhai mcq 457]*  
    (a) Character-oriented protocol  
    (b) Bit-oriented protocol  
@@ -7479,7 +9081,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) None of these
 
    answer: a — Character-oriented protocol  
-   explanation: **Correct answer: (a) Character-oriented protocol.** BSC (Binary Synchronous Communication, or Bisync) is IBM's character-oriented data link protocol: its frames are built from special control characters.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Character-oriented protocol.** BSC (Binary Synchronous Communication, or Bisync) is IBM's character-oriented data link protocol: its frames are built from special control characters.
 
    **Why it is right**
 
@@ -7500,6 +9106,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    | HDLC (ISO) | Bit-oriented | Flag 01111110; bit stuffing |
    | PPP | Byte-oriented | Flag 0x7E; byte stuffing with escape 0x7D |
 
+   </details>
+
 5. **HDLC is** *[nipu bhai mcq 457]*  
    (a) Bit-oriented  
    (b) Code dependent  
@@ -7507,7 +9115,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) None of these
 
    answer: a — Bit-oriented  
-   explanation: **Correct answer: (a) Bit-oriented.** HDLC treats the frame as a plain stream of bits and marks its edges with a special bit pattern called a *flag* (01111110).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Bit-oriented.** HDLC treats the frame as a plain stream of bits and marks its edges with a special bit pattern called a *flag* (01111110).
 
    **Why it is right**
 
@@ -7528,6 +9140,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Works on point-to-point and multipoint links, half- and full-duplex.
    - PPP is derived from HDLC but is byte-oriented.
 
+   </details>
+
 6. **Bit stuffing refers to** *[nipu bhai mcq 457]*  
    (a) Inserting a '0' in user stream to differentiate it with a flag  
    (b) Inserting a '0' in flag stream to avoid ambiguity  
@@ -7535,7 +9149,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Appending a nibble to the use data stream
 
    answer: a — Inserting a '0' in user stream to differentiate it with a flag  
-   explanation: **Correct answer: (a) Inserting a '0' in user stream to differentiate it with a flag.** In bit stuffing, the sender adds a 0 into the *data* after every five 1s in a row, so the data can never look like the flag 01111110.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Inserting a '0' in user stream to differentiate it with a flag.** In bit stuffing, the sender adds a 0 into the *data* after every five 1s in a row, so the data can never look like the flag 01111110.
 
    **Why it is right**
 
@@ -7565,6 +9183,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    | What is inserted | 0 after five 1s | ESC byte before a flag/ESC byte in data |
    | Removed by | Receiver | Receiver |
 
+   </details>
+
 7. **The maximum window size for data transmission using—** *[nipu bhai mcq 458]*  
    (a) Selective repeat protocol with n bit frame sequence number is 2^n-1.  
    (b) Go-Back N protocol is N  
@@ -7572,7 +9192,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Go-Back N Protocol is log₂(N).
 
    answer: a, b, c — Selective repeat protocol with n bit frame sequence number is 2^n-1.; Go-Back N protocol is N; Stop and wait ARQ Protocol is1.  
-   explanation: **Correct answer: (a), (b) and (c).** Only (d) is false. A window size is never a logarithm like $\log_2 N$; it is a count of frames.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a), (b) and (c).** Only (d) is false. A window size is never a logarithm like $\log_2 N$; it is a count of frames.
 
    A *sliding window protocol* lets the sender send several frames before it waits for an *acknowledgement* (ACK, a "got it" message). The *window size* is how many unacknowledged frames can be "in flight" at the same time. With an *n-bit sequence number*, frames are numbered from 0 to $2^n - 1$, so there are $2^n$ different numbers. The window must be small enough that the receiver never confuses an old frame with a new one that reuses the same number.
 
@@ -7594,6 +9218,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Sequence numbers needed: Go-Back-N needs at least N + 1; Selective Repeat needs at least 2N.
    - Go-Back-N resends the lost frame **and every frame after it**; Selective Repeat resends **only** the lost frame.
 
+   </details>
+
 8. **The maximum window size for data transmission using selective reject protocol with n bit frame, sequence number is —** *[nipu bhai mcq 458]*  
    (a) 2^n  
    (b) 2^(n-1)  
@@ -7601,7 +9227,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) 2^(n-2)
 
    answer: b — 2^(n-1)  
-   explanation: **Correct answer: (b) $2^{(n-1)}$.** In Selective Repeat (also called *selective reject*), the window can be at most half of the sequence number space.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) $2^{(n-1)}$.** In Selective Repeat (also called *selective reject*), the window can be at most half of the sequence number space.
 
    With an *n-bit sequence number*, frames are numbered 0 to $2^n - 1$, so there are $2^n$ numbers. In Selective Repeat **both** the sender and the receiver keep a window of size N, and the receiver stores (buffers) frames that arrive out of order. If the window were bigger than half the number space, the receiver's new window could overlap its old one. Then a *retransmitted* old frame (sent again because its ACK was lost) would look like a brand-new frame with the same number, and wrong data would be accepted. Keeping the window at $2^n / 2 = 2^{(n-1)}$ makes the old and new windows never overlap.
 
@@ -7621,6 +9251,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Selective Repeat: sender window = receiver window $\le 2^{(n-1)}$.
    - Rule of thumb: sequence numbers needed $\ge$ sender window + receiver window.
 
+   </details>
+
 9. **What is the main purpose of a data link content monitor?** *[nipu bhai mcq 459]*  
    (a) To detect problems in protocols.  
    (b) To determine the type of transmission used in data link  
@@ -7628,7 +9260,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) To determine the flow of data
 
    answer: a — To detect problems in protocols.  
-   explanation: **Correct answer: (a) To detect problems in protocols.** A data link content monitor watches the frames on a link so that faults in the protocol can be found.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) To detect problems in protocols.** A data link content monitor watches the frames on a link so that faults in the protocol can be found.
 
    A *data link* is the connection between two directly connected devices, and the *data link protocol* is the set of rules they follow to exchange frames (for example HDLC or PPP). A *content monitor* (also called a protocol analyser) is a test device that sits on the link, captures every frame, and shows what is inside it: addresses, control fields, sequence numbers and data. An engineer reads this output to see whether the devices obey the protocol rules, for example whether frames are lost, repeated, badly formed or answered at the wrong time. So its main job is **troubleshooting protocol problems**.
 
@@ -7642,6 +9278,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Data link layer jobs: framing, physical (MAC) addressing, error detection (CRC), flow control and access control.
    - Common data link protocols: HDLC, PPP, Ethernet (IEEE 802.3), Wi-Fi (IEEE 802.11).
 
+   </details>
+
 10. **On a wireless link, the probability of packet error is 0.2. A stop-and-wait protocol is used to transfer data across the link. The channel condition is assumed to be independent from transmission to transmission. What is the average number of transmission attempts required to transfer 100 packets?** *[nipu bhai mcq 477]*  
    (a) 100  
    (b) 125  
@@ -7649,7 +9287,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) 200
 
    answer: b — 125  
-   explanation: **Correct answer: (b) 125.** If each try fails with probability 0.2, one packet needs on average $1 / (1 - 0.2) = 1.25$ tries, so 100 packets need $100 \times 1.25 = 125$ tries.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 125.** If each try fails with probability 0.2, one packet needs on average $1 / (1 - 0.2) = 1.25$ tries, so 100 packets need $100 \times 1.25 = 125$ tries.
 
    In *Stop-and-Wait ARQ* the sender sends one packet and waits. If the packet is damaged, it is sent again, and this repeats until it gets through. Each try is independent (the question says so), and each try succeeds with probability $1 - P$, where $P$ is the packet error probability. The number of tries until the first success follows a *geometric distribution*, whose average is $1 / (1 - P)$.
 
@@ -7669,6 +9311,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Average **retransmissions** per packet $= \dfrac{P}{1 - P}$ (here $0.25$, so 25 extra tries for 100 packets).
    - A common trap: $100 \times (1 + P) = 120$ is wrong, because a resent packet can fail again.
 
+   </details>
+
 11. **In a sliding window ARQ scheme, the transmitter's window size is N and the receiver's window size is M. The minimum number of distinct sequence numbers required to ensure correct operation of the ARQ scheme is** *[nipu bhai mcq 466]*  
    (a) min (M, N)  
    (b) max (M, N)  
@@ -7676,7 +9320,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) MN
 
    answer: c — M + N  
-   explanation: **Correct answer: (c) M + N.** The sender and the receiver windows must never share a sequence number, so at least M + N different numbers are needed.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) M + N.** The sender and the receiver windows must never share a sequence number, so at least M + N different numbers are needed.
 
    In a *sliding window ARQ* scheme the sender may have up to **N** frames sent but not yet acknowledged, and the receiver may be waiting to accept up to **M** new frames. Think of the worst case: the receiver has received all N frames and moved its window forward by N, but all the ACKs are lost. The sender times out and resends the **old** N frames. If any old frame number also appears in the receiver's **new** window of M numbers, the receiver will wrongly accept a duplicate as new data. To stop this, the old N numbers and the new M numbers must all be different, so we need at least $N + M$ distinct sequence numbers.
 
@@ -7693,6 +9341,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Bits needed $= \lceil \log_2(M + N) \rceil$.
    - Stop-and-Wait: 1 + 1 = 2 numbers, so 1 bit is enough.
 
+   </details>
+
 ## Routing Protocols (10)
 
 1. **During IP forwarding by router, which header field is updated?** *[nipu bhai mcq clouditorg exam]*  
@@ -7702,7 +9352,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Checksum
 
    answer: d — Checksum  
-   explanation: **Correct answer: (d) Checksum.** Each router lowers the TTL by 1, so the IP header changes, and the header checksum must be recalculated.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Checksum.** Each router lowers the TTL by 1, so the IP header changes, and the header checksum must be recalculated.
 
    When a router forwards an IPv4 packet it looks at the destination address, picks the next hop, and before sending it on it does two things to the header:
    - It reduces the **TTL** (*Time To Live*, a hop counter) by 1. If TTL becomes 0, the packet is dropped and an ICMP "Time Exceeded" message is sent back.
@@ -7726,6 +9380,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
 
    - IPv6 has no header checksum, so its routers only lower the *Hop Limit*.
 
+   </details>
+
 2. **When is it prominent to use border gateway protocol?** *[nipu bhai mcq 493]*  
    (a) When AS is not aware of path selection  
    (b) When routers have less capacity  
@@ -7733,7 +9389,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) when autonomous system is transit AS
 
    answer: d — when autonomous system is transit AS  
-   explanation: **Correct answer: (d) When the autonomous system is a transit AS.** BGP is most important for an AS that carries other networks' traffic across itself.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) When the autonomous system is a transit AS.** BGP is most important for an AS that carries other networks' traffic across itself.
 
    An *autonomous system (AS)* is a group of networks run by one organisation under one routing policy, such as an ISP or a large university. *BGP (Border Gateway Protocol)* is the routing protocol used **between** autonomous systems, so it is called an *inter-domain* or *exterior gateway* protocol. It is a *path vector* protocol: each route carries the list of ASes it passes through.
 
@@ -7750,6 +9410,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Interior protocols (inside one AS): RIP, OSPF, EIGRP, IS-IS.
    - AS types: stub (one connection), multihomed (several connections, no transit), transit (carries others' traffic).
 
+   </details>
+
 3. **Adaptive or dynamic directory used in packet routing changes** *[nipu bhai mcq 457]*  
    (a) Within each user session  
    (b) With each user session  
@@ -7757,7 +9419,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) None of these
 
    answer: a — Within each user session  
-   explanation: **Correct answer: (a) Within each user session.** An adaptive (dynamic) routing directory is updated while a session is running, as network conditions change.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Within each user session.** An adaptive (dynamic) routing directory is updated while a session is running, as network conditions change.
 
    A *routing directory* (routing table) tells a node which path to use to reach a destination. There are two kinds:
    - **Static (non-adaptive):** the table is built once, for example when the system is set up, and does not change by itself.
@@ -7775,6 +9441,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Dynamic (adaptive) routing: built by protocols such as RIP, OSPF and BGP; reacts to failures and congestion.
    - Datagram networks decide the route for **each packet**; virtual circuit networks decide it once, at **connection setup**.
 
+   </details>
+
 4. **The main characteristic of routing algorithm is the following:** *[nipu bhai mcq 467]*  
    (a) The algorithm should produce results in a stable manner in varying traffic conditions.  
    (b) The algorithm must be fair in selecting routes.  
@@ -7782,7 +9450,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) All of these
 
    answer: d — All of these  
-   explanation: **Correct answer: (d) All of these.** A good routing algorithm must be stable, fair and robust to topology changes, so all three statements are desired properties.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of these.** A good routing algorithm must be stable, fair and robust to topology changes, so all three statements are desired properties.
 
    A *routing algorithm* is the method a router uses to decide which output line an incoming packet should go to. Standard textbooks list the properties that a good routing algorithm should have:
    - **Correctness:** it must deliver packets to the right destination.
@@ -7800,6 +9472,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Adaptive algorithms: distance vector (RIP, uses Bellman-Ford) and link state (OSPF, uses Dijkstra).
    - Flooding is very robust but creates many duplicate packets.
 
+   </details>
+
 5. **RIP is** *[nipu bhai mcq 468]*  
    (a) Protocol used for transmission of IP datagram across a serial line  
    (b) Resource information protocol  
@@ -7807,7 +9481,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Protocol used to exchanger information between the layers
 
    answer: c — Protocol used to exchange information between the routers  
-   explanation: **Correct answer: (c) Protocol used to exchange information between the routers.** RIP (Routing Information Protocol) lets routers share their routing tables with neighbouring routers.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Protocol used to exchange information between the routers.** RIP (Routing Information Protocol) lets routers share their routing tables with neighbouring routers.
 
    RIP is one of the oldest *dynamic routing protocols*. It is a *distance vector* protocol: each router keeps a list (vector) of the distance to every network, and sends this list to its direct neighbours. Distance is measured in **hops**, which means the number of routers a packet must pass through. Each router uses the neighbours' lists to build its own best routes using the Bellman-Ford method. RIP is used inside one autonomous system, so it is an *interior gateway protocol (IGP)*.
 
@@ -7823,6 +9501,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - RIPv1 is *classful* and broadcasts; RIPv2 is *classless* (supports VLSM) and uses multicast 224.0.0.9.
    - Administrative distance of RIP on Cisco routers: 120.
 
+   </details>
+
 6. **Count to infinity is a problem associated with** *[nipu bhai mcq 473]*  
    (a) link state routing protocol  
    (b) distance vector routing protocol  
@@ -7830,7 +9510,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) TCP for congestion control
 
    answer: b — distance vector routing protocol  
-   explanation: **Correct answer: (b) distance vector routing protocol.** Count to infinity is a routing loop where routers keep raising a bad route's distance step by step, and it happens in distance vector protocols such as RIP.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) distance vector routing protocol.** Count to infinity is a routing loop where routers keep raising a bad route's distance step by step, and it happens in distance vector protocols such as RIP.
 
    In *distance vector routing* a router does not see the whole network. It only knows what its neighbours tell it ("I can reach X in d hops"). This "routing by rumour" causes trouble when a link breaks.
 
@@ -7857,6 +9541,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Fixes: **split horizon** (do not send a route back to the neighbour you learned it from), **route poisoning** (advertise a dead route as 16), **poison reverse**, **hold-down timers** and **triggered updates**.
    - Good news travels fast, bad news travels slowly in distance vector routing.
 
+   </details>
+
 7. **Which OSPF show command describes a list of OSPF adjacencies?** *[nipu bhai mcq 490]*  
    (a) Show ip ospf interface  
    (b) Show ip ospf  
@@ -7864,7 +9550,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Show ip ospf neighbor
 
    answer: d — Show ip ospf neighbor  
-   explanation: **Correct answer: (d) show ip ospf neighbor.** This Cisco command lists every OSPF neighbour of the router and the state of each adjacency.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) show ip ospf neighbor.** This Cisco command lists every OSPF neighbour of the router and the state of each adjacency.
 
    *OSPF (Open Shortest Path First)* is a link state routing protocol. Before routers swap routing information they must form a *neighbour relationship* and then an *adjacency*, which means they agree to exchange their link state databases. The command `show ip ospf neighbor` shows, for each neighbour, its router ID, priority, state (for example `FULL` or `2WAY`), dead timer, IP address and the interface used. A state of **FULL** means the adjacency is complete.
 
@@ -7885,6 +9575,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - OSPF neighbour states in order: Down, Init, 2-Way, ExStart, Exchange, Loading, Full.
    - OSPF uses IP protocol number **89**, multicast 224.0.0.5 (all OSPF routers) and 224.0.0.6 (DR/BDR).
 
+   </details>
+
 8. **Which protocol gives a full route table update every 30 seconds?** *[nipu bhai mcq 493]*  
    (a) IEGRP  
    (b) RIP  
@@ -7892,7 +9584,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) IP
 
    answer: b — RIP  
-   explanation: **Correct answer: (b) RIP.** RIP (Routing Information Protocol) sends its complete routing table to its neighbours every 30 seconds.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) RIP.** RIP (Routing Information Protocol) sends its complete routing table to its neighbours every 30 seconds.
 
    RIP is a *distance vector* routing protocol. It does not send small change messages only; by default every router *periodically* sends its **whole** routing table to its neighbours every 30 seconds, whether anything has changed or not. Neighbours use these tables to find the route with the fewest hops. This regular full update is simple but wastes bandwidth on large networks, which is one reason RIP is used only in small networks.
 
@@ -7913,6 +9609,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - OSPF sends updates only when something changes, plus a refresh every **30 minutes**.
    - RIP: max 15 hops, UDP port 520.
 
+   </details>
+
 9. **Which of the following is an advantage of the link state routing?** *[nipu bhai mcq 494]*  
    (a) Uses more memory  
    (b) Flood of advertisements  
@@ -7920,7 +9618,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Need for administrator
 
    answer: c — Less routing loops  
-   explanation: **Correct answer: (c) Less routing loops.** In link state routing every router knows the full network map, so routing loops are much less likely than in distance vector routing.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Less routing loops.** In link state routing every router knows the full network map, so routing loops are much less likely than in distance vector routing.
 
    In *link state routing* (used by OSPF and IS-IS), each router sends *link state advertisements (LSAs)* describing its own links to **all** routers in the area. This is called *flooding*. Every router therefore builds the same complete map (the link state database) and runs **Dijkstra's shortest path algorithm** on it by itself. Because no router depends on second-hand "rumours" from neighbours, the wrong beliefs that cause loops and the count-to-infinity problem rarely happen, and the network *converges* (agrees on new routes) quickly.
 
@@ -7941,6 +9643,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    | CPU and memory | low | high |
    | Examples | RIP, IGRP | OSPF, IS-IS |
 
+   </details>
+
 10. **During normal IP packet forwarding by routers which of the following packet fields are updated** *[nipu bhai mcq 468]*  
    (a) IP header source address  
    (b) IP header destination address  
@@ -7948,7 +9652,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) IP header check sum
 
    answer: c, d — IP header TTL; IP header check sum  
-   explanation: **Correct answer: (c) IP header TTL and (d) IP header checksum.** A router lowers the TTL by 1 at every hop, and because the header has changed it must also recompute the header checksum. If only one option may be marked, TTL is the field the router changes on purpose, and the checksum changes as a result.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) IP header TTL and (d) IP header checksum.** A router lowers the TTL by 1 at every hop, and because the header has changed it must also recompute the header checksum. If only one option may be marked, TTL is the field the router changes on purpose, and the checksum changes as a result.
 
    An IPv4 packet starts with a *header* that carries control information. When a router forwards a packet it:
    - reads the **destination address** to choose the next hop (it does not change it);
@@ -7967,6 +9675,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - IPv4 header size: 20 bytes minimum, 60 bytes maximum.
    - IPv6 removed the header checksum to make forwarding faster; TTL became *Hop Limit*.
 
+   </details>
+
 ## Error Detection & Correction (8)
 
 1. **Which statement is true about error detection techniques?** *[nipu bhai mcq clouditorg exam]*  
@@ -7976,7 +9686,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) All of these
 
    answer: none of the printed options is correct — see the explanation  
-   explanation: **Correct answer: none of the options is true.** Each statement (a), (b) and (c) is false, so (d) "All of these" is also wrong. The question is flawed.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: none of the options is true.** Each statement (a), (b) and (c) is false, so (d) "All of these" is also wrong. The question is flawed.
 
    *Error detection* means finding out that bits were changed during transmission. *Error correction* means also finding **which** bits changed and fixing them. Check each statement:
 
@@ -7997,6 +9711,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
 
    - To detect $s$ errors you need $d_{min} \ge s + 1$; to correct $t$ errors you need $d_{min} \ge 2t + 1$.
 
+   </details>
+
 2. **Minimum number of parity bits needed in a Hamming code for 7 data bits is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
    (a) 5  
    (b) 3  
@@ -8004,7 +9720,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) 7
 
    answer: c — 4  
-   explanation: **Correct answer: (c) 4.** The number of parity bits $r$ must satisfy $2^r \ge m + r + 1$; for $m = 7$ data bits the smallest such $r$ is 4.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 4.** The number of parity bits $r$ must satisfy $2^r \ge m + r + 1$; for $m = 7$ data bits the smallest such $r$ is 4.
 
    In a *Hamming code* we add *parity bits* (also called redundant bits) to the data. Together, the parity bits must be able to point to any single bit that went wrong, or say "no error". With $r$ parity bits we can make $2^r$ different patterns. We need one pattern for each of the $m + r$ bit positions plus one for "no error", so:
 
@@ -8032,6 +9752,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - 7 data bits: 4 parity bits, (11,7) code. 11 data bits: 4 parity bits, (15,11) code. 16 data bits: 5 parity bits.
    - Parity bit $R_k$ checks every position whose binary form has that bit set, e.g. R1 checks 1, 3, 5, 7, 9, 11.
 
+   </details>
+
 3. **Hamming distance is** *[nipu bhai mcq 616], [nipu bhai mcq 628]*  
    (a) A theoretical way of measuring errors  
    (b) A technique for assigning codes to a se items known to occur with a given probab  
@@ -8039,7 +9761,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) None of the above
 
    answer: a — A theoretical way of measuring errors  
-   explanation: **Correct answer: (a) A theoretical way of measuring errors.** Hamming distance counts how many positions differ between two strings, so it measures how many errors turned one into the other.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) A theoretical way of measuring errors.** Hamming distance counts how many positions differ between two strings, so it measures how many errors turned one into the other.
 
    The *Hamming distance* between two strings of the same length is the number of positions where their symbols are different. For bit strings you can find it by XOR-ing them and counting the 1s. For example, `1011` and `1001` differ in one position, so their distance is 1.
 
@@ -8058,6 +9784,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Hamming distance of two bit strings = number of 1s in their XOR.
    - *Hamming weight* = number of 1s in a single string.
 
+   </details>
+
 4. **In CRC if the data unit is 100111001 and the divisor is 1011 then what is dividend at the receiver?** *[nipu bhai mcq 452]*  
    (a) 100111001101  
    (b) 100111001011  
@@ -8065,7 +9793,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) 100111001110
 
    answer: b — 100111001011  
-   explanation: **Correct answer: (b) 100111001011.** The CRC remainder is 011, and the sender attaches it to the data, so the receiver gets (and divides) 100111001 followed by 011.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 100111001011.** The CRC remainder is 011, and the sender attaches it to the data, so the receiver gets (and divides) 100111001 followed by 011.
 
    *CRC (Cyclic Redundancy Check)* works like long division in binary, using XOR instead of subtraction. The divisor 1011 has 4 bits, so its degree is 3. The sender:
 
@@ -8100,6 +9832,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Receiver remainder 0 means accept; non-zero means error.
    - CRC detects all single-bit errors, all double-bit errors (with a good generator) and all burst errors of length $\le$ degree of the generator.
 
+   </details>
+
 5. **Error detection at the data link layer is achieved by** *[nipu bhai mcq 454]*  
    (a) Bit Stuffing  
    (b) Hamming codes  
@@ -8107,7 +9841,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Equalization
 
    answer: c — Cyclic Redundancy Codes  
-   explanation: **Correct answer: (c) Cyclic Redundancy Codes.** The data link layer adds a CRC field to every frame so the receiver can detect damaged frames.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Cyclic Redundancy Codes.** The data link layer adds a CRC field to every frame so the receiver can detect damaged frames.
 
    The *data link layer* (layer 2 of OSI) moves frames between two directly connected devices. At the end of each frame it adds a *trailer* called the *FCS (Frame Check Sequence)*, which holds a CRC value. The receiver recalculates the CRC; if it does not match, the frame is discarded or a retransmission is requested. Ethernet, for example, uses a 32-bit CRC (CRC-32). CRC is popular because it is cheap to compute in hardware and catches burst errors very well.
 
@@ -8122,6 +9860,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Error detection at layers: data link uses CRC; IP, TCP and UDP use a 16-bit checksum.
    - Framing methods: character count, byte (character) stuffing, bit stuffing.
 
+   </details>
+
 6. **The Hamming distance between 001111 and 010011 is** *[nipu bhai mcq 455]*  
    (a) 1  
    (b) 2  
@@ -8129,7 +9869,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) 4
 
    answer: c — 3  
-   explanation: **Correct answer: (c) 3.** XOR the two strings and count the 1s: `001111` XOR `010011` = `011100`, which has three 1s.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 3.** XOR the two strings and count the 1s: `001111` XOR `010011` = `011100`, which has three 1s.
 
    The *Hamming distance* between two bit strings of the same length is the number of positions where the bits differ. The easy way to find it is the XOR operation: XOR gives 1 where the bits differ and 0 where they match.
 
@@ -8150,6 +9894,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Detect $s$ errors: $d_{min} \ge s + 1$. Correct $t$ errors: $d_{min} \ge 2t + 1$.
    - Example: $d_{min} = 3$ detects 2 and corrects 1 error; $d_{min} = 5$ corrects 2 errors.
 
+   </details>
+
 7. **Minimum hamming distance method is used for connection of** *[nipu bhai mcq 614], [nipu bhai mcq 627]*  
    (a) Syntactic errors  
    (b) Semantic errors  
@@ -8157,7 +9903,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) Transcription errors
 
    answer: a — Syntactic errors  
-   explanation: **Correct answer: (a) Syntactic errors.** A compiler uses minimum Hamming distance to repair misspelled tokens, which are syntax errors. (The word "connection" in the question is a typo for "correction".)
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Syntactic errors.** A compiler uses minimum Hamming distance to repair misspelled tokens, which are syntax errors. (The word "connection" in the question is a typo for "correction".)
 
    A *syntactic error* (syntax error) breaks the grammar rules of a programming language, for example a misspelled keyword or a missing semicolon. When the *parser* (syntax analyser) finds an unknown token, it can try *minimum distance error correction*: it picks the valid token that needs the fewest single-character changes. For example `whlie` is closest to `while`, and `itn` is closest to `int`. The number of changes needed is a distance measure in the same spirit as Hamming distance.
 
@@ -8177,6 +9927,8 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
 
    - Parser recovery methods: panic mode, phrase level, error productions, global correction.
 
+   </details>
+
 8. **A sender uses CRC for error detection. Which statement is correct?** *[nipu bhai mcq 758]*  
    (a) CRC can always correct any number of errors  
    (b) CRC is primarily an error-detection technique  
@@ -8184,7 +9936,11 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    (d) CRC eliminates the need for retransmission
 
    answer: b — CRC is primarily an error-detection technique  
-   explanation: **Correct answer: (b) CRC is primarily an error-detection technique.** CRC tells the receiver that a frame is damaged, but it does not tell which bits are wrong, so it cannot fix them.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) CRC is primarily an error-detection technique.** CRC tells the receiver that a frame is damaged, but it does not tell which bits are wrong, so it cannot fix them.
 
    *CRC (Cyclic Redundancy Check)* treats the data as one long binary number and divides it by a fixed *generator* polynomial using XOR. The remainder (the CRC bits) is sent with the data. The receiver divides the received frame by the same generator. A zero remainder means "no error found"; a non-zero remainder means "error". The receiver then drops the frame, and a protocol such as *ARQ (Automatic Repeat reQuest)* makes the sender transmit it again.
 
@@ -8198,3 +9954,5 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    - Detection and correction: Hamming code, Reed-Solomon, convolutional codes (used in forward error correction, FEC).
    - Common generators: CRC-8, CRC-16, CRC-CCITT, CRC-32 (Ethernet).
    - CRC catches all burst errors whose length is at most the degree of the generator.
+
+   </details>
