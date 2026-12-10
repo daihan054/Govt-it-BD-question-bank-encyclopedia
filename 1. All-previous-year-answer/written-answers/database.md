@@ -1,8 +1,8 @@
 <!-- TOC START -->
-**Table of Contents** — 20 subtopics · 315 questions
+**Table of Contents** — 20 subtopics · 319 questions
 
-- [SQL Queries (99)](#sql-queries-99)
-  - [SQL Query Writing Practice (85)](#sql-query-writing-practice-85)
+- [SQL Queries (103)](#sql-queries-103)
+  - [SQL Query Writing Practice (89)](#sql-query-writing-practice-89)
   - [SQL Output Analysis & Query Tracing (8)](#sql-output-analysis--query-tracing-8)
   - [Views, DDL & Relational Algebra Concepts (6)](#views-ddl--relational-algebra-concepts-6)
 - [Keys in DBMS (34)](#keys-in-dbms-34)
@@ -35,9 +35,9 @@
 
 ---
 
-## SQL Queries (99)
+## SQL Queries (103)
 
-### SQL Query Writing Practice (85)
+### SQL Query Writing Practice (89)
 
 1. **Write an SQL query to retrieve employees whose salary is greater than the average salary of their respective department from an employees table (Columns: employee_id, name, salary, department).** *[Combined Bank Assistant Network Engineer 16-10-2026]*
 
@@ -6030,7 +6030,7 @@ Answer: Duplicate rows are found by grouping on the columns that define a duplic
     ALTER TABLE student ADD CONSTRAINT uq_student UNIQUE (name, gpa);
     ```
 
-81. **Given a database table with some column** *[BTCL Assistant Manager (Technical) 2017 compact it 1256 (ET: N/A)]*
+81. **Given a database table with some column** *[BTCL Assistant Manager (Technical) 2017 compact it 1256 (ET: N/A)], [BTCL Assistant Engineer (CSE) 10.01.2017]*
    a. find out the min salary from table
    b. find out a matched string
 
@@ -6093,7 +6093,7 @@ Answer: Duplicate rows are found by grouping on the columns that define a duplic
     - Case sensitivity depends on the column's collation, not on the operator. MySQL's default collation is case-insensitive; PostgreSQL is case-sensitive and provides `ILIKE`.
     - To search for a literal `%` or `_`, escape it: `WHERE code LIKE '50\%%' ESCAPE '\'`.
 
-82. **Probably a SQL query** *[BTCL Assistant Manager (Technical) 2017 compact it 1256 (ET: N/A)]*
+82. **Probably a SQL query** *[BTCL Assistant Manager (Technical) 2017 compact it 1256 (ET: N/A)], [BTCL Assistant Engineer (CSE) 10.01.2017]*
    (a) Show the branch name with the minimum balance
    (b) Select all dept_name, roll from Student
 
@@ -6172,7 +6172,304 @@ Answer: Duplicate rows are found by grouping on the columns that define a duplic
     ```
     - Note that `DISTINCT` applies to the whole selected row, not to a single column: `SELECT DISTINCT dept_name, roll` removes duplicate `pairs`, which for a unique roll number removes nothing at all.
 
-83. **Write a SQL query to get second highest salary from Employee table.** *[BCC Assistant Programmer 2017 compact it 1257 (ET: N/A)]*
+83. **Salesperson (ID, Name, Age, Salary), Customer (ID, Name, City, Industry, Type), Orders (Number, order_date, cust_id, salesperson_id, Amount). Given table above find the following:** *[BTCL Assistant Engineer (CSE) 10.01.2017]*
+   a) The names of all salespeople that have an order with Samsonic.
+   b) The names of all salespeople that do not have any order with Samsonic.
+   c) The name of all salespeople that have 2 or more orders.
+
+    Answer: All three parts work on the same three tables. `Orders` is the bridge: it holds `cust_id` (which customer) and `salesperson_id` (which salesperson), so every question becomes "join through Orders, then filter".
+
+    The three tables
+    ```
+    Salesperson (ID, Name, Age, Salary)
+    Customer    (ID, Name, City, Industry, Type)
+    Orders      (Number, order_date, cust_id, salesperson_id, Amount)
+
+              Salesperson.ID  <---  Orders.salesperson_id
+              Customer.ID     <---  Orders.cust_id
+    ```
+
+    (a) Salespeople who HAVE an order with Samsonic
+    ```sql
+    SELECT DISTINCT s.Name
+    FROM   Salesperson s
+           JOIN Orders   o ON o.salesperson_id = s.ID
+           JOIN Customer c ON c.ID = o.cust_id
+    WHERE  c.Name = 'Samsonic';
+    ```
+    - Line by line: start from `Salesperson`, attach each of that person's orders, attach the customer each order belongs to, then keep only the rows whose customer is Samsonic.
+    - `DISTINCT` is needed because a salesperson who sold to Samsonic three times would otherwise appear three times.
+
+    Same thing written with a subquery
+    ```sql
+    SELECT Name
+    FROM   Salesperson
+    WHERE  ID IN (SELECT o.salesperson_id
+                  FROM   Orders o
+                         JOIN Customer c ON c.ID = o.cust_id
+                  WHERE  c.Name = 'Samsonic');
+    ```
+
+    (b) Salespeople who have NO order with Samsonic
+    ```sql
+    SELECT Name
+    FROM   Salesperson
+    WHERE  ID NOT IN (SELECT o.salesperson_id
+                      FROM   Orders o
+                             JOIN Customer c ON c.ID = o.cust_id
+                      WHERE  c.Name = 'Samsonic'
+                        AND  o.salesperson_id IS NOT NULL);
+    ```
+    - This is simply the complement of (a): build the list of IDs that **did** sell to Samsonic, then keep everyone who is not in that list.
+    - The `IS NOT NULL` guard matters. If the subquery returns even one `NULL`, `NOT IN` returns unknown for every row and the whole query comes back **empty**. This is the single most common mistake in this question.
+
+    Safer version using NOT EXISTS
+    ```sql
+    SELECT s.Name
+    FROM   Salesperson s
+    WHERE  NOT EXISTS (SELECT 1
+                       FROM   Orders o
+                              JOIN Customer c ON c.ID = o.cust_id
+                       WHERE  o.salesperson_id = s.ID
+                         AND  c.Name = 'Samsonic');
+    ```
+    - `NOT EXISTS` handles `NULL` correctly on its own, so it needs no extra guard. It also includes salespeople who have no orders at all, which `(b)` wants.
+
+    (c) Salespeople with 2 or more orders
+    ```sql
+    SELECT   s.Name, COUNT(*) AS order_count
+    FROM     Salesperson s
+             JOIN Orders o ON o.salesperson_id = s.ID
+    GROUP BY s.ID, s.Name
+    HAVING   COUNT(*) >= 2;
+    ```
+    - `GROUP BY` collects all the rows belonging to one salesperson into a single group; `COUNT(*)` counts the orders in that group; `HAVING` then throws away the groups with fewer than two.
+    - Group by `s.ID` as well as `s.Name`, so two different salespeople who happen to share a name are not merged.
+
+    Worked example
+    ```
+    Salesperson                      Customer
+    +----+--------+                  +----+-----------+
+    | ID | Name   |                  | ID | Name      |
+    +----+--------+                  +----+-----------+
+    |  1 | Abe    |                  | 4  | Samsonic  |
+    |  2 | Bob    |                  | 6  | Panasung  |
+    |  5 | Chris  |                  | 7  | Samantha  |
+    |  7 | Dan    |                  +----+-----------+
+    +----+--------+
+
+    Orders
+    +--------+---------+----------------+
+    | Number | cust_id | salesperson_id |
+    +--------+---------+----------------+
+    |  10    |    4    |       2        |   Bob   -> Samsonic
+    |  20    |    4    |       5        |   Chris -> Samsonic
+    |  30    |    7    |       1        |   Abe   -> Samantha
+    |  40    |    6    |       5        |   Chris -> Panasung
+    +--------+---------+----------------+
+
+    (a) -> Bob, Chris
+    (b) -> Abe, Dan          (Dan has no orders at all, so he still qualifies)
+    (c) -> Chris             (2 orders; everyone else has 1 or 0)
+    ```
+
+    Points to note
+    - `WHERE` filters individual rows; `HAVING` filters whole groups. Writing `WHERE COUNT(*) >= 2` is a syntax error.
+    - In (b), a `LEFT JOIN ... WHERE o.Number IS NULL` pattern finds salespeople with **no orders at all** — that is a different question. Use `NOT EXISTS` when you mean "no order with this particular customer".
+    - Customer names are not unique in general. If two customers were both called Samsonic, all of their orders would be included, which is usually what the question intends.
+
+84. **What is query to display even rows from the employees table?** *[BTCL Assistant Engineer (CSE) 10.01.2017]*
+
+    Answer: A table has no built-in idea of "row 1, row 2, row 3", so you must first give every row a number yourself, then keep the rows whose number divides exactly by 2. The modern way is the `ROW_NUMBER()` window function.
+
+    Standard answer (works in MySQL 8.0+, SQL Server, Oracle, PostgreSQL)
+    ```sql
+    SELECT *
+    FROM ( SELECT e.*,
+                  ROW_NUMBER() OVER (ORDER BY emp_id) AS rn
+           FROM   employees e ) t
+    WHERE MOD(t.rn, 2) = 0;
+    ```
+    - `ROW_NUMBER() OVER (ORDER BY emp_id)` hands out 1, 2, 3, 4 ... in order of `emp_id`.
+    - The inner query must be wrapped in a subquery, because a window function cannot be used inside `WHERE` directly.
+    - `MOD(rn, 2) = 0` keeps 2, 4, 6 ... which are the even rows. In SQL Server write `t.rn % 2 = 0` instead, because SQL Server has no `MOD` function.
+    - For odd rows just change it to `= 1`.
+
+    If the table already has a numeric ID column
+    ```sql
+    SELECT *
+    FROM   employees
+    WHERE  MOD(emp_id, 2) = 0;
+    ```
+    - This is much simpler, but it means "rows whose **ID** is even", not "rows in even **positions**". They are only the same thing when the IDs are 1, 2, 3 ... with no gaps.
+
+    Oracle, older style
+    ```sql
+    SELECT *
+    FROM ( SELECT ROWNUM AS rn, e.* FROM employees e ) t
+    WHERE MOD(t.rn, 2) = 0;
+    ```
+    - `ROWNUM` is assigned while rows are being fetched, so `WHERE MOD(ROWNUM,2)=0` written directly is always empty — it must be wrapped in a subquery first.
+
+    MySQL 5.x, using a user variable
+    ```sql
+    SELECT *
+    FROM ( SELECT @rn := @rn + 1 AS rn, e.*
+           FROM   employees e, (SELECT @rn := 0) init
+           ORDER  BY e.emp_id ) t
+    WHERE MOD(t.rn, 2) = 0;
+    ```
+
+    Worked example
+    ```
+    employees                 after ROW_NUMBER()        even rows kept
+    +--------+--------+       +----+--------+--------+  +--------+--------+
+    | emp_id | name   |       | rn | emp_id | name   |  | emp_id | name   |
+    +--------+--------+       +----+--------+--------+  +--------+--------+
+    |  101   | Rahim  |       |  1 |  101   | Rahim  |  |  102   | Karim  |
+    |  102   | Karim  |  -->  |  2 |  102   | Karim  |->|  107   | Nadia  |
+    |  105   | Jamal  |       |  3 |  105   | Jamal  |  +--------+--------+
+    |  107   | Nadia  |       |  4 |  107   | Nadia  |
+    +--------+--------+       +----+--------+--------+
+    ```
+
+    Points to note
+    - Always put an `ORDER BY` inside `ROW_NUMBER()`. Without it the database may return rows in any order, so "even rows" would change from run to run.
+    - Note the difference the example shows: row 4 is `emp_id = 107`, which is an **odd** ID sitting in an **even** position. Read the question carefully to see which one is wanted.
+    - Window functions need MySQL 8.0 or later. On an older MySQL use the user-variable version above.
+
+85. **How to get distinct records from the employees table without using distinct keyword.** *[BTCL Assistant Engineer (CSE) 10.01.2017]*
+
+    Answer: `GROUP BY` on every selected column is the simplest replacement for `DISTINCT`. `UNION`, `ROW_NUMBER()` and a correlated subquery do the same job in other ways.
+
+    Method 1 — GROUP BY (the expected answer)
+    ```sql
+    SELECT   emp_name, dept_id, salary
+    FROM     employees
+    GROUP BY emp_name, dept_id, salary;
+    ```
+    - `GROUP BY` collapses all rows that share the same values into one group, and the query returns one row per group. That is exactly what `DISTINCT` does.
+    - Every column in the `SELECT` list must also appear in the `GROUP BY` list, otherwise the result is wrong (or rejected, depending on the database).
+
+    Method 2 — UNION with itself
+    ```sql
+    SELECT emp_name, dept_id, salary FROM employees
+    UNION
+    SELECT emp_name, dept_id, salary FROM employees;
+    ```
+    - `UNION` (unlike `UNION ALL`) removes duplicates automatically while combining the two result sets, so running the same query twice through `UNION` returns the unique rows.
+
+    Method 3 — ROW_NUMBER(), keep only the first copy of each group
+    ```sql
+    SELECT emp_name, dept_id, salary
+    FROM ( SELECT e.*,
+                  ROW_NUMBER() OVER (PARTITION BY emp_name, dept_id, salary
+                                     ORDER BY emp_id) AS rn
+           FROM   employees e ) t
+    WHERE t.rn = 1;
+    ```
+    - `PARTITION BY` restarts the numbering for every group of identical rows, so the first copy always gets `rn = 1` and the extra copies get 2, 3 ...
+    - Keeping `rn = 1` throws the duplicates away. This version is useful because the same numbering can also be used to **delete** the duplicates, not just hide them.
+
+    Method 4 — a correlated subquery with MIN
+    ```sql
+    SELECT emp_name, dept_id, salary
+    FROM   employees e1
+    WHERE  e1.emp_id = (SELECT MIN(e2.emp_id)
+                        FROM   employees e2
+                        WHERE  e2.emp_name = e1.emp_name
+                          AND  e2.dept_id  = e1.dept_id
+                          AND  e2.salary   = e1.salary);
+    ```
+    - For each group of identical rows this keeps only the one with the smallest `emp_id`.
+
+    Worked example
+    ```
+    employees                                     result (any method)
+    +--------+----------+---------+--------+      +----------+---------+--------+
+    | emp_id | emp_name | dept_id | salary |      | emp_name | dept_id | salary |
+    +--------+----------+---------+--------+      +----------+---------+--------+
+    |   1    | Rahim    |   10    | 30000  |  --> | Rahim    |   10    | 30000  |
+    |   2    | Karim    |   20    | 40000  |      | Karim    |   20    | 40000  |
+    |   3    | Rahim    |   10    | 30000  |      +----------+---------+--------+
+    +--------+----------+---------+--------+
+      (rows 1 and 3 are identical in name, dept and salary)
+    ```
+
+    Points to note
+    - `GROUP BY` and `DISTINCT` usually produce the same execution plan, so there is normally no speed difference — the question is testing understanding, not performance.
+    - `DISTINCT` applies to the **whole row** of selected columns, never to one column. `SELECT DISTINCT a, b` does not mean "distinct a"; writing it as `GROUP BY a, b` makes that obvious.
+    - `NULL` values are treated as equal to each other by both `DISTINCT` and `GROUP BY`, so duplicate `NULL`s also collapse into one row.
+
+86. **Write an SQL query to print the name of employees having the highest salary in each department.** *[BTCL Assistant Engineer (CSE) 10.01.2017]*
+
+    Answer: Find the maximum salary of every department first, then keep the employees whose department **and** salary both match that maximum.
+
+    Method 1 — correlated subquery (the classic answer)
+    ```sql
+    SELECT e.dept_id, e.emp_name, e.salary
+    FROM   employees e
+    WHERE  e.salary = (SELECT MAX(e2.salary)
+                       FROM   employees e2
+                       WHERE  e2.dept_id = e.dept_id);
+    ```
+    - For every row the inner query asks "what is the top salary in **this person's** department?", and the outer query keeps the row only if the person earns exactly that.
+    - Because it uses `=` and not `LIMIT 1`, it correctly returns **all** employees when two people tie at the top of a department.
+
+    Method 2 — join against a grouped subquery
+    ```sql
+    SELECT e.dept_id, e.emp_name, e.salary
+    FROM   employees e
+           JOIN ( SELECT   dept_id, MAX(salary) AS max_sal
+                  FROM     employees
+                  GROUP BY dept_id ) m
+             ON m.dept_id = e.dept_id
+            AND m.max_sal = e.salary;
+    ```
+    - The subquery produces one row per department holding its top salary; the join then pulls back the names belonging to those salaries.
+    - This is usually the fastest of the three on a large table, because the maximums are computed once instead of once per row.
+
+    Method 3 — window function (MySQL 8.0+, SQL Server, Oracle, PostgreSQL)
+    ```sql
+    SELECT dept_id, emp_name, salary
+    FROM ( SELECT e.*,
+                  RANK() OVER (PARTITION BY dept_id ORDER BY salary DESC) AS rnk
+           FROM   employees e ) t
+    WHERE t.rnk = 1;
+    ```
+    - `PARTITION BY dept_id` ranks people separately inside each department, and `ORDER BY salary DESC` puts the highest earner at rank 1.
+    - Use `RANK()` or `DENSE_RANK()`, **not** `ROW_NUMBER()`. `ROW_NUMBER()` would pick only one person when two tie for the top.
+
+    With the department name instead of the ID
+    ```sql
+    SELECT d.dept_name, e.emp_name, e.salary
+    FROM   employees e
+           JOIN departments d ON d.dept_id = e.dept_id
+    WHERE  e.salary = (SELECT MAX(e2.salary)
+                       FROM   employees e2
+                       WHERE  e2.dept_id = e.dept_id);
+    ```
+
+    Worked example
+    ```
+    employees                                    result
+    +--------+----------+---------+--------+     +---------+----------+--------+
+    | emp_id | emp_name | dept_id | salary |     | dept_id | emp_name | salary |
+    +--------+----------+---------+--------+     +---------+----------+--------+
+    |   1    | Rahim    |   10    | 30000  |     |   10    | Jamal    | 55000  |
+    |   2    | Karim    |   10    | 45000  | --> |   20    | Nadia    | 60000  |
+    |   3    | Jamal    |   10    | 55000  |     |   20    | Sumi     | 60000  |
+    |   4    | Nadia    |   20    | 60000  |     +---------+----------+--------+
+    |   5    | Sumi     |   20    | 60000  |
+    +--------+----------+---------+--------+     (Nadia and Sumi tie, so BOTH appear)
+    ```
+
+    Points to note
+    - A very common wrong answer is `SELECT emp_name, dept_id, MAX(salary) FROM employees GROUP BY dept_id;`. MySQL in loose mode will run it, but the name it prints is picked at random and need not belong to the top earner at all. Never mix a bare column with an aggregate like that.
+    - Decide before you write whether ties should all be shown. `=` and `RANK()` show them all; `ROW_NUMBER()` and `LIMIT 1` show only one.
+    - A department with no employees never appears in any of these queries. If it must appear, start from the `departments` table and use a `LEFT JOIN`.
+
+87. **Write a SQL query to get second highest salary from Employee table.** *[BCC Assistant Programmer 2017 compact it 1257 (ET: N/A)]*
 
 Answer: The second highest salary is the maximum of everything strictly below the maximum.
 
@@ -6239,7 +6536,7 @@ Answer: The second highest salary is the maximum of everything strictly below th
     | `DENSE_RANK` | Yes | Modern systems | `Best` |
     | Correlated COUNT | Yes | Everywhere | Change the count |
 
-84. **Which modifier should be used to remove duplicate rows in SQL query?** *[DESCO Assistant Engineer (CSE) 2016 compact it 1266 (ET: N/A)]*
+88. **Which modifier should be used to remove duplicate rows in SQL query?** *[DESCO Assistant Engineer (CSE) 2016 compact it 1266 (ET: N/A)]*
 
 Answer: The modifier used to remove duplicate rows is `DISTINCT`.
 
@@ -6299,7 +6596,7 @@ Answer: The modifier used to remove duplicate rows is `DISTINCT`.
     - It has a performance cost, because the database must sort or hash the result to detect duplicates. If duplicates arise from a badly written join, fixing the join is better than masking the problem with DISTINCT.
     - `GROUP BY department` produces the same rows as `SELECT DISTINCT department`, but GROUP BY is intended for aggregation and DISTINCT for de-duplication.
 
-85. **Given a table Sales (sales_id, salesman, region, sales_amount, sales_date), Write an SQL query to: Display sales_id, region, and MAX(sales_amount), Where the average sales_amount > 50000 and each region has at least 5 sales.** *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [bitbox it book 226]]*
+89. **Given a table Sales (sales_id, salesman, region, sales_amount, sales_date), Write an SQL query to: Display sales_id, region, and MAX(sales_amount), Where the average sales_amount > 50000 and each region has at least 5 sales.** *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [bitbox it book 226]]*
 
    Answer: The question asks for two different conditions, and they go in **different clauses** — one before grouping and one after.
 
