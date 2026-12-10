@@ -1,20 +1,16 @@
 <!-- TOC START -->
-**Table of Contents** — 2 subtopics · 9 questions
+**Table of Contents** — 2 subtopics · 16 questions
 
 MCQ **previous-year questions** for **Compiler & Theory of Computation**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
-- [Compiler Design (7)](#compiler-design-7)
-- [Automata & Formal Languages (2)](#automata--formal-languages-2)
+- [Compiler Design (8)](#compiler-design-8)
+- [Automata & Formal Languages (8)](#automata--formal-languages-8)
 
 <!-- TOC END -->
 
 ---
 
-## Compiler Design (7)
-
-
-
-
+## Compiler Design (8)
 
 1. **Which of the following concept of oops allows compiler to insert arguments in a function call if it is not specified?** *[nipu bhai mcq 746]*  
    (a) Call by value  
@@ -79,13 +75,20 @@ MCQ **previous-year questions** for **Compiler & Theory of Computation**, transc
    answer: c — CPU  
    explanation: A context switch happens when the CPU switches from executing one process or thread to another. During this process, the CPU: 1. Saves the current process state (registers, program counter, etc.).
 
-## Automata & Formal Languages (2)
+8. **Which of the following symbol table implementations is best suited if access time is to be minimum?** *[Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 902]*  
+   (a) Linear list  
+   (b) Linked list  
+   (c) Hash table  
+   (d) Self-organizing list
 
+   answer: c — Hash table  
+   explanation: All of these structures can implement a compiler's symbol table, but they trade off insertion and lookup time differently.
 
+   - A **hash table** gives O(1) average lookup time with a good hash function, no matter how many names are stored, so it gives the minimum access time.
+   - Linear lists and linked lists need O(n) search; a self-organizing list only helps for frequently used names.
+   - The hash table's worst case (all keys colliding) is O(n), but this is rare with a good hash function.
 
-
-
-
+## Automata & Formal Languages (8)
 
 1. **Pushdown Automata (PDA) is equivalent in power to:** *[49th Special BCS nipu bhai mcq 688], [49th Special BCS (Computer Science) nipu bhai mcq 840]*  
    (a) Regular expressions  
@@ -104,3 +107,90 @@ MCQ **previous-year questions** for **Compiler & Theory of Computation**, transc
 
    answer: c — DFA accepts regular languages  
    explanation: DFA (Deterministic Finite Automata) accepts regular languages. DFA cannot use empty string transitions and can be only one possible transition to a unique next state. DFA unable to accepts all context-free languages.
+
+3. **Which of the following matches <variable> defined below in BNF?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 871]*
+   ```
+   <number> ::= 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9
+   <letter> ::= A | B | C | D | E | F
+   <letter-and-number> ::= <letter> | <number> | _
+   <variable> ::= <letter> | <variable> <letter-and-number>
+   ```
+
+   (a) _B39  
+   (b) 246  
+   (c) 3E5  
+   (d) F5_3
+
+   answer: d — F5_3  
+   explanation: Read the rules:
+
+   - `<letter-and-number>` is one letter (A–F), one digit (0–9) or the underscore `_`.
+   - `<variable>` is either a single `<letter>`, or an existing `<variable>` followed by one more `<letter-and-number>`.
+
+   So a variable must **start with a letter (A–F)**, and after that it may contain letters, digits or `_`.
+
+   - `_B39` starts with `_` → invalid.
+   - `246` starts with a digit → invalid.
+   - `3E5` starts with a digit → invalid.
+   - `F5_3`: F (letter), then 5, `_`, 3 → **valid**.
+
+4. **The complement of a regular set is —** *[Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 893]*  
+   (a) CFG  
+   (b) regular  
+   (c) CSG  
+   (d) None of these
+
+   answer: b — regular  
+   explanation: Regular languages are **closed under complement**. Build a DFA for the language and swap its final and non-final states; the new DFA accepts exactly the complement. So the complement of a regular set is also regular.
+
+5. **How many derivation steps are required to get 'aab' from the grammar A → aA | a | b?** *[Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 894]*  
+   (a) 4  
+   (b) 3  
+   (c) 2  
+   (d) 1
+
+   answer: b — 3  
+   explanation: Each use of a production rule is one step:
+
+   - Step 1: A ⇒ aA (use A → aA)
+   - Step 2: aA ⇒ aaA (use A → aA again)
+   - Step 3: aaA ⇒ aab (use A → b)
+
+   So 3 steps are needed to derive "aab".
+
+6. **Which of the following operations is eligible in a Push Down Automaton?** *[Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 908]*  
+   (a) Delete  
+   (b) Push  
+   (c) Insert  
+   (d) None of these
+
+   answer: b — Push  
+   explanation: A Pushdown Automaton (PDA) is a finite automaton with a stack. Its stack operations are **push** (add a symbol on top) and **pop** (remove the top symbol). "Insert" and "delete" at arbitrary positions are not allowed on a stack, so Push is the eligible operation.
+
+7. **Which of the following is the regular expression to represent all the binary strings with odd parity?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 919], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 945]*  
+   (a) `0*(10*1)*1`  
+   (b) `0*(10*1)*10*`  
+   (c) `(0*10*1)*0*10*`  
+   (d) `(0*10*)*1(0*10*)*`
+
+   answer: c — `(0*10*1)*0*10*`  
+   explanation: Odd parity means the string has an **odd number of 1s**.
+
+   In (c), each `(0*10*1)` block contains exactly two 1s with any 0s before and between them, and the final `0*10*` contains exactly one more 1 with any 0s around it. So the total count of 1s is 2k + 1 (odd), and every placement of 0s is allowed. For example `1101` = `(11)` + `(01)`.
+
+   - (a) cannot produce strings that end in 0, such as `10`.
+   - (b) does not allow 0s between two pairs of 1s, so it misses `1101`.
+   - (d) accepts strings with an even number of 1s, such as `11` = `(1)` + `1`.
+
+8. **Which one of the following regular expressions represents the set of all binary strings with an even number of 0's?** *[Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 994]*  
+   (a) ((0+1)*1(0+1)*1)*10*  
+   (b) (0*10*10*)*0*1  
+   (c) 1*+(1*01*0)*1*  
+   (d) None
+
+   answer: c — 1*+(1*01*0)*1*  
+   explanation: The book marks (d), but option (c) is correct.
+
+   - **(c)** Each block 1*01*0 contains exactly two 0's, and the trailing 1* adds only 1's, so (1*01*0)*1* gives every string with an even number of 0's (cut any such string after every second 0). The extra "1* +" adds nothing new. Example: 001 = block "00" then "1".
+   - **(a)** Every string must contain a 1 (from the final 10*), so it cannot give "00"; it also gives "10", which has one 0.
+   - **(b)** Every string ends in 1, so it cannot give "00"; it also gives "01", which has one 0.

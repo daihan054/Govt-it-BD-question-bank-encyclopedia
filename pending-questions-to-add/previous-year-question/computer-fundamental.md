@@ -1,27 +1,22 @@
 <!-- TOC START -->
-**Table of Contents** — 6 subtopics · 178 questions
+**Table of Contents** — 8 subtopics · 267 questions
 
 MCQ **previous-year questions** for **Computer Fundamental**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
-- [Computer Fundamentals & Generations (154)](#computer-fundamentals--generations-154)
-- [Hardware Components & Peripherals (11)](#hardware-components--peripherals-11)
-- [ICT & Emerging Technology (6)](#ict--emerging-technology-6)
-- [Number Systems & Data Representation (5)](#number-systems--data-representation-5)
-- [Acronyms & Abbreviations (1)](#acronyms--abbreviations-1)
-- [Operating & Booting Basics (1)](#operating--booting-basics-1)
+- [Computer Fundamentals & Generations (165)](#computer-fundamentals--generations-165)
+- [Hardware Components & Peripherals (50)](#hardware-components--peripherals-50)
+- [ICT & Emerging Technology (18)](#ict--emerging-technology-18)
+- [Number Systems & Data Representation (11)](#number-systems--data-representation-11)
+- [Software Types & Classification (9)](#software-types--classification-9)
+- [Acronyms & Abbreviations (6)](#acronyms--abbreviations-6)
+- [Operating & Booting Basics (5)](#operating--booting-basics-5)
+- [Keyboard Shortcuts (3)](#keyboard-shortcuts-3)
 
 <!-- TOC END -->
 
 ---
 
-## Computer Fundamentals & Generations (154)
-
-
-
-
-
-
-
+## Computer Fundamentals & Generations (165)
 
 1. **Address block 192.168.16.0/20 contains ________ IP addresses.** *[49th BCS nipu bhai mcq 482]*  
    (a) 1024  
@@ -1437,14 +1432,108 @@ MCQ **previous-year questions** for **Computer Fundamental**, transcribed from t
    answer: c — 7  
    explanation: $111_2 = 7_{10}$
 
-## Hardware Components & Peripherals (11)
+155. **In which year were chips used inside the computer for the first time?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 928]*  
+   (a) 1964  
+   (b) 1974  
+   (c) 1975  
+   (d) 1981
 
+   answer: a — 1964  
+   explanation: The book marks (c) 1975, but chips (integrated circuits) were first used in computers in the 1960s: the **third generation** of computers (from about **1964**, e.g. the IBM System/360 family) replaced individual transistors with IC chips. 1975 is the year of the Altair 8800 microcomputer, which used the Intel 8080 microprocessor; even the first microprocessor (Intel 4004) came out earlier, in 1971. So of the given options, 1964 is the year chips first appeared inside computers.
 
+156. **The study of the way people work with tools is called-** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 964]*  
+   (a) debugging  
+   (b) programming  
+   (c) ergonomics  
+   (d) kinetics
 
+   answer: c — ergonomics  
+   explanation: **Ergonomics** is the study of how people work with their tools and environment, so that equipment (keyboards, chairs, screens) can be designed to be comfortable and safe. Debugging is fixing program errors, and kinetics is a branch of physics/chemistry.
 
+157. **Who is known as the first computer programmer?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 969]*  
+   (a) Alan Turing  
+   (b) Ada Lovelace  
+   (c) Charles Babbage  
+   (d) None of the above
 
+   answer: b — Ada Lovelace  
+   explanation: **Ada Lovelace** wrote an algorithm for Charles Babbage's Analytical Engine (to compute Bernoulli numbers) in 1843, so she is called the first computer programmer.
 
+   Charles Babbage is the *father of the computer*, and Alan Turing is the father of theoretical computer science and AI.
 
+158. **The study of the way people work with tools is called:** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1001]*  
+   (a) debugging  
+   (b) programming  
+   (c) ergonomics  
+   (d) coding
+
+   answer: c — ergonomics  
+   explanation: **Ergonomics** is the study of people in their working environment; it designs the work and tools to fit the worker (e.g. comfortable keyboards and chairs). Debugging, programming and coding are software tasks.
+
+159. **The process of converting data or information into a form which is readily available for processing is called** *[Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1012]*  
+   (a) encoding  
+   (b) decoding  
+   (c) translating  
+   (d) data organization
+
+   answer: a — encoding  
+   explanation: **Encoding** means converting data into a coded form that a computer can easily store and process (for example, turning characters into ASCII or Unicode codes). **Decoding** is the reverse: turning the coded form back into a form people can understand.
+
+160. **In which aspect are analog computers better than digital computers?** *[Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1047]*  
+   (a) Speed  
+   (b) Accuracy  
+   (c) Reliability  
+   (d) Automatic
+
+   answer: a — Speed  
+   explanation: The book marks (b), but accuracy is where **digital** computers are better. An analog computer works on continuous quantities (voltage, pressure) and solves the whole problem at once, so it is very **fast**, but its results are only approximate. A digital computer works on discrete numbers, so it is more **accurate** but slower for such problems.
+
+161. **How many numbers could ENIAC store in its internal memory?** *[Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1047]*  
+   (a) 100  
+   (b) 20  
+   (c) 80  
+   (d) 40
+
+   answer: b — 20  
+   explanation: ENIAC (Electronic Numerical Integrator and Computer, 1946) was the first general-purpose electronic computer, built for the US Army to calculate artillery firing tables. Its internal memory was its **20 accumulators**, each able to hold one 10-digit decimal number, so it could store **20 numbers**.
+
+162. **Which of the following is a class of computers based on model?** *[Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
+   (a) Digital Computers  
+   (b) Hybrid Computers  
+   (c) Analog Computers  
+   (d) AT Computers
+
+   answer: d — AT Computers  
+   explanation: By **model**, personal computers are classed as **XT** (Extended Technology), **AT** (Advanced Technology) and **PS/2**. Digital, analog and hybrid computers are classes based on how they work (the type of data they handle), not on model.
+
+163. **Which of the following is not true?** *[Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
+   (a) Transistors Are Much Smaller  
+   (b) Transistors produce low heat  
+   (c) Transistors Were Less Reliable  
+   (d) Transistors were used in radios and other electronic devices
+
+   answer: c — Transistors Were Less Reliable  
+   explanation: Transistors (used in second-generation computers) replaced vacuum tubes. They were much smaller, produced less heat, used less power and were **more** reliable than vacuum tubes, and they were also used in radios and other devices. So "Transistors were less reliable" is **not** true.
+
+164. **Which was the most popular first-generation computer?** *[Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
+   (a) IBM 1650  
+   (b) IBM 360  
+   (c) IBM 1130  
+   (d) IBM 2700
+
+   answer: a — IBM 1650  
+   explanation: The vacuum-tube **IBM 650** (printed in this question as IBM 1650) was the most widely sold first-generation computer of the 1950s. The IBM 360 and IBM 1130 came later and used transistor/IC technology.
+
+165. **Which of the following is not a form of data?** *[Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1049]*  
+   (a) Numbers and characters  
+   (b) Images  
+   (c) Sound  
+   (d) None of these
+
+   answer: d — None of these  
+   explanation: Numbers, characters, images and sound can all be stored and processed by a computer as data. Since every listed item **is** a form of data, the answer is **None of these**.
+
+## Hardware Components & Peripherals (50)
 
 1. **Main Memory কোনটি?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 482]*  
    (a) RAM  
@@ -1545,14 +1634,366 @@ MCQ **previous-year questions** for **Computer Fundamental**, transcribed from t
    answer: b — Storing data on the internet servers managed by a provider  
    explanation: Cloud storage = Internet-based storage. Cloud storage is a service that allows you to store personal or business data and_files on remote servers that are managed by a third party.
 
-## ICT & Emerging Technology (6)
+12. **_____ helps prevent power surges.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 925]*  
+   (a) Surge suppressor  
+   (b) Surge protector  
+   (c) UPS system  
+   (d) High-grade multi-meter
 
+   answer: a — Surge suppressor  
+   explanation: A **surge suppressor** limits a sudden voltage spike: when a surge occurs it diverts or clamps the extra voltage so that only a normal level reaches the equipment. A surge protector may instead detect a spike beyond a certain level and cut the power flow for a moment. A UPS mainly supplies backup power during an outage, and a multimeter only measures voltage, current and resistance.
 
+13. **Which one is a 7th Generation Intel processor?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 962]*  
+   (a) Intel Core™ i7-9850HL  
+   (b) Intel Core™ i5-7200U  
+   (c) Intel Core™ i5-9400H  
+   (d) Intel Core™ i9-10900KHL
 
+   answer: b — Intel Core™ i5-7200U  
+   explanation: In Intel Core model numbers, the first digit(s) after the dash show the generation. **i5-7200U** starts with 7, so it is 7th generation (Kaby Lake). The i7-9850H and i5-9400H are 9th generation, and the i9-10900K is 10th generation.
 
+14. **Which one is not contained in the MICR code?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 962]*  
+   (a) Account number  
+   (b) Bank code  
+   (c) Cheque number  
+   (d) Country code
 
+   answer: d — Country code  
+   explanation: The MICR line printed at the bottom of a cheque (in magnetic ink) carries the **cheque number**, the **bank/branch (routing) code** and the **account number**. It does not carry a **country code**, because cheques are cleared inside one country.
 
+15. **Which factor does not affect the processing speed of a computer system?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 962]*  
+   (a) Cache memory  
+   (b) Clock speed  
+   (c) Monitor  
+   (d) RAM
 
+   answer: c — Monitor  
+   explanation: Processing speed depends on the CPU clock speed, the size of cache memory and the amount/speed of RAM. The **monitor** is only an output device that shows results; it does not change how fast the CPU processes data.
+
+16. **Which one is a modifier key of the keyboard?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 963]*  
+   (a) Shift  
+   (b) Backspace  
+   (c) Esc  
+   (d) F4
+
+   answer: a — Shift  
+   explanation: A modifier key changes the action of another key when pressed together, e.g. **Shift**, Ctrl, Alt. Backspace, Esc and F4 do their own job alone, so they are not modifier keys.
+
+17. **The job of ____ is to translate the array of dots into text.** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 964]*  
+   (a) MICR  
+   (b) VGA  
+   (c) OMR  
+   (d) OCR
+
+   answer: d — OCR  
+   explanation: A scanner gives an image made of dots (pixels). **OCR** (Optical Character Recognition) software recognises the characters in that image and converts them into editable text. MICR reads magnetic ink, OMR reads marks/bubbles, and VGA is a display standard.
+
+18. **A bar code reader emits ____.** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 964]*  
+   (a) sound  
+   (b) light  
+   (c) beeps  
+   (d) smell
+
+   answer: b — light  
+   explanation: A barcode reader shines **light** (LED or laser) on the barcode and measures the light reflected from the dark and light bars. The beep you hear only confirms a successful read; it is not what reads the code.
+
+19. **In a plasma display, gas is electrified by a grid of _____.** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 964]*  
+   (a) electronics  
+   (b) phosphorus  
+   (c) electron  
+   (d) electrodes
+
+   answer: d — electrodes  
+   explanation: The book marks (b), but phosphor does not electrify the gas. In a plasma display, tiny cells of neon/xenon gas sit between two grids of **electrodes**. A voltage across the electrodes turns the gas into plasma, which gives off UV light; that UV light then makes the **phosphor** coating glow in colour.
+
+20. **Using a loopback plug, which task can be done from the given list?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 974]*  
+   (a) Measuring voltage  
+   (b) Testing serial and parallel ports  
+   (c) Checking series connectivity  
+   (d) Checking resistivity
+
+   answer: b — Testing serial and parallel ports  
+   explanation: The book marks (c), but its own explanation describes port testing. A **loopback plug** (also called a wrap plug) plugs into a serial, parallel or Ethernet port and connects the transmit line to the receive line. Outgoing signals come straight back into the computer, so diagnostic software can check whether the **port** works.
+
+   Voltage and resistance are measured with a multimeter, not a loopback plug.
+
+21. **There is a RAM issue on a PC/laptop. Which of the following symptom(s) might be an indication of a RAM issue?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 976]*  
+   (a) PC frequently freezes, reboots  
+   (b) Wrong BIOS time  
+   (c) Function keys are not working properly  
+   (d) All of them
+
+   answer: a — PC frequently freezes, reboots  
+   explanation: The book marks (d), but only option (a) is a RAM symptom.
+
+   Faulty RAM typically causes random freezes, sudden reboots, blue screens and corrupted files.
+
+   A wrong BIOS time is caused by a weak or dead CMOS battery, and function keys not working is a keyboard or driver problem. Neither is caused by RAM, so "All of them" is not correct.
+
+22. **A solid-state drive (SSD) is a newer, faster type of device that stores data on instantly-accessible ______.** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 977]*  
+   (a) Ultra Magnetic Chip  
+   (b) Integrated Circuit  
+   (c) Random Access Memory  
+   (d) High Bandwidth memory
+
+   answer: b — Integrated Circuit  
+   explanation: The book marks (c), but an SSD does not store data in RAM.
+
+   An SSD stores data persistently in integrated-circuit memory chips (NAND flash), with no moving parts, which is why the data can be accessed almost instantly. RAM is volatile: it loses its contents when power is off, so it cannot be the permanent storage of a drive. SSDs are not magnetic either; that is the hard disk.
+
+23. **Which one is a 7th generation Intel processor?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 998]*  
+   (a) Intel® Core™ i7-9850HL  
+   (b) Intel® Core™ i5-7200U  
+   (c) Intel® Core™ i5-9400H  
+   (d) Intel® Core™ i9-10900K
+
+   answer: b — Intel® Core™ i5-7200U  
+   explanation: In Intel Core model numbers, the first digit(s) after the dash show the generation. **i5-7200U** starts with 7, so it is 7th generation (Kaby Lake). The 9xxx models are 9th generation and 10900K is 10th generation.
+
+24. **Which is not contained in the MICR code?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 998]*  
+   (a) Account number  
+   (b) Bank code  
+   (c) Cheque code  
+   (d) Country code
+
+   answer: d — Country code  
+   explanation: MICR (Magnetic Ink Character Recognition) characters are printed with magnetic ink at the bottom of a cheque. They carry the cheque number, bank/branch (routing) code, account number and transaction code. A **country code** is not part of the MICR line.
+
+25. **Which factor does not affect the processing speed of a computer system?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 999]*  
+   (a) Cache memory  
+   (b) Clock speed  
+   (c) Monitor  
+   (d) RAM
+
+   answer: c — Monitor  
+   explanation: Processing speed depends on the clock speed, the cache memory and the amount/speed of RAM. A **monitor** is only an output device for display, so it does not affect processing speed.
+
+26. **Which one is a modifier key of the keyboard?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 999]*  
+   (a) Shift  
+   (b) Backspace  
+   (c) Esc  
+   (d) F4
+
+   answer: a — Shift  
+   explanation: A modifier key changes the action of another key when pressed together. **Shift** is a modifier key (used for capital letters and upper symbols), like Ctrl and Alt. Backspace, Esc and F4 work on their own.
+
+27. **The job of ______ is to translate the array of dots into text.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1001]*  
+   (a) MICR  
+   (b) VGA  
+   (c) OMR  
+   (d) OCR
+
+   answer: d — OCR  
+   explanation: **OCR** (Optical Character Recognition) software takes a scanned image — an array of dots — and converts it into editable text. OMR only detects marks (like bubbles on an answer sheet) and MICR reads magnetic ink characters.
+
+28. **A bar code reader emits ________.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1001]*  
+   (a) sound  
+   (b) light  
+   (c) beeps  
+   (d) smell
+
+   answer: b — light  
+   explanation: A bar code reader shines **light** (usually a laser or LED) on the bars and measures the reflected light to read the code.
+
+29. **In a plasma display, gas is electrified by a grid of ______.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1001]*  
+   (a) electronics  
+   (b) phosphors  
+   (c) electrons  
+   (d) electrodes
+
+   answer: d — electrodes  
+   explanation: The book marks (c), but a plasma display uses a grid of **electrodes**. A voltage on the electrodes ionizes the gas in tiny cells into plasma, which gives off UV light that makes the phosphors glow.
+
+30. **Using a loopback plug, which task can be done from the given list?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1004]*  
+   (a) Measuring voltage  
+   (b) Test serial & parallel port  
+   (c) Check series connectivity  
+   (d) Check resistivity
+
+   answer: b — Test serial & parallel port  
+   explanation: The book marks (c), but the answer is (b). A **loopback plug** (also called a wrap plug) is plugged into a serial, parallel or Ethernet port. It connects the port's transmit pins back to its receive pins, so the computer's own outgoing signals come straight back in. Diagnostic software then checks that the port sends and receives correctly. It cannot measure voltage or resistance (that needs a multimeter).
+
+31. **There is a RAM issue on a PC/laptop. Which of the following symptom(s) might be an indication of a RAM issue?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1006]*  
+   (a) PC frequently freezes, reboots  
+   (b) Wrong BIOS time  
+   (c) Function keys are not working properly  
+   (d) All of them
+
+   answer: a — PC frequently freezes, reboots  
+   explanation: The book marks (d), but only (a) points to RAM. Faulty RAM corrupts data the CPU is using, which shows up as random **freezes, sudden reboots** and blue screens. A **wrong BIOS time** is caused by a dead CMOS battery, and **function keys not working** is a keyboard or driver/settings problem, not RAM.
+
+32. **A solid-state drive (SSD) is a newer, faster type of device that stores data on instantly-accessible ______.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1007]*  
+   (a) Ultra Magnetic Chip  
+   (b) Integrated Circuit  
+   (c) Random Access Memory  
+   (d) High Bandwidth memory
+
+   answer: b — Integrated Circuit  
+   explanation: The book marks (c), but the answer is (b). An SSD has no spinning disk; it stores data on **integrated-circuit memory chips** (NAND flash) that can be accessed instantly. It is not RAM: RAM is volatile and loses its data when the power is off, while an SSD keeps its data. It is not magnetic either; that is a hard disk.
+
+33. **A device which converts digital signals into sound and sound from a telephone handset into digital signals is classified as** *[Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1010]*  
+   (a) digital coupler  
+   (b) analogue coupler  
+   (c) acoustic coupler  
+   (d) terminal coupler
+
+   answer: c — acoustic coupler  
+   explanation: An **acoustic coupler** is an early modem-type device into which a telephone handset is placed. It turns the computer's digital signals into sound for the mouthpiece and turns sound from the earpiece back into digital signals, so a computer can use an ordinary voice phone line.
+
+34. **Any hardware or software which is used to connect two devices by enabling them to communicate is classified as** *[Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1012]*  
+   (a) analogue modem  
+   (b) digital modem  
+   (c) analogue interface  
+   (d) interface
+
+   answer: d — interface  
+   explanation: An **interface** is any hardware (like a port or cable) or software (like a driver or API) that lets two devices or programs talk to each other. A modem is only one particular kind of device, so it is too narrow an answer.
+
+35. **Which memory is called primary memory?** *[BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1038]*  
+   (a) Hard Disk  
+   (b) Pen Drive  
+   (c) ROM  
+   (d) RAM
+
+   answer: d — RAM  
+   explanation: Primary memory is the memory the CPU can access directly. Both **RAM** and **ROM** are primary memory, while a hard disk and a pen drive are secondary (storage) memory. When only one option can be chosen, **RAM** is the answer, because RAM is the main memory that holds the programs and data the computer is currently working on.
+
+36. **Which of the following is used for manufacturing chips?** *[Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1047]*  
+   (a) Control bus  
+   (b) Control unit  
+   (c) Parity unit  
+   (d) Semiconductor
+
+   answer: d — Semiconductor  
+   explanation: Computer chips (ICs) are made from a **semiconductor**, usually silicon, on which millions of tiny transistors are built. A control bus, a control unit and a parity unit are parts or functions inside a computer, not materials used to make chips.
+
+37. **Which unit holds data permanently?** *[Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1047]*  
+   (a) Input unit  
+   (b) Secondary storage unit  
+   (c) Output unit  
+   (d) Primary Memory unit
+
+   answer: b — Secondary storage unit  
+   explanation: The **secondary storage unit** (hard disk, SSD, pen drive, etc.) keeps data even when the power is off, so it holds data permanently. Primary memory (RAM) is volatile and loses its contents without power; input and output units only move data in and out.
+
+38. **Magnetic tape can serve as--** *[Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
+   (a) Secondary storage media  
+   (b) Output media  
+   (c) Input media  
+   (d) All of them
+
+   answer: d — All of them  
+   explanation: The book marks (a), but magnetic tape can serve in all three roles. Data recorded on tape can be read into the computer (**input media**), the computer can write its results onto tape (**output media**), and tape is a classic **secondary storage** medium, used mainly for cheap backups of large amounts of data. So the answer is **All of them**.
+
+39. **Which technology is used in Compact disks?** *[Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
+   (a) Mechanical  
+   (b) Electrical  
+   (c) Electromagnetic  
+   (d) Laser
+
+   answer: d — Laser  
+   explanation: A compact disc (CD) is an evolution of LaserDisc technology. A focused **laser** beam reads tiny pits and lands on the disc surface, which allows the high data density needed for high-quality digital audio and data.
+
+40. **Which of the following is a storage device?** *[Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
+   (a) Tape  
+   (b) Hard Disk  
+   (c) Floppy Disk  
+   (d) All of them
+
+   answer: d — All of them  
+   explanation: Tape, hard disk and floppy disk all store data, so the answer is **All of them**. Computers use two kinds of storage: primary storage such as RAM, and secondary storage such as hard drives, tapes and floppy disks. Secondary storage can be internal, external or removable.
+
+41. **What does the disk drive of computer do?** *[Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
+   (a) Rotate The Disk  
+   (b) Read the disk  
+   (c) Load a program from the disk into the memory  
+   (d) Both B and C
+
+   answer: d — Both B and C  
+   explanation: A disk drive's job is to **read** data from the disk and **load programs and data from the disk into memory** (and write data back). Spinning the disk is only the mechanism that lets it do this, not its purpose — so the answer is **Both B and C**.
+
+42. **Which of the following produces the best quality graphics reproduction?** *[Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
+   (a) Laser printer  
+   (b) InkJet printer  
+   (c) Plotter  
+   (d) Dot matrix printer
+
+   answer: c — Plotter  
+   explanation: A **plotter** draws continuous lines with pens (or prints very precisely on large paper), so it gives the best quality reproduction of graphics such as engineering drawings, maps and charts. Dot matrix printers give the poorest graphics; laser and inkjet printers are good but are made mainly for text and normal images.
+
+43. **What type of device is computer keyboard?** *[Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
+   (a) Memory  
+   (b) Output  
+   (c) Storage  
+   (d) Input
+
+   answer: d — Input  
+   explanation: A keyboard is used to type data and commands **into** the computer, so it is an **input** device. It does not store data or show results.
+
+44. **Which of the items below are considered removable storage media?** *[Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1049]*  
+   (a) Removable hard disk cartridges  
+   (b) Magneto-optical disk  
+   (c) Flexible disk cartridges  
+   (d) All of them
+
+   answer: d — All of them  
+   explanation: Removable hard disk cartridges, magneto-optical disks and flexible (floppy) disk cartridges can all be taken out of the drive and carried to another computer, so they are all **removable storage media**.
+
+45. **To convert paper into an editable document, a scanner would employ ----- technology** *[Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1052]*  
+   (a) UPC  
+   (b) scanning  
+   (c) conversion  
+   (d) OCR
+
+   answer: d — OCR  
+   explanation: **OCR (Optical Character Recognition)** recognises the letters in a scanned image and turns them into editable text. Plain scanning only makes a picture of the page, and UPC is the barcode system used on products.
+
+46. **Common keyboard arrangement is called?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1054]*  
+   (a) QWERTY  
+   (b) QWERTY  
+   (c) QWERTY  
+   (d) QWERTY
+
+   answer: d — QWERTY  
+   explanation: The most common keyboard layout is **QWERTY**, named after the first six letters on the top-left letter row. It was designed for early typewriters and is still standard on computer keyboards.
+
+47. **Which type of interface allows connecting and controlling musical instruments with a computer?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1054]*  
+   (a) MIDI  
+   (b) DIMI  
+   (c) DIM  
+   (d) MDII
+
+   answer: a — MIDI  
+   explanation: **MIDI** stands for **Musical Instrument Digital Interface**. It is a technical standard that lets electronic instruments, computers and other devices connect, control each other and share music data. The other options are jumbled letters.
+
+48. **Which one is both input and output device?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1055]*  
+   (a) Plotter  
+   (b) Touch screen  
+   (c) Printer  
+   (d) OMR
+
+   answer: b — Touch screen  
+   explanation: A **touch screen** shows output on the display and also takes input when you touch it, so it is both an input and an output device. A plotter and a printer are output devices only, and OMR is an input device only.
+
+49. **Which of the following devices doesn't use scanning as a first step in its working principle?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1055]*  
+   (a) Plotter  
+   (b) Barcode Reader  
+   (c) MICR  
+   (d) OCR
+
+   answer: a — Plotter  
+   explanation: A barcode reader, MICR (Magnetic Ink Character Recognition) and OCR (Optical Character Recognition) are **input** devices that first scan/read marks or characters. A **plotter** is an output device that draws graphics on paper, so it does not scan anything.
+
+50. **The term dot per inch refers to -------------** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1055]*  
+   (a) Speed  
+   (b) Resolution  
+   (c) Output  
+   (d) Colors
+
+   answer: b — Resolution  
+   explanation: **DPI (dots per inch)** is the number of dots a printer prints (or a scanner reads) in one inch. More dots per inch means finer detail, so DPI measures **resolution**, not speed or colour.
+
+## ICT & Emerging Technology (18)
 
 1. **How many layers are there in the software part of networking framework?** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 485]*  
    (a) Three  
@@ -1608,13 +2049,111 @@ MCQ **previous-year questions** for **Computer Fundamental**, transcribed from t
    answer: c — Meta data  
    explanation: Hyper data: Not standard; no common meaning. Tera data: Refers to very large data size. Meta data : Data that describes other data. Big data: Extremely large datasets for analysis. ▪ Metadata is data about data. ▪ It provides information such as: ▪ Format, size, creation date, author, and structure of data.
 
-## Number Systems & Data Representation (5)
+7. **In which way can blockchain data be modified?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 911]*  
 
+   explanation: **Answer: It cannot be modified.**
 
+   Blockchain data is immutable. Each block stores the hash of the previous block, so changing any old block changes its hash and breaks the whole chain, which the other nodes would reject. A mistake can only be corrected by adding a new transaction, never by editing the old one.
 
+8. **What is a distributed ledger on a peer-to-peer network called?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 911]*  
 
+   explanation: **Answer: Blockchain**
 
+   A blockchain is a ledger (record of transactions) that is copied and shared across many computers (nodes) in a peer-to-peer network. There is no central owner; the nodes agree on new records through a consensus mechanism.
 
+9. **Which of the following is not connected with blockchain technology?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 916]*  
+   (a) Peer-to-peer digital currency  
+   (b) Centralized social network  
+   (c) Peer-to-peer social network  
+   (d) Distributed ledger management
+
+   answer: b — Centralized social network  
+   explanation: A **blockchain** is a decentralized, distributed ledger shared across a peer-to-peer network, with no central owner.
+
+   Peer-to-peer digital currency (e.g. Bitcoin), peer-to-peer social networks and distributed ledger management all use this idea. A **centralized** social network is controlled by one company's servers, which is the opposite of blockchain's decentralized design.
+
+10. **Which one is TRUE for RFID?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 962]*  
+   (a) Uses electromagnetic signal  
+   (b) Uses laser beam  
+   (c) Uses optical signal  
+   (d) Uses infrared
+
+   answer: a — Uses electromagnetic signal  
+   explanation: RFID (Radio Frequency Identification) reads a tag using **radio waves**, which are electromagnetic signals. It needs no line of sight. Laser, optical and infrared signals are used by barcode scanners and IR devices, not RFID.
+
+11. **Which one is TRUE for RFID?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 998]*  
+   (a) Uses electromagnetic signal  
+   (b) Uses laser beam  
+   (c) Uses optical signal  
+   (d) Uses infrared
+
+   answer: a — Uses electromagnetic signal  
+   explanation: RFID (Radio Frequency Identification) uses **electromagnetic (radio) fields** to read data stored in tags attached to objects. It needs no line of sight, unlike laser, optical or infrared systems.
+
+12. **Issuance of cash through a terminal outside the bank is an example of** *[Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1012]*  
+   (a) terminals  
+   (b) interfaces  
+   (c) hardware devices  
+   (d) telecommunication
+
+   answer: a — terminals  
+   explanation: Giving out cash outside the bank branch is done by an ATM (Automated Teller Machine), which is a **terminal** connected to the bank's central computer. So cash issuance outside the bank is an example of terminals.
+
+13. **Which one of the following is an example of redundancy?** *[Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1025]*  
+   (a) Data center  
+   (b) Aeroplane  
+   (c) Motor car  
+   (d) None of these
+
+   answer: a — Data center  
+   explanation: **Redundancy** means keeping duplicate components (backup power supplies, extra servers, spare network links, RAID disks) so the system keeps working if one part fails. A data center is the standard IT example, because it is built with redundant power, cooling and network paths.
+
+14. **Dark data represents** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1029]*  
+   (a) Unused data  
+   (b) Harmful data  
+   (c) Highlighted data  
+   (d) Important data
+
+   answer: a — Unused data  
+   explanation: **Dark data** is data that an organisation collects and stores during normal work but never analyses or uses, such as old log files or unused customer records. It is not necessarily harmful or important; it is simply unused.
+
+15. **AR refers to which of the following environments?** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1029]*  
+   (a) Artificial Reality  
+   (b) Augmented Report  
+   (c) Artificial Report  
+   (d) Augmented Reality
+
+   answer: d — Augmented Reality  
+   explanation: AR stands for **Augmented Reality**: an interactive experience of the real world where real objects are *augmented* (enhanced) by computer-generated information, such as images, sound or touch feedback. Pokémon Go and phone face filters are common examples.
+
+16. **What is Pipilika (www.pipilika.com)?** *[BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1038]*  
+   (a) A Bangla font  
+   (b) A Bangladeshi graphic software  
+   (c) A Bangladeshi browser  
+   (d) A Bangladeshi game app
+
+   answer: c — A Bangladeshi browser  
+   explanation: Pipilika is a Bangladeshi **web search engine**, developed by students and teachers of Shahjalal University of Science and Technology (SUST), Sylhet, and launched in 2013. It was the country's first search engine that could search in both Bangla and English. Strictly it is a search engine, not a browser, but among the given options "A Bangladeshi browser" (a web-searching tool) is the intended answer; it is not a font, graphics software or game.
+
+17. **Which one is the government-based e-procurement website in Bangladesh?** *[BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1038]*  
+   (a) egp.gov.bd  
+   (b) eprocurement.gov.bd  
+   (c) procurement.gov.bd  
+   (d) eprocure.gov.bd
+
+   answer: d — eprocure.gov.bd  
+   explanation: Bangladesh's national e-Government Procurement (e-GP) system is run by the Central Procurement Technical Unit (CPTU, now BPPA) and is hosted at **www.eprocure.gov.bd**. Government offices publish tenders and bidders submit bids online there. The other addresses are not the official e-GP portal.
+
+18. **What kind of image is created in virtual reality?** *[BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1040]*  
+   (a) Three-dimensional  
+   (b) Two-dimensional  
+   (c) One-dimensional  
+   (d) Multi-dimensional
+
+   answer: a — Three-dimensional  
+   explanation: Virtual reality (VR) creates an immersive, **three-dimensional (3D)** stereoscopic image or simulated world that the user can look around in and interact with in real time, usually through a VR headset.
+
+## Number Systems & Data Representation (11)
 
 1. **The number of full and half-adders required to add 16-bit numbers is** *[nipu bhai mcq 748]*  
    (a) 8 half-adders, 8 full-adders  
@@ -1663,9 +2202,166 @@ MCQ **previous-year questions** for **Computer Fundamental**, transcribed from t
    answer: c — 64.0 kbps  
    explanation: Given- Maximum frequency = 3.4 kHz Sampling rate = 8 kHz = 8000 samples/s Quantization = 8 bits/sample So, PCM Bit Rate = Sampling Rate × Bits per Sample = 8000 × 8 = 64000 bits/s = 64 kbps
 
-## Acronyms & Abbreviations (1)
+6. **Which of the following is the most commonly used encoding standard of Unicode?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 914]*  
+   (a) UTF-6  
+   (b) UTF-7  
+   (c) UTF-8  
+   (d) UTF-9
 
+   answer: c — UTF-8  
+   explanation: **UTF-8** is by far the most widely used Unicode encoding, especially on the web. It uses 1 to 4 bytes per character and is backward compatible with ASCII. UTF-7 is rarely used, and UTF-6 / UTF-9 are not practical standards.
 
+7. **Which of the following statements is false?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 931]*  
+   (a) A 64-bit processor is more capable than a 32-bit processor because it can handle more data at once  
+   (b) A computer works with the hexadecimal number system  
+   (c) A 32-bit system can access $2^{32}$ memory addresses  
+   (d) None of the above statements is false
+
+   answer: b — A computer works with the hexadecimal number system  
+   explanation: Statement (b) is false: computers fundamentally work with the **binary** number system (0s and 1s). Hexadecimal is only a short way for humans to write binary.
+
+   **The others are true:**
+
+   - A 64-bit processor can process twice as many bits per operation as a 32-bit processor.
+   - A 32-bit address can name $2^{32}$ unique memory locations.
+
+8. **Which of the following is the smallest size in the list?** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1030]*  
+   (a) Zettabyte  
+   (b) Gigabyte  
+   (c) Petabyte  
+   (d) Terabyte
+
+   answer: b — Gigabyte  
+   explanation: The order is Gigabyte (2³⁰) < Terabyte (2⁴⁰) < Petabyte (2⁵⁰) < Exabyte (2⁶⁰) < Zettabyte (2⁷⁰). So **Gigabyte** is the smallest.
+
+9. **How many bits are used in the ASCII-8 code?** *[BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1040]*  
+   (a) 2  
+   (b) 4  
+   (c) 8  
+   (d) 16
+
+   answer: c — 8  
+   explanation: Standard ASCII is a **7-bit** code (128 characters). **ASCII-8** (extended ASCII) uses **8 bits**, so it can represent $2^8 = 256$ characters. In the 1960s ASCII was standardised as 7-bit, but later almost all systems moved to 8-bit codes.
+
+10. **How many bits are used in Unicode?** *[BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1040]*  
+   (a) 4  
+   (b) 8  
+   (c) 16  
+   (d) 32
+
+   answer: c — 16  
+   explanation: The classic textbook answer is that Unicode is a **16-bit** code (2 bytes per character), so it can represent $2^{16} = 65{,}536$ characters, far more than 7/8-bit ASCII. Strictly, modern Unicode has code points up to U+10FFFF and is stored with encodings such as UTF-8, UTF-16 and UTF-32; UTF-16 uses 16 bits for each character of the Basic Multilingual Plane (BMP). For exams, the expected answer is 16.
+
+11. **Which is equivalent to 1GB?** *[Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1052]*  
+   (a) $10^4$ B  
+   (b) $10^6$ B  
+   (c) $10^8$ B  
+   (d) $10^9$ B
+
+   answer: d — $10^9$ B  
+   explanation: In decimal (SI) units, 1 GB = $10^9$ bytes (1,000,000,000 bytes).
+
+   In binary units, which computers often use:
+
+   - 1 GB = 1024 MB = $2^{30}$ bytes (1,073,741,824 bytes)
+   - 1 MB = 1024 KB
+   - 1 KB = 1024 bytes
+   - 1 byte = 8 bits
+
+   Only $10^9$ B matches among the options.
+
+## Software Types & Classification (9)
+
+1. **Which of the following is the most appropriate description of open-source software?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 878]*  
+   (a) Software that is free of charge and without license restrictions.  
+   (b) Software whose source code is available for modification and redistribution.  
+   (c) Software developed by a single vendor for profit.  
+   (d) Software that runs on only one specific platform.
+
+   answer: b — Software whose source code is available for modification and redistribution.  
+   explanation: Open-source software is software whose source code is available for anyone to use, modify and share, under the terms of its license. Example: Linux.
+
+   Option (a) is wrong because open-source software still has a license (e.g. GPL, MIT), and it does not have to be free of charge.
+
+2. **Which of the following is an appropriate explanation of middleware?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 879]*  
+   (a) Software that directly manages computer hardware resources  
+   (b) Software that connects different applications or systems to enable communication and data exchange  
+   (c) Application software that provides specific end-user functions  
+   (d) Software that translates high-level programs into machine code
+
+   answer: b — Software that connects different applications or systems to enable communication and data exchange  
+   explanation: **Middleware** is software that sits between applications (or between an application and a database/OS) so they can communicate and exchange data. It acts as a bridge.
+
+   Example: Mobile app → middleware (API server) → database.
+
+   (a) is an operating system, (c) is application software, and (d) is a compiler.
+
+3. **Which of the following statements about open-source software is correct?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 881]*  
+   (a) It must be free of charge.  
+   (b) Its source code is publicly available for use and modification.  
+   (c) It cannot be distributed commercially.  
+   (d) It is restricted to non-profit organizations.
+
+   answer: b — Its source code is publicly available for use and modification.  
+   explanation: Open-source software means the source code is available to the public, so anyone can view, modify and distribute it under the terms of its license.
+
+   It does not have to be free of charge, it may be sold or distributed commercially, and anyone (not only non-profits) may use it.
+
+4. **Type of software which is designed for users to customize programs is** *[Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1009]*  
+   (a) freeware  
+   (b) shareware  
+   (c) macros  
+   (d) none of these
+
+   answer: a — freeware  
+   explanation: **Freeware** is copyrighted software that may be freely downloaded, installed, used and shared at no cost, and the standard key for this question gives freeware. Note that freeware is different from **free (open-source) software**, which also lets users change the source code. Shareware is try-before-you-buy software, and a macro is a recorded set of commands, not a type of software.
+
+5. **All of the following are considered gaming engines except** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1030]*  
+   (a) Hex Editor  
+   (b) Unity  
+   (c) HTML 5  
+   (d) Adobe Flash
+
+   answer: c — HTML 5  
+   explanation: Unity is a full game engine, and Adobe Flash (with ActionScript) was widely used as a platform to build 2D games. HTML5 is a markup language standard for web pages, not a game engine (games are built on top of it with separate engines such as Phaser).
+
+6. **Which is not application software?** *[BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1038]*  
+   (a) Bing  
+   (b) Red Hat Linux  
+   (c) MS Office  
+   (d) Adobe
+
+   answer: b — Red Hat Linux  
+   explanation: Application software is designed to help the user do a specific task, such as writing documents (MS Office), editing images (Adobe products) or searching the web (Bing). **Red Hat Linux** is an **operating system**, which is system software: it manages the hardware and runs other programs, so it is not application software.
+
+7. **Which one is an application package?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1054]*  
+   (a) DOS  
+   (b) LOTUS  
+   (c) LINUX  
+   (d) UBUNTU
+
+   answer: b — LOTUS  
+   explanation: **Lotus** (Lotus 1-2-3) is an application package used for spreadsheets and data analysis. DOS, Linux and Ubuntu are operating systems (system software), not application packages.
+
+8. **The file extension .EXE generally refers to what kind of file?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1055]*  
+   (a) Excel File  
+   (b) MS Access file  
+   (c) Executable file  
+   (d) Audio file
+
+   answer: c — Executable file  
+   explanation: **.EXE** means an **executable** file — a program that runs when you open it (in Windows/DOS). Excel files use .xls/.xlsx, Access files use .mdb/.accdb, and audio files use .mp3/.wav.
+
+9. **What must be done to return compressed files to their original state?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1055]*  
+   (a) Extract  
+   (b) Archive  
+   (c) Zip  
+   (d) Delete
+
+   answer: a — Extract  
+   explanation: To get compressed (zipped) files back to their original form you **extract** (unzip/decompress) them. Zipping and archiving are the compressing/packing steps, and deleting removes the files.
+
+## Acronyms & Abbreviations (6)
 
 1. **CBS full form** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 816]*  
    (a) Central Banking System  
@@ -1676,7 +2372,52 @@ MCQ **previous-year questions** for **Computer Fundamental**, transcribed from t
    answer: b — Core Banking Solution  
    explanation: In banking CBS stands for Core Banking Solution — the central software that keeps all branches on one database, so a customer can be served from any branch.
 
-## Operating & Booting Basics (1)
+2. **The term LPDDR means** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 934]*  
+   (a) Low-Power Discrete Data Rate  
+   (b) Low-processing Double Data Rate  
+   (c) Low-Programmable Double Data Rate  
+   (d) None of the above
+
+   answer: d — None of the above  
+   explanation: **LPDDR** stands for **Low-Power Double Data Rate**, which matches none of options (a) to (c). It is a RAM standard designed for battery-powered devices such as phones and laptops, and it uses less power than the DDR RAM used in desktops and servers.
+
+3. **The acronym for Conference/Committee on Data Systems Languages is:** *[Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1024]*  
+   (a) Collute  
+   (b) CCD  
+   (c) CODASYL  
+   (d) DASD
+
+   answer: c — CODASYL  
+   explanation: **CODASYL** (Conference/Committee on Data Systems Languages) was a consortium formed in 1959 to guide the development of a standard programming language for many computers. Its work led to **COBOL** and to the CODASYL network database model.
+
+4. **USB stands for** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1030]*  
+   (a) Universal Serial Bus  
+   (b) Universal Series Bus  
+   (c) Universal Serial Bits  
+   (d) Universal Series Bits
+
+   answer: a — Universal Serial Bus  
+   explanation: USB stands for **Universal Serial Bus**, a standard for connecting devices such as keyboards, flash drives and phones to a computer. It sends data one bit at a time (serially) over a bus.
+
+5. **The full form of "Wi-Fi" is** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1030]*  
+   (a) Wireless Internet  
+   (b) Wireless Fidelity  
+   (c) Wireless Field  
+   (d) Wireless Fiction
+
+   answer: b — Wireless Fidelity  
+   explanation: Wi-Fi is commonly expanded as **Wireless Fidelity**, by analogy with Hi-Fi (High Fidelity). It is the brand name for wireless LAN technology based on the IEEE 802.11 standards.
+
+6. **OCR stands for:** *[BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1039]*  
+   (a) Optical CPU recognition  
+   (b) Optical character recognition  
+   (c) Optical character reading  
+   (d) Optical character reading
+
+   answer: b — Optical character recognition  
+   explanation: OCR stands for **Optical Character Recognition**. Scanned pages and images that contain text are not searchable as text; OCR software recognises the characters in the image and converts them into editable, searchable text.
+
+## Operating & Booting Basics (5)
 
 1. **What does "GUI" stand for in computing?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 862]*  
    (a) Global User Interface  
@@ -1686,3 +2427,68 @@ MCQ **previous-year questions** for **Computer Fundamental**, transcribed from t
 
    answer: b — Graphical User Interface  
    explanation: GUI = Graphical User Interface.
+
+2. **Where is the bootstrapping program stored?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 963]*  
+   (a) ROM  
+   (b) Hard Disk  
+   (c) CD  
+   (d) RAM
+
+   answer: a — ROM  
+   explanation: The bootstrap (boot loader start-up) program is stored in **ROM** (firmware such as BIOS/UEFI) because ROM is non-volatile and is available as soon as power is on. RAM is empty at power-on, so it cannot hold it.
+
+3. **Which one is a wrong statement about the BIOS of a computer?** *[Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 991]*  
+   (a) Connects the microprocessor and I/O devices  
+   (b) Manages data flow  
+   (c) Loads the operating system  
+   (d) Provides storage
+
+   answer: d — Provides storage  
+   explanation: BIOS (Basic Input/Output System) is firmware that tests the hardware at start-up, manages data flow between the processor and I/O devices, and loads the operating system. It does **not** provide storage for the user's data — that is the job of RAM, hard disks and other storage devices.
+
+4. **Where is the bootstrap program stored?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 999]*  
+   (a) ROM  
+   (b) Hard Disk  
+   (c) CD  
+   (d) RAM
+
+   answer: a — ROM  
+   explanation: The bootstrap program is stored in **ROM** (firmware), because it must be available as soon as power is on. RAM is empty at power-on, and the hard disk/CD are read only after the bootstrap loader starts.
+
+5. **Which one loads first when you boot up your computer?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1043]*  
+   (a) BIOS  
+   (b) Operating System  
+   (c) Keyboard driver  
+   (d) None of them
+
+   answer: a — BIOS  
+   explanation: When you turn on a PC, the **BIOS** (Basic Input/Output System, stored in ROM/firmware) runs first. It performs the POST (power-on self-test) and then finds and loads the operating system. Drivers are loaded later by the OS.
+
+## Keyboard Shortcuts (3)
+
+1. **Which operation does the F1 key perform in all types of applications?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 963]*  
+   (a) Windows shut down  
+   (b) File open  
+   (c) Help  
+   (d) Save
+
+   answer: c — Help  
+   explanation: In almost every Windows application, pressing **F1** opens **Help**. Ctrl+O opens a file, Ctrl+S saves, and Alt+F4 (on the desktop) shuts Windows down.
+
+2. **Which operation does the F1 key perform in almost all types of applications?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 999]*  
+   (a) Window shut down  
+   (b) File open  
+   (c) Help  
+   (d) Save
+
+   answer: c — Help  
+   explanation: **F1** is almost always the Help key: nearly every program opens its help screen when F1 is pressed.
+
+3. **In most applications F1 stands for?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1055]*  
+   (a) Save  
+   (b) Saves  
+   (c) Help  
+   (d) Cut-Paste
+
+   answer: c — Help  
+   explanation: In most programs (Windows, MS Office, browsers) pressing **F1** opens **Help**. Save is usually Ctrl+S, and cut/paste are Ctrl+X / Ctrl+V.

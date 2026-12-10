@@ -1,18 +1,19 @@
 <!-- TOC START -->
-**Table of Contents** — 3 subtopics · 28 questions
+**Table of Contents** — 5 subtopics · 86 questions
 
 MCQ **previous-year questions** for **General Knowledge**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
-- [Everyday Science (21)](#everyday-science-21)
-- [Bangladesh Affairs (4)](#bangladesh-affairs-4)
-- [International Affairs (3)](#international-affairs-3)
+- [Everyday Science (28)](#everyday-science-28)
+- [Bangladesh Affairs (28)](#bangladesh-affairs-28)
+- [International Affairs (24)](#international-affairs-24)
+- [Sports (3)](#sports-3)
+- [Geography & Environment (3)](#geography--environment-3)
 
 <!-- TOC END -->
 
 ---
 
-## Everyday Science (21)
-
+## Everyday Science (28)
 
 1. **____ complement method is predominantly used to represent negative numbers in computer systems.** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 848]*  
    (a) 1's  
@@ -203,11 +204,72 @@ MCQ **previous-year questions** for **General Knowledge**, transcribed from the 
    answer: d — Random  
    explanation: The three cache mapping techniques are direct, fully associative and set associative. There is no “random mapping” — randomness appears only in the replacement policy, not in the mapping.
 
-## Bangladesh Affairs (4)
+22. **Which of the following ecosystems covers the largest area of the earth's surface?** *[Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892]*  
+   (a) Desert Ecosystem  
+   (b) Grassland Ecosystem  
+   (c) Mountain Ecosystem  
+   (d) Marine Ecosystem
 
+   answer: d — Marine Ecosystem  
+   explanation: Oceans and seas cover about **71%** of the earth's surface, so the **marine ecosystem** is by far the largest. Deserts, grasslands and mountains are land ecosystems, and all land together is only about 29% of the surface.
 
+23. **'Thalassemia' is a hereditary disease affecting —** *[Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892]*  
+   (a) Lungs  
+   (b) Blood  
+   (c) Heart  
+   (d) Kidney
 
+   answer: b — Blood  
+   explanation: Thalassemia is an inherited **blood** disorder. The body makes too little or faulty haemoglobin, the protein in red blood cells that carries oxygen, so the patient suffers from anaemia.
 
+24. **Martin Cooper is known for his invention of —** *[Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 893]*  
+   (a) Digital Camera  
+   (b) X-ray  
+   (c) Solar Energy  
+   (d) Mobile Phone
+
+   answer: d — Mobile Phone  
+   explanation: Martin Cooper, an engineer at Motorola, made the first handheld **mobile phone** call in 1973, so he is called the father of the mobile phone. The X-ray was discovered by Wilhelm Röntgen and the digital camera was built by Steven Sasson.
+
+25. **Which word does NOT match with the other words?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 960]*  
+   (a) Pharynx  
+   (b) Bronchiole  
+   (c) Auricle  
+   (d) Alveoli
+
+   answer: c — Auricle  
+   explanation: Pharynx, bronchiole and alveoli are all parts of the **respiratory system** (the air path to the lungs and the tiny air sacs where gas exchange happens).
+
+   **Auricle** is a chamber of the **heart** (atrium) - or the outer ear - so it does not belong to the group.
+
+26. **How many feet are equal to 1 nautical mile?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
+   (a) 5220  
+   (b) 7080  
+   (c) 6250  
+   (d) 6076
+
+   answer: d — 6076  
+   explanation: 1 nautical mile = 1852 metres. Since 1 foot = 0.3048 m, 1852 ÷ 0.3048 ≈ **6076 feet** (about 1.15 ordinary miles; an ordinary mile is 5280 feet).
+
+27. **Contact lenses are made from-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
+   (a) Teflon  
+   (b) Polyvinyl chloride  
+   (c) Perspex  
+   (d) None of them
+
+   answer: c — Perspex  
+   explanation: Hard contact lenses were traditionally made of **Perspex** (polymethyl methacrylate, PMMA), a clear, light and strong plastic. Teflon is used for non-stick coatings and PVC for pipes and cable insulation.
+
+28. **Which virus causes swine flu?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
+   (a) H1N5  
+   (b) H5N1  
+   (c) H5N5  
+   (d) H1N1
+
+   answer: d — H1N1  
+   explanation: Swine flu is caused by the **H1N1** influenza A virus (it caused the 2009 pandemic). H5N1 is the bird flu (avian influenza) virus.
+
+## Bangladesh Affairs (28)
 
 1. **During the Liberation War in 1971, the Bangladesh Citizens' Committee (BCC) in the USA was established by-** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 780]*  
    (a) Fazle Hasan Abed  
@@ -245,10 +307,223 @@ MCQ **previous-year questions** for **General Knowledge**, transcribed from the 
    answer: c — 1974  
    explanation: Bangladesh became the 136th member of the United Nations on 17 September 1974.
 
-## International Affairs (3)
+5. **The highest peak in Bangladesh is—** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 888]*  
+   (a) Saka Haphong  
+   (b) Bijoy Tajingdong  
+   (c) Dumlong  
+   (d) Keokradong
 
+   answer: a — Saka Haphong  
+   explanation: The book marks (c) Dumlong, but **Saka Haphong** (also called Mowdok Mual) in Thanchi, Bandarban, about 1,050 m, is the highest peak in Bangladesh according to modern GPS/SRTM surveys. Dumlong (about 1,021 m) is lower and is usually listed after it. Older textbooks name Tajingdong (Bijoy) and earlier Keokradong, but both are actually lower than Saka Haphong.
 
+6. **When will Bangladesh exit from the LDC category?** *[Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892]*  
+   (a) 2024  
+   (b) 2025  
+   (c) 2026  
+   (d) 2027
 
+   answer: c — 2026  
+   explanation: The UN General Assembly decided in November 2021 that Bangladesh would graduate from the Least Developed Country (LDC) category on **24 November 2026**, after a five-year preparation period instead of the usual three because of COVID-19.
+
+7. **The film based on the Liberation War, 'Rupali Saikate', was directed by—** *[Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892]*  
+   (a) Alamgir Kabir  
+   (b) Tanvir Mokammel  
+   (c) Tanvir Kabir  
+   (d) Tarek Masood
+
+   answer: a — Alamgir Kabir  
+   explanation: "Rupali Saikate" (রূপালী সৈকতে, 1979) was directed by **Alamgir Kabir**, who also made "Dhire Bohe Meghna" and the Liberation War documentary "Liberation Fighters". Tanvir Mokammel and Tareque Masud are other well-known Bangladeshi filmmakers.
+
+8. **In 1997, UNESCO declared the 'Sundarbans' as the —** *[Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892]*  
+   (a) 798th World Heritage Site  
+   (b) 997th World Heritage Site  
+   (c) 879th World Heritage Site  
+   (d) 789th World Heritage Site
+
+   answer: a — 798th World Heritage Site  
+   explanation: UNESCO listed the Bangladesh part of the Sundarbans as a World Heritage Site on 6 December 1997. It is counted as the **798th** site (its UNESCO reference number is 798).
+
+9. **Which article of the constitution of Bangladesh establishes the fundamental right of education for all?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
+   (a) 13  
+   (b) 17  
+   (c) 21  
+   (d) 27
+
+   answer: b — 17  
+   explanation: Article 17 of the Constitution of Bangladesh is about ‘free and compulsory education’ for all children. Strictly, it is a Fundamental Principle of State Policy (Part II), not a fundamental right (Part III), but it is the article that deals with education for all. Article 13 is about ownership, 21 about duties of citizens and 27 about equality before law.
+
+10. **The mosque of Binot Bibi is located at -** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
+   (a) Rajshahi  
+   (b) Cumilla  
+   (c) Dhaka  
+   (d) Bandarban
+
+   answer: c — Dhaka  
+   explanation: Binot Bibi Mosque stands at Narinda in Old Dhaka. It was built in 1457 (Sultanate period) and is considered the oldest surviving brick mosque in Dhaka city.
+
+11. **The total number of border districts of Bangladesh is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
+   (a) 29  
+   (b) 32  
+   (c) 45  
+   (d) 53
+
+   answer: b — 32  
+   explanation: Bangladesh has 32 border districts: 30 districts touch India and 3 touch Myanmar (Cox's Bazar, Bandarban and Rangamati). Rangamati touches both, so the total is 30 + 3 − 1 = 32.
+
+12. **Who has designed the logo of Mujib Year?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
+   (a) Qamrul Hasan  
+   (b) Hashem Khan  
+   (c) Sabyasachi Hazra  
+   (d) Nithun Kundu
+
+   answer: c — Sabyasachi Hazra  
+   explanation: The logo of Mujib Borsho (the birth centenary of Bangabandhu Sheikh Mujibur Rahman, 2020–21) was designed by artist Sabyasachi Hazra.
+
+13. **Name of the bank established under Bangladesh Police Welfare Trust -** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
+   (a) Mutual Trust Bank  
+   (b) Community Bank Bangladesh Limited  
+   (c) IFIC Bank  
+   (d) Trust Bank Bangladesh Limited
+
+   answer: b — Community Bank Bangladesh Limited  
+   explanation: Community Bank Bangladesh Limited was set up in 2019 by the Bangladesh Police Welfare Trust. Trust Bank, by contrast, is sponsored by the Army Welfare Trust.
+
+14. **The total number of border districts of Bangladesh is-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
+   (a) 29  
+   (b) 32  
+   (c) 45  
+   (d) 53
+
+   answer: b — 32  
+   explanation: Bangladesh has 32 border districts: 30 districts touch India and 3 touch Myanmar (Cox's Bazar, Bandarban and Rangamati). Rangamati touches both, so the total is 30 + 3 − 1 = 32.
+
+15. **The river Padma enters into Bangladesh through -** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
+   (a) Sylhet  
+   (b) Rajshahi  
+   (c) Mymensingh  
+   (d) Pabna
+
+   answer: b — Rajshahi  
+   explanation: The Ganges enters Bangladesh from India in the Rajshahi region (at Shibganj, Chapai Nawabganj, in Rajshahi division) and from there is called the Padma. Sylhet is where the Surma–Kushiyara enter, and Mymensingh is on the Brahmaputra.
+
+16. **The Constitution Drafting Committee of Bangladesh formed in 1972 had-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
+   (a) 21 members  
+   (b) 24 members  
+   (c) 31 members  
+   (d) 34 members
+
+   answer: d — 34 members  
+   explanation: The Constitution Drafting Committee, formed on 11 April 1972, had 34 members with Dr. Kamal Hossain as chairman. Razia Banu was its only woman member and Suranjit Sengupta its only opposition member.
+
+17. **Which bank was the first to introduce dual-currency debit card system in Bangladesh?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
+   (a) Mutual Trust Bank  
+   (b) City Bank  
+   (c) Dutch Bangla Bank  
+   (d) AB Bank
+
+   answer: d — AB Bank  
+   explanation: A dual-currency debit card lets one card spend both taka (at home) and US dollars (abroad) from two linked accounts. The book's answer is AB Bank, which was given credit for launching it.
+
+18. **The number of tribes living in the Chattogram Hill Tracts is -** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 952]*  
+   (a) 7  
+   (b) 9  
+   (c) 11  
+   (d) 15
+
+   answer: c — 11  
+   explanation: The Chattogram Hill Tracts are home to 11 ethnic groups, such as Chakma, Marma, Tripura, Mro, Tanchangya, Bawm, Pankhua, Lushai, Khyang, Khumi and Chak.
+
+19. **প্রধানমন্ত্রী শেখ হাসিনা কোন সনে জাতিসংঘের পরিবেশ বিষয়ে সর্বোচ্চ সম্মাননা 'চ্যাম্পিয়ন অব দ্য আর্থ' খেতাবে ভূষিত হন?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
+   (a) 2017  
+   (b) 2015  
+   (c) 2018  
+   (d) 2019
+
+   answer: b — 2015  
+   explanation: In **2015** the UN Environment Programme (UNEP) gave Sheikh Hasina the **'Champions of the Earth'** award in the *Policy Leadership* category, for Bangladesh's work on adapting to climate change. It is the UN's highest environmental honour.
+
+20. **২০২০-২০২১ অর্থবছরের বাজেট বাংলাদেশের কততম বাজেট?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
+   (a) ৪৭তম  
+   (b) ৪৬তম  
+   (c) ৪৯তম  
+   (d) ৪৮তম
+
+   answer: c — ৪৯তম  
+   explanation: The 2020-21 budget, placed by Finance Minister A H M Mustafa Kamal on 11 June 2020 (size about 5,68,000 crore taka), was Bangladesh's **49th budget (৪৯তম)**. The first budget (1972-73) was placed by Tajuddin Ahmad.
+
+21. **বঙ্গবন্ধুর গ্রামটি কোন নদীর তীরে অবস্থিত?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 962]*  
+   (a) মধুমতি  
+   (b) কুমার  
+   (c) ভৈরব  
+   (d) বাইগার
+
+   answer: d — বাইগার  
+   explanation: Bangabandhu Sheikh Mujibur Rahman's village, **Tungipara** (Gopalganj), lies on the bank of the **Baigar (বাইগার)** river, a small river that flows into the Madhumati.
+
+22. **বাংলাদেশে প্রথম করোনা রোগী সনাক্ত হয় কবে?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 962]*  
+   (a) ৬ মার্চ, ২০২০  
+   (b) ৭ মার্চ, ২০২০  
+   (c) ৮ মার্চ, ২০২০  
+   (d) ১৭ মার্চ, ২০২০
+
+   answer: c — ৮ মার্চ, ২০২০  
+   explanation: IEDCR announced the first three confirmed COVID-19 (coronavirus) patients in Bangladesh on **8 March 2020** ("৮ মার্চ, ২০২০"). The first death was reported later, on 18 March 2020.
+
+23. **বাংলাদেশের মুক্তিযুদ্ধে অংশগ্রহণকারী নারী মুক্তিযোদ্ধা কতজন?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 962]*  
+   (a) ৫৭০ জন  
+   (b) ৪৫০ জন  
+   (c) ৩০৭ জন  
+   (d) ২০৩ জন
+
+   answer: d — ২০৩ জন  
+   explanation: According to the gazetted list of the Ministry of Liberation War Affairs (as reported in 2020), **203** women ("২০৩ জন") are officially listed as freedom fighters of the 1971 Liberation War. War-affected women honoured as "বীরাঙ্গনা" are listed separately.
+
+24. **SLR stands for-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
+   (a) Self Leading Restriction  
+   (b) Statutory Liquidity Ratio  
+   (c) Strict Liquid Ratio  
+   (d) Statutory Level of Reserve
+
+   answer: b — Statutory Liquidity Ratio  
+   explanation: **SLR = Statutory Liquidity Ratio**: the share of its deposits that a commercial bank must keep in liquid assets such as cash, gold or approved government securities. In Bangladesh it is set by Bangladesh Bank. It is different from CRR (Cash Reserve Ratio), which must be kept as cash with the central bank.
+
+25. **When did Bangladesh become a member of the OIC?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
+   (a) 1970  
+   (b) 1975  
+   (c) 1973  
+   (d) 1974
+
+   answer: d — 1974  
+   explanation: Bangladesh joined the **OIC** (Organisation of Islamic Cooperation) in **February 1974**, at the second OIC summit in Lahore, Pakistan, attended by Bangabandhu Sheikh Mujibur Rahman.
+
+26. **Bangladesh Bank introduced its e-library on-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
+   (a) 13 May 2012  
+   (b) 14 May 2012  
+   (c) 14 May 2013  
+   (d) 14 June 2014
+
+   answer: a — 13 May 2012  
+   explanation: The book marks (d), but news reports (e.g. Daily Sun, 14 May 2012) say Governor Atiur Rahman inaugurated Bangladesh Bank's online library and e-news clipping software at the head office in Dhaka on **Sunday, 13 May 2012**. No e-library launch on 14 June 2014 is reported.
+
+27. **Free market economy started in Bangladesh in-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
+   (a) 1989  
+   (b) 1990  
+   (c) 1991  
+   (d) 1992
+
+   answer: c — 1991  
+   explanation: Bangladesh formally adopted the **free market economy in 1991**, when the new government carried out wide reforms: trade liberalisation, privatisation and lower tariffs, under structural adjustment programmes.
+
+28. **Pundranagar is the previous name of:** *[Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 1044]*  
+   (a) Comilla  
+   (b) Barishal  
+   (c) Bogura  
+   (d) Dhaka
+
+   answer: c — Bogura  
+   explanation: Pundranagar was the ancient city that is now **Mahasthangarh**, the oldest known city site in Bangladesh. Mahasthangarh is located in **Bogura** district.
+
+## International Affairs (24)
 
 1. **Which two country is hosting FIFA ASEAN Cup 2026?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 797]*  
    (a) Indonesia and Hongkong  
@@ -276,3 +551,254 @@ MCQ **previous-year questions** for **General Knowledge**, transcribed from the 
 
    answer: b — Washington D.C.  
    explanation: The World Bank has its headquarters in Washington, D.C., USA — as does the IMF. The UN is in New York and the WTO in Geneva.
+
+4. **Which two seas does the Suez Canal connect?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 888]*  
+   (a) Arabian Sea and Mediterranean Sea  
+   (b) Mediterranean Sea and Red Sea  
+   (c) Persian Gulf and Black Sea  
+   (d) Black Sea and Arabian Sea
+
+   answer: b — Mediterranean Sea and Red Sea  
+   explanation: The Suez Canal in Egypt runs from Port Said to Suez. It joins the **Mediterranean Sea** in the north with the **Red Sea** in the south, giving ships a short route between Europe and Asia without going around Africa.
+
+5. **Who won the Nobel Peace Prize in 2024?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 888]*  
+   (a) David Baker  
+   (b) John Jumper  
+   (c) Nihon Hidankyo  
+   (d) Gary Ruvkun
+
+   answer: c — Nihon Hidankyo  
+   explanation: The 2024 Nobel Peace Prize went to **Nihon Hidankyo**, a Japanese organisation of atomic bomb survivors (Hibakusha) from Hiroshima and Nagasaki who campaign for a world free of nuclear weapons. David Baker and John Jumper shared the 2024 Chemistry prize, and Gary Ruvkun shared the 2024 Physiology or Medicine prize.
+
+6. **Strasbourg belongs to which country?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 888]*  
+   (a) France  
+   (b) Germany  
+   (c) Canada  
+   (d) Russia
+
+   answer: a — France  
+   explanation: Strasbourg is a city in north-eastern **France**, on the border with Germany. It hosts the European Parliament and the Council of Europe.
+
+7. **The most densely populated country in the world is —** *[Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892]*  
+   (a) Bangladesh  
+   (b) China  
+   (c) Monaco  
+   (d) Indonesia
+
+   answer: c — Monaco  
+   explanation: **Monaco**, a tiny city-state on the French Riviera, has the highest population density of any country, with about 19,000 or more people per sq km. Bangladesh is the most densely populated among large countries (excluding city-states), but not overall.
+
+8. **The 2024 Summer Olympics were hosted in —** *[Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892]*  
+   (a) China  
+   (b) France  
+   (c) United Kingdom  
+   (d) United States
+
+   answer: b — France  
+   explanation: The 2024 Summer Olympics (the XXXIII Olympiad) were held in **Paris, France**, from 26 July to 11 August 2024. China hosted in 2008, the UK (London) in 2012, and the next Summer Games (2028) go to Los Angeles, USA.
+
+9. **Who is the founder of 'SpaceX'?** *[Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892]*  
+   (a) Elon Musk  
+   (b) Eric Yuan  
+   (c) Ray Tomlinson  
+   (d) Larry Page
+
+   answer: a — Elon Musk  
+   explanation: **Elon Musk** founded SpaceX (Space Exploration Technologies Corp.) in 2002. Eric Yuan founded Zoom, Ray Tomlinson invented network e-mail, and Larry Page co-founded Google.
+
+10. **What is the name of the data center that the EU unveiled to probe crimes in Ukraine?** *[Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 893]*  
+   (a) Tulip  
+   (b) Metro  
+   (c) Game Changer  
+   (d) None of these
+
+   answer: c — Game Changer  
+   explanation: In February 2023 the EU's agency Eurojust launched a central database in The Hague to store evidence of war crimes committed in Ukraine. Eurojust and the media described it as a **"game changer"** for prosecuting these crimes, and this is the expected answer. Its formal name is the Core International Crimes Evidence Database (CICED).
+
+11. **Black Monday is related to -** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
+   (a) Stock market  
+   (b) Bank  
+   (c) Income tax  
+   (d) Finance
+
+   answer: a — Stock market  
+   explanation: ‘Black Monday’ is the name of 19 October 1987, when stock markets around the world crashed and the US Dow Jones index fell about 22% in a single day. So it is linked with the stock market.
+
+12. **Which of the following countries is the latest member of the United Nations?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
+   (a) Ethiopia  
+   (b) Sierra Leone  
+   (c) Andorra  
+   (d) South Sudan
+
+   answer: d — South Sudan  
+   explanation: South Sudan became independent and joined the UN on 14 July 2011 as the 193rd member — the newest one. Ethiopia was a founding member (1945), Sierra Leone joined in 1961 and Andorra in 1993.
+
+13. **Which country is called "Thunderbolt of Asia"?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
+   (a) Nepal  
+   (b) Sri Lanka  
+   (c) Bhutan  
+   (d) Maldives
+
+   answer: c — Bhutan  
+   explanation: Bhutan is known as ‘Druk Yul’, the ‘Land of the Thunder Dragon’, and in Bangladeshi exam books it is called the ‘Thunderbolt of Asia’. Nepal is the ‘Land of the Himalayas’ and Sri Lanka the ‘Pearl of the Indian Ocean’.
+
+14. **How many countries are members of Commonwealth?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
+   (a) 47  
+   (b) 51  
+   (c) 57  
+   (d) 61
+
+   answer: none of the printed options is correct — see the explanation  
+   explanation: None of the printed options is correct. At the time of this exam (November 2020) the Commonwealth of Nations had **54** member countries. Gabon and Togo joined in June 2022, so it now has **56** members.
+
+15. **What is the position of Bangladesh in the Financial Privacy Index 2020?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
+   (a) $29^{th}$  
+   (b) $37^{th}$  
+   (c) $43^{rd}$  
+   (d) $54^{th}$
+
+   answer: d — $54^{th}$  
+   explanation: The index meant here is the Tax Justice Network's **Financial Secrecy Index (FSI) 2020**, which ranks countries by how much they help hide money. Bangladesh was ranked 54th in it.
+
+16. **The headquarter of World Economic Forum is situated in-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
+   (a) Cologny  
+   (b) Geneva  
+   (c) Davos  
+   (d) San Francisco
+
+   answer: a — Cologny  
+   explanation: The World Economic Forum's headquarters is in Cologny, a suburb of Geneva, Switzerland. Davos is only where its famous annual meeting is held.
+
+17. **The term of a non-permanent member of the UN Security Council is-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
+   (a) 2 years  
+   (b) 3 years  
+   (c) 5 years  
+   (d) 7 years
+
+   answer: a — 2 years  
+   explanation: The UN Security Council has 5 permanent members and 10 non-permanent members. The General Assembly elects the non-permanent members for a 2-year term, 5 of them each year.
+
+18. **Which one of the following is not an official language of the United Nations?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 952]*  
+   (a) Arabic  
+   (b) Chinese  
+   (c) Portuguese  
+   (d) Spanish
+
+   answer: c — Portuguese  
+   explanation: The UN has six official languages: Arabic, Chinese, English, French, Russian and Spanish. Portuguese is not one of them.
+
+19. **প্রতিবছর বিশ্ব তামাকমুক্ত দিবস পালিত হয় কোন তারিখে?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
+   (a) ৩০ এপ্রিল  
+   (b) ৩০ জুন  
+   (c) ৩১ মে  
+   (d) ৩১ জুলাই
+
+   answer: c — ৩১ মে  
+   explanation: **World No Tobacco Day** ('বিশ্ব তামাকমুক্ত দিবস') is observed every year on **31 May (৩১ মে)**. It was started by the World Health Organization (WHO) in 1987 to make people aware of the harm caused by tobacco.
+
+20. **'জোংখা' কোন দেশের ভাষা?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
+   (a) ভুটান  
+   (b) সুদান  
+   (c) কেনিয়া  
+   (d) গিনিবিসাউ
+
+   answer: a — ভুটান  
+   explanation: **Dzongkha** ('জোংখা') is the national and official language of **Bhutan (ভুটান)**. It is a Tibetan-family language written in the Tibetan script.
+
+   Sudan's official languages are Arabic and English, Kenya uses Swahili and English, and Guinea-Bissau uses Portuguese.
+
+21. **করোনা ভাইরাস নিয়ে তথ্য গোপন করার অভিযোগ এনে যুক্তরাষ্ট্রের কোন অঙ্গরাজ্য চীনের বিরুদ্ধে মামলা করেছে?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 962]*  
+   (a) মিসৌরি  
+   (b) নিউইয়র্ক  
+   (c) ক্যালিফোর্নিয়া  
+   (d) আলাস্কা
+
+   answer: a — মিসৌরি  
+   explanation: In April 2020 the US state of **Missouri** ("মিসৌরি") filed a lawsuit against the Chinese government, accusing it of hiding information about the coronavirus outbreak. It was the first US state to sue China over COVID-19.
+
+22. **'লিটল বাংলাদেশ' এর অবস্থান কোথায়?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 962]*  
+   (a) লস এঞ্জেলস  
+   (b) পূর্ব লন্ডন  
+   (c) জাঞ্জিবার  
+   (d) ইয়োকোহামা
+
+   answer: a — লস এঞ্জেলস  
+   explanation: "Little Bangladesh" ("লিটল বাংলাদেশ") is an officially named neighbourhood in **Los Angeles**, California, USA, recognised by the city in 2010. East London's Bangladeshi area is called "Banglatown" (Brick Lane), not Little Bangladesh.
+
+23. **Which one is not a part of the World Bank Group?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 969]*  
+   (a) IFC  
+   (b) IDA  
+   (c) IMF  
+   (d) IBRD
+
+   answer: c — IMF  
+   explanation: The World Bank Group has five members: **IBRD**, **IDA**, **IFC**, **MIGA** and **ICSID**.
+
+   The **IMF** (International Monetary Fund) is a separate Bretton Woods institution, so it is not part of the World Bank Group.
+
+24. **World Literacy Day is observed on-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
+   (a) September 18  
+   (b) September 8  
+   (c) October 8  
+   (d) August 8
+
+   answer: b — September 8  
+   explanation: **International (World) Literacy Day** is observed every year on **8 September**. UNESCO declared it in 1966 and it was first observed in 1967.
+
+## Sports (3)
+
+1. **Who was the captain of the team that won the first ICC Men's ODI Cricket World Cup?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 888]*  
+   (a) Clive Lloyd  
+   (b) Kapil Dev  
+   (c) Alan Border  
+   (d) Steve Waugh
+
+   answer: a — Clive Lloyd  
+   explanation: The first Cricket World Cup was held in England in 1975, and the West Indies won it under captain **Clive Lloyd**. Kapil Dev led India to the 1983 title, Allan Border led Australia in 1987 and Steve Waugh in 1999.
+
+2. **‘Playing It My Way’ is written by -** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
+   (a) Sohaib Akhter  
+   (b) Sachin Tendulkar  
+   (c) Sir Don Bradman  
+   (d) Tiger Woods
+
+   answer: b — Sachin Tendulkar  
+   explanation: ‘Playing It My Way’ (2014) is the autobiography of Indian cricketer Sachin Tendulkar. Shoaib Akhtar's autobiography is ‘Controversially Yours’.
+
+3. **In which of the following countries did the game of chess originate?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
+   (a) India  
+   (b) China  
+   (c) Japan  
+   (d) Russia
+
+   answer: a — India  
+   explanation: Chess began in **India** around the 6th century as **chaturanga**. It then spread to Persia (as shatranj) and from there to Europe.
+
+## Geography & Environment (3)
+
+1. **In which sea would you find the Great Barrier Reef?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
+   (a) Coral Sea  
+   (b) Black Sea  
+   (c) Aral Sea  
+   (d) Dead Sea
+
+   answer: a — Coral Sea  
+   explanation: The Great Barrier Reef, the world's largest coral reef system, lies in the Coral Sea off the north-east coast of Queensland, Australia.
+
+2. **পৃথিবীতে কোন তারিখে সর্বত্র দিনরাতের দৈর্ঘ্য সমান হয়?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 962]*  
+   (a) ২১ ডিসেম্বর  
+   (b) ২২ মার্চ  
+   (c) ২৩ জুন  
+   (d) ২৩ সেপ্টেম্বর
+
+   answer: d — ২৩ সেপ্টেম্বর  
+   explanation: Day and night are equal everywhere on Earth on the two **equinoxes**, when the Sun is straight above the equator: **21 March** and **23 September** ("২৩ সেপ্টেম্বর"). 21 December and 21/23 June are solstices (shortest/longest days), so they are wrong.
+
+3. **Which city is called the city of the Golden Gate?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
+   (a) San Francisco  
+   (b) London  
+   (c) Paris  
+   (d) New York
+
+   answer: a — San Francisco  
+   explanation: **San Francisco** (USA) is called the City of the Golden Gate after the Golden Gate strait and the famous Golden Gate Bridge that spans it.
