@@ -1,10 +1,10 @@
 <!-- TOC START -->
-**Table of Contents** — 10 subtopics · 204 questions
+**Table of Contents** — 10 subtopics · 203 questions
 
 MCQ **practice questions** for **Digital Logic Design (DLD)** — questions and options only. These came from no real exam, so they are kept out of `2. All-previous-year-question/mcq/` and are never counted in the previous-year count reports.
 
 - [Boolean Algebra & Simplification (37)](#boolean-algebra--simplification-37)
-- [Number Systems & Binary Arithmetic (32)](#number-systems--binary-arithmetic-32)
+- [Number Systems & Binary Arithmetic (31)](#number-systems--binary-arithmetic-31)
 - [Sequential Circuits (Flip-Flops) (30)](#sequential-circuits-flip-flops-30)
 - [Logic Gates & Universal Gates (24)](#logic-gates--universal-gates-24)
 - [Counters & Shift Registers (19)](#counters--shift-registers-19)
@@ -284,7 +284,7 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — questions and 
    (c) C  
    (d) A + B
 
-## Number Systems & Binary Arithmetic (32)
+## Number Systems & Binary Arithmetic (31)
 
 1. **The 2's complement representation of -17 is** *[nipu bhai mcq 193]*  
    (a) 101110  
@@ -424,55 +424,49 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — questions and 
    (c) 100  
    (d) None of these
 
-24. **What is the Hexadecimal form of (2016) $_{10}$?** *[nipu bhai mcq 228]*  
-   (a) 5A0  
-   (b) 7A0  
-   (c) 5E0  
-   (d) 7E0
-
-25. **When we subtract 3 from 2, the answer is------** *[nipu bhai mcq 228]*  
+24. **When we subtract 3 from 2, the answer is------** *[nipu bhai mcq 228]*  
    (a) 0001  
    (b) 1101  
    (c) 0101  
    (d) 1111
 
-26. **Any signed negative binary number is recognized by its ______** *[nipu bhai mcq 231]*  
+25. **Any signed negative binary number is recognized by its ______** *[nipu bhai mcq 231]*  
    (a) MSB  
    (b) LSB  
    (c) Byte  
    (d) Nibble
 
-27. **What is the binary equivalent of decimal 25?** *[nipu bhai mcq clouditorg exam]*  
+26. **What is the binary equivalent of decimal 25?** *[nipu bhai mcq clouditorg exam]*  
    (a) 10101  
    (b) 11010  
    (c) 10011  
    (d) 11001
 
-28. **The IEEE 754 single-precision hexadecimal representation of 10.25 is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+27. **The IEEE 754 single-precision hexadecimal representation of 10.25 is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
    (a) 41A40000  
    (b) 41240000  
    (c) 40A40000  
    (d) 41200000
 
-29. **The 8-bit two's complement representation of -58 is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+28. **The 8-bit two's complement representation of -58 is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
    (a) 11000101  
    (b) 11000110  
    (c) 00111010  
    (d) 10111010
 
-30. **Which of the following is the representation of a number in base-2 (binary)?** *[nipu bhai mcq 660]*  
+29. **Which of the following is the representation of a number in base-2 (binary)?** *[nipu bhai mcq 660]*  
    (a) 1011  
    (b) 347  
    (c) 89A  
    (d) 912
 
-31. **The hexadecimal number 3A7 is equal to which decimal number?** *[nipu bhai mcq 763]*  
+30. **The hexadecimal number 3A7 is equal to which decimal number?** *[nipu bhai mcq 763]*  
    (a) 839  
    (b) 935  
    (c) 947  
    (d) 967
 
-32. **The accuracy of the floating-point number representable in two 16-bit words of a computer is approximately** *[nipu bhai mcq 716]*  
+31. **The accuracy of the floating-point number representable in two 16-bit words of a computer is approximately** *[nipu bhai mcq 716]*  
    (a) 16 digits  
    (b) 6 digits  
    (c) 9 digits  

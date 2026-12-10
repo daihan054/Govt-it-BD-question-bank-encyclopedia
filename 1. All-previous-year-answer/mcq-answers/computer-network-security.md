@@ -105,7 +105,7 @@
    answer: b — Regular security awareness training for employees  
    explanation: Training mitigates social engineering. Social engineering meAns: Tricking people into giving information or doing something they shouldn't. The attacker attacks the person, not necessarily the computer. Regular security awareness training mitigates social engineering
 
-10. **An attacker sits between the sender and receiver and captures the information and retransmits to the receiver after some time without altering the information. This attack is called as ____** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 83 (ET: N/A)]*  
+10. **An attacker sits between the sender and receiver and captures the information and retransmits to the receiver after some time without altering the information. This attack is called as ____** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 83 (ET: N/A)], [nipu bhai mcq clouditorg exam]*  
    a. Denial of service attack  
    b. Masquerade attack  
    c. Simple attack  
@@ -141,7 +141,7 @@
    answer: b — Steganography  
    explanation: Steganography hides the very existence of a message inside an ordinary file such as an image, unlike cryptography which hides only its meaning.
 
-14. **________ a means of regaining access to a compromised system by installing software or configuring existing software to enable remote access under attacker-defined conditions.** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 151 (ET: DU)], [Combined Bank Assistant Programmer 2020 nipu bhai mcq 523], [Combined Bank Assistant Programmer 2020 nipu bhai mcq 525], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 967]*  
+14. **________ a means of regaining access to a compromised system by installing software or configuring existing software to enable remote access under attacker-defined conditions.** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 151 (ET: DU)], [Combined Bank Assistant Programmer 2020 nipu bhai mcq 523], [Combined Bank Assistant Programmer 2020 nipu bhai mcq 525], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 967], [nipu bhai mcq clouditorg exam]*  
    a) Spyware  
    b) Ransomware  
    c) Cross-site scripting  

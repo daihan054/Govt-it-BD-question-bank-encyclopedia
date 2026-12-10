@@ -1,12 +1,12 @@
 <!-- TOC START -->
-**Table of Contents** — 14 subtopics · 294 questions
+**Table of Contents** — 14 subtopics · 293 questions
 
 MCQ **practice questions** for **Computer Networks** — with answers and explanations. These came from no real exam, so they are kept out of `2. All-previous-year-question/mcq/` and are never counted in the previous-year count reports.
 
 - [OSI & TCP-IP Model (47)](#osi--tcp-ip-model-47)
 - [Application Layer Protocols (40)](#application-layer-protocols-40)
 - [Networking Fundamentals & Terminology (39)](#networking-fundamentals--terminology-39)
-- [Network Devices & Configuration (32)](#network-devices--configuration-32)
+- [Network Devices & Configuration (31)](#network-devices--configuration-31)
 - [LAN Technologies & Media Access (22)](#lan-technologies--media-access-22)
 - [Subnetting & IP Addressing (19)](#subnetting--ip-addressing-19)
 - [Multiplexing & Data Rate (19)](#multiplexing--data-rate-19)
@@ -1223,7 +1223,7 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    answer: a —   
    explanation: NAT → Address Translation VLAN → Segmentation VPN → Secure Tunnel Firewall → Security/Filtering
 
-## Network Devices & Configuration (32)
+## Network Devices & Configuration (31)
 
 1. **The device that connects different networks and forwards packets using IP addresses is a** *[nipu bhai mcq clouditorg exam]*  
    (a) hub  
@@ -1252,16 +1252,7 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    answer: d — hub
    explanation: A hub is a simple Layer 1 device.
 
-4. **Which of the following devices takes data sent from one network device and forwards it to the destination node based on MAC address?** *[nipu bhai mcq clouditorg exam]*  
-   (a) Modem  
-   (b) Switch  
-   (c) Hub  
-   (d) Gateway
-
-   answer: b — Switch
-   explanation: A switch forwards frames using MAC addresses.
-
-5. **Which is true about ping command?** *[nipu bhai mcq clouditorg exam]*  
+4. **Which is true about ping command?** *[nipu bhai mcq clouditorg exam]*  
    (a) Ping stands for Packet Internet Generator  
    (b) checks port-level connectivity  
    (c) summarizes packet loss and round-trip delay between two IP endpoints  
@@ -1270,7 +1261,7 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    answer: c — summarizes packet loss and round-trip delay between two IP endpoints
    explanation: ping reports latency and packet loss statistics.
 
-6. **Second name of proxy server is** *[nipu bhai mcq clouditorg exam]*  
+5. **Second name of proxy server is** *[nipu bhai mcq clouditorg exam]*  
    (a) Proxy tools  
    (b) Application proxy  
    (c) Application-level gateway  
@@ -1279,7 +1270,7 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    answer: c — Application-level gateway
    explanation: Proxy server is commonly called application-level gateway.
 
-7. **Which utility uses TTL to elicit ICMP errors?** *[nipu bhai mcq clouditorg exam]*  
+6. **Which utility uses TTL to elicit ICMP errors?** *[nipu bhai mcq clouditorg exam]*  
    (a) Ping  
    (b) Route  
    (c) Traceroute  
@@ -1288,7 +1279,7 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    answer: c — Traceroute
    explanation: traceroute sends packets with increasing TTL values.
 
-8. **Which is not a networking device?** *[nipu bhai mcq clouditorg exam]*  
+7. **Which is not a networking device?** *[nipu bhai mcq clouditorg exam]*  
    (a) Hub  
    (b) Switch  
    (c) Bridge  
@@ -1297,7 +1288,7 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    answer: d — None of these
    explanation: Hub, switch, and bridge are all networking devices.
 
-9. **Which of the following devices forwards packets between networks by processing the routing information included in the packet?** *[nipu bhai mcq 488]*  
+8. **Which of the following devices forwards packets between networks by processing the routing information included in the packet?** *[nipu bhai mcq 488]*  
    (a) firewall  
    (b) bridge  
    (c) hub  
@@ -1306,7 +1297,7 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    answer: d — router  
    explanation: A router is a networking device that forwards data packets between computer networks. Routers perform the traffic directing functions on the Internet. They make use of routing protocols like RIP to find the cheapest path to the destination.
 
-10. **A bridge can—** *[nipu bhai mcq 443]*  
+9. **A bridge can—** *[nipu bhai mcq 443]*  
    (a) Filter a frame  
    (b) Forward a frame  
    (c) Extend a LAN  
@@ -1315,7 +1306,7 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    answer: d — All of these  
    explanation: A bridge is a product that connects a LAN to another LAN that uses the same protocol. It can filter a frame, forward a frame and used to extend a LAN. - Filter a frame: It can inspect incoming frames and decide whether they should be forwarded or discarded, based on MAC addresses. This helps reduce unnecessary traffic. - Forward a frame: If the destination is on another segment, the bridge will send it there just like a good traffic cop! - Extend a LAN: Bridges connect different LAN segments, allowing them to function as a single larger network. So, bridges are multitaskers of the networking world.
 
-11. **Which of the following items is not used in local area network (LAN)?** *[nipu bhai mcq 443]*  
+10. **Which of the following items is not used in local area network (LAN)?** *[nipu bhai mcq 443]*  
    (a) Computer  
    (b) Modem  
    (c) Printer  
@@ -1324,7 +1315,7 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    answer: b — Modem  
    explanation: Modem is not used in LAN
 
-12. **Different computers are connected to a LAN by a cable and** *[nipu bhai mcq 443]*  
+11. **Different computers are connected to a LAN by a cable and** *[nipu bhai mcq 443]*  
    (a) Modem  
    (b) Interface card  
    (c) Special wires  
@@ -1333,7 +1324,7 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    answer: b — Interface card  
    explanation: To connect different computer to a LAN cable and interface card are required
 
-13. **Which of the following is/are true regarding a bridge?** *[nipu bhai mcq 448]*  
+12. **Which of the following is/are true regarding a bridge?** *[nipu bhai mcq 448]*  
    (a) Bridge reduce collision domain.  
    (b) Bridge is use to Connect two or more LAN segment.  
    (c) Bridge is Data link layer device.  
@@ -1342,7 +1333,7 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    answer: a, b, c  
    explanation: A bridge is a data link layer (layer 2) device, it joins two or more LAN segments, and because each port is its own collision domain it cuts collisions down. What it does not do is cut the broadcast domain - a broadcast frame still crosses the bridge - so (d) is the one false statement.
 
-14. **A T-switch is used to** *[nipu bhai mcq 454]*  
+13. **A T-switch is used to** *[nipu bhai mcq 454]*  
    (a) Control how messages are passed between computers.  
    (b) Echo every character that is received.  
    (c) Transmit characters one at a time.  
@@ -1351,7 +1342,7 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    answer: d — Rearrange the connections between computing equipments.  
    explanation: We have 2, 4, 6 device T-switches. It we use 4 device T-switch then T-switch used to manage a shared resource between 4 devices.
 
-15. **Null modems are a type of** *[nipu bhai mcq 455]*  
+14. **Null modems are a type of** *[nipu bhai mcq 455]*  
    (a) Modem eliminator  
    (b) Modem  
    (c) Multiplexer  
@@ -1360,7 +1351,7 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    answer: a — Modem eliminator  
    explanation: Null Modem: A null modem provides the DTE-DCE interface without the DCEs. Hence, it operates as modem-eliminator.
 
-16. **A hub in network is** *[nipu bhai mcq 455]*  
+15. **A hub in network is** *[nipu bhai mcq 455]*  
    (a) A multiport signal repeater or concentrator.  
    (b) A multiplug like device to allow many computers to be connected.  
    (c) The server which serves every node.  
@@ -1369,7 +1360,7 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    answer: a — A multiport signal repeater or concentrator.  
    explanation: A hub is a network hardware device for connecting multiple ethernet devices together and making then act as a single network segment. It has multiple I/O ports, in which a signal introduced at the input of any port appears at the output of every port except the original incoming.
 
-17. **In a network of LANs connected by bridges, packets are sent from one LAN to another through intermediate bridges. Since more than one path may exist between two LANs, packets may have to be routed through multiple bridges. Why is the spanning tree algorithm used for bridge-routing?** *[nipu bhai mcq 459]*  
+16. **In a network of LANs connected by bridges, packets are sent from one LAN to another through intermediate bridges. Since more than one path may exist between two LANs, packets may have to be routed through multiple bridges. Why is the spanning tree algorithm used for bridge-routing?** *[nipu bhai mcq 459]*  
    (a) For shortest path routing between LANS  
    (b) For avoiding loops in the routing paths  
    (c) For fault tolerance  
@@ -1378,7 +1369,7 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    answer: b — For avoiding loops in the routing paths  
    explanation: The spanning tree approach is a mechanism in which bridges automatically develop a routing table and update that table in response to changing topology. The algorithm consists of three mechanisms i. Frame Forwarding ii. Address Learning iii. Loop resolution
 
-18. **Which of the following statements is FALSE regarding a bridge?** *[nipu bhai mcq 460]*  
+17. **Which of the following statements is FALSE regarding a bridge?** *[nipu bhai mcq 460]*  
    (a) Bridge is a layer 2 device  
    (b) Bridge reduces collision domain  
    (c) Bridge is used to connect two or more LAN segments  
@@ -1387,7 +1378,7 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    answer: d — Bridge reduces broadcast domain  
    explanation: Bridge is a 2 layer device i.e. work at physical and data link layer. It can reduce collision domain but cannot reduce broadcast domain. Bridge can connect more than one LAN. Note: Hub is neither collision nor broadcast domain separator.
 
-19. **Which of the following is NOT true with respect to a transparent bridge and a router?** *[nipu bhai mcq 471]*  
+18. **Which of the following is NOT true with respect to a transparent bridge and a router?** *[nipu bhai mcq 471]*  
    (a) Both bridge and router selectively forward data packets  
    (b) A bridge uses IP addresses while a router uses MAC addresses  
    (c) A bridge builds up its routing table by inspecting incoming packets  
@@ -1396,7 +1387,7 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    answer: b — A bridge uses IP addresses while a router uses MAC addresses  
    explanation: Choice (b) is not true. A bridge operates at layer 2 (Data Link Layer),, so it use MAC address while routes operates at layer 3 (Network Layer), so it uses IP addresses.
 
-20. **A device that can convert digital signals to analog signals is (only in networking)** *[nipu bhai mcq 475]*  
+19. **A device that can convert digital signals to analog signals is (only in networking)** *[nipu bhai mcq 475]*  
    (a) A packet  
    (b) A modem  
    (c) An emulator  
@@ -1405,7 +1396,7 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    answer: b — A modem  
    explanation: Modem stands for modulator/demodulator. Modulator converts a digital signal into an analog signal using ASK, FSK, PSK or QAM. Demodulator converts an analog signal into a digital signal.
 
-21. **Which command is used to check whether the trunking is configured or not?** *[nipu bhai mcq 487]*  
+20. **Which command is used to check whether the trunking is configured or not?** *[nipu bhai mcq 487]*  
    (a) switchport mode trunk  
    (b) switchport mode access  
    (c) show interface trunk  
@@ -1414,7 +1405,7 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    answer: c — show interface trunk  
    explanation: "show interface trunk" is used to check whether the trunking is configured or not and on which port it is configured. "switchport mode trunk" and "switchport mode access" is to configure trunk and access mode on a switch port, respectively. "show running configuration" is used to check the current running configuration of a switch.
 
-22. **Which command is used to reboot a switch?** *[nipu bhai mcq 487]*  
+21. **Which command is used to reboot a switch?** *[nipu bhai mcq 487]*  
    (a) shutdown  
    (b) copy run start  
    (c) exit  
@@ -1423,7 +1414,7 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    answer: d — reload  
    explanation: "reload" command is used to reboot a switch. "exit" command is used to exit a interface, "shutdown" command is used to change the interface status of a port or VLAN to "DOWN", and "copy run start" is used to copy the running configuration over the start-up configuration.
 
-23. **Which of this is not a network edge device?** *[nipu bhai mcq 488], [nipu bhai mcq 441]*  
+22. **Which of this is not a network edge device?** *[nipu bhai mcq 488], [nipu bhai mcq 441]*  
    (a) Switch  
    (b) PC  
    (c) Smartphones  
@@ -1432,7 +1423,7 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    answer: a — Switch  
    explanation: Network edge devices refer to host systems, which can host applications like web browser. A switch can't operate as a host, but as a central device which can be used to manage network communication.
 
-24. **For default gateway, which of following commands will you use on a Cisco router?** *[nipu bhai mcq 490]*  
+23. **For default gateway, which of following commands will you use on a Cisco router?** *[nipu bhai mcq 490]*  
    (a) IP default network  
    (b) IP default gateway  
    (c) IP default route  
@@ -1441,7 +1432,7 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    answer: a — IP default network  
    explanation: On a Cisco router the command is 'ip default-network', which marks a network as the candidate default route. 'ip default-gateway' is used only when the device is not routing.
 
-25. **Which of the following statements is true about modems?** *[nipu bhai mcq 493]*  
+24. **Which of the following statements is true about modems?** *[nipu bhai mcq 493]*  
    (a) Modems use the telephone lines  
    (b) Modem stands for modulator and demodulator  
    (c) Modem are no longer used in secure network  
@@ -1450,7 +1441,7 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    answer: b — Modem stands for modulator and demodulator  
    explanation: The modem is an abbreviation for Modulator-Demodulator. Modems are used for data transfer from one computer network to another computer network through telephone lines. The computer network works in digital mode, while analog technology is used for carrying messages across phone lines. The device which performs modulation is called a modulator and the device which recovers the information signal from the modulated carrier is called a demodulator. In data transmission, we usually come across devices that perform both modulations as well as demodulation functions, and these devices are called modems. When data is to be transmitted over long distances, modems are needed. In a modem, the input signal modulates a carrier which is transmitted to the distant end. At the distant end, another modem demodulators the received carrier to obtain the digital signal.
 
-26. **Packet filtering firewalls are deployed on ______** *[nipu bhai mcq 523]*  
+25. **Packet filtering firewalls are deployed on ______** *[nipu bhai mcq 523]*  
    (a) routers  
    (b) switches  
    (c) hubs  
@@ -1459,7 +1450,7 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    answer: a — routers  
    explanation: Packet filtering firewalls are deployed on routers that help in connecting internal network worldwide via the internet.
 
-27. **A PC is connected to a LAN through a switch and router. It wants to communicate with a server located on another network. Which sequence is most appropriate?** *[nipu bhai mcq 757]*  
+26. **A PC is connected to a LAN through a switch and router. It wants to communicate with a server located on another network. Which sequence is most appropriate?** *[nipu bhai mcq 757]*  
    (a) PC → Router → Switch → Server  
    (b) PC → Switch → Default Gateway → Remote Network  
    (c) PC → DNS → Switch → Router  
@@ -1468,7 +1459,7 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    answer: b — PC → Switch → Default Gateway → Remote Network  
    explanation: For a remote destination: PC ↓ Switch ↓ Default Gateway/Router ↓ Other Networks ↓ Remote Server The default gateway is used when the destination is outside the local subnet.
 
-28. **Four computers are connected using a traditional Ethernet hub. Later, the hub is replaced with an Ethernet switch. Which statement is generally TRUE?** *[nipu bhai mcq 758]*  
+27. **Four computers are connected using a traditional Ethernet hub. Later, the hub is replaced with an Ethernet switch. Which statement is generally TRUE?** *[nipu bhai mcq 758]*  
    (a) The number of broadcast domains necessarily increases  
    (b) Each switch port can form a separate collision domain  
    (c) CSMA/CD becomes mandatory  
@@ -1477,7 +1468,7 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    answer: b — Each switch port can form a separate collision domain  
    explanation: a switch does not necessarily create separate broadcast domains. VLANs or routers are typically used for broadcast-domain separation.
 
-29. **Match List-I with List-II** *[nipu bhai mcq 759], [nipu bhai mcq 760], [nipu bhai mcq 761], [nipu bhai mcq 762]*  
+28. **Match List-I with List-II** *[nipu bhai mcq 759], [nipu bhai mcq 760], [nipu bhai mcq 761], [nipu bhai mcq 762]*  
    | List-I | List-II |
    |---|---|
    | A. Hub | P. Network Layer |
@@ -1499,7 +1490,7 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    answer: a —   
    explanation: Hub → L1 | Switch → L2 | Router → L3 | Gateway → Higher layers
 
-30. **Networking** *[nipu bhai mcq 764]*  
+29. **Networking** *[nipu bhai mcq 764]*  
    PC: 192.168.10.25/24
    Server: 192.168.20.10
    Which device forwards packets between these networks? [nipu bhai mcq 764]
@@ -1512,7 +1503,7 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    answer: c — Router  
    explanation: দুটি আলাদা network: 192.168.10.0/24 192.168.20.0/24 এক network থেকে অন্য network-এ packet পাঠাতে Router প্রয়োজন।
 
-31. **Which command is used to configure telnet for remote access?** *[nipu bhai mcq 493]*  
+30. **Which command is used to configure telnet for remote access?** *[nipu bhai mcq 493]*  
    (a) enable  
    (b) login  
    (c) line vty 0 4  
@@ -1521,7 +1512,7 @@ MCQ **practice questions** for **Computer Networks** — with answers and explan
    answer: c — line vty 0 4  
    explanation: "line vty 0 4" is used to configure telnet for remote access, "0 4" specifies the number of simultaneous users in this case 5. "login" command is used to specify when the password is to be asked, "enable" is used to access privileged mode and "interface fastEthernet 0/1" is used to access the interface for ethernet port 0/1.
 
-32. **How to enable different ports to access a VLAN?** *[nipu bhai mcq 487]*  
+31. **How to enable different ports to access a VLAN?** *[nipu bhai mcq 487]*  
    (a) switchport access vlan  
    (b) switchport mode access  
    (c) interface vlan  

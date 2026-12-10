@@ -1464,7 +1464,7 @@ int main ()\{
    answer: c — Fourth generation  
    explanation: The fourth generation began in the 1970s when the whole CPU was placed on a single microprocessor chip.
 
-21. **On which aspect the analog computers are better than digital?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 240 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1047]*  
+21. **On which aspect the analog computers are better than digital?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 240 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1047], [nipu bhai mcq clouditorg exam]*  
    A) Speed  
    B) Accuracy  
    C) Reliability  

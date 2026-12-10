@@ -1,10 +1,9 @@
 <!-- TOC START -->
-**Table of Contents** — 2 subtopics · 7 questions
+**Table of Contents** — 1 subtopics · 6 questions
 
 MCQ **practice questions** for **Programming Languages** — with answers and explanations. These came from no real exam, so they are kept out of `2. All-previous-year-question/mcq/` and are never counted in the previous-year count reports.
 
 - [Language Classification & Translators (6)](#language-classification--translators-6)
-- [Python (1)](#python-1)
 
 <!-- TOC END -->
 
@@ -65,14 +64,3 @@ MCQ **practice questions** for **Programming Languages** — with answers and ex
 
    answer: a — lower efficiency  
    explanation: Code written in a high level language has to be translated before it runs, and the translated code is usually slower and larger than hand-written assembly — so lower efficiency is its main limitation. Machine dependence is a drawback of low level languages, not high level ones.
-
-## Python (1)
-
-1. **Which of the following function convert a string to a float in python?** *[nipu bhai mcq clouditorg exam]*  
-   (a) int(x [,base])  
-   (b) float(x)  
-   (c) long(x [,base])  
-   (d) str(x)
-
-   answer: b — float(x)
-   explanation: The float(x) function in Python is used to convert a string or number into a floating-point value.

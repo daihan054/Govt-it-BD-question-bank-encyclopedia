@@ -1,5 +1,5 @@
 <!-- TOC START -->
-**Table of Contents** — 14 subtopics · 133 questions
+**Table of Contents** — 14 subtopics · 132 questions
 
 MCQ **practice questions** for **Math** — questions and options only. These came from no real exam, so they are kept out of `2. All-previous-year-question/mcq/` and are never counted in the previous-year count reports.
 
@@ -9,7 +9,7 @@ MCQ **practice questions** for **Math** — questions and options only. These ca
 - [Permutation, Combination & Probability (11)](#permutation-combination--probability-11)
 - [Basic Arithmetic (9)](#basic-arithmetic-9)
 - [Analytical Reasoning (7)](#analytical-reasoning-7)
-- [Algebra (6)](#algebra-6)
+- [Algebra (5)](#algebra-5)
 - [Geometry (4)](#geometry-4)
 - [Percentage, Profit & Loss (3)](#percentage-profit--loss-3)
 - [Ratio & Proportion (2)](#ratio--proportion-2)
@@ -754,7 +754,7 @@ MCQ **practice questions** for **Math** — questions and options only. These ca
    (c) N  
    (d) M
 
-## Algebra (6)
+## Algebra (5)
 
 1. **The Newton-Raphson iteration formula is:** *[nipu bhai mcq clouditorg exam]*  
    (a) x1 = x0 + f(x0)/f'(x0)  
@@ -774,19 +774,13 @@ MCQ **practice questions** for **Math** — questions and options only. These ca
    (c) Even  
    (d) Prime
 
-4. **What is the value of x if 2^(x+3) = 32?** *[nipu bhai mcq clouditorg exam]*  
-   (a) 2  
-   (b) 3  
-   (c) 4  
-   (d) 5
-
-5. **If x + y = 12 and x - y = 2, what is the value of xy?** *[nipu bhai mcq clouditorg exam]*  
+4. **If x + y = 12 and x - y = 2, what is the value of xy?** *[nipu bhai mcq clouditorg exam]*  
    (a) 35  
    (b) 30  
    (c) 25  
    (d) 20
 
-6. **The set (1, 2, 3, 5, 7, 8, 9) under multiplication modulo 10 is not a group. Given below are four possible reasons. Which one of them is false?** *[nipu bhai mcq 657]*  
+5. **The set (1, 2, 3, 5, 7, 8, 9) under multiplication modulo 10 is not a group. Given below are four possible reasons. Which one of them is false?** *[nipu bhai mcq 657]*  
    (a) It is not closed  
    (b) 2 does not have an inverse  
    (c) 3 does not have an inverse  

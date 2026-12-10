@@ -1,9 +1,9 @@
 <!-- TOC START -->
-**Table of Contents** — 3 subtopics · 53 questions
+**Table of Contents** — 3 subtopics · 52 questions
 
 MCQ **practice questions** for **Computer Fundamentals** — questions and options only. These came from no real exam, so they are kept out of `2. All-previous-year-question/mcq/` and are never counted in the previous-year count reports.
 
-- [Computer Fundamentals & Generations (33)](#computer-fundamentals--generations-33)
+- [Computer Fundamentals & Generations (32)](#computer-fundamentals--generations-32)
 - [Hardware Components & Peripherals (17)](#hardware-components--peripherals-17)
 - [Software Types & Classification (3)](#software-types--classification-3)
 
@@ -11,7 +11,7 @@ MCQ **practice questions** for **Computer Fundamentals** — questions and optio
 
 ---
 
-## Computer Fundamentals & Generations (33)
+## Computer Fundamentals & Generations (32)
 
 1. **Which of the following computers is least powerful?** *[nipu bhai mcq 195]*  
    (a) Minicomputer  
@@ -31,181 +31,175 @@ MCQ **practice questions** for **Computer Fundamentals** — questions and optio
    (c) Always more accurate and faster  
    (d) Useful over wider ranges of problem types
 
-4. **In which aspect are analog computers better than digital?** *[nipu bhai mcq clouditorg exam]*  
-   (a) Speed  
-   (b) Accuracy  
-   (c) Reliability  
-   (d) Automatic
-
-5. **Fourth-generation computers are mainly based on:** *[nipu bhai mcq clouditorg exam]*  
+4. **Fourth-generation computers are mainly based on:** *[nipu bhai mcq clouditorg exam]*  
    (a) Vacuum tubes  
    (b) Transistors  
    (c) VLSI circuits  
    (d) Artificial intelligence
 
-6. **Which of the following is NOT one of the main functional units of a computer?** *[nipu bhai mcq clouditorg exam]*  
+5. **Which of the following is NOT one of the main functional units of a computer?** *[nipu bhai mcq clouditorg exam]*  
    (a) Input unit  
    (b) Arithmetic & Logic Unit  
    (c) Control unit  
    (d) Compiler
 
-7. **Super computers are mainly useful for** *[nipu bhai mcq 712]*  
+6. **Super computers are mainly useful for** *[nipu bhai mcq 712]*  
    (a) Mathematical intensive scientific applications  
    (b) Data-retrieval operations  
    (c) Input-output intensive processing  
    (d) All of the above
 
-8. **A digital computer did not score over, an analog computer in terms of** *[nipu bhai mcq 712]*  
+7. **A digital computer did not score over, an analog computer in terms of** *[nipu bhai mcq 712]*  
    (a) speed  
    (b) accuracy  
    (c) reliability  
    (d) cost
 
-9. **In analog computer** *[nipu bhai mcq 712]*  
+8. **In analog computer** *[nipu bhai mcq 712]*  
    (a) input is first converted to digital form  
    (b) input is never converted to digital form  
    (c) output is displayed in digital form  
    (d) all of them
 
-10. **Which of the following is the first generation of computer?** *[nipu bhai mcq 712]*  
+9. **Which of the following is the first generation of computer?** *[nipu bhai mcq 712]*  
    (a) EDSAC  
    (b) IBM-1401  
    (c) CDC-1604  
    (d) ICL-2900
 
-11. **Chief component of first generation computer was** *[nipu bhai mcq 712]*  
+10. **Chief component of first generation computer was** *[nipu bhai mcq 712]*  
    (a) transistors  
    (b) vacuum tubes and valves  
    (c) integrated circuits  
    (d) none of them
 
-12. **Modern Computer are very reliable but they are not** *[nipu bhai mcq 713]*  
+11. **Modern Computer are very reliable but they are not** *[nipu bhai mcq 713]*  
    (a) fast  
    (b) powerful  
    (c) infallible  
    (d) cheap
 
-13. **Which of the following required large computer memory?** *[nipu bhai mcq 713]*  
+12. **Which of the following required large computer memory?** *[nipu bhai mcq 713]*  
    (a) imaging  
    (b) graphics  
    (c) voice  
    (d) all of them
 
-14. **Super Computer was invented by** *[nipu bhai mcq 714]*  
+13. **Super Computer was invented by** *[nipu bhai mcq 714]*  
    (a) J.H. Van Tassel  
    (b) J.C Perrier  
    (c) W.L. Judson  
    (d) A.J. Garnering
 
-15. **Second Generations computers were developed during** *[nipu bhai mcq 714]*  
+14. **Second Generations computers were developed during** *[nipu bhai mcq 714]*  
    (a) 1949 to 1955  
    (b) 1956 to 1965  
    (c) 1965 to 1970  
    (d) 1970 to 1990
 
-16. **The special files of DOS are** *[nipu bhai mcq 715]*  
+15. **The special files of DOS are** *[nipu bhai mcq 715]*  
    (a) COM  
    (b) EXE  
    (c) BATCH  
    (d) all of them
 
-17. **One computer that is not considered a portable computer is** *[nipu bhai mcq 715]*  
+16. **One computer that is not considered a portable computer is** *[nipu bhai mcq 715]*  
    (a) minicomputer  
    (b) a laptop computer  
    (c) both a and b  
    (d) none of them
 
-18. **Most important advantages of an IC is its** *[nipu bhai mcq 717], [nipu bhai mcq 718]*  
+17. **Most important advantages of an IC is its** *[nipu bhai mcq 717], [nipu bhai mcq 718]*  
    (a) easy replacement in case of circuit failure  
    (b) extremely high reliability  
    (c) reduced cost  
    (d) low powers consumption
 
-19. **The act of retrieving existing data from memory is called** *[nipu bhai mcq 717]*  
+18. **The act of retrieving existing data from memory is called** *[nipu bhai mcq 717]*  
    (a) read-out  
    (b) read from  
    (c) read  
    (d) all of them
 
-20. **All modern computer operate on** *[nipu bhai mcq 717]*  
+19. **All modern computer operate on** *[nipu bhai mcq 717]*  
    (a) information  
    (b) floppies  
    (c) data  
    (d) word
 
-21. **The first electronic computer in the world was** *[nipu bhai mcq 718]*  
+20. **The first electronic computer in the world was** *[nipu bhai mcq 718]*  
    (a) UNIVAC  
    (b) EDVAC  
    (c) ENIAC  
    (d) all of them
 
-22. **Which statement is valid about computer program?** *[nipu bhai mcq 718]*  
+21. **Which statement is valid about computer program?** *[nipu bhai mcq 718]*  
    (a) it is understood by a computer  
    (b) it is understood by programmer  
    (c) it is understood user  
    (d) all of them
 
-23. **An error in computer data is called** *[nipu bhai mcq 719]*  
+22. **An error in computer data is called** *[nipu bhai mcq 719]*  
    (a) chip  
    (b) bug  
    (c) CPU  
    (d) storage
 
-24. **Which of the following is the unit to express the memory of a computer?** *[nipu bhai mcq 716]*  
+23. **Which of the following is the unit to express the memory of a computer?** *[nipu bhai mcq 716]*  
    (a) complier  
    (b) bus  
    (c) byte  
    (d) clone
 
-25. **Which statement is valid?** *[nipu bhai mcq 718]*  
+24. **Which statement is valid?** *[nipu bhai mcq 718]*  
    (a) 1 KB = 1024 bytes  
    (b) 1 MB = 2048 bytes  
    (c) 1 MB = 1000 kilobytes  
    (d) 1 KB = 1000 bytes
 
-26. **Human beings are referred to as Homosapinens, which device is called Silicon Sapiens?** *[nipu bhai mcq 711]*  
+25. **Human beings are referred to as Homosapinens, which device is called Silicon Sapiens?** *[nipu bhai mcq 711]*  
    (a) monitor  
    (b) hardware  
    (c) robot  
    (d) computer
 
-27. **A term associated with the comparison of processing speeds of different computer system is** *[nipu bhai mcq 714]*  
+26. **A term associated with the comparison of processing speeds of different computer system is** *[nipu bhai mcq 714]*  
    (a) EFTS  
    (b) MPG  
    (c) MIPS  
    (d) CFPS
 
-28. **What is meant by a dedicated computer?** *[nipu bhai mcq 715]*  
+27. **What is meant by a dedicated computer?** *[nipu bhai mcq 715]*  
    (a) which is used by one person only  
    (b) which is assigned one and only task  
    (c) which uses one kind of software  
    (d) which is meant for application software
 
-29. **UNIVAC is** *[nipu bhai mcq 713]*  
+28. **UNIVAC is** *[nipu bhai mcq 713]*  
    (a) Universal Automatic Computer  
    (b) Universal Array Computer  
    (c) Unique Automatic Computer  
    (d) Unvalued Automatic Computer
 
-30. **A typical modern computer uses** *[nipu bhai mcq 712]*  
+29. **A typical modern computer uses** *[nipu bhai mcq 712]*  
    (a) Magnetic cores for secondary storage  
    (b) LSI chips  
    (c) Magnetic tape for primary memory  
    (d) More than 10,000 vaccum tubes
 
-31. **In how many generations a computer can be classified** *[nipu bhai mcq 711]*  
+30. **In how many generations a computer can be classified** *[nipu bhai mcq 711]*  
    (a) 3  
    (b) 4  
    (c) 5  
    (d) 6
 
-32. **First generation of computer was based on which technology?** *[nipu bhai mcq 711]*  
+31. **First generation of computer was based on which technology?** *[nipu bhai mcq 711]*  
    (a) Transistor  
    (b) LSI  
    (c) VLSI  
    (d) Vaccum Tube
 
-33. **In the third Generation of computers** *[nipu bhai mcq 717]*  
+32. **In the third Generation of computers** *[nipu bhai mcq 717]*  
    (a) distributed data processing first became popular  
    (b) an operating system was first developed  
    (c) high level procedural language were first used  

@@ -1,12 +1,12 @@
 <!-- TOC START -->
-**Table of Contents** — 14 subtopics · 294 questions
+**Table of Contents** — 14 subtopics · 293 questions
 
 MCQ **practice questions** for **Computer Networks** — questions and options only. These came from no real exam, so they are kept out of `2. All-previous-year-question/mcq/` and are never counted in the previous-year count reports.
 
 - [OSI & TCP-IP Model (47)](#osi--tcp-ip-model-47)
 - [Application Layer Protocols (40)](#application-layer-protocols-40)
 - [Networking Fundamentals & Terminology (39)](#networking-fundamentals--terminology-39)
-- [Network Devices & Configuration (32)](#network-devices--configuration-32)
+- [Network Devices & Configuration (31)](#network-devices--configuration-31)
 - [LAN Technologies & Media Access (22)](#lan-technologies--media-access-22)
 - [Subnetting & IP Addressing (19)](#subnetting--ip-addressing-19)
 - [Multiplexing & Data Rate (19)](#multiplexing--data-rate-19)
@@ -845,7 +845,7 @@ MCQ **practice questions** for **Computer Networks** — questions and options o
    (c)   
    (d) 
 
-## Network Devices & Configuration (32)
+## Network Devices & Configuration (31)
 
 1. **The device that connects different networks and forwards packets using IP addresses is a** *[nipu bhai mcq clouditorg exam]*  
    (a) hub  
@@ -865,157 +865,151 @@ MCQ **practice questions** for **Computer Networks** — questions and options o
    (c) firewall  
    (d) hub
 
-4. **Which of the following devices takes data sent from one network device and forwards it to the destination node based on MAC address?** *[nipu bhai mcq clouditorg exam]*  
-   (a) Modem  
-   (b) Switch  
-   (c) Hub  
-   (d) Gateway
-
-5. **Which is true about ping command?** *[nipu bhai mcq clouditorg exam]*  
+4. **Which is true about ping command?** *[nipu bhai mcq clouditorg exam]*  
    (a) Ping stands for Packet Internet Generator  
    (b) checks port-level connectivity  
    (c) summarizes packet loss and round-trip delay between two IP endpoints  
    (d) activates RARP protocol
 
-6. **Second name of proxy server is** *[nipu bhai mcq clouditorg exam]*  
+5. **Second name of proxy server is** *[nipu bhai mcq clouditorg exam]*  
    (a) Proxy tools  
    (b) Application proxy  
    (c) Application-level gateway  
    (d) All of these
 
-7. **Which utility uses TTL to elicit ICMP errors?** *[nipu bhai mcq clouditorg exam]*  
+6. **Which utility uses TTL to elicit ICMP errors?** *[nipu bhai mcq clouditorg exam]*  
    (a) Ping  
    (b) Route  
    (c) Traceroute  
    (d) Ifconfig
 
-8. **Which is not a networking device?** *[nipu bhai mcq clouditorg exam]*  
+7. **Which is not a networking device?** *[nipu bhai mcq clouditorg exam]*  
    (a) Hub  
    (b) Switch  
    (c) Bridge  
    (d) None of these
 
-9. **Which of the following devices forwards packets between networks by processing the routing information included in the packet?** *[nipu bhai mcq 488]*  
+8. **Which of the following devices forwards packets between networks by processing the routing information included in the packet?** *[nipu bhai mcq 488]*  
    (a) firewall  
    (b) bridge  
    (c) hub  
    (d) router
 
-10. **A bridge can—** *[nipu bhai mcq 443]*  
+9. **A bridge can—** *[nipu bhai mcq 443]*  
    (a) Filter a frame  
    (b) Forward a frame  
    (c) Extend a LAN  
    (d) All of these
 
-11. **Which of the following items is not used in local area network (LAN)?** *[nipu bhai mcq 443]*  
+10. **Which of the following items is not used in local area network (LAN)?** *[nipu bhai mcq 443]*  
    (a) Computer  
    (b) Modem  
    (c) Printer  
    (d) Cable
 
-12. **Different computers are connected to a LAN by a cable and** *[nipu bhai mcq 443]*  
+11. **Different computers are connected to a LAN by a cable and** *[nipu bhai mcq 443]*  
    (a) Modem  
    (b) Interface card  
    (c) Special wires  
    (d) Telephone lines
 
-13. **Which of the following is/are true regarding a bridge?** *[nipu bhai mcq 448]*  
+12. **Which of the following is/are true regarding a bridge?** *[nipu bhai mcq 448]*  
    (a) Bridge reduce collision domain.  
    (b) Bridge is use to Connect two or more LAN segment.  
    (c) Bridge is Data link layer device.  
    (d) Bridge reduce broadcast domain.
 
-14. **A T-switch is used to** *[nipu bhai mcq 454]*  
+13. **A T-switch is used to** *[nipu bhai mcq 454]*  
    (a) Control how messages are passed between computers.  
    (b) Echo every character that is received.  
    (c) Transmit characters one at a time.  
    (d) Rearrange the connections between computing equipments.
 
-15. **Null modems are a type of** *[nipu bhai mcq 455]*  
+14. **Null modems are a type of** *[nipu bhai mcq 455]*  
    (a) Modem eliminator  
    (b) Modem  
    (c) Multiplexer  
    (d) Protocol converter
 
-16. **A hub in network is** *[nipu bhai mcq 455]*  
+15. **A hub in network is** *[nipu bhai mcq 455]*  
    (a) A multiport signal repeater or concentrator.  
    (b) A multiplug like device to allow many computers to be connected.  
    (c) The server which serves every node.  
    (d) The central power supply.
 
-17. **In a network of LANs connected by bridges, packets are sent from one LAN to another through intermediate bridges. Since more than one path may exist between two LANs, packets may have to be routed through multiple bridges. Why is the spanning tree algorithm used for bridge-routing?** *[nipu bhai mcq 459]*  
+16. **In a network of LANs connected by bridges, packets are sent from one LAN to another through intermediate bridges. Since more than one path may exist between two LANs, packets may have to be routed through multiple bridges. Why is the spanning tree algorithm used for bridge-routing?** *[nipu bhai mcq 459]*  
    (a) For shortest path routing between LANS  
    (b) For avoiding loops in the routing paths  
    (c) For fault tolerance  
    (d) For minimizing collisions
 
-18. **Which of the following statements is FALSE regarding a bridge?** *[nipu bhai mcq 460]*  
+17. **Which of the following statements is FALSE regarding a bridge?** *[nipu bhai mcq 460]*  
    (a) Bridge is a layer 2 device  
    (b) Bridge reduces collision domain  
    (c) Bridge is used to connect two or more LAN segments  
    (d) Bridge reduces broadcast domain
 
-19. **Which of the following is NOT true with respect to a transparent bridge and a router?** *[nipu bhai mcq 471]*  
+18. **Which of the following is NOT true with respect to a transparent bridge and a router?** *[nipu bhai mcq 471]*  
    (a) Both bridge and router selectively forward data packets  
    (b) A bridge uses IP addresses while a router uses MAC addresses  
    (c) A bridge builds up its routing table by inspecting incoming packets  
    (d) A router can connect between a LAN and a WAN
 
-20. **A device that can convert digital signals to analog signals is (only in networking)** *[nipu bhai mcq 475]*  
+19. **A device that can convert digital signals to analog signals is (only in networking)** *[nipu bhai mcq 475]*  
    (a) A packet  
    (b) A modem  
    (c) An emulator  
    (d) None of these
 
-21. **Which command is used to check whether the trunking is configured or not?** *[nipu bhai mcq 487]*  
+20. **Which command is used to check whether the trunking is configured or not?** *[nipu bhai mcq 487]*  
    (a) switchport mode trunk  
    (b) switchport mode access  
    (c) show interface trunk  
    (d) show running configuration
 
-22. **Which command is used to reboot a switch?** *[nipu bhai mcq 487]*  
+21. **Which command is used to reboot a switch?** *[nipu bhai mcq 487]*  
    (a) shutdown  
    (b) copy run start  
    (c) exit  
    (d) reload
 
-23. **Which of this is not a network edge device?** *[nipu bhai mcq 488], [nipu bhai mcq 441]*  
+22. **Which of this is not a network edge device?** *[nipu bhai mcq 488], [nipu bhai mcq 441]*  
    (a) Switch  
    (b) PC  
    (c) Smartphones  
    (d) Servers
 
-24. **For default gateway, which of following commands will you use on a Cisco router?** *[nipu bhai mcq 490]*  
+23. **For default gateway, which of following commands will you use on a Cisco router?** *[nipu bhai mcq 490]*  
    (a) IP default network  
    (b) IP default gateway  
    (c) IP default route  
    (d) Default network
 
-25. **Which of the following statements is true about modems?** *[nipu bhai mcq 493]*  
+24. **Which of the following statements is true about modems?** *[nipu bhai mcq 493]*  
    (a) Modems use the telephone lines  
    (b) Modem stands for modulator and demodulator  
    (c) Modem are no longer used in secure network  
    (d) Both 1 and 2
 
-26. **Packet filtering firewalls are deployed on ______** *[nipu bhai mcq 523]*  
+25. **Packet filtering firewalls are deployed on ______** *[nipu bhai mcq 523]*  
    (a) routers  
    (b) switches  
    (c) hubs  
    (d) repeaters
 
-27. **A PC is connected to a LAN through a switch and router. It wants to communicate with a server located on another network. Which sequence is most appropriate?** *[nipu bhai mcq 757]*  
+26. **A PC is connected to a LAN through a switch and router. It wants to communicate with a server located on another network. Which sequence is most appropriate?** *[nipu bhai mcq 757]*  
    (a) PC → Router → Switch → Server  
    (b) PC → Switch → Default Gateway → Remote Network  
    (c) PC → DNS → Switch → Router  
    (d) PC → Hub → DNS → Server
 
-28. **Four computers are connected using a traditional Ethernet hub. Later, the hub is replaced with an Ethernet switch. Which statement is generally TRUE?** *[nipu bhai mcq 758]*  
+27. **Four computers are connected using a traditional Ethernet hub. Later, the hub is replaced with an Ethernet switch. Which statement is generally TRUE?** *[nipu bhai mcq 758]*  
    (a) The number of broadcast domains necessarily increases  
    (b) Each switch port can form a separate collision domain  
    (c) CSMA/CD becomes mandatory  
    (d) MAC addresses are no longer required
 
-29. **Match List-I with List-II** *[nipu bhai mcq 759], [nipu bhai mcq 760], [nipu bhai mcq 761], [nipu bhai mcq 762]*  
+28. **Match List-I with List-II** *[nipu bhai mcq 759], [nipu bhai mcq 760], [nipu bhai mcq 761], [nipu bhai mcq 762]*  
    | List-I | List-II |
    |---|---|
    | A. Hub | P. Network Layer |
@@ -1034,7 +1028,7 @@ MCQ **practice questions** for **Computer Networks** — questions and options o
    (c)   
    (d) 
 
-30. **Networking** *[nipu bhai mcq 764]*  
+29. **Networking** *[nipu bhai mcq 764]*  
    PC: 192.168.10.25/24
    Server: 192.168.20.10
    Which device forwards packets between these networks? [nipu bhai mcq 764]
@@ -1044,13 +1038,13 @@ MCQ **practice questions** for **Computer Networks** — questions and options o
    (c) Router  
    (d) Repeater
 
-31. **Which command is used to configure telnet for remote access?** *[nipu bhai mcq 493]*  
+30. **Which command is used to configure telnet for remote access?** *[nipu bhai mcq 493]*  
    (a) enable  
    (b) login  
    (c) line vty 0 4  
    (d) interface fastEthernet 0/1
 
-32. **How to enable different ports to access a VLAN?** *[nipu bhai mcq 487]*  
+31. **How to enable different ports to access a VLAN?** *[nipu bhai mcq 487]*  
    (a) switchport access vlan  
    (b) switchport mode access  
    (c) interface vlan  

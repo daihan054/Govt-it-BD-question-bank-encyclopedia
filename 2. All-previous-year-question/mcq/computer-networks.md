@@ -1319,7 +1319,7 @@
    c. Bridge is used to connect two or more LAN segments  
    d. Bridge reduces broadcast domain
 
-27. **Which of the following devices takes data sent from one network device and forward it to the destination node based on MAC address?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 77 (ET: N/A)]*  
+27. **Which of the following devices takes data sent from one network device and forward it to the destination node based on MAC address?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 77 (ET: N/A)], [nipu bhai mcq clouditorg exam]*  
    a. Hub  
    b. Modem  
    c. Switch  

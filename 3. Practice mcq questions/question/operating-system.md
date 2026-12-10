@@ -1,9 +1,9 @@
 <!-- TOC START -->
-**Table of Contents** — 6 subtopics · 245 questions
+**Table of Contents** — 6 subtopics · 243 questions
 
 MCQ **practice questions** for **Operating System** — questions and options only. These came from no real exam, so they are kept out of `2. All-previous-year-question/mcq/` and are never counted in the previous-year count reports.
 
-- [Process Management & Scheduling (67)](#process-management--scheduling-67)
+- [Process Management & Scheduling (65)](#process-management--scheduling-65)
 - [Virtual Memory & Paging (59)](#virtual-memory--paging-59)
 - [OS Concepts & Multiprogramming (55)](#os-concepts--multiprogramming-55)
 - [Deadlock (35)](#deadlock-35)
@@ -14,7 +14,7 @@ MCQ **practice questions** for **Operating System** — questions and options on
 
 ---
 
-## Process Management & Scheduling (67)
+## Process Management & Scheduling (65)
 
 1. **Which of the following is a static (as opposed to a dynamic) entity?** *[nipu bhai mcq clouditorg exam]*  
    (a) Task  
@@ -28,181 +28,169 @@ MCQ **practice questions** for **Operating System** — questions and options on
    (c) Job Exclusion (JBE)  
    (d) First-Come-First-Served (FCFS)
 
-3. **Which CPU scheduling algorithm uses a time quantum?** *[nipu bhai mcq clouditorg exam]*  
-   (a) First Come First Served  
-   (b) Shortest Job First  
-   (c) Priority scheduling  
-   (d) Round Robin
-
-4. **A process that has all the resources it needs and is waiting only to be assigned the CPU is in which state?** *[nipu bhai mcq clouditorg exam]*  
+3. **A process that has all the resources it needs and is waiting only to be assigned the CPU is in which state?** *[nipu bhai mcq clouditorg exam]*  
    (a) New  
    (b) Waiting  
    (c) Terminated  
    (d) Ready
 
-5. **A running process moves to the Waiting state when it:** *[nipu bhai mcq clouditorg exam]*  
+4. **A running process moves to the Waiting state when it:** *[nipu bhai mcq clouditorg exam]*  
    (a) Requests an I/O operation or waits for an event  
    (b) Is admitted into the system  
    (c) Is selected by the scheduler dispatch  
    (d) Finishes its execution
 
-6. **Information such as process ID, process state, priority and program counter is stored in the:** *[nipu bhai mcq clouditorg exam]*  
+5. **Information such as process ID, process state, priority and program counter is stored in the:** *[nipu bhai mcq clouditorg exam]*  
    (a) Page table  
    (b) File Allocation Table  
    (c) Process Control Block (PCB)  
    (d) Frame table
 
-7. **Which statement is TRUE when comparing threads with processes?** *[nipu bhai mcq clouditorg exam]*  
+6. **Which statement is TRUE when comparing threads with processes?** *[nipu bhai mcq clouditorg exam]*  
    (a) Threads take more time to create than processes  
    (b) Threads of the same process share code, data and files  
    (c) Context switching between threads is slower than between processes  
    (d) Threads are heavyweight while processes are lightweight
 
-8. **In UNIX, a child process that has terminated but whose exit status has not yet been read by its parent is called a(n):** *[nipu bhai mcq clouditorg exam]*  
+7. **In UNIX, a child process that has terminated but whose exit status has not yet been read by its parent is called a(n):** *[nipu bhai mcq clouditorg exam]*  
    (a) Orphan process  
    (b) Daemon process  
    (c) Zombie process  
    (d) Sleeping process
 
-9. **After the short-term scheduler selects a process, which module actually gives that process control of the CPU?** *[nipu bhai mcq clouditorg exam]*  
+8. **After the short-term scheduler selects a process, which module actually gives that process control of the CPU?** *[nipu bhai mcq clouditorg exam]*  
    (a) Dispatcher  
    (b) Loader  
    (c) Spooler  
    (d) Linker
 
-10. **Which scheduling criterion is defined as the number of processes completed per unit time?** *[nipu bhai mcq clouditorg exam]*  
+9. **Which scheduling criterion is defined as the number of processes completed per unit time?** *[nipu bhai mcq clouditorg exam]*  
    (a) Turnaround time  
    (b) Response time  
    (c) Throughput  
    (d) Waiting time
 
-11. **The maximum number of processes that can be in Ready state for a computer system with n CPUs is** *[nipu bhai mcq clouditorg exam]*  
-   (a) n  
-   (b) n^2  
-   (c) 2n  
-   (d) Independent of n
-
-12. **If the time quantum of round-robin scheduling becomes very large, the algorithm degenerates into** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+10. **If the time quantum of round-robin scheduling becomes very large, the algorithm degenerates into** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) First-Come-First-Served (FCFS)  
    (b) Priority scheduling  
    (c) Shortest Job First  
    (d) Shortest Time Remaining
 
-13. **Four processes arrive at time 0 with CPU bursts 6, 8, 7 and 3. The average waiting time under SJF is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+11. **Four processes arrive at time 0 with CPU bursts 6, 8, 7 and 3. The average waiting time under SJF is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
    (a) 7  
    (b) 6  
    (c) 9  
    (d) 8
 
-14. **What is turn around time (rounding to the nearest hundredth) for process 'B'?** *[nipu bhai mcq 557]*  
+12. **What is turn around time (rounding to the nearest hundredth) for process 'B'?** *[nipu bhai mcq 557]*  
    (a) 7  
    (b) 11  
    (c) 15  
    (d) None of the above
 
-15. **What is the average turn around time (rounding to the nearest hundredth)** *[nipu bhai mcq 557]*  
+13. **What is the average turn around time (rounding to the nearest hundredth)** *[nipu bhai mcq 557]*  
    (a) 9  
    (b) 9.50  
    (c) 10.5  
    (d) None of the above
 
-16. **Mutual exclusion problem occurs** *[nipu bhai mcq 561]*  
+14. **Mutual exclusion problem occurs** *[nipu bhai mcq 561]*  
    (a) Between two disjoint processes that do not interact.  
    (b) Among processes that share resources.  
    (c) Among processes that do not use the same resource.  
    (d) None of the above
 
-17. **The main function of shared memory is to** *[nipu bhai mcq 572]*  
+15. **The main function of shared memory is to** *[nipu bhai mcq 572]*  
    (a) Use primary memory efficiently  
    (b) Do intra process communication  
    (c) Do inter process communication  
    (d) None of these
 
-18. **CPU-bound process spends more time in:** *[nipu bhai mcq 586]*  
+16. **CPU-bound process spends more time in:** *[nipu bhai mcq 586]*  
    (a) I/O  
    (b) Memory  
    (c) CPU  
    (d) Disk
 
-19. **The bounded buffer problem is also known as ________** *[nipu bhai mcq 589]*  
+17. **The bounded buffer problem is also known as ________** *[nipu bhai mcq 589]*  
    (a) Readers–Writers problem  
    (b) Dining–Philosophers problem  
    (c) Producer–Consumer problem  
    (d) None of the mentioned
 
-20. **Which of the following system calls does not return control to the calling point, on termination?** *[nipu bhai mcq 590]*  
+18. **Which of the following system calls does not return control to the calling point, on termination?** *[nipu bhai mcq 590]*  
    (a) fork  
    (b) exec  
    (c) ioctl  
    (d) longjmp
 
-21. **Concurrent processes are processes that** *[nipu bhai mcq 545], [nipu bhai mcq 590]*  
+19. **Concurrent processes are processes that** *[nipu bhai mcq 545], [nipu bhai mcq 590]*  
    (a) Do not overlap in time  
    (b) Overlap in time  
    (c) Are executed by a processor at the same time  
    (d) None of the above
 
-22. **Context switching involves:** *[nipu bhai mcq 585]*  
+20. **Context switching involves:** *[nipu bhai mcq 585]*  
    (a) Changing files  
    (b) Kernel to user switch  
    (c) Saving/restoring CPU state  
    (d) Ending processes
 
-23. **Which causes context switching?** *[nipu bhai mcq 586]*  
+21. **Which causes context switching?** *[nipu bhai mcq 586]*  
    (a) File creation  
    (b) I/O completion  
    (c) CPU burst ends  
    (d) All of the above
 
-24. **I/O-bound process spends more time in:** *[nipu bhai mcq 586]*  
+22. **I/O-bound process spends more time in:** *[nipu bhai mcq 586]*  
    (a) CPU  
    (b) I/O  
    (c) RAM  
    (d) Cache
 
-25. **Suppose that a process is in 'BLOCKED' state waiting for some I/O service. When the service is completed, it goes to the** *[nipu bhai mcq 545]*  
+23. **Suppose that a process is in 'BLOCKED' state waiting for some I/O service. When the service is completed, it goes to the** *[nipu bhai mcq 545]*  
    (a) RUNNING state  
    (b) READY state  
    (c) SUSPENDED state  
    (d) TERMINATED state
 
-26. **The processes that are residing in main memory and are ready and waiting to execute are kept on a list called ________** *[nipu bhai mcq 584]*  
+24. **The processes that are residing in main memory and are ready and waiting to execute are kept on a list called ________** *[nipu bhai mcq 584]*  
    (a) job queue  
    (b) ready queue  
    (c) execution queue  
    (d) process queue
 
-27. **Ready queue contains:** *[nipu bhai mcq 585]*  
+25. **Ready queue contains:** *[nipu bhai mcq 585]*  
    (a) Blocked processes  
    (b) Terminated processes  
    (c) I/O-bound processes  
    (d) Ready-to-run processes
 
-28. **Bounded capacity and Unbounded capacity queues are referred to as ________** *[nipu bhai mcq 590]*  
+26. **Bounded capacity and Unbounded capacity queues are referred to as ________** *[nipu bhai mcq 590]*  
    (a) Programmed buffering  
    (b) Automatic buffering  
    (c) User defined buffering  
    (d) No buffering
 
-29. **If a system contains n processors and n processes then what will be maximum and minimum processes in running state respectively.** *[nipu bhai mcq 554]*  
+27. **If a system contains n processors and n processes then what will be maximum and minimum processes in running state respectively.** *[nipu bhai mcq 554]*  
    (a) n, n  
    (b) n, 0  
    (c) n², 0  
    (d) n², n²
 
-30. **PCB stands for:** *[nipu bhai mcq 584]*  
+28. **PCB stands for:** *[nipu bhai mcq 584]*  
    (a) Process Control Block  
    (b) Program Control Block  
    (c) Process Communication Block  
    (d) Printed Circuit Board
 
-31. **A process is:** *[nipu bhai mcq 584]*  
+29. **A process is:** *[nipu bhai mcq 584]*  
    (a) An instance of a program in execution  
    (b) A set of instructions stored on disk  
    (c) The same as a thread  
    (d) A type of computer virus
 
-32. **Match List-I with List-II select the correct answer using the codes given below the lists:** *[nipu bhai mcq 578]*  
+30. **Match List-I with List-II select the correct answer using the codes given below the lists:** *[nipu bhai mcq 578]*  
    | List-I | List-II |
    |---|---|
    | A. Disk scheduling | 1. Round robin |
@@ -216,61 +204,61 @@ MCQ **practice questions** for **Operating System** — questions and options on
    | (c) | 2 | 4 | 1 | 3 |
    | (d) | 2 | 1 | 4 | 3 |
 
-33. **Processes can communicate with each other using ____ and ____.** *[nipu bhai mcq 580]*  
+31. **Processes can communicate with each other using ____ and ____.** *[nipu bhai mcq 580]*  
    (a) Shared Memory and Message Passing  
    (b) Shared Memory and Data controller  
    (c) DMA and DMA controller  
    (d) Devices drivers and other peripherals
 
-34. **In preemptive scheduling:** *[nipu bhai mcq 585]*  
+32. **In preemptive scheduling:** *[nipu bhai mcq 585]*  
    (a) CPU is never taken  
    (b) Jobs run till completion  
    (c) CPU can be taken any time  
    (d) None
 
-35. **Thread is:** *[nipu bhai mcq 585]*  
+33. **Thread is:** *[nipu bhai mcq 585]*  
    (a) Process  
    (b) Lightweight process  
    (c) File pointer  
    (d) Interrupt
 
-36. **Consider three CPU-intensive processes which required 10, 20 and 30 time units and arrives at times 0, 2 and 6 respectively. How many context switches are needed if the operating system implements a shortest remaining time first scheduling algorithm? Do not count the context switch at time 0 and at the end.** *[nipu bhai mcq 558]*  
+34. **Consider three CPU-intensive processes which required 10, 20 and 30 time units and arrives at times 0, 2 and 6 respectively. How many context switches are needed if the operating system implements a shortest remaining time first scheduling algorithm? Do not count the context switch at time 0 and at the end.** *[nipu bhai mcq 558]*  
    (a) 1  
    (b) 2  
    (c) 3  
    (d) 4
 
-37. **What is a medium-term scheduler?** *[nipu bhai mcq 589]*  
+35. **What is a medium-term scheduler?** *[nipu bhai mcq 589]*  
    (a) It selects which process has to be brought into the ready queue  
    (b) It selects which process has to be executed next and allocates CPU  
    (c) It selects which process to remove from memory by swapping  
    (d) None of the mentioned
 
-38. **In a time-sharing operating system, when the time slot given to a process is completed, the process goes from the RUNNING state to the** *[nipu bhai mcq 545]*  
+36. **In a time-sharing operating system, when the time slot given to a process is completed, the process goes from the RUNNING state to the** *[nipu bhai mcq 545]*  
    (a) BLOCKED state  
    (b) READY state  
    (c) SUSPENDED state  
    (d) TERMINATED state
 
-39. **Starvation occurs when:** *[nipu bhai mcq 585]*  
+37. **Starvation occurs when:** *[nipu bhai mcq 585]*  
    (a) Process runs forever  
    (b) No CPU is assigned  
    (c) Process waits indefinitely  
    (d) CPU is overloaded
 
-40. **Which of the following best defines the term 'process' in the context of an operating system?** *[nipu bhai mcq 588]*  
+38. **Which of the following best defines the term 'process' in the context of an operating system?** *[nipu bhai mcq 588]*  
    (a) A program in execution  
    (b) A program in memory  
    (c) A request for system resources  
    (d) An instance of the OS kernel
 
-41. **Round robin scheduling falls under the category of ___** *[nipu bhai mcq 552]*  
+39. **Round robin scheduling falls under the category of ___** *[nipu bhai mcq 552]*  
    (a) Non-preemptive scheduling  
    (b) Preemptive scheduling  
    (c) All of the mentioned  
    (d) None of the mentioned
 
-42. **Consider the 3 processes, P1, P2 and P3 shown in the table.** *[nipu bhai mcq 552]*  
+40. **Consider the 3 processes, P1, P2 and P3 shown in the table.** *[nipu bhai mcq 552]*  
    | Process | Arrival time | Time Unit |
    |---|---|---|
    | P1 | 0 | 5 |
@@ -283,19 +271,19 @@ MCQ **practice questions** for **Operating System** — questions and options on
    (c) FCFS: P1, P2, P3 / RR2: P1, P3, P2  
    (d) FCFS: P1, P3, P2 / RR2: P1, P2, P3
 
-43. **What is PCB (Process control block)?** *[nipu bhai mcq 554]*  
+41. **What is PCB (Process control block)?** *[nipu bhai mcq 554]*  
    (a) A PCB just contains the information of terminated processes  
    (b) A PCB just contains information about new processes  
    (c) A PCB contains the information of processes that are in waiting for the state  
    (d) A PCB contains information about the process, i.e. registers
 
-44. **Process Control Block (PCB) of all running process reside in which of the following?** *[nipu bhai mcq 554]*  
+42. **Process Control Block (PCB) of all running process reside in which of the following?** *[nipu bhai mcq 554]*  
    (a) RAM  
    (b) Hard disk  
    (c) Cache  
    (d) None of these
 
-45. **Starvation can be avoided by which of the following statements:** *[nipu bhai mcq 555]*  
+43. **Starvation can be avoided by which of the following statements:** *[nipu bhai mcq 555]*  
    1. By using shortest job first resource allocation policy.
    2. By using first-come, first serve resource allocation policy.
 
@@ -304,25 +292,25 @@ MCQ **practice questions** for **Operating System** — questions and options on
    (c) 1 and 2 only  
    (d) None of the above
 
-46. **Suppose a system contains n processes and system uses the round robin algorithm for CPU scheduling then which data structure is best suited ready queue of the processes.** *[nipu bhai mcq 555]*  
+44. **Suppose a system contains n processes and system uses the round robin algorithm for CPU scheduling then which data structure is best suited ready queue of the processes.** *[nipu bhai mcq 555]*  
    (a) Stack  
    (b) Queue  
    (c) Circular queue  
    (d) Tree
 
-47. **If a system contains CPU bound processes then which of the following scheduling algorithm produces maximum efficiency of the CPU.** *[nipu bhai mcq 555]*  
+45. **If a system contains CPU bound processes then which of the following scheduling algorithm produces maximum efficiency of the CPU.** *[nipu bhai mcq 555]*  
    (a) FIFO  
    (b) Round robin  
    (c) SJF  
    (d) Priority
 
-48. **The time interval between the time of submission of a process to the time of completion of at process is known as which of the following?** *[nipu bhai mcq 555]*  
+46. **The time interval between the time of submission of a process to the time of completion of at process is known as which of the following?** *[nipu bhai mcq 555]*  
    (a) Waiting time  
    (b) Response time  
    (c) Turn around time  
    (d) None of these
 
-49. **The jobs are assumed to have arrived at time 0 and in the order p, q, r, s, t. Calculate the departure time for job p if scheduling is round- robin with time slice of 1.** *[nipu bhai mcq 556]*  
+47. **The jobs are assumed to have arrived at time 0 and in the order p, q, r, s, t. Calculate the departure time for job p if scheduling is round- robin with time slice of 1.** *[nipu bhai mcq 556]*  
    | Job ID | CPU Burst Time |
    |---|---|
    | p | 4 |
@@ -336,7 +324,7 @@ MCQ **practice questions** for **Operating System** — questions and options on
    (c) 11  
    (d) 12
 
-50. **Below process arrive in the order P1, P2, P3 and are served in FCFS order. The average turn around and average waiting time is______ time is______** *[nipu bhai mcq 556]*  
+48. **Below process arrive in the order P1, P2, P3 and are served in FCFS order. The average turn around and average waiting time is______ time is______** *[nipu bhai mcq 556]*  
    | Process | CPU Burst time | Arrival Time |
    |---|---|---|
    | P1 | 5 | 0 |
@@ -349,7 +337,7 @@ MCQ **practice questions** for **Operating System** — questions and options on
    (c) 8 millisec, 4.75 millisec  
    (d) 4.75 millisec, 8 millisec
 
-51. **Consider the following performance table for FCFS scheduling For this batch of processes, the throughout with be------** *[nipu bhai mcq 557]*  
+49. **Consider the following performance table for FCFS scheduling For this batch of processes, the throughout with be------** *[nipu bhai mcq 557]*  
    | Position in batch | Job arrival time (AI) | Job completion time (Ci) |
    |---|---|---|
    | 1 | 3 | 8 |
@@ -363,7 +351,7 @@ MCQ **practice questions** for **Operating System** — questions and options on
    (c) 0.269  
    (d) 0.238
 
-52. **Consider we have four processes P1, P2, P3 and P4 and consider the following table. Consider the a < b < c < d where a, b, c and d is the execution time of P1, P2, P3 and P4 respectively** *[nipu bhai mcq 557]*  
+50. **Consider we have four processes P1, P2, P3 and P4 and consider the following table. Consider the a < b < c < d where a, b, c and d is the execution time of P1, P2, P3 and P4 respectively** *[nipu bhai mcq 557]*  
    | Process | Execution time |
    |---|---|
    | P1 | a |
@@ -377,7 +365,7 @@ MCQ **practice questions** for **Operating System** — questions and options on
    (c) (a+2b+3c+4d)/4  
    (d) None of these
 
-53. **Which of the following Statement is TRUE for Shortest-Job-First Scheduling** *[nipu bhai mcq 558]*  
+51. **Which of the following Statement is TRUE for Shortest-Job-First Scheduling** *[nipu bhai mcq 558]*  
    1. The SJF algorithm is a special case of the general priority-scheduling algorithm
    2. It can be implemented at the level of short-term CPU scheduling
    3. A non-preemptive SJF algorithm will allow the currently running process to finish its CPU burst
@@ -388,7 +376,7 @@ MCQ **practice questions** for **Operating System** — questions and options on
    (c) 1, 3, 4  
    (d) 1, 2, 3, 4
 
-54. **Match List-I and List-II and select correct answer using codes given below:** *[nipu bhai mcq 558]*  
+52. **Match List-I and List-II and select correct answer using codes given below:** *[nipu bhai mcq 558]*  
    | List-I | List-II |
    |---|---|
    | A. Fork | 1. Inter process communication |
@@ -402,73 +390,73 @@ MCQ **practice questions** for **Operating System** — questions and options on
    | c) | 1 | 4 | 2 | 3 |
    | d) | 2 | 3 | 4 | 1 |
 
-55. **A thread** *[nipu bhai mcq 560]*  
+53. **A thread** *[nipu bhai mcq 560]*  
    (a) is a light weight process where the context switching is low  
    (b) is light weight process where the context a switching is high  
    (c) is used to speed up paging  
    (d) None of the above
 
-56. **Which scheduling algorithm may lead to starvation?** *[nipu bhai mcq 584]*  
+54. **Which scheduling algorithm may lead to starvation?** *[nipu bhai mcq 584]*  
    (a) FCFS  
    (b) SJF  
    (c) Round Robin  
    (d) Multilevel Queue
 
-57. **The primary difference between a process and a thread is:** *[nipu bhai mcq 584]*  
+55. **The primary difference between a process and a thread is:** *[nipu bhai mcq 584]*  
    (a) A thread is a part of a process  
    (b) A process is less resource-intensive  
    (c) Threads do not share resources  
    (d) All of the above
 
-58. **Best for time-sharing systems:** *[nipu bhai mcq 585]*  
+56. **Best for time-sharing systems:** *[nipu bhai mcq 585]*  
    (a) FCFS  
    (b) SJF  
    (c) Round Robin  
    (d) Priority
 
-59. **Not a CPU scheduling algorithm:** *[nipu bhai mcq 585]*  
+57. **Not a CPU scheduling algorithm:** *[nipu bhai mcq 585]*  
    (a) FCFS  
    (b) SJF  
    (c) LIFO  
    (d) Round Robin
 
-60. **Starvation-free algorithm:** *[nipu bhai mcq 585]*  
+58. **Starvation-free algorithm:** *[nipu bhai mcq 585]*  
    (a) SJF  
    (b) FCFS  
    (c) Priority  
    (d) Multilevel
 
-61. **Dispatcher is responsible for:** *[nipu bhai mcq 585]*  
+59. **Dispatcher is responsible for:** *[nipu bhai mcq 585]*  
    (a) CPU allocation  
    (b) Disk scheduling  
    (c) Memory allocation  
    (d) Process creation
 
-62. **Which of the following is a major disadvantage of the round-robin scheduling algorithm?** *[nipu bhai mcq 587]*  
+60. **Which of the following is a major disadvantage of the round-robin scheduling algorithm?** *[nipu bhai mcq 587]*  
    (a) Process starvation  
    (b) High CPU utilization  
    (c) High turnaround time for processes  
    (d) None of the above
 
-63. **Which of the following scheduling algorithms is used in real-time systems?** *[nipu bhai mcq 588]*  
+61. **Which of the following scheduling algorithms is used in real-time systems?** *[nipu bhai mcq 588]*  
    (a) Round Robin  
    (b) Priority Scheduling  
    (c) FCFS  
    (d) SJF
 
-64. **Which of the following is a feature of the "multilevel queue scheduling" algorithm?** *[nipu bhai mcq 588]*  
+62. **Which of the following is a feature of the "multilevel queue scheduling" algorithm?** *[nipu bhai mcq 588]*  
    (a) All processes are given equal priority  
    (b) Processes are divided into multiple queues based on priority  
    (c) Every process is executed in a round-robin fashion  
    (d) Processes are scheduled based on their CPU burst time
 
-65. **Which is NOT a valid process state?** *[nipu bhai mcq 590]*  
+63. **Which is NOT a valid process state?** *[nipu bhai mcq 590]*  
    (a) New  
    (b) Ready  
    (c) Suspended  
    (d) Compiling
 
-66. **Consider four processes P1, P2, P3, and P4 arriving at time t = 0 in the order P1, P2, P3, P4 . Their CPU burst times are given as follows:** *[nipu bhai mcq 763]*  
+64. **Consider four processes P1, P2, P3, and P4 arriving at time t = 0 in the order P1, P2, P3, P4 . Their CPU burst times are given as follows:** *[nipu bhai mcq 763]*  
    | Process | Burst Time (ms) |
    |---|---|
    | P1 | 6 |
@@ -482,7 +470,7 @@ MCQ **practice questions** for **Operating System** — questions and options on
    (c) 7.00ms  
    (d) 8.50ms
 
-67. **Which system call creates the new process in Linux?** *[nipu bhai mcq 580]*  
+65. **Which system call creates the new process in Linux?** *[nipu bhai mcq 580]*  
    (a) Create  
    (b) Fork  
    (c) Exec  

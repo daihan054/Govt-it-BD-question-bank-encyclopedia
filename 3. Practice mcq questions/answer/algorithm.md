@@ -1,12 +1,12 @@
 <!-- TOC START -->
-**Table of Contents** — 9 subtopics · 262 questions
+**Table of Contents** — 9 subtopics · 261 questions
 
 MCQ **practice questions** for **Algorithm** — with answers and explanations. These came from no real exam, so they are kept out of `2. All-previous-year-question/mcq/` and are never counted in the previous-year count reports.
 
 - [Sorting Algorithms (68)](#sorting-algorithms-68)
 - [Complexity & Analysis (52)](#complexity--analysis-52)
 - [Graph Algorithms (46)](#graph-algorithms-46)
-- [Dynamic Programming & Greedy (39)](#dynamic-programming--greedy-39)
+- [Dynamic Programming & Greedy (38)](#dynamic-programming--greedy-38)
 - [Algorithm Design Paradigms (29)](#algorithm-design-paradigms-29)
 - [Searching Algorithms (15)](#searching-algorithms-15)
 - [NP-Completeness & Computability (6)](#np-completeness--computability-6)
@@ -1632,7 +1632,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    answer: d — 33  
    explanation: Kruskal picks CF(2), DE(6), AB(7), EF(9), AC(9) = 33.
 
-## Dynamic Programming & Greedy (39)
+## Dynamic Programming & Greedy (38)
 
 1. **An algorithm which uses the past results and uses them to find the new results is ____** *[nipu bhai mcq 143]*  
    (a) Brute Force  
@@ -1913,16 +1913,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    answer: d — Greedy algorithm
    explanation: At each step Dijkstra's algorithm picks the unvisited vertex with the smallest known distance and never reconsiders that choice. Making the locally best choice at each stage is the greedy approach.
 
-32. **What is the time complexity of Huffman Coding?** *[nipu bhai mcq clouditorg exam]*  
-   (a) O(N)  
-   (b) O(NlogN)  
-   (c) O(N(logN)^2)  
-   (d) O(N^2)
-
-   answer: b — O(NlogN)
-   explanation: Huffman coding uses a priority queue, leading to a complexity of O(N log N).
-
-33. **Which algorithmic approach does the Floyd-Warshall algorithm use to find the all-pairs shortest path?** *[nipu bhai mcq clouditorg exam]*  
+32. **Which algorithmic approach does the Floyd-Warshall algorithm use to find the all-pairs shortest path?** *[nipu bhai mcq clouditorg exam]*  
    (a) Greedy Method  
    (b) Divide and Conquer  
    (c) Dynamic Programming  
@@ -1931,7 +1922,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    answer: c — Dynamic Programming
    explanation: The Floyd-Warshall algorithm breaks the problem down into smaller subproblems and stores their results (tabulation), which is the core principle of Dynamic Programming.
 
-34. **Which technique stores solutions of overlapping subproblems?** *[nipu bhai mcq clouditorg exam]*  
+33. **Which technique stores solutions of overlapping subproblems?** *[nipu bhai mcq clouditorg exam]*  
    (a) Greedy  
    (b) Backtracking  
    (c) Dynamic Programming  
@@ -1940,7 +1931,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    answer: c — Dynamic Programming
    explanation: Dynamic Programming uses memoization/tabulation.
 
-35. **What is the main idea of Dynamic Programming?** *[nipu bhai mcq clouditorg exam]*  
+34. **What is the main idea of Dynamic Programming?** *[nipu bhai mcq clouditorg exam]*  
    (a) Divide problem into unrelated subproblems  
    (b) Solve problems using recursion only  
    (c) Solve overlapping subproblems and store results  
@@ -1949,7 +1940,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    answer: c — Solve overlapping subproblems and store results
    explanation: DP stores solved overlapping subproblems to avoid recomputation.
 
-36. **Which of the following is a greedy algorithm?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+35. **Which of the following is a greedy algorithm?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) Floyd-Warshall algorithm  
    (b) Merge sort  
    (c) Bellman-Ford algorithm  
@@ -1958,7 +1949,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    answer: d — Kruskal's algorithm  
    explanation: Kruskal's algorithm repeatedly picks the smallest-weight edge that does not form a cycle.
 
-37. **The length of the longest common subsequence of ABCDGH and AEDFHR is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+36. **The length of the longest common subsequence of ABCDGH and AEDFHR is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
    (a) 4  
    (b) 5  
    (c) 2  
@@ -1967,7 +1958,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    answer: d — 3  
    explanation: The LCS is ADH, of length 3.
 
-38. **0/1 knapsack: weights {2,3,4,5}, values {3,4,5,6} and capacity 5. The maximum value is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+37. **0/1 knapsack: weights {2,3,4,5}, values {3,4,5,6} and capacity 5. The maximum value is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
    (a) 8  
    (b) 6  
    (c) 9  
@@ -1976,7 +1967,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    answer: d — 7  
    explanation: Taking items of weight 2 and 3 gives 3 + 4 = 7, better than the single item of weight 5 (value 6).
 
-39. **Huffman coding is applied to frequencies 3, 5, 7, 9, 12. The total weighted code length (sum of frequency x code length) is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+38. **Huffman coding is applied to frequencies 3, 5, 7, 9, 12. The total weighted code length (sum of frequency x code length) is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
    (a) 76  
    (b) 80  
    (c) 72  

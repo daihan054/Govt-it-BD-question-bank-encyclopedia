@@ -438,7 +438,7 @@
    (c) Optimum  
    (d) Supreme
 
-12. **In software development, value adjustment factors include the following among others:** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 106 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 936]*  
+12. **In software development, value adjustment factors include the following among others:** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 106 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 936], [nipu bhai mcq 414]*  
    (a) the criticality of the performance and reusability of the code  
    (b) number of lines of code in the software.  
    (c) number of technical manpower and hardware costs  

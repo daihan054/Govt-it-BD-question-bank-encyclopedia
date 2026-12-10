@@ -1233,7 +1233,7 @@
 
 ### Off-topic / Misplaced (SQL Clause) (1)
 
-1. **Which SQL keyword is used to sort the result set?** *[Bangladesh Bank Assistant Programmer 2011 compact it 273 (ET: N/A)]*  
+1. **Which SQL keyword is used to sort the result set?** *[Bangladesh Bank Assistant Programmer 2011 compact it 273 (ET: N/A)], [nipu bhai mcq 353]*  
    a. ORDER  
    b. SORT  
    c. ORDER BY  
@@ -1255,7 +1255,7 @@
    (c) Candidate Key  
    (d) Composite Key
 
-3. **In a relational, A database, which of the following represents a foreign key?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 365], [Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 880]*  
+3. **In a relational, A database, which of the following represents a foreign key?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 365], [Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 880], [nipu bhai mcq 373], [nipu bhai mcq clouditorg exam]*  
    (a) A field that uniquely identifies a record within its own table.  
    (b) A field that links one table to another by referencing the primary key of the other table.  
    (c) A field that stores calculated results of expressions.  

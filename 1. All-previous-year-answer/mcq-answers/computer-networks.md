@@ -1963,7 +1963,7 @@
    answer: a — Bridge is a layer 3 device  
    explanation: A bridge works at layer 2 using MAC addresses; it also does not reduce the broadcast domain, so statement (d) is wrong as well.
 
-27. **Which of the following devices takes data sent from one network device and forward it to the destination node based on MAC address?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 77 (ET: N/A)]*  
+27. **Which of the following devices takes data sent from one network device and forward it to the destination node based on MAC address?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 77 (ET: N/A)], [nipu bhai mcq clouditorg exam]*  
    a. Hub  
    b. Modem  
    c. Switch  

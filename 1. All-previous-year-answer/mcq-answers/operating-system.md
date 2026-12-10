@@ -311,7 +311,7 @@
    answer: c — Virtual processors  
    explanation: Multiprogramming gives each running program the illusion of having its own processor, which the OS multiplexes onto the real CPU. 
 
-30. **The maximum number of processes that can be in ready state in computer system with n CPU's is—** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 204 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 583], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1013]*  
+30. **The maximum number of processes that can be in ready state in computer system with n CPU's is—** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 204 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 583], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1013], [nipu bhai mcq clouditorg exam]*  
    A) n  
    B) \text{n}^2  
    C) 2n  

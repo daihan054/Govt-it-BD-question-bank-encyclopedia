@@ -1,10 +1,9 @@
 <!-- TOC START -->
-**Table of Contents** — 2 subtopics · 7 questions
+**Table of Contents** — 1 subtopics · 6 questions
 
 MCQ **practice questions** for **Programming Languages** — questions and options only. These came from no real exam, so they are kept out of `2. All-previous-year-question/mcq/` and are never counted in the previous-year count reports.
 
 - [Language Classification & Translators (6)](#language-classification--translators-6)
-- [Python (1)](#python-1)
 
 <!-- TOC END -->
 
@@ -47,11 +46,3 @@ MCQ **practice questions** for **Programming Languages** — questions and optio
    (b) machine dependence  
    (c) machine level coding  
    (d) none of them
-
-## Python (1)
-
-1. **Which of the following function convert a string to a float in python?** *[nipu bhai mcq clouditorg exam]*  
-   (a) int(x [,base])  
-   (b) float(x)  
-   (c) long(x [,base])  
-   (d) str(x)

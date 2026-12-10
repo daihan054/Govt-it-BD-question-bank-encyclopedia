@@ -107,7 +107,7 @@
    C) Class  
    D) Tuples+95
 
-15. **Which of the following function converts a string into float in Python?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 208 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1017]*  
+15. **Which of the following function converts a string into float in Python?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 208 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1017], [nipu bhai mcq clouditorg exam]*  
    A) int (x [, base])  
    B) float(x)  
    C) long (x [, base])  

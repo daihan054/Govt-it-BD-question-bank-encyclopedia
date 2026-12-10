@@ -1,13 +1,13 @@
 <!-- TOC START -->
-**Table of Contents** — 13 subtopics · 361 questions
+**Table of Contents** — 13 subtopics · 359 questions
 
 MCQ **practice questions** for **Database** — with answers and explanations. These came from no real exam, so they are kept out of `2. All-previous-year-question/mcq/` and are never counted in the previous-year count reports.
 
 - [DBMS Concepts & Architecture (55)](#dbms-concepts--architecture-55)
-- [SQL Commands & Queries (54)](#sql-commands--queries-54)
+- [SQL Commands & Queries (53)](#sql-commands--queries-53)
 - [Model Test: BB AD (ICT) Exam Two — Database Management (40)](#model-test-bb-ad-ict-exam-two--database-management-40)
 - [Normalization (40)](#normalization-40)
-- [Keys in DBMS (35)](#keys-in-dbms-35)
+- [Keys in DBMS (34)](#keys-in-dbms-34)
 - [Relational Model & Terminology (33)](#relational-model--terminology-33)
 - [ER Diagram & Data Modeling (28)](#er-diagram--data-modeling-28)
 - [Concurrency Control & Locking (26)](#concurrency-control--locking-26)
@@ -538,7 +538,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    answer: d — 1, 2, 3 and 4  
    explanation: 1 → True: For simple, single-user applications, a file system may be sufficient. 2 → True: DBMSs provide concurrency control and are designed for multiple users. 3 → True: A data dictionary stores metadata such as attribute names, data types, sizes, constraints, etc. 4 → True: DBMSs are designed to represent and manage complex relationships between data. 26. \*\*Consider the following statements about the three-schema architecture of a database:\*\* 1. The conceptual schema describes the overall logical structure of the entire database.
 
-## SQL Commands & Queries (54)
+## SQL Commands & Queries (53)
 
 1. **The database language that allows you to access or maintain data in a database** *[nipu bhai mcq 346]*  
    (a) DCL  
@@ -754,16 +754,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    SUBSTR(str,pos,len): Starting with the position pos in string str select the characters upto the length len.In the above query,  
    INSTR('abcabcabc', 'b') outputs 2 as the starting location of pattern and 4 is length so start from 2 and total result = 2345 which is length 4
 
-20. **Which SQL keyword is used to sort the result-set?** *[nipu bhai mcq 353]*  
-   (a) SORT BY  
-   (b) ORDER  
-   (c) ORDER BY  
-   (d) SORT
-
-   answer: c — ORDER BY
-   explanation: ORDER BY sorts the result set, ascending by default or descending with DESC.
-
-21. **Table Employee has 10 records. It has a non-NULL SALARY column which is also UNIQUE. The SQL statement SELECT COUNT(\*) FROM Employee WHERE SALARY > ANY (SELECT SALARY FROM EMPLOYEE); So result is..** *[nipu bhai mcq 353]*  
+20. **Table Employee has 10 records. It has a non-NULL SALARY column which is also UNIQUE. The SQL statement SELECT COUNT(\*) FROM Employee WHERE SALARY > ANY (SELECT SALARY FROM EMPLOYEE); So result is..** *[nipu bhai mcq 353]*  
    (a) 10  
    (b) 9  
    (c) 5  
@@ -775,7 +766,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    WHERE SALARY > ANY (SELECT SALARY FROM employee) will be true nine times.  
    So, the COUNT(\*) outputs =9.
 
-22. **Which of the following is TRUE about subqueries?** *[nipu bhai mcq 355]*  
+21. **Which of the following is TRUE about subqueries?** *[nipu bhai mcq 355]*  
    (a) Subqueries cannot be nested  
    (b) Subqueries must return single row only  
    (c) Non-correlated Subqueries are executed before outer query  
@@ -784,7 +775,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    answer: c — Non-correlated Subqueries are executed before outer query
    explanation: A non-correlated subquery does not depend on the outer query, so it runs once first and its result is used by the outer query.
 
-23. **Which of the following is true about the result of a sub-query?** *[nipu bhai mcq 355]*  
+22. **Which of the following is true about the result of a sub-query?** *[nipu bhai mcq 355]*  
    (a) The result of a sub-query is generally ignored when executed.  
    (b) The result of a sub-query doesn't give a result, it is just helpful in speeding up the main query execution  
    (c) The result of a sub-query is used by the main query.  
@@ -793,7 +784,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    answer: c — The result of a sub-query is used by the main query.
    explanation: The outer (main) query uses the value or rows returned by the subquery.
 
-24. **How would you use a subquery in a SELECT statement to return values based on a column in another table?** *[nipu bhai mcq 355]*  
+23. **How would you use a subquery in a SELECT statement to return values based on a column in another table?** *[nipu bhai mcq 355]*  
    (a) SELECT column1 FROM table1 WHERE column2 = (SELECT column2 FROM table2);  
    (b) SELECT column1 FROM table1 JOIN (SELECT column2 FROM table2) ON column1 = column2;  
    (c) SELECT column1 FROM table1 WHERE column2 IN (SELECT column2 FROM table2);  
@@ -802,7 +793,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    answer: a — SELECT column1 FROM table1 WHERE column2 = (SELECT column2 FROM table2);  
    explanation: Here, a subquery is used in the WHERE clause to return values based on a column from another table.
 
-25. **Which type of subquery is used when the inner query depends on the outer query and uses values from the outer query?** *[nipu bhai mcq 355]*  
+24. **Which type of subquery is used when the inner query depends on the outer query and uses values from the outer query?** *[nipu bhai mcq 355]*  
    (a) Uncorrelated subquery  
    (b) Nested subquery  
    (c) Correlated subquery  
@@ -811,7 +802,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    answer: c — Correlated subquery  
    explanation: A correlated subquery is used when the inner query depends on the outer query and references its values.
 
-26. **Which of the following is updatable?** *[nipu bhai mcq 358]*  
+25. **Which of the following is updatable?** *[nipu bhai mcq 358]*  
    (a) View with a single defining table if view attributes contain the primary key or some other candidate key of the base relation.  
    (b) View defined on multiple tables using joins.  
    (c) View defined using grouping and aggregate functions.  
@@ -820,7 +811,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    answer: a — View with a single defining table if view attributes contain the primary key or some other candidate key of the base relation.
    explanation: A view on a single table that includes a key of the base table can be updated, because each view row maps to exactly one base row.
 
-27. **Which of the following is correct statement about SQL?** *[nipu bhai mcq 358]*  
+26. **Which of the following is correct statement about SQL?** *[nipu bhai mcq 358]*  
    (a) Data Control Language provides facilities to retrieve data.  
    (b) Data Manipulation Language can delete all records and tables in a database.  
    (c) Data Definition Language provides facilities to add more data into a database while providing integrity of data.  
@@ -829,7 +820,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    answer: d — Data Definition Language provides facilities to modify structures of tables.
    explanation: DDL commands such as ALTER TABLE change the structure of tables.
 
-28. **Which of the following is correct?** *[nipu bhai mcq 359]*  
+27. **Which of the following is correct?** *[nipu bhai mcq 359]*  
    (a) An SQL query automatically eliminates duplicates.  
    (b) An SQL query will not work if there are no indexes on the relations.  
    (c) SQL permits attribute names to be repeated in the same relation.  
@@ -838,7 +829,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    answer: d — None of the above
    explanation: SQL keeps duplicates unless DISTINCT is used, works without indexes, and does not allow two attributes with the same name in one relation.
 
-29. **In SQL, relations can contain null values, and comparisons with null values are treated as unknown. Which of the following pairs is not equivalent?** *[nipu bhai mcq 359]*  
+28. **In SQL, relations can contain null values, and comparisons with null values are treated as unknown. Which of the following pairs is not equivalent?** *[nipu bhai mcq 359]*  
    (a) x = 5 not (not (x = 5))  
    (b) x = 5; x > 4 and x < 6, where x is an integer  
    (c) x ≠ 5 not (x=5)  
@@ -852,7 +843,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    = false  
    x ≠ 5, false not (x > 5) = not(false): true
 
-30. **Which of the following is true of the data manipulation language (DML)?** *[nipu bhai mcq 359]*  
+29. **Which of the following is true of the data manipulation language (DML)?** *[nipu bhai mcq 359]*  
    (a) It refers to data using physical addresses.  
    (b) It cannot interface with high-level programming language.  
    (c) It is used to define the physical characteristics of each record.  
@@ -861,7 +852,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    answer: d — None of the above
    explanation: DML works with logical data (not physical addresses), can be embedded in high-level languages, and does not define physical storage, so none applies.
 
-31. **Consider the following statements:** *[nipu bhai mcq 359]*  
+30. **Consider the following statements:** *[nipu bhai mcq 359]*  
    S₁ : We can use IN in place of = ANY.
    S₂ : We can use IN in place of = ALL.
    Which one of the following is true?
@@ -874,7 +865,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    answer: a — S₁ is true  
    explanation: 'IN' can be used in place of ANY but not in place of ALL. Because IN will return true if at least one of the values in the set return true.
 
-32. **In SQL, which command is used to issue multiple CREATE TABLE, CREATE VIEW and GRANT statements in a single transaction?** *[nipu bhai mcq 371]*  
+31. **In SQL, which command is used to issue multiple CREATE TABLE, CREATE VIEW and GRANT statements in a single transaction?** *[nipu bhai mcq 371]*  
    (a) CREATE PACKAGE  
    (b) CREATE SCHEMA  
    (c) CREATE CLUSTER  
@@ -883,7 +874,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    answer: b — CREATE SCHEMA  
    explanation: The CREATE SCHEMA statement in SQL allows for the creation of multiple tables and views, and the execution of multiple GRANT statements within a single transaction. This provides a way to define a logical group of database objects and their associated permissions in a single, atomic operation.
 
-33. **Which character function can be used to return a specific portion of a character string?** *[nipu bhai mcq 371]*  
+32. **Which character function can be used to return a specific portion of a character string?** *[nipu bhai mcq 371]*  
    (a) INSTR  
    (b) SUBSTRING  
    (c) SUBSTR  
@@ -892,7 +883,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    answer: c — SUBSTR  
    explanation: The character function used to return a specified portion of a character string is SUBSTR (or SUBSTRING in some database systems).
 
-34. **Query ___ is the activity performed in extracting data from the database.** *[nipu bhai mcq 371]*  
+33. **Query ___ is the activity performed in extracting data from the database.** *[nipu bhai mcq 371]*  
    (a) Result  
    (b) Inhibition  
    (c) System  
@@ -901,7 +892,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    answer: d — Processing  
    explanation: Query Processing is the activity performed in extracting data from the database.
 
-35. **In SQL, which command(s) is/are used to change a table’s storage characteristics?** *[nipu bhai mcq 372]*  
+34. **In SQL, which command(s) is/are used to change a table’s storage characteristics?** *[nipu bhai mcq 372]*  
    (a) ALTER TABLE  
    (b) MODIFY TABLE  
    (c) CHANGE TABLE  
@@ -913,7 +904,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    While some database systems might have specific keywords or clauses that resemble these (e.g., MODIFY COLUMN or CHANGE COLUMN within an ALTER TABLE statement), they are not standalone SQL commands for altering a table's storage characteristics. The primary command remains ALTER TABLE.  
    Therefore, the correct answer is a) ALTER TABLE
 
-36. **If the salary column contains NULL values, which statement is correct?** *[nipu bhai mcq 374]*  
+35. **If the salary column contains NULL values, which statement is correct?** *[nipu bhai mcq 374]*  
    (a) NULL values are counted  
    (b) NULL values are treated as zero  
    (c) NULL values are ignored  
@@ -924,7 +915,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - WHERE clause selects only TRUE  
    - NULL rows are ignored
 
-37. **Which SQL command removes a table's structure and data completely?** *[nipu bhai mcq clouditorg exam]*  
+36. **Which SQL command removes a table's structure and data completely?** *[nipu bhai mcq clouditorg exam]*  
    (a) TRUNCATE  
    (b) DELETE  
    (c) DROP  
@@ -933,7 +924,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    answer: c — DROP
    explanation: DROP TABLE deletes the table definition along with its data.
 
-38. **Which SQL clause is used to filter groups created by GROUP BY?** *[nipu bhai mcq clouditorg exam]*  
+37. **Which SQL clause is used to filter groups created by GROUP BY?** *[nipu bhai mcq clouditorg exam]*  
    (a) ORDER BY  
    (b) WHERE  
    (c) LIMIT  
@@ -942,7 +933,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    answer: d — HAVING
    explanation: WHERE filters rows before grouping; HAVING filters groups after aggregation.
 
-39. **Query replacement: SELECT name FROM instructor1 WHERE salary\<=100000 AND salary>=90000** *[nipu bhai mcq clouditorg exam]*  
+38. **Query replacement: SELECT name FROM instructor1 WHERE salary\<=100000 AND salary>=90000** *[nipu bhai mcq clouditorg exam]*  
    (a) salary BETWEEN 100000 AND 90000  
    (b) salary BETWEEN 90000 AND 100000 (instructor|)  
    (c) salary BETWEEN 90000 AND 100000 (instructor1)  
@@ -951,7 +942,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    answer: c — salary BETWEEN 90000 AND 100000 (instructor1)
    explanation: Correct BETWEEN range is lower to higher.
 
-40. **Command used to remove/delete a relation from SQL database** *[nipu bhai mcq clouditorg exam]*  
+39. **Command used to remove/delete a relation from SQL database** *[nipu bhai mcq clouditorg exam]*  
    (a) Delete  
    (b) Drop  
    (c) Remove  
@@ -960,7 +951,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    answer: b — Drop
    explanation: DROP removes schema objects such as table/relation.
 
-41. **SQL stands for** *[nipu bhai mcq clouditorg exam]*  
+40. **SQL stands for** *[nipu bhai mcq clouditorg exam]*  
    (a) Standard query language  
    (b) Sequential query language  
    (c) Structured query language  
@@ -969,7 +960,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    answer: c — Structured query language
    explanation: SQL expands to Structured Query Language.
 
-42. **Which statement possibly contains an error?** *[nipu bhai mcq clouditorg exam]*  
+41. **Which statement possibly contains an error?** *[nipu bhai mcq clouditorg exam]*  
    (a) select \* from emp where empid = 10003;  
    (b) select empid from emp where empid = 10006;  
    (c) select empid from emp;  
@@ -978,7 +969,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    answer: d — select empid where empid = 1009 and Lastname = 'GELLER';
    explanation: Option D misses FROM clause.
 
-43. **LIKE blank to match dept_name ending with "Computer Science"** *[nipu bhai mcq clouditorg exam]*  
+42. **LIKE blank to match dept_name ending with "Computer Science"** *[nipu bhai mcq clouditorg exam]*  
    (a) &  
    (b) _  
    (c) %  
@@ -987,7 +978,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    answer: c — %
    explanation: % wildcard is used for pattern matching.
 
-44. **ORDER BY salary ____, name ____ for high-to-low salary and A-Z name** *[nipu bhai mcq clouditorg exam]*  
+43. **ORDER BY salary ____, name ____ for high-to-low salary and A-Z name** *[nipu bhai mcq clouditorg exam]*  
    (a) Ascending, Descending  
    (b) Asc, Desc  
    (c) Desc, Asc  
@@ -996,7 +987,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    answer: c — Desc, Asc
    explanation: Correct ordering is salary DESC then name ASC.
 
-45. **Which is a Data Manipulation Command?** *[nipu bhai mcq clouditorg exam]*  
+44. **Which is a Data Manipulation Command?** *[nipu bhai mcq clouditorg exam]*  
    (a) Create  
    (b) Alter  
    (c) Delete  
@@ -1005,7 +996,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    answer: c — Delete
    explanation: DELETE is a DML command.
 
-46. **Which is a Data Definition Language command?** *[nipu bhai mcq clouditorg exam]*  
+45. **Which is a Data Definition Language command?** *[nipu bhai mcq clouditorg exam]*  
    (a) Create  
    (b) Update  
    (c) Delete  
@@ -1014,7 +1005,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    answer: a — Create
    explanation: CREATE is DDL.
 
-47. **Command used to delete an existing row in a table** *[nipu bhai mcq clouditorg exam]*  
+46. **Command used to delete an existing row in a table** *[nipu bhai mcq clouditorg exam]*  
    (a) Delete  
    (b) Update  
    (c) Insert  
@@ -1023,7 +1014,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    answer: a — Delete
    explanation: DELETE removes rows.
 
-48. **Which SQL command removes all rows of a table but keeps the table structure?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+47. **Which SQL command removes all rows of a table but keeps the table structure?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) DELETE DATABASE  
    (b) DROP  
    (c) TRUNCATE  
@@ -1032,7 +1023,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    answer: c — TRUNCATE  
    explanation: TRUNCATE empties the table; DROP removes the table itself.
 
-49. **Table emp has rows (A,CSE), (B,CSE), (C,EEE), (D,ICT), (E,ICT), (F,ICT). How many rows does SELECT dept, COUNT(\*) FROM emp GROUP BY dept HAVING COUNT(\*) > 1; return?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+48. **Table emp has rows (A,CSE), (B,CSE), (C,EEE), (D,ICT), (E,ICT), (F,ICT). How many rows does SELECT dept, COUNT(\*) FROM emp GROUP BY dept HAVING COUNT(\*) > 1; return?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
    (a) 6  
    (b) 1  
    (c) 2  
@@ -1041,7 +1032,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    answer: c — 2  
    explanation: CSE has 2 and ICT has 3 rows, while EEE has only 1, so 2 groups remain.
 
-50. **Which SQL clause is evaluated first when a query is executed?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+49. **Which SQL clause is evaluated first when a query is executed?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
    (a) ORDER BY  
    (b) FROM  
    (c) SELECT  
@@ -1050,7 +1041,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    answer: b — FROM  
    explanation: The logical order is FROM → WHERE → GROUP BY → HAVING → SELECT → ORDER BY.
 
-51. **The ______ operator is used to compare a value to a list of literals values that have been specified.** *[nipu bhai mcq 740]*  
+50. **The ______ operator is used to compare a value to a list of literals values that have been specified.** *[nipu bhai mcq 740]*  
    (a) BETWEEN  
    (b) ANY  
    (c) IN  
@@ -1059,7 +1050,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    answer: a — BETWEEN  
    explanation: The IN operator compares a value against an explicit list of literals, as in `WHERE city IN ('Dhaka','Khulna')`. BETWEEN compares against a range, not a list. NOTE: the book keys BETWEEN, which is wrong for this wording — the answer should be IN.
 
-52. **DDL is mainly used to insert, update, and delete individual records.** *[nipu bhai mcq 738]*  
+51. **DDL is mainly used to insert, update, and delete individual records.** *[nipu bhai mcq 738]*  
    Which of the following is correct? [nipu bhai mcq 738]
 
    (a) 1 and 2 only  
@@ -1070,7 +1061,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    answer: b — 1, 2 and 3 only  
    explanation: 1 → True: DDL defines database structures such as tables and schemas. 2 → True: DML performs operations such as SELECT, INSERT, UPDATE, and DELETE. 3 → True: DML can be embedded in host programming languages such as C, Java, etc. 4 → False: Record manipulation is primarily the function of DML, not DDL. 41. \*\*Consider the following DBMS operations:\*\* P: Creating a new relation Q: Inserting a tuple into an existing relation R: Granting permission to a user S: Retrieving tuples from a relation T: Modifying the structure of an existing relation Which of the following correctly classifies these operations? [nipu bhai mcq 738] a) P–DDL, Q–DML, R–DCL, S–DML, T–DDL b) P–DML, Q–DDL, R–DCL, S–DDL, T–DML c) P–DDL, Q–DCL, R–DML, S–DML, T–DDL d) P–DCL, Q–DML, R–DDL, S–DML, T–DDL Ans: a
 
-53. **Count function in SQL returns the number of** *[nipu bhai mcq 739]*  
+52. **Count function in SQL returns the number of** *[nipu bhai mcq 739]*  
    (a) values.  
    (b) distinct values.  
    (c) groups.  
@@ -1079,7 +1070,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    answer: a — values.  
    explanation: COUNT(\*) returns how many values (rows) satisfy the query. It counts distinct values only when you ask for it explicitly with COUNT(DISTINCT column).
 
-54. **SELECT NULL FROM EMPLOYEE;** *[nipu bhai mcq 740]*  
+53. **SELECT NULL FROM EMPLOYEE;** *[nipu bhai mcq 740]*  
    Which of the following statements are syntactically valid SQL expressions? [nipu bhai mcq 740]
 
    (a) 1, 2, 3 and 4 only  
@@ -1858,7 +1849,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    answer: c — 3NF  
    explanation: The table is in 3NF if every non-prime attribute of R is non-transitively dependent (i.e. directly dependent) on every superkey of R. 80. \*\*Consider relation:\*\* STUDENT(Roll, Name, Dept, DeptHead) \*\*Suppose:\*\* Dept → DeptHead What does this functional dependency mean? [nipu bhai mcq 743] a) Roll determines DeptHead b) DeptHead determines Dept c) Dept determines DeptHead d) Name determines Dept Ans: c Dept → DeptHead means for a particular department, there is only one corresponding department head.
 
-## Keys in DBMS (35)
+## Keys in DBMS (34)
 
 1. **In airline reservation system, the entities are date, flight number, place of departure, destination, type of plane and seats available. The primary key is** *[nipu bhai mcq 330]*  
    (a) Flight number  
@@ -2127,18 +2118,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    answer: b — Primary key attributes cannot be NULL  
    explanation: Entity integrity rule ensures that primary key attributes are never NULL, so each tuple is uniquely identifiable.
 
-27. **In a relational database, which of the following represents a foreign key?** *[nipu bhai mcq 373], [nipu bhai mcq clouditorg exam]*  
-   (a) A field that uniquely identifies a record within its own table.  
-   (b) A field that links one table to another by referencing the primary key of the other table.  
-   (c) A field that stores calculated results of expressions.  
-   (d) A field that stores non-key attributes.
-
-   answer: b — A field that links one table to another by referencing the primary key of the other table.  
-   explanation: A foreign key is an attribute (or set of attributes) in one table that refers to the primary key of another table.
-   - It is used to establish and enforce a relationship between two tables.  
-   - It ensures referential integrity, meaning the referenced value must exist in the parent table (or be NULL).
-
-28. **A key that uniquely identifies each row and cannot be NULL is the** *[nipu bhai mcq clouditorg exam]*  
+27. **A key that uniquely identifies each row and cannot be NULL is the** *[nipu bhai mcq clouditorg exam]*  
    (a) primary key  
    (b) foreign key  
    (c) composite attribute  
@@ -2147,7 +2127,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    answer: a — primary key
    explanation: A table has only one primary key.
 
-29. **A foreign key** *[nipu bhai mcq clouditorg exam]*  
+28. **A foreign key** *[nipu bhai mcq clouditorg exam]*  
    (a) must be unique in its own table always  
    (b) is the same as a candidate key  
    (c) cannot be NULL ever  
@@ -2156,7 +2136,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    answer: d — refers to the primary key of another table
    explanation: It creates a link between two tables.
 
-30. **A minimal set of attributes that can uniquely identify a row is a** *[nipu bhai mcq clouditorg exam]*  
+29. **A minimal set of attributes that can uniquely identify a row is a** *[nipu bhai mcq clouditorg exam]*  
    (a) foreign key  
    (b) non-key attribute  
    (c) candidate key  
@@ -2165,7 +2145,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    answer: c — candidate key
    explanation: One candidate key is chosen as the primary key.
 
-31. **Which key uniquely identifies each row of a table and cannot be NULL?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+30. **Which key uniquely identifies each row of a table and cannot be NULL?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) Composite attribute  
    (b) Index only  
    (c) Primary key  
@@ -2174,7 +2154,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    answer: c — Primary key  
    explanation: A primary key must be unique and non-NULL.
 
-32. **R(A,B,C,D) has the FDs AB→C, C→D and D→A. How many candidate keys does R have?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+31. **R(A,B,C,D) has the FDs AB→C, C→D and D→A. How many candidate keys does R have?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
    (a) 3  
    (b) 4  
    (c) 2  
@@ -2183,7 +2163,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    answer: a — 3  
    explanation: The candidate keys are AB, BC and BD (B is on no right-hand side, and each of these determines all attributes).
 
-33. **R(A,B,C) has candidate keys A and BC. How many superkeys does R have?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+32. **R(A,B,C) has candidate keys A and BC. How many superkeys does R have?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
    (a) 6  
    (b) 7  
    (c) 5  
@@ -2192,7 +2172,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    answer: c — 5  
    explanation: Supersets of A: A, AB, AC, ABC (4) plus BC = 5.
 
-34. **A table on the many side of a one to many or many to many relationship must:** *[nipu bhai mcq 744]*  
+33. **A table on the many side of a one to many or many to many relationship must:** *[nipu bhai mcq 744]*  
    (a) Be in Second Normal Form (2NF)  
    (b) Be in Third Normal Form (3NF)  
    (c) Have a single attribute key  
@@ -2201,7 +2181,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    answer: d — Have a composite key  
    explanation: The relation in second normal form is also in first normal form and no partial dependencies on any column in primary key.
 
-35. **In case of entity integrity, the primary key maybe** *[nipu bhai mcq 738]*  
+34. **In case of entity integrity, the primary key maybe** *[nipu bhai mcq 738]*  
    (a) not Null  
    (b) Null  
    (c) both Null  

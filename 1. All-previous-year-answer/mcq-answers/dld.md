@@ -738,7 +738,7 @@
    answer: a — Binary  
    explanation: A computer's circuits have only two states, ON and OFF, which are written as 1 and 0. So computers work in the **binary** number system. Octal and hexadecimal are only short ways for humans to write binary.
 
-70. **What is the Hexadecimal form of (2016)_{10}?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 260 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1052]*  
+70. **What is the Hexadecimal form of (2016)_{10}?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 260 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1052], [nipu bhai mcq 228]*  
    A) 5A0  
    B) 7A0  
    C) 5E0  

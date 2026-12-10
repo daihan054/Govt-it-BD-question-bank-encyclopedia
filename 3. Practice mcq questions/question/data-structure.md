@@ -1,21 +1,21 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 315 questions
+**Table of Contents** — 7 subtopics · 311 questions
 
 MCQ **practice questions** for **Data Structure** — questions and options only. These came from no real exam, so they are kept out of `2. All-previous-year-question/mcq/` and are never counted in the previous-year count reports.
 
-- [Tree & Binary Search Tree (96)](#tree--binary-search-tree-96)
+- [Tree & Binary Search Tree (95)](#tree--binary-search-tree-95)
 - [Stack & Queue (76)](#stack--queue-76)
 - [Graphs & Graph Theory (37)](#graphs--graph-theory-37)
-- [Data Structure Basics (35)](#data-structure-basics-35)
+- [Data Structure Basics (33)](#data-structure-basics-33)
 - [Hashing & Hash Tables (29)](#hashing--hash-tables-29)
-- [Linked List (25)](#linked-list-25)
+- [Linked List (24)](#linked-list-24)
 - [Priority Queue & Heap (17)](#priority-queue--heap-17)
 
 <!-- TOC END -->
 
 ---
 
-## Tree & Binary Search Tree (96)
+## Tree & Binary Search Tree (95)
 
 1. **Which of the following is not an advantage of trees?** *[nipu bhai mcq 111]*  
    (a) Hierarchical structure  
@@ -161,433 +161,427 @@ MCQ **practice questions** for **Data Structure** — questions and options only
    (c) 24  
    (d) 35
 
-24. **In a complete k-ary, every internal node has exactly k children. The number of leaves in such a tree with n internal nodes is** *[nipu bhai mcq 128]*  
-   (a) n k  
-   (b) (n – 1) k + 1  
-   (c) n(k – 1) + 1  
-   (d) n(k – 1)
-
-25. **In a binary tree, the number of internal nodes of degree 1 is 5, and the number of internal nodes of degree 2 is 10. The number of leaf nodes in the binary tree is** *[nipu bhai mcq 128]*  
+24. **In a binary tree, the number of internal nodes of degree 1 is 5, and the number of internal nodes of degree 2 is 10. The number of leaf nodes in the binary tree is** *[nipu bhai mcq 128]*  
    (a) 10  
    (b) 11  
    (c) 12  
    (d) 15
 
-26. **The inorder and preorder traversal of a binary tree are "dbeafcg" and "abdecfg" respectively. The postorder traversal of the binary tree is** *[nipu bhai mcq 128]*  
+25. **The inorder and preorder traversal of a binary tree are "dbeafcg" and "abdecfg" respectively. The postorder traversal of the binary tree is** *[nipu bhai mcq 128]*  
    (a) debfgca  
    (b) edbgfca  
    (c) edbfgca  
    (d) defgbca
 
-27. **How many distinct BSTS can be constructed with 3 distinct keys?** *[nipu bhai mcq 128], [nipu bhai mcq clouditorg exam]*  
+26. **How many distinct BSTS can be constructed with 3 distinct keys?** *[nipu bhai mcq 128], [nipu bhai mcq clouditorg exam]*  
    (a) 4  
    (b) 5  
    (c) 6  
    (d) 9
 
-28. **What is the maximum height of any AVL-tree with 7 nodes? Assume that the height of a tree with a single node is 0** *[nipu bhai mcq 128]*  
+27. **What is the maximum height of any AVL-tree with 7 nodes? Assume that the height of a tree with a single node is 0** *[nipu bhai mcq 128]*  
    (a) 2  
    (b) 3  
    (c) 4  
    (d) 5
 
-29. **The height of a tree with a single node is:** *[nipu bhai mcq 128]*  
+28. **The height of a tree with a single node is:** *[nipu bhai mcq 128]*  
    (a) 0  
    (b) 1  
    (c) -1  
    (d) Infinite
 
-30. **We are given a set of n distinct elements and an unlabeled binary tree with n nodes. In how many ways can we populate the tree with the given. set so that it becomes a binary search tree?** *[nipu bhai mcq 128]*  
+29. **We are given a set of n distinct elements and an unlabeled binary tree with n nodes. In how many ways can we populate the tree with the given. set so that it becomes a binary search tree?** *[nipu bhai mcq 128]*  
    (a) 0  
    (b) 1  
    (c) n!  
    (d) $\frac{{}^{2n}C_{o}}{(n+1)}$
 
-31. **Which of the following is not a type of binary tree?** *[nipu bhai mcq 128]*  
+30. **Which of the following is not a type of binary tree?** *[nipu bhai mcq 128]*  
    (a) Full Binary Tree  
    (b) Complete Binary Tree  
    (c) Skewed Binary Tree  
    (d) Circular Binary Tree
 
-32. **The height of a tree is the length of the longest root-to-leaf path in it. The maximum and minimum number of nodes in a binary tree of height 5 are** *[nipu bhai mcq 129]*  
+31. **The height of a tree is the length of the longest root-to-leaf path in it. The maximum and minimum number of nodes in a binary tree of height 5 are** *[nipu bhai mcq 129]*  
    (a) 63 and 6, respectively  
    (b) 64 and 5, respectively  
    (c) 32 and 6, respectively  
    (d) 31 and 5, respectively
 
-33. **While inserting the elements 71, 65, 84, 69, 67, 83 in an empty Binary Search Tree (BST) in the sequence shown, the element in the lowest level is** *[nipu bhai mcq 129]*  
+32. **While inserting the elements 71, 65, 84, 69, 67, 83 in an empty Binary Search Tree (BST) in the sequence shown, the element in the lowest level is** *[nipu bhai mcq 129]*  
    (a) 65  
    (b) 67  
    (c) 69  
    (d) 83
 
-34. **A complete binary tree of level 5 has how many nodes? (Assume root node at level 0)** *[nipu bhai mcq 129]*  
+33. **A complete binary tree of level 5 has how many nodes? (Assume root node at level 0)** *[nipu bhai mcq 129]*  
    (a) 15  
    (b) 25  
    (c) 63  
    (d) 33
 
-35. **How many child nodes does each node of K-ary Tree contain?** *[nipu bhai mcq 131]*  
+34. **How many child nodes does each node of K-ary Tree contain?** *[nipu bhai mcq 131]*  
    (a) 2  
    (b) 3  
    (c) more than k  
    (d) at most k
 
-36. **What maximum difference in heights between the leafs of a AVL tree is possible?** *[nipu bhai mcq 132]*  
+35. **What maximum difference in heights between the leafs of a AVL tree is possible?** *[nipu bhai mcq 132]*  
    (a) log(n) where n is the number of nodes  
    (b) n where n is the number of nodes  
    (c) 0 or 1  
    (d) atmost 1
 
-37. **Associative arrays can be implemented using ______** *[nipu bhai mcq 132]*  
+36. **Associative arrays can be implemented using ______** *[nipu bhai mcq 132]*  
    (a) B-tree  
    (b) A doubly linked list  
    (c) A single linked list  
    (d) A self-balancing binary search tree
 
-38. **Which one of the following data structures are preferred in database-system implementation?** *[nipu bhai mcq 132]*  
+37. **Which one of the following data structures are preferred in database-system implementation?** *[nipu bhai mcq 132]*  
    (a) AVL tree  
    (b) B tree  
    (c) B+ tree  
    (d) Splay tree
 
-39. **A binary search tree contains the values -1, 2, 3, 4, 5, 6, 7 and 8. The tree is traversed in preorder and the values are printed out. Which of the following sequences is a valid output?** *[nipu bhai mcq 157]*  
+38. **A binary search tree contains the values -1, 2, 3, 4, 5, 6, 7 and 8. The tree is traversed in preorder and the values are printed out. Which of the following sequences is a valid output?** *[nipu bhai mcq 157]*  
    (a) 5 3 1 2 4 7 8 6  
    (b) 5 3 1 2 6 4 8 7  
    (c) 5 3 2 4 1 6 7 8  
    (d) 5 3 1 2 4 7 6 8
 
-40. **A binary search tree is generated by inserting in order the following integers: 50, 15, 62, 5, 20, 58, 91, 3, 8, 37, 60, 24. The number of nodes in the left subtree and right subtree of the root respectively is** *[nipu bhai mcq 164]*  
+39. **A binary search tree is generated by inserting in order the following integers: 50, 15, 62, 5, 20, 58, 91, 3, 8, 37, 60, 24. The number of nodes in the left subtree and right subtree of the root respectively is** *[nipu bhai mcq 164]*  
    (a) (4, 7)  
    (b) (7, 4)  
    (c) (8, 3)  
    (d) (3, 8)
 
-41. **A B-tree of order 4 is built from scratch by 10 successive insertions. What is the maximum number of node splitting operations that may take place?** *[nipu bhai mcq 164]*  
+40. **A B-tree of order 4 is built from scratch by 10 successive insertions. What is the maximum number of node splitting operations that may take place?** *[nipu bhai mcq 164]*  
    (a) 3  
    (b) 4  
    (c) 5  
    (d) 6
 
-42. **A binary tree in which every non-leaf node has non-empty left and right subtrees is called a strictly binary tree. Such a tree with 10 leaf nodes** *[nipu bhai mcq 167]*  
+41. **A binary tree in which every non-leaf node has non-empty left and right subtrees is called a strictly binary tree. Such a tree with 10 leaf nodes** *[nipu bhai mcq 167]*  
    (a) Cannot have more than 19 nodes  
    (b) Has exactly 19 nodes  
    (c) Has exactly 17 nodes  
    (d) Cannot have more than 17 nodes
 
-43. **A complete binary tree with n non-leaf nodes contains** *[nipu bhai mcq 169]*  
+42. **A complete binary tree with n non-leaf nodes contains** *[nipu bhai mcq 169]*  
    (a) log$_2$ n nodes  
    (b) n + 1 nodes  
    (c) 2n + 1 nodes  
    (d) 2n + 1 nodes
 
-44. **If a node has K children in B tree, then the node contains exactly ______keys.** *[nipu bhai mcq 170]*  
+43. **If a node has K children in B tree, then the node contains exactly ______keys.** *[nipu bhai mcq 170]*  
    (a) K$^2$  
    (b) K – 1  
    (c) K+1  
    (d) $\sqrt{K}$
 
-45. **Consider the following tree: If this tree is used for sorting, then a new number8 should be place as the** *[nipu bhai mcq 171]*  
+44. **Consider the following tree: If this tree is used for sorting, then a new number8 should be place as the** *[nipu bhai mcq 171]*  
    (a) Left child of the node labeled 30  
    (b) Right child of the node labeled 5  
    (c) Right child of the node labeled 30  
    (d) Left child of the node labeled 10
 
-46. **The order of a B-tree is defined as the** *[nipu bhai mcq 172]*  
+45. **The order of a B-tree is defined as the** *[nipu bhai mcq 172]*  
    (a) Minimum number of keys in a non root node  
    (b) Maximum number of keys in non root node  
    (c) none of this  
    (d) Maximum number of pointers in any node
 
-47. **The depth of a perfect binary tree with 'n' nodes is (log is to the base two)** *[nipu bhai mcq 172]*  
+46. **The depth of a perfect binary tree with 'n' nodes is (log is to the base two)** *[nipu bhai mcq 172]*  
    (a) log(n+ 1) – 1  
    (b) log(n)  
    (c) log(n – 1)+1  
    (d) log(n) + 1
 
-48. **Preorder is same as** *[nipu bhai mcq 172]*  
+47. **Preorder is same as** *[nipu bhai mcq 172]*  
    (a) Depth-first order  
    (b) Breadth-first order  
    (c) Topological order  
    (d) Linear order
 
-49. **Which of the following traversal techniques lists the nodes of a binary search tree in ascending order?** *[nipu bhai mcq 172]*  
+48. **Which of the following traversal techniques lists the nodes of a binary search tree in ascending order?** *[nipu bhai mcq 172]*  
    (a) Post-order  
    (b) In-order  
    (c) Pre-order  
    (d) None of these
 
-50. **The number of possible binary search trees with 3 nodes is** *[nipu bhai mcq 172]*  
+49. **The number of possible binary search trees with 3 nodes is** *[nipu bhai mcq 172]*  
    (a) 12  
    (b) 13  
    (c) 5  
    (d) 15
 
-51. **A binary tree has n leaf nodes. The maximum numbers of nodes of degree 2 in this tree is** *[nipu bhai mcq 172]*  
+50. **A binary tree has n leaf nodes. The maximum numbers of nodes of degree 2 in this tree is** *[nipu bhai mcq 172]*  
    (a) log$_2$$^n$  
    (b) n – 1  
    (c) n  
    (d) 20
 
-52. **Each non root node in a B-tree of order n contains at least** *[nipu bhai mcq 173]*  
+51. **Each non root node in a B-tree of order n contains at least** *[nipu bhai mcq 173]*  
    (a) $\frac{(n+1)}{2}$ keys  
    (b) $\frac{n(n+1)}{2}$ keys  
    (c) $\frac{(n-1)}{2}$  
    (d) $\frac{n(n-1)}{2}$
 
-53. **A node that has no child is called a** *[nipu bhai mcq clouditorg exam]*  
+52. **A node that has no child is called a** *[nipu bhai mcq clouditorg exam]*  
    (a) leaf  
    (b) root  
    (c) parent  
    (d) sibling
 
-54. **Inorder traversal of a Binary Search Tree gives** *[nipu bhai mcq clouditorg exam]*  
+53. **Inorder traversal of a Binary Search Tree gives** *[nipu bhai mcq clouditorg exam]*  
    (a) descending order  
    (b) random order  
    (c) level order  
    (d) ascending sorted order
 
-55. **In a BST, the left subtree of a node contains** *[nipu bhai mcq clouditorg exam]*  
+54. **In a BST, the left subtree of a node contains** *[nipu bhai mcq clouditorg exam]*  
    (a) values larger than the node  
    (b) only equal values  
    (c) values smaller than the node  
    (d) random values
 
-56. **Worst-case search time in a skewed BST is** *[nipu bhai mcq clouditorg exam]*  
+55. **Worst-case search time in a skewed BST is** *[nipu bhai mcq clouditorg exam]*  
    (a) O(1)  
    (b) O(n)  
    (c) O(log n)  
    (d) O(n log n)
 
-57. **What is the minimum possible height of a binary tree with 31 nodes (height of a single node = 0)?** *[nipu bhai mcq clouditorg exam]*  
+56. **What is the minimum possible height of a binary tree with 31 nodes (height of a single node = 0)?** *[nipu bhai mcq clouditorg exam]*  
    (a) 15  
    (b) 3  
    (c) 5  
    (d) 4
 
-58. **A binary tree has preorder 1 2 4 5 3 6 and inorder 4 2 5 1 6 3. Its postorder traversal is** *[nipu bhai mcq clouditorg exam]*  
+57. **A binary tree has preorder 1 2 4 5 3 6 and inorder 4 2 5 1 6 3. Its postorder traversal is** *[nipu bhai mcq clouditorg exam]*  
    (a) 4 5 2 6 3 1  
    (b) 4 5 2 3 6 1  
    (c) 5 4 2 6 3 1  
    (d) 4 2 5 6 3 1
 
-59. **Keys 8, 3, 10, 1, 6, 14, 4, 7, 13 are inserted into an empty BST. What is the inorder successor of 6?** *[nipu bhai mcq clouditorg exam]*  
+58. **Keys 8, 3, 10, 1, 6, 14, 4, 7, 13 are inserted into an empty BST. What is the inorder successor of 6?** *[nipu bhai mcq clouditorg exam]*  
    (a) 4  
    (b) 10  
    (c) 8  
    (d) 7
 
-60. **For the BST built from 8, 3, 10, 1, 6, 14, 4, 7, 13, what is its height (the maximum number of edges from the root to a leaf)?** *[nipu bhai mcq clouditorg exam]*  
+59. **For the BST built from 8, 3, 10, 1, 6, 14, 4, 7, 13, what is its height (the maximum number of edges from the root to a leaf)?** *[nipu bhai mcq clouditorg exam]*  
    (a) 3  
    (b) 2  
    (c) 5  
    (d) 4
 
-61. **In the BST built from 8, 3, 10, 1, 6, 14, 4, 7, 13, node 3 is deleted and replaced by its inorder successor. The new left child of the root is** *[nipu bhai mcq clouditorg exam]*  
+60. **In the BST built from 8, 3, 10, 1, 6, 14, 4, 7, 13, node 3 is deleted and replaced by its inorder successor. The new left child of the root is** *[nipu bhai mcq clouditorg exam]*  
    (a) 1  
    (b) 6  
    (c) 4  
    (d) 7
 
-62. **Keys 10, 20, 30 are inserted into an empty AVL tree. Which rotation restores balance?** *[nipu bhai mcq clouditorg exam]*  
+61. **Keys 10, 20, 30 are inserted into an empty AVL tree. Which rotation restores balance?** *[nipu bhai mcq clouditorg exam]*  
    (a) Left-right double rotation  
    (b) Right-left double rotation  
    (c) Single left rotation (RR case)  
    (d) Single right rotation
 
-63. **Keys 30, 10, 20 are inserted into an empty AVL tree. Which rotation restores balance?** *[nipu bhai mcq clouditorg exam]*  
+62. **Keys 30, 10, 20 are inserted into an empty AVL tree. Which rotation restores balance?** *[nipu bhai mcq clouditorg exam]*  
    (a) No rotation needed  
    (b) Single right rotation  
    (c) Left-right double rotation  
    (d) Single left rotation
 
-64. **The minimum number of nodes in an AVL tree of height 6 (single node has height 0) is** *[nipu bhai mcq clouditorg exam]*  
+63. **The minimum number of nodes in an AVL tree of height 6 (single node has height 0) is** *[nipu bhai mcq clouditorg exam]*  
    (a) 32  
    (b) 20  
    (c) 33  
    (d) 64
 
-65. **In a B-tree of order 5, the minimum number of keys in a non-root node is** *[nipu bhai mcq clouditorg exam]*  
+64. **In a B-tree of order 5, the minimum number of keys in a non-root node is** *[nipu bhai mcq clouditorg exam]*  
    (a) 1  
    (b) 4  
    (c) 2  
    (d) 3
 
-66. **A recursive inorder traversal of a completely skewed BST with n nodes uses how much call-stack space?** *[nipu bhai mcq clouditorg exam]*  
+65. **A recursive inorder traversal of a completely skewed BST with n nodes uses how much call-stack space?** *[nipu bhai mcq clouditorg exam]*  
    (a) O(log n)  
    (b) O(1)  
    (c) O(n²)  
    (d) O(n)
 
-67. **A binary search tree is generated by inserting in order the integers 45, 20, 60, 10, 30, 55, 80, 5, 15, 25, 35, 70. The number of nodes in the left subtree and right subtree of the root respectively is** *[nipu bhai mcq clouditorg exam]*  
+66. **A binary search tree is generated by inserting in order the integers 45, 20, 60, 10, 30, 55, 80, 5, 15, 25, 35, 70. The number of nodes in the left subtree and right subtree of the root respectively is** *[nipu bhai mcq clouditorg exam]*  
    (a) (6, 5)  
    (b) (7, 4)  
    (c) (8, 3)  
    (d) (4, 7)
 
-68. **The following numbers are inserted into an empty binary search tree in the given order: 15, 4, 6, 9, 12, 30, 22, 40. What is the height of the tree (the maximum distance of a leaf node from the root)?** *[nipu bhai mcq clouditorg exam]*  
+67. **The following numbers are inserted into an empty binary search tree in the given order: 15, 4, 6, 9, 12, 30, 22, 40. What is the height of the tree (the maximum distance of a leaf node from the root)?** *[nipu bhai mcq clouditorg exam]*  
    (a) 4  
    (b) 3  
    (c) 5  
    (d) 6
 
-69. **A complete 4-ary tree is one in which every node has 0 or 4 children. If it has 6 internal nodes, the number of leaves is** *[nipu bhai mcq clouditorg exam]*  
+68. **A complete 4-ary tree is one in which every node has 0 or 4 children. If it has 6 internal nodes, the number of leaves is** *[nipu bhai mcq clouditorg exam]*  
    (a) 19  
    (b) 18  
    (c) 23  
    (d) 24
 
-70. **A binary tree in which every non-leaf node has non-empty left and right subtrees is called a strictly binary tree. Such a tree with 12 leaf nodes has exactly** *[nipu bhai mcq clouditorg exam]*  
+69. **A binary tree in which every non-leaf node has non-empty left and right subtrees is called a strictly binary tree. Such a tree with 12 leaf nodes has exactly** *[nipu bhai mcq clouditorg exam]*  
    (a) 23 nodes  
    (b) 24 nodes  
    (c) 22 nodes  
    (d) 12 nodes
 
-71. **A binary tree T has 15 leaf nodes. The number of nodes of degree 2 in T is** *[nipu bhai mcq clouditorg exam]*  
+70. **A binary tree T has 15 leaf nodes. The number of nodes of degree 2 in T is** *[nipu bhai mcq clouditorg exam]*  
    (a) 15  
    (b) 16  
    (c) 14  
    (d) 7
 
-72. **The number of possible binary search trees with 4 nodes is** *[nipu bhai mcq clouditorg exam]*  
+71. **The number of possible binary search trees with 4 nodes is** *[nipu bhai mcq clouditorg exam]*  
    (a) 24  
    (b) 16  
    (c) 10  
    (d) 14
 
-73. **What is the minimum height of a binary search tree with 16 nodes? (Height is counted in edges, with the root at height 0.)** *[nipu bhai mcq clouditorg exam]*  
+72. **What is the minimum height of a binary search tree with 16 nodes? (Height is counted in edges, with the root at height 0.)** *[nipu bhai mcq clouditorg exam]*  
    (a) 16  
    (b) 4  
    (c) 3  
    (d) None of these
 
-74. **A binary tree is stored in an array with 1-based indexing. Where is the right child of the node at position 10?** *[nipu bhai mcq clouditorg exam]*  
+73. **A binary tree is stored in an array with 1-based indexing. Where is the right child of the node at position 10?** *[nipu bhai mcq clouditorg exam]*  
    (a) 9  
    (b) 21  
    (c) 11  
    (d) 20
 
-75. **Searching a binary search tree takes O(log n) time in the best case. What is the worst case?** *[nipu bhai mcq clouditorg exam]*  
+74. **Searching a binary search tree takes O(log n) time in the best case. What is the worst case?** *[nipu bhai mcq clouditorg exam]*  
    (a) O(1)  
    (b) O(n log n)  
    (c) O(n)  
    (d) O(n²)
 
-76. **A binary tree is stored in an array X with 1-based indexing: the root is at X[1], and for a node at X[i] the left child is at X[2i] and the right child at X[2i + 1]. To be able to store any binary tree with n vertices, the minimum size of X must be** *[nipu bhai mcq clouditorg exam]*  
+75. **A binary tree is stored in an array X with 1-based indexing: the root is at X[1], and for a node at X[i] the left child is at X[2i] and the right child at X[2i + 1]. To be able to store any binary tree with n vertices, the minimum size of X must be** *[nipu bhai mcq clouditorg exam]*  
    (a) log2 n  
    (b) n  
    (c) 2n + 1  
    (d) 2^n - 1
 
-77. **How many different binary trees can be formed with 3 unlabelled nodes?** *[nipu bhai mcq clouditorg exam]*  
+76. **How many different binary trees can be formed with 3 unlabelled nodes?** *[nipu bhai mcq clouditorg exam]*  
    (a) 1  
    (b) 5  
    (c) 4  
    (d) 3
 
-78. **What is the height of a perfectly balanced binary tree with 15 nodes?** *[nipu bhai mcq clouditorg exam]*  
+77. **What is the height of a perfectly balanced binary tree with 15 nodes?** *[nipu bhai mcq clouditorg exam]*  
    (a) 3  
    (b) 4  
    (c) 5  
    (d) 6
 
-79. **What is the total number of NULL pointers in a standard Binary Tree containing N nodes?** *[nipu bhai mcq clouditorg exam]*  
+78. **What is the total number of NULL pointers in a standard Binary Tree containing N nodes?** *[nipu bhai mcq clouditorg exam]*  
    (a) N  
    (b) N - 1  
    (c) N + 1  
    (d) 2N
 
-80. **Which traversal uses a queue internally?** *[nipu bhai mcq clouditorg exam]*  
+79. **Which traversal uses a queue internally?** *[nipu bhai mcq clouditorg exam]*  
    (a) DFS  
    (b) Inorder  
    (c) Level Order  
    (d) Postorder
 
-81. **If the pre-order traversal sequence of a Binary Search Tree is given, what other traversal sequence can be deduced automatically?** *[nipu bhai mcq clouditorg exam]*  
+80. **If the pre-order traversal sequence of a Binary Search Tree is given, what other traversal sequence can be deduced automatically?** *[nipu bhai mcq clouditorg exam]*  
    (a) Post-order  
    (b) In-order  
    (c) Level-order  
    (d) None of the above
 
-82. **Which data structure is commonly used for autocomplete?** *[nipu bhai mcq clouditorg exam]*  
+81. **Which data structure is commonly used for autocomplete?** *[nipu bhai mcq clouditorg exam]*  
    (a) Trie  
    (b) Heap  
    (c) Stack  
    (d) Queue
 
-83. **In an AVL tree, what are the permitted values for the balance factor of any node?** *[nipu bhai mcq clouditorg exam]*  
+82. **In an AVL tree, what are the permitted values for the balance factor of any node?** *[nipu bhai mcq clouditorg exam]*  
    (a) 0, 1  
    (b) -1, 0, 1  
    (c) -2, -1, 0, 1, 2  
    (d) Any integer
 
-84. **Are all Full Binary Trees also Complete Binary Trees?** *[nipu bhai mcq clouditorg exam]*  
+83. **Are all Full Binary Trees also Complete Binary Trees?** *[nipu bhai mcq clouditorg exam]*  
    (a) Yes, always  
    (b) No, a full binary tree is not necessarily complete  
    (c) Only if all leaf nodes are at the same level  
    (d) Only if the tree has an odd number of nodes
 
-85. **Keys 8, 3, 10, 1, 6 are inserted into an empty BST. Its inorder traversal is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+84. **Keys 8, 3, 10, 1, 6 are inserted into an empty BST. Its inorder traversal is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) 10, 8, 6, 3, 1  
    (b) 8, 3, 1, 6, 10  
    (c) 1, 3, 6, 8, 10  
    (d) 1, 6, 3, 10, 8
 
-86. **Keys 12, 5, 18, 2, 9, 15, 20, 1 are inserted into an empty BST. How many nodes are in the left subtree of the root?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+85. **Keys 12, 5, 18, 2, 9, 15, 20, 1 are inserted into an empty BST. How many nodes are in the left subtree of the root?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) 3  
    (b) 7  
    (c) 4  
    (d) 5
 
-87. **A binary tree has root 20, left child 10 and right child 30. Its post-order traversal is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+86. **A binary tree has root 20, left child 10 and right child 30. Its post-order traversal is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) 30, 10, 20  
    (b) 10, 30, 20  
    (c) 20, 10, 30  
    (d) 10, 20, 30
 
-88. **Keys 25, 10, 12, 15, 30, 28, 35 are inserted into an empty BST. What is its height (maximum distance of a leaf from the root)?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+87. **Keys 25, 10, 12, 15, 30, 28, 35 are inserted into an empty BST. What is its height (maximum distance of a leaf from the root)?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) 2  
    (b) 6  
    (c) 3  
    (d) 4
 
-89. **Keys 50, 30, 70, 20, 40, 60, 80, 35 are inserted into an empty BST. Its preorder traversal is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+88. **Keys 50, 30, 70, 20, 40, 60, 80, 35 are inserted into an empty BST. Its preorder traversal is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
    (a) 50, 30, 20, 35, 40, 70, 60, 80  
    (b) 20, 35, 40, 30, 60, 80, 70, 50  
    (c) 50, 30, 20, 40, 35, 70, 60, 80  
    (d) 50, 30, 70, 20, 40, 60, 80, 35
 
-90. **The minimum number of nodes in an AVL tree of height 4 (a single node has height 0) is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+89. **The minimum number of nodes in an AVL tree of height 4 (a single node has height 0) is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
    (a) 7  
    (b) 20  
    (c) 12  
    (d) 16
 
-91. **A strictly binary tree (every node has 0 or 2 children) has 13 leaves. The total number of nodes is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+90. **A strictly binary tree (every node has 0 or 2 children) has 13 leaves. The total number of nodes is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
    (a) 13  
    (b) 25  
    (c) 26  
    (d) 24
 
-92. **The preorder traversal of a BST is 7, 3, 1, 5, 9, 8. Its postorder traversal is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+91. **The preorder traversal of a BST is 7, 3, 1, 5, 9, 8. Its postorder traversal is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
    (a) 1, 5, 3, 9, 8, 7  
    (b) 1, 5, 3, 8, 9, 7  
    (c) 1, 3, 5, 7, 8, 9  
    (d) 5, 1, 3, 8, 9, 7
 
-93. **In a binary tree with n nodes, every node has an odd number of descendants. Every node is considered to be its own descendant. What is the number of nodes in the tree that have exactly one child?** *[nipu bhai mcq 658]*  
+92. **In a binary tree with n nodes, every node has an odd number of descendants. Every node is considered to be its own descendant. What is the number of nodes in the tree that have exactly one child?** *[nipu bhai mcq 658]*  
    (a) 0  
    (b) 1  
    (c) (n – 1)/2  
    (d) n – 1
 
-94. **To represent hierarchical relationships between elements, which data structure is suitable?** *[nipu bhai mcq 731]*  
+93. **To represent hierarchical relationships between elements, which data structure is suitable?** *[nipu bhai mcq 731]*  
    (a) Graph  
    (b) Tree  
    (c) Dequeue  
    (d) Priority
 
-95. **Tree is more suitable for represent hierarchical relationships. Its store data hierarchically in memory.** *[nipu bhai mcq 731]*  
+94. **Tree is more suitable for represent hierarchical relationships. Its store data hierarchically in memory.** *[nipu bhai mcq 731]*  
    Evaluate the following and choose the correct answer.
    a/b+c\*d where a=4, b=2, c=2, d=1. [nipu bhai mcq 731]
 
@@ -596,7 +590,7 @@ MCQ **practice questions** for **Data Structure** — questions and options only
    (c) 5  
    (d) 2
 
-96. **A binary search tree (BST) is constructed by inserting the following sequence of keys one by one into an initially empty BST:** *[nipu bhai mcq 762]*  
+95. **A binary search tree (BST) is constructed by inserting the following sequence of keys one by one into an initially empty BST:** *[nipu bhai mcq 762]*  
    15, 10, 20, 8, 12, 18, 25
    **What is the post-order traversal sequence of the resulting binary search tree?**
    **Options:** [nipu bhai mcq 762]
@@ -1307,7 +1301,7 @@ MCQ **practice questions** for **Data Structure** — questions and options only
    (c) At least three vertices have the same degree  
    (d) All vertices have the same degree
 
-## Data Structure Basics (35)
+## Data Structure Basics (33)
 
 1. **An array of similar data types which themselves are a collection of dissimilar data type are ----** *[nipu bhai mcq 125]*  
    (a) Stack  
@@ -1327,49 +1321,43 @@ MCQ **practice questions** for **Data Structure** — questions and options only
    (c) List  
    (d) Heap
 
-4. **The smallest element of an array's index is called its** *[nipu bhai mcq 126]*  
-   (a) Lower bound  
-   (b) Upper bound  
-   (c) Range  
-   (d) Extraction
-
-5. **Sparse matrices have** *[nipu bhai mcq 132]*  
+4. **Sparse matrices have** *[nipu bhai mcq 132]*  
    (a) Many zero entries  
    (b) Many non-zero entries  
    (c) Higher dimension  
    (d) None of the above
 
-6. **In which of the following cases, linked list implementations of sparse matrices consume the same memory space as the conventional way of storing the entire array? (Assume all data-types need the same amount of storage.)** *[nipu bhai mcq 168]*  
+5. **In which of the following cases, linked list implementations of sparse matrices consume the same memory space as the conventional way of storing the entire array? (Assume all data-types need the same amount of storage.)** *[nipu bhai mcq 168]*  
    (a) 5 x 6 matrix with 9 non-zero entries  
    (b) 5 x 6 matrix with 8 non-zero entries  
    (c) 6 x 5 matrix with 8 non-zero entries  
    (d) 6 x 5 matrix with 9 non-zero entries
 
-7. **How many real links are required to store a sparse matrix of 10 rows, 10 columns, and 15 non-zero entries, (Pick the closest answer)** *[nipu bhai mcq 168]*  
+6. **How many real links are required to store a sparse matrix of 10 rows, 10 columns, and 15 non-zero entries, (Pick the closest answer)** *[nipu bhai mcq 168]*  
    (a) 15  
    (b) 20  
    (c) 50  
    (d) 100
 
-8. **An Abstract Data Type (ADT) is** *[nipu bhai mcq 86]*  
+7. **An Abstract Data Type (ADT) is** *[nipu bhai mcq 86]*  
    (a) Same as an abstract class  
    (b) A data type that cannot be instantiated  
    (c) A data type for which only the operations defined on it can be used, but none else  
    (d) All of the above
 
-9. **What is a data structure?** *[nipu bhai mcq 98]*  
+8. **What is a data structure?** *[nipu bhai mcq 98]*  
    (a) A programming language  
    (b) A collection of algorithms  
    (c) A way to store and organize data  
    (d) A type of computer hardware
 
-10. **Abstract Data Type (ADT) specifies** *[nipu bhai mcq 99]*  
+9. **Abstract Data Type (ADT) specifies** *[nipu bhai mcq 99]*  
    (a) The components, their structural relationship  
    (b) The list of operations that are allowed to be performed  
    (c) Both (a) and (b)  
    (d) None of the above
 
-11. **Let A be a two-dimensional array declared as follows:** *[nipu bhai mcq 99]*  
+10. **Let A be a two-dimensional array declared as follows:** *[nipu bhai mcq 99]*  
    A: array [1... 10] [1.....15] of integer;
    Assuming that each integer takes one memory location. The array is stored in row-major order and the first element of the array is stored at a location 100, what is the address of the element A[i][j]?
 
@@ -1378,22 +1366,13 @@ MCQ **practice questions** for **Data Structure** — questions and options only
    (c) 10i + j + 89  
    (d) 10j + i + 89
 
-12. **In a compact single dimensional array representation for lower triangular matrices (i.e all the elements above the diagonal are zero of size n x n, non-zero elements (i.e. elements o the lower triangle of each row) are stored one after another, starting from the first row, the index o the (i, j)th element of the lower triangular matrix in this new representation is:** *[nipu bhai mcq 100]*  
+11. **In a compact single dimensional array representation for lower triangular matrices (i.e all the elements above the diagonal are zero of size n x n, non-zero elements (i.e. elements o the lower triangle of each row) are stored one after another, starting from the first row, the index o the (i, j)th element of the lower triangular matrix in this new representation is:** *[nipu bhai mcq 100]*  
    (a) i + j  
    (b) i + j - 1  
    (c) (j - 1) + i(i - 1)/2  
    (d) i + j(j - 1)/2
 
-13. **An n \* n array v is defined as follows:** *[nipu bhai mcq 100]*  
-   V[i, j] = i - j for all i, j, 1 ≤ i ≤ n, 1 ≤ j ≤ n
-   The sum of the elements of the array v is
-
-   (a) 0  
-   (b) n - 1  
-   (c) $n^2 - 3n + 2$  
-   (d) $n^2(n + 1)/2$
-
-14. **Suppose you are given an array s[1...n] and a procedure reverse (s, i. j) which reverses the order of elements in between positions i and j (both inclusive). What does the following sequence do, where 1 ≤ k ≤ n:** *[nipu bhai mcq 100]*  
+12. **Suppose you are given an array s[1...n] and a procedure reverse (s, i. j) which reverses the order of elements in between positions i and j (both inclusive). What does the following sequence do, where 1 ≤ k ≤ n:** *[nipu bhai mcq 100]*  
    ```c
    reverse (s, 1, k);
    reverse (s, k + 1, n);
@@ -1405,13 +1384,13 @@ MCQ **practice questions** for **Data Structure** — questions and options only
    (c) Reverses all elements of s  
    (d) None of the above
 
-15. **A program P reads in 500 integers in the range (0, 100) representing the scores of 500 students. If prints the frequency of each score above 50, what would be the best way for P to store the frequencies?** *[nipu bhai mcq 100]*  
+13. **A program P reads in 500 integers in the range (0, 100) representing the scores of 500 students. If prints the frequency of each score above 50, what would be the best way for P to store the frequencies?** *[nipu bhai mcq 100]*  
    (a) An array of 50 numbers  
    (b) An array of 100 numbers  
    (c) An array of 500 numbers  
    (d) A dynamically allocated array of 550 numbers
 
-16. **Let A be a square matrix of size n x n. Consider the following pseudo code. What is the expected output?** *[nipu bhai mcq 101]*  
+14. **Let A be a square matrix of size n x n. Consider the following pseudo code. What is the expected output?** *[nipu bhai mcq 101]*  
    ```c
    C = 100;
    for i = 1 to n do
@@ -1431,115 +1410,115 @@ MCQ **practice questions** for **Data Structure** — questions and options only
    (c) Adding 100 to the upper diagonal elements and subtracting 100 from lower diagonal elements of A  
    (d) None of the above
 
-17. **If an array is declared as int A[-3..5], then total number of elements in the array is:** *[nipu bhai mcq 102]*  
+15. **If an array is declared as int A[-3..5], then total number of elements in the array is:** *[nipu bhai mcq 102]*  
    (a) 7  
    (b) 8  
    (c) 9  
    (d) 10
 
-18. **Record in C is called—** *[nipu bhai mcq 102]*  
+16. **Record in C is called—** *[nipu bhai mcq 102]*  
    (a) structure  
    (b) union  
    (c) array  
    (d) linked list
 
-19. **The array is a ___ data structure and a linked list is a ___ data structure?** *[nipu bhai mcq 102]*  
+17. **The array is a ___ data structure and a linked list is a ___ data structure?** *[nipu bhai mcq 102]*  
    (a) static, static  
    (b) dynamic, static  
    (c) static, dynamic  
    (d) dynamic, dynamic
 
-20. **An integer array a[10] (0-indexed) starts at address 2000 and each int takes 4 bytes. What is the address of a[7]?** *[nipu bhai mcq clouditorg exam]*  
+18. **An integer array a[10] (0-indexed) starts at address 2000 and each int takes 4 bytes. What is the address of a[7]?** *[nipu bhai mcq clouditorg exam]*  
    (a) 2028  
    (b) 2024  
    (c) 2036  
    (d) 2032
 
-21. **int m[5][6] is stored in row-major order starting at address 1000, and each element takes 2 bytes (0-indexed). The address of m[3][4] is** *[nipu bhai mcq clouditorg exam]*  
+19. **int m[5][6] is stored in row-major order starting at address 1000, and each element takes 2 bytes (0-indexed). The address of m[3][4] is** *[nipu bhai mcq clouditorg exam]*  
    (a) 1036  
    (b) 1052  
    (c) 1044  
    (d) 1028
 
-22. **A 100 x 100 sparse matrix has 50 non-zero entries stored in triplet form (row, column, value). How many values are stored (ignoring any header)?** *[nipu bhai mcq clouditorg exam]*  
+20. **A 100 x 100 sparse matrix has 50 non-zero entries stored in triplet form (row, column, value). How many values are stored (ignoring any header)?** *[nipu bhai mcq clouditorg exam]*  
    (a) 150  
    (b) 100  
    (c) 10000  
    (d) 50
 
-23. **char a[50][80]; Assuming byte addressing and that the array starts at address 0, the address of a[20][30] is** *[nipu bhai mcq clouditorg exam]*  
+21. **char a[50][80]; Assuming byte addressing and that the array starts at address 0, the address of a[20][30] is** *[nipu bhai mcq clouditorg exam]*  
    (a) 1030  
    (b) 1630  
    (c) 2030  
    (d) 1600
 
-24. **Let A be a two-dimensional array declared as A: array [1..8][1..12] of integer. Each integer takes one memory location, the array is stored in row-major order and the first element is at location 200. The address of A[i][j] is** *[nipu bhai mcq clouditorg exam]*  
+22. **Let A be a two-dimensional array declared as A: array [1..8][1..12] of integer. Each integer takes one memory location, the array is stored in row-major order and the first element is at location 200. The address of A[i][j] is** *[nipu bhai mcq clouditorg exam]*  
    (a) 8i + j + 191  
    (b) 12i + j + 187  
    (c) 12j + i + 187  
    (d) 8j + i + 191
 
-25. **If an array is declared as int A[-5..4], then the total number of elements in the array is** *[nipu bhai mcq clouditorg exam]*  
+23. **If an array is declared as int A[-5..4], then the total number of elements in the array is** *[nipu bhai mcq clouditorg exam]*  
    (a) 8  
    (b) 10  
    (c) 11  
    (d) 9
 
-26. **Given an array S[1..8] = [1,2,3,4,5,6,7,8] and the sequence reverse(S,1,3); reverse(S,4,8); reverse(S,1,8); what does S contain afterwards?** *[nipu bhai mcq clouditorg exam]*  
+24. **Given an array S[1..8] = [1,2,3,4,5,6,7,8] and the sequence reverse(S,1,3); reverse(S,4,8); reverse(S,1,8); what does S contain afterwards?** *[nipu bhai mcq clouditorg exam]*  
    (a) [8,7,6,5,4,3,2,1]  
    (b) [6,7,8,1,2,3,4,5]  
    (c) [3,2,1,8,7,6,5,4]  
    (d) [4,5,6,7,8,1,2,3]
 
-27. **What is the amortized complexity of push_back in dynamic array/vector?** *[nipu bhai mcq clouditorg exam]*  
+25. **What is the amortized complexity of push_back in dynamic array/vector?** *[nipu bhai mcq clouditorg exam]*  
    (a) O(1)  
    (b) O(log n)  
    (c) O(n)  
    (d) O(n log n)
 
-28. **Which of the following highly uses the concept of an array?** *[nipu bhai mcq clouditorg exam]*  
+26. **Which of the following highly uses the concept of an array?** *[nipu bhai mcq clouditorg exam]*  
    (a) Binary Search tree  
    (b) Caching  
    (c) Spatial locality  
    (d) Scheduling of Processes
 
-29. **What is an array?** *[nipu bhai mcq 720]*  
+27. **What is an array?** *[nipu bhai mcq 720]*  
    (a) An array is a collection of variables that are of the dissimilar data type.  
    (b) An array is a collection of variables that are of the same data type.  
    (c) An array is not a collection of variables that are of the same data type.  
    (d) None of the above.
 
-30. **An array elements are always stored in ________ memory locations.** *[nipu bhai mcq 720]*  
+28. **An array elements are always stored in ________ memory locations.** *[nipu bhai mcq 720]*  
    (a) Sequential  
    (b) Random  
    (c) Sequential and Random  
    (d) None of the above
 
-31. **Which of the following best distinguishes a subarray from a subsequence of a 1-D array?** *[nipu bhai mcq 722]*  
+29. **Which of the following best distinguishes a subarray from a subsequence of a 1-D array?** *[nipu bhai mcq 722]*  
    (a) Subarrays preserve the original order, subsequences need not.  
    (b) Subarrays are contiguous slices, subsequences can skip elements.  
    (c) All subarrays are subsequences, but not all subsequences are subarrays.  
    (d) Both b and c.
 
-32. **Which of the following data structure can’t store the nonhomogeneous data elements?** *[nipu bhai mcq 728]*  
+30. **Which of the following data structure can’t store the nonhomogeneous data elements?** *[nipu bhai mcq 728]*  
    (a) Arrays  
    (b) Stacks  
    (c) Records  
    (d) None of the above
 
-33. **Elements in an array are accessed ______** *[nipu bhai mcq 728]*  
+31. **Elements in an array are accessed ______** *[nipu bhai mcq 728]*  
    (a) randomly  
    (b) sequentially  
    (c) exponentially  
    (d) logarithmically
 
-34. **Which in-place procedure deletes the element at index k from a 1D array of length n (shifting remaining)?** *[nipu bhai mcq 722]*  
+32. **Which in-place procedure deletes the element at index k from a 1D array of length n (shifting remaining)?** *[nipu bhai mcq 722]*  
    (a) Swap A[k] with A[n−1], then reduce length by 1  
    (b) For i from k to n−2, set A[i] = A[i+1]  
    (c) Mark A[k] as null  
    (d) Reverse subarray [k..n−1]
 
-35. **What are the advantages of arrays?** *[nipu bhai mcq 728]*  
+33. **What are the advantages of arrays?** *[nipu bhai mcq 728]*  
    (a) Objects of mixed data types can be stored  
    (b) Elements in an array cannot be sorted  
    (c) Index of first element of an array is 1  
@@ -1748,7 +1727,7 @@ MCQ **practice questions** for **Data Structure** — questions and options only
    (c) 46, 34, 42, 23, 52, 33  
    (d) 42, 46, 33, 23, 34, 52
 
-## Linked List (25)
+## Linked List (24)
 
 1. **In the worst case, the number of comparisons needed to search singly linked list of length n for a given element is** *[nipu bhai mcq 104]*  
    (a) log₂n  
@@ -1777,49 +1756,43 @@ MCQ **practice questions** for **Data Structure** — questions and options only
    (c) The elements in the list are sorted in non-increasing order of data value.  
    (d) Not all elements in the list have the same data value
 
-3. **Let P be a singly linked list. Let Q be the pointer to an intermediate node x in the list. What is the worst-case time complexity of the best-known algorithm to delete the node x from the list?** *[nipu bhai mcq 104]*  
-   (a) O(n)  
-   (b) O(logn)  
-   (c) O(log²n)  
-   (d) O(1)
-
-4. **In a circularly linked list organization, insertion of a record involves the modification of** *[nipu bhai mcq 125]*  
+3. **In a circularly linked list organization, insertion of a record involves the modification of** *[nipu bhai mcq 125]*  
    (a) No pointer  
    (b) 1 pointer  
    (c) 2 pointers  
    (d) 3 pointers
 
-5. **Linked lists is not suitable for implementing** *[nipu bhai mcq 125]*  
+4. **Linked lists is not suitable for implementing** *[nipu bhai mcq 125]*  
    (a) Insertion sort  
    (b) Binary search  
    (c) Radix sort  
    (d) Polynomial manipulation
 
-6. **Which of the following operations is performed more efficiently by double linked list than by linear linked list?** *[nipu bhai mcq 126]*  
+5. **Which of the following operations is performed more efficiently by double linked list than by linear linked list?** *[nipu bhai mcq 126]*  
    (a) Deleting nodes whose location is given.  
    (b) Searching an unsorted list for a given item.  
    (c) Inserting a node after the node with a given location.  
    (d) Traversing the list to process each node.
 
-7. **If we want to find last node of a linked list then the correct coding is** *[nipu bhai mcq 126]*  
+6. **If we want to find last node of a linked list then the correct coding is** *[nipu bhai mcq 126]*  
    (a) if (temp → link!= NULL) temp = temp → link  
    (b) if (temp→ data = Num) temp = temp → link  
    (c) while (temp → link!= NULL) temp = temp → link  
    (d) while (temp → link!= data) temp temp → link
 
-8. **In linked list data is stored in** *[nipu bhai mcq 126]*  
+7. **In linked list data is stored in** *[nipu bhai mcq 126]*  
    (a) Adjacent location  
    (b) Different location in memory  
    (c) Neither (a) nor (b)  
    (d) None of the above
 
-9. **---- is called self referential structure** *[nipu bhai mcq 126]*  
+8. **---- is called self referential structure** *[nipu bhai mcq 126]*  
    (a) Linked list  
    (b) Stack  
    (c) Queue  
    (d) Graph
 
-10. **Correct declaration of linked list is** *[nipu bhai mcq 127]*  
+9. **Correct declaration of linked list is** *[nipu bhai mcq 127]*  
    (a)  
    ```c
    struct node
@@ -1853,19 +1826,19 @@ MCQ **practice questions** for **Data Structure** — questions and options only
    }
    ```
 
-11. **Which of the following is not good for linked list?** *[nipu bhai mcq 127]*  
+10. **Which of the following is not good for linked list?** *[nipu bhai mcq 127]*  
    (a) Sorting  
    (b) Queues  
    (c) Binary reach  
    (d) None of these
 
-12. **If we want to make the above function a last node then we want to have** *[nipu bhai mcq 127]*  
+11. **If we want to make the above function a last node then we want to have** *[nipu bhai mcq 127]*  
    (a) temp → data = NULL  
    (b) temp → link = NULL  
    (c) \*q → link = NULL  
    (d) None of the above
 
-13. **void function (struct node \*\*q, int num)** *[nipu bhai mcq 131]*  
+12. **void function (struct node \*\*q, int num)** *[nipu bhai mcq 131]*  
    ```c
    {
        struct node * temp;
@@ -1883,49 +1856,49 @@ MCQ **practice questions** for **Data Structure** — questions and options only
    (c) Middle  
    (d) None of the above
 
-14. **The concatenation of two lists is to be performed in O(1) time. Which of the following implementations of a list could be used?** *[nipu bhai mcq 101], [nipu bhai mcq 731]*  
+13. **The concatenation of two lists is to be performed in O(1) time. Which of the following implementations of a list could be used?** *[nipu bhai mcq 101], [nipu bhai mcq 731]*  
    (a) Singly linked list  
    (b) Doubly linked list  
    (c) Circular doubly linked list  
    (d) Array implementation of list
 
-15. **The address field of linked list** *[nipu bhai mcq 103]*  
+14. **The address field of linked list** *[nipu bhai mcq 103]*  
    (a) contains address of the next node  
    (b) address of next pointer  
    (c) may contain NULL value  
    (d) Both (a) and (c)
 
-16. **A list can be initialized to the empty list by which operation?** *[nipu bhai mcq 103]*  
+15. **A list can be initialized to the empty list by which operation?** *[nipu bhai mcq 103]*  
    (a) List = 1  
    (b) List = 0  
    (c) List = Null  
    (d) None of these
 
-17. **In a circular linked list organization, insertion of a record involves modification of** *[nipu bhai mcq 103]*  
+16. **In a circular linked list organization, insertion of a record involves modification of** *[nipu bhai mcq 103]*  
    (a) One pointer  
    (b) Two pointers  
    (c) Multiple pointers  
    (d) No pointer
 
-18. **Linked lists are not suitable data structures of which one of the following problems?** *[nipu bhai mcq 103]*  
+17. **Linked lists are not suitable data structures of which one of the following problems?** *[nipu bhai mcq 103]*  
    (a) Insertion sort  
    (b) Binary search  
    (c) Radix sort  
    (d) Polynomial manipulation
 
-19. **What are the time and extra space needed to reverse a singly linked list of n nodes iteratively?** *[nipu bhai mcq clouditorg exam]*  
+18. **What are the time and extra space needed to reverse a singly linked list of n nodes iteratively?** *[nipu bhai mcq clouditorg exam]*  
    (a) O(log n) time, O(1) space  
    (b) O(n) time, O(1) space  
    (c) O(n) time, O(n) space  
    (d) O(n²) time, O(1) space
 
-20. **Which technique detects a cycle in a linked list using O(1) extra space?** *[nipu bhai mcq clouditorg exam]*  
+19. **Which technique detects a cycle in a linked list using O(1) extra space?** *[nipu bhai mcq clouditorg exam]*  
    (a) Huffman coding  
    (b) Dijkstra's algorithm  
    (c) Floyd's tortoise and hare  
    (d) Kadane's algorithm
 
-21. **Where does this function insert the new node in a linked list?** *[nipu bhai mcq clouditorg exam]*  
+20. **Where does this function insert the new node in a linked list?** *[nipu bhai mcq clouditorg exam]*  
    ```c
    void insert(struct node **q, int num) {
      struct node *temp;
@@ -1940,25 +1913,25 @@ MCQ **practice questions** for **Data Structure** — questions and options only
    (c) In the middle  
    (d) None of these
 
-22. **What is the time complexity of deleting a specific node from a Doubly Linked List, given a pointer directly to that node?** *[nipu bhai mcq clouditorg exam]*  
+21. **What is the time complexity of deleting a specific node from a Doubly Linked List, given a pointer directly to that node?** *[nipu bhai mcq clouditorg exam]*  
    (a) O(1)  
    (b) O(n)  
    (c) O(log n)  
    (d) O(n log n)
 
-23. **Linked lists are not suitable to for the implementation of?** *[nipu bhai mcq 731]*  
+22. **Linked lists are not suitable to for the implementation of?** *[nipu bhai mcq 731]*  
    (a) Insertion sort  
    (b) Radix sort  
    (c) Polynomial manipulation  
    (d) Binary search
 
-24. **Linked list is considered as an example of ___________ type of memory allocation.** *[nipu bhai mcq 731]*  
+23. **Linked list is considered as an example of ___________ type of memory allocation.** *[nipu bhai mcq 731]*  
    (a) Dynamic  
    (b) Static  
    (c) Compile time  
    (d) Heap
 
-25. **What differentiates a circular linked list from a normal linked list?** *[nipu bhai mcq 731]*  
+24. **What differentiates a circular linked list from a normal linked list?** *[nipu bhai mcq 731]*  
    (a) You cannot have the ‘next’ pointer point to null in a circular linked list  
    (b) It is faster to traverse the circular linked list  
    (c) You may or may not have the ‘next’ pointer point to null in a circular linked list  

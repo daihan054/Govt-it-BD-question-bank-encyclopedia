@@ -1,5 +1,5 @@
 <!-- TOC START -->
-**Table of Contents** — 14 subtopics · 133 questions
+**Table of Contents** — 14 subtopics · 132 questions
 
 MCQ **practice questions** for **Math** — with answers and explanations. These came from no real exam, so they are kept out of `2. All-previous-year-question/mcq/` and are never counted in the previous-year count reports.
 
@@ -9,7 +9,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
 - [Permutation, Combination & Probability (11)](#permutation-combination--probability-11)
 - [Basic Arithmetic (9)](#basic-arithmetic-9)
 - [Analytical Reasoning (7)](#analytical-reasoning-7)
-- [Algebra (6)](#algebra-6)
+- [Algebra (5)](#algebra-5)
 - [Geometry (4)](#geometry-4)
 - [Percentage, Profit & Loss (3)](#percentage-profit--loss-3)
 - [Ratio & Proportion (2)](#ratio--proportion-2)
@@ -1096,7 +1096,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    answer: c — N  
    explanation: Each letter moves 3 places forward: K → N.
 
-## Algebra (6)
+## Algebra (5)
 
 1. **The Newton-Raphson iteration formula is:** *[nipu bhai mcq clouditorg exam]*  
    (a) x1 = x0 + f(x0)/f'(x0)  
@@ -1125,16 +1125,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    answer: c — Even
    explanation: Simpson's 1/3 rule fits parabolas over pairs of intervals.
 
-4. **What is the value of x if 2^(x+3) = 32?** *[nipu bhai mcq clouditorg exam]*  
-   (a) 2  
-   (b) 3  
-   (c) 4  
-   (d) 5
-
-   answer: a — 2
-   explanation: 2^(x+3) = 2^5. Therefore, x + 3 = 5, which means x = 2.
-
-5. **If x + y = 12 and x - y = 2, what is the value of xy?** *[nipu bhai mcq clouditorg exam]*  
+4. **If x + y = 12 and x - y = 2, what is the value of xy?** *[nipu bhai mcq clouditorg exam]*  
    (a) 35  
    (b) 30  
    (c) 25  
@@ -1143,7 +1134,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    answer: a — 35
    explanation: Adding equations: 2x = 14, so x = 7. Then y = 5. xy = 7 \* 5 = 35.
 
-6. **The set (1, 2, 3, 5, 7, 8, 9) under multiplication modulo 10 is not a group. Given below are four possible reasons. Which one of them is false?** *[nipu bhai mcq 657]*  
+5. **The set (1, 2, 3, 5, 7, 8, 9) under multiplication modulo 10 is not a group. Given below are four possible reasons. Which one of them is false?** *[nipu bhai mcq 657]*  
    (a) It is not closed  
    (b) 2 does not have an inverse  
    (c) 3 does not have an inverse  

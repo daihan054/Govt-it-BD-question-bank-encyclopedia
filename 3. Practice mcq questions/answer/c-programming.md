@@ -1,12 +1,12 @@
 <!-- TOC START -->
-**Table of Contents** — 9 subtopics · 299 questions
+**Table of Contents** — 9 subtopics · 296 questions
 
 MCQ **practice questions** for **C Programming** — with answers and explanations. These came from no real exam, so they are kept out of `2. All-previous-year-question/mcq/` and are never counted in the previous-year count reports.
 
-- [Output Tracing (55)](#output-tracing-55)
+- [Output Tracing (54)](#output-tracing-54)
 - [Arrays & Functions (50)](#arrays--functions-50)
-- [Operators & Expressions (43)](#operators--expressions-43)
-- [Data Types & Variables (43)](#data-types--variables-43)
+- [Operators & Expressions (42)](#operators--expressions-42)
+- [Data Types & Variables (42)](#data-types--variables-42)
 - [Programming Concepts (36)](#programming-concepts-36)
 - [Pointers & Memory Allocation (33)](#pointers--memory-allocation-33)
 - [Control Statements & Loops (22)](#control-statements--loops-22)
@@ -17,7 +17,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
 ---
 
-## Output Tracing (55)
+## Output Tracing (54)
 
 1. **The following program:** *[nipu bhai mcq 34]*  
    ```c
@@ -595,18 +595,6 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
 37. **What is the output?** *[nipu bhai mcq clouditorg exam]*  
    ```c
-   int i; if (printf("0")) i = 5; else i = 3; printf("%d", i);
-   ```
-   (a) 5  
-   (b) 05  
-   (c) 3  
-   (d) 03
-
-   answer: b — 05
-   explanation: printf("0") prints 0 and returns 1 (true), so i = 5 and the output is 05.
-
-38. **What is the output?** *[nipu bhai mcq clouditorg exam]*  
-   ```c
    int i = 2;
    printf("%d %d", ++i, ++i);
    ```
@@ -618,7 +606,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: c — Output may vary from compiler to compiler
    explanation: i is modified twice with no sequence point between the function arguments. This is undefined behavior, and the order in which arguments are evaluated is unspecified, so different compilers print different results.
 
-39. **What does this print?** *[nipu bhai mcq clouditorg exam]*  
+38. **What does this print?** *[nipu bhai mcq clouditorg exam]*  
    ```c
    int i = 1234;
    printf("%d %2d %4d", i, i, i);
@@ -631,7 +619,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: a — 1234 1234 1234
    explanation: A field width in printf is a minimum. A number wider than the width is printed in full and never truncated, so all three print 1234.
 
-40. **What is printed?** *[nipu bhai mcq clouditorg exam]*  
+39. **What is printed?** *[nipu bhai mcq clouditorg exam]*  
    ```c
    #define int char
    ...
@@ -646,7 +634,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: a — 1
    explanation: The preprocessor replaces int with char before compilation, so i is a char, and sizeof(char) is always 1.
 
-41. **What is the result?** *[nipu bhai mcq clouditorg exam]*  
+40. **What is the result?** *[nipu bhai mcq clouditorg exam]*  
    ```c
    #define F(g, h) g##h
    int main() {
@@ -662,7 +650,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: d — Compiler error
    explanation: ## pastes tokens together, so F(var, 10) becomes the identifier var10. var10 is not declared, so compilation fails.
 
-42. **What is the output of: int a=5; printf('%d', a++);** *[nipu bhai mcq clouditorg exam]*  
+41. **What is the output of: int a=5; printf('%d', a++);** *[nipu bhai mcq clouditorg exam]*  
    (a) 5  
    (b) 6  
    (c) 0  
@@ -671,7 +659,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: a — 5
    explanation: Post-increment uses current value (5) then increments.
 
-43. **Output of code with i=5; a=i++; printf("%d", a);** *[nipu bhai mcq clouditorg exam]*  
+42. **Output of code with i=5; a=i++; printf("%d", a);** *[nipu bhai mcq clouditorg exam]*  
    (a) 6  
    (b) 5  
    (c) 0  
@@ -680,7 +668,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: b — 5
    explanation: Post-increment assigns old value first, so a becomes
 
-44. **What is the output of the following C code?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+43. **What is the output of the following C code?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    ```c
    int i; if (printf("4")) i = 6; else i = 1; printf("%d", i);
    ```
@@ -692,7 +680,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: c — 46  
    explanation: printf("4") prints 4 and returns 1 (true), so i = 6 and the output is 46.
 
-45. **What is the output of: char \*s = "Computer"; printf("%d", strlen(s));** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+44. **What is the output of: char \*s = "Computer"; printf("%d", strlen(s));** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) 9  
    (b) 7  
    (c) Undefined  
@@ -701,7 +689,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: d — 8  
    explanation: strlen counts the characters of "Computer" (8), without the null terminator.
 
-46. **What is the output of the following C code?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+45. **What is the output of the following C code?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
    ```c
    int i; if (printf("ab") > 1) i = 7; else i = 2; printf("%d", i);
    ```
@@ -713,7 +701,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: c — ab7  
    explanation: printf("ab") prints ab and returns 2. Since 2 > 1 is true, i = 7, so the output is ab7.
 
-47. **The statement printf(“%c”, 100); will print?** *[nipu bhai mcq 719]*  
+46. **The statement printf(“%c”, 100); will print?** *[nipu bhai mcq 719]*  
    (a) prints 100  
    (b) print garbage  
    (c) prints ASCII equivalent of 100  
@@ -722,7 +710,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: c — prints ASCII equivalent of 100  
    explanation: `%c` tells printf to treat the value as a character code, so 100 is printed as the character whose ASCII code is 100 — the letter d. The number itself is not printed.
 
-48. **What will be the output of the following statements ?** *[nipu bhai mcq 720]*  
+47. **What will be the output of the following statements ?** *[nipu bhai mcq 720]*  
    ```c
    int a = 5, b = 2, c = 10, i = a>b
    void main()
@@ -737,7 +725,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: c — infinite number of times  
    explanation: `main()` calls itself at the end of its own body, and there is no condition to stop it, so the recursion never ends and “hello” is printed again and again — an infinite number of times — until the stack overflows.
 
-49. **What will be the output of the following program ?** *[nipu bhai mcq 721]*  
+48. **What will be the output of the following program ?** *[nipu bhai mcq 721]*  
    ```c
    #include
    void main()
@@ -755,7 +743,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: a — 9  
    explanation: `>>` has lower precedence than `/` and `-`, so `a >> a / b - 2` means `a >> ((a / b) - 2)`. With a = 36 and b = 9 that is 36 >> (4 − 2) = 36 >> 2 = 9, since shifting right by 2 divides by 4.
 
-50. **Find the output of the following program. void main() { int i=01289; printf("%d", i); }** *[nipu bhai mcq 720]*  
+49. **Find the output of the following program. void main() { int i=01289; printf("%d", i); }** *[nipu bhai mcq 720]*  
    (a) 0289  
    (b) Syntax error  
    (c) 713  
@@ -764,7 +752,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: b — Syntax error  
    explanation: The prefix 0 in an integer value indicates octal value. In octal value use of 8 and 9 is not allowed and hence the error.
 
-51. **What is the output?** *[nipu bhai mcq 724]*  
+50. **What is the output?** *[nipu bhai mcq 724]*  
    ```c
    void main()
    {
@@ -785,7 +773,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: d — Nothing is printed  
    explanation: main() ```c main() { struct { int i; }xyz; (\*xyz)->i=10; printf(“%d”,xyz.i); } ```
 
-52. **What is the output of this program?** *[nipu bhai mcq 725]*  
+51. **What is the output of this program?** *[nipu bhai mcq 725]*  
    (a) program will not compile  
    (b) 10  
    (c) god only knows  
@@ -794,7 +782,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: b — 10  
    explanation: The keyed answer is (b) 10. NOTE: the book printed this question without the program listing it refers to, so as printed the question cannot be worked out — the code must be restored before this question is used.
 
-53. **What will be the output of the following program ?** *[nipu bhai mcq 721]*  
+52. **What will be the output of the following program ?** *[nipu bhai mcq 721]*  
    ```c
    #include
    void main()
@@ -818,7 +806,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: a — error  
    explanation: `continue` may only be used inside a loop. Here it appears inside a switch with no surrounding loop, so the program does not compile — the answer is an error. (Inside a switch you end a case with `break`, not `continue`.)
 
-54. **What is the output of the following code?** *[nipu bhai mcq 724]*  
+53. **What is the output of the following code?** *[nipu bhai mcq 724]*  
    ```c
    #include <stdio.h>
    int main() {
@@ -840,7 +828,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: b — 1 6 21 6 2  
    explanation: Here, int (\\*p)[3] = a; means p is a pointer to an array of 3 integers. So, p points to the first row of the 2D array. The array is: a[0][0] = 1, a[0][1] = 2, a[0][2] = 3 a[1][0] = 4, a[1][1] = 5, a[1][2] = 6 Now, \\*\\*p means first row, first element. So, \\*\\*p = a[0][0] = 1 Next, ((p + 1) + 2) Here, p + 1 moves to the second row. So, \\*(p + 1) represents row 1. Then, \\*(p + 1) + 2\\* points to a[1][2] So, ((p + 1) + 2) = a[1][2] = 6 Next, \\*(\\*p + 1) Here, \\*p represents the first row. So, \\*p + 1 points to a[0][1] Therefore, \\*(\\*p + 1) = a[0][1] = 2 \*\*Output : 1 6 2\*\*
 
-55. **What is the output of the following code?** *[nipu bhai mcq 722]*  
+54. **What is the output of the following code?** *[nipu bhai mcq 722]*  
    ```c
    #include <stdio.h>
    int main() {
@@ -1411,7 +1399,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: a — int num[6] = { 2, 4, 12, 5, 45, 5 } ;  
    explanation: `int num[6] = { 2, 4, 12, 5, 45, 5 };` is the valid form: square brackets give the size and a brace-enclosed list gives the initial values. Braces or round brackets in place of `[ ]` are not legal C.
 
-## Operators & Expressions (43)
+## Operators & Expressions (42)
 
 1. **a << 1 is equivalent to** *[nipu bhai mcq 34]*  
    (a) Multiplying a by 2  
@@ -1463,23 +1451,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: a — Exchanges (a) and (b)
    explanation: a = a + b; b = (a + b) − b = old a; a = (a + b) − old a = old b, so the values are swapped.
 
-5. **Let x be an integer which can take a value of 0 or 1.** *[nipu bhai mcq 63]*  
-   The statement
-   ```c
-   if (x == 0) x = 1;
-   else x = 0;
-   ```
-   is equivalent to which one of the following?
-
-   (a) x = 1 + x;  
-   (b) x = 1-x;  
-   (c) x = x -1;  
-   (d) x = 1% x;
-
-   answer: b — x = 1-x;
-   explanation: 1 − x gives 1 when x = 0 and 0 when x = 1.
-
-6. **The order in which actual arguments are evaluated in a function call** *[nipu bhai mcq 66]*  
+5. **The order in which actual arguments are evaluated in a function call** *[nipu bhai mcq 66]*  
    (a) Is from the left  
    (b) Is from the right.  
    (c) Is compiler-dependent  
@@ -1488,7 +1460,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: c — Is compiler-dependent
    explanation: C does not fix the order in which function arguments are evaluated; it depends on the compiler.
 
-7. **What will be the value of the following assignment expression?** *[nipu bhai mcq 76]*  
+6. **What will be the value of the following assignment expression?** *[nipu bhai mcq 76]*  
    ```c
    (x = foo())!= 1 considering foo() returns 2
    ```
@@ -1501,7 +1473,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: c — 1
    explanation: x becomes 2, but the whole expression is 2 != 1, which is true and has the value 1.
 
-8. **Which combination of the integer variables x, y and z makes the variable a get the value 4 in the following expression?** *[nipu bhai mcq 76]*  
+7. **Which combination of the integer variables x, y and z makes the variable a get the value 4 in the following expression?** *[nipu bhai mcq 76]*  
    ```c
    a = (x > y)? ((x > z)? x : z): ((y > z)? y : z)
    ```
@@ -1514,7 +1486,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: a — x = 3, y = 4, z = 2
    explanation: The expression gives the largest of x, y and z; only (a) has 4 as the largest.
 
-9. **The minimum number of temporary variables needed to swap the contents of two variables is** *[nipu bhai mcq 79]*  
+8. **The minimum number of temporary variables needed to swap the contents of two variables is** *[nipu bhai mcq 79]*  
    (a) 1  
    (b) 2  
    (c) 3  
@@ -1523,7 +1495,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: d — 0
    explanation: Two variables can be swapped without a temporary using arithmetic (a = a + b; b = a − b; a = a − b) or XOR.
 
-10. **The purpose of the following program fragment** *[nipu bhai mcq 79]*  
+9. **The purpose of the following program fragment** *[nipu bhai mcq 79]*  
    ```c
    b = s + b;
    s = b - s
@@ -1539,7 +1511,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: c — Exchange (swap) the contents of s and b
    explanation: b = s + b; s = b − s gives old b; b = b − s gives old s, so the values are swapped.
 
-11. **Let a, b be two positive integers. Which of the following options correctly relates / and %?** *[nipu bhai mcq 81]*  
+10. **Let a, b be two positive integers. Which of the following options correctly relates / and %?** *[nipu bhai mcq 81]*  
    (a) b= (a/b) b + a%b  
    (b) a = (a/b) b + a%b  
    (c) b= (8%) b + a/b  
@@ -1548,7 +1520,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: b — a = (a/b) b + a%b
    explanation: Integer division and remainder satisfy a = (a / b) × b + a % b.
 
-12. **If y is of integer type then the expressions:** *[nipu bhai mcq 81]*  
+11. **If y is of integer type then the expressions:** *[nipu bhai mcq 81]*  
    $3 \times (y - 8)/9$ and $(y - 8)/9 \times 3$.
 
    (a) Must yield the same value  
@@ -1559,7 +1531,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: c — May or may not yield the same value
    explanation: Integer division truncates, so 3(y − 8)/9 and ((y − 8)/9) × 3 can differ (for y = 11: 1 vs 0) but are equal when y − 8 is a multiple of 9.
 
-13. **The following code fragment:** *[nipu bhai mcq 81]*  
+12. **The following code fragment:** *[nipu bhai mcq 81]*  
    ```c
    int x, y = 2, z, a;
    x = (y* = 2) + (z = a = y);
@@ -1574,7 +1546,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: c — Prints 6 or 8 depending on the compiler implementation
    explanation: y is changed by y *= 2 and also read in z = a = y without a sequence point, so the result depends on evaluation order (undefined behaviour).
 
-14. **The expression 5-2-3 5-2 will evaluate to 18, if** *[nipu bhai mcq 81]*  
+13. **The expression 5-2-3 5-2 will evaluate to 18, if** *[nipu bhai mcq 81]*  
    (a) - is left associative and \* has precedence over -  
    (b) - is right associative and \* has precedence over -  
    (c) - is right associative and - has precedence over\*  
@@ -1583,7 +1555,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: c — - is right associative and - has precedence over*
    explanation: If − binds tighter and groups from the right: (5 − (2 − 3)) × (5 − 2) = 6 × 3 = 18.
 
-15. **Choose the correct statements:** *[nipu bhai mcq 81]*  
+14. **Choose the correct statements:** *[nipu bhai mcq 81]*  
    (a) O represents a false condition.  
    (b) Non-zero value represents a false condition.  
    (c) 1 represents a false condition.  
@@ -1592,7 +1564,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: a — O represents a false condition.
    explanation: In C, 0 means false and any non-zero value means true.
 
-16. **In C, the operator used to get the address of a variable is** *[nipu bhai mcq clouditorg exam]*  
+15. **In C, the operator used to get the address of a variable is** *[nipu bhai mcq clouditorg exam]*  
    (a) \*  
    (b) %  
    (c) &  
@@ -1601,7 +1573,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: c — &
    explanation: &x gives the address of x. \*p gives the value at the address.
 
-17. **The statement printf("%d", 7 ? 0 ? 4 : 9 : 6); prints** *[nipu bhai mcq clouditorg exam]*  
+16. **The statement printf("%d", 7 ? 0 ? 4 : 9 : 6); prints** *[nipu bhai mcq clouditorg exam]*  
    (a) 9  
    (b) 7  
    (c) 0  
@@ -1610,7 +1582,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: a — 9
    explanation: It is evaluated as 7 ? (0 ? 4 : 9) : 6. 7 is non-zero, so (0 ? 4 : 9) is chosen, and since 0 is false the result is 9.
 
-18. **What will be the output of the following C code?** *[nipu bhai mcq clouditorg exam]*  
+17. **What will be the output of the following C code?** *[nipu bhai mcq clouditorg exam]*  
    ```c
    int x = 30, y = 20, z = 0; printf("%d", x>y>z);
    ```
@@ -1622,7 +1594,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: b — 1
    explanation: x > y is true (1); then 1 > 0 is true again, so the output is 1.
 
-19. **What does this fragment print?** *[nipu bhai mcq clouditorg exam]*  
+18. **What does this fragment print?** *[nipu bhai mcq clouditorg exam]*  
    ```c
    int k = -7;
    printf("%d", 0 < !k);
@@ -1635,7 +1607,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: d — 0
    explanation: k is non-zero, so !k is 0. Then 0 \< 0 is false, which C represents as 0.
 
-20. **What is the output?** *[nipu bhai mcq clouditorg exam]*  
+19. **What is the output?** *[nipu bhai mcq clouditorg exam]*  
    ```c
    int i = -1, j = -1, k = 0, l = 2, m;
    m = (i++ && j++ && k++) || l++;
@@ -1649,7 +1621,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: a — 0 0 1 3 1
    explanation: i++ yields -1 (true) and j++ yields -1 (true), so k++ is evaluated. It yields 0 (false), so the && chain is false; i, j and k become 0, 0 and 1. Because the left side of || is false, l++ is evaluated: it yields 2 (true), l becomes 3 and m = 1.
 
-21. **In what order are the functions called?** *[nipu bhai mcq clouditorg exam]*  
+20. **In what order are the functions called?** *[nipu bhai mcq clouditorg exam]*  
    ```c
    a = (f1(23, 14) * f2(12/4)) + f3();
    ```
@@ -1661,7 +1633,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: c — The order may vary from compiler to compiler
    explanation: Precedence and associativity decide how the results are combined, not the order in which operands are evaluated. C leaves that order unspecified, so it depends on the compiler.
 
-22. **If a = 9, b = 5 and c = 3, the expression (a - a / b \* b % c) > a % b % c evaluates to** *[nipu bhai mcq clouditorg exam]*  
+21. **If a = 9, b = 5 and c = 3, the expression (a - a / b \* b % c) > a % b % c evaluates to** *[nipu bhai mcq clouditorg exam]*  
    (a) true  
    (b) false  
    (c) invalid  
@@ -1670,7 +1642,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: a — true
    explanation: a / b \* b % c = ((9/5)\*5) % 3 = 5 % 3 = 2, so the left side is 9 - 2 = 7. The right side is (9 % 5) % 3 = 4 % 3 = 1. 7 > 1 is true.
 
-23. **What is printed?** *[nipu bhai mcq clouditorg exam]*  
+22. **What is printed?** *[nipu bhai mcq clouditorg exam]*  
    ```c
    int a = 4, b = 2;
    printf("%d", a+++b);
@@ -1683,7 +1655,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: b — 6
    explanation: The compiler reads the longest possible token first, so a+++b is parsed as (a++) + b = 4 + 2 = 6. a becomes 5 afterwards.
 
-24. **What is the output?** *[nipu bhai mcq clouditorg exam]*  
+23. **What is the output?** *[nipu bhai mcq clouditorg exam]*  
    ```c
    int i = -3, j = 2, k = 0, m;
    m = ++i && j || ++k;
@@ -1697,7 +1669,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: a — -2 2 0 1
    explanation: && binds tighter than ||, so this is (++i && j) || ++k. ++i is -2 (true) and j is 2 (true), so the left side is true and || short-circuits: ++k never runs. m = 1.
 
-25. **What is the result?** *[nipu bhai mcq clouditorg exam]*  
+24. **What is the result?** *[nipu bhai mcq clouditorg exam]*  
    ```c
    int i = 5;
    printf("%d", i+++++i);
@@ -1710,7 +1682,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: d — Compiler error
    explanation: The compiler reads the longest tokens first, giving i ++ ++ + i. The second ++ is applied to the result of i++, which is not an lvalue, so compilation fails (lvalue required).
 
-26. **What does the 'sizeof' operator return?** *[nipu bhai mcq clouditorg exam]*  
+25. **What does the 'sizeof' operator return?** *[nipu bhai mcq clouditorg exam]*  
    (a) Size of variable in bits  
    (b) Size of variable in bytes  
    (c) Size of variable in words  
@@ -1719,7 +1691,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: b — Size of variable in bytes
    explanation: sizeof returns size in bytes (of the object or type).
 
-27. **What is the result of 5 & 3 in C?** *[nipu bhai mcq clouditorg exam]*  
+26. **What is the result of 5 & 3 in C?** *[nipu bhai mcq clouditorg exam]*  
    (a) 8  
    (b) 1  
    (c) 7  
@@ -1728,7 +1700,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: b — 1
    explanation: Bitwise AND: 101 & 011 = 001 (1).
 
-28. **Which operator has the highest precedence?** *[nipu bhai mcq clouditorg exam]*  
+27. **Which operator has the highest precedence?** *[nipu bhai mcq clouditorg exam]*  
    (a) ||  
    (b) &&  
    (c) ==  
@@ -1737,7 +1709,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: d — ()
    explanation: Parentheses (function call or grouping) have highest precedence.
 
-29. **What is the result of printf('%d', 5 > 3 ? 1 : 0);** *[nipu bhai mcq clouditorg exam]*  
+28. **What is the result of printf('%d', 5 > 3 ? 1 : 0);** *[nipu bhai mcq clouditorg exam]*  
    (a) 0  
    (b) 1  
    (c) 5  
@@ -1746,7 +1718,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: b — 1
    explanation: 5>3 is true, so ternary returns 1.
 
-30. **What is the output: int x=5; int y= x---2; printf('%d', y);** *[nipu bhai mcq clouditorg exam]*  
+29. **What is the output: int x=5; int y= x---2; printf('%d', y);** *[nipu bhai mcq clouditorg exam]*  
    (a) 3  
    (b) 4  
    (c) 5  
@@ -1755,7 +1727,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: a — 3
    explanation: x---2 is parsed as (x--) - 2 → (5) - 2 = 3, then x becomes 4.
 
-31. **Which of these is a logical operator?** *[nipu bhai mcq clouditorg exam]*  
+30. **Which of these is a logical operator?** *[nipu bhai mcq clouditorg exam]*  
    (a) &  
    (b) &&  
    (c) |  
@@ -1764,7 +1736,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: b — &&
    explanation: && is logical AND; & is bitwise AND.
 
-32. **Output of code with a=b=c=10; then a=b=c=50; printf("%d", a);** *[nipu bhai mcq clouditorg exam]*  
+31. **Output of code with a=b=c=10; then a=b=c=50; printf("%d", a);** *[nipu bhai mcq clouditorg exam]*  
    (a) 10  
    (b) 0  
    (c) 50  
@@ -1773,7 +1745,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: c — 50
    explanation: Chained assignment sets all three variables to
 
-33. **Which operator is used to perform a bitwise AND operation in C?** *[nipu bhai mcq clouditorg exam]*  
+32. **Which operator is used to perform a bitwise AND operation in C?** *[nipu bhai mcq clouditorg exam]*  
    (a) &  
    (b) &&  
    (c) |  
@@ -1782,7 +1754,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: a — &
    explanation: Single ampersand performs bitwise AND.
 
-34. **What does the sizeof operator do in C?** *[nipu bhai mcq clouditorg exam]*  
+33. **What does the sizeof operator do in C?** *[nipu bhai mcq clouditorg exam]*  
    (a) Returns the size of an array  
    (b) Returns the size of a variable type in bytes  
    (c) Returns the total size of all variables  
@@ -1791,7 +1763,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: b — Returns the size of a variable type in bytes
    explanation: sizeof returns memory size in bytes of the operand/type.
 
-35. **The statement printf("%d", 4 ? 0 ? 3 : 8 : 5); prints** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+34. **The statement printf("%d", 4 ? 0 ? 3 : 8 : 5); prints** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) 8  
    (b) 3  
    (c) 5  
@@ -1800,7 +1772,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: a — 8  
    explanation: It is evaluated as 4 ? (0 ? 3 : 8) : 5. Since 4 is true we take (0 ? 3 : 8) which is 8.
 
-36. **#define SQ(x) x\*x What is printed by printf("%d", SQ(4+1));** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+35. **#define SQ(x) x\*x What is printed by printf("%d", SQ(4+1));** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) 9  
    (b) 16  
    (c) 10  
@@ -1809,7 +1781,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: a — 9  
    explanation: The macro expands to 4+1\*4+1 = 4+4+1 = 9.
 
-37. **The statement printf("%d", 0 ? 5 : 3 ? 9 : 1); prints** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+36. **The statement printf("%d", 0 ? 5 : 3 ? 9 : 1); prints** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
    (a) 1  
    (b) 3  
    (c) 9  
@@ -1818,7 +1790,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: c — 9  
    explanation: The ?: operator is right-associative: 0 ? 5 : (3 ? 9 : 1). 0 is false, then 3 is true, so the result is 9.
 
-38. **#define MUL(a,b) a\*b int x = 4; printf("%d", MUL(x+2, x+3)); What is printed?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+37. **#define MUL(a,b) a\*b int x = 4; printf("%d", MUL(x+2, x+3)); What is printed?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
    (a) 42  
    (b) 35  
    (c) 30  
@@ -1827,7 +1799,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: d — 15  
    explanation: The macro expands to x+2\*x+3 = 4 + 8 + 3 = 15.
 
-39. **What does printf("%d", x > y > z); print for x = 5, y = 3, z = 1?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+38. **What does printf("%d", x > y > z); print for x = 5, y = 3, z = 1?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
    (a) 0  
    (b) 5  
    (c) 3  
@@ -1836,7 +1808,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: a — 0  
    explanation: x > y is 1 (true); then 1 > 1 is false, i.e. 0.
 
-40. **What is the output of printf("%d", 12 & 10 | 3);** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+39. **What is the output of printf("%d", 12 & 10 | 3);** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
    (a) 11  
    (b) 15  
    (c) 8  
@@ -1845,7 +1817,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: a — 11  
    explanation: & has higher precedence than |: (12 & 10) = 8, and 8 | 3 = 11.
 
-41. **Which of the following is allowed in a C Arithmetic instruction** *[nipu bhai mcq 719]*  
+40. **Which of the following is allowed in a C Arithmetic instruction** *[nipu bhai mcq 719]*  
    (a) []  
    (b) {}  
    (c) ()  
@@ -1854,7 +1826,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: c — ()  
    explanation: C uses only ordinary parentheses ( ) to group parts of an arithmetic expression. Square brackets belong to arrays and braces mark a block of statements, so neither can be used for grouping in an arithmetic instruction.
 
-42. **Which of the following shows the correct hierarchy of arithmetic operations in C** *[nipu bhai mcq 720]*  
+41. **Which of the following shows the correct hierarchy of arithmetic operations in C** *[nipu bhai mcq 720]*  
    (a) / + \\* –  
    (b) \\* – / +  
    (c) + – / \\*  
@@ -1863,7 +1835,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: d — \\* / + –  
    explanation: In C, multiplication and division are evaluated first (they have the same, higher precedence and run left to right), and addition and subtraction come after them. So the order is \* / then + −.
 
-43. **Bitwise operators can operate upon?** *[nipu bhai mcq 721]*  
+42. **Bitwise operators can operate upon?** *[nipu bhai mcq 721]*  
    (a) double and chars  
    (b) floats and doubles  
    (c) int and floats  
@@ -1872,7 +1844,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: d — ints and chars  
    explanation: Bitwise operators work on the individual bits of an integer value, so their operands must be integral types — int (and its short/long/unsigned variants) and char. They cannot be applied to float or double.
 
-## Data Types & Variables (43)
+## Data Types & Variables (42)
 
 1. **Which of the following is true for variable names in C?** *[nipu bhai mcq 32]*  
    (a) They can contain alphanumeric characters as well as special characters  
@@ -1970,16 +1942,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: c — Is a member of a structure whose size is specified in terms of bits
    explanation: A bit-field is a structure member whose width is given in bits.
 
-11. **Which Format Specifier is used for typing double data type?** *[nipu bhai mcq 75]*  
-   (a) %f  
-   (b) %1f  
-   (c) %d  
-   (d) %s
-
-   answer: b — %1f
-   explanation: %lf (written %1f in the book) reads a double with scanf; printf accepts %f or %lf for double.
-
-12. **Which of the following are not keywords in C?** *[nipu bhai mcq 78]*  
+11. **Which of the following are not keywords in C?** *[nipu bhai mcq 78]*  
    (a) printf  
    (b) main  
    (c) IF  
@@ -1988,7 +1951,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: a, b, c — printf; main; IF
    explanation: printf and main are ordinary identifiers (a library function and the entry function), and IF is not a keyword because C is case-sensitive (the keyword is if).
 
-13. **If integer needs two bytes of storage, then maximum value of an unsigned integer is** *[nipu bhai mcq 79]*  
+12. **If integer needs two bytes of storage, then maximum value of an unsigned integer is** *[nipu bhai mcq 79]*  
    (a) $2^{16} - 1$  
    (b) $2^{15} - 1$  
    (c) $2^{16}$  
@@ -1997,7 +1960,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: a — $2^{16} - 1$
    explanation: 16 unsigned bits hold 0 to 2¹⁶ − 1 = 65535.
 
-14. **If integer needs two bytes of storage, then maximum value of a signed integer is** *[nipu bhai mcq 79]*  
+13. **If integer needs two bytes of storage, then maximum value of a signed integer is** *[nipu bhai mcq 79]*  
    (a) $2^{16} - 1$  
    (b) $2^{15} - 1$  
    (c) $2^{16}$  
@@ -2006,7 +1969,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: b — $2^{15} - 1$
    explanation: One bit is used for the sign, so a 16-bit signed int goes up to 2¹⁵ − 1 = 32767.
 
-15. **Choose the false statements:** *[nipu bhai mcq 80]*  
+14. **Choose the false statements:** *[nipu bhai mcq 80]*  
    (a) An identifier may start with an underscore  
    (b) An identifier any end with an underscore  
    (c) If is a valid identifier  
@@ -2015,7 +1978,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: None — all four statements are true
    explanation: An identifier may start or end with _, "If" is valid because C is case-sensitive (only "if" is a keyword), and the number of significant characters is implementation-defined, so no statement is false.
 
-16. **int i = 5; is a statement in a C program. Which of the following are true?** *[nipu bhai mcq 80]*  
+15. **int i = 5; is a statement in a C program. Which of the following are true?** *[nipu bhai mcq 80]*  
    (a) During execution, value of i may change but not its address  
    (b) During execution both the address and value may change  
    (c) Repeated execution may result in different addresses for i  
@@ -2024,7 +1987,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: a, c — During execution, value of i may change but not its address; Repeated execution may result in different addresses for i
    explanation: Within one run i keeps the same address while its value can change; running the program again may place i at a different address.
 
-17. **What is the sizeof(char) in a 32-bit C compiler?** *[nipu bhai mcq 87]*  
+16. **What is the sizeof(char) in a 32-bit C compiler?** *[nipu bhai mcq 87]*  
    (a) 1 bit  
    (b) 2 bits  
    (c) 1 Byte  
@@ -2033,7 +1996,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: c — 1 Byte
    explanation: sizeof(char) is always 1 byte in C, whatever the compiler.
 
-18. **What will be the output of the following C code?** *[nipu bhai mcq 87]*  
+17. **What will be the output of the following C code?** *[nipu bhai mcq 87]*  
    ```c
    #include <stdio.h>
    int main()
@@ -2053,7 +2016,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: b — CloudIT.com
    explanation: const on the return type is allowed (it is ignored for an int value), so the call prints CloudIT.com once.
 
-19. **On a typical 64-bit platform (char=1, int=4, double=8 bytes with natural alignment), what is the size of struct S { char a; double b; int c; }?** *[nipu bhai mcq clouditorg exam]*  
+18. **On a typical 64-bit platform (char=1, int=4, double=8 bytes with natural alignment), what is the size of struct S { char a; double b; int c; }?** *[nipu bhai mcq clouditorg exam]*  
    (a) 13 bytes  
    (b) 20 bytes  
    (c) 16 bytes  
@@ -2062,7 +2025,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: d — 24 bytes
    explanation: a(1)+7 padding, b(8), c(4)+4 tail padding to a multiple of 8 = 24 bytes.
 
-20. **How many keywords are there in C?** *[nipu bhai mcq clouditorg exam]*  
+19. **How many keywords are there in C?** *[nipu bhai mcq clouditorg exam]*  
    (a) 32  
    (b) 64  
    (c) 28  
@@ -2071,7 +2034,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: a — 32
    explanation: C has 32 reserved keywords.
 
-21. **What does the following declaration define?** *[nipu bhai mcq clouditorg exam]*  
+20. **What does the following declaration define?** *[nipu bhai mcq clouditorg exam]*  
    ```c
    typedef float ht[100];
    ht men, women;
@@ -2084,7 +2047,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: c — men and women as 100-element floating-point arrays
    explanation: typedef makes ht an alias for the type float[100], so men and women are each arrays of 100 floats.
 
-22. **Which of the following is an invalid character constant?** *[nipu bhai mcq clouditorg exam]*  
+21. **Which of the following is an invalid character constant?** *[nipu bhai mcq clouditorg exam]*  
    (a) 'a'  
    (b) '\\'  
    (c) '\n'  
@@ -2093,7 +2056,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: d — '/n'
    explanation: Escape sequences start with a backslash, so '\n' and '\\' are valid. '/n' uses a forward slash, so it is two separate characters ('/' and 'n'), not a valid single character constant.
 
-23. **What is the output? (Assume a 4-byte int and an 8-byte double)** *[nipu bhai mcq clouditorg exam]*  
+22. **What is the output? (Assume a 4-byte int and an 8-byte double)** *[nipu bhai mcq clouditorg exam]*  
    ```c
    printf("%d ", sizeof(2.5));
    printf("%d ", sizeof(2));
@@ -2107,7 +2070,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: c — 8 4 2
    explanation: 2.5 is a double (8 bytes), 2 is an int (4 bytes), and "A" is a char array holding 'A' plus the terminating '\0' (2 bytes).
 
-24. **By default, a real (floating-point) constant such as 3.14 in C is treated as** *[nipu bhai mcq clouditorg exam]*  
+23. **By default, a real (floating-point) constant such as 3.14 in C is treated as** *[nipu bhai mcq clouditorg exam]*  
    (a) float  
    (b) double  
    (c) long double  
@@ -2116,7 +2079,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: b — double
    explanation: A floating constant without a suffix has type double. Use the f suffix for float and L for long double.
 
-25. **What is the result?** *[nipu bhai mcq clouditorg exam]*  
+24. **What is the result?** *[nipu bhai mcq clouditorg exam]*  
    ```c
    struct a {
      int x = 5;
@@ -2133,7 +2096,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: c — Compiler error
    explanation: C does not allow initializers inside a structure declaration. Members get values only when a structure variable is initialized or assigned.
 
-26. **Which of the following is a valid token in C?** *[nipu bhai mcq clouditorg exam]*  
+25. **Which of the following is a valid token in C?** *[nipu bhai mcq clouditorg exam]*  
    (a) printf  
    (b) main()  
    (c) int  
@@ -2142,7 +2105,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: d — +=
    explanation: All options except possibly one are tokens; but += is a single token (operator). printf and int are keywords/identifiers, main() contains parentheses which are separate tokens. The safest and trickiest answer is += as a single multi-character operator token.
 
-27. **What is the size of 'int' on a typical 32-bit compiler?** *[nipu bhai mcq clouditorg exam]*  
+26. **What is the size of 'int' on a typical 32-bit compiler?** *[nipu bhai mcq clouditorg exam]*  
    (a) 2 bytes  
    (b) 4 bytes  
    (c) 8 bytes  
@@ -2151,7 +2114,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: b — 4 bytes
    explanation: On a typical 32-bit compiler (ILP32), int is 4 bytes. The standard does leave it compiler-dependent, but the question says typical (the source key said D).
 
-28. **Which is a valid string literal?** *[nipu bhai mcq clouditorg exam]*  
+27. **Which is a valid string literal?** *[nipu bhai mcq clouditorg exam]*  
    (a) 'Hello'  
    (b) "Hello"  
    (c) Hello  
@@ -2160,7 +2123,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: b — "Hello"
    explanation: String literals are enclosed in double quotes. '"Hello"' is just an example. Answer is B: "Hello".
 
-29. **Which of the following is a valid identifier?** *[nipu bhai mcq clouditorg exam]*  
+28. **Which of the following is a valid identifier?** *[nipu bhai mcq clouditorg exam]*  
    (a) auto  
    (b) register  
    (c) _Auto  
@@ -2169,7 +2132,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: c — _Auto
    explanation: _Auto is valid (underscore + letters). auto and register are keywords, cannot start with digit.
 
-30. **What is the type of 5.0?** *[nipu bhai mcq clouditorg exam]*  
+29. **What is the type of 5.0?** *[nipu bhai mcq clouditorg exam]*  
    (a) int  
    (b) float  
    (c) double  
@@ -2178,7 +2141,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: c — double
    explanation: Floating-point literals without suffix are of type double in C.
 
-31. **Which of the following is not a valid escape sequence?** *[nipu bhai mcq clouditorg exam]*  
+30. **Which of the following is not a valid escape sequence?** *[nipu bhai mcq clouditorg exam]*  
    (a) \n  
    (b) \t  
    (c) \b  
@@ -2187,7 +2150,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: d — \s
    explanation: \s is not a standard escape sequence in C.
 
-32. **Which of the following is a valid integer constant?** *[nipu bhai mcq clouditorg exam]*  
+31. **Which of the following is a valid integer constant?** *[nipu bhai mcq clouditorg exam]*  
    (a) 078  
    (b) 0xFG  
    (c) 123  
@@ -2196,7 +2159,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: c — 123
    explanation: 078 invalid (octal digits 0-7 only), 0xFG invalid hex, 12.3 is float constant.
 
-33. **Which of the following is a valid C data type?** *[nipu bhai mcq clouditorg exam]*  
+32. **Which of the following is a valid C data type?** *[nipu bhai mcq clouditorg exam]*  
    (a) integer  
    (b) float  
    (c) real  
@@ -2205,7 +2168,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: b — float
    explanation: float is a valid C data type
 
-34. **Which keyword is used to define a constant in C?** *[nipu bhai mcq clouditorg exam]*  
+33. **Which keyword is used to define a constant in C?** *[nipu bhai mcq clouditorg exam]*  
    (a) final  
    (b) const  
    (c) define  
@@ -2214,7 +2177,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: b — const
    explanation: const keyword is used to declare constants
 
-35. **Correct syntax?** *[nipu bhai mcq clouditorg exam]*  
+34. **Correct syntax?** *[nipu bhai mcq clouditorg exam]*  
    (a) int variable_name;  
    (b) int variable-name;  
    (c) variable_name int;  
@@ -2223,7 +2186,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: a — int variable_name;
    explanation: Valid C identifier cannot contain hyphen and cannot start with digit.
 
-36. **Suppose a C program has the floating constant 2.5. What is the best way to treat it as a float data type?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+35. **Suppose a C program has the floating constant 2.5. What is the best way to treat it as a float data type?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) 2.5d  
    (b) float(2.5)  
    (c) 2.5f  
@@ -2232,7 +2195,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: c — 2.5f  
    explanation: The suffix f or F makes the constant a float literal.
 
-37. **On a typical 64-bit platform (char=1, int=4, double=8, natural alignment), the size of struct S { int a; char b; double c; char d; } is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+36. **On a typical 64-bit platform (char=1, int=4, double=8, natural alignment), the size of struct S { int a; char b; double c; char d; } is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
    (a) 16 bytes  
    (b) 14 bytes  
    (c) 20 bytes  
@@ -2241,7 +2204,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: d — 24 bytes  
    explanation: a(4) + b(1) + 3 padding = 8, c(8) = 16, d(1) + 7 padding = 24.
 
-38. **Which one is not a reserve keyword in C Language?** *[nipu bhai mcq 725]*  
+37. **Which one is not a reserve keyword in C Language?** *[nipu bhai mcq 725]*  
    (a) auto  
    (b) main  
    (c) case  
@@ -2250,7 +2213,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: b — main  
    explanation: `main` is not a reserved keyword in C — it is just the name the runtime looks for to start the program, and you could legally use it as an identifier. `auto`, `case` and `register` are all C keywords.
 
-39. **A C variable cannot start with** *[nipu bhai mcq 719], [nipu bhai mcq 720]*  
+38. **A C variable cannot start with** *[nipu bhai mcq 719], [nipu bhai mcq 720]*  
    (a) An alphabet  
    (b) A number  
    (c) A special symbol other than underscore  
@@ -2259,7 +2222,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: d — both (b) and (c)  
    explanation: A C identifier must begin with a letter or an underscore. So it cannot start with a digit, and it cannot start with any special symbol other than the underscore — both (b) and (c) are forbidden.
 
-40. **Which is the right way to declare constant in C?** *[nipu bhai mcq 719]*  
+39. **Which is the right way to declare constant in C?** *[nipu bhai mcq 719]*  
    (a) int constant var =10;  
    (b) int const var = 10;  
    (c) const int var = 10;  
@@ -2268,7 +2231,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: d — B & C Both  
    explanation: The const qualifier may be written before or after the type, so both `int const var = 10;` and `const int var = 10;` are valid and mean the same thing. `int constant var = 10;` is wrong because `constant` is not a C keyword.
 
-41. **Which one of the following is not a valid identifier?** *[nipu bhai mcq 720]*  
+40. **Which one of the following is not a valid identifier?** *[nipu bhai mcq 720]*  
    (a) \_examveda  
    (b) 1examveda  
    (c) exam\_veda  
@@ -2277,7 +2240,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: b — 1examveda  
    explanation: `1examveda` is invalid because an identifier may not begin with a digit. The other three begin with an underscore or a letter and contain only letters, digits and underscores, so they are legal.
 
-42. **Which of the following is not a correct variable type?** *[nipu bhai mcq 720]*  
+41. **Which of the following is not a correct variable type?** *[nipu bhai mcq 720]*  
    (a) float  
    (b) real  
    (c) int  
@@ -2286,7 +2249,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: b — real  
    explanation: C has float, int and double, but there is no type called `real`. (Pascal uses `real`; in C you use float or double for real numbers.)
 
-43. **What is the difference between a declaration and a definition of a variable?** *[nipu bhai mcq 720]*  
+42. **What is the difference between a declaration and a definition of a variable?** *[nipu bhai mcq 720]*  
    (a) Both can occur multiple times, but a declaration must occur first.  
    (b) A definition occurs once, but a declaration may occur many times.  
    (c) Both can occur multiple times, but a definition must occur first.  

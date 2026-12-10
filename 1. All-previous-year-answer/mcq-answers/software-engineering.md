@@ -648,7 +648,7 @@
    answer: a — Minimum  
    explanation: In a program graph (control flow graph) with a start node and an end node, the number of independent paths is given by the **cyclomatic complexity**, V(G) = E - N + 2. Each independent path needs at least one test case, so this number is the **minimum** set of test data needed to execute every independent path (basis path testing). More tests can be added, so it is not a maximum.
 
-12. **In software development, value adjustment factors include the following among others:** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 106 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 936]*  
+12. **In software development, value adjustment factors include the following among others:** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 106 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 936], [nipu bhai mcq 414]*  
    (a) the criticality of the performance and reusability of the code  
    (b) number of lines of code in the software.  
    (c) number of technical manpower and hardware costs  

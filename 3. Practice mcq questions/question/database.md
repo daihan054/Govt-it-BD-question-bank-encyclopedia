@@ -1,13 +1,13 @@
 <!-- TOC START -->
-**Table of Contents** — 13 subtopics · 361 questions
+**Table of Contents** — 13 subtopics · 359 questions
 
 MCQ **practice questions** for **Database** — questions and options only. These came from no real exam, so they are kept out of `2. All-previous-year-question/mcq/` and are never counted in the previous-year count reports.
 
 - [DBMS Concepts & Architecture (55)](#dbms-concepts--architecture-55)
-- [SQL Commands & Queries (54)](#sql-commands--queries-54)
+- [SQL Commands & Queries (53)](#sql-commands--queries-53)
 - [Model Test: BB AD (ICT) Exam Two — Database Management (40)](#model-test-bb-ad-ict-exam-two--database-management-40)
 - [Normalization (40)](#normalization-40)
-- [Keys in DBMS (35)](#keys-in-dbms-35)
+- [Keys in DBMS (34)](#keys-in-dbms-34)
 - [Relational Model & Terminology (33)](#relational-model--terminology-33)
 - [ER Diagram & Data Modeling (28)](#er-diagram--data-modeling-28)
 - [Concurrency Control & Locking (26)](#concurrency-control--locking-26)
@@ -359,7 +359,7 @@ MCQ **practice questions** for **Database** — questions and options only. Thes
    (c) 1, 2 and 4 only  
    (d) 1, 2, 3 and 4
 
-## SQL Commands & Queries (54)
+## SQL Commands & Queries (53)
 
 1. **The database language that allows you to access or maintain data in a database** *[nipu bhai mcq 346]*  
    (a) DCL  
@@ -475,73 +475,67 @@ MCQ **practice questions** for **Database** — questions and options only. Thes
    (c) 1234  
    (d) 456789
 
-20. **Which SQL keyword is used to sort the result-set?** *[nipu bhai mcq 353]*  
-   (a) SORT BY  
-   (b) ORDER  
-   (c) ORDER BY  
-   (d) SORT
-
-21. **Table Employee has 10 records. It has a non-NULL SALARY column which is also UNIQUE. The SQL statement SELECT COUNT(\*) FROM Employee WHERE SALARY > ANY (SELECT SALARY FROM EMPLOYEE); So result is..** *[nipu bhai mcq 353]*  
+20. **Table Employee has 10 records. It has a non-NULL SALARY column which is also UNIQUE. The SQL statement SELECT COUNT(\*) FROM Employee WHERE SALARY > ANY (SELECT SALARY FROM EMPLOYEE); So result is..** *[nipu bhai mcq 353]*  
    (a) 10  
    (b) 9  
    (c) 5  
    (d) 0
 
-22. **Which of the following is TRUE about subqueries?** *[nipu bhai mcq 355]*  
+21. **Which of the following is TRUE about subqueries?** *[nipu bhai mcq 355]*  
    (a) Subqueries cannot be nested  
    (b) Subqueries must return single row only  
    (c) Non-correlated Subqueries are executed before outer query  
    (d) Subqueries cannot use aggregate functions
 
-23. **Which of the following is true about the result of a sub-query?** *[nipu bhai mcq 355]*  
+22. **Which of the following is true about the result of a sub-query?** *[nipu bhai mcq 355]*  
    (a) The result of a sub-query is generally ignored when executed.  
    (b) The result of a sub-query doesn't give a result, it is just helpful in speeding up the main query execution  
    (c) The result of a sub-query is used by the main query.  
    (d) The result of a sub-query is always NULL
 
-24. **How would you use a subquery in a SELECT statement to return values based on a column in another table?** *[nipu bhai mcq 355]*  
+23. **How would you use a subquery in a SELECT statement to return values based on a column in another table?** *[nipu bhai mcq 355]*  
    (a) SELECT column1 FROM table1 WHERE column2 = (SELECT column2 FROM table2);  
    (b) SELECT column1 FROM table1 JOIN (SELECT column2 FROM table2) ON column1 = column2;  
    (c) SELECT column1 FROM table1 WHERE column2 IN (SELECT column2 FROM table2);  
    (d) SELECT column1, column2 FROM table1 WHERE column1 = (SELECT column2 FROM table2);
 
-25. **Which type of subquery is used when the inner query depends on the outer query and uses values from the outer query?** *[nipu bhai mcq 355]*  
+24. **Which type of subquery is used when the inner query depends on the outer query and uses values from the outer query?** *[nipu bhai mcq 355]*  
    (a) Uncorrelated subquery  
    (b) Nested subquery  
    (c) Correlated subquery  
    (d) Self-contained subquery
 
-26. **Which of the following is updatable?** *[nipu bhai mcq 358]*  
+25. **Which of the following is updatable?** *[nipu bhai mcq 358]*  
    (a) View with a single defining table if view attributes contain the primary key or some other candidate key of the base relation.  
    (b) View defined on multiple tables using joins.  
    (c) View defined using grouping and aggregate functions.  
    (d) All of the above
 
-27. **Which of the following is correct statement about SQL?** *[nipu bhai mcq 358]*  
+26. **Which of the following is correct statement about SQL?** *[nipu bhai mcq 358]*  
    (a) Data Control Language provides facilities to retrieve data.  
    (b) Data Manipulation Language can delete all records and tables in a database.  
    (c) Data Definition Language provides facilities to add more data into a database while providing integrity of data.  
    (d) Data Definition Language provides facilities to modify structures of tables.
 
-28. **Which of the following is correct?** *[nipu bhai mcq 359]*  
+27. **Which of the following is correct?** *[nipu bhai mcq 359]*  
    (a) An SQL query automatically eliminates duplicates.  
    (b) An SQL query will not work if there are no indexes on the relations.  
    (c) SQL permits attribute names to be repeated in the same relation.  
    (d) None of the above
 
-29. **In SQL, relations can contain null values, and comparisons with null values are treated as unknown. Which of the following pairs is not equivalent?** *[nipu bhai mcq 359]*  
+28. **In SQL, relations can contain null values, and comparisons with null values are treated as unknown. Which of the following pairs is not equivalent?** *[nipu bhai mcq 359]*  
    (a) x = 5 not (not (x = 5))  
    (b) x = 5; x > 4 and x < 6, where x is an integer  
    (c) x ≠ 5 not (x=5)  
    (d) None of the above
 
-30. **Which of the following is true of the data manipulation language (DML)?** *[nipu bhai mcq 359]*  
+29. **Which of the following is true of the data manipulation language (DML)?** *[nipu bhai mcq 359]*  
    (a) It refers to data using physical addresses.  
    (b) It cannot interface with high-level programming language.  
    (c) It is used to define the physical characteristics of each record.  
    (d) None of the above
 
-31. **Consider the following statements:** *[nipu bhai mcq 359]*  
+30. **Consider the following statements:** *[nipu bhai mcq 359]*  
    S₁ : We can use IN in place of = ANY.
    S₂ : We can use IN in place of = ALL.
    Which one of the following is true?
@@ -551,127 +545,127 @@ MCQ **practice questions** for **Database** — questions and options only. Thes
    (c) Both S₁ and S₂ are true  
    (d) None of the above
 
-32. **In SQL, which command is used to issue multiple CREATE TABLE, CREATE VIEW and GRANT statements in a single transaction?** *[nipu bhai mcq 371]*  
+31. **In SQL, which command is used to issue multiple CREATE TABLE, CREATE VIEW and GRANT statements in a single transaction?** *[nipu bhai mcq 371]*  
    (a) CREATE PACKAGE  
    (b) CREATE SCHEMA  
    (c) CREATE CLUSTER  
    (d) All of the mentioned
 
-33. **Which character function can be used to return a specific portion of a character string?** *[nipu bhai mcq 371]*  
+32. **Which character function can be used to return a specific portion of a character string?** *[nipu bhai mcq 371]*  
    (a) INSTR  
    (b) SUBSTRING  
    (c) SUBSTR  
    (d) POS
 
-34. **Query ___ is the activity performed in extracting data from the database.** *[nipu bhai mcq 371]*  
+33. **Query ___ is the activity performed in extracting data from the database.** *[nipu bhai mcq 371]*  
    (a) Result  
    (b) Inhibition  
    (c) System  
    (d) Processing
 
-35. **In SQL, which command(s) is/are used to change a table’s storage characteristics?** *[nipu bhai mcq 372]*  
+34. **In SQL, which command(s) is/are used to change a table’s storage characteristics?** *[nipu bhai mcq 372]*  
    (a) ALTER TABLE  
    (b) MODIFY TABLE  
    (c) CHANGE TABLE  
    (d) All of the Mentioned
 
-36. **If the salary column contains NULL values, which statement is correct?** *[nipu bhai mcq 374]*  
+35. **If the salary column contains NULL values, which statement is correct?** *[nipu bhai mcq 374]*  
    (a) NULL values are counted  
    (b) NULL values are treated as zero  
    (c) NULL values are ignored  
    (d) Query returns error
 
-37. **Which SQL command removes a table's structure and data completely?** *[nipu bhai mcq clouditorg exam]*  
+36. **Which SQL command removes a table's structure and data completely?** *[nipu bhai mcq clouditorg exam]*  
    (a) TRUNCATE  
    (b) DELETE  
    (c) DROP  
    (d) REMOVE
 
-38. **Which SQL clause is used to filter groups created by GROUP BY?** *[nipu bhai mcq clouditorg exam]*  
+37. **Which SQL clause is used to filter groups created by GROUP BY?** *[nipu bhai mcq clouditorg exam]*  
    (a) ORDER BY  
    (b) WHERE  
    (c) LIMIT  
    (d) HAVING
 
-39. **Query replacement: SELECT name FROM instructor1 WHERE salary\<=100000 AND salary>=90000** *[nipu bhai mcq clouditorg exam]*  
+38. **Query replacement: SELECT name FROM instructor1 WHERE salary\<=100000 AND salary>=90000** *[nipu bhai mcq clouditorg exam]*  
    (a) salary BETWEEN 100000 AND 90000  
    (b) salary BETWEEN 90000 AND 100000 (instructor|)  
    (c) salary BETWEEN 90000 AND 100000 (instructor1)  
    (d) salary\<=90000 AND salary>=100000
 
-40. **Command used to remove/delete a relation from SQL database** *[nipu bhai mcq clouditorg exam]*  
+39. **Command used to remove/delete a relation from SQL database** *[nipu bhai mcq clouditorg exam]*  
    (a) Delete  
    (b) Drop  
    (c) Remove  
    (d) All of the above
 
-41. **SQL stands for** *[nipu bhai mcq clouditorg exam]*  
+40. **SQL stands for** *[nipu bhai mcq clouditorg exam]*  
    (a) Standard query language  
    (b) Sequential query language  
    (c) Structured query language  
    (d) Server-side query language
 
-42. **Which statement possibly contains an error?** *[nipu bhai mcq clouditorg exam]*  
+41. **Which statement possibly contains an error?** *[nipu bhai mcq clouditorg exam]*  
    (a) select \* from emp where empid = 10003;  
    (b) select empid from emp where empid = 10006;  
    (c) select empid from emp;  
    (d) select empid where empid = 1009 and Lastname = 'GELLER';
 
-43. **LIKE blank to match dept_name ending with "Computer Science"** *[nipu bhai mcq clouditorg exam]*  
+42. **LIKE blank to match dept_name ending with "Computer Science"** *[nipu bhai mcq clouditorg exam]*  
    (a) &  
    (b) _  
    (c) %  
    (d) $
 
-44. **ORDER BY salary ____, name ____ for high-to-low salary and A-Z name** *[nipu bhai mcq clouditorg exam]*  
+43. **ORDER BY salary ____, name ____ for high-to-low salary and A-Z name** *[nipu bhai mcq clouditorg exam]*  
    (a) Ascending, Descending  
    (b) Asc, Desc  
    (c) Desc, Asc  
    (d) All of the above
 
-45. **Which is a Data Manipulation Command?** *[nipu bhai mcq clouditorg exam]*  
+44. **Which is a Data Manipulation Command?** *[nipu bhai mcq clouditorg exam]*  
    (a) Create  
    (b) Alter  
    (c) Delete  
    (d) All of the above
 
-46. **Which is a Data Definition Language command?** *[nipu bhai mcq clouditorg exam]*  
+45. **Which is a Data Definition Language command?** *[nipu bhai mcq clouditorg exam]*  
    (a) Create  
    (b) Update  
    (c) Delete  
    (d) Merge
 
-47. **Command used to delete an existing row in a table** *[nipu bhai mcq clouditorg exam]*  
+46. **Command used to delete an existing row in a table** *[nipu bhai mcq clouditorg exam]*  
    (a) Delete  
    (b) Update  
    (c) Insert  
    (d) None of the above
 
-48. **Which SQL command removes all rows of a table but keeps the table structure?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+47. **Which SQL command removes all rows of a table but keeps the table structure?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) DELETE DATABASE  
    (b) DROP  
    (c) TRUNCATE  
    (d) ALTER
 
-49. **Table emp has rows (A,CSE), (B,CSE), (C,EEE), (D,ICT), (E,ICT), (F,ICT). How many rows does SELECT dept, COUNT(\*) FROM emp GROUP BY dept HAVING COUNT(\*) > 1; return?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+48. **Table emp has rows (A,CSE), (B,CSE), (C,EEE), (D,ICT), (E,ICT), (F,ICT). How many rows does SELECT dept, COUNT(\*) FROM emp GROUP BY dept HAVING COUNT(\*) > 1; return?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
    (a) 6  
    (b) 1  
    (c) 2  
    (d) 3
 
-50. **Which SQL clause is evaluated first when a query is executed?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+49. **Which SQL clause is evaluated first when a query is executed?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
    (a) ORDER BY  
    (b) FROM  
    (c) SELECT  
    (d) WHERE
 
-51. **The ______ operator is used to compare a value to a list of literals values that have been specified.** *[nipu bhai mcq 740]*  
+50. **The ______ operator is used to compare a value to a list of literals values that have been specified.** *[nipu bhai mcq 740]*  
    (a) BETWEEN  
    (b) ANY  
    (c) IN  
    (d) ALL
 
-52. **DDL is mainly used to insert, update, and delete individual records.** *[nipu bhai mcq 738]*  
+51. **DDL is mainly used to insert, update, and delete individual records.** *[nipu bhai mcq 738]*  
    Which of the following is correct? [nipu bhai mcq 738]
 
    (a) 1 and 2 only  
@@ -679,13 +673,13 @@ MCQ **practice questions** for **Database** — questions and options only. Thes
    (c) 2, 3 and 4 only  
    (d) 1, 2, 3 and 4
 
-53. **Count function in SQL returns the number of** *[nipu bhai mcq 739]*  
+52. **Count function in SQL returns the number of** *[nipu bhai mcq 739]*  
    (a) values.  
    (b) distinct values.  
    (c) groups.  
    (d) columns.
 
-54. **SELECT NULL FROM EMPLOYEE;** *[nipu bhai mcq 740]*  
+53. **SELECT NULL FROM EMPLOYEE;** *[nipu bhai mcq 740]*  
    Which of the following statements are syntactically valid SQL expressions? [nipu bhai mcq 740]
 
    (a) 1, 2, 3 and 4 only  
@@ -1182,7 +1176,7 @@ MCQ **practice questions** for **Database** — questions and options only. Thes
    (c) 3NF  
    (d) 4NF
 
-## Keys in DBMS (35)
+## Keys in DBMS (34)
 
 1. **In airline reservation system, the entities are date, flight number, place of departure, destination, type of plane and seats available. The primary key is** *[nipu bhai mcq 330]*  
    (a) Flight number  
@@ -1354,55 +1348,49 @@ MCQ **practice questions** for **Database** — questions and options only. Thes
    (c) Attributes must be atomic  
    (d) Domains must be predefined
 
-27. **In a relational database, which of the following represents a foreign key?** *[nipu bhai mcq 373], [nipu bhai mcq clouditorg exam]*  
-   (a) A field that uniquely identifies a record within its own table.  
-   (b) A field that links one table to another by referencing the primary key of the other table.  
-   (c) A field that stores calculated results of expressions.  
-   (d) A field that stores non-key attributes.
-
-28. **A key that uniquely identifies each row and cannot be NULL is the** *[nipu bhai mcq clouditorg exam]*  
+27. **A key that uniquely identifies each row and cannot be NULL is the** *[nipu bhai mcq clouditorg exam]*  
    (a) primary key  
    (b) foreign key  
    (c) composite attribute  
    (d) index only
 
-29. **A foreign key** *[nipu bhai mcq clouditorg exam]*  
+28. **A foreign key** *[nipu bhai mcq clouditorg exam]*  
    (a) must be unique in its own table always  
    (b) is the same as a candidate key  
    (c) cannot be NULL ever  
    (d) refers to the primary key of another table
 
-30. **A minimal set of attributes that can uniquely identify a row is a** *[nipu bhai mcq clouditorg exam]*  
+29. **A minimal set of attributes that can uniquely identify a row is a** *[nipu bhai mcq clouditorg exam]*  
    (a) foreign key  
    (b) non-key attribute  
    (c) candidate key  
    (d) composite attribute
 
-31. **Which key uniquely identifies each row of a table and cannot be NULL?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+30. **Which key uniquely identifies each row of a table and cannot be NULL?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) Composite attribute  
    (b) Index only  
    (c) Primary key  
    (d) Foreign key
 
-32. **R(A,B,C,D) has the FDs AB→C, C→D and D→A. How many candidate keys does R have?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+31. **R(A,B,C,D) has the FDs AB→C, C→D and D→A. How many candidate keys does R have?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
    (a) 3  
    (b) 4  
    (c) 2  
    (d) 1
 
-33. **R(A,B,C) has candidate keys A and BC. How many superkeys does R have?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+32. **R(A,B,C) has candidate keys A and BC. How many superkeys does R have?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
    (a) 6  
    (b) 7  
    (c) 5  
    (d) 4
 
-34. **A table on the many side of a one to many or many to many relationship must:** *[nipu bhai mcq 744]*  
+33. **A table on the many side of a one to many or many to many relationship must:** *[nipu bhai mcq 744]*  
    (a) Be in Second Normal Form (2NF)  
    (b) Be in Third Normal Form (3NF)  
    (c) Have a single attribute key  
    (d) Have a composite key
 
-35. **In case of entity integrity, the primary key maybe** *[nipu bhai mcq 738]*  
+34. **In case of entity integrity, the primary key maybe** *[nipu bhai mcq 738]*  
    (a) not Null  
    (b) Null  
    (c) both Null  

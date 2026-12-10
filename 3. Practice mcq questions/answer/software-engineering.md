@@ -1,11 +1,11 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 275 questions
+**Table of Contents** — 7 subtopics · 274 questions
 
 MCQ **practice questions** for **Software Engineering** — with answers and explanations. These came from no real exam, so they are kept out of `2. All-previous-year-question/mcq/` and are never counted in the previous-year count reports.
 
 - [SDLC Models (65)](#sdlc-models-65)
 - [Software Engineering Fundamentals (57)](#software-engineering-fundamentals-57)
-- [Cost Estimation & COCOMO (34)](#cost-estimation--cocomo-34)
+- [Cost Estimation & COCOMO (33)](#cost-estimation--cocomo-33)
 - [Software Requirements Engineering (32)](#software-requirements-engineering-32)
 - [Software Testing (31)](#software-testing-31)
 - [Software Design & Metrics (29)](#software-design--metrics-29)
@@ -1183,7 +1183,7 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    answer: a — IS service  
    explanation: Maintenance, conversion, training and business positioning are all services an information systems department provides to the organisation, so they are examples of IS services.
 
-## Cost Estimation & COCOMO (34)
+## Cost Estimation & COCOMO (33)
 
 1. **Effort is measured in terms of:** *[nipu bhai mcq 396]*  
    (a) Person-months  
@@ -1419,16 +1419,7 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    answer: c — Product cost estimation
    explanation: COCOMO is a model for estimating cost (effort and time).
 
-24. **In software development, value adjustment factors include the following among others** *[nipu bhai mcq 414]*  
-   (a) The criticality of the performance and reusability of the code.  
-   (b) Number of lines of code in the software.  
-   (c) Number of technical manpower and hardware costs.  
-   (d) Time period available and the level of user friendliness.
-
-   answer: a — The criticality of the performance and reusability of the code.
-   explanation: The value adjustment factors (14 GSCs) include performance criticality and code reusability, among others; LOC and manpower cost are not among them.
-
-25. **In software cost estimation, base estimation is related to:** *[nipu bhai mcq 414]*  
+24. **In software cost estimation, base estimation is related to:** *[nipu bhai mcq 414]*  
    (a) Cost of similar projects already completed.  
    (b) Cost of the base model of the present project.  
    (c) Cost of the project with the base minimum profit.  
@@ -1437,7 +1428,7 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    answer: a — Cost of similar projects already completed.
    explanation: A base estimate is made from the cost of similar projects already completed (analogy).
 
-26. **Recorded software attributes can be used in the following endeavors:** *[nipu bhai mcq 414]*  
+25. **Recorded software attributes can be used in the following endeavors:** *[nipu bhai mcq 414]*  
    (i) Cost and schedule estimates.
    (ii) Software product reliability predictions.
    (iii) Managing the development process.
@@ -1451,7 +1442,7 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    answer: c — (i), (ii) and (iii)
    explanation: Recorded attributes are used for cost/schedule estimates, reliability prediction and managing the process.
 
-27. **The COCOMO model was introduced in the book title "Software Engineering Economics" authorised by** *[nipu bhai mcq 415]*  
+26. **The COCOMO model was introduced in the book title "Software Engineering Economics" authorised by** *[nipu bhai mcq 415]*  
    (a) Abraham Silberschatz  
    (b) Barry Boehm  
    (c) C. J. Date  
@@ -1460,7 +1451,7 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    answer: b — Barry Boehm
    explanation: Barry Boehm introduced COCOMO in his 1981 book "Software Engineering Economics".
 
-28. **McCabe's cyclomatic metric V(G) of a graph G with n vertices, e edges and p connected component is** *[nipu bhai mcq 416]*  
+27. **McCabe's cyclomatic metric V(G) of a graph G with n vertices, e edges and p connected component is** *[nipu bhai mcq 416]*  
    (a) e  
    (b) n  
    (c) e – n + p  
@@ -1469,7 +1460,7 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    answer: d — e – n + 2p  
    explanation: McCabe's Cyclomatic Complexity is a quantitative measure of the logical complexity of a program. It is a metric used in software engineering to indicate the number of linearly independent paths through a program's source code.
 
-29. **Software measurement is useful to** *[nipu bhai mcq 418]*  
+28. **Software measurement is useful to** *[nipu bhai mcq 418]*  
    (a) indicate quality of the product  
    (b) track progress  
    (c) form a baseline for estimation and prediction  
@@ -1478,7 +1469,7 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    answer: d — all of the above.  
    explanation: Software measurement is useful to indicate quality of the product, track progress, assess productivity and form a baseline for estimation and prediction.
 
-30. **The activity that distributes estimated effort across the planned project duration by allocating the effort to specific software developing tasks is ________.** *[nipu bhai mcq 420]*  
+29. **The activity that distributes estimated effort across the planned project duration by allocating the effort to specific software developing tasks is ________.** *[nipu bhai mcq 420]*  
    (a) Project scheduling  
    (b) Detailed schedule  
    (c) Macroscopic schedule  
@@ -1487,7 +1478,7 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    answer: a — Project scheduling  
    explanation: Software project scheduling is the process of allocating anticipated effort to specific software developing activities and distributing it across the project's intended length. A macroscopic schedule is created in the early phases of project planning.
 
-31. **Who proposed Function Points?** *[nipu bhai mcq 422]*  
+30. **Who proposed Function Points?** *[nipu bhai mcq 422]*  
    (a) Albrecht  
    (b) Jacobson  
    (c) Boehm  
@@ -1496,7 +1487,7 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    answer: a — Albrecht  
    explanation: Since Albrecht presented functional points in 1979, hundreds of books and articles have been produced on the subject.
 
-32. **What is the full form of the "COCOMO" model?** *[nipu bhai mcq 423]*  
+31. **What is the full form of the "COCOMO" model?** *[nipu bhai mcq 423]*  
    (a) Cost Constructive Estimation Model  
    (b) Constructive Cost Estimation Model  
    (c) Constructive Case Estimation Model  
@@ -1505,7 +1496,7 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    answer: b — Constructive Cost Estimation Model  
    explanation: The Cocomo (Constructive Cost Model) regression model is based on the number of lines of code. It is a procedural cost estimate model that is frequently used as a method of accurately estimating size, effort, cost, duration, and quality for a project completion.
 
-33. **________ is an indirect measure of software development process.** *[nipu bhai mcq 424]*  
+32. **________ is an indirect measure of software development process.** *[nipu bhai mcq 424]*  
    (a) Cost  
    (b) Effort Applied  
    (c) Efficiency  
@@ -1514,7 +1505,7 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    answer: c — Efficiency  
    explanation: Efficiency is an indirect measure. Indirect measures also include products like maintainability, quality, functionality, complexity, reliability, and many more.
 
-34. **Which of the following is a systematic attempt to specify threats to the project plan?** *[nipu bhai mcq 428]*  
+33. **Which of the following is a systematic attempt to specify threats to the project plan?** *[nipu bhai mcq 428]*  
    (a) Risk identification  
    (b) Performance risk  
    (c) Support risk  

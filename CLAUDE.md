@@ -235,7 +235,7 @@ Current counts, re-derived with the RULE 1c prefix test:
 | `1. All-previous-year-answer/mcq-answers/` | 4,476 | **4,476** | 0 | 15 |
 | `2. All-previous-year-question/written/` | 3,540 | **3,540** | 0 | 101 |
 | `1. All-previous-year-answer/written-answers/` | 3,540 | **3,540** | 0 | 88 |
-| `3. Practice mcq questions/` (per file) | 3,391 | 0 | 3,391 | 0 |
+| `3. Practice mcq questions/` (per file) | 3,368 | 0 | 3,368 | 0 |
 
 So for these four folders the report's total now **equals** the sum of the `## Subtopic (N)` headings. Keep running the RULE 1c prefix test anyway — it is what catches a practice question that was filed in the wrong folder.
 
@@ -300,7 +300,7 @@ So this is a **prefix test, not a substring test**. `"nipu bhai mcq" in part` is
 
 **Match the tag with a non-greedy regex**: `\*\[(.+?)\]\*`. `\*\[([^\]]+)\]\*` silently misses every merged tag, because in `*[A], [B]*` the first `]` is followed by `,` and not `*` — that one mistake misclassified 616 questions.
 
-Current split of the 7,867 MCQ questions, now that the two kinds live in different folders:
+Current split of the 7,844 MCQ questions, now that the two kinds live in different folders:
 
 | Class | Questions | Lives in |
 |---|---|---|
@@ -308,16 +308,16 @@ Current split of the 7,867 MCQ questions, now that the two kinds live in differe
 | previous-year, from the book | 1,100 | `2. All-previous-year-question/mcq/` |
 | no tag yet — tag it when you touch it, counted as previous-year | 15 | `2. All-previous-year-question/mcq/` |
 | **previous-year total** | **4,476** | **`2. All-previous-year-question/mcq/`** |
-| book practice only | 3,231 | `3. Practice mcq questions/` |
+| book practice only | 3,208 | `3. Practice mcq questions/` |
 | coaching centre model test only | 106 | `3. Practice mcq questions/` |
 | both a book tag and a coaching-centre tag | 54 | `3. Practice mcq questions/` |
-| **practice total** | **3,391** | **`3. Practice mcq questions/`** |
+| **practice total** | **3,368** | **`3. Practice mcq questions/`** |
 
 Three consequences that are easy to get wrong:
 
 - **`Suggestion/` statistics and all four count reports must exclude the non-exam questions.** They are ~39% of the MCQ questions and came from no exam, so counting them inflates topic frequency and makes a suggestion sheet lie. See **Regenerating the count report** under RULE 1.
 - **The folder is now a consequence of the tag, not a substitute for it.** Classify with the tag, then file the question: a previous-year question goes to `2. All-previous-year-question/mcq/` + `1. All-previous-year-answer/mcq-answers/`, a practice question to `3. Practice mcq questions/` (both files — question-only and with-answer). Never classify by which folder a question happens to sit in; that is how a mis-filed question survives.
-- **Dedupe still has to look across both folders.** 1,353 questions are already merged, and some of those merges proved that a book question and a bank past-paper question were the same question. Now that they sit apart, a new question must be checked against `2. All-previous-year-question/mcq/` *and* `3. Practice mcq questions/`. When a practice question turns out to be a real past paper, it moves into the bank with both tags, exactly as the book-sourced past papers did.
+- **Dedupe still has to look across both folders.** 1,360 questions are already merged, and some of those merges proved that a book question and a bank past-paper question were the same question. Now that they sit apart, a new question must be checked against `2. All-previous-year-question/mcq/` *and* `3. Practice mcq questions/`. When a practice question turns out to be a real past paper, it moves into the bank with both tags, exactly as the book-sourced past papers did.
 
 Tags are spelled out in full, never as acronyms — see **RULE 1d**.
 
@@ -405,8 +405,8 @@ The book printed these with the post missing, garbled or ambiguous, so they were
 
 ```
 3. Practice mcq questions/
-  question/<topic>.md    3,391 questions in 24 topic files — question + options only
-  answer/<topic>.md      3,391 questions in 24 topic files — + answer + explanation
+  question/<topic>.md    3,368 questions in 24 topic files — question + options only
+  answer/<topic>.md      3,368 questions in 24 topic files — + answer + explanation
 ```
 
 **One file per topic, not one big file**, and the file names are the bank's own topic names — `database.md`, `dld.md`, `oop.md` … — so `3. Practice mcq questions/question/database.md` is the practice counterpart of `2. All-previous-year-question/mcq/database.md`. A topic file exists only if that topic actually has practice questions; all 24 topics have some now.

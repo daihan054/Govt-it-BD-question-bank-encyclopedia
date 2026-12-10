@@ -1,9 +1,9 @@
 <!-- TOC START -->
-**Table of Contents** — 3 subtopics · 53 questions
+**Table of Contents** — 3 subtopics · 52 questions
 
 MCQ **practice questions** for **Computer Fundamentals** — with answers and explanations. These came from no real exam, so they are kept out of `2. All-previous-year-question/mcq/` and are never counted in the previous-year count reports.
 
-- [Computer Fundamentals & Generations (33)](#computer-fundamentals--generations-33)
+- [Computer Fundamentals & Generations (32)](#computer-fundamentals--generations-32)
 - [Hardware Components & Peripherals (17)](#hardware-components--peripherals-17)
 - [Software Types & Classification (3)](#software-types--classification-3)
 
@@ -11,7 +11,7 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
 
 ---
 
-## Computer Fundamentals & Generations (33)
+## Computer Fundamentals & Generations (32)
 
 1. **Which of the following computers is least powerful?** *[nipu bhai mcq 195]*  
    (a) Minicomputer  
@@ -40,16 +40,7 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    answer: d — Useful over wider ranges of problem types
    explanation: Digital computers can be programmed to solve almost any kind of problem, while an analog computer is built for a narrow set of problems.
 
-4. **In which aspect are analog computers better than digital?** *[nipu bhai mcq clouditorg exam]*  
-   (a) Speed  
-   (b) Accuracy  
-   (c) Reliability  
-   (d) Automatic
-
-   answer: a — Speed
-   explanation: Analog computers work on continuous signals and compute in parallel, so they are faster; digital computers are more accurate (the source key said Accuracy, which is wrong).
-
-5. **Fourth-generation computers are mainly based on:** *[nipu bhai mcq clouditorg exam]*  
+4. **Fourth-generation computers are mainly based on:** *[nipu bhai mcq clouditorg exam]*  
    (a) Vacuum tubes  
    (b) Transistors  
    (c) VLSI circuits  
@@ -58,7 +49,7 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    answer: c — VLSI circuits
    explanation: Generation 1 used vacuum tubes, 2 transistors, 3 integrated circuits, 4 VLSI, and generation 5 is based on artificial intelligence.
 
-6. **Which of the following is NOT one of the main functional units of a computer?** *[nipu bhai mcq clouditorg exam]*  
+5. **Which of the following is NOT one of the main functional units of a computer?** *[nipu bhai mcq clouditorg exam]*  
    (a) Input unit  
    (b) Arithmetic & Logic Unit  
    (c) Control unit  
@@ -67,7 +58,7 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    answer: d — Compiler
    explanation: The functional units are input, memory, ALU, control and output. A compiler is software, not a hardware functional unit.
 
-7. **Super computers are mainly useful for** *[nipu bhai mcq 712]*  
+6. **Super computers are mainly useful for** *[nipu bhai mcq 712]*  
    (a) Mathematical intensive scientific applications  
    (b) Data-retrieval operations  
    (c) Input-output intensive processing  
@@ -76,7 +67,7 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    answer: a — Mathematical intensive scientific applications  
    explanation: A supercomputer is a computer with a high level of performance compared to a general-purpose computer. Performance of a supercomputer is measured in floating-point operations per second (FLOPS) instead of million instructions per second (MIPS).
 
-8. **A digital computer did not score over, an analog computer in terms of** *[nipu bhai mcq 712]*  
+7. **A digital computer did not score over, an analog computer in terms of** *[nipu bhai mcq 712]*  
    (a) speed  
    (b) accuracy  
    (c) reliability  
@@ -85,7 +76,7 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    answer: b — accuracy  
    explanation: The basic difference between analog and digital computers is the type of data they process. Digital computer process data which is binary, i.e. in the form of 0 and 1. Analog computers operate on mathematical variables in the form of physical quantities that are continuously varying.
 
-9. **In analog computer** *[nipu bhai mcq 712]*  
+8. **In analog computer** *[nipu bhai mcq 712]*  
    (a) input is first converted to digital form  
    (b) input is never converted to digital form  
    (c) output is displayed in digital form  
@@ -94,7 +85,7 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    answer: a — input is first converted to digital form  
    explanation: An analog computer works directly on continuously changing physical quantities such as voltage, pressure or temperature, and its output is also continuous, usually shown on a dial or a graph. NOTE: the book keys option (a), but an analog machine does not convert its input to digital form at all — by that definition option (b) is the correct statement, so this answer key should be reviewed.
 
-10. **Which of the following is the first generation of computer?** *[nipu bhai mcq 712]*  
+9. **Which of the following is the first generation of computer?** *[nipu bhai mcq 712]*  
    (a) EDSAC  
    (b) IBM-1401  
    (c) CDC-1604  
@@ -103,7 +94,7 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    answer: a — EDSAC  
    explanation: The Electronic Delay Storage Automatic Calculator (EDSAC), developed at Britain’s Cambridge University, ran its first programs in 1949. It became the first stored-program computer in regular use, heralding the transition from test to tool.
 
-11. **Chief component of first generation computer was** *[nipu bhai mcq 712]*  
+10. **Chief component of first generation computer was** *[nipu bhai mcq 712]*  
    (a) transistors  
    (b) vacuum tubes and valves  
    (c) integrated circuits  
@@ -112,7 +103,7 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    answer: b — vacuum tubes and valves  
    explanation: The computers of first generation used vacuum tubes as the basic components for memory and circuitry for CPU (Central Processing Unit).
 
-12. **Modern Computer are very reliable but they are not** *[nipu bhai mcq 713]*  
+11. **Modern Computer are very reliable but they are not** *[nipu bhai mcq 713]*  
    (a) fast  
    (b) powerful  
    (c) infallible  
@@ -121,7 +112,7 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    answer: c — infallible  
    explanation: Modern Computers are very reliable but they are not Infallible. A computer is a device that can be instructed to carry out sequences of arithmetic or logical operations automatically via computer programming. Modern computers have the ability to follow generalized sets of operations, called programs. These programs enable computers to perform an extremely wide range of tasks.
 
-13. **Which of the following required large computer memory?** *[nipu bhai mcq 713]*  
+12. **Which of the following required large computer memory?** *[nipu bhai mcq 713]*  
    (a) imaging  
    (b) graphics  
    (c) voice  
@@ -130,7 +121,7 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    answer: d — all of them  
    explanation: Images, graphics and voice are all stored as large streams of samples or pixels rather than as a few characters, so each of them eats far more memory than plain text. All three therefore need a large computer memory.
 
-14. **Super Computer was invented by** *[nipu bhai mcq 714]*  
+13. **Super Computer was invented by** *[nipu bhai mcq 714]*  
    (a) J.H. Van Tassel  
    (b) J.C Perrier  
    (c) W.L. Judson  
@@ -139,7 +130,7 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    answer: a — J.H. Van Tassel  
    explanation: The book credits J. H. Van Tassel with the invention of the supercomputer. (In common computing history Seymour Cray is called the father of supercomputing, so remember this one as the book's keyed answer.)
 
-15. **Second Generations computers were developed during** *[nipu bhai mcq 714]*  
+14. **Second Generations computers were developed during** *[nipu bhai mcq 714]*  
    (a) 1949 to 1955  
    (b) 1956 to 1965  
    (c) 1965 to 1970  
@@ -148,7 +139,7 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    answer: c — 1965 to 1970  
    explanation: The period of second generation was from 1959-1965. In this generation, transistors were used that were cheaper, consumed less power, more compact in size, more reliable and faster than the first generation machines made of vacuum tubes.
 
-16. **The special files of DOS are** *[nipu bhai mcq 715]*  
+15. **The special files of DOS are** *[nipu bhai mcq 715]*  
    (a) COM  
    (b) EXE  
    (c) BATCH  
@@ -157,7 +148,7 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    answer: d — all of them  
    explanation: In MS-DOS the special “executable” file types are .COM, .EXE and .BAT (batch) files — the command interpreter can run all three directly, so all of them count as DOS's special files.
 
-17. **One computer that is not considered a portable computer is** *[nipu bhai mcq 715]*  
+16. **One computer that is not considered a portable computer is** *[nipu bhai mcq 715]*  
    (a) minicomputer  
    (b) a laptop computer  
    (c) both a and b  
@@ -166,7 +157,7 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    answer: a — minicomputer  
    explanation: One computer that is not considered a portable is Minicomputer. In the sense that they can be moved relatively easily, yes, but most times when people are thinking of portable computers they're thinking of a machine that can run on battery power with its own monitor in tow. A mini oc has neither of those crucial features.
 
-18. **Most important advantages of an IC is its** *[nipu bhai mcq 717], [nipu bhai mcq 718]*  
+17. **Most important advantages of an IC is its** *[nipu bhai mcq 717], [nipu bhai mcq 718]*  
    (a) easy replacement in case of circuit failure  
    (b) extremely high reliability  
    (c) reduced cost  
@@ -175,7 +166,7 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    answer: b — extremely high reliability  
    explanation: Because every component inside an integrated circuit is formed on one piece of silicon with no soldered joints or loose wires to fail, an IC is far more reliable than the same circuit built from separate parts. NOTE: the same question appears again later in the book keyed to “reduced cost”, so the two keys disagree — reliability is the answer usually accepted.
 
-19. **The act of retrieving existing data from memory is called** *[nipu bhai mcq 717]*  
+18. **The act of retrieving existing data from memory is called** *[nipu bhai mcq 717]*  
    (a) read-out  
    (b) read from  
    (c) read  
@@ -184,7 +175,7 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    answer: d — all of them  
    explanation: Fetching data that is already stored in memory is called reading, and all three wordings — read, read from, read-out — are used for the same operation, so all of them are correct.
 
-20. **All modern computer operate on** *[nipu bhai mcq 717]*  
+19. **All modern computer operate on** *[nipu bhai mcq 717]*  
    (a) information  
    (b) floppies  
    (c) data  
@@ -193,7 +184,7 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    answer: c — data  
    explanation: Every modern computer takes in raw facts and figures — data — processes them and produces information as the result. So the machine operates on data; information is what comes out of the processing.
 
-21. **The first electronic computer in the world was** *[nipu bhai mcq 718]*  
+20. **The first electronic computer in the world was** *[nipu bhai mcq 718]*  
    (a) UNIVAC  
    (b) EDVAC  
    (c) ENIAC  
@@ -202,7 +193,7 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    answer: c — ENIAC  
    explanation: ENIAC (Electronic Numerical Integrator and Computer, 1946) is counted as the world's first general-purpose electronic computer. EDVAC and UNIVAC came after it.
 
-22. **Which statement is valid about computer program?** *[nipu bhai mcq 718]*  
+21. **Which statement is valid about computer program?** *[nipu bhai mcq 718]*  
    (a) it is understood by a computer  
    (b) it is understood by programmer  
    (c) it is understood user  
@@ -211,7 +202,7 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    answer: d — all of them  
    explanation: A program is written in a language the programmer can read, translated into instructions the computer can execute, and run for the benefit of the user — so in its own way each of the three statements holds, which is why the book keys “all of them”.
 
-23. **An error in computer data is called** *[nipu bhai mcq 719]*  
+22. **An error in computer data is called** *[nipu bhai mcq 719]*  
    (a) chip  
    (b) bug  
    (c) CPU  
@@ -220,7 +211,7 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    answer: b — bug  
    explanation: A mistake or fault in a program or in its data is called a bug, and removing it is called debugging. The name goes back to an actual insect found inside an early electromechanical computer.
 
-24. **Which of the following is the unit to express the memory of a computer?** *[nipu bhai mcq 716]*  
+23. **Which of the following is the unit to express the memory of a computer?** *[nipu bhai mcq 716]*  
    (a) complier  
    (b) bus  
    (c) byte  
@@ -229,7 +220,7 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    answer: c — byte  
    explanation: Memory size is counted in bytes (and in its multiples — kilobyte, megabyte, gigabyte). A compiler is a program, a bus is a set of wires that carry data, and a clone is a copy of a machine, so none of them is a unit of memory.
 
-25. **Which statement is valid?** *[nipu bhai mcq 718]*  
+24. **Which statement is valid?** *[nipu bhai mcq 718]*  
    (a) 1 KB = 1024 bytes  
    (b) 1 MB = 2048 bytes  
    (c) 1 MB = 1000 kilobytes  
@@ -238,7 +229,7 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    answer: a — 1 KB = 1024 bytes  
    explanation: Memory sizes are counted in powers of two, so 1 KB = 2¹⁰ = 1024 bytes, 1 MB = 1024 KB and 1 GB = 1024 MB. That makes only option (a) valid.
 
-26. **Human beings are referred to as Homosapinens, which device is called Silicon Sapiens?** *[nipu bhai mcq 711]*  
+25. **Human beings are referred to as Homosapinens, which device is called Silicon Sapiens?** *[nipu bhai mcq 711]*  
    (a) monitor  
    (b) hardware  
    (c) robot  
@@ -247,7 +238,7 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    answer: d — computer  
    explanation: The computer is nicknamed “Silicon Sapiens” because, like a thinking human being, it takes in information, processes it and produces a result — but its “brain” is built from silicon chips instead of living cells.
 
-27. **A term associated with the comparison of processing speeds of different computer system is** *[nipu bhai mcq 714]*  
+26. **A term associated with the comparison of processing speeds of different computer system is** *[nipu bhai mcq 714]*  
    (a) EFTS  
    (b) MPG  
    (c) MIPS  
@@ -256,7 +247,7 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    answer: c — MIPS  
    explanation: MIPS Stands for "Million Instructions Per Second." It is a method of measuring the raw speed of a computer's processor
 
-28. **What is meant by a dedicated computer?** *[nipu bhai mcq 715]*  
+27. **What is meant by a dedicated computer?** *[nipu bhai mcq 715]*  
    (a) which is used by one person only  
    (b) which is assigned one and only task  
    (c) which uses one kind of software  
@@ -265,7 +256,7 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    answer: b — which is assigned one and only task  
    explanation: Dedicated computer is which is assigned one and only one task. A dedicated server is a single computer in a network reserved for serving the needs of the network. For example, some networks require that one computer be set aside to manage communications between all the other computers. A dedicated server could also be a computer that manages printer resources.
 
-29. **UNIVAC is** *[nipu bhai mcq 713]*  
+28. **UNIVAC is** *[nipu bhai mcq 713]*  
    (a) Universal Automatic Computer  
    (b) Universal Array Computer  
    (c) Unique Automatic Computer  
@@ -274,7 +265,7 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    answer: a — Universal Automatic Computer  
    explanation: UNIVAC (Universal Automatic Computer) is a line of electronic digital stored-program computers starting with the products of the Eckert–Mauchly Computer Corporation. Later the name was applied to a division of the Remington Rand company and successor organizations.
 
-30. **A typical modern computer uses** *[nipu bhai mcq 712]*  
+29. **A typical modern computer uses** *[nipu bhai mcq 712]*  
    (a) Magnetic cores for secondary storage  
    (b) LSI chips  
    (c) Magnetic tape for primary memory  
@@ -283,7 +274,7 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    answer: b — LSI chips  
    explanation: Large-scale integration (LSI) is the process of integrating or embedding thousands of transistors on a single silicon semiconductor microchip.
 
-31. **In how many generations a computer can be classified** *[nipu bhai mcq 711]*  
+30. **In how many generations a computer can be classified** *[nipu bhai mcq 711]*  
    (a) 3  
    (b) 4  
    (c) 5  
@@ -292,7 +283,7 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    answer: c — 5  
    explanation: There is 5 generation of computer available till now. 1st Generation of Computer → The period of first generation: 1946-1959. Vacuum tube based. 2nd Generation of Computer → The period of second generation: 1959-1965. Transistor based. 3rd Generation of Computer → The period of third generation: 1965-1971. Integrated Circuit based. 4th Generation of Computer → The period of fourth generation: 1971-1980. VLSI microprocessor based. 5th Generation of Computer → The period of fifth generation: 1980-onwards. ULSI microprocessor based.
 
-32. **First generation of computer was based on which technology?** *[nipu bhai mcq 711]*  
+31. **First generation of computer was based on which technology?** *[nipu bhai mcq 711]*  
    (a) Transistor  
    (b) LSI  
    (c) VLSI  
@@ -301,7 +292,7 @@ MCQ **practice questions** for **Computer Fundamentals** — with answers and ex
    answer: d — Vaccum Tube  
    explanation: First-generation computers used vacuum tubes and magnetic drums. They were large, expensive, power-hungry, and produced much heat. They used machine language, processed one problem at a time, and used punched cards/paper tape for input and printouts for output. \*\*Examples:\*\* ENIAC and UNIVAC. 5. Arithmetic logic unit I. perform arithmetic operations II. store data III. perform comparison IV. communicate with input devices from above the correct one is [nipu bhai mcq 711] a) I only b) II only c) I and II only d) I and III only Ans: d An arithmetic logic unit (ALU) is a combinational digital electronic circuit that performs arithmetic and bitwise operations on integer binary numbers.
 
-33. **In the third Generation of computers** *[nipu bhai mcq 717]*  
+32. **In the third Generation of computers** *[nipu bhai mcq 717]*  
    (a) distributed data processing first became popular  
    (b) an operating system was first developed  
    (c) high level procedural language were first used  

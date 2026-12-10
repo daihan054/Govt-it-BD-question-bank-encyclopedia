@@ -1,12 +1,12 @@
 <!-- TOC START -->
-**Table of Contents** — 8 subtopics · 214 questions
+**Table of Contents** — 8 subtopics · 212 questions
 
 MCQ **practice questions** for **Computer Network Security** — with answers and explanations. These came from no real exam, so they are kept out of `2. All-previous-year-question/mcq/` and are never counted in the previous-year count reports.
 
-- [Cyber Attacks & Threats (79)](#cyber-attacks--threats-79)
+- [Cyber Attacks & Threats (78)](#cyber-attacks--threats-78)
 - [Cryptography (70)](#cryptography-70)
 - [Security Principles (CIA Triad) (34)](#security-principles-cia-triad-34)
-- [Malware & Security Threats (11)](#malware--security-threats-11)
+- [Malware & Security Threats (10)](#malware--security-threats-10)
 - [Security Devices & Firewalls (7)](#security-devices--firewalls-7)
 - [Cyber Ethics & Cyber Law (5)](#cyber-ethics--cyber-law-5)
 - [Security Protocols (4)](#security-protocols-4)
@@ -16,7 +16,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
 ---
 
-## Cyber Attacks & Threats (79)
+## Cyber Attacks & Threats (78)
 
 1. **An attack that floods a server with traffic from many sources is** *[nipu bhai mcq clouditorg exam]*  
    (a) phishing  
@@ -45,16 +45,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: a — phishing
    explanation: Phishing uses social engineering.
 
-4. **An attacker sits between the sender and receiver and captures the information and retransmits it to the receiver after some time without altering the information. This attack is called as?** *[nipu bhai mcq clouditorg exam]*  
-   (a) Simple attack  
-   (b) Denial of service attack  
-   (c) Masquerade attack  
-   (d) Complex attack
-
-   answer: b — Denial of service attack
-   explanation: Per the PDF key: Denial of service attack. Note: the description matches a replay attack, which is not listed, so this key looks doubtful.
-
-5. **An attacker puts false entries into a DNS server's cache so that users who type a real website name are sent to a fake site. This is called:** *[nipu bhai mcq clouditorg exam]*  
+4. **An attacker puts false entries into a DNS server's cache so that users who type a real website name are sent to a fake site. This is called:** *[nipu bhai mcq clouditorg exam]*  
    (a) DNS poisoning  
    (b) Packet sniffing  
    (c) Replay attack  
@@ -63,7 +54,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: a — DNS poisoning
    explanation: DNS poisoning (spoofing) gives false name-to-IP answers; DNSSEC helps to prevent it.
 
-6. **In IP spoofing, what does the attacker fake?** *[nipu bhai mcq clouditorg exam]*  
+5. **In IP spoofing, what does the attacker fake?** *[nipu bhai mcq clouditorg exam]*  
    (a) The user's password  
    (b) The source IP address of the packets  
    (c) The hash value  
@@ -72,7 +63,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: b — The source IP address of the packets
    explanation: The attacker changes the source IP to hide their identity or pretend to be a trusted machine.
 
-7. **Which pairing of attack type and example is correct?** *[nipu bhai mcq clouditorg exam]*  
+6. **Which pairing of attack type and example is correct?** *[nipu bhai mcq clouditorg exam]*  
    (a) Passive: packet sniffing; Active: man-in-the-middle  
    (b) Passive: MITM; Active: eavesdropping  
    (c) Passive: DoS; Active: eavesdropping  
@@ -81,7 +72,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: a — Passive: packet sniffing; Active: man-in-the-middle
    explanation: Passive attacks only listen (sniffing, eavesdropping); active attacks change data or disturb the service (DoS, MITM, replay, spoofing).
 
-8. **An attacker steals a logged-in user's session ID through XSS and then acts as that user without knowing the password. This attack is:** *[nipu bhai mcq clouditorg exam]*  
+7. **An attacker steals a logged-in user's session ID through XSS and then acts as that user without knowing the password. This attack is:** *[nipu bhai mcq clouditorg exam]*  
    (a) Ransomware  
    (b) Session hijacking  
    (c) Brute force attack  
@@ -90,7 +81,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: b — Session hijacking
    explanation: Session hijacking steals the session ID or cookie; HTTPS, HttpOnly/Secure cookies, timeouts and a new session ID after login are the defences.
 
-9. **Which of the following is a passive attack?** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+8. **Which of the following is a passive attack?** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) DoS  
    (b) IP spoofing  
    (c) Packet sniffing  
@@ -99,7 +90,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: c — Packet sniffing
    explanation: A passive attack only listens or watches; it does not change data or disturb the service.
 
-10. **Which of the following is an active attack?** *[nipu bhai mcq clouditorg exam]*  
+9. **Which of the following is an active attack?** *[nipu bhai mcq clouditorg exam]*  
    (a) Eavesdropping  
    (b) Packet sniffing  
    (c) Traffic monitoring  
@@ -108,7 +99,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: d — Replay attack
    explanation: Active attacks change data or disturb the service; replay resends an old valid message.
 
-11. **What is the main difference between DoS and DDoS?** *[nipu bhai mcq clouditorg exam]*  
+10. **What is the main difference between DoS and DDoS?** *[nipu bhai mcq clouditorg exam]*  
    (a) DoS is always stronger  
    (b) DDoS uses only one source  
    (c) DDoS encrypts data  
@@ -117,7 +108,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: d — DDoS uses many sources at the same time
    explanation: A DDoS attack is launched from many computers, often a botnet.
 
-12. **Which protection helps most against a man-in-the-middle (MITM) attack?** *[nipu bhai mcq clouditorg exam]*  
+11. **Which protection helps most against a man-in-the-middle (MITM) attack?** *[nipu bhai mcq clouditorg exam]*  
    (a) HTTP  
    (b) HTTPS/TLS  
    (c) FTP  
@@ -126,7 +117,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: b — HTTPS/TLS
    explanation: TLS with a valid certificate encrypts the traffic and authenticates the server.
 
-13. **Phishing is:** *[nipu bhai mcq clouditorg exam]*  
+12. **Phishing is:** *[nipu bhai mcq clouditorg exam]*  
    (a) A method of data compression  
    (b) A type of hardware failure  
    (c) A backup technique  
@@ -135,7 +126,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: d — A fake email or website that tricks users into giving secret information
    explanation: Phishing uses fake messages or sites that look real to steal passwords or card numbers.
 
-14. **Why are passive attacks such as sniffing hard to notice?** *[nipu bhai mcq clouditorg exam]*  
+13. **Why are passive attacks such as sniffing hard to notice?** *[nipu bhai mcq clouditorg exam]*  
    (a) They always delete log files  
    (b) They do not change the data or disturb the service  
    (c) They only happen at night  
@@ -144,7 +135,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: b — They do not change the data or disturb the service
    explanation: The victim sees no change; encryption is the main defence.
 
-15. **An attacker records a valid payment request and sends it again later. Which control stops this even if the message is encrypted?** *[nipu bhai mcq clouditorg exam]*  
+14. **An attacker records a valid payment request and sends it again later. Which control stops this even if the message is encrypted?** *[nipu bhai mcq clouditorg exam]*  
    (a) A proxy cache  
    (b) A nonce or timestamp  
    (c) A bigger hard disk  
@@ -153,7 +144,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: b — A nonce or timestamp
    explanation: Nonces, timestamps or sequence numbers make an old message be rejected.
 
-16. **ARP spoofing can be carried out only by an attacker who is:** *[nipu bhai mcq clouditorg exam]*  
+15. **ARP spoofing can be carried out only by an attacker who is:** *[nipu bhai mcq clouditorg exam]*  
    (a) In the same local network (LAN)  
    (b) Anywhere on the internet  
    (c) Only inside the DNS server  
@@ -162,7 +153,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: a — In the same local network (LAN)
    explanation: ARP works at Layer 2 inside a LAN and has no authentication.
 
-17. **Why is a DDoS attack harder to stop than a simple DoS attack with IP-based blocking?** *[nipu bhai mcq clouditorg exam]*  
+16. **Why is a DDoS attack harder to stop than a simple DoS attack with IP-based blocking?** *[nipu bhai mcq clouditorg exam]*  
    (a) It uses stronger encryption  
    (b) The traffic comes from thousands of different IP addresses  
    (c) It never uses a botnet  
@@ -171,7 +162,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: b — The traffic comes from thousands of different IP addresses
    explanation: Blocking one source does not help when the attack is spread over many sources; CDN, scrubbing and rate limiting are used.
 
-18. **A DDoS attack makes a website unreachable but steals no data. It is best classified as:** *[nipu bhai mcq clouditorg exam]*  
+17. **A DDoS attack makes a website unreachable but steals no data. It is best classified as:** *[nipu bhai mcq clouditorg exam]*  
    (a) An active attack on availability  
    (b) An active attack on integrity  
    (c) A passive attack on availability  
@@ -180,7 +171,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: a — An active attack on availability
    explanation: DDoS disturbs the service (active) and hits the Availability goal of the CIA Triad.
 
-19. **A firewall** *[nipu bhai mcq clouditorg exam]*  
+18. **A firewall** *[nipu bhai mcq clouditorg exam]*  
    (a) stores user emails  
    (b) converts names to IP  
    (c) filters network traffic using security rules  
@@ -189,7 +180,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: c — filters network traffic using security rules
    explanation: It allows or blocks traffic.
 
-20. **Where is a firewall normally placed?** *[nipu bhai mcq clouditorg exam]*  
+19. **Where is a firewall normally placed?** *[nipu bhai mcq clouditorg exam]*  
    (a) Between a trusted network and an untrusted network (like the internet)  
    (b) Between the keyboard and the monitor  
    (c) Only on the printer  
@@ -198,7 +189,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: a — Between a trusted network and an untrusted network (like the internet)
    explanation: A firewall filters the traffic that passes between the inside network and the outside network using rules.
 
-21. **Which system monitors the activity of a single computer (host) and alerts about suspicious behaviour?** *[nipu bhai mcq clouditorg exam]*  
+20. **Which system monitors the activity of a single computer (host) and alerts about suspicious behaviour?** *[nipu bhai mcq clouditorg exam]*  
    (a) HIDS  
    (b) NIDS  
    (c) WAF  
@@ -207,7 +198,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: a — HIDS
    explanation: HIDS watches one host; NIDS watches a whole network.
 
-22. **Which device stands between users and the internet, can hide the user's IP address and store web pages in a cache?** *[nipu bhai mcq clouditorg exam]*  
+21. **Which device stands between users and the internet, can hide the user's IP address and store web pages in a cache?** *[nipu bhai mcq clouditorg exam]*  
    (a) Proxy server  
    (b) Hub  
    (c) Modem  
@@ -216,7 +207,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: a — Proxy server
    explanation: A (forward) proxy sends requests on behalf of users, hides their IP, caches pages and can filter websites.
 
-23. **What is the main job of a firewall?** *[nipu bhai mcq clouditorg exam]*  
+22. **What is the main job of a firewall?** *[nipu bhai mcq clouditorg exam]*  
    (a) To encrypt all files  
    (b) To allow or block network traffic using rules  
    (c) To remove viruses from files  
@@ -225,7 +216,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: b — To allow or block network traffic using rules
    explanation: A firewall sits between a trusted and an untrusted network and filters traffic by rules.
 
-24. **An IDS (Intrusion Detection System) will:** *[nipu bhai mcq clouditorg exam]*  
+23. **An IDS (Intrusion Detection System) will:** *[nipu bhai mcq clouditorg exam]*  
    (a) Detect suspicious activity and send an alert  
    (b) Encrypt the traffic  
    (c) Automatically block every attack  
@@ -234,7 +225,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: a — Detect suspicious activity and send an alert
    explanation: IDS is passive: it detects and alerts but does not stop the attack.
 
-25. **Which device detects an attack and also blocks it automatically?** *[nipu bhai mcq clouditorg exam]*  
+24. **Which device detects an attack and also blocks it automatically?** *[nipu bhai mcq clouditorg exam]*  
    (a) Hub  
    (b) Sniffer  
    (c) IPS  
@@ -243,7 +234,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: c — IPS
    explanation: An IPS sits inline in the traffic path, so it can block the malicious traffic.
 
-26. **Why can an IPS block an attack while an IDS only raises an alert?** *[nipu bhai mcq clouditorg exam]*  
+25. **Why can an IPS block an attack while an IDS only raises an alert?** *[nipu bhai mcq clouditorg exam]*  
    (a) An IDS cannot read packets  
    (b) An IPS sits inline in the traffic path  
    (c) An IDS works only on Wi-Fi  
@@ -252,7 +243,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: b — An IPS sits inline in the traffic path
    explanation: Because all traffic passes through the IPS, it can drop malicious packets automatically; an IDS only watches and reports.
 
-27. **Which security tool is specially designed to protect web applications from attacks like SQL injection and XSS?** *[nipu bhai mcq clouditorg exam]*  
+26. **Which security tool is specially designed to protect web applications from attacks like SQL injection and XSS?** *[nipu bhai mcq clouditorg exam]*  
    (a) WAF  
    (b) ARP  
    (c) DHCP  
@@ -261,7 +252,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: a — WAF
    explanation: A Web Application Firewall inspects HTTP/HTTPS requests to web apps.
 
-28. **A reverse proxy is placed:** *[nipu bhai mcq clouditorg exam]*  
+27. **A reverse proxy is placed:** *[nipu bhai mcq clouditorg exam]*  
    (a) In front of servers to protect them and share the load  
    (b) Inside the CPU  
    (c) Between users and their own laptop  
@@ -270,7 +261,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: a — In front of servers to protect them and share the load
    explanation: A reverse proxy receives outside requests for the real servers and can balance the load.
 
-29. **Which firewall type adds deep packet inspection (DPI) and threat prevention?** *[nipu bhai mcq clouditorg exam]*  
+28. **Which firewall type adds deep packet inspection (DPI) and threat prevention?** *[nipu bhai mcq clouditorg exam]*  
    (a) Hub  
    (b) Repeater  
    (c) NGFW  
@@ -279,7 +270,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: c — NGFW
    explanation: A Next-Generation Firewall combines DPI, IPS and application control.
 
-30. **A stateful firewall differs from a simple packet filter because it:** *[nipu bhai mcq clouditorg exam]*  
+29. **A stateful firewall differs from a simple packet filter because it:** *[nipu bhai mcq clouditorg exam]*  
    (a) Never blocks anything  
    (b) Only checks the MAC address  
    (c) Remembers active connections  
@@ -288,7 +279,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: c — Remembers active connections
    explanation: A stateful firewall tracks the connection state and allows only valid replies.
 
-31. **Which detection method can discover new, previously unknown attacks, but may also produce more false alarms?** *[nipu bhai mcq clouditorg exam]*  
+30. **Which detection method can discover new, previously unknown attacks, but may also produce more false alarms?** *[nipu bhai mcq clouditorg exam]*  
    (a) Anomaly-based detection  
    (b) Port-based filtering  
    (c) Signature-based detection  
@@ -297,7 +288,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: a — Anomaly-based detection
    explanation: Anomaly-based systems flag unusual behaviour; signature-based systems only match known patterns.
 
-32. **A company's web application is being hit by SQL injection attempts over HTTPS. Which device is the best fit to block these requests?** *[nipu bhai mcq clouditorg exam]*  
+31. **A company's web application is being hit by SQL injection attempts over HTTPS. Which device is the best fit to block these requests?** *[nipu bhai mcq clouditorg exam]*  
    (a) A basic packet-filtering firewall  
    (b) A repeater  
    (c) A WAF  
@@ -306,7 +297,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: c — A WAF
    explanation: A packet filter checks only headers (IP/port); a WAF understands HTTP content and can detect injection.
 
-33. **Which statement about IDS and IPS is correct?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+32. **Which statement about IDS and IPS is correct?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) Both only block  
    (b) IDS detects and alerts; IPS detects and blocks  
    (c) Both only alert  
@@ -315,7 +306,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: b — IDS detects and alerts; IPS detects and blocks  
    explanation: An IPS sits inline and can block attacks automatically.
 
-34. **Which pair consists of two active attacks?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+33. **Which pair consists of two active attacks?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
    (a) Eavesdropping and replay  
    (b) Man-in-the-middle and replay  
    (c) Packet sniffing and MITM  
@@ -324,7 +315,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: b — Man-in-the-middle and replay  
    explanation: Active attacks change data or disturb the service; sniffing and eavesdropping are passive.
 
-35. **Which control stops a replay attack even when the message is encrypted?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+34. **Which control stops a replay attack even when the message is encrypted?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
    (a) A nonce or timestamp  
    (b) A longer key  
    (c) A bigger firewall rule set  
@@ -333,7 +324,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: a — A nonce or timestamp  
    explanation: Nonces and timestamps make the receiver reject an old, repeated message.
 
-36. **In which year the term hacking was coined?** *[nipu bhai mcq 505]*  
+35. **In which year the term hacking was coined?** *[nipu bhai mcq 505]*  
    (a) 1965-67  
    (b) 1955-60  
    (c) 1970-80  
@@ -342,7 +333,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: b — 1955-60  
    explanation: The book dates the coining of 'hacking' to the late 1950s, 1955-60, when it was used at MIT for clever technical tinkering long before it carried any sense of breaking into systems.
 
-37. **From where the term 'hacker' first came to existence?** *[nipu bhai mcq 505]*  
+36. **From where the term 'hacker' first came to existence?** *[nipu bhai mcq 505]*  
    (a) MIT  
    (b) Stanford University  
    (c) California  
@@ -351,7 +342,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: a — MIT  
    explanation: The word 'hacker' first came into use at MIT, where students of the Tech Model Railroad Club and the early computer labs called an ingenious piece of work a hack.
 
-38. **What is the name of the first hacker's conference?** *[nipu bhai mcq 505]*  
+37. **What is the name of the first hacker's conference?** *[nipu bhai mcq 505]*  
    (a) DEFCON  
    (b) OSCON  
    (c) DEVCON  
@@ -360,7 +351,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: a — DEFCON  
    explanation: DEFCON is one of the most popular and largest hacker's as well as a security consultant's conference that takes place every year in Las Vegas, Nevada, where government agents, security professionals, black and white hat hackers from all over the world attend that conference.
 
-39. **______ framework made cracking of vulnerabilities easy like point and click.** *[nipu bhai mcq 527]*  
+38. **______ framework made cracking of vulnerabilities easy like point and click.** *[nipu bhai mcq 527]*  
    (a) .Net  
    (b) Metasploit  
    (c) Zeus  
@@ -369,7 +360,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: b — Metasploit  
    explanation: In the year 2003, the Metasploit framework was released which made finding and cracking of vulnerabilities easy and is used by both white as well as black hat hackers.
 
-40. **Hackers who sometimes violate laws but do not have malicious intent are called:** *[nipu bhai mcq 534]*  
+39. **Hackers who sometimes violate laws but do not have malicious intent are called:** *[nipu bhai mcq 534]*  
    (a) White hat  
    (b) Black hat  
    (c) Grey hat  
@@ -378,7 +369,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: c — Grey hat  
    explanation: Grey hat hackers may probe systems without permission but report vulnerabilities instead of exploiting them. White hats and blue hats operate ethically. Grey hats operate in a legal gray area. Black hats and script kiddies are illegal actors. Red hats focus on offense against malicious hackers. Hacktivists aim for social or political impact rather than personal gain.
 
-41. **Which method of hacking will record all your keystrokes?** *[nipu bhai mcq 513]*  
+40. **Which method of hacking will record all your keystrokes?** *[nipu bhai mcq 513]*  
    (a) Keyhijacking  
    (b) Keyjacking  
    (c) Keylogging  
@@ -387,7 +378,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: c — Keylogging  
    explanation: Keylogging is the method or procedure of recording all the key strokes/keyboard button pressed by the user of that system.
 
-42. **Which of the following is not a cybercrime?** *[nipu bhai mcq 533]*  
+41. **Which of the following is not a cybercrime?** *[nipu bhai mcq 533]*  
    (a) Denial of Service  
    (b) Man in the Middle  
    (c) Malware  
@@ -396,7 +387,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: d — AES  
    explanation: Denial of Service, Man in the Middle, and Malware exploit the system causing a threat to security, hence they are considered as cybercrime. AES (Advanced Encryption Standard provides security by encrypting the data.
 
-43. **Which of the following is used in an attempt to render a computer resource unavailable to its intended users?** *[nipu bhai mcq 490]*  
+42. **Which of the following is used in an attempt to render a computer resource unavailable to its intended users?** *[nipu bhai mcq 490]*  
    (a) botnet process  
    (b) worms attack  
    (c) virus attack  
@@ -405,7 +396,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: d — denial-of-service attack  
    explanation: In a Denial of Service attack, the attacker won't let the victims access the network by using a certain method that ensures that an essential network resource is unavailable to the victim. The methods that the attacker can use are vulnerability attack, bandwidth flooding and connection flooding.
 
-44. **________ is the oldest phone hacking techniques used by hackers to make free calls.** *[nipu bhai mcq 505]*  
+43. **________ is the oldest phone hacking techniques used by hackers to make free calls.** *[nipu bhai mcq 505]*  
    (a) Phishing  
    (b) Spamming  
    (c) Phreaking  
@@ -414,7 +405,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: c — Phreaking  
    explanation: Phreaking which is abbreviated as phone-hacking is a slang term and old hacking technique where skilled professionals study, explore & experiment telephone networks in order to acquire the free calling facility.
 
-45. **An attempt to harm, damage or cause threat to a system or network is broadly termed as ________** *[nipu bhai mcq 506]*  
+44. **An attempt to harm, damage or cause threat to a system or network is broadly termed as ________** *[nipu bhai mcq 506]*  
    (a) Cyber-crime  
    (b) Cyber Attack  
    (c) System hijacking  
@@ -423,7 +414,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: b — Cyber Attack  
    explanation: A cyber attack is an assault launched by cybercriminals using one or more computers against a single or multiple computers or networks. A cyber attack can maliciously disable computers, steal data, or use a breached computer as a launch point for other attacks. Cybercriminals use a variety of methods to launch a cyber attack, including malware, phishing, ransomware, denial of service, among other methods. Cyber attack is an umbrella term used to classify different computer & network attacks or activities such as extortion, identity theft, email hacking, digital spying, stealing hardware, mobile hacking and physical security breaching.
 
-46. **Which is the legal form of hacking based on which jobs are provided in IT industries and firms?** *[nipu bhai mcq 506]*  
+45. **Which is the legal form of hacking based on which jobs are provided in IT industries and firms?** *[nipu bhai mcq 506]*  
    (a) Cracking  
    (b) Non ethical Hacking  
    (c) Ethical hacking  
@@ -432,7 +423,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: c — Ethical hacking  
    explanation: Ethical Hacking sometimes called as Penetration Testing is an act of intruding/penetrating into system or networks to find out threats, vulnerabilities in those systems which a malicious attacker may find and exploit causing loss of data, financial loss or other major damages. The purpose of ethical hacking is to improve the security of the network or systems by fixing the vulnerabilities found during testing. Ethical hackers may use the same methods and tools used by the malicious hackers but with the permission of the authorized person for the purpose of improving the security and defending the systems from attacks by malicious users.Ethical hackers are expected to report all the vulnerabilities and weakness found during the process to the management.
 
-47. **An attacker sends an email that appears to be from a victim's bank and asks the victim to click a link and verify account credentials. This attack is best classified as:** *[nipu bhai mcq 512]*  
+46. **An attacker sends an email that appears to be from a victim's bank and asks the victim to click a link and verify account credentials. This attack is best classified as:** *[nipu bhai mcq 512]*  
    (a) Brute-force attack  
    (b) Phishing  
    (c) DNS spoofing  
@@ -441,7 +432,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: b — Phishing  
    explanation: A mail that pretends to come from your bank and pushes you to click a link and type your credentials is phishing - it attacks the person, not the software. Brute force guesses passwords, DNS spoofing poisons name resolution and DoS floods a service.
 
-48. **Consider the following statements about phishing:** *[nipu bhai mcq 512]*  
+47. **Consider the following statements about phishing:** *[nipu bhai mcq 512]*  
    1. It commonly uses social engineering.
    2. It may use disguised emails or websites.
    3. Its objective may be to steal credentials.
@@ -456,7 +447,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: a — 1, 2 and 3 only  
    explanation: Phishing leans on social engineering, uses disguised mails or look-alike websites and aims at stealing credentials, so statements 1, 2 and 3 hold. It does not need any software vulnerability, which makes statement 4 wrong.
 
-49. **Which of the following is not an example of physical data leakage?** *[nipu bhai mcq 513]*  
+48. **Which of the following is not an example of physical data leakage?** *[nipu bhai mcq 513]*  
    (a) Phishing  
    (b) Dumpster diving  
    (c) Shoulder surfing  
@@ -465,7 +456,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: a — Phishing  
    explanation: Phishing arrives electronically, so it is not physical data leakage. Dumpster diving, shoulder surfing and documents left on printers and photocopiers are all physical ways data escapes.
 
-50. **Which of the following best distinguishes DDoS from a conventional DoS attack?** *[nipu bhai mcq 514]*  
+49. **Which of the following best distinguishes DDoS from a conventional DoS attack?** *[nipu bhai mcq 514]*  
    (a) DDoS always targets databases  
    (b) DDoS uses multiple distributed sources  
    (c) DDoS only uses malware  
@@ -474,7 +465,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: b — DDoS uses multiple distributed sources  
    explanation: DDoS differs from plain DoS by coming from many distributed sources at once, usually a botnet of compromised machines, which makes it far harder to block by address.
 
-51. **From the options below, which of them is not a vulnerability to information security?** *[nipu bhai mcq 516]*  
+50. **From the options below, which of them is not a vulnerability to information security?** *[nipu bhai mcq 516]*  
    (a) flood  
    (b) without deleting data, disposal of storage media  
    (c) unchanged default password  
@@ -483,7 +474,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: a — flood  
    explanation: Flood comes under natural disaster which is a threat to any information and not acts as a vulnerability to any system.
 
-52. **Compromising confidential information comes under ______** *[nipu bhai mcq 517]*  
+51. **Compromising confidential information comes under ______** *[nipu bhai mcq 517]*  
    (a) Bug  
    (b) Threat  
    (c) Vulnerability  
@@ -492,7 +483,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: b — Threat  
    explanation: Threats are anything that may cause damage or harm to a computer system, individual or any information. Compromising of confidential information means extracting out sensitive data from a system by illegal manner.
 
-53. **Lack of access control policy is a ______** *[nipu bhai mcq 517]*  
+52. **Lack of access control policy is a ______** *[nipu bhai mcq 517]*  
    (a) Bug  
    (b) Threat  
    (c) Vulnerability  
@@ -501,7 +492,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: c — Vulnerability  
    explanation: Access control policies are incorporated to a security system for restricting of unauthorised access to any logical or physical system. Every security compliance program must need this as a fundamental component. Those systems which lack this feature is vulnerable.
 
-54. **What is Cyber Security?** *[nipu bhai mcq 527]*  
+53. **What is Cyber Security?** *[nipu bhai mcq 527]*  
    (a) Cyber Security provides security against malware  
    (b) Cyber Security provides security against cyber-terrorists  
    (c) Cyber Security protects a system from cyber attacks  
@@ -510,7 +501,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: d — All of the mentioned  
    explanation: Cyber Security is the practice of protecting computers, networks, programs, and data from unauthorized access, attacks, or damage. It includes protection against: - Malware (viruses, worms, ransomware) - Cyber-terrorists or hackers attempting to breach systems - Other cyber attacks like phishing, DDoS, and data theft
 
-55. **What are the features of cyber security?** *[nipu bhai mcq 527]*  
+54. **What are the features of cyber security?** *[nipu bhai mcq 527]*  
    (a) Compliance  
    (b) Defense against internal threats  
    (c) Threat Prevention  
@@ -519,7 +510,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: d — All of the above  
    explanation: The features are as follows: - Compliance: Creating a program that meets the requirements and rules of the users. - Defense against internal threats: Should provide security against internal exploitation. - Threat Prevention: Should be capable of detecting the threat and preventing them.
 
-56. **Which of the following is an example of network layer vulnerability?** *[nipu bhai mcq 527]*  
+55. **Which of the following is an example of network layer vulnerability?** *[nipu bhai mcq 527]*  
    (a) MAC Address Spoofing  
    (b) Physical Theft of Data  
    (c) Route spoofing  
@@ -528,7 +519,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: c — Route spoofing  
    explanation: Route spoofing is an example of network layer vulnerability. Other examples of network layer vulnerabilities are IP Address Spoofing and Identity & Resource ID Vulnerability.
 
-57. **Which of the following best describes a zero-day vulnerability?** *[nipu bhai mcq 531]*  
+56. **Which of the following best describes a zero-day vulnerability?** *[nipu bhai mcq 531]*  
    (a) A weakness in a system that has been patched immediately  
    (b) A security flaw exploited before the vendor is aware of it  
    (c) A virus that spreads within 24 hours  
@@ -537,7 +528,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: b — A security flaw exploited before the vendor is aware of it  
    explanation: Zero-day vulnerabilities are security flaws unknown to the software vendor and can be exploited immediately by attackers.
 
-58. **Which of the following is not an example of DNS hijacking?** *[nipu bhai mcq 532]*  
+57. **Which of the following is not an example of DNS hijacking?** *[nipu bhai mcq 532]*  
    (a) ISP DNS hijacking  
    (b) DNS hijacking for phishing  
    (c) DNS hijacking for pharming  
@@ -546,7 +537,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: d — HTTP-based DNS hacking  
    explanation: DNS hijacking is a form of nasty online attack in which a user gets redirects queries to a DNS because of override of system's TCP/IP settings. ISP DNS hijacking, DNS hijacking for phishing, DNS hijacking for pharming are some of the examples of DNS hijacking attack.
 
-59. **Which of the following acts violates cyber security?** *[nipu bhai mcq 532]*  
+58. **Which of the following acts violates cyber security?** *[nipu bhai mcq 532]*  
    (a) Exploit  
    (b) Attack  
    (c) Threat  
@@ -555,7 +546,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: b — Attack  
    explanation: A threat is a possible danger that might lead to a security breach and cause harm to the system or network. Vulnerability is a word that refers to a flaw in a network or system that might be exploited by an attacker. Exploiting a security flaw might result in unexpected and unwanted effects. A cyber-attack is an attempt by attackers to alter, delete, steal or expose any specific data by gaining unauthorized access.
 
-60. **Which of the following actions compromise cyber security?** *[nipu bhai mcq 532]*  
+59. **Which of the following actions compromise cyber security?** *[nipu bhai mcq 532]*  
    (a) Vulnerability  
    (b) Attack  
    (c) Threat  
@@ -564,7 +555,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: c — Threat  
    explanation: A threat is defined as a potential hazard that might result in a breach of security and cause harm to the system or network. Vulnerability is a term that refers to a weakness in a network or system that an attacker may exploit. Exploiting a weakness in security might have unintended and undesirable consequences.
 
-61. **Which of the following is not a type of peer-to-peer cyber-crime?** *[nipu bhai mcq 532]*  
+60. **Which of the following is not a type of peer-to-peer cyber-crime?** *[nipu bhai mcq 532]*  
    (a) MiTM  
    (b) Injecting Trojans to a target victim  
    (c) Credit card details leak in the deep web  
@@ -573,7 +564,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: c — Credit card details leak in the deep web  
    explanation: Peer-to-peer includes phishing, as well as the distribution of Trojans and worms to individuals. The leakage of a huge number of people's credit card data on the deep web, on the other hand, is classified as a computer-as-weapon cyber-crime.
 
-62. **A cyber-criminal or penetration tester uses the additional data that stores certain special instructions in the memory for activities to break the system in which of the following attacks?** *[nipu bhai mcq 532]*  
+61. **A cyber-criminal or penetration tester uses the additional data that stores certain special instructions in the memory for activities to break the system in which of the following attacks?** *[nipu bhai mcq 532]*  
    (a) Clickjacking  
    (b) Buffer-overflow  
    (c) Phishing  
@@ -582,7 +573,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: b — Buffer-overflow  
    explanation: The excess data that contains certain specific instructions in the memory for actions are projected by a cyber-criminal or penetration tester to break the system in a buffer-overflow attack.
 
-63. **Which of the following is defined as an attempt to harm damage or cause threat to a system or network?** *[nipu bhai mcq 533]*  
+62. **Which of the following is defined as an attempt to harm damage or cause threat to a system or network?** *[nipu bhai mcq 533]*  
    (a) Digital crime  
    (b) Threats  
    (c) System hijacking  
@@ -591,7 +582,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: d — Cyber Attack  
    explanation: Extortion, identity theft, email hacking, digital surveillance, stealing hardware, mobile hacking, and physical security breaches are all examples of cyber assaults or activities.
 
-64. **Which of the following is a type of cyber security?** *[nipu bhai mcq 533]*  
+63. **Which of the following is a type of cyber security?** *[nipu bhai mcq 533]*  
    (a) Cloud Security  
    (b) Network Security  
    (c) Application Security  
@@ -600,7 +591,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: d — All of the above  
    explanation: Since technology is improving, the threat and attacks against the technology are also increasing. Hence, to provide security, it is divided into the following types: Cloud Security: Provides security for the data stored on the cloud. Network Security: Protects the internal network from threats. Application Security: Protects data stored in the application software.
 
-65. **Before performing any penetration test, through legal procedure, which key points listed below is not mandatory?** *[nipu bhai mcq 533]*  
+64. **Before performing any penetration test, through legal procedure, which key points listed below is not mandatory?** *[nipu bhai mcq 533]*  
    (a) Know the nature of the organization  
    (b) Characteristics of work done in the firm  
    (c) System and network  
@@ -609,7 +600,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: d — Type of broadband company used by the firm  
    explanation: Before performing any penetration test, through the legal procedure the key points that the penetration tester must keep in mind are – i) Know the nature of the organization ii) what type of work the organization do and iii) the system and networks used in various departments and their confidential data that are sent and received over the network.
 
-66. **Which of them is not an example of physical data leakage?** *[nipu bhai mcq 534]*  
+65. **Which of them is not an example of physical data leakage?** *[nipu bhai mcq 534]*  
    (a) dumpster diving  
    (b) shoulder surfing  
    (c) printers and photocopier  
@@ -618,7 +609,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: d — phishing  
    explanation: Physical data leakage can be done intentionally by criminal-minded people who can fetch data from dumpster diving, shoulder surfing, data mentioned in printed papers or taken out of photocopiers.
 
-67. **Which of the following is not an advantage of cyber security?** *[nipu bhai mcq 527]*  
+66. **Which of the following is not an advantage of cyber security?** *[nipu bhai mcq 527]*  
    (a) Makes the system slower  
    (b) Minimizes computer freezing and crashes  
    (c) Gives privacy to users  
@@ -627,7 +618,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: a — Makes the system slower  
    explanation: The advantages are minimization of computer freezing and crashes, user privacy, and protection against viruses, worms, etc. Disadvantages include the system becoming slow, configuring firewalls correctly can be difficult, need to update the new software in order to keep security up to date.
 
-68. **Which of the following is the hacking approach where cyber-criminals design fake websites or pages for tricking or gaining additional traffic?** *[nipu bhai mcq 532]*  
+67. **Which of the following is the hacking approach where cyber-criminals design fake websites or pages for tricking or gaining additional traffic?** *[nipu bhai mcq 532]*  
    (a) Pharming  
    (b) Website-Duplication  
    (c) Mimicking  
@@ -636,7 +627,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: a — Pharming  
    explanation: Pharming is a strategy and approach used by cybercriminals to create phony web pages and sites in order to mislead users into giving over personal information such as login IDs and passwords.
 
-69. **Which of the following do Cyber attackers commonly target for fetching IP addresses of a target or victim user?** *[nipu bhai mcq 532]*  
+68. **Which of the following do Cyber attackers commonly target for fetching IP addresses of a target or victim user?** *[nipu bhai mcq 532]*  
    (a) ip tracker  
    (b) emails  
    (c) websites  
@@ -645,7 +636,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: c — websites  
    explanation: Enumeration by cyber-attackers is also feasible via websites since attackers target websites in order to obtain the victim's or target user's IP address.
 
-70. **When there is an excessive amount of data flow, which the system cannot handle, ______ attack takes place.** *[nipu bhai mcq 512]*  
+69. **When there is an excessive amount of data flow, which the system cannot handle, ______ attack takes place.** *[nipu bhai mcq 512]*  
    (a) Database crash attack  
    (b) DoS (Denial of Service) attack  
    (c) Data overflow Attack  
@@ -654,7 +645,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: d — Buffer Overflow attack  
    explanation: The Buffer overflow attack takes place when an excessive amount of data occurs in the buffer, which it cannot handle and lead to data being over-flow into its adjoined storage. This attack can cause a system or application crash and can lead to malicious entry-point.
 
-71. **Which of this is an example of physical hacking?** *[nipu bhai mcq 513]*  
+70. **Which of this is an example of physical hacking?** *[nipu bhai mcq 513]*  
    (a) Remote Unauthorised access  
    (b) Inserting malware loaded USB to a system  
    (c) SQL Injection on SQL vulnerable site  
@@ -663,7 +654,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: b — Inserting malware loaded USB to a system  
    explanation: If a suspicious gain access to server room or into any confidential area with a malicious pen-drive loaded with malware which will get triggered automatically once inserted to USB port of any employee's PC; such attacks come under physical hacking, because that person in gaining unauthorized physical access to any room or organization first, then managed to get an employee's PC also, all done physically – hence breaching physical security.
 
-72. **The primary objective of a Denial-of-Service attack is to:** *[nipu bhai mcq 514]*  
+71. **The primary objective of a Denial-of-Service attack is to:** *[nipu bhai mcq 514]*  
    (a) Steal encrypted passwords  
    (b) Make a service unavailable to legitimate users  
    (c) Modify database records  
@@ -672,7 +663,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: b — Make a service unavailable to legitimate users  
    explanation: A Denial-of-Service attack aims to make a service unavailable to its legitimate users by exhausting its bandwidth, connections or CPU. Stealing or changing data is not its purpose.
 
-73. **Consider the following:** *[nipu bhai mcq 514]*  
+72. **Consider the following:** *[nipu bhai mcq 514]*  
    A server receives an enormous number of requests.
    Legitimate users cannot access the service.
    The attack originates from many compromised machines.
@@ -686,7 +677,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: b — DDoS  
    explanation: A flood of requests from many compromised machines that locks legitimate users out is a DDoS attack. Phishing, SQL injection and brute force do not work by exhausting a service.
 
-74. **An attacker repeatedly tries different password combinations until the correct password is found. This is:** *[nipu bhai mcq 514]*  
+73. **An attacker repeatedly tries different password combinations until the correct password is found. This is:** *[nipu bhai mcq 514]*  
    (a) Phishing  
    (b) Brute-force attack  
    (c) DNS spoofing  
@@ -695,7 +686,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: b — Brute-force attack  
    explanation: Trying password after password until one works is a brute-force attack. Phishing tricks the user into handing the password over instead.
 
-75. **Match the following:** *[nipu bhai mcq 514]*  
+74. **Match the following:** *[nipu bhai mcq 514]*  
    | Attack | Characteristic |
    |---|---|
    | P. Phishing | 1. Repeated password guessing |
@@ -712,7 +703,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: a — P-2, Q-3, R-1, S-4  
    explanation: Phishing is deceptive communication, SQL injection feeds malicious input into a database query, brute force is repeated password guessing and DDoS makes a service unavailable - so P-2, Q-3, R-1, S-4.
 
-76. **Which of the following is a type of cyber attack?** *[nipu bhai mcq 533]*  
+75. **Which of the following is a type of cyber attack?** *[nipu bhai mcq 533]*  
    (a) Phishing  
    (b) SQL Injections  
    (c) Password Attack  
@@ -721,7 +712,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: d — All of the above  
    explanation: Attacks are Phishing, SQL Injections, and Password Attack. Phishing: The attacker sends a large number of fraudulent emails and gains access to the system. SQL Injections: The attacker gains access to the protected information by adding malicious code to the SQL server. Password Attack: Attackers gain access to the passwords unethically and gain access to the confidential data.
 
-77. **Which of the following is an example of social engineering attack?** *[nipu bhai mcq 534]*  
+76. **Which of the following is an example of social engineering attack?** *[nipu bhai mcq 534]*  
    (a) SQL Injection  
    (b) Phishing email  
    (c) Denial of Service (DoS)  
@@ -730,7 +721,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: b — Phishing email  
    explanation: Social engineering manipulates people to divulge confidential information. Phishing emails trick users into giving passwords or sensitive data.
 
-78. **Compromising a user's session for exploiting the user's data and do malicious activities or misuse user's credentials is called ______** *[nipu bhai mcq 513]*  
+77. **Compromising a user's session for exploiting the user's data and do malicious activities or misuse user's credentials is called ______** *[nipu bhai mcq 513]*  
    (a) Session Hijacking  
    (b) Session Fixation  
    (c) Cookie stuffing  
@@ -739,7 +730,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: a — Session Hijacking  
    explanation: Session hijacking is an attack where a user session is taken over by an attacker. A session starts when you log into a service, for example your banking application, and ends when you log out. The attack relies on the attacker's knowledge of your session cookie, so it is also called cookie hijacking or cookie side-jacking. Although any computer session could be hijacked, session hijacking most commonly applies to browser sessions and web applications.
 
-79. **An attacker scans large numbers of websites looking for a common vulnerable CMS plugin rather than selecting one particular organization. This is best described as:** *[nipu bhai mcq 514]*  
+78. **An attacker scans large numbers of websites looking for a common vulnerable CMS plugin rather than selecting one particular organization. This is best described as:** *[nipu bhai mcq 514]*  
    (a) Targeted attack  
    (b) Non-targeted website attack  
    (c) Insider attack  
@@ -1707,7 +1698,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: c — Data tampering  
    explanation: The term data tampering is used when integrity is compromised in any security model and checking its integrity later becomes costlier. Example: let suppose you sent $50 to an authorised person and in between a Man in the Middle (MiTM) attack takes place and the value has tampered to $500. This is how integrity is compromised.
 
-## Malware & Security Threats (11)
+## Malware & Security Threats (10)
 
 1. **The full form of Malware is ________** *[nipu bhai mcq clouditorg exam], [nipu bhai mcq 506], [nipu bhai mcq 525]*  
    (a) Malfunctioned Software  
@@ -1718,16 +1709,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: c — Malicious Software
    explanation: Malware = Malicious Software.
 
-2. **------- is a means of regaining access to a compromised system by installing software or configuring existing software to enable remote access under attacker-defined conditions.** *[nipu bhai mcq clouditorg exam]*  
-   (a) Spyware  
-   (b) Ransomware  
-   (c) Cross-site Scripting  
-   (d) Backdoor
-
-   answer: d — Backdoor
-   explanation: A backdoor lets an attacker get back into a compromised system remotely.
-
-3. **Which malware spreads by itself across a network without needing a host file or user action?** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+2. **Which malware spreads by itself across a network without needing a host file or user action?** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) Virus  
    (b) Trojan  
    (c) Worm  
@@ -1736,7 +1718,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: c — Worm
    explanation: A virus needs a host file and user action; a worm self-replicates over the network.
 
-4. **What is the best way to recover from a ransomware attack?** *[nipu bhai mcq clouditorg exam]*  
+3. **What is the best way to recover from a ransomware attack?** *[nipu bhai mcq clouditorg exam]*  
    (a) Add more RAM  
    (b) Restore from an offline backup  
    (c) Pay the ransom  
@@ -1745,7 +1727,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: b — Restore from an offline backup
    explanation: A clean offline backup lets you restore files without paying the attackers.
 
-5. **Ransomware is malware that:** *[nipu bhai mcq clouditorg exam]*  
+4. **Ransomware is malware that:** *[nipu bhai mcq clouditorg exam]*  
    (a) Blocks only advertisements  
    (b) Speeds up the computer  
    (c) Encrypts the victim's files and demands payment  
@@ -1754,7 +1736,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: c — Encrypts the victim's files and demands payment
    explanation: Attackers demand a ransom in exchange for the decryption key.
 
-6. **From the options below, which of them is not a threat to information security?** *[nipu bhai mcq 516]*  
+5. **From the options below, which of them is not a threat to information security?** *[nipu bhai mcq 516]*  
    (a) Disaster  
    (b) Eavesdropping  
    (c) Information leakage  
@@ -1763,7 +1745,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: d — Regular data backup  
    explanation: Disaster, eavesdropping and information leakage come under information security threats whereas not changing the default password of any system, hardware or any software comes under the category of vulnerabilities that the user may pose to its system.
 
-7. **Which of the following is an anti-virus program?** *[nipu bhai mcq 510]*  
+6. **Which of the following is an anti-virus program?** *[nipu bhai mcq 510]*  
    (a) Norton  
    (b) K7  
    (c) Quick Heal  
@@ -1772,7 +1754,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: d — All of these  
    explanation: Norton, K7 and Quick Heal are all antivirus products, so every option listed is one.
 
-8. **All of the following are examples of real security and privacy threats except:** *[nipu bhai mcq 510]*  
+7. **All of the following are examples of real security and privacy threats except:** *[nipu bhai mcq 510]*  
    (a) Hackers  
    (b) Virus  
    (c) Spam  
@@ -1781,7 +1763,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: c — Spam  
    explanation: Spam is unwanted bulk mail - a nuisance rather than a genuine security and privacy threat on its own. Hackers, viruses and worms all actively attack a system.
 
-9. **Firewall is a type of ______** *[nipu bhai mcq 510]*  
+8. **Firewall is a type of ______** *[nipu bhai mcq 510]*  
    (a) Virus  
    (b) Security Threat  
    (c) Worm  
@@ -1790,7 +1772,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: d — None of these  
    explanation: Firewall is a network security system that monitors and controls incoming and outgoing network traffic based on predetermined security rules.
 
-10. **These are a collective term for malicious spying programs used for secretly monitoring someone's activity and actions over a digital medium.** *[nipu bhai mcq 513]*  
+9. **These are a collective term for malicious spying programs used for secretly monitoring someone's activity and actions over a digital medium.** *[nipu bhai mcq 513]*  
    (a) Malware  
    (b) Remote Access Trojans  
    (c) Keyloggers  
@@ -1799,7 +1781,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    answer: d — Spyware  
    explanation: Spyware is professional malicious spying software that is hard to detect by anti-malware or antivirus programs because they are programmed in such a skillful way. These types of software keep on collecting personal information, surfing habits, surfing history as well as credit card details.
 
-11. **Computer viruses are ______** *[nipu bhai mcq 510]*  
+10. **Computer viruses are ______** *[nipu bhai mcq 510]*  
    (a) Man Made  
    (b) Naturally Occur  
    (c) Machine Made  

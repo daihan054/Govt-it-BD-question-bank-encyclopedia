@@ -1,9 +1,9 @@
 <!-- TOC START -->
-**Table of Contents** — 6 subtopics · 245 questions
+**Table of Contents** — 6 subtopics · 243 questions
 
 MCQ **practice questions** for **Operating System** — with answers and explanations. These came from no real exam, so they are kept out of `2. All-previous-year-question/mcq/` and are never counted in the previous-year count reports.
 
-- [Process Management & Scheduling (67)](#process-management--scheduling-67)
+- [Process Management & Scheduling (65)](#process-management--scheduling-65)
 - [Virtual Memory & Paging (59)](#virtual-memory--paging-59)
 - [OS Concepts & Multiprogramming (55)](#os-concepts--multiprogramming-55)
 - [Deadlock (35)](#deadlock-35)
@@ -14,7 +14,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
 ---
 
-## Process Management & Scheduling (67)
+## Process Management & Scheduling (65)
 
 1. **Which of the following is a static (as opposed to a dynamic) entity?** *[nipu bhai mcq clouditorg exam]*  
    (a) Task  
@@ -34,16 +34,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    answer: d — First-Come-First-Served (FCFS)
    explanation: With a very large quantum every process finishes in one turn, which is FCFS.
 
-3. **Which CPU scheduling algorithm uses a time quantum?** *[nipu bhai mcq clouditorg exam]*  
-   (a) First Come First Served  
-   (b) Shortest Job First  
-   (c) Priority scheduling  
-   (d) Round Robin
-
-   answer: d — Round Robin
-   explanation: Round Robin gives each process a fixed time slice in a cyclic order.
-
-4. **A process that has all the resources it needs and is waiting only to be assigned the CPU is in which state?** *[nipu bhai mcq clouditorg exam]*  
+3. **A process that has all the resources it needs and is waiting only to be assigned the CPU is in which state?** *[nipu bhai mcq clouditorg exam]*  
    (a) New  
    (b) Waiting  
    (c) Terminated  
@@ -52,7 +43,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    answer: d — Ready
    explanation: In the Ready state, the process is waiting to be assigned to a processor. The Waiting state means it is waiting for an event such as I/O.
 
-5. **A running process moves to the Waiting state when it:** *[nipu bhai mcq clouditorg exam]*  
+4. **A running process moves to the Waiting state when it:** *[nipu bhai mcq clouditorg exam]*  
    (a) Requests an I/O operation or waits for an event  
    (b) Is admitted into the system  
    (c) Is selected by the scheduler dispatch  
@@ -61,7 +52,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    answer: a — Requests an I/O operation or waits for an event
    explanation: Running to Waiting happens on an I/O or event wait. Being admitted leads to Ready, scheduler dispatch leads to Running, and exit leads to Terminated.
 
-6. **Information such as process ID, process state, priority and program counter is stored in the:** *[nipu bhai mcq clouditorg exam]*  
+5. **Information such as process ID, process state, priority and program counter is stored in the:** *[nipu bhai mcq clouditorg exam]*  
    (a) Page table  
    (b) File Allocation Table  
    (c) Process Control Block (PCB)  
@@ -70,7 +61,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    answer: c — Process Control Block (PCB)
    explanation: Each process is represented by a PCB (also called a Task Control Block), which holds all key information about that process.
 
-7. **Which statement is TRUE when comparing threads with processes?** *[nipu bhai mcq clouditorg exam]*  
+6. **Which statement is TRUE when comparing threads with processes?** *[nipu bhai mcq clouditorg exam]*  
    (a) Threads take more time to create than processes  
    (b) Threads of the same process share code, data and files  
    (c) Context switching between threads is slower than between processes  
@@ -79,7 +70,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    answer: b — Threads of the same process share code, data and files
    explanation: Threads are lightweight segments of a process that share its memory, code, data and files. That makes them faster to create, terminate and switch.
 
-8. **In UNIX, a child process that has terminated but whose exit status has not yet been read by its parent is called a(n):** *[nipu bhai mcq clouditorg exam]*  
+7. **In UNIX, a child process that has terminated but whose exit status has not yet been read by its parent is called a(n):** *[nipu bhai mcq clouditorg exam]*  
    (a) Orphan process  
    (b) Daemon process  
    (c) Zombie process  
@@ -88,7 +79,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    answer: c — Zombie process
    explanation: A zombie has finished executing but still holds a process-table entry until the parent collects its status. An orphan is a process whose parent ended first.
 
-9. **After the short-term scheduler selects a process, which module actually gives that process control of the CPU?** *[nipu bhai mcq clouditorg exam]*  
+8. **After the short-term scheduler selects a process, which module actually gives that process control of the CPU?** *[nipu bhai mcq clouditorg exam]*  
    (a) Dispatcher  
    (b) Loader  
    (c) Spooler  
@@ -97,7 +88,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    answer: a — Dispatcher
    explanation: The dispatcher performs the context switch and hands CPU control to the process chosen by the short-term scheduler.
 
-10. **Which scheduling criterion is defined as the number of processes completed per unit time?** *[nipu bhai mcq clouditorg exam]*  
+9. **Which scheduling criterion is defined as the number of processes completed per unit time?** *[nipu bhai mcq clouditorg exam]*  
    (a) Turnaround time  
    (b) Response time  
    (c) Throughput  
@@ -106,16 +97,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    answer: c — Throughput
    explanation: Throughput measures how many processes finish per unit of time. Turnaround, response and waiting time are measured per process.
 
-11. **The maximum number of processes that can be in Ready state for a computer system with n CPUs is** *[nipu bhai mcq clouditorg exam]*  
-   (a) n  
-   (b) n^2  
-   (c) 2n  
-   (d) Independent of n
-
-   answer: d — Independent of n
-   explanation: The number of processes in the Ready state is limited by memory and system resources, not the number of CPUs.
-
-12. **If the time quantum of round-robin scheduling becomes very large, the algorithm degenerates into** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+10. **If the time quantum of round-robin scheduling becomes very large, the algorithm degenerates into** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) First-Come-First-Served (FCFS)  
    (b) Priority scheduling  
    (c) Shortest Job First  
@@ -124,7 +106,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    answer: a — First-Come-First-Served (FCFS)  
    explanation: With a huge quantum every process finishes in a single turn, in arrival order.
 
-13. **Four processes arrive at time 0 with CPU bursts 6, 8, 7 and 3. The average waiting time under SJF is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+11. **Four processes arrive at time 0 with CPU bursts 6, 8, 7 and 3. The average waiting time under SJF is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
    (a) 7  
    (b) 6  
    (c) 9  
@@ -133,7 +115,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    answer: a — 7  
    explanation: Order 3, 6, 7, 8 gives waiting times 0, 3, 9, 16, whose average is 28/4 = 7.
 
-14. **What is turn around time (rounding to the nearest hundredth) for process 'B'?** *[nipu bhai mcq 557]*  
+12. **What is turn around time (rounding to the nearest hundredth) for process 'B'?** *[nipu bhai mcq 557]*  
    (a) 7  
    (b) 11  
    (c) 15  
@@ -142,7 +124,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    answer: b — 11  
    explanation: Turn around time for process 'B' = Completion time – Arrival time = 12.0001 – 1.0001 = 11
 
-15. **What is the average turn around time (rounding to the nearest hundredth)** *[nipu bhai mcq 557]*  
+13. **What is the average turn around time (rounding to the nearest hundredth)** *[nipu bhai mcq 557]*  
    (a) 9  
    (b) 9.50  
    (c) 10.5  
@@ -151,7 +133,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    answer: a — 9  
    explanation: Average turn around time = Turn Around time of each process/ Number of process = 36/4 = 9
 
-16. **Mutual exclusion problem occurs** *[nipu bhai mcq 561]*  
+14. **Mutual exclusion problem occurs** *[nipu bhai mcq 561]*  
    (a) Between two disjoint processes that do not interact.  
    (b) Among processes that share resources.  
    (c) Among processes that do not use the same resource.  
@@ -160,7 +142,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    answer: b — Among processes that share resources.  
    explanation: Whenever process shared the common data and resources, there is a chance of violating the consistency among the data. This problem which is related to the global data is known as mutual exclusion.
 
-17. **The main function of shared memory is to** *[nipu bhai mcq 572]*  
+15. **The main function of shared memory is to** *[nipu bhai mcq 572]*  
    (a) Use primary memory efficiently  
    (b) Do intra process communication  
    (c) Do inter process communication  
@@ -169,7 +151,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    answer: c — Do inter process communication  
    explanation: Shared memory is that memory that can be simultaneously accessed by multiple programs with an intent to provide communication among them or to avoid redundant copies. Shared memory is a way of interchanging data between programs.
 
-18. **CPU-bound process spends more time in:** *[nipu bhai mcq 586]*  
+16. **CPU-bound process spends more time in:** *[nipu bhai mcq 586]*  
    (a) I/O  
    (b) Memory  
    (c) CPU  
@@ -178,7 +160,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    answer: c — CPU  
    explanation: A CPU-bound process performs computations and thus requires more CPU time than I/O time.
 
-19. **The bounded buffer problem is also known as ________** *[nipu bhai mcq 589]*  
+17. **The bounded buffer problem is also known as ________** *[nipu bhai mcq 589]*  
    (a) Readers–Writers problem  
    (b) Dining–Philosophers problem  
    (c) Producer–Consumer problem  
@@ -187,7 +169,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    answer: c — Producer–Consumer problem  
    explanation: The bounded buffer problem is the producer-consumer problem: a producer fills a fixed-size buffer while a consumer empties it, and both must wait when it is full or empty.
 
-20. **Which of the following system calls does not return control to the calling point, on termination?** *[nipu bhai mcq 590]*  
+18. **Which of the following system calls does not return control to the calling point, on termination?** *[nipu bhai mcq 590]*  
    (a) fork  
    (b) exec  
    (c) ioctl  
@@ -196,7 +178,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    answer: b — exec  
    explanation: exec replaces the current process image with a new program, so control never comes back to the point of the call. fork, ioctl and longjmp all return.
 
-21. **Concurrent processes are processes that** *[nipu bhai mcq 545], [nipu bhai mcq 590]*  
+19. **Concurrent processes are processes that** *[nipu bhai mcq 545], [nipu bhai mcq 590]*  
    (a) Do not overlap in time  
    (b) Overlap in time  
    (c) Are executed by a processor at the same time  
@@ -205,7 +187,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    answer: b — Overlap in time  
    explanation: Concurrent processes are processes that share the CPU and memory. They do overlap in time while execution. At a time CPU entertain only one process but it can switch to other without completing it as a whole.
 
-22. **Context switching involves:** *[nipu bhai mcq 585]*  
+20. **Context switching involves:** *[nipu bhai mcq 585]*  
    (a) Changing files  
    (b) Kernel to user switch  
    (c) Saving/restoring CPU state  
@@ -214,7 +196,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    answer: c — Saving/restoring CPU state  
    explanation: Context switching occurs when the CPU switches from one process to another. The current state of the running process is saved, and the state of the new process is restored.
 
-23. **Which causes context switching?** *[nipu bhai mcq 586]*  
+21. **Which causes context switching?** *[nipu bhai mcq 586]*  
    (a) File creation  
    (b) I/O completion  
    (c) CPU burst ends  
@@ -223,7 +205,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    answer: d — All of the above  
    explanation: Context switching can occur after I/O operations or when a CPU burst ends, as the OS may choose to switch processes based on scheduling needs.
 
-24. **I/O-bound process spends more time in:** *[nipu bhai mcq 586]*  
+22. **I/O-bound process spends more time in:** *[nipu bhai mcq 586]*  
    (a) CPU  
    (b) I/O  
    (c) RAM  
@@ -232,7 +214,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    answer: b — I/O  
    explanation: I/O-bound processes frequently wait for I/O operations to complete, meaning they spend more time interacting with devices like disks or network interfaces.
 
-25. **Suppose that a process is in 'BLOCKED' state waiting for some I/O service. When the service is completed, it goes to the** *[nipu bhai mcq 545]*  
+23. **Suppose that a process is in 'BLOCKED' state waiting for some I/O service. When the service is completed, it goes to the** *[nipu bhai mcq 545]*  
    (a) RUNNING state  
    (b) READY state  
    (c) SUSPENDED state  
@@ -241,7 +223,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    answer: b — READY state  
    explanation: When process in blocked state waiting for some I/O services, whenever the services is completed it goes in the ready queue of the ready state.
 
-26. **The processes that are residing in main memory and are ready and waiting to execute are kept on a list called ________** *[nipu bhai mcq 584]*  
+24. **The processes that are residing in main memory and are ready and waiting to execute are kept on a list called ________** *[nipu bhai mcq 584]*  
    (a) job queue  
    (b) ready queue  
    (c) execution queue  
@@ -250,7 +232,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    answer: b — ready queue  
    explanation: Processes in main memory that are ready and waiting for the CPU are held on the ready queue. The job queue holds all processes in the system.
 
-27. **Ready queue contains:** *[nipu bhai mcq 585]*  
+25. **Ready queue contains:** *[nipu bhai mcq 585]*  
    (a) Blocked processes  
    (b) Terminated processes  
    (c) I/O-bound processes  
@@ -259,7 +241,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    answer: d — Ready-to-run processes  
    explanation: The ready queue contains processes that are prepared to run, but the CPU is currently busy with other tasks.
 
-28. **Bounded capacity and Unbounded capacity queues are referred to as ________** *[nipu bhai mcq 590]*  
+26. **Bounded capacity and Unbounded capacity queues are referred to as ________** *[nipu bhai mcq 590]*  
    (a) Programmed buffering  
    (b) Automatic buffering  
    (c) User defined buffering  
@@ -268,7 +250,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    answer: b — Automatic buffering  
    explanation: Bounded capacity and Unbounded capacity queues are referred to as Automatic buffering. Buffer capacity of the Bounded capacity queue is finite length and buffer capacity of the Unbounded queue is infinite.
 
-29. **If a system contains n processors and n processes then what will be maximum and minimum processes in running state respectively.** *[nipu bhai mcq 554]*  
+27. **If a system contains n processors and n processes then what will be maximum and minimum processes in running state respectively.** *[nipu bhai mcq 554]*  
    (a) n, n  
    (b) n, 0  
    (c) n², 0  
@@ -277,7 +259,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    answer: b — n, 0  
    explanation: When system contains 'n' processor and 'n' processes, then maximum number of processes in running state can be 'n' with each processor containing maximum of one process in the running state. The minimum number is zero with no processor having a process in running state.
 
-30. **PCB stands for:** *[nipu bhai mcq 584]*  
+28. **PCB stands for:** *[nipu bhai mcq 584]*  
    (a) Process Control Block  
    (b) Program Control Block  
    (c) Process Communication Block  
@@ -286,7 +268,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    answer: a — Process Control Block  
    explanation: The Process Control Block (PCB) is a data structure that stores information about a process, including its state, program counter, CPU registers, and memory management information.
 
-31. **A process is:** *[nipu bhai mcq 584]*  
+29. **A process is:** *[nipu bhai mcq 584]*  
    (a) An instance of a program in execution  
    (b) A set of instructions stored on disk  
    (c) The same as a thread  
@@ -295,7 +277,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    answer: a — An instance of a program in execution  
    explanation: A process is a program that is currently being executed by the CPU. It includes: Program code (instructions) Current activity (program counter, registers) Memory space (stack, heap, data segment) Not to be confused with a program on disk, which is just a set of instructions waiting to be executed. Thread: A smaller unit of execution within a process, not the same as a process. Virus: Malicious software, unrelated to the definition of a process.
 
-32. **Match List-I with List-II select the correct answer using the codes given below the lists:** *[nipu bhai mcq 578]*  
+30. **Match List-I with List-II select the correct answer using the codes given below the lists:** *[nipu bhai mcq 578]*  
    | List-I | List-II |
    |---|---|
    | A. Disk scheduling | 1. Round robin |
@@ -313,7 +295,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    answer: c — 2 4 1 3  
    explanation: SCAN is a disk scheduling algorithm: - Batch processing can be successfully done by FIFO without starvation. - Round Robin works on time sharing mechanism. - Interrupt processing (means interrupted process to be handled, last in first out). (LIFO)
 
-33. **Processes can communicate with each other using ____ and ____.** *[nipu bhai mcq 580]*  
+31. **Processes can communicate with each other using ____ and ____.** *[nipu bhai mcq 580]*  
    (a) Shared Memory and Message Passing  
    (b) Shared Memory and Data controller  
    (c) DMA and DMA controller  
@@ -322,7 +304,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    answer: a — Shared Memory and Message Passing  
    explanation: Shared Memory and Message passing are the two methods in which processes communicate with each other.
 
-34. **In preemptive scheduling:** *[nipu bhai mcq 585]*  
+32. **In preemptive scheduling:** *[nipu bhai mcq 585]*  
    (a) CPU is never taken  
    (b) Jobs run till completion  
    (c) CPU can be taken any time  
@@ -331,7 +313,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    answer: c — CPU can be taken any time  
    explanation: Preemptive scheduling allows the operating system to interrupt and switch processes even if the currently running process hasn't completed, thus ensuring more equitable CPU time distribution.
 
-35. **Thread is:** *[nipu bhai mcq 585]*  
+33. **Thread is:** *[nipu bhai mcq 585]*  
    (a) Process  
    (b) Lightweight process  
    (c) File pointer  
@@ -340,7 +322,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    answer: b — Lightweight process  
    explanation: A thread is a lightweight unit of execution within a process. Multiple threads within a process share memory and resources.
 
-36. **Consider three CPU-intensive processes which required 10, 20 and 30 time units and arrives at times 0, 2 and 6 respectively. How many context switches are needed if the operating system implements a shortest remaining time first scheduling algorithm? Do not count the context switch at time 0 and at the end.** *[nipu bhai mcq 558]*  
+34. **Consider three CPU-intensive processes which required 10, 20 and 30 time units and arrives at times 0, 2 and 6 respectively. How many context switches are needed if the operating system implements a shortest remaining time first scheduling algorithm? Do not count the context switch at time 0 and at the end.** *[nipu bhai mcq 558]*  
    (a) 1  
    (b) 2  
    (c) 3  
@@ -349,7 +331,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    answer: b — 2  
    explanation: Process will be executed as: P1 = 0 – 10 P2 = 10 - 30 P3 = 30 - 60 Context Switching is switching CPU from one process to another. So, 1 context switch is required to switch from P1 to P2. 2nd context switch is required to switch from P2 to P3. So, total number of context switch required are = 2
 
-37. **What is a medium-term scheduler?** *[nipu bhai mcq 589]*  
+35. **What is a medium-term scheduler?** *[nipu bhai mcq 589]*  
    (a) It selects which process has to be brought into the ready queue  
    (b) It selects which process has to be executed next and allocates CPU  
    (c) It selects which process to remove from memory by swapping  
@@ -358,7 +340,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    answer: c — It selects which process to remove from memory by swapping  
    explanation: A medium-term scheduler selects which process to remove from memory by swapping. The medium-term scheduler swapped out the process and later swapped in. Swapping helps to free up memory.
 
-38. **In a time-sharing operating system, when the time slot given to a process is completed, the process goes from the RUNNING state to the** *[nipu bhai mcq 545]*  
+36. **In a time-sharing operating system, when the time slot given to a process is completed, the process goes from the RUNNING state to the** *[nipu bhai mcq 545]*  
    (a) BLOCKED state  
    (b) READY state  
    (c) SUSPENDED state  
@@ -367,7 +349,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    answer: b — READY state  
    explanation: i) In time-sharing OS, each process gets a time slice (quantum). ii) When that time slot is over, the process is not finished, but the CPU is taken away. iii) The process goes back to the READY state, waiting for its next turn on the CPU. If the process requested I/O would it go to the BLOCKED state, if it completed execution would it go to TERMINATED.
 
-39. **Starvation occurs when:** *[nipu bhai mcq 585]*  
+37. **Starvation occurs when:** *[nipu bhai mcq 585]*  
    (a) Process runs forever  
    (b) No CPU is assigned  
    (c) Process waits indefinitely  
@@ -376,7 +358,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    answer: c — Process waits indefinitely  
    explanation: Starvation occurs when a process is perpetually denied resources or CPU time because other processes keep preempting it, typically due to a poor scheduling algorithm.
 
-40. **Which of the following best defines the term 'process' in the context of an operating system?** *[nipu bhai mcq 588]*  
+38. **Which of the following best defines the term 'process' in the context of an operating system?** *[nipu bhai mcq 588]*  
    (a) A program in execution  
    (b) A program in memory  
    (c) A request for system resources  
@@ -385,7 +367,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    answer: a — A program in execution  
    explanation: A process is a program in execution, including its current state, resources, and data. It is more than just a program in memory because it actively executes and interacts with the OS.
 
-41. **Round robin scheduling falls under the category of ___** *[nipu bhai mcq 552]*  
+39. **Round robin scheduling falls under the category of ___** *[nipu bhai mcq 552]*  
    (a) Non-preemptive scheduling  
    (b) Preemptive scheduling  
    (c) All of the mentioned  
@@ -394,7 +376,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    answer: b — Preemptive scheduling  
    explanation: Round Robin is preemptive: when the time quantum expires the running process is pushed back to the ready queue whether or not it has finished.
 
-42. **Consider the 3 processes, P1, P2 and P3 shown in the table.** *[nipu bhai mcq 552]*  
+40. **Consider the 3 processes, P1, P2 and P3 shown in the table.** *[nipu bhai mcq 552]*  
    | Process | Arrival time | Time Unit |
    |---|---|---|
    | P1 | 0 | 5 |
@@ -410,7 +392,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    answer: c — FCFS: P1, P2, P3 / RR2: P1, P3, P2  
    explanation: FCFS (First-Come, First-Served) Timeline: P1 (0–5) → P2 (5–12) → P3 (12–16) Completion order: P1, P2, P3 RR with quantum = 2 (RR2) Slices: P1: 0–2 (rem 3), P2: 2–4 (rem 5), P1: 4–6 (rem 1), P3: 6–8 (rem 2), P2: 8–10 (rem 3), P1: 10–11 (finishes), P3: 11–13 (finishes), P2: 13–15 (rem 1), 15–16 (finishes) Completion order: P1, P3, P2
 
-43. **What is PCB (Process control block)?** *[nipu bhai mcq 554]*  
+41. **What is PCB (Process control block)?** *[nipu bhai mcq 554]*  
    (a) A PCB just contains the information of terminated processes  
    (b) A PCB just contains information about new processes  
    (c) A PCB contains the information of processes that are in waiting for the state  
@@ -419,7 +401,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    answer: d — A PCB contains information about the process, i.e. registers  
    explanation: A PCB contains information about the process, i.e. registers
 
-44. **Process Control Block (PCB) of all running process reside in which of the following?** *[nipu bhai mcq 554]*  
+42. **Process Control Block (PCB) of all running process reside in which of the following?** *[nipu bhai mcq 554]*  
    (a) RAM  
    (b) Hard disk  
    (c) Cache  
@@ -428,7 +410,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    answer: a — RAM  
    explanation: PCB, containing all important information about the process always reside in RAM or main memory
 
-45. **Starvation can be avoided by which of the following statements:** *[nipu bhai mcq 555]*  
+43. **Starvation can be avoided by which of the following statements:** *[nipu bhai mcq 555]*  
    1. By using shortest job first resource allocation policy.
    2. By using first-come, first serve resource allocation policy.
 
@@ -440,7 +422,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    answer: b — 2 only  
    explanation: Starvation can be avoided either by using round- robin policy or FCFS policy, By using SJF starvation is not avoided. Because there may be case that shortest jobs keeps on coming and causing starvation for a large job.
 
-46. **Suppose a system contains n processes and system uses the round robin algorithm for CPU scheduling then which data structure is best suited ready queue of the processes.** *[nipu bhai mcq 555]*  
+44. **Suppose a system contains n processes and system uses the round robin algorithm for CPU scheduling then which data structure is best suited ready queue of the processes.** *[nipu bhai mcq 555]*  
    (a) Stack  
    (b) Queue  
    (c) Circular queue  
@@ -449,7 +431,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    answer: c — Circular queue  
    explanation: In round robin policy each process has allotted fix time quantum, after its time quantum is over it goes to tail of the ready queue if not completed. Hence it act as a circular queue implementation.
 
-47. **If a system contains CPU bound processes then which of the following scheduling algorithm produces maximum efficiency of the CPU.** *[nipu bhai mcq 555]*  
+45. **If a system contains CPU bound processes then which of the following scheduling algorithm produces maximum efficiency of the CPU.** *[nipu bhai mcq 555]*  
    (a) FIFO  
    (b) Round robin  
    (c) SJF  
@@ -458,7 +440,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    answer: c — SJF  
    explanation: Throughput is directly proportional to number of processes completed in a given amount of time. Since, SJF will schedule are short jobs first, means more number of jobs will be completed in the given time, will give the maximum throughput.
 
-48. **The time interval between the time of submission of a process to the time of completion of at process is known as which of the following?** *[nipu bhai mcq 555]*  
+46. **The time interval between the time of submission of a process to the time of completion of at process is known as which of the following?** *[nipu bhai mcq 555]*  
    (a) Waiting time  
    (b) Response time  
    (c) Turn around time  
@@ -467,7 +449,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    answer: c — Turn around time  
    explanation: Turnaround time is the time interval between the first submission of process to the completion of process.
 
-49. **The jobs are assumed to have arrived at time 0 and in the order p, q, r, s, t. Calculate the departure time for job p if scheduling is round- robin with time slice of 1.** *[nipu bhai mcq 556]*  
+47. **The jobs are assumed to have arrived at time 0 and in the order p, q, r, s, t. Calculate the departure time for job p if scheduling is round- robin with time slice of 1.** *[nipu bhai mcq 556]*  
    | Job ID | CPU Burst Time |
    |---|---|
    | p | 4 |
@@ -484,7 +466,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    answer: c — 11  
    explanation: Round Robin Policy: Gantt Chart ![RR Gantt chart](images/os-p556-q49-rr-gantt-chart.jpg)
 
-50. **Below process arrive in the order P1, P2, P3 and are served in FCFS order. The average turn around and average waiting time is______ time is______** *[nipu bhai mcq 556]*  
+48. **Below process arrive in the order P1, P2, P3 and are served in FCFS order. The average turn around and average waiting time is______ time is______** *[nipu bhai mcq 556]*  
    | Process | CPU Burst time | Arrival Time |
    |---|---|---|
    | P1 | 5 | 0 |
@@ -500,7 +482,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    answer: c — 8 millisec, 4.75 millisec  
    explanation: ![FCFS Gantt chart](images/os-p556-q50-fcfs-gantt-chart.jpg) | Process | CPU Burst Time (C.B.T) | Arrival Time (A.T) | Completion Time (C.T) | T.A.T = C.T – A.T | Waiting Time = T.A.T – C.B.T | |---|---|---|---|---|---| | P1 | 5 | 0 | 5 | 5-0=5 | 5-5=0 | | P2 | 3 | 1 | 8 | 8-1=7 | 7-3=4 | | P3 | 4 | 2 | 12 | 12-2=10 | 10-4=6 | | P4 | 1 | 3 | 13 | 13-3=10 | 10-1=9 | ∴ Average waiting time = (0+4+6+9)/4 = 19/4 = 4.75ms ∴ Average turnaround time = (5+7+10+10)/4 = 32/4 = 8ms
 
-51. **Consider the following performance table for FCFS scheduling For this batch of processes, the throughout with be------** *[nipu bhai mcq 557]*  
+49. **Consider the following performance table for FCFS scheduling For this batch of processes, the throughout with be------** *[nipu bhai mcq 557]*  
    | Position in batch | Job arrival time (AI) | Job completion time (Ci) |
    |---|---|---|
    | 1 | 3 | 8 |
@@ -517,7 +499,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    answer: b — 0.192  
    explanation: The following shows the details of four processes under preemptive priority scheduling algorithm. A large priority number indicates higher priority. | Process | Arrival time | Burst time | Priority | |---|---|---|---| | A | 0.0000 | 4 | 3 | | B | 1.0001 | 3 | 4 | | C | 2.0001 | 3 | 6 | | D | 3.0001 | 5 | 5 | The first job arrives at time 3 and the last job completes at time 29 Throughput = Number of completed jobs / Total time = 5/(29 – 3) = 5/26 = 0.192
 
-52. **Consider we have four processes P1, P2, P3 and P4 and consider the following table. Consider the a < b < c < d where a, b, c and d is the execution time of P1, P2, P3 and P4 respectively** *[nipu bhai mcq 557]*  
+50. **Consider we have four processes P1, P2, P3 and P4 and consider the following table. Consider the a < b < c < d where a, b, c and d is the execution time of P1, P2, P3 and P4 respectively** *[nipu bhai mcq 557]*  
    | Process | Execution time |
    |---|---|
    | P1 | a |
@@ -534,7 +516,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    answer: b — (4a+3b+2c+ d)/4  
    explanation: Given execution time (a < b < c < d) arrive at zero time and then by SJF scheduling ![SJF Gantt chart](images/os-p558-q54-sjf-gantt-chart.jpg) Turn around time (a – 0) + (a + b – 0) + (a + b + c – 0) + (a + b + c + d – 0) / 4 = (4a + 3b + 2c + d) / 4
 
-53. **Which of the following Statement is TRUE for Shortest-Job-First Scheduling** *[nipu bhai mcq 558]*  
+51. **Which of the following Statement is TRUE for Shortest-Job-First Scheduling** *[nipu bhai mcq 558]*  
    1. The SJF algorithm is a special case of the general priority-scheduling algorithm
    2. It can be implemented at the level of short-term CPU scheduling
    3. A non-preemptive SJF algorithm will allow the currently running process to finish its CPU burst
@@ -548,7 +530,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    answer: d — 1, 2, 3, 4  
    explanation: All four statements hold: SJF is the special case of priority scheduling where the priority is the inverse of the burst length, it is used for short-term CPU scheduling, its non-preemptive form lets the running process finish its burst, and its preemptive form is Shortest Remaining Time First.
 
-54. **Match List-I and List-II and select correct answer using codes given below:** *[nipu bhai mcq 558]*  
+52. **Match List-I and List-II and select correct answer using codes given below:** *[nipu bhai mcq 558]*  
    | List-I | List-II |
    |---|---|
    | A. Fork | 1. Inter process communication |
@@ -566,7 +548,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    answer: d  
    explanation: - Fork system call is used to create child processes - Context switch is done by dispatcher - Long term scheduler controls degree of multi-programming - Message passing is a method of IPC for co-operating processes to communicate
 
-55. **A thread** *[nipu bhai mcq 560]*  
+53. **A thread** *[nipu bhai mcq 560]*  
    (a) is a light weight process where the context switching is low  
    (b) is light weight process where the context a switching is high  
    (c) is used to speed up paging  
@@ -575,7 +557,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    answer: b — is light weight process where the context a switching is high  
    explanation: A thread is a lightweight process: threads of the same process share code, data and open files, so switching between them saves far less and costs far less than a full process context switch.
 
-56. **Which scheduling algorithm may lead to starvation?** *[nipu bhai mcq 584]*  
+54. **Which scheduling algorithm may lead to starvation?** *[nipu bhai mcq 584]*  
    (a) FCFS  
    (b) SJF  
    (c) Round Robin  
@@ -584,7 +566,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    answer: b — SJF  
    explanation: The Shortest Job First (SJF) algorithm can cause starvation because shorter processes may continually arrive and execute before longer ones, preventing the longer ones from getting CPU time.
 
-57. **The primary difference between a process and a thread is:** *[nipu bhai mcq 584]*  
+55. **The primary difference between a process and a thread is:** *[nipu bhai mcq 584]*  
    (a) A thread is a part of a process  
    (b) A process is less resource-intensive  
    (c) Threads do not share resources  
@@ -593,7 +575,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    answer: a — A thread is a part of a process  
    explanation: - ✓ Process: An independent program in execution with its own memory space and resources. - ✓ Thread: The smallest unit of execution within a process. - ✓ Shares the process's memory and resources (unlike option c, which is incorrect). - ✓ Multiple threads in a process allow concurrent execution without creating separate processes.
 
-58. **Best for time-sharing systems:** *[nipu bhai mcq 585]*  
+56. **Best for time-sharing systems:** *[nipu bhai mcq 585]*  
    (a) FCFS  
    (b) SJF  
    (c) Round Robin  
@@ -602,7 +584,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    answer: c — Round Robin  
    explanation: Round Robin is the most suitable for time-sharing systems because it allocates each process a fixed time slice (quantum), ensuring that all processes are treated fairly in a time-sharing environment.
 
-59. **Not a CPU scheduling algorithm:** *[nipu bhai mcq 585]*  
+57. **Not a CPU scheduling algorithm:** *[nipu bhai mcq 585]*  
    (a) FCFS  
    (b) SJF  
    (c) LIFO  
@@ -611,7 +593,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    answer: c — LIFO  
    explanation: LIFO (Last In First Out) is not a CPU scheduling algorithm. It is generally used in data structures like stacks but not for managing CPU tasks.
 
-60. **Starvation-free algorithm:** *[nipu bhai mcq 585]*  
+58. **Starvation-free algorithm:** *[nipu bhai mcq 585]*  
    (a) SJF  
    (b) FCFS  
    (c) Priority  
@@ -620,7 +602,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    answer: b — FCFS  
    explanation: First-Come, First-Served (FCFS) guarantees that no process will starve, as processes are executed in the order they arrive.
 
-61. **Dispatcher is responsible for:** *[nipu bhai mcq 585]*  
+59. **Dispatcher is responsible for:** *[nipu bhai mcq 585]*  
    (a) CPU allocation  
    (b) Disk scheduling  
    (c) Memory allocation  
@@ -629,7 +611,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    answer: a — CPU allocation  
    explanation: The dispatcher is responsible for switching processes in and out of the CPU, thus allocating CPU time.
 
-62. **Which of the following is a major disadvantage of the round-robin scheduling algorithm?** *[nipu bhai mcq 587]*  
+60. **Which of the following is a major disadvantage of the round-robin scheduling algorithm?** *[nipu bhai mcq 587]*  
    (a) Process starvation  
    (b) High CPU utilization  
    (c) High turnaround time for processes  
@@ -638,7 +620,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    answer: c — High turnaround time for processes  
    explanation: Round Robin can cause high turnaround times if time slices (quanta) are too long or if many processes are waiting in the queue, as each process gets a fixed time.
 
-63. **Which of the following scheduling algorithms is used in real-time systems?** *[nipu bhai mcq 588]*  
+61. **Which of the following scheduling algorithms is used in real-time systems?** *[nipu bhai mcq 588]*  
    (a) Round Robin  
    (b) Priority Scheduling  
    (c) FCFS  
@@ -647,7 +629,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    answer: b — Priority Scheduling  
    explanation: Priority Scheduling is often used in real-time systems, where processes are assigned priorities, and the process with the highest priority is executed first.
 
-64. **Which of the following is a feature of the "multilevel queue scheduling" algorithm?** *[nipu bhai mcq 588]*  
+62. **Which of the following is a feature of the "multilevel queue scheduling" algorithm?** *[nipu bhai mcq 588]*  
    (a) All processes are given equal priority  
    (b) Processes are divided into multiple queues based on priority  
    (c) Every process is executed in a round-robin fashion  
@@ -656,7 +638,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    answer: b — Processes are divided into multiple queues based on priority  
    explanation: In a multilevel queue scheduling algorithm, processes are classified into multiple queues based on their priority or type, with each queue having its own scheduling algorithm.
 
-65. **Which is NOT a valid process state?** *[nipu bhai mcq 590]*  
+63. **Which is NOT a valid process state?** *[nipu bhai mcq 590]*  
    (a) New  
    (b) Ready  
    (c) Suspended  
@@ -665,7 +647,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    answer: d — Compiling  
    explanation: The common process states in an operating system include "New", "Ready", "Running", "Waiting", and "Terminated" (Exit). "Compiling" refers to an activity, not a state.
 
-66. **Consider four processes P1, P2, P3, and P4 arriving at time t = 0 in the order P1, P2, P3, P4 . Their CPU burst times are given as follows:** *[nipu bhai mcq 763]*  
+64. **Consider four processes P1, P2, P3, and P4 arriving at time t = 0 in the order P1, P2, P3, P4 . Their CPU burst times are given as follows:** *[nipu bhai mcq 763]*  
    | Process | Burst Time (ms) |
    |---|---|
    | P1 | 6 |
@@ -682,7 +664,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    answer: c — 7.00ms  
    explanation: i. Execution Timeline (Gantt Chart): P1 executes from 0 to 6 P2 executes from 6 to 8 P3 executes from 8 to 16 P4 executes from 16 to 19 ii. Waiting Time Calculation: Waiting Time (Wi) = Start Time - Arrival Time W(P1) = 0 - 0 = 0 ms W(P2) = 6 - 0 = 6 ms W(P3) = 8 - 0 = 8 ms W(P4) = 16 - 0 = 16 ms iii. Average Waiting Time: Average Waiting Time = 0 + 6 + 8 + 16/4 =7.5 ms
 
-67. **Which system call creates the new process in Linux?** *[nipu bhai mcq 580]*  
+65. **Which system call creates the new process in Linux?** *[nipu bhai mcq 580]*  
    (a) Create  
    (b) Fork  
    (c) Exec  

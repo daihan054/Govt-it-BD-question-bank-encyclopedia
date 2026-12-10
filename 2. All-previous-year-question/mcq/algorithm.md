@@ -665,7 +665,7 @@
    c) Average case  
    d) Worst case
 
-7. **What is time complexity of Huffman coding?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 207 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1016]*  
+7. **What is time complexity of Huffman coding?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 207 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1016], [nipu bhai mcq clouditorg exam]*  
    A) O(n)  
    B) O(n log n)  
    C) O(n (log n)^2)  

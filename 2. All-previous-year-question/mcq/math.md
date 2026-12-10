@@ -134,7 +134,7 @@
    (c) 15  
    (d) 16
 
-17. **If $2^{(x+3)}$ = 32, what is the value of x?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 800]*  
+17. **If $2^{(x+3)}$ = 32, what is the value of x?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 800], [nipu bhai mcq clouditorg exam]*  
    (a) 2  
    (b) 3  
    (c) 4  

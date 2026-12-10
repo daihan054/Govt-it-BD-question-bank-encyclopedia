@@ -976,7 +976,7 @@
    answer: c — Average case  
    explanation: Asymptotic notation তিনটি: O (Big-O) = upper bound বা Worst case complexity, Ω (Omega) = lower bound বা Best case complexity, Θ (Theta) = tight bound যেখানে upper ও lower bound একই — এটি Average case represent করে বলে exam-এ ধরা হয়। Θ(f(n)) মানে algorithm টি ঠিক f(n) rate-এ grow করে — best case ও worst case উভয়ই f(n) growth দেয়। উদাহরণ: Merge sort Θ(n log n) কারণ best/average/worst সব case-ই n log n। Quick sort Θ(n²) worst case কিন্তু expected Θ(n log n) — তাই Quick sort-এর tight bound নেই।
 
-7. **What is time complexity of Huffman coding?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 207 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1016]*  
+7. **What is time complexity of Huffman coding?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 207 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1016], [nipu bhai mcq clouditorg exam]*  
    A) O(n)  
    B) O(n log n)  
    C) O(n (log n)²)  
