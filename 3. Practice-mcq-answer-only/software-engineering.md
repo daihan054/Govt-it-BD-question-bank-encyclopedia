@@ -24,7 +24,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Victor Basili
 
    answer: b — Berry Boehm  
-   explanation: **Correct answer: (b) Berry Boehm.** The spiral model was proposed by **Barry Boehm** (the option misspells his first name as "Berry") in his 1986 paper *"A Spiral Model of Software Development and Enhancement"*.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Berry Boehm.** The spiral model was proposed by **Barry Boehm** (the option misspells his first name as "Berry") in his 1986 paper *"A Spiral Model of Software Development and Enhancement"*.
 
    The spiral model is a **risk-driven** software process model. The work moves in loops (spirals). Every loop has four parts: set objectives, find and reduce risks, build and test the next version, and then review and plan the next loop. Boehm published a wider version of the paper in IEEE Computer in 1988, so some books give 1988 as the year.
 
@@ -44,6 +48,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    | Extreme Programming (XP) | Kent Beck |
    | CMM | SEI, Carnegie Mellon University |
 
+   </details>
+
 2. **Which model is most popular for student's small projects?** *[nipu bhai mcq 397]*  
    (a) Waterfall model  
    (b) Spiral model  
@@ -51,7 +57,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Prototyping model
 
    answer: c — Quick and fix model  
-   explanation: **Correct answer: (c) Quick and fix model.** The quick-and-fix model (also called *build and fix* or *code and fix*) is the model students most often use for small class projects: they write the code first and then keep fixing it until it works.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Quick and fix model.** The quick-and-fix model (also called *build and fix* or *code and fix*) is the model students most often use for small class projects: they write the code first and then keep fixing it until it works.
 
    This model has no proper requirement or design stage. The developer simply builds a first version, runs it, finds problems, and fixes them, again and again. For a tiny program of a few hundred lines, written by one person, this is fast and good enough. For a big project it becomes a mess, because there is no plan, no documents, and every fix may break something else.
 
@@ -66,6 +76,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Its main problems: no specification, no design, poor maintainability, and code becomes harder to change after each fix.
    - It is the simplest "model" but is **not** recommended for real-world projects.
 
+   </details>
+
 3. **Which is not a software life cycle model?** *[nipu bhai mcq 397]*  
    (a) Waterfall model  
    (b) Spiral model  
@@ -73,7 +85,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Capability maturity model
 
    answer: d — Capability maturity model  
-   explanation: **Correct answer: (d) Capability maturity model.** The Capability Maturity Model (CMM) measures how mature an organization's software process is. It does not describe the steps for building one product, so it is not a software life cycle model.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Capability maturity model.** The Capability Maturity Model (CMM) measures how mature an organization's software process is. It does not describe the steps for building one product, so it is not a software life cycle model.
 
    A **software life cycle model** (also called a process model or SDLC model) is a plan that shows the order of the phases used to build software, such as requirements, design, coding, testing and maintenance. Waterfall, spiral and prototyping all do this. CMM, created by the Software Engineering Institute (SEI) at Carnegie Mellon University, instead grades a whole organization on five maturity levels and tells it how to improve its process.
 
@@ -88,6 +104,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Other things that are **not** life cycle models: COCOMO (cost estimation), ISO 9001 (quality standard), function point analysis (size measure).
    - Real life cycle models: build and fix, waterfall, iterative enhancement, prototyping, evolutionary, spiral, RAD, V-model, agile.
 
+   </details>
+
 4. **Project risk factor is considered in** *[nipu bhai mcq 397]*  
    (a) Waterfall model  
    (b) Prototyping model  
@@ -95,7 +113,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Iterative enhancement model
 
    answer: c — Spiral model  
-   explanation: **Correct answer: (c) Spiral model.** The spiral model is the only option that checks project risk directly, because every loop of the spiral has a separate risk-analysis step.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Spiral model.** The spiral model is the only option that checks project risk directly, because every loop of the spiral has a separate risk-analysis step.
 
    A **risk** is anything that may go wrong in a project, for example a missed deadline, a budget overrun, or a technology that does not work as expected. In the spiral model, the work is done in loops. Each loop passes through four quadrants: decide the objectives, find and resolve the risks (often by building a prototype), develop and test the next version, and review the result and plan the next loop. Because risk is studied again in every loop, problems are caught early.
 
@@ -113,6 +135,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Best for large, complex, high-risk projects; not good for small, low-budget projects.
    - The radius of the spiral shows the cost spent so far; the angle shows progress.
 
+   </details>
+
 5. **SDLC stands for** *[nipu bhai mcq 398]*  
    (a) Software design life cycle  
    (b) Software development life cycle  
@@ -120,7 +144,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) System design life cycle
 
    answer: b — Software development life cycle  
-   explanation: **Correct answer: (b) Software development life cycle.** In software engineering, SDLC stands for **Software Development Life Cycle**.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Software development life cycle.** In software engineering, SDLC stands for **Software Development Life Cycle**.
 
    The SDLC is the step-by-step process a team follows to plan, build, test and look after a software product. Following it helps the team finish on time, stay within budget and deliver software that matches what the customer asked for. Common SDLC phases are: planning and requirement analysis, defining requirements (SRS), design, coding, testing, deployment and maintenance.
 
@@ -136,6 +164,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - STLC = Software Testing Life Cycle.
    - Typical phase order: Requirements, Design, Coding, Testing, Deployment, Maintenance.
 
+   </details>
+
 6. **Build and fix model has** *[nipu bhai mcq 398]*  
    (a) 3 phases  
    (b) 2 phases  
@@ -143,7 +173,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) 4 phases
 
    answer: b — 2 phases  
-   explanation: **Correct answer: (b) 2 phases.** The build and fix model has only two phases: **build** (write the code) and **fix** (correct the code until the user is happy).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 2 phases.** The build and fix model has only two phases: **build** (write the code) and **fix** (correct the code until the user is happy).
 
    In this model there is no requirement document and no design. The developer builds a first version, shows it or runs it, and then modifies it again and again. That is why it is often called a "simple two-phase model". It can work for small programs of about 100 to 200 lines, but on bigger projects the code becomes messy and hard to maintain, because every fix is made without a plan.
 
@@ -158,6 +192,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Weaknesses: no specification, no design, poor documentation, high maintenance cost, testing only at the end.
    - Unified Process has **4** phases (inception, elaboration, construction, transition); classical waterfall has about **5 to 6** phases.
 
+   </details>
+
 7. **Waterfall model is not suitable for** *[nipu bhai mcq 398]*  
    (a) Small projects  
    (b) Accommodating change  
@@ -165,7 +201,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) None of the above
 
    answer: b — Accommodating change  
-   explanation: **Correct answer: (b) Accommodating change.** The waterfall model is poor at handling changes, because each phase is finished and frozen before the next one starts.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Accommodating change.** The waterfall model is poor at handling changes, because each phase is finished and frozen before the next one starts.
 
    In the waterfall model, the team first writes all the requirements, then designs, then codes, then tests. Going back to an earlier phase is costly. If the customer changes a requirement in the middle of coding, the requirement document, the design and the code all have to be redone. So the model works only when the requirements are clear and stable from the start.
 
@@ -181,6 +221,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Working software is available **only at the end** of the project.
    - Iterative waterfall adds **feedback paths** so errors can be corrected in earlier phases.
 
+   </details>
+
 8. **RAD stands for** *[nipu bhai mcq 398]*  
    (a) Rapid application development  
    (b) Relative application development  
@@ -188,7 +230,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Repeated application development
 
    answer: a — Rapid application development  
-   explanation: **Correct answer: (a) Rapid application development.** RAD stands for **Rapid Application Development**.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Rapid application development.** RAD stands for **Rapid Application Development**.
 
    RAD is a fast, incremental software model. Instead of spending a long time on planning, it builds working prototypes quickly, gets user feedback, and uses reusable components and powerful tools to finish the product in a short time, often about 60 to 90 days. Different teams can build different modules at the same time, and the modules are then joined together.
 
@@ -204,6 +250,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - RAD needs skilled developers and a system that can be split into modules.
    - Not suitable for high-risk projects or systems that cannot be modularised.
 
+   </details>
+
 9. **RAD model was proposed by** *[nipu bhai mcq 398]*  
    (a) Lucent technologies  
    (b) Motorola  
@@ -211,7 +259,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Microsoft
 
    answer: c — IBM  
-   explanation: **Correct answer: (c) IBM.** The RAD (Rapid Application Development) model came from IBM in the 1980s, where James Martin developed the approach; he later formalised it in his 1991 book *Rapid Application Development*.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) IBM.** The RAD (Rapid Application Development) model came from IBM in the 1980s, where James Martin developed the approach; he later formalised it in his 1991 book *Rapid Application Development*.
 
    RAD was created as a reply to slow, plan-heavy models like waterfall. Its idea is simple: build working prototypes quickly, let users test them, and use reusable parts and automated tools so the full system is ready in a short time. Textbooks such as K.K. Aggarwal and Yogesh Singh's *Software Engineering* state that the RAD model was developed by IBM in 1980.
 
@@ -227,6 +279,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Six Sigma = **Motorola**.
    - Unified Process (RUP) = **Rational Software Corporation** (Jacobson, Booch, Rumbaugh).
 
+   </details>
+
 10. **If requirements are easily understandable and defined, which model is best suited?** *[nipu bhai mcq 398]*  
    (a) Waterfall model  
    (b) Prototyping model  
@@ -234,7 +288,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) None of the above
 
    answer: a — Waterfall model  
-   explanation: **Correct answer: (a) Waterfall model.** When requirements are easy to understand and fully defined at the start, the simple, linear waterfall model is the best fit.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Waterfall model.** When requirements are easy to understand and fully defined at the start, the simple, linear waterfall model is the best fit.
 
    The waterfall model works one phase at a time: requirements, design, coding, testing, deployment and maintenance. Each phase depends on the output of the phase before it. This only works well when the requirements will not change, because going back is expensive. When the requirements are clear and stable, the model gives a clean plan, good documents and easy progress tracking.
 
@@ -255,6 +313,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    | Spiral | Large, high-risk projects | Risk analysis in every loop |
    | RAD | Users can take part all the time, short deadline | Fast, parallel teams, reusable parts |
 
+   </details>
+
 11. **If requirements are frequently changing, which model is to be selected?** *[nipu bhai mcq 398]*  
    (a) Waterfall model  
    (b) Prototyping model  
@@ -262,7 +322,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Iterative enhancement model
 
    answer: b — Prototyping model  
-   explanation: **Correct answer: (b) Prototyping model.** When requirements change often, the prototyping model is chosen, because users can try a working sample, give feedback, and the requirements are fixed before the real system is built.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Prototyping model.** When requirements change often, the prototyping model is chosen, because users can try a working sample, give feedback, and the requirements are fixed before the real system is built.
 
    A **prototype** is a quick, rough working version of the software. The steps are: gather basic requirements, make a quick design, build the prototype, let users evaluate it, and refine it until users are happy. Only then is the final product built. Each round of feedback absorbs the changes in requirements, so changing requirements stop being a big problem.
 
@@ -277,6 +341,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Prototyping is best for **user-interface heavy** systems and for users who cannot state their needs clearly.
    - Disadvantage: users may think the prototype is the final product; it can be costly if too many rounds are needed.
 
+   </details>
+
 12. **If user participation is available, which model is to be chosen?** *[nipu bhai mcq 398]*  
    (a) Waterfall model  
    (b) Iterative enhancement model  
@@ -284,7 +350,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) RAD model
 
    answer: d — RAD model  
-   explanation: **Correct answer: (d) RAD model.** RAD (Rapid Application Development) depends on users taking part all the time, so when users are available to participate, RAD is the right choice.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) RAD model.** RAD (Rapid Application Development) depends on users taking part all the time, so when users are available to participate, RAD is the right choice.
 
    In RAD, users and developers work together from the start. Users help define requirements, test prototypes in the user design phase, and give feedback while modules are built. Several teams build different modules in parallel, and then the modules are integrated and tested. Without active users, RAD fails, because the fast prototypes would not get the quick feedback they need.
 
@@ -302,6 +372,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - RAD phases: requirements planning, user design, construction, cutover.
    - RAD needs reusable components, skilled developers and a system that can be split into modules.
 
+   </details>
+
 13. **If limited user participation is available, which model is to be selected?** *[nipu bhai mcq 398]*  
    (a) Waterfall model  
    (b) Spiral model  
@@ -309,7 +381,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Any of the above
 
    answer: d — Any of the above  
-   explanation: **Correct answer: (d) Any of the above.** Waterfall, spiral and iterative enhancement all work when users can take only a limited part in the project, so any of them may be selected.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Any of the above.** Waterfall, spiral and iterative enhancement all work when users can take only a limited part in the project, so any of them may be selected.
 
    This question comes from the well-known **model-selection tables** in K.K. Aggarwal and Yogesh Singh's *Software Engineering*. One table rates each model against "user participation". For the row **"Is the user participation limited?"** the answers are: Waterfall **Yes**, Prototype No, Iterative enhancement **Yes**, Evolutionary development **Yes**, Spiral **Yes**, RAD No. So the three models given in options (a), (b) and (c) are all suitable, which makes (d) the right choice. Prototyping and RAD are the ones that are **not** suitable, because they need users all the time.
 
@@ -328,6 +404,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
 
    - If the question asks for the model that **needs** users throughout, the answer is RAD (or prototyping).
 
+   </details>
+
 14. **If project is the enhancement of existing system, which model is best suited?** *[nipu bhai mcq 398]*  
    (a) Waterfall model  
    (b) Prototyping model  
@@ -335,7 +413,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Spiral model
 
    answer: c — Iterative enhancement model  
-   explanation: **Correct answer: (c) Iterative enhancement model.** When the project is an enhancement of an existing system, the iterative enhancement model fits best, because it builds and improves the software in successive increments.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Iterative enhancement model.** When the project is an enhancement of an existing system, the iterative enhancement model fits best, because it builds and improves the software in successive increments.
 
    The **iterative enhancement model** (an incremental model) uses the same phases as waterfall, analysis, design, code and test, but repeats them in several small cycles. Each cycle delivers a working increment that adds new features or fixes problems from the earlier one. An existing system that needs new features is exactly this kind of job: the base already exists, and each release adds more functionality.
 
@@ -353,6 +435,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Each release adds **more functionality**; the customer gets a usable product early.
    - Its weakness: managing many increments and keeping the documents up to date.
 
+   </details>
+
 15. **Which one is the most important feature of spiral model?** *[nipu bhai mcq 399]*  
    (a) Quality management  
    (b) Risk management  
@@ -360,7 +444,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Efficiency management
 
    answer: b — Risk management  
-   explanation: **Correct answer: (b) Risk management.** The most important feature of the spiral model is that it handles risk in every loop. Barry Boehm himself called it a risk-driven model rather than a document-driven one.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Risk management.** The most important feature of the spiral model is that it handles risk in every loop. Barry Boehm himself called it a risk-driven model rather than a document-driven one.
 
    Each turn of the spiral has four steps: decide objectives and alternatives, identify and resolve risks, develop and test the next version, and review and plan the next turn. In the risk step the team asks "what could go wrong?" (cost, schedule, technology, performance) and often builds a prototype to test the doubtful part. Because risks are checked again in every loop, the project can change direction early, before too much money is spent.
 
@@ -377,6 +465,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Disadvantages: costly, complex, needs risk-analysis experts, not good for small projects.
    - WinWin spiral model adds negotiation between customer and developer at the start of each loop.
 
+   </details>
+
 16. **Most suitable model for new technology that is not well understood is** *[nipu bhai mcq 399]*  
    (a) Waterfall mode  
    (b) RAD model  
@@ -384,7 +474,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Evolutionary development model
 
    answer: d — Evolutionary development model  
-   explanation: **Correct answer: (d) Evolutionary development model.** The evolutionary model is suited to projects that use a new technology that is not well understood, because the system is built and refined step by step as the team learns.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Evolutionary development model.** The evolutionary model is suited to projects that use a new technology that is not well understood, because the system is built and refined step by step as the team learns.
 
    In the **evolutionary development model**, the team first builds the core part of the system, delivers it, collects feedback, and then keeps adding and improving parts in later versions. Each version teaches the team more about the new technology and the real needs, so early wrong guesses can be corrected in the next version. K.K. Aggarwal and Yogesh Singh list "projects using new technology that is not well understood" as a typical use of this model, and this is the standard book answer.
 
@@ -399,6 +493,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Evolutionary prototyping keeps and improves the prototype; throwaway prototyping discards it.
    - For **high risk** in general, the classic answer is the **spiral model**.
 
+   </details>
+
 17. **Statistically, the maximum percentage of errors belong to the following phase of SDLC** *[nipu bhai mcq 399]*  
    (a) Coding  
    (b) Design  
@@ -406,7 +502,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Installation and maintenance
 
    answer: c — Specifications  
-   explanation: **Correct answer: (c) Specifications.** Studies show that the largest share of software errors comes from the requirements and specification phase, often around 50 to 60 percent of all defects.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Specifications.** Studies show that the largest share of software errors comes from the requirements and specification phase, often around 50 to 60 percent of all defects.
 
    The **specification** (requirements) phase is where the team writes down what the software must do. If a requirement is missing, unclear or wrong, the design is built on it, the code is built on the design, and the tests check the wrong thing. So one mistake here spreads into many errors later. Tom DeMarco's widely quoted figure says about 56 percent of bugs trace back to requirements errors, and these errors are also the most expensive to fix when they are found late.
 
@@ -421,6 +521,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - The output of the requirements phase is the **SRS** (Software Requirements Specification).
    - **Verification** checks "are we building the product right?"; **validation** checks "are we building the right product?".
 
+   </details>
+
 18. **Which phase is not available in software life cycle?** *[nipu bhai mcq 399]*  
    (a) Coding  
    (b) Testing  
@@ -428,7 +530,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Abstraction
 
    answer: d — Abstraction  
-   explanation: **Correct answer: (d) Abstraction.** Abstraction is a design principle, not a phase. Coding, testing and maintenance are all real phases of the software life cycle.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Abstraction.** Abstraction is a design principle, not a phase. Coding, testing and maintenance are all real phases of the software life cycle.
 
    **Abstraction** means showing only the important details of something and hiding the rest. Designers and programmers use it inside the design and coding work, for example when they create a function or a class, but it is never a separate stage in the life cycle. The common life cycle phases are: requirements analysis, design, coding (implementation), testing, deployment (installation) and maintenance.
 
@@ -443,6 +549,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Maintenance types: **corrective** (fix bugs), **adaptive** (adjust to new environment), **perfective** (add features), **preventive** (avoid future problems).
    - Maintenance usually takes the **largest** share of total life cycle cost.
 
+   </details>
+
 19. **The development is supposed to proceed linearly through the phase in** *[nipu bhai mcq 399]*  
    (a) Spiral model  
    (b) Waterfall model  
@@ -450,7 +558,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) None of the above
 
    answer: b — Waterfall model  
-   explanation: **Correct answer: (b) Waterfall model.** In the waterfall model, development moves in a straight line through the phases. One phase must finish before the next one begins, like water falling down steps.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Waterfall model.** In the waterfall model, development moves in a straight line through the phases. One phase must finish before the next one begins, like water falling down steps.
 
    The waterfall model (also called the linear sequential model or classic life cycle) puts the phases in a fixed order: requirements, design, development, testing, deployment and maintenance. The output of one phase is the input to the next. There is no planned loop back, so it works only when the requirements are clear and stable.
 
@@ -468,6 +580,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - **V-model** is a waterfall variant where each development phase has a matching testing phase.
    - Main weakness: hard to accommodate change; working software comes only at the end.
 
+   </details>
+
 20. **The outcome of construction phased can be treated as:** *[nipu bhai mcq 399]*  
    (a) Product release  
    (b) Beta release  
@@ -475,7 +589,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) All of the above
 
    answer: b — Beta release  
-   explanation: **Correct answer: (b) Beta release.** In the Unified Process (RUP), the construction phase ends with a product that is ready for beta testing, so its outcome is treated as a **beta release**.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Beta release.** In the Unified Process (RUP), the construction phase ends with a product that is ready for beta testing, so its outcome is treated as a **beta release**.
 
    The **Unified Process** has four phases: inception, elaboration, construction and transition. In the **construction** phase, the team builds all the remaining features and finishes alpha (internal) testing. It ends with the *Initial Operational Capability* milestone, which asks: "Is this release stable enough to give to real users?" The result is the first external release of the software, which is the beta release. The final product release happens later, at the end of the transition phase.
 
@@ -496,6 +614,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - The Unified Process was developed by **Rational Software Corporation** (Jacobson, Booch, Rumbaugh).
    - **Alpha testing** is done by users at the developer's site; **beta testing** is done by real users at their own site.
 
+   </details>
+
 21. **Which one of the following is not a software process model?** *[nipu bhai mcq 411]*  
    (a) Linear sequential model  
    (b) Prototyping model  
@@ -503,7 +623,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) COCOMO model
 
    answer: d — COCOMO model  
-   explanation: **Correct answer: (d) COCOMO model.** COCOMO (Constructive Cost Model) is a cost and effort estimation model. It does not describe the steps for building software, so it is not a software process model.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) COCOMO model.** COCOMO (Constructive Cost Model) is a cost and effort estimation model. It does not describe the steps for building software, so it is not a software process model.
 
    A **software process model** describes the order of activities used to build software. Linear sequential (waterfall), prototyping and spiral all do this. **COCOMO**, proposed by **Barry Boehm in 1981**, is a formula that predicts how much effort (person-months) and time a project will need, based mainly on its size in thousands of lines of code (KLOC). It helps project managers plan, but it is not a way of developing software.
 
@@ -518,6 +642,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - COCOMO levels: Basic, Intermediate, Detailed; newer version: **COCOMO II**.
    - Other things that are **not** process models: CMM, ISO 9001, function point analysis, Putnam model.
 
+   </details>
+
 22. **System Development Life-cycle has following stages:** *[nipu bhai mcq 412]*  
    I. Requirement analysis
    II. Coding
@@ -531,7 +657,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) None of these
 
    answer: c — I, III, II, IV  
-   explanation: **Correct answer: (c) I, III, II, IV.** The correct order is Requirement analysis (I), then Design (III), then Coding (II), then Testing (IV).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) I, III, II, IV.** The correct order is Requirement analysis (I), then Design (III), then Coding (II), then Testing (IV).
 
    Each phase needs the output of the one before it. You must first know **what** to build (requirement analysis, which produces the SRS). Then you decide **how** to build it (design, which produces the design document). Then you write the program (coding). Finally, you check that the program works correctly (testing). After that come deployment and maintenance.
 
@@ -554,6 +684,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    | Deployment | Installed system |
    | Maintenance | Corrected and improved versions |
 
+   </details>
+
 23. **Problems with waterfall model are:** *[nipu bhai mcq 413]*  
    1. Real projects rarely follow this model proposes.
    2. It is often difficult for the customer.
@@ -567,7 +699,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) 1, 2, 3 and 4
 
    answer: d — 1, 2, 3 and 4  
-   explanation: **Correct answer: (d) 1, 2, 3 and 4.** All four statements are problems of the waterfall model listed by Roger Pressman in *Software Engineering: A Practitioner's Approach*.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 1, 2, 3 and 4.** All four statements are problems of the waterfall model listed by Roger Pressman in *Software Engineering: A Practitioner's Approach*.
 
    The statements in the question are short forms of Pressman's points:
    - **Real projects rarely follow the sequential flow** the model proposes; in practice teams keep going back to earlier phases.
@@ -588,6 +724,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Iterative waterfall adds **feedback paths** to correct errors in earlier phases.
    - Models that fix these problems: prototyping (unclear requirements), incremental/iterative (early working versions), spiral (risk).
 
+   </details>
+
 24. **Water fall model for software development is** *[nipu bhai mcq 413]*  
    (a) A top down approach  
    (b) A bottom up approach  
@@ -595,7 +733,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) A consequential approach
 
    answer: c — A sequential approach  
-   explanation: **Correct answer: (c) A sequential approach.** The waterfall model is a sequential approach: phases happen one after another in a fixed order, and each phase starts only when the previous one is complete.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) A sequential approach.** The waterfall model is a sequential approach: phases happen one after another in a fixed order, and each phase starts only when the previous one is complete.
 
    In waterfall, the steps are requirements, design, coding, testing, deployment and maintenance. The output of each step flows down to the next, just like water flowing down a waterfall. That is why Pressman calls it the **linear sequential model**.
 
@@ -609,6 +751,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - **Top-down** and **bottom-up** are used for design and integration testing; top-down testing needs **stubs**, bottom-up testing needs **drivers**.
    - Iterative models (spiral, prototyping) repeat phases; incremental models (iterative enhancement, RAD) deliver the product in parts.
 
+   </details>
+
 25. **Which model is simplest model in Software Development?** *[nipu bhai mcq 415]*  
    (a) Waterfall model  
    (b) Prototyping  
@@ -616,7 +760,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) None of these
 
    answer: a — Waterfall model  
-   explanation: **Correct answer: (a) Waterfall model.** The waterfall model is described in textbooks and tutorials as the simplest and easiest software development model to understand and manage.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Waterfall model.** The waterfall model is described in textbooks and tutorials as the simplest and easiest software development model to understand and manage.
 
    The waterfall model has a fixed list of phases that are done one at a time, in order. Each phase has a clear start, a clear end and a clear document as its output. Because there is no looping, no overlapping and no risk analysis, it is easy to plan, easy to explain and easy to track. (The informal build-and-fix approach is even simpler, but it is not a planned process model and is not offered here.)
 
@@ -633,6 +781,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Best for enhancing an existing system = **Iterative enhancement**.
    - Best for small student programs = **Build and fix**.
 
+   </details>
+
 26. **For a data entry project for office staff who have never used computers before (user interface and user friendliness are extremely important), one will use** *[nipu bhai mcq 416]*  
    (a) Spiral model  
    (b) Component based model  
@@ -640,7 +790,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Waterfall model
 
    answer: c — Prototyping  
-   explanation: **Correct answer: (c) Prototyping.** When the users have never used computers and the user interface matters most, the team should build a prototype first, let the users try it, and improve it from their feedback.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Prototyping.** When the users have never used computers and the user interface matters most, the team should build a prototype first, let the users try it, and improve it from their feedback.
 
    A **prototype** is a quick working sample of the system, often mostly screens and forms. New users find it hard to describe what they want in words, but they can easily say "this button is confusing" after trying it. By repeating build, evaluate and refine, the team reaches an interface that is friendly for these users before the final system is built. Prototyping is recommended especially for **user-interface heavy** systems.
 
@@ -658,6 +812,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - **Throwaway** prototype is discarded; **evolutionary** prototype grows into the final product.
    - Risk: users may think the prototype is the finished product.
 
+   </details>
+
 27. **Define Agile scrum methodology.** *[nipu bhai mcq 420]*  
    (a) project management that emphasizes incremental progress  
    (b) project management that emphasizes decremental progress  
@@ -665,7 +821,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) project management that emphasizes no progress
 
    answer: a — project management that emphasizes incremental progress  
-   explanation: **Correct answer: (a) project management that emphasizes incremental progress.** Agile Scrum is an iterative and incremental framework: the team delivers a usable piece of the product at the end of every short, time-boxed cycle called a **sprint**.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) project management that emphasizes incremental progress.** Agile Scrum is an iterative and incremental framework: the team delivers a usable piece of the product at the end of every short, time-boxed cycle called a **sprint**.
 
    **Scrum** is the most popular Agile framework. Work is listed in a **product backlog**. At the start of each sprint (usually 1 to 4 weeks, never more than one month), the team picks the most important items into a **sprint backlog** and builds them. Every day a short **daily scrum** (15 minutes) checks progress. At the end, a working **increment** is shown in the sprint review, and the team improves its way of working in the retrospective. So progress grows step by step, one increment at a time.
 
@@ -684,6 +844,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Agile Manifesto (2001) values individuals, working software, customer collaboration and responding to change.
    - Other Agile methods: XP, Kanban, FDD, DSDM, Crystal.
 
+   </details>
+
 28. **What does SDLC stands for?** *[nipu bhai mcq 421]*  
    (a) System Design Life Cycle  
    (b) Software Design Life Cycle  
@@ -691,7 +853,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) System Development Life cycle
 
    answer: c — Software Development Life Cycle  
-   explanation: **Correct answer: (c) Software Development Life Cycle.** SDLC stands for **Software Development Life Cycle**, the structured process used to plan, design, build, test, deploy and maintain software.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Software Development Life Cycle.** SDLC stands for **Software Development Life Cycle**, the structured process used to plan, design, build, test, deploy and maintain software.
 
    The SDLC divides the work into clear stages so that the team can deliver good-quality software on time and within budget. A typical SDLC has these stages: planning and requirement analysis, defining requirements (SRS), design, coding, testing, deployment and maintenance. Different SDLC models (waterfall, spiral, prototyping, agile) arrange these same stages in different ways.
 
@@ -707,6 +873,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - SDD = Software Design Document.
    - Popular SDLC models: Waterfall, V-model, Iterative, Spiral, Prototyping, RAD, Agile.
 
+   </details>
+
 29. **Who proposed the spiral model?** *[nipu bhai mcq 421]*  
    (a) Barry Boehm  
    (b) Pressman  
@@ -714,7 +882,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) IBM
 
    answer: a — Barry Boehm  
-   explanation: **Correct answer: (a) Barry Boehm.** The spiral model was proposed by Barry Boehm, first in a 1986 paper and then in a widely read 1988 IEEE Computer article.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Barry Boehm.** The spiral model was proposed by Barry Boehm, first in a 1986 paper and then in a widely read 1988 IEEE Computer article.
 
    The spiral model combines the step-by-step control of the waterfall model with the repeated building of prototypes. The project moves in loops. In every loop the team sets objectives, studies and reduces risks, builds and tests the next version, and plans the next loop. Because of this, Boehm called it a **risk-driven** model. Each loop produces a better version, so new versions of the software can be released quickly.
 
@@ -730,6 +902,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - RAD = **IBM** / James Martin.
    - XP = **Kent Beck**.
 
+   </details>
+
 30. **Which four framework activities are found in the Extreme Programming(XP) ?** *[nipu bhai mcq 421], [nipu bhai mcq 427]*  
    (a) analysis, design, coding, testing  
    (b) planning, analysis, design, coding  
@@ -737,7 +911,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) planning, analysis, coding, testing
 
    answer: c — planning, design, coding, testing  
-   explanation: **Correct answer: (c) planning, design, coding, testing.** Pressman describes Extreme Programming (XP) as a set of rules and practices inside four framework activities: **planning, design, coding and testing**, done in that order.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) planning, design, coding, testing.** Pressman describes Extreme Programming (XP) as a set of rules and practices inside four framework activities: **planning, design, coding and testing**, done in that order.
 
    **Extreme Programming (XP)** is an Agile method created by Kent Beck. Its four activities work like this:
    - **Planning:** the customer writes *user stories*; the team estimates each story and plans small releases.
@@ -760,6 +938,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Key XP practices: pair programming, test-driven development, refactoring, continuous integration, small releases.
    - Generic process framework activities (Pressman): communication, planning, modeling, construction, deployment.
 
+   </details>
+
 31. **________ suits the Manifesto for Agile Software Development.** *[nipu bhai mcq 421]*  
    (a) Customer collaboration  
    (b) Individuals and interactions  
@@ -767,7 +947,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) All of the mentioned
 
    answer: d — All of the mentioned  
-   explanation: **Correct answer: (d) All of the mentioned.** Customer collaboration, individuals and interactions, and working software are all core values written in the Agile Manifesto.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of the mentioned.** Customer collaboration, individuals and interactions, and working software are all core values written in the Agile Manifesto.
 
    The *Agile Manifesto* is a short statement written in 2001 by 17 software developers. It says what agile teams value most. It has 4 values. Each value is written as "X over Y". This means both matter, but X matters more.
 
@@ -794,6 +978,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - **4 values** and **12 principles**.
    - Popular agile methods: Scrum, Extreme Programming (XP), Kanban, Crystal, FDD, DSDM, Adaptive Software Development (ASD).
 
+   </details>
+
 32. **What are agile manifesto principles?** *[nipu bhai mcq 422]*  
    (a) Customer satisfaction  
    (b) Face-to-face communication within a development team  
@@ -801,7 +987,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) All of the mentioned
 
    answer: d — All of the mentioned  
-   explanation: **Correct answer: (d) All of the mentioned.** Customer satisfaction, face-to-face communication and welcoming changing requirements are all among the 12 principles of the Agile Manifesto.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of the mentioned.** Customer satisfaction, face-to-face communication and welcoming changing requirements are all among the 12 principles of the Agile Manifesto.
 
    The Agile Manifesto has 4 values and 12 *principles*. A principle is a practical rule that tells the team how to work. The three options are taken straight from that list:
 
@@ -828,6 +1018,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - The best designs come from self-organizing teams.
    - The team regularly reflects and adjusts its behaviour.
 
+   </details>
+
 33. **________ is a software development life cycle model that is chosen if the development team has less experience on similar projects.** *[nipu bhai mcq 422]*  
    (a) Iterative Enhancement Model  
    (b) RAD  
@@ -835,7 +1027,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Waterfall
 
    answer: c — Spiral  
-   explanation: **Correct answer: (c) Spiral.** In the standard model-selection table, the Spiral model is marked "suitable" when the development team has little experience on similar projects, because every loop includes risk analysis.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Spiral.** In the standard model-selection table, the Spiral model is marked "suitable" when the development team has little experience on similar projects, because every loop includes risk analysis.
 
    *Spiral model* is a risk-driven SDLC model. SDLC means Software Development Life Cycle - the series of steps used to build software. In the spiral model, the project goes round in loops. Each loop has four parts: set objectives, analyse and reduce risks, develop and test, and review and plan the next loop.
 
@@ -861,6 +1057,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Spiral is called a **meta-model** because it contains other models.
    - It is the best choice when **risk is high**.
 
+   </details>
+
 34. **Agile Software Development is based on which of the following type?** *[nipu bhai mcq 422]*  
    (a) Iterative Development  
    (b) Incremental Development  
@@ -868,7 +1066,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Linear Development
 
    answer: c — Both Incremental and Iterative Development  
-   explanation: **Correct answer: (c) Both Incremental and Iterative Development.** Agile builds the software in small pieces (incremental) and improves each piece over repeated short cycles (iterative).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Both Incremental and Iterative Development.** Agile builds the software in small pieces (incremental) and improves each piece over repeated short cycles (iterative).
 
    Two words are often confused:
 
@@ -889,6 +1091,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Prototyping = **evolutionary / throw-away** prototype built to clarify requirements.
    - Scrum time box = **sprint**; short daily meeting = **daily stand-up (daily scrum)**.
 
+   </details>
+
 35. **4GT Model is a set of ________** *[nipu bhai mcq 422]*  
    (a) Programs  
    (b) CASE Tools  
@@ -896,7 +1100,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) None of the mentioned
 
    answer: c — Software tools  
-   explanation: **Correct answer: (c) Software tools.** The 4GT model uses a broad set of software tools that let the developer describe the software at a high level, and the tools then generate the source code automatically.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Software tools.** The 4GT model uses a broad set of software tools that let the developer describe the software at a high level, and the tools then generate the source code automatically.
 
    *4GT* means **Fourth Generation Techniques**. It is a software process model from Pressman's textbook. The idea is simple: instead of writing every line of code by hand, the developer uses fourth-generation tools. A *fourth-generation language (4GL)* is a language closer to human language, such as SQL, report generators or screen designers. The developer says *what* the result should be, and the tool produces the code that does it.
 
@@ -914,6 +1122,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Advantage: saves coding time for small and medium business applications.
    - Disadvantage: generated code may be inefficient, and large projects still need full analysis, design and testing.
 
+   </details>
+
 36. **________ is not suitable for accommodating any change?** *[nipu bhai mcq 423]*  
    (a) RAD Model  
    (b) Waterfall Model  
@@ -921,7 +1131,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Prototyping Model
 
    answer: b — Waterfall Model  
-   explanation: **Correct answer: (b) Waterfall Model.** In the Waterfall model each phase is finished and frozen before the next one starts, so a change in requirements later is very hard and costly to accommodate.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Waterfall Model.** In the Waterfall model each phase is finished and frozen before the next one starts, so a change in requirements later is very hard and costly to accommodate.
 
    The *Waterfall model* is a linear sequential model. "Linear sequential" means the phases happen one after another in a fixed order, like water falling down steps. The phases are: requirements, design, development (coding), testing, deployment and maintenance. Each phase produces documents that are approved before moving on. Going back to an earlier phase is not part of the normal flow.
 
@@ -941,6 +1155,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Weak points: no working software until late, testing comes late, poor for changing requirements.
    - **V-Model** = Waterfall with a testing phase matched to each development phase.
 
+   </details>
+
 37. **The model which has a major disadvantage in terms of the coding phase of a software life cycle model is ________** *[nipu bhai mcq 423]*  
    (a) Rad Model  
    (b) Spiral Model  
@@ -948,7 +1164,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Waterfall Model
 
    answer: c — 4GT Model  
-   explanation: **Correct answer: (c) 4GT Model.** In the 4GT model the code is generated automatically by tools, so the normal coding phase is effectively removed - and this is listed as its major disadvantage, because more expertise is then needed in analysis, design and testing.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 4GT Model.** In the 4GT model the code is generated automatically by tools, so the normal coding phase is effectively removed - and this is listed as its major disadvantage, because more expertise is then needed in analysis, design and testing.
 
    4GT (Fourth Generation Techniques) relies on fourth-generation languages and tools. The developer writes a high-level specification, and the tool produces source code. This sounds good, but it brings problems linked to coding:
 
@@ -971,6 +1191,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    | 4GT | Coding phase is eliminated; generated code may be inefficient |
    | Build & Fix | Does not scale; code becomes unmaintainable |
 
+   </details>
+
 38. **Adaptive Software Development(ASD) has which of the following three framework activities?** *[nipu bhai mcq 423]*  
    (a) speculation, collaboration, learning  
    (b) analysis, design, coding  
@@ -978,7 +1200,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) all of the mentioned
 
    answer: a — speculation, collaboration, learning  
-   explanation: **Correct answer: (a) speculation, collaboration, learning.** Jim Highsmith's Adaptive Software Development (ASD) repeats a three-phase cycle: speculate, collaborate and learn.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) speculation, collaboration, learning.** Jim Highsmith's Adaptive Software Development (ASD) repeats a three-phase cycle: speculate, collaborate and learn.
 
    *Adaptive Software Development (ASD)* is an agile method created by **Jim Highsmith**. It grew out of Rapid Application Development. Its main belief is that software projects face constant change, so the team should keep adapting instead of following a fixed plan.
 
@@ -1001,6 +1227,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    | DSDM | Feasibility, Business study, Functional model, Design and build, Implementation |
    | FDD | Feature-driven; build feature list, plan by feature |
 
+   </details>
+
 39. **In which step of SDLC actual programming of software code is done?** *[nipu bhai mcq 424]*  
    (a) Development and Documentation  
    (b) Maintenance and Evaluation  
@@ -1008,7 +1236,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Analysis
 
    answer: a — Development and Documentation  
-   explanation: **Correct answer: (a) Development and Documentation.** The actual writing of program code happens in the development phase, where the design is turned into working code and the related documentation is written.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Development and Documentation.** The actual writing of program code happens in the development phase, where the design is turned into working code and the related documentation is written.
 
    In this version of the SDLC, the steps are usually listed as: preliminary investigation, analysis, design, development and documentation, testing/implementation, and maintenance and evaluation. Each step has a clear job:
 
@@ -1035,6 +1267,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - The most expensive phase over a product's whole life is usually **maintenance**.
    - Errors found later in the cycle cost much more to fix.
 
+   </details>
+
 40. **Build & Fix Model is suitable for programming exercises of ________ LOC (Line of Code).** *[nipu bhai mcq 424]*  
    (a) 100-200  
    (b) 200-400  
@@ -1042,7 +1276,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) above 1000
 
    answer: a — 100-200  
-   explanation: **Correct answer: (a) 100-200.** The Build & Fix model is only suitable for very small programs, such as classroom programming exercises of about 100 or 200 lines of code.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 100-200.** The Build & Fix model is only suitable for very small programs, such as classroom programming exercises of about 100 or 200 lines of code.
 
    The *Build & Fix model* (also called *code-and-fix*) is the simplest and oldest way to make software. There is no requirement document and no design. The developer writes code, shows it to the user, and then keeps fixing it until the user is happy. The cycle is: build the first version -> modify until the client is satisfied -> maintain.
 
@@ -1057,6 +1295,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Drawbacks: no room for structured design, code soon becomes unfixable and unchangeable, maintenance is practically impossible, **does not scale up to large projects**.
    - It is the "worst" model; every other SDLC model was created to fix its problems.
 
+   </details>
+
 41. **Which one of the following models is not suitable for accommodating any change?** *[nipu bhai mcq 425]*  
    (a) Build & Fix Model  
    (b) Prototyping Model  
@@ -1064,7 +1304,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Waterfall Model
 
    answer: d — Waterfall Model  
-   explanation: **Correct answer: (d) Waterfall Model.** Real projects rarely follow a strict one-way order, and the Waterfall model freezes each phase before the next begins, so it cannot easily absorb changes.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Waterfall Model.** Real projects rarely follow a strict one-way order, and the Waterfall model freezes each phase before the next begins, so it cannot easily absorb changes.
 
    In the *Waterfall model*, the requirements are collected and frozen at the start. Then design, coding, testing and maintenance follow one after another. There is no planned path to go back. If the customer changes their mind during coding, the team has to rework the requirement document, the design and the code. This takes a lot of time and money. The customer also sees working software only near the end, so many changes are discovered too late.
 
@@ -1087,6 +1331,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
 
    - Use Waterfall only when requirements are **well known and stable**.
 
+   </details>
+
 42. **Which of the following statements regarding Build & Fix Model is wrong?** *[nipu bhai mcq 425]*  
    (a) No room for structured design  
    (b) Code soon becomes unfixable & unchangeable  
@@ -1094,7 +1340,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) It scales up well to large projects
 
    answer: d — It scales up well to large projects  
-   explanation: **Correct answer: (d) It scales up well to large projects.** This statement is wrong, because the Build & Fix model is only fit for tiny programs of about 100-200 lines and breaks down badly on large projects.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) It scales up well to large projects.** This statement is wrong, because the Build & Fix model is only fit for tiny programs of about 100-200 lines and breaks down badly on large projects.
 
    The question asks for the **wrong** statement. In the *Build & Fix model*, the developer writes code without any requirement document or design and then keeps fixing it until the client is satisfied. This has clear weaknesses:
 
@@ -1115,6 +1365,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - No specification, no design, no planning, no progress tracking.
    - Every later SDLC model (Waterfall, Prototyping, Spiral, etc.) was developed to overcome these problems.
 
+   </details>
+
 43. **What is the major drawback of using RAD Model?** *[nipu bhai mcq 425]*  
    (a) Highly specialized & skilled developers/designers are required  
    (b) Increases reusability of components  
@@ -1122,7 +1374,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Increases reusability of components, Highly specialized & skilled developers/designers are required
 
    answer: a — Highly specialized & skilled developers/designers are required  
-   explanation: **Correct answer: (a) Highly specialized & skilled developers/designers are required.** RAD depends on a highly skilled team that can use powerful tools and reusable components quickly, and such people are hard to find - this is its major drawback.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Highly specialized & skilled developers/designers are required.** RAD depends on a highly skilled team that can use powerful tools and reusable components quickly, and such people are hard to find - this is its major drawback.
 
    *RAD (Rapid Application Development)* builds software very fast, usually in 60-90 days. The work is split into modules. Several small teams build the modules in parallel, using automated tools and *reusable components* (ready-made, tested parts of software). The modules are then joined, tested and delivered. Users are involved all the time and give feedback on prototypes.
 
@@ -1142,6 +1398,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Disadvantages: needs skilled developers, needs committed users, needs a system that can be **modularized**, high tool cost; not good for **high technical risk** projects.
    - Choose RAD when time is short and cost is not a barrier.
 
+   </details>
+
 44. **The Incremental Model is a result of combination of elements of which two models?** *[nipu bhai mcq 425]*  
    (a) Build & FIX Model & Waterfall Model  
    (b) Linear Model & RAD Model  
@@ -1149,7 +1407,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Waterfall Model & RAD Model
 
    answer: c — Linear Model & Prototyping Model  
-   explanation: **Correct answer: (c) Linear Model & Prototyping Model.** Pressman describes the Incremental model as combining elements of the linear sequential (Waterfall) model, applied again and again, with the iterative idea of prototyping.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Linear Model & Prototyping Model.** Pressman describes the Incremental model as combining elements of the linear sequential (Waterfall) model, applied again and again, with the iterative idea of prototyping.
 
    The *Incremental model* delivers software in parts called *increments*. The first increment is usually the *core product* - the basic features. Each later increment adds more features.
 
@@ -1173,6 +1435,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Spiral = **prototyping + controlled, systematic linear model + risk analysis**.
    - RAD = a "high-speed" adaptation of the linear sequential model using component-based construction.
 
+   </details>
+
 45. **What is the major advantage of using Incremental Model?** *[nipu bhai mcq 425]*  
    (a) Customer can respond to each increment  
    (b) Easier to test and debug  
@@ -1180,7 +1444,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Easier to test and debug & It is used when there is a need to get a product to the market early
 
    answer: d — Easier to test and debug & It is used when there is a need to get a product to the market early  
-   explanation: **Correct answer: (d) Easier to test and debug & It is used when there is a need to get a product to the market early.** Each increment is small, so it is easy to test and debug, and the first increment (the core product) can be released early.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Easier to test and debug & It is used when there is a need to get a product to the market early.** Each increment is small, so it is easy to test and debug, and the first increment (the core product) can be released early.
 
    In the *Incremental model*, the system is built as a series of small working parts. Each new increment adds only a few features. This gives two major advantages:
 
@@ -1199,6 +1467,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    | Disadvantages | Needs good planning and design up front; total cost can be higher; integrating increments can be hard; needs clear module boundaries |
    | Use when | Requirements are mostly known, early release is needed, new technology is being used |
 
+   </details>
+
 46. **The spiral model has two dimensions namely ________ and ________** *[nipu bhai mcq 425]*  
    (a) diagonal, angular  
    (b) radial, perpendicular  
@@ -1206,7 +1476,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) diagonal, perpendicular
 
    answer: c — radial, angular  
-   explanation: **Correct answer: (c) radial, angular.** In Boehm's spiral diagram, the radial dimension shows the cumulative cost so far, and the angular dimension shows the progress made in the current cycle.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) radial, angular.** In Boehm's spiral diagram, the radial dimension shows the cumulative cost so far, and the angular dimension shows the progress made in the current cycle.
 
    The *Spiral model* is drawn as a spiral that starts at the centre and moves outward. The diagram has two dimensions:
 
@@ -1228,6 +1502,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Number of loops is **not fixed**; it depends on project risk.
    - Spiral is called a **meta-model**.
 
+   </details>
+
 47. **How is WINWIN Spiral Model different from Spiral Model?** *[nipu bhai mcq 425]*  
    (a) It defines tasks required to define resources, timelines, and other project related information  
    (b) It defines a set of negotiation activities at the beginning of each pass around the spiral  
@@ -1235,7 +1511,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) It defines tasks required to construct, test, install, and provide user support
 
    answer: b — It defines a set of negotiation activities at the beginning of each pass around the spiral  
-   explanation: **Correct answer: (b) It defines a set of negotiation activities at the beginning of each pass around the spiral.** The WINWIN spiral adds negotiation between customer and developer at the start of each loop, so that both sides "win".
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) It defines a set of negotiation activities at the beginning of each pass around the spiral.** The WINWIN spiral adds negotiation between customer and developer at the start of each loop, so that both sides "win".
 
    In the normal *Spiral model*, each loop starts with setting objectives. The *WINWIN Spiral model*, proposed by Barry Boehm, changes this start. Before each loop, the team:
 
@@ -1258,6 +1538,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Its three **anchor points**: **LCO** (Life Cycle Objectives), **LCA** (Life Cycle Architecture), **IOC** (Initial Operational Capability).
    - Goal: a **win-win** result for customer and developer.
 
+   </details>
+
 48. **Identify the disadvantage of Spiral Model.** *[nipu bhai mcq 425]*  
    (a) Doesn't work well for smaller projects  
    (b) High amount of risk analysis  
@@ -1265,7 +1547,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Additional Functionality can be added at a later date
 
    answer: a — Doesn't work well for smaller projects  
-   explanation: **Correct answer: (a) Doesn't work well for smaller projects.** The spiral model is costly and complex because of its repeated risk analysis, so for a small project the extra effort is not worth it.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Doesn't work well for smaller projects.** The spiral model is costly and complex because of its repeated risk analysis, so for a small project the extra effort is not worth it.
 
    The *Spiral model* is designed for large, high-risk projects. Every loop needs planning, a detailed risk analysis (often with prototypes), development and customer review. Risk analysis needs experts and takes time and money. For a small, low-risk project, this overhead can cost more than building the whole product with a simple model. So "doesn't work well for smaller projects" is a real disadvantage.
 
@@ -1282,6 +1568,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    | Disadvantages | Expensive; complex to manage; depends heavily on risk-analysis experts; hard to estimate time; not good for small projects |
    | Use when | High risk, large project, unclear requirements, long-term commitment |
 
+   </details>
+
 49. **If you were to create client/server applications, which model would you go for?** *[nipu bhai mcq 425]*  
    (a) WINWIN Spiral Model  
    (b) Spiral Model  
@@ -1289,7 +1577,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Incremental Model
 
    answer: c — Concurrent Model  
-   explanation: **Correct answer: (c) Concurrent Model.** For client/server applications, the concurrent development model defines activities in two dimensions - a system dimension and a component dimension - that can run at the same time.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Concurrent Model.** For client/server applications, the concurrent development model defines activities in two dimensions - a system dimension and a component dimension - that can run at the same time.
 
    The *Concurrent development model* (also called *concurrent engineering*) treats every software activity (analysis, design, coding and so on) as being in a *state*, such as "none", "under development", "awaiting changes", "under review" or "done". Different activities can be in different states at the same moment. An *event* (for example, "customer asks for a change") moves an activity from one state to another.
 
@@ -1311,6 +1603,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Two dimensions: **system** and **component**.
    - It is shown as a **state diagram** for each activity.
 
+   </details>
+
 50. **Selection of a model is based on** *[nipu bhai mcq 426]*  
    (a) Requirements  
    (b) Development team & Users  
@@ -1318,7 +1612,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) All of the mentioned
 
    answer: d — All of the mentioned  
-   explanation: **Correct answer: (d) All of the mentioned.** The choice of an SDLC model depends on the requirements, the development team, the users, and the project type with its associated risk.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of the mentioned.** The choice of an SDLC model depends on the requirements, the development team, the users, and the project type with its associated risk.
 
    There is no single "best" model. Textbooks (for example K.K. Aggarwal) give a selection table based on four groups of parameters:
 
@@ -1344,6 +1642,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    | Team has less experience | Spiral, Prototyping |
    | Users must be involved in all phases | RAD, Prototyping |
 
+   </details>
+
 51. **Which two models doesn't allow defining requirements early in the cycle?** *[nipu bhai mcq 426]*  
    (a) Waterfall & RAD  
    (b) Prototyping & Spiral  
@@ -1351,7 +1651,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Waterfall & Spiral
 
    answer: b — Prototyping & Spiral  
-   explanation: **Correct answer: (b) Prototyping & Spiral.** Both models are chosen exactly when the requirements are not clear at the start; they discover the requirements gradually through prototypes and repeated loops.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Prototyping & Spiral.** Both models are chosen exactly when the requirements are not clear at the start; they discover the requirements gradually through prototypes and repeated loops.
 
    - **Prototyping model** - when the customer cannot clearly say what they want, the team builds a quick working sample (a *prototype*). The customer tries it, gives feedback, and the requirements become clear step by step. So the full requirements are not fixed early.
    - **Spiral model** - each loop starts with determining objectives and talking to the customer. Requirements are refined loop by loop, together with risk analysis. Again, the full set of requirements is not fixed at the beginning.
@@ -1371,6 +1675,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    | Spiral | **No** |
    | Agile | No - evolve over time |
 
+   </details>
+
 52. **Which of the following life cycle model can be chosen if the development team has less experience on similar projects?** *[nipu bhai mcq 426]*  
    (a) Spiral  
    (b) Waterfall  
@@ -1378,7 +1684,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Iterative Enhancement Model
 
    answer: a — Spiral  
-   explanation: **Correct answer: (a) Spiral.** In the standard SDLC model-selection table, the Spiral model is marked "suitable" when the development team has less experience on similar projects, while the Iterative Enhancement model is marked "not suitable".
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Spiral.** In the standard SDLC model-selection table, the Spiral model is marked "suitable" when the development team has less experience on similar projects, while the Iterative Enhancement model is marked "not suitable".
 
    When a team has not built a similar system before, it faces many unknown risks: wrong effort estimates, unknown technology, misunderstood requirements. The *Spiral model* is built around *risk analysis* - in every loop the team first identifies what could go wrong and reduces that risk (often by building a small prototype) before developing. This protects an inexperienced team from big, late surprises and lets it learn loop by loop.
 
@@ -1401,6 +1711,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Spiral = best for **high risk** and **inexperienced teams**.
    - RAD = needs **highly skilled** teams.
 
+   </details>
+
 53. **If you were a lead developer of a software company and you are asked to submit a project/product within a stipulated time-frame with no cost barriers, which model would you select?** *[nipu bhai mcq 426]*  
    (a) Waterfall  
    (b) Spiral  
@@ -1408,7 +1720,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Incremental
 
    answer: c — RAD  
-   explanation: **Correct answer: (c) RAD.** When the deadline is tight but money is not a problem, RAD is the best choice, because it delivers fast using skilled parallel teams, automated tools and reusable components - all of which cost a lot.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) RAD.** When the deadline is tight but money is not a problem, RAD is the best choice, because it delivers fast using skilled parallel teams, automated tools and reusable components - all of which cost a lot.
 
    *RAD (Rapid Application Development)* aims to deliver a working system in a very short time, often 60-90 days. It does this by:
 
@@ -1428,6 +1744,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - RAD phases: Requirements planning, User design, Construction, Cutover.
    - Do **not** use RAD when: the system cannot be modularized, technical risk is high, or the budget is low.
 
+   </details>
+
 54. **Which two of the following models will not be able to give the desired outcome if user's participation is not involved?** *[nipu bhai mcq 426]*  
    (a) Waterfall & Spiral  
    (b) RAD & Spiral  
@@ -1435,7 +1753,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) RAD & Prototyping
 
    answer: d — RAD & Prototyping  
-   explanation: **Correct answer: (d) RAD & Prototyping.** Both models depend on users trying prototypes and giving feedback all the time; without active user participation they cannot produce the desired system.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) RAD & Prototyping.** Both models depend on users trying prototypes and giving feedback all the time; without active user participation they cannot produce the desired system.
 
    - **RAD model** - users take part in every phase: they help plan requirements, test prototypes in the user-design phase, check the construction and accept the system at cutover. RAD's speed comes from this fast feedback. If users are not committed, the RAD project fails.
    - **Prototyping model** - a prototype is built only so that the user can see it and say what is right or wrong. Every new prototype needs the user again. With no user, there is nobody to guide the next version.
@@ -1457,6 +1779,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    | RAD | **All phases** |
    | Agile | Daily / every sprint |
 
+   </details>
+
 55. **Arrange the following activities for making a software product using 4GT.** *[nipu bhai mcq 426]*  
    i. Design strategy
    ii. Transformation into product
@@ -1469,7 +1793,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) 1, 3, 4, 2
 
    answer: c — 4, 1, 3, 2  
-   explanation: **Correct answer: (c) 4, 1, 3, 2.** The 4GT process runs: requirement gathering -> design strategy -> implementation (using a 4GL) -> transformation into product.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 4, 1, 3, 2.** The 4GT process runs: requirement gathering -> design strategy -> implementation (using a 4GL) -> transformation into product.
 
    *4GT (Fourth Generation Techniques)* lets the developer describe the software at a high level and have tools generate the code. Pressman describes its steps in this order:
 
@@ -1489,6 +1817,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - 4GT uses **software tools** for automatic code generation.
    - Its drawback relates to the **coding phase**: generated code may be inefficient and more expertise is needed in analysis, design and testing.
 
+   </details>
+
 56. **The 4GT Model is a package of ________** *[nipu bhai mcq 426]*  
    (a) CASE Tools  
    (b) Software tools  
@@ -1496,7 +1826,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) None of the mentioned
 
    answer: b — Software tools  
-   explanation: **Correct answer: (b) Software tools.** The 4GT model includes a broad range of software tools that let the engineer state the software's features at a high level, and the tools then generate the source code automatically.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Software tools.** The 4GT model includes a broad range of software tools that let the engineer state the software's features at a high level, and the tools then generate the source code automatically.
 
    *4GT* means *Fourth Generation Techniques*. It is built on *fourth-generation languages (4GLs)*, which are closer to human language than C or Java. With a 4GL the developer says *what* they want, not *how* to do it. For example, an SQL query says "give me all students with GPA above 3.5", and the database decides how to find them.
 
@@ -1519,6 +1853,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Generations of languages: 1GL = machine code, 2GL = assembly, 3GL = C/Java/Pascal, **4GL = SQL, report generators**, 5GL = Prolog / AI-based languages.
    - Best for small and medium **business / database applications**.
 
+   </details>
+
 57. **Agile Software Development is based on** *[nipu bhai mcq 427]*  
    (a) Incremental Development  
    (b) Iterative Development  
@@ -1526,7 +1862,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Both Incremental and Iterative Development
 
    answer: d — Both Incremental and Iterative Development  
-   explanation: **Correct answer: (d) Both Incremental and Iterative Development.** Agile delivers the software in small increments, and in every short iteration it reviews and improves the product using customer feedback.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Both Incremental and Iterative Development.** Agile delivers the software in small increments, and in every short iteration it reviews and improves the product using customer feedback.
 
    - **Incremental** means the product grows piece by piece. The customer chooses which features go into each increment, and the most valuable ones come first. Each increment is a working, usable part of the product.
    - **Iterative** means the work happens in repeated short cycles. After each cycle the team and customer look at the result and improve it in the next cycle.
@@ -1544,6 +1884,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Scrum roles: **Product Owner, Scrum Master, Development Team**.
    - XP practices: **pair programming, test-driven development, continuous integration, refactoring**.
 
+   </details>
+
 58. **How is plan driven development different from agile development ?** *[nipu bhai mcq 427]*  
    (a) Outputs are decided through a process of negotiation during the software development process  
    (b) Specification, design, implementation and testing are interleaved  
@@ -1551,7 +1893,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) All of the mentioned
 
    answer: c — Iteration occurs within activities  
-   explanation: **Correct answer: (c) Iteration occurs within activities.** In plan-driven development, iteration stays inside each separate activity and formal documents pass from one stage to the next; in agile development, iteration happens across all activities together.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Iteration occurs within activities.** In plan-driven development, iteration stays inside each separate activity and formal documents pass from one stage to the next; in agile development, iteration happens across all activities together.
 
    Ian Sommerville's textbook compares the two approaches:
 
@@ -1575,6 +1921,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    | Change | Hard and costly | Welcomed |
    | Example | Waterfall, V-Model | Scrum, XP |
 
+   </details>
+
 59. **Which of the following does not apply to agility to a software process?** *[nipu bhai mcq 427]*  
    (a) Uses incremental product delivery strategy  
    (b) Only essential work products are produced  
@@ -1582,7 +1930,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) All of the mentioned
 
    answer: c — Eliminate the use of project planning and testing  
-   explanation: **Correct answer: (c) Eliminate the use of project planning and testing.** Agile never removes planning or testing; it does them in small, frequent amounts throughout the project.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Eliminate the use of project planning and testing.** Agile never removes planning or testing; it does them in small, frequent amounts throughout the project.
 
    *Agility* means the ability to respond quickly to change. An agile process achieves this by:
 
@@ -1603,6 +1955,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Agile tests constantly: **TDD, unit tests, acceptance tests, continuous integration**.
    - Agility = **rapid, incremental delivery + customer collaboration + responding to change**.
 
+   </details>
+
 60. **Which SDLC model is built around risk analysis in every cycle?** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) Spiral model  
    (b) Waterfall model  
@@ -1610,7 +1964,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Code-and-fix model
 
    answer: a — Spiral model  
-   explanation: **Correct answer: (a) Spiral model.** The spiral model is risk-driven: every loop has a dedicated risk-analysis quadrant where risks are identified and reduced before development continues.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Spiral model.** The spiral model is risk-driven: every loop has a dedicated risk-analysis quadrant where risks are identified and reduced before development continues.
 
    The *Spiral model*, proposed by Barry Boehm in 1986, organises a project as a series of loops. Each loop goes through four quadrants:
 
@@ -1638,6 +1996,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    | Big bang | No planning, all effort on coding |
    | Code-and-fix | Build, then fix until it works |
 
+   </details>
+
 61. **In the Waterfall model, which phase comes immediately after requirement analysis?** *[nipu bhai mcq clouditorg exam]*  
    (a) Maintenance  
    (b) Design  
@@ -1645,7 +2005,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Coding
 
    answer: b — Design  
-   explanation: **Correct answer: (b) Design.** In the Waterfall model, the phase that comes right after requirement analysis is design.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Design.** In the Waterfall model, the phase that comes right after requirement analysis is design.
 
    The **Waterfall model** is the oldest and simplest SDLC (Software Development Life Cycle) model. Work flows down in one direction, like water falling down steps. Each phase must finish completely before the next one starts, and its output is the input of the next phase.
 
@@ -1668,6 +2032,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Main weakness: going back to an earlier phase is hard and costly, and the customer sees working software only at the end.
    - Maintenance usually takes the largest share of the total life-cycle cost.
 
+   </details>
+
 62. **The first step of the implementation phase is** *[nipu bhai mcq 755]*  
    (a) select the computer  
    (b) announce the implementation project  
@@ -1675,7 +2041,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) prepare physical facilities
 
    answer: c — implementation planning  
-   explanation: **Correct answer: (c) implementation planning.** The implementation phase starts by making a plan for how the new system will be put into use.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) implementation planning.** The implementation phase starts by making a plan for how the new system will be put into use.
 
    The **implementation phase** is the stage of system development where the designed system becomes a working system for the users. It has many tasks: buying or selecting hardware, preparing the site, installing software, testing, training users and converting from the old system. These tasks must be scheduled and assigned to people. So the first job is **implementation planning** — deciding what will be done, in what order, by whom, with what budget and by what date. Every other activity follows this plan.
 
@@ -1690,6 +2060,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Conversion strategies: **direct (plunge), parallel, phased, pilot**.
    - After implementation comes **post-implementation review** and then maintenance.
 
+   </details>
+
 63. **Includes acquisition testing, training and conversion to a new system** *[nipu bhai mcq 755]*  
    (a) computer industry  
    (b) implementation process  
@@ -1697,7 +2069,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) software
 
    answer: b — implementation process  
-   explanation: **Correct answer: (b) implementation process.** Acquisition, testing, training and conversion to a new system are the activities that make up the implementation process.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) implementation process.** Acquisition, testing, training and conversion to a new system are the activities that make up the implementation process.
 
    After a new information system is designed, it still has to be made ready for real use. This stage is called **implementation**. In standard MIS textbooks it is described as the set of activities that turns a newly designed system into an operational system for end users:
    - **Acquisition** – buying or getting the hardware, software and services.
@@ -1722,6 +2098,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    | Phased | New system is introduced in stages |
    | Pilot | New system is tried at one site first |
 
+   </details>
+
 64. **Modifying an operational system by adding Internet Web site access would be an example of** *[nipu bhai mcq 755]*  
    (a) Documentation  
    (b) systems maintenance  
@@ -1729,7 +2107,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) none of these
 
    answer: b — systems maintenance  
-   explanation: **Correct answer: (b) systems maintenance.** Changing a system that is already running — here, adding Internet website access — is systems maintenance.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) systems maintenance.** Changing a system that is already running — here, adding Internet website access — is systems maintenance.
 
    **Systems maintenance** means monitoring, evaluating and modifying an **operational** system (one that is already in use) to fix errors or to add improvements. The key word in the question is "operational system". The system already exists and users already work with it. Adding website access is a change to that existing system, so it falls under maintenance, not new development.
 
@@ -1752,6 +2134,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Maintenance is usually the **costliest** phase of the life cycle.
    - Perfective maintenance takes the largest share of maintenance effort.
 
+   </details>
+
 65. **A business can prosper in rapidly changing markets while offering its customers individualized solutions to their needs through** *[nipu bhai mcq 755]*  
    (a) strategic business use of internet technologies  
    (b) virtual company  
@@ -1759,7 +2143,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) total quality mangement
 
    answer: c — agile competitor  
-   explanation: **Correct answer: (c) agile competitor.** An agile competitor is a business that prospers in fast-changing markets while still giving each customer an individual solution.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) agile competitor.** An agile competitor is a business that prospers in fast-changing markets while still giving each customer an individual solution.
 
    In business IT textbooks (for example O'Brien's *Management Information Systems*), **agility** is the ability of a company to do well in markets that change quickly and keep splitting into smaller customer groups. Such markets want high-quality products that are configured for each customer. A company that can do this is called an **agile competitor**. It changes its products and processes quickly and treats every customer as an individual, often using Internet technologies to do it.
 
@@ -1773,6 +2161,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - **Virtual company** = an organization that uses IT to link people, assets and ideas across partner firms.
    - **Knowledge-creating company** = one that keeps creating new business knowledge and spreading it inside the firm.
 
+   </details>
+
 ## Software Engineering Fundamentals (57)
 
 1. **Software is** *[nipu bhai mcq 395]*  
@@ -1782,7 +2172,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) None of the above
 
    answer: a — Superset of programs  
-   explanation: **Correct answer: (a) Superset of programs.** Software contains programs and more, so software is a superset of programs.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Superset of programs.** Software contains programs and more, so software is a superset of programs.
 
    A **program** is a set of instructions written in a programming language that a computer can run. **Software** is a bigger idea. In software engineering, software means:
 
@@ -1801,6 +2195,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Operating procedures = **user manuals** + **operational manuals**.
    - A program is usually made and used by one person; a software product is built by a team for many users.
 
+   </details>
+
 2. **Which is NOT the part of operating procedure manuals?** *[nipu bhai mcq 395]*  
    (a) User manuals  
    (b) Operational manuals  
@@ -1808,7 +2204,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Installation manuals
 
    answer: c — Documentation manuals  
-   explanation: **Correct answer: (c) Documentation manuals.** Documentation manuals are a separate part of software, not a part of the operating procedure manuals.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Documentation manuals.** Documentation manuals are a separate part of software, not a part of the operating procedure manuals.
 
    In the classic textbook view (Aggarwal & Singh), software has three parts: **programs**, **documentation** and **operating procedures**. Operating procedures are the instructions that tell people how to set up and use the system. They are grouped into two kinds of manual:
    - **User manuals** – for end users: system overview, beginner's guide or tutorial, and reference guide.
@@ -1829,6 +2229,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    | Documentation | Analysis/specification, design, implementation (code listings), testing documents |
    | Operating procedures | User manuals and operational manuals |
 
+   </details>
+
 3. **Which is NOT a software characteristic?** *[nipu bhai mcq 395]*  
    (a) Software does not wear out  
    (b) Software is flexible  
@@ -1836,7 +2238,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Software is always correct
 
    answer: d — Software is always correct  
-   explanation: **Correct answer: (d) Software is always correct.** Real software often contains bugs, so being "always correct" is not a characteristic of software.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Software is always correct.** Real software often contains bugs, so being "always correct" is not a characteristic of software.
 
    A **software characteristic** is a property that makes software different from physical products like hardware. The well-known ones (from Pressman and GeeksforGeeks) are:
    - **Software does not wear out.** Hardware parts get old and fail because of dust, heat and use. Software does not physically wear, but it can **deteriorate** because every change may add new errors.
@@ -1856,6 +2262,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Most software is still **custom-built**, though reuse of components is growing.
    - Quality attributes of good software: functionality, reliability, efficiency, usability, maintainability, portability.
 
+   </details>
+
 4. **Product is** *[nipu bhai mcq 395]*  
    (a) Deliverables  
    (b) User expectations  
@@ -1863,7 +2271,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) None of the above
 
    answer: a — Deliverables  
-   explanation: **Correct answer: (a) Deliverables.** In software engineering, the product means the deliverables — what is finally handed over to the customer.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Deliverables.** In software engineering, the product means the deliverables — what is finally handed over to the customer.
 
    A **deliverable** is any output of a project that is given to the customer or user. For a software project, the deliverables are the working programs plus the documents that go with them, such as the requirement specification, design documents, user manuals and test reports. All of these together are called the **product**.
 
@@ -1880,6 +2292,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - The 4 Ps of project management: **People, Product, Process, Project**.
    - **Milestones** mark the end of an activity and show the project status; deliverables are what the customer receives.
 
+   </details>
+
 5. **To produce a good quality product, process should be** *[nipu bhai mcq 396]*  
    (a) Complex  
    (b) Efficient  
@@ -1887,7 +2301,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) None of the above
 
    answer: b — Efficient  
-   explanation: **Correct answer: (b) Efficient.** To produce a good quality product, the development process should be efficient.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Efficient.** To produce a good quality product, the development process should be efficient.
 
    A software **process** is the set of activities, methods and practices used to build software. The quality of the final product depends strongly on the quality of the process used to make it. An **efficient** process uses time, money and people well. It avoids waste, catches errors early and still delivers what the customer needs. This is the answer given in the standard textbook (Aggarwal & Singh) for this question.
 
@@ -1901,6 +2319,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Process quality is measured and improved with models such as **CMM/CMMI** (5 levels: Initial, Repeatable/Managed, Defined, Quantitatively Managed, Optimizing) and **ISO 9001**.
    - Software engineering aims at a **quality software product** that is **reliable and cost-effective**, delivered on time and within budget.
 
+   </details>
+
 6. **An independently deliverable piece of functionality providing access to its services through interface is called** *[nipu bhai mcq 396]*  
    (a) Software measurement  
    (b) Software composition  
@@ -1908,7 +2328,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Software component
 
    answer: d — Software component  
-   explanation: **Correct answer: (d) Software component.** A software component is an independently deliverable piece of functionality that gives access to its services through an interface.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Software component.** A software component is an independently deliverable piece of functionality that gives access to its services through an interface.
 
    A **software component** is a self-contained, reusable unit of software. Other parts of the system do not see how it works inside. They only use it through its **interface** — the list of operations (methods or functions) the component offers. Because of this, a component can be built, tested, delivered and replaced on its own. This is the definition used in **component-based software engineering (CBSE)**, where systems are built by putting ready-made components together.
 
@@ -1925,6 +2349,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Component standards/models: **CORBA**, **COM/DCOM**, **JavaBeans/EJB**, **.NET**.
    - Interface types: **provides** interface (services it offers) and **requires** interface (services it needs).
 
+   </details>
+
 7. **Infrastructure software are covered under** *[nipu bhai mcq 396]*  
    (a) Generic products  
    (b) Customized products  
@@ -1932,7 +2358,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) None of the above
 
    answer: a — Generic products  
-   explanation: **Correct answer: (a) Generic products.** Infrastructure software such as operating systems, compilers and database systems is built for the open market, so it is a generic product.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Generic products.** Infrastructure software such as operating systems, compilers and database systems is built for the open market, so it is a generic product.
 
    Software products are divided into two types:
    - **Generic products** – stand-alone software made by a company and sold to **any** customer who wants it. The developer decides the features. Examples: Windows, Linux, Oracle Database, MS Word, compilers.
@@ -1953,6 +2383,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    | Who controls the specification | Developer | Customer |
    | Example | OS, DBMS, word processor | Payroll system for one company |
 
+   </details>
+
 8. **Management of software development is dependent on** *[nipu bhai mcq 396]*  
    (a) People  
    (b) Product  
@@ -1960,7 +2392,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) All of the above
 
    answer: d — All of the above  
-   explanation: **Correct answer: (d) All of the above.** Managing software development depends on people, product and process — and on the project too.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of the above.** Managing software development depends on people, product and process — and on the project too.
 
    Software project management focuses on the **4 Ps**, also called the **management spectrum**:
    - **People** – the team members, managers, customers and users who do or affect the work.
@@ -1982,6 +2418,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - The SEI made the **People-CMM** to improve people management.
    - Product scope is the first thing a manager must fix before planning.
 
+   </details>
+
 9. **During software development, which factor is most crucial?** *[nipu bhai mcq 396]*  
    (a) People  
    (b) Product  
@@ -1989,7 +2427,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Project
 
    answer: a — People  
-   explanation: **Correct answer: (a) People.** Among the 4 Ps of software project management, people are the most crucial factor.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) People.** Among the 4 Ps of software project management, people are the most crucial factor.
 
    The 4 Ps are **People, Product, Process and Project**. Pressman and GeeksforGeeks both say that **people** are the most important of the four. Software is made by human brains, not by machines. Skilled, motivated people who communicate well can succeed even with an average process. A weak team will struggle even with the best process and tools. Studies of failed projects often find people problems — poor communication, low skill, bad team structure — as the main cause.
 
@@ -2006,6 +2448,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Team structures: **democratic decentralized**, **controlled decentralized**, **controlled centralized** (chief programmer team).
    - Management of software development depends on **all** the Ps.
 
+   </details>
+
 10. **Program is** *[nipu bhai mcq 396]*  
    (a) Subset of software  
    (b) Super set of software  
@@ -2013,7 +2457,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) None of the above
 
    answer: a — Subset of software  
-   explanation: **Correct answer: (a) Subset of software.** A program is only one part of software, so a program is a subset of software.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Subset of software.** A program is only one part of software, so a program is a subset of software.
 
    A **program** is a set of instructions, written in a programming language, that a computer can execute to do a task. **Software** is wider. In software engineering:
 
@@ -2038,6 +2486,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Program ⊂ Software.
    - Operating procedures = user manuals + operational manuals.
 
+   </details>
+
 11. **Milestones are used to** *[nipu bhai mcq 397]*  
    (a) Know the cost of the project  
    (b) know the status of the project  
@@ -2045,7 +2495,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) None of the above
 
    answer: b — know the status of the project  
-   explanation: **Correct answer: (b) know the status of the project.** Milestones are checkpoints that tell managers how far the project has progressed.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) know the status of the project.** Milestones are checkpoints that tell managers how far the project has progressed.
 
    A **milestone** is a significant point or event in a project schedule — usually the end of an important activity, such as "requirements approved" or "design review completed". A milestone has **zero duration**; it is a point in time, not a task. When a milestone is reached on its planned date, the project is on track. When it is missed, the manager knows the project is late and can take action. So milestones are used to **track and show the status** (progress) of the project.
 
@@ -2060,6 +2514,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Scheduling tools: **Gantt chart** (bar chart of tasks against time), **PERT chart** and **CPM** (critical path method).
    - The **critical path** is the longest path in the network; any delay on it delays the whole project.
 
+   </details>
+
 12. **Software consists of** *[nipu bhai mcq 397]*  
    (a) Set of instructions + operating system  
    (b) Programs + documentation + operating + procedures  
@@ -2067,7 +2523,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Set of programs
 
    answer: b — Programs + documentation + operating + procedures  
-   explanation: **Correct answer: (b) Programs + documentation + operating procedures.** In software engineering, software is made of three parts: programs, documentation and operating procedures.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Programs + documentation + operating procedures.** In software engineering, software is made of three parts: programs, documentation and operating procedures.
 
    Many people think software is only code. Software engineering takes a wider view:
    - **Programs** – the source code and the executable (object) code.
@@ -2086,6 +2546,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Program is a **subset** of software; software is a **superset** of programs.
    - Pressman's definition: software = instructions (programs) + data structures + documents.
 
+   </details>
+
 13. **Software engineering approach is used to achieve:** *[nipu bhai mcq 397]*  
    (a) Better performance of hardware  
    (b) Error free software  
@@ -2093,7 +2555,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Quality software product
 
    answer: d — Quality software product  
-   explanation: **Correct answer: (d) Quality software product.** Software engineering is used to build quality software in a systematic way.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Quality software product.** Software engineering is used to build quality software in a systematic way.
 
    **Software engineering** is the use of a systematic, disciplined and measurable approach to developing, operating and maintaining software (IEEE definition). It brings engineering ideas — planning, standards, reviews, testing and measurement — into software work. The aim of all this is a **quality software product**: one that meets the user's needs, works reliably, is easy to maintain, and is delivered on time and within budget.
 
@@ -2110,6 +2576,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Quality attributes (McCall/ISO 9126): functionality, reliability, usability, efficiency, maintainability, portability.
    - Layers of software engineering (Pressman): **quality focus → process → methods → tools**.
 
+   </details>
+
 14. **Concept of software engineering is applicable to** *[nipu bhai mcq 397]*  
    (a) FORTRAN language only  
    (b) Pascal language only  
@@ -2117,7 +2585,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) All of the above
 
    answer: d — All of the above  
-   explanation: **Correct answer: (d) All of the above.** Software engineering concepts do not depend on any particular programming language, so they apply to FORTRAN, Pascal, C and every other language.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of the above.** Software engineering concepts do not depend on any particular programming language, so they apply to FORTRAN, Pascal, C and every other language.
 
    **Software engineering** is about *how* software is planned, designed, built, tested and maintained. Its ideas — the SDLC (software development life cycle), requirement analysis, modular design, coupling and cohesion, testing, project management and quality assurance — are general principles. A team can follow the same Waterfall or Agile process whether they code in FORTRAN, Pascal, C, Java or Python. The language is only a tool used in the coding phase.
 
@@ -2132,6 +2604,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - FORTRAN (1957) — first high-level language, for scientific work; COBOL — business; Pascal — teaching structured programming; C — system programming (UNIX).
    - Good design principles that work in any language: **high cohesion, low coupling, modularity, abstraction, information hiding**.
 
+   </details>
+
 15. **CASE Tool is** *[nipu bhai mcq 397]*  
    (a) Computer Aided Software Engineering  
    (b) Component Aided Software Engineering  
@@ -2139,7 +2613,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Computer Analysis Software Engineering
 
    answer: a — Computer Aided Software Engineering  
-   explanation: **Correct answer: (a) Computer Aided Software Engineering.** CASE stands for Computer Aided Software Engineering.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Computer Aided Software Engineering.** CASE stands for Computer Aided Software Engineering.
 
    **CASE tools** are software programs that help developers do software engineering work. They automate or support tasks across the SDLC (software development life cycle), such as drawing diagrams, managing requirements, generating code and testing. They save time, keep documents consistent and improve quality.
 
@@ -2159,6 +2637,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - A **central repository** (data dictionary) is the heart of an integrated CASE environment.
    - Benefits: better documentation, consistency, faster development; drawbacks: cost and training.
 
+   </details>
+
 16. **Which of the following is a type of software?** *[nipu bhai mcq 398]*  
    (a) System Software (b) Embedded Software (c) Application (d) All of the above
 
@@ -2168,7 +2648,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) All of the above
 
    answer: d — All of the above  
-   explanation: **Correct answer: (d) All of the above.** System software, embedded software and application software are all types of software.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of the above.** System software, embedded software and application software are all types of software.
 
    Software can be grouped by what it does:
    - **System software** – manages the hardware and gives a platform for other programs. Examples: operating systems, device drivers, compilers and utilities.
@@ -2186,6 +2670,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Compilers, loaders, linkers and assemblers are **system software**.
    - Utility software (antivirus, disk cleaner) is often listed under system software.
 
+   </details>
+
 17. **APIs stand for:** *[nipu bhai mcq 401]*  
    (a) Application performance interfaces  
    (b) Application programming interfaces  
@@ -2193,7 +2679,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Application performance integration
 
    answer: b — Application programming interfaces  
-   explanation: **Correct answer: (b) Application programming interfaces.** API stands for Application Programming Interface.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Application programming interfaces.** API stands for Application Programming Interface.
 
    An **API** is a set of rules and definitions that lets one piece of software talk to another. It lists the functions or requests that are available, what inputs they need and what outputs they return. The program using the API does not need to know how the other side works inside; it only follows the API. For example, a weather app calls a weather service's API to get today's temperature.
 
@@ -2209,6 +2699,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - **SDK** (Software Development Kit) = a package of tools, libraries and documentation that usually includes APIs.
    - An API supports **abstraction** and **information hiding**: users see the interface, not the implementation.
 
+   </details>
+
 18. **A system that does not interact with external environment is called** *[nipu bhai mcq 410]*  
    (a) Closed system  
    (b) Logical system  
@@ -2216,7 +2708,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Hierarchal system
 
    answer: a — Closed system  
-   explanation: **Correct answer: (a) Closed system.** A system that does not interact with its external environment is called a closed system.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Closed system.** A system that does not interact with its external environment is called a closed system.
 
    In systems analysis, a **system** is a set of related parts that work together for a common goal. Everything outside the system is its **environment**. Systems are classified by how they deal with that environment:
    - A **closed system** is isolated. It takes no input from, and gives no output to, its environment. Pure closed systems are rare; most "closed" systems in practice are only relatively closed.
@@ -2238,6 +2734,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
 
    - Elements of a system: input, output, processor, control, feedback, environment, boundaries and interfaces.
 
+   </details>
+
 19. **Data Mining can be used as ——— tool.** *[nipu bhai mcq 411]*  
    (a) Software  
    (b) Hardware  
@@ -2245,7 +2743,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Process
 
    answer: c — Research  
-   explanation: **Correct answer: (c) Research.** Data mining finds hidden patterns and new knowledge in large data, so it is used as a research tool.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Research.** Data mining finds hidden patterns and new knowledge in large data, so it is used as a research tool.
 
    **Data mining** is the process of discovering useful patterns, trends and relationships in large amounts of data. It is a key step of **KDD** (Knowledge Discovery in Databases). Because its goal is to discover new knowledge that was not known before, it is used as a **research tool** in business, science and medicine — for example, to find which products customers buy together or which factors predict a disease.
 
@@ -2260,6 +2762,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Classification = supervised (labels known); clustering = unsupervised (no labels).
    - Data mining usually runs on a **data warehouse** — a subject-oriented, integrated, time-variant, non-volatile store of data.
 
+   </details>
+
 20. **Software Risk estimation involves following two tasks:** *[nipu bhai mcq 412]*  
    (a) Risk magnitude and risk impact  
    (b) Risk probability and risk impact  
@@ -2267,7 +2771,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Risk development and risk impact
 
    answer: b — Risk probability and risk impact  
-   explanation: **Correct answer: (b) Risk probability and risk impact.** Risk estimation rates each risk by how likely it is and by how bad its effect would be.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Risk probability and risk impact.** Risk estimation rates each risk by how likely it is and by how bad its effect would be.
 
    A **risk** is a possible future problem that may or may not happen. In Pressman's risk management, **risk projection** (also called **risk estimation**) rates every identified risk in two ways:
    - **Probability** – the chance that the risk will actually happen (for example, 0.3 or 30%).
@@ -2288,6 +2796,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Risk types: **project risks**, **technical risks**, **business risks**.
    - The **Spiral model** is the SDLC model built around risk analysis.
 
+   </details>
+
 21. **In clean room software engineering** *[nipu bhai mcq 414]*  
    (a) Only eco-friendly hardware is used.  
    (b) Only hired facilities are used for development.  
@@ -2295,7 +2805,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Implementation is done only after ensuring correctness.
 
    answer: d — Implementation is done only after ensuring correctness.  
-   explanation: **Correct answer: (d) Implementation is done only after ensuring correctness.** This is the answer in the UGC NET key for this question; option (c) is close and also partly true.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Implementation is done only after ensuring correctness.** This is the answer in the UGC NET key for this question; option (c) is close and also partly true.
 
    **Cleanroom software engineering** is a method developed at IBM by Harlan Mills in the 1980s. Its name comes from the clean rooms used to make computer chips, where dust is kept out instead of being cleaned later. In the same way, cleanroom software engineering tries to **prevent defects** instead of finding and removing them later. Its main ideas are:
    - **Formal specification** – the required behaviour is written precisely, using box structures.
@@ -2316,6 +2830,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Testing in cleanroom is **statistical**, based on a **usage profile**.
    - Developed by **Harlan Mills** at **IBM**.
 
+   </details>
+
 22. **In the light of software engineering software consists of:** *[nipu bhai mcq 414]*  
    (a) Programs  
    (b) Data  
@@ -2323,7 +2839,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) All of these
 
    answer: d — All of these  
-   explanation: **Correct answer: (d) All of these.** In software engineering, software consists of programs, data and documentation together.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of these.** In software engineering, software consists of programs, data and documentation together.
 
    Pressman defines software as three things:
    - **Instructions (programs)** – that, when executed, give the desired features, function and performance.
@@ -2343,6 +2863,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Program is a **subset** of software; software is a **superset** of programs.
    - Software is **engineered, not manufactured**, and it **does not wear out** but can deteriorate with changes.
 
+   </details>
+
 23. **Reverse engineering is the process which deals with:** *[nipu bhai mcq 415]*  
    (a) Size measurement  
    (b) Cost measurement  
@@ -2350,7 +2872,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) All of the above
 
    answer: c — Design recovery  
-   explanation: **Correct answer: (c) Design recovery.** Reverse engineering studies existing code to recover its design and specification.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Design recovery.** Reverse engineering studies existing code to recover its design and specification.
 
    **Reverse engineering** is the opposite of normal (forward) development. In forward engineering, we go from requirements → design → code. In reverse engineering, we start from the **existing code** and work backwards to understand and write down the **design** and **requirements**. This is needed when an old (legacy) system has little or no documentation, or when the people who wrote it have left. Reverse engineering is therefore described as a process of **design recovery**.
 
@@ -2371,6 +2897,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - **Restructuring** changes code structure without changing its behaviour.
    - Tools: Rigi, Bunch.
 
+   </details>
+
 24. **Which one of these are not software maintenance activity?** *[nipu bhai mcq 415]*  
    (a) Error correction  
    (b) Adaptation  
@@ -2378,7 +2906,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Establishing scope
 
    answer: d — Establishing scope  
-   explanation: **Correct answer: (d) Establishing scope.** Establishing scope is a planning activity done at the start of a project, not a maintenance activity.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Establishing scope.** Establishing scope is a planning activity done at the start of a project, not a maintenance activity.
 
    **Software maintenance** is any change made to software **after** it has been delivered to the customer. Its common activities match the four maintenance types:
    - **Error correction** → **corrective maintenance** (fixing bugs found during use).
@@ -2399,6 +2931,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Product scope is the first thing defined in project planning (part of the "Product" P).
    - Lehman's laws describe how software must keep changing to stay useful.
 
+   </details>
+
 25. **Software engineering primarily aims on** *[nipu bhai mcq 415]*  
    (a) Reliable software  
    (b) Cost effective software  
@@ -2406,7 +2940,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) None of the above
 
    answer: c — Reliable and cost effective software  
-   explanation: **Correct answer: (c) Reliable and cost effective software.** Software engineering primarily aims to produce software that is both reliable and cost-effective.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Reliable and cost effective software.** Software engineering primarily aims to produce software that is both reliable and cost-effective.
 
    **Software engineering** grew out of the "software crisis" of the 1960s, when many projects were late, over budget and full of errors. The term was popularised at the **1968 NATO conference**. Its purpose is to use engineering discipline so that software:
    - is **reliable** — it works correctly and rarely fails; and
@@ -2425,6 +2963,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Software engineering approach is used to achieve a **quality software product**.
    - Signs of the software crisis: over budget, late delivery, low quality, hard to maintain, requirements not met.
 
+   </details>
+
 26. **Applications-software** *[nipu bhai mcq 415]*  
    (a) Is used to control the operating system.  
    (b) Includes programs designed to help programmers.  
@@ -2432,7 +2972,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) All of the above
 
    answer: c — Performs a specific task for computer users.  
-   explanation: **Correct answer: (c) Performs a specific task for computer users.** Application software is a program made to help the user do one particular job, such as writing a letter or making a spreadsheet.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Performs a specific task for computer users.** Application software is a program made to help the user do one particular job, such as writing a letter or making a spreadsheet.
 
    Software is usually split into two big groups. *System software* runs the computer itself: it controls the hardware and gives a platform to other programs. *Application software* sits on top of that platform and serves the end user directly. MS Word, MS Excel, a web browser and a media player are all application software, because each one does a specific task for the person using the computer.
 
@@ -2452,6 +2996,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
 
    - Application software cannot run without system software underneath it.
 
+   </details>
+
 27. **The cost of the network is usually determined by** *[nipu bhai mcq 416]*  
    (a) Time complexity  
    (b) Switching complexity  
@@ -2459,7 +3005,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) None of these
 
    answer: b — Switching complexity  
-   explanation: **Correct answer: (b) Switching complexity.** In an interconnection network, the cost is mainly set by how many switching elements (switches or cross-points) the network needs.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Switching complexity.** In an interconnection network, the cost is mainly set by how many switching elements (switches or cross-points) the network needs.
 
    An *interconnection network* connects processors and memory modules in a parallel computer, or input lines to output lines in a switching system. Most of the hardware in such a network is switches. So designers measure cost by *switching complexity*: the total number of switches or cross-points. A larger switch costs more because it needs more cross-points (gates). For example, a 2x2 switch has 4 cross-points, while a 3x3 switch has 9.
 
@@ -2479,6 +3029,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - A crossbar is non-blocking but costly; a multistage network is cheaper but can block.
    - Cost of a network = number of switches; performance = delay and bandwidth.
 
+   </details>
+
 28. **Emergency fixes known as patches are result of** *[nipu bhai mcq 416]*  
    (a) Adaptive maintenance  
    (b) Perfective maintenance  
@@ -2486,7 +3038,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) None of the above
 
    answer: c — Corrective maintenance  
-   explanation: **Correct answer: (c) Corrective maintenance.** An emergency fix (a *patch*) repairs a bug that users found after the software was delivered, and fixing bugs is exactly what corrective maintenance means.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Corrective maintenance.** An emergency fix (a *patch*) repairs a bug that users found after the software was delivered, and fixing bugs is exactly what corrective maintenance means.
 
    *Software maintenance* is any change made to software after it has been delivered. Corrective maintenance fixes faults: wrong output, crashes, security holes. When a serious bug appears in a running system, the team cannot wait for the next planned release, so it ships a quick *patch*. That patch is a corrective change made in a hurry.
 
@@ -2507,6 +3063,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Perfective maintenance usually takes the largest share of maintenance effort (about 50%).
    - Maintenance as a whole is the costliest phase of the software life cycle.
 
+   </details>
+
 29. **Design recovery from source code is done during** *[nipu bhai mcq 416]*  
    (a) Reverse engineering  
    (b) Re-engineering  
@@ -2514,7 +3072,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) All of the above
 
    answer: a — Reverse engineering  
-   explanation: **Correct answer: (a) Reverse engineering.** Reverse engineering studies existing source code and works backwards to recover the design and specification of the system. This is called *design recovery*.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Reverse engineering.** Reverse engineering studies existing source code and works backwards to recover the design and specification of the system. This is called *design recovery*.
 
    Old systems often have little or no documentation. Reverse engineering reads the code, cleans it up, and extracts the hidden information: the processing logic, the user interface and the database structure. The output is a set of design documents such as structure charts, data flow diagrams and a specification. Reverse engineering does **not** change the system; it only helps us understand it.
 
@@ -2532,6 +3094,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Re-engineering = reverse engineering + restructuring + forward engineering.
    - Restructuring changes code form at the same level of abstraction without changing its behaviour.
 
+   </details>
+
 30. **Software is defined as ____** *[nipu bhai mcq 420]*  
    (a) set of programs, documentation & configuration of data  
    (b) set of programs  
@@ -2539,7 +3103,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) None of the mentioned
 
    answer: a — set of programs, documentation & configuration of data  
-   explanation: **Correct answer: (a) set of programs, documentation & configuration of data.** In software engineering, "software" is not just code. It is the programs plus the documents and the data needed to make them work correctly.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) set of programs, documentation & configuration of data.** In software engineering, "software" is not just code. It is the programs plus the documents and the data needed to make them work correctly.
 
    A *program* is a set of instructions a computer runs. But a program alone is hard to install, use or maintain. So software also includes *documentation* (user manuals, design documents, help files) and *configuration data* (settings files, set-up data) that let the programs run properly. Ian Sommerville's textbook defines software exactly this way.
 
@@ -2554,6 +3122,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Software does not wear out, but it does *deteriorate* because of changes made during maintenance.
    - Software is developed (engineered), not manufactured in the classic sense.
 
+   </details>
+
 31. **What is Software Engineering?** *[nipu bhai mcq 420]*  
    (a) Designing a software  
    (b) Testing a software  
@@ -2561,7 +3131,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) None of the above
 
    answer: c — Application of engineering principles to the design a software  
-   explanation: **Correct answer: (c) Application of engineering principles to the design a software.** Software engineering uses a systematic, disciplined and measurable approach, as in other engineering fields, to build and maintain software.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Application of engineering principles to the design a software.** Software engineering uses a systematic, disciplined and measurable approach, as in other engineering fields, to build and maintain software.
 
    The IEEE defines software engineering as the application of a systematic, disciplined, quantifiable approach to the development, operation and maintenance of software. In simple words, instead of coding at random, engineers follow a plan: they gather requirements, design, code, test and maintain the product, while controlling cost, time and quality. The field was created to solve the "software crisis" of the 1960s, when projects were late, over budget and full of bugs.
 
@@ -2576,6 +3150,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Main goals: high quality, on time, within budget, easy to maintain.
    - Software crisis = projects late, over budget, unreliable and hard to maintain.
 
+   </details>
+
 32. **Who is the father of Software Engineering?** *[nipu bhai mcq 420]*  
    (a) Margaret Hamilton  
    (b) Watts S. Humphrey  
@@ -2583,7 +3159,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Boris Beizer
 
    answer: b — Watts S. Humphrey  
-   explanation: **Correct answer: (b) Watts S. Humphrey.** Among the given options, the standard MCQ answer is Watts S. Humphrey, who brought process discipline to software development. Note that he is more exactly known as the "Father of Software Quality", so the title is not fixed in every source.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Watts S. Humphrey.** Among the given options, the standard MCQ answer is Watts S. Humphrey, who brought process discipline to software development. Note that he is more exactly known as the "Father of Software Quality", so the title is not fixed in every source.
 
    Watts Humphrey worked at IBM and then at the Software Engineering Institute (SEI) of Carnegie Mellon University. He led the creation of the *Capability Maturity Model (CMM)*, which rates how mature an organisation's software process is. He also created the *Personal Software Process (PSP)* and the *Team Software Process (TSP)*. Because his work turned software development into a measurable engineering process, many MCQ books call him the father of software engineering.
 
@@ -2602,6 +3182,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    | Barry Boehm | Spiral model, COCOMO |
    | Fred Brooks | *The Mythical Man-Month*, Brooks's law |
 
+   </details>
+
 33. **________ is a software development activity that is not a part of software processes.** *[nipu bhai mcq 420]*  
    (a) Validation  
    (b) Specification  
@@ -2609,7 +3191,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Dependence
 
    answer: d — Dependence  
-   explanation: **Correct answer: (d) Dependence.** Dependence is not a software process activity. Validation, specification and development are all part of the standard software process.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Dependence.** Dependence is not a software process activity. Validation, specification and development are all part of the standard software process.
 
    A *software process* is the set of activities used to produce software. Sommerville lists four fundamental activities that every process has: specification, design and implementation (development), validation, and evolution. A *dependency*, on the other hand, is something your code relies on, such as an external library. It is a property of the code, not an activity that engineers carry out.
 
@@ -2630,6 +3216,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Verification ("are we building the product right?") is part of validation and testing, not a separate fundamental activity.
    - Validation asks "are we building the right product?".
 
+   </details>
+
 34. **CASE stands for** *[nipu bhai mcq 420]*  
    (a) Computer-Aided Software Engineering  
    (b) Control Aided Science and Engineering  
@@ -2637,7 +3225,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) None of the mentioned
 
    answer: a — Computer-Aided Software Engineering  
-   explanation: **Correct answer: (a) Computer-Aided Software Engineering.** CASE means using software tools to help with the work of building and maintaining software.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Computer-Aided Software Engineering.** CASE means using software tools to help with the work of building and maintaining software.
 
    CASE tools automate parts of the software life cycle. For example, a diagram tool draws data flow diagrams, a code generator writes code from a design, and a configuration management tool keeps track of versions. The aim is to make development faster, more reliable and better documented.
 
@@ -2653,6 +3245,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Central repository: the shared store (data dictionary) of all CASE information.
    - Examples: Rational Rose (UML design), Doxygen (documentation), Git (configuration management), JMeter (testing).
 
+   </details>
+
 35. **________ is defined as the process of generating analysis and designing documents?** *[nipu bhai mcq 420]*  
    (a) Re-engineering  
    (b) Reverse engineering  
@@ -2660,7 +3254,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Science and engineering
 
    answer: b — Reverse engineering  
-   explanation: **Correct answer: (b) Reverse engineering.** Reverse engineering is the process of analysing an existing program and producing analysis and design documents from it.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Reverse engineering.** Reverse engineering is the process of analysing an existing program and producing analysis and design documents from it.
 
    When a system has poor or missing documentation, engineers study its source code (or even its executable) and work backwards. They recover the data structures, the program structure and the logic, and write them down as analysis and design documents. The code itself is not changed. This is useful for maintaining legacy systems and for planning a later re-engineering.
 
@@ -2675,6 +3273,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Redocumentation: creating new documentation from code, a simple form of reverse engineering.
    - Design recovery: rebuilding design information from code, another form of reverse engineering.
 
+   </details>
+
 36. **Why do bugs and failures occur in software?** *[nipu bhai mcq 421]*  
    (a) Because of Developers  
    (b) Because of companies  
@@ -2682,7 +3282,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) None of the mentioned
 
    answer: c — Because of both companies and Developers  
-   explanation: **Correct answer: (c) Because of both companies and Developers.** Bugs come from developer mistakes, and also from the company's policies, schedules and working environment.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Because of both companies and Developers.** Bugs come from developer mistakes, and also from the company's policies, schedules and working environment.
 
    A *bug* is a fault in the code, and a *failure* is when the software behaves wrongly because of that fault. Developers cause bugs through coding mistakes or misunderstood requirements. But the company also plays a part: it sets deadlines, budgets, processes and team size. Tight schedules, poor requirements and weak testing policies all lead to more bugs. So responsibility is shared.
 
@@ -2696,6 +3300,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Common causes of bugs: unclear requirements, time pressure, poor communication, complex code, changes made late.
    - Finding a bug early (in requirements or design) is far cheaper than finding it after release.
 
+   </details>
+
 37. **Software patch is defined as ________** *[nipu bhai mcq 421], [nipu bhai mcq 428]*  
    (a) Daily or routine Fix  
    (b) Required or Critical Fix  
@@ -2703,7 +3309,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) None of the mentioned
 
    answer: c — Emergency Fix  
-   explanation: **Correct answer: (c) Emergency Fix.** A software patch is a quick fix released to repair a serious bug or security hole found after the software has been released.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Emergency Fix.** A software patch is a quick fix released to repair a serious bug or security hole found after the software has been released.
 
    When a flaw is discovered in delivered software, the vendor cannot wait for the next full version. It sends out a small piece of code, a *patch*, that changes only the faulty part. Because it is released urgently to stop damage, it is called an emergency fix. Patching is a form of corrective maintenance.
 
@@ -2718,6 +3328,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Service pack: a bundle of many patches released together.
    - Security patch: fixes a vulnerability that attackers could use.
 
+   </details>
+
 38. **________ software development team has no permanent leader.** *[nipu bhai mcq 421]*  
    (a) Controlled Centralized (CC)  
    (b) Controlled decentralized (CD)  
@@ -2725,7 +3337,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) None of the mentioned
 
    answer: c — Democratic decentralized (DD)  
-   explanation: **Correct answer: (c) Democratic decentralized (DD).** A democratic decentralized team has no permanent leader; members agree among themselves and pick a short-term coordinator for each task.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Democratic decentralized (DD).** A democratic decentralized team has no permanent leader; members agree among themselves and pick a short-term coordinator for each task.
 
    Pressman, following Mantei, describes three ways to organise a software team. In a DD team, decisions are made by group consensus, and members talk to each other directly (horizontal communication). A task coordinator is chosen for a short time and then replaced. This gives high morale and works well for hard, long-lived problems, but decisions can be slow.
 
@@ -2742,6 +3358,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    | Controlled decentralized (CD) | Defined leader + secondary leaders | Horizontal in groups, vertical up the hierarchy | Large projects |
    | Controlled centralized (CC) | One leader does top-level decisions | Vertical | Simple problems, fast work |
 
+   </details>
+
 39. **Regardless of application area, project size, or complexity, software development work may be divided into three generic phases: the ________ phase, which focuses on what, the ________ phase, which focuses on how, and the ________ phase, which focuses on change.** *[nipu bhai mcq 422]*  
    i. support
    ii. development
@@ -2753,7 +3371,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) ii, i, iii
 
    answer: a — iii, ii, i  
-   explanation: **Correct answer: (a) iii, ii, i.** The three generic phases are *definition* (what), *development* (how) and *support* (change), which matches iii, ii, i.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) iii, ii, i.** The three generic phases are *definition* (what), *development* (how) and *support* (change), which matches iii, ii, i.
 
    Pressman says that any software project, big or small, goes through three generic phases:
    - **Definition phase (what):** find out what information is processed, what functions and behaviour are needed, and what the constraints are. Requirements analysis and project planning happen here.
@@ -2770,6 +3392,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Umbrella activities (project tracking, quality assurance, configuration management, risk management) run across all three phases.
    - Definition → what; Development → how; Support → change.
 
+   </details>
+
 40. **________ is not a fundamental activity for software processes in software development.** *[nipu bhai mcq 422]*  
    (a) Evolution  
    (b) Design and implementation  
@@ -2777,7 +3401,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Verification
 
    answer: d — Verification  
-   explanation: **Correct answer: (d) Verification.** The four fundamental software process activities are specification, design and implementation, validation, and evolution. Verification is not listed as a separate one.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Verification.** The four fundamental software process activities are specification, design and implementation, validation, and evolution. Verification is not listed as a separate one.
 
    Sommerville says every software process includes four basic activities. *Verification* means checking that the product is built correctly according to its specification. It happens inside other activities, mainly implementation and testing (validation), so it is not counted as a fundamental activity on its own.
 
@@ -2797,6 +3425,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
 
    - Four fundamental activities: specification, development, validation, evolution.
 
+   </details>
+
 41. **________ is a software developing team has a defined leader who coordinates specific tasks and secondary leaders that have responsibility for sub tasks.** *[nipu bhai mcq 422]*  
    (a) Democratic decentralized (DD)  
    (b) Controlled centralized (CC)  
@@ -2804,7 +3434,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) None of the mentioned
 
    answer: c — Controlled decentralized (CD)  
-   explanation: **Correct answer: (c) Controlled decentralized (CD).** A controlled decentralized team has one defined leader who coordinates specific tasks and secondary leaders who are responsible for sub-tasks.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Controlled decentralized (CD).** A controlled decentralized team has one defined leader who coordinates specific tasks and secondary leaders who are responsible for sub-tasks.
 
    In a CD team, problem solving is still a group activity, but carrying out the solution is split among sub-groups. Each sub-group has a secondary leader. Communication is horizontal inside the sub-groups and vertical along the leader hierarchy. This structure works well for large projects that can be divided into parts.
 
@@ -2819,6 +3453,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - CC: one leader controls everything, vertical communication, fast for simple problems.
    - A centralized team finishes simple tasks faster; a decentralized team gives better solutions for hard problems.
 
+   </details>
+
 42. **Engineers developing software should not** *[nipu bhai mcq 422]*  
    (a) be dependent on their colleagues  
    (b) maintain integrity and independence in their professional judgment  
@@ -2826,7 +3462,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) not use your technical skills to misuse other people's computers
 
    answer: a — be dependent on their colleagues  
-   explanation: **Correct answer: (a) be dependent on their colleagues.** Options (b), (c) and (d) are all duties that professional ethics expect from a software engineer, so the odd one out is "be dependent on their colleagues".
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) be dependent on their colleagues.** Options (b), (c) and (d) are all duties that professional ethics expect from a software engineer, so the odd one out is "be dependent on their colleagues".
 
    Sommerville and the ACM/IEEE Software Engineering Code of Ethics describe how engineers should behave. They should keep *integrity and independence* in their professional judgment (Principle 4, Judgment). They should not misrepresent their skills or knowingly accept work outside their competence. They should not use their technical skills to misuse other people's computers. An engineer who leans on colleagues for every decision loses independent judgment, so that is the thing to avoid.
 
@@ -2842,6 +3482,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - **Intellectual property rights:** respect patents, copyright and licences.
    - **Computer misuse:** do not use skills to misuse other people's computers.
 
+   </details>
+
 43. **Which of the following is not a project factor that should be considered when planning the structure of software developing teams?** *[nipu bhai mcq 423]*  
    (a) The rigidity of the delivery date  
    (b) The degree of sociability required for the project  
@@ -2849,7 +3491,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) The difficulty of the problem to be solved
 
    answer: c — High frustration caused by personal, business, or technological factors that causes friction among team members  
-   explanation: **Correct answer: (c) High frustration caused by personal, business, or technological factors that causes friction among team members.** This is a sign of a *toxic team*, not a project factor used to plan team structure.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) High frustration caused by personal, business, or technological factors that causes friction among team members.** This is a sign of a *toxic team*, not a project factor used to plan team structure.
 
    Pressman lists seven project factors to consider when choosing a team structure:
    - the difficulty of the problem to be solved,
@@ -2877,6 +3523,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
 
    Constantine's four team paradigms: closed, random, open, synchronous.
 
+   </details>
+
 44. **What is system software?** *[nipu bhai mcq 423]*  
    (a) computer program  
    (b) Testing  
@@ -2884,7 +3532,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) IOT
 
    answer: a — computer program  
-   explanation: **Correct answer: (a) computer program.** System software is a type of computer program that manages the computer's hardware and provides a platform for application programs.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) computer program.** System software is a type of computer program that manages the computer's hardware and provides a platform for application programs.
 
    System software works between the hardware and the user's applications. It starts the computer, manages memory and the CPU, controls devices, and lets other programs run. The best-known system software is the operating system. Language translators and utility programs are also often grouped under system software.
 
@@ -2905,6 +3557,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
 
    - System software runs in the background; application software is what the user works with directly.
 
+   </details>
+
 45. **________ is the definition of objects in the database that leads directly to a standard approach for the creation of software documentation.** *[nipu bhai mcq 423]*  
    (a) Data/data integration  
    (b) Information sharing  
@@ -2912,7 +3566,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Data integrity
 
    answer: c — Document standardization  
-   explanation: **Correct answer: (c) Document standardization.** In a CASE repository, defining the objects in the database leads directly to a standard way of creating software engineering documents; Pressman calls this document standardization.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Document standardization.** In a CASE repository, defining the objects in the database leads directly to a standard way of creating software engineering documents; Pressman calls this document standardization.
 
    A *CASE repository* is the shared database where all CASE tools store project information: requirements, designs, diagrams, code and reports. Pressman lists the functions this repository gives. One of them is document standardization: because every object is defined in one database, all tools produce documents in the same format and structure. That makes the documents consistent and easy to read.
 
@@ -2930,6 +3588,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Methodology enforcement (forcing a chosen method)
    - Document standardization (standard document creation)
 
+   </details>
+
 46. **According to an IBM research, "31% of projects are abandoned before they are completed, 53% exceed their cost projections by an average of 189 percent, and 94 projects are restarted for every 100 projects." What is the significance of these figures?** *[nipu bhai mcq 424]*  
    (a) Lack of software ethics and understanding  
    (b) Management issues in the company  
@@ -2937,7 +3597,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) All of the mentioned
 
    answer: d — All of the mentioned  
-   explanation: **Correct answer: (d) All of the mentioned.** These numbers show the "software crisis": projects fail, cost far more than planned and must restart, and the causes include weak ethics and understanding, poor management and lack of training.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of the mentioned.** These numbers show the "software crisis": projects fail, cost far more than planned and must restart, and the causes include weak ethics and understanding, poor management and lack of training.
 
    The figures (often credited to IBM in MCQ books, but actually from the Standish Group's 1995 CHAOS Report) say that about 31% of projects are cancelled before they finish, about 53% cost 189% of their original estimate, and there are 94 restarts for every 100 projects started. Such results do not come from one single cause. They come from people who do not understand the requirements or their professional duties, from managers who plan badly, and from teams without enough training in proper software engineering methods.
 
@@ -2950,6 +3614,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Standish CHAOS 1995: only about 16% of projects were fully successful (on time, on budget, all features).
    - Common causes of failure: unclear requirements, poor estimation, weak management, lack of user involvement, changing requirements.
 
+   </details>
+
 47. **The incorrect activity among the following for the configuration management of a software system is ________** *[nipu bhai mcq 424]*  
    (a) Version management  
    (b) System management  
@@ -2957,7 +3623,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Internship management
 
    answer: d — Internship management  
-   explanation: **Correct answer: (d) Internship management.** Internship management has nothing to do with managing versions and changes of a software system, so it is not a configuration management activity.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Internship management.** Internship management has nothing to do with managing versions and changes of a software system, so it is not a configuration management activity.
 
    *Configuration management (CM)* is the process of tracking and controlling changes to a software system and its parts. It decides how change requests are handled, which components change, how different versions are stored, and how new releases reach customers. Sommerville lists its main activities as change management, version management, system building and release management.
 
@@ -2978,6 +3648,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Baseline: a reviewed, agreed version that can only be changed through formal change control.
    - Tools: Git, SVN, CVS.
 
+   </details>
+
 48. **________ & ________ are two kinds of software products.** *[nipu bhai mcq 426]*  
    (a) CAD, CAM  
    (b) Firmware, Embedded  
@@ -2985,7 +3657,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) None of the mentioned
 
    answer: c — Generic, Customised  
-   explanation: **Correct answer: (c) Generic, Customised.** Sommerville divides software products into two kinds: generic products sold to anyone, and customised (bespoke) products made for one customer.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Generic, Customised.** Sommerville divides software products into two kinds: generic products sold to anyone, and customised (bespoke) products made for one customer.
 
    - **Generic products** are stand-alone systems made by a company and sold on the open market to any customer who wants them. The developer decides the specification. Examples: MS Office, Photoshop, antivirus programs.
    - **Customised (bespoke) products** are made for one particular customer. The customer decides the specification. Examples: a bank's core banking system, an air traffic control system.
@@ -3005,6 +3681,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
 
    - Software = programs + documentation + configuration data.
 
+   </details>
+
 49. **The work associated with software engineering can be categorized into three generic phases, regardless of application area, project size, or complexity namely the ________ phase which focuses on what, the ________ phase which focuses on how and the ________ phase which focuses on change.** *[nipu bhai mcq 426]*  
    i. support
    ii. development
@@ -3016,7 +3694,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) 3, 1, 2
 
    answer: c — 3, 2, 1  
-   explanation: **Correct answer: (c) 3, 2, 1.** The three generic phases are definition (what), development (how) and support (change). In the given list, definition is iii (3), development is ii (2) and support is i (1).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 3, 2, 1.** The three generic phases are definition (what), development (how) and support (change). In the given list, definition is iii (3), development is ii (2) and support is i (1).
 
    Pressman explains that the work of software engineering always falls into these three phases:
    - **Definition (what):** identify the information, functions, behaviour, performance and constraints the system needs. System analysis, project planning and requirements analysis happen here.
@@ -3033,6 +3715,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Changes in the support phase: correction, adaptation, enhancement, prevention.
    - Umbrella activities (quality assurance, configuration management, risk management, measurement) cover all phases.
 
+   </details>
+
 50. **Which one of the following is not a fundamental activity for software processes in software engineering ?** *[nipu bhai mcq 426]*  
    (a) Software Verification  
    (b) Software Validation  
@@ -3040,7 +3724,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Software evolution
 
    answer: a — Software Verification  
-   explanation: **Correct answer: (a) Software Verification.** The four fundamental activities of a software process are specification, design and implementation, validation and evolution. Verification is not one of them; it is done inside implementation and testing.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Software Verification.** The four fundamental activities of a software process are specification, design and implementation, validation and evolution. Verification is not one of them; it is done inside implementation and testing.
 
    Sommerville lists the four activities that every software process contains. *Verification* means checking that each part matches its specification ("are we building the product right?"). It is carried out through reviews and tests that belong to the implementation and validation activities, so it is not counted as a separate fundamental activity.
 
@@ -3055,6 +3743,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Validation testing stages: component (unit) testing → system testing → acceptance testing.
    - Evolution exists because requirements change after delivery.
 
+   </details>
+
 51. **________ is not among the eight principles followed by the Software Code of Ethics and Professional Practice.** *[nipu bhai mcq 428]*  
    (a) PRODUCT  
    (b) ENVIRONMENT  
@@ -3062,7 +3752,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) PROFESSION
 
    answer: b — ENVIRONMENT  
-   explanation: **Correct answer: (b) ENVIRONMENT.** The ACM/IEEE Software Engineering Code of Ethics and Professional Practice has eight principles, and "Environment" is not one of them.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) ENVIRONMENT.** The ACM/IEEE Software Engineering Code of Ethics and Professional Practice has eight principles, and "Environment" is not one of them.
 
    The ACM and IEEE Computer Society created this code to guide software engineers' professional behaviour. Its eight principles are:
    - **Public:** act in line with the public interest.
@@ -3084,6 +3778,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - The public interest comes first over all other principles.
    - Code was adopted by ACM and IEEE-CS in 1999.
 
+   </details>
+
 52. **Which of the following are CASE tools?** *[nipu bhai mcq 428]*  
    (a) Central Repository  
    (b) Integrated Case Tools  
@@ -3091,7 +3787,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) All of the mentioned
 
    answer: d — All of the mentioned  
-   explanation: **Correct answer: (d) All of the mentioned.** Central repository, upper CASE tools and integrated CASE tools are all parts or kinds of CASE tools.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of the mentioned.** Central repository, upper CASE tools and integrated CASE tools are all parts or kinds of CASE tools.
 
    CASE (Computer-Aided Software Engineering) tools are grouped by the SDLC stage they support:
    - **Central repository:** a common store of specifications, diagrams, reports and the data dictionary. All CASE tools share it.
@@ -3115,6 +3815,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
 
    - Front-end tools = Upper CASE; back-end tools = Lower CASE.
 
+   </details>
+
 53. **Which of the following is not a part of Software evolution?** *[nipu bhai mcq 428]*  
    (a) Re-engineering activities  
    (b) Maintenance activities  
@@ -3122,7 +3824,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Negotiating with client
 
    answer: d — Negotiating with client  
-   explanation: **Correct answer: (d) Negotiating with client.** Software evolution is about changing the software over time, through development, maintenance and re-engineering. Negotiating with a client is a business or requirements activity, not part of evolution.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Negotiating with client.** Software evolution is about changing the software over time, through development, maintenance and re-engineering. Negotiating with a client is a business or requirements activity, not part of evolution.
 
    *Software evolution* is the process of developing a system and then keeping it useful by changing it as requirements, technology and the environment change. It covers the first development, the many maintenance changes after delivery, and sometimes re-engineering an old system into a better form. Lehman's laws say a real-world system must keep changing or it becomes less useful.
 
@@ -3140,6 +3846,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
 
    - Legacy system: an old system still important to the business, often a candidate for re-engineering.
 
+   </details>
+
 54. **Which of the following manuals is a user documentation?** *[nipu bhai mcq 428]*  
    (a) SRS Software Requirement Specification  
    (b) SDD Software Design Document  
@@ -3147,7 +3855,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) None of the mentioned
 
    answer: c — System Overview  
-   explanation: **Correct answer: (c) System Overview.** A system overview gives users a general description of what the system does, so it belongs to user documentation.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) System Overview.** A system overview gives users a general description of what the system does, so it belongs to user documentation.
 
    Software documentation is split into two groups. *User documentation* is written for the people who use the software: it explains what the system does and how to use it. *System (process) documentation* is written for developers and maintainers: it describes requirements, design and code. The SRS and the SDD are technical documents for the development team, so they are system documents, not user manuals.
 
@@ -3167,6 +3879,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    | Quick reference card | Data dictionary |
    | System administrator's guide | Maintenance guide |
 
+   </details>
+
 55. **Which tools are used to modify online database systems?** *[nipu bhai mcq 428]*  
    (a) Reverse engineering specification tools  
    (b) Code restructuring and analysis tools  
@@ -3174,7 +3888,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) online system re-engineering tools
 
    answer: d — online system re-engineering tools  
-   explanation: **Correct answer: (d) online system re-engineering tools.** In Pressman's grouping of re-engineering tools, online system re-engineering tools are the ones used to modify online database systems, for example converting IDMS or DB2 files into entity-relationship form.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) online system re-engineering tools.** In Pressman's grouping of re-engineering tools, online system re-engineering tools are the ones used to modify online database systems, for example converting IDMS or DB2 files into entity-relationship form.
 
    *Re-engineering* means rebuilding an old (legacy) system in a better form. CASE tools for re-engineering fall into three groups. Each group works on a different part of the old system. Online system re-engineering tools focus on the database side: they take the old database files and turn them into a modern data model that is easier to change.
 
@@ -3193,6 +3911,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
 
    - Re-engineering steps: inventory analysis, document restructuring, reverse engineering, code restructuring, data restructuring, forward engineering.
 
+   </details>
+
 56. **Planning and controlling data centre operations, is** *[nipu bhai mcq 755]*  
    (a) operations management  
    (b) data center  
@@ -3200,7 +3920,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) information center
 
    answer: a — operations management  
-   explanation: **Correct answer: (a) operations management.** Planning and controlling the daily work of a data centre is called *operations management* — in IT this is often called IT operations.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) operations management.** Planning and controlling the daily work of a data centre is called *operations management* — in IT this is often called IT operations.
 
    A *data centre* is the room or building that holds an organisation's servers, storage and network equipment. Someone must decide which jobs run when, who works each shift, how backups are taken, and how hardware is watched for faults. This planning (deciding in advance) and controlling (checking that work goes as planned) of day-to-day running is the job of operations management. IT operations is simply operations management applied to the technology that runs the business.
 
@@ -3220,6 +3944,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    | Development center | Builds new information systems |
    | Typical operations tasks | Job scheduling, shift staffing, backup, hardware monitoring, capacity planning |
 
+   </details>
+
 57. **Maintenance, conversion, training and business position are examples. Select one answer** *[nipu bhai mcq 755]*  
    (a) IS service  
    (b) end user resistance  
@@ -3227,7 +3953,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) system testing
 
    answer: a — IS service  
-   explanation: **Correct answer: (a) IS service.** Maintenance, conversion, training and business positioning are all services that the information systems (IS) department gives to the rest of the organisation.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) IS service.** Maintenance, conversion, training and business positioning are all services that the information systems (IS) department gives to the rest of the organisation.
 
    An *information systems (IS) department* does more than write programs. It also *maintains* existing systems (fixes and updates them), *converts* old systems and data to new ones, *trains* users, and helps *position* the business by using IT to support its goals. Because each of these is help delivered to the organisation, they are grouped together as **IS services**.
 
@@ -3243,6 +3973,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Four conversion methods: **direct** (switch at once), **parallel** (run old and new together), **pilot** (one site first), **phased** (one part at a time).
    - Parallel conversion is the safest but the most costly; direct conversion is the riskiest but cheapest.
 
+   </details>
+
 ## Cost Estimation & COCOMO (33)
 
 1. **Effort is measured in terms of:** *[nipu bhai mcq 396]*  
@@ -3252,7 +3984,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Months
 
    answer: a — Person-months  
-   explanation: **Correct answer: (a) Person-months.** Software effort is measured in *person-months* (PM), also called man-months.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Person-months.** Software effort is measured in *person-months* (PM), also called man-months.
 
    *Effort* means the total amount of work needed to build the software. One person-month is the work one person does in one month. So if 4 people work for 3 months, the effort is 4 × 3 = 12 person-months. Models like COCOMO give their effort answer in person-months.
 
@@ -3271,6 +4007,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    | Average staff | Persons | $P = E / D$ |
    | Productivity | KLOC per PM | $KLOC / E$ |
 
+   </details>
+
 2. **After the finalization of SRS, we may like to estimate** *[nipu bhai mcq 401]*  
    (a) Size  
    (b) Cost  
@@ -3278,7 +4016,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) All of the above
 
    answer: d — All of the above  
-   explanation: **Correct answer: (d) All of the above.** Once the SRS is final, the project team estimates the size of the software, its cost and its development time.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of the above.** Once the SRS is final, the project team estimates the size of the software, its cost and its development time.
 
    The *SRS (Software Requirements Specification)* is the document that lists exactly what the software must do. Before it is final, nobody knows the real scope, so good estimates are not possible. After it is final, planning starts. Estimation usually goes in a chain: first estimate **size** (in LOC or function points), then use size to estimate **effort** and **cost**, and then estimate **development time** (schedule).
 
@@ -3297,6 +4039,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Estimation happens in project planning, right after the SRS is approved.
    - COCOMO uses size (KLOC) as its main input.
 
+   </details>
+
 3. **Which one is not a size measure for software?** *[nipu bhai mcq 401]*  
    (a) LOC  
    (b) Function Count  
@@ -3304,7 +4048,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Halstead's program length
 
    answer: c — Cyclomatic Complexity  
-   explanation: **Correct answer: (c) Cyclomatic Complexity.** Cyclomatic complexity measures how complex a program's *control flow* is, not how big the program is.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Cyclomatic Complexity.** Cyclomatic complexity measures how complex a program's *control flow* is, not how big the program is.
 
    A *size measure* tells us how large the software is. LOC counts lines of code. Function count (function points) counts the functions the user sees. Halstead's program length counts the total operators and operands in the code ($N = N_1 + N_2$). All three grow as the program grows.
 
@@ -3325,6 +4073,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    | Halstead's length $N = N_1 + N_2$ | Size | Maurice Halstead |
    | Cyclomatic complexity $V(G)$ | Control-flow complexity | Thomas McCabe, 1976 |
 
+   </details>
+
 4. **Function count method was developed by** *[nipu bhai mcq 402]*  
    (a) B. Beizer  
    (b) B. Boehm  
@@ -3332,7 +4082,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Alan Albrecht
 
    answer: d — Alan Albrecht  
-   explanation: **Correct answer: (d) Alan Albrecht.** The function count (function point) method was developed by Allan J. Albrecht at IBM in 1979.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Alan Albrecht.** The function count (function point) method was developed by Allan J. Albrecht at IBM in 1979.
 
    Albrecht wanted a size measure that does not depend on the programming language. Instead of counting lines of code, his method counts the *functions the user sees*: inputs, outputs, inquiries, internal files and external interfaces. Each is given a weight, and the total gives the function points of the system.
 
@@ -3352,6 +4106,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    | Thomas McCabe | Cyclomatic complexity |
    | Boris Beizer | Software testing techniques |
 
+   </details>
+
 5. **Function point analysis (FPA) method decomposes the system into functional units. The total numbers of functional units are** *[nipu bhai mcq 402]*  
    (a) 2  
    (b) 5  
@@ -3359,7 +4115,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) 1
 
    answer: b — 5  
-   explanation: **Correct answer: (b) 5.** Function Point Analysis splits a system into five functional units.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 5.** Function Point Analysis splits a system into five functional units.
 
    *Function Point Analysis (FPA)* measures software size by the functionality given to the user. It sorts that functionality into five kinds of units:
 
@@ -3391,6 +4151,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - $FP = UFP \times CAF$, where $CAF = 0.65 + 0.01 \times \sum F_i$.
    - There are **14** adjustment factors; CAF ranges from 0.65 to 1.35.
 
+   </details>
+
 6. **COCOMO was developed initially by** *[nipu bhai mcq 402]*  
    (a) B.W. Bohem  
    (b) Gregg Rothermal  
@@ -3398,7 +4160,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Rajiv Gupta
 
    answer: a — B.W. Bohem  
-   explanation: **Correct answer: (a) B.W. Bohem** (the correct spelling is Barry W. **Boehm**). Boehm developed COCOMO and published it in 1981.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) B.W. Bohem** (the correct spelling is Barry W. **Boehm**). Boehm developed COCOMO and published it in 1981.
 
    *COCOMO* (COnstructive COst MOdel) estimates the effort, time and cost of a software project from its size in thousands of lines of code (KLOC). Barry Boehm built it from data on 63 projects at TRW and described it in his book *Software Engineering Economics* (1981). Later, he and his team at the University of Southern California built **COCOMO II** (published around 1995–2000).
 
@@ -3417,6 +4183,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - COCOMO II: University of Southern California, three stages (Application Composition, Early Design, Post-Architecture).
    - Boehm also proposed the **Spiral model** (1986).
 
+   </details>
+
 7. **A COCOMO model is** *[nipu bhai mcq 402]*  
    (a) Common Cost estimation model  
    (b) Constructive cost Estimation model  
@@ -3424,7 +4192,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Comprehensive Cost estimation model
 
    answer: b — Constructive cost Estimation model  
-   explanation: **Correct answer: (b) Constructive cost Estimation model.** COCOMO stands for **CO**nstructive **CO**st **MO**del.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Constructive cost Estimation model.** COCOMO stands for **CO**nstructive **CO**st **MO**del.
 
    Barry Boehm called it "constructive" because the model is open: anyone can see how it works and why it gives a certain number. It takes the size of the software (in KLOC) and some project features, and from them it *constructs* an estimate of effort, time and cost.
 
@@ -3442,6 +4214,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Types: Basic, Intermediate (15 cost drivers), Detailed (phase-wise).
    - Modes: Organic, Semi-detached, Embedded.
 
+   </details>
+
 8. **Estimation of software development effort for organic software is COCOMO is** *[nipu bhai mcq 402]*  
    (a) E = 2.4(KLOC)^1.05 PM  
    (b) E = 3.4(KLOC)^1.06 PM  
@@ -3449,7 +4223,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) E = 2.4(KLOC)^1.07 PM
 
    answer: a — E = 2.4(KLOC)^1.05 PM  
-   explanation: **Correct answer: (a) E = 2.4(KLOC)^1.05 PM.** In Basic COCOMO, the effort for an organic project is $E = 2.4(KLOC)^{1.05}$ person-months.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) E = 2.4(KLOC)^1.05 PM.** In Basic COCOMO, the effort for an organic project is $E = 2.4(KLOC)^{1.05}$ person-months.
 
    Basic COCOMO uses one formula for effort, $E = a(KLOC)^b$, and one for time, $D = c(E)^d$. The constants *a, b, c, d* depend on the project mode. An *organic* project is small and simple, built by a small experienced team in a familiar setting, so it has the smallest constants.
 
@@ -3470,6 +4248,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Effort: $E = a(KLOC)^b$ in person-months; time: $D = c(E)^d$ in months.
    - The exponent *b* is always above 1, so effort grows faster than size (diseconomy of scale).
 
+   </details>
+
 9. **Estimation of size for a project is dependent on** *[nipu bhai mcq 402]*  
    (a) Cost  
    (b) Schedule  
@@ -3477,7 +4257,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) None of the above
 
    answer: d — None of the above  
-   explanation: **Correct answer: (d) None of the above.** Size estimation does not depend on cost, schedule or time — it is the other way round: cost, schedule and time depend on size.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) None of the above.** Size estimation does not depend on cost, schedule or time — it is the other way round: cost, schedule and time depend on size.
 
    *Size* is how big the software is, measured in lines of code (LOC) or function points (FP). Size is estimated from the requirements (the SRS) — what functions the system must have. Once size is known, effort is found from it, and then cost and schedule are found from effort. So size is the *input* to these estimates, not their result.
 
@@ -3494,6 +4278,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Size is the main input of COCOMO.
    - Function points are language-independent; LOC depends on the language.
 
+   </details>
+
 10. **In function point analysis, number of complexity adjustment factor is** *[nipu bhai mcq 402]*  
    (a) 10  
    (b) 14  
@@ -3501,7 +4287,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) 12
 
    answer: b — 14  
-   explanation: **Correct answer: (b) 14.** Function Point Analysis uses 14 complexity adjustment factors, also called *general system characteristics*.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 14.** Function Point Analysis uses 14 complexity adjustment factors, also called *general system characteristics*.
 
    After the five functional units (EI, EO, EQ, ILF, EIF) are counted and weighted, we get the *Unadjusted Function Points (UFP)*. Then the analyst answers 14 questions about the system — for example, does it need data communication, distributed processing, high performance, online entry, reusability, easy installation? Each answer is rated from 0 (no influence) to 5 (essential). Their total, $\sum F_i$, ranges from 0 to 70 and is used to find the *Complexity Adjustment Factor (CAF)*.
 
@@ -3518,6 +4308,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - 5 functional units, 14 adjustment factors.
    - Do not confuse with Intermediate COCOMO, which has **15 cost drivers**.
 
+   </details>
+
 11. **COCOMO-II estimation model is based on** *[nipu bhai mcq 402]*  
    (a) Complex approach  
    (b) Algorithm approach  
@@ -3525,7 +4317,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Top down approach
 
    answer: b — Algorithm approach  
-   explanation: **Correct answer: (b) Algorithm approach.** COCOMO-II is an *algorithmic* (parametric) cost model: it computes effort with mathematical formulas.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Algorithm approach.** COCOMO-II is an *algorithmic* (parametric) cost model: it computes effort with mathematical formulas.
 
    An *algorithmic model* takes measurable inputs — size in KSLOC or function points, scale factors and effort multipliers — and puts them into fixed equations, such as $PM = A \times Size^E \times \prod EM_i$. The result is effort in person-months. Because the estimate comes from formulas built from data of past projects, COCOMO and COCOMO-II are the classic examples of algorithmic cost estimation.
 
@@ -3545,6 +4341,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    | Top-down | Estimate the whole, then split |
    | Bottom-up | Estimate parts, then add |
 
+   </details>
+
 12. **Cost estimation for a project may include** *[nipu bhai mcq 402]*  
    (a) Software Cost  
    (b) Hardware Cost  
@@ -3552,7 +4350,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) All of the above
 
    answer: d — All of the above  
-   explanation: **Correct answer: (d) All of the above.** A project's cost estimate includes software cost, hardware cost and personnel (people) cost.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of the above.** A project's cost estimate includes software cost, hardware cost and personnel (people) cost.
 
    *Cost estimation* means predicting how much money the whole project will need. The main parts are:
 
@@ -3572,6 +4374,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Effort (person-months) is the base for personnel cost.
    - Cost estimation methods: algorithmic models (COCOMO), expert judgement, analogy, top-down, bottom-up, Parkinson's law, pricing to win.
 
+   </details>
+
 13. **In COCOMO model, if project size is typically 2-50 KLOC, then which mode is to be selected?** *[nipu bhai mcq 403]*  
    (a) Organic  
    (b) Semidetached  
@@ -3579,7 +4383,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) None of the above
 
    answer: a — Organic  
-   explanation: **Correct answer: (a) Organic.** In COCOMO, a project of about 2–50 KLOC is treated as an organic project.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Organic.** In COCOMO, a project of about 2–50 KLOC is treated as an organic project.
 
    COCOMO puts every project in one of three *modes* (types). An **organic** project is small (2–50 KLOC), the problem is well understood, and a small experienced team builds it in a flexible setting — for example, a simple payroll system. **Semi-detached** projects are medium in size and experience. **Embedded** projects are large and must work under tight hardware, software or regulatory limits, like flight control software.
 
@@ -3600,6 +4408,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    | Semi-detached | 50–300 KLOC | Mixed | $3.0(KLOC)^{1.12}$ |
    | Embedded | > 300 KLOC | Large, strict constraints | $3.6(KLOC)^{1.20}$ |
 
+   </details>
+
 14. **COCOMO-II was developed at** *[nipu bhai mcq 403]*  
    (a) University of Maryland  
    (b) University of Southern California  
@@ -3607,7 +4417,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) AT and T Bell labs
 
    answer: b — University of Southern California  
-   explanation: **Correct answer: (b) University of Southern California.** COCOMO-II was developed by Barry Boehm and his team at the University of Southern California (USC).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) University of Southern California.** COCOMO-II was developed by Barry Boehm and his team at the University of Southern California (USC).
 
    The original COCOMO (1981) was built for older waterfall-style projects. Newer projects used reuse, rapid application development, object-oriented methods and off-the-shelf components, so the old model fitted badly. Boehm moved to USC and, with its Center for Software Engineering, created **COCOMO II** (first described in 1995, book in 2000).
 
@@ -3625,6 +4439,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - COCOMO II sectors: End User Programming, Infrastructure, and intermediate sectors (Application Generators, Application Composition, System Integration).
    - Function points: Allan Albrecht, **IBM**, 1979.
 
+   </details>
+
 15. **Which one is not a Category of COCOMO-II?** *[nipu bhai mcq 403]*  
    (a) End User Programming  
    (b) Infrastructure Sector  
@@ -3632,7 +4448,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) System Integration
 
    answer: c — Requirement Sector  
-   explanation: **Correct answer: (c) Requirement Sector.** COCOMO-II has no "requirement sector"; the other three options are real COCOMO-II categories.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Requirement Sector.** COCOMO-II has no "requirement sector"; the other three options are real COCOMO-II categories.
 
    COCOMO-II divides the future software market into categories (sectors), so it can give the right kind of estimate for each:
 
@@ -3655,6 +4475,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - COCOMO-II has **3 stages**: Application Composition, Early Design, Post-Architecture.
    - Developed at the University of Southern California.
 
+   </details>
+
 16. **Which one is not infrastructure software?** *[nipu bhai mcq 403]*  
    (a) Operating system  
    (b) Database management system  
@@ -3662,7 +4484,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Result management system
 
    answer: d — Result management system  
-   explanation: **Correct answer: (d) Result management system.** A result management system is application software for one business need, so it is not infrastructure software.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Result management system.** A result management system is application software for one business need, so it is not infrastructure software.
 
    In COCOMO-II, the *infrastructure sector* means software that provides the base on which other software is built and run. Examples are operating systems, database management systems (DBMS), user interface management systems, networking software and compilers. A *result management system* (for example, one that stores and publishes students' exam results) serves end users directly, so it belongs to the application side.
 
@@ -3682,6 +4508,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
 
    - These sectors come from COCOMO-II (Boehm, USC).
 
+   </details>
+
 17. **How many stages are in COCOMO-11?** *[nipu bhai mcq 403]*  
    (a) 2  
    (b) 3  
@@ -3689,7 +4517,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) 5
 
    answer: b — 3  
-   explanation: **Correct answer: (b) 3.** COCOMO-II has three stages, each with its own estimation sub-model.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 3.** COCOMO-II has three stages, each with its own estimation sub-model.
 
    COCOMO-II gives better estimates as the project moves forward and more is known:
 
@@ -3711,6 +4543,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
 
    - Original COCOMO had 3 *levels* (Basic, Intermediate, Detailed) and 3 *modes* (Organic, Semi-detached, Embedded) — do not mix these with COCOMO-II's 3 *stages*.
 
+   </details>
+
 18. **Which one is not a stage of COCOMO-11?** *[nipu bhai mcq 403]*  
    (a) Application Composition estimation model  
    (b) Early design estimation model  
@@ -3718,7 +4552,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Comprehensive cost estimation model
 
    answer: d — Comprehensive cost estimation model  
-   explanation: **Correct answer: (d) Comprehensive cost estimation model.** There is no "comprehensive cost estimation model" stage in COCOMO-II.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Comprehensive cost estimation model.** There is no "comprehensive cost estimation model" stage in COCOMO-II.
 
    COCOMO-II estimates in three stages, giving more accurate numbers as the project becomes clearer:
 
@@ -3740,6 +4578,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Application Composition uses *object points*; Early Design uses *function points*; Post-Architecture uses *KSLOC or FP* plus 17 effort multipliers and 5 scale factors.
    - COCOMO = **Constructive** Cost Model (not Comprehensive, Complete or Common).
 
+   </details>
+
 19. **Three essential components of a software project plan are:** *[nipu bhai mcq 411]*  
    (a) Team structure, Quality assurance plans, Cost estimation.  
    (b) Cost estimation, Time estimation, Quality assurance plan.  
@@ -3747,7 +4587,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Cost estimation, Personnel estimation, Team structure.
 
    answer: b — Cost estimation, Time estimation, Quality assurance plan.  
-   explanation: **Correct answer: (b) Cost estimation, Time estimation, Quality assurance plan.** This is the keyed answer in UGC NET CSE December 2004 (Paper II, Q42): a software project plan must say how much it will cost, how long it will take, and how quality will be assured.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Cost estimation, Time estimation, Quality assurance plan.** This is the keyed answer in UGC NET CSE December 2004 (Paper II, Q42): a software project plan must say how much it will cost, how long it will take, and how quality will be assured.
 
    A *software project plan* is the document written before development starts. Its core is:
 
@@ -3769,6 +4613,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Typical plan contents: estimates (size, effort, cost, time), schedule, staffing/team structure, risk management, QA plan, configuration management plan.
    - Estimation order: size → effort → cost → schedule.
 
+   </details>
+
 20. **The Function Point (FP) metric is:** *[nipu bhai mcq 411]*  
    (a) Calculated from user requirements  
    (b) Calculated from lines of code  
@@ -3776,7 +4622,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) None of the above
 
    answer: c — Calculated from software's complexity assessment  
-   explanation: **Correct answer: (c) Calculated from software's complexity assessment.** This is the keyed answer in UGC NET CSE December 2004 (Paper II, Q45). Following Pressman, the function point metric is computed from counts of the software's information domain *and* an assessment of its complexity.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Calculated from software's complexity assessment.** This is the keyed answer in UGC NET CSE December 2004 (Paper II, Q45). Following Pressman, the function point metric is computed from counts of the software's information domain *and* an assessment of its complexity.
 
    *Function points (FP)* measure size by the functionality the user gets. The steps are:
 
@@ -3800,6 +4650,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - FP is language-independent and can be counted before coding starts.
    - FP can be converted to LOC using a language "backfiring" table.
 
+   </details>
+
 21. **Which one is measure of software complexity?** *[nipu bhai mcq 412]*  
    (a) Number of lines of code (LOC)  
    (b) Number of man years  
@@ -3807,7 +4659,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) All of the above
 
    answer: a — Number of lines of code (LOC)  
-   explanation: **Correct answer: (a) Number of lines of code (LOC).** This is the keyed answer in UGC NET CSE June 2005 (Paper II, Q44): the more lines a program has, the harder it is to understand, test and maintain, so LOC is treated as a simple complexity measure.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Number of lines of code (LOC).** This is the keyed answer in UGC NET CSE June 2005 (Paper II, Q44): the more lines a program has, the harder it is to understand, test and maintain, so LOC is treated as a simple complexity measure.
 
    *Software complexity* means how hard a program is to understand and change. Many metrics try to capture it. The simplest is LOC — longer code generally holds more logic, more places for bugs, and needs more effort to maintain. Better complexity metrics include McCabe's cyclomatic complexity and Halstead's metrics.
 
@@ -3827,6 +4683,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    | Cyclomatic complexity $V(G)$ | Control-flow complexity |
    | Halstead's metrics | Size, volume, difficulty, effort |
 
+   </details>
+
 22. **Function point metric of a software also depends on the:** *[nipu bhai mcq 412]*  
    (a) Number of function needed.  
    (b) Number of final users of the software.  
@@ -3834,7 +4692,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Time required for one set of output from a set of input data.
 
    answer: c — Number of external inputs and outputs.  
-   explanation: **Correct answer: (c) Number of external inputs and outputs.** The function point count is built from the number of external inputs, external outputs and the other information-domain items.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Number of external inputs and outputs.** The function point count is built from the number of external inputs, external outputs and the other information-domain items.
 
    *Function points (FP)* measure size by the functionality seen by the user. They are counted from five items: external inputs (EI), external outputs (EO), external inquiries (EQ), internal logical files (ILF) and external interface files (EIF). Each count is multiplied by a weight (for example, an average EI is worth 4 and an average EO is worth 5) and the results are added. So the number of external inputs and outputs directly changes the FP value.
 
@@ -3856,6 +4718,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
 
    - $FP = UFP \times [0.65 + 0.01 \times \sum F_i]$, with 14 factors $F_i$ rated 0–5.
 
+   </details>
+
 23. **COCOMO model is used for:** *[nipu bhai mcq 413]*  
    (a) Product quality estimation  
    (b) Product complexity estimation  
@@ -3863,7 +4727,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) All of the above
 
    answer: c — Product cost estimation  
-   explanation: **Correct answer: (c) Product cost estimation.** COCOMO is a model for estimating the cost of a software product — its effort, development time and staff.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Product cost estimation.** COCOMO is a model for estimating the cost of a software product — its effort, development time and staff.
 
    *COCOMO (Constructive Cost Model)*, by Barry Boehm (1981), takes the estimated size of the software in KLOC and the project mode, and puts them into formulas. The output is effort in person-months ($E = a(KLOC)^b$), development time in months ($D = c(E)^d$), and from these the average staff size and total cost. It does not measure the quality or the complexity of the product.
 
@@ -3881,6 +4749,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Modes: Organic, Semi-detached, Embedded.
    - COCOMO is an algorithmic (formula-based) model.
 
+   </details>
+
 24. **In software cost estimation, base estimation is related to:** *[nipu bhai mcq 414]*  
    (a) Cost of similar projects already completed.  
    (b) Cost of the base model of the present project.  
@@ -3888,7 +4758,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Cost of the project under ideal situations.
 
    answer: a — Cost of similar projects already completed.  
-   explanation: **Correct answer: (a) Cost of similar projects already completed.** A base estimate is made by looking at what similar, already finished projects actually cost (UGC NET CSE June 2008 key).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Cost of similar projects already completed.** A base estimate is made by looking at what similar, already finished projects actually cost (UGC NET CSE June 2008 key).
 
    When a new project starts, the most reliable starting point is real data. So the estimator finds earlier projects that were alike in size, domain and technology, takes their actual cost as the *base*, and then adjusts it up or down for the differences of the new project. This is the idea behind *estimation by analogy*.
 
@@ -3908,6 +4782,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    | Parkinson's law | Work expands to fill available time and money |
    | Pricing to win | What the customer is willing to pay |
 
+   </details>
+
 25. **Recorded software attributes can be used in the following endeavors:** *[nipu bhai mcq 414]*  
    (i) Cost and schedule estimates.
    (ii) Software product reliability predictions.
@@ -3920,7 +4796,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) (i), (ii), (iii) and (iv)
 
    answer: c — (i), (ii) and (iii)  
-   explanation: **Correct answer: (c) (i), (ii) and (iii).** Recorded software attributes are used for cost and schedule estimates, reliability predictions, and managing the development process (UGC NET CSE December 2009 key).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) (i), (ii) and (iii).** Recorded software attributes are used for cost and schedule estimates, reliability predictions, and managing the development process (UGC NET CSE December 2009 key).
 
    *Software attributes* are measured facts about software and its development, such as size, effort spent, number of defects, and time taken. When an organisation records these for past projects, it builds a history. That history helps in three ways:
 
@@ -3938,6 +4818,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Software measurement is used to: indicate product quality, track progress, assess productivity, and form a baseline for estimation and prediction.
    - Metric types: **product** (size, complexity), **process** (defect rate, effort), **project** (cost, schedule).
 
+   </details>
+
 26. **The COCOMO model was introduced in the book title "Software Engineering Economics" authorised by** *[nipu bhai mcq 415]*  
    (a) Abraham Silberschatz  
    (b) Barry Boehm  
@@ -3945,7 +4827,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) D.E. Knuth
 
    answer: b — Barry Boehm  
-   explanation: **Correct answer: (b) Barry Boehm.** COCOMO was introduced in Barry Boehm's 1981 book *Software Engineering Economics*.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Barry Boehm.** COCOMO was introduced in Barry Boehm's 1981 book *Software Engineering Economics*.
 
    In that book, Boehm presented COCOMO (Constructive Cost Model) using data from 63 projects at TRW. It gave formulas to estimate effort and schedule from the size of the software. The book became a classic text on software cost estimation. (The question says "authorised", but it means *authored*.)
 
@@ -3966,6 +4852,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    | Frederick Brooks | *The Mythical Man-Month* (Brooks' law) |
    | Roger Pressman | *Software Engineering: A Practitioner's Approach* |
 
+   </details>
+
 27. **McCabe's cyclomatic metric V(G) of a graph G with n vertices, e edges and p connected component is** *[nipu bhai mcq 416]*  
    (a) e  
    (b) n  
@@ -3973,7 +4861,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) e – n + 2p
 
    answer: d — e – n + 2p  
-   explanation: **Correct answer: (d) e – n + 2p.** McCabe's cyclomatic complexity of a flow graph is $V(G) = e - n + 2p$.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) e – n + 2p.** McCabe's cyclomatic complexity of a flow graph is $V(G) = e - n + 2p$.
 
    *Cyclomatic complexity*, proposed by Thomas McCabe in 1976, counts the number of *linearly independent paths* through a program. It is computed on the program's *control flow graph*, where each node is a block of statements and each edge shows that control can pass from one block to the next. Here *e* is the number of edges, *n* the number of nodes, and *p* the number of connected components (for one program or function, $p = 1$, so $V(G) = e - n + 2$).
 
@@ -3996,6 +4888,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - $V(G)$ = minimum number of test cases for basis path testing.
    - $V(G) > 10$ is usually considered too complex.
 
+   </details>
+
 28. **Software measurement is useful to** *[nipu bhai mcq 418]*  
    (a) indicate quality of the product  
    (b) track progress  
@@ -4003,7 +4897,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) all of the above.
 
    answer: d — all of the above.  
-   explanation: **Correct answer: (d) all of the above.** Software measurement helps show product quality, track progress, and build a baseline for future estimates and predictions.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) all of the above.** Software measurement helps show product quality, track progress, and build a baseline for future estimates and predictions.
 
    *Software measurement* means giving numbers to features of the software and its development — for example size (LOC, function points), defects found, effort spent, and time taken. These numbers are useful in many ways:
 
@@ -4025,6 +4923,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
 
    - Direct measures: LOC, effort, defects. Indirect measures: quality, reliability, maintainability.
 
+   </details>
+
 29. **The activity that distributes estimated effort across the planned project duration by allocating the effort to specific software developing tasks is ________.** *[nipu bhai mcq 420]*  
    (a) Project scheduling  
    (b) Detailed schedule  
@@ -4032,7 +4932,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) None of the mentioned
 
    answer: a — Project scheduling  
-   explanation: **Correct answer: (a) Project scheduling.** Project scheduling is the activity that takes the total estimated effort and spreads it over the project's planned time, by giving that effort to specific software tasks.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Project scheduling.** Project scheduling is the activity that takes the total estimated effort and spreads it over the project's planned time, by giving that effort to specific software tasks.
 
    **Why it is right**
 
@@ -4054,6 +4958,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - **40-20-40 rule**: about 40% effort for analysis and design, 20% for coding, 40% for testing.
    - Basic principles of scheduling: compartmentalization, interdependency, time allocation, effort validation, defined responsibilities, defined outcomes, defined milestones.
 
+   </details>
+
 30. **Who proposed Function Points?** *[nipu bhai mcq 422]*  
    (a) Albrecht  
    (b) Jacobson  
@@ -4061,7 +4967,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Booch
 
    answer: a — Albrecht  
-   explanation: **Correct answer: (a) Albrecht.** Allan J. Albrecht of IBM proposed Function Points in 1979, in his paper *Measuring Application Development Productivity*.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Albrecht.** Allan J. Albrecht of IBM proposed Function Points in 1979, in his paper *Measuring Application Development Productivity*.
 
    **Why it is right**
 
@@ -4091,6 +5001,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - There are **14** general system characteristics, each rated 0 to 5, so $\sum F_i$ is 0 to 70 and CAF is 0.65 to 1.35.
    - FP is language-independent; **LOC** (lines of code) is language-dependent.
 
+   </details>
+
 31. **What is the full form of the "COCOMO" model?** *[nipu bhai mcq 423]*  
    (a) Cost Constructive Estimation Model  
    (b) Constructive Cost Estimation Model  
@@ -4098,7 +5010,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Constructive Cost Estimating Model
 
    answer: b — Constructive Cost Estimation Model  
-   explanation: **Correct answer: (b) Constructive Cost Estimation Model.** COCOMO is short for **CO**nstructive **CO**st **MO**del; many textbooks and MCQ books write it as "Constructive Cost Estimation Model", which is option (b).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Constructive Cost Estimation Model.** COCOMO is short for **CO**nstructive **CO**st **MO**del; many textbooks and MCQ books write it as "Constructive Cost Estimation Model", which is option (b).
 
    **Why it is right**
 
@@ -4125,6 +5041,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Three levels: **Basic**, **Intermediate** (adds 15 cost drivers, EAF), **Detailed** (cost drivers per phase/module).
    - **COCOMO II** (1995/2000) has three sub-models: Application Composition, Early Design, Post-Architecture.
 
+   </details>
+
 32. **________ is an indirect measure of software development process.** *[nipu bhai mcq 424]*  
    (a) Cost  
    (b) Effort Applied  
@@ -4132,7 +5050,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) All of the mentioned
 
    answer: c — Efficiency  
-   explanation: **Correct answer: (c) Efficiency.** Efficiency cannot be counted directly; it has to be worked out from other numbers, so it is an *indirect* measure. Cost and effort are *direct* measures.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Efficiency.** Efficiency cannot be counted directly; it has to be worked out from other numbers, so it is an *indirect* measure. Cost and effort are *direct* measures.
 
    **Why it is right**
 
@@ -4160,6 +5082,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - **Size-oriented metrics** are based on LOC; **function-oriented metrics** are based on Function Points.
    - Process metrics improve the process over the long term; project metrics help manage the current project.
 
+   </details>
+
 33. **Which of the following is a systematic attempt to specify threats to the project plan?** *[nipu bhai mcq 428]*  
    (a) Risk identification  
    (b) Performance risk  
@@ -4167,7 +5091,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Risk projection
 
    answer: a — Risk identification  
-   explanation: **Correct answer: (a) Risk identification.** Pressman defines *risk identification* as "a systematic attempt to specify threats to the project plan" — threats to estimates, schedule, resource loading and so on.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Risk identification.** Pressman defines *risk identification* as "a systematic attempt to specify threats to the project plan" — threats to estimates, schedule, resource loading and so on.
 
    **Why it is right**
 
@@ -4186,6 +5114,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - **Risk exposure** $RE = P \times C$ (probability × cost of the loss).
    - **Reactive** strategy = fix it when it happens; **proactive** strategy = plan before it happens.
 
+   </details>
+
 ## Software Requirements Engineering (32)
 
 1. **Which one is not a step of requirement engineering?** *[nipu bhai mcq 399]*  
@@ -4195,7 +5125,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Requirements documentation
 
    answer: c — Requirements design  
-   explanation: **Correct answer: (c) Requirements design.** Requirements engineering finds, writes down and checks *what* the system must do. Design is a later, separate phase, so "requirements design" is not one of its steps.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Requirements design.** Requirements engineering finds, writes down and checks *what* the system must do. Design is a later, separate phase, so "requirements design" is not one of its steps.
 
    **Why it is right**
 
@@ -4218,6 +5152,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Analysis tools: DFD, data dictionary, ER diagram.
    - Validation method: requirements **review**, prototyping, test-case generation.
 
+   </details>
+
 2. **Requirements elicitation means-** *[nipu bhai mcq 400]*  
    (a) Gathering of requirements.  
    (b) Capturing of requirements  
@@ -4225,7 +5161,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) All of the above
 
    answer: d — All of the above  
-   explanation: **Correct answer: (d) All of the above.** Requirements elicitation means gathering, capturing and understanding the requirements from the customer and users.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of the above.** Requirements elicitation means gathering, capturing and understanding the requirements from the customer and users.
 
    **Why it is right**
 
@@ -4245,6 +5185,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Other aids: questionnaires, observation, prototyping, workshops.
    - Common problems: problems of **scope**, problems of **understanding**, and problems of **volatility** (requirements change).
 
+   </details>
+
 3. **SRS stands for** *[nipu bhai mcq 400]*  
    (a) Software requirements specification  
    (b) System requirements specification  
@@ -4252,7 +5194,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) None of the above
 
    answer: a — Software requirements specification  
-   explanation: **Correct answer: (a) Software requirements specification.** SRS stands for **Software Requirements Specification**.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Software requirements specification.** SRS stands for **Software Requirements Specification**.
 
    **Why it is right**
 
@@ -4269,6 +5215,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Good SRS qualities: correct, unambiguous, complete, consistent, ranked for importance, verifiable, modifiable, traceable.
    - Related short forms: **DFD** = Data Flow Diagram, **ERD** = Entity Relationship Diagram, **FAST** = Facilitated Application Specification Technique, **QFD** = Quality Function Deployment.
 
+   </details>
+
 4. **SRS document is for** *[nipu bhai mcq 400]*  
    (a) "What" of a system?  
    (b) How to design the system?  
@@ -4276,7 +5224,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) System's requirement
 
    answer: a — "What" of a system?  
-   explanation: **Correct answer: (a) "What" of a system.** An SRS describes *what* the system must do, not *how* it will be built.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) "What" of a system.** An SRS describes *what* the system must do, not *how* it will be built.
 
    **Why it is right**
 
@@ -4298,6 +5250,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
 
    - An SRS is the basis of agreement between client and supplier, and the reference for validating the final product.
 
+   </details>
+
 5. **Requirements review process is carried out to** *[nipu bhai mcq 400]*  
    (a) Spend time in requirements gathering  
    (b) Improve the quality of SRS  
@@ -4305,7 +5259,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) None of the above
 
    answer: b — Improve the quality of SRS  
-   explanation: **Correct answer: (b) Improve the quality of SRS.** A requirements review is held to find and fix errors in the SRS, so that the document becomes better before design begins.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Improve the quality of SRS.** A requirements review is held to find and fix errors in the SRS, so that the document becomes better before design begins.
 
    **Why it is right**
 
@@ -4327,6 +5285,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - **Validation** = "Are we building the right product?"; **Verification** = "Are we building the product right?"
    - The earlier an error is found, the cheaper it is to fix.
 
+   </details>
+
 6. **Which one of the statements is not correct during requirements engineering?** *[nipu bhai mcq 400]*  
    (a) Requirements are difficult to uncover  
    (b) Requirements are subject to change  
@@ -4334,7 +5294,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Requirements are always precisely known
 
    answer: d — Requirements are always precisely known  
-   explanation: **Correct answer: (d) Requirements are always precisely known.** This statement is false. In real projects requirements are rarely known exactly at the start.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Requirements are always precisely known.** This statement is false. In real projects requirements are rarely known exactly at the start.
 
    **Why it is right**
 
@@ -4351,6 +5315,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - When requirements are unclear, use the **prototyping model**; when they change often, use **agile** or **incremental** models.
    - Waterfall works best when requirements are well understood and stable.
 
+   </details>
+
 7. **Which one is not a type of requirements?** *[nipu bhai mcq 400]*  
    (a) Known requirements  
    (b) Unknown requirements  
@@ -4358,7 +5324,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Complex requirements
 
    answer: d — Complex requirements  
-   explanation: **Correct answer: (d) Complex requirements.** Requirements are classified by how visible they are to the stakeholders — known, unknown and undreamt. "Complex requirements" is not one of these types.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Complex requirements.** Requirements are classified by how visible they are to the stakeholders — known, unknown and undreamt. "Complex requirements" is not one of these types.
 
    **Why it is right**
 
@@ -4380,6 +5350,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - QFD (Quality Function Deployment) groups requirements as **normal**, **expected** and **exciting**.
    - Kano model idea: expected needs cause anger when missing; exciting needs cause delight when present.
 
+   </details>
+
 8. **Which one is not a requirements elicitation technique?** *[nipu bhai mcq 400]*  
    (a) Interviews  
    (b) The use case approach  
@@ -4387,7 +5359,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Data flow diagram
 
    answer: d — Data flow diagram  
-   explanation: **Correct answer: (d) Data flow diagram.** A DFD is an *analysis/modelling* tool that shows how data moves through a system; it is not a technique for gathering requirements from people.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Data flow diagram.** A DFD is an *analysis/modelling* tool that shows how data moves through a system; it is not a technique for gathering requirements from people.
 
    **Why it is right**
 
@@ -4408,6 +5384,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Analysis/modelling tools: **DFD**, **data dictionary**, **ER diagram**, decision tables, state diagrams.
    - Brainstorming has a *facilitator*; ideas are not criticised during the session.
 
+   </details>
+
 9. **FAST stands for** *[nipu bhai mcq 400]*  
    (a) Functional Application Specification Technique  
    (b) Fast Application Specification Technique  
@@ -4415,7 +5393,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) None of the above
 
    answer: c — Facilitated Application Specification Technique  
-   explanation: **Correct answer: (c) Facilitated Application Specification Technique.** FAST is a team-based workshop where customers and developers meet, guided by a facilitator, to build a shared list of requirements.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Facilitated Application Specification Technique.** FAST is a team-based workshop where customers and developers meet, guided by a facilitator, to build a shared list of requirements.
 
    **Why it is right**
 
@@ -4436,6 +5418,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - **Use case approach** = Ivar Jacobson.
    - In brainstorming, all ideas are welcome and nobody criticises ideas during the session.
 
+   </details>
+
 10. **QFD in requirement engineering stands for** *[nipu bhai mcq 400]*  
    (a) Quality function design  
    (b) Quality factor design  
@@ -4443,7 +5427,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Quality function deployment
 
    answer: d — Quality function deployment  
-   explanation: **Correct answer: (d) Quality function deployment.** In requirements engineering, QFD stands for **Quality Function Deployment** — a technique that turns customer needs into technical requirements.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Quality function deployment.** In requirements engineering, QFD stands for **Quality Function Deployment** — a technique that turns customer needs into technical requirements.
 
    **Why it is right**
 
@@ -4464,6 +5452,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - QFD matrix = **House of Quality**.
    - QFD is based on the **Kano model** idea of basic, performance and delight needs.
 
+   </details>
+
 11. **Which is not a type of requirements under quality function deployment?** *[nipu bhai mcq 400]*  
    (a) Normal requirements  
    (b) Abnormal requirements  
@@ -4471,7 +5461,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Exciting requirements
 
    answer: b — Abnormal requirements  
-   explanation: **Correct answer: (b) Abnormal requirements.** QFD has only three types of requirements — normal, expected and exciting. There is no "abnormal" type.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Abnormal requirements.** QFD has only three types of requirements — normal, expected and exciting. There is no "abnormal" type.
 
    **Why it is right**
 
@@ -4494,6 +5488,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Other requirement classifications: known / unknown / undreamt; functional / non-functional.
    - QFD is an **elicitation** technique, along with interviews, brainstorming, FAST and use cases.
 
+   </details>
+
 12. **Use case approach was developed by** *[nipu bhai mcq 400]*  
    (a) I. Jacobson and others  
    (b) J.D. Musa and others  
@@ -4501,7 +5497,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) None of the above
 
    answer: a — I. Jacobson and others  
-   explanation: **Correct answer: (a) I. Jacobson and others.** The use case approach was introduced by **Ivar Jacobson** (first presented at OOPSLA in 1987, and popularised in his 1992 book *Object-Oriented Software Engineering: A Use Case Driven Approach*).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) I. Jacobson and others.** The use case approach was introduced by **Ivar Jacobson** (first presented at OOPSLA in 1987, and popularised in his 1992 book *Object-Oriented Software Engineering: A Use Case Driven Approach*).
 
    **Why it is right**
 
@@ -4518,6 +5518,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - **Three Amigos of UML**: Grady Booch, James Rumbaugh, Ivar Jacobson.
    - Function points = Albrecht; COCOMO and Spiral model = Boehm.
 
+   </details>
+
 13. **Context diagram explains** *[nipu bhai mcq 401]*  
    (a) The overview of the system  
    (b) The internal view of the system  
@@ -4525,7 +5527,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) None of the above
 
    answer: a — The overview of the system  
-   explanation: **Correct answer: (a) The overview of the system.** A context diagram (the level-0 DFD) shows the whole system as one single process and only its links with the outside world, so it gives an overview.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) The overview of the system.** A context diagram (the level-0 DFD) shows the whole system as one single process and only its links with the outside world, so it gives an overview.
 
    **Why it is right**
 
@@ -4550,6 +5556,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - **Balancing**: inputs and outputs of a parent process must match those of its child diagram.
    - Data stores usually first appear at level 1, not in the context diagram.
 
+   </details>
+
 14. **DFD stands for** *[nipu bhai mcq 401], [nipu bhai mcq clouditorg exam]*  
    (a) Data Flow design  
    (b) Descriptive functional design  
@@ -4557,7 +5565,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) None of the above
 
    answer: c — Data flow diagram  
-   explanation: **Correct answer: (c) Data flow diagram.** DFD stands for **Data Flow Diagram** — a picture of how data moves through a system.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Data flow diagram.** DFD stands for **Data Flow Diagram** — a picture of how data moves through a system.
 
    **Why it is right**
 
@@ -4574,6 +5586,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - DFD is also called a **bubble chart**.
    - Related short forms: **ERD** = Entity Relationship Diagram; **DD** = Data Dictionary; **SRS** = Software Requirements Specification; **STD** = State Transition Diagram.
 
+   </details>
+
 15. **ERD stands for** *[nipu bhai mcq 401]*  
    (a) Entity relationship diagram  
    (b) Exit related diagram  
@@ -4581,7 +5595,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Exit related design
 
    answer: a — Entity relationship diagram  
-   explanation: **Correct answer: (a) Entity relationship diagram.** ERD stands for **Entity Relationship Diagram** — a picture of the data objects in a system and how they are related.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Entity relationship diagram.** ERD stands for **Entity Relationship Diagram** — a picture of the data objects in a system and how they are related.
 
    **Why it is right**
 
@@ -4610,6 +5628,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Key attribute is shown **underlined**.
    - Cardinality types: 1:1, 1:N, M:N.
 
+   </details>
+
 16. **Which is not a characteristic of a good SRS?** *[nipu bhai mcq 401]*  
    (a) Correct  
    (b) Complete  
@@ -4617,7 +5637,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Brief
 
    answer: d — Brief  
-   explanation: **Correct answer: (d) Brief.** Being short is not a quality goal of an SRS. An SRS must be complete and clear, even if that makes it long.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Brief.** Being short is not a quality goal of an SRS. An SRS must be complete and clear, even if that makes it long.
 
    **Why it is right**
 
@@ -4637,6 +5661,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - **Modifiable** — easy to change without breaking the structure.
    - An SRS should also be **design-independent** (says *what*, not *how*).
 
+   </details>
+
 17. **Outcome of requirements specification phase is** *[nipu bhai mcq 401]*  
    (a) Design Document  
    (b) SRS Document  
@@ -4644,7 +5670,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) None of the above
 
    answer: b — SRS Document  
-   explanation: **Correct answer: (b) SRS Document.** The requirements specification phase ends by producing the **Software Requirements Specification (SRS)** document.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) SRS Document.** The requirements specification phase ends by producing the **Software Requirements Specification (SRS)** document.
 
    **Why it is right**
 
@@ -4668,6 +5698,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - IEEE standard for SRS = **IEEE 830-1998**.
    - The SRS says **what** the software does, not **how**.
 
+   </details>
+
 18. **The basic concepts of ER model are:** *[nipu bhai mcq 401]*  
    (a) Entity and relationship  
    (b) Relationships and keys  
@@ -4675,7 +5707,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Entity, relationship and attribute
 
    answer: d — Entity, relationship and attribute  
-   explanation: **Correct answer: (d) Entity, relationship and attribute.** The three basic building blocks of the ER model are entities, attributes and relationships.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Entity, relationship and attribute.** The three basic building blocks of the ER model are entities, attributes and relationships.
 
    **Why it is right**
 
@@ -4698,6 +5734,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - **Total participation** = double line; **partial participation** = single line.
    - Cardinality: one-to-one, one-to-many, many-to-many.
 
+   </details>
+
 19. **The DFD depicts** *[nipu bhai mcq 401]*  
    (a) Flow of data  
    (b) Flow of control  
@@ -4705,7 +5743,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) None of the above
 
    answer: a — Flow of data  
-   explanation: **Correct answer: (a) Flow of data.** A DFD shows how data moves between processes, stores and outside entities. It does not show control flow such as decisions, loops or timing.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Flow of data.** A DFD shows how data moves between processes, stores and outside entities. It does not show control flow such as decisions, loops or timing.
 
    **Why it is right**
 
@@ -4727,6 +5769,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Level 0 DFD = context diagram (one process).
    - DFD = flow of data; flowchart = flow of control; ERD = data structure (entities and relationships).
 
+   </details>
+
 20. **Product features are related to:** *[nipu bhai mcq 401]*  
    (a) Functional requirements  
    (b) Non-functional requirements  
@@ -4734,7 +5778,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) None of the above
 
    answer: a — Functional requirements  
-   explanation: **Correct answer: (a) Functional requirements.** Product features describe what the system will do for the user, and "what the system does" is exactly what functional requirements describe.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Functional requirements.** Product features describe what the system will do for the user, and "what the system does" is exactly what functional requirements describe.
 
    **Why it is right**
 
@@ -4759,6 +5807,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
 
    - Non-functional types (Sommerville): **product**, **organisational**, and **external** requirements.
 
+   </details>
+
 21. **IEEE standard for SRS is:** *[nipu bhai mcq 401]*  
    (a) IEEE Standard 837-1998  
    (b) IEEE Standard 830-1998  
@@ -4766,7 +5816,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) IEEE Standard 839-1998
 
    answer: b — IEEE Standard 830-1998  
-   explanation: **Correct answer: (b) IEEE Standard 830-1998.** IEEE 830-1998 is the "IEEE Recommended Practice for Software Requirements Specifications".
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) IEEE Standard 830-1998.** IEEE 830-1998 is the "IEEE Recommended Practice for Software Requirements Specifications".
 
    **Why it is right**
 
@@ -4794,6 +5848,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
 
    - IEEE 830 SRS qualities: correct, unambiguous, complete, consistent, ranked, verifiable, modifiable, traceable.
 
+   </details>
+
 22. **Which one is not a functional requirement?** *[nipu bhai mcq 401]*  
    (a) Efficiency  
    (b) Reliability  
@@ -4801,7 +5857,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Stability
 
    answer: c — Product features  
-   explanation: **Correct answer: (c) Product features.** The question is misprinted — it means "Which one is *not a non-functional* requirement?" Efficiency, reliability and stability are all non-functional; product features is the only functional one.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Product features.** The question is misprinted — it means "Which one is *not a non-functional* requirement?" Efficiency, reliability and stability are all non-functional; product features is the only functional one.
 
    **Why it is right**
 
@@ -4822,6 +5882,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Common non-functional requirements: performance/efficiency, reliability, availability, security, usability, maintainability, portability, scalability.
    - Sommerville's non-functional classes: **product**, **organisational**, **external**.
 
+   </details>
+
 23. **Prototyping is used to** *[nipu bhai mcq 415]*  
    (a) Test the software as an end product.  
    (b) Expand design details  
@@ -4829,7 +5891,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) None of the above
 
    answer: c — Refine and establish requirements gathering  
-   explanation: **Correct answer: (c) Refine and establish requirements gathering.** A prototype is a quick, rough working model built so users can see it and say what they really want; this refines and fixes the requirements.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Refine and establish requirements gathering.** A prototype is a quick, rough working model built so users can see it and say what they really want; this refines and fixes the requirements.
 
    **Why it is right**
 
@@ -4847,6 +5913,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Use the prototyping model when requirements are **unclear** or the user interface is important.
    - Risk: users may mistake the prototype for the finished product.
 
+   </details>
+
 24. **The system specification is the first deliverable in the computer system engineering process which does not include** *[nipu bhai mcq 415]*  
    (a) Functional Description  
    (b) Cost  
@@ -4854,7 +5922,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Technical Analysis
 
    answer: a — Functional Description  
-   explanation: **Correct answer: (a) Functional Description.** This question comes from the UGC NET Computer Science paper (December 2010, Paper II), and its answer key marks **Functional Description** as the item the system specification does not include.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Functional Description.** This question comes from the UGC NET Computer Science paper (December 2010, Paper II), and its answer key marks **Functional Description** as the item the system specification does not include.
 
    **Why it is right**
 
@@ -4874,6 +5946,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - System analysis checks: **economic feasibility** (cost–benefit), **technical feasibility**, **legal**, **operational** and **schedule** feasibility.
    - The software-level document that follows is the **SRS** (IEEE 830).
 
+   </details>
+
 25. **An SRS** *[nipu bhai mcq 416]*  
    (a) Establishes the basis for agreement between client and the supplier.  
    (b) Provides a reference for validation of the final product.  
@@ -4881,7 +5955,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) All of the above
 
    answer: d — All of the above  
-   explanation: **Correct answer: (d) All of the above.** An SRS is the agreement between client and supplier, the reference for checking the final product, and a must for high-quality software — so all three statements are true.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of the above.** An SRS is the agreement between client and supplier, the reference for checking the final product, and a must for high-quality software — so all three statements are true.
 
    **Why it is right**
 
@@ -4901,6 +5979,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Good SRS qualities: correct, unambiguous, complete, consistent, ranked, verifiable, modifiable, traceable.
    - Users of the SRS: customers, managers, developers, testers and maintainers.
 
+   </details>
+
 26. **What is a Functional Requirement?** *[nipu bhai mcq 421]*  
    (a) specifies the tasks the program must complete  
    (b) specifies the tasks the program should not complete  
@@ -4908,7 +5988,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) All of the mentioned
 
    answer: a — specifies the tasks the program must complete  
-   explanation: **Correct answer: (a) specifies the tasks the program must complete.** A functional requirement says *what* the system must do — the features and actions it has to perform.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) specifies the tasks the program must complete.** A functional requirement says *what* the system must do — the features and actions it has to perform.
 
    A *requirement* is a need that the software must satisfy. A **functional requirement** describes one service or function of the system. It is usually written as: for this input, the system must behave this way and give this output. For example, in a banking app, "the user must be able to transfer money between accounts" is a functional requirement. A **non-functional requirement** describes *how well* the system works, such as speed, security or availability.
 
@@ -4929,6 +6013,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Functional requirements are checked by **functional (black-box) testing**; non-functional ones by performance, load and security testing.
    - Both kinds are written in the **SRS** (Software Requirements Specification).
 
+   </details>
+
 27. **Which of the following document contains the user system requirements?** *[nipu bhai mcq 424]*  
    (a) SRD  
    (b) DDD  
@@ -4936,7 +6022,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) SRS
 
    answer: d — SRS  
-   explanation: **Correct answer: (d) SRS.** The *Software Requirements Specification* (SRS) is the document that records the user and system requirements.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) SRS.** The *Software Requirements Specification* (SRS) is the document that records the user and system requirements.
 
    The **SRS** is written during the requirements phase, before design starts. It describes what the software must do (functional requirements), how well it must do it (non-functional requirements), and any constraints. It is the agreement between the customer and the developers. Later, testers use it to check whether the finished product is correct. The IEEE standard for writing an SRS is **IEEE 830**.
 
@@ -4952,6 +6042,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - IEEE 830 gives the SRS format; it was later replaced by ISO/IEC/IEEE 29148.
    - Who uses the SRS: customers, managers, designers, developers and testers.
 
+   </details>
+
 28. **________ specification is also known as SRS document.** *[nipu bhai mcq 424]*  
    (a) white-box  
    (b) grey-box  
@@ -4959,7 +6051,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) none of the mentioned
 
    answer: c — black-box  
-   explanation: **Correct answer: (c) black-box.** An SRS is called a *black-box specification* because it describes only what the system does from the outside, not how it works inside.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) black-box.** An SRS is called a *black-box specification* because it describes only what the system does from the outside, not how it works inside.
 
    A *black box* is something whose inside you cannot see; you only see what goes in and what comes out. An SRS treats the software in the same way. It lists the inputs, the expected outputs and the visible behaviour of the system. It does not say which algorithms, data structures or modules will be used — those decisions belong to the design phase. Because it hides the internal workings, the SRS is known as the black-box specification of the system.
 
@@ -4974,6 +6070,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - White-box testing (also called *structural*, *glass-box* or *clear-box* testing) is designed from the code.
    - An SRS should be free of design and implementation details.
 
+   </details>
+
 29. **Which is one of the most important stakeholder from the following ?** *[nipu bhai mcq 427]*  
    (a) Entry level personnel  
    (b) Middle level stakeholder  
@@ -4981,7 +6079,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Users of the software
 
    answer: d — Users of the software  
-   explanation: **Correct answer: (d) Users of the software.** The users are the most important stakeholders, because the software is built for them.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Users of the software.** The users are the most important stakeholders, because the software is built for them.
 
    A *stakeholder* is any person or group who is affected by the system or has an interest in it — users, customers, managers, developers, testers and even regulators. During requirements engineering we collect needs from all of them, but the end users matter most. They will use the system every day, so if it does not meet their needs, the project has failed, no matter how good the code is.
 
@@ -4996,6 +6098,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Different stakeholders may give conflicting requirements; these are resolved by **negotiation** and prioritisation.
    - **User Acceptance Testing (UAT)** is done by users at the end to confirm the system meets their needs.
 
+   </details>
+
 30. **Which of the following term is best defined by the statement: "Derive traceability information to maximize information hiding in the design." ?** *[nipu bhai mcq 427]*  
    (a) Underestimated development time  
    (b) Organizational restructuring  
@@ -5003,7 +6107,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) None of the mentioned
 
    answer: c — Requirements changes  
-   explanation: **Correct answer: (c) Requirements changes.** In Sommerville's table of risk-management strategies, the strategy for the risk *requirements changes* is to derive traceability information and to maximize information hiding in the design.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Requirements changes.** In Sommerville's table of risk-management strategies, the strategy for the risk *requirements changes* is to derive traceability information and to maximize information hiding in the design.
 
    A *risk* is something that may go wrong in a project. For each risk, the project manager plans a strategy. One common risk is that the customer changes the requirements while the software is being built. Two things reduce the damage:
    - **Traceability information** — links that show which design parts and code come from which requirement. When a requirement changes, these links show exactly what else must change, so the impact can be assessed quickly.
@@ -5028,6 +6136,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Risk management steps: identification → analysis → planning → monitoring.
    - Risk strategies are of three kinds: **avoidance**, **minimization** and **contingency plans**.
 
+   </details>
+
 31. **Which one is the most correct statement?** *[nipu bhai mcq clouditorg exam]*  
    (a) Systems constraints are usually negotiable  
    (b) System constraints are usually non-negotiable  
@@ -5035,7 +6145,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) System constraints are always avoidable
 
    answer: b — System constraints are usually non-negotiable  
-   explanation: **Correct answer: (b) System constraints are usually non-negotiable.** A constraint is a fixed limit that the developers must accept, so it normally cannot be bargained away.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) System constraints are usually non-negotiable.** A constraint is a fixed limit that the developers must accept, so it normally cannot be bargained away.
 
    A *system constraint* is a restriction on how the system can be built or must operate. Examples: "the system must run on the bank's existing Oracle database", "it must follow Bangladesh Bank's security guidelines", or "it must work on Android 10 and above". These come from law, existing hardware, company policy or the budget. Ordinary requirements (features) can often be negotiated with the customer, but a constraint is usually fixed — the design must work inside it.
 
@@ -5049,6 +6163,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Constraints are recorded in the SRS, often with the non-functional requirements.
    - Functional requirement = *what* the system does; non-functional = *how well*; constraint = *limits* on how it may be built.
 
+   </details>
+
 32. **Amazon website should allow to search for a product within 2 seconds for 95% of customers' requests. This statement fits well with which one of the following quality properties:** *[nipu bhai mcq clouditorg exam]*  
    (a) Scalability  
    (b) Security  
@@ -5056,7 +6172,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Modifiability
 
    answer: c — Performance  
-   explanation: **Correct answer: (c) Performance.** A target like "search within 2 seconds for 95% of requests" is a response-time goal, and response time is a performance property.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Performance.** A target like "search within 2 seconds for 95% of requests" is a response-time goal, and response time is a performance property.
 
    *Performance* means how fast the system responds and how much work it can finish in a given time. It is a **non-functional requirement** (a quality property). Good performance requirements are measurable — they give a number (2 seconds) and a percentage of requests (95%), so testers can check them with load and performance testing tools.
 
@@ -5079,6 +6199,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
 
    - Non-functional requirements should be **measurable** ("2 seconds", "99.9%"), not vague ("fast", "user-friendly").
 
+   </details>
+
 ## Software Testing (31)
 
 1. **Software testing is** *[nipu bhai mcq 404]*  
@@ -5088,7 +6210,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) The process of executing a program with the intent of finding errors.
 
    answer: d — The process of executing a program with the intent of finding errors.  
-   explanation: **Correct answer: (d) The process of executing a program with the intent of finding errors.** This is Glenford Myers' classic definition of testing from *The Art of Software Testing*.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) The process of executing a program with the intent of finding errors.** This is Glenford Myers' classic definition of testing from *The Art of Software Testing*.
 
    Myers argued that the goal of testing should be to *break* the program — to find errors — not to prove that it works. If a tester sets out to show that the program works, they will unconsciously choose easy test cases that pass. If they set out to find errors, they choose hard cases and find more problems. So a **successful test case** is one that finds a not-yet-discovered error.
 
@@ -5104,6 +6230,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Exhaustive testing (all inputs, all paths) is impossible for real programs.
    - Testing is part of **verification and validation (V&V)**.
 
+   </details>
+
 2. **Software mistakes during coding are known as:** *[nipu bhai mcq 409], [nipu bhai mcq 756]*  
    (a) Failures  
    (b) Defects  
@@ -5111,7 +6239,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Errors
 
    answer: c — Bugs  
-   explanation: **Correct answer: (c) Bugs.** Mistakes made in the code during programming are commonly called *bugs*.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Bugs.** Mistakes made in the code during programming are commonly called *bugs*.
 
    When a programmer writes wrong code — a wrong condition, a missing check, a wrong formula — the flaw left in the program is called a **bug**. The term is the everyday name for a coding fault. Textbooks use a chain of related terms:
    - A person makes a **mistake / error** (a human action).
@@ -5135,6 +6267,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
 
    - Order: **Error → Fault/Defect/Bug → Failure**.
 
+   </details>
+
 3. **Functional testing is known as:** *[nipu bhai mcq 409]*  
    (a) Structural testing  
    (b) Behavior testing  
@@ -5142,7 +6276,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) None of the above
 
    answer: b — Behavior testing  
-   explanation: **Correct answer: (b) Behavior testing.** Functional testing checks what the system does from the outside, so it is also called *behavioural testing* or black-box testing.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Behavior testing.** Functional testing checks what the system does from the outside, so it is also called *behavioural testing* or black-box testing.
 
    In **functional testing**, the tester gives inputs and checks whether the outputs match the requirements. The tester does not look at the code. Because it tests the visible *behaviour* of the program, Pressman calls it **behavioural testing**. The test cases are designed from the SRS.
 
@@ -5162,6 +6300,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
 
    - Grey-box testing = partial knowledge of the internals.
 
+   </details>
+
 4. **Regression testing is primarily related to:** *[nipu bhai mcq 409]*  
    (a) Functional testing  
    (b) Data flow testing  
@@ -5169,7 +6309,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Maintenance testing
 
    answer: d — Maintenance testing  
-   explanation: **Correct answer: (d) Maintenance testing.** Regression testing is mainly done during maintenance, after the software is changed, to check that old features still work.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Maintenance testing.** Regression testing is mainly done during maintenance, after the software is changed, to check that old features still work.
 
    *Maintenance* is the phase after delivery when the software is corrected, improved or adapted. Every change — a bug fix, a new feature, an update — can accidentally break something that worked before. That unwanted side effect is called a **regression**. **Regression testing** re-runs previously passed test cases to catch such side effects. Because changes are made mostly during maintenance, regression testing is closely tied to it.
 
@@ -5183,6 +6327,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - It is a good candidate for **automation** (e.g. Selenium), because the same tests are run again and again.
    - Types of maintenance: **corrective** (fix bugs), **adaptive** (new environment), **perfective** (new features / better performance), **preventive** (future-proofing).
    - **Retesting** (confirmation testing) checks that a *specific* fixed bug is really fixed; regression checks that the fix broke *nothing else*.
+
+   </details>
 
 5. **Match the following:** *[nipu bhai mcq 413]*  
 
@@ -5201,7 +6347,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) None of the above
 
    answer: c — A-3, B-4, C-1, D-2  
-   explanation: **Correct answer: (c) A-3, B-4, C-1, D-2.** In Pressman's testing strategy, each test level checks one product of development: unit test → code, integration test → design, validation test → requirements, system test → system engineering.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) A-3, B-4, C-1, D-2.** In Pressman's testing strategy, each test level checks one product of development: unit test → code, integration test → design, validation test → requirements, system test → system engineering.
 
    Pressman draws software testing as a **spiral**. Development moves inward (system engineering → requirements → design → code). Testing moves outward in the reverse order:
    - **Unit testing** sits at the centre. It tests each small unit (function, class) of the **source code**. So A → 3.
@@ -5227,6 +6377,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Integration strategies: top-down (uses **stubs**), bottom-up (uses **drivers**), sandwich, big-bang.
    - Validation testing ends with **alpha** and **beta** testing.
 
+   </details>
+
 6. **Black Box testing is done** *[nipu bhai mcq 414]*  
    (a) To show that software is operational at its interfaces i.e. input and output  
    (b) To examine internal details of code  
@@ -5234,7 +6386,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) None of above
 
    answer: a — To show that software is operational at its interfaces i.e. input and output  
-   explanation: **Correct answer: (a) To show that software is operational at its interfaces i.e. input and output.** Black-box testing checks only the inputs and outputs, without looking at the code.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) To show that software is operational at its interfaces i.e. input and output.** Black-box testing checks only the inputs and outputs, without looking at the code.
 
    In **black-box testing** the program is treated like a closed box. The tester gives an input, watches the output and compares it with the expected output written in the requirements. If they match, the test passes. The tester does not need to know the internal design or code. Pressman describes it as testing done at the software's *interfaces* to show that functions work, inputs are accepted correctly and outputs are produced correctly.
 
@@ -5252,6 +6408,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Errors it finds: missing or wrong functions, interface errors, errors in data structures or external database access, performance errors, initialization and termination errors.
    - Used mostly at the **system** and **acceptance** levels; white-box is used mostly at the **unit** level.
 
+   </details>
+
 7. **Which of the following is used for test data generation?** *[nipu bhai mcq 415]*  
    (a) White Box  
    (b) Black Box  
@@ -5259,7 +6417,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) All of the above
 
    answer: d — All of the above  
-   explanation: **Correct answer: (d) All of the above.** White-box techniques, black-box techniques and boundary-value analysis are all ways to choose (generate) test data.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of the above.** White-box techniques, black-box techniques and boundary-value analysis are all ways to choose (generate) test data.
 
    *Test data* is the set of input values we feed to a program during testing. Since we cannot try every possible input, we need a method to pick a small but powerful set:
    - **White-box** methods pick inputs from the code, so that every statement, branch or independent path is executed at least once (for example, basis path testing).
@@ -5277,6 +6439,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - **Basis path testing** gives the number of test cases = **cyclomatic complexity** V(G).
    - **Statement coverage** < **branch coverage** < **path coverage** in strength.
 
+   </details>
+
 8. **Following is used to demonstrate that the new release of software still performs the old one did by rerunning the old tests:** *[nipu bhai mcq 416]*  
    (a) Functional testing  
    (b) Path testing  
@@ -5284,7 +6448,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Regression testing
 
    answer: d — Regression testing  
-   explanation: **Correct answer: (d) Regression testing.** Re-running the old tests on a new release, to show it still does everything the old one did, is regression testing.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Regression testing.** Re-running the old tests on a new release, to show it still does everything the old one did, is regression testing.
 
    When developers fix a bug or add a feature, the change may accidentally break something that used to work. This is called a *regression* (the software goes backwards). **Regression testing** guards against it: the team keeps a suite of tests that passed on the old version and runs them again on the new version. If any of them now fails, the change caused a side effect.
 
@@ -5299,6 +6467,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - **Retesting** = re-running the failed test to confirm one bug is fixed; **regression testing** = checking nothing else broke.
    - **Smoke testing** = quick check that a new build's main functions work; **sanity testing** = narrow check of a specific fix or area.
 
+   </details>
+
 9. **To carry out white box testing of a program, its flow chart representation is obtained as shown in the figure below:** *[nipu bhai mcq 416]*  
    For basis path based testing of this program, its cyclomatic complexity is
 
@@ -5308,7 +6478,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) 2
 
    answer: c — 3  
-   explanation: **Correct answer: (c) 3.** The flow chart has 9 nodes, 10 edges and 2 decision boxes, so V(G) = 10 − 9 + 2 = 3.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 3.** The flow chart has 9 nodes, 10 edges and 2 decision boxes, so V(G) = 10 − 9 + 2 = 3.
 
    *Cyclomatic complexity* V(G) is a number that measures how many independent paths run through a program. In **basis path testing** (a white-box method), it tells us the minimum number of test cases needed to run every independent path at least once. This question is from GATE IT 2005; the flow chart is below.
 
@@ -5332,6 +6506,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - V(G) = number of independent paths = minimum test cases for basis path testing.
    - Introduced by **Thomas McCabe** (1976). V(G) above 10 is usually seen as too complex.
 
+   </details>
+
 10. **What is Software Testing?** *[nipu bhai mcq 418]*  
    (a) Analyzing documentation  
    (b) Writing code  
@@ -5339,7 +6515,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Compiling source code
 
    answer: c — Executing a system to identify bugs and errors  
-   explanation: **Correct answer: (c) Executing a system to identify bugs and errors.** Software testing means running the software to find defects and to check that it meets its requirements.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Executing a system to identify bugs and errors.** Software testing means running the software to find defects and to check that it meets its requirements.
 
    **Software testing** is the process of executing a program or system with chosen inputs, observing the results and comparing them with the expected results. Any difference shows a bug. Testing also checks that the product meets the functional requirements (what it does) and non-functional requirements (how fast, how secure). It is a key part of quality assurance.
 
@@ -5354,6 +6534,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Test levels in order: **unit → integration → system → acceptance**.
    - Seven ISTQB testing principles include: testing shows the presence of defects; exhaustive testing is impossible; early testing saves money; defects cluster together; pesticide paradox; testing is context dependent; absence-of-errors fallacy.
 
+   </details>
+
 11. **What is User Acceptance Testing (UAT)?** *[nipu bhai mcq 418]*  
    (a) Debugging system errors  
    (b) Running automated test execution  
@@ -5361,7 +6543,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Testing system architecture
 
    answer: c — Validating business requirements with end-users  
-   explanation: **Correct answer: (c) Validating business requirements with end-users.** In UAT, the real users test the system to confirm it meets their business needs before it goes live.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Validating business requirements with end-users.** In UAT, the real users test the system to confirm it meets their business needs before it goes live.
 
    **User Acceptance Testing (UAT)** is the final level of testing. It comes after system testing. The customer or end users run real business scenarios — for example, a bank officer opening an account and posting a transaction — to check that the software does what the business needs. If the users are satisfied, they *accept* the system and it is released. UAT is a form of **validation** ("are we building the right product?") and is usually black-box.
 
@@ -5376,6 +6562,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - UAT is done by **end users / customers**, not by the development team.
    - Success of UAT leads to **sign-off** and deployment.
 
+   </details>
+
 12. **Which of the following tools is primarily used for automating web application testing?** *[nipu bhai mcq 418]*  
    (a) JMeter  
    (b) SonarQube  
@@ -5383,7 +6571,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Bugzilla
 
    answer: c — Selenium  
-   explanation: **Correct answer: (c) Selenium.** Selenium is an open-source tool that automates web browsers, so it is mainly used for automated testing of web applications.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Selenium.** Selenium is an open-source tool that automates web browsers, so it is mainly used for automated testing of web applications.
 
    **Selenium** lets a tester write scripts (in Java, Python, C# and other languages) that open a browser, click buttons, type into forms and check the page — just like a real user, but automatically. Its main parts are **Selenium WebDriver** (controls the browser), **Selenium IDE** (record and playback) and **Selenium Grid** (runs tests on many browsers and machines in parallel). It is widely used for regression testing of web apps.
 
@@ -5405,6 +6597,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    | Bugzilla, Jira | Bug / issue tracking |
    | Cucumber | BDD (Gherkin "Given-When-Then") |
 
+   </details>
+
 13. **Which of the following is not a part of bug report?** *[nipu bhai mcq 421]*  
    (a) Test case  
    (b) Output  
@@ -5412,7 +6606,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) LOC
 
    answer: d — LOC  
-   explanation: **Correct answer: (d) LOC.** Lines of Code (LOC) is a size measure of the program; it is not recorded in a bug report.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) LOC.** Lines of Code (LOC) is a size measure of the program; it is not recorded in a bug report.
 
    A **bug report** (defect report) is the document a tester writes when they find a defect, so that a developer can reproduce and fix it. It must contain the information needed to repeat the problem: which test case found it, what happened (actual output) versus what should happen (expected output), and on which software version and environment. **LOC** measures how big a program is. It is used for size and effort estimation, not for describing a single bug, so it has no place in a bug report.
 
@@ -5426,6 +6624,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - **Severity** = how serious the impact is (technical); **priority** = how soon it must be fixed (business).
    - Bug life cycle: **New → Assigned → Open → Fixed → Retest → Verified → Closed** (or Reopened / Rejected / Deferred).
 
+   </details>
+
 14. **Software Debugging is known as ________________** *[nipu bhai mcq 424]*  
    (a) identifying the task to be computerized  
    (b) creating program code  
@@ -5433,7 +6633,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) finding and correcting errors in the program code
 
    answer: d — finding and correcting errors in the program code  
-   explanation: **Correct answer: (d) finding and correcting errors in the program code.** Debugging is the process of locating the cause of a bug and fixing it.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) finding and correcting errors in the program code.** Debugging is the process of locating the cause of a bug and fixing it.
 
    Testing and debugging are different jobs. **Testing** shows that a bug exists (the program gives a wrong output). **Debugging** starts after that: the programmer finds the exact place and cause of the error in the code, corrects it, and then checks that the fix works. It is usually done by developers using tools called *debuggers*, which let you pause the program at **breakpoints**, run it line by line and watch variable values.
 
@@ -5454,6 +6658,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Debugging approaches: **brute force** (print statements, memory dumps), **backtracking** (trace backwards from the symptom), **cause elimination** (binary partitioning / hypothesis testing).
    - The word "bug" is linked with **Grace Hopper** (a moth in the Harvard Mark II, 1947).
 
+   </details>
+
 15. **What is the primary objective of software testing?** *[nipu bhai mcq 427]*  
    (a) To fix bugs in the software  
    (b) To develop new features for the software  
@@ -5461,7 +6667,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) To improve the speed of the software
 
    answer: c — To identify and ensure the software is free of defects and meets the specified requirements  
-   explanation: **Correct answer: (c) To identify and ensure the software is free of defects and meets the specified requirements.** The main goal of testing is to find defects and to confirm that the software does what the requirements say.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) To identify and ensure the software is free of defects and meets the specified requirements.** The main goal of testing is to find defects and to confirm that the software does what the requirements say.
 
    Testing has two linked aims. The first is **verification and defect detection**: run the software and find as many bugs as possible before users do. The second is **validation**: show that the software meets its functional and non-functional requirements under different conditions. Strictly, testing can never *prove* that software is completely bug-free — it can only reduce the risk — but among the given options, (c) describes the purpose of testing.
 
@@ -5476,6 +6686,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - "Testing shows the presence of defects, not their absence."
    - **Early testing** is cheaper: a bug found in requirements costs far less to fix than one found after release.
 
+   </details>
+
 16. **Which of the following is a key consideration for Mobile Application Testing?** *[nipu bhai mcq 428]*  
    (a) Screen size variations  
    (b) Fast internet  
@@ -5483,7 +6695,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Desktop resolution
 
    answer: a — Screen size variations  
-   explanation: **Correct answer: (a) Screen size variations.** Mobile apps run on thousands of devices with different screen sizes and resolutions, so testing the layout on each kind of screen is a key concern.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Screen size variations.** Mobile apps run on thousands of devices with different screen sizes and resolutions, so testing the layout on each kind of screen is a key concern.
 
    **Mobile application testing** checks that an app works well on phones and tablets. Unlike desktop software, a mobile app faces huge *device fragmentation*: many brands, screen sizes, resolutions, OS versions and hardware. A button that looks fine on a 6.7-inch phone may be cut off on a small 4.7-inch screen. So testers check the app on many real devices or emulators, in portrait and landscape modes.
 
@@ -5498,6 +6714,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Tools: **Appium** (cross-platform automation), **Espresso** (Android), **XCUITest** (iOS).
    - Testing on **emulators/simulators** is cheap; **real devices** give accurate results.
 
+   </details>
+
 17. **Testing done by real users in the real environment with actual data is** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) alpha testing  
    (b) beta testing  
@@ -5505,7 +6723,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) smoke testing
 
    answer: b — beta testing  
-   explanation: **Correct answer: (b) beta testing.** Beta testing is done by real users in their own real environment, with actual data, before the final release.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) beta testing.** Beta testing is done by real users in their own real environment, with actual data, before the final release.
 
    Both alpha and beta testing are kinds of **acceptance testing**. In **alpha testing**, users or internal staff test the product at the developer's site, while developers watch and note problems — a controlled setting. In **beta testing**, the product is released to a limited group of real customers, who use it in their own homes or offices with real data. The developer is not present. Users report problems and feedback, which are fixed before the general release.
 
@@ -5526,6 +6748,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
 
    - Beta versions are often called **pre-release** or **public beta**; gamma testing is sometimes used for the final check.
 
+   </details>
+
 18. **Black-box testing checks:** *[nipu bhai mcq clouditorg exam]*  
    (a) Functionality without knowledge of the internal code  
    (b) Only the compiler output  
@@ -5533,7 +6757,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Internal code structure
 
    answer: a — Functionality without knowledge of the internal code  
-   explanation: **Correct answer: (a) Functionality without knowledge of the internal code.** Black-box testing checks whether the software gives the right outputs for given inputs, without looking at the code.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Functionality without knowledge of the internal code.** Black-box testing checks whether the software gives the right outputs for given inputs, without looking at the code.
 
    In **black-box testing**, the tester works from the requirements (the SRS). For each feature they choose inputs, run the system and compare the actual output with the expected output. The internal code, algorithms and data structures are hidden, like a closed box. This lets testers who are not programmers — and even end users — do the testing.
 
@@ -5549,6 +6777,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - White-box techniques: **statement, branch/decision, condition, path coverage, basis path testing, data flow testing, loop testing**.
    - Grey-box = partial knowledge of the internals.
 
+   </details>
+
 19. **Which testing technique uses knowledge of the internal code structure?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
    (a) Black-box testing  
    (b) Acceptance testing  
@@ -5556,7 +6786,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) White-box testing
 
    answer: d — White-box testing  
-   explanation: **Correct answer: (d) White-box testing.** White-box testing designs test cases from the internal code structure — its statements, branches and paths.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) White-box testing.** White-box testing designs test cases from the internal code structure — its statements, branches and paths.
 
    In **white-box testing**, the tester can see inside the program, like looking through a glass box. Test cases are chosen so that every statement runs at least once, every branch (true and false) is taken, every loop is exercised and every independent path is covered. Because it needs programming knowledge, it is usually done by developers, mostly at the **unit testing** level.
 
@@ -5572,6 +6806,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - **Data flow testing** follows where each variable is defined and used.
    - **Mutation testing** changes the code slightly to check if the tests catch the change.
 
+   </details>
+
 20. **Testing which performed first is ---** *[nipu bhai mcq 756]*  
    (a) Dynamic testing  
    (b) Black box testing  
@@ -5579,7 +6815,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Static testing
 
    answer: d — Static testing  
-   explanation: **Correct answer: (d) Static testing.** Static testing comes first because it does not need running code — requirements, design documents and code can be reviewed as soon as they are written.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Static testing.** Static testing comes first because it does not need running code — requirements, design documents and code can be reviewed as soon as they are written.
 
    **Static testing** means checking work products *without executing* the program. It includes reviews, walkthroughs, inspections and static code analysis by tools. Because it works on documents, it can start in the requirements phase, long before the program can run. **Dynamic testing** means executing the code with inputs and checking outputs, so it can only start once some code is working. Finding defects early through static testing is much cheaper than finding them later.
 
@@ -5600,6 +6840,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
 
    - Review types from least to most formal: **informal review → walkthrough (led by the author) → technical review → inspection (led by a trained moderator)**.
 
+   </details>
+
 21. **the testing have been stopped When ______** *[nipu bhai mcq 755]*  
    (a) the faults have been fixed  
    (b) all the tests run  
@@ -5607,7 +6849,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) the risk are resolved
 
    answer: d — the risk are resolved  
-   explanation: **Correct answer: (d) the risk are resolved.** Testing stops when the remaining risk is low enough to be acceptable — not simply when tests run out or faults are fixed.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) the risk are resolved.** Testing stops when the remaining risk is low enough to be acceptable — not simply when tests run out or faults are fixed.
 
    Exhaustive testing is impossible, so testing could go on forever. A team must therefore decide when to stop, using **exit criteria** set in the test plan. The modern view (ISTQB) is that this decision is based on **risk**: the most risky areas are tested first and most deeply, and testing stops when the risk of releasing the product is acceptable to the business. Coverage, open defect counts, time and budget are inputs to that risk decision.
 
@@ -5622,6 +6868,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - **Risk-based testing** = prioritise tests by likelihood × impact of failure.
    - ISTQB principle: **exhaustive testing is impossible**.
 
+   </details>
+
 22. **______ is not Structural Testing?** *[nipu bhai mcq 756]*  
    (a) Parallel  
    (b) Acceptance  
@@ -5629,7 +6877,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Regression
 
    answer: b — Acceptance  
-   explanation: **Correct answer: (b) Acceptance.** Acceptance testing is done by users against the business requirements, purely from the outside, so it is not a structural test.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Acceptance.** Acceptance testing is done by users against the business requirements, purely from the outside, so it is not a structural test.
 
    *Structural testing* is testing that is based on how the system is built — its code, components and internal behaviour. In the system-testing classification used by many testing textbooks (William Perry), tests such as **stress**, execution, recovery, operations, compliance and security are *structural system tests*: they check that the system's structure can handle load, failures and real operation. **Acceptance testing** is different: the customer or end users check whether the product meets their business needs, without any concern for its internal structure. It is a black-box, user-oriented test level, so it is the option that is clearly not structural.
 
@@ -5649,6 +6901,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - At the code level, **structural testing = white-box testing**; functional testing = black-box testing.
    - Acceptance testing includes **alpha**, **beta** and **UAT**.
 
+   </details>
+
 23. **Verification is ______** *[nipu bhai mcq 756]*  
    (a) Making sure that it is what the user really wants  
    (b) Checking that we are building the right system  
@@ -5656,7 +6910,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Performed by an independent test team
 
    answer: c — Checking that we are building the system right  
-   explanation: **Correct answer: (c) Checking that we are building the system right.** Verification checks that each work product matches its specification — "are we building the product right?" (Barry Boehm).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Checking that we are building the system right.** Verification checks that each work product matches its specification — "are we building the product right?" (Barry Boehm).
 
    **Verification** checks the product at every stage against the documents of the previous stage: is the design consistent with the SRS? Does the code follow the design? It is mostly done through reviews, walkthroughs and inspections, often without running the code. **Validation** asks a different question: "are we building the *right* product?" — does the finished software actually meet the user's real needs? It is done by running the software, for example in system testing and user acceptance testing.
 
@@ -5680,6 +6938,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
 
    - In the **V-model**, the left side is mostly verification and the right side mostly validation.
 
+   </details>
+
 24. **Which one of the following techniques is applied for usability testing?** *[nipu bhai mcq 755]*  
    (a) White box  
    (b) Black box  
@@ -5687,7 +6947,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) All of the mentioned above
 
    answer: b — Black box  
-   explanation: **Correct answer: (b) Black box.** Usability testing checks how easy the software is to use from the user's side, without looking at the code, so it is a black box technique.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Black box.** Usability testing checks how easy the software is to use from the user's side, without looking at the code, so it is a black box technique.
 
    **Black box testing** means testing a program only through its inputs and outputs. The tester treats the program like a closed box: they do not know or care how the code inside works. **Usability testing** is a kind of non-functional black box testing. Real users try tasks such as "log in" or "pay a bill", and the testers watch where they get confused. They judge screens, menus, messages and the flow of steps. None of this needs the source code.
 
@@ -5709,6 +6973,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
 
    - Black box is also called *behavioural* or *functional* testing; white box is also called *glass box*, *clear box* or *structural* testing.
 
+   </details>
+
 25. **Testing of individual components by the developers are comes under ______** *[nipu bhai mcq 755]*  
    (a) Integration testing  
    (b) Validation testing  
@@ -5716,7 +6982,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) None of mentioned
 
    answer: c — Unit testing  
-   explanation: **Correct answer: (c) Unit testing.** Testing one single component (a function, method or class) on its own, usually by the developer who wrote it, is called unit testing.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Unit testing.** Testing one single component (a function, method or class) on its own, usually by the developer who wrote it, is called unit testing.
 
    A **unit** is the smallest testable piece of a program. In **unit testing** the developer checks that this one piece gives the right output for given inputs. It is the first level of testing and is done during coding. If the unit needs other parts that are not ready, the developer uses **stubs** (fake called modules) and **drivers** (fake calling modules). Unit testing is mostly white box testing, because the developer knows the code.
 
@@ -5740,6 +7010,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Order: Unit → Integration → System → Acceptance.
    - Verification = "Are we building the product right?"; Validation = "Are we building the right product?"
 
+   </details>
+
 26. **Which one is the main focus of acceptance testing.** *[nipu bhai mcq 756]*  
    (a) testing the system with other systems  
    (b) testing for a business perspective  
@@ -5747,7 +7019,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) testing the system with other systems
 
    answer: b — testing for a business perspective  
-   explanation: **Correct answer: (b) testing for a business perspective.** Acceptance testing checks whether the finished system meets the business needs of the customer, so its main focus is the business view, not hunting for bugs.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) testing for a business perspective.** Acceptance testing checks whether the finished system meets the business needs of the customer, so its main focus is the business view, not hunting for bugs.
 
    **Acceptance testing** is the last level of testing before release. It is usually done by the customer, end users or business representatives. They run real business scenarios ("can a clerk open a new account?") and decide whether to *accept* the software. Finding defects is not its main goal; earlier levels (unit, integration, system) should already have found most defects. Its goal is to build confidence that the system is fit for use.
 
@@ -5763,6 +7039,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - **Contract / regulation acceptance testing**: checks the system against a contract or law.
    - Acceptance testing is black box testing.
 
+   </details>
+
 27. **Full form of ITG.** *[nipu bhai mcq 756]*  
    (a) individual testing group  
    (b) integration testing group  
@@ -5770,7 +7048,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) independent test group
 
    answer: d — independent test group  
-   explanation: **Correct answer: (d) independent test group.** ITG stands for **Independent Test Group**: a testing team that is separate from the developers who built the software.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) independent test group.** ITG stands for **Independent Test Group**: a testing team that is separate from the developers who built the software.
 
    The idea comes from Pressman's *Software Engineering*. A developer who tests their own code tends to test "gently", because they want the code to pass. An **independent test group** has no such conflict of interest. Its job is to try to break the software and find errors. The ITG often reports to the Software Quality Assurance (SQA) team, which keeps it independent. The developer and the ITG still work together: the developer does unit testing and fixes the errors the ITG finds, while the ITG mainly does higher-level testing such as system testing.
 
@@ -5784,6 +7066,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - SQA = Software Quality Assurance; ITG usually reports to SQA.
    - Related idea in ISTQB: *independent testing* — the more independent the tester, the more defects they tend to find.
 
+   </details>
+
 28. **Which of the following is/are White box technique?\** *[nipu bhai mcq 756]*  
    (a) Statement Testing  
    (b) Decision Testing  
@@ -5791,7 +7075,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) All of the mentioned
 
    answer: d — All of the mentioned  
-   explanation: **Correct answer: (d) All of the mentioned.** Statement testing, decision testing and condition coverage all need the source code, so all three are white box techniques.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of the mentioned.** Statement testing, decision testing and condition coverage all need the source code, so all three are white box techniques.
 
    **White box testing** (also called glass box or structural testing) designs test cases by looking at the program's internal code and logic. Its techniques are measured as *coverage*: how much of the code the tests have exercised.
    - **Statement testing / statement coverage**: every executable statement runs at least once.
@@ -5809,6 +7097,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Cyclomatic complexity $V(G) = E - N + 2$ = number of decisions + 1.
    - Black box techniques (not white box): equivalence partitioning, boundary value analysis, decision table, state transition, cause-effect graphing.
 
+   </details>
+
 29. **Alpha testing is done at** *[nipu bhai mcq 756]*  
    (a) Developer’s end  
    (b) User’s end  
@@ -5816,7 +7106,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) None of the mentioned
 
    answer: a — Developer’s end  
-   explanation: **Correct answer: (a) Developer's end.** Alpha testing is done at the developer's site, in a controlled environment, before the product goes out to real users.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Developer's end.** Alpha testing is done at the developer's site, in a controlled environment, before the product goes out to real users.
 
    **Alpha testing** is a type of acceptance testing done near the end of development. Users (or internal staff acting as users) try the software while the developers watch and record problems. Because it happens at the developer's place, the developer can fix errors quickly, and small design changes are still possible. After alpha testing comes **beta testing**, which happens at the user's site.
 
@@ -5836,6 +7130,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    | Testing type | White box and black box | Black box |
    | Also called | Internal acceptance testing | Field testing / pre-release testing |
 
+   </details>
+
 30. **Boundary value analysis belongs to?** *[nipu bhai mcq 756]*  
    (a) White Box Testing  
    (b) Black Box Testing  
@@ -5843,7 +7139,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) None of the mentioned
 
    answer: b — Black Box Testing  
-   explanation: **Correct answer: (b) Black Box Testing.** Boundary value analysis picks test inputs from the edges of the allowed input ranges, using only the specification, so it is a black box technique.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Black Box Testing.** Boundary value analysis picks test inputs from the edges of the allowed input ranges, using only the specification, so it is a black box technique.
 
    **Boundary value analysis (BVA)** is based on a simple fact: errors often happen at the edges of an input range, for example when a programmer writes `<` instead of `<=`. So BVA tests values exactly at, just below and just above each boundary. Example: if a field accepts ages 18 to 60, BVA tests 17, 18, 19, 59, 60 and 61. The tester only needs the rule "18 to 60" from the requirements, not the code. That is why BVA is black box.
 
@@ -5859,6 +7159,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - For one variable with range [min, max], standard BVA uses: min, min+1, nominal, max−1, max.
    - For *n* variables, basic BVA needs $4n + 1$ test cases; robust BVA (also tests min−1 and max+1) needs $6n + 1$.
 
+   </details>
+
 31. **Which testing checks whether different modules work correctly when integrated?** *[nipu bhai mcq 765]*  
    (a) Unit Testing  
    (b) Integration Testing  
@@ -5866,7 +7168,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Regression Testing
 
    answer: b — Integration Testing  
-   explanation: **Correct answer: (b) Integration Testing.** Integration testing combines separately tested modules and checks that they work correctly together.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Integration Testing.** Integration testing combines separately tested modules and checks that they work correctly together.
 
    Each module may pass its own unit tests and still fail when joined with others. The problems usually lie at the **interfaces**: wrong parameters, wrong data formats, or wrong order of calls. **Integration testing** finds these interface errors. For example, Module A (login), Module B (account) and Module C (payment) are tested together to see whether data passes correctly from one to the next.
 
@@ -5886,6 +7192,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
 
    - Integration testing comes after unit testing and before system testing.
 
+   </details>
+
 ## Software Design & Metrics (29)
 
 1. **Which is not a product metric?** *[nipu bhai mcq 396]*  
@@ -5895,7 +7203,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Functionality
 
    answer: c — Productivity  
-   explanation: **Correct answer: (c) Productivity.** Productivity measures how efficiently the team works (for example lines of code or function points per person-month). It describes the development *process*, not the software *product*.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Productivity.** Productivity measures how efficiently the team works (for example lines of code or function points per person-month). It describes the development *process*, not the software *product*.
 
    Software metrics are numbers that measure something about software development. They are usually grouped as:
    - **Product metrics**: describe the software itself — its size, complexity, design features, performance, reliability, functionality and quality.
@@ -5919,6 +7231,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
 
    - Productivity = Size ÷ Effort (e.g. KLOC per person-month).
 
+   </details>
+
 2. **Which is NOT a process metric?** *[nipu bhai mcq 396]*  
    (a) Productivity  
    (b) Functionality  
@@ -5926,7 +7240,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Efficiency
 
    answer: b — Functionality  
-   explanation: **Correct answer: (b) Functionality.** Functionality describes what features the finished software offers, so it is a *product* metric, not a process metric.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Functionality.** Functionality describes what features the finished software offers, so it is a *product* metric, not a process metric.
 
    A **process metric** measures the way the software is built: how much effort it took, how efficient the team was, and how good the process is at finding and removing defects. A **product metric** measures the software itself: its size, complexity, reliability and the functions it offers. Functionality answers "what does the software do?", which is a question about the product.
 
@@ -5942,6 +7260,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - DRE $= E / (E + D)$, where E = errors found before delivery and D = defects found after delivery.
    - Function point analysis measures *functionality* of the product, independent of the programming language.
 
+   </details>
+
 3. **UML stands for** *[nipu bhai mcq 396]*  
    (a) Uniform modeling language  
    (b) Unified modeling language  
@@ -5949,7 +7269,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Universal modeling language
 
    answer: b — Unified modeling language  
-   explanation: **Correct answer: (b) Unified modeling language.** UML stands for **Unified Modeling Language**, a standard visual language for drawing diagrams of a software system.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Unified modeling language.** UML stands for **Unified Modeling Language**, a standard visual language for drawing diagrams of a software system.
 
    UML is called "unified" because it joined three earlier object-oriented methods into one. Grady Booch, James Rumbaugh and Ivar Jacobson (the "three amigos") created it at Rational Software. The Object Management Group (OMG) adopted it as a standard in 1997. UML is not a programming language; it is a set of diagram types used to specify, visualize and document software designs.
 
@@ -5967,6 +7291,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Sequence and communication diagrams are *interaction* diagrams.
    - Standardised by OMG; current major version is UML 2.5.
 
+   </details>
+
 4. **The term module used during design phase refers to** *[nipu bhai mcq 397]*  
    (a) Function  
    (b) Procedure  
@@ -5974,7 +7300,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) All of the above
 
    answer: d — All of the above  
-   explanation: **Correct answer: (d) All of the above.** In the design phase, a *module* is any named, separately written unit of the program — it may be a function, a procedure or a subprogram.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of the above.** In the design phase, a *module* is any named, separately written unit of the program — it may be a function, a procedure or a subprogram.
 
    **Modular design** means breaking a large system into smaller parts called modules. Each module does one job and can be written, tested and changed on its own. Different languages give these units different names: C calls them *functions*, Pascal has *procedures* and *functions*, and FORTRAN calls them *subprograms* or *subroutines*. In design they are all simply modules. Good modules have **high cohesion** (strong internal focus) and **low coupling** (weak dependence on other modules).
 
@@ -5987,6 +7317,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - A structure chart shows modules as boxes and the calls between them as arrows.
    - Good modularity = high cohesion + low coupling.
 
+   </details>
+
 5. **The most desirable form of coupling is** *[nipu bhai mcq 403]*  
    (a) Control  
    (b) Data  
@@ -5994,7 +7326,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Content
 
    answer: b — Data  
-   explanation: **Correct answer: (b) Data.** In data coupling, modules talk to each other only by passing the simple data items they need as parameters. This is the loosest, safest kind of coupling, so it is the most desirable.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Data.** In data coupling, modules talk to each other only by passing the simple data items they need as parameters. This is the loosest, safest kind of coupling, so it is the most desirable.
 
    **Coupling** is the degree to which modules depend on each other. Good design wants **low coupling**, so that a change in one module does not ripple into others. In **data coupling**, module A calls module B and passes, say, `amount` and `rate`, and B returns `interest`. B does not touch A's internals, and A does not tell B how to behave. Each module can be understood, tested and replaced on its own.
 
@@ -6019,6 +7355,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
 
    - Aim: **low coupling, high cohesion**.
 
+   </details>
+
 6. **The worst type of coupling is** *[nipu bhai mcq 403]*  
    (a) Content  
    (b) Common  
@@ -6026,7 +7364,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Data coupling
 
    answer: a — Content  
-   explanation: **Correct answer: (a) Content.** In content coupling one module directly reads or changes the internal data of another module, or jumps into the middle of its code. This makes the two modules completely dependent, so it is the worst type of coupling.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Content.** In content coupling one module directly reads or changes the internal data of another module, or jumps into the middle of its code. This makes the two modules completely dependent, so it is the worst type of coupling.
 
    **Coupling** measures how much modules depend on each other. With **content coupling**, module A "reaches inside" module B — for example it modifies B's local variable or branches into B's code. Now any change inside B can silently break A. B cannot be tested or reused on its own, and finding bugs becomes very hard. That is why it sits at the very bottom of the coupling scale.
 
@@ -6048,6 +7390,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
 
    - Order to memorise (best → worst): **D**ata, **S**tamp, **C**ontrol, **E**xternal, **C**ommon, **C**ontent.
 
+   </details>
+
 7. **The most desirable form of cohesion is** *[nipu bhai mcq 403]*  
    (a) Logical cohesion  
    (b) Procedural cohesion  
@@ -6055,7 +7399,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Temporal cohesion
 
    answer: c — Functional cohesion  
-   explanation: **Correct answer: (c) Functional cohesion.** In functional cohesion, every part of a module works together to perform one single, well-defined task. This is the strongest and most desirable cohesion.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Functional cohesion.** In functional cohesion, every part of a module works together to perform one single, well-defined task. This is the strongest and most desirable cohesion.
 
    **Cohesion** measures how closely the parts *inside* one module belong together. Good design wants **high cohesion**. A module like `computeSquareRoot()` or `calculateTax()` is functionally cohesive: everything in it exists only to do that one job. Such modules are easy to understand, test and reuse, and a change to one task touches only one module.
 
@@ -6081,6 +7429,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
 
    - Good design = **high cohesion + low coupling**.
 
+   </details>
+
 8. **The worst type of cohesion is** *[nipu bhai mcq 404]*  
    (a) Temporal cohesion  
    (b) Coincidental cohesion  
@@ -6088,7 +7438,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Sequential cohesion
 
    answer: b — Coincidental cohesion  
-   explanation: **Correct answer: (b) Coincidental cohesion.** In coincidental cohesion the parts of a module have no meaningful relation to each other; they were put together by chance. So it is the worst (lowest) type of cohesion.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Coincidental cohesion.** In coincidental cohesion the parts of a module have no meaningful relation to each other; they were put together by chance. So it is the worst (lowest) type of cohesion.
 
    **Cohesion** is how strongly the elements inside one module belong together. A coincidentally cohesive module is like a "utilities" file that holds `printReport()`, `sortArray()` and `openDoor()` just because there was space. Nothing ties them together. Such a module is hard to name, hard to understand and hard to maintain, because a change for one purpose may disturb unrelated code.
 
@@ -6112,6 +7466,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Worst coupling = content; worst cohesion = coincidental.
    - Best coupling = data; best cohesion = functional.
 
+   </details>
+
 9. **Which one is not a strategy for design?** *[nipu bhai mcq 404]*  
    (a) Bottom up design  
    (b) Top down design  
@@ -6119,7 +7475,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Hybrid design
 
    answer: c — Embedded design  
-   explanation: **Correct answer: (c) Embedded design.** The standard software design strategies are top-down, bottom-up and hybrid. "Embedded design" is not a design strategy; it refers to designing embedded systems (software built into devices).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Embedded design.** The standard software design strategies are top-down, bottom-up and hybrid. "Embedded design" is not a design strategy; it refers to designing embedded systems (software built into devices).
 
    A **design strategy** is the order in which designers break a system into modules.
    - **Top-down design** starts with the whole system and splits it step by step into smaller sub-modules until each is simple. It suits new systems built from scratch.
@@ -6134,6 +7494,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Top-down design is linked with **stepwise refinement** (Niklaus Wirth).
    - Top-down integration testing needs **stubs**; bottom-up needs **drivers**.
 
+   </details>
+
 10. **The relationship of data elements in a module is called** *[nipu bhai mcq 410]*  
    (a) Coupling  
    (b) Cohesion  
@@ -6141,7 +7503,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) None of the above
 
    answer: b — Cohesion  
-   explanation: **Correct answer: (b) Cohesion.** Cohesion is the measure of how strongly the data and processing elements *inside one module* are related to each other.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Cohesion.** Cohesion is the measure of how strongly the data and processing elements *inside one module* are related to each other.
 
    Think of a module as a box. **Cohesion** looks *inside* the box: do the parts belong together and serve one purpose? **Coupling** looks *between* boxes: how much do separate modules depend on each other? A module whose elements all work on one task has high cohesion, which is what good design wants.
 
@@ -6161,6 +7527,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Coupling types (best → worst): data, stamp, control, external, common, content.
    - Cohesion is about *functional strength*; coupling is about *interdependence*.
 
+   </details>
+
 11. **The extent to which different modules are dependent upon each other is called** *[nipu bhai mcq 410]*  
    (a) Coupling  
    (b) Cohesion  
@@ -6168,7 +7536,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Stability
 
    answer: a — Coupling  
-   explanation: **Correct answer: (a) Coupling.** Coupling is the degree to which different modules depend on each other.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Coupling.** Coupling is the degree to which different modules depend on each other.
 
    When module A uses module B's data, calls it, or relies on its behaviour, the two are **coupled**. If the coupling is high, a change in B forces changes in A, and the modules cannot be tested or reused separately. Good design wants **low coupling**, so each module can be changed with little effect on others.
 
@@ -6185,6 +7557,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - **Control coupling**: a flag is passed that controls the called module's logic.
    - **Common coupling**: modules share global variables.
 
+   </details>
+
 12. **The main objective of designing various modules of a software system is:** *[nipu bhai mcq 410]*  
    (a) To decrease the cohesion and to increase the coupling.  
    (b) To increase the cohesion and to decrease the coupling.  
@@ -6192,7 +7566,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) To increase the cohesion only.
 
    answer: b — To increase the cohesion and to decrease the coupling.  
-   explanation: **Correct answer: (b) To increase the cohesion and to decrease the coupling.** The goal of modular design is modules that are strongly focused inside (high cohesion) and weakly tied to each other (low coupling).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) To increase the cohesion and to decrease the coupling.** The goal of modular design is modules that are strongly focused inside (high cohesion) and weakly tied to each other (low coupling).
 
    **Cohesion** is how closely the parts inside one module work toward one purpose. **Coupling** is how much separate modules depend on each other. High cohesion makes each module easy to understand and reuse. Low coupling means a change or bug in one module stays inside that module. Together they give **functional independence**, which makes software easier to test, maintain and extend.
 
@@ -6208,6 +7586,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Best coupling: data; worst: content.
    - Benefits: easier maintenance, fewer side effects, better reuse, parallel development.
 
+   </details>
+
 13. **In transform analysis, input portion is called:** *[nipu bhai mcq 411]*  
    (a) Afferent branch  
    (b) Efferent branch.  
@@ -6215,7 +7595,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) None of the above
 
    answer: a — Afferent branch  
-   explanation: **Correct answer: (a) Afferent branch.** In transform analysis, the input portion of the data flow diagram is called the afferent branch.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Afferent branch.** In transform analysis, the input portion of the data flow diagram is called the afferent branch.
 
    **Transform analysis** is a method from structured design for turning a data flow diagram (DFD) into a **structure chart** (a tree of modules). It splits the DFD into three parts:
    - **Afferent branch** (input part): the processes that read raw input and turn it into clean internal data. "Afferent" means *carrying inward*.
@@ -6234,6 +7618,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - **Transaction analysis**: used when one input (a *transaction*) can trigger one of several different action paths; the deciding process is the **transaction center**.
    - Transaction structure: a reception (input) branch and a dispatch branch that calls one of the action modules.
 
+   </details>
+
 14. **Which type of coupling is least preferred?** *[nipu bhai mcq 412]*  
    (a) Content coupling  
    (b) Data coupling  
@@ -6241,7 +7627,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Common coupling
 
    answer: a — Content coupling  
-   explanation: **Correct answer: (a) Content coupling.** Content coupling is the least preferred coupling, because one module directly changes or jumps into the internal code or data of another.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Content coupling.** Content coupling is the least preferred coupling, because one module directly changes or jumps into the internal code or data of another.
 
    **Coupling** is how much modules depend on each other; good design keeps it low. In **content coupling**, module A might change a local variable of module B, or branch into the middle of B's code. Then A depends on every internal detail of B. Any change to B can break A, and neither can be tested or reused alone. That is the highest possible dependence.
 
@@ -6264,6 +7654,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Worst cohesion is coincidental; worst coupling is content.
    - Content coupling is also called *pathological coupling*.
 
+   </details>
+
 15. **Which of the following combination is preferred with respect to cohesion and coupling:** *[nipu bhai mcq 412]*  
    (a) Low and low  
    (b) Low and high  
@@ -6271,7 +7663,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) High and high
 
    answer: c — High and low  
-   explanation: **Correct answer: (c) High and low.** A good design has **high cohesion** and **low coupling**.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) High and low.** A good design has **high cohesion** and **low coupling**.
 
    **Cohesion** measures how closely the parts inside one module belong together. High cohesion means each module does one clear job. **Coupling** measures how much separate modules depend on each other. Low coupling means modules can be changed, tested and reused on their own. The two go together: when each module is well focused, it rarely needs to reach into other modules. This pair is called **functional independence**.
 
@@ -6291,6 +7687,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
 
    - Rule of thumb: "**Highly cohesive, loosely coupled**".
 
+   </details>
+
 16. **Difference between flow-chart and data-flow diagram is:** *[nipu bhai mcq 412]*  
    (a) There is no difference.  
    (b) Usage in high level design and low level design.  
@@ -6298,7 +7696,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Used in application programs and system programs.
 
    answer: c — Control flow and data flow.  
-   explanation: **Correct answer: (c) Control flow and data flow.** A flowchart shows the *flow of control* (which step runs next, decisions and loops), while a data flow diagram (DFD) shows the *flow of data* (where data comes from, how it is changed, and where it goes).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Control flow and data flow.** A flowchart shows the *flow of control* (which step runs next, decisions and loops), while a data flow diagram (DFD) shows the *flow of data* (where data comes from, how it is changed, and where it goes).
 
    A **flowchart** describes the logic of a program step by step: start, process, decision (yes/no), loop, end. It answers "in what order do things happen?". A **DFD** describes a system as processes that transform data, external entities that send or receive data, and data stores that hold data. A DFD has no decisions and no loops; it does not show order or timing. It answers "what data moves where?".
 
@@ -6319,6 +7721,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - DFD notations: Yourdon–DeMarco and Gane–Sarson.
    - Balancing: data flows into and out of a parent process must match its child diagram.
 
+   </details>
+
 17. **While designing the user interface, one should** *[nipu bhai mcq 414]*  
    (a) Use as many short cuts as possible.  
    (b) Use as many defaults as possible.  
@@ -6326,7 +7730,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Reduce the demand on short-term memory.
 
    answer: d — Reduce the demand on short-term memory.  
-   explanation: **Correct answer: (d) Reduce the demand on short-term memory.** A good user interface should not force the user to remember things; it should show the needed information on screen.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Reduce the demand on short-term memory.** A good user interface should not force the user to remember things; it should show the needed information on screen.
 
    People can hold only a few items in short-term memory (about 7 ± 2). If a user must remember a command name or a code from a previous screen, they make mistakes. So UI design rules — Pressman's "golden rules" and Shneiderman's eight golden rules — both say: **reduce the user's memory load**. Ways to do it: use menus instead of typed commands (*recognition rather than recall*), give meaningful defaults, show visual cues, keep earlier entries visible, and never make the user type the same data twice.
 
@@ -6342,6 +7750,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
      - Make the interface consistent.
    - Shneiderman's eight golden rules include: strive for consistency, enable shortcuts for frequent users, offer informative feedback, design dialogs to yield closure, prevent errors, permit easy reversal of actions, keep users in control, **reduce short-term memory load**.
 
+   </details>
+
 18. **The Warnier diagram enables analyst** *[nipu bhai mcq 415]*  
    (a) To represent information hierarchy in a compact manner.  
    (b) To further identify requirement.  
@@ -6349,7 +7759,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) None of the above
 
    answer: a — To represent information hierarchy in a compact manner.  
-   explanation: **Correct answer: (a) To represent information hierarchy in a compact manner.** A Warnier (Warnier–Orr) diagram uses nested brackets to show how data or processes break down level by level, giving a compact picture of an information hierarchy.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) To represent information hierarchy in a compact manner.** A Warnier (Warnier–Orr) diagram uses nested brackets to show how data or processes break down level by level, giving a compact picture of an information hierarchy.
 
    The **Warnier–Orr diagram** was developed by Jean-Dominique Warnier and Kenneth Orr in the 1970s. It is drawn left to right. A brace `{` groups the parts of an item, and each further brace shows the next level down. For example, "Customer file" breaks into many "Customer records", each of which breaks into name, address and orders. The diagram can show four basic ideas: **hierarchy**, **sequence** (items listed top to bottom), **repetition** (a count like (1, n) under an item) and **alternation** (choice, shown with a special ⊕ symbol). Designers often build it backwards from the desired output.
 
@@ -6362,6 +7776,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Warnier–Orr diagram: hierarchical, bracket-based, read left to right; used for data structures and program logic.
    - Related design tools: **DFD** (data flow), **structure chart** (module hierarchy and calls), **HIPO chart** (Hierarchy plus Input-Process-Output), **Jackson diagram** (tree of data/program structure), **decision table / decision tree** (logic).
 
+   </details>
+
 19. **Top down design does not require** *[nipu bhai mcq 415]*  
    (a) Step-wise refinement  
    (b) Loop invariants  
@@ -6369,7 +7785,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Modularity
 
    answer: b — Loop invariants  
-   explanation: **Correct answer: (b) Loop invariants.** Top-down design needs stepwise refinement, modularity and usually charts of the logic, but it does not need loop invariants, which belong to program verification.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Loop invariants.** Top-down design needs stepwise refinement, modularity and usually charts of the logic, but it does not need loop invariants, which belong to program verification.
 
    **Top-down design** starts with the whole problem and breaks it into smaller and smaller sub-problems. This breaking down is called **stepwise refinement**. Each resulting piece becomes a module, so the method naturally produces **modularity**. Designers often draw the steps as flowcharts or hierarchy charts.
 
@@ -6386,6 +7806,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Top-down testing uses **stubs**; bottom-up testing uses **drivers**.
    - Loop invariant: true at the start (initialization), stays true each pass (maintenance), and gives the result at the end (termination).
 
+   </details>
+
 20. **Design phase will usually be** *[nipu bhai mcq 415]*  
    (a) Top-down  
    (b) Bottom-up  
@@ -6393,7 +7815,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Centre fringing
 
    answer: a — Top-down  
-   explanation: **Correct answer: (a) Top-down.** The design phase usually works top-down: it starts from the overall system and refines it step by step into smaller modules.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Top-down.** The design phase usually works top-down: it starts from the overall system and refines it step by step into smaller modules.
 
    In the design phase, the designer first knows *what* the whole system must do (from the requirements). So the natural path is to draw the top-level architecture first, then split each part into sub-modules, and continue until each module is small enough to code. This is **top-down design** with **stepwise refinement**. Bottom-up thinking is used mainly when existing components are reused, and in practice many projects mix both (hybrid), but the usual description of the design phase is top-down.
 
@@ -6409,6 +7835,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Coding and unit testing then often proceed bottom-up.
    - Good design criteria: high cohesion, low coupling.
 
+   </details>
+
 21. **In a data flow diagram, the segment shown below is identified as having transaction flow characteristics, with p2 identified as the transaction center a first level architectural design of this segment will result in a set of process modules with an associated invocation sequence. The most appropriate architecture is** *[nipu bhai mcq 417]*  
    (a) p1 invokes p2, p2 invokes either p3, or p4, or p5  
    (b) p2 invokes p1, and then invokes p3, or p4, or p5  
@@ -6416,7 +7844,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) A new module Tc is defined to control the transaction flow. This module Tc invokes p2. p2 invokes p1, and then invokes p3, or p4, or p5
 
    answer: c — A new module Tc is defined to control the transaction flow. This module Tc first invokes p1 and then invokes p2. p2 in turn invokes p3, or p4, or p5  
-   explanation: **Correct answer: (c) A new module Tc is defined to control the transaction flow. Tc first invokes p1 and then invokes p2; p2 in turn invokes p3, or p4, or p5.** This follows the standard transaction-analysis mapping: a new controller module on top, a reception branch (p1) and a dispatch branch at the transaction center (p2).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) A new module Tc is defined to control the transaction flow. Tc first invokes p1 and then invokes p2; p2 in turn invokes p3, or p4, or p5.** This follows the standard transaction-analysis mapping: a new controller module on top, a reception branch (p1) and a dispatch branch at the transaction center (p2).
 
    This is GATE IT 2005 Q66. The figure is not reproduced here, but the options show the DFD segment: p1 feeds p2, and p2 sends the data to one of p3, p4 or p5.
 
@@ -6439,6 +7871,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    | Key part | Central transform | Transaction center |
    | Branches | Afferent (input), central transform, efferent (output) | Reception branch, dispatch branch, action paths |
 
+   </details>
+
 22. **Consider the following structure chart diagram. The boxes have function names embedded in them, while the variables are indicated along the arcs. Given below are a set of statements relevant to the above diagram.** *[nipu bhai mcq 417]*  
    I. F3 and F6 can be in the same module.
    II. F4 and F6 can be in the same module.
@@ -6452,7 +7886,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) I, II and IV
 
    answer: b — I and IV  
-   explanation: **Correct answer: (b) I and IV.** In the GATE structure chart, F3 and F6 can share a module, and it is wrong to pass A1 as data and then use it as a control variable. Statements II and III are false.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) I and IV.** In the GATE structure chart, F3 and F6 can share a module, and it is wrong to pass A1 as data and then use it as a control variable. Statements II and III are false.
 
    This is GATE IT 2006 Q59. The structure chart figure is not reproduced in this entry, so the answer follows the official GATE key.
 
@@ -6471,6 +7909,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Passing control flags causes **control coupling**; passing only data gives **data coupling** (best).
    - Structure charts are derived from DFDs by transform analysis or transaction analysis.
 
+   </details>
+
 23. **What are the features of Software Code?** *[nipu bhai mcq 420]*  
    (a) Simplicity  
    (b) Accessibility  
@@ -6478,7 +7918,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) All of the above
 
    answer: d — All of the above  
-   explanation: **Correct answer: (d) All of the above.** Good source code should be simple, easy to reach and use (accessible), and split into modules.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of the above.** Good source code should be simple, easy to reach and use (accessible), and split into modules.
 
    Source code is the program text that programmers write. Code is read and changed far more often than it is written, so it must be easy to understand and easy to maintain.
 
@@ -6495,6 +7939,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Coding standards and code reviews/walkthroughs exist mainly to keep code simple and readable.
    - KISS = "Keep It Simple, Stupid"; DRY = "Don't Repeat Yourself" — two common coding principles.
 
+   </details>
+
 24. **The word which describes the importance of software design is?** *[nipu bhai mcq 424]*  
    (a) Complexity  
    (b) Quality  
@@ -6502,7 +7948,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Accuracy
 
    answer: b — Quality  
-   explanation: **Correct answer: (b) Quality.** The importance of software design is usually summed up in one word: *quality*.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Quality.** The importance of software design is usually summed up in one word: *quality*.
 
    Software design is the step where we decide how the system will be built — its modules, interfaces and data — before writing code. Design is the place where quality is built into the software. A good design makes the final product correct, reliable, easy to change and easy to test. Without a design, we get a system that may work at first but breaks easily and is hard to maintain. Fixing quality problems after coding is much more costly than getting the design right.
 
@@ -6517,6 +7967,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - A good design has **high cohesion** and **low coupling**.
    - Design is the bridge between the requirements (what) and the code (how).
 
+   </details>
+
 25. **The Unified Modeling Language (UML) has become an effective standard for software modelling. How many different notations does it have ?** *[nipu bhai mcq 427]*  
    (a) Three  
    (b) Four  
@@ -6524,7 +7976,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Nine
 
    answer: d — Nine  
-   explanation: **Correct answer: (d) Nine.** Classic UML (version 1.x) defines nine diagrams, and this is the answer textbook MCQs expect.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Nine.** Classic UML (version 1.x) defines nine diagrams, and this is the answer textbook MCQs expect.
 
    UML (Unified Modeling Language) is a standard visual language for drawing the design of a software system. It was created by Grady Booch, James Rumbaugh and Ivar Jacobson and is managed by the OMG (Object Management Group). In UML 1.x the nine diagrams were:
 
@@ -6550,6 +8006,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Use case diagram = functional requirements from the user's view (actors + use cases).
    - Deployment diagram = hardware nodes and where software runs; component diagram = software parts and their interfaces.
 
+   </details>
+
 26. **Which model in system modelling depicts the dynamic behaviour of the system ?** *[nipu bhai mcq 427]*  
    (a) Context Model  
    (b) Behavioral Model  
@@ -6557,7 +8015,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Object Model
 
    answer: b — Behavioral Model  
-   explanation: **Correct answer: (b) Behavioral Model.** A behavioral model shows how a running system reacts over time, which is its *dynamic* behaviour.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Behavioral Model.** A behavioral model shows how a running system reacts over time, which is its *dynamic* behaviour.
 
    In system modelling (Sommerville), we look at a system from four viewpoints. The behavioral model answers the question "what happens when the system runs?" It shows how the system responds to **data** arriving for processing, or to **events** (stimuli) such as a button press or a timer. These models usually use UML **activity diagrams** (data-driven) and **state diagrams** (event-driven), where the system moves from one state to another when an event occurs.
 
@@ -6577,6 +8039,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - **Data-driven** model: behaviour is triggered by input data (e.g. a phone billing system).
    - **Event-driven** model: behaviour is triggered by events (e.g. a microwave oven controller).
 
+   </details>
+
 27. **Which system model is being depicted by the ATM operations shown below:** *[nipu bhai mcq 427]*  
    (a) Structural model  
    (b) Context model  
@@ -6584,7 +8048,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Interaction model
 
    answer: b — Context model  
-   explanation: **Correct answer: (b) Context model.** The figure this question refers to (not shown here) is Sommerville's classic picture of an ATM system surrounded by the other systems it works with — that is a context model.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Context model.** The figure this question refers to (not shown here) is Sommerville's classic picture of an ATM system surrounded by the other systems it works with — that is a context model.
 
    A context model shows the **boundary** of a system: what is inside the system and what lies outside it. In the ATM example, the ATM system sits in the middle as one box. Around it are the external systems it talks to, such as the security system, the account database, the branch accounting system, the usage database and the maintenance system. The diagram does not show how the ATM works inside; it only shows its environment. Drawing this early helps the team agree on what the system must do and what other systems already do.
 
@@ -6599,6 +8067,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - A context diagram is also the **level-0 DFD**: the whole system is a single process with external entities around it.
    - Context models are often used together with process (activity) models that show how the system is used in a business process.
 
+   </details>
+
 28. **Which of the followings is not the fundamental principles guiding the design?** *[nipu bhai mcq clouditorg exam]*  
    (a) Classification  
    (b) Abstraction  
@@ -6606,7 +8076,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Separation of concern
 
    answer: a — Classification  
-   explanation: **Correct answer: (a) Classification.** Abstraction, coupling and separation of concerns are basic software design principles; classification is not one of them.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Classification.** Abstraction, coupling and separation of concerns are basic software design principles; classification is not one of them.
 
    Design principles are guiding ideas that help us build a system that is easy to understand and change.
 
@@ -6623,6 +8097,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Worst cohesion: coincidental; worst coupling: content coupling.
    - Abstraction and refinement are complementary: abstraction hides detail, refinement adds detail step by step.
 
+   </details>
+
 29. **A control-flow graph has 14 edges and 11 nodes (one connected component). The cyclomatic complexity is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
    (a) 25  
    (b) 5  
@@ -6630,7 +8106,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) 3
 
    answer: b — 5  
-   explanation: **Correct answer: (b) 5.** Using McCabe's formula $V(G) = E - N + 2P$ gives $14 - 11 + 2(1) = 5$.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 5.** Using McCabe's formula $V(G) = E - N + 2P$ gives $14 - 11 + 2(1) = 5$.
 
    Cyclomatic complexity is a software metric invented by Thomas McCabe. It counts the number of **independent paths** through a program's control-flow graph (CFG). A CFG is a graph where each node is a block of code and each edge is a possible jump from one block to another.
 
@@ -6656,6 +8136,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Rough guide: 1–10 simple, 11–20 moderate, 21–50 complex, above 50 untestable.
    - A straight-line program with no decisions has V(G) = 1.
 
+   </details>
+
 ## Software Quality & Reliability (27)
 
 1. **Which one is a quality attribute?** *[nipu bhai mcq 401]*  
@@ -6665,7 +8147,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) All of the above
 
    answer: d — All of the above  
-   explanation: **Correct answer: (d) All of the above.** Reliability, availability and security are all quality attributes of software.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of the above.** Reliability, availability and security are all quality attributes of software.
 
    A *quality attribute* (also called a non-functional requirement) describes **how well** a system does its job, not **what** job it does.
 
@@ -6682,6 +8168,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - MTBF = MTTF + MTTR.
    - Dependability = reliability + availability + safety + security.
 
+   </details>
+
 2. **Which one is not a phase of "bath tub curve" of hardware reliability** *[nipu bhai mcq 410]*  
    (a) Burn-in  
    (b) Useful life  
@@ -6689,7 +8177,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Test-out
 
    answer: d — Test-out  
-   explanation: **Correct answer: (d) Test-out.** The bathtub curve has three phases — burn-in, useful life and wear-out. There is no "test-out" phase.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Test-out.** The bathtub curve has three phases — burn-in, useful life and wear-out. There is no "test-out" phase.
 
    The bathtub curve plots the **failure rate** of a hardware part against time. Its shape looks like a bathtub: high at both ends and low in the middle.
 
@@ -6707,6 +8199,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - In the useful-life phase failures follow a constant rate (exponential distribution), so MTBF = 1/λ.
    - Burn-in testing is done by makers to remove infant-mortality failures before shipping.
 
+   </details>
+
 3. **Software reliability is** *[nipu bhai mcq 410]*  
    (a) The probability of failure free operation of a program for a specified time in a specified environment.  
    (b) The probability of failure of a program for a specified time in a specified environment  
@@ -6714,7 +8208,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) None of the above
 
    answer: a — The probability of failure free operation of a program for a specified time in a specified environment.  
-   explanation: **Correct answer: (a) The probability of failure free operation of a program for a specified time in a specified environment.** This is the standard IEEE / Musa definition of software reliability.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) The probability of failure free operation of a program for a specified time in a specified environment.** This is the standard IEEE / Musa definition of software reliability.
 
    Software reliability tells us how much we can trust a program to keep working. The definition has three important parts:
 
@@ -6733,6 +8231,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - **ROCOF** = rate of occurrence of failures; **POFOD** = probability of failure on demand.
    - Reliability is a **user-oriented** view of quality; it depends on how the software is used (its *operational profile*).
 
+   </details>
+
 4. **Fault is** *[nipu bhai mcq 410]*  
    (a) Defect in the program  
    (b) Mistake in the program.  
@@ -6740,7 +8240,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) All of the above
 
    answer: a — Defect in the program  
-   explanation: **Correct answer: (a) Defect in the program.** A fault is a defect (a bug) that sits inside the program code or design.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Defect in the program.** A fault is a defect (a bug) that sits inside the program code or design.
 
    Software engineering separates a few words that people often mix up:
 
@@ -6764,6 +8268,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - One fault can cause many failures; some faults never cause a failure.
    - Testing finds **failures**; debugging finds and removes the **fault**.
 
+   </details>
+
 5. **One fault may lead to** *[nipu bhai mcq 410]*  
    (a) One failure  
    (b) Two failures  
@@ -6771,7 +8277,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) All of the above
 
    answer: d — All of the above  
-   explanation: **Correct answer: (d) All of the above.** A single fault can lead to one failure, two failures or many failures.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of the above.** A single fault can lead to one failure, two failures or many failures.
 
    A **fault** is a defect inside the program. A **failure** is the wrong behaviour that the user sees when the faulty code runs. The same faulty line of code can run many times, with many different inputs. Each time it runs under the wrong conditions, it can produce a failure. So one fault may cause:
 
@@ -6788,6 +8298,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Reliability depends on how often faulty code is executed, which depends on the **operational profile** (how users use the system).
    - Removing a fault in rarely used code improves reliability very little; removing one in frequently used code improves it a lot.
 
+   </details>
+
 6. **Which 'time' unit is not used in reliability studies?** *[nipu bhai mcq 410]*  
    (a) Execution time  
    (b) Machine time  
@@ -6795,7 +8307,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Calendar time
 
    answer: b — Machine time  
-   explanation: **Correct answer: (b) Machine time.** Reliability studies measure time as execution time, calendar time or clock time; "machine time" is not one of the standard units.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Machine time.** Reliability studies measure time as execution time, calendar time or clock time; "machine time" is not one of the standard units.
 
    Software reliability models (like Musa's) need a way to measure time between failures. Three kinds of time are used:
 
@@ -6812,6 +8328,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Failure intensity λ = failures per unit time; MTTF ≈ 1/λ when λ is constant.
    - Execution time can be converted to calendar time using resource limits (testers, debuggers, computer time).
 
+   </details>
+
 7. **Failure occurrences can be represented as** *[nipu bhai mcq 410]*  
    (a) Time to failure  
    (b) Time interval between failures  
@@ -6819,7 +8337,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) All of the above
 
    answer: d — All of the above  
-   explanation: **Correct answer: (d) All of the above.** Failure data can be recorded as time to failure, time between failures, or the number of failures in a time interval.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of the above.** Failure data can be recorded as time to failure, time between failures, or the number of failures in a time interval.
 
    To measure reliability, we must record when failures happen. There are three common ways to describe the same data:
 
@@ -6836,6 +8358,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - **MTTF** = average time to failure; **MTBF** = average time between failures.
    - **Failure intensity** = failures per unit time; it should decrease as testing removes faults (reliability growth).
 
+   </details>
+
 8. **Reliability of software is dependent on:** *[nipu bhai mcq 411]*  
    (a) Number of errors present in software  
    (b) Documentation  
@@ -6843,7 +8367,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Development Processes
 
    answer: a — Number of errors present in software  
-   explanation: **Correct answer: (a) Number of errors present in software.** Software fails only because of faults left in it, so reliability depends on how many errors remain.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Number of errors present in software.** Software fails only because of faults left in it, so reliability depends on how many errors remain.
 
    Software does not wear out like hardware. A program fails only when it runs code that contains a fault (an error or bug). So the more errors remain in the software, the more chances it has to fail, and the lower its reliability. As testing finds and removes errors, reliability grows. That is why reliability growth models track the number of remaining faults.
 
@@ -6857,6 +8385,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Software reliability is **not** a function of time in the way hardware reliability is; it improves as bugs are fixed.
    - Reliability growth models: Jelinski–Moranda, Goel–Okumoto, Musa basic execution time, Musa–Okumoto logarithmic.
    - Removing 60% of defects does not always give 60% higher reliability, because some defects are in rarely used code.
+
+   </details>
 
 9. **The capability maturity model (CMM) defines 5 levels:** *[nipu bhai mcq 411]*  
 
@@ -6876,7 +8406,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) A-5, B-2, C-1, D-3, E-4
 
    answer: b — A-4, B-3, C-2, D-1, E-5  
-   explanation: **Correct answer: (b) A-4, B-3, C-2, D-1, E-5.** CMM levels in order are: 1 Initial, 2 Repeatable, 3 Defined, 4 Managed, 5 Optimizing.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) A-4, B-3, C-2, D-1, E-5.** CMM levels in order are: 1 Initial, 2 Repeatable, 3 Defined, 4 Managed, 5 Optimizing.
 
    The Capability Maturity Model (CMM) was developed by the **Software Engineering Institute (SEI)** at Carnegie Mellon University. It rates how mature an organisation's software **process** is, on five levels. Matching List-I with List-II:
 
@@ -6901,6 +8435,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Each level (except 1) has **Key Process Areas (KPAs)**.
    - CMMI (the successor) names level 2 **Managed** and level 4 **Quantitatively Managed**.
 
+   </details>
+
 10. **Reliability of software is directly dependent on:** *[nipu bhai mcq 412]*  
    (a) Quality of the design  
    (b) Number of errors present  
@@ -6908,7 +8444,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) User requirement
 
    answer: b — Number of errors present  
-   explanation: **Correct answer: (b) Number of errors present.** Software fails only when it executes a fault, so its reliability depends directly on how many errors are still in it.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Number of errors present.** Software fails only when it executes a fault, so its reliability depends directly on how many errors are still in it.
 
    Software reliability is the probability that a program runs without failure for a given time in a given environment. Unlike hardware, software has no physical parts that wear out. Its failures come only from errors (faults) in the code or design. Fewer remaining errors means fewer failures and higher reliability. That is why testing and debugging, which remove errors, make reliability grow over time.
 
@@ -6928,6 +8468,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Reliability growth: failure intensity falls as faults are removed during testing.
    - Reliability of software also depends on the **operational profile** (how often each part is used).
 
+   </details>
+
 11. **Software Quality Assurance (SQA) encompasses:** *[nipu bhai mcq 413]*  
    (a) Verification  
    (b) Validation  
@@ -6935,7 +8477,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) None of the above
 
    answer: c — Both verification and validation  
-   explanation: **Correct answer: (c) Both verification and validation.** Software Quality Assurance covers the whole set of quality activities, including both verification and validation.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Both verification and validation.** Software Quality Assurance covers the whole set of quality activities, including both verification and validation.
 
    **Software Quality Assurance (SQA)** is a planned set of activities that makes sure the software process and the product meet the required standards. It is an *umbrella activity*: it runs through the whole life cycle, not just at the end.
 
@@ -6957,6 +8503,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - SQA activities: standards, reviews and audits, testing, error collection and analysis, change management, education, vendor management, security and safety management, risk management.
    - **QA** is process-oriented (prevention); **QC** is product-oriented (detection).
 
+   </details>
+
 12. **Which level is called as "Defined" in capability maturity model?** *[nipu bhai mcq 413]*  
    (a) Level 0  
    (b) Level 3  
@@ -6964,7 +8512,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Level 1
 
    answer: b — Level 3  
-   explanation: **Correct answer: (b) Level 3.** In the Capability Maturity Model, Level 3 is called "Defined".
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Level 3.** In the Capability Maturity Model, Level 3 is called "Defined".
 
    CMM, created by the SEI (Software Engineering Institute), has five maturity levels. At **Level 3 – Defined**, the organisation has a standard software process that is written down, documented and used by every project. Projects tailor this standard process to their needs. Training programmes and peer reviews are in place.
 
@@ -6984,6 +8536,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
 
    - CMMI level names: Initial, **Managed**, Defined, **Quantitatively Managed**, Optimizing.
 
+   </details>
+
 13. **Capability Maturity Model is meant for:** *[nipu bhai mcq 414]*  
    (a) Product  
    (b) Process  
@@ -6991,7 +8545,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) None of the above
 
    answer: b — Process  
-   explanation: **Correct answer: (b) Process.** The Capability Maturity Model measures and improves the maturity of an organisation's software **process**, not a single product.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Process.** The Capability Maturity Model measures and improves the maturity of an organisation's software **process**, not a single product.
 
    CMM was developed by the SEI at Carnegie Mellon University. It looks at *how* an organisation builds software — its planning, tracking, standards, measurement and improvement practices. The idea is that a mature, well-controlled process will steadily produce good products. CMM places the organisation on one of five levels (Initial, Repeatable, Defined, Managed, Optimizing) and tells it which key process areas to improve to reach the next level.
 
@@ -7006,6 +8564,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - **CMMI** (CMM Integration) replaced CMM and combines models for software, systems engineering and more.
    - **PSP** (Personal Software Process) and **TSP** (Team Software Process) are also from SEI.
 
+   </details>
+
 14. **Which one of the following ISO standard is used for software process?** *[nipu bhai mcq 414]*  
    (a) ISO 9000  
    (b) ISO 9001  
@@ -7013,7 +8573,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) ISO 9000-3
 
    answer: d — ISO 9000-3  
-   explanation: **Correct answer: (d) ISO 9000-3.** ISO 9000-3 gives the guidelines for applying ISO 9001 to the development, supply and maintenance of software.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) ISO 9000-3.** ISO 9000-3 gives the guidelines for applying ISO 9001 to the development, supply and maintenance of software.
 
    The ISO 9000 family is a set of international standards for quality management. ISO 9001 was written for manufacturing in general, so it was hard to apply directly to software. ISO therefore published **ISO 9000-3**, a guide that explains how a software organisation should use ISO 9001 for its software process — from contract and requirements to design, testing, delivery and maintenance. It was later replaced by **ISO/IEC 90003**.
 
@@ -7033,6 +8597,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    | ISO/IEC 12207 | Software life cycle processes |
    | ISO/IEC 9126 / 25010 | Software product quality model |
 
+   </details>
+
 15. **Attributes of good software is ________** *[nipu bhai mcq 421]*  
    (a) Development  
    (b) Maintainability & functionality  
@@ -7040,7 +8606,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Maintainability
 
    answer: b — Maintainability & functionality  
-   explanation: **Correct answer: (b) Maintainability & functionality.** Good software must do what users need (functionality) and must be easy to change later (maintainability).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Maintainability & functionality.** Good software must do what users need (functionality) and must be easy to change later (maintainability).
 
    The attributes of good software describe how the software behaves and how easy it is to look after.
 
@@ -7059,6 +8629,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - **Maintainability** is often the costliest part of the life cycle — maintenance can take 60–70% of total cost.
    - Types of maintenance: corrective, adaptive, perfective, preventive.
 
+   </details>
+
 16. **The Cleanroom philosophy was proposed by ________** *[nipu bhai mcq 421]*  
    (a) Linger  
    (b) Mills  
@@ -7066,7 +8638,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) All of the Mentioned
 
    answer: d — All of the Mentioned  
-   explanation: **Correct answer: (d) All of the Mentioned.** The Cleanroom philosophy was proposed by Harlan Mills together with Dyer and Linger in the 1980s at IBM.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of the Mentioned.** The Cleanroom philosophy was proposed by Harlan Mills together with Dyer and Linger in the 1980s at IBM.
 
    Cleanroom software engineering takes its name from the dust-free "clean rooms" used to make computer chips. The idea is to **prevent defects** from entering the software, instead of finding and removing them later. It uses:
 
@@ -7086,6 +8662,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Box structure: **black box** (behaviour / stimulus-response), **state box** (state data), **clear box** (procedural design).
    - Main aim: defect **prevention** rather than defect removal.
 
+   </details>
+
 17. **Which one of the following is not a software process quality?** *[nipu bhai mcq 423]*  
    (a) Visibility  
    (b) Timeliness  
@@ -7093,7 +8671,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Portability
 
    answer: d — Portability  
-   explanation: **Correct answer: (d) Portability.** Portability is a quality of the software **product**, not of the software **process**.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Portability.** Portability is a quality of the software **product**, not of the software **process**.
 
    Software qualities are of two kinds:
 
@@ -7113,6 +8695,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Product qualities: correctness, reliability, robustness, performance, usability, maintainability, reusability, portability, interoperability.
    - Product **transition** factors in McCall's model: portability, reusability, interoperability.
 
+   </details>
+
 18. **Cleanroom software development process complies with the operational analysis principles by using a method called known as** *[nipu bhai mcq 423]*  
    (a) referential transparency  
    (b) degenerative error correction  
@@ -7120,7 +8704,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) none of the mentioned
 
    answer: c — box structure specification  
-   explanation: **Correct answer: (c) box structure specification.** Cleanroom meets the operational analysis principles by describing the system with box structures.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) box structure specification.** Cleanroom meets the operational analysis principles by describing the system with box structures.
 
    The operational analysis principles say that the information, functions and behaviour of a system must be modelled clearly. Cleanroom does this with the **box structure specification** method, proposed by Harlan Mills. A "box" wraps up the system (or a part of it) at some level of detail. There are three kinds:
 
@@ -7140,6 +8728,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - The clear box may contain smaller black boxes, so refinement continues until code can be written.
    - Cleanroom avoids developer unit testing; the code is verified by proof and reviews.
 
+   </details>
+
 19. **Quality Management is known as ________** *[nipu bhai mcq 423]*  
    (a) SQI  
    (b) SQA  
@@ -7147,7 +8737,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) SQA and SQM
 
    answer: b — SQA  
-   explanation: **Correct answer: (b) SQA.** Software Quality Assurance (SQA) is also called *quality management*; it is an umbrella activity used throughout the software process.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) SQA.** Software Quality Assurance (SQA) is also called *quality management*; it is an umbrella activity used throughout the software process.
 
    In Pressman's textbook, quality management and SQA are treated as the same thing. An *umbrella activity* is one that is not a single step of development but runs alongside all steps. SQA covers:
 
@@ -7169,6 +8763,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - SQA group activities: prepare the SQA plan, take part in defining the process, review activities, audit work products, make sure deviations are documented and handled, record non-compliance.
    - Other umbrella activities: project tracking and control, risk management, formal technical reviews, measurement, software configuration management, reusability management, work product preparation.
 
+   </details>
+
 20. **Which of the following is not included in External failure costs?** *[nipu bhai mcq 424]*  
    (a) testing  
    (b) help line support  
@@ -7176,7 +8772,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) complaint resolution
 
    answer: a — testing  
-   explanation: **Correct answer: (a) testing.** Testing is an *appraisal* cost, paid before shipping. External failure costs come from defects found after the product reaches the customer.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) testing.** Testing is an *appraisal* cost, paid before shipping. External failure costs come from defects found after the product reaches the customer.
 
    The **cost of quality** is all the money spent on achieving quality, plus the money lost because of poor quality. It has four parts:
 
@@ -7199,6 +8799,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - External failure costs are the **highest** of all; the later a defect is found, the more it costs to fix.
    - Prevention + appraisal = cost of conformance; internal + external failure = cost of non-conformance.
 
+   </details>
+
 21. **________ is a Strategy to achieve Software diversity.** *[nipu bhai mcq 428]*  
    (a) Explicit specification of different algorithms  
    (b) Different programming languages  
@@ -7206,7 +8808,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) All of the mentioned
 
    answer: d — All of the mentioned  
-   explanation: **Correct answer: (d) All of the mentioned.** Software diversity can be achieved by using different algorithms, different programming languages, and different design methods and tools.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of the mentioned.** Software diversity can be achieved by using different algorithms, different programming languages, and different design methods and tools.
 
    In dependable (fault-tolerant) systems, the same function is often built more than once, for example in **N-version programming**, where several independent versions run and a voter picks the majority result. This only helps if the versions do **not fail in the same way**. To make the versions truly different, we deliberately add *diversity*:
 
@@ -7223,6 +8829,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - **Common-mode failure**: several versions fail in the same way; diversity tries to prevent it.
    - Weakness: teams often make similar mistakes because they share the same specification, so true independence is hard.
 
+   </details>
+
 22. **What are the goals to gain Laboratory Accreditation?** *[nipu bhai mcq 428]*  
    (a) Increase availability of testing services through third-party laboratories  
    (b) Increase availability of testing market to encourage development of software testing industry  
@@ -7230,7 +8838,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) All of the mentioned
 
    answer: d — All of the mentioned  
-   explanation: **Correct answer: (d) All of the mentioned.** All three options are goals of laboratory accreditation for software testing.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of the mentioned.** All three options are goals of laboratory accreditation for software testing.
 
    **Laboratory accreditation** means an independent official body (for example NIST's NVLAP in the USA) checks a testing laboratory and formally confirms that it is competent to carry out certain tests, usually against the standard ISO/IEC 17025. For software testing the aim is to build a healthy, competitive market of trusted testing services:
 
@@ -7247,6 +8859,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - **Third-party** (independent) testing reduces bias, because the lab is not tied to the developer.
    - Accredited test results are accepted more widely, so the same test need not be repeated in many places.
 
+   </details>
+
 23. **According to ISO 9001, inspection and testing comes under which management responsibility?** *[nipu bhai mcq 428]*  
    (a) Process control  
    (b) Document control  
@@ -7254,7 +8868,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Servicing
 
    answer: a — Process control  
-   explanation: **Correct answer: (a) Process control.** Inspection and testing check that each step of production gives a correct result, so the standard MCQ key places it under process control.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Process control.** Inspection and testing check that each step of production gives a correct result, so the standard MCQ key places it under process control.
 
    ISO 9001 is the international standard for a quality management system. Its 1994 version listed 20 requirements (clauses 4.1–4.20), such as management responsibility, design control, document control, process control, inspection and testing, control of nonconforming product and servicing. **Process control** means the production process is planned, carried out under controlled conditions and monitored. Inspection and testing are the main tools for that monitoring: they confirm that the product meets its requirements before it moves on to the next stage. That is why the textbook key links them to process control.
 
@@ -7270,6 +8888,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - **ISO 9000-3** applies ISO 9001 to software.
    - ISO certification focuses on documented procedures; CMM gives step-by-step process maturity levels.
 
+   </details>
+
 24. **The application is not available maximum 2 seconds per day. This statement fits well with which one of the following quality properties:** *[nipu bhai mcq clouditorg exam]*  
    (a) Security  
    (b) Interoperability  
@@ -7277,7 +8897,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Availability
 
    answer: d — Availability  
-   explanation: **Correct answer: (d) Availability.** The statement puts a limit on how long the application may be *down* (not usable) each day, and a limit on downtime is exactly what availability measures.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Availability.** The statement puts a limit on how long the application may be *down* (not usable) each day, and a limit on downtime is exactly what availability measures.
 
    **Availability** is the share of time a system is up and ready to use when someone needs it. It is written as a percentage:
 
@@ -7304,6 +8928,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    - Availability $= \dfrac{MTBF}{MTBF + MTTR}$.
    - 99.9% ("three nines") allows about 8.76 hours of downtime a year; 99.999% ("five nines") allows about 5.26 minutes a year.
 
+   </details>
+
 25. **Select the most correct statement?** *[nipu bhai mcq clouditorg exam]*  
    (a) Low availability usually results in low performance  
    (b) High availability usually results in high performance  
@@ -7311,7 +8937,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) High availability usually results in low performance
 
    answer: d — High availability usually results in low performance  
-   explanation: **Correct answer: (d) High availability usually results in low performance.** Software quality attributes trade off against each other, and almost every attribute you push up (availability, portability, security) costs some performance.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) High availability usually results in low performance.** Software quality attributes trade off against each other, and almost every attribute you push up (availability, portability, security) costs some performance.
 
    To make a system **highly available** (up almost all the time), engineers add *redundancy*: extra copies of servers and data. Keeping these copies working needs extra work on every request:
 
@@ -7338,6 +8968,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
 
    - Key idea: quality attributes **conflict**; architects balance them (this is what the ATAM method analyses).
 
+   </details>
+
 26. **Which one is the reputed testing standard?** *[nipu bhai mcq 756]*  
    (a) QAI  
    (b) M Bridge awards  
@@ -7345,7 +8977,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) Microsoft
 
    answer: c — ISO  
-   explanation: **Correct answer: (c) ISO.** ISO (International Organization for Standardization) is the internationally recognised body that publishes standards, including the standards used for software testing and quality.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) ISO.** ISO (International Organization for Standardization) is the internationally recognised body that publishes standards, including the standards used for software testing and quality.
 
    A **standard** is an agreed document that says how something should be done, so that everyone follows the same rules. ISO, together with IEC and IEEE, publishes the main software testing standard, **ISO/IEC/IEEE 29119**. It covers testing concepts, test processes, test documentation and test techniques. Because it is accepted all over the world, ISO is the "reputed testing standard" among these options.
 
@@ -7365,6 +9001,8 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    | ISO/IEC 9126 → ISO/IEC 25010 | Software product quality model |
    | CMM / CMMI | Process maturity levels (Initial → Optimizing) |
 
+   </details>
+
 27. **______ is not a software quality model.** *[nipu bhai mcq 755]*  
    (a) McCall model  
    (b) Boehm model  
@@ -7372,7 +9010,11 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    (d) ISO 9126
 
    answer: c — ISO 9000  
-   explanation: **Correct answer: (c) ISO 9000.** ISO 9000 is a family of standards for an organisation's *quality management system* (how a company runs its processes). It does not define the quality characteristics of a software product, so it is not a software quality model.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) ISO 9000.** ISO 9000 is a family of standards for an organisation's *quality management system* (how a company runs its processes). It does not define the quality characteristics of a software product, so it is not a software quality model.
 
    A **software quality model** breaks "quality" into a list of measurable *characteristics* (such as reliability or usability) that you can use to judge a software product. McCall, Boehm and ISO/IEC 9126 all do this. ISO 9000 instead tells an organisation how to plan, control and document its work so that it delivers quality consistently. A company becomes "ISO 9001 certified"; a software product is *evaluated* using a quality model.
 
@@ -7394,3 +9036,5 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    | ISO/IEC 9126 | 6 characteristics: Functionality, Reliability, Usability, Efficiency, Maintainability, Portability |
    | ISO/IEC 25010 | Replaced ISO 9126 (8 characteristics) |
    | ISO 9000 / 9001 | Quality management system of an organisation; ISO 9000-3 / ISO/IEC 90003 apply ISO 9001 to software |
+
+   </details>
