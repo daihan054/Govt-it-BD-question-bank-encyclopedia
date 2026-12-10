@@ -231,7 +231,7 @@ Points to note
 - For the **second largest**, keep two variables and update carefully: if an element beats `max`, the old `max` becomes `second`; otherwise, if it beats `second` and differs from `max`, it becomes `second`.
 - Sorting the array first would also work, but that costs **O(n log n)** to answer a question that needs only **O(n)**.
 
-## 5. Write a program/code to find the largest number in an array of 10 elements. *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer Mark: 4*10=40; Date: 18 Oct 2025 [bitbox it book 241]]*
+## 5. Write a program/code to find the largest number in an array of 10 elements. *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer Mark: 4\*10=40; Date: 18 Oct 2025 [bitbox it book 241]]*
 
 Answer:
 
@@ -510,7 +510,7 @@ Points to note
 - Initialise `max` to **`a[0]`, never to 0**. With an all-negative array, starting at 0 returns 0 — a value not even present in the array.
 - The function assumes `n ≥ 1`. A defensive version would check that first, since `a[0]` on an empty array is undefined behaviour.
 
-## 9. Write a C program to get max element of an array. *[Bangladesh Bridge Authority Post: Assistant Programmer; Date: 12 July, 2025 Exam Taker: IBA; Written: 80 Marks Tech: 3*10=30, Non-Tech: Bangla 10, Math 10, English 15, GK 15 [bitbox it book 91]]*
+## 9. Write a C program to get max element of an array. *[Bangladesh Bridge Authority Post: Assistant Programmer; Date: 12 July, 2025 Exam Taker: IBA; Written: 80 Marks Tech: 3\*10=30, Non-Tech: Bangla 10, Math 10, English 15, GK 15 [bitbox it book 91]]*
 
 Answer:
 
@@ -1880,7 +1880,7 @@ Points to note
 - `htmlspecialchars()` on anything echoed back prevents **XSS**, the other classic web vulnerability.
 - Always serve a login page over **HTTPS**; otherwise the password travels in plain text.
 
-## 30. Write a program that takes two inputs, n and k, where n>k. The program should prompt the user to enter n numbers of data and then return the k^\text{th} smallest data. *[BR-Powergen Post: Assistant Engineer Date: 29 March, 2024 Exam Taker: BUET Marks: GK:60; Written: 5*8=40 [bitbox it book 384-385]]*
+## 30. Write a program that takes two inputs, n and k, where n>k. The program should prompt the user to enter n numbers of data and then return the k^\text{th} smallest data. *[BR-Powergen Post: Assistant Engineer Date: 29 March, 2024 Exam Taker: BUET Marks: GK:60; Written: 5\*8=40 [bitbox it book 384-385]]*
 
 Answer: Sort the numbers in ascending order, then the k-th smallest is simply the element at index `k − 1`.
 
